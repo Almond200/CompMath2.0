@@ -2,6 +2,8 @@
 
 **2026-11-28**
 
+- **PUMaC audit (2018) and two HMMT key corrections.** Audit the 2018 PUMaC papers, revise two 2018 ratings, re-anchor five earlier PUMaC ratings, accept both endpoint readings of Geometry B #5, put the walk problem (Combinatorics A #3, B #5) on self-check, and add missing formula tags. Correct 2026 HMMT February Geometry #4 to $7\sqrt3/3$ (resolving the question G2.2 raised) and Combinatorics #6 to $(4-\pi)/2$; both keys came from the original short-answer import. A problem's `main` may now list several cards, each weighted fully in recommendations (Codex PR #484).
+
 - **New curriculum: G2.4 Cyclic Quadrilaterals II.** Batch 1's second chapter (preview `#/preview/geometry-2/g2.4`, branch `claude/textbook-redesign`).
   - **Content:** choosing a concyclicity test, the tangent–chord theorem (proved from the center) and the tangent test, perpendicular chords ($AB^2+CD^2=4R^2$ by the antipode), and the full converse of power of a point (secant products, tangent lengths, signs). It has 6 Examples, 8 Checkpoints, 17 Practice Problems (5 proofs), 12 Review Problems and 5 Challenge Problems, with 3 new figures.
   - **Verification:** `verify/g2_04.py` recomputes 38 values from coordinates and checks the theorems and every proof on random instances. No problem needs the law of cosines.

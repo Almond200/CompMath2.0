@@ -4373,4 +4373,118 @@ print("Verified a prime witness for each of the 555 smaller coefficients.")
 - Chromium verified the corrected key, alternatives, self-check, and grading notes beside the official PDFs.
 - Deterministic certificates rule out all 555 smaller coefficients.
 
+
+## PUMaC problem audit, 2018 papers (2026-11-28)
+
+- Independently solve the 64 indexed appearances and check them against eight original papers and eight official solution PDFs.
+- Accept 75 and 225 for Geometry B #5. The official booklet acknowledges the endpoint interpretation. Use self-check for Combinatorics A #3 and B #5 because the printed walk omits the move distribution.
+- Adjust two 2018 ratings with specific cross-contest comparisons and raise five older PUMaC ratings that were cut too far.
+- Check the formula cards against each of the 64 appearances. Add missing cards for substantive steps and keep matched appearances in sync.
+
+Codex PR #484. Shared Division A and B questions appear once, with both numbers.
+
+### Difficulty calibration
+
+Read a problem's prerequisites, hardest discovery step, and remaining execution against worked problems around its candidate range. Use nearby ratings from more than one contest when possible. Solve counts compare the relative ordering of tasks attempted by a similar cohort.
+
+| Problem | Elo | App comparisons and placement |
+|---|---:|---|
+| 2015 PUMaC B Combinatorics #8 | 1,930 → 2,710 | 2025 AIME II #3 (2,440) reduces the internal edge colors to a four-cycle, then sums $2+12\cdot4+2\cdot16=82$. The kings problem also uses blocks, then has to derive monotone offsets and correct for diagonal collisions by inclusion–exclusion ($4096-512+16=3600$). 2023 AIME II #10 (2,920) adds global residue totals to local row transitions. There are 180 admissible residue grids and $180(4!)^3$ assignments, with 144 divisors. |
+| 2016 PUMaC A Algebra #8 | 2,240 → 2,850 | Swapping the two geometric sums in 2008 HMMT February Algebra #7 (2,600) yields $\sum k/4^k=4/9$. PUMaC adds reciprocal subtraction and a unique $2^a3^b(6k\pm1)$ representation. 2026 AIME II #9 (2,920) likewise extracts divisor frequencies from a geometric expansion, then bounds the contribution of later digits to certify 669. PUMaC A had 6 of 190 correct. |
+| 2016 PUMaC A/B Combinatorics #8 | 2,090 → 2,890 | 2012 AIME II #3 (2,070) counts gender-balanced committees by just two department-size cases. This medal problem requires translating universal weight inequalities into cumulative dominance and counting nested triples. It fits near 2009 HMMT February Combinatorics #9 (3,000), which splits the grid into nested order ideals for the $7^2$ and $41$ factors of 2009, giving $(175-39)\cdot18=2448$. It also fits near the two degree-pattern counts in 2017 AIME II #9 (2,990), yielding $4/9$ for the card-removal probability. Neither PUMaC division recorded a correct answer (0 of 154 A, 0 of 111 B). |
+| 2017 PUMaC A Number Theory #8 | 1,730 → 2,630 | 2022 SMT Discrete #7 (2,700) uses the totient sum to turn two divisor draws into independent prime-retention factors, giving $256/5929$. PUMaC applies the same identity to floor bounds and must exhibit a window attaining all of them. 2018 CMIMC Number Theory #9 (3,000) uses the totient identity inside two Lambert series to evaluate $65/288$, adding series manipulation. PUMaC recorded 14 of 176 correct. |
+| 2018 PUMaC A Algebra #7 | 3,270 → 3,060 | 2019 HMMT February Algebra and Number Theory #8 (2,950) takes a square-root generating series for each prime in a divisor convolution and reads off two central binomial coefficients. PUMaC couples the square-root series with a two-adic denominator calculation, so it belongs just above. It had 10 of 208 correct. |
+| 2018 PUMaC A Combinatorics #8 | 3,650 → 3,370 | The high-dimensional structure and discovery step fit 2019 HMMT February Algebra and Number Theory #9 (3,330), where the Boolean characters diagonalize the hypercube and themselves attain every possible eigenvalue. PUMaC requires finding the analogous structural description by maximizing a linear functional, then computing the face dimension and counting ordered partitions. 2020 HMMT February Combinatorics #10 (3,530) adds a boundary recurrence to a stopped random walk and identifies the bounded correction to $|x|$. PUMaC recorded 1 of 168 correct. |
+
+The original 2018 estimates agreed more closely with the within-division ordering of official solve shares than the broad preliminary reductions did. The draft rating for the permutahedron was 2,290; the comparison above puts it among the high-dimensional problems around 3,300. The 62 other appearances retain their prior Elo. In the retrospective check, the 2016 and 2017 divisions also had stronger solve-share rank agreement before the audit changes. The solve counts are a cross-check, because contestants, subject choices and time spent differ. [2016 A](https://pumac.princeton.edu/results/2016/IndividualsA.html) · [2016 B](https://pumac.princeton.edu/results/2016/IndividualsB.html) · [2017 A](https://pumac.princeton.edu/results/2017/IndividualsA.html) · [2018 A](https://pumac.princeton.edu/results/2018/IndividualsA.html) · [2018 B](https://pumac.princeton.edu/results/2018/IndividualsB.html)
+
+One large BMT cut holds up under re-solving. In 2015 BMT Analysis #9 (2,600 → 1,250), the printed normalization is $n^{-3}$, there are fewer than $n$ radicals, and each is at most $n$. The squeeze between $0$ and $1/n$ avoids the Riemann-sum technique used for the official PDF's different normalization. The broader comparison of older BMT and PUMaC rating changes is ongoing.
+
+### Multiple main cards
+
+A problem's `main` field accepts either a card ID or a list of distinct IDs from that problem's tags. The catalog normalizes both forms, and each main card gets full weight in study recommendations; supporting cards on such problems still count at up to half weight, and problems without a recorded main card use the existing topic and citation weighting. 2018 PUMaC Algebra A #7 marks Generating Functions and Legendre's Formula as its main cards (coefficient extraction and a two-adic valuation); Geometry B #2 marks the Pythagorean Theorem (the axial cross-section gives the cone height). The permutahedron problem's characterization of faces by a maximizing linear functional has no card; a card on exposed faces of convex hulls can be considered once a second problem uses the technique.
+
+### Algebra
+
+[Division A paper](https://pumac.princeton.edu/s/Algebra-A-Test.pdf) · [A solutions](https://pumac.princeton.edu/s/Algebra-A-Solutions.pdf) · [Division B paper](https://pumac.princeton.edu/s/Algebra-B-Test.pdf) · [B solutions](https://pumac.princeton.edu/s/Algebra-B-Solutions.pdf)
+
+| A # | B # | Independent result and disposition | Elo | Added formula tags |
+|---:|---:|---|---:|---|
+| 1 | 3 | Each term is $10^{-k}+10^{-2k}$. The total $1/9+1/99=4/33$ gives 37. | 1,350 |  |
+| 2 | 4 | Multiplying by $n^2$ and differencing yields $a_n=(2n-1)/n^2$. This decreases for positive integers. Checking $4035$ and $4036$ yields 4036. | 1,680 | `finite-differences` |
+| 3 | 5 | Starting from $a,b$, the next terms are $(1+b)/a,(1+a+b)/(ab),(1+a)/b,a,b$, so the period is five. The desired third term forces $a,b>1000$ and $(a-1000)(b-1000)=1001000=2^35^3\cdot7\cdot11\cdot13$. There are 128 ordered divisor pairs. | 2,050 |  |
+| 4 | 6 | For $u=a+c,v=b+d$, we have $u+v=17,uv=46$. The minimum square sum is $(u^2+v^2)/2=197/2$, attained by equal entries within each pair. Answer 199. | 1,880 |  |
+| 5 | 7 | Twice the sum is $(\sum\epsilon_i2^i)^2-\sum4^i$. The signed sum is odd and can be one by taking 512 against the other terms. Then the minimum is $(1-349525)/2=-174762$. | 2,200 | `square-of-sum` |
+| 6 | 8 | The condition is $b(a+c)=ac-1$. Set $A=\arctan a,C=\arctan c$, giving $1/(b^2+1)=\sin^2(A+C)$. The two weight-four terms sum to $4+4\sin C\sin(2A+C)$. Thus the objective is at most $11+4s-7s^2$ for $s=\lvert\sin C\rvert$, with maximum $81/7$ at $s=2/7$. Choose $C>0,A=(\pi/2-C)/2$ and $b=-a$ to attain it. Answer 88. | 2,680 | `angle-addition`, `double-angle`, `completing-the-square` |
+| 7 |  | For $A(x)=\sum a_nx^n$, the convolution gives $x(1+x)A(x)^2=x(1+x)/(1-x)^3$. Hence $a_n=(2n+1)\binom{2n}n/4^n$. The central binomial valuation is the binary digit sum, seven at 2018. The denominator exponent is $4036-7=4029$. | 3,270 → 3,060 | `coefficient-extraction` |
+| 8 |  | For $t=\cos(\pi n/24)$ the ratio in the sum is $F(t)-(-1)^nF(-t)$ with $F(t)=(2+t)/(5+4t)$. Its Fourier expansion is $F(\cos\theta)=\tfrac12\sum_{k\ge0}(-1/2)^k\cos k\theta$. In the resulting absolutely convergent double sum the terms $n,k\ge1$ cancel on swapping $n,k$. The $k=0$ terms give $2^{-7}\sum_{n\ge1}2^{-n}(1-(-1)^n)=1/96$. Answer 97. | 3,500 | `symmetrizing-a-sum` |
+|  | 1 | The equation gives $\lvert x-25\rvert=49$. The two solutions sum to 50. | 1,120 |  |
+|  | 2 | The sum telescopes to $(1/2-1/(n+3))/3$. Equating it to $25/154$ gives $n+3=77$, so 74. | 1,240 | `partial-fractions` |
+
+### Combinatorics
+
+[Division A paper](https://pumac.princeton.edu/s/Combinatorics-A-Test.pdf) · [A solutions](https://pumac.princeton.edu/s/Combinatorics-A-Solutions.pdf) · [Division B paper](https://pumac.princeton.edu/s/Combinatorics-B-Test.pdf) · [B solutions](https://pumac.princeton.edu/s/Combinatorics-B-Solutions.pdf)
+
+| A # | B # | Independent result and disposition | Elo | Added formula tags |
+|---:|---:|---|---:|---|
+| 1 | 2 | Track endings of runs of lengths one and two. From $(5,0)$, update $(u,v)$ to $(4(u+v),u)$ four times, obtaining $(2320,480)$. Total 2800. | 1,520 | `recursive-counting` |
+| 2 | 3 | At even times the lead is $-2,0,2$. After one pair the count vector is $(1,2,1)$, which each additional pair multiplies by three. After six pairs the zero count is $2\cdot3^5=486$. | 1,720 |  |
+| 3 | 5 | A shortest path on the six-neighbor lattice uses only directions in one adjacent pair. Each of six pairs contributes $2^{2018}$ words and the six constant words are double-counted. Uniform independent moves give $(2^{2018}-1)/6^{2017}$ and answer 4044. The statement gives no probability law, so use self-check. | 2,200 | `wlog-symmetry` |
+| 4 | 6 | Modulo 512 the sum is uniform, giving expected count $9/2$ in the lower bits. The carry probability is $511/1024$. Thus the mean is $5119/1024$, giving 6143. | 2,400 | `indicator-variables`, `modular-basics` |
+| 5 | 7 | The identity, a transposition, and a 3-cycle have 8, 6, and 4 region cycles. The counts of surjective three-colorings on them are $5796,540,36$. Burnside gives $(5796+3\cdot540+2\cdot36)/6=1248$. | 2,680 |  |
+| 6 |  | Use coordinates $(x,z)=(x,6-y)$ off the desired path. The six disjoint paths from $(1,k)$ through $(k,k)$ to $(k,1)$ require one block each. Let $s_k=x-z$ on its blocked point, so $\lvert s_k\rvert\le k-1$. An edge between adjacent shells cannot run from before one block to after the other. Horizontal edges force $s_{k+1}\ge s_k$ if $s_k>0$, and vertical edges force $s_{k+1}\le s_k$ if $s_k<0$. These conditions suffice since each unblocked shell prefix is reachable and each suffix has access to an exit. Nonnegative weakly increasing sequences bounded by $k-1$ are counted by Catalan number $C_6=132$, and reflection gives the nonpositive sequences. Subtract the shared all-zero case to get 263. | 3,360 | `bound-and-construct`, `grid-paths` |
+| 7 | 8 | Use complex step direction $i^{n-1}$ and expand the length as $\sum_{k\ge0}[3^k\mid n]$. Each inner sum is $\sum_{j=1}^{\lfloor N/3^k\rfloor}i^{3^kj-1}$. Full four-term blocks cancel. Computing the residues from the eight exponent positions gives displacement $500+496i$, whose squared length is 496016. | 3,080 | `roots-of-unity`, `geometric-series` |
+| 8 |  | A maximizing linear functional partitions coordinates into ordered blocks of tied coefficients. Each block receives consecutive values by rearrangement and contributes its size minus one to the dimension. Two-dimensional faces therefore correspond to three ordered blocks, of which there are $3!S(5,3)=150$. | 3,650 → 3,370 | `stirling-bell` |
+|  | 1 | A prime product has exactly one prime die and three ones. Probability $4\cdot3/6^4=1/108$ gives 109. | 1,100 |  |
+|  | 4 | For each prime, the ten exponents are nondecreasing between zero and 2018, giving $\binom{2028}{10}\equiv11\pmod{2017}$. The two choices are independent, so the remainder is 121. | 2,020 | `exponent-tracking`, `lucas-theorem` |
+
+### Geometry
+
+[Division A paper](https://pumac.princeton.edu/s/Geometry-A-Test.pdf) · [A solutions](https://pumac.princeton.edu/s/Geometry-A-Solutions.pdf) · [Division B paper](https://pumac.princeton.edu/s/GeoBTest.pdf) · [B solutions](https://pumac.princeton.edu/s/Geometry-B-Solutions.pdf)
+
+| A # | B # | Independent result and disposition | Elo | Added formula tags |
+|---:|---:|---|---:|---|
+| 1 | 1 | Relative to a quarter disk, moving the vertical boundary one mile west adds a strip. Moving the horizontal boundary one mile north removes a congruent strip and one unit square. Area $25\pi/4-1$ gives 30. | 1,410 | `wlog-symmetry` |
+| 2 | 3 | Write $AC=x$. The area condition gives $x^2+900=240x$. Since $ABD$ is right at B, $x\cdot CD=900$. Thus the diameter is $x+900/x=240$ and the radius is 120. | 1,850 | `thales-theorem`, `triangle-similarity` |
+| 3 | 4 | Internal and external bisectors are perpendicular at B, so B is on the diameter circle. The projections of I and the A-excenter onto AB have distances $s-19$ and $s$ from A. Thus $BD=2s-19-34=19/3$, giving 22. | 2,020 | `thales-theorem`, `reflect-across-the-line` |
+| 4 | 6 | Use $A=(0,0),C=(12,0),B=(0,4\sqrt3)$. The circle gives $D=(6,6\sqrt3)$ and $H=(6,-2\sqrt3)$. The line $EF$ is $y=\sqrt3(6-x)$, meeting the lower arc at $x=(9+3\sqrt5)/2$. Thus the area is $(3/2)(\sqrt{15}-\sqrt3)$. Independence of distinct squarefree radicals forces the same common multiplier inside both radicals, so the minimum is 23. | 2,520 | `cyclic-equal-angles`, `trig-area`, `quadratic-formula` |
+| 5 | 7 | For side $a$, $1/AD=(1/R)(1-R\cos A/h_a)$ because O has height $R\cos A$ and distance R from A. Sum cyclically and use $\sum a\cos A=4R\sin A\sin B\sin C=2\Delta/R$, so the reciprocal sum is $2/R$. Heron gives $\Delta=30\sqrt2$ and hence $2/R=8\sqrt2/33$. Answer 43. | 2,350 | `cevian-area-ratio`, `trig-area-circumradius` |
+| 6 |  | Put $A=(0,0),M=(u,0),T=(u-t,t)$ by reflecting if needed, with $2t^2=TM^2$. The circumcenter is $(u/2,t-u/2)$. The line from it to T meets $AM$ at $K_x=2R^2/u$. Since K is the inner center and lies between O and T, its radius is $2Rt/u$. It also equals $K_x\sin22.5^\circ$, so $R=t/\sin22.5^\circ=10$. Then $BC=2R\sin45^\circ=10\sqrt2$, giving 12. | 3,080 | `thales-theorem`, `cyclic-equal-angles`, `special-right-triangles` |
+| 7 | 8 | Use $B=(0,0),C=(28,0),D=(0,21),A=(-28,21)$. The bisector direction is $(3,-1)$, so reflecting $AC$ gives direction $(41,-12)$. The second line has direction $(3,4)$. Intersect to get $P=(63/8,21/2)$, hence $PD=105/8$ and 113. | 2,820 | `tangent-facts`, `special-right-triangles`, `reflect-across-the-line` |
+| 8 |  | Normalize $SR=1$, set $t=SE>1$, and use half-angle cosine $c$ and sine $s$. Then $SB=t^2$. On the bisector axis, $A_x=2tc/(t+1)$ by the angle-bisector theorem and $I_x=2c(t^2-1)/D$, where $D=(t+1)^2-4c^2$, by the tangent at R. Put $L=(t+1)^2-4tc^2$. Squared distances give $EA=t\sqrt L/(t+1)$ and $EI=(t+1)\sqrt L\,AB/(tD)$, while $A_x-I_x=2cL/((t+1)D)$. The sine of $AEI$ from the coordinate determinant is then $A_xs/AB$, equal to the sine of $ABS$. The sine laws for the two circumcircles give $IA=(10/14)SA=90/7$, so 97. | 3,450 | `tangent-chord-angle`, `power-of-a-point` |
+|  | 2 | In the central section, the base plane is $3\sqrt3$ from the center. The larger cone height is $6+3\sqrt3$ and the volume is $\pi(18+9\sqrt3)$. Answer 30. | 1,490 | `pythagorean-theorem` |
+|  | 5 | Take $A=(0,0),B=(30,0),D=(0,60)$. Subtracting the circle equations gives $E=(30,15)$. Write $F=(f,0)$. The distance from $(0,30)$ to line $EF$ equals 30 precisely for $f=10$ or 30. The first has tangency on the segment and area 75. The second has $F=B$ and tangency beyond E on the line, with area 225. The official PDF acknowledges the endpoint interpretation. | 1,950 | `circle-equation`, `point-line-distance`, `tangent-facts` |
+
+### Number Theory
+
+[Division A paper](https://pumac.princeton.edu/s/Number-Theory-A-Test.pdf) · [A solutions](https://pumac.princeton.edu/s/Number-Theory-A-Solutions.pdf) · [Division B paper](https://pumac.princeton.edu/s/Number-Theory-B-Test.pdf) · [B solutions](https://pumac.princeton.edu/s/Number-Theory-B-Solutions.pdf)
+
+| A # | B # | Independent result and disposition | Elo | Added formula tags |
+|---:|---:|---|---:|---|
+| 1 | 2 | Modulo 13, $25=-1$ and 9 has order three. Thus the valid exponents are 3 modulo 6. There are 336 below 2018. | 1,120 |  |
+| 2 | 3 | On $[2^k,2^{k+1})$ the maximum number of prime factors is $k$. Its only achievers are $2^k$ and $3\cdot2^{k-1}$ until the next power of two. The block sums through 100 are $1,3,6,12,24,48,42$, giving 136. | 1,720 | `bounding-diophantine` |
+| 3 | 5 | Each base-four digit gives two binary bits. A digit 2 or 3 would make the binary count exceed the base-four count, so only 0 and 1 are allowed. The largest candidate is $(111111)_4=1365$. It has six ones and passes all higher bases by digit length. In base three it is not the unique seven-one number 1093. Thus 1365. | 2,200 |  |
+| 4 | 6 | At each prime the exponent in a must be between those in b and c, inclusive. For $k$ available exponents the fraction is $1/3+1/k-1/(3k^2)>1/3$ by counting the triples. Fewer than seven primes cannot suffice since $3^6<2018$. Seven suffice with large exponents since $3^7>2018$. The smallest sum is $2+3+5+7+11+13+17=58$. | 2,680 |  |
+| 5 |  | The product is 3 modulo 8. Modulo 125 there is a period of 100. Pair indices 50 apart to get $25-4^i$ for $1\le i\le50$. The factors $1-25/4^i$ multiply to one modulo 125, since the sum of the $4^{-i}$ vanishes modulo 5. The remaining product is $4^{1275}=-1\pmod{125}$. Nineteen periods and three factors give residue $-7\cdot9\cdot13=56\pmod{125}$. CRT gives 931. | 2,750 | `multiplicative-order`, `modular-inverse`, `binomial-theorem` |
+| 6 | 7 | Write $n^4-n^2+1=(1+n^6)/(1+n^2)$ except at the two roots of $n^2=-1$, where it equals 3. The cube map permutes the remaining square residues and the product of the ratios is one, so the first product is 9. Wilson gives $\prod_{n=2}^{99}(n-1)=-1/2=\prod_{n=2}^{99}(n+1)$. The other product is $1/16$, giving $9/16\equiv70\pmod{101}$. | 2,820 | `useful-factorizations`, `primitive-roots` |
+| 7 | 8 | Normalize by G. Equal pairwise lcms force each nonzero prime exponent to appear with pattern $(0,e,e)$. If $x,y,z$ are the pairwise gcds of the normalized terms, they are pairwise coprime and those terms are $yz,xz,xy$. They sum by gcds to 16. Each reciprocal condition forces $G$ divisible by $(16-z)/\gcd(16,z)$ and the cyclic analogues. The sorted coprime triples are $(1,2,13),(1,4,11),(1,7,8),(2,3,11),(2,5,9),(3,5,8),(4,5,7)$, with required lcms $105,15,45,455,77,143,99$. The minimum is 15. | 3,270 | `lcm-common-multiples` |
+| 8 |  | Let $m=p-1$ and write $x=g^k$. Then $f(x)=\sum_{d\mid\gcd(k,m)}d\varphi(m/d)$ by solving exponent congruences. A squared prime factor of m gives a pair in ratio two by toggling the local exponent from 0 to 1 below saturation. Thus m is squarefree, with local values $q-1,2q-1$. For $m<330$, at most three prime factors give a maximum below $6m<2018$. The only even squarefree m below 330 with at least four factors is 210, whose maximum is 1755. At $p=331$ the maximum is 2835. Local ratios are $3,5/2,9/4,21/10$. In any product of signed ratios equaling 2, comparing factors of 7 and then 5 removes the last and second ratios. The other two have even two-adic valuation, so no such pair exists. Answer 331. | 3,550 | `multiplicative-functions`, `modular-basics` |
+|  | 1 | Factor $8001=3^2\cdot7\cdot127$. The largest prime is 127. | 900 | `divisibility-rules` |
+|  | 4 | The two-digit block rule holds exactly when $b^2\equiv-1\pmod{17}$, by applying it to $1+b^2$ for necessity. Thus $b\equiv\pm4$, and the five bases $4,13,21,30,38$ sum to 106. | 1,680 | `divisibility-rules`, `modular-basics` |
+
+### Verification
+
+- Repository gates, short-answer and difficulty tests, and the independent G2.2 verifier passed.
+- Chromium verified eleven Practice cases, including equivalent correct HMMT answers and rejection of the old value, and confirmed that the HMMT and PUMaC notes sit immediately to the right of the official links in Practice and Arena.
+
+## HMMT February 2026 answer-key corrections (2026-11-28)
+
+Two keys from the original 2026 short-answer import (commit 62801213) were wrong; both now match the official solutions, and the review note beside each source link explains the former app error (Codex PR #484).
+
+- **Geometry #4.** The answer box and the final derivation both give $7\sqrt3/3$; the app stored $7/(3\sqrt3)$, one third of it. Independently, $TA=TX=TY$ puts $A$, $X$, $Y$ on a circle centered at $T$ and $AB$ is tangent, so the power of $B$ gives $AB^2=4\cdot9=36$; with $A=(0,0)$, $B=(6,0)$, $C=(0,6\sqrt3)$, $X=(4,2\sqrt3)$ and $T=(0,t)$, $TX^2=TA^2$ gives $t=7/\sqrt3$ on segment $AC$. The key accepts both equivalent forms. This resolves the question the new G2.2 raised (QUESTIONS.md). [Official solutions](https://hmmt-archive.s3.amazonaws.com/tournaments/2026/feb/geo/solutions.pdf)
+- **Combinatorics #6.** The answer box and worked solution give $(4-\pi)/2=2-\pi/2$; the app stored $(4-\pi)/\pi$. Independently, discounting the day-$i$ payment by $2^{-i}$, the certain payments sum to $2$ and the coin bits give a uniform bonus on $[0,2]$, so the probability of clearing the debt is the fraction of that interval above $\pi-2$. [Official solutions](https://hmmt-archive.s3.amazonaws.com/tournaments/2026/feb/comb/solutions.pdf)
+- All 30 boxed answers of the 2026 February individual papers were rechecked against the app; these were the only two mismatches.
+
+**Importing answer keys.** Check the rendered formula and the final line of the derivation for extracted radicals, stacked fractions and exponents. Check an equivalent form or the numerical magnitude independently, and when a key is corrected, add a grading test for the correct form and for the plausible mistranscription. Parsing only confirms that an expression can be evaluated; the source check confirms which expression belongs in the key.
+
 ---
