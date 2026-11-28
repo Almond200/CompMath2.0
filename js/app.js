@@ -6367,7 +6367,10 @@
     if (reasons.includes("timing")) {
       items.push(`<a href="#/practice/retry/${problem.slug}">Try this problem again untimed</a>`);
     }
-    return '<p><strong>Key idea</strong> ' + escapeAttr(guide.insight) + '</p>' + resourceList(items);
+    const recommendations = items.length
+      ? '<h5>Initial recommendations based on your selections</h5>' + resourceList(items)
+      : '';
+    return '<p><strong>Key idea:</strong> ' + escapeAttr(guide.insight) + '</p>' + recommendations;
   }
   function wireMistakeReview(panel, slug, {source, setId, initial}) {
     const details = panel.querySelector(".review-mistake");
