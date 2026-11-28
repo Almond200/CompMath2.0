@@ -153,6 +153,15 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
     if (kept !== "The base angles are equal.") fail("a written proof was not kept across reload: " + JSON.stringify(kept));
     await go("#/preview/geometry-2/g2.2/2");
   }
+  // An answer that is an expression in a variable is compared by value at sample points (LearnAnswer.sameExpression).
+  if (SHELF.written.includes("algebra-2/A2.8")) {
+    await go("#/preview/algebra-2/a2.8/3");
+    await answer("p-smt21", "(1+3x)/(1+4x)");
+    if (!/lc-right/.test((await state("p-smt21")).cls)) fail("an equivalent expression answer in x is not accepted");
+    await answer("p-smt21", "(3x+1)/(4x)");
+    if (/lc-right/.test((await state("p-smt21")).cls)) fail("a wrong expression answer in x is accepted");
+    await go("#/preview/geometry-2/g2.2/2");
+  }
   // A cross-reference names its target and opens its page.
   // A statement is cited by its name, with its number as the link's title.
   const ref = await pg.evaluate(() => [...document.querySelectorAll(".cp-ref[title]")].map(a => [a.textContent, a.title]));

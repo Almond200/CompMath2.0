@@ -325,7 +325,25 @@
     return x.every((v, i) => isFinite(v) && isFinite(y[i]) && Math.abs(v - y[i]) <= 1e-9 * Math.max(1, Math.abs(v), Math.abs(y[i])));
   }
 
-  const api = { parse, value, values, toTex, toSymbolicTex, closeOpen, same, binomial, fibonacci };
+  // Two expressions in one variable agree when they agree at several sample points (used by the new
+  // curriculum's preview for answers such as (3x+1)/(4x+1); "same" above is unchanged). Points where
+  // both are undefined are skipped; at least three points must be compared.
+  function sameExpression(a, b, variable) {
+    let pa, pb;
+    try { pa = parse(a, true, false, variable); pb = parse(b, true, false, variable); } catch (e) { return false; }
+    if (pa.length !== 1 || pb.length !== 1) return false;
+    const at = (n, t) => { const rec = m => m.op === "variable" ? t : value(m, rec); return rec(n); };
+    let compared = 0;
+    for (const t of [0.37, 1.91, -2.43, 3.17, 5.71, -0.83, 7.29]) {
+      const u = at(pa[0], t), w = at(pb[0], t);
+      if (!isFinite(u) && !isFinite(w)) continue;
+      if (!isFinite(u) || !isFinite(w) || Math.abs(u - w) > 1e-9 * Math.max(1, Math.abs(u), Math.abs(w))) return false;
+      compared++;
+    }
+    return compared >= 3;
+  }
+
+  const api = { parse, value, values, toTex, toSymbolicTex, closeOpen, same, sameExpression, binomial, fibonacci };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.LearnAnswer = api;
 })(typeof window !== "undefined" ? window : this);

@@ -410,10 +410,11 @@
   // ---------- events: delegated listeners, acting only inside .cp-root ----------
   function record(id, a, art) {
     const it = chapter && chapter.items[id]; if (!it) return;
-    // A contest multiple-choice answer given as a letter is compared as a letter; any other answer
-    // through the shared exact comparison.
+    // A contest multiple-choice answer given as a letter is compared as a letter; an answer that is an
+    // expression in a variable (the item names it) by sampling; any other answer through the shared exact comparison.
     const ok = it.choices ? a === it.answer
       : /^[A-E]$/.test(it.answer) ? a.trim().replace(/^\(|\)$/g, "").toUpperCase() === it.answer
+      : it.variable ? !!(root.LearnAnswer && root.LearnAnswer.sameExpression(a, it.answer, it.variable))
       : !!(root.LearnAnswer && root.LearnAnswer.same(a, it.answer));
     const key = answerKey(id);
     progress().checks[key] = Object.assign({}, progress().checks[key], { a, ok });

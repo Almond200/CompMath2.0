@@ -59,7 +59,7 @@ The preview route, the chapter lint, the browser check, the candidate finder and
 
 | Chapter | Stage | Notes |
 |---|---|---|
-| A2.8 | S1 planned | |
+| A2.8 | S4 written and verified | 59 items (10 Examples, 8 Checkpoints, 21 Practice, 14 Review, 6 Challenge); 3 graph figures; `verify/a2_08.py` 47 values; expression answers graded by `LearnAnswer.sameExpression` (new) |
 | C2.5 | S1 planned | |
 | N2.1 | S1 planned | |
 | A3.3 | S1 planned | |

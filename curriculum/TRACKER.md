@@ -50,7 +50,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 | [A2.5](books/algebra-2/A2.05-odd-even-and-periodic-functions.md) | Odd, Even and Periodic Functions | Year 2 L5 | 6 | S0 |  |
 | [A2.6](books/algebra-2/A2.06-advanced-quadratic-functions.md) | Advanced Quadratic Functions | Year 2 L6 | 4 | S0 |  |
 | [A2.7](books/algebra-2/A2.07-special-functions.md) | Special Functions | Year 2 L7 | 6 | S0 |  |
-| [A2.8](books/algebra-2/A2.08-composite-and-inverse-functions.md) | Composite and Inverse Functions | Year 2 L8 | 4 | S1 | Has a teaching sequence; Next pilot (roadmap Stage 2); [Packet](packets/A2.8.md) ready for review (2026-11-27) |
+| [A2.8](books/algebra-2/A2.08-composite-and-inverse-functions.md) | Composite and Inverse Functions | Year 2 L8 | 4 | S4 | Batch 2 ([plan](batches/B2-four-subjects.md)); [packet](packets/A2.8.md); written and verified 2026-11-28: 10 Examples, 8 Checkpoints, 21 Practice (1 proof), 14 Review (1 proof), 6 Challenge; 47 values verified; awaiting the owner's review |
 | [A2.9](books/algebra-2/A2.09-functional-equations-and-mathematical-induction.md) | Functional Equations and Mathematical Induction | Proposed | 7 | S0 | 1 second-pass extension |
 | [A2.10](books/algebra-2/A2.10-recursive-sequences.md) | Recursive Sequences | Year 2 L9 | 8 | S0 | 1 second-pass extension |
 | [A2.11](books/algebra-2/A2.11-inequality-of-arithmetic-and-geometric-means.md) | Inequality of Arithmetic and Geometric Means | Year 2 L10 | 4 | S0 |  |

@@ -2,6 +2,12 @@
 
 **2026-11-28**
 
+- **New curriculum: A2.8 Composite and Inverse Functions.** Batch 2's first chapter (preview `#/preview/algebra-2/a2.8`).
+  - **Content:** composites and their domains, associativity, one-to-one composites, cycles of iterates; inverses, the horizontal line test, restricted branches; the reflection property, reversing composites, self-inverse fractions, inverse values without formulas, and why an increasing function meets its inverse only on $y=x$. It has 10 Examples, 8 Checkpoints, 21 Practice Problems, 14 Review Problems and 6 Challenge Problems, with 3 graph figures.
+  - **Verification:** `verify/a2_08.py` recomputes 47 values.
+  - **Phase 1 pilot problems kept:** the five verified pilot problems of the earlier draft packet are placed.
+  - **Expression answers:** answers such as $(3x+1)/(4x+1)$ are now graded by value at sample points (`LearnAnswer.sameExpression`, new; the live books' comparison is unchanged), with a browser regression.
+
 - **New curriculum: batch 2 planned.** A2.8, C2.5, N2.1 and A3.3, one chapter per subject, each adapted to its subject rather than following the geometry shape (`curriculum/batches/B2-four-subjects.md`). The figure library gains `curve` for function graphs.
 - **Review next steps.** Tailored advice for the ten anchor problems now leads the Next steps list ("Key idea", "Initial recommendations based on your selections"), shown once when it repeats a general resource; the untimed retry is a text link that makes a fresh one-problem set (Codex PRs #489, #490).
 
