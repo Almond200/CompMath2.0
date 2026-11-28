@@ -362,15 +362,15 @@
     return best;
   }
   // How much a miss on a problem says about one of its cards, from 0 to 1. The app sets it from the
-  // problem data (setCardWeight): a card that is the problem's main idea, or whose home topic is one of
-  // the problem's own topics, counts fully; a supporting card cited by many problems (the Pythagorean
-  // theorem, casework) counts for less, because missing a problem that merely uses it says little
-  // about it. Without a setter every card counts fully.
+  // problem data (setCardWeight). Without a setter every card counts fully.
   let cardWeight = () => 1;
   function setCardWeight(fn) { cardWeight = typeof fn === 'function' ? fn : () => 1; }
   function studyTargets(problem, includeCards = true) {
     const topics = [...new Set(problem.tree)].map(id => ({kind:'topic', id, weight:1}));
-    const cards = includeCards ? [...new Set([problem.main, ...(problem.formulas || [])])].filter(Boolean) : [];
+    if (!includeCards) return topics;
+    const main = problem.mainCards ?? problem.main;
+    const mainCards = Array.isArray(main) ? main : main ? [main] : [];
+    const cards = [...new Set([...mainCards, ...(problem.formulas || [])])].filter(Boolean);
     return [...topics, ...cards.map(id => {
       const w = Number(cardWeight(id, problem));
       return {kind:'card', id, weight: Number.isFinite(w) ? Math.min(1, Math.max(0, w)) : 1};

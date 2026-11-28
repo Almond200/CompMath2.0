@@ -53,11 +53,15 @@ DB.forEach(function (e, i) {
     if (!Array.isArray(e.hints) || !e.hints.length || e.hints.length > 3) errors.push(at + ": hints must be an array of one to three strings");
     else e.hints.forEach(function (h, k) { if (typeof h !== "string" || !h.trim()) errors.push(at + ": hint " + (k + 1) + " is empty or not a string"); });
   }
-  // `main` names the problem's key idea, and must be one of its own tagged cards.
+  // `main` accepts one card id or a list of distinct ids from the problem's tagged cards.
   if (e.main != null) {
-    if (!CARDS[e.main]) errors.push(at + ": main '" + e.main + "' is not a card");
-    else if ((e.formulas || []).indexOf(e.main) < 0 && (e.trickFormulas || []).indexOf(e.main) < 0)
-      errors.push(at + ": main '" + e.main + "' is not one of the problem's own tagged cards");
+    const mainCards = Array.isArray(e.main) ? e.main : [e.main];
+    if (new Set(mainCards).size !== mainCards.length) errors.push(at + ": duplicate main cards");
+    for (const id of mainCards) {
+      if (typeof id !== "string" || !Object.hasOwn(CARDS, id)) errors.push(at + ": main '" + id + "' is not a card");
+      else if (!(e.formulas || []).includes(id) && !(e.trickFormulas || []).includes(id))
+        errors.push(at + ": main '" + id + "' is not one of the problem's own tagged cards");
+    }
   }
   if (e.d != null && (typeof e.d !== "number" || e.d < 1 || e.d > 10)) errors.push(at + ": d out of range");
   // The subject chip (2.5a) is derived from the tagged cards; an entry may override it with
@@ -139,7 +143,7 @@ DB.forEach(function (e) {
   ["pattern", "method", "formula"].forEach(function (k) { if (has[k]) chain[k]++; });
   if (has.pattern && has.method && has.formula) chain.all++;
   if (e.hints && e.hints.length) withHints++;
-  if (e.main) withMain++;
+  if (Array.isArray(e.main) ? e.main.length : e.main) withMain++;
   else if ((e.formulas || []).length + (e.trickFormulas || []).length >= 4) wantMain++;
 });
 print("chain: pattern " + chain.pattern + " | method " + chain.method + " | formula " + chain.formula + " | complete " + chain.all +
