@@ -107,10 +107,11 @@
 /* Figures (AUTHORING-STANDARD §9): given in the text's colour, auxiliary dashed and muted, the key
    relationship in the book's colour and its partner in the second colour. */
 .cp-fig { margin: 18px 0 20px; text-align: center; }
-.cp-fig svg { width: 100%; max-width: 460px; height: auto; color: var(--text); }
+/* Only the figure's own drawing: KaTeX draws radicals with nested SVGs in captions, which must keep their size. */
+.cp-fig > svg { width: 100%; max-width: 460px; height: auto; color: var(--text); }
 .cp-fig figcaption { font-size: 14px; line-height: 1.55; color: var(--text-dim); margin: 6px auto 0; max-width: 520px; text-align: left; }
 .cp-fig-n { font-weight: 700; color: var(--text); }
-.cp-fig svg text { paint-order: stroke; stroke: var(--bg); stroke-width: 4px; stroke-linejoin: round; }
+.cp-fig > svg text { paint-order: stroke; stroke: var(--bg); stroke-width: 4px; stroke-linejoin: round; }
 .cp-root .cp-fig .fa { stroke: var(--bk-ink); }
 .cp-root .cp-fig .fb { stroke: var(--cp-second); }
 .cp-root .cp-fig .fx { opacity: 0.62; }

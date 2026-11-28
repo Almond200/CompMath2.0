@@ -118,13 +118,15 @@ The arcs: $90^\circ=\angle APB=\tfrac12(\overset{\frown}{AB}+\overset{\frown}{CD
 Let lines $AB$ and $CD$ meet at a point $P$ outside both segments, with $A$ between $P$ and $B$ and $C$ between $P$ and $D$. If $PA\cdot PB=PC\cdot PD$, then $A$, $B$, $C$, $D$ are concyclic.
 :::
 
-The equation says $\dfrac{PA}{PD}=\dfrac{PC}{PB}$, and triangles $PAC$ and $PDB$ share the angle at $P$, so they are similar (SAS), and $\angle PAC=\angle PDB$. The angle $\angle PAC$ is the exterior angle of quadrilateral $ABDC$ at $A$, and $\angle PDB=\angle CDB$ is its interior angle at the opposite vertex $D$. By the exterior-angle test (Section G2.3.3), the quadrilateral is cyclic.
+{{fig:secant-tests}}
+
+The equation says $\dfrac{PA}{PD}=\dfrac{PC}{PB}$, and triangles $PAC$ and $PDB$ share the angle at $P$ ({{ref:fig:secant-tests}}, left), so they are similar (SAS), and $\angle PAC=\angle PDB$. The angle $\angle PAC$ is the exterior angle of quadrilateral $ABDC$ at $A$, and $\angle PDB=\angle CDB$ is its interior angle at the opposite vertex $D$. By the exterior-angle test (Section G2.3.3), the quadrilateral is cyclic.
 
 :::theorem thm-tangent-test | Tangent-length test | tangent-length test
 Let $P$ be a point on line $AB$ outside the segment, with $A$ between $P$ and $B$, and let $T$ be a point not on the line with $PT^2=PA\cdot PB$. Then $PT$ is tangent at $T$ to the circle through $A$, $B$, $T$.
 :::
 
-The equation says $\dfrac{PT}{PA}=\dfrac{PB}{PT}$, and triangles $PTA$ and $PBT$ share the angle at $P$, so they are similar and $\angle PTA=\angle PBT=\angle ABT$. That is the angle between line $PT$ and chord $TA$, equal to the inscribed angle $\angle ABT$ on the other side, so $PT$ is tangent by the {{ref:thm-tc-converse}}.
+The equation says $\dfrac{PT}{PA}=\dfrac{PB}{PT}$, and triangles $PTA$ and $PBT$ share the angle at $P$ ({{ref:fig:secant-tests}}, right), so they are similar and $\angle PTA=\angle PBT=\angle ABT$. That is the angle between line $PT$ and chord $TA$, equal to the inscribed angle $\angle ABT$ on the other side, so $PT$ is tangent by the {{ref:thm-tc-converse}}.
 
 ### One statement with signs
 
@@ -224,8 +226,8 @@ __The angles.__ Arc $MA=40^\circ$ gives the central angle $\angle MCA=40^\circ$,
     },
     "pp-equilateral": {
       kind: "practice", proof: true,
-      problem: String.raw`$P$ is a point inside equilateral triangle $ABC$ with $\angle BPC=120^\circ$, and $O$ is the center of the triangle. Prove that $B$, $P$, $O$, $C$ are concyclic.`,
-      solution: String.raw`$O$ is the circumcenter of $ABC$, so $\angle BOC$ is the central angle on arc $BC$, twice the inscribed angle $\angle BAC=60^\circ$: $\angle BOC=120^\circ$. Both $O$ and $P$ are inside the triangle, so they lie on the same side of $BC$ as $A$, and they see $BC$ under the same angle, $120^\circ$. By the equal-angle test, $B$, $P$, $O$, $C$ are concyclic.`
+      problem: String.raw`$O$ is the center of equilateral triangle $ABC$, and $P\ne O$ is a point inside the triangle with $\angle BPC=120^\circ$. Prove that $B$, $P$, $O$, $C$ are concyclic.`,
+      solution: String.raw`$O$ is the circumcenter of $ABC$, so $\angle BOC$ is the central angle on arc $BC$, twice the inscribed angle $\angle BAC=60^\circ$: $\angle BOC=120^\circ$. Both $O$ and $P$ are inside the triangle, so they lie on the same side of $BC$ as $A$, and they see $BC$ under the same angle, $120^\circ$. By the equal-angle test, $B$, $P$, $O$, $C$ are concyclic. (The condition $P\ne O$ makes these four distinct points; for $P=O$ there are only three, which always lie on a circle.)`
     },
     "c-limit": {
       kind: "checkpoint",

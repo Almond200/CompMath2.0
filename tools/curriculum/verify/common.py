@@ -23,7 +23,7 @@ def _items(chapter_key):
     js = subprocess.run(["node", "-e", f"""
 global.window = {{}}; require({json.dumps(rel)});
 const c = window.MATH_CURRICULUM[{json.dumps(chapter_key)}];
-const out = {{}}; for (const [id, it] of Object.entries(c.items)) out[id] = {{ kind: it.kind, choices: !!it.choices, proof: !!it.proof, answer: it.answer || null, slug: it.slug || null }};
+const out = {{}}; for (const [id, it] of Object.entries(c.items)) out[id] = {{ kind: it.kind, choices: !!it.choices, proof: !!it.proof, answer: it.answer || null, slug: it.slug || null, variable: it.variable || null }};
 console.log(JSON.stringify(out));"""], cwd=ROOT, capture_output=True, text=True, check=True)
     return json.loads(js.stdout)
 
@@ -38,11 +38,12 @@ def live_keys():
     return keys
 
 def _same_all(pairs):
-    """[(a, b)] -> [bool], using the app's own exact comparison, in one node process."""
+    """[(a, b) or (a, b, variable)] -> [bool], using the app's own comparison in one node process: exact values,
+    or for an answer in a variable, agreement at sample points (LearnAnswer.sameExpression)."""
     if not pairs: return []
     js = subprocess.run(["node", "-e", "const A=require('./js/learn-answer.js');const P=JSON.parse(process.argv[1]);"
-                         "process.stdout.write(JSON.stringify(P.map(([a,b])=>{try{return A.same(a,b)}catch(e){return false}})))",
-                         json.dumps([[str(a), str(b)] for a, b in pairs])], cwd=ROOT, capture_output=True, text=True, check=True)
+                         "process.stdout.write(JSON.stringify(P.map(([a,b,v])=>{try{return v?A.sameExpression(a,b,v):A.same(a,b)}catch(e){return false}})))",
+                         json.dumps([[str(p_[0]), str(p_[1])] + ([p_[2]] if len(p_) > 2 and p_[2] else []) for p_ in pairs])], cwd=ROOT, capture_output=True, text=True, check=True)
     return json.loads(js.stdout)
 
 def num(v):
@@ -52,7 +53,8 @@ def num(v):
 def finish(chapter_key, V, LETTER=None, KNOWN_KEY_ISSUES=None):
     LETTER = LETTER or {}; KNOWN_KEY_ISSUES = KNOWN_KEY_ISSUES or {}
     items, keys, errors = _items(chapter_key), live_keys(), []
-    checks = []   # (kind, item id, a, b)
+    checks = []   # (kind, item id, a, b, variable)
+    vstr = lambda iid, it: str(V[iid]).replace("**", "^") if it.get("variable") else num(V[iid])
     for iid, it in items.items():
         if it["kind"] == "example" or it["proof"]: continue
         if not it["answer"]: errors.append(f"{iid}: no answer"); continue
@@ -61,7 +63,7 @@ def finish(chapter_key, V, LETTER=None, KNOWN_KEY_ISSUES=None):
             want = V[iid] if isinstance(V[iid], str) else LETTER.get(it["slug"], (None,))[0]
             if it["answer"] != want: errors.append(f"{iid}: chapter letter {it['answer']} != verified {want}")
         else:
-            checks.append(("chapter", iid, it["answer"], num(V[iid])))
+            checks.append(("chapter", iid, it["answer"], vstr(iid, it), it.get("variable")))
         slug = it["slug"]
         if not slug: continue
         live = keys.get(slug)
@@ -76,14 +78,14 @@ def finish(chapter_key, V, LETTER=None, KNOWN_KEY_ISSUES=None):
         elif re.fullmatch(r"[A-E]", it["answer"]):
             if live != it["answer"]: errors.append(f"{iid}: live key {live} != chapter letter {it['answer']}")
         else:
-            for k in (live if isinstance(live, list) else [live]): checks.append(("live", iid, k, num(V[iid])))
-    res = _same_all([(a, b) for _, _, a, b in checks])
+            for k in (live if isinstance(live, list) else [live]): checks.append(("live", iid, k, vstr(iid, it), it.get("variable")))
+    res = _same_all([(a, b, v) for _, _, a, b, v in checks])
     live_ok = {}
-    for (kind, iid, a, b), ok in zip(checks, res):
+    for (kind, iid, a, b, v), ok in zip(checks, res):
         if kind == "chapter" and not ok: errors.append(f"{iid}: chapter answer {a} != verified {b}")
         if kind == "live": live_ok[iid] = live_ok.get(iid, False) or ok
     for iid, ok in live_ok.items():
-        if not ok: errors.append(f"{iid}: no live key for {items[iid]['slug']} equals the verified value {num(V[iid])}")
+        if not ok: errors.append(f"{iid}: no live key for {items[iid]['slug']} equals the verified value {vstr(iid, items[iid])}")
     for e in errors: print("ERROR:", e)
     answered = sum(1 for i in items.values() if i["answer"])
     print(f"{chapter_key}: {len(V)} values verified; {answered} answered items; {'failed' if errors else 'passed'}")

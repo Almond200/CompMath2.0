@@ -2,8 +2,25 @@
 
 **2026-11-28**
 
+- **New curriculum: A2.8 Composite and Inverse Functions.** Batch 2's first chapter (preview `#/preview/algebra-2/a2.8`).
+  - **Content:** composites and their domains, associativity, one-to-one composites, cycles of iterates; inverses, the horizontal line test, restricted branches; the reflection property, reversing composites, self-inverse fractions, inverse values without formulas, and why an increasing function meets its inverse only on $y=x$. It has 10 Examples, 8 Checkpoints, 21 Practice Problems, 14 Review Problems and 6 Challenge Problems, with 3 graph figures.
+  - **Verification:** `verify/a2_08.py` recomputes 47 values.
+  - **Phase 1 pilot problems kept:** the five verified pilot problems of the earlier draft packet are placed.
+  - **Expression answers:** answers such as $(3x+1)/(4x+1)$ are now graded by value at sample points (`LearnAnswer.sameExpression`, new; the live books' comparison is unchanged), with a browser regression.
+
+- **New curriculum: batch 2 planned.** A2.8, C2.5, N2.1 and A3.3, one chapter per subject, each adapted to its subject rather than following the geometry shape (`curriculum/batches/B2-four-subjects.md`). The figure library gains `curve` for function graphs.
+- **Review next steps.** Tailored advice for the ten anchor problems now leads the Next steps list ("Key idea", "Initial recommendations based on your selections"), shown once when it repeats a general resource; the untimed retry is a text link that makes a fresh one-problem set (Codex PRs #489, #490).
+
+- **Batch 1 review fixes.** The owner's sample of G2.3–G2.6 flagged five issues, all fixed (AUDITS.md, "Batch 1 review fixes"):
+  - **G2.3.3:** the equal-angle test is reproved through the midpoint of $AB$.
+  - **G2.4:** a proof problem now excludes $P=O$.
+  - **G2.5:** 2011 AMC 12A 24 moves to G2.7 and 2001 AIME I 13 replaces it, so Bretschneider's formula is pure enrichment; the G2.7.8 specification records its proof.
+  - **Figures:** five added, so every synthetic proof has one, and AUTHORING-STANDARD §9 now requires this.
+  - **Captions:** square-root signs no longer disappear from figure captions (a stylesheet rule resized KaTeX's SVGs); the browser check now catches it.
+- **Mistake reviews for the anchor problems.** After a learner marks a mistake on one of the ten difficulty anchors, review shows an insight and a next step (practice for the first move, a tailored check, or an untimed retry); guidance lives in `js/data/problems/review-guidance.js` (Codex PR #488).
+
 - **Independent difficulty anchors.** Six provisional levels (800 to 2800 Elo) are each fixed by worked problems placed without their existing ratings, recorded with solutions and uncertainty ranges in `tools/data/initial-rating-anchors.json`; Practice and Arena keep their ratings until calibration (Codex PR #486).
-- **G2.3 to G2.5 merged into `main`** by the owner (PRs #483, #485); they stay on the preview route, out of Learn.
+- **Batch 1 merged into `main`** by the owner: G2.3 to G2.5 (PRs #483, #485) and G2.6 (PR #487). The chapters stay on the preview route, out of Learn.
 
 - **New curriculum: G2.6 Equations of Straight Lines and Circles.** Batch 1's last chapter (preview `#/preview/geometry-2/g2.6`).
   - **Content:** line forms and the general-form tests; the point–line distance (proved by the altitude of a right triangle) and reflection formulas; circles in standard and general form; the power as a number $S(P)$; line–circle and circle–circle positions, chords and the common chord; loci, including the chord-midpoint circle; extremes from distances, slopes and tangent lines (no calculus); common tangent lengths derived once, and three tangent circles. It has 12 Examples, 11 Checkpoints, 25 Practice Problems, 12 Review Problems and 6 Challenge Problems, with 4 new figures.
