@@ -4099,6 +4099,9 @@ body[data-space="practice"] .practice-panel-intro { margin: 6px 0 12px; font-siz
 .review-mistake summary { cursor: pointer; font-weight: 650; }
 .review-mistake summary span { margin-inline-start: 8px; color: var(--text-dim); font-size: .88em; font-weight: 500; }
 .review-mistake > p { margin: 10px 0; color: var(--text-dim); }
+.review-follow-ups fieldset { border: 0; padding: 0; margin: 12px 0; }
+.review-follow-ups legend { font-weight: 600; }
+.review-follow-ups label { display: block; padding: 3px 0; cursor: pointer; }
 .review-mistake-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 8px; }
 .review-mistake-options button {
   padding: 9px 12px; border: 1px solid var(--border); border-radius: 8px; cursor: pointer;

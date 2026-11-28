@@ -4738,11 +4738,11 @@
         <section class="set-panel">
           <h3 class="set-panel-title">Practice</h3>
           ${settingRow("Mock contests in Arena recommendations", state.mockStudy === "on"
-            ? "On: the mock contests you finish, and the mistakes you mark in their review, add to Arena's study recommendations alongside your Arena results. You can turn this off at any time; Arena's recommendations then come only from your Arena results again."
-            : "Off: Practice stays separate. Your mock contests and the mistakes you mark in them don't affect Arena's study recommendations, which come only from your Arena results.", "mockStudy", state.mockStudy, [["off", "Off"], ["on", "On"]])}
+            ? "Arena uses your finished mock contests, mistake reasons and follow-up answers to recommend skills to study."
+            : "Your mock contest results and review answers stay in Practice.", "mockStudy", state.mockStudy, [["off", "Off"], ["on", "On"]])}
           ${settingRow("Practice sets in Arena recommendations", state.setStudy === "on"
-            ? "On: the card and topic Practice sets you finish, and the mistakes you mark in their review, add to Arena's study recommendations alongside your Arena results. You can turn this off at any time; Arena's recommendations then come only from your Arena results again."
-            : "Off: Practice stays separate. Your card and topic Practice sets and the mistakes you mark in them don't affect Arena's study recommendations, which come only from your Arena results.", "setStudy", state.setStudy, [["off", "Off"], ["on", "On"]])}
+            ? "Arena uses your finished card and topic Practice sets, mistake reasons and follow-up answers to recommend skills to study."
+            : "Your card and topic Practice set results and review answers stay in Practice.", "setStudy", state.setStudy, [["off", "Off"], ["on", "On"]])}
           ${settingRow("Strategy", "On a problem's page, the strategy and the cards it uses. Click to show keeps them closed until you press Show, so you can try the problem first; Shown opens them at once. Either way, Show and Hide beside the heading open and close them.<br><button type='button' class='strategy-reset' data-reset-strategies>Reset opened strategies</button> Closes strategies you previously opened on problem pages.", "strategy", state.strategy, [["show", "Shown"], ["click", "Click to show"]], "problem")}
         </section>
         <section class="set-panel">
@@ -6349,13 +6349,27 @@
       ${window.MATH_REVIEW_GUIDANCE?.[p.slug] ? '<div data-review-guidance hidden></div>' : ""}
       ${sections.map(([label, links]) => `<div class="review-resource-group"><h5>${label}</h5>${resourceList(links)}</div>`).join("")}</div>`;
   }
-  function reviewGuidanceHtml(problem, guide, reasons) {
+  const FOLLOW_UP_PROMPTS = {
+    concept: "Which concepts or formulas would you like to review?",
+    starting: "What did you try before getting stuck?",
+    recognition: "Which step was hardest to choose?",
+    carelessness: "Where do you think the slip happened?",
+    timing: "Which step took the most time?",
+    unsure: "Is there a step you would like to revisit?"
+  };
+  function reviewGuidanceHtml(problem, guide, reasons, answers) {
     if (!reasons.length) return "";
     const items = [];
-    if (reasons.includes("concept")) {
+    for (const {card, tip} of guide.steps) {
+      const reported = reasons.filter(reason => answers[reason]?.includes(card));
+      if (!reported.length) continue;
+      const link = reported.includes("concept") ? cardTextLink(card) : cardPracticeLink(card, "Practice " + BY_ID[card].formula.name);
+      items.push(escapeAttr(tip) + " " + link);
+    }
+    if (reasons.includes("concept") && !answers.concept?.length) {
       items.push("Review the main idea · " + inlineStudyLinks(problem.mainCards.map(cardTextLink)));
     }
-    if (reasons.includes("starting") || reasons.includes("recognition")) {
+    if ((reasons.includes("starting") || reasons.includes("recognition")) && !answers.starting?.length && !answers.recognition?.length) {
       if (guide.practiceChoices) {
         const choices = guide.practiceChoices.map(([card, label]) => cardPracticeLink(card, label));
         items.push("Choose a skill to practice · " + inlineStudyLinks(choices));
@@ -6363,7 +6377,7 @@
         items.push(cardPracticeLink(guide.practiceCard, "Practice " + BY_ID[guide.practiceCard].formula.name));
       }
     }
-    if (reasons.includes("carelessness")) items.push(escapeAttr(guide.check));
+    if (reasons.includes("carelessness") && !answers.carelessness?.length) items.push(escapeAttr(guide.check));
     if (reasons.includes("timing")) {
       items.push(`<a href="#/practice/retry/${problem.slug}">Try this problem again untimed</a>`);
     }
@@ -6383,18 +6397,54 @@
     const problem = PROBLEM_BY_SLUG[slug];
     const nextSteps = panel.querySelector(".review-next");
     const guidance = nextSteps?.querySelector("[data-review-guidance]");
-    let displayedReasons;
-    let reasons = initial || [], busy = initial === undefined;
+    let answers = initial?.followUps || {};
+    let reasons = initial?.mistakes || [], busy = initial === undefined;
+    let followUps;
+    if (guide?.steps) {
+      followUps = document.createElement("section");
+      followUps.className = "review-follow-ups";
+      followUps.innerHTML = "<h4>Follow-up questions</h4><p>Select any that fit to refine your recommendations.</p>" +
+        buttons.map(button => {
+          const reason = button.dataset.mistakeReason;
+          const options = guide.steps.map(({card, step, attempt}) => {
+            const label = reason === "concept" ? mathHtml(BY_ID[card].formula.name) : escapeAttr(reason === "starting" ? attempt : step);
+            return `<label><input type="checkbox" data-skill="${card}"> ${label}</label>`;
+          }).join("");
+          return `<fieldset data-follow-reason="${reason}"><legend>${FOLLOW_UP_PROMPTS[reason]}</legend>${options}</fieldset>`;
+        }).join("");
+      clear.after(followUps);
+      followUps.addEventListener("change", event => {
+        const input = event.target.closest("input[data-skill]");
+        if (!input || busy) return;
+        const reason = input.closest("fieldset").dataset.followReason;
+        const selected = [...(answers[reason] || [])].filter(id => id !== input.dataset.skill);
+        if (input.checked) selected.push(input.dataset.skill);
+        saveSelection(reasons, {...answers, [reason]:selected});
+      });
+    }
+    let displayedReasons, displayedAnswers;
     const update = () => {
       for (const button of buttons) {
         button.setAttribute("aria-pressed", String(reasons.includes(button.dataset.mistakeReason)));
         button.setAttribute("aria-disabled", String(busy));
       }
       selection.textContent = reasons.length ? `${reasons.length} selected` : "Optional";
-      if (guidance && reasons !== displayedReasons) {
+      if (followUps) {
+        followUps.hidden = !reasons.length;
+        for (const field of followUps.querySelectorAll("fieldset")) {
+          const reason = field.dataset.followReason;
+          field.hidden = !reasons.includes(reason);
+          for (const input of field.querySelectorAll("input")) {
+            input.checked = !!answers[reason]?.includes(input.dataset.skill);
+            input.disabled = busy;
+          }
+        }
+      }
+      if (guidance && (reasons !== displayedReasons || answers !== displayedAnswers)) {
+        displayedAnswers = answers;
         displayedReasons = reasons;
         guidance.hidden = !reasons.length;
-        guidance.innerHTML = reviewGuidanceHtml(problem, guide, reasons);
+        guidance.innerHTML = reviewGuidanceHtml(problem, guide, reasons, answers);
         renderMath(guidance);
         const recommended = new Set([...guidance.querySelectorAll("a")].map(link => link.href));
         for (const group of nextSteps.querySelectorAll(".review-resource-group")) {
@@ -6408,20 +6458,23 @@
     };
     update();
     if (busy) {
-      activity.mistakesFor(source, setId).then(marks => {
+      activity.reviewMarksFor(source, setId).then(marks => {
         if (!details.isConnected) return;
-        reasons = marks.get(slug) || [];
+        reasons = marks.get(slug)?.mistakes || [];
+        answers = marks.get(slug)?.followUps || {};
         busy = false;
         update();
       }).catch(() => { status.textContent = "Couldn’t load your saved mistake reasons."; });
     }
-    async function saveSelection(selected) {
+    async function saveSelection(selected, responses = answers) {
       if (busy) return;
       busy = true;
       status.textContent = "";
       update();
       try {
-        await activity.saveMistakes(source, setId, slug, selected);
+        const kept = Object.fromEntries(Object.entries(responses).filter(([reason, ids]) => selected.includes(reason) && ids.length));
+        await activity.saveMistakes(source, setId, slug, selected, kept);
+        answers = kept;
         reasons = selected;
         if (!reasons.length && document.activeElement === clear) {
           details.querySelector("summary").focus({preventScroll:true});
