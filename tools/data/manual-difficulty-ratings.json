@@ -25719,8 +25719,8 @@
       "Convert a reciprocal constraint to a cotangent addition identity and maximize a bounded trigonometric quadratic with an admissible equality point. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2018 PUMaC Division A Algebra, Problem 7": [
-      3270,
-      "Solve a convolution recurrence through a square-root generating function and compute the exact two-adic denominator of its coefficient. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      3060,
+      "Placed just above 2019 HMMT February Algebra and Number Theory Problem 8 (2950), which also extracts a square-root generating series from a convolution. This problem additionally requires the factorial two-adic valuation."
     ],
     "2018 PUMaC Division A Algebra, Problem 8": [
       3500,
@@ -25787,8 +25787,8 @@
       "Separate a rotating variable-hop walk into valuation layers and sum their short direction cycles across a very large sparse power prefix. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2018 PUMaC Division A Combinatorics, Problem 8": [
-      3650,
-      "Classify exposed faces of a four-dimensional permutohedron by weak coordinate orders and count its two-dimensional faces; no specific higher-dimensional-polytope node exists. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      3370,
+      "Placed near 2019 HMMT February Algebra and Number Theory Problem 9 (3330). The maximizing functional and ordered-partition count require a comparable structural reduction over a high-dimensional configuration."
     ],
     "2018 PUMaC Division B Combinatorics, Problem 1": [
       1100,
@@ -40047,8 +40047,8 @@
       "Reviewed against the printed paper. Pair nonzero y coordinates. Count the distinct roots of the resulting cubic by incidence, including the triple root."
     ],
     "2017 PUMaC Division A Number Theory, Problem 8": [
-      1730,
-      "Reviewed against the printed paper. Expand the gcd as a totient divisor sum, then show one window attains all of its floor lower bounds."
+      2630,
+      "Recalibrated near 2022 SMT Discrete Problem 7 (2700). Both use the totient divisor identity. Here, simultaneously attaining the floor lower bounds replaces the independent-prime probability argument."
     ],
     "2017 PUMaC Division B Number Theory, Problem 1": [
       970,
@@ -40463,8 +40463,8 @@
       "Reviewed against the printed paper. Root closure under two squaring maps forces primitive cube roots with equal multiplicity. The divisor condition fixes the degree."
     ],
     "2016 PUMaC Division A Algebra, Problem 8": [
-      2240,
-      "Reviewed against the printed paper. Combine the series at reciprocal arguments. Unique removal of powers of two and three reduces the result to a geometric series."
+      2850,
+      "Recalibrated against 2008 HMMT February Algebra Problem 7 (2600) and 2026 AIME II Problem 9 (2920). Reciprocal subtraction and geometric expansion still require the unique 2-adic and 3-adic factorization of each exponent."
     ],
     "2016 PUMaC Division B Algebra, Problem 1": [
       800,
@@ -40527,8 +40527,8 @@
       "Condition hourly random train times on an hour with no arrival, accounting for the changed arrival-phase distribution before comparing the two waiting expectations. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2016 PUMaC Division A Combinatorics, Problem 8": [
-      2090,
-      "Reviewed against the printed paper. Positive weight differences are equivalent to componentwise dominance in cumulative medal totals. Count the two ordered rows of cumulative totals."
+      2890,
+      "Recalibrated against 2009 HMMT February Combinatorics Problem 9 (3000) and 2017 AIME II Problem 9 (2990). The ordered cumulative medal totals encode dominance; counting comparable triples is a constrained lattice enumeration."
     ],
     "2016 PUMaC Division B Combinatorics, Problem 1": [
       880,
@@ -40559,8 +40559,8 @@
       "Index consecutive first appearances by the number of types already seen and sum their adjacency indicators through the finite discovery process. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2016 PUMaC Division B Combinatorics, Problem 8": [
-      2090,
-      "Reviewed against the printed paper. Positive weight differences are equivalent to componentwise dominance in cumulative medal totals. Count the two ordered rows of cumulative totals."
+      2890,
+      "Shared with 2016 PUMaC Division A Combinatorics Problem 8. The dominance argument and constrained enumeration are comparable to 2009 HMMT February Combinatorics Problem 9 (3000) and 2017 AIME II Problem 9 (2990)."
     ],
     "2016 PUMaC Division A Geometry, Problem 1": [
       1350,
@@ -40815,8 +40815,8 @@
       "Reviewed against the printed paper. Two layers are permutation matrices and the third has four cells. Classify the two permutations by their overlap."
     ],
     "2015 PUMaC Division B Combinatorics, Problem 8": [
-      1930,
-      "Reviewed against the printed paper. Use row masks with no adjacent bits and count mutually compatible transitions by the number of occupied cells."
+      2710,
+      "Recalibrated against 2025 AIME II Problem 3 (2440) and 2023 AIME II Problem 10 (2920). The one-king-per-block reduction still needs monotonicity and inclusion-exclusion to remove diagonal collisions."
     ],
     "2015 PUMaC Division A Geometry, Problem 1": [
       1020,

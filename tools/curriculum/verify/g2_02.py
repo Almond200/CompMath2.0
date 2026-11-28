@@ -17,9 +17,6 @@ ROOT = Path(__file__).resolve().parents[3]
 x, y, e, s, k, r, t = sp.symbols("x y e s k r t", real=True)
 V = {}   # item id -> verified value (sympy), or a letter for a symbolic multiple-choice answer
 LETTER = {}   # contest slug -> (letter, value) for multiple-choice problems answered by letter
-# A live key that disagrees with an independent computation is reported, not trusted (the
-# chapter uses the verified value). Reported to the owner on 2026-11-28; the database is Codex's.
-KNOWN_KEY_ISSUES = {"2026-hmmt-february-geometry-4": "stored 7/(3sqrt(3)) = 1.347...; the configuration gives 7/sqrt(3) = 4.041... (TA = TX = TY checked by coordinates)"}
 def pos_roots(expr, var):
     return sorted(z for z in sp.solve(expr, var) if z.is_real and z > 0)
 
@@ -305,9 +302,7 @@ for iid, it in items.items():
 for iid, it in items.items():
     if it["slug"]:
         live = keys.get(it["slug"])
-        if it["slug"] in KNOWN_KEY_ISSUES:
-            print(f"KEY ISSUE ({iid}, {it['slug']}): {KNOWN_KEY_ISSUES[it['slug']]}; live key {live!r}")
-        elif it["slug"] in LETTER:
+        if it["slug"] in LETTER:
             letter, val = LETTER[it["slug"]]
             if live != letter: errors.append(f"{iid}: live key {live} != {letter}")
             if iid in V and not isinstance(V[iid], str) and sp.simplify(sp.nsimplify(V[iid]) - val) != 0: errors.append(f"{iid}: verified value disagrees with choice {letter}")

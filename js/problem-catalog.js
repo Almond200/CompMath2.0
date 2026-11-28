@@ -12,12 +12,13 @@
     const typesByTags = new Map(), subjectsByTags = new Map();
     const problems = data.rows.map(row => {
       const [paper, num, source, elo, ratingSource, cards, topics, written,
-        extraCards = 0, offTree = 0, mainCard = 0, manualTypes = 0, manualSubjects = 0] = row;
+        extraCards = 0, offTree = 0, main = 0, manualTypes = 0, manualSubjects = 0] = row;
       const [family, year, cname] = data.papers[paper];
       const fam = data.families[family], ref = `${year} ${cname}, Problem ${num}`;
       const archiveName = fam === "CMM" ? cname.replace(/^CMM\b/, "CHMMC") : cname;
       const slug = `${year} ${archiveName} ${num}`.toLowerCase().replace(/[^a-z0-9]+/g, "-");
       const formulas = data.tags[cards], tree = data.tags[topics], trickFormulas = data.tags[extraCards];
+      const mainCards = Array.isArray(main) ? main : main ? [main] : [];
       const [paperUrl, solutionUrl, solKind, sourceMirror, solAops, urlLabel] = data.links[source];
       const wiki = paperUrl === true || solutionUrl === true
         ? `https://artofproblemsolving.com/wiki/index.php/${year}_${cname.replace(/^Spring /, "").replace(/\s+/g, "_")}_Problems/Problem_${num}`
@@ -29,7 +30,7 @@
       const problem = {
         ref, slug, year, cname, fam, num, url, solUrl, solKind, sourceMirror, solAops, urlLabel,
         elo, eloSource: data.sourcesOfRating[ratingSource], tree, offtree: offTree || "",
-        formulas, trickFormulas, main: mainCard || "", hasStrategy: !!written,
+        formulas, trickFormulas, mainCards, hasStrategy: !!written,
         types: typesByTags.get(typesKey), subjects: subjectsByTags.get(subjectKey),
         identity: canonicalId(data, slug), untagged: !formulas.length,
         get strategy() { return root.MATH_PROBLEM_SOLUTIONS?.[slug]?.[0] || ""; },
