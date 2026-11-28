@@ -1,0 +1,689 @@
+// New curriculum, Algebra III, Chapter A3.3: Advanced Polynomial Structure and Root Problems
+// (algebra-3/A3.3). Written to curriculum/AUTHORING-STANDARD.md from curriculum/packets/A3.3.md
+// (batch plan: curriculum/batches/B2-four-subjects.md). Markup as in geometry-2/g2.02.js.
+// Every number is checked by tools/curriculum/verify/a3_03.py (sympy, exact or high-precision); figures by figures/a3_03.py.
+window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
+window.MATH_CURRICULUM["algebra-3/A3.3"] = {
+  title: "Advanced Polynomial Structure and Root Problems",
+  opening: {
+    body: String.raw`{{item:c-open}}
+
+The three roots of $x^3-x+1$ are not nice numbers: one is real, about $-1.32$, and the other two are complex. Yet a question such as
+$$\frac1{a+1}+\frac1{b+1}+\frac1{c+1}=\;?$$
+has an exact answer, $-2$, which a contest expects in a few lines. The roots are never found. What is used instead is the polynomial's __structure__: its coefficients, the values it takes at chosen points, its degree, and the polynomials it divides.
+
+This chapter is about extracting information that way, and about choosing which structure to use. In Volume II each section taught one tool and its problems used that tool. Here the sections still introduce tools, but the problems are not labelled: the first step of every solution is to decide what kind of question it is. Is the requested quantity symmetric in the roots? Is the polynomial pinned down by its values? Is the question really about a remainder? Is a degree count enough?
+
+### What you need
+
+- Vieta's formulas for any degree; power sums and Newton sums for a first look; integer and rational roots; interpolation from values (A2.13).
+- Complex numbers, conjugate pairs and roots of unity (A2.20).
+- The factor and remainder theorems; polynomial division (A1.10, A2.13).
+- Substitution and symmetric systems (A3.1, A3.2).`
+  },
+  sections: {
+    "A3.3.1": {
+      body: String.raw`Two ideas turn questions about unknown roots into questions about known coefficients.
+
+__Transform the roots.__ If a quantity is a sum or product over the roots of the same expression $g(r)$, find the polynomial whose roots are the numbers $g(r)$; the quantity is then a coefficient.
+
+:::theorem thm-transform | Polynomials with transformed roots | root transformations
+Let $P(x)=\prod_{i=1}^n(x-r_i)$. Then
+- $P(x-h)$ has roots $r_i+h$;
+- $x^nP(1/x)$ has roots $\frac1{r_i}$ (when every $r_i\ne0$);
+- $(-1)^nP(\sqrt x)P(-\sqrt x)$ is a polynomial in $x$ with roots $r_i^2$;
+- more generally, if $r=h(y)$ can be solved for as $y=g(r)$, substituting $x=h(y)$ into $P(x)=0$ and clearing denominators gives an equation whose roots are the $g(r_i)$.
+:::
+
+Each part is a substitution: $y$ is a root of the new polynomial exactly when the corresponding $x$ is a root of $P$. For the squares, $P(\sqrt x)P(-\sqrt x)=\prod(\sqrt x-r_i)(-\sqrt x-r_i)=\prod(r_i^2-x)$, which is $(-1)^n\prod(x-r_i^2)$; it is a polynomial in $x$ because it is unchanged when $\sqrt x$ is replaced by $-\sqrt x$.
+
+{{item:ex-hmmt09}}
+
+__Power sums obey a recurrence.__ Each root satisfies the polynomial equation, so its powers satisfy a linear recurrence; adding over the roots gives one for the power sums $p_k=\sum r_i^k$.
+
+:::theorem thm-newton | Newton's identities | power-sum recurrence
+Let $P(x)=x^n+c_1x^{n-1}+\dots+c_n$ have roots $r_1,\dots,r_n$, and let $p_k=r_1^k+\dots+r_n^k$ (so $p_0=n$). Then for $k\ge n$,
+$$p_k+c_1p_{k-1}+c_2p_{k-2}+\dots+c_np_{k-n}=0,$$
+and for $1\le k\le n$, $\;p_k+c_1p_{k-1}+\dots+c_{k-1}p_1+kc_k=0$.
+:::
+
+For $k\ge n$: multiply $P(r_i)=0$ by $r_i^{k-n}$ and add over $i$. For $k<n$ the identity is proved from Vieta's formulas by expanding $c_1p_{k-1}$ and so on; for a cubic the cases are $p_1=-c_1$, $p_2=c_1^2-2c_2$, $p_3=-c_1p_2-c_2p_1-3c_3$, which can be checked directly. The usual slip is to use the $k\ge n$ form below its range: for $k<n$ the last term is $kc_k$, not $c_kp_0=nc_k$. For a cubic the two agree at $k=3$, which hides the difference; for a quartic, $p_3=-c_1p_2-c_2p_1-3c_3$, not $-4c_3$.
+
+{{item:ex-aime96}}
+
+### When structure is not enough
+
+Vieta's formulas give the __symmetric__ functions of the roots: those unchanged by every permutation of them. Before using them, check that the requested quantity is one.
+
+{{item:c-contrast}}
+
+### Practice
+
+{{item:p-amc21}}
+
+{{item:p-smt11}}
+
+{{item:p-hmmt03}}
+
+{{item:p-amc19}}
+
+{{item:p-amc24}}`
+    },
+    "A3.3.2": {
+      body: String.raw`A root $r$ of $P$ has __multiplicity__ $m$ if $(x-r)^m$ divides $P$ but $(x-r)^{m+1}$ does not. Repeated roots are where the graph touches the axis instead of crossing it ({{ref:fig:touch}}), and they are where the number of distinct roots changes as a parameter moves.
+
+{{fig:touch}}
+
+:::theorem thm-double | Detecting a repeated root | double root by comparing coefficients
+$r$ is a root of multiplicity at least $2$ of $P$ exactly when $P(x)=(x-r)^2S(x)$ for a polynomial $S$. Equivalently, writing $P(x)=(x-r)Q(x)$, both $P(r)=0$ and $Q(r)=0$.
+:::
+
+The equivalence is the factor theorem applied twice. In practice the cleanest route is to write $P=(x-r)^2S$ with unknown $r$ and unknown coefficients of $S$, and compare coefficients. (Students who know derivatives may use $P(r)=P'(r)=0$, which says the same thing, since $P'(r)=Q(r)$; nothing here needs it.)
+
+{{item:ex-cmimc20}}
+
+{{item:c-mult}}
+
+### Maxima of polynomials
+
+If a polynomial reaches its largest value $M$ at $x=a$, then $P(x)-M\le0$ near $a$ with equality at $a$, so $a$ is a root of $P-M$ of even multiplicity.
+
+{{item:ex-smt12}}
+
+### Practice
+
+{{item:p-ahsme80}}
+
+{{item:p-own-k}}`
+    },
+    "A3.3.3": {
+      body: String.raw`A polynomial of degree at most $n$ is pinned down by its values at $n+1$ points. Two consequences carry most problems: an unknown polynomial can be rebuilt from values, and the difference of two candidates is a polynomial with many known roots.
+
+:::theorem thm-interp | Interpolation | Lagrange interpolation
+Given distinct $x_0,\dots,x_n$ and any $y_0,\dots,y_n$, there is exactly one polynomial $P$ of degree at most $n$ with $P(x_i)=y_i$ for every $i$, namely
+$$P(x)=\sum_{i=0}^ny_i\prod_{j\ne i}\frac{x-x_j}{x_i-x_j}.$$
+:::
+
+Each product is $1$ at $x_i$ and $0$ at the other nodes, so the sum takes the right values. If $P$ and $\tilde P$ both work, $P-\tilde P$ has degree at most $n$ and $n+1$ roots, so it is the zero polynomial.
+
+In contests the formula is rarely evaluated. The useful move is the second half of the proof: __build a polynomial that vanishes at the nodes__. If $P(m)=y_m$ for many $m$ and the $y_m$ follow a pattern $g(m)$, look at $Q(x)=P(x)-g(x)$ or a variant that is a polynomial, write $Q$ as a constant times $\prod(x-m)$, and find the constant from one more fact.
+
+{{item:ex-duke10}}
+
+### Finite differences
+
+For equally spaced arguments, take differences: $\Delta f(n)=f(n+1)-f(n)$.
+
+:::theorem thm-diff | Differences of a polynomial | finite differences
+If $f$ is a polynomial of degree $d$ with leading coefficient $a$, then $\Delta f$ has degree $d-1$ and leading coefficient $da$. So the $d$-th differences of $f$ are the constant $d!\,a$, and higher differences are $0$.
+:::
+
+$\Delta x^d=(x+1)^d-x^d=dx^{d-1}+\dots$ by the binomial theorem, and lower-degree terms of $f$ contribute only lower degrees. Repeat $d$ times.
+
+{{item:c-diff}}
+
+{{item:ex-aime89}}
+
+### Practice
+
+{{item:p-amc14}}
+
+{{item:p-lehigh08}}
+
+{{item:p-bmt18}}`
+    },
+    "A3.3.4": {
+      body: String.raw`Polynomials can be reduced modulo a polynomial just as integers are reduced modulo an integer: $A\equiv B\pmod D$ means $D$ divides $A-B$. Every $A$ is congruent to exactly one remainder of degree less than $\deg D$.
+
+:::theorem thm-rem | Remainders from roots | remainder theorem, general form
+If $D$ has distinct roots $d_1,\dots,d_k$, the remainder of $A$ on division by $D$ is the unique polynomial $R$ of degree less than $k$ with $R(d_i)=A(d_i)$ for every $i$. In particular $D$ divides $A$ exactly when $A(d_i)=0$ for every $i$.
+:::
+
+$A=DQ+R$ gives $A(d_i)=R(d_i)$, and $R$ is then determined by {{ref:thm-interp}}. When $D$ has a repeated root this is not enough: $(x-1)^2$ does not divide $x^2-1$, although both vanish at $1$. A repeated factor needs the repeated-root test of {{ref:thm-double}}.
+
+Two ways to compute remainders follow:
+
+- __Evaluate at the roots__ of the divisor, even complex ones. For $x^2+x+1$ the roots are the primitive cube roots of unity $\omega$, with $\omega^3=1$.
+- __Reduce powers directly__ using the divisor as a rule: modulo $x^2+x+1$, $x^3\equiv1$; modulo $x^2-x-1$, $x^2\equiv x+1$.
+
+{{item:ex-amc21b}}
+
+{{item:c-rem}}
+
+### The Chinese remainder theorem for polynomials
+
+Remainders modulo two coprime polynomials determine the remainder modulo their product, exactly as for integers (N2.1), and the solution is built the same way: by substitution.
+
+{{item:ex-amc22}}
+
+### Practice
+
+{{item:p-smt20}}
+
+{{item:p-amc22a}}
+
+{{item:p-amc17}}
+
+{{item:p-pumac08}}`
+    },
+    "A3.3.5": {
+      body: String.raw`An identity between polynomials, true for all $x$, can be used in three ways: plug in well-chosen values, compare degrees and leading coefficients, or compare all coefficients. Behind all three is one fact.
+
+:::theorem thm-zero | Polynomials with too many roots | identity principle
+A polynomial of degree at most $n$ with more than $n$ roots is the zero polynomial. Hence two polynomials that agree at infinitely many points (or at more points than their degrees) are identical, coefficient by coefficient.
+:::
+
+A nonzero polynomial of degree $d$ factors as $(x-r_1)\cdots(x-r_k)S(x)$ with $k\le d$ roots split off, so it has at most $d$ roots.
+
+The usual order of attack on an identity such as $P(P(x))=\dots$:
+
+1. __Degrees.__ Compare the degrees of both sides to find $\deg P$.
+2. __Leading coefficients.__ Compare them to find the leading coefficient.
+3. __Values or coefficients.__ Plug in roots of factors, or compare the remaining coefficients.
+4. __Check.__ Every candidate must be substituted back; the steps above are necessary conditions only.
+
+{{item:ex-cmimc17}}
+
+{{item:c-zero}}
+
+### Practice
+
+{{item:p-ahsme87}}
+
+{{item:p-amc23}}`
+    },
+    "A3.3.6": {
+      body: String.raw`This section collects the transformations that are not shifts or reciprocals: polynomials whose roots are radicals, polynomials equal to their own reversal, and transformations such as $r\mapsto\pm\sqrt r$ that are not one-to-one.
+
+### Minimal polynomials of radicals
+
+To find a polynomial with rational (or integer) coefficients having $\alpha=\sqrt a+\sqrt b$ as a root, square to remove one radical at a time: $\alpha^2=a+b+2\sqrt{ab}$, so $(\alpha^2-a-b)^2=4ab$. The same computation, run backward, expresses $\sqrt a$ as a polynomial in $\alpha$.
+
+{{item:ex-pumac09}}
+
+### Palindromic polynomials
+
+If the coefficients read the same forward and backward, $x^nP(1/x)=P(x)$, and the roots come in pairs $r,\frac1r$. For even degree $2m$, dividing by $x^m$ and setting $y=x+\frac1x$ halves the degree, since $x^2+\frac1{x^2}=y^2-2$, $x^3+\frac1{x^3}=y^3-3y$, and so on.
+
+{{item:c-pal}}
+
+### Transformations that are not one-to-one
+
+If $\alpha^2,\beta^2,\gamma^2$ are given, each of $\alpha,\beta,\gamma$ is determined only up to sign, and a quantity like $\alpha+\beta+\gamma$ takes several values. Counting how many requires the symmetric functions of the square roots, and then an argument about when two of the values coincide: a symmetric computation tells you what is forced, and a separate check shows that the forced case really happens.
+
+{{item:ex-aime26}}
+
+### Practice
+
+{{item:p-hmmt08}}
+
+{{item:p-duke17}}
+
+{{item:p-umd97}}
+
+{{item:p-aime05}}`
+    },
+    "A3.3.7": {
+      body: String.raw`Locating real roots without finding them uses three facts about polynomials with real coefficients.
+
+- __Sign changes.__ If $P(a)$ and $P(b)$ have opposite signs, $P$ has a root between $a$ and $b$ (a polynomial's graph is unbroken). It may have three, or five.
+- __Degree.__ A polynomial of degree $n$ has at most $n$ real roots, and odd degree forces at least one.
+- __Multiplicity.__ A root of even multiplicity produces no sign change, so the sign test can miss it.
+
+Combining the first two often gives an exact count: if a cubic changes sign three times, it has exactly three real roots.
+
+{{fig:cubic-lines}}
+
+{{item:c-lines}}
+
+### Comparing roots of two polynomials
+
+To compare a root $r$ of $f$ with a root of $g$, evaluate $g$ at $r$: the sign of $g(r)$, together with what $g$ does on one side, says which side of $r$ the root of $g$ lies.
+
+{{item:ex-amc18}}
+
+### Practice
+
+{{item:p-amc21f}}
+
+{{item:p-own-roots}}`
+    }
+  },
+  close: {
+    body: String.raw`### What this chapter established
+
+A symmetric quantity of the roots is a function of the coefficients: transform the roots ({{ref:thm-transform}}) or use the power-sum recurrence ({{ref:thm-newton}}). A repeated root shows up when the polynomial is written as $(x-r)^2S$ ({{ref:thm-double}}). Values at $n+1$ points determine a polynomial of degree $n$, and a polynomial vanishing at the nodes is a multiple of $\prod(x-x_i)$ ({{ref:thm-interp}}); differences of degree $d$ are constant at the $d$-th step ({{ref:thm-diff}}). Remainders are read off from the divisor's roots ({{ref:thm-rem}}), and too many roots force the zero polynomial ({{ref:thm-zero}}). Real roots are located by sign changes, degree and multiplicity.
+
+### Choosing the structure
+
+- A sum or product over roots of one expression: transform the roots.
+- Powers of the roots: Newton; check whether the quantity is symmetric first.
+- A polynomial known at many points: subtract the pattern and factor out the nodes.
+- High powers, or "divisible by": remainders, using the divisor's roots.
+- An identity in $x$: degrees, then leading coefficients, then values; check every candidate.
+- Roots known only up to sign or another many-to-one map: the symmetric part, then a collision or existence argument.
+- How many real roots: sign changes plus degree; beware even multiplicities.
+
+### Where this goes next
+
+A3.4 bounds polynomial values by inequalities. A3.9 develops roots of unity as filters, and A3.10.5 returns to polynomial capstones (2024 AIME II 11, 2025 AIME I 12).
+
+### Reference cards
+
+Short reference versions: [[newtons-sums]], [[root-transformations]], [[lagrange-interpolation]], [[finite-differences]], [[factor-remainder-theorem]] and [[palindromic-polynomials]].`
+  },
+  items: {
+    "c-open": {
+      kind: "checkpoint",
+      q: String.raw`Let $a,b,c$ be the roots of $x^3-x+1$. Find $ab+bc+ca$.`,
+      answer: "-1",
+      solution: String.raw`By Vieta's formulas for $x^3+0x^2-x+1$: $a+b+c=0$, $ab+bc+ca=-1$, $abc=-1$.`
+    },
+    "ex-hmmt09": {
+      kind: "example", slug: "2009-hmmt-february-algebra-5",
+      title: "The opening question",
+      solution: String.raw`__The quantity is a sum over roots of $\tfrac1{r+1}$.__ So find the polynomial whose roots are $y=\tfrac1{r+1}$, that is, $r=\tfrac1y-1$.
+
+__Substitute.__ $\left(\tfrac1y-1\right)^3-\left(\tfrac1y-1\right)+1=0$. Multiply by $y^3$:
+$$(1-y)^3-y^2(1-y)+y^3=0,\qquad\text{that is}\qquad y^3+2y^2-3y+1=0.$$
+
+__Read off the sum.__ The three values $\tfrac1{a+1},\tfrac1{b+1},\tfrac1{c+1}$ are the roots, and their sum is $-2$.
+
+__Another route.__ The sum is $\dfrac{\sum(b+1)(c+1)}{\prod(a+1)}$, and both numerator and denominator are symmetric: $\prod(a+1)=-P(-1)=-1$ and $\sum(b+1)(c+1)=(ab+bc+ca)+2(a+b+c)+3=2$, giving $-2$ again. The transformation is quicker when the expression is complicated; the fraction is quicker when it is short.`
+    },
+    "ex-aime96": {
+      kind: "example", slug: "1996-aime-5",
+      title: "Pairwise sums are a shift in disguise",
+      solution: String.raw`__See the transformation.__ $a+b+c=-3$, so $a+b=-3-c$, $b+c=-3-a$, $c+a=-3-b$. The new roots are $-3-r$ for the old roots $r$.
+
+__The constant term.__ For a monic cubic, $t=-(\text{product of the roots})$, so
+$$t=-\prod(-3-r)=-P(-3),$$
+where $P(x)=x^3+3x^2+4x-11=\prod(x-r)$. Since $P(-3)=-27+27-12-11=-23$, we get $t=23$.
+
+The step that makes this short is recognising that the three expressions are one expression, $-3-r$, applied to each root.`
+    },
+    "c-contrast": {
+      kind: "checkpoint",
+      q: String.raw`Let $a,b,c$ be the roots of a given cubic. Is $a^2b+b^2c+c^2a$ determined by the coefficients?`,
+      choices: ["Not in general: a swap of two roots changes it, so it is not symmetric", "Yes, by Vieta's formulas", "Yes, by Newton's identities", "Only when the roots are real"],
+      answer: "A",
+      solution: String.raw`The expression is cyclic but not symmetric: exchanging $a$ and $b$ turns it into $b^2a+a^2c+c^2b$, a different value in general. The coefficients cannot tell which root is called $a$, so they cannot determine it. (They do determine the sum and the product of the two cyclic versions.)`
+    },
+    "p-amc21": {
+      kind: "practice", slug: "2021-spring-amc-12b-16",
+      answer: "A", prompt: "Enter the letter of your choice.",
+      solution: String.raw`The reversed polynomial $x^3f(1/x)=cx^3+bx^2+ax+1$ has the reciprocal roots ({{ref:thm-transform}}); dividing by $c$ makes it monic. So $g(x)=\dfrac{cx^3+bx^2+ax+1}c$ and $g(1)=\dfrac{1+a+b+c}c$, choice (A).`
+    },
+    "p-smt11": {
+      kind: "practice", slug: "2011-smt-algebra-3",
+      answer: "9/4", prompt: "Enter the value.",
+      solution: String.raw`The reciprocals $\tfrac1r$ are the roots of $x^4f(1/x)=2x^4+3x^3+3x+1$, that is of $x^4+\tfrac32x^3+0x^2+\tfrac32x+\tfrac12$. For these, $e_1=-\tfrac32$ and $e_2=0$, so $\sum\tfrac1{r^2}=e_1^2-2e_2=\tfrac94$.`
+    },
+    "p-hmmt03": {
+      kind: "practice", slug: "2003-hmmt-february-algebra-7",
+      answer: "2003", prompt: "Enter the value.",
+      solution: String.raw`Each root satisfies $r^3=-r^2+333r+1001$. Adding, $\sum r^3=-p_2+333p_1+3003$. With $p_1=-1$ and $p_2=p_1^2-2(-333)=667$: $-667-333+3003=2003$.`
+    },
+    "p-amc19": {
+      kind: "practice", slug: "2019-amc-12a-17",
+      answer: "D", prompt: "Enter the letter of your choice.",
+      solution: String.raw`Each root satisfies $r^3=5r^2-8r+13$; multiply by $r^{k-2}$ and add: $s_{k+1}=5s_k-8s_{k-1}+13s_{k-2}$ ({{ref:thm-newton}}). So $a+b+c=5-8+13=10$, choice (D).`
+    },
+    "p-amc24": {
+      kind: "practice", slug: "2024-amc-12a-15",
+      answer: "D", prompt: "Enter the letter of your choice.",
+      solution: String.raw`Factor each term over the complex numbers: $p^2+4=(p-2i)(p+2i)$. With $f(x)=\prod(x-p)$, $\prod(p-2i)=-f(2i)$ and $\prod(p+2i)=-f(-2i)$, so the product is $f(2i)f(-2i)=\lvert f(2i)\rvert^2$. Since $f(2i)=-8i-8-2i+3=-5-10i$, the answer is $25+100=125$, choice (D).`
+    },
+    "ex-cmimc20": {
+      kind: "example", slug: "2020-cmimc-algebra-and-number-theory-2",
+      title: "Exactly two real roots means a double root",
+      solution: String.raw`__Why a double root.__ A real cubic has one or three real roots counted with multiplicity. Exactly two distinct real roots therefore means three real roots with one repeated: $x^3+cx+c=(x-r)^2(x-s)$ with $r\ne s$.
+
+__Compare coefficients.__ Expanding, $(x-r)^2(x-s)=x^3-(2r+s)x^2+(r^2+2rs)x-r^2s$. So $2r+s=0$, $r^2+2rs=c$ and $-r^2s=c$. With $s=-2r$: $c=-3r^2$ and $c=2r^3$.
+
+__Solve.__ $2r^3=-3r^2$ with $r\ne0$ (if $r=0$ then $s=0=r$, a triple root) gives $r=-\tfrac32$, so $c=-\tfrac{27}4$, with roots $-\tfrac32,-\tfrac32,3$.`
+    },
+    "c-mult": {
+      kind: "checkpoint",
+      q: String.raw`Checking the signs of $P(x)=(x-1)^2(x+2)$ at many points, which root could be missed?`,
+      choices: ["$1$", "$-2$", "Neither", "Both"],
+      answer: "A",
+      solution: String.raw`$P$ does not change sign at $x=1$: $(x-1)^2\ge0$ on both sides. At $x=-2$ the factor $x+2$ changes sign, so a sign test finds it ({{ref:fig:touch}}).`
+    },
+    "ex-smt12": {
+      kind: "example", slug: "2012-smt-algebra-5",
+      title: "A maximum is a double root",
+      solution: String.raw`__Set up.__ $P(x)-3\le0$ with equality at $x=2$ and $x=3$, so each is a root of even multiplicity of the quartic $P-3$. A quartic has room for exactly two double roots: $P(x)-3=-a(x-2)^2(x-3)^2$ with $a>0$ (negative leading coefficient, since $P$ has a maximum).
+
+__Use the remaining fact.__ $P(1)=0$ gives $-3=-a\cdot1\cdot4$, so $a=\tfrac34$.
+
+__Evaluate.__ $P(5)=3-\tfrac34\cdot9\cdot4=-24$.`
+    },
+    "p-ahsme80": {
+      kind: "practice", slug: "1980-ahsme-24",
+      answer: "D", prompt: "Enter the letter of your choice.",
+      solution: String.raw`Write $8x^3-4x^2-42x+45=(x-r)^2(8x-s)$. Comparing coefficients: $-(16r+s)=-4$, $8r^2+2rs=-42$, $-r^2s=45$. From the first, $s=4-16r$; then $8r^2+8r-32r^2=-42$, so $24r^2-8r-42=0$, $12r^2-4r-21=0$, $r=\tfrac32$ or $-\tfrac76$. Only $r=\tfrac32$ satisfies the last equation ($s=-20$, $-\tfrac94\cdot(-20)=45$). So $r=1.5$, closest to $1.52$, choice (D). Indeed $8x^3-4x^2-42x+45=(2x-3)^2(2x+5)$.`
+    },
+    "p-own-k": {
+      kind: "practice",
+      problem: String.raw`Find the positive number $k$ for which $x^3-3x+k$ has a repeated root.`,
+      answer: "2",
+      solution: String.raw`Write $x^3-3x+k=(x-r)^2(x-s)$: then $2r+s=0$, $r^2+2rs=-3$, $-r^2s=k$. So $s=-2r$, $-3r^2=-3$, $r=\pm1$, and $k=2r^3=\pm2$. The positive value is $k=2$: $x^3-3x+2=(x-1)^2(x+2)$, the polynomial of {{ref:fig:touch}}.`
+    },
+    "ex-duke10": {
+      kind: "example", slug: "2010-duke-math-meet-individual-8",
+      title: "Make the pattern a root",
+      solution: String.raw`__Clear the fraction.__ $f(m)=\tfrac1m$ means $mf(m)-1=0$. So $g(x)=xf(x)-1$, a polynomial of degree $2009$, has the $2009$ roots $1,2,\dots,2009$:
+$$g(x)=k(x-1)(x-2)\cdots(x-2009).$$
+
+__Find the constant.__ At $x=0$: $g(0)=-1$, and the right side is $k(-1)^{2009}2009!$. So $k=\dfrac1{2009!}$.
+
+__Evaluate.__ $g(2010)=\dfrac{2009!}{2009!}=1$, so $2010f(2010)-1=1$ and $f(2010)=\dfrac2{2010}=\dfrac1{1005}$.
+
+Evaluating the interpolation formula with $2009$ terms would be hopeless; the polynomial with known roots does it in three lines.`
+    },
+    "c-diff": {
+      kind: "checkpoint",
+      q: String.raw`What is the constant third difference of $f(n)=2n^3-n^2+7$?`,
+      answer: "12",
+      solution: String.raw`By {{ref:thm-diff}}, $3!\cdot2=12$. (The values $7,8,19,52,119$ have differences $1,11,33,67$, then $10,22,34$, then $12,12$.)`
+    },
+    "ex-aime89": {
+      kind: "example", slug: "1989-aime-8",
+      title: "A hidden quadratic",
+      solution: String.raw`__Name the pattern.__ Let $f(k)=\sum_{i=1}^7(k+i-1)^2x_i$. The three given sums are $f(1),f(2),f(3)$, and the requested one is $f(4)$.
+
+__See the degree.__ As a function of $k$, each $(k+i-1)^2$ is quadratic, so $f$ is a quadratic polynomial in $k$, whatever the $x_i$ are. Its second differences are constant ({{ref:thm-diff}}).
+
+__Extend the table.__ $f(1),f(2),f(3)=1,12,123$; first differences $11,111$; second difference $100$. So the next first difference is $211$ and $f(4)=123+211=334$.
+
+Seven unknowns and three equations look underdetermined; the polynomial structure shows that the answer does not depend on the unknowns individually.`
+    },
+    "p-amc14": {
+      kind: "practice", slug: "2014-amc-12b-16",
+      answer: "E", prompt: "Enter the letter of your choice.",
+      solution: String.raw`Only the even part matters: with $P(x)=ax^3+bx^2+cx+k$, $P(x)+P(-x)=2bx^2+2k$. From $P(1)+P(-1)=5k$: $2b+2k=5k$, $b=\tfrac32k$. Then $P(2)+P(-2)=8b+2k=14k$, choice (E).`
+    },
+    "p-lehigh08": {
+      kind: "practice", slug: "2008-lehigh-math-contest-31",
+      answer: "5/2", prompt: "Enter p(0).",
+      solution: String.raw`$p(x)-1$ vanishes at $2,-2,-3$, so $p(x)-1=(x^2-4)(x+3)(ax+b)$. From $p(1)=2$: $-12(a+b)=1$. From $p(-1)=2$: $-6(b-a)=1$. So $a+b=-\tfrac1{12}$, $b-a=-\tfrac16$, $b=-\tfrac18$, $a=\tfrac1{24}$. Then $p(0)=1+(-4)(3)\left(-\tfrac18\right)=\tfrac52$.`
+    },
+    "p-bmt18": {
+      kind: "practice", slug: "2018-bmt-algebra-3",
+      answer: "4", prompt: "Enter the degree.",
+      solution: String.raw`Five values determine a unique polynomial of degree at most $4$ ({{ref:thm-interp}}), so the question is whether that polynomial has degree less than $4$. The $x^4$ coefficient of the interpolating polynomial is $\sum_iy_i/\prod_{j\ne i}(x_i-x_j)$: with nodes $-2,-1,1,2,3$ and values $3,-3,-3,6,5$ this is $\tfrac3{60}+\tfrac{-3}{-24}+\tfrac{-3}{12}+\tfrac6{-12}+\tfrac5{60}=\tfrac1{20}+\tfrac18-\tfrac14-\tfrac12+\tfrac1{12}=-\tfrac{59}{120}\ne0$. So the least degree is $4$.`
+    },
+    "ex-amc21b": {
+      kind: "example", slug: "2021-spring-amc-12b-20",
+      title: "Reducing a high power",
+      solution: String.raw`__The rule.__ $z^3-1=(z-1)(z^2+z+1)$, so $z^3\equiv1\pmod{z^2+z+1}$: exponents can be reduced modulo $3$.
+
+__Reduce.__ $2021=3\cdot673+2$, so $z^{2021}\equiv z^2\equiv-z-1$, using $z^2+z+1\equiv0$. Then $z^{2021}+1\equiv-z$.
+
+__The answer.__ $R(z)=-z$, choice (A). The same computation at a root $\omega$ of $z^2+z+1$ reads $\omega^{2021}+1=\omega^2+1=-\omega$.`
+    },
+    "c-rem": {
+      kind: "checkpoint",
+      q: String.raw`Find the remainder when $x^{10}$ is divided by $x^2-x-1$. Enter it as an expression in $x$.`,
+      answer: "55x+34",
+      variable: "x",
+      solution: String.raw`Using $x^2\equiv x+1$ repeatedly, $x^n\equiv F_nx+F_{n-1}$ with Fibonacci numbers: $x^3\equiv2x+1$, $x^4\equiv3x+2$, …, $x^{10}\equiv55x+34$.`
+    },
+    "ex-amc22": {
+      kind: "example", slug: "2022-amc-10b-21",
+      title: "Two remainders, one polynomial",
+      solution: String.raw`__The least degree.__ The two divisors are coprime (no common complex root), so the conditions determine $P$ modulo their product, of degree $4$: the least-degree $P$ has degree at most $3$.
+
+__Substitute.__ From the first condition, $P=x+2+(x^2+x+1)(ux+v)$. Reduce modulo $x^2+1$, where $x^2\equiv-1$ and so $x^2+x+1\equiv x$:
+$$P\equiv x+2+x(ux+v)=x+2-u+vx=(1+v)x+(2-u).$$
+This must be $2x+1$: $v=1$, $u=1$.
+
+__The polynomial.__ $P=x+2+(x^2+x+1)(x+1)=x^3+2x^2+3x+3$, and $1+4+9+9=23$, choice (E). This is successive substitution from the Chinese remainder theorem, with polynomials in place of integers.`
+    },
+    "p-smt20": {
+      kind: "practice", slug: "2020-smt-algebra-4",
+      answer: "-480", prompt: "Enter bc.",
+      solution: String.raw`The roots of $x^2-x+1$ are $\omega$ with $\omega^2=\omega-1$ and $\omega^3=-1$. Then $\omega^{11}=\omega^9\omega^2=-\omega^2=1-\omega$, $\omega^{10}=\omega^9\omega=-\omega$, $\omega^9=-1$. The condition is $20(1-\omega)-b\omega-c+4=0$, that is $(24-c)-(20+b)\omega=0$. Since $\omega$ is not real, both parts vanish: $b=-20$, $c=24$, $bc=-480$.`
+    },
+    "p-amc22a": {
+      kind: "practice", slug: "2022-amc-12a-21",
+      answer: "E", prompt: "Enter the letter of your choice.",
+      solution: String.raw`The roots of $x^6+x^3+1$ satisfy $x^3=\omega$, a primitive cube root of unity, so $x^9=1$. Then $x^{2022}=x^{6}$ and $x^{1011}=x^3$ (since $2022\equiv6$ and $1011\equiv3\pmod9$), and $P(x)=x^6+x^3+1=0$ at each of them. The six roots are distinct, so $x^6+x^3+1$ divides $P$ ({{ref:thm-rem}}), choice (E).`
+    },
+    "p-amc17": {
+      kind: "practice", slug: "2017-amc-10a-24",
+      answer: "C", prompt: "Enter the letter of your choice.",
+      solution: String.raw`$g$ has three distinct roots, all roots of $f$, so $g\mid f$: $f(x)=g(x)(x+r)$. Comparing coefficients: $x^3$: $a+r=1$; $x$: $10+r=100$, so $r=90$ and $a=-89$. Then $f(1)=g(1)(1+r)=(1-89+1+10)\cdot91=-7007$, choice (C).`
+    },
+    "p-pumac08": {
+      kind: "practice", slug: "2008-pumac-division-b-algebra-5",
+      answer: "3", prompt: "Enter the number of shared real roots.",
+      solution: String.raw`A common root is a root of the sum and of the difference. The sum is $2x^5-6x^3+2x^2=2x^2(x^3-3x+1)$; $x=0$ is not a common root (the constant terms are $\mp1$). Divide the first polynomial by $x^3-3x+1$: $x^5+3x^4-4x^3-8x^2+6x-1=(x^3-3x+1)(x^2+3x-1)$, and similarly the second is $(x^3-3x+1)(x^2-3x+1)$. The quadratics share no root, so the common roots are those of $x^3-3x+1$, which changes sign on $[-2,-1]$, $[0,1]$ and $[1,2]$: three real roots.`
+    },
+    "ex-cmimc17": {
+      kind: "example", slug: "2017-cmimc-algebra-3",
+      title: "Degrees first",
+      solution: String.raw`__Degrees.__ Let $P(x)=ax^2+bx+c$. Then $P(P(x))-P(x)^2=(a-1)P(x)^2+bP(x)+c$. If $a\ne1$ this has degree $4$, but the right side has degree $2$. So $a=1$.
+
+__Compare coefficients.__ Now $bP(x)+c=bx^2+b^2x+bc+c$ must equal $x^2+x+2016$: $b=1$, $b^2=1$, $bc+c=2016$. So $c=1008$.
+
+__Check and evaluate.__ $P(x)=x^2+x+1008$ satisfies the identity, and $P(1)=1010$.`
+    },
+    "c-zero": {
+      kind: "checkpoint",
+      q: String.raw`A polynomial $P$ satisfies $P(x+1)=P(x)$ for every real $x$. What can $P$ be?`,
+      choices: ["Only a constant", "Any polynomial of even degree", "Any polynomial with $P(0)=P(1)$", "No polynomial at all"],
+      answer: "A",
+      solution: String.raw`$P(x)-P(0)$ vanishes at $0,1,2,3,\dots$: infinitely many roots, so it is the zero polynomial ({{ref:thm-zero}}). Constants do satisfy the identity.`
+    },
+    "p-ahsme87": {
+      kind: "practice", slug: "1987-ahsme-24",
+      answer: "B", prompt: "Enter the letter of your choice.",
+      solution: String.raw`__Degree.__ If $\deg f=d$, then $f(f(x))$ has degree $d^2$ and $f(x)^2$ degree $2d$: $d=2$. __Leading coefficient.__ $f(x^2)=f(x)^2$ gives $a=a^2$, $a=1$. __Coefficients.__ $(x^2+bx+c)^2=x^4+bx^2+c$ forces $2b=0$, then $2c=0$: $f(x)=x^2$. __Check.__ $f(f(x))=x^4$ as well. Exactly one function, choice (B).`
+    },
+    "p-amc23": {
+      kind: "practice", slug: "2023-amc-10a-21",
+      answer: "D", prompt: "Enter the letter of your choice.",
+      solution: String.raw`Translate: $P(1)=1$, $P(0)=0$, $P(9)=0$, $P(4)=0$. With three roots and one more value, the least degree with leading coefficient $1$ is $4$: $P(x)=x(x-4)(x-9)(x-r)$. Then $P(1)=1\cdot(-3)(-8)(1-r)=1$ gives $r=\tfrac{23}{24}$, and $m+n=47$, choice (D). (Degree $3$ would force $P=x(x-4)(x-9)$, with $P(1)=24\ne1$.)`
+    },
+    "ex-pumac09": {
+      kind: "example", slug: "2009-pumac-division-b-algebra-4",
+      title: "Writing a radical as a polynomial in another",
+      solution: String.raw`__Powers of $\alpha=\sqrt2+\sqrt3$.__ $\alpha^2=5+2\sqrt6$ and $\alpha^3=(\sqrt2+\sqrt3)(5+2\sqrt6)=11\sqrt2+9\sqrt3$.
+
+__Eliminate $\sqrt3$.__ $\alpha^3-9\alpha=2\sqrt2$, so $P(x)=\dfrac{x^3-9x}2$ satisfies $P(\alpha)=\sqrt2$.
+
+__Least degree.__ No polynomial of degree $\le2$ with rational coefficients works: $p+q\alpha+r\alpha^2=p+5r+q\sqrt2+q\sqrt3+2r\sqrt6$ equals $\sqrt2$ only if $q=1$ and $q=0$ at once (the numbers $1,\sqrt2,\sqrt3,\sqrt6$ are independent over the rationals). So $P$ is the least-degree polynomial, and $P(10)=\dfrac{1000-90}2=455$.`
+    },
+    "c-pal": {
+      kind: "checkpoint",
+      q: String.raw`If $y=x+\frac1x$, express $x^2+\frac1{x^2}$ in terms of $y$.`,
+      answer: "y^2-2",
+      variable: "y",
+      solution: String.raw`$y^2=x^2+2+\frac1{x^2}$, so $x^2+\frac1{x^2}=y^2-2$.`
+    },
+    "ex-aime26": {
+      kind: "example", slug: "2026-aime-ii-11",
+      title: "Seven values: a forced zero, then existence",
+      solution: String.raw`__Name the square roots.__ Fix square roots $a,b,c$ of the three roots of the cubic. The possible values of $\alpha+\beta+\gamma$ are the eight numbers $\pm a\pm b\pm c$, which come in pairs $s,-s$.
+
+__When are there exactly seven?__ Eight values, exactly one coincidence. A coincidence $s=-s$ means some signed sum is $0$; this one alone makes $s=-s$ a single value, leaving seven. Any other coincidence, such as $a+b-c=a-b+c$, means $b=c$ (or similar) and produces two coincidences at once ($a+b-c=a-b+c$ and $-a+b-c=-a-b+c$), leaving at most six. (Zero square roots are impossible, since the product of the roots is $400$.) So, after choosing the signs, $a+b+c=0$.
+
+__The forced condition.__ With $a+b+c=0$, let $p=ab+bc+ca$ and $q=abc$. Then
+$$a^2+b^2+c^2=-2p,\qquad a^2b^2+b^2c^2+c^2a^2=p^2-2q(a+b+c)=p^2,\qquad a^2b^2c^2=q^2.$$
+By Vieta for the given cubic: $-2p=\tfrac n6$, $p^2=n-11$, $q^2=400$. Eliminating $p$: $\tfrac{n^2}{144}=n-11$, so $n^2-144n+1584=0$ and $n=132$ or $n=12$.
+
+__Existence.__ For $n=132$: $p=-11$, $q=\pm20$, so $a,b,c$ are the roots of $t^3-11t-20=(t-4)(t^2+4t+5)$: $4$ and $-2\pm i$. Their squares $16$ and $3\mp4i$ are the roots of the given cubic, and the eight signed sums take exactly seven values (only $\pm(a+b+c)$ coincide). So the greatest $n$ is $132$.
+
+This is the shape of refinement 2 in the specification: the symmetric computation shows what is forced, and a separate check shows that the forced case occurs and has no further coincidences.`
+    },
+    "p-hmmt08": {
+      kind: "practice", slug: "2008-hmmt-february-algebra-5",
+      answer: "899", prompt: "Enter g(9).",
+      solution: String.raw`By {{ref:thm-transform}}, $-f(\sqrt x)f(-\sqrt x)$ is a monic cubic with roots $r^2$; its value at $0$ is $-f(0)^2=-1$, matching $g(0)$, so it is $g$. Then $g(9)=-f(3)f(-3)=-(31)(-29)=899$.`
+    },
+    "p-duke17": {
+      kind: "practice", slug: "2017-duke-math-meet-individual-9",
+      answer: "6036", prompt: "Enter f(10).",
+      solution: String.raw`$x=\sqrt7+\sqrt{13}$ gives $x^2=20+2\sqrt{91}$, so $(x^2-20)^2=364$ and $x^4-40x^2+36=0$. This quartic is irreducible over the integers ($x$ has degree $4$ over the rationals), so it is $f$, and $f(10)=10000-4000+36=6036$.`
+    },
+    "p-umd97": {
+      kind: "practice", slug: "1997-umd-hsmc-part-i-24",
+      answer: "E", prompt: "Enter the letter of your choice.",
+      solution: String.raw`The coefficients $1,-4,5,-4,1$ are palindromic. Divide by $x^2$ and set $y=x+\tfrac1x$: $y^2-2-4y+5=0$, so $y=1$ or $y=3$. $x+\tfrac1x=1$ has no real solution; $x+\tfrac1x=3$ gives $x=\tfrac{3\pm\sqrt5}2$. The largest real root is $\tfrac{3+\sqrt5}2$, choice (E).`
+    },
+    "p-aime05": {
+      kind: "practice", slug: "2005-aime-i-6",
+      answer: "45", prompt: "Enter the floor of P.",
+      solution: String.raw`Add $1$: $(x-1)^4=2006$. So $x-1=\pm\sqrt[4]{2006}$ or $\pm i\sqrt[4]{2006}$. The nonreal roots are $1\pm i\sqrt[4]{2006}$, with product $1+\sqrt{2006}$. Since $44^2=1936<2006<2025=45^2$, $\lfloor P\rfloor=45$.`
+    },
+    "c-lines": {
+      kind: "checkpoint",
+      q: String.raw`For how many real values $k$ does $x^3-3x=k$ have exactly two distinct real solutions?`,
+      answer: "2",
+      solution: String.raw`The line $y=k$ meets the graph of $y=x^3-3x$ in exactly two points when it touches a turning point: $k=2$ (at $x=-1$) and $k=-2$ (at $x=1$). Then $x^3-3x\mp2$ has a double root ({{ref:fig:cubic-lines}}).`
+    },
+    "ex-amc18": {
+      kind: "example", slug: "2018-amc-12a-21",
+      title: "Comparing roots by evaluating",
+      solution: String.raw`__Where the roots are.__ Each of (A)–(D) has odd degree and is positive at $0$, so it has a negative root; for $x\le-1$ the polynomials are negative, so the root lies in $(-1,0)$, where the $2018x^b$ term dominates. (E) has root $-\tfrac{2018}{2019}$, almost $-1$.
+
+__The middle exponent.__ For $x$ in $(-1,0)$, $\lvert x\rvert^{13}<\lvert x\rvert^{11}$, so $2018x^{11}$ is the more negative term; the polynomials with $x^{11}$ reach $0$ closer to $0$. Compare (A) with (B) by evaluating (B) at the root $r$ of (A):
+$$r^{17}+2018r^{11}+1=r^{17}-r^{19}=r^{17}(1-r^2)<0.$$
+(B) is negative at $r$ and positive at $0$, so its root lies in $(r,0)$: it is greater. The same evaluation shows (B) beats (D).
+
+__The answer.__ (B).`
+    },
+    "p-amc21f": {
+      kind: "practice", slug: "2021-fall-amc-12b-14",
+      answer: "B", prompt: "Enter the letter of your choice.",
+      solution: String.raw`The equation is $R-PQ=0$, a polynomial of degree $6$ (since $PQ$ has degree $5$) with constant term $3-2=1$. It has at least one complex root, so $N\ge1$. All six roots can coincide: choose $R=PQ+(z-1)^6$, which has degree $6$, real coefficients and constant term $2+1=3$. Then the only solution is $z=1$, so $N=1$, choice (B).`
+    },
+    "p-own-roots": {
+      kind: "practice",
+      problem: String.raw`How many real solutions does $x^3-3x=1$ have?`,
+      answer: "3",
+      solution: String.raw`$f(x)=x^3-3x-1$ has $f(-2)=-3$, $f(-1)=1$, $f(0)=-1$, $f(2)=1$: three sign changes, so at least three real roots, and a cubic has at most three. (Equivalently, the line $y=1$ lies between $-2$ and $2$ in {{ref:fig:cubic-lines}}.)`
+    },
+    "r-ahsme69": {
+      kind: "practice", slug: "1969-ahsme-34",
+      answer: "B", prompt: "Enter the letter of your choice.",
+      solution: String.raw`The remainder $R$ is linear with $R(1)=1^{100}=1$ and $R(2)=2^{100}$ ({{ref:thm-rem}}). The line through these points is $R(x)=2^{100}(x-1)-(x-2)$, choice (B).`
+    },
+    "r-ahsme88": {
+      kind: "practice", slug: "1988-ahsme-15",
+      answer: "A", prompt: "Enter the letter of your choice.",
+      solution: String.raw`Reduce modulo $x^2-x-1$: $x^2\equiv x+1$ and $x^3\equiv2x+1$. Then $ax^3+bx^2+1\equiv(2a+b)x+(a+b+1)$, which must be $0$: $b=-2a$ and $a-2a+1=0$. So $a=1$, $b=-2$, choice (A).`
+    },
+    "r-aime92": {
+      kind: "practice", slug: "1992-aime-8",
+      answer: "819", prompt: "Enter a_1.",
+      solution: String.raw`Constant second differences $1$ make $a_n$ a quadratic in $n$ with leading coefficient $\tfrac12$ ({{ref:thm-diff}}). It vanishes at $19$ and $92$, so $a_n=\tfrac12(n-19)(n-92)$ and $a_1=\tfrac12\cdot18\cdot91=819$.`
+    },
+    "r-ahsme75": {
+      kind: "practice", slug: "1975-ahsme-27",
+      answer: "E", prompt: "Enter the letter of your choice.",
+      solution: String.raw`$p_1=1$, $p_2=1-2\cdot1=-1$, and each root satisfies $r^3=r^2-r+2$, so $p_3=p_2-p_1+6=4$. None of the listed values, choice (E).`
+    },
+    "r-pumac10": {
+      kind: "practice", slug: "2010-pumac-division-a-algebra-5",
+      answer: "68", prompt: "Enter the value.",
+      solution: String.raw`The numbers $r-2$ are the roots of $f(x+2)=3x^3+13x^2+18x+2$ ({{ref:thm-transform}}), so their reciprocals $y=\tfrac1{r-2}$ are the roots of the reversed polynomial $2y^3+18y^2+13y+3$. For these, $e_1=-9$ and $e_2=\tfrac{13}2$, so $\sum y^2=e_1^2-2e_2=81-13=68$.`
+    },
+    "r-duke21": {
+      kind: "practice", slug: "2021-duke-math-meet-individual-8",
+      answer: "16", prompt: "Enter the minimum.",
+      solution: String.raw`Split $P(x)=E(x^2)+xO(x^2)$ with integer polynomials $E,O$. Then $P(5)+P(-5)=2E(25)=26$, so $E(25)=13$, and $P(2)+P(-2)=2E(4)$. Since $25-4=21$ divides $E(25)-E(4)$, $E(4)\equiv13\pmod{21}$; the value of least absolute size is $-8$, giving $\lvert P(2)+P(-2)\rvert=16$. It is attained: $E(y)=y-12$, $O(y)=2$, that is $P(x)=x^2+2x-12$, with $P(-5)=3$, $P(5)=23$, $P(2)+P(-2)=-16$.`
+    },
+    "r-rem2": {
+      kind: "practice",
+      problem: String.raw`Find the remainder when $x^{100}$ is divided by $(x-1)^2$. Enter it as an expression in $x$.`,
+      answer: "100x-99",
+      variable: "x",
+      solution: String.raw`Write $x^{100}=((x-1)+1)^{100}$ and expand: every term from $(x-1)^2$ on is divisible by $(x-1)^2$, leaving $1+100(x-1)=100x-99$. Evaluating at the single root $1$ would give only one condition; the repeated root needs the second term of the expansion (compare {{ref:thm-rem}}).`
+    },
+    "r-bmt22": {
+      kind: "practice", slug: "2022-bmt-algebra-7",
+      answer: "2025/2023", prompt: "Enter the value.",
+      solution: String.raw`Split $\frac1{1-r^2}=\frac12\left(\frac1{1-r}+\frac1{1+r}\right)$. With $e_1=2022$, $e_2=2022$: $\sum\frac1{1-r}=\frac{\sum(1-s)(1-t)}{\prod(1-r)}=\frac{3-2e_1+e_2}{f(1)}=\frac{-2019}{2023}$, and $\sum\frac1{1+r}=\frac{3+2e_1+e_2}{-f(-1)}=\frac{6069}{2023}$. Half the sum is $\frac{4050}{2\cdot2023}=\frac{2025}{2023}$.`
+    },
+    "r-lehigh01": {
+      kind: "practice", slug: "2001-lehigh-math-contest-9",
+      answer: "5", prompt: "Enter h(1).",
+      solution: String.raw`Factor before dividing: $x^5-1=(x-1)(x^4+x^3+x^2+x+1)$ and $x^3+1=(x+1)(x^2-x+1)$, while $g=(x-1)(x+1)(x^2-x+1)$. So $h(x)=x^4+x^3+x^2+x+1$ and $h(1)=5$. Evaluating $f(1)/g(1)$ directly gives $0/0$, which is why the factors must cancel first.`
+    },
+    "r-ahsme76": {
+      kind: "practice", slug: "1976-ahsme-25",
+      answer: "D", prompt: "Enter the letter of your choice.",
+      solution: String.raw`$u_n$ is a cubic in $n$, so its third differences are the constant $3!\cdot1=6
+e0$ and its fourth differences are $0$ ({{ref:thm-diff}}): choice (D).`
+    },
+    "r-smt19": {
+      kind: "practice", slug: "2019-smt-algebra-5",
+      answer: "1/6", prompt: "Enter the value.",
+      solution: String.raw`The sum of the roots is $1$, so $r_1+r_2+r_3=1-r_4$ and the product is $\prod(1-r_i)$. With $f(x)=36\prod(x-r_i)$, this is $\frac{f(1)}{36}=\frac{36-36-1+9-2}{36}=\frac16$.`
+    },
+    "r-repeat": {
+      kind: "practice",
+      problem: String.raw`For which real $c$ does $x^4-4x+c$ have a repeated real root?`,
+      answer: "3",
+      solution: String.raw`Write $x^4-4x+c=(x-r)^2(x^2+px+q)$. Comparing coefficients: $x^3$: $p=2r$; $x^2$: $q-2rp+r^2=0$, so $q=3r^2$; $x$: $r^2p-2rq=-4r^3=-4$, so $r=1$; constant: $c=r^2q=3$. Check: $x^4-4x+3=(x-1)^2(x^2+2x+3)$.`
+    },
+    "r-proof": {
+      kind: "practice", proof: true,
+      problem: String.raw`Let $P$ have integer coefficients. Prove that if $P(0)$ and $P(1)$ are both odd, then $P$ has no integer root.`,
+      solution: String.raw`For integers $a,b$, $a-b$ divides $P(a)-P(b)$, because $a-b$ divides each $a^k-b^k$. An integer $m$ is congruent to $0$ or $1$ modulo $2$, so $P(m)\equiv P(0)$ or $P(1)\pmod2$; either way $P(m)$ is odd, hence not $0$.`
+    },
+    "ch-smt25": {
+      kind: "practice", slug: "2025-smt-algebra-5",
+      answer: "-14", prompt: "Enter the value.",
+      solution: String.raw`__See what is symmetric in the squares.__ Pair the factors: $(s+m+t)(s-m-t)=s^2-(m+t)^2$ and $(s+m-t)(s-m+t)=s^2-(m-t)^2$. Their product is $s^4-2s^2(m^2+t^2)+(m^2-t^2)^2$, which equals $A^2+B^2+C^2-2(AB+BC+CA)$ with $A=s^2$, $B=m^2$, $C=t^2$.
+
+__Use only what is needed.__ $A+B+C=8$ and $A^2+B^2+C^2=25$, so $AB+BC+CA=\tfrac{64-25}2=\tfrac{39}2$, and the product is $25-39=-14$. The sum of cubes is not needed: deciding which data matter is the problem.`
+    },
+    "ch-hmmt24": {
+      kind: "practice", slug: "2024-hmmt-february-algebra-and-number-theory-4",
+      answer: "24/17", prompt: "Enter f(0).",
+      solution: String.raw`__Clear the denominator.__ Write $f=\tfrac pq$ with $p,q$ of degree at most $2$. Then $x^3q(x)-p(x)$ has degree at most $5$ and vanishes at $1,\dots,5$: $x^3q(x)-p(x)=c(x-1)(x-2)\cdots(x-5)$ with $c\ne0$.
+
+__Read off $q$.__ The terms $x^5,x^4,x^3$ come only from $x^3q$. Matching them, $q(x)=c\,(x^2-15x+85)$, since $\prod(x-k)=x^5-15x^4+85x^3-\dots$.
+
+__Evaluate at $0$.__ $-p(0)=c\cdot(-120)$, so $p(0)=120c$, and $q(0)=85c$. Hence $f(0)=\tfrac{120}{85}=\tfrac{24}{17}$.`
+    },
+    "ch-pumac23": {
+      kind: "practice", slug: "2023-pumac-division-a-algebra-3",
+      answer: "5100", prompt: "Enter the sum.",
+      solution: String.raw`__Guess the shape.__ Write $q_k(x)=(x-k)^2+1$, so $x^2+1=q_0$ and $x^2-10x+26=q_5$. The identity reads $q_0(x)P(x-1)=q_5(x)P(x)$, and $q_{k}(x)=q_{k-1}(x-1)$. Then $P_0=q_0q_1q_2q_3q_4$ works: $P_0(x-1)=q_1q_2q_3q_4q_5$, and both sides equal $q_0q_1\cdots q_5$.
+
+__Every solution is a multiple.__ $q_5$ has the nonreal roots $5\pm i$, which are not roots of $q_0$, so they are roots of $P(x-1)$: $4\pm i$ are roots of $P$. Repeating with the identity at those points, $3\pm i,\dots,0\pm i$ are roots of $P$ too, so $P_0$ divides $P$. Writing $P=P_0R$, the identity becomes $R(x-1)=R(x)$, so $R$ is a constant $c$ ({{ref:thm-zero}}), an integer since $P_0$ is monic.
+
+__The values.__ $P(0)=c\cdot1\cdot2\cdot5\cdot10\cdot17=1700c$. Between $1$ and $5000$: $1700$ and $3400$, sum $5100$.`
+    },
+    "ch-hmmt11": {
+      kind: "practice", slug: "2011-hmmt-november-general-10",
+      answer: "117649", prompt: "Enter K^2.",
+      solution: String.raw`__Square the product over pairs.__ $K^2=\prod_{i\ne j}(r_i+r_j)$, the product over ordered pairs. For fixed $i$, $\prod_{j}(r_i+r_j)=-P(-r_i)=-(-r_i^7-7)=14$, including the term $j=i$, which is $2r_i$. So $\prod_{j\ne i}(r_i+r_j)=\tfrac{14}{2r_i}=\tfrac7{r_i}$.
+
+__Multiply over $i$.__ $K^2=\prod_i\tfrac7{r_i}=\tfrac{7^7}{r_1\cdots r_7}=\tfrac{7^7}7=7^6=117649$.`
+    },
+    "ch-hmmt10": {
+      kind: "practice", slug: "2010-hmmt-february-algebra-6",
+      answer: "1005", prompt: "Enter the maximum.",
+      solution: String.raw`__A bound.__ $p$ has positive leading coefficient and no real roots, so $p(x)>0$ for every $x$. In particular $p(1)>0$. If $k$ coefficients are $-1$, then $p(1)=2011-2k>0$, so $k\le1005$.
+
+__A construction.__ The alternating polynomial $x^{2010}-x^{2009}+\dots-x+1=\dfrac{x^{2011}+1}{x+1}$ has $1005$ minus signs. Its only possible real root would be a real root of $x^{2011}=-1$, namely $x=-1$, but there the polynomial equals $2011$. So $1005$ is attained.`
+    },
+    "ch-pumac16": {
+      kind: "practice", slug: "2016-pumac-division-a-algebra-4",
+      answer: "2013", prompt: "Enter the remainder.",
+      solution: String.raw`__Newton form.__ An integer polynomial can be written $P(x)=2+(x-1)+a(x-1)(x-2)+(x-1)(x-2)(x-3)Q(x)$, and $a$ and $Q$ must be integral (the divided differences of an integer polynomial at integers are integers). $P(3)=4+2a=2016$ gives $a=1006$.
+
+__The value at $2016$.__ $P(2016)=2017+1006\cdot2015\cdot2014+2015\cdot2014\cdot2013\,Q(2016)$, and $Q(2016)$ can be any integer. So $N$ is $2017+1006\cdot2015\cdot2014$ reduced modulo $M=2015\cdot2014\cdot2013$ to the least positive value.
+
+__Modulo $2016$.__ $2015\equiv-1$, $2014\equiv-2$, $2013\equiv-3$, so $M\equiv-6$, and the base is $\equiv1+1006\cdot2=2013$. The reduction subtracts a multiple of $M$: the base is $1006\cdot2015\cdot2014+2017$, and $1006<2013$, so the base is already less than $M$ and $N$ is the base itself. Hence $N\equiv2013\pmod{2016}$.`
+    }
+  },
+  review: { title: "Review Problems", items: ["r-ahsme75", "r-smt19", "r-pumac10", "r-bmt22", "r-ahsme69", "r-ahsme88", "r-lehigh01", "r-rem2", "r-repeat", "r-ahsme76", "r-aime92", "r-duke21", "r-proof"] },
+  challenge: { title: "Challenge Problems", items: ["ch-smt25", "ch-hmmt24", "ch-hmmt11", "ch-hmmt10", "ch-pumac23", "ch-pumac16"] }
+};

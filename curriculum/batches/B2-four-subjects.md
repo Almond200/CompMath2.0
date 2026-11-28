@@ -62,4 +62,6 @@ The preview route, the chapter lint, the browser check, the candidate finder and
 | A2.8 | S4 written and verified | 59 items (10 Examples, 8 Checkpoints, 21 Practice, 14 Review, 6 Challenge); 3 graph figures; `verify/a2_08.py` 47 values; expression answers graded by `LearnAnswer.sameExpression` (new) |
 | C2.5 | S4 written and verified | 59 items (11 Examples, 9 Checkpoints, 21 Practice, 12 Review, 6 Challenge); 3 figures (first-column split, cube by distance, a path table); `verify/c2_05.py` 47 values, every count by listing the objects; one stored key disputed (2020 Duke 7, not placed) |
 | N2.1 | S4 written and verified | 57 items (10 Examples, 9 Checkpoints, 19 Practice, 13 Review, 6 Challenge); 1 figure (two progressions on a time line) and 3 residue tables; `verify/n2_01.py` 46 values by exhaustive search, theorems checked for every modulus up to 60 |
-| A3.3 | S1 planned | |
+| A3.3 | S4 written and verified | 61 items (12 Examples, 8 Checkpoints, 22 Practice, 13 Review, 6 Challenge); 2 graphs (a double root; lines across a cubic); `verify/a3_03.py` 48 values from the roots themselves or the stated conditions; 2026 AIME II 11 (Phase 1's unverified pilot) recomputed for every $n$ up to 3000 |
+
+**Batch 2 is complete (2026-11-28) and stops here for the owner's review.** No further chapter is started without authorization.

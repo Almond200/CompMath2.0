@@ -2,6 +2,11 @@
 
 **2026-11-28**
 
+- **New curriculum: A3.3 Advanced Polynomial Structure and Root Problems.** Batch 2's last chapter, the first of Volume III (preview `#/preview/algebra-3/a3.3`). Batch 2 is complete and stops for review.
+  - **Content:** transformed roots and Newton's identities (proved, with the $kc_k$ slip), and a non-symmetric contrast; repeated roots by comparing coefficients, with no derivatives needed; interpolation as "vanish at the nodes", and finite differences; remainders from the divisor's roots, reducing powers, and the polynomial CRT; identities attacked by degree, leading coefficient, values and a final check; minimal polynomials, palindromic substitution, and many-to-one transformations (2026 AIME II 11: a forced zero, then existence); real roots located by sign changes, degree and multiplicity. Volume III style: problems are not labelled by method. It has 12 Examples, 8 Checkpoints, 22 Practice Problems, 13 Review Problems and 6 Challenge Problems, with 2 graphs.
+  - **Verification:** `verify/a3_03.py` recomputes 48 values from the roots themselves (40-digit), by solving the stated conditions, or by search. The Phase 1 pilot 2026 AIME II 11, never independently checked, is recomputed: exactly seven signed sums at $n=132$, and at no larger $n$ up to $3000$.
+  - **Phase 1 pilot problems kept:** all seven, and the own contrast item.
+
 - **Study recommendations from review answers.** In the review of the ten anchor problems, the cards a learner names in a mistake's follow-up questions now count directly in What to study, weighted by the reason (a missing concept counts most, uncertainty least); changing a mark withdraws its evidence (Codex PR #491). Unfinished regular Practice sets no longer push recommendations: an unanswered problem counts for nothing and a wrong one for little unless the learner marked a specific mistake; mocks are unchanged (Codex PR #492).
 - **Batch 2 so far merged into `main`** by the owner: the batch-1 review fixes, the batch-2 plan and A2.8 (PR #493). C2.5 and N2.1 follow in the next PR.
 
