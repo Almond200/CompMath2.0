@@ -474,7 +474,9 @@ async function checkAnchorReview(browser) {
   assert.deepEqual(await panel.locator('[data-practice-card]').evaluateAll(links => links.map(link => link.dataset.practiceCard)),
     ['pythagorean-theorem', 'triangle-congruence']);
   await panel.locator('[data-mistake-reason="timing"]').click();
-  await panel.getByRole('button',{name:'Try this problem again untimed'}).click();
+  const retry = panel.getByRole('link',{name:'Try this problem again untimed'});
+  assert.equal(await retry.getAttribute('href'), '#/practice/retry/' + slug);
+  await retry.click();
   await page.locator('#finish-practice').waitFor();
   assert.deepEqual(await page.evaluate(() => JSON.parse(localStorage.getItem('mq-practice-sets'))[0].slugs), [slug]);
   await page.close();

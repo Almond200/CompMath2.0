@@ -1413,6 +1413,8 @@
         return { type: "home", section: { id: sec.id, sub: i, topic: null, cluster: g >= 0 ? g : null } };
       }
     }
+    m = location.hash.match(/^#\/practice\/retry\/([\w-]+)$/);
+    if (m) return { type: "space", name: "practice", retrySlug: m[1] };
     m = location.hash.match(/^#\/practice\/set(?:\/([^/]+)(?:\/(review)(?:\/(\d+))?)?)?$/);
     if (m) return { type: "space", name: "practice", practiceSet: true,
       practiceSetId: m[1], practiceReview: !!m[2], practiceReviewIndex: m[3] == null ? null : Number(m[3]) - 1 };
@@ -6362,7 +6364,7 @@
     }
     if (reasons.includes("carelessness")) items.push(escapeAttr(guide.check));
     if (reasons.includes("timing")) {
-      items.push('<button type="button" class="hp-btn hp-btn-soft" data-retry-anchor>Try this problem again untimed</button>');
+      items.push(`<a href="#/practice/retry/${problem.slug}">Try this problem again untimed</a>`);
     }
     return '<p><strong>Key idea</strong> ' + escapeAttr(guide.insight) + '</p>' + resourceList(items);
   }
@@ -6379,13 +6381,6 @@
     if (guide && problem) {
       guidance = document.createElement("div");
       clear.after(guidance);
-      guidance.addEventListener("click", event => {
-        if (!event.target.closest("[data-retry-anchor]")) return;
-        topicPracticeSet = practiceSessions.create(refShort(problem.ref), "Any", [slug]);
-        markPaperProblems(topicPracticeSet, [problem]);
-        savePractice();
-        location.hash = "#/practice/set/" + topicPracticeSet.id;
-      });
     }
     let reasons = initial || [], busy = initial === undefined;
     const update = () => {
@@ -12270,6 +12265,15 @@ The book remembers the last lesson you opened, in this browser, and the contents
     } else if (route.type === "special") {
       renderSpecial(route);
     } else if (route.type === "space") {
+      if (route.retrySlug) {
+        const problem = PROBLEM_BY_SLUG[route.retrySlug];
+        if (!problem || !practiceEligible(problem)) { location.replace("#/practice"); return; }
+        topicPracticeSet = practiceSessions.create(refShort(problem.ref), "Any", [problem.slug]);
+        markPaperProblems(topicPracticeSet, [problem]);
+        savePractice();
+        location.replace("#/practice/set/" + topicPracticeSet.id);
+        return;
+      }
       if (route.practiceSet) renderTopicPracticeSet();
       else if (route.name === "arena") renderArena(route);
       else renderSpaceHome(route.name, route);
