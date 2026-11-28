@@ -4217,6 +4217,7 @@ window.MATH_CURRICULUM_SHELF = {
  "written": [
   "geometry-2/G2.2",
   "geometry-2/G2.3",
-  "geometry-2/G2.4"
+  "geometry-2/G2.4",
+  "geometry-2/G2.5"
  ]
 };

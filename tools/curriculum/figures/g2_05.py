@@ -1,0 +1,110 @@
+#!/usr/bin/env python3
+"""Figures for geometry-2/G2.5 (Ptolemy's Theorem and Stewart's Theorem), drawn with figlib from exact
+coordinates. Each figure asserts the relation it illustrates. Output: js/data/curriculum/geometry-2/g2.05-figures.js.
+
+usage: python3 tools/curriculum/figures/g2_05.py [--check]
+"""
+import json, math, sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from figlib import *  # noqa: F401,F403
+
+KEY = "geometry-2/G2.5"
+OUT = Path(__file__).resolve().parents[3] / "js/data/curriculum/geometry-2/g2.05-figures.js"
+FIGS = {}
+def keep(f): FIGS[f.name] = f.svg()
+def close(a, b, tol=1e-7): return abs(a - b) < tol
+def angle_at(v, a, b): return math.degrees(math.acos(max(-1, min(1, dot(unit(sub(a, v)), unit(sub(b, v)))))))
+def side(a, b, p): return (b[0] - a[0]) * (p[1] - a[1]) - (b[1] - a[1]) * (p[0] - a[0])
+def inter(p1, p2, p3, p4):
+    d = (p1[0] - p2[0]) * (p3[1] - p4[1]) - (p1[1] - p2[1]) * (p3[0] - p4[0])
+    a = p1[0] * p2[1] - p1[1] * p2[0]; b = p3[0] * p4[1] - p3[1] * p4[0]
+    return ((a * (p3[0] - p4[0]) - (p1[0] - p2[0]) * b) / d, (a * (p3[1] - p4[1]) - (p1[1] - p2[1]) * b) / d)
+def rot(v, deg_):
+    c, s = math.cos(math.radians(deg_)), math.sin(math.radians(deg_)); return (v[0] * c - v[1] * s, v[0] * s + v[1] * c)
+
+# Ptolemy: E on BD with angle BAE = angle CAD; ABE ~ ACD and ABC ~ AED.
+O, r = (0, 0), 4
+A, B, C, D = mul(deg(200), r), mul(deg(290), r), mul(deg(15), r), mul(deg(105), r)
+alpha = angle_at(A, C, D)
+sgn = 1 if side(A, B, D) > 0 else -1
+E = inter(A, add(A, rot(sub(B, A), sgn * alpha)), B, D)
+assert close(angle_at(A, B, E), alpha) and 0 < dist(B, E) < dist(B, D)
+assert close(dist(B, E), dist(A, B) * dist(C, D) / dist(A, C)) and close(dist(E, D), dist(A, D) * dist(B, C) / dist(A, C))
+f = Fig("ptolemy-proof", "A cyclic quadrilateral ABCD with the point E on diagonal BD chosen so that angle BAE equals angle CAD",
+        "$\\angle BAE=\\angle CAD$. Triangles $ABE$ and $ACD$ are similar, and so are $ABC$ and $AED$; the two give $BE$ and $ED$.",
+        (-4.9, 4.9, -4.9, 4.9), width=400)
+f.circle(O, r); f.seg(A, B); f.seg(B, C); f.seg(C, D); f.seg(D, A); f.seg(A, C); f.seg(B, D); f.seg(A, E, "key")
+f.angle(A, B, E, 1, 30, "key"); f.angle(A, C, D, 1, 52, "key")
+for X_, n in ((A, "A"), (B, "B"), (C, "C"), (D, "D")): f.point(X_, n, O)
+f.point(E, "E", at=0)
+keep(f)
+
+# Ptolemy's inequality: not cyclic; E off BD.
+A, B, C, D = (-4.0, 0.0), (0.4, -3.2), (4.2, 0.6), (-0.6, 2.2)
+alpha = angle_at(A, C, D); k = dist(A, D) / dist(A, C)
+sgn = 1 if side(A, B, D) > 0 else -1
+E = add(A, mul(rot(sub(B, A), sgn * alpha), k))
+assert close(dist(B, E), dist(A, B) * dist(C, D) / dist(A, C)) and close(dist(E, D), dist(A, D) * dist(B, C) / dist(A, C))
+assert dist(B, E) + dist(E, D) > dist(B, D) + 0.2
+f = Fig("ptolemy-inequality", "A convex quadrilateral ABCD that is not cyclic, with the point E built as in the proof, off the diagonal BD",
+        "$ABE$ is similar to $ACD$ and $ABC$ to $AED$, as before, but $E$ is not on $BD$: $BD<BE+ED$.",
+        (-5.2, 5.4, -4.6, 3.6), width=400)
+f.seg(A, B); f.seg(B, C); f.seg(C, D); f.seg(D, A); f.seg(A, C); f.seg(B, D)
+f.seg(A, E, "key"); f.seg(B, E, "aux"); f.seg(E, D, "aux")
+f.angle(A, B, E, 1, 34, "key"); f.angle(A, C, D, 1, 34, "key")
+f.point(A, "A", at=180); f.point(B, "B", at=-90); f.point(C, "C", at=0); f.point(D, "D", at=90); f.point(E, "E", at=20)
+keep(f)
+
+# The Simson line: P on arc BC; feet D, E, F collinear.
+O, r = (0, 0), 4
+A, B, C, P = mul(deg(100), r), mul(deg(200), r), mul(deg(330), r), mul(deg(260), r)
+D, E, F = foot(P, B, C), foot(P, C, A), foot(P, A, B)
+assert close(side(D, E, F), 0, 1e-9) and dot(sub(F, A), sub(B, A)) > dot(sub(B, A), sub(B, A))
+f = Fig("simson", "Triangle ABC with a point P on arc BC of its circumcircle; the feet D, E, F of the perpendiculars from P to BC, CA and line AB lie on one line",
+        "$D$, $E$, $F$ are the feet of the perpendiculars from $P$; side $AB$ is extended beyond $B$ to $F$. Dashed: the three perpendiculars.",
+        (-6.4, 5.6, -5.4, 5.2), width=420)
+f.circle(O, r); f.seg(A, B); f.seg(B, C); f.seg(C, A); f.seg(B, F)
+f.seg(P, D, "aux"); f.seg(P, E, "aux"); f.seg(P, F, "aux")
+u = unit(sub(E, F)); f.seg(pt(F, u, -0.8), pt(E, u, 0.8), "key")
+f.right(D, P, C, 8); f.right(E, P, A, 8); f.right(F, P, A, 8)
+f.point(A, "A", O); f.point(B, "B", at=150); f.point(C, "C", O); f.point(P, "P", O)
+f.point(D, "D", at=60); f.point(E, "E", at=30); f.point(F, "F", at=180)
+keep(f)
+
+# Stewart: D at 0 on the number line, B = -m, C = n, foot H = h, AH = k.
+m, n, h, k = 3.0, 5.0, 1.4, 3.6
+B, C, D, H, A = (-m, 0), (n, 0), (0, 0), (h, 0), (h, k)
+b2, c2, d2 = dist(A, C) ** 2, dist(A, B) ** 2, dist(A, D) ** 2
+assert close(b2 * m + c2 * n, (m + n) * (d2 + m * n))
+f = Fig("stewart", "Triangle ABC with the cevian AD and the altitude AH; BD = m, DC = n, AD = d",
+        "With $D$ at $0$ on line $BC$: $B=-m$, $C=n$, and the foot $H$ of the altitude at $h$. The right triangles $ABH$, $ADH$, $ACH$ share the leg $AH$.",
+        (-4.0, 6.0, -1.4, 4.6), width=420)
+f.seg(A, B); f.seg(A, C); f.seg(B, C); f.seg(A, D, "key"); f.seg(A, H, "aux"); f.right(H, A, C, 9)
+f.point(A, "A", at=90); f.point(B, "B", at=200); f.point(C, "C", at=-20); f.point(D, "D", at=-90); f.point(H, "H", at=-90)
+f.length(B, D, "m", side=-1, italic=True); f.length(D, C, "n", side=-1, italic=True)
+f.length(A, B, "c", side=1, italic=True); f.length(C, A, "b", side=1, italic=True); f.length(D, A, "d", side=1, italic=True)
+keep(f)
+
+# Brahmagupta: lines DA and CB meet at E beyond A and B; EAB ~ ECD.
+O, r = (0, 0), 4
+A, B, C, D = mul(deg(128), r), mul(deg(62), r), mul(deg(-28), r), mul(deg(208), r)
+E = inter(D, A, C, B)
+assert dist(E, A) < dist(E, D) and dist(E, B) < dist(E, C)
+assert close(dist(E, A) / dist(E, C), dist(A, B) / dist(C, D)) and close(dist(E, B) / dist(E, D), dist(A, B) / dist(C, D))
+f = Fig("brahmagupta-proof", "A cyclic quadrilateral ABCD whose sides DA and CB, extended, meet at E; triangles EAB and ECD are similar",
+        "$ABCD=ECD$ minus the similar triangle $EAB$, with ratio $\\tfrac{AB}{CD}$; Heron's formula for $ECD$ gives the area.",
+        (-4.9, 4.9, -4.9, 13.2), width=340)
+f.poly([E, C, D], "ff"); f.poly([E, A, B], "ff2")
+f.circle(O, r); f.seg(A, B); f.seg(B, C); f.seg(C, D); f.seg(D, A); f.seg(A, E, "aux"); f.seg(B, E, "aux")
+for X_, n in ((A, "A"), (B, "B"), (C, "C"), (D, "D")): f.point(X_, n, O)
+f.point(E, "E", at=90)
+keep(f)
+
+js = ("// Generated by tools/curriculum/figures/g2_05.py from exact coordinates; do not edit by hand.\n"
+      "window.MATH_CURRICULUM_FIGURES = window.MATH_CURRICULUM_FIGURES || {};\n"
+      f"window.MATH_CURRICULUM_FIGURES[\"{KEY}\"] = {json.dumps(FIGS, ensure_ascii=False, indent=1)};\n")
+if "--check" in sys.argv:
+    ok = OUT.exists() and OUT.read_text(encoding="utf-8") == js
+    print("figures", "up to date" if ok else "STALE"); sys.exit(0 if ok else 1)
+OUT.write_text(js, encoding="utf-8"); print(len(FIGS), "figures written")
