@@ -4220,6 +4220,7 @@ window.MATH_CURRICULUM_SHELF = {
   "geometry-2/G2.3",
   "geometry-2/G2.4",
   "geometry-2/G2.5",
-  "geometry-2/G2.6"
+  "geometry-2/G2.6",
+  "combinatorics-2/C2.5"
  ]
 };

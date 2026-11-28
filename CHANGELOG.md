@@ -2,6 +2,13 @@
 
 **2026-11-28**
 
+- **New curriculum: C2.5 Counting with Recurrence Relations.** Batch 2's second chapter (preview `#/preview/combinatorics-2/c2.5`).
+  - **Content:** the domino recurrence with its three checks (disjoint, exhaustive, reversible) and $T_0=1$; ring colorings with a start state and $(k-1)^n+(-1)^n(k-1)$; walks with the vertex as the state, merging symmetric vertices; lattice tables with forbidden points and a boundary; finding the state in unfamiliar problems, and recursion for probability (the lost boarding pass); the derangement recurrences; runs, switches and pattern states. It has 11 Examples, 9 Checkpoints, 21 Practice Problems, 12 Review Problems and 6 Challenge Problems, with 3 figures; tables of values do the work figures do in geometry.
+  - **Verification:** `verify/c2_05.py` recomputes 47 values by listing the objects themselves (never by the chapter's recurrence), and probabilities by following the random process exactly.
+  - **Phase 1 pilot problems kept:** all six, and both own items.
+  - **A disputed key:** 2020 Duke Math Meet Individual 7 is stored as 241 (the official answer); exact enumeration gives $\tfrac5{36}$, so $m+n=41$. It is not placed.
+  - **Fixes:** `tools/gates.sh` now runs every chapter's figure and verification scripts, not only geometry's; wide tables no longer widen a phone page.
+
 - **New curriculum: A2.8 Composite and Inverse Functions.** Batch 2's first chapter (preview `#/preview/algebra-2/a2.8`).
   - **Content:** composites and their domains, associativity, one-to-one composites, cycles of iterates; inverses, the horizontal line test, restricted branches; the reflection property, reversing composites, self-inverse fractions, inverse values without formulas, and why an increasing function meets its inverse only on $y=x$. It has 10 Examples, 8 Checkpoints, 21 Practice Problems, 14 Review Problems and 6 Challenge Problems, with 3 graph figures.
   - **Verification:** `verify/a2_08.py` recomputes 47 values.

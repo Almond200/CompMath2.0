@@ -53,13 +53,13 @@ A3.3 builds on A2.13 rather than repeating it: A2.13.1 introduced Newton sums an
 
 ## 5. Tooling
 
-The preview route, the chapter lint, the browser check, the candidate finder and the verification framework are already generic by book. Added for this batch: `figlib.curve`, a polyline for function graphs (axes and their labels use the existing `seg` and `tag`).
+The preview route, the chapter lint, the browser check, the candidate finder and the verification framework are already generic by book. Added for this batch: `figlib.curve`, a polyline for function graphs (axes and their labels use the existing `seg` and `tag`); `LearnAnswer.sameExpression` for answers that are expressions (A2.8). Fixed during C2.5: `tools/gates.sh` ran only the geometry figure and verification scripts (`g*.py`); it now runs every chapter's. A wide table no longer widens a phone page (KaTeX's hidden MathML copy escaped the table's scroller; `.cp-table-wrap` is now `position: relative`).
 
 ## 6. Status
 
 | Chapter | Stage | Notes |
 |---|---|---|
 | A2.8 | S4 written and verified | 59 items (10 Examples, 8 Checkpoints, 21 Practice, 14 Review, 6 Challenge); 3 graph figures; `verify/a2_08.py` 47 values; expression answers graded by `LearnAnswer.sameExpression` (new) |
-| C2.5 | S1 planned | |
+| C2.5 | S4 written and verified | 59 items (11 Examples, 9 Checkpoints, 21 Practice, 12 Review, 6 Challenge); 3 figures (first-column split, cube by distance, a path table); `verify/c2_05.py` 47 values, every count by listing the objects; one stored key disputed (2020 Duke 7, not placed) |
 | N2.1 | S1 planned | |
 | A3.3 | S1 planned | |

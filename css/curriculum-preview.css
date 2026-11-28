@@ -97,7 +97,8 @@
 .cp-root .cp-sol { margin-top: 12px; }
 
 /* Tables */
-.cp-table-wrap { display: block; max-width: 100%; margin: 8px 0 18px; overflow-x: auto; }
+/* position: relative keeps KaTeX's absolutely positioned MathML copy inside the scroller (else wide tables widen the page). */
+.cp-table-wrap { position: relative; display: block; max-width: 100%; margin: 8px 0 18px; overflow-x: auto; }
 .cp-table { border-collapse: collapse; font-size: calc(14.5px * var(--tx)); line-height: 1.5; min-width: 100%; }
 .cp-table th, .cp-table td { padding: 7px 12px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
 .cp-table thead th { font-weight: 700; color: var(--text-dim); font-size: calc(13px * var(--tx)); background: var(--bg-panel); }
