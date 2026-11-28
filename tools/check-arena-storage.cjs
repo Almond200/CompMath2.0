@@ -470,11 +470,17 @@ async function checkAnchorReview(browser) {
   const panel = page.locator('.review-mistake');
   await panel.locator('summary').click();
   await panel.locator('[data-mistake-reason="starting"]').click();
-  await panel.getByRole('link',{name:'Proving that the corner lengths match'}).waitFor();
-  assert.deepEqual(await panel.locator('[data-practice-card]').evaluateAll(links => links.map(link => link.dataset.practiceCard)),
+  const next = page.locator('.review-next');
+  const guidance = next.locator('[data-review-guidance]');
+  await guidance.getByRole('link',{name:'Proving that the corner lengths match'}).waitFor();
+  assert.equal(await panel.getByRole('link').count(),0);
+  assert.deepEqual(await guidance.locator('[data-practice-card]').evaluateAll(links => links.map(link => link.dataset.practiceCard)),
     ['pythagorean-theorem', 'triangle-congruence']);
   await panel.locator('[data-mistake-reason="timing"]').click();
-  const retry = panel.getByRole('link',{name:'Try this problem again untimed'});
+  const retry = guidance.getByRole('link',{name:'Try this problem again untimed'});
+  await panel.locator('[data-mistake-reason="concept"]').click();
+  await guidance.locator('a[href="#/f/pythagorean-theorem"]').waitFor();
+  assert.equal(await next.locator('a[href="#/f/pythagorean-theorem"]:visible').count(),1);
   assert.equal(await retry.getAttribute('href'), '#/practice/retry/' + slug);
   await retry.click();
   await page.locator('#finish-practice').waitFor();

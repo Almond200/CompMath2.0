@@ -6346,6 +6346,7 @@
     ].filter(([, links]) => links.length);
     if (!sections.length) return "";
     return `<div class="review-next chain-study"><h4 class="chain-study-h">Next steps</h4>
+      ${window.MATH_REVIEW_GUIDANCE?.[p.slug] ? '<div data-review-guidance hidden></div>' : ""}
       ${sections.map(([label, links]) => `<div class="review-resource-group"><h5>${label}</h5>${resourceList(links)}</div>`).join("")}</div>`;
   }
   function reviewGuidanceHtml(problem, guide, reasons) {
@@ -6357,7 +6358,7 @@
     if (reasons.includes("starting") || reasons.includes("recognition")) {
       if (guide.practiceChoices) {
         const choices = guide.practiceChoices.map(([card, label]) => cardPracticeLink(card, label));
-        items.push("Which step would you like to practice? " + inlineStudyLinks(choices));
+        items.push("Choose a skill to practice · " + inlineStudyLinks(choices));
       } else {
         items.push(cardPracticeLink(guide.practiceCard, "Practice " + BY_ID[guide.practiceCard].formula.name));
       }
@@ -6377,11 +6378,9 @@
     const status = details.querySelector(".review-mistake-status");
     const guide = window.MATH_REVIEW_GUIDANCE?.[slug];
     const problem = PROBLEM_BY_SLUG[slug];
-    let guidance;
-    if (guide && problem) {
-      guidance = document.createElement("div");
-      clear.after(guidance);
-    }
+    const nextSteps = panel.querySelector(".review-next");
+    const guidance = nextSteps?.querySelector("[data-review-guidance]");
+    let displayedReasons;
     let reasons = initial || [], busy = initial === undefined;
     const update = () => {
       for (const button of buttons) {
@@ -6389,9 +6388,17 @@
         button.setAttribute("aria-disabled", String(busy));
       }
       selection.textContent = reasons.length ? `${reasons.length} selected` : "Optional";
-      if (guidance) {
+      if (guidance && reasons !== displayedReasons) {
+        displayedReasons = reasons;
+        guidance.hidden = !reasons.length;
         guidance.innerHTML = reviewGuidanceHtml(problem, guide, reasons);
         renderMath(guidance);
+        const recommended = new Set([...guidance.querySelectorAll("a")].map(link => link.href));
+        for (const group of nextSteps.querySelectorAll(".review-resource-group")) {
+          const items = [...group.querySelectorAll("li")];
+          for (const item of items) item.hidden = recommended.has(item.querySelector("a")?.href);
+          group.hidden = items.every(item => item.hidden);
+        }
       }
       clear.hidden = reasons.length === 0;
       clear.setAttribute("aria-disabled", String(busy));
