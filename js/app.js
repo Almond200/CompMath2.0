@@ -6346,6 +6346,26 @@
     return `<div class="review-next chain-study"><h4 class="chain-study-h">Next steps</h4>
       ${sections.map(([label, links]) => `<div class="review-resource-group"><h5>${label}</h5>${resourceList(links)}</div>`).join("")}</div>`;
   }
+  function reviewGuidanceHtml(problem, guide, reasons) {
+    if (!reasons.length) return "";
+    const items = [];
+    if (reasons.includes("concept")) {
+      items.push("Review the main idea · " + inlineStudyLinks(problem.mainCards.map(cardTextLink)));
+    }
+    if (reasons.includes("starting") || reasons.includes("recognition")) {
+      if (guide.practiceChoices) {
+        const choices = guide.practiceChoices.map(([card, label]) => cardPracticeLink(card, label));
+        items.push("Which step would you like to practice? " + inlineStudyLinks(choices));
+      } else {
+        items.push(cardPracticeLink(guide.practiceCard, "Practice " + BY_ID[guide.practiceCard].formula.name));
+      }
+    }
+    if (reasons.includes("carelessness")) items.push(escapeAttr(guide.check));
+    if (reasons.includes("timing")) {
+      items.push('<button type="button" class="hp-btn hp-btn-soft" data-retry-anchor>Try this problem again untimed</button>');
+    }
+    return '<p><strong>Key idea</strong> ' + escapeAttr(guide.insight) + '</p>' + resourceList(items);
+  }
   function wireMistakeReview(panel, slug, {source, setId, initial}) {
     const details = panel.querySelector(".review-mistake");
     if (!details) return;
@@ -6353,6 +6373,20 @@
     const selection = details.querySelector("[data-mistake-selection]");
     const clear = details.querySelector(".review-mistake-clear");
     const status = details.querySelector(".review-mistake-status");
+    const guide = window.MATH_REVIEW_GUIDANCE?.[slug];
+    const problem = PROBLEM_BY_SLUG[slug];
+    let guidance;
+    if (guide && problem) {
+      guidance = document.createElement("div");
+      clear.after(guidance);
+      guidance.addEventListener("click", event => {
+        if (!event.target.closest("[data-retry-anchor]")) return;
+        topicPracticeSet = practiceSessions.create(refShort(problem.ref), "Any", [slug]);
+        markPaperProblems(topicPracticeSet, [problem]);
+        savePractice();
+        location.hash = "#/practice/set/" + topicPracticeSet.id;
+      });
+    }
     let reasons = initial || [], busy = initial === undefined;
     const update = () => {
       for (const button of buttons) {
@@ -6360,6 +6394,10 @@
         button.setAttribute("aria-disabled", String(busy));
       }
       selection.textContent = reasons.length ? `${reasons.length} selected` : "Optional";
+      if (guidance) {
+        guidance.innerHTML = reviewGuidanceHtml(problem, guide, reasons);
+        renderMath(guidance);
+      }
       clear.hidden = reasons.length === 0;
       clear.setAttribute("aria-disabled", String(busy));
     };
