@@ -16,7 +16,7 @@
 
 ## Running the checks in a cloud session
 
-`./tools/gates.sh` runs the convention, topic, list, shelf, topic-tree, practice-gap, diagram, statement, lab and database checks, stopping at the first failure. It does not run `check-labels.py` or the five regression suites below. It writes logs to `/tmp`; if that path is unavailable, run the constituent commands with logs in a writable directory.
+`./tools/gates.sh` runs the convention, topic, list, shelf, topic-tree, practice-gap, diagram, statement, lab and database checks, stopping at the first failure. It does not run `check-labels.py` or the five regression suites below. Since batch 1 of the new curriculum it also runs the curriculum checks (`tools/curriculum/`), whose verification scripts need Python's `sympy` (`python3 -m pip install sympy`; CI installs it in `.github/workflows/checks.yml`). It writes logs to `/tmp`; if that path is unavailable, run the constituent commands with logs in a writable directory.
 
 ```bash
 export JSC=$PWD/tools/jsc-node
