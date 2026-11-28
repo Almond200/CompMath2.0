@@ -327,7 +327,11 @@
 
   // Two expressions in one variable agree when they agree at several sample points (used by the new
   // curriculum's preview for answers such as (3x+1)/(4x+1); "same" above is unchanged). Points where
-  // both are undefined are skipped; at least three points must be compared.
+  // both are undefined are skipped; at least three points must be compared. This is a numerical test of
+  // equality as functions at seven fixed points, not a proof of identity; its known limits (domain
+  // differences ignored, restricted-domain answers rejected, no abs(), real odd roots of negatives
+  // undefined, fixed points and tolerance) are recorded in AUDITS.md, "Expression answers: limits of the
+  // numerical check". Authors follow curriculum/AUTHORING-STANDARD.md §11, "Answers that are expressions".
   function sameExpression(a, b, variable) {
     let pa, pb;
     try { pa = parse(a, true, false, variable); pb = parse(b, true, false, variable); } catch (e) { return false; }

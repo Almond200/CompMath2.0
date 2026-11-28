@@ -2,6 +2,33 @@
 
 **2026-11-28**
 
+- **Pilot phase approved; review corrections.** The owner approved the cross-subject pilot batch and authorized full production, starting with the rest of Geometry II. Targeted corrections (AUDITS.md, "Pilot review corrections"):
+  - **A2.8:** a proved theorem for self-inverse fractions (the identity is the exception); iterates keep their domain restrictions.
+  - **A3.3:** a full derivation of Newton's identities; exact root and degree statements for transformed roots; odd against even multiplicity; the hypotheses and converse of the finite-difference theorem; the exact condition for remainders from roots; a lemma justifying the minimal-polynomial claims.
+  - **N2.1:** the root bound modulo a prime is proved where a Challenge Problem uses it.
+  - **Expression answers:** the limits of the numerical check are documented for technical review.
+  - **Disputed key:** the 2020 Duke key is left for Codex (QUESTIONS.md).
+
+- **New curriculum: A3.3 Advanced Polynomial Structure and Root Problems.** Batch 2's last chapter, the first of Volume III (preview `#/preview/algebra-3/a3.3`). Batch 2 is complete and stops for review.
+  - **Content:** transformed roots and Newton's identities (proved, with the $kc_k$ slip), and a non-symmetric contrast; repeated roots by comparing coefficients, with no derivatives needed; interpolation as "vanish at the nodes", and finite differences; remainders from the divisor's roots, reducing powers, and the polynomial CRT; identities attacked by degree, leading coefficient, values and a final check; minimal polynomials, palindromic substitution, and many-to-one transformations (2026 AIME II 11: a forced zero, then existence); real roots located by sign changes, degree and multiplicity. Volume III style: problems are not labelled by method. It has 12 Examples, 8 Checkpoints, 22 Practice Problems, 13 Review Problems and 6 Challenge Problems, with 2 graphs.
+  - **Verification:** `verify/a3_03.py` recomputes 48 values from the roots themselves (40-digit), by solving the stated conditions, or by search. The Phase 1 pilot 2026 AIME II 11, never independently checked, is recomputed: exactly seven signed sums at $n=132$, and at no larger $n$ up to $3000$.
+  - **Phase 1 pilot problems kept:** all seven, and the own contrast item.
+
+- **Study recommendations from review answers.** In the review of the ten anchor problems, the cards a learner names in a mistake's follow-up questions now count directly in What to study, weighted by the reason (a missing concept counts most, uncertainty least); changing a mark withdraws its evidence (Codex PR #491). Unfinished regular Practice sets no longer push recommendations: an unanswered problem counts for nothing and a wrong one for little unless the learner marked a specific mistake; mocks are unchanged (Codex PR #492).
+- **Batch 2 so far merged into `main`** by the owner: the batch-1 review fixes, the batch-2 plan and A2.8 (PR #493). C2.5 and N2.1 follow in the next PR.
+
+- **New curriculum: N2.1 Modular Inverses and the Chinese Remainder Theorem.** Batch 2's third chapter (preview `#/preview/number-theory-2/n2.1`).
+  - **Content:** inverses exist exactly for units, found by running Euclid backward; only units cancel; $ax\equiv b$ with $d$ solutions or none; the CRT proved by counting (a residue table) and by construction, with successive substitution and the CRT on exponents; compatibility for moduli that share a factor, merging and splitting conditions; one system by both constructions and counting in a range; solution counts multiply, and $x^2\equiv x$ has $2^{\omega(m)}$ solutions. It has 10 Examples, 9 Checkpoints, 19 Practice Problems, 13 Review Problems and 6 Challenge Problems, with 1 figure and 3 residue tables.
+  - **Verification:** `verify/n2_01.py` recomputes 46 values by exhaustive search over residues and checks the theorems for every modulus up to $60$.
+  - **Phase 1 pilot problems kept:** all six, and the three own items.
+
+- **New curriculum: C2.5 Counting with Recurrence Relations.** Batch 2's second chapter (preview `#/preview/combinatorics-2/c2.5`).
+  - **Content:** the domino recurrence with its three checks (disjoint, exhaustive, reversible) and $T_0=1$; ring colorings with a start state and $(k-1)^n+(-1)^n(k-1)$; walks with the vertex as the state, merging symmetric vertices; lattice tables with forbidden points and a boundary; finding the state in unfamiliar problems, and recursion for probability (the lost boarding pass); the derangement recurrences; runs, switches and pattern states. It has 11 Examples, 9 Checkpoints, 21 Practice Problems, 12 Review Problems and 6 Challenge Problems, with 3 figures; tables of values do the work figures do in geometry.
+  - **Verification:** `verify/c2_05.py` recomputes 47 values by listing the objects themselves (never by the chapter's recurrence), and probabilities by following the random process exactly.
+  - **Phase 1 pilot problems kept:** all six, and both own items.
+  - **A disputed key:** 2020 Duke Math Meet Individual 7 is stored as 241 (the official answer); exact enumeration gives $\tfrac5{36}$, so $m+n=41$. It is not placed.
+  - **Fixes:** `tools/gates.sh` now runs every chapter's figure and verification scripts, not only geometry's; wide tables no longer widen a phone page.
+
 - **New curriculum: A2.8 Composite and Inverse Functions.** Batch 2's first chapter (preview `#/preview/algebra-2/a2.8`).
   - **Content:** composites and their domains, associativity, one-to-one composites, cycles of iterates; inverses, the horizontal line test, restricted branches; the reflection property, reversing composites, self-inverse fractions, inverse values without formulas, and why an increasing function meets its inverse only on $y=x$. It has 10 Examples, 8 Checkpoints, 21 Practice Problems, 14 Review Problems and 6 Challenge Problems, with 3 graph figures.
   - **Verification:** `verify/a2_08.py` recomputes 47 values.

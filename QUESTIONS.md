@@ -12,6 +12,10 @@ P54–P69 and TQ6–TQ19 are settled (P64–P69 approved 2026-11-11 and written 
 
 - **`2026-hmmt-february-geometry-4`.** Resolved by Codex PR #484: the official answer is $7\sqrt3/3$, the value the new G2.2 verified; the app key now accepts it in both equivalent forms. The audit found one more mistranscribed key from the same import (Combinatorics #6), also corrected (AUDITS.md, "HMMT February 2026 answer-key corrections").
 
+### Answer key to investigate (found 2026-11-28, for Codex's database lane)
+
+- **`2020-duke-math-meet-individual-7`** (spider on a hexagonal web of side $4$; probability of being at the edge or the centre after four minutes, as $m+n$). The stored key $241$ is the official answer, but exact enumeration of all $6^4$ walks on the triangular lattice gives $\tfrac{90}{1296}$ at the centre and $\tfrac{90}{1296}$ at distance $4$, so $\tfrac5{36}$ and $m+n=41$. The official solution's casework appears to omit paths (for example forward, sideways, back, back). The owner has left this for Codex to investigate (2026-11-28); Claude has not changed the key. C2.5 does not place the problem (`curriculum/packets/C2.5.md`, "Considered and excluded").
+
 ### Figure to check (found 2026-11-28, for Codex's database lane)
 
 - **`1955-ahsme-29`** (`js/data/problems/figures/amc12/1955/29.svg`). The key (E) $a+b$ is right for the intended configuration, but the stored figure is not to scale. The segments drawn as $PA$ and $PB$ are not perpendicular to the radii at $A$ and $B$. The drawn arcs measure about $a\approx83^\circ$ and $b\approx138^\circ$, and the drawn $\angle APB\approx162^\circ$, which matches none of the choices. Depending on where $P$ lies, the tangents meet at $\angle APB=a+b$ or at $180^\circ-(a+b)$. A redraw to scale would remove the ambiguity, for example radii $2$ and $1.5$ with $a=40^\circ$ and $b=60^\circ$, which puts $P$ just above $R$ with $\angle APB=100^\circ$. The new G2.4 does not place the problem for this reason (`curriculum/packets/G2.4.md`).
