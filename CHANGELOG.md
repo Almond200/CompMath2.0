@@ -2,6 +2,9 @@
 
 **2026-11-28**
 
+- **New curriculum: batch 2 planned.** A2.8, C2.5, N2.1 and A3.3, one chapter per subject, each adapted to its subject rather than following the geometry shape (`curriculum/batches/B2-four-subjects.md`). The figure library gains `curve` for function graphs.
+- **Review next steps.** Tailored advice for the ten anchor problems now leads the Next steps list ("Key idea", "Initial recommendations based on your selections"), shown once when it repeats a general resource; the untimed retry is a text link that makes a fresh one-problem set (Codex PRs #489, #490).
+
 - **Batch 1 review fixes.** The owner's sample of G2.3–G2.6 flagged five issues, all fixed (AUDITS.md, "Batch 1 review fixes"):
   - **G2.3.3:** the equal-angle test is reproved through the midpoint of $AB$.
   - **G2.4:** a proof problem now excludes $P=O$.

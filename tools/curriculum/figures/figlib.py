@@ -90,6 +90,11 @@ class Fig:
         (x1, y1), (x2, y2) = self.X(a), self.X(b)
         self.parts.append(f'<path d="M{self.f(x1)} {self.f(y1)}L{self.f(x2)} {self.f(y2)}" fill="none" {self.STYLE[role]}/>')
         self.segs.append(((x1, y1), (x2, y2)))
+    def curve(self, pts, role="given"):
+        """A polyline through the points (a function graph sampled finely); labels avoid it like segments."""
+        xs = [self.X(p) for p in pts]
+        self.parts.append(f'<path d="M{"L".join(f"{self.f(x)} {self.f(y)}" for x, y in xs)}" fill="none" stroke-linejoin="round" {self.STYLE[role]}/>')
+        for i in range(len(xs) - 1): self.segs.append((xs[i], xs[i + 1]))
     def circle(self, c, r, role="given"):
         x, y = self.X(c)
         self.parts.append(f'<circle cx="{self.f(x)}" cy="{self.f(y)}" r="{self.f(r * self.s)}" fill="none" {self.STYLE[role]}/>')
