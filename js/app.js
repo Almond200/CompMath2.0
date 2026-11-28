@@ -3161,11 +3161,11 @@
 
       if (P.rows.time) rows.push(P.rows.time);
     }
-    // Role: the authored sentence, plus how often the card is the problem's recorded main idea.
+    // Role: the authored sentence, plus how often the card appears among the recorded main ideas.
     // A formula is never said to solve a problem, only to be its central idea.
-    const withMain = probs.filter(p => p.main);
+    const withMain = probs.filter(p => p.mainCards.length);
     const mainTxt = withMain.length
-      ? ` ${k === "formula" ? "The main idea" : k === "method" ? "The primary move" : "The problem's main shape"} in ${withMain.filter(p => p.main === f.id || p.main === TWIN_OF[f.id]).length} of the ${withMain.length} problem${withMain.length === 1 ? "" : "s"} where one is recorded.`
+      ? ` ${k === "formula" ? "A main idea" : k === "method" ? "A primary move" : "A main shape"} in ${withMain.filter(p => p.mainCards.includes(f.id) || p.mainCards.includes(TWIN_OF[f.id])).length} of the ${withMain.length} problem${withMain.length === 1 ? "" : "s"} with main ideas recorded.`
       : "";
     if (authored || mainTxt) rows.push(row("Role", `${authored ? linkifyCards(authored) : ""}${mainTxt}`));
     // A pattern's methods are listed under "Methods and Formulas to Try", so its profile does not
@@ -6270,22 +6270,21 @@
   // when the learner opts in for that kind of set (Settings, Practice; off by default).
   const practiceFeedsArena = set => !!set && (isMock(set) ? state.mockStudy === "on" : state.setStudy === "on");
   // Study recommendations weigh each card a missed problem cites by how much the miss says about it
-  // (js/arena.js, setCardWeight). The problem's main idea, or a card whose home topic is one of the
-  // problem's own topics (or under one), counts fully. Any other card is a supporting step, and the
-  // more problems cite it the less a miss says: full weight up to 40 citing problems, then falling as
-  // the square root, to 0.23 for the Pythagorean theorem (777) and a floor of 0.2. Repeated misses still
-  // bring a common card forward; one or two misses no longer put it above the problems' real topics.
+  // (js/arena.js, setCardWeight). Main cards count fully, and supporting cards count at
+  // most half when the problem has explicit main cards. Outside a card's home topic,
+  // weight falls with citation count after 40 cites, to a floor of 0.2.
   let CARD_CITATIONS = null;
   function studyCardWeight(id, p) {
-    if (!p || p.main === id) return 1;
+    if (!p || p.mainCards.includes(id)) return 1;
+    const maxWeight = p.mainCards.length ? 0.5 : 1;
     const home = window.MATH_TOPIC_HOMES?.[id];
-    if (home && (p.tree || []).some(t => t === home || t.startsWith(home + "."))) return 1;
+    if (home && (p.tree || []).some(t => t === home || t.startsWith(home + "."))) return maxWeight;
     if (!CARD_CITATIONS || CARD_CITATIONS.size === 0) {
       CARD_CITATIONS = new Map();
-      for (const q of PROBLEM_DB) for (const c of new Set([q.main, ...(q.formulas || [])])) if (c) CARD_CITATIONS.set(c, (CARD_CITATIONS.get(c) || 0) + 1);
+      for (const q of PROBLEM_DB) for (const c of new Set([...q.mainCards, ...q.formulas])) CARD_CITATIONS.set(c, (CARD_CITATIONS.get(c) || 0) + 1);
     }
     const uses = CARD_CITATIONS.get(id) || 1;
-    return Math.max(0.2, Math.min(1, Math.sqrt(40 / uses)));
+    return Math.max(0.2, Math.min(maxWeight, Math.sqrt(40 / uses)));
   }
   window.Arena.setCardWeight(studyCardWeight);
   function studyEventIncluded(event) {
@@ -6322,7 +6321,7 @@
       <option value="all">All resources</option><option value="topic">Topics</option><option value="card">Cards</option></select>`;
   }
   function nextStepsHtml(p) {
-    const cards = [...new Set([p.main, ...p.formulas, ...p.trickFormulas])].filter(id => BY_ID[id]);
+    const cards = [...new Set([...p.mainCards, ...p.formulas, ...p.trickFormulas])].filter(id => BY_ID[id]);
     const paths = p.tree.map(id => [...topicPath(id)].reverse());
     const lessons = cards.map(id => lessonForCard(id, p.fam === "AIME")).filter(Boolean);
     if (!lessons.length) {
@@ -11747,7 +11746,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
         const full = PROBLEM_DB.filter(p => { const k = chainOf(p); return k.has("pattern") && k.has("method") && k.has("formula"); }).length;
         const withMethod = PROBLEM_DB.filter(p => chainOf(p).has("method")).length;
         const withCard = PROBLEM_DB.filter(p => p.formulas.length).length;
-        const withMain = PROBLEM_DB.filter(p => p.main).length, withStrategy = PROBLEM_DB.filter(p => p.hasStrategy).length;
+        const withMain = PROBLEM_DB.filter(p => p.mainCards.length).length, withStrategy = PROBLEM_DB.filter(p => p.hasStrategy).length;
         const withStatement = PROBLEM_DB.filter(hasProblemStatement).length, withKey = PROBLEM_DB.filter(hasMockAnswer).length;
         const linkedOnly = PROBLEM_DB.filter(p => !hasProblemStatement(p) && p.url).length;
         const rated = PROBLEM_DB.filter(p => Number.isFinite(p.elo)), elos = rated.map(p => p.elo).sort((x, y) => x - y);

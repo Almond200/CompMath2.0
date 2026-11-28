@@ -28,12 +28,15 @@ for (const [i, entry] of window.MATH_PROBLEM_DB.entries()) {
     (!entry.strategy && sources.linkLabel(p.fam) === 'AoPS' ? fallback : null), entry.ref);
   assert.deepEqual(p.formulas, entry.formulas || []);
   assert.deepEqual(p.trickFormulas, entry.trickFormulas || []);
+  assert.deepEqual(p.mainCards, Array.isArray(entry.main) ? entry.main : entry.main ? [entry.main] : [], entry.ref);
   assert.deepEqual(p.tree, entry.tree || []);
   assert.equal(catalog.byPaper[p.year + ' ' + p.cname].find(q => q.num === p.num), p);
 }
 assert.equal(catalog.bySlug['2021-amc-10a-1'], catalog.bySlug['2021-spring-amc-10a-1']);
 assert.equal(catalog.bySlug['2026-cmm-individual-1'], catalog.bySlug['2026-chmmc-individual-1']);
 assert.equal(catalog.bySlug['2026-amc-12b-19'].identity, catalog.bySlug['2026-amc-10b-24'].identity);
+assert.deepEqual(catalog.bySlug['2018-pumac-division-a-algebra-7'].mainCards,
+  ['generating-function-method', 'legendres-formula']);
 assert.equal(new Set(catalog.forTopic('geo').map(p => p.slug)).size, catalog.forTopic('geo').length);
 assert.equal(catalog.forTopic('missing').length, 0);
 console.log('Problem catalog: all appearance IDs, archive URLs, ratings, tags and solution shards match the sources.');

@@ -294,6 +294,13 @@ async function checkHistory() {
   const weighted = A.studyRecommendations(twoMisses,lookup,nowForStudy);
   assert.deepEqual(weighted.map(row => row.kind),['topic','topic','card'],'a common supporting card ranks below the missed topics');
   assert(weighted[2].recentMisses < weighted[0].recentMisses / 2,'its evidence is scaled by its weight');
+  A.setCardWeight(id => id === 'support' ? 0.5 : 1);
+  const severalMain = A.studyTargets({tree:[],mainCards:['primary-a','primary-b'],formulas:['primary-a','support']});
+  assert.deepEqual(severalMain, [
+    {kind:'card',id:'primary-a',weight:1},
+    {kind:'card',id:'primary-b',weight:1},
+    {kind:'card',id:'support',weight:0.5}
+  ], 'each main card appears once and supporting cards retain their study weight');
   A.setCardWeight(null);
   assert.equal(A.studyRecommendations(twoMisses,lookup,nowForStudy)[0].id,'shared-card','clearing the weight restores full weight');
   const ordinary = A.recommendations([candidate('new-a')],lookup,nowForStudy)[0].recentMisses;

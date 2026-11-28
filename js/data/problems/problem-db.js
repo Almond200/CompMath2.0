@@ -15624,7 +15624,7 @@ window.MATH_PROBLEM_DB = [
   { ref: "2018 PUMaC Division A Algebra, Problem 4", formulas: ["two-variable-identities", "cauchy-schwarz"], strategy: "", tree: ["alg.ineq.optimize.constraint"] },
   { ref: "2018 PUMaC Division A Algebra, Problem 5", formulas: ["trivial-inequality", "geometric-series", "modular-basics", "square-of-sum"], strategy: "", tree: ["alg.ineq.optimize.integer"] },
   { ref: "2018 PUMaC Division A Algebra, Problem 6", formulas: ["trig-substitution", "product-sum", "quadratic-forms", "angle-addition", "double-angle", "completing-the-square"], strategy: "", tree: ["alg.ineq.optimize.constraint"] },
-  { ref: "2018 PUMaC Division A Algebra, Problem 7", formulas: ["generating-function-method", "generalized-binomial-series", "legendres-formula", "coefficient-extraction"], strategy: "", tree: ["alg.seq.rec.nonlinear", "nt.prime.val.factorial"] },
+  { ref: "2018 PUMaC Division A Algebra, Problem 7", formulas: ["generating-function-method", "generalized-binomial-series", "legendres-formula", "coefficient-extraction"], strategy: "", tree: ["alg.seq.rec.nonlinear", "nt.prime.val.factorial"], main: ["generating-function-method", "legendres-formula"] },
   { ref: "2018 PUMaC Division A Algebra, Problem 8", formulas: ["trig-series-complex", "geometric-series", "double-summation", "symmetrizing-a-sum"], strategy: "", tree: ["alg.trig.eq.many", "alg.seq.sum.other"] },
   // ---- 2018 PUMaC Division B Algebra. Reviewed metadata only; official papers and solutions linked by the app.
   { ref: "2018 PUMaC Division B Algebra, Problem 1", formulas: ["absolute-value-rules"], strategy: "", tree: ["alg.eq.abs.eq"] },
@@ -15664,7 +15664,7 @@ window.MATH_PROBLEM_DB = [
   { ref: "2018 PUMaC Division A Geometry, Problem 8", formulas: ["isogonal-conjugate", "triangle-similarity", "law-of-sines", "tangent-chord-angle", "power-of-a-point"], strategy: "", tree: ["geo.circ.power.tangent"] },
   // ---- 2018 PUMaC Division B Geometry. Reviewed metadata only; official papers and solutions linked by the app.
   { ref: "2018 PUMaC Division B Geometry, Problem 1", formulas: ["circle-basics", "wlog-symmetry"], strategy: "", tree: ["geo.poly.composite.arcs"] },
-  { ref: "2018 PUMaC Division B Geometry, Problem 2", formulas: ["power-of-a-point", "prism-pyramid-volumes", "pythagorean-theorem"], strategy: "", tree: ["geo.solid.round.cone", "geo.solid.round.sphere"] },
+  { ref: "2018 PUMaC Division B Geometry, Problem 2", formulas: ["power-of-a-point", "prism-pyramid-volumes", "pythagorean-theorem"], strategy: "", tree: ["geo.solid.round.cone", "geo.solid.round.sphere"], main: "pythagorean-theorem" },
   { ref: "2018 PUMaC Division B Geometry, Problem 3", formulas: ["altitude-hypotenuse", "triangle-area-standard", "thales-theorem", "triangle-similarity"], strategy: "", tree: ["geo.tri.special.right", "geo.circ.power.pop"] },
   { ref: "2018 PUMaC Division B Geometry, Problem 4", formulas: ["incenter-excenter-lemma", "cyclic-equal-angles", "thales-theorem", "reflect-across-the-line"], strategy: "", tree: ["geo.tri.radii.ex", "geo.circ.cyclic"] },
   { ref: "2018 PUMaC Division B Geometry, Problem 5", formulas: ["radical-axis", "power-of-a-point", "pythagorean-theorem", "circle-equation", "point-line-distance", "tangent-facts"], strategy: "", tree: ["geo.circ.power.tangent", "geo.poly.quad.rect"] },
