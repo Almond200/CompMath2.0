@@ -303,6 +303,12 @@ async function checkHistory() {
   ], 'each main card appears once and supporting cards retain their study weight');
   A.setCardWeight(null);
   assert.equal(A.studyRecommendations(twoMisses,lookup,nowForStudy)[0].id,'shared-card','clearing the weight restores full weight');
+  const followUpRow = reason => A.studyRecommendations([{
+    ...candidate('shared-x','incorrect',0,[reason]), followUps:{[reason]:['support']}
+  }],lookup,nowForStudy)[0];
+  assert.equal(followUpRow('concept').id,'support','explicitly selected skills can outrank inferred main cards');
+  assert(followUpRow('concept').recentMisses > followUpRow('timing').recentMisses);
+  assert.equal(followUpRow('concept').attempts,1);
   const ordinary = A.recommendations([candidate('new-a')],lookup,nowForStudy)[0].recentMisses;
   const marked = A.recommendations([candidate('new-a','incorrect',0,['starting'])],lookup,nowForStudy)[0].recentMisses;
   const combined = A.recommendations([candidate('new-a','incorrect',0,['starting','carelessness'])],lookup,nowForStudy)[0].recentMisses;

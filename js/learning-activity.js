@@ -44,18 +44,34 @@
     if (data && data.version !== VERSION) throw new Error("Unsupported activity version");
     return data;
   }
-  async function saveMistakes(source, setId, item, reasons) {
+  // Keep answers under their original reason so changing a mark withdraws its evidence.
+  function reviewMark(item, reasons, answers, retry = false) {
+    const mistakes = mistakeReasons(reasons, retry);
+    const steps = root.MATH_REVIEW_GUIDANCE?.[item]?.steps || [];
+    const followUps = {};
+    for (const reason of mistakes) {
+      const ids = steps.map(step => step.card).filter(id => Array.isArray(answers?.[reason]) && answers[reason].includes(id));
+      if (ids.length) followUps[reason] = ids;
+    }
+    return { mistakes, ...(Object.keys(followUps).length ? {followUps} : {}) };
+  }
+  async function saveMistakes(source, setId, item, reasons, answers) {
+    const mark = reviewMark(item, reasons, answers);
     const event = { id: mistakeId(source, setId, item), source, type: "mistake",
-      kind: "mistake", item, outcome: mistakeReasons(reasons), at: Date.now() };
+      kind: "mistake", item, outcome: mark.mistakes, ...(mark.followUps && {followUps:mark.followUps}), at: Date.now() };
     if (root.StudyStorage?.enabled) return root.StudyStorage.appendActivity(event);
     const storage = root.localStorage;
     storage.setItem(KEY, JSON.stringify(merge(readStored(storage), { version: VERSION, events: [event] })));
   }
-  async function mistakesFor(source, setId, storage = root.localStorage) {
+  async function reviewMarksFor(source, setId, storage = root.localStorage) {
     const events = root.StudyStorage?.enabled ? await root.StudyStorage.readActivity("mistake") : entries(readStored(storage));
     const prefix = mistakePrefix(source, setId);
     return new Map(events.filter(event => event.type === "mistake" && event.id.startsWith(prefix))
-      .map(event => [event.item, mistakeReasons(event.outcome)]).filter(([, reasons]) => reasons.length));
+      .map(event => [event.item, reviewMark(event.item, event.outcome, event.followUps)]).filter(([, mark]) => mark.mistakes.length));
+  }
+  async function mistakesFor(source, setId, storage) {
+    const marks = await reviewMarksFor(source, setId, storage);
+    return new Map([...marks].map(([item, mark]) => [item, mark.mistakes]));
   }
   function record(source, type, item, outcome, kind, id) {
     const at = Date.now();
@@ -90,10 +106,10 @@
   async function practiceReviewHistory(setId, { storage = root.localStorage, practice = root.PracticeSessions, canonical = canonicalProblem } = {}) {
     const set = practice.read(storage).find(set => set.id === setId && set.status === "finished");
     if (!set) return [];
-    const marks = await mistakesFor("practice", setId, storage);
+    const marks = await reviewMarksFor("practice", setId, storage);
     return practiceProblemEvents(set, practice).map(event => {
       const mistakes = canMarkMistake(event.outcome) && marks.get(event.item);
-      return { ...event, canonicalId: canonical(event.item), ...(mistakes?.length ? { mistakes } : {}) };
+      return { ...event, canonicalId: canonical(event.item), ...(mistakes || {}) };
     });
   }
   // practiceMistakes: attach the mistakes marked in Practice reviews to Practice problems. Only
@@ -105,7 +121,7 @@
         kind === "problem" ? root.StudyStorage.readActivity("mistake") : []]);
     } else try { events = entries(readStored(storage)); } catch (error) {}
     const mistakes = new Map([...events, ...marks].filter(event => event.type === "mistake" && (event.source === "arena" || event.source === "practice"))
-      .map(event => [event.id, event.outcome]));
+      .map(event => [event.id, event]));
     events = events.filter(event => event.type !== "mistake");
     try { if (practice) sets = practice.read(storage); } catch (error) {}
     for (const set of sets) {
@@ -113,8 +129,9 @@
       events.push({ id: "practice:" + set.id, source: "practice", type: "completion",
         kind: "set", item: set.id, at: finishedAt(set), outcome: set.timedOut ? "timed-out" : "submitted" });
       events.push(...practiceProblemEvents(set, practice).map(event => {
-        const reasons = practiceMistakes && canMarkMistake(event.outcome) && mistakeReasons(mistakes.get(mistakeId("practice", set.id, event.item)));
-        return reasons?.length ? { ...event, mistakes: reasons } : event;
+        const mark = mistakes.get(mistakeId("practice", set.id, event.item));
+        return practiceMistakes && mark && canMarkMistake(event.outcome)
+          ? { ...event, ...reviewMark(event.item, mark.outcome, mark.followUps) } : event;
       }));
     }
     if (arena) {
@@ -124,12 +141,12 @@
         const reviewNumber = (indices.get(e.session) || 0) + 1;
         indices.set(e.session,reviewNumber);
         const retry = !!e.firstMiss;
-        const reasons = canMarkMistake(e.outcome, retry) &&
-          mistakeReasons(mistakes.get(mistakeId("arena", e.session, e.slug)), e.outcome === "correct" && retry);
+        const saved = mistakes.get(mistakeId("arena", e.session, e.slug));
+        const mark = saved && canMarkMistake(e.outcome, retry) && reviewMark(e.slug, saved.outcome, saved.followUps, e.outcome === "correct" && retry);
         events.push({
           id:"arena:" + e.identity, source:"arena", type:["seen","unanswered"].includes(e.outcome) ? "exposure" : "attempt",
           kind:"problem", item:e.slug, at:e.at, outcome:e.outcome, retry,
-          ...(reasons?.length ? { mistakes: reasons } : {}),
+          ...(mark?.mistakes.length ? mark : {}),
           ...(e.placement ? {placement:true} : {}), session:e.session, reviewNumber
         });
       }
@@ -138,7 +155,7 @@
     return events.map(event => event.kind === "problem" ? { ...event, canonicalId: canonical(event.item) } : event)
       .sort((a, b) => (a.at ?? 0) - (b.at ?? 0));
   }
-  const api = { KEY, merge, record, sawProblem, history, practiceReviewHistory, mistakeReasons, mistakeBoost, canMarkMistake, saveMistakes, mistakesFor, keepsNewerMistake };
+  const api = { KEY, merge, record, sawProblem, history, practiceReviewHistory, mistakeReasons, mistakeBoost, canMarkMistake, saveMistakes, reviewMarksFor, mistakesFor, keepsNewerMistake };
   if (typeof module !== "undefined") module.exports = api;
   else root.LearningActivity = api;
 })(typeof window === "undefined" ? globalThis : window);

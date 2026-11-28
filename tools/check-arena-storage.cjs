@@ -481,6 +481,18 @@ async function checkAnchorReview(browser) {
   await panel.locator('[data-mistake-reason="concept"]').click();
   await guidance.locator('a[href="#/f/pythagorean-theorem"]').waitFor();
   assert.equal(await next.locator('a[href="#/f/pythagorean-theorem"]:visible').count(),1);
+  const skill = panel.locator('[data-follow-reason="concept"] [data-skill="triangle-congruence"]');
+  await skill.click();
+  await guidance.locator('a[href="#/f/triangle-congruence"]').waitFor();
+  await page.goto(base + '/#/arena');
+  await page.locator('#arena-study .arena-study-row h4 a[href="#/f/triangle-congruence"]').waitFor();
+  await page.goto(base + '/#/arena/review/anchor-review/1');
+  await panel.locator('summary').click();
+  assert(await skill.isChecked());
+  await panel.locator('[data-mistake-reason="concept"]').click();
+  await skill.waitFor({state:'hidden'});
+  assert.deepEqual((await page.evaluate(async slug =>
+    (await LearningActivity.reviewMarksFor('arena','anchor-review')).get(slug),slug)).followUps,undefined);
   assert.equal(await retry.getAttribute('href'), '#/practice/retry/' + slug);
   await retry.click();
   await page.locator('#finish-practice').waitFor();
