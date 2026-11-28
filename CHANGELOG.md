@@ -2,6 +2,13 @@
 
 **2026-11-28**
 
+- **Pilot phase approved; review corrections.** The owner approved the cross-subject pilot batch and authorized full production, starting with the rest of Geometry II. Targeted corrections (AUDITS.md, "Pilot review corrections"):
+  - **A2.8:** a proved theorem for self-inverse fractions (the identity is the exception); iterates keep their domain restrictions.
+  - **A3.3:** a full derivation of Newton's identities; exact root and degree statements for transformed roots; odd against even multiplicity; the hypotheses and converse of the finite-difference theorem; the exact condition for remainders from roots; a lemma justifying the minimal-polynomial claims.
+  - **N2.1:** the root bound modulo a prime is proved where a Challenge Problem uses it.
+  - **Expression answers:** the limits of the numerical check are documented for technical review.
+  - **Disputed key:** the 2020 Duke key is left for Codex (QUESTIONS.md).
+
 - **New curriculum: A3.3 Advanced Polynomial Structure and Root Problems.** Batch 2's last chapter, the first of Volume III (preview `#/preview/algebra-3/a3.3`). Batch 2 is complete and stops for review.
   - **Content:** transformed roots and Newton's identities (proved, with the $kc_k$ slip), and a non-symmetric contrast; repeated roots by comparing coefficients, with no derivatives needed; interpolation as "vanish at the nodes", and finite differences; remainders from the divisor's roots, reducing powers, and the polynomial CRT; identities attacked by degree, leading coefficient, values and a final check; minimal polynomials, palindromic substitution, and many-to-one transformations (2026 AIME II 11: a forced zero, then existence); real roots located by sign changes, degree and multiplicity. Volume III style: problems are not labelled by method. It has 12 Examples, 8 Checkpoints, 22 Practice Problems, 13 Review Problems and 6 Challenge Problems, with 2 graphs.
   - **Verification:** `verify/a3_03.py` recomputes 48 values from the roots themselves (40-digit), by solving the stated conditions, or by search. The Phase 1 pilot 2026 AIME II 11, never independently checked, is recomputed: exactly seven signed sums at $n=132$, and at no larger $n$ up to $3000$.

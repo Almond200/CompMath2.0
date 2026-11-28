@@ -137,6 +137,8 @@ The stages of §2 are a toolbox, not a template. A section uses those its purpos
 
 ## 11. Practice (owner, 2026-11-28)
 
+**Answers that are expressions** (owner, 2026-11-28). An answer in a variable carries `variable: "x"` and is graded by `LearnAnswer.sameExpression`, which compares the two expressions numerically at seven fixed points ($0.37, 1.91, -2.43, 3.17, 5.71, -0.83, 7.29$). It is a test of equality as functions, not a proof, and its limits are recorded in AUDITS.md ("Expression answers: limits of the numerical check"). So an author: uses an expression answer only when the answer really is a function of the variable (not a number in disguise); makes sure the expected answer is defined and real at no fewer than three of the seven points (for example $\sqrt{x-6}$ is defined at only one, and a correct answer would be marked wrong); does not rely on the check to enforce a domain or a simplified form ($\frac{x^2-1}{x-1}$ is accepted for $x+1$), so a problem whose answer must state a domain or a form asks for that separately; avoids $|x|$ (the parser has no absolute value) and odd roots of negative values (evaluated as undefined); and adds the item to the chapter's verification script with its `variable`, which compares the chapter's answer with the independently computed expression by the same function.
+
 Students become independent through the progression of problem difficulty and structure, not through partial solutions. Each chapter therefore has substantial independent practice, mostly from the contest archive, with our own problems where they serve a purpose the archive cannot (a reverse problem with chosen numbers, a conceptual contrast, a small first application).
 
 **How much.** For a substantial intermediate chapter, aim for about:

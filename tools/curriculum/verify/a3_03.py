@@ -237,6 +237,40 @@ V["ch-pumac23"] = sum(v for v in range(1, 5001) if v % 1700 == 0)
 M = 2015 * 2014 * 2013; base = 2017 + 1006 * 2015 * 2014
 assert 0 < base < M; V["ch-pumac16"] = base % M % 2016
 
+
+# ---- statements added by the owner's corrections (2026-11-28) ----
+# thm-transform: a Mobius substitution loses exactly the roots equal to alpha/gamma and adds none.
+al_, be_, ga_, de_ = 2, 3, 1, 5                                   # h(y) = (2y+3)/(y+5), alpha*delta - beta*gamma = 7
+Pm = sp.expand((x - 2) * (x + 1) * (x - 4))                       # one root equals alpha/gamma = 2
+Qm = sp.expand(sp.cancel((ga_ * y + de_) ** 3 * Pm.subs(x, (al_ * y + be_) / (ga_ * y + de_))))
+assert sp.degree(Qm, y) == 2 and Qm.subs(y, -sp.Rational(de_, ga_)) != 0
+assert sorted(sp.solve(Qm, y)) == sorted(sp.solve(sp.Eq((al_ * y + be_) / (ga_ * y + de_), r_), y)[0] for r_ in (-1, 4))
+assert sp.degree(sp.expand(x ** 3 * (x * (x - 1) * (x - 2)).subs(x, 1 / x)), x) == 2   # reversal drops a zero root
+# thm-newton for k < n, every k, on a quintic (the matching-terms proof covers all k)
+cs5 = [3, -1, 4, 1, -5]
+rs5 = sp.Poly(x ** 5 + sum(c * x ** (4 - i) for i, c in enumerate(cs5)), x).nroots(n=40)
+pw = lambda kk: sum(r ** kk for r in rs5)
+for kk in range(1, 6):
+    tot = pw(kk) + sum(cs5[j - 1] * pw(kk - j) for j in range(1, kk)) + kk * cs5[kk - 1]
+    assert abs(complex(tot)) < 1e-25
+# thm-parity: sign change at a root of odd multiplicity only
+for m_ in range(1, 6):
+    Pp = (x - 1) ** m_ * (x + 3)
+    assert (Pp.subs(x, sp.Rational(99, 100)) * Pp.subs(x, sp.Rational(101, 100)) < 0) == (m_ % 2 == 1)
+# thm-diff converse: Newton's forward formula reproduces a cubic sequence
+u = [n ** 3 - 4 * n + 7 for n in range(1, 12)]
+def delta(seq, j):
+    for _ in range(j): seq = [seq[i + 1] - seq[i] for i in range(len(seq) - 1)]
+    return seq
+assert all(u[n - 1] == sum(sp.binomial(n - 1, j) * delta(u, j)[0] for j in range(4)) for n in range(1, 12))
+# thm-rem: the distinct-root condition is needed
+assert sp.rem(x ** 2 - 1, (x - 1) ** 2, x) != 0
+# lem-indep and the cube used in the 2017 Duke solution
+alpha7 = sp.sqrt(7) + sp.sqrt(13)
+assert sp.expand(alpha7 ** 3 - (46 * sp.sqrt(7) + 34 * sp.sqrt(13))) == 0
+assert sp.minimal_polynomial(alpha7, x) == x ** 4 - 40 * x ** 2 + 36
+assert sp.expand((sp.sqrt(2) + sp.sqrt(3)) ** 3 - (11 * sp.sqrt(2) + 9 * sp.sqrt(3))) == 0
+
 V = {kk: (v if isinstance(v, str) else (v if isinstance(v, sp.Basic) else sp.Integer(v))) for kk, v in V.items()}
 LETTER = {kk: (l, sp.nsimplify(v)) for kk, (l, v) in LETTER.items()}
 finish("algebra-3/A3.3", V, LETTER)

@@ -153,6 +153,11 @@ assert roots(sp.prod([x - j for j in range(1, 11)]) * (x ** 2 + 1) ** 20, 11) ==
 assert roots(sp.prod([x - j for j in range(1, 51)]), 61) == 50
 V["ch-pumac13"] = 50
 
+# The bridge in ch-pumac13 (owner's correction, 2026-11-28): at most deg roots modulo a prime, not modulo 8
+for p_ in (3, 5, 7, 11):
+    for coeffs in itertools.product(range(p_), repeat=3):
+        assert sum(1 for r in range(p_) if (r ** 3 + coeffs[0] * r * r + coeffs[1] * r + coeffs[2]) % p_ == 0) <= 3
+assert [r for r in range(8) if r * r % 8 == 1] == [1, 3, 5, 7]
 V = {k: (v if isinstance(v, str) else I(v)) for k, v in V.items()}
 LETTER = {k: (l, sp.nsimplify(v)) for k, (l, v) in LETTER.items()}
 finish("number-theory-2/N2.1", V, LETTER)

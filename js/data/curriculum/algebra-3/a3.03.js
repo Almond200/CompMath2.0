@@ -30,12 +30,14 @@ __Transform the roots.__ If a quantity is a sum or product over the roots of the
 :::theorem thm-transform | Polynomials with transformed roots | root transformations
 Let $P(x)=\prod_{i=1}^n(x-r_i)$. Then
 - $P(x-h)$ has roots $r_i+h$;
-- $x^nP(1/x)$ has roots $\frac1{r_i}$ (when every $r_i\ne0$);
+- $x^nP(1/x)=\prod(1-r_ix)$ has roots $\frac1{r_i}$ for the nonzero $r_i$; its degree is $n$ minus the number of $r_i$ equal to $0$;
 - $(-1)^nP(\sqrt x)P(-\sqrt x)$ is a polynomial in $x$ with roots $r_i^2$;
-- more generally, if $r=h(y)$ can be solved for as $y=g(r)$, substituting $x=h(y)$ into $P(x)=0$ and clearing denominators gives an equation whose roots are the $g(r_i)$.
+- more generally, for $h(y)=\frac{\alpha y+\beta}{\gamma y+\delta}$ with $\alpha\delta-\beta\gamma\ne0$, the polynomial $Q(y)=(\gamma y+\delta)^nP\bigl(h(y)\bigr)$ has as roots exactly the numbers $y$ with $h(y)=r_i$, one for each $r_i$ other than $\frac\alpha\gamma$, the one value $h$ never takes (when $\gamma\ne0$); its degree is $n$ minus the number of $r_i$ equal to $\frac\alpha\gamma$.
 :::
 
-Each part is a substitution: $y$ is a root of the new polynomial exactly when the corresponding $x$ is a root of $P$. For the squares, $P(\sqrt x)P(-\sqrt x)=\prod(\sqrt x-r_i)(-\sqrt x-r_i)=\prod(r_i^2-x)$, which is $(-1)^n\prod(x-r_i^2)$; it is a polynomial in $x$ because it is unchanged when $\sqrt x$ is replaced by $-\sqrt x$.
+Each part is a substitution: $y$ is a root of the new polynomial exactly when the corresponding $x$ is a root of $P$. For the squares, $P(\sqrt x)P(-\sqrt x)=\prod(\sqrt x-r_i)(-\sqrt x-r_i)=\prod(r_i^2-x)$, which is $(-1)^n\prod(x-r_i^2)$; it is a polynomial in $x$ because it is unchanged when $\sqrt x$ is replaced by $-\sqrt x$. For the general case, $Q(y)=\prod_i\bigl((\alpha-r_i\gamma)y+(\beta-r_i\delta)\bigr)$. A factor with $r_i\ne\frac\alpha\gamma$ is linear and vanishes exactly at the $y$ with $h(y)=r_i$. A factor with $r_i=\frac\alpha\gamma$ is the nonzero constant $\beta-r_i\delta$ (it is zero only if $\alpha\delta=\beta\gamma$), so it contributes no root and lowers the degree.
+
+__Restrictions.__ The theorem says exactly which roots survive, and the practical check is the degree. Clearing denominators never __adds__ a root in these cases. At the pole $y=-\frac\delta\gamma$, every factor is $\beta-\frac{\alpha\delta}\gamma\ne0$, so $Q$ does not vanish there. But clearing denominators can __lose__ roots: an $r_i$ that $h$ cannot reach (for $y=\frac1x$, the root $r_i=0$) simply disappears. So if the new polynomial has degree less than $n$, some $r_i$ was excluded, and a sum over "all the $g(r_i)$" is not defined for it. Other substitutions behave differently. Squaring to remove a radical, as in A3.3.6, __can__ add roots: the new equation also holds where the radical takes its other sign. Then the extra roots must be identified and set aside.
 
 {{item:ex-hmmt09}}
 
@@ -47,7 +49,19 @@ $$p_k+c_1p_{k-1}+c_2p_{k-2}+\dots+c_np_{k-n}=0,$$
 and for $1\le k\le n$, $\;p_k+c_1p_{k-1}+\dots+c_{k-1}p_1+kc_k=0$.
 :::
 
-For $k\ge n$: multiply $P(r_i)=0$ by $r_i^{k-n}$ and add over $i$. For $k<n$ the identity is proved from Vieta's formulas by expanding $c_1p_{k-1}$ and so on; for a cubic the cases are $p_1=-c_1$, $p_2=c_1^2-2c_2$, $p_3=-c_1p_2-c_2p_1-3c_3$, which can be checked directly. The usual slip is to use the $k\ge n$ form below its range: for $k<n$ the last term is $kc_k$, not $c_kp_0=nc_k$. For a cubic the two agree at $k=3$, which hides the difference; for a quartic, $p_3=-c_1p_2-c_2p_1-3c_3$, not $-4c_3$.
+__The case $k\ge n$.__ Multiply $P(r_i)=0$ by $r_i^{k-n}$ and add over $i$.
+
+__Every $k\ge1$, by matching terms.__ By Vieta, $c_j=(-1)^je_j$, where $e_j$ is the sum of all products of $j$ different roots ($e_0=1$, and $e_j=0$ for $j>n$). So both statements say
+$$\sum_{j=0}^{m}(-1)^je_jp_{k-j}=0,\qquad\text{where } m=\min(k,n)\text{ and the term } j=k \text{ (if } k\le n\text{) is } (-1)^kke_k.$$
+Write a product $e_jp_{k-j}$ as a sum of terms, one for each set $S$ of $j$ indices and each index $i$: the term is $r_i^{\,k-j}\prod_{s\in S}r_s$. Split the terms into two kinds.
+- $A_j$: the sum of the terms with $i\notin S$.
+- $B_j$: the sum of the terms with $i\in S$.
+
+A term of kind $B_j$, with $i\in S$, equals $r_i^{\,k-(j-1)}\prod_{s\in S\setminus\{i\}}r_s$, which is a term of kind $A_{j-1}$, and removing or adding $i$ matches the two kinds one to one. So $B_j=A_{j-1}$, and $e_jp_{k-j}=A_j+A_{j-1}$ for $1\le j<k$, while $p_k=A_0$.
+- If $k>n$, the same holds up to $j=n$, and $A_n=0$ (no index lies outside a set of all $n$).
+- If $k\le n$, the last term is special. $e_kp_0=ne_k$ counts each product of $k$ roots $n$ times, but only the $k$ choices with $i\in S$ are terms of kind $B_k=A_{k-1}$. That is why the identity has $ke_k$, which equals $A_{k-1}$, and not $ne_k$.
+
+In both cases the alternating sum telescopes: $\sum_j(-1)^j(A_j+A_{j-1})$ leaves only the last $A$, and that one cancels, either because $A_n=0$ or against the final term $(-1)^kke_k=(-1)^kA_{k-1}$. So the sum is $0$. For a cubic: $p_1=-c_1$, $p_2=c_1^2-2c_2$, $p_3=-c_1p_2-c_2p_1-3c_3$. The usual slip is to use the $k\ge n$ form below its range: for $k<n$ the last term is $kc_k$, not $c_kp_0=nc_k$. For a cubic the two agree at $k=3$, which hides the difference; for a quartic, $p_3=-c_1p_2-c_2p_1-3c_3$, not $-4c_3$.
 
 {{item:ex-aime96}}
 
@@ -70,7 +84,15 @@ Vieta's formulas give the __symmetric__ functions of the roots: those unchanged 
 {{item:p-amc24}}`
     },
     "A3.3.2": {
-      body: String.raw`A root $r$ of $P$ has __multiplicity__ $m$ if $(x-r)^m$ divides $P$ but $(x-r)^{m+1}$ does not. Repeated roots are where the graph touches the axis instead of crossing it ({{ref:fig:touch}}), and they are where the number of distinct roots changes as a parameter moves.
+      body: String.raw`A root $r$ of $P$ has __multiplicity__ $m$ if $(x-r)^m$ divides $P$ but $(x-r)^{m+1}$ does not. Repeated roots are where the number of distinct roots changes as a parameter moves, and the parity of the multiplicity decides what the graph does at a real root.
+
+:::theorem thm-parity | Crossing and touching | odd and even multiplicity
+Let $r$ be a real root of multiplicity $m$ of a polynomial $P$ with real coefficients. If $m$ is odd, $P$ changes sign at $r$: the graph crosses the axis. If $m$ is even, $P$ has the same sign on both sides of $r$, close to $r$: the graph touches the axis without crossing.
+:::
+
+Write $P(x)=(x-r)^mS(x)$ with $S(r)\ne0$. A polynomial is continuous, so $S$ keeps the sign of $S(r)$ on some interval around $r$. On that interval the sign of $P$ is the sign of $S(r)$ times the sign of $(x-r)^m$. That factor changes sign at $r$ when $m$ is odd and is positive on both sides when $m$ is even.
+
+So "repeated root" and "touching" are not the same. A double root touches ({{ref:fig:touch}}). A triple root, such as $0$ for $x^3$, crosses, flattening as it goes through. A simple root always crosses.
 
 {{fig:touch}}
 
@@ -112,13 +134,19 @@ In contests the formula is rarely evaluated. The useful move is the second half 
 
 ### Finite differences
 
-For equally spaced arguments, take differences: $\Delta f(n)=f(n+1)-f(n)$.
+For equally spaced arguments, take differences: $\Delta f(x)=f(x+1)-f(x)$, and $\Delta^{j+1}f=\Delta(\Delta^jf)$.
 
 :::theorem thm-diff | Differences of a polynomial | finite differences
-If $f$ is a polynomial of degree $d$ with leading coefficient $a$, then $\Delta f$ has degree $d-1$ and leading coefficient $da$. So the $d$-th differences of $f$ are the constant $d!\,a$, and higher differences are $0$.
+Let $f$ be a polynomial of degree $d\ge1$ with leading coefficient $a$, and use step $1$. Then $\Delta f$ is a polynomial of degree $d-1$ with leading coefficient $da$. So $\Delta^df$ is the constant $d!\,a\ne0$, and every higher difference is $0$. Conversely, if a sequence $u_1,u_2,\dots$ has $\Delta^{d+1}u_n=0$ for all $n$, then
+$$u_n=\sum_{j=0}^d\binom{n-1}j\Delta^ju_1,$$
+a polynomial in $n$ of degree at most $d$, of degree exactly $d$ when the constant $\Delta^du$ is not $0$.
 :::
 
-$\Delta x^d=(x+1)^d-x^d=dx^{d-1}+\dots$ by the binomial theorem, and lower-degree terms of $f$ contribute only lower degrees. Repeat $d$ times.
+__The hypotheses matter.__ The statement is about a polynomial evaluated at points spaced $1$ apart; the identities hold for every real $x$. With step $h$, $f(x+h)-f(x)$ has leading coefficient $dah$, and the $d$-th differences are $d!\,ah^d$. With unequal spacing the differences of a polynomial need not be constant at any step. A constant polynomial ($d=0$) has $\Delta f=0$, not a polynomial "of degree $-1$". The converse needs differences that vanish at __every__ $n$, not only at the computed ones: finitely many values are matched by many sequences.
+
+__Why it holds.__ $\Delta x^d=(x+1)^d-x^d=dx^{d-1}+\dots$ by the binomial theorem, and lower-degree terms of $f$ contribute only lower degrees; repeat $d$ times. For the converse, argue by induction on $n$, for all sequences at once. The case $n=1$ is clear. If the formula holds at $n$ for $u$ and for $\Delta u$ (which satisfies $\Delta^d(\Delta u)=0$), then
+$$u_{n+1}=u_n+\Delta u_n=\sum_j\binom{n-1}j\Delta^ju_1+\sum_j\binom{n-1}j\Delta^{j+1}u_1=\sum_j\left[\binom{n-1}j+\binom{n-1}{j-1}\right]\Delta^ju_1=\sum_j\binom nj\Delta^ju_1$$
+by Pascal's rule. Each $\binom{n-1}j$ is a polynomial in $n$ of degree $j$.
 
 {{item:c-diff}}
 
@@ -136,10 +164,14 @@ $\Delta x^d=(x+1)^d-x^d=dx^{d-1}+\dots$ by the binomial theorem, and lower-degre
       body: String.raw`Polynomials can be reduced modulo a polynomial just as integers are reduced modulo an integer: $A\equiv B\pmod D$ means $D$ divides $A-B$. Every $A$ is congruent to exactly one remainder of degree less than $\deg D$.
 
 :::theorem thm-rem | Remainders from roots | remainder theorem, general form
-If $D$ has distinct roots $d_1,\dots,d_k$, the remainder of $A$ on division by $D$ is the unique polynomial $R$ of degree less than $k$ with $R(d_i)=A(d_i)$ for every $i$. In particular $D$ divides $A$ exactly when $A(d_i)=0$ for every $i$.
+Let $D$ have degree $k\ge1$ and $k$ __distinct__ roots $d_1,\dots,d_k$, complex roots included; that is, $D$ has no repeated root. Then the remainder of $A$ on division by $D$ is the unique polynomial $R$ of degree less than $k$ with $R(d_i)=A(d_i)$ for every $i$. In particular $D$ divides $A$ exactly when $A(d_i)=0$ for every $i$.
 :::
 
-$A=DQ+R$ gives $A(d_i)=R(d_i)$, and $R$ is then determined by {{ref:thm-interp}}. When $D$ has a repeated root this is not enough: $(x-1)^2$ does not divide $x^2-1$, although both vanish at $1$. A repeated factor needs the repeated-root test of {{ref:thm-double}}.
+$A=DQ+R$ with $\deg R<k$ gives $A(d_i)=R(d_i)$, and {{ref:thm-interp}} says only one polynomial of degree less than $k$ takes $k$ given values at $k$ distinct points. If every $A(d_i)=0$, that polynomial is $0$, so $D\mid A$.
+
+__When the conditions fail.__ The count of distinct roots must equal the degree of $D$, and the roots must be all of $D$'s roots, complex ones included.
+- If $D$ has a repeated root, it has fewer than $k$ distinct roots, and the values there do not determine a remainder of degree less than $k$. For example, $(x-1)^2$ does not divide $x^2-1$, although both vanish at $1$. A repeated factor needs the repeated-root test of {{ref:thm-double}} or the expansion used in {{ref:r-rem2}}.
+- If only the real roots are used, information is lost when $D$ has nonreal roots. The divisor $x^2+x+1$ has no real roots at all.
 
 Two ways to compute remainders follow:
 
@@ -199,6 +231,20 @@ The usual order of attack on an identity such as $P(P(x))=\dots$:
 
 To find a polynomial with rational (or integer) coefficients having $\alpha=\sqrt a+\sqrt b$ as a root, square to remove one radical at a time: $\alpha^2=a+b+2\sqrt{ab}$, so $(\alpha^2-a-b)^2=4ab$. The same computation, run backward, expresses $\sqrt a$ as a polynomial in $\alpha$.
 
+Squaring produces __a__ polynomial with root $\alpha$. It is the polynomial of least degree only if no polynomial of smaller degree with rational coefficients has $\alpha$ as a root. That has to be shown, and squaring can add roots (here the other sign choices $\pm\sqrt a\pm\sqrt b$). The tool is the following fact.
+
+:::lemma lem-indep | Square roots of two primes | independence of 1, √p, √q, √(pq)
+Let $p$ and $q$ be different primes. If $u+v\sqrt p+w\sqrt q+t\sqrt{pq}=0$ with $u,v,w,t$ rational, then $u=v=w=t=0$.
+:::
+
+__First, $\sqrt q$ is not of the form $c+e\sqrt p$ with $c,e$ rational.__ Squaring $\sqrt q=c+e\sqrt p$ gives $q=c^2+pe^2+2ce\sqrt p$. Since $\sqrt p$ is irrational, $ce=0$. Then either $q=c^2$ or $q=pe^2$, and neither is possible: $q$ is not a rational square, and neither is $pq=(pe)^2$.
+
+__Now the lemma.__ Rewrite the relation as $u+v\sqrt p=-\sqrt q\,(w+t\sqrt p)$. If $w+t\sqrt p\ne0$, dividing would write $\sqrt q$ in the form $c+e\sqrt p$ (rationalise the denominator), which was just ruled out. So $w+t\sqrt p=0$, which gives $w=t=0$ because $\sqrt p$ is irrational. Then $u+v\sqrt p=0$ gives $u=v=0$.
+
+__How it is used.__ Write the powers $1,\alpha,\alpha^2,\alpha^3$ in terms of $1,\sqrt p,\sqrt q,\sqrt{pq}$. A rational polynomial of degree at most $3$ that vanishes at $\alpha$ then gives a relation, and the lemma forces all its coefficients to be $0$. So $\alpha$ is a root of no nonzero rational polynomial of degree below $4$. Two consequences follow:
+- the quartic found by squaring is the monic polynomial of least degree with root $\alpha$, and it is the only one, since two of them would differ by a polynomial of degree at most $3$ vanishing at $\alpha$;
+- two polynomials of degree at most $3$ that agree at $\alpha$ are equal.
+
 {{item:ex-pumac09}}
 
 ### Palindromic polynomials
@@ -228,7 +274,7 @@ If $\alpha^2,\beta^2,\gamma^2$ are given, each of $\alpha,\beta,\gamma$ is deter
 
 - __Sign changes.__ If $P(a)$ and $P(b)$ have opposite signs, $P$ has a root between $a$ and $b$ (a polynomial's graph is unbroken). It may have three, or five.
 - __Degree.__ A polynomial of degree $n$ has at most $n$ real roots, and odd degree forces at least one.
-- __Multiplicity.__ A root of even multiplicity produces no sign change, so the sign test can miss it.
+- __Multiplicity.__ A root of even multiplicity produces no sign change ({{ref:thm-parity}}), so the sign test can miss it.
 
 Combining the first two often gives an exact count: if a cubic changes sign three times, it has exactly three real roots.
 
@@ -494,7 +540,9 @@ __Check and evaluate.__ $P(x)=x^2+x+1008$ satisfies the identity, and $P(1)=1010
 
 __Eliminate $\sqrt3$.__ $\alpha^3-9\alpha=2\sqrt2$, so $P(x)=\dfrac{x^3-9x}2$ satisfies $P(\alpha)=\sqrt2$.
 
-__Least degree.__ No polynomial of degree $\le2$ with rational coefficients works: $p+q\alpha+r\alpha^2=p+5r+q\sqrt2+q\sqrt3+2r\sqrt6$ equals $\sqrt2$ only if $q=1$ and $q=0$ at once (the numbers $1,\sqrt2,\sqrt3,\sqrt6$ are independent over the rationals). So $P$ is the least-degree polynomial, and $P(10)=\dfrac{1000-90}2=455$.`
+__Least degree, and only one.__ Suppose a rational polynomial $p+q\alpha+r\alpha^2$ of degree at most $2$ worked. It equals $(p+5r)+q\sqrt2+q\sqrt3+2r\sqrt6$, so it equals $\sqrt2$ only if $(p+5r)+(q-1)\sqrt2+q\sqrt3+2r\sqrt6=0$. By {{ref:lem-indep}} this needs $q=1$ and $q=0$ at once, so no such polynomial exists. A second polynomial of degree at most $3$ with value $\sqrt2$ at $\alpha$ would agree with $P$ at $\alpha$, and so would equal $P$, by the lemma's second consequence.
+
+__The answer.__ $P$ is the least-degree polynomial, and $P(10)=\dfrac{1000-90}2=455$.`
     },
     "c-pal": {
       kind: "checkpoint",
@@ -526,7 +574,13 @@ This is the shape of refinement 2 in the specification: the symmetric computatio
     "p-duke17": {
       kind: "practice", slug: "2017-duke-math-meet-individual-9",
       answer: "6036", prompt: "Enter f(10).",
-      solution: String.raw`$x=\sqrt7+\sqrt{13}$ gives $x^2=20+2\sqrt{91}$, so $(x^2-20)^2=364$ and $x^4-40x^2+36=0$. This quartic is irreducible over the integers ($x$ has degree $4$ over the rationals), so it is $f$, and $f(10)=10000-4000+36=6036$.`
+      solution: String.raw`__A quartic.__ $\alpha=\sqrt7+\sqrt{13}$ gives $\alpha^2=20+2\sqrt{91}$, so $(\alpha^2-20)^2=364$ and $\alpha^4-40\alpha^2+36=0$.
+
+__Nothing of lower degree.__ $\alpha^3=\alpha\cdot\alpha^2=46\sqrt7+34\sqrt{13}$. A rational relation $d_0+d_1\alpha+d_2\alpha^2+d_3\alpha^3=0$ reads
+$$(d_0+20d_2)+(d_1+46d_3)\sqrt7+(d_1+34d_3)\sqrt{13}+2d_2\sqrt{91}=0.$$
+By {{ref:lem-indep}} (with the primes $7$ and $13$), $d_2=0$, then $d_0=0$, and $d_1+46d_3=d_1+34d_3=0$ gives $d_1=d_3=0$. So no polynomial of degree below $4$ with rational, let alone integer, coefficients has root $\alpha$.
+
+__The answer.__ A monic integer quartic $f$ with $f(\alpha)=0$ differs from $x^4-40x^2+36$ by a polynomial of degree at most $3$ vanishing at $\alpha$, which must be $0$. So $f=x^4-40x^2+36$ and $f(10)=6036$.`
     },
     "p-umd97": {
       kind: "practice", slug: "1997-umd-hsmc-part-i-24",

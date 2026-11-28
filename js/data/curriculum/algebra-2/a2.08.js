@@ -81,7 +81,9 @@ If $g(f(a))=g(f(b))$, then $f(a)=f(b)$ because $g$ is one-to-one, and then $a=b$
 
 ### Iteration
 
-Composing a function with itself repeatedly can cycle. When it does, a huge iterate reduces to a small one.
+Write $f^{[n]}$ for $f$ applied $n$ times. Its domain follows from the rule for composites, applied at every step: $f^{[n]}(x)$ is defined exactly when $x$, $f(x)$, $f^{[2]}(x)$, …, $f^{[n-1]}(x)$ all lie in the domain of $f$. Each new step can remove points, namely those whose next value would land outside the domain, so the domains of $f,f^{[2]},f^{[3]},\dots$ can only shrink.
+
+Composing a function with itself repeatedly can cycle. When it does, a huge iterate reduces to a small one. A formula such as "$f^{[3]}(x)=x$" found by simplifying is then true only on the domain of $f^{[3]}$; before using it at a particular $x$, check that the values reached from $x$ never leave the domain.
 
 {{item:ex-iterate}}
 
@@ -159,6 +161,23 @@ Three more properties follow from the definition.
 
 A function with $f\bigl(f(x)\bigr)=x$ for every $x$ in its domain is its own inverse, or __self-inverse__; its graph is symmetric about $y=x$.
 
+:::theorem thm-selfinv | Self-inverse fractions | self-inverse fractional linear functions
+Let $f(x)=\dfrac{ax+b}{cx+d}$ with $ad-bc\ne0$. Then $f\bigl(f(x)\bigr)=x$ for every $x$ in the domain of $f$ exactly when either
+- $a+d=0$, or
+- $b=c=0$ and $a=d$, in which case $f(x)=x$ is the identity.
+:::
+
+__The composite.__ Substituting and multiplying top and bottom by $cx+d$,
+$$f\bigl(f(x)\bigr)=\frac{(a^2+bc)x+b(a+d)}{c(a+d)x+(bc+d^2)}.$$
+
+__When it equals $x$.__ Clearing the denominator, $f(f(x))=x$ becomes
+$$c(a+d)x^2+(d^2-a^2)x-b(a+d)=0.$$
+This must hold for infinitely many $x$, so all three coefficients vanish: $c(a+d)=0$, $(d-a)(d+a)=0$ and $b(a+d)=0$. If $a+d=0$, all three hold. If $a+d\ne0$, they force $c=0$, $b=0$ and $d=a$, and then $f(x)=\frac{ax}a=x$.
+
+__The domain works out.__ When $c\ne0$ and $d=-a$, $f$ is undefined only at $x=\frac ac$, and $f$ never takes the value $\frac ac$ (solving $\frac{ax+b}{cx-a}=\frac ac$ gives $ac\,x+bc=ac\,x-a^2$, so $a^2+bc=0$, which contradicts $ad-bc=-(a^2+bc)\ne0$). So $f$ maps its domain into its domain, and $f(f(x))$ is defined wherever $f(x)$ is. When $c=0$, $d=-a$ gives $f(x)=-x-\frac ba$, a reflection, defined everywhere.
+
+The condition $ad-bc\ne0$ excludes constant functions: if $ad=bc$, the fraction reduces to a constant (where it is defined), which is not one-to-one and has no inverse at all.
+
 {{item:ex-ahsme80}}
 
 ### Values of an inverse without its formula
@@ -208,7 +227,7 @@ A composite $g\circ f$ applies $f$ first; its domain needs both $x$ in the domai
 - A function given through an expression, $f(\text{something})=\dots$: name the inside, or choose $x$ to make the inside what you need.
 - A large iterate $f^{[n]}$: compute a few and look for a cycle.
 - An inverse value: solve $f(x)=c$ instead of finding $f^{-1}$.
-- A rational function $\frac{ax+b}{cx+d}$ that is its own inverse: $d=-a$.
+- A rational function $\frac{ax+b}{cx+d}$ (with $ad-bc\ne0$) that is its own inverse: $d=-a$, unless it is the identity $x$.
 - An increasing function and its inverse: their crossings are fixed points.
 
 ### Where this goes next
@@ -305,9 +324,9 @@ __A warning.__ Here the formulas $\sqrt{\dfrac{4x-5}{x-1}}$ and $\dfrac1{\sqrt{4
       problem: String.raw`Let $f(x)=\dfrac1{1-x}$. Find $f^{[100]}(2)$, the result of applying $f$ to $2$ one hundred times.`,
       solution: String.raw`__The first few.__ $f(2)=-1$, $f(-1)=\tfrac12$, $f\left(\tfrac12\right)=2$. The values return to $2$ after three steps.
 
-__Why it always cycles.__ For a general $x$ (other than $0$ and $1$), $f(f(x))=\dfrac1{1-\frac1{1-x}}=\dfrac{1-x}{-x}=\dfrac{x-1}x$ and $f\bigl(f(f(x))\bigr)=\dfrac1{1-\frac{x-1}x}=x$. So $f^{[3]}$ is the identity.
+__Why it always cycles.__ $f$ is defined for $x\ne1$. Then $f(f(x))=\dfrac1{1-\frac1{1-x}}=\dfrac{1-x}{-x}=\dfrac{x-1}x$, which also needs $f(x)\ne1$, that is $x\ne0$; and $f\bigl(f(f(x))\bigr)=\dfrac1{1-\frac{x-1}x}=x$, which needs $\frac{x-1}x\ne1$, true for every $x$. So $f^{[3]}(x)=x$ for every $x$ except $0$ and $1$: $f^{[3]}$ is the identity on its domain, not on all real numbers ($0\mapsto1\mapsto$ undefined).
 
-__The answer.__ $100=3\cdot33+1$, so $f^{[100]}(2)=f(2)=-1$.`
+__The answer.__ The values reached from $2$ are $2,-1,\tfrac12$, never $0$ or $1$, so the cycle applies at every step. $100=3\cdot33+1$, so $f^{[100]}(2)=f(2)=-1$.`
     },
     "p-utah10": {
       kind: "practice", slug: "2010-utah-state-math-contest-senior-18",
@@ -446,7 +465,7 @@ __Solve.__ $x=\sqrt{2022+x}$ means $x\ge0$ and $x^2-x-2022=0$, so $x=\dfrac{1+\s
 
 __Compare.__ This equals $x$ for all allowed $x$ exactly when $c^2x=2cx^2+6x^2+9x$, that is, $(2c+6)x^2+(9-c^2)x=0$ for all $x$. Both coefficients must vanish: $c=-3$, choice (A). ($c=3$ makes the second vanish but not the first.)
 
-__The general rule.__ The same computation for $\dfrac{ax+b}{cx+d}$ with $ad-bc\ne0$ shows it is its own inverse exactly when $d=-a$ (unless it is the identity, $x$). Here the coefficient of $x$ on top is $c$ and the constant below is $3$, so the rule gives $c=-3$ at once. The graph of such a function is symmetric about $y=x$.`
+__The general rule.__ By {{ref:thm-selfinv}}, $\dfrac{ax+b}{cx+d}$ with $ad-bc\ne0$ is its own inverse exactly when $d=-a$, or when it is the identity. Here the coefficient of $x$ on top is $c$ and the constant below is $3$, so $d=-a$ gives $c=-3$ at once, and $f$ cannot be the identity because its denominator contains $x$. The graph of such a function is symmetric about $y=x$.`
     },
     "c-inverse-value": {
       kind: "checkpoint",
@@ -523,7 +542,7 @@ __Pairing.__ The terms for $k$ and $100-k$ add to $1$, for $k=1,\dots,49$, and t
       kind: "practice",
       problem: String.raw`Let $f(x)=\dfrac{x+1}{1-x}$. Find $f^{[2026]}(2)$.`,
       answer: "-1/2",
-      solution: String.raw`$f(2)=-3$, $f(-3)=-\tfrac12$, $f\left(-\tfrac12\right)=\tfrac13$, $f\left(\tfrac13\right)=2$: the values cycle with period $4$. (In general $f(f(x))=-\tfrac1x$, so $f^{[4]}$ is the identity.) Since $2026=4\cdot506+2$, the answer is $f^{[2]}(2)=-\tfrac12$.`
+      solution: String.raw`$f(2)=-3$, $f(-3)=-\tfrac12$, $f\left(-\tfrac12\right)=\tfrac13$, $f\left(\tfrac13\right)=2$: the values cycle with period $4$. (In general $f(f(x))=-\tfrac1x$ for $x\ne0,1$, so $f^{[4]}(x)=x$ for every $x$ other than $-1,0,1$, the points whose values reach $1$, where $f$ is undefined; the values from $2$ avoid them.) Since $2026=4\cdot506+2$, the answer is $f^{[2]}(2)=-\tfrac12$.`
     },
     "r-inv-comp": {
       kind: "practice",
@@ -587,7 +606,7 @@ __The answer.__ $p+q=-100$, choice (A).`
     "ch-aime97": {
       kind: "practice", slug: "1997-aime-12",
       answer: "58", prompt: "Enter the number.",
-      solution: String.raw`__Self-inverse.__ $f(f(x))=x$ forces $d=-a$, as in {{ref:ex-ahsme80}} (comparing coefficients of $f(f(x))$; here $b,c\ne0$). So $f(x)=\dfrac{ax+b}{cx-a}$.
+      solution: String.raw`__Self-inverse.__ $f(f(x))=x$ forces $d=-a$ by {{ref:thm-selfinv}}: $f$ is not the identity, since $b,c\ne0$. So $f(x)=\dfrac{ax+b}{cx-a}$.
 
 __Fixed points.__ $f(x)=x$ means $cx^2-2ax-b=0$, whose roots are $19$ and $97$. So $\dfrac{2a}c=116$.
 
@@ -607,7 +626,7 @@ __The answer.__ $f(100)=3+\dfrac1{2^{99}}$.`
       answer: "2", prompt: "Enter N.",
       solution: String.raw`__Only six functions.__ Composing $\tfrac1x$ and $1-x$ in every way gives just six functions: $x$, $\tfrac1x$, $1-x$, $\tfrac1{1-x}$, $\tfrac{x-1}x$, $\tfrac x{x-1}$. (Composing any of the six with $\tfrac1x$ or with $1-x$ gives one of the six again, as a short table confirms, so no new function ever appears.)
 
-__Each returns to $x$ quickly.__ $\tfrac1x$, $1-x$ and $\tfrac x{x-1}$ are their own inverses, so $h^{(2)}$ is the identity for them. For $\tfrac1{1-x}$ and $\tfrac{x-1}x$, $h^{(3)}$ is the identity ({{ref:ex-iterate}}). So for every $h$, $h^{(3)}(\pi)=\pi$ or $h^{(2)}(\pi)=\pi$ (or $h$ is the identity), and $N\le2$.
+__Each returns to $x$ quickly.__ $\tfrac1x$, $1-x$ and $\tfrac x{x-1}$ are their own inverses, so $h^{(2)}$ is the identity for them on their domains. (Every number reached from $\pi$ is irrational, so none of these functions is ever applied at an excluded point $0$ or $1$.) For $\tfrac1{1-x}$ and $\tfrac{x-1}x$, $h^{(3)}$ is the identity ({{ref:ex-iterate}}). So for every $h$, $h^{(3)}(\pi)=\pi$ or $h^{(2)}(\pi)=\pi$ (or $h$ is the identity), and $N\le2$.
 
 __Reaching 2.__ For $h(x)=\tfrac1{1-x}$: $h(\pi)=\pi$ would need $\pi^2-\pi+1=0$, which has no real roots, and $h^{(2)}(\pi)=\tfrac{\pi-1}\pi=\pi$ would need the same equation. So $\pi$, $h(\pi)$, $h^{(2)}(\pi)$ are distinct, and $N=2$.`
     },
@@ -617,7 +636,7 @@ __Reaching 2.__ For $h(x)=\tfrac1{1-x}$: $h(\pi)=\pi$ would need $\pi^2-\pi+1=0$
       solution: String.raw`__Iterate, using $\phi^2=\phi+1$.__ Each step replaces $z$ by $\tfrac1{\phi-z}$:
 $$f^{[2]}(z)=\frac{\phi-z}{\phi^2-\phi z-1}=\frac{\phi-z}{\phi(1-z)},\qquad f^{[3]}(z)=\frac{\phi(1-z)}{\phi^2(1-z)-(\phi-z)}=\frac{\phi(1-z)}{1-\phi z},$$
 $$f^{[4]}(z)=\frac{1-\phi z}{\phi(1-\phi z)-\phi(1-z)}=\frac{1-\phi z}{\phi(1-\phi)z}=\phi-\frac1z,$$
-using $\phi(1-\phi)=\phi-\phi^2=-1$. Then $f^{[5]}(z)=\dfrac1{\phi-\left(\phi-\frac1z\right)}=z$: five steps return every $z$ to itself.
+using $\phi(1-\phi)=\phi-\phi^2=-1$. Then $f^{[5]}(z)=\dfrac1{\phi-\left(\phi-\frac1z\right)}=z$: five steps return $z$ to itself, for every $z$ whose values never reach $\phi$, where $f$ is undefined. The excluded points are $\phi$ and the points that lead to it, $0\mapsto\tfrac1\phi\mapsto1\mapsto\phi$. The values from $2$ avoid them (none of the computed iterates at $2$ is $0$, $\tfrac1\phi$, $1$ or $\phi$).
 
 __The answer.__ $2019=5\cdot403+4$, so $f^{[2019]}(2)=f^{[4]}(2)=\phi-\tfrac12=\dfrac{2\phi-1}2$, choice (C).`
     }
