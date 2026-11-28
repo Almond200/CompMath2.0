@@ -316,7 +316,7 @@ for x in range(16, 400):
 assert sorted(per) == [64, 96, 220]; V["ch-aime03"] = sum(per)
 A = (0, 0); C = (30, 0)
 for x in (17, 33, 95): D = (15, math.sqrt(x * x - 225)); assert near(dist(D, (9, 0)), round(dist(D, (9, 0))))
-# 2011 AMC 12A 24: Brahmagupta's maximum, and random flexes never exceed it.
+# 2011 AMC 12A 24 (forward placement to G2.7): Brahmagupta's maximum, and random flexes never exceed it.
 pts, R = cyclic_quad([14, 9, 7, 12]); Kmax = area(pts); assert near(Kmax, 42 * math.sqrt(6))
 for i in range(1, 2000):
     bd = 0.1 + 20 * i / 2000                                       # flex by the diagonal BD
@@ -326,6 +326,14 @@ for i in range(1, 2000):
         x2 = (9 ** 2 - 7 ** 2 + bd ** 2) / (2 * bd); y2 = math.sqrt(9 ** 2 - x2 * x2)
         K = (bd * y + bd * y2) / 2; assert K <= Kmax + 1e-9
     except ValueError: pass
-V["ch-amc11"] = "C"; LETTER["2011-amc-12a-24"] = ("C", 2 * sp.sqrt(6)); assert near(Kmax / 21, 2 * math.sqrt(6))
+assert near(Kmax / 21, 2 * math.sqrt(6))   # 2011 AMC 12A 24 (C): placed forward to G2.7 (packet F1), checked here
+
+# 2001 AIME I 13: four equally spaced points with chords 22 (d), y (2d), z (3d), y = z + 20.
+zs = [zv for zv in sp.solve((sp.Symbol("z") + 20) ** 2 - 484 - 22 * sp.Symbol("z"), sp.Symbol("z")) if zv > 0]
+assert zs == [-9 + sp.sqrt(165)]
+R0 = bisect(lambda R: (2 * R * math.sin(2 * math.asin(11 / R)) - 2 * R * math.sin(3 * math.asin(11 / R)) - 20) if 3 * math.degrees(2 * math.asin(11 / R)) < 360 else 1, 11.0001, 1e4)
+dang = 2 * math.asin(11 / R0); assert 3 * math.degrees(dang) < 360 and math.degrees(dang) < 120
+assert near(2 * R0 * math.sin(1.5 * dang), float(zs[0]), 1e-7)
+V["ch-aime01"] = 9 + 165
 
 finish("geometry-2/G2.5", V, LETTER)

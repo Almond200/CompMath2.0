@@ -110,7 +110,12 @@ If $C$ and $D$ lie on the same side of line $AB$ and $\angle ACB=\angle ADB$, th
 
 {{fig:equal-angle-test}}
 
-Let $\omega$ be the circle through $A$, $B$, $C$ (the {{ref:thm-three}}), and suppose $D$ is not on it. Ray $AD$ leaves $A$ into the same side of $AB$ as $C$, so it meets $\omega$ again at a point $D'$ on that side ({{ref:fig:equal-angle-test}}). By the inscribed angle theorem, $\angle AD'B=\angle ACB$. If $D$ is inside $\omega$, then $D$ lies between $A$ and $D'$, and $\angle ADB$ is an exterior angle of triangle $DD'B$, so $\angle ADB>\angle AD'B=\angle ACB$. If $D$ is outside, the roles swap and $\angle ADB<\angle ACB$. Either way the angles are not equal, so $D$ must be on $\omega$.
+Let $\omega$ be the circle through $A$, $B$, $C$ (the {{ref:thm-three}}), and suppose $D$ is not on it. Let $M$ be the midpoint of $AB$; it is inside $\omega$, being the midpoint of a chord. We find a point $D'$ of $\omega$ on the same side of $AB$ as $C$ and $D$ ({{ref:fig:equal-angle-test}}):
+
+- if $D$ is inside $\omega$, the ray from $M$ through $D$ starts inside the circle, so it leaves it at a point $D'$ beyond $D$;
+- if $D$ is outside $\omega$, the segment from $D$ to $M$ ends inside the circle, so it crosses it at a point $D'$ between $D$ and $M$.
+
+Either way $\angle AD'B=\angle ACB$, by the inscribed angle theorem. And one of the points $D$, $D'$ lies on a segment from the other to $M$, so it is inside the triangle that $A$ and $B$ form with the other. A point $X$ inside a triangle $ABY$ sees $AB$ under a larger angle than $Y$: extend $AX$ to meet $BY$ at $Z$; then $\angle AXB>\angle AZB>\angle AYB$, since each is an exterior angle of a triangle ($XZB$, then $AZY$). So $\angle ADB>\angle AD'B$ when $D$ is inside $\omega$, and $\angle ADB<\angle AD'B$ when it is outside. Either way $\angle ADB\ne\angle ACB$, a contradiction, so $D$ is on $\omega$.
 
 ### Opposite angles
 
@@ -118,7 +123,9 @@ Let $\omega$ be the circle through $A$, $B$, $C$ (the {{ref:thm-three}}), and su
 If a convex quadrilateral $ABCD$ has $\angle A+\angle C=180^\circ$, then it is cyclic. Equivalently, it is cyclic if an exterior angle equals the interior angle at the opposite vertex.
 :::
 
-Let $\omega$ be the circle through $A$, $B$, $D$, and let $C'$ be any point of $\omega$ on the arc $BD$ that does not contain $A$. Then $ABC'D$ is cyclic, so $\angle BC'D=180^\circ-\angle A=\angle BCD$. The points $C$ and $C'$ lie on the same side of $BD$ (the side away from $A$, because $ABCD$ is convex), so the {{ref:thm-equal}} puts $C$ on the circle through $B$, $D$, $C'$, which is $\omega$.
+{{fig:opposite-test}}
+
+Let $\omega$ be the circle through $A$, $B$, $D$, and let $C'$ be any point of $\omega$ on the arc $BD$ that does not contain $A$ ({{ref:fig:opposite-test}}). Then $ABC'D$ is cyclic, so $\angle BC'D=180^\circ-\angle A=\angle BCD$. The points $C$ and $C'$ lie on the same side of $BD$ (the side away from $A$, because $ABCD$ is convex), so the {{ref:thm-equal}} puts $C$ on the circle through $B$, $D$, $C'$, which is $\omega$.
 
 ### Right angles on a common segment
 
@@ -130,7 +137,9 @@ Let $\omega$ be the circle through $A$, $B$, $D$, and let $C'$ be any point of $
 If segments $AB$ and $CD$ cross at a point $P$ inside both, and $PA\cdot PB=PC\cdot PD$, then $A$, $B$, $C$, $D$ are concyclic.
 :::
 
-This is the converse that Chapter G2.2 asked for. The equation says $\dfrac{PA}{PC}=\dfrac{PD}{PB}$, and the angles $\angle APC$ and $\angle DPB$ are vertical angles, so triangles $PAC$ and $PDB$ are similar (SAS). Hence $\angle CAB=\angle CDB$. Because the segments cross, $A$, $C$, $B$, $D$ are the vertices of a convex quadrilateral in that order, so $A$ and $D$ lie on the same side of line $CB$, and the {{ref:thm-equal}} finishes. Chapter G2.4 extends this test to lines that meet outside the circle.
+{{fig:crossing-products}}
+
+This is the converse that Chapter G2.2 asked for ({{ref:fig:crossing-products}}). The equation says $\dfrac{PA}{PC}=\dfrac{PD}{PB}$, and the angles $\angle APC$ and $\angle DPB$ are vertical angles, so triangles $PAC$ and $PDB$ are similar (SAS). Hence $\angle CAB=\angle CDB$. Because the segments cross, $A$, $C$, $B$, $D$ are the vertices of a convex quadrilateral in that order, so $A$ and $D$ lie on the same side of line $CB$, and the {{ref:thm-equal}} finishes. Chapter G2.4 extends this test to lines that meet outside the circle.
 
 {{item:c-products}}
 

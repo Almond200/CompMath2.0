@@ -70,7 +70,7 @@ Chosen from `node tools/curriculum/candidates.cjs` (problems already placed anyw
 
 | Chapter | Stage | Notes |
 |---|---|---|
-| G2.3 | S4 written and verified | 45 items (6 Examples, 8 Checkpoints, 14 Practice incl. 4 proofs, 12 Review, 5 Challenge); 6 figures; `verify/g2_03.py` 33 values |
-| G2.4 | S4 written and verified | 48 items (6 Examples, 8 Checkpoints, 17 Practice incl. 5 proofs, 12 Review, 5 Challenge); 3 figures; `verify/g2_04.py` 38 values; 1955 AHSME 29 not placed (figure not to scale) |
-| G2.5 | S4 written and verified | 52 items (6 Examples, 9 Checkpoints, 19 Practice incl. 4 proofs, 12 Review, 6 Challenge); 5 figures; `verify/g2_05.py` 40 values; Brahmagupta proved with Heron (no law of cosines), Bretschneider quoted as enrichment |
-| G2.6 | S4 written and verified | 66 items (12 Examples, 11 Checkpoints, 25 Practice, 12 Review incl. 1 proof, 6 Challenge); 4 figures; `verify/g2_06.py` 60 values (exact sympy); common tangents derived once in G2.6.10; G2.2's forward F3 placed in G2.6.10 |
+| G2.3 | S4 written and verified | 45 items (6 Examples, 8 Checkpoints, 14 Practice incl. 4 proofs, 12 Review, 5 Challenge); 8 figures; `verify/g2_03.py` 33 values |
+| G2.4 | S4 written and verified | 48 items (6 Examples, 8 Checkpoints, 17 Practice incl. 5 proofs, 12 Review, 5 Challenge); 4 figures; `verify/g2_04.py` 38 values; 1955 AHSME 29 not placed (figure not to scale) |
+| G2.5 | S4 written and verified | 52 items (6 Examples, 9 Checkpoints, 19 Practice incl. 4 proofs, 12 Review, 6 Challenge); 6 figures; `verify/g2_05.py` 40 values; Brahmagupta proved with Heron (no law of cosines), Bretschneider quoted as enrichment only (2011 AMC 12A 24 moved forward to G2.7, which now records the proof) |
+| G2.6 | S4 written and verified | 66 items (12 Examples, 11 Checkpoints, 25 Practice, 12 Review incl. 1 proof, 6 Challenge); 5 figures; `verify/g2_06.py` 60 values (exact sympy); common tangents derived once in G2.6.10; G2.2's forward F3 placed in G2.6.10 |

@@ -220,7 +220,7 @@ Heron's formula is the case $d=0$, where the quadrilateral collapses to a triang
 
 {{item:c-brahmagupta}}
 
-For a quadrilateral that is not cyclic, Bretschneider's formula, proved with the law of cosines in Chapter G2.7, subtracts a further term: $K^2=(s-a)(s-b)(s-c)(s-d)-abcd\cos^2\tfrac{A+C}2$. The term is zero exactly when $A+C=180^\circ$. So among all quadrilaterals with the same four sides, the cyclic one has the largest area. (This paragraph is enrichment; we only quote the conclusion.)
+__Enrichment, not used in this chapter.__ For a quadrilateral that is not cyclic, Bretschneider's formula subtracts a further term: $K^2=(s-a)(s-b)(s-c)(s-d)-abcd\cos^2\tfrac{A+C}2$. The term is zero exactly when $A+C=180^\circ$, so among all quadrilaterals with the same four sides, the cyclic one has the largest area. Chapter G2.7 proves the formula with the law of cosines and uses this consequence; no problem here needs it.
 
 ### Tangential quadrilaterals
 
@@ -259,7 +259,7 @@ Ptolemy's theorem relates the six lengths of a cyclic quadrilateral, $AC\cdot BD
 
 ### Where this goes next
 
-Chapter G2.6 puts figures on coordinates, where a circle is an equation and power of a point becomes a number computed from it. Chapter G2.7 adds the laws of sines and cosines, which give Stewart's theorem and Bretschneider's formula a second time.
+Chapter G2.6 puts figures on coordinates, where a circle is an equation and power of a point becomes a number computed from it. Chapter G2.7 adds the laws of sines and cosines, which give Stewart's theorem a second proof and prove Bretschneider's formula.
 
 ### Reference cards
 
@@ -490,7 +490,9 @@ Multiplying by $d$: $a\left(d^2+mn\right)=b^2m+c^2n$.`
       title: "Tangent lengths in a bicentric quadrilateral",
       solution: String.raw`__The tangent lengths.__ Let the incircle have center $I$ and radius $r$, and let $p$, $q$, $u$, $v$ be the tangent lengths from the four vertices, in order, so the sides are $p+q=70$, $q+u=90$, $u+v=130$, $v+p=110$ (Pitot's theorem holds: $70+130=90+110$). These four equations have a free parameter, so the incircle alone does not fix the answer: we need the circle through the vertices.
 
-__The cyclic condition.__ $IA$ bisects the angle at $A$, so the right triangle formed by $I$, $A$ and a point of tangency has legs $r$ and $p$ and an angle $\tfrac12\angle A$ at $A$. The same holds at the opposite vertex with $u$ and $\tfrac12\angle C$. The quadrilateral is cyclic, so $\tfrac12\angle A+\tfrac12\angle C=90^\circ$: the angle at $I$ in one triangle equals the angle at the vertex in the other, and the two right triangles are similar, with $\dfrac pr=\dfrac ru$. So $pu=r^2$, and likewise $qv=r^2$, giving $pu=qv$.
+{{fig:bicentric}}
+
+__The cyclic condition.__ $IA$ bisects the angle at $A$ ({{ref:fig:bicentric}}), so the right triangle formed by $I$, $A$ and a point of tangency has legs $r$ and $p$ and an angle $\tfrac12\angle A$ at $A$. The same holds at the opposite vertex with $u$ and $\tfrac12\angle C$. The quadrilateral is cyclic, so $\tfrac12\angle A+\tfrac12\angle C=90^\circ$: the angle at $I$ in one triangle equals the angle at the vertex in the other, and the two right triangles are similar, with $\dfrac pr=\dfrac ru$. So $pu=r^2$, and likewise $qv=r^2$, giving $pu=qv$.
 
 __Solving.__ With $p=t$: $q=70-t$, $u=20+t$, $v=110-t$. Then $t(20+t)=(70-t)(110-t)$ gives $200t=7700$, $t=38.5$. The side of length $130$ is cut into $u=58.5$ and $v=71.5$, and $|x-y|=13$, choice (B).`
     },
@@ -622,14 +624,14 @@ __Factoring.__ $(x-y)(x+y)=189=3^3\cdot7$ with $x>y>0$: the pairs $(1,189)$, $(3
 
 __The answer.__ The perimeters $2x+30$ are $220$, $96$, $64$, with sum $380$.`
     },
-    "ch-amc11": {
-      kind: "practice", slug: "2011-amc-12a-24",
-      answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`__An incircle is possible.__ $14+7=21=9+12$, so these sides satisfy Pitot's condition, and the quadrilateral that is also cyclic has an incircle. (A convex quadrilateral whose opposite sides have equal sums has an incircle; we take this from G1.7.6.)
+    "ch-aime01": {
+      kind: "practice", slug: "2001-aime-i-13",
+      answer: "174", prompt: "Enter m + n.",
+      solution: String.raw`__Four points.__ Mark four points $P_0$, $P_1$, $P_2$, $P_3$ on the circle, each $d$ degrees further on than the one before (possible since $3d<360$). Then $P_0P_1=P_1P_2=P_2P_3=22$, the diagonals $P_0P_2$ and $P_1P_3$ are chords of $2d$-degree arcs, of length $y$, and $P_0P_3$ is the chord of a $3d$-degree arc, of length $z$.
 
-__The radius is area over semiperimeter.__ A circle inside the quadrilateral of radius $r$ has $r\le\tfrac Ks$ in general, with equality for the incircle, since the four triangles from the center to the sides have heights at least $r$. So the largest circle comes from the largest area $K$.
+__Ptolemy.__ The {{ref:thm-ptolemy}} for $P_0P_1P_2P_3$ gives $y^2=22\cdot22+22z$, and we are told $y=z+20$. So $(z+20)^2=484+22z$, that is, $z^2+18z-84=0$, and the positive root is $z=-9+\sqrt{165}$.
 
-__The largest area.__ Among quadrilaterals with these sides the cyclic one has the largest area (Bretschneider, Section G2.5.6), and the {{ref:thm-brahmagupta}} gives $K^2=7\cdot12\cdot14\cdot9$ with $s=21$, so $K=42\sqrt6$ and $r=\tfrac{42\sqrt6}{21}=2\sqrt6$, choice (C).`
+__The answer.__ $m+n=9+165=174$. (This is the method of {{ref:ex-pentagon}}: any four equally spaced points on a circle give one equation among three chord lengths.)`
     },
     "ch-fermat": {
       kind: "practice", proof: true,
@@ -644,5 +646,5 @@ __When equality holds.__ Equality needs $P$ on the arc $BC$ of the circle throug
     }
   },
   review: { title: "Review Problems", items: ["r-ptolemy", "r-median", "r-lehigh12", "r-pitot", "r-isosceles", "r-converse", "r-lehigh16", "r-ahsme88", "r-amc13", "r-chmmc14", "r-ahsme80", "r-lehigh09"] },
-  challenge: { title: "Challenge Problems", items: ["ch-aime03", "ch-gmy23", "ch-amc14", "ch-aime91", "ch-amc11", "ch-fermat"] }
+  challenge: { title: "Challenge Problems", items: ["ch-aime01", "ch-aime03", "ch-gmy23", "ch-amc14", "ch-aime91", "ch-fermat"] }
 };

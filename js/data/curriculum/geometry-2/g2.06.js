@@ -597,7 +597,9 @@ __Why internal is shorter.__ The two formulas differ only in $r_1\mp r_2$; the s
       problem: String.raw`Circles of radii $4$ and $1$ are externally tangent and both tangent to a line. A third circle is tangent to both circles and to the line, in the gap between them. Find its radius.`,
       solution: String.raw`__The fact.__ Two tangent circles on a line touch it at points $2\sqrt{r_1r_2}$ apart.
 
-__The equation.__ Let the third radius be $r$. Along the line, the touching points of the big and small circles are $2\sqrt{4\cdot1}=4$ apart, and the third circle's point is between them, $2\sqrt{4r}$ from one and $2\sqrt r$ from the other. So $4\sqrt r+2\sqrt r=4$, $\sqrt r=\tfrac23$, and $r=\tfrac49$.
+{{fig:three-circles}}
+
+__The equation.__ Let the third radius be $r$ ({{ref:fig:three-circles}}). Along the line, the touching points of the big and small circles are $2\sqrt{4\cdot1}=4$ apart, and the third circle's point is between them, $2\sqrt{4r}$ from one and $2\sqrt r$ from the other. So $4\sqrt r+2\sqrt r=4$, $\sqrt r=\tfrac23$, and $r=\tfrac49$.
 
 __The pattern.__ Dividing $2\sqrt{r_1r}+2\sqrt{r_2r}=2\sqrt{r_1r_2}$ by $2\sqrt{r_1r_2r}$ gives $\tfrac1{\sqrt r}=\tfrac1{\sqrt{r_1}}+\tfrac1{\sqrt{r_2}}$: here $\tfrac32=\tfrac12+1$.`
     },

@@ -49,10 +49,13 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
         missing: [...document.querySelectorAll(".cp-root .prob-note")].filter(e => /Missing|\[[a-z]/.test(e.textContent)).length,
         hidden: [...document.querySelectorAll("[data-cp-statement]")].filter(e => e.hidden).length,
         labels: [...document.querySelectorAll(".cp-root .cp-k, .cp-root .lp-prob-n, .cp-root .cp-stmt-k, .cp-root .cp-fig-n")].map(e => e.textContent.trim()),
-        smallest: Math.min(Infinity, ...[...document.querySelectorAll(".cp-fig svg text")].map(t => t.getBoundingClientRect().height).filter(h => h > 0)),
+        // KaTeX draws radicals and some delimiters as small SVGs; a figure rule must not collapse them.
+        flat: [...document.querySelectorAll(".cp-root .katex svg")].filter(v => v.getBoundingClientRect().height < 0.5 && v.getBoundingClientRect().width > 0).length,
+        smallest: Math.min(Infinity, ...[...document.querySelectorAll(".cp-fig > svg text")].map(t => t.getBoundingClientRect().height).filter(h => h > 0)),
         wide: [...document.querySelectorAll(".cp-display")].filter(e => e.scrollWidth > e.clientWidth + 1).map(e => e.textContent.slice(0, 40)) }));
       const tag = `${width}/${theme} ${p}`;
       if (r.katex) fail(`${tag}: ${r.katex} KaTeX errors`);
+      if (r.flat) fail(`${tag}: ${r.flat} KaTeX glyph(s) drawn with zero height (a CSS rule is resizing KaTeX's SVGs)`);
       if (r.raw.length) fail(`${tag}: unrendered markup ${JSON.stringify(r.raw.slice(0, 3))}`);
       const bad = chap ? r.labels.filter(l => !chap.label.test(l)) : [];
       if (bad.length) fail(`${tag}: labels outside the standard vocabulary ${JSON.stringify(bad)}`);

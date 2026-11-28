@@ -58,16 +58,45 @@ f.angle(A, B, D, 1, 30); f.angle(C, B, D, 2, 26, "key2")
 for X_, n in ((A, "A"), (B, "B"), (C, "C"), (D, "D")): f.point(X_, n, O)
 keep(f)
 
-# The equal-angle test: D inside the circle through A, B, C sees AB under a larger angle than D'.
+# The equal-angle test: D inside the circle through A, B, C lies on segment MD', inside triangle ABD'.
 O = (0, 0); r = 4; A, B, C = mul(deg(210), r), mul(deg(330), r), mul(deg(70), r)
-D2 = mul(deg(115), r); D = lerp(A, D2, 0.7)
+M = lerp(A, B, .5); D2 = mul(deg(118), r); D = lerp(M, D2, 0.62)
 assert angle_at(D, A, B) > angle_at(D2, A, B) and close(angle_at(D2, A, B), angle_at(C, A, B))
-f = Fig("equal-angle-test", "If D were inside the circle through A, B and C, it would see AB under a larger angle than the point D' of the circle",
-        "$D$ inside the circle: $\\angle ADB$ is an exterior angle of triangle $DD'B$, so it is larger than $\\angle AD'B=\\angle ACB$.",
+f = Fig("equal-angle-test", "The circle through A, B and C, the midpoint M of AB, and a point D inside the circle on segment MD', where D' is on the circle",
+        "$D$ is inside the circle, on the segment from $M$ to $D'$, so it is inside triangle $ABD'$ and sees $AB$ under a larger angle than $D'$; and $\\angle AD'B=\\angle ACB$.",
         (-4.9, 4.9, -4.9, 4.9), width=380)
-f.circle(O, r); f.seg(A, B); f.seg(C, A); f.seg(C, B); f.seg(A, D2, "aux"); f.seg(D2, B, "aux"); f.seg(D, B, "key")
+f.circle(O, r); f.seg(A, B); f.seg(C, A); f.seg(C, B); f.seg(M, D2, "aux"); f.seg(A, D2, "aux"); f.seg(D2, B, "aux"); f.seg(A, D, "key"); f.seg(D, B, "key")
 f.angle(C, A, B, 1, 26); f.angle(D2, A, B, 1, 26); f.angle(D, A, B, 2, 22, "key")
-f.point(A, "A", O); f.point(B, "B", O); f.point(C, "C", O); f.point(D2, "D′", O); f.point(D, "D", at=-20)
+f.point(A, "A", O); f.point(B, "B", O); f.point(C, "C", O); f.point(D2, "D′", O); f.point(D, "D", at=-10); f.point(M, "M", at=-90)
+keep(f)
+
+# The opposite-angle test: C' on arc BD of the circle through A, B, D sees BD under 180 - A.
+O = (0, 0); r = 4; A, B, D = mul(deg(195), r), mul(deg(285), r), mul(deg(100), r)
+C2, C = mul(deg(345), r), mul(deg(20), r)
+assert close(angle_at(A, B, D) + angle_at(C2, B, D), 180) and close(angle_at(C, B, D), angle_at(C2, B, D))
+f = Fig("opposite-test", "The circle through A, B and D, with a point C' of arc BD; the point C sees BD under the same angle as C'",
+        "$C'$ is on arc $BD$ away from $A$, so $\\angle BC'D=180^\\circ-\\angle A$. If $\\angle BCD$ is also $180^\\circ-\\angle A$, the equal-angle test puts $C$ on the circle.",
+        (-4.9, 4.9, -4.9, 4.9), width=380)
+f.circle(O, r); f.seg(A, B); f.seg(A, D); f.seg(B, C); f.seg(C, D); f.seg(B, C2, "aux"); f.seg(C2, D, "aux"); f.seg(B, D, "aux")
+f.angle(A, B, D, 1, 26); f.angle(C2, B, D, 2, 24, "key2"); f.angle(C, B, D, 2, 24, "key2")
+f.point(A, "A", O); f.point(B, "B", O); f.point(D, "D", O); f.point(C2, "C′", O); f.point(C, "C", O)
+keep(f)
+
+# The crossing-product test: PA*PB = PC*PD makes PAC ~ PDB.
+O = (0, 0); r = 4; A, B, C, D = mul(deg(160), r), mul(deg(355), r), mul(deg(250), r), mul(deg(75), r)
+def meet(p1, p2, p3, p4):
+    d = (p1[0] - p2[0]) * (p3[1] - p4[1]) - (p1[1] - p2[1]) * (p3[0] - p4[0])
+    a_ = p1[0] * p2[1] - p1[1] * p2[0]; b_ = p3[0] * p4[1] - p3[1] * p4[0]
+    return ((a_ * (p3[0] - p4[0]) - (p1[0] - p2[0]) * b_) / d, (a_ * (p3[1] - p4[1]) - (p1[1] - p2[1]) * b_) / d)
+P = meet(A, B, C, D)
+assert close(dist(P, A) * dist(P, B), dist(P, C) * dist(P, D)) and close(angle_at(A, C, B), angle_at(D, C, B))
+f = Fig("crossing-products", "Segments AB and CD crossing at P, with triangles PAC and PDB shaded; the angles at A and D on segment CB are equal",
+        "$PA\\cdot PB=PC\\cdot PD$ makes triangles $PAC$ and $PDB$ similar, so $\\angle CAB=\\angle CDB$, and the equal-angle test applies to $A$ and $D$ on segment $CB$.",
+        (-4.9, 4.9, -4.9, 4.9), width=380)
+f.poly([P, A, C], "ff"); f.poly([P, D, B], "ff2")
+f.circle(O, r, "aux"); f.seg(A, B); f.seg(C, D); f.seg(A, C); f.seg(D, B); f.seg(C, B, "aux")
+f.angle(A, C, P, 1, 26, "key"); f.angle(D, P, B, 1, 26, "key")
+f.point(A, "A", O); f.point(B, "B", O); f.point(C, "C", O); f.point(D, "D", O); f.point(P, "P", at=-60)
 keep(f)
 
 # The altitudes: B, C, E, F on the circle with diameter BC; A, E, H, F on the circle with diameter AH.

@@ -2,6 +2,14 @@
 
 **2026-11-28**
 
+- **Batch 1 review fixes.** The owner's sample of G2.3–G2.6 flagged five issues, all fixed (AUDITS.md, "Batch 1 review fixes"):
+  - **G2.3.3:** the equal-angle test is reproved through the midpoint of $AB$.
+  - **G2.4:** a proof problem now excludes $P=O$.
+  - **G2.5:** 2011 AMC 12A 24 moves to G2.7 and 2001 AIME I 13 replaces it, so Bretschneider's formula is pure enrichment; the G2.7.8 specification records its proof.
+  - **Figures:** five added, so every synthetic proof has one, and AUTHORING-STANDARD §9 now requires this.
+  - **Captions:** square-root signs no longer disappear from figure captions (a stylesheet rule resized KaTeX's SVGs); the browser check now catches it.
+- **Mistake reviews for the anchor problems.** After a learner marks a mistake on one of the ten difficulty anchors, review shows an insight and a next step (practice for the first move, a tailored check, or an untimed retry); guidance lives in `js/data/problems/review-guidance.js` (Codex PR #488).
+
 - **Independent difficulty anchors.** Six provisional levels (800 to 2800 Elo) are each fixed by worked problems placed without their existing ratings, recorded with solutions and uncertainty ranges in `tools/data/initial-rating-anchors.json`; Practice and Arena keep their ratings until calibration (Codex PR #486).
 - **Batch 1 merged into `main`** by the owner: G2.3 to G2.5 (PRs #483, #485) and G2.6 (PR #487). The chapters stay on the preview route, out of Learn.
 

@@ -4505,4 +4505,21 @@ Six provisional difficulty levels, each fixed by worked problems placed without 
 
 **Checks.** All ten keys checked; direct enumeration reproduced the seating count, the earliest five-horse return and the modular exponent count. The octagon solution proves the symmetry of the setbacks, and the recurrence solution proves both bounds needed for the floor; worked explanations were added for the two PUMaC problems. Formula roles and tree filings reviewed; difficulty tests and the generated catalog pass.
 
+
+## Batch 1 review fixes (2026-11-28)
+
+The owner sampled the four batch-1 chapters after merging them and flagged five issues. Each is fixed and regression-checked; the chapters keep their content otherwise.
+
+| Issue | Fix |
+|---|---|
+| **G2.3.3, the equal-angle test.** The proof took ray $AD$ to meet the circle again; that fails when the ray leaves the disk at once (for an obtuse $\angle ACB$ and a steep ray). | The proof now uses the midpoint $M$ of $AB$, which is inside the circle: the ray from $M$ through an inside point $D$ must leave the disk, and the segment from an outside $D$ to $M$ must cross the circle, at a point $D'$ on $C$'s side. One of $D$, $D'$ then lies inside the triangle formed by $A$, $B$ and the other, and a point inside a triangle sees a side under a larger angle than the opposite vertex (two exterior angles). Figure 3.4 is redrawn for this argument. |
+| **G2.4, the equilateral-centre proof problem.** $P=O$ gives three points, not four. | The statement now assumes $P\ne O$, and the solution says why. |
+| **G2.5.6, Bretschneider.** Described as enrichment, but 2011 AMC 12A 24 depended on its consequence. | 2011 AMC 12A 24 is moved forward to G2.7 (G2.5 packet row F1, still recomputed in `verify/g2_05.py`); the Challenge Problem is now 2001 AIME I 13 (four equally spaced points, Ptolemy alone; key 174 recomputed). The Bretschneider paragraph is headed "Enrichment, not used in this chapter", and the close no longer says G2.7 proves it "a second time". |
+| **G2.7 specification.** G2.5 promised a later proof that the specification did not list. | G2.7.8 now records the commitment: prove Bretschneider's formula with the law of cosines and the sine area formula, deduce that the cyclic quadrilateral has the largest area for given sides, and place 2011 AMC 12A 24 there. |
+| **Diagram quantity.** Fewer redrawn contest diagrams must not leave proofs unillustrated. | Every theorem's proof in the four chapters was audited. Five figures were added: the opposite-angle test and the crossing-product test (G2.3), the secant-product and tangent-length tests (G2.4), the bicentric tangent lengths of 1990 AHSME 28 (G2.5), and three tangent circles (G2.6). AUTHORING-STANDARD §9 now requires a figure for every synthetic proof in the text. |
+
+**A bug found on the way.** Figure captions with a square root showed no radical sign. The preview stylesheet's rule `.cp-fig svg { width: 100%; height: auto }` also matched the small SVG that KaTeX draws for a radical, collapsing it to zero height; this affected G2.2 as well. The rule is now `.cp-fig > svg`, and `tools/curriculum/check-preview.cjs` fails if any KaTeX SVG renders with zero height (it reports three such glyphs on the old stylesheet).
+
+**Checks.** `./tools/gates.sh`, the four chapter verification scripts, the chapter lint, the specification check and `check-preview.cjs` (all five chapters, two widths, both themes) pass; every new figure was inspected in the browser.
+
 ---
