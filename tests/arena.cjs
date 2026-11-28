@@ -272,7 +272,17 @@ async function checkHistory() {
   assert.deepEqual(A.studyRecommendations([firstRetry],lookup,nowForStudy).map(row => row.kind),['topic','card'],
     'a first retry can surface a topic and a relevant card');
   const firstSkip = {...candidate('new-skip','unanswered'),source:'practice',session:'set-1'};
-  assert.equal(A.studyRecommendations([firstSkip],lookup,nowForStudy)[0].id,'new-skip');
+  const unfinished = Array.from({length:30}, (_,i) => ({...firstSkip,item:'blank-'+i}));
+  const sameTopic = () => ({tree:['shared-topic'], formulas:['shared-card']});
+  assert.deepEqual(A.studyRecommendations(unfinished,sameTopic,nowForStudy),[]);
+  const submitted = {...firstSkip,outcome:'incorrect'};
+  assert.equal(A.studyEvidence(submitted),0.05);
+  assert.deepEqual(A.studyRecommendations([submitted],lookup,nowForStudy),[]);
+  assert.equal(A.studyEvidence({...firstSkip,mistakes:['unsure']}),0);
+  assert.equal(A.studyEvidence({...firstSkip,mistakes:['unsure'],followUps:{unsure:['shared-card']}}),0.25);
+  assert.equal(A.studyRecommendations([{...firstSkip,mistakes:['starting']}],lookup,nowForStudy)[0].id,'new-skip');
+  assert.equal(A.studyEvidence({...submitted,mistakes:['concept']}),1);
+  assert.equal(A.studyEvidence({...firstSkip,setKind:'mock'}),0.2);
   const experienced = Array.from({length:40},(_,i) => candidate('clean-' + i,'correct'));
   assert.equal(A.studyRecommendations([...experienced.slice(0,20),candidate('new-miss')],lookup,nowForStudy)[0].id,'new-miss',
     'a single fresh miss still counts while evidence is building');
@@ -303,6 +313,12 @@ async function checkHistory() {
   ], 'each main card appears once and supporting cards retain their study weight');
   A.setCardWeight(null);
   assert.equal(A.studyRecommendations(twoMisses,lookup,nowForStudy)[0].id,'shared-card','clearing the weight restores full weight');
+  const followUpRow = reason => A.studyRecommendations([{
+    ...candidate('shared-x','incorrect',0,[reason]), followUps:{[reason]:['support']}
+  }],lookup,nowForStudy)[0];
+  assert.equal(followUpRow('concept').id,'support','explicitly selected skills can outrank inferred main cards');
+  assert(followUpRow('concept').recentMisses > followUpRow('timing').recentMisses);
+  assert.equal(followUpRow('concept').attempts,1);
   const ordinary = A.recommendations([candidate('new-a')],lookup,nowForStudy)[0].recentMisses;
   const marked = A.recommendations([candidate('new-a','incorrect',0,['starting'])],lookup,nowForStudy)[0].recentMisses;
   const combined = A.recommendations([candidate('new-a','incorrect',0,['starting','carelessness'])],lookup,nowForStudy)[0].recentMisses;

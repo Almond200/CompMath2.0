@@ -377,6 +377,15 @@
     })];
   }
   function studyEvidence(event, includePracticeSkips = true) {
+    // A finished practice set may include problems the learner never reached.
+    if (event.source === 'practice' && event.setKind !== 'mock') {
+      const specific = event.mistakes?.some(reason => reason !== 'unsure') ||
+        event.followUps?.unsure?.length;
+      if (!specific) {
+        if (event.outcome === 'unanswered') return 0;
+        if (event.outcome === 'incorrect') return 0.05;
+      }
+    }
     if (event.outcome === 'incorrect') return 1;
     if (event.outcome === 'correct' && event.retry) return 0.5;
     if (event.outcome === 'unanswered') {
@@ -385,6 +394,7 @@
     }
     return 0;
   }
+  const FOLLOW_UP_WEIGHTS = {concept:2, starting:1.7, recognition:1.7, carelessness:1.3, timing:1.15, unsure:1.1};
   function evidenceRows(history, lookup, now, {includeCards = false, includePracticeSkips = false} = {}) {
     const { mistakeBoost } = root.LearningActivity || activity;
     const usable = history.filter(e => e.kind === 'problem' && Number.isFinite(e.at) && (answered(e) || studyEvidence(e,includePracticeSkips)));
@@ -402,7 +412,19 @@
       const age = Math.max(0, now - e.at) / DAY;
       const weight = 0.5 ** (age / 30);
       const evidence = studyEvidence(e,includePracticeSkips);
-      for (const {weight: specificity, ...target} of studyTargets(p,includeCards)) {
+      const targets = studyTargets(p,includeCards);
+      const reported = new Map();
+      if (includeCards) {
+        // Direct reports override inferred supporting-card weights. Timing or uncertainty
+        // is weaker evidence than a missing concept. Count each skill once per attempt.
+        for (const [reason, cards] of Object.entries(e.followUps || {})) {
+          for (const id of cards) reported.set(id, Math.max(reported.get(id) || 0, FOLLOW_UP_WEIGHTS[reason] || 1));
+        }
+        for (const id of reported.keys()) {
+          if (!targets.some(t => t.kind === 'card' && t.id === id)) targets.push({kind:'card', id, weight:1});
+        }
+      }
+      for (const {weight: specificity, ...target} of targets) {
         const key = target.kind + ':' + target.id;
         if (!rows.has(key)) rows.set(key, {...target, attempts:0, misses:0, recentAttempts:0,
           recentMisses:0, recentStruggles:0, examples:[]});
@@ -411,7 +433,9 @@
         row.recentAttempts += weight;
         if (!evidence) continue;
         if (e.outcome === 'incorrect') row.misses++;
-        row.recentMisses += weight * evidence * specificity * (1 + mistakeBoost(e.mistakes));
+        const direct = target.kind === 'card' && reported.get(target.id);
+        if (direct) row.reported = true;
+        row.recentMisses += weight * evidence * (direct || specificity) * (1 + mistakeBoost(e.mistakes));
         if (age <= 45) row.recentStruggles++;
         row.missedSlug ||= e.item;
         if (row.examples.length < 3) row.examples.push(e);
@@ -435,10 +459,10 @@
     for (const row of ranked) {
       const latestAge = now - row.examples[0].at;
       const isolated = row.recentStruggles === 1;
-      const evidence = row.recentMisses * (isolated ? 1 - maturity : 1);
+      const evidence = row.recentMisses * (isolated && !row.reported ? 1 - maturity : 1);
       if (latestAge > (isolated ? 30 : 45) * DAY || evidence < minimumEvidence || !include(row)) continue;
       const examples = row.kind + ':' + row.examples.map(e => e.canonicalId || e.item).sort().join(',');
-      if (shown.has(examples)) continue;
+      if (!row.reported && shown.has(examples)) continue;
       shown.add(examples);
       selected.push(row);
     }

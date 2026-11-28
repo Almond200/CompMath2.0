@@ -232,7 +232,7 @@
       const lesson = r.kind === 'topic' ? ctx.studyLink(r.id, r.missedSlug) : '';
       const practice = r.kind === 'topic' ? ctx.practiceLink(r.id) : ctx.studyCardPractice(r.id);
       return `<article class="arena-study-row"><div><h4>${item.kind} to revisit · ${item.link}</h4>
-        <p class="arena-note">${studyReasonHtml(ctx,r.examples)}</p></div>
+        <p class="arena-note">${studyReasonHtml(ctx,r.examples)}${r.reported ? " You also selected this skill in a follow-up." : ""}</p></div>
         <ul class="study-links">
           ${lesson ? `<li><span>Study</span>${lesson}</li>` : ''}
           ${practice ? `<li><span>Practice</span>${practice}</li>` : ''}
@@ -466,7 +466,7 @@
     const events = state.events.filter(e => e.session === id);
     if (!events.length || state.session?.id === id && !state.session.closed) { location.replace(homeUrl); return; }
     const marks = new Map(history.filter(e => e.source === 'arena' && e.session === id && e.mistakes?.length)
-      .map(e => [e.item,e.mistakes]));
+      .map(e => [e.item,e]));
     const points = stats.points.filter(p => p.event.session === id);
     const placement = events.some(e => e.placement) || (points.length > 0 && points.every(p => p.calibration));
     const startedHere = stats.baseline?.event.session === id;
@@ -505,7 +505,7 @@
       ctx.renderMath(ctx.container);
       if (!p) return;
       ctx.wireMistakeReview(explanation.parentElement,p.slug, {
-        source:'arena', setId:id, initial:marks.get(event.slug) || []
+        source:'arena', setId:id, initial:marks.get(event.slug) || {mistakes:[]}
       });
       if (!event.external) ctx.showPrompt(p);
       try {
