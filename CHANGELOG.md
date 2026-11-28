@@ -2,6 +2,16 @@
 
 **2026-11-28**
 
+- **New curriculum: G2.4 Cyclic Quadrilaterals II.** Batch 1's second chapter (preview `#/preview/geometry-2/g2.4`, branch `claude/textbook-redesign`).
+  - **Content:** choosing a concyclicity test, the tangent–chord theorem (proved from the center) and the tangent test, perpendicular chords ($AB^2+CD^2=4R^2$ by the antipode), and the full converse of power of a point (secant products, tangent lengths, signs). It has 6 Examples, 8 Checkpoints, 17 Practice Problems (5 proofs), 12 Review Problems and 5 Challenge Problems, with 3 new figures.
+  - **Verification:** `verify/g2_04.py` recomputes 38 values from coordinates and checks the theorems and every proof on random instances. No problem needs the law of cosines.
+  - **Not placed:** 1955 AHSME 29, because its stored figure is not to scale; recorded in QUESTIONS.md for Codex.
+
+- **New curriculum: G2.3 Cyclic Quadrilaterals I.** Batch 1's first chapter (preview `#/preview/geometry-2/g2.3`).
+  - **Content:** concyclic points, the properties of cyclic quadrilaterals, and the six tests with their converses proved (the crossing-product test answers G2.2's closing question). It also proves the altitude circles and Brahmagupta's theorem. It has 6 Examples, 8 Checkpoints, 14 Practice Problems (4 proofs), 12 Review Problems and 5 Challenge Problems.
+  - **Verification:** `verify/g2_03.py` recomputes 33 values.
+  - **Tooling:** the chapter lint and gates now cover every written chapter, recorded twins must be named in the packet, and proof problems are tested in the browser.
+
 - **PUMaC audit (2017).** Audit the 2017 papers, revise 62 Elo estimates, fix the cubic parity count, and document the ambiguity and proof corrections beside the official solutions (Codex PR #481).
 
 - **PUMaC audit (2016).** Audit the 2016 PUMaC papers, revise 61 Elo estimates, and document the dependence and official-proof issues in Practice and Arena review (Codex PR #481).
