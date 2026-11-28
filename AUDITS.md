@@ -4487,4 +4487,22 @@ Two keys from the original 2026 short-answer import (commit 62801213) were wrong
 
 **Importing answer keys.** Check the rendered formula and the final line of the derivation for extracted radicals, stacked fractions and exponents. Check an equivalent form or the numerical magnitude independently, and when a key is corrected, add a grading test for the correct form and for the plausible mistranscription. Parsing only confirms that an expression can be evaluated; the source check confirms which expression belongs in the key.
 
+
+## Independent difficulty anchors (2026-11-28)
+
+Six provisional difficulty levels, each fixed by worked problems placed without using their existing ratings or paper positions (Codex PR #486). The training reference for each level (solution, answer, placement rationale and an editorial uncertainty range) is in `tools/data/initial-rating-anchors.json`. Practice and Arena keep their existing ratings until calibration. The three LIVE examples flagged earlier are held out.
+
+| Elo | Anchors |
+|---:|---|
+| 800 | 2019 AMC 8 #1 |
+| 1200 | 2019 AMC 8 #20 |
+| 1600 | 2017 AMC 10A #16 and #19; 2018 PUMaC Division B Geometry #2 |
+| 2000 | 2018 AMC 10B #16 and #17; 2018 PUMaC Division B Number Theory #2 |
+| 2400 | 2007 AIME I #9 |
+| 2800 | 2007 AIME I #14 |
+
+**What the levels mean.** The origin and spacing are editorial conventions for a first, unaided attempt. 800 is direct execution; 1200 a familiar rule with a branch; 1600 choosing a standard representation; 2000 discovering an unstated structural relationship that makes the rest routine; 2400 (the geometry anchor) coupling several local deductions; 2800 (the recurrence anchor) constructing an invariant and proving the target falls on the correct side of an integer. The ranges record single-reviewer uncertainty, and each upper level has one subject so far: add independent cross-subject anchors there before using the scale for bulk changes, and validate it with first-attempt outcomes from comparable solver cohorts when there is enough data.
+
+**Checks.** All ten keys checked; direct enumeration reproduced the seating count, the earliest five-horse return and the modular exponent count. The octagon solution proves the symmetry of the setbacks, and the recurrence solution proves both bounds needed for the floor; worked explanations were added for the two PUMaC problems. Formula roles and tree filings reviewed; difficulty tests and the generated catalog pass.
+
 ---

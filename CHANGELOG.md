@@ -2,6 +2,9 @@
 
 **2026-11-28**
 
+- **Independent difficulty anchors.** Six provisional levels (800 to 2800 Elo) are each fixed by worked problems placed without their existing ratings, recorded with solutions and uncertainty ranges in `tools/data/initial-rating-anchors.json`; Practice and Arena keep their ratings until calibration (Codex PR #486).
+- **G2.3 to G2.5 merged into `main`** by the owner (PRs #483, #485); they stay on the preview route, out of Learn.
+
 - **New curriculum: G2.6 Equations of Straight Lines and Circles.** Batch 1's last chapter (preview `#/preview/geometry-2/g2.6`).
   - **Content:** line forms and the general-form tests; the point–line distance (proved by the altitude of a right triangle) and reflection formulas; circles in standard and general form; the power as a number $S(P)$; line–circle and circle–circle positions, chords and the common chord; loci, including the chord-midpoint circle; extremes from distances, slopes and tangent lines (no calculus); common tangent lengths derived once, and three tangent circles. It has 12 Examples, 11 Checkpoints, 25 Practice Problems, 12 Review Problems and 6 Challenge Problems, with 4 new figures.
   - **Verification:** `verify/g2_06.py` recomputes 60 values exactly with sympy, by exhaustive counts or by sampling, and checks the formulas on random instances.
