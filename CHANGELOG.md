@@ -2,6 +2,11 @@
 
 **2026-11-28**
 
+- **New curriculum: N2.1 Modular Inverses and the Chinese Remainder Theorem.** Batch 2's third chapter (preview `#/preview/number-theory-2/n2.1`).
+  - **Content:** inverses exist exactly for units, found by running Euclid backward; only units cancel; $ax\equiv b$ with $d$ solutions or none; the CRT proved by counting (a residue table) and by construction, with successive substitution and the CRT on exponents; compatibility for moduli that share a factor, merging and splitting conditions; one system by both constructions and counting in a range; solution counts multiply, and $x^2\equiv x$ has $2^{\omega(m)}$ solutions. It has 10 Examples, 9 Checkpoints, 19 Practice Problems, 13 Review Problems and 6 Challenge Problems, with 1 figure and 3 residue tables.
+  - **Verification:** `verify/n2_01.py` recomputes 46 values by exhaustive search over residues and checks the theorems for every modulus up to $60$.
+  - **Phase 1 pilot problems kept:** all six, and the three own items.
+
 - **New curriculum: C2.5 Counting with Recurrence Relations.** Batch 2's second chapter (preview `#/preview/combinatorics-2/c2.5`).
   - **Content:** the domino recurrence with its three checks (disjoint, exhaustive, reversible) and $T_0=1$; ring colorings with a start state and $(k-1)^n+(-1)^n(k-1)$; walks with the vertex as the state, merging symmetric vertices; lattice tables with forbidden points and a boundary; finding the state in unfamiliar problems, and recursion for probability (the lost boarding pass); the derangement recurrences; runs, switches and pattern states. It has 11 Examples, 9 Checkpoints, 21 Practice Problems, 12 Review Problems and 6 Challenge Problems, with 3 figures; tables of values do the work figures do in geometry.
   - **Verification:** `verify/c2_05.py` recomputes 47 values by listing the objects themselves (never by the chapter's recurrence), and probabilities by following the random process exactly.

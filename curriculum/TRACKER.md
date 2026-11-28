@@ -159,7 +159,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
-| [N2.1](books/number-theory-2/N2.01-modular-inverses-and-the-chinese-remainder-theorem.md) | Modular Inverses and the Chinese Remainder Theorem | Proposed | 6 | S1 | 1 second-pass extension; Audit refinement 6; Next pilot (roadmap Stage 2); [Packet](packets/N2.1.md) ready for review (2026-11-27) |
+| [N2.1](books/number-theory-2/N2.01-modular-inverses-and-the-chinese-remainder-theorem.md) | Modular Inverses and the Chinese Remainder Theorem | Proposed | 6 | S4 | 1 second-pass extension; Audit refinement 6; Batch 2 ([plan](batches/B2-four-subjects.md)); [packet](packets/N2.1.md); written and verified 2026-11-28: 10 Examples, 9 Checkpoints, 19 Practice, 13 Review (1 proof), 6 Challenge; 46 values verified by exhaustive search; awaiting the owner's review |
 | [N2.2](books/number-theory-2/N2.02-modular-powers-orders-and-periodicity.md) | Modular Powers, Orders and Periodicity | Proposed | 5 | S0 |  |
 | [N2.3](books/number-theory-2/N2.03-wilsons-theorem-residue-products-and-primitive-roots.md) | Wilson’s Theorem, Residue Products and Primitive Roots | Proposed | 5 | S0 |  |
 | [N2.4](books/number-theory-2/N2.04-eulers-totient-function-and-arithmetic-functions.md) | Euler’s Totient Function and Arithmetic Functions | Proposed | 5 | S0 |  |
