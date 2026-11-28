@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "status": "provisional",
+  "basis": "Single editorial solve review from the problem statements. Existing ratings and solve rates were excluded from placement. The three previously discussed LIVE examples were withheld.",
+  "referenceConditions": "First exposure, unaided, standard contest tools, enough time for one serious attempt. Rate discovery of the shortest reasonably discoverable solution, prerequisite depth, execution and verification. Use the same conditions across families.",
+  "uncertainty": "Ranges express editorial judgment, not measured confidence intervals. The scale origin and spacing are conventions pending first-attempt performance data.",
+  "levels": [
+    {
+      "elo": 800,
+      "description": "Follow a stated procedure with familiar arithmetic.",
+      "plausibleRange": [
+        650,
+        950
+      ],
+      "problems": [
+        {
+          "ref": "2019 AMC 8, Problem 1",
+          "answer": "9",
+          "solution": "Six sandwiches cost 27 dollars, leaving 3 dollars for three drinks. The requested total is nine items.",
+          "placement": "The statement gives the decision rule. One quotient and its remainder finish the purchase."
+        }
+      ]
+    },
+    {
+      "elo": 1200,
+      "description": "Apply a familiar rule and track a branch or condition.",
+      "plausibleRange": [
+        1050,
+        1350
+      ],
+      "problems": [
+        {
+          "ref": "2019 AMC 8, Problem 20",
+          "answer": "4",
+          "solution": "The inner expression is either 4 or -4. Thus x squared is 9 or 1, yielding four distinct real roots.",
+          "placement": "A familiar inverse operation has two branches, and both survive the second square root."
+        }
+      ]
+    },
+    {
+      "elo": 1600,
+      "description": "Choose a standard representation or case split, then finish directly.",
+      "plausibleRange": [
+        1400,
+        1800
+      ],
+      "problems": [
+        {
+          "ref": "2017 AMC 10A, Problem 16",
+          "answer": "3",
+          "solution": "Any return time is integral. Horse k returns exactly when k divides the time. Below 12 the largest divisor count is four; at 12 the eligible labels are 1, 2, 3, 4 and 6. The digit sum is 3.",
+          "placement": "Convert motion into divisibility, then certify the minimum by a short finite check."
+        },
+        {
+          "ref": "2017 AMC 10A, Problem 19",
+          "answer": "28",
+          "solution": "If Alice sits at an end, her neighbor is Derek or Eric. The other has two permitted seats; Bob and Carla can switch: 2*2*2*2=16. Otherwise Derek and Eric flank Alice: 3*2*2=12. Total 28.",
+          "placement": "Choosing the most constrained person exposes two short cases. Both require keeping track of labeled people."
+        },
+        {
+          "ref": "2018 PUMaC Division B Geometry, Problem 2",
+          "answer": "30",
+          "solution": "In an axial section the center is sqrt(36-9)=3 sqrt(3) above the base. The height exceeds six, so it is 6+3 sqrt(3). The cone volume is 3 pi times the height, giving 9+3+18=30.",
+          "placement": "Find the axial right triangle, then apply two familiar formulas. The height condition selects the sign."
+        }
+      ]
+    },
+    {
+      "elo": 2000,
+      "description": "Discover an unstated structural relationship that makes a seemingly unwieldy problem routine.",
+      "plausibleRange": [
+        1800,
+        2200
+      ],
+      "problems": [
+        {
+          "ref": "2018 AMC 10B, Problem 16",
+          "answer": "4",
+          "solution": "For every integer a, a cubed minus a is the product of three consecutive integers and hence divisible by six. Replace every cube by its base. Powers of 2018 modulo six alternate 2 and 4, so the even exponent gives 4.",
+          "placement": "The long sequence conceals a termwise identity. Discovering it removes the apparent need to recover any sequence terms."
+        },
+        {
+          "ref": "2018 PUMaC Division B Number Theory, Problem 2",
+          "answer": "336",
+          "solution": "Modulo 13 the first base is -1. The powers of 9 cycle through 9,3,1, so cancellation requires an odd multiple of three. There are 336 numbers from 3 to 2013 spaced six apart.",
+          "placement": "Two power cycles interact. A solver must determine where their signs can cancel, prove the condition is sufficient, and count the endpoints."
+        },
+        {
+          "ref": "2018 AMC 10B, Problem 17",
+          "answer": "7",
+          "solution": "Write $s$ for the side length. The two bottom corner triangles have equal horizontal legs $(8-s)/2$ and hypotenuse $s$, so their vertical legs are equal. Subtract those legs and $s$ from the two vertical sides: the top corner triangles now have equal vertical legs and hypotenuse, hence equal horizontal legs. The top horizontal side also has length $s$, so those legs too are $(8-s)/2$. All four vertical legs are consequently $(6-s)/2$. Pythagoras gives $(8-s)^2+(6-s)^2=4s^2$, or $s^2+14s-50=0$. Its positive root is $-7+3\\sqrt{11}$, giving $-7+3+11=7$.",
+          "placement": "Discover and justify the equal corner setbacks from equilateral sides; the remaining calculation uses a single right triangle."
+        }
+      ]
+    },
+    {
+      "elo": 2400,
+      "description": "Link distinct structural deductions; a single standard observation leaves substantial work.",
+      "plausibleRange": [
+        2150,
+        2650
+      ],
+      "problems": [
+        {
+          "ref": "2007 AIME I, Problem 9",
+          "answer": "737",
+          "solution": "The hypotenuse is 34. The feet of the radii on it are separated by 2r. The exterior angle bisectors cut off lengths r tan(A/2)=r/4 and r tan(B/2)=3r/5 at its ends, using tan(t/2)=sin(t)/(1+cos(t)). Thus 34=(1/4+2+3/5)r, so r=680/57 and the answer is 737.",
+          "placement": "Construct the tangent-length decomposition, recognize the exterior half angles, and link the two local constructions using equal radii."
+        }
+      ]
+    },
+    {
+      "elo": 2800,
+      "description": "Construct a hidden relationship and prove it gives the requested exact conclusion.",
+      "plausibleRange": [
+        2500,
+        3100
+      ],
+      "problems": [
+        {
+          "ref": "2007 AIME I, Problem 14",
+          "answer": "224",
+          "solution": "For consecutive terms x,y, write z=(y squared+2007)/x. The quantity (x squared+y squared+2007)/(xy) equals (x+z)/y and also (y squared+z squared+2007)/(yz). Its initial value is 225. Thus z=225y-x; from 3,3,672 the positive terms increase. The target is 225-2007/(a2006*a2007), strictly between 224 and 225.",
+          "placement": "Invent a conserved expression, turn it into a linear recurrence, then use growth to certify which side of the integer the ratio approaches."
+        }
+      ]
+    }
+  ]
+}
