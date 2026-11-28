@@ -2,6 +2,9 @@
 
 **2026-11-28**
 
+- **Study recommendations from review answers.** In the review of the ten anchor problems, the cards a learner names in a mistake's follow-up questions now count directly in What to study, weighted by the reason (a missing concept counts most, uncertainty least); changing a mark withdraws its evidence (Codex PR #491). Unfinished regular Practice sets no longer push recommendations: an unanswered problem counts for nothing and a wrong one for little unless the learner marked a specific mistake; mocks are unchanged (Codex PR #492).
+- **Batch 2 so far merged into `main`** by the owner: the batch-1 review fixes, the batch-2 plan and A2.8 (PR #493). C2.5 and N2.1 follow in the next PR.
+
 - **New curriculum: N2.1 Modular Inverses and the Chinese Remainder Theorem.** Batch 2's third chapter (preview `#/preview/number-theory-2/n2.1`).
   - **Content:** inverses exist exactly for units, found by running Euclid backward; only units cancel; $ax\equiv b$ with $d$ solutions or none; the CRT proved by counting (a residue table) and by construction, with successive substitution and the CRT on exponents; compatibility for moduli that share a factor, merging and splitting conditions; one system by both constructions and counting in a range; solution counts multiply, and $x^2\equiv x$ has $2^{\omega(m)}$ solutions. It has 10 Examples, 9 Checkpoints, 19 Practice Problems, 13 Review Problems and 6 Challenge Problems, with 1 figure and 3 residue tables.
   - **Verification:** `verify/n2_01.py` recomputes 46 values by exhaustive search over residues and checks the theorems for every modulus up to $60$.
