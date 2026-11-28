@@ -74,7 +74,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 |---|---|---|---:|---|---|
 | [A3.1](books/algebra-3/A3.01-strategic-substitutions-and-hidden-variables.md) | Strategic Substitutions and Hidden Variables | Proposed | 6 | S0 | Has a teaching sequence |
 | [A3.2](books/algebra-3/A3.02-advanced-systems-of-equations.md) | Advanced Systems of Equations | Proposed | 5 | S0 |  |
-| [A3.3](books/algebra-3/A3.03-advanced-polynomial-structure-and-root-problems.md) | Advanced Polynomial Structure and Root Problems | Proposed | 7 | S1 | 1 second-pass extension; Audit refinement 2; Next pilot (roadmap Stage 2); [Packet](packets/A3.3.md) ready for review (2026-11-27) |
+| [A3.3](books/algebra-3/A3.03-advanced-polynomial-structure-and-root-problems.md) | Advanced Polynomial Structure and Root Problems | Proposed | 7 | S4 | 1 second-pass extension; Audit refinement 2; Batch 2 ([plan](batches/B2-four-subjects.md)); [packet](packets/A3.3.md); written and verified 2026-11-28: 12 Examples, 8 Checkpoints, 22 Practice, 13 Review (1 proof), 6 Challenge; 48 values verified; awaiting the owner's review |
 | [A3.4](books/algebra-3/A3.04-advanced-inequalities-and-constrained-optimization.md) | Advanced Inequalities and Constrained Optimization | Proposed | 7 | S0 |  |
 | [A3.5](books/algebra-3/A3.05-functional-equations-iteration-and-hidden-symmetry.md) | Functional Equations, Iteration and Hidden Symmetry | Proposed | 5 | S0 |  |
 | [A3.6](books/algebra-3/A3.06-advanced-recurrences-and-discrete-dynamics.md) | Advanced Recurrences and Discrete Dynamics | Proposed | 6 | S0 |  |
@@ -159,7 +159,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
-| [N2.1](books/number-theory-2/N2.01-modular-inverses-and-the-chinese-remainder-theorem.md) | Modular Inverses and the Chinese Remainder Theorem | Proposed | 6 | S1 | 1 second-pass extension; Audit refinement 6; Next pilot (roadmap Stage 2); [Packet](packets/N2.1.md) ready for review (2026-11-27) |
+| [N2.1](books/number-theory-2/N2.01-modular-inverses-and-the-chinese-remainder-theorem.md) | Modular Inverses and the Chinese Remainder Theorem | Proposed | 6 | S4 | 1 second-pass extension; Audit refinement 6; Batch 2 ([plan](batches/B2-four-subjects.md)); [packet](packets/N2.1.md); written and verified 2026-11-28: 10 Examples, 9 Checkpoints, 19 Practice, 13 Review (1 proof), 6 Challenge; 46 values verified by exhaustive search; awaiting the owner's review |
 | [N2.2](books/number-theory-2/N2.02-modular-powers-orders-and-periodicity.md) | Modular Powers, Orders and Periodicity | Proposed | 5 | S0 |  |
 | [N2.3](books/number-theory-2/N2.03-wilsons-theorem-residue-products-and-primitive-roots.md) | Wilson’s Theorem, Residue Products and Primitive Roots | Proposed | 5 | S0 |  |
 | [N2.4](books/number-theory-2/N2.04-eulers-totient-function-and-arithmetic-functions.md) | Euler’s Totient Function and Arithmetic Functions | Proposed | 5 | S0 |  |
@@ -214,7 +214,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 | [C2.2](books/combinatorics-2/C2.02-principle-of-inclusion-and-exclusion.md) | Principle of Inclusion and Exclusion | Year 2 L18 | 6 | S0 |  |
 | [C2.3](books/combinatorics-2/C2.03-bijections-double-counting-and-binomial-structure.md) | Bijections, Double Counting and Binomial Structure | Proposed | 6 | S0 |  |
 | [C2.4](books/combinatorics-2/C2.04-pigeonhole-extremal-reasoning-and-constructive-proof.md) | Pigeonhole, Extremal Reasoning and Constructive Proof | Proposed | 6 | S0 | Pilot D uses C2.4.6 |
-| [C2.5](books/combinatorics-2/C2.05-counting-with-recurrence-relations.md) | Counting with Recurrence Relations | Year 2 L19 | 7 | S1 | Has a teaching sequence; Next pilot (roadmap Stage 2); [Packet](packets/C2.5.md) ready for review (2026-11-27) |
+| [C2.5](books/combinatorics-2/C2.05-counting-with-recurrence-relations.md) | Counting with Recurrence Relations | Year 2 L19 | 7 | S4 | Batch 2 ([plan](batches/B2-four-subjects.md)); [packet](packets/C2.5.md); written and verified 2026-11-28: 11 Examples, 9 Checkpoints, 21 Practice, 12 Review (1 proof), 6 Challenge; 47 values verified by brute force; awaiting the owner's review |
 | [C2.6](books/combinatorics-2/C2.06-restricted-distributions-lattice-paths-and-catalan-structure.md) | Restricted Distributions, Lattice Paths and Catalan Structure | Proposed | 7 | S0 | 1 second-pass extension |
 | [C2.7](books/combinatorics-2/C2.07-generating-functions-for-counting-and-recurrences.md) | Generating Functions for Counting and Recurrences | Proposed | 5 | S0 |  |
 | [C2.8](books/combinatorics-2/C2.08-conditional-probability-and-probability-distributions.md) | Conditional Probability and Probability Distributions | Proposed | 6 | S0 | 1 second-pass extension |

@@ -235,4 +235,29 @@ for i in range(1, 40001):
     prev = cur
 assert roots == {109.2}; V["p-smt13"] = xv
 
+# Self-inverse fractions (thm-selfinv): f(f(x)) = x exactly when a + d = 0 or f is the identity, and with
+# d = -a the excluded point a/c is never a value of f (review fix, 2026-11-28).
+from fractions import Fraction as Fr
+a_, b_, c_, d_ = sp.symbols("a b c d"); fm = (a_ * x + b_) / (c_ * x + d_)
+conds = sp.Poly(sp.expand(sp.numer(sp.together(fm.subs(x, fm) - x))), x).all_coeffs()
+assert sorted(map(str, sp.solve(conds, [a_, b_, c_, d_], dict=True))) == sorted(map(str, [{a_: -d_}, {a_: d_, b_: 0, c_: 0}]))
+assert sp.solve(sp.Eq((a_ * x + b_) / (c_ * x - a_), a_ / c_), x) == [] or sp.simplify(a_ ** 2 + b_ * c_) == 0
+# Domains of iterates: the points where f^[n] is undefined, found by iterating exactly over a rational grid.
+def undefined(f, n):
+    out = set()
+    for p_ in range(-30, 31):
+        for q_ in range(1, 7):
+            t0 = t = Fr(p_, q_)
+            try:
+                for _ in range(n): t = f(t)
+            except ZeroDivisionError: out.add(t0)
+    return out
+assert undefined(lambda t: 1 / (1 - t), 3) == {0, 1}                       # ex-iterate: identity on R minus {0, 1}
+assert undefined(lambda t: (t + 1) / (1 - t), 4) == {-1, 0, 1}            # r-iterate
+orbit = [sp.Integer(2)]
+for _ in range(4): orbit.append(sp.simplify(1 / (phi - orbit[-1])))
+assert not any(sp.simplify(o - e) == 0 for o in orbit for e in (0, 1 / phi, 1, phi))   # ch-columbus19 avoids the excluded chain
+assert [sp.simplify(1 / (phi - e)) for e in (0, 1 / phi, 1)] == [1 / phi, 1, phi] or all(
+    sp.simplify(1 / (phi - e) - g) == 0 for e, g in zip((0, 1 / phi, 1), (1 / phi, 1, phi)))
+
 finish("algebra-2/A2.8", V, LETTER)
