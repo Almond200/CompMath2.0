@@ -8,9 +8,13 @@ A candidate card lists, under "Needed by", the problems whose routes would cite 
 
 P54–P69 and TQ6–TQ19 are settled (P64–P69 approved 2026-11-11 and written 2026-11-12); P70 to P73 are settled (approved 2026-11-13: P70 to P72 written, P73 as an extension of `lagrange-roots-mod-p`); TQ20 is implemented following the owner’s request to fix the audited tree issues; the next available ids are P74 and TQ22 (TQ21, a Calculus area for SMT, was applied for the owner's four-test request and can be reversed). Approved/rejected rows and older proposals below are retained as the decision record; technical follow-ups are tracked in PLAN.md and TEXTBOOK-REVISION.md.
 
-### Answer key to check (found 2026-11-28, for Codex's database lane)
+### Answer key checked (found 2026-11-28; resolved 2026-11-28)
 
-- **`2026-hmmt-february-geometry-4`.** The stored short-answer key is `7/(3sqrt(3))` (about $1.347$). The configuration gives $\ell=7/\sqrt3=7\sqrt3/3$ (about $4.041$). With $A=(0,0)$, $B=(6,0)$ and $C=(0,6\sqrt3)$: $AB=6$ comes from the power of $B$, $BA^2=BX\cdot BY=36$, and then $X=(4,2\sqrt3)$, $Y=(\tfrac32,\tfrac{9\sqrt3}{2})$ and $T=(0,7/\sqrt3)$ give $TA=TX=TY$ exactly. $T$ is unique on segment $AC$. Please check the official answer and correct the key. The new G2.2 uses the verified value; `tools/curriculum/verify/g2_02.py` reports the mismatch.
+- **`2026-hmmt-february-geometry-4`.** Resolved by Codex PR #484: the official answer is $7\sqrt3/3$, the value the new G2.2 verified; the app key now accepts it in both equivalent forms. The audit found one more mistranscribed key from the same import (Combinatorics #6), also corrected (AUDITS.md, "HMMT February 2026 answer-key corrections").
+
+### Figure to check (found 2026-11-28, for Codex's database lane)
+
+- **`1955-ahsme-29`** (`js/data/problems/figures/amc12/1955/29.svg`). The key (E) $a+b$ is right for the intended configuration, but the stored figure is not to scale. The segments drawn as $PA$ and $PB$ are not perpendicular to the radii at $A$ and $B$. The drawn arcs measure about $a\approx83^\circ$ and $b\approx138^\circ$, and the drawn $\angle APB\approx162^\circ$, which matches none of the choices. Depending on where $P$ lies, the tangents meet at $\angle APB=a+b$ or at $180^\circ-(a+b)$. A redraw to scale would remove the ambiguity, for example radii $2$ and $1.5$ with $a=40^\circ$ and $b=60^\circ$, which puts $P$ just above $R$ with $\angle APB=100^\circ$. The new G2.4 does not place the problem for this reason (`curriculum/packets/G2.4.md`).
 
 ### Role sentences that state a count (found 2026-11-11)
 
