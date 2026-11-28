@@ -2,6 +2,10 @@
 
 **2026-11-28**
 
+- **New curriculum: G2.6 Equations of Straight Lines and Circles.** Batch 1's last chapter (preview `#/preview/geometry-2/g2.6`).
+  - **Content:** line forms and the general-form tests; the point–line distance (proved by the altitude of a right triangle) and reflection formulas; circles in standard and general form; the power as a number $S(P)$; line–circle and circle–circle positions, chords and the common chord; loci, including the chord-midpoint circle; extremes from distances, slopes and tangent lines (no calculus); common tangent lengths derived once, and three tangent circles. It has 12 Examples, 11 Checkpoints, 25 Practice Problems, 12 Review Problems and 6 Challenge Problems, with 4 new figures.
+  - **Verification:** `verify/g2_06.py` recomputes 60 values exactly with sympy, by exhaustive counts or by sampling, and checks the formulas on random instances.
+
 - **New curriculum: G2.5 Ptolemy's Theorem and Stewart's Theorem.** Batch 1's third chapter (preview `#/preview/geometry-2/g2.5`).
   - **Content:** Ptolemy's theorem, its inequality and its converse from one auxiliary point; the equilateral-arc corollary, regular polygons and the Simson line; Stewart's theorem from three right triangles and the median formula; Brahmagupta's formula from similar triangles and Heron (no law of cosines), Pitot recalled, and $K=\sqrt{abcd}$ for bicentric quadrilaterals. It has 6 Examples, 9 Checkpoints, 19 Practice Problems (4 proofs), 12 Review Problems and 6 Challenge Problems, with 5 new figures.
   - **Verification:** `verify/g2_05.py` recomputes 40 values from constructions and searches, and checks the theorems and proofs on random instances.
