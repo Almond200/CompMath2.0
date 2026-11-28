@@ -457,6 +457,29 @@ async function checkReviewGradingNote(browser) {
   await page.close();
 }
 
+async function checkAnchorReview(browser) {
+  const page = await browser.newPage();
+  const slug = '2018-amc-10b-17';
+  await page.goto(base + '/#/arena');
+  await page.locator('#arena-start').waitFor();
+  await page.evaluate(async slug => {
+    await Arena.change(state => state.events.push({session:'anchor-review', slug, identity:slug,
+      at:Date.now(), elo:2000, subjects:['geo'], outcome:'incorrect', answer:'A'}));
+    location.hash = '#/arena/review/anchor-review/1';
+  }, slug);
+  const panel = page.locator('.review-mistake');
+  await panel.locator('summary').click();
+  await panel.locator('[data-mistake-reason="starting"]').click();
+  await panel.getByRole('link',{name:'Proving that the corner lengths match'}).waitFor();
+  assert.deepEqual(await panel.locator('[data-practice-card]').evaluateAll(links => links.map(link => link.dataset.practiceCard)),
+    ['pythagorean-theorem', 'triangle-congruence']);
+  await panel.locator('[data-mistake-reason="timing"]').click();
+  await panel.getByRole('button',{name:'Try this problem again untimed'}).click();
+  await page.locator('#finish-practice').waitFor();
+  assert.deepEqual(await page.evaluate(() => JSON.parse(localStorage.getItem('mq-practice-sets'))[0].slugs), [slug]);
+  await page.close();
+}
+
 async function checkPlacementResume(browser) {
   const page = await browser.newPage();
   await page.goto(base + '/#/arena');
@@ -493,7 +516,7 @@ async function checkPlacementResume(browser) {
 
 (async () => {
   const browser = await chromium.launch({...(process.env.CHROME ? {executablePath:process.env.CHROME} : {})});
-  try { await checkReviewGradingNote(browser); await check(browser); await checkPoolAndSubmission(browser); await checkPlacementResume(browser); }
+  try { await checkAnchorReview(browser); await checkReviewGradingNote(browser); await check(browser); await checkPoolAndSubmission(browser); await checkPlacementResume(browser); }
   finally { await browser.close(); }
   console.log('Arena storage, retries, subject filters, review links, external statements and automatic submission passed.');
 })().catch(error => { console.error(error); process.exitCode = 1; });
