@@ -377,6 +377,15 @@
     })];
   }
   function studyEvidence(event, includePracticeSkips = true) {
+    // A finished practice set may include problems the learner never reached.
+    if (event.source === 'practice' && event.setKind !== 'mock') {
+      const specific = event.mistakes?.some(reason => reason !== 'unsure') ||
+        event.followUps?.unsure?.length;
+      if (!specific) {
+        if (event.outcome === 'unanswered') return 0;
+        if (event.outcome === 'incorrect') return 0.05;
+      }
+    }
     if (event.outcome === 'incorrect') return 1;
     if (event.outcome === 'correct' && event.retry) return 0.5;
     if (event.outcome === 'unanswered') {

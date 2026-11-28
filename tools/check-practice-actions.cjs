@@ -26,9 +26,15 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  const updateNote = notes.getByText('Recommendations updated',{exact:true});
  assert.equal(await notes.getByRole('heading',{name:'Recommended review'}).count(),0);
  assert.equal(await notes.getByRole('button',{name:/refresh/i}).count(),0);
+ assert.equal(await notes.locator('[data-study-result]').count(),0);
+ assert.equal(await updateNote.isVisible(),false,'initial recommendations do not show an update notice');
+ await p.locator('[data-result-index="0"]').click();
+ await p.locator('.review-mistake summary').click();
+ await p.locator('[data-mistake-reason="carelessness"]').click();
+ await p.locator('.review-mistake summary').filter({hasText:'1 selected'}).waitFor();
+ await p.getByRole('link',{name:'Back to Results overview'}).click();
  const missedLink = notes.locator('[data-study-result] a[data-problem-preview]').first();
  await missedLink.waitFor();
- assert.equal(await updateNote.isVisible(),false,'initial recommendations do not show an update notice');
  await p.mouse.move(0,0);
  assert.equal(await missedLink.evaluate(link=>getComputedStyle(link).textDecorationLine),'none');
  if(width===1280){
@@ -47,9 +53,8 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  await marker.locator('summary').click();
  assert(await marker.getByText(/Your selections only personalize recommendations for this Practice set and don’t affect Arena/).isVisible());
  const deselect = marker.getByRole('button',{name:'Deselect all',exact:true});
- assert.equal(await deselect.isVisible(),false);
+ assert.equal(await deselect.isVisible(),true);
  assert(await marker.getByRole('button',{name:/Ran out of time/}).isVisible());
- await marker.locator('[data-mistake-reason="carelessness"]').click();
  await marker.locator('[data-mistake-reason="starting"]').click();
  await marker.locator('summary').filter({hasText:'2 selected'}).waitFor();
  assert.equal(await steps.innerText(),defaultSteps);
@@ -167,13 +172,16 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  await p.locator('#finish-practice').click();
  await p.locator('.practice-results').waitFor();
  assert.equal(await p.locator('[data-result-index="0"] [data-result]').innerText(),'Check yourself');
- await missedLink.waitFor();
+ assert.equal(await missedLink.count(),0);
  const pendingExample = notes.locator('[data-study-result] a[data-problem-preview="2013-bmt-discrete-math-10"]');
  assert.equal(await pendingExample.count(),0);
  assert.equal(await p.locator('.insight-cell.insight-pending').count(),1);
  await p.locator('[data-result-index="0"]').click();
  await p.locator('.chain-official-note').filter({hasText:/asks for general k/}).waitFor();
  await p.getByRole('button',{name:'I was wrong',exact:true}).click();
+ await p.locator('.review-mistake summary').click();
+ await p.locator('[data-mistake-reason="starting"]').click();
+ await p.locator('.review-mistake summary').filter({hasText:'1 selected'}).waitFor();
  await p.getByRole('link',{name:'Back to Results overview'}).click();
  await pendingExample.first().waitFor();
  assert(await updateNote.isVisible(),'a newly displayed recommendation shows the update notice');
@@ -185,7 +193,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  await p.locator('#finish-practice').click();
  await p.locator('.practice-results').waitFor();
  assert.equal(await p.locator('[data-result-index="0"] [data-result]').innerText(),'Incorrect');
- await p.locator('[data-study-result]').filter({hasText:/to revisit.*1 missed/}).first().waitFor();
+ assert.equal(await p.locator('[data-study-result]').count(),0);
  await p.locator('[data-result-index="0"]').click();
  await p.getByText('A four-digit number starts with a nonzero digit.',{exact:false}).waitFor();
  assert.equal(await p.getByRole('link',{name:'Open the official solution'}).getAttribute('href'),'https://dukemathmeet.org/2017/indiv_sol.pdf');
