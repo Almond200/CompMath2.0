@@ -21,7 +21,7 @@ G2.2 ends with a question: if $PA\cdot PB=PC\cdot PD$ for crossing segments, mus
 - **Inscribed and tangent–chord angles.** G2.3 uses inscribed angles (recalled from G1.7.4 and G2.2.1, not re-proved). G2.4.2 proves the tangent–chord angle once; G2.2.3 only met tangents as limits.
 - **Signed power.** G2.2.5 defined it; G2.6.5 meets it as $S=(x_0-a)^2+(y_0-b)^2-r^2$ and cites G2.2, without a second definition.
 - **Common tangents.** Derived once in G2.6.10 (G3.3 uses them strategically). G2.2's forward placement F3 (`1976-ahsme-26`) is placed there.
-- **Ptolemy, Stewart and the triangle laws.** The law of cosines and the law of sines are G2.7.5 and G2.7.3, after this batch. Nothing in G2.3–G2.6 may require them: Stewart is proved with two right triangles, Ptolemy with an auxiliary point, and a $60^\circ$ or $120^\circ$ angle is handled by dropping a perpendicular. G2.5.6 (Optional) derives Brahmagupta's formula with the cosine eliminated, citing G2.7.5 for the law of cosines; nothing later depends on it.
+- **Ptolemy, Stewart and the triangle laws.** The law of cosines and the law of sines are G2.7.5 and G2.7.3, after this batch. Nothing in G2.3–G2.6 may require them: Stewart is proved with two right triangles, Ptolemy with an auxiliary point, and a $60^\circ$ or $120^\circ$ angle is handled by dropping a perpendicular. G2.5.6 (second pass) derives Brahmagupta's formula from similar triangles and Heron's formula, so it needs no law of cosines after all; Bretschneider's formula is quoted as enrichment, citing G2.7.5, and nothing later depends on it.
 
 ## 3. Prerequisites
 
@@ -72,5 +72,5 @@ Chosen from `node tools/curriculum/candidates.cjs` (problems already placed anyw
 |---|---|---|
 | G2.3 | S4 written and verified | 45 items (6 Examples, 8 Checkpoints, 14 Practice incl. 4 proofs, 12 Review, 5 Challenge); 6 figures; `verify/g2_03.py` 33 values |
 | G2.4 | S4 written and verified | 48 items (6 Examples, 8 Checkpoints, 17 Practice incl. 5 proofs, 12 Review, 5 Challenge); 3 figures; `verify/g2_04.py` 38 values; 1955 AHSME 29 not placed (figure not to scale) |
-| G2.5 | S1 planned | |
+| G2.5 | S4 written and verified | 52 items (6 Examples, 9 Checkpoints, 19 Practice incl. 4 proofs, 12 Review, 6 Challenge); 5 figures; `verify/g2_05.py` 40 values; Brahmagupta proved with Heron (no law of cosines), Bretschneider quoted as enrichment |
 | G2.6 | S1 planned | |

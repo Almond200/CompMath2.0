@@ -2,6 +2,11 @@
 
 **2026-11-28**
 
+- **New curriculum: G2.5 Ptolemy's Theorem and Stewart's Theorem.** Batch 1's third chapter (preview `#/preview/geometry-2/g2.5`).
+  - **Content:** Ptolemy's theorem, its inequality and its converse from one auxiliary point; the equilateral-arc corollary, regular polygons and the Simson line; Stewart's theorem from three right triangles and the median formula; Brahmagupta's formula from similar triangles and Heron (no law of cosines), Pitot recalled, and $K=\sqrt{abcd}$ for bicentric quadrilaterals. It has 6 Examples, 9 Checkpoints, 19 Practice Problems (4 proofs), 12 Review Problems and 6 Challenge Problems, with 5 new figures.
+  - **Verification:** `verify/g2_05.py` recomputes 40 values from constructions and searches, and checks the theorems and proofs on random instances.
+- **CI: the gates job installs sympy.** The curriculum verification scripts import it, and the GitHub runner had none, so the gates job had failed since the batch-1 tooling commit.
+
 - **PUMaC audit (2018) and two HMMT key corrections.** Audit the 2018 PUMaC papers, revise two 2018 ratings, re-anchor five earlier PUMaC ratings, accept both endpoint readings of Geometry B #5, put the walk problem (Combinatorics A #3, B #5) on self-check, and add missing formula tags. Correct 2026 HMMT February Geometry #4 to $7\sqrt3/3$ (resolving the question G2.2 raised) and Combinatorics #6 to $(4-\pi)/2$; both keys came from the original short-answer import. A problem's `main` may now list several cards, each weighted fully in recommendations (Codex PR #484).
 
 - **New curriculum: G2.4 Cyclic Quadrilaterals II.** Batch 1's second chapter (preview `#/preview/geometry-2/g2.4`, branch `claude/textbook-redesign`).
