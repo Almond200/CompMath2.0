@@ -12,6 +12,6 @@ const key=p=>{const m=p.ref.match(/^(\d+)(?: (Spring|Fall))? (.*?), Problem (\d+
 const list=DB.filter(p=>!p.strategy&&p.ref.includes(contest)&&S[slug(p.ref)]).sort((a,b)=>{const x=key(a),y=key(b);return y[0]-x[0]||y[1]-x[1]||(x[2]<y[2]?-1:x[2]>y[2]?1:0)||x[3]-y[3];});
 const byStmt={};DB.forEach(p=>{const s=S[slug(p.ref)];if(s){const k=norm(s.s);(byStmt[k]=byStmt[k]||[]).push(p.ref);}});
 list.slice(0,lim).forEach(p=>{const s=S[slug(p.ref)],tw=(byStmt[norm(s.s)]||[]).filter(r=>r!==p.ref);
- console.log('### '+p.ref+'  ['+slug(p.ref)+']'+(tw.length?'  twin: '+tw.join('; '):'')+(p.formulas&&p.formulas.length?'  tags: '+p.formulas.join(','):''));
+ console.log('### '+p.ref+'  ['+slug(p.ref)+']'+(tw.length?'  twin: '+tw.join('; '):'')+(p.cards&&p.cards.length?'  tags: '+p.cards.join(','):''));
  if(full)console.log(s.s+'\n');});
 console.error(list.length+' without a strategy');

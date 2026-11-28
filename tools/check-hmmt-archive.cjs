@@ -20,7 +20,7 @@ for (const [round, ids] of shared) for (const [i, id] of ids.entries()) {
   const problem = context.window.MATH_PROBLEM_DB.find(p => p.ref === ref);
   assert(problem, ref);
   const slug = ref.replace(', Problem ', ' ').toLowerCase().replaceAll(' ', '-');
-  const metadata = JSON.stringify([problem.formulas, problem.tree, context.window.MATH_PROBLEM_RATINGS.ratings[slug].elo]);
+  const metadata = JSON.stringify([problem.cards, problem.tree, context.window.MATH_PROBLEM_RATINGS.ratings[slug].elo]);
   if (groups.has(id)) assert.equal(metadata, groups.get(id), ref + ': shared question metadata');
   else groups.set(id, metadata);
 }
@@ -36,7 +36,7 @@ for (const refs of sharedPapers) {
     const p = context.window.MATH_PROBLEM_DB.find(p => p.ref === ref);
     assert(p, ref);
     const slug = ref.replace(', Problem ', ' ').toLowerCase().replaceAll(' ', '-');
-    return JSON.stringify([p.formulas, p.tree, context.window.MATH_PROBLEM_RATINGS.ratings[slug].elo]);
+    return JSON.stringify([p.cards, p.tree, context.window.MATH_PROBLEM_RATINGS.ratings[slug].elo]);
   });
   assert.equal(metadata[0], metadata[1], refs.join(' / '));
 }

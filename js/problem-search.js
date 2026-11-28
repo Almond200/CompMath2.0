@@ -14,9 +14,9 @@
     const terms = new Map();
     function textIndex() {
       if (!records) records = problems.map(p => {
-        const cards = p.formulas.map(cardName).join(" ").toLowerCase();
+        const cards = [...p.cards, ...p.alternateCards].map(cardName).join(" ").toLowerCase();
         const reference = `${p.ref} ${p.fam} ${p.year}`.toLowerCase();
-        const text = [reference, p.strategy, p.types.map(t => t.label).join(" "), cards].join(" ").toLowerCase();
+        const text = [reference, p.strategy, p.alternateStrategy, p.types.map(t => t.label).join(" "), cards].join(" ").toLowerCase();
         return { cards, reference, text };
       });
       return records;
@@ -47,8 +47,8 @@
     }
     function score(p, tokens) {
       // Reference queries only rank a particular paper, so leave the full text index cold.
-      const cards = p.formulas.map(cardName).join(" ");
-      const text = [p.ref, p.fam, p.year, p.strategy, p.types.map(t => t.label).join(" "), cards].join(" ").toLowerCase();
+      const cards = [...p.cards, ...p.alternateCards].map(cardName).join(" ");
+      const text = [p.ref, p.fam, p.year, p.strategy, p.alternateStrategy, p.types.map(t => t.label).join(" "), cards].join(" ").toLowerCase();
       return tokens.reduce((count, token) => count + Number(text.includes(token)), 0);
     }
     return { matches, score };

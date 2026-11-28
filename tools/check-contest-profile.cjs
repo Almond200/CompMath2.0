@@ -14,7 +14,7 @@ const NB=(Math.max(3800,...db.map(p=>(Math.floor(p.elo/200)+1)*200))-LO)/200;
 const q=(xs,f)=>{const s=[...xs].sort((a,b)=>a-b),i=(s.length-1)*f,lo=Math.floor(i),hi=Math.ceil(i);return Math.round(s[lo]+(s[hi]-s[lo])*(i-lo));};
 const pct=x=>!x?'0%':x>=0.0995?Math.round(x*100)+'%':(x*100).toFixed(1)+'%';
 function expected(id){
- const ps=db.filter(p=>(p.formulas||[]).includes(id)||(p.trickFormulas||[]).includes(id)),elos=ps.map(p=>p.elo),med=q(elos,.5);
+ const ps=db.filter(p=>(p.cards||[]).includes(id)||(p.alternateCards||[]).includes(id)),elos=ps.map(p=>p.elo),med=q(elos,.5);
  const aime=p=>/ AIME\b/.test(p.ref),nodes={};ps.forEach(p=>new Set(p.tree).forEach(t=>nodes[t]=(nodes[t]||0)+1));
  const last=Math.max(...db.map(p=>p.year));
  return {n:ps.length,oneIn:Math.round(db.length/ps.length),med,q1:q(elos,.25),q3:q(elos,.75),min:Math.min(...elos),max:Math.max(...elos),
@@ -74,7 +74,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  for(const id of ['geo.tri.special','alg']){
   const kids=new Set([id]);for(let grew=true;grew;){grew=false;for(const [k,,par] of window.MATH_TOPIC_TREE)if(par&&kids.has(par)&&!kids.has(k)){kids.add(k);grew=true;}}
   const ps=db.filter(p=>(p.tree||[]).some(t=>kids.has(t))),elos=ps.map(p=>p.elo),med=q(elos,.5),cited={};
-  ps.forEach(p=>new Set([...(p.formulas||[]),...(p.trickFormulas||[])]).forEach(c=>cited[c]=(cited[c]||0)+1));
+  ps.forEach(p=>new Set([...(p.cards||[]),...(p.alternateCards||[])]).forEach(c=>cited[c]=(cited[c]||0)+1));
   await page.goto(base+'/#/browse/topics/'+id);const tp=page.locator('.tp');await tp.waitFor();
   const stats=await tp.locator('.pf-stat:not(.pf-odds)').evaluateAll(xs=>xs.map(x=>[x.querySelector('b').textContent,x.querySelector('span').textContent]));
   assert.deepEqual(stats,[[ps.length.toLocaleString('en-US'),'problems'],[String(med),'median rating'],[Math.min(...ps.map(p=>p.year))+'–'+Math.max(...ps.map(p=>p.year)),'years seen']]);

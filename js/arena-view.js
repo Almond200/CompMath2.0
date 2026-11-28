@@ -230,9 +230,9 @@
     return `<div class="arena-study-list">${rows.map(r => {
       const item = ctx.studyItem(r);
       const lesson = r.kind === 'topic' ? ctx.studyLink(r.id, r.missedSlug) : '';
-      const practice = r.kind === 'topic' ? ctx.practiceLink(r.id) : ctx.studyCardPractice(r.id);
+      const practice = r.kind === 'topic' ? ctx.practiceLink(r.id) : r.kind === 'card' ? ctx.studyCardPractice(r.id) : '';
       return `<article class="arena-study-row"><div><h4>${item.kind} to revisit · ${item.link}</h4>
-        <p class="arena-note">${studyReasonHtml(ctx,r.examples)}${r.reported ? " You also selected this skill in a follow-up." : ""}</p></div>
+        <p class="arena-note">${studyReasonHtml(ctx,r.examples)}${r.task ? " " + ctx.escape(r.task) : r.reported ? " You also selected this skill in a follow-up." : ""}</p></div>
         <ul class="study-links">
           ${lesson ? `<li><span>Study</span>${lesson}</li>` : ''}
           ${practice ? `<li><span>Practice</span>${practice}</li>` : ''}
@@ -777,7 +777,7 @@
       const seen = seenProblems(ctx, history, state), problems = [];
       const total = s.placement ? 1 : A.remaining(state);
       const current = () => box.isConnected;
-      const withinSubject = id => id.startsWith(s.focus + '.');
+      const withinSubject = id => s.focus === 'mixed' || ctx.topicPath(id)[0]?.id === s.focus;
       const weakTopics = new Set(s.placement ? [] : A.recommendations(history.filter(event =>
         ctx.lookup(event.item)?.tree.some(withinSubject)
       ), ctx.lookup).map(row => row.id).filter(withinSubject));

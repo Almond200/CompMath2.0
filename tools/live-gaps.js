@@ -11,6 +11,6 @@ for(const f of fs.readdirSync(require('path').join(__dirname,'live-cache'))){con
   if(m[1]==='amc8')ref=year+(+year<1999?' AJHSME':' AMC 8')+', Problem '+q.n;
   else if(m[1]==='aime')ref=year+' AIME'+(suf?' '+suf:'')+', Problem '+q.n;
   else{const c=m[1]==='amc10'?'AMC 10':'AMC 12';ref=year+(year==='2021'&&/[AB]/.test(suf)?' Spring':'')+' '+c+(suf&&suf.length===1&&'AB'.includes(suf)?suf:'')+', Problem '+q.n;if(year==='2021'&&'CD'.includes(suf))ref='2021 Fall '+c+(suf==='C'?'A':'B')+', Problem '+q.n;}
-  const p=DB.find(x=>x.ref===ref);if(!p)continue;const tags=p.formulas.concat(p.trickFormulas||[]).join(' ');
+  const p=DB.find(x=>x.ref===ref);if(!p)continue;const tags=p.cards.concat(p.alternateCards||[]).join(' ');
   for(const cpt of (q.concepts||'').split(';').map(s=>s.trim().toLowerCase())){const re=M[cpt];if(!re)continue;if(!new RegExp(re).test(tags))out.push(cpt+' | '+ref+' | '+tags);}}}
 fs.writeFileSync(process.argv[2],out.join('\n'));const c={};out.forEach(l=>{const k=l.split(' | ')[0];c[k]=(c[k]||0)+1});console.log(out.length,JSON.stringify(c));

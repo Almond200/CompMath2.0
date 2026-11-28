@@ -45,20 +45,28 @@
     return data;
   }
   // Keep answers under their original reason so changing a mark withdraws its evidence.
-  function reviewMark(item, reasons, answers, retry = false) {
+  function guidanceFor(item) {
+    const canonical = root.ProblemCatalog?.canonicalId(root.MATH_PROBLEM_CATALOG, item) || item;
+    return root.MATH_REVIEW_GUIDANCE?.[canonical] || root.MATH_REVIEW_GUIDANCE?.[item];
+  }
+  function diagnosticChoice(item, key) {
+    const choices = guidanceFor(item)?.diagnostic?.choices;
+    return choices && Object.hasOwn(choices, key) ? choices[key] : null;
+  }
+  function reviewMark(item, reasons, answers, retry = false, diagnosis) {
     const mistakes = mistakeReasons(reasons, retry);
-    const steps = root.MATH_REVIEW_GUIDANCE?.[item]?.steps || [];
+    const steps = guidanceFor(item)?.steps || [];
     const followUps = {};
     for (const reason of mistakes) {
       const ids = steps.map(step => step.card).filter(id => Array.isArray(answers?.[reason]) && answers[reason].includes(id));
       if (ids.length) followUps[reason] = ids;
     }
-    return { mistakes, ...(Object.keys(followUps).length ? {followUps} : {}) };
+    return { mistakes, ...(mistakes.length && diagnosticChoice(item, diagnosis) && {diagnosis}), ...(Object.keys(followUps).length ? {followUps} : {}) };
   }
-  async function saveMistakes(source, setId, item, reasons, answers) {
-    const mark = reviewMark(item, reasons, answers);
+  async function saveMistakes(source, setId, item, reasons, answers, diagnosis) {
+    const mark = reviewMark(item, reasons, answers, false, diagnosis);
     const event = { id: mistakeId(source, setId, item), source, type: "mistake",
-      kind: "mistake", item, outcome: mark.mistakes, ...(mark.followUps && {followUps:mark.followUps}), at: Date.now() };
+      kind: "mistake", item, outcome: mark.mistakes, ...(mark.diagnosis && {diagnosis:mark.diagnosis}), ...(mark.followUps && {followUps:mark.followUps}), at: Date.now() };
     if (root.StudyStorage?.enabled) return root.StudyStorage.appendActivity(event);
     const storage = root.localStorage;
     storage.setItem(KEY, JSON.stringify(merge(readStored(storage), { version: VERSION, events: [event] })));
@@ -67,7 +75,7 @@
     const events = root.StudyStorage?.enabled ? await root.StudyStorage.readActivity("mistake") : entries(readStored(storage));
     const prefix = mistakePrefix(source, setId);
     return new Map(events.filter(event => event.type === "mistake" && event.id.startsWith(prefix))
-      .map(event => [event.item, reviewMark(event.item, event.outcome, event.followUps)]).filter(([, mark]) => mark.mistakes.length));
+      .map(event => [event.item, reviewMark(event.item, event.outcome, event.followUps, false, event.diagnosis)]).filter(([, mark]) => mark.mistakes.length));
   }
   async function mistakesFor(source, setId, storage) {
     const marks = await reviewMarksFor(source, setId, storage);
@@ -131,7 +139,7 @@
       events.push(...practiceProblemEvents(set, practice).map(event => {
         const mark = mistakes.get(mistakeId("practice", set.id, event.item));
         return practiceMistakes && mark && canMarkMistake(event.outcome)
-          ? { ...event, ...reviewMark(event.item, mark.outcome, mark.followUps) } : event;
+          ? { ...event, ...reviewMark(event.item, mark.outcome, mark.followUps, false, mark.diagnosis) } : event;
       }));
     }
     if (arena) {
@@ -142,7 +150,7 @@
         indices.set(e.session,reviewNumber);
         const retry = !!e.firstMiss;
         const saved = mistakes.get(mistakeId("arena", e.session, e.slug));
-        const mark = saved && canMarkMistake(e.outcome, retry) && reviewMark(e.slug, saved.outcome, saved.followUps, e.outcome === "correct" && retry);
+        const mark = saved && canMarkMistake(e.outcome, retry) && reviewMark(e.slug, saved.outcome, saved.followUps, e.outcome === "correct" && retry, saved.diagnosis);
         events.push({
           id:"arena:" + e.identity, source:"arena", type:["seen","unanswered"].includes(e.outcome) ? "exposure" : "attempt",
           kind:"problem", item:e.slug, at:e.at, outcome:e.outcome, retry,
@@ -155,7 +163,7 @@
     return events.map(event => event.kind === "problem" ? { ...event, canonicalId: canonical(event.item) } : event)
       .sort((a, b) => (a.at ?? 0) - (b.at ?? 0));
   }
-  const api = { KEY, merge, record, sawProblem, history, practiceReviewHistory, mistakeReasons, mistakeBoost, canMarkMistake, saveMistakes, reviewMarksFor, mistakesFor, keepsNewerMistake };
+  const api = { KEY, guidanceFor, diagnosticChoice, merge, record, sawProblem, history, practiceReviewHistory, mistakeReasons, mistakeBoost, canMarkMistake, saveMistakes, reviewMarksFor, mistakesFor, keepsNewerMistake };
   if (typeof module !== "undefined") module.exports = api;
   else root.LearningActivity = api;
 })(typeof window === "undefined" ? globalThis : window);

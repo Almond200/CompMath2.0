@@ -4,4 +4,4 @@ vm.runInThisContext(fs.readFileSync(path.join(R,'problem-db.js'),'utf8'));
 fs.readdirSync(path.join(R,'statements')).forEach(f=>vm.runInThisContext(fs.readFileSync(path.join(R,'statements',f),'utf8')));
 const slug=r=>r.toLowerCase().replace(/,? problem /,'-').replace(/[^a-z0-9]+/g,'-').replace(/-+$/,'');
 const by={};window.MATH_PROBLEM_DB.forEach(p=>by[slug(p.ref)]=p);
-for(const s of process.argv.slice(2)){const st=window.MATH_STATEMENTS[s];console.log('### '+s+(by[s]&&by[s].strategy?'  [written: '+by[s].formulas.join(',')+']':''));console.log(st?st.s:'(no statement)');console.log();}
+for(const s of process.argv.slice(2)){const st=window.MATH_STATEMENTS[s];console.log('### '+s+(by[s]&&by[s].strategy?'  [written: '+by[s].cards.join(',')+']':''));console.log(st?st.s:'(no statement)');console.log();}

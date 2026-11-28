@@ -3134,7 +3134,7 @@
     const k = kindOf(f), P = profileParts(probs), { N, all, row, duo, stat, dots, few } = P;
     const co = kind => {
       const c = {};
-      probs.forEach(p => p.formulas.forEach(id => {
+      probs.forEach(p => p.cards.forEach(id => {
         if (id !== f.id && id !== TWIN_OF[f.id] && BY_ID[id] && kindOf(BY_ID[id].formula) === kind) c[id] = (c[id] || 0) + 1;
       }));
       return Object.keys(c).sort((a, b) => c[b] - c[a] || a.localeCompare(b)).slice(0, 4).map(id => [id, c[id]]);
@@ -3192,7 +3192,7 @@
     const stats = `<div class="pf-stats tp-stats">${[P.tiles.count, P.tiles.share, P.tiles.med, P.tiles.years].join("")}</div>`;
     const rows = [P.rows.contests, P.rows.difficulty, P.rows.time].filter(Boolean);
     const cited = {};
-    probs.forEach(p => new Set([...p.formulas, ...p.trickFormulas]).forEach(id => { if (BY_ID[id]) cited[id] = (cited[id] || 0) + 1; }));
+    probs.forEach(p => new Set([...p.cards, ...p.alternateCards]).forEach(id => { if (BY_ID[id]) cited[id] = (cited[id] || 0) + 1; }));
     const top = Object.keys(cited).sort((x, y) => cited[y] - cited[x] || x.localeCompare(y)).slice(0, 6);
     const link = id => `<a class="card-link" href="#/f/${id}" data-card="${id}">${BY_ID[id].formula.name}</a>`, kind = id => { const k = kindOf(BY_ID[id].formula); return k.charAt(0).toUpperCase() + k.slice(1); };
     if (top.length && few) rows.push(row("Cards", dots(top.map(id => `${link(id)} <span class="pf-sub">${cited[id]}</span>`))));
@@ -3301,7 +3301,7 @@
     const seen = {}, out = [];
     const push = t => { if (t && !seen[t.id]) { seen[t.id] = 1; out.push(t); } };
     (entry.types || []).forEach(id => push(TOPICS_BY_ID[id]));
-    (entry.formulas || []).forEach(fid => { const e = BY_ID[fid]; if (e) e.topics.forEach(push); });
+    (entry.cards || []).forEach(fid => { const e = BY_ID[fid]; if (e) e.topics.forEach(push); });
     return out;
   }
   // The subject chip (plan 2.5a): which of the four contest subjects a problem belongs to,
@@ -5403,7 +5403,7 @@
   const dayNumber = () => { const d = new Date(); return Math.floor((d.getTime() - d.getTimezoneOffset() * 60000) / 86400000); };
   const dayPick = (arr, salt) => arr.length ? arr[Math.abs(Math.imul(dayNumber() + salt, 2654435761)) % arr.length] : null;
   // Only the AMC and AIME problems, whose statements are stored, so the panel can show the text itself.
-  function dailyProblem() { return dayPick(PROBLEM_DB.filter(p => p.hasStrategy && p.formulas.length >= 1 && MAA_RE.test(p.ref)), 7); }
+  function dailyProblem() { return dayPick(PROBLEM_DB.filter(p => p.hasStrategy && p.cards.length >= 1 && MAA_RE.test(p.ref)), 7); }
   function dailyCard() {
     const pool = ALL.filter(e => (tierKey(e.formula) === "amc" || tierKey(e.formula) === "aime-early") && (window.MATH_EXAMPLES || {})[e.formula.id])
       .sort((a, b) => a.formula.id.localeCompare(b.formula.id));
@@ -5447,7 +5447,7 @@
       if (k[0] === "p" && (PROBLEM_BY_SLUG[id] || (!problemsReady && labels[id]))) {
         if (kinds && kinds.indexOf("problem") === -1) return "";
         const p = PROBLEM_BY_SLUG[id];
-        const label = p ? { n: refShort(p.ref), m: p.formulas[0] && BY_ID[p.formulas[0]] ? BY_ID[p.formulas[0]].formula.name : "" } : labels[id];
+        const label = p ? { n: refShort(p.ref), m: p.cards[0] && BY_ID[p.cards[0]] ? BY_ID[p.cards[0]].formula.name : "" } : labels[id];
         if (p && (!labels[id] || labels[id].n !== label.n || labels[id].m !== label.m)) { labels[id] = label; labelsChanged = true; }
         return `<a class="rc-row" href="#/problem/${id}"><span class="badge badge-problem">PROBLEM</span><span class="rc-name">${label.n}</span><span class="rc-meta">${label.m}</span></a>`;
       }
@@ -5678,7 +5678,7 @@
       recommendations.innerHTML = rows.length ? `<div class="hm-recommendations">${rows.map(row => {
           const example = row.examples[0];
           const review = studyReviewHash(example);
-          const practice = row.kind === "topic" ? topicPracticeLink(row.id) : cardPracticeLink(row.id, "Practice this card");
+          const practice = row.kind === "topic" ? topicPracticeLink(row.id) : row.kind === "card" ? cardPracticeLink(row.id, "Practice this card") : "";
           return `<article class="arena-study-row"><strong>${studyItem(row).link}</strong>
             <div class="hp-mine-foot"><a href="${review}">Review problem</a>${practice || ""}</div></article>`;
         }).join("")}</div>` : '<p class="hp-empty">Recommendations appear as your Arena results show what to review.</p>';
@@ -6277,13 +6277,13 @@
   // weight falls with citation count after 40 cites, to a floor of 0.2.
   let CARD_CITATIONS = null;
   function studyCardWeight(id, p) {
-    if (!p || p.mainCards.includes(id)) return 1;
-    const maxWeight = p.mainCards.length ? 0.5 : 1;
+    if (!p || p.mainCards.includes(id) || p.alternateMainCards.includes(id)) return 1;
+    const maxWeight = p.mainCards.length || p.alternateMainCards.length ? 0.5 : 1;
     const home = window.MATH_TOPIC_HOMES?.[id];
-    if (home && (p.tree || []).some(t => t === home || t.startsWith(home + "."))) return maxWeight;
+    if (home && (p.tree || []).some(t => topicPath(t).some(node => node.id === home))) return maxWeight;
     if (!CARD_CITATIONS || CARD_CITATIONS.size === 0) {
       CARD_CITATIONS = new Map();
-      for (const q of PROBLEM_DB) for (const c of new Set([...q.mainCards, ...q.formulas])) CARD_CITATIONS.set(c, (CARD_CITATIONS.get(c) || 0) + 1);
+      for (const q of PROBLEM_DB) for (const c of new Set([...q.cards, ...q.alternateCards])) CARD_CITATIONS.set(c, (CARD_CITATIONS.get(c) || 0) + 1);
     }
     const uses = CARD_CITATIONS.get(id) || 1;
     return Math.max(0.2, Math.min(maxWeight, Math.sqrt(40 / uses)));
@@ -6320,10 +6320,10 @@
   }
   function studyTypeFilterHtml() {
     return `<select class="study-filter" data-study-type aria-label="Recommendation type">
-      <option value="all">All resources</option><option value="topic">Topics</option><option value="card">Cards</option></select>`;
+      <option value="all">All resources</option><option value="topic">Topics</option><option value="card">Cards</option><option value="activity">Activities</option></select>`;
   }
   function nextStepsHtml(p) {
-    const cards = [...new Set([...p.mainCards, ...p.formulas, ...p.trickFormulas])].filter(id => BY_ID[id]);
+    const cards = [...new Set([...p.mainCards, ...p.cards, ...p.alternateCards])].filter(id => BY_ID[id]);
     const paths = p.tree.map(id => [...topicPath(id)].reverse());
     const lessons = cards.map(id => lessonForCard(id, p.fam === "AIME")).filter(Boolean);
     if (!lessons.length) {
@@ -6346,7 +6346,7 @@
     ].filter(([, links]) => links.length);
     if (!sections.length) return "";
     return `<div class="review-next chain-study"><h4 class="chain-study-h">Next steps</h4>
-      ${window.MATH_REVIEW_GUIDANCE?.[p.slug] ? '<div data-review-guidance hidden></div>' : ""}
+      ${activity.guidanceFor(p.slug) ? '<div data-review-guidance hidden></div>' : ""}
       ${sections.map(([label, links]) => `<div class="review-resource-group"><h5>${label}</h5>${resourceList(links)}</div>`).join("")}</div>`;
   }
   const FOLLOW_UP_PROMPTS = {
@@ -6357,10 +6357,19 @@
     timing: "Which step took the most time?",
     unsure: "Is there a step you would like to revisit?"
   };
-  function reviewGuidanceHtml(problem, guide, reasons, answers) {
+  function reviewGuidanceHtml(problem, guide, reasons, answers, diagnosis) {
     if (!reasons.length) return "";
+    if (guide.diagnostic && diagnosis) {
+      const choice = activity.diagnosticChoice(problem.slug, diagnosis);
+      if (!choice?.task) return "";
+      const link = choice.card ? (diagnosis === "concept" ? cardTextLink(choice.card) :
+        cardPracticeLink(choice.card, "Practice " + BY_ID[choice.card].formula.name)) : "";
+      const retry = diagnosis === "timing" ? ` <a href="#/practice/retry/${problem.slug}">Retry untimed</a>` : "";
+      return "<h5>Initial recommendations based on your selections</h5>" +
+        resourceList([escapeAttr(choice.task) + (link ? " " + link : "") + retry]);
+    }
     const items = [];
-    for (const {card, tip} of guide.steps) {
+    for (const {card, tip} of guide.steps || []) {
       const reported = reasons.filter(reason => answers[reason]?.includes(card));
       if (!reported.length) continue;
       const link = reported.includes("concept") ? cardTextLink(card) : cardPracticeLink(card, "Practice " + BY_ID[card].formula.name);
@@ -6393,14 +6402,28 @@
     const selection = details.querySelector("[data-mistake-selection]");
     const clear = details.querySelector(".review-mistake-clear");
     const status = details.querySelector(".review-mistake-status");
-    const guide = window.MATH_REVIEW_GUIDANCE?.[slug];
+    const guide = activity.guidanceFor(slug);
     const problem = PROBLEM_BY_SLUG[slug];
     const nextSteps = panel.querySelector(".review-next");
     const guidance = nextSteps?.querySelector("[data-review-guidance]");
     let answers = initial?.followUps || {};
     let reasons = initial?.mistakes || [], busy = initial === undefined;
+    let diagnosis = initial?.diagnosis;
+    let diagnosticPanel;
+    if (guide?.diagnostic) {
+      diagnosticPanel = document.createElement("section");
+      diagnosticPanel.className = "review-follow-ups";
+      diagnosticPanel.innerHTML = `<h4>Follow-up questions</h4><fieldset><legend>${escapeAttr(guide.diagnostic.question)}</legend>` +
+        Object.entries(guide.diagnostic.choices).map(([key, choice]) =>
+          `<label><input type="checkbox" data-diagnosis="${key}"> ${escapeAttr(choice.label)}</label>`).join("") + "</fieldset>";
+      clear.after(diagnosticPanel);
+      diagnosticPanel.addEventListener("change", event => {
+        const input = event.target.closest("input[data-diagnosis]");
+        if (input) saveSelection(reasons, {}, input.checked ? input.dataset.diagnosis : null);
+      });
+    }
     let followUps;
-    if (guide?.steps) {
+    if (!diagnosticPanel && guide?.steps) {
       followUps = document.createElement("section");
       followUps.className = "review-follow-ups";
       followUps.innerHTML = "<h4>Follow-up questions</h4><p>Select any that fit to refine your recommendations.</p>" +
@@ -6429,6 +6452,15 @@
         button.setAttribute("aria-disabled", String(busy));
       }
       selection.textContent = reasons.length ? `${reasons.length} selected` : "Optional";
+      if (diagnosticPanel) {
+        diagnosticPanel.hidden = !reasons.length;
+        for (const input of diagnosticPanel.querySelectorAll("input")) {
+          const key = input.dataset.diagnosis;
+          input.closest("label").hidden = !!MISTAKE_REASONS[key] && !reasons.includes(key) && !reasons.includes("unsure") && diagnosis !== key;
+          input.checked = diagnosis === key;
+          input.disabled = busy;
+        }
+      }
       if (followUps) {
         followUps.hidden = !reasons.length;
         for (const field of followUps.querySelectorAll("fieldset")) {
@@ -6444,7 +6476,7 @@
         displayedAnswers = answers;
         displayedReasons = reasons;
         guidance.hidden = !reasons.length;
-        guidance.innerHTML = reviewGuidanceHtml(problem, guide, reasons, answers);
+        guidance.innerHTML = reviewGuidanceHtml(problem, guide, reasons, answers, diagnosis);
         renderMath(guidance);
         const recommended = new Set([...guidance.querySelectorAll("a")].map(link => link.href));
         for (const group of nextSteps.querySelectorAll(".review-resource-group")) {
@@ -6462,18 +6494,21 @@
         if (!details.isConnected) return;
         reasons = marks.get(slug)?.mistakes || [];
         answers = marks.get(slug)?.followUps || {};
+        diagnosis = marks.get(slug)?.diagnosis;
         busy = false;
         update();
       }).catch(() => { status.textContent = "Couldn’t load your saved mistake reasons."; });
     }
-    async function saveSelection(selected, responses = answers) {
+    async function saveSelection(selected, responses = answers, choice = diagnosis) {
       if (busy) return;
       busy = true;
       status.textContent = "";
       update();
       try {
         const kept = Object.fromEntries(Object.entries(responses).filter(([reason, ids]) => selected.includes(reason) && ids.length));
-        await activity.saveMistakes(source, setId, slug, selected, kept);
+        if (!selected.length || (MISTAKE_REASONS[choice] && !selected.includes(choice) && !selected.includes("unsure"))) choice = null;
+        await activity.saveMistakes(source, setId, slug, selected, kept, choice);
+        diagnosis = choice;
         answers = kept;
         reasons = selected;
         if (!reasons.length && document.activeElement === clear) {
@@ -6571,6 +6606,9 @@
     return `<a class="review-problem-link" data-problem-preview="${escapeAttr(problem.slug)}" href="${href}">${escapeAttr(refShort(problem.ref))}</a>`;
   }
   function studyItem(row) {
+    if (row.kind === "activity") {
+      return {kind:"Activity", link:insightProblemLink(PROBLEM_BY_SLUG[row.examples[0].item], studyReviewHash(row.examples[0]))};
+    }
     if (row.kind === "topic") {
       const topic = TOPIC_NODES.get(row.id);
       if (topic) return {kind:"Topic", link:`<a data-topic-preview="${topic.id}" href="${topicHash(topic.id)}">${topicLabel(topic)}</a>`};
@@ -7290,7 +7328,7 @@
       container: $content,
       pool: arenaPools[state.arenaProblems],
       allowExternal: state.arenaProblems === "all", lookup: slug => PROBLEM_BY_SLUG[slug],
-      roots: TOPIC_ROOTS, nodes: TOPIC_NODES, topicLabel, refShort, escape: escapeAttr, icon: uiIcon,
+      roots: TOPIC_ROOTS, nodes: TOPIC_NODES, topicPath, topicLabel, refShort, escape: escapeAttr, icon: uiIcon,
       priorSeen: () => [...Object.keys(learnProgress().problems), ...readRecent().filter(key => key.startsWith("p:")).map(key => key.slice(2)),
         ...practiceSessions.read(localStorage).flatMap(set => Object.keys(set.answers).filter(slug => set.answers[slug]))],
       history: arenaState => activity.history({arenaState, kind:"problem", practiceMistakes: state.mockStudy === "on" || state.setStudy === "on"}), practiceLink: topicPracticeLink,
@@ -7301,7 +7339,7 @@
         const focused = codes.find(code => !/^(Introduction|Summary)$/i.test(lessonLocations.get(code)?.l.title));
         if (focused) return studyLessonLink(lessonLocations.get(focused));
         const p = PROBLEM_BY_SLUG[missedSlug];
-        const matching = p?.formulas.find(fid => {
+        const matching = p?.cards.find(fid => {
           const home = window.MATH_TOPIC_HOMES[fid];
           return home && (topicPath(id).some(n => n.id === home) || topicPath(home).some(n => n.id === id));
         });
@@ -8979,7 +9017,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
             <div class="card-head"><h4 class="card-name">${refShort(p.ref)}</h4><span class="card-tags"><span class="badge badge-problem">PROBLEM</span></span></div>
             <div class="card-meta"><span class="level-range">${escapeAttr(p.fam)} &middot; ${p.year}</span></div>
             <div class="rs-box">${[["pattern", "Pattern"], ["method", "Method"], ["formula", "Formulas"]].map(([k, label]) => {
-              const ids = p.formulas.filter(id => BY_ID[id] && BY_ID[id].kind === k).slice(0, 3);
+              const ids = p.cards.filter(id => BY_ID[id] && BY_ID[id].kind === k).slice(0, 3);
               return ids.length ? `<div class="rs-line"><span class="rs-k">${label}</span><span class="rs-v">${ids.map(id => BY_ID[id].formula.name).join(", ")}</span></div>` : "";
             }).join("")}</div>
             ${p.strategy ? `<p class="card-desc">${p.strategy}</p>` : ""}
@@ -11383,8 +11421,8 @@ The book remembers the last lesson you opened, in this browser, and the contents
     const official = p.solUrl && (!p.strategy || includeOfficial && (p.solKind !== "answer-key" || gradingNote))
       ? officialSolutionHtml(p, gradingNote) : "";
     const primary = (p.strategy ? `<p class="chain-strategy">${p.strategy}</p>` : "") + official;
-    const solutions = [{ text: primary, cards: p.formulas }];
-    if (p.trick) solutions.push({ text: `<p class="chain-strategy">${p.trick}</p>`, cards: p.trickFormulas });
+    const solutions = [{ text: primary, cards: p.cards }];
+    if (p.alternateStrategy) solutions.push({ text: `<p class="chain-strategy">${p.alternateStrategy}</p>`, cards: p.alternateCards });
     const routes = solutions.map(({ text, cards }) => `<div class="chain-solution">${text}${chainCardsHtml(cards)}</div>`).join("");
     return `<div class="chain-duo">${chainSec("Topic", topicTreeHtml(p))}${chainSec("Difficulty", difficultyHtml(p))}</div>
         ${chainSec("Brief solution(s)", `${ownFigureHtml(p)}${routes}${afterChain}`)}${includeStudy ? studyMoreHtml(p) : ""}`;
@@ -11437,7 +11475,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
   function lessonPracticeHtml(c, d, covered) {
     const cards = [...(d.cards || []), ...(d.related || []).map(r => r.card)];
     if (!cards.length) {
-      for (const ref of d.problems || []) cards.push(...(learnProblem(ref)?.formulas || []));
+      for (const ref of d.problems || []) cards.push(...(learnProblem(ref)?.cards || []));
       if (!cards.length) for (const lesson of c.lessons) cards.push(...(learnLessonSummary(c, lesson)?.cards || []));
     }
     const links = [...new Set(cards)].filter(id => BY_ID[id]).map(id => cardPracticeLink(id, BY_ID[id].formula.name));
@@ -11449,7 +11487,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
   }
   function studyMoreHtml(p) {
     const aime = /AIME/.test(p.ref || p.cname || "");
-    const ids = [...new Set([...p.formulas, ...p.trickFormulas])];
+    const ids = [...new Set([...p.cards, ...p.alternateCards])];
     const route = getRoute();
     const current = route.type === "learn" && route.lesson
       ? learnHash(route.book, route.chapter, lessonNum(route.lesson)) : null;
@@ -11781,10 +11819,10 @@ The book remembers the last lesson you opened, in this browser, and the contents
     { name: "Unclassified", example: "Special:Unclassified",
       desc: "Practice problems still waiting for a pattern, a method, or any card at all.",
       page: () => {
-        const kinds = p => new Set(p.formulas.map(id => BY_ID[id].kind));
-        const none = PROBLEM_DB.filter(p => !p.formulas.length);
-        const noMethod = PROBLEM_DB.filter(p => p.formulas.length && !kinds(p).has("method")).length;
-        const noPattern = PROBLEM_DB.filter(p => p.formulas.length && !kinds(p).has("pattern")).length;
+        const kinds = p => new Set(p.cards.map(id => BY_ID[id].kind));
+        const none = PROBLEM_DB.filter(p => !p.cards.length);
+        const noMethod = PROBLEM_DB.filter(p => p.cards.length && !kinds(p).has("method")).length;
+        const noPattern = PROBLEM_DB.filter(p => p.cards.length && !kinds(p).has("pattern")).length;
         return { title: "Unclassified problems",
           body: `<p class="special-note">Problems are classified only where a card honestly fits, so these gaps are flagged rather than filled. ${noMethod} tagged problems have no method yet, and ${noPattern} have no pattern.</p>` +
             `<h3 class="st-head">No card fits yet (${none.length})</h3>` + (none.length ? problemLinks(none) : `<p class="special-note">None.</p>`) };
@@ -11838,16 +11876,16 @@ The book remembers the last lesson you opened, in this browser, and the contents
           (lastBatch ? row("Latest batch", `<a href="${specialHref("NewCards")}">${escapeAttr(lastBatch.date)}, ${lastBatch.ids.length} card${lastBatch.ids.length === 1 ? "" : "s"}</a>`) : "");
         // Problems: what each one carries, and how hard they are.
         const N = PROBLEM_DB.length;
-        const chainOf = p => new Set(p.formulas.map(id => BY_ID[id].kind));
+        const chainOf = p => new Set(p.cards.map(id => BY_ID[id].kind));
         const full = PROBLEM_DB.filter(p => { const k = chainOf(p); return k.has("pattern") && k.has("method") && k.has("formula"); }).length;
         const withMethod = PROBLEM_DB.filter(p => chainOf(p).has("method")).length;
-        const withCard = PROBLEM_DB.filter(p => p.formulas.length).length;
+        const withCard = PROBLEM_DB.filter(p => p.cards.length).length;
         const withMain = PROBLEM_DB.filter(p => p.mainCards.length).length, withStrategy = PROBLEM_DB.filter(p => p.hasStrategy).length;
         const withStatement = PROBLEM_DB.filter(hasProblemStatement).length, withKey = PROBLEM_DB.filter(hasMockAnswer).length;
         const linkedOnly = PROBLEM_DB.filter(p => !hasProblemStatement(p) && p.url).length;
         const rated = PROBLEM_DB.filter(p => Number.isFinite(p.elo)), elos = rated.map(p => p.elo).sort((x, y) => x - y);
         const filed = PROBLEM_DB.filter(p => p.tree.length).length, offTree = PROBLEM_DB.filter(p => !p.tree.length && p.offtree).length;
-        const tags = PROBLEM_DB.reduce((n, p) => n + p.formulas.length, 0);
+        const tags = PROBLEM_DB.reduce((n, p) => n + p.cards.length, 0);
         const years = PROBLEM_DB.map(p => p.year).filter(Number.isFinite);
         const levels = problemDifficulty.levels.filter(l => l.id).map(l => sub(l.label, of(problemDifficulty.filter(PROBLEM_DB, l.id).length, N))).join("");
         const problems = row("Practice problems", N) +
