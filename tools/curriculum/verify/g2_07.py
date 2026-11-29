@@ -126,7 +126,10 @@ Dp, Ep = meet_ab(30), meet_ab(60); val = sp.nsimplify(sp.simplify(area(C_, Dp, E
 assert eq(val, (50 - 25 * S(3)) / 2); V["p-amc15"] = "D"; LETTER["2015-amc-10a-19"] = ("D", (50 - 25 * S(3)) / 2)
 
 # ---- G2.7.3: the law of sines ----
-V["c-los"] = 6 * S(2)      # A=30, B=45, a=6: b measured on a constructed triangle
+V["c-los"] = 6 * S(2)
+Dq = (0.0, 0.0); Aq = fray(Dq, 60, 2); Bq = flr(Dq, (-1.0, 0.0), Aq, fdir(-135)); Cq = flr(Dq, (1.0, 0.0), Aq, fdir(-30))   # ex-shared
+assert close(fang(Bq, Aq, Dq), 45) and close(fang(Cq, Aq, Dq), 30) and close(fang(Dq, Aq, Bq), 120)
+assert close(fd(Bq, Dq), math.sqrt(3) - 1) and close(fd(Dq, Cq), 4)      # A=30, B=45, a=6: b measured on a constructed triangle
 Bp, Cp = P(0, 0), P(6, 0)     # construct from a=6 with B=45, C=105 (A=30)
 Ap = sp.Matrix(fline((0, 0), fdir(45), (6, 0), (6 + math.cos(math.radians(75)), math.sin(math.radians(75)))))
 assert close(fd(Ap, (6, 0)), float(6 * S(2)), 1e-9)
@@ -304,6 +307,29 @@ assert close(best, 3072, 1e-3); V["p-amc23b"] = "C"; LETTER["2023-amc-10a-13"] =
 
 # ---- G2.7.10: trigonometric Ceva and extremes ----
 V["c-maxarea"] = sp.Integer(36)
+# c-ratio: AB = 6, AC = 4, the segment from A at 30 deg to AB and 45 deg to AC
+Aq, Bq, Cq = (0.0, 0.0), fray((0.0, 0.0), 0, 6), fray((0.0, 0.0), 75, 4)
+Dq = flr(Aq, fdir(30), Bq, (Cq[0] - Bq[0], Cq[1] - Bq[1]))
+assert close(fd(Bq, Dq) / fd(Dq, Cq), 3 * math.sqrt(2) / 4); V["c-ratio"] = 3 * S(2) / 4
+# c-chord: BC = 6, A = 120: AB = 2R sin C < 6 for every admissible C (sup 6), never 2R = 4 sqrt 3
+Rr = 6 / (2 * math.sin(math.radians(120)))
+abs_ = [2 * Rr * math.sin(math.radians(i / 100)) for i in range(1, 6000)]
+assert max(abs_) < 6 and 6 - max(abs_) < 1e-3; V["c-chord"] = "B"
+# p-maxarea: BC = 6, A = 60: the area is greatest at the arc midpoint, 9 sqrt 3
+def area60(Cdeg):
+    b = 6 * math.sin(math.radians(180 - 60 - Cdeg)) / math.sin(math.radians(60)); c = 6 * math.sin(math.radians(Cdeg)) / math.sin(math.radians(60))
+    return 0.5 * b * c * math.sin(math.radians(60))
+assert close(max(area60(i / 100) for i in range(1, 12000)), 9 * math.sqrt(3), 1e-6); V["p-maxarea"] = 9 * S(3)
+# ex-altitudes: the product of cosine ratios is 1; ex-range: obtuse exactly off [2 sqrt 21, 2 sqrt 29]
+for _ in range(20):
+    a_, b_ = rnd.uniform(20, 80), rnd.uniform(20, 80); cs = [math.cos(math.radians(t)) for t in (a_, b_, 180 - a_ - b_)]
+    assert close(cs[1] / cs[2] * cs[0] / cs[1] * cs[2] / cs[0], 1)
+for x100 in range(605, 1396):
+    xt = x100 / 100
+    if min(abs(xt - 2 * math.sqrt(21)), abs(xt - 2 * math.sqrt(29))) < .02: continue
+    A_, B_, C_ = tri_xy(xt, 4, 10)
+    obtuse = max(fang(A_, B_, C_), fang(B_, C_, A_), fang(C_, A_, B_)) > 90
+    assert obtuse == (xt < 2 * math.sqrt(21) or xt > 2 * math.sqrt(29))
 assert max(R(1, 2) * 8 * 9 * sp.sin(sp.rad(t)) for t in range(1, 180)) == 36
 # 2009 PUMaC A G8: build the triangle from the angle data and measure MBC
 def pumac09():

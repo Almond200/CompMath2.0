@@ -123,6 +123,10 @@ assert eq(area(mo) / area(o), R(1, 2) + S(2) / 4); V["p-umd01"] = "D"; LETTER["2
 # ---- G2.1.7: pentagons and equiangular polygons ----
 phi = (1 + S(5)) / 2
 p5 = reg(5, 1); assert eq(d(p5[0], p5[2]) / d(p5[0], p5[1]), phi); V["c-golden"] = "A"
+P5 = reg(5, 1); A5, B5, C5, D5, E5 = P5; Pq = inter(A5, C5, B5, E5); Qq = inter(A5, D5, B5, E5); sd = d(A5, B5)   # c-similar, ex-pentagram
+assert abs(ang(A5, B5, Pq) - 36) < 1e-9 and abs(ang(B5, A5, Pq) - 36) < 1e-9; V["c-similar"] = "A"
+phi = (1 + S(5)) / 2
+assert eq(d(B5, Pq) / sd, 1 / phi) and eq(d(Pq, Qq) / sd, 1 / phi ** 2) and eq(d(Qq, E5) / sd, 1 / phi)
 A5, B5, C5, D5, E5 = p5[0], p5[4], p5[3], p5[2], p5[1]          # A top, then clockwise B, C, D, E as in the 2015 figure
 G = inter(A5, C5, E5, B5); F = inter(A5, D5, E5, B5); H = inter(A5, C5, B5, D5); J = inter(A5, D5, E5, C5)
 kk = 1 / d(A5, G)

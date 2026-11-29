@@ -36,6 +36,21 @@ def reflect(p, a, b): f_ = foot(p, a, b); return (2 * f_[0] - p[0], 2 * f_[1] - 
 def tri(*pts, role="given"):
     for i in range(len(pts)): f.seg(pts[i], pts[(i + 1) % len(pts)], role)
 
+# ---- Angles at the centers: I on the left, H on the right ----
+A, B, C = (2.0, 4.6), (0.0, 0.0), (6.4, 0.0); I = incenter(A, B, C)
+assert close(ang(I, B, C), 90 + ang(A, B, C) / 2)
+off = 8.2; A2, B2, C2 = add(A, (off, 0)), add(B, (off, 0)), add(C, (off, 0)); H = ortho(A2, B2, C2)
+E2, F2 = foot(B2, C2, A2), foot(C2, A2, B2)
+assert close(ang(H, B2, C2), 180 - ang(A2, B2, C2)) and close(ang(B2, E2, C2), 90 - ang(C2, A2, B2))
+f = Fig("center-angles", "Two copies of triangle ABC: on the left the incenter I with the bisectors from B and C; on the right the orthocenter H with the altitudes BE and CF",
+        "Left: the bisectors cut the angles at $B$ and $C$ in half, so $\\angle BIC=90^\\circ+\\frac A2$. Right: the right triangles $BEC$ and $CFB$ give $\\angle HBC=90^\\circ-C$ and $\\angle HCB=90^\\circ-B$, so $\\angle BHC=180^\\circ-A$.",
+        (-0.8, 15.4, -1.4, 5.6), width=460)
+tri(A, B, C); f.seg(B, I, "key"); f.seg(C, I, "key"); f.angle(B, A, I, 1, 22, "key2"); f.angle(B, I, C, 1, 22, "key2"); f.angle(C, B, I, 2, 22, "key2"); f.angle(C, I, A, 2, 22, "key2")
+tri(A2, B2, C2); f.seg(B2, E2, "aux"); f.seg(C2, F2, "aux"); f.seg(B2, H, "key"); f.seg(C2, H, "key"); f.right(E2, B2, C2, 7); f.right(F2, C2, A2, 7)
+for X_, n, at in ((A, "A", 90), (B, "B", 210), (C, "C", -30), (I, "I", 90)): f.point(X_, n, at=at)
+for X_, n, at in ((A2, "A", 90), (B2, "B", 210), (C2, "C", -30), (H, "H", 90), (E2, "E", 30), (F2, "F", 150)): f.point(X_, n, at=at)
+keep(f)
+
 # ---- Tangent lengths from the vertices ----
 A, B, C = (0.0, 0.0), (7.0, 0.0), (2.2, 4.6); I = incenter(A, B, C); r = abs(cross(sub(B, A), sub(I, A))) / dist(A, B)
 a, b, c = dist(B, C), dist(C, A), dist(A, B); s = (a + b + c) / 2

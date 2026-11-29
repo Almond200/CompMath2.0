@@ -126,6 +126,17 @@ for _ in range(100):
 V["c-open"] = sp.Integer(8)
 A, B, C = tri(5, 6, 7); assert close(d(A, centroid(A, B, C)), 2 / 3 * d(A, lerp(B, C, .5)))
 V["c-bic"] = sp.Integer(115)
+A, B, C = (0.0, 0.0), (6.0, 0.0), (6.0 + 6.0 * math.cos(math.radians(60)), 6.0 * math.sin(math.radians(60)))   # B = 120, A = C = 30
+assert close(ang(B, A, C), 120) and close(ang(ortho(A, B, C), B, C), 30); V["c-bhc"] = sp.Integer(30)
+for _ in range(100):                                                                  # angle BHC = A when B or C is obtuse
+    A, B, C = rand_tri(); Aa, Bb, Cc = ang(A, B, C), ang(B, C, A), ang(C, A, B); H = ortho(A, B, C)
+    if Bb > 90 or Cc > 90: assert close(ang(H, B, C), Aa, 1e-6)
+    elif Bb < 90 and Cc < 90: assert close(ang(H, B, C), 180 - Aa, 1e-6)
+    if Aa > 90: assert close(ang(circum(A, B, C), B, C), 360 - 2 * Aa, 1e-6)
+A, B, C = tri(14, 15, 13); assert close(ldist(incenter(A, B, C), A, B), 4); V["c-tangent"] = sp.Integer(4)
+V["c-feet"] = sp.Integer(9)
+A, B, C = tri(2 * math.sqrt(3) * 2, 2 * math.sqrt(3) * 2, 2 * math.sqrt(3) * 2); I = incenter(A, B, C); P = foot(I, A, B)   # inradius 2
+assert close(d(I, P), 2) and close(ldist(P, B, C), 3) and close(ldist(P, C, A), 3); V["c-dir"] = sp.Integer(3)
 A, B, C = tri(25, 26, 27); assert close(d(B, incenter(A, B, C)), 15); V["ex-amc12"] = "A"; LETTER["2012-amc-12a-18"] = ("A", 15)
 # 2023 UMD 13: the orthocenter is on the circumcircle exactly for a right triangle
 for _ in range(100):
@@ -174,6 +185,8 @@ assert best == 33; V["p-amc10"] = "B"; LETTER["2010-amc-10a-16"] = ("B", 33)
 
 # ---- G2.8.3: Ceva and Menelaus ----
 V["c-ceva"] = R(1, 6)
+A, B, C = (0.0, 0.0), (6.0, 1.0), (2.0, 5.0); F = lerp(A, B, 1 / 3); E = lerp(A, C, 3 / 4); Dm = meet(F, E, B, C)   # ex-menelaus
+assert close(d(B, Dm) / d(Dm, C), 6) and close(d(C, Dm) / d(B, C), 1 / 5) and d(B, Dm) > d(B, C)
 V["c-medians"] = "B"
 def aime11(ac):
     A, B, C = tri(None, ac, 20 / 11 * ac) if False else (None, None, None)
