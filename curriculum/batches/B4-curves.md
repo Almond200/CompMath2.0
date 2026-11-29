@@ -61,6 +61,6 @@ Hyperbola problems are scarce in the archive (five found); G2.9.3 uses own probl
 
 | Chapter | Stage | Notes |
 |---|---|---|
-| G2.9 | S1 planned (§5) | |
+| G2.9 | S4 written and verified | 63 items; 7 figures; `verify/g2_09.py` 60 values; written to §13 (exploration before each conic's equation, introductory Examples before contest ones). Changes from §5: `2014-smt-geometry-6` dropped (same problem as `2001-aime-i-5`), `2013-amc-12b-21` dropped (its key fact is not provable here), own Examples and Checkpoints added; see the packet. |
 | G2.10 | S1 planned | |
 | G2.11 | S1 planned | |

@@ -153,7 +153,7 @@ and similarly $b^2=c^2+a^2-2ca\cos B$ and $c^2=a^2+b^2-2ab\cos C$.
 :::
 
 Put $A$ at the origin and $B$ at $(c,0)$ ({{ref:fig:cosines}}). By the definition of sine and cosine for any angle (A2.16.2), the point at distance $b$ from $A$ in the direction making angle $A$ with ray $AB$ is $C=(b\cos A,\,b\sin A)$. Then
-$$a^2=BC^2=(c-b\cos A)^2+(b\sin A)^2=c^2-2bc\cos A+b^2\left(\cos^2A+\sin^2A\right)=b^2+c^2-2bc\cos A.$$
+$$\begin{aligned}a^2=BC^2&=(c-b\cos A)^2+(b\sin A)^2\\&=c^2-2bc\cos A+b^2\left(\cos^2A+\sin^2A\right)\\&=b^2+c^2-2bc\cos A.\end{aligned}$$
 Nothing in the computation depends on whether $A$ is acute or obtuse: when $A$ is obtuse, $\cos A<0$ and $C$ is to the left of $A$, and the same coordinates are correct.
 
 {{fig:cosines}}
@@ -322,7 +322,7 @@ When the lengths are unknowns that change with time or position, the triangle st
 Start with one cevian. Let $D$ be a point of side $BC$, and suppose we know the angles $\angle BAD$ and $\angle DAC$ into which $AD$ splits angle $A$, but no lengths along $BC$. Where is $D$?
 
 Triangles $ABD$ and $ACD$ have the same height from $A$, so their areas are in the ratio $BD:DC$. Each area is also given by the {{ref:thm-sinarea}}, with the common side $AD$:
-$$\frac{BD}{DC}=\frac{[ABD]}{[ACD]}=\frac{\frac12\,AB\cdot AD\sin\angle BAD}{\frac12\,AC\cdot AD\sin\angle DAC}=\frac{c\,\sin\angle BAD}{b\,\sin\angle DAC}.$$
+$$\begin{aligned}\frac{BD}{DC}=\frac{[ABD]}{[ACD]}&=\frac{\frac12\,AB\cdot AD\sin\angle BAD}{\frac12\,AC\cdot AD\sin\angle DAC}\\&=\frac{c\,\sin\angle BAD}{b\,\sin\angle DAC}.\end{aligned}$$
 This __ratio lemma__ is worth checking on cases you know. For the angle bisector the two sines are equal, and the ratio is $\frac cb$, the angle bisector theorem. For the median the ratio is $1$, so $c\sin\angle BAM=b\sin\angle MAC$: the median leans toward the shorter side.
 
 {{item:c-ratio}}
@@ -769,7 +769,7 @@ The law of cosines, $48^2=x^2+y^2-xy$, also works, but maximizing $x$ then needs
       title: "The altitudes meet, by sines",
       problem: String.raw`Use trigonometric Ceva to prove that the three altitudes of an acute triangle pass through one point.`,
       solution: String.raw`The altitude from $A$ meets $BC$ at a point $D$ inside the side (the triangle is acute), and the right triangle $ABD$ gives $\angle BAD=90^\circ-B$; likewise $\angle DAC=90^\circ-C$. At each vertex the altitude splits the angle into the complements of the other two angles, so the product in {{ref:thm-trigceva}} is
-$$\frac{\sin(90^\circ-B)}{\sin(90^\circ-C)}\cdot\frac{\sin(90^\circ-A)}{\sin(90^\circ-B)}\cdot\frac{\sin(90^\circ-C)}{\sin(90^\circ-A)}=\frac{\cos B}{\cos C}\cdot\frac{\cos A}{\cos B}\cdot\frac{\cos C}{\cos A}=1,$$
+$$\begin{aligned}&\frac{\sin(90^\circ-B)}{\sin(90^\circ-C)}\cdot\frac{\sin(90^\circ-A)}{\sin(90^\circ-B)}\cdot\frac{\sin(90^\circ-C)}{\sin(90^\circ-A)}\\&\quad=\frac{\cos B}{\cos C}\cdot\frac{\cos A}{\cos B}\cdot\frac{\cos C}{\cos A}=1,\end{aligned}$$
 and by the converse the altitudes are concurrent.
 
 The same check, with the factors $\frac{\sin(A/2)}{\sin(A/2)}$, proves that the angle bisectors meet; for the medians the ratio lemma turns each factor into a ratio of sides. Volume I proved these facts with three different constructions; trigonometric Ceva proves all three by one computation, and it is the computation that generalizes.`
@@ -778,7 +778,7 @@ The same check, with the factors $\frac{\sin(A/2)}{\sin(A/2)}$, proves that the 
       kind: "example", slug: "2009-pumac-division-a-geometry-8",
       title: "A missing angle from trigonometric Ceva",
       solution: String.raw`Five angles around $M$ are given and one is asked for, and no length is known. Angle chasing gives one relation: $A=10^\circ+40^\circ=50^\circ$, and if $x=\angle MBC$ and $y=\angle MCB$, the angle sum $50^\circ+(20^\circ+x)+(30^\circ+y)=180^\circ$ gives $x+y=80^\circ$. A second relation must come from {{ref:thm-trigceva}}:
-$$\frac{\sin10^\circ}{\sin40^\circ}\cdot\frac{\sin30^\circ}{\sin(80^\circ-x)}\cdot\frac{\sin x}{\sin20^\circ}=1,\qquad\text{so}\qquad\frac{\sin x}{\sin(80^\circ-x)}=\frac{\sin40^\circ\sin20^\circ}{\sin10^\circ\sin30^\circ}.$$
+$$\begin{gathered}\frac{\sin10^\circ}{\sin40^\circ}\cdot\frac{\sin30^\circ}{\sin(80^\circ-x)}\cdot\frac{\sin x}{\sin20^\circ}=1,\\\text{so}\quad\frac{\sin x}{\sin(80^\circ-x)}=\frac{\sin40^\circ\sin20^\circ}{\sin10^\circ\sin30^\circ}.\end{gathered}$$
 The left side increases with $x$, so there is exactly one solution between $0^\circ$ and $80^\circ$.
 
 To find it, evaluate the right side: $\frac{0.6428\cdot0.3420}{0.1736\cdot0.5}\approx2.532$. Trying round angles on the left, $x=60^\circ$ gives $\frac{\sin60^\circ}{\sin20^\circ}\approx\frac{0.8660}{0.3420}\approx2.532$. The match must still be proved, since decimals cannot distinguish $60^\circ$ from a nearby angle. It amounts to $\sin10^\circ\sin30^\circ\sin60^\circ=\sin40^\circ\sin^220^\circ$. Using $2\sin20^\circ\sin40^\circ=\cos20^\circ-\cos60^\circ$, the right side doubled is
@@ -942,7 +942,7 @@ So $x^2-18x-60=0$ and $x=9\pm\sqrt{141}$. The configuration needs $x>10$, so $AB
       kind: "practice", slug: "2017-hmmt-november-general-9",
       answer: "sqrt(109)", prompt: "Enter the minimum.",
       solution: String.raw`__Read the roots as sides.__ Write $x=\cos\theta$ with $0^\circ\le\theta\le180^\circ$, so $\sqrt{1-x^2}=\sin\theta$. Then
-$$58-42x=3^2+7^2-2\cdot3\cdot7\cos\theta,\qquad 149-140\sqrt{1-x^2}=7^2+10^2-2\cdot7\cdot10\cos(90^\circ-\theta).$$
+$$\begin{gathered}58-42x=3^2+7^2-2\cdot3\cdot7\cos\theta,\\149-140\sqrt{1-x^2}=7^2+10^2-2\cdot7\cdot10\cos(90^\circ-\theta).\end{gathered}$$
 Take $O$ with $OA=3$ and $OC=10$ at right angles, and $B$ with $OB=7$ at angle $\theta$ from $OA$ and $90^\circ-\theta$ from $OC$ ({{ref:fig:hmmt17}}). By the law of cosines the two roots are $AB$ and $BC$. (For $\theta>90^\circ$, the angle from $OC$ is $\theta-90^\circ$, with the same cosine.)
 
 {{fig:hmmt17}}
