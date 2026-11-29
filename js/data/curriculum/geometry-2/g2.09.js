@@ -325,7 +325,9 @@ So the area is $\frac12\cdot20\cdot14=140$. The equation of the parabola was nev
       title: "Two parabolas from two distances",
       solution: String.raw`Put the vertex at the origin and the focus at $(0,p)$, so the parabola is $x^2=4py$ and $FV=p$. Let $A=(x,y)$. The focal distance is the height plus $p$, so $y+p=20$. The distance to the vertex is $AV^2=x^2+y^2=4py+y^2=441$.
 
-Substituting $y=20-p$ gives $4p(20-p)+(20-p)^2=441$, which simplifies to $3p^2-40p+41=0$. Both roots, $\frac{40\pm\sqrt{1108}}6\approx12.2$ and $1.1$, are positive and less than $20$, so each gives a real point $A$ with $y=20-p\ge0$ and $x^2=4py\ge0$. By Vieta, the sum of the possible values of $FV$ is $\frac{40}3$, choice (B), without computing either root.`
+Substituting $y=20-p$ gives $4p(20-p)+(20-p)^2=441$, which simplifies to $3p^2-40p+41=0$. Both roots, $\frac{40\pm\sqrt{1108}}6\approx12.2$ and $1.1$, are positive and less than $20$, so each gives a real point $A$ with $y=20-p\ge0$ and $x^2=4py\ge0$. By Vieta ({{ref:fig:amc21}} shows one solution), the sum of the possible values of $FV$ is $\frac{40}3$, choice (B), without computing either root.
+
+{{fig:amc21}}`
     },
     "p-amc16": {
       kind: "practice", slug: "2016-amc-10b-9",
@@ -359,16 +361,20 @@ Substituting $y=20-p$ gives $4p(20-p)+(20-p)^2=441$, which simplifies to $3p^2-4
       title: "A fixed perimeter is a focal sum",
       solution: String.raw`With $AB=10$ fixed, a perimeter of $50$ means $CA+CB=40$: $C$ lies on the ellipse with foci $A$ and $B$ and $2a=40$. An area of $100$ means the height from $C$ to line $AB$ is $\frac{2\cdot100}{10}=20$.
 
-Put $A$ and $B$ at $(\pm5,0)$. The ellipse has $a=20$, $c=5$ and $b=\sqrt{400-25}=\sqrt{375}\approx19.4$, and its points are at most $b$ from the line $AB$. A height of $20$ is out of reach, so there are no such points, choice (A).
+Put $A$ and $B$ at $(\pm5,0)$. The ellipse has $a=20$, $c=5$ and $b=\sqrt{400-25}=\sqrt{375}\approx19.4$, and its points are at most $b$ from the line $AB$. A height of $20$ is out of reach ({{ref:fig:amc19}}), so there are no such points, choice (A).
 
-Without the ellipse one might set up two distance equations for $C=(x,20)$ and find that they have no real solution, which is the same fact computed the long way. Recognizing the fixed sum as an ellipse turns "solve" into "compare two numbers".`
+Without the ellipse one might set up two distance equations for $C=(x,20)$ and find that they have no real solution, which is the same fact computed the long way. Recognizing the fixed sum as an ellipse turns "solve" into "compare two numbers".
+
+{{fig:amc19}}`
     },
     "ex-bmt17": {
       kind: "example", slug: "2017-bmt-geometry-7",
       title: "Stretch the circle",
-      solution: String.raw`A triangle inscribed in the circle $x^2+y^2=9$ has the largest area when it is equilateral, $\frac{3\sqrt3}4\cdot9$. Stretching heights by $\frac43$ turns that circle into the ellipse $\frac{x^2}9+\frac{y^2}{16}=1$, turns triangles inscribed in the circle into exactly the triangles inscribed in the ellipse, and multiplies every area by $\frac43$. So the largest triangle in the ellipse has area $\frac43\cdot\frac{27\sqrt3}4=9\sqrt3$.
+      solution: String.raw`A triangle inscribed in the circle $x^2+y^2=9$ has the largest area when it is equilateral, $\frac{3\sqrt3}4\cdot9$. Stretching heights by $\frac43$ turns that circle into the ellipse $\frac{x^2}9+\frac{y^2}{16}=1$, turns triangles inscribed in the circle into exactly the triangles inscribed in the ellipse, and multiplies every area by $\frac43$ ({{ref:fig:bmt17}}). So the largest triangle in the ellipse has area $\frac43\cdot\frac{27\sqrt3}4=9\sqrt3$.
 
-The equilateral triangle becomes a non-equilateral triangle in the ellipse, and there are infinitely many maximal triangles (one for each rotation of the equilateral triangle in the circle). Looking for the answer by guessing a symmetric triangle in the ellipse itself would be hard to justify; the stretch makes the maximum obvious.`
+The equilateral triangle becomes a non-equilateral triangle in the ellipse, and there are infinitely many maximal triangles (one for each rotation of the equilateral triangle in the circle). Looking for the answer by guessing a symmetric triangle in the ellipse itself would be hard to justify; the stretch makes the maximum obvious.
+
+{{fig:bmt17}}`
     },
     "p-amc06": {
       kind: "practice", slug: "2006-amc-12b-21",
@@ -402,20 +408,24 @@ The equilateral triangle becomes a non-equilateral triangle in the ellipse, and 
       kind: "example",
       title: "A hyperbola from its foci and one point",
       problem: String.raw`A hyperbola has foci $(\pm5,0)$ and passes through $\left(5,\frac{16}3\right)$. Find its equation.`,
-      solution: String.raw`Measure the two focal distances of the given point $P$: $PF_2=\frac{16}3$ (straight up from $(5,0)$) and $PF_1=\sqrt{10^2+\left(\frac{16}3\right)^2}=\sqrt{\frac{1156}9}=\frac{34}3$. The difference is $2a=6$, so $a=3$, and with $c=5$, $b^2=c^2-a^2=16$. The hyperbola is $\frac{x^2}9-\frac{y^2}{16}=1$.
+      solution: String.raw`Measure the two focal distances of the given point $P$: $PF_2=\frac{16}3$ (straight up from $(5,0)$) and $PF_1=\sqrt{10^2+\left(\frac{16}3\right)^2}=\sqrt{\frac{1156}9}=\frac{34}3$. The difference is $2a=6$, so $a=3$, and with $c=5$, $b^2=c^2-a^2=16$. The hyperbola is $\frac{x^2}9-\frac{y^2}{16}=1$ ({{ref:fig:hyp}}).
 
-The check: at $x=5$ the equation gives $y^2=16\left(\frac{25}9-1\right)=\frac{256}9$, so $y=\frac{16}3$. The length $\frac{16}3=\frac{b^2}a$ is the half-chord through the focus, the hyperbola's latus rectum.`
+The check: at $x=5$ the equation gives $y^2=16\left(\frac{25}9-1\right)=\frac{256}9$, so $y=\frac{16}3$. The length $\frac{16}3=\frac{b^2}a$ is the half-chord through the focus, the hyperbola's latus rectum.
+
+{{fig:hyp}}`
     },
     "ex-aime24": {
       kind: "example", slug: "2024-aime-i-9",
       title: "A rhombus on a hyperbola",
-      solution: String.raw`A rhombus whose diagonals meet at the origin has perpendicular diagonals through the origin, so its vertices are $\pm r_1(\cos\theta,\sin\theta)$ and $\pm r_2(-\sin\theta,\cos\theta)$. Each must lie on the hyperbola, which gives
+      solution: String.raw`A rhombus whose diagonals meet at the origin has perpendicular diagonals through the origin ({{ref:fig:aime24}}), so its vertices are $\pm r_1(\cos\theta,\sin\theta)$ and $\pm r_2(-\sin\theta,\cos\theta)$. Each must lie on the hyperbola, which gives
 $$\frac1{r_1^2}=\frac{\cos^2\theta}{20}-\frac{\sin^2\theta}{24},\qquad\frac1{r_2^2}=\frac{\sin^2\theta}{20}-\frac{\cos^2\theta}{24}.$$
 Adding, $\frac1{r_1^2}+\frac1{r_2^2}=\frac1{20}-\frac1{24}=\frac1{120}$, whatever $\theta$ is.
 
 Both terms must be positive (each diagonal must meet the hyperbola), so $\frac1{r_2^2}<\frac1{120}$ and $BD^2=4r_2^2>480$. As $\frac1{r_1^2}\to0$ (the first diagonal approaching an asymptote) $BD^2$ approaches $480$, so every value above $480$ is reached and none below. The answer is $480$.
 
-The invariant $\frac1{r_1^2}+\frac1{r_2^2}$ is the key: perpendicular radii of a conic centered at the origin always have this property, because $\cos^2$ and $\sin^2$ trade places.`
+The invariant $\frac1{r_1^2}+\frac1{r_2^2}$ is the key: perpendicular radii of a conic centered at the origin always have this property, because $\cos^2$ and $\sin^2$ trade places.
+
+{{fig:aime24}}`
     },
     "p-hyp": {
       kind: "practice",
@@ -459,9 +469,11 @@ The only care needed is in the constants: the $+1$ added inside each bracket is 
     "ex-amc22": {
       kind: "example", slug: "2022-amc-12b-8",
       title: "A quartic that is two conics",
-      solution: String.raw`The equation has degree four, so it is not a single conic, but it may be two. Rearranging, $y^4-2y^2+1=x^4$, that is, $\left(y^2-1\right)^2=\left(x^2\right)^2$. A difference of squares is zero when one of its factors is: $y^2-1=x^2$ or $y^2-1=-x^2$. The first is the hyperbola $y^2-x^2=1$, the second the circle $x^2+y^2=1$, and the graph is their union, choice (D).
+      solution: String.raw`The equation has degree four, so it is not a single conic, but it may be two. Rearranging, $y^4-2y^2+1=x^4$, that is, $\left(y^2-1\right)^2=\left(x^2\right)^2$. A difference of squares is zero when one of its factors is: $y^2-1=x^2$ or $y^2-1=-x^2$. The first is the hyperbola $y^2-x^2=1$, the second the circle $x^2+y^2=1$, and the graph is their union ({{ref:fig:amc22}}), choice (D).
 
-The rearrangement was chosen to make perfect squares appear: the terms $y^4$ and $2y^2$ with the constant $1$ form a square, and what remains is a fourth power.`
+The rearrangement was chosen to make perfect squares appear: the terms $y^4$ and $2y^2$ with the constant $1$ form a square, and what remains is a fourth power.
+
+{{fig:amc22}}`
     },
     "p-utah09": {
       kind: "practice", slug: "2009-utah-state-math-contest-senior-38",
@@ -482,7 +494,7 @@ The rearrangement was chosen to make perfect squares appear: the terms $y^4$ and
     "ex-ahsme71": {
       kind: "example", slug: "1971-ahsme-19",
       title: "One point means a double root",
-      solution: String.raw`Substitute the line into the ellipse: $x^2+4(mx+1)^2=1$, that is, $\left(1+4m^2\right)x^2+8mx+3=0$. A line meets an ellipse in exactly one point when it is tangent, which is when this quadratic has a double root:
+      solution: String.raw`Substitute the line into the ellipse: $x^2+4(mx+1)^2=1$, that is, $\left(1+4m^2\right)x^2+8mx+3=0$. A line meets an ellipse in exactly one point when it is tangent ({{ref:fig:tangency}}), which is when this quadratic has a double root:
 $$\begin{gathered}64m^2-12\left(1+4m^2\right)=16m^2-12=0,\\m^2=\tfrac34,\end{gathered}$$
 choice (C). The theorem's formula gives it at once: here $a^2=1$, $b^2=\frac14$ and $k=1$, so $1=m^2+\frac14$.`
     },
@@ -491,9 +503,11 @@ choice (C). The theorem's formula gives it at once: here $a^2=1$, $b^2=\frac14$ 
       title: "Each root of the elimination is a horizontal line",
       solution: String.raw`Eliminate $x$: the parabola gives $x^2=y+a$, and the circle becomes $y+a+y^2=a^2$, that is, $y^2+y+a-a^2=0$, which factors as $(y+a)(y-a+1)=0$.
 
-Each root is a height, and each height gives $0$, $1$ or $2$ points according to the sign of $x^2=y+a$. At $y=-a$, $x^2=0$: one point, $(0,-a)$. At $y=a-1$, $x^2=2a-1$: two points if $a>\frac12$, one if $a=\frac12$ (and then it is the same height as $y=-a$), none if $a<\frac12$. So there are exactly $3$ points when $a>\frac12$, choice (E).
+Each root is a height, and each height gives $0$, $1$ or $2$ points according to the sign of $x^2=y+a$. At $y=-a$, $x^2=0$: one point, $(0,-a)$. At $y=a-1$, $x^2=2a-1$: two points if $a>\frac12$, one if $a=\frac12$ (and then it is the same height as $y=-a$), none if $a<\frac12$. So there are exactly $3$ points when $a>\frac12$ ({{ref:fig:amc18}} shows $a=1$), choice (E).
 
-The count of roots of the eliminated equation is not the count of points: a root gives no point if $x^2$ would be negative, and two points if it is positive.`
+The count of roots of the eliminated equation is not the count of points: a root gives no point if $x^2$ would be negative, and two points if it is positive.
+
+{{fig:amc18}}`
     },
     "ex-aime26": {
       kind: "example", slug: "2026-aime-ii-6",
@@ -504,9 +518,11 @@ __The slope at Q, without calculus.__ A line through $Q$ with slope $s$ meets th
 
 __Tangency of the circle.__ A circle centered at $P$ through $Q$ is tangent to the parabola at $Q$ when the radius $PQ$ is perpendicular to the tangent there, whose direction is $(1,u)$:
 $$u\cdot1+\left(\tfrac{u^2}2-41\right)u=0,\qquad u\left(\tfrac{u^2}2-40\right)=0.$$
-So $u=0$, with $Q$ the vertex and $r=41$, or $u^2=80$, with $Q=\left(4\pm\sqrt{80},38\right)$ and $r=\sqrt{80+1}=9$. The sum of the radii is $50$.
+So $u=0$, with $Q$ the vertex and $r=41$, or $u^2=80$, with $Q=\left(4\pm\sqrt{80},38\right)$ and $r=\sqrt{80+1}=9$. The sum of the radii is $50$ ({{ref:fig:aime26}}).
 
-The small circle touches the parabola at two symmetric points; the large one touches at the vertex and also crosses the parabola farther out. Both count, since the problem asks only for a point of tangency.`
+The small circle touches the parabola at two symmetric points; the large one touches at the vertex and also crosses the parabola farther out. Both count, since the problem asks only for a point of tangency.
+
+{{fig:aime26}}`
     },
     "p-bmt18": {
       kind: "practice", slug: "2018-bmt-geometry-7",
@@ -536,9 +552,11 @@ The small circle touches the parabola at two symmetric points; the large one tou
     "ex-aime85": {
       kind: "example", slug: "1985-aime-11",
       title: "One reflection gives the major axis",
-      solution: String.raw`The ellipse touches the $x$-axis at some point $P$. By {{ref:thm-reflect}}, the reflection of the focus $(9,20)$ in that tangent line, which is $(9,-20)$, lies on the line through $P$ and the other focus, at distance $2a$ from it. So the major axis is the distance from $(9,-20)$ to $(49,55)$: $\sqrt{40^2+75^2}=\sqrt{7225}=85$.
+      solution: String.raw`The ellipse touches the $x$-axis at some point $P$. By {{ref:thm-reflect}}, the reflection of the focus $(9,20)$ in that tangent line, which is $(9,-20)$, lies on the line through $P$ and the other focus, at distance $2a$ from it. So the major axis is the distance from $(9,-20)$ to $(49,55)$ ({{ref:fig:aime85}}): $\sqrt{40^2+75^2}=\sqrt{7225}=85$.
 
-Without the reflective property, one would minimize $PF_1+PF_2$ over points $P$ of the $x$-axis, which is the same reflection argument: the smallest focal sum on the tangent line is reached at the point of tangency, and equals $2a$.`
+Without the reflective property, one would minimize $PF_1+PF_2$ over points $P$ of the $x$-axis, which is the same reflection argument: the smallest focal sum on the tangent line is reached at the point of tangency, and equals $2a$.
+
+{{fig:aime85}}`
     },
     "p-reflect": {
       kind: "practice",
