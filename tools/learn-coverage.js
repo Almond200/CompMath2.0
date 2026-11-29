@@ -28,9 +28,9 @@ const miss = new Map();
 for (const [g, re] of [['AIME', /AIME/], ['AMC 12', /AMC 12/], ['AMC 10', /AMC 10/]]) {
   let n = 0, ok = 0;
   for (const p of window.MATH_PROBLEM_DB) {
-    if (!re.test(p.ref) || !(p.formulas || []).length) continue;
+    if (!re.test(p.ref) || !(p.cards || []).length) continue;
     n++;
-    const m = p.formulas.filter(c => !placed.has(c));
+    const m = p.cards.filter(c => !placed.has(c));
     if (!m.length) ok++;
     else if (g !== 'AMC 10') for (const c of m) miss.set(c, (miss.get(c) || 0) + 1);
   }

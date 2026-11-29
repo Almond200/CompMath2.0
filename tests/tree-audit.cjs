@@ -1,7 +1,7 @@
 const assert = require('node:assert/strict');
 const { census, report } = require('../tools/tree-audit.js');
 const tree = [['cp', 'Counting', null], ['cp.a', 'A', 'cp'], ['cp.b', 'B', 'cp'], ['cp.c', 'C', 'cp']];
-const p = (ref, strategy, tags = ['cp.a']) => ({ ref, strategy, tree: tags, formulas: ['card'] });
+const p = (ref, strategy, tags = ['cp.a']) => ({ ref, strategy, tree: tags, cards: ['card'] });
 const problems = [
   p('2024 AMC 10A, Problem 1', 'shared'), p('2024 AMC 12A, Problem 1', 'shared'),
   p('2024 AMC 12B, Problem 1', 'shared'),
@@ -12,7 +12,7 @@ const problems = [
   p('2024 AMC 10A, Problem 3', 'repeated', ['cp.b']),
   p('2024 AMC 12A, Problem 3', 'repeated', ['cp.b']), // ambiguous strategy
   p('2024 AIME I, Problem 1', 'parent', ['cp']),
-  { ref: 'unfiled', formulas: [] }
+  { ref: 'unfiled', cards: [] }
 ];
 const { nodes } = census(tree, problems, { card: 'cp.c', general: null });
 assert.equal(nodes.get('cp.a').problems.length, 6);

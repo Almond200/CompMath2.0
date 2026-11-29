@@ -94,7 +94,7 @@ for(const year of [2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2
   if(!db.some(p=>p.ref===refs[0]))continue;
   const metadata=refs.map(ref=>{
     const p=db.find(p=>p.ref===ref);assert(p,ref);
-    return JSON.stringify([p.formulas,p.tree,context.window.MATH_PROBLEM_RATINGS.ratings[slug(ref)].elo]);
+    return JSON.stringify([p.cards,p.tree,context.window.MATH_PROBLEM_RATINGS.ratings[slug(ref)].elo]);
   });
   assert.equal(metadata[0],metadata[1],refs.join(' / '));
  }

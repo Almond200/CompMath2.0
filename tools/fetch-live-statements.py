@@ -222,7 +222,7 @@ def statement(q, c, y, n, figs):
 
 def discover():
     """--all: find every AMC 8 (and AJHSME), AMC 10, and AMC 12 sitting LIVE publishes, and add the problems the
-    database lacks as text-only entries ({ ref, formulas: [] }): the statement is the point, the tags come later.
+    database lacks as text-only entries ({ ref, cards: [] }): the statement is the point, the tags come later.
     Sittings LIVE does not have are listed, never skipped silently."""
     tp = os.path.join(ROOT, "tools", "data", "aops-titles.json")
     refs = json.load(open(tp)); have = {r["ref"] for r in refs}
@@ -250,7 +250,7 @@ def discover():
     new = [r for r in added if '"%s"' % r not in db]
     if new:
         k = db.rstrip().rfind("];")
-        block = "\n  // ---- Text-only entries: every other AMC 8, AMC 10, and AMC 12 problem LIVE publishes. Statement now, tags later.\n" + "".join('  { ref: "%s", formulas: [] },\n' % r for r in new)
+        block = "\n  // ---- Text-only entries: every other AMC 8, AMC 10, and AMC 12 problem LIVE publishes. Statement now, tags later.\n" + "".join('  { ref: "%s", cards: [] },\n' % r for r in new)
         open(dbp, "w", encoding="utf-8").write(db[:k] + block.lstrip("\n") + db[k:])
     print("problems added to the database: %d  | sittings LIVE lacks: %d" % (len(new), len(lacking)))
     for l in lacking: print("  lacks:", l)

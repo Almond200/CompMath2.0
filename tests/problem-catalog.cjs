@@ -22,13 +22,14 @@ for (const [i, entry] of window.MATH_PROBLEM_DB.entries()) {
   assert.equal(p.elo, rating?.elo ?? null);
   assert.equal(p.eloSource, rating?.source ?? null);
   assert.equal(p.strategy, entry.strategy || '');
-  assert.equal(p.trick, entry.trick || '');
+  assert.equal(p.alternateStrategy, entry.alternateStrategy || '');
   assert.equal(p.url, entry.url || archive?.url || sources.officialPdf(entry.ref, 'problems') || fallback, entry.ref);
   assert.equal(p.solUrl, archive?.solUrl || sources.officialPdf(entry.ref, 'solutions') ||
     (!entry.strategy && sources.linkLabel(p.fam) === 'AoPS' ? fallback : null), entry.ref);
-  assert.deepEqual(p.formulas, entry.formulas || []);
-  assert.deepEqual(p.trickFormulas, entry.trickFormulas || []);
-  assert.deepEqual(p.mainCards, Array.isArray(entry.main) ? entry.main : entry.main ? [entry.main] : [], entry.ref);
+  assert.deepEqual(p.cards, entry.cards || []);
+  assert.deepEqual(p.alternateCards, entry.alternateCards || []);
+  assert.deepEqual(p.mainCards, Array.isArray(entry.mainCards) ? entry.mainCards : entry.mainCards ? [entry.mainCards] : [], entry.ref);
+  assert.deepEqual(p.alternateMainCards,entry.alternateMainCards || [],entry.ref);
   assert.deepEqual(p.tree, entry.tree || []);
   assert.equal(catalog.byPaper[p.year + ' ' + p.cname].find(q => q.num === p.num), p);
 }
@@ -40,3 +41,37 @@ assert.deepEqual(catalog.bySlug['2018-pumac-division-a-algebra-7'].mainCards,
 assert.equal(new Set(catalog.forTopic('geo').map(p => p.slug)).size, catalog.forTopic('geo').length);
 assert.equal(catalog.forTopic('missing').length, 0);
 console.log('Problem catalog: all appearance IDs, archive URLs, ratings, tags and solution shards match the sources.');
+
+// A reviewed identity can have several paper appearances and distinct route roles.
+require(data + 'review-guidance');
+const activity = require('../js/learning-activity');
+window.ProblemCatalog = require('../js/problem-catalog');
+const reviews = require('../tools/data/diagnostic-reviews.json');
+for (const [slug, review] of Object.entries(reviews)) {
+  const problem = catalog.bySlug[slug];
+  assert.equal(problem.identity,slug);
+  assert(review.mathVerified && review.cardsReviewed && review.followUpsReviewed && review.verification);
+  const {choices} = activity.guidanceFor(slug).diagnostic;
+  for (const [id, choice] of Object.entries(choices)) {
+    if (choice.card) assert([...problem.cards,...problem.alternateCards].includes(choice.card), choice.card);
+    assert(choice.label && (id === 'none' || choice.task), slug);
+  }
+  for (const [alias, target] of Object.entries(aliases)) {
+    if (target !== slug) continue;
+    assert.equal(activity.guidanceFor(alias),activity.guidanceFor(slug));
+    for (const field of ['tree','cards','mainCards','alternateCards','alternateMainCards'])
+      assert.deepEqual(catalog.bySlug[alias][field],problem[field],alias);
+  }
+}
+
+const arena = require('../js/arena');
+const now = Date.now(), octagon = catalog.bySlug['2018-amc-10b-17'];
+const reported = diagnosis => arena.studyRecommendations([{
+  kind:'problem', source:'arena', item:octagon.slug, at:now, outcome:'incorrect',
+  mistakes:['concept'], diagnosis
+}],slug => catalog.bySlug[slug],now);
+assert.equal(reported('concept')[0].id,'triangle-congruence');
+assert(reported('concept').find(r => r.kind === 'topic').recentMisses < reported(undefined).find(r => r.kind === 'topic').recentMisses);
+assert.deepEqual(reported('different').map(r => r.kind),['activity']);
+assert(reported('connect')[0].task.includes('equalities'));
+assert.deepEqual(reported('none'),[]);

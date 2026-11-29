@@ -1,7 +1,7 @@
 // List archive problems that could be placed in a new-curriculum chapter, for packet planning.
 //   node tools/curriculum/candidates.cjs --tree geo.circ.cyclic,geo.circ.inscribed --cards ptolemys-theorem
 //        [--min 1200] [--max 2600] [--all] [--json out.json]
-// A problem matches if one of its topic-tree filings starts with a --tree prefix or it cites one of the
+// A problem matches if one of its topic-tree filings is inside a selected --tree branch or it cites one of the
 // --cards. Problems already placed in any packet (curriculum/packets/*.md, rows and recorded twins)
 // are left out, and AMC 10/12 twins are folded into one identity (problem-aliases.json). Each row shows
 // the rating, the stored key, whether the statement (and a figure) is in the app, and the statement's
@@ -30,18 +30,23 @@ for (const f of fs.readdirSync(path.join(ROOT, "curriculum/packets"))) {
 const slug = p => p.ref.replace(/,?\s*Problem\s+/i, "-").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const trees = arg("tree").split(",").filter(Boolean), cards = new Set(arg("cards").split(",").filter(Boolean));
 const lo = +arg("min", 0), hi = +arg("max", 99999), R = MATH_PROBLEM_RATINGS.ratings;
+const parents = new Map(MATH_TOPIC_TREE.map(([id,,parent]) => [id,parent]));
+function matchesTree(id) {
+  for (let node = id; node; node = parents.get(node)) if (trees.includes(node)) return true;
+  return false;
+}
 const seen = new Set(), rows = [];
 for (const p of MATH_PROBLEM_DB) {
   const s = slug(p), id = canon(s);
   if (seen.has(id) || placed.has(id)) continue;
-  const byTree = (p.tree || []).some(t => trees.some(x => t === x || t.startsWith(x + ".")));
-  const byCard = [p.main, ...(p.formulas || [])].some(c => cards.has(c));
+  const byTree = (p.tree || []).some(matchesTree);
+  const byCard = [...(p.cards || []), ...(p.alternateCards || [])].some(c => cards.has(c));
   if (!byTree && !byCard) continue;
   const st = MATH_STATEMENTS[s], elo = (R[s] || {}).elo || 0;
   if (elo < lo || elo >= hi || (!st && !has("all"))) continue;
   seen.add(id);
   const text = st ? String(st.s) : "";
-  rows.push({ slug: s, elo, key: keys[s] ?? "", fig: /@@fig:|<svg/.test(text), tree: (p.tree || []).join(","), cards: [p.main, ...(p.formulas || [])].filter(Boolean).join(","),
+  rows.push({ slug: s, elo, key: keys[s] ?? "", fig: /@@fig:|<svg/.test(text), tree: (p.tree || []).join(","), cards: [...(p.cards || []), ...(p.alternateCards || [])].filter(Boolean).join(","),
     text: text.replace(/@@fig:[^@]*@@/g, "[FIG]").replace(/<svg[\s\S]*?<\/svg>/g, "[SVG]").replace(/\s+/g, " ") });
 }
 rows.sort((a, b) => a.elo - b.elo);

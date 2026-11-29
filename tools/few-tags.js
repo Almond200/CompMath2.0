@@ -34,13 +34,13 @@ for (const f of fs.readdirSync(LC)) {
   }
 }
 const key = r => { const m = r.match(/^(\d+)(?: (Spring|Fall))? (.*?), Problem (\d+)$/); return m ? [+m[1], m[2] === 'Fall' ? 1 : 0, m[3], +m[4]] : [0, 0, r, 0]; };
-const tagsOf = p => [...new Set([...(p.formulas || []), ...(p.trickFormulas || [])])];
+const tagsOf = p => [...new Set([...(p.cards || []), ...(p.alternateCards || [])])];
 const seen = new Set(skip ? window.MATH_PROBLEM_DB.filter(p => p.ref.includes(skip) && p.strategy).map(p => p.strategy) : []);
 const list = window.MATH_PROBLEM_DB.filter(p => p.ref.includes(contest) && tagsOf(p).length < MIN && tagsOf(p).length >= LEAST && !seen.has(p.strategy))
   .sort((a, b) => { const x = key(a.ref), y = key(b.ref); return y[0] - x[0] || y[1] - x[1] || (x[2] < y[2] ? -1 : x[2] > y[2] ? 1 : 0) || x[3] - y[3]; });
 if (countOnly) { console.log(list.length + ' ' + contest + ' problems cite fewer than ' + MIN + ' cards'); process.exit(0); }
 for (const p of list.slice(+from, +from + +count)) {
   console.log('### ' + p.ref + ' | ' + (tagsOf(p).join(', ') || '(none)') + ' | LIVE: ' + (live[p.ref] || '-'));
-  console.log((p.strategy || '').replace(/\s+/g, ' ') + (p.trick ? ' || ' + p.trick.replace(/\s+/g, ' ') : ''));
+  console.log((p.strategy || '').replace(/\s+/g, ' ') + (p.alternateStrategy ? ' || ' + p.alternateStrategy.replace(/\s+/g, ' ') : ''));
 }
 console.error(list.length + ' ' + contest + ' problems cite fewer than ' + MIN + ' cards; showed ' + from + ' to ' + Math.min(list.length, +from + +count));

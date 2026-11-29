@@ -48,7 +48,7 @@ function report(tree, problems, homes, args) {
       const key = instance.get(p.ref);
       if (seen.has(key)) continue;
       seen.add(key);
-      const cards = [...new Set([...(p.formulas || []), ...(p.trickFormulas || [])])];
+      const cards = [...new Set([...(p.cards || []), ...(p.alternateCards || [])])];
       console.log(`      ${p.ref}; cards: ${cards.map(c => `${c} (#/f/${c})`).join(", ") || "none"}`);
       if (seen.size === 5) break;
     }
@@ -72,7 +72,7 @@ function report(tree, problems, homes, args) {
   console.log("\n3. Main-route card homes not covered by the filing:");
   let uncovered = 0;
   for (const p of filed) {
-    const missing = [...new Set((p.formulas || []).map(c => homes[c]).filter(Boolean))]
+    const missing = [...new Set((p.cards || []).map(c => homes[c]).filter(Boolean))]
       .filter(h => !p.tree.some(t => related(t, h)));
     if (missing.length) {
       uncovered++;

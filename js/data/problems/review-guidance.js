@@ -1,5 +1,143 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2021-fall-amc-12a-25": {
+    practiceCard: "uniform-overcount",
+    insight: "A common translation preserves distinct entries and cycles their sum through all residues.",
+    check: "Check the shift argument on an odd composite modulus as well as a prime.",
+    diagnostic: {
+      "question": "What made the residue count difficult?",
+      "choices": {
+        "concept": {
+          "label": "Why a shift reaches each sum exactly once",
+          "card": "modular-inverse",
+          "task": "For m=9 list 4t modulo 9. Repeat for m=8, then explain exactly where the oddness assumption enters."
+        },
+        "starting": {
+          "label": "Spotting an operation that preserves distinctness",
+          "card": "uniform-overcount",
+          "task": "Shift (1,2,3,4) together modulo 7. Record what stays distinct and what changes about its sum."
+        },
+        "recognition": {
+          "label": "Choosing between translations and fixed differences",
+          "card": "bijection-method",
+          "task": "Fix three distinct nonzero offsets from the first entry. Solve for that entry, then compare this reconstruction with counting all translated tuples."
+        },
+        "carelessness": {
+          "label": "Keeping the order of the four entries",
+          "card": "permutations-combinations",
+          "task": "Fix the first residue and count ordered offsets for m=5. Swap two offsets and check whether the tuple changes."
+        },
+        "timing": {
+          "label": "Extracting the coefficient after counting",
+          "card": null,
+          "task": "Starting with the three linear factors, obtain the linear coefficient without expanding the full polynomial. Check it by expansion afterward."
+        },
+        "connect": {
+          "label": "I understood the steps but could not connect them.",
+          "task": "Explain why translation partitions all tuples into equal groups and why each group contributes exactly one acceptable sum. Then divide the total count."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your counting method on m=5 by listing the valid tuples with one entry fixed. Identify which part of your argument generalizes to every odd modulus."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    },
+  },
+  "2018-amc-10b-20": {
+    practiceCard: "linear-recurrence",
+    insight: "The terms grow, but their six-step increments repeat.",
+    check: "Test the jump on two indices six apart before applying it to 2018.",
+    diagnostic: {
+      "question": "Which step in the recurrence needs another look?",
+      "choices": {
+        "concept": {
+          "label": "Why repeating two consecutive terms is enough",
+          "card": "periodic-sequences",
+          "task": "For the shifted recurrence g(n)=g(n−1)−g(n−2), show why the ordered pair of consecutive values determines the next pair."
+        },
+        "starting": {
+          "label": "Seeing a pattern despite the growing terms",
+          "card": "periodic-sequences",
+          "task": "Tabulate the first eight terms and compare terms six positions apart. State a conjecture before extending the table."
+        },
+        "recognition": {
+          "label": "Choosing a shift or combining equations",
+          "card": "linear-recurrence",
+          "task": "Try subtracting n+1 from f(n). Compare the resulting recurrence with the one obtained by eliminating f(n−2) in the original equation."
+        },
+        "carelessness": {
+          "label": "Matching 2018 to the correct initial term",
+          "card": "periodic-sequences",
+          "task": "Write 2018 as six times an integer plus a remainder. Check your indexing on n=8 before jumping to 2018."
+        },
+        "timing": {
+          "label": "Getting past the first few terms efficiently",
+          "card": null,
+          "task": "Rebuild the six-step jump without listing more than eight terms. Use it to find f(62) before retrying the original index."
+        },
+        "connect": {
+          "label": "I understood the steps but could not connect them.",
+          "task": "Prove the six-step jump, choose a base index with the same remainder as 2018, and write the number of jumps between them."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Apply your rule to the first eight terms and find the first equality that still needs proof before you can jump to 2018."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    },
+  },
+  "1999-aime-7": {
+    practiceCard: "complementary-counting",
+    insight: "Count the multiples of one label, then decide whether that count brings the switch back to A.",
+    check: "Separate products with zero factors of two from products with exactly one.",
+    diagnostic: {
+      "question": "Where did the switch count become difficult?",
+      "choices": {
+        "concept": {
+          "label": "Counting how often one switch advances",
+          "card": "number-of-divisors",
+          "task": "Fix the exponents at (8,9,7). List the six labels that advance this switch, then generalize the three independent choices."
+        },
+        "starting": {
+          "label": "Recognizing a return to position A",
+          "card": "modular-basics",
+          "task": "Trace one switch for eight advances. Mark exactly when it returns to A before considering any labels."
+        },
+        "recognition": {
+          "label": "Choosing which products to count",
+          "card": "complementary-counting",
+          "task": "Write the conditions for a product to have fewer than two factors of two. Compare counting those cases with enumerating all successful products."
+        },
+        "carelessness": {
+          "label": "Avoiding overlaps in the parity cases",
+          "card": "complementary-counting",
+          "task": "Make separate rows for zero and one factor of two. Check which row contains (2,3,5) and which contains (2,2,5)."
+        },
+        "timing": {
+          "label": "Counting without simulating every switch",
+          "card": null,
+          "task": "Redo just the failing cases on triples from 1 through 6, then extend your count to 10."
+        },
+        "connect": {
+          "label": "I understood the steps but could not connect them.",
+          "task": "Start with one label. Translate its number of multiples into a product, then explain why divisibility of that product by four answers the switch question."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Run your method on labels with exponents from zero through two. Track one switch by hand and compare its final position with your prediction."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    },
+  },
   "2019-amc-8-1": {
     insight: "Buy as many whole sandwiches as the budget allows, then use the leftover money for drinks.",
     practiceCard: "floor-basics",
@@ -134,6 +272,47 @@ window.MATH_REVIEW_GUIDANCE = {
     check: "Test the parity and the power cycle together, then check both endpoints of the resulting progression."
   },
   "2018-amc-10b-17": {
+    diagnostic: {
+      "question": "Which part of the octagon argument would you like to work on?",
+      "choices": {
+        "concept": {
+          "label": "Why the corner triangles are congruent",
+          "card": "triangle-congruence",
+          "task": "Mark the right angle, hypotenuse and one equal leg in the two bottom corners. State the congruence test before doing any algebra."
+        },
+        "starting": {
+          "label": "Spotting the useful right triangle",
+          "card": "pythagorean-theorem",
+          "task": "Hide the solution and mark just one corner cut off by a slanted side. Label its legs using the side lengths of the rectangle."
+        },
+        "recognition": {
+          "label": "Choosing between coordinates and corner triangles",
+          "card": null,
+          "task": "Sketch both setups. In each, circle the first equation that uses the equal side lengths. Continue with the setup that has fewer unknowns."
+        },
+        "carelessness": {
+          "label": "Checking the equation for the side length",
+          "card": "quadratic-formula",
+          "task": "Substitute your candidate into the unsquared leg-length diagram and check that both setbacks are positive."
+        },
+        "timing": {
+          "label": "Getting from the diagram to an equation efficiently",
+          "card": null,
+          "task": "Redraw a single corner from memory. Time just the setup, then compare your equation with the solution."
+        },
+        "connect": {
+          "label": "I understood the steps but could not connect them.",
+          "task": "Write the equalities that force matching setbacks across the rectangle. Use those equalities to label the legs in a single Pythagorean equation."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Reconstruct your diagram up to the last length you can justify. If you used coordinates, write one side length as a distance between your chosen points."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    },
     insight: "The equal octagon sides and equal bottom setbacks force all four corner right triangles to have matching legs.",
     practiceCard: "pythagorean-theorem",
     steps: [

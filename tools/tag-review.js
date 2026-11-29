@@ -23,7 +23,7 @@ window.MATH_PROBLEM_DB.filter(p => p.ref.startsWith(paper + ", Problem ")).forEa
   console.log("STATEMENT:", st ? st : "(none)");
   console.log("STRATEGY:", p.strategy);
   const show = ids => ids.map(c => `${c} -> ${HOMES[c] === undefined ? "?" : HOMES[c]}`).join("; ");
-  console.log("CARDS:", show(p.formulas || []));
-  if (p.trick) { console.log("TRICK:", p.trick); console.log("TRICK CARDS:", show(p.trickFormulas || [])); }
+  console.log("CARDS:", show(p.cards || []));
+  if (p.alternateStrategy) { console.log("TRICK:", p.alternateStrategy); console.log("TRICK CARDS:", show(p.alternateCards || [])); }
   if (p.tree) console.log("TREE:", p.tree.map(t => `${t} (${NAME[t] || "MISSING"})`).join("; "));
 });

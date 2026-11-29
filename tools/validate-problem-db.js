@@ -1,6 +1,6 @@
 // Validate js/data/problems/problem-db.js. Run from repo root with jsc:
 //   jsc tools/validate-problem-db.js
-// Checks: every `formulas` id is a real card; every `types` id is a real topic;
+// Checks: every `cards` id is a real card; every `types` id is a real topic;
 // `d` (if present) in [1,10]; `ref` is AoPS-URL parseable; no duplicate refs.
 var window = {};
 var SECTIONS = [];
@@ -33,35 +33,28 @@ DB.forEach(function (e, i) {
   if (seen[e.ref]) errors.push(at + ": duplicate ref"); seen[e.ref] = 1;
   // A problem no card honestly fits keeps an empty list: it is reported below, never forced
   // onto a card. Only a missing list is a mistake.
-  if (!e.formulas) errors.push(at + ": no formulas array");
-  else if (!e.formulas.length) untagged.push(e.ref);
-  (e.formulas || []).forEach(function (f) { if (!CARDS[f]) errors.push(at + ": unknown formula id '" + f + "'"); });
+  for (const old of ["formulas","main","trick","trickFormulas"]) if (Object.hasOwn(e,old)) errors.push(at + ": obsolete field " + old);
+  if (!e.cards) errors.push(at + ": no cards array");
+  else if (!e.cards.length) untagged.push(e.ref);
+  (e.cards || []).forEach(function (f) { if (!CARDS[f]) errors.push(at + ": unknown formula id '" + f + "'"); });
   // The trick route is optional, but a half-filled one is always a mistake: prose with no
   // cards leaves the idea untagged, and cards with no prose put a problem on a card page
   // with nothing explaining why it is there.
-  (e.trickFormulas || []).forEach(function (f) { if (!CARDS[f]) errors.push(at + ": unknown trickFormulas id '" + f + "'"); });
-  if (e.trick && !(e.trickFormulas || []).length) errors.push(at + ": trick prose with no trickFormulas");
-  if ((e.trickFormulas || []).length && !e.trick) errors.push(at + ": trickFormulas with no trick prose");
+  (e.alternateCards || []).forEach(function (f) { if (!CARDS[f]) errors.push(at + ": unknown alternateCards id '" + f + "'"); });
+  if (e.alternateStrategy && !(e.alternateCards || []).length) errors.push(at + ": alternate strategy with no alternateCards");
+  if ((e.alternateCards || []).length && !e.alternateStrategy) errors.push(at + ": alternateCards with no alternate strategy");
   // The trick is the second good route, printed on the problem page as its own paragraph.
-  if (e.trick && !/^Alternatively, /.test(e.trick)) errors.push(at + ": trick prose must open with 'Alternatively, '");
-  (e.trickFormulas || []).forEach(function (f) {
-    if ((e.formulas || []).indexOf(f) >= 0) errors.push(at + ": '" + f + "' is in both formulas and trickFormulas");
-  });
+  if (e.alternateStrategy && !/^Alternatively, /.test(e.alternateStrategy)) errors.push(at + ": alternate strategy must open with 'Alternatively, '");
   (e.types || []).forEach(function (t) { if (!TOPICS[t]) errors.push(at + ": unknown type id '" + t + "'"); });
   // Hints are revealed one at a time before the strategy: one to three short strings.
   if (e.hints != null) {
     if (!Array.isArray(e.hints) || !e.hints.length || e.hints.length > 3) errors.push(at + ": hints must be an array of one to three strings");
     else e.hints.forEach(function (h, k) { if (typeof h !== "string" || !h.trim()) errors.push(at + ": hint " + (k + 1) + " is empty or not a string"); });
   }
-  // `main` accepts one card id or a list of distinct ids from the problem's tagged cards.
-  if (e.main != null) {
-    const mainCards = Array.isArray(e.main) ? e.main : [e.main];
-    if (new Set(mainCards).size !== mainCards.length) errors.push(at + ": duplicate main cards");
-    for (const id of mainCards) {
-      if (typeof id !== "string" || !Object.hasOwn(CARDS, id)) errors.push(at + ": main '" + id + "' is not a card");
-      else if (!(e.formulas || []).includes(id) && !(e.trickFormulas || []).includes(id))
-        errors.push(at + ": main '" + id + "' is not one of the problem's own tagged cards");
-    }
+  for (const [field, route] of [["mainCards","cards"], ["alternateMainCards","alternateCards"]]) {
+    const main = e[field] || [];
+    if (!Array.isArray(main) || new Set(main).size !== main.length) errors.push(at + ": invalid " + field);
+    else for (const id of main) if (!(e[route] || []).includes(id)) errors.push(at + ": " + id + " missing from " + route);
   }
   if (e.d != null && (typeof e.d !== "number" || e.d < 1 || e.d > 10)) errors.push(at + ": d out of range");
   // The subject chip (2.5a) is derived from the tagged cards; an entry may override it with
@@ -71,14 +64,14 @@ DB.forEach(function (e, i) {
     if (!Array.isArray(e.subjects) || !e.subjects.length) errors.push(at + ": subjects must be a non-empty array");
     else {
       e.subjects.forEach(function (sj) { if (!SUBJECTS[sj]) errors.push(at + ": unknown subject '" + sj + "'"); });
-      (e.formulas || []).forEach(function (f) {
+      (e.cards || []).forEach(function (f) {
         if (SUBJ[f] && e.subjects.indexOf(SUBJ[f]) < 0) errors.push(at + ": subjects omit '" + SUBJ[f] + "', the subject of its tag '" + f + "'");
       });
     }
   }
 });
 var withSubject = DB.filter(function (e) {
-  return (e.subjects && e.subjects.length) || (e.formulas || []).some(function (f) { return SUBJ[f]; }) || /HMMT .*(Algebra|Geometry|Combinatorics|Number Theory)/.test(e.ref);
+  return (e.subjects && e.subjects.length) || (e.cards || []).some(function (f) { return SUBJ[f]; }) || /HMMT .*(Algebra|Geometry|Combinatorics|Number Theory)/.test(e.ref);
 }).length;
 print("subject chips: " + withSubject + " of " + DB.length + " problems (the rest wait for tags)");
 // Every [[card-id]] cross-link in a write-up must resolve, or a renamed card leaves a
@@ -107,7 +100,7 @@ print("card cross-links: " + linkCount + " | dangling: " + (linkErrors.length ? 
 // page, so it is checked here. Control characters are the tell.
 var latexErrors = [];
 DB.forEach(function (e) {
-  [["strategy", e.strategy], ["trick", e.trick]].concat((e.hints || []).map(function (h, k) { return ["hint " + (k + 1), h]; })).forEach(function (pair) {
+  [["strategy", e.strategy], ["trick", e.alternateStrategy]].concat((e.hints || []).map(function (h, k) { return ["hint " + (k + 1), h]; })).forEach(function (pair) {
   var field = pair[0], text = pair[1];
   if (!text) return;
   if (/[\x00-\x08\x0b\x0c\x0e-\x1f]/.test(text)) {
@@ -133,18 +126,18 @@ DB.forEach(function (e) {
 });
 if (latexErrors.length) { errors = errors.concat(latexErrors); }
 
-var withTrick = DB.filter(function (e) { return e.trick; }).length;
+var withTrick = DB.filter(function (e) { return e.alternateStrategy; }).length;
 // How complete the Pattern -> Method -> Formula chain is. Reported, never an error: an
 // incomplete chain is shown honestly on the page rather than filled with a forced guess.
 var chain = { pattern: 0, method: 0, formula: 0, all: 0 }, withHints = 0, withMain = 0, wantMain = 0;
 DB.forEach(function (e) {
   var has = {};
-  (e.formulas || []).forEach(function (f) { if (KIND[f]) has[KIND[f]] = 1; });
+  (e.cards || []).forEach(function (f) { if (KIND[f]) has[KIND[f]] = 1; });
   ["pattern", "method", "formula"].forEach(function (k) { if (has[k]) chain[k]++; });
   if (has.pattern && has.method && has.formula) chain.all++;
   if (e.hints && e.hints.length) withHints++;
-  if (Array.isArray(e.main) ? e.main.length : e.main) withMain++;
-  else if ((e.formulas || []).length + (e.trickFormulas || []).length >= 4) wantMain++;
+  if (Array.isArray(e.mainCards) ? e.mainCards.length : e.mainCards) withMain++;
+  else if ((e.cards || []).length + (e.alternateCards || []).length >= 4) wantMain++;
 });
 print("chain: pattern " + chain.pattern + " | method " + chain.method + " | formula " + chain.formula + " | complete " + chain.all +
   " of " + DB.length + " | hints " + withHints + " | main " + withMain + " (warning: " + wantMain + " problems with 4+ cards and no main)");

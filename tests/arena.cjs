@@ -269,7 +269,7 @@ async function checkHistory() {
   assert.equal(firstTryOnly.length,0,'an obsolete label on a first-try solve is ignored');
   const candidate = (item,outcome = 'incorrect',daysAgo = 0,mistakes) =>
     ({kind:'problem',source:'arena',item,outcome,at:nowForStudy - daysAgo * day,mistakes});
-  const lookup = id => ({tree:[id], formulas:id.startsWith('shared-') ? ['shared-card'] : []});
+  const lookup = id => ({tree:[id], cards:id.startsWith('shared-') ? ['shared-card'] : []});
   const fresh = [candidate('new-a'),candidate('new-b'),candidate('new-c'),candidate('new-d')];
   assert.deepEqual(A.studyRecommendations([...fresh,candidate('old','incorrect',80)],lookup,nowForStudy).map(row => row.id),
     fresh.map(event => event.item), 'the ranked list includes all current recommendations');
@@ -279,7 +279,7 @@ async function checkHistory() {
     'a first retry can surface a topic and a relevant card');
   const firstSkip = {...candidate('new-skip','unanswered'),source:'practice',session:'set-1'};
   const unfinished = Array.from({length:30}, (_,i) => ({...firstSkip,item:'blank-'+i}));
-  const sameTopic = () => ({tree:['shared-topic'], formulas:['shared-card']});
+  const sameTopic = () => ({tree:['shared-topic'], cards:['shared-card']});
   assert.deepEqual(A.studyRecommendations(unfinished,sameTopic,nowForStudy),[]);
   const submitted = {...firstSkip,outcome:'incorrect'};
   assert.equal(A.studyEvidence(submitted),0.05);
@@ -311,7 +311,7 @@ async function checkHistory() {
   assert.deepEqual(weighted.map(row => row.kind),['topic','topic','card'],'a common supporting card ranks below the missed topics');
   assert(weighted[2].recentMisses < weighted[0].recentMisses / 2,'its evidence is scaled by its weight');
   A.setCardWeight(id => id === 'support' ? 0.5 : 1);
-  const severalMain = A.studyTargets({tree:[],mainCards:['primary-a','primary-b'],formulas:['primary-a','support']});
+  const severalMain = A.studyTargets({tree:[],mainCards:['primary-a','primary-b'],cards:['primary-a','support']});
   assert.deepEqual(severalMain, [
     {kind:'card',id:'primary-a',weight:1},
     {kind:'card',id:'primary-b',weight:1},

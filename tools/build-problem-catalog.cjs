@@ -60,25 +60,25 @@ const rows = db.map((entry, i) => {
   const source = intern(links, linkIds, [urlLabel === "AoPS" && url === fallback ? true : url, officialSolution || (aopsSolution ? true : null),
     archive?.solKind || null, !!archive?.mirror, aopsSolution, urlLabel]);
   const rating = window.MATH_PROBLEM_RATINGS.ratings[slug];
-  for (const id of new Set([...(entry.formulas || []), ...(entry.trickFormulas || [])])) append(byCard, id, i);
+  for (const id of new Set([...(entry.cards || []), ...(entry.alternateCards || [])])) append(byCard, id, i);
   const topics = new Set();
   for (const id of entry.tree || []) {
     for (let parent = id; parent && !topics.has(parent); parent = parents.get(parent)) topics.add(parent);
   }
   for (const id of topics) append(byTopic, id, i);
   const hints = (entry.hints || []).filter(hint => typeof hint === 'string' && hint.trim());
-  if (entry.strategy || entry.trick || hints.length) {
+  if (entry.strategy || entry.alternateStrategy || hints.length) {
     const group = Math.floor(year / 10) * 10;
     if (!prose.has(group)) prose.set(group, {});
-    prose.get(group)[slug] = [entry.strategy || '', entry.trick || '', hints];
+    prose.get(group)[slug] = [entry.strategy || '', entry.alternateStrategy || '', hints];
   }
   const ratingSource = rating?.source ?? null;
   if (!sourcesOfRating.includes(ratingSource)) sourcesOfRating.push(ratingSource);
-  const optional = [tagSet(entry.trickFormulas), entry.offtree || 0, entry.main || 0,
-    tagSet(entry.types), tagSet(entry.subjects)];
+  const optional = [tagSet(entry.alternateCards), entry.offtree || 0, entry.mainCards || 0,
+    tagSet(entry.types), tagSet(entry.subjects), tagSet(entry.alternateMainCards)];
   while (optional.length && !optional.at(-1)) optional.pop();
   return [paper, num, source, rating?.elo ?? null, sourcesOfRating.indexOf(ratingSource),
-    tagSet(entry.formulas), tagSet(entry.tree), entry.strategy ? 1 : 0, ...optional];
+    tagSet(entry.cards), tagSet(entry.tree), entry.strategy ? 1 : 0, ...optional];
 });
 const compare = new Intl.Collator('en-US').compare;
 function byNewest(a, b) {

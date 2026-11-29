@@ -1,0 +1,30 @@
+{
+  "2018-amc-10b-17": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The equal bottom setbacks and equal sloping sides force equal vertical legs. Applying the same argument at the top gives legs (8-s)/2 and (6-s)/2, hence s²+14s-50=0. Its positive root gives 7."
+  },
+  "1999-aime-7": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For exponents x,y,z there are (10-x)(10-y)(10-z) advances. Products with zero or one factor of two number 125+225. The remaining 650 switches return to A."
+  },
+  "2018-amc-10b-20": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Subtract n+1 from the recurrence. The resulting sequence repeats the ordered pair (-1,-2) after six terms. Restoring the shift gives f(2018)=2017. Checked on both appearances."
+  },
+  "2021-fall-amc-12a-25": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Fix the three ordered offsets from the first residue. The sum condition determines the first residue uniquely since gcd(4,m)=1. The resulting falling product has linear coefficient 11."
+  }
+}

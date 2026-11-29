@@ -5,7 +5,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),path
 const base=process.env.COMPMATH_URL||'http://localhost:8765',root=path.join(__dirname,'..');
 global.window={};require(path.join(root,'js/data/problems/problem-db.js'));require('../js/data/problems/difficulty-ratings.js');
 const slug=ref=>ref.toLowerCase().replace(/,?\s*problem\s+/,'-').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
-const cites=new Map(window.MATH_PROBLEM_DB.map(p=>[slug(p.ref),{cards:new Set([...(p.formulas||[]),...(p.trickFormulas||[])]),strategy:p.strategy,ref:p.ref}]));
+const cites=new Map(window.MATH_PROBLEM_DB.map(p=>[slug(p.ref),{cards:new Set([...(p.cards||[]),...(p.alternateCards||[])]),strategy:p.strategy,ref:p.ref}]));
 (async()=>{const browser=await chromium.launch({executablePath:process.env.CHROME||undefined,args:['--no-sandbox']});try{
 for(const theme of ['light','dark'])for(const width of [1280,375]){
  const page=await browser.newPage({viewport:{width,height:900}}),errors=[];page.on('pageerror',e=>errors.push(e.message));page.setDefaultTimeout(15000);

@@ -11,6 +11,19 @@
 
 ## Current state (updated 2026-11-28)
 
+**Problem diagnostics audit paused at the owner's request.** Resume from branch `codex/bmt-audit-2020` if its checkpoint PR is still open. Four distinct problems have independently checked solutions, reviewed card roles, and reviewed follow-up questions. Open these archive problems in Practice or Arena review and expand **Mark your mistake** after an incorrect answer.
+
+| Subject | Review example |
+| --- | --- |
+| Algebra | 2018 AMC 10B #20, also 2018 AMC 12B #18 |
+| Geometry | 2018 AMC 10B #17 |
+| Number theory | 1999 AIME #7 |
+| Combinatorics | 2021 Fall AMC 12A #25 |
+
+The reviewed identities and derivations are in [the diagnostic review register](tools/data/diagnostic-reviews.json). All catalog entries use the new card field names. Only the four problems above have all three review flags in this register. This checkpoint changed no problem ratings.
+
+**When the owner resumes the audit**, first check the outstanding key questions in `QUESTIONS.md` and the pilot activities in Practice and Arena. For example, select a missing concept, then switch to a different approach and check that the suggested exercise changes. Review the pilot for mathematical specificity before expanding. Start with provisional ratings around 2000 and above in the unfinished BMT, PUMaC and SMT papers, then revisit AMC and AIME. Solve independently, compare with the [rating anchors](DIFFICULTY-RATINGS.md), and record evidence for each rating change. Check duplicate appearances together. Student-performance calibration and evidence that the activities improve learning are still pending.
+
 The audit goal covers all indexed BMT, PUMaC, and SMT papers. Solve each problem and compare its shortest verified route with the existing Elo estimate. Record the derivation and review the statement, answer, cards, and topics before marking a paper complete.
 
 Past-paper mocks now use the archived time limits, including separate countdowns for timed pairs and early submission for a pair or the whole mock. The 2025 BMT Algebra #6 key uses an exponent of π on 10. [Mock timing and sources](MOCK-CONTESTS.md#archived-paper-limits)

@@ -12,7 +12,7 @@ const problems = [
   { ref:'2024 AMC 12B, Problem 2', identity:'10B', strategy:'rewritten', tree:['geo.old.parallel'] },
   { ref:'2021 Spring AMC 10A, Problem 1', strategy:'shared', tree:['geo.old.parallel'] },
   { ref:'2021 Fall AMC 12A, Problem 1', strategy:'shared', tree:['geo.old.parallel'] },
-  { ref:'2024 AIME I, Problem 3', formulas:['parallel'], tree:['geo.circ.sim'] },
+  { ref:'2024 AIME I, Problem 3', cards:['parallel'], tree:['geo.circ.sim'] },
   { ref:'2024 AIME I, Problem 4', tree:['geo.old.parallel'], voided:true },
   { ref:'2024 AIME I, Problem 5', tree:['geo.old.parallel'], noAnswer:true }
 ];

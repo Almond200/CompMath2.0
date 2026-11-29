@@ -26,8 +26,8 @@ const output = [], log = console.log;
 try {
   console.log = line => output.push(line);
   report(tree, [
-    { ref: 'covered', tree: ['cp.old.topic.leaf'], formulas: ['new-home'] },
-    { ref: 'uncovered', tree: ['cp.old.topic.leaf'], formulas: ['old-home'] }
+    { ref: 'covered', tree: ['cp.old.topic.leaf'], cards: ['new-home'] },
+    { ref: 'uncovered', tree: ['cp.old.topic.leaf'], cards: ['old-home'] }
   ], { 'new-home': 'cp.new', 'old-home': 'cp.old' }, []);
 } finally { console.log = log; }
 assert(!output.some(line => line.startsWith('   covered:')));

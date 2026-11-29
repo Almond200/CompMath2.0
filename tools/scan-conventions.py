@@ -370,7 +370,7 @@ if missing_dia:
 print("\n-- shared AMC 10/12 problems --")
 import json as _json
 _db = io.open("js/data/problems/problem-db.js", encoding="utf-8").read()
-_ent = re.findall(r'\{ ref: "([^"]+)", formulas: \[([^\]]*)\], strategy: "((?:[^"\\\\]|\\\\.)*)"', _db)
+_ent = re.findall(r'\{ ref: "([^"]+)", cards: \[([^\]]*)\], strategy: "((?:[^"\\\\]|\\\\.)*)"', _db)
 _by = collections.defaultdict(list)
 for _r, _f, _s in _ent:
     # A problem with no written strategy (its page links the official solution) shares nothing.
@@ -496,7 +496,7 @@ for _id, _st in _conv.items():
     elif _st not in _STATES:
         _kind_err.append("%s: unknown conversion state %r" % (_id, _st))
 _ptags = collections.Counter()
-for _arr in re.findall(r"(?:trickFormulas|formulas): \[([^\]]*)\]", _db):
+for _arr in re.findall(r"(?:alternateCards|cards): \[([^\]]*)\]", _db):
     for _x in set(re.findall(r'"([a-z0-9-]+)"', _arr)):
         _ptags[_x] += 1
 _HEADS = {

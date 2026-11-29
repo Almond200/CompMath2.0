@@ -51,13 +51,13 @@ def load_db():
     out = []
     for line in src.split("\n"):
         rm = re.search(r'ref:\s*"([^"]+)"', line)
-        fm = re.search(r'formulas:\s*\[([^\]]*)\]', line)
+        fm = re.search(r'cards:\s*\[([^\]]*)\]', line)
         if not (rm and fm):
             continue
         sm = re.search(r'strategy:\s*"((?:[^"\\]|\\.)*)"', line)
         strat = sm.group(1) if sm else ""
         strat = strat.replace('\\"', '"').replace("\\\\", "\\")
-        out.append({"ref": rm.group(1), "formulas": re.findall(r'"([\w-]+)"', fm.group(1)),
+        out.append({"ref": rm.group(1), "cards": re.findall(r'"([\w-]+)"', fm.group(1)),
                     "strategy": strat})
     return out
 
@@ -146,7 +146,7 @@ def main():
         words = {w for w in words if w}
         if not p["strategy"]:
             missing_strategy.append(p["ref"]); continue
-        for cid in p["formulas"]:
+        for cid in p["cards"]:
             c = cards.get(cid)
             if not c:
                 unknown.append((p["ref"], cid)); continue
@@ -166,7 +166,7 @@ def main():
                 flagged.append((p["ref"], cid, c["name"], why))
 
     print("problems checked: %d   tags checked: %d"
-          % (len(db), sum(len(p["formulas"]) for p in db)))
+          % (len(db), sum(len(p["cards"]) for p in db)))
     if unknown:
         print("\nTAGS POINTING AT NO CARD (%d):" % len(unknown))
         for ref, cid in unknown: print("   %-30s %s" % (ref, cid))
