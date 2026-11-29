@@ -170,5 +170,51 @@
       "elo": 2200,
       "reason": "2600 to 2200. The forced transitions resemble the short modular cycles in 2018 PUMaC B Number Theory #2 (2000). Separating the placement of the zeros from the relative order of the other entries adds one counting step."
     }
+  },
+  "2020-bmt-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The perpendicular bisector plane of a length-6 edge splits the solid into two pyramids with common base of sides 4, 4 and 6. Their heights sum to 6, giving V=6√7 and V²=252. Independently, the enclosing box has squared side lengths 18, 18 and 7, and the tetrahedron occupies one third of it.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2020/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2440,
+      "elo": 2200,
+      "reason": "2440 to 2200. The 1600-rated 2018 PUMaC B Geometry #2 anchor uses a section through a given axis. Here the solver must find the perpendicular bisector plane and recognize its triangle as a common base. After that single construction, the two pyramid heights add to a known edge."
+    }
+  },
+  "2019-pumac-division-a-geometry-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With B=(−3,0) and C=(3,0), PB²−PC² equals 12 times the horizontal coordinate of P. It is −16 at both X and A. The median length gives AB²+AC²=512, hence c=248 and b=264. Both official solutions independently equate powers and use the median identity, obtaining 1288.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2019Geometry_A-SOLS.pdf",
+      "https://pumac.princeton.edu/s/2019Geometry_B-SOLS.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1950,
+      "elo": 1950,
+      "reason": "Keep 1950 on both papers. As in the 2000-rated 2018 AMC 10B #16 anchor, one structural observation removes the extraneous unknowns. Center the coordinates at F and notice that the difference of squared distances to B and C depends only on the horizontal coordinate, which A and X share."
+    }
+  },
+  "2019-smt-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The altitude foot H splits BC into 5 and 9 and gives AH=12. Intersecting chords give HD=15/4. The two triangles on DE have perpendicular heights 5 and 9 even though H lies on the extension of DE. Their combined area is 14(12+15/4)/2=441/4, agreeing with Stanford.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2019/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2150,
+      "reason": "2300 to 2150. The 2000-rated 2018 AMC 10B #17 anchor extracts lengths from right triangles. Here the 5–12–13 and 9–12–15 triangles give the chord segments immediately. One intersecting-chords equation locates D, and a common base DE gives the area without computing BD or CD."
+    }
   }
 }
