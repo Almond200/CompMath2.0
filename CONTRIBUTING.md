@@ -138,36 +138,17 @@ Each item here is something that has actually gone wrong, not a hypothetical.
 
 ## Tagging a problem in the database
 
-An entry is `{ ref, formulas, strategy }`, optionally carrying `trick` and `trickFormulas` too, and `tree` (its one to three topic-tree nodes, CONVENTIONS §15) once the tagging pass has filed it —
-no problem statement (the statements of AMC and AIME problems come from `tools/fetch-live-statements.py` into `js/data/problems/statements/`, with the MAA credit line the problem page prints under each). The `formulas` list is a claim about **how the
+An entry is `{ ref, cards, strategy }`, optionally carrying `alternateStrategy` and `alternateCards` too, and `tree` (its one to three topic-tree nodes, CONVENTIONS §15) once the tagging pass has filed it —
+no problem statement (the statements of AMC and AIME problems come from `tools/fetch-live-statements.py` into `js/data/problems/statements/`, with the MAA credit line the problem page prints under each). The `cards` list is a claim about **how the
 problem is best solved**, so it has to be earned.
 
-### Formulas and Strategies, or a Trick
+### Cards, solution routes and follow-up questions
 
-`formulas` holds the most basic tools needed to solve the problem *the appropriate way*. That is
-not the theoretical minimum. Nearly every geometry problem reduces to similar triangles, the
-Pythagorean theorem and some trig, and tagging it that way tells a reader nothing about how to
-attack it. Tag the route a good solver would actually take under time.
+Use `cards` for the substantive tools in the primary solution and `mainCards` for the ideas that drive it. Several ideas may be central at different stages. Pair a second solution in `alternateStrategy` with its own `alternateCards` and optional `alternateMainCards`. Both main-card fields are lists of distinct IDs from the corresponding route. Cards on either route link to the practice problem.
 
-`trick` holds a shortcut: a second route, faster than the tagged one, that leans on something a
-solver would not normally reach for. Most problems have none, and the section only appears when
-one is recorded. It is written after `strategy` in the entry, and its cards go in
-`trickFormulas`. Both halves are required together — the validator rejects prose without cards
-and cards without prose, since a card with no prose puts a problem on a card page with nothing
-explaining why it is there.
+After solving, identify a decision where a student's account changes the next learning activity. Author the optional question and concrete exercises in `js/data/problems/review-guidance.js`. For example, recognizing when to draw a right triangle calls for a different exercise from solving the quadratic after the diagram is complete. Provide a way to report a different route and a way to decline the suggested explanations. An unselected answer supplies no evidence of mastery. Feedback informs study recommendations independently of Elo. Practice contributes to Arena according to the student's settings.
 
-**The dividing line is feasibility, not obscurity.** If the problem cannot reasonably be solved
-without a particular result, that result is a *formula*, however obscure: Pell's equation,
-Lucas' theorem and the roots-of-unity filter are formulas on the problems that need them. A
-result is a *trick* only when a standard route exists and the result merely beats it. So the
-test is not "is this famous?" but "could a solver get there without it?" — British Flag on
-2021 I #6 is a trick because the coordinate bash works; Burnside on 1993 #8 is a trick because
-constructing and repairing the overcount works.
-
-A card tagged only in `trickFormulas` still lists the problem among its practice problems, and
-the row is not marked out in any way. That is deliberate: the obscure cards are the ones a main
-route never reaches for, so tricks are the only way many of them acquire a worked use, and the
-problem's own page is where the trick route is labelled.
+Check the answer, tags and guidance for duplicate appearances. Record the derivation and each completed review in `tools/data/diagnostic-reviews.json`. Rebuild with `node tools/build-problem-catalog.cjs` after changing problem data, then run `node tests/problem-catalog.cjs` and `./tools/gates.sh`.
 
 ### The rule, in order
 
@@ -410,7 +391,7 @@ and the description gives the doubled form $2PA^2 + PG^2 = PB^2 + PC^2 + PD^2$.
 
 **No retag followed, and the original note was wrong about why.** It claimed 2021 I #6 "could
 reasonably be tagged to this card instead of to `coordinate-bash`". Reading the entry, the problem
-already carries `british-flag-theorem` in `trickFormulas`, with trick prose that derives exactly
+already carries `british-flag-theorem` in `alternateCards`, with trick prose that derives exactly
 this box form. That is the correct classification under the rule in CONVENTIONS &sect;11 — the
 dividing line is feasibility, and coordinate-bashing it is entirely feasible, so British Flag is a
 shortcut over a standard route rather than a required tool. The real gap was that the card did not

@@ -67,7 +67,7 @@ $JSC tools/validate-problem-db.js
 - One fact, one home.
 - Every number is checked by computation.
 - Every card, new ones included, has at least two practice problems (linked contest problems, else exercises in `extra-problems.js`); `gates.sh` fails otherwise. A new card follows the checklist in CONVENTIONS ("New cards are registered").
-- A "tag" on a problem is a formula, method or pattern card it cites (`formulas`, `trickFormulas`).
+- A "tag" on a problem is a formula, method or pattern card it cites (`cards`, `alternateCards`).
 - Rebuild the search index once at the end of a step, not after each small card edit (owner, 2026-10-25).
 - Be critical, not passive (owner, 2026-11-07): when tagging or filing a problem, look for errors and say so. If no card or tree node really fits, or a strategy, tag, card or node is wrong, record it (fix it, or add a `QUESTIONS.md` row) instead of settling for the best-fitting tag.
 - Tag a card only where the problem's route really uses it (never to give a new card a problem); a tag on a shared AMC 10/12 problem goes on both twins.

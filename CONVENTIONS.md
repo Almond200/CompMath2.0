@@ -49,7 +49,7 @@ problem never teaches a theorem.
 
 **Re-sorting a card between kinds.** Moving a card to another kind (a formula-like pattern to Formulas, a pattern that is really one move to Methods) moves its object between data files and keeps its id, so links, lists, problems and stars follow it. A card that is both a fact and a move is split into a formula card and a method card that `uses` it, the method keeping the old id (Inclusion-Exclusion: the formula `inclusion-exclusion` and the method `pie`). Merging two cards keeps the stronger id, carries over the other's keywords and examples, retags its problems, and rewrites every list and link to the kept id. The dropped id goes into `MERGED_IDS` in `js/app.js`, so its old address still opens the kept card (Symmetric Substitution into Rewriting in Elementary Symmetric Polynomials, 2026-10-04). A card that names a category rather than one move (Auxiliary Lines, The 3D Playbook) is not a card: its content becomes the group's blurb and its moves become their own cards. After any re-sort, run `check-lists.py` (route completeness), rebuild the search index, and check the eval still holds.
 
-A problem may record `main`: one tagged card ID, or a list of distinct tagged card IDs when the solution needs more than one central idea (2018 PUMaC Algebra A #7 marks both generating functions and Legendre's formula). Mark each central idea of the solution; supporting formulas stay in the ordinary route tags. `tools/validate-problem-db.js` checks it, and each main card gets full weight in study recommendations (Codex PR #484). The description of a method or pattern must not repeat its box: the box says when and what, the description says what the move or shape is and why it exists.
+Each route may mark several central ideas. List distinct card IDs in `mainCards` for the primary route or `alternateMainCards` for the alternate. Each ID must also appear in that route’s card list. Other substantive cards support the solution. The description of a method or pattern must not repeat its box: the box says when and what, the description says what the move or shape is and why it exists.
 
 **Groups.** Each subject is divided into groups: topics for Formulas (the subsections), method
 groups and pattern families for Methods and Patterns (`groups` in `patterns.js`). Every group has
@@ -372,7 +372,7 @@ window.MATH_EXAMPLES["your-card-id"] = { q: String.raw`...`, s: String.raw`...` 
 
 **Every card has at least two practice problems, and a new card has them before it is committed.** `node tools/practice-gaps.js --check` is a gate in `tools/gates.sh` and fails on any card under two (`--list` names them). A practice problem is either:
 
-- **a linked contest problem**: a problem in `problem-db.js` that cites the card in `formulas` or `trickFormulas`. The tag goes on only where the problem's written route really uses the card (§11), never to give a new card its problems; a tag on a shared AMC 10/12 problem goes on both twins (`node tools/add-tag.js <card> "<ref>"`). The strategy names the card at the step that uses it; or
+- **a linked contest problem**: a problem in `problem-db.js` that cites the card in `cards` or `alternateCards`. The tag goes on only where the problem's written route really uses the card (§11), never to give a new card its problems; a tag on a shared AMC 10/12 problem goes on both twins (`node tools/add-tag.js <card> "<ref>"`). The strategy names the card at the step that uses it; or
 - **a supplementary exercise** in `js/data/problems/extra-problems.js` (`MATH_PROBLEMS[id]`), used only when no real contest route uses the card. It asks its own question, never repeats the worked example (§3) or a neighbour's numbers, and every number in it is checked by computation.
 
 Search the whole archive for real routes first (`node tools/few-tags.js`, LIVE's concept hints, the card's keywords); exercises are the fallback, not the default.
@@ -705,18 +705,12 @@ are untouched.
 
 ## 11. Tagging a problem
 
-`{ ref, formulas, strategy }`, optionally `trick` and `trickFormulas`, and `tree` once the tagging pass has filed it (§15). The entry holds no statement. An AMC or AIME statement is fetched from LIVE by Po-Shen Loh into `js/data/problems/statements/<year>.js` by `tools/fetch-live-statements.py` (statements and answer choices only, never solutions or hints), keyed by the problem's slug, with its figures as SVG files under `js/data/problems/figures/`; Settings → Credits and attribution carries the shared MAA copyright, CC BY-NC-SA 4.0 license, LIVE/AoPS/PDF attribution and source links. Do not repeat credit paragraphs under statements or in previews. Preserve source metadata and credit headers in data files. Never import a solution. A statement is never added by hand, with one exception (owner, 2026-11-06): a paper so new that LIVE has not published it may be entered from another credited copy (the 2026 AMC 10A and 12A, from the Random Math wiki), with its answer key checked against a second published key and by computation, its source allowed for that paper alone in `check-statements.py` and `tests/answer-keys.cjs`, and LIVE's copy swapped in once it exists. For the owner-requested mixed-source mocks (2026-11-08), `mock-extras.js` separately supplies author-restated HMMT 2019 Geometry prompts and answer values verified against the official paper/solutions; no solution prose is imported. These are separately attributed in Settings, outside the MAA importer and license. Imported displays are unwrapped: LIVE cuts long equations by hand for a phone, and the importer joins a cut that only continues the line above (`unwrap_display` in `tools/fetch-live-statements.py`), keeping real systems, cases, and matrices. `tools/check-statements.py` is the gate: every key a known problem, every figure an SVG that exists, the credit header present.
+`{ ref, cards, strategy }`, optionally `alternateStrategy` and `alternateCards`, and `tree` once the tagging pass has filed it (§15). The entry holds no statement. An AMC or AIME statement is fetched from LIVE by Po-Shen Loh into `js/data/problems/statements/<year>.js` by `tools/fetch-live-statements.py` (statements and answer choices only, never solutions or hints), keyed by the problem's slug, with its figures as SVG files under `js/data/problems/figures/`; Settings → Credits and attribution carries the shared MAA copyright, CC BY-NC-SA 4.0 license, LIVE/AoPS/PDF attribution and source links. Do not repeat credit paragraphs under statements or in previews. Preserve source metadata and credit headers in data files. Never import a solution. A statement is never added by hand, with one exception (owner, 2026-11-06): a paper so new that LIVE has not published it may be entered from another credited copy (the 2026 AMC 10A and 12A, from the Random Math wiki), with its answer key checked against a second published key and by computation, its source allowed for that paper alone in `check-statements.py` and `tests/answer-keys.cjs`, and LIVE's copy swapped in once it exists. For the owner-requested mixed-source mocks (2026-11-08), `mock-extras.js` separately supplies author-restated HMMT 2019 Geometry prompts and answer values verified against the official paper/solutions; no solution prose is imported. These are separately attributed in Settings, outside the MAA importer and license. Imported displays are unwrapped: LIVE cuts long equations by hand for a phone, and the importer joins a cut that only continues the line above (`unwrap_display` in `tools/fetch-live-statements.py`), keeping real systems, cases, and matrices. `tools/check-statements.py` is the gate: every key a known problem, every figure an SVG that exists, the credit header present.
 
-- `formulas` = the basic tools for the **appropriate** route, not the theoretical minimum. Everything
-  reduces to similar triangles and Pythagoras; tagging that way tells a reader nothing.
-- `trick` = a shortcut over a feasible standard route. The dividing line is **feasibility, not
-  obscurity**: if the problem cannot reasonably be solved without a result, that result is a formula
-  however obscure it is.
-- Both trick fields are required together; the validator rejects prose without cards and cards
-  without prose.
-- **The trick is printed after the first solution's card box** and opens with "Alternatively, ..."
-  (the validator requires it). Give each route its own Pattern, Method and Formulas below the
-  corresponding write-up. Use the same order on problem pages, in Practice review and in Learn.
+- `cards` lists the substantive tools used in `strategy`. Mark the ideas that drive the solution in `mainCards`.
+- Record a second useful route with `alternateStrategy` and `alternateCards` together. Its prose opens with “Alternatively, ...”. Use `alternateMainCards` for its central ideas. A card may occur on both routes.
+- Write a short optional follow-up when the answer distinguishes actual mathematical bottlenecks and changes what a student can practice. Allow different approaches, difficulty connecting steps, and an unmatched response. Record verification in `tools/data/diagnostic-reviews.json` by canonical problem identity. See the Practice authoring workflow in CONTRIBUTING.md.
+
 - **Tag the specific card, not the fact under it.** A step that is exactly a chord at a known
   distance from the center cites Length of a Chord, not the Pythagorean Theorem; a cone's volume
   cites Prism, Pyramid, Cylinder, Cone Volumes, not Cone Surface Area; two triangles shown similar
@@ -739,7 +733,7 @@ are untouched.
   a shared angle and a right angle) cite Triangle Similarity Criteria; Similar Figures is cited
   only where lengths, areas or volumes are scaled by a known ratio. A strategy states its
   intermediate values, never "Carried through, the answer is". (2026-10-17)
-- **A problem no card honestly fits keeps `formulas: []`.** The validator reports it ("no card at all") instead of failing, the app still gives it a page that shows its chain as "Not classified yet", and `Special:Unclassified` lists it. Never tag a card a problem does not use to fill the gap (2011 AIME II #1 and 2013 AIME II #1 once carried Normalization, which neither uses).
+- **A problem no card honestly fits keeps `cards: []`.** The validator reports it ("no card at all") instead of failing, the app still gives it a page that shows its chain as "Not classified yet", and `Special:Unclassified` lists it. Never tag a card a problem does not use to fill the gap (2011 AIME II #1 and 2013 AIME II #1 once carried Normalization, which neither uses).
 - `strategy` is a double-quoted JS string: LaTeX backslashes doubled, no raw `"`, no raw `<`.
 - **AMC 10 and AMC 12 share problems, often a whole run of them.** In 2024, AMC 10B #1-5 are the
   same five problems as AMC 12B #1-5, word for word. A shared problem gets **the same cards and the
@@ -747,7 +741,7 @@ are untouched.
   strategy for the 10 than for the 12 would mean one of them is not the best route. Copy the entry
   and change only the `ref`.
 - Detect sharing by comparing the stored statements before writing, not after (`node tools/near-twins.js` lists AMC 12 problems whose statement nearly matches an AMC 10 one), and tag both with `node tools/add-tag.js`. `tools/scan-conventions.py`
-  gates on the consequence: two entries with identical strategy text must carry identical `formulas`.
+  gates on the consequence: two entries with identical strategy text must carry identical `cards`.
 
 ---
 

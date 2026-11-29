@@ -1,5 +1,7 @@
 # Changelog
 
+**Problem diagnostics checkpoint (2026-11-28).** Migrated primary and alternate solution card fields and checked four problems across four subjects. Follow-up choices can now select different study activities in Practice review and Arena. Topic ancestry follows the topic tree. The audit is paused. [Reviewed examples and resumption instructions](PLAN.md)
+
 **2026-11-29**
 
 - **Arena: second-try multiple-choice solves.** A multiple-choice question solved on the second try now earns a tenth of a win toward Arena Elo (placement and rated sets), down from half: after one wrong letter, a second guess is right often enough that the solve says little (owner). Typed-answer second tries keep half credit. Arena's placement and rules text say so; `tests/arena.cjs` checks that such a solve rates close to a miss.
