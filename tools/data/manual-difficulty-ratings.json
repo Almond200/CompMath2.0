@@ -6263,8 +6263,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): expected draws from the one-red state, with the drawer growing."
     ],
     "2019 SMT Discrete, Problem 5": [
-      2200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): S(k+1) = S(k) + 1 - 9t for t trailing nines."
+      1900,
+      "2200 to 1900. Like 2018 AMC 10B #16 (2000), a single identity removes the need to find the original integers. Counting the trailing nines gives that identity directly from addition by one. The remaining congruence has three feasible values."
     ],
     "2019 SMT Discrete, Problem 6": [
       2200,
@@ -6311,8 +6311,8 @@
       "2300 to 2150. The 2000-rated 2018 AMC 10B #17 anchor extracts lengths from right triangles. Here the 5–12–13 and 9–12–15 triangles give the chord segments immediately. One intersecting-chords equation locates D, and a common base DE gives the area without computing BD or CD."
     ],
     "2019 SMT Geometry, Problem 7": [
-      2600,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): ratios along the medians and the parallel."
+      2250,
+      "2600 to 2250. As in 2018 AMC 10B #17 (2000), the main work is locating hidden ratios. The centroid fixes GM/BC, then one parallel-line similarity puts E and F a quarter of the way from G to B and C. The area only needs a base and an altitude ratio, without lengths of DE and DF."
     ],
     "2019 SMT Geometry, Problem 8": [
       2700,
@@ -8531,8 +8531,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): a cubic through the three crossing points."
     ],
     "2019 SMT General, Problem 21": [
-      2300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): logarithms of the pools follow a linear recurrence."
+      1400,
+      "2300 to 1400. The 1200-rated 2019 AMC 8 #20 anchor requires tracking a condition while following a familiar rule. Here the extra step is translating a stated update into a constant factor of 32. One comparison of adjacent powers then establishes the first qualifying stage."
     ],
     "2019 SMT General, Problem 22": [
       2200,
@@ -24659,8 +24659,8 @@
       "Reviewed against the printed paper. Prune to the heavy subtrees. Every branching vertex forces another heavy leaf, and disjoint leaf subtrees attain the population bound."
     ],
     "2020 BMT Discrete Math, Problem 9": [
-      2630,
-      "Reviewed against the printed paper. The third iterate is an integer matrix and the fixed points form the quotient lattice of its difference from the identity. Its determinant is small."
+      2450,
+      "2630 to 2450. As in 2007 AIME I #9 (2400), several deductions must connect. Integer coefficients permit postponing the fractional parts, the third iterate must be compared with the original point, and reversible elimination gives the exact number of representatives in the unit square."
     ],
     "2020 BMT Discrete Math, Problem 10": [
       2770,
@@ -24679,8 +24679,8 @@
       "Recover a right triangular prism base and height from two sixty-degree angles and a side diagonal. Rescaled 2026-11-20 (owner review of difficulty inflation): BMT estimates matched HMMT February at every position in the paper, though BMT is the easier tournament; every BMT estimate was mapped by one increasing scale, keeping their order, to sit between HMMT November and February."
     ],
     "2020 BMT Geometry, Problem 4": [
-      2110,
-      "Reviewed against the printed paper. Locate the two tangency points and both ray exits, then combine one sector, two outer triangles and the visible near cap correction."
+      2150,
+      "2110 to 2150. The 2000-rated 2018 AMC 10B #17 anchor uses symmetry to identify right triangles. Here the same kind of discovery determines the tangent rays, then a second step divides the visible floor into a near annular sector and two side pieces. The remaining area arithmetic is short."
     ],
     "2020 BMT Geometry, Problem 5": [
       2130,
@@ -24692,7 +24692,7 @@
     ],
     "2020 BMT Geometry, Problem 7": [
       2070,
-      "Reviewed against the printed paper. Use the half central angle to find the auxiliary radius, then project the main center onto the chord to recover its length."
+      "Keep 2070. Like 2018 AMC 10B #17 (2000), equal radii expose a hidden metric relation. Here using OP=AP in the chord product collapses the expression to AP·AQ=100. One familiar circumradius calculation supplies the remaining length."
     ],
     "2020 BMT Geometry, Problem 8": [
       2340,
@@ -25400,7 +25400,7 @@
     ],
     "2019 PUMaC Division A Combinatorics, Problem 5": [
       1880,
-      "Shift five residue-restricted candy draws and count the nonnegative excess allocations leaving a minimum remainder. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      "Keep 1880 on both papers. The 1600 AMC 10A #19 anchor counts labeled placements after choosing a configuration. Here one must also see that a single leftover variable absorbs every allowed total. After the minimum draws are removed, one stars-and-bars count finishes."
     ],
     "2019 PUMaC Division A Combinatorics, Problem 6": [
       2680,
@@ -25440,7 +25440,7 @@
     ],
     "2019 PUMaC Division B Combinatorics, Problem 7": [
       1880,
-      "Shift five residue-restricted candy draws and count the nonnegative excess allocations leaving a minimum remainder. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      "Keep 1880 on both papers. The 1600 AMC 10A #19 anchor counts labeled placements after choosing a configuration. Here one must also see that a single leftover variable absorbs every allowed total. After the minimum draws are removed, one stars-and-bars count finishes."
     ],
     "2019 PUMaC Division B Combinatorics, Problem 8": [
       2680,
@@ -25455,8 +25455,8 @@
       "Reflect an orthocenter to the circumcircle and combine perpendicular chord identities with a fixed triangle-area ratio. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2019 PUMaC Division A Geometry, Problem 3": [
-      1780,
-      "Translate containment of a variable-radius circle in a square into two symmetric triangular regions of its center coordinates. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      1850,
+      "1780 to 1850 on both papers. As in the 1600-rated 2017 AMC 10A #19 anchor, a well-chosen case split reduces the work. Here one must also convert circle containment into two active linear bounds and identify the triangular region they enclose before applying the area ratio."
     ],
     "2019 PUMaC Division A Geometry, Problem 4": [
       1950,
@@ -25471,8 +25471,8 @@
       "Track antipodal perimeter walkers through their midpoint star and convex hull; the ordinary-corner interpretation is accepted, while the source self-intersection count is incorrect. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2019 PUMaC Division A Geometry, Problem 7": [
-      2680,
-      "Relate intersecting trapezoid circumcircles by spiral similarity and prove a derived line bisects the remaining leg. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2500,
+      "2680 to 2500. Compared with the linked geometric deductions of 2007 AIME I #9 (2400), the added difficulty is choosing coordinates that keep both circles simple and controlling the rational arithmetic. Putting their known intersection at the origin reduces the second intersection to one line and one quadratic with a known root."
     ],
     "2019 PUMaC Division A Geometry, Problem 8": [
       3600,
@@ -25491,8 +25491,8 @@
       "Reflect an orthocenter to the circumcircle and combine perpendicular chord identities with a fixed triangle-area ratio. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2019 PUMaC Division B Geometry, Problem 4": [
-      1780,
-      "Translate containment of a variable-radius circle in a square into two symmetric triangular regions of its center coordinates. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      1850,
+      "1780 to 1850 on both papers. As in the 1600-rated 2017 AMC 10A #19 anchor, a well-chosen case split reduces the work. Here one must also convert circle containment into two active linear bounds and identify the triangular region they enclose before applying the area ratio."
     ],
     "2019 PUMaC Division B Geometry, Problem 5": [
       1950,
@@ -25507,8 +25507,8 @@
       "Track antipodal perimeter walkers through their midpoint star and convex hull; the ordinary-corner interpretation is accepted, while the source self-intersection count is incorrect. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2019 PUMaC Division B Geometry, Problem 8": [
-      2680,
-      "Relate intersecting trapezoid circumcircles by spiral similarity and prove a derived line bisects the remaining leg. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2500,
+      "2680 to 2500. Compared with the linked geometric deductions of 2007 AIME I #9 (2400), the added difficulty is choosing coordinates that keep both circles simple and controlling the rational arithmetic. Putting their known intersection at the origin reduces the second intersection to one line and one quadratic with a known root."
     ],
     "2019 PUMaC Division A Number Theory, Problem 1": [
       1240,

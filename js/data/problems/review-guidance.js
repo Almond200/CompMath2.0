@@ -1,5 +1,398 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2020-bmt-geometry-4": {
+    "practiceCard": "tangent-facts",
+    "insight": "One perpendicular serves twice. The radius to a tangency point is also the perpendicular bisector of the entire sightline chord.",
+    "check": "Include the visible floor between Alice and the pillar and keep the sign of the radical coefficient.",
+    "diagnostic": {
+      "question": "Where did your visible-floor diagram stop matching the sightlines?",
+      "choices": {
+        "concept": {
+          "label": "Finding the limiting sightlines",
+          "task": "Draw the two rays from Alice that just touch the pillar. Mark where each radius is perpendicular to its ray and continue each ray to the outer wall.",
+          "card": "tangent-facts"
+        },
+        "starting": {
+          "label": "Getting the first central angle",
+          "task": "In triangle AOT label the hypotenuse 10 and the short leg 5. Find the angle at O and the length AT.",
+          "card": "special-right-triangles"
+        },
+        "recognition": {
+          "label": "Locating the exit of a tangent ray",
+          "task": "Treat the whole segment AU as a chord of the outer circle. Drop the perpendicular from O to AU and compare AT with TU."
+        },
+        "carelessness": {
+          "label": "Losing the minus sign in the answer",
+          "task": "For one side, write sector OTU minus triangle OTU before doubling. Read p from the signed coefficient of the radical."
+        },
+        "timing": {
+          "label": "Subtracting the whole shadow at once",
+          "task": "Mark rays from O through both tangencies and both exits. Shade the near annular sector first, then compute just one remaining visible side piece.",
+          "card": "circular-segment"
+        },
+        "connect": {
+          "label": "Deciding which side of the tangent is visible",
+          "task": "Place a test point inside triangle OTU and another on the outer arc TU. Trace the segments to A and decide which point lies behind the pillar."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Start with the entire disk. Subtract the wedge between Alice’s two tangent rays and restore the area in that wedge before the pillar. Compare this with your sector sum."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-a-geometry-7": {
+    "practiceCard": "circle-equation",
+    "insight": "Both circles pass through P. Using P as the origin makes their equations share the same quadratic terms and gives the line PY by subtraction.",
+    "check": "Keep every coordinate in the same translated frame when testing the midpoint of BC.",
+    "diagnostic": {
+      "question": "Which step in locating Z on the trapezoid needs another look?",
+      "choices": {
+        "concept": {
+          "label": "Getting a line from two circles",
+          "task": "Write two circle equations through (0,0), each with quadratic part x²+y². Subtract them. Which two common points lie on the resulting line?",
+          "card": "radical-axis"
+        },
+        "starting": {
+          "label": "Placing the short base on the correct side",
+          "task": "Put A at the origin and B at (21,0). Compute the height from the trapezoid’s area. Try both possible horizontal displacements of D and check angle ADC."
+        },
+        "recognition": {
+          "label": "Making the circle equations short",
+          "task": "Translate P to the origin, then write the circle through B and C as x²+y²+ux+vy=0. Use just B and C to obtain two linear equations for u and v.",
+          "card": "circle-equation"
+        },
+        "carelessness": {
+          "label": "Taking the already-known intersection",
+          "task": "Substitute y=43x in the first circle and factor out x. Which root represents P, and which one gives the coordinates of Y?"
+        },
+        "timing": {
+          "label": "Computing both circle centers and radii",
+          "task": "Work with the coefficients of x and y in each circle equation. Find their common chord by subtraction before calculating any center or radius."
+        },
+        "connect": {
+          "label": "Checking the final intersection with BC",
+          "task": "Average the translated B and C coordinates. Substitute that point into 27y=14x−186, then use the length of BC to recover BZ."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your construction against coordinates with A=(0,0), B=(21,0), C=(12,12), D=(5,12). Translate your proposed Z relative to P and test whether it lies on XY.",
+          "card": "coordinate-bash"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-smt-general-21": {
+    "practiceCard": "geometric-series",
+    "insight": "The 31 textboxes remain available at every stage. Count the new images and the retained one together for each starting image.",
+    "check": "Compare both neighboring stages and use stage zero for the initial seven images.",
+    "diagnostic": {
+      "question": "Which part of the image-pool update needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Turning one stage into a growth factor",
+          "task": "Start with one image and 31 textboxes. Count the new memes, then count all images available at the start of the next stage. Repeat with two starting images.",
+          "card": "geometric-series"
+        },
+        "starting": {
+          "label": "Deciding which pool changes",
+          "task": "Draw two columns for images and textboxes at stages 0 and 1. In each column mark exactly what the problem says is retained."
+        },
+        "recognition": {
+          "label": "Removing the factor of seven",
+          "task": "Write the image count as 7 times a power. Divide both sides of the threshold comparison by 7. What number must that power exceed?"
+        },
+        "carelessness": {
+          "label": "Starting the count one stage too early",
+          "task": "Check your expression at s=0 and s=1. Do these give 7 and the count from one full update?"
+        },
+        "timing": {
+          "label": "Computing millions of individual memes",
+          "task": "Replace 32 by 2⁵. Use 2¹⁰=1024 to compare 32⁴ with a million, then check the preceding power.",
+          "card": "exponent-laws"
+        },
+        "connect": {
+          "label": "Proving this is the first qualifying stage",
+          "task": "Write consecutive powers bracketing one million. Explain why the monotone growth rules out every earlier stage."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Reduce the textbox count to 3 and begin with two images. List the first three stage counts and see whether your proposed updating rule reproduces them."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-bmt-geometry-7": {
+    "practiceCard": "power-of-a-point",
+    "insight": "P is equidistant from A and O. In the power equation that equality turns the two pieces of chord AQ into a product involving the whole chord.",
+    "check": "Distinguish the radius of Γ from the circumradius of AOC when you use the chord product.",
+    "diagnostic": {
+      "question": "Which length relation on the chord AQ was hard to find?",
+      "choices": {
+        "concept": {
+          "label": "Using the power of P in the larger circle",
+          "task": "Draw the line OP through the circle in both directions. Multiply its two distances from P to the circle and equate the result to PA times PQ.",
+          "card": "power-of-a-point"
+        },
+        "starting": {
+          "label": "Getting the circumradius of AOC",
+          "task": "Drop the altitude from O to chord AC and label both half-chords. Use the resulting triangle area in the circumradius formula.",
+          "card": "circumradius-area"
+        },
+        "recognition": {
+          "label": "Seeing why OP can be replaced by AP",
+          "task": "List the three vertices equidistant from the circumcenter P. Identify the equality that simplifies 100−OP²."
+        },
+        "carelessness": {
+          "label": "Using the whole chord in the wrong product",
+          "task": "Mark A, P and Q in order. Write PQ as a difference of two lengths measured from A before substituting into the power equation."
+        },
+        "timing": {
+          "label": "Finding coordinates for Q separately",
+          "task": "Expand AP(AQ−AP)=100−AP² and cancel equal terms. Can you obtain AP/AQ directly from AP?"
+        },
+        "connect": {
+          "label": "Justifying the order of A, P and Q",
+          "task": "Compare OP with 10. Starting at A and moving toward the interior point P, where is the second crossing of the circle?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use the midpoint of AO and the right angle at Q to write two cosine expressions for angle QAB. Equate them to check AQ.",
+          "card": "thales-theorem"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-a-geometry-3": {
+    "practiceCard": "geometric-probability",
+    "insight": "In the half-square x≥y, only the bottom and right sides can impose the tightest distance restrictions.",
+    "check": "Find the probability in the full square before squaring its reduced numerator and denominator.",
+    "diagnostic": {
+      "question": "Which part of turning circle containment into a probability needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Turning containment into distance bounds",
+          "task": "On a unit square place the center at (0.6,0.4). Label its four distances to the sides. Which of those distances can limit the radius throughout the half-square x≥y?",
+          "card": "geometric-probability"
+        },
+        "starting": {
+          "label": "Removing the absolute value",
+          "task": "Sketch the line x=y. In each half of the square, write the radius without absolute value signs. Explain how reflection acts on the radius."
+        },
+        "recognition": {
+          "label": "Locating the corner off the diagonal",
+          "task": "Set the radius x−y equal to both y and 1−x. Solve these two equations and check that the point lies in the chosen half-square."
+        },
+        "carelessness": {
+          "label": "Doubling the wrong region",
+          "task": "Shade the acceptable triangle below y=x. Reflect the triangle and mark the points common to both copies. How much area is counted twice?"
+        },
+        "timing": {
+          "label": "Following a changing circle for every center",
+          "task": "Draw just the two lines x−y=y and x−y=1−x. Test one point near the diagonal to choose the correct side of each."
+        },
+        "connect": {
+          "label": "Measuring the triangle’s area",
+          "task": "Use the segment from (0,0) to (1,1) as a base. Drop a perpendicular from (2/3,1/3) and find its length, or subtract the two areas under the boundary lines.",
+          "card": "triangle-area-standard"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "At a fixed x in the lower half-square find the vertical interval of valid y. Compare the lower endpoints for x=1/2 and x=3/4. Where do the formulas switch?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-smt-geometry-7": {
+    "practiceCard": "centroid-division",
+    "insight": "The parallels locate E and F at the same fraction of the way from G to the base vertices. This determines both the base and the height of DEF.",
+    "check": "Use the original 9–10–17 side lengths only when computing the original triangle’s area.",
+    "diagnostic": {
+      "question": "Which ratio in the centroid construction needs another look?",
+      "choices": {
+        "concept": {
+          "label": "Placing the parallel through the centroid",
+          "task": "Mark the ratio AG:GD on median AD. Compare GM with DB using similar triangles and then use DB=BC/2.",
+          "card": "centroid-division"
+        },
+        "starting": {
+          "label": "Choosing the two triangles at E",
+          "task": "Trace the line from B through E to G and the line from C through E to M. Identify the parallel sides in the two triangles meeting at E."
+        },
+        "recognition": {
+          "label": "Converting GE/EB into GE/GB",
+          "task": "Draw GB as four equal pieces with GE taking one piece. Label EB and the whole GB. Transfer the same split to GC to locate F.",
+          "card": "similar-figures-ratios"
+        },
+        "carelessness": {
+          "label": "Using the wrong height for DEF",
+          "task": "Let G have height 4 above BC. Move a quarter of the way from G toward B; find E’s height. Which height enters the area with base EF?"
+        },
+        "timing": {
+          "label": "Solving for DE and DF before finding the area",
+          "task": "Mark EF as a fraction of BC. Measure the height of EF above BC as a fraction of A’s height. Multiply those fractions before computing any lengths."
+        },
+        "connect": {
+          "label": "Converting the area ratio into a number",
+          "task": "Find the semiperimeter of the 9–10–17 triangle. Check each of the four factors in Heron’s formula, take the square root, then apply your area ratio.",
+          "card": "herons-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Place B and C at (−1,0) and (1,0) and send A to (0,1) by an affine map. Find E from two line equations. Which ratio survives when you return to the original triangle?",
+          "card": "affine-transformations"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-bmt-discrete-math-9": {
+    "practiceCard": "matrix-multiplication",
+    "insight": "A point returns when its three-shuffle displacement has two integer coordinates. Integer row subtractions simplify those two tests without changing the points that pass.",
+    "check": "Include zero and exclude one in both coordinate counts.",
+    "diagnostic": {
+      "question": "Which step in counting the returning points needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Moving the fractional parts to the end",
+          "task": "Replace x by x+1 in both shuffle coordinates. Repeat with y+1. What happens to the fractional parts after the next shuffle?",
+          "card": "floor-basics"
+        },
+        "starting": {
+          "label": "Writing down three shuffles",
+          "task": "Apply the shuffle twice to (x,y), keeping the integer coefficients. Apply it once more and record the two rows of the resulting matrix.",
+          "card": "matrix-multiplication"
+        },
+        "recognition": {
+          "label": "Turning a return into an integer condition",
+          "task": "For x=1/4, list three numbers with fractional part x. Use their differences from x to express what the first shuffled coordinate must satisfy after three steps."
+        },
+        "carelessness": {
+          "label": "Counting points on the boundary",
+          "task": "List the x in [0,1) with 38x integral. For x=0 and x=1/38, separately list all y in [0,1) with 2y−8x integral."
+        },
+        "timing": {
+          "label": "Searching through pairs of fractions",
+          "task": "Start with the two displacement rows (34,20) and (20,14). Subtract rows to reduce the y-coefficients from 20 and 14 to 6 and 2, then eliminate y."
+        },
+        "connect": {
+          "label": "Knowing whether every candidate really returns",
+          "task": "From integers 38x and T=2y−8x reconstruct W=38x+3T, V=T+2W and U=W+V. Identify the two displacements in your reconstruction."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw a half-open lattice parallelogram with sides (2,0) and (1,2). Pair lattice points on opposite open edges, count the retained corners and compare the total with its area.",
+          "card": "picks-theorem"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-a-combinatorics-5": {
+    "practiceCard": "stars-and-bars",
+    "insight": "Once the minimum draws and the reserve are set aside, each extra bundle of five goes to one person or stays at the store.",
+    "check": "Check that your count includes taking just the five mandatory draws.",
+    "diagnostic": {
+      "question": "Where did counting the candy allocations get difficult?",
+      "choices": {
+        "concept": {
+          "label": "Turning an upper bound into stars and bars",
+          "task": "Give five labeled people at most two identical bundles. Add a sixth box for unused bundles and list what goes in it when nobody takes a bundle.",
+          "card": "stars-and-bars"
+        },
+        "starting": {
+          "label": "Finding the five minimum draws",
+          "task": "Write the smallest positive allowed draw for each person, including the person numbered 5. How many candies do those minima use?"
+        },
+        "recognition": {
+          "label": "Deciding whether the line order restricts the count",
+          "task": "Choose five legal residue-class amounts totaling 65. Compare every partial total with 65. Could any person reach an empty set of eligible amounts?"
+        },
+        "carelessness": {
+          "label": "Counting the bars in the leftover model",
+          "task": "Draw six boxes in a row for five people and the store. Count the separators between boxes, then place ten stars among them.",
+          "card": "stars-and-bars"
+        },
+        "timing": {
+          "label": "Summing a separate count for every total",
+          "task": "For a chosen tuple of extras, compute ten minus its sum. How does recording this one number let you count all totals at once?"
+        },
+        "connect": {
+          "label": "Recovering the original draws from bundles",
+          "task": "Use the six box counts (0,2,1,0,3,4). Reconstruct the five candy draws and the final stock, then recover all six box counts from them."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count outcomes taking exactly j extra bundles for j=0, 1 and 2. Find the binomial sum when the upper limit is 10 and collapse it with the hockey-stick identity.",
+          "card": "hockey-stick"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-smt-discrete-5": {
+    "practiceCard": "digit-sum-carries",
+    "insight": "Adding one changes the digit sum according to the number of nines at the right-hand end of the number.",
+    "check": "Check the digit budget and give a number pattern attaining each endpoint.",
+    "diagnostic": {
+      "question": "Which part of finding the two extreme digit sums needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Accounting for the carry",
+          "task": "Compare the digit sums of 4299 and 4300. List the digits that lose nine and the digit that gains one. Repeat with a number ending in three nines.",
+          "card": "digit-sum-carries"
+        },
+        "starting": {
+          "label": "Choosing what to count in k",
+          "task": "Compare adding one to 9092 and to 2099. Both have two nines. Which nines determine how the digit sum changes?"
+        },
+        "recognition": {
+          "label": "Using the multiple-of-five condition",
+          "task": "Reduce 153−9t modulo 5. Find the smallest nonnegative t giving zero and the gap between successive valid values."
+        },
+        "carelessness": {
+          "label": "Keeping the endpoints inside the digit budget",
+          "task": "Compare 16·9 and 17·9 with 152. Cross off every trailing-nine count that would already use too much of the digit sum."
+        },
+        "timing": {
+          "label": "Trying to list all possible integers k",
+          "task": "Make a table indexed only by the trailing-nine count. Begin at the smallest admissible count and jump by five until the budget runs out."
+        },
+        "connect": {
+          "label": "Proving that the extreme sums occur",
+          "task": "For each extreme t, append a zero and then t nines to a string of ones. How many ones give total digit sum 152, and why does the zero stop the carry?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Apply your rule to the smaller case S(k)=26. Exhibit a number with two trailing nines, add one and check the predicted digit sum directly."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2020-bmt-geometry-6": {
     "practiceCard": "prism-pyramid-volumes",
     "insight": "The perpendicular bisector plane of a long edge contains the entire opposite edge. Its triangular section is a base for both halves.",
