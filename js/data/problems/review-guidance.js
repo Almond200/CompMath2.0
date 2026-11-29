@@ -1,5 +1,135 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2020-bmt-discrete-math-9": {
+    "practiceCard": "matrix-multiplication",
+    "insight": "A point returns when its three-shuffle displacement has two integer coordinates. Integer row subtractions simplify those two tests without changing the points that pass.",
+    "check": "Include zero and exclude one in both coordinate counts.",
+    "diagnostic": {
+      "question": "Which step in counting the returning points needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Moving the fractional parts to the end",
+          "task": "Replace x by x+1 in both shuffle coordinates. Repeat with y+1. What happens to the fractional parts after the next shuffle?",
+          "card": "floor-basics"
+        },
+        "starting": {
+          "label": "Writing down three shuffles",
+          "task": "Apply the shuffle twice to (x,y), keeping the integer coefficients. Apply it once more and record the two rows of the resulting matrix.",
+          "card": "matrix-multiplication"
+        },
+        "recognition": {
+          "label": "Turning a return into an integer condition",
+          "task": "For x=1/4, list three numbers with fractional part x. Use their differences from x to express what the first shuffled coordinate must satisfy after three steps."
+        },
+        "carelessness": {
+          "label": "Counting points on the boundary",
+          "task": "List the x in [0,1) with 38x integral. For x=0 and x=1/38, separately list all y in [0,1) with 2y−8x integral."
+        },
+        "timing": {
+          "label": "Searching through pairs of fractions",
+          "task": "Start with the two displacement rows (34,20) and (20,14). Subtract rows to reduce the y-coefficients from 20 and 14 to 6 and 2, then eliminate y."
+        },
+        "connect": {
+          "label": "Knowing whether every candidate really returns",
+          "task": "From integers 38x and T=2y−8x reconstruct W=38x+3T, V=T+2W and U=W+V. Identify the two displacements in your reconstruction."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw a half-open lattice parallelogram with sides (2,0) and (1,2). Pair lattice points on opposite open edges, count the retained corners and compare the total with its area.",
+          "card": "picks-theorem"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-a-combinatorics-5": {
+    "practiceCard": "stars-and-bars",
+    "insight": "Once the minimum draws and the reserve are set aside, each extra bundle of five goes to one person or stays at the store.",
+    "check": "Check that your count includes taking just the five mandatory draws.",
+    "diagnostic": {
+      "question": "Where did counting the candy allocations get difficult?",
+      "choices": {
+        "concept": {
+          "label": "Turning an upper bound into stars and bars",
+          "task": "Give five labeled people at most two identical bundles. Add a sixth box for unused bundles and list what goes in it when nobody takes a bundle.",
+          "card": "stars-and-bars"
+        },
+        "starting": {
+          "label": "Finding the five minimum draws",
+          "task": "Write the smallest positive allowed draw for each person, including the person numbered 5. How many candies do those minima use?"
+        },
+        "recognition": {
+          "label": "Deciding whether the line order restricts the count",
+          "task": "Choose five legal residue-class amounts totaling 65. Compare every partial total with 65. Could any person reach an empty set of eligible amounts?"
+        },
+        "carelessness": {
+          "label": "Counting the bars in the leftover model",
+          "task": "Draw six boxes in a row for five people and the store. Count the separators between boxes, then place ten stars among them.",
+          "card": "stars-and-bars"
+        },
+        "timing": {
+          "label": "Summing a separate count for every total",
+          "task": "For a chosen tuple of extras, compute ten minus its sum. How does recording this one number let you count all totals at once?"
+        },
+        "connect": {
+          "label": "Recovering the original draws from bundles",
+          "task": "Use the six box counts (0,2,1,0,3,4). Reconstruct the five candy draws and the final stock, then recover all six box counts from them."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count outcomes taking exactly j extra bundles for j=0, 1 and 2. Find the binomial sum when the upper limit is 10 and collapse it with the hockey-stick identity.",
+          "card": "hockey-stick"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-smt-discrete-5": {
+    "practiceCard": "digit-sum-carries",
+    "insight": "Adding one changes the digit sum according to the number of nines at the right-hand end of the number.",
+    "check": "Check the digit budget and give a number pattern attaining each endpoint.",
+    "diagnostic": {
+      "question": "Which part of finding the two extreme digit sums needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Accounting for the carry",
+          "task": "Compare the digit sums of 4299 and 4300. List the digits that lose nine and the digit that gains one. Repeat with a number ending in three nines.",
+          "card": "digit-sum-carries"
+        },
+        "starting": {
+          "label": "Choosing what to count in k",
+          "task": "Compare adding one to 9092 and to 2099. Both have two nines. Which nines determine how the digit sum changes?"
+        },
+        "recognition": {
+          "label": "Using the multiple-of-five condition",
+          "task": "Reduce 153−9t modulo 5. Find the smallest nonnegative t giving zero and the gap between successive valid values."
+        },
+        "carelessness": {
+          "label": "Keeping the endpoints inside the digit budget",
+          "task": "Compare 16·9 and 17·9 with 152. Cross off every trailing-nine count that would already use too much of the digit sum."
+        },
+        "timing": {
+          "label": "Trying to list all possible integers k",
+          "task": "Make a table indexed only by the trailing-nine count. Begin at the smallest admissible count and jump by five until the budget runs out."
+        },
+        "connect": {
+          "label": "Proving that the extreme sums occur",
+          "task": "For each extreme t, append a zero and then t nines to a string of ones. How many ones give total digit sum 152, and why does the zero stop the carry?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Apply your rule to the smaller case S(k)=26. Exhibit a number with two trailing nines, add one and check the predicted digit sum directly."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2020-bmt-geometry-6": {
     "practiceCard": "prism-pyramid-volumes",
     "insight": "The perpendicular bisector plane of a long edge contains the entire opposite edge. Its triangular section is a base for both halves.",

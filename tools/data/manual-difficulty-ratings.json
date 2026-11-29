@@ -6263,8 +6263,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): expected draws from the one-red state, with the drawer growing."
     ],
     "2019 SMT Discrete, Problem 5": [
-      2200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): S(k+1) = S(k) + 1 - 9t for t trailing nines."
+      1900,
+      "2200 to 1900. Like 2018 AMC 10B #16 (2000), a single identity removes the need to find the original integers. Counting the trailing nines gives that identity directly from addition by one. The remaining congruence has three feasible values."
     ],
     "2019 SMT Discrete, Problem 6": [
       2200,
@@ -24659,8 +24659,8 @@
       "Reviewed against the printed paper. Prune to the heavy subtrees. Every branching vertex forces another heavy leaf, and disjoint leaf subtrees attain the population bound."
     ],
     "2020 BMT Discrete Math, Problem 9": [
-      2630,
-      "Reviewed against the printed paper. The third iterate is an integer matrix and the fixed points form the quotient lattice of its difference from the identity. Its determinant is small."
+      2450,
+      "2630 to 2450. As in 2007 AIME I #9 (2400), several deductions must connect. Integer coefficients permit postponing the fractional parts, the third iterate must be compared with the original point, and reversible elimination gives the exact number of representatives in the unit square."
     ],
     "2020 BMT Discrete Math, Problem 10": [
       2770,
@@ -25400,7 +25400,7 @@
     ],
     "2019 PUMaC Division A Combinatorics, Problem 5": [
       1880,
-      "Shift five residue-restricted candy draws and count the nonnegative excess allocations leaving a minimum remainder. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      "Keep 1880 on both papers. The 1600 AMC 10A #19 anchor counts labeled placements after choosing a configuration. Here one must also see that a single leftover variable absorbs every allowed total. After the minimum draws are removed, one stars-and-bars count finishes."
     ],
     "2019 PUMaC Division A Combinatorics, Problem 6": [
       2680,
@@ -25440,7 +25440,7 @@
     ],
     "2019 PUMaC Division B Combinatorics, Problem 7": [
       1880,
-      "Shift five residue-restricted candy draws and count the nonnegative excess allocations leaving a minimum remainder. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      "Keep 1880 on both papers. The 1600 AMC 10A #19 anchor counts labeled placements after choosing a configuration. Here one must also see that a single leftover variable absorbs every allowed total. After the minimum draws are removed, one stars-and-bars count finishes."
     ],
     "2019 PUMaC Division B Combinatorics, Problem 8": [
       2680,

@@ -216,5 +216,51 @@
       "elo": 2150,
       "reason": "2300 to 2150. The 2000-rated 2018 AMC 10B #17 anchor extracts lengths from right triangles. Here the 5–12–13 and 9–12–15 triangles give the chord segments immediately. One intersecting-chords equation locates D, and a common base DE gives the area without computing BD or CD."
     }
+  },
+  "2020-bmt-discrete-math-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Three shuffles give (35x+20y,20x+15y) modulo 1. The integrality constraints on their displacement reduce reversibly to 38x and 2y−8x being integers, giving 38 times 2 choices. Independently the displacement parallelogram has determinant 76, agreeing with Berkeley.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2020/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2630,
+      "elo": 2450,
+      "reason": "2630 to 2450. As in 2007 AIME I #9 (2400), several deductions must connect. Integer coefficients permit postponing the fractional parts, the third iterate must be compared with the original point, and reversible elimination gives the exact number of representatives in the unit square."
+    }
+  },
+  "2019-pumac-division-a-combinatorics-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Every qualifying draw is positive because at least 35 candies remain throughout. Pay the five minimum draws totaling 15. Ten extra bundles of five can be assigned to the five people or left unclaimed, giving C(15,5)=3003 on both papers.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2019Combo_A_Sols.pdf",
+      "https://pumac.princeton.edu/s/2019Combo_B_Sols.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1880,
+      "elo": 1880,
+      "reason": "Keep 1880 on both papers. The 1600 AMC 10A #19 anchor counts labeled placements after choosing a configuration. Here one must also see that a single leftover variable absorbs every allowed total. After the minimum draws are removed, one stars-and-bars count finishes."
+    }
+  },
+  "2019-smt-discrete-5": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For t trailing nines, S(k+1)=153−9t. The digit budget gives 0≤t≤16, and modulo 5 we need t≡2, hence t=2,7,12. A prefix of 152−9t ones followed by a zero and t nines realizes each t. The extreme sums 135 and 45 differ by 90.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2019/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 1900,
+      "reason": "2200 to 1900. Like 2018 AMC 10B #16 (2000), a single identity removes the need to find the original integers. Counting the trailing nines gives that identity directly from addition by one. The remaining congruence has three feasible values."
+    }
   }
 }
