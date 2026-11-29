@@ -151,6 +151,28 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
   if (c.wrong.join() !== "A") fail("double-clicking a new choice did not choose it: " + JSON.stringify(c));
   await pg.focus('[data-cp-pick="ch-rotate"][data-choice="A"]'); await pg.keyboard.press("Delete"); await pg.waitForTimeout(200); c = await cstate("ch-rotate");
   if (c.wrong.length) fail("Delete on the chosen answer did not clear it");
+  // Hints (AUTHORING-STANDARD §14): a "Show hint" line between the statement and the answer box opens the first
+  // hint; "Show another hint" opens the second; the number opened survives a reload; another problem's hints stay closed.
+  if (SHELF.written.includes("geometry-2/G2.14")) {
+    await go("#/preview/geometry-2/g2.14/challenge");
+    const hs = () => pg.evaluate(() => { const box = document.getElementById("cp-ch-aime16");
+      const line = box.querySelector("[data-cp-hint]"), input = box.querySelector("[data-cp-input]"), hint = box.querySelector(".cp-hints");
+      return { btn: line ? line.textContent : null, shown: box.querySelectorAll(".cp-hint").length,
+        before: !!(hint && input && (hint.compareDocumentPosition(input) & Node.DOCUMENT_POSITION_FOLLOWING)),
+        other: document.querySelectorAll("#cp-ch-aime06 .cp-hint").length }; });
+    let h = await hs();
+    if (h.btn !== "Show hint" || h.shown !== 0 || !h.before) fail("a problem with hints does not show a Show hint line above its answer box: " + JSON.stringify(h));
+    await pg.click('[data-cp-hint="ch-aime16"]'); await pg.waitForTimeout(150); h = await hs();
+    if (h.shown !== 1 || h.btn !== "Show another hint") fail("the first hint did not open, or the second is not offered: " + JSON.stringify(h));
+    await pg.click('[data-cp-hint="ch-aime16"]'); await pg.waitForTimeout(150); h = await hs();
+    if (h.shown !== 2 || h.btn !== null) fail("the second hint did not open, or a further one is offered: " + JSON.stringify(h));
+    if (h.other !== 0) fail("opening one problem's hints opened another's");
+    await go("#/preview/geometry-2/g2.14/challenge"); h = await hs();
+    if (h.shown !== 2) fail("opened hints were not kept across reload: " + JSON.stringify(h));
+    const katexErr = await pg.evaluate(() => document.querySelectorAll("#cp-ch-aime16 .cp-hint .katex-error").length);
+    if (katexErr) fail("a hint's math did not render");
+    await go("#/preview/geometry-2/g2.2/2");
+  }
   // A proof problem: Show Solution waits for a written attempt, and the text survives a reload.
   if (SHELF.written.includes("geometry-2/G2.3")) {
     await go("#/preview/geometry-2/g2.3/3");

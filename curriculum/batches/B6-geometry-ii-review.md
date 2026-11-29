@@ -163,7 +163,7 @@ These have no figure of their own, no figure placed next to them, and no diagram
 
 | Stage | Status |
 |---|---|
-| A Hints | Not started |
+| A Hints | **Done** (2026-11-29): renderer, lint (placement, count, answer leak) and browser test; first hints written for the hardest problems of G2.13 and G2.14 (9 each). The other chapters get theirs in Stage C. |
 | B Supporting material | Proposal written (Section 5); waiting for the owner |
 | C Chapter pass | Not started; begins with G2.1 |
 | D Volume pass | Not started |

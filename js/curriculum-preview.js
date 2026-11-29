@@ -231,6 +231,24 @@
       <p class="lc-result${res ? " lc-" + res : ""}" data-cp-result="${id}" role="status"${res ? "" : " hidden"}>${resultHtml(res)}</p>
       <div class="lp-sol cp-sol" data-cp-sol="${id}"${open ? "" : " hidden"}><p class="lp-sol-title">Solution:</p>${text(it.solution)}</div>`;
   }
+  // Hints (AUTHORING-STANDARD §14): a line of text under the statement, "Show hint"; opening it shows the
+  // hint in place, and a second hint, if there is one, gets its own "Show another hint" line. How many
+  // are open is kept with the problem's progress, so a reload shows the same.
+  function hintHtml(id, it) {
+    const hs = it.hints || []; if (!hs.length) return "";
+    const shown = Math.min(hs.length, (progress().checks[answerKey(id)] || {}).hints || 0);
+    const parts = hs.slice(0, shown).map(h => `<p class="cp-hint"><span class="cp-hint-l">Hint:</span> ${inline(h)}</p>`);
+    if (shown < hs.length) parts.push(`<p class="cp-hint-line"><button type="button" class="cp-hint-btn" data-cp-hint="${id}">${shown ? "Show another hint" : "Show hint"}</button></p>`);
+    return `<div class="cp-hints" data-cp-hints="${id}">${parts.join("")}</div>`;
+  }
+  function openHint(id, art) {
+    const it = chapter && chapter.items[id]; if (!it || !it.hints) return;
+    const key = answerKey(id), was = (progress().checks[key] || {}).hints || 0;
+    progress().checks[key] = Object.assign({}, progress().checks[key], { hints: Math.min(it.hints.length, was + 1) });
+    save();
+    const box = art.querySelector(`[data-cp-hints="${id}"]`);
+    if (box) { box.outerHTML = hintHtml(id, it); const now = art.querySelector(`[data-cp-hints="${id}"]`); typeset(now); const b = now.querySelector("[data-cp-hint]"); if (b) b.focus(); }
+  }
   // A contest problem's statement, from the archive, and its source apart from the label.
   function sourceHtml(it) {
     if (!it.slug) return "";
@@ -260,7 +278,7 @@
     }
     const head = `<div class="lp-prob-head cp-prob-head"><span class="lp-prob-n">${label}</span>${sourceHtml(it)}</div>`;
     const prompt = it.prompt ? `<p class="cp-prompt">${inline(it.prompt)}</p>` : "";
-    return `<div class="lp-prob cp-prob" id="cp-${id}">${head}${givenHtml(it)}${prompt}${answerBlock(id, it)}</div>`;
+    return `<div class="lp-prob cp-prob" id="cp-${id}">${head}${givenHtml(it)}${hintHtml(id, it)}${prompt}${answerBlock(id, it)}</div>`;
   }
 
   // ---------- the book view, as the live books draw it ----------
@@ -475,7 +493,8 @@
     document.addEventListener("click", e => {
       const art = e.target.closest && e.target.closest(".cp-root"); if (!art) return;
       const c = e.target.closest("[data-cp-check]"), s = e.target.closest("[data-cp-show]"), p = e.target.closest("[data-cp-pick]");
-      const ref = e.target.closest("a[data-cp-anchor]");
+      const ref = e.target.closest("a[data-cp-anchor]"), hb = e.target.closest("[data-cp-hint]");
+      if (hb) { openHint(hb.dataset.cpHint, art); return; }
       if (c) check(c.dataset.cpCheck, art);
       else if (p) {
         // The first click of a double-click remembers whether the choice was already chosen; the
