@@ -163,3 +163,12 @@ These are flexible ranges, not quotas. Scale them to the chapter's scope and dif
 
 **Selection and verification.** Each archive problem is placed once across the shelf (§3), with recorded twins and duplicates named in the packet; it must be solvable with the chapter and its prerequisites; and its answer is recomputed independently (coordinates, exact algebra or search), including uniqueness and the existence of the configuration. The complete solution route is checked step by step, not only the answer. A stored answer key that disagrees with the verified value is reported to the owner and not used.
 
+
+## 12. Competition purpose (owner, 2026-11-29)
+
+The twelve books are competition mathematics textbooks. Comprehensive coverage serves that purpose; it does not replace it. Even when a chapter teaches a conventional topic (regular polygons, the laws of sines and cosines, conics, vectors), it:
+- emphasizes the reasoning competitions reward: clever transformations, exact computation, hidden structure (a circle, a symmetry, an invariant), efficient strategies, nonroutine applications and connections between techniques;
+- builds depth and conceptual understanding, but never drifts into generic school or precalculus exposition (no drill of routine evaluations, no sections whose only purpose is a textbook definition list);
+- chooses problems, worked examples and emphasis that prepare students for the competitions appropriate to the volume's level (Volume I: AMC 8 to AMC 10; Volume II: AMC 10/12 to AIME; Volume III: AIME to olympiad entry).
+
+In practice: each section's Examples are mostly contest problems or competition-style own problems; each Example says what in the problem signalled the method and, where it teaches something, compares a slow route with the efficient one; routine computation appears only inside a nonroutine problem.
