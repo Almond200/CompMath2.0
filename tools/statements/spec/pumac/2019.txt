@@ -111,7 +111,7 @@ Let two ants stand on the perimeter of a regular $2019$-gon of unit side length.
 
 Note: The convex hull of a figure $P$ is the convex polygon of smallest area which contains $P$.
 === division-a-geometry-7
-Let $ABCD$ be a trapezoid such that $AB\parallel CD$ and let $P=AC\cap BD$, $AB=21$, $CD=7$, $AD=13$, $[ABCD]=168$. Let the line parallel to $AB$ trough $P$ intersect circumcircle of $BCP$ in $X$. Circumcircles of $BCP$ and $APD$ intersect at $P,Y$. Let $XY\cap BC=Z$. If $\angle ADC$ is obtuse, then $BZ=\frac ab$, where $a,b$ are coprime positive integers. Compute $a+b$.
+Let $ABCD$ be a trapezoid such that $AB\parallel CD$ and let $P=AC\cap BD$, $AB=21$, $CD=7$, $AD=13$, $[ABCD]=168$. Let the line parallel to $AB$ through $P$ intersect circumcircle of $BCP$ in $X$. Circumcircles of $BCP$ and $APD$ intersect at $P,Y$. Let $XY\cap BC=Z$. If $\angle ADC$ is obtuse, then $BZ=\frac ab$, where $a,b$ are coprime positive integers. Compute $a+b$.
 === division-a-geometry-8
 Let $\gamma$ and $\Gamma$ be two circles such that $\gamma$ is internally tangent to $\Gamma$ at a point $X$. Let $P$ be a point on the common tangent of $\gamma$ and $\Gamma$ and $Y$ be the point on $\gamma$ other than $X$ such that $PY$ is tangent to $\gamma$ at $Y$. Let $PY$ intersect $\Gamma$ at $A$ and $B$, such that $A$ is in between $P$ and $B$ and let the tangents to $\Gamma$ at $A$ and $B$ intersect at $C$. $CX$ intersects $\Gamma$ again at $Z$ and $ZY$ intersects $\Gamma$ again at $Q$. If $AQ=6$, $AB=10$ and $\frac{AX}{XB}=\frac14$. The length of $QZ=\frac pq\sqrt r$, where $p$ and $q$ are coprime positive integers, and $r$ is square free positive integer. Find $p+q+r$.
 === division-b-geometry-1
@@ -135,7 +135,7 @@ Let two ants stand on the perimeter of a regular $2019$-gon of unit side length.
 
 Note: The convex hull of a figure $P$ is the convex polygon of smallest area which contains $P$.
 === division-b-geometry-8
-Let $ABCD$ be a trapezoid such that $AB\parallel CD$ and let $P=AC\cap BD$, $AB=21$, $CD=7$, $AD=13$, $[ABCD]=168$. Let the line parallel to $AB$ trough $P$ intersect circumcircle of $BCP$ in $X$. Circumcircles of $BCP$ and $APD$ intersect at $P,Y$. Let $XY\cap BC=Z$. If $\angle ADC$ is obtuse, then $BZ=\frac ab$, where $a,b$ are coprime positive integers. Compute $a+b$.
+Let $ABCD$ be a trapezoid such that $AB\parallel CD$ and let $P=AC\cap BD$, $AB=21$, $CD=7$, $AD=13$, $[ABCD]=168$. Let the line parallel to $AB$ through $P$ intersect circumcircle of $BCP$ in $X$. Circumcircles of $BCP$ and $APD$ intersect at $P,Y$. Let $XY\cap BC=Z$. If $\angle ADC$ is obtuse, then $BZ=\frac ab$, where $a,b$ are coprime positive integers. Compute $a+b$.
 === division-a-number-theory-1
 The least common multiple of two positive integers $a$ and $b$ is $2^5\times3^5$. How many such ordered pairs $(a,b)$ are there?
 === division-a-number-theory-2

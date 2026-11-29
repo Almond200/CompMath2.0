@@ -1,5 +1,136 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2020-bmt-geometry-4": {
+    "practiceCard": "tangent-facts",
+    "insight": "One perpendicular serves twice. The radius to a tangency point is also the perpendicular bisector of the entire sightline chord.",
+    "check": "Include the visible floor between Alice and the pillar and keep the sign of the radical coefficient.",
+    "diagnostic": {
+      "question": "Where did your visible-floor diagram stop matching the sightlines?",
+      "choices": {
+        "concept": {
+          "label": "Finding the limiting sightlines",
+          "task": "Draw the two rays from Alice that just touch the pillar. Mark where each radius is perpendicular to its ray and continue each ray to the outer wall.",
+          "card": "tangent-facts"
+        },
+        "starting": {
+          "label": "Getting the first central angle",
+          "task": "In triangle AOT label the hypotenuse 10 and the short leg 5. Find the angle at O and the length AT.",
+          "card": "special-right-triangles"
+        },
+        "recognition": {
+          "label": "Locating the exit of a tangent ray",
+          "task": "Treat the whole segment AU as a chord of the outer circle. Drop the perpendicular from O to AU and compare AT with TU."
+        },
+        "carelessness": {
+          "label": "Losing the minus sign in the answer",
+          "task": "For one side, write sector OTU minus triangle OTU before doubling. Read p from the signed coefficient of the radical."
+        },
+        "timing": {
+          "label": "Subtracting the whole shadow at once",
+          "task": "Mark rays from O through both tangencies and both exits. Shade the near annular sector first, then compute just one remaining visible side piece.",
+          "card": "circular-segment"
+        },
+        "connect": {
+          "label": "Deciding which side of the tangent is visible",
+          "task": "Place a test point inside triangle OTU and another on the outer arc TU. Trace the segments to A and decide which point lies behind the pillar."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Start with the entire disk. Subtract the wedge between Alice’s two tangent rays and restore the area in that wedge before the pillar. Compare this with your sector sum."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-a-geometry-7": {
+    "practiceCard": "circle-equation",
+    "insight": "Both circles pass through P. Using P as the origin makes their equations share the same quadratic terms and gives the line PY by subtraction.",
+    "check": "Keep every coordinate in the same translated frame when testing the midpoint of BC.",
+    "diagnostic": {
+      "question": "Which step in locating Z on the trapezoid needs another look?",
+      "choices": {
+        "concept": {
+          "label": "Getting a line from two circles",
+          "task": "Write two circle equations through (0,0), each with quadratic part x²+y². Subtract them. Which two common points lie on the resulting line?",
+          "card": "radical-axis"
+        },
+        "starting": {
+          "label": "Placing the short base on the correct side",
+          "task": "Put A at the origin and B at (21,0). Compute the height from the trapezoid’s area. Try both possible horizontal displacements of D and check angle ADC."
+        },
+        "recognition": {
+          "label": "Making the circle equations short",
+          "task": "Translate P to the origin, then write the circle through B and C as x²+y²+ux+vy=0. Use just B and C to obtain two linear equations for u and v.",
+          "card": "circle-equation"
+        },
+        "carelessness": {
+          "label": "Taking the already-known intersection",
+          "task": "Substitute y=43x in the first circle and factor out x. Which root represents P, and which one gives the coordinates of Y?"
+        },
+        "timing": {
+          "label": "Computing both circle centers and radii",
+          "task": "Work with the coefficients of x and y in each circle equation. Find their common chord by subtraction before calculating any center or radius."
+        },
+        "connect": {
+          "label": "Checking the final intersection with BC",
+          "task": "Average the translated B and C coordinates. Substitute that point into 27y=14x−186, then use the length of BC to recover BZ."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your construction against coordinates with A=(0,0), B=(21,0), C=(12,12), D=(5,12). Translate your proposed Z relative to P and test whether it lies on XY.",
+          "card": "coordinate-bash"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-smt-general-21": {
+    "practiceCard": "geometric-series",
+    "insight": "The 31 textboxes remain available at every stage. Count the new images and the retained one together for each starting image.",
+    "check": "Compare both neighboring stages and use stage zero for the initial seven images.",
+    "diagnostic": {
+      "question": "Which part of the image-pool update needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Turning one stage into a growth factor",
+          "task": "Start with one image and 31 textboxes. Count the new memes, then count all images available at the start of the next stage. Repeat with two starting images.",
+          "card": "geometric-series"
+        },
+        "starting": {
+          "label": "Deciding which pool changes",
+          "task": "Draw two columns for images and textboxes at stages 0 and 1. In each column mark exactly what the problem says is retained."
+        },
+        "recognition": {
+          "label": "Removing the factor of seven",
+          "task": "Write the image count as 7 times a power. Divide both sides of the threshold comparison by 7. What number must that power exceed?"
+        },
+        "carelessness": {
+          "label": "Starting the count one stage too early",
+          "task": "Check your expression at s=0 and s=1. Do these give 7 and the count from one full update?"
+        },
+        "timing": {
+          "label": "Computing millions of individual memes",
+          "task": "Replace 32 by 2⁵. Use 2¹⁰=1024 to compare 32⁴ with a million, then check the preceding power.",
+          "card": "exponent-laws"
+        },
+        "connect": {
+          "label": "Proving this is the first qualifying stage",
+          "task": "Write consecutive powers bracketing one million. Explain why the monotone growth rules out every earlier stage."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Reduce the textbox count to 3 and begin with two images. List the first three stage counts and see whether your proposed updating rule reproduces them."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2020-bmt-geometry-7": {
     "practiceCard": "power-of-a-point",
     "insight": "P is equidistant from A and O. In the power equation that equality turns the two pieces of chord AQ into a product involving the whole chord.",
