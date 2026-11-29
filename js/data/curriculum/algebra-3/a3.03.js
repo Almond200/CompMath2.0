@@ -565,7 +565,7 @@ By Vieta for the given cubic: $-2p=\tfrac n6$, $p^2=n-11$, $q^2=400$. Eliminatin
 
 __Existence.__ For $n=132$: $p=-11$, $q=\pm20$, so $a,b,c$ are the roots of $t^3-11t-20=(t-4)(t^2+4t+5)$: $4$ and $-2\pm i$. Their squares $16$ and $3\mp4i$ are the roots of the given cubic, and the eight signed sums take exactly seven values (only $\pm(a+b+c)$ coincide). So the greatest $n$ is $132$.
 
-This is the shape of refinement 2 in the specification: the symmetric computation shows what is forced, and a separate check shows that the forced case occurs and has no further coincidences.`
+This is a common shape for such arguments: the symmetric computation shows what is forced, and a separate check shows that the forced case occurs and has no further coincidences.`
     },
     "p-hmmt08": {
       kind: "practice", slug: "2008-hmmt-february-algebra-5",

@@ -52,6 +52,6 @@ The specification's transfer checks: 2026 AIME I 5 and 10 (G2.12.4: recover an a
 
 | Chapter | Stage | Notes |
 |---|---|---|
-| G2.12 | S1 planned | |
+| G2.12 | S4 written and verified | 64 items; 7 figures; `verify/g2_12.py` 49 values. The transfer checks 2026 AIME I 5 (Example) and 10 (Challenge) are placed; 2007 AIME II 11's rolling count is the chapter's warning about tracking the turning of the contact direction. |
 | G2.13 | S1 planned | |
 | G2.14 | S1 planned | |
