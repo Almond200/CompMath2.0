@@ -6307,8 +6307,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): equal water volumes in the two positions."
     ],
     "2019 SMT Geometry, Problem 6": [
-      2300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the reflection of the orthocentre lies on the circumcircle."
+      2150,
+      "2300 to 2150. The 2000-rated 2018 AMC 10B #17 anchor extracts lengths from right triangles. Here the 5–12–13 and 9–12–15 triangles give the chord segments immediately. One intersecting-chords equation locates D, and a common base DE gives the area without computing BD or CD."
     ],
     "2019 SMT Geometry, Problem 7": [
       2600,
@@ -24687,8 +24687,8 @@
       "Find the area ratio of cyclically weighted squares and sum the infinite geometric area series in its reduced squarefree form. Rescaled 2026-11-20 (owner review of difficulty inflation): BMT estimates matched HMMT February at every position in the paper, though BMT is the easier tournament; every BMT estimate was mapped by one increasing scale, keeping their order, to sit between HMMT November and February."
     ],
     "2020 BMT Geometry, Problem 6": [
-      2440,
-      "Reviewed against the printed paper. Use alternating box corners to realize the three opposite edge pairs, then evaluate the determinant for the volume."
+      2200,
+      "2440 to 2200. The 1600-rated 2018 PUMaC B Geometry #2 anchor uses a section through a given axis. Here the solver must find the perpendicular bisector plane and recognize its triangle as a common base. After that single construction, the two pyramid heights add to a known edge."
     ],
     "2020 BMT Geometry, Problem 7": [
       2070,
@@ -25460,7 +25460,7 @@
     ],
     "2019 PUMaC Division A Geometry, Problem 4": [
       1950,
-      "Use equal circle powers on a perpendicular line together with a median-length identity to recover two squared side lengths. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      "Keep 1950 on both papers. As in the 2000-rated 2018 AMC 10B #16 anchor, one structural observation removes the extraneous unknowns. Center the coordinates at F and notice that the difference of squared distances to B and C depends only on the horizontal coordinate, which A and X share."
     ],
     "2019 PUMaC Division A Geometry, Problem 5": [
       2050,
@@ -25496,7 +25496,7 @@
     ],
     "2019 PUMaC Division B Geometry, Problem 5": [
       1950,
-      "Use equal circle powers on a perpendicular line together with a median-length identity to recover two squared side lengths. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      "Keep 1950 on both papers. As in the 2000-rated 2018 AMC 10B #16 anchor, one structural observation removes the extraneous unknowns. Center the coordinates at F and notice that the difference of squared distances to B and C depends only on the horizontal coordinate, which A and X share."
     ],
     "2019 PUMaC Division B Geometry, Problem 6": [
       2050,

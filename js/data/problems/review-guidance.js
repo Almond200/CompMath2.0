@@ -1,5 +1,137 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2020-bmt-geometry-6": {
+    "practiceCard": "prism-pyramid-volumes",
+    "insight": "The perpendicular bisector plane of a long edge contains the entire opposite edge. Its triangular section is a base for both halves.",
+    "check": "Label the base triangle and the two perpendicular heights before using the pyramid volume formula.",
+    "diagnostic": {
+      "question": "Which part of finding the tetrahedron’s volume needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding a plane perpendicular to the long edge",
+          "task": "Mark the midpoint M of AB. Given CA=CB and DA=DB, locate C and D relative to the perpendicular bisector plane of AB. Which triangle in that plane cuts the solid?",
+          "card": "perpendicular-bisector-locus"
+        },
+        "starting": {
+          "label": "Locating the second length-6 edge",
+          "task": "Label one edge AB with length 6. In each face containing AB, mark the two sides of length 5. Which edge still needs a length?"
+        },
+        "recognition": {
+          "label": "Getting the sides of the triangular section",
+          "task": "Draw face ABC with base AB=6 and sides of length 5. Find the median CM. Repeat in face ABD and label the three sides of MCD."
+        },
+        "carelessness": {
+          "label": "Using the correct height for each pyramid",
+          "task": "Use MCD as the base and A as the apex. Locate the foot of the perpendicular from A. What is the height, and how does it change for apex B?",
+          "card": "prism-pyramid-volumes"
+        },
+        "timing": {
+          "label": "Spending too long finding a dihedral angle",
+          "task": "Cut the 4,4,6 section in half to find its area. Use that section as a base and complete the volume calculation using only lengths."
+        },
+        "connect": {
+          "label": "Combining the two halves",
+          "task": "Write the two pyramid volumes with the area of MCD as a common factor. Which original edge gives the sum of their heights?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try the box construction. Find the three squared side lengths from face diagonals 5, 5 and 6, then subtract the four corner pyramids.",
+          "card": "isosceles-tetrahedron"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-a-geometry-4": {
+    "practiceCard": "distance-midpoint",
+    "insight": "Moving perpendicular to BC preserves the difference of squared distances to B and C. The midpoint gives their sum.",
+    "check": "Label AB² with c and AC² with b before applying the weights.",
+    "diagnostic": {
+      "question": "Which step in recovering the two squared side lengths needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Seeing why A and X give the same difference",
+          "task": "Put B at (−3,0) and C at (3,0). For a point (u,v), subtract its two squared distances. Which coordinate disappears, and which one stays fixed along AX?",
+          "card": "distance-midpoint"
+        },
+        "starting": {
+          "label": "Choosing an origin for the diagram",
+          "task": "Sketch BC horizontally with its midpoint F at zero. Label B and C, then draw AX. Which coordinate can you reuse when you write A and X?"
+        },
+        "recognition": {
+          "label": "Using the median length to get a second equation",
+          "task": "Write the median formula for AF in triangle ABC. Substitute BF=3 and AF²=247. Which combination of b and c do you obtain?",
+          "card": "apollonius-theorem"
+        },
+        "carelessness": {
+          "label": "Reversing b and c in the final sum",
+          "task": "Mark B and C with their distances 3 and 5 from X. Identify the larger of AB² and AC² from the signed difference. Label the coefficient of that larger square in 2c+3b."
+        },
+        "timing": {
+          "label": "Trying to find both heights above BC",
+          "task": "Write the two squared-distance equations for X and subtract them before solving for a height. Then add the corresponding equations for A using AF²."
+        },
+        "connect": {
+          "label": "Using the sum and difference together",
+          "task": "On two lines write c+b=512 and c−b=−16. Add them to isolate c, then verify your value of b in both equations."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw circles centered at B and C through X. Locate their radical axis using BC and X, then write the power of A with respect to each circle.",
+          "card": "radical-axis"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-smt-geometry-6": {
+    "practiceCard": "power-of-a-point",
+    "insight": "The altitude line gives both a pair of intersecting chords and a common base for the two triangles in BDCE.",
+    "check": "Mark A, H, D and E in order on the altitude line before reading off DE.",
+    "diagnostic": {
+      "question": "Where did finding the area of BDCE get difficult?",
+      "choices": {
+        "concept": {
+          "label": "Pairing the four chord segments",
+          "task": "Mark the intersection H of chords BC and AD. Trace each complete chord and write the product of its two pieces. Which unknown does the equality determine?",
+          "card": "power-of-a-point"
+        },
+        "starting": {
+          "label": "Splitting the 13–14–15 triangle",
+          "task": "Look for two right triangles with a common leg, hypotenuses 13 and 15, and other legs that sum to 14. Label BH, HC and AH.",
+          "card": "triangle-13-14-15"
+        },
+        "recognition": {
+          "label": "Choosing a base for the concave quadrilateral",
+          "task": "Draw segment DE inside BDCE. Use it as the base of both triangles and drop perpendiculars from B and C to its line. What do their heights add to?",
+          "card": "quadrilateral-diagonal-area"
+        },
+        "carelessness": {
+          "label": "Using HD where the problem gives DE=AD",
+          "task": "Place H at zero on a vertical number line, A at 12 and D at −15/4. Reflect A across D to place E, then measure DE."
+        },
+        "timing": {
+          "label": "Solving for several extra side lengths",
+          "task": "Leave BD, CD, BE and CE unlabelled. Express the area using just DE and BC. Which single chord calculation will supply the missing length?"
+        },
+        "connect": {
+          "label": "Using a height that lands beyond the base",
+          "task": "Extend DE through H. For triangles BDE and CDE, mark the distances from B and C to the extended line. Explain why each distance is a valid height."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use H as the origin, with B=(−5,0), C=(9,0) and A=(0,12). Write the circle through the three points and use its second vertical intercept to check D."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2020-bmt-discrete-math-7": {
     "practiceCard": "bounding-diophantine",
     "insight": "After shifting each variable down by one, the product grows too quickly for all three variables to be at least three.",
