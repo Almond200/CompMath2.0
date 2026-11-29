@@ -87,7 +87,8 @@
 .cp-work-proof .cp-btns { margin-left: auto; }
 .cp-choices { display: grid; gap: 6px; margin: 10px 0 4px; }
 .cp-choice { display: flex; align-items: baseline; gap: 10px; width: 100%; text-align: left; font: inherit; font-size: calc(15px * var(--tx));
-  line-height: 1.5; padding: 8px 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--bg-card); color: var(--text); cursor: pointer; }
+  line-height: 1.5; padding: 8px 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--bg-card); color: var(--text); cursor: pointer;
+  user-select: none; -webkit-user-select: none; touch-action: manipulation; }
 .cp-choice:hover { border-color: var(--bk-ink); background: var(--bk-soft); }
 .cp-choice-l { flex: none; font-weight: 750; color: var(--bk-ink); }
 .cp-choice.is-right { border-color: var(--bk-ink); background: var(--bk-soft); }

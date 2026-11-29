@@ -140,6 +140,17 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
   if (!/lc-wrong/.test(c.cls) || !c.sol || c.wrong.join() !== "A") fail("a wrong choice is not marked: " + JSON.stringify(c));
   await pick("ch-rotate", "B"); c = await cstate("ch-rotate");
   if (!/lc-right/.test(c.cls) || c.sol || c.right.join() !== "B" || c.wrong.length) fail("the right choice is not marked: " + JSON.stringify(c));
+  // Double-clicking the chosen answer takes it back; double-clicking a new choice still chooses it.
+  await pg.dblclick('[data-cp-pick="ch-rotate"][data-choice="B"]'); await pg.waitForTimeout(200); c = await cstate("ch-rotate");
+  const unpicked = await pg.evaluate(() => ({ res: document.querySelector('[data-cp-result="ch-rotate"]').hidden, show: document.querySelector('[data-cp-show="ch-rotate"]').disabled,
+    pressed: [...document.querySelectorAll('[data-cp-pick="ch-rotate"][aria-pressed="true"]')].length }));
+  if (c.right.length || c.wrong.length || !c.sol || !unpicked.res || !unpicked.show || unpicked.pressed) fail("double-clicking the chosen answer did not clear it: " + JSON.stringify([c, unpicked]));
+  await go("#/preview/geometry-2/g2.2/2"); c = await cstate("ch-rotate");
+  if (c.right.length || c.wrong.length) fail("a cleared choice came back after reload");
+  await pg.dblclick('[data-cp-pick="ch-rotate"][data-choice="A"]'); await pg.waitForTimeout(200); c = await cstate("ch-rotate");
+  if (c.wrong.join() !== "A") fail("double-clicking a new choice did not choose it: " + JSON.stringify(c));
+  await pg.focus('[data-cp-pick="ch-rotate"][data-choice="A"]'); await pg.keyboard.press("Delete"); await pg.waitForTimeout(200); c = await cstate("ch-rotate");
+  if (c.wrong.length) fail("Delete on the chosen answer did not clear it");
   // A proof problem: Show Solution waits for a written attempt, and the text survives a reload.
   if (SHELF.written.includes("geometry-2/G2.3")) {
     await go("#/preview/geometry-2/g2.3/3");
