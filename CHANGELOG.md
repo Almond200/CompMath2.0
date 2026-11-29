@@ -1,5 +1,7 @@
 # Changelog
 
+**Diagnostics audit, PR #508 (Codex, 2026-11-29).** Six more BMT, PUMaC and SMT discrete and geometry problems audited: 2020 BMT Discrete 9 to 2450, 2019 PUMaC Geometry A3/B4 to 1850, 2019 SMT Discrete 5 to 1900 and Geometry 7 to 2250, the others kept. All keys agree with the independent solves; the register covers 24 distinct problems. [Scope](PLAN.md)
+
 **Diagnostics audit, PR #506 (Codex, 2026-11-29).** Three geometry problems (four appearances) audited: 2020 BMT Geometry 6 to 2200, 2019 PUMaC Geometry A4/B5 kept at 1950 with the twins linked, 2019 SMT Geometry 6 to 2150. No key or wording questions remain; the register covers 18 distinct problems. [Scope](PLAN.md)
 
 **Diagnostics audit, PRs #502 and #504 (Codex, 2026-11-29).** Six more BMT, PUMaC and SMT problems (nine appearances) solved from their statements, with worked routes, Mark your mistake choices and provisional ratings (2019 SMT Algebra 6 to 2100, 2019 PUMaC NT A4/B7 to 2250, 2019 SMT Discrete 6 to 2200). The PUMaC NT A4/B7 prompt now uses the indexed summand (1013), with the printed discrepancy explained beside the official solution; a regression test ties each displayed summand to its answer. The register covers 15 distinct problems. [Scope](PLAN.md)
