@@ -46,7 +46,7 @@ For $I$: the bisectors make the angles $\frac B2$ and $\frac C2$ at $B$ and $C$,
 For $O$: the angle $A$ is inscribed in the circumcircle and stands on the arc $BC$ not containing $A$, so the central angle on that arc is $2A$ (G1.7.4). When $A$ is obtuse that arc is the major arc, more than $180^\circ$, and the angle $\angle BOC$ of triangle $BOC$ is the other one, $360^\circ-2A$.
 
 For $H$: let $BE$ and $CF$ be the altitudes from $B$ and $C$. If $C$ is acute, the foot $E$ lies on ray $CA$, and the right triangle $BEC$ gives $\angle EBC=90^\circ-C$; if $B$ is acute, likewise $\angle FCB=90^\circ-B$. When both are acute, $H$ lies on both rays $BE$ and $CF$ on $A$'s side of $BC$, and the triangle $HBC$ has angles $90^\circ-C$ and $90^\circ-B$ at $B$ and $C$, so
-$$\angle BHC=180^\circ-(90^\circ-B)-(90^\circ-C)=B+C=180^\circ-A.$$
+$$\begin{aligned}\angle BHC&=180^\circ-(90^\circ-B)-(90^\circ-C)\\&=B+C=180^\circ-A.\end{aligned}$$
 If $B$ is obtuse, the picture changes and so does the answer. Now $F$ lies on the extension of $AB$ beyond $B$, and the right triangle $CFB$ has the angle $180^\circ-B$ at $B$, so $\angle HCB=\angle FCB=B-90^\circ$. The foot $E$ is on side $AC$, and $H$ lies on line $EB$ beyond $B$, so $\angle HBC=180^\circ-\angle EBC=90^\circ+C$. Then $\angle BHC=180^\circ-(B-90^\circ)-(90^\circ+C)=180^\circ-B-C=A$. Checkpoint {{ref:c-bhc}} tests the difference.
 
 {{fig:center-angles}}
@@ -104,7 +104,7 @@ The tool behind it is the section formula: the point $P$ of segment $XY$ with $X
 
 :::theorem thm-mass | Mass points | mass-point theorem
 Let $m_A$, $m_B$, $m_C$ be positive numbers. Let $D$ on $BC$, $E$ on $CA$ and $F$ on $AB$ satisfy $\dfrac{BD}{DC}=\dfrac{m_C}{m_B}$, $\dfrac{CE}{EA}=\dfrac{m_A}{m_C}$ and $\dfrac{AF}{FB}=\dfrac{m_B}{m_A}$. Then $AD$, $BE$ and $CF$ pass through one point $G$, and
-$$\frac{AG}{GD}=\frac{m_B+m_C}{m_A},\qquad\frac{BG}{GE}=\frac{m_C+m_A}{m_B},\qquad\frac{CG}{GF}=\frac{m_A+m_B}{m_C}.$$
+$$\begin{gathered}\frac{AG}{GD}=\frac{m_B+m_C}{m_A},\qquad\frac{BG}{GE}=\frac{m_C+m_A}{m_B},\\\frac{CG}{GF}=\frac{m_A+m_B}{m_C}.\end{gathered}$$
 :::
 
 Let $M=m_A+m_B+m_C$ and $G=\frac{m_AA+m_BB+m_CC}M$. By the section formula, $D=\frac{m_BB+m_CC}{m_B+m_C}$, so $G=\frac{m_AA+(m_B+m_C)D}M$ is the point of segment $AD$ with $AG:GD=(m_B+m_C):m_A$. The same computation puts $G$ on $BE$ and $CF$ with the stated ratios.
@@ -208,7 +208,7 @@ The first is the area form of a ratio on a line: if $P$ is on cevian $AD$, the t
 
 :::theorem thm-ratio-sum | The cevian ratio sum | cevian ratio sum
 Let $AD$, $BE$, $CF$ be cevians of triangle $ABC$ through an interior point $P$. Then
-$$\frac{PD}{AD}=\frac{[PBC]}{[ABC]},\qquad\text{so}\qquad\frac{PD}{AD}+\frac{PE}{BE}+\frac{PF}{CF}=1.$$
+$$\begin{gathered}\frac{PD}{AD}=\frac{[PBC]}{[ABC]},\quad\text{so}\\\frac{PD}{AD}+\frac{PE}{BE}+\frac{PF}{CF}=1.\end{gathered}$$
 Equivalently, $\dfrac{AP}{PD}=\dfrac{[PAB]+[PCA]}{[PBC]}$.
 :::
 
@@ -597,7 +597,7 @@ __Not special to equilateral triangles.__ Nothing used the angles: the ratio is 
       kind: "practice", slug: "1988-aime-12",
       answer: "441", prompt: "Enter abc.",
       solution: String.raw`By the {{ref:thm-ratio-sum}}, $\frac d{a+d}+\frac d{b+d}+\frac d{c+d}=1$ with $d=3$. Clearing denominators,
-$$3\left[(b+3)(c+3)+(c+3)(a+3)+(a+3)(b+3)\right]=(a+3)(b+3)(c+3).$$
+$$\begin{aligned}&3\big[(b+3)(c+3)+(c+3)(a+3)\\&\qquad+(a+3)(b+3)\big]\\&\quad=(a+3)(b+3)(c+3).\end{aligned}$$
 The left side is $3(ab+bc+ca)+18(a+b+c)+81$ and the right side is $abc+3(ab+bc+ca)+9(a+b+c)+27$. The products of pairs cancel, and $abc=9(a+b+c)+54=9\cdot43+54=441$.`
     },
     "p-aime92": {
@@ -650,7 +650,7 @@ __The area.__ The map halving every distance from $H$ takes $A$, $B$, $C$ to $I$
       kind: "practice", slug: "2013-smt-general-24",
       answer: "2-sqrt(3)", prompt: "Enter the square of the distance.",
       solution: String.raw`Put the right angle at the origin and the legs $1$ and $\sqrt3$ on the axes. The circumcenter is the midpoint of the hypotenuse, $\left(\frac12,\frac{\sqrt3}2\right)$. The incenter is $(r,r)$ with $r=\frac{1+\sqrt3-2}2=\frac{\sqrt3-1}2$ (a right triangle's inradius is $\frac{a+b-c}2$, a case of the {{ref:thm-tangent}}). Then
-$$OI^2=\left(\tfrac12-r\right)^2+\left(\tfrac{\sqrt3}2-r\right)^2=\left(1-\tfrac{\sqrt3}2\right)^2+\left(\tfrac12\right)^2=2-\sqrt3.$$`
+$$\begin{aligned}OI^2&=\left(\tfrac12-r\right)^2+\left(\tfrac{\sqrt3}2-r\right)^2\\&=\left(1-\tfrac{\sqrt3}2\right)^2+\left(\tfrac12\right)^2=2-\sqrt3.\end{aligned}$$`
     },
     "c-viv": {
       kind: "checkpoint",
@@ -675,7 +675,7 @@ __The circle.__ The cheese is the incircle, whose radius is a third of the heigh
 {{fig:aime23}}
 
 Let $D'$, $E'$, $F'$ be the feet of the perpendiculars from $P$ to $BC$, $CA$, $AB$, and $\theta$ the common angle ({{ref:fig:aime23}}). In the right triangle $PD'D$ the angle at $D$ is $\angle CDP=\theta$, so $D'$ is at the signed distance $PD'\cot\theta$ from $D$, measured from $D$ toward $C$ (if $\theta$ were obtuse this would be negative, and $D'$ would lie toward $B$). Hence, in every case,
-$$BD'=BD+PD'\cot\theta,\qquad CE'=CE+PE'\cot\theta,\qquad AF'=AF+PF'\cot\theta,$$
+$$\begin{gathered}BD'=BD+PD'\cot\theta,\\CE'=CE+PE'\cot\theta,\\AF'=AF+PF'\cot\theta,\end{gathered}$$
 the second and third in the same way, measuring from $E$ toward $A$ and from $F$ toward $B$, the sides of the angles $AEP$ and $BFP$.
 
 Add the three equations. The left side is $\frac32\cdot55$ by the {{ref:thm-feet}}, and $PD'+PE'+PF'$ is the height $\frac{55\sqrt3}2$ by the {{ref:thm-viviani}}:
@@ -818,7 +818,7 @@ __The distance.__ $A'O^2=\frac{189}4+\left(\frac{5\sqrt3}2+2\sqrt3\right)^2=\fra
     "ch-aime16": {
       kind: "practice", slug: "2016-aime-i-6",
       answer: "13", prompt: "Enter p + q.",
-      solution: String.raw`__The arc midpoint.__ $D$ is where the bisector from $C$ meets the circle again: the midpoint of arc $AB$ ({{ref:fig:aime16}}). As in Review Problem {{ref:r-ahsme66}}, $DA=DB=DI$: $\angle DAI=\angle DAB+\angle BAI=\frac C2+\frac A2=\angle DIA$.
+      solution: String.raw`__The arc midpoint.__ $D$ is where the bisector from $C$ meets the circle again: the midpoint of arc $AB$ ({{ref:fig:aime16}}). As in {{ref:r-ahsme66}}, $DA=DB=DI$: $\angle DAI=\angle DAB+\angle BAI=\frac C2+\frac A2=\angle DIA$.
 
 {{fig:aime16}}
 

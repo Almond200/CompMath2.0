@@ -162,9 +162,9 @@ $$b^2m+c^2n=a\left(d^2+mn\right).$$
 :::
 
 Put line $BC$ on a number line with $D$ at $0$, so $B=-m$ and $C=n$, and let $H=h$ be the foot of the perpendicular from $A$, with $AH=k$ ({{ref:fig:stewart}}). Three right triangles share the leg $AH$:
-$$c^2=k^2+(h+m)^2,\qquad d^2=k^2+h^2,\qquad b^2=k^2+(h-n)^2.$$
+$$\begin{gathered}c^2=k^2+(h+m)^2,\qquad d^2=k^2+h^2,\\b^2=k^2+(h-n)^2.\end{gathered}$$
 Subtracting the middle equation, $c^2=d^2+m^2+2hm$ and $b^2=d^2+n^2-2hn$. Multiply the first by $n$ and the second by $m$, and add: the $h$ terms cancel, and
-$$c^2n+b^2m=(m+n)d^2+mn(m+n)=a\left(d^2+mn\right).$$
+$$\begin{aligned}c^2n+b^2m&=(m+n)d^2+mn(m+n)\\&=a\left(d^2+mn\right).\end{aligned}$$
 The signed coordinate $h$ handles every position of the foot at once.
 
 A memory aid: "a man and his dad put a bomb in the sink", $man+dad=bmb+cnc$, which is the same equation.
@@ -208,10 +208,10 @@ $$K^2=(s-a)(s-b)(s-c)(s-d).$$
 Let the sides be $AB=a$, $BC=b$, $CD=c$, $DA=d$. If both pairs of opposite sides are parallel, $ABCD$ is a rectangle, and the formula gives $K^2=a^2b^2$. Otherwise name the vertices so that lines $DA$ and $CB$ are not parallel and meet at $E$ beyond $A$ and $B$, so $a<c$ ({{ref:fig:brahmagupta-proof}}).
 
 __Similar triangles.__ The exterior angle of the cyclic quadrilateral at $A$ equals the interior angle at $C$ (Section G2.3.2), so triangles $EAB$ and $ECD$ share the angle at $E$ and have $\angle EAB=\angle ECD$: they are similar, with $E\leftrightarrow E$, $A\leftrightarrow C$, $B\leftrightarrow D$, and ratio $r=\dfrac ac$. With $x=EA$ and $y=EB$, this says $x=r(y+b)$ and $y=r(x+d)$. Solving,
-$$ED=x+d=\frac{c(ab+cd)}{c^2-a^2},\qquad EC=y+b=\frac{c(ad+bc)}{c^2-a^2}.$$
+$$\begin{gathered}ED=x+d=\frac{c(ab+cd)}{c^2-a^2},\\EC=y+b=\frac{c(ad+bc)}{c^2-a^2}.\end{gathered}$$
 
 __Heron.__ Then $ED+EC=\dfrac{c(a+c)(b+d)}{c^2-a^2}=\dfrac{c(b+d)}{c-a}$ and $ED-EC=\dfrac{c(a-c)(b-d)}{c^2-a^2}=\dfrac{c(d-b)}{c+a}$. The four factors of Heron's formula for triangle $ECD$ (in the form $16K^2=(p+q+r)(-p+q+r)(p-q+r)(p+q-r)$) become
-$$\frac{c(b+c+d-a)}{c-a},\quad\frac{c(a+b+d-c)}{c-a},\quad\frac{c(a+c+d-b)}{c+a},\quad\frac{c(a+b+c-d)}{c+a},$$
+$$\begin{gathered}\frac{c(b+c+d-a)}{c-a},\quad\frac{c(a+b+d-c)}{c-a},\\\frac{c(a+c+d-b)}{c+a},\quad\frac{c(a+b+c-d)}{c+a},\end{gathered}$$
 and since $b+c+d-a=2(s-a)$ and so on, $[ECD]^2=\dfrac{c^4(s-a)(s-b)(s-c)(s-d)}{(c^2-a^2)^2}$.
 
 __The area.__ Triangle $EAB$ is the smaller similar triangle, with area $r^2[ECD]$, so $K=[ECD]-[EAB]=(1-r^2)[ECD]=\dfrac{c^2-a^2}{c^2}[ECD]$, and squaring gives the formula.
@@ -293,7 +293,7 @@ Short reference versions: [[ptolemys-theorem]], [[stewarts-theorem]], [[brahmagu
 __Ptolemy.__ $P$ is on arc $AC$, so the order is $A$, $B$, $C$, $P$ and quadrilateral $ABCP$ is cyclic. The {{ref:thm-ptolemy}} gives $BP\cdot AC=AB\cdot PC+BC\cdot AP$, and dividing by the side $6$, $BP=AP+PC$ (the {{ref:cor-equilateral}} with the letters changed).
 
 __The sum $AP+PC$.__ We know the product, $AP\cdot PC=10$, and need the sum. The angle at $P$ is $\angle APC=180^\circ-\angle ABC=120^\circ$ (opposite angles of $ABCP$). Drop the perpendicular from $A$ to line $PC$; its foot $H$ is beyond $P$, and $\angle APH=60^\circ$, so $PH=\tfrac12AP$ and $AH=\tfrac{\sqrt3}2AP$. In right triangle $AHC$,
-$$AC^2=\left(PC+\tfrac12AP\right)^2+\tfrac34AP^2=AP^2+AP\cdot PC+PC^2.$$
+$$\begin{aligned}AC^2&=\left(PC+\tfrac12AP\right)^2+\tfrac34AP^2\\&=AP^2+AP\cdot PC+PC^2.\end{aligned}$$
 So $36=AP^2+PC^2+10$, and $(AP+PC)^2=AP^2+PC^2+2\cdot10=26+20=46$.
 
 __The answer.__ $BP=AP+PC=\sqrt{46}$. (The identity $AC^2=AP^2+AP\cdot PC+PC^2$ for a $120^\circ$ angle reappears in Chapter G2.7 as a case of the law of cosines.)`

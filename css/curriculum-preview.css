@@ -23,6 +23,8 @@
 /* Running text: inline math keeps its trailing punctuation; a wide display scrolls by itself. */
 .cp-root .cp-nw { white-space: nowrap; }
 .cp-root .cp-display { margin: 6px 0 16px; overflow-x: auto; overflow-y: hidden; padding: 2px 0; }
+/* A display in a solution or prose that is still too wide for a phone scrolls instead of being cut off. */
+.cp-root .katex-display { overflow-x: auto; overflow-y: hidden; padding: 2px 0; }
 /* Lists are plain bullets and numbers, as in a printed book. */
 .cp-list { margin: 0 0 14px; padding-left: 22px; }
 .cp-list li { margin: 0 0 6px; font-size: calc(15.5px * var(--tx)); line-height: 1.75; color: var(--text); }

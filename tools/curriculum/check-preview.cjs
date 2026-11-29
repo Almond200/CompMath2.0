@@ -52,7 +52,7 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
         // KaTeX draws radicals and some delimiters as small SVGs; a figure rule must not collapse them.
         flat: [...document.querySelectorAll(".cp-root .katex svg")].filter(v => v.getBoundingClientRect().height < 0.5 && v.getBoundingClientRect().width > 0).length,
         smallest: Math.min(Infinity, ...[...document.querySelectorAll(".cp-fig > svg text")].map(t => t.getBoundingClientRect().height).filter(h => h > 0)),
-        wide: [...document.querySelectorAll(".cp-display")].filter(e => e.scrollWidth > e.clientWidth + 1).map(e => e.textContent.slice(0, 40)) }));
+        wide: [...document.querySelectorAll(".cp-display, .cp-root .katex-display")].filter(e => !e.closest(".prob-statement") && e.scrollWidth > e.clientWidth + 1).map(e => e.textContent.slice(0, 40)) }));
       const tag = `${width}/${theme} ${p}`;
       if (r.katex) fail(`${tag}: ${r.katex} KaTeX errors`);
       if (r.flat) fail(`${tag}: ${r.flat} KaTeX glyph(s) drawn with zero height (a CSS rule is resizing KaTeX's SVGs)`);

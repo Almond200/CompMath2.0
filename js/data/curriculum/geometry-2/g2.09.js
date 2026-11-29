@@ -438,7 +438,7 @@ The invariant $\frac1{r_1^2}+\frac1{r_2^2}$ is the key: perpendicular radii of a
       title: "Completing two squares",
       problem: String.raw`Describe the curve $4x^2+9y^2-8x+18y-23=0$: its center, its semi-axes and its foci.`,
       solution: String.raw`Group the $x$ terms and the $y$ terms, and complete each square:
-$$4\left(x^2-2x+1\right)+9\left(y^2+2y+1\right)=23+4+9,\qquad4(x-1)^2+9(y+1)^2=36.$$
+$$\begin{gathered}4\left(x^2-2x+1\right)+9\left(y^2+2y+1\right)=23+4+9,\\4(x-1)^2+9(y+1)^2=36.\end{gathered}$$
 Dividing by $36$, $\frac{(x-1)^2}9+\frac{(y+1)^2}4=1$: an ellipse centered at $(1,-1)$ with semi-axes $3$ (horizontal) and $2$ (vertical). Then $c=\sqrt{9-4}=\sqrt5$, and the foci are $\left(1\pm\sqrt5,-1\right)$.
 
 The only care needed is in the constants: the $+1$ added inside each bracket is multiplied by the coefficient outside, so $4$ and $9$, not $1$ and $1$, go to the right side.`
@@ -483,7 +483,7 @@ The rearrangement was chosen to make perfect squares appear: the terms $y^4$ and
       kind: "example", slug: "1971-ahsme-19",
       title: "One point means a double root",
       solution: String.raw`Substitute the line into the ellipse: $x^2+4(mx+1)^2=1$, that is, $\left(1+4m^2\right)x^2+8mx+3=0$. A line meets an ellipse in exactly one point when it is tangent, which is when this quadratic has a double root:
-$$64m^2-12\left(1+4m^2\right)=16m^2-12=0,\qquad m^2=\tfrac34,$$
+$$\begin{gathered}64m^2-12\left(1+4m^2\right)=16m^2-12=0,\\m^2=\tfrac34,\end{gathered}$$
 choice (C). The theorem's formula gives it at once: here $a^2=1$, $b^2=\frac14$ and $k=1$, so $1=m^2+\frac14$.`
     },
     "ex-amc18": {
@@ -675,7 +675,7 @@ __The answer.__ $DT^2-DA^2=600-504=96$, for either sign of $n_2$. The parabola's
       kind: "practice", slug: "2025-hmmt-november-theme-10",
       answer: "(sqrt(7)+1)/2", prompt: "Enter the slope.",
       solution: String.raw`__A family of curves through the four points.__ For any numbers $\lambda$, $\mu$, the curve
-$$\lambda\left(x^2+xy+y^2-20\right)+\mu\left(2x^2-xy+y^2-25\right)=0$$
+$$\begin{aligned}&\lambda\left(x^2+xy+y^2-20\right)\\&\quad+\mu\left(2x^2-xy+y^2-25\right)=0\end{aligned}$$
 passes through all four intersection points. A pair of opposite sides of the parallelogram is a pair of parallel lines, $(y-sx)^2=c^2$, which is a degenerate conic through the four points; so look for members of the family whose quadratic part is a perfect square, $B^2-4AC=0$.
 
 __The condition.__ With $\mu=1$ the quadratic part is $(\lambda+2)x^2+(\lambda-1)xy+(\lambda+1)y^2$, and $B^2-4AC=(\lambda-1)^2-4(\lambda+2)(\lambda+1)=-\left(3\lambda^2+14\lambda+7\right)$. So $\lambda=\frac{-7\pm2\sqrt7}3$, one value for each pair of opposite sides.

@@ -218,11 +218,11 @@ $$K=\sqrt{s(s-a)(s-b)(s-c)}.$$
 By the {{ref:thm-sinarea}}, $4K=2bc\sin A$, and by the {{ref:thm-loc}}, $2bc\cos A=b^2+c^2-a^2$. Square and subtract, using $\sin^2A=1-\cos^2A$:
 $$16K^2=4b^2c^2-\left(b^2+c^2-a^2\right)^2.$$
 The right side is a difference of squares, and each factor is again a difference of squares:
-$$\begin{aligned}16K^2&=\left(2bc-b^2-c^2+a^2\right)\left(2bc+b^2+c^2-a^2\right)\\&=\left(a^2-(b-c)^2\right)\left((b+c)^2-a^2\right)\\&=(a-b+c)(a+b-c)(b+c-a)(a+b+c).\end{aligned}$$
+$$\begin{aligned}16K^2&=\left(2bc-b^2-c^2+a^2\right)\\&\qquad\cdot\left(2bc+b^2+c^2-a^2\right)\\&=\left(a^2-(b-c)^2\right)\left((b+c)^2-a^2\right)\\&=(a-b+c)(a+b-c)\\&\qquad\cdot(b+c-a)(a+b+c).\end{aligned}$$
 With $a+b+c=2s$, the factors are $2(s-b)$, $2(s-c)$, $2(s-a)$ and $2s$, so $16K^2=16s(s-a)(s-b)(s-c)$.
 
 Three formulas now connect the area to the triangle's two circles:
-$$K=\sqrt{s(s-a)(s-b)(s-c)},\qquad K=rs,\qquad K=\frac{abc}{4R}.$$
+$$\begin{gathered}K=\sqrt{s(s-a)(s-b)(s-c)},\\K=rs,\qquad K=\frac{abc}{4R}.\end{gathered}$$
 The second is G1.6.2 (three triangles from the incenter), the third is the {{ref:cor-abc}}. Given the sides, all three of $K$, $r$ and $R$ follow.
 
 {{item:ex-heron}}
@@ -243,7 +243,7 @@ The second is G1.6.2 (three triangles from the incenter), the third is the {{ref
 ### Stewart's theorem, a second time
 
 Let $D$ be on side $BC$, with $BD=m$, $DC=n$, $AD=d$, and $\theta=\angle ADB$ ({{ref:fig:stewart}}). Then $\angle ADC=180^\circ-\theta$, and the law of cosines in the two triangles gives
-$$c^2=m^2+d^2-2md\cos\theta,\qquad b^2=n^2+d^2+2nd\cos\theta.$$
+$$\begin{gathered}c^2=m^2+d^2-2md\cos\theta,\\b^2=n^2+d^2+2nd\cos\theta.\end{gathered}$$
 Multiply the first by $n$, the second by $m$, and add; the cosine terms cancel:
 $$b^2m+c^2n=(m+n)\left(d^2+mn\right)=a\left(d^2+mn\right).$$
 This is Stewart's theorem (G2.5.5), which Chapter G2.5 proved with two right triangles and a signed coordinate. The cosine proof is shorter, and its idea, cancelling a cosine between supplementary angles, applies wherever two triangles meet along a line.
@@ -268,13 +268,13 @@ Brahmagupta's formula (G2.5.6) gives the area of a cyclic quadrilateral from its
 
 :::theorem thm-bretsch | Bretschneider's formula | Bretschneider's formula
 Let $ABCD$ be a convex quadrilateral with $AB=a$, $BC=b$, $CD=c$, $DA=d$, semiperimeter $s$ and area $K$. Then
-$$K^2=(s-a)(s-b)(s-c)(s-d)-abcd\cos^2\frac{A+C}2.$$
+$$\begin{aligned}K^2&=(s-a)(s-b)(s-c)(s-d)\\&\quad-abcd\cos^2\frac{A+C}2.\end{aligned}$$
 :::
 
 The diagonal $BD$ splits the quadrilateral into triangles $ABD$ and $CBD$ ({{ref:fig:bretschneider}}). By the {{ref:thm-sinarea}}, $2K=ad\sin A+bc\sin C$. By the {{ref:thm-loc}} in both triangles, $BD^2=a^2+d^2-2ad\cos A=b^2+c^2-2bc\cos C$, so $\frac12\left(a^2+d^2-b^2-c^2\right)=ad\cos A-bc\cos C$. Square both equations and add:
-$$4K^2+\tfrac14\left(a^2+d^2-b^2-c^2\right)^2=a^2d^2+b^2c^2-2abcd\cos(A+C).$$
+$$\begin{gathered}4K^2+\tfrac14\left(a^2+d^2-b^2-c^2\right)^2\\=a^2d^2+b^2c^2-2abcd\cos(A+C).\end{gathered}$$
 Write $\cos(A+C)=2\cos^2\frac{A+C}2-1$, so the right side is $(ad+bc)^2-4abcd\cos^2\frac{A+C}2$. Multiply by $4$:
-$$16K^2=4(ad+bc)^2-\left(a^2+d^2-b^2-c^2\right)^2-16abcd\cos^2\tfrac{A+C}2.$$
+$$\begin{aligned}16K^2&=4(ad+bc)^2-\left(a^2+d^2-b^2-c^2\right)^2\\&\quad-16abcd\cos^2\tfrac{A+C}2.\end{aligned}$$
 The first two terms factor as in the proof of {{ref:thm-heron}}: $\left((b+c)^2-(a-d)^2\right)\left((a+d)^2-(b-c)^2\right)$, a product of four factors that equal $2(s-a)$, $2(s-d)$, $2(s-b)$, $2(s-c)$. Dividing by $16$ gives the formula.
 
 {{fig:bretschneider}}
@@ -447,7 +447,7 @@ __The lesson.__ The data looked like three conditions but were only two. A trian
 __The angles at E.__ Let $\theta=\angle AEB$. The vertical angle $\angle CED$ is also $\theta$, and the other two, $\angle AED$ and $\angle BEC$, are $180^\circ-\theta$. All four have the same sine.
 
 __The products.__
-$$[ABE]\cdot[CDE]=\tfrac12AE\cdot BE\sin\theta\cdot\tfrac12CE\cdot DE\sin\theta=\tfrac14AE\cdot BE\cdot CE\cdot DE\sin^2\theta,$$
+$$\begin{aligned}[ABE]\cdot[CDE]&=\tfrac12AE\cdot BE\sin\theta\cdot\tfrac12CE\cdot DE\sin\theta\\&=\tfrac14AE\cdot BE\cdot CE\cdot DE\sin^2\theta,\end{aligned}$$
 and $[ADE]\cdot[BCE]$ is the same product of the same four segments. So $[ADE]\cdot[BCE]=36$.
 
 __What was not needed.__ The circle plays no part: the identity holds for any two crossing segments. A solver who starts from the circle (similar triangles $ABE$ and $DCE$, or $AE\cdot EC=BE\cdot ED$) can reach the answer, but only by proving more than the question needs. The sine area formula makes the answer visible in one line.`
@@ -507,10 +507,10 @@ The pattern is the one to remember: angles first, then the law of sines in each 
       solution: String.raw`The cevian $AD$ has known angles on both sides, and the condition $BD=DC$ is about lengths. The law of sines in triangles $ABD$ and $ACD$ turns both lengths into sines, with the common side $AD$.
 
 __Two triangles.__ Let $B$ and $C$ be the angles of the triangle; $B+C=180^\circ-45^\circ=135^\circ$. In triangle $ABD$, $\frac{BD}{\sin30^\circ}=\frac{AD}{\sin B}$. In triangle $ACD$, $\frac{DC}{\sin15^\circ}=\frac{AD}{\sin C}$. Since $BD=DC$,
-$$\frac{\sin30^\circ}{\sin B}=\frac{\sin15^\circ}{\sin C},\qquad\text{so}\qquad \tfrac12\sin(135^\circ-B)=\sin15^\circ\sin B.$$
+$$\begin{gathered}\frac{\sin30^\circ}{\sin B}=\frac{\sin15^\circ}{\sin C},\\\text{so}\quad\tfrac12\sin(135^\circ-B)=\sin15^\circ\sin B.\end{gathered}$$
 
 __Solve.__ $\sin(135^\circ-B)=\frac{\sqrt2}2(\cos B+\sin B)$. Dividing by $\sin B$,
-$$\frac{\sqrt2}4(\cot B+1)=\sin15^\circ,\qquad \cot B=2\sqrt2\sin15^\circ-1=\left(\sqrt3-1\right)-1=\sqrt3-2,$$
+$$\begin{aligned}\frac{\sqrt2}4(\cot B+1)&=\sin15^\circ,\\\cot B&=2\sqrt2\sin15^\circ-1\\&=\left(\sqrt3-1\right)-1=\sqrt3-2,\end{aligned}$$
 using $\sin15^\circ=\frac{\sqrt6-\sqrt2}4$. So $\tan B=\frac1{\sqrt3-2}=-(2+\sqrt3)=-\tan75^\circ$, and since $0^\circ<B<135^\circ$, $B=105^\circ$, the only solution.
 
 __A check.__ With $B=105^\circ$ and $C=30^\circ$: $\frac{\sin30^\circ}{\sin105^\circ}$ and $\frac{\sin15^\circ}{\sin30^\circ}$ are equal because $\sin15^\circ\sin105^\circ=\sin15^\circ\cos15^\circ=\frac12\sin30^\circ=\frac14=\sin^230^\circ$.
@@ -532,10 +532,10 @@ $$\frac{AC}{BC}=\frac{\sin B}{\sin A}=\frac{21}{29}\cdot\frac53=\frac{35}{29}.$$
       kind: "practice", slug: "2021-smt-general-17",
       answer: "sqrt(3)-1", prompt: "Enter the length.",
       solution: String.raw`__The ratio BD : DC.__ The angle $BAD=105^\circ-90^\circ=15^\circ$. Triangles $ABD$ and $ACD$ share the height from $A$ and the side $AD$, so by the {{ref:thm-sinarea}}
-$$\frac{BD}{DC}=\frac{[ABD]}{[ACD]}=\frac{\frac12\cdot2\cdot AD\sin15^\circ}{\frac12\sqrt2\cdot AD\sin90^\circ}=\sqrt2\sin15^\circ=\frac{\sqrt3-1}2.$$
+$$\begin{aligned}\frac{BD}{DC}&=\frac{[ABD]}{[ACD]}=\frac{\frac12\cdot2\cdot AD\sin15^\circ}{\frac12\sqrt2\cdot AD\sin90^\circ}\\&=\sqrt2\sin15^\circ=\frac{\sqrt3-1}2.\end{aligned}$$
 
 __The side BC.__ By the {{ref:thm-loc}}, with $\cos105^\circ=-\sin15^\circ=-\frac{\sqrt6-\sqrt2}4$,
-$$BC^2=4+2-2\cdot2\sqrt2\cos105^\circ=6+\left(2\sqrt3-2\right)=4+2\sqrt3=\left(\sqrt3+1\right)^2.$$
+$$\begin{aligned}BC^2&=4+2-2\cdot2\sqrt2\cos105^\circ\\&=6+\left(2\sqrt3-2\right)\\&=4+2\sqrt3=\left(\sqrt3+1\right)^2.\end{aligned}$$
 
 $BD=BC\cdot\frac{\sqrt3-1}{(\sqrt3-1)+2}=(\sqrt3+1)\cdot\frac{\sqrt3-1}{\sqrt3+1}=\sqrt3-1$.`
     },
@@ -592,7 +592,7 @@ __The alternative.__ Computing both circumradii with the {{ref:cor-abc}} in term
       solution: String.raw`A $120^\circ$ angle and the other sides given in terms of the unknown. The law of cosines at $A$ is one equation in one unknown.
 
 __The equation.__ With $a=BC$, the other sides are $c=21-a$ and $b=20-a$. Since $\cos120^\circ=-\frac12$, the {{ref:thm-loc}} reads $a^2=b^2+c^2+bc$:
-$$a^2=(20-a)^2+(21-a)^2+(20-a)(21-a)=3a^2-123a+1261.$$
+$$\begin{aligned}a^2&=(20-a)^2+(21-a)^2+(20-a)(21-a)\\&=3a^2-123a+1261.\end{aligned}$$
 So $2a^2-123a+1261=0$, with discriminant $123^2-8\cdot1261=5041=71^2$, and $a=\frac{123\pm71}4$, that is, $a=13$ or $a=\frac{97}2$.
 
 __Checking the roots.__ The root $\frac{97}2$ makes $b=20-\frac{97}2$ negative, so it is not a triangle. With $a=13$, the sides are $b=7$, $c=8$, and indeed $49+64+56=169$. So $BC=13$.
@@ -628,7 +628,7 @@ This simplifies to $d^2+2d-24=0$, so $d=4$ and the sides are $6$, $10$, $14$. Th
       solution: String.raw`Two sides and a non-included angle, and the problem says there are two triangles. The {{ref:thm-loc}} written at the known angle $C$ is a quadratic in the unknown side $b=CA$, and its two roots are the two triangles.
 
 __The quadratic.__ The side opposite $C$ is $AB=13$, so
-$$169=\left(12\sqrt2\right)^2+b^2-2\cdot12\sqrt2\cdot b\cdot\tfrac{\sqrt2}2=288+b^2-24b,$$
+$$\begin{aligned}169&=\left(12\sqrt2\right)^2+b^2-2\cdot12\sqrt2\cdot b\cdot\tfrac{\sqrt2}2\\&=288+b^2-24b,\end{aligned}$$
 that is, $b^2-24b+119=0$, with roots $b=7$ and $b=17$, both positive.
 
 __The areas.__ Each area is $\frac12\cdot BC\cdot CA\sin45^\circ=\frac12\cdot12\sqrt2\cdot b\cdot\frac{\sqrt2}2=6b$, so the areas are $42$ and $102$, and their difference is $60$. (By Vieta, the roots differ by $\sqrt{24^2-4\cdot119}=10$, so the difference is $6\cdot10$ without solving.)
@@ -713,7 +713,7 @@ __Why Ptolemy last.__ The law of cosines could find $BD$ too, but it needs the a
       solution: String.raw`The sides are fixed but the shape is not. A circle inside a quadrilateral is limited by the area, and the area is limited by {{ref:thm-bretsch}}.
 
 __A bound.__ Suppose first that $ABCD$ is convex and a circle of radius $r$ with center $P$ lies inside it. Each side's line has the whole quadrilateral, hence the circle, on one side, so the distance from $P$ to each side's line is at least $r$. Cutting $ABCD$ into four triangles from $P$,
-$$K=\tfrac12\left(AB\cdot h_1+BC\cdot h_2+CD\cdot h_3+DA\cdot h_4\right)\ge r\cdot s,$$
+$$\begin{aligned}K&=\tfrac12\left(AB\cdot h_1+BC\cdot h_2+CD\cdot h_3+DA\cdot h_4\right)\\&\ge r\cdot s,\end{aligned}$$
 where the $h_i$ are the four distances and $s=21$. So $r\le\frac Ks$. If $ABCD$ is not convex, reflecting its reflex vertex across the diagonal through its two neighbours gives a convex quadrilateral with the same sides that contains it, so the convex case is enough.
 
 __The largest area.__ By the {{ref:cor-cyclicmax}}, $K\le\sqrt{(21-14)(21-9)(21-7)(21-12)}=\sqrt{7\cdot12\cdot14\cdot9}=42\sqrt6$. So $r\le\frac{42\sqrt6}{21}=2\sqrt6$.
@@ -726,7 +726,7 @@ __Equality.__ Take the cyclic quadrilateral with these sides, of area $42\sqrt6$
       solution: String.raw`__The angles.__ $C=75^\circ$ and the bisector makes $\angle BAT=\angle TAC=30^\circ$. In triangle $ATC$, $\angle ATC=180^\circ-30^\circ-75^\circ=75^\circ=\angle C$, so the triangle is isosceles: $AC=AT=24$.
 
 __The side AB.__ In triangle $ABT$, $\angle ATB=105^\circ$, so by the {{ref:thm-los}}
-$$AB=\frac{AT\sin105^\circ}{\sin45^\circ}=24\cdot\frac{\frac{\sqrt6+\sqrt2}4}{\frac{\sqrt2}2}=12\left(\sqrt3+1\right).$$
+$$\begin{aligned}AB&=\frac{AT\sin105^\circ}{\sin45^\circ}=24\cdot\frac{\frac{\sqrt6+\sqrt2}4}{\frac{\sqrt2}2}\\&=12\left(\sqrt3+1\right).\end{aligned}$$
 
 __The area.__ $\frac12\cdot AB\cdot AC\sin60^\circ=\frac12\cdot12(\sqrt3+1)\cdot24\cdot\frac{\sqrt3}2=216+72\sqrt3$, so $a+b+c=216+72+3=291$.`
     },
@@ -808,7 +808,7 @@ The plain law of sines also works, one triangle at a time, but it needs a length
 
 If $x$ is the longest side, the angle opposite it is obtuse when $x^2>4^2+10^2=116$, that is, $x>2\sqrt{29}\approx10.8$. If $10$ is the longest side, the angle opposite it is obtuse when $10^2>4^2+x^2$, that is, $x<2\sqrt{21}\approx9.2$. The side $4$ is never the longest.
 
-So the triangle is obtuse for $6<x<2\sqrt{21}$ and for $2\sqrt{29}<x<14$, acute for $2\sqrt{21}<x<2\sqrt{29}$, and right at the two boundary values. As $x$ grows from $6$ to $14$, the angle between the sides $4$ and $10$ grows from $0^\circ$ to $180^\circ$; the angle test reads off where the largest angle crosses $90^\circ$, without computing a single angle. Challenge Problem {{ref:ch-aime21}} turns this into a question about areas.`
+So the triangle is obtuse for $6<x<2\sqrt{21}$ and for $2\sqrt{29}<x<14$, acute for $2\sqrt{21}<x<2\sqrt{29}$, and right at the two boundary values. As $x$ grows from $6$ to $14$, the angle between the sides $4$ and $10$ grows from $0^\circ$ to $180^\circ$; the angle test reads off where the largest angle crosses $90^\circ$, without computing a single angle. {{ref:ch-aime21}} turns this into a question about areas.`
     },
     "p-maxarea": {
       kind: "practice",
@@ -883,7 +883,7 @@ __Equate.__ $AP=BC$ gives $\sin(84^\circ-x)=\sin102^\circ=\sin78^\circ$. So $84^
       kind: "practice", slug: "2013-hmmt-november-general-9",
       answer: "sqrt(6)/2", prompt: "Enter the length.",
       solution: String.raw`Split $[ABC]$ along $AD$, using the sine area formula three times:
-$$\tfrac12\sqrt2\cdot AD\sin30^\circ+\tfrac12\sqrt3\cdot AD\sin45^\circ=\tfrac12\sqrt2\cdot\sqrt3\sin75^\circ.$$
+$$\begin{gathered}\tfrac12\sqrt2\cdot AD\sin30^\circ+\tfrac12\sqrt3\cdot AD\sin45^\circ\\=\tfrac12\sqrt2\cdot\sqrt3\sin75^\circ.\end{gathered}$$
 The left side is $\frac12AD\cdot\frac{\sqrt2+\sqrt6}2$ and the right side is $\frac12\sqrt6\cdot\frac{\sqrt6+\sqrt2}4$, so $AD=\frac{\sqrt6}2$. No side of the triangle is needed beyond the two given.`
     },
     "r-smt18": {
@@ -913,7 +913,7 @@ __Geometrically.__ Let $H$ be the foot of the perpendicular from $A$ to line $BC
 {{fig:chmmc}}
 
 __Count the area twice.__ The three angles at $P$ fill $360^\circ$, so $P$ is inside triangle $ABC$, and the three triangles at $P$ make up its area:
-$$6=\tfrac12\sin120^\circ\,(xy+yz+zx)=\tfrac{\sqrt3}4(xy+yz+zx).$$
+$$\begin{aligned}6&=\tfrac12\sin120^\circ\,(xy+yz+zx)\\&=\tfrac{\sqrt3}4(xy+yz+zx).\end{aligned}$$
 So $xy+yz+zx=\frac{24}{\sqrt3}=8\sqrt3$.
 
 __Why the answer is unique.__ The positive solution is unique because the point $P$ is: it is the point inside the $3$–$4$–$5$ triangle from which every side subtends $120^\circ$.`
@@ -935,14 +935,14 @@ __The rhombus.__ Then $\sin\beta=\frac2{\sqrt5}$ and $AD=10\sqrt5$. In the right
 {{fig:aime05}}
 
 __The small triangle.__ In triangle $DEC$, $DE=x-10$, $CE=x-8$, the angle at $E$ is $60^\circ$ and $CD=12$:
-$$144=(x-10)^2+(x-8)^2-(x-10)(x-8)=x^2-18x+84.$$
+$$\begin{aligned}144&=(x-10)^2+(x-8)^2-(x-10)(x-8)\\&=x^2-18x+84.\end{aligned}$$
 So $x^2-18x-60=0$ and $x=9\pm\sqrt{141}$. The configuration needs $x>10$, so $AB=9+\sqrt{141}$ and $p+q=150$.`
     },
     "ch-hmmt17": {
       kind: "practice", slug: "2017-hmmt-november-general-9",
       answer: "sqrt(109)", prompt: "Enter the minimum.",
       solution: String.raw`__Read the roots as sides.__ Write $x=\cos\theta$ with $0^\circ\le\theta\le180^\circ$, so $\sqrt{1-x^2}=\sin\theta$. Then
-$$\begin{gathered}58-42x=3^2+7^2-2\cdot3\cdot7\cos\theta,\\149-140\sqrt{1-x^2}=7^2+10^2-2\cdot7\cdot10\cos(90^\circ-\theta).\end{gathered}$$
+$$\begin{aligned}58-42x&=3^2+7^2-2\cdot3\cdot7\cos\theta,\\149-140\sqrt{1-x^2}&=7^2+10^2\\&\quad-2\cdot7\cdot10\cos(90^\circ-\theta).\end{aligned}$$
 Take $O$ with $OA=3$ and $OC=10$ at right angles, and $B$ with $OB=7$ at angle $\theta$ from $OA$ and $90^\circ-\theta$ from $OC$ ({{ref:fig:hmmt17}}). By the law of cosines the two roots are $AB$ and $BC$. (For $\theta>90^\circ$, the angle from $OC$ is $\theta-90^\circ$, with the same cosine.)
 
 {{fig:hmmt17}}

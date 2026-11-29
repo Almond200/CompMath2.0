@@ -108,7 +108,7 @@ This holds whether $D$ and $E$ lie on the rays $AB$, $AC$ (the angle at $A$ is s
 :::
 
 Take $AB$ as the base line. The distance from $E$ to line $AB$ is $\frac{AE}{AC}$ times the distance from $C$, because $E$ and $C$ lie on one line through $A$ and the perpendiculars from them to $AB$ form similar right triangles. So
-$$[ADE]=\tfrac12AD\cdot\tfrac{AE}{AC}h_C=\frac{AD}{AB}\cdot\frac{AE}{AC}\cdot\tfrac12AB\cdot h_C=\frac{AD\cdot AE}{AB\cdot AC}[ABC],$$
+$$\begin{aligned}[ADE]&=\tfrac12AD\cdot\tfrac{AE}{AC}h_C=\frac{AD}{AB}\cdot\frac{AE}{AC}\cdot\tfrac12AB\cdot h_C\\&=\frac{AD\cdot AE}{AB\cdot AC}[ABC],\end{aligned}$$
 where $h_C$ is the distance from $C$ to $AB$. Nothing changes when $D$ or $E$ is on the far side of $A$.
 
 {{fig:shared}}
@@ -502,7 +502,7 @@ The middle piece $PQ$ is a side of the small pentagon inside the pentagram, so t
       title: "Everything in powers of the golden ratio",
       solution: String.raw`Every length in the figure is the side times a power of $\varphi$, so the first task is to find the side. $G$ is where the diagonals $AC$ and $EB$ cross, and $AG$ is the shorter piece of $AC$, so by {{ref:thm-golden}} $AG=\frac s\varphi$. Since $AG=1$, the side is $s=\varphi$, and $CD=\varphi$.
 
-The other two lengths are in the small pentagon $FGHIJ$. Example {{ref:ex-pentagram}} showed that its side is the big side divided by $\varphi^2$, so $FG=\frac\varphi{\varphi^2}=\frac1\varphi$. And $JH$ is a diagonal of the small pentagon, $\varphi$ times its side: $JH=1$.
+The other two lengths are in the small pentagon $FGHIJ$. {{ref:ex-pentagram}} showed that its side is the big side divided by $\varphi^2$, so $FG=\frac\varphi{\varphi^2}=\frac1\varphi$. And $JH$ is a diagonal of the small pentagon, $\varphi$ times its side: $JH=1$.
 
 The sum is $\frac1\varphi+1+\varphi=1+\sqrt5$, using $\varphi+\frac1\varphi=\sqrt5$: choice (D). Each step was a scaling by $\varphi$; no length was computed from coordinates or the law of cosines, which would have needed $\cos72^\circ$.`
     },

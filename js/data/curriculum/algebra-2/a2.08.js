@@ -634,8 +634,8 @@ __Reaching 2.__ For $h(x)=\tfrac1{1-x}$: $h(\pi)=\pi$ would need $\pi^2-\pi+1=0$
       kind: "practice", slug: "2019-columbus-state-tournament-26",
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`__Iterate, using $\phi^2=\phi+1$.__ Each step replaces $z$ by $\tfrac1{\phi-z}$:
-$$f^{[2]}(z)=\frac{\phi-z}{\phi^2-\phi z-1}=\frac{\phi-z}{\phi(1-z)},\qquad f^{[3]}(z)=\frac{\phi(1-z)}{\phi^2(1-z)-(\phi-z)}=\frac{\phi(1-z)}{1-\phi z},$$
-$$f^{[4]}(z)=\frac{1-\phi z}{\phi(1-\phi z)-\phi(1-z)}=\frac{1-\phi z}{\phi(1-\phi)z}=\phi-\frac1z,$$
+$$\begin{gathered}f^{[2]}(z)=\frac{\phi-z}{\phi^2-\phi z-1}=\frac{\phi-z}{\phi(1-z)},\\f^{[3]}(z)=\frac{\phi(1-z)}{\phi^2(1-z)-(\phi-z)}=\frac{\phi(1-z)}{1-\phi z},\end{gathered}$$
+$$\begin{aligned}f^{[4]}(z)&=\frac{1-\phi z}{\phi(1-\phi z)-\phi(1-z)}\\&=\frac{1-\phi z}{\phi(1-\phi)z}=\phi-\frac1z,\end{aligned}$$
 using $\phi(1-\phi)=\phi-\phi^2=-1$. Then $f^{[5]}(z)=\dfrac1{\phi-\left(\phi-\frac1z\right)}=z$: five steps return $z$ to itself, for every $z$ whose values never reach $\phi$, where $f$ is undefined. The excluded points are $\phi$ and the points that lead to it, $0\mapsto\tfrac1\phi\mapsto1\mapsto\phi$. The values from $2$ avoid them (none of the computed iterates at $2$ is $0$, $\tfrac1\phi$, $1$ or $\phi$).
 
 __The answer.__ $2019=5\cdot403+4$, so $f^{[2019]}(2)=f^{[4]}(2)=\phi-\tfrac12=\dfrac{2\phi-1}2$, choice (C).`

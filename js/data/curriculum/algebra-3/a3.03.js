@@ -52,7 +52,8 @@ and for $1\le k\le n$, $\;p_k+c_1p_{k-1}+\dots+c_{k-1}p_1+kc_k=0$.
 __The case $k\ge n$.__ Multiply $P(r_i)=0$ by $r_i^{k-n}$ and add over $i$.
 
 __Every $k\ge1$, by matching terms.__ By Vieta, $c_j=(-1)^je_j$, where $e_j$ is the sum of all products of $j$ different roots ($e_0=1$, and $e_j=0$ for $j>n$). So both statements say
-$$\sum_{j=0}^{m}(-1)^je_jp_{k-j}=0,\qquad\text{where } m=\min(k,n)\text{ and the term } j=k \text{ (if } k\le n\text{) is } (-1)^kke_k.$$
+$$\sum_{j=0}^{m}(-1)^je_jp_{k-j}=0,$$
+where $m=\min(k,n)$, and the term $j=k$ (if $k\le n$) is $(-1)^kke_k$.
 Write a product $e_jp_{k-j}$ as a sum of terms, one for each set $S$ of $j$ indices and each index $i$: the term is $r_i^{\,k-j}\prod_{s\in S}r_s$. Split the terms into two kinds.
 - $A_j$: the sum of the terms with $i\notin S$.
 - $B_j$: the sum of the terms with $i\in S$.
@@ -145,7 +146,7 @@ a polynomial in $n$ of degree at most $d$, of degree exactly $d$ when the consta
 __The hypotheses matter.__ The statement is about a polynomial evaluated at points spaced $1$ apart; the identities hold for every real $x$. With step $h$, $f(x+h)-f(x)$ has leading coefficient $dah$, and the $d$-th differences are $d!\,ah^d$. With unequal spacing the differences of a polynomial need not be constant at any step. A constant polynomial ($d=0$) has $\Delta f=0$, not a polynomial "of degree $-1$". The converse needs differences that vanish at __every__ $n$, not only at the computed ones: finitely many values are matched by many sequences.
 
 __Why it holds.__ $\Delta x^d=(x+1)^d-x^d=dx^{d-1}+\dots$ by the binomial theorem, and lower-degree terms of $f$ contribute only lower degrees; repeat $d$ times. For the converse, argue by induction on $n$, for all sequences at once. The case $n=1$ is clear. If the formula holds at $n$ for $u$ and for $\Delta u$ (which satisfies $\Delta^d(\Delta u)=0$), then
-$$u_{n+1}=u_n+\Delta u_n=\sum_j\binom{n-1}j\Delta^ju_1+\sum_j\binom{n-1}j\Delta^{j+1}u_1=\sum_j\left[\binom{n-1}j+\binom{n-1}{j-1}\right]\Delta^ju_1=\sum_j\binom nj\Delta^ju_1$$
+$$\begin{aligned}u_{n+1}&=u_n+\Delta u_n\\&=\sum_j\binom{n-1}j\Delta^ju_1+\sum_j\binom{n-1}j\Delta^{j+1}u_1\\&=\sum_j\left[\binom{n-1}j+\binom{n-1}{j-1}\right]\Delta^ju_1\\&=\sum_j\binom nj\Delta^ju_1\end{aligned}$$
 by Pascal's rule. Each $\binom{n-1}j$ is a polynomial in $n$ of degree $j$.
 
 {{item:c-diff}}
@@ -331,7 +332,7 @@ Short reference versions: [[newtons-sums]], [[root-transformations]], [[lagrange
       solution: String.raw`__The quantity is a sum over roots of $\tfrac1{r+1}$.__ So find the polynomial whose roots are $y=\tfrac1{r+1}$, that is, $r=\tfrac1y-1$.
 
 __Substitute.__ $\left(\tfrac1y-1\right)^3-\left(\tfrac1y-1\right)+1=0$. Multiply by $y^3$:
-$$(1-y)^3-y^2(1-y)+y^3=0,\qquad\text{that is}\qquad y^3+2y^2-3y+1=0.$$
+$$\begin{gathered}(1-y)^3-y^2(1-y)+y^3=0,\\\text{that is}\quad y^3+2y^2-3y+1=0.\end{gathered}$$
 
 __Read off the sum.__ The three values $\tfrac1{a+1},\tfrac1{b+1},\tfrac1{c+1}$ are the roots, and their sum is $-2$.
 
@@ -482,7 +483,7 @@ __The answer.__ $R(z)=-z$, choice (A). The same computation at a root $\omega$ o
       solution: String.raw`__The least degree.__ The two divisors are coprime (no common complex root), so the conditions determine $P$ modulo their product, of degree $4$: the least-degree $P$ has degree at most $3$.
 
 __Substitute.__ From the first condition, $P=x+2+(x^2+x+1)(ux+v)$. Reduce modulo $x^2+1$, where $x^2\equiv-1$ and so $x^2+x+1\equiv x$:
-$$P\equiv x+2+x(ux+v)=x+2-u+vx=(1+v)x+(2-u).$$
+$$\begin{aligned}P&\equiv x+2+x(ux+v)\\&=x+2-u+vx=(1+v)x+(2-u).\end{aligned}$$
 This must be $2x+1$: $v=1$, $u=1$.
 
 __The polynomial.__ $P=x+2+(x^2+x+1)(x+1)=x^3+2x^2+3x+3$, and $1+4+9+9=23$, choice (E). This is successive substitution from the Chinese remainder theorem, with polynomials in place of integers.`
@@ -559,7 +560,7 @@ __The answer.__ $P$ is the least-degree polynomial, and $P(10)=\dfrac{1000-90}2=
 __When are there exactly seven?__ Eight values, exactly one coincidence. A coincidence $s=-s$ means some signed sum is $0$; this one alone makes $s=-s$ a single value, leaving seven. Any other coincidence, such as $a+b-c=a-b+c$, means $b=c$ (or similar) and produces two coincidences at once ($a+b-c=a-b+c$ and $-a+b-c=-a-b+c$), leaving at most six. (Zero square roots are impossible, since the product of the roots is $400$.) So, after choosing the signs, $a+b+c=0$.
 
 __The forced condition.__ With $a+b+c=0$, let $p=ab+bc+ca$ and $q=abc$. Then
-$$a^2+b^2+c^2=-2p,\qquad a^2b^2+b^2c^2+c^2a^2=p^2-2q(a+b+c)=p^2,\qquad a^2b^2c^2=q^2.$$
+$$\begin{gathered}a^2+b^2+c^2=-2p,\qquad a^2b^2c^2=q^2,\\a^2b^2+b^2c^2+c^2a^2=p^2-2q(a+b+c)=p^2.\end{gathered}$$
 By Vieta for the given cubic: $-2p=\tfrac n6$, $p^2=n-11$, $q^2=400$. Eliminating $p$: $\tfrac{n^2}{144}=n-11$, so $n^2-144n+1584=0$ and $n=132$ or $n=12$.
 
 __Existence.__ For $n=132$: $p=-11$, $q=\pm20$, so $a,b,c$ are the roots of $t^3-11t-20=(t-4)(t^2+4t+5)$: $4$ and $-2\pm i$. Their squares $16$ and $3\mp4i$ are the roots of the given cubic, and the eight signed sums take exactly seven values (only $\pm(a+b+c)$ coincide). So the greatest $n$ is $132$.
@@ -577,7 +578,7 @@ This is the shape of refinement 2 in the specification: the symmetric computatio
       solution: String.raw`__A quartic.__ $\alpha=\sqrt7+\sqrt{13}$ gives $\alpha^2=20+2\sqrt{91}$, so $(\alpha^2-20)^2=364$ and $\alpha^4-40\alpha^2+36=0$.
 
 __Nothing of lower degree.__ $\alpha^3=\alpha\cdot\alpha^2=46\sqrt7+34\sqrt{13}$. A rational relation $d_0+d_1\alpha+d_2\alpha^2+d_3\alpha^3=0$ reads
-$$(d_0+20d_2)+(d_1+46d_3)\sqrt7+(d_1+34d_3)\sqrt{13}+2d_2\sqrt{91}=0.$$
+$$\begin{aligned}&(d_0+20d_2)+(d_1+46d_3)\sqrt7\\&\quad+(d_1+34d_3)\sqrt{13}+2d_2\sqrt{91}=0.\end{aligned}$$
 By {{ref:lem-indep}} (with the primes $7$ and $13$), $d_2=0$, then $d_0=0$, and $d_1+46d_3=d_1+34d_3=0$ gives $d_1=d_3=0$. So no polynomial of degree below $4$ with rational, let alone integer, coefficients has root $\alpha$.
 
 __The answer.__ A monic integer quartic $f$ with $f(\alpha)=0$ differs from $x^4-40x^2+36$ by a polynomial of degree at most $3$ vanishing at $\alpha$, which must be $0$. So $f=x^4-40x^2+36$ and $f(10)=6036$.`

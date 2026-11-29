@@ -259,14 +259,14 @@ The sign of the power is not decoration. It records which side of $P$ the two in
 
 :::definition def-signed | Signed product | signed product
 Let $A$ and $B$ be points on a line through $P$. Their __signed product__ from $P$ is
-$$\overrightarrow{PA}\cdot\overrightarrow{PB}=\begin{cases}PA\cdot PB&\text{if }A\text{ and }B\text{ are on the same side of }P,\\-PA\cdot PB&\text{if they are on opposite sides,}\\0&\text{if }A=P\text{ or }B=P.\end{cases}$$
+$$\overrightarrow{PA}\cdot\overrightarrow{PB}=\begin{cases}PA\cdot PB&\text{same side of }P,\\-PA\cdot PB&\text{opposite sides,}\\0&A=P\text{ or }B=P.\end{cases}$$
 :::
 
 Two points about notation. First, $PA$ always means an ordinary length, which is never negative; a sign appears only in the signed product, never in a length. Second, the arrows are deliberate: when vectors arrive later, $\overrightarrow{PA}\cdot\overrightarrow{PB}$ is exactly their dot product. We do not write $\overline{PA}$ for a signed length, as some books do, because contest problems use $\overline{PA}$ for the segment itself.
 
 :::theorem thm-power | Power of a point | power of a point theorem
 Let $P$ be any point and let a line through $P$ meet a circle at $A$ and $B$ (with $A=B$ if the line is tangent). Then
-$$\overrightarrow{PA}\cdot\overrightarrow{PB}=\operatorname{pow}(P),\qquad\text{so}\qquad PA\cdot PB=\lvert\operatorname{pow}(P)\rvert.$$
+$$\begin{gathered}\overrightarrow{PA}\cdot\overrightarrow{PB}=\operatorname{pow}(P),\\\text{so}\quad PA\cdot PB=\lvert\operatorname{pow}(P)\rvert.\end{gathered}$$
 :::
 
 The proof is the list above. Inside the circle the points are on opposite sides of $P$ and the product of lengths is $r^2-OP^2$, so the signed product is $OP^2-r^2$. Outside they are on the same side and the product of lengths is $OP^2-r^2$. On the circle both sides are $0$. One statement now covers every case, with no "inside" or "outside" to remember.
