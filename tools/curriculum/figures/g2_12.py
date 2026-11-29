@@ -125,6 +125,99 @@ f.curve(arc, "key"); f.seg(mul(small, sc), mul(start, sc), "key2"); f.seg(mul(sm
 f.point(mul(small, sc), "", at=0); f.point(mul(start, sc), "", at=0); f.point(mul(end, sc), "", at=0)
 keep(f)
 
+# ---- Example figures added in the Geometry II review (batch 6, owner 2026-11-29) ----
+# 2015 HMMT February Geometry 2: the centroid triangle is ABC under the dilation with factor -1/3
+sc = 0.26
+A_, B_, C_ = (5.0, 12.0), (0.0, 0.0), (14.0, 0.0); H_ = (5.0, 15 / 4)
+G = lambda p, q, r: ((p[0] + q[0] + r[0]) / 3, (p[1] + q[1] + r[1]) / 3)
+GA, GB, GC = G(H_, B_, C_), G(H_, C_, A_), G(H_, A_, B_); Z = ((H_[0] + 19) / 4, (H_[1] + 12) / 4)
+for X_, Y_ in ((A_, GA), (B_, GB), (C_, GC)): assert close(dist(dil(X_, Z, -1 / 3), Y_), 0)
+S_ = lambda p: (p[0] * sc, p[1] * sc)
+f = Fig("hmmt15", "Triangle ABC with orthocenter H, and the triangle of the centroids of HBC, HCA and HAB, which is ABC shrunk by one third and turned around about a center Z",
+        "The centroids of $HBC$, $HCA$, $HAB$ (shaded triangle) are the images of $A$, $B$, $C$ under the dilation with center $Z$ and factor $-\\frac13$: each lies on the line from a vertex through $Z$ (dashed), on the other side.",
+        (-0.8, 4.4, -0.8, 3.8), width=320)
+f.poly([S_(GA), S_(GB), S_(GC)], "ff2")
+for X_, Y_ in ((A_, B_), (B_, C_), (C_, A_)): f.seg(S_(X_), S_(Y_), "given")
+for X_, Y_ in ((GA, GB), (GB, GC), (GC, GA)): f.seg(S_(X_), S_(Y_), "key2")
+for X_, Y_ in ((A_, GA), (B_, GB), (C_, GC)): f.seg(S_(X_), S_(Y_), "aux")
+for X_, n_, at in ((A_, "A", 90), (B_, "B", 225), (C_, "C", -45), (H_, "H", 160), (Z, "Z", 20)): f.point(S_(X_), n_, at=at)
+keep(f)
+
+# 2025 AMC 12B 25: the rotation about A through 60 degrees flattens triangle O'OB
+O = (0.0, 0.0); A_ = (1.0, 0.0); B_ = (-1.0, math.sqrt(3))
+cands = [rot(B_, A_, t) for t in (60, -60)]
+C_ = [c for c in cands if close(dist(O, c), 3)][0]
+t60 = 60 if close(dist(rot(C_, A_, 60), B_), 0) else -60
+O2 = rot(O, A_, t60); assert close(dist(O2, B_), 3) and close(dist(O, O2), 1) and close(dist(O2, O) + dist(O, B_), dist(O2, B_))
+f = Fig("amc25", "Three concentric circles of radii 1, 2, 3 with an equilateral triangle ABC having one vertex on each; the rotation about A through 60 degrees sends O to O prime, and O lies on segment O prime B",
+        "The rotation about $A$ through $60^\\circ$ that sends $C$ to $B$ sends $O$ to $O'$. Then $AOO'$ is equilateral, $O'B=OC=3$, and $O'O+OB=1+2=3$: the triangle $O'OB$ is flat, so $\\angle AOB=120^\\circ$.",
+        (-3.4, 3.4, -3.4, 3.4), width=320)
+for r in (1, 2, 3): f.circle(O, r, "given")
+for X_, Y_ in ((A_, B_), (B_, C_), (C_, A_)): f.seg(X_, Y_, "key")
+f.seg(A_, O2, "aux"); f.seg(A_, O, "aux"); f.seg(O2, B_, "key2")
+for X_, n_, at in ((A_, "A", -20), (B_, "B", 120), (C_, "C", -60), (O, "O", 230), (O2, "O′", 30)): f.point(X_, n_, at=at)
+keep(f)
+
+# 2009 Duke 5: three rivers visited in order, and the unfolded straight path
+sc = 0.2; S_ = lambda p: (p[0] * sc, p[1] * sc)
+start, castle = (0.0, 9.0), (8.0, 5.0); far = (12.0, 25.0)
+W1 = (0.75, 10.0); W2 = (8.25, 0.0); W3 = (10.0, 7 / 3)
+legs = [start, W1, W2, W3, castle]
+assert close(sum(dist(legs[i], legs[i + 1]) for i in range(4)), 20) and close(dist(start, far), 20)
+f = Fig("duke09", "The three rivers y equals 10, y equals 0 and x equals 10, the start at 0, 9 and the castle at 8, 5, the shortest path touching the rivers in order, and the unfolded straight segment of length 20",
+        "The rivers $y=10$, $y=0$, $x=10$ (solid), the shortest path that touches them in order (heavy), and the straight segment to the castle's image after three reflections (dashed), of the same length $20$.",
+        (-0.6, 3.2, -1.6, 5.6), width=300)
+f.seg(S_((-1, 10)), S_((13, 10)), "given"); f.seg(S_((-1, 0)), S_((13, 0)), "given"); f.seg(S_((10, -6)), S_((10, 26)), "given")
+for i in range(4): f.seg(S_(legs[i]), S_(legs[i + 1]), "key")
+f.seg(S_(start), S_(far), "aux")
+for X_ in ((12.0, 5.0), (12.0, -5.0)): f.dot(S_(X_), r=2.4)
+f.point(S_(start), "S", at=180); f.point(S_(castle), "K", at=200); f.point(S_(far), "K′", at=0)
+keep(f)
+
+# 2020 AIME II 4: the triangle, its image and the center of the quarter turn
+sc = 0.11; S_ = lambda p: (p[0] * sc, p[1] * sc)
+A_, B_, C_ = (0.0, 0.0), (0.0, 12.0), (16.0, 0.0); A2, B2, C2 = (24.0, 18.0), (36.0, 18.0), (24.0, 2.0); P_ = (21.0, -3.0)
+for X_, Y_ in ((A_, A2), (B_, B2), (C_, C2)): assert close(dist(rot(X_, P_, -90), Y_), 0)
+f = Fig("aime20", "Triangle ABC and its image A prime B prime C prime under a clockwise quarter turn about the point 21, minus 3",
+        "The clockwise quarter turn about $(21,-3)$ takes $ABC$ to $A'B'C'$. The center is equally far from $A$ and $A'$ (dashed), and $\\angle APA'=90^\\circ$.",
+        (-1.0, 5.0, -1.4, 3.2), width=340)
+f.poly([S_(A_), S_(B_), S_(C_)]); f.poly([S_(A2), S_(B2), S_(C2)], "ff2")
+for X_, Y_ in ((A_, B_), (B_, C_), (C_, A_)): f.seg(S_(X_), S_(Y_), "given")
+for X_, Y_ in ((A2, B2), (B2, C2), (C2, A2)): f.seg(S_(X_), S_(Y_), "key2")
+f.seg(S_(P_), S_(A_), "aux"); f.seg(S_(P_), S_(A2), "aux"); f.right(S_(P_), S_(A_), S_(A2), 9)
+for X_, n_, at in ((A_, "A", 200), (B_, "B", 120), (C_, "C", -60), (A2, "A′", 120), (B2, "B′", 30), (C2, "C′", -30), (P_, "P", -90)): f.point(S_(X_), n_, at=at)
+keep(f)
+
+# 2026 AIME I 5: two rotations that cancel to a translation
+th = math.acos(29 / 36); sc = 2.2
+B_ = (0.0, 0.0); A_ = (1.0, 0.0); A2 = (math.cos(th), math.sin(th)); B2 = (A2[0] - 1, A2[1])
+assert close(dist(rot(A_, B_, math.degrees(th)), A2), 0) and close(dist(rot(B_, A2, -math.degrees(th)), B2), 0)
+assert close(dist(A_, B2), 4 / 3)
+S_ = lambda p: (p[0] * sc, p[1] * sc)
+f = Fig("aime26", "Points A and B, the image A prime of A under the counterclockwise rotation about B, and the image B prime of B under the clockwise rotation about A prime; A B B prime A prime is a parallelogram",
+        "The first rotation (about $B$) takes $A$ to $A'$; the second (about $A'$, the other way) takes $B$ to $B'$. Together they translate by $A'-A$, so $ABB'A'$ is a parallelogram (dashed) and $AB'$ (heavy) is its diagonal, $\\frac43$.",
+        (-1.4, 2.8, -0.8, 1.8), width=320)
+f.seg(S_(A_), S_(B_), "given"); f.seg(S_(B_), S_(A2), "aux"); f.seg(S_(A2), S_(B2), "aux"); f.seg(S_(B2), S_(B_), "aux"); f.seg(S_(A_), S_(A2), "aux")
+f.seg(S_(A_), S_(B2), "key2")
+f.angle(S_(B_), S_(A_), S_(A2), 1, 26, "key"); f.angle_label(S_(B_), S_(A_), S_(A2), "θ", 26)
+f.angle(S_(A2), S_(B_), S_(B2), 1, 26, "key"); f.angle_label(S_(A2), S_(B_), S_(B2), "θ", 26)
+for X_, n_, at in ((A_, "A", -30), (B_, "B", 250), (A2, "A′", 60), (B2, "B′", 150)): f.point(S_(X_), n_, at=at)
+keep(f)
+
+# Own Example: circles through P = (0, 4), tangent to the x-axis, centers on y = 2x (centers on a parabola)
+sc = 0.12; S_ = lambda p: (p[0] * sc, p[1] * sc)
+cs = [(8 - 4 * math.sqrt(3), 16 - 8 * math.sqrt(3)), (8 + 4 * math.sqrt(3), 16 + 8 * math.sqrt(3))]
+for c in cs: assert close(dist(c, (0, 4)), c[1]) and close(c[1], 2 * c[0]) and close(c[1], c[0] ** 2 / 8 + 2)
+f = Fig("tangent-circles", "The parabola of points equidistant from P and the x-axis, the line y equals 2x, and the two circles centered where they meet, each through P and tangent to the x-axis",
+        "Not to scale. Centers of circles through $P$ tangent to the $x$-axis lie on the parabola $y=\\frac{x^2}8+2$ (heavy); the line $y=2x$ meets it twice, giving the two circles; the smaller one is the small circle through $P$.",
+        (-4.2, 6.2, -0.8, 6.4), width=320)
+f.seg(S_((-30, 0)), S_((50, 0)), "given")
+f.curve([S_((x, x * x / 8 + 2)) for x in [-28 + k * 0.2 for k in range(0, 321)] if x * x / 8 + 2 < 48], "key")
+f.seg(S_((-3, -6)), S_((25, 50)), "key2")
+f.circle(S_(cs[0]), cs[0][1] * sc, "given"); f.circle(S_(cs[1]), cs[1][1] * sc, "given")
+f.point(S_((0, 4)), "P", at=180); f.point(S_(cs[0]), "", at=0); f.point(S_(cs[1]), "", at=0)
+keep(f)
+
 js = ("// Generated by tools/curriculum/figures/g2_12.py from exact coordinates; do not edit by hand.\n"
       "window.MATH_CURRICULUM_FIGURES = window.MATH_CURRICULUM_FIGURES || {};\n"
       f"window.MATH_CURRICULUM_FIGURES[\"{KEY}\"] = {json.dumps(FIGS, ensure_ascii=False, indent=1)};\n")

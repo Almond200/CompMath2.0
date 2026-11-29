@@ -155,7 +155,7 @@ These have no figure of their own, no figure placed next to them, and no diagram
 | G2.9 | 14 | ex-amc21, ex-amc19, ex-bmt17, ex-hyp, ex-aime24, ex-complete, ex-amc22, ex-ahsme71, ex-amc18, ex-aime26, ex-aime85 |
 | G2.10 | 13 | ex-paths, ex-smt13, ex-umd22, ex-cusp, ex-hyp2, ex-aime97, ex-billiard, ex-ahsme54, ex-intercept |
 | G2.11 | 14 | ex-lehigh03, ex-utah13, ex-columbus09, ex-cos2, ex-symm, ex-rose-meet, ex-columbus11, ex-hmmt14, ex-lehigh99, ex-amc14, ex-amc18 |
-| G2.12 | 14 | ex-hmmt15, ex-amc25, ex-ahsme73, ex-duke09, ex-aime92, ex-aime20, ex-aime26 (the owner's example: "Two rotations that cancel"), ex-tangent |
+| G2.12 | 14 | **Done 2026-11-29**: six figures drawn (hmmt15, amc25, duke09, aime20, aime26, tangent); ex-ahsme73 already cites `reflect-path`; ex-aime92 now cites `two-reflections` |
 | G2.13 | 15 | none |
 | G2.14 | 20 | ex-hmmt01, ex-aime01, ex-matrix (deliberately without a figure) |
 
@@ -165,7 +165,7 @@ These have no figure of their own, no figure placed next to them, and no diagram
 |---|---|
 | A Hints | **Done** (2026-11-29): renderer, lint (placement, count, answer leak) and browser test; first hints written for the hardest problems of G2.13 and G2.14 (9 each). The other chapters get theirs in Stage C. |
 | B Supporting material | Proposal written (Section 5); waiting for the owner |
-| C Chapter pass | Not started; begins with G2.1 |
+| C Chapter pass | Started with the diagrams the owner pointed to: G2.12 gained 6 Example figures (2026-11-29), so every G2.12 Example now has, cites or does not need one. The full checklist still runs G2.1→G2.14. |
 | D Volume pass | Not started |
 | E Technical review | Not started |
 | F Supporting material | Waits for B |

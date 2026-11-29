@@ -298,7 +298,9 @@ Short reference versions: [[rotation-trick]], [[reflect-across-the-line]], [[ref
 $$G_A=\tfrac13(H+S)-\tfrac13A,$$
 and likewise $G_B=\frac13(H+S)-\frac13B$, $G_C=\frac13(H+S)-\frac13C$. The same rule $X\mapsto\frac13(H+S)-\frac13X$ sends $A$, $B$, $C$ to $G_A$, $G_B$, $G_C$. It is a dilation with factor $-\frac13$; its center $Z$ is the fixed point, $Z=\frac13(H+S)-\frac13Z$, that is, $Z=\frac14(H+S)$.
 
-So triangle $G_AG_BG_C$ is triangle $ABC$ shrunk by $\frac13$ and turned around. Its area is $\frac19$ of $[ABC]=84$ (the $13$–$14$–$15$ triangle), that is, $\frac{28}3$. The orthocenter was a distraction: any point $H$ gives the same area.`
+So triangle $G_AG_BG_C$ is triangle $ABC$ shrunk by $\frac13$ and turned around ({{ref:fig:hmmt15}}). Its area is $\frac19$ of $[ABC]=84$ (the $13$–$14$–$15$ triangle), that is, $\frac{28}3$. The orthocenter was a distraction: any point $H$ gives the same area.
+
+{{fig:hmmt15}}`
     },
     "ex-ahsme91": {
       kind: "example", slug: "1991-ahsme-22",
@@ -362,10 +364,12 @@ The condition behind the answer is $BX+DY=XY$, and the rotation shows it is equi
       title: "Concentric circles",
       solution: String.raw`Let $O$ be the common center and the vertices $A$, $B$, $C$ on the circles of radii $1$, $2$, $3$. Rotate about $A$ through $60^\circ$ in the direction that sends $C$ to $B$. It sends $O$ to a point $O'$ with
 $$AO'=AO=1,\qquad OO'=1,\qquad BO'=CO=3,$$
-since triangle $AOO'$ is equilateral.
+since triangle $AOO'$ is equilateral ({{ref:fig:amc25}}).
 In triangle $OO'B$ the sides are $OO'=1$, $OB=2$, $O'B=3$, and $1+2=3$: the triangle is flat, with $O$ on the segment $O'B$. So the angle $AOB$ is the supplement of $\angle AOO'=60^\circ$, that is, $120^\circ$, and
 $$s^2=AB^2=1^2+2^2-2\cdot1\cdot2\cos120^\circ=7,$$
-choice (E). (Rotating the other way gives the same flat triangle and the same value.)`
+choice (E). (Rotating the other way gives the same flat triangle and the same value.)
+
+{{fig:amc25}}`
     },
     "p-lehigh10": {
       kind: "practice", slug: "2010-lehigh-math-contest-37",
@@ -402,9 +406,11 @@ Reflecting the cowboy instead, to $(0,8)$, gives the same answer: either end may
     "ex-duke09": {
       kind: "example", slug: "2009-duke-math-meet-individual-5",
       title: "Three rivers in order",
-      solution: String.raw`The path goes $(0,9)\to$ the line $y=10\to$ the line $y=0\to$ the line $x=10\to(8,5)$. Unfold from the end: reflect the castle in the last river, $x=10$, to $(12,5)$; reflect that in the previous river, $y=0$, to $(12,-5)$; reflect that in the first river, $y=10$, to $(12,25)$. Each reflection turns the last leg into a straight continuation of the one before, so every admissible path has the length of a path from $(0,9)$ to $(12,25)$, and the shortest is the straight one:
+      solution: String.raw`The path goes $(0,9)\to$ the line $y=10\to$ the line $y=0\to$ the line $x=10\to(8,5)$. Unfold from the end: reflect the castle in the last river, $x=10$, to $(12,5)$; reflect that in the previous river, $y=0$, to $(12,-5)$; reflect that in the first river, $y=10$, to $(12,25)$. Each reflection turns the last leg into a straight continuation of the one before, so every admissible path has the length of a path from $(0,9)$ to $(12,25)$, and the shortest is the straight one ({{ref:fig:duke09}}):
 $$\sqrt{12^2+16^2}=20.$$
-The straight segment does cross the three lines in the required order (first $y=10$, then the image of $y=0$, then the image of $x=10$), so the bound is achieved. That check matters: a reflection argument only applies when the unfolded straight path visits the lines in the right order.`
+The straight segment does cross the three lines in the required order (first $y=10$, then the image of $y=0$, then the image of $x=10$), so the bound is achieved. That check matters: a reflection argument only applies when the unfolded straight path visits the lines in the right order.
+
+{{fig:duke09}}`
     },
     "p-ahsme69": {
       kind: "practice", slug: "1969-ahsme-11",
@@ -441,7 +447,7 @@ The straight segment does cross the three lines in the required order (first $y=
     "ex-aime92": {
       kind: "example", slug: "1992-aime-11",
       title: "Reflections that rotate",
-      solution: String.raw`By {{ref:thm-two-reflections}}, reflecting in $l_1$ and then $l_2$ is the rotation about the origin through $2\left(\frac\pi{54}-\frac\pi{70}\right)=\frac{8\pi}{945}$. Applied to lines through the origin (and $y=\frac{19}{92}x$ is one), it turns each line by that angle. A line returns to itself after a turn through a multiple of $\pi$, so we need the smallest $m$ with $\frac{8\pi m}{945}$ a multiple of $\pi$, that is, $945\mid8m$. Since $\gcd(8,945)=1$, $m=945$.
+      solution: String.raw`By {{ref:thm-two-reflections}}, reflecting in $l_1$ and then $l_2$ is the rotation about the origin ({{ref:fig:two-reflections}}) through $2\left(\frac\pi{54}-\frac\pi{70}\right)=\frac{8\pi}{945}$. Applied to lines through the origin (and $y=\frac{19}{92}x$ is one), it turns each line by that angle. A line returns to itself after a turn through a multiple of $\pi$, so we need the smallest $m$ with $\frac{8\pi m}{945}$ a multiple of $\pi$, that is, $945\mid8m$. Since $\gcd(8,945)=1$, $m=945$.
 
 The slope $\frac{19}{92}$ never mattered: every line through the origin has the same period.`
     },
@@ -450,15 +456,20 @@ The slope $\frac{19}{92}$ never mattered: every line through the origin has the 
       title: "Finding the center and the angle",
       solution: String.raw`__The angle.__ The segment $AB$ points straight up (from $(0,0)$ to $(0,12)$) and its image $A'B'$ points right (from $(24,18)$ to $(36,18)$): a clockwise turn of $90^\circ$. So $m=90$. (Check with $AC$: it points right and $A'C'$ points down, also clockwise by $90^\circ$.)
 
-__The center.__ It is equidistant from $A$ and $A'$ and from $B$ and $B'$. Equidistant from $(0,0)$ and $(24,18)$: $24x+18y=450$, that is, $4x+3y=75$. Equidistant from $(0,12)$ and $(36,18)$: $72x+12y=36^2+18^2-12^2=1476$, that is, $6x+y=123$. Solving, $(x,y)=(21,-3)$.
+__The center.__ It is equidistant from $A$ and $A'$ and from $B$ and $B'$. Equidistant from $(0,0)$ and $(24,18)$: $24x+18y=450$, that is, $4x+3y=75$. Equidistant from $(0,12)$ and $(36,18)$: $72x+12y=36^2+18^2-12^2=1476$, that is, $6x+y=123$. Solving, $(x,y)=(21,-3)$ ({{ref:fig:aime20}}).
 
-Check: the clockwise quarter turn about $(21,-3)$ sends $(0,0)$, which is $(-21,3)$ from the center, to $(3,21)$ from the center, that is, $(24,18)$. So $m+x+y=90+21-3=108$.`
+Check: the clockwise quarter turn about $(21,-3)$ sends $(0,0)$, which is $(-21,3)$ from the center, to $(3,21)$ from the center, that is, $(24,18)$. So $m+x+y=90+21-3=108$.
+
+{{fig:aime20}}`
     },
     "ex-aime26": {
       kind: "example", slug: "2026-aime-i-5",
       title: "Two rotations that cancel",
-      solution: String.raw`The first rotation turns every line counterclockwise by $\theta$ and the second clockwise by $\theta$, so the composition turns no line at all. To see that it is a translation, use {{ref:thm-two-reflections}}. Write the first rotation as the reflection in a line $m$ through $B$ followed by the reflection in the line $BA'$, and the second as the reflection in $BA'$ followed by the reflection in a line $n$ through $A'$. The two reflections in $BA'$ cancel. The lines $m$ and $n$ both make the angle $\frac\theta2$ with $BA'$, turned the same way, so they are parallel, and two reflections in parallel lines make a translation. Which translation? Follow $A$: the first rotation sends $A$ to $A'$, and the second fixes $A'$, its center. So the translation moves $A$ to $A'$, and it moves $B$ by the same amount:
+      solution: String.raw`The first rotation turns every line counterclockwise by $\theta$ and the second clockwise by $\theta$, so the composition turns no line at all. To see that it is a translation, use {{ref:thm-two-reflections}}. Write the first rotation as the reflection in a line $m$ through $B$ followed by the reflection in the line $BA'$, and the second as the reflection in $BA'$ followed by the reflection in a line $n$ through $A'$. The two reflections in $BA'$ cancel. The lines $m$ and $n$ both make the angle $\frac\theta2$ with $BA'$, turned the same way, so they are parallel, and two reflections in parallel lines make a translation ({{ref:fig:aime26}}). Which translation? Follow $A$: the first rotation sends $A$ to $A'$, and the second fixes $A'$, its center. So the translation moves $A$ to $A'$, and it moves $B$ by the same amount:
 $$B'=B+(A'-A).$$
+
+{{fig:aime26}}
+
 Put $B$ at the origin, $A=(1,0)$, $A'=(\cos\theta,\sin\theta)$. Then $B'=(\cos\theta-1,\sin\theta)$ and
 $$AB'^2=(\cos\theta-2)^2+\sin^2\theta=5-4\cos\theta=\tfrac{16}9,$$
 so $\cos\theta=\frac{29}{36}$ and $m+n=65$.
@@ -519,13 +530,15 @@ Apply this to $ADE$ (semiperimeter $s'$, side $a'=DE$): $FG=\left(1-\frac{a'}{s'
       kind: "example",
       title: "Circles through a point, tangent to a line",
       problem: String.raw`How many circles pass through $P=(0,4)$, are tangent to the $x$-axis, and have their center on the line $y=2x$? Find their radii.`,
-      solution: String.raw`__Necessity.__ A circle tangent to the $x$-axis with center $(a,b)$ has radius $|b|$; through $P$ means its center is at distance $|b|$ from $P$. So the center is equidistant from $P$ and the $x$-axis: it lies on the parabola with focus $P$ and directrix the $x$-axis (Chapter G2.9), $x^2+(y-4)^2=y^2$, that is, $y=\frac{x^2}8+2$. It also lies on $y=2x$.
+      solution: String.raw`__Necessity.__ A circle tangent to the $x$-axis with center $(a,b)$ has radius $|b|$; through $P$ means its center is at distance $|b|$ from $P$. So the center is equidistant from $P$ and the $x$-axis: it lies on the parabola with focus $P$ and directrix the $x$-axis (Chapter G2.9; {{ref:fig:tangent-circles}}), $x^2+(y-4)^2=y^2$, that is, $y=\frac{x^2}8+2$. It also lies on $y=2x$.
 
 __Construction.__ Intersect: $2x=\frac{x^2}8+2$, so $x^2-16x+16=0$, $x=8\pm4\sqrt3$. Two centers, $\left(8\pm4\sqrt3,\,16\pm8\sqrt3\right)$, with radii $16\pm8\sqrt3$.
 
 __Sufficiency.__ Both centers are above the axis, so each circle with radius equal to its height touches the axis and passes through $P$. There are $2$ circles.
 
-__Counting.__ The line $y=2x$ crosses the parabola twice. A line through its region at a different slope could touch it once, or miss it: then $1$ or $0$ circles. The answer to "how many" is the number of points in which two loci meet.`
+__Counting.__ The line $y=2x$ crosses the parabola twice. A line through its region at a different slope could touch it once, or miss it: then $1$ or $0$ circles. The answer to "how many" is the number of points in which two loci meet.
+
+{{fig:tangent-circles}}`
     },
     "c-median": {
       kind: "checkpoint",
