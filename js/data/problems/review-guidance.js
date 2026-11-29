@@ -222,6 +222,137 @@ window.MATH_REVIEW_GUIDANCE = {
       }
     }
   },
+  "2020-bmt-algebra-8": {
+    "practiceCard": "cauchy-schwarz",
+    "insight": "A dot product can produce one of the mixed cubic terms. Swapping the variables supplies the other one.",
+    "check": "Check that your constant works for all real inputs and is forced by an equality example.",
+    "diagnostic": {
+      "question": "Where did the proof of the best constant get stuck?",
+      "choices": {
+        "concept": {
+          "label": "Writing the radical as a product of vector lengths",
+          "task": "Expand (t²−2)². Find the square you must add to recover t⁴+4. Compare this pair of components with (t²,2).",
+          "card": "vector-dot-product"
+        },
+        "starting": {
+          "label": "Finding a plausible best constant",
+          "task": "On the diagonal try x=y=0, 1 and 2. Subtract the radical from the left side each time. Which value forces the strongest lower bound?"
+        },
+        "recognition": {
+          "label": "Pairing components to produce a cubic",
+          "task": "Keep (x²,2) as one vector. From the two components 2y and y²−2 choose the order that gives a term in x²y. Bound that dot product.",
+          "card": "cauchy-schwarz"
+        },
+        "carelessness": {
+          "label": "Losing a factor of two",
+          "task": "Write out the dot product and its version with x and y swapped. Add them before dividing both sides by two."
+        },
+        "timing": {
+          "label": "Expanding the square of the entire inequality",
+          "task": "Work on the single term x²y. Try to get it from a two-component dot product, leaving the term y²x for a second bound."
+        },
+        "connect": {
+          "label": "Combining a bound with an equality example",
+          "task": "Once you have proved that 4 works, substitute x=y=2 in the original expression. Explain why every smaller constant fails."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your upper bound at (2,2) for sharpness and at (2,−2) for sign restrictions. Identify the step that certifies the bound for all real inputs."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-a-algebra-6": {
+    "practiceCard": "recursive-counting",
+    "insight": "Even and odd neighbors leave the same three smaller targets when their units digits are removed.",
+    "check": "Count the all-zero representation once, and give negative remaining targets a count of zero.",
+    "diagnostic": {
+      "question": "Which part of counting the weak binary representations needs another look?",
+      "choices": {
+        "concept": {
+          "label": "Why even and odd neighbors have equal counts",
+          "task": "Write down the possible units digits for 8 and 9. Remove each digit and halve the remainder. Pair the cases giving the same smaller target.",
+          "card": "recursive-counting"
+        },
+        "starting": {
+          "label": "Choosing a digit to fix first",
+          "task": "List the possible units digits of 13. For each one, write the number the higher digits must represent after you shift them down one place.",
+          "card": "base-conversion"
+        },
+        "recognition": {
+          "label": "Keeping just enough counts when the target doubles",
+          "task": "Write the recurrence for F(2t), F(2t−1) and F(2t−3) at t=8. Use the equal adjacent pairs to identify which three earlier counts you need.",
+          "card": "recursive-counting"
+        },
+        "carelessness": {
+          "label": "Counting zero or negative remainders",
+          "task": "List all digit strings for 0, 1 and 2, treating extra leading zeros as the same string. Check that your initial recurrence reproduces all three counts."
+        },
+        "timing": {
+          "label": "Filling hundreds of entries in a table",
+          "task": "Start with (4,2,1) at t=4. Make two rows by doubling t and check the resulting counts at 8 and 16 by the units-digit recurrence."
+        },
+        "connect": {
+          "label": "Returning from the table to the odd target",
+          "task": "Write the allowable units digits for 512 and 513 in two rows. Pair the three resulting remainders after halving to justify using the same table entry."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your count at 8 and 9 by multiplying (1+x+⋯+x⁵) for the units digit by the corresponding factors for weights 2, 4 and 8. Compare the two coefficients."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-smt-algebra-6": {
+    "practiceCard": "conjugate-both-sides",
+    "insight": "A quadratic with real coefficients takes the same value at z and its conjugate exactly when its output is real.",
+    "check": "List the distinct outputs in a separate column before adding them.",
+    "diagnostic": {
+      "question": "Which step in finding the real outputs needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Turning a real output into a condition on the input",
+          "task": "Conjugate each term of z²−z+2/9. Subtract the result from the original polynomial and factor the difference.",
+          "card": "conjugate-both-sides"
+        },
+        "starting": {
+          "label": "Using the two roots to recover the polynomial",
+          "task": "Multiply (z−1/3)(z−2/3). Explain why the leading coefficient determines the scale of the polynomial."
+        },
+        "recognition": {
+          "label": "Using the unit circle in each branch",
+          "task": "List the real points on the unit circle. Then use z times its conjugate equals 1 in the branch where their sum is 1.",
+          "card": "complex-basics"
+        },
+        "carelessness": {
+          "label": "Counting two inputs with the same output",
+          "task": "Find the two points with real part 1/2 on the unit circle. Compare their quadratic values before including them in your sum.",
+          "card": "complex-basics"
+        },
+        "timing": {
+          "label": "Solving for the two nonreal inputs separately",
+          "task": "Given z²−z+1=0, read off z²−z and evaluate the polynomial. Exhibit just one unit input to show the value occurs."
+        },
+        "connect": {
+          "label": "Checking that every candidate is attained",
+          "task": "For each candidate real output, write down one point on the unit circle giving it. Explain why the two factors in the conjugate equation exhaust the possibilities."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw the real axis and the line x=1/2. Mark the four intersections with the unit circle and compare the distinct outputs from your method."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2021-fall-amc-12a-25": {
     practiceCard: "uniform-overcount",
     insight: "A common translation preserves distinct entries and cycles their sum through all residues.",

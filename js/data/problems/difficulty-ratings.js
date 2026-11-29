@@ -14270,7 +14270,7 @@ window.MATH_PROBLEM_RATINGS = {
     "2019-smt-algebra-3": {"elo":1500,"source":"manual"},
     "2019-smt-algebra-4": {"elo":1900,"source":"manual"},
     "2019-smt-algebra-5": {"elo":2000,"source":"manual"},
-    "2019-smt-algebra-6": {"elo":2500,"source":"manual"},
+    "2019-smt-algebra-6": {"elo":2100,"source":"manual"},
     "2019-smt-algebra-7": {"elo":2300,"source":"manual"},
     "2019-smt-algebra-8": {"elo":2600,"source":"manual"},
     "2019-smt-algebra-9": {"elo":2900,"source":"manual"},

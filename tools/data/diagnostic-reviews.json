@@ -86,5 +86,41 @@
       "elo": 2000,
       "reason": "Keep 2000. As in the 2018 AMC 10B #16 anchor, one reformulation removes the apparent need to find individual values. Seeing each triple as the total minus one root leaves a direct polynomial evaluation."
     }
+  },
+  "2020-bmt-algebra-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "C=4 is forced at (2,2). The vectors (x²,2) and (2y,y²−2) give the upper bound R on 2x²y+2y²−4 for all real x,y. Averaging with the swapped inequality proves sufficiency, with no sign restriction on either variable.",
+    "ratingReview": {
+      "previous": 2490,
+      "elo": 2490,
+      "reason": "Keep 2490. The trial x=y=2 gives the lower bound quickly. Proving sharpness requires a second sum-of-squares representation of a quartic, a pairing that produces one mixed cubic, and a second pairing with the variables interchanged. These linked discoveries fit the 2400 anchor."
+    }
+  },
+  "2019-pumac-division-a-algebra-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Removing the units digit pairs the counts for 2m and 2m+1. At t=4 the triple (F(t),F(t−1),F(t−3)) is (4,2,1). Seven doublings under (A,B,D)↦(A+2B,2B+D,B+2D) give (3290,3281,3280) at 512. A separate bounded-digit coefficient count gives 3290 for both 512 and 513.",
+    "ratingReview": {
+      "previous": 2450,
+      "elo": 2450,
+      "reason": "Keep 2450 on both papers. Splitting off the units digit gives a recurrence immediately. A practical hand solution also discovers the equal adjacent counts and a small set of counts closed under doubling, comparable to the linked deductions in the 2400 anchor."
+    }
+  },
+  "2019-smt-algebra-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For z=x+iy, the imaginary part is y(2x−1). The real inputs ±1 give 2/9 and 20/9. The two unit inputs with x=1/2 satisfy y²=3/4 and both give −7/9. Counting that output once yields 5/3.",
+    "ratingReview": {
+      "previous": 2500,
+      "elo": 2100,
+      "reason": "2500 to 2100. The real-output condition explicitly suggests conjugation. Factoring the difference produces both branches, and the unit-circle relation makes the nonreal branch a single output. This is closer to the 2000 structural-observation anchor than to the multiple discoveries of the 2400 anchor."
+    }
   }
 }
