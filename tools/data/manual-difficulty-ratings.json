@@ -6224,7 +6224,7 @@
     ],
     "2019 SMT Algebra, Problem 5": [
       2000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): each factor is s - r_i, so the product is f(s)/36."
+      "Keep 2000. As in the 2018 AMC 10B #16 anchor, one reformulation removes the apparent need to find individual values. Seeing each triple as the total minus one root leaves a direct polynomial evaluation."
     ],
     "2019 SMT Algebra, Problem 6": [
       2500,
@@ -24612,7 +24612,7 @@
     ],
     "2020 BMT Algebra, Problem 7": [
       2240,
-      "Turn a cyclic cubic sum into a product under its zero-sum substitution and use the fixed original product to evaluate it. Rescaled 2026-11-20 (owner review of difficulty inflation): BMT estimates matched HMMT February at every position in the paper, though BMT is the easier tournament; every BMT estimate was mapped by one increasing scale, keeping their order, to sit between HMMT November and February."
+      "Keep 2240. In the 2000-rated AMC 10B #16 anchor, the identity removes the main obstacle. Here the zero-sum cube identity leaves a second deduction. The reciprocal condition also cancels two terms in the product."
     ],
     "2020 BMT Algebra, Problem 8": [
       2490,
@@ -24647,8 +24647,8 @@
       "Reviewed against the printed paper. Take the expectation of the product of the signs. Independence and the reduced prime-power denominator give the exponent directly."
     ],
     "2020 BMT Discrete Math, Problem 6": [
-      2190,
-      "Subtract the subsets bounded by a maximum cutoff and evaluate the resulting prime-adic power difference. Rescaled 2026-11-20 (owner review of difficulty inflation): BMT estimates matched HMMT February at every position in the paper, though BMT is the easier tournament; every BMT estimate was mapped by one increasing scale, keeping their order, to sit between HMMT November and February."
+      2000,
+      "2190 to 2000. As in the 2018 PUMaC B Number Theory #2 anchor, one modular reduction finishes the problem after the count is set up. Checking the residue modulo 27 also gives a short route without LTE."
     ],
     "2020 BMT Discrete Math, Problem 7": [
       2500,
@@ -25335,8 +25335,8 @@
       "Use an integer-valued inequality to restrict a recursive function parameter to two cases and evaluate both resulting sequences. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2019 PUMaC Division A Algebra, Problem 5": [
-      2200,
-      "Evaluate a double product of coprime unity-root sets by specializing their monic polynomials. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2350,
+      "2200 to 2350 on both papers. As in the 2400-rated 2007 AIME I #9 anchor, several deductions must fit together. Polynomial evaluation collapses each full row. The row missing one factor needs a quotient, and doubling must permute the nonzero exponents."
     ],
     "2019 PUMaC Division A Algebra, Problem 6": [
       2450,
@@ -25375,8 +25375,8 @@
       "Use an integer-valued inequality to restrict a recursive function parameter to two cases and evaluate both resulting sequences. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2019 PUMaC Division B Algebra, Problem 7": [
-      2200,
-      "Evaluate a double product of coprime unity-root sets by specializing their monic polynomials. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2350,
+      "2200 to 2350 on both papers. As in the 2400-rated 2007 AIME I #9 anchor, several deductions must fit together. Polynomial evaluation collapses each full row. The row missing one factor needs a quotient, and doubling must permute the nonzero exponents."
     ],
     "2019 PUMaC Division B Algebra, Problem 8": [
       2450,
@@ -25396,7 +25396,7 @@
     ],
     "2019 PUMaC Division A Combinatorics, Problem 4": [
       2250,
-      "Count the probability a specified coupon has appeared at least twice when a uniform six-type collection first becomes complete. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      "Keep 2250 on both papers. The first symmetry makes the marked type’s arrival rank uniform. Applying symmetry a second time after conditioning gives its chance of remaining a singleton. This is more involved than one 2000-level observation, with little calculation after those two steps."
     ],
     "2019 PUMaC Division A Combinatorics, Problem 5": [
       1880,
@@ -25436,7 +25436,7 @@
     ],
     "2019 PUMaC Division B Combinatorics, Problem 6": [
       2250,
-      "Count the probability a specified coupon has appeared at least twice when a uniform six-type collection first becomes complete. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      "Keep 2250 on both papers. The first symmetry makes the marked type’s arrival rank uniform. Applying symmetry a second time after conditioning gives its chance of remaining a singleton. This is more involved than one 2000-level observation, with little calculation after those two steps."
     ],
     "2019 PUMaC Division B Combinatorics, Problem 7": [
       1880,

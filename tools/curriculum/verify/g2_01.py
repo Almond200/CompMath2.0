@@ -258,7 +258,6 @@ for st in itertools.product((1, 3, 5), repeat=3):
 assert len(found) == 1 and abs(found.pop() - 64 * math.sqrt(3)) < 1e-12; V["ch-smt23"] = 64 * S(3)
 # exactly: the pentagon areas force a^2 + b^2 = 56, b^2 + c^2 = 48, c^2 + a^2 = 40, so (a, b, c) = (2 sqrt 6, 4 sqrt 2, 4)
 assert eq(sp.sqrt(24 * 32 * 16), 64 * S(3))
-KNOWN = {"2023-smt-geometry-5": "official answer 64 sqrt(3) (SMT 2023 Geometry solutions, Problem 5); the stored key sqrt(643) is a transcription of it"}
 diags = [(i, j) for i in range(8) for j in range(i + 2, 8) if not (i == 0 and j == 7)]
 assert len(diags) == 20
 def cross(p, q): a, b = p; c, e = q; return len({a, b, c, e}) == 4 and ((a < c < b) != (a < e < b))
@@ -267,4 +266,4 @@ V["ch-pumac21"] = pr.numerator + pr.denominator
 
 V = {kk: (v if isinstance(v, str) else (v if isinstance(v, sp.Basic) else sp.Integer(v))) for kk, v in V.items()}
 LETTER = {kk: (l, sp.nsimplify(v)) for kk, (l, v) in LETTER.items()}
-finish("geometry-2/G2.1", V, LETTER, KNOWN)
+finish("geometry-2/G2.1", V, LETTER)

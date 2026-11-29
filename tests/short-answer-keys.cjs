@@ -632,6 +632,20 @@ check('complex-integer', '2+i^2025', 'Correct');
 check('complex-integer', '2+(sqrt(i))^2', 'Correct');
 for (const slug of ['tiny-value', 'exact-one', 'factored-power', 'irrational-sum', 'complex-root', 'complex-integer']) delete answers[slug];
 
+// Radical transcription errors can still produce valid, parseable key expressions.
+for (const [slug, correct, former] of [
+  ['2013-smt-general-24', '2-sqrt(3)', '-2sqrt(3)'],
+  ['2023-smt-geometry-5', 'sqrt(12288)', 'sqrt(643)'],
+  ['2023-smt-general-24', 'sqrt(12288)', 'sqrt(643)'],
+  ['2012-hmmt-november-general-9', 'sqrt(145/81)', '145/9']
+]) {
+  check(slug, correct, 'Correct');
+  check(slug, former, 'Incorrect');
+}
+const spider = '2020-duke-math-meet-individual-7';
+assert(practice.needsSelfCheck({}, spider));
+assert.match(notes[spider], /5\/36/);
+
 const pilot = practice.createMock('2025 HMMT February Algebra and Number Theory', [set],
   { mode: 'paper', family: 'HMMT February', durationMs: null });
 const restored = practice.read({ getItem: () => JSON.stringify([pilot]) })[0];

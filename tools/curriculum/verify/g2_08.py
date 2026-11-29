@@ -313,8 +313,6 @@ A, B, C = tri(14, 15, 13); H = ortho(A, B, C)
 assert close(d(circum(A, H, B), circum(A, H, C)), 14); V["p-hmmt16"] = sp.Integer(14)
 A, B, C = (0.0, 0.0), (1.0, 0.0), (0.0, math.sqrt(3))
 oi2 = d(incenter(A, B, C), circum(A, B, C)) ** 2; assert close(oi2, 2 - math.sqrt(3)); V["p-smt13"] = 2 - S(3)
-KNOWN = {"2012-hmmt-november-general-9": "the stored key 145/9 is the square of the length; PG = sqrt(145)/9 (QUESTIONS.md, for Codex)",
-         "2013-smt-general-24": "the stored key -2sqrt(3) is negative and cannot be a squared distance; the verified value is 2 - sqrt(3) (QUESTIONS.md, for Codex)"}
 
 # ---- G2.8.7: distances to the sides ----
 V["c-viv"] = sp.Integer(4)
@@ -463,4 +461,4 @@ assert round(area(Dq, C, F, G)) == 148; V["ch-aime02"] = sp.Integer(148)
 
 V = {kk: (v if isinstance(v, str) else (v if isinstance(v, sp.Basic) else sp.Integer(v))) for kk, v in V.items()}
 LETTER = {kk: (l, sp.nsimplify(v)) for kk, (l, v) in LETTER.items()}
-finish("geometry-2/G2.8", V, LETTER, KNOWN)
+finish("geometry-2/G2.8", V, LETTER)

@@ -205,7 +205,7 @@ The audit reconciled the question IDs and numbers with the Practice index, check
 
 ### Remaining self-checks
 
-There are 14 questions with multiple defensible readings or incomplete assumptions, and three open-ended questions with usable hand solutions that Practice cannot yet verify automatically. The six questions moved to void in the final review are recorded above with their reasons.
+This inventory includes questions with multiple defensible readings or incomplete assumptions, and open-ended questions with usable hand solutions that Practice cannot yet verify automatically. The six questions moved to void in the final review are recorded above with their reasons.
 
 A compact exact expression or a short construction counts as a usable hand solution. For example, 2012 Fall CHMMC Individual #2 can be answered by giving the set of multiples symbolically. The 2015 MMATHS threshold problem calls for a numerical threshold with no stated approximation, and the published result comes from a different calculation.
 
@@ -226,6 +226,7 @@ A compact exact expression or a short construction counts as a usable hand solut
 | 2018 CMIMC Combinatorics #4 | The bus arrival periods leave their relative timing unspecified. |
 | 2019 Calgary Junior Math Contest A8 | Any integer meeting all three primality conditions earns credit. |
 | 2019 Duke Math Meet Individual #9 | The shot-selection probabilities are unspecified. |
+| 2020 Duke Math Meet Individual #7 | The spider’s move probabilities are unspecified. Independent uniform moves give 41. [Paper and solution](https://math.duke.edu/sites/math.duke.edu/files/documents/DMM_2020_Problems_And_Solutions.pdf) |
 
 ### Independent checks for the 2026 BmMT paper
 
