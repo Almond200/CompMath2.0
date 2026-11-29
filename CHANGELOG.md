@@ -1,5 +1,7 @@
 # Changelog
 
+**Problem diagnostics audit resumed (2026-11-28).** The first post-pilot batch starts from main after PR #499. [Scope and pilot examples](PLAN.md)
+
 **Problem diagnostics checkpoint (2026-11-28).** Migrated primary and alternate solution card fields and checked four problems across four subjects. Follow-up choices can now select different study activities in Practice review and Arena. Topic ancestry follows the topic tree. The audit is paused. [Reviewed examples and resumption instructions](PLAN.md)
 
 **2026-11-29**
