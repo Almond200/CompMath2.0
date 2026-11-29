@@ -344,7 +344,9 @@ Short reference versions: [[polar-coordinates]], [[conic-sections]], [[law-of-co
     "ex-lehigh03": {
       kind: "example", slug: "2003-lehigh-math-contest-24",
       title: "A midpoint without coordinates",
-      solution: String.raw`$OP=OQ=8$, so triangle $OPQ$ is isosceles, and the midpoint $M$ of $PQ$ lies on the bisector of the angle $POQ$. The directions are $\frac{5\pi}{12}$ and $-\frac{3\pi}{12}$, so the bisector has direction $\frac12\left(\frac{5\pi}{12}-\frac{3\pi}{12}\right)=\frac\pi{12}$, and the angle $POQ$ is $\frac{8\pi}{12}=\frac{2\pi}3$. In the right triangle $OMP$ the angle at $O$ is $\frac\pi3$, so $OM=8\cos\frac\pi3=4$. The midpoint is $\left(4,\frac\pi{12}\right)$.
+      solution: String.raw`$OP=OQ=8$, so triangle $OPQ$ is isosceles, and the midpoint $M$ of $PQ$ lies on the bisector of the angle $POQ$. The directions are $\frac{5\pi}{12}$ and $-\frac{3\pi}{12}$, so the bisector has direction $\frac12\left(\frac{5\pi}{12}-\frac{3\pi}{12}\right)=\frac\pi{12}$, and the angle $POQ$ is $\frac{8\pi}{12}=\frac{2\pi}3$. In the right triangle $OMP$ the angle at $O$ is $\frac\pi3$, so $OM=8\cos\frac\pi3=4$. The midpoint is $\left(4,\frac\pi{12}\right)$ ({{ref:fig:lehigh03}}).
+
+{{fig:lehigh03}}
 
 The Cartesian route works too ($P$ and $Q$ involve $\cos\frac{5\pi}{12}=\frac{\sqrt6-\sqrt2}4$), but it is longer, and the answer must be converted back. The triangle at the pole uses the data as given.`
     },
@@ -368,7 +370,7 @@ The Cartesian route works too ($P$ and $Q$ involve $\cos\frac{5\pi}{12}=\frac{\s
     "ex-utah13": {
       kind: "example", slug: "2013-utah-state-math-contest-senior-30",
       title: "Reading a circle through the pole",
-      solution: String.raw`$2r=\cos\theta$ is $r=2a\cos\theta$ with $2a=\frac12$, so $a=\frac14$: the circle through the pole with diameter from $(0,0)$ to $\left(\frac12,0\right)$, center $\left(\frac14,0\right)$ and radius $\frac14$, choice (A). To confirm, multiply by $r$: $2(x^2+y^2)=x$, that is, $\left(x-\frac14\right)^2+y^2=\frac1{16}$.`
+      solution: String.raw`$2r=\cos\theta$ is $r=2a\cos\theta$ with $2a=\frac12$, so $a=\frac14$: the circle through the pole with diameter from $(0,0)$ to $\left(\frac12,0\right)$, center $\left(\frac14,0\right)$ and radius $\frac14$, choice (A) (compare {{ref:fig:polar-circle}}). To confirm, multiply by $r$: $2(x^2+y^2)=x$, that is, $\left(x-\frac14\right)^2+y^2=\frac1{16}$.`
     },
     "ex-columbus09": {
       kind: "example", slug: "2009-columbus-state-tournament-22",
@@ -377,7 +379,9 @@ The Cartesian route works too ($P$ and $Q$ involve $\cos\frac{5\pi}{12}=\frac{\s
 $$r\sin\theta\cos\tfrac\pi3+r\cos\theta\sin\tfrac\pi3=\tfrac12y+\tfrac{\sqrt3}2x=1,$$
 so $y=-\sqrt3x+2$, choice (D).
 
-__By the picture.__ $\sin\left(\theta+\frac\pi3\right)=\cos\left(\theta-\frac\pi6\right)$, so the equation is $r\cos\left(\theta-\frac\pi6\right)=1$: the line whose closest point to the pole is at distance $1$ in the direction $\frac\pi6$. Its slope is perpendicular to that direction, $-\cot\frac\pi6=-\sqrt3$. It meets the $y$-axis at distance $\frac1{\cos(\pi/3)}=2$, which confirms the intercept $2$.`
+__By the picture.__ $\sin\left(\theta+\frac\pi3\right)=\cos\left(\theta-\frac\pi6\right)$, so the equation is $r\cos\left(\theta-\frac\pi6\right)=1$: the line whose closest point to the pole is at distance $1$ in the direction $\frac\pi6$. Its slope is perpendicular to that direction, $-\cot\frac\pi6=-\sqrt3$. It meets the $y$-axis at distance $\frac1{\cos(\pi/3)}=2$, which confirms the intercept $2$ ({{ref:fig:columbus09}}).
+
+{{fig:columbus09}}`
     },
     "p-columbus17": {
       kind: "practice", slug: "2017-columbus-state-tournament-25",
@@ -425,7 +429,9 @@ The cardioid $r=1+\cos\theta$ is the boundary case: its radius touches $0$ at a 
       problem: String.raw`Show that $r=\sin2\theta$ is symmetric about the $x$-axis, although replacing $\theta$ by $-\theta$ changes the equation.`,
       solution: String.raw`Replacing $\theta$ by $-\theta$ gives $r=-\sin2\theta$, a different equation, so the sign rule says nothing. Use the other name of the reflected point. The reflection of $(r,\theta)$ in the $x$-axis is $(r,-\theta)$, which is also $(-r,\pi-\theta)$. If $r=\sin2\theta$, then
 $$\sin2(\pi-\theta)=\sin(2\pi-2\theta)=-\sin2\theta=-r,$$
-so the name $(-r,\pi-\theta)$ satisfies the equation, and the reflected point is on the curve.
+so the name $(-r,\pi-\theta)$ satisfies the equation, and the reflected point is on the curve ({{ref:fig:symm-rose}}).
+
+{{fig:symm-rose}}
 
 The same care is needed for spirals. The spiral $r=\theta$, for all real $\theta$, has two arms (positive and negative $\theta$), and the reflection of $(\theta,\theta)$ in the $y$-axis is the point of the other arm with $\theta$ replaced by $-\theta$, since $(\theta,\pi-\theta)$ is also $(-\theta,-\theta)$. The full spiral is symmetric about the $y$-axis, which no sign rule in $\theta$ alone reveals.`
     },
@@ -462,7 +468,9 @@ __Opposite names.__ A point of the rose drawn with $r=-1$ is at distance $1$ fro
 
 __The pole.__ The circle does not pass through it.
 
-So there are $8$ common points, two on each of the four petals, as a sketch confirms: each petal reaches out to distance $2$ and crosses the unit circle on the way out and on the way back. Solving only $2\cos2\theta=1$ finds half of them, exactly the ones on the petals drawn with positive radius.`
+So there are $8$ common points, two on each of the four petals, as a sketch confirms: each petal reaches out to distance $2$ and crosses the unit circle on the way out and on the way back. Solving only $2\cos2\theta=1$ finds half of them, exactly the ones on the petals drawn with positive radius ({{ref:fig:rose-meet}}).
+
+{{fig:rose-meet}}`
     },
     "c-tri": {
       kind: "checkpoint",
@@ -513,12 +521,14 @@ The size, the starting angle and even the number of sides did not matter: the ve
     "ex-hmmt14": {
       kind: "example", slug: "2014-hmmt-november-theme-9",
       title: "A focal radius along a side",
-      solution: String.raw`__One parabola, in polar form.__ For the parabola with focus $A$ and directrix $BC$, use $A$ as the pole. The distance from $A$ to $BC$ is the altitude $\sqrt3$. A point at distance $r$ from $A$, in a direction making the angle $\alpha$ with the altitude $AH$, is at distance $\sqrt3-r\cos\alpha$ from $BC$, so on the parabola $r=\sqrt3-r\cos\alpha$, that is, $r=\frac{\sqrt3}{1+\cos\alpha}$. The sides $AB$ and $AC$ make the angle $\alpha=30^\circ$ with $AH$, so
+      solution: String.raw`__One parabola, in polar form.__ For the parabola with focus $A$ and directrix $BC$, use $A$ as the pole. The distance from $A$ to $BC$ is the altitude $\sqrt3$. A point at distance $r$ from $A$, in a direction making the angle $\alpha$ with the altitude $AH$, is at distance $\sqrt3-r\cos\alpha$ from $BC$, so on the parabola $r=\sqrt3-r\cos\alpha$, that is, $r=\frac{\sqrt3}{1+\cos\alpha}$ ({{ref:fig:hmmt14}}). The sides $AB$ and $AC$ make the angle $\alpha=30^\circ$ with $AH$, so
 $$AA_1=AA_2=\frac{\sqrt3}{1+\frac{\sqrt3}2}=\frac{2\sqrt3}{2+\sqrt3}=4\sqrt3-6.$$
 
 __The three lines.__ $A_1A_2$ is parallel to $BC$, at distance $AA_1\cos30^\circ=6-3\sqrt3$ from $A$. The center $G$ of the triangle is at distance $\frac23\sqrt3=\frac{2\sqrt3}3$ from $A$, farther than the line, so the line $A_1A_2$ crosses $AG$ at distance $\frac{2\sqrt3}3-(6-3\sqrt3)=\frac{11\sqrt3}3-6$ from $G$, on $A$'s side. By symmetry the three lines are at this same distance from $G$, each on the side of its own vertex.
 
 __The triangle.__ Three lines parallel to the sides of an equilateral triangle, all at distance $\rho$ from its center on the vertex sides, bound an equilateral triangle with inradius $\rho$, turned upside down. An equilateral triangle with inradius $\rho$ has side $2\sqrt3\rho$ and perimeter $6\sqrt3\rho=6\sqrt3\left(\frac{11\sqrt3}3-6\right)=66-36\sqrt3$.
+
+{{fig:hmmt14}}
 
 The polar form did the essential step: the point of the parabola in a given direction from the focus, found without the parabola's equation.`
     },
@@ -561,7 +571,9 @@ so $d=\sqrt{117}=3\sqrt{13}$. The difference of the lengths, $3$, is only the di
     "ex-amc14": {
       kind: "example", slug: "2014-amc-10b-19",
       title: "A probability decided by one angle",
-      solution: String.raw`Let $\alpha\in[0,\pi]$ be the angle the chord subtends at the center (the smaller angle between the two radii). The chord is at distance $2\cos\frac\alpha2$ from the center, and it meets the inner circle exactly when this is less than $1$, that is, when $\frac\alpha2>\frac\pi3$, or $\alpha>\frac{2\pi}3$.
+      solution: String.raw`Let $\alpha\in[0,\pi]$ be the angle the chord subtends at the center (the smaller angle between the two radii). The chord is at distance $2\cos\frac\alpha2$ from the center, and it meets the inner circle exactly when this is less than $1$, that is, when $\frac\alpha2>\frac\pi3$, or $\alpha>\frac{2\pi}3$ ({{ref:fig:amc14}}).
+
+{{fig:amc14}}
 
 Fix the first point. The second point's direction, measured from the first, is uniform over a full turn, and $\alpha>\frac{2\pi}3$ holds on the arc of directions between $\frac{2\pi}3$ and $\frac{4\pi}3$ from the first point, one third of the turn. The probability is $\frac13$, choice (D).
 
