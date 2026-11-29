@@ -236,6 +236,12 @@ async function checkHistory() {
   const half = A.ratings([...placed.events,{...newAnswer,firstMiss:'A'}]);
   assert(half.subjects.get('geo').rating > weaker.subjects.get('geo').rating);
   assert(half.subjects.get('geo').rating < updated.subjects.get('geo').rating);
+  // A second-try multiple-choice solve is mostly a guess: it earns a tenth of a win, a typed answer half.
+  const typedRetry = A.ratings([...placed.events,{...newAnswer,firstMiss:'12'}]);
+  assert(typedRetry.subjects.get('geo').rating > half.subjects.get('geo').rating);
+  assert(half.subjects.get('geo').rating < typedRetry.subjects.get('geo').rating);
+  const geoOf = r => r.subjects.get('geo').rating, missGeo = geoOf(weaker);
+  assert(geoOf(half) - missGeo < (geoOf(typedRetry) - missGeo) / 3, 'a multiple-choice retry is close to a miss');
   const retryStudy = A.recommendations([{kind:'problem',source:'arena',item:'retry',outcome:'correct',retry:true,at:nowForStudy}],
     () => ({tree:['geo.retry']}),nowForStudy);
   assert.equal(retryStudy[0].examples[0].item,'retry');
