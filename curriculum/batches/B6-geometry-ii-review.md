@@ -153,7 +153,7 @@ These have no figure of their own, no figure placed next to them, and no diagram
 | G2.7 | 14 | ex-ahsme67, ex-smt22, ex-shared, ex-lehigh19, ex-lehigh09, ex-mbmt18, ex-heron, ex-amc24, ex-amc11, ex-altitudes, ex-pumac09, ex-range |
 | G2.8 | 13 | ex-amc12, ex-aime09, ex-menelaus, ex-aime11, ex-amc02, ex-hmmt19, ex-bmt20 |
 | G2.9 | 14 | **Done 2026-11-29**: nine figures drawn; ex-ahsme71 cites `tangency`; ex-complete is a computation |
-| G2.10 | 13 | ex-paths, ex-smt13, ex-umd22, ex-cusp, ex-hyp2, ex-aime97, ex-billiard, ex-ahsme54, ex-intercept |
+| G2.10 | 13 | **Done 2026-11-29**: seven figures drawn; ex-intercept cites `envelope`; ex-smt13 is one-dimensional |
 | G2.11 | 14 | **Done 2026-11-29**: six figures drawn (lehigh03, columbus09, symm, rose-meet, hmmt14, amc14); ex-utah13 cites `polar-circle`, ex-cos2 cites `roses`; ex-columbus11, ex-lehigh99 and ex-amc18 are computations |
 | G2.12 | 14 | **Done 2026-11-29**: six figures drawn (hmmt15, amc25, duke09, aime20, aime26, tangent); ex-ahsme73 already cites `reflect-path`; ex-aime92 now cites `two-reflections` |
 | G2.13 | 15 | none |
@@ -165,7 +165,7 @@ These have no figure of their own, no figure placed next to them, and no diagram
 |---|---|
 | A Hints | **Done** (2026-11-29): renderer, lint (placement, count, answer leak) and browser test; first hints written for the hardest problems of G2.13 and G2.14 (9 each). The other chapters get theirs in Stage C. |
 | B Supporting material | Proposal written (Section 5); waiting for the owner |
-| C Chapter pass | Started with the diagrams the owner pointed to: G2.12 and G2.11 gained 6 Example figures each and G2.9 nine (2026-11-29), so every Example in them now has, cites or does not need one. The full checklist still runs G2.1→G2.14. |
+| C Chapter pass | Started with the diagrams the owner pointed to: G2.9 to G2.12 gained 28 Example figures (2026-11-29), so every Example in them now has, cites or does not need one. The full checklist still runs G2.1→G2.14. |
 | D Volume pass | Not started |
 | E Technical review | Not started |
 | F Supporting material | Waits for B |
