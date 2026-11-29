@@ -136,13 +136,11 @@
   .cp-given { padding: 8px 12px 1px; }
 }
 
-/* Hints (AUTHORING-STANDARD §14): a quiet text line under the statement, in the link colour, and the
-   opened hint as a short paragraph with an italic "Hint:" lead. */
+/* Hints (AUTHORING-STANDARD §14): each hint is a line reading "Hint" in the link colour; open, the word turns
+   italic and the hint follows it on the same line (owner, 2026-11-29). */
 .cp-hints { margin: 6px 0 2px; }
-.cp-hint-line { margin: 4px 0; }
+.cp-hint { margin: 4px 0; }
 .cp-hint-btn { background: none; border: 0; padding: 0; font: inherit; font-size: calc(15px * var(--tx)); color: var(--accent); cursor: pointer; }
 .cp-hint-btn:hover { text-decoration: underline; }
 .cp-hint-btn:focus-visible { outline: 1px solid var(--accent); outline-offset: 1px; border-radius: 3px; }
-.cp-hint { margin: 4px 0; }
-.cp-hint-l { font-style: italic; color: var(--accent); }
-
+.cp-hint.is-open .cp-hint-btn { font-style: italic; }

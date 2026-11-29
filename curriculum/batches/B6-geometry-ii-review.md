@@ -12,7 +12,7 @@ The work spans several chats. Each stage ends with a commit, a push, a PR, an up
 
 | Stage | What | Needs approval first? |
 |---|---|---|
-| A | **Hints**, the approved policy (AUTHORING-STANDARD §14). Implement the Show hint line in `js/curriculum-preview.js`, the lint rules in `check-chapters.cjs` (at most two hints; none on Examples and Checkpoints; a hint never states the answer), and a `check-preview.cjs` test. Hints are written in Stage C, chapter by chapter. | No (approved 2026-11-29) |
+| A | **Hints**, the approved policy (AUTHORING-STANDARD §14). Implement the Hint lines in `js/curriculum-preview.js`, the lint rules in `check-chapters.cjs` (at most two hints; none on Examples and Checkpoints; a hint never states the answer), and a `check-preview.cjs` test. Hints are written in Stage C, chapter by chapter. | No (approved 2026-11-29) |
 | B | **Supporting material**: the owner decides on the proposal in Section 5. | Yes |
 | C | **Chapter pass**, G2.1 to G2.14 in reading order, with the checklist in Section 2. One or two chapters per session, each committed separately. | No |
 | D | **Volume pass**: continuity across chapters (Section 3). | No |
