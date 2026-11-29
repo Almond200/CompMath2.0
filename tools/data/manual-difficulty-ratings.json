@@ -6227,8 +6227,8 @@
       "Keep 2000. As in the 2018 AMC 10B #16 anchor, one reformulation removes the apparent need to find individual values. Seeing each triple as the total minus one root leaves a direct polynomial evaluation."
     ],
     "2019 SMT Algebra, Problem 6": [
-      2500,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): f(z) real on the unit circle; conjugate and compare."
+      2100,
+      "2500 to 2100. The real-output condition explicitly suggests conjugation. Factoring the difference produces both branches, and the unit-circle relation makes the nonreal branch a single output. This is closer to the 2000 structural-observation anchor than to the multiple discoveries of the 2400 anchor."
     ],
     "2019 SMT Algebra, Problem 7": [
       2300,
@@ -24616,7 +24616,7 @@
     ],
     "2020 BMT Algebra, Problem 8": [
       2490,
-      "Reviewed against the printed paper. Two direct Cauchy bounds arise from the vectors (x²−2, 2x) and (2, y²) and their swapped versions. Add them and attain equality at (2,2)."
+      "Keep 2490. The trial x=y=2 gives the lower bound quickly. Proving sharpness requires a second sum-of-squares representation of a quartic, a pairing that produces one mixed cubic, and a second pairing with the variables interchanged. These linked discoveries fit the 2400 anchor."
     ],
     "2020 BMT Algebra, Problem 9": [
       3280,
@@ -25340,7 +25340,7 @@
     ],
     "2019 PUMaC Division A Algebra, Problem 6": [
       2450,
-      "Count bounded-digit weak binary representations using a carry recurrence and dyadic blocks of its first differences. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      "Keep 2450 on both papers. Splitting off the units digit gives a recurrence immediately. A practical hand solution also discovers the equal adjacent counts and a small set of counts closed under doubling, comparable to the linked deductions in the 2400 anchor."
     ],
     "2019 PUMaC Division A Algebra, Problem 7": [
       2820,
@@ -25380,7 +25380,7 @@
     ],
     "2019 PUMaC Division B Algebra, Problem 8": [
       2450,
-      "Count bounded-digit weak binary representations using a carry recurrence and dyadic blocks of its first differences. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      "Keep 2450 on both papers. Splitting off the units digit gives a recurrence immediately. A practical hand solution also discovers the equal adjacent counts and a small set of counts closed under doubling, comparable to the linked deductions in the 2400 anchor."
     ],
     "2019 PUMaC Division A Combinatorics, Problem 1": [
       1430,
