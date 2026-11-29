@@ -100,12 +100,14 @@ Across chapters: a concept by its ID in parentheses, "(G1.7.4)", or a chapter as
 **Notation.**
 - $PA$ is always an ordinary length, never negative. A sign appears only through an explicitly defined signed quantity, introduced in a Definition. G2.2 uses the signed product $\overrightarrow{PA}\cdot\overrightarrow{PB}$ (Definition 2.6), which later becomes the dot product.
 - Do not write $\overline{PA}$ for a directed length: contest statements in the same chapters use $\overline{PA}$ for the segment.
-- Angles are $ngle ABC$ with the vertex in the middle; an angle's measure is in degrees unless radians are stated. Similar triangles are written with corresponding vertices in the same order, and the correspondence is stated ($A\leftrightarrow D$).
+- Angles are $\angle ABC$ with the vertex in the middle; an angle's measure is in degrees unless radians are stated. Similar triangles are written with corresponding vertices in the same order, and the correspondence is stated ($A\leftrightarrow D$).
 - Long display equations are broken with `aligned` or `gathered` so that no display is wider than a 375 px phone (checked by `check-preview.cjs`).
 
 **Worked solutions.** A solution is prose, in short paragraphs. Its stages may open with a bold run-in phrase that says what the stage does ("**The equation.**", "**Checking the configuration.**"), chosen for that problem, not a fixed template. Each Example says what in the problem signalled the method; at least one Example in a section shows an alternative route or a tempting error. Every answer is checked: by substitution, by a second route, or by confirming that the configuration exists and that rejected roots are inadmissible.
 
 **Tables** present data the reader compares, with a header row; they are never used for layout.
+
+**Markup the renderer understands.** Paragraphs are separated by blank lines. A table, a `### ` heading, a `{{fig:..}}` or `{{item:..}}` line and a `$$…$$` display each stand alone, with blank lines around them. A list may follow its lead-in sentence directly ("Then" and its cases, also inside a statement block); each item is one line, and lists do not nest. Inline text uses `__bold__`, `$…$`, `[[card-id]]`, `{{ref:id}}` and "Section X.Y.Z" only: no asterisks, backticks, Markdown links or HTML. `tools/curriculum/check-chapters.cjs` rejects anything else, and any control character (a backslash lost in an edit, as in `\angle`).
 
 ## 9. Figures (owner, 2026-11-28; policy revised the same day)
 
