@@ -38,7 +38,7 @@ The answer depended only on $A$, and the reason is visible in the computation: t
 Let $ABC$ be a triangle with incenter $I$, circumcenter $O$ and orthocenter $H$.
 - $\angle BIC=90^\circ+\frac A2$, always.
 - $\angle BOC=2A$ if $A$ is acute, and $360^\circ-2A$ if $A$ is obtuse; if $A$ is right, $O$ is the midpoint of $BC$.
-- $\angle BHC=180^\circ-A$ if $B$ and $C$ are both acute, and $\angle BHC=A$ if $B$ or $C$ is obtuse.
+- $\angle BHC=180^\circ-A$ if $B$ and $C$ are both acute, and $\angle BHC=A$ if $B$ or $C$ is obtuse; if $B$ or $C$ is right, $H$ is that vertex and $\angle BHC$ is not defined.
 :::
 
 For $I$: the bisectors make the angles $\frac B2$ and $\frac C2$ at $B$ and $C$, so $\angle BIC=180^\circ-\frac{B+C}2=180^\circ-\frac{180^\circ-A}2=90^\circ+\frac A2$.
@@ -48,6 +48,8 @@ For $O$: the angle $A$ is inscribed in the circumcircle and stands on the arc $B
 For $H$: let $BE$ and $CF$ be the altitudes from $B$ and $C$. If $C$ is acute, the foot $E$ lies on ray $CA$, and the right triangle $BEC$ gives $\angle EBC=90^\circ-C$; if $B$ is acute, likewise $\angle FCB=90^\circ-B$. When both are acute, $H$ lies on both rays $BE$ and $CF$ on $A$'s side of $BC$, and the triangle $HBC$ has angles $90^\circ-C$ and $90^\circ-B$ at $B$ and $C$, so
 $$\begin{aligned}\angle BHC&=180^\circ-(90^\circ-B)-(90^\circ-C)\\&=B+C=180^\circ-A.\end{aligned}$$
 If $B$ is obtuse, the picture changes and so does the answer. Now $F$ lies on the extension of $AB$ beyond $B$, and the right triangle $CFB$ has the angle $180^\circ-B$ at $B$, so $\angle HCB=\angle FCB=B-90^\circ$. The foot $E$ is on side $AC$, and $H$ lies on line $EB$ beyond $B$, so $\angle HBC=180^\circ-\angle EBC=90^\circ+C$. Then $\angle BHC=180^\circ-(B-90^\circ)-(90^\circ+C)=180^\circ-B-C=A$. Checkpoint {{ref:c-bhc}} tests the difference.
+
+The boundary case sits between the two. If $B=90^\circ$, the altitudes from $A$ and from $C$ are the legs $AB$ and $CB$ themselves, so they meet at $B$: the orthocenter is the right-angle vertex. Then $H=B$, and $\angle BHC$ names no angle at all, so neither formula applies. (When the right angle is at $A$ instead, $H=A$ and $\angle BHC=\angle BAC=90^\circ=180^\circ-A$, which the first formula already covers.)
 
 {{fig:center-angles}}
 

@@ -157,6 +157,11 @@ assert abs(best - 10) < 1e-2 and close(dist((-1, 7), (7, 1)), 10); V["p-lehigh22
 
 # ---------------- G2.12.4 compositions ----------------
 V["c-two"] = sp.Integer(50)
+# coincident perpendicular bisectors x = 2: search the line for the rotation centre sending X->X', Y->Y'
+Xs, Xi, Ys, Yi = (0, 0), (4, 0), (1, 2), (3, 2)
+th = math.degrees(math.atan2(2, -1) - math.atan2(2, 1))
+cands = [c for c in [(2, k / 100) for k in range(-1000, 1001)] if dist(rot(Xs, c, th), Xi) < 1e-6 and dist(rot(Ys, c, th), Yi) < 1e-6]
+assert len(cands) == 1 and close(cands[0][1], 4); V["c-recover"] = sp.Integer(4)
 for _ in range(50):   # reflecting in two lines through O at angle 25 degrees is a rotation by 50 degrees
     p = (rnd.uniform(-3, 3), rnd.uniform(-3, 3)); q = refl(refl(p, (0, 0), (1, 0)), (0, 0), (math.cos(math.radians(25)), math.sin(math.radians(25))))
     assert all(close(a, b, 1e-9) for a, b in zip(q, rot(p, (0, 0), 50)))

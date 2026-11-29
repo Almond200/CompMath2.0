@@ -62,7 +62,7 @@ $JSC tools/validate-problem-db.js
 - Filter candidates with common sense before they go into `QUESTIONS.md`: propose what AMC, AIME or olympiad problems actually use. An olympiad-only result belongs when it is shown to be significant there (cite the kind of problem it solves); results never used in contests, such as Dirac's theorem or the Prime Number Theorem estimate, stay out (owner, 2026-10-30).
 - Every missing formula or card found while tagging goes into `QUESTIONS.md` ("Candidate new cards from the practice pass", next P-number, at the top of the table) for approval; the problem cites the nearest card meanwhile.
 - Never put the owner's name in the app's files.
-- Never re-add problem search, the in-app find, hints, a label setting, or a level filter. The book-scoped chapter search is explicitly requested (2026-11-06); keep it separate from the main reference search.
+- Never re-add problem search, the in-app find, hints, a label setting, or a level filter. Exception (owner, 2026-11-29): the new textbooks may give a hard Practice, Review or Challenge Problem (only hard ones; most have none) one or two short hints behind a Show hint line (curriculum/AUTHORING-STANDARD.md §14); Practice and the archive stay hint-free. The book-scoped chapter search is explicitly requested (2026-11-06); keep it separate from the main reference search.
 - Before editing any card, reread CONVENTIONS §1 and §2: a Key forms bullet is the maths, then ` — `, then a short lowercase gloss, never a paragraph; every Key form is proved in Why it works (owner, 2026-11-01).
 - One fact, one home.
 - Every number is checked by computation.
