@@ -1,5 +1,14 @@
 # Changelog
 
+**2026-11-29**
+
+- **New curriculum: G2.1 Polygons.** The first chapter of Geometry II's completion (internal batch 3; preview `#/preview/geometry-2/g2.1`).
+  - **Content:** the center of a regular polygon ($\frac12Pa$, $R^2=a^2+\frac{s^2}4$); angles, with the competition rule that an angle between vertices is $\frac{180^\circ}n$ times the sides on its arc; hexagons as equilateral grids; the shared-angle area ratio; dodecagons (hexagon, squares and triangles; $3r^2$) and octagons (square minus corners); the golden ratio by similar triangles and equiangular hexagons extended to triangles; points and regions by inserting lines. 9 Examples, 8 Checkpoints, 24 Practice, 13 Review and 6 Challenge Problems; 7 figures.
+  - **Competition emphasis** (owner, 2026-11-29; AUTHORING-STANDARD §12): the books are competition textbooks first; examples name their signals and compare routes.
+  - **Verification:** `verify/g2_01.py` recomputes 50 values by exact coordinates and enumeration.
+  - **Disputed key:** `2023-smt-geometry-5` is stored as $\sqrt{643}$; the official answer and the verification give $64\sqrt3$ (QUESTIONS.md, for Codex).
+- **PR #494 merged** by the owner (batch 2 and the pilot review corrections).
+
 **2026-11-28**
 
 - **Pilot phase approved; review corrections.** The owner approved the cross-subject pilot batch and authorized full production, starting with the rest of Geometry II. Targeted corrections (AUDITS.md, "Pilot review corrections"):
