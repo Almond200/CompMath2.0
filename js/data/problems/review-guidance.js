@@ -1,5 +1,137 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2020-bmt-geometry-7": {
+    "practiceCard": "power-of-a-point",
+    "insight": "P is equidistant from A and O. In the power equation that equality turns the two pieces of chord AQ into a product involving the whole chord.",
+    "check": "Distinguish the radius of Γ from the circumradius of AOC when you use the chord product.",
+    "diagnostic": {
+      "question": "Which length relation on the chord AQ was hard to find?",
+      "choices": {
+        "concept": {
+          "label": "Using the power of P in the larger circle",
+          "task": "Draw the line OP through the circle in both directions. Multiply its two distances from P to the circle and equate the result to PA times PQ.",
+          "card": "power-of-a-point"
+        },
+        "starting": {
+          "label": "Getting the circumradius of AOC",
+          "task": "Drop the altitude from O to chord AC and label both half-chords. Use the resulting triangle area in the circumradius formula.",
+          "card": "circumradius-area"
+        },
+        "recognition": {
+          "label": "Seeing why OP can be replaced by AP",
+          "task": "List the three vertices equidistant from the circumcenter P. Identify the equality that simplifies 100−OP²."
+        },
+        "carelessness": {
+          "label": "Using the whole chord in the wrong product",
+          "task": "Mark A, P and Q in order. Write PQ as a difference of two lengths measured from A before substituting into the power equation."
+        },
+        "timing": {
+          "label": "Finding coordinates for Q separately",
+          "task": "Expand AP(AQ−AP)=100−AP² and cancel equal terms. Can you obtain AP/AQ directly from AP?"
+        },
+        "connect": {
+          "label": "Justifying the order of A, P and Q",
+          "task": "Compare OP with 10. Starting at A and moving toward the interior point P, where is the second crossing of the circle?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use the midpoint of AO and the right angle at Q to write two cosine expressions for angle QAB. Equate them to check AQ.",
+          "card": "thales-theorem"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-a-geometry-3": {
+    "practiceCard": "geometric-probability",
+    "insight": "In the half-square x≥y, only the bottom and right sides can impose the tightest distance restrictions.",
+    "check": "Find the probability in the full square before squaring its reduced numerator and denominator.",
+    "diagnostic": {
+      "question": "Which part of turning circle containment into a probability needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Turning containment into distance bounds",
+          "task": "On a unit square place the center at (0.6,0.4). Label its four distances to the sides. Which of those distances can limit the radius throughout the half-square x≥y?",
+          "card": "geometric-probability"
+        },
+        "starting": {
+          "label": "Removing the absolute value",
+          "task": "Sketch the line x=y. In each half of the square, write the radius without absolute value signs. Explain how reflection acts on the radius."
+        },
+        "recognition": {
+          "label": "Locating the corner off the diagonal",
+          "task": "Set the radius x−y equal to both y and 1−x. Solve these two equations and check that the point lies in the chosen half-square."
+        },
+        "carelessness": {
+          "label": "Doubling the wrong region",
+          "task": "Shade the acceptable triangle below y=x. Reflect the triangle and mark the points common to both copies. How much area is counted twice?"
+        },
+        "timing": {
+          "label": "Following a changing circle for every center",
+          "task": "Draw just the two lines x−y=y and x−y=1−x. Test one point near the diagonal to choose the correct side of each."
+        },
+        "connect": {
+          "label": "Measuring the triangle’s area",
+          "task": "Use the segment from (0,0) to (1,1) as a base. Drop a perpendicular from (2/3,1/3) and find its length, or subtract the two areas under the boundary lines.",
+          "card": "triangle-area-standard"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "At a fixed x in the lower half-square find the vertical interval of valid y. Compare the lower endpoints for x=1/2 and x=3/4. Where do the formulas switch?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-smt-geometry-7": {
+    "practiceCard": "centroid-division",
+    "insight": "The parallels locate E and F at the same fraction of the way from G to the base vertices. This determines both the base and the height of DEF.",
+    "check": "Use the original 9–10–17 side lengths only when computing the original triangle’s area.",
+    "diagnostic": {
+      "question": "Which ratio in the centroid construction needs another look?",
+      "choices": {
+        "concept": {
+          "label": "Placing the parallel through the centroid",
+          "task": "Mark the ratio AG:GD on median AD. Compare GM with DB using similar triangles and then use DB=BC/2.",
+          "card": "centroid-division"
+        },
+        "starting": {
+          "label": "Choosing the two triangles at E",
+          "task": "Trace the line from B through E to G and the line from C through E to M. Identify the parallel sides in the two triangles meeting at E."
+        },
+        "recognition": {
+          "label": "Converting GE/EB into GE/GB",
+          "task": "Draw GB as four equal pieces with GE taking one piece. Label EB and the whole GB. Transfer the same split to GC to locate F.",
+          "card": "similar-figures-ratios"
+        },
+        "carelessness": {
+          "label": "Using the wrong height for DEF",
+          "task": "Let G have height 4 above BC. Move a quarter of the way from G toward B; find E’s height. Which height enters the area with base EF?"
+        },
+        "timing": {
+          "label": "Solving for DE and DF before finding the area",
+          "task": "Mark EF as a fraction of BC. Measure the height of EF above BC as a fraction of A’s height. Multiply those fractions before computing any lengths."
+        },
+        "connect": {
+          "label": "Converting the area ratio into a number",
+          "task": "Find the semiperimeter of the 9–10–17 triangle. Check each of the four factors in Heron’s formula, take the square root, then apply your area ratio.",
+          "card": "herons-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Place B and C at (−1,0) and (1,0) and send A to (0,1) by an affine map. Find E from two line equations. Which ratio survives when you return to the original triangle?",
+          "card": "affine-transformations"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2020-bmt-discrete-math-9": {
     "practiceCard": "matrix-multiplication",
     "insight": "A point returns when its three-shuffle displacement has two integer coordinates. Integer row subtractions simplify those two tests without changing the points that pass.",
