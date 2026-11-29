@@ -1,5 +1,227 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2020-bmt-algebra-7": {
+    "practiceCard": "useful-factorizations",
+    "insight": "The same reciprocal condition first makes three differences sum to zero and then cancels two terms in their product.",
+    "check": "Multiply the three denominators before converting the fraction to the requested integer.",
+    "diagnostic": {
+      "question": "Where did the cyclic sum of cubes get stuck?",
+      "choices": {
+        "concept": {
+          "label": "Using the cube identity when three terms sum to zero",
+          "task": "Set z=−x−y and simplify x³+y³+z³. Factor the result and compare it with 3xyz.",
+          "card": "useful-factorizations"
+        },
+        "starting": {
+          "label": "Finding three quantities to name",
+          "task": "Write the bases of the three cubes in a column. Add the entries and underline the hypothesis that fixes their sum.",
+          "card": "useful-factorizations"
+        },
+        "recognition": {
+          "label": "Choosing what to keep in the product expansion",
+          "task": "Expand (ab−1)(bc−1)(ca−1) by the number of minus signs chosen. Express each group using abc, a+b+c and ab+bc+ca.",
+          "card": "symmetric-polynomial-strategies"
+        },
+        "carelessness": {
+          "label": "Losing the factor from the denominators",
+          "task": "Write all three differences as fractions. Multiply the denominators and check whether 24 is the numerator or the whole product."
+        },
+        "timing": {
+          "label": "Expanding each cube took too long",
+          "task": "On a fresh page, replace all three cubes by a single product before multiplying any terms."
+        },
+        "connect": {
+          "label": "Connecting the zero sum to the given product",
+          "task": "Multiply the reciprocal condition by abc. Mark the two opposite terms it cancels when you expand the product of the three numerators."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Keep p=abc symbolic in your calculation. Check whether your expression for the cubic sum simplifies to 3(p²−1)/p before substituting 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-bmt-discrete-math-6": {
+    "practiceCard": "complementary-counting",
+    "insight": "A subset fails the cutoff precisely when every element comes from the first thousand. The difference of the two subset counts exposes the power of three.",
+    "check": "Check that the empty set cancels, and that the next higher power of three fails.",
+    "diagnostic": {
+      "question": "Which part of the maximum-and-divisibility argument needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Applying lifting the exponent to this base",
+          "task": "Compare 2−1 and 4−1 modulo 3. Rewrite the exponent using base 4, then count the threes in the new exponent.",
+          "card": "lte"
+        },
+        "starting": {
+          "label": "Turning the maximum condition into a count",
+          "task": "Use the set {1,2,3,4,5} with cutoff 3. Cross out all subsets of {1,2,3} and count the survivors.",
+          "card": "complementary-counting"
+        },
+        "recognition": {
+          "label": "Choosing a modulus to certify the exact exponent",
+          "task": "Use Euler’s theorem to reduce 2¹⁰²⁰ modulo 27. From that residue, decide whether 9 and 27 divide 2¹⁰²⁰−1.",
+          "card": "eulers-theorem"
+        },
+        "carelessness": {
+          "label": "Subtracting the empty set twice",
+          "task": "Compute the small example both as 32−8 and as (32−1)−(8−1). Identify the empty set in both counts.",
+          "card": "complementary-counting"
+        },
+        "timing": {
+          "label": "Computing a large power modulo 27",
+          "task": "Compute 2⁹ modulo 27, square the residue, and reduce the exponent 1020 before doing another multiplication."
+        },
+        "connect": {
+          "label": "Connecting the subset count to a valuation",
+          "task": "Factor the smaller power of two out of the difference. Explain why only the remaining odd factor can contribute a three."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use your method on exponent differences 6 and 18. Check the exact powers of three dividing 2⁶−1 and 2¹⁸−1 before returning to 1020."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-a-algebra-5": {
+    "practiceCard": "products-over-roots",
+    "insight": "Fixing one exponent turns a row into a polynomial value. The row containing the omitted pair needs its own polynomial.",
+    "check": "Isolate the missing factor before evaluating at 1, and count the sign reversals.",
+    "diagnostic": {
+      "question": "Which step in collapsing the double product was difficult?",
+      "choices": {
+        "concept": {
+          "label": "Evaluating a product with one root removed",
+          "task": "Factor x⁵−1 and remove x−1 before setting x=1. Recover the product of 1−u over the four nontrivial fifth roots.",
+          "card": "products-over-roots"
+        },
+        "starting": {
+          "label": "Seeing a polynomial in each row",
+          "task": "Fix a nontrivial cube root v and let w run over the fifth roots. Write the polynomial whose value at v equals the whole row.",
+          "card": "products-over-roots"
+        },
+        "recognition": {
+          "label": "Why the last exponents give every nontrivial root",
+          "task": "List the nonzero residues modulo 7 and double each one modulo 7. Prove the same map is injective modulo 2017.",
+          "card": "roots-of-unity"
+        },
+        "carelessness": {
+          "label": "Handling the missing pair and the signs",
+          "task": "For orders 3 and 5, list the factors in the row with a=0. Count the other rows and the minus signs when you reverse their factors."
+        },
+        "timing": {
+          "label": "Multiplying individual complex numbers",
+          "task": "Evaluate the order-3 by order-5 example using only polynomial values. Keep a separate line for the shortened row."
+        },
+        "connect": {
+          "label": "Joining the two polynomial evaluations",
+          "task": "Derive the nontrivial-root product for general n. Circle the two places it applies, first with n=2019 and then with n=2017."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try fixing the other exponent in the order-3 by order-5 example. Track the sign of each full column and compare your final product with 15."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-a-combinatorics-4": {
+    "practiceCard": "symmetry-probability",
+    "insight": "Track the order in which relevant types next appear. Draws of types already accounted for can be skipped.",
+    "check": "If the marked card is the last new type, the collection stops with exactly one copy.",
+    "diagnostic": {
+      "question": "Where did the stopping rule make the probability hard to count?",
+      "choices": {
+        "concept": {
+          "label": "Why the order of first appearances is uniform",
+          "task": "For three equally likely types A, B and C, pair draw histories by relabeling. Explain why all six orders of discovery have the same chance.",
+          "card": "symmetry-probability"
+        },
+        "starting": {
+          "label": "Choosing when to stop and condition",
+          "task": "Pause the collection at the first marked card. List the possible numbers of unseen types and the rank of the marked card corresponding to each.",
+          "card": "conditional-probability"
+        },
+        "recognition": {
+          "label": "Choosing which future draws matter",
+          "task": "Suppose only two types remain unseen. Ignore every draw except those two and the marked type. In which first-appearance orders will the collection finish before another marked card?",
+          "card": "symmetry-probability"
+        },
+        "carelessness": {
+          "label": "Mixing up one copy and at least two",
+          "task": "With two equally likely types, list the possible ranks of the marked type and compute its chance of being a singleton. Then take the complement.",
+          "card": "complementary-counting"
+        },
+        "timing": {
+          "label": "Summing over an unlimited number of packs",
+          "task": "Replace the record of every future pack by the order of first appearances among the relevant labels. Compute the singleton chance for zero, one and two unseen types."
+        },
+        "connect": {
+          "label": "Combining the conditional chances",
+          "task": "Make six rows with columns for unseen types, probability of that row and conditional singleton probability. Which column determines the averaging weights?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try your count with three types. As a check, condition on whether the marked type is first, second or last to appear, then compare the two probabilities."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-smt-algebra-5": {
+    "practiceCard": "products-over-roots",
+    "insight": "Every triple omits a different root. The four omissions give exactly the factors in one value of the quartic.",
+    "check": "Test the normalization by doubling every coefficient and checking that the product of the triple sums stays fixed.",
+    "diagnostic": {
+      "question": "Which step in turning the four triple sums into a product needs work?",
+      "choices": {
+        "concept": {
+          "label": "Recognizing a polynomial value from its linear factors",
+          "task": "Use g(x)=3(x−2)(x+1). Find (5−2)(5+1) from g(5), keeping track of the leading coefficient.",
+          "card": "products-over-roots"
+        },
+        "starting": {
+          "label": "Seeing what all four factors have in common",
+          "task": "Call the sum of all four roots s. Beside each triple sum, write the missing root and express the triple using s."
+        },
+        "recognition": {
+          "label": "Finding the evaluation point without solving for the roots",
+          "task": "Compare the cubic coefficient of 36∏(x−rᵢ) with the given quartic. What single number do you now know?",
+          "card": "vietas-general"
+        },
+        "carelessness": {
+          "label": "Losing the leading coefficient",
+          "task": "Double all the coefficients of the original quartic. Check how f(1), the roots and the desired product each change.",
+          "card": "products-over-roots"
+        },
+        "timing": {
+          "label": "Trying to solve the quartic",
+          "task": "Stop after computing the sum of the roots. Use the factorization of f to evaluate all four factors together."
+        },
+        "connect": {
+          "label": "Connecting Vieta to the evaluation",
+          "task": "Write the factored polynomial at a general input t. Substitute the root sum for t and match its four factors to the four triples."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your expansion with roots 0, 1, 2 and 3. Compare its value with the monic polynomial at 6 before retrying the given quartic."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2021-fall-amc-12a-25": {
     practiceCard: "uniform-overcount",
     insight: "A common translation preserves distinct entries and cycles their sum through all residues.",

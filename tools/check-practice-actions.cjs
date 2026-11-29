@@ -283,7 +283,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
   await p.getByRole('option',{name:label,exact:true}).click();
  }
  await selectPaper('2025 BMT Algebra');
- assert.equal(await p.locator('#mock-contest-info').innerText(),'10 problems · 60 minutes');
+ assert.equal(await p.locator('#mock-contest-info').innerText(),'10 problems · 60 minutes · 1 self-checked');
  if(dir)await p.locator('#pr-mock').screenshot({path:path.join(dir,`bmt-picker-${theme}-${width}.png`)});
  await p.getByRole('button',{name:'Start mock',exact:true}).click();
  await p.locator('.practice-set-st[data-slug="2025-bmt-algebra-1"]').waitFor();

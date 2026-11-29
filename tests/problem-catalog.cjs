@@ -46,26 +46,44 @@ console.log('Problem catalog: all appearance IDs, archive URLs, ratings, tags an
 require(data + 'review-guidance');
 const activity = require('../js/learning-activity');
 window.ProblemCatalog = require('../js/problem-catalog');
+const arena = require('../js/arena');
+const now = Date.now();
 const reviews = require('../tools/data/diagnostic-reviews.json');
 for (const [slug, review] of Object.entries(reviews)) {
   const problem = catalog.bySlug[slug];
   assert.equal(problem.identity,slug);
   assert(review.mathVerified && review.cardsReviewed && review.followUpsReviewed && review.verification);
+  if (review.ratingReview) assert.equal(problem.elo, review.ratingReview.elo, slug);
   const {choices} = activity.guidanceFor(slug).diagnostic;
   for (const [id, choice] of Object.entries(choices)) {
     if (choice.card) assert([...problem.cards,...problem.alternateCards].includes(choice.card), choice.card);
     assert(choice.label && (id === 'none' || choice.task), slug);
+    const event = {kind:'problem', source:'arena', item:slug, at:now, outcome:'incorrect',
+      mistakes:['unsure'], diagnosis:id};
+    const recommendations = arena.studyRecommendations([event], item => catalog.bySlug[item], now);
+    if (id === 'none') {
+      assert.deepEqual(recommendations, [], slug);
+    } else {
+      const target = recommendations.find(row => row.reported && row.task === choice.task);
+      assert(target, slug + ' / ' + id);
+      assert.equal(target.kind, choice.card ? 'card' : 'activity');
+      assert.equal(target.id, choice.card || slug + '/' + id);
+    }
   }
   for (const [alias, target] of Object.entries(aliases)) {
     if (target !== slug) continue;
     assert.equal(activity.guidanceFor(alias),activity.guidanceFor(slug));
+    if (review.ratingReview) {
+      assert.equal(catalog.bySlug[alias].elo, review.ratingReview.elo, alias);
+      assert.equal(catalog.bySlug[alias].strategy, problem.strategy, alias);
+      assert.equal(catalog.bySlug[alias].alternateStrategy, problem.alternateStrategy, alias);
+    }
     for (const field of ['tree','cards','mainCards','alternateCards','alternateMainCards'])
       assert.deepEqual(catalog.bySlug[alias][field],problem[field],alias);
   }
 }
 
-const arena = require('../js/arena');
-const now = Date.now(), octagon = catalog.bySlug['2018-amc-10b-17'];
+const octagon = catalog.bySlug['2018-amc-10b-17'];
 const reported = diagnosis => arena.studyRecommendations([{
   kind:'problem', source:'arena', item:octagon.slug, at:now, outcome:'incorrect',
   mistakes:['concept'], diagnosis

@@ -26,5 +26,65 @@
     "cardsReviewed": true,
     "followUpsReviewed": true,
     "verification": "Fix the three ordered offsets from the first residue. The sum condition determines the first residue uniquely since gcd(4,m)=1. The resulting falling product has linear coefficient 11."
+  },
+  "2020-bmt-algebra-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The differences sum to zero. Their cubes sum to three times their product. Writing p=abc and s=a+b+c, the product numerator is p²−ps+(ab+bc+ca)−1=p²−1. Thus 3(p²−1)/p=72/5 and the requested sum is 77.",
+    "ratingReview": {
+      "previous": 2240,
+      "elo": 2240,
+      "reason": "Keep 2240. In the 2000-rated AMC 10B #16 anchor, the identity removes the main obstacle. Here the zero-sum cube identity leaves a second deduction. The reciprocal condition also cancels two terms in the product."
+    }
+  },
+  "2020-bmt-discrete-math-6": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Remove every subset of the first 1000 elements, including the empty set. The odd part to test is 2^1020−1. Modulo 27, 2^9≡−1, so 2^1020−1≡2^12−1≡18. It is divisible by 9 and not by 27.",
+    "ratingReview": {
+      "previous": 2190,
+      "elo": 2000,
+      "reason": "2190 to 2000. As in the 2018 PUMaC B Number Theory #2 anchor, one modular reduction finishes the problem after the count is set up. Checking the residue modulo 27 also gives a short route without LTE."
+    }
+  },
+  "2019-pumac-division-a-algebra-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The row a=0 has product 2019. Each complete row gives ω^(2a)−1. Doubling permutes the 2016 nonzero exponents modulo 2017 and the number of reversed signs is even, giving the product 2017·2019=4072323. The two displayed statements and keys agree.",
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2350,
+      "reason": "2200 to 2350 on both papers. As in the 2400-rated 2007 AIME I #9 anchor, several deductions must fit together. Polynomial evaluation collapses each full row. The row missing one factor needs a quotient, and doubling must permute the nonzero exponents."
+    }
+  },
+  "2019-pumac-division-a-combinatorics-4": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For a fixed marked type, j unseen types remain at its first appearance, each j=0,…,5 equally likely. It remains a singleton precisely when it is last in the future first-appearance order of these j+1 labels. Averaging 1/(j+1) gives 49/120. Its complement gives 71+120=191. Independently, inclusion-exclusion over rivals still missing at the second marked draw gives the same 71/120 on both papers.",
+    "ratingReview": {
+      "previous": 2250,
+      "elo": 2250,
+      "reason": "Keep 2250 on both papers. The first symmetry makes the marked type’s arrival rank uniform. Applying symmetry a second time after conditioning gives its chance of remaining a singleton. This is more involved than one 2000-level observation, with little calculation after those two steps."
+    }
+  },
+  "2019-smt-algebra-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The root sum is 1. Each of the four factors is 1 minus the omitted root, so their product is f(1)/36=6/36=1/6.",
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Keep 2000. As in the 2018 AMC 10B #16 anchor, one reformulation removes the apparent need to find individual values. Seeing each triple as the total minus one root leaves a direct polynomial evaluation."
+    }
   }
 }

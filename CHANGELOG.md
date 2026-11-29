@@ -1,5 +1,7 @@
 # Changelog
 
+**First contest diagnostics batch after PR #499 (2026-11-28).** Added worked solutions and selection-specific review activities for five distinct problems across seven BMT, PUMaC and SMT appearances. BMT Discrete Math #6 moved from 2190 to 2000 and both appearances of the PUMaC roots-of-unity problem moved from 2200 to 2350. Corrected four SMT and HMMT grading entries and moved Duke’s spider problem to self-check. [Review register](tools/data/diagnostic-reviews.json) · [Key rulings](QUESTIONS.md#answer-key-rulings-from-the-resumed-audit-2026-11-28)
+
 **Problem diagnostics audit resumed (2026-11-28).** The first post-pilot batch starts from main after PR #499. [Scope and pilot examples](PLAN.md)
 
 **Problem diagnostics checkpoint (2026-11-28).** Migrated primary and alternate solution card fields and checked four problems across four subjects. Follow-up choices can now select different study activities in Practice review and Arena. Topic ancestry follows the topic tree. The audit is paused. [Reviewed examples and resumption instructions](PLAN.md)
