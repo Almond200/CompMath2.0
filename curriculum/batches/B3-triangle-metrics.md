@@ -58,6 +58,6 @@ After B5, a whole-volume review goes to the owner. The standard is AUTHORING-STA
 
 | Chapter | Stage | Notes |
 |---|---|---|
-| G2.1 | S1 planned | |
+| G2.1 | S4 written and verified | 60 items (9 Examples, 8 Checkpoints, 24 Practice, 13 Review, 6 Challenge); 7 figures; `verify/g2_01.py` 50 values; `2023-smt-geometry-5` key disputed (official $64\sqrt3$, stored $\sqrt{643}$; for Codex) |
 | G2.7 | S1 planned | Pilot B (curriculum/spec/teaching-pilots.md) covers G2.7.1–6 and G2.7.9 in outline; the chapter is written fresh to the standard, using its examples where they fit |
 | G2.8 | S1 planned | |
