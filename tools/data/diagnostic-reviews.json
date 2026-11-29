@@ -216,5 +216,144 @@
       "elo": 2150,
       "reason": "2300 to 2150. The 2000-rated 2018 AMC 10B #17 anchor extracts lengths from right triangles. Here the 5–12–13 and 9–12–15 triangles give the chord segments immediately. One intersecting-chords equation locates D, and a common base DE gives the area without computing BD or CD."
     }
+  },
+  "2020-bmt-discrete-math-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Three shuffles give (35x+20y,20x+15y) modulo 1. The integrality constraints on their displacement reduce reversibly to 38x and 2y−8x being integers, giving 38 times 2 choices. Independently the displacement parallelogram has determinant 76, agreeing with Berkeley.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2020/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2630,
+      "elo": 2450,
+      "reason": "2630 to 2450. As in 2007 AIME I #9 (2400), several deductions must connect. Integer coefficients permit postponing the fractional parts, the third iterate must be compared with the original point, and reversible elimination gives the exact number of representatives in the unit square."
+    }
+  },
+  "2019-pumac-division-a-combinatorics-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Every qualifying draw is positive because at least 35 candies remain throughout. Pay the five minimum draws totaling 15. Ten extra bundles of five can be assigned to the five people or left unclaimed, giving C(15,5)=3003 on both papers.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2019Combo_A_Sols.pdf",
+      "https://pumac.princeton.edu/s/2019Combo_B_Sols.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1880,
+      "elo": 1880,
+      "reason": "Keep 1880 on both papers. The 1600 AMC 10A #19 anchor counts labeled placements after choosing a configuration. Here one must also see that a single leftover variable absorbs every allowed total. After the minimum draws are removed, one stars-and-bars count finishes."
+    }
+  },
+  "2019-smt-discrete-5": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For t trailing nines, S(k+1)=153−9t. The digit budget gives 0≤t≤16, and modulo 5 we need t≡2, hence t=2,7,12. A prefix of 152−9t ones followed by a zero and t nines realizes each t. The extreme sums 135 and 45 differ by 90.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2019/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 1900,
+      "reason": "2200 to 1900. Like 2018 AMC 10B #16 (2000), a single identity removes the need to find the original integers. Counting the trailing nines gives that identity directly from addition by one. The remaining congruence has three feasible values."
+    }
+  },
+  "2020-bmt-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The altitude from O to AC is 8, giving area 48 and circumradius AP=25/4. Since OP=AP, power at P gives AP·PQ=100−AP² and hence AP·AQ=100. The ratio 25/64 gives 89.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2020/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2070,
+      "elo": 2070,
+      "reason": "Keep 2070. Like 2018 AMC 10B #17 (2000), equal radii expose a hidden metric relation. Here using OP=AP in the chord product collapses the expression to AP·AQ=100. One familiar circumradius calculation supplies the remaining length."
+    }
+  },
+  "2019-pumac-division-a-geometry-3": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With x≥y the limiting distances to sides are y and 1−x. The active bounds x−y≤y and x−y≤1−x meet at (2/3,1/3). The diagonal half-region has area 1/6 and its reflection contributes another 1/6, giving probability 1/3 and requested value 10 on both papers.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2019Geometry_A-SOLS.pdf",
+      "https://pumac.princeton.edu/s/2019Geometry_B-SOLS.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1780,
+      "elo": 1850,
+      "reason": "1780 to 1850 on both papers. As in the 1600-rated 2017 AMC 10A #19 anchor, a well-chosen case split reduces the work. Here one must also convert circle containment into two active linear bounds and identify the triangular region they enclose before applying the area ratio."
+    }
+  },
+  "2019-smt-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "GM=GN=BC/3. Parallel bases give GE:EB=GF:FC=1:3. Thus EF is one quarter of BC and its altitude above BC is three quarters of G’s altitude, or a quarter of A’s. The area ratio is 1/16. Heron gives area ABC=36, hence DEF=9/4.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2019/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2600,
+      "elo": 2250,
+      "reason": "2600 to 2250. As in 2018 AMC 10B #17 (2000), the main work is locating hidden ratios. The centroid fixes GM/BC, then one parallel-line similarity puts E and F a quarter of the way from G to B and C. The area only needs a base and an altitude ratio, without lengths of DE and DF."
+    }
+  },
+  "2020-bmt-geometry-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Each tangent meets the pillar at polar angle ±60° from OA, then meets the outer wall at ±120°. The near annular sector contributes 25π. Each side contributes 100π/6−25√3/2. The visible area is 175π/3−25√3, so 175+3−25+3=156.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2020/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2110,
+      "elo": 2150,
+      "reason": "2110 to 2150. The 2000-rated 2018 AMC 10B #17 anchor uses symmetry to identify right triangles. Here the same kind of discovery determines the tangent rays, then a second step divides the visible floor into a near annular sector and two side pieces. The remaining area arithmetic is short."
+    }
+  },
+  "2019-pumac-division-a-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With P as origin the circle equations, multiplied by 7, have common quadratic part and linear parts −93x+51y and 79x+47y. Their difference gives y=43x. Thus X=(93/7,0), Y=(−6/37,−258/37) and XY has equation 27y=14x−186. The midpoint (15/2,−3) of BC satisfies it, so BZ=15/2 and the requested sum is 17. The official spiral-similarity proof independently shows the midpoint.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2019Geometry_A-SOLS.pdf",
+      "https://pumac.princeton.edu/s/2019Geometry_B-SOLS.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2680,
+      "elo": 2500,
+      "reason": "2680 to 2500. Compared with the linked geometric deductions of 2007 AIME I #9 (2400), the added difficulty is choosing coordinates that keep both circles simple and controlling the rational arithmetic. Putting their known intersection at the origin reduces the second intersection to one line and one quadratic with a known root."
+    }
+  },
+  "2019-smt-general-21": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The 31 textboxes persist. Each old image supplies 31 new memes and itself, giving I_s=7·32^s. The strict threshold reduces to 32^s>10^6. Since 32³=32768 and 32⁴=1048576, the first stage is 4. This agrees with both the printed update and official solution.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2019/general-problems.pdf",
+      "https://www.stanfordmathtournament.org/pdfs/smt2019/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 1400,
+      "reason": "2300 to 1400. The 1200-rated 2019 AMC 8 #20 anchor requires tracking a condition while following a familiar rule. Here the extra step is translating a stated update into a constant factor of 32. One comparison of adjacent powers then establishes the first qualifying stage."
+    }
   }
 }
