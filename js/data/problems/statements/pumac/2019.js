@@ -100,7 +100,7 @@ Note: The convex hull of a figure $P$ is the convex polygon of smallest area whi
 
 Find $\displaystyle\sum_{i=1}^{2019}\sum_{d\mid i}f(d)$.`, u: "https://pumac.princeton.edu/s/2019NT_A_Div.pdf" },
 "2019-pumac-division-a-number-theory-3": { s: String.raw`Consider the first set of $38$ consecutive positive integers who all have sum of their digits not divisible by $11$. Find the smallest integer in this set.`, u: "https://pumac.princeton.edu/s/2019NT_A_Div.pdf" },
-"2019-pumac-division-a-number-theory-4": { s: String.raw`For a positive integer $n$, let $f(n)=\sum_{i=1}^n\lfloor\log_2n\rfloor$. Find the largest $n<2018$ such that $n\mid f(n)$.`, u: "https://pumac.princeton.edu/s/2019NT_A_Div.pdf" },
+"2019-pumac-division-a-number-theory-4": { s: String.raw`For a positive integer $n$, let $f(n)=\sum_{i=1}^n\lfloor\log_2 i\rfloor$. Find the largest $n<2018$ such that $n\mid f(n)$.`, u: "https://pumac.princeton.edu/s/2019NT_A_Div.pdf" },
 "2019-pumac-division-a-number-theory-5": { s: String.raw`Call a positive integer $n$ compact if for any infinite sequence of distinct primes $p_1,p_2,\ldots$ there exists a finite subsequence of $n$ primes $p_{x_1},p_{x_2},\ldots p_{x_n}$ (where the $x_i$ are distinct) such that
 $$p_{x_1}p_{x_2}\cdots p_{x_n}\equiv1\pmod{2019}.$$
 Find the sum of all compact numbers less than $2\cdot2019$.`, u: "https://pumac.princeton.edu/s/2019NT_A_Div.pdf" },
@@ -128,7 +128,7 @@ Find $\displaystyle\sum_{i=1}^{2019}\sum_{d\mid i}f(d)$.`, u: "https://pumac.pri
 (b) $101^2\mid f(0)+f(1)+f(2)+\cdots+f(100)$.
 
 Compute the remainder when $f(101)$ is divided by $101^2$.`, u: "https://pumac.princeton.edu/s/2019NT_B_Div.pdf" },
-"2019-pumac-division-b-number-theory-7": { s: String.raw`For a positive integer $n$, let $f(n)=\sum_{i=1}^n\lfloor\log_2n\rfloor$. Find the largest $n<2018$ such that $n\mid f(n)$.`, u: "https://pumac.princeton.edu/s/2019NT_B_Div.pdf" },
+"2019-pumac-division-b-number-theory-7": { s: String.raw`For a positive integer $n$, let $f(n)=\sum_{i=1}^n\lfloor\log_2 i\rfloor$. Find the largest $n<2018$ such that $n\mid f(n)$.`, u: "https://pumac.princeton.edu/s/2019NT_B_Div.pdf" },
 "2019-pumac-division-b-number-theory-8": { s: String.raw`Call a positive integer $n$ compact if for any infinite sequence of distinct primes $p_1,p_2,\ldots$ there exists a finite subsequence of $n$ primes $p_{x_1},p_{x_2},\ldots p_{x_n}$ (where the $x_i$ are distinct) such that
 $$p_{x_1}p_{x_2}\cdots p_{x_n}\equiv1\pmod{2019}.$$
 Find the sum of all compact numbers less than $2\cdot2019$.`, u: "https://pumac.princeton.edu/s/2019NT_B_Div.pdf" },

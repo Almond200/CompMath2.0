@@ -86,5 +86,89 @@
       "elo": 2000,
       "reason": "Keep 2000. As in the 2018 AMC 10B #16 anchor, one reformulation removes the apparent need to find individual values. Seeing each triple as the total minus one root leaves a direct polynomial evaluation."
     }
+  },
+  "2020-bmt-algebra-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "C=4 is forced at (2,2). The vectors (x²,2) and (2y,y²−2) give the upper bound R on 2x²y+2y²−4 for all real x,y. Averaging with the swapped inequality proves sufficiency, with no sign restriction on either variable.",
+    "ratingReview": {
+      "previous": 2490,
+      "elo": 2490,
+      "reason": "Keep 2490. The trial x=y=2 gives the lower bound quickly. Proving sharpness requires a second sum-of-squares representation of a quartic, a pairing that produces one mixed cubic, and a second pairing with the variables interchanged. These linked discoveries fit the 2400 anchor."
+    }
+  },
+  "2019-pumac-division-a-algebra-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Removing the units digit pairs the counts for 2m and 2m+1. At t=4 the triple (F(t),F(t−1),F(t−3)) is (4,2,1). Seven doublings under (A,B,D)↦(A+2B,2B+D,B+2D) give (3290,3281,3280) at 512. A separate bounded-digit coefficient count gives 3290 for both 512 and 513.",
+    "ratingReview": {
+      "previous": 2450,
+      "elo": 2450,
+      "reason": "Keep 2450 on both papers. Splitting off the units digit gives a recurrence immediately. A practical hand solution also discovers the equal adjacent counts and a small set of counts closed under doubling, comparable to the linked deductions in the 2400 anchor."
+    }
+  },
+  "2019-smt-algebra-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For z=x+iy, the imaginary part is y(2x−1). The real inputs ±1 give 2/9 and 20/9. The two unit inputs with x=1/2 satisfy y²=3/4 and both give −7/9. Counting that output once yields 5/3.",
+    "ratingReview": {
+      "previous": 2500,
+      "elo": 2100,
+      "reason": "2500 to 2100. The real-output condition explicitly suggests conjugation. Factoring the difference produces both branches, and the unit-circle relation makes the nonreal branch a single output. This is closer to the 2000 structural-observation anchor than to the multiple discoveries of the 2400 anchor."
+    }
+  },
+  "2020-bmt-discrete-math-7": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With x≤y≤z the shifted equation xyz=2(x+y+z+2) forces x=1 or 2. The two factorizations have constants 10 and 5 and give exactly three sorted triples. Their orbit sizes are 6, 6 and 3, agreeing with Berkeley’s 15.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2020/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2500,
+      "elo": 2500,
+      "reason": "Keep 2500. Like 2007 AIME I #9 (2400), this takes several linked deductions. Here the solver has to discover a shift that removes the pairwise terms, bound the least variable, and complete two products to prove the list exhaustive."
+    }
+  },
+  "2019-pumac-division-a-number-theory-4": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The constant summand in the standalone A paper gives 2017 literally. The B paper and the A solution statement use i. Both worked solutions and keys give 1013. Counting indices above each power of two reduces the intended test to n dividing 2036 in the upper interval or 1013 in the next. The former has no divisor in range and the latter is attained.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2019NT_A_Div.pdf",
+      "https://pumac.princeton.edu/s/2019NT_B_Div.pdf",
+      "https://pumac.princeton.edu/s/2019NT_SOLS_A.pdf",
+      "https://pumac.princeton.edu/s/2019NT_SOLS_B.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2250,
+      "reason": "2400 to 2250 on both appearances. Counting by thresholds supplies one structural observation, as in 2018 AMC 10B #16 (2000). A second step uses the upper bound on a proper divisor to discard a whole interval. Only two intervals and one geometric sum are needed."
+    }
+  },
+  "2019-smt-discrete-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The nonzero residues must follow 112121212. The other start requires five twos and only four exist. One of 126 equally likely relative residue orders works, independently of the first slot being nonzero (9/13). The product is 1/182, as in the Stanford solution.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2019/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2600,
+      "elo": 2200,
+      "reason": "2600 to 2200. The forced transitions resemble the short modular cycles in 2018 PUMaC B Number Theory #2 (2000). Separating the placement of the zeros from the relative order of the other entries adds one counting step."
+    }
   }
 }

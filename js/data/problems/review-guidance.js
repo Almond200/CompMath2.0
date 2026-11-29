@@ -1,5 +1,136 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2020-bmt-discrete-math-7": {
+    "practiceCard": "bounding-diophantine",
+    "insight": "After shifting each variable down by one, the product grows too quickly for all three variables to be at least three.",
+    "check": "Shift each sorted triple back and count its distinct orderings.",
+    "diagnostic": {
+      "question": "Which step in finding all the ordered triples needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Turning a two-variable equation into factor pairs",
+          "task": "Starting with yz=2y+2z+6, expand (y−2)(z−2). What constant completes the product, and which positive factor pairs give y≤z?",
+          "card": "sfft"
+        },
+        "starting": {
+          "label": "Finding a useful shift",
+          "task": "Expand (a−1)(b−1)(c−1). Use the given equation to replace abc−ab−bc−ca. Express the result in the shifted variables."
+        },
+        "recognition": {
+          "label": "Bounding the smallest shifted variable",
+          "task": "Assume 3≤x≤y≤z. Bound xyz below by a multiple of z and 2(x+y+z+2) above using z. Can those bounds overlap?",
+          "card": "bounding-diophantine"
+        },
+        "carelessness": {
+          "label": "Counting a triple with two equal entries",
+          "task": "List the different orders of (3,3,7). Repeat for (2,4,13) and explain the difference.",
+          "card": "multiset-permutations"
+        },
+        "timing": {
+          "label": "Searching over large values of the last variable",
+          "task": "Fix x=2 and rewrite yz=y+z+4 as a product. Use its positive divisors to finish the case without trying successive z."
+        },
+        "connect": {
+          "label": "Checking that the case split covers every triple",
+          "task": "Sort x,y,z. Use the shifted equation to exclude x=0 and then x≥3. Which cases still need a factor-pair list?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use your method to recover the solutions with a=2≤b≤c. Give an upper bound on b that proves your list is complete."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-a-number-theory-4": {
+    "practiceCard": "double-counting",
+    "insight": "Each index i contributes once for every power of two from 2 through i. Count the same contributions one power at a time.",
+    "check": "Check both the interval for your divisor and the entire interval above it.",
+    "diagnostic": {
+      "question": "Which step in the binary logarithm sum needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Counting the contributions from one power of two",
+          "task": "For n=10, list the indices that reach 2, then 4, then 8. Add the three counts and compare with the sum of the ten floors.",
+          "card": "double-counting"
+        },
+        "starting": {
+          "label": "Reading the floor of the logarithm",
+          "task": "Write the values of the summand for i=1 through 9. Circle each index at which the value increases."
+        },
+        "recognition": {
+          "label": "Summing the thresholds",
+          "task": "Write 2+4+⋯+2ᵏ as twice a geometric sum. Use k=3 to check both endpoints before substituting the formula.",
+          "card": "geometric-series"
+        },
+        "carelessness": {
+          "label": "Losing an endpoint in a threshold count",
+          "task": "When n=8, list all i from 1 to n with i≥8. Use that list to decide whether the general count is n−2ʲ or n−2ʲ+1."
+        },
+        "timing": {
+          "label": "Testing divisibility one n at a time",
+          "task": "On 1024≤n<2018 the divisibility test is n dividing 2036. Compare half of 2036 with the left endpoint. Which possible divisors remain?"
+        },
+        "connect": {
+          "label": "Proving the candidate is the largest",
+          "task": "For k=9, locate 1013 between consecutive powers of two. Explain why no larger n in that interval divides 1013, then check the k=10 interval."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try your method with n<16. List f(n) for n=8 through 15 and check whether your method identifies the largest qualifying n."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-smt-discrete-6": {
+    "practiceCard": "choose-modulus",
+    "insight": "A nonzero running residue forces the next nonzero entry. The four multiples of three only affect whether the first slot is safe.",
+    "check": "Check the number of ones and twos in the forced order, then check the first slot.",
+    "diagnostic": {
+      "question": "Where did counting the safe running sums get difficult?",
+      "choices": {
+        "concept": {
+          "label": "Deciding which nonzero residue is safe next",
+          "task": "Draw two circles labelled 1 and 2. From each circle try adding 1 or 2 modulo 3. Keep the arrows that avoid 0 and label them with the entry added.",
+          "card": "choose-modulus"
+        },
+        "starting": {
+          "label": "Separating entries that leave the sum unchanged",
+          "task": "Sort 1 through 13 into residue classes modulo 3. Which entries can be removed from the interior of a safe order without changing later residues?"
+        },
+        "recognition": {
+          "label": "Finding the forced order of ones and twos",
+          "task": "Start a row with 2. Use the allowed transitions to fill nine places and count the twos. Repeat with 1 and compare each row with the available residues."
+        },
+        "carelessness": {
+          "label": "Allowing a multiple of three in the first slot",
+          "task": "Compare the partial sums modulo 3 for (3,1,4) and (1,3,4). Why does deleting the 3 hide a failure in only one order?"
+        },
+        "timing": {
+          "label": "Counting all 13! labelled arrangements",
+          "task": "Ignore the four zeros. Choose five of nine slots for the ones and fill the rest with twos. How many residue orders did this count?",
+          "card": "multiset-permutations"
+        },
+        "connect": {
+          "label": "Combining the order condition with the first-slot condition",
+          "task": "Fix the order of the nine nonmultiples. Choose the four zero positions uniformly. Does fixing the order change the chance that the first slot is nonzero?",
+          "card": "conditional-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try your count on 1, 2, 3, 4. Enumerate the safe orders and compare their fraction with the probability your method predicts."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2020-bmt-algebra-7": {
     "practiceCard": "useful-factorizations",
     "insight": "The same reciprocal condition first makes three differences sum to zero and then cancels two terms in their product.",
@@ -215,6 +346,137 @@ window.MATH_REVIEW_GUIDANCE = {
         "different": {
           "label": "I attempted a different approach.",
           "task": "Test your expansion with roots 0, 1, 2 and 3. Compare its value with the monic polynomial at 6 before retrying the given quartic."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-bmt-algebra-8": {
+    "practiceCard": "cauchy-schwarz",
+    "insight": "A dot product can produce one of the mixed cubic terms. Swapping the variables supplies the other one.",
+    "check": "Check that your constant works for all real inputs and is forced by an equality example.",
+    "diagnostic": {
+      "question": "Where did the proof of the best constant get stuck?",
+      "choices": {
+        "concept": {
+          "label": "Writing the radical as a product of vector lengths",
+          "task": "Expand (t²−2)². Find the square you must add to recover t⁴+4. Compare this pair of components with (t²,2).",
+          "card": "vector-dot-product"
+        },
+        "starting": {
+          "label": "Finding a plausible best constant",
+          "task": "On the diagonal try x=y=0, 1 and 2. Subtract the radical from the left side each time. Which value forces the strongest lower bound?"
+        },
+        "recognition": {
+          "label": "Pairing components to produce a cubic",
+          "task": "Keep (x²,2) as one vector. From the two components 2y and y²−2 choose the order that gives a term in x²y. Bound that dot product.",
+          "card": "cauchy-schwarz"
+        },
+        "carelessness": {
+          "label": "Losing a factor of two",
+          "task": "Write out the dot product and its version with x and y swapped. Add them before dividing both sides by two."
+        },
+        "timing": {
+          "label": "Expanding the square of the entire inequality",
+          "task": "Work on the single term x²y. Try to get it from a two-component dot product, leaving the term y²x for a second bound."
+        },
+        "connect": {
+          "label": "Combining a bound with an equality example",
+          "task": "Once you have proved that 4 works, substitute x=y=2 in the original expression. Explain why every smaller constant fails."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your upper bound at (2,2) for sharpness and at (2,−2) for sign restrictions. Identify the step that certifies the bound for all real inputs."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-a-algebra-6": {
+    "practiceCard": "recursive-counting",
+    "insight": "Even and odd neighbors leave the same three smaller targets when their units digits are removed.",
+    "check": "Count the all-zero representation once, and give negative remaining targets a count of zero.",
+    "diagnostic": {
+      "question": "Which part of counting the weak binary representations needs another look?",
+      "choices": {
+        "concept": {
+          "label": "Why even and odd neighbors have equal counts",
+          "task": "Write down the possible units digits for 8 and 9. Remove each digit and halve the remainder. Pair the cases giving the same smaller target.",
+          "card": "recursive-counting"
+        },
+        "starting": {
+          "label": "Choosing a digit to fix first",
+          "task": "List the possible units digits of 13. For each one, write the number the higher digits must represent after you shift them down one place.",
+          "card": "base-conversion"
+        },
+        "recognition": {
+          "label": "Keeping just enough counts when the target doubles",
+          "task": "Write the recurrence for F(2t), F(2t−1) and F(2t−3) at t=8. Use the equal adjacent pairs to identify which three earlier counts you need.",
+          "card": "recursive-counting"
+        },
+        "carelessness": {
+          "label": "Counting zero or negative remainders",
+          "task": "List all digit strings for 0, 1 and 2, treating extra leading zeros as the same string. Check that your initial recurrence reproduces all three counts."
+        },
+        "timing": {
+          "label": "Filling hundreds of entries in a table",
+          "task": "Start with (4,2,1) at t=4. Make two rows by doubling t and check the resulting counts at 8 and 16 by the units-digit recurrence."
+        },
+        "connect": {
+          "label": "Returning from the table to the odd target",
+          "task": "Write the allowable units digits for 512 and 513 in two rows. Pair the three resulting remainders after halving to justify using the same table entry."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your count at 8 and 9 by multiplying (1+x+⋯+x⁵) for the units digit by the corresponding factors for weights 2, 4 and 8. Compare the two coefficients."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-smt-algebra-6": {
+    "practiceCard": "conjugate-both-sides",
+    "insight": "A quadratic with real coefficients takes the same value at z and its conjugate exactly when its output is real.",
+    "check": "List the distinct outputs in a separate column before adding them.",
+    "diagnostic": {
+      "question": "Which step in finding the real outputs needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Turning a real output into a condition on the input",
+          "task": "Conjugate each term of z²−z+2/9. Subtract the result from the original polynomial and factor the difference.",
+          "card": "conjugate-both-sides"
+        },
+        "starting": {
+          "label": "Using the two roots to recover the polynomial",
+          "task": "Multiply (z−1/3)(z−2/3). Explain why the leading coefficient determines the scale of the polynomial."
+        },
+        "recognition": {
+          "label": "Using the unit circle in each branch",
+          "task": "List the real points on the unit circle. Then use z times its conjugate equals 1 in the branch where their sum is 1.",
+          "card": "complex-basics"
+        },
+        "carelessness": {
+          "label": "Counting two inputs with the same output",
+          "task": "Find the two points with real part 1/2 on the unit circle. Compare their quadratic values before including them in your sum.",
+          "card": "complex-basics"
+        },
+        "timing": {
+          "label": "Solving for the two nonreal inputs separately",
+          "task": "Given z²−z+1=0, read off z²−z and evaluate the polynomial. Exhibit just one unit input to show the value occurs."
+        },
+        "connect": {
+          "label": "Checking that every candidate is attained",
+          "task": "For each candidate real output, write down one point on the unit circle giving it. Explain why the two factors in the conjugate equation exhaust the possibilities."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw the real axis and the line x=1/2. Mark the four intersections with the unit circle and compare the distinct outputs from your method."
         },
         "none": {
           "label": "None of these describes my difficulty."
