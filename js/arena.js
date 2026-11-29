@@ -15,7 +15,17 @@
   const blank = () => ({ version: 1, events: [], session: null });
   const validPace = pace => Object.hasOwn(PACES, pace);
   const outcomes = ['correct', 'incorrect', 'seen', 'unanswered'];
-  const resultScore = event => event.outcome === 'correct' ? (event.firstMiss ? 0.5 : 1) : 0;
+  // A second-try solve earns half credit. On a multiple-choice question it earns much less: after one
+  // wrong letter, a guess among the rest is right often enough that the solve says little (owner, 2026-11-29).
+  const SECOND_TRY = 0.5, SECOND_TRY_CHOICE = 0.1;
+  function multipleChoice(event) {
+    const grade = root.PracticeSessions;
+    if (grade?.choiceAnswers && event.slug && grade.officialKey?.(event.slug) != null)
+      return grade.choiceAnswers(event.slug).length > 0 || grade.allowsMultipleChoices(event.slug);
+    return /^[A-F]{1,6}$/.test(String(event.firstMiss || '').trim());
+  }
+  const resultScore = event => event.outcome !== 'correct' ? 0 :
+    !event.firstMiss ? 1 : multipleChoice(event) ? SECOND_TRY_CHOICE : SECOND_TRY;
   const answered = event => event.outcome === 'correct' || event.outcome === 'incorrect';
   const optionalFlag = value => value == null || typeof value === 'boolean';
   const optionalText = value => value == null || typeof value === 'string';

@@ -180,9 +180,18 @@
         const [head, ...rows] = ls.filter(l => !/^\|[\s|:-]+\|$/.test(l)).map(cells);
         return `<div class="cp-table-wrap"><table class="cp-table"><thead><tr>${head.map(c => `<th scope="col">${c}</th>`).join("")}</tr></thead><tbody>${rows.map(r => `<tr>${r.map((c, i) => i ? `<td>${c}</td>` : `<th scope="row">${c}</th>`).join("")}</tr>`).join("")}</tbody></table></div>`;
       }
-      if (ls.every(l => l.startsWith("- "))) return `<ul class="cp-list">${ls.map(l => `<li>${inline(l.slice(2))}</li>`).join("")}</ul>`;
-      if (ls.every(l => /^\d+\. /.test(l))) return `<ol class="cp-list cp-steps">${ls.map(l => `<li>${inline(l.replace(/^\d+\. /, ""))}</li>`).join("")}</ol>`;
-      return `<p>${inline(ls.join(" "))}</p>`;
+      // Prose lines and list lines may share a block ("Then" followed by its cases): each run of
+      // prose is a paragraph, each run of "- " lines a list, each run of "1. " lines numbered steps.
+      const kind = l => l.startsWith("- ") ? "ul" : /^\d+\. /.test(l) ? "ol" : "p";
+      const runs = [];
+      for (const l of ls) {
+        const k = kind(l), last = runs[runs.length - 1];
+        if (last && last.k === k) last.ls.push(l); else runs.push({ k, ls: [l] });
+      }
+      return runs.map(({ k, ls: r }) =>
+        k === "ul" ? `<ul class="cp-list">${r.map(l => `<li>${inline(l.slice(2))}</li>`).join("")}</ul>`
+        : k === "ol" ? `<ol class="cp-list cp-steps">${r.map(l => `<li>${inline(l.replace(/^\d+\. /, ""))}</li>`).join("")}</ol>`
+        : `<p>${inline(r.join(" "))}</p>`).join("");
     }).join("");
   }
 

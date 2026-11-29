@@ -8,7 +8,9 @@
 // - every contest slug exists in the problem database and is placed in the chapter's packet;
 // - every {{ref:..}} and {{fig:..}} resolves, and every figure the data file defines is used;
 // - every answered item is recomputed by the chapter's verification script (tools/curriculum/verify);
-// - the text avoids retired labels and positional references ("the example above").
+// - the text avoids retired labels and positional references ("the example above");
+// - the markup is what js/curriculum-preview.js renders (markupErrors below), so nothing shows literally;
+// - no file of the curriculum holds a control character (a backslash lost in an edit).
 // It prints each chapter's counts. Exit code 1 on any error.
 "use strict";
 const fs = require("fs"), path = require("path");
@@ -65,7 +67,9 @@ for (const key of MATH_CURRICULUM_SHELF.written) {
     }
     for (const m of String(t || "").matchAll(/\{\{fig:([\w-]+)\}\}/g)) { if (!figs[m[1]]) err(`${where}: figure ${m[1]} is not defined`); figsUsed.add(m[1]); }
     for (const [re, what] of BANNED) if (re.test(String(t || "").replace(/\$[^$]*\$/g, ""))) err(`${where}: ${what}`);
+    for (const e of markupErrors(t, /\.choice\d+$/.test(where))) err(`${where}: ${e}`);
   }
+  for (const [id, it] of Object.entries(data.items || {})) for (const f of ["prompt", "title"]) if (it[f]) for (const e of markupErrors(it[f], true)) err(`${id}.${f}: ${e}`);
   for (const f of Object.keys(figs)) if (!figsUsed.has(f)) err(`figure ${f} is defined but not used`);
   // items
   const packetPath = path.join(ROOT, "curriculum/packets", chId + ".md");
@@ -100,10 +104,60 @@ for (const key of MATH_CURRICULUM_SHELF.written) {
   }
   summary.push(`${chId}: ${Object.keys(items).length} items — ${["example", "checkpoint", "practice", "review", "challenge"].map(k => `${count[k] || 0} ${k}`).join(", ")}${count.proof ? `; ${count.proof} proofs` : ""}; ${Object.keys(figs).length} figures`);
 }
+// The preview renderer (js/curriculum-preview.js, text() and inline()) recognizes a list, table, heading,
+// figure, item or display only when it fills a blank-line-separated block (prose followed by "- " or
+// "1. " lines is the one mix it splits), and inline text knows only __bold__, $math$, [[card]],
+// {{ref:..}} and "Section X.Y.Z". Anything else would show literally, so it is an error here.
+function markupErrors(src, inlineOnly) {
+  const out = [], s = String(src || ""), raw = s.split("\n");
+  const prose = s.replace(/\$\$[\s\S]*?\$\$|\$[^$]+\$/g, "");
+  if ((s.replace(/\\\$/g, "").match(/\$/g) || []).length % 2) out.push("an odd number of $ (unbalanced math)");
+  if ((prose.match(/__/g) || []).length % 2) out.push("an unbalanced __ (bold)");
+  if (/`[^`]+`/.test(prose)) out.push("`code` markup, which is not rendered");
+  if (/\[[^\]]+\]\([^)]+\)/.test(prose)) out.push("a [text](url) link, which is not rendered (use [[card-id]] or {{ref:id}})");
+  if (/<[a-z\/!]/i.test(prose)) out.push("raw HTML or a bare < outside math");
+  const m = prose.match(/\{\{(?!(?:ref|fig|item):[\w:-]+\}\})[^}]*\}\}/);
+  if (m) out.push(`an unknown macro ${m[0]}`);
+  if (inlineOnly) {
+    if (raw.length > 1) out.push("more than one line in a field rendered as a single line");
+    if (/^\s*(- |\d+\. |### |\||:::)/m.test(s) || /\{\{(fig|item):/.test(s)) out.push("block markup in a field rendered as a single line");
+    return out;
+  }
+  let block = [], fence = false;
+  const check = ls => {
+    if (!ls.length) return;
+    const t = ls.map(l => l.trim()), what = t[0].slice(0, 40);
+    if (t.length > 1 && t.some(l => l.startsWith("|")) && !t.every(l => l.startsWith("|"))) out.push(`a table shares its block with other text ("${what}"); separate it with blank lines`);
+    if (t.length > 1 && t.some(l => l.startsWith("### "))) out.push(`a ### heading shares its block ("${what}"); put a blank line after it`);
+    if (t.length > 1 && t.some(l => /^\{\{(fig|item):[\w-]+\}\}$/.test(l))) out.push(`a figure or item shares its block ("${what}"); give it blank lines`);
+    if (t.some(l => /\{\{(fig|item):/.test(l) && !/^\{\{(fig|item):[\w-]+\}\}$/.test(l))) out.push(`a figure or item inside a sentence ("${what}"); cite it with {{ref:..}}`);
+    if (ls.some(l => /^\s+(- |\d+\. )/.test(l))) out.push(`an indented list line ("${what}"); nested lists are not rendered`);
+    t.forEach((l, i) => { if (i && /^(- |\d+\. )/.test(t[i - 1]) && !/^(- |\d+\. )/.test(l)) out.push(`a line follows a list item without a blank line ("${l.slice(0, 40)}"); a list item is one line`); });
+  };
+  for (const line of raw) {
+    const t = line.trim();
+    if (/^:::/.test(t)) {
+      if (fence && t === ":::") { check(block); block = []; fence = false; continue; }
+      if (!fence && /^:::(theorem|corollary|definition|lemma|recall)\b/.test(t)) { check(block); block = []; fence = true; continue; }
+      out.push(`a stray or unknown fence "${t.slice(0, 30)}"`); continue;
+    }
+    if (!t) { check(block); block = []; } else block.push(line);
+  }
+  check(block);
+  if (fence) out.push("an unclosed ::: fence");
+  return out;
+}
 function it_choices(data) {
   const out = [];
   for (const [id, it] of Object.entries(data.items || {})) (it.choices || []).forEach((c, i) => out.push([id + ".choice" + i, c]));
   return out;
+}
+// Control characters: an edit through a non-raw string can turn "\angle" into a bell character
+// or "\right" into a carriage return, which the reader sees as broken mathematics.
+for (const dir of ["js/data/curriculum", "curriculum"]) for (const p of walk(path.join(ROOT, dir))) {
+  if (!/\.(js|md|json|py)$/.test(p)) continue;
+  const lines = fs.readFileSync(p, "utf8").split("\n");
+  lines.forEach((l, i) => { if (/[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]|\r(?!$)/.test(l)) errors.push(`${path.relative(ROOT, p)}:${i + 1}: a control character (a lost backslash?)`); });
 }
 summary.forEach(s => console.log(s));
 errors.forEach(e => console.log("ERROR:", e));

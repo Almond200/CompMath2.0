@@ -100,12 +100,14 @@ Across chapters: a concept by its ID in parentheses, "(G1.7.4)", or a chapter as
 **Notation.**
 - $PA$ is always an ordinary length, never negative. A sign appears only through an explicitly defined signed quantity, introduced in a Definition. G2.2 uses the signed product $\overrightarrow{PA}\cdot\overrightarrow{PB}$ (Definition 2.6), which later becomes the dot product.
 - Do not write $\overline{PA}$ for a directed length: contest statements in the same chapters use $\overline{PA}$ for the segment.
-- Angles are $ngle ABC$ with the vertex in the middle; an angle's measure is in degrees unless radians are stated. Similar triangles are written with corresponding vertices in the same order, and the correspondence is stated ($A\leftrightarrow D$).
+- Angles are $\angle ABC$ with the vertex in the middle; an angle's measure is in degrees unless radians are stated. Similar triangles are written with corresponding vertices in the same order, and the correspondence is stated ($A\leftrightarrow D$).
 - Long display equations are broken with `aligned` or `gathered` so that no display is wider than a 375 px phone (checked by `check-preview.cjs`).
 
 **Worked solutions.** A solution is prose, in short paragraphs. Its stages may open with a bold run-in phrase that says what the stage does ("**The equation.**", "**Checking the configuration.**"), chosen for that problem, not a fixed template. Each Example says what in the problem signalled the method; at least one Example in a section shows an alternative route or a tempting error. Every answer is checked: by substitution, by a second route, or by confirming that the configuration exists and that rejected roots are inadmissible.
 
 **Tables** present data the reader compares, with a header row; they are never used for layout.
+
+**Markup the renderer understands.** Paragraphs are separated by blank lines. A table, a `### ` heading, a `{{fig:..}}` or `{{item:..}}` line and a `$$…$$` display each stand alone, with blank lines around them. A list may follow its lead-in sentence directly ("Then" and its cases, also inside a statement block); each item is one line, and lists do not nest. Inline text uses `__bold__`, `$…$`, `[[card-id]]`, `{{ref:id}}` and "Section X.Y.Z" only: no asterisks, backticks, Markdown links or HTML. `tools/curriculum/check-chapters.cjs` rejects anything else, and any control character (a backslash lost in an edit, as in `\angle`).
 
 ## 9. Figures (owner, 2026-11-28; policy revised the same day)
 
@@ -163,3 +165,12 @@ These are flexible ranges, not quotas. Scale them to the chapter's scope and dif
 
 **Selection and verification.** Each archive problem is placed once across the shelf (§3), with recorded twins and duplicates named in the packet; it must be solvable with the chapter and its prerequisites; and its answer is recomputed independently (coordinates, exact algebra or search), including uniqueness and the existence of the configuration. The complete solution route is checked step by step, not only the answer. A stored answer key that disagrees with the verified value is reported to the owner and not used.
 
+
+## 12. Competition purpose (owner, 2026-11-29)
+
+The twelve books are competition mathematics textbooks. Comprehensive coverage serves that purpose; it does not replace it. Even when a chapter teaches a conventional topic (regular polygons, the laws of sines and cosines, conics, vectors), it:
+- emphasizes the reasoning competitions reward: clever transformations, exact computation, hidden structure (a circle, a symmetry, an invariant), efficient strategies, nonroutine applications and connections between techniques;
+- builds depth and conceptual understanding, but never drifts into generic school or precalculus exposition (no drill of routine evaluations, no sections whose only purpose is a textbook definition list);
+- chooses problems, worked examples and emphasis that prepare students for the competitions appropriate to the volume's level (Volume I: AMC 8 to AMC 10; Volume II: AMC 10/12 to AIME; Volume III: AIME to olympiad entry).
+
+In practice: each section's Examples are mostly contest problems or competition-style own problems; each Example says what in the problem signalled the method and, where it teaches something, compares a slow route with the efficient one; routine computation appears only inside a nonroutine problem.

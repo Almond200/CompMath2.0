@@ -1,5 +1,16 @@
 # Changelog
 
+**2026-11-29**
+
+- **Arena: second-try multiple-choice solves.** A multiple-choice question solved on the second try now earns a tenth of a win toward Arena Elo (placement and rated sets), down from half: after one wrong letter, a second guess is right often enough that the solve says little (owner). Typed-answer second tries keep half credit. Arena's placement and rules text say so; `tests/arena.cjs` checks that such a solve rates close to a miss.
+- **Preview rendering: lists after a lead-in.** A list written directly under its lead-in sentence (A3.3's transformed-roots theorem, A2.8's self-inverse theorem, three A3.3 proofs and a G2.5 solution) showed literal dashes; the renderer now splits such a block into paragraph and list. `check-chapters.cjs` now rejects every other markup the renderer would print literally (mixed tables, headings, figures or items, nested lists, unsupported inline markup, unbalanced math or bold, unknown macros or fences, block markup in one-line fields) and any control character in the curriculum files, which found and fixed a lost `\angle` in AUTHORING-STANDARD §8. The markup rules are in AUTHORING-STANDARD §8.
+- **New curriculum: G2.1 Polygons.** The first chapter of Geometry II's completion (internal batch 3; preview `#/preview/geometry-2/g2.1`).
+  - **Content:** the center of a regular polygon ($\frac12Pa$, $R^2=a^2+\frac{s^2}4$); angles, with the competition rule that an angle between vertices is $\frac{180^\circ}n$ times the sides on its arc; hexagons as equilateral grids; the shared-angle area ratio; dodecagons (hexagon, squares and triangles; $3r^2$) and octagons (square minus corners); the golden ratio by similar triangles and equiangular hexagons extended to triangles; points and regions by inserting lines. 9 Examples, 8 Checkpoints, 24 Practice, 13 Review and 6 Challenge Problems; 7 figures.
+  - **Competition emphasis** (owner, 2026-11-29; AUTHORING-STANDARD §12): the books are competition textbooks first; examples name their signals and compare routes.
+  - **Verification:** `verify/g2_01.py` recomputes 50 values by exact coordinates and enumeration.
+  - **Disputed key:** `2023-smt-geometry-5` is stored as $\sqrt{643}$; the official answer and the verification give $64\sqrt3$ (QUESTIONS.md, for Codex).
+- **PR #494 merged** by the owner (batch 2 and the pilot review corrections).
+
 **2026-11-28**
 
 - **Pilot phase approved; review corrections.** The owner approved the cross-subject pilot batch and authorized full production, starting with the rest of Geometry II. Targeted corrections (AUDITS.md, "Pilot review corrections"):
