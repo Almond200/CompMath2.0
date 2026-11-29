@@ -439,6 +439,20 @@
     });
     if (ok) setOpen(id, art, true); else save();
   }
+  // Double-clicking the chosen answer (or Delete or Backspace on it) takes the choice back: the
+  // checkpoint returns to unanswered, with no feedback and the solution closed (owner, 2026-11-29).
+  function unpick(id, art) {
+    const key = answerKey(id);
+    progress().checks[key] = Object.assign({}, progress().checks[key], { open: false });
+    delete progress().checks[key].a; delete progress().checks[key].ok;
+    const res = art.querySelector(`[data-cp-result="${id}"]`);
+    res.hidden = true; res.className = "lc-result"; res.innerHTML = "";
+    art.querySelectorAll(`[data-cp-pick="${id}"]`).forEach(btn => {
+      btn.classList.remove("is-right", "is-wrong"); btn.setAttribute("aria-pressed", "false");
+    });
+    setOpen(id, art, false);
+    const show = art.querySelector(`[data-cp-show="${id}"]`); if (show) show.disabled = true;
+  }
   function check(id, art) {
     const input = art.querySelector(`[data-cp-input="${id}"]`);
     const a = input.value.trim(); if (!a) { input.focus(); return; }
@@ -455,6 +469,7 @@
     progress().checks[key] = Object.assign({}, progress().checks[key], { open });
     save();
   }
+  let pickedBefore = { btn: null, was: false };
   function bind() {
     bound = true;
     document.addEventListener("click", e => {
@@ -462,7 +477,12 @@
       const c = e.target.closest("[data-cp-check]"), s = e.target.closest("[data-cp-show]"), p = e.target.closest("[data-cp-pick]");
       const ref = e.target.closest("a[data-cp-anchor]");
       if (c) check(c.dataset.cpCheck, art);
-      else if (p) record(p.dataset.cpPick, p.dataset.choice, art);
+      else if (p) {
+        // The first click of a double-click remembers whether the choice was already chosen; the
+        // second click takes it back only then, so double-clicking a new choice still chooses it.
+        if (e.detail === 2 && p === pickedBefore.btn && pickedBefore.was) unpick(p.dataset.cpPick, art);
+        else if (e.detail < 2) { pickedBefore = { btn: p, was: p.getAttribute("aria-pressed") === "true" }; record(p.dataset.cpPick, p.dataset.choice, art); }
+      }
       else if (s && !s.disabled) setOpen(s.dataset.cpShow, art, !s.classList.contains("is-open"));
       else if (ref) {
         // A cross-reference on the same page scrolls to its target; on another page it opens there.
@@ -472,6 +492,10 @@
       }
     });
     document.addEventListener("keydown", e => {
+      if (e.key === "Delete" || e.key === "Backspace") {
+        const ch = e.target.closest && e.target.closest(".cp-root [data-cp-pick][aria-pressed=\"true\"]"); if (!ch) return;
+        e.preventDefault(); unpick(ch.dataset.cpPick, ch.closest(".cp-root")); return;
+      }
       if (e.key !== "Enter") return;
       const inp = e.target.closest && e.target.closest("[data-cp-input]"); if (!inp) return;
       const art = inp.closest(".cp-root"); if (!art) return;
