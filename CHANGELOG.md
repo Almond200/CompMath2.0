@@ -1,5 +1,7 @@
 # Changelog
 
+**Diagnostics audit, PRs #502 and #504 (Codex, 2026-11-29).** Six more BMT, PUMaC and SMT problems (nine appearances) solved from their statements, with worked routes, Mark your mistake choices and provisional ratings (2019 SMT Algebra 6 to 2100, 2019 PUMaC NT A4/B7 to 2250, 2019 SMT Discrete 6 to 2200). The PUMaC NT A4/B7 prompt now uses the indexed summand (1013), with the printed discrepancy explained beside the official solution; a regression test ties each displayed summand to its answer. The register covers 15 distinct problems. [Scope](PLAN.md)
+
 **First contest diagnostics batch after PR #499 (2026-11-28).** Added worked solutions and selection-specific review activities for five distinct problems across seven BMT, PUMaC and SMT appearances. BMT Discrete Math #6 moved from 2190 to 2000 and both appearances of the PUMaC roots-of-unity problem moved from 2200 to 2350. Corrected four SMT and HMMT grading entries and moved Duke’s spider problem to self-check. [Review register](tools/data/diagnostic-reviews.json) · [Key rulings](QUESTIONS.md#answer-key-rulings-from-the-resumed-audit-2026-11-28)
 
 **Problem diagnostics audit resumed (2026-11-28).** The first post-pilot batch starts from main after PR #499. [Scope and pilot examples](PLAN.md)
