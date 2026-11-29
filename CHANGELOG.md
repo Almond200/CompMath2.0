@@ -2,6 +2,7 @@
 
 **2026-11-29**
 
+- **Batch 4 planned** (`curriculum/batches/B4-curves.md`): G2.9 Conics, G2.10 Parametric Equations, G2.11 Polar Coordinates; the overlaps divided, prerequisites checked, and G2.9's section plan with its contest problems and solution routes. G2.9 is being written.
 - **New curriculum: G2.8 Triangle Centers, Cevians and Concurrency; batch 3 complete.** Preview `#/preview/geometry-2/g2.8`.
   - **Content:** the centers as angle and length facts ($\angle BIC=90^\circ+\frac A2$, tangent lengths, $r^2=\frac{(s-a)(s-b)(s-c)}s$); both bisector theorems and mass points (proved by the section formula); Ceva and Menelaus with converses and the inside/outside condition; cevian lengths ($AD^2=bc-mn$); area methods (the cevian ratio sum, six triangles, the one-seventh triangle); a second pass with the Euler line and nine-point circle by coordinates ($H=A+B+C$ from $O$) and excircles; Viviani, its weighted form and the foot sum in an equilateral triangle (with 2023 AIME I 12); symmedians, the tangent lemma and isogonal conjugates. Each section has one purpose, so the bisector theorem and Ceva, which the specification lists in several sections, are taught once. 12 Examples, 9 Checkpoints, 22 Practice, 14 Review and 6 Challenge Problems; 11 figures.
   - **Verification:** `verify/g2_08.py` recomputes 61 values by coordinates and checks the theorems on 200 random triangles.
