@@ -1,5 +1,136 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2020-bmt-discrete-math-7": {
+    "practiceCard": "bounding-diophantine",
+    "insight": "After shifting each variable down by one, the product grows too quickly for all three variables to be at least three.",
+    "check": "Shift each sorted triple back and count its distinct orderings.",
+    "diagnostic": {
+      "question": "Which step in finding all the ordered triples needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Turning a two-variable equation into factor pairs",
+          "task": "Starting with yz=2y+2z+6, expand (y−2)(z−2). What constant completes the product, and which positive factor pairs give y≤z?",
+          "card": "sfft"
+        },
+        "starting": {
+          "label": "Finding a useful shift",
+          "task": "Expand (a−1)(b−1)(c−1). Use the given equation to replace abc−ab−bc−ca. Express the result in the shifted variables."
+        },
+        "recognition": {
+          "label": "Bounding the smallest shifted variable",
+          "task": "Assume 3≤x≤y≤z. Bound xyz below by a multiple of z and 2(x+y+z+2) above using z. Can those bounds overlap?",
+          "card": "bounding-diophantine"
+        },
+        "carelessness": {
+          "label": "Counting a triple with two equal entries",
+          "task": "List the different orders of (3,3,7). Repeat for (2,4,13) and explain the difference.",
+          "card": "multiset-permutations"
+        },
+        "timing": {
+          "label": "Searching over large values of the last variable",
+          "task": "Fix x=2 and rewrite yz=y+z+4 as a product. Use its positive divisors to finish the case without trying successive z."
+        },
+        "connect": {
+          "label": "Checking that the case split covers every triple",
+          "task": "Sort x,y,z. Use the shifted equation to exclude x=0 and then x≥3. Which cases still need a factor-pair list?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use your method to recover the solutions with a=2≤b≤c. Give an upper bound on b that proves your list is complete."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-a-number-theory-4": {
+    "practiceCard": "double-counting",
+    "insight": "Each index i contributes once for every power of two from 2 through i. Count the same contributions one power at a time.",
+    "check": "Check both the interval for your divisor and the entire interval above it.",
+    "diagnostic": {
+      "question": "Which step in the binary logarithm sum needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Counting the contributions from one power of two",
+          "task": "For n=10, list the indices that reach 2, then 4, then 8. Add the three counts and compare with the sum of the ten floors.",
+          "card": "double-counting"
+        },
+        "starting": {
+          "label": "Reading the floor of the logarithm",
+          "task": "Write the values of the summand for i=1 through 9. Circle each index at which the value increases."
+        },
+        "recognition": {
+          "label": "Summing the thresholds",
+          "task": "Write 2+4+⋯+2ᵏ as twice a geometric sum. Use k=3 to check both endpoints before substituting the formula.",
+          "card": "geometric-series"
+        },
+        "carelessness": {
+          "label": "Losing an endpoint in a threshold count",
+          "task": "When n=8, list all i from 1 to n with i≥8. Use that list to decide whether the general count is n−2ʲ or n−2ʲ+1."
+        },
+        "timing": {
+          "label": "Testing divisibility one n at a time",
+          "task": "On 1024≤n<2018 the divisibility test is n dividing 2036. Compare half of 2036 with the left endpoint. Which possible divisors remain?"
+        },
+        "connect": {
+          "label": "Proving the candidate is the largest",
+          "task": "For k=9, locate 1013 between consecutive powers of two. Explain why no larger n in that interval divides 1013, then check the k=10 interval."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try your method with n<16. List f(n) for n=8 through 15 and check whether your method identifies the largest qualifying n."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-smt-discrete-6": {
+    "practiceCard": "choose-modulus",
+    "insight": "A nonzero running residue forces the next nonzero entry. The four multiples of three only affect whether the first slot is safe.",
+    "check": "Check the number of ones and twos in the forced order, then check the first slot.",
+    "diagnostic": {
+      "question": "Where did counting the safe running sums get difficult?",
+      "choices": {
+        "concept": {
+          "label": "Deciding which nonzero residue is safe next",
+          "task": "Draw two circles labelled 1 and 2. From each circle try adding 1 or 2 modulo 3. Keep the arrows that avoid 0 and label them with the entry added.",
+          "card": "choose-modulus"
+        },
+        "starting": {
+          "label": "Separating entries that leave the sum unchanged",
+          "task": "Sort 1 through 13 into residue classes modulo 3. Which entries can be removed from the interior of a safe order without changing later residues?"
+        },
+        "recognition": {
+          "label": "Finding the forced order of ones and twos",
+          "task": "Start a row with 2. Use the allowed transitions to fill nine places and count the twos. Repeat with 1 and compare each row with the available residues."
+        },
+        "carelessness": {
+          "label": "Allowing a multiple of three in the first slot",
+          "task": "Compare the partial sums modulo 3 for (3,1,4) and (1,3,4). Why does deleting the 3 hide a failure in only one order?"
+        },
+        "timing": {
+          "label": "Counting all 13! labelled arrangements",
+          "task": "Ignore the four zeros. Choose five of nine slots for the ones and fill the rest with twos. How many residue orders did this count?",
+          "card": "multiset-permutations"
+        },
+        "connect": {
+          "label": "Combining the order condition with the first-slot condition",
+          "task": "Fix the order of the nine nonmultiples. Choose the four zero positions uniformly. Does fixing the order change the chance that the first slot is nonzero?",
+          "card": "conditional-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try your count on 1, 2, 3, 4. Enumerate the safe orders and compare their fraction with the probability your method predicts."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2020-bmt-algebra-7": {
     "practiceCard": "useful-factorizations",
     "insight": "The same reciprocal condition first makes three differences sum to zero and then cancels two terms in their product.",

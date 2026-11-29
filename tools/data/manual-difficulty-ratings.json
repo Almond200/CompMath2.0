@@ -6267,8 +6267,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): S(k+1) = S(k) + 1 - 9t for t trailing nines."
     ],
     "2019 SMT Discrete, Problem 6": [
-      2600,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): reduce mod 3: the nonzero residues must alternate in one pattern."
+      2200,
+      "2600 to 2200. The forced transitions resemble the short modular cycles in 2018 PUMaC B Number Theory #2 (2000). Separating the placement of the zeros from the relative order of the other entries adds one counting step."
     ],
     "2019 SMT Discrete, Problem 7": [
       2500,
@@ -24652,7 +24652,7 @@
     ],
     "2020 BMT Discrete Math, Problem 7": [
       2500,
-      "Shift a positive integer cubic equation to bound its least variable and finish by two small factor-pair cases. Rescaled 2026-11-20 (owner review of difficulty inflation): BMT estimates matched HMMT February at every position in the paper, though BMT is the easier tournament; every BMT estimate was mapped by one increasing scale, keeping their order, to sit between HMMT November and February."
+      "Keep 2500. Like 2007 AIME I #9 (2400), this takes several linked deductions. Here the solver has to discover a shift that removes the pairwise terms, bound the least variable, and complete two products to prove the list exhaustive."
     ],
     "2020 BMT Discrete Math, Problem 8": [
       2640,
@@ -25523,8 +25523,8 @@
       "Locate the first long interval avoiding a digit-sum residue by examining trailing nines and carry transitions. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2019 PUMaC Division A Number Theory, Problem 4": [
-      2400,
-      "Group a binary logarithm floor sum into dyadic blocks and solve the resulting divisibility equation. The standalone A prompt misprints the summand as a constant in the index; its intended B7 twin is explicit in the solution. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2250,
+      "2400 to 2250 on both appearances. Counting by thresholds supplies one structural observation, as in 2018 AMC 10B #16 (2000). A second step uses the upper bound on a proper divisor to discard a whole interval. Only two intervals and one geometric sum are needed."
     ],
     "2019 PUMaC Division A Number Theory, Problem 5": [
       3450,
@@ -25567,8 +25567,8 @@
       "Audit an odd-part polynomial congruence: two allowed degree-2019 integer polynomials give distinct requested residues because the source odd-power-sum lemma fails. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2019 PUMaC Division B Number Theory, Problem 7": [
-      2400,
-      "Group a binary logarithm floor sum into dyadic blocks and solve the resulting divisibility equation. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2250,
+      "2400 to 2250 on both appearances. Counting by thresholds supplies one structural observation, as in 2018 AMC 10B #16 (2000). A second step uses the upper bound on a proper divisor to discard a whole interval. Only two intervals and one geometric sum are needed."
     ],
     "2019 PUMaC Division B Number Theory, Problem 8": [
       3450,
