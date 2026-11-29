@@ -66,7 +66,7 @@ $$a_n=(k-1)^n+(-1)^n(k-1).$$
 :::
 
 Every row coloring is counted once: $a_n+b_n=k(k-1)^{n-1}$. A row coloring of length $n$ with equal ends is the same as a coloring of the first $n-1$ squares whose ends differ (square $n$ is then forced to copy square $1$, which is allowed because square $n-1$ differs from square $1$): $b_n=a_{n-1}$. So $a_n=k(k-1)^{n-1}-a_{n-1}$, starting from $a_2=k(k-1)$, and substituting the formula for $a_{n-1}$ gives the formula for $a_n$:
-$$k(k-1)^{n-1}-(k-1)^{n-1}-(-1)^{n-1}(k-1)=(k-1)^n+(-1)^n(k-1).$$
+$$\begin{aligned}&k(k-1)^{n-1}-(k-1)^{n-1}-(-1)^{n-1}(k-1)\\&\quad=(k-1)^n+(-1)^n(k-1).\end{aligned}$$
 
 {{item:ex-ring}}
 
@@ -159,7 +159,7 @@ The same tables work for probabilities, with one change: each step's count is we
 
 :::theorem thm-derange | Derangements | derangement recurrence
 The number $D_n$ of derangements of $n$ objects satisfies
-$$D_n=(n-1)\left(D_{n-1}+D_{n-2}\right)\quad(n\ge2),\qquad D_0=1,\ D_1=0,$$
+$$\begin{gathered}D_n=(n-1)\left(D_{n-1}+D_{n-2}\right)\quad(n\ge2),\\D_0=1,\ D_1=0,\end{gathered}$$
 and also $D_n=nD_{n-1}+(-1)^n$.
 :::
 
@@ -635,7 +635,7 @@ __The table.__ $S(1)=2$ (start at $0$ or $2$) and $S(2)=3$ ($0,-1$; $0,1$; $2,1$
       kind: "practice", proof: true,
       problem: String.raw`Give a direct counting proof that $D_n=nD_{n-1}+(-1)^n$ for $n=1,2,3,4$ by checking the table, and then prove it for all $n$ from $D_n=(n-1)(D_{n-1}+D_{n-2})$.`,
       solution: String.raw`The table gives $0=1\cdot1-1$, $1=2\cdot0+1$, $2=3\cdot1-1$, $9=4\cdot2+1$. For the general step, suppose $D_{n-1}=(n-1)D_{n-2}+(-1)^{n-1}$. Then
-$$D_n=(n-1)D_{n-1}+(n-1)D_{n-2}=(n-1)D_{n-1}+\bigl(D_{n-1}-(-1)^{n-1}\bigr)=nD_{n-1}+(-1)^n,$$
+$$\begin{aligned}D_n&=(n-1)D_{n-1}+(n-1)D_{n-2}\\&=(n-1)D_{n-1}+\bigl(D_{n-1}-(-1)^{n-1}\bigr)\\&=nD_{n-1}+(-1)^n,\end{aligned}$$
 which completes the induction.`
     },
     "ch-amc19": {
@@ -677,7 +677,7 @@ The lesson: the operations look like a process to simulate, but only the set of 
 __A recurrence for a row of positions.__ Let $G(m)$ count the ways to fill a row of $m$ positions with blocks, and the arrangements above them, with $G(0)=1$. Either the first position is empty, leaving $G(m-1)$; or the first block has length $j$, followed by an empty position (or the end of the row), leaving $G(m-j-1)$, where $G(-1)=1$ stands for "the block reaches the end". So $G(m)=G(m-1)+\sum_{j=1}^mA(j)\,G(m-j-1)$, and $W(n)=G(n-1)$.
 
 __The table.__ $W(1)=G(0)=1$, $A(1)=2$; $G(1)=1+2=3$, so $W(2)=3$ and $A(2)=12$; $G(2)=3+2\cdot1+12=17$, $A(3)=136$; $G(3)=17+2\cdot3+12\cdot1+136=171$, $A(4)=16\cdot171=2736$; and
-$$W(5)=G(4)=171+2\cdot17+12\cdot3+136\cdot1+2736=3113.$$`
+$$\begin{aligned}W(5)&=G(4)\\&=171+2\cdot17+12\cdot3+136\cdot1+2736\\&=3113.\end{aligned}$$`
     },
     "ch-amc10": {
       kind: "practice", slug: "2010-amc-12a-18",

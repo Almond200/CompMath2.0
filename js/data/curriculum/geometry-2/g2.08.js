@@ -26,28 +26,52 @@ A segment from a vertex to the opposite side is a __cevian__. Medians, angle bis
     "G2.8.1": {
       body: String.raw`Volume I proved that each family of special lines meets in one point: the circumcenter $O$, the incenter $I$, the centroid $G$ and the orthocenter $H$. Where those points lie depends on the shape. $I$ and $G$ are always inside the triangle. $O$ is inside an acute triangle, at the midpoint of the hypotenuse of a right triangle, and outside an obtuse one. $H$ is inside an acute triangle, at the right-angle vertex of a right triangle, and outside an obtuse one, beyond the obtuse vertex.
 
-Contest problems rarely ask where a center is. They use what a center does to angles and lengths. Three angle facts carry most of the weight.
+Contest problems rarely ask where a center is. They use what a center does to angles and lengths, and the useful facts are found the same way each time: look at the small triangle the center makes with two vertices.
+
+### How the centers see a side
+
+{{item:c-bic}}
+
+The answer depended only on $A$, and the reason is visible in the computation: the angles at $B$ and $C$ entered only through their sum, which is $180^\circ-A$. The same small triangle, built on the side $BC$ with the center as apex, gives the angle at each center ({{ref:fig:center-angles}}).
 
 :::theorem thm-center-angles | Angles at the centers | center angles
-In triangle $ABC$ with incenter $I$:
-- $\angle BIC=90^\circ+\frac A2$;
-- if $A$ is acute, the circumcenter $O$ sees $BC$ under $\angle BOC=2A$;
-- if the triangle is acute, the orthocenter $H$ sees $BC$ under $\angle BHC=180^\circ-A$.
+Let $ABC$ be a triangle with incenter $I$, circumcenter $O$ and orthocenter $H$.
+- $\angle BIC=90^\circ+\frac A2$, always.
+- $\angle BOC=2A$ if $A$ is acute, and $360^\circ-2A$ if $A$ is obtuse; if $A$ is right, $O$ is the midpoint of $BC$.
+- $\angle BHC=180^\circ-A$ if $B$ and $C$ are both acute, and $\angle BHC=A$ if $B$ or $C$ is obtuse.
 :::
 
-In triangle $BIC$ the angles at $B$ and $C$ are $\frac B2$ and $\frac C2$, so $\angle BIC=180^\circ-\frac{B+C}2=180^\circ-\frac{180^\circ-A}2=90^\circ+\frac A2$. The angle $\angle BOC$ is the central angle on the arc $BC$ on which $A$ stands (G1.7.4). The last statement is Chapter G2.3's: the feet of the altitudes from $B$ and $C$ lie on a circle with $A$ and $H$, so $\angle BHC$ is the supplement of $A$.
+For $I$: the bisectors make the angles $\frac B2$ and $\frac C2$ at $B$ and $C$, so $\angle BIC=180^\circ-\frac{B+C}2=180^\circ-\frac{180^\circ-A}2=90^\circ+\frac A2$.
 
-The incircle carries the length facts. Let it touch $BC$, $CA$, $AB$ at $D$, $E$, $F$ ({{ref:fig:incircle}}).
+For $O$: the angle $A$ is inscribed in the circumcircle and stands on the arc $BC$ not containing $A$, so the central angle on that arc is $2A$ (G1.7.4). When $A$ is obtuse that arc is the major arc, more than $180^\circ$, and the angle $\angle BOC$ of triangle $BOC$ is the other one, $360^\circ-2A$.
+
+For $H$: let $BE$ and $CF$ be the altitudes from $B$ and $C$. If $C$ is acute, the foot $E$ lies on ray $CA$, and the right triangle $BEC$ gives $\angle EBC=90^\circ-C$; if $B$ is acute, likewise $\angle FCB=90^\circ-B$. When both are acute, $H$ lies on both rays $BE$ and $CF$ on $A$'s side of $BC$, and the triangle $HBC$ has angles $90^\circ-C$ and $90^\circ-B$ at $B$ and $C$, so
+$$\begin{aligned}\angle BHC&=180^\circ-(90^\circ-B)-(90^\circ-C)\\&=B+C=180^\circ-A.\end{aligned}$$
+If $B$ is obtuse, the picture changes and so does the answer. Now $F$ lies on the extension of $AB$ beyond $B$, and the right triangle $CFB$ has the angle $180^\circ-B$ at $B$, so $\angle HCB=\angle FCB=B-90^\circ$. The foot $E$ is on side $AC$, and $H$ lies on line $EB$ beyond $B$, so $\angle HBC=180^\circ-\angle EBC=90^\circ+C$. Then $\angle BHC=180^\circ-(B-90^\circ)-(90^\circ+C)=180^\circ-B-C=A$. Checkpoint {{ref:c-bhc}} tests the difference.
+
+{{fig:center-angles}}
+
+The three angles are the quickest way to recognize a hidden center. A point inside a triangle that sees $BC$ under $90^\circ+\frac A2$ and lies on the bisector of $A$ is the incenter; four points such as $B$, $C$, $H$ and the reflection of $H$ in $BC$ lie on a circle because their angles are supplementary.
+
+{{item:c-bhc}}
+
+### Tangent lengths
+
+The incircle carries the length facts. Let it touch $BC$, $CA$, $AB$ at $D$, $E$, $F$ ({{ref:fig:incircle}}). From each vertex there are two tangent segments, and they are equal (G1.7.6), so the perimeter is made of three pairs of equal lengths.
 
 :::theorem thm-tangent | Tangent lengths | tangent-length theorem
 The two tangent segments from each vertex to the incircle are equal: $AE=AF=s-a$, $BF=BD=s-b$ and $CD=CE=s-c$, where $s$ is the semiperimeter. Consequently $r^2=\dfrac{(s-a)(s-b)(s-c)}s$.
 :::
 
-Write $x=AE=AF$, $y=BF=BD$, $z=CD=CE$ (equal tangents from a point, G1.7.6). The sides are $c=x+y$, $a=y+z$, $b=z+x$, so $x+y+z=s$ and $x=s-a$, $y=s-b$, $z=s-c$. For the radius, $K=rs$ (G1.6.2) and $K^2=s(s-a)(s-b)(s-c)$ by Heron's formula, so $r^2=\frac{K^2}{s^2}=\frac{(s-a)(s-b)(s-c)}s$.
+Write $x=AE=AF$, $y=BF=BD$, $z=CD=CE$. The sides are $c=x+y$, $a=y+z$, $b=z+x$. Adding, $2(x+y+z)=a+b+c=2s$, so $x+y+z=s$, and subtracting each side, $x=s-a$, $y=s-b$, $z=s-c$: the tangent length from a vertex is the semiperimeter minus the opposite side. For the radius, $K=rs$ (G1.6.2) and $K^2=s(s-a)(s-b)(s-c)$ by Heron's formula, so $r^2=\frac{K^2}{s^2}=\frac{(s-a)(s-b)(s-c)}s$.
 
 {{fig:incircle}}
 
-{{item:c-bic}}
+In a right triangle the tangent length from the right angle is $r$ itself: the incenter, the two touch points on the legs and the right-angle vertex form a square. That gives the right triangle's inradius $r=s-c=\frac{a+b-c}2$ at once.
+
+{{item:c-tangent}}
+
+The radius formula avoids the area altogether, which is what makes it useful in the next Example: the triangle $BFI$ is right-angled, with one leg a tangent length and the other $r$.
 
 {{item:ex-amc12}}
 
@@ -80,7 +104,7 @@ The tool behind it is the section formula: the point $P$ of segment $XY$ with $X
 
 :::theorem thm-mass | Mass points | mass-point theorem
 Let $m_A$, $m_B$, $m_C$ be positive numbers. Let $D$ on $BC$, $E$ on $CA$ and $F$ on $AB$ satisfy $\dfrac{BD}{DC}=\dfrac{m_C}{m_B}$, $\dfrac{CE}{EA}=\dfrac{m_A}{m_C}$ and $\dfrac{AF}{FB}=\dfrac{m_B}{m_A}$. Then $AD$, $BE$ and $CF$ pass through one point $G$, and
-$$\frac{AG}{GD}=\frac{m_B+m_C}{m_A},\qquad\frac{BG}{GE}=\frac{m_C+m_A}{m_B},\qquad\frac{CG}{GF}=\frac{m_A+m_B}{m_C}.$$
+$$\begin{gathered}\frac{AG}{GD}=\frac{m_B+m_C}{m_A},\qquad\frac{BG}{GE}=\frac{m_C+m_A}{m_B},\\\frac{CG}{GF}=\frac{m_A+m_B}{m_C}.\end{gathered}$$
 :::
 
 Let $M=m_A+m_B+m_C$ and $G=\frac{m_AA+m_BB+m_CC}M$. By the section formula, $D=\frac{m_BB+m_CC}{m_B+m_C}$, so $G=\frac{m_AA+(m_B+m_C)D}M$ is the point of segment $AD$ with $AG:GD=(m_B+m_C):m_A$. The same computation puts $G$ on $BE$ and $CF$ with the stated ratios.
@@ -129,7 +153,11 @@ Drop perpendiculars from $A$, $B$, $C$ to the line, of lengths $h_A$, $h_B$, $h_
 
 __Signed ratios.__ The conditions "inside" and "outside" can be built into the ratios. Count $\frac{BD}{DC}$ as positive when $D$ is between $B$ and $C$ and negative when it is outside. Then Ceva's condition is a product $+1$ and Menelaus's is a product $-1$, and in that form both theorems extend to points on the extended sides.
 
-In practice the two theorems divide the work: Ceva when three cevians are claimed to meet, Menelaus when a line cuts across a triangle. A ratio along one cevian, such as $\frac{AP}{PD}$, comes from Menelaus applied to a smaller triangle, or from mass points.
+In practice the two theorems divide the work: Ceva when three cevians are claimed to meet, Menelaus when a line cuts across a triangle. The ratios are always written in the same cyclic order, vertex to point to next vertex ($B\to D\to C$, $C\to E\to A$, $A\to F\to B$), so that each vertex appears once in a numerator and once in a denominator; a ratio written the other way round is the commonest error.
+
+{{item:ex-menelaus}}
+
+A ratio along one cevian, such as $\frac{AP}{PD}$, is a Menelaus problem in disguise: the cevian is a side of a smaller triangle, and some other line of the figure is the transversal. Choosing that triangle is the whole difficulty.
 
 {{item:ex-aime11}}
 
@@ -180,7 +208,7 @@ The first is the area form of a ratio on a line: if $P$ is on cevian $AD$, the t
 
 :::theorem thm-ratio-sum | The cevian ratio sum | cevian ratio sum
 Let $AD$, $BE$, $CF$ be cevians of triangle $ABC$ through an interior point $P$. Then
-$$\frac{PD}{AD}=\frac{[PBC]}{[ABC]},\qquad\text{so}\qquad\frac{PD}{AD}+\frac{PE}{BE}+\frac{PF}{CF}=1.$$
+$$\begin{gathered}\frac{PD}{AD}=\frac{[PBC]}{[ABC]},\quad\text{so}\\\frac{PD}{AD}+\frac{PE}{BE}+\frac{PF}{CF}=1.\end{gathered}$$
 Equivalently, $\dfrac{AP}{PD}=\dfrac{[PAB]+[PCA]}{[PBC]}$.
 :::
 
@@ -258,7 +286,7 @@ From each of $A$, $B$, $C$ the two tangents are equal: $BX=BZ$ and $CX=CY$. So $
 
 {{item:c-viv}}
 
-The sum never changes, and areas say why. Join $P$ to the vertices: the triangle splits into $PBC$, $PCA$, $PAB$, with equal bases $s$ and heights equal to the three distances ({{ref:fig:viviani}}).
+The sum never changes, and areas say why. Join $P$ to the vertices: the triangle splits into $PBC$, $PCA$, $PAB$, with equal bases $s$ and heights equal to the three distances ({{ref:fig:viviani}}). Their areas add to the whole area whatever the heights are, so the heights have a fixed sum.
 
 :::theorem thm-viviani | Distances to the sides | Viviani's theorem
 If $P$ is inside triangle $ABC$ at distances $d_a$, $d_b$, $d_c$ from $BC$, $CA$, $AB$, then $a\,d_a+b\,d_b+c\,d_c=2K$. In particular, in an equilateral triangle the sum $d_a+d_b+d_c$ equals the height, whatever the position of $P$.
@@ -268,23 +296,41 @@ The three triangles have areas $\frac12a\,d_a$, $\frac12b\,d_b$, $\frac12c\,d_c$
 
 {{fig:viviani}}
 
-For a point outside the triangle the same identity holds with signs: a distance to a side whose line separates $P$ from the triangle counts as negative.
+In a general triangle the distances are weighted by the sides, so one distance is still determined by the other two. For a point outside the triangle the identity holds with signs: a distance to a side whose line separates $P$ from the triangle counts as negative, because that triangle's area is then subtracted.
+
+{{item:ex-hmmt19}}
 
 ### The feet of the perpendiculars
 
-The feet themselves obey a second invariant in the equilateral triangle, found by measuring along the sides rather than across them.
+The distances measure across the sides. Measuring along them gives a second invariant.
+
+{{item:c-feet}}
+
+At the center each foot is a midpoint. Move $P$, and some of the three lengths grow while others shrink; the sum stays the same.
 
 :::theorem thm-feet | The foot sum | foot-sum theorem
 Let $P$ be inside an equilateral triangle $ABC$ of side $s$, with feet $D$, $E$, $F$ of the perpendiculars to $BC$, $CA$, $AB$. Then $BD+CE+AF=DC+EA+FB=\frac32s$.
 :::
 
-The right triangles $PDB$ and $PDC$ share the leg $PD$, so $BD^2-DC^2=PB^2-PC^2$. Since $BD+DC=s$, this gives $BD-DC=\frac{PB^2-PC^2}s$. Similarly $CE-EA=\frac{PC^2-PA^2}s$ and $AF-FB=\frac{PA^2-PB^2}s$. Adding, $(BD+CE+AF)-(DC+EA+FB)=0$, and the two sums together are $3s$.
+The right triangles $PDB$ and $PDC$ share the leg $PD$, so by Pythagoras $BD^2-DC^2=PB^2-PC^2$. Since $BD+DC=s$, dividing gives $BD-DC=\frac{PB^2-PC^2}s$. Similarly $CE-EA=\frac{PC^2-PA^2}s$ and $AF-FB=\frac{PA^2-PB^2}s$. The three right sides cancel when added, so $(BD+CE+AF)-(DC+EA+FB)=0$; and the two sums together are the perimeter $3s$.
 
-The two theorems turn a question about where a point is into two linear equations about its distances, with no coordinates of the point ever found. A third tool of the same kind uses directions: in an equilateral triangle the three unit vectors from the center perpendicular to the sides add to zero, so for a point $P$ at distance $\rho$ from the center, the three distances are $r-\rho\cos\phi_i$ with angles $\phi_i$ $120^\circ$ apart. That makes their sum $3r$, and the sum of the squares of their deviations from $r$ is $\frac32\rho^2$.
-
-{{item:ex-hmmt19}}
+Together the two theorems turn "where is $P$?" into two linear equations about lengths at $P$, with no coordinates of $P$ ever found. Their typical use is a problem where the data are angles or lengths at the feet, as in the next Example.
 
 {{item:ex-aime23}}
+
+### Directions that add to zero
+
+A third invariant measures how far $P$ is from the center. Let $I$ be the center of the equilateral triangle, $r$ its inradius, and $T_1$, $T_2$, $T_3$ the points where the incircle touches the sides. The directions from $I$ to $T_1$, $T_2$, $T_3$ are $120^\circ$ apart.
+
+For a point $P$ at distance $\rho$ from $I$, let $\phi_i$ be the angle between $IP$ and $IT_i$. The distance from $P$ to the side through $T_i$ is the distance $r$ from $I$, less the amount $\rho\cos\phi_i$ by which $P$ is nearer that side than $I$ is (the projection of $IP$ onto the direction $IT_i$). So
+$$d_i=r-\rho\cos\phi_i,\qquad i=1,2,3,$$
+where the angles $\phi_1$, $\phi_2$, $\phi_3$ differ by $120^\circ$. Three cosines of angles $120^\circ$ apart add to zero, since the three unit vectors at those angles add to zero. Two facts follow:
+- $d_1+d_2+d_3=3r$, which is Viviani's theorem again;
+- $\sum(d_i-r)^2=\rho^2\sum\cos^2\phi_i=\frac32\rho^2$, because $\cos^2\phi=\frac{1+\cos2\phi}2$ and the doubled angles are again $120^\circ$ apart (they differ by $240^\circ$).
+
+The second fact is new: it ties the three distances to the distance from the center. On the incircle, $\rho=r$, and the distances satisfy $\sum(d_i-r)^2=\frac32r^2$.
+
+{{item:c-dir}}
 
 ### Practice
 
@@ -309,7 +355,7 @@ For the median, the ratio lemma gives $1=\frac{c\sin\angle BAM}{b\sin\angle MAC}
 
 {{item:c-sym}}
 
-Isogonal lines behave well together. If cevians $AP$, $BP$, $CP$ meet at $P$, their reflections in the three bisectors also meet at one point, the __isogonal conjugate__ of $P$. By trigonometric Ceva (Section G2.7.10) the original cevians satisfy $\prod\frac{\sin\angle BAP}{\sin\angle PAC}=1$, and reflecting swaps numerator and denominator in each factor, so the reflected lines satisfy the same equation. Two of them meet at some point $Q$, and the line $AQ$ splits angle $A$ in a ratio of sines fixed by that equation; Section G2.7.10 showed that the ratio $\frac{\sin x}{\sin(A-x)}$ determines $x$, so $AQ$ is the third reflected line. The three medians meet at $G$, so the three symmedians meet at a point $K$, the __symmedian point__. Since $K$ is on each symmedian, $\frac{[KAB]}{[KAC]}=\frac{c^2}{b^2}$ and likewise at the other vertices: $[KBC]:[KCA]:[KAB]=a^2:b^2:c^2$.
+Isogonal lines behave well together. If cevians $AP$, $BP$, $CP$ meet at $P$, their reflections in the three bisectors also meet at one point, the __isogonal conjugate__ of $P$. By trigonometric Ceva (Section G2.7.10) the original cevians satisfy $\prod\frac{\sin\angle BAP}{\sin\angle PAC}=1$, and reflecting swaps numerator and denominator in each factor, so the reflected lines satisfy the same equation, and by the converse of trigonometric Ceva (Section G2.7.10) they pass through one point. The three medians meet at $G$, so the three symmedians meet at a point $K$, the __symmedian point__. Since $K$ is on each symmedian, $\frac{[KAB]}{[KAC]}=\frac{c^2}{b^2}$ and likewise at the other vertices: $[KBC]:[KCA]:[KAB]=a^2:b^2:c^2$.
 
 {{item:ex-bmt20}}
 
@@ -354,21 +400,33 @@ Short reference versions: [[triangle-center-angles]], [[incircle-tangent-lengths
     },
     "c-bic": {
       kind: "checkpoint",
-      q: String.raw`In triangle $ABC$, $\angle A=50^\circ$ and $I$ is the incenter. Find $\angle BIC$ in degrees.`,
+      q: String.raw`Triangle $ABC$ has angles $A=50^\circ$, $B=70^\circ$, $C=60^\circ$, and $I$ is its incenter. Find $\angle BIC$ in degrees.`,
       answer: "115",
-      solution: String.raw`$90^\circ+\frac{50^\circ}2=115^\circ$ ({{ref:thm-center-angles}}). The other two angles are not needed.`
+      solution: String.raw`The bisectors make angles of $35^\circ$ at $B$ and $30^\circ$ at $C$ with $BC$, so $\angle BIC=180^\circ-35^\circ-30^\circ=115^\circ$. Notice that $115^\circ=90^\circ+\frac{50^\circ}2$: changing $B$ and $C$ while keeping $A=50^\circ$ does not change the answer.`
+    },
+    "c-bhc": {
+      kind: "checkpoint",
+      q: String.raw`Triangle $ABC$ has $A=30^\circ$, $B=120^\circ$, $C=30^\circ$, and orthocenter $H$. Find $\angle BHC$ in degrees.`,
+      answer: "30",
+      solution: String.raw`$B$ is obtuse, so $\angle BHC=A=30^\circ$, not $180^\circ-A$ ({{ref:thm-center-angles}}). Directly: $\angle HCB=B-90^\circ=30^\circ$ and $\angle HBC=90^\circ+C=120^\circ$, which leave $30^\circ$ at $H$. Whenever an angle is obtuse, draw the figure before using an angle fact.`
+    },
+    "c-tangent": {
+      kind: "checkpoint",
+      q: String.raw`A triangle has sides $13$, $14$, $15$. Find its inradius from the tangent lengths, without computing the area.`,
+      answer: "4",
+      solution: String.raw`$s=21$, and the tangent lengths are $21-13=8$, $21-14=7$, $21-15=6$. Then $r^2=\frac{8\cdot7\cdot6}{21}=16$, so $r=4$ ({{ref:thm-tangent}}).`
     },
     "ex-amc12": {
       kind: "example", slug: "2012-amc-12a-18",
       title: "A distance to the incenter from tangent lengths",
-      solution: String.raw`__The signal.__ A distance from a vertex to the incenter. The incircle touches $AB$ at $F$, and $BFI$ is a right triangle with legs $BF$ (a tangent length) and $IF=r$.
+      solution: String.raw`A distance from a vertex to the incenter. The incircle touches $AB$ at $F$, and $BFI$ is a right triangle with legs $BF$ (a tangent length) and $IF=r$.
 
 __The two legs.__ Here $a=BC=25$, $b=CA=26$, $c=AB=27$ and $s=39$. By the {{ref:thm-tangent}}, $BF=s-b=13$ and
 $$r^2=\frac{(s-a)(s-b)(s-c)}s=\frac{14\cdot13\cdot12}{39}=56.$$
 
-__The answer.__ $BI^2=13^2+56=225$, so $BI=15$, choice (A).
+$BI^2=13^2+56=225$, so $BI=15$, choice (A).
 
-__The longer route.__ Finding $\cos B$ by the law of cosines and then $BI=\frac{BF}{\cos(B/2)}$ by the half-angle formula works, but it needs a square root of a fraction at each step. The radius formula keeps everything an integer until the end.`
+A longer route finds $\cos B$ by the law of cosines and then $BI=\frac{BF}{\cos(B/2)}$ by the half-angle formula; it works, but it needs a square root of a fraction at each step. The radius formula keeps everything an integer until the end.`
     },
     "p-umd23": {
       kind: "practice", slug: "2023-umd-hsmc-part-i-13",
@@ -396,13 +454,13 @@ This is zero only if $pq=0$ (the foot of the altitude is $B$ or $C$, so $B$ or $
     "ex-amc04": {
       kind: "example", slug: "2004-amc-10b-20",
       title: "Masses from two cevian ratios",
-      solution: String.raw`__The signal.__ Two cevians cross, and the ratios along them are given; a ratio on a side is asked. Mass points run {{ref:thm-mass}} backward.
+      solution: String.raw`Two cevians cross, and the ratios along them are given; a ratio on a side is asked. Mass points run {{ref:thm-mass}} backward.
 
 __The masses.__ Let the masses be $m_A$, $m_B$, $m_C$. On $AD$, $\frac{AT}{TD}=\frac{m_B+m_C}{m_A}=3$. On $BE$, $\frac{BT}{TE}=\frac{m_C+m_A}{m_B}=4$. Take $m_A=5$ (any scale works): then $m_B+m_C=15$ and $m_C+5=4m_B$. Substituting $m_C=15-m_B$ gives $20-m_B=4m_B$, so $m_B=4$ and $m_C=11$.
 
 __The ratio.__ $\frac{CD}{BD}=\frac{m_B}{m_C}=\frac4{11}$, choice (D): the foot is nearer the heavier vertex, and $C$ is heavier.
 
-__The other route.__ Menelaus's theorem in triangle $ADC$ with the line $B$–$T$–$E$ finds the same ratio, but needs $\frac{CE}{EA}$ first, which itself needs a second application. Mass points carry both cevians at once.`
+Menelaus's theorem in triangle $ADC$ with the line $B$–$T$–$E$ finds the same ratio, but needs $\frac{CE}{EA}$ first, which itself needs a second application. Mass points carry both cevians at once.`
     },
     "ex-aime09": {
       kind: "example", slug: "2009-aime-i-5",
@@ -411,7 +469,7 @@ __The other route.__ Menelaus's theorem in triangle $ADC$ with the line $B$–$T
 
 __The ratio on CL.__ The bisector from $C$ divides $AB$ in the ratio $AL:LB=CA:CB=450:300=3:2$ ({{ref:thm-bisector}}). Give masses $m_A=2$, $m_B=3$ so that $L$ balances $A$ and $B$, and $m_C=2$ so that $K$, the midpoint of $AC$, balances $A$ and $C$. Then $P=BK\cap CL$ divides $CL$ with $\frac{CP}{PL}=\frac{m_A+m_B}{m_C}=\frac52$ ({{ref:thm-mass}}).
 
-__The answer.__ $LP=\frac25CP=\frac25\cdot180=72$.
+$LP=\frac25CP=\frac25\cdot180=72$.
 
 __What was not needed.__ The side $AB$ is never found; neither are the positions of $P$ and $M$. The parallelogram moves the given length $AM$ onto the cevian, and the masses cut it.`
     },
@@ -443,10 +501,20 @@ __What was not needed.__ The side $AB$ is never found; neither are the positions
       answer: "B",
       solution: String.raw`The converse of {{ref:thm-ceva}}: the product $1\cdot1\cdot1=1$. Choice (C) is the claim to be proved, and (A) and (D) are false in a scalene triangle.`
     },
+    "ex-menelaus": {
+      kind: "example",
+      title: "Where a line leaves the triangle",
+      problem: String.raw`A line meets side $AB$ of triangle $ABC$ at $F$ with $AF:FB=1:2$, and side $AC$ at $E$ with $AE:EC=3:1$. It meets line $BC$ at $D$. Where is $D$?`,
+      solution: String.raw`The line crosses two sides, so by {{ref:thm-menelaus}} the third point $D$ is outside segment $BC$, and the product of the three ratios is $1$. In the cyclic order, $\frac{AF}{FB}=\frac12$ and $\frac{CE}{EA}=\frac13$, so
+$$\frac{BD}{DC}\cdot\frac13\cdot\frac12=1,\qquad\frac{BD}{DC}=6.$$
+$D$ is outside the segment and farther from $B$ than from $C$, so it lies beyond $C$, with $BD=6\,DC$: since $BD=BC+CD$, $CD=\frac15BC$.
+
+Compare Ceva's theorem with the same two ratios: the point of $BC$ with $\frac{BD}{DC}=6$ inside the segment is where the cevian from $A$ through the crossing of $BE$ and $CF$ would land. The equation is the same; what differs is the side of $C$ on which $D$ lies, and that is decided by the count of points outside: none or two for Ceva, one or three for Menelaus.`
+    },
     "ex-aime11": {
       kind: "example", slug: "2011-aime-ii-4",
       title: "Menelaus in the right triangle",
-      solution: String.raw`__The signal.__ A line, $B$–$M$–$P$, cuts across triangle $ADC$: it meets $AD$ at its midpoint $M$, $AC$ at $P$, and the line $DC$ at $B$, outside segment $DC$. That is Menelaus's configuration.
+      solution: String.raw`A line, $B$–$M$–$P$, cuts across triangle $ADC$: it meets $AD$ at its midpoint $M$, $AC$ at $P$, and the line $DC$ at $B$, outside segment $DC$. That is Menelaus's configuration.
 
 __The ratio on BC.__ By the {{ref:thm-bisector}}, $\frac{BD}{DC}=\frac{AB}{AC}=\frac{20}{11}$, so $\frac{DB}{BC}=\frac{20}{31}$.
 
@@ -456,7 +524,7 @@ since $AM=MD$. The answer is $31+20=51$.
 
 __Choosing the triangle.__ Menelaus in triangle $ABC$ would need a point of $BC$ on the line $BP$, but that line passes through the vertex $B$. The right triangle has the line crossing two sides and one extended side.
 
-__The other route.__ Mass points work too: $m_B=11$, $m_C=20$, $m_D=31$, $m_A=31$ (so that $M$ balances $A$ and $D$), and then $\frac{CP}{PA}=\frac{m_A}{m_C}=\frac{31}{20}$.`
+Mass points work too: $m_B=11$, $m_C=20$, $m_D=31$, $m_A=31$ (so that $M$ balances $A$ and $D$), and then $\frac{CP}{PA}=\frac{m_A}{m_C}=\frac{31}{20}$.`
     },
     "p-columbus10": {
       kind: "practice", slug: "2010-columbus-state-tournament-44",
@@ -482,7 +550,7 @@ __The other route.__ Mass points work too: $m_B=11$, $m_C=20$, $m_D=31$, $m_A=31
     "ex-amc02": {
       kind: "example", slug: "2002-amc-12b-23",
       title: "A median equal to its side",
-      solution: String.raw`__The signal.__ A median and the three sides, one unknown: the median formula is one equation in one unknown.
+      solution: String.raw`A median and the three sides, one unknown: the median formula is one equation in one unknown.
 
 __The equation.__ With $a=BC$, the median from $A$ has $m_a^2=\frac{2\cdot2^2+2\cdot1^2-a^2}4=\frac{10-a^2}4$. Setting $m_a=a$ gives $10-a^2=4a^2$, so $a^2=2$ and $BC=\sqrt2$, choice (C).
 
@@ -501,16 +569,14 @@ __A check.__ The sides $1$, $2$, $\sqrt2$ form a triangle ($1+\sqrt2>2$), and th
     "p-hmmt12": {
       kind: "practice", slug: "2012-hmmt-november-general-9",
       answer: "sqrt(145)/9", prompt: "Enter the length.",
-      solution: String.raw`__A parallelogram.__ $D$ is the midpoint of $BC$ and of $GG'$, so $BGCG'$ is a parallelogram: $CG'\parallel BG$ and $CG'=BG$.
+      solution: String.raw`__A second triangle.__ The centroid divides the median $AD$ with $AG=2GD$, and reflecting $G$ in $D$ makes $GG'=2GD=AG$. So $G$ is the midpoint of $AG'$. In triangle $ACG'$, the segment $CG$ joins a vertex to the midpoint of the opposite side, and so does $G'E$, since $E$ is the midpoint of $AC$. Both are medians of triangle $ACG'$, and $P$, where they meet, is its centroid: $PG=\frac13CG$.
 
-__Similar triangles.__ $E$ is on line $BG$, so $CG'\parallel GE$, and triangles $PCG'$ and $PGE$ are similar. Since $GE=\frac12BG=\frac12CG'$ (the centroid divides $BE$ in the ratio $2:1$), $PG=\frac12PC$, that is, $PG=\frac13CG=\frac29m_c$.
-
-__The median.__ $m_c^2=\frac{2\cdot7^2+2\cdot8^2-9^2}4=\frac{145}4$, so $PG=\frac29\cdot\frac{\sqrt{145}}2=\frac{\sqrt{145}}9$. (The archive's key reads $\frac{145}9$, the square of this length; the verified value is $\frac{\sqrt{145}}9$.)`
+__The length.__ In triangle $ABC$, $CG=\frac23m_c$, and the median formula gives $m_c^2=\frac{2\cdot7^2+2\cdot8^2-9^2}4=\frac{145}4$. So $PG=\frac13\cdot\frac23\cdot\frac{\sqrt{145}}2=\frac{\sqrt{145}}9$.`
     },
     "ex-aime85": {
       kind: "example", slug: "1985-aime-6",
       title: "Six triangles around a point",
-      solution: String.raw`__The signal.__ Three cevians through a point and areas as the data: each cevian gives a ratio twice, once from two small triangles and once from the two halves of the big triangle.
+      solution: String.raw`Three cevians through a point and areas as the data: each cevian gives a ratio twice, once from two small triangles and once from the two halves of the big triangle.
 
 __The unknowns.__ In the figure, the cevian from $C$ meets $AB$ at $F$, the one from $A$ meets $BC$ at $D$ and the one from $B$ meets $CA$ at $E$, with $[APF]=40$, $[FPB]=30$, $[BPD]=35$, $[CPE]=84$. Let $x=[DPC]$ and $y=[EPA]$.
 
@@ -531,7 +597,7 @@ __Not special to equilateral triangles.__ Nothing used the angles: the ratio is 
       kind: "practice", slug: "1988-aime-12",
       answer: "441", prompt: "Enter abc.",
       solution: String.raw`By the {{ref:thm-ratio-sum}}, $\frac d{a+d}+\frac d{b+d}+\frac d{c+d}=1$ with $d=3$. Clearing denominators,
-$$3\left[(b+3)(c+3)+(c+3)(a+3)+(a+3)(b+3)\right]=(a+3)(b+3)(c+3).$$
+$$\begin{aligned}&3\big[(b+3)(c+3)+(c+3)(a+3)\\&\qquad+(a+3)(b+3)\big]\\&\quad=(a+3)(b+3)(c+3).\end{aligned}$$
 The left side is $3(ab+bc+ca)+18(a+b+c)+81$ and the right side is $abc+3(ab+bc+ca)+9(a+b+c)+27$. The products of pairs cancel, and $abc=9(a+b+c)+54=9\cdot43+54=441$.`
     },
     "p-aime92": {
@@ -553,18 +619,18 @@ The left side is $3(ab+bc+ca)+18(a+b+c)+81$ and the right side is $abc+3(ab+bc+c
     "ex-hmmt07": {
       kind: "example", slug: "2007-hmmt-february-geometry-4",
       title: "An excircle hidden as a given circle",
-      solution: String.raw`__The signal.__ The circle $\omega$ is tangent to the lines $AB$ and $AC$ beyond $B$ and $C$ and to $BC$, and lies outside triangle $ABC$: it is the excircle of $ABC$ opposite $A$.
+      solution: String.raw`The circle $\omega$ is tangent to the lines $AB$ and $AC$ beyond $B$ and $C$ and to $BC$, and lies outside triangle $ABC$: it is the excircle of $ABC$ opposite $A$.
 
 __The tangent length.__ The tangents from $A$ to $\omega$ have length $\sqrt{13^2-5^2}=12$. By the {{ref:thm-excircle}}, this tangent length is the semiperimeter of $ABC$: $s=12$.
 
-__The answer.__ $AB+AC=2s-BC=24-7=17$.
+$AB+AC=2s-BC=24-7=17$.
 
 __Why it is natural.__ Without the theorem, a solver splits each tangent from $A$ at $B$ or $C$ and uses equal tangents from $B$ and $C$; that is exactly the theorem's proof, so it is worth knowing as a single fact.`
     },
     "ex-smt22g": {
       kind: "example", slug: "2022-smt-geometry-3",
       title: "The nine-point circle on the altitudes",
-      solution: String.raw`__The signal.__ The circle through the three feet of the altitudes is the nine-point circle, and it meets the altitudes again at known points.
+      solution: String.raw`The circle through the three feet of the altitudes is the nine-point circle, and it meets the altitudes again at known points.
 
 __The points.__ By the {{ref:thm-ninepoint}}, the circle passes through the foot $D$ and through the midpoint of $AH$, both on line $AD$. A circle meets a line at most twice, so $I$ is the midpoint of $AH$. (The $13$–$14$–$15$ triangle is acute, so $H$ is inside, and the midpoint is distinct from $D$.) Likewise $J$ and $K$ are the midpoints of $BH$ and $CH$.
 
@@ -584,8 +650,7 @@ __The area.__ The map halving every distance from $H$ takes $A$, $B$, $C$ to $I$
       kind: "practice", slug: "2013-smt-general-24",
       answer: "2-sqrt(3)", prompt: "Enter the square of the distance.",
       solution: String.raw`Put the right angle at the origin and the legs $1$ and $\sqrt3$ on the axes. The circumcenter is the midpoint of the hypotenuse, $\left(\frac12,\frac{\sqrt3}2\right)$. The incenter is $(r,r)$ with $r=\frac{1+\sqrt3-2}2=\frac{\sqrt3-1}2$ (a right triangle's inradius is $\frac{a+b-c}2$, a case of the {{ref:thm-tangent}}). Then
-$$OI^2=\left(\tfrac12-r\right)^2+\left(\tfrac{\sqrt3}2-r\right)^2=\left(1-\tfrac{\sqrt3}2\right)^2+\left(\tfrac12\right)^2=2-\sqrt3.$$
-(The archive's key reads $-2\sqrt3$, which is negative; the verified value is $2-\sqrt3$.)`
+$$\begin{aligned}OI^2&=\left(\tfrac12-r\right)^2+\left(\tfrac{\sqrt3}2-r\right)^2\\&=\left(1-\tfrac{\sqrt3}2\right)^2+\left(\tfrac12\right)^2=2-\sqrt3.\end{aligned}$$`
     },
     "c-viv": {
       kind: "checkpoint",
@@ -596,7 +661,7 @@ $$OI^2=\left(\tfrac12-r\right)^2+\left(\tfrac{\sqrt3}2-r\right)^2=\left(1-\tfrac
     "ex-hmmt19": {
       kind: "example", slug: "2019-hmmt-november-theme-3",
       title: "Three distances fix the triangle",
-      solution: String.raw`__The signal.__ Distances from an interior point to the three sides of an equilateral triangle: their sum is the height, wherever the point is.
+      solution: String.raw`Distances from an interior point to the three sides of an equilateral triangle: their sum is the height, wherever the point is.
 
 __The height.__ By the {{ref:thm-viviani}}, the height is $1+2+4=7$.
 
@@ -605,17 +670,31 @@ __The circle.__ The cheese is the incircle, whose radius is a third of the heigh
     "ex-aime23": {
       kind: "example", slug: "2023-aime-i-12",
       title: "Equal angles turned into a sum of feet",
-      solution: String.raw`__The signal.__ Three equal angles at $D$, $E$, $F$, measured from three different sides of an equilateral triangle. The angles are not at $P$, so angle chasing at $P$ is hopeless; dropping perpendiculars from $P$ turns each angle into a ratio of two lengths on one side.
+      solution: String.raw`The three equal angles sit at $D$, $E$, $F$, on three different sides, not at $P$, so angle chasing around $P$ has nothing to work with. Dropping the perpendiculars from $P$ turns each angle into a ratio of two lengths on one side, and then both invariants of this section apply.
 
 {{fig:aime23}}
 
-__The feet.__ Let $D'$, $E'$, $F'$ be the feet of the perpendiculars from $P$ to $BC$, $CA$, $AB$, and $\theta$ the common angle ({{ref:fig:aime23}}). In the right triangle $PD'D$, the angle at $D$ is $\angle CDP=\theta$, so $DD'=PD'\cot\theta$, with $D'$ on the side of $D$ toward $C$. Hence $BD'=BD+PD'\cot\theta$, and likewise $CE'=CE+PE'\cot\theta$ and $AF'=AF+PF'\cot\theta$.
+Let $D'$, $E'$, $F'$ be the feet of the perpendiculars from $P$ to $BC$, $CA$, $AB$, and $\theta$ the common angle ({{ref:fig:aime23}}). In the right triangle $PD'D$ the angle at $D$ is $\angle CDP=\theta$, so $D'$ is at the signed distance $PD'\cot\theta$ from $D$, measured from $D$ toward $C$ (if $\theta$ were obtuse this would be negative, and $D'$ would lie toward $B$). Hence, in every case,
+$$\begin{gathered}BD'=BD+PD'\cot\theta,\\CE'=CE+PE'\cot\theta,\\AF'=AF+PF'\cot\theta,\end{gathered}$$
+the second and third in the same way, measuring from $E$ toward $A$ and from $F$ toward $B$, the sides of the angles $AEP$ and $BFP$.
 
-__Two invariants.__ Adding, and using the {{ref:thm-feet}} on the left and the {{ref:thm-viviani}} for $PD'+PE'+PF'$,
-$$\tfrac32\cdot55=(7+30+40)+\cot\theta\cdot\tfrac{\sqrt3}2\cdot55.$$
-So $\cot\theta\cdot\frac{55\sqrt3}2=\frac{11}2$, $\cot\theta=\frac1{5\sqrt3}$, and $\tan^2\theta=75$.
+Add the three equations. The left side is $\frac32\cdot55$ by the {{ref:thm-feet}}, and $PD'+PE'+PF'$ is the height $\frac{55\sqrt3}2$ by the {{ref:thm-viviani}}:
+$$\tfrac{165}2=(7+30+40)+\cot\theta\cdot\tfrac{55\sqrt3}2.$$
+So $\cot\theta=\frac{11/2}{55\sqrt3/2}=\frac1{5\sqrt3}$. It is positive, so $\theta$ is acute, as the figure suggests, and $\tan^2\theta=75$.
 
-__A check.__ The value of $\theta$ is acute, as the configuration needs, and the point $P$ it defines is inside the triangle (the verification constructs it).`
+The data $7$, $30$, $40$ enter only through their sum. Any three points on the sides with the same sum would give the same angle, which is why the figure (drawn with other data) shows the same configuration.`
+    },
+    "c-feet": {
+      kind: "checkpoint",
+      q: String.raw`An equilateral triangle $ABC$ has side $6$, and $P$ is its center. $D$, $E$, $F$ are the feet of the perpendiculars from $P$ to $BC$, $CA$, $AB$. Find $BD+CE+AF$.`,
+      answer: "9",
+      solution: String.raw`At the center each foot is the midpoint of its side, so each length is $3$ and the sum is $9=\frac32\cdot6$. The {{ref:thm-feet}} says this does not depend on where $P$ is.`
+    },
+    "c-dir": {
+      kind: "checkpoint",
+      q: String.raw`An equilateral triangle has inradius $2$. The point $P$ of its incircle nearest the side $BC$ touches $BC$. How far is $P$ from each of the other two sides?`,
+      answer: "3",
+      solution: String.raw`Here $\rho=r=2$. For the side $BC$, $\phi=0^\circ$ and $d=2-2=0$; for the other two, $\phi=\pm120^\circ$ and $d=2-2\cos120^\circ=3$. The checks: $0+3+3=6=3r$, and $(0-2)^2+1^2+1^2=6=\frac32\cdot2^2$.`
     },
     "p-pumac13v": {
       kind: "practice", slug: "2013-pumac-division-a-geometry-2",
@@ -639,11 +718,11 @@ With distances $1$, $4$ and $3r-5$: $(1-r)^2+(4-r)^2+(2r-5)^2=\frac32r^2$, which
     "ex-bmt20": {
       kind: "example", slug: "2020-bmt-geometry-8",
       title: "Reflected medians meet at the symmedian point",
-      solution: String.raw`__The signal.__ Each line $AM_A'$ is the median $AM_A$ reflected in the bisector of angle $A$: it is the symmedian from $A$. So $K$ is the symmedian point.
+      solution: String.raw`Each line $AM_A'$ is the median $AM_A$ reflected in the bisector of angle $A$: it is the symmedian from $A$. So $K$ is the symmedian point.
 
 __The areas.__ $K$ lies on the symmedian from $A$, which divides $BC$ in the ratio $c^2:b^2$, so $[KAB]:[KAC]=c^2:b^2$; similarly at $B$. Hence $[KAB]:[KBC]:[KCA]=c^2:a^2:b^2=17^2:14^2:12^2=289:196:144$.
 
-__The answer.__ These have no common factor, so $p+q+r=289+196+144=629$.
+These have no common factor, so $p+q+r=289+196+144=629$.
 
 __What the long statement hides.__ All the construction (midpoints, bisector feet, reflections) is the definition of the symmedians; recognizing that replaces every computation.`
     },
@@ -739,7 +818,7 @@ __The distance.__ $A'O^2=\frac{189}4+\left(\frac{5\sqrt3}2+2\sqrt3\right)^2=\fra
     "ch-aime16": {
       kind: "practice", slug: "2016-aime-i-6",
       answer: "13", prompt: "Enter p + q.",
-      solution: String.raw`__The arc midpoint.__ $D$ is where the bisector from $C$ meets the circle again: the midpoint of arc $AB$ ({{ref:fig:aime16}}). As in Review Problem {{ref:r-ahsme66}}, $DA=DB=DI$: $\angle DAI=\angle DAB+\angle BAI=\frac C2+\frac A2=\angle DIA$.
+      solution: String.raw`__The arc midpoint.__ $D$ is where the bisector from $C$ meets the circle again: the midpoint of arc $AB$ ({{ref:fig:aime16}}). As in {{ref:r-ahsme66}}, $DA=DB=DI$: $\angle DAI=\angle DAB+\angle BAI=\frac C2+\frac A2=\angle DIA$.
 
 {{fig:aime16}}
 

@@ -108,7 +108,7 @@ This holds whether $D$ and $E$ lie on the rays $AB$, $AC$ (the angle at $A$ is s
 :::
 
 Take $AB$ as the base line. The distance from $E$ to line $AB$ is $\frac{AE}{AC}$ times the distance from $C$, because $E$ and $C$ lie on one line through $A$ and the perpendiculars from them to $AB$ form similar right triangles. So
-$$[ADE]=\tfrac12AD\cdot\tfrac{AE}{AC}h_C=\frac{AD}{AB}\cdot\frac{AE}{AC}\cdot\tfrac12AB\cdot h_C=\frac{AD\cdot AE}{AB\cdot AC}[ABC],$$
+$$\begin{aligned}[ADE]&=\tfrac12AD\cdot\tfrac{AE}{AC}h_C=\frac{AD}{AB}\cdot\frac{AE}{AC}\cdot\tfrac12AB\cdot h_C\\&=\frac{AD\cdot AE}{AB\cdot AC}[ABC],\end{aligned}$$
 where $h_C$ is the distance from $C$ to $AB$. Nothing changes when $D$ or $E$ is on the far side of $A$.
 
 {{fig:shared}}
@@ -179,21 +179,29 @@ The same picture gives the octagon's other lengths: the distance between opposit
     "G2.1.7": {
       body: String.raw`### The pentagon and the golden ratio
 
-In a regular pentagon each interior angle is $108^\circ$ and, by {{ref:thm-angles}}, every angle between two diagonals or a side and a diagonal at a vertex is $36^\circ$. Its diagonals and sides are in a fixed ratio.
+In a regular pentagon each interior angle is $108^\circ$, and by {{ref:thm-angles}} the three angles at a vertex between the two sides and the two diagonals are each $36^\circ$ (each stands on one side of the pentagon). With so many equal angles, similar triangles are everywhere, and they force a single ratio between a diagonal and a side.
+
+Let the diagonals $AC$ and $BE$ of the regular pentagon $ABCDE$ meet at $P$ ({{ref:fig:pentagon}}). Before reading on, find the angles of triangle $ABP$.
+
+{{item:c-similar}}
+
+In triangle $ABP$ the angles at $A$ and $B$ are both $36^\circ$, so it is similar to the isosceles triangle $EAB$ (angles $36^\circ$, $36^\circ$, $108^\circ$), and $\frac{BP}{AB}=\frac{AB}{BE}$. With side $s$ and diagonal $d$, that is $BP=\frac{s^2}d$. The other piece of $BE$ is $PE$, and triangle $AEP$ is isosceles: $\angle EAP=108^\circ-36^\circ=72^\circ$ and $\angle AEP=36^\circ$, so $\angle APE=72^\circ$ and $EP=EA=s$. Adding the pieces, $d=BP+PE=\frac{s^2}d+s$, so $d^2=sd+s^2$. Dividing by $s^2$, the ratio $x=\frac ds$ satisfies $x^2=x+1$.
 
 :::theorem thm-golden | The regular pentagon | golden ratio
 In a regular pentagon with side $s$ and diagonal $d$,
 $$\frac ds=\varphi=\frac{1+\sqrt5}2,$$
-the positive root of $\varphi^2=\varphi+1$. Two diagonals from the same pair of endpoints cross at a point that divides each of them into pieces $s$ and $\frac{s}{\varphi}$.
+the positive root of $\varphi^2=\varphi+1$. Two diagonals with no common endpoint cross at a point that divides each of them into pieces $s$ and $\frac{s}{\varphi}$.
 :::
-
-Let the diagonals $AC$ and $BE$ of the regular pentagon $ABCDE$ meet at $P$ ({{ref:fig:pentagon}}). In triangle $ABP$ the angles at $A$ and $B$ are both $36^\circ$, so it is similar to the isosceles triangle $EAB$ (angles $36^\circ$, $36^\circ$, $108^\circ$), and $\frac{BP}{AB}=\frac{AB}{BE}$, that is, $BP=\frac{s^2}d$. In triangle $AEP$, $\angle EAP=108^\circ-36^\circ=72^\circ$ and $\angle AEP=36^\circ$, so $\angle APE=72^\circ$ and $EP=EA=s$. Then $d=BE=BP+PE=\frac{s^2}d+s$, so $d^2=sd+s^2$ and $\frac ds=\varphi$. The pieces of $BE$ are $PE=s$ and $BP=\frac{s^2}d=\frac s\varphi$.
 
 {{fig:pentagon}}
 
-The five diagonals form a pentagram, and every length in it is $s$ times a power of $\varphi$. Useful facts: $\varphi^2=\varphi+1$, $\frac1\varphi=\varphi-1$, $\varphi+\frac1\varphi=\sqrt5$.
+Three identities do almost all the arithmetic with $\varphi$, and each comes from $\varphi^2=\varphi+1$: dividing by $\varphi$ gives $\frac1\varphi=\varphi-1$; then $\varphi+\frac1\varphi=2\varphi-1=\sqrt5$; and $\varphi^3=\varphi\cdot\varphi^2=\varphi^2+\varphi=2\varphi+1$. Because every length in the figure is built from similar triangles, every length is $s$ times a power of $\varphi$, and the identities turn sums of such lengths back into single powers.
 
 {{item:c-golden}}
+
+{{item:ex-pentagram}}
+
+The pentagram inside is again a regular pentagon with its own pentagram, scaled down by $\varphi^2$, and contest problems use that self-similarity directly.
 
 {{item:ex-amc15}}
 
@@ -314,7 +322,7 @@ __The area, two ways.__ By $\frac12Pa$: $\frac12\cdot24\cdot2\sqrt3=24\sqrt3$. B
     "ex-hmmt23": {
       kind: "example", slug: "2023-hmmt-november-general-2",
       title: "Counting sides instead of chasing angles",
-      solution: String.raw`__The signal.__ An angle between three vertices of a regular polygon: use the circumcircle ({{ref:thm-angles}}).
+      solution: String.raw`An angle between three vertices of a regular polygon: use the circumcircle ({{ref:thm-angles}}).
 
 __The arc.__ The angle $\angle P_1P_7P_8$ is inscribed and stands on the arc from $P_8$ to $P_1$ that does not contain $P_7$. That arc runs $P_8,P_9,\dots,P_n,P_1$ and contains $n-7$ sides. So $\angle P_1P_7P_8=\frac{(n-7)\cdot180^\circ}n$.
 
@@ -448,7 +456,7 @@ __The ratio.__ $(1+\sqrt3)^2=4+2\sqrt3$.`
 
 __Along one side of the square.__ $\frac s{\sqrt2}+s+\frac s{\sqrt2}=s(1+\sqrt2)=2000$.
 
-__The answer.__ $s=\frac{2000}{1+\sqrt2}=2000(\sqrt2-1)$, choice (B), after rationalizing.`
+$s=\frac{2000}{1+\sqrt2}=2000(\sqrt2-1)$, choice (B), after rationalizing.`
     },
     "p-amc20": {
       kind: "practice", slug: "2020-amc-12a-14",
@@ -465,6 +473,23 @@ __The answer.__ $s=\frac{2000}{1+\sqrt2}=2000(\sqrt2-1)$, choice (B), after rati
       answer: "112.5", prompt: "Enter the angle in degrees.",
       solution: String.raw`$BP=BA=BC$, so triangle $PBC$ is isosceles. Its apex angle is $\angle PBC=135^\circ-60^\circ=75^\circ$, so its base angles are $52.5^\circ$. Then $\angle APC=\angle APB+\angle BPC=60^\circ+52.5^\circ=112.5^\circ$.`
     },
+    "c-similar": {
+      kind: "checkpoint",
+      q: String.raw`In the regular pentagon $ABCDE$, the diagonals $AC$ and $BE$ meet at $P$. Which triangle is similar to triangle $ABP$?`,
+      choices: ["Triangle $EAB$", "Triangle $AEP$", "Triangle $ACD$", "None of these"],
+      answer: "A",
+      solution: String.raw`$\angle PAB=\angle CAB=36^\circ$ and $\angle PBA=\angle EBA=36^\circ$, so $ABP$ has angles $36^\circ$, $36^\circ$, $108^\circ$, the same as triangle $EAB$. Triangle $AEP$ has angles $72^\circ$, $36^\circ$, $72^\circ$, and $ACD$ has $36^\circ$, $72^\circ$, $72^\circ$: they are the other shape that appears in the pentagon, the "golden" isosceles triangle with apex $36^\circ$.`
+    },
+    "ex-pentagram": {
+      kind: "example",
+      title: "Cutting a diagonal into powers of the golden ratio",
+      problem: String.raw`A regular pentagon $ABCDE$ has side $1$. The diagonal $BE$ is crossed by the diagonals $AC$ and $AD$. Find the three pieces into which they cut $BE$.`,
+      solution: String.raw`The diagonal is $BE=\varphi$. Let $AC$ cross it at $P$ and $AD$ at $Q$. By {{ref:thm-golden}}, $AC$ cuts $BE$ into $PE=1$ and $BP=\frac1\varphi$; by the same theorem with the roles of $B$ and $E$ exchanged (the figure is symmetric in the line through $A$ and the midpoint of $CD$), $EQ=\frac1\varphi$.
+
+The middle piece is what is left: $PQ=\varphi-\frac2\varphi=\varphi-2(\varphi-1)=2-\varphi$. That looks unfamiliar until it is written as a power: $\frac1{\varphi^2}=\frac{\varphi-1}\varphi=1-\frac1\varphi=1-(\varphi-1)=2-\varphi$. So the pieces are $\frac1\varphi$, $\frac1{\varphi^2}$, $\frac1\varphi$, and as a check $\frac2\varphi+\frac1{\varphi^2}=\frac{2\varphi+1}{\varphi^2}=\frac{\varphi^3}{\varphi^2}=\varphi$.
+
+The middle piece $PQ$ is a side of the small pentagon inside the pentagram, so the small pentagon is the big one scaled by $\frac1{\varphi^2}$.`
+    },
     "c-golden": {
       kind: "checkpoint",
       q: String.raw`In a regular pentagon, what is the ratio of a diagonal to a side?`,
@@ -475,13 +500,11 @@ __The answer.__ $s=\frac{2000}{1+\sqrt2}=2000(\sqrt2-1)$, choice (B), after rati
     "ex-amc15": {
       kind: "example", slug: "2015-amc-10b-22",
       title: "Everything in powers of the golden ratio",
-      solution: String.raw`__The unit.__ $G$ is where diagonal $AC$ meets diagonal $EB$. In the notation of {{ref:thm-golden}}, $AG$ is the shorter piece of a diagonal cut by another: if the pentagon has side $s$, then $AG=\frac s\varphi$. So $AG=1$ means $s=\varphi$.
+      solution: String.raw`Every length in the figure is the side times a power of $\varphi$, so the first task is to find the side. $G$ is where the diagonals $AC$ and $EB$ cross, and $AG$ is the shorter piece of $AC$, so by {{ref:thm-golden}} $AG=\frac s\varphi$. Since $AG=1$, the side is $s=\varphi$, and $CD=\varphi$.
 
-__The three lengths.__ $CD=s=\varphi$. On the diagonal $EB$, the crossings $F$ (with $AD$) and $G$ (with $AC$) cut off end pieces $EF=GB=\frac s\varphi$, so the middle piece, a side of the inner pentagon $FGHIJ$, is
-$$FG=s\varphi-\frac{2s}\varphi=s\left(\varphi-2(\varphi-1)\right)=s(2-\varphi)=\frac s{\varphi^2},$$
-using $\frac1\varphi=\varphi-1$ and $2-\varphi=\frac1{\varphi^2}$. With $s=\varphi$, $FG=\frac1\varphi$. $JH$ is a diagonal of the inner (regular) pentagon: $\varphi\cdot FG=1$.
+The other two lengths are in the small pentagon $FGHIJ$. {{ref:ex-pentagram}} showed that its side is the big side divided by $\varphi^2$, so $FG=\frac\varphi{\varphi^2}=\frac1\varphi$. And $JH$ is a diagonal of the small pentagon, $\varphi$ times its side: $JH=1$.
 
-__The sum.__ $\frac1\varphi+1+\varphi=1+\sqrt5$, using $\varphi+\frac1\varphi=\sqrt5$: choice (D).`
+The sum is $\frac1\varphi+1+\varphi=1+\sqrt5$, using $\varphi+\frac1\varphi=\sqrt5$: choice (D). Each step was a scaling by $\varphi$; no length was computed from coordinates or the law of cosines, which would have needed $\cos72^\circ$.`
     },
     "p-lehigh24": {
       kind: "practice", slug: "2024-lehigh-math-contest-16",
@@ -646,7 +669,7 @@ __The condition.__ $r^2+r+1=\frac7{10}(r^2+4r+1)$ gives $r^2-6r+1=0$. Both roots
 
 __Add everything.__ The three sides of the first triangle total $P+(a_2+a_4+a_6)$ and those of the second $P+(a_1+a_3+a_5)$, where $P$ is the perimeter. Adding, $3\cdot16\sqrt3+3\cdot36=3P$, so $P=36+16\sqrt3$.
 
-__The answer.__ $m+n+p=36+16+3=55$, choice (C). The individual sides are not determined; the perimeter is.`
+$m+n+p=36+16+3=55$, choice (C). The individual sides are not determined; the perimeter is.`
     },
     "ch-smt23": {
       kind: "practice", slug: "2023-smt-geometry-5",

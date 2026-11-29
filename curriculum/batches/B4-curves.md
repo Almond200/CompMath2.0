@@ -61,6 +61,8 @@ Hyperbola problems are scarce in the archive (five found); G2.9.3 uses own probl
 
 | Chapter | Stage | Notes |
 |---|---|---|
-| G2.9 | S1 planned (§5) | |
-| G2.10 | S1 planned | |
-| G2.11 | S1 planned | |
+| G2.9 | S4 written and verified | 63 items; 7 figures; `verify/g2_09.py` 60 values; written to §13 (exploration before each conic's equation, introductory Examples before contest ones). Changes from §5: `2014-smt-geometry-6` dropped (same problem as `2001-aime-i-5`), `2013-amc-12b-21` dropped (its key fact is not provable here), own Examples and Checkpoints added; see the packet. |
+| G2.10 | S4 written and verified | 55 items; 7 figures; `verify/g2_10.py` 47 values. The specification's reflected trajectory is an own Example (unfolding a bouncing path); 2024 AIME II 12 stays reserved for G3.6; five Challenge Problems, since the remaining candidates repeat the swept-region pattern. |
+| G2.11 | S4 written and verified | 67 items; 9 figures; `verify/g2_11.py` 52 values. Polar problems are scarce in the archive (seven found), so conversions, graphs and polar conics use own problems; problems where distance and direction from a center are the natural description (concentric circles, rotating runners, regular polygons, focal radii, latitude) carry the contest load. `2025-amc-12b-25` and `2012-aime-i-13` are left for G2.12 (rotation). |
+
+**Batch 4 is complete (2026-11-29).**

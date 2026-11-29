@@ -249,7 +249,7 @@ Short reference versions: [[crt]], [[modular-inverse]] and [[crt-solution-counti
       solution: String.raw`__Divide.__ $100=4\cdot23+8$, $\;23=2\cdot8+7$, $\;8=1\cdot7+1$.
 
 __Work backward,__ writing $1$ in terms of the two previous remainders each time:
-$$1=8-7=8-(23-2\cdot8)=3\cdot8-23=3(100-4\cdot23)-23=3\cdot100-13\cdot23.$$
+$$\begin{aligned}1&=8-7=8-(23-2\cdot8)=3\cdot8-23\\&=3(100-4\cdot23)-23=3\cdot100-13\cdot23.\end{aligned}$$
 
 __Read off the inverse.__ Modulo $100$, $-13\cdot23\equiv1$, so $23^{-1}\equiv-13\equiv87$. Check: $23\cdot87=2001$.`
     },
@@ -330,7 +330,7 @@ __The common mistake__ is to divide $12x\equiv18$ by $6$ and keep the modulus $3
       solution: String.raw`__Only the primes $2,3,5$ are needed__: any other prime in $n$ could be removed and $n$ would still work, but smaller.
 
 __Translate each condition into exponents.__ $\tfrac n2=2^{a-1}3^b5^c$ is a square when $a-1$, $b$, $c$ are even; $\tfrac n3$ is a cube when $a$, $b-1$, $c$ are multiples of $3$; $\tfrac n5$ is a fifth power when $a$, $b$, $c-1$ are multiples of $5$. Sorted by prime:
-$$a\equiv1\ (2),\ a\equiv0\ (3),\ a\equiv0\ (5);\qquad b\equiv0\ (2),\ b\equiv1\ (3),\ b\equiv0\ (5);\qquad c\equiv0\ (2),\ c\equiv0\ (3),\ c\equiv1\ (5).$$
+$$\begin{gathered}a\equiv1\ (2),\ a\equiv0\ (3),\ a\equiv0\ (5);\\b\equiv0\ (2),\ b\equiv1\ (3),\ b\equiv0\ (5);\\c\equiv0\ (2),\ c\equiv0\ (3),\ c\equiv1\ (5).\end{gathered}$$
 
 __Solve each system modulo $30$.__ $a$ is an odd multiple of $15$: $a=15$. $b$ is a multiple of $10$ that is $1$ more than a multiple of $3$: $b=10$. $c$ is a multiple of $6$ that is $1$ more than a multiple of $5$: $c=6$.
 
@@ -409,7 +409,7 @@ __Count.__ Three-digit values: $194,392,590,788,986$, five in all, choice (E).`
       solution: String.raw`__By successive substitution.__ From the first, $x=2+3t$. The second: $2+3t\equiv3\pmod5$, so $3t\equiv1$, $t\equiv2$, and $x\equiv8\pmod{15}$. Write $x=8+15s$. The third: $8+15s\equiv2\pmod7$, so $1+s\equiv2$, $s\equiv1$, and $x\equiv23\pmod{105}$.
 
 __By the construction formula.__ $M=105$; $M_1=35\equiv2\pmod3$ with inverse $2$; $M_2=21\equiv1\pmod5$ with inverse $1$; $M_3=15\equiv1\pmod7$ with inverse $1$. So
-$$x\equiv2\cdot35\cdot2+3\cdot21\cdot1+2\cdot15\cdot1=140+63+30=233\equiv23\pmod{105}.$$
+$$\begin{aligned}x&\equiv2\cdot35\cdot2+3\cdot21\cdot1+2\cdot15\cdot1\\&=140+63+30=233\equiv23\pmod{105}.\end{aligned}$$
 
 __Verify.__ $23=7\cdot3+2=4\cdot5+3=3\cdot7+2$.
 

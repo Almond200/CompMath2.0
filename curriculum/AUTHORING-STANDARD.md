@@ -163,7 +163,7 @@ These are flexible ranges, not quotas. Scale them to the chapter's scope and dif
 
 **Order.** Practice rises in difficulty and falls in structure within a section: the first problem is close to the Examples; the last asks the student to find the configuration. Review Problems are mixed, interleaving the sections, and never say which theorem or technique to use. Challenge Problems rise in difficulty and combine the chapter's ideas with earlier ones.
 
-**Selection and verification.** Each archive problem is placed once across the shelf (§3), with recorded twins and duplicates named in the packet; it must be solvable with the chapter and its prerequisites; and its answer is recomputed independently (coordinates, exact algebra or search), including uniqueness and the existence of the configuration. The complete solution route is checked step by step, not only the answer. A stored answer key that disagrees with the verified value is reported to the owner and not used.
+**Selection and verification.** Each archive problem is placed once across the shelf (§3), with recorded twins and duplicates named in the packet; it must be solvable with the chapter and its prerequisites; and its answer is recomputed independently (coordinates, exact algebra or search), including uniqueness and the existence of the configuration. The complete solution route is checked step by step, not only the answer. A stored answer key that disagrees with the verified value is not worked around (owner, 2026-11-29): the problem is recorded in QUESTIONS.md for Codex, which owns the keys, and it is placed only after Codex has resolved the key, so that the chapter, the live key and the verification agree with no exception list. Student-facing text never comments on the archive's keys.
 
 
 ## 12. Competition purpose (owner, 2026-11-29)
@@ -173,4 +173,28 @@ The twelve books are competition mathematics textbooks. Comprehensive coverage s
 - builds depth and conceptual understanding, but never drifts into generic school or precalculus exposition (no drill of routine evaluations, no sections whose only purpose is a textbook definition list);
 - chooses problems, worked examples and emphasis that prepare students for the competitions appropriate to the volume's level (Volume I: AMC 8 to AMC 10; Volume II: AMC 10/12 to AIME; Volume III: AIME to olympiad entry).
 
-In practice: each section's Examples are mostly contest problems or competition-style own problems; each Example says what in the problem signalled the method and, where it teaches something, compares a slow route with the efficient one; routine computation appears only inside a nonroutine problem.
+In practice: each section's Examples are mostly contest problems or competition-style own problems; each Example says what in the problem signalled the method and, where it teaches something, compares a slow route with the efficient one. Competition orientation does not mean that every example is nonroutine: a straightforward introductory example that builds fluency with a new idea comes first wherever the idea needs it (§13). What is excluded is drill for its own sake, not a first easy example.
+
+
+## 13. Instructional development (owner, 2026-11-29)
+
+The books teach unfamiliar mathematics to students who will then use it alone. A chapter is not a collection of theorems, proofs and attached contest problems; it develops each important idea far enough that a student can discover it, understand why it works, and recognize it in a problem that does not name it. Concise writing is a virtue; compressed instruction is not. The aim is not length but development wherever the mathematics warrants it, and material that already teaches well is not lengthened.
+
+**Intuition before formalism.** An important new concept is met informally before it is stated: a small case, a drawing, a measurement, a table, a question the student can try. The statement then names what the student has seen. A Definition or Theorem block that appears before any reason to expect it is a defect.
+
+**Exploration where it helps.** Use small cases, geometric constructions, observations, guided questions and short explorations wherever they naturally lead to the idea (in prose and Checkpoints, not as labelled "Exploration" stages; §2). Not every result needs a discovery phase; one whose proof is the discovery does not need a separate one.
+
+**Intermediate steps between a theorem and a hard problem.** Between a new definition or theorem and a difficult competition application, the student sees the idea used in simpler settings: a direct use, a use that needs one extra observation, then the competition problem. A section whose first Example after a new theorem is an AIME problem usually skips a step.
+
+**Several structurally different examples.** A substantial new concept generally gets two or more worked Examples that differ in structure, not only in numbers, with a meaningful progression (direct, then hidden, then combined). Short recall sections need less.
+
+**Why, when, how to recognize it, and when it fails.** For each technique the text says why it works (the mechanism, not just the proof), when it is the efficient choice, what in a problem signals it, and a case where it fails or needs a new condition. The last is often a Checkpoint or a contrast Practice Problem.
+
+**Straightforward examples are allowed.** An easy first Example that builds fluency is welcome where a new idea needs it (§12). Competition problems follow once the idea is secure.
+
+**Let the mathematics set the structure.** Avoid repeating the same run-in headings in every solution ("The signal", "The answer", "A check") and every other mechanical pattern. A short solution is a paragraph; a long one may have stages, named for what they do in that problem. Two Examples in a chapter should rarely be written to the same template.
+
+**Unchanged.** The independent practice quantities (§11), the interface, and the five item categories (Example, Checkpoint, Practice, Review and Challenge Problems; §7) stay as they are. There is no Guided Practice, no partial solution and no hint.
+
+**Review.** Each chapter is read once as a student before it reaches S4: at each new idea, ask whether a student who has read only what precedes could do the next Practice Problem. Where not, add the missing explanation, small case or intermediate Example.
+

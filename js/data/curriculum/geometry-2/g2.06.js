@@ -258,7 +258,7 @@ The same idea with a ratio: $\dfrac yx$ is the slope from the origin, and its ex
 
 :::theorem thm-common-tangent | Common tangent lengths | common-tangent formulas
 Two circles with radii $r_1$, $r_2$ and centers $d$ apart have
-$$\text{external tangent length }\sqrt{d^2-(r_1-r_2)^2},\qquad\text{internal tangent length }\sqrt{d^2-(r_1+r_2)^2},$$
+$$\begin{aligned}\text{external tangent length }&\sqrt{d^2-(r_1-r_2)^2},\\\text{internal tangent length }&\sqrt{d^2-(r_1+r_2)^2},\end{aligned}$$
 when such tangents exist (external when neither circle is inside the other; internal when the circles are disjoint).
 :::
 
@@ -379,7 +379,7 @@ __A common slip.__ Comparing $6$ and $c$ directly, as if the distance were $|6-c
       kind: "example", slug: "2020-utah-state-math-contest-junior-21",
       title: "Reflecting in a line through the origin",
       solution: String.raw`__The formula.__ The line is $3x-y=0$, so $(A,B)=(3,-1)$ and $C=0$. For $P=(-5,5)$, $3(-5)-5=-20$, and the {{ref:thm-reflect}} gives
-$$Q=(-5,5)-\frac{2(-20)}{10}(3,-1)=(-5,5)+4(3,-1)=(7,1).$$
+$$\begin{aligned}Q&=(-5,5)-\frac{2(-20)}{10}(3,-1)\\&=(-5,5)+4(3,-1)=(7,1).\end{aligned}$$
 The $x$-coordinate is $7$, choice (D).
 
 __A check by the definition.__ The midpoint of $PQ$ is $(1,3)$, which is on $y=3x$, and $PQ$ has direction $(12,-4)$, perpendicular to the line's direction $(1,3)$.`
@@ -617,7 +617,7 @@ __The pattern.__ Dividing $2\sqrt{r_1r}+2\sqrt{r_2r}=2\sqrt{r_1r_2}$ by $2\sqrt{
       kind: "practice", slug: "1976-ahsme-26",
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`Let the external tangents touch circle $O$ at $A$, $A'$ and circle $O'$ at $B$, $B'$, with $P$ on $AB$ and $Q$ on $A'B'$, and let the internal tangent touch the circles at $X$ and $Y$. Equal tangents from $P$ give $PA=PX$ and $PB=PY$; from $Q$, $QA'=QX$ and $QB'=QY$. Then
-$$AB+A'B'=(PA+PB)+(QA'+QB')=PX+PY+QX+QY=2PQ,$$
+$$\begin{aligned}AB+A'B'&=(PA+PB)+(QA'+QB')\\&=PX+PY+QX+QY=2PQ,\end{aligned}$$
 because $X$ and $Y$ lie on segment $PQ$ with $PX+QX=PQ=PY+QY$. The two external tangents are equal (by symmetry in the line of centers), so $PQ=AB$: always the length of an external tangent, choice (C).`
     },
     "r-umd15": {

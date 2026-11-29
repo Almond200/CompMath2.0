@@ -2,6 +2,26 @@
 
 This file collects the project audits, reviews and repair logs. The 2026-11-12 consolidation preserves the original historical sections. The grading checkpoint and its source audits are linked below.
 
+## Instructional-depth review of G2.1, G2.7 and G2.8 (2026-11-29)
+
+The owner reviewed batch 3 (PR #498) and asked for deeper instructional development: intuition before formalism, intermediate steps between a theorem and a hard problem, several structurally different examples, and no mechanical solution patterns (now AUTHORING-STANDARD §13). The review read each section as a student and asked whether the next Practice Problem was reachable from what precedes it. Satisfactory material was left alone.
+
+**Mathematical corrections.**
+- **G2.7.10.** The trigonometric-Ceva derivation multiplied the side factors as $\frac cb\cdot\frac ab\cdot\frac bc$ (which is $\frac ab$); the correct factors are $\frac cb\cdot\frac ac\cdot\frac ba=1$. The extremes paragraph claimed every side is at most $2R$ with equality "when a diameter"; equality needs the fixed angle to be acute (for $A\ge90^\circ$ the other sides are less than $a$), now stated, with a contrast Checkpoint. The theorem now includes its converse, proved from the monotonicity of the ratio lemma, which G2.8.8 cites.
+- **G2.8.1.** The center-angle theorem covered only acute cases and cited G2.3 for the orthocenter. It now states every case ($\angle BOC=360^\circ-2A$ for obtuse $A$; $\angle BHC=A$ when $B$ or $C$ is obtuse, checked on random triangles) with a self-contained proof and a figure, and a contrast Checkpoint.
+- **G2.8.7.** The AIME 2023 I 12 solution assumed the common angle was acute and referred the reader to "the verification"; it now uses signed lengths, so the sign of $\cot\theta$ is found, not assumed. The directions argument, compressed into one sentence, is now a subsection with its derivation and a Checkpoint.
+- **Archive keys.** Codex resolved the three disputed keys (PR #500). The student-facing remarks about the archive's keys are removed, the HMMT November 2012 General 9 solution now uses the centroid of triangle $ACG'$, and AUTHORING-STANDARD §11 now says a disputed problem is placed only after Codex resolves its key, with no exception list.
+
+**Instructional additions** (all verified by the chapter scripts):
+- G2.1.7: the golden ratio is now discovered (a Checkpoint asks which triangle is similar to $ABP$) before it is stated, and an own Example cuts a diagonal into $\frac1\varphi$, $\frac1{\varphi^2}$, $\frac1\varphi$ before the AMC pentagram problem, whose solution now builds on it.
+- G2.7.3: an own Example carries a side across a cevian with all data given, before the Lehigh problem that uses the same move in reverse.
+- G2.7.10: the ratio lemma is developed first (with a Checkpoint and its geometric monotonicity); an introductory Example proves the altitudes concur; the PUMaC Example shows how $60^\circ$ is found, not guessed; an own Example on which third sides make an obtuse triangle prepares the AIME Challenge; an own Practice Problem on the largest area with a fixed side and angle.
+- G2.8.1: discovery Checkpoints before each theorem; tangent lengths explained (the right-triangle square; the inradius without the area) before the AMC Example.
+- G2.8.3: an own Menelaus Example (where the line leaves the triangle; the contrast with Ceva) before the AIME problem.
+- G2.8.7: a discovery Checkpoint for the foot sum.
+
+**Solution style.** The run-in labels "The signal", "The answer" and "The other route", repeated in 23 solutions, are removed; the sentences remain as prose, and stage headings that say what a step does in that problem are kept.
+
 ## Arena consistency review (2026-11-25)
 
 Arena uses the app’s space navigation, primary and secondary buttons, answer grader, math keypad, accessible dialog, and lesson and topic previews. Practice and Arena selection controls use the softer accent tint. Both space titles use the 30 px base heading.
