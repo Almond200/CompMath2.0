@@ -60,7 +60,9 @@ Both are __isometries__: they preserve all distances, and so all angles and area
 
 ### Bringing pieces together
 
-The opening's idea in general: when a figure has a rotation symmetry (an equilateral triangle under $60^\circ$ about a vertex, a square under $90^\circ$), rotating part of the configuration moves a segment next to others it had nothing to do with, without changing its length. Then the pieces form a triangle that can be solved.
+The opening's idea in general. What made the turn about $A$ useful was not the triangle's own symmetry: the equilateral triangle's rotations onto itself are the turns through $120^\circ$ about its center, and the $60^\circ$ turn about $A$ moves the triangle off itself (it sends $C$ outside). What mattered is that $AB=AC$ and $\angle BAC=60^\circ$, so this turn carries the one point $B$ to the other point $C$. A square $ABCD$ offers the same thing with $90^\circ$: $AB=AD$ and $\angle BAD=90^\circ$, so the quarter turn about $A$ carries $B$ to $D$, although it is not a symmetry of the square either.
+
+So the signal is two equal segments from one point at a known angle. Rotating about that point through that angle carries one endpoint to the other, and takes everything attached to the first endpoint along, so a segment moves next to others it had nothing to do with, without changing its length. Then the pieces form a triangle that can be solved.
 
 {{item:ex-ahsme67}}
 
@@ -133,7 +135,13 @@ Read backwards, the theorem says that every rotation is a pair of reflections, a
 
 ### Recovering a transformation
 
-A rotation is determined by one point and its image together with the angle, or by two points and their images. Its center is equidistant from $X$ and $X'$, so it lies on the perpendicular bisector of $XX'$. With two pairs, the center is where the two perpendicular bisectors meet, and the angle is the angle through which $XY$ turns to $X'Y'$.
+A rotation is determined by one point and its image together with the angle, or by two points and their images. Its center is equidistant from $X$ and $X'$, so it lies on the perpendicular bisector of $XX'$. With two pairs $X\to X'$ and $Y\to Y'$ (where $X'Y'=XY$), the angle is the angle through which $XY$ turns to $X'Y'$, and the center is usually where the two perpendicular bisectors meet. Before intersecting them, look at that angle.
+
+If $XY$ does not turn at all ($X'Y'$ is parallel to $XY$ and points the same way), the motion is the __translation__ by $X'-X$, which has no center. Its two perpendicular bisectors are both perpendicular to the displacement, so they are parallel or the same line, and searching for their intersection is searching for a point that does not exist.
+
+If $XY$ does turn, through an angle $\theta$, the motion is a rotation through $\theta$. Usually the bisectors cross at its center. They can also coincide, and then they say only that the center is somewhere on that line $m$. The angle finishes the job: the center $O$ is the point of $m$ from which $XX'$ is seen under the angle $\theta$, at the distance $\frac12XX'\cot\frac\theta2$ from the midpoint of $XX'$, on the side that makes the turn go the right way. (A half-turn, $\theta=180^\circ$, puts the center at the midpoint.) Coinciding bisectors mean that $X'$ and $Y'$ are the mirror images of $X$ and $Y$ in $m$, so the reflection in $m$ also matches both pairs; it reverses orientation, so it is a different map.
+
+{{item:c-recover}}
 
 Matching one point is not the same as being the same transformation. A rotation about $O$ through $90^\circ$ and a reflection in the bisector of $\angle XOX'$ both send $X$ to $X'$, but they differ everywhere else. Checking a second point decides.
 
@@ -417,6 +425,12 @@ The straight segment does cross the three lines in the required order (first $y=
       kind: "practice", slug: "2022-lehigh-math-contest-17",
       answer: "10", prompt: "Enter the length.",
       solution: String.raw`A closed path from $P=(1,7)$ to the $y$-axis, to the line $y=x$, and back to $P$. Reflect $P$ in the $y$-axis to $(-1,7)$ and in $y=x$ to $(7,1)$. The three legs unfold into a path from $(-1,7)$ to $(7,1)$, so the length is at least $\sqrt{64+36}=10$, achieved by the straight segment, which crosses the $y$-axis at $\left(0,\frac{25}4\right)$ and the line $y=x$ at $\left(\frac{25}7,\frac{25}7\right)$. Visiting the lines in the other order gives the same bound.`
+    },
+    "c-recover": {
+      kind: "checkpoint",
+      q: String.raw`A rotation sends $X=(0,0)$ to $X'=(4,0)$ and $Y=(1,2)$ to $Y'=(3,2)$. Both perpendicular bisectors are the line $x=2$. Enter the $y$-coordinate of the center.`,
+      answer: "4",
+      solution: String.raw`The direction $(1,2)$ of $XY$ turns counterclockwise to the direction $(-1,2)$ of $X'Y'$. Since $\cos\theta=\frac{-1+4}{5}=\frac35$, $\theta\approx53.13^\circ$ and $\tan\frac\theta2=\frac{\sin\theta}{1+\cos\theta}=\frac{4/5}{8/5}=\frac12$. The center is on $x=2$ at distance $\frac12\cdot4\cdot\cot\frac\theta2=4$ from $(2,0)$. For a counterclockwise turn carrying $X$ to $X'$ it is above the $x$-axis: $O=(2,4)$. Check: $X-O=(-2,-4)$ and $X'-O=(2,-4)$, $Y-O=(-1,-2)$ and $Y'-O=(1,-2)$, and each pair turns counterclockwise by the same $\theta$. (The lines $XY$ and $X'Y'$ also meet at $(2,4)$.)`
     },
     "c-two": {
       kind: "checkpoint",

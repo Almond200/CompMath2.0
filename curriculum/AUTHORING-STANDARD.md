@@ -26,7 +26,7 @@ A new-idea section usually moves through these stages. They are a progression, n
 1. **Ask.** Start from a concrete question or a small case the learner can try. Let a prediction or a first attempt happen before anything is revealed.
 2. **Develop.** Find the idea from the case: a table, a diagram, a construction or a computation that exposes the pattern. Give the reason the pattern must hold, then state the result with all of its conditions. Derive it; never assert a result the chapter uses without proof or a precise citation.
 3. **Show it working.** At least two worked examples with different structures. Each says *why* this approach was chosen and what in the problem signalled it, and at least one shows a natural alternative and why it is longer or fails.
-4. **Practise.** Fully worked Examples are followed by independent Practice Problems whose difficulty rises and whose structure is withdrawn step by step (§11). Independence comes from that progression, not from partial solutions: there are no partly worked problems (owner, 2026-11-28), no hint buttons and no hint text (standing preference; D4).
+4. **Practise.** Fully worked Examples are followed by independent Practice Problems whose difficulty rises and whose structure is withdrawn step by step (§11). Independence comes from that progression, not from partial solutions: there are no partly worked problems (owner, 2026-11-28). A hard Practice, Review or Challenge Problem may have one short hint, two for an especially hard one; most have none (§14; owner, 2026-11-29, replacing the earlier no-hint rule for the textbooks).
 5. **Contrast.** A nearby problem where the method fails or needs a new condition, and what changed.
 6. **Check.** Short checkpoints that test the definition, the hypotheses and the edge cases, answered before any worked solution is visible.
 
@@ -78,7 +78,7 @@ These five are the only categories (owner, 2026-11-28). Never use "Guided Practi
 
 **Contest attribution is separate from the label.** The label says what the item is for; the source says where it comes from. A contest problem shows its source (for example "2020 AMC 12B, Problem 12", linked to its problem page) beside the label, never inside it, and its statement keeps the archive's credit line.
 
-**Answers and solutions, the same words everywhere.** A typed answer has one field and a **Check** button; a conceptual checkpoint has lettered choices, and choosing one checks it. Feedback is "**Correct.**" or "**Not correct yet.** Check your work and try again, or show the solution." The solution is always called the solution: **Show Solution** (available after the first attempt) and **Hide Solution**; it opens under a hairline headed "Solution:", opens by itself after a correct answer, and remembers whether it was hidden. An Example's solution is always visible. There are no hints.
+**Answers and solutions, the same words everywhere.** A typed answer has one field and a **Check** button; a conceptual checkpoint has lettered choices, and choosing one checks it. Feedback is "**Correct.**" or "**Not correct yet.** Check your work and try again, or show the solution." The solution is always called the solution: **Show Solution** (available after the first attempt) and **Hide Solution**; it opens under a hairline headed "Solution:", opens by itself after a correct answer, and remembers whether it was hidden. An Example's solution is always visible. Hints follow §14.
 
 **References.** Within a chapter, through `{{ref:id}}`:
 - **A theorem, corollary, lemma or definition is cited by its name**, written in its statement block as `:::theorem id | Title | name in prose` (for example "the tangent–secant theorem"). Its number shows on hover. The prose supplies the article: "by the {{ref:thm-tangent}}".
@@ -194,7 +194,18 @@ The books teach unfamiliar mathematics to students who will then use it alone. A
 
 **Let the mathematics set the structure.** Avoid repeating the same run-in headings in every solution ("The signal", "The answer", "A check") and every other mechanical pattern. A short solution is a paragraph; a long one may have stages, named for what they do in that problem. Two Examples in a chapter should rarely be written to the same template.
 
-**Unchanged.** The independent practice quantities (§11), the interface, and the five item categories (Example, Checkpoint, Practice, Review and Challenge Problems; §7) stay as they are. There is no Guided Practice, no partial solution and no hint.
+**Unchanged.** The independent practice quantities (§11), the interface, and the five item categories (Example, Checkpoint, Practice, Review and Challenge Problems; §7) stay as they are. There is no Guided Practice and no partial solution; hints follow §14.
 
 **Review.** Each chapter is read once as a student before it reaches S4: at each new idea, ask whether a student who has read only what precedes could do the next Practice Problem. Where not, add the missing explanation, small case or intermediate Example.
+
+
+## 14. Hints (owner, 2026-11-29)
+
+The app-wide rule against hints was set for the thousands of archive problems in Practice and stays there. In the textbooks a short hint can keep an independent learner moving without handing over the solution, so the textbooks may have them.
+
+- **Only on hard problems.** Hints are the exception, not the rule. Most Practice Problems have none, and most Review Problems have none; a hint goes only on a genuinely hard problem, where a capable learner who has read the chapter could reasonably be stuck on the key idea. That is mostly Challenge Problems, the hardest Review Problems, and the last, least-structured Practice Problems of a section. A problem placed right after the Example it extends never has one. Examples (solved in full) and Checkpoints (answered from the text just read) never do.
+- **How many.** One hint; two only for an especially hard problem (usually a Challenge Problem).
+- **What a hint says.** It is minimally suggestive: it points at what to look at, not what to do with it. It names an object or a question ("Which two segments from $A$ are equal, and at what angle?", "Look at the triangle $PP'C$."), never the first computation, the auxiliary line drawn and used, or the answer. A second hint may be more specific than the first, but still leaves the main step to the learner. A hint does not name the section or the theorem when the problem's purpose is to recognize it.
+- **How it looks.** A line of text under the problem statement and above the answer box: **Show hint**, in the books' link style. Opening it replaces the line with "Hint: …" in place. If there is a second hint, a **Show another hint** link then appears beneath the first. Opening a hint does not affect the answer check or Show Solution.
+- **When.** Implemented in `js/curriculum-preview.js` and written for the Geometry II chapters after the volume is complete (G2.13 and G2.14 written), as part of the whole-volume review; later chapters are written with their hints. The chapter lint checks the count (at most two) and the placement (no hint on an Example or Checkpoint).
 

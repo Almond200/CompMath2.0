@@ -58,6 +58,6 @@ After B5, a whole-volume review goes to the owner. The standard is AUTHORING-STA
 
 | Chapter | Stage | Notes |
 |---|---|---|
-| G2.1 | S4 written and verified | 60 items (9 Examples, 8 Checkpoints, 24 Practice, 13 Review, 6 Challenge); 7 figures; `verify/g2_01.py` 50 values; `2023-smt-geometry-5` key disputed (official $64\sqrt3$, stored $\sqrt{643}$; for Codex) |
+| G2.1 | S4 written and verified | 60 items (9 Examples, 8 Checkpoints, 24 Practice, 13 Review, 6 Challenge); 7 figures; `verify/g2_01.py` 50 values; `2023-smt-geometry-5` key was disputed (official $64\sqrt3$, stored $\sqrt{643}$); corrected by Codex, 2026-11-28 |
 | G2.7 | S4 written and verified | 68 items (11 Examples, 12 Checkpoints, 24 Practice, 14 Review, 7 Challenge); 11 figures; `verify/g2_07.py` 65 values; no disputed keys. The drafting notes ([B3-G2.7-notes.md](B3-G2.7-notes.md)) are superseded by the [packet](../packets/G2.7.md) |
-| G2.8 | S4 written and verified | 63 items (12 Examples, 9 Checkpoints, 22 Practice, 14 Review, 6 Challenge); 11 figures; `verify/g2_08.py` 61 values; two keys disputed (`2012-hmmt-november-general-9`, `2013-smt-general-24`; for Codex). The packet gives each section one purpose, so the bisector theorem and Ceva are not taught twice. **Batch 3 complete.** |
+| G2.8 | S4 written and verified | 63 items (12 Examples, 9 Checkpoints, 22 Practice, 14 Review, 6 Challenge); 11 figures; `verify/g2_08.py` 61 values; two keys were disputed (`2012-hmmt-november-general-9`, `2013-smt-general-24`); corrected by Codex, 2026-11-28. The packet gives each section one purpose, so the bisector theorem and Ceva are not taught twice. **Batch 3 complete.** |
