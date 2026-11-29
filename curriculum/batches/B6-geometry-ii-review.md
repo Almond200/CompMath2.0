@@ -1,0 +1,172 @@
+<!-- nav --> [Curriculum](../README.md) · [Tracker](../TRACKER.md) · Batch 6
+
+# Batch 6: finishing Geometry II as one textbook
+
+All fourteen chapters of Geometry II are written (batch 5 ended 2026-11-29). The owner's goal for this batch (2026-11-29) is not more chapters but one exceptional, coherent competition textbook. The book is read as a continuous course, every problem and solution is checked against its purpose, the approved hint policy is implemented, the rendered book is reviewed, and supporting front and back matter is added once its structure is approved. No other volume starts before the owner approves the finished Geometry II.
+
+The work spans several chats. Each stage ends with a commit, a push, a PR, an updated "Current state" in PLAN.md and a CHANGELOG entry. Section 6 holds the status.
+
+**Unchanged throughout:** the five item categories and their quantities (AUTHORING-STANDARD §7, §11), the difficulty system, the editorial rules, and the reference cards. No new features, categories or policies are introduced unless the owner approves them; the proposals in Section 5 wait for that approval.
+
+## 1. Order of work
+
+| Stage | What | Needs approval first? |
+|---|---|---|
+| A | **Hints**, the approved policy (AUTHORING-STANDARD §14). Implement the Show hint line in `js/curriculum-preview.js`, the lint rules in `check-chapters.cjs` (at most two hints; none on Examples and Checkpoints; a hint never states the answer), and a `check-preview.cjs` test. Hints are written in Stage C, chapter by chapter. | No (approved 2026-11-29) |
+| B | **Supporting material**: the owner decides on the proposal in Section 5. | Yes |
+| C | **Chapter pass**, G2.1 to G2.14 in reading order, with the checklist in Section 2. One or two chapters per session, each committed separately. | No |
+| D | **Volume pass**: continuity across chapters (Section 3). | No |
+| E | **Technical and visual review** of the rendered book (Section 4). | No |
+| F | **Supporting material**, as approved in Stage B. | After B |
+| G | **Finalize**: a review note for the owner; after approval, the conventions that worked go into AUTHORING-STANDARD as the benchmark for the other volumes, and the chapters move to S5. | Owner approval of the volume |
+
+Stages C and D overlap in practice: reading in order is what reveals continuity problems, so they are recorded as they are found and fixed in Stage D.
+
+## 2. Chapter checklist (Stage C)
+
+Read each chapter as a student who has read only the earlier chapters and the stated prerequisites.
+
+**Teaching**
+- Does each important idea start from a question, a small case or a picture, before its Definition or Theorem block (§13)?
+- Between each new result and the first hard contest problem, is there a direct use and a use that needs one extra observation?
+- Does each technique get its *why*, its *when*, its *signal* and a case where it *fails*?
+- Could a student do the next Practice Problem from what precedes it? Where not, add the missing explanation, small case or Example.
+- Is anything encyclopedic: a result stated for completeness and never used, or a list of facts that is not developed? Cut it, or mark it Optional.
+- Is the writing natural? Look for repeated run-in headings ("The signal.", "The answer."), mechanical transitions and filler, and two Examples written to the same template.
+
+**Mathematics**
+- Is every statement complete: objects, hypotheses, excluded and degenerate cases, equality cases?
+- Is every proof complete, with each hypothesis visibly used?
+- Is every solution route complete, not only its answer, including the existence of the configuration and the rejection of extraneous roots? The verification script must check the route's key intermediate values, not only the final answer.
+
+**Problems and solutions**
+- Does each problem serve the role its packet gives it? A Practice Problem near the end of a section should not say which section it belongs to.
+- Does every Practice, Review and Challenge solution use the chapter's mathematics, or the earlier chapters it builds on? If a problem is really solved by another chapter's method, rewrite the solution through this chapter's method, or move or replace the problem (owner, 2026-11-29). Record each change in the packet.
+- Are students prepared for each problem they meet?
+- Hints (§14): only on genuinely hard problems; most Practice and most Review Problems have none.
+
+**Diagrams**
+- Most Examples get a meaningful, accurate diagram (owner, 2026-11-29). The archive's own diagram counts when it shows what the solution uses; a solution that adds points or lines needs its own figure (§9).
+- Every synthetic proof has a figure (§9). Figures are checked by eye at phone width.
+
+**Records**
+- Update the packet (changes, counts), TRACKER, `verify/` and `figures/`.
+- All gates and `check-preview.cjs` pass.
+
+## 3. Volume pass (Stage D)
+
+- **Arc.** Geometry II should read as one course: circles (G2.2–G2.5) → coordinates (G2.6) → triangle metrics (G2.7–G2.8) → curves (G2.9–G2.11) → maps, vectors, space (G2.12–G2.14), with G2.1 (polygons) as the entry. Each opening should say what the previous chapter could not do, and each close what the next one adds. Check that the closes' "Where this goes next" match the next chapters as actually written.
+- **Repetition.** Find facts that are taught twice: for example the section formula (G2.8, G2.10, G2.13), the point–line distance (G2.6, G2.13), $H=A+B+C$ (G2.8, G2.13), and dilations (G2.9, G2.10, G2.12). Keep one home for each (the batch plans name it), and make the others cite it.
+- **Notation.** One notation across the book: $\overrightarrow{AB}$ and bold vectors, $[ABC]$ for area, angles in degrees unless stated, signed quantities only through a defined signed quantity (§8).
+- **Difficulty progression.** Within each chapter and across the volume, using the archive ratings: Practice Problems rise within a section, and Challenge sets rise within a chapter.
+- **Cross-references.** Every "(G2.x.y)" and "Chapter G2.x" points to the right place, and every forward reference is necessary.
+
+## 4. Technical and visual review (Stage E)
+
+In headless Chromium at 375 px and 1280 px, in light and dark themes, using `check-preview.cjs` screenshots plus a read-through by eye:
+- **Typography:** KaTeX errors, displays wider than a phone (already a gate), inline math breaking lines badly, and consistent display style across chapters.
+- **Diagrams:** placement next to the text that cites them, label legibility (the 11 px floor is a gate), and dark-theme contrast.
+- **Numbering and cross-references:** every Example, Figure, Theorem and Checkpoint number, and that a `{{ref:}}` opens the right page and scrolls to its target.
+- **Navigation:** the chapter rail, previous and next, the contents page, and the summary and problem-set pages.
+- **Answers:** every answer format (numbers, expressions, letters), the Check button, Show and Hide Solution, choices that can be taken back, and proof boxes.
+- **Progress:** saved answers, solution visibility and read marks across reloads, and export and import.
+
+## 5. Proposal: supporting material (for the owner's approval)
+
+Decision D9 (REVIEW-NOTES §3) already approved generated End-of-book Notes (Index, Glossary, References and Credits) for the new books. This proposal fills that in for Geometry II, adds front matter, and names the interface changes. Nothing here is implemented until approved.
+
+### 5.1 Front matter
+
+Each item is one page before Chapter G2.1, listed under "Front matter" on the book's contents page.
+
+| Page | Content | Length | How it is made |
+|---|---|---|---|
+| **Preface** | What the book is for: the competitions it prepares for (AMC 10/12 to AIME, §4); the idea of the book (circles, coordinates, triangle metrics, curves, maps and space, as one course); what "competition geometry" means here: hidden structure, exact computation, choosing a method. | About 1 page | Written |
+| **How to Use This Book** | The parts of a chapter (opening, sections, summary, Review and Challenge Problems). The five item kinds and how to use each: try a Checkpoint before reading on; read an Example's solution only after trying it; Practice is to be done alone; hints are used sparingly. Suggested routes: the core chapters in order, which sections are Optional, and what can be skipped on a first reading. How answers are checked (expression answers, letters), and that progress is saved. | About 1 page | Written |
+| **Prerequisites** | What Geometry I (and Algebra I, A2) the book assumes, as a short list with IDs (for example "similar triangles, G1.3; the inscribed angle theorem, G1.7.4"), and a self-check of 8–10 short problems with answers, so a reader can tell whether to start here. | 1 page | Written; the self-check problems are our own and verified |
+| **Notation and conventions** | A table: $\overrightarrow{AB}$, bold vectors, $[ABC]$, $\angle ABC$ and degrees, signed quantities only when defined, $\overline{AB}$ for a segment, how theorems are cited (by name), how numbering works ("Example 7.4"), and the archive's answer formats. | Under 1 page | Written; checked against the chapters in Stage D |
+| **Detailed contents** | Every chapter with its numbered sections and, beneath each section, its Theorems and its Examples by title. | Generated | Generated from the chapter data; the existing contents page gains an expandable detailed view |
+
+### 5.2 Back matter
+
+Each item is one page after Chapter G2.14, under "Back matter". All are generated from the chapter data, so they stay correct as chapters change. Hand-written text is limited to the glossary definitions.
+
+| Page | Content | How it is made |
+|---|---|---|
+| **Glossary** | About 80–120 terms (for example *power of a point, radical axis, cevian, directrix, eccentricity, homothety, dot product, skew lines, frustum*), each with a one- or two-sentence definition in the book's own words and a link to the section that defines it. It does **not** repeat the reference cards: a term with a card gets the card's link as well, never a copy of its content. | Definitions written once, in a data file; links generated |
+| **Theorem and formula index** | The 83 numbered Theorems, Corollaries and Lemmas and the 5 Definitions, listed by chapter with their names as cited in prose ("the tangent–secant theorem"), each linked to its statement block. A second, alphabetical view by name. | Generated from the `:::theorem` blocks |
+| **Subject index** | Alphabetical, covering concepts, techniques and problem types ("angle chasing in cyclic quadrilaterals", "unfolding a path", "choosing an origin", "lattice-point areas"). Each entry links to the sections, and the Examples, where the topic is taught or used decisively. | Curated term list (about 250 entries) with generated links; checked by a gate that every link resolves |
+| **References and problem sources** | The 536 archive problems placed in the book, grouped by contest and year, each with its label in the book (for example "Example 7.4", "Challenge Problem 12.3") linking to it and to its problem page; the contests' credit lines; and the non-contest sources, if any. | Generated from the items' slugs and the archive's credits |
+
+The live books' End-of-book Notes (CONVENTIONS §14, `tools/build-book-notes.cjs`) are the model. The new books get their own generator under `tools/curriculum/`, so the 13 live books are untouched.
+
+### 5.3 Interface changes
+
+All inside the preview (`#/preview/geometry-2/...`); nothing in the live interface changes.
+- **Routes:** `#/preview/geometry-2/front/<page>` and `#/preview/geometry-2/back/<page>`, for example `front/preface` and `back/glossary`.
+- **Contents page:** "Front matter" above Chapter G2.1 and "Back matter" after G2.14. The detailed contents is a "Show sections and examples" toggle on the same page, not a separate page.
+- **Chapter rail:** gains the front and back matter as entries at its two ends.
+- **In-text links:** the first use of a glossary term on a page is not linked automatically (that would clutter the text). The glossary and the indexes link *into* the text, not the reverse.
+- **Book search:** the "Search this book…" field that the live books have would search the glossary, the indexes and section titles. This is an existing feature extended to the new books, so it is listed here for approval rather than assumed.
+
+### 5.4 A cumulative volume review (proposal only)
+
+A final problem set after G2.14, **Geometry II Review**, of about 24–30 problems in mixed order. Each problem needs techniques from at least two chapters, and the set is chosen to train recognition: which method, and why. Solutions say what signalled the method and compare an alternative where it teaches something. Problems are archive problems not yet placed (§3, one placement per problem) or our own.
+
+Questions for the owner:
+1. Is it wanted at all?
+2. Should its items be labelled "Review Problem" and numbered as a 15th unit, or form a separately titled set? Only the five existing categories are used either way, and no new category is introduced.
+3. Should it carry hints on its hardest problems, like the Challenge sets?
+
+### 5.5 Decisions needed
+
+1. Approve, change or drop each front-matter page (5.1).
+2. Approve, change or drop each back-matter page (5.2), and the generated-versus-written split.
+3. Approve the interface changes (5.3), including the book search.
+4. The cumulative review (5.4): yes or no, and its form.
+5. **G2.2** was approved as the prototype and is frozen except for genuine defects (2026-11-28). Should the editorial pass also add its missing Example diagram and its hints, which are additive, or leave it entirely as approved?
+
+## 6. Inventory and status
+
+### 6.1 Chapter history
+
+| Chapter | Written | Depth review (§13) | Notes for Stage C |
+|---|---|---|---|
+| G2.1 | Batch 3 | Revised 2026-11-29 | 7 Examples without any figure |
+| G2.2 | Prototype, approved | Before §13 | Frozen except defects (decision 5) |
+| G2.3–G2.6 | Batch 1 | **Before §13** | The closest reading: motivation, intermediate steps, repetitive solution templates |
+| G2.7, G2.8 | Batch 3 | Revised 2026-11-29 | G2.7 has 12 Examples without any figure |
+| G2.9–G2.14 | Batches 4–5 | Written to §13 | Check continuity and the two new audits |
+
+### 6.2 Examples without any figure
+
+These have no figure of their own, no figure placed next to them, and no diagram in the archive statement: **89 of 165 Examples**, counted with an inventory script (2026-11-29). "Most Examples have a diagram" means drawing roughly 60–70 of them; the rest are algebraic or coordinate computations where a picture adds nothing (to be judged one by one).
+
+| Chapter | Examples | Without any figure |
+|---|---:|---|
+| G2.1 | 10 | ex-hex4, ex-hmmt23, ex-hmmt23f, ex-ahsme62, ex-amc01, ex-pentagram, ex-lines |
+| G2.2 | 8 | ex-not-enough |
+| G2.3 | 6 | ex-hmmt17, ex-amc22, ex-amc19 |
+| G2.4 | 6 | ex-vertex, ex-mbmt22, ex-tangent-test |
+| G2.5 | 6 | ex-smt13, ex-kite, ex-pompeiu, ex-pentagon, ex-lehigh05 |
+| G2.6 | 12 | ex-amc17, ex-ahsme63, ex-amc26, ex-power, ex-umd13, ex-chord, ex-amc17b, ex-ahsme96, ex-amc02 |
+| G2.7 | 14 | ex-ahsme67, ex-smt22, ex-shared, ex-lehigh19, ex-lehigh09, ex-mbmt18, ex-heron, ex-amc24, ex-amc11, ex-altitudes, ex-pumac09, ex-range |
+| G2.8 | 13 | ex-amc12, ex-aime09, ex-menelaus, ex-aime11, ex-amc02, ex-hmmt19, ex-bmt20 |
+| G2.9 | 14 | ex-amc21, ex-amc19, ex-bmt17, ex-hyp, ex-aime24, ex-complete, ex-amc22, ex-ahsme71, ex-amc18, ex-aime26, ex-aime85 |
+| G2.10 | 13 | ex-paths, ex-smt13, ex-umd22, ex-cusp, ex-hyp2, ex-aime97, ex-billiard, ex-ahsme54, ex-intercept |
+| G2.11 | 14 | ex-lehigh03, ex-utah13, ex-columbus09, ex-cos2, ex-symm, ex-rose-meet, ex-columbus11, ex-hmmt14, ex-lehigh99, ex-amc14, ex-amc18 |
+| G2.12 | 14 | ex-hmmt15, ex-amc25, ex-ahsme73, ex-duke09, ex-aime92, ex-aime20, ex-aime26 (the owner's example: "Two rotations that cancel"), ex-tangent |
+| G2.13 | 15 | none |
+| G2.14 | 20 | ex-hmmt01, ex-aime01, ex-matrix (deliberately without a figure) |
+
+### 6.3 Status
+
+| Stage | Status |
+|---|---|
+| A Hints | Not started |
+| B Supporting material | Proposal written (Section 5); waiting for the owner |
+| C Chapter pass | Not started; begins with G2.1 |
+| D Volume pass | Not started |
+| E Technical review | Not started |
+| F Supporting material | Waits for B |
+| G Finalize | Waits for the owner's approval of the volume |
