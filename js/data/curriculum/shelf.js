@@ -4230,6 +4230,7 @@ window.MATH_CURRICULUM_SHELF = {
   "geometry-2/G2.11",
   "geometry-2/G2.12",
   "geometry-2/G2.13",
+  "geometry-2/G2.14",
   "number-theory-2/N2.1",
   "combinatorics-2/C2.5"
  ]
