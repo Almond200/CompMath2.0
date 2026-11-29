@@ -441,6 +441,9 @@ The same computation with $AM=\alpha\cdot AB$ and $AN=\beta\cdot AD$ gives $\fra
     },
     "p-hmmt12": {
       kind: "practice", slug: "2012-hmmt-november-general-10",
+      hints: [
+        String.raw`Read the expression as the squared length of one vector. Which parts of that vector can change, and how long are they?`
+      ],
       answer: "100", prompt: "Enter the least value.",
       solution: String.raw`The expression is $|\mathbf u+\mathbf v-\mathbf w|^2$ with $\mathbf u=(2\cos\alpha,2\sin\alpha)$, $\mathbf v=(5\sin\beta,5\cos\beta)$ and $\mathbf w=(8,15)$. As $\alpha$ and $\beta$ vary, $\mathbf u$ is any vector of length $2$ and $\mathbf v$ any vector of length $5$, independently. By the triangle inequality,
 $$\begin{aligned}|\mathbf w|&=|(\mathbf w-\mathbf u-\mathbf v)+\mathbf u+\mathbf v|\\&\le|\mathbf u+\mathbf v-\mathbf w|+2+5,\end{aligned}$$
@@ -586,6 +589,9 @@ __Why this worked.__ The unknowns $s$ and $\varphi$ enter only as $s\sin\varphi$
     },
     "p-amc12b12": {
       kind: "practice", slug: "2012-amc-12b-17",
+      hints: [
+        String.raw`The four lines form two pairs of parallel lines. What must be true of the distance between each pair, for a square?`
+      ],
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`The lines form two parallel pairs: $SP\parallel RQ$ through $(3,0)$ and $(5,0)$, and $PQ\parallel SR$ through $(7,0)$ and $(13,0)$, in perpendicular directions. Let $\mathbf e=(e_1,e_2)$ be a unit vector along $PQ$, so $SP$ and $RQ$ have the direction $\mathbf e^\perp=(-e_2,e_1)$.
 
@@ -770,6 +776,9 @@ and $m+n+p=5+26+13=44$, choice (A).`
     },
     "r-ahsme92": {
       kind: "practice", slug: "1992-ahsme-24",
+      hints: [
+        String.raw`Use $\overrightarrow{AB}$ and $\overrightarrow{AD}$ as the two directions, and find every point's coefficients.`
+      ],
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`Take $A$ as origin with $\mathbf b=\overrightarrow{AB}$ and $\mathbf d=\overrightarrow{AD}$, so $|\det(\mathbf b,\mathbf d)|=10$. Then $E=\frac23\mathbf b$, $F=\mathbf b+\frac25\mathbf d$, $G=\frac25\mathbf d$, and $\overrightarrow{EF}=\frac13\mathbf b+\frac25\mathbf d$. The point $H=G+k\,\overrightarrow{EF}$ is on $CD$, whose points have $\mathbf d$-coefficient $1$: $\frac25+\frac{2k}5=1$, $k=\frac32$, $H=\frac12\mathbf b+\mathbf d$. Since $\det(x_1\mathbf b+y_1\mathbf d,\,x_2\mathbf b+y_2\mathbf d)=(x_1y_2-x_2y_1)\det(\mathbf b,\mathbf d)$, the shoelace formula can be run on the coefficient pairs $E=\left(\frac23,0\right)$, $F=\left(1,\frac25\right)$, $H=\left(\frac12,1\right)$, $G=\left(0,\frac25\right)$: the sum is $\frac4{15}+\frac45+\frac15-\frac4{15}=1$. So $[EFHG]=\frac12\cdot1\cdot10=5$, choice (C), for every parallelogram with these data.`
     },
@@ -815,6 +824,9 @@ because the cross terms $\pm2\,\mathbf u\cdot\mathbf v$ cancel. The right side i
     },
     "ch-aime09b": {
       kind: "practice", slug: "2009-aime-i-11",
+      hints: [
+        String.raw`Compute $\det(P,Q)$ for two lattice points of the line, and factor it.`
+      ],
       answer: "600", prompt: "Enter the number of triangles.",
       solution: String.raw`The lattice points of the line are $(x,\,2009-41x)$ for $x=0,1,\dots,49$, since $41\cdot49=2009$. For $P=(p,\,2009-41p)$ and $Q=(q,\,2009-41q)$,
 $$\begin{aligned}\det(P,Q)&=p(2009-41q)-q(2009-41p)\\&=2009(p-q),\end{aligned}$$
@@ -822,6 +834,9 @@ so $[OPQ]=\frac{2009}2|p-q|$. This is a positive integer exactly when $p-q$ is e
     },
     "ch-aime15": {
       kind: "practice", slug: "2015-aime-i-4",
+      hints: [
+        String.raw`Look for a rotation about $B$ that carries one segment's endpoints to the other's.`
+      ],
       answer: "507", prompt: "Enter x^2.",
       solution: String.raw`Put $B$ at the origin, $A=(-16,0)$ and $C=(4,0)$, so $D=(-8,8\sqrt3)$ and $E=(2,2\sqrt3)$. Then $M=\frac12(A+E)=(-7,\sqrt3)$ and $N=\frac12(C+D)=(-2,4\sqrt3)$, and
 $$\begin{aligned}[BMN]&=\tfrac12|\det(M,N)|\\&=\tfrac12\left|-28\sqrt3+2\sqrt3\right|=13\sqrt3,\end{aligned}$$
@@ -829,6 +844,9 @@ so $x^2=507$. The answer has a reason: the rotation about $B$ through $60^\circ$
     },
     "ch-aime86": {
       kind: "practice", slug: "1986-aime-15",
+      hints: [
+        String.raw`Put the origin at the centroid. Each vertex then lies on its own median line through the origin.`
+      ],
       answer: "400", prompt: "Enter the area.",
       solution: String.raw`The medians meet at the centroid $G=(-1,2)$, where $y=x+3$ and $y=2x+4$ cross. Take $G$ as origin. The two lines become the lines through the origin with directions $(1,1)$ and $(1,2)$, and each contains its vertex: $A=a(1,1)$, $B=b(1,2)$, and $C=-A-B$. Then $|A|^2=2a^2$, $|B|^2=5b^2$ and $A\cdot B=3ab$.
 
@@ -840,6 +858,9 @@ Substituting into the first equation, $7200+27ab=0$, so $ab=-\frac{800}3$. The t
     },
     "ch-smt13": {
       kind: "practice", slug: "2013-smt-geometry-10",
+      hints: [
+        String.raw`Write each new vertex of a square as a vertex plus a quarter turn of a side vector. Then express $J$ and $K$ starting from $L$.`
+      ],
       answer: "5sqrt(1023)/4", prompt: "Enter the area.",
       solution: String.raw`Let $\rho$ be the quarter turn that points outward from side $CA$; for the other two sides, traversed $A\to B$ and $B\to C$, the outward quarter turn is $-\rho$. Then $E=A+\rho(C-A)$, $D=C+\rho(C-A)$, $G=A-\rho(B-A)$ and $H=C-\rho(C-B)$, where these signs follow the order of the vertices in the names $ACDE$, $ABFG$, $BCHI$. With $L=\frac12(A+C)$,
 $$\begin{aligned}J&=\tfrac12(E+H)=L+\tfrac12\rho(B-A),\\K&=\tfrac12(D+G)=L+\tfrac12\rho(C-B).\end{aligned}$$
@@ -848,6 +869,10 @@ $$[JKL]=\tfrac12\cdot8\cdot10\cdot\sin B=\frac{5\sqrt{1023}}4.$$`
     },
     "ch-hmmt26": {
       kind: "practice", slug: "2026-hmmt-november-theme-10",
+      hints: [
+        String.raw`Write the centroid condition in terms of the three displacements $D-A$, $E-B$, $F-C$.`,
+        String.raw`Three vectors of lengths $1$, $2$, $3$ add to $\mathbf 0$. What does that force?`
+      ],
       answer: "4sqrt(3)+2sqrt(21)", prompt: "Enter the maximum area.",
       solution: String.raw`Let $\mathbf d_1=D-A$, $\mathbf d_2=E-B$, $\mathbf d_3=F-C$, of lengths $1$, $2$, $3$. Equal centroids mean $\mathbf d_1+\mathbf d_2+\mathbf d_3=\mathbf 0$, so $|\mathbf d_1+\mathbf d_2|=3=|\mathbf d_1|+|\mathbf d_2|$: equality in the triangle inequality, which forces $\mathbf d_2=2\mathbf d_1$ and then $\mathbf d_3=-3\mathbf d_1$. With $\mathbf e=\mathbf d_1$ a unit vector,
 $$\begin{aligned}2[DEF]&=\left|\det(B-A+\mathbf e,\;C-A-4\mathbf e)\right|\\&=\big|\det(B-A,\,C-A)\\&\qquad+\det\big(\mathbf e,\;4(B-A)+(C-A)\big)\big|.\end{aligned}$$
@@ -855,6 +880,10 @@ With $ABC$ counterclockwise, the first term is $2\cdot4\sqrt3=8\sqrt3$. The seco
     },
     "ch-aime26": {
       kind: "practice", slug: "2026-aime-i-14",
+      hints: [
+        String.raw`Walk around the pentagon: its sides are vectors in five directions, each turned $72^\circ$ from the last, adding to $\mathbf 0$.`,
+        String.raw`Express the sum of the squared diagonals, and the squared length of the closing sum, through $\sum s_ks_{k+1}$ and $\sum s_ks_{k+2}$.`
+      ],
       answer: "681", prompt: "Enter m + n.",
       solution: String.raw`Walk around the pentagon: the sides are $s_k\mathbf u_k$, where the unit vectors $\mathbf u_k$ turn by the exterior angle $72^\circ$ each time, and they add to $\mathbf 0$. Adjacent unit vectors have $\mathbf u_k\cdot\mathbf u_{k+1}=\cos72^\circ$, and those two apart have $\mathbf u_k\cdot\mathbf u_{k+2}=\cos144^\circ=-\cos36^\circ$. Let $X=\sum s_ks_{k+1}$ and $Y=\sum s_ks_{k+2}$ (indices mod $5$).
 

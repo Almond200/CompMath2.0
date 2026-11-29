@@ -48,6 +48,7 @@ for (const key of MATH_CURRICULUM_SHELF.written) {
   // texts and item uses
   const texts = [["opening", data.opening && data.opening.body], ...have.map(s => [s, data.sections[s].body]), ["close", data.close && data.close.body]];
   for (const [id, it] of Object.entries(data.items || {})) for (const f of ["q", "problem", "solution"]) if (it[f]) texts.push([id + "." + f, it[f]]);
+  for (const [id, it] of Object.entries(data.items || {})) (it.hints || []).forEach((h, i) => texts.push([id + ".hint" + (i + 1), h]));
   for (const c of it_choices(data)) texts.push(c);
   const uses = {};
   const use = (id, where) => { (uses[id] ||= []).push(where); };
@@ -67,7 +68,7 @@ for (const key of MATH_CURRICULUM_SHELF.written) {
     }
     for (const m of String(t || "").matchAll(/\{\{fig:([\w-]+)\}\}/g)) { if (!figs[m[1]]) err(`${where}: figure ${m[1]} is not defined`); figsUsed.add(m[1]); }
     for (const [re, what] of BANNED) if (re.test(String(t || "").replace(/\$[^$]*\$/g, ""))) err(`${where}: ${what}`);
-    for (const e of markupErrors(t, /\.choice\d+$/.test(where))) err(`${where}: ${e}`);
+    for (const e of markupErrors(t, /\.(choice\d+|hint\d)$/.test(where))) err(`${where}: ${e}`);
   }
   for (const [id, it] of Object.entries(data.items || {})) for (const f of ["prompt", "title"]) if (it[f]) for (const e of markupErrors(it[f], true)) err(`${id}.${f}: ${e}`);
   for (const f of Object.keys(figs)) if (!figsUsed.has(f)) err(`figure ${f} is defined but not used`);
@@ -93,6 +94,18 @@ for (const key of MATH_CURRICULUM_SHELF.written) {
       if (it.choices && it.answer.charCodeAt(0) - 65 >= it.choices.length) err(`${id}: the answer letter is not among the choices`);
       if (verify && !new RegExp(`V\\["${id}"\\]`).test(verify)) err(`${id}: answer ${it.answer} is not recomputed in ${path.basename(verifyPath)}`);
     }
+    // Hints (AUTHORING-STANDARD §14): only on Practice, Review and Challenge Problems, one or two, never
+    // giving the answer away. Whether a problem is hard enough to deserve one is the author's judgement.
+    if (it.hints !== undefined) {
+      if (it.kind !== "practice") err(`${id}: a ${it.kind} has no hints (§14)`);
+      if (!Array.isArray(it.hints) || it.hints.length < 1 || it.hints.length > 2) err(`${id}: hints must be a list of one or two`);
+      else for (const h of it.hints) {
+        if (!String(h || "").trim()) err(`${id}: an empty hint`);
+        const a = String(it.answer || "");
+        if (a.length >= 2 && !/^[A-E]$/.test(a) && new RegExp(`(?<![\\w.])${a.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![\\w]|\\.\\d)`).test(String(h).replace(/[$]/g, " "))) err(`${id}: a hint states the answer ${a}`);
+      }
+      count.hints = (count.hints || 0) + (Array.isArray(it.hints) ? 1 : 0);
+    }
     if (it.slug) {
       if (!DB.has(it.slug)) err(`${id}: ${it.slug} is not in the problem database`);
       if (!packet.includes("`" + it.slug + "`")) err(`${id}: ${it.slug} is not placed in packets/${chId}.md`);
@@ -102,7 +115,7 @@ for (const key of MATH_CURRICULUM_SHELF.written) {
       for (const t of twins) if (!packet.includes("`" + t + "`")) err(`${id}: twin ${t} of ${it.slug} is not named in packets/${chId}.md`);
     }
   }
-  summary.push(`${chId}: ${Object.keys(items).length} items — ${["example", "checkpoint", "practice", "review", "challenge"].map(k => `${count[k] || 0} ${k}`).join(", ")}${count.proof ? `; ${count.proof} proofs` : ""}; ${Object.keys(figs).length} figures`);
+  summary.push(`${chId}: ${Object.keys(items).length} items — ${["example", "checkpoint", "practice", "review", "challenge"].map(k => `${count[k] || 0} ${k}`).join(", ")}${count.proof ? `; ${count.proof} proofs` : ""}${count.hints ? `; ${count.hints} with hints` : ""}; ${Object.keys(figs).length} figures`);
 }
 // The preview renderer (js/curriculum-preview.js, text() and inline()) recognizes a list, table, heading,
 // figure, item or display only when it fills a blank-line-separated block (prose followed by "- " or

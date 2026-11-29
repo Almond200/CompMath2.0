@@ -8,6 +8,17 @@ A candidate card lists, under "Needed by", the problems whose routes would cite 
 
 P54–P69 and TQ6–TQ19 are settled (P64–P69 approved 2026-11-11 and written 2026-11-12); P70 to P73 are settled (approved 2026-11-13: P70 to P72 written, P73 as an extension of `lagrange-roots-mod-p`); TQ20 is implemented following the owner’s request to fix the audited tree issues; the next available ids are P74 and TQ22 (TQ21, a Calculus area for SMT, was applied for the owner's four-test request and can be reversed). Approved/rejected rows and older proposals below are retained as the decision record; technical follow-ups are tracked in PLAN.md and TEXTBOOK-REVISION.md.
 
+### Geometry II supporting material and review (2026-11-29, waiting for the owner)
+
+The plan for finishing Geometry II is in [curriculum/batches/B6-geometry-ii-review.md](curriculum/batches/B6-geometry-ii-review.md). Its Section 5.5 lists five decisions:
+1. the front-matter pages (preface, how to use this book, prerequisites with a self-check, notation, detailed contents);
+2. the back-matter pages (glossary, theorem and formula index, subject index, references and problem sources);
+3. the interface changes inside the preview, including book search;
+4. whether to add a cumulative volume review, and in what form;
+5. whether the frozen prototype G2.2 may receive its missing Example diagram and hints.
+
+Until these are decided, the review continues with what is already approved: hints, the chapter pass, the volume pass and the technical review.
+
 ### Answer key checked (found 2026-11-28; resolved 2026-11-28)
 
 - **`2026-hmmt-february-geometry-4`.** Resolved by Codex PR #484: the official answer is $7\sqrt3/3$, the value the new G2.2 verified; the app key now accepts it in both equivalent forms. The audit found one more mistranscribed key from the same import (Combinatorics #6), also corrected (AUDITS.md, "HMMT February 2026 answer-key corrections").

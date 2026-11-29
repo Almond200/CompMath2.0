@@ -142,6 +142,98 @@ f.poly(sq); f.seg((-1.6, 0), (1.6, 0), "aux"); f.seg((0, -1.6), (0, 1.6), "aux")
 for k in range(4): f.seg(sq[k], sq[(k + 1) % 4], "given")
 keep(f)
 
+# ---- Example figures added in the Geometry II review (batch 6, owner 2026-11-29) ----
+# 2003 Lehigh 24: the isosceles triangle at the pole and its bisector
+sc = 0.3
+Pq, Qq = P(8 * sc, 5 * math.pi / 12), P(8 * sc, -3 * math.pi / 12); Mq = mul(add(Pq, Qq), .5)
+assert close(math.atan2(Mq[1], Mq[0]), math.pi / 12) and close(dist(O, Mq), 4 * sc)
+f = Fig("lehigh03", "The pole O and the points P at distance 8 in the direction 5 pi over 12 and Q at distance 8 in the direction minus 3 pi over 12; the midpoint M of PQ lies on the bisector of angle POQ at distance 4",
+        "$OP=OQ=8$, so the midpoint $M$ of $PQ$ is on the bisector of $\\angle POQ$ (dashed), in the direction $\\frac\\pi{12}$, and the right triangle $OMP$ has the angle $\\frac\\pi3$ at $O$: $OM=4$.",
+        (-0.8, 3.2, -2.2, 2.8), width=300)
+f.seg((-0.4, 0), (3.0, 0), "aux"); f.seg(O, Pq, "given"); f.seg(O, Qq, "given"); f.seg(Pq, Qq, "given"); f.seg(O, Mq, "key")
+f.right(Mq, O, Pq, 8)
+for X_, n_, at in ((O, "O", 200), (Pq, "P", 90), (Qq, "Q", -90), (Mq, "M", 0)): f.point(X_, n_, at=at)
+keep(f)
+
+# 2009 Columbus 22: r = csc(theta + pi/3) is the line at distance 1 from the pole, closest point in the direction pi/6
+F1 = P(1, math.pi / 6); dirl = (-math.sin(math.pi / 6), math.cos(math.pi / 6))
+Y2 = (0.0, 2.0); assert close(dot(sub(Y2, F1), F1), 0)
+f = Fig("columbus09", "The line r cos(theta minus pi over 6) equals 1: its closest point F to the pole is at distance 1 in the direction pi over 6, the line is perpendicular to OF, and it crosses the y-axis at 2",
+        "$r\\cos\\left(\\theta-\\frac\\pi6\\right)=1$ is the line perpendicular to $OF$, where $F$ is at distance $1$ in the direction $\\frac\\pi6$. Its slope is $-\\sqrt3$ and it meets the $y$-axis at $2$.",
+        (-0.8, 2.2, -0.6, 2.6), width=280)
+f.seg((-0.5, 0), (2.0, 0), "aux"); f.seg((0, -0.4), (0, 2.4), "aux")
+f.seg(pt(F1, dirl, -1.2), pt(F1, dirl, 1.6), "key"); f.seg(O, F1, "key2"); f.right(F1, O, Y2, 8)
+f.angle(O, (1, 0), F1, 1, 26, "key2"); f.angle_label(O, (1, 0), F1, "π/6", 26)
+f.point(O, "O", at=225); f.point(F1, "F", at=-30); f.point(Y2, "", at=0); f.length(O, F1, "1", side=1); f.tag(Y2, "2", at=180)
+keep(f)
+
+# r = sin 2 theta is symmetric about the x-axis: a point named (r, t) and its mirror image named (-r, pi - t)
+sc = 1.8
+rose = polar(lambda t: sc * math.sin(2 * t), 0, 2 * math.pi, 720)
+t0 = math.radians(25); X0 = P(sc * math.sin(2 * t0), t0); X1 = (X0[0], -X0[1])
+t1 = math.pi - t0; r0 = sc * math.sin(2 * t0)
+assert close(dist(P(-r0, t1), X1), 0) and close(sc * math.sin(2 * t1), -r0)   # X' is (-r, pi - t) and satisfies the equation
+f = Fig("symm-rose", "The four-petal rose r equals sin 2 theta, a point X on it and its reflection X prime in the x-axis, which is also on the rose",
+        "The rose $r=\\sin2\\theta$ and a point $X$ with $\\theta=25^\\circ$. Its mirror image $X'$ in the $x$-axis has the name $(-r,\\pi-\\theta)$, which satisfies the equation, so the rose is symmetric about the $x$-axis.",
+        (-2.2, 2.2, -2.2, 2.2), width=280)
+f.seg((-2.0, 0), (2.0, 0), "aux"); f.seg((0, -2.0), (0, 2.0), "aux")
+f.curve(rose, "key"); f.seg(X0, X1, "key2")
+f.point(X0, "X", at=60); f.point(X1, "X′", at=-60)
+keep(f)
+
+# The rose r = 2 cos 2 theta and the unit circle: eight common points
+sc = 1.2
+rose = polar(lambda t: 2 * sc * math.cos(2 * t), 0, 2 * math.pi, 720)
+pts = [P(1 * sc, a) for a in (math.pi / 6, -math.pi / 6, 5 * math.pi / 6, 7 * math.pi / 6, math.pi / 3, 2 * math.pi / 3, 4 * math.pi / 3, 5 * math.pi / 3)]
+for q in pts:
+    a = math.atan2(q[1], q[0]); r1 = 2 * sc * math.cos(2 * a); r2 = 2 * sc * math.cos(2 * (a + math.pi))
+    assert close(abs(r1), sc) or close(abs(2 * sc * math.cos(2 * (a - math.pi))), sc)
+f = Fig("rose-meet", "The four-petal rose r equals 2 cos 2 theta and the unit circle, meeting in eight points, two on each petal",
+        "The rose $r=2\\cos2\\theta$ and the circle $r=1$ meet in $8$ points. The four on the left and right petals solve $2\\cos2\\theta=1$; the four on the upper and lower petals are drawn with $r=-1$ and solve $2\\cos2\\theta=-1$.",
+        (-2.8, 2.8, -2.8, 2.8), width=280)
+f.circle(O, sc, "given"); f.curve(rose, "key")
+for q in pts: f.dot(q)
+f.point(O, "O", at=-45)
+keep(f)
+
+# 2014 HMMT November Theme 9: one parabola and the three lines
+s3 = math.sqrt(3); A_ = (0.0, s3); B_ = (-1.0, 0.0); C_ = (1.0, 0.0); G_ = (0.0, s3 / 3); sc = 1.3
+d1 = 4 * s3 - 6
+A1 = pt(A_, unit(sub(B_, A_)), d1); A2 = pt(A_, unit(sub(C_, A_)), d1)
+assert close(dist(A1, A_), A1[1]) and close(dist(A2, A_), A2[1])            # on the parabola: focus A, directrix BC (y = 0)
+par = [(x, (x * x + s3 * s3) / (2 * s3)) for x in [-1.05 + 2.1 * k / 200 for k in range(201)]]   # points equidistant from A and the x-axis
+for q in par: assert close(dist(q, A_), q[1])
+def rotG(p, deg): return add(G_, rot_(sub(p, G_), deg))
+def rot_(v, deg):
+    t = math.radians(deg); return (v[0] * math.cos(t) - v[1] * math.sin(t), v[0] * math.sin(t) + v[1] * math.cos(t))
+lines = [(A1, A2), (rotG(A1, 120), rotG(A2, 120)), (rotG(A1, 240), rotG(A2, 240))]
+S_ = lambda p: (p[0] * sc, p[1] * sc)
+f = Fig("hmmt14", "Equilateral triangle ABC of side 2; the parabola with focus A and directrix BC meets AB and AC at A1 and A2; the three lines A1A2, B1B2, C1C2 bound a small upside-down equilateral triangle",
+        "The parabola with focus $A$ and directrix $BC$ (heavy) meets the sides at $A_1$, $A_2$, where $AA_1=\\frac{\\sqrt3}{1+\\cos30^\\circ}$. The three lines like $A_1A_2$ (dashed) bound the small shaded triangle.",
+        (-1.6, 1.6, -0.4, 2.2), width=300)
+inner = []
+def meet_(p1, p2, q1, q2):
+    u = sub(p2, p1); v = sub(q2, q1); d = u[0] * v[1] - u[1] * v[0]; w = sub(q1, p1); s_ = (w[0] * v[1] - w[1] * v[0]) / d; return pt(p1, u, s_)
+for i in range(3): inner.append(meet_(*lines[i], *lines[(i + 1) % 3]))
+f.poly([S_(q) for q in inner])
+for X_, Y_ in ((A_, B_), (B_, C_), (C_, A_)): f.seg(S_(X_), S_(Y_), "given")
+f.curve([S_(q) for q in par if q[1] <= s3 + 0.05], "key")
+for p1, p2 in lines: f.seg(S_(pt(p1, unit(sub(p2, p1)), -0.15)), S_(pt(p2, unit(sub(p1, p2)), -0.15)), "aux")
+for X_, n_, at in ((A_, "A", 90), (B_, "B", 210), (C_, "C", -30), (A1, "A₁", 180), (A2, "A₂", 0)): f.point(S_(X_), n_, at=at)
+keep(f)
+
+# 2014 AMC 10B 19: the threshold chord, tangent to the inner circle, subtends 2 pi / 3
+sc = 1.0
+Pa = P(2 * sc, math.pi / 2 + math.pi / 3); Pb = P(2 * sc, math.pi / 2 - math.pi / 3); M_ = mul(add(Pa, Pb), .5)
+assert close(dist(O, M_), 1 * sc)
+f = Fig("amc14", "Concentric circles of radii 1 and 2; a chord of the outer circle tangent to the inner circle subtends an angle of 120 degrees at the center",
+        "A chord of the outer circle is at distance $2\\cos\\frac\\alpha2$ from the center. It just touches the inner circle when $\\alpha=120^\\circ$ (shown); chords subtending more cut through it.",
+        (-2.4, 2.4, -2.4, 2.4), width=260)
+f.circle(O, 2 * sc, "given"); f.circle(O, sc, "given"); f.seg(Pa, Pb, "key"); f.seg(O, Pa, "key2"); f.seg(O, Pb, "key2"); f.seg(M_, (0.0, 2 * sc), "aux")
+f.right(M_, O, Pb, 8); f.angle(O, Pa, Pb, 1, 34, "key2"); f.angle_label(O, Pa, Pb, "α", 34)
+f.point(O, "O", at=-90)
+keep(f)
+
 js = ("// Generated by tools/curriculum/figures/g2_11.py from exact coordinates; do not edit by hand.\n"
       "window.MATH_CURRICULUM_FIGURES = window.MATH_CURRICULUM_FIGURES || {};\n"
       f"window.MATH_CURRICULUM_FIGURES[\"{KEY}\"] = {json.dumps(FIGS, ensure_ascii=False, indent=1)};\n")

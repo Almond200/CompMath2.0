@@ -507,6 +507,9 @@ The formula $\frac{|\overrightarrow{P_0Q_0}\cdot(\mathbf u\times\mathbf v)|}{|\m
     },
     "p-chmmc26": {
       kind: "practice", slug: "2026-chmmc-individual-10",
+      hints: [
+        String.raw`How much higher than the lowest vertex is each other vertex, in terms of the vertical components of the three edges from it?`
+      ],
       answer: "sqrt(21)", prompt: "Enter the side length.",
       solution: String.raw`Let $s$ be the side, $V_0$ the lowest vertex and $\mathbf f_1$, $\mathbf f_2$, $\mathbf f_3$ unit vectors along its edges. With $\mathbf k$ the unit upward vector and $c_i=\mathbf k\cdot\mathbf f_i\ge0$, the vertex $V_0+s(\epsilon_1\mathbf f_1+\epsilon_2\mathbf f_2+\epsilon_3\mathbf f_3)$ is higher than $V_0$ by $s(\epsilon_1c_1+\epsilon_2c_2+\epsilon_3c_3)$. The eight subset sums of $sc_1$, $sc_2$, $sc_3$ must be $0,1,\dots,7$. The smallest nonzero sum is the smallest of the three, so it is $1$; the next is $2$, which must also be one of the three (it is not a sum of two of them, since $1$ is the only smaller value); and $4$ is the third. So $\{sc_1,sc_2,sc_3\}=\{1,2,4\}$, and since $c_1^2+c_2^2+c_3^2=1$, $s^2=1+4+16=21$, $s=\sqrt{21}$.`
     },
@@ -723,6 +726,9 @@ Check with the section formula: the plane is $4$ from the first center, and $\sq
     },
     "p-aime22b": {
       kind: "practice", slug: "2022-aime-i-10",
+      hints: [
+        String.raw`Each sphere's center lies directly above the center of its circle. How high above it?`
+      ],
       answer: "756", prompt: "Enter AC^2.",
       solution: String.raw`Let the circles have radius $\rho$ and the centers be at heights $h_1$, $h_2$, $h_3$ above $A$, $B$, $C$, so $h_i^2=R_i^2-\rho^2$. The centers of the spheres with radii $11$ and $13$ are $24$ apart, and $AB$ is their separation projected onto the plane, so $24^2=560+(h_2-h_1)^2$ and $h_2-h_1=4$ (the larger sphere's center is higher, since $h_2^2-h_1^2=169-121>0$). Also $h_2^2-h_1^2=48$, so $h_2+h_1=12$: $h_1=4$, $h_2=8$, and $\rho^2=121-16=105$. Then $h_3=\sqrt{361-105}=16$, and $AC^2=30^2-(16-4)^2=756$.`
     },
@@ -777,6 +783,9 @@ Check with the section formula: the plane is $4$ from the first center, and $\sq
     },
     "r-chmmc12": {
       kind: "practice", slug: "2012-chmmc-spring-individual-14",
+      hints: [
+        String.raw`With a unit normal, the condition that a sphere touches the plane is linear in the normal's coordinates.`
+      ],
       answer: "-31/8", prompt: "Enter c/a.",
       solution: String.raw`Each sphere is tangent to the $xy$-plane, so its radius is its center's $z$-coordinate: $4$, $4$, $5$. Let the second plane be $\mathbf n\cdot X=d$ with $\mathbf n=(p,q,w)$ a unit vector chosen so that the centers are on its positive side. Tangency says the signed distance of each center is its radius: $\mathbf n\cdot C_i-d=z_i$. Subtracting the equations for two centers removes $d$: the first two give $-4p+4q=0$, so $p=q$; the first and third give $-6p-2q+(w-1)(-1)=0$, so $w=1-8p$. Being a unit vector, $2p^2+(1-8p)^2=1$, so $66p^2=16p$. The root $p=0$ gives $\mathbf n=(0,0,1)$, the $xy$-plane; the other gives $p=\frac8{33}$ and $w=-\frac{31}{33}$. So $\frac ca=\frac wp=-\frac{31}8$.`
     },
@@ -787,6 +796,10 @@ Check with the section formula: the plane is $4$ from the first center, and $\sq
     },
     "ch-aime26a": {
       kind: "practice", slug: "2026-aime-i-12",
+      hints: [
+        String.raw`A sphere touching both planes has its center equally far from them. On what kind of set do such centers lie?`,
+        String.raw`On the plane $\mathcal P$, the radius is then a linear function of the point of tangency.`
+      ],
       answer: "161", prompt: "Enter m + n.",
       solution: String.raw`__Radius as a linear function.__ Put $\mathcal P$ as the plane $z=0$ with $A=(0,0)$, $B=(6,0)$, $C=(0,4)$. A sphere tangent to $\mathcal P$ at $X$ with radius $r$ has center $(X,r)$. It is tangent to $\mathcal T$ exactly when that center is at distance $r$ from $\mathcal T$; with a unit normal $\mathbf n$ and the centers on the positive side, $\mathbf n\cdot(X,r)-k=r$. Solving for $r$, $r=\frac{n_1x+n_2y-k}{1-n_3}$: on $\mathcal P$, the radius is a linear function of the point of tangency. (Geometrically, the centers are equidistant from $\mathcal P$ and $\mathcal T$, so they lie on a plane bisecting the angle between them, and a plane's height is linear.)
 
@@ -798,6 +811,9 @@ and $m+n=161$. (Such a plane $\mathcal T$ exists: the unit normal $\left(\frac6{
     },
     "ch-aime26b": {
       kind: "practice", slug: "2026-aime-ii-12",
+      hints: [
+        String.raw`Find the two pairs of opposite edges, and use the tetrahedron's symmetry to put both centers on one line.`
+      ],
       answer: "223", prompt: "Enter m + n.",
       solution: String.raw`__Coordinates.__ The edges $10$ and $18$ are opposite (each of the four faces has one of them as its base). Put $A=(-5,0,0)$, $B=(5,0,0)$ and $C=(0,9,c)$, $D=(0,-9,c)$; then $AC^2=25+81+c^2=250$ gives $c=12$, and all four slanted edges are $5\sqrt{10}$. The reflections $x\mapsto-x$ and $y\mapsto-y$ preserve the tetrahedron, so both centers are on the $z$-axis.
 
@@ -809,11 +825,18 @@ So $RS=\frac{25}3-\frac{75}{16}=\frac{175}{48}$, and $m+n=223$.`
     },
     "ch-aime86": {
       kind: "practice", slug: "1986-aime-14",
+      hints: [
+        String.raw`Find the distance from the diagonal to one edge it misses, in terms of the box's three edge lengths.`
+      ],
       answer: "750", prompt: "Enter the volume.",
       solution: String.raw`Let the box be $[0,a]\times[0,b]\times[0,c]$ and the diagonal run from the origin to $(a,b,c)$. An edge it misses, say the one through $(a,0,0)$ parallel to the $y$-axis, has direction $(0,1,0)$; the common perpendicular has direction $(a,b,c)\times(0,1,0)=(-c,0,a)$, and the distance is $\frac{|(a,0,0)\cdot(-c,0,a)|}{\sqrt{a^2+c^2}}=\frac{ac}{\sqrt{a^2+c^2}}$. The three distances are $\frac{bc}{\sqrt{b^2+c^2}}$, $\frac{ca}{\sqrt{c^2+a^2}}$, $\frac{ab}{\sqrt{a^2+b^2}}$, whose reciprocals squared are $\frac1{b^2}+\frac1{c^2}$ and so on. These equal $\frac1{20}$, $\frac{13}{900}$, $\frac{2}{45}$, which add to $\frac{98}{900}$, so $\frac1{a^2}+\frac1{b^2}+\frac1{c^2}=\frac{49}{900}$. Subtracting each gives $\frac1{a^2}=\frac4{900}$, $\frac1{b^2}=\frac{36}{900}$, $\frac1{c^2}=\frac9{900}$ for a suitable naming: the edges are $15$, $5$, $10$, and the volume is $750$.`
     },
     "ch-aime16": {
       kind: "practice", slug: "2016-aime-ii-14",
+      hints: [
+        String.raw`Each of $P$, $Q$ and $O$ is equally far from $A$, $B$ and $C$. Where can such points lie?`,
+        String.raw`Measure the dihedral angle at the midpoint of $AB$.`
+      ],
       answer: "450", prompt: "Enter d.",
       solution: String.raw`$P$ and $Q$ are equidistant from $A$, $B$, $C$, so both are on the axis of the triangle through its center $Z$: $P$ at height $p$ above, $Q$ at depth $q$ below. $O$ is also on the axis, and $OP=OQ$ puts it at height $\frac{p-q}2$, with $d=\frac{p+q}2$. Then $OA^2=ZA^2+\left(\frac{p-q}2\right)^2=d^2$ gives $ZA^2=pq$. With $ZA=200\sqrt3$ and $m=ZM=100\sqrt3$ for the midpoint $M$ of $AB$, $pq=4m^2$.
 
@@ -823,11 +846,17 @@ so $p+q=3\sqrt3\,m=900$ and $d=450$.`
     },
     "ch-aime02": {
       kind: "practice", slug: "2002-aime-i-11",
+      hints: [
+        String.raw`Reflect the cube instead of the beam, as a billiard path was straightened in Chapter G2.12.`
+      ],
       answer: "230", prompt: "Enter m + n.",
       solution: String.raw`Put $B$ at the origin with the face $BCFG$ in the plane $x=0$, $C$ along the $y$-axis and $G$ along the $z$-axis, and $A=(12,0,0)$. Then $P=(0,7,5)$: $7$ from line $BG$ and $5$ from line $BC$. The beam's direction is $(-12,7,5)$. Reflecting the cube in its faces instead of the beam (Chapter G2.12, now in space) turns the path into a straight line through a grid of copies of the cube, whose vertices are the points with all coordinates multiples of $12$. The line from $A$ in direction $(-12,7,5)$ first reaches such a point after $12$ steps of that vector, when the coordinates have changed by $(-144,84,60)$. The length is $12\sqrt{144+49+25}=12\sqrt{218}$, and $m+n=230$.`
     },
     "ch-aime06": {
       kind: "practice", slug: "2006-aime-i-14",
+      hints: [
+        String.raw`Keep the tripod fixed and move the floor: which plane is the new floor?`
+      ],
       answer: "183", prompt: "Enter the floor value.",
       solution: String.raw`__The unbroken tripod.__ With the top at $T=(0,0,4)$ and legs of length $5$, the feet are $3$ from the axis: $F_1=(3,0,0)$, $F_2=\left(-\frac32,\frac{3\sqrt3}2,0\right)$, $F_3=\left(-\frac32,-\frac{3\sqrt3}2,0\right)$.
 

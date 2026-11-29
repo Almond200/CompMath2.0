@@ -94,6 +94,98 @@ for k in range(1, 10):
 f.curve(sample(lambda s: (math.cos(s) ** 3, math.sin(s) ** 3), 0, math.pi / 2), "key")
 keep(f)
 
+# ---- Example figures added in the Geometry II review (batch 6, owner 2026-11-29) ----
+def S(p_, k): return (p_[0] * k, p_[1] * k)
+
+# Own Example: crossing paths without a collision
+k = 0.5; Ap = lambda t: (t, 2 * t); Bp = lambda t: (6 - t, t + 1); X_ = (7 / 3, 14 / 3)
+assert close(dist(Ap(7 / 3), X_), 0) and close(dist(Bp(11 / 3), X_), 0)
+f = Fig("paths", "The path of A along y equals 2x and the path of B along x plus y equals 7, crossing at X; at the time A reaches X, B is still on its way",
+        "The paths cross at $X=\\left(\\frac73,\\frac{14}3\\right)$. At $t=\\frac73$, when $A$ is at $X$, $B$ is still at $\\left(\\frac{11}3,\\frac{10}3\\right)$; it reaches $X$ only at $t=\\frac{11}3$.",
+        (-0.98, 3.98, -0.98, 4.78), width=280)
+f.seg(S(Ap(0), k), S(Ap(3.8), k), "given"); f.seg(S(Bp(0), k), S(Bp(5.6), k), "given")
+f.arrow(S(Ap(1.0), k), S(Ap(1.6), k), "key"); f.arrow(S(Bp(1.0), k), S(Bp(1.6), k), "key2")
+f.point(S(X_, k), "X", at=180); f.point(S(Bp(7 / 3), k), "B", at=0); f.point(S(Ap(0), k), "A₀", at=-90); f.point(S(Bp(0), k), "B₀", at=-90)
+keep(f)
+
+# 2022 UMD HSMC 11: the point (cos x, sin x) on the line X + Y = 0.1
+k = 1.6; d0 = 0.1 / math.sqrt(2); assert d0 < 1
+u = (1 / math.sqrt(2), 1 / math.sqrt(2)); v = (-u[1], u[0]); h = math.sqrt(1 - d0 * d0)
+Q1, Q2 = add(mul(u, d0), mul(v, h)), add(mul(u, d0), mul(v, -h))
+for q in (Q1, Q2): assert close(q[0] + q[1], 0.1) and close(q[0] ** 2 + q[1] ** 2, 1)
+f = Fig("umd22", "The unit circle of points cos x, sin x, and the line X plus Y equals 0.1, which cuts it in two points",
+        "As $x$ runs over $[0,2\\pi)$, $(\\cos x,\\sin x)$ goes once around the unit circle. The line $X+Y=0.1$ is $\\frac{0.1}{\\sqrt2}$ from the center, inside the circle, so it meets it twice.",
+        (-3.02, 3.02, -3.02, 3.02), width=240)
+f.seg(S((-1.25, 0), k), S((1.25, 0), k), "aux"); f.seg(S((0, -1.25), k), S((0, 1.25), k), "aux")
+f.circle((0, 0), k, "given"); f.seg(S(add(Q1, mul(v, 0.25)), k), S(add(Q2, mul(v, -0.25)), k), "key")
+f.dot(S(Q1, k)); f.dot(S(Q2, k))
+keep(f)
+
+# Own Example: the cusp of x = t^2, y = t^3
+k = 1.4; pts = sample(lambda t: (t * t, t ** 3), -1.25, 1.25, 200)
+for x, y in pts: assert close(y * y, x ** 3, 1e-9)
+f = Fig("cusp", "The curve x equals t squared, y equals t cubed: two halves meeting at the origin in a cusp, both arriving tangent to the x-axis",
+        "$x=t^2$, $y=t^3$ traces $y^2=x^3$ once, from below to above. Both halves arrive at the origin flat along the $x$-axis: a cusp.",
+        (-1.59, 3.76, -4.11, 4.11), width=240)
+f.seg(S((-0.2, 0), k), S((1.75, 0), k), "aux"); f.seg(S((0, -2.0), k), S((0, 2.0), k), "aux")
+f.curve([S(q, k) for q in pts], "key")
+f.arrow(S((1.0, -1.0), k), S((0.81, -0.729), k), "key"); f.arrow(S((0.81, 0.729), k), S((1.0, 1.0), k), "key")
+keep(f)
+
+# Own Example: x = t + 1/t, y = t - 1/t for t > 0 traces only the right branch
+k = 0.45; pts = sample(lambda t: (t + 1 / t, t - 1 / t), 0.24, 4.2, 240)
+for x, y in pts: assert close(x * x - y * y, 4) and x >= 2
+f = Fig("hyp2", "The hyperbola x squared minus y squared equals 4 with its asymptotes; the right branch, traced from bottom to top as t increases, and the left branch, not reached for t greater than 0, dashed",
+        "For $t>0$ the point stays on the right branch of $x^2-y^2=4$ (heavy), moving up as $t$ grows; the left branch (dashed) needs $t<0$.",
+        (-3.02, 3.02, -3.00, 3.00), width=300)
+f.seg(S((-4.4, -4.4), k), S((4.4, 4.4), k), "aux"); f.seg(S((-4.4, 4.4), k), S((4.4, -4.4), k), "aux")
+f.curve([S(q, k) for q in pts], "key"); f.curve([S((-x, y), k) for x, y in pts], "aux")
+f.arrow(S((2.0, -0.4), k), S((2.04, 0.0), k), "key")
+f.point(S((2.0, 0.0), k), "", at=0); f.tag(S((2.0, 0.0), k), "t = 1", at=0)
+keep(f)
+
+# 1997 AIME 7: the car and the storm at the moment of closest approach (t = 198)
+k = 0.016; car = lambda t: (2 * t / 3, 0.0); storm = lambda t: (t / 2, 110 - t / 2)
+assert close(dist(car(198), storm(198)), math.sqrt(33 ** 2 + 11 ** 2)) and dist(car(198), storm(198)) < 51
+f = Fig("aime97", "The car moving east along the x-axis and the storm's center moving southeast from 0, 110; the storm circle of radius 51 at the time of closest approach, with the car inside it",
+        "At the midpoint time $t=198$ the storm's center is at $(99,11)$ and the car at $(132,0)$, inside the circle of radius $51$ (heavy). The car is inside from $t_1$ to $t_2$, symmetric about this moment.",
+        (-1.12, 4.48, -1.60, 2.72), width=320)
+f.seg(S((-10, 0), k), S((220, 0), k), "given"); f.seg(S(storm(0), k), S(storm(200), k), "aux")
+f.circle(S(storm(198), k), 51 * k, "key"); f.seg(S(storm(198), k), S(car(198), k), "key2")
+f.arrow(S((150, 0), k), S((180, 0), k), "given"); f.arrow(S(storm(20), k), S(storm(50), k), "aux")
+f.point(S(storm(198), k), "", at=0); f.point(S(car(198), k), "", at=0); f.point(S((0, 0), k), "", at=0)
+keep(f)
+
+# Own Example: the billiard path in the 4 x 3 box, unfolded into a straight line through reflected copies
+k = 0.22
+def fold(t, L): t = t % (2 * L); return t if t <= L else 2 * L - t
+real = [(fold(t, 4), fold(t, 3)) for t in [12 * i / 600 for i in range(601)]]
+assert close(real[-1][0], 4) and close(real[-1][1], 0)
+f = Fig("billiard", "Copies of the 4 by 3 box tiling the plane by reflection; the straight line from the corner 0, 0 to 12, 12 crosses five tile edges; in the original box, the bouncing path",
+        "Reflected copies of the box (dashed) turn the bouncing path into the straight segment from $(0,0)$ to $(12,12)$ (heavy), which crosses $5$ tile edges before reaching a corner. Folded back into the box, it is the bouncing path (second colour).",
+        (-0.78, 3.42, -0.78, 3.42), width=300)
+for x in (0, 4, 8, 12): f.seg(S((x, 0), k), S((x, 12), k), "aux")
+for y in (0, 3, 6, 9, 12): f.seg(S((0, y), k), S((12, y), k), "aux")
+for a_, b_ in (((0, 0), (4, 0)), ((4, 0), (4, 3)), ((4, 3), (0, 3)), ((0, 3), (0, 0))): f.seg(S(a_, k), S(b_, k), "given")
+f.seg(S((0, 0), k), S((12, 12), k), "key")
+segs = []
+f.curve([S(q, k) for q in real], "key2")
+f.point(S((0, 0), k), "", at=0); f.point(S((12, 12), k), "", at=0)
+keep(f)
+
+# 1954 AHSME 39: midpoints of segments from P to a circle lie on a circle half as large
+k = 0.7; r = 1.5; P_ = (3.4, 0.8); c2 = mul(P_, .5)
+for t in [i * 2 * math.pi / 12 for i in range(12)]:
+    X_ = (r * math.cos(t), r * math.sin(t)); assert close(dist(mul(add(P_, X_), .5), c2), r / 2)
+X0 = (r * math.cos(2.2), r * math.sin(2.2)); M0 = mul(add(P_, X0), .5)
+f = Fig("ahsme54", "A circle with center O, a fixed point P outside it, a point X of the circle and the midpoint M of PX; the midpoints form a circle of half the radius centered at the midpoint of PO",
+        "The map $X\\mapsto\\frac{P+X}2$ halves distances from $P$, so the midpoints $M$ fill the circle (heavy) of half the radius about the midpoint of $PO$.",
+        (-1.97, 3.30, -1.97, 1.97), width=320)
+f.circle((0, 0), r * k, "given"); f.circle(S(c2, k), r / 2 * k, "key")
+f.seg(S(P_, k), S(X0, k), "key2"); f.seg(S(P_, k), (0, 0), "aux")
+for Y_, n_, at in (((0, 0), "O", 250), (P_, "P", 0), (X0, "X", 120), (M0, "M", 90)): f.point(S(Y_, k), n_, at=at)
+keep(f)
+
 js = ("// Generated by tools/curriculum/figures/g2_10.py from exact coordinates; do not edit by hand.\n"
       "window.MATH_CURRICULUM_FIGURES = window.MATH_CURRICULUM_FIGURES || {};\n"
       f"window.MATH_CURRICULUM_FIGURES[\"{KEY}\"] = {json.dumps(FIGS, ensure_ascii=False, indent=1)};\n")

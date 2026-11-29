@@ -151,6 +151,34 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
   if (c.wrong.join() !== "A") fail("double-clicking a new choice did not choose it: " + JSON.stringify(c));
   await pg.focus('[data-cp-pick="ch-rotate"][data-choice="A"]'); await pg.keyboard.press("Delete"); await pg.waitForTimeout(200); c = await cstate("ch-rotate");
   if (c.wrong.length) fail("Delete on the chosen answer did not clear it");
+  // Hints (AUTHORING-STANDARD §14): one "Hint" line per hint, between the statement and the answer box. Clicking a
+  // line shows its hint with "Hint" in italics; clicking again hides it and restores the plain word. Each line is
+  // independent, the open state survives a reload, and another problem's hints stay closed.
+  if (SHELF.written.includes("geometry-2/G2.14")) {
+    await go("#/preview/geometry-2/g2.14/challenge");
+    const hs = () => pg.evaluate(() => { const box = document.getElementById("cp-ch-aime16");
+      const lines = [...box.querySelectorAll(".cp-hint")], input = box.querySelector("[data-cp-input]");
+      return { n: lines.length, words: lines.map(l => l.querySelector(".cp-hint-btn").textContent),
+        open: lines.map(l => !l.querySelector(".cp-hint-t").hidden),
+        italic: lines.map(l => getComputedStyle(l.querySelector(".cp-hint-btn")).fontStyle === "italic"),
+        before: !!(lines[0] && input && (lines[0].compareDocumentPosition(input) & Node.DOCUMENT_POSITION_FOLLOWING)),
+        other: [...document.querySelectorAll("#cp-ch-aime06 .cp-hint-t")].filter(t => !t.hidden).length }; });
+    let h = await hs();
+    if (h.n !== 2 || h.words.join() !== "Hint,Hint" || h.open.some(Boolean) || h.italic.some(Boolean) || !h.before) fail("a problem with two hints does not show two closed Hint lines above its answer box: " + JSON.stringify(h));
+    await pg.click('[data-cp-hint="ch-aime16"][data-k="1"]'); await pg.waitForTimeout(150); h = await hs();
+    if (h.open.join() !== "false,true" || h.italic.join() !== "false,true") fail("the second hint did not open on its own, italic: " + JSON.stringify(h));
+    await pg.click('[data-cp-hint="ch-aime16"][data-k="0"]'); await pg.waitForTimeout(150); h = await hs();
+    if (h.open.join() !== "true,true") fail("the first hint did not open: " + JSON.stringify(h));
+    await pg.click('[data-cp-hint="ch-aime16"][data-k="1"]'); await pg.waitForTimeout(150); h = await hs();
+    if (h.open.join() !== "true,false" || h.italic.join() !== "true,false") fail("clicking Hint again did not hide the hint and restore the plain word: " + JSON.stringify(h));
+    if (h.other !== 0) fail("opening one problem's hints opened another's");
+    await go("#/preview/geometry-2/g2.14/challenge"); h = await hs();
+    if (h.open.join() !== "true,false") fail("the open hints were not kept across reload: " + JSON.stringify(h));
+    const katexErr = await pg.evaluate(() => document.querySelectorAll("#cp-ch-aime16 .cp-hint .katex-error").length);
+    if (katexErr) fail("a hint's math did not render");
+    await pg.click('[data-cp-hint="ch-aime16"][data-k="0"]');
+    await go("#/preview/geometry-2/g2.2/2");
+  }
   // A proof problem: Show Solution waits for a written attempt, and the text survives a reload.
   if (SHELF.written.includes("geometry-2/G2.3")) {
     await go("#/preview/geometry-2/g2.3/3");

@@ -272,11 +272,13 @@ The parametrization $x=s$, $y=2s^2-1$ traces the whole parabola, once, left to r
       kind: "example",
       title: "Crossing paths without a collision",
       problem: String.raw`Two particles move with $A(t)=(t,\,2t)$ and $B(t)=(6-t,\,t+1)$. Do their paths cross? Do the particles collide?`,
-      solution: String.raw`The paths are lines: $A$ moves on $y=2x$, and $B$ on the line through $(6,1)$ with direction $(-1,1)$, which is $x+y=7$. They cross where $2x=7-x$, at $\left(\frac73,\frac{14}3\right)$.
+      solution: String.raw`The paths are lines: $A$ moves on $y=2x$, and $B$ on the line through $(6,1)$ with direction $(-1,1)$, which is $x+y=7$. They cross where $2x=7-x$, at $\left(\frac73,\frac{14}3\right)$ ({{ref:fig:paths}}).
 
 A collision needs one time $t$ with $A(t)=B(t)$: $t=6-t$ and $2t=t+1$, that is, $t=3$ and $t=1$ at once, impossible. To see the mismatch directly: $A$ is at the crossing at $t=\frac73$ and $B$ at $t=6-\frac73=\frac{11}3$. $A$ arrives first and has gone by the time $B$ comes.
 
-The two questions use the parameter differently. For the paths, each particle may use its own value of the parameter ($t$ for $A$, $s$ for $B$); for a collision the two values must be equal. A system with separate parameters has a solution whenever two non-parallel lines are involved; with a single parameter, almost never.`
+The two questions use the parameter differently. For the paths, each particle may use its own value of the parameter ($t$ for $A$, $s$ for $B$); for a collision the two values must be equal. A system with separate parameters has a solution whenever two non-parallel lines are involved; with a single parameter, almost never.
+
+{{fig:paths}}`
     },
     "ex-smt13": {
       kind: "example", slug: "2013-smt-general-14",
@@ -311,9 +313,11 @@ Writing both motions as parametrized points, Rob at $(0,5)+\frac{2t}{\sqrt5}(1,2
     "ex-umd22": {
       kind: "example", slug: "2022-umd-hsmc-part-i-11",
       title: "An equation as a line meeting a circle",
-      solution: String.raw`Put $X=\cos x$ and $Y=\sin x$: as $x$ runs over $[0,2\pi)$ the point $(X,Y)$ goes once around the unit circle. The equation asks for the points of the circle on the line $X+Y=0.1$. That line is at distance $\frac{0.1}{\sqrt2}<1$ from the origin, so it cuts the circle in two points, and there are $2$ solutions, choice (C).
+      solution: String.raw`Put $X=\cos x$ and $Y=\sin x$: as $x$ runs over $[0,2\pi)$ the point $(X,Y)$ goes once around the unit circle. The equation asks for the points of the circle on the line $X+Y=0.1$. That line is at distance $\frac{0.1}{\sqrt2}<1$ from the origin, so it cuts the circle in two points ({{ref:fig:umd22}}), and there are $2$ solutions, choice (C).
 
-The same conclusion by the auxiliary angle: $\sin x+\cos x=\sqrt2\cos\left(x-\frac\pi4\right)=0.1$, and a cosine takes a value strictly between $-1$ and $1$ twice per period. The line picture explains why: the count is about the distance from a line to the origin, compared with the radius.`
+The same conclusion by the auxiliary angle: $\sin x+\cos x=\sqrt2\cos\left(x-\frac\pi4\right)=0.1$, and a cosine takes a value strictly between $-1$ and $1$ twice per period. The line picture explains why: the count is about the distance from a line to the origin, compared with the radius.
+
+{{fig:umd22}}`
     },
     "ex-lehigh15": {
       kind: "example", slug: "2015-lehigh-math-contest-33",
@@ -346,9 +350,11 @@ The parametrization by $\theta$ did two jobs: it turned the time into an angle, 
       problem: String.raw`Describe the curve $x=t^2$, $y=t^3$: its equation, which points are reached, and how it is travelled.`,
       solution: String.raw`Eliminating, $y^2=x^3$. Every point of this graph has $x\ge0$, and every point with $x\ge0$ on it is reached exactly once: from $(x,y)$, take $t=y^{1/3}$, which gives $t^2=y^{2/3}=x$ because $y^2=x^3$.
 
-For $t<0$ the point is below the $x$-axis, and as $t$ increases toward $0$ it moves up toward the origin; for $t>0$ it moves away above the axis. Near the origin $y$ is much smaller than $x$ (as $|y|=x^{3/2}$), so both halves arrive flat along the $x$-axis, and the curve has a cusp there.
+For $t<0$ the point is below the $x$-axis, and as $t$ increases toward $0$ it moves up toward the origin; for $t>0$ it moves away above the axis. Near the origin $y$ is much smaller than $x$ (as $|y|=x^{3/2}$), so both halves arrive flat along the $x$-axis, and the curve has a cusp there ({{ref:fig:cusp}}).
 
-Unlike the arc of the parabola in {{ref:ex-cos2t}}, nothing here is traced twice, so the equation $y^2=x^3$ and the restriction $x\ge0$ (which the equation already forces) describe the curve completely.`
+Unlike the arc of the parabola in {{ref:ex-cos2t}}, nothing here is traced twice, so the equation $y^2=x^3$ and the restriction $x\ge0$ (which the equation already forces) describe the curve completely.
+
+{{fig:cusp}}`
     },
     "c-rational": {
       kind: "checkpoint",
@@ -360,7 +366,9 @@ Unlike the arc of the parabola in {{ref:ex-cos2t}}, nothing here is traced twice
       kind: "example",
       title: "One branch of a hyperbola",
       problem: String.raw`Describe the curve $x=t+\frac1t$, $y=t-\frac1t$ for $t>0$.`,
-      solution: String.raw`The square of a sum minus the square of a difference eliminates $t$: $x^2-y^2=\left(t+\frac1t\right)^2-\left(t-\frac1t\right)^2=4$. So the curve lies on the hyperbola $\frac{x^2}4-\frac{y^2}4=1$, which has two branches. By AM–GM, $x=t+\frac1t\ge2$ for $t>0$, so only the right branch is reached. As $t$ grows from $0$ to $\infty$, $y=t-\frac1t$ increases from $-\infty$ to $\infty$, so the right branch is traced once, from bottom to top. Allowing $t<0$ as well would add the left branch.`
+      solution: String.raw`The square of a sum minus the square of a difference eliminates $t$: $x^2-y^2=\left(t+\frac1t\right)^2-\left(t-\frac1t\right)^2=4$. So the curve lies on the hyperbola $\frac{x^2}4-\frac{y^2}4=1$, which has two branches. By AM–GM, $x=t+\frac1t\ge2$ for $t>0$, so only the right branch is reached. As $t$ grows from $0$ to $\infty$, $y=t-\frac1t$ increases from $-\infty$ to $\infty$, so the right branch is traced once, from bottom to top ({{ref:fig:hyp2}}). Allowing $t<0$ as well would add the left branch.
+
+{{fig:hyp2}}`
     },
     "p-missed": {
       kind: "practice",
@@ -385,9 +393,11 @@ Unlike the arc of the parabola in {{ref:ex-cos2t}}, nothing here is traced twice
       title: "In the storm's frame",
       solution: String.raw`Put the car at the origin at $t=0$ with east as the positive $x$-axis. The car is at $\left(\frac23t,0\right)$, and the storm's center, moving southeast at $\frac{\sqrt2}2$ mile per minute, at $\left(\frac t2,\,110-\frac t2\right)$. The car is inside the storm when its distance to the center is at most $51$:
 $$\left(\frac23t-\frac t2\right)^2+\left(110-\frac t2\right)^2\le51^2.$$
-The left side is a quadratic in $t$, $\frac{10}{36}t^2-110t+110^2$, and $t_1$, $t_2$ are the roots of $\frac{10}{36}t^2-110t+110^2-51^2=0$. Their average is $-\frac{-110}{2\cdot\frac{10}{36}}=198$.
+The left side is a quadratic in $t$, $\frac{10}{36}t^2-110t+110^2$, and $t_1$, $t_2$ are the roots of $\frac{10}{36}t^2-110t+110^2-51^2=0$. Their average, the moment of closest approach ({{ref:fig:aime97}}), is $-\frac{-110}{2\cdot\frac{10}{36}}=198$.
 
-The roots were never needed: the midpoint of the two times is the vertex of the quadratic, the moment of closest approach, and Vieta gives it from two coefficients. Seen from the car, the storm's center moves with the constant velocity $\left(-\frac16,-\frac12\right)$, and $198$ is the time at which it passes closest.`
+The roots were never needed: the midpoint of the two times is the vertex of the quadratic, the moment of closest approach, and Vieta gives it from two coefficients. Seen from the car, the storm's center moves with the constant velocity $\left(-\frac16,-\frac12\right)$, and $198$ is the time at which it passes closest.
+
+{{fig:aime97}}`
     },
     "ex-billiard": {
       kind: "example",
@@ -397,7 +407,9 @@ The roots were never needed: the midpoint of the two times is the vertex of the 
 
 Before then $x$ reaches a wall at $t=4$ and $t=8$, and $y$ at $t=3$, $6$ and $9$; these five times are different, so the ball bounces $5$ times.
 
-The same count has a picture. Instead of bouncing the ball, reflect the box: tile the plane with copies of it, each the mirror image of its neighbours. In the tiled plane the ball moves on the straight line $(t,t)$, and a bounce becomes a crossing of a tile edge. The segment from $(0,0)$ to $(12,12)$ crosses the vertical lines $x=4$, $8$ and the horizontal lines $y=3$, $6$, $9$, and first reaches a tile corner at $(12,12)$. Unfolding a path by reflection returns in Chapter G2.12.`
+The same count has a picture. Instead of bouncing the ball, reflect the box: tile the plane with copies of it, each the mirror image of its neighbours. In the tiled plane ({{ref:fig:billiard}}) the ball moves on the straight line $(t,t)$, and a bounce becomes a crossing of a tile edge. The segment from $(0,0)$ to $(12,12)$ crosses the vertical lines $x=4$, $8$ and the horizontal lines $y=3$, $6$, $9$, and first reaches a tile corner at $(12,12)$. Unfolding a path by reflection returns in Chapter G2.12.
+
+{{fig:billiard}}`
     },
     "p-bounce": {
       kind: "practice",
@@ -410,9 +422,11 @@ The same count has a picture. Instead of bouncing the ball, reflect the box: til
       title: "The locus of a midpoint",
       solution: String.raw`Parametrize the moving end: with $O$ at the origin, a point of the circle is $X=(r\cos t,r\sin t)$, and the fixed point is $P$. The midpoint is
 $$M=\frac{P+X}2=\frac P2+\left(\tfrac r2\cos t,\,\tfrac r2\sin t\right),$$
-a point moving on the circle of radius $\frac r2$ about $\frac P2$, the midpoint of $PO$. Choice (E).
+a point moving on the circle of radius $\frac r2$ about $\frac P2$, the midpoint of $PO$ ({{ref:fig:ahsme54}}). Choice (E).
 
-Geometrically, the map $X\mapsto\frac{P+X}2$ halves every distance from $P$ (a dilation, Chapter G2.12), so it takes the circle to a circle half as large, centered at the image of $O$. Whether $P$ is outside the circle plays no role.`
+Geometrically, the map $X\mapsto\frac{P+X}2$ halves every distance from $P$ (a dilation, Chapter G2.12), so it takes the circle to a circle half as large, centered at the image of $O$. Whether $P$ is outside the circle plays no role.
+
+{{fig:ahsme54}}`
     },
     "p-close": {
       kind: "practice",
@@ -436,7 +450,7 @@ Geometrically, the map $X\mapsto\frac{P+X}2$ halves every distance from $P$ (a d
       problem: String.raw`The lines $\frac xa+\frac y{1-a}=1$, $0<a<1$, cover a region of the first quadrant. Find its boundary, and decide how many of the lines pass through $\left(\frac1{16},\frac1{16}\right)$ and through $\left(\frac14,\frac14\right)$.`,
       solution: String.raw`A point $(x,y)$ is on the line with parameter $a$ when $a^2+(y-x-1)a+x=0$. For $\left(\frac1{16},\frac1{16}\right)$ this is $a^2-a+\frac1{16}=0$, with roots $\frac{2\pm\sqrt3}4$, both in $(0,1)$: two lines. For $\left(\frac14,\frac14\right)$ it is $a^2-a+\frac14=\left(a-\frac12\right)^2=0$: one line, $a=\frac12$, and the point is on the edge.
 
-The edge in general is where the quadratic has a double root, $(1+x-y)^2=4x$. With $x$, $y$ positive and $x+y<1$ this says $1+x-y=2\sqrt x$, that is, $y=\left(1-\sqrt x\right)^2$, or $\sqrt x+\sqrt y=1$. Points below this curve (with both roots in $(0,1)$) are covered twice; points above it are not covered at all. The curve itself, an arc of a parabola, touches each line once: the line $a$ touches it at $\left(a^2,(1-a)^2\right)$.`
+The edge in general is where the quadratic has a double root, $(1+x-y)^2=4x$. With $x$, $y$ positive and $x+y<1$ this says $1+x-y=2\sqrt x$, that is, $y=\left(1-\sqrt x\right)^2$, or $\sqrt x+\sqrt y=1$. Points below this curve (with both roots in $(0,1)$) are covered twice; points above it are not covered at all. The curve itself, an arc of a parabola, touches each line once ({{ref:fig:envelope}}): the line $a$ touches it at $\left(a^2,(1-a)^2\right)$.`
     },
     "c-env": {
       kind: "checkpoint",
