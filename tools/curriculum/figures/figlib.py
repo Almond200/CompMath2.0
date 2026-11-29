@@ -90,6 +90,18 @@ class Fig:
         (x1, y1), (x2, y2) = self.X(a), self.X(b)
         self.parts.append(f'<path d="M{self.f(x1)} {self.f(y1)}L{self.f(x2)} {self.f(y2)}" fill="none" {self.STYLE[role]}/>')
         self.segs.append(((x1, y1), (x2, y2)))
+    def arrow(self, a, b, role="given", head=11):
+        """A vector from a to b: the segment and an open arrowhead at b (two strokes, so it takes the
+        role's colour without a fill). Labels avoid both strokes."""
+        self.seg(a, b, role)
+        (x1, y1), (x2, y2) = self.X(a), self.X(b)
+        L = math.hypot(x2 - x1, y2 - y1); ux, uy = (x2 - x1) / L, (y2 - y1) / L
+        style = self.STYLE[role].replace(' stroke-dasharray="6 4"', "")
+        for sg in (1, -1):
+            hx = x2 - head * (ux * math.cos(0.45) - sg * uy * math.sin(0.45))
+            hy = y2 - head * (uy * math.cos(0.45) + sg * ux * math.sin(0.45))
+            self.parts.append(f'<path d="M{self.f(x2)} {self.f(y2)}L{self.f(hx)} {self.f(hy)}" fill="none" stroke-linecap="round" {style}/>')
+            self.segs.append(((x2, y2), (hx, hy)))
     def curve(self, pts, role="given"):
         """A polyline through the points (a function graph sampled finely); labels avoid it like segments."""
         xs = [self.X(p) for p in pts]
@@ -154,6 +166,10 @@ class Fig:
         """A label for a point that is already drawn (no dot)."""
         pref = math.radians(at) if at is not None else (math.atan2(*reversed(unit(sub(p, toward)))) if toward is not None else math.pi / 2)
         self.pending.append(("point", (p, pref), text, POINT_SIZE, True))
+    def vec(self, a, b, text, side=1):
+        """Label the vector drawn from a to b at its middle, in bold upright letters, as the text writes
+        vectors ($\\mathbf u$)."""
+        self.pending.append(("length", (a, b, side), text, POINT_SIZE - 2, "bold"))
     def length(self, a, b, text, side=1, italic=False):
         """Label the segment ab at its middle, preferring the side `side` (+1 left of a->b)."""
         self.pending.append(("length", (a, b, side), text, LENGTH_SIZE, italic))
@@ -216,7 +232,7 @@ class Fig:
             b = self._place(kind, geo, text, size)
             self.boxes.append(b)
             cx = (b[0] + b[2]) / 2; base = b[3] - size * 0.2
-            style = ' font-style="italic"' if italic else ''
+            style = ' font-weight="700"' if italic == "bold" else ' font-style="italic"' if italic else ''
             lab.append(f'<text x="{self.f(cx)}" y="{self.f(base)}" font-size="{size}"{style} text-anchor="middle">{text}</text>')
         # Trim the canvas to what is drawn (owner, 2026-11-28): a hand-set box can leave empty bands,
         # which show as gaps above or below the figure. The drawing's own extent (segments, circles,
