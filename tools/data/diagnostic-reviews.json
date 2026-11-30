@@ -492,5 +492,53 @@
       "elo": 2000,
       "reason": "2300 to 2000. The 2000-rated 2018 AMC 10B #16 anchor hinges on one structural identity. Here the supplied decomposition of 1538 points directly to the product-of-two-sums-of-squares identity for 10·1538. The promised count makes it sufficient to exhibit four distinct coordinates."
     }
+  },
+  "2021-bmt-discrete-math-6": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "If p^e exactly divides n, its factor in the divisor count of n^n is en+1. Thus n divides 324=2²·3⁴. For two prime factors, (n+1)²≤325 gives only 6 and 12; 12 works. For prime powers ne=324 gives 81 alone. Their sum is 93.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2021/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2080,
+      "elo": 2100,
+      "reason": "2080 to 2100. As in the 2000-rated 2018 AMC 10B #16 anchor, taking a congruence removes most candidates. The divisor count is 1 modulo n, leaving only primes 2 and 3. A size bound and the prime-power cases finish the enumeration."
+    }
+  },
+  "2020-pumac-division-a-number-theory-4": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The official positive-divisor interpretation forces f=4: for a least distinguishing p^k the common valuation at p is k−1. Earlier divisor 3 must agree for the pair. In each of the two required residue classes modulo 4, 8 of 25 numbers are divisible by 3. Both orders give 2(8²+17²)=706. With signed divisors the least is −max(x,y), giving 1546 pairs with gcd 2; both prompts clarify positive and both notes document this distinction.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_A_2020.pdf",
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_B_2020.pdf",
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_A_2020_Solutions.pdf",
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_B_2020_Solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Keep 2200 on both papers. As in the 2000-rated 2018 PUMaC B Number Theory #2 anchor, a congruence simplifies the count. Here the solver first proves the least distinguishing positive divisor is a prime power and then checks divisibility by 3 before counting the parity classes."
+    }
+  },
+  "2021-smt-algebra-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A point rotated to (5,0) has radius 5 beforehand, so x⁴+x²=25. The positive root of t²+t−25=0 is t=(√101−1)/2. The first-quadrant point needs the smaller absolute turn and its slope is x=√t. The official answer matches.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2021/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 1850,
+      "reason": "2400 to 1850. The 1600-rated 2018 PUMaC B Geometry #2 anchor uses a right triangle once the section is drawn. Here recognizing that rotation preserves distance produces the circle of radius 5. Intersecting it with the parabola leaves a quadratic, and the nearer direction gives the tangent directly."
+    }
   }
 }

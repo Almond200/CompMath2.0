@@ -1,5 +1,135 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2021-bmt-discrete-math-6": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Every prime exponent in nⁿ is a multiple of n. Each factor in its divisor count is therefore one more than a multiple of n.",
+    "check": "Check the prime-power and two-prime cases separately, then substitute each survivor in the divisor-count formula.",
+    "diagnostic": {
+      "question": "Which step in finding all self-powers with 325 divisors needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Writing the divisor count for a self-power",
+          "task": "Factor 12 as 2²·3. Write the exponents in 12¹² and count the choices of exponent for each prime in a divisor.",
+          "card": "number-of-divisors"
+        },
+        "starting": {
+          "label": "Finding a restriction on n before trying candidates",
+          "task": "Reduce each factor ne+1 modulo n. What must n divide if their product equals 325?"
+        },
+        "recognition": {
+          "label": "Restricting the case with two different primes",
+          "task": "If two primes divide n, compare each of their divisor-count factors with n+1. How large can a multiple of 6 be under the resulting bound?"
+        },
+        "carelessness": {
+          "label": "Using n instead of ne as the exponent",
+          "task": "For n=81 write 81⁸¹ as one power of 3. Count the allowed exponents of 3 in a divisor, including zero.",
+          "card": "exponent-tracking"
+        },
+        "timing": {
+          "label": "Trying all divisors of 324 separately",
+          "task": "Group the divisors into powers of two, powers of three and multiples of six. Which group has a sharper bound from the number of factors?"
+        },
+        "connect": {
+          "label": "Proving the prime-power case is exhausted",
+          "task": "Compare e·3ᵉ at e=3 and e=4 and explain why it strictly increases. Apply the separate bound on powers of two from n dividing 324."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Factor 325 and assign its factors to primes in n. Check that every proposed assignment reproduces both n and its exponents."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pumac-division-a-number-theory-4": {
+    "practiceCard": "p-adic-valuation",
+    "insight": "A composite with two different prime factors cannot be the first distinguishing divisor. One of its prime-power factors would already distinguish the numbers.",
+    "check": "After forcing f=4, check every smaller positive divisor before multiplying the class counts.",
+    "diagnostic": {
+      "question": "Where did the least distinguishing divisor count become difficult?",
+      "choices": {
+        "concept": {
+          "label": "Seeing why the smallest distinguishing divisor is a prime power",
+          "task": "Choose d=12 and a number divisible by 12. If a second number lacks 12, can it contain both 4 and 3? Apply the same reasoning to the full prime powers in any d."
+        },
+        "starting": {
+          "label": "Translating the gcd into prime exponents",
+          "task": "If pᵏ is the first divisor on which x and y differ, compare their divisibility by pᵏ⁻¹. Which exponent of p occurs in their gcd?",
+          "card": "p-adic-valuation"
+        },
+        "recognition": {
+          "label": "Ruling out an earlier difference at 3",
+          "task": "Compare (4,6) and (4,10). Although each pair differs at divisor 4, what is the first distinguishing divisor in each case?"
+        },
+        "carelessness": {
+          "label": "Counting ordered pairs only once",
+          "task": "Choose a multiple of four and a number congruent to two modulo four with matching divisibility by three. Swap them and check the original conditions."
+        },
+        "timing": {
+          "label": "Testing thousands of pairs individually",
+          "task": "Make two rows for residues 0 and 2 modulo 4. Split each row by divisibility by 3 and fill the four counts up to 100.",
+          "card": "casework-method"
+        },
+        "connect": {
+          "label": "Showing that the counted pairs all work",
+          "task": "Pick one number from each row with the same divisibility by 3. Check the divisors 1, 2, 3 and 4 in order, then compute the gcd with 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your count after replacing the upper bound 100 by 12. List the qualifying pairs in each divisibility-by-3 group and compare with your formula."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-smt-algebra-5": {
+    "practiceCard": "circle-equation",
+    "insight": "A rotation can change the direction of a point but preserves its distance from the origin. Find the two points at radius five first.",
+    "check": "Choose the point requiring the smaller turn before taking the height-to-run ratio.",
+    "diagnostic": {
+      "question": "Which step in finding the parabola’s smallest rotation needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding the locus of points that can reach (5,0)",
+          "task": "Rotate (5,0) about the origin through several trial angles. Which equation do all the possible starting points satisfy?",
+          "card": "circle-equation"
+        },
+        "starting": {
+          "label": "Combining the two coordinate equations",
+          "task": "Write a general point on the original parabola. Substitute its two coordinates in the squared-distance formula.",
+          "card": "distance-midpoint"
+        },
+        "recognition": {
+          "label": "Reducing the fourth-degree equation",
+          "task": "Replace x² by t in x⁴+x²=25. Which root of the resulting quadratic is allowed for t?"
+        },
+        "carelessness": {
+          "label": "Confusing x² with the angle’s tangent",
+          "task": "Draw a right triangle from the origin to (x,x²) for x>0. Label the rise and run and divide them in the correct order."
+        },
+        "timing": {
+          "label": "Rotating the entire parabola algebraically",
+          "task": "Instead of following all its points, follow the target backward around the origin. Which single distance condition replaces the rotation formulas?"
+        },
+        "connect": {
+          "label": "Choosing the smaller of the two turns",
+          "task": "Mark the two intersections above the horizontal axis. Compare their angles with the positive axis and identify the acute one.",
+          "card": "polar-coordinates"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Place the source point at (5 cos θ,5 sin θ) in the first quadrant. Substitute into y=x² and check that your angle gives a point on both curves."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2021-bmt-algebra-8": {
     "practiceCard": "vietas-general",
     "insight": "Subtracting twice the pairwise root sum from the squared perimeter gives twice the squared hypotenuse.",
