@@ -6583,8 +6583,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): each step scales by r/R; a geometric series of areas."
     ],
     "2021 SMT Geometry, Problem 5": [
-      2200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): tangents of 20 and 25 degrees combine to tan 45."
+      1850,
+      "2200 to 1850. The two right triangles give the legs directly, as with the 1600-rated 2018 PUMaC B Geometry #2 right section. One extra observation, that the angles add to 45°, simplifies the whole product in the spirit of the 2000-rated 2018 AMC 10B #16."
     ],
     "2021 SMT Geometry, Problem 6": [
       2600,
@@ -24371,8 +24371,8 @@
       "Infer a sixteen-edge star from alternating interior angles and subtract eight equilateral notches from its outer octagon. Rescaled 2026-11-20 (owner review of difficulty inflation): BMT estimates matched HMMT February at every position in the paper, though BMT is the easier tournament; every BMT estimate was mapped by one increasing scale, keeping their order, to sit between HMMT November and February."
     ],
     "2021 BMT Geometry, Problem 5": [
-      2030,
-      "Locate the radical-axis intersection at a tangent-segment midpoint and use the nearer-tangent condition to select the correct secant branch. Rescaled 2026-11-20 (owner review of difficulty inflation): BMT estimates matched HMMT February at every position in the paper, though BMT is the easier tournament; every BMT estimate was mapped by one increasing scale, keeping their order, to sit between HMMT November and February."
+      2150,
+      "2030 to 2150. As in the 2000-rated 2018 AMC 10B #17, symmetry exposes the decisive point. Here the midpoint of the hypotenuse must also be recognized as a point of equal power, and the nearer tangent fixes the order on the secant."
     ],
     "2021 BMT Geometry, Problem 6": [
       3210,
@@ -25083,8 +25083,8 @@
       "Review the officially voided orthodiagonal cyclic quadrilateral: the midpoint-distance conditions contradict the fixed circumradius. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2020 PUMaC Division A Geometry, Problem 4": [
-      2020,
-      "Identify an ellipse as the tangent-circle center locus and compare its area with the original and diameter circles. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2150,
+      "2020 to 2150. The 2000-rated 2018 AMC 10B #17 rewards finding a hidden geometric relation. Here internal tangency produces a focal sum, then a separate right triangle identifies the ellipse’s semiminor axis with the requested circle’s radius."
     ],
     "2020 PUMaC Division A Geometry, Problem 5": [
       2100,
@@ -25123,8 +25123,8 @@
       "Review the officially voided orthodiagonal cyclic quadrilateral: the midpoint-distance conditions contradict the fixed circumradius. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2020 PUMaC Division B Geometry, Problem 6": [
-      2020,
-      "Identify an ellipse as the tangent-circle center locus and compare its area with the original and diameter circles. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2150,
+      "2020 to 2150. The 2000-rated 2018 AMC 10B #17 rewards finding a hidden geometric relation. Here internal tangency produces a focal sum, then a separate right triangle identifies the ellipse’s semiminor axis with the requested circle’s radius."
     ],
     "2020 PUMaC Division B Geometry, Problem 7": [
       2100,

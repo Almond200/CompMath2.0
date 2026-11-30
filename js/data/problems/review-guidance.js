@@ -1,5 +1,139 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2021-bmt-geometry-5": {
+    "practiceCard": "power-of-a-point",
+    "insight": "The midpoint of the tangent segment has two jobs. Its equal tangent lengths put it on PQ, and its position on the hypotenuse gives MT.",
+    "check": "Place M, Q, T and P on one line and check both MP·MQ = 25 and PT = 4.",
+    "diagnostic": {
+      "question": "Which step in finding the common chord PQ would you like to practice?",
+      "choices": {
+        "concept": {
+          "label": "Locating a point with equal power to the two circles",
+          "task": "At the midpoint of AB, square each tangent length. Which line contains every point where these powers agree?",
+          "card": "radical-axis"
+        },
+        "starting": {
+          "label": "Getting a usable length from the right angle at T",
+          "task": "Find AB from its two legs. Draw the circle with diameter AB and name three segments from its center of equal length.",
+          "card": "thales-theorem"
+        },
+        "recognition": {
+          "label": "Seeing why the midpoint lies on the common chord line",
+          "task": "Start at P and Q. What is the power of each of these points to each circle, and how does this identify the equal-power line?",
+          "card": "radical-axis"
+        },
+        "carelessness": {
+          "label": "Choosing between 5 + 4 and 5 − 4 for MP",
+          "task": "Sketch both possible orders of P and Q as seen from M. Use the tangent nearer Q to decide which point is nearer M."
+        },
+        "timing": {
+          "label": "Trying to find the radii of both circles first",
+          "task": "On an untimed retry, mark only the midpoint and the two tangent segments. Write a secant product before introducing any radii."
+        },
+        "connect": {
+          "label": "Turning the tangent length into the chord length",
+          "task": "With MP = 9, use the tangent–secant product to find MQ. Which two lengths have difference PQ?",
+          "card": "power-of-a-point"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put the midpoint at zero on a number line along PQ. Use the product of the two intersection coordinates and the nearer-tangent condition to test your ordering."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pumac-division-a-geometry-4": {
+    "practiceCard": "ellipse-properties",
+    "insight": "The ellipse and the circle on diameter PQ share a length. The ellipse’s semiminor axis is exactly the circle’s radius.",
+    "check": "Label all three half-lengths explicitly: the semimajor axis, the focal half-distance and the radius of D.",
+    "diagnostic": {
+      "question": "Which step from the moving circle’s center to the area ratio needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Recognizing the ellipse from a distance sum",
+          "task": "Hold O and P fixed and draw several points X with OX + XP = R. Identify the foci and express the semimajor axis in terms of R.",
+          "card": "ellipse-properties"
+        },
+        "starting": {
+          "label": "Writing the distance equation for internal tangency",
+          "task": "Draw the line joining the two centers through the point of tangency. Label the moving circle’s radius XP and read the large radius as a sum.",
+          "card": "tangent-circles"
+        },
+        "recognition": {
+          "label": "Finding the ellipse dimension encoded by PQ",
+          "task": "Write the right-triangle identity for OPQ. Divide it by four and match its two known terms with a² and c² in the ellipse.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Using PQ as the radius of D",
+          "task": "Mark the midpoint of PQ. Express the radius of D using the distance from that midpoint to P, then square the radius ratio."
+        },
+        "timing": {
+          "label": "Introducing coordinates for the entire locus",
+          "task": "On an untimed retry, write only the focal sum and the right-triangle equation. Use them to identify a and b before expanding any squares."
+        },
+        "connect": {
+          "label": "Using the 1/100 area to get the final ratio",
+          "task": "Insert a = R/2 in πab = πR²/100 and solve for b/R. Which direction must the radius ratio face before you square it?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Scale the original circle to radius one. Check that your locus has major axis one and that its semiminor axis matches the radius you used for D."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-smt-geometry-5": {
+    "practiceCard": "angle-addition",
+    "insight": "The area asks for a product of two extended sides. Expanding it brings together exactly the terms from the tangent of 45°.",
+    "check": "Trace each whole leg from A, and distinguish the product of the legs from the area of the triangle.",
+    "diagnostic": {
+      "question": "Which step in finding the area beyond the square would you like to revisit?",
+      "choices": {
+        "concept": {
+          "label": "Combining two tangents when the angles sum to 45°",
+          "task": "Write tan(20° + 25°) in terms of u = tan 20° and v = tan 25°. Set it equal to one and solve for u + v.",
+          "card": "angle-addition"
+        },
+        "starting": {
+          "label": "Finding lengths for the two extensions",
+          "task": "Draw the small right triangle at B. Relative to angle BCE, which leg is opposite and which unit leg is adjacent? Repeat at D."
+        },
+        "recognition": {
+          "label": "Seeing how the tangent identity simplifies the area",
+          "task": "Expand (1 + u)(1 + v). Circle the three terms that appear together when you clear the denominator in tan(20° + 25°).",
+          "card": "angle-addition"
+        },
+        "carelessness": {
+          "label": "Using just the parts beyond the square as the legs",
+          "task": "Trace AE from A through B, then AF from A through D. Label the full base and perpendicular height in the triangle area formula.",
+          "card": "triangle-area-standard"
+        },
+        "timing": {
+          "label": "Trying to evaluate the two tangents separately",
+          "task": "On an untimed retry, keep both tangents as letters. Combine their angles before trying to evaluate any individual length."
+        },
+        "connect": {
+          "label": "Getting the triangle area from the simplified product",
+          "task": "Draw a rectangle with side lengths AE and AF. Locate triangle EAF in it and determine what fraction of the rectangle it occupies.",
+          "card": "triangle-area-standard"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Replace 20° and 25° by two acute angles adding to 45°. Check which step of your argument explains why the area stays the same."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2021-bmt-discrete-math-6": {
     "practiceCard": "number-of-divisors",
     "insight": "Every prime exponent in nⁿ is a multiple of n. Each factor in its divisor count is therefore one more than a multiple of n.",
