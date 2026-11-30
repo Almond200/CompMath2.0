@@ -1,5 +1,136 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2021-bmt-algebra-8": {
+    "practiceCard": "vietas-general",
+    "insight": "Subtracting twice the pairwise root sum from the squared perimeter gives twice the squared hypotenuse.",
+    "check": "Use the coefficient ratio to determine the shape, then use the constant term to determine its scale.",
+    "diagnostic": {
+      "question": "Which step in recovering the triangle from the cubic needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Reading the triangle’s data from the coefficients",
+          "task": "Expand (w−a)(w−b)(w−c). Match the signs of its three lower coefficients with r, s and the given constant term.",
+          "card": "vietas-general"
+        },
+        "starting": {
+          "label": "Choosing which side to isolate",
+          "task": "Label c as the hypotenuse. Replace a²+b² by c² in the sum of the three squared roots. Which side remains?"
+        },
+        "recognition": {
+          "label": "Relating r² and s to the hypotenuse",
+          "task": "Expand (a+b+c)² and remove twice the pairwise products. Apply Pythagoras to the remaining three terms.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Taking the wrong square root of the ratio",
+          "task": "Square √2−1 and compare it with 3−2√2. Both the perimeter and hypotenuse are positive. Which sign is possible?"
+        },
+        "timing": {
+          "label": "Trying to solve the cubic for three separate roots",
+          "task": "Normalize by dividing the squared-root-sum equation by r². Recover c/r before considering the product of the three sides."
+        },
+        "connect": {
+          "label": "Proving that the two legs are equal",
+          "task": "Square a+b=√2 c, substitute c²=a²+b² and collect the result into one square. What does it say about a and b?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Set the legs to t and ut with u>0. Substitute c=t√(1+u²) in the coefficient ratio and check which ratios u attain it before setting t."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pumac-division-a-algebra-4": {
+    "practiceCard": "products-over-roots",
+    "insight": "At input 1 each pair contributes two single-index factors. Their multiplicities depend only on the number of possible partners.",
+    "check": "Count occurrences of one fixed index before raising the single-index product to a power.",
+    "diagnostic": {
+      "question": "Which step in turning the pair product into polynomial values needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Turning roots into factors at input 1",
+          "task": "Start with a monic quadratic with roots 2 and 3. Compute its value at 1 from the individual factors, then write the corresponding product for Q.",
+          "card": "products-over-roots"
+        },
+        "starting": {
+          "label": "Factoring the expression from one pair",
+          "task": "Let u=1/rᵢ and v=1/rⱼ. Multiply (1−u)(1−v) and identify the factor contributed by this pair.",
+          "card": "root-transformations"
+        },
+        "recognition": {
+          "label": "Finding how many times each index appears",
+          "task": "For four indices write all six unordered pairs and tally the appearances of index 1. Repeat the count mentally for ten indices."
+        },
+        "carelessness": {
+          "label": "Confusing the number of pairs with the exponent",
+          "task": "Count all one-index factors in the 45 pair factors in two ways. What exponent on a product of ten factors gives that total?"
+        },
+        "timing": {
+          "label": "Trying to reconstruct all ten roots",
+          "task": "Write the numerator and denominator of the product of (rᵢ−1)/rᵢ. Which two evaluations of P already give these products?",
+          "card": "products-over-roots"
+        },
+        "connect": {
+          "label": "Going from the ninth power to the requested log",
+          "task": "Write u=log₂|P(1)|. Take base-two logarithms of 2=(|P(1)|/2)⁹ and solve the resulting linear equation."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your product formula on three nonzero roots, such as 2, 3 and 4. Compare the three pair factors with the repeated one-index factors."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-smt-number-theory-5": {
+    "practiceCard": "brahmagupta-fibonacci",
+    "insight": "Multiplying by the two conjugates of 1+3i gives two different square-sum representations with the same total.",
+    "check": "Use the absolute values of both coordinates of each product and check that all four are distinct.",
+    "diagnostic": {
+      "question": "Which step in finding four possible values of n needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Multiplying two sums of squares",
+          "task": "Expand (ac−bd)²+(ad+bc)². Identify the product of two sums of squares, then see what changes if d is replaced by −d.",
+          "card": "brahmagupta-fibonacci"
+        },
+        "starting": {
+          "label": "Using the supplied decomposition of 1538",
+          "task": "Divide 15380 by 1538. Express the quotient as a sum of two squares and write down the two complex numbers with those coordinates."
+        },
+        "recognition": {
+          "label": "Getting a second representation",
+          "task": "Compare multiplying 13+37i by 1+3i and by 1−3i. Explain why the magnitudes agree even though the coordinates change.",
+          "card": "complex-modulus-argument"
+        },
+        "carelessness": {
+          "label": "Discarding a coordinate with a negative sign",
+          "task": "Given (−98)²+76²=15380, list both positive choices of n it produces. Apply the same rule to the other pair."
+        },
+        "timing": {
+          "label": "Testing integers one at a time",
+          "task": "Use the fixed product 10·1538 and the square-sum identity to construct two pairs before testing any further n.",
+          "card": "brahmagupta-fibonacci"
+        },
+        "connect": {
+          "label": "Knowing when the list is complete",
+          "task": "Check positivity and distinctness for the four coordinates you found. Which information in the problem now makes further searching unnecessary?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try the same construction on 10·13 using 13=2²+3². Record the two pairs and compare them with those found by your method."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2020-bmt-geometry-5": {
     "practiceCard": "similar-figures-ratios",
     "insight": "The next side is the hypotenuse of a corner triangle. Its squared length already gives the next area.",

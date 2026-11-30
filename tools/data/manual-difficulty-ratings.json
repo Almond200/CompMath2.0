@@ -6543,8 +6543,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): n = pq gives p + q and pq from sigma and phi."
     ],
     "2021 SMT Number Theory, Problem 5": [
-      2300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): multiply 1538 = 13^2 + 37^2 by 10 = 1^2 + 3^2 in two ways."
+      2000,
+      "2300 to 2000. The 2000-rated 2018 AMC 10B #16 anchor hinges on one structural identity. Here the supplied decomposition of 1538 points directly to the product-of-two-sums-of-squares identity for 10·1538. The promised count makes it sufficient to exhibit four distinct coordinates."
     ],
     "2021 SMT Number Theory, Problem 6": [
       2400,
@@ -24303,8 +24303,8 @@
       "Reviewed against the printed paper. The exponent permutes the nontrivial roots into reciprocal pairs, each contributing one."
     ],
     "2021 BMT Algebra, Problem 8": [
-      2290,
-      "Parametrize right-triangle roots through their leg sum and hypotenuse, force equality in the quadratic mean bound and use the fixed root product for scale. Rescaled 2026-11-20 (owner review of difficulty inflation): BMT estimates matched HMMT February at every position in the paper, though BMT is the easier tournament; every BMT estimate was mapped by one increasing scale, keeping their order, to sit between HMMT November and February."
+      2250,
+      "2290 to 2250. As in 2018 AMC 10B #16 (2000), replacing a long expression by a structural identity removes most of the algebra. Here Vieta and Pythagoras together identify the hypotenuse’s share of the perimeter, then equality of the legs fixes the shape before the root product sets its scale."
     ],
     "2021 BMT Algebra, Problem 9": [
       3340,
@@ -24955,8 +24955,8 @@
       "Use closure of a finite image under addition modulo one to classify the possible rational values and sum them. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2020 PUMaC Division A Algebra, Problem 4": [
-      2250,
-      "Express a product over unordered pairs of transformed roots as a power of two polynomial evaluations. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2150,
+      "2250 to 2150 on both papers. Like the 2000-rated 2018 AMC 10B #16 anchor, one factorization simplifies every term at once. The additional step is counting nine appearances of each root index across the pairs. Evaluation at zero and one then supplies the two products."
     ],
     "2020 PUMaC Division A Algebra, Problem 5": [
       2820,
@@ -24995,8 +24995,8 @@
       "Use closure of a finite image under addition modulo one to classify the possible rational values and sum them. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2020 PUMaC Division B Algebra, Problem 6": [
-      2250,
-      "Express a product over unordered pairs of transformed roots as a power of two polynomial evaluations. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2150,
+      "2250 to 2150 on both papers. Like the 2000-rated 2018 AMC 10B #16 anchor, one factorization simplifies every term at once. The additional step is counting nine appearances of each root index across the pairs. Evaluation at zero and one then supplies the two products."
     ],
     "2020 PUMaC Division B Algebra, Problem 7": [
       2820,

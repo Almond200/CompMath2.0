@@ -446,5 +446,51 @@
       "elo": 1900,
       "reason": "2000 to 1900. Like 2018 AMC 10B #16 (2000), one reformulation makes the remaining calculation direct. The 20–21–29 right triangle gives a side of 35, then two rational slopes give the angle by one subtraction formula. A quarter-turn gives an alternative without trigonometry."
     }
+  },
+  "2021-bmt-algebra-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Vieta gives r²−2s=a²+b²+c²=2c² for hypotenuse c. Substituting s/r²=(4√2−5)/2 forces c/r=√2−1. Hence a+b=√2 c and (a−b)²=0. The product fixes a³=4/27; the unique area is ∛2/9.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2021/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2290,
+      "elo": 2250,
+      "reason": "2290 to 2250. As in 2018 AMC 10B #16 (2000), replacing a long expression by a structural identity removes most of the algebra. Here Vieta and Pythagoras together identify the hypotenuse’s share of the perimeter, then equality of the legs fixes the shape before the root product sets its scale."
+    }
+  },
+  "2020-pumac-division-a-algebra-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "At input 1 the factor for pair {i,j} is (1−1/r_i)(1−1/r_j). Every index occurs nine times. Taking moduli gives 2=(|P(1)|/2)^9, hence log₂|P(1)|=10/9 and the requested sum is 19 on both papers.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2020AlgebraASolutions.pdf",
+      "https://pumac.princeton.edu/s/2020AlgebraBSolutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2250,
+      "elo": 2150,
+      "reason": "2250 to 2150 on both papers. Like the 2000-rated 2018 AMC 10B #16 anchor, one factorization simplifies every term at once. The additional step is counting nine appearances of each root index across the pairs. Evaluation at zero and one then supplies the two products."
+    }
+  },
+  "2021-smt-number-theory-5": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The products (13+37i)(1+3i)=−98+76i and (13+37i)(1−3i)=124−2i both have squared modulus 15380. Thus 98,76,124,2 all work. They are positive and distinct, so the four promised values sum to 300.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2021/nt-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2000,
+      "reason": "2300 to 2000. The 2000-rated 2018 AMC 10B #16 anchor hinges on one structural identity. Here the supplied decomposition of 1538 points directly to the product-of-two-sums-of-squares identity for 10·1538. The promised count makes it sufficient to exhibit four distinct coordinates."
+    }
   }
 }
