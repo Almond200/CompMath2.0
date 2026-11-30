@@ -8515,8 +8515,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): the circle's area equals the hexagon's."
     ],
     "2019 SMT General, Problem 17": [
-      2000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): the side is 36; rotate to show a 45-degree angle."
+      1900,
+      "2000 to 1900. Like 2018 AMC 10B #16 (2000), one reformulation makes the remaining calculation direct. The 20–21–29 right triangle gives a side of 35, then two rational slopes give the angle by one subtraction formula. A quarter-turn gives an alternative without trigonometry."
     ],
     "2019 SMT General, Problem 18": [
       1800,
@@ -24683,8 +24683,8 @@
       "2110 to 2150. The 2000-rated 2018 AMC 10B #17 anchor uses symmetry to identify right triangles. Here the same kind of discovery determines the tangent rays, then a second step divides the visible floor into a near annular sector and two side pieces. The remaining area arithmetic is short."
     ],
     "2020 BMT Geometry, Problem 5": [
-      2130,
-      "Find the area ratio of cyclically weighted squares and sum the infinite geometric area series in its reduced squarefree form. Rescaled 2026-11-20 (owner review of difficulty inflation): BMT estimates matched HMMT February at every position in the paper, though BMT is the easier tournament; every BMT estimate was mapped by one increasing scale, keeping their order, to sit between HMMT November and February."
+      2050,
+      "2130 to 2050. In the 2000-rated 2018 AMC 10B #17 anchor, symmetry reduces unknown lengths to one right triangle. Here quarter-turn symmetry preserves the square at every step, and one Pythagorean calculation gives the area ratio for the entire series."
     ],
     "2020 BMT Geometry, Problem 6": [
       2200,
@@ -25451,8 +25451,8 @@
       "Recover the axis and base radius of a right cone from a spatial diameter and its apex. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2019 PUMaC Division A Geometry, Problem 2": [
-      2050,
-      "Reflect an orthocenter to the circumcircle and combine perpendicular chord identities with a fixed triangle-area ratio. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2250,
+      "2050 to 2250 on both papers. As in 2018 AMC 10B #17 (2000), two right triangles share an unknown leg. Here recognizing the reflected orthocenter first turns the area ratio into heights, and choosing ABD for the circumradius formula eliminates an uncomputed chord."
     ],
     "2019 PUMaC Division A Geometry, Problem 3": [
       1850,
@@ -25487,8 +25487,8 @@
       "Recover the axis and base radius of a right cone from a spatial diameter and its apex. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2019 PUMaC Division B Geometry, Problem 3": [
-      2050,
-      "Reflect an orthocenter to the circumcircle and combine perpendicular chord identities with a fixed triangle-area ratio. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2250,
+      "2050 to 2250 on both papers. As in 2018 AMC 10B #17 (2000), two right triangles share an unknown leg. Here recognizing the reflected orthocenter first turns the area ratio into heights, and choosing ABD for the circumradius formula eliminates an uncomputed chord."
     ],
     "2019 PUMaC Division B Geometry, Problem 4": [
       1850,

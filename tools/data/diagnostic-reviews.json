@@ -400,5 +400,51 @@
       "elo": 1650,
       "reason": "2300 to 1650. Like 2017 AMC 10A #19 (1600), a simple split makes each case familiar. Track the red count while the drawer size stays three. A blue draw leaves the state fixed, so there are just two geometric waiting times to add."
     }
+  },
+  "2020-bmt-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The new side has perpendicular components s/2020 and 2019s/2020 in the previous square’s side directions. Its squared length is the new area. The area loss fraction is 4038/2020²; the infinite sum is 2·1010²/2019 in lowest terms, giving 3031.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2020/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2130,
+      "elo": 2050,
+      "reason": "2130 to 2050. In the 2000-rated 2018 AMC 10B #17 anchor, symmetry reduces unknown lengths to one right triangle. Here quarter-turn symmetry preserves the square at every step, and one Pythagorean calculation gives the area ratio for the entire series."
+    }
+  },
+  "2019-pumac-division-a-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Reflect H across BC to obtain D. With F on BC at the foot of AD and d=FD, the shared-base area ratio yields FA=5d. Subtracting AB²−DB² gives 24d²=32, so BF²=8/3. The area of ABD is AD·BF/2, whence R²=AB²·DB²/(4BF²)=27/2 and the answer is 29.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2019Geometry_A-SOLS.pdf",
+      "https://pumac.princeton.edu/s/2019Geometry_B-SOLS.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2250,
+      "reason": "2050 to 2250 on both papers. As in 2018 AMC 10B #17 (2000), two right triangles share an unknown leg. Here recognizing the reflected orthocenter first turns the area ratio into heights, and choosing ABD for the circumradius formula eliminates an uncomputed chord."
+    }
+  },
+  "2019-smt-general-17": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "CX=20 and the square side is 35. The rays AX and AY have slopes 3/7 and 5/2. Their angle has tangent (5/2−3/7)/(1+15/14)=1, giving 45°. Independently, rotating Y by a quarter-turn about A produces Z on the extended side with XZ=XY=29, giving two congruent triangles.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2019/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 1900,
+      "reason": "2000 to 1900. Like 2018 AMC 10B #16 (2000), one reformulation makes the remaining calculation direct. The 20–21–29 right triangle gives a side of 35, then two rational slopes give the angle by one subtraction formula. A quarter-turn gives an alternative without trigonometry."
+    }
   }
 }

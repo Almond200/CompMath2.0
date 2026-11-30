@@ -1,5 +1,137 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2020-bmt-geometry-5": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "The next side is the hypotenuse of a corner triangle. Its squared length already gives the next area.",
+    "check": "Start the series with the unit square and reduce the fraction before extracting the square-free part.",
+    "diagnostic": {
+      "question": "Which step in summing the areas of the nested squares needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Turning a new side length into an area ratio",
+          "task": "Use an old square of side 2020. Mark the two legs at B leading to the new vertices. Compare the square of their hypotenuse with the area 2020².",
+          "card": "similar-figures-ratios"
+        },
+        "starting": {
+          "label": "Locating the weighted points on their sides",
+          "task": "Compute the coordinates of A₂ and B₂ in the unit square. Which one is near B₁ and which is near C₁?"
+        },
+        "recognition": {
+          "label": "Seeing why the same ratio applies again",
+          "task": "Rotate the old and new points about the old center by a quarter-turn. Trace all four images of A′ and explain why the next four vertices form a square."
+        },
+        "carelessness": {
+          "label": "Starting the series at the wrong square",
+          "task": "List the areas for i=1, 2 and 3 in terms of r. Which term does r/(1−r) omit?",
+          "card": "geometric-series"
+        },
+        "timing": {
+          "label": "Expanding the large numerator",
+          "task": "Simplify 2020²−2019²−1 using a difference of squares. Use this value to evaluate 1/(1−r)."
+        },
+        "connect": {
+          "label": "Recovering a, b and the smallest c",
+          "task": "Reduce 2020²/4038 first. Show why 1010 and 2019 are coprime, then identify the square part and the square-free part of the numerator."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Subtract the four congruent corner triangles from the old square. Compare their combined area fraction with 1−r from the side-length calculation."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-a-geometry-2": {
+    "practiceCard": "orthocenter-properties",
+    "insight": "The reflected orthocenter gives a length on the altitude. In triangle ABD that same altitude line is a base, so its unknown chord length cancels.",
+    "check": "Use distances to the line BC for the area ratio, then report the fraction for the squared radius.",
+    "diagnostic": {
+      "question": "Which step in finding the squared circumradius needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Identifying the second point on the altitude",
+          "task": "Reflect H across BC. Locate the reflected point on the altitude from A and use the orthocenter reflection property to identify it on the circumcircle.",
+          "card": "orthocenter-properties"
+        },
+        "starting": {
+          "label": "Using the given ratio of triangle areas",
+          "task": "Draw both altitudes to the shared base BC. Write the ratio of their lengths, using ordinary positive distances.",
+          "card": "same-base-area-ratio"
+        },
+        "recognition": {
+          "label": "Eliminating the distance along BC",
+          "task": "Draw right triangles ABF and DBF. Write the two Pythagorean equations and subtract before trying to find BF."
+        },
+        "carelessness": {
+          "label": "Using a factor of five on squared lengths",
+          "task": "Call FH one unit. Find AF and compare AF² with FH². Which multiplier belongs in the equation for 6²−2²?"
+        },
+        "timing": {
+          "label": "Trying to find all three sides of ABC",
+          "task": "Look at triangle ABD instead. Express its area using base AD and compare this with the three-side circumradius formula.",
+          "card": "circumradius-area"
+        },
+        "connect": {
+          "label": "Handling a perpendicular foot outside a segment",
+          "task": "Draw the line AD as the base line of triangle ABD. Locate the perpendicular from B to that line and explain why its length still works in the area formula."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use coordinates F=(0,0), B=(u,0), D=(0,d), A=(0,a). Solve for u² from the two known distances and a²=25d². Use it to check your radius."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-smt-general-17": {
+    "practiceCard": "angle-between-lines",
+    "insight": "The 20–21–29 triangle gives both rays’ rise and run. Their directions can be compared without finding either angle separately.",
+    "check": "Measure both slopes from the same square side and verify that the requested angle is acute.",
+    "diagnostic": {
+      "question": "Which part of finding the angle between AX and AY needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Using slopes to subtract two directions",
+          "task": "For slopes m and n of two rays, write the tangent of their angle difference. Try slopes 1/3 and 2 and check the simplification.",
+          "card": "angle-between-lines"
+        },
+        "starting": {
+          "label": "Recovering the side of the square",
+          "task": "In right triangle XCY label the hypotenuse and the known leg. Find CX, then add BX to obtain the full square side.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Finding the run of ray AY",
+          "task": "Place AB horizontally. Mark CY=21 on the opposite side, then label DY before writing the rise and run from A to Y."
+        },
+        "carelessness": {
+          "label": "Using the reciprocal slope for only one ray",
+          "task": "Use A=(0,0) and mark X=(35,15), Y=(14,35). Write rise over run for both and check which ray is steeper."
+        },
+        "timing": {
+          "label": "Approximating two inverse tangents",
+          "task": "Put 5/2 and 3/7 directly into the angle-difference formula. Simplify its numerator and denominator separately.",
+          "card": "angle-between-lines"
+        },
+        "connect": {
+          "label": "Choosing the angle from its tangent",
+          "task": "Place AX and AY within angle BAD. Bound the angle between the rays before using the fact that its tangent is one."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Rotate Y through a right angle about A onto the extension of BC. Compare the distance to X before and after rotation. Which triangles now match by SSS?",
+          "card": "rotation-trick"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2020-bmt-discrete-math-10": {
     "practiceCard": "crt",
     "insight": "Completing the square turns the image into square residues. Roots divisible by p produce p² times the same problem two exponents lower.",
