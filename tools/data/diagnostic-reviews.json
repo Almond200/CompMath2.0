@@ -540,5 +540,51 @@
       "elo": 1850,
       "reason": "2400 to 1850. The 1600-rated 2018 PUMaC B Geometry #2 anchor uses a right triangle once the section is drawn. Here recognizing that rotation preserves distance produces the circle of radius 5. Intersecting it with the parabola leaves a quadratic, and the nearer direction gives the tangent directly."
     }
+  },
+  "2021-bmt-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The midpoint M of AB has equal tangent powers 25, so it lies on PQ. MT=5 since AB is the hypotenuse. The chosen tangent places Q nearer M, giving MP=9, MQ=25/9 and PQ=56/9, as in Berkeley’s solution.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2021/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2030,
+      "elo": 2150,
+      "reason": "2030 to 2150. As in the 2000-rated 2018 AMC 10B #17, symmetry exposes the decisive point. Here the midpoint of the hypotenuse must also be recognized as a point of equal power, and the nearer tangent fixes the order on the secant."
+    }
+  },
+  "2020-pumac-division-a-geometry-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For a center X the tangency condition is OX+XP=R, an ellipse with a=R/2 and b=PQ/2. Its area gives b=R/50; circle D has radius b. Both Princeton solution papers give 2500 and explicitly correct an earlier 625 caused by using the diameter as radius.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2020GeometryASols.pdf",
+      "https://pumac.princeton.edu/s/2020GeometryBSol.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2020,
+      "elo": 2150,
+      "reason": "2020 to 2150. The 2000-rated 2018 AMC 10B #17 rewards finding a hidden geometric relation. Here internal tangency produces a focal sum, then a separate right triangle identifies the ellipse’s semiminor axis with the requested circle’s radius."
+    }
+  },
+  "2021-smt-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Set u=tan 20°, v=tan 25°. The perpendicular legs are 1+u and 1+v. The tangent addition formula at 45° gives u+v=1−uv, so twice the area is (1+u)(1+v)=2. Stanford confirms area 1.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2021/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 1850,
+      "reason": "2200 to 1850. The two right triangles give the legs directly, as with the 1600-rated 2018 PUMaC B Geometry #2 right section. One extra observation, that the angles add to 45°, simplifies the whole product in the spirit of the 2000-rated 2018 AMC 10B #16."
+    }
   }
 }
