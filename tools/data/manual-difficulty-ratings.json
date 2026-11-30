@@ -6259,8 +6259,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): place the other letters, then the I's in the gaps."
     ],
     "2019 SMT Discrete, Problem 4": [
-      2300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): expected draws from the one-red state, with the drawer growing."
+      1650,
+      "2300 to 1650. Like 2017 AMC 10A #19 (1600), a simple split makes each case familiar. Track the red count while the drawer size stays three. A blue draw leaves the state fixed, so there are just two geometric waiting times to add."
     ],
     "2019 SMT Discrete, Problem 5": [
       1900,
@@ -24663,8 +24663,8 @@
       "2630 to 2450. As in 2007 AIME I #9 (2400), several deductions must connect. Integer coefficients permit postponing the fractional parts, the third iterate must be compared with the original point, and reversible elimination gives the exact number of representatives in the unit square."
     ],
     "2020 BMT Discrete Math, Problem 10": [
-      2770,
-      "Reviewed against the printed paper. Complete the square, separate the valuations of residues, and factor the double sum using CRT."
+      2700,
+      "2770 to 2700. Like the 2800-rated 2007 AIME I #14 anchor, this takes a structural transformation followed by a proof that a small calculation is exhaustive. Completing the square and CRT separate the primes, but the nonunit residues still require their own recurrence."
     ],
     "2020 BMT Geometry, Problem 1": [
       880,
@@ -25532,7 +25532,7 @@
     ],
     "2019 PUMaC Division A Number Theory, Problem 6": [
       2820,
-      "Restrict a prime-pair square quotient with Fermat and valuations, then exhaust the remaining primes below two hundred. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      "Keep 2820. In the 2800-rated 2007 AIME I #14 anchor an invariant turns a nonlinear recurrence into a tractable one. Here Fermat and a coprime factorization reduce every odd prime to three candidates, and an independent Pell equation handles p=2. Both reductions need completeness arguments."
     ],
     "2019 PUMaC Division A Number Theory, Problem 7": [
       3500,

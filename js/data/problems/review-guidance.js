@@ -1,5 +1,139 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2020-bmt-discrete-math-10": {
+    "practiceCard": "crt",
+    "insight": "Completing the square turns the image into square residues. Roots divisible by p produce p² times the same problem two exponents lower.",
+    "check": "Include zero once in each prime-power count, including the lone class modulo one.",
+    "diagnostic": {
+      "question": "Where did counting the values of the quadratic modulo the prime powers get difficult?",
+      "choices": {
+        "concept": {
+          "label": "Combining the 3-part and the 5-part",
+          "task": "Choose one square modulo 9 and one modulo 5. Apply CRT to their roots and square the result. Explain why every pair of square residues can occur.",
+          "card": "crt"
+        },
+        "starting": {
+          "label": "Replacing x²+x by a square",
+          "task": "Complete the square in 4(x²+x)+1. Why do the substitutions on both input and output permute the classes for odd n?"
+        },
+        "recognition": {
+          "label": "Counting only the unit squares",
+          "task": "For units a and b modulo 27 with a²=b², factor their difference. Can 3 divide both factors? Pair the unit roots to count different outputs.",
+          "card": "eulers-totient"
+        },
+        "carelessness": {
+          "label": "Counting the zero output more than once",
+          "task": "List the squares of 0,3,6 modulo 9. Separate the number of roots you used from the number of different outputs."
+        },
+        "timing": {
+          "label": "Tabulating every residue for high powers",
+          "task": "At modulus 81, write every nonunit root as 3u. Which smaller modulus distinguishes the outputs 9u²?",
+          "card": "p-adic-valuation"
+        },
+        "connect": {
+          "label": "Factoring the double sum",
+          "task": "Write the four terms for i,j from 0 to 1 as products of prime-power counts. Factor this small sum before extending the bounds to 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test the method by listing x²+x modulo 15. Compare the number of outputs with the product of the two counts modulo 3 and 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-a-number-theory-6": {
+    "practiceCard": "lte-lemma",
+    "insight": "For an odd p, dividing the geometric sum by p separates two coprime factors of a square. For p=2 the equation becomes a Pell equation.",
+    "check": "Check the original quotient for each surviving pair and include p once per pair in the final sum.",
+    "diagnostic": {
+      "question": "Which reduction in the prime-pair search needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Explaining why exactly one p divides the geometric sum",
+          "task": "Set q=1+pt. Expand qʲ modulo p², then sum from j=0 to p−1. Where do you use that p is odd?",
+          "card": "lte-lemma"
+        },
+        "starting": {
+          "label": "Extracting a restriction from integrality",
+          "task": "Reduce qᵖ−1 modulo p using Fermat. Which number one away from q must be a multiple of p?",
+          "card": "fermats-little-theorem"
+        },
+        "recognition": {
+          "label": "Proving the two factors are coprime",
+          "task": "Take a prime divisor r of q−1 other than p. Reduce each term of 1+q+⋯+qᵖ⁻¹ modulo r. Could r divide the sum divided by p?"
+        },
+        "carelessness": {
+          "label": "Missing a prime or keeping a composite",
+          "task": "List even m up to 14 having an odd prime factor. Compute m²+1 for each, check primality, and label the possible p."
+        },
+        "timing": {
+          "label": "Squaring large numbers to test candidates",
+          "task": "For q=197 reduce q modulo 11 first. Evaluate the quotient for p=7 modulo 11 and compare it with the list of square residues.",
+          "card": "squares-mod-small"
+        },
+        "connect": {
+          "label": "Knowing the p=2 list is exhaustive",
+          "task": "Apply the inverse Pell step (3q−4s,3s−2q) to (17,12) and then to (3,2). Use q²=2s²+1 to explain why the descent works for every s≥2.",
+          "card": "pell-equation"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your search on the smaller bound p,q≤40. Exhibit all pairs you retain and give the reason each rejected odd value of p cannot work."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-smt-discrete-4": {
+    "practiceCard": "geometric-distribution",
+    "insight": "A blue draw leaves the drawer in exactly the same state. Only a red draw changes the chance of success on the next draw.",
+    "check": "Include the successful red draw in each wait.",
+    "diagnostic": {
+      "question": "Which part of the two-red-sock waiting time needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Recognizing the wait for a red draw",
+          "task": "In a drawer with one red and two blue socks, write the probabilities that the first red appears on draw 1, 2 or 3. Which geometric distribution is this?",
+          "card": "geometric-distribution"
+        },
+        "starting": {
+          "label": "Tracking what stays in the drawer",
+          "task": "Starting from two red and one blue, list the contents after a blue draw and after a red draw. Count the total socks in each case."
+        },
+        "recognition": {
+          "label": "Changing the probability after the first red",
+          "task": "Set aside a drawn red sock and insert a blue one. What is the chance of a red draw now? Does another blue draw change it?"
+        },
+        "carelessness": {
+          "label": "Counting only the blue failures",
+          "task": "With one red remaining, compare the number of blue draws before success with the total number of draws through success. Which one does x count?"
+        },
+        "timing": {
+          "label": "Listing arbitrarily long draw sequences",
+          "task": "Split the process at the first red. For each phase, use its fixed chance of success to find the mean number of draws.",
+          "card": "geometric-distribution"
+        },
+        "connect": {
+          "label": "Combining the two waits",
+          "task": "Name the draw count up to the first red and the additional count through the second red. Express x as their sum before taking expectations.",
+          "card": "expected-value"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Let E₁ be the expected remaining draws with one red. Condition on the next sock, solve that equation and use E₁ in the equation for two reds.",
+          "card": "states-recursion-prob"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2020-bmt-geometry-4": {
     "practiceCard": "tangent-facts",
     "insight": "One perpendicular serves twice. The radius to a tangency point is also the perpendicular bisector of the entire sightline chord.",

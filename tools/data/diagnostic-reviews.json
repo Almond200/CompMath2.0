@@ -355,5 +355,50 @@
       "elo": 1400,
       "reason": "2300 to 1400. The 1200-rated 2019 AMC 8 #20 anchor requires tracking a condition while following a familiar rule. Here the extra step is translating a stated update into a constant factor of 32. One comparison of adjacent powers then establishes the first qualifying stage."
     }
+  },
+  "2020-bmt-discrete-math-10": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Modulo odd n, 4r+1 and 2x+1 each run through every class. The image size is the square-residue count. CRT makes this multiplicative. For exponent at least two, unit squares contribute φ(p^e)/2 and other squares contribute Q(e−2). The two five-term sums are 49 and 329, giving 7³·47 and distinct-prime sum 54.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2020/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2770,
+      "elo": 2700,
+      "reason": "2770 to 2700. Like the 2800-rated 2007 AIME I #14 anchor, this takes a structural transformation followed by a proof that a small calculation is exhaustive. Completing the square and CRT separate the primes, but the nonunit residues still require their own recurrence."
+    }
+  },
+  "2019-pumac-division-a-number-theory-6": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Fermat forces p|q−1. For odd p, the geometric sum divided by p is coprime to q−1, forcing q−1 to be an even square divisible by p². Only (3,37),(5,101),(7,197) survive primality, failing square tests modulo 11,3,11. For p=2 the Pell sequence gives q=3,17,99 up to 200, with 99 composite. The sum is 24.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2019NT_SOLS_A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2820,
+      "elo": 2820,
+      "reason": "Keep 2820. In the 2800-rated 2007 AIME I #14 anchor an invariant turns a nonlinear recurrence into a tractable one. Here Fermat and a coprime factorization reduce every odd prime to three candidates, and an independent Pell equation handles p=2. Both reductions need completeness arguments."
+    }
+  },
+  "2019-smt-discrete-4": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Every draw removes one sock and adds one blue, keeping the size at three. Before each of the two red draws the success probabilities are fixed at 2/3 and 1/3. The expected waits include their successful draws and sum to 3/2+3=9/2.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2019/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 1650,
+      "reason": "2300 to 1650. Like 2017 AMC 10A #19 (1600), a simple split makes each case familiar. Track the red count while the drawer size stays three. A blue draw leaves the state fixed, so there are just two geometric waiting times to add."
+    }
   }
 }
