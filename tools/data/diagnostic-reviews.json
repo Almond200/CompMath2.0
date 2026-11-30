@@ -355,5 +355,190 @@
       "elo": 1400,
       "reason": "2300 to 1400. The 1200-rated 2019 AMC 8 #20 anchor requires tracking a condition while following a familiar rule. Here the extra step is translating a stated update into a constant factor of 32. One comparison of adjacent powers then establishes the first qualifying stage."
     }
+  },
+  "2020-bmt-discrete-math-10": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Modulo odd n, 4r+1 and 2x+1 each run through every class. The image size is the square-residue count. CRT makes this multiplicative. For exponent at least two, unit squares contribute φ(p^e)/2 and other squares contribute Q(e−2). The two five-term sums are 49 and 329, giving 7³·47 and distinct-prime sum 54.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2020/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2770,
+      "elo": 2700,
+      "reason": "2770 to 2700. Like the 2800-rated 2007 AIME I #14 anchor, this takes a structural transformation followed by a proof that a small calculation is exhaustive. Completing the square and CRT separate the primes, but the nonunit residues still require their own recurrence."
+    }
+  },
+  "2019-pumac-division-a-number-theory-6": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Fermat forces p|q−1. For odd p, the geometric sum divided by p is coprime to q−1, forcing q−1 to be an even square divisible by p². Only (3,37),(5,101),(7,197) survive primality, failing square tests modulo 11,3,11. For p=2 the Pell sequence gives q=3,17,99 up to 200, with 99 composite. The sum is 24.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2019NT_SOLS_A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2820,
+      "elo": 2820,
+      "reason": "Keep 2820. In the 2800-rated 2007 AIME I #14 anchor an invariant turns a nonlinear recurrence into a tractable one. Here Fermat and a coprime factorization reduce every odd prime to three candidates, and an independent Pell equation handles p=2. Both reductions need completeness arguments."
+    }
+  },
+  "2019-smt-discrete-4": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Every draw removes one sock and adds one blue, keeping the size at three. Before each of the two red draws the success probabilities are fixed at 2/3 and 1/3. The expected waits include their successful draws and sum to 3/2+3=9/2.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2019/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 1650,
+      "reason": "2300 to 1650. Like 2017 AMC 10A #19 (1600), a simple split makes each case familiar. Track the red count while the drawer size stays three. A blue draw leaves the state fixed, so there are just two geometric waiting times to add."
+    }
+  },
+  "2020-bmt-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The new side has perpendicular components s/2020 and 2019s/2020 in the previous square’s side directions. Its squared length is the new area. The area loss fraction is 4038/2020²; the infinite sum is 2·1010²/2019 in lowest terms, giving 3031.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2020/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2130,
+      "elo": 2050,
+      "reason": "2130 to 2050. In the 2000-rated 2018 AMC 10B #17 anchor, symmetry reduces unknown lengths to one right triangle. Here quarter-turn symmetry preserves the square at every step, and one Pythagorean calculation gives the area ratio for the entire series."
+    }
+  },
+  "2019-pumac-division-a-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Reflect H across BC to obtain D. With F on BC at the foot of AD and d=FD, the shared-base area ratio yields FA=5d. Subtracting AB²−DB² gives 24d²=32, so BF²=8/3. The area of ABD is AD·BF/2, whence R²=AB²·DB²/(4BF²)=27/2 and the answer is 29.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2019Geometry_A-SOLS.pdf",
+      "https://pumac.princeton.edu/s/2019Geometry_B-SOLS.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2250,
+      "reason": "2050 to 2250 on both papers. As in 2018 AMC 10B #17 (2000), two right triangles share an unknown leg. Here recognizing the reflected orthocenter first turns the area ratio into heights, and choosing ABD for the circumradius formula eliminates an uncomputed chord."
+    }
+  },
+  "2019-smt-general-17": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "CX=20 and the square side is 35. The rays AX and AY have slopes 3/7 and 5/2. Their angle has tangent (5/2−3/7)/(1+15/14)=1, giving 45°. Independently, rotating Y by a quarter-turn about A produces Z on the extended side with XZ=XY=29, giving two congruent triangles.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2019/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 1900,
+      "reason": "2000 to 1900. Like 2018 AMC 10B #16 (2000), one reformulation makes the remaining calculation direct. The 20–21–29 right triangle gives a side of 35, then two rational slopes give the angle by one subtraction formula. A quarter-turn gives an alternative without trigonometry."
+    }
+  },
+  "2021-bmt-algebra-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Vieta gives r²−2s=a²+b²+c²=2c² for hypotenuse c. Substituting s/r²=(4√2−5)/2 forces c/r=√2−1. Hence a+b=√2 c and (a−b)²=0. The product fixes a³=4/27; the unique area is ∛2/9.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2021/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2290,
+      "elo": 2250,
+      "reason": "2290 to 2250. As in 2018 AMC 10B #16 (2000), replacing a long expression by a structural identity removes most of the algebra. Here Vieta and Pythagoras together identify the hypotenuse’s share of the perimeter, then equality of the legs fixes the shape before the root product sets its scale."
+    }
+  },
+  "2020-pumac-division-a-algebra-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "At input 1 the factor for pair {i,j} is (1−1/r_i)(1−1/r_j). Every index occurs nine times. Taking moduli gives 2=(|P(1)|/2)^9, hence log₂|P(1)|=10/9 and the requested sum is 19 on both papers.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2020AlgebraASolutions.pdf",
+      "https://pumac.princeton.edu/s/2020AlgebraBSolutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2250,
+      "elo": 2150,
+      "reason": "2250 to 2150 on both papers. Like the 2000-rated 2018 AMC 10B #16 anchor, one factorization simplifies every term at once. The additional step is counting nine appearances of each root index across the pairs. Evaluation at zero and one then supplies the two products."
+    }
+  },
+  "2021-smt-number-theory-5": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The products (13+37i)(1+3i)=−98+76i and (13+37i)(1−3i)=124−2i both have squared modulus 15380. Thus 98,76,124,2 all work. They are positive and distinct, so the four promised values sum to 300.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2021/nt-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2000,
+      "reason": "2300 to 2000. The 2000-rated 2018 AMC 10B #16 anchor hinges on one structural identity. Here the supplied decomposition of 1538 points directly to the product-of-two-sums-of-squares identity for 10·1538. The promised count makes it sufficient to exhibit four distinct coordinates."
+    }
+  },
+  "2021-bmt-discrete-math-6": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "If p^e exactly divides n, its factor in the divisor count of n^n is en+1. Thus n divides 324=2²·3⁴. For two prime factors, (n+1)²≤325 gives only 6 and 12; 12 works. For prime powers ne=324 gives 81 alone. Their sum is 93.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2021/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2080,
+      "elo": 2100,
+      "reason": "2080 to 2100. As in the 2000-rated 2018 AMC 10B #16 anchor, taking a congruence removes most candidates. The divisor count is 1 modulo n, leaving only primes 2 and 3. A size bound and the prime-power cases finish the enumeration."
+    }
+  },
+  "2020-pumac-division-a-number-theory-4": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The official positive-divisor interpretation forces f=4: for a least distinguishing p^k the common valuation at p is k−1. Earlier divisor 3 must agree for the pair. In each of the two required residue classes modulo 4, 8 of 25 numbers are divisible by 3. Both orders give 2(8²+17²)=706. With signed divisors the least is −max(x,y), giving 1546 pairs with gcd 2; both prompts clarify positive and both notes document this distinction.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_A_2020.pdf",
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_B_2020.pdf",
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_A_2020_Solutions.pdf",
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_B_2020_Solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Keep 2200 on both papers. As in the 2000-rated 2018 PUMaC B Number Theory #2 anchor, a congruence simplifies the count. Here the solver first proves the least distinguishing positive divisor is a prime power and then checks divisibility by 3 before counting the parity classes."
+    }
+  },
+  "2021-smt-algebra-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A point rotated to (5,0) has radius 5 beforehand, so x⁴+x²=25. The positive root of t²+t−25=0 is t=(√101−1)/2. The first-quadrant point needs the smaller absolute turn and its slope is x=√t. The official answer matches.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2021/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 1850,
+      "reason": "2400 to 1850. The 1600-rated 2018 PUMaC B Geometry #2 anchor uses a right triangle once the section is drawn. Here recognizing that rotation preserves distance produces the circle of radius 5. Intersecting it with the parabola leaves a quadratic, and the nearer direction gives the tangent directly."
+    }
   }
 }

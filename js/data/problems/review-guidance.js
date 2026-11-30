@@ -1,5 +1,532 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2021-bmt-discrete-math-6": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Every prime exponent in nⁿ is a multiple of n. Each factor in its divisor count is therefore one more than a multiple of n.",
+    "check": "Check the prime-power and two-prime cases separately, then substitute each survivor in the divisor-count formula.",
+    "diagnostic": {
+      "question": "Which step in finding all self-powers with 325 divisors needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Writing the divisor count for a self-power",
+          "task": "Factor 12 as 2²·3. Write the exponents in 12¹² and count the choices of exponent for each prime in a divisor.",
+          "card": "number-of-divisors"
+        },
+        "starting": {
+          "label": "Finding a restriction on n before trying candidates",
+          "task": "Reduce each factor ne+1 modulo n. What must n divide if their product equals 325?"
+        },
+        "recognition": {
+          "label": "Restricting the case with two different primes",
+          "task": "If two primes divide n, compare each of their divisor-count factors with n+1. How large can a multiple of 6 be under the resulting bound?"
+        },
+        "carelessness": {
+          "label": "Using n instead of ne as the exponent",
+          "task": "For n=81 write 81⁸¹ as one power of 3. Count the allowed exponents of 3 in a divisor, including zero.",
+          "card": "exponent-tracking"
+        },
+        "timing": {
+          "label": "Trying all divisors of 324 separately",
+          "task": "Group the divisors into powers of two, powers of three and multiples of six. Which group has a sharper bound from the number of factors?"
+        },
+        "connect": {
+          "label": "Proving the prime-power case is exhausted",
+          "task": "Compare e·3ᵉ at e=3 and e=4 and explain why it strictly increases. Apply the separate bound on powers of two from n dividing 324."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Factor 325 and assign its factors to primes in n. Check that every proposed assignment reproduces both n and its exponents."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pumac-division-a-number-theory-4": {
+    "practiceCard": "p-adic-valuation",
+    "insight": "A composite with two different prime factors cannot be the first distinguishing divisor. One of its prime-power factors would already distinguish the numbers.",
+    "check": "After forcing f=4, check every smaller positive divisor before multiplying the class counts.",
+    "diagnostic": {
+      "question": "Where did the least distinguishing divisor count become difficult?",
+      "choices": {
+        "concept": {
+          "label": "Seeing why the smallest distinguishing divisor is a prime power",
+          "task": "Choose d=12 and a number divisible by 12. If a second number lacks 12, can it contain both 4 and 3? Apply the same reasoning to the full prime powers in any d."
+        },
+        "starting": {
+          "label": "Translating the gcd into prime exponents",
+          "task": "If pᵏ is the first divisor on which x and y differ, compare their divisibility by pᵏ⁻¹. Which exponent of p occurs in their gcd?",
+          "card": "p-adic-valuation"
+        },
+        "recognition": {
+          "label": "Ruling out an earlier difference at 3",
+          "task": "Compare (4,6) and (4,10). Although each pair differs at divisor 4, what is the first distinguishing divisor in each case?"
+        },
+        "carelessness": {
+          "label": "Counting ordered pairs only once",
+          "task": "Choose a multiple of four and a number congruent to two modulo four with matching divisibility by three. Swap them and check the original conditions."
+        },
+        "timing": {
+          "label": "Testing thousands of pairs individually",
+          "task": "Make two rows for residues 0 and 2 modulo 4. Split each row by divisibility by 3 and fill the four counts up to 100.",
+          "card": "casework-method"
+        },
+        "connect": {
+          "label": "Showing that the counted pairs all work",
+          "task": "Pick one number from each row with the same divisibility by 3. Check the divisors 1, 2, 3 and 4 in order, then compute the gcd with 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your count after replacing the upper bound 100 by 12. List the qualifying pairs in each divisibility-by-3 group and compare with your formula."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-smt-algebra-5": {
+    "practiceCard": "circle-equation",
+    "insight": "A rotation can change the direction of a point but preserves its distance from the origin. Find the two points at radius five first.",
+    "check": "Choose the point requiring the smaller turn before taking the height-to-run ratio.",
+    "diagnostic": {
+      "question": "Which step in finding the parabola’s smallest rotation needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding the locus of points that can reach (5,0)",
+          "task": "Rotate (5,0) about the origin through several trial angles. Which equation do all the possible starting points satisfy?",
+          "card": "circle-equation"
+        },
+        "starting": {
+          "label": "Combining the two coordinate equations",
+          "task": "Write a general point on the original parabola. Substitute its two coordinates in the squared-distance formula.",
+          "card": "distance-midpoint"
+        },
+        "recognition": {
+          "label": "Reducing the fourth-degree equation",
+          "task": "Replace x² by t in x⁴+x²=25. Which root of the resulting quadratic is allowed for t?"
+        },
+        "carelessness": {
+          "label": "Confusing x² with the angle’s tangent",
+          "task": "Draw a right triangle from the origin to (x,x²) for x>0. Label the rise and run and divide them in the correct order."
+        },
+        "timing": {
+          "label": "Rotating the entire parabola algebraically",
+          "task": "Instead of following all its points, follow the target backward around the origin. Which single distance condition replaces the rotation formulas?"
+        },
+        "connect": {
+          "label": "Choosing the smaller of the two turns",
+          "task": "Mark the two intersections above the horizontal axis. Compare their angles with the positive axis and identify the acute one.",
+          "card": "polar-coordinates"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Place the source point at (5 cos θ,5 sin θ) in the first quadrant. Substitute into y=x² and check that your angle gives a point on both curves."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmt-algebra-8": {
+    "practiceCard": "vietas-general",
+    "insight": "Subtracting twice the pairwise root sum from the squared perimeter gives twice the squared hypotenuse.",
+    "check": "Use the coefficient ratio to determine the shape, then use the constant term to determine its scale.",
+    "diagnostic": {
+      "question": "Which step in recovering the triangle from the cubic needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Reading the triangle’s data from the coefficients",
+          "task": "Expand (w−a)(w−b)(w−c). Match the signs of its three lower coefficients with r, s and the given constant term.",
+          "card": "vietas-general"
+        },
+        "starting": {
+          "label": "Choosing which side to isolate",
+          "task": "Label c as the hypotenuse. Replace a²+b² by c² in the sum of the three squared roots. Which side remains?"
+        },
+        "recognition": {
+          "label": "Relating r² and s to the hypotenuse",
+          "task": "Expand (a+b+c)² and remove twice the pairwise products. Apply Pythagoras to the remaining three terms.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Taking the wrong square root of the ratio",
+          "task": "Square √2−1 and compare it with 3−2√2. Both the perimeter and hypotenuse are positive. Which sign is possible?"
+        },
+        "timing": {
+          "label": "Trying to solve the cubic for three separate roots",
+          "task": "Normalize by dividing the squared-root-sum equation by r². Recover c/r before considering the product of the three sides."
+        },
+        "connect": {
+          "label": "Proving that the two legs are equal",
+          "task": "Square a+b=√2 c, substitute c²=a²+b² and collect the result into one square. What does it say about a and b?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Set the legs to t and ut with u>0. Substitute c=t√(1+u²) in the coefficient ratio and check which ratios u attain it before setting t."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pumac-division-a-algebra-4": {
+    "practiceCard": "products-over-roots",
+    "insight": "At input 1 each pair contributes two single-index factors. Their multiplicities depend only on the number of possible partners.",
+    "check": "Count occurrences of one fixed index before raising the single-index product to a power.",
+    "diagnostic": {
+      "question": "Which step in turning the pair product into polynomial values needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Turning roots into factors at input 1",
+          "task": "Start with a monic quadratic with roots 2 and 3. Compute its value at 1 from the individual factors, then write the corresponding product for Q.",
+          "card": "products-over-roots"
+        },
+        "starting": {
+          "label": "Factoring the expression from one pair",
+          "task": "Let u=1/rᵢ and v=1/rⱼ. Multiply (1−u)(1−v) and identify the factor contributed by this pair.",
+          "card": "root-transformations"
+        },
+        "recognition": {
+          "label": "Finding how many times each index appears",
+          "task": "For four indices write all six unordered pairs and tally the appearances of index 1. Repeat the count mentally for ten indices."
+        },
+        "carelessness": {
+          "label": "Confusing the number of pairs with the exponent",
+          "task": "Count all one-index factors in the 45 pair factors in two ways. What exponent on a product of ten factors gives that total?"
+        },
+        "timing": {
+          "label": "Trying to reconstruct all ten roots",
+          "task": "Write the numerator and denominator of the product of (rᵢ−1)/rᵢ. Which two evaluations of P already give these products?",
+          "card": "products-over-roots"
+        },
+        "connect": {
+          "label": "Going from the ninth power to the requested log",
+          "task": "Write u=log₂|P(1)|. Take base-two logarithms of 2=(|P(1)|/2)⁹ and solve the resulting linear equation."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your product formula on three nonzero roots, such as 2, 3 and 4. Compare the three pair factors with the repeated one-index factors."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-smt-number-theory-5": {
+    "practiceCard": "brahmagupta-fibonacci",
+    "insight": "Multiplying by the two conjugates of 1+3i gives two different square-sum representations with the same total.",
+    "check": "Use the absolute values of both coordinates of each product and check that all four are distinct.",
+    "diagnostic": {
+      "question": "Which step in finding four possible values of n needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Multiplying two sums of squares",
+          "task": "Expand (ac−bd)²+(ad+bc)². Identify the product of two sums of squares, then see what changes if d is replaced by −d.",
+          "card": "brahmagupta-fibonacci"
+        },
+        "starting": {
+          "label": "Using the supplied decomposition of 1538",
+          "task": "Divide 15380 by 1538. Express the quotient as a sum of two squares and write down the two complex numbers with those coordinates."
+        },
+        "recognition": {
+          "label": "Getting a second representation",
+          "task": "Compare multiplying 13+37i by 1+3i and by 1−3i. Explain why the magnitudes agree even though the coordinates change.",
+          "card": "complex-modulus-argument"
+        },
+        "carelessness": {
+          "label": "Discarding a coordinate with a negative sign",
+          "task": "Given (−98)²+76²=15380, list both positive choices of n it produces. Apply the same rule to the other pair."
+        },
+        "timing": {
+          "label": "Testing integers one at a time",
+          "task": "Use the fixed product 10·1538 and the square-sum identity to construct two pairs before testing any further n.",
+          "card": "brahmagupta-fibonacci"
+        },
+        "connect": {
+          "label": "Knowing when the list is complete",
+          "task": "Check positivity and distinctness for the four coordinates you found. Which information in the problem now makes further searching unnecessary?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try the same construction on 10·13 using 13=2²+3². Record the two pairs and compare them with those found by your method."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-bmt-geometry-5": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "The next side is the hypotenuse of a corner triangle. Its squared length already gives the next area.",
+    "check": "Start the series with the unit square and reduce the fraction before extracting the square-free part.",
+    "diagnostic": {
+      "question": "Which step in summing the areas of the nested squares needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Turning a new side length into an area ratio",
+          "task": "Use an old square of side 2020. Mark the two legs at B leading to the new vertices. Compare the square of their hypotenuse with the area 2020².",
+          "card": "similar-figures-ratios"
+        },
+        "starting": {
+          "label": "Locating the weighted points on their sides",
+          "task": "Compute the coordinates of A₂ and B₂ in the unit square. Which one is near B₁ and which is near C₁?"
+        },
+        "recognition": {
+          "label": "Seeing why the same ratio applies again",
+          "task": "Rotate the old and new points about the old center by a quarter-turn. Trace all four images of A′ and explain why the next four vertices form a square."
+        },
+        "carelessness": {
+          "label": "Starting the series at the wrong square",
+          "task": "List the areas for i=1, 2 and 3 in terms of r. Which term does r/(1−r) omit?",
+          "card": "geometric-series"
+        },
+        "timing": {
+          "label": "Expanding the large numerator",
+          "task": "Simplify 2020²−2019²−1 using a difference of squares. Use this value to evaluate 1/(1−r)."
+        },
+        "connect": {
+          "label": "Recovering a, b and the smallest c",
+          "task": "Reduce 2020²/4038 first. Show why 1010 and 2019 are coprime, then identify the square part and the square-free part of the numerator."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Subtract the four congruent corner triangles from the old square. Compare their combined area fraction with 1−r from the side-length calculation."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-a-geometry-2": {
+    "practiceCard": "orthocenter-properties",
+    "insight": "The reflected orthocenter gives a length on the altitude. In triangle ABD that same altitude line is a base, so its unknown chord length cancels.",
+    "check": "Use distances to the line BC for the area ratio, then report the fraction for the squared radius.",
+    "diagnostic": {
+      "question": "Which step in finding the squared circumradius needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Identifying the second point on the altitude",
+          "task": "Reflect H across BC. Locate the reflected point on the altitude from A and use the orthocenter reflection property to identify it on the circumcircle.",
+          "card": "orthocenter-properties"
+        },
+        "starting": {
+          "label": "Using the given ratio of triangle areas",
+          "task": "Draw both altitudes to the shared base BC. Write the ratio of their lengths, using ordinary positive distances.",
+          "card": "same-base-area-ratio"
+        },
+        "recognition": {
+          "label": "Eliminating the distance along BC",
+          "task": "Draw right triangles ABF and DBF. Write the two Pythagorean equations and subtract before trying to find BF."
+        },
+        "carelessness": {
+          "label": "Using a factor of five on squared lengths",
+          "task": "Call FH one unit. Find AF and compare AF² with FH². Which multiplier belongs in the equation for 6²−2²?"
+        },
+        "timing": {
+          "label": "Trying to find all three sides of ABC",
+          "task": "Look at triangle ABD instead. Express its area using base AD and compare this with the three-side circumradius formula.",
+          "card": "circumradius-area"
+        },
+        "connect": {
+          "label": "Handling a perpendicular foot outside a segment",
+          "task": "Draw the line AD as the base line of triangle ABD. Locate the perpendicular from B to that line and explain why its length still works in the area formula."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use coordinates F=(0,0), B=(u,0), D=(0,d), A=(0,a). Solve for u² from the two known distances and a²=25d². Use it to check your radius."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-smt-general-17": {
+    "practiceCard": "angle-between-lines",
+    "insight": "The 20–21–29 triangle gives both rays’ rise and run. Their directions can be compared without finding either angle separately.",
+    "check": "Measure both slopes from the same square side and verify that the requested angle is acute.",
+    "diagnostic": {
+      "question": "Which part of finding the angle between AX and AY needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Using slopes to subtract two directions",
+          "task": "For slopes m and n of two rays, write the tangent of their angle difference. Try slopes 1/3 and 2 and check the simplification.",
+          "card": "angle-between-lines"
+        },
+        "starting": {
+          "label": "Recovering the side of the square",
+          "task": "In right triangle XCY label the hypotenuse and the known leg. Find CX, then add BX to obtain the full square side.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Finding the run of ray AY",
+          "task": "Place AB horizontally. Mark CY=21 on the opposite side, then label DY before writing the rise and run from A to Y."
+        },
+        "carelessness": {
+          "label": "Using the reciprocal slope for only one ray",
+          "task": "Use A=(0,0) and mark X=(35,15), Y=(14,35). Write rise over run for both and check which ray is steeper."
+        },
+        "timing": {
+          "label": "Approximating two inverse tangents",
+          "task": "Put 5/2 and 3/7 directly into the angle-difference formula. Simplify its numerator and denominator separately.",
+          "card": "angle-between-lines"
+        },
+        "connect": {
+          "label": "Choosing the angle from its tangent",
+          "task": "Place AX and AY within angle BAD. Bound the angle between the rays before using the fact that its tangent is one."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Rotate Y through a right angle about A onto the extension of BC. Compare the distance to X before and after rotation. Which triangles now match by SSS?",
+          "card": "rotation-trick"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-bmt-discrete-math-10": {
+    "practiceCard": "crt",
+    "insight": "Completing the square turns the image into square residues. Roots divisible by p produce p² times the same problem two exponents lower.",
+    "check": "Include zero once in each prime-power count, including the lone class modulo one.",
+    "diagnostic": {
+      "question": "Where did counting the values of the quadratic modulo the prime powers get difficult?",
+      "choices": {
+        "concept": {
+          "label": "Combining the 3-part and the 5-part",
+          "task": "Choose one square modulo 9 and one modulo 5. Apply CRT to their roots and square the result. Explain why every pair of square residues can occur.",
+          "card": "crt"
+        },
+        "starting": {
+          "label": "Replacing x²+x by a square",
+          "task": "Complete the square in 4(x²+x)+1. Why do the substitutions on both input and output permute the classes for odd n?"
+        },
+        "recognition": {
+          "label": "Counting only the unit squares",
+          "task": "For units a and b modulo 27 with a²=b², factor their difference. Can 3 divide both factors? Pair the unit roots to count different outputs.",
+          "card": "eulers-totient"
+        },
+        "carelessness": {
+          "label": "Counting the zero output more than once",
+          "task": "List the squares of 0,3,6 modulo 9. Separate the number of roots you used from the number of different outputs."
+        },
+        "timing": {
+          "label": "Tabulating every residue for high powers",
+          "task": "At modulus 81, write every nonunit root as 3u. Which smaller modulus distinguishes the outputs 9u²?",
+          "card": "p-adic-valuation"
+        },
+        "connect": {
+          "label": "Factoring the double sum",
+          "task": "Write the four terms for i,j from 0 to 1 as products of prime-power counts. Factor this small sum before extending the bounds to 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test the method by listing x²+x modulo 15. Compare the number of outputs with the product of the two counts modulo 3 and 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-a-number-theory-6": {
+    "practiceCard": "lte-lemma",
+    "insight": "For an odd p, dividing the geometric sum by p separates two coprime factors of a square. For p=2 the equation becomes a Pell equation.",
+    "check": "Check the original quotient for each surviving pair and include p once per pair in the final sum.",
+    "diagnostic": {
+      "question": "Which reduction in the prime-pair search needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Explaining why exactly one p divides the geometric sum",
+          "task": "Set q=1+pt. Expand qʲ modulo p², then sum from j=0 to p−1. Where do you use that p is odd?",
+          "card": "lte-lemma"
+        },
+        "starting": {
+          "label": "Extracting a restriction from integrality",
+          "task": "Reduce qᵖ−1 modulo p using Fermat. Which number one away from q must be a multiple of p?",
+          "card": "fermats-little-theorem"
+        },
+        "recognition": {
+          "label": "Proving the two factors are coprime",
+          "task": "Take a prime divisor r of q−1 other than p. Reduce each term of 1+q+⋯+qᵖ⁻¹ modulo r. Could r divide the sum divided by p?"
+        },
+        "carelessness": {
+          "label": "Missing a prime or keeping a composite",
+          "task": "List even m up to 14 having an odd prime factor. Compute m²+1 for each, check primality, and label the possible p."
+        },
+        "timing": {
+          "label": "Squaring large numbers to test candidates",
+          "task": "For q=197 reduce q modulo 11 first. Evaluate the quotient for p=7 modulo 11 and compare it with the list of square residues.",
+          "card": "squares-mod-small"
+        },
+        "connect": {
+          "label": "Knowing the p=2 list is exhaustive",
+          "task": "Apply the inverse Pell step (3q−4s,3s−2q) to (17,12) and then to (3,2). Use q²=2s²+1 to explain why the descent works for every s≥2.",
+          "card": "pell-equation"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your search on the smaller bound p,q≤40. Exhibit all pairs you retain and give the reason each rejected odd value of p cannot work."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-smt-discrete-4": {
+    "practiceCard": "geometric-distribution",
+    "insight": "A blue draw leaves the drawer in exactly the same state. Only a red draw changes the chance of success on the next draw.",
+    "check": "Include the successful red draw in each wait.",
+    "diagnostic": {
+      "question": "Which part of the two-red-sock waiting time needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Recognizing the wait for a red draw",
+          "task": "In a drawer with one red and two blue socks, write the probabilities that the first red appears on draw 1, 2 or 3. Which geometric distribution is this?",
+          "card": "geometric-distribution"
+        },
+        "starting": {
+          "label": "Tracking what stays in the drawer",
+          "task": "Starting from two red and one blue, list the contents after a blue draw and after a red draw. Count the total socks in each case."
+        },
+        "recognition": {
+          "label": "Changing the probability after the first red",
+          "task": "Set aside a drawn red sock and insert a blue one. What is the chance of a red draw now? Does another blue draw change it?"
+        },
+        "carelessness": {
+          "label": "Counting only the blue failures",
+          "task": "With one red remaining, compare the number of blue draws before success with the total number of draws through success. Which one does x count?"
+        },
+        "timing": {
+          "label": "Listing arbitrarily long draw sequences",
+          "task": "Split the process at the first red. For each phase, use its fixed chance of success to find the mean number of draws.",
+          "card": "geometric-distribution"
+        },
+        "connect": {
+          "label": "Combining the two waits",
+          "task": "Name the draw count up to the first red and the additional count through the second red. Express x as their sum before taking expectations.",
+          "card": "expected-value"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Let E₁ be the expected remaining draws with one red. Condition on the next sock, solve that equation and use E₁ in the equation for two reds.",
+          "card": "states-recursion-prob"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2020-bmt-geometry-4": {
     "practiceCard": "tangent-facts",
     "insight": "One perpendicular serves twice. The radius to a tangency point is also the perpendicular bisector of the entire sightline chord.",

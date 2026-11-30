@@ -119,7 +119,7 @@ How many ordered triples of nonzero integers $(a,b,c)$ satisfy $2abc=a+b+c+4$?
 === division-a-number-theory-3
 Find the sum (in base $10$) of the three greatest numbers less than $1000_{10}$ that are palindromes in both base $10$ and base $5$.
 === division-a-number-theory-4
-Given two positive integers $a\ne b$, let $f(a,b)$ be the smallest integer that divides exactly one of $a,b$, but not both. Determine the number of pairs of positive integers $(x,y)$, where $x\ne y$, $1\le x,y\le100$ and $\gcd(f(x,y),\gcd(x,y))=2$.
+Given two positive integers $a\ne b$, let $f(a,b)$ be the smallest positive integer that divides exactly one of $a,b$, but not both. Determine the number of pairs of positive integers $(x,y)$, where $x\ne y$, $1\le x,y\le100$ and $\gcd(f(x,y),\gcd(x,y))=2$.
 === division-a-number-theory-5
 We say that a positive integer $n$ is divable if there exist positive integers $1<a<b<n$ such that, if the base-$a$ representation of $n$ is $\sum_{i=0}^{k_1}a_ia^i$, and the base-$b$ representation of $n$ is $\sum_{i=0}^{k_2}b_ib^i$, then for all positive integers $c>b$, we have that $\sum_{i=0}^{k_2}b_ic^i$ divides $\sum_{i=0}^{k_1}a_ic^i$. Find the number of non-divable $n$ such that $1\le n\le100$.
 === division-a-number-theory-6
@@ -139,7 +139,7 @@ How many ordered triples of nonzero integers $(a,b,c)$ satisfy $2abc=a+b+c+4$?
 === division-b-number-theory-5
 Find the sum (in base $10$) of the three greatest numbers less than $1000_{10}$ that are palindromes in both base $10$ and base $5$.
 === division-b-number-theory-6
-Given two positive integers $a\ne b$, let $f(a,b)$ be the smallest integer that divides exactly one of $a,b$, but not both. Determine the number of pairs of positive integers $(x,y)$, where $x\ne y$, $1\le x,y\le100$ and $\gcd(f(x,y),\gcd(x,y))=2$.
+Given two positive integers $a\ne b$, let $f(a,b)$ be the smallest positive integer that divides exactly one of $a,b$, but not both. Determine the number of pairs of positive integers $(x,y)$, where $x\ne y$, $1\le x,y\le100$ and $\gcd(f(x,y),\gcd(x,y))=2$.
 === division-b-number-theory-7
 We say that a positive integer $n$ is divable if there exist positive integers $1<a<b<n$ such that, if the base-$a$ representation of $n$ is $\sum_{i=0}^{k_1}a_ia^i$, and the base-$b$ representation of $n$ is $\sum_{i=0}^{k_2}b_ib^i$, then for all positive integers $c>b$, we have that $\sum_{i=0}^{k_2}b_ic^i$ divides $\sum_{i=0}^{k_1}a_ic^i$. Find the number of non-divable $n$ such that $1\le n\le100$.
 === division-b-number-theory-8

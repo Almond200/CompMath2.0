@@ -6259,8 +6259,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): place the other letters, then the I's in the gaps."
     ],
     "2019 SMT Discrete, Problem 4": [
-      2300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): expected draws from the one-red state, with the drawer growing."
+      1650,
+      "2300 to 1650. Like 2017 AMC 10A #19 (1600), a simple split makes each case familiar. Track the red count while the drawer size stays three. A blue draw leaves the state fixed, so there are just two geometric waiting times to add."
     ],
     "2019 SMT Discrete, Problem 5": [
       1900,
@@ -6463,8 +6463,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): a cubic in x + y; take its largest real root."
     ],
     "2021 SMT Algebra, Problem 5": [
-      2400,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): rotate the point instead of the curve."
+      1850,
+      "2400 to 1850. The 1600-rated 2018 PUMaC B Geometry #2 anchor uses a right triangle once the section is drawn. Here recognizing that rotation preserves distance produces the circle of radius 5. Intersecting it with the parabola leaves a quadratic, and the nearer direction gives the tangent directly."
     ],
     "2021 SMT Algebra, Problem 6": [
       2400,
@@ -6543,8 +6543,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): n = pq gives p + q and pq from sigma and phi."
     ],
     "2021 SMT Number Theory, Problem 5": [
-      2300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): multiply 1538 = 13^2 + 37^2 by 10 = 1^2 + 3^2 in two ways."
+      2000,
+      "2300 to 2000. The 2000-rated 2018 AMC 10B #16 anchor hinges on one structural identity. Here the supplied decomposition of 1538 points directly to the product-of-two-sums-of-squares identity for 10·1538. The promised count makes it sufficient to exhibit four distinct coordinates."
     ],
     "2021 SMT Number Theory, Problem 6": [
       2400,
@@ -8515,8 +8515,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): the circle's area equals the hexagon's."
     ],
     "2019 SMT General, Problem 17": [
-      2000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): the side is 36; rotate to show a 45-degree angle."
+      1900,
+      "2000 to 1900. Like 2018 AMC 10B #16 (2000), one reformulation makes the remaining calculation direct. The 20–21–29 right triangle gives a side of 35, then two rational slopes give the angle by one subtraction formula. A quarter-turn gives an alternative without trigonometry."
     ],
     "2019 SMT General, Problem 18": [
       1800,
@@ -24303,8 +24303,8 @@
       "Reviewed against the printed paper. The exponent permutes the nontrivial roots into reciprocal pairs, each contributing one."
     ],
     "2021 BMT Algebra, Problem 8": [
-      2290,
-      "Parametrize right-triangle roots through their leg sum and hypotenuse, force equality in the quadratic mean bound and use the fixed root product for scale. Rescaled 2026-11-20 (owner review of difficulty inflation): BMT estimates matched HMMT February at every position in the paper, though BMT is the easier tournament; every BMT estimate was mapped by one increasing scale, keeping their order, to sit between HMMT November and February."
+      2250,
+      "2290 to 2250. As in 2018 AMC 10B #16 (2000), replacing a long expression by a structural identity removes most of the algebra. Here Vieta and Pythagoras together identify the hypotenuse’s share of the perimeter, then equality of the legs fixes the shape before the root product sets its scale."
     ],
     "2021 BMT Algebra, Problem 9": [
       3340,
@@ -24335,8 +24335,8 @@
       "Classify three-digit reversal sums by carry structure and their three-digit versus four-digit palindrome outcome. Rescaled 2026-11-20 (owner review of difficulty inflation): BMT estimates matched HMMT February at every position in the paper, though BMT is the easier tournament; every BMT estimate was mapped by one increasing scale, keeping their order, to sit between HMMT November and February."
     ],
     "2021 BMT Discrete Math, Problem 6": [
-      2080,
-      "Factor a prescribed divisor count of a self-power and bound the compatible prime exponent patterns. Rescaled 2026-11-20 (owner review of difficulty inflation): BMT estimates matched HMMT February at every position in the paper, though BMT is the easier tournament; every BMT estimate was mapped by one increasing scale, keeping their order, to sit between HMMT November and February."
+      2100,
+      "2080 to 2100. As in the 2000-rated 2018 AMC 10B #16 anchor, taking a congruence removes most candidates. The divisor count is 1 modulo n, leaving only primes 2 and 3. A size bound and the prime-power cases finish the enumeration."
     ],
     "2021 BMT Discrete Math, Problem 7": [
       2450,
@@ -24663,8 +24663,8 @@
       "2630 to 2450. As in 2007 AIME I #9 (2400), several deductions must connect. Integer coefficients permit postponing the fractional parts, the third iterate must be compared with the original point, and reversible elimination gives the exact number of representatives in the unit square."
     ],
     "2020 BMT Discrete Math, Problem 10": [
-      2770,
-      "Reviewed against the printed paper. Complete the square, separate the valuations of residues, and factor the double sum using CRT."
+      2700,
+      "2770 to 2700. Like the 2800-rated 2007 AIME I #14 anchor, this takes a structural transformation followed by a proof that a small calculation is exhaustive. Completing the square and CRT separate the primes, but the nonunit residues still require their own recurrence."
     ],
     "2020 BMT Geometry, Problem 1": [
       880,
@@ -24683,8 +24683,8 @@
       "2110 to 2150. The 2000-rated 2018 AMC 10B #17 anchor uses symmetry to identify right triangles. Here the same kind of discovery determines the tangent rays, then a second step divides the visible floor into a near annular sector and two side pieces. The remaining area arithmetic is short."
     ],
     "2020 BMT Geometry, Problem 5": [
-      2130,
-      "Find the area ratio of cyclically weighted squares and sum the infinite geometric area series in its reduced squarefree form. Rescaled 2026-11-20 (owner review of difficulty inflation): BMT estimates matched HMMT February at every position in the paper, though BMT is the easier tournament; every BMT estimate was mapped by one increasing scale, keeping their order, to sit between HMMT November and February."
+      2050,
+      "2130 to 2050. In the 2000-rated 2018 AMC 10B #17 anchor, symmetry reduces unknown lengths to one right triangle. Here quarter-turn symmetry preserves the square at every step, and one Pythagorean calculation gives the area ratio for the entire series."
     ],
     "2020 BMT Geometry, Problem 6": [
       2200,
@@ -24955,8 +24955,8 @@
       "Use closure of a finite image under addition modulo one to classify the possible rational values and sum them. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2020 PUMaC Division A Algebra, Problem 4": [
-      2250,
-      "Express a product over unordered pairs of transformed roots as a power of two polynomial evaluations. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2150,
+      "2250 to 2150 on both papers. Like the 2000-rated 2018 AMC 10B #16 anchor, one factorization simplifies every term at once. The additional step is counting nine appearances of each root index across the pairs. Evaluation at zero and one then supplies the two products."
     ],
     "2020 PUMaC Division A Algebra, Problem 5": [
       2820,
@@ -24995,8 +24995,8 @@
       "Use closure of a finite image under addition modulo one to classify the possible rational values and sum them. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2020 PUMaC Division B Algebra, Problem 6": [
-      2250,
-      "Express a product over unordered pairs of transformed roots as a power of two polynomial evaluations. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2150,
+      "2250 to 2150 on both papers. Like the 2000-rated 2018 AMC 10B #16 anchor, one factorization simplifies every term at once. The additional step is counting nine appearances of each root index across the pairs. Evaluation at zero and one then supplies the two products."
     ],
     "2020 PUMaC Division B Algebra, Problem 7": [
       2820,
@@ -25148,7 +25148,7 @@
     ],
     "2020 PUMaC Division A Number Theory, Problem 4": [
       2200,
-      "Show the least distinguishing divisor is a prime power and count pairs by their two-adic valuations and divisibility by three. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      "Keep 2200 on both papers. As in the 2000-rated 2018 PUMaC B Number Theory #2 anchor, a congruence simplifies the count. Here the solver first proves the least distinguishing positive divisor is a prime power and then checks divisibility by 3 before counting the parity classes."
     ],
     "2020 PUMaC Division A Number Theory, Problem 5": [
       3270,
@@ -25188,7 +25188,7 @@
     ],
     "2020 PUMaC Division B Number Theory, Problem 6": [
       2200,
-      "Show the least distinguishing divisor is a prime power and count pairs by their two-adic valuations and divisibility by three. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      "Keep 2200 on both papers. As in the 2000-rated 2018 PUMaC B Number Theory #2 anchor, a congruence simplifies the count. Here the solver first proves the least distinguishing positive divisor is a prime power and then checks divisibility by 3 before counting the parity classes."
     ],
     "2020 PUMaC Division B Number Theory, Problem 7": [
       3270,
@@ -25451,8 +25451,8 @@
       "Recover the axis and base radius of a right cone from a spatial diameter and its apex. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2019 PUMaC Division A Geometry, Problem 2": [
-      2050,
-      "Reflect an orthocenter to the circumcircle and combine perpendicular chord identities with a fixed triangle-area ratio. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2250,
+      "2050 to 2250 on both papers. As in 2018 AMC 10B #17 (2000), two right triangles share an unknown leg. Here recognizing the reflected orthocenter first turns the area ratio into heights, and choosing ABD for the circumradius formula eliminates an uncomputed chord."
     ],
     "2019 PUMaC Division A Geometry, Problem 3": [
       1850,
@@ -25487,8 +25487,8 @@
       "Recover the axis and base radius of a right cone from a spatial diameter and its apex. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2019 PUMaC Division B Geometry, Problem 3": [
-      2050,
-      "Reflect an orthocenter to the circumcircle and combine perpendicular chord identities with a fixed triangle-area ratio. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2250,
+      "2050 to 2250 on both papers. As in 2018 AMC 10B #17 (2000), two right triangles share an unknown leg. Here recognizing the reflected orthocenter first turns the area ratio into heights, and choosing ABD for the circumradius formula eliminates an uncomputed chord."
     ],
     "2019 PUMaC Division B Geometry, Problem 4": [
       1850,
@@ -25532,7 +25532,7 @@
     ],
     "2019 PUMaC Division A Number Theory, Problem 6": [
       2820,
-      "Restrict a prime-pair square quotient with Fermat and valuations, then exhaust the remaining primes below two hundred. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      "Keep 2820. In the 2800-rated 2007 AIME I #14 anchor an invariant turns a nonlinear recurrence into a tractable one. Here Fermat and a coprime factorization reduce every odd prime to three candidates, and an independent Pell equation handles p=2. Both reductions need completeness arguments."
     ],
     "2019 PUMaC Division A Number Theory, Problem 7": [
       3500,

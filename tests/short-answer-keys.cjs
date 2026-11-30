@@ -536,6 +536,11 @@ for (const slug of ['2019-pumac-division-a-number-theory-4', '2019-pumac-divisio
   check(slug, '1013', 'Correct');
   check(slug, '2017', 'Incorrect');
 }
+for (const slug of ['2020-pumac-division-a-number-theory-4', '2020-pumac-division-b-number-theory-6']) {
+  assert.match(window.MATH_STATEMENTS[slug].s, /smallest positive integer that divides/, slug);
+  check(slug, '706', 'Correct');
+  check(slug, '1546', 'Incorrect');
+}
 const alternativesProblem = '2017-pumac-division-a-algebra-6';
 check(alternativesProblem, '2', 'Correct');
 check(alternativesProblem, '3', 'Correct');
