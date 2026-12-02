@@ -1,5 +1,661 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2023-bmt-discrete-math-7": {
+    "practiceCard": "total-expectation",
+    "insight": "For opposite sides the difference between the pieces has the same distribution as the length of a random interval. A third point measures its mean length.",
+    "check": "Both conditional answers must describe the larger area minus the smaller. Weight adjacent and opposite sides in the ratio two to one.",
+    "diagnostic": {
+      "question": "Which step in finding the expected extra cookie needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Deciding how often each kind of cut occurs",
+          "task": "Fix the first side and list the three eligible second sides. Group them by whether the two sides share a corner.",
+          "card": "total-expectation"
+        },
+        "starting": {
+          "label": "Finding the smaller piece for adjacent sides",
+          "task": "Mark the two distances from the common corner. Write the triangle’s area and use the unit total to express the difference of the pieces."
+        },
+        "recognition": {
+          "label": "Turning the opposite-side area into a simple spacing",
+          "task": "For heights U and V measured from the same base, find the trapezoid area. Rewrite the absolute difference between the pieces as the distance between U and 1−V.",
+          "card": "geometric-probability"
+        },
+        "carelessness": {
+          "label": "Dropping the absolute value for opposite sides",
+          "task": "Try endpoints with both heights near zero, then both near one. Identify which piece is larger in each drawing."
+        },
+        "timing": {
+          "label": "Integrating over both halves of the unit square",
+          "task": "On an untimed retry, draw a third uniform point on the interval. Conditional on the first two points, what is its probability of landing between them?"
+        },
+        "connect": {
+          "label": "Finding the mean distance between two random points",
+          "task": "List the six orders of three labeled uniform points. In how many is the third point between the first two?",
+          "card": "symmetry-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you integrated the opposite-side case, check that the two triangles separated by U+V=1 contribute equally. Then weight that conditional mean by its side-choice probability."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pumac-division-a-geometry-5": {
+    "practiceCard": "right-triangle-altitude",
+    "insight": "At each vertex the same right triangle gives the chord distance. Only the tangent length changes.",
+    "check": "Use 10, 5 and 3 for tangent lengths. Every distance to a chord must be smaller than the exradius.",
+    "diagnostic": {
+      "question": "Which step in measuring the three excircle chords needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Getting the exradius from the original triangle",
+          "task": "Compute the semiperimeter and area from the three sides. Divide the area by s−BC for the A-excircle.",
+          "card": "herons-formula"
+        },
+        "starting": {
+          "label": "Locating the three pairs of equal tangents",
+          "task": "Extend AB past B and AC past C on a sketch. Mark the equal tangent lengths from each vertex, then split BC into BX and XC.",
+          "card": "incircle-excircle-touch"
+        },
+        "recognition": {
+          "label": "Recognizing the projection inside the right triangle",
+          "task": "For one vertex V draw OT and VT, then the perpendicular from T to OV. Use the leg-projection identity to relate OH, OV and the radius.",
+          "card": "right-triangle-altitude"
+        },
+        "carelessness": {
+          "label": "Using a chord’s half-length as its distance to O",
+          "task": "At the chord midpoint H mark OH and HT on different legs. Identify which segment the problem calls h."
+        },
+        "timing": {
+          "label": "Computing three unrelated chord lengths",
+          "task": "On an untimed retry, derive one expression in r and the tangent length t. Substitute the three values only after squaring that expression."
+        },
+        "connect": {
+          "label": "Choosing sine or cosine for an exterior angle",
+          "task": "Trace the tangent rays from B and compare their angle with the interior angle ABC. Repeat at A and halve the central angles.",
+          "card": "half-angle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your formula on one contact chord using both its tangent length and its central half-angle. Confirm that the two squared distances agree."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-algebra-5": {
+    "practiceCard": "casework-method",
+    "insight": "The minimizer moves only along y ≥ 0. The sign of its slope determines which x-values can contribute a finite maximum.",
+    "check": "For each of the two coefficient choices, sketch the allowed half-line and verify that its endpoint maximizes αx.",
+    "diagnostic": {
+      "question": "Which step in reducing the nested optimization needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Reading the slope of the payoff as y varies",
+          "task": "Hold x fixed and collect every term containing y. Sketch the payoff for a positive, zero and negative slope.",
+          "card": "casework-method"
+        },
+        "starting": {
+          "label": "Solving the inner optimization first",
+          "task": "At a fixed x compare the payoff at y=0 with its behavior as y increases. State which x-values can yield a finite inner minimum."
+        },
+        "recognition": {
+          "label": "Deciding when the remaining linear maximum is finite",
+          "task": "Draw the allowed half-line once for γ positive and once for γ negative. Which sign of α makes αx decrease as you move away from the endpoint?"
+        },
+        "carelessness": {
+          "label": "Reversing the inequality for a negative γ",
+          "task": "Set β=3 and γ=−2. Solve 3−2x≥0 and check x=0 and x=2 against the original inequality."
+        },
+        "timing": {
+          "label": "Checking every possible coefficient triple separately",
+          "task": "On an untimed retry, first relate the signs of α and γ. Use positivity to determine β before inserting either numerical value."
+        },
+        "connect": {
+          "label": "Evaluating the endpoint for both sign choices",
+          "task": "Write x=−β/γ and form αx. Substitute (α,γ)=(−2,3) and (3,−2) separately, then add the two maximum values."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test whether your method gives the minimizer an arbitrarily large y when the slope is negative. Check what happens when that slope is exactly zero."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmt-algebra-7": {
+    "practiceCard": "conjugate-root-theorems",
+    "insight": "The two factors share a leading coefficient. In the real case conjugation also dictates exactly which roots the second factor receives.",
+    "check": "Distinguish all complex-coefficient pairs, the real subset, and the pairs Danielle actually adds.",
+    "diagnostic": {
+      "question": "Which step in counting the real and complex polynomial pairs needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Factoring a sum of two polynomial squares",
+          "task": "Multiply (a+ib)(a−ib). Solve the two linear equations for a and b to see how ordered factors recover the original pair."
+        },
+        "starting": {
+          "label": "Using the strict degree condition",
+          "task": "Write the leading term of a. Show why both complex factors share it and how their product fixes its coefficient and degree."
+        },
+        "recognition": {
+          "label": "Choosing roots when the coefficients must be real",
+          "task": "Take one conjugate pair of roots. If U receives the first root, which factor must receive its conjugate? Explain why taking both would repeat a root in UV.",
+          "card": "conjugate-root-theorems"
+        },
+        "carelessness": {
+          "label": "Losing the sign or counting a complementary choice twice",
+          "task": "After choosing five roots for U, write out both possible common leading coefficients. Swapping U and V generally changes b, so track which factor you chose first.",
+          "card": "permutations-combinations"
+        },
+        "timing": {
+          "label": "Trying to solve for all polynomial coefficients",
+          "task": "On an untimed retry, count only the roots of a+ib. Determine the other factor from its complement before recovering a and b."
+        },
+        "connect": {
+          "label": "Distinguishing the added pairs from all pairs",
+          "task": "Draw a box for the 504 total pairs and a smaller box for the 64 real ones. Which region is D, and which subtraction is still required?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Apply your counting rule to x²+1 with deg a greater than deg b. List the allowed real pairs explicitly to check both the signs and the ordering."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pumac-division-a-combinatorics-5": {
+    "practiceCard": "folded-paper",
+    "insight": "Count pairs when they first meet. Reversing a stack preserves the distances within it, so a fold contributes only the pairs newly joined across its crease.",
+    "check": "Run two folds on a 2-by-2 sheet. The increments are 2 and 1, giving the three adjacent distances in the final stack.",
+    "diagnostic": {
+      "question": "Which part of tracking distances through the ten folds needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Seeing which old distances survive a fold",
+          "task": "Label the layers of a three-cell stack A, B, C. Reverse their order and list the two unordered neighboring pairs before and after."
+        },
+        "starting": {
+          "label": "Identifying the one new pair at an overlap",
+          "task": "Place one pile face down onto another. Mark which old faces touch and trace the corresponding cells back to the same top layer.",
+          "card": "folded-paper"
+        },
+        "recognition": {
+          "label": "Finding the separations across one row",
+          "task": "Fold a strip eight cells wide in half. Pair the four centers on opposite sides of the crease and list their four distances.",
+          "card": "folded-paper"
+        },
+        "carelessness": {
+          "label": "Using the wrong width after rotating the sheet",
+          "task": "Start with an 8-by-8 square, fold vertically and rotate. Label the width and height immediately before each of the first two folds."
+        },
+        "timing": {
+          "label": "Trying to follow all 1024 layer labels",
+          "task": "On an untimed retry, keep a running total across every stack. Draw only the new contacts for one fold and describe what happens to the old ones."
+        },
+        "connect": {
+          "label": "Summing the contributions from five pairs of folds",
+          "task": "List the five starting side lengths. Cube each and identify the common ratio between successive paired-fold contributions.",
+          "card": "geometric-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare folding left versus right on a 4-by-4 sheet. Check that each choice contributes the same set of distances in each row, even when the final layer orders differ."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-geometry-5": {
+    "practiceCard": "area-by-pieces",
+    "insight": "Extend each segment through the midpoint of a cut to the original vertex. The three pentagons then sit inside equal triangles with two half-cuts removed from each.",
+    "check": "The three recovered squares must add to 72 and each must be less than 36, since each cut has side less than six.",
+    "diagnostic": {
+      "question": "Which step from the three pentagon areas to the product abc needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Seeing an equal-area triangle around each pentagon",
+          "task": "Draw OA, OB and OC all the way to the original vertices. Identify the two pieces removed from the triangle OAB.",
+          "card": "area-by-pieces"
+        },
+        "starting": {
+          "label": "Turning the ratio into actual pentagon areas",
+          "task": "Measure all areas in units of √3. Subtract the removed total from the original area, then distribute the remainder in the ratio 5:6:7."
+        },
+        "recognition": {
+          "label": "Recognizing that each median bisects a cut",
+          "task": "In the corner at A, draw the angle bisector to the midpoint of the cut edge. Explain why the two parts of that equilateral triangle have equal area.",
+          "card": "equilateral-triangle-facts"
+        },
+        "carelessness": {
+          "label": "Subtracting a full corner triangle from one pentagon",
+          "task": "Write the area of the entire side-a cut in units of √3. Mark the part inside OAB and halve its area."
+        },
+        "timing": {
+          "label": "Trying to find all the individual hexagon side lengths",
+          "task": "On an untimed retry, work with a², b² and c². Use the pentagons to find just their pair sums before taking any square roots."
+        },
+        "connect": {
+          "label": "Recovering the individual squares without assigning labels",
+          "task": "Add all three pair sums and divide by two. Subtract a pair sum from that total to recover the missing square."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use your side lengths to reconstruct the three pentagon areas. Check their sum and ratio before multiplying the three lengths."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmt-geometry-8": {
+    "practiceCard": "trig-telescoping-product",
+    "insight": "Successive central half-angles halve. The double-angle formula turns each new radius factor into a quotient with the previous angle.",
+    "check": "For the square the radius must grow from 1 to √2. At the other end of the calculation, turn the limiting radius into an area.",
+    "diagnostic": {
+      "question": "Which step between the first square and the limiting circle needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Relating the new circumradius to the old radius",
+          "task": "Draw one central wedge of the square and bisect it. Label the old radius as apothem and the new radius as hypotenuse.",
+          "card": "regular-polygon-area"
+        },
+        "starting": {
+          "label": "Finding the half-angle at the center",
+          "task": "For an octagon, write down its full central angle and then halve it. Repeat for a polygon with 2ⁿ sides."
+        },
+        "recognition": {
+          "label": "Turning the secants into a telescoping product",
+          "task": "Solve the sine double-angle identity for sec θ. Compare the denominator for θ=π/8 with the numerator for θ=π/4.",
+          "card": "double-angle"
+        },
+        "carelessness": {
+          "label": "Dropping a factor of two or inverting the ratio",
+          "task": "Test your expression for the first two radii. Verify r₂=√2 and check how many factors of two appear when the product ends at N."
+        },
+        "timing": {
+          "label": "Trying to approximate each new radius numerically",
+          "task": "On an untimed retry, write the first three secants as sine quotients and cancel before evaluating any trigonometric value.",
+          "card": "trig-telescoping-product"
+        },
+        "connect": {
+          "label": "Taking the small-angle limit and returning an area",
+          "task": "Rewrite 2ᴺ⁻¹ sin(π/2ᴺ) as a constant times sin θ/θ. Find the radius limit in radians, then apply the circle area formula."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For a fixed unit circle, the inscribed regular 2ᴺ-gon has perimeter 2ᴺ⁺¹ sin(π/2ᴺ). Relate this to your radius sequence and use the limiting circumference."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pumac-division-a-number-theory-5": {
+    "practiceCard": "bijection-method",
+    "insight": "Count one free value per chain. Counting the arrows that stay inside the square is easier from their starting points.",
+    "check": "Verify both the upper bound and attainability: distinct chains get distinct values, including when the domain extends outside the box.",
+    "diagnostic": {
+      "question": "Which step in counting the independent function values needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Seeing which input pairs must share a value",
+          "task": "Start at (1,1) and apply T twice. Draw arrows between the three points and label each with the same function value."
+        },
+        "starting": {
+          "label": "Turning a count of values into a count of chains",
+          "task": "Draw chains of two and four vertices. Count vertices minus arrows in each, then apply the same count across the whole grid.",
+          "card": "bijection-method"
+        },
+        "recognition": {
+          "label": "Ruling out two separate chains that later merge",
+          "task": "Compute the determinant of T. If Tᵃu=Tᵇv with a≥b, cancel b applications of T and state how u and v are related."
+        },
+        "carelessness": {
+          "label": "Splitting the y-bound at the wrong x",
+          "task": "Compare 50−x and 100−3x at x=24, 25 and 26. At x=33 and 34, check whether any positive y remains."
+        },
+        "timing": {
+          "label": "Solving for inverse images and managing congruences",
+          "task": "On an untimed retry, count starting points with T(x,y) still in the box. Write both upper bounds on y before doing a sum."
+        },
+        "connect": {
+          "label": "Finishing the two arithmetic sums",
+          "task": "Count the terms from 49 down to 25 and from 22 down to 1 in steps of three. Use first and last terms to compute each sum.",
+          "card": "arithmetic-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "The update adds 2x+y to both coordinates. Track x−y and the factor by which 2x+y changes, then use those quantities to check which grid points can share a chain."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-smt-algebra-5": {
+    "practiceCard": "am-gm",
+    "insight": "Use the y² term twice. That brings all three variable exponents in the product up to four.",
+    "check": "After AM–GM, reconstruct positive x, y and z from the equality conditions and check their product.",
+    "diagnostic": {
+      "question": "Which step in maximizing the expression with fixed xyz needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding a fixed product for AM–GM",
+          "task": "Multiply x⁴, y² and z⁴ once each. Which variable is two powers short of making a pure power of xyz?",
+          "card": "am-gm"
+        },
+        "starting": {
+          "label": "Deciding what to maximize or minimize",
+          "task": "Substitute xyz=10 into the first term. Factor 3 out of the three remaining terms and identify the quantity whose minimum is needed."
+        },
+        "recognition": {
+          "label": "Choosing the two equal parts of the middle term",
+          "task": "Split 4y² into two equal terms. Compute the product of the four new summands, including all numerical coefficients.",
+          "card": "am-gm"
+        },
+        "carelessness": {
+          "label": "Forgetting the coefficient outside the AM–GM sum",
+          "task": "Write down the minimum after the factor of 3 has been removed. Put it back before subtracting from 1000."
+        },
+        "timing": {
+          "label": "Substituting for z and expanding a two-variable expression",
+          "task": "On an untimed retry, keep xyz intact. Look at exponents in a product of summands before choosing a substitution."
+        },
+        "connect": {
+          "label": "Checking the equality values are attainable",
+          "task": "Set all four summands equal to 20. Compute (xyz)⁴ from the resulting three equations and choose compatible signs."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare your candidate with the equality point x⁴=20, y²=10, z⁴=5. Identify the step that proves no larger value is possible."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmt-discrete-math-6": {
+    "practiceCard": "complementary-counting",
+    "insight": "Testing the arrangement with the largest linear coefficient settles whether any arrangement works. Failures then have two very small exponent gaps.",
+    "check": "Include discriminant zero among failures, and give a triple with two equal slips exactly three ordered placements.",
+    "diagnostic": {
+      "question": "Which step in counting the successful coefficient draws needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding the best arrangement of the three coefficients",
+          "task": "Try each possible linear coefficient from 1, 2 and 8. Check how choosing the largest affects both terms of the discriminant.",
+          "card": "quadratic-formula"
+        },
+        "starting": {
+          "label": "Counting failures instead of every possible success",
+          "task": "With the largest exponent k in the middle coefficient, write the inequality for the best arrangement to fail. What does it say about the two downward gaps?",
+          "card": "complementary-counting"
+        },
+        "recognition": {
+          "label": "Listing every allowed pair of exponent gaps",
+          "task": "List all unordered pairs of nonnegative integers whose sum is at most two. Convert each pair back to a triple with maximum exponent k."
+        },
+        "carelessness": {
+          "label": "Including a repeated real root as a success",
+          "task": "Test the slips 1, 1 and 2. Compute the best discriminant and compare the resulting number of distinct roots with the question."
+        },
+        "timing": {
+          "label": "Testing all six coefficient arrangements for each draw",
+          "task": "On an untimed retry, order only the exponents. Prove that moving the largest coefficient onto x cannot decrease the discriminant."
+        },
+        "connect": {
+          "label": "Restoring draw order and respecting the exponent boundaries",
+          "task": "For the triple (k,k,k−2), list the allowed k and the possible positions of the smallest draw. Repeat for three equal values."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you counted successes directly, group them by their largest exponent. For each group compare success plus failure with the number of ordered triples having that maximum."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pumac-division-a-algebra-6": {
+    "practiceCard": "factor-remainder-theorem",
+    "insight": "Subtracting f(p) takes care of one root automatically. The coefficient of the first power of x−p decides whether that root is repeated.",
+    "check": "Evaluate the quartic at the two proposed integer roots, then count both complex conjugates separately when summing moduli.",
+    "diagnostic": {
+      "question": "Which step in identifying the polynomial’s double attractors needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Recognizing what the second factor of x−p requires",
+          "task": "Write g(x) = (x−p)h(x). Differentiate once and evaluate at p. Which condition on h(p) gives a second factor?",
+          "card": "factor-remainder-theorem"
+        },
+        "starting": {
+          "label": "Shifting the polynomial to test divisibility",
+          "task": "Replace x by p+t. Identify the two coefficients that must vanish for divisibility by t², and note which one already vanishes."
+        },
+        "recognition": {
+          "label": "Computing only the coefficient of the linear term",
+          "task": "Find the t coefficient of (p+t)⁵ by choosing t from one factor. Apply the same rule to each power in f.",
+          "card": "binomial-theorem"
+        },
+        "carelessness": {
+          "label": "Interpreting the absolute value of a complex root",
+          "task": "For 1+i√5 and its conjugate compute the distance from the origin. Add the two positive distances.",
+          "card": "complex-basics"
+        },
+        "timing": {
+          "label": "Expanding all higher powers of the shifted variable",
+          "task": "On an untimed retry, discard every term of degree at least two in t immediately. Collect the constant and linear terms only."
+        },
+        "connect": {
+          "label": "Finishing the quartic and keeping every root",
+          "task": "Use the rational-root theorem on the monic quartic. Test 2 and −3, divide out their factors and solve the remaining quadratic.",
+          "card": "rational-root-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For each proposed attractor substitute x=p+t into f(x)−f(p). Check your method eliminates the constant and linear terms and accounts for all four roots."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-smt-general-19": {
+    "practiceCard": "corner-circle-chain",
+    "insight": "The centers lie on the square’s diagonal. The radii shrink by a constant factor, and disk areas shrink by its square.",
+    "check": "The largest disk contributes only a quarter-disk inside the unit square. Every smaller disk contributes its full area.",
+    "diagnostic": {
+      "question": "Which step in finding the shaded corner area needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Writing the tangency equation for neighboring circles",
+          "task": "Place two centers at (R,R) and (r,r). Compute their diagonal distance and equate it to the sum of their radii.",
+          "card": "corner-circle-chain"
+        },
+        "starting": {
+          "label": "Choosing the outer region from which to subtract disks",
+          "task": "Draw the unit square with opposite corners at the origin and (1,1). Trace the part of the largest circle that lies inside it."
+        },
+        "recognition": {
+          "label": "Using the square of the radius ratio",
+          "task": "Take two successive radii q and q². Write the corresponding disk areas and divide to find the ratio of successive terms.",
+          "card": "geometric-series"
+        },
+        "carelessness": {
+          "label": "Subtracting the first circle twice",
+          "task": "Write the first two terms you subtract from the unit square: the piece of the unit disk and the entire disk of radius q. Check where the infinite sum starts."
+        },
+        "timing": {
+          "label": "Calculating every small radius separately",
+          "task": "On an untimed retry, solve once for the ratio r/R. Express the second and third radii as powers of that ratio.",
+          "card": "corner-circle-chain"
+        },
+        "connect": {
+          "label": "Simplifying the infinite area sum",
+          "task": "Rewrite q²/(1−q²) as 1/(q⁻²−1). Use q⁻¹ = 3+2√2 before rationalizing the final denominator.",
+          "card": "geometric-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you summed the gaps instead of subtracting disks, draw the first gap and its scaled copy. Identify the area scale factor before summing."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmt-algebra-8": {
+    "practiceCard": "finite-differences",
+    "insight": "Knowing the product is monic supplies the one piece of information missing from the table of 2022 values.",
+    "check": "Try three factors with values 1, 2, 4 at 0, 1, 2. Check that the next value is 13 and its third difference is 6.",
+    "diagnostic": {
+      "question": "Which step in extrapolating the product to 2022 needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Using the leading coefficient in a difference table",
+          "task": "Compute the first difference of t³ + at². Track only the leading term as you take two more differences.",
+          "card": "finite-differences"
+        },
+        "starting": {
+          "label": "Replacing all the unknown factors by one polynomial",
+          "task": "Replace 2022 by three and write P(t) = (t+x₁)(t+x₂)(t+x₃). Which coefficient do you know before using any tabulated values?"
+        },
+        "recognition": {
+          "label": "Seeing why the exponential is easy to difference",
+          "task": "Make two rows starting from 1, 2, 4, 8. Which sequence comes back when you subtract neighboring entries?",
+          "card": "finite-differences"
+        },
+        "carelessness": {
+          "label": "Losing the minus one in the correction",
+          "task": "For m=3, form a difference table for 0, 0, 0, d. Compare its third difference with the difference between 3! and 1."
+        },
+        "timing": {
+          "label": "Trying to solve for 2022 separate factors",
+          "task": "On an untimed retry, work only with the degree, leading coefficient and listed values of P. Compute the last entry for m=3 before generalizing."
+        },
+        "connect": {
+          "label": "Accounting for the last binomial coefficient",
+          "task": "At t=m, compare the sum through j=m−1 with the full binomial sum. What is the omitted term?",
+          "card": "binomial-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you built a polynomial that already fits the listed values, subtract it from P. Use the known roots and leading coefficient to identify the difference.",
+          "card": "lagrange-interpolation"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pumac-division-a-combinatorics-4": {
+    "practiceCard": "states-recursion-prob",
+    "insight": "Stationary weights are useful even before equilibrium. Dividing each pad’s probability by its stationary weight gives quantities that average their neighbors at the next step.",
+    "check": "Check both requirements: exhibit a finite crossing on 12 pads and bound the ratio for every time on each smaller board.",
+    "diagnostic": {
+      "question": "Which step in proving the first possible board size needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Writing the transition at a forced endpoint",
+          "task": "On four pads start with one unit at each. Scale the next distribution by three: each endpoint sends three units inward, while each interior pad sends one left and two right.",
+          "card": "states-recursion-prob"
+        },
+        "starting": {
+          "label": "Representing the uniform start without fractions",
+          "task": "At time t use n·3ᵗ times the actual probability. Write the integer vector at time zero and verify its total triples after one update."
+        },
+        "recognition": {
+          "label": "Finding the stationary weights at the two ends",
+          "task": "Balance flow across the first edge to get w₂/w₁. Repeat on an interior edge and then on the last edge, where the return jump is forced."
+        },
+        "carelessness": {
+          "label": "Reading equilibrium as proof of a finite-time bound",
+          "task": "On three pads the parity of the frog’s location switches on every jump. Starting uniformly, calculate the mass on odd pads at times zero, one and two."
+        },
+        "timing": {
+          "label": "Simulating without a stopping condition",
+          "task": "On an untimed retry, track the largest and smallest values of vᵢ/wᵢ as well as the raw masses. Form the bound B and stop once it certifies every later ratio."
+        },
+        "connect": {
+          "label": "Proving the normalized ratios stay between their old extremes",
+          "task": "Divide the update for pᵢ by wᵢ. Show the coefficients on the previous neighboring ratios are nonnegative and sum to one by stationarity.",
+          "card": "states-recursion-prob"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your argument on the uniform three-pad start. Explain separately how it rules out temporary overshoots on smaller boards and establishes a finite crossing on twelve."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-smt-discrete-5": {
+    "practiceCard": "indicator-variables",
+    "insight": "A seat’s visibility only depends on how its occupant ranks among the students up to that row in that column.",
+    "check": "The first row contributes zero safe students. In the fifth row each student is safe with probability four fifths.",
+    "diagnostic": {
+      "question": "Which step in counting the students hidden from the teacher needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Expressing a count as a sum of indicators",
+          "task": "Define an indicator for one seat being visible. Write the total number visible as a sum over rows and columns, then take expectations.",
+          "card": "indicator-variables"
+        },
+        "starting": {
+          "label": "Choosing which students to compare",
+          "task": "For a seat in row three mark just the students who could block it. Include its occupant when ranking the heights."
+        },
+        "recognition": {
+          "label": "Getting the probability 1/r from symmetry",
+          "task": "In the first r seats of a fixed column, list the possible positions of the tallest student. Why are these positions equally likely?",
+          "card": "symmetry-probability"
+        },
+        "carelessness": {
+          "label": "Counting visible students as safe phone users",
+          "task": "Check rows one and two by hand. For each, write both the chance of being seen and the chance of being hidden."
+        },
+        "timing": {
+          "label": "Trying to enumerate thirty-person seatings",
+          "task": "On an untimed retry, compute the five visibility probabilities for one column and multiply their sum by the number of columns."
+        },
+        "connect": {
+          "label": "Using linearity when seats share a column",
+          "task": "For two successive rows, add their visibility indicators. Explain why their expectations add even though their visibility depends on some of the same heights.",
+          "card": "indicator-variables"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your formula on a single column of three distinct students. List the six height orders and compare their average number hidden with your result."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2021-bmt-geometry-5": {
     "practiceCard": "power-of-a-point",
     "insight": "The midpoint of the tangent segment has two jobs. Its equal tangent lengths put it on PQ, and its position on the hypotenuse gives MT.",

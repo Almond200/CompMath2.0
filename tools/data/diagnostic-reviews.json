@@ -586,5 +586,236 @@
       "elo": 1850,
       "reason": "2200 to 1850. The two right triangles give the legs directly, as with the 1600-rated 2018 PUMaC B Geometry #2 right section. One extra observation, that the angles add to 45°, simplifies the whole product in the spirit of the 2000-rated 2018 AMC 10B #16."
     }
+  },
+  "2022-bmt-algebra-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The given product is monic of degree 2022. Its 2022nd forward difference is 2022!, whereas that of 2^t at zero is 1. All previous input values agree, so the next values differ by exactly 2022!−1. Berkeley verifies the result by binomial interpolation.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2022/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2280,
+      "elo": 2300,
+      "reason": "2280 to 2300. The 2000-rated 2018 AMC 10B #16 uses an identity to eliminate the individual unknowns. Here a solver must also track the leading coefficient through repeated differences. The same observation determines the entire correction to the exponential."
+    }
+  },
+  "2021-pumac-division-a-combinatorics-4": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton papers give 12. Their equilibrium argument leaves finite-time transients uncontrolled. Starting from uniform weights, integer transition counts first cross at step 49 for n=12 (pad 11 versus pad 1). For n=2 through 11, a stationary-weight envelope traps all future probabilities by steps 0,0,0,0,0,2,6,15,25,57 respectively, with all earlier ratios checked. The one-pad case cannot qualify.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2021_ComboA_Solutions.pdf",
+      "https://pumac.princeton.edu/s/PUMaC_2021_ComboB_Solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2900,
+      "elo": 2900,
+      "reason": "2900 retained. As in the 2800-rated 2007 AIME I #14, an invariant must control the entire evolution. Edge balance supplies stationary weights, but the walk alternates parities, and a finite-time threshold needs both an attainment proof and a bound ruling out transient crossings on smaller boards."
+    }
+  },
+  "2022-smt-discrete-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "In row r the student is visible exactly when tallest among the first r in that column, with probability 1/r. Six columns give an expected 6(1+1/2+1/3+1/4+1/5)=137/10 visible, leaving 163/10 hidden, as in Stanford’s solution.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2022/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 1800,
+      "reason": "2300 to 1800. Selecting a fixed seat and finding the tallest student in its prefix is one symmetry step. As in the 1600-rated 2017 AMC 10A #19, choosing the right object makes the count short. Linearity then sums five probabilities without requiring any joint distribution."
+    }
+  },
+  "2022-bmt-discrete-math-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The largest drawn coefficient maximizes the discriminant when placed on x. Writing its exponent as k, failure means the two downward gaps sum to at most two. The four unordered gap patterns yield 8+21+18+21=68 failures among 512 ordered draws. Berkeley gives the complementary probability 111/128.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2022/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2210,
+      "elo": 2100,
+      "reason": "2210 to 2100. The 2000-rated 2018 AMC 10B #16 uses an algebraic identity to collapse a large search. Maximizing the discriminant and writing powers as exponents gives just four failure patterns here. Counting their ordered realizations adds a short boundary check."
+    }
+  },
+  "2021-pumac-division-a-algebra-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The constant coefficient of f(p+t)−f(p) vanishes and its linear coefficient is f′(p). The derivative divided by 60 factors as (p−2)(p+3)(p²−2p+6). The moduli sum to 5+2√6=√25+√24, so a+b=49 in both Princeton divisions.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2021_AlgA_Solutions.pdf",
+      "https://pumac.princeton.edu/s/PUMaC_2021_AlgB_Solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2350,
+      "elo": 2100,
+      "reason": "2350 to 2100. Repeated divisibility reduces to one derivative or one shifted coefficient, a structural simplification comparable to the 2000-rated 2018 AMC 10B #16. Two small integer roots, a quadratic and two complex moduli finish the calculation."
+    }
+  },
+  "2022-smt-general-19": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The figure selects the shrinking first-quadrant chain. Successive radii R,r satisfy √2(R−r)=R+r, giving q=3−2√2. Starting with the corner area 1−π/4, subtract full smaller disks of total area πq²/(1−q²). This gives (8+2π−3π√2)/8, as in Stanford’s solution.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2022/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2100,
+      "reason": "2200 to 2100. Finding the diagonal centers resembles the concealed geometry of the 2000-rated 2018 AMC 10B #17. An additional step converts the radius ratio to an area ratio and identifies which fraction of the first circle lies in the unit square."
+    }
+  },
+  "2022-bmt-geometry-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The right triangle from the center to a side midpoint and vertex gives rₙ/rₙ₋₁=sec(π/2ⁿ). The double-angle identity telescopes to rₙ=2ⁿ⁻¹ sin(π/2ⁿ), tending to π/2. Berkeley confirms limiting area π³/4.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2022/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2150,
+      "elo": 2250,
+      "reason": "2150 to 2250. The right triangle in a regular polygon is comparable to the 1600-rated 2018 PUMaC B Geometry #2 cross-section. This problem also requires discovering a telescoping product and taking its small-angle limit, approaching the linked steps of the 2400 geometry anchor."
+    }
+  },
+  "2021-pumac-division-a-number-theory-5": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The map T has determinant 4, so each point has at most one predecessor. Inside the positive box, both coordinates grow strictly and never return after leaving. Distinct values can be assigned to distinct chains even on the full integer lattice. Internal edges number ∑(50−x) for x=1…25 plus ∑(100−3x) for x=26…33, or 1017. Both divisions give 10000−1017=8983.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_A_2021_Solutions.pdf",
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_B_2021_Solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2820,
+      "elo": 2400,
+      "reason": "2820 to 2400. Like the 2400-rated 2007 AIME I #9 this needs several linked discoveries: injectivity forces chains, monotone growth inside the box rules out re-entry, and the two image constraints switch at x=25. Counting the sources directly avoids a modular inverse case split."
+    }
+  },
+  "2022-smt-algebra-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The cubic product equals 1000. Divide the remaining cost by 3 and use the terms x⁴, 2y², 2y², 4z⁴. Their product is 16(xyz)⁴, so their sum is at least 80. Equality at x⁴=20, y²=10, z⁴=5 with positive signs respects xyz=10. Stanford gives 760.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2022/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 1850,
+      "reason": "2200 to 1850. Splitting the y² term twice makes the product fixed, close to the single concealed identity in the 2000-rated 2018 AMC 10B #16. Once the exponents match, one AM–GM inequality and a feasible equality check suffice."
+    }
+  },
+  "2023-bmt-algebra-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both factors a±ib have degree five and leading coefficient ±1 with the same sign. Choosing five of ten distinct roots gives 2·C(10,5)=504 total ordered pairs. Reality requires choosing one member of each conjugate pair, giving 2·2⁵=64. The added list has 440, so D−N=376, as Berkeley reports.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2023/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2330,
+      "elo": 2350,
+      "reason": "2330 to 2350. Like the 2400-rated 2007 AIME I #9, the route combines two restrictions. Factoring the sum of squares fixes the factor degrees and leading coefficients, while conjugation determines which root allocations yield real polynomials."
+    }
+  },
+  "2022-pumac-division-a-combinatorics-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Across an L-by-H folded footprint the old within-stack distances survive reversal. One new pair per cell joins the same former top layer across the crease. Each row contributes 1+3+…+(L−1)=(L/2)². Consecutive folds starting at side m add 3m³/8, independent of direction. For m=32,16,8,4,2 the sum is 14043, also given in both Princeton papers.",
+    "sources": [
+      "https://pumac.princeton.edu/s/Combinatorics_A_2022_Sol.pdf",
+      "https://pumac.princeton.edu/s/Combinatorics_B_2022_Sol.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2680,
+      "elo": 2500,
+      "reason": "2680 to 2500. The move beyond the 2400-rated 2007 AIME I #9 is choosing a quantity to track over every cell stack. Reversal preserves old distances and adds only reflected top-layer pairs. After that discovery the two alternating dimensions give a short geometric sum."
+    }
+  },
+  "2023-smt-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "In units of √3, each triangle OAB, OBC or OCA has area 12. The removed pieces in the OAB sector have areas a²/8 and b²/8. The remaining pentagons have areas 5,6,7 in those units, so the pairwise square sums are 56,48,40. Their total gives a²+b²+c²=72, and the individual squares are 16,24,32. Stanford confirms abc=64√3.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2023/geometry-solutions.pdf",
+      "https://www.stanfordmathtournament.org/pdfs/smt2023/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2500,
+      "elo": 2000,
+      "reason": "2500 to 2000. As in the 2000-rated 2018 AMC 10B #17, symmetry supplies a geometric relation missing from the statement. Each median bisects its vertex cut, so all three pentagon areas follow from subtraction and the final product uses only the three squared side lengths."
+    }
+  },
+  "2023-bmt-discrete-math-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Adjacent sides occur with probability 2/3 and give area difference 1−UV with mean 3/4. Opposite sides give |U−(1−V)|, the spacing of independent uniforms. A third uniform point is between them with probability 1/3, giving mean spacing 1/3. Combining the cases gives Berkeley’s 11/18.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2023/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2010,
+      "elo": 2150,
+      "reason": "2010 to 2150. Conditioning on the two side types is standard. For opposite sides, the absolute area difference is a uniform spacing whose expectation can be found by inserting a third point. This extra symmetry step sits just above the 2000-rated 2018 AMC 10B #17."
+    }
+  },
+  "2022-pumac-division-a-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The semiperimeter is 10, the area is 10√3 and the exradius squared is 75. Tangency lengths from A,B,C are 10,5,3. For a vertex at tangent length t, the chord of contact is perpendicular to the center–vertex line at distance r²/√(r²+t²) from the center. The squared distances sum to 2175/14, so m+n=2189 in both Princeton divisions.",
+    "sources": [
+      "https://pumac.princeton.edu/s/Geometry_A_2022_Sol.pdf",
+      "https://pumac.princeton.edu/s/Geometry_B_2022_Sol.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2450,
+      "elo": 2250,
+      "reason": "2450 to 2250. As in the 2400-rated 2007 AIME I #9, equal tangent lengths connect local geometry to the whole triangle. Here one projection formula handles all three chords, and Heron’s formula gives the single radius needed for all three substitutions."
+    }
+  },
+  "2023-smt-algebra-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For a fixed x the intended inner value is unbounded below when β+γx is negative, and αx when β+γx is nonnegative. Maximizing on that half-line is finite exactly when α and γ have opposite signs. Positivity forces β=3. The endpoint values are 2 and 9/2, whose sum is 13/2 as in Stanford’s solution.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2023/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 1900,
+      "reason": "2400 to 1900. Regrouping the terms exposes the slope in y, much as the 2000-rated 2018 AMC 10B #16 hinges on a structural rewrite. The remaining maximum is a linear function on a half-line with only two possible endpoint values."
+    }
   }
 }

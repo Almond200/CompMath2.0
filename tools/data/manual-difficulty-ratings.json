@@ -6623,8 +6623,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the double sums factor into sums of roots."
     ],
     "2022 SMT Algebra, Problem 5": [
-      2200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): AM-GM on the subtracted terms with the product fixed."
+      1850,
+      "2200 to 1850. Splitting the y² term twice makes the product fixed, close to the single concealed identity in the 2000-rated 2018 AMC 10B #16. Once the exponents match, one AM–GM inequality and a feasible equality check suffice."
     ],
     "2022 SMT Algebra, Problem 6": [
       2300,
@@ -6663,8 +6663,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): split 1011 = 3 * 337 and solve each."
     ],
     "2022 SMT Discrete, Problem 5": [
-      2300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): a student is safe if taller than all in front."
+      1800,
+      "2300 to 1800. Selecting a fixed seat and finding the tallest student in its prefix is one symmetry step. As in the 1600-rated 2017 AMC 10A #19, choosing the right object makes the count short. Linearity then sums five probabilities without requiring any joint distribution."
     ],
     "2022 SMT Discrete, Problem 6": [
       2600,
@@ -6743,8 +6743,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): y = 2^x; the product of roots per k telescopes."
     ],
     "2023 SMT Algebra, Problem 5": [
-      2400,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the inner minimum is finite only when beta + gamma x is at least 0."
+      1900,
+      "2400 to 1900. Regrouping the terms exposes the slope in y, much as the 2000-rated 2018 AMC 10B #16 hinges on a structural rewrite. The remaining maximum is a linear function on a half-line with only two possible endpoint values."
     ],
     "2023 SMT Algebra, Problem 6": [
       2500,
@@ -6823,8 +6823,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): distances between centres as sums and differences of radii."
     ],
     "2023 SMT Geometry, Problem 5": [
-      2500,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): area of the equiangular hexagon by pieces."
+      2000,
+      "2500 to 2000. As in the 2000-rated 2018 AMC 10B #17, symmetry supplies a geometric relation missing from the statement. Each median bisects its vertex cut, so all three pentagon areas follow from subtraction and the final product uses only the three squared side lengths."
     ],
     "2023 SMT Geometry, Problem 6": [
       2700,
@@ -8811,8 +8811,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): chains n, 2n, 4n, ...; take alternate elements."
     ],
     "2022 SMT General, Problem 19": [
-      2200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): each circle scales by a fixed ratio toward the corner."
+      2100,
+      "2200 to 2100. Finding the diagonal centers resembles the concealed geometry of the 2000-rated 2018 AMC 10B #17. An additional step converts the radius ratio to an area ratio and identifies which fraction of the first circle lies in the unit square."
     ],
     "2022 SMT General, Problem 20": [
       2300,
@@ -8931,8 +8931,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): states by heading relative to east."
     ],
     "2023 SMT General, Problem 24": [
-      2500,
-      "Author estimate: the same problem as 2023 SMT Geometry, Problem 5; its rating is carried over."
+      2000,
+      "2500 to 2000. As in the 2000-rated 2018 AMC 10B #17, symmetry supplies a geometric relation missing from the statement. Each median bisects its vertex cut, so all three pentagon areas follow from subtraction and the final product uses only the three squared side lengths."
     ],
     "2023 SMT General, Problem 25": [
       2500,
@@ -23547,8 +23547,8 @@
       "Reviewed against the printed paper. Multiply and shift the convergent recurrence sum. Verify that the resulting recurrence still converges at one tenth."
     ],
     "2023 BMT Algebra, Problem 7": [
-      2330,
-      "Reviewed against the printed paper. Split the ten complex roots into complementary five-sets and then impose conjugation to count the real pairs."
+      2350,
+      "2330 to 2350. Like the 2400-rated 2007 AIME I #9, the route combines two restrictions. Factoring the sum of squares fixes the factor degrees and leading coefficients, while conjugation determines which root allocations yield real polynomials."
     ],
     "2023 BMT Algebra, Problem 8": [
       2290,
@@ -23587,8 +23587,8 @@
       "Reviewed against the printed paper. Apply the Euclidean algorithm and exclude four residues with pairwise coprime periods. The stated range consists of whole periods."
     ],
     "2023 BMT Discrete Math, Problem 7": [
-      2010,
-      "Reviewed against the printed paper. Average the adjacent- and opposite-side cuts using a product expectation and a triangle integral."
+      2150,
+      "2010 to 2150. Conditioning on the two side types is standard. For opposite sides, the absolute area difference is a uniform spacing whose expectation can be found by inserting a third point. This extra symmetry step sits just above the 2000-rated 2018 AMC 10B #17."
     ],
     "2023 BMT Discrete Math, Problem 8": [
       2210,
@@ -23927,8 +23927,8 @@
       "Reviewed against the printed paper. Partial fractions turn the three summands into logarithmic derivatives evaluated at two small integers."
     ],
     "2022 BMT Algebra, Problem 8": [
-      2280,
-      "Reviewed against the printed paper. The top finite difference of a monic polynomial is a factorial. The same difference of powers of two is one."
+      2300,
+      "2280 to 2300. The 2000-rated 2018 AMC 10B #16 uses an identity to eliminate the individual unknowns. Here a solver must also track the leading coefficient through repeated differences. The same observation determines the entire correction to the exponential."
     ],
     "2022 BMT Algebra, Problem 9": [
       2410,
@@ -23959,8 +23959,8 @@
       "Reviewed against the printed paper. Bound the number of digits in two stages, then use the digit-sum congruence to leave three candidate maxima."
     ],
     "2022 BMT Discrete Math, Problem 6": [
-      2210,
-      "Reviewed against the printed paper. Place the largest exponent in the linear coefficient. Classify the four possible near-tie patterns where the discriminant is nonpositive."
+      2100,
+      "2210 to 2100. The 2000-rated 2018 AMC 10B #16 uses an algebraic identity to collapse a large search. Maximizing the discriminant and writing powers as exponents gives just four failure patterns here. Counting their ordered realizations adds a short boundary check."
     ],
     "2022 BMT Discrete Math, Problem 7": [
       1840,
@@ -24007,8 +24007,8 @@
       "Reviewed against the printed paper. The prescribed distance gives the half-angle sine. The orthocenter distance then supplies the circumradius."
     ],
     "2022 BMT Geometry, Problem 8": [
-      2150,
-      "Reviewed against the printed paper. Circle radii form a product of secants that telescopes by the sine double-angle identity."
+      2250,
+      "2150 to 2250. The right triangle in a regular polygon is comparable to the 1600-rated 2018 PUMaC B Geometry #2 cross-section. This problem also requires discovering a telescoping product and taking its small-angle limit, approaching the linked steps of the 2400 geometry anchor."
     ],
     "2022 BMT Geometry, Problem 9": [
       3100,
@@ -24099,8 +24099,8 @@
       "Reduce integral distances in a binary hypercube to square Hamming distances, exclude dimensions nine and ten and verify a nondegenerate eleven-dimensional construction. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2022 PUMaC Division A Combinatorics, Problem 5": [
-      2680,
-      "Unfold consecutive layer pairs and separate their distances into an invariant smaller-sheet sum and a full strip-distance contribution. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2500,
+      "2680 to 2500. The move beyond the 2400-rated 2007 AIME I #9 is choosing a quantity to track over every cell stack. Reversal preserves old distances and adds only reflected top-layer pairs. After that discovery the two alternating dimensions give a short geometric sum."
     ],
     "2022 PUMaC Division A Combinatorics, Problem 6": [
       2100,
@@ -24139,8 +24139,8 @@
       "Reduce integral distances in a binary hypercube to square Hamming distances, exclude dimensions nine and ten and verify a nondegenerate eleven-dimensional construction. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2022 PUMaC Division B Combinatorics, Problem 7": [
-      2680,
-      "Unfold consecutive layer pairs and separate their distances into an invariant smaller-sheet sum and a full strip-distance contribution. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2500,
+      "2680 to 2500. The move beyond the 2400-rated 2007 AIME I #9 is choosing a quantity to track over every cell stack. Reversal preserves old distances and adds only reflected top-layer pairs. After that discovery the two alternating dimensions give a short geometric sum."
     ],
     "2022 PUMaC Division B Combinatorics, Problem 8": [
       2100,
@@ -24163,8 +24163,8 @@
       "Use the given similarity and area relation to force a right central triangle, then recover its dimensions from the corner angles. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2022 PUMaC Division A Geometry, Problem 5": [
-      2450,
-      "Express three distances to an excircle contact triangle through chord areas and half-angle lengths before summing their squares. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2250,
+      "2450 to 2250. As in the 2400-rated 2007 AIME I #9, equal tangent lengths connect local geometry to the whole triangle. Here one projection formula handles all three chords, and Heron’s formula gives the single radius needed for all three substitutions."
     ],
     "2022 PUMaC Division A Geometry, Problem 6": [
       2750,
@@ -24203,8 +24203,8 @@
       "Use the given similarity and area relation to force a right central triangle, then recover its dimensions from the corner angles. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2022 PUMaC Division B Geometry, Problem 7": [
-      2450,
-      "Express three distances to an excircle contact triangle through chord areas and half-angle lengths before summing their squares. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2250,
+      "2450 to 2250. As in the 2400-rated 2007 AIME I #9, equal tangent lengths connect local geometry to the whole triangle. Here one projection formula handles all three chords, and Heron’s formula gives the single radius needed for all three substitutions."
     ],
     "2022 PUMaC Division B Geometry, Problem 8": [
       2750,
@@ -24415,8 +24415,8 @@
       "Pair signs in an odd cyclic absolute-sine sum and evaluate the resulting geometric complex series as a cotangent. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2021 PUMaC Division A Algebra, Problem 6": [
-      2350,
-      "Translate a repeated-root condition into a vanished linear coefficient, factor the resulting quartic and add its real and complex root moduli. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2100,
+      "2350 to 2100. Repeated divisibility reduces to one derivative or one shifted coefficient, a structural simplification comparable to the 2000-rated 2018 AMC 10B #16. Two small integer roots, a quadratic and two complex moduli finish the calculation."
     ],
     "2021 PUMaC Division A Algebra, Problem 7": [
       2820,
@@ -24455,8 +24455,8 @@
       "Pair signs in an odd cyclic absolute-sine sum and evaluate the resulting geometric complex series as a cotangent. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2021 PUMaC Division B Algebra, Problem 8": [
-      2350,
-      "Translate a repeated-root condition into a vanished linear coefficient, factor the resulting quartic and add its real and complex root moduli. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2100,
+      "2350 to 2100. Repeated divisibility reduces to one derivative or one shifted coefficient, a structural simplification comparable to the 2000-rated 2018 AMC 10B #16. Two small integer roots, a quadratic and two complex moduli finish the calculation."
     ],
     "2021 PUMaC Division A Combinatorics, Problem 1": [
       1650,
@@ -24472,7 +24472,7 @@
     ],
     "2021 PUMaC Division A Combinatorics, Problem 4": [
       2900,
-      "Analyze a biased reflecting birth-death chain, including its period-two behavior; exact finite prefixes and reversible contraction bounds verify the minimal state count for all times. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      "2900 retained. As in the 2800-rated 2007 AIME I #14, an invariant must control the entire evolution. Edge balance supplies stationary weights, but the walk alternates parities, and a finite-time threshold needs both an attainment proof and a bound ruling out transient crossings on smaller boards."
     ],
     "2021 PUMaC Division A Combinatorics, Problem 5": [
       2400,
@@ -24512,7 +24512,7 @@
     ],
     "2021 PUMaC Division B Combinatorics, Problem 6": [
       2900,
-      "Analyze a biased reflecting birth-death chain, including its period-two behavior; exact finite prefixes and reversible contraction bounds verify the minimal state count for all times. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      "2900 retained. As in the 2800-rated 2007 AIME I #14, an invariant must control the entire evolution. Edge balance supplies stationary weights, but the walk alternates parities, and a finite-time threshold needs both an attainment proof and a bound ruling out transient crossings on smaller boards."
     ],
     "2021 PUMaC Division B Combinatorics, Problem 7": [
       2400,
@@ -24539,8 +24539,8 @@
       "Evaluate a reduced-residue cubic power sum by weighted divisibility inclusion-exclusion and factor the result. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2021 PUMaC Division A Number Theory, Problem 5": [
-      2820,
-      "Classify integer-lattice map orbits through an invariant difference and a coordinate multiplied by four, then count the distinct classes meeting a positive box. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2400,
+      "2820 to 2400. Like the 2400-rated 2007 AIME I #9 this needs several linked discoveries: injectivity forces chains, monotone growth inside the box rules out re-entry, and the two image constraints switch at x=25. Counting the sources directly avoids a modular inverse case split."
     ],
     "2021 PUMaC Division A Number Theory, Problem 6": [
       2820,
@@ -24579,8 +24579,8 @@
       "Evaluate a reduced-residue cubic power sum by weighted divisibility inclusion-exclusion and factor the result. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2021 PUMaC Division B Number Theory, Problem 7": [
-      2820,
-      "Classify integer-lattice map orbits through an invariant difference and a coordinate multiplied by four, then count the distinct classes meeting a positive box. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2400,
+      "2820 to 2400. Like the 2400-rated 2007 AIME I #9 this needs several linked discoveries: injectivity forces chains, monotone growth inside the box rules out re-entry, and the two image constraints switch at x=25. Counting the sources directly avoids a modular inverse case split."
     ],
     "2021 PUMaC Division B Number Theory, Problem 8": [
       2820,
