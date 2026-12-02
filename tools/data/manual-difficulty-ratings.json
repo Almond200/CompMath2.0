@@ -8811,8 +8811,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): chains n, 2n, 4n, ...; take alternate elements."
     ],
     "2022 SMT General, Problem 19": [
-      2200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): each circle scales by a fixed ratio toward the corner."
+      2100,
+      "2200 to 2100. Finding the diagonal centers resembles the concealed geometry of the 2000-rated 2018 AMC 10B #17. An additional step converts the radius ratio to an area ratio and identifies which fraction of the first circle lies in the unit square."
     ],
     "2022 SMT General, Problem 20": [
       2300,
@@ -23959,8 +23959,8 @@
       "Reviewed against the printed paper. Bound the number of digits in two stages, then use the digit-sum congruence to leave three candidate maxima."
     ],
     "2022 BMT Discrete Math, Problem 6": [
-      2210,
-      "Reviewed against the printed paper. Place the largest exponent in the linear coefficient. Classify the four possible near-tie patterns where the discriminant is nonpositive."
+      2100,
+      "2210 to 2100. The 2000-rated 2018 AMC 10B #16 uses an algebraic identity to collapse a large search. Maximizing the discriminant and writing powers as exponents gives just four failure patterns here. Counting their ordered realizations adds a short boundary check."
     ],
     "2022 BMT Discrete Math, Problem 7": [
       1840,
@@ -24415,8 +24415,8 @@
       "Pair signs in an odd cyclic absolute-sine sum and evaluate the resulting geometric complex series as a cotangent. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2021 PUMaC Division A Algebra, Problem 6": [
-      2350,
-      "Translate a repeated-root condition into a vanished linear coefficient, factor the resulting quartic and add its real and complex root moduli. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2100,
+      "2350 to 2100. Repeated divisibility reduces to one derivative or one shifted coefficient, a structural simplification comparable to the 2000-rated 2018 AMC 10B #16. Two small integer roots, a quadratic and two complex moduli finish the calculation."
     ],
     "2021 PUMaC Division A Algebra, Problem 7": [
       2820,
@@ -24455,8 +24455,8 @@
       "Pair signs in an odd cyclic absolute-sine sum and evaluate the resulting geometric complex series as a cotangent. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2021 PUMaC Division B Algebra, Problem 8": [
-      2350,
-      "Translate a repeated-root condition into a vanished linear coefficient, factor the resulting quartic and add its real and complex root moduli. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2100,
+      "2350 to 2100. Repeated divisibility reduces to one derivative or one shifted coefficient, a structural simplification comparable to the 2000-rated 2018 AMC 10B #16. Two small integer roots, a quadratic and two complex moduli finish the calculation."
     ],
     "2021 PUMaC Division A Combinatorics, Problem 1": [
       1650,

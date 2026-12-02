@@ -632,5 +632,51 @@
       "elo": 1800,
       "reason": "2300 to 1800. Selecting a fixed seat and finding the tallest student in its prefix is one symmetry step. As in the 1600-rated 2017 AMC 10A #19, choosing the right object makes the count short. Linearity then sums five probabilities without requiring any joint distribution."
     }
+  },
+  "2022-bmt-discrete-math-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The largest drawn coefficient maximizes the discriminant when placed on x. Writing its exponent as k, failure means the two downward gaps sum to at most two. The four unordered gap patterns yield 8+21+18+21=68 failures among 512 ordered draws. Berkeley gives the complementary probability 111/128.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2022/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2210,
+      "elo": 2100,
+      "reason": "2210 to 2100. The 2000-rated 2018 AMC 10B #16 uses an algebraic identity to collapse a large search. Maximizing the discriminant and writing powers as exponents gives just four failure patterns here. Counting their ordered realizations adds a short boundary check."
+    }
+  },
+  "2021-pumac-division-a-algebra-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The constant coefficient of f(p+t)−f(p) vanishes and its linear coefficient is f′(p). The derivative divided by 60 factors as (p−2)(p+3)(p²−2p+6). The moduli sum to 5+2√6=√25+√24, so a+b=49 in both Princeton divisions.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2021_AlgA_Solutions.pdf",
+      "https://pumac.princeton.edu/s/PUMaC_2021_AlgB_Solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2350,
+      "elo": 2100,
+      "reason": "2350 to 2100. Repeated divisibility reduces to one derivative or one shifted coefficient, a structural simplification comparable to the 2000-rated 2018 AMC 10B #16. Two small integer roots, a quadratic and two complex moduli finish the calculation."
+    }
+  },
+  "2022-smt-general-19": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The figure selects the shrinking first-quadrant chain. Successive radii R,r satisfy √2(R−r)=R+r, giving q=3−2√2. Starting with the corner area 1−π/4, subtract full smaller disks of total area πq²/(1−q²). This gives (8+2π−3π√2)/8, as in Stanford’s solution.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2022/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2100,
+      "reason": "2200 to 2100. Finding the diagonal centers resembles the concealed geometry of the 2000-rated 2018 AMC 10B #17. An additional step converts the radius ratio to an area ratio and identifies which fraction of the first circle lies in the unit square."
+    }
   }
 }

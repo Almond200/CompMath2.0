@@ -1,5 +1,138 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2022-bmt-discrete-math-6": {
+    "practiceCard": "complementary-counting",
+    "insight": "Testing the arrangement with the largest linear coefficient settles whether any arrangement works. Failures then have two very small exponent gaps.",
+    "check": "Include discriminant zero among failures, and give a triple with two equal slips exactly three ordered placements.",
+    "diagnostic": {
+      "question": "Which step in counting the successful coefficient draws needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding the best arrangement of the three coefficients",
+          "task": "Try each possible linear coefficient from 1, 2 and 8. Check how choosing the largest affects both terms of the discriminant.",
+          "card": "quadratic-formula"
+        },
+        "starting": {
+          "label": "Counting failures instead of every possible success",
+          "task": "With the largest exponent k in the middle coefficient, write the inequality for the best arrangement to fail. What does it say about the two downward gaps?",
+          "card": "complementary-counting"
+        },
+        "recognition": {
+          "label": "Listing every allowed pair of exponent gaps",
+          "task": "List all unordered pairs of nonnegative integers whose sum is at most two. Convert each pair back to a triple with maximum exponent k."
+        },
+        "carelessness": {
+          "label": "Including a repeated real root as a success",
+          "task": "Test the slips 1, 1 and 2. Compute the best discriminant and compare the resulting number of distinct roots with the question."
+        },
+        "timing": {
+          "label": "Testing all six coefficient arrangements for each draw",
+          "task": "On an untimed retry, order only the exponents. Prove that moving the largest coefficient onto x cannot decrease the discriminant."
+        },
+        "connect": {
+          "label": "Restoring draw order and respecting the exponent boundaries",
+          "task": "For the triple (k,k,k−2), list the allowed k and the possible positions of the smallest draw. Repeat for three equal values."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you counted successes directly, group them by their largest exponent. For each group compare success plus failure with the number of ordered triples having that maximum."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pumac-division-a-algebra-6": {
+    "practiceCard": "factor-remainder-theorem",
+    "insight": "Subtracting f(p) takes care of one root automatically. The coefficient of the first power of x−p decides whether that root is repeated.",
+    "check": "Evaluate the quartic at the two proposed integer roots, then count both complex conjugates separately when summing moduli.",
+    "diagnostic": {
+      "question": "Which step in identifying the polynomial’s double attractors needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Recognizing what the second factor of x−p requires",
+          "task": "Write g(x) = (x−p)h(x). Differentiate once and evaluate at p. Which condition on h(p) gives a second factor?",
+          "card": "factor-remainder-theorem"
+        },
+        "starting": {
+          "label": "Shifting the polynomial to test divisibility",
+          "task": "Replace x by p+t. Identify the two coefficients that must vanish for divisibility by t², and note which one already vanishes."
+        },
+        "recognition": {
+          "label": "Computing only the coefficient of the linear term",
+          "task": "Find the t coefficient of (p+t)⁵ by choosing t from one factor. Apply the same rule to each power in f.",
+          "card": "binomial-theorem"
+        },
+        "carelessness": {
+          "label": "Interpreting the absolute value of a complex root",
+          "task": "For 1+i√5 and its conjugate compute the distance from the origin. Add the two positive distances.",
+          "card": "complex-basics"
+        },
+        "timing": {
+          "label": "Expanding all higher powers of the shifted variable",
+          "task": "On an untimed retry, discard every term of degree at least two in t immediately. Collect the constant and linear terms only."
+        },
+        "connect": {
+          "label": "Finishing the quartic and keeping every root",
+          "task": "Use the rational-root theorem on the monic quartic. Test 2 and −3, divide out their factors and solve the remaining quadratic.",
+          "card": "rational-root-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For each proposed attractor substitute x=p+t into f(x)−f(p). Check your method eliminates the constant and linear terms and accounts for all four roots."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-smt-general-19": {
+    "practiceCard": "corner-circle-chain",
+    "insight": "The centers lie on the square’s diagonal. The radii shrink by a constant factor, and disk areas shrink by its square.",
+    "check": "The largest disk contributes only a quarter-disk inside the unit square. Every smaller disk contributes its full area.",
+    "diagnostic": {
+      "question": "Which step in finding the shaded corner area needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Writing the tangency equation for neighboring circles",
+          "task": "Place two centers at (R,R) and (r,r). Compute their diagonal distance and equate it to the sum of their radii.",
+          "card": "corner-circle-chain"
+        },
+        "starting": {
+          "label": "Choosing the outer region from which to subtract disks",
+          "task": "Draw the unit square with opposite corners at the origin and (1,1). Trace the part of the largest circle that lies inside it."
+        },
+        "recognition": {
+          "label": "Using the square of the radius ratio",
+          "task": "Take two successive radii q and q². Write the corresponding disk areas and divide to find the ratio of successive terms.",
+          "card": "geometric-series"
+        },
+        "carelessness": {
+          "label": "Subtracting the first circle twice",
+          "task": "Write the first two terms you subtract from the unit square: the piece of the unit disk and the entire disk of radius q. Check where the infinite sum starts."
+        },
+        "timing": {
+          "label": "Calculating every small radius separately",
+          "task": "On an untimed retry, solve once for the ratio r/R. Express the second and third radii as powers of that ratio.",
+          "card": "corner-circle-chain"
+        },
+        "connect": {
+          "label": "Simplifying the infinite area sum",
+          "task": "Rewrite q²/(1−q²) as 1/(q⁻²−1). Use q⁻¹ = 3+2√2 before rationalizing the final denominator.",
+          "card": "geometric-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you summed the gaps instead of subtracting disks, draw the first gap and its scaled copy. Identify the area scale factor before summing."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2022-bmt-algebra-8": {
     "practiceCard": "finite-differences",
     "insight": "Knowing the product is monic supplies the one piece of information missing from the table of 2022 values.",
