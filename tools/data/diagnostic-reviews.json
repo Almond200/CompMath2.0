@@ -724,5 +724,52 @@
       "elo": 1850,
       "reason": "2200 to 1850. Splitting the y² term twice makes the product fixed, close to the single concealed identity in the 2000-rated 2018 AMC 10B #16. Once the exponents match, one AM–GM inequality and a feasible equality check suffice."
     }
+  },
+  "2023-bmt-algebra-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both factors a±ib have degree five and leading coefficient ±1 with the same sign. Choosing five of ten distinct roots gives 2·C(10,5)=504 total ordered pairs. Reality requires choosing one member of each conjugate pair, giving 2·2⁵=64. The added list has 440, so D−N=376, as Berkeley reports.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2023/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2330,
+      "elo": 2350,
+      "reason": "2330 to 2350. Like the 2400-rated 2007 AIME I #9, the route combines two restrictions. Factoring the sum of squares fixes the factor degrees and leading coefficients, while conjugation determines which root allocations yield real polynomials."
+    }
+  },
+  "2022-pumac-division-a-combinatorics-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Across an L-by-H folded footprint the old within-stack distances survive reversal. One new pair per cell joins the same former top layer across the crease. Each row contributes 1+3+…+(L−1)=(L/2)². Consecutive folds starting at side m add 3m³/8, independent of direction. For m=32,16,8,4,2 the sum is 14043, also given in both Princeton papers.",
+    "sources": [
+      "https://pumac.princeton.edu/s/Combinatorics_A_2022_Sol.pdf",
+      "https://pumac.princeton.edu/s/Combinatorics_B_2022_Sol.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2680,
+      "elo": 2500,
+      "reason": "2680 to 2500. The move beyond the 2400-rated 2007 AIME I #9 is choosing a quantity to track over every cell stack. Reversal preserves old distances and adds only reflected top-layer pairs. After that discovery the two alternating dimensions give a short geometric sum."
+    }
+  },
+  "2023-smt-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "In units of √3, each triangle OAB, OBC or OCA has area 12. The removed pieces in the OAB sector have areas a²/8 and b²/8. The remaining pentagons have areas 5,6,7 in those units, so the pairwise square sums are 56,48,40. Their total gives a²+b²+c²=72, and the individual squares are 16,24,32. Stanford confirms abc=64√3.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2023/geometry-solutions.pdf",
+      "https://www.stanfordmathtournament.org/pdfs/smt2023/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2500,
+      "elo": 2000,
+      "reason": "2500 to 2000. As in the 2000-rated 2018 AMC 10B #17, symmetry supplies a geometric relation missing from the statement. Each median bisects its vertex cut, so all three pentagon areas follow from subtraction and the final product uses only the three squared side lengths."
+    }
   }
 }

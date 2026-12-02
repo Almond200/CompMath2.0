@@ -1,5 +1,135 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2023-bmt-algebra-7": {
+    "practiceCard": "conjugate-root-theorems",
+    "insight": "The two factors share a leading coefficient. In the real case conjugation also dictates exactly which roots the second factor receives.",
+    "check": "Distinguish all complex-coefficient pairs, the real subset, and the pairs Danielle actually adds.",
+    "diagnostic": {
+      "question": "Which step in counting the real and complex polynomial pairs needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Factoring a sum of two polynomial squares",
+          "task": "Multiply (a+ib)(a−ib). Solve the two linear equations for a and b to see how ordered factors recover the original pair."
+        },
+        "starting": {
+          "label": "Using the strict degree condition",
+          "task": "Write the leading term of a. Show why both complex factors share it and how their product fixes its coefficient and degree."
+        },
+        "recognition": {
+          "label": "Choosing roots when the coefficients must be real",
+          "task": "Take one conjugate pair of roots. If U receives the first root, which factor must receive its conjugate? Explain why taking both would repeat a root in UV.",
+          "card": "conjugate-root-theorems"
+        },
+        "carelessness": {
+          "label": "Losing the sign or counting a complementary choice twice",
+          "task": "After choosing five roots for U, write out both possible common leading coefficients. Swapping U and V generally changes b, so track which factor you chose first.",
+          "card": "permutations-combinations"
+        },
+        "timing": {
+          "label": "Trying to solve for all polynomial coefficients",
+          "task": "On an untimed retry, count only the roots of a+ib. Determine the other factor from its complement before recovering a and b."
+        },
+        "connect": {
+          "label": "Distinguishing the added pairs from all pairs",
+          "task": "Draw a box for the 504 total pairs and a smaller box for the 64 real ones. Which region is D, and which subtraction is still required?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Apply your counting rule to x²+1 with deg a greater than deg b. List the allowed real pairs explicitly to check both the signs and the ordering."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pumac-division-a-combinatorics-5": {
+    "practiceCard": "folded-paper",
+    "insight": "Count pairs when they first meet. Reversing a stack preserves the distances within it, so a fold contributes only the pairs newly joined across its crease.",
+    "check": "Run two folds on a 2-by-2 sheet. The increments are 2 and 1, giving the three adjacent distances in the final stack.",
+    "diagnostic": {
+      "question": "Which part of tracking distances through the ten folds needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Seeing which old distances survive a fold",
+          "task": "Label the layers of a three-cell stack A, B, C. Reverse their order and list the two unordered neighboring pairs before and after."
+        },
+        "starting": {
+          "label": "Identifying the one new pair at an overlap",
+          "task": "Place one pile face down onto another. Mark which old faces touch and trace the corresponding cells back to the same top layer.",
+          "card": "folded-paper"
+        },
+        "recognition": {
+          "label": "Finding the separations across one row",
+          "task": "Fold a strip eight cells wide in half. Pair the four centers on opposite sides of the crease and list their four distances.",
+          "card": "folded-paper"
+        },
+        "carelessness": {
+          "label": "Using the wrong width after rotating the sheet",
+          "task": "Start with an 8-by-8 square, fold vertically and rotate. Label the width and height immediately before each of the first two folds."
+        },
+        "timing": {
+          "label": "Trying to follow all 1024 layer labels",
+          "task": "On an untimed retry, keep a running total across every stack. Draw only the new contacts for one fold and describe what happens to the old ones."
+        },
+        "connect": {
+          "label": "Summing the contributions from five pairs of folds",
+          "task": "List the five starting side lengths. Cube each and identify the common ratio between successive paired-fold contributions.",
+          "card": "geometric-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare folding left versus right on a 4-by-4 sheet. Check that each choice contributes the same set of distances in each row, even when the final layer orders differ."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-geometry-5": {
+    "practiceCard": "area-by-pieces",
+    "insight": "Extend each segment through the midpoint of a cut to the original vertex. The three pentagons then sit inside equal triangles with two half-cuts removed from each.",
+    "check": "The three recovered squares must add to 72 and each must be less than 36, since each cut has side less than six.",
+    "diagnostic": {
+      "question": "Which step from the three pentagon areas to the product abc needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Seeing an equal-area triangle around each pentagon",
+          "task": "Draw OA, OB and OC all the way to the original vertices. Identify the two pieces removed from the triangle OAB.",
+          "card": "area-by-pieces"
+        },
+        "starting": {
+          "label": "Turning the ratio into actual pentagon areas",
+          "task": "Measure all areas in units of √3. Subtract the removed total from the original area, then distribute the remainder in the ratio 5:6:7."
+        },
+        "recognition": {
+          "label": "Recognizing that each median bisects a cut",
+          "task": "In the corner at A, draw the angle bisector to the midpoint of the cut edge. Explain why the two parts of that equilateral triangle have equal area.",
+          "card": "equilateral-triangle-facts"
+        },
+        "carelessness": {
+          "label": "Subtracting a full corner triangle from one pentagon",
+          "task": "Write the area of the entire side-a cut in units of √3. Mark the part inside OAB and halve its area."
+        },
+        "timing": {
+          "label": "Trying to find all the individual hexagon side lengths",
+          "task": "On an untimed retry, work with a², b² and c². Use the pentagons to find just their pair sums before taking any square roots."
+        },
+        "connect": {
+          "label": "Recovering the individual squares without assigning labels",
+          "task": "Add all three pair sums and divide by two. Subtract a pair sum from that total to recover the missing square."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use your side lengths to reconstruct the three pentagon areas. Check their sum and ratio before multiplying the three lengths."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2022-bmt-geometry-8": {
     "practiceCard": "trig-telescoping-product",
     "insight": "Successive central half-angles halve. The double-angle formula turns each new radius factor into a quotient with the previous angle.",

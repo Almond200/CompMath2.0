@@ -6823,8 +6823,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): distances between centres as sums and differences of radii."
     ],
     "2023 SMT Geometry, Problem 5": [
-      2500,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): area of the equiangular hexagon by pieces."
+      2000,
+      "2500 to 2000. As in the 2000-rated 2018 AMC 10B #17, symmetry supplies a geometric relation missing from the statement. Each median bisects its vertex cut, so all three pentagon areas follow from subtraction and the final product uses only the three squared side lengths."
     ],
     "2023 SMT Geometry, Problem 6": [
       2700,
@@ -8931,8 +8931,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): states by heading relative to east."
     ],
     "2023 SMT General, Problem 24": [
-      2500,
-      "Author estimate: the same problem as 2023 SMT Geometry, Problem 5; its rating is carried over."
+      2000,
+      "2500 to 2000. As in the 2000-rated 2018 AMC 10B #17, symmetry supplies a geometric relation missing from the statement. Each median bisects its vertex cut, so all three pentagon areas follow from subtraction and the final product uses only the three squared side lengths."
     ],
     "2023 SMT General, Problem 25": [
       2500,
@@ -23547,8 +23547,8 @@
       "Reviewed against the printed paper. Multiply and shift the convergent recurrence sum. Verify that the resulting recurrence still converges at one tenth."
     ],
     "2023 BMT Algebra, Problem 7": [
-      2330,
-      "Reviewed against the printed paper. Split the ten complex roots into complementary five-sets and then impose conjugation to count the real pairs."
+      2350,
+      "2330 to 2350. Like the 2400-rated 2007 AIME I #9, the route combines two restrictions. Factoring the sum of squares fixes the factor degrees and leading coefficients, while conjugation determines which root allocations yield real polynomials."
     ],
     "2023 BMT Algebra, Problem 8": [
       2290,
@@ -24099,8 +24099,8 @@
       "Reduce integral distances in a binary hypercube to square Hamming distances, exclude dimensions nine and ten and verify a nondegenerate eleven-dimensional construction. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2022 PUMaC Division A Combinatorics, Problem 5": [
-      2680,
-      "Unfold consecutive layer pairs and separate their distances into an invariant smaller-sheet sum and a full strip-distance contribution. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2500,
+      "2680 to 2500. The move beyond the 2400-rated 2007 AIME I #9 is choosing a quantity to track over every cell stack. Reversal preserves old distances and adds only reflected top-layer pairs. After that discovery the two alternating dimensions give a short geometric sum."
     ],
     "2022 PUMaC Division A Combinatorics, Problem 6": [
       2100,
@@ -24139,8 +24139,8 @@
       "Reduce integral distances in a binary hypercube to square Hamming distances, exclude dimensions nine and ten and verify a nondegenerate eleven-dimensional construction. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2022 PUMaC Division B Combinatorics, Problem 7": [
-      2680,
-      "Unfold consecutive layer pairs and separate their distances into an invariant smaller-sheet sum and a full strip-distance contribution. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2500,
+      "2680 to 2500. The move beyond the 2400-rated 2007 AIME I #9 is choosing a quantity to track over every cell stack. Reversal preserves old distances and adds only reflected top-layer pairs. After that discovery the two alternating dimensions give a short geometric sum."
     ],
     "2022 PUMaC Division B Combinatorics, Problem 8": [
       2100,
