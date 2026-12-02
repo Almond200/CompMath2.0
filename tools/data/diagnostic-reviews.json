@@ -678,5 +678,51 @@
       "elo": 2100,
       "reason": "2200 to 2100. Finding the diagonal centers resembles the concealed geometry of the 2000-rated 2018 AMC 10B #17. An additional step converts the radius ratio to an area ratio and identifies which fraction of the first circle lies in the unit square."
     }
+  },
+  "2022-bmt-geometry-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The right triangle from the center to a side midpoint and vertex gives rₙ/rₙ₋₁=sec(π/2ⁿ). The double-angle identity telescopes to rₙ=2ⁿ⁻¹ sin(π/2ⁿ), tending to π/2. Berkeley confirms limiting area π³/4.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2022/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2150,
+      "elo": 2250,
+      "reason": "2150 to 2250. The right triangle in a regular polygon is comparable to the 1600-rated 2018 PUMaC B Geometry #2 cross-section. This problem also requires discovering a telescoping product and taking its small-angle limit, approaching the linked steps of the 2400 geometry anchor."
+    }
+  },
+  "2021-pumac-division-a-number-theory-5": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The map T has determinant 4, so each point has at most one predecessor. Inside the positive box, both coordinates grow strictly and never return after leaving. Distinct values can be assigned to distinct chains even on the full integer lattice. Internal edges number ∑(50−x) for x=1…25 plus ∑(100−3x) for x=26…33, or 1017. Both divisions give 10000−1017=8983.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_A_2021_Solutions.pdf",
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_B_2021_Solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2820,
+      "elo": 2400,
+      "reason": "2820 to 2400. Like the 2400-rated 2007 AIME I #9 this needs several linked discoveries: injectivity forces chains, monotone growth inside the box rules out re-entry, and the two image constraints switch at x=25. Counting the sources directly avoids a modular inverse case split."
+    }
+  },
+  "2022-smt-algebra-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The cubic product equals 1000. Divide the remaining cost by 3 and use the terms x⁴, 2y², 2y², 4z⁴. Their product is 16(xyz)⁴, so their sum is at least 80. Equality at x⁴=20, y²=10, z⁴=5 with positive signs respects xyz=10. Stanford gives 760.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2022/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 1850,
+      "reason": "2200 to 1850. Splitting the y² term twice makes the product fixed, close to the single concealed identity in the 2000-rated 2018 AMC 10B #16. Once the exponents match, one AM–GM inequality and a feasible equality check suffice."
+    }
   }
 }

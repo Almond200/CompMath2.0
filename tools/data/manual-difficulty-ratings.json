@@ -6623,8 +6623,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the double sums factor into sums of roots."
     ],
     "2022 SMT Algebra, Problem 5": [
-      2200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): AM-GM on the subtracted terms with the product fixed."
+      1850,
+      "2200 to 1850. Splitting the y² term twice makes the product fixed, close to the single concealed identity in the 2000-rated 2018 AMC 10B #16. Once the exponents match, one AM–GM inequality and a feasible equality check suffice."
     ],
     "2022 SMT Algebra, Problem 6": [
       2300,
@@ -24007,8 +24007,8 @@
       "Reviewed against the printed paper. The prescribed distance gives the half-angle sine. The orthocenter distance then supplies the circumradius."
     ],
     "2022 BMT Geometry, Problem 8": [
-      2150,
-      "Reviewed against the printed paper. Circle radii form a product of secants that telescopes by the sine double-angle identity."
+      2250,
+      "2150 to 2250. The right triangle in a regular polygon is comparable to the 1600-rated 2018 PUMaC B Geometry #2 cross-section. This problem also requires discovering a telescoping product and taking its small-angle limit, approaching the linked steps of the 2400 geometry anchor."
     ],
     "2022 BMT Geometry, Problem 9": [
       3100,
@@ -24539,8 +24539,8 @@
       "Evaluate a reduced-residue cubic power sum by weighted divisibility inclusion-exclusion and factor the result. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2021 PUMaC Division A Number Theory, Problem 5": [
-      2820,
-      "Classify integer-lattice map orbits through an invariant difference and a coordinate multiplied by four, then count the distinct classes meeting a positive box. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2400,
+      "2820 to 2400. Like the 2400-rated 2007 AIME I #9 this needs several linked discoveries: injectivity forces chains, monotone growth inside the box rules out re-entry, and the two image constraints switch at x=25. Counting the sources directly avoids a modular inverse case split."
     ],
     "2021 PUMaC Division A Number Theory, Problem 6": [
       2820,
@@ -24579,8 +24579,8 @@
       "Evaluate a reduced-residue cubic power sum by weighted divisibility inclusion-exclusion and factor the result. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2021 PUMaC Division B Number Theory, Problem 7": [
-      2820,
-      "Classify integer-lattice map orbits through an invariant difference and a coordinate multiplied by four, then count the distinct classes meeting a positive box. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2400,
+      "2820 to 2400. Like the 2400-rated 2007 AIME I #9 this needs several linked discoveries: injectivity forces chains, monotone growth inside the box rules out re-entry, and the two image constraints switch at x=25. Counting the sources directly avoids a modular inverse case split."
     ],
     "2021 PUMaC Division B Number Theory, Problem 8": [
       2820,

@@ -1,5 +1,135 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2022-bmt-geometry-8": {
+    "practiceCard": "trig-telescoping-product",
+    "insight": "Successive central half-angles halve. The double-angle formula turns each new radius factor into a quotient with the previous angle.",
+    "check": "For the square the radius must grow from 1 to √2. At the other end of the calculation, turn the limiting radius into an area.",
+    "diagnostic": {
+      "question": "Which step between the first square and the limiting circle needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Relating the new circumradius to the old radius",
+          "task": "Draw one central wedge of the square and bisect it. Label the old radius as apothem and the new radius as hypotenuse.",
+          "card": "regular-polygon-area"
+        },
+        "starting": {
+          "label": "Finding the half-angle at the center",
+          "task": "For an octagon, write down its full central angle and then halve it. Repeat for a polygon with 2ⁿ sides."
+        },
+        "recognition": {
+          "label": "Turning the secants into a telescoping product",
+          "task": "Solve the sine double-angle identity for sec θ. Compare the denominator for θ=π/8 with the numerator for θ=π/4.",
+          "card": "double-angle"
+        },
+        "carelessness": {
+          "label": "Dropping a factor of two or inverting the ratio",
+          "task": "Test your expression for the first two radii. Verify r₂=√2 and check how many factors of two appear when the product ends at N."
+        },
+        "timing": {
+          "label": "Trying to approximate each new radius numerically",
+          "task": "On an untimed retry, write the first three secants as sine quotients and cancel before evaluating any trigonometric value.",
+          "card": "trig-telescoping-product"
+        },
+        "connect": {
+          "label": "Taking the small-angle limit and returning an area",
+          "task": "Rewrite 2ᴺ⁻¹ sin(π/2ᴺ) as a constant times sin θ/θ. Find the radius limit in radians, then apply the circle area formula."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For a fixed unit circle, the inscribed regular 2ᴺ-gon has perimeter 2ᴺ⁺¹ sin(π/2ᴺ). Relate this to your radius sequence and use the limiting circumference."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pumac-division-a-number-theory-5": {
+    "practiceCard": "bijection-method",
+    "insight": "Count one free value per chain. Counting the arrows that stay inside the square is easier from their starting points.",
+    "check": "Verify both the upper bound and attainability: distinct chains get distinct values, including when the domain extends outside the box.",
+    "diagnostic": {
+      "question": "Which step in counting the independent function values needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Seeing which input pairs must share a value",
+          "task": "Start at (1,1) and apply T twice. Draw arrows between the three points and label each with the same function value."
+        },
+        "starting": {
+          "label": "Turning a count of values into a count of chains",
+          "task": "Draw chains of two and four vertices. Count vertices minus arrows in each, then apply the same count across the whole grid.",
+          "card": "bijection-method"
+        },
+        "recognition": {
+          "label": "Ruling out two separate chains that later merge",
+          "task": "Compute the determinant of T. If Tᵃu=Tᵇv with a≥b, cancel b applications of T and state how u and v are related."
+        },
+        "carelessness": {
+          "label": "Splitting the y-bound at the wrong x",
+          "task": "Compare 50−x and 100−3x at x=24, 25 and 26. At x=33 and 34, check whether any positive y remains."
+        },
+        "timing": {
+          "label": "Solving for inverse images and managing congruences",
+          "task": "On an untimed retry, count starting points with T(x,y) still in the box. Write both upper bounds on y before doing a sum."
+        },
+        "connect": {
+          "label": "Finishing the two arithmetic sums",
+          "task": "Count the terms from 49 down to 25 and from 22 down to 1 in steps of three. Use first and last terms to compute each sum.",
+          "card": "arithmetic-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "The update adds 2x+y to both coordinates. Track x−y and the factor by which 2x+y changes, then use those quantities to check which grid points can share a chain."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-smt-algebra-5": {
+    "practiceCard": "am-gm",
+    "insight": "Use the y² term twice. That brings all three variable exponents in the product up to four.",
+    "check": "After AM–GM, reconstruct positive x, y and z from the equality conditions and check their product.",
+    "diagnostic": {
+      "question": "Which step in maximizing the expression with fixed xyz needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding a fixed product for AM–GM",
+          "task": "Multiply x⁴, y² and z⁴ once each. Which variable is two powers short of making a pure power of xyz?",
+          "card": "am-gm"
+        },
+        "starting": {
+          "label": "Deciding what to maximize or minimize",
+          "task": "Substitute xyz=10 into the first term. Factor 3 out of the three remaining terms and identify the quantity whose minimum is needed."
+        },
+        "recognition": {
+          "label": "Choosing the two equal parts of the middle term",
+          "task": "Split 4y² into two equal terms. Compute the product of the four new summands, including all numerical coefficients.",
+          "card": "am-gm"
+        },
+        "carelessness": {
+          "label": "Forgetting the coefficient outside the AM–GM sum",
+          "task": "Write down the minimum after the factor of 3 has been removed. Put it back before subtracting from 1000."
+        },
+        "timing": {
+          "label": "Substituting for z and expanding a two-variable expression",
+          "task": "On an untimed retry, keep xyz intact. Look at exponents in a product of summands before choosing a substitution."
+        },
+        "connect": {
+          "label": "Checking the equality values are attainable",
+          "task": "Set all four summands equal to 20. Compute (xyz)⁴ from the resulting three equations and choose compatible signs."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare your candidate with the equality point x⁴=20, y²=10, z⁴=5. Identify the step that proves no larger value is possible."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2022-bmt-discrete-math-6": {
     "practiceCard": "complementary-counting",
     "insight": "Testing the arrangement with the largest linear coefficient settles whether any arrangement works. Failures then have two very small exponent gaps.",
