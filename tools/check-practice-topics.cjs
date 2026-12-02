@@ -76,7 +76,9 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  const algebra=ratingsFor(await page.evaluate(()=>MATH_PRACTICE_POOL('alg')));
  assert((await page.locator('#topic-band-note').innerText()).includes(`${Math.ceil(Math.min(...algebra)+4*(Math.max(...algebra)-Math.min(...algebra)+1)/5)}–${Math.max(...algebra)} Elo`),'changing topic recomputes the interval');
  // Year expanders report the hidden count, including singular/plural, and can fold back.
- const years=page.locator('#pr-contests .ct-years-more').first(),row=years.locator('..');
+ const group=page.locator('#pr-contests .ct-group').filter({has:page.locator('.ct-years-more')}).first();
+ if (!await group.evaluate(el=>el.open)) await group.locator('summary').click();
+ const years=group.locator('.ct-years-more').first(),row=years.locator('..');
  const label=await years.innerText(),hidden=+label.match(/^Show (\d+) more years?$/)[1],shown=await row.locator('a').count();
  await years.click();assert.equal(await row.locator('a').count(),shown+hidden);assert.equal(await years.innerText(),'Fewer years');
  await years.click();assert.equal(await row.locator('a').count(),shown);assert.equal(await years.innerText(),label);
