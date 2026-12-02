@@ -1,5 +1,136 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2023-bmt-discrete-math-7": {
+    "practiceCard": "total-expectation",
+    "insight": "For opposite sides the difference between the pieces has the same distribution as the length of a random interval. A third point measures its mean length.",
+    "check": "Both conditional answers must describe the larger area minus the smaller. Weight adjacent and opposite sides in the ratio two to one.",
+    "diagnostic": {
+      "question": "Which step in finding the expected extra cookie needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Deciding how often each kind of cut occurs",
+          "task": "Fix the first side and list the three eligible second sides. Group them by whether the two sides share a corner.",
+          "card": "total-expectation"
+        },
+        "starting": {
+          "label": "Finding the smaller piece for adjacent sides",
+          "task": "Mark the two distances from the common corner. Write the triangle’s area and use the unit total to express the difference of the pieces."
+        },
+        "recognition": {
+          "label": "Turning the opposite-side area into a simple spacing",
+          "task": "For heights U and V measured from the same base, find the trapezoid area. Rewrite the absolute difference between the pieces as the distance between U and 1−V.",
+          "card": "geometric-probability"
+        },
+        "carelessness": {
+          "label": "Dropping the absolute value for opposite sides",
+          "task": "Try endpoints with both heights near zero, then both near one. Identify which piece is larger in each drawing."
+        },
+        "timing": {
+          "label": "Integrating over both halves of the unit square",
+          "task": "On an untimed retry, draw a third uniform point on the interval. Conditional on the first two points, what is its probability of landing between them?"
+        },
+        "connect": {
+          "label": "Finding the mean distance between two random points",
+          "task": "List the six orders of three labeled uniform points. In how many is the third point between the first two?",
+          "card": "symmetry-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you integrated the opposite-side case, check that the two triangles separated by U+V=1 contribute equally. Then weight that conditional mean by its side-choice probability."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pumac-division-a-geometry-5": {
+    "practiceCard": "right-triangle-altitude",
+    "insight": "At each vertex the same right triangle gives the chord distance. Only the tangent length changes.",
+    "check": "Use 10, 5 and 3 for tangent lengths. Every distance to a chord must be smaller than the exradius.",
+    "diagnostic": {
+      "question": "Which step in measuring the three excircle chords needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Getting the exradius from the original triangle",
+          "task": "Compute the semiperimeter and area from the three sides. Divide the area by s−BC for the A-excircle.",
+          "card": "herons-formula"
+        },
+        "starting": {
+          "label": "Locating the three pairs of equal tangents",
+          "task": "Extend AB past B and AC past C on a sketch. Mark the equal tangent lengths from each vertex, then split BC into BX and XC.",
+          "card": "incircle-excircle-touch"
+        },
+        "recognition": {
+          "label": "Recognizing the projection inside the right triangle",
+          "task": "For one vertex V draw OT and VT, then the perpendicular from T to OV. Use the leg-projection identity to relate OH, OV and the radius.",
+          "card": "right-triangle-altitude"
+        },
+        "carelessness": {
+          "label": "Using a chord’s half-length as its distance to O",
+          "task": "At the chord midpoint H mark OH and HT on different legs. Identify which segment the problem calls h."
+        },
+        "timing": {
+          "label": "Computing three unrelated chord lengths",
+          "task": "On an untimed retry, derive one expression in r and the tangent length t. Substitute the three values only after squaring that expression."
+        },
+        "connect": {
+          "label": "Choosing sine or cosine for an exterior angle",
+          "task": "Trace the tangent rays from B and compare their angle with the interior angle ABC. Repeat at A and halve the central angles.",
+          "card": "half-angle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your formula on one contact chord using both its tangent length and its central half-angle. Confirm that the two squared distances agree."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-algebra-5": {
+    "practiceCard": "casework-method",
+    "insight": "The minimizer moves only along y ≥ 0. The sign of its slope determines which x-values can contribute a finite maximum.",
+    "check": "For each of the two coefficient choices, sketch the allowed half-line and verify that its endpoint maximizes αx.",
+    "diagnostic": {
+      "question": "Which step in reducing the nested optimization needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Reading the slope of the payoff as y varies",
+          "task": "Hold x fixed and collect every term containing y. Sketch the payoff for a positive, zero and negative slope.",
+          "card": "casework-method"
+        },
+        "starting": {
+          "label": "Solving the inner optimization first",
+          "task": "At a fixed x compare the payoff at y=0 with its behavior as y increases. State which x-values can yield a finite inner minimum."
+        },
+        "recognition": {
+          "label": "Deciding when the remaining linear maximum is finite",
+          "task": "Draw the allowed half-line once for γ positive and once for γ negative. Which sign of α makes αx decrease as you move away from the endpoint?"
+        },
+        "carelessness": {
+          "label": "Reversing the inequality for a negative γ",
+          "task": "Set β=3 and γ=−2. Solve 3−2x≥0 and check x=0 and x=2 against the original inequality."
+        },
+        "timing": {
+          "label": "Checking every possible coefficient triple separately",
+          "task": "On an untimed retry, first relate the signs of α and γ. Use positivity to determine β before inserting either numerical value."
+        },
+        "connect": {
+          "label": "Evaluating the endpoint for both sign choices",
+          "task": "Write x=−β/γ and form αx. Substitute (α,γ)=(−2,3) and (3,−2) separately, then add the two maximum values."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test whether your method gives the minimizer an arbitrarily large y when the slope is negative. Check what happens when that slope is exactly zero."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2023-bmt-algebra-7": {
     "practiceCard": "conjugate-root-theorems",
     "insight": "The two factors share a leading coefficient. In the real case conjugation also dictates exactly which roots the second factor receives.",

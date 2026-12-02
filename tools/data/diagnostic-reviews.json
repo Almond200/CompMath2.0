@@ -771,5 +771,51 @@
       "elo": 2000,
       "reason": "2500 to 2000. As in the 2000-rated 2018 AMC 10B #17, symmetry supplies a geometric relation missing from the statement. Each median bisects its vertex cut, so all three pentagon areas follow from subtraction and the final product uses only the three squared side lengths."
     }
+  },
+  "2023-bmt-discrete-math-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Adjacent sides occur with probability 2/3 and give area difference 1−UV with mean 3/4. Opposite sides give |U−(1−V)|, the spacing of independent uniforms. A third uniform point is between them with probability 1/3, giving mean spacing 1/3. Combining the cases gives Berkeley’s 11/18.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2023/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2010,
+      "elo": 2150,
+      "reason": "2010 to 2150. Conditioning on the two side types is standard. For opposite sides, the absolute area difference is a uniform spacing whose expectation can be found by inserting a third point. This extra symmetry step sits just above the 2000-rated 2018 AMC 10B #17."
+    }
+  },
+  "2022-pumac-division-a-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The semiperimeter is 10, the area is 10√3 and the exradius squared is 75. Tangency lengths from A,B,C are 10,5,3. For a vertex at tangent length t, the chord of contact is perpendicular to the center–vertex line at distance r²/√(r²+t²) from the center. The squared distances sum to 2175/14, so m+n=2189 in both Princeton divisions.",
+    "sources": [
+      "https://pumac.princeton.edu/s/Geometry_A_2022_Sol.pdf",
+      "https://pumac.princeton.edu/s/Geometry_B_2022_Sol.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2450,
+      "elo": 2250,
+      "reason": "2450 to 2250. As in the 2400-rated 2007 AIME I #9, equal tangent lengths connect local geometry to the whole triangle. Here one projection formula handles all three chords, and Heron’s formula gives the single radius needed for all three substitutions."
+    }
+  },
+  "2023-smt-algebra-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For a fixed x the intended inner value is unbounded below when β+γx is negative, and αx when β+γx is nonnegative. Maximizing on that half-line is finite exactly when α and γ have opposite signs. Positivity forces β=3. The endpoint values are 2 and 9/2, whose sum is 13/2 as in Stanford’s solution.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2023/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 1900,
+      "reason": "2400 to 1900. Regrouping the terms exposes the slope in y, much as the 2000-rated 2018 AMC 10B #16 hinges on a structural rewrite. The remaining maximum is a linear function on a half-line with only two possible endpoint values."
+    }
   }
 }

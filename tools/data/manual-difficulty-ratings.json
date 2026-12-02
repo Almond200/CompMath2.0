@@ -6743,8 +6743,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): y = 2^x; the product of roots per k telescopes."
     ],
     "2023 SMT Algebra, Problem 5": [
-      2400,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the inner minimum is finite only when beta + gamma x is at least 0."
+      1900,
+      "2400 to 1900. Regrouping the terms exposes the slope in y, much as the 2000-rated 2018 AMC 10B #16 hinges on a structural rewrite. The remaining maximum is a linear function on a half-line with only two possible endpoint values."
     ],
     "2023 SMT Algebra, Problem 6": [
       2500,
@@ -23587,8 +23587,8 @@
       "Reviewed against the printed paper. Apply the Euclidean algorithm and exclude four residues with pairwise coprime periods. The stated range consists of whole periods."
     ],
     "2023 BMT Discrete Math, Problem 7": [
-      2010,
-      "Reviewed against the printed paper. Average the adjacent- and opposite-side cuts using a product expectation and a triangle integral."
+      2150,
+      "2010 to 2150. Conditioning on the two side types is standard. For opposite sides, the absolute area difference is a uniform spacing whose expectation can be found by inserting a third point. This extra symmetry step sits just above the 2000-rated 2018 AMC 10B #17."
     ],
     "2023 BMT Discrete Math, Problem 8": [
       2210,
@@ -24163,8 +24163,8 @@
       "Use the given similarity and area relation to force a right central triangle, then recover its dimensions from the corner angles. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2022 PUMaC Division A Geometry, Problem 5": [
-      2450,
-      "Express three distances to an excircle contact triangle through chord areas and half-angle lengths before summing their squares. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2250,
+      "2450 to 2250. As in the 2400-rated 2007 AIME I #9, equal tangent lengths connect local geometry to the whole triangle. Here one projection formula handles all three chords, and Heron’s formula gives the single radius needed for all three substitutions."
     ],
     "2022 PUMaC Division A Geometry, Problem 6": [
       2750,
@@ -24203,8 +24203,8 @@
       "Use the given similarity and area relation to force a right central triangle, then recover its dimensions from the corner angles. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2022 PUMaC Division B Geometry, Problem 7": [
-      2450,
-      "Express three distances to an excircle contact triangle through chord areas and half-angle lengths before summing their squares. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2250,
+      "2450 to 2250. As in the 2400-rated 2007 AIME I #9, equal tangent lengths connect local geometry to the whole triangle. Here one projection formula handles all three chords, and Heron’s formula gives the single radius needed for all three substitutions."
     ],
     "2022 PUMaC Division B Geometry, Problem 8": [
       2750,
