@@ -6663,8 +6663,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): split 1011 = 3 * 337 and solve each."
     ],
     "2022 SMT Discrete, Problem 5": [
-      2300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): a student is safe if taller than all in front."
+      1800,
+      "2300 to 1800. Selecting a fixed seat and finding the tallest student in its prefix is one symmetry step. As in the 1600-rated 2017 AMC 10A #19, choosing the right object makes the count short. Linearity then sums five probabilities without requiring any joint distribution."
     ],
     "2022 SMT Discrete, Problem 6": [
       2600,
@@ -23927,8 +23927,8 @@
       "Reviewed against the printed paper. Partial fractions turn the three summands into logarithmic derivatives evaluated at two small integers."
     ],
     "2022 BMT Algebra, Problem 8": [
-      2280,
-      "Reviewed against the printed paper. The top finite difference of a monic polynomial is a factorial. The same difference of powers of two is one."
+      2300,
+      "2280 to 2300. The 2000-rated 2018 AMC 10B #16 uses an identity to eliminate the individual unknowns. Here a solver must also track the leading coefficient through repeated differences. The same observation determines the entire correction to the exponential."
     ],
     "2022 BMT Algebra, Problem 9": [
       2410,
@@ -24472,7 +24472,7 @@
     ],
     "2021 PUMaC Division A Combinatorics, Problem 4": [
       2900,
-      "Analyze a biased reflecting birth-death chain, including its period-two behavior; exact finite prefixes and reversible contraction bounds verify the minimal state count for all times. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      "2900 retained. As in the 2800-rated 2007 AIME I #14, an invariant must control the entire evolution. Edge balance supplies stationary weights, but the walk alternates parities, and a finite-time threshold needs both an attainment proof and a bound ruling out transient crossings on smaller boards."
     ],
     "2021 PUMaC Division A Combinatorics, Problem 5": [
       2400,
@@ -24512,7 +24512,7 @@
     ],
     "2021 PUMaC Division B Combinatorics, Problem 6": [
       2900,
-      "Analyze a biased reflecting birth-death chain, including its period-two behavior; exact finite prefixes and reversible contraction bounds verify the minimal state count for all times. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      "2900 retained. As in the 2800-rated 2007 AIME I #14, an invariant must control the entire evolution. Edge balance supplies stationary weights, but the walk alternates parities, and a finite-time threshold needs both an attainment proof and a bound ruling out transient crossings on smaller boards."
     ],
     "2021 PUMaC Division B Combinatorics, Problem 7": [
       2400,

@@ -1,5 +1,137 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2022-bmt-algebra-8": {
+    "practiceCard": "finite-differences",
+    "insight": "Knowing the product is monic supplies the one piece of information missing from the table of 2022 values.",
+    "check": "Try three factors with values 1, 2, 4 at 0, 1, 2. Check that the next value is 13 and its third difference is 6.",
+    "diagnostic": {
+      "question": "Which step in extrapolating the product to 2022 needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Using the leading coefficient in a difference table",
+          "task": "Compute the first difference of t³ + at². Track only the leading term as you take two more differences.",
+          "card": "finite-differences"
+        },
+        "starting": {
+          "label": "Replacing all the unknown factors by one polynomial",
+          "task": "Replace 2022 by three and write P(t) = (t+x₁)(t+x₂)(t+x₃). Which coefficient do you know before using any tabulated values?"
+        },
+        "recognition": {
+          "label": "Seeing why the exponential is easy to difference",
+          "task": "Make two rows starting from 1, 2, 4, 8. Which sequence comes back when you subtract neighboring entries?",
+          "card": "finite-differences"
+        },
+        "carelessness": {
+          "label": "Losing the minus one in the correction",
+          "task": "For m=3, form a difference table for 0, 0, 0, d. Compare its third difference with the difference between 3! and 1."
+        },
+        "timing": {
+          "label": "Trying to solve for 2022 separate factors",
+          "task": "On an untimed retry, work only with the degree, leading coefficient and listed values of P. Compute the last entry for m=3 before generalizing."
+        },
+        "connect": {
+          "label": "Accounting for the last binomial coefficient",
+          "task": "At t=m, compare the sum through j=m−1 with the full binomial sum. What is the omitted term?",
+          "card": "binomial-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you built a polynomial that already fits the listed values, subtract it from P. Use the known roots and leading coefficient to identify the difference.",
+          "card": "lagrange-interpolation"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pumac-division-a-combinatorics-4": {
+    "practiceCard": "states-recursion-prob",
+    "insight": "Stationary weights are useful even before equilibrium. Dividing each pad’s probability by its stationary weight gives quantities that average their neighbors at the next step.",
+    "check": "Check both requirements: exhibit a finite crossing on 12 pads and bound the ratio for every time on each smaller board.",
+    "diagnostic": {
+      "question": "Which step in proving the first possible board size needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Writing the transition at a forced endpoint",
+          "task": "On four pads start with one unit at each. Scale the next distribution by three: each endpoint sends three units inward, while each interior pad sends one left and two right.",
+          "card": "states-recursion-prob"
+        },
+        "starting": {
+          "label": "Representing the uniform start without fractions",
+          "task": "At time t use n·3ᵗ times the actual probability. Write the integer vector at time zero and verify its total triples after one update."
+        },
+        "recognition": {
+          "label": "Finding the stationary weights at the two ends",
+          "task": "Balance flow across the first edge to get w₂/w₁. Repeat on an interior edge and then on the last edge, where the return jump is forced."
+        },
+        "carelessness": {
+          "label": "Reading equilibrium as proof of a finite-time bound",
+          "task": "On three pads the parity of the frog’s location switches on every jump. Starting uniformly, calculate the mass on odd pads at times zero, one and two."
+        },
+        "timing": {
+          "label": "Simulating without a stopping condition",
+          "task": "On an untimed retry, track the largest and smallest values of vᵢ/wᵢ as well as the raw masses. Form the bound B and stop once it certifies every later ratio."
+        },
+        "connect": {
+          "label": "Proving the normalized ratios stay between their old extremes",
+          "task": "Divide the update for pᵢ by wᵢ. Show the coefficients on the previous neighboring ratios are nonnegative and sum to one by stationarity.",
+          "card": "states-recursion-prob"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your argument on the uniform three-pad start. Explain separately how it rules out temporary overshoots on smaller boards and establishes a finite crossing on twelve."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-smt-discrete-5": {
+    "practiceCard": "indicator-variables",
+    "insight": "A seat’s visibility only depends on how its occupant ranks among the students up to that row in that column.",
+    "check": "The first row contributes zero safe students. In the fifth row each student is safe with probability four fifths.",
+    "diagnostic": {
+      "question": "Which step in counting the students hidden from the teacher needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Expressing a count as a sum of indicators",
+          "task": "Define an indicator for one seat being visible. Write the total number visible as a sum over rows and columns, then take expectations.",
+          "card": "indicator-variables"
+        },
+        "starting": {
+          "label": "Choosing which students to compare",
+          "task": "For a seat in row three mark just the students who could block it. Include its occupant when ranking the heights."
+        },
+        "recognition": {
+          "label": "Getting the probability 1/r from symmetry",
+          "task": "In the first r seats of a fixed column, list the possible positions of the tallest student. Why are these positions equally likely?",
+          "card": "symmetry-probability"
+        },
+        "carelessness": {
+          "label": "Counting visible students as safe phone users",
+          "task": "Check rows one and two by hand. For each, write both the chance of being seen and the chance of being hidden."
+        },
+        "timing": {
+          "label": "Trying to enumerate thirty-person seatings",
+          "task": "On an untimed retry, compute the five visibility probabilities for one column and multiply their sum by the number of columns."
+        },
+        "connect": {
+          "label": "Using linearity when seats share a column",
+          "task": "For two successive rows, add their visibility indicators. Explain why their expectations add even though their visibility depends on some of the same heights.",
+          "card": "indicator-variables"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your formula on a single column of three distinct students. List the six height orders and compare their average number hidden with your result."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2021-bmt-geometry-5": {
     "practiceCard": "power-of-a-point",
     "insight": "The midpoint of the tangent segment has two jobs. Its equal tangent lengths put it on PQ, and its position on the hypotenuse gives MT.",

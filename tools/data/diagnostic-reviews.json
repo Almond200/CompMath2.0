@@ -586,5 +586,51 @@
       "elo": 1850,
       "reason": "2200 to 1850. The two right triangles give the legs directly, as with the 1600-rated 2018 PUMaC B Geometry #2 right section. One extra observation, that the angles add to 45°, simplifies the whole product in the spirit of the 2000-rated 2018 AMC 10B #16."
     }
+  },
+  "2022-bmt-algebra-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The given product is monic of degree 2022. Its 2022nd forward difference is 2022!, whereas that of 2^t at zero is 1. All previous input values agree, so the next values differ by exactly 2022!−1. Berkeley verifies the result by binomial interpolation.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2022/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2280,
+      "elo": 2300,
+      "reason": "2280 to 2300. The 2000-rated 2018 AMC 10B #16 uses an identity to eliminate the individual unknowns. Here a solver must also track the leading coefficient through repeated differences. The same observation determines the entire correction to the exponential."
+    }
+  },
+  "2021-pumac-division-a-combinatorics-4": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton papers give 12. Their equilibrium argument leaves finite-time transients uncontrolled. Starting from uniform weights, integer transition counts first cross at step 49 for n=12 (pad 11 versus pad 1). For n=2 through 11, a stationary-weight envelope traps all future probabilities by steps 0,0,0,0,0,2,6,15,25,57 respectively, with all earlier ratios checked. The one-pad case cannot qualify.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2021_ComboA_Solutions.pdf",
+      "https://pumac.princeton.edu/s/PUMaC_2021_ComboB_Solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2900,
+      "elo": 2900,
+      "reason": "2900 retained. As in the 2800-rated 2007 AIME I #14, an invariant must control the entire evolution. Edge balance supplies stationary weights, but the walk alternates parities, and a finite-time threshold needs both an attainment proof and a bound ruling out transient crossings on smaller boards."
+    }
+  },
+  "2022-smt-discrete-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "In row r the student is visible exactly when tallest among the first r in that column, with probability 1/r. Six columns give an expected 6(1+1/2+1/3+1/4+1/5)=137/10 visible, leaving 163/10 hidden, as in Stanford’s solution.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2022/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 1800,
+      "reason": "2300 to 1800. Selecting a fixed seat and finding the tallest student in its prefix is one symmetry step. As in the 1600-rated 2017 AMC 10A #19, choosing the right object makes the count short. Linearity then sums five probabilities without requiring any joint distribution."
+    }
   }
 }
