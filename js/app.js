@@ -7010,6 +7010,49 @@
     const paper = problems.filter(paperProblem);
     if (paper.length) set.selfCheck = Object.fromEntries(paper.map(p => [p.slug, true]));
   }
+  function answeredPracticeSlugs() {
+    return practiceSessions.read(localStorage).flatMap(set =>
+      Object.keys(set.answers).filter(slug => set.answers[slug]));
+  }
+
+  async function drawPracticeProblems(pool, requested, form) {
+    const worked = new Set(Object.keys(learnProgress().problems).map(window.Arena.canonical));
+    // Read each source independently so an unavailable history cannot disable the picker.
+    try {
+      for (const slug of answeredPracticeSlugs()) worked.add(window.Arena.canonical(slug));
+    } catch (error) { console.warn("Practice history unavailable", error); }
+    try {
+      const arena = await window.Arena.read();
+      for (const event of arena.events) {
+        if (event.outcome !== "unanswered") worked.add(window.Arena.canonical(event.slug));
+      }
+      const drafts = arena.session?.round?.items || [arena.session?.slot];
+      for (const item of drafts) {
+        if (item && (item.firstMiss || item.draft || item.outcome === "seen")) worked.add(window.Arena.canonical(item.slug));
+      }
+    } catch (error) { console.warn("Arena history unavailable", error); }
+
+    const fresh = [], repeats = [], problems = [];
+    for (const p of pool) (worked.has(p.identity) ? repeats : fresh).push(p);
+    for (const candidates of [fresh, repeats]) {
+      const available = [];
+      while (candidates.length && problems.length + available.length < requested && form.isConnected) {
+        const batch = [];
+        const needed = requested - problems.length - available.length;
+        while (candidates.length && batch.length < needed) {
+          const i = Math.floor(Math.random() * candidates.length);
+          batch.push(candidates[i]);
+          candidates[i] = candidates[candidates.length - 1];
+          candidates.pop();
+        }
+        await loadPracticeStatements(batch);
+        available.push(...batch.filter(hasPracticePrompt));
+      }
+      problems.push(...problemDifficulty.order(available));
+    }
+    return problems;
+  }
+
   function wireTopicPractice(root, initialId, similarTo) {
     const form = root.querySelector("#topic-practice-form");
     if (!form) return;
@@ -7124,26 +7167,15 @@
       const pool = matchingProblems(), requested = count.valueAsNumber;
       if (generating || !pool.length || !Number.isSafeInteger(requested) || requested < 1) return;
       const match = findTopic(), label = match.label, level = difficultyLabel();
-      const problems = [];
       generating = true;
       form.querySelector("fieldset").disabled = true;
       status.textContent = "Loading problem statements…";
-      while (pool.length && problems.length < requested) {
-        const batch = [];
-        while (pool.length && batch.length < requested - problems.length) {
-          const i = Math.floor(Math.random() * pool.length);
-          batch.push(pool[i]);
-          pool[i] = pool[pool.length - 1];
-          pool.pop();
-        }
-        await loadPracticeStatements(batch);
-        if (!form.isConnected) return;
-        problems.push(...batch.filter(hasPracticePrompt));
-      }
+      const problems = await drawPracticeProblems(pool, requested, form);
+      if (!form.isConnected) return;
       generating = false;
       form.querySelector("fieldset").disabled = false;
       if (!problems.length) { status.textContent = "No statements could be loaded. Try again or choose another topic."; return; }
-      topicPracticeSet = practiceSessions.create(label, level, problemDifficulty.order(problems).map(p => p.slug));
+      topicPracticeSet = practiceSessions.create(label, level, problems.map(p => p.slug));
       topicPracticeSet.topicId = match.id;
       markPaperProblems(topicPracticeSet, problems);
       savePractice();
@@ -7276,18 +7308,13 @@
       e.preventDefault();
       const ps = pool(), requested = count.valueAsNumber;
       if (generating || !chosen || !ps.length || !Number.isSafeInteger(requested) || requested < 1) return;
-      const id = chosen, label = plain(BY_ID[id].formula.name), lv = level(), problems = [];
+      const id = chosen, label = plain(BY_ID[id].formula.name), lv = level();
       generating = true; form.querySelector("fieldset").disabled = true; status.textContent = "Loading problem statements…";
-      while (ps.length && problems.length < requested) {
-        const batch = [];
-        while (ps.length && batch.length < requested - problems.length) { const i = Math.floor(Math.random() * ps.length); batch.push(ps[i]); ps[i] = ps[ps.length - 1]; ps.pop(); }
-        await loadPracticeStatements(batch);
-        if (!form.isConnected) return;
-        problems.push(...batch.filter(hasPracticePrompt));
-      }
+      const problems = await drawPracticeProblems(ps, requested, form);
+      if (!form.isConnected) return;
       generating = false; form.querySelector("fieldset").disabled = false;
       if (!problems.length) { status.textContent = "No statements could be loaded. Try again or choose another card."; return; }
-      topicPracticeSet = practiceSessions.create(label, lv, problemDifficulty.order(problems).map(p => p.slug));
+      topicPracticeSet = practiceSessions.create(label, lv, problems.map(p => p.slug));
       topicPracticeSet.cardId = id;
       markPaperProblems(topicPracticeSet, problems);
       savePractice();
@@ -7330,7 +7357,7 @@
       allowExternal: state.arenaProblems === "all", lookup: slug => PROBLEM_BY_SLUG[slug],
       roots: TOPIC_ROOTS, nodes: TOPIC_NODES, topicPath, topicLabel, refShort, escape: escapeAttr, icon: uiIcon,
       priorSeen: () => [...Object.keys(learnProgress().problems), ...readRecent().filter(key => key.startsWith("p:")).map(key => key.slice(2)),
-        ...practiceSessions.read(localStorage).flatMap(set => Object.keys(set.answers).filter(slug => set.answers[slug]))],
+        ...answeredPracticeSlugs()],
       history: arenaState => activity.history({arenaState, kind:"problem", practiceMistakes: state.mockStudy === "on" || state.setStudy === "on"}), practiceLink: topicPracticeLink,
       includeStudyEvent: event => event.source === "practice" && studyEventIncluded(event), reviewHash: studyReviewHash,
       didRender: () => { markSpaceSection(); updatePageTitle(getRoute()); },
