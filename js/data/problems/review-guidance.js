@@ -1,5 +1,138 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2023-bmt-geometry-7": {
+    "practiceCard": "tangent-lines-from-point",
+    "insight": "Equal tangent lengths from a vertex turn the three base edges into three pair-sum equations. This puts the contact on each longer edge one unit from the base.",
+    "check": "Keep the two lengths on the lateral edge distinct: the piece next to the base is 1 and the piece next to the apex is 3.",
+    "diagnostic": {
+      "question": "Which step in locating the edge-tangent sphere needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Using equal tangent segments for a sphere",
+          "task": "Join the center to two contact points on edges through the same vertex. Compare the resulting right triangles to explain why the tangent lengths match.",
+          "card": "tangent-lines-from-point"
+        },
+        "starting": {
+          "label": "Deciding which length belongs to the equilateral face",
+          "task": "Assume the equilateral face has side 4. Write the three lengths of a face containing one of its edges and test the strict triangle inequality."
+        },
+        "recognition": {
+          "label": "Locating the center on the pyramid’s axis",
+          "task": "Solve the three pair-sum equations for the base tangent lengths. Where can a point equidistant from the resulting three midpoints lie?",
+          "card": "cross-section-method"
+        },
+        "carelessness": {
+          "label": "Using the full lateral edge as a tangent from the apex",
+          "task": "Mark the contact on a length-4 edge. Transfer the tangent length from the same base vertex, then subtract to find the length next to the apex."
+        },
+        "timing": {
+          "label": "Introducing all four face planes or a general sphere equation",
+          "task": "On an untimed retry, first draw only the plane through the apex, base center and a base vertex. Locate the sphere center and one lateral contact in this plane.",
+          "card": "cross-section-method"
+        },
+        "connect": {
+          "label": "Extracting the needed angle from the altitude triangle",
+          "task": "Use the equilateral circumradius and lateral edge to find PG. For the angle at P, express its tangent as AG divided by PG.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your center is equidistant from the three base midpoints and that perpendicular projection onto a lateral edge lands three units from the apex."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pumac-division-a-number-theory-6": {
+    "practiceCard": "name-the-floor",
+    "insight": "The integer n grows every step. A missing output is created exactly when the rounded root also grows at that step.",
+    "check": "The first term is 2 in each sequence. Count the omitted value 1 just once when forming the union of the three gap lists.",
+    "diagnostic": {
+      "question": "Which step in finding the common terms of the three rounded-root sequences needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Deciding which outputs can be skipped",
+          "task": "Write aₙ₊₁−aₙ in terms of two consecutive rounded roots. What happens to the output when the rounded root stays the same or increases by one?"
+        },
+        "starting": {
+          "label": "Locating the first n with rounded root k",
+          "task": "Set n¹⁄ℓ + 1/2 ≥ k and solve for the least integer n. Test the threshold when ℓ=3 and k=2.",
+          "card": "name-the-floor"
+        },
+        "recognition": {
+          "label": "Turning the jump index into the missing value",
+          "task": "At the jump to k, write aₙ₋₁ and aₙ using k−1 and k respectively. Identify the integer strictly between these two outputs."
+        },
+        "carelessness": {
+          "label": "Counting the initial omission several times",
+          "task": "Write the three omission lists side by side and circle every repeated value. Decide how often it enters the sum removed from 5050.",
+          "card": "complementary-counting"
+        },
+        "timing": {
+          "label": "Generating a hundred terms of each sequence",
+          "task": "On an untimed retry, list just the successive half-integer thresholds for the cube and fourth roots. Stop when the skipped output first exceeds 100."
+        },
+        "connect": {
+          "label": "Simplifying the square-root omission formula",
+          "task": "Expand (k−1/2)², apply the floor, then add k. Identify the last missing square in the given interval.",
+          "card": "name-the-floor"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For each candidate integer m, invert the condition m=n+rounded root. Test your rule near 5, 18 and 42, where different root sequences have gaps."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-discrete-6": {
+    "practiceCard": "wilsons-theorem",
+    "insight": "Recognize collisions before forming the product. Inputs n and 102−n give the same value, and 51 is its own partner.",
+    "check": "Exclude the zero output, keep the fixed point 51 once, and check the odd number of minus signs in the factorial pairing.",
+    "diagnostic": {
+      "question": "Which step in multiplying the distinct square-ish residues needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Determining exactly when two inputs collide",
+          "task": "Subtract m(m+1) from n(n+1) and factor. Which property of 103 forces one of the two factors to vanish modulo 103?",
+          "card": "modular-basics"
+        },
+        "starting": {
+          "label": "Selecting one input per nonzero output",
+          "task": "Write the input pairs beginning with (0,102), (1,101) and (2,100). Continue the pattern to the middle and identify the first and last representatives to keep."
+        },
+        "recognition": {
+          "label": "Recognizing the half-factorial in the product",
+          "task": "Write the two products of n and n+1 separately for n=1,…,51. Express the second in terms of 51!."
+        },
+        "carelessness": {
+          "label": "Discarding the central residue or including zero",
+          "task": "Solve n=102−n modulo 103 and check whether its output is zero. Separately solve n(n+1)=0."
+        },
+        "timing": {
+          "label": "Trying to compute all the residues one by one",
+          "task": "On an untimed retry, pair k with 103−k in the full factorial. Find the exact sign and compare with Wilson’s theorem.",
+          "card": "wilsons-theorem"
+        },
+        "connect": {
+          "label": "Keeping the minus signs straight in Wilson’s theorem",
+          "task": "Write 102! as 51 pairs k(103−k). Reduce each to −k² and count the signs before substituting 102! ≡ −1.",
+          "card": "wilsons-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you completed the square, identify the excluded square and a representative for each remaining shifted residue. Check your product contains 51 factors."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2023-bmt-discrete-math-7": {
     "practiceCard": "total-expectation",
     "insight": "For opposite sides the difference between the pieces has the same distribution as the length of a random interval. A third point measures its mean length.",

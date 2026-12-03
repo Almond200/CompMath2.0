@@ -817,5 +817,51 @@
       "elo": 1900,
       "reason": "2400 to 1900. Regrouping the terms exposes the slope in y, much as the 2000-rated 2018 AMC 10B #16 hinges on a structural rewrite. The remaining maximum is a linear function on a half-line with only two possible endpoint values."
     }
+  },
+  "2023-bmt-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "An equilateral base of side four would give degenerate 2,2,4 faces. Each base vertex of the side-two triangle has tangent length one, so a lateral edge has tangent length three from the apex. The altitude cross-section gives tan θ=1/√11 between an apex edge and the axis; the sphere radius is 3 tan θ=3/√11, agreeing with Berkeley.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2023/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2560,
+      "elo": 2350,
+      "reason": "2560 to 2350. As in the 2400-rated 2007 AIME I #9, equal tangent lengths are the decisive construction. Here they fix the edge contacts before any radius calculation, leaving one right triangle in the symmetry plane."
+    }
+  },
+  "2022-pumac-division-a-number-theory-6": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The rounded root first jumps to k at n=ceil((k−1/2)^ℓ), skipping n+k−1. Squares omit 1² through 10²; cubes omit 1,5,18,46,96; fourth roots omit 1,7,42. The union sums to 599, leaving 5050−599=4451 as in both Princeton divisions.",
+    "sources": [
+      "https://pumac.princeton.edu/s/Number_Theory_A_2022_Sol.pdf",
+      "https://pumac.princeton.edu/s/Number_Theory_B_2022_Sol.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2600,
+      "elo": 2250,
+      "reason": "2600 to 2250. As in the 2000-rated 2018 AMC 10B #16, a structural observation avoids evaluating a long list. Here the half-integer thresholds must also be converted to the exact skipped outputs, with separate square, cube and fourth-power cases and one common omission."
+    }
+  },
+  "2023-smt-discrete-6": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Equal outputs n(n+1)=m(m+1) modulo 103 require n=m or n=−1−m. Removing the zero pair leaves exactly one representative in 1…51 for each distinct nonzero output. Their product is 52(51!)², and 102!≡−(51!)²≡−1. Stanford also gives 52.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2023/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2700,
+      "elo": 2200,
+      "reason": "2700 to 2200. As in the 2000-rated 2018 PUMaC B Number Theory #2, an exact collision condition controls which residues to count. Factoring two equal outputs gives representatives immediately, and Wilson’s theorem evaluates their product without listing any quadratic residues."
+    }
   }
 }
