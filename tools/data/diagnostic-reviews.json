@@ -1372,5 +1372,98 @@
       "elo": 1850,
       "reason": "2000 to 1850. Identifying the two tip angles unlocks the problem. Compared with the 2018 AMC 10B #17 anchor (2000), regularity supplies the lengths directly and two cosine-rule evaluations give the squared ratio."
     }
+  },
+  "2023-pumac-division-a-geometry-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton solutions give 36 using inversion. In an axis along the bisector the squared chord height cancels, giving AX·AY=AD·AM+MB². Similar triangles give the product 20 and the half angle gives MB=4.",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/657a1e3a94ccfc251d5744ab/1702501946754/Geometry_A_2023-2.pdf",
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/657a1e4556ff884a54ac5cac/1702501957883/Geometry_B_2023-2.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2250,
+      "reason": "2050 to 2250. The symmetry of X and Y is direct, but finding the usable common-chord identity and evaluating its two terms are separate steps. This adds a construction beyond the equal offsets of 2018 AMC 10B #17 (2000), approaching 2007 AIME I #9 (2400)."
+    }
+  },
+  "2021-bmt-discrete-math-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 377. An even number reaches a delayed-halving endpoint faster by halving first. Reversing the optimal moves gives a unique-parent tree with edge costs one and two, except for the root’s excluded odd self-loop. Its exact-level counts are Fibonacci numbers.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2021/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2450,
+      "elo": 2300,
+      "reason": "2450 to 2300. A shortest-path exchange is needed before recursive counting is legitimate, and the root exception changes the initial values. Those linked deductions approach the 2400 anchor 2007 AIME I #9."
+    }
+  },
+  "2021-bmt-discrete-math-8": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 10/19. The conditional expectation of the gap from 9 halves each step, and each digit position adds a factor 1/10. Relative to the all-nines decimal, the expected shortfall is 9/19.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2021/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2130,
+      "elo": 2000,
+      "reason": "2130 to 2000. Replacing a digit by its gap simplifies the conditional mean, just as an unstated identity simplifies the 2018 AMC 10B #16 anchor (2000). The remaining work is a geometric series with an index check."
+    }
+  },
+  "2020-pumac-division-a-combinatorics-2": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton divisions give 79200. Fix the labeled final counts and compare the unique round containing the 1-coin to the unique round missing the 4-coin. Coincidence leaves 50 schedules and distinct rounds leave 60, per labeling.",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/6073d5c90d6e7a606fa6f3f1/1618204105615/2020__PUMaC_Combinatorics_A_Solutions.pdf",
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/6073d5c5a08f256703c16b0b/1618204101901/2020__PUMaC_Combinatorics_B_Solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2020,
+      "elo": 2050,
+      "reason": "2020 to 2050. Fixing the most constrained coins mirrors the choice of person in 2017 AMC 10A #19 (1600), but the ordered exceptional rounds and their consequences for the middle coins require a further structural split."
+    }
+  },
+  "2020-pumac-division-a-combinatorics-3": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton divisions give 6384. A cut shortens exactly one of four two-square margins. Choose the margins shortened twice and interleave the resulting single moves and ordered pairs.",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/6073d5c90d6e7a606fa6f3f1/1618204105615/2020__PUMaC_Combinatorics_A_Solutions.pdf",
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/6073d5c5a08f256703c16b0b/1618204101901/2020__PUMaC_Combinatorics_B_Solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2020,
+      "elo": 1900,
+      "reason": "2020 to 1900. Decomposing the bar into four independent margins is the main recognition step. The count then uses a familiar multiset formula and five short cases, less discovery than the hidden modular identity of 2018 AMC 10B #16 (2000)."
+    }
+  },
+  "2022-smt-geometry-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 21. The three second intersections are vertex-to-orthocenter midpoints. The half-scale homothety divides the 13–14–15 triangle’s area of 84 by four.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2022/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2500,
+      "elo": 1900,
+      "reason": "2500 to 1900. Recognizing the nine-point circle identifies all three points at once. This uses a more specialized fact than the 1600 anchors, but leaves only an area-scale calculation, less reconstruction than 2018 AMC 10B #17 (2000)."
+    }
   }
 }

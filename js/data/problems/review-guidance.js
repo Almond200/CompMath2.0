@@ -1,5 +1,263 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2022-smt-geometry-3": {
+    "practiceCard": "nine-point-circle",
+    "insight": "The altitude feet identify the circle. Its other three points on those same lines are midpoints between the vertices and H.",
+    "check": "The new side lengths are one half of the original ones, so the two areas must be in ratio one to four.",
+    "diagnostic": {
+      "question": "Which step in finding the area of the midpoint triangle needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Identifying the circle through the feet",
+          "task": "List the three families of points on the nine-point circle. Which family lies on the altitudes besides the feet?",
+          "card": "nine-point-circle"
+        },
+        "starting": {
+          "label": "Choosing the center of dilation",
+          "task": "Draw H and the segments AH, BH and CH. Identify the image of each vertex under a scale factor of one half about H."
+        },
+        "recognition": {
+          "label": "Matching I, J and K to the vertices",
+          "task": "On altitude AD mark its known intersection D. Which midpoint on that same line must be its second intersection?"
+        },
+        "carelessness": {
+          "label": "Halving the area only once",
+          "task": "Use the side-length scale to compute the area scale, then apply it to the original area.",
+          "card": "similar-figures-ratios"
+        },
+        "timing": {
+          "label": "Calculating all three second intersections",
+          "task": "Look for a single transformation sending the three vertices to the requested points before introducing coordinates."
+        },
+        "connect": {
+          "label": "Evaluating the original area",
+          "task": "Compute the semiperimeter and the four factors in Heron’s formula for sides 13, 14 and 15.",
+          "card": "triangle-13-14-15"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that the three side lengths your construction gives are half the original side lengths, up to their order."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pumac-division-a-combinatorics-3": {
+    "practiceCard": "multiset-permutations",
+    "insight": "A retained piece is always a rectangle containing the center. A cut changes just one of its four margins, whose possible histories are fixed.",
+    "check": "If all four margins use two cuts, the count is 8!/(2!)⁴. If none does, the count is 4!.",
+    "diagnostic": {
+      "question": "Which part of counting the cuts around the center needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Counting interleavings of the margin cuts",
+          "task": "Write a word with one letter per cut and one letter type per margin. Divide the factorial by the repeats of each doubled letter.",
+          "card": "multiset-permutations"
+        },
+        "starting": {
+          "label": "Identifying independent choices",
+          "task": "Mark the squares strictly to each side of the center. Draw a cut and identify the single margin it shortens."
+        },
+        "recognition": {
+          "label": "Classifying a two-square margin",
+          "task": "List the ways for its length to decrease strictly from two to zero. Record how many cuts each requires."
+        },
+        "carelessness": {
+          "label": "Forgetting which margins were doubled",
+          "task": "Before counting orders, choose the particular k margins that take two cuts."
+        },
+        "timing": {
+          "label": "Building the whole rectangle after every cut",
+          "task": "For one fixed pattern of doubled margins, reconstruct the gridline from each letter of a margin word."
+        },
+        "connect": {
+          "label": "Checking the endpoint cases",
+          "task": "Compute the contributions when k=0 and k=4 separately. Use these to check the denominator of the interleaving formula."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try the same rule on a three-by-three bar and explain why all four single-margin moves can occur in any order."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pumac-division-a-combinatorics-2": {
+    "practiceCard": "casework-method",
+    "insight": "The 1-coin and 4-coin single out one round each. After these rounds are fixed, only the placements of the 2-coin need counting.",
+    "check": "The final totals identify every labeled coin. Multiply by 6! only after counting schedules for one assignment.",
+    "diagnostic": {
+      "question": "Which part of counting the five coin draws needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Splitting by exceptional rounds",
+          "task": "Mark the one appearance of the 1-coin and the one absence of the 4-coin in a five-row table. Separate coincident and distinct rows.",
+          "card": "casework-method"
+        },
+        "starting": {
+          "label": "Determining how many rounds there are",
+          "task": "Sum the six target dot totals and divide by the number of dots added in each draw."
+        },
+        "recognition": {
+          "label": "Filling the coincident-round case",
+          "task": "Fix both exceptional events in the same row. Check why each of the five rounds has one slot for either the 2- or 3-coin."
+        },
+        "carelessness": {
+          "label": "Treating the two exceptional rows as unordered",
+          "task": "When the rows differ, label which contains the 1-coin and which omits the 4-coin before counting the ordered choices."
+        },
+        "timing": {
+          "label": "Enumerating every full draw sequence",
+          "task": "In the distinct-round case fill the two special rounds first. Count where the one remaining appearance of the 2-coin can go."
+        },
+        "connect": {
+          "label": "Recovering labels from dot totals",
+          "task": "Explain why a finished schedule identifies its 0- through 5-coins uniquely, then count assignments to the six distinct coins.",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "With the labeled totals fixed, check whether your two case counts add to 110."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmt-discrete-math-8": {
+    "practiceCard": "total-expectation",
+    "insight": "Subtract every digit from 9. Its expected gap halves at each step, and later gaps also carry less decimal weight.",
+    "check": "The first-place expected gap is 4.5/10. Each subsequent contribution is one twentieth of its predecessor.",
+    "diagnostic": {
+      "question": "Which step in computing the expected decimal needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Averaging the next digit conditionally",
+          "task": "If the current gap is d, list all possible next gaps. Find their arithmetic mean before averaging over d.",
+          "card": "total-expectation"
+        },
+        "starting": {
+          "label": "Finding a quantity with a simpler update",
+          "task": "Subtract each digit from nine and translate the printed transition rule into a rule for this gap."
+        },
+        "recognition": {
+          "label": "Combining the two shrinkage factors",
+          "task": "Track one factor from the expected gap and one from its decimal position to get the common ratio.",
+          "card": "geometric-series"
+        },
+        "carelessness": {
+          "label": "Putting the first digit in the units place",
+          "task": "Write the contribution from p₀ explicitly and check its denominator against the printed decimal point."
+        },
+        "timing": {
+          "label": "Calculating all ten digit probabilities at every step",
+          "task": "Use just the conditional mean of the gap. Explain why its next unconditional mean needs no probability table."
+        },
+        "connect": {
+          "label": "Passing from finitely many digits to the full decimal",
+          "task": "Bound the total value hidden beyond the first m digits, then explain what happens to that bound."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Evaluate your formula for just one and two digits. Check that the expected omitted tail can fit in the remaining decimal places."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmt-discrete-math-7": {
+    "practiceCard": "recursive-counting",
+    "insight": "Prove the first move of an optimal path before counting reverse paths. Otherwise a number can be reached more than once.",
+    "check": "Write down the levels of exact cost zero, one and two. The odd predecessor formula would wrongly put 1 at level two.",
+    "diagnostic": {
+      "question": "Which step in counting numbers by their shortest route needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Counting by exact distance",
+          "task": "Draw reverse edges of costs one and two from a number k. Group the children by total cost instead of counting all paths.",
+          "card": "recursive-counting"
+        },
+        "starting": {
+          "label": "Proving immediate halving is optimal",
+          "task": "From 2k compare incrementing 2j times before halving with halving first and incrementing j times."
+        },
+        "recognition": {
+          "label": "Finding the odd predecessor",
+          "task": "Solve (n+1)/2=k for odd n and count both operations it takes n to reach k."
+        },
+        "carelessness": {
+          "label": "Creating a reverse edge from 1 to itself",
+          "task": "Separate the terminal state before using the odd-child formula. Check every number at distance at most two."
+        },
+        "timing": {
+          "label": "Testing every starting integer",
+          "task": "After establishing the forced first moves, tabulate exact-distance counts from three through twelve."
+        },
+        "connect": {
+          "label": "Explaining why two paths cannot double-count a number",
+          "task": "Given a child, use its parity to recover the parent uniquely. Explain why adding the two source levels is valid."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare your counts at distances three and four with explicitly generated shortest routes, then justify the general recurrence."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-geometry-4": {
+    "practiceCard": "perpendicular-bisector-locus",
+    "insight": "Reflecting across AM exchanges X and Y. The perpendicular bisector places both above or below the midpoint of DM, so one squared distance suffices.",
+    "check": "Check the two contributions separately: the product AD·AM is 20, and the squared circle radius is 16.",
+    "diagnostic": {
+      "question": "Which part of computing the bisector-chord product needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Using the symmetry of X and Y",
+          "task": "Draw the two intersections on the perpendicular bisector of DM and reflect the picture across AM. Which two lengths agree?",
+          "card": "perpendicular-bisector-locus"
+        },
+        "starting": {
+          "label": "Choosing coordinates on the bisector",
+          "task": "Put A at zero with D and M at d and m. Give the axial coordinate of the midpoint of XY."
+        },
+        "recognition": {
+          "label": "Eliminating the unknown chord height",
+          "task": "Write AX² and MX² using the same height. Subtract the squares and simplify the difference of squared half-sums."
+        },
+        "carelessness": {
+          "label": "Matching corresponding sides in the similar triangles",
+          "task": "Mark the angles at A in triangles ABD and AMC and the two angles subtending AC. Write the proportion giving AD·AM.",
+          "card": "triangle-similarity"
+        },
+        "timing": {
+          "label": "Trying to find both AD and AM",
+          "task": "Look for the product of these lengths in the coordinate expression. Compute that product directly from the side proportion."
+        },
+        "connect": {
+          "label": "Computing the arc-midpoint radius",
+          "task": "Find cos A from the three sides. Halve the apex angle in isosceles triangle BMC to relate MB to half of BC.",
+          "card": "law-of-cosines"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use your value for AX to compute AX²−MB². Check whether it equals AB·AC."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2023-smt-geometry-1": {
     "practiceCard": "regular-dodecagon",
     "insight": "Compare the squared distances between adjacent tips. The shared original vertex gives two unit sides and an included angle for each distance.",

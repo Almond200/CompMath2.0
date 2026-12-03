@@ -6695,8 +6695,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): angles at the orthocentre and on the circle BHC."
     ],
     "2022 SMT Geometry, Problem 3": [
-      2500,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the circle is the nine-point circle; I, J, K are midpoints toward H."
+      1900,
+      "2500 to 1900. Recognizing the nine-point circle identifies all three points at once. This uses a more specialized fact than the 1600 anchors, but leaves only an area-scale calculation, less reconstruction than 2018 AMC 10B #17 (2000)."
     ],
     "2022 SMT Geometry, Problem 4": [
       2700,
@@ -23783,8 +23783,8 @@
       "2020 to 2200. Unlike the planar equal-setback anchor 2018 AMC 10B #17 (2000), the folded net must be recognized as three pairs of equal opposite edges and realized by alternate box corners. After that spatial choice, the linear equations and volume are direct."
     ],
     "2023 PUMaC Division A Geometry, Problem 4": [
-      2050,
-      "Use the special doubled triangle angle and inversion along the bisector to identify equal target distances. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2250,
+      "2050 to 2250. The symmetry of X and Y is direct, but finding the usable common-chord identity and evaluating its two terms are separate steps. This adds a construction beyond the equal offsets of 2018 AMC 10B #17 (2000), approaching 2007 AIME I #9 (2400)."
     ],
     "2023 PUMaC Division A Geometry, Problem 5": [
       2050,
@@ -23823,8 +23823,8 @@
       "2020 to 2200. Unlike the planar equal-setback anchor 2018 AMC 10B #17 (2000), the folded net must be recognized as three pairs of equal opposite edges and realized by alternate box corners. After that spatial choice, the linear equations and volume are direct."
     ],
     "2023 PUMaC Division B Geometry, Problem 6": [
-      2050,
-      "Use the special doubled triangle angle and inversion along the bisector to identify equal target distances. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2250,
+      "2050 to 2250. The symmetry of X and Y is direct, but finding the usable common-chord identity and evaluating its two terms are separate steps. This adds a construction beyond the equal offsets of 2018 AMC 10B #17 (2000), approaching 2007 AIME I #9 (2400)."
     ],
     "2023 PUMaC Division B Geometry, Problem 7": [
       2050,
@@ -24339,12 +24339,12 @@
       "2080 to 2100. As in the 2000-rated 2018 AMC 10B #16 anchor, taking a congruence removes most candidates. The divisor count is 1 modulo n, leaving only primes 2 and 3. A size bound and the prime-power cases finish the enumeration."
     ],
     "2021 BMT Discrete Math, Problem 7": [
-      2450,
-      "Prove an optimal integer-reduction rule and count the reverse-reachable integers through a parity-split Fibonacci recurrence. Rescaled 2026-11-20 (owner review of difficulty inflation): BMT estimates matched HMMT February at every position in the paper, though BMT is the easier tournament; every BMT estimate was mapped by one increasing scale, keeping their order, to sit between HMMT November and February."
+      2300,
+      "2450 to 2300. A shortest-path exchange is needed before recursive counting is legitimate, and the root exception changes the initial values. Those linked deductions approach the 2400 anchor 2007 AIME I #9."
     ],
     "2021 BMT Discrete Math, Problem 8": [
-      2130,
-      "Reviewed against the printed paper. Predict each next digit by averaging its allowed endpoints. Sum the resulting geometric correction to the expected decimal."
+      2000,
+      "2130 to 2000. Replacing a digit by its gap simplifies the conditional mean, just as an unstated identity simplifies the 2018 AMC 10B #16 anchor (2000). The remaining work is a geometric series with an index check."
     ],
     "2021 BMT Discrete Math, Problem 9": [
       2080,
@@ -25011,12 +25011,12 @@
       "Count orders of the eight fixed cube positions whose every initial segment is connected; full permutation enumeration verifies the cases. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2020 PUMaC Division A Combinatorics, Problem 2": [
-      2020,
-      "Count ordered triples of distinct coins with prescribed final usage counts; distinguish the coins as required by the corrected source. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2050,
+      "2020 to 2050. Fixing the most constrained coins mirrors the choice of person in 2017 AMC 10A #19 (1600), but the ordered exceptional rounds and their consequences for the middle coins require a further structural split."
     ],
     "2020 PUMaC Division A Combinatorics, Problem 3": [
-      2020,
-      "Interleave four ordered sequences of grid cuts while allowing each outer margin to be discarded in one or two cuts. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      1900,
+      "2020 to 1900. Decomposing the bar into four independent margins is the main recognition step. The count then uses a familiar multiset formula and five short cases, less discovery than the hidden modular identity of 2018 AMC 10B #16 (2000)."
     ],
     "2020 PUMaC Division A Combinatorics, Problem 4": [
       2450,
@@ -25047,12 +25047,12 @@
       "Count orders of the eight fixed cube positions whose every initial segment is connected; full permutation enumeration verifies the cases. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2020 PUMaC Division B Combinatorics, Problem 3": [
-      2020,
-      "Count ordered triples of distinct coins with prescribed final usage counts; distinguish the coins as required by the corrected source. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2050,
+      "2020 to 2050. Fixing the most constrained coins mirrors the choice of person in 2017 AMC 10A #19 (1600), but the ordered exceptional rounds and their consequences for the middle coins require a further structural split."
     ],
     "2020 PUMaC Division B Combinatorics, Problem 4": [
-      2020,
-      "Interleave four ordered sequences of grid cuts while allowing each outer margin to be discarded in one or two cuts. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      1900,
+      "2020 to 1900. Decomposing the bar into four independent margins is the main recognition step. The count then uses a familiar multiset formula and five short cases, less discovery than the hidden modular identity of 2018 AMC 10B #16 (2000)."
     ],
     "2020 PUMaC Division B Combinatorics, Problem 5": [
       2450,
