@@ -1,5 +1,483 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2023-bmt-algebra-8": {
+    "practiceCard": "vietas-general",
+    "insight": "Vieta turns the parameter into a scale-invariant quotient. With unit hypotenuse, the sum of the legs determines their product.",
+    "check": "Check the endpoint using two legs of length 1/√2. Equal legs give a repeated positive root, which the problem allows.",
+    "diagnostic": {
+      "question": "Which step in minimizing the cubic’s parameter over right triangles needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Reading t from the cubic coefficients",
+          "task": "Write the root sum, sum of pair products, and root product. Eliminate a and b to express t in the three sides.",
+          "card": "vietas-general"
+        },
+        "starting": {
+          "label": "Deciding whether the hypotenuse can be set to one",
+          "task": "Scale each side by the same positive factor. Track the total degree in the numerator and denominator of t.",
+          "card": "normalization"
+        },
+        "recognition": {
+          "label": "Replacing the leg product by a single variable",
+          "task": "Let u be the sum of the two normalized legs. Square u and substitute the Pythagorean relation to recover xy."
+        },
+        "carelessness": {
+          "label": "Using a leg sum outside the feasible interval",
+          "task": "Use positivity to show u>1 and the square of the leg difference to find its sharp upper bound. Identify the equality case."
+        },
+        "timing": {
+          "label": "Expanding a trigonometric parametrization",
+          "task": "Retry using just x+y and xy. Replace the product before expanding the entire expression for t."
+        },
+        "connect": {
+          "label": "Proving equal legs really minimize t",
+          "task": "Compare u+3+2/(u−1) at two feasible values u<v. Which changes more, the linear term or the reciprocal term?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Evaluate your bound on an isosceles right triangle, then explain why no unequal pair of legs can do better."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-geometry-4": {
+    "practiceCard": "tangent-circles",
+    "insight": "Using BC as the horizontal axis gives both center-distance equations the same unknown horizontal offset.",
+    "check": "The target and the small circle both touch BC from below. Their center heights are −r and −1/4, even when their centers lie on opposite sides of the vertical axis.",
+    "diagnostic": {
+      "question": "Where did you lose track of the three tangencies in the equilateral-triangle diagram?",
+      "choices": {
+        "concept": {
+          "label": "Deciding whether the center distance is a sum or a difference",
+          "task": "Draw one pair of internally tangent circles and one externally tangent pair. Label the center distances and match each drawing to this problem.",
+          "card": "tangent-circles"
+        },
+        "starting": {
+          "label": "Locating the known centers relative to BC",
+          "task": "Mark the centroid on the altitude of the equilateral triangle. Use its 2:1 division to find OM, then locate the midpoint of MD."
+        },
+        "recognition": {
+          "label": "Translating tangency to BC into a coordinate",
+          "task": "Take BC as height zero with A above it. Write the signed height of a center that is distance r below the line."
+        },
+        "carelessness": {
+          "label": "Mixing up a vertical gap with the full center distance",
+          "task": "For each pair of centers write horizontal and vertical differences first. Square and add them before inserting the tangency distance.",
+          "card": "pythagorean-theorem"
+        },
+        "timing": {
+          "label": "Trying to locate the point of contact on each circle",
+          "task": "Retry using just the three centers. Eliminate the squared horizontal offset before computing its value."
+        },
+        "connect": {
+          "label": "Recognizing that reflected circles have the same radius",
+          "task": "After solving the pair of equations, list both signs of the horizontal coordinate and identify the shared radius."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your proposed radius separately against the large and small circles by computing both center distances."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmt-geometry-6": {
+    "practiceCard": "same-base-area-ratio",
+    "insight": "Read the two ratios at G from equal heights. The lines DF and EF then locate the big triangle by their intercepts.",
+    "check": "Check which end of DE receives weight 4/7. Because DG is the longer part, G lies closer to E.",
+    "diagnostic": {
+      "question": "Where did the three small triangle areas stop helping you recover the area of ABC?",
+      "choices": {
+        "concept": {
+          "label": "Finding which pair of areas measures DG:GE",
+          "task": "Draw a perpendicular from C to DE. Pair the two triangles that use it and label their bases in the same order as their areas.",
+          "card": "same-base-area-ratio"
+        },
+        "starting": {
+          "label": "Choosing coordinates when CD and CE are not perpendicular",
+          "task": "Put a unit mark at D on the first axis and at E on the second. Explain why this preserves displacement ratios along lines.",
+          "card": "affine-transformations"
+        },
+        "recognition": {
+          "label": "Recovering F from G on the same ray",
+          "task": "Use E as the common vertex of triangles CEG and FEG. Express CF as a multiple of CG."
+        },
+        "carelessness": {
+          "label": "Interchanging the two intercepts",
+          "task": "Write A=DF intersect CE and B=EF intersect CD. Write down which coordinate vanishes at each point before solving."
+        },
+        "timing": {
+          "label": "Computing angles or lengths before using the given areas",
+          "task": "Retry by deriving the two segment ratios at G first. Keep every calculation after that on a straight line."
+        },
+        "connect": {
+          "label": "Scaling the small area back to the full triangle",
+          "task": "Hold the C angle fixed. Compare the bases CD and CB, then the altitudes from E and A, and multiply both scale factors."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "In your diagram, mark the values of CA/CE and CB/CD predicted by your construction. Check that they recover all three given areas."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-combinatorics-5": {
+    "practiceCard": "strong-induction",
+    "insight": "Track the current mover after a removal. That player now occupies the last position in the smaller circle.",
+    "check": "Test a circle of six and then one of seven. In the second case a first removal would put the mover in the last position of the six-player game.",
+    "diagnostic": {
+      "question": "Which part of proving when the circle stops changing was hardest?",
+      "choices": {
+        "concept": {
+          "label": "Distinguishing a stable circle from one safe turn",
+          "task": "Write the stopping rule in terms of a complete round. Check the decisions of every mover in a three-player circle.",
+          "card": "backward-induction"
+        },
+        "starting": {
+          "label": "Finding a pattern in small circles",
+          "task": "Label the seats in circles of sizes one through seven. Record which labels leave and mark each starting size at which everyone passes."
+        },
+        "recognition": {
+          "label": "Seeing why a mover accepts the smaller game",
+          "task": "After the first removal, relabel from the next mover. Locate the original mover in that order and apply the smaller-game prediction.",
+          "card": "strong-induction"
+        },
+        "carelessness": {
+          "label": "Losing the mover when the labels wrap around",
+          "task": "For six players and for seven, list the seats following a first removal. Mark the original mover’s new position and its fate."
+        },
+        "timing": {
+          "label": "Simulating the entire circle of 2023",
+          "task": "Retry from a stable size b. Describe the whole interval from b+1 through 2b by one list of even positions."
+        },
+        "connect": {
+          "label": "Proving that the next stable size is exactly 2b+1",
+          "task": "Explain first why each intermediate size reaches b, then why a first removal at 2b+1 would remove the original mover later."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use your rule to predict the behavior from 14 and 15 players. Show which assumption guarantees the first mover’s survival in each case."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-algebra-5": {
+    "practiceCard": "digit-count",
+    "insight": "Pair the terms with the same exponent. Their product is a power of ten, so the fractional parts of their logarithms complement each other.",
+    "check": "At exponent one, the pair 2 and 4 contributes two digits. Check that your formula gives two before summing it.",
+    "diagnostic": {
+      "question": "Which step in counting the two decimal strings together needs another look?",
+      "choices": {
+        "concept": {
+          "label": "Converting a magnitude into its decimal digit count",
+          "task": "Write the bounding powers of ten for a three-digit integer. Translate the bounds into a floor formula for its digit count.",
+          "card": "digit-count"
+        },
+        "starting": {
+          "label": "Seeing how to use Ashley’s known total",
+          "task": "Multiply the two unfloored terms with the same exponent. Take the base-ten logarithm of that product.",
+          "card": "log-rules"
+        },
+        "recognition": {
+          "label": "Deciding what flooring the first power changes",
+          "task": "Check which integer boundaries can change a digit count. Can flooring a positive number cross any of those boundaries?"
+        },
+        "carelessness": {
+          "label": "Dropping one of the two added digits",
+          "task": "At exponents one and two, write both floor-log values and both digit lengths. Compare the two sums term by term."
+        },
+        "timing": {
+          "label": "Estimating a thousand separate powers",
+          "task": "On an untimed retry, compute only the total for one pair in terms of k, then sum that expression."
+        },
+        "connect": {
+          "label": "Justifying the correction when the logarithms sum to an integer",
+          "task": "Check why neither logarithm is integral. Work out all possible integer sums of their two fractional parts."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Bound one power between successive powers of ten. Divide their product by those bounds to locate the other power and recover the paired digit count."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmt-algebra-5": {
+    "practiceCard": "conjugate-root-theorems",
+    "insight": "Choose the real root first. Because the other roots are conjugates and all three sum to zero, the real part of the nonreal roots is then fixed.",
+    "check": "Check the endpoint Z=3c separately. The vertical line for one candidate is tangent there, so that candidate does not yield distinct nonreal roots.",
+    "diagnostic": {
+      "question": "Which step in deciding how many cubics fit the root circle needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Identifying the possible real and nonreal roots",
+          "task": "Draw the real axis through the center of the circle and mark its intersections. Use conjugation to account for the third root.",
+          "card": "conjugate-root-theorems"
+        },
+        "starting": {
+          "label": "Using the missing quadratic term",
+          "task": "Write the roots as t, u+iv and u−iv. Apply the zero root sum to solve for u in terms of t.",
+          "card": "vietas-general"
+        },
+        "recognition": {
+          "label": "Testing whether a nonreal pair actually exists",
+          "task": "Draw the vertical line at u. Compare its horizontal distance from c with Z and state when it has two distinct intersections."
+        },
+        "carelessness": {
+          "label": "Counting a repeated root at a tangent line",
+          "task": "At Z=3c try the real root c+Z. Where does the corresponding vertical line touch the circle, and what happens to the imaginary parts?"
+        },
+        "timing": {
+          "label": "Expanding the cubic before fixing the geometry",
+          "task": "On an untimed retry, leave a and b unspecified. Test each of the two possible values of t using only the zero root sum and the circle."
+        },
+        "connect": {
+          "label": "Converting the two inequalities into exactly one cubic",
+          "task": "Mark the thresholds c and 3c on a number line. For each interval and endpoint count how many real-root choices succeed."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Given any proposed coefficients, identify the unique real root and reconstruct the two remaining roots from their real part. Check that different accepted real roots give different cubics."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-algebra-5": {
+    "practiceCard": "roots-of-unity-filter",
+    "insight": "The ten factors cannot produce a nonzero exponent divisible by eleven. Summing over the roots therefore isolates exactly one coefficient.",
+    "check": "Keep the k=0 term in the outer sum and the j=5 term in the constant coefficient. Each surviving constant appears eleven times.",
+    "diagnostic": {
+      "question": "Which step in evaluating the cosine sum modulo 100 needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Replacing the cosine with a pair of powers",
+          "task": "Take z=e^(2πi/11) and write 2 cos(2πk/11) using zᵏ and its reciprocal."
+        },
+        "starting": {
+          "label": "Seeing which powers survive the outer sum",
+          "task": "Sum zᵏʳ over k=0,…,10 using a geometric series. Compare r=0, r=1 and r=11.",
+          "card": "roots-of-unity-filter"
+        },
+        "recognition": {
+          "label": "Finding the possible exponents before filtering",
+          "task": "Choose ten factors from 3, t and t⁻¹. Determine the full range of resulting exponents, then find every multiple of eleven in that range."
+        },
+        "carelessness": {
+          "label": "Counting the constant term with the wrong multiplicity",
+          "task": "For j=2, choose the two positions of t and then the two positions of t⁻¹ from those left. Include the six remaining factors of three.",
+          "card": "multinomial-theorem"
+        },
+        "timing": {
+          "label": "Expanding all eleven powers separately",
+          "task": "On an untimed retry, expand just a generic Laurent polynomial. Discard every term whose exponent cannot survive the root sum before doing numerical arithmetic."
+        },
+        "connect": {
+          "label": "Recovering the outer factor and handling the floor",
+          "task": "If the constant coefficient of the Laurent polynomial were C, sum C over the eleven inputs. Explain why the result needs no approximation."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your method on the second power of the same base. The constant coefficient is 11; check what the sum over all eleven roots gives."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-discrete-5": {
+    "practiceCard": "floor-basics",
+    "insight": "Sorted order minimizes every prefix separately. Another ordering can tie only when each prefix product stays in the same hundred as its sorted counterpart.",
+    "check": "For each m in {4,5,6}, exclude m and 1 from the choices for j. Then verify that a zero fourth floor forces the first three floors to be zero too.",
+    "diagnostic": {
+      "question": "Which step in counting the minimum-spillage permutations needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Proving sorted order achieves the minimum",
+          "task": "Choose any k distinct numbers from 1 through 10. Compare their product to the product of the smallest k, then apply the floor."
+        },
+        "starting": {
+          "label": "Deciding which prefix sets are forced",
+          "task": "Find the smallest possible product of six entries other than {1,…,6}. Compare its floor after division by 100 with that of 720.",
+          "card": "floor-basics"
+        },
+        "recognition": {
+          "label": "Turning fixed prefix sets into fixed positions",
+          "task": "Once the first six, seven, eight and nine entries are known as sets, take successive set differences to identify the forced entries."
+        },
+        "carelessness": {
+          "label": "Using the wrong endpoints for the fifth floor",
+          "task": "Write exactly when floor(720/(100m)) equals one. Test each allowable integer m from 1 to 6.",
+          "card": "floor-basics"
+        },
+        "timing": {
+          "label": "Enumerating all ten positions",
+          "task": "On an untimed retry, work backward from the fixed product of the first six entries. Express prefixes five and four by division."
+        },
+        "connect": {
+          "label": "Counting the four remaining positions",
+          "task": "After fixing the fifth and sixth entries, explain why all permutations of the remaining four satisfy the earlier floors. Count their orders.",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check a proposed minimizing permutation against the sorted prefix floors one index at a time. Explain why a larger floor at one index cannot be offset elsewhere."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmt-geometry-7": {
+    "practiceCard": "tangent-lines-from-point",
+    "insight": "Equal tangent lengths from a vertex turn the three base edges into three pair-sum equations. This puts the contact on each longer edge one unit from the base.",
+    "check": "Keep the two lengths on the lateral edge distinct: the piece next to the base is 1 and the piece next to the apex is 3.",
+    "diagnostic": {
+      "question": "Which step in locating the edge-tangent sphere needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Using equal tangent segments for a sphere",
+          "task": "Join the center to two contact points on edges through the same vertex. Compare the resulting right triangles to explain why the tangent lengths match.",
+          "card": "tangent-lines-from-point"
+        },
+        "starting": {
+          "label": "Deciding which length belongs to the equilateral face",
+          "task": "Assume the equilateral face has side 4. Write the three lengths of a face containing one of its edges and test the strict triangle inequality."
+        },
+        "recognition": {
+          "label": "Locating the center on the pyramid’s axis",
+          "task": "Solve the three pair-sum equations for the base tangent lengths. Where can a point equidistant from the resulting three midpoints lie?",
+          "card": "cross-section-method"
+        },
+        "carelessness": {
+          "label": "Using the full lateral edge as a tangent from the apex",
+          "task": "Mark the contact on a length-4 edge. Transfer the tangent length from the same base vertex, then subtract to find the length next to the apex."
+        },
+        "timing": {
+          "label": "Introducing all four face planes or a general sphere equation",
+          "task": "On an untimed retry, first draw only the plane through the apex, base center and a base vertex. Locate the sphere center and one lateral contact in this plane.",
+          "card": "cross-section-method"
+        },
+        "connect": {
+          "label": "Extracting the needed angle from the altitude triangle",
+          "task": "Use the equilateral circumradius and lateral edge to find PG. For the angle at P, express its tangent as AG divided by PG.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your center is equidistant from the three base midpoints and that perpendicular projection onto a lateral edge lands three units from the apex."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pumac-division-a-number-theory-6": {
+    "practiceCard": "name-the-floor",
+    "insight": "The integer n grows every step. A missing output is created exactly when the rounded root also grows at that step.",
+    "check": "The first term is 2 in each sequence. Count the omitted value 1 just once when forming the union of the three gap lists.",
+    "diagnostic": {
+      "question": "Which step in finding the common terms of the three rounded-root sequences needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Deciding which outputs can be skipped",
+          "task": "Write aₙ₊₁−aₙ in terms of two consecutive rounded roots. What happens to the output when the rounded root stays the same or increases by one?"
+        },
+        "starting": {
+          "label": "Locating the first n with rounded root k",
+          "task": "Set n¹⁄ℓ + 1/2 ≥ k and solve for the least integer n. Test the threshold when ℓ=3 and k=2.",
+          "card": "name-the-floor"
+        },
+        "recognition": {
+          "label": "Turning the jump index into the missing value",
+          "task": "At the jump to k, write aₙ₋₁ and aₙ using k−1 and k respectively. Identify the integer strictly between these two outputs."
+        },
+        "carelessness": {
+          "label": "Counting the initial omission several times",
+          "task": "Write the three omission lists side by side and circle every repeated value. Decide how often it enters the sum removed from 5050.",
+          "card": "complementary-counting"
+        },
+        "timing": {
+          "label": "Generating a hundred terms of each sequence",
+          "task": "On an untimed retry, list just the successive half-integer thresholds for the cube and fourth roots. Stop when the skipped output first exceeds 100."
+        },
+        "connect": {
+          "label": "Simplifying the square-root omission formula",
+          "task": "Expand (k−1/2)², apply the floor, then add k. Identify the last missing square in the given interval.",
+          "card": "name-the-floor"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For each candidate integer m, invert the condition m=n+rounded root. Test your rule near 5, 18 and 42, where different root sequences have gaps."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-discrete-6": {
+    "practiceCard": "wilsons-theorem",
+    "insight": "Recognize collisions before forming the product. Inputs n and 102−n give the same value, and 51 is its own partner.",
+    "check": "Exclude the zero output, keep the fixed point 51 once, and check the odd number of minus signs in the factorial pairing.",
+    "diagnostic": {
+      "question": "Which step in multiplying the distinct square-ish residues needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Determining exactly when two inputs collide",
+          "task": "Subtract m(m+1) from n(n+1) and factor. Which property of 103 forces one of the two factors to vanish modulo 103?",
+          "card": "modular-basics"
+        },
+        "starting": {
+          "label": "Selecting one input per nonzero output",
+          "task": "Write the input pairs beginning with (0,102), (1,101) and (2,100). Continue the pattern to the middle and identify the first and last representatives to keep."
+        },
+        "recognition": {
+          "label": "Recognizing the half-factorial in the product",
+          "task": "Write the two products of n and n+1 separately for n=1,…,51. Express the second in terms of 51!."
+        },
+        "carelessness": {
+          "label": "Discarding the central residue or including zero",
+          "task": "Solve n=102−n modulo 103 and check whether its output is zero. Separately solve n(n+1)=0."
+        },
+        "timing": {
+          "label": "Trying to compute all the residues one by one",
+          "task": "On an untimed retry, pair k with 103−k in the full factorial. Find the exact sign and compare with Wilson’s theorem.",
+          "card": "wilsons-theorem"
+        },
+        "connect": {
+          "label": "Keeping the minus signs straight in Wilson’s theorem",
+          "task": "Write 102! as 51 pairs k(103−k). Reduce each to −k² and count the signs before substituting 102! ≡ −1.",
+          "card": "wilsons-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you completed the square, identify the excluded square and a representative for each remaining shifted residue. Check your product contains 51 factors."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2023-bmt-discrete-math-7": {
     "practiceCard": "total-expectation",
     "insight": "For opposite sides the difference between the pieces has the same distribution as the length of a random interval. A third point measures its mean length.",

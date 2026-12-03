@@ -817,5 +817,174 @@
       "elo": 1900,
       "reason": "2400 to 1900. Regrouping the terms exposes the slope in y, much as the 2000-rated 2018 AMC 10B #16 hinges on a structural rewrite. The remaining maximum is a linear function on a half-line with only two possible endpoint values."
     }
+  },
+  "2023-bmt-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "An equilateral base of side four would give degenerate 2,2,4 faces. Each base vertex of the side-two triangle has tangent length one, so a lateral edge has tangent length three from the apex. The altitude cross-section gives tan θ=1/√11 between an apex edge and the axis; the sphere radius is 3 tan θ=3/√11, agreeing with Berkeley.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2023/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2560,
+      "elo": 2350,
+      "reason": "2560 to 2350. As in the 2400-rated 2007 AIME I #9, equal tangent lengths are the decisive construction. Here they fix the edge contacts before any radius calculation, leaving one right triangle in the symmetry plane."
+    }
+  },
+  "2022-pumac-division-a-number-theory-6": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The rounded root first jumps to k at n=ceil((k−1/2)^ℓ), skipping n+k−1. Squares omit 1² through 10²; cubes omit 1,5,18,46,96; fourth roots omit 1,7,42. The union sums to 599, leaving 5050−599=4451 as in both Princeton divisions.",
+    "sources": [
+      "https://pumac.princeton.edu/s/Number_Theory_A_2022_Sol.pdf",
+      "https://pumac.princeton.edu/s/Number_Theory_B_2022_Sol.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2600,
+      "elo": 2250,
+      "reason": "2600 to 2250. As in the 2000-rated 2018 AMC 10B #16, a structural observation avoids evaluating a long list. Here the half-integer thresholds must also be converted to the exact skipped outputs, with separate square, cube and fourth-power cases and one common omission."
+    }
+  },
+  "2023-smt-discrete-6": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Equal outputs n(n+1)=m(m+1) modulo 103 require n=m or n=−1−m. Removing the zero pair leaves exactly one representative in 1…51 for each distinct nonzero output. Their product is 52(51!)², and 102!≡−(51!)²≡−1. Stanford also gives 52.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2023/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2700,
+      "elo": 2200,
+      "reason": "2700 to 2200. As in the 2000-rated 2018 PUMaC B Number Theory #2, an exact collision condition controls which residues to count. Factoring two equal outputs gives representatives immediately, and Wilson’s theorem evaluates their product without listing any quadratic residues."
+    }
+  },
+  "2024-bmt-algebra-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Three distinct real roots cannot all lie on a circle centered on the real axis. The real root is c±Z for c=2024. The other two are conjugates with real part −(c±Z)/2. The minus choice gives a nonreal pair for Z>c, the plus choice for Z>3c. Exactly one pair exists for c<Z≤3c, giving 6072 as in Berkeley.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2024/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2150,
+      "reason": "2100 to 2150. As with the 2000-rated 2018 AMC 10B #17, symmetry fixes an otherwise hidden placement. Here the zero root sum also fixes the real part of the conjugate pair, and strict inequalities decide whether each endpoint counts."
+    }
+  },
+  "2023-pumac-division-a-algebra-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Princeton’s A #5 statement matches B #7, whose official solution gives 91. Summing (3+z+z⁻¹)¹⁰ over eleventh roots kills every nonconstant power. The six contributions to the constant coefficient are 49,90,40,0,50,52 modulo 100. Multiplying their sum by 11 gives 91.",
+    "sources": [
+      "https://pumac.princeton.edu/s/Algebra_A_2023.pdf?format=original",
+      "https://pumac.princeton.edu/s/Algebra_B_2023-2.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2200,
+      "reason": "2100 to 2200. As in the 2000-rated 2018 AMC 10B #16, a single identity removes the need to evaluate individual terms. Identifying the constant term by a roots-of-unity filter and calculating its six multinomial contributions add some prerequisite and execution cost."
+    }
+  },
+  "2024-smt-discrete-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The k smallest factors minimize each prefix product. For k=6,…,9 even the next-smallest possible product is at least 120 above k!, so those prefix sets are forced. With a₆=m and a₅=j the prefix floors require 100≤720/m<200 and 720/(mj)<100. Thus m=4,5,6 and j is one of four remaining values ≥2. Stanford confirms 3·4·4!=288.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2024/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2100,
+      "reason": "2400 to 2100. Like the 2000-rated 2018 AMC 10B #16, a termwise observation controls the whole sum. Every prefix is individually minimized in sorted order. Equality of floors fixes the last four positions and leaves a short count for the first six."
+    }
+  },
+  "2024-bmt-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 448/15. With C=(0,0), D=(1,0), E=(0,1) in oblique coordinates, the areas give DG:GE=4:3 and CG:GF=3:1. Thus G=(3/7,4/7), F=(4/7,16/21), and lines DF and EF give side scale factors 16/9 and 12/5. Multiplying [CDE]=7 by both factors gives 448/15.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2024/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2450,
+      "elo": 2300,
+      "reason": "2450 to 2300. Like 2007 AIME I #9 (2400), several deductions must fit together. Two shared-height area ratios determine both interior points. Normalizing the two sides then leaves only linear intercepts."
+    }
+  },
+  "2023-pumac-division-a-combinatorics-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Princeton A #5 and B #7 give 1023. If b is stable, circles with b+t players for 1≤t≤b remove the first t even positions and reach b. At 2b+1 a first removal would make the mover the last position of a 2b circle, which disappears. Rotational symmetry forces a full round of passes. Starting from 1 gives stable sizes 2^k−1.",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/657a1e23814ca06d0c67eb8f/1702501923716/Combinatorics_A_2023-2.pdf",
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/657a1e2e72582f7d17056603/1702501934561/Combinatorics_B_2023-2.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2600,
+      "elo": 2500,
+      "reason": "2600 to 2500 on both papers. Like the 2400-rated 2007 AIME I #9, this needs linked structural deductions. Here recognizing the stable sizes is only the start. The proof must also track whether the original mover survives the entire run to the preceding stable size."
+    }
+  },
+  "2024-smt-algebra-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 301833. For each k, the two base-ten logarithms sum to k and neither is an integer. Their floors sum to k−1, so the paired digit lengths sum to k+1. Summing k+1 for k=1 through 1000 and subtracting the given 199667 leaves 301833.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2024/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 1900,
+      "reason": "2300 to 1900. As in the 2000-rated 2018 AMC 10B #16, one complementary identity replaces a large computation. Here multiplying the bases reveals that identity immediately and the remaining work is a floor correction and an arithmetic sum."
+    }
+  },
+  "2023-bmt-algebra-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 5+3√2. Vieta makes t homogeneous of degree zero in the three sides. At unit hypotenuse let u be the sum of the legs, so their product is (u²−1)/2. The expression t=u+3+2/(u−1) decreases on (1,√2]. Its endpoint is attained by equal legs.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2023/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2290,
+      "elo": 2250,
+      "reason": "2290 to 2250. Beyond the single symmetry simplification in 2018 AMC 10B #16 (2000), the solver must remove scale, express the leg product by the leg sum, and show the endpoint minimizes the resulting expression. This is shorter than the linked deductions in 2007 AIME I #9 (2400)."
+    }
+  },
+  "2023-smt-geometry-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford Geometry #4 and General #21 both give 3/16. Put M at height 0. The unit circle center is at height 1/2, the smaller circle center at −1/4, and the target center at −r. From internal tangency x²=3/4−3r, while external tangency gives x²=r. Equating gives 3/16.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2023/geometry-solutions.pdf",
+      "https://www.stanfordmathtournament.org/pdfs/smt2023/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2050,
+      "reason": "2400 to 2050 on both papers. As in 2018 AMC 10B #17 (2000), fixing the symmetry axis determines the essential distances. Two tangencies require distinct radius sums or differences, but their squared equations immediately eliminate the same horizontal offset."
+    }
   }
 }
