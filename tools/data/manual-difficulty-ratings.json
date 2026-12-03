@@ -6979,8 +6979,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the cubic is symmetric about its inflection point x = 3; pair the terms."
     ],
     "2024 SMT Algebra, Problem 4": [
-      2000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): split the numerator; the terms telescope."
+      1850,
+      "2000 to 1850. Like 2018 AMC 10B #16 (2000), a termwise identity removes the apparent computation. Four consecutive denominator factors suggest alternating pairs, and checking the numerator and the two endpoints completes the sum."
     ],
     "2024 SMT Algebra, Problem 5": [
       1900,
@@ -23427,8 +23427,8 @@
       "Reviewed against the printed paper. The pair sums factor the quadratics. Taking reciprocals gives a three-by-three linear system and directly yields the weighted sum."
     ],
     "2024 BMT Algebra, Problem 7": [
-      2230,
-      "Reviewed against the printed paper. Normalize the product to one and use the extra Vieta relation to force a root of one. Enumerate the remaining geometric triples by coprime ratios."
+      2300,
+      "2230 to 2300. The concealed factorization is comparable to the termwise identity in 2018 AMC 10B #16 (2000). A second independent step parametrizes integral progressions by a reduced ratio and counts their orders, approaching the linked deductions of 2007 AIME I #9 (2400)."
     ],
     "2024 BMT Algebra, Problem 8": [
       2520,
@@ -23663,8 +23663,8 @@
       "2100 to 2200. As in the 2000-rated 2018 AMC 10B #16, a single identity removes the need to evaluate individual terms. Identifying the constant term by a roots-of-unity filter and calculating its six multinomial contributions add some prerequisite and execution cost."
     ],
     "2023 PUMaC Division A Algebra, Problem 6": [
-      2520,
-      "Sum a triangular coefficient profile, solve for its step size at a negative input and bound all remaining indices by parity. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2450,
+      "2520 to 2450. Recognizing the triangular coefficients as a convolution, evaluating two geometric sums and excluding all later powers requires linked deductions like 2007 AIME I #9 (2400). The quadratic inequalities give a short uniform bound once the coefficient shape is found."
     ],
     "2023 PUMaC Division A Algebra, Problem 7": [
       2900,
@@ -23703,8 +23703,8 @@
       "2100 to 2200. As in the 2000-rated 2018 AMC 10B #16, a single identity removes the need to evaluate individual terms. Identifying the constant term by a roots-of-unity filter and calculating its six multinomial contributions add some prerequisite and execution cost."
     ],
     "2023 PUMaC Division B Algebra, Problem 8": [
-      2520,
-      "Sum a triangular coefficient profile, solve for its step size at a negative input and bound all remaining indices by parity. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2450,
+      "2520 to 2450. Recognizing the triangular coefficients as a convolution, evaluating two geometric sums and excluding all later powers requires linked deductions like 2007 AIME I #9 (2400). The quadratic inequalities give a short uniform bound once the coefficient shape is found."
     ],
     "2023 PUMaC Division A Combinatorics, Problem 1": [
       1650,

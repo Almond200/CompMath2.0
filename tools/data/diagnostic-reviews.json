@@ -986,5 +986,51 @@
       "elo": 2050,
       "reason": "2400 to 2050 on both papers. As in 2018 AMC 10B #17 (2000), fixing the symmetry axis determines the essential distances. Two tangencies require distinct radius sums or differences, but their squared equations immediately eliminate the same horizontal offset."
     }
+  },
+  "2024-bmt-algebra-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 89. Dividing by the geometric mean makes the product one and the first two elementary symmetric sums equal. Factoring forces a normalized entry of one. The eleven distinct increasing integral progressions each have six orders, and the 23 constant triples each have one.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2024/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2230,
+      "elo": 2300,
+      "reason": "2230 to 2300. The concealed factorization is comparable to the termwise identity in 2018 AMC 10B #16 (2000). A second independent step parametrizes integral progressions by a reduced ratio and counts their orders, approaching the linked deductions of 2007 AIME I #9 (2400)."
+    }
+  },
+  "2023-pumac-division-a-algebra-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton papers give 101. Subtract a flat baseline from the coefficient profile and express the triangular remainder as a shifted square of a finite geometric sum. Substituting t=(−3)^(n−1) gives two quadratic tests. Both fail for |t|≥27. The surviving steps sum to 89/12.",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/657a1e07af31542458ee3108/1702501895931/Algebra_A_2023-2.pdf",
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/657a1e1404059a7cbb521bc6/1702501908592/Algebra_B_2023-2.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2520,
+      "elo": 2450,
+      "reason": "2520 to 2450. Recognizing the triangular coefficients as a convolution, evaluating two geometric sums and excluding all later powers requires linked deductions like 2007 AIME I #9 (2400). The quadratic inequalities give a short uniform bound once the coefficient shape is found."
+    }
+  },
+  "2024-smt-algebra-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford telescopes differences of 1/(j²−1), equivalently shifted copies of 1/[k(k+2)]. Neighboring terms cancel from k=1 through 48, leaving 1/3−1/2499=832/2499.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2024/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 1850,
+      "reason": "2000 to 1850. Like 2018 AMC 10B #16 (2000), a termwise identity removes the apparent computation. Four consecutive denominator factors suggest alternating pairs, and checking the numerator and the two endpoints completes the sum."
+    }
   }
 }

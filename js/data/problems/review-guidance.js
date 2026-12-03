@@ -1,5 +1,134 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2024-smt-algebra-4": {
+    "practiceCard": "telescoping",
+    "insight": "Pair the first and third denominator factors. Moving that pair one position gives the complementary denominator needed for a telescoping difference.",
+    "check": "The final negative term starts at 49, one position beyond the last summand.",
+    "diagnostic": {
+      "question": "Which step in collapsing the 48-term sum needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Deciding what telescoping would cancel",
+          "task": "Write (u₁−u₂)+(u₂−u₃)+(u₃−u₄) and identify which two terms survive.",
+          "card": "telescoping"
+        },
+        "starting": {
+          "label": "Choosing the two denominator pairs",
+          "task": "Use k(k+2) as the first denominator. Shift it by one and check that their product contains all four factors.",
+          "card": "partial-fractions"
+        },
+        "recognition": {
+          "label": "Matching the odd numerator",
+          "task": "Subtract the two fractions symbolically and expand just the numerator. Compare it with 5, 7, … at k=1, 2."
+        },
+        "carelessness": {
+          "label": "Stopping the cancellation one index too early",
+          "task": "Write the last summand as u₄₈−u₄₉ and evaluate the denominator of u₄₉."
+        },
+        "timing": {
+          "label": "Adding the fractions in order",
+          "task": "Retry with only the first two terms. Find the matching piece that appears with opposite signs."
+        },
+        "connect": {
+          "label": "Combining the surviving endpoint values",
+          "task": "Use 49·51 as the common denominator for 1/3 and 1/(49·51). How many units of that denominator equal one third?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your partial-sum expression on one term, then subtract consecutive partial sums to recover the printed summand."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-algebra-6": {
+    "practiceCard": "geometric-series",
+    "insight": "Subtracting one from each coefficient leaves the product pattern of two equal finite geometric sums, shifted one place.",
+    "check": "Use n=2 to check the powers and signs. The coefficients are 1, 1+k, 1, and the root condition gives k=7/3.",
+    "diagnostic": {
+      "question": "Which step in recovering the allowed mountain slopes needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Summing the polynomial at −3",
+          "task": "Evaluate a finite geometric sum at −3. Keep the sign of the last power when you write the numerator.",
+          "card": "geometric-series"
+        },
+        "starting": {
+          "label": "Finding what to subtract from each coefficient",
+          "task": "Write the five coefficients for n=3, subtract 1 from each, and divide the remainders by k."
+        },
+        "recognition": {
+          "label": "Recognizing the triangular coefficients",
+          "task": "Expand (1+x+x²)². Compare its coefficients with the nonzero part left after subtracting the baseline for n=4."
+        },
+        "carelessness": {
+          "label": "Losing a shift or a minus sign",
+          "task": "Divide p(x) by x, locate the first coefficient containing k, and check the resulting formula against n=2."
+        },
+        "timing": {
+          "label": "Testing more and more exponents",
+          "task": "Use t=(−3)^(n−1) and write each cutoff as a quadratic inequality. Bound each quadratic below in terms of |t|."
+        },
+        "connect": {
+          "label": "Showing that the two small exponents qualify",
+          "task": "Substitute t=−3 and t=9 in the formula for k, then compare each result with both cutoffs."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use your expression to compute the step sizes for n=2 and n=3, then give a bound covering every n≥4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmt-algebra-7": {
+    "practiceCard": "normalization",
+    "insight": "Dividing each entry by the geometric mean gives product one. The expanded product of their three differences from one then vanishes.",
+    "check": "Try the count for ratio 3/2. The increasing triples are (4,6,9) and (8,12,18).",
+    "diagnostic": {
+      "question": "Which part of the geometric-progression count needs another attempt?",
+      "choices": {
+        "concept": {
+          "label": "Choosing a scale for B, M and T",
+          "task": "Divide all three by their geometric mean and rewrite both the product and the given equality.",
+          "card": "normalization"
+        },
+        "starting": {
+          "label": "Finding a factor that must vanish",
+          "task": "Expand (1−x)(1−y)(1−z). Cancel terms using the two normalized identities.",
+          "card": "useful-factorizations"
+        },
+        "recognition": {
+          "label": "Recognizing a geometric progression",
+          "task": "If the middle-sized entry equals the geometric mean, cube it and divide by that entry. Recover the relation between the endpoints."
+        },
+        "carelessness": {
+          "label": "Counting the equal entries six times",
+          "task": "Separate the 23 constant triples before assigning permutations to the remaining triples."
+        },
+        "timing": {
+          "label": "Listing all ordered triples by hand",
+          "task": "Make three rows indexed by the numerator of the reduced ratio. For each row count its allowed denominators and scales.",
+          "card": "organized-listing"
+        },
+        "connect": {
+          "label": "Justifying the integer parametrization",
+          "task": "For ratio n/m in lowest terms, explain why the integrality of the third entry forces the first entry to be divisible by m²."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use your condition to generate every increasing triple with largest entry at most 9, then check each in the original equation."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2023-bmt-algebra-8": {
     "practiceCard": "vietas-general",
     "insight": "Vieta turns the parameter into a scale-invariant quotient. With unit hypotenuse, the sum of the legs determines their product.",
