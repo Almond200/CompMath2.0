@@ -1,5 +1,178 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2024-bmt-geometry-9": {
+    "practiceCard": "incenter-excenter-lemma",
+    "insight": "The arc midpoint centers circle IBC. Its position across BC determines which half of the secant through M is longer.",
+    "check": "Both 14 and 56 solve the chord-product equation. Use the position of the chord midpoint before adding a distance to AP.",
+    "diagnostic": {
+      "question": "Which part of the incenter-circle and median argument needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding the center of circle IBC",
+          "task": "Draw the arc midpoint of BC opposite A. Use the incenter–excenter lemma to identify three equal distances from it.",
+          "card": "incenter-excenter-lemma"
+        },
+        "starting": {
+          "label": "Relating the power from A to the triangle sides",
+          "task": "Apply Ptolemy to A, B, the arc midpoint and C. Use the equal chords to express AK in terms of the radius and the side sum.",
+          "card": "ptolemys-theorem"
+        },
+        "recognition": {
+          "label": "Using the second power relation at M",
+          "task": "Write the intersecting-chord product for BC and PQ. Combine it with the known length PQ.",
+          "card": "power-of-a-point"
+        },
+        "carelessness": {
+          "label": "Interchanging MP and MQ",
+          "task": "Project the circle center onto AM. Decide which side of M contains this chord midpoint before assigning the distances."
+        },
+        "timing": {
+          "label": "Trying to solve for the sides individually",
+          "task": "Use the median to get b²+c² and the secant to get bc. Combine these directly into the square of the side sum.",
+          "card": "apollonius-theorem"
+        },
+        "connect": {
+          "label": "Justifying the secant order",
+          "task": "Use the positive power at A and the negative power at the chord midpoint M of BC. Locate P and Q on the ray from A through M."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test both possible median lengths against the location of the circle center relative to BC. Identify what eliminates the longer median."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-general-12": {
+    "practiceCard": "modular-basics",
+    "insight": "Squaring gives the same residue at equal distances on either side of 1000. Find the smallest positive root to determine the largest.",
+    "check": "For any candidate above 968 the reflected positive root would be less than 32. Its square would have to be 24.",
+    "diagnostic": {
+      "question": "Which part of finding the largest modular square root needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Seeing the reflection of a root",
+          "task": "Expand (1000−x)² and compare its remainder modulo 1000 with x².",
+          "card": "modular-basics"
+        },
+        "starting": {
+          "label": "Looking for the smallest positive root",
+          "task": "Write the first two nonnegative numbers with remainder 24 after division by 1000. Test each for being square."
+        },
+        "recognition": {
+          "label": "Turning the minimum into the maximum",
+          "task": "Draw the interval from 0 to 1000 and reflect 32 about its midpoint. Explain why the order of positive roots reverses."
+        },
+        "carelessness": {
+          "label": "Subtracting the square instead of its root",
+          "task": "Identify which of 1024 and 32 solves the original congruence before applying the reflection."
+        },
+        "timing": {
+          "label": "Enumerating residue classes modulo 8 and 125",
+          "task": "Try first to certify the smallest root by examining only squares below 1025."
+        },
+        "connect": {
+          "label": "Proving that a larger root is impossible",
+          "task": "Assume a root lies strictly between your answer and 1000. Bound its reflected root and identify the only possible square there."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use your list of solutions to check that the smallest and largest sum to 1000 and that no smaller positive root works."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-geometry-5": {
+    "practiceCard": "power-of-a-point",
+    "insight": "The two endpoint powers contain the same factor 1−k. Taking their square roots expresses both pieces of BC using that one factor.",
+    "check": "The resulting tangent segments should be 9 and 12. Check their sum and compare their squares with the two secant products.",
+    "diagnostic": {
+      "question": "Which step in finding the parallel chord length needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Choosing the tangent–secant products",
+          "task": "At B trace the secant through D and A. Write the power once using that secant and once using BT. Repeat at C.",
+          "card": "power-of-a-point"
+        },
+        "starting": {
+          "label": "Introducing one scale for both sides",
+          "task": "Use DE parallel to BC to compare triangles ADE and ABC. Write their three equal ratios.",
+          "card": "triangle-similarity"
+        },
+        "recognition": {
+          "label": "Combining the two tangent lengths",
+          "task": "Take the positive square roots of both power equations. Use the fact that T is on segment BC to combine them."
+        },
+        "carelessness": {
+          "label": "Confusing AD with BD",
+          "task": "Mark the portion AD as k times AB. Express the remaining portion BD before forming the power product."
+        },
+        "timing": {
+          "label": "Calculating the angle bisector length",
+          "task": "Work only from B and C. Identify the common factor in the expressions for BT² and CT² and solve for it directly."
+        },
+        "connect": {
+          "label": "Converting the scale to the requested integer",
+          "task": "Multiply the scale by 21, reduce the fraction, then add its numerator and denominator."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use your proposed DE to infer the common scale and predict both tangent lengths. Check that they fill BC."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-geometry-3": {
+    "practiceCard": "isosceles-tetrahedron",
+    "insight": "Folding preserves all six edge lengths. The matching pairs fit the three pairs of parallel face diagonals joining alternate corners of a box.",
+    "check": "The four omitted corners together occupy two thirds of the box. The required tetrahedron occupies the other third.",
+    "diagnostic": {
+      "question": "Which step in recovering the volume from the folded net needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Recognizing equal opposite edges",
+          "task": "Label each edge of the folded tetrahedron by its length in the flat net. Match the three pairs that share no endpoint.",
+          "card": "isosceles-tetrahedron"
+        },
+        "starting": {
+          "label": "Choosing a box for the folded solid",
+          "task": "Mark alternate corners of a rectangular box. Check that each segment between selected corners is a face diagonal."
+        },
+        "recognition": {
+          "label": "Recovering the box dimensions",
+          "task": "Write three pair sums of squared box lengths. Add two and subtract the remaining one to isolate one doubled square."
+        },
+        "carelessness": {
+          "label": "Using the original triangle’s full side lengths",
+          "task": "Trace DG and EF back to the flat sheet. Compare both lengths to the original side AB."
+        },
+        "timing": {
+          "label": "Computing a dihedral angle",
+          "task": "Use only edge lengths: match all three face diagonals, then compute the volume of the enclosing box."
+        },
+        "connect": {
+          "label": "Explaining the factor of one third",
+          "task": "Compute one omitted tri-rectangular corner pyramid as base times height divided by three. Subtract four of them from the box.",
+          "card": "prism-pyramid-volumes"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use your volume and the area of one folded face to recover a height. Explain which plane that height is perpendicular to."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2024-smt-discrete-8": {
     "practiceCard": "primitive-roots",
     "insight": "The nonzero residues form a cycle of length 256. A power sum selects coefficient indices by their divisibility by powers of two.",

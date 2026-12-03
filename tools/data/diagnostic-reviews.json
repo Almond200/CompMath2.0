@@ -1215,5 +1215,67 @@
       "elo": 2650,
       "reason": "2900 to 2650. The finite-field power-sum filter and the conversion from nested divisibility conditions to independent coefficient groups are separate discoveries beyond the 2400 anchor 2007 AIME I #9. Once these are found, sufficiency and the count are quicker than the invariant-and-growth proof at 2800 in 2007 AIME I #14."
     }
+  },
+  "2023-pumac-division-a-geometry-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton divisions give 80 by projecting the folded faces. The equal opposite edge pairs allow a shorter rectangular-box construction. Solving for its squared dimensions and subtracting four corner pyramids gives 21√55/4.",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/657a1e3a94ccfc251d5744ab/1702501946754/Geometry_A_2023-2.pdf",
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/657a1e4556ff884a54ac5cac/1702501957883/Geometry_B_2023-2.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2020,
+      "elo": 2200,
+      "reason": "2020 to 2200. Unlike the planar equal-setback anchor 2018 AMC 10B #17 (2000), the folded net must be recognized as three pairs of equal opposite edges and realized by alternate box corners. After that spatial choice, the linear equations and volume are direct."
+    }
+  },
+  "2023-pumac-division-a-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton divisions give 361. With similarity scale k the two tangent lengths are 15√(1−k) and 20√(1−k). Their sum is the full side 21 because the contact lies on the segment. This avoids computing a bisector or a circumcircle chord.",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/657a1e3a94ccfc251d5744ab/1702501946754/Geometry_A_2023-2.pdf",
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/657a1e4556ff884a54ac5cac/1702501957883/Geometry_B_2023-2.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2350,
+      "elo": 2050,
+      "reason": "2350 to 2050. As in 2018 AMC 10B #17 (2000), the diagram hides a common length relation. Parallelism supplies one scale and the two tangent–secant identities immediately give a linear equation in its square root."
+    }
+  },
+  "2024-smt-general-12": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 968 via moduli 8 and 125. For the requested extremum, reflection x↦1000−x suffices. The first square in the residue class is 1024, so reflecting its positive root gives the maximum.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2024/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 1550,
+      "reason": "2200 to 1550. Reflecting the roots changes a maximum into a minimum. The first candidate squares decide the minimum immediately, comparable to the short finite minimum check of 2017 AMC 10A #16 (1600). A full CRT solution adds work unnecessary for this extremum."
+    }
+  },
+  "2024-bmt-geometry-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 128. The arc midpoint centers circle IBC and the power from A equals AB·AC. The chord product at M gives distances 14 and 56; projecting the center onto AM determines their order. The median identity recovers the side sum. The Ptolemy proof of the first power identity also covers the symmetric limit.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2024/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2480,
+      "elo": 2550,
+      "reason": "2480 to 2550. Beyond the linked local constructions in 2007 AIME I #9 (2400), the solver must recognize the arc-midpoint center, use powers at two different points, resolve a genuine ordering ambiguity and finally convert a median and side product into the perimeter."
+    }
   }
 }
