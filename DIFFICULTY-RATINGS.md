@@ -32,17 +32,16 @@ The ten 2019 HMMT February Geometry problems and fifty 2026 AMC 10A/12A problems
 
 **Lehigh (2026-11-13).** Lehigh posts how many students solved each problem in most years, so these ratings come from the counts: 1500 + 300 ln((N - s + 1/2)/(s + 1/2)) for the whole field of N students with s solvers, with intercept 1700 when only the top students are counted; rounded to 10 and kept between 500 (600) and 2900. Years without counts get author estimates.
 
+The diagnostics register records previous and reviewed estimates alongside the shortest verified route. At the PR #514 checkpoint, 47 of 59 post-pilot estimates changed and 12 were retained. The pilot rows serve as examples and have no before-and-after rating entry. [Initial anchors](tools/data/initial-rating-anchors.json) · [Audit register](tools/data/diagnostic-reviews.json)
+
 ## Selection
 
-`js/problem-difficulty.js` supplies the shared rating lookup, five-level selection and uniform draw.
+1. Apply the contest and topic or card filters, then select one eligible appearance per recognized problem identity. The AMC 8 family includes its AJHSME years.
+2. **Any** keeps every eligible rating. For a named difficulty, divide the inclusive integer range from the lowest to highest Elo in that pool into five intervals of similar width. Equal ratings stay together. Some intervals can be empty. When all ratings are equal, that rating falls in Medium.
+3. In Topic and Card practice, draw without replacement from matching unattempted problems first. Saved Practice or mock answers, work on a Learn problem, and Arena attempts or explicit known marks count across aliases. Blank Practice slots and unanswered Arena results remain eligible as new. A statement must load or have an eligible external prompt to take a place in the set.
+4. Fill remaining places from previously worked matches only once the available new matches are exhausted. Sample uniformly within each group. Show new matches first and sort each group by Elo, using the slug to break ties. Saved sets retain their selection and order.
 
-1. Apply the selected contest or topic first. Any contest uses the full problem database; choosing AMC 8 includes its AJHSME years. Paper/year command arguments remain supported.
-2. **Any difficulty** skips ranking and draws uniformly from the eligible entries. A future unrated entry remains eligible for Any.
-3. For a specific level, sort that pool's rated entries by Elo. For zero-based level `i` and pool size `n`, the nominal group runs from `floor(i*n/5)` through `floor((i+1)*n/5)-1`, with an empty small-pool group expanded to its neighboring rank.
-4. Include all entries tied with either endpoint. Ties can make neighboring groups overlap and their sizes exceed exactly 20%; equal ratings are never split arbitrarily. Fewer than five rated entries reuse ranks, so an existing rated topic does not produce empty levels. A wholly unrated future pool has no rated-level matches rather than receiving a silent paper-position estimate.
-5. Draw uniformly within the resulting group. Topic practice samples without replacement from its selected group, then orders the chosen problems from lowest to highest Elo. Equal Elo values use the problem slug as a stable tiebreaker; a future unrated item sorts last. Sorting happens after sampling, so it does not bias which problems are selected. Existing saved sets keep their original order.
-
-Thus Very hard AMC 8 means roughly the hardest fifth of AMC 8, while Very hard AIME means roughly the hardest fifth of AIME. On this snapshot those ranges start at 1,370 and 2,990 respectively. Topic selection recalculates after narrowing to that topic, not against the whole archive.
+For example, Very hard AMC 8 uses the upper Elo interval for the chosen AMC 8 pool. Changing the contest or topic recalculates its bounds. [Difficulty implementation](js/problem-difficulty.js) · [Filtered set browser check](tools/check-practice-history.cjs)
 
 Topic and card sets draw from the selected contests. They admit automatically graded and documented self-check questions, exclude voids, and deduplicate recognized twins. Practice loads local prompts or links to the source paper. The mixed-source generator uses the same eligibility with its format, source and rating filters. Saved sets keep their problems, responses and difficulty label when ratings are refreshed. [Mock details](MOCK-CONTESTS.md)
 

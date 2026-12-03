@@ -8,6 +8,12 @@ A candidate card lists, under "Needed by", the problems whose routes would cite 
 
 P54–P69 and TQ6–TQ19 are settled (P64–P69 approved 2026-11-11 and written 2026-11-12); P70 to P73 are settled (approved 2026-11-13: P70 to P72 written, P73 as an extension of `lagrange-roots-mod-p`); TQ20 is implemented following the owner’s request to fix the audited tree issues; the next available ids are P74 and TQ22 (TQ21, a Calculus area for SMT, was applied for the owner's four-test request and can be reversed). Approved/rejected rows and older proposals below are retained as the decision record; technical follow-ups are tracked in PLAN.md and TEXTBOOK-REVISION.md.
 
+### BMT tricycle wording
+
+**Open owner decision, 2026-12-02.** Should 2022 BMT Geometry #5 also have an adapted, graded prompt explicitly requiring the two rear wheels to rotate together? The printed problem specifies a common axle and rolling without slipping. The difference in track radii is $\sqrt{40^2+1^2}$ cm. To obtain the official front-wheel rotation of $114\sqrt{1601}$ degrees, the solution also needs the rear track radii to have ratio $10:9$. Independently rotating rear wheels permit other radii. The printed problem remains void and outside the diagnostics count. [Berkeley solutions](https://berkeley.mt/archives/bmt-2022/geometry-solutions.pdf) · [Audit handoff](https://github.com/Almond200/CompMath2.0/pull/513)
+
+The shared Princeton summand, positive-divisor, ellipse and frog-walk cases are resolved. Their answers and the reason for each decision are recorded in the [diagnostics audit](AUDITS.md#grading-and-proof-decisions).
+
 ### Geometry II supporting material and review (2026-11-29, waiting for the owner)
 
 The plan for finishing Geometry II is in [curriculum/batches/B6-geometry-ii-review.md](curriculum/batches/B6-geometry-ii-review.md). Its Section 5.5 lists five decisions:

@@ -30,15 +30,14 @@ when the appearances contain the same mathematical problem.
 
 Search for a subject or technique, choose a question count and difficulty, then generate an
 untimed practice set. Difficulty offers **Any**, **Very easy**, **Easy**, **Medium**, **Hard** and
-**Very hard**, using Elo ratings to select roughly a fifth of the chosen contest or topic
-at each level. Any applies no difficulty restriction. Generated sets run from lowest to highest Elo. Ratings come from LIVE, with clearly
-recorded manual estimates for problems it has not rated; [rating data and refresh details](DIFFICULTY-RATINGS.md).
+**Very hard**. Each level covers an Elo interval within your selected pool. **Any** includes all difficulties. Topic and Card sets draw matching problems you haven’t attempted first. If you ask for five and only two matches are new, those two come first, followed by three matching repeats. Each group is ordered from lower to higher Elo. An unanswered slot stays eligible as new. Working a recognized copy in another contest counts for both appearances. [Rating sources and selection](DIFFICULTY-RATINGS.md#selection)
+
 Choose **Mixed subjects** for the whole pool, or choose a topic from the tree to include its descendants. Open the **Contests** selector to limit the sources. Multiple-choice questions show the options on the paper. AIME accepts integers from 000 to 999. Other typed answers use the format requested by the question, with a math keypad and preview. Answers save automatically on this device.
 Save and exit and Back to Practice both preserve progress. **Resume a set** and **Completed sets**, below Contests,
 contain unfinished and finished practice and mock sets respectively. Each group shows at most two rows,
 with its own full-width **Show all / Show less** control.
 
-**Finish and review** opens a results overview. Each result links to the submitted answer and any grading or source note. A question with distinct accepted answers earns full credit for any nonempty subset of those answers. A question that asks for all values requires the full set. Self-check questions explain the issue and let you mark your answer. Voided questions are omitted from new topic and card sets and from the untimed score denominator.
+**Finish and review** opens a results overview. Each result links to the submitted answer and any grading or source note. A question with distinct accepted answers earns full credit for any nonempty subset of those answers. A question that asks for all values requires the full set. Self-check questions explain the issue and let you mark your answer. Voided questions are omitted from new topic and card sets and from the untimed score denominator. For an audited problem, expand **Mark your mistake** on an incorrect result in Practice or Arena. Selecting a different follow-up replaces the suggested activity or card.
 
 | Indexed questions | Automatically graded | Voided | Self-check |
 | --- | ---: | ---: | ---: |

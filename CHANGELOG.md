@@ -1,6 +1,10 @@
 # Changelog
 
-**Diagnostics audit, PR #508 (Codex, 2026-11-29).** Six more BMT, PUMaC and SMT discrete and geometry problems audited: 2020 BMT Discrete 9 to 2450, 2019 PUMaC Geometry A3/B4 to 1850, 2019 SMT Discrete 5 to 1900 and Geometry 7 to 2250, the others kept. All keys agree with the independent solves; the register covers 24 distinct problems. [Scope](PLAN.md)
+**Problem diagnostics through PR #514 (2026-12-02).** The register grew from 12 identities at #502 to 63 across 84 appearances, including the four pilots. PR #508 finished at 27, #510 at 39, #511 at 42 and #513 at 57. The next six cover edge tangencies, rounded-root omissions, modular products, cubic roots on a circle, a roots-of-unity sum and minimum-spillage permutations. Confirmed duplicates share reviewed answers, ratings, cards and follow-ups. The audit log lists every completed identity and the plan tracks the remaining work. [Audit and grading decisions](AUDITS.md#problem-diagnostics-through-pr-514) · [Open tricycle wording question](QUESTIONS.md#bmt-tricycle-wording)
+
+**Filtered Practice sets (PR #512).** Topic and Card sets draw new matching problems before previously worked matches. Shared contest appearances count as the same problem. Browser checks cover all-new sets, mixed sets and exhausted filters, alongside the desktop and mobile Topic and Card flows. [Practice instructions](README.md#practice-a-topic) · [PR #512](https://github.com/Almond200/CompMath2.0/pull/512)
+
+**Diagnostics audit, PR #508 (Codex, 2026-11-29).** The completed PR added nine BMT, PUMaC and SMT identities, bringing the register from 18 to 27. [PR #508](https://github.com/Almond200/CompMath2.0/pull/508)
 
 **Diagnostics audit, PR #506 (Codex, 2026-11-29).** Three geometry problems (four appearances) audited: 2020 BMT Geometry 6 to 2200, 2019 PUMaC Geometry A4/B5 kept at 1950 with the twins linked, 2019 SMT Geometry 6 to 2150. No key or wording questions remain; the register covers 18 distinct problems. [Scope](PLAN.md)
 
