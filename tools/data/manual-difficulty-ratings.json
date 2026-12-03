@@ -6535,20 +6535,20 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): reduce mod 13 to n^3 = 1."
     ],
     "2021 SMT Number Theory, Problem 3": [
-      2000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): n = p^5 or p^2 q; place the divisors."
+      1900,
+      "2000 to 1900. Like the 1600 anchor 2017 AMC 10A #16, the work becomes a finite divisibility check. The extra insight is reversing the divisor order and interpreting a as both a value and an index."
     ],
     "2021 SMT Number Theory, Problem 4": [
-      2000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): n = pq gives p + q and pq from sigma and phi."
+      1850,
+      "2000 to 1850. As in 2017 AMC 10A #19 (1600), a short case split controls the problem. Using opposite signs in the divisor-sum and totient formulas is the extra recognition, and avoids solving for both primes."
     ],
     "2021 SMT Number Theory, Problem 5": [
       2000,
       "2300 to 2000. The 2000-rated 2018 AMC 10B #16 anchor hinges on one structural identity. Here the supplied decomposition of 1538 points directly to the product-of-two-sums-of-squares identity for 10·1538. The promised count makes it sufficient to exhibit four distinct coordinates."
     ],
     "2021 SMT Number Theory, Problem 6": [
-      2400,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): order a, b, c and bound the gcds."
+      2050,
+      "2400 to 2050. Ordering and the gcd-of-differences observation compress a large case split, akin to the hidden divisibility identity in 2018 AMC 10B #16 (2000). The remaining repeated-value case is immediate."
     ],
     "2021 SMT Number Theory, Problem 7": [
       2500,
@@ -24151,8 +24151,8 @@
       "Solve for an orthogonal circle center on an axis and determine the minor arc angle from its right center triangle. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2022 PUMaC Division A Geometry, Problem 2": [
-      2020,
-      "Bound a circle through two ellipse foci by its minimum radius and check the eccentricity endpoint is attained on the ellipse. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2150,
+      "2020 to 2150. Recognizing that the focus separation bounds the circumradius parallels the geometric constraint in 2018 AMC 10B #17 (2000). Proving that the limiting centered circle meets the ellipse adds an essential existence step."
     ],
     "2022 PUMaC Division A Geometry, Problem 3": [
       1820,
@@ -24191,8 +24191,8 @@
       "Solve for an orthogonal circle center on an axis and determine the minor arc angle from its right center triangle. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2022 PUMaC Division B Geometry, Problem 4": [
-      2020,
-      "Bound a circle through two ellipse foci by its minimum radius and check the eccentricity endpoint is attained on the ellipse. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2150,
+      "2020 to 2150. Recognizing that the focus separation bounds the circumradius parallels the geometric constraint in 2018 AMC 10B #17 (2000). Proving that the limiting centered circle meets the ellipse adds an essential existence step."
     ],
     "2022 PUMaC Division B Geometry, Problem 5": [
       1820,
@@ -24619,12 +24619,12 @@
       "Keep 2490. The trial x=y=2 gives the lower bound quickly. Proving sharpness requires a second sum-of-squares representation of a quartic, a pairing that produces one mixed cubic, and a second pairing with the variables interchanged. These linked discoveries fit the 2400 anchor."
     ],
     "2020 BMT Algebra, Problem 9": [
-      3280,
-      "Recognize a cubic norm as a determinant preserved by inverse powers or as a roots-of-unity factorization, then verify the unique bounded integer triple. Rescaled 2026-11-20 (owner review of difficulty inflation): BMT estimates matched HMMT February at every position in the paper, though BMT is the easier tournament; every BMT estimate was mapped by one increasing scale, keeping their order, to sit between HMMT November and February."
+      2750,
+      "3280 to 2750. The cubic factorization supplies a multiplicative construction. Recognizing that squaring can produce a larger admissible triple is comparable to discovering the invariant in 2007 AIME I #14 (2800). Once one two-digit witness is constructed, uniqueness is given."
     ],
     "2020 BMT Algebra, Problem 10": [
-      2600,
-      "Reviewed against the printed paper. Recognize the arccosine as the angle between two adjacent vectors and telescope from a vertical ray to a horizontal limit."
+      2250,
+      "2600 to 2250. Discovering the vector representation and checking the angle order are linked steps approaching 2007 AIME I #9 (2400). The repeated squared-length factors point to consecutive vectors, after which the endpoint calculation is immediate."
     ],
     "2020 BMT Discrete Math, Problem 1": [
       830,

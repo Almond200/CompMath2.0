@@ -1,5 +1,262 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2022-pumac-division-a-geometry-2": {
+    "practiceCard": "ellipse-properties",
+    "insight": "Equal areas fix the radius. The two foci form a chord, so their separation can never exceed its diameter.",
+    "check": "At the proposed maximum check the strict order of the semiminor axis, focal radius and semimajor axis. This gives an actual third point.",
+    "diagnostic": {
+      "question": "Which step in maximizing the ellipse eccentricity needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Converting eccentricity to semiaxes",
+          "task": "Write the focal distance in terms of the two semiaxes, then express the minor-to-major ratio using e.",
+          "card": "ellipse-properties"
+        },
+        "starting": {
+          "label": "Getting a universal bound from a chord",
+          "task": "Draw any circle through the two foci and compare their separation to its diameter.",
+          "card": "circle-basics"
+        },
+        "recognition": {
+          "label": "Using equal areas",
+          "task": "Set πR² equal to the ellipse area and divide the chord inequality by the square of the semimajor axis."
+        },
+        "carelessness": {
+          "label": "Introducing an extraneous root",
+          "task": "Use x=e² and its interval [0,1) before squaring x≤√(1−x). Identify which quadratic root can be the maximum."
+        },
+        "timing": {
+          "label": "Solving for the third point in coordinates",
+          "task": "At equality use a circle centered on the ellipse center. Compare its radius with the distances to the two axis vertices."
+        },
+        "connect": {
+          "label": "Proving the upper bound is reached",
+          "task": "Trace one quadrant between the two axis vertices and explain why a nonaxial point lies on the centered circle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check whether your candidate provides an ellipse and three distinct points giving a genuine circumcircle of the required area."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-smt-number-theory-6": {
+    "practiceCard": "euclidean-algorithm",
+    "insight": "Order the triple. Then the largest minus three must divide the difference of the two smaller numbers, but the full spread is at most three.",
+    "check": "Verify both repeated-minimum triples and count their products once, regardless of permutations.",
+    "diagnostic": {
+      "question": "Which step in narrowing the symmetric gcd system needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Using the gcd of a difference",
+          "task": "Explain why gcd(a,b) divides b−a and apply this to c−3.",
+          "card": "euclidean-algorithm"
+        },
+        "starting": {
+          "label": "Bounding the spread",
+          "task": "Order a≤b≤c and use the formula for c to compare c with a."
+        },
+        "recognition": {
+          "label": "Eliminating three distinct values",
+          "task": "Combine the bound on c−a with strict ordering to bound b−a. Compare this with the smallest possible c−3."
+        },
+        "carelessness": {
+          "label": "Keeping an impossible repeated maximum",
+          "task": "Set b=c in the equation defining a. Compare its value with the assumed ordering."
+        },
+        "timing": {
+          "label": "Listing possibilities for all three variables",
+          "task": "After forcing a=b, substitute c=a+3 and simplify the one remaining gcd."
+        },
+        "connect": {
+          "label": "Checking the surviving values",
+          "task": "For each of a=4 and a=6, form c=a+3 and verify the original three equations before multiplying."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use your case list to check why permutations do not change the number of distinct products."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-smt-number-theory-4": {
+    "practiceCard": "sum-of-divisors",
+    "insight": "For two distinct primes the divisor sum uses plus signs where the totient uses minus signs. Their sum isolates n.",
+    "check": "Subtract n itself to obtain the proper-divisor sum. Cross-check the result by adding 1, 43 and 47.",
+    "diagnostic": {
+      "question": "Which step in finding the proper-divisor sum needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Classifying the four divisors",
+          "task": "Apply the divisor-count formula. Write the two possible prime-exponent patterns before evaluating σ or φ.",
+          "card": "number-of-divisors"
+        },
+        "starting": {
+          "label": "Writing the two arithmetic functions",
+          "task": "For n=pq with different primes, expand (p+1)(q+1) and (p−1)(q−1).",
+          "card": "eulers-totient"
+        },
+        "recognition": {
+          "label": "Eliminating the unwanted prime sum",
+          "task": "Add the expanded expressions and identify the term involving n that survives."
+        },
+        "carelessness": {
+          "label": "Including n among the proper divisors",
+          "task": "Write the divisor set for 43·47 and cross out the one excluded by the word proper.",
+          "card": "sum-of-divisors"
+        },
+        "timing": {
+          "label": "Factoring 2112 and 1932 separately",
+          "task": "Try their sum in the distinct-prime case and their difference in the prime-cube case."
+        },
+        "connect": {
+          "label": "Excluding the prime cube",
+          "task": "For n=p³ compute σ−φ and bound its required value between the evaluations at p=9 and p=10."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Verify that the n obtained by your method has four divisors and reproduces both given function values."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-smt-number-theory-3": {
+    "practiceCard": "number-of-divisors",
+    "insight": "The map d↦n/d reverses the list of six divisors. Track the index of 3 before using a as an index.",
+    "check": "List all six divisors of 45 and of 75. Check both appearances of a in the question for each.",
+    "diagnostic": {
+      "question": "Which step in relating divisor values and positions needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Using the six-divisor condition",
+          "task": "Factor six into allowable products of exponent-plus-one values. Which shape can contain both primes 3 and 5?",
+          "card": "number-of-divisors"
+        },
+        "starting": {
+          "label": "Locating 3 in the sorted list",
+          "task": "Use n/3 being a divisor to place 3 in the list. Count how many positive integers can precede it."
+        },
+        "recognition": {
+          "label": "Pairing a divisor with its complement",
+          "task": "Write the indices from one to six in reverse order. Identify the position of n/3 for each possible position of 3."
+        },
+        "carelessness": {
+          "label": "Confusing the third divisor with its index",
+          "task": "If the third divisor were 3, compare the required index of n/3 with its actual complementary index."
+        },
+        "timing": {
+          "label": "Searching six-divisor numbers individually",
+          "task": "Once 3 and 5 are both required, distribute the two possible exponents and test just those candidates."
+        },
+        "connect": {
+          "label": "Verifying both candidates",
+          "task": "For each suggested n, check that its fifth divisor is n/3 and its third divisor really is 5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Show why a number with any additional prime factor cannot survive your list of candidates."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-bmt-algebra-10": {
+    "practiceCard": "vector-dot-product",
+    "insight": "Complete the squares in the denominator first. Each length belongs to a vector with second coordinate one, and the next length is the same expression at the next index.",
+    "check": "The first vector is vertical. The directions approach the positive horizontal axis, so the total angle must be a quarter-turn.",
+    "diagnostic": {
+      "question": "Which step in summing the inverse cosines needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Reading a cosine from the fraction",
+          "task": "Compute the dot product and lengths of (a−2,1) and (2a−2,1). Compare numerator and denominator separately.",
+          "card": "vector-dot-product"
+        },
+        "starting": {
+          "label": "Finding the repeated expression under the radicals",
+          "task": "Complete the square in each quadratic and replace 2aₖ by aₖ₊₁."
+        },
+        "recognition": {
+          "label": "Turning consecutive angles into a telescoping sum",
+          "task": "Write the first three angles as differences of vector directions. Mark the two endpoint directions left over.",
+          "card": "telescoping"
+        },
+        "carelessness": {
+          "label": "Assigning the wrong sign to an angle",
+          "task": "As k increases, decide which way the vectors turn. Explain why the principal arccosine equals the earlier direction minus the later one."
+        },
+        "timing": {
+          "label": "Evaluating inverse cosines one at a time",
+          "task": "Draw the first three vectors from the origin and compare the sum of adjacent angles with their total sweep."
+        },
+        "connect": {
+          "label": "Passing to the floor",
+          "task": "Determine the limiting direction before multiplying by 100. Bound 50π between consecutive integers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your partial sum for one term against the angle from (0,1) to (2,1), then identify the limiting endpoint."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-bmt-algebra-9": {
+    "practiceCard": "cubes-minus-3abc",
+    "insight": "Encode a triple as a+bt+ct² at the three roots of t³=3. Squaring preserves a product of one and can move the coefficients into the required range.",
+    "check": "Use t³=3 and t⁴=3t when squaring. Evaluate the resulting integer triple in the original equation before invoking uniqueness.",
+    "diagnostic": {
+      "question": "Which step in growing a two-digit solution needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Recognizing the three-cube identity",
+          "task": "Take x=a, y=b∛3, z=c∛9 and expand the three conjugate linear factors of x³+y³+z³−3xyz.",
+          "card": "cubes-minus-3abc"
+        },
+        "starting": {
+          "label": "Finding a small starting point",
+          "task": "Use c=2 and try a and b near c∛9 and c∛3. Check (4,3,2) directly before imposing the two-digit condition."
+        },
+        "recognition": {
+          "label": "Seeing why squaring preserves the equation",
+          "task": "Square each of the three conjugate factors and multiply them. What happens to a product equal to one?",
+          "card": "roots-of-unity"
+        },
+        "carelessness": {
+          "label": "Reducing the fourth power incorrectly",
+          "task": "Write t³ and t⁴ in the basis 1,t,t², then collect the three coefficients of the square."
+        },
+        "timing": {
+          "label": "Testing all two-digit triples",
+          "task": "Work with the small seed first. Check whether a single squaring already puts every coefficient between 10 and 99."
+        },
+        "connect": {
+          "label": "Deciding when the witness suffices",
+          "task": "Read the uniqueness clause, verify the digits and equation for the constructed triple, and explain why a search for further triples is unnecessary."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check any proposed ordered coefficients against the weighted cubic before summing the unordered entries."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2022-smt-geometry-3": {
     "practiceCard": "nine-point-circle",
     "insight": "The altitude feet identify the circle. Its other three points on those same lines are midpoints between the vertices and H.",

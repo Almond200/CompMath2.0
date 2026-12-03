@@ -1465,5 +1465,96 @@
       "elo": 1900,
       "reason": "2500 to 1900. Recognizing the nine-point circle identifies all three points at once. This uses a more specialized fact than the 1600 anchors, but leaves only an area-scale calculation, less reconstruction than 2018 AMC 10B #17 (2000)."
     }
+  },
+  "2020-bmt-algebra-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives (52,36,25). The triple (4,3,2) already satisfies the cubic identity. Squaring the corresponding polynomial at each of the three cube roots of 3 gives new coefficients 52,36,25 and preserves product one. The statement supplies uniqueness.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2020/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3280,
+      "elo": 2750,
+      "reason": "3280 to 2750. The cubic factorization supplies a multiplicative construction. Recognizing that squaring can produce a larger admissible triple is comparable to discovering the invariant in 2007 AIME I #14 (2800). Once one two-digit witness is constructed, uniqueness is given."
+    }
+  },
+  "2020-bmt-algebra-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 157. Consecutive vectors (2^k−2,1) have exactly the printed lengths and dot product. Their polar angles decrease, so the unsigned principal angles add to the full quarter-turn.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2020/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2600,
+      "elo": 2250,
+      "reason": "2600 to 2250. Discovering the vector representation and checking the angle order are linked steps approaching 2007 AIME I #9 (2400). The repeated squared-length factors point to consecutive vectors, after which the endpoint calculation is immediate."
+    }
+  },
+  "2021-smt-number-theory-3": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 120. Reversing the sorted divisor list pairs 3 with n/3. The third-position possibility contradicts the distinct middle pair. The second-position possibility forces the third divisor to be 5, leaving exactly 45 and 75.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2021/nt-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 1900,
+      "reason": "2000 to 1900. Like the 1600 anchor 2017 AMC 10A #16, the work becomes a finite divisibility check. The extra insight is reversing the divisor order and interpreting a as both a value and an index."
+    }
+  },
+  "2021-smt-number-theory-4": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 91. The four-divisor shapes are a prime cube and a product of distinct primes. The difference of the two given arithmetic functions rules out a cube. Their sum immediately recovers pq in the remaining case.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2021/nt-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 1850,
+      "reason": "2000 to 1850. As in 2017 AMC 10A #19 (1600), a short case split controls the problem. Using opposite signs in the divisor-sum and totient formulas is the extra recognition, and avoids solving for both primes."
+    }
+  },
+  "2021-smt-number-theory-6": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 436. Ordering bounds the full spread by three. For three distinct terms the positive gap between the two smallest would be at most two while their gcd is at least three. A repeated minimum reduces to gcd(a,3), leaving two products.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2021/nt-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2050,
+      "reason": "2400 to 2050. Ordering and the gcd-of-differences observation compress a large case split, akin to the hidden divisibility identity in 2018 AMC 10B #16 (2000). The remaining repeated-value case is immediate."
+    }
+  },
+  "2022-pumac-division-a-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton papers give 30. The diameter bound on the focal chord gives e²≤√(1−e²). At its positive equality root the focal radius is strictly between the two semiaxes, so the centered circle actually intersects the ellipse away from the focal line.",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/642cfa4686b6316f8a8fe313/1680669254426/Geometry_A_2022_Sol.pdf",
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/642cfa3c38548e6c656902a4/1680669244378/Geometry_B_2022_Sol.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2020,
+      "elo": 2150,
+      "reason": "2020 to 2150. Recognizing that the focus separation bounds the circumradius parallels the geometric constraint in 2018 AMC 10B #17 (2000). Proving that the limiting centered circle meets the ellipse adds an essential existence step."
+    }
   }
 }
