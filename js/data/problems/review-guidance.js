@@ -1,5 +1,134 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2024-smt-geometry-3": {
+    "practiceCard": "power-of-a-point",
+    "insight": "The incircle touches both side midpoints. One gives a tangent of known length from A and the other is the far endpoint of the secant.",
+    "check": "AP·AM must equal 1/4. Because AM exceeds one, AP must be less than 1/4.",
+    "diagnostic": {
+      "question": "Which length or circle relation in the hexagon needs another attempt?",
+      "choices": {
+        "concept": {
+          "label": "Using the tangent–secant identity",
+          "task": "Draw the tangent from A along AB. Label its contact N and write the product of the two secant distances from A.",
+          "card": "power-of-a-point"
+        },
+        "starting": {
+          "label": "Locating the contact points",
+          "task": "Join the hexagon center to the midpoints of AB and BC. Use symmetry to explain why each of these radii is perpendicular to its side."
+        },
+        "recognition": {
+          "label": "Choosing the included angle in triangle ABM",
+          "task": "Draw the rays BA and BM. Identify their angle before substituting into the cosine rule.",
+          "card": "law-of-cosines"
+        },
+        "carelessness": {
+          "label": "Multiplying AP by PM",
+          "task": "Trace the secant starting at A and label the two distances measured from A. Which is the full secant length?"
+        },
+        "timing": {
+          "label": "Introducing coordinates for the entire hexagon",
+          "task": "Work in triangle ABM alone. Compute AM using just AB, BM and the included angle."
+        },
+        "connect": {
+          "label": "Converting the power product to AP",
+          "task": "Divide the square of the half-side by AM and check that the result is less than one quarter."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use your computed distances to verify AP·AM=1/4 independently."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-number-theory-4": {
+    "practiceCard": "casework-method",
+    "insight": "Each original entry occurs in exactly five of the six prime sums. Fixing the largest prime bounds their total from above and the original total from below.",
+    "check": "For the proposed witness subtract every entry from 74, then add the six differences. Their sum must be 370.",
+    "diagnostic": {
+      "question": "Which part of proving the least prime-complement total needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding the double count",
+          "task": "Write the six sums as S−aᵢ and add. Count how many times one original entry contributes."
+        },
+        "starting": {
+          "label": "Obtaining a lower bound for S",
+          "task": "Explain why each five-entry sum is an odd prime, then use differences of these sums to find the parity of all six entries.",
+          "card": "only-even-prime"
+        },
+        "recognition": {
+          "label": "Bounding six distinct primes at once",
+          "task": "Fix the largest prime p. Which five other primes maximize the sum, and why does anything smaller only strengthen the exclusion?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Allowing the largest prime to equal S",
+          "task": "The largest omitted-entry sum leaves out the smallest positive integer. Use this to write the correct lower bound on S in terms of p."
+        },
+        "timing": {
+          "label": "Enumerating sets of six original integers",
+          "task": "Make one row per possible largest prime instead. Keep a running sum of its six-prime window as you move to the next row."
+        },
+        "connect": {
+          "label": "Turning a candidate total into an example",
+          "task": "At S=74 try the six largest primes below 74. Their sum exceeds 370 by 14. Replace one prime by a smaller prime to make the sum 370, then take complements."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Show separately that your six entries work and that every smaller total fails. Try the last possible smaller even total as a test of your exclusion argument."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmt-algebra-8": {
+    "practiceCard": "subtract-and-factor",
+    "insight": "Sort only to identify equal entries. The weight on the exceptional entry still depends on its position in the original objective.",
+    "check": "At α=128 take (w,x,y,z)=(28,4,4,4). Check both a pairing sum and the weighted objective.",
+    "diagnostic": {
+      "question": "Which part of minimizing the weighted sum needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Extracting equality from the pairing equations",
+          "task": "Order a≤b≤c≤d and factor the difference (ab+cd)−(ad+bc).",
+          "card": "subtract-and-factor"
+        },
+        "starting": {
+          "label": "Sorting without losing the original weights",
+          "task": "After sorting the entries, label the weight of the exceptional one j. List its four possible values."
+        },
+        "recognition": {
+          "label": "Seeing why three entries must coincide",
+          "task": "If the smallest equals the third smallest, identify the entries squeezed between them. Repeat for the second smallest and the largest."
+        },
+        "carelessness": {
+          "label": "Eliminating the exceptional entry",
+          "task": "With three entries t and one entry s, isolate s from t(t+s)=α and substitute into (10−j)t+js."
+        },
+        "timing": {
+          "label": "Minimizing four expressions separately",
+          "task": "Apply AM–GM once with j symbolic. Tabulate j(10−2j) for the four weights.",
+          "card": "am-gm"
+        },
+        "connect": {
+          "label": "Checking that the lower bound is attained",
+          "task": "Try weight one for the exceptional entry. Set the two AM–GM terms equal and verify that the resulting s is positive."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Evaluate your bound at (7t,t,t,t). Explain whether your equality conditions allow that arrangement."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2024-smt-algebra-4": {
     "practiceCard": "telescoping",
     "insight": "Pair the first and third denominator factors. Moving that pair one position gives the complementary denominator needed for a telescoping difference.",

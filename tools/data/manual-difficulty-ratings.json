@@ -7055,8 +7055,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): internal tangency: radius 6 minus the centre distance."
     ],
     "2024 SMT Geometry, Problem 3": [
-      2000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): AM by the law of cosines, then the power of A."
+      1850,
+      "2000 to 1850. Recognizing the midpoint tangent is the main decision. Compared with the equal-setback deduction of 2018 AMC 10B #17 (2000), regularity supplies the tangent length directly. The cosine rule and one tangent–secant product finish the calculation."
     ],
     "2024 SMT Geometry, Problem 4": [
       2400,
@@ -23431,8 +23431,8 @@
       "2230 to 2300. The concealed factorization is comparable to the termwise identity in 2018 AMC 10B #16 (2000). A second independent step parametrizes integral progressions by a reduced ratio and counts their orders, approaching the linked deductions of 2007 AIME I #9 (2400)."
     ],
     "2024 BMT Algebra, Problem 8": [
-      2520,
-      "Reviewed against the printed paper. Pairwise differences force three equal variables. Optimize the four possible weights of the exceptional variable, including the open endpoint."
+      2300,
+      "2520 to 2300. Sorting makes the three-equal condition a single subtraction. The remaining deduction tracks the exceptional entry’s weight and checks equality in AM–GM. These linked steps approach 2007 AIME I #9 (2400), with less construction once the variables are ordered."
     ],
     "2024 BMT Algebra, Problem 9": [
       2340,
@@ -23847,8 +23847,8 @@
       "Derive the least feasible maximum in a circular divisibility arrangement and locate its last prime-power jump. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2023 PUMaC Division A Number Theory, Problem 4": [
-      2600,
-      "Translate omitted-five prime sums into distinct nearby primes, bound the total and verify a minimal attaining six-tuple. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2300,
+      "2600 to 2300. The double count turns the minimality proof into a bound on six nearby primes. As in 2007 AIME I #9 (2400), separate facts must be linked, but the extremal prime list comes directly from ordering. The finite check and the witness add execution work."
     ],
     "2023 PUMaC Division A Number Theory, Problem 5": [
       2750,
@@ -23887,8 +23887,8 @@
       "Derive the least feasible maximum in a circular divisibility arrangement and locate its last prime-power jump. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2023 PUMaC Division B Number Theory, Problem 6": [
-      2600,
-      "Translate omitted-five prime sums into distinct nearby primes, bound the total and verify a minimal attaining six-tuple. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2300,
+      "2600 to 2300. The double count turns the minimality proof into a bound on six nearby primes. As in 2007 AIME I #9 (2400), separate facts must be linked, but the extremal prime list comes directly from ordering. The finite check and the witness add execution work."
     ],
     "2023 PUMaC Division B Number Theory, Problem 7": [
       2750,

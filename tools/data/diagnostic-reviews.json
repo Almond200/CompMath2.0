@@ -1032,5 +1032,51 @@
       "elo": 1850,
       "reason": "2000 to 1850. Like 2018 AMC 10B #16 (2000), a termwise identity removes the apparent computation. Four consecutive denominator factors suggest alternating pairs, and checking the numerator and the two endpoints completes the sum."
     }
+  },
+  "2024-bmt-algebra-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 128. Sorting the entries makes the equality of two pairings factor into two nonnegative differences whose product is zero. Three entries coincide. One AM–GM bound covers all four weights and equality is feasible with the exceptional entry in the weight-one position.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2024/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2520,
+      "elo": 2300,
+      "reason": "2520 to 2300. Sorting makes the three-equal condition a single subtraction. The remaining deduction tracks the exceptional entry’s weight and checks equality in AM–GM. These linked steps approach 2007 AIME I #9 (2400), with less construction once the variables are ordered."
+    }
+  },
+  "2023-pumac-division-a-number-theory-4": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton solutions give 74 and the same witness. The six prime complements sum to five times the total. For each possible largest prime below 73 the sum of the six largest available primes is too small. The six complements at 74 certify attainability.",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/657a1e519619620fef19dd23/1702501969863/Number_Theory_A_2023-2.pdf",
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/657a1e606d273a6f7c4917d2/1702501984322/Number_Theory_B_2023-2.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2600,
+      "elo": 2300,
+      "reason": "2600 to 2300. The double count turns the minimality proof into a bound on six nearby primes. As in 2007 AIME I #9 (2400), separate facts must be linked, but the extremal prime list comes directly from ordering. The finite check and the witness add execution work."
+    }
+  },
+  "2024-smt-geometry-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford uses the cosine rule on the 120-degree angle and the tangent from A to the midpoint of AB. The tangent–secant product gives AP=(1/4)/(√7/2)=√7/14.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2024/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 1850,
+      "reason": "2000 to 1850. Recognizing the midpoint tangent is the main decision. Compared with the equal-setback deduction of 2018 AMC 10B #17 (2000), regularity supplies the tangent length directly. The cosine rule and one tangent–secant product finish the calculation."
+    }
   }
 }
