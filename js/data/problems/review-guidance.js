@@ -1,5 +1,221 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2019-smt-geometry-5": {
+    "practiceCard": "prism-pyramid-volumes",
+    "insight": "When the prism lies on its side, inspect a hexagonal end. The waterline lies halfway between the bottom edge and the widest horizontal chord.",
+    "check": "The top of the water strip is wider than s and narrower than 2s. Its average width should be 5s/4.",
+    "diagnostic": {
+      "question": "Which part of comparing water volumes after the turn needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Choosing the two prism cross-sections",
+          "task": "Identify the perpendicular extrusion length for the water’s hexagonal base before the turn and its trapezoidal end after the turn.",
+          "card": "prism-pyramid-volumes"
+        },
+        "starting": {
+          "label": "Locating the waterline",
+          "task": "Compute the apothem of the regular hexagon and compare it with the given water depth.",
+          "card": "regular-hexagon-area"
+        },
+        "recognition": {
+          "label": "Finding the upper width of the strip",
+          "task": "Mark the widths at the bottom edge and the horizontal midline. Interpolate to the halfway height along the straight sides."
+        },
+        "carelessness": {
+          "label": "Using the top width for the whole strip",
+          "task": "Average the two parallel widths before multiplying by the depth."
+        },
+        "timing": {
+          "label": "Carrying radicals through both volumes",
+          "task": "Keep the common depth as d until the two volume expressions are equated. Identify factors that cancel."
+        },
+        "connect": {
+          "label": "Distinguishing the prism height from the water depth",
+          "task": "Label the distance between the hexagonal ends h even when the prism lies horizontally. Use it as the length of the water prism."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Calculate your strip’s area divided by sd and check that the result lies between one and three halves."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-smt-geometry-4": {
+    "practiceCard": "tangent-chord-angle",
+    "insight": "The common tangent transfers an angle at each contact. Use the equal base angles in triangle MPN to connect the two transfers.",
+    "check": "Write the correspondence P↔M, M↔N, Q↔Q. Check which side appears once in each ratio before multiplying.",
+    "diagnostic": {
+      "question": "Which part of the two-circle similarity needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Applying the tangent–chord theorem at M",
+          "task": "Mark the angle between MN and MQ and identify the angle on the first circle that subtends chord MQ.",
+          "card": "tangent-chord-angle"
+        },
+        "starting": {
+          "label": "Using the given equal lengths",
+          "task": "In triangle MPN mark the angles opposite MN and PN. Record their common value before subtracting any angles."
+        },
+        "recognition": {
+          "label": "Transferring the second angle",
+          "task": "Subtract the matching angles from the equal base angles, then use the tangent at N to identify the remaining angle in triangle MNQ."
+        },
+        "carelessness": {
+          "label": "Reversing the side correspondence",
+          "task": "Write the two triangles in matching vertex order. Pair PQ, MQ and NQ before forming a proportion.",
+          "card": "triangle-similarity"
+        },
+        "timing": {
+          "label": "Introducing circle radii unnecessarily",
+          "task": "Try to establish two equal angle pairs before assigning variables to any lengths other than PQ, QM and QN."
+        },
+        "connect": {
+          "label": "Recovering the requested square",
+          "task": "Cross-multiply the two corresponding side ratios so that QM appears twice on the same side."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use your computed QM to check whether PQ/QM and QM/QN agree."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-a-algebra-7": {
+    "practiceCard": "generating-function-method",
+    "insight": "Sum in n first with m fixed. The correction at m=1 is exactly canceled by the exceptional initial coefficient at (0,0).",
+    "check": "The inner ratio between rows at t=1/3 is 2/5. The original factor 3ᵐ changes the outer common ratio to 6x/5.",
+    "diagnostic": {
+      "question": "Which step in evaluating the double series needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Encoding a row of the recurrence",
+          "task": "Multiply the recurrence by tⁿ, sum for n≥2 and identify the factor 1−t−t² on the left.",
+          "card": "generating-function-method"
+        },
+        "starting": {
+          "label": "Starting the row m=0",
+          "task": "Use a₀,₀=1 and a₀,₁=0 to compute the numerator of the first row series."
+        },
+        "recognition": {
+          "label": "Accounting for the exceptional second column",
+          "task": "For m=1 write out the shift of the m=0 row explicitly. Match the missing term with a₁,₁t."
+        },
+        "carelessness": {
+          "label": "Dropping the factor 3ᵐ",
+          "task": "Rewrite the summand as a product of a power depending on m and a power depending on n before substituting t."
+        },
+        "timing": {
+          "label": "Computing the coefficients one by one",
+          "task": "Evaluate the recurrence between row generating functions directly at 1/3. Find the ratio between consecutive row sums."
+        },
+        "connect": {
+          "label": "Checking convergence at the proposed root",
+          "task": "Compute the outer common ratio for x=−1/6 and compare its magnitude to one.",
+          "card": "geometric-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the first two coefficients of your outer series against F₀(1/3) and 3F₁(1/3)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-a-algebra-4": {
+    "practiceCard": "completing-the-square",
+    "insight": "Rearrange the inequality so its right side is one minus a square. Only two nonnegative integer multipliers can remain in the recurrence.",
+    "check": "Check the recurrence at n=1 and the inequality with a=b=0 in each case. The value f(0) matters.",
+    "diagnostic": {
+      "question": "Which step in determining f(b+100) needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Bounding the recurrence multiplier",
+          "task": "Complete the square in 2√u−u and use the fact that f(b) is a nonnegative integer.",
+          "card": "completing-the-square"
+        },
+        "starting": {
+          "label": "Using the zero-multiplier case",
+          "task": "Set f(b)=0 in the recurrence for n>0. Which index could still give function value zero?"
+        },
+        "recognition": {
+          "label": "Integrating the odd increments",
+          "task": "When f(b)=1, sum the first n positive odd numbers and recover f(0) from f(1)."
+        },
+        "carelessness": {
+          "label": "Treating a function value as its index",
+          "task": "For each formula solve f(b)=v for b before substituting into f(b+100)."
+        },
+        "timing": {
+          "label": "Searching many possible functions",
+          "task": "Make one row for each possible v, recording the recurrence, the starting value and a witness.",
+          "card": "casework-method"
+        },
+        "connect": {
+          "label": "Checking the inequality is attainable",
+          "task": "Try a=b=0 in each candidate function. Evaluate the two sides without discarding the equality case."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check whether your formulas include a function with f(0)=0 and one with f(0)=1, and calculate their two distinct outputs."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmt-algebra-10": {
+    "practiceCard": "roots-of-unity",
+    "insight": "Remove the common phase first. The five possible shifts of c give all fifth roots, and opposite shifts of b then have opposite q-values.",
+    "check": "Verify that (−6)⁵ is 1 modulo 101 and that 40·37 and 62·85 give the two required numerators modulo 101.",
+    "diagnostic": {
+      "question": "Which part of reducing the 125-factor product needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Multiplying over the five c-values",
+          "task": "Evaluate the polynomial with roots the five fifth roots at −q. Keep the sign from its odd degree.",
+          "card": "products-over-roots"
+        },
+        "starting": {
+          "label": "Removing the common rotation",
+          "task": "Factor ωᵃ and rewrite both other exponents relative to a. Count the total power contributed by this factor for one fixed a."
+        },
+        "recognition": {
+          "label": "Rewriting the secant term",
+          "task": "Express cos θ as (z+1/z)/2 and simplify 1−z sec θ.",
+          "card": "eulers-formula"
+        },
+        "carelessness": {
+          "label": "Pairing opposite index differences",
+          "task": "Replace z by its reciprocal in (1−z²)/(1+z²). Multiply the two resulting fifth-power terms, keeping their signs."
+        },
+        "timing": {
+          "label": "Expanding the entire integer product",
+          "task": "Verify a nontrivial fifth root modulo 101 and use it to evaluate just q₁ and q₂.",
+          "card": "roots-of-unity"
+        },
+        "connect": {
+          "label": "Checking modular division",
+          "task": "For each proposed q multiply it by 1+z² modulo 101. Recover the numerator before raising q to the tenth power."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Group your result into five identical products, one for each a. Check the contribution from b=a separately."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2022-pumac-division-a-geometry-2": {
     "practiceCard": "ellipse-properties",
     "insight": "Equal areas fix the radius. The two foci form a chord, so their separation can never exceed its diameter.",

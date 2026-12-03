@@ -1556,5 +1556,81 @@
       "elo": 2150,
       "reason": "2020 to 2150. Recognizing that the focus separation bounds the circumradius parallels the geometric constraint in 2018 AMC 10B #17 (2000). Proving that the limiting centered circle meets the ellipse adds an essential existence step."
     }
+  },
+  "2024-bmt-algebra-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 91. After factoring the common rotation, multiplication over the five choices of c−a gives 1+q⁵. Pairing opposite differences leaves two tenth powers. Substitution of the fifth root −6 modulo 101 and repeated squaring give 91.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2024/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2930,
+      "elo": 2750,
+      "reason": "2930 to 2750. Reducing the 125 factors by rotational symmetry and then evaluating the surviving factors at a legitimate finite-field fifth root are separate structural steps, comparable to the representation and verification required by 2007 AIME I #14 (2800)."
+    }
+  },
+  "2019-pumac-division-a-algebra-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton divisions give 10201. Completing the square forces f(b) to be 0 or 1. Each value collapses the recurrence and forces b=0. Choosing a=0 verifies existence in each case.",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/5de4338d8ca23e2f1db7224f/1575236493960/2019Algebra_ASOLS.pdf",
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/5de433a7c573c502d7febec7/1575236519618/2019Algebra_BSOLS.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1980,
+      "elo": 1850,
+      "reason": "1980 to 1850. Bounding the integer f(b) is the hidden reduction, comparable to the single-step structure at 2000 in 2018 AMC 10B #16. Each surviving recurrence then reduces to an elementary formula."
+    }
+  },
+  "2019-pumac-division-a-algebra-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Princeton gives 27 via a bivariate generating function. Summing in the printed order gives each fixed-m series explicitly. Its evaluation at 1/3 leaves a geometric outer sum, convergent at x=−1/6.",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/5de4338d8ca23e2f1db7224f/1575236493960/2019Algebra_ASOLS.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2820,
+      "elo": 2450,
+      "reason": "2820 to 2450. Tracking the row boundary and computing the coefficient-series multiplier require linked deductions comparable to 2007 AIME I #9 (2400). Once t=1/3 is substituted, the second summation needs only a geometric series."
+    }
+  },
+  "2019-smt-geometry-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 6. The tangent–chord theorem on both circles, together with the isosceles triangle MPN, makes PMQ and MNQ similar. Their side ratios directly give the requested square.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2019/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2050,
+      "reason": "2200 to 2050. Matching the tangent angles on two circles is comparable to the equal-corner inference in 2018 AMC 10B #17 (2000). The isosceles angle transfer is the extra step, after which no further computation is needed."
+    }
+  },
+  "2019-smt-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 6√3/5. The depth is half the hexagon’s apothem. After turning the prism, the water cross-section is a trapezoid of average width 5s/4. Equating the two volumes gives the ratio.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2019/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 1850,
+      "reason": "2300 to 1850. As in the axial section of the 1600 anchor 2018 PUMaC B Geometry #2, one plane contains the needed lengths. Here the strip width changes linearly, and equating the volumes supplies one more step."
+    }
   }
 }

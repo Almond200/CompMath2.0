@@ -6299,12 +6299,12 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): AC = 20, then the area gives sin A."
     ],
     "2019 SMT Geometry, Problem 4": [
-      2200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): tangent-chord angles give similar triangles."
+      2050,
+      "2200 to 2050. Matching the tangent angles on two circles is comparable to the equal-corner inference in 2018 AMC 10B #17 (2000). The isosceles angle transfer is the extra step, after which no further computation is needed."
     ],
     "2019 SMT Geometry, Problem 5": [
-      2300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): equal water volumes in the two positions."
+      1850,
+      "2300 to 1850. As in the axial section of the 1600 anchor 2018 PUMaC B Geometry #2, one plane contains the needed lengths. Here the strip width changes linearly, and equating the volumes supplies one more step."
     ],
     "2019 SMT Geometry, Problem 6": [
       2150,
@@ -23439,8 +23439,8 @@
       "2340 to 2350. Matching both updates to half angles and relating their initial angles requires linked deductions comparable to 2007 AIME I #9 (2400). One double-angle identity then gives monotonicity, but the strict inequality also requires checking the unattained endpoint."
     ],
     "2024 BMT Algebra, Problem 10": [
-      2930,
-      "Reviewed against the printed paper. Shift exponents to differences, collapse one product over the fifth roots, and evaluate a two-term power sum."
+      2750,
+      "2930 to 2750. Reducing the 125 factors by rotational symmetry and then evaluating the surviving factors at a legitimate finite-field fifth root are separate structural steps, comparable to the representation and verification required by 2007 AIME I #14 (2800)."
     ],
     "2024 BMT Discrete Math, Problem 1": [
       920,
@@ -25331,8 +25331,8 @@
       "Track the sum of roots with multiplicity through one hundred quadratic compositions and recover its initial logarithm. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2019 PUMaC Division A Algebra, Problem 4": [
-      1980,
-      "Use an integer-valued inequality to restrict a recursive function parameter to two cases and evaluate both resulting sequences. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      1850,
+      "1980 to 1850. Bounding the integer f(b) is the hidden reduction, comparable to the single-step structure at 2000 in 2018 AMC 10B #16. Each surviving recurrence then reduces to an elementary formula."
     ],
     "2019 PUMaC Division A Algebra, Problem 5": [
       2350,
@@ -25343,8 +25343,8 @@
       "Keep 2450 on both papers. Splitting off the units digit gives a recurrence immediately. A practical hand solution also discovers the equal adjacent counts and a small set of counts closed under doubling, comparable to the linked deductions in the 2400 anchor."
     ],
     "2019 PUMaC Division A Algebra, Problem 7": [
-      2820,
-      "Convert a double-indexed recurrence to a rational bivariate generating function, justify the convergent specialization and solve for its parameter. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2450,
+      "2820 to 2450. Tracking the row boundary and computing the coefficient-series multiplier require linked deductions comparable to 2007 AIME I #9 (2400). Once t=1/3 is substituted, the second summation needs only a geometric series."
     ],
     "2019 PUMaC Division A Algebra, Problem 8": [
       3270,
@@ -25371,8 +25371,8 @@
       "Track the sum of roots with multiplicity through one hundred quadratic compositions and recover its initial logarithm. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2019 PUMaC Division B Algebra, Problem 6": [
-      1980,
-      "Use an integer-valued inequality to restrict a recursive function parameter to two cases and evaluate both resulting sequences. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      1850,
+      "1980 to 1850. Bounding the integer f(b) is the hidden reduction, comparable to the single-step structure at 2000 in 2018 AMC 10B #16. Each surviving recurrence then reduces to an elementary formula."
     ],
     "2019 PUMaC Division B Algebra, Problem 7": [
       2350,
