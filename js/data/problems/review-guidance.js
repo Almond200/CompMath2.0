@@ -1,5 +1,91 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2023-bmt-algebra-8": {
+    "practiceCard": "vietas-general",
+    "insight": "Vieta turns the parameter into a scale-invariant quotient. With unit hypotenuse, the sum of the legs determines their product.",
+    "check": "Check the endpoint using two legs of length 1/√2. Equal legs give a repeated positive root, which the problem allows.",
+    "diagnostic": {
+      "question": "Which step in minimizing the cubic’s parameter over right triangles needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Reading t from the cubic coefficients",
+          "task": "Write the root sum, sum of pair products, and root product. Eliminate a and b to express t in the three sides.",
+          "card": "vietas-general"
+        },
+        "starting": {
+          "label": "Deciding whether the hypotenuse can be set to one",
+          "task": "Scale each side by the same positive factor. Track the total degree in the numerator and denominator of t.",
+          "card": "normalization"
+        },
+        "recognition": {
+          "label": "Replacing the leg product by a single variable",
+          "task": "Let u be the sum of the two normalized legs. Square u and substitute the Pythagorean relation to recover xy."
+        },
+        "carelessness": {
+          "label": "Using a leg sum outside the feasible interval",
+          "task": "Use positivity to show u>1 and the square of the leg difference to find its sharp upper bound. Identify the equality case."
+        },
+        "timing": {
+          "label": "Expanding a trigonometric parametrization",
+          "task": "Retry using just x+y and xy. Replace the product before expanding the entire expression for t."
+        },
+        "connect": {
+          "label": "Proving equal legs really minimize t",
+          "task": "Compare u+3+2/(u−1) at two feasible values u<v. Which changes more, the linear term or the reciprocal term?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Evaluate your bound on an isosceles right triangle, then explain why no unequal pair of legs can do better."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-geometry-4": {
+    "practiceCard": "tangent-circles",
+    "insight": "Using BC as the horizontal axis gives both center-distance equations the same unknown horizontal offset.",
+    "check": "The target and the small circle both touch BC from below. Their center heights are −r and −1/4, even when their centers lie on opposite sides of the vertical axis.",
+    "diagnostic": {
+      "question": "Where did you lose track of the three tangencies in the equilateral-triangle diagram?",
+      "choices": {
+        "concept": {
+          "label": "Deciding whether the center distance is a sum or a difference",
+          "task": "Draw one pair of internally tangent circles and one externally tangent pair. Label the center distances and match each drawing to this problem.",
+          "card": "tangent-circles"
+        },
+        "starting": {
+          "label": "Locating the known centers relative to BC",
+          "task": "Mark the centroid on the altitude of the equilateral triangle. Use its 2:1 division to find OM, then locate the midpoint of MD."
+        },
+        "recognition": {
+          "label": "Translating tangency to BC into a coordinate",
+          "task": "Take BC as height zero with A above it. Write the signed height of a center that is distance r below the line."
+        },
+        "carelessness": {
+          "label": "Mixing up a vertical gap with the full center distance",
+          "task": "For each pair of centers write horizontal and vertical differences first. Square and add them before inserting the tangency distance.",
+          "card": "pythagorean-theorem"
+        },
+        "timing": {
+          "label": "Trying to locate the point of contact on each circle",
+          "task": "Retry using just the three centers. Eliminate the squared horizontal offset before computing its value."
+        },
+        "connect": {
+          "label": "Recognizing that reflected circles have the same radius",
+          "task": "After solving the pair of equations, list both signs of the horizontal coordinate and identify the shared radius."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your proposed radius separately against the large and small circles by computing both center distances."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2024-bmt-geometry-6": {
     "practiceCard": "same-base-area-ratio",
     "insight": "Read the two ratios at G from equal heights. The lines DF and EF then locate the big triangle by their intercepts.",

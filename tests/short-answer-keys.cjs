@@ -161,6 +161,10 @@ check('2022-bmt-geometry-10', '2sqrt(21)', 'Correct');
 check('2022-bmt-geometry-10', 'sqrt(12/7)', 'Correct');
 check('2022-bmt-geometry-10', 'sqrt(221)', 'Incorrect');
 assert.match(practice.voidReason('2022-bmt-geometry-5'), /rear wheels turn together/);
+for (const slug of ['2022-pumac-division-a-algebra-5', '2022-pumac-division-b-algebra-7']) {
+  assert.match(practice.voidReason(slug), /arbitrarily large/);
+  assert.equal(practice.exactKey(slug), undefined);
+}
 assert(practice.needsSelfCheck({}, '2022-bmt-geometry-9'));
 assert.match(notes['2022-bmt-geometry-9'], /configuration gives 725/);
 for (const [number, correct, imported] of [

@@ -6819,8 +6819,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): each new circle scales by a fixed ratio toward the corner."
     ],
     "2023 SMT Geometry, Problem 4": [
-      2400,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): distances between centres as sums and differences of radii."
+      2050,
+      "2400 to 2050 on both papers. As in 2018 AMC 10B #17 (2000), fixing the symmetry axis determines the essential distances. Two tangencies require distinct radius sums or differences, but their squared equations immediately eliminate the same horizontal offset."
     ],
     "2023 SMT Geometry, Problem 5": [
       2000,
@@ -8919,8 +8919,8 @@
       "Author estimate: the same problem as 2023 SMT Algebra, Problem 4; its rating is carried over."
     ],
     "2023 SMT General, Problem 21": [
-      2400,
-      "Author estimate: the same problem as 2023 SMT Geometry, Problem 4; its rating is carried over."
+      2050,
+      "2400 to 2050 on both papers. As in 2018 AMC 10B #17 (2000), fixing the symmetry axis determines the essential distances. Two tangencies require distinct radius sums or differences, but their squared equations immediately eliminate the same horizontal offset."
     ],
     "2023 SMT General, Problem 22": [
       2100,
@@ -23551,8 +23551,8 @@
       "2330 to 2350. Like the 2400-rated 2007 AIME I #9, the route combines two restrictions. Factoring the sum of squares fixes the factor degrees and leading coefficients, while conjugation determines which root allocations yield real polynomials."
     ],
     "2023 BMT Algebra, Problem 8": [
-      2290,
-      "Parametrize right-triangle roots and minimize a symmetric sum-product ratio at equal legs. Rescaled 2026-11-20 (owner review of difficulty inflation): BMT estimates matched HMMT February at every position in the paper, though BMT is the easier tournament; every BMT estimate was mapped by one increasing scale, keeping their order, to sit between HMMT November and February."
+      2250,
+      "2290 to 2250. Beyond the single symmetry simplification in 2018 AMC 10B #16 (2000), the solver must remove scale, express the leg product by the leg sum, and show the endpoint minimizes the resulting expression. This is shorter than the linked deductions in 2007 AIME I #9 (2400)."
     ],
     "2023 BMT Algebra, Problem 9": [
       2230,

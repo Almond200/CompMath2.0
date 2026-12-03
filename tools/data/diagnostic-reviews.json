@@ -955,5 +955,36 @@
       "elo": 1900,
       "reason": "2300 to 1900. As in the 2000-rated 2018 AMC 10B #16, one complementary identity replaces a large computation. Here multiplying the bases reveals that identity immediately and the remaining work is a floor correction and an arithmetic sum."
     }
+  },
+  "2023-bmt-algebra-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 5+3√2. Vieta makes t homogeneous of degree zero in the three sides. At unit hypotenuse let u be the sum of the legs, so their product is (u²−1)/2. The expression t=u+3+2/(u−1) decreases on (1,√2]. Its endpoint is attained by equal legs.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2023/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2290,
+      "elo": 2250,
+      "reason": "2290 to 2250. Beyond the single symmetry simplification in 2018 AMC 10B #16 (2000), the solver must remove scale, express the leg product by the leg sum, and show the endpoint minimizes the resulting expression. This is shorter than the linked deductions in 2007 AIME I #9 (2400)."
+    }
+  },
+  "2023-smt-geometry-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford Geometry #4 and General #21 both give 3/16. Put M at height 0. The unit circle center is at height 1/2, the smaller circle center at −1/4, and the target center at −r. From internal tangency x²=3/4−3r, while external tangency gives x²=r. Equating gives 3/16.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2023/geometry-solutions.pdf",
+      "https://www.stanfordmathtournament.org/pdfs/smt2023/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2050,
+      "reason": "2400 to 2050 on both papers. As in 2018 AMC 10B #17 (2000), fixing the symmetry axis determines the essential distances. Two tangencies require distinct radius sums or differences, but their squared equations immediately eliminate the same horizontal offset."
+    }
   }
 }

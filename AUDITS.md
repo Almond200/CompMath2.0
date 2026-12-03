@@ -4,7 +4,7 @@ This file collects the project audits, reviews and repair logs. The 2026-11-12 c
 
 ## Problem diagnostics through PR #514
 
-As of December 2, 2026, **63 distinct problems** have a completed mathematical and instructional review. They account for **84 catalog appearances**. The four pilots are included. Of the 59 contest identities, 20 are BMT, 20 PUMaC and 19 SMT. Confirmed repeats include 19 PUMaC division pairs, one shared Stanford Geometry/General problem and one AMC 10/12 pilot. The 12-problem handoff in PR #502 is included in these totals. Subsequent batches added 51 identities. [Live register and derivations](tools/data/diagnostic-reviews.json) · [Catalog aliases](js/data/problems/problem-aliases.json)
+As of December 2, 2026, **68 distinct problems** have a completed mathematical and instructional review. They account for **91 catalog appearances**. The four pilots are included. Of the 64 contest identities, 22 are BMT, 21 PUMaC and 21 SMT. Confirmed repeats include 20 PUMaC division pairs, two Stanford Geometry/General pairs and one AMC 10/12 pilot. The 12-problem handoff in PR #502 is included in these totals. Subsequent batches added 56 identities. [Live register and derivations](tools/data/diagnostic-reviews.json) · [Catalog aliases](js/data/problems/problem-aliases.json)
 
 | Checkpoint | Distinct problems at checkpoint |
 | --- | ---: |
@@ -17,7 +17,7 @@ As of December 2, 2026, **63 distinct problems** have a completed mathematical a
 | [PR #510](https://github.com/Almond200/CompMath2.0/pull/510) | 39 |
 | [PR #511](https://github.com/Almond200/CompMath2.0/pull/511) | 42 |
 | [PR #513](https://github.com/Almond200/CompMath2.0/pull/513) | 57 |
-| [PR #514](https://github.com/Almond200/CompMath2.0/pull/514) | 63 |
+| [PR #514](https://github.com/Almond200/CompMath2.0/pull/514) | 68 |
 
 ### Grading and proof decisions
 
@@ -26,6 +26,7 @@ As of December 2, 2026, **63 distinct problems** have a completed mathematical a
 - **2020 PUMaC Geometry A #4 / B #6.** Princeton corrected its original 625 to 2500. The ellipse’s semiminor axis equals the radius of the circle on diameter $PQ$. Both appearances use 2500. [Princeton solutions](https://pumac.princeton.edu/s/2020GeometryASols.pdf)
 - **2021 PUMaC Combinatorics A #4 / B #6.** The frog walk alternates parities. Equilibrium alone cannot rule out a finite-time crossing. An exact integer recurrence gives the first crossing for 12 pads at step 49. For each smaller board a bound using the stationary weights certifies all future steps after checking the initial steps. Both divisions give 12. [PR #513](https://github.com/Almond200/CompMath2.0/pull/513)
 - **2023 SMT Geometry #5 / General #24.** The three squared side lengths are 16, 24 and 32. Both appearances share the answer $64\sqrt3$, the 2000 estimate and the same worked route and follow-ups. [Geometry solutions](https://www.stanfordmathtournament.org/pdfs/smt2023/geometry-solutions.pdf) · [General solutions](https://www.stanfordmathtournament.org/pdfs/smt2023/general-solutions.pdf)
+- **2022 PUMaC Algebra A #5 / B #7.** Both original prompts are void and excluded from the register. The published 29 assumes a unit-interval restriction. On the printed domain the objective is unbounded. [Derivation and adapted-prompt question](QUESTIONS.md#pumac-radical-domain)
 - **2022 BMT Geometry #5.** The original remains void and is excluded from the completed count. The official $114\sqrt{1601}$ degrees assumes the two rear wheels turn together. Whether to offer an adapted, graded prompt is an owner decision. [Open question](QUESTIONS.md#bmt-tricycle-wording)
 
 ### Completed problems
@@ -62,9 +63,11 @@ Each row is one identity. The key is the app’s graded answer or multiple-choic
 | 2022 BMT Discrete Math #6 | — | 111/128 | 2210 → 2100 |
 | 2022 BMT Geometry #8 | — | π³/4 | 2150 → 2250 |
 | 2023 BMT Algebra #7 | — | 376 | 2330 → 2350 |
+| 2023 BMT Algebra #8 | — | 5 + 3√2 | 2290 → 2250 |
 | 2023 BMT Discrete Math #7 | — | 11/18 | 2010 → 2150 |
 | 2023 BMT Geometry #7 | — | 3√11 / 11 | 2560 → 2350 |
 | 2024 BMT Algebra #5 | — | 6072 | 2100 → 2150 |
+| 2024 BMT Geometry #6 | — | 448/15 | 2450 → 2300 |
 
 #### PUMaC
 
@@ -90,6 +93,7 @@ Each row is one identity. The key is the app’s graded answer or multiple-choic
 | 2022 PUMaC Division A Geometry #5 | 2022 PUMaC Division B Geometry #7 | 2189 | 2450 → 2250 |
 | 2022 PUMaC Division A Number Theory #6 | 2022 PUMaC Division B Number Theory #8 | 4451 | 2600 → 2250 |
 | 2023 PUMaC Division A Algebra #5 | 2023 PUMaC Division B Algebra #7 | 91 | 2100 → 2200 |
+| 2023 PUMaC Division A Combinatorics #5 | 2023 PUMaC Division B Combinatorics #7 | 1023 | 2600 → 2500 |
 
 #### SMT
 
@@ -112,10 +116,12 @@ Each row is one identity. The key is the app’s graded answer or multiple-choic
 | 2022 SMT General #19 | — | (8 + 2π − 3π√2)/8 | 2200 → 2100 |
 | 2023 SMT Algebra #5 | — | 13/2 | 2400 → 1900 |
 | 2023 SMT Discrete #6 | — | 52 | 2700 → 2200 |
+| 2023 SMT Geometry #4 | 2023 SMT General #21 | 3/16 | 2400 → 2050 |
 | 2023 SMT Geometry #5 | 2023 SMT General #24 | 64√3 | 2500 → 2000 |
+| 2024 SMT Algebra #5 | — | 301833 | 2300 → 1900 |
 | 2024 SMT Discrete #5 | — | 288 | 2400 → 2100 |
 
-**Verification.** PR #514 covers six identities across eight appearances. Chromium exercised eight choices per appearance in each of Practice and Arena, for 128 selection changes, and checked that Practice accepts each official answer. These checks cover suggestion replacement, card links, untimed retry and clearing the suggestion. The catalog test checks shared identity, rating, card assignments and solutions. [PR #514](https://github.com/Almond200/CompMath2.0/pull/514)
+**Verification.** PR #514 covers eleven completed identities across fifteen appearances. Chromium exercised eight choices per appearance in each of Practice and Arena, for 240 selection changes, and checked that Practice accepts each official answer. These checks cover suggestion replacement, card links, untimed retry and clearing the suggestion. The catalog test checks shared identity, rating, card assignments and solutions. [PR #514](https://github.com/Almond200/CompMath2.0/pull/514)
 
 ## Instructional-depth review of G2.1, G2.7 and G2.8 (2026-11-29)
 
