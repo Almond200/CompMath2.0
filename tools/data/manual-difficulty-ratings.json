@@ -6983,8 +6983,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): split the numerator; the terms telescope."
     ],
     "2024 SMT Algebra, Problem 5": [
-      2300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): digits of 2.5^n and 4^n together count those of 10^n."
+      1900,
+      "2300 to 1900. As in the 2000-rated 2018 AMC 10B #16, one complementary identity replaces a large computation. Here multiplying the bases reveals that identity immediately and the remaining work is a floor correction and an arithmetic sum."
     ],
     "2024 SMT Algebra, Problem 6": [
       2200,
@@ -23503,8 +23503,8 @@
       "Reviewed against the printed paper. The symmetry diagonal is the diameter. The kite area and the two right triangles determine its inradius."
     ],
     "2024 BMT Geometry, Problem 6": [
-      2450,
-      "Recover altitude-triangle scale factors from three small cyclic area regions and reconstruct the full area. Rescaled 2026-11-20 (owner review of difficulty inflation): BMT estimates matched HMMT February at every position in the paper, though BMT is the easier tournament; every BMT estimate was mapped by one increasing scale, keeping their order, to sit between HMMT November and February."
+      2300,
+      "2450 to 2300. Like 2007 AIME I #9 (2400), several deductions must fit together. Two shared-height area ratios determine both interior points. Normalizing the two sides then leaves only linear intercepts."
     ],
     "2024 BMT Geometry, Problem 7": [
       2400,
@@ -23723,8 +23723,8 @@
       "Turn losses from the maximal Fibonacci sequence into a nonnegative weighted partition and count it by a short recurrence. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2023 PUMaC Division A Combinatorics, Problem 5": [
-      2600,
-      "Determine stable cyclic elimination populations by survival-aware backward reasoning and induction between consecutive powers of two. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2500,
+      "2600 to 2500 on both papers. Like the 2400-rated 2007 AIME I #9, this needs linked structural deductions. Here recognizing the stable sizes is only the start. The proof must also track whether the original mover survives the entire run to the preceding stable size."
     ],
     "2023 PUMaC Division A Combinatorics, Problem 6": [
       2600,
@@ -23763,8 +23763,8 @@
       "Turn losses from the maximal Fibonacci sequence into a nonnegative weighted partition and count it by a short recurrence. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2023 PUMaC Division B Combinatorics, Problem 7": [
-      2600,
-      "Determine stable cyclic elimination populations by survival-aware backward reasoning and induction between consecutive powers of two. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2500,
+      "2600 to 2500 on both papers. Like the 2400-rated 2007 AIME I #9, this needs linked structural deductions. Here recognizing the stable sizes is only the start. The proof must also track whether the original mover survives the entire run to the preceding stable size."
     ],
     "2023 PUMaC Division B Combinatorics, Problem 8": [
       2600,

@@ -1,5 +1,134 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2024-bmt-geometry-6": {
+    "practiceCard": "same-base-area-ratio",
+    "insight": "Read the two ratios at G from equal heights. The lines DF and EF then locate the big triangle by their intercepts.",
+    "check": "Check which end of DE receives weight 4/7. Because DG is the longer part, G lies closer to E.",
+    "diagnostic": {
+      "question": "Where did the three small triangle areas stop helping you recover the area of ABC?",
+      "choices": {
+        "concept": {
+          "label": "Finding which pair of areas measures DG:GE",
+          "task": "Draw a perpendicular from C to DE. Pair the two triangles that use it and label their bases in the same order as their areas.",
+          "card": "same-base-area-ratio"
+        },
+        "starting": {
+          "label": "Choosing coordinates when CD and CE are not perpendicular",
+          "task": "Put a unit mark at D on the first axis and at E on the second. Explain why this preserves displacement ratios along lines.",
+          "card": "affine-transformations"
+        },
+        "recognition": {
+          "label": "Recovering F from G on the same ray",
+          "task": "Use E as the common vertex of triangles CEG and FEG. Express CF as a multiple of CG."
+        },
+        "carelessness": {
+          "label": "Interchanging the two intercepts",
+          "task": "Write A=DF intersect CE and B=EF intersect CD. Write down which coordinate vanishes at each point before solving."
+        },
+        "timing": {
+          "label": "Computing angles or lengths before using the given areas",
+          "task": "Retry by deriving the two segment ratios at G first. Keep every calculation after that on a straight line."
+        },
+        "connect": {
+          "label": "Scaling the small area back to the full triangle",
+          "task": "Hold the C angle fixed. Compare the bases CD and CB, then the altitudes from E and A, and multiply both scale factors."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "In your diagram, mark the values of CA/CE and CB/CD predicted by your construction. Check that they recover all three given areas."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-combinatorics-5": {
+    "practiceCard": "strong-induction",
+    "insight": "Track the current mover after a removal. That player now occupies the last position in the smaller circle.",
+    "check": "Test a circle of six and then one of seven. In the second case a first removal would put the mover in the last position of the six-player game.",
+    "diagnostic": {
+      "question": "Which part of proving when the circle stops changing was hardest?",
+      "choices": {
+        "concept": {
+          "label": "Distinguishing a stable circle from one safe turn",
+          "task": "Write the stopping rule in terms of a complete round. Check the decisions of every mover in a three-player circle.",
+          "card": "backward-induction"
+        },
+        "starting": {
+          "label": "Finding a pattern in small circles",
+          "task": "Label the seats in circles of sizes one through seven. Record which labels leave and mark each starting size at which everyone passes."
+        },
+        "recognition": {
+          "label": "Seeing why a mover accepts the smaller game",
+          "task": "After the first removal, relabel from the next mover. Locate the original mover in that order and apply the smaller-game prediction.",
+          "card": "strong-induction"
+        },
+        "carelessness": {
+          "label": "Losing the mover when the labels wrap around",
+          "task": "For six players and for seven, list the seats following a first removal. Mark the original mover’s new position and its fate."
+        },
+        "timing": {
+          "label": "Simulating the entire circle of 2023",
+          "task": "Retry from a stable size b. Describe the whole interval from b+1 through 2b by one list of even positions."
+        },
+        "connect": {
+          "label": "Proving that the next stable size is exactly 2b+1",
+          "task": "Explain first why each intermediate size reaches b, then why a first removal at 2b+1 would remove the original mover later."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use your rule to predict the behavior from 14 and 15 players. Show which assumption guarantees the first mover’s survival in each case."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-algebra-5": {
+    "practiceCard": "digit-count",
+    "insight": "Pair the terms with the same exponent. Their product is a power of ten, so the fractional parts of their logarithms complement each other.",
+    "check": "At exponent one, the pair 2 and 4 contributes two digits. Check that your formula gives two before summing it.",
+    "diagnostic": {
+      "question": "Which step in counting the two decimal strings together needs another look?",
+      "choices": {
+        "concept": {
+          "label": "Converting a magnitude into its decimal digit count",
+          "task": "Write the bounding powers of ten for a three-digit integer. Translate the bounds into a floor formula for its digit count.",
+          "card": "digit-count"
+        },
+        "starting": {
+          "label": "Seeing how to use Ashley’s known total",
+          "task": "Multiply the two unfloored terms with the same exponent. Take the base-ten logarithm of that product.",
+          "card": "log-rules"
+        },
+        "recognition": {
+          "label": "Deciding what flooring the first power changes",
+          "task": "Check which integer boundaries can change a digit count. Can flooring a positive number cross any of those boundaries?"
+        },
+        "carelessness": {
+          "label": "Dropping one of the two added digits",
+          "task": "At exponents one and two, write both floor-log values and both digit lengths. Compare the two sums term by term."
+        },
+        "timing": {
+          "label": "Estimating a thousand separate powers",
+          "task": "On an untimed retry, compute only the total for one pair in terms of k, then sum that expression."
+        },
+        "connect": {
+          "label": "Justifying the correction when the logarithms sum to an integer",
+          "task": "Check why neither logarithm is integral. Work out all possible integer sums of their two fractional parts."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Bound one power between successive powers of ten. Divide their product by those bounds to locate the other power and recover the paired digit count."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2024-bmt-algebra-5": {
     "practiceCard": "conjugate-root-theorems",
     "insight": "Choose the real root first. Because the other roots are conjugates and all three sum to zero, the real part of the nonreal roots is then fixed.",
