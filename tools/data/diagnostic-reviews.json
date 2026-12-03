@@ -863,5 +863,51 @@
       "elo": 2200,
       "reason": "2700 to 2200. As in the 2000-rated 2018 PUMaC B Number Theory #2, an exact collision condition controls which residues to count. Factoring two equal outputs gives representatives immediately, and Wilson’s theorem evaluates their product without listing any quadratic residues."
     }
+  },
+  "2024-bmt-algebra-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Three distinct real roots cannot all lie on a circle centered on the real axis. The real root is c±Z for c=2024. The other two are conjugates with real part −(c±Z)/2. The minus choice gives a nonreal pair for Z>c, the plus choice for Z>3c. Exactly one pair exists for c<Z≤3c, giving 6072 as in Berkeley.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2024/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2150,
+      "reason": "2100 to 2150. As with the 2000-rated 2018 AMC 10B #17, symmetry fixes an otherwise hidden placement. Here the zero root sum also fixes the real part of the conjugate pair, and strict inequalities decide whether each endpoint counts."
+    }
+  },
+  "2023-pumac-division-a-algebra-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Princeton’s A #5 statement matches B #7, whose official solution gives 91. Summing (3+z+z⁻¹)¹⁰ over eleventh roots kills every nonconstant power. The six contributions to the constant coefficient are 49,90,40,0,50,52 modulo 100. Multiplying their sum by 11 gives 91.",
+    "sources": [
+      "https://pumac.princeton.edu/s/Algebra_A_2023.pdf?format=original",
+      "https://pumac.princeton.edu/s/Algebra_B_2023-2.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2200,
+      "reason": "2100 to 2200. As in the 2000-rated 2018 AMC 10B #16, a single identity removes the need to evaluate individual terms. Identifying the constant term by a roots-of-unity filter and calculating its six multinomial contributions add some prerequisite and execution cost."
+    }
+  },
+  "2024-smt-discrete-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The k smallest factors minimize each prefix product. For k=6,…,9 even the next-smallest possible product is at least 120 above k!, so those prefix sets are forced. With a₆=m and a₅=j the prefix floors require 100≤720/m<200 and 720/(mj)<100. Thus m=4,5,6 and j is one of four remaining values ≥2. Stanford confirms 3·4·4!=288.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2024/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2100,
+      "reason": "2400 to 2100. Like the 2000-rated 2018 AMC 10B #16, a termwise observation controls the whole sum. Every prefix is individually minimized in sorted order. Equality of floors fixes the last four positions and leaves a short count for the first six."
+    }
   }
 }

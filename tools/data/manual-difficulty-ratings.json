@@ -7023,8 +7023,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): choose the vertex labels; the edge labels must be distinct and new."
     ],
     "2024 SMT Discrete, Problem 5": [
-      2400,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): keep products below 100 as long as possible."
+      2100,
+      "2400 to 2100. Like the 2000-rated 2018 AMC 10B #16, a termwise observation controls the whole sum. Every prefix is individually minimized in sorted order. Equality of floors fixes the last four positions and leaves a short count for the first six."
     ],
     "2024 SMT Discrete, Problem 6": [
       2300,
@@ -23419,8 +23419,8 @@
       "Reviewed against the printed paper. Use the ceiling as the integer parameter. The two interval endpoints bound it above and admit a short terminal interval."
     ],
     "2024 BMT Algebra, Problem 5": [
-      2100,
-      "Reviewed against the printed paper. The distance circle puts the single real root at one of two points. The conjugate pair exists precisely when its required real part is inside the circle."
+      2150,
+      "2100 to 2150. As with the 2000-rated 2018 AMC 10B #17, symmetry fixes an otherwise hidden placement. Here the zero root sum also fixes the real part of the conjugate pair, and strict inequalities decide whether each endpoint counts."
     ],
     "2024 BMT Algebra, Problem 6": [
       1740,
@@ -23659,8 +23659,8 @@
       "Factor a parameterized quartic into two quadratics and compare the signs of their discriminants, including the real double-root endpoint. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2023 PUMaC Division A Algebra, Problem 5": [
-      2100,
-      "Convert an even trigonometric power sum to a constant coefficient through the eleventh roots of unity. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2200,
+      "2100 to 2200. As in the 2000-rated 2018 AMC 10B #16, a single identity removes the need to evaluate individual terms. Identifying the constant term by a roots-of-unity filter and calculating its six multinomial contributions add some prerequisite and execution cost."
     ],
     "2023 PUMaC Division A Algebra, Problem 6": [
       2520,
@@ -23699,8 +23699,8 @@
       "Factor a parameterized quartic into two quadratics and compare the signs of their discriminants, including the real double-root endpoint. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2023 PUMaC Division B Algebra, Problem 7": [
-      2100,
-      "Convert an even trigonometric power sum to a constant coefficient through the eleventh roots of unity. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2200,
+      "2100 to 2200. As in the 2000-rated 2018 AMC 10B #16, a single identity removes the need to evaluate individual terms. Identifying the constant term by a roots-of-unity filter and calculating its six multinomial contributions add some prerequisite and execution cost."
     ],
     "2023 PUMaC Division B Algebra, Problem 8": [
       2520,

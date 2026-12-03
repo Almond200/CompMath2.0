@@ -1,5 +1,135 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2024-bmt-algebra-5": {
+    "practiceCard": "conjugate-root-theorems",
+    "insight": "Choose the real root first. Because the other roots are conjugates and all three sum to zero, the real part of the nonreal roots is then fixed.",
+    "check": "Check the endpoint Z=3c separately. The vertical line for one candidate is tangent there, so that candidate does not yield distinct nonreal roots.",
+    "diagnostic": {
+      "question": "Which step in deciding how many cubics fit the root circle needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Identifying the possible real and nonreal roots",
+          "task": "Draw the real axis through the center of the circle and mark its intersections. Use conjugation to account for the third root.",
+          "card": "conjugate-root-theorems"
+        },
+        "starting": {
+          "label": "Using the missing quadratic term",
+          "task": "Write the roots as t, u+iv and u−iv. Apply the zero root sum to solve for u in terms of t.",
+          "card": "vietas-general"
+        },
+        "recognition": {
+          "label": "Testing whether a nonreal pair actually exists",
+          "task": "Draw the vertical line at u. Compare its horizontal distance from c with Z and state when it has two distinct intersections."
+        },
+        "carelessness": {
+          "label": "Counting a repeated root at a tangent line",
+          "task": "At Z=3c try the real root c+Z. Where does the corresponding vertical line touch the circle, and what happens to the imaginary parts?"
+        },
+        "timing": {
+          "label": "Expanding the cubic before fixing the geometry",
+          "task": "On an untimed retry, leave a and b unspecified. Test each of the two possible values of t using only the zero root sum and the circle."
+        },
+        "connect": {
+          "label": "Converting the two inequalities into exactly one cubic",
+          "task": "Mark the thresholds c and 3c on a number line. For each interval and endpoint count how many real-root choices succeed."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Given any proposed coefficients, identify the unique real root and reconstruct the two remaining roots from their real part. Check that different accepted real roots give different cubics."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-algebra-5": {
+    "practiceCard": "roots-of-unity-filter",
+    "insight": "The ten factors cannot produce a nonzero exponent divisible by eleven. Summing over the roots therefore isolates exactly one coefficient.",
+    "check": "Keep the k=0 term in the outer sum and the j=5 term in the constant coefficient. Each surviving constant appears eleven times.",
+    "diagnostic": {
+      "question": "Which step in evaluating the cosine sum modulo 100 needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Replacing the cosine with a pair of powers",
+          "task": "Take z=e^(2πi/11) and write 2 cos(2πk/11) using zᵏ and its reciprocal."
+        },
+        "starting": {
+          "label": "Seeing which powers survive the outer sum",
+          "task": "Sum zᵏʳ over k=0,…,10 using a geometric series. Compare r=0, r=1 and r=11.",
+          "card": "roots-of-unity-filter"
+        },
+        "recognition": {
+          "label": "Finding the possible exponents before filtering",
+          "task": "Choose ten factors from 3, t and t⁻¹. Determine the full range of resulting exponents, then find every multiple of eleven in that range."
+        },
+        "carelessness": {
+          "label": "Counting the constant term with the wrong multiplicity",
+          "task": "For j=2, choose the two positions of t and then the two positions of t⁻¹ from those left. Include the six remaining factors of three.",
+          "card": "multinomial-theorem"
+        },
+        "timing": {
+          "label": "Expanding all eleven powers separately",
+          "task": "On an untimed retry, expand just a generic Laurent polynomial. Discard every term whose exponent cannot survive the root sum before doing numerical arithmetic."
+        },
+        "connect": {
+          "label": "Recovering the outer factor and handling the floor",
+          "task": "If the constant coefficient of the Laurent polynomial were C, sum C over the eleven inputs. Explain why the result needs no approximation."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your method on the second power of the same base. The constant coefficient is 11; check what the sum over all eleven roots gives."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-discrete-5": {
+    "practiceCard": "floor-basics",
+    "insight": "Sorted order minimizes every prefix separately. Another ordering can tie only when each prefix product stays in the same hundred as its sorted counterpart.",
+    "check": "For each m in {4,5,6}, exclude m and 1 from the choices for j. Then verify that a zero fourth floor forces the first three floors to be zero too.",
+    "diagnostic": {
+      "question": "Which step in counting the minimum-spillage permutations needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Proving sorted order achieves the minimum",
+          "task": "Choose any k distinct numbers from 1 through 10. Compare their product to the product of the smallest k, then apply the floor."
+        },
+        "starting": {
+          "label": "Deciding which prefix sets are forced",
+          "task": "Find the smallest possible product of six entries other than {1,…,6}. Compare its floor after division by 100 with that of 720.",
+          "card": "floor-basics"
+        },
+        "recognition": {
+          "label": "Turning fixed prefix sets into fixed positions",
+          "task": "Once the first six, seven, eight and nine entries are known as sets, take successive set differences to identify the forced entries."
+        },
+        "carelessness": {
+          "label": "Using the wrong endpoints for the fifth floor",
+          "task": "Write exactly when floor(720/(100m)) equals one. Test each allowable integer m from 1 to 6.",
+          "card": "floor-basics"
+        },
+        "timing": {
+          "label": "Enumerating all ten positions",
+          "task": "On an untimed retry, work backward from the fixed product of the first six entries. Express prefixes five and four by division."
+        },
+        "connect": {
+          "label": "Counting the four remaining positions",
+          "task": "After fixing the fifth and sixth entries, explain why all permutations of the remaining four satisfy the earlier floors. Count their orders.",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check a proposed minimizing permutation against the sorted prefix floors one index at a time. Explain why a larger floor at one index cannot be offset elsewhere."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2023-bmt-geometry-7": {
     "practiceCard": "tangent-lines-from-point",
     "insight": "Equal tangent lengths from a vertex turn the three base edges into three pair-sum equations. This puts the contact on each longer edge one unit from the base.",
