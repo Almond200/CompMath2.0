@@ -7027,16 +7027,16 @@
       "2400 to 2100. Like the 2000-rated 2018 AMC 10B #16, a termwise observation controls the whole sum. Every prefix is individually minimized in sorted order. Equality of floors fixes the last four positions and leaves a short count for the first six."
     ],
     "2024 SMT Discrete, Problem 6": [
-      2300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the value as a sum over operation slots."
+      1950,
+      "2300 to 1950. Conditioning on multiplication exposes sign symmetry, like the cancellation in the 2000 anchor 2018 PUMaC B Number Theory #2. The remaining expectation uses just the first two slots."
     ],
     "2024 SMT Discrete, Problem 7": [
-      2600,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the sum reduces when a shared factor divides the new numerator."
+      1950,
+      "2600 to 1950. The 2000 anchor 2018 PUMaC B Number Theory #2 combines modular conditions and counts endpoints. Here the reduced fractions eliminate three primes immediately and the remaining congruence covers two full periods."
     ],
     "2024 SMT Discrete, Problem 8": [
-      2900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): power sums mod 257 vanish unless 256 divides the exponent."
+      2650,
+      "2900 to 2650. The finite-field power-sum filter and the conversion from nested divisibility conditions to independent coefficient groups are separate discoveries beyond the 2400 anchor 2007 AIME I #9. Once these are found, sufficiency and the count are quicker than the invariant-and-growth proof at 2800 in 2007 AIME I #14."
     ],
     "2024 SMT Discrete, Problem 9": [
       2900,
@@ -23467,8 +23467,8 @@
       "Reviewed against the printed paper. Use six cubed congruent to one, then the fixed digit sum leaves just two short linear congruence cases."
     ],
     "2024 BMT Discrete Math, Problem 7": [
-      2030,
-      "Count a required overlapping binary-letter pattern by gap variables and inclusion-exclusion. Rescaled 2026-11-20 (owner review of difficulty inflation): BMT estimates matched HMMT February at every position in the paper, though BMT is the easier tournament; every BMT estimate was mapped by one increasing scale, keeping their order, to sit between HMMT November and February."
+      2100,
+      "2030 to 2100. As in 2018 AMC 10B #16 (2000), changing representation simplifies a large count. Here the adjacent and separated starts impose different gap constraints, requiring one additional overlap calculation."
     ],
     "2024 BMT Discrete Math, Problem 8": [
       2190,
@@ -23668,7 +23668,7 @@
     ],
     "2023 PUMaC Division A Algebra, Problem 7": [
       2900,
-      "Interpolate all root-of-unity value choices and average fifth powers, excluding the single constant polynomial required by the exact-degree condition; the published mean includes it. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      "Retain 2900. Interpolation and a roots-of-unity filter give only an unrestricted average. The exact-degree condition requires another structural test and a proof that only the constant tuple fails, beyond the invariant and endpoint reasoning of 2007 AIME I #14 (2800)."
     ],
     "2023 PUMaC Division A Algebra, Problem 8": [
       2900,

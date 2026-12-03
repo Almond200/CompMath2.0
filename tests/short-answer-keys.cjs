@@ -657,6 +657,11 @@ for (const [slug, correct, former] of [
   check(slug, correct, 'Correct');
   check(slug, former, 'Incorrect');
 }
+const quartics = '2023-pumac-division-a-algebra-7';
+check(quartics, '(120*1643751-1)/119', 'Correct');
+check(quartics, '1643751', 'Incorrect');
+assert.match(notes[quartics], /119 quartics/);
+
 const spider = '2020-duke-math-meet-individual-7';
 assert(practice.needsSelfCheck({}, spider));
 assert.match(notes[spider], /5\/36/);

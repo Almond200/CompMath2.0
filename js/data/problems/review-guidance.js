@@ -1,5 +1,220 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2024-smt-discrete-8": {
+    "practiceCard": "primitive-roots",
+    "insight": "The nonzero residues form a cycle of length 256. A power sum selects coefficient indices by their divisibility by powers of two.",
+    "check": "The single index 256 is a group by itself. Its coefficient must be zero, while the constant coefficient has 257 choices.",
+    "diagnostic": {
+      "question": "Which step in counting the cool polynomials needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Evaluating a power sum in the finite field",
+          "task": "Write the nonzero residues as consecutive powers of a primitive root and sum the resulting geometric progression.",
+          "card": "primitive-roots"
+        },
+        "starting": {
+          "label": "Handling the constant term",
+          "task": "Evaluate the sum for a constant polynomial directly, including the input zero. Compare it with a positive-degree monomial."
+        },
+        "recognition": {
+          "label": "Removing the quantifier over j",
+          "task": "Rewrite 256 dividing ij as a condition on i involving gcd(256,j). List the possible divisors that result."
+        },
+        "carelessness": {
+          "label": "Counting nested equations as unrelated restrictions",
+          "task": "Subtract the condition for multiples of 2d from the condition for multiples of d. Which coefficient indices remain?"
+        },
+        "timing": {
+          "label": "Checking 256 exponents individually",
+          "task": "Group the positive indices by their exact power of two. Locate 1, 2, 6, 128 and 256 in these groups."
+        },
+        "connect": {
+          "label": "Proving the coefficient count is sufficient",
+          "task": "Choose all but one coefficient freely in each group and solve for the last. Rebuild every nested sum from the group sums."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Repeat your count over the field modulo 5 with degrees below 5. Locate the free constant and the three nonempty index groups."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-discrete-7": {
+    "practiceCard": "eulers-totient",
+    "insight": "Test the numerator at each prime factor of the common denominator. Only one prime leaves a relation between A and B.",
+    "check": "For any legal A, exactly six residues modulo 70 work for B, and each appears twice in the allowed interval.",
+    "diagnostic": {
+      "question": "Which part of counting the reducible sums needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Counting legal numerators",
+          "task": "Compute φ(60) from the prime factors and explain why the interval for A contains two copies of every unit class.",
+          "card": "eulers-totient"
+        },
+        "starting": {
+          "label": "Choosing the denominator for the cancellation test",
+          "task": "Find the least common multiple of 60 and 70 and write down the numerator it gives.",
+          "card": "gcd-lcm-product"
+        },
+        "recognition": {
+          "label": "Eliminating three candidate primes",
+          "task": "Reduce 7A+6B modulo 2, 3 and 7. For each reduction identify the input coprimality that keeps it nonzero."
+        },
+        "carelessness": {
+          "label": "Counting all residues modulo five",
+          "task": "Check that A and B cannot be 0 modulo 5. For a fixed legal A, determine the single allowable residue for B."
+        },
+        "timing": {
+          "label": "Trying every pair of numerators",
+          "task": "Work modulo 70 for B. Combine its required residue modulo 5 with the units modulo 14."
+        },
+        "connect": {
+          "label": "Accounting for the range ending at 139",
+          "task": "Extend the range to 140 and show why the extra endpoint contributes zero. Count complete periods."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Fix A=1 and list the six permitted values of B in the first block of 70. Use the congruence to check your general count."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-discrete-6": {
+    "practiceCard": "indicator-variables",
+    "insight": "After multiplication, the first block has no sign magnet. Every later block is equally likely to have either sign.",
+    "check": "When the expression starts with two multiplication signs, the first block is 6. Its increase over the one-multiplication case is 4.",
+    "diagnostic": {
+      "question": "Which part of the magnet expectation needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Conditioning on the multiplication slots",
+          "task": "Fix the positions of both multiplication signs. Pair each arrangement of the other signs with the one that interchanges plus and minus.",
+          "card": "total-expectation"
+        },
+        "starting": {
+          "label": "Deciding what multiplies before signs are applied",
+          "task": "Write one example having two neighboring multiplication signs and one having separated multiplications. Mark the resulting blocks."
+        },
+        "recognition": {
+          "label": "Expressing the first block as increments",
+          "task": "Write the block value using its baseline 1 and indicators for the first slot and the first two slots both being multiplication.",
+          "card": "indicator-variables"
+        },
+        "carelessness": {
+          "label": "Treating the two slots as independent",
+          "task": "After using a multiplication magnet in slot one, count the multiplication magnets and total magnets still available for slot two."
+        },
+        "timing": {
+          "label": "Enumerating the signed expressions",
+          "task": "Ignore everything after the first signed boundary. List just the three possible values of the initial product."
+        },
+        "connect": {
+          "label": "Checking cancellation for a later block",
+          "task": "Fix its factors and swap all four sign magnets. Identify its two contributions in the paired expressions."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Group your outcomes by their initial multiplication run and compare the mean within each group with its initial product."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmt-discrete-math-7": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "Label a possible start by its G. The first gap must contain exactly one I, while the gap after the next G needs at least one.",
+    "check": "For starts at the first and third G, the two required positive gaps are different. Compare that intersection with two consecutive starts.",
+    "diagnostic": {
+      "question": "Which part of counting strings that contain GIGI needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Counting an occurrence in gap coordinates",
+          "task": "Fix one internal gap at one and reserve one I in the next gap. Count the remaining allocations.",
+          "card": "stars-and-bars"
+        },
+        "starting": {
+          "label": "Choosing candidate starts",
+          "task": "Number the four G’s from left to right. Identify which can begin GIGI and which two gaps each start constrains."
+        },
+        "recognition": {
+          "label": "Recognizing repeated counts",
+          "task": "Write the three-event inclusion–exclusion formula and mark which pair intersections involve consecutive starts.",
+          "card": "inclusion-exclusion"
+        },
+        "carelessness": {
+          "label": "Forcing both gaps to equal one",
+          "task": "Try a string beginning GIGII. Which of its first two relevant gaps is allowed to contain more than one I?"
+        },
+        "timing": {
+          "label": "Listing all 330 strings",
+          "task": "Make one row for a single start, consecutive starts, separated starts and all three starts. Count free I’s and free gaps in each row."
+        },
+        "connect": {
+          "label": "Restoring the triple intersection",
+          "task": "Fix all three internal gaps at one and require a trailing I. Split the remaining I’s between the two end gaps."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your rule on GIGIGIGIIII. Count how many starts it has and check that its net contribution is one."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-algebra-7": {
+    "practiceCard": "lagrange-interpolation-formula",
+    "insight": "Interpolation gives both the constant term to average and a leading coefficient to test. Average over all tuples first, then remove the unique lower-degree interpolant.",
+    "check": "The all-ones tuple gives h=1 and leading coefficient zero. Remove its fifth power from the total before dividing by 119.",
+    "diagnostic": {
+      "question": "Which step in the exact-degree average needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Reading the constant term from five values",
+          "task": "Evaluate each Lagrange basis polynomial at zero to recover the weights 5, −10, 10, −5, 1.",
+          "card": "lagrange-interpolation-formula"
+        },
+        "starting": {
+          "label": "Counting the unrestricted sample",
+          "task": "List the possible values of f at each node. Multiply their counts, then test whether the all-ones tuple really has degree four."
+        },
+        "recognition": {
+          "label": "Deciding which mixed terms survive",
+          "task": "Average each factor over its own root set. Record the allowed exponents for b, c, d and e before expanding.",
+          "card": "roots-of-unity-filter"
+        },
+        "carelessness": {
+          "label": "Forgetting the multinomial factors",
+          "task": "For the term containing b²c³ compute both the multinomial coefficient and the powers of its two weights.",
+          "card": "multinomial-theorem"
+        },
+        "timing": {
+          "label": "Testing the degree of 120 interpolants separately",
+          "task": "Use the fourth finite difference at the five equally spaced nodes as a single test for loss of degree."
+        },
+        "connect": {
+          "label": "Proving that only the constant tuple drops out",
+          "task": "Compare the magnitude of the imaginary part of 6c with the largest possible contribution from −4d+e. Then repeat the argument with c real."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Evaluate your counting rule on f=1 and state exactly how the numerator and denominator of the unrestricted mean must change."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2024-smt-geometry-5": {
     "practiceCard": "coordinate-bash",
     "insight": "With the legs as axes, the only needed center coordinates are the inradius and one third of the vertical leg.",
