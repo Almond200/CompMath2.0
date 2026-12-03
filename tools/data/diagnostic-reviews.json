@@ -1078,5 +1078,66 @@
       "elo": 1850,
       "reason": "2000 to 1850. Recognizing the midpoint tangent is the main decision. Compared with the equal-setback deduction of 2018 AMC 10B #17 (2000), regularity supplies the tangent length directly. The cosine rule and one tangent–secant product finish the calculation."
     }
+  },
+  "2024-bmt-algebra-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 2√3/3−1. Starting at index zero, pair cotangent at π/6 with tangent at π/3 and halve both angles at each step. The product decreases to 2, so the supremum of differences is its first positive-index value minus 2 and is never attained.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2024/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2340,
+      "elo": 2350,
+      "reason": "2340 to 2350. Matching both updates to half angles and relating their initial angles requires linked deductions comparable to 2007 AIME I #9 (2400). One double-angle identity then gives monotonicity, but the strict inequality also requires checking the unattained endpoint."
+    }
+  },
+  "2023-pumac-division-a-combinatorics-4": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton divisions give 238. Use nonnegative deficits from the maximum next term. They propagate with weights 13,8,5,3,2,1,1 to the ninth term. The tenth-term restriction is automatic because a₇≤13 and a₉=20 force a₈≥7. A coefficient count with two distinct weight-one variables gives 238.",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/657a1e23814ca06d0c67eb8f/1702501923716/Combinatorics_A_2023-2.pdf",
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/657a1e2e72582f7d17056603/1702501934561/Combinatorics_B_2023-2.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2250,
+      "elo": 2400,
+      "reason": "2250 to 2400. The deficits propagate by a second recurrence, and the endpoint still needs a feasibility argument before the coefficient count. Like 2007 AIME I #9 (2400), the structural deductions have to be connected; here the small count adds several rows of arithmetic."
+    }
+  },
+  "2024-smt-geometry-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford confirms 4√3. The right angle and equilateral angle select 150° at O. The supplied circumradius fixes the opposite chord. The cosine rule then determines the unknown side of the original triangle.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2024/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 1900,
+      "reason": "2400 to 1900. Selecting the obtuse angle leaves a direct sine-rule then cosine-rule calculation in one triangle. The recognition is comparable to the structural step in 2018 AMC 10B #17 (2000), with less work to establish the angle."
+    }
+  },
+  "2024-smt-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 2√34 via a dilation of DE. Coordinates on the legs give D=(3,0) and E=(0,5). Translating the parallel to the origin gives X=(3,−5) and Y=(−3,5), visibly doubling the length of DE.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2024/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2500,
+      "elo": 2000,
+      "reason": "2500 to 2000. As in the 2018 AMC 10B #17 anchor (2000), the right choice of axes determines the essential offsets. The inradius and centroid each supply one coordinate; the parallel line and the distance formula finish directly."
+    }
   }
 }

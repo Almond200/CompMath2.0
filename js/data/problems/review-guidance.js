@@ -1,5 +1,177 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2024-smt-geometry-5": {
+    "practiceCard": "coordinate-bash",
+    "insight": "With the legs as axes, the only needed center coordinates are the inradius and one third of the vertical leg.",
+    "check": "The line through B has negative slope. X and Y lie in opposite quadrants, so their separation uses the full differences 6 and 10.",
+    "diagnostic": {
+      "question": "Which part of locating X and Y on the parallel needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Turning the picture into coordinates",
+          "task": "Put the right-angle vertex at the origin and put both legs on positive coordinate axes. Mark the projections before writing the parallel line.",
+          "card": "coordinate-bash"
+        },
+        "starting": {
+          "label": "Finding the incenter’s distance from B along AB",
+          "task": "Find the hypotenuse, then evaluate the right-triangle inradius and locate the foot D.",
+          "card": "right-triangle-inradius"
+        },
+        "recognition": {
+          "label": "Locating the centroid’s projection",
+          "task": "Average the three vertex heights. Transfer the resulting height to E on the vertical leg.",
+          "card": "centroid-division"
+        },
+        "carelessness": {
+          "label": "Using the wrong sign for the parallel",
+          "task": "Walk from D to E and record the signs of the horizontal and vertical changes before writing the slope."
+        },
+        "timing": {
+          "label": "Computing unused coordinates",
+          "task": "Write only the fixed x-coordinate on ID and the fixed y-coordinate on GE. Intersect each line with the parallel."
+        },
+        "connect": {
+          "label": "Seeing why the length doubles",
+          "task": "Compare the horizontal and vertical components of the displacement from X to Y with those from D to E."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check whether your construction puts B at the midpoint of XY and gives BY=DE."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-geometry-4": {
+    "practiceCard": "law-of-sines",
+    "insight": "Use the circumradius in triangle OAB′ to find AB′ before applying the cosine rule in that same triangle.",
+    "check": "Substitute x=4√3 into x²+1+√3x. It should give the square of the chord length, 61.",
+    "diagnostic": {
+      "question": "Which step in finding the unknown equilateral side needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Using the circumradius to get a side",
+          "task": "In triangle OAB′, pair the side AB′ with the angle at O and write the extended sine rule.",
+          "card": "law-of-sines"
+        },
+        "starting": {
+          "label": "Choosing which triangle to draw",
+          "task": "Draw only OA, OB and the two possible rays OB′ perpendicular to OB. Put a unit tick on OB′."
+        },
+        "recognition": {
+          "label": "Choosing between the two angles",
+          "task": "Combine the 60-degree angle with the right angle in each direction. Keep the one that is obtuse."
+        },
+        "carelessness": {
+          "label": "Getting the sign of the cross term",
+          "task": "Evaluate cos 150° before expanding the cosine rule for AB′².",
+          "card": "law-of-cosines"
+        },
+        "timing": {
+          "label": "Solving for both equilateral triangles at once",
+          "task": "Get AB′ from the circumradius first. How many unknown side lengths still occur in triangle OAB′?"
+        },
+        "connect": {
+          "label": "Keeping the geometric root",
+          "task": "Factor the side-length quadratic and check which root is compatible with OA being a distance."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use your proposed length to compute AB′, then recover the circumradius from the angle opposite it."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-combinatorics-4": {
+    "practiceCard": "generating-function-method",
+    "insight": "A unit lost at an early step costs several units at position nine. The Fibonacci weights turn the endpoint into a weighted sum of independent deficits.",
+    "check": "The two weights of one belong to different positions. With only those weights available, there are fifteen ways to make fourteen.",
+    "diagnostic": {
+      "question": "Which step in counting the sub-Fibonacci sequences needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Encoding the weighted choices",
+          "task": "For a deficit of weight w, write a generating function allowing zero or more copies. Identify the coefficient that encodes the endpoint.",
+          "card": "generating-function-method"
+        },
+        "starting": {
+          "label": "Choosing what to measure at each position",
+          "task": "At step i subtract the actual term from the permitted maximum. Recover the next term from this difference and its two predecessors."
+        },
+        "recognition": {
+          "label": "Finding the deficit weights",
+          "task": "Decrease the third term alone by one and take every later term at its permitted maximum. Track the loss through position nine."
+        },
+        "carelessness": {
+          "label": "Merging the two unit weights",
+          "task": "Allocate a deficit of two between positions eight and nine. List all three allocations and compare their sequences."
+        },
+        "timing": {
+          "label": "Enumerating every sequence separately",
+          "task": "Keep counts for totals zero through fourteen. Introduce one weight at a time, updating in ascending order to permit repetitions."
+        },
+        "connect": {
+          "label": "Checking the tenth term",
+          "task": "Bound the seventh term by its Fibonacci maximum, then use the ninth-term constraint to bound the eighth term from below."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use a shorter sequence with fixed fifth term 4. Enumerate it directly and check that your counting method gives the same number."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmt-algebra-9": {
+    "practiceCard": "half-angle",
+    "insight": "The two initial angles differ by a factor of two, and both recurrences halve the angle. The product is a tangent double-angle quotient.",
+    "check": "Use the pair of indices 1 and n. Their separation approaches the proposed M from below.",
+    "diagnostic": {
+      "question": "Which part of bounding the separation between two products needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Recognizing the half-angle recurrences",
+          "task": "Rewrite the first radical as a cosecant and the second as a secant using acute starting angles.",
+          "card": "half-angle"
+        },
+        "starting": {
+          "label": "Choosing the two starting angles",
+          "task": "Find acute u and v with cot u=√3 and tan v=√3. Track the ratio v/u after both are halved."
+        },
+        "recognition": {
+          "label": "Simplifying the product",
+          "task": "Use the double-angle formula to divide tan(2x) by tan x before trying to take a limit.",
+          "card": "double-angle"
+        },
+        "carelessness": {
+          "label": "Starting the range at index zero",
+          "task": "Compute a₁ and b₁ from the initial terms. Identify the first index the pairwise inequality allows."
+        },
+        "timing": {
+          "label": "Expanding nested radicals term by term",
+          "task": "Find xₙ explicitly from x₀=π/6 and repeated halving. Express the entire product in terms of that single angle."
+        },
+        "connect": {
+          "label": "Handling a strict upper bound",
+          "task": "Show every finite product exceeds 2, then explain how a pair containing the first product rules out every smaller bound."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check whether your method proves all three facts: the largest allowed product, the lower limit, and whether a finite term reaches it."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2024-smt-geometry-3": {
     "practiceCard": "power-of-a-point",
     "insight": "The incircle touches both side midpoints. One gives a tangent of known length from A and the other is the far endpoint of the secant.",

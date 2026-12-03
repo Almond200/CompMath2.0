@@ -7059,12 +7059,12 @@
       "2000 to 1850. Recognizing the midpoint tangent is the main decision. Compared with the equal-setback deduction of 2018 AMC 10B #17 (2000), regularity supplies the tangent length directly. The cosine rule and one tangent–secant product finish the calculation."
     ],
     "2024 SMT Geometry, Problem 4": [
-      2400,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the angle in OAB' from the rotations; law of sines and cosines."
+      1900,
+      "2400 to 1900. Selecting the obtuse angle leaves a direct sine-rule then cosine-rule calculation in one triangle. The recognition is comparable to the structural step in 2018 AMC 10B #17 (2000), with less work to establish the angle."
     ],
     "2024 SMT Geometry, Problem 5": [
-      2500,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): coordinates for I and G in the right triangle."
+      2000,
+      "2500 to 2000. As in the 2018 AMC 10B #17 anchor (2000), the right choice of axes determines the essential offsets. The inradius and centroid each supply one coordinate; the parallel line and the distance formula finish directly."
     ],
     "2024 SMT Geometry, Problem 6": [
       2400,
@@ -23435,8 +23435,8 @@
       "2520 to 2300. Sorting makes the three-equal condition a single subtraction. The remaining deduction tracks the exceptional entry’s weight and checks equality in AM–GM. These linked steps approach 2007 AIME I #9 (2400), with less construction once the variables are ordered."
     ],
     "2024 BMT Algebra, Problem 9": [
-      2340,
-      "Reviewed against the printed paper. The reciprocal of the second sequence follows the first recurrence. Use cotangent halving and then a double-angle formula to identify a strict supremum."
+      2350,
+      "2340 to 2350. Matching both updates to half angles and relating their initial angles requires linked deductions comparable to 2007 AIME I #9 (2400). One double-angle identity then gives monotonicity, but the strict inequality also requires checking the unattained endpoint."
     ],
     "2024 BMT Algebra, Problem 10": [
       2930,
@@ -23719,8 +23719,8 @@
       "Condition on the row partners of the third-largest entry to average its sorted column position. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2023 PUMaC Division A Combinatorics, Problem 4": [
-      2250,
-      "Turn losses from the maximal Fibonacci sequence into a nonnegative weighted partition and count it by a short recurrence. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2400,
+      "2250 to 2400. The deficits propagate by a second recurrence, and the endpoint still needs a feasibility argument before the coefficient count. Like 2007 AIME I #9 (2400), the structural deductions have to be connected; here the small count adds several rows of arithmetic."
     ],
     "2023 PUMaC Division A Combinatorics, Problem 5": [
       2500,
@@ -23759,8 +23759,8 @@
       "Condition on the row partners of the third-largest entry to average its sorted column position. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2023 PUMaC Division B Combinatorics, Problem 6": [
-      2250,
-      "Turn losses from the maximal Fibonacci sequence into a nonnegative weighted partition and count it by a short recurrence. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2400,
+      "2250 to 2400. The deficits propagate by a second recurrence, and the endpoint still needs a feasibility argument before the coefficient count. Like 2007 AIME I #9 (2400), the structural deductions have to be connected; here the small count adds several rows of arithmetic."
     ],
     "2023 PUMaC Division B Combinatorics, Problem 7": [
       2500,
