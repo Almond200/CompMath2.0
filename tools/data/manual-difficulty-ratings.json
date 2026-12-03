@@ -6735,12 +6735,12 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): numerator zero, denominator not; count over the interval."
     ],
     "2023 SMT Algebra, Problem 3": [
-      2100,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): keep the bar near square: alternate rows and columns."
+      2050,
+      "2100 to 2050. As in 2018 AMC 10B #16 (2000), a short identity removes an extensive enumeration. Here the cost difference also has to justify a globally optimal schedule before summing squares."
     ],
     "2023 SMT Algebra, Problem 4": [
-      2200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): y = 2^x; the product of roots per k telescopes."
+      1800,
+      "2200 to 1800. A substitution followed by an endpoint cancellation is simpler than uncovering the modular identity in 2018 AMC 10B #16 (2000). Both transformed roots are visibly positive for the entire index range."
     ],
     "2023 SMT Algebra, Problem 5": [
       1900,
@@ -6751,8 +6751,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the line maps under 1/z to a circle through the origin."
     ],
     "2023 SMT Algebra, Problem 7": [
-      2500,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the terms satisfy a linear recurrence; read off its roots."
+      2300,
+      "2500 to 2300. The two-exponential form supplies the recurrence without guessing it. Linking its coefficient to the alternating determinant and recovering the other coefficient approaches the linked deductions of 2007 AIME I #9 (2400)."
     ],
     "2023 SMT Algebra, Problem 8": [
       2700,
@@ -6775,16 +6775,16 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): colour the corners first, then the edges and centre."
     ],
     "2023 SMT Discrete, Problem 3": [
-      2000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): factor out 5 from each term: a quotient of factorials."
+      1750,
+      "2000 to 1750. Converting a stepped product to a factorial quotient takes one representation change, followed by the standard valuation sum. It adds more arithmetic than the short finite check of 2017 AMC 10A #16 (1600)."
     ],
     "2023 SMT Discrete, Problem 4": [
       2400,
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): a random walk on the triangular lattice; states by position."
     ],
     "2023 SMT Discrete, Problem 5": [
-      2400,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): choose S5 first, then fit the smaller sets nested or disjoint."
+      2000,
+      "2400 to 2000. Largest-first selection exposes the forced chain. Compared with the constrained seating choice in 2017 AMC 10A #19 (1600), a second capacity check and the separate complementary pair are needed."
     ],
     "2023 SMT Discrete, Problem 6": [
       2200,
@@ -6807,8 +6807,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): proper colourings of two hexagonal cycles up to rotation."
     ],
     "2023 SMT Geometry, Problem 1": [
-      2000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): outer triangles' apexes form a larger dodecagon."
+      1850,
+      "2000 to 1850. Identifying the two tip angles unlocks the problem. Compared with the 2018 AMC 10B #17 anchor (2000), regularity supplies the lengths directly and two cosine-rule evaluations give the squared ratio."
     ],
     "2023 SMT Geometry, Problem 2": [
       1900,
@@ -8879,8 +8879,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): incircles of the two right triangles."
     ],
     "2023 SMT General, Problem 11": [
-      2100,
-      "Author estimate: the same problem as 2023 SMT Algebra, Problem 3; its rating is carried over."
+      2050,
+      "2100 to 2050. As in 2018 AMC 10B #16 (2000), a short identity removes an extensive enumeration. Here the cost difference also has to justify a globally optimal schedule before summing squares."
     ],
     "2023 SMT General, Problem 12": [
       2000,
@@ -8891,8 +8891,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): track the gap between the frogs."
     ],
     "2023 SMT General, Problem 14": [
-      2000,
-      "Author estimate: the same problem as 2023 SMT Discrete, Problem 3; its rating is carried over."
+      1750,
+      "2000 to 1750. Converting a stepped product to a factorial quotient takes one representation change, followed by the standard valuation sum. It adds more arithmetic than the short finite check of 2017 AMC 10A #16 (1600)."
     ],
     "2023 SMT General, Problem 15": [
       2000,
@@ -8907,16 +8907,16 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): triangle ADE scales by (h - r)/h."
     ],
     "2023 SMT General, Problem 18": [
-      2400,
-      "Author estimate: the same problem as 2023 SMT Discrete, Problem 5; its rating is carried over."
+      2000,
+      "2400 to 2000. Largest-first selection exposes the forced chain. Compared with the constrained seating choice in 2017 AMC 10A #19 (1600), a second capacity check and the separate complementary pair are needed."
     ],
     "2023 SMT General, Problem 19": [
       1800,
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): which IQ values 10a + 14b reaches."
     ],
     "2023 SMT General, Problem 20": [
-      2200,
-      "Author estimate: the same problem as 2023 SMT Algebra, Problem 4; its rating is carried over."
+      1800,
+      "2200 to 1800. A substitution followed by an endpoint cancellation is simpler than uncovering the modular identity in 2018 AMC 10B #16 (2000). Both transformed roots are visibly positive for the entire index range."
     ],
     "2023 SMT General, Problem 21": [
       2050,
@@ -8935,8 +8935,8 @@
       "2500 to 2000. As in the 2000-rated 2018 AMC 10B #17, symmetry supplies a geometric relation missing from the statement. Each median bisects its vertex cut, so all three pentagon areas follow from subtraction and the final product uses only the three squared side lengths."
     ],
     "2023 SMT General, Problem 25": [
-      2500,
-      "Author estimate: the same problem as 2023 SMT Algebra, Problem 7; its rating is carried over."
+      2300,
+      "2500 to 2300. The two-exponential form supplies the recurrence without guessing it. Linking its coefficient to the alternating determinant and recovering the other coefficient approaches the linked deductions of 2007 AIME I #9 (2400)."
     ],
     "2024 SMT General, Problem 1": [
       800,

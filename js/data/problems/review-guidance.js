@@ -1,5 +1,263 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2023-smt-geometry-1": {
+    "practiceCard": "regular-dodecagon",
+    "insight": "Compare the squared distances between adjacent tips. The shared original vertex gives two unit sides and an included angle for each distance.",
+    "check": "The inner dodecagon has squared side 2−√3. Use it as the denominator when forming the ratio of areas.",
+    "diagnostic": {
+      "question": "Which part of comparing the two tip dodecagons needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding the dodecagon angle",
+          "task": "Use the central angle of a regular twelve-gon to obtain its interior angle.",
+          "card": "regular-dodecagon"
+        },
+        "starting": {
+          "label": "Picking two sides to compare",
+          "task": "At one original vertex mark the two neighboring outer tips and the two neighboring inner tips."
+        },
+        "recognition": {
+          "label": "Choosing the angles between the tip rays",
+          "task": "Subtract the two equilateral angles from the interior angle for the inner rays. Use the exterior region for the outer pair."
+        },
+        "carelessness": {
+          "label": "Dividing by the original area",
+          "task": "Name both polygons in the requested ratio. Which pair of tips determines the denominator side?"
+        },
+        "timing": {
+          "label": "Taking unnecessary square roots",
+          "task": "Use the cosine rule to compute each squared side directly. Keep both values squared in the area calculation.",
+          "card": "law-of-cosines"
+        },
+        "connect": {
+          "label": "Using similarity to compare areas",
+          "task": "Explain why a 30-degree rotation takes each tip to the next and why area scales as the square of a side.",
+          "card": "similar-figures-ratios"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you used circumradii, check that the square of your outer-to-inner radius ratio equals the ratio of squared side lengths."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-discrete-5": {
+    "practiceCard": "constructive-counting",
+    "insight": "Choose the largest sets first. At each step compare the required size with the number of unused elements in each successive gap.",
+    "check": "For S₅={1,2,3,4,5}, S₄={1,2,3,4}, S₃={1,2,3}, list all four valid pairs before counting singletons.",
+    "diagnostic": {
+      "question": "Which step in choosing the nested-or-disjoint sets needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Ordering the construction",
+          "task": "Choose the largest set and record its complement size. Count the choices left for the next-largest set.",
+          "card": "constructive-counting"
+        },
+        "starting": {
+          "label": "Forcing the first three sets into a chain",
+          "task": "Compare the size of S₃ with the complement of S₅ and with the single element of S₅ outside S₄."
+        },
+        "recognition": {
+          "label": "Finding the extra pair outside the chain",
+          "task": "Write down the complement of S₅. Check its relation to each of S₃, S₄ and S₅."
+        },
+        "carelessness": {
+          "label": "Admitting a pair that crosses a boundary",
+          "task": "Try a pair with one point in S₃ and one in S₄ outside S₃. Test the intersection condition with S₃."
+        },
+        "timing": {
+          "label": "Listing families starting from singletons",
+          "task": "Fix one chain of sizes five, four and three. Count all completions of sizes two and one for that chain."
+        },
+        "connect": {
+          "label": "Showing that every singleton works",
+          "task": "Pick a point in any one of the regions and check its intersection with each larger set."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use the chain {1,…,5}, {1,…,4}, {1,2,3} and verify that your method counts exactly 28 completions."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-discrete-3": {
+    "practiceCard": "legendres-formula",
+    "insight": "Pull one five from each factor. Before counting further fives, count the twos in the resulting factorial quotient.",
+    "check": "The quotient includes 60. Its denominator must stop at 59!, and there are 220−60+1 terms.",
+    "diagnostic": {
+      "question": "Which part of counting trailing zeros in the stepped product needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Counting powers of two in a factorial",
+          "task": "Add the floors of 220 divided by successive powers of two. Stop when the quotient first becomes zero.",
+          "card": "legendres-formula"
+        },
+        "starting": {
+          "label": "Rewriting the arithmetic progression",
+          "task": "Divide the first and last factors by five. Write the resulting consecutive product as a quotient of factorials."
+        },
+        "recognition": {
+          "label": "Choosing the limiting prime",
+          "task": "Compare the exact number of twos with the lower bound on fives from the extracted factors.",
+          "card": "trailing-zeros"
+        },
+        "carelessness": {
+          "label": "Dropping the first multiple",
+          "task": "Check that 60 survives when you expand your factorial quotient. Verify its inclusive term count."
+        },
+        "timing": {
+          "label": "Counting every factor of five",
+          "task": "Keep one guaranteed five from each term. Determine how many twos you would need before any additional fives matter."
+        },
+        "connect": {
+          "label": "Accounting for higher powers of two",
+          "task": "Pick a multiple of eight in the range and track which floor-sum terms count its first three factors of two."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your method on 300·305·310 and compare its counted twos and fives with direct factorization."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-algebra-7": {
+    "practiceCard": "linear-recurrence",
+    "insight": "The product of the two characteristic roots is the ratio of successive determinants. Their sum then follows from one early term.",
+    "check": "The squared separation is 17/4. Take its positive square root to get the requested difference.",
+    "diagnostic": {
+      "question": "Which step in recovering the two characteristic roots needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Deriving a recurrence from the two powers",
+          "task": "Write the monic quadratic with roots r₁ and r₂. Multiply its identity by powers of each root, then combine the two sequences.",
+          "card": "linear-recurrence"
+        },
+        "starting": {
+          "label": "Computing the next sequence term",
+          "task": "Use the determinant equation at n=1. Substitute F₀ and F₁ before solving for F₂."
+        },
+        "recognition": {
+          "label": "Finding the product without guessing the roots",
+          "task": "Expand Fₙ₊₂Fₙ−Fₙ₊₁² using the recurrence. Compare the result with the previous determinant."
+        },
+        "carelessness": {
+          "label": "Losing the alternating sign",
+          "task": "Write the first two prescribed determinants in order. Divide the second by the first to determine the sign of the root product."
+        },
+        "timing": {
+          "label": "Solving for the two coefficients a and b",
+          "task": "Use the root sum and product as unknowns in the recurrence; the initial amplitudes are unnecessary."
+        },
+        "connect": {
+          "label": "Converting a discriminant to a difference",
+          "task": "Expand (r₁−r₂)² in the root sum and product, then take the positive square root.",
+          "card": "vietas-quadratic"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your recurrence reproduces F₂=7/2 and changes the sign of the determinant at every step."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-algebra-4": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "Exponentiating the sum turns it into a product. For each k, only the product of the two positive quadratic roots is needed.",
+    "check": "At k=2 the factor is 3/4. Keep it in the partial product to check the lower endpoint.",
+    "diagnostic": {
+      "question": "Which step in collapsing the product of exponential roots needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Taking the product of the two roots",
+          "task": "Substitute u=2ˣ and use the constant term of the monic quadratic to obtain its root product.",
+          "card": "vietas-quadratic"
+        },
+        "starting": {
+          "label": "Converting the sum of exponents",
+          "task": "Write 2 raised to x₁+x₂ as a product and extend this step over all k.",
+          "card": "log-rules"
+        },
+        "recognition": {
+          "label": "Factoring the product for cancellation",
+          "task": "Write 1−1/k² as two neighboring-integer fractions. Line up the first three factors of each product.",
+          "card": "telescoping"
+        },
+        "carelessness": {
+          "label": "Including inadmissible transformed roots",
+          "task": "Check the sign of the smaller root at k=2 and explain why it stays positive for every later k."
+        },
+        "timing": {
+          "label": "Computing individual logarithms",
+          "task": "For k=3 find the product of the two transformed roots directly. Use that step for all indices."
+        },
+        "connect": {
+          "label": "Identifying the surviving endpoints",
+          "task": "Write the last factors for k=2023 in both chains. Keep track of the initial denominator 2 in the increasing chain."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Replace 2023 by 3 and verify your expression against the four explicit transformed roots."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-algebra-3": {
+    "practiceCard": "smoothing-method",
+    "insight": "Two unlike moves reach the same rectangle in either order. Their cost difference reveals which dimension should grow first.",
+    "check": "From a 3-by-2 rectangle, compare both routes to 4-by-3 and check the difference against twice the imbalance.",
+    "diagnostic": {
+      "question": "Which part of proving the cheapest chocolate-bar schedule needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding a comparison that preserves dimensions",
+          "task": "Write the cost of two unlike moves in both orders from a w-by-h rectangle. Subtract and factor.",
+          "card": "smoothing-method"
+        },
+        "starting": {
+          "label": "Tracking which length sets the price",
+          "task": "Draw a rectangle with more columns than rows. Label the cost of adding one row and of adding one column."
+        },
+        "recognition": {
+          "label": "Turning a local saving into a global proof",
+          "task": "If the longer side grows again, locate the next move that increases the shorter side. Slide it left across those moves and track each saving."
+        },
+        "carelessness": {
+          "label": "Counting the endpoint squares twice",
+          "task": "Write the terms for growing from 1-by-1 to 3-by-3. Identify which squares are paid once and which are paid twice."
+        },
+        "timing": {
+          "label": "Enumerating complete schedules",
+          "task": "Calculate the minimum cost of a single transition from k-by-k to the next square, then sum over k."
+        },
+        "connect": {
+          "label": "Handling the tie at a square",
+          "task": "Compare the two ways to leave a square and return to the next one. Explain what may be chosen freely."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your claimed optimum for a 4-by-4 target and give a lower bound attained by your proposed schedule."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2024-bmt-geometry-9": {
     "practiceCard": "incenter-excenter-lemma",
     "insight": "The arc midpoint centers circle IBC. Its position across BC determines which half of the secant through M is longer.",

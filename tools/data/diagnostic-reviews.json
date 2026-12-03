@@ -1277,5 +1277,100 @@
       "elo": 2550,
       "reason": "2480 to 2550. Beyond the linked local constructions in 2007 AIME I #9 (2400), the solver must recognize the arc-midpoint center, use powers at two different points, resolve a genuine ordering ambiguity and finally convert a median and side product into the perimeter."
     }
+  },
+  "2023-smt-algebra-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Stanford solutions give 5339. Swapping adjacent unlike moves preserves the resulting dimensions and saves twice their imbalance if the longer side was extended first. This forces a return to square dimensions every two moves.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2023/algebra-solutions.pdf",
+      "https://www.stanfordmathtournament.org/pdfs/smt2023/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2050,
+      "reason": "2100 to 2050. As in 2018 AMC 10B #16 (2000), a short identity removes an extensive enumeration. Here the cost difference also has to justify a globally optimal schedule before summing squares."
+    }
+  },
+  "2023-smt-algebra-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Stanford solutions give 1012/2023. All quadratic roots in u=2^x are positive. Their product is 1−1/k² and its two factors telescope.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2023/algebra-solutions.pdf",
+      "https://www.stanfordmathtournament.org/pdfs/smt2023/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 1800,
+      "reason": "2200 to 1800. A substitution followed by an endpoint cancellation is simpler than uncovering the modular identity in 2018 AMC 10B #16 (2000). Both transformed roots are visibly positive for the entire index range."
+    }
+  },
+  "2023-smt-algebra-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Stanford solutions print √17/2. The fitted two-mode recurrence makes consecutive nonzero determinants differ by a factor r₁r₂=−1, and F₂ fixes the sum at 1/2. The stored 17/2 on both papers was missing the radical.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2023/algebra-solutions.pdf",
+      "https://www.stanfordmathtournament.org/pdfs/smt2023/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2500,
+      "elo": 2300,
+      "reason": "2500 to 2300. The two-exponential form supplies the recurrence without guessing it. Linking its coefficient to the alternating determinant and recovering the other coefficient approaches the linked deductions of 2007 AIME I #9 (2400)."
+    }
+  },
+  "2023-smt-discrete-3": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Stanford papers give 161. Removing one five per term supplies enough fives by itself. The factorial quotient has exactly 161 twos, so no exact count of the remaining fives is needed.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2023/discrete-solutions.pdf",
+      "https://www.stanfordmathtournament.org/pdfs/smt2023/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 1750,
+      "reason": "2000 to 1750. Converting a stepped product to a factorial quotient takes one representation change, followed by the standard valuation sum. It adds more arithmetic than the short finite check of 2017 AMC 10A #16 (1600)."
+    }
+  },
+  "2023-smt-discrete-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Stanford papers give 11760. Capacity forces the 5-, 4- and 3-sets into a chain. The 2-set is either the full complement of the 5-set or one of three pairs in the 3-set, and the singleton is unrestricted.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2023/discrete-solutions.pdf",
+      "https://www.stanfordmathtournament.org/pdfs/smt2023/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2000,
+      "reason": "2400 to 2000. Largest-first selection exposes the forced chain. Compared with the constrained seating choice in 2017 AMC 10A #19 (1600), a second capacity check and the separate complementary pair are needed."
+    }
+  },
+  "2023-smt-geometry-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford Geometry gives 4+2√3. The adjacent outer and inner tips subtend 90° and 30° at their common base vertex. The General #12 variant asks for outer area divided by the original area and has a different denominator; the two entries are distinct.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2023/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 1850,
+      "reason": "2000 to 1850. Identifying the two tip angles unlocks the problem. Compared with the 2018 AMC 10B #17 anchor (2000), regularity supplies the lengths directly and two cosine-rule evaluations give the squared ratio."
+    }
   }
 }
