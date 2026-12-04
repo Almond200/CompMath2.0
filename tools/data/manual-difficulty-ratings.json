@@ -6255,8 +6255,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): each prime of 25! goes wholly to a or to b."
     ],
     "2019 SMT Discrete, Problem 3": [
-      2100,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): place the other letters, then the I's in the gaps."
+      1600,
+      "2100 to 1600. As in 2017 AMC 10A #19 (1600), placing the constrained items relative to an existing order reduces the count to small standard factors. The remaining repetitions are handled by one multinomial denominator."
     ],
     "2019 SMT Discrete, Problem 4": [
       1650,
@@ -6271,8 +6271,8 @@
       "2600 to 2200. The forced transitions resemble the short modular cycles in 2018 PUMaC B Number Theory #2 (2000). Separating the placement of the zeros from the relative order of the other entries adds one counting step."
     ],
     "2019 SMT Discrete, Problem 7": [
-      2500,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): split S = 50 * 101 and use Wilson mod 101."
+      1950,
+      "2500 to 1950. Recognizing Wilson at the neighboring prime removes the factorial in one step, like the power reduction in 2018 PUMaC B Number Theory #2 (2000). One modular inverse gives the unique remainder."
     ],
     "2019 SMT Discrete, Problem 8": [
       2400,
@@ -23471,12 +23471,12 @@
       "2030 to 2100. As in 2018 AMC 10B #16 (2000), changing representation simplifies a large count. Here the adjacent and separated starts impose different gap constraints, requiring one additional overlap calculation."
     ],
     "2024 BMT Discrete Math, Problem 8": [
-      2190,
-      "Reviewed against the printed paper. Separate prime exponents by stars and bars, then use the decreasing ratio of successive factors to select each exponent."
+      2100,
+      "2190 to 2100. Introducing the unused slot and comparing adjacent prime powers add one short optimization to a standard independent count, modestly above the hidden reduction in 2018 AMC 10B #16 (2000)."
     ],
     "2024 BMT Discrete Math, Problem 9": [
-      2520,
-      "Reviewed against the printed paper. Reduce exponents to the order of four. The difference of squares gives a bijection and collapses the double sum to one nonzero geometric sum."
+      2550,
+      "2520 to 2550. A solver must identify the exponent modulus, reindex to reverse one sign and factor the quadratic double sum, beyond the two linked deductions in 2007 AIME I #9 (2400). Evaluating each remaining geometric row is immediate."
     ],
     "2024 BMT Discrete Math, Problem 10": [
       2940,
@@ -24531,12 +24531,12 @@
       "Extend prime digit strings while requiring every contiguous substring to remain prime and prove the extension process terminates. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2021 PUMaC Division A Number Theory, Problem 3": [
-      2020,
-      "Allocate the split Gaussian prime factors of a squarefree norm and count nonnegative ordered coordinate pairs. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2050,
+      "2020 to 2050. Recognizing the split-prime formula reduces the problem to four independent choices. Justifying the quadrant count is comparable to the sufficiency check at the 2018 PUMaC B Number Theory #2 anchor (2000)."
     ],
     "2021 PUMaC Division A Number Theory, Problem 4": [
-      2400,
-      "Evaluate a reduced-residue cubic power sum by weighted divisibility inclusion-exclusion and factor the result. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2350,
+      "2400 to 2350. Expanding the cube-sum formula and regrouping its inclusion-exclusion terms into products are linked steps comparable to 2007 AIME I #9 (2400), followed by a short factorization."
     ],
     "2021 PUMaC Division A Number Theory, Problem 5": [
       2400,
@@ -24571,12 +24571,12 @@
       "Extend prime digit strings while requiring every contiguous substring to remain prime and prove the extension process terminates. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2021 PUMaC Division B Number Theory, Problem 5": [
-      2020,
-      "Allocate the split Gaussian prime factors of a squarefree norm and count nonnegative ordered coordinate pairs. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2050,
+      "2020 to 2050. Recognizing the split-prime formula reduces the problem to four independent choices. Justifying the quadrant count is comparable to the sufficiency check at the 2018 PUMaC B Number Theory #2 anchor (2000)."
     ],
     "2021 PUMaC Division B Number Theory, Problem 6": [
-      2400,
-      "Evaluate a reduced-residue cubic power sum by weighted divisibility inclusion-exclusion and factor the result. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2350,
+      "2400 to 2350. Expanding the cube-sum formula and regrouping its inclusion-exclusion terms into products are linked steps comparable to 2007 AIME I #9 (2400), followed by a short factorization."
     ],
     "2021 PUMaC Division B Number Theory, Problem 7": [
       2400,

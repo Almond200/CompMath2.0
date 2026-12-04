@@ -1,5 +1,264 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2019-smt-discrete-7": {
+    "practiceCard": "wilsons-theorem",
+    "insight": "The two coprime factors of the triangular number serve different purposes: the factorial quotient is visibly zero modulo 50, and Wilson handles 101.",
+    "check": "Test your remainder by checking it is a multiple of 50, is below 5050, and multiplying it by 24 gives −1 modulo 101.",
+    "diagnostic": {
+      "question": "Which step in reducing the factorial quotient needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Recognizing Wilson’s prime",
+          "task": "Identify the prime whose immediately preceding factorial is 100!. Write its residue modulo that prime.",
+          "card": "wilsons-theorem"
+        },
+        "starting": {
+          "label": "Factoring the triangular modulus",
+          "task": "Evaluate 1+⋯+100 and keep its coprime factors 50 and 101 visible."
+        },
+        "recognition": {
+          "label": "Using the factor 50",
+          "task": "Write the quotient as the product of all integers from 5 through 100 and locate a multiple of 50."
+        },
+        "carelessness": {
+          "label": "Dividing modulo the wrong modulus",
+          "task": "Explain why 24 can be canceled modulo 101. Keep the separate zero condition modulo 50 intact."
+        },
+        "timing": {
+          "label": "Combining the residues efficiently",
+          "task": "Set the remainder equal to 50t and exploit 2·50≡−1 modulo 101 to obtain a small coefficient.",
+          "card": "crt"
+        },
+        "connect": {
+          "label": "Choosing the least representative",
+          "task": "After solving for t modulo 101, pick its representative between 0 and 100 and multiply by 50."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare your result modulo 101 with 21 and verify divisibility by 50."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-smt-discrete-3": {
+    "practiceCard": "gap-method",
+    "insight": "Place the other letters first. Distinct gaps keep the I letters separated without giving them labels.",
+    "check": "There are seven non-I letters and eight gaps. The two end gaps count even when neither is chosen.",
+    "diagnostic": {
+      "question": "Which step in rearranging MISSISSIPPI needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding a placement that prevents adjacency",
+          "task": "Arrange every non-I letter first and mark all safe positions for a single I.",
+          "card": "gap-method"
+        },
+        "starting": {
+          "label": "Counting the repeated letters",
+          "task": "Write down how many M, S and P remain. Divide the seven-letter factorial by the factorial of each repeated multiplicity.",
+          "card": "multiset-permutations"
+        },
+        "recognition": {
+          "label": "Choosing distinct gaps",
+          "task": "Explain why a valid arrangement uses at most one I per gap and how to recover the chosen gaps from the finished word."
+        },
+        "carelessness": {
+          "label": "Missing the end gaps",
+          "task": "Draw a line of seven letters and mark both outside positions as well as the six internal spaces."
+        },
+        "timing": {
+          "label": "Labeling the I letters unnecessarily",
+          "task": "Choose an unordered four-subset of the eight positions. Decide why permuting the four identical I letters creates no new word."
+        },
+        "connect": {
+          "label": "Combining the two counts",
+          "task": "For one fixed non-I order count the placements; then check whether two different non-I orders could give the same final word."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your method on M I I S: compare its count with arranging M,S and choosing two of their three gaps."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pumac-division-a-number-theory-4": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "Sum over multiples of a square-free divisor d first. Expanding produces reciprocal, constant and linear terms in d, each with a simple alternating sum.",
+    "check": "Check the sign of (1−2)(1−5)(1−101) and verify that 4039=7·577 before adding prime factors with multiplicity.",
+    "diagnostic": {
+      "question": "Which step in summing cubes over coprime residues needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Setting up inclusion-exclusion",
+          "task": "List the three prime divisibility conditions to exclude. Give the signs for products of zero, one, two or three primes.",
+          "card": "inclusion-exclusion"
+        },
+        "starting": {
+          "label": "Summing the multiples of d",
+          "task": "Write k=dj and sum j³ up to n/d. Expand the square and collect the powers of d.",
+          "card": "power-sums"
+        },
+        "recognition": {
+          "label": "Turning alternating sums into products",
+          "task": "Expand (1−1/2)(1−1/5)(1−1/101) and compare its terms with the reciprocal-divisor part."
+        },
+        "carelessness": {
+          "label": "Keeping the constant term",
+          "task": "Sum the eight signs from all subsets. Apply that sum to the term independent of d."
+        },
+        "timing": {
+          "label": "Handling the final large integer",
+          "task": "Factor out n² and 100 before multiplying anything out. Factor the remaining 4039.",
+          "card": "exponent-tracking"
+        },
+        "connect": {
+          "label": "Computing the requested statistic",
+          "task": "Tabulate each prime and its multiplicity, then sum prime times exponent instead of multiplying those entries."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your factored answer divided by 2020² equals 100·7·577."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pumac-division-a-number-theory-3": {
+    "practiceCard": "gaussian-integers",
+    "insight": "View the equation as a Gaussian norm. The four prime factors of the norm appear only once, so a conjugate pair must split between z and its conjugate.",
+    "check": "Multiplication by i rotates a solution. Swapping x and y generally gives another positive ordered pair, already accounted for by the conjugate choices.",
+    "diagnostic": {
+      "question": "Which step in counting the sum-of-squares representations needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Splitting the rational primes",
+          "task": "For each of 5, 13, 17 and 29 find two squares that sum to it. Write its Gaussian conjugate factors.",
+          "card": "gaussian-integers"
+        },
+        "starting": {
+          "label": "Starting from the norm",
+          "task": "Set z=x+iy, form z times its conjugate, and identify the rational integer whose factors are being distributed."
+        },
+        "recognition": {
+          "label": "Choosing one from each conjugate pair",
+          "task": "Explain why taking both Gaussian factors of the same rational prime into z would force a square of that rational prime in its norm."
+        },
+        "carelessness": {
+          "label": "Dividing by too many symmetries",
+          "task": "The problem asks for ordered pairs. Track unit rotations separately from interchange of the two coordinates."
+        },
+        "timing": {
+          "label": "Testing all possible x",
+          "task": "Count the independent conjugate choices for the four split primes before selecting a quadrant."
+        },
+        "connect": {
+          "label": "Excluding axis solutions",
+          "task": "If x or y is zero, what must be true of 32045? Compare that with its prime exponents."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your signed ordered count is 64 and explain how it becomes the first-quadrant count."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmt-discrete-math-9": {
+    "practiceCard": "geometric-series",
+    "insight": "The base has order 41. Make the second copy of the sum use negative squares, so multiplying the two copies produces a difference of squares.",
+    "check": "Check 9²≡−1 modulo 41. The two copies of the complete residue system in the original sum become a factor of four after squaring.",
+    "diagnostic": {
+      "question": "Which step in evaluating the modular square sum needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding the exponent modulus",
+          "task": "Use 4=2² and Fermat modulo 83. Since 41 is prime, explain why the order is exactly 41.",
+          "card": "fermats-little-theorem"
+        },
+        "starting": {
+          "label": "Identifying repeated terms",
+          "task": "Reduce all 82 indices modulo 41 and count how often each class occurs before forming the square."
+        },
+        "recognition": {
+          "label": "Changing a positive square to a negative one",
+          "task": "Check 9² modulo 41. Explain why replacing every index by nine times itself preserves the sum."
+        },
+        "carelessness": {
+          "label": "Losing the factor of four",
+          "task": "Write the original sum as 2G before squaring it. Track this scalar separately from the double sum."
+        },
+        "timing": {
+          "label": "Avoiding an 82-by-82 expansion",
+          "task": "Change from x,y to x−y,x+y modulo 41 and write its inverse.",
+          "card": "bijection-method"
+        },
+        "connect": {
+          "label": "Evaluating the product rows",
+          "task": "Fix u and sum (ζᵘ)ᵛ over all v. Treat u=0 separately from a ratio different from one.",
+          "card": "geometric-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that the square of a single complete sum is 41 modulo 83 before restoring the repeated indices."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmt-discrete-math-8": {
+    "practiceCard": "stars-and-bars",
+    "insight": "Divisibility leaves some exponent unused. Count that exponent as another slot, then optimize separately for each prime.",
+    "check": "The ratio at p=2, e=4 is exactly one. Include both adjacent exponents when forming the maximizing integers.",
+    "diagnostic": {
+      "question": "Which step in maximizing the ordered-tuple count needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Counting divisibility instead of equality",
+          "task": "Introduce the exponent left over after assigning copies of p to the five entries. Count the resulting six-part weak compositions.",
+          "card": "stars-and-bars"
+        },
+        "starting": {
+          "label": "Separating different primes",
+          "task": "Explain why choices of the 2-exponents place no restrictions on the 3-exponents in any of the five entries.",
+          "card": "multiplicative-functions"
+        },
+        "recognition": {
+          "label": "Locating the maximum exponent",
+          "task": "Divide the local factor at e+1 by its value at e. Determine where this ratio first becomes at most one."
+        },
+        "carelessness": {
+          "label": "Missing a tied exponent",
+          "task": "At p=2 compare the factors at e=4 and e=5 directly, then check the neighboring ratios."
+        },
+        "timing": {
+          "label": "Searching large primes",
+          "task": "Evaluate the first growth ratio at e=0. Show the later ratios are smaller, so p≥7 cannot improve the product."
+        },
+        "connect": {
+          "label": "Summing all maximizers",
+          "task": "Keep the optimal odd part fixed and form both integers from the two allowed powers of 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check why multiplying 720 by 2 preserves the ratio but multiplying 1440 by 2 reduces it."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2018-smt-algebra-8": {
     "practiceCard": "floor-basics",
     "insight": "An integral sum of the two fractional parts can only be zero or one. Use the input to distinguish these cases, then count integer heights of one parabola.",

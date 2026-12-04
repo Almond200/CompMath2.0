@@ -2091,5 +2091,97 @@
       "elo": 1950,
       "reason": "2400 to 1950. Replacing fractional parts by one integrality condition resembles the termwise simplification in 2018 AMC 10B #16 (2000). The remaining work is counting integer levels on two monotone branches and excluding integer inputs."
     }
+  },
+  "2024-bmt-discrete-math-8": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 2160. The unused exponent acts as a sixth slot. Maximizing each binomial-to-power ratio independently gives a tie only at the prime 2, producing exactly two maximizers.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2024/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2190,
+      "elo": 2100,
+      "reason": "2190 to 2100. Introducing the unused slot and comparing adjacent prime powers add one short optimization to a standard independent count, modestly above the hidden reduction in 2018 AMC 10B #16 (2000)."
+    }
+  },
+  "2024-bmt-discrete-math-9": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 81. Complete the square of the character sum by reindexing one factor with a square root of −1 modulo 41. Difference of squares gives a bijective product sum; only its zero row survives.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2024/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2520,
+      "elo": 2550,
+      "reason": "2520 to 2550. A solver must identify the exponent modulus, reindex to reverse one sign and factor the quadratic double sum, beyond the two linked deductions in 2007 AIME I #9 (2400). Evaluating each remaining geometric row is immediate."
+    }
+  },
+  "2021-pumac-division-a-number-theory-3": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton divisions give 16. Four distinct split primes each offer two conjugate choices. The four units act by rotation and exactly one point in each orbit lies in the requested quadrant, since the norm is not square.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_A_2021_Solutions.pdf",
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_B_2021_Solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2020,
+      "elo": 2050,
+      "reason": "2020 to 2050. Recognizing the split-prime formula reduces the problem to four independent choices. Justifying the quadrant count is comparable to the sufficiency check at the 2018 PUMaC B Number Theory #2 anchor (2000)."
+    }
+  },
+  "2021-pumac-division-a-number-theory-4": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton papers give 818. Inclusion-exclusion on 2, 5 and 101 collapses to two prime products after expanding the sum of cubes. Direct factorization gives exponents 6, 4, 1, 2 and 1.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_A_2021_Solutions.pdf",
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_B_2021_Solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2350,
+      "reason": "2400 to 2350. Expanding the cube-sum formula and regrouping its inclusion-exclusion terms into products are linked steps comparable to 2007 AIME I #9 (2400), followed by a short factorization."
+    }
+  },
+  "2019-smt-discrete-3": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 7350. A multiset permutation of the non-I letters and a four-subset of its eight gaps recover the word bijectively. No matching General appearance was found.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2019/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 1600,
+      "reason": "2100 to 1600. As in 2017 AMC 10A #19 (1600), placing the constrained items relative to an existing order reduces the count to small standard factors. The remaining repetitions are handled by one multinomial denominator."
+    }
+  },
+  "2019-smt-discrete-7": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 2950. The quotient is already a multiple of 50. Wilson’s theorem at 101 reduces the other condition to one small modular inverse. No General-paper match was found.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2019/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2500,
+      "elo": 1950,
+      "reason": "2500 to 1950. Recognizing Wilson at the neighboring prime removes the factorial in one step, like the power reduction in 2018 PUMaC B Number Theory #2 (2000). One modular inverse gives the unique remainder."
+    }
   }
 }
