@@ -150,7 +150,7 @@ These have no figure of their own, no figure placed next to them, and no diagram
 | G2.4 | 6 | **Done 2026-12-04**: figures vertex, mbmt22, tangent-test |
 | G2.5 | 6 | ex-smt13, ex-kite, ex-pompeiu, ex-pentagon, ex-lehigh05 (done 2026-12-04) |
 | G2.6 | 12 | ex-amc17, ex-ahsme63, ex-amc26, ex-power, ex-umd13, ex-chord, ex-amc17b, ex-ahsme96, ex-amc02 (done 2026-12-04 except ex-amc17, solved from the coefficients) |
-| G2.7 | 14 | ex-ahsme67, ex-smt22, ex-shared, ex-lehigh19, ex-lehigh09, ex-mbmt18, ex-heron, ex-amc24, ex-amc11, ex-altitudes, ex-pumac09, ex-range |
+| G2.7 | 14 | ex-ahsme67, ex-smt22, ex-shared, ex-lehigh19, ex-lehigh09, ex-mbmt18, ex-heron, ex-amc24, ex-amc11, ex-altitudes, ex-pumac09, ex-range (done 2026-12-04 except ex-lehigh09 and ex-range, each an equation in a side) |
 | G2.8 | 13 | ex-amc12, ex-aime09, ex-menelaus, ex-aime11, ex-amc02, ex-hmmt19, ex-bmt20 |
 | G2.9 | 14 | **Done 2026-11-29**: nine figures drawn; ex-ahsme71 cites `tangency`; ex-complete is a computation |
 | G2.10 | 13 | **Done 2026-11-29**: seven figures drawn; ex-intercept cites `envelope`; ex-smt13 is one-dimensional |
@@ -165,7 +165,7 @@ These have no figure of their own, no figure placed next to them, and no diagram
 |---|---|
 | A Hints | **Done** (2026-11-29): renderer, lint (placement, count, answer leak) and browser test; first hints written for the hardest problems of G2.13 and G2.14 (9 each). The other chapters get theirs in Stage C. |
 | B Supporting material | Proposal written (Section 5); waiting for the owner |
-| C Chapter pass | Started with the diagrams the owner pointed to: G2.9 to G2.12 gained 28 Example figures (2026-11-29), so every Example in them now has, cites or does not need one. The full checklist runs G2.1→G2.14: **G2.1 done** (2026-12-04; packet G2.1 §7). **G2.2 defect pass done** (2026-12-04; packet G2.2 §12: two cross-references linked, no mathematical defect; its diagram and hints wait on decision 5). **G2.3 done** (2026-12-04; packet G2.3 §8). **G2.4 done** (2026-12-04; packet G2.4 §8). **G2.5 done** (2026-12-04; packet G2.5 §8). **G2.6 done** (2026-12-04; packet G2.6 §8). Next: G2.7. |
+| C Chapter pass | Started with the diagrams the owner pointed to: G2.9 to G2.12 gained 28 Example figures (2026-11-29), so every Example in them now has, cites or does not need one. The full checklist runs G2.1→G2.14: **G2.1 done** (2026-12-04; packet G2.1 §7). **G2.2 defect pass done** (2026-12-04; packet G2.2 §12: two cross-references linked, no mathematical defect; its diagram and hints wait on decision 5). **G2.3 done** (2026-12-04; packet G2.3 §8). **G2.4 done** (2026-12-04; packet G2.4 §8). **G2.5 done** (2026-12-04; packet G2.5 §8). **G2.6 done** (2026-12-04; packet G2.6 §8). **G2.7 done** (2026-12-04; packet G2.7 §8). Next: G2.8. |
 | D Volume pass | Not started |
 | E Technical review | Not started |
 | F Supporting material | Waits for B |

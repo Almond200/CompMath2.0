@@ -144,7 +144,11 @@ Two consequences are worth knowing by heart. A chord of a circle of radius $R$ t
 {{item:p-ahsme59}}`
     },
     "G2.7.5": {
-      body: String.raw`The law of sines needs an angle opposite a known side. With two sides and the angle between them (SAS), or three sides (SSS), no such pair is known. The Pythagorean theorem handles one special angle; the law of cosines handles them all.
+      body: String.raw`The law of sines needs an angle opposite a known side. With two sides and the angle between them (SAS), or three sides (SSS), no such pair is known. The Pythagorean theorem handles one special angle. A perpendicular turns any other angle into right angles.
+
+{{item:c-drop}}
+
+The same two uses of the Pythagorean theorem work with letters, and they give the general rule.
 
 :::theorem thm-loc | The law of cosines | law of cosines
 For every triangle $ABC$,
@@ -154,7 +158,7 @@ and similarly $b^2=c^2+a^2-2ca\cos B$ and $c^2=a^2+b^2-2ab\cos C$.
 
 Put $A$ at the origin and $B$ at $(c,0)$ ({{ref:fig:cosines}}). By the definition of sine and cosine for any angle (A2.16.2), the point at distance $b$ from $A$ in the direction making angle $A$ with ray $AB$ is $C=(b\cos A,\,b\sin A)$. Then
 $$\begin{aligned}a^2=BC^2&=(c-b\cos A)^2+(b\sin A)^2\\&=c^2-2bc\cos A+b^2\left(\cos^2A+\sin^2A\right)\\&=b^2+c^2-2bc\cos A.\end{aligned}$$
-Nothing in the computation depends on whether $A$ is acute or obtuse: when $A$ is obtuse, $\cos A<0$ and $C$ is to the left of $A$, and the same coordinates are correct.
+Nothing in the computation depends on whether $A$ is acute or obtuse: when $A$ is obtuse, $\cos A<0$ and $C$ is to the left of $A$, and the same coordinates are correct. The coordinates do what the perpendicular did in {{ref:c-drop}}: $b\cos A$ and $b\sin A$ are the pieces $AH$ and $CH$.
 
 {{fig:cosines}}
 
@@ -420,7 +424,9 @@ Short reference versions: [[trig-area]], [[law-of-sines]], [[circumradius-area]]
       title: "Data that are not independent",
       solution: String.raw`Three pieces of data usually fix a triangle. Before counting solutions, check that the three are independent.
 
-__The relation.__ The altitude from $C$ meets line $AB$ at $H$. The right triangle $BHC$ has hypotenuse $BC=a$ and the angle $B$ (or its supplement, if $B$ is obtuse), so $h_c=CH=a\sin B$. The altitude $h_c$ is therefore determined by $a$ and $B$ alone, whatever the position of $A$.
+__The relation.__ The altitude from $C$ meets line $AB$ at $H$. The right triangle $BHC$ has hypotenuse $BC=a$ and the angle $B$ (or its supplement, if $B$ is obtuse), so $h_c=CH=a\sin B$. The altitude $h_c$ is therefore determined by $a$ and $B$ alone, whatever the position of $A$ ({{ref:fig:ahsme67}}).
+
+{{fig:ahsme67}}
 
 __The count.__ Draw $BC=a$ and the ray from $B$ making the angle $B$. Every point $A$ of that ray gives a triangle with side $a$, angle $B$ and altitude $a\sin B$ from $C$, and these triangles are not congruent (they have different sides $AB$). So if the given $h_c$ equals $a\sin B$, there are infinitely many solutions; if not, there are none. The answer is choice (E).
 
@@ -444,7 +450,9 @@ __The lesson.__ The data looked like three conditions but were only two. A trian
       title: "Four triangles around a crossing",
       solution: String.raw`Four triangles share the vertex $E$, and the question multiplies their areas. Each area is $\frac12$ times two segments from $E$ times the sine of the angle at $E$, so write all four that way.
 
-__The angles at E.__ Let $\theta=\angle AEB$. The vertical angle $\angle CED$ is also $\theta$, and the other two, $\angle AED$ and $\angle BEC$, are $180^\circ-\theta$. All four have the same sine.
+__The angles at E.__ Let $\theta=\angle AEB$. The vertical angle $\angle CED$ is also $\theta$, and the other two, $\angle AED$ and $\angle BEC$, are $180^\circ-\theta$. All four have the same sine ({{ref:fig:smt22}}).
+
+{{fig:smt22}}
 
 __The products.__
 $$\begin{aligned}[ABE]\cdot[CDE]&=\tfrac12AE\cdot BE\sin\theta\cdot\tfrac12CE\cdot DE\sin\theta\\&=\tfrac14AE\cdot BE\cdot CE\cdot DE\sin^2\theta,\end{aligned}$$
@@ -499,6 +507,8 @@ In triangle $ABD$ the angles are $45^\circ$ at $B$, $120^\circ$ at $D$, and so $
 
 In triangle $ADC$, $\angle ADC=180^\circ-120^\circ=60^\circ$ and $\angle C=30^\circ$, so $\angle DAC=90^\circ$, and $\frac{DC}{\sin90^\circ}=\frac{AD}{\sin30^\circ}$ gives $DC=4$. (This triangle is a $30^\circ$–$60^\circ$–$90^\circ$ triangle, which a solver should notice before reaching for the law.) So $BC=3+\sqrt3$.
 
+{{fig:shared}}
+
 The pattern is the one to remember: angles first, then the law of sines in each triangle, with the shared side as the bridge. In the next Example the angles are not all known, and the bridge works in reverse.`
     },
     "ex-lehigh19": {
@@ -514,6 +524,8 @@ $$\begin{aligned}\frac{\sqrt2}4(\cot B+1)&=\sin15^\circ,\\\cot B&=2\sqrt2\sin15^
 using $\sin15^\circ=\frac{\sqrt6-\sqrt2}4$. So $\tan B=\frac1{\sqrt3-2}=-(2+\sqrt3)=-\tan75^\circ$, and since $0^\circ<B<135^\circ$, $B=105^\circ$, the only solution.
 
 __A check.__ With $B=105^\circ$ and $C=30^\circ$: $\frac{\sin30^\circ}{\sin105^\circ}$ and $\frac{\sin15^\circ}{\sin30^\circ}$ are equal because $\sin15^\circ\sin105^\circ=\sin15^\circ\cos15^\circ=\frac12\sin30^\circ=\frac14=\sin^230^\circ$.
+
+{{fig:lehigh19}}
 
 Coordinates are little help here: placing $D$ at the origin needs the direction of $AD$, which is the unknown; the law of sines never has to place the triangle.`
     },
@@ -572,6 +584,12 @@ __The alternative.__ Computing both circumradii with the {{ref:cor-abc}} in term
       kind: "practice", slug: "1959-ahsme-43",
       answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`Heron's formula (G1.6.5) with $s=52$ gives $K=\sqrt{52\cdot27\cdot13\cdot12}=\sqrt{219024}=468$. By the {{ref:cor-abc}}, $2R=\frac{abc}{2K}=\frac{25\cdot39\cdot40}{936}=\frac{125}3$, choice (B).`
+    },
+    "c-drop": {
+      kind: "checkpoint",
+      q: String.raw`Triangle $ABC$ has $AB=8$, $AC=5$ and $\angle A=60^\circ$. Drop the perpendicular $CH$ to $AB$ and use the Pythagorean theorem twice to find $BC$.`,
+      answer: "7",
+      solution: String.raw`In the $30^\circ$–$60^\circ$–$90^\circ$ triangle $AHC$, $AH=\frac52$ and $CH=\frac{5\sqrt3}2$. Then $HB=8-\frac52=\frac{11}2$, and $BC^2=\frac{121}4+\frac{75}4=49$, so $BC=7$.`
     },
     "c-loc": {
       kind: "checkpoint",
@@ -633,10 +651,15 @@ that is, $b^2-24b+119=0$, with roots $b=7$ and $b=17$, both positive.
 
 __The areas.__ Each area is $\frac12\cdot BC\cdot CA\sin45^\circ=\frac12\cdot12\sqrt2\cdot b\cdot\frac{\sqrt2}2=6b$, so the areas are $42$ and $102$, and their difference is $60$. (By Vieta, the roots differ by $\sqrt{24^2-4\cdot119}=10$, so the difference is $6\cdot10$ without solving.)
 
+{{fig:mbmt18}}
+
 The law of sines also works: it gives $\sin A=\frac{12\sqrt2\sin45^\circ}{13}=\frac{12}{13}$, so $A$ is acute with $\cos A=\frac5{13}$ or obtuse with $\cos A=-\frac5{13}$. Both satisfy $A+45^\circ<180^\circ$, so both are triangles, but each still needs $B$ and then a side. The quadratic finds both triangles at once.`
     },
     "p-hmmt18": {
       kind: "practice", slug: "2018-hmmt-february-geometry-3",
+      hints: [
+        String.raw`Where can the $60^\circ$ angle be? It can lie between the sides $20$ and $17$, or across from either one; treat the three places separately.`
+      ],
       answer: "2", prompt: "Enter the number of triangles.",
       solution: String.raw`Place the $60^\circ$ angle and let $x$ be the third side.
 
@@ -655,7 +678,9 @@ A $60^\circ$ angle opposite the third side is the first case. The two triangles 
       kind: "example",
       title: "Everything about the 13–14–15 triangle",
       problem: String.raw`A triangle has sides $13$, $14$ and $15$. Find its area, its inradius and its circumradius.`,
-      solution: String.raw`__The area, two ways.__ By {{ref:thm-heron}}, $s=21$ and $K=\sqrt{21\cdot8\cdot7\cdot6}=\sqrt{7056}=84$. In a contest the faster route is to see the triangle as two Pythagorean triangles: the altitude to the side $14$ is $12$, splitting it into $5$ and $9$, since $5^2+12^2=13^2$ and $9^2+12^2=15^2$. Then $K=\frac12\cdot14\cdot12=84$ again.
+      solution: String.raw`__The area, two ways.__ By {{ref:thm-heron}}, $s=21$ and $K=\sqrt{21\cdot8\cdot7\cdot6}=\sqrt{7056}=84$. In a contest the faster route is to see the triangle as two Pythagorean triangles: the altitude to the side $14$ is $12$, splitting it into $5$ and $9$, since $5^2+12^2=13^2$ and $9^2+12^2=15^2$. Then $K=\frac12\cdot14\cdot12=84$ again ({{ref:fig:heron}}).
+
+{{fig:heron}}
 
 __The radii.__ $r=\frac Ks=\frac{84}{21}=4$, and by the {{ref:cor-abc}}, $R=\frac{13\cdot14\cdot15}{4\cdot84}=\frac{2730}{336}=\frac{65}8$.
 
@@ -674,6 +699,9 @@ __Why this triangle.__ The $13$–$14$–$15$ triangle is the most common non-ri
     },
     "p-amc25": {
       kind: "practice", slug: "2025-amc-12b-21",
+      hints: [
+        String.raw`Equal areas and the same two sides mean equal sines of the angles between them. What does that make the two angles, and what does it do to the sum of the squares of the third sides?`
+      ],
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`__Equal areas.__ Both triangles have sides $8$ and $9$, so equal areas mean equal values of $\sin\theta$ for the angle between them ({{ref:thm-sinarea}}). The triangles are not congruent, so the angles are supplementary, $\theta$ and $180^\circ-\theta$.
 
@@ -705,6 +733,8 @@ __The side AB.__ The quadrilateral is cyclic, so $\angle ABC=180^\circ-120^\circ
 
 __The other diagonal.__ By Ptolemy's theorem (G2.5.1), $AC\cdot BD=AB\cdot CD+AD\cdot BC=8\cdot3+5\cdot3=39$, so $BD=\frac{39}7$. Since $\frac{39}7<7$, the shorter diagonal is $\frac{39}7$, choice (D).
 
+{{fig:amc24}}
+
 __Why Ptolemy last.__ The law of cosines could find $BD$ too, but it needs the angle at $A$ or $C$, which is not known. Ptolemy's theorem uses only the four sides and one diagonal, all now known.`
     },
     "ex-amc11": {
@@ -718,10 +748,15 @@ where the $h_i$ are the four distances and $s=21$. So $r\le\frac Ks$. If $ABCD$ 
 
 __The largest area.__ By the {{ref:cor-cyclicmax}}, $K\le\sqrt{(21-14)(21-9)(21-7)(21-12)}=\sqrt{7\cdot12\cdot14\cdot9}=42\sqrt6$. So $r\le\frac{42\sqrt6}{21}=2\sqrt6$.
 
-__Equality.__ Take the cyclic quadrilateral with these sides, of area $42\sqrt6$. It also has an incircle, because $AB+CD=14+7=21=BC+DA$. That is the converse of Pitot's theorem (G1.7.6), which has a short proof: the circle tangent to $AB$, $BC$ and $DA$ (its center is where the bisectors of $A$ and $B$ meet) has a second tangent from $D$, meeting line $BC$ at $C'$. In the tangential quadrilateral $ABC'D$, $AB+C'D=BC'+DA$; comparing with $AB+CD=BC+DA$ gives $|CD-C'D|=CC'$, which the triangle inequality in triangle $DCC'$ allows only when $C'=C$. The incircle's radius is $\frac Ks=2\sqrt6$, so the bound is attained: choice (C).`
+__Equality.__ Take the cyclic quadrilateral with these sides, of area $42\sqrt6$. It also has an incircle, because $AB+CD=14+7=21=BC+DA$. That is the converse of Pitot's theorem (G1.7.6), which has a short proof: the circle tangent to $AB$, $BC$ and $DA$ (its center is where the bisectors of $A$ and $B$ meet) has a second tangent from $D$, meeting line $BC$ at $C'$. In the tangential quadrilateral $ABC'D$, $AB+C'D=BC'+DA$; comparing with $AB+CD=BC+DA$ gives $|CD-C'D|=CC'$, which the triangle inequality in triangle $DCC'$ allows only when $C'=C$. The incircle's radius is $\frac Ks=2\sqrt6$, so the bound is attained: choice (C) ({{ref:fig:amc11}}).
+
+{{fig:amc11}}`
     },
     "p-aime01": {
       kind: "practice", slug: "2001-aime-i-4",
+      hints: [
+        String.raw`Find all the angles first. Triangle $ATC$ has two equal angles.`
+      ],
       answer: "291", prompt: "Enter a + b + c.",
       solution: String.raw`__The angles.__ $C=75^\circ$ and the bisector makes $\angle BAT=\angle TAC=30^\circ$. In triangle $ATC$, $\angle ATC=180^\circ-30^\circ-75^\circ=75^\circ=\angle C$, so the triangle is isosceles: $AC=AT=24$.
 
@@ -772,6 +807,8 @@ The law of cosines, $48^2=x^2+y^2-xy$, also works, but maximizing $x$ then needs
 $$\begin{aligned}&\frac{\sin(90^\circ-B)}{\sin(90^\circ-C)}\cdot\frac{\sin(90^\circ-A)}{\sin(90^\circ-B)}\cdot\frac{\sin(90^\circ-C)}{\sin(90^\circ-A)}\\&\quad=\frac{\cos B}{\cos C}\cdot\frac{\cos A}{\cos B}\cdot\frac{\cos C}{\cos A}=1,\end{aligned}$$
 and by the converse the altitudes are concurrent.
 
+{{fig:altitudes}}
+
 The same check, with the factors $\frac{\sin(A/2)}{\sin(A/2)}$, proves that the angle bisectors meet; for the medians the ratio lemma turns each factor into a ratio of sides. Volume I proved these facts with three different constructions; trigonometric Ceva proves all three by one computation, and it is the computation that generalizes.`
     },
     "ex-pumac09": {
@@ -780,6 +817,8 @@ The same check, with the factors $\frac{\sin(A/2)}{\sin(A/2)}$, proves that the 
       solution: String.raw`Five angles around $M$ are given and one is asked for, and no length is known. Angle chasing gives one relation: $A=10^\circ+40^\circ=50^\circ$, and if $x=\angle MBC$ and $y=\angle MCB$, the angle sum $50^\circ+(20^\circ+x)+(30^\circ+y)=180^\circ$ gives $x+y=80^\circ$. A second relation must come from {{ref:thm-trigceva}}:
 $$\begin{gathered}\frac{\sin10^\circ}{\sin40^\circ}\cdot\frac{\sin30^\circ}{\sin(80^\circ-x)}\cdot\frac{\sin x}{\sin20^\circ}=1,\\\text{so}\quad\frac{\sin x}{\sin(80^\circ-x)}=\frac{\sin40^\circ\sin20^\circ}{\sin10^\circ\sin30^\circ}.\end{gathered}$$
 The left side increases with $x$, so there is exactly one solution between $0^\circ$ and $80^\circ$.
+
+{{fig:pumac09}}
 
 To find it, evaluate the right side: $\frac{0.6428\cdot0.3420}{0.1736\cdot0.5}\approx2.532$. Trying round angles on the left, $x=60^\circ$ gives $\frac{\sin60^\circ}{\sin20^\circ}\approx\frac{0.8660}{0.3420}\approx2.532$. The match must still be proved, since decimals cannot distinguish $60^\circ$ from a nearby angle. It amounts to $\sin10^\circ\sin30^\circ\sin60^\circ=\sin40^\circ\sin^220^\circ$. Using $2\sin20^\circ\sin40^\circ=\cos20^\circ-\cos60^\circ$, the right side doubled is
 $$\sin20^\circ\cos20^\circ-\tfrac12\sin20^\circ=\tfrac12\left(\sin40^\circ-\sin20^\circ\right),$$
@@ -791,7 +830,7 @@ The plain law of sines also works, one triangle at a time, but it needs a length
       kind: "checkpoint",
       q: String.raw`In triangle $ABC$, $AB=6$ and $AC=4$. A segment from $A$ makes angles of $30^\circ$ with $AB$ and $45^\circ$ with $AC$ and meets $BC$ at $D$. Find $\dfrac{BD}{DC}$.`,
       answer: "3sqrt(2)/4",
-      solution: String.raw`By the ratio lemma, $\frac{BD}{DC}=\frac{6\sin30^\circ}{4\sin45^\circ}=\frac3{2\sqrt2}=\frac{3\sqrt2}4$. Even though $AB$ is the longer side, $D$ is nearer $B$, because the segment leans toward $AB$.`
+      solution: String.raw`By the ratio lemma, $\frac{BD}{DC}=\frac{6\sin30^\circ}{4\sin45^\circ}=\frac3{2\sqrt2}=\frac{3\sqrt2}4$. The segment leans toward $AB$, yet $D$ is slightly nearer $C$ ($BD>DC$): the factor $\frac cb=\frac32$ from the longer side outweighs the factor $\frac{\sin30^\circ}{\sin45^\circ}$ from the lean.`
     },
     "c-chord": {
       kind: "checkpoint",
@@ -907,6 +946,9 @@ __Geometrically.__ Let $H$ be the foot of the perpendicular from $A$ to line $BC
     },
     "ch-chmmc12": {
       kind: "practice", slug: "2012-chmmc-fall-individual-12",
+      hints: [
+        String.raw`Each equation has the shape of the law of cosines for one particular angle. Which angle, and what triangle do the three equations describe together?`
+      ],
       answer: "8sqrt(3)", prompt: "Enter the value.",
       solution: String.raw`__See the triangle.__ Each equation has the form $u^2+uv+v^2=w^2$, the law of cosines with a $120^\circ$ angle. Take a point $P$ and draw $PA=x$, $PB=y$, $PC=z$ with $120^\circ$ between each pair ({{ref:fig:chmmc}}). Then $AB^2=x^2+xy+y^2=9$, $BC^2=16$ and $CA^2=25$: triangle $ABC$ has sides $3$, $4$, $5$ and area $6$.
 
@@ -920,6 +962,9 @@ __Why the answer is unique.__ The positive solution is unique because the point 
     },
     "ch-aime03": {
       kind: "practice", slug: "2003-aime-ii-7",
+      hints: [
+        String.raw`The side $AD$ belongs to both triangles. Write it twice with the extended law of sines; the two opposite angles are related through the right angle where the diagonals cross.`
+      ],
       answer: "400", prompt: "Enter the area.",
       solution: String.raw`__One side, two circles.__ Let the diagonals meet at $O$, at right angles, and let $\beta=\angle ABD$. The side $AD$ is a side of both triangles. In triangle $ABD$ it is opposite $\angle ABD=\beta$; in triangle $ACD$ it is opposite $\angle ACD$, and $\angle ACD=\angle OCD=90^\circ-\angle ODC=90^\circ-\beta$ (the right triangle $OCD$, with $\angle ODC=\angle OBA=\beta$ by symmetry). By the extended law of sines,
 $$AD=25\sin\beta=50\cos\beta,$$
@@ -929,6 +974,9 @@ __The rhombus.__ Then $\sin\beta=\frac2{\sqrt5}$ and $AD=10\sqrt5$. In the right
     },
     "ch-aime05": {
       kind: "practice", slug: "2005-aime-i-7",
+      hints: [
+        String.raw`Two $60^\circ$ angles at the ends of $AB$: extend $AD$ and $BC$ until they meet.`
+      ],
       answer: "150", prompt: "Enter p + q.",
       solution: String.raw`__Complete the triangle.__ Angles of $60^\circ$ at $A$ and $B$: extend $AD$ and $BC$ to meet at $E$ ({{ref:fig:aime05}}). Triangle $ABE$ has angles $60^\circ$ at $A$ and $B$, so it is equilateral, with side $x=AB$.
 
@@ -940,6 +988,9 @@ So $x^2-18x-60=0$ and $x=9\pm\sqrt{141}$. The configuration needs $x>10$, so $AB
     },
     "ch-hmmt17": {
       kind: "practice", slug: "2017-hmmt-november-general-9",
+      hints: [
+        String.raw`Write $x=\cos\theta$. Each square root is then a side of a triangle with two known sides; put the two triangles together around one point.`
+      ],
       answer: "sqrt(109)", prompt: "Enter the minimum.",
       solution: String.raw`__Read the roots as sides.__ Write $x=\cos\theta$ with $0^\circ\le\theta\le180^\circ$, so $\sqrt{1-x^2}=\sin\theta$. Then
 $$\begin{aligned}58-42x&=3^2+7^2-2\cdot3\cdot7\cos\theta,\\149-140\sqrt{1-x^2}&=7^2+10^2\\&\quad-2\cdot7\cdot10\cos(90^\circ-\theta).\end{aligned}$$
@@ -951,6 +1002,9 @@ __The straight line.__ $AB+BC\ge AC=\sqrt{3^2+10^2}=\sqrt{109}$, with equality w
     },
     "ch-aime21": {
       kind: "practice", slug: "2021-aime-ii-5",
+      hints: [
+        String.raw`For a given area the angle between the sides $4$ and $10$ is $\theta$ or $180^\circ-\theta$. The triangle with the obtuse angle is always obtuse; when is the other one?`
+      ],
       answer: "736", prompt: "Enter a^2 + b^2.",
       solution: String.raw`__Two candidates for each area.__ A triangle with sides $4$ and $10$ and the angle $\theta$ between them has area $20\sin\theta$. For $0<s<20$, the area $s$ comes from two angles, $\theta_1$ acute and $\theta_2=180^\circ-\theta_1$, which give non-congruent triangles; for $s=20$ only the right angle, which is not obtuse.
 
@@ -960,6 +1014,9 @@ __The interval.__ So $\tau(s)$ has two non-congruent triangles for $s<4\sqrt{21}
     },
     "ch-amc10": {
       kind: "practice", slug: "2010-amc-12b-22",
+      hints: [
+        String.raw`Write $BD^2$ with the law of cosines in triangles $ABD$ and $CBD$. The angles at $A$ and $C$ are supplementary, and the given condition makes the cosine terms cancel when you add.`
+      ],
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`__The diagonal.__ Write $AB=a$, $BC=b$, $CD=c$, $DA=d$, with $bc=ad=p$. The angles at $A$ and $C$ are supplementary, so the law of cosines on $BD$ from both sides gives $BD^2=a^2+d^2-2p\cos A$ and $BD^2=b^2+c^2+2p\cos A$. Adding, $BD^2=\frac{a^2+b^2+c^2+d^2}2$.
 
@@ -967,6 +1024,9 @@ __The largest sum of squares.__ We want distinct integers below $15$ with $ad=bc
     },
     "ch-hmmt14": {
       kind: "practice", slug: "2014-hmmt-february-geometry-7",
+      hints: [
+        String.raw`Look at triangle $ABB'$. What are the segments $AO$ and $B'M$ in it?`
+      ],
       answer: "65/12", prompt: "Enter the length.",
       solution: String.raw`__The hidden triangle.__ $O$ is the midpoint of $BB'$ and $M$ is the midpoint of $AB$. In triangle $ABB'$, both $AO$ and $B'M$ are medians, so $X$ is its centroid and $AX=\frac23AO=\frac23R$.
 
