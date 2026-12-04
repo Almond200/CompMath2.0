@@ -1816,5 +1816,96 @@
       "elo": 1950,
       "reason": "2400 to 1950. Factoring the exponent and reducing each power parallels the termwise modular simplification in 2018 AMC 10B #16 (2000). The resulting congruence factors immediately and requires no further CRT search."
     }
+  },
+  "2019-bmt-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 4. A rectangle attains the bound. In any five-point candidate, nonobtuse angles give a supporting line through each point; the resulting convex pentagon has an obtuse interior angle.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2019/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2030,
+      "elo": 2000,
+      "reason": "2030 to 2000. Producing a supporting line is the geometric insight, comparable to discovering equal setbacks in 2018 AMC 10B #17 (2000). The angle-sum contradiction and attaining example then follow directly."
+    }
+  },
+  "2019-bmt-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives (5−2√3)/2. Reflection makes the vertical through G an angle bisector. The forbidden segment is centered below A, with radius √3−3/2; its center has parallel lines and contributes no probability.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2019/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2290,
+      "elo": 2050,
+      "reason": "2290 to 2050. Identifying the bisector by reflection is comparable to deriving equal setbacks in 2018 AMC 10B #17 (2000). The added absolute value accounts for both sides of the parallel position in one length calculation."
+    }
+  },
+  "2023-pumac-division-a-combinatorics-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton papers give 121. A uniform weak composition of the ones gives the second moment of each gap. Color symmetry doubles the result; integrality forces n+2 to divide 24 and monotonicity gives the maximum.",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/657a1e23814ca06d0c67eb8f/1702501923716/Combinatorics_A_2023-2.pdf",
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/657a1e2e72582f7d17056603/1702501934561/Combinatorics_B_2023-2.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2600,
+      "elo": 2450,
+      "reason": "2600 to 2450. Converting a run-square statistic to a marked pair in a gap and evaluating the resulting coefficient are linked deductions comparable to 2007 AIME I #9 (2400). Integrality then reduces to one divisibility test."
+    }
+  },
+  "2023-pumac-division-a-combinatorics-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Princeton gives 810. Cayley’s formula counts each local connected tree and the two-root forests. Exchanging the two hub cycles and counting three-near-edge trees yields 5,30,55,30,5. An independent weighted Matrix–Tree calculation gives the same exact total.",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/657a1e23814ca06d0c67eb8f/1702501923716/Combinatorics_A_2023-2.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3270,
+      "elo": 2900,
+      "reason": "3270 to 2900. The proof must identify the hub tree, count two different local completions, then classify weighted hub trees. Those linked representations add a counting stage beyond the invariant-and-growth route of 2007 AIME I #14 (2800)."
+    }
+  },
+  "2020-smt-algebra-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives −480. Reduction by the quadratic gives x³=−1 and x⁶=1. Equating the two coefficients of the linear remainder immediately determines both parameters. No matching General appearance was found.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2020/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 1750,
+      "reason": "2000 to 1750. Recognizing the factor of x³+1 makes the exponent reduction comparable to, but more explicit than, the hidden termwise identity in 2018 AMC 10B #16 (2000). Equating the two remainder coefficients is routine."
+    }
+  },
+  "2020-smt-algebra-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 10√101. The symmetric inputs have offsets d and 3d, fixing the vertex value at −2525. The former imported key √10101 is inconsistent: the squared root separation is 10100. No matching 2020 General appearance was found.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2020/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 1950,
+      "reason": "2300 to 1950. Inferring the common axis from two equal-level pairs is comparable to the equal-setback deduction in 2018 AMC 10B #17 (2000). The AP fixes the offset ratio immediately, leaving two linear equations in the vertex height and d²."
+    }
   }
 }

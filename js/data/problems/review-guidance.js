@@ -1,5 +1,263 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2020-smt-algebra-5": {
+    "practiceCard": "vertex-form",
+    "insight": "Group the four points by signed height. Each equal-height pair is symmetric about the same vertical axis.",
+    "check": "The squared separation is 4·2525=10100. Keep the 10 outside the square root in 10√101.",
+    "diagnostic": {
+      "question": "Which part of recovering the root separation needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Locating the shared axis",
+          "task": "For a horizontal line meeting a parabola twice, identify the midpoint of its two x-values. Repeat at the other height.",
+          "card": "vertex-form"
+        },
+        "starting": {
+          "label": "Assigning the signed heights",
+          "task": "Sketch an upward-opening parabola intersecting both horizontal levels. Label the two outer intersections."
+        },
+        "recognition": {
+          "label": "Using equal spacing",
+          "task": "Place the midpoint at zero and use half the common difference as d. Write all four coordinates in terms of d."
+        },
+        "carelessness": {
+          "label": "Taking the wrong vertical difference",
+          "task": "Subtract −2020 from +2020 and compare it with the difference between (3d)² and d²."
+        },
+        "timing": {
+          "label": "Solving for every original coefficient",
+          "task": "Shift the axis to zero and determine only the constant of the translated monic quadratic."
+        },
+        "connect": {
+          "label": "Distinguishing a root from the separation",
+          "task": "After finding the two opposite roots in shifted coordinates, subtract the negative root from the positive root."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Square your proposed separation and check it against four times the depth of the vertex below the x-axis."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-smt-algebra-4": {
+    "practiceCard": "factor-remainder-theorem",
+    "insight": "The quadratic divides x³+1. Use that identity to reduce all three powers before solving for the coefficients.",
+    "check": "Substitute b=−20 and c=24 into the linear remainder. Both its constant and linear terms should be zero.",
+    "diagnostic": {
+      "question": "Which step in reducing the polynomial needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Using divisibility by the quadratic",
+          "task": "Multiply the divisor by x+1, then write the resulting relation modulo the divisor.",
+          "card": "factor-remainder-theorem"
+        },
+        "starting": {
+          "label": "Finding the exponent period",
+          "task": "Square x³=−1 to obtain a period and reduce the three exponents modulo it.",
+          "card": "roots-of-unity"
+        },
+        "recognition": {
+          "label": "Reducing the remaining square",
+          "task": "Rewrite −x² with the original quadratic relation, retaining both its linear and constant terms."
+        },
+        "carelessness": {
+          "label": "Losing a minus sign",
+          "task": "Write x⁹, x¹⁰ and x¹¹ on separate lines before applying their coefficients."
+        },
+        "timing": {
+          "label": "Solving more equations than needed",
+          "task": "Collect just the constant and linear coefficients of the remainder. Set each to zero."
+        },
+        "connect": {
+          "label": "Recovering the requested product",
+          "task": "Check the signs and values of b and c separately before multiplying."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use the two distinct roots of the divisor to explain why a linear remainder that vanishes at both must vanish identically."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-combinatorics-7": {
+    "practiceCard": "cayleys-formula",
+    "insight": "Keep only the five hubs at first. Within a block, the chosen wires either connect its two hubs or form two trees, each attached to one hub.",
+    "check": "The hub-tree counts should sum to 125 and be symmetric under exchanging near and far edges. A disconnected block still contributes all nine interior houses.",
+    "diagnostic": {
+      "question": "Which step in counting the power networks needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Recognizing the hub tree",
+          "task": "Draw the five hubs and one block of nine other houses. Explain what a minimum network can leave inside that block."
+        },
+        "starting": {
+          "label": "Counting a connected block",
+          "task": "Apply the labeled-tree formula to all eleven houses in one block when its hubs are linked through that block.",
+          "card": "cayleys-formula"
+        },
+        "recognition": {
+          "label": "Counting a separated block",
+          "task": "Add the missing edge between its hubs. Double-count incidences of edges with labeled trees to find the fraction containing that edge.",
+          "card": "uniform-overcount"
+        },
+        "carelessness": {
+          "label": "Counting a hub edge twice",
+          "task": "Distinguish near edges realized inside a block from direct far edges. Assign each physical wire to exactly one part of your count."
+        },
+        "timing": {
+          "label": "Listing all 125 hub trees",
+          "task": "Classify by the number of near edges. For three near edges, split the two deleted cycle edges into adjacent and nonadjacent cases.",
+          "card": "casework-method"
+        },
+        "connect": {
+          "label": "Applying the block weights",
+          "task": "For k near edges identify how many blocks get the tree count and how many get the two-forest count before reducing modulo 1000."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your method by setting every hub-edge weight to one: it should give precisely 125 trees on the five hubs."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-combinatorics-6": {
+    "practiceCard": "stars-and-bars",
+    "insight": "Place the zeros first. Each word corresponds to one allocation of the ones among gaps, and choosing two ones in a gap accounts for the quadratic part of its score.",
+    "check": "For n=2 the six words give mean 6. Substituting n=22 should give an integer, not just an eligible index.",
+    "diagnostic": {
+      "question": "Which part of averaging the squared block lengths needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Making the gap model uniform",
+          "task": "List the gap counts for the six balanced words when n=2 and show that they are precisely the weak compositions.",
+          "card": "stars-and-bars"
+        },
+        "starting": {
+          "label": "Rewriting the square contribution",
+          "task": "Count one marked item or an ordered pair of distinct marked items inside a block of length k. Relate that count to k²."
+        },
+        "recognition": {
+          "label": "Extracting a marked-gap coefficient",
+          "task": "Multiply the series for a gap with two chosen ones by the ordinary series for the remaining gaps. Take the coefficient of tⁿ.",
+          "card": "coefficient-extraction"
+        },
+        "carelessness": {
+          "label": "Counting only the one-blocks",
+          "task": "Exchange the two symbols in each word. Compare the expected contributions of zero-blocks and one-blocks.",
+          "card": "expected-value"
+        },
+        "timing": {
+          "label": "Enumerating every balanced word",
+          "task": "Use symmetry among the n+1 gaps to evaluate one marked gap and multiply."
+        },
+        "connect": {
+          "label": "Maximizing the value instead of the index",
+          "task": "Find all possible divisors n+2 of 24 and justify that f increases for the admissible positive n."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your formula at n=1, n=2 and n=22, and show that no larger n yields an integer."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmt-geometry-7": {
+    "practiceCard": "geometric-probability",
+    "insight": "Measure E from the foot of the perpendicular dropped from A, rather than from the midpoint of CD. Symmetry turns half the target angle into a slope.",
+    "check": "At E equal to the midpoint of CD the angle is 60°. As E tends to the point directly below A, it tends to zero.",
+    "diagnostic": {
+      "question": "Which step in finding the probability for the trapezoid needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Locating the angle bisector",
+          "task": "Reflect A and E across the vertical symmetry axis. Determine where the intersection of the two reflected lines must lie."
+        },
+        "starting": {
+          "label": "Finding the trapezoid height",
+          "task": "Drop a perpendicular from A to the longer base. Use the horizontal offset and unit leg to find h."
+        },
+        "recognition": {
+          "label": "Measuring the half-angle",
+          "task": "Measure the horizontal distance from E to the foot below A. Divide that distance by h to obtain the tangent of the half-angle."
+        },
+        "carelessness": {
+          "label": "Losing positions on one side",
+          "task": "Compare E one tenth of a unit to either side of the foot below A. Explain why the half-angle is the same."
+        },
+        "timing": {
+          "label": "Splitting the base into many cases",
+          "task": "Find the one excluded interval around the parallel position and take its complement.",
+          "card": "geometric-probability"
+        },
+        "connect": {
+          "label": "Evaluating the angle threshold",
+          "task": "Use tan(45°−30°) to calculate the half-width h·tan 15°.",
+          "card": "angle-addition"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that the excluded length is 2√3−3 and that you divide the favorable length by the full base length of 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmt-geometry-2": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "Fix one point and aim a ray at another. The angle bound puts every point on one side of the perpendicular through the first point.",
+    "check": "Check both halves of an extremal claim: every triangle from the rectangle works, and every attempted five-point set fails.",
+    "diagnostic": {
+      "question": "Which part of bounding a full set needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Forcing a point onto the hull",
+          "task": "Draw the line through P perpendicular to PQ. Show how a point on the side away from Q makes angle QPR obtuse."
+        },
+        "starting": {
+          "label": "Finding a four-point example",
+          "task": "Draw a rectangle and inspect each choice of three vertices. Locate the right angle in every case."
+        },
+        "recognition": {
+          "label": "Using the polygon angle sum",
+          "task": "Compare the sum of the five hull angles with five right angles. Identify a triple producing the excessive angle.",
+          "card": "polygon-angle-sums"
+        },
+        "carelessness": {
+          "label": "Allowing three collinear points",
+          "task": "Take three distinct collinear points and inspect the angle at the middle point."
+        },
+        "timing": {
+          "label": "Considering every large set size",
+          "task": "Show why ruling out a five-point subset also rules out every set of six or more points."
+        },
+        "connect": {
+          "label": "Connecting the boundary to a vertex",
+          "task": "A boundary point which is not a vertex lies on a hull side. Explain why that would produce a forbidden triple."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test whether your proof handles both a convex pentagon and a point strictly inside the other four."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2022-smt-discrete-4": {
     "practiceCard": "fermats-little-theorem",
     "insight": "The exponent is three times 337. Reduce the 337th power first; the surviving cube has a short binomial expansion.",

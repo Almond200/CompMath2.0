@@ -6339,12 +6339,12 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): equal total times over the two halves."
     ],
     "2020 SMT Algebra, Problem 4": [
-      2000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the roots of x^2 - x + 1 are sixth roots of unity."
+      1750,
+      "2000 to 1750. Recognizing the factor of x³+1 makes the exponent reduction comparable to, but more explicit than, the hidden termwise identity in 2018 AMC 10B #16 (2000). Equating the two remainder coefficients is routine."
     ],
     "2020 SMT Algebra, Problem 5": [
-      2300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the four points straddle the vertex symmetrically; equal spacing fixes k."
+      1950,
+      "2300 to 1950. Inferring the common axis from two equal-level pairs is comparable to the equal-setback deduction in 2018 AMC 10B #17 (2000). The AP fixes the offset ratio immediately, leaving two linear equations in the vertex height and d²."
     ],
     "2020 SMT Algebra, Problem 6": [
       2200,
@@ -23727,12 +23727,12 @@
       "2600 to 2500 on both papers. Like the 2400-rated 2007 AIME I #9, this needs linked structural deductions. Here recognizing the stable sizes is only the start. The proof must also track whether the original mover survives the entire run to the preceding stable size."
     ],
     "2023 PUMaC Division A Combinatorics, Problem 6": [
-      2600,
-      "Express a run-square statistic through same-run pairs, sum their probabilities and solve the remaining divisibility condition. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2450,
+      "2600 to 2450. Converting a run-square statistic to a marked pair in a gap and evaluating the resulting coefficient are linked deductions comparable to 2007 AIME I #9 (2400). Integrality then reduces to one divisibility test."
     ],
     "2023 PUMaC Division A Combinatorics, Problem 7": [
-      3270,
-      "Count spanning trees of overlapping cliques by a five-connector tree and rooted two-component forests, independently checked by Kirchhoff. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2900,
+      "3270 to 2900. The proof must identify the hub tree, count two different local completions, then classify weighted hub trees. Those linked representations add a counting stage beyond the invariant-and-growth route of 2007 AIME I #14 (2800)."
     ],
     "2023 PUMaC Division A Combinatorics, Problem 8": [
       2820,
@@ -23767,8 +23767,8 @@
       "2600 to 2500 on both papers. Like the 2400-rated 2007 AIME I #9, this needs linked structural deductions. Here recognizing the stable sizes is only the start. The proof must also track whether the original mover survives the entire run to the preceding stable size."
     ],
     "2023 PUMaC Division B Combinatorics, Problem 8": [
-      2600,
-      "Express a run-square statistic through same-run pairs, sum their probabilities and solve the remaining divisibility condition. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2450,
+      "2600 to 2450. Converting a run-square statistic to a marked pair in a gap and evaluating the resulting coefficient are linked deductions comparable to 2007 AIME I #9 (2400). Integrality then reduces to one divisibility test."
     ],
     "2023 PUMaC Division A Geometry, Problem 1": [
       1410,
@@ -25283,8 +25283,8 @@
       "Read a trapezoid from a unit triangular lattice and compute its height and two parallel sides. Rescaled 2026-11-20 (owner review of difficulty inflation): BMT estimates matched HMMT February at every position in the paper, though BMT is the easier tournament; every BMT estimate was mapped by one increasing scale, keeping their order, to sit between HMMT November and February."
     ],
     "2019 BMT Geometry, Problem 2": [
-      2030,
-      "Bound a planar nonobtuse point set through its convex hull and exhibit a four-point square attaining the bound. Rescaled 2026-11-20 (owner review of difficulty inflation): BMT estimates matched HMMT February at every position in the paper, though BMT is the easier tournament; every BMT estimate was mapped by one increasing scale, keeping their order, to sit between HMMT November and February."
+      2000,
+      "2030 to 2000. Producing a supporting line is the geometric insight, comparable to discovering equal setbacks in 2018 AMC 10B #17 (2000). The angle-sum contradiction and attaining example then follow directly."
     ],
     "2019 BMT Geometry, Problem 3": [
       1210,
@@ -25303,8 +25303,8 @@
       "Combine an angle-bisector division in a three-four-five triangle with a doubling homothety through a parallelogram. Rescaled 2026-11-20 (owner review of difficulty inflation): BMT estimates matched HMMT February at every position in the paper, though BMT is the easier tournament; every BMT estimate was mapped by one increasing scale, keeping their order, to sit between HMMT November and February."
     ],
     "2019 BMT Geometry, Problem 7": [
-      2290,
-      "Reviewed against the printed paper. Reflect the paired choices, express the half-angle by one horizontal coordinate, and measure the excluded interval."
+      2050,
+      "2290 to 2050. Identifying the bisector by reflection is comparable to deriving equal setbacks in 2018 AMC 10B #17 (2000). The added absolute value accounts for both sides of the parallel position in one length calculation."
     ],
     "2019 BMT Geometry, Problem 8": [
       2460,
