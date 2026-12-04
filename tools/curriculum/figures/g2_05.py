@@ -128,6 +128,80 @@ f.point(I, "I", at=-150)
 f.length(A, T1, "p", side=1, italic=True); f.length(C, T3, "u", side=1, italic=True)
 keep(f)
 
+# 2013 SMT G8: P on arc AC of the equilateral triangle (side 6) with AP*PC = 10; the 120-degree angle at P.
+R = 6 / math.sqrt(3)
+A, B, C = mul(deg(90), R), mul(deg(210), R), mul(deg(330), R)
+lo, hi = -30.0, 30.0
+f_ = lambda t: dist(A, mul(deg(t), R)) * dist(mul(deg(t), R), C) - 10
+for _ in range(200):
+    mid = (lo + hi) / 2
+    if f_(lo) * f_(mid) <= 0: hi = mid
+    else: lo = mid
+P = mul(deg(lo), R)
+assert close(dist(A, P) * dist(P, C), 10, 1e-9) and close(dist(B, P) ** 2, 46, 1e-7) and close(angle_at(P, A, C), 120, 1e-6)
+H = foot(A, P, C)
+assert dot(sub(H, P), sub(C, P)) < 0                      # the foot lies beyond P
+f = Fig("smt13", "Equilateral triangle ABC with a point P on arc AC; the perpendicular from A to line PC has its foot H beyond P",
+        "$P$ is on arc $AC$, so $\\angle APC=120^\\circ$. The perpendicular $AH$ makes a $30$–$60$–$90$ triangle $APH$.",
+        (-4.0, 5.2, -3.9, 4.4), width=380)
+f.circle((0, 0), R); f.seg(A, B); f.seg(B, C); f.seg(C, A); f.seg(A, P); f.seg(P, C); f.seg(B, P, "key")
+f.seg(P, H, "aux"); f.seg(A, H, "aux"); f.right(H, A, P, 9); f.angle(P, A, C, 1, 22, "key")
+f.point(A, "A", at=90); f.point(B, "B", at=210); f.point(C, "C", at=-30); f.point(P, "P", at=0); f.point(H, "H", at=30)
+keep(f)
+
+# The kite AB = AD = 3, CB = CD = 4 at its largest AC*BD: cyclic, AC a diameter, right angles at B and D.
+A, C = (-2.5, 0.0), (2.5, 0.0); B, D = (-0.7, -2.4), (-0.7, 2.4)
+assert close(dist(A, B), 3) and close(dist(C, B), 4) and close(dist((0, 0), B), 2.5)
+assert close(dist(A, C) * dist(B, D), 24)
+f = Fig("kite", "The kite with sides 3, 3, 4, 4 inscribed in a circle, with AC a diameter and right angles at B and D",
+        "The cyclic kite: $AC=5$ is a diameter, the angles at $B$ and $D$ are right angles, and $AC\\cdot BD=24$.",
+        (-3.4, 3.4, -3.2, 3.2), width=320)
+f.circle((0, 0), 2.5, "aux"); f.poly([A, B, C, D]); f.seg(A, B); f.seg(B, C); f.seg(C, D); f.seg(D, A)
+f.seg(A, C); f.seg(B, D, "key"); f.right(B, A, C, 9); f.right(D, C, A, 9)
+f.length(A, B, "3", side=1); f.length(B, C, "4", side=-1); f.length(C, D, "4", side=-1); f.length(D, A, "3", side=1)
+f.point(A, "A", at=180); f.point(B, "B", at=-90); f.point(C, "C", at=0); f.point(D, "D", at=90)
+keep(f)
+
+# Pompeiu: P across BC from A, inside angle BAC, off the circumcircle; ABPC is convex and PA < PB + PC.
+R = 3.0
+A, B, C = mul(deg(90), R), mul(deg(210), R), mul(deg(330), R)
+P = (0.6, -2.2)
+assert side(B, C, P) * side(B, C, A) < 0 and side(A, B, P) * side(A, B, C) > 0 and side(A, C, P) * side(A, C, B) > 0
+assert dist((0, 0), P) < R and dist(P, A) < dist(P, B) + dist(P, C)
+f = Fig("pompeiu", "Equilateral triangle ABC with its circumcircle and a point P across BC from A, joined to A, B and C",
+        "$ABPC$ is a convex quadrilateral with diagonals $AP$ and $BC$. Ptolemy's inequality gives $PA\\le PB+PC$, with equality only on the arc $BC$.",
+        (-3.6, 3.6, -3.6, 3.6), width=340)
+f.circle((0, 0), R, "aux"); f.seg(A, B); f.seg(B, C); f.seg(C, A); f.seg(P, B); f.seg(P, C); f.seg(A, P, "key")
+f.point(A, "A", at=90); f.point(B, "B", at=210); f.point(C, "C", at=-30); f.point(P, "P", at=-90)
+keep(f)
+
+# The regular pentagon: quadrilateral ABCD has three sides 1 and the other side and both diagonals x.
+R = 2.0
+V = [mul(deg(90 + 72 * k), R) for k in range(5)]
+A, B, C, D, E = V[0], V[1], V[2], V[3], V[4]
+phi = (1 + math.sqrt(5)) / 2
+assert close(dist(A, C) / dist(A, B), phi) and close(dist(A, D), dist(B, D)) and close(dist(A, D), dist(A, C))
+f = Fig("pentagon", "A regular pentagon ABCDE with the cyclic quadrilateral ABCD shaded and its diagonals AC and BD drawn",
+        "In $ABCD$ the sides $AB$, $BC$, $CD$ are sides of the pentagon, and $AD$, $AC$, $BD$ are diagonals.",
+        (-2.7, 2.7, -2.4, 2.7), width=320)
+f.circle((0, 0), R, "aux"); f.poly([A, B, C, D])
+for i in range(5): f.seg(V[i], V[(i + 1) % 5])
+f.seg(A, D, "key"); f.seg(A, C, "key2"); f.seg(B, D, "key2")
+f.length(A, B, "1", side=1); f.length(B, C, "1", side=1); f.length(C, D, "1", side=1)
+f.point(A, "A", at=90); f.point(B, "B", at=162); f.point(C, "C", at=234); f.point(D, "D", at=306); f.point(E, "E", at=18)
+keep(f)
+
+# 2005 Lehigh 31: CA = 6, CB = 5, AD = 1, DB = 3; the cevian CD.
+A, B = (0.0, 0.0), (4.0, 0.0); cx = (36 - 25 + 16) / 8; C = (cx, math.sqrt(36 - cx * cx)); D = (1.0, 0.0)
+assert close(dist(C, A), 6) and close(dist(C, B), 5) and close(dist(C, D), 5.5)
+f = Fig("lehigh05", "Triangle ABC with CA = 6, CB = 5 and the cevian CD to side AB, with AD = 1 and DB = 3",
+        "The cevian $CD$ and the four known lengths: exactly the data of Stewart's theorem.",
+        (-0.8, 5.0, -0.9, 5.6), width=320)
+f.seg(A, B); f.seg(B, C); f.seg(C, A); f.seg(C, D, "key")
+f.length(C, A, "6", side=1); f.length(B, C, "5", side=1); f.length(A, D, "1", side=-1); f.length(D, B, "3", side=-1)
+f.point(A, "A", at=200); f.point(B, "B", at=-20); f.point(C, "C", at=90); f.point(D, "D", at=-90)
+keep(f)
+
 js = ("// Generated by tools/curriculum/figures/g2_05.py from exact coordinates; do not edit by hand.\n"
       "window.MATH_CURRICULUM_FIGURES = window.MATH_CURRICULUM_FIGURES || {};\n"
       f"window.MATH_CURRICULUM_FIGURES[\"{KEY}\"] = {json.dumps(FIGS, ensure_ascii=False, indent=1)};\n")

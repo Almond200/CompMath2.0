@@ -72,6 +72,8 @@ sols = [kk for kk in sp.solve(k * k - 4, k) if sp.Matrix([[kk, 2, 3], [2, kk, 3]
 
 # ---- G2.6.2 ----
 V["c-dist"] = pl_dist((1, 2), 3, 4, -1); assert V["c-dist"] == 2
+# c-origin: the altitude to the hypotenuse of the 3-4-5 intercept triangle equals the formula
+V["c-origin"] = R(4 * 3, 5); assert pl_dist((0, 0), 3, 4, -12) == V["c-origin"]
 cs = sp.solve(sp.Abs(24 - 4 * c) / 5 - 4, c); assert set(cs) == {1, 11}; V["ex-ahsme63"] = "A"; LETTER["1963-ahsme-33"] = ("A", 1)
 V["p-area"] = sp.Rational(1, 2) * dist((0, 0), (4, 1)) * pl_dist((1, 3), 1, -4, 0); assert V["p-area"] == R(11, 2)
 assert sp.Rational(1, 2) * abs(4 * 3 - 1 * 1) == R(11, 2)
@@ -99,6 +101,8 @@ cen, rr = circle_through((1, 0), (0, 1), (-1, -1)); V["r-umd15"] = "A"; LETTER["
 
 # ---- G2.6.5 ----
 S = lambda p, D, E, F: p[0] ** 2 + p[1] ** 2 + D * p[0] + E * p[1] + F
+xs = sp.solve(x ** 2 + 1 - 25, x); V["c-secants"] = sp.expand(abs(7 - xs[0]) * abs(7 - xs[1]))
+assert V["c-secants"] == 25 == 7 ** 2 + 1 ** 2 - 25
 assert (4 - 1) ** 2 + (5 - 1) ** 2 - 25 == 0; V["c-classify"] = "B"
 assert S((10, 9), -4, -6, -12) == 75 and dist((10, 9), (2, 3)) ** 2 - 25 == 75
 V["p-power"] = S((7, 1), -2, -4, -20); assert V["p-power"] == 12
@@ -145,6 +149,8 @@ for cx_ in (0, 3, 10): Cpt = (cx_, 7 - cx_); assert sp.Abs(sp.Matrix([[3, 0, 1],
 # ---- G2.6.8 ----
 locus = sp.expand(x ** 2 + y ** 2 - 4 * ((x - 3) ** 2 + y ** 2)); assert sp.expand(-locus / 3) == sp.expand((x - 4) ** 2 + y ** 2 - 4)
 V["c-locus"] = 3; assert sp.expand((x + 2) ** 2 + y ** 2 + (x - 2) ** 2 + y ** 2 - 26) == sp.expand(2 * (x ** 2 + y ** 2 - 9))
+xs = sp.solve(x ** 2 + (x - 2) ** 2 - 16, x); V["c-mid"] = sp.simplify(sum(xs) / 2); assert V["c-mid"] == 1
+assert sp.simplify((V["c-mid"] - 1) ** 2 + (V["c-mid"] - 2) ** 2 - 1) == 0   # (1, -1) on the circle with diameter CP
 V["p-ahsme75"] = "E"; LETTER["1975-ahsme-11"] = ("E", 0)
 u, v = sp.symbols("u v", real=True); mid = sp.expand(((2 * x - 6) ** 2 + (2 * y) ** 2 - 16) / 4)
 assert mid == sp.expand((x - 3) ** 2 + y ** 2 - 4); V["p-midlocus"] = 4 * sp.pi

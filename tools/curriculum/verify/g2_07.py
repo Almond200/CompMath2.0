@@ -172,6 +172,8 @@ assert close(circR2(2, 3, 3), 81 / 32); V["p-amc07"] = "C"; LETTER["2007-amc-10b
 assert close(2 * math.sqrt(circR2(25, 39, 40)), 125 / 3); V["p-ahsme59"] = "B"; LETTER["1959-ahsme-43"] = ("B", R(125, 3))
 
 # ---- G2.7.5: the law of cosines ----
+H_ = (5 * math.cos(math.radians(60)), 0.0); C_ = (H_[0], 5 * math.sin(math.radians(60)))   # c-drop: AH, CH, then HB
+V["c-drop"] = 7; assert close(math.hypot(8 - H_[0], C_[1]), 7) and R(121, 4) + R(75, 4) == 49
 V["c-loc"] = S(39); assert close(fd((5, 0), (7 * math.cos(math.radians(60)), 7 * math.sin(math.radians(60)))), math.sqrt(39))
 V["c-obtuse"] = "B"    # 7^2 = 49 > 4^2 + 5^2 = 41: the angle opposite 7 is obtuse
 A_, B_, C_ = tri_xy(7, 4, 5); assert fang(A_, B_, C_) > 90

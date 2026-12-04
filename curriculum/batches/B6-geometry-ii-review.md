@@ -132,8 +132,8 @@ Questions for the owner:
 
 | Chapter | Written | Depth review (§13) | Notes for Stage C |
 |---|---|---|---|
-| G2.1 | Batch 3 | Revised 2026-11-29 | 7 Examples without any figure |
-| G2.2 | Prototype, approved | Before §13 | Frozen except defects (decision 5) |
+| G2.1 | Batch 3 | Revised 2026-11-29 | **Chapter pass done 2026-12-04** (packet §7) |
+| G2.2 | Prototype, approved | Before §13 | Frozen except defects (decision 5); defect pass done 2026-12-04 |
 | G2.3–G2.6 | Batch 1 | **Before §13** | The closest reading: motivation, intermediate steps, repetitive solution templates |
 | G2.7, G2.8 | Batch 3 | Revised 2026-11-29 | G2.7 has 12 Examples without any figure |
 | G2.9–G2.14 | Batches 4–5 | Written to §13 | Check continuity and the two new audits |
@@ -144,13 +144,13 @@ These have no figure of their own, no figure placed next to them, and no diagram
 
 | Chapter | Examples | Without any figure |
 |---|---:|---|
-| G2.1 | 10 | ex-hex4, ex-hmmt23, ex-hmmt23f, ex-ahsme62, ex-amc01, ex-pentagram, ex-lines |
+| G2.1 | 10 | **Done 2026-12-04**: six figures drawn (hex4, arc, hmmt23f, dodec-circle, pentagram, lines); ex-amc01 cites `octagon`; ex-ahsme99 has its own figure |
 | G2.2 | 8 | ex-not-enough |
-| G2.3 | 6 | ex-hmmt17, ex-amc22, ex-amc19 |
-| G2.4 | 6 | ex-vertex, ex-mbmt22, ex-tangent-test |
-| G2.5 | 6 | ex-smt13, ex-kite, ex-pompeiu, ex-pentagon, ex-lehigh05 |
-| G2.6 | 12 | ex-amc17, ex-ahsme63, ex-amc26, ex-power, ex-umd13, ex-chord, ex-amc17b, ex-ahsme96, ex-amc02 |
-| G2.7 | 14 | ex-ahsme67, ex-smt22, ex-shared, ex-lehigh19, ex-lehigh09, ex-mbmt18, ex-heron, ex-amc24, ex-amc11, ex-altitudes, ex-pumac09, ex-range |
+| G2.3 | 6 | **Done 2026-12-04**: figures hmmt17, amc22, amc19 |
+| G2.4 | 6 | **Done 2026-12-04**: figures vertex, mbmt22, tangent-test |
+| G2.5 | 6 | ex-smt13, ex-kite, ex-pompeiu, ex-pentagon, ex-lehigh05 (done 2026-12-04) |
+| G2.6 | 12 | ex-amc17, ex-ahsme63, ex-amc26, ex-power, ex-umd13, ex-chord, ex-amc17b, ex-ahsme96, ex-amc02 (done 2026-12-04 except ex-amc17, solved from the coefficients) |
+| G2.7 | 14 | ex-ahsme67, ex-smt22, ex-shared, ex-lehigh19, ex-lehigh09, ex-mbmt18, ex-heron, ex-amc24, ex-amc11, ex-altitudes, ex-pumac09, ex-range (done 2026-12-04 except ex-lehigh09 and ex-range, each an equation in a side) |
 | G2.8 | 13 | ex-amc12, ex-aime09, ex-menelaus, ex-aime11, ex-amc02, ex-hmmt19, ex-bmt20 |
 | G2.9 | 14 | **Done 2026-11-29**: nine figures drawn; ex-ahsme71 cites `tangency`; ex-complete is a computation |
 | G2.10 | 13 | **Done 2026-11-29**: seven figures drawn; ex-intercept cites `envelope`; ex-smt13 is one-dimensional |
@@ -165,7 +165,7 @@ These have no figure of their own, no figure placed next to them, and no diagram
 |---|---|
 | A Hints | **Done** (2026-11-29): renderer, lint (placement, count, answer leak) and browser test; first hints written for the hardest problems of G2.13 and G2.14 (9 each). The other chapters get theirs in Stage C. |
 | B Supporting material | Proposal written (Section 5); waiting for the owner |
-| C Chapter pass | Started with the diagrams the owner pointed to: G2.9 to G2.12 gained 28 Example figures (2026-11-29), so every Example in them now has, cites or does not need one. The full checklist still runs G2.1→G2.14. |
+| C Chapter pass | Started with the diagrams the owner pointed to: G2.9 to G2.12 gained 28 Example figures (2026-11-29), so every Example in them now has, cites or does not need one. The full checklist runs G2.1→G2.14: **G2.1 done** (2026-12-04; packet G2.1 §7). **G2.2 defect pass done** (2026-12-04; packet G2.2 §12: two cross-references linked, no mathematical defect; its diagram and hints wait on decision 5). **G2.3 done** (2026-12-04; packet G2.3 §8). **G2.4 done** (2026-12-04; packet G2.4 §8). **G2.5 done** (2026-12-04; packet G2.5 §8). **G2.6 done** (2026-12-04; packet G2.6 §8). **G2.7 done** (2026-12-04; packet G2.7 §8). Next: G2.8. |
 | D Volume pass | Not started |
 | E Technical review | Not started |
 | F Supporting material | Waits for B |

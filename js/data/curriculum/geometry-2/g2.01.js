@@ -25,6 +25,8 @@ That is the theme of this chapter. A regular polygon has so much symmetry that a
     "G2.1.1": {
       body: String.raw`A polygon is __regular__ if all its sides are equal and all its angles are equal. Neither condition alone is enough: a rhombus has equal sides and a rectangle has equal angles, and neither need be a square.
 
+For a square the center is plain: the diagonals cross at a point equally far from all four vertices. For a regular heptagon no such pair of diagonals exists, and it is not obvious that any point is equally far from all seven vertices. The angle bisectors find one.
+
 :::theorem thm-center | The center of a regular polygon | center, circumradius and apothem
 Every regular polygon has a __center__ $O$ that is equally far from all its vertices and equally far from all its sides. The common distance $R$ to the vertices is the __circumradius__ and the common distance $a$ to the sides is the __apothem__. If the polygon has $n$ sides of length $s$ and perimeter $P=ns$, then
 $$\text{Area}=\tfrac12Pa\qquad\text{and}\qquad R^2=a^2+\left(\tfrac s2\right)^2.$$
@@ -44,9 +46,7 @@ So every regular polygon is inscribed in a circle of radius $R$ and circumscribe
 
 {{item:p-utah11}}
 
-{{item:p-amc09}}
-
-{{item:p-columbus12}}`
+{{item:p-amc09}}`
     },
     "G2.1.2": {
       body: String.raw`Three kinds of angle belong to a regular $n$-gon: the interior angle at a vertex, the exterior angle (the turn made at each vertex when walking around the boundary) and the central angle $\angle A_iOA_{i+1}$.
@@ -84,7 +84,7 @@ The central angles are $60^\circ$ and the triangles $OA_iA_{i+1}$ are isosceles,
 
 {{fig:hexagon}}
 
-__The triangular grid.__ The six triangles can be subdivided further: lines parallel to the sides through the center and the midpoints cut the hexagon into $24$ small equilateral triangles. Most hexagon area questions are answered by counting these, or larger ones, as in {{ref:fig:hexagon}}.
+__The triangular grid.__ The six triangles can be subdivided further: lines parallel to the sides through the center and the midpoints cut the hexagon into $24$ small equilateral triangles. Most hexagon area questions are answered by counting these, or the six larger ones of {{ref:fig:hexagon}}.
 
 {{item:ex-hmmt23f}}
 
@@ -128,7 +128,13 @@ The theorem is most useful when a figure is built by extending the sides of a tr
 {{item:p-reverse}}`
     },
     "G2.1.5": {
-      body: String.raw`The regular dodecagon has central angles of $30^\circ$ and interior angles of $150^\circ$. Two decompositions make it easy.
+      body: String.raw`The regular dodecagon has central angles of $30^\circ$ and interior angles of $150^\circ$. Its area can be found from two different pictures: from the center, as twelve thin triangles, or from a hexagon, by building outward. The first suits a dodecagon given by its circle.
+
+{{item:ex-ahsme62}}
+
+The second picture starts from a regular hexagon of side $s$ with a square of side $s$ drawn outward on each of its sides. At each vertex of the hexagon, two neighbouring squares leave a gap.
+
+{{item:c-dodec}}
 
 :::theorem thm-dodec | The regular dodecagon | two decompositions
 (a) A regular dodecagon of side $s$ is the union of a regular hexagon of side $s$, six squares of side $s$ on the hexagon's sides, and six equilateral triangles of side $s$ in the gaps; its area is $(6+3\sqrt3)s^2$.
@@ -137,17 +143,16 @@ The theorem is most useful when a figure is built by extending the sides of a tr
 
 (a) Build the figure outward. At each vertex of the hexagon the angles are $120^\circ$ (hexagon), $90^\circ$ and $90^\circ$ (two squares), leaving a gap of $60^\circ$ between two segments of length $s$: an equilateral triangle fits it exactly. The outline then has twelve sides of length $s$ and, at each outer vertex, an angle $90^\circ+60^\circ=150^\circ$, so it is a regular dodecagon. Its area is $\frac{3\sqrt3}2s^2+6s^2+6\cdot\frac{\sqrt3}4s^2=(6+3\sqrt3)s^2$ ({{ref:fig:dodecagon}}).
 
-(b) The twelve central triangles have two sides $r$ and an angle of $30^\circ$ between them. With one of these sides as base, the height is the side opposite $30^\circ$ in a $30^\circ$–$60^\circ$–$90^\circ$ triangle with hypotenuse $r$, that is, $\frac r2$. So each has area $\frac12\cdot r\cdot\frac r2=\frac{r^2}4$, and twelve of them make $3r^2$.
+(b) This is the computation of {{ref:ex-ahsme62}}: each of the twelve central triangles has area $\frac12\cdot r\cdot\frac r2=\frac{r^2}4$.
 
 {{fig:dodecagon}}
 
-The two answers agree: (b) with (a) says $s^2=\frac{3r^2}{6+3\sqrt3}=(2-\sqrt3)r^2$, which is the square of the side of a regular dodecagon inscribed in a circle of radius $r$.
-
-{{item:c-dodec}}
-
-{{item:ex-ahsme62}}
+Together the two parts give a length. A regular dodecagon of side $s$ inscribed in a circle of radius $r$ has both areas, so $(6+3\sqrt3)s^2=3r^2$, and its side satisfies
+$$s^2=\frac{3r^2}{6+3\sqrt3}=(2-\sqrt3)r^2.$$
 
 ### Practice
+
+{{item:p-columbus12}}
 
 {{item:p-pumac15}}
 
@@ -164,7 +169,7 @@ Each removed corner has hypotenuse $s$ (a side of the octagon) and angles $45^\c
 
 {{fig:octagon}}
 
-The same picture gives the octagon's other lengths: the distance between opposite sides is $(1+\sqrt2)s$, and a "middle" diagonal joining vertices three apart, such as $AD$, has the same length as that distance, since it is a side of the inscribed rectangle.
+The same picture gives the octagon's other lengths. The distance between opposite sides is $(1+\sqrt2)s$, the side of the square. A "middle" diagonal joining vertices three apart, such as $BE$, has the same length: $BE$ is perpendicular to the opposite sides $AB$ and $EF$, so it runs straight across the square.
 
 {{item:ex-amc01}}
 
@@ -225,9 +230,9 @@ So an equiangular hexagon is pinned down by four of its sides, and its area is $
 
 {{item:p-lehigh24}}
 
-{{item:p-amc13}}
+{{item:p-smt18}}
 
-{{item:p-smt18}}`
+{{item:p-amc13}}`
     },
     "G2.1.8": {
       body: String.raw`Polygons are drawn with lines, and lines create points and regions. Counting them is a geometry question with a counting answer, and the structure that makes it easy is "add one line at a time".
@@ -235,12 +240,14 @@ So an equiangular hexagon is pinned down by four of its sides, and its area is $
 Start with four lines in general position: no two parallel, no three through one point. Every pair meets, so there are $\binom42=6$ intersection points. Now move one line so that three of the lines pass through a single point. The number of __pairs__ of lines that meet is still $6$, but three of those pairs now meet at the same point, so there are only $4$ distinct points. A point where $k$ lines meet accounts for $\binom k2$ pairs.
 
 :::theorem thm-regions | Lines and regions | the insertion rule
-When a new line is added to an arrangement of lines and meets the existing lines in exactly $t$ distinct points, it is cut into $t+1$ pieces, and each piece splits one region into two: the number of regions grows by $t+1$. Hence $n$ lines in general position divide the plane into $1+n+\binom n2$ regions, of which $\binom{n-1}2$ are bounded.
+When a new line is added to an arrangement of lines and meets the existing lines in exactly $t$ distinct points, it is cut into $t+1$ pieces, and each piece splits one region into two: the number of regions grows by $t+1$. Hence $n$ lines in general position divide the plane into $1+n+\binom n2$ regions, of which $\binom{n-1}2$ are bounded, and no $n$ lines make more regions or more bounded regions.
 :::
 
-The $t$ points cut the new line into $t-1$ segments and two rays, $t+1$ pieces in all, and each piece runs through one old region and divides it. In general position the $k$-th line meets the previous $k-1$ lines in $k-1$ distinct points and adds $k$ regions, so the total is $1+(1+2+\dots+n)=1+n+\binom n2$. Each line's two end rays bound unbounded regions, and the $2n$ unbounded regions are exactly those met by an end ray, so $1+n+\binom n2-2n=\binom{n-1}2$ regions are bounded.
+The $t$ points cut the new line into $t+1$ pieces: $t-1$ segments and two rays if $t\ge1$, or the whole line if $t=0$. A piece contains no crossing point inside it, so it runs through a single old region and divides it in two. In general position the $k$-th line meets the previous $k-1$ lines in $k-1$ distinct points and adds $k$ regions, so the total is $1+(1+2+\dots+n)=1+n+\binom n2$. In any arrangement $t\le k-1$, so the $k$-th line adds at most $k$ regions and the total is never larger.
 
-The rule counts __distinct__ crossing points. Concurrency or parallel lines lower $t$, and the rule still applies; the closed formula does not.
+For the bounded regions, follow each piece of the new line. A ray, or the whole line, runs off to infinity, so both parts of the region it divides are unbounded: it adds no bounded region. A segment runs between two points of its region's boundary. If the region is bounded, both parts are, a gain of one bounded region. If it is unbounded and no two lines are parallel, its boundary is a chain of segments ending in two rays; the segment cuts off the part enclosed by the stretch of chain between its ends, which is bounded, while the rays stay with the other part: again a gain of exactly one. So the $k$-th line in general position adds $k-2$ bounded regions ($k\ge2$), and the total is $0+1+\dots+(n-2)=\binom{n-1}2$. In any arrangement a segment gains at most one bounded region and the $k$-th line has at most $k-2$ segments, so the total is never larger.
+
+The rule counts __distinct__ crossing points. Concurrency or parallel lines lower $t$, and the rule still applies; the closed formulas do not.
 
 {{item:ex-lines}}
 
@@ -292,17 +299,19 @@ Short reference versions: [[regular-polygon-area]], [[polygon-angle-sums]], [[re
       kind: "example",
       title: "Two areas of one hexagon",
       problem: String.raw`A regular hexagon has side $4$. Find its circumradius, its apothem and its area.`,
-      solution: String.raw`__The central triangles.__ The central angles are $60^\circ$, so the six central triangles are equilateral with side $4$. So $R=4$.
+      solution: String.raw`__The central triangles.__ The central angles are $60^\circ$, so the six central triangles are equilateral with side $4$ ({{ref:fig:hex4}}). So $R=4$.
 
 __The apothem.__ It is the height of one of these triangles: $a=\frac{\sqrt3}2\cdot4=2\sqrt3$. Check with {{ref:thm-center}}: $a^2+\left(\frac s2\right)^2=12+4=16=R^2$.
 
-__The area, two ways.__ By $\frac12Pa$: $\frac12\cdot24\cdot2\sqrt3=24\sqrt3$. By six equilateral triangles: $6\cdot\frac{\sqrt3}4\cdot16=24\sqrt3$. The first formula works for every regular polygon; the second is special to the hexagon and is usually quicker.`
+__The area, two ways.__ By $\frac12Pa$: $\frac12\cdot24\cdot2\sqrt3=24\sqrt3$. By six equilateral triangles: $6\cdot\frac{\sqrt3}4\cdot16=24\sqrt3$. The first formula works for every regular polygon; the second is special to the hexagon and is usually quicker.
+
+{{fig:hex4}}`
     },
     "c-apothem": {
       kind: "checkpoint",
-      q: String.raw`A regular polygon has side $10$ and circumradius $13$. What is its apothem?`,
-      answer: "12",
-      solution: String.raw`$a^2=R^2-\left(\frac s2\right)^2=169-25=144$, so $a=12$ ({{ref:thm-center}}). The number of sides is not needed.`
+      q: String.raw`A regular octagon has side $2$ and apothem $1+\sqrt2$. What is $R^2$, the square of its circumradius?`,
+      answer: "4+2sqrt(2)",
+      solution: String.raw`$R^2=a^2+\left(\frac s2\right)^2=(1+\sqrt2)^2+1=4+2\sqrt2$ ({{ref:thm-center}}). The relation uses only the side and the apothem: the number of sides never enters.`
     },
     "p-utah11": {
       kind: "practice", slug: "2011-utah-state-math-contest-junior-15",
@@ -317,14 +326,18 @@ __The area, two ways.__ By $\frac12Pa$: $\frac12\cdot24\cdot2\sqrt3=24\sqrt3$. B
     "p-columbus12": {
       kind: "practice", slug: "2012-columbus-state-tournament-26",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Put the center at the origin and two adjacent vertices at $(1,0)$ and $(\cos\theta,\sin\theta)$, where $\theta=\frac{360^\circ}n$. The side squared is $(1-\cos\theta)^2+\sin^2\theta=2-2\cos\theta$. Setting this equal to $2-\sqrt3$ gives $\cos\theta=\frac{\sqrt3}2$, $\theta=30^\circ$, so $n=12$, choice (e).`
+      solution: String.raw`The side of a regular dodecagon inscribed in a circle of radius $r$ satisfies $s^2=(2-\sqrt3)r^2$ (the comparison after {{ref:thm-dodec}}). With $r=1$ that is exactly the given side, so $n=12$ works. Directly: a central triangle has sides $1$, $1$ and a $30^\circ$ angle; the height from one end of the base to the other radius is $\frac12$ and its foot is $\frac{\sqrt3}2$ from the center, so $s^2=\left(\frac12\right)^2+\left(1-\frac{\sqrt3}2\right)^2=2-\sqrt3$.
+
+No other choice works: a chord of the unit circle grows with its central angle, so a polygon with more sides has a shorter side and one with fewer sides a longer one. Choice (e).`
     },
     "ex-hmmt23": {
       kind: "example", slug: "2023-hmmt-november-general-2",
       title: "Counting sides instead of chasing angles",
       solution: String.raw`An angle between three vertices of a regular polygon: use the circumcircle ({{ref:thm-angles}}).
 
-__The arc.__ The angle $\angle P_1P_7P_8$ is inscribed and stands on the arc from $P_8$ to $P_1$ that does not contain $P_7$. That arc runs $P_8,P_9,\dots,P_n,P_1$ and contains $n-7$ sides. So $\angle P_1P_7P_8=\frac{(n-7)\cdot180^\circ}n$.
+__The arc.__ The angle $\angle P_1P_7P_8$ is inscribed and stands on the arc from $P_8$ to $P_1$ that does not contain $P_7$ ({{ref:fig:arc}}). That arc runs $P_8,P_9,\dots,P_n,P_1$ and contains $n-7$ sides. So $\angle P_1P_7P_8=\frac{(n-7)\cdot180^\circ}n$.
+
+{{fig:arc}}
 
 __Solve.__ $\frac{(n-7)180}n=178$ gives $180n-1260=178n$, so $n=630$.
 
@@ -339,7 +352,7 @@ __A check.__ The angle is close to $180^\circ$ because $P_1,P_7,P_8$ are almost 
     "p-amc26": {
       kind: "practice", slug: "2026-amc-10a-4",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Think in exterior angles, which always sum to $360^\circ$. The $150^\circ$ angles turn by $+30^\circ$ and the $190^\circ$ angles (reflex) by $-10^\circ$. With $m$ of each, $30m-10m=360$, so $m=18$ and the polygon has $36$ sides, choice (A).`
+      solution: String.raw`Think in turns. Walking once around the boundary of any polygon whose sides do not cross, the turns made at the vertices add up to $360^\circ$, provided a turn the other way counts as negative. At a $150^\circ$ angle the walk turns by $+30^\circ$, and at a reflex $190^\circ$ angle by $-10^\circ$. With $m$ of each, $30m-10m=360$, so $m=18$ and the polygon has $36$ sides, choice (A).`
     },
     "p-umd19": {
       kind: "practice", slug: "2019-umd-hsmc-part-i-7",
@@ -349,14 +362,16 @@ __A check.__ The angle is close to $180^\circ$ because $P_1,P_7,P_8$ are almost 
     "p-ahsme93": {
       kind: "practice", slug: "1993-ahsme-15",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`As in the previous problem, $n$ must divide $360=2^3\cdot3^2\cdot5$, which has $4\cdot3\cdot2=24$ divisors. Excluding $n=1$ and $n=2$, which are not polygons, leaves $22$, choice (D).`
+      solution: String.raw`As in {{ref:p-umd19}}, $n$ must divide $360=2^3\cdot3^2\cdot5$, which has $4\cdot3\cdot2=24$ divisors. Excluding $n=1$ and $n=2$, which are not polygons, leaves $22$, choice (D).`
     },
     "ex-hmmt23f": {
       kind: "example", slug: "2023-hmmt-february-geometry-1",
       title: "Two areas fix the hexagon",
       solution: String.raw`__The structure.__ $BC$ and $AD$ are parallel: $AD$ is a long diagonal, and the hexagon is symmetric about it. Their distance is half the distance between the opposite sides $BC$ and $EF$, that is, the apothem $\frac{\sqrt3}2s$.
 
-__Heights add.__ For $P$ inside $ABCD$, its distances $h_1$ to $BC$ and $h_2$ to $AD$ add up to that distance: $h_1+h_2=\frac{\sqrt3}2s$.
+__Heights add.__ For $P$ inside $ABCD$, its distances $h_1$ to $BC$ and $h_2$ to $AD$ add up to that distance: $h_1+h_2=\frac{\sqrt3}2s$ ({{ref:fig:hmmt23f}}).
+
+{{fig:hmmt23f}}
 
 __Use the areas.__ $[PBC]=\frac12s\,h_1=20$ and $[PAD]=\frac12(2s)h_2=s\,h_2=23$, since $AD=2s$. So $s h_1=40$ and $s h_2=23$, and adding, $s\cdot\frac{\sqrt3}2s=63$, that is, $\sqrt3\,s^2=126$.
 
@@ -410,7 +425,7 @@ __Total.__ $[DEF]=1+6+3+8=18$. The figure is not drawn to scale, and nothing in 
     "p-ahsme59": {
       kind: "practice", slug: "1959-ahsme-10",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Triangles $AED$ and $ABC$ share the angle at $A$ (or its supplement, depending on the side of the prolongation). Equal areas means $AD\cdot AE=AB\cdot AC$ ({{ref:thm-shared}}): $1.2\cdot AE=3.6\cdot3.6$, so $AE=10.8$, choice (D).`
+      solution: String.raw`$E$ is on ray $AC$ beyond $C$, so triangles $AED$ and $ABC$ share the angle at $A$. Equal areas means $AD\cdot AE=AB\cdot AC$ ({{ref:thm-shared}}): $1.2\cdot AE=3.6\cdot3.6$, so $AE=10.8$, choice (D).`
     },
     "p-reverse": {
       kind: "practice",
@@ -420,16 +435,18 @@ __Total.__ $[DEF]=1+6+3+8=18$. The figure is not drawn to scale, and nothing in 
     },
     "c-dodec": {
       kind: "checkpoint",
-      q: String.raw`In the decomposition of a regular dodecagon into a central hexagon, squares and equilateral triangles ({{ref:thm-dodec}}), how many squares are there?`,
-      answer: "6",
-      solution: String.raw`One on each side of the hexagon: $6$ squares, with $6$ triangles in the gaps.`
+      q: String.raw`At a vertex of the hexagon, the hexagon's angle and the right angles of the two squares meeting there leave a gap. How many degrees is it?`,
+      answer: "60",
+      solution: String.raw`$360^\circ-120^\circ-90^\circ-90^\circ=60^\circ$. The gap lies between two sides of length $s$, one from each square, so an equilateral triangle of side $s$ fills it exactly.`
     },
     "ex-ahsme62": {
       kind: "example", slug: "1962-ahsme-18",
       title: "The dodecagon's area from its circle",
-      solution: String.raw`__Twelve central triangles.__ Each has two sides $r$ and a $30^\circ$ angle between them. Its height to one of those sides is $\frac r2$, the side opposite $30^\circ$ in a right triangle with hypotenuse $r$.
+      solution: String.raw`__Cut from the center.__ The only datum is the circle's radius, so cut the dodecagon from its center into twelve congruent central triangles ({{ref:thm-center}}). Each has two sides $r$ and a $30^\circ$ angle between them. With one of those sides as base, the height is $\frac r2$: it is the side opposite $30^\circ$ in a $30^\circ$–$60^\circ$–$90^\circ$ triangle with hypotenuse $r$ ({{ref:fig:dodec-circle}}).
 
 __The area.__ $12\cdot\frac12\cdot r\cdot\frac r2=3r^2$, choice (A).
+
+{{fig:dodec-circle}}
 
 __Why it is worth remembering.__ The dodecagon fills $\frac3\pi\approx95\%$ of its circle, and the answer is rational in $r^2$: contests use this to make trimming and shaded-region problems exact.`
     },
@@ -440,6 +457,9 @@ __Why it is worth remembering.__ The dodecagon fills $\frac3\pi\approx95\%$ of i
     },
     "p-smt23g": {
       kind: "practice", slug: "2023-smt-geometry-1",
+      hints: [
+        String.raw`How far from the center are the apexes $B_1$ and $C_1$, measured along the perpendicular bisector of $A_1A_2$?`
+      ],
       answer: "4+2sqrt(3)", prompt: "Enter the ratio.",
       solution: String.raw`__Both dodecagons are regular.__ By symmetry, the twelve outer apexes $B_i$ are all at the same distance from the center, and so are the inner apexes $C_i$; so the ratio of areas is the square of the ratio of these distances.
 
@@ -452,7 +472,7 @@ __The ratio.__ $(1+\sqrt3)^2=4+2\sqrt3$.`
     "ex-amc01": {
       kind: "example", slug: "2001-amc-10-20",
       title: "Cutting corners from a square",
-      solution: String.raw`__The pieces.__ Let the octagon's side be $s$. Each cut-off corner is an isosceles right triangle with hypotenuse $s$, so its legs are $\frac s{\sqrt2}$ ({{ref:thm-oct}}).
+      solution: String.raw`__The pieces.__ This is {{ref:fig:octagon}} read backward: the square is given and the octagon's side $s$ is unknown. Each cut-off corner is an isosceles right triangle with hypotenuse $s$, so its legs are $\frac s{\sqrt2}$ ({{ref:thm-oct}}).
 
 __Along one side of the square.__ $\frac s{\sqrt2}+s+\frac s{\sqrt2}=s(1+\sqrt2)=2000$.
 
@@ -488,14 +508,15 @@ $s=\frac{2000}{1+\sqrt2}=2000(\sqrt2-1)$, choice (B), after rationalizing.`
 
 The middle piece is what is left: $PQ=\varphi-\frac2\varphi=\varphi-2(\varphi-1)=2-\varphi$. That looks unfamiliar until it is written as a power: $\frac1{\varphi^2}=\frac{\varphi-1}\varphi=1-\frac1\varphi=1-(\varphi-1)=2-\varphi$. So the pieces are $\frac1\varphi$, $\frac1{\varphi^2}$, $\frac1\varphi$, and as a check $\frac2\varphi+\frac1{\varphi^2}=\frac{2\varphi+1}{\varphi^2}=\frac{\varphi^3}{\varphi^2}=\varphi$.
 
-The middle piece $PQ$ is a side of the small pentagon inside the pentagram, so the small pentagon is the big one scaled by $\frac1{\varphi^2}$.`
+The middle piece $PQ$ is a side of the small pentagon inside the pentagram, so the small pentagon is the big one scaled by $\frac1{\varphi^2}$ ({{ref:fig:pentagram}}).
+
+{{fig:pentagram}}`
     },
     "c-golden": {
       kind: "checkpoint",
-      q: String.raw`In a regular pentagon, what is the ratio of a diagonal to a side?`,
-      choices: ["$\\dfrac{1+\\sqrt5}2$", "$\\sqrt2$", "$\\dfrac{\\sqrt5}2$", "$\\dfrac32$"],
-      answer: "A",
-      solution: String.raw`The golden ratio $\varphi=\frac{1+\sqrt5}2\approx1.618$ ({{ref:thm-golden}}).`
+      q: String.raw`A regular pentagon has diagonal $2$. What is its side?`,
+      answer: "sqrt(5)-1",
+      solution: String.raw`The side is $\frac2\varphi=2(\varphi-1)=2\varphi-2=\sqrt5-1\approx1.236$ ({{ref:thm-golden}}), using $\frac1\varphi=\varphi-1$ rather than rationalizing $\frac4{1+\sqrt5}$.`
     },
     "ex-amc15": {
       kind: "example", slug: "2015-amc-10b-22",
@@ -513,8 +534,13 @@ The sum is $\frac1\varphi+1+\varphi=1+\sqrt5$, using $\varphi+\frac1\varphi=\sqr
     },
     "p-amc13": {
       kind: "practice", slug: "2013-amc-12b-16",
+      hints: [
+        String.raw`Look at one tip triangle of the star. What are its angles?`
+      ],
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Each tip of the star stands on one side of the pentagon. The pentagon is equiangular, so every exterior angle is $72^\circ$ and each tip triangle has base angles $72^\circ$: it is isosceles with legs $\frac{L}{2\cos72^\circ}$ on a side of length $L$. The star's perimeter is the sum of all the legs, $\sum\frac{L}{\cos72^\circ}=\frac1{\cos72^\circ}$, whatever the individual sides. The perimeter is constant, so the difference is $0$, choice (A).`
+      solution: String.raw`Each tip of the star stands on one side of the pentagon. The pentagon is equiangular, so every exterior angle is $72^\circ$, and each tip triangle has base angles $72^\circ$ and apex angle $36^\circ$, whatever the length $L$ of its side. That is the shape of triangle $ACD$ in a regular pentagon, whose legs are diagonals and whose base is a side, so its legs are $\varphi L$ ({{ref:thm-golden}}).
+
+The star's perimeter is the sum of all the legs, $\sum2\varphi L=2\varphi\cdot1=1+\sqrt5$, whatever the individual sides. The perimeter is constant, so the difference is $0$, choice (A).`
     },
     "p-smt18": {
       kind: "practice", slug: "2018-smt-general-12",
@@ -524,9 +550,13 @@ The sum is $\frac1\varphi+1+\varphi=1+\sqrt5$, using $\varphi+\frac1\varphi=\sqr
     "ex-ahsme99": {
       kind: "example", slug: "1999-ahsme-23",
       title: "Four sides determine an equiangular hexagon",
-      solution: String.raw`__The missing sides.__ With $a_1,\dots,a_4=1,4,2,4$, {{ref:thm-equi}} gives $a_1-a_4=a_5-a_2$, so $a_5=1-4+4=1$, and $a_1-a_4=a_3-a_6$, so $a_6=2+3=5$.
+      solution: String.raw`An equiangular hexagon with four known sides: the signal for {{ref:thm-equi}}, which finds the other two and the area at once.
 
-__The big triangle.__ Extending $AB$, $CD$, $EF$ gives an equilateral triangle of side $a_6+a_1+a_2=5+1+4=10$, with corners of sides $a_2=4$, $a_4=4$, $a_6=5$ removed.
+__The missing sides.__ With $a_1,\dots,a_4=1,4,2,4$, the theorem gives $a_1-a_4=a_5-a_2$, so $a_5=1-4+4=1$, and $a_1-a_4=a_3-a_6$, so $a_6=2+3=5$.
+
+__The big triangle.__ Extending $AB$, $CD$, $EF$ gives an equilateral triangle of side $a_6+a_1+a_2=5+1+4=10$, with corners of sides $a_2=4$, $a_4=4$, $a_6=5$ removed ({{ref:fig:ahsme99}}).
+
+{{fig:ahsme99}}
 
 __The area.__ $\frac{\sqrt3}4(100-16-16-25)=\frac{43\sqrt3}4$, choice (E).
 
@@ -540,7 +570,9 @@ __A check.__ The other triangle (extending $BC$, $DE$, $FA$) has side $a_1+a_2+a
 
 __(b) Points.__ The $6$ pairs still meet, but three pairs meet at the common point: $6-3+1=4$ distinct points.
 
-__(b) Regions.__ Add the three concurrent lines first: $1+1+2+2=6$ regions (the third meets the first two at one point, $t=1$). The fourth line meets them in $3$ distinct points and adds $4$: $10$ regions. One region was lost, the small triangle that collapsed to a point.`
+__(b) Regions.__ Add the three concurrent lines first: $1+1+2+2=6$ regions (the third meets the first two at one point, $t=1$). The fourth line meets them in $3$ distinct points and adds $4$: $10$ regions. One region was lost, the small triangle that collapsed to a point ({{ref:fig:lines}}).
+
+{{fig:lines}}`
     },
     "c-concurrent": {
       kind: "checkpoint",
@@ -566,7 +598,7 @@ __(b) Regions.__ Add the three concurrent lines first: $1+1+2+2=6$ regions (the 
     "p-pumac14": {
       kind: "practice", slug: "2014-pumac-division-a-combinatorics-2",
       answer: "78", prompt: "Enter the number of finite pieces.",
-      solution: String.raw`The number of bounded regions is largest in general position, where it is $\binom{n-1}2$ ({{ref:thm-regions}}): $\binom{13}2=78$ for $14$ lines. (Each parallel pair or concurrency removes crossings, and each lost crossing loses a bounded region.)`
+      solution: String.raw`By {{ref:thm-regions}}, no $14$ lines make more bounded regions than $14$ lines in general position, which make $\binom{13}2=78$. The reason is in the proof: only the segment pieces of each new line create bounded regions, one each at most, and parallels or concurrencies leave a line fewer segments.`
     },
     "r-ahsme94": {
       kind: "practice", slug: "1994-ahsme-26",
@@ -609,8 +641,17 @@ __The area.__ $\frac12(2+2\sqrt2)(2+\sqrt2)=(1+\sqrt2)(2+\sqrt2)=4+3\sqrt2$, cho
     },
     "r-pumac09": {
       kind: "practice", slug: "2009-pumac-division-a-geometry-4",
+      hints: [
+        String.raw`Is there a point at the same distance from $O$, $P$ and $Q$?`
+      ],
       answer: "30", prompt: "Enter the angle in degrees.",
-      solution: String.raw`Put $O$ at the origin, $B$ at angle $0^\circ$ on the unit circle; the central angles are $20^\circ$, so $A$, $C$, $D$ are at $-20^\circ$, $20^\circ$, $40^\circ$. Then $P$, the midpoint of $AC$, is $(\cos20^\circ,0)$, and $Q=\frac12(\cos40^\circ,\sin40^\circ)$. The angle at $P$ between $PO$ (pointing left) and $PQ$ has tangent $\dfrac{\frac12\sin40^\circ}{\cos20^\circ-\frac12\cos40^\circ}$. Since $\cos20^\circ=\cos(60^\circ-40^\circ)=\frac12\cos40^\circ+\frac{\sqrt3}2\sin40^\circ$, the denominator is $\frac{\sqrt3}2\sin40^\circ$, and the tangent is $\frac1{\sqrt3}$: the angle is $30^\circ$.`
+      solution: String.raw`__A circle through $O$, $P$ and $Q$.__ Take the circumradius to be $1$ and let $Z$ be the midpoint of $OA$, so $ZO=\frac12$. In triangle $AOC$, $Z$ and $P$ are the midpoints of two sides, so $ZP=\frac12OC=\frac12$. Also $OQ=\frac12$, and $\angle ZOQ=\angle AOD=60^\circ$ (three sides of the $18$-gon, $20^\circ$ each), so triangle $ZOQ$ is equilateral and $ZQ=\frac12$. The circle centered at $Z$ with radius $\frac12$ therefore passes through $O$, $P$ and $Q$ ({{ref:fig:pumac09}}).
+
+__The angle.__ $\angle OPQ$ is inscribed in that circle and stands on the arc $OQ$, whose central angle is $\angle OZQ=60^\circ$. So $\angle OPQ=30^\circ$.
+
+{{fig:pumac09}}
+
+An accurate drawing suggests $30^\circ$, and that is how $Z$ can be found: an inscribed $30^\circ$ angle stands on a chord equal to the radius, so the circle through $O$, $P$, $Q$ should have radius $OQ=\frac12$, and its center makes an equilateral triangle with $O$ and $Q$. Coordinates also work, but they need $\cos20^\circ=\cos(60^\circ-40^\circ)$ expanded.`
     },
     "r-amc05": {
       kind: "practice", slug: "2005-amc-10a-20",
@@ -630,7 +671,11 @@ __The area.__ $\frac12(2+2\sqrt2)(2+\sqrt2)=(1+\sqrt2)(2+\sqrt2)=4+3\sqrt2$, cho
     "r-umd01": {
       kind: "practice", slug: "2001-umd-hsmc-part-i-25",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The midpoints of the sides are at distance $a$ (the apothem) from the center, so the inner octagon is the outer one scaled by $\frac aR$, and its area is $\left(\frac aR\right)^2$. In the right triangle formed by the center, a vertex and the midpoint of a side, the angle at the center is $22.5^\circ$, so $\left(\frac aR\right)^2=\cos^222.5^\circ=\frac{1+\cos45^\circ}2=\frac12+\frac{\sqrt2}4$, choice (D).`
+      solution: String.raw`The midpoints of the sides are at distance $a$ (the apothem) from the center and evenly spaced around it, so they form a regular octagon with circumradius $a$: the outer one scaled by $\frac aR$, with area $\left(\frac aR\right)^2$.
+
+Take the side to be $2$. The square of {{ref:thm-oct}} has side $2+2\sqrt2$, so $a=1+\sqrt2$, and $R^2=a^2+1=4+2\sqrt2$ ({{ref:thm-center}}). Then
+$$\begin{aligned}\frac{a^2}{R^2}&=\frac{3+2\sqrt2}{4+2\sqrt2}=\frac{(3+2\sqrt2)(4-2\sqrt2)}8\\&=\frac{4+2\sqrt2}8=\frac12+\frac{\sqrt2}4,\end{aligned}$$
+choice (D).`
     },
     "r-proof": {
       kind: "practice", proof: true,
@@ -639,31 +684,49 @@ __The area.__ $\frac12(2+2\sqrt2)(2+\sqrt2)=(1+\sqrt2)(2+\sqrt2)=4+3\sqrt2$, cho
     },
     "ch-pumac08": {
       kind: "practice", slug: "2008-pumac-division-a-geometry-3",
+      hints: [
+        String.raw`How far is the line $AF$ from the center, compared with the lengths in one central triangle of the big dodecagon?`
+      ],
       answer: "7-4sqrt(3)", prompt: "Enter the ratio.",
-      solution: String.raw`__The inner dodecagon is regular and concentric.__ The twelve lines $A_iA_{i+5}$ are rotations of each other by $30^\circ$, so they bound a regular dodecagon with the same center. Each line is a chord standing on $5$ sides, a central angle of $150^\circ$, so its distance from the center is $R\cos75^\circ$, and that is the inner dodecagon's apothem. The outer apothem is $R\cos15^\circ$.
+      solution: String.raw`__The inner dodecagon is regular and concentric.__ The twelve lines are rotations of each other by $30^\circ$ about the center $O$, so they are all at the same distance from $O$ and bound a regular dodecagon with center $O$ whose apothem is that distance. The ratio of the areas is the square of the ratio of the apothems.
 
-__The ratio.__ $\left(\frac{\cos75^\circ}{\cos15^\circ}\right)^2=\tan^215^\circ=(2-\sqrt3)^2=7-4\sqrt3$.`
+__The distance to one line.__ Let $N$ be the foot of the perpendicular from $O$ to $AF$, and $M$ the midpoint of the side $AB$ ({{ref:fig:pumac08}}). The chord $AF$ stands on $5$ sides, a central angle of $150^\circ$, so $\angle AON=75^\circ$ and $\angle OAN=15^\circ$. The side $AB$ has a central angle of $30^\circ$, so $\angle AOM=15^\circ$. The right triangles $ONA$ and $AMO$ share the hypotenuse $OA$ and have $\angle OAN=\angle AOM$, so they are congruent, and $ON=AM$: the inner apothem is half the outer side.
+
+{{fig:pumac08}}
+
+__The ratio.__ With side $1$, the outer apothem is $1+\frac{\sqrt3}2$: in the decomposition of {{ref:thm-dodec}}(a), the perpendicular from the center to an outer side crosses the hexagon (its apothem $\frac{\sqrt3}2$) and then a square of side $1$. The ratio of the apothems is $\frac{1/2}{1+\sqrt3/2}=\frac1{2+\sqrt3}=2-\sqrt3$, and the ratio of the areas is $(2-\sqrt3)^2=7-4\sqrt3$.`
     },
     "ch-hmmt22": {
       kind: "practice", slug: "2022-hmmt-november-general-6",
+      hints: [
+        String.raw`Is some point of the figure equally far from $A$, $F$ and $N$?`
+      ],
       answer: "(2+sqrt(3))pi", prompt: "Enter the area.",
       solution: String.raw`__Guess the center.__ The three points sit around the square's vertex $D$: $A$ is joined to $D$ through $C$, $F$ through $E$, and $N$ through $O$. Each of these is an isosceles triangle with legs $1$ and apex angle $150^\circ$: at $C$, $60^\circ$ (triangle) $+90^\circ$ (square); at $E$ and at $O$, the dodecagon's interior angle.
 
-__So $DA=DF=DN$.__ The three triangles are congruent, and the circle through $A$, $F$, $N$ is centered at $D$. Its radius squared is the base squared of such a triangle. With coordinates $D=(0,0)$ and the legs along $(1,0)$ and $(\cos150^\circ,\sin150^\circ)$, it is $(1+\frac{\sqrt3}2)^2+\frac14=2+\sqrt3$.
+__So $DA=DF=DN$.__ The three triangles are congruent, and the circle through $A$, $F$, $N$ is centered at $D$ ({{ref:fig:hmmt22}}). Its radius squared is the base squared of such a triangle. Drop the perpendicular from $A$ to the line $DC$ extended beyond $C$: since $\angle ACD=150^\circ$, the side $CA$ makes $30^\circ$ with that extension, so the perpendicular is $\frac12$ and its foot is $\frac{\sqrt3}2$ beyond $C$. Then $DA^2=\left(1+\frac{\sqrt3}2\right)^2+\frac14=2+\sqrt3$.
+
+{{fig:hmmt22}}
 
 __The area.__ $(2+\sqrt3)\pi$. Finding the center first replaced a three-point circumcircle computation by one isosceles triangle.`
     },
     "ch-amc10": {
       kind: "practice", slug: "2010-amc-10a-19",
+      hints: [
+        String.raw`What figure do the lines $AB$, $CD$ and $EF$ make?`
+      ],
       answer: "E", prompt: "Enter the letter of your choice.",
       solution: String.raw`__The hexagon.__ Extending $AB$, $CD$, $EF$ gives an equilateral triangle of side $r+1+r=2r+1$ with corners of side $r$ ({{ref:thm-equi}}): its area is $\frac{\sqrt3}4\bigl((2r+1)^2-3r^2\bigr)=\frac{\sqrt3}4(r^2+4r+1)$.
 
-__Triangle $ACE$.__ It is the hexagon minus three congruent triangles such as $ABC$, which has sides $1$ and $r$ with a $120^\circ$ angle between them; its height to $AB$ is $r\sin60^\circ$, so its area is $\frac{\sqrt3}4r$. So $[ACE]=\frac{\sqrt3}4(r^2+r+1)$.
+__Triangle $ACE$.__ It is the hexagon minus three congruent triangles such as $ABC$, which has sides $1$ and $r$ with a $120^\circ$ angle between them. Its height from $C$ to line $AB$ is $\frac{\sqrt3}2r$, because $BC$ makes a $60^\circ$ angle with the extension of $AB$ beyond $B$ (a $30^\circ$–$60^\circ$–$90^\circ$ triangle with hypotenuse $r$). So its area is $\frac{\sqrt3}4r$. So $[ACE]=\frac{\sqrt3}4(r^2+r+1)$.
 
 __The condition.__ $r^2+r+1=\frac7{10}(r^2+4r+1)$ gives $r^2-6r+1=0$. Both roots are positive, and their sum is $6$, choice (E).`
     },
     "ch-amc21": {
       kind: "practice", slug: "2021-spring-amc-10a-21",
+      hints: [
+        String.raw`How is each side of the two triangles made up of sides of the hexagon?`
+      ],
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`__The two triangles.__ Areas $192\sqrt3$ and $324\sqrt3$ mean sides $16\sqrt3$ and $36$. By {{ref:thm-equi}}, each side of the first triangle is a sum $a_6+a_1+a_2$, $a_2+a_3+a_4$, $a_4+a_5+a_6$, and each side of the second a sum $a_1+a_2+a_3$, $a_3+a_4+a_5$, $a_5+a_6+a_1$.
 
@@ -673,6 +736,10 @@ $m+n+p=36+16+3=55$, choice (C). The individual sides are not determined; the per
     },
     "ch-smt23": {
       kind: "practice", slug: "2023-smt-geometry-5",
+      hints: [
+        String.raw`Find the area of the pentagon between $OA_3$ and $OB_3$ in terms of $a$ and $b$ alone.`,
+        String.raw`Compare that pentagon with triangle $OAB$: what is missing near $A$, and near $B$?`
+      ],
       answer: "64sqrt(3)", prompt: "Enter abc.",
       solution: String.raw`__The cut triangles.__ Their areas total $\frac{\sqrt3}4(a^2+b^2+c^2)=18\sqrt3$, so $a^2+b^2+c^2=72$, and the hexagon has area $36\sqrt3-18\sqrt3=18\sqrt3$.
 
@@ -685,7 +752,7 @@ __The ratio.__ The three pentagons total $18\sqrt3$ in the ratio $5:6:7$, so the
       answer: "26", prompt: "Enter a + b.",
       solution: String.raw`__Count crossings by quadruples.__ Two diagonals cross strictly inside a convex polygon exactly when their four endpoints are distinct and alternate around it. Every set of $4$ vertices gives exactly one crossing pair (its two diagonals), so there are $\binom84=70$ crossing pairs.
 
-__The probability.__ An octagon has $\binom82-8=20$ diagonals and $\binom{20}2=190$ pairs: $\frac{70}{190}=\frac7{19}$, so $a+b=26$. Counting quadruples instead of drawing cases is the move from {{ref:thm-regions}}'s section: count the structure, not the picture.`
+__The probability.__ An octagon has $\binom82-8=20$ diagonals and $\binom{20}2=190$ pairs: $\frac{70}{190}=\frac7{19}$, so $a+b=26$. Counting quadruples instead of drawing cases is the habit of Section G2.1.8: count the structure, not the picture.`
     }
   },
   review: { title: "Review Problems", items: ["r-ahsme61", "r-amc06", "r-ahsme94", "r-utah16", "r-ahsme99b", "r-smt13", "r-amc05", "r-lehigh99", "r-lehigh14", "r-amc02", "r-umd01", "r-pumac09", "r-proof"] },

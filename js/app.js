@@ -314,6 +314,9 @@
       // only when the learner turns these on (owner, 2026-11-28).
       mockStudy: P.mockStudy === "on" ? "on" : "off",
       setStudy: P.setStudy === "on" ? "on" : "off",
+      // A problem's search result shows only its name, contest and year unless the learner asks for
+      // its cards and strategy too, which can give the method away (owner, 2026-12-04).
+      searchSpoilers: P.searchSpoilers === "on" ? "on" : "off",
       studySidebars: pick(P.studySidebars, STUDY_SIDEBAR_MODES),
       cols: pick(P.cols, ["regular", "spacious"]),
       scroll: pick(P.scroll, SCROLL_SPEEDS),
@@ -331,7 +334,7 @@
           text: state.text, lines: state.lines, tags: state.tags, autoGroup: state.autoGroup,
           order: state.order, captions: state.captions, cols: state.cols, scroll: state.scroll,
           tools: state.tools, contestLists: state.contestLists, strategy: state.strategy, strategyChosen: !!state.strategyChosen, lessonLinks: state.lessonLinks, lessonLinksChosen: !!state.lessonLinksChosen, studySidebars: state.studySidebars, arenaProblems: state.arenaProblems,
-          mockStudy: state.mockStudy, setStudy: state.setStudy
+          mockStudy: state.mockStudy, setStudy: state.setStudy, searchSpoilers: state.searchSpoilers
         }
       };
       localStorage.setItem("mq-settings", JSON.stringify(out));
@@ -367,6 +370,7 @@
     arenaProblems: _loaded.arenaProblems,
     mockStudy: _loaded.mockStudy,      // "off" | "on" — mock contests feed Arena's study recommendations
     setStudy: _loaded.setStudy,        // "off" | "on" — card and topic Practice sets do too
+    searchSpoilers: _loaded.searchSpoilers, // "off" | "on" — a problem's search result lists its cards and strategy
     strategy: _loaded.strategy,  // "show" | "click" — a problem page's strategy shown, or behind a button
     strategyChosen: _loaded.strategyChosen,
     lessonLinksChosen: _loaded.lessonLinksChosen,
@@ -4676,7 +4680,7 @@
   // Every setting lists its default option first (owner, 2026-10-31); the defaults are the first
   // allowed value the settings loader falls back to.
   const SETTING_DEFAULTS = {
-    theme: "light", studySidebars: STUDY_SIDEBAR_MODES[0], arenaProblems: "automatic", mockStudy: "off", setStudy: "off", density: DENSITIES[0], cols: "regular", text: TEXT_SIZES[0], lines: FORMULA_LINES[0], tags: "on",
+    theme: "light", studySidebars: STUDY_SIDEBAR_MODES[0], arenaProblems: "automatic", mockStudy: "off", setStudy: "off", searchSpoilers: "off", density: DENSITIES[0], cols: "regular", text: TEXT_SIZES[0], lines: FORMULA_LINES[0], tags: "on",
     notation: NOTATIONS[0], angles: ANGLE_MODES[0], diagrams: DIAGRAM_MODES[0], tools: TOOLS_MODES[0], scroll: SCROLL_SPEEDS[0], layout: LAYOUTS[0],
     order: ORDERS[0], lessonLinks: LESSON_LINK_MODES[0], strategy: STRATEGY_MODES[0], contestLists: CONTEST_LIST_MODES[0]
   };
@@ -4744,6 +4748,7 @@
             ? "Arena uses your finished card and topic Practice sets, mistake reasons and follow-up answers to recommend skills to study."
             : "Your card and topic Practice set results and review answers stay in Practice.", "setStudy", state.setStudy, [["off", "Off"], ["on", "On"]])}
           ${settingRow("Strategy", "On a problem's page, the strategy and the cards it uses. Click to show keeps them closed until you press Show, so you can try the problem first; Shown opens them at once. Either way, Show and Hide beside the heading open and close them.<br><button type='button' class='strategy-reset' data-reset-strategies>Reset opened strategies</button> Closes strategies you previously opened on problem pages.", "strategy", state.strategy, [["show", "Shown"], ["click", "Click to show"]], "problem")}
+          ${settingRow("Problem results in search", "What a problem shows in search results. Name only gives the problem, its contest and year, so a result never hints at the method; With cards and strategy also lists the cards it uses and the start of its strategy.", "searchSpoilers", state.searchSpoilers, [["off", "Name only"], ["on", "With cards and strategy"]])}
         </section>
         <section class="set-panel">
           <h3 class="set-panel-title">Arena</h3>
@@ -4911,6 +4916,7 @@
         studySidebars: "sidebar, side bar, navigation, drawer, rail, hide menu, learn, practice, arena, more space",
         contestLists: "contest sections, contest lists, show more, show all, expanded, collapsed, folded, unfolded, contests, statistics, stats, practice problems, years",
         strategy: "spoilers, spoiler, solution, solutions, reveal, answers, answer, hide the strategy, show the strategy, how this problem works, hints",
+        searchSpoilers: "spoilers, spoiler, search results, search, results, hide tags, hide formulas, solution preview, trick, give away, method, cards in search",
         "Export progress": "export data, export, save data, my data, data, backup, back up, save my progress, save, download, file, json, transfer, move to another browser, keep my lists, history, stars",
         "Import progress": "import data, import, load data, data, restore, upload, load a backup, file, json, transfer, from another browser, reset",
         commands: "commands, command, run, special random, random card, random problem, console, shortcuts"
@@ -9043,11 +9049,11 @@ The book remembers the last lesson you opened, in this browser, and the contents
         return `<a class="card card-result card-problem-result" href="#/problem/${p.slug}">
             <div class="card-head"><h4 class="card-name">${refShort(p.ref)}</h4><span class="card-tags"><span class="badge badge-problem">PROBLEM</span></span></div>
             <div class="card-meta"><span class="level-range">${escapeAttr(p.fam)} &middot; ${p.year}</span></div>
-            <div class="rs-box">${[["pattern", "Pattern"], ["method", "Method"], ["formula", "Formulas"]].map(([k, label]) => {
+            ${state.searchSpoilers === "on" ? `<div class="rs-box">${[["pattern", "Pattern"], ["method", "Method"], ["formula", "Formulas"]].map(([k, label]) => {
               const ids = p.cards.filter(id => BY_ID[id] && BY_ID[id].kind === k).slice(0, 3);
               return ids.length ? `<div class="rs-line"><span class="rs-k">${label}</span><span class="rs-v">${ids.map(id => BY_ID[id].formula.name).join(", ")}</span></div>` : "";
             }).join("")}</div>
-            ${p.strategy ? `<p class="card-desc">${p.strategy}</p>` : ""}
+            ${p.strategy ? `<p class="card-desc">${p.strategy}</p>` : ""}` : ""}
             <div class="more-hint">Open ${uiIcon("chevron-right")}</div>
           </a>`;
       }
