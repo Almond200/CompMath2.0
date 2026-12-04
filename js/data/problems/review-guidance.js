@@ -1,5 +1,266 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2024-smt-geometry-7": {
+    "practiceCard": "axis-stretch-area",
+    "insight": "Use the original angle to find the chord height first. Horizontal compression preserves that height but changes the central angle.",
+    "check": "The area in the unit disk uses a 60° sector. Multiply the whole sector-minus-triangle result by three to get the ellipse area.",
+    "diagnostic": {
+      "question": "Which step in finding the elliptical cap area needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Locating the original chord",
+          "task": "Use the vertical symmetry axis to split the given 120° angle into two right-triangle calculations."
+        },
+        "starting": {
+          "label": "Substituting into the ellipse",
+          "task": "Express x in terms of y from the half-angle triangle and solve the ellipse equation for the positive height."
+        },
+        "recognition": {
+          "label": "Compressing to a circle",
+          "task": "Replace x by x/3 while keeping y fixed. Find the images of both endpoints.",
+          "card": "axis-stretch-area"
+        },
+        "carelessness": {
+          "label": "Preserving the wrong central angle",
+          "task": "Draw a unit vector to (1/2,√3/2). Compute its angle to the vertical and double it for the circular chord."
+        },
+        "timing": {
+          "label": "Computing the circular segment",
+          "task": "Subtract the isosceles triangle area from the sector with angle π/3.",
+          "card": "circular-segment"
+        },
+        "connect": {
+          "label": "Scaling the result back",
+          "task": "Identify the horizontal and vertical stretch factors and multiply the cap area by their product."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Verify that your chord lies at y=√3/2 and that the ellipse cap is three times its unit-circle counterpart."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-geometry-6": {
+    "practiceCard": "isosceles-triangle",
+    "insight": "Both A and G are equidistant from C and D. This makes AG the angle bisector in isosceles triangle ACD.",
+    "check": "Check that the two requested angles have different vertices. The first is a base angle of ABF, while the second comes from the angle sum in ABG.",
+    "diagnostic": {
+      "question": "Which step in comparing the pentagon angles needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Recognizing the two equilateral triangles",
+          "task": "Use the unit radii and side length to identify BCF and CDG."
+        },
+        "starting": {
+          "label": "Locating AG by symmetry",
+          "task": "List the equal distances from A and from G to C and D. Identify the common perpendicular bisector.",
+          "card": "isosceles-triangle"
+        },
+        "recognition": {
+          "label": "Bisecting the correct angle",
+          "task": "Compute the inscribed angle CAD from side CD and split it using AG."
+        },
+        "carelessness": {
+          "label": "Subtracting the correct angle at B",
+          "task": "First find CBG in isosceles BCG; then subtract it from the full pentagon angle ABC.",
+          "card": "angle-chasing"
+        },
+        "timing": {
+          "label": "Avoiding unnecessary pentagon lengths",
+          "task": "Mark every 60°, 108° and 36° angle supplied by the equilateral triangles and the pentagon."
+        },
+        "connect": {
+          "label": "Recovering the angle at G",
+          "task": "Use the two known angles in ABG to determine the remaining angle before forming the ratio."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your numerator and denominator angles separately against 66° and 84° before simplifying."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-pumac-division-a-algebra-7": {
+    "practiceCard": "roots-of-unity",
+    "insight": "Every root generates further roots by squaring and by shifting first and then squaring. A finite polynomial root set sharply restricts both moduli.",
+    "check": "Verify the candidate family in the original identity. At x=1 its value is a power of three, so it is the 3-adic exponent of 2016 that limits the degree.",
+    "diagnostic": {
+      "question": "Which step in classifying the polynomial solutions needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Generating both root maps",
+          "task": "Substitute x=r and x=r+1 when P(r)=0. List the two resulting roots."
+        },
+        "starting": {
+          "label": "Using finiteness under repeated squaring",
+          "task": "Consider how the magnitude changes when it lies strictly between zero and one, or strictly above one. Can that orbit be finite?",
+          "card": "extremal-principle"
+        },
+        "recognition": {
+          "label": "Intersecting the two unit circles",
+          "task": "Solve |r|=|r+1|=1 by locating the perpendicular bisector of their centers. Identify the resulting roots of unity.",
+          "card": "roots-of-unity"
+        },
+        "carelessness": {
+          "label": "Forgetting zero and minus one",
+          "task": "Track each exceptional real root through the two maps until it would force an unbounded orbit."
+        },
+        "timing": {
+          "label": "Matching multiplicities",
+          "task": "At a primitive cube root compare the vanishing orders in P(x²), P(x) and P(x−1).",
+          "card": "factor-remainder-theorem"
+        },
+        "connect": {
+          "label": "Checking the converse and degree",
+          "task": "Multiply the shifted quadratic factors explicitly, then maximize j subject to 3ʲ dividing 2016."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Explain why your candidate has leading coefficient one and why adding another independent root cannot give a higher degree."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-pumac-division-a-algebra-6": {
+    "practiceCard": "defined-operation",
+    "insight": "Subtract one from every entry. After this change a merge has a fixed loss of two from multiplication, and the question only needs bounds tight enough to round.",
+    "check": "For the descending order the first two relative losses total 2/9800. Restore the final one before interpreting any bound for V.",
+    "diagnostic": {
+      "question": "Which step in bounding the blackboard maximum needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Transforming the board operation",
+          "task": "Set u=a−1 and v=b−1. Compute the transformed output [a,b]−1 explicitly.",
+          "card": "defined-operation"
+        },
+        "starting": {
+          "label": "Finding a necessary loss",
+          "task": "Locate a pair of original leaves that merge before either one is used elsewhere. Bound its product unless they are 99 and 100."
+        },
+        "recognition": {
+          "label": "Handling the exceptional first pair",
+          "task": "If a different subtree with two or more leaves is present, find another original-leaf pair inside it. Otherwise inspect the next leaf merged with 99 and 100.",
+          "card": "extremal-principle"
+        },
+        "carelessness": {
+          "label": "Keeping the final shift",
+          "task": "Write V as the transformed final entry plus one. Track which side of the relative loss bound includes 1/100!."
+        },
+        "timing": {
+          "label": "Estimating later losses",
+          "task": "For the descending order compare successive denominator products after the first three merges. Bound the tail geometrically, including the final factor 1."
+        },
+        "connect": {
+          "label": "Choosing the nearest factorial",
+          "task": "Use the relative loss bound to compare V with the midpoint between 99! and 100! before rounding the scaled difference."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your attainable value and upper bound force the same nearest integer after multiplication by one million."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmt-geometry-8": {
+    "practiceCard": "power-of-a-point",
+    "insight": "Each axis cuts the sphere in a chord. The center projects to that chord’s midpoint; use signed endpoint coordinates relative to P.",
+    "check": "The common product is positive. Verify k=9 directly in 31−6k+k²/3=4(10−k) before calculating the volume.",
+    "diagnostic": {
+      "question": "Which step in the three-chord sphere problem needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding the common chord product",
+          "task": "Use the power of the interior point to relate the products on the three chords. Distinguish positive lengths from signed power.",
+          "card": "power-of-a-point"
+        },
+        "starting": {
+          "label": "Choosing perpendicular axes",
+          "task": "Take P as the origin and put A, B and C on the positive coordinate directions. Write the signed coordinates of D, E and F."
+        },
+        "recognition": {
+          "label": "Locating the sphere center",
+          "task": "Project the center onto each axis and use the midpoint of the chord on that axis.",
+          "card": "distance-3d"
+        },
+        "carelessness": {
+          "label": "Getting the quadratic sign",
+          "task": "Move 4(10−k) to the left before multiplying by three. Test each factor against the expanded equation."
+        },
+        "timing": {
+          "label": "Avoiding three unrelated unknowns",
+          "task": "Replace all three opposite endpoint lengths by the same k divided by the corresponding given length."
+        },
+        "connect": {
+          "label": "Finding the tetrahedron factor",
+          "task": "Use the right triangle on two of the three edges as a base and the third as perpendicular height.",
+          "card": "prism-pyramid-volumes"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your three opposite lengths give the same positive product 9 when combined with the three given lengths."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmt-geometry-7": {
+    "practiceCard": "thales-theorem",
+    "insight": "The rectangle AECG supplies a second diameter. Because F lies on the same circle, the direction EF measures distance perpendicular to GF.",
+    "check": "The horizontal component of a unit vector must have magnitude at most one. Use this to discard the extraneous sign in the distance equation.",
+    "diagnostic": {
+      "question": "Which part of computing CJ in the parallelogram needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding the common diameter circle",
+          "task": "Mark the right angles subtended by AC at E, F and G, then identify the other diagonal of the rectangle.",
+          "card": "thales-theorem"
+        },
+        "starting": {
+          "label": "Choosing coordinates for the rectangle",
+          "task": "Use AE as the horizontal axis and express all four rectangle corners with only the unknown height h.",
+          "card": "coordinate-bash"
+        },
+        "recognition": {
+          "label": "Using EF as a normal",
+          "task": "Write the unit vector v in the direction E to F. Explain why its dot product is constant on line GF.",
+          "card": "projection-formula"
+        },
+        "carelessness": {
+          "label": "Handling a signed distance",
+          "task": "Set the absolute normal coordinate equal to eight. Check whether both resulting horizontal components can belong to a unit vector."
+        },
+        "timing": {
+          "label": "Finding J without solving for F or h",
+          "task": "Use the known normal coordinate of G to get hw. Then express the horizontal change on EF required to reach height h."
+        },
+        "connect": {
+          "label": "Using the correct final distance",
+          "task": "C lies vertically above E. Which component of the displacement from E to J is CJ?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that the horizontal component of the E-to-F unit direction is 2/3 and that your final distance exceeds AE."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2025-smt-algebra-6": {
     "practiceCard": "floor-basics",
     "insight": "Look immediately to either side of an integer input. The odd multiplier jumps, while the integer input itself supplies only the midpoint of the gap.",

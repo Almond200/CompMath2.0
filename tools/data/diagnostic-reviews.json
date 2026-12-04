@@ -2461,5 +2461,98 @@
       "elo": 2000,
       "reason": "2300 to 2000. The main insight is the piecewise image and the isolated value at each integer, comparable to the reduction in 2018 AMC 10B #16 (2000). One endpoint count finishes the sum."
     }
+  },
+  "2024-bmt-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 48/5. The perpendicular feet lie on the diameter circle of AC. The opposite rectangle corners E and G form another diameter, making EF a normal to GF. Its horizontal component determines CJ directly.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2024/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2250,
+      "reason": "2400 to 2250. Recognizing a second diameter and using its normal coordinate join two structural steps, close to 2007 AIME I #9 (2400). Once the unit direction of EF is known, finding CJ takes just one projection."
+    }
+  },
+  "2024-bmt-geometry-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 81/20. The three chord midpoints give the coordinates of the center. The expanded equation has constant −27, consistent with the published factorization and final value despite the sign typo in the displayed quadratic.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2024/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2180,
+      "elo": 2200,
+      "reason": "2180 to 2200. Combining the common chord product with the three center projections requires an extra inference beyond the 2018 AMC 10B #17 geometric anchor (2000). The tetrahedron volume is immediate after solving one quadratic."
+    }
+  },
+  "2016-pumac-division-a-algebra-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Princeton gives 204 via the descending merge. Independently, an upper bound from the first two necessary losses and an attainable descending construction trap the rounded statistic without requiring an exact formula for the maximum.",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/58b0daa6ff7c508925cd3e69/1487985319054/PUMaC2016_AlgebraASol.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2580,
+      "elo": 2600,
+      "reason": "2580 to 2600. Translating the operation into multiplicative losses and proving bounds on every candidate tree adds an extremal argument beyond 2007 AIME I #9 (2400). Precision only to the rounding interval avoids a full optimal-tree classification."
+    }
+  },
+  "2016-pumac-division-a-algebra-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton papers give 12321. Root propagation confines r and r+1 to the unit circles. Multiplicity comparison pairs the two possible roots, and direct substitution verifies every surviving power before applying divisibility.",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/58b0daa6ff7c508925cd3e69/1487985319054/PUMaC2016_AlgebraASol.pdf",
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/58b0db5a725e252ebd61300b/1487985498735/PUMaC2016_AlgebraBSol.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2450,
+      "reason": "2100 to 2450. Closing the finite root set under two maps, then proving equality of multiplicities and verifying the converse, requires linked deductions comparable to 2007 AIME I #9 (2400). Guessing the quadratic alone does not establish maximal degree."
+    }
+  },
+  "2024-smt-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Stanford papers give 11/14. Two equilateral triangles and the perpendicular bisector of CD locate the angle at A, producing angles 66° and 84°. The two official statements match.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2024/geometry-solutions.pdf",
+      "https://www.stanfordmathtournament.org/pdfs/smt2024/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2050,
+      "reason": "2400 to 2050. Spotting AG as a symmetry axis is comparable to inferring equal setbacks in 2018 AMC 10B #17 (2000). The remaining steps are direct isosceles angle calculations."
+    }
+  },
+  "2024-smt-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford’s Geometry and General papers give π/2−3√3/4. Use the 120° angle before compressing the ellipse: the corresponding circle chord subtends 60°. Only the area is then rescaled by three.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2024/geometry-solutions.pdf",
+      "https://www.stanfordmathtournament.org/pdfs/smt2024/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2600,
+      "elo": 1950,
+      "reason": "2600 to 1950. Determining the chord height by symmetry and stretching a standard circle segment is comparable to the geometric reduction in 2018 AMC 10B #17 (2000). The stretch changes angles, so their order of use matters."
+    }
   }
 }
