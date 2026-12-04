@@ -1,5 +1,263 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2025-smt-algebra-6": {
+    "practiceCard": "floor-basics",
+    "insight": "Look immediately to either side of an integer input. The odd multiplier jumps, while the integer input itself supplies only the midpoint of the gap.",
+    "check": "At k=1 the two missing values are 1 and 3, but 2 is attained. The partial gap at the upper limit has not reached its center.",
+    "diagnostic": {
+      "question": "Which step in counting missing integer outputs needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Mapping a noninteger input interval",
+          "task": "For k<x<k+1 determine the floor, ceiling, multiplier and both endpoint limits of the output.",
+          "card": "floor-basics"
+        },
+        "starting": {
+          "label": "Handling integer inputs separately",
+          "task": "Set x=k exactly and compare its output with the two one-sided limits at k."
+        },
+        "recognition": {
+          "label": "Recognizing the missing gap",
+          "task": "Draw the two open output intervals on either side of k and insert the isolated attained value."
+        },
+        "carelessness": {
+          "label": "Counting the endpoints",
+          "task": "Count all integers in [2k²−k,2k²+k] inclusively, then remove its midpoint."
+        },
+        "timing": {
+          "label": "Summing the complete gaps",
+          "task": "Find the last complete gap below 2025 and sum 2k through that index.",
+          "card": "arithmetic-series"
+        },
+        "connect": {
+          "label": "Counting the final partial gap",
+          "task": "Compute the first missing integer for k=32 and check whether its midpoint lies within the requested range."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your list for k=1 and k=2, then compare the last complete endpoint with the next gap start."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-algebra-5": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Pair factors with opposite signs on both m and t. The next difference of squares leaves an expression symmetric in the squared variables.",
+    "check": "The coefficient of each mixed term s²m², s²t² and m²t² should be −2. Check the final sign by comparing 50 with 64.",
+    "diagnostic": {
+      "question": "Which step in expressing the four-factor product needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Pairing the four linear factors",
+          "task": "Match s+m+t with s−m−t. Identify the analogous remaining pair.",
+          "card": "difference-of-squares"
+        },
+        "starting": {
+          "label": "Reducing the second product",
+          "task": "Write (m+t)² and (m−t)² in terms of m²+t² and 2mt. Look for a second pair of conjugate expressions."
+        },
+        "recognition": {
+          "label": "Using the known power sums",
+          "task": "Expand (s²+m²+t²)² and isolate the sum of the three mixed terms."
+        },
+        "carelessness": {
+          "label": "Tracking the mixed-term signs",
+          "task": "Compare the coefficient of m²t² in (s²−m²−t²)² before and after subtracting 4m²t²."
+        },
+        "timing": {
+          "label": "Avoiding a cubic system",
+          "task": "Check the degrees in the target product and try expressing it with only the two even power sums."
+        },
+        "connect": {
+          "label": "Substituting the fourth powers",
+          "task": "Replace the sum of fourth powers as a whole, then subtract the square of the given sum of squares."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your polynomial identity at s=m=t=1 before using the supplied numerical data."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-pumac-division-a-combinatorics-8": {
+    "practiceCard": "expected-value",
+    "insight": "Just before each new bit, start another attempt at the target. When the first full match appears, shorter surviving attempts correspond exactly to suffixes matching prefixes.",
+    "check": "For target 0000 all four lengths survive, worth 2+4+8+16=30. For a target with no proper overlap the expected wait is 16.",
+    "diagnostic": {
+      "question": "Which step in averaging the first appearance time needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Using fair bets to track expectation",
+          "task": "Start one player per bit with one unit. For any active player, compare their current wealth with their expected wealth after the next bit.",
+          "card": "expected-value"
+        },
+        "starting": {
+          "label": "Identifying the active attempts",
+          "task": "At the final four-bit match, list the start times from which a player could still be active."
+        },
+        "recognition": {
+          "label": "Characterizing partial matches",
+          "task": "For a player who saw only the last k bits, compare those bits with both the start and end of the target."
+        },
+        "carelessness": {
+          "label": "Assuming overlaps are independent",
+          "task": "For k=3 explicitly list the four-bit words whose first three bits equal their last three. Count free bits instead."
+        },
+        "timing": {
+          "label": "Averaging over all sixteen words",
+          "task": "For each k multiply its terminal payout by the probability that the random word has this overlap.",
+          "card": "total-expectation"
+        },
+        "connect": {
+          "label": "Justifying the stopping argument",
+          "task": "Use disjoint four-bit blocks to bound the expected wait and bound the sum of surviving payouts by 30 at each stopped time."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the conditional waiting time for 0000 and for a word such as 0001 before averaging all targets."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-pumac-division-a-combinatorics-7": {
+    "practiceCard": "permutation-cycle-structure",
+    "insight": "Count r+c once per rook to force equality in two square-sum bounds. The resulting graph has degree two on both sides and decomposes into cycles.",
+    "check": "An alternating cycle can exchange its two colors independently. Divide by 2 for each cycle, not just once for the entire board.",
+    "diagnostic": {
+      "question": "Which part of counting the jumping-rook placements needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Forcing two rooks in each line",
+          "task": "Sum each occupied cell’s row and column counts. Apply a square-sum bound separately to the eight row counts and to the eight column counts.",
+          "card": "cauchy-schwarz"
+        },
+        "starting": {
+          "label": "Representing a board as a graph",
+          "task": "Make row and column vertices and one edge per occupied square. Translate the line occupancies into degrees."
+        },
+        "recognition": {
+          "label": "Obtaining the relative permutation",
+          "task": "Choose a first perfect matching to identify rows with columns. Explain why cycles of the second matching cannot have length one.",
+          "card": "permutation-cycle-structure"
+        },
+        "carelessness": {
+          "label": "Correcting the cycle-color overcount",
+          "task": "On a board with two disjoint alternating cycles, count the possible assignments of the first color. Generalize to h cycles.",
+          "card": "uniform-overcount"
+        },
+        "timing": {
+          "label": "Listing all cycle shapes",
+          "task": "Partition 8 into parts of size at least two and check that each partition has been counted exactly once."
+        },
+        "connect": {
+          "label": "Treating repeated cycles correctly",
+          "task": "For the type 4+4 identify the factors for two rotations and the interchange of equal-length cycles."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your total for the single 8-cycle type against (8!)²/16 before summing the other types."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-bmt-algebra-6": {
+    "practiceCard": "am-gm",
+    "insight": "At a fixed total S, the squares bound the magnitude of xyz. An upper bound for the right side of the constraint becomes a lower bound for S.",
+    "check": "Substitute x=y=z=2/3 back into 7S+9xyz. Checking the constraint is what turns the lower bound into an attained minimum.",
+    "diagnostic": {
+      "question": "Which step in minimizing the sum of squares needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Bounding a product of real variables",
+          "task": "Apply AM–GM to x²,y²,z² and take a square root before comparing xyz with its absolute value.",
+          "card": "am-gm"
+        },
+        "starting": {
+          "label": "Choosing a single variable",
+          "task": "Call the requested sum S and express the product bound using only S."
+        },
+        "recognition": {
+          "label": "Reading the inequality direction",
+          "task": "Replace xyz by its largest possible value for fixed S. Decide which values of S cannot produce 12."
+        },
+        "carelessness": {
+          "label": "Treating negative products as positive",
+          "task": "Compare xyz, |xyz| and the upper bound on |xyz| when one variable is negative."
+        },
+        "timing": {
+          "label": "Finding the crossing without solving a cubic",
+          "task": "Test the equal-positive case and then use monotonicity of 7S+9(S/3)³ᐟ²."
+        },
+        "connect": {
+          "label": "Verifying attainment",
+          "task": "Compute the sum of squares and the product for the proposed triple, then check the defining equation."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Show both that a smaller S is impossible and that S=4/3 occurs for actual real variables."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-bmt-algebra-5": {
+    "practiceCard": "products-over-roots",
+    "insight": "Express d using a root r, then factor r²+3 into two linear factors. Products of linear factors over all cubic roots can be read from P itself.",
+    "check": "If two cubic roots produced one d, the third would have to be −4/3. Substituting it tests this potential overcount.",
+    "diagnostic": {
+      "question": "Which step in taking the product over distinct d needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Turning a product into two evaluations",
+          "task": "Factor r²+3 over the complex numbers and write each product of linear factors in terms of P.",
+          "card": "products-over-roots"
+        },
+        "starting": {
+          "label": "Expressing d from a common root",
+          "task": "Solve r²+dr+3=0 for d and check that r cannot be zero.",
+          "card": "root-transformations"
+        },
+        "recognition": {
+          "label": "Checking whether different roots give the same d",
+          "task": "If r and t satisfy the same monic quadratic, find rt from its constant term. Use the product of all cubic roots.",
+          "card": "vietas-general"
+        },
+        "carelessness": {
+          "label": "Losing a sign in the denominator",
+          "task": "Write the product of the three minus signs and the product of the cubic roots separately."
+        },
+        "timing": {
+          "label": "Solving the cubic unnecessarily",
+          "task": "At x=±i√3 reduce x² before evaluating P(x). Compare the two results."
+        },
+        "connect": {
+          "label": "Checking multiplicities",
+          "task": "Look at the real derivative and then explain how complex conjugation constrains repeated nonreal roots in a real cubic."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your numerator product is four, and justify that exactly three distinct parameter values are being multiplied."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2020-smt-geometry-5": {
     "practiceCard": "eulers-polyhedron-formula",
     "insight": "Use Euler to narrow odd counts. At 15 edges pass to the dual; at 17 edges use the bipartition forced by even faces.",

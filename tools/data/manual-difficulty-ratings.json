@@ -6863,12 +6863,12 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): pair the factors so both quadratics share x^2 + 20x."
     ],
     "2025 SMT Algebra, Problem 5": [
-      2300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): elementary symmetric sums from the power sums."
+      1850,
+      "2300 to 1850. Two uses of difference of squares expose the needed expression directly. The algebra is shorter than the hidden modular identity at the 2018 AMC 10B #16 anchor (2000), without solving for any variable."
     ],
     "2025 SMT Algebra, Problem 6": [
-      2300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): on each interval f is increasing; count the integers it hits."
+      2000,
+      "2300 to 2000. The main insight is the piecewise image and the isolated value at each integer, comparable to the reduction in 2018 AMC 10B #16 (2000). One endpoint count finishes the sum."
     ],
     "2025 SMT Algebra, Problem 7": [
       2400,
@@ -9115,8 +9115,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): 10^a + 1 and 10^b + 1 share factors by the 2-adic parts of a and b."
     ],
     "2025 SMT General, Problem 20": [
-      2300,
-      "Author estimate: the same problem as 2025 SMT Algebra, Problem 5; its rating is carried over."
+      1850,
+      "2300 to 1850. Two uses of difference of squares expose the needed expression directly. The algebra is shorter than the hidden modular identity at the 2018 AMC 10B #16 anchor (2000), without solving for any variable."
     ],
     "2025 SMT General, Problem 21": [
       2300,
@@ -9127,8 +9127,8 @@
       "Author estimate: the same problem as 2025 SMT Discrete, Problem 5; its rating is carried over."
     ],
     "2025 SMT General, Problem 23": [
-      2300,
-      "Author estimate: the same problem as 2025 SMT Algebra, Problem 6; its rating is carried over."
+      2000,
+      "2300 to 2000. The main insight is the piecewise image and the isolated value at each integer, comparable to the reduction in 2018 AMC 10B #16 (2000). One endpoint count finishes the sum."
     ],
     "2025 SMT General, Problem 24": [
       2800,
@@ -25591,12 +25591,12 @@
       "Reviewed against the printed paper. Pair the indices i and 2016−i to negate the product modulo 2018. The middle term vanishes."
     ],
     "2018 BMT Algebra, Problem 5": [
-      2340,
-      "Reviewed against the printed paper. Express the parameter in one root, then multiply the three factors by evaluating the cubic at two imaginary arguments."
+      2250,
+      "2340 to 2250. The product evaluation is one structural reduction, while proving distinctness requires a separate Vieta argument. This lies between the 2018 AMC 10B #16 hidden identity (2000) and the linked deductions in 2007 AIME I #9 (2400)."
     ],
     "2018 BMT Algebra, Problem 6": [
-      2050,
-      "Reviewed against the printed paper. Use AM–GM on the three squares and solve a monotone bound at the equal positive values."
+      1850,
+      "2050 to 1850. Choosing the sum of squares as the single variable leaves one classical inequality and an equality check, a shorter chain than the hidden identity at 2018 AMC 10B #16 (2000)."
     ],
     "2018 BMT Algebra, Problem 7": [
       2260,
@@ -39915,12 +39915,12 @@
       "Reviewed against the printed paper. The reciprocal expectation of a shifted binomial has a closed form. A small geometric-tail bound locates the threshold."
     ],
     "2017 PUMaC Division A Combinatorics, Problem 7": [
-      2330,
-      "Reviewed against the printed paper. Translate rook attacks to a bipartite graph. The vertex count excludes star components, leaving alternating cycles."
+      2550,
+      "2330 to 2550. Proving uniform occupancy and then handling a variable overcount by decomposing a bipartite graph into alternating cycles are distinct structural steps beyond 2007 AIME I #9 (2400)."
     ],
     "2017 PUMaC Division A Combinatorics, Problem 8": [
-      2190,
-      "Reviewed against the printed paper. A fixed string wait is the sum of powers of two at its borders. For a random string each shorter border contributes one in expectation."
+      2600,
+      "2190 to 2600. The independent-block estimate alone cannot account for overlapping occurrences. Constructing a fair process, identifying the surviving prefix bets and averaging their periodicity constraints goes beyond the linked deductions of 2007 AIME I #9 (2400)."
     ],
     "2017 PUMaC Division B Combinatorics, Problem 1": [
       850,

@@ -2369,5 +2369,97 @@
       "elo": 2650,
       "reason": "2600 to 2650. Euler’s bounds leave two exceptional sizes requiring different structural exclusions, followed by a genuinely convex construction. This is more involved than 2007 AIME I #9 (2400) and approaches the representation change in 2007 AIME I #14 (2800)."
     }
+  },
+  "2018-bmt-algebra-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 1. Evaluate the cubic at the conjugate roots of x²+3 to obtain the numerator product. The cubic has no repeated roots and two different roots cannot generate the same d, which justifies multiplying over all three.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2018/ALSP18A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2340,
+      "elo": 2250,
+      "reason": "2340 to 2250. The product evaluation is one structural reduction, while proving distinctness requires a separate Vieta argument. This lies between the 2018 AMC 10B #16 hidden identity (2000) and the linked deductions in 2007 AIME I #9 (2400)."
+    }
+  },
+  "2018-bmt-algebra-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 7. For fixed sum of squares, AM–GM bounds the product from above. The resulting monotone inequality is sharp exactly at a feasible equal-positive triple.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2018/ALSP18A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 1850,
+      "reason": "2050 to 1850. Choosing the sum of squares as the single variable leaves one classical inequality and an equality check, a shorter chain than the hidden identity at 2018 AMC 10B #16 (2000)."
+    }
+  },
+  "2017-pumac-division-a-combinatorics-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Princeton gives 187530840 placements and remainder 840. Equality in the row and column square bounds forces two rooks in every line. Counting ordered perfect matchings by relative cycle type and dividing by the two colorings per cycle gives the same exact total.",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/5a1784ca0d92971bbc87eee5/1511490762996/PUMaC2017_Combo_A_Solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2330,
+      "elo": 2550,
+      "reason": "2330 to 2550. Proving uniform occupancy and then handling a variable overcount by decomposing a bipartite graph into alternating cycles are distinct structural steps beyond 2007 AIME I #9 (2400)."
+    }
+  },
+  "2017-pumac-division-a-combinatorics-8": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Princeton gives 19 by first-occurrence generating functions. A fair-betting argument obtains the waiting time for each fixed word from its matching prefixes and suffixes, and averaging gives one additional expected step for each proper overlap length.",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/5a1784ca0d92971bbc87eee5/1511490762996/PUMaC2017_Combo_A_Solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2190,
+      "elo": 2600,
+      "reason": "2190 to 2600. The independent-block estimate alone cannot account for overlapping occurrences. Constructing a fair process, identifying the surviving prefix bets and averaging their periodicity constraints goes beyond the linked deductions of 2007 AIME I #9 (2400)."
+    }
+  },
+  "2025-smt-algebra-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford’s Algebra and General papers both give −14 for the identical statement. Pairing opposite signs gives a symmetric quartic that uses only the supplied second and fourth power sums.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2025/algebra-solutions.pdf",
+      "https://www.stanfordmathtournament.org/pdfs/smt2025/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 1850,
+      "reason": "2300 to 1850. Two uses of difference of squares expose the needed expression directly. The algebra is shorter than the hidden modular identity at the 2018 AMC 10B #16 anchor (2000), without solving for any variable."
+    }
+  },
+  "2025-smt-algebra-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Stanford papers give 1002. The General wording adds a definition of floor and ceiling; the mathematical conditions match. Mapping the intervals between consecutive integer inputs exposes 31 complete gaps and one ten-integer tail.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2025/algebra-solutions.pdf",
+      "https://www.stanfordmathtournament.org/pdfs/smt2025/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2000,
+      "reason": "2300 to 2000. The main insight is the piecewise image and the isolated value at each integer, comparable to the reduction in 2018 AMC 10B #16 (2000). One endpoint count finishes the sum."
+    }
   }
 }
