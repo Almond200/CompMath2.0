@@ -133,7 +133,7 @@ Questions for the owner:
 | Chapter | Written | Depth review (§13) | Notes for Stage C |
 |---|---|---|---|
 | G2.1 | Batch 3 | Revised 2026-11-29 | **Chapter pass done 2026-12-04** (packet §7) |
-| G2.2 | Prototype, approved | Before §13 | Frozen except defects (decision 5) |
+| G2.2 | Prototype, approved | Before §13 | Frozen except defects (decision 5); defect pass done 2026-12-04 |
 | G2.3–G2.6 | Batch 1 | **Before §13** | The closest reading: motivation, intermediate steps, repetitive solution templates |
 | G2.7, G2.8 | Batch 3 | Revised 2026-11-29 | G2.7 has 12 Examples without any figure |
 | G2.9–G2.14 | Batches 4–5 | Written to §13 | Check continuity and the two new audits |
@@ -165,7 +165,7 @@ These have no figure of their own, no figure placed next to them, and no diagram
 |---|---|
 | A Hints | **Done** (2026-11-29): renderer, lint (placement, count, answer leak) and browser test; first hints written for the hardest problems of G2.13 and G2.14 (9 each). The other chapters get theirs in Stage C. |
 | B Supporting material | Proposal written (Section 5); waiting for the owner |
-| C Chapter pass | Started with the diagrams the owner pointed to: G2.9 to G2.12 gained 28 Example figures (2026-11-29), so every Example in them now has, cites or does not need one. The full checklist runs G2.1→G2.14: **G2.1 done** (2026-12-04; packet G2.1 §7). Next: G2.2. |
+| C Chapter pass | Started with the diagrams the owner pointed to: G2.9 to G2.12 gained 28 Example figures (2026-11-29), so every Example in them now has, cites or does not need one. The full checklist runs G2.1→G2.14: **G2.1 done** (2026-12-04; packet G2.1 §7). **G2.2 defect pass done** (2026-12-04; packet G2.2 §12: two cross-references linked, no mathematical defect; its diagram and hints wait on decision 5). Next: G2.3. |
 | D Volume pass | Not started |
 | E Technical review | Not started |
 | F Supporting material | Waits for B |

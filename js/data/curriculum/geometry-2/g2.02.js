@@ -839,7 +839,7 @@ __Check.__ With $T=(0,0)$, $\ell$ the $x$-axis and $P=(5,12)$, the center is $(0
     "rv-hmmt11": {
       kind: "practice", slug: "2011-hmmt-november-theme-8",
       answer: "12pi", prompt: "Enter the area (type pi for π).",
-      solution: String.raw`The tangent $PD$ and the secant $PFE$ give $PD^2=PF\cdot PE$, so $PE=8$ and $FE=6$. In triangle $PDF$, $PD=2\,PF$ and $\angle P=60^\circ$; as in 1992 AHSME 27, the midpoint $N$ of $PD$ makes triangle $PFN$ equilateral, so $NF=ND$ and $\angle PFD=90^\circ$. Hence $\angle DFE=90^\circ$, so $DE$ is a diameter. $DF^2=PD^2-PF^2=12$, so $DE^2=DF^2+FE^2=48$, $r^2=12$ and the area is $12\pi$.`
+      solution: String.raw`The tangent $PD$ and the secant $PFE$ give $PD^2=PF\cdot PE$, so $PE=8$ and $FE=6$. In triangle $PDF$, $PD=2\,PF$ and $\angle P=60^\circ$; as in {{ref:p-ahsme92}}, the midpoint $N$ of $PD$ makes triangle $PFN$ equilateral, so $NF=ND$ and $\angle PFD=90^\circ$. Hence $\angle DFE=90^\circ$, so $DE$ is a diameter. $DF^2=PD^2-PF^2=12$, so $DE^2=DF^2+FE^2=48$, $r^2=12$ and the area is $12\pi$.`
     },
     "rv-pumac18": {
       kind: "practice", slug: "2018-pumac-division-b-geometry-3",
@@ -856,7 +856,7 @@ __Check.__ With $T=(0,0)$, $\ell$ the $x$-axis and $P=(5,12)$, the center is $(0
       answer: "807", prompt: String.raw`Enter $100m+n$.`,
       solution: String.raw`Put $A=(0,0)$, $B=(1,0)$ and $D=(0,1)$. The circle is tangent to $AB$ at $E=(e,0)$, so its center is $(e,r)$ with $r=\tfrac{32}{49}$, and it passes through $D$: $e^2+(1-r)^2=r^2$, so $e^2=2r-1=\tfrac{15}{49}$. Then $DE^2=e^2+1=\tfrac{64}{49}$ and $DE=\tfrac87$, so $100m+n=807$.
 
-The same answer comes without coordinates: $DE^2=2r\cdot 1$, where $1$ is the distance from $D$ to the tangent line $AB$, by the right-triangle argument of 2014 HMMT February Geometry 2.`
+The same answer comes without coordinates: $DE^2=2r\cdot 1$, where $1$ is the distance from $D$ to the tangent line $AB$, by the right-triangle argument of {{ref:p-hmmt14t}}.`
     },
     "ch-hmmt26": {
       kind: "practice", slug: "2026-hmmt-february-geometry-4",

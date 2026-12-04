@@ -18,6 +18,7 @@
 
 **2026-12-04**
 
+- **G2.2 Power of a Point: defect pass (Stage C).** The approved prototype is frozen except for defects (B6 §5, decision 5), so it was read for defects only (packet G2.2 §12). Every solution route was checked against its statement and `verify/g2_02.py` passes (60 values); no mathematical defect was found. Two Review solutions named earlier problems by contest; they now link to them. The Example diagram for `ex-not-enough` and any hints wait on decision 5.
 - **G2.1 Polygons: batch 6 chapter pass (Stage C).** Read as a student against the B6 §2 checklist (packet G2.1 §7):
   - **Defects fixed.** A Checkpoint asked for the apothem of a regular polygon with side 10 and circumradius 13, which does not exist; it now uses a real octagon. The bounded-region count's proof was a sketch; it now follows each piece of the new line and also proves that general position is the maximum. The octagon's middle diagonal is now $BE$, which runs straight across the square, and the octagon figure is labelled.
   - **Solutions through the chapter's own methods.** Seven solutions no longer use coordinates or trigonometry: 2012 Columbus 26 (moved to G2.1.5), 2013 AMC 12B 16, 2001 UMD 25, 2009 PUMaC A G4 (a hidden circle), 2008 PUMaC A G3, 2022 HMMT Nov Gen 6 and 2010 AMC 10A 19.
