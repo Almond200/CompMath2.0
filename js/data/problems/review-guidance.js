@@ -1,5 +1,265 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2020-smt-geometry-5": {
+    "practiceCard": "eulers-polyhedron-formula",
+    "insight": "Use Euler to narrow odd counts. At 15 edges pass to the dual; at 17 edges use the bipartition forced by even faces.",
+    "check": "Adding a line across a flat facet does not create a polyhedron edge. A creased convex roof realizes the diagonal as the intersection of two distinct face planes.",
+    "diagnostic": {
+      "question": "Which step in proving the minimum odd edge count needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Combining face and vertex bounds",
+          "task": "Use the face-size and vertex-degree handshakes, then eliminate F with Euler’s formula.",
+          "card": "eulers-polyhedron-formula"
+        },
+        "starting": {
+          "label": "Handling the 13-edge case",
+          "task": "Compute the integer upper bound on F and both resulting bounds on V. Check for a contradiction."
+        },
+        "recognition": {
+          "label": "Ruling out 15 edges",
+          "task": "Pass to the triangulated dual, remove the vertex corresponding to the hexagon, and inspect an ear of the remaining triangulated polygon."
+        },
+        "carelessness": {
+          "label": "Checking the 17-edge degree pattern",
+          "task": "Compute the total degree excess above three on eleven vertices. Locate that excess in the two parts of a bipartite graph.",
+          "card": "handshake-lemma"
+        },
+        "timing": {
+          "label": "Showing every cycle is even",
+          "task": "Sum the even lengths of faces on one side of a simple cycle. Count how often each interior edge is included."
+        },
+        "connect": {
+          "label": "Constructing a genuine 19th edge",
+          "task": "Crease the top face of a hexagonal prism along an opposite-vertex diagonal. Check both new face sizes and convexity.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Verify that your lower bound covers each of 13, 15 and 17, and that your example still has only even faces."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-smt-geometry-4": {
+    "practiceCard": "right-triangle-inradius",
+    "insight": "In each small right triangle, the incenter is one inradius from each coordinate axis. The relative sides of AC occupied by B and D determine whether to add or subtract the two inradii.",
+    "check": "The convex configuration gives a height of five. For the permitted concave placement, the same bases have a vertical separation of one.",
+    "diagnostic": {
+      "question": "Which step in finding the incenter trapezoid area needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Locating the four right angles",
+          "task": "Use the two equal distances from B to A and C, then do the same for D. Locate both vertices relative to the perpendicular bisector."
+        },
+        "starting": {
+          "label": "Computing the inradii",
+          "task": "Use AE=12 and compute BE and DE. Apply the right-triangle inradius formula to each pair of legs.",
+          "card": "right-triangle-inradius"
+        },
+        "recognition": {
+          "label": "Building the parallel bases",
+          "task": "Mark the points at horizontal distance r on either side of the vertical axis. Compute each base length."
+        },
+        "carelessness": {
+          "label": "Choosing the trapezoid height",
+          "task": "Draw B and D on opposite sides of AC, then on the same side. Find the separation of the two lines of incenters in each drawing.",
+          "card": "casework-method"
+        },
+        "timing": {
+          "label": "Computing the sides of the incenter trapezoid",
+          "task": "Use the two horizontal bases and perpendicular height directly, without finding its sloping sides."
+        },
+        "connect": {
+          "label": "Checking that the concave configuration is legal",
+          "task": "Take A=(−12,0), B=(0,5), C=(12,0), D=(0,9). Check the given four lengths and trace the simple quadrilateral."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Verify both possible results using the common average base length of five."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pumac-division-a-algebra-5": {
+    "practiceCard": "double-angle",
+    "insight": "The fixed-point angle has two possible congruences. Count the angles on either side of π/2 before choosing the two central cosines.",
+    "check": "Both central grid points use index q=m/4 but different denominators. Their average is small because the two roots have opposite signs.",
+    "diagnostic": {
+      "question": "Which step in estimating the median fixed point needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Converting iteration to angle multiplication",
+          "task": "Write x=cos θ and evaluate one and two iterations before generalizing.",
+          "card": "double-angle"
+        },
+        "starting": {
+          "label": "Finding all fixed-point branches",
+          "task": "Solve cos(mθ)=cos θ using both congruences modulo 2π. Verify the total distinct-root count against the polynomial degree.",
+          "card": "chebyshev-polynomials"
+        },
+        "recognition": {
+          "label": "Identifying the central pair",
+          "task": "For m=4q count the allowed indices below π/2 in each grid, remembering that zero is shared."
+        },
+        "carelessness": {
+          "label": "Averaging roots instead of angles",
+          "task": "Convert the two angles adjacent to π/2 into sines with opposite signs before taking their arithmetic mean."
+        },
+        "timing": {
+          "label": "Bounding the tiny difference",
+          "task": "Apply the mean-value theorem to sin on the short interval between the two offsets; bound the cosine there."
+        },
+        "connect": {
+          "label": "Proving first occurrence",
+          "task": "Use the lower bound to exclude every earlier N≥2, the upper bound for N=1013 and a direct check for N=1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the central pair for m=4 and explain why the median scale is 1/m² instead of 1/m."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pumac-division-a-algebra-4": {
+    "practiceCard": "binomial-theorem",
+    "insight": "Mirror the positive and negative indices around the central binomial term. The size and sign of what remains determine the floor.",
+    "check": "The residual power is positive and less than one. After dividing by two, S is just above an integer; check which integer it is.",
+    "diagnostic": {
+      "question": "Which part of finding the binary valuation needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Creating the cosine sum",
+          "task": "Write the binomial expansion with opposite complex exponential bases. Pair the exponent +3ij with −3ij.",
+          "card": "eulers-formula"
+        },
+        "starting": {
+          "label": "Finding the unpaired term",
+          "task": "Identify the exponent-zero term at the center and explain why every other cosine gets a coefficient of two.",
+          "card": "binomial-theorem"
+        },
+        "recognition": {
+          "label": "Bounding the exponential remainder",
+          "task": "Locate 3/2 between π/3 and π/2 to compare 2cos(3/2) with zero and one."
+        },
+        "carelessness": {
+          "label": "Taking a floor of a negative number",
+          "task": "Write S as an integer plus a small positive quantity before applying the floor."
+        },
+        "timing": {
+          "label": "Evaluating the central coefficient valuation",
+          "task": "Add 2025 to itself in binary or apply the factorial valuation formula; count the carries.",
+          "card": "kummers-theorem"
+        },
+        "connect": {
+          "label": "Accounting for the halving",
+          "task": "Determine the power of two in C first, then translate that result to −C/2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your binary expansion by summing its powers of two and confirm that there are eight ones."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmt-algebra-8": {
+    "practiceCard": "change-of-base",
+    "insight": "Clear the two change-of-base denominators before factoring. Identifying a valid base leaves the question of all smaller bases.",
+    "check": "Base 11 comes closest to an integer argument: its value lies strictly between 51 and 52. Rounding it to 52 would change the answer.",
+    "diagnostic": {
+      "question": "Which part of finding the smallest logarithmic base needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Choosing common logarithms",
+          "task": "Express each of 30, 24, 15 and 6 in prime factors. Introduce one logarithm for each prime.",
+          "card": "change-of-base"
+        },
+        "starting": {
+          "label": "Clearing the nested denominators",
+          "task": "Multiply both large expressions by (x+y)(y+z), then factor the resulting quadratics."
+        },
+        "recognition": {
+          "label": "Reading the surviving ratio",
+          "task": "Convert 2x+y and 2x+y+z back to logarithms of single integers.",
+          "card": "log-rules"
+        },
+        "carelessness": {
+          "label": "Checking the minimum requirement",
+          "task": "For each integer m below 12, the only possible argument is m raised to h. State what must be ruled out."
+        },
+        "timing": {
+          "label": "Controlling near-integer rounding",
+          "task": "Use rational lower and upper bounds on h and raise to integer powers before comparing with neighboring integers."
+        },
+        "connect": {
+          "label": "Checking the closest comparison",
+          "task": "For m=11 use t=51 and test the two integer inequalities bounding 11ʰ without rounding a decimal."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Verify that base 12 gives exactly 60 and explain how your proof excludes each admissible smaller base."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmt-algebra-6": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "Fix one sine zero first. The two roots of its quadratic have a simple sum even though their individual values contain radicals.",
+    "check": "At x=0 the quadratic is negative, and at ±1/2 it is positive for every k≥1. The logarithmic expression itself is undefined at zero.",
+    "diagnostic": {
+      "question": "Which step in summing the infinitely many roots needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Indexing the sine zeros",
+          "task": "Write the log value as kπ with k an integer, retaining the radian period."
+        },
+        "starting": {
+          "label": "Using the bound on x",
+          "task": "Find a lower bound on (1+x)/x² across both halves of the domain. Use it to exclude nonpositive k."
+        },
+        "recognition": {
+          "label": "Pairing the two roots",
+          "task": "Rearrange for a fixed T into a quadratic and use its coefficient ratio to find the sum of its roots.",
+          "card": "vietas-quadratic"
+        },
+        "carelessness": {
+          "label": "Including an out-of-range root",
+          "task": "Test the quadratic at zero and both endpoints ±1/2 to locate its two roots."
+        },
+        "timing": {
+          "label": "Avoiding individual quadratic radicals",
+          "task": "Write down the first pair sum and the ratio between successive pair sums.",
+          "card": "geometric-series"
+        },
+        "connect": {
+          "label": "Justifying the infinite sum",
+          "task": "Use the quadratic formula to bound the magnitude of each root by a constant times the inverse square root of T."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check whether your method counts two roots per positive k and starts the geometric sum at k=1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2025-smt-general-10": {
     "practiceCard": "complementary-counting",
     "insight": "Treat a domino as an edge between neighboring cells. Two edges conflict exactly when they meet at one cell.",

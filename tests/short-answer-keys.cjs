@@ -660,6 +660,12 @@ for (const [slug, correct, former] of [
   check(slug, correct, 'Correct');
   check(slug, former, 'Incorrect');
 }
+const kite = '2020-smt-geometry-4';
+check(kite, '25', 'Correct');
+check(kite, '5', 'Correct');
+check(kite, '15', 'Incorrect');
+assert.match(notes[kite], /concave/);
+
 const quartics = '2023-pumac-division-a-algebra-7';
 check(quartics, '(120*1643751-1)/119', 'Correct');
 check(quartics, '1643751', 'Incorrect');

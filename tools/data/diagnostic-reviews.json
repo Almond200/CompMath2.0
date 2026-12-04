@@ -2276,5 +2276,98 @@
       "elo": 1600,
       "reason": "2000 to 1600. As in 2017 AMC 10A #19 (1600), a short classification of local choices and a labeling factor complete the count. The two types of cell suffice to remove all overlaps."
     }
+  },
+  "2025-bmt-algebra-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 1/(10^π−1). The domain excludes k≤0, both roots for each positive k satisfy the bound, and absolute convergence justifies adding the Vieta pair sums.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2025/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2210,
+      "elo": 2100,
+      "reason": "2210 to 2100. Pairing the infinitely many roots by their sine-zero index is the main reduction, comparable to the hidden termwise simplification in 2018 AMC 10B #16 (2000). Checking both roots and summing a geometric progression finish the argument."
+    }
+  },
+  "2025-bmt-algebra-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 72. Factoring after a common-base substitution gives log base 12 of 60. Exact integer-power checks at all ten smaller admissible bases place each proposed argument strictly between successive integers.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2025/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2340,
+      "elo": 2350,
+      "reason": "2340 to 2350. The common logarithmic factor and the separate minimum-base certificate are linked deductions near 2007 AIME I #9 (2400). Simply identifying a valid logarithm would miss the extremal requirement."
+    }
+  },
+  "2025-pumac-division-a-algebra-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton divisions give 7. A symmetric binomial expansion isolates one tiny positive error above the negative half-central coefficient. The central coefficient’s binary valuation is the popcount of 2025, namely eight; halving leaves seven.",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/69f7b5fe4404fc653d2719dd/1777841662955/Algebra+A+Solutions.pdf",
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/69f7b60fc6e22026060d7a21/1777841679379/Algebra+B+Solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Retained 2200. Pairing conjugate binomial terms and controlling the floor adds a structural step beyond the modular cancellation in 2018 PUMaC B Number Theory #2 (2000). The remaining central-coefficient valuation is standard."
+    }
+  },
+  "2025-pumac-division-a-algebra-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton divisions give 1013. The two relatively prime angle grids give all roots. Their central roots have offsets π/[2(m±1)], and a mean-value estimate bounds the absolute median between 1/m² and 2/m².",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/69f7b5fe4404fc653d2719dd/1777841662955/Algebra+A+Solutions.pdf",
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/69f7b60fc6e22026060d7a21/1777841679379/Algebra+B+Solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2520,
+      "elo": 2500,
+      "reason": "2520 to 2500. Finding both angle grids, identifying the two middle roots, and bounding their difference require linked deductions comparable to 2007 AIME I #9 (2400). A coarse factor-of-two bound suffices after those steps."
+    }
+  },
+  "2020-smt-geometry-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 25 for the convex configuration. The official problem paper has no diagram or convexity instruction for #4. Placing B and D on the same side yields a simple concave quadrilateral and area 5. Both values are accepted. No 2020 General copy was found.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2020/geometry-solutions.pdf",
+      "https://www.stanfordmathtournament.org/pdfs/smt2020/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 1900,
+      "reason": "2200 to 1900. Two right-triangle inradii determine both bases directly, near the setback calculation in 2018 AMC 10B #17 (2000). Distinguishing the two possible vertex placements changes only the trapezoid height."
+    }
+  },
+  "2020-smt-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 19. Euler and degree bounds exclude 13. A dual triangulation ear excludes 15, and bipartite degree sums exclude 17. A convex hexagonal prism with a two-facet roof realizes 19 without a coplanar artificial edge. No matching General appearance was found.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2020/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2600,
+      "elo": 2650,
+      "reason": "2600 to 2650. Euler’s bounds leave two exceptional sizes requiring different structural exclusions, followed by a genuinely convex construction. This is more involved than 2007 AIME I #9 (2400) and approaches the representation change in 2007 AIME I #14 (2800)."
+    }
   }
 }

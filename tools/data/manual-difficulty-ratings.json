@@ -6419,12 +6419,12 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): subtract a triangle found by similar right triangles."
     ],
     "2020 SMT Geometry, Problem 4": [
-      2200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the kite gives four right triangles; locate their incentres."
+      1900,
+      "2200 to 1900. Two right-triangle inradii determine both bases directly, near the setback calculation in 2018 AMC 10B #17 (2000). Distinguishing the two possible vertex placements changes only the trapezoid height."
     ],
     "2020 SMT Geometry, Problem 5": [
-      2600,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): count edges by faces and degrees; parity forces at least 19."
+      2650,
+      "2600 to 2650. Euler’s bounds leave two exceptional sizes requiring different structural exclusions, followed by a genuinely convex construction. This is more involved than 2007 AIME I #9 (2400) and approaches the representation change in 2007 AIME I #14 (2800)."
     ],
     "2020 SMT Geometry, Problem 6": [
       2400,
@@ -23047,16 +23047,16 @@
       "Convert three cubic equations into pair-sum cube roots and enumerate which branch sums are real. Rescaled 2026-11-20 (owner review of difficulty inflation): BMT estimates matched HMMT February at every position in the paper, though BMT is the easier tournament; every BMT estimate was mapped by one increasing scale, keeping their order, to sit between HMMT November and February."
     ],
     "2025 BMT Algebra, Problem 6": [
-      2210,
-      "Reviewed against the printed paper. Use the domain to retain precisely the positive sine indices. Vieta then pairs the two roots for each index into a geometric series."
+      2100,
+      "2210 to 2100. Pairing the infinitely many roots by their sine-zero index is the main reduction, comparable to the hidden termwise simplification in 2018 AMC 10B #16 (2000). Checking both roots and summing a geometric progression finish the argument."
     ],
     "2025 BMT Algebra, Problem 7": [
       1920,
       "Reviewed against the printed paper. Each derivative of the monic fifth-root polynomial is a product of four root differences. Multiply the five derivatives."
     ],
     "2025 BMT Algebra, Problem 8": [
-      2340,
-      "Reviewed against the printed paper. Express both logs using the three prime logarithms, factor, and certify that the reduced logarithm has no smaller integer base."
+      2350,
+      "2340 to 2350. The common logarithmic factor and the separate minimum-base certificate are linked deductions near 2007 AIME I #9 (2400). Simply identifying a valid logarithm would miss the extremal requirement."
     ],
     "2025 BMT Algebra, Problem 9": [
       2520,
@@ -23160,11 +23160,11 @@
     ],
     "2025 PUMaC Division A Algebra, Problem 4": [
       2200,
-      "Evaluate a weighted cosine-binomial sum, control its floor and count binary carries in a central binomial coefficient. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      "Retained 2200. Pairing conjugate binomial terms and controlling the floor adds a structural step beyond the modular cancellation in 2018 PUMaC B Number Theory #2 (2000). The remaining central-coefficient valuation is standard."
     ],
     "2025 PUMaC Division A Algebra, Problem 5": [
-      2520,
-      "Describe all fixed points of iterated angle doubling and bound the tiny median of two interleaved cosine grids. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2500,
+      "2520 to 2500. Finding both angle grids, identifying the two middle roots, and bounding their difference require linked deductions comparable to 2007 AIME I #9 (2400). A coarse factor-of-two bound suffices after those steps."
     ],
     "2025 PUMaC Division A Algebra, Problem 6": [
       2100,
@@ -23200,11 +23200,11 @@
     ],
     "2025 PUMaC Division B Algebra, Problem 6": [
       2200,
-      "Evaluate a weighted cosine-binomial sum, control its floor and count binary carries in a central binomial coefficient. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      "Retained 2200. Pairing conjugate binomial terms and controlling the floor adds a structural step beyond the modular cancellation in 2018 PUMaC B Number Theory #2 (2000). The remaining central-coefficient valuation is standard."
     ],
     "2025 PUMaC Division B Algebra, Problem 7": [
-      2520,
-      "Describe all fixed points of iterated angle doubling and bound the tiny median of two interleaved cosine grids. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2500,
+      "2520 to 2500. Finding both angle grids, identifying the two middle roots, and bounding their difference require linked deductions comparable to 2007 AIME I #9 (2400). A coarse factor-of-two bound suffices after those steps."
     ],
     "2025 PUMaC Division B Algebra, Problem 8": [
       2100,
