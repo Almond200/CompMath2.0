@@ -50,6 +50,16 @@ for _ in range(20):                                   # c-bhc and the altitude e
     if max(ang(A, B, C), ang(B, A, C), ang(C, A, B)) >= 90: continue
     H = orthocenter(A, B, C); assert near(ang(H, B, C), 180 - ang(A, B, C))
 V["c-bhc"] = 180 - 64
+V["c-arcs"] = (360 - 130) // 2                     # angle BCD is half of arc DAB
+assert V["c-arcs"] + 130 // 2 == 180
+V["c-inside"] = "A"
+for _ in range(200):                                  # c-inside: a point inside sees AB under a larger angle
+    a1, a2, a3 = sorted(random.uniform(0, 360) for _ in range(3))
+    A, B, C = P(a1), P(a2), P(a3)
+    rr, th = random.uniform(0, 0.99), random.uniform(0, 360); D = P(th, rr)
+    s1 = (B[0]-A[0])*(C[1]-A[1]) - (B[1]-A[1])*(C[0]-A[0]); s2 = (B[0]-A[0])*(D[1]-A[1]) - (B[1]-A[1])*(D[0]-A[0])
+    if s1 * s2 <= 0: continue
+    assert ang(D, A, B) > ang(C, A, B)
 # ---- G2.3.1 ----
 for _ in range(20):                                   # pp-two-right: chord CD = 6 on the circle with diameter AB = 10
     a1 = random.uniform(10, 120); a2 = a1 + math.degrees(2 * math.asin(3 / 5))
@@ -97,6 +107,11 @@ for _ in range(30):                                      # pp-bisectors: XY is a
     Y = P((t[3] + t[1] + 360) / 2)
     assert near(ang(A, B, X), ang(A, X, D)) and near(ang(C, D, Y), ang(C, Y, B)) and near(dist(X, Y), 2)
 # ---- G2.3.3 ----
+for _ in range(50):                                   # pp-test: arcs AD = 76, BC = 142, AB + CD = 142 split at random
+    ab = random.uniform(5, 137); A = P(0); B = P(ab); C = P(ab + 142); D = P(ab + 142 + (142 - ab))
+    assert near(ang(B, A, D), 38) and near(ang(C, A, D), 38) and near(ang(A, B, C), 71)
+    V["pp-test"] = round(ang(D, B, C), 6); assert near(V["pp-test"], 71)
+V["pp-test"] = 71
 V["p-mbmt23"] = 180                                      # right angles at A and C: 7-24-25 and 15-20-25
 assert 7**2 + 24**2 == 25**2 and 15**2 + 20**2 == 25**2
 for _ in range(20):                                      # 1958 AHSME 15: the four outer inscribed angles sum to 540
