@@ -679,5 +679,8 @@
   "2024-smt-general-18": "2024-smt-geometry-7",
   "2018-pumac-division-b-algebra-5": "2018-pumac-division-a-algebra-3",
   "2018-pumac-division-b-algebra-7": "2018-pumac-division-a-algebra-5",
-  "2015-pumac-division-b-number-theory-8": "2015-pumac-division-a-number-theory-7"
+  "2015-pumac-division-b-number-theory-8": "2015-pumac-division-a-number-theory-7",
+  "2013-smt-general-6": "2013-smt-algebra-1",
+  "2013-smt-general-9": "2013-smt-algebra-2",
+  "2013-smt-general-21": "2013-smt-advanced-1"
 }

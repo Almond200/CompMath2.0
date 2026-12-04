@@ -1,5 +1,865 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2013-smt-geometry-9": {
+    "practiceCard": "mass-points",
+    "insight": "Symmetry puts X and Y on the segment joining the midpoints of AB and CD. In each symmetric cross-section the incenters divide the bisectors in known ratios, and mass points locate X and Y on that segment.",
+    "check": "MX=(5/12)MN and MY=(4/9)MN, so XY=MN/36. With MN=√35/2 this is √35/72, not 35/72.",
+    "diagnostic": {
+      "question": "Which step in finding XY needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Placing masses on a triangle",
+          "task": "In triangle ABN, choose masses on B and N that balance at the point dividing BN in the ratio 10:7, then find where the cevians meet NM.",
+          "card": "mass-points"
+        },
+        "starting": {
+          "label": "Using the symmetry",
+          "task": "Explain why the lines through A and B both lie in plane ABN, and why their intersection lies on MN."
+        },
+        "recognition": {
+          "label": "Locating an incenter on a bisector",
+          "task": "Use the angle bisector theorem to show the incenter of ACD divides AN in the ratio (AC+AD):CD.",
+          "card": "angle-bisector-theorem"
+        },
+        "carelessness": {
+          "label": "Finding MN",
+          "task": "Compute CM in triangle ABC first, then MN in the isosceles triangle CMD.",
+          "card": "pythagorean-theorem"
+        },
+        "timing": {
+          "label": "Coordinates in space",
+          "task": "Replace three-dimensional coordinates with two planar mass-point computations along MN."
+        },
+        "connect": {
+          "label": "Subtracting the two positions",
+          "task": "Measure both MX and MY from M before subtracting."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you used coordinates, put M at the origin with AB on an axis and check that MN=√35/2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-general-5": {
+    "practiceCard": "quadrilateral-diagonal-area",
+    "insight": "A rhombus has area half the product of its diagonals, and its diagonals bisect each other at right angles. Each side is the hypotenuse of a right triangle whose legs are half-diagonals.",
+    "check": "Diagonals 6 and 12 give area 36. Half-diagonals 3 and 6 give the side 3√5, so the perimeter is 12√5.",
+    "diagnostic": {
+      "question": "Which step in finding the rhombus perimeter needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Area from the diagonals",
+          "task": "Write the area of a rhombus with diagonals d and 2d, and solve for d.",
+          "card": "quadrilateral-diagonal-area"
+        },
+        "starting": {
+          "label": "Naming the diagonals",
+          "task": "Let the shorter diagonal be d and write the longer one in terms of d."
+        },
+        "recognition": {
+          "label": "Using perpendicular diagonals",
+          "task": "Draw the four right triangles formed by the diagonals and label their legs."
+        },
+        "carelessness": {
+          "label": "Halving the diagonals",
+          "task": "Use half of each diagonal, 3 and 6, as the legs of the right triangle.",
+          "card": "pythagorean-theorem"
+        },
+        "timing": {
+          "label": "Using angles or trigonometry",
+          "task": "Skip the angles: the half-diagonals give the side directly."
+        },
+        "connect": {
+          "label": "From side to perimeter",
+          "task": "Multiply the side 3√5 by four."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your perimeter: a quarter of it is the side, and its square should be 3²+6²."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-algebra-6": {
+    "practiceCard": "quadratic-formula",
+    "insight": "No rational root exists, so look for two quadratic factors. The even-degree terms factor as (x²−2)(x²−3), and the odd-degree terms are −x(x²−2).",
+    "check": "The root (1+√13)/2 satisfies x²=x+3 and is about 2.30, larger than √2.",
+    "diagnostic": {
+      "question": "Which step in finding the largest root needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Factoring a quartic into quadratics",
+          "task": "Write the quartic as (x²+ax+b)(x²+cx+d) and match coefficients, starting from bd=6 and a+c=−1."
+        },
+        "starting": {
+          "label": "Separating even and odd terms",
+          "task": "Collect x⁴−5x²+6 and −x³+2x separately and factor each one."
+        },
+        "recognition": {
+          "label": "Spotting the common factor",
+          "task": "Factor −x³+2x completely and compare its factors with those of x⁴−5x²+6."
+        },
+        "carelessness": {
+          "label": "Solving the second quadratic",
+          "task": "Apply the quadratic formula to x²−x−3 and check that the discriminant is 13.",
+          "card": "quadratic-formula"
+        },
+        "timing": {
+          "label": "Testing rational roots too long",
+          "task": "Evaluate the quartic once at each of ±1, ±2, ±3, ±6; when none is a root, switch to quadratic factors."
+        },
+        "connect": {
+          "label": "Comparing the four roots",
+          "task": "Show that (1+√13)/2 exceeds 2, and therefore exceeds √2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your proposed root r by verifying r²=2 or r²=r+3, then test whether any other root is larger."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-algebra-7": {
+    "practiceCard": "inverse-function-properties",
+    "insight": "Read the left side as f(f(13)) for the increasing function f(a)=∛(20x+a). An increasing function returns to 13 after two steps only if it fixes 13.",
+    "check": "With x=546/5, 20x=2184. The inner root is ∛2197=13, and so is the outer one.",
+    "diagnostic": {
+      "question": "Which step in solving the nested cube-root equation needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Using monotonicity",
+          "task": "Show that if f is increasing and f(a)>a, then f(f(a))>a. Write the matching argument for f(a)<a.",
+          "card": "inverse-function-properties"
+        },
+        "starting": {
+          "label": "Naming the repeated structure",
+          "task": "Write the left side as f(f(13)) for a function f that depends on x. Which number is fed in twice?"
+        },
+        "recognition": {
+          "label": "Seeing the fixed point",
+          "task": "Assume the inner cube root equals 13 and check whether the outer equation then holds."
+        },
+        "carelessness": {
+          "label": "Cubing 13",
+          "task": "Compute 13³=2197, then subtract 13 and divide by 20."
+        },
+        "timing": {
+          "label": "Cubing twice",
+          "task": "Avoid expanding (2197−20x)³. Compare the inner radical with 13 first."
+        },
+        "connect": {
+          "label": "Proving uniqueness",
+          "task": "Explain why the left side increases strictly with x, so the equation has at most one real solution."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Substitute your value of x and evaluate the inner and outer cube roots separately."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-algebra-8": {
+    "practiceCard": "proportion-properties",
+    "insight": "Subtract each part of the left fraction from the matching part on the right. Both differences equal x²+x+1, which is never zero.",
+    "check": "The quadratic 3x²+11x+5 has discriminant 61>0, so both roots count and their sum is −11/3.",
+    "diagnostic": {
+      "question": "Which step in summing the real solutions needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Using equal ratios",
+          "task": "Show that a/b=(a+h)/(b+h), with nonzero denominators, forces h=0 or a=b.",
+          "card": "proportion-properties"
+        },
+        "starting": {
+          "label": "Comparing the four quadratics",
+          "task": "Subtract the left numerator from the right numerator, and the left denominator from the right denominator."
+        },
+        "recognition": {
+          "label": "Seeing that the difference is positive",
+          "task": "Complete the square in x²+x+1 to show it is positive for every real x."
+        },
+        "carelessness": {
+          "label": "Forming the final quadratic",
+          "task": "Subtract x²+4x+12 from 4x²+15x+17 term by term."
+        },
+        "timing": {
+          "label": "Expanding the quartic",
+          "task": "Before cross-multiplying, look for one quadratic added to both the top and the bottom."
+        },
+        "connect": {
+          "label": "Checking the roots are real",
+          "task": "Compute the discriminant of the final quadratic, then confirm that both denominators have negative discriminants.",
+          "card": "vietas-quadratic"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you cross-multiplied fully, factor the resulting quartic as (x²+x+1)(3x²+11x+5) and keep only the real roots."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-algebra-9": {
+    "practiceCard": "antisymmetric-factorization",
+    "insight": "The fraction sum is a polynomial in disguise: it equals a²+b²+c²+ab+bc+ca. Then use the pairwise sums, each twice a single radical.",
+    "check": "a+b=2√7, b+c=2√3 and c+a=2√5. Half the sum of their squares is (28+12+20)/2=30.",
+    "diagnostic": {
+      "question": "Which step in evaluating the symmetric fraction sum needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Factoring the alternating numerator",
+          "task": "Show that a⁴(b−c)−b⁴(a−c)+c⁴(a−b) vanishes when a=b, then divide it by (a−b)(a−c)(b−c).",
+          "card": "antisymmetric-factorization"
+        },
+        "starting": {
+          "label": "Combining the three fractions",
+          "task": "Rewrite each denominator using the factors (a−b), (a−c) and (b−c), tracking the signs."
+        },
+        "recognition": {
+          "label": "Rewriting with pairwise sums",
+          "task": "Express a²+b²+c²+ab+bc+ca using (a+b)², (b+c)² and (c+a)².",
+          "card": "symmetric-polynomial-strategies"
+        },
+        "carelessness": {
+          "label": "Squaring the radical sums",
+          "task": "Compute a+b, b+c and c+a before squaring anything."
+        },
+        "timing": {
+          "label": "Expanding fourth powers",
+          "task": "Test the identity on a=0, b=1, c=2 instead of expanding a⁴ with radicals."
+        },
+        "connect": {
+          "label": "Checking the denominators",
+          "task": "Confirm that a, b and c are distinct, so the original expression is defined."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute a+b+c and ab+bc+ca, then form (a+b+c)²−(ab+bc+ca)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-geometry-3": {
+    "practiceCard": "area-by-pieces",
+    "insight": "The corner piece lies between the 30° and 60° radii. Take that sector and remove the two triangles that join the center to the cut corner (1,1).",
+    "check": "π/3+1−√3≈0.315. Four squares, eight edge pieces of about 0.913 and four corner pieces should total 4π.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest pizza piece needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Splitting the piece into a sector and triangles",
+          "task": "Draw the radii to (√3,1) and (1,√3) and list the regions between them.",
+          "card": "area-by-pieces"
+        },
+        "starting": {
+          "label": "Setting up the cuts",
+          "task": "Place the center at the origin and write the six cut lines. Which pieces are congruent?"
+        },
+        "recognition": {
+          "label": "Finding the arc endpoints",
+          "task": "Intersect x=1 with x²+y²=4 and read the angle from the 30-60-90 triangle.",
+          "card": "special-right-triangles"
+        },
+        "carelessness": {
+          "label": "Computing the triangle areas",
+          "task": "Use the segment from (1,1) to (√3,1) as the base of the triangle with the origin; its height is 1."
+        },
+        "timing": {
+          "label": "Integrating along the arc",
+          "task": "Replace the integral with a sector minus triangles, using the angles 30° and 60°."
+        },
+        "connect": {
+          "label": "Confirming it is the smallest",
+          "task": "Find the 120° segment above y=1 and subtract two corner pieces to get the edge pieces.",
+          "card": "circular-segment"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that four squares, eight edge pieces and four corner pieces with your areas total 4π."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-geometry-5": {
+    "practiceCard": "inscribed-angle-theorem",
+    "insight": "Angle PEQ is inscribed in the circle through P, Q and E, so it is largest when that circle is smallest. The smallest such circle that reaches another side touches AD and BC.",
+    "check": "Power of the point A: AE²=AP·AQ=(1/2)(3/2)=3/4. So AE=√3/2 and the area is √3/4, not 3/4.",
+    "diagnostic": {
+      "question": "Which step in maximizing angle PEQ needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Relating the angle to the circle",
+          "task": "For the fixed chord PQ, explain why the inscribed angle on the major arc grows as the radius shrinks.",
+          "card": "inscribed-angle-theorem"
+        },
+        "starting": {
+          "label": "Choosing the side for E",
+          "task": "Compare E at the midpoint of CD with E on side AD. Which gives the larger angle?"
+        },
+        "recognition": {
+          "label": "Seeing the tangent circle",
+          "task": "Find the circle through P and Q that is tangent to AD. Where does it touch AD?",
+          "card": "tangent-facts"
+        },
+        "carelessness": {
+          "label": "Keeping the square root",
+          "task": "Take the square root of AE²=3/4 before multiplying by PQ/2.",
+          "card": "power-of-a-point"
+        },
+        "timing": {
+          "label": "Optimizing with calculus",
+          "task": "Replace the derivative of the angle along AD with the tangency condition AE²=AP·AQ.",
+          "card": "power-of-a-point"
+        },
+        "connect": {
+          "label": "Ruling out side CD",
+          "task": "Show that a circle through P and Q with radius at most 1 cannot reach side CD."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute tan∠PEQ at your point E and compare it with √3/3, its value at E=(0,√3/2)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-geometry-6": {
+    "practiceCard": "tangent-facts",
+    "insight": "A is outside both circles and AT is tangent to both, so the tangent lengths from A along AD, AT and AB are equal. That gives the rectangle's height in terms of r.",
+    "check": "With r=(3−√5)/2≈0.382 the height is 3−r≈2.618, and the distance between the centers is √5(1−r)=1+r≈1.382.",
+    "diagnostic": {
+      "question": "Which step in finding the radius of circle P needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Equal tangent lengths",
+          "task": "From A, mark the tangency points on AD and AB. Which segments equal AT?",
+          "card": "tangent-facts"
+        },
+        "starting": {
+          "label": "Placing the centers",
+          "task": "With A at the origin and an unknown height h, write the centers of both circles."
+        },
+        "recognition": {
+          "label": "Using the shared tangent at T",
+          "task": "Explain why a line through A tangent to both circles at T gives A equal tangent lengths to each circle."
+        },
+        "carelessness": {
+          "label": "Distance between the centers",
+          "task": "Compute the horizontal and vertical offsets between the centers before squaring; the circles are externally tangent.",
+          "card": "tangent-circles"
+        },
+        "timing": {
+          "label": "Solving for h and r together",
+          "task": "Eliminate h at once with h−1=2−r, then solve one equation in r."
+        },
+        "connect": {
+          "label": "Choosing the valid root",
+          "task": "Check which root of √5|1−r|=1+r leaves circle P inside the rectangle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your radius r by computing h=3−r and the distance between the two centers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-geometry-7": {
+    "practiceCard": "parallel-lines-distance",
+    "insight": "CD lies on a line y=x+c parallel to AB. Set the chord length cut from the parabola equal to the distance between the two parallel lines.",
+    "check": "c=−2 gives side √18 and c=−6 gives side √50, so the areas are 18 and 50.",
+    "diagnostic": {
+      "question": "Which step in finding the possible square areas needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Distance between parallel lines",
+          "task": "Find the distance between y=x+4 and y=x+c.",
+          "card": "parallel-lines-distance"
+        },
+        "starting": {
+          "label": "Parametrizing side CD",
+          "task": "Explain why CD has slope 1, then write its line with one unknown intercept."
+        },
+        "recognition": {
+          "label": "Chord length from Vieta",
+          "task": "Use the sum and product of the roots of y²−y+c=0 to find (y₁−y₂)².",
+          "card": "vietas-quadratic"
+        },
+        "carelessness": {
+          "label": "Converting a height difference to a length",
+          "task": "For two points on a line of slope 1, compare their difference in y with the length of the segment."
+        },
+        "timing": {
+          "label": "Solving for C and D separately",
+          "task": "Work with the difference of the roots instead of finding each point on the parabola."
+        },
+        "connect": {
+          "label": "Keeping both squares",
+          "task": "Check that both values of c give two real intersection points and a genuine square."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "From your area, recover c using side²=2(1−4c), then check the distance between the lines."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-geometry-8": {
+    "practiceCard": "ptolemy-equilateral",
+    "insight": "For P on the arc opposite B, BP=AP+PC. Square it and use the 120° law of cosines in triangle APC.",
+    "check": "AP+PC=√46 and AP·PC=10 give the discriminant 46−40>0, so such a P exists.",
+    "diagnostic": {
+      "question": "Which step in finding BP needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Ptolemy for an equilateral triangle",
+          "task": "Apply Ptolemy's theorem to ABCP and divide by the common side length.",
+          "card": "ptolemy-equilateral"
+        },
+        "starting": {
+          "label": "Choosing triangle APC",
+          "task": "Find angle APC from the inscribed angle ABC."
+        },
+        "recognition": {
+          "label": "Linking the sum and the product",
+          "task": "Rewrite AP²+PC²+AP·PC in terms of AP+PC and AP·PC.",
+          "card": "law-cosines-60-120"
+        },
+        "carelessness": {
+          "label": "Sign of the cosine term",
+          "task": "Evaluate cos 120° before writing the law of cosines for AC²."
+        },
+        "timing": {
+          "label": "Using coordinates",
+          "task": "Replace coordinates for P with the two synthetic facts BP=AP+PC and ∠APC=120°."
+        },
+        "connect": {
+          "label": "Checking that P exists",
+          "task": "Find the largest possible AP·PC on the arc and compare it with 10."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use your BP to find AP+PC, then check that AP²+PC²+AP·PC=36 with AP·PC=10."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-general-13": {
+    "practiceCard": "turn-based-games",
+    "insight": "Red's third point must block Blue's two points, so place it between them where it also starts two red lines. One blue point cannot block both.",
+    "check": "Red's third move is forced to block, so Red cannot win in three. The fork completes on Red's fourth move.",
+    "diagnostic": {
+      "question": "Which step in the plane tic-tac-toe strategy needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Forced moves",
+          "task": "After each move, list every immediate threat for both players. Which replies are forced?",
+          "card": "turn-based-games"
+        },
+        "starting": {
+          "label": "Proving three moves are not enough",
+          "task": "After r₁ and r₂, where must Blue play, and why can no third red point then win?"
+        },
+        "recognition": {
+          "label": "Blocking and forking at once",
+          "task": "Place r₃ strictly between b₁ and b₂. Which two red lines does it start?"
+        },
+        "carelessness": {
+          "label": "Placing r₂ carefully",
+          "task": "Explain what goes wrong if r₂ lies on the line through r₁ and b₁."
+        },
+        "timing": {
+          "label": "Searching many positions",
+          "task": "Use the forced replies to reduce the game to a single line of play."
+        },
+        "connect": {
+          "label": "Checking Blue cannot block both",
+          "task": "Show that the two open segments from r₃ to r₁ and to r₂ share only r₃."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For your claimed number of moves, give Blue's best reply after each red move and check whether Red still wins."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-general-22": {
+    "practiceCard": "permutations-combinations",
+    "insight": "A smaller element m in S would give a competent subset of size m. So S is n together with n−1 elements, all larger than n.",
+    "check": "The counts for n=1,…,5 are 1, 8, 21, 20 and 5, which sum to 55.",
+    "diagnostic": {
+      "question": "Which step in counting minimally competent subsets needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Characterizing minimal sets",
+          "task": "Show that a competent set containing some m<n has a competent proper subset of size m."
+        },
+        "starting": {
+          "label": "Testing small sizes",
+          "task": "List the minimally competent subsets of sizes 1 and 2 and look for a pattern."
+        },
+        "recognition": {
+          "label": "Proving the converse",
+          "task": "If every other element exceeds n, explain why no proper subset contains its own size."
+        },
+        "carelessness": {
+          "label": "Evaluating the binomial sum",
+          "task": "Compute C(10−n, n−1) for each n, stopping when n−1 exceeds 10−n.",
+          "card": "permutations-combinations"
+        },
+        "timing": {
+          "label": "Listing subsets",
+          "task": "Replace a list of subsets with one binomial coefficient for each size n."
+        },
+        "connect": {
+          "label": "Seeing the Fibonacci pattern",
+          "task": "Compare the sum with the shallow diagonals of Pascal's triangle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Recount by size: for each n, count the choices of the other n−1 elements, then compare the totals."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-general-25": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Count the left block freely, then choose only which numbers go in each right-hand row. Each left row sends t numbers to one other row and 3−t to the remaining row.",
+    "check": "56=C(3,0)³+C(3,1)³+C(3,2)³+C(3,3)³. In 9!·56·6³ the powers of two contribute 7+3+3.",
+    "diagnostic": {
+      "question": "Which step in finding the power of two needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Separating sets from orders",
+          "task": "First choose the set of numbers in each right-hand row, then multiply by the orders within each row.",
+          "card": "permutations-combinations"
+        },
+        "starting": {
+          "label": "Fixing the left block",
+          "task": "Explain why every arrangement of the left block allows the same number of completions."
+        },
+        "recognition": {
+          "label": "Counting the row partitions",
+          "task": "Record how many numbers from each left row go to each right row in a 3×3 table with zero diagonal.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Valuation of 9!",
+          "task": "Add ⌊9/2⌋, ⌊9/4⌋ and ⌊9/8⌋.",
+          "card": "legendres-formula"
+        },
+        "timing": {
+          "label": "Computing N exactly",
+          "task": "Track only the powers of two in each factor instead of multiplying N out."
+        },
+        "connect": {
+          "label": "Including the row orders",
+          "task": "Count the orders of the three numbers in each of the three right-hand rows."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you counted the partitions another way, check that the number of right-hand row sets is 56."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-advanced-5": {
+    "practiceCard": "geometric-distribution",
+    "insight": "Once the first flip is known, Matt is waiting for the other face. That wait is geometric, with mean the reciprocal of its probability.",
+    "check": "1+1/16+16=273/16≈17.06. The rare head dominates the expected count.",
+    "diagnostic": {
+      "question": "Which step in the expected number of flips needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Geometric waiting times",
+          "task": "Find the expected number of flips until the first head when each flip is a head with probability 1/17.",
+          "card": "geometric-distribution"
+        },
+        "starting": {
+          "label": "Conditioning on the first flip",
+          "task": "Split by the first flip and write the expected number of remaining flips in each case.",
+          "card": "total-expectation"
+        },
+        "recognition": {
+          "label": "Waiting for the other face",
+          "task": "After a first tail, which outcome ends the process, and with what probability on each flip?"
+        },
+        "carelessness": {
+          "label": "Matching probabilities to cases",
+          "task": "Pair the probability of a first head with the wait for a tail, not with the wait for a head."
+        },
+        "timing": {
+          "label": "Summing an infinite series",
+          "task": "Replace the series over run lengths with the mean 1/p of a geometric wait."
+        },
+        "connect": {
+          "label": "Counting the first flip",
+          "task": "Add the first flip to the expected waiting time in each case."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Set up equations for the expected number of flips remaining after a head and after a tail, then solve them."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-advanced-6": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "Clearing denominators gives bx(k−y)=y², so b divides y². That is impossible for a squarefree b, and a repeated prime p gives the digits y=b/p and x=b/p².",
+    "check": "There are 61 squarefree integers from 1 to 100, so 100−61=39 are not squarefree.",
+    "diagnostic": {
+      "question": "Which step in counting neat bases needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Divisibility from prime factorizations",
+          "task": "Show that if b is squarefree and b divides y², then b divides y.",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "starting": {
+          "label": "Clearing the fractions",
+          "task": "Multiply x+y/b=kx/y by by and collect the terms containing k."
+        },
+        "recognition": {
+          "label": "Building the digits",
+          "task": "For b=12, use p=2 to find digits x and y that work, and check the multiple."
+        },
+        "carelessness": {
+          "label": "Inclusion–exclusion overlaps",
+          "task": "Count the integers up to 100 divisible by 4, 9, 25 or 49, subtracting the multiples of 36 and of 100.",
+          "card": "inclusion-exclusion"
+        },
+        "timing": {
+          "label": "Testing bases one at a time",
+          "task": "Find the condition on b first, then count all bases at once."
+        },
+        "connect": {
+          "label": "Checking the digits are valid",
+          "task": "Confirm that x=b/p² and y=b/p both lie strictly between 0 and b."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your criterion on b=6 and b=8: one is neat and the other is not."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-advanced-7": {
+    "practiceCard": "gamblers-ruin",
+    "insight": "This is a fair random walk between the absorbing keys 1 and 88. The chance of reaching the top first is the fraction of the distance already covered from the bottom.",
+    "check": "Middle C is 39 steps above key 1 and 48 steps below key 88: 39/(39+48)=13/29.",
+    "diagnostic": {
+      "question": "Which step in the piano walk probability needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Fair gambler's ruin",
+          "task": "For a fair walk from i between 0 and N, show that the probability of reaching N first is i/N.",
+          "card": "gamblers-ruin"
+        },
+        "starting": {
+          "label": "Defining states",
+          "task": "Let aᵢ be the probability of reaching the top first from key i. Write the equation for aᵢ.",
+          "card": "states-recursion-prob"
+        },
+        "recognition": {
+          "label": "Seeing a linear solution",
+          "task": "Show that aᵢ=(aᵢ₋₁+aᵢ₊₁)/2 makes consecutive differences equal."
+        },
+        "carelessness": {
+          "label": "Counting the steps",
+          "task": "Count the steps from key 40 down to key 1 and up to key 88."
+        },
+        "timing": {
+          "label": "Following paths",
+          "task": "Use the linear solution with boundary values 0 and 1 instead of tracking paths."
+        },
+        "connect": {
+          "label": "Simplifying the fraction",
+          "task": "Reduce 39/87 by the common factor 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your probability p with the fair-game balance 88p+1·(1−p)=40."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-algebra-1": {
+    "practiceCard": "average-speed",
+    "insight": "Average speed is total distance over total time, not the average of the speeds. Work with the time budget for the four laps.",
+    "check": "With 1-mile laps: 4/10 hour allowed, 1/3 hour used, so 1/15 hour remains for the last mile.",
+    "diagnostic": {
+      "question": "Which step in finding the last-lap speed needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Average speed",
+          "task": "Compute the time needed to cover 4 miles at an average of 10 mph.",
+          "card": "average-speed"
+        },
+        "starting": {
+          "label": "Choosing a lap length",
+          "task": "Let one lap be d miles, or simply 1 mile, and write the time for each part."
+        },
+        "recognition": {
+          "label": "Using the time remaining",
+          "task": "Subtract the time already spent from the total time allowed."
+        },
+        "carelessness": {
+          "label": "Averaging the speeds",
+          "task": "Explain why (9+9+9+v)/4=10 does not describe this situation."
+        },
+        "timing": {
+          "label": "Working with several unknowns",
+          "task": "Fix the lap length at 1 mile so that only the speed is unknown."
+        },
+        "connect": {
+          "label": "Converting time to speed",
+          "task": "Divide the last lap's distance by the time that remains."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your speed v: four miles in 3/9+1/v hours should give exactly 10 mph."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-algebra-2": {
+    "practiceCard": "first-order-recurrence",
+    "insight": "Track the amount at dawn: aₙ₊₁=1.1(aₙ−x). The tree lasts forever exactly when its starting 10 pounds is at least the fixed point 11x.",
+    "check": "At x=10/11 the tree has 10−10/11=100/11 pounds after the bird eats and 1.1·100/11=10 pounds the next dawn.",
+    "diagnostic": {
+      "question": "Which step in finding the largest sustainable x needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Fixed point of a recurrence",
+          "task": "Find L with L=1.1(L−x), then write aₙ−L in terms of a₀−L.",
+          "card": "first-order-recurrence"
+        },
+        "starting": {
+          "label": "Writing one day's update",
+          "task": "Express the next dawn's amount in terms of today's dawn amount and x.",
+          "card": "percent-change"
+        },
+        "recognition": {
+          "label": "Comparing with the start",
+          "task": "Explain why ending a day with less than 10 pounds makes every later day worse."
+        },
+        "carelessness": {
+          "label": "Order of eating and growth",
+          "task": "Subtract x before applying the 10% increase."
+        },
+        "timing": {
+          "label": "Simulating several days",
+          "task": "Replace day-by-day computation with the closed form 1.1ⁿ(10−11x)."
+        },
+        "connect": {
+          "label": "Proving the maximum",
+          "task": "Show that any x larger than 10/11 eventually leaves fewer than x pounds for the bird."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your x over two days: does the dawn amount stay at 10, fall or rise?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-advanced-1": {
+    "practiceCard": "calendar-problems",
+    "insight": "Count the one-digit-month readings first: they are the days of January through September. Every two-digit-month reading 1bc is also a valid January date.",
+    "check": "January to September has 365 minus the 92 days of October, November and December: 273.",
+    "diagnostic": {
+      "question": "Which step in counting three-digit dates needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Summing month lengths",
+          "task": "Add the days in months 1 through 9 of 2013, a common year.",
+          "card": "calendar-problems"
+        },
+        "starting": {
+          "label": "Splitting the two readings",
+          "task": "List the conditions on a, b and c for a one-digit month and for a two-digit month."
+        },
+        "recognition": {
+          "label": "Seeing the overlap",
+          "task": "Check whether 1bc, with b in {0,1,2} and c from 1 to 9, is always a valid January date."
+        },
+        "carelessness": {
+          "label": "Days written with a zero",
+          "task": "Check that a day such as 05 has b=0, while a day of 0 is not allowed."
+        },
+        "timing": {
+          "label": "Listing integers",
+          "task": "Count whole months at once instead of writing out the integers."
+        },
+        "connect": {
+          "label": "Avoiding double counting",
+          "task": "Count integers, not readings: 121 has two readings but counts once.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the integers that begin with 1 separately and check that there are 31 of them."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2018-smt-geometry-5": {
     "practiceCard": "law-of-sines",
     "insight": "Express DE/EC by bisecting the small isosceles triangle. Express AB/BC using the sine law in the original triangle, keeping track of which angle is opposite each side.",

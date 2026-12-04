@@ -2737,5 +2737,308 @@
       "elo": 1950,
       "reason": "2400 to 1950. The sine law turns the side-ratio condition into a single angle equation, comparable to the geometric correspondence in 2018 AMC 10B #17 (2000). The obtuse hypothesis selects the branch immediately."
     }
+  },
+  "2013-smt-algebra-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives (1+√13)/2. The quartic equals (x²−2)(x²−x−3), confirmed by expansion. Its real roots are about ±1.414, 2.303 and −1.303, so the largest is (1+√13)/2.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 1700,
+      "reason": "2000 to 1700. Splitting the quartic into even and odd parts exposes the common factor x²−2 in one step, and the quadratic formula finishes. This is a standard representation choice like the 1600 anchors, made slightly harder because the rational root test gives nothing."
+    }
+  },
+  "2013-smt-algebra-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 546/5. With f(a)=∛(20x+a) increasing, f(f(13))=13 forces f(13)=13, so 20x+13=2197. Substitution returns 13 for both radicals, and the left side is strictly increasing in x, so the solution is unique.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 1700,
+      "reason": "2100 to 1700. One standard observation, that an increasing function with f(f(a))=a must fix a, reduces the nested radical to a single cube. This is close to the 1600 anchors' single representation choice, with a short monotonicity justification."
+    }
+  },
+  "2013-smt-algebra-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives −11/3. Cross-multiplying yields (x²+x+1)(3x²+11x+5)=0. The first factor has no real root and neither denominator vanishes, so the real solutions are the two roots of 3x²+11x+5, about −3.135 and −0.532, summing to −11/3.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 1800,
+      "reason": "2200 to 1800. Comparing the two fractions reveals the common difference x²+x+1, and one cross-multiplication then gives a quadratic. A single structural observation that the coefficients make visible, just below the 2000 anchors."
+    }
+  },
+  "2013-smt-algebra-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 30. The alternating sum equals a²+b²+c²+ab+bc+ca, checked symbolically and on (0,1,2), where both sides are 7. The pairwise sums 2√7, 2√3 and 2√5 give 30, and a 30-digit numerical evaluation of the original expression agrees.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2500,
+      "elo": 2050,
+      "reason": "2500 to 2050. Recognizing the alternating sum as a complete symmetric polynomial is one standard identity; the second step is choosing pairwise sums, each of which is a single radical. Two linked observations with light computation, in the upper half of the 2000 band."
+    }
+  },
+  "2013-smt-geometry-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives π/3+1−√3. Integration gives the corner piece ≈0.3151 and an edge piece ≈0.9132. Four squares, eight edge pieces and four corner pieces total 4π exactly, and the corner piece is the smallest.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 1750,
+      "reason": "2000 to 1750. The corner piece is a 30° sector minus two congruent triangles, and the only observation is the 30-60-90 position of the arc endpoints. Comparing with the edge pieces is one subtraction. Slightly above the 1600 anchors' standard decomposition."
+    }
+  },
+  "2013-smt-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives √3/4. A boundary search of angle PEQ finds the maximum 30° at (0,√3/2) and (2,√3/2); the midpoint of CD gives only about 28.1°. The triangle has base 1 and height √3/2. Points of side AB give a degenerate angle and no triangle, so the intended maximum is off that side. The imported key was 3/4, with the radical dropped; Practice now grades √3/4.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 1850,
+      "reason": "2300 to 1850. The maximum-angle principle, the smallest circle through P and Q that reaches a side, is a standard observation, and the power of A then gives AE directly. One structural relationship with a short finish, in the lower part of the 2000 band."
+    }
+  },
+  "2013-smt-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives (3−√5)/2. With r≈0.382 and height 3−r≈2.618, the center distance equals 1+r exactly, and AT is perpendicular to OP at the tangency point, so AT is the common tangent. The other root of √5|1−r|=1+r does not fit in the rectangle.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2500,
+      "elo": 2000,
+      "reason": "2500 to 2000. Equal tangent lengths from A link the unknown height to r, and the tangency of the circles gives one Pythagorean equation. Two short standard deductions, comparable to the 2000 anchors."
+    }
+  },
+  "2013-smt-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 68. For c=−2 the points are (1,−1) and (4,2), and for c=−6 they are (4,−2) and (9,3). In each case CD² equals the squared distance to y=x+4, giving areas 18 and 50.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 1850,
+      "reason": "2400 to 1850. The parallel side leaves one parameter; the chord length from Vieta and the distance between parallel lines give a quadratic. A standard coordinate setup with one equation, near the lower edge of the 2000 band."
+    }
+  },
+  "2013-smt-geometry-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives √46. A numerical search on arc AC finds the point with AP·PC=10 and measures BP≈6.7823, matching √46. The arc's largest product, at its midpoint, is 12, so the point exists.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 1800,
+      "reason": "2200 to 1800. Ptolemy's corollary for an equilateral triangle and the 120° law of cosines are two standard facts that combine directly. Easier than the 2000 anchors because no hidden relationship has to be invented."
+    }
+  },
+  "2013-smt-general-13": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 4. Blue's forced block after two red points rules out three moves. Red's forced block between b₁ and b₂ also creates two open segments from r₃ that share only r₃, so one blue point cannot stop both and Red wins with the fourth point.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 1900,
+      "reason": "2000 to 1900. The lower bound and the strategy rest on forced replies: Blue's block after two red points, then Red's block that also creates a fork. Close to the 2000 anchors, slightly simpler because each step is forced."
+    }
+  },
+  "2013-smt-general-22": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 55. A brute-force check of all subsets of {1,…,10} finds exactly 55 minimally competent subsets, matching the sum of C(10−n,n−1) over n=1,…,5.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 1800,
+      "reason": "2300 to 1800. One characterization, that every other element exceeds n, reduces the count to a short binomial sum. A single structural observation with a direct finish, just below the 2000 anchors."
+    }
+  },
+  "2013-smt-general-25": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 13. Enumerating all ordered partitions of {1,…,9} into three triples finds 56 that avoid the given rows, so N=9!·56·6³=4,389,396,480, whose 2-adic valuation is 13.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2600,
+      "elo": 2000,
+      "reason": "2600 to 2000. Separating the left block from the right-hand row sets, then counting the zero-diagonal 3×3 table, is one structural step; the 2-adic valuation is routine. Comparable to the 2000 anchors."
+    }
+  },
+  "2013-smt-advanced-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 273/16. Summing n·P(stop at flip n) exactly over n≥2 also gives 17.0625=273/16.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/advanced-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 1500,
+      "reason": "2000 to 1500. Conditioning on the first flip leaves two geometric waiting times. A standard representation with a direct finish, comparable to the 1600 anchors."
+    }
+  },
+  "2013-smt-advanced-6": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 39. A search over all digit pairs for every base 2 to 100 finds exactly 39 neat bases, and they are exactly the non-squarefree integers in that range.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/advanced-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2500,
+      "elo": 2100,
+      "reason": "2500 to 2100. Clearing denominators gives b | y², and both the squarefree obstruction and the matching construction must be found before a routine inclusion–exclusion count. Two linked deductions, in the upper part of the 2000 band."
+    }
+  },
+  "2013-smt-advanced-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 13/29. Solving the 88-state linear system numerically gives a₄₀≈0.448276=13/29.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/advanced-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 1550,
+      "reason": "2400 to 1550. A fair walk between two absorbing ends is the standard gambler's-ruin setting; the only care is counting 39 of the 87 steps. Comparable to the 1600 anchors' direct use of a familiar representation."
+    }
+  },
+  "2013-smt-algebra-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 15 on both papers. With 1-mile laps the time budget is 2/5 hour, the first three laps use 1/3 hour, and the last mile in the remaining 1/15 hour needs 15 mph. The General #6 statement is identical, so the two appearances are linked.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/algebra-solutions.pdf",
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Keep 1100. Average speed is total distance over total time, and one subtraction of times finishes. A familiar rule with one trap, averaging the speeds, between the 800 and 1200 anchors."
+    }
+  },
+  "2013-smt-algebra-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 10/11 on both papers. The closed form aₙ−11x=1.1ⁿ(10−11x) shows the tree lasts forever exactly when x≤10/11; a 100,000-day simulation agrees at x=10/11 and fails just above it. The General #9 statement is identical, so the two appearances are linked.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/algebra-solutions.pdf",
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Keep 1300. One day's update and its fixed point decide the question, a familiar rule with one condition to track, in line with the 1200 anchor. The official one-day check needs the fixed-point argument to show larger x fails."
+    }
+  },
+  "2013-smt-advanced-1": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 273 on both papers. A check of all integers from 100 to 999 against both readings in the common year 2013 finds exactly 273. The General #21 statement is identical, so the two appearances are linked.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/advanced-solutions.pdf",
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1600,
+      "elo": 1500,
+      "reason": "1600 to 1500. Summing nine month lengths and noticing that every two-digit-month reading is already a January date finishes the count. A standard case split with a direct finish, at the 1600 anchors' level or slightly below."
+    }
+  },
+  "2013-smt-geometry-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives √35/72. With M at the origin, coordinates give the four face incenters; the two pairs of lines meet exactly (residual below 10⁻¹⁴), and XY≈0.0821678=√35/72. The imported key 35/72 dropped the square root; Practice now grades √35/72.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3000,
+      "elo": 2450,
+      "reason": "3000 to 2450. Symmetry puts X and Y on MN; in each symmetric cross-section the incenter ratio on a bisector feeds a mass-point computation, and MN comes from two right triangles. Several linked standard deductions with substantial work, at the 2400 anchor."
+    }
+  },
+  "2013-smt-general-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 12√5. The diagonals are 6 and 12, so each side is √(3²+6²)=3√5. The imported key √125=5√5 did not match; Practice now grades 12√5.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Keep 1100. Two familiar rhombus facts, the area from the diagonals and the perpendicular bisecting diagonals, apply in sequence. A familiar rule with one step to track, near the 1200 anchor."
+    }
   }
 }
