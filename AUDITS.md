@@ -180,7 +180,7 @@ The app-wide Special:Statistics personal summary lists Practice sets and Learn p
 
 The final pass reconciled the full problem index with the live key registries. The 19,456 entries have 19,419 automatic grades, 20 voids and 17 self-checks. The final self-check review voided five printed questions with undefined results and the 2015 MMATHS probability question whose exact threshold is impractical to compute by hand. The remaining cases have review notes and are listed by problem. [Short-response audit and inventory](tools/answer-keys/short-answers.md) · [Multiple-choice audit](tools/answer-keys/README.md)
 
-Validation covers every indexed grading disposition, every registered short-answer submission, mixed correct and incorrect alternatives, persisted grades and void behavior. The browser checks exercise a past-paper flow and verify that a voided slot requires no answer and appears in review. [Test and handoff instructions](PLAN.md#current-state-updated-2026-11-24)
+Validation covers every indexed grading disposition, every registered short-answer submission, mixed correct and incorrect alternatives, persisted grades and void behavior. The browser checks exercise a past-paper flow and verify that a voided slot requires no answer and appears in review. [Test and handoff instructions](PLAN.md) (Current state, "Practice grading handoff")
 
 ## Topic tree
 

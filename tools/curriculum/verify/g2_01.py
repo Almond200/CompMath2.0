@@ -42,13 +42,16 @@ for n in range(3, 13):
     pts = reg(n, 1); s_ = d(pts[0], pts[1]); a_ = sp.cos(pi / n)
     assert eq(area(pts), n * s_ * a_ / 2) and eq(1 - a_ ** 2, s_ ** 2 / 4)
 V["c-open"] = sp.Integer(12 - 2) * 180 / 12
-V["c-apothem"] = sp.sqrt(13 ** 2 - 5 ** 2)
+Ro = 1 / sp.sin(pi / 8); assert eq(Ro * sp.cos(pi / 8), 1 + S(2)) and eq(d(*reg(8, Ro)[:2]), 2)   # c-apothem: a real octagon
+V["c-apothem"] = (1 + S(2)) ** 2 + 1; assert eq(V["c-apothem"], Ro ** 2) and eq(V["c-apothem"], 4 + 2 * S(2))
 assert eq(area(reg(6, 4)), 24 * S(3)) and eq(sp.cos(pi / 6) * 4, 2 * S(3))                     # ex-hex4
 assert eq(sp.cos(pi / 6) ** 2, R(3, 4)); V["p-utah11"] = "E"; LETTER["2011-utah-state-math-contest-junior-15"] = ("E", R(3, 4))
 def annulus(n, s_=2): r_ = s_ / (2 * sp.sin(pi / n)); a_ = s_ / (2 * sp.tan(pi / n)); return sp.simplify(pi * (r_ ** 2 - a_ ** 2))
 assert eq(annulus(5), annulus(7)) and eq(annulus(5), pi); V["p-amc09"] = "C"; LETTER["2009-amc-12a-19"] = ("C", 0)
 sides = {n: sp.simplify(d(*reg(n, 1)[:2]) ** 2) for n in (12, 13, 15, 18, 20)}
 assert [n for n, v in sides.items() if eq(v, 2 - S(3))] == [12]
+assert eq(R(1, 4) + (1 - S(3) / 2) ** 2, 2 - S(3))                                              # the 30-60-90 route in the solution
+assert all(float(sides[a]) > float(sides[b]) for a, b in ((12, 13), (13, 15), (15, 18), (18, 20)))   # more sides, shorter side
 V["p-columbus12"] = "E"; LETTER["2012-columbus-state-tournament-26"] = ("E", 12)
 
 # ---- G2.1.2: angles ----
@@ -99,7 +102,7 @@ k = sp.Symbol("k", positive=True); V["p-reverse"] = sp.solve(sp.Eq(R(2, 3) * k *
 # ---- G2.1.5: dodecagons ----
 for s_ in (1, 2):
     assert eq(area(reg(12, s_ / (2 * sp.sin(pi / 12)))), (6 + 3 * S(3)) * s_ ** 2)            # hexagon + 6 squares + 6 triangles
-assert eq(area(reg(12, 1)), 3); LETTER["1962-ahsme-18"] = ("A", 3); V["c-dodec"] = 6
+assert eq(area(reg(12, 1)), 3); LETTER["1962-ahsme-18"] = ("A", 3); V["c-dodec"] = 360 - 120 - 90 - 90
 assert eq(pi * 16 - area(reg(12, 4)), 16 * pi - 48); V["p-pumac15"] = 16 + 48
 d12 = reg(12, 1); s1 = d(d12[0], d12[1]); mids = [(d12[i] + d12[(i + 1) % 12]) / 2 for i in range(12)]
 ap = mids[0].norm(); h_eq = S(3) / 2 * s1
@@ -122,7 +125,7 @@ assert eq(area(mo) / area(o), R(1, 2) + S(2) / 4); V["p-umd01"] = "D"; LETTER["2
 
 # ---- G2.1.7: pentagons and equiangular polygons ----
 phi = (1 + S(5)) / 2
-p5 = reg(5, 1); assert eq(d(p5[0], p5[2]) / d(p5[0], p5[1]), phi); V["c-golden"] = "A"
+p5 = reg(5, 1); assert eq(d(p5[0], p5[2]) / d(p5[0], p5[1]), phi); V["c-golden"] = 2 / phi; assert eq(2 / phi, S(5) - 1)
 P5 = reg(5, 1); A5, B5, C5, D5, E5 = P5; Pq = inter(A5, C5, B5, E5); Qq = inter(A5, D5, B5, E5); sd = d(A5, B5)   # c-similar, ex-pentagram
 assert abs(ang(A5, B5, Pq) - 36) < 1e-9 and abs(ang(B5, A5, Pq) - 36) < 1e-9; V["c-similar"] = "A"
 phi = (1 + S(5)) / 2
@@ -143,7 +146,8 @@ for l1, l2 in ((R(1, 5), R(1, 5)), (R(3, 20), R(1, 4))):                        
     for i5 in range(5):                                       # tip over side i5: where the lines of sides i5-1 and i5+1 meet
         a1, a2 = pv[(i5 - 1) % 5], pv[i5]; b1, b2 = pv[(i5 + 1) % 5], pv[(i5 + 2) % 5]
         tip = inter(a1, a2, b1, b2); legs += d(tip, pv[i5]) + d(tip, pv[(i5 + 1) % 5])
-    assert abs(float(legs) - 1 / math.cos(math.radians(72))) < 1e-12
+        assert abs(float(d(tip, pv[i5]) - phi * d(pv[i5], pv[(i5 + 1) % 5]))) < 1e-12           # each tip is a golden triangle: legs phi * L
+    assert abs(float(legs) - 1 / math.cos(math.radians(72))) < 1e-12 and abs(float(legs - 2 * phi)) < 1e-12
 V["p-amc13"] = "A"; LETTER["2013-amc-12b-16"] = ("A", 0)
 A5, B5, C5, D5, E5 = reg(5, 1, 90)[0], reg(5, 1, 90)[4], reg(5, 1, 90)[3], reg(5, 1, 90)[2], reg(5, 1, 90)[1]
 tt = sp.Symbol("tt"); F = B5 + tt * (C5 - B5); Gg = sp.Matrix([-F[0], F[1]])                    # symmetric about the axis through A
@@ -185,6 +189,10 @@ assert region_counts(2) == {3, 4}; V["p-hmmt16"] = min(n for n in range(1, 10) i
 for n in range(3, 10):                                                                            # bounded regions = total - 2n unbounded
     assert regions_by_insertion([(1, kk, kk * kk) for kk in range(n)]) - 2 * n == math.comb(n - 1, 2)
 V["p-pumac14"] = math.comb(13, 2)
+for arr in ([(1, 0, 0), (1, 0, 1), (0, 1, 0), (1, 1, 5)], [(1, 0, 0), (0, 1, 0), (1, 1, 0), (1, -1, 0), (1, 2, 7)],
+            [(1, 0, 0), (1, 0, 1), (1, 0, 2), (0, 1, 0), (0, 1, 1)], [(1, 0, 0), (0, 1, 0), (1, 1, 0), (1, 2, 3), (2, 1, 3), (1, -3, 4)]):
+    nn = len(arr); assert regions_by_insertion(arr) - 2 * nn <= math.comb(nn - 1, 2)          # degenerate: never more bounded regions
+    assert regions_by_insertion(arr) <= 1 + nn + math.comb(nn, 2)
 
 # ---- review ----
 assert [n for n in range(3, 40) if 144 + 2 * sp.Integer(n - 2) * 180 / n == 360] == [5]; V["r-ahsme94"] = "A"; LETTER["1994-ahsme-26"] = ("A", 5)
@@ -204,16 +212,24 @@ assert sp.fraction(sp.Rational(84) * R(7, 13) * R(13, 15))[1] == 5; V["r-utah16"
 V["r-lehigh99"] = 4 * math.comb(8, 2)
 q18 = reg(18, 1, 90); Oo = sp.zeros(2, 1)
 Pm = (q18[0] + q18[2]) / 2; Qm = (q18[3] + Oo) / 2; assert abs(ang(Pm, Oo, Qm) - 30) < 1e-9; V["r-pumac09"] = 30
+Zm = q18[0] / 2                                                                                   # the midpoint of OA: 1/2 from O, P and Q
+assert all(eq(d(Zm, X_), R(1, 2)) for X_ in (Oo, Pm, Qm)) and abs(ang(Zm, Oo, Qm) - 60) < 1e-9
 pts = walk([1, S(2) / 2] * 4, 45); assert eq(pts[-1].norm(), 0) and eq(area(pts[:8]), R(7, 2))
 V["r-amc05"] = "A"; LETTER["2005-amc-10a-20"] = ("A", R(7, 2))
 h = reg(6, 1); V["r-smt13"] = area([(h[0] + h[1]) / 2, (h[2] + h[3]) / 2, (h[4] + h[5]) / 2]) / area(h)
 assert [n for n in (8, 10, 12, 15, 18) if eq(area(reg(n, 1)), 3)] == [12]; V["r-ahsme61"] = "C"; LETTER["1961-ahsme-32"] = ("C", 12)
 V["r-umd01"] = V.pop("p-umd01")
+o8 = reg(8, 1 / sp.sin(pi / 8)); ap8 = ((o8[0] + o8[1]) / 2).norm(); assert eq(ap8, 1 + S(2)) and eq(o8[0].norm() ** 2, 4 + 2 * S(2))
+assert eq((3 + 2 * S(2)) / (4 + 2 * S(2)), R(1, 2) + S(2) / 4) and eq((3 + 2 * S(2)) * (4 - 2 * S(2)), 4 + 2 * S(2))
 
 # ---- challenge ----
 d12 = reg(12, 1); lines = [(d12[i], d12[(i + 5) % 12]) for i in range(12)]
 small = [inter(*lines[i], *lines[(i + 1) % 12]) for i in range(12)]
 V["ch-pumac08"] = sp.nsimplify(sp.simplify(area(small) / area(d12)))
+Nf = (d12[0] + d12[5]) / 2; Mf = (d12[0] + d12[1]) / 2                                            # ON = AM: the inner apothem is half the outer side
+assert eq(Nf.norm(), d(d12[0], Mf)) and eq(Nf.norm(), d(d12[0], d12[1]) / 2)
+d12u = reg(12, 1 / (2 * sp.sin(pi / 12))); assert eq(((d12u[0] + d12u[1]) / 2).norm(), 1 + S(3) / 2)
+assert eq((R(1, 2) / (1 + S(3) / 2)) ** 2, 7 - 4 * S(3))
 B_, C_ = sp.Matrix([0, 0]), sp.Matrix([1, 0]); A_ = sp.Matrix([R(1, 2), S(3) / 2]); E_, D_ = sp.Matrix([0, -1]), sp.Matrix([1, -1])
 dd = [D_, E_]; rm = sp.Matrix([[sp.cos(pi / 6), -sp.sin(pi / 6)], [sp.sin(pi / 6), sp.cos(pi / 6)]])
 for _ in range(10): dd.append(sp.simplify(dd[-1] + rm * (dd[-1] - dd[-2])))
@@ -221,6 +237,7 @@ assert sum(p[1] for p in dd) / 12 < -1                                          
 F_, N_ = dd[2], dd[10]
 def circR(a, b, c): return sp.simplify(d(a, b) * d(b, c) * d(c, a) / (4 * area([a, b, c])))
 V["ch-hmmt22"] = sp.nsimplify(sp.simplify(pi * circR(A_, F_, N_) ** 2))
+assert all(eq(d(D_, X_) ** 2, 2 + S(3)) for X_ in (A_, F_, N_)) and eq((1 + S(3) / 2) ** 2 + R(1, 4), 2 + S(3))
 r = sp.Symbol("r", positive=True); pts = walk([1, r, 1, r, 1, r], 60)
 rs = sp.solve(sp.Eq(area([pts[0], pts[2], pts[4]]), R(7, 10) * area(pts[:6])), r)
 assert eq(sum(rs), 6) and all(v > 0 for v in rs); V["ch-amc10"] = "E"; LETTER["2010-amc-10a-19"] = ("E", 6)

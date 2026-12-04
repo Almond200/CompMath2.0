@@ -16,6 +16,16 @@
 
 **Problem diagnostics checkpoint (2026-11-28).** Migrated primary and alternate solution card fields and checked four problems across four subjects. Follow-up choices can now select different study activities in Practice review and Arena. Topic ancestry follows the topic tree. The audit is paused. [Reviewed examples and resumption instructions](PLAN.md)
 
+**2026-12-04**
+
+- **G2.1 Polygons: batch 6 chapter pass (Stage C).** Read as a student against the B6 §2 checklist (packet G2.1 §7):
+  - **Defects fixed.** A Checkpoint asked for the apothem of a regular polygon with side 10 and circumradius 13, which does not exist; it now uses a real octagon. The bounded-region count's proof was a sketch; it now follows each piece of the new line and also proves that general position is the maximum. The octagon's middle diagonal is now $BE$, which runs straight across the square, and the octagon figure is labelled.
+  - **Solutions through the chapter's own methods.** Seven solutions no longer use coordinates or trigonometry: 2012 Columbus 26 (moved to G2.1.5), 2013 AMC 12B 16, 2001 UMD 25, 2009 PUMaC A G4 (a hidden circle), 2008 PUMaC A G3, 2022 HMMT Nov Gen 6 and 2010 AMC 10A 19.
+  - **Teaching order.** G2.1.5 opens with the 1962 AHSME Example and a gap-angle Checkpoint before the theorem.
+  - **Figures and hints.** Ten new computed figures, so every Example has, or cites, one. Eight hard problems have hints.
+  - **Verification.** The script now checks the new routes as well as the answers.
+- **Shared Markdown.** AUDITS.md linked to a dated PLAN heading that no longer exists; it now links to PLAN.md. PR #509 (Geometry II review, part 1, merged 2026-11-29) is the set of 2026-11-29 entries below on hints and the G2.9–G2.12 diagrams. Codex's open PR #515 changes no answer key of a problem placed in the new books.
+
 **2026-11-29**
 
 - **G2.10 Example diagrams (batch 6, Stage C).** Seven new figures: two paths that cross without a collision, the unit circle cut by $X+Y=0.1$ (2022 UMD 11), the cusp of $y^2=x^3$, the one branch of a hyperbola that $t>0$ traces, the storm at closest approach (1997 AIME 7), the billiard path unfolded through reflected boxes, and the circle of midpoints (1954 AHSME 39). The lines-through-a-point Example now cites the envelope figure.
