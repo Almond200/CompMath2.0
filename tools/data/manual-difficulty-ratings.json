@@ -6571,16 +6571,16 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the fold doubles an angle; law of cosines."
     ],
     "2021 SMT Geometry, Problem 2": [
-      2000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): lens of two equal circles from BD."
+      1950,
+      "2000 to 1950. The horizontal setbacks play the same role as in 2018 AMC 10B #17 (2000); subtracting squared legs determines them. The standard equal-radius lens formula follows from two equilateral triangles."
     ],
     "2021 SMT Geometry, Problem 3": [
       1900,
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the map parametrises the unit circle."
     ],
     "2021 SMT Geometry, Problem 4": [
-      2100,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): each step scales by r/R; a geometric series of areas."
+      1850,
+      "2100 to 1850. Identifying the shared circle converts the infinite construction to a fixed scale ratio, a shorter geometric reduction than 2018 AMC 10B #17 (2000). Heron’s formula and the geometric sum complete it."
     ],
     "2021 SMT Geometry, Problem 5": [
       1850,
@@ -23968,11 +23968,11 @@
     ],
     "2022 BMT Discrete Math, Problem 8": [
       2100,
-      "Reviewed against the printed paper. Encode the recurrence by a Gaussian-integer product, then use the binomial theorem modulo 31."
+      "Retained 2100. Recognizing one complex multiplication and using prime-exponent binomial reduction combine two short observations beyond the power simplification in 2018 AMC 10B #16 (2000). No iteration remains."
     ],
     "2022 BMT Discrete Math, Problem 9": [
-      2730,
-      "Reviewed against the printed paper. Extract the even parity coefficient of the binomial product and use Lucas separately for the two prime moduli."
+      2500,
+      "2730 to 2500. Deriving the parity filter and then finding the two prime-modulus coefficients requires linked ideas comparable to 2007 AIME I #9 (2400). Factoring 42²−1 identifies the two primes without a search."
     ],
     "2022 BMT Discrete Math, Problem 10": [
       2860,
@@ -25831,12 +25831,12 @@
       "Relate a right-triangle hypotenuse and its area through its projection onto a circle diameter. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2018 PUMaC Division A Geometry, Problem 3": [
-      2020,
-      "Recognize the incenter-excenter diameter circle and reflect a side intersection across the internal angle bisector. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      1850,
+      "2020 to 1850. The right angle between the two bisectors at C and the symmetry of the diameter circle yield AD=AC directly. This is slightly shorter than justifying equal setbacks before applying a right triangle in 2018 AMC 10B #17 (2000)."
     ],
     "2018 PUMaC Division A Geometry, Problem 4": [
-      2520,
-      "Find the pedal line of a circumcircle point, identify an equilateral triangle and compute a derived chordal area. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2300,
+      "2520 to 2300. The coordinate axes remove the Simson-line construction. Tracking two second intersections and choosing the correct minor arc still requires several linked deductions, close to 2007 AIME I #9 (2400)."
     ],
     "2018 PUMaC Division A Geometry, Problem 5": [
       2350,
@@ -25867,16 +25867,16 @@
       "Relate a right-triangle hypotenuse and its area through its projection onto a circle diameter. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2018 PUMaC Division B Geometry, Problem 4": [
-      2020,
-      "Recognize the incenter-excenter diameter circle and reflect a side intersection across the internal angle bisector. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      1850,
+      "2020 to 1850. The right angle between the two bisectors at C and the symmetry of the diameter circle yield AD=AC directly. This is slightly shorter than justifying equal setbacks before applying a right triangle in 2018 AMC 10B #17 (2000)."
     ],
     "2018 PUMaC Division B Geometry, Problem 5": [
       1950,
       "Use a radical axis and equal tangent lengths in a rectangle; the official source also accepts the endpoint tangent giving a second area. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2018 PUMaC Division B Geometry, Problem 6": [
-      2520,
-      "Find the pedal line of a circumcircle point, identify an equilateral triangle and compute a derived chordal area. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2300,
+      "2520 to 2300. The coordinate axes remove the Simson-line construction. Tracking two second intersections and choosing the correct minor arc still requires several linked deductions, close to 2007 AIME I #9 (2400)."
     ],
     "2018 PUMaC Division B Geometry, Problem 7": [
       2350,

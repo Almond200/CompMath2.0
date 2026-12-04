@@ -1907,5 +1907,97 @@
       "elo": 1950,
       "reason": "2300 to 1950. Inferring the common axis from two equal-level pairs is comparable to the equal-setback deduction in 2018 AMC 10B #17 (2000). The AP fixes the offset ratio immediately, leaving two linear equations in the vertex height and d²."
     }
+  },
+  "2022-bmt-discrete-math-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 3010. The recurrence is complex multiplication; raising the multiplier to the 31st power conjugates it modulo 31. Its 32nd power is its norm 10.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2022/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Retained 2100. Recognizing one complex multiplication and using prime-exponent binomial reduction combine two short observations beyond the power simplification in 2018 AMC 10B #16 (2000). No iteration remains."
+    }
+  },
+  "2022-bmt-discrete-math-9": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 1355. Averaging the signed and unsigned coefficient counts selects even box sizes. Prime-exponent reduction gives residues 2 modulo 41 and 22 modulo 43.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2022/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2730,
+      "elo": 2500,
+      "reason": "2730 to 2500. Deriving the parity filter and then finding the two prime-modulus coefficients requires linked ideas comparable to 2007 AIME I #9 (2400). Factoring 42²−1 identifies the two primes without a search."
+    }
+  },
+  "2018-pumac-division-a-geometry-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton divisions give 22. The internal and external bisectors put C and B on the diameter circle. Reflection across the A-bisector identifies D as the image of C, making BC unnecessary.",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/5bfb8c68f950b75bc4d69506/1543212136429/Geometry+A+Solutions.pdf",
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/5bfb8cf74d7a9c8adb3cb33f/1543212279456/Geometry+B+Solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2020,
+      "elo": 1850,
+      "reason": "2020 to 1850. The right angle between the two bisectors at C and the symmetry of the diameter circle yield AD=AC directly. This is slightly shorter than justifying equal setbacks before applying a right triangle in 2018 AMC 10B #17 (2000)."
+    }
+  },
+  "2018-pumac-division-a-geometry-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton papers give 23 via a Simson-line construction. Coordinates along the two perpendicular legs give one circle equation, a vertical base and a quadratic for the horizontal offset of J. The minor-arc condition selects the larger root.",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/5bfb8c68f950b75bc4d69506/1543212136429/Geometry+A+Solutions.pdf",
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/5bfb8cf74d7a9c8adb3cb33f/1543212279456/Geometry+B+Solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2520,
+      "elo": 2300,
+      "reason": "2520 to 2300. The coordinate axes remove the Simson-line construction. Tracking two second intersections and choosing the correct minor arc still requires several linked deductions, close to 2007 AIME I #9 (2400)."
+    }
+  },
+  "2021-smt-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 14450π/3 − 7225√3/2. Subtracting the trapezoid leg equations determines the common radius. Two 120-degree segments give the exact overlap area. No matching General appearance was found.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2021/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 1950,
+      "reason": "2000 to 1950. The horizontal setbacks play the same role as in 2018 AMC 10B #17 (2000); subtracting squared legs determines them. The standard equal-radius lens formula follows from two equilateral triangles."
+    }
+  },
+  "2021-smt-geometry-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 845/33. The common circle at each step is the old incircle and the new circumcircle. The side lengths form a geometric series with ratio 32/65. No matching subject–General pair was found.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2021/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 1850,
+      "reason": "2100 to 1850. Identifying the shared circle converts the infinite construction to a fixed scale ratio, a shorter geometric reduction than 2018 AMC 10B #17 (2000). Heron’s formula and the geometric sum complete it."
+    }
   }
 }

@@ -1,5 +1,267 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2021-smt-geometry-4": {
+    "practiceCard": "circumradius-area",
+    "insight": "Compare circumradii of consecutive similar triangles. The later circumradius is exactly the earlier inradius.",
+    "check": "The first term of the sum is 13. The common ratio is smaller than one, so the total must be greater than 13 and finite.",
+    "diagnostic": {
+      "question": "Which step in summing the nested side lengths needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Choosing the radii to compare",
+          "task": "Name the circle that is both tangent to the old triangle and passes through the three new vertices. Which radii does this equate?",
+          "card": "circumradius-area"
+        },
+        "starting": {
+          "label": "Finding the original area",
+          "task": "Compute the semiperimeter of the 13–14–15 triangle and substitute its four Heron factors."
+        },
+        "recognition": {
+          "label": "Recovering the inradius",
+          "task": "Divide the triangle area by its semiperimeter and verify the result by decomposing into three triangles.",
+          "card": "inradius-area"
+        },
+        "carelessness": {
+          "label": "Inverting the scale ratio",
+          "task": "Compare the later circumradius with the earlier circumradius. Ensure that your factor shrinks the sides."
+        },
+        "timing": {
+          "label": "Constructing every triangle",
+          "task": "Use similarity to show r/R has the same value at each stage, independent of how the inscribed triangle is rotated."
+        },
+        "connect": {
+          "label": "Including the original side",
+          "task": "Write the first three terms beginning at i=0 and apply the infinite geometric series formula.",
+          "card": "geometric-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your total S satisfies S=13+(32/65)S."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-smt-geometry-2": {
+    "practiceCard": "circular-segment",
+    "insight": "The circle radius equals the distance between centers. This makes an equilateral triangle on each side of BD, fixing the sector angles.",
+    "check": "The radius should be 85. Each of the two circular segments has sector angle 120° and its triangular part has area √3r²/4.",
+    "diagnostic": {
+      "question": "Which step in finding the lens area needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Determining the sector angles",
+          "task": "Join each circle intersection to the centers. Use the two equilateral triangles to find the full central angle.",
+          "card": "circular-segment"
+        },
+        "starting": {
+          "label": "Finding the horizontal offsets",
+          "task": "Let the left offset be u. Express the right offset using the difference between the two base lengths."
+        },
+        "recognition": {
+          "label": "Eliminating the altitude",
+          "task": "Write the squared-length equations for both legs and subtract to remove h².",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Choosing the diagonal instead of a leg",
+          "task": "After finding the left setback, add the short base to get the horizontal component of BD."
+        },
+        "timing": {
+          "label": "Calculating more lengths than needed",
+          "task": "Carry r² through the area formula; identify which squared diagonal already gives it."
+        },
+        "connect": {
+          "label": "Finding the triangular part of a segment",
+          "task": "For a segment with angle 120°, compute the area of its central triangle from two radii and the sine of their included angle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare your answer divided by r² with 2π/3−√3/2, the lens area for unit radius."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-pumac-division-a-geometry-4": {
+    "practiceCard": "circle-equation",
+    "insight": "Put A at the origin and AC on the horizontal axis. Both perpendicular feet then have one zero coordinate, and FH is vertical.",
+    "check": "The correct J lies below AC and to the right of x=6. Its distance from line FH is horizontal.",
+    "diagnostic": {
+      "question": "Which part of finding the area of FHJ needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Writing the circumcircle equation",
+          "task": "Start with x²+y²=ux+vy through the origin. Substitute the intercepts B and C to determine u and v.",
+          "card": "circle-equation"
+        },
+        "starting": {
+          "label": "Finding the coordinates of D",
+          "task": "Use the slope of the 60° ray, substitute in the circumcircle, and discard its intersection A.",
+          "card": "coordinate-bash"
+        },
+        "recognition": {
+          "label": "Finding the second vertical intersection",
+          "task": "Set x=6 in the circle equation. Use the sum of its two y-roots together with the known ordinate of D."
+        },
+        "carelessness": {
+          "label": "Choosing the wrong arc",
+          "task": "Mark the center relative to AC. Decide which side of the chord contains the minor arc and test the sign of the ordinate of J."
+        },
+        "timing": {
+          "label": "Computing extra side lengths",
+          "task": "Use FH as a vertical base. Which single coordinate of J gives its altitude?"
+        },
+        "connect": {
+          "label": "Getting the horizontal offset",
+          "task": "Solve x²−9x+9=0, choose the correct root and subtract 6 before multiplying by half the base.",
+          "card": "quadratic-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that FH=2√3 and that the area simplifies to a positive difference of two square-free radicals."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-pumac-division-a-geometry-3": {
+    "practiceCard": "thales-theorem",
+    "insight": "The circle is symmetric in its diameter line, which is also the A-angle bisector. Find a known point on the circle to reflect.",
+    "check": "Since 70/3 is larger than 17, the reflected point on ray AB lies beyond B as required.",
+    "diagnostic": {
+      "question": "Which step in finding BD needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Putting C on the diameter circle",
+          "task": "Explain why the internal and external angle bisectors at C meet at right angles. Apply the diameter-circle criterion.",
+          "card": "thales-theorem"
+        },
+        "starting": {
+          "label": "Choosing the axis of reflection",
+          "task": "Locate both I and the excenter opposite A on the same line through A. Identify the rays exchanged by that line.",
+          "card": "reflect-across-the-line"
+        },
+        "recognition": {
+          "label": "Identifying the second intersection",
+          "task": "Prove that B also lies on the circle, and that the image of C lies strictly farther from A than B."
+        },
+        "carelessness": {
+          "label": "Subtracting lengths in the wrong order",
+          "task": "Write the ordered points along ray AB. Express BD using AD and AB before inserting any numbers."
+        },
+        "timing": {
+          "label": "Trying to use all three side lengths",
+          "task": "Look for a symmetry taking AC to AD, and check which supplied length then drops out."
+        },
+        "connect": {
+          "label": "Using the excenter at the correct vertex",
+          "task": "Draw the internal bisector at A and the external one at C. Mark where the excenter opposite A lies."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check whether your value of AD equals AC and whether it selects the circle intersection beyond B."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmt-discrete-math-9": {
+    "practiceCard": "roots-of-unity-filter",
+    "insight": "Apply the sign only to the number in the first box. Averaging with the unsigned count removes every odd first-box choice.",
+    "check": "The coefficient of x⁴² in (1−x²)⁴² has a minus sign. Test the final remainder separately modulo 41 and 43.",
+    "diagnostic": {
+      "question": "Which part of the two-box count needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Selecting the even occupancies",
+          "task": "Compare 1+(−1)ᵏ for even and odd k. Decide what to divide by after combining the signed and unsigned counts.",
+          "card": "roots-of-unity-filter"
+        },
+        "starting": {
+          "label": "Encoding the two independent boxes",
+          "task": "Write one binomial factor per box, marking the total degree. Explain how the same sweet can occur in both.",
+          "card": "generating-function-method"
+        },
+        "recognition": {
+          "label": "Reducing the high binomial powers",
+          "task": "For p=41 and p=43 replace (1+x)ᵖ by 1+xᵖ before extracting the requested degree.",
+          "card": "freshmans-dream"
+        },
+        "carelessness": {
+          "label": "Getting the sign of the central term",
+          "task": "Select 21 factors of −x² from (1−x²)⁴², and keep their total sign."
+        },
+        "timing": {
+          "label": "Computing enormous binomial coefficients",
+          "task": "Work modulo the two prime factors of 42²−1 and identify which small coefficients can reach degree 42."
+        },
+        "connect": {
+          "label": "Recovering N from the two residues",
+          "task": "Start with N=2+41t and solve its condition modulo 43.",
+          "card": "crt"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your result for twice the count: it should be 4 modulo 41 and 1 modulo 43."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmt-discrete-math-8": {
+    "practiceCard": "complex-basics",
+    "insight": "The recurrence has the real and imaginary parts of one product. The exponent 32 is one more than the modulus, making the multiplier pair with its conjugate.",
+    "check": "Multiplying 3+i by 3−i gives 10, matching the first update a₁=10, b₁=0.",
+    "diagnostic": {
+      "question": "Which step in reducing the 32 updates needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Choosing the complex multiplier",
+          "task": "Multiply (a+ib)(3−i) and compare both coefficients with the two recurrence formulas.",
+          "card": "complex-basics"
+        },
+        "starting": {
+          "label": "Keeping the initial factor",
+          "task": "Write z₀ and z₁. Use them to decide exactly how many multipliers and which initial factor occur in z₃₂."
+        },
+        "recognition": {
+          "label": "Using the prime exponent",
+          "task": "Expand (3−i)³¹ modulo 31. Explain why the intermediate binomial coefficients vanish.",
+          "card": "freshmans-dream"
+        },
+        "carelessness": {
+          "label": "Tracking the imaginary sign",
+          "task": "List the four powers of −i and evaluate its 31st power before recombining."
+        },
+        "timing": {
+          "label": "Iterating 32 times",
+          "task": "Compute the 31st power first, then multiply by one more factor to get a real norm."
+        },
+        "connect": {
+          "label": "Decoding the two residues",
+          "task": "Read off the real and imaginary coefficients, reduce them separately, and substitute them in 100r+s."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Whether you use a matrix or repeated squaring, check that 32 updates multiply the original pair by 10 modulo 31."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2020-smt-algebra-5": {
     "practiceCard": "vertex-form",
     "insight": "Group the four points by signed height. Each equal-height pair is symmetric about the same vertical axis.",
