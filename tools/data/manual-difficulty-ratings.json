@@ -6452,11 +6452,11 @@
     ],
     "2021 SMT Algebra, Problem 2": [
       2000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the quartic lies between consecutive squares for large x."
+      "Retained 2000. Matching the quartic with a nearby square is comparable to the hidden factorization in 2018 AMC 10B #16 (2000). The remaining work is checking the gap on each tail and seven small inputs."
     ],
     "2021 SMT Algebra, Problem 3": [
-      2000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): complete the square and factor a difference of squares."
+      1750,
+      "2000 to 1750. Completing the square and factoring a difference of squares lead directly to two cases, shorter than the hidden modular identity at 2018 AMC 10B #16 (2000)."
     ],
     "2021 SMT Algebra, Problem 4": [
       1900,
@@ -23555,12 +23555,12 @@
       "2290 to 2250. Beyond the single symmetry simplification in 2018 AMC 10B #16 (2000), the solver must remove scale, express the leg product by the leg sum, and show the endpoint minimizes the resulting expression. This is shorter than the linked deductions in 2007 AIME I #9 (2400)."
     ],
     "2023 BMT Algebra, Problem 9": [
-      2230,
-      "Reviewed against the printed paper. The cosine double-angle substitution gives a single evenly spaced grid of preimages, with out-of-range initial inputs excluded."
+      2000,
+      "2230 to 2000. Recognizing the one exceptional inverse value removes the long iteration, like the termwise identity in 2018 AMC 10B #16 (2000). Subtracting one from the resulting count makes the recurrence geometric."
     ],
     "2023 BMT Algebra, Problem 10": [
-      3160,
-      "Reviewed against the printed paper. Factor the cubic into three linear forms, then use the signed factors of 2023 and the stated uniqueness."
+      2700,
+      "3160 to 2700. Recovering three linear factors from a dense cubic takes more structure than 2007 AIME I #9 (2400). The printed uniqueness guarantee reduces the rest to one verified divisor triple, shorter than inventing and exploiting the invariant in 2007 AIME I #14 (2800)."
     ],
     "2023 BMT Discrete Math, Problem 1": [
       1050,
@@ -25704,15 +25704,15 @@
     ],
     "2018 PUMaC Division A Algebra, Problem 3": [
       2050,
-      "Prove a rational recurrence has period five and turn a specified late value into a shifted divisor-pair count. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      "Retained 2050. Detecting the short symbolic orbit and factoring the resulting equation is slightly beyond the single hidden reduction in 2018 AMC 10B #16 (2000). Both checks are short once the initial pair is kept symbolic."
     ],
     "2018 PUMaC Division A Algebra, Problem 4": [
       1880,
       "Fix two opposite-pair sums and minimize the squared norm at equal members of each pair; squared differences justify the bound for arbitrary real variables. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2018 PUMaC Division A Algebra, Problem 5": [
-      2200,
-      "Rewrite a signed weighted pair sum as a square minus a fixed geometric sum and attain the minimum odd absolute signed total. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      1850,
+      "2200 to 1850. Recognizing the cross terms is a single reduction of the kind in 2018 AMC 10B #16 (2000). The parity bound and explicit sign choice then take one step each."
     ],
     "2018 PUMaC Division A Algebra, Problem 6": [
       2680,
@@ -25744,15 +25744,15 @@
     ],
     "2018 PUMaC Division B Algebra, Problem 5": [
       2050,
-      "Prove a rational recurrence has period five and turn a specified late value into a shifted divisor-pair count. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      "Retained 2050. Detecting the short symbolic orbit and factoring the resulting equation is slightly beyond the single hidden reduction in 2018 AMC 10B #16 (2000). Both checks are short once the initial pair is kept symbolic."
     ],
     "2018 PUMaC Division B Algebra, Problem 6": [
       1880,
       "Fix two opposite-pair sums and minimize the squared norm at equal members of each pair; squared differences justify the bound for arbitrary real variables. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2018 PUMaC Division B Algebra, Problem 7": [
-      2200,
-      "Rewrite a signed weighted pair sum as a square minus a fixed geometric sum and attain the minimum odd absolute signed total. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      1850,
+      "2200 to 1850. Recognizing the cross terms is a single reduction of the kind in 2018 AMC 10B #16 (2000). The parity bound and explicit sign choice then take one step each."
     ],
     "2018 PUMaC Division B Algebra, Problem 8": [
       2680,

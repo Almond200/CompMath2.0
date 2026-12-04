@@ -1,5 +1,265 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2021-smt-algebra-3": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Use the output as a nonnegative integer variable. Completing the square on the input leaves a fixed product of two integers.",
+    "check": "For each factor pair the requested output is the half-difference. The half-sum provides the shifted input needed to verify attainability.",
+    "diagnostic": {
+      "question": "Which step in finding the two integer function values needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Completing the square",
+          "task": "Compute 51²−2018 and rewrite the radicand as a square minus that number.",
+          "card": "completing-the-square"
+        },
+        "starting": {
+          "label": "Factoring the two squares",
+          "task": "Set t=|x−51| and factor t²−y², where y is the integer output.",
+          "card": "difference-of-squares"
+        },
+        "recognition": {
+          "label": "Listing the possible factor pairs",
+          "task": "Factor 583 and list all its positive ordered-by-size divisor pairs."
+        },
+        "carelessness": {
+          "label": "Confusing inputs and outputs",
+          "task": "Subtract the smaller factor from the larger and divide by two to recover y, then use their sum to recover t."
+        },
+        "timing": {
+          "label": "Avoiding duplicate signs",
+          "task": "Use the nonnegative t and y variables to explain why negative factor pairs add no outputs."
+        },
+        "connect": {
+          "label": "Checking integrality and order",
+          "task": "Check that the factors in each pair have the same parity, and sort the resulting two y-values."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Give one integer input for each claimed output and explain why no other positive factor pair remains."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-smt-algebra-2": {
+    "practiceCard": "squeeze-between-squares",
+    "insight": "Choose the square matching the three leading terms. A residual linear term can only move the polynomial to another square while the quadratic square gaps are small.",
+    "check": "At x=5 the correction vanishes; x=−3 and 0 must be checked separately. Sum the input values, not the square roots.",
+    "diagnostic": {
+      "question": "Which step in finding the square-producing integers needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Choosing the nearby square",
+          "task": "Expand (x²+3x+c)² and match the coefficient of x² before inspecting the remaining linear term.",
+          "card": "completing-the-square"
+        },
+        "starting": {
+          "label": "Bounding on the positive tail",
+          "task": "Compare the absolute correction with the smaller gap from Q² to a neighboring square.",
+          "card": "squeeze-between-squares"
+        },
+        "recognition": {
+          "label": "Handling the negative tail",
+          "task": "For x≤−6 verify that Q is positive and that the positive correction is smaller than 2Q+1."
+        },
+        "carelessness": {
+          "label": "Losing the zero correction",
+          "task": "Solve 15−3x=0 separately and substitute the result into the polynomial."
+        },
+        "timing": {
+          "label": "Reducing the finite check",
+          "task": "After the two tail bounds, list only the seven integers from −5 through 1 and test their polynomial values."
+        },
+        "connect": {
+          "label": "Computing the requested sum",
+          "task": "Collect the inputs giving 25, 16 and 1681 and add those inputs."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your proposed set against x=−3, 0 and 5, and justify the exclusion of every integer outside your test interval."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-pumac-division-a-algebra-5": {
+    "practiceCard": "square-of-sum",
+    "insight": "All sign dependence is in one square. Once the diagonal powers have been removed, find the smallest attainable absolute signed sum.",
+    "check": "The sign choice +512−256−⋯−1 gives 1. Check that each cross term in the square occurs twice.",
+    "diagnostic": {
+      "question": "Which step in minimizing the signed double sum needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Recognizing the square",
+          "task": "Expand the square of the signed sum through three terms and identify the diagonal and unordered cross terms.",
+          "card": "square-of-sum"
+        },
+        "starting": {
+          "label": "Handling the diagonal terms",
+          "task": "Use εᵢ²=1 to express the diagonal as a sum of powers of four."
+        },
+        "recognition": {
+          "label": "Proving the parity bound",
+          "task": "Separate the i=0 term and show why the signed sum cannot equal zero."
+        },
+        "carelessness": {
+          "label": "Showing the bound is attainable",
+          "task": "Compare the largest power of two with the sum of every previous power, then assign signs."
+        },
+        "timing": {
+          "label": "Evaluating the constant sum",
+          "task": "Use the first ten powers of four, starting at 4⁰, and compute their geometric sum.",
+          "card": "geometric-series"
+        },
+        "connect": {
+          "label": "Recovering the absolute minimum value",
+          "task": "Subtract the diagonal from the minimum square, divide by two, then apply the absolute value requested."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Verify that your sign choices give an odd sum and that no candidate can have a smaller square than one."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-pumac-division-a-algebra-3": {
+    "practiceCard": "cycle-hunting",
+    "insight": "Compute until two consecutive symbolic terms repeat the initial pair. At index 2018 the condition then becomes a shifted product in the original two integers.",
+    "check": "Choose the first factor a−1000. Its complementary divisor fixes b−1000, so the two orders are already counted.",
+    "diagnostic": {
+      "question": "Which step in counting the possible starting pairs needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Proving periodicity",
+          "task": "Compute x₂ through x₆ from symbolic a,b. State why the pair x₅,x₆ determines the same future as x₀,x₁.",
+          "card": "cycle-hunting"
+        },
+        "starting": {
+          "label": "Finding the requested index",
+          "task": "Reduce 2018 modulo five using x₀ as the index-zero term."
+        },
+        "recognition": {
+          "label": "Factoring the product condition",
+          "task": "Move the linear terms in ab=1000(a+b+1) to the left and add the constant needed to complete (a−1000)(b−1000).",
+          "card": "sfft"
+        },
+        "carelessness": {
+          "label": "Including invalid negative factors",
+          "task": "Use ab=1000(a+b+1) with a,b>0 to show each variable itself must exceed 1000."
+        },
+        "timing": {
+          "label": "Counting ordered pairs once",
+          "task": "Choose the first positive factor and explain how the other entry is recovered without another factor of two."
+        },
+        "connect": {
+          "label": "Counting the divisors",
+          "task": "Factor 1001000 as 1000 times 1001. Multiply the number of choices of each prime exponent.",
+          "card": "number-of-divisors"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that the starting pair repeats after five steps even when a particular numerical pair has a shorter period."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmt-algebra-10": {
+    "practiceCard": "useful-factorizations",
+    "insight": "Set T to zero to find three candidate linear factors. Restoring the T coefficients turns a cubic equation into one small product and a linear system.",
+    "check": "At B=46, M=−9 and T=18 the three factors are 17, 1 and 119. Verify both their product and the strict order.",
+    "diagnostic": {
+      "question": "Which step in decoding the cubic equation needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding the factors with T absent",
+          "task": "Set T=0 and factor the homogeneous cubic in B and M. Retain these three linear parts.",
+          "card": "useful-factorizations"
+        },
+        "starting": {
+          "label": "Restoring the missing T terms",
+          "task": "Add an unknown T coefficient to each trial factor. Compare the cubic and mixed terms and expand your candidate to verify it."
+        },
+        "recognition": {
+          "label": "Using the factorization of 2023",
+          "task": "List its positive divisors and select triples whose product is 7·17². Include signs if checking uniqueness independently.",
+          "card": "factor-pair-counting"
+        },
+        "carelessness": {
+          "label": "Mixing up the coordinate order",
+          "task": "Write separate columns for B,M,T and for X,Y,Z. Check B>T>M using the original variables."
+        },
+        "timing": {
+          "label": "Exploiting the stated uniqueness",
+          "task": "Test a divisor triple by solving its three linear equations; once a valid witness is found, use the uniqueness given in the question."
+        },
+        "connect": {
+          "label": "Eliminating for M",
+          "task": "Form X+3Y−Z and cancel the B and T terms. Substitute the resulting M into Y and Z.",
+          "card": "linear-elimination"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Verify your triple by recomputing all three factor values rather than evaluating the expanded cubic only numerically."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmt-algebra-9": {
+    "practiceCard": "recursive-counting",
+    "insight": "Count the values one step earlier, rather than expanding the iterated polynomial. The maximum of the parabola is the only target with a repeated predecessor.",
+    "check": "The first three backward counts are 2, 3 and 5. From index 1 to index 2023 there are 2022 transitions.",
+    "diagnostic": {
+      "question": "Which step in counting the possible starting values needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Counting preimages of the parabola",
+          "task": "Complete the square in 4x−4x². Solve for both real predecessors of a target y in [0,1].",
+          "card": "recursive-counting"
+        },
+        "starting": {
+          "label": "Starting from the terminal condition",
+          "task": "Solve F(x)=0 directly and write the entire first backward set."
+        },
+        "recognition": {
+          "label": "Finding the exceptional target",
+          "task": "Identify the y-value where the two square-root branches coincide. Show that this target occurs at every later backward level."
+        },
+        "carelessness": {
+          "label": "Counting one iteration too many",
+          "task": "Write the map from x₁ to x₂ and count how many repetitions reach x₂₀₂₃."
+        },
+        "timing": {
+          "label": "Avoiding an iterated polynomial expansion",
+          "task": "Track only the number of target values and the exceptional one-preimage case."
+        },
+        "connect": {
+          "label": "Solving the count recurrence",
+          "task": "Subtract one from both sides of Cₖ₊₁=2Cₖ−1 to get a geometric sequence.",
+          "card": "linear-recurrence"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your formula on one, two and three applications and explain why no input outside [0,1] can reach zero."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2024-smt-geometry-7": {
     "practiceCard": "axis-stretch-area",
     "insight": "Use the original angle to find the chord height first. Horizontal compression preserves that height but changes the central angle.",

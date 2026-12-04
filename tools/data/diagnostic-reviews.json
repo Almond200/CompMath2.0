@@ -2554,5 +2554,97 @@
       "elo": 1950,
       "reason": "2600 to 1950. Determining the chord height by symmetry and stretching a standard circle segment is comparable to the geometric reduction in 2018 AMC 10B #17 (2000). The stretch changes angles, so their order of use matters."
     }
+  },
+  "2023-bmt-algebra-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 2²⁰²¹+1. Counting backwards through the parabola needs no trigonometric substitution: every target has two predecessors except the persistent target 1. Their preimage sets are disjoint.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2023/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2230,
+      "elo": 2000,
+      "reason": "2230 to 2000. Recognizing the one exceptional inverse value removes the long iteration, like the termwise identity in 2018 AMC 10B #16 (2000). Subtracting one from the resulting count makes the recurrence geometric."
+    }
+  },
+  "2023-bmt-algebra-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 55. Independent enumeration of all 72 signed ordered triples with XYZ=2023 used 33B=−2X+5Y+13Z, 11M=X+3Y−Z and 33T=7X−Y+4Z. Only (17,1,119) gives integral B,M,T, confirming uniqueness without sign assumptions.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2023/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3160,
+      "elo": 2700,
+      "reason": "3160 to 2700. Recovering three linear factors from a dense cubic takes more structure than 2007 AIME I #9 (2400). The printed uniqueness guarantee reduces the rest to one verified divisor triple, shorter than inventing and exploiting the invariant in 2007 AIME I #14 (2800)."
+    }
+  },
+  "2018-pumac-division-a-algebra-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton divisions give 128. Computing to the repeated starting pair proves period five. The shifted product is positive in both factors and its divisors count ordered solutions directly.",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/5bfb8c2570a6ad835e78ca0d/1543212069335/Algebra+A+Solutions.pdf",
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/5bfb8cc54ae237e15d61ae5a/1543212229751/Algebra+B+Solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2050,
+      "reason": "Retained 2050. Detecting the short symbolic orbit and factoring the resulting equation is slightly beyond the single hidden reduction in 2018 AMC 10B #16 (2000). Both checks are short once the initial pair is kept symbolic."
+    }
+  },
+  "2018-pumac-division-a-algebra-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton papers give 174762. Squaring the signed sum accounts for all unordered cross terms twice. Parity bounds the remaining square, and a concrete sign choice attains the lower bound.",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/5bfb8c2570a6ad835e78ca0d/1543212069335/Algebra+A+Solutions.pdf",
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/5bfb8cc54ae237e15d61ae5a/1543212229751/Algebra+B+Solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 1850,
+      "reason": "2200 to 1850. Recognizing the cross terms is a single reduction of the kind in 2018 AMC 10B #16 (2000). The parity bound and explicit sign choice then take one step each."
+    }
+  },
+  "2021-smt-algebra-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford’s boxed answer and final list give 2. Direct substitution verifies x=−3,0,5. The opening line claiming x=10 is the only solution is a typo; the square-gap proof and finite check give exactly those three integers.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2021/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Retained 2000. Matching the quartic with a nearby square is comparable to the hidden factorization in 2018 AMC 10B #16 (2000). The remaining work is checking the gap on each tail and seven small inputs."
+    }
+  },
+  "2021-smt-algebra-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives A=21, B=291. The difference of squares equals 583, whose two positive factor pairs have equal parity and yield both attainable nonnegative outputs. A check of the General paper found no duplicate.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2021/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 1750,
+      "reason": "2000 to 1750. Completing the square and factoring a difference of squares lead directly to two cases, shorter than the hidden modular identity at 2018 AMC 10B #16 (2000)."
+    }
   }
 }
