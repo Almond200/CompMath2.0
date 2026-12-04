@@ -18,6 +18,7 @@
 
 **2026-12-04**
 
+- **G2.11 Polar Coordinates and Polar Graphs: batch 6 chapter pass (Stage C).** Packet G2.11 §7. Every route checked, including each intersection count that uses both names of a point; `verify/g2_11.py` passes (52 values); no defect. Seven hints added.
 - **G2.10 Parametric Equations and Curves: batch 6 chapter pass (Stage C).** Packet G2.10 §7. Every route checked; `verify/g2_10.py` passes (47 values). Defect fixed: the missed-point Practice Problem gave the slope of its line as $-\frac1t$; it is $-t$. Eight hints added.
 - **G2.9 Conic Sections and Algebraic Loci: batch 6 chapter pass (Stage C).** Packet G2.9 §7. Every route checked; `verify/g2_09.py` passes (60 values); no defect. The discovery lead-ins and the Example figures (PR #509) were already in place; ten hints added.
 - **G2.8 Triangle Centers, Cevians and Concurrency: batch 6 chapter pass (Stage C).** Packet G2.8 §10. Every route checked; `verify/g2_08.py` passes (67 values); no defect. Ceva's theorem now follows a discovery Checkpoint (the product of the three bisector ratios), and the cevian ratio sum follows one (the incenter of the $3$–$4$–$5$ triangle by mass points). Seven Example figures, so every Example has or cites one, and ten hints.
