@@ -1999,5 +1999,97 @@
       "elo": 1850,
       "reason": "2100 to 1850. Identifying the shared circle converts the infinite construction to a fixed scale ratio, a shorter geometric reduction than 2018 AMC 10B #17 (2000). Heron’s formula and the geometric sum complete it."
     }
+  },
+  "2020-bmt-discrete-math-8": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 27. Count the leaves of the forest of subtrees of size at least 71, then realize the bound with a full binary tree and disjoint chains. The extra four people preserve the construction.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2020/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2640,
+      "elo": 2450,
+      "reason": "2640 to 2450. Filtering the recruiting tree by subtree size and using the leaf count to charge disjoint resources are linked deductions comparable to 2007 AIME I #9 (2400). Realizing the bound requires a separate construction."
+    }
+  },
+  "2020-bmt-geometry-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 629 and explicitly corrects the initial contest instruction asking for p²+q²+r² to p+q+r. The stored statement uses this corrected instruction. Reflecting the median swaps its two sine factors and gives the squared-side area ratios.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2020/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2340,
+      "elo": 2100,
+      "reason": "2340 to 2100. The symmedian ratio follows from one equal-area identity and the reflected angles. This is a small additional derivation beyond the angle/length correspondence in 2018 AMC 10B #17 (2000)."
+    }
+  },
+  "2020-pumac-division-a-algebra-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton divisions give 1019595. Taking all n residue fractions as the image constructs a valid function for every proper fraction with denominator at most 2020. The problem counts pairs, including unreduced representations.",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/6073d60a316f9960ca9fedd3/1618204171500/2020AlgebraASolutions.pdf",
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/6073d5f4957bbe38451f58c1/1618204148867/2020AlgebraBSolutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 1750,
+      "reason": "2200 to 1750. Constructing a closed image directly disposes of the apparent functional equation, in the spirit of the hidden simplification in 2018 AMC 10B #16 (2000). The remaining sum is elementary and needs no classification of subgroups."
+    }
+  },
+  "2020-pumac-division-a-algebra-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton divisions give 1018. The first difference gives a constant denominator on each square block. A simple upper bound on the block maximum groups the first 30 blocks into five ranges, eliminating all earlier crossings; 1017 and 1018 straddle the threshold in block 31.",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/6073d60a316f9960ca9fedd3/1618204171500/2020AlgebraASolutions.pdf",
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/6073d5f4957bbe38451f58c1/1618204148867/2020AlgebraBSolutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2820,
+      "elo": 2450,
+      "reason": "2820 to 2450. Differencing removes the sum, but the first crossing requires a second grouping by the square root of the block index. This linked reduction and endpoint check is comparable to 2007 AIME I #9 (2400); no long simulation is necessary."
+    }
+  },
+  "2018-smt-algebra-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 18. Two completed squares combine into half the square of x+6y+2z, and those three summands have fixed product eight. The same feasible triple attains both bounds. No matching General appearance was found.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2018/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2000,
+      "reason": "2200 to 2000. The square decomposition is a single structural pivot comparable to the identity in 2018 AMC 10B #16 (2000). AM–GM on the resulting three terms has immediate compatible equality conditions."
+    }
+  },
+  "2018-smt-algebra-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 113. Integral heights of the parabola correspond to candidates; excluding integer inputs is necessary and sufficient. Both endpoints and the change from two roots to one are included. No General match was found.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2018/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 1950,
+      "reason": "2400 to 1950. Replacing fractional parts by one integrality condition resembles the termwise simplification in 2018 AMC 10B #16 (2000). The remaining work is counting integer levels on two monotone branches and excluding integer inputs."
+    }
   }
 }

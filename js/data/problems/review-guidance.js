@@ -1,5 +1,265 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2018-smt-algebra-8": {
+    "practiceCard": "floor-basics",
+    "insight": "An integral sum of the two fractional parts can only be zero or one. Use the input to distinguish these cases, then count integer heights of one parabola.",
+    "check": "At height 56 the negative root is still in the interval. At height 72 only the positive root is in it. Both integer inputs must eventually be removed.",
+    "diagnostic": {
+      "question": "Which step in counting the fractional-part solutions needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Turning the equation into integrality",
+          "task": "Subtract the two integer floor terms from x²+x. List the possible integer sums of its two fractional parts.",
+          "card": "floor-basics"
+        },
+        "starting": {
+          "label": "Finding the branch ranges",
+          "task": "Complete the square in x²+x and evaluate the vertex and both endpoint heights."
+        },
+        "recognition": {
+          "label": "Counting roots per integer level",
+          "task": "Sketch each monotone branch and determine which levels from 0 through 72 hit both.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Keeping integer inputs",
+          "task": "Evaluate both fractional parts at an integer x, then count all integers in the closed interval."
+        },
+        "timing": {
+          "label": "Splitting into many unit intervals",
+          "task": "Count by the integer value of x²+x instead of separately tracking each floor."
+        },
+        "connect": {
+          "label": "Checking the converse",
+          "task": "If x is nonintegral and x²+x is integral, show that the fractional-part sum is positive and below two."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare your pre-exclusion count with 130, then check that each of the 17 integer inputs was excluded exactly once."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-algebra-7": {
+    "practiceCard": "completing-the-square",
+    "insight": "Split 18y² evenly between two squares. Adding their bases produces three positive terms whose product is known.",
+    "check": "At (2,1/3,1) both square bases equal 3, and x=6y=2z. Verify the original product before claiming equality.",
+    "diagnostic": {
+      "question": "Which step in minimizing the quadratic needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Recognizing the two squares",
+          "task": "Match 6xy and 12yz to cross terms, then check that the two y² contributions sum to 18y².",
+          "card": "completing-the-square"
+        },
+        "starting": {
+          "label": "Combining the squares",
+          "task": "Use (u−v)²≥0 to bound u²+v² in terms of u+v.",
+          "card": "cauchy-schwarz"
+        },
+        "recognition": {
+          "label": "Applying the fixed product",
+          "task": "Multiply x, 6y and 2z and use xyz=2/3. Apply the three-term arithmetic–geometric mean inequality.",
+          "card": "am-gm"
+        },
+        "carelessness": {
+          "label": "Mixing up equality conditions",
+          "task": "Write both conditions, equality of the two square bases and equality of the three AM–GM terms. Check them on the same triple."
+        },
+        "timing": {
+          "label": "Optimizing three variables directly",
+          "task": "Try bounding the single sum x+6y+2z before eliminating any variable from the product constraint."
+        },
+        "connect": {
+          "label": "Showing the bound is attained",
+          "task": "Solve x=6y=2z using the known product, then substitute into the original polynomial."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your candidate minimum is attained by (2,1/3,1) and that your lower bound applies to all feasible triples."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pumac-division-a-algebra-5": {
+    "practiceCard": "finite-differences",
+    "insight": "Within one square block only the numerator increases. Bound its final value, grouping block indices by their own integer square roots.",
+    "check": "At k=1017 the numerator 3(2k−1) is 6099; at 1018 it is 6105. Compare both with 6100 before dividing by 61.",
+    "diagnostic": {
+      "question": "Which step in finding the first term above 100 needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Removing the partial sum",
+          "task": "Subtract the identity at n−1 from the identity at n, then use positivity to determine a₁.",
+          "card": "finite-differences"
+        },
+        "starting": {
+          "label": "Finding the block endpoints",
+          "task": "For floor(√k)=j write both the first and last integer k. Use the last one to find the maximum.",
+          "card": "floor-basics"
+        },
+        "recognition": {
+          "label": "Bounding several blocks together",
+          "task": "Substitute aⱼ=(2j−1)/aᵤ into the block maximum and bound its rational factor by j+3 for j≥2."
+        },
+        "carelessness": {
+          "label": "Missing an isolated early crossing",
+          "task": "Use the five ranges for floor(√j) to bound every block through j=30 before studying j=31.",
+          "card": "casework-method"
+        },
+        "timing": {
+          "label": "Computing all thousand terms",
+          "task": "Tabulate only a₁ through a₅ and the largest j in each corresponding range."
+        },
+        "connect": {
+          "label": "Solving the strict inequality",
+          "task": "With a₃₁=61/3 compare 6k to 6103 and check the two adjacent candidate indices."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Verify that every block through j=30 stays below 100 and that indices 1017 and 1018 are on opposite sides."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pumac-division-a-algebra-3": {
+    "practiceCard": "arithmetic-series",
+    "insight": "A witness function may use all residue fractions with denominator n. Once that works, only the range restricts the pair.",
+    "check": "For denominator 4, include 2/4 even though 1/2 is counted for another denominator. The requested sum is over pairs.",
+    "diagnostic": {
+      "question": "Which part of summing the valid fractions needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Constructing a closed image",
+          "task": "Take all n residues divided by n. Add two values with the fractional-part rule and identify the residue of the result.",
+          "card": "floor-basics"
+        },
+        "starting": {
+          "label": "Respecting the domain size",
+          "task": "Explain how n≤2020 lets a function hit all n residue values while giving input 1 the prescribed value."
+        },
+        "recognition": {
+          "label": "Determining the allowable numerator",
+          "task": "Use the positivity of m and the half-open image interval to find its range for a fixed n."
+        },
+        "carelessness": {
+          "label": "Discarding unreduced fractions",
+          "task": "Compare the pairs (1,2) and (2,4). Decide how many terms the question asks you to count."
+        },
+        "timing": {
+          "label": "Classifying every possible function",
+          "task": "For each pair give just one witness image and one way to assign f(1)."
+        },
+        "connect": {
+          "label": "Summing by denominator",
+          "task": "Sum m/n for m from 1 to n−1 before adding over n.",
+          "card": "arithmetic-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your method counts every proper fraction representation for n=2, 3 and 4, with the repeated value included."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-bmt-geometry-8": {
+    "practiceCard": "symmedian-lemoine",
+    "insight": "Use the median to get an equation for two sines. The reflected median swaps those angles when computing the areas at K.",
+    "check": "Match each area with the square of its base: KAB uses 17², KBC uses 14², and KCA uses 12².",
+    "diagnostic": {
+      "question": "Which step in finding the three area ratios needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Recognizing the reflected median",
+          "task": "Draw the median at A and reflect it in the angle bisector. Identify the two angles exchanged by reflection.",
+          "card": "symmedian-lemoine"
+        },
+        "starting": {
+          "label": "Using equal areas before reflection",
+          "task": "Write the sine-area expressions for ABM and ACM. Cancel their common side AM and equal-area factor.",
+          "card": "trig-area"
+        },
+        "recognition": {
+          "label": "Finding the second side-length factor",
+          "task": "Write the two areas at K with common side AK and substitute the ratio of sines from the median identity."
+        },
+        "carelessness": {
+          "label": "Permuting area labels",
+          "task": "List AB, BC and CA in the same order as KAB, KBC and KCA before squaring."
+        },
+        "timing": {
+          "label": "Computing the symmedian lengths",
+          "task": "Try taking a ratio of two triangle areas first. Identify which unknown length cancels."
+        },
+        "connect": {
+          "label": "Reducing the final ratio",
+          "task": "Check the gcd of 289, 196 and 144 before adding the entries of the ratio."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your first-to-third ratio is (17/12)² and that you answer the corrected request for p+q+r."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-bmt-discrete-math-8": {
+    "practiceCard": "tree-basics",
+    "insight": "Trim the hierarchy to people whose own subtree can qualify them as a child of an executive. Its leaves account for disjoint groups of at least 71 people.",
+    "check": "With 27 branching vertices, a single full binary tree has 28 leaves. Count Dexter separately and check where the four unused people go.",
+    "diagnostic": {
+      "question": "Which step in maximizing the number of executives needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Choosing the size threshold",
+          "task": "Convert 70 people in a downline to the total size of that person’s subtree, including the person."
+        },
+        "starting": {
+          "label": "Handling Dexter’s unrestricted degree",
+          "task": "Delete Dexter and keep one root for each remaining large branch. Use a forest edge count.",
+          "card": "tree-basics"
+        },
+        "recognition": {
+          "label": "Relating executives to leaves",
+          "task": "Count the forest edges by their parents and again as vertices minus roots. Cancel the one-child vertices."
+        },
+        "carelessness": {
+          "label": "Double-counting descendants",
+          "task": "Identify which subtrees in your count are disjoint and which executives lie outside all of them."
+        },
+        "timing": {
+          "label": "Building a sharp example",
+          "task": "Start with a full binary tree having 27 branching points. Give each leaf its own qualifying chain.",
+          "card": "bound-and-construct"
+        },
+        "connect": {
+          "label": "Reaching exactly 2020 ambassadors",
+          "task": "Compute the population of the minimal construction and add its surplus along a chain without affecting existing branching points."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use your bound to explain why 28 executives would exceed the available population even with one large root."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2021-smt-geometry-4": {
     "practiceCard": "circumradius-area",
     "insight": "Compare circumradii of consecutive similar triangles. The later circumradius is exactly the earlier inradius.",

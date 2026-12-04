@@ -6111,12 +6111,12 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the pair sum is (S^2 - 2018)/2 with S even."
     ],
     "2018 SMT Algebra, Problem 7": [
-      2200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): two squares, then AM-GM with the product fixed."
+      2000,
+      "2200 to 2000. The square decomposition is a single structural pivot comparable to the identity in 2018 AMC 10B #16 (2000). AM–GM on the resulting three terms has immediate compatible equality conditions."
     ],
     "2018 SMT Algebra, Problem 8": [
-      2400,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): x + x^2 must be an integer; count in range."
+      1950,
+      "2400 to 1950. Replacing fractional parts by one integrality condition resembles the termwise simplification in 2018 AMC 10B #16 (2000). The remaining work is counting integer levels on two monotone branches and excluding integer inputs."
     ],
     "2018 SMT Algebra, Problem 9": [
       2700,
@@ -24655,8 +24655,8 @@
       "Keep 2500. Like 2007 AIME I #9 (2400), this takes several linked deductions. Here the solver has to discover a shift that removes the pairwise terms, bound the least variable, and complete two products to prove the list exhaustive."
     ],
     "2020 BMT Discrete Math, Problem 8": [
-      2640,
-      "Reviewed against the printed paper. Prune to the heavy subtrees. Every branching vertex forces another heavy leaf, and disjoint leaf subtrees attain the population bound."
+      2450,
+      "2640 to 2450. Filtering the recruiting tree by subtree size and using the leaf count to charge disjoint resources are linked deductions comparable to 2007 AIME I #9 (2400). Realizing the bound requires a separate construction."
     ],
     "2020 BMT Discrete Math, Problem 9": [
       2450,
@@ -24695,8 +24695,8 @@
       "Keep 2070. Like 2018 AMC 10B #17 (2000), equal radii expose a hidden metric relation. Here using OP=AP in the chord product collapses the expression to AP·AQ=100. One familiar circumradius calculation supplies the remaining length."
     ],
     "2020 BMT Geometry, Problem 8": [
-      2340,
-      "Reviewed against the printed paper. The reflected medians immediately give squared-side area ratios through their common point."
+      2100,
+      "2340 to 2100. The symmedian ratio follows from one equal-area identity and the reflected angles. This is a small additional derivation beyond the angle/length correspondence in 2018 AMC 10B #17 (2000)."
     ],
     "2020 BMT Geometry, Problem 9": [
       3580,
@@ -24951,16 +24951,16 @@
       "Intersect a line through two known points of a cubic curve and recover the third intersection from Vieta. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2020 PUMaC Division A Algebra, Problem 3": [
-      2200,
-      "Use closure of a finite image under addition modulo one to classify the possible rational values and sum them. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      1750,
+      "2200 to 1750. Constructing a closed image directly disposes of the apparent functional equation, in the spirit of the hidden simplification in 2018 AMC 10B #16 (2000). The remaining sum is elementary and needs no classification of subgroups."
     ],
     "2020 PUMaC Division A Algebra, Problem 4": [
       2150,
       "2250 to 2150 on both papers. Like the 2000-rated 2018 AMC 10B #16 anchor, one factorization simplifies every term at once. The additional step is counting nine appearances of each root index across the pairs. Evaluation at zero and one then supplies the two products."
     ],
     "2020 PUMaC Division A Algebra, Problem 5": [
-      2820,
-      "Subtract successive prefix identities to obtain a floor-indexed nonlinear recurrence and locate its first threshold crossing. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2450,
+      "2820 to 2450. Differencing removes the sum, but the first crossing requires a second grouping by the square root of the block index. This linked reduction and endpoint check is comparable to 2007 AIME I #9 (2400); no long simulation is necessary."
     ],
     "2020 PUMaC Division A Algebra, Problem 6": [
       3360,
@@ -24991,16 +24991,16 @@
       "Intersect a line through two known points of a cubic curve and recover the third intersection from Vieta. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2020 PUMaC Division B Algebra, Problem 5": [
-      2200,
-      "Use closure of a finite image under addition modulo one to classify the possible rational values and sum them. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      1750,
+      "2200 to 1750. Constructing a closed image directly disposes of the apparent functional equation, in the spirit of the hidden simplification in 2018 AMC 10B #16 (2000). The remaining sum is elementary and needs no classification of subgroups."
     ],
     "2020 PUMaC Division B Algebra, Problem 6": [
       2150,
       "2250 to 2150 on both papers. Like the 2000-rated 2018 AMC 10B #16 anchor, one factorization simplifies every term at once. The additional step is counting nine appearances of each root index across the pairs. Evaluation at zero and one then supplies the two products."
     ],
     "2020 PUMaC Division B Algebra, Problem 7": [
-      2820,
-      "Subtract successive prefix identities to obtain a floor-indexed nonlinear recurrence and locate its first threshold crossing. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2450,
+      "2820 to 2450. Differencing removes the sum, but the first crossing requires a second grouping by the square root of the block index. This linked reduction and endpoint check is comparable to 2007 AIME I #9 (2400); no long simulation is necessary."
     ],
     "2020 PUMaC Division B Algebra, Problem 8": [
       3360,
