@@ -9071,12 +9071,12 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): compare n and n^2 mod 24."
     ],
     "2025 SMT General, Problem 9": [
-      2300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): count the equations the students can build; no card fits."
+      1450,
+      "2300 to 1450. The example specifies exactly how many characters a subscript uses. Counting four digit-length blocks is simpler than the constrained seating cases in 2017 AMC 10A #19 (1600)."
     ],
     "2025 SMT General, Problem 10": [
-      2000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): case on the order the pieces go down."
+      1600,
+      "2000 to 1600. As in 2017 AMC 10A #19 (1600), a short classification of local choices and a labeling factor complete the count. The two types of cell suffice to remove all overlaps."
     ],
     "2025 SMT General, Problem 11": [
       2000,
@@ -23792,11 +23792,11 @@
     ],
     "2023 PUMaC Division A Geometry, Problem 6": [
       2600,
-      "Identify circumcenters under a direct spiral similarity and evaluate their separation; the source assumes matching triangle orientation. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      "Retained 2600. Direct similarity scales the circumradius, linking several deductions as in 2007 AIME I #9 (2400). Distinguishing the reflected configurations relies on the answer-form constraint; this additional reasoning is absent from the official shortcut."
     ],
     "2023 PUMaC Division A Geometry, Problem 7": [
-      2990,
-      "Relate six auxiliary circle intersections through spiral similarities and sum three half-angle area expressions. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2800,
+      "2990 to 2800. A solver must find a general second-intersection ratio, convert it to an unsigned area ratio, and sum cyclically in tangent lengths. This representation change and final certification are comparable to 2007 AIME I #14 (2800)."
     ],
     "2023 PUMaC Division A Geometry, Problem 8": [
       3270,
@@ -23832,7 +23832,7 @@
     ],
     "2023 PUMaC Division B Geometry, Problem 8": [
       2600,
-      "Identify circumcenters under a direct spiral similarity and evaluate their separation; the source assumes matching triangle orientation. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      "Retained 2600. Direct similarity scales the circumradius, linking several deductions as in 2007 AIME I #9 (2400). Distinguishing the reflected configurations relies on the answer-form constraint; this additional reasoning is absent from the official shortcut."
     ],
     "2023 PUMaC Division A Number Theory, Problem 1": [
       1620,
@@ -24360,7 +24360,7 @@
     ],
     "2021 BMT Geometry, Problem 2": [
       3150,
-      "Reviewed against the printed paper. The equilateral construction is short. The arbitrary-triangle lower bound requires a convex packing estimate on the inward parallel triangle."
+      "Retained 3150. The diagram evaluates an attainable area, but proving the minimum needs a sharp packing inequality and a perimeter comparison for arbitrary triangles. These prerequisites exceed the invariant-and-growth proof in 2007 AIME I #14 (2800)."
     ],
     "2021 BMT Geometry, Problem 3": [
       1800,
@@ -24368,7 +24368,7 @@
     ],
     "2021 BMT Geometry, Problem 4": [
       1950,
-      "Infer a sixteen-edge star from alternating interior angles and subtract eight equilateral notches from its outer octagon. Rescaled 2026-11-20 (owner review of difficulty inflation): BMT estimates matched HMMT February at every position in the paper, though BMT is the easier tournament; every BMT estimate was mapped by one increasing scale, keeping their order, to sit between HMMT November and February."
+      "Retained 1950. Identifying a regular octagon from the repeated edge pairs is comparable to the geometric correspondence at 2018 AMC 10B #17 (2000). The remaining areas use standard regular-polygon and sine formulas."
     ],
     "2021 BMT Geometry, Problem 5": [
       2150,

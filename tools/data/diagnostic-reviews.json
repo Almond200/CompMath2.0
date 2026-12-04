@@ -2183,5 +2183,98 @@
       "elo": 1950,
       "reason": "2500 to 1950. Recognizing Wilson at the neighboring prime removes the factorial in one step, like the power reduction in 2018 PUMaC B Number Theory #2 (2000). One modular inverse gives the unique remainder."
     }
+  },
+  "2021-bmt-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 12+7√3 and exhibits the three-row arrangement. The arbitrary-triangle lower bound follows separately from Oler on the inward parallel triangle; it agrees with the six-disk case of Erdenebaatar and Ninjbat, Theorem 5(b).",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2021/geometry-solutions.pdf",
+      "https://doi.org/10.1007/BF02559533",
+      "https://doi.org/10.4171/EM/451"
+    ],
+    "ratingReview": {
+      "previous": 3150,
+      "elo": 3150,
+      "reason": "Retained 3150. The diagram evaluates an attainable area, but proving the minimum needs a sharp packing inequality and a perimeter comparison for arbitrary triangles. These prerequisites exceed the invariant-and-growth proof in 2007 AIME I #14 (2800)."
+    }
+  },
+  "2021-bmt-geometry-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 2+2√2−2√3. Alternating turns force eight congruent two-edge steps. Their chords bound a regular octagon, and adding the eight disjoint isosceles spikes gives the area.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2021/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1950,
+      "elo": 1950,
+      "reason": "Retained 1950. Identifying a regular octagon from the repeated edge pairs is comparable to the geometric correspondence at 2018 AMC 10B #17 (2000). The remaining areas use standard regular-polygon and sine formulas."
+    }
+  },
+  "2023-pumac-division-a-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton divisions give 55, using direct spiral similarity. The bare side lengths also permit reflected configurations. An independent directed-projection calculation found both reflected squared distances and verified that neither distance satisfies the printed radical-form requirement. The supplied form therefore selects the intended answer.",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/657a1e3a94ccfc251d5744ab/1702501946754/Geometry_A_2023-2.pdf",
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/657a1e4556ff884a54ac5cac/1702501957883/Geometry_B_2023-2.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2600,
+      "elo": 2600,
+      "reason": "Retained 2600. Direct similarity scales the circumradius, linking several deductions as in 2007 AIME I #9 (2400). Distinguishing the reflected configurations relies on the answer-form constraint; this additional reasoning is absent from the official shortcut."
+    }
+  },
+  "2023-pumac-division-a-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Princeton gives 15. The diameter-circle equation yields two signed chord scales; their absolute product gives one area ratio. Cyclically summing in tangent lengths and multiplying by the contact-triangle area gives √12−3.",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/657a1e3a94ccfc251d5744ab/1702501946754/Geometry_A_2023-2.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2990,
+      "elo": 2800,
+      "reason": "2990 to 2800. A solver must find a general second-intersection ratio, convert it to an unsigned area ratio, and sum cyclically in tangent lengths. This representation change and final certification are comparable to 2007 AIME I #14 (2800)."
+    }
+  },
+  "2025-smt-general-9": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 20064. Count the one surviving equation by digit-length blocks, including two copies of every subscript and a plus sign for every added term. No matching subject problem was found.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2025/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 1450,
+      "reason": "2300 to 1450. The example specifies exactly how many characters a subscript uses. Counting four digit-length blocks is simpler than the constrained seating cases in 2017 AMC 10A #19 (1600)."
+    }
+  },
+  "2025-smt-general-10": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 22 by splitting on the number of vertical dominoes. Counting the grid’s unordered pairs of disjoint edges yields eleven placements directly; the two different checker colors then double it. No matching subject appearance was found.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2025/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 1600,
+      "reason": "2000 to 1600. As in 2017 AMC 10A #19 (1600), a short classification of local choices and a labeling factor complete the count. The two types of cell suffice to remove all overlaps."
+    }
   }
 }

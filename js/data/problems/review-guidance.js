@@ -1,5 +1,269 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2025-smt-general-10": {
+    "practiceCard": "complementary-counting",
+    "insight": "Treat a domino as an edge between neighboring cells. Two edges conflict exactly when they meet at one cell.",
+    "check": "The same domino footprints can have two distinct checker assignments. Check that rotating a double-six domino end for end leaves its markings unchanged.",
+    "diagnostic": {
+      "question": "Which part of counting the finished board needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Modeling a domino placement",
+          "task": "Draw the six cell centers and join side-neighbors. Count the horizontal and vertical edges separately."
+        },
+        "starting": {
+          "label": "Selecting the pair of dominoes",
+          "task": "Count unordered pairs of different edges before imposing nonoverlap. Explain why swapping the identical dominoes creates no new board."
+        },
+        "recognition": {
+          "label": "Subtracting overlapping pairs",
+          "task": "At a cell with d neighbors choose two incident edges. Compare the corner cells with the two middle cells.",
+          "card": "complementary-counting"
+        },
+        "carelessness": {
+          "label": "Identifying boards under rotation",
+          "task": "Keep the grid positions fixed and compare two patterns related by a board rotation under the stated rules."
+        },
+        "timing": {
+          "label": "Checking all orientations efficiently",
+          "task": "Alternatively split by zero, one or two vertical dominoes. Count domino footprints before assigning checker colors.",
+          "card": "casework-method"
+        },
+        "connect": {
+          "label": "Accounting for the two checkers",
+          "task": "After covering four cells, choose which of the two remaining cells gets the black checker."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your footprint count is eleven before coloring the two uncovered cells."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-general-9": {
+    "practiceCard": "digit-count",
+    "insight": "Count one final equation. Each new index appears twice and each added term brings two variable names and one plus sign.",
+    "check": "From 1000 through 2025 there are 1026 four-digit indices. The terminal z=0 adds three characters only once.",
+    "diagnostic": {
+      "question": "Which part of counting the final equation needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Counting both subscripts",
+          "task": "Write the term with index 12 and count the digits in its x and y subscripts separately.",
+          "card": "digit-count"
+        },
+        "starting": {
+          "label": "Finding the fixed characters",
+          "task": "Remove the subscripts mentally and count the variables and plus sign contributed by one added term."
+        },
+        "recognition": {
+          "label": "Grouping indices by length",
+          "task": "Split the index set at 10, 100 and 1000. Record the number of indices and digits per index in each group."
+        },
+        "carelessness": {
+          "label": "Handling the final endpoint",
+          "task": "Count integers from 1000 through 2025 inclusively and check the total number of indices across all groups.",
+          "card": "fencepost-counting"
+        },
+        "timing": {
+          "label": "Adding every intermediate equation",
+          "task": "Write the final board for two students and identify exactly which characters remain on it."
+        },
+        "connect": {
+          "label": "Counting the original equation",
+          "task": "Count z, the equals sign and zero once. Determine which plus sign separates z from the first product."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your count of subscript digits against 13,986 before restoring the other characters."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-geometry-7": {
+    "practiceCard": "chord-length",
+    "insight": "Each auxiliary circle has diameter joining I to a vertex. Parametrize a line between two contact points and use its known first root to find the other intersection.",
+    "check": "The two second-intersection scales out of A₀ have opposite signs in this triangle. Use the absolute value of their product when computing an area.",
+    "diagnostic": {
+      "question": "Which part of summing the three constructed areas needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Identifying the diameter circle",
+          "task": "Use the two perpendicular radii at the tangent points adjacent to B to show that I, B and those points are concyclic."
+        },
+        "starting": {
+          "label": "Finding the nonzero intersection parameter",
+          "task": "Substitute P+t(Q−P) into X·X=B·X. Remove the known solution t=0 and use the equal lengths of P and Q.",
+          "card": "vector-dot-product"
+        },
+        "recognition": {
+          "label": "Computing the contact chord",
+          "task": "Find the central angle between radii to contacts on BC and CA. Use it to express their chord through r and C/2.",
+          "card": "chord-length"
+        },
+        "carelessness": {
+          "label": "Keeping the area positive",
+          "task": "Find the two signed scales along the sides from A₀. Decide when taking their product requires an absolute value."
+        },
+        "timing": {
+          "label": "Reducing the cyclic expression",
+          "task": "Replace s−a, s−b and s−c by three tangent lengths and expand the sum of (y−z)²/(yz).",
+          "card": "incircle-tangent-lengths"
+        },
+        "connect": {
+          "label": "Finding the contact-triangle area",
+          "task": "Split the contact triangle at I and sum the three areas using the two radii and the sine of their included angle.",
+          "card": "trig-area"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Divide your total area by the contact-triangle area and compare the result with √3−1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-geometry-6": {
+    "practiceCard": "spiral-similarity",
+    "insight": "Compare the two circumcenters by projecting their difference onto BB′ and CC′. Half of each displacement is the required projection.",
+    "check": "The original circumradius is 25. Check that the direct multiplier has |q−1|=(1+√3)/2, and that reflection is not implicitly being treated as the same multiplier.",
+    "diagnostic": {
+      "question": "Which part of finding the distance between circumcenters needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Connecting the two circumcenters",
+          "task": "On the line through D,B,B′ mark the midpoints of DB and DB′. Compute the difference of the two circumcenters’ projections.",
+          "card": "vector-dot-product"
+        },
+        "starting": {
+          "label": "Scaling the displacement triangle",
+          "task": "For a direct similarity z↦qz, express the displacement of each vertex as a single multiplier times its original vector.",
+          "card": "spiral-similarity"
+        },
+        "recognition": {
+          "label": "Computing the original circumradius",
+          "task": "Apply Heron to sides 14, 30 and 40, then divide their product by four times that area.",
+          "card": "circumradius-area"
+        },
+        "carelessness": {
+          "label": "Finding the multiplier’s magnitude",
+          "task": "Use the cosine of 75° in the squared distance between the complex numbers 1 and q.",
+          "card": "law-of-cosines"
+        },
+        "timing": {
+          "label": "Tracking more points than necessary",
+          "task": "Use the two projection equations to eliminate D before introducing the coordinates of the circumcenters."
+        },
+        "connect": {
+          "label": "Handling the orientation assumption",
+          "task": "Reflect C before applying the rotation and dilation. Check whether the squared distance you obtain could be the square of the required positive quadratic surd."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use B=14 and C=32+24i to test your formula in the direct orientation; check what assumption you need if C′ is on the other side of AB′."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmt-geometry-4": {
+    "practiceCard": "regular-polygon-area",
+    "insight": "Follow a pair of edges at a time. The chord joining two reflex vertices rotates by the same angle after every pair.",
+    "check": "The star has 16 edges, but the central octagon has eight sides. Each outward spike has two unit sides enclosing 15°.",
+    "diagnostic": {
+      "question": "Which step in finding the alternating-angle polygon area needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Computing the signed turn",
+          "task": "Subtract each interior angle from 180°. Keep the negative sign for the turn at a reflex vertex.",
+          "card": "polygon-angle-sums"
+        },
+        "starting": {
+          "label": "Finding the central polygon",
+          "task": "Join consecutive reflex vertices and track one such chord after a pair of unit sides. Determine its rotation."
+        },
+        "recognition": {
+          "label": "Computing the octagon side",
+          "task": "Bisect the narrow isosceles spike and express half its base in terms of the half-apex angle."
+        },
+        "carelessness": {
+          "label": "Counting the spikes",
+          "task": "Trace a complete turn in two-edge steps. Mark one triangular spike per step before adding areas."
+        },
+        "timing": {
+          "label": "Avoiding an unnecessary half-angle radical",
+          "task": "The octagon area uses b². Replace 4sin²7.5° by 2(1−cos15°) directly.",
+          "card": "regular-polygon-area"
+        },
+        "connect": {
+          "label": "Computing a spike area",
+          "task": "Use half the product of the two unit sides times the sine of their included angle.",
+          "card": "trig-area"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that the disjoint pieces add to the central octagon plus eight copies of a triangle of area sin(15°)/2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmt-geometry-2": {
+    "practiceCard": "tangent-circle-packing",
+    "insight": "Separate the triangle of centers from its outer tangent lines. A lower bound must allow different arrangements and scalene enclosing triangles.",
+    "check": "At side 4, the inner triangle gives 1+2+3=6 in Oler’s bound. The candidate must attain this count as well as the claimed area.",
+    "diagnostic": {
+      "question": "Which part of the six-circle minimum needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Distinguishing a packing from a minimum",
+          "task": "Draw the three-row packing and identify which direction of the area bound it proves. State the other direction still required.",
+          "card": "bound-and-construct"
+        },
+        "starting": {
+          "label": "Locating the three centers on the bottom row",
+          "task": "Place adjacent centers at distance 2. Determine the side length of the equilateral hull of all six centers.",
+          "card": "tangent-circle-packing"
+        },
+        "recognition": {
+          "label": "Accounting for the unit margins",
+          "task": "At an outer vertex draw its angle bisector. Use the 30° half-angle and unit perpendicular distance to find the extra length at one end.",
+          "card": "special-right-triangles"
+        },
+        "carelessness": {
+          "label": "Applying the inequality to the outer triangle",
+          "task": "Move each side inward by the disk radius before finding the area and perimeter in the packing bound."
+        },
+        "timing": {
+          "label": "Comparing different triangle shapes",
+          "task": "Fix the outer area and differentiate the center-count bound with respect to the outer perimeter. Check the sign of both terms."
+        },
+        "connect": {
+          "label": "Turning the count into a strict area bound",
+          "task": "Evaluate the bound in the equilateral candidate and explain what happens to its inner side, area and perimeter at any smaller feasible scale."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test whether your argument excludes every scalene container and whether it allows equality at the pictured equilateral packing."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2019-smt-discrete-7": {
     "practiceCard": "wilsons-theorem",
     "insight": "The two coprime factors of the triangular number serve different purposes: the factorial quotient is visibly zero modulo 50, and Wilson handles 101.",
