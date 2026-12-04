@@ -18,6 +18,7 @@
 
 **2026-12-04**
 
+- **G2.10 Parametric Equations and Curves: batch 6 chapter pass (Stage C).** Packet G2.10 §7. Every route checked; `verify/g2_10.py` passes (47 values). Defect fixed: the missed-point Practice Problem gave the slope of its line as $-\frac1t$; it is $-t$. Eight hints added.
 - **G2.9 Conic Sections and Algebraic Loci: batch 6 chapter pass (Stage C).** Packet G2.9 §7. Every route checked; `verify/g2_09.py` passes (60 values); no defect. The discovery lead-ins and the Example figures (PR #509) were already in place; ten hints added.
 - **G2.8 Triangle Centers, Cevians and Concurrency: batch 6 chapter pass (Stage C).** Packet G2.8 §10. Every route checked; `verify/g2_08.py` passes (67 values); no defect. Ceva's theorem now follows a discovery Checkpoint (the product of the three bisector ratios), and the cevian ratio sum follows one (the incenter of the $3$–$4$–$5$ triangle by mass points). Seven Example figures, so every Example has or cites one, and ten hints.
 - **G2.7 Law of Sines and Law of Cosines: batch 6 chapter pass (Stage C).** Packet G2.7 §8. Every route checked; `verify/g2_07.py` passes (69 values). Defect fixed: the ratio-lemma Checkpoint said $D$ is nearer $B$, but $\frac{BD}{DC}=\frac{3\sqrt2}4>1$ puts it nearer $C$. The law of cosines now follows a discovery Checkpoint (a perpendicular and the Pythagorean theorem twice). Ten Example figures and ten hints.

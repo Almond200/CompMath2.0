@@ -374,7 +374,7 @@ Unlike the arc of the parabola in {{ref:ex-cos2t}}, nothing here is traced twice
       kind: "practice",
       problem: String.raw`The point $\left(\frac{t^2-1}{t^2+1},\,\frac{2t}{t^2+1}\right)$, for all real $t$, lies on the unit circle. Exactly one point of the circle is never reached. Enter its $x$-coordinate.`,
       answer: "1", prompt: "Enter the x-coordinate.",
-      solution: String.raw`The point satisfies $x^2+y^2=1$. If $y=0$ then $t=0$ and $x=-1$, so $(1,0)$ is never reached (as $t\to\pm\infty$ the point approaches it). Every other point is reached: this is the line-through-a-point construction, using the point $(1,0)$ and the slope $-\frac1t$.`
+      solution: String.raw`The point satisfies $x^2+y^2=1$. If $y=0$ then $t=0$ and $x=-1$, so $(1,0)$ is never reached (as $t\to\pm\infty$ the point approaches it). Every other point is reached: this is the line-through-a-point construction, using the point $(1,0)$ and the slope $-t$: from $(1,0)$ the point is $\frac{2}{t^2+1}$ to the left and $\frac{2t}{t^2+1}$ up.`
     },
     "p-cusp": {
       kind: "practice",
@@ -483,6 +483,10 @@ The boundary $x^{2/3}+y^{2/3}=1$ (an __astroid__) touches every segment once and
     },
     "p-amc13": {
       kind: "practice", slug: "2013-amc-10a-20",
+      hints: [
+        String.raw`Look from the center, direction by direction: how far out does the region reach in each direction?`,
+        String.raw`Where a corner passes, the region reaches the corner's distance. Elsewhere it reaches only the starting or the final square.`
+      ],
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`Look from the center $O$, direction by direction, at how far the region reaches. The corners are at distance $\frac{\sqrt2}2$, and each turns through $45^\circ$. In a direction between a corner's starting and final positions, that corner passes through, and the region reaches distance $\frac{\sqrt2}2$: four $45^\circ$ sectors of radius $\frac{\sqrt2}2$, total area $4\cdot\frac12\cdot\frac12\cdot\frac\pi4=\frac\pi4$.
 
@@ -534,11 +538,17 @@ In each of the other four $45^\circ$ windows, between a corner's final position 
     },
     "r-pumac20": {
       kind: "practice", slug: "2020-pumac-division-a-geometry-4",
+      hints: [
+        String.raw`A circle through $P$ tangent to $C$ from inside has its center $X$ with $XO+XP$ equal to what?`
+      ],
       answer: "2500", prompt: "Enter the ratio.",
       solution: String.raw`Let $C$ have radius $R$. A circle through $P$ tangent to $C$ (internally, since $P$ is inside) with center $X$ has radius $XP$, and tangency means $XO+XP=R$. So the centers lie on the ellipse with foci $O$, $P$ and major axis $R$: $a=\frac R2$, $c=\frac{OP}2$, $b^2=\frac{R^2-OP^2}4=\frac{PQ^2}4$, since $PQ^2=R^2-OP^2$. Its area $\pi ab=\pi\frac R2\cdot\frac{PQ}2$ is $\frac{\pi R^2}{100}$, so $PQ=\frac R{25}$. The circle $D$ has area $\frac{\pi PQ^2}4=\frac{\pi R^2}{2500}$, and the ratio is $2500$.`
     },
     "r-bmt22": {
       kind: "practice", slug: "2022-bmt-geometry-4",
+      hints: [
+        String.raw`By symmetry the bears always form an equilateral triangle about the center. Follow one side: what does it sweep beyond the starting side?`
+      ],
       answer: "15sqrt(3)/4", prompt: "Enter the area.",
       solution: String.raw`Put the hexagon's center at the origin with the labels running clockwise: $G=(0,2)$, $O=(\sqrt3,1)$, $B=(\sqrt3,-1)$, $E=(0,-2)$. By symmetry the bears always form an equilateral triangle centered at the origin; it starts as $GBA$, area $3\sqrt3$.
 
@@ -558,6 +568,9 @@ Each of the three sides adds one such triangle, so the area is $3\sqrt3+\frac{3\
     },
     "ch-amc21": {
       kind: "practice", slug: "2021-fall-amc-10a-19",
+      hints: [
+        String.raw`Find each swept area as a function of $s$. Inside, the disk cannot reach the four corners of the square.`
+      ],
       answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`__Inside.__ The disk's center moves on the square of side $s-2$ inset by $1$. It covers everything within $1$ of that path inside the big square, which is the band between the big square and the square of side $s-4$, except the four corners the disk cannot reach: each is a unit square minus a quarter disk, area $1-\frac\pi4$. So $A=s^2-(s-4)^2-(4-\pi)=8s-20+\pi$.
 
@@ -567,16 +580,26 @@ __The equation.__ $8s+4\pi=2(8s-20+\pi)$ gives $s=5+\frac\pi4$, so $a+b+c=5+1+4=
     },
     "ch-smt19": {
       kind: "practice", slug: "2019-smt-general-24",
+      hints: [
+        String.raw`The region is everything within $2$ of the hexagon's boundary. Split it into the part outside the hexagon and the part inside.`
+      ],
       answer: "72+4pi-8sqrt(3)", prompt: "Enter the area.",
       solution: String.raw`The swept region is everything within $2$ of the hexagon's boundary. Outside the hexagon it is a band of width $2$: six $3\times2$ rectangles and six sectors that together form a full disk of radius $2$, area $36+4\pi$. Inside, it is the hexagon minus the smaller hexagon of points farther than $2$ from every side. The hexagon's apothem is $\frac{3\sqrt3}2$, so the inner one has apothem $\frac{3\sqrt3}2-2$ and area $2\sqrt3\left(\frac{3\sqrt3}2-2\right)^2=\frac{43\sqrt3}2-36$ (a regular hexagon with apothem $h$ has area $2\sqrt3h^2$). The inside part is $\frac{27\sqrt3}2-\frac{43\sqrt3}2+36=36-8\sqrt3$. Total: $72+4\pi-8\sqrt3$.`
     },
     "ch-mmaths25": {
       kind: "practice", slug: "2025-mmaths-individual-8",
+      hints: [
+        String.raw`Apply Ptolemy's inequality to the quadrilateral $ABPC$. When is it an equality?`
+      ],
       answer: "453", prompt: "Enter m + n.",
       solution: String.raw`By Ptolemy's inequality in quadrilateral $ABPC$, $PA\cdot BC\le PB\cdot AC+PC\cdot AB$, that is, $PA\le PB+PC$ (all sides equal), with equality exactly when $P$ is on the arc $BC$ of the circumcircle not containing $A$ (Chapter G2.5). So the curve is that arc, one third of a circle of radius $R=\frac{2025}{\sqrt3}=675\sqrt3$, with length $\frac{2\pi R}3=450\sqrt3\pi$. Then $m+n=453$.`
     },
     "ch-amc07": {
       kind: "practice", slug: "2007-amc-12b-22",
+      hints: [
+        String.raw`While each particle stays on one side, the midpoint moves in a straight line. Find the midpoint every half side.`,
+        String.raw`The corners of the path are the midpoints of the three medians.`
+      ],
       answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`Take the side to be $1$ and the speed $1$. During each half unit of time each particle stays on one side, so the midpoint of the two moves at constant velocity: the path is a polygon whose corners are the midpoints at $t=0,\frac12,1,\dots$. Let $D$, $E$, $F$ be the midpoints of $BC$, $CA$, $AB$. At $t=0$ the particles are at $A$ and $D$; at $t=\frac12$ at $F$ and $C$; at $t=1$ at $B$ and $E$; at $t=\frac32$ at $D$ and $A$, and the pattern repeats. So the path is the triangle whose vertices are the midpoints of the medians $AD$, $CF$ and $BE$.
 
@@ -584,6 +607,10 @@ The centroid $G$ is $\frac23$ of the way from $A$ to $D$, so the midpoint of $AD
     },
     "ch-lehigh17": {
       kind: "practice", slug: "2017-lehigh-math-contest-30",
+      hints: [
+        String.raw`Where does the large circle's center travel? It stays $4$ from the small circle's center.`,
+        String.raw`The region is everything within $3$ of that path: an annular sector and two half disks.`
+      ],
       answer: "25pi", prompt: "Enter the area.",
       solution: String.raw`The small circle has center $(0,1)$. The large circle's center is at distance $4$ from it and at height $3$, so it starts at $\left(-2\sqrt3,3\right)$ and ends at $\left(2\sqrt3,3\right)$, moving on an arc of radius $4$ about $(0,1)$ through $120^\circ$ (from $150^\circ$ to $30^\circ$). The region passed over is everything within $3$ of that arc: an annular sector between radii $1$ and $7$ over $120^\circ$, area $\frac13\pi(49-1)=16\pi$, plus a half disk of radius $3$ at each end, outside the sector, area $\frac92\pi$ each (the two end disks are $4\sqrt3>6$ apart and do not overlap). Total $25\pi$.`
     }
