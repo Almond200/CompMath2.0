@@ -88,7 +88,11 @@ The tangent $t$ at $A$ has a point $X'$ on the same side of $AB$ as $X$, and $\a
     "G2.4.3": {
       body: String.raw`Two chords that cross at right angles are common in contest figures, because they appear whenever a quadrilateral has perpendicular diagonals. They constrain the arcs.
 
-Two chords crossing inside a circle make an angle equal to half the sum of the two arcs they cut off (G1.7.5): if chords $AC$ and $BD$ cross at $P$, then $\angle APB=\tfrac12(\overset{\frown}{AB}+\overset{\frown}{CD})$, because $\angle APB$ is an exterior angle of triangle $PBC$, equal to $\angle PBC+\angle PCB$, two inscribed angles on the arcs $CD$ and $AB$.
+Two chords crossing inside a circle make an angle equal to half the sum of the two arcs they cut off (G1.7.5): if chords $AC$ and $BD$ cross at $P$, then $\angle APB=\tfrac12(\overset{\frown}{AB}+\overset{\frown}{CD})$, because $\angle APB$ is an exterior angle of triangle $PBC$, equal to $\angle PBC+\angle PCB$, two inscribed angles on the arcs $CD$ and $AB$. When the chords are perpendicular, that angle is $90^\circ$.
+
+{{item:c-arcs}}
+
+The $70^\circ$ played no part in the sum: perpendicular chords always cut off two opposite arcs that add to $180^\circ$. Because equal arcs have equal chords, the arcs also fix lengths.
 
 :::theorem thm-perp | Perpendicular chords | perpendicular-chord theorem
 If chords $AC$ and $BD$ of a circle of radius $R$ cross at right angles, with $A$, $B$, $C$, $D$ in this order on the circle, then $\overset{\frown}{AB}+\overset{\frown}{CD}=180^\circ=\overset{\frown}{BC}+\overset{\frown}{DA}$, and
@@ -98,8 +102,6 @@ $$AB^2+CD^2=BC^2+DA^2=4R^2.$$
 The arcs: $90^\circ=\angle APB=\tfrac12(\overset{\frown}{AB}+\overset{\frown}{CD})$, and the four arcs add to $360^\circ$. The lengths: let $A'$ be the point diametrically opposite $A$ ({{ref:fig:perpendicular-chords}}). The arc $A'B$ is $180^\circ-\overset{\frown}{AB}=\overset{\frown}{CD}$, and equal arcs have equal chords, so $A'B=CD$. Triangle $ABA'$ has a right angle at $B$ (an angle in a semicircle), so $AB^2+CD^2=AB^2+A'B^2=AA'^2=4R^2$. The same argument works for $BC$ and $DA$.
 
 {{fig:perpendicular-chords}}
-
-{{item:c-arcs}}
 
 {{item:ex-perp}}
 
@@ -126,7 +128,7 @@ The equation says $\dfrac{PA}{PD}=\dfrac{PC}{PB}$, and triangles $PAC$ and $PDB$
 Let $P$ be a point on line $AB$ outside the segment, with $A$ between $P$ and $B$, and let $T$ be a point not on the line with $PT^2=PA\cdot PB$. Then $PT$ is tangent at $T$ to the circle through $A$, $B$, $T$.
 :::
 
-The equation says $\dfrac{PT}{PA}=\dfrac{PB}{PT}$, and triangles $PTA$ and $PBT$ share the angle at $P$ ({{ref:fig:secant-tests}}, right), so they are similar and $\angle PTA=\angle PBT=\angle ABT$. That is the angle between line $PT$ and chord $TA$, equal to the inscribed angle $\angle ABT$ on the other side, so $PT$ is tangent by the {{ref:thm-tc-converse}}.
+The equation says $\dfrac{PT}{PA}=\dfrac{PB}{PT}$, and triangles $PTA$ and $PBT$ share the angle at $P$ ({{ref:fig:secant-tests}}, right), so they are similar and $\angle PTA=\angle PBT=\angle ABT$. That is the angle between line $PT$ and chord $TA$. Since $A$ lies between $P$ and $B$, the points $P$ and $B$ are on opposite sides of line $TA$, so $\angle ABT$ is the inscribed angle on $TA$ from the other side, and $PT$ is tangent by the {{ref:thm-tc-converse}}.
 
 ### One statement with signs
 
@@ -208,6 +210,9 @@ __Proving the circle.__ Let $\omega$ be the circle with center $D$ and radius $1
 __The power.__ $E$ lies on $BD$ at distance $140$ from the center $D$, inside $\omega$, and $A$, $C$ are the two ends of a chord through $E$. By power of a point, $AE\cdot EC=147^2-140^2=(147-140)(147+140)=7\cdot287=2009$, choice (B).`
     },
     "p-ahsme83": {
+      hints: [
+        String.raw`The two $10^\circ$ angles look at the same segment. Which four points does that put on a circle?`
+      ],
       kind: "practice", slug: "1983-ahsme-30",
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`__The test.__ $A$ and $B$ see segment $CP$ under the same angle, $10^\circ$, from the same side, so $A$, $B$, $P$, $C$ are concyclic (the equal-angle test).
@@ -215,6 +220,9 @@ __The power.__ $E$ lies on $BD$ at distance $140$ from the center $D$, inside $\
 __The angles.__ Arc $MA=40^\circ$ gives the central angle $\angle MCA=40^\circ$, so $\angle ACP=140^\circ$. In the cyclic quadrilateral $ABPC$ the angles at $C$ and $B$ are opposite, so $\angle ABP=40^\circ$, and $\angle ABC=\angle ABP-\angle CBP=30^\circ$. Triangle $ACB$ is isosceles ($CA=CB$ are radii), so $\angle ACB=180^\circ-2\cdot30^\circ=120^\circ$: arc $AB=120^\circ$. Then arc $BN=180^\circ-40^\circ-120^\circ=20^\circ$, choice (C).`
     },
     "p-ahsme98": {
+      hints: [
+        String.raw`Extend $BA$ beyond $A$ and $CD$ beyond $D$ until they meet. What triangles appear?`
+      ],
       kind: "practice", slug: "1998-ahsme-26",
       answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`The right angles at $B$ and $D$ make $AC$ a diameter of a circle through all four points, so $AC$ is the hypotenuse of right triangle $ABC$; we need $BC$. Extend $BA$ beyond $A$ and $CD$ beyond $D$ to meet at $E$. In triangle $ADE$ the angle at $D$ is $90^\circ$ and $\angle DAE=180^\circ-120^\circ=60^\circ$, so it is a $30$–$60$–$90$ triangle with $AE=2\cdot AD=92$. Then $BE=92+13=105$, and in right triangle $EBC$ the angle at $E$ is $30^\circ$, so $BC=\dfrac{105}{\sqrt3}=35\sqrt3$. Finally $AC^2=13^2+(35\sqrt3)^2=169+3675=3844$, and $AC=62$, choice (B).`
@@ -240,7 +248,9 @@ __The angles.__ Arc $MA=40^\circ$ gives the central angle $\angle MCA=40^\circ$,
       kind: "example",
       title: "The tangent at a vertex",
       problem: String.raw`Triangle $ABC$ has $\angle B=70^\circ$ and $\angle C=40^\circ$. The tangent at $A$ to its circumcircle meets line $BC$ at $P$, with $B$ between $P$ and $C$. Find $\angle APB$.`,
-      solution: String.raw`__What signals the method.__ A tangent at a vertex and a side from that vertex: the angle between them is an inscribed angle from the opposite vertex.
+      solution: String.raw`__Reading the figure.__ A tangent at a vertex and a side from that vertex: the angle between them is an inscribed angle from the opposite vertex.
+
+{{fig:vertex}}
 
 __The computation.__ By the {{ref:thm-tc}}, the angle between the tangent $AP$ and the chord $AB$ equals the inscribed angle on $AB$ from the other side, $\angle ACB=40^\circ$: so $\angle PAB=40^\circ$. In triangle $APB$, $\angle ABP=180^\circ-\angle ABC=110^\circ$. So $\angle APB=180^\circ-40^\circ-110^\circ=30^\circ$.
 
@@ -256,6 +266,8 @@ __A similarity for later.__ Triangles $PAB$ and $PCA$ share the angle at $P$, an
       kind: "example", slug: "2022-mbmt-upper-geometry-7",
       title: "Tangency turns a parallel into an arc",
       solution: String.raw`__The tangent point.__ $D$ is on the circle and on line $AB$, which is tangent to the circle, so the circle touches $AB$ at $D$.
+
+{{fig:mbmt22}}
 
 __The angle.__ $DE\parallel BC$, so $\angle ADE=\angle ABC=40^\circ$ (corresponding angles). By the {{ref:thm-tc}}, the angle between the tangent $DA$ and the chord $DE$ equals half the arc $DE$ inside it, so that arc is $80^\circ$.
 
@@ -285,7 +297,7 @@ __The answer.__ The central angle on that arc is $\angle DOE=80^\circ$. (The arc
       kind: "checkpoint",
       q: String.raw`Chords $AC$ and $BD$ of a circle are perpendicular, and arc $AB$ (the one not containing $C$ or $D$) is $70^\circ$. Find arc $CD$ in degrees.`,
       answer: "110",
-      solution: String.raw`By the {{ref:thm-perp}}, $\overset{\frown}{AB}+\overset{\frown}{CD}=180^\circ$, so arc $CD=110^\circ$.`
+      solution: String.raw`Let the chords cross at $P$. The angle between crossing chords is half the sum of the arcs they cut off, so $90^\circ=\angle APB=\tfrac12(70^\circ+\overset{\frown}{CD})$, and arc $CD=110^\circ$.`
     },
     "ex-perp": {
       kind: "example",
@@ -326,6 +338,8 @@ __A check with the other pair.__ $BC^2=4^2+8^2=80$ and $DA^2=4^2+2^2=20$ also ad
       title: "Proving a tangent from lengths",
       problem: String.raw`In triangle $ABC$, $D$ is the point of side $AC$ with $AB^2=AD\cdot AC$. Prove that $AB$ is tangent to the circle through $B$, $C$, $D$, and that $\angle ABD=\angle ACB$.`,
       solution: String.raw`__The test.__ $A$ is on line $DC$ outside the segment $DC$, with $D$ between $A$ and $C$, and $AB^2=AD\cdot AC$. By the {{ref:thm-tangent-test}}, $AB$ is tangent at $B$ to the circle through $D$, $C$, $B$.
+
+{{fig:tangent-test}}
 
 __The angle.__ By the {{ref:thm-tc}}, the angle between the tangent $BA$ and the chord $BD$ equals the inscribed angle on $BD$ from the other side, $\angle BCD$: so $\angle ABD=\angle ACB$.
 
@@ -387,6 +401,9 @@ __Checking the configuration.__ The similarity also gives $DE\cdot DA=DB^2$, the
       solution: String.raw`As in {{ref:ex-vertex}}, triangles $PAB$ and $PCA$ are similar ($\angle P$ shared, $\angle PAB=\angle PCA$ by the {{ref:thm-tc}}), with ratio $\dfrac{AB}{CA}=\dfrac23$. So $\dfrac{PA}{PC}=\dfrac23$ and $\dfrac{PB}{PA}=\dfrac23$, and multiplying, $\dfrac{PB}{PC}=\dfrac49$. (Power of $P$ agrees: $PA^2=PB\cdot PC$.)`
     },
     "p-gmy24": {
+      hints: [
+        String.raw`First show $DE\parallel CA$, with the tangent–chord angle at $D$.`
+      ],
       kind: "practice", slug: "2024-girls-in-math-at-yale-individual-9",
       answer: "231", prompt: "Enter the perimeter.",
       solution: String.raw`__A parallel.__ Call the circle $\omega$. It is tangent to $BC$ at $D$, so by the {{ref:thm-tc}} the angle between $DB$ and the chord $DE$ equals the inscribed angle on $DE$ from $A$: $\angle BDE=\angle DAE=\angle BAD=\angle ACB$. Equal corresponding angles give $DE\parallel CA$.
@@ -467,6 +484,9 @@ __The perimeter.__ $PD+PF+DF=\tfrac{2200}{21}+\tfrac{2420}{21}+11=220+11=231$.`
       solution: String.raw`The bisector of $\angle A$ meets the circumcircle at the midpoint of arc $BC$, so $PB=PC$. In the isosceles triangle $PBC$, the perpendicular from $P$ meets $BC$ at its midpoint: $BY=15$. Then $PB=\sqrt{15^2+8^2}=17$, and the perimeter is $17+17+30=64$.`
     },
     "ch-hmmt14": {
+      hints: [
+        String.raw`$ABCD$ is not cyclic: the angles at $A$ and $B$ are supplementary, not equal. Reflect $A$ in line $CD$.`
+      ],
       kind: "practice", slug: "2014-hmmt-february-geometry-4",
       answer: "28", prompt: String.raw`Enter $\angle ACD$ in degrees.`,
       solution: String.raw`__Why the obvious test fails.__ $A$ and $B$ see $CD$ under $98^\circ$ and $82^\circ$ from the same side; the angles are supplementary, not equal, so $ABCD$ is not cyclic.
@@ -478,6 +498,9 @@ __Equal chords.__ $A'D=AD=BC$. In the cyclic quadrilateral $BCA'D$, the opposite
 __The answer.__ $\angle ACD=\angle A'CD$ (reflection), and $\angle A'CD=\angle CDB$ (alternate angles, $CA'\parallel BD$). In triangle $BCD$, $\angle CDB=180^\circ-82^\circ-70^\circ=28^\circ$.`
     },
     "ch-smt19": {
+      hints: [
+        String.raw`Line $PQ$ bisects $MN$ ({{ref:pp-midpoint}}). At the midpoint, power of a point gives a pair of similar triangles.`
+      ],
       kind: "practice", slug: "2019-smt-geometry-4",
       answer: "6", prompt: String.raw`Enter $QM^2$.`,
       solution: String.raw`__The midpoint.__ Line $PQ$ meets $MN$ at its midpoint $X$ ({{ref:pp-midpoint}}). Write $XM=XN=t$ and $XQ=q$, so $XP=q+3$ and $t^2=q(q+3)$ (power of $X$).
@@ -489,6 +512,9 @@ __Solving.__ $q(q+3)=q+3$ gives $q=1$, $t=2$: $XM=XN=2$ and $XQ=1$.
 __The length.__ Put $X$ at the origin and $MN$ on the $x$-axis, $M=(-2,0)$, $N=(2,0)$, and $Q=(x,y)$. Then $x^2+y^2=1$ and $(x-2)^2+y^2=4$ give $x=\tfrac14$, and $QM^2=(x+2)^2+y^2=1+4x+4=6$.`
     },
     "ch-hmmt24": {
+      hints: [
+        String.raw`Let $\omega$ touch $BC$ at $W$, with $BZ=BW=t$. Write the powers of $A$ and of $C$ in terms of $t$.`
+      ],
       kind: "practice", slug: "2024-hmmt-november-general-7",
       answer: "40sqrt(3)/39", prompt: "Enter the radius.",
       solution: String.raw`__Setup.__ Drop the perpendicular from $A$ to $BC$: with $\angle B=60^\circ$ its foot is $\tfrac52$ from $B$ and its length is $\tfrac{5\sqrt3}2$, so $AC^2=\left(\tfrac{11}2\right)^2+\tfrac{75}4=49$ and $AC=7$. Let $\omega$ touch $BC$ at $W$; equal tangents give $BZ=BW=t$, and the center lies on the bisector of $\angle B$, so the radius is $r=t\tan30^\circ=\tfrac{t}{\sqrt3}$.
@@ -500,6 +526,9 @@ __Power of $C$.__ $CW^2=CY\cdot CX$: $(8-t)^2=\left(7-\tfrac{7(5-t)}5\right)\lef
 __The radius.__ $r=\dfrac{40}{13\sqrt3}=\dfrac{40\sqrt3}{39}$. Check: $AY=\tfrac{35}{13}$ and $AX=\tfrac{125}{91}$ lie between $0$ and $7$ in the order $C,Y,X,A$.`
     },
     "ch-pumac25": {
+      hints: [
+        String.raw`$M$ is on two chords: $AD$, and the chord along line $MN$. Compare its two products.`
+      ],
       kind: "practice", slug: "2025-pumac-division-a-geometry-3",
       answer: "138", prompt: "Enter the sum.",
       solution: String.raw`__The chord through $M$.__ Line $MN$ is the midline of the trapezoid, of length $\tfrac12(20+22)=21$, and by symmetry it meets the circle at $K$ (beyond $M$) and at $K'$ (beyond $N$) with $NK'=MK$. Let $MK=k$ and $AM=m$. $M$ is inside the circle, on chord $AD$ with $MA=MD=m$, so power of $M$ gives $k(k+21)=m^2$.
@@ -509,6 +538,9 @@ __Integers.__ Multiply by $4$: $(2k+21)^2-(2m)^2=441$, so $(2k+21-2m)(2k+21+2m)=
 __The answer.__ $100+27+7+4=138$.`
     },
     "ch-tangents": {
+      hints: [
+        String.raw`Use the tangent–chord angle at $A$ and at $B$, and compare $\angle ATB$ with $\angle AQB$.`
+      ],
       kind: "practice", proof: true,
       problem: String.raw`Two circles meet at $P$ and $Q$. A line through $P$ meets the first circle again at $A$ and the second again at $B$, with $P$ between $A$ and $B$. The tangents at $A$ (to the first circle) and at $B$ (to the second) meet at $T$. Prove that $A$, $T$, $B$, $Q$ are concyclic.`,
       solution: String.raw`By the {{ref:thm-tc}} in the first circle, the angle between the tangent $AT$ and the chord $AP$ equals the inscribed angle on $AP$ from $Q$: $\angle TAB=\angle TAP=\angle AQP$. In the second circle, $\angle TBA=\angle TBP=\angle BQP$. So in triangle $ATB$, $\angle ATB=180^\circ-\angle TAB-\angle TBA=180^\circ-(\angle AQP+\angle PQB)=180^\circ-\angle AQB$. $T$ and $Q$ lie on opposite sides of line $AB$, so in quadrilateral $ATBQ$ the opposite angles at $T$ and $Q$ add to $180^\circ$, and it is cyclic by the opposite-angle test.`
