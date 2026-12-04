@@ -8987,8 +8987,8 @@
       "2200 to 1550. Reflecting the roots changes a maximum into a minimum. The first candidate squares decide the minimum immediately, comparable to the short finite minimum check of 2017 AMC 10A #16 (1600). A full CRT solution adds work unnecessary for this extremum."
     ],
     "2024 SMT General, Problem 13": [
-      2100,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): non-crossing arcs on five points: a recursion on the first point."
+      1850,
+      "2100 to 1850. Identifying the five freely selectable strings leaves only a small finite case split. This sits above the two seating cases in 2017 AMC 10A #19 (1600) and below the hidden identity in 2018 AMC 10B #16 (2000)."
     ],
     "2024 SMT General, Problem 14": [
       1900,
@@ -9003,8 +9003,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): the sum is (x^(n+1) - 1)/(x - 1); a real root only at -1 for odd n."
     ],
     "2024 SMT General, Problem 17": [
-      2100,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): expected scoops by height, with collapses."
+      1700,
+      "2100 to 1700. The one-scoop balance needs only the two weighted changes, close to the direct modeling at 2017 AMC 10A #19 (1600). Showing that the affine update preserves the same mean adds one short step."
     ],
     "2024 SMT General, Problem 18": [
       2600,
@@ -23583,16 +23583,16 @@
       "Reviewed against the printed paper. Condition on the first successful roll. The probability of a second phase without a six is a geometric series."
     ],
     "2023 BMT Discrete Math, Problem 6": [
-      1950,
-      "Reviewed against the printed paper. Apply the Euclidean algorithm and exclude four residues with pairwise coprime periods. The stated range consists of whole periods."
+      2000,
+      "1950 to 2000. The main decision is which prime powers to forbid, comparable to the modular reduction at the 2018 PUMaC B Number Theory #2 anchor (2000). The independent class counts then multiply."
     ],
     "2023 BMT Discrete Math, Problem 7": [
       2150,
       "2010 to 2150. Conditioning on the two side types is standard. For opposite sides, the absolute area difference is a uniform spacing whose expectation can be found by inserting a third point. This extra symmetry step sits just above the 2000-rated 2018 AMC 10B #17."
     ],
     "2023 BMT Discrete Math, Problem 8": [
-      2210,
-      "Reviewed against the printed paper. On the square-free input, multiplicativity leaves three single-prime geometric sums."
+      2150,
+      "2210 to 2150. Factoring a divisor recurrence by coprimality is a further structural inference beyond the 2018 PUMaC B Number Theory #2 modular anchor (2000). Only three prime geometric sums remain, below the linked deductions in 2007 AIME I #9 (2400)."
     ],
     "2023 BMT Discrete Math, Problem 9": [
       2450,
@@ -24219,12 +24219,12 @@
       "Reverse a small divisor-sum factorization and exclude repeated-prime allocations. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2022 PUMaC Division A Number Theory, Problem 3": [
-      1980,
-      "Count ordered factorizations of a large squarefree primorial, remove equal-pair boundaries and evaluate the resulting power expression modulo one thousand. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2000,
+      "1980 to 2000. Removing unequal orbit sizes before dividing by four is comparable to the substitution that removes the long sequence in 2018 AMC 10B #16 (2000). The subsequent modular exponent calculation uses standard prime-power reduction."
     ],
     "2022 PUMaC Division A Number Theory, Problem 4": [
       2200,
-      "Count a cubic-square congruence over a prime and a prime square, separating units and zero divisibility before recombining. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      "Retained 2200. The CRT split resembles the 2018 PUMaC B Number Theory #2 anchor (2000), with the additional need to parametrize the units and count singular pairs separately at a squared prime. The local counts require no lifting theory."
     ],
     "2022 PUMaC Division A Number Theory, Problem 5": [
       2820,
@@ -24259,12 +24259,12 @@
       "Reverse a small divisor-sum factorization and exclude repeated-prime allocations. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2022 PUMaC Division B Number Theory, Problem 5": [
-      1980,
-      "Count ordered factorizations of a large squarefree primorial, remove equal-pair boundaries and evaluate the resulting power expression modulo one thousand. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2000,
+      "1980 to 2000. Removing unequal orbit sizes before dividing by four is comparable to the substitution that removes the long sequence in 2018 AMC 10B #16 (2000). The subsequent modular exponent calculation uses standard prime-power reduction."
     ],
     "2022 PUMaC Division B Number Theory, Problem 6": [
       2200,
-      "Count a cubic-square congruence over a prime and a prime square, separating units and zero divisibility before recombining. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      "Retained 2200. The CRT split resembles the 2018 PUMaC B Number Theory #2 anchor (2000), with the additional need to parametrize the units and count singular pairs separately at a squared prime. The local counts require no lifting theory."
     ],
     "2022 PUMaC Division B Number Theory, Problem 7": [
       2820,

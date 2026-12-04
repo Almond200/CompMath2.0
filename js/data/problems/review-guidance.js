@@ -1,5 +1,264 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2024-smt-general-17": {
+    "practiceCard": "expected-value",
+    "insight": "Balance the expected gain of one inch against losing one third of the current height. The resulting change is linear in the height plus a constant.",
+    "check": "From height 15 the next height is 16 or 10. Their weighted mean is 15 even though neither outcome equals 15.",
+    "diagnostic": {
+      "question": "Which step in keeping the expected sandcastle height constant needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Weighting gains and losses",
+          "task": "Write the change under each outcome at height h, then multiply each change by its probability.",
+          "card": "expected-value"
+        },
+        "starting": {
+          "label": "Interpreting the collapse",
+          "task": "If the height is 15, calculate the amount lost and the remaining height separately."
+        },
+        "recognition": {
+          "label": "Finding the fixed starting height",
+          "task": "Set the expected one-scoop change to zero. Solve for the current height."
+        },
+        "carelessness": {
+          "label": "Confusing the mean with an outcome",
+          "task": "List the two possible heights one scoop after starting at 15 and compute their mean with the given weights."
+        },
+        "timing": {
+          "label": "Building a large outcome tree",
+          "task": "Average the one-step formula using mₙ as the current expected height. This gives one recurrence for all scoops.",
+          "card": "states-recursion-prob"
+        },
+        "connect": {
+          "label": "Proving the condition for every scoop",
+          "task": "Substitute mₙ=15 into the recurrence and use the starting value to complete induction."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check whether your method makes the expected change positive below 15 and negative above 15."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-general-13": {
+    "practiceCard": "casework-method",
+    "insight": "The outermost string AE is as unrestricted as the four adjacent strings. Only the other five can cross.",
+    "check": "The empty pattern is included. With two diagonals sharing a vertex, the pentagon is already triangulated.",
+    "diagnostic": {
+      "question": "Which part of counting the noncrossing light patterns needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Translating semicircles into chords",
+          "task": "Compare the endpoint orders for AC with BD and for AE with BD. Draw both examples on a pentagon.",
+          "card": "bijection-method"
+        },
+        "starting": {
+          "label": "Finding the independent strings",
+          "task": "List the four adjacent pairs and the pair enclosing every other string. Check each is compatible with all strings."
+        },
+        "recognition": {
+          "label": "Counting pairs of diagonals",
+          "task": "Fix a shared vertex and draw its two diagonals. Count how many different pairs this produces.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Missing the empty diagonal set",
+          "task": "List possible numbers of diagonals starting at zero. Decide how many ways realize the zero case."
+        },
+        "timing": {
+          "label": "Testing all string subsets",
+          "task": "First remove the five freely selectable strings. Count only the possible subsets of the other five."
+        },
+        "connect": {
+          "label": "Ruling out three diagonals",
+          "task": "Draw a compatible pair. Locate the three triangular regions and try to insert a new diagonal without crossing either drawn one."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Separate your patterns by zero, one, or two diagonals and compare the counts with 32, 160 and 160."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pumac-division-a-number-theory-4": {
+    "practiceCard": "crt-solution-counting",
+    "insight": "On the units, x/y recovers the common parameter. Treat multiples of 17 separately before using division.",
+    "check": "Modulo 289, there are 17 choices for each nonunit coordinate, including zero. Any such pair satisfies the congruence.",
+    "diagnostic": {
+      "question": "Which part of counting solutions to the cusp congruence needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding a reversible parametrization",
+          "task": "Set t=x/y for units. Compute its square and cube using x²=y³, then recover t from your proposed pair.",
+          "card": "bijection-method"
+        },
+        "starting": {
+          "label": "Splitting the composite modulus",
+          "task": "Factor 2023 into coprime prime powers. Write down the local equation at each factor.",
+          "card": "crt-solution-counting"
+        },
+        "recognition": {
+          "label": "Recognizing the nonunit pairs",
+          "task": "Reduce the equation modulo 17. Show that if one coordinate vanishes, the other does too."
+        },
+        "carelessness": {
+          "label": "Dividing by a multiple of 17",
+          "task": "Try x=y=17 modulo 289. Check the equation and explain why x/y cannot serve as its parameter."
+        },
+        "timing": {
+          "label": "Listing every solution modulo 289",
+          "task": "Count units by subtracting the multiples of 17, then count the nonunit coordinate choices independently."
+        },
+        "connect": {
+          "label": "Recombining ordered pairs",
+          "task": "Given a pair at each local modulus, reconstruct x from its two residues and do the same for y."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your local totals against 7 modulo 7 and 561 modulo 289 before multiplying."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pumac-division-a-number-theory-3": {
+    "practiceCard": "uniform-overcount",
+    "insight": "Assign each prime to a labeled slot first. Discard ties before sorting within the two pairs.",
+    "check": "With two distinct primes, 16 assignments minus four ties of each kind leaves eight, or two after dividing by four.",
+    "diagnostic": {
+      "question": "Which part of counting the ordered prime products needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Using the pair-swap symmetry",
+          "task": "Start with an assignment with both pairs unequal. Write all four orderings and identify the one satisfying both inequalities.",
+          "card": "uniform-overcount"
+        },
+        "starting": {
+          "label": "Assigning the primes",
+          "task": "For one prime list its possible slots, then repeat independently for each of the other primes."
+        },
+        "recognition": {
+          "label": "Counting a tied pair",
+          "task": "If a=b>1, what happens to a prime divisor of a in abcd? Determine how many slots remain when a=b.",
+          "card": "complementary-counting"
+        },
+        "carelessness": {
+          "label": "Subtracting overlapping ties",
+          "task": "Set a=b and c=d simultaneously. Compare the resulting product with the prescribed product."
+        },
+        "timing": {
+          "label": "Reducing the large powers",
+          "task": "Use moduli 8 and 125. Reduce exponents only for the factor on which the base is a unit.",
+          "card": "eulers-theorem"
+        },
+        "connect": {
+          "label": "Recovering the residue modulo 1000",
+          "task": "Start with 112 modulo 125. Check the modulus 8 condition and use coprimality to establish uniqueness."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Apply your counting formula to the product of two different primes and list the two admissible tuples."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmt-discrete-math-8": {
+    "practiceCard": "multiplicative-functions",
+    "insight": "Split the divisor sum over coprime factors before iterating the recurrence. Each prime then has only two divisors.",
+    "check": "For k=1, the formula gives (1+2)(1+3)(1+5)=72, the sum of the divisors of 30.",
+    "diagnostic": {
+      "question": "Where did the iterated divisor sum become difficult?",
+      "choices": {
+        "concept": {
+          "label": "Justifying multiplicativity",
+          "task": "For coprime a and b write a divisor of ab as uv. Factor a summand using multiplicativity at the previous stage.",
+          "card": "multiplicative-functions"
+        },
+        "starting": {
+          "label": "Starting the induction",
+          "task": "Check the constant base function at ab and at a and b. Compute the value at 1 for every later stage."
+        },
+        "recognition": {
+          "label": "Finding the prime recurrence",
+          "task": "List the divisors of p and substitute them into the definition of the next stage."
+        },
+        "carelessness": {
+          "label": "Losing the constant term",
+          "task": "Write S₀(p), S₁(p) and S₂(p). Count how many terms occur at stage 30.",
+          "card": "geometric-series"
+        },
+        "timing": {
+          "label": "Evaluating every divisor at every stage",
+          "task": "Replace the calculation at 30 by three calculations at primes, then use exponentiation modulo 1001."
+        },
+        "connect": {
+          "label": "Dividing after modular reduction",
+          "task": "To check the sum for 5, multiply the proposed residue by 4 and compare it with 5³¹−1 modulo 1001."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare your computation at k=1 with 72, then check the three factors separately at k=30."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmt-discrete-math-6": {
+    "practiceCard": "crt-solution-counting",
+    "insight": "An lcm divides 2023 exactly when each gcd does. Test the prime exponents against the factorization of 2023.",
+    "check": "Check that x+17 divisible by 7 just once is allowed. The forbidden class for that factor has modulus 49.",
+    "diagnostic": {
+      "question": "Which step in counting the admissible integers needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Extracting a fixed gcd",
+          "task": "Subtract x+17 from x+1732 and factor the constant difference.",
+          "card": "euclidean-algorithm"
+        },
+        "starting": {
+          "label": "Interpreting the lcm condition",
+          "task": "Compare each gcd separately with 7·17². List one restriction for each prime that could occur too often."
+        },
+        "recognition": {
+          "label": "Choosing between 7 and 49",
+          "task": "Try x+17=7 and x+17=49 in the second gcd. Determine when its 7-exponent first becomes too large."
+        },
+        "carelessness": {
+          "label": "Shifting a forbidden residue",
+          "task": "Solve x+17≡0 modulo 5 and modulo 49. Count the remaining options separately."
+        },
+        "timing": {
+          "label": "Looping over all x",
+          "task": "Build a single period using 2, 3, 5 and 49. Multiply the allowable class counts.",
+          "card": "crt-solution-counting"
+        },
+        "connect": {
+          "label": "Handling the strict endpoints",
+          "task": "Use the interval from zero through one less than the upper bound. Check whether zero would contribute."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your count in the first 1470 residues against 384 before summing prime factors."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2019-smt-geometry-5": {
     "practiceCard": "prism-pyramid-volumes",
     "insight": "When the prism lies on its side, inspect a hexagonal end. The waterline lies halfway between the bottom edge and the widest horizontal chord.",

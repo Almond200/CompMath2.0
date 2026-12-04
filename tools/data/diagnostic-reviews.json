@@ -1632,5 +1632,97 @@
       "elo": 1850,
       "reason": "2300 to 1850. As in the axial section of the 1600 anchor 2018 PUMaC B Geometry #2, one plane contains the needed lengths. Here the strip width changes linearly, and equating the volumes supplies one more step."
     }
+  },
+  "2023-bmt-discrete-math-6": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 51. Euclidean subtraction exposes the second gcd. Counting the allowed residue classes modulo 2, 3, 5 and 49 gives 384 per period, with 289 complete periods.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2023/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1950,
+      "elo": 2000,
+      "reason": "1950 to 2000. The main decision is which prime powers to forbid, comparable to the modular reduction at the 2018 PUMaC B Number Theory #2 anchor (2000). The independent class counts then multiply."
+    }
+  },
+  "2023-bmt-discrete-math-8": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 232. Prime-level recursion gives three finite geometric sums. Independent modular evaluation gave residues 309, 1 and 694 modulo 1001.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2023/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2210,
+      "elo": 2150,
+      "reason": "2210 to 2150. Factoring a divisor recurrence by coprimality is a further structural inference beyond the 2018 PUMaC B Number Theory #2 modular anchor (2000). Only three prime geometric sums remain, below the linked deductions in 2007 AIME I #9 (2400)."
+    }
+  },
+  "2022-pumac-division-a-number-theory-3": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton divisions give 112 and print the same statement. Assigning primes independently and removing both tie classes makes the fourfold symmetry exact. The remainder is 0 modulo 8 and 112 modulo 125.",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/642cfa507d721207813d0207/1680669264445/Number_Theory_A_2022_Sol.pdf",
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/642cfa4b1d3124487f19989c/1680669259776/Number_Theory_B_2022_Sol.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1980,
+      "elo": 2000,
+      "reason": "1980 to 2000. Removing unequal orbit sizes before dividing by four is comparable to the substitution that removes the long sequence in 2018 AMC 10B #16 (2000). The subsequent modular exponent calculation uses standard prime-power reduction."
+    }
+  },
+  "2022-pumac-division-a-number-theory-4": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton divisions give 3927 for the identical equation. The unit parametrization is bijective. Nonunit solutions are just the zero pair modulo 7, and all ordered pairs of multiples of 17 modulo 289.",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/642cfa507d721207813d0207/1680669264445/Number_Theory_A_2022_Sol.pdf",
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/642cfa4b1d3124487f19989c/1680669259776/Number_Theory_B_2022_Sol.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Retained 2200. The CRT split resembles the 2018 PUMaC B Number Theory #2 anchor (2000), with the additional need to parametrize the units and count singular pairs separately at a squared prime. The local counts require no lifting theory."
+    }
+  },
+  "2024-smt-general-13": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 352, with 11 combinations among the five potentially crossing strings. The pentagon model gives the 11 directly by grouping diagonal sets by size. No matching subject-paper appearance was found.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2024/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 1850,
+      "reason": "2100 to 1850. Identifying the five freely selectable strings leaves only a small finite case split. This sits above the two seating cases in 2017 AMC 10A #19 (1600) and below the hidden identity in 2018 AMC 10B #16 (2000)."
+    }
+  },
+  "2024-smt-general-17": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 15. The drift vanishes at that height. Because the conditional change is affine in the current height, taking expectations proves sufficiency after any number of scoops. No matching subject-paper appearance was found.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2024/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 1700,
+      "reason": "2100 to 1700. The one-scoop balance needs only the two weighted changes, close to the direct modeling at 2017 AMC 10A #19 (1600). Showing that the affine update preserves the same mean adds one short step."
+    }
   }
 }
