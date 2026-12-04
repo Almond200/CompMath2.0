@@ -650,6 +650,7 @@ for (const slug of ['tiny-value', 'exact-one', 'factored-power', 'irrational-sum
 // Radical transcription errors can still produce valid, parseable key expressions.
 for (const [slug, correct, former] of [
   ['2013-smt-general-24', '2-sqrt(3)', '-2sqrt(3)'],
+  ['2018-smt-geometry-4', '2/(2+sqrt(3))', '-42sqrt(3)'],
   ['2020-smt-algebra-5', 'sqrt(10100)', 'sqrt(10101)'],
   ['2023-smt-algebra-7', 'sqrt(17/4)', '17/2'],
   ['2023-smt-general-25', 'sqrt(17/4)', '17/2'],

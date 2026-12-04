@@ -2646,5 +2646,96 @@
       "elo": 1750,
       "reason": "2000 to 1750. Completing the square and factoring a difference of squares lead directly to two cases, shorter than the hidden modular identity at 2018 AMC 10B #16 (2000)."
     }
+  },
+  "2022-bmt-algebra-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 10. The recurrence is a sum of two tangent identities and its angles follow a Fibonacci recurrence in units of π/12. At the first pole the printed equation has no solution, not just a failed parametrization.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2022/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2410,
+      "elo": 2400,
+      "reason": "2410 to 2400. Recovering both sum and difference angles from the rational expression and then verifying the first singularity requires linked deductions comparable to 2007 AIME I #9 (2400)."
+    }
+  },
+  "2022-bmt-algebra-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives −674. Expanding the product of the three pair sums directly reduces the cyclic expression to S(px+qy+rz)+2(S²−P). Grouping by a single denominator and cycling shows the linear sum equals −2S.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2022/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3340,
+      "elo": 2750,
+      "reason": "3340 to 2750. Choosing variables for the repeated fractions and using equality of the first two symmetric sums at two distinct cancellations is comparable to the representation change in 2007 AIME I #14 (2800). Solving for individual roots is unnecessary."
+    }
+  },
+  "2015-pumac-division-a-number-theory-7": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton divisions give 1847. Grouping the exponents into their two unit classes modulo six produces a geometric sum. The exceptional case h⁶=1 gives a nonzero factor, establishing necessity as well as sufficiency.",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/58b0d7edbebafbde4942fbbd/1487984622371/PUMaC2015_NumberTheoryASol.pdf",
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/58b0d94fe6f2e1db5df82c45/1487984976610/PUMaC2015_NumberTheoryBSol.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1950,
+      "elo": 2050,
+      "reason": "1950 to 2050. As in 2018 PUMaC B Number Theory #2 (2000), the multiplicative order determines the admissible exponents. Here the geometric cancellation and the exceptional case must both be checked."
+    }
+  },
+  "2015-pumac-division-a-number-theory-8": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Princeton gives 382. The prime digit-sum expression reduces to the residue class of an odd binomial coefficient modulo four. Pairing the even-indexed coefficient with the next odd-indexed one gives opposite residues, so half the full row qualifies before removing the two endpoints.",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/58b0d7edbebafbde4942fbbd/1487984622371/PUMaC2015_NumberTheoryASol.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2580,
+      "elo": 2450,
+      "reason": "2580 to 2450. Connecting digit sums to prime valuations and then spotting the adjacent-binomial pairing requires linked deductions comparable to 2007 AIME I #9 (2400). The final modular exponent is routine."
+    }
+  },
+  "2018-smt-geometry-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 4−2√3. Comparing apothems computes the ratio without finding any intersection coordinates. The former stored key −42√3 is negative and differs from both the printed answer and the derived ratio. No General-paper match was found.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2018/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 1900,
+      "reason": "2300 to 1900. Recognizing the intersection as a regular dodecagon leaves one similarity ratio, comparable in difficulty to the equal-length geometric reduction in 2018 AMC 10B #17 (2000). Using apothems avoids an extra side-length construction."
+    }
+  },
+  "2018-smt-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 85 degrees. The small isosceles triangle and the large triangle express the given ratio in terms of C and A. The obtuse condition selects the correct branch of the sine equality. No General-paper match was found.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2018/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 1950,
+      "reason": "2400 to 1950. The sine law turns the side-ratio condition into a single angle equation, comparable to the geometric correspondence in 2018 AMC 10B #17 (2000). The obtuse hypothesis selects the branch immediately."
+    }
   }
 }

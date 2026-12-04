@@ -1,5 +1,265 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2018-smt-geometry-5": {
+    "practiceCard": "law-of-sines",
+    "insight": "Express DE/EC by bisecting the small isosceles triangle. Express AB/BC using the sine law in the original triangle, keeping track of which angle is opposite each side.",
+    "check": "The two equal angles in DEC are the base angles. After finding C, subtract it from 180° and divide by two.",
+    "diagnostic": {
+      "question": "Which step in finding the base angle DEC needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Identifying the equal sides",
+          "task": "Match the equal angles at D and E with their opposite sides, then drop the perpendicular from C to the base.",
+          "card": "isosceles-triangle"
+        },
+        "starting": {
+          "label": "Using the given side ratio",
+          "task": "In triangle ABC match AB with angle C and BC with angle A before applying the sine law.",
+          "card": "law-of-sines"
+        },
+        "recognition": {
+          "label": "Simplifying the angle equation",
+          "task": "Expand sin C with the half-angle double-angle identity and cancel the positive common factor."
+        },
+        "carelessness": {
+          "label": "Selecting the obtuse branch",
+          "task": "Compare the ranges of A and 90°+C/2, and use injectivity of sine on that interval."
+        },
+        "timing": {
+          "label": "Finding C before the requested angle",
+          "task": "Combine A=90°+C/2 with the angle sum in ABC, then return to the small isosceles triangle.",
+          "card": "angle-chasing"
+        },
+        "connect": {
+          "label": "Checking the result against the givens",
+          "task": "Verify that C=10° gives an obtuse A and that both sides of the original ratio coincide."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the three angles in ABC and the three in DEC separately; the requested angle is at E."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-geometry-4": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "The three squares share a circumcircle. Their sides already give the apothem of the inner dodecagon; compare it with the apothem of the outer one.",
+    "check": "The contained area ratio must be positive and below one. Check that 4−2√3 satisfies both bounds.",
+    "diagnostic": {
+      "question": "Which step in comparing the dodecagon areas needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Identifying the intersection polygon",
+          "task": "Rotate the three-square configuration by 30°. Track the twelve supporting lines and their common distance from the center.",
+          "card": "regular-dodecagon"
+        },
+        "starting": {
+          "label": "Finding the square apothem",
+          "task": "Take the right triangle from the common center to a square vertex and a side midpoint. Express the apothem in terms of R."
+        },
+        "recognition": {
+          "label": "Finding the outer apothem",
+          "task": "Bisect a 30° central angle of the original dodecagon and find the perpendicular distance to a side."
+        },
+        "carelessness": {
+          "label": "Comparing area instead of length",
+          "task": "Decide which apothem belongs in the numerator, and square the linear ratio.",
+          "card": "similar-figures-ratios"
+        },
+        "timing": {
+          "label": "Simplifying the half-angle expression",
+          "task": "Apply 2cos²15°=1+cos30° before rationalizing the final denominator."
+        },
+        "connect": {
+          "label": "Checking the sign and scale",
+          "task": "Compare both apothems with R, then use containment to check whether your final area ratio is plausible."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check whether the square of your side-length ratio agrees with 1/(1+cos30°)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-pumac-division-a-number-theory-8": {
+    "practiceCard": "legendres-formula",
+    "insight": "Translate the digit sums into valuations of one binomial coefficient. Modulo four, an odd integer remembers whether its prime factors congruent to three occur an even or odd total number of times.",
+    "check": "Both endpoint binomial coefficients equal one. The problem excludes x=0 and x=n, so remove two after counting the full row.",
+    "diagnostic": {
+      "question": "Which part of counting the qualifying digit sums needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Recognizing the binomial valuation",
+          "task": "Apply Legendre’s formula to n!, x! and (n−x)!, then subtract the three valuations.",
+          "card": "legendres-formula"
+        },
+        "starting": {
+          "label": "Showing every coefficient is odd",
+          "task": "Write n as 2015 ones in binary. Compare the digits of x and n−x and check for carries.",
+          "card": "digit-sum-carries"
+        },
+        "recognition": {
+          "label": "Interpreting the modulus four",
+          "task": "Separate odd primes congruent to 1 and to 3 modulo 4 and determine each contribution to the digit-sum expression."
+        },
+        "carelessness": {
+          "label": "Pairing consecutive binomial coefficients",
+          "task": "Use the ratio of entries at indices 2j+1 and 2j. Show why its odd denominator is invertible modulo 4.",
+          "card": "binomial-theorem"
+        },
+        "timing": {
+          "label": "Handling the endpoints",
+          "task": "Count pairs starting with indices 0,2,…,n−1, then inspect the first and last entries against the requested x range."
+        },
+        "connect": {
+          "label": "Reducing the final power",
+          "task": "Use the coprime factors 8 and 125 to justify replacing exponent 2014 by 14 modulo 1000."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test the adjacent-pair rule on row n=7 and count the qualifying interior indices before generalizing."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-pumac-division-a-number-theory-7": {
+    "practiceCard": "primitive-roots",
+    "insight": "The exponents coprime to 72 are exactly 1 and 5 modulo 6. Group them before trying to sum the powers of individual primitive roots.",
+    "check": "If k is a multiple of 12 the geometric ratio is one. Check its sum separately before using the usual geometric quotient.",
+    "diagnostic": {
+      "question": "Which step in counting the admissible exponents needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Parametrizing primitive roots",
+          "task": "Fix one generator modulo 73. Determine exactly which of its powers remain generators.",
+          "card": "primitive-roots"
+        },
+        "starting": {
+          "label": "Listing the exponents efficiently",
+          "task": "Use the prime factors of 72 and write both surviving arithmetic progressions from 0 through 71."
+        },
+        "recognition": {
+          "label": "Summing the repeated ratio",
+          "task": "Factor h+h⁵ from the two progressions and sum the powers of h⁶ modulo 73 when h⁶≠1.",
+          "card": "geometric-series"
+        },
+        "carelessness": {
+          "label": "Dividing by zero in the exceptional case",
+          "task": "When h⁶=1 compute the geometric sum directly and determine the possible order of h⁴."
+        },
+        "timing": {
+          "label": "Testing every k",
+          "task": "Translate h⁶=1 into a divisibility condition on 6k using the order of the fixed generator."
+        },
+        "connect": {
+          "label": "Counting the strict upper endpoint",
+          "task": "Count eligible positive k among 1 through 2014 after removing multiples of 12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check separately k=1 and k=12 before using your criterion for the full range."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmt-algebra-10": {
+    "practiceCard": "vietas-general",
+    "insight": "The same three fractions occur in pairs. Name them first and expand their pair-sum product before imposing the Vieta relations.",
+    "check": "Verify p(q−1)+r(p−1)=−q(r−1) directly from pq+qr+rp=p+q+r. This single cancellation handles the other two by cycling.",
+    "diagnostic": {
+      "question": "Which part of simplifying the cyclic root expression needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Reading both Vieta sums",
+          "task": "Compute the sum of the roots, sum of their pair products and product of all three roots. Check their signs.",
+          "card": "vietas-general"
+        },
+        "starting": {
+          "label": "Identifying the repeated fractions",
+          "task": "Replace 2022 minus a root by the sum of the other two roots. Give names to the three resulting fractions."
+        },
+        "recognition": {
+          "label": "Expanding the pair-sum product",
+          "task": "Verify the identity for (a+b)(b+c)(c+a) by listing its mixed terms and the two copies of abc.",
+          "card": "symmetric-polynomial-strategies"
+        },
+        "carelessness": {
+          "label": "Matching a term with its denominator",
+          "task": "In px+qy+rz collect every copy of (r+p)/(r−1). Reduce its coefficient before canceling its denominator."
+        },
+        "timing": {
+          "label": "Avoiding a full expansion in three roots",
+          "task": "After subtracting qrx, rpy and pqz, factor the coefficient of x as pS and cycle the other two."
+        },
+        "connect": {
+          "label": "Recovering the final product term",
+          "task": "Write (p+q)(q+r)(r+p) in elementary symmetric sums, and keep track of the subtracted pqr."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the intermediate value px+qy+rz=−4044 before evaluating the requested cubic expression."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmt-algebra-9": {
+    "practiceCard": "angle-addition",
+    "insight": "Add the tangent of a sum and the tangent of a difference. The index three places back can then be interpreted as the difference of the preceding two angles.",
+    "check": "At the tenth step the product of the two preceding tangents is one. Check the nonzero right side of the printed equation.",
+    "diagnostic": {
+      "question": "Which step in locating the undefined sequence term needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Recognizing the tangent identity",
+          "task": "Add the formulas for tan(u+v) and tan(u−v) over one denominator. Compare both numerator and denominator with the recurrence.",
+          "card": "angle-addition"
+        },
+        "starting": {
+          "label": "Encoding the starting angles",
+          "task": "Write √3, −1 and 2−√3 as tangents of integer multiples of π/12."
+        },
+        "recognition": {
+          "label": "Getting the index relation",
+          "task": "Use the rule that each new angle is the sum of the preceding two. Express their difference as an earlier angle.",
+          "card": "linear-recurrence"
+        },
+        "carelessness": {
+          "label": "Detecting a pole with a negative index",
+          "task": "Reduce each angle index modulo 12, remembering that −18 and 6 are congruent."
+        },
+        "timing": {
+          "label": "Avoiding radical iteration",
+          "task": "Generate integer angle indices through the first one congruent to 6 instead of repeatedly evaluating the original rational expression."
+        },
+        "connect": {
+          "label": "Checking that undefined really follows",
+          "task": "Substitute the preceding tangent product into the original recurrence and verify that its two sides cannot agree."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that every update through x₉ has a nonzero denominator and identify the precise obstruction at x₁₀."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2021-smt-algebra-3": {
     "practiceCard": "difference-of-squares",
     "insight": "Use the output as a nonnegative integer variable. Completing the square on the input leaves a fixed product of two integers.",

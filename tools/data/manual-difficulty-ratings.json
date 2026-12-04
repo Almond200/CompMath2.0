@@ -6179,12 +6179,12 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the two halves are congruent; area by sines."
     ],
     "2018 SMT Geometry, Problem 4": [
-      2300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the inner dodecagon is regular; ratio of sides."
+      1900,
+      "2300 to 1900. Recognizing the intersection as a regular dodecagon leaves one similarity ratio, comparable in difficulty to the equal-length geometric reduction in 2018 AMC 10B #17 (2000). Using apothems avoids an extra side-length construction."
     ],
     "2018 SMT Geometry, Problem 5": [
-      2400,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): build a triangle similar to DEC on the extension."
+      1950,
+      "2400 to 1950. The sine law turns the side-ratio condition into a single angle equation, comparable to the geometric correspondence in 2018 AMC 10B #17 (2000). The obtuse hypothesis selects the branch immediately."
     ],
     "2018 SMT Geometry, Problem 6": [
       2200,
@@ -23931,12 +23931,12 @@
       "2280 to 2300. The 2000-rated 2018 AMC 10B #16 uses an identity to eliminate the individual unknowns. Here a solver must also track the leading coefficient through repeated differences. The same observation determines the entire correction to the exponential."
     ],
     "2022 BMT Algebra, Problem 9": [
-      2410,
-      "Reviewed against the printed paper. Identify the tangent addition and subtraction formulas, then track Fibonacci angles in units of fifteen degrees."
+      2400,
+      "2410 to 2400. Recovering both sum and difference angles from the rational expression and then verifying the first singularity requires linked deductions comparable to 2007 AIME I #9 (2400)."
     ],
     "2022 BMT Algebra, Problem 10": [
-      3340,
-      "Exploit equal first two elementary symmetric sums to cancel a cyclic rational cubic expression through a shifted symmetric identity. Rescaled 2026-11-20 (owner review of difficulty inflation): BMT estimates matched HMMT February at every position in the paper, though BMT is the easier tournament; every BMT estimate was mapped by one increasing scale, keeping their order, to sit between HMMT November and February."
+      2750,
+      "3340 to 2750. Choosing variables for the repeated fractions and using equality of the first two symmetric sums at two distinct cancellations is comparable to the representation change in 2007 AIME I #14 (2800). Solving for individual roots is unnecessary."
     ],
     "2022 BMT Discrete Math, Problem 1": [
       780,
@@ -40907,12 +40907,12 @@
       "Reviewed against the printed paper. The divisor sum is multiplicative with square triangular factors. Compare the cheapest one-prime and two-prime constructions."
     ],
     "2015 PUMaC Division A Number Theory, Problem 7": [
-      1950,
-      "Reviewed against the printed paper. Primitive exponents form two progressions modulo six. A geometric sum in the finite field counts their zeros."
+      2050,
+      "1950 to 2050. As in 2018 PUMaC B Number Theory #2 (2000), the multiplicative order determines the admissible exponents. Here the geometric cancellation and the exceptional case must both be checked."
     ],
     "2015 PUMaC Division A Number Theory, Problem 8": [
-      2580,
-      "Reviewed against the printed paper. Legendre turns the digit sum condition into the binomial coefficient modulo four. A product formula counts the signs directly."
+      2450,
+      "2580 to 2450. Connecting digit sums to prime valuations and then spotting the adjacent-binomial pairing requires linked deductions comparable to 2007 AIME I #9 (2400). The final modular exponent is routine."
     ],
     "2015 PUMaC Division B Number Theory, Problem 1": [
       800,
@@ -40943,8 +40943,8 @@
       "Reviewed against the printed paper. The exponent fifteen is its own inverse modulo 28. A short modular power gives the unique residue."
     ],
     "2015 PUMaC Division B Number Theory, Problem 8": [
-      1950,
-      "Reviewed against the printed paper. Primitive exponents form two progressions modulo six. A geometric sum in the finite field counts their zeros."
+      2050,
+      "1950 to 2050. As in 2018 PUMaC B Number Theory #2 (2000), the multiplicative order determines the admissible exponents. Here the geometric cancellation and the exceptional case must both be checked."
     ],
     "2014 PUMaC Division A Algebra, Problem 1": [
       1240,
