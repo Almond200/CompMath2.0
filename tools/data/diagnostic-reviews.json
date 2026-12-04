@@ -1724,5 +1724,97 @@
       "elo": 1700,
       "reason": "2100 to 1700. The one-scoop balance needs only the two weighted changes, close to the direct modeling at 2017 AMC 10A #19 (1600). Showing that the affine update preserves the same mean adds one short step."
     }
+  },
+  "2021-bmt-algebra-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 1648. Reversing one factor preserves the product with its reciprocal. The middle coefficient and evaluation at one force a second positive trinomial, and the low coefficient forces its middle exponent. The common root is then a primitive cube root.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2021/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3340,
+      "elo": 3100,
+      "reason": "3340 to 3100. The factor reversal creates an invariant of the kind seen in 2007 AIME I #14 (2800). Here it must also force coefficient rigidity and a shared reciprocal factor before the familiar root-of-unity test proves necessity."
+    }
+  },
+  "2021-bmt-algebra-10": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 60. Square-free decomposition evaluates the diagonal terms. The off-diagonal jump counts triples with product exactly n; their prime-exponent choices give τ(n²). Bounding exponent patterns and checking 61–67 excludes every larger candidate.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2021/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2940,
+      "elo": 2650,
+      "reason": "2940 to 2650. The two separate recounts and the exponent bound go beyond the linked deductions in 2007 AIME I #9 (2400). Taking a first difference removes the summatory term entirely, leaving a finite factorization check below the invariant construction in 2007 AIME I #14 (2800)."
+    }
+  },
+  "2019-pumac-division-a-number-theory-3": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton papers give 999981. Two adjacent complete decades require five trailing nines in the first possible index. Direct inspection of the two neighboring decades gives the endpoints and rules out an earlier start.",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/5de430d5fa7dda76813e4893/1575236089285/2019NT_SOLS_A.pdf",
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/5de430f2e6b0e7013aac613c/1575236073771/2019NT_SOLS_B.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2350,
+      "elo": 2300,
+      "reason": "2350 to 2300. Isolating full decades and converting a carry chain into a congruence are linked deductions, near 2007 AIME I #9 (2400). The final endpoint check is short once the first eligible carry is known."
+    }
+  },
+  "2019-pumac-division-a-number-theory-5": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton papers give 14112. The order-672 residue is constructed by prescribing its two CRT components. Independently, necessity can also be shown without Dirichlet: if the nth-power kernel modulo 673 is proper, infinitely many primes lie outside it. Otherwise use CRT to choose an integer outside the kernel and 1 modulo every exceptional prime; its prime factors would all be in the kernel, a contradiction. One outside residue then occurs infinitely often.",
+    "sources": [
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/5de430d5fa7dda76813e4893/1575236089285/2019NT_SOLS_A.pdf",
+      "https://static1.squarespace.com/static/570450471d07c094a39efaed/t/5de430f2e6b0e7013aac613c/1575236073771/2019NT_SOLS_B.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3450,
+      "elo": 2750,
+      "reason": "3450 to 2750. Passing from the quantifier over sequences to repeated unit residues is the main abstraction. As in 2007 AIME I #14 (2800), proving necessity takes a deliberately constructed witness. A single primitive-root progression provides it, with immediate arithmetic afterward."
+    }
+  },
+  "2022-smt-discrete-3": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 131/243. The one-day overlap occupies 16 of 48 square hours in the start-time rectangle. The complement over five independent days consists of zero meetings or exactly one. The 2022 General paper has no matching problem.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2022/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 1950,
+      "reason": "2000 to 1950. Translating overlap into a region is comparable to the geometric modeling in 2018 AMC 10B #17 (2000). Once the single-day probability is known, the complement is a standard binomial calculation."
+    }
+  },
+  "2022-smt-discrete-4": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 3030. Reducing each base to its cube modulo 337 leaves a product of two consecutive integers. Modulo 3 the original identity holds for every residue. No subject–General copy was found.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2022/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 1950,
+      "reason": "2400 to 1950. Factoring the exponent and reducing each power parallels the termwise modular simplification in 2018 AMC 10B #16 (2000). The resulting congruence factors immediately and requires no further CRT search."
+    }
   }
 }

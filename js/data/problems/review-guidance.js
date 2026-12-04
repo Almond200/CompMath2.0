@@ -1,5 +1,265 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2022-smt-discrete-4": {
+    "practiceCard": "fermats-little-theorem",
+    "insight": "The exponent is three times 337. Reduce the 337th power first; the surviving cube has a short binomial expansion.",
+    "check": "The strict interval excludes 0 and 1011. The class −1 modulo 337 contains three positive representatives, while the class 0 contains two.",
+    "diagnostic": {
+      "question": "Which step in checking the false-prime congruence needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Reducing a power modulo 337",
+          "task": "Use u³³⁷≡u, including when 337 divides u, then cube both sides.",
+          "card": "fermats-little-theorem"
+        },
+        "starting": {
+          "label": "Splitting the original modulus",
+          "task": "Factor 1011 into primes and write the condition that must hold at each.",
+          "card": "crt"
+        },
+        "recognition": {
+          "label": "Handling the factor 3",
+          "task": "Test 0, 1 and −1 modulo 3 under any positive odd power. Apply the result to x and x+1."
+        },
+        "carelessness": {
+          "label": "Including an endpoint",
+          "task": "List the positive representatives of the class 0 modulo 337 strictly below 1011. Do the same for −1."
+        },
+        "timing": {
+          "label": "Expanding the full 1011th power",
+          "task": "After the exponent reduction expand only the cube and factor the difference."
+        },
+        "connect": {
+          "label": "Combining the local conclusions",
+          "task": "Explain why the automatic condition at 3 places no extra restriction on either class modulo 337."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test x=1 and x=336 in your criterion, then verify how many representatives of each successful class lie in range."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-smt-discrete-3": {
+    "practiceCard": "geometric-probability",
+    "insight": "Plot the two arrival times. Each person must start before the other finishes, imposing one upper and one lower bound.",
+    "check": "For your start at 7 AM the friend can start from 6 through 10 AM. A start before 2 AM gives no positive-area overlap.",
+    "diagnostic": {
+      "question": "Which part of the practice-room probability needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Describing overlap",
+          "task": "Write both inequalities saying that each person arrives before the other person leaves.",
+          "card": "geometric-probability"
+        },
+        "starting": {
+          "label": "Choosing the sample space",
+          "task": "Draw one axis for each arrival time. Use the arrival windows even when a practice session ends outside one."
+        },
+        "recognition": {
+          "label": "Locating the change in slice width",
+          "task": "Find the t-value where t−1 first reaches 5 and determine the vertical length on either side."
+        },
+        "carelessness": {
+          "label": "Counting exactly one meeting",
+          "task": "Choose which of the five days succeeds before multiplying the corresponding probabilities.",
+          "card": "binomial-probability"
+        },
+        "timing": {
+          "label": "Enumerating all meeting patterns",
+          "task": "Identify the two possible meeting counts excluded by “at least two” and work with their complement."
+        },
+        "connect": {
+          "label": "Checking the daily probability",
+          "task": "Add the triangle area and rectangle area. Divide by the full start-time rectangle before combining days."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your one-day answer against 1/3 and your five-day probability of at most one meeting against 112/243."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-a-number-theory-5": {
+    "practiceCard": "multiplicative-order",
+    "insight": "A residue repeated infinitely often proves sufficiency. For necessity, build an entire sequence from one residue of maximum order.",
+    "check": "Check the two components of the witness separately. Its order modulo 673 must be 672, and its residue modulo 3 must be a unit.",
+    "diagnostic": {
+      "question": "Which direction of the compactness criterion needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Identifying the relevant group order",
+          "task": "Find the order of a primitive root modulo the prime 673. Compare it with the possible orders modulo 3.",
+          "card": "multiplicative-order"
+        },
+        "starting": {
+          "label": "Finding equal residues in a sequence",
+          "task": "Discard the two primes dividing 2019 and use finitely many residue classes to find an infinite constant-residue subsequence.",
+          "card": "pigeonhole"
+        },
+        "recognition": {
+          "label": "Constructing a counterexample sequence",
+          "task": "Choose a unit residue of order 672 and apply the theorem on primes in arithmetic progressions.",
+          "card": "dirichlet-primes-progression"
+        },
+        "carelessness": {
+          "label": "Assuming every integer residue contains primes",
+          "task": "Specify the witness modulo 3 and modulo 673 so it is coprime to 2019 before invoking the progression theorem.",
+          "card": "crt"
+        },
+        "timing": {
+          "label": "Searching individual n",
+          "task": "Determine which n are divisible by every possible unit order. Sum the resulting arithmetic progression below 4038."
+        },
+        "connect": {
+          "label": "Reversing the quantifiers",
+          "task": "For a nonmultiple of 672, describe one infinite prime sequence for which every choice of n terms fails."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Explain both why every sequence works for n=672 and how a chosen sequence defeats n=336."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-a-number-theory-3": {
+    "practiceCard": "digit-sum-carries",
+    "insight": "Whole decades expose the obstruction. Advancing their index by one can preserve its digit sum modulo 11 only through a carry chain.",
+    "check": "The digit sums at 999980 and 1000019 are 44 and 11. Verify that neither boundary can belong to the run.",
+    "diagnostic": {
+      "question": "Which part of finding the first 38-number run needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Characterizing a full decade",
+          "task": "List the ten digit sums for 10q through 10q+9. Which starting residue makes all ten nonzero modulo 11?"
+        },
+        "starting": {
+          "label": "Finding an unavoidable aligned block",
+          "task": "Remove the partial decade at each end of a 38-number interval. How many complete decades must remain?"
+        },
+        "recognition": {
+          "label": "Measuring the carry chain",
+          "task": "Increment a number with t trailing nines and derive the change in digit sum, including the digit before the nines.",
+          "card": "digit-sum-carries"
+        },
+        "carelessness": {
+          "label": "Locating the start instead of the middle",
+          "task": "Work backward from the first full decade. Test the ten unit digits in the preceding decade."
+        },
+        "timing": {
+          "label": "Searching integers one by one",
+          "task": "Solve 9t≡1 modulo 11, then write the smallest nonnegative decade index ending in that many nines."
+        },
+        "connect": {
+          "label": "Proving first occurrence",
+          "task": "Explain why any earlier run must either use an earlier complete pair or cross the forbidden number immediately before this run."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test both endpoints just outside your proposed run and count the 38 interior numbers by decades."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmt-algebra-10": {
+    "practiceCard": "double-summation",
+    "insight": "One sum counts square-free kernels of integers. In the other, taking a difference isolates the triples whose product is exactly n.",
+    "check": "For n=60, τ(60²)=5·3·3=45 and the change is 238−270. At n=68 even τ(n²)=45 would give change zero.",
+    "diagnostic": {
+      "question": "Which part of analyzing the first difference needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Evaluating the diagonal terms",
+          "task": "Write each positive integer through n as its square-free part times its largest square factor. Count how often each integer contributes.",
+          "card": "double-summation"
+        },
+        "starting": {
+          "label": "Choosing what to group together",
+          "task": "In fₙ(ij) introduce the square-free variable k. State the condition on the product ijk."
+        },
+        "recognition": {
+          "label": "Splitting a prime exponent",
+          "task": "For pᵉ dividing the product, consider separately whether k uses a copy of p. Count the ordered splits of the remaining exponent.",
+          "card": "exponent-tracking"
+        },
+        "carelessness": {
+          "label": "Taking the first difference",
+          "task": "Compute 2n²−2(n−1)² and check which product layer in the triple sum survives."
+        },
+        "timing": {
+          "label": "Testing all hundred values",
+          "task": "Bound the divisor count of the square from the possible prime-exponent patterns below 101. Find where even the upper bound stops working.",
+          "card": "number-of-divisors"
+        },
+        "connect": {
+          "label": "Certifying the maximum",
+          "task": "Factor each integer from 61 through 67 and compare its τ(n²) with the threshold for a negative difference."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your formula for the change at 60 against −32, then justify why no n from 61 through 100 can qualify."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmt-algebra-9": {
+    "practiceCard": "root-transformations",
+    "insight": "A cube root supplies a family of factors. To prove necessity, reverse just one factor and compare its product with its reversal.",
+    "check": "At n=2 the whole quadratic is cyclotomic. A proper factor first occurs at n=5.",
+    "diagnostic": {
+      "question": "Which step in proving the reducibility criterion needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Reversing just one factor",
+          "task": "Write F=GH and K=GH*. Show directly that both products with their reversals are equal.",
+          "card": "root-transformations"
+        },
+        "starting": {
+          "label": "Reading the central coefficient",
+          "task": "Multiply a polynomial by its coefficient reversal and collect terms of total degree n. Identify a sum of squares."
+        },
+        "recognition": {
+          "label": "Recovering the signs",
+          "task": "Use both the sum of the coefficient squares and K(1). List the possibilities for the signs of the three nonzero coefficients."
+        },
+        "carelessness": {
+          "label": "Forgetting the quadratic exception",
+          "task": "For n=2 test whether the proposed divisor has strictly smaller degree than the original polynomial."
+        },
+        "timing": {
+          "label": "Testing all exponents separately",
+          "task": "Subtract the reciprocal trinomial at a common nonzero root. Reduce the original equation to a quadratic in that root.",
+          "card": "roots-of-unity"
+        },
+        "connect": {
+          "label": "Forcing the middle exponent",
+          "task": "In K times its reversal, a term of degree one requires a linear term in one of the factors. Determine both possible positions for the middle monomial."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your argument excludes noncyclotomic factorizations when n is 0 or 1 modulo 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2024-smt-general-17": {
     "practiceCard": "expected-value",
     "insight": "Balance the expected gain of one inch against losing one third of the current height. The resulting change is linear in the height plus a constant.",

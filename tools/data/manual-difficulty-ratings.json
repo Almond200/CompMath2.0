@@ -6655,12 +6655,12 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): n + 1 spicy forces a small case check."
     ],
     "2022 SMT Discrete, Problem 3": [
-      2000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): overlap region in a rectangle of arrival times."
+      1950,
+      "2000 to 1950. Translating overlap into a region is comparable to the geometric modeling in 2018 AMC 10B #17 (2000). Once the single-day probability is known, the complement is a standard binomial calculation."
     ],
     "2022 SMT Discrete, Problem 4": [
-      2400,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): split 1011 = 3 * 337 and solve each."
+      1950,
+      "2400 to 1950. Factoring the exponent and reducing each power parallels the termwise modular simplification in 2018 AMC 10B #16 (2000). The resulting congruence factors immediately and requires no further CRT search."
     ],
     "2022 SMT Discrete, Problem 5": [
       1800,
@@ -24307,12 +24307,12 @@
       "2290 to 2250. As in 2018 AMC 10B #16 (2000), replacing a long expression by a structural identity removes most of the algebra. Here Vieta and Pythagoras together identify the hypotenuse’s share of the perimeter, then equality of the legs fixes the shape before the root product sets its scale."
     ],
     "2021 BMT Algebra, Problem 9": [
-      3340,
-      "Compare an integer trinomial with its reciprocal through coefficient-square constraints and characterize the cyclotomic reducibility cases. Rescaled 2026-11-20 (owner review of difficulty inflation): BMT estimates matched HMMT February at every position in the paper, though BMT is the easier tournament; every BMT estimate was mapped by one increasing scale, keeping their order, to sit between HMMT November and February."
+      3100,
+      "3340 to 3100. The factor reversal creates an invariant of the kind seen in 2007 AIME I #14 (2800). Here it must also force coefficient rigidity and a shared reciprocal factor before the familiar root-of-unity test proves necessity."
     ],
     "2021 BMT Algebra, Problem 10": [
-      2940,
-      "Reviewed against the printed paper. Use uniqueness of the squarefree part for the diagonal counts and a multiplicative divisor identity for the finite difference."
+      2650,
+      "2940 to 2650. The two separate recounts and the exponent bound go beyond the linked deductions in 2007 AIME I #9 (2400). Taking a first difference removes the summatory term entirely, leaving a finite factorization check below the invariant construction in 2007 AIME I #14 (2800)."
     ],
     "2021 BMT Discrete Math, Problem 1": [
       930,
@@ -25519,16 +25519,16 @@
       "Factor a divisor sum of the completely multiplicative sign function and recognize the indicator of perfect squares. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2019 PUMaC Division A Number Theory, Problem 3": [
-      2350,
-      "Locate the first long interval avoiding a digit-sum residue by examining trailing nines and carry transitions. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2300,
+      "2350 to 2300. Isolating full decades and converting a carry chain into a congruence are linked deductions, near 2007 AIME I #9 (2400). The final endpoint check is short once the first eligible carry is known."
     ],
     "2019 PUMaC Division A Number Theory, Problem 4": [
       2250,
       "2400 to 2250 on both appearances. Counting by thresholds supplies one structural observation, as in 2018 AMC 10B #16 (2000). A second step uses the upper bound on a proper divisor to discard a whole interval. Only two intervals and one geometric sum are needed."
     ],
     "2019 PUMaC Division A Number Theory, Problem 5": [
-      3450,
-      "Characterize unavoidable fixed-length prime products by the exponent of the unit residues modulo a squarefree composite. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2750,
+      "3450 to 2750. Passing from the quantifier over sequences to repeated unit residues is the main abstraction. As in 2007 AIME I #14 (2800), proving necessity takes a deliberately constructed witness. A single primitive-root progression provides it, with immediate arithmetic afterward."
     ],
     "2019 PUMaC Division A Number Theory, Problem 6": [
       2820,
@@ -25559,8 +25559,8 @@
       "Relate consecutive-integer sums allowing negative terms to odd divisors and minimize the odd prime-power factorization for a prescribed representation count. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2019 PUMaC Division B Number Theory, Problem 5": [
-      2350,
-      "Locate the first long interval avoiding a digit-sum residue by examining trailing nines and carry transitions. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2300,
+      "2350 to 2300. Isolating full decades and converting a carry chain into a congruence are linked deductions, near 2007 AIME I #9 (2400). The final endpoint check is short once the first eligible carry is known."
     ],
     "2019 PUMaC Division B Number Theory, Problem 6": [
       3500,
@@ -25571,8 +25571,8 @@
       "2400 to 2250 on both appearances. Counting by thresholds supplies one structural observation, as in 2018 AMC 10B #16 (2000). A second step uses the upper bound on a proper divisor to discard a whole interval. Only two intervals and one geometric sum are needed."
     ],
     "2019 PUMaC Division B Number Theory, Problem 8": [
-      3450,
-      "Characterize unavoidable fixed-length prime products by the exponent of the unit residues modulo a squarefree composite. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2750,
+      "3450 to 2750. Passing from the quantifier over sequences to repeated unit residues is the main abstraction. As in 2007 AIME I #14 (2800), proving necessity takes a deliberately constructed witness. A single primitive-root progression provides it, with immediate arithmetic afterward."
     ],
     "2018 BMT Algebra, Problem 1": [
       1460,
