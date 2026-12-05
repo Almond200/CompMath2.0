@@ -101,6 +101,8 @@ __The triangular grid.__ The six triangles can be subdivided further: lines para
     "G2.1.4": {
       body: String.raw`Inside a polygon, the area of a triangle is often needed only as a fraction of a larger triangle. When two triangles share an angle, that fraction is a product of two ratios, and no height is ever computed. Because of the shape of the figure ({{ref:fig:shared}}), this is sometimes called the "bird-head" model.
 
+Throughout this book, $[ABC]$ denotes the area of triangle $ABC$, and $[ABCD]$ the area of polygon $ABCD$.
+
 :::theorem thm-shared | Triangles sharing an angle | shared-angle area ratio
 Let $D$ be a point of line $AB$ and $E$ a point of line $AC$, both different from $A$. Then
 $$\frac{[ADE]}{[ABC]}=\frac{AD\cdot AE}{AB\cdot AC}.$$
@@ -618,7 +620,7 @@ __(b) Regions.__ Add the three concurrent lines first: $1+1+2+2=6$ regions (the 
     "r-lehigh14": {
       kind: "practice", slug: "2014-lehigh-math-contest-16",
       answer: "114", prompt: "Enter the angle in degrees.",
-      solution: String.raw`The angles at $B,C,D,E$ are $144^\circ$ (decagon) and at $G,H$ are $120^\circ$ (hexagon). The octagon's angles sum to $1080^\circ$, so $\angle A+\angle F=1080-576-240=264^\circ$; the figure is symmetric about the perpendicular bisector of $AF$, so $\angle A=132^\circ$. Triangle $ABC$ is isosceles with apex $144^\circ$, so $\angle BAC=18^\circ$, and $\angle CAH=132^\circ-18^\circ=114^\circ$.`
+      solution: String.raw`The angles at $B,C,D,E$ are $144^\circ$ (decagon) and at $G,H$ are $120^\circ$ (hexagon). The octagon's angles sum to $1080^\circ$, so $\angle A+\angle F=1080^\circ-576^\circ-240^\circ=264^\circ$; the figure is symmetric about the perpendicular bisector of $AF$, so $\angle A=132^\circ$. Triangle $ABC$ is isosceles with apex $144^\circ$, so $\angle BAC=18^\circ$, and $\angle CAH=132^\circ-18^\circ=114^\circ$.`
     },
     "r-amc02": {
       kind: "practice", slug: "2002-amc-10b-17",
@@ -756,5 +758,5 @@ __The probability.__ An octagon has $\binom82-8=20$ diagonals and $\binom{20}2=1
     }
   },
   review: { title: "Review Problems", items: ["r-ahsme61", "r-amc06", "r-ahsme94", "r-utah16", "r-ahsme99b", "r-smt13", "r-amc05", "r-lehigh99", "r-lehigh14", "r-amc02", "r-umd01", "r-pumac09", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-amc10", "ch-pumac08", "ch-amc21", "ch-hmmt22", "ch-pumac21", "ch-smt23"] }
+  challenge: { title: "Challenge Problems", items: ["ch-pumac21", "ch-pumac08", "ch-hmmt22", "ch-amc10", "ch-smt23", "ch-amc21"] }
 };

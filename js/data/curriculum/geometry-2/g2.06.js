@@ -91,7 +91,7 @@ $$Q=P-\frac{2\left(Ax_0+By_0+C\right)}{A^2+B^2}\,(A,B).$$
 
 $Q$ is $P$ moved along the normal direction $(A,B)$, so $PQ\perp\ell$. Moving from $P$ by $t(A,B)$ changes $Ax+By+C$ by $t(A^2+B^2)$; the midpoint corresponds to half the move, and it changes $Ax_0+By_0+C$ into $0$, so it lies on $\ell$.
 
-A reflection keeps all distances and angles, which is why it is useful beyond computation: a path that bounces off a line has the same length as the straight path to the mirror image.
+A reflection keeps all distances and angles, which is why it is useful beyond computation: a path that bounces off a line has the same length as the straight path to the mirror image ({{ref:fig:reflect-path}}).
 
 {{fig:reflect-path}}
 
@@ -101,11 +101,11 @@ A reflection keeps all distances and angles, which is why it is useful beyond co
 
 ### Practice
 
+{{item:p-pumac10}}
+
 {{item:p-ahsme92}}
 
-{{item:p-ahsme98}}
-
-{{item:p-pumac10}}`
+{{item:p-ahsme98}}`
     },
     "G2.6.4": {
       body: String.raw`A circle with center $(a,b)$ and radius $r$ is the set of points at distance $r$ from the center, so by the distance formula it is
@@ -124,9 +124,9 @@ There are two ways to find the circle through three noncollinear points. Substit
 
 ### Practice
 
-{{item:p-lehigh01}}
+{{item:p-pumac16}}
 
-{{item:p-pumac16}}`
+{{item:p-lehigh01}}`
     },
     "G2.6.5": {
       body: String.raw`Chapter G2.2 measured a point's power with lengths along a line. In coordinates it costs one substitution.
@@ -257,9 +257,9 @@ The same idea with a ratio: $\dfrac yx$ is the slope from the origin, and its ex
 
 ### Practice
 
-{{item:p-bmt19}}
-
 {{item:p-lehigh20}}
+
+{{item:p-bmt19}}
 
 {{item:p-line-dist}}`
     },
@@ -496,7 +496,7 @@ __A check.__ The circle is $(x-2)^2+(y-3)^2=25$: center $O=(2,3)$, radius $5$. T
       title: "The tangent at a point of the circle",
       solution: String.raw`__The radius.__ The center is $(7,4)$ and the point of contact $(3,7)$, so the radius has direction $(-4,3)$, of slope $-\tfrac34$.
 
-__The tangent.__ It is perpendicular to the radius, so its slope is $\tfrac43$, and it is $y-7=\tfrac43(x-3)$. At $x=0$, $y=7-4=3$: so $b=3$, choice (C).
+__The tangent.__ It is perpendicular to the radius ({{ref:fig:umd13}}), so its slope is $\tfrac43$, and it is $y-7=\tfrac43(x-3)$. At $x=0$, $y=7-4=3$: so $b=3$, choice (C).
 
 {{fig:umd13}}`
     },
@@ -512,7 +512,7 @@ __The tangent.__ It is perpendicular to the radius, so its slope is $\tfrac43$, 
       problem: String.raw`Find the length of the chord that the line $3x-4y+5=0$ cuts from the circle $x^2+y^2=9$.`,
       solution: String.raw`__The distance.__ From the center $(0,0)$: $d=\tfrac{5}{5}=1<3$, so the line cuts a chord.
 
-__The chord.__ By the {{ref:cor-chord}}, its length is $2\sqrt{9-1}=4\sqrt2$.
+__The chord.__ By the {{ref:cor-chord}}, its length is $2\sqrt{9-1}=4\sqrt2$ ({{ref:fig:chord}}).
 
 {{fig:chord}}
 
@@ -787,5 +787,5 @@ __The value.__ At $x=20$ the line has $y=-15+40s$, so $g=15-40s$. Positive $g$ n
     }
   },
   review: { title: "Review Problems", items: ["r-ahsme94", "r-amc09", "r-umd15", "r-ahsme57", "r-lehigh07", "r-amc05", "r-lehigh01b", "r-common-chord", "r-radical", "r-ahsme90", "r-lehigh10", "r-lehigh17"] },
-  challenge: { title: "Challenge Problems", items: ["ch-hmmt21", "ch-lehigh05", "ch-ahsme84", "ch-smt23", "ch-lehigh24", "ch-amc25"] }
+  challenge: { title: "Challenge Problems", items: ["ch-lehigh05", "ch-hmmt21", "ch-amc25", "ch-smt23", "ch-lehigh24", "ch-ahsme84"] }
 };

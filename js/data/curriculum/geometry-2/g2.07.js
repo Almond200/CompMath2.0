@@ -72,9 +72,9 @@ The formula contains the shared-angle area ratio of Section G2.1.4: two triangle
 
 {{item:p-armlloc14}}
 
-{{item:p-amc12}}
-
 {{item:p-umd18}}
+
+{{item:p-amc12}}
 
 {{item:p-amc15}}`
     },
@@ -105,9 +105,9 @@ When the law of sines is the right tool, the triangle in which to apply it is th
 
 {{item:p-umd00}}
 
-{{item:p-lehigh08}}
+{{item:p-smt21}}
 
-{{item:p-smt21}}`
+{{item:p-lehigh08}}`
     },
     "G2.7.4": {
       body: String.raw`The common ratio $\frac a{\sin A}$ is the same for all three sides. A number attached to a triangle that does not depend on which side you choose should have a meaning. Try an example first.
@@ -131,7 +131,7 @@ Combining this with the {{ref:thm-sinarea}}, $K=\frac12bc\sin A=\frac12bc\cdot\f
 For every triangle, $K=\dfrac{abc}{4R}$, so $R=\dfrac{abc}{4K}$.
 :::
 
-Two consequences are worth knowing by heart. A chord of a circle of radius $R$ that subtends an inscribed angle $\theta$ has length $2R\sin\theta$; in a regular $n$-gon the side is $2R\sin\frac{180^\circ}n$ (Chapter G2.1). And two triangles inscribed in the same circle, or in equal circles, have sides proportional to the sines of their opposite angles with the same constant. That is the hidden invariant in the next Example.
+Two consequences are worth knowing by heart. A chord of a circle of radius $R$ that subtends an inscribed angle $\theta$ has length $2R\sin\theta$; each side of a regular $n$-gon (Chapter G2.1) subtends the inscribed angle $\frac{180^\circ}n$, so the side is $2R\sin\frac{180^\circ}n$. And two triangles inscribed in the same circle, or in equal circles, have sides proportional to the sines of their opposite angles with the same constant. That is the hidden invariant in the next Example.
 
 {{item:ex-hmmt08}}
 
@@ -207,9 +207,9 @@ The law of cosines handles the ambiguity automatically. Written at the given ang
 
 ### Practice
 
-{{item:p-hmmt18}}
+{{item:p-lehigh04}}
 
-{{item:p-lehigh04}}`
+{{item:p-hmmt18}}`
     },
     "G2.7.7": {
       body: String.raw`Heron's formula (G1.6.5) gives the area from the three sides. With the two laws it takes a few lines to prove, and the proof shows where its factors come from.
@@ -293,9 +293,9 @@ The subtracted term is never negative, and it is zero exactly when $\cos\frac{A+
 
 ### Practice
 
-{{item:p-aime01}}
+{{item:p-amc25b}}
 
-{{item:p-amc25b}}`
+{{item:p-aime01}}`
     },
     "G2.7.9": {
       body: String.raw`In a problem with several triangles the first decision is not which formula to use but which triangle to solve first: the one whose data are complete. A triangle with SAS or SSS data is solved by the law of cosines; one with an opposite side-angle pair is solved by the law of sines; and a quantity needed only as a ratio may come from areas or similar triangles without solving anything.
@@ -399,7 +399,7 @@ A height is a side times a sine, so the area is $\frac12bc\sin A$ for every angl
 
 ### Where this goes next
 
-Chapter G2.8 asks where special lines of a triangle meet, and uses the laws here for the lengths of medians and bisectors and the distances between centers. Coordinates and vectors (Chapters G2.6 and G2.13) turn the law of cosines into the dot product, $|\mathbf u-\mathbf v|^2=|\mathbf u|^2+|\mathbf v|^2-2\,\mathbf u\cdot\mathbf v$.
+Chapter G2.8 asks where special lines of a triangle meet, and uses the laws here for the lengths of medians and bisectors and the distances between centers. Chapter G2.13 turns the law of cosines into the dot product, $|\mathbf u-\mathbf v|^2=|\mathbf u|^2+|\mathbf v|^2-2\,\mathbf u\cdot\mathbf v$.
 
 ### Reference cards
 
@@ -495,7 +495,7 @@ __The area.__ $[CDE]=\frac12CD^2\sin30^\circ=\frac14\cdot25\left(4-2\sqrt3\right
       kind: "checkpoint",
       q: String.raw`In triangle $ABC$, $A=30^\circ$, $B=45^\circ$ and $a=6$. Find $b$.`,
       answer: "6sqrt(2)",
-      solution: String.raw`$b=\frac{a\sin B}{\sin A}=\frac{6\cdot\frac{\sqrt2}2}{\frac12}=6\sqrt2$ ({{ref:thm-los}}). The third angle is $105^\circ$.`
+      solution: String.raw`$b=\frac{a\sin B}{\sin A}=\dfrac{6\cdot\frac{\sqrt2}2}{\frac12}=6\sqrt2$ ({{ref:thm-los}}). The third angle is $105^\circ$.`
     },
     "ex-shared": {
       kind: "example",
@@ -505,7 +505,7 @@ __The area.__ $[CDE]=\frac12CD^2\sin30^\circ=\frac14\cdot25\left(4-2\sqrt3\right
 
 In triangle $ABD$ the angles are $45^\circ$ at $B$, $120^\circ$ at $D$, and so $15^\circ$ at $A$. The law of sines gives $\frac{BD}{\sin15^\circ}=\frac{AD}{\sin45^\circ}$, so $BD=\frac{2\sin15^\circ}{\sin45^\circ}=2\sqrt2\cdot\frac{\sqrt6-\sqrt2}4=\sqrt3-1$.
 
-In triangle $ADC$, $\angle ADC=180^\circ-120^\circ=60^\circ$ and $\angle C=30^\circ$, so $\angle DAC=90^\circ$, and $\frac{DC}{\sin90^\circ}=\frac{AD}{\sin30^\circ}$ gives $DC=4$. (This triangle is a $30^\circ$–$60^\circ$–$90^\circ$ triangle, which a solver should notice before reaching for the law.) So $BC=3+\sqrt3$.
+In triangle $ADC$, $\angle ADC=180^\circ-120^\circ=60^\circ$ and $\angle C=30^\circ$, so $\angle DAC=90^\circ$, and $\frac{DC}{\sin90^\circ}=\frac{AD}{\sin30^\circ}$ gives $DC=4$. (This triangle is a $30^\circ$–$60^\circ$–$90^\circ$ triangle, which a solver should notice before reaching for the law.) So $BC=3+\sqrt3$ ({{ref:fig:shared}}).
 
 {{fig:shared}}
 
@@ -523,7 +523,7 @@ __Solve.__ $\sin(135^\circ-B)=\frac{\sqrt2}2(\cos B+\sin B)$. Dividing by $\sin 
 $$\begin{aligned}\frac{\sqrt2}4(\cot B+1)&=\sin15^\circ,\\\cot B&=2\sqrt2\sin15^\circ-1\\&=\left(\sqrt3-1\right)-1=\sqrt3-2,\end{aligned}$$
 using $\sin15^\circ=\frac{\sqrt6-\sqrt2}4$. So $\tan B=\frac1{\sqrt3-2}=-(2+\sqrt3)=-\tan75^\circ$, and since $0^\circ<B<135^\circ$, $B=105^\circ$, the only solution.
 
-__A check.__ With $B=105^\circ$ and $C=30^\circ$: $\frac{\sin30^\circ}{\sin105^\circ}$ and $\frac{\sin15^\circ}{\sin30^\circ}$ are equal because $\sin15^\circ\sin105^\circ=\sin15^\circ\cos15^\circ=\frac12\sin30^\circ=\frac14=\sin^230^\circ$.
+__A check.__ With $B=105^\circ$ and $C=30^\circ$ ({{ref:fig:lehigh19}}): $\frac{\sin30^\circ}{\sin105^\circ}$ and $\frac{\sin15^\circ}{\sin30^\circ}$ are equal because $\sin15^\circ\sin105^\circ=\sin15^\circ\cos15^\circ=\frac12\sin30^\circ=\frac14=\sin^230^\circ$.
 
 {{fig:lehigh19}}
 
@@ -649,7 +649,7 @@ __The quadratic.__ The side opposite $C$ is $AB=13$, so
 $$\begin{aligned}169&=\left(12\sqrt2\right)^2+b^2-2\cdot12\sqrt2\cdot b\cdot\tfrac{\sqrt2}2\\&=288+b^2-24b,\end{aligned}$$
 that is, $b^2-24b+119=0$, with roots $b=7$ and $b=17$, both positive.
 
-__The areas.__ Each area is $\frac12\cdot BC\cdot CA\sin45^\circ=\frac12\cdot12\sqrt2\cdot b\cdot\frac{\sqrt2}2=6b$, so the areas are $42$ and $102$, and their difference is $60$. (By Vieta, the roots differ by $\sqrt{24^2-4\cdot119}=10$, so the difference is $6\cdot10$ without solving.)
+__The areas.__ Each area is $\frac12\cdot BC\cdot CA\sin45^\circ=\frac12\cdot12\sqrt2\cdot b\cdot\frac{\sqrt2}2=6b$, so the areas are $42$ and $102$, and their difference is $60$ ({{ref:fig:mbmt18}}). (By Vieta, the roots differ by $\sqrt{24^2-4\cdot119}=10$, so the difference is $6\cdot10$ without solving.)
 
 {{fig:mbmt18}}
 
@@ -731,7 +731,7 @@ __The diagonal AC.__ In triangle $ACD$, $AC^2=3^2+5^2-2\cdot3\cdot5\cos120^\circ
 
 __The side AB.__ The quadrilateral is cyclic, so $\angle ABC=180^\circ-120^\circ=60^\circ$. In triangle $ABC$, with $AB=x$, $49=x^2+9-3x$, so $x^2-3x-40=0$ and $x=8$ (the other root is negative).
 
-__The other diagonal.__ By Ptolemy's theorem (G2.5.1), $AC\cdot BD=AB\cdot CD+AD\cdot BC=8\cdot3+5\cdot3=39$, so $BD=\frac{39}7$. Since $\frac{39}7<7$, the shorter diagonal is $\frac{39}7$, choice (D).
+__The other diagonal.__ By Ptolemy's theorem (G2.5.1), $AC\cdot BD=AB\cdot CD+AD\cdot BC=8\cdot3+5\cdot3=39$, so $BD=\frac{39}7$. Since $\frac{39}7<7$, the shorter diagonal is $\frac{39}7$ ({{ref:fig:amc24}}), choice (D).
 
 {{fig:amc24}}
 
@@ -772,7 +772,7 @@ __The area.__ $\frac12\cdot AB\cdot AC\sin60^\circ=\frac12\cdot12(\sqrt3+1)\cdot
 
 __The foot of the altitude.__ The altitude from $C$ meets $AB$ at $H$ with $BH=BC\cos B=45\cdot\frac7{18}=\frac{35}2$.
 
-__Along the bisector.__ $P$ is on the altitude, so triangle $BHP$ has a right angle at $H$ and angle $\frac B2$ at $B$: $BP=\frac{BH}{\cos(B/2)}$. By the half-angle formula, $\cos^2\frac B2=\frac{1+\frac7{18}}2=\frac{25}{36}$, so $\cos\frac B2=\frac56$ and $BP=\frac{35}2\cdot\frac65=21$, choice (D).`
+__Along the bisector.__ $P$ is on the altitude, so triangle $BHP$ has a right angle at $H$ and angle $\frac B2$ at $B$: $BP=\frac{BH}{\cos(B/2)}$. By the half-angle formula, $\cos^2\frac B2=\dfrac{1+\frac7{18}}2=\frac{25}{36}$, so $\cos\frac B2=\frac56$ and $BP=\frac{35}2\cdot\frac65=21$, choice (D).`
     },
     "ex-aime89": {
       kind: "example", slug: "1989-aime-6",
@@ -805,7 +805,7 @@ The law of cosines, $48^2=x^2+y^2-xy$, also works, but maximizing $x$ then needs
       problem: String.raw`Use trigonometric Ceva to prove that the three altitudes of an acute triangle pass through one point.`,
       solution: String.raw`The altitude from $A$ meets $BC$ at a point $D$ inside the side (the triangle is acute), and the right triangle $ABD$ gives $\angle BAD=90^\circ-B$; likewise $\angle DAC=90^\circ-C$. At each vertex the altitude splits the angle into the complements of the other two angles, so the product in {{ref:thm-trigceva}} is
 $$\begin{aligned}&\frac{\sin(90^\circ-B)}{\sin(90^\circ-C)}\cdot\frac{\sin(90^\circ-A)}{\sin(90^\circ-B)}\cdot\frac{\sin(90^\circ-C)}{\sin(90^\circ-A)}\\&\quad=\frac{\cos B}{\cos C}\cdot\frac{\cos A}{\cos B}\cdot\frac{\cos C}{\cos A}=1,\end{aligned}$$
-and by the converse the altitudes are concurrent.
+and by the converse the altitudes are concurrent ({{ref:fig:altitudes}}).
 
 {{fig:altitudes}}
 
@@ -816,7 +816,7 @@ The same check, with the factors $\frac{\sin(A/2)}{\sin(A/2)}$, proves that the 
       title: "A missing angle from trigonometric Ceva",
       solution: String.raw`Five angles around $M$ are given and one is asked for, and no length is known. Angle chasing gives one relation: $A=10^\circ+40^\circ=50^\circ$, and if $x=\angle MBC$ and $y=\angle MCB$, the angle sum $50^\circ+(20^\circ+x)+(30^\circ+y)=180^\circ$ gives $x+y=80^\circ$. A second relation must come from {{ref:thm-trigceva}}:
 $$\begin{gathered}\frac{\sin10^\circ}{\sin40^\circ}\cdot\frac{\sin30^\circ}{\sin(80^\circ-x)}\cdot\frac{\sin x}{\sin20^\circ}=1,\\\text{so}\quad\frac{\sin x}{\sin(80^\circ-x)}=\frac{\sin40^\circ\sin20^\circ}{\sin10^\circ\sin30^\circ}.\end{gathered}$$
-The left side increases with $x$, so there is exactly one solution between $0^\circ$ and $80^\circ$.
+The left side increases with $x$, so there is exactly one solution between $0^\circ$ and $80^\circ$ ({{ref:fig:pumac09}}).
 
 {{fig:pumac09}}
 
@@ -871,7 +871,7 @@ __Equate.__ $AP=BC$ gives $\sin(84^\circ-x)=\sin102^\circ=\sin78^\circ$. So $84^
     "r-ahsme72": {
       kind: "practice", slug: "1972-ahsme-14",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$\frac8{\sin45^\circ}=\frac x{\sin30^\circ}$, so $x=\frac{8\cdot\frac12}{\frac{\sqrt2}2}=4\sqrt2$, choice (B).`
+      solution: String.raw`$\frac8{\sin45^\circ}=\frac x{\sin30^\circ}$, so $x=\dfrac{8\cdot\frac12}{\frac{\sqrt2}2}=4\sqrt2$, choice (B).`
     },
     "r-umd16": {
       kind: "practice", slug: "2016-umd-hsmc-part-i-13",
@@ -1034,5 +1034,5 @@ __The circumradius.__ For the $13$–$14$–$15$ triangle, $K=84$ and $R=\frac{1
     }
   },
   review: { title: "Review Problems", items: ["r-ahsme72", "r-umd16", "r-smt13", "r-ahsme80", "r-amc21", "r-amc04", "r-ahsme68", "r-umd13", "r-amc09", "r-amc14", "r-hmmt13", "r-smt18", "r-amc19", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-chmmc12", "ch-hmmt14", "ch-aime05", "ch-aime03", "ch-amc10", "ch-hmmt17", "ch-aime21"] }
+  challenge: { title: "Challenge Problems", items: ["ch-chmmc12", "ch-amc10", "ch-aime05", "ch-hmmt17", "ch-hmmt14", "ch-aime03", "ch-aime21"] }
 };

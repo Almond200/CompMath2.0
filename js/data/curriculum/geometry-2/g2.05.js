@@ -114,9 +114,9 @@ This is a seventh test for concyclic points, and the first that uses only length
 
 {{item:pp-converse-bisect}}
 
-{{item:p-hmmt01}}
+{{item:p-mmaths16}}
 
-{{item:p-mmaths16}}`
+{{item:p-hmmt01}}`
     },
     "G2.5.4": {
       body: String.raw`### Regular polygons
@@ -292,7 +292,7 @@ Short reference versions: [[ptolemys-theorem]], [[stewarts-theorem]], [[brahmagu
     "ex-smt13": {
       kind: "example", slug: "2013-smt-geometry-8",
       title: "A point on the arc of an equilateral triangle",
-      solution: String.raw`__What signals the method.__ An equilateral triangle, and a point $P$ on its circumcircle: Ptolemy's theorem turns the three distances from $P$ into one equation.
+      solution: String.raw`__What signals the method.__ An equilateral triangle, and a point $P$ on its circumcircle: Ptolemy's theorem turns the three distances from $P$ into one equation ({{ref:fig:smt13}}).
 
 {{fig:smt13}}
 
@@ -339,7 +339,7 @@ __The search.__ We need positive integers with $a(a+d)$ a perfect square and the
       problem: String.raw`A convex quadrilateral $ABCD$ has $AB=AD=3$ and $CB=CD=4$, and can flex. What is the largest possible value of $AC\cdot BD$, and what is $BD$ then?`,
       solution: String.raw`__The bound.__ By the {{ref:thm-ptolemy-ineq}}, $AC\cdot BD\le AB\cdot CD+AD\cdot BC=12+12=24$.
 
-__Reaching it.__ Equality needs a cyclic quadrilateral. The kite is symmetric about $AC$, so a circle through $A$, $B$, $C$, $D$ has its center on $AC$, and $AC$ is a diameter. Then $\angle ABC=90^\circ$, which happens when $AC=5$. So the bound $24$ is reached, by the kite with a right angle at $B$.
+__Reaching it.__ Equality needs a cyclic quadrilateral. The kite is symmetric about $AC$, so a circle through $A$, $B$, $C$, $D$ has its center on $AC$, and $AC$ is a diameter. Then $\angle ABC=90^\circ$, which happens when $AC=5$. So the bound $24$ is reached, by the kite with a right angle at $B$ ({{ref:fig:kite}}).
 
 {{fig:kite}}
 
@@ -370,7 +370,7 @@ __Reaching it.__ Equality needs $P$ on arc $BC$ of the circumcircle, where $PA=P
       kind: "example",
       title: "When the distances add",
       problem: String.raw`$ABC$ is equilateral, and $P$ is a point inside the angle $BAC$ on the other side of line $BC$ from $A$. Prove that $PA\le PB+PC$, with equality exactly when $P$ is on the circumcircle of $ABC$.`,
-      solution: String.raw`__The quadrilateral.__ $P$ is inside the angle $BAC$ and across $BC$ from $A$, so segment $AP$ crosses segment $BC$: $ABPC$ is a convex quadrilateral with diagonals $AP$ and $BC$.
+      solution: String.raw`__The quadrilateral.__ $P$ is inside the angle $BAC$ and across $BC$ from $A$, so segment $AP$ crosses segment $BC$: $ABPC$ is a convex quadrilateral with diagonals $AP$ and $BC$ ({{ref:fig:pompeiu}}).
 
 {{fig:pompeiu}}
 
@@ -406,7 +406,7 @@ __Ptolemy.__ The {{ref:thm-ptolemy}} gives $AC\cdot BD=AB\cdot CD+AD\cdot BC=7(A
       kind: "example",
       title: "The diagonal of a regular pentagon",
       problem: String.raw`A regular pentagon has side $1$. Find the length of its diagonals.`,
-      solution: String.raw`__Choose four vertices.__ In the regular pentagon $ABCDE$ every diagonal spans two sides, so all five diagonals have the same length $x$. The quadrilateral $ABCD$ is cyclic, with sides $AB=BC=CD=1$ and $DA=x$ (a diagonal of the pentagon), and diagonals $AC=BD=x$.
+      solution: String.raw`__Choose four vertices.__ In the regular pentagon $ABCDE$ every diagonal spans two sides, so all five diagonals have the same length $x$. The quadrilateral $ABCD$ is cyclic, with sides $AB=BC=CD=1$ and $DA=x$ (a diagonal of the pentagon), and diagonals $AC=BD=x$ ({{ref:fig:pentagon}}).
 
 {{fig:pentagon}}
 
@@ -465,7 +465,7 @@ __Parallel.__ So $\angle EDQ=\angle AQD$. The points $E$ and $A$ are on opposite
     "ex-lehigh05": {
       kind: "example", slug: "2005-lehigh-math-contest-31",
       title: "A cevian from three sides",
-      solution: String.raw`__Recognising the data.__ A segment from a vertex to the opposite side, with the two sides from that vertex and the two pieces of the opposite side known: exactly the data of the {{ref:thm-stewart}}.
+      solution: String.raw`__Recognising the data.__ A segment from a vertex to the opposite side, with the two sides from that vertex and the two pieces of the opposite side known: exactly the data of the {{ref:thm-stewart}} ({{ref:fig:lehigh05}}).
 
 {{fig:lehigh05}}
 
@@ -690,5 +690,5 @@ __When equality holds.__ Equality needs $P$ on the arc $BC$ of the circle throug
     }
   },
   review: { title: "Review Problems", items: ["r-ptolemy", "r-median", "r-lehigh12", "r-pitot", "r-isosceles", "r-converse", "r-lehigh16", "r-ahsme88", "r-amc13", "r-chmmc14", "r-ahsme80", "r-lehigh09"] },
-  challenge: { title: "Challenge Problems", items: ["ch-aime01", "ch-aime03", "ch-gmy23", "ch-amc14", "ch-aime91", "ch-fermat"] }
+  challenge: { title: "Challenge Problems", items: ["ch-gmy23", "ch-aime03", "ch-amc14", "ch-aime91", "ch-aime01", "ch-fermat"] }
 };

@@ -34,7 +34,7 @@ The set of points equidistant from the focus $(0,p)$ and the directrix $y=-p$ is
 
 {{fig:parabola}}
 
-The last sentence is the parabola's most useful property, and it is just the definition read backward: a distance to the focus, which would need a square root, equals a height plus $p$. Whenever a problem mentions the focus, convert focal distances into heights.
+{{ref:fig:parabola}} shows a point of the parabola at the same distance from the focus and the directrix. The last sentence of the theorem is the parabola's most useful property, and it is just the definition read backward: a distance to the focus, which would need a square root, equals a height plus $p$. Whenever a problem mentions the focus, convert focal distances into heights.
 
 The parameter $p$ is a length, not a coefficient. The graph $y=ax^2$ is $x^2=\frac1ay$, so $4p=\frac1a$ and the focus is at height $\frac1{4a}$: a narrow parabola (large $a$) has its focus close to the vertex. Moving the vertex to $(h,k)$ gives $(x-h)^2=4p(y-k)$; a parabola opening sideways is $y^2=4px$, with focus $(p,0)$.
 
@@ -101,11 +101,11 @@ The two readings answer different questions. The focal one is for distances to t
 
 ### Practice
 
-{{item:p-amc06}}
-
 {{item:p-amc25}}
 
-{{item:p-pumac12}}`
+{{item:p-pumac12}}
+
+{{item:p-amc06}}`
     },
     "G2.9.3": {
       body: String.raw`Replace the sum by a difference: the points $P$ with $|PF_1-PF_2|=2a$, where now $2a<F_1F_2=2c$. The triangle inequality explains the condition on $a$: in triangle $PF_1F_2$, the difference of two sides is less than the third, so $|PF_1-PF_2|<2c$. A difference of $2c$ is possible only on the line $F_1F_2$ outside the segment, and a larger difference is impossible.
@@ -120,7 +120,7 @@ $$\frac{x^2}{a^2}-\frac{y^2}{b^2}=1.$$
 On it $PF_1=|ex+a|$ and $PF_2=|ex-a|$ with $e=\frac ca>1$; on the right branch ($x\ge a$) these are $ex+a$ and $ex-a$.
 :::
 
-The computation of $PF_1^2$ from the equation is the one in the ellipse proof with the signs of $b^2$ changed, and it gives $\left(a+\frac cax\right)^2$ again. On the right branch $x\ge a$, so both $ex+a$ and $ex-a$ are positive and their difference is $2a$; on the left branch the signs reverse.
+The computation of $PF_1^2$ from the equation is the one in the ellipse proof with the signs of $b^2$ changed, and it gives $\left(a+\frac cax\right)^2$ again. On the right branch $x\ge a$, so both $ex+a$ and $ex-a$ are positive and their difference is $2a$; on the left branch the signs reverse ({{ref:fig:hyperbola}}).
 
 {{fig:hyperbola}}
 
@@ -201,15 +201,15 @@ Tangency also finds extremes. The largest value of $ux+vy$ on an ellipse is foun
 
 ### Practice
 
-{{item:p-bmt18}}
+{{item:p-columbus15}}
+
+{{item:p-utah17}}
 
 {{item:p-amc12b}}
 
-{{item:p-amc04}}
+{{item:p-bmt18}}
 
-{{item:p-columbus15}}
-
-{{item:p-utah17}}`
+{{item:p-amc04}}`
     },
     "G2.9.6": {
       body: String.raw`This section is an extension: it explains why conics reflect light the way they do, and nothing later depends on it. The argument is a minimization, and it is worth seeing because the same reflection trick solves shortest-path problems.
@@ -237,7 +237,7 @@ For problems the second form is the useful one. An ellipse with known foci tange
 
 If the axes turn by $\theta$, a point with new coordinates $(X,Y)$ has old coordinates
 $$x=X\cos\theta-Y\sin\theta,\qquad y=X\sin\theta+Y\cos\theta,$$
-which is the rotation of Chapter G2.6 written for coordinates. Substituting into $Ax^2+Bxy+Cy^2$ and collecting terms gives a quadratic $A'X^2+B'XY+C'Y^2$ with
+by the sum formulas: a point at distance $\rho$ from the origin and at angle $\varphi$ from the new $X$-axis is at angle $\varphi+\theta$ from the old $x$-axis, so $x=\rho\cos(\varphi+\theta)$ and $y=\rho\sin(\varphi+\theta)$, with $X=\rho\cos\varphi$ and $Y=\rho\sin\varphi$. Substituting into $Ax^2+Bxy+Cy^2$ and collecting terms gives a quadratic $A'X^2+B'XY+C'Y^2$ with
 $$B'=B\cos2\theta-(A-C)\sin2\theta,$$
 by the double-angle formulas.
 
@@ -279,7 +279,7 @@ Each conic is a distance condition and an equation, and the work is in moving be
 
 ### Where this goes next
 
-Chapter G2.10 describes curves by a moving point, $(a\cos t,b\sin t)$ for the ellipse among them; Chapter G2.11 gives all three conics one polar equation, $r=\frac{ed}{1+e\cos\theta}$; Chapter G2.12 studies rotations and stretches as maps of the plane.
+Chapter G2.10 describes curves by a moving point, $(a\cos t,b\sin t)$ for the ellipse among them; Chapter G2.11 gives all three conics one polar equation, $r=\frac{ed}{1+e\cos\theta}$; Chapter G2.12 studies rotations, reflections and dilations as maps of the plane.
 
 ### Reference cards
 
@@ -741,5 +741,5 @@ The member of the family through the origin ($20\lambda+25\mu=0$) is the pair of
     }
   },
   review: { title: "Review Problems", items: ["r-ahsme69", "r-umd00", "r-ahsme66", "r-utah18", "r-amc04b", "r-ahsme58", "r-amc08", "r-aime01", "r-hmmt00", "r-umd21", "r-amc15b", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-smt13", "ch-smt25", "ch-amc05", "ch-amc14", "ch-cmimc17", "ch-hmmt25"] }
+  challenge: { title: "Challenge Problems", items: ["ch-amc05", "ch-smt13", "ch-smt25", "ch-amc14", "ch-hmmt25", "ch-cmimc17"] }
 };

@@ -425,18 +425,51 @@
     $content.innerHTML = shellHtml(book, chap, page, mainHtml(book, chap, page, info));
     const art = $content.querySelector(".cp-root");
     kit.wireRail(art);
+    watchStatements(art);
     art.querySelectorAll("[data-cp-statement]").forEach(el => kit.fillStatement(el.dataset.cpStatement, el));
     typeset(art);
     if (chapter) { progress().read[chapterKey + "/" + (page || "intro")] = Date.now(); save(); }
     const target = pendingAnchor && document.getElementById(pendingAnchor);
     pendingAnchor = null;
-    if (target) requestAnimationFrame(() => target.scrollIntoView({ block: "start" }));
+    if (target) landOn(target);
+  }
+  // A cross-reference opens its page at the target. Archive statements, figures and math above the
+  // target finish loading after the first scroll and push it down, so the scroll is repeated while
+  // the page settles, and stops as soon as the reader scrolls for themselves.
+  function landOn(el) {
+    const ac = new AbortController(); let moved = false;
+    for (const t of ["wheel", "touchstart", "keydown", "mousedown"]) addEventListener(t, () => { moved = true; }, { once: true, passive: true, signal: ac.signal });
+    const go = () => { if (!moved && el.isConnected) el.scrollIntoView({ block: "start" }); };
+    requestAnimationFrame(go);
+    [250, 700, 1500].forEach(ms => setTimeout(go, ms));
+    setTimeout(() => ac.abort(), 1600);
   }
   function typeset(el) {
     if (root.renderMathInElement) root.renderMathInElement(el, {
       delimiters: [{ left: "$$", right: "$$", display: true }, { left: "$", right: "$", display: false }],
       throwOnError: false, ignoredClasses: ["prob-statement"]
     });
+    keepShortMath(el);
+  }
+  // KaTeX may break inline math after "=" or "+", like TeX. A short formula split over two lines
+  // ("OP=" / "10") is hard to read, so one no wider than a short phrase stays on one line; longer
+  // ones keep their break points, so nothing overflows a phone's column. Hidden math (a closed
+  // solution or hint) has no width yet and is measured when it opens.
+  function keepShortMath(el) {
+    el.querySelectorAll(".katex:not(.cp-nobr)").forEach(k => {
+      if (k.closest(".katex-display")) return;
+      const col = (k.closest(".lp-body") || el).clientWidth || 0;
+      let w = 0; for (const b of k.querySelectorAll(".katex-html > .base")) w += b.getBoundingClientRect().width;
+      if (w && w <= Math.min(Math.max(160, 0.25 * col), 0.45 * col)) k.classList.add("cp-nobr");
+    });
+  }
+  // Archive statements arrive after the page renders (the app's own loader): treat their math the same way.
+  let statementWatch = null;
+  function watchStatements(art) {
+    if (statementWatch) statementWatch.disconnect();
+    let t = 0;
+    statementWatch = new MutationObserver(() => { clearTimeout(t); t = setTimeout(() => art.querySelectorAll(".prob-statement").forEach(keepShortMath), 60); });
+    statementWatch.observe(art, { childList: true, subtree: true });
   }
 
   // ---------- events: delegated listeners, acting only inside .cp-root ----------

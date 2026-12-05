@@ -95,13 +95,13 @@ In a parallelogram, opposite angles are equal; if they also add to $180^\circ$, 
 
 ### Practice
 
-{{item:p-ahsme74}}
-
-{{item:p-amc15}}
-
 {{item:p-columbus12}}
 
+{{item:p-ahsme74}}
+
 {{item:p-ahsme58}}
+
+{{item:p-amc15}}
 
 {{item:pp-bisectors}}`
     },
@@ -263,7 +263,7 @@ Short reference versions: [[cyclic-opposite-angles]], [[cyclic-equal-angles]], [
       kind: "example",
       title: "Right angles and diameters",
       problem: String.raw`Show that if $\angle ACB=90^\circ$, then $C$ lies on the circle with diameter $AB$. Deduce that if $\angle ACB=\angle ADB=90^\circ$, then $A$, $B$, $C$, $D$ are concyclic.`,
-      solution: String.raw`__The idea.__ The center of the circle with diameter $AB$ is the midpoint $M$ of $AB$, so the claim is that $MC=MA$.
+      solution: String.raw`__The idea.__ The center of the circle with diameter $AB$ is the midpoint $M$ of $AB$, so the claim is that $MC=MA$ ({{ref:fig:right-angle}}).
 
 {{fig:right-angle}}
 
@@ -310,7 +310,7 @@ Three types: choice (C).`
     "ex-hmmt17": {
       kind: "example", slug: "2017-hmmt-february-geometry-1",
       title: "Similar triangles from inscribed angles",
-      solution: String.raw`__Where to look.__ The diagonals of a cyclic quadrilateral cut it into four triangles. Inscribed angles on the same arc are equal, so opposite triangles are similar, and the ratio $\dfrac{AP}{CP}$ can be assembled from two of these similarities.
+      solution: String.raw`__Where to look.__ The diagonals of a cyclic quadrilateral cut it into four triangles. Inscribed angles on the same arc are equal, so opposite triangles are similar, and the ratio $\dfrac{AP}{CP}$ can be assembled from two of these similarities ({{ref:fig:hmmt17}}).
 
 {{fig:hmmt17}}
 
@@ -363,7 +363,7 @@ __What to notice.__ The same two similarities give the general rule $\dfrac{AP}{
     "ex-amc22": {
       kind: "example", slug: "2022-amc-10a-15",
       title: "Finding a diameter without measuring an angle",
-      solution: String.raw`__What signals the method.__ The sides are two Pythagorean-looking pairs: $7^2+24^2=625=25^2$ and $15^2+20^2=625$. If the diagonal $AC$ were $25$, the angles at $B$ and $D$ would be right angles and $AC$ a diameter. The work is to prove that it must be.
+      solution: String.raw`__What signals the method.__ The sides are two Pythagorean-looking pairs: $7^2+24^2=625=25^2$ and $15^2+20^2=625$. If the diagonal $AC$ were $25$, the angles at $B$ and $D$ would be right angles and $AC$ a diameter. The work is to prove that it must be ({{ref:fig:amc22}}).
 
 {{fig:amc22}}
 
@@ -396,7 +396,7 @@ __The area.__ The circle has radius $\tfrac{25}2$ and area $\tfrac{625}{4}\pi$. 
       kind: "example",
       title: "The circles of the altitudes",
       problem: String.raw`In acute triangle $ABC$, the altitudes $BE$ and $CF$ meet at the orthocenter $H$ ($E$ on $AC$, $F$ on $AB$). Show that $B$, $C$, $E$, $F$ are concyclic and that $A$, $E$, $H$, $F$ are concyclic. Deduce that $\angle BHC=180^\circ-\angle A$.`,
-      solution: String.raw`__Two circles from four right angles.__ $\angle BEC=\angle BFC=90^\circ$: both right angles stand on segment $BC$, so $B$, $C$, $E$, $F$ lie on the circle with diameter $BC$ ({{ref:ex-right}}). Also $\angle AEH=\angle AFH=90^\circ$ stand on $AH$, so $A$, $E$, $H$, $F$ lie on the circle with diameter $AH$. (Equivalently, quadrilateral $AEHF$ has opposite angles $90^\circ+90^\circ$.)
+      solution: String.raw`__Two circles from four right angles.__ $\angle BEC=\angle BFC=90^\circ$: both right angles stand on segment $BC$, so $B$, $C$, $E$, $F$ lie on the circle with diameter $BC$ ({{ref:ex-right}}). Also $\angle AEH=\angle AFH=90^\circ$ stand on $AH$, so $A$, $E$, $H$, $F$ lie on the circle with diameter $AH$ ({{ref:fig:altitudes}}). (Equivalently, quadrilateral $AEHF$ has opposite angles $90^\circ+90^\circ$.)
 
 {{fig:altitudes}}
 
@@ -413,7 +413,7 @@ __Where this recurs.__ Every acute triangle carries these six hidden circles (tw
     "ex-amc19": {
       kind: "example", slug: "2019-amc-10a-13",
       title: "The circle is given; find what it hides",
-      solution: String.raw`__Seeing the altitudes.__ The circle has diameter $BC$, so $D$ and $E$ see $BC$ at right angles: $\angle BDC=\angle BEC=90^\circ$. That makes $BD$ and $CE$ two altitudes of triangle $ABC$, and $F$, where they meet, is its orthocenter.
+      solution: String.raw`__Seeing the altitudes.__ The circle has diameter $BC$, so $D$ and $E$ see $BC$ at right angles: $\angle BDC=\angle BEC=90^\circ$. That makes $BD$ and $CE$ two altitudes of triangle $ABC$, and $F$, where they meet, is its orthocenter ({{ref:fig:amc19}}).
 
 {{fig:amc19}}
 
@@ -427,7 +427,7 @@ __Check by direct angle chasing.__ In right triangle $BDC$, $\angle DBC=90^\circ
       kind: "example",
       title: "Brahmagupta's theorem",
       problem: String.raw`$ABCD$ is a cyclic quadrilateral whose diagonals $AC$ and $BD$ are perpendicular and meet at $P$. The line through $P$ perpendicular to side $BC$ meets the opposite side $AD$ at $M$. Prove that $M$ is the midpoint of $AD$.`,
-      solution: String.raw`__Working backward.__ $M$ is the midpoint of the hypotenuse $AD$ of the right triangle $APD$ exactly when $MA=MP=MD$. So it is enough to show that triangles $MPD$ and $MPA$ are isosceles, which is a statement about angles.
+      solution: String.raw`__Working backward.__ $M$ is the midpoint of the hypotenuse $AD$ of the right triangle $APD$ exactly when $MA=MP=MD$. So it is enough to show that triangles $MPD$ and $MPA$ are isosceles, which is a statement about angles ({{ref:fig:brahmagupta}}).
 
 {{fig:brahmagupta}}
 
@@ -592,5 +592,5 @@ __The isosceles triangle.__ $DE=DC$ and $\angle CDE=\angle CDA=30^\circ$, so $\a
     }
   },
   review: { title: "Review Problems", items: ["r-twice", "r-amc07", "r-isosceles", "r-hypotenuse", "r-not-cyclic", "r-parallelogram", "r-products", "r-hmmt98", "r-trapezoid", "r-ahsme72", "r-smt22", "r-reim"] },
-  challenge: { title: "Challenge Problems", items: ["ch-hmmt13", "ch-pumac11", "ch-hmmt07", "ch-cmimc17", "ch-brahmagupta2"] }
+  challenge: { title: "Challenge Problems", items: ["ch-pumac11", "ch-cmimc17", "ch-hmmt07", "ch-hmmt13", "ch-brahmagupta2"] }
 };

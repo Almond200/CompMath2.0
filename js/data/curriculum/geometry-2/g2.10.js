@@ -360,7 +360,7 @@ Unlike the arc of the parabola in {{ref:ex-cos2t}}, nothing here is traced twice
       kind: "checkpoint",
       q: String.raw`The line through $(-1,0)$ with slope $\frac13$ meets the unit circle again at $Q$. Find the $x$-coordinate of $Q$.`,
       answer: "4/5",
-      solution: String.raw`$x=\frac{1-u^2}{1+u^2}=\frac{1-\frac19}{1+\frac19}=\frac{8}{10}=\frac45$, and $y=\frac{2u}{1+u^2}=\frac35$: the $3$–$4$–$5$ triangle again, with the legs exchanged.`
+      solution: String.raw`$x=\frac{1-u^2}{1+u^2}=\dfrac{1-\frac19}{1+\frac19}=\frac{8}{10}=\frac45$, and $y=\frac{2u}{1+u^2}=\frac35$: the $3$–$4$–$5$ triangle again, with the legs exchanged.`
     },
     "ex-hyp2": {
       kind: "example",
@@ -393,7 +393,7 @@ Unlike the arc of the parabola in {{ref:ex-cos2t}}, nothing here is traced twice
       title: "In the storm's frame",
       solution: String.raw`Put the car at the origin at $t=0$ with east as the positive $x$-axis. The car is at $\left(\frac23t,0\right)$, and the storm's center, moving southeast at $\frac{\sqrt2}2$ mile per minute, at $\left(\frac t2,\,110-\frac t2\right)$. The car is inside the storm when its distance to the center is at most $51$:
 $$\left(\frac23t-\frac t2\right)^2+\left(110-\frac t2\right)^2\le51^2.$$
-The left side is a quadratic in $t$, $\frac{10}{36}t^2-110t+110^2$, and $t_1$, $t_2$ are the roots of $\frac{10}{36}t^2-110t+110^2-51^2=0$. Their average, the moment of closest approach ({{ref:fig:aime97}}), is $-\frac{-110}{2\cdot\frac{10}{36}}=198$.
+The left side is a quadratic in $t$, $\frac{10}{36}t^2-110t+110^2$, and $t_1$, $t_2$ are the roots of $\frac{10}{36}t^2-110t+110^2-51^2=0$. Their average, the moment of closest approach ({{ref:fig:aime97}}), is $-\dfrac{-110}{2\cdot\frac{10}{36}}=198$.
 
 The roots were never needed: the midpoint of the two times is the vertex of the quadratic, the moment of closest approach, and Vieta gives it from two coefficients. Seen from the car, the storm's center moves with the constant velocity $\left(-\frac16,-\frac12\right)$, and $198$ is the time at which it passes closest.
 
@@ -616,5 +616,5 @@ The centroid $G$ is $\frac23$ of the way from $A$ to $D$, so the midpoint of $AD
     }
   },
   review: { title: "Review Problems", items: ["r-focus", "r-ahsme78", "r-amc18", "r-cars", "r-maxcirc", "r-sincos", "r-lehigh14", "r-amc08", "r-bmt19", "r-pumac20", "r-bmt22", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-amc07", "ch-mmaths25", "ch-lehigh17", "ch-smt19", "ch-amc21"] }
+  challenge: { title: "Challenge Problems", items: ["ch-lehigh17", "ch-mmaths25", "ch-amc21", "ch-smt19", "ch-amc07"] }
 };

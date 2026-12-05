@@ -108,13 +108,13 @@ Several lines visited in a given order are handled by reflecting several times, 
 
 ### Practice
 
-{{item:p-ahsme69}}
-
-{{item:p-ahsme53}}
-
 {{item:p-smt18}}
 
-{{item:p-lehigh22}}`
+{{item:p-ahsme69}}
+
+{{item:p-lehigh22}}
+
+{{item:p-ahsme53}}`
     },
     "G2.12.4": {
       body: String.raw`Doing one transformation after another gives a new transformation. Which one? Start with two reflections. If the lines $\ell_1$ and $\ell_2$ meet at $O$ at the angle $\theta$, reflecting in $\ell_1$ and then in $\ell_2$ keeps every distance from $O$ and turns every ray from $O$ by twice the angle between the lines ({{ref:fig:two-reflections}}). The angle of $OP$ from $\ell_1$ is reversed by the first reflection and then measured again from $\ell_2$, and the two parts add to $2\theta$.
@@ -182,11 +182,11 @@ The same reasoning applies to nested similar figures. A triangle cut off by a li
 
 ### Practice
 
+{{item:p-umd24}}
+
 {{item:p-aime22}}
 
-{{item:p-smt23}}
-
-{{item:p-umd24}}`
+{{item:p-smt23}}`
     },
     "G2.12.6": {
       body: String.raw`This section is a second pass. The transformations above are ways of reasoning about a figure that is given. Constructions reason about a figure that is not yet known: which points satisfy the conditions, and how many are there? The method is to translate each condition into a locus, then intersect.
@@ -237,21 +237,21 @@ A polygon rolling along a line pivots about one vertex at a time: each stage is 
 
 {{item:ex-lehigh20}}
 
-A disk rolling without slipping is the limit of such pivoting. Its center moves parallel to the surface, and the disk turns through $\frac{s}{r}$ radians when its center has moved a distance $s$ along a flat surface. Rolling around a curved surface adds the turning of the line from the center to the contact point. A disk of radius $R$ rolling on the outside of a fixed circle of radius $r$, with its center sweeping the angle $\alpha$ about the fixed center, turns through $\frac{R+r}R\,\alpha$: the angle $\alpha$ by which the contact direction turns, plus $\frac{r\alpha}R$ for the arc rolled. {{ref:ch-aime07}} depends on exactly this.
+A disk rolling without slipping is the limit of such pivoting. Its center moves parallel to the surface, and the disk turns through $\frac{s}{r}$ radians when its center has moved a distance $s$ along a flat surface. Rolling around a curved surface adds the turning of the line from the center to the contact point. A disk of radius $R$ rolling on the outside of a fixed circle of radius $r$ ({{ref:fig:tubes}}), with its center sweeping the angle $\alpha$ about the fixed center, turns through $\frac{R+r}R\,\alpha$: the angle $\alpha$ by which the contact direction turns, plus $\frac{r\alpha}R$ for the arc rolled. {{ref:ch-aime07}} depends on exactly this.
 
 {{fig:tubes}}
 
 ### Practice
 
-{{item:p-lehigh15}}
+{{item:p-umd98}}
 
 {{item:p-smt21}}
 
-{{item:p-aime04}}
+{{item:p-lehigh15}}
 
 {{item:p-aime08}}
 
-{{item:p-umd98}}
+{{item:p-aime04}}
 
 {{item:p-belt}}`
     }
@@ -272,7 +272,7 @@ A dilation with factor $k$ multiplies lengths by $|k|$ and areas by $k^2$, keeps
 
 ### Where this goes next
 
-Chapter G2.13 writes translations as added vectors and dilations as scaled ones, and computes rotations and reflections with the dot product. Geometry III adds spiral similarity (a rotation and a dilation about one center) and inversion.
+Chapter G2.13 writes translations as added vectors and dilations as scaled ones, finds reflections with the projection formula, and turns a vector a quarter turn by $(a,b)\mapsto(-b,a)$. Geometry III adds spiral similarity (a rotation and a dilation about one center) and inversion.
 
 ### Reference cards
 
@@ -778,5 +778,5 @@ The nearest integer is $156$.`
     }
   },
   review: { title: "Review Problems", items: ["r-rot2", "r-dil", "r-area", "r-reflect", "r-two", "r-fix", "r-lehigh08", "r-smt23g", "r-lehigh16", "r-lehigh17", "r-ahsme79", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-hmmt11", "ch-aime05", "ch-aime12", "ch-hmmt22", "ch-aime07", "ch-aime26b"] }
+  challenge: { title: "Challenge Problems", items: ["ch-hmmt22", "ch-aime26b", "ch-aime07", "ch-aime05", "ch-aime12", "ch-hmmt11"] }
 };

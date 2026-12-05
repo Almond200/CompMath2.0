@@ -39,6 +39,7 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
     for (const [p, chap] of PAGES) {
       await pg.goto(BASE + "/" + p); await pg.waitForSelector(".cp-root", { timeout: 20000 });
       await pg.waitForFunction(() => [...document.querySelectorAll("[data-cp-statement]")].every(e => !e.hidden), null, { timeout: 15000 }).catch(() => {});
+      await pg.waitForTimeout(150);
       // Open every solution so that the figures and math inside them are checked too.
       await pg.evaluate(() => document.querySelectorAll(".cp-sol").forEach(e => { e.hidden = false; }));
       await pg.evaluate(() => window.renderMathInElement && document.querySelectorAll(".cp-sol").forEach(e => window.renderMathInElement(e, { delimiters: [{ left: "$$", right: "$$", display: true }, { left: "$", right: "$", display: false }], throwOnError: false })));
@@ -52,6 +53,11 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
         // KaTeX draws radicals and some delimiters as small SVGs; a figure rule must not collapse them.
         flat: [...document.querySelectorAll(".cp-root .katex svg")].filter(v => v.getBoundingClientRect().height < 0.5 && v.getBoundingClientRect().width > 0).length,
         smallest: Math.min(Infinity, ...[...document.querySelectorAll(".cp-fig > svg text")].map(t => t.getBoundingClientRect().height).filter(h => h > 0)),
+        // A short inline formula is never split over two lines (keepShortMath). Solutions are opened by this
+        // check without the reader's path, so their math is measured only when a reader opens one.
+        split: [...document.querySelectorAll(".cp-root .katex")].filter(k => !k.closest(".katex-display, .cp-sol") && k.getClientRects().length > 1)
+          .filter(k => { let w = 0; for (const b of k.querySelectorAll(".katex-html > .base")) w += b.getBoundingClientRect().width;
+            return w <= 0.45 * (k.closest(".lp-body") || document.body).clientWidth; }).map(k => k.textContent.slice(0, 30)),
         wide: [...document.querySelectorAll(".cp-display, .cp-root .katex-display")].filter(e => !e.closest(".prob-statement") && e.scrollWidth > e.clientWidth + 1).map(e => e.textContent.slice(0, 40)) }));
       const tag = `${width}/${theme} ${p}`;
       if (r.katex) fail(`${tag}: ${r.katex} KaTeX errors`);
@@ -64,6 +70,7 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
       if (r.overflow) fail(`${tag}: horizontal overflow`);
       if (r.missing) fail(`${tag}: ${r.missing} missing figures or items`);
       if (r.hidden) fail(`${tag}: ${r.hidden} archive statements did not load`);
+      if (r.split.length) fail(`${tag}: short inline math split over two lines: ${JSON.stringify(r.split.slice(0, 3))}`);
       if (r.wide.length) fail(`${tag}: display math wider than the column: ${JSON.stringify(r.wide)}`);
       if (SHOTS) await pg.screenshot({ path: `${SHOTS}/${width}-${theme}${p.replace(/[#/]+/g, "_")}.png`, fullPage: true });
     }
@@ -103,6 +110,9 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
   if (!/lc-wrong/.test(s.cls) || !s.solHidden || s.showDisabled) fail("a wrong answer is not marked, or the explanation opened by itself: " + JSON.stringify(s));
   await answer("c-basic", "8"); s = await state("c-basic");
   if (!/lc-right/.test(s.cls) || s.solHidden) fail("a right answer is not marked or its explanation is hidden: " + JSON.stringify(s));
+  const kept = await pg.evaluate(() => { const sol = document.querySelector('[data-cp-sol="c-basic"]');
+    return { math: sol.querySelectorAll(".katex:not(.katex-display .katex)").length, kept: sol.querySelectorAll(".katex.cp-nobr").length }; });
+  if (kept.math && !kept.kept) fail("an opened solution's short formulas are not kept on one line: " + JSON.stringify(kept));
   await answer("p-hmmt07", "2"); s = await state("p-hmmt07");
   if (!/lc-right/.test(s.cls) || s.solHidden) fail("the archive problem's answer is not accepted: " + JSON.stringify(s));
   await go("#/preview/geometry-2/g2.2/3");

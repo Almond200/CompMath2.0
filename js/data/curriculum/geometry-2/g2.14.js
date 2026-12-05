@@ -62,11 +62,11 @@ Four points need not lie in one plane either. Three points that are not collinea
 
 {{item:p-meet}}
 
-{{item:p-cmimc19}}
+{{item:p-hmmt20}}
 
 {{item:p-amc21b}}
 
-{{item:p-hmmt20}}`
+{{item:p-cmimc19}}`
     },
     "G2.14.2": {
       body: String.raw`A plane through three points $A$, $B$, $C$ needs a normal: a vector $\mathbf n=(n_1,n_2,n_3)$ perpendicular to both $\mathbf u=B-A$ and $\mathbf v=C-A$. That is two equations,
@@ -190,9 +190,9 @@ Two cautions decide whether the straight segment is really the answer. Different
 
 {{item:p-amc26b}}
 
-{{item:p-ahsme95}}
-
 {{item:p-hmmt05}}
+
+{{item:p-ahsme95}}
 
 {{item:p-aime07}}`
     },
@@ -274,7 +274,7 @@ Let a plane be at distance $d$ from the center $C$, and let $F$ be the foot of t
 
 ### Two spheres
 
-Two spheres meet, if at all, in a circle. Subtracting their equations cancels $x^2+y^2+z^2$ and leaves a linear equation: a plane, perpendicular to the line of centers. It is the three-dimensional radical axis of Chapter G2.2, the set of points with equal power with respect to both spheres. The intersection is the section of either sphere by that plane.
+Two spheres meet, if at all, in a circle. Subtracting their equations cancels $x^2+y^2+z^2$ and leaves a linear equation: a plane, perpendicular to the line of centers. It is the three-dimensional radical axis of Chapter G2.6, the set of points with equal power with respect to both spheres. The intersection is the section of either sphere by that plane.
 
 {{item:ex-twospheres}}
 
@@ -629,7 +629,7 @@ __Surface.__ The three right faces have areas $\frac12\cdot6\cdot4=12$, $\frac12
 
 __Radius.__ $r=\frac{3V}S=\frac{24}{36}=\frac23$, and $m+n=5$.
 
-As a check, the center is $(r,r,r)$, at distance $r$ from the three coordinate planes. The slanted face is $2x+3y+6z=12$ (its normal is $(8,12,24)$, scaled), and the distance from $\left(\frac23,\frac23,\frac23\right)$ to it is $\frac{12-\frac{22}3}{7}=\frac23$.`
+As a check, the center is $(r,r,r)$, at distance $r$ from the three coordinate planes. The slanted face is $2x+3y+6z=12$ (its normal is $(8,12,24)$, scaled), and the distance from $\left(\frac23,\frac23,\frac23\right)$ to it is $\dfrac{12-\frac{22}3}{7}=\frac23$.`
     },
     "p-amc08": {
       kind: "practice", slug: "2008-amc-12b-11",
@@ -714,7 +714,7 @@ The coordinate planes are the natural frame because three mutually perpendicular
 
 {{fig:two-spheres}}
 
-Check with the section formula: the plane is $4$ from the first center, and $\sqrt{25-16}=3$; it is $2$ from the second, and $\sqrt{13-4}=3$. The centers and a point of the circle form a triangle with sides $5$, $\sqrt{13}$ and $6$, and the circle's radius is that triangle's height to the side $6$.`
+Check by the Pythagorean theorem: the plane is $4$ from the first center, and $\sqrt{25-16}=3$; it is $2$ from the second, and $\sqrt{13-4}=3$. The centers and a point of the circle form a triangle with sides $5$, $\sqrt{13}$ and $6$, and the circle's radius is that triangle's height to the side $6$.`
     },
     "p-bmt15": {
       kind: "practice", slug: "2015-bmt-geometry-6",
@@ -882,5 +882,5 @@ __The height.__ $h$ is the distance from $T$ to it: $\frac{|0-156+12|}{\sqrt{64+
     }
   },
   review: { title: "Review Problems", items: ["r-diag", "r-cmimc16", "r-reflect", "r-dilate", "r-umd98", "r-skew", "r-aime84", "r-amc05", "r-amc14", "r-chmmc12", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-aime02", "ch-aime86", "ch-aime06", "ch-aime16", "ch-aime26a", "ch-aime26b"] }
+  challenge: { title: "Challenge Problems", items: ["ch-aime02", "ch-aime26b", "ch-aime86", "ch-aime26a", "ch-aime06", "ch-aime16"] }
 };

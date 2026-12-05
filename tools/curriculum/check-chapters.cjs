@@ -6,7 +6,7 @@
 // - item kinds and fields are valid: a checkpoint or practice problem has an answer (or is a proof with a
 //   solution), choices have a letter answer, an example has a problem or a contest slug and a solution;
 // - every contest slug exists in the problem database and is placed in the chapter's packet;
-// - every {{ref:..}} and {{fig:..}} resolves, and every figure the data file defines is used;
+// - every {{ref:..}} and {{fig:..}} resolves, every figure the data file defines is used, and every placed figure is cited;
 // - every answered item is recomputed by the chapter's verification script (tools/curriculum/verify);
 // - the text avoids retired labels and positional references ("the example above");
 // - the markup is what js/curriculum-preview.js renders (markupErrors below), so nothing shows literally;
@@ -60,10 +60,10 @@ for (const key of MATH_CURRICULUM_SHELF.written) {
   // references
   const statements = new Set(), labelsUsed = new Set();
   for (const [, t] of texts) for (const m of String(t || "").matchAll(/^:::(theorem|corollary|definition|lemma)\s+([\w-]+)/gm)) statements.add(m[2]);
-  const figsUsed = new Set();
+  const figsUsed = new Set(), figsCited = new Set();
   for (const [where, t] of texts) {
     for (const m of String(t || "").matchAll(/\{\{ref:([\w:-]+)\}\}/g)) {
-      const r = m[1];
+      const r = m[1]; if (r.startsWith("fig:")) figsCited.add(r.slice(4));
       if (r.startsWith("fig:") ? !figs[r.slice(4)] : !(items[r] || statements.has(r))) err(`${where}: {{ref:${r}}} does not resolve`);
     }
     for (const m of String(t || "").matchAll(/\{\{fig:([\w-]+)\}\}/g)) { if (!figs[m[1]]) err(`${where}: figure ${m[1]} is not defined`); figsUsed.add(m[1]); }
@@ -72,6 +72,8 @@ for (const key of MATH_CURRICULUM_SHELF.written) {
   }
   for (const [id, it] of Object.entries(data.items || {})) for (const f of ["prompt", "title"]) if (it[f]) for (const e of markupErrors(it[f], true)) err(`${id}.${f}: ${e}`);
   for (const f of Object.keys(figs)) if (!figsUsed.has(f)) err(`figure ${f} is defined but not used`);
+  // AUTHORING-STANDARD §9.7: each figure is numbered and the text cites it by number.
+  for (const f of figsUsed) if (!figsCited.has(f)) err(`figure ${f} is placed but never cited with {{ref:fig:${f}}}`);
   // items
   const packetPath = path.join(ROOT, "curriculum/packets", chId + ".md");
   const packet = fs.existsSync(packetPath) ? fs.readFileSync(packetPath, "utf8") : "";
@@ -131,6 +133,19 @@ function markupErrors(src, inlineOnly) {
   if (/<[a-z\/!]/i.test(prose)) out.push("raw HTML or a bare < outside math");
   const m = prose.match(/\{\{(?!(?:ref|fig|item):[\w:-]+\}\})[^}]*\}\}/);
   if (m) out.push(`an unknown macro ${m[0]}`);
+  // Inline \frac shrinks a fraction inside it to script size, unreadable on a phone: the outer one is \dfrac.
+  for (const im of s.replace(/\$\$[\s\S]*?\$\$/g, "").matchAll(/\$([^$]+)\$/g)) {
+    const t = im[1];
+    // One argument of \frac: a brace group, a control word, or a single character.
+    const arg = j => { while (t[j] === " ") j++;
+      if (t[j] === "{") { let d = 0, e = j; for (; e < t.length; e++) { if (t[e] === "{") d++; else if (t[e] === "}" && --d === 0) break; } return e + 1; }
+      if (t[j] === "\\") { let e = j + 1; while (e < t.length && /[a-zA-Z]/.test(t[e])) e++; return e === j + 1 ? j + 2 : e; }
+      return j + 1; };
+    for (const fm of t.matchAll(/\\frac/g)) {
+      const a = fm.index + 5, b = arg(a), c = arg(b);
+      if (/\\[dt]?frac/.test(t.slice(a, c))) { out.push(`inline \\frac containing a fraction: use \\dfrac for the outer one (${t.slice(0, 40)})`); break; }
+    }
+  }
   if (inlineOnly) {
     if (raw.length > 1) out.push("more than one line in a field rendered as a single line");
     if (/^\s*(- |\d+\. |### |\||:::)/m.test(s) || /\{\{(fig|item):/.test(s)) out.push("block markup in a field rendered as a single line");

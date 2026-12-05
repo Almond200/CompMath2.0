@@ -40,11 +40,11 @@ A hidden center is the least obvious of the tests, because the circle's center i
 
 ### Practice
 
-{{item:p-ahsme83}}
+{{item:p-umd12}}
 
 {{item:p-ahsme98}}
 
-{{item:p-umd12}}
+{{item:p-ahsme83}}
 
 {{item:pp-equilateral}}`
     },
@@ -128,7 +128,7 @@ The equation says $\dfrac{PA}{PD}=\dfrac{PC}{PB}$, and triangles $PAC$ and $PDB$
 Let $P$ be a point on line $AB$ outside the segment, with $A$ between $P$ and $B$, and let $T$ be a point not on the line with $PT^2=PA\cdot PB$. Then $PT$ is tangent at $T$ to the circle through $A$, $B$, $T$.
 :::
 
-The equation says $\dfrac{PT}{PA}=\dfrac{PB}{PT}$, and triangles $PTA$ and $PBT$ share the angle at $P$ ({{ref:fig:secant-tests}}, right), so they are similar and $\angle PTA=\angle PBT=\angle ABT$. That is the angle between line $PT$ and chord $TA$. Since $A$ lies between $P$ and $B$, the points $P$ and $B$ are on opposite sides of line $TA$, so $\angle ABT$ is the inscribed angle on $TA$ from the other side, and $PT$ is tangent by the {{ref:thm-tc-converse}}.
+The equation says $\dfrac{PT}{PA}=\dfrac{PB}{PT}$, and triangles $PTA$ and $PBT$ share the angle at $P$ ({{ref:fig:secant-tests}}, right), so they are similar and $\angle PTA=\angle PBT=\angle ABT$. That is the angle between line $PT$ and chord $TA$. Since $A$ lies between $P$ and $B$, the points $P$ and $B$ are on opposite sides of line $TA$, so $\angle ABT$ is the inscribed angle on $TA$ from the other side, and $PT$ is tangent by the {{ref:thm-tc-converse}}. Read in the other direction, the same triangles prove the tangent–secant theorem of Chapter G2.2: if $PT$ is tangent at $T$, the {{ref:thm-tc}} gives $\angle PTA=\angle TBA=\angle PBT$, so triangles $PTA$ and $PBT$ are similar and $PT^2=PA\cdot PB$.
 
 ### One statement with signs
 
@@ -248,7 +248,7 @@ __The angles.__ Arc $MA=40^\circ$ gives the central angle $\angle MCA=40^\circ$,
       kind: "example",
       title: "The tangent at a vertex",
       problem: String.raw`Triangle $ABC$ has $\angle B=70^\circ$ and $\angle C=40^\circ$. The tangent at $A$ to its circumcircle meets line $BC$ at $P$, with $B$ between $P$ and $C$. Find $\angle APB$.`,
-      solution: String.raw`__Reading the figure.__ A tangent at a vertex and a side from that vertex: the angle between them is an inscribed angle from the opposite vertex.
+      solution: String.raw`__Reading the figure.__ A tangent at a vertex and a side from that vertex: the angle between them is an inscribed angle from the opposite vertex ({{ref:fig:vertex}}).
 
 {{fig:vertex}}
 
@@ -265,7 +265,7 @@ __A similarity for later.__ Triangles $PAB$ and $PCA$ share the angle at $P$, an
     "ex-mbmt22": {
       kind: "example", slug: "2022-mbmt-upper-geometry-7",
       title: "Tangency turns a parallel into an arc",
-      solution: String.raw`__The tangent point.__ $D$ is on the circle and on line $AB$, which is tangent to the circle, so the circle touches $AB$ at $D$.
+      solution: String.raw`__The tangent point.__ $D$ is on the circle and on line $AB$, which is tangent to the circle, so the circle touches $AB$ at $D$ ({{ref:fig:mbmt22}}).
 
 {{fig:mbmt22}}
 
@@ -337,7 +337,7 @@ __A check with the other pair.__ $BC^2=4^2+8^2=80$ and $DA^2=4^2+2^2=20$ also ad
       kind: "example",
       title: "Proving a tangent from lengths",
       problem: String.raw`In triangle $ABC$, $D$ is the point of side $AC$ with $AB^2=AD\cdot AC$. Prove that $AB$ is tangent to the circle through $B$, $C$, $D$, and that $\angle ABD=\angle ACB$.`,
-      solution: String.raw`__The test.__ $A$ is on line $DC$ outside the segment $DC$, with $D$ between $A$ and $C$, and $AB^2=AD\cdot AC$. By the {{ref:thm-tangent-test}}, $AB$ is tangent at $B$ to the circle through $D$, $C$, $B$.
+      solution: String.raw`__The test.__ $A$ is on line $DC$ outside the segment $DC$, with $D$ between $A$ and $C$, and $AB^2=AD\cdot AC$. By the {{ref:thm-tangent-test}}, $AB$ is tangent at $B$ to the circle through $D$, $C$, $B$ ({{ref:fig:tangent-test}}).
 
 {{fig:tangent-test}}
 
@@ -378,7 +378,7 @@ __Why it matters.__ The equation $AB^2=AD\cdot AC$ is the same as similar triang
     "ex-hmmt12": {
       kind: "example", slug: "2012-hmmt-february-geometry-4",
       title: "One circle for a length, one for an angle",
-      solution: String.raw`__The length.__ $B$ is outside $\omega_2$, with tangent $BA$ and secant $BDC$, so $BA^2=BD\cdot BC=3\cdot16=48$ and $BA=4\sqrt3$.
+      solution: String.raw`__The length.__ $B$ is outside $\omega_2$, with tangent $BA$ and secant $BDC$, so $BA^2=BD\cdot BC=3\cdot16=48$ and $BA=4\sqrt3$ ({{ref:fig:two-circles-tangents}}).
 
 {{fig:two-circles-tangents}}
 
@@ -547,5 +547,5 @@ __The answer.__ $100+27+7+4=138$.`
     }
   },
   review: { title: "Review Problems", items: ["r-tc", "r-strategy", "r-right", "r-perp", "r-vertex", "r-ahsme56", "r-two-tangents", "r-converse", "r-ahsme72", "r-tangent-num", "r-mbmt25", "r-parallel-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-pumac25", "ch-hmmt14", "ch-tangents", "ch-smt19", "ch-hmmt24"] }
+  challenge: { title: "Challenge Problems", items: ["ch-hmmt24", "ch-pumac25", "ch-tangents", "ch-hmmt14", "ch-smt19"] }
 };

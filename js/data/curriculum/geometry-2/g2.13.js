@@ -170,13 +170,13 @@ The paragraph before the theorem is its proof: the condition $\mathbf w\cdot\mat
 
 Apply the theorem to a line through $A$ with direction $\mathbf d$, and a point $P$ ({{ref:fig:foot-reflect}}). Split $\overrightarrow{AP}$ along $\mathbf d$. The part along $\mathbf d$ ends at the foot $F$ of the perpendicular, and the perpendicular part is the segment from $F$ to $P$:
 $$F=A+\frac{\overrightarrow{AP}\cdot\mathbf d}{\mathbf d\cdot\mathbf d}\,\mathbf d.$$
-The distance from $P$ to the line is $PF$, and the reflection of $P$ in the line is $P'=2F-P$, because $F$ is the midpoint of $PP'$.
+The distance from $P$ to the line is $PF$, and the reflection of $P$ in the line is $P'=2F-P$, because $F$ is the midpoint of $PP'$. This is the reflection formula of Chapter G2.6 in a form that needs no equation for the line.
 
 {{fig:foot-reflect}}
 
 When the line is given by an equation $ax+by=c$, the vector $\mathbf n=(a,b)$ is perpendicular to it (Chapter G2.6), and it is quicker to project onto $\mathbf n$. For any point $X$ of the line, the distance from $P=(x_0,y_0)$ to the line is the length of the shadow of $\overrightarrow{XP}$ on $\mathbf n$:
 $$\frac{|\mathbf n\cdot(P-X)|}{|\mathbf n|}=\frac{|ax_0+by_0-c|}{\sqrt{a^2+b^2}},$$
-because $\mathbf n\cdot X=c$. This is the point–line distance formula of Chapter G2.6, now with a meaning for its numerator: $ax_0+by_0-c$ measures, in units of $|\mathbf n|$, how far $P$ is from the line along the normal, with a sign that tells the side.
+because $\mathbf n\cdot X=c$. This is the point–line distance formula of Chapter G2.6 (there the line is $Ax+By+C=0$, which is this form with $C=-c$), now with a meaning for its numerator: $ax_0+by_0-c$ measures, in units of $|\mathbf n|$, how far $P$ is from the line along the normal, with a sign that tells the side.
 
 The first Example asks a question that does not mention perpendiculars at all.
 
@@ -196,11 +196,11 @@ The last Example uses the shadow for a quantity the problem names only indirectl
 
 {{item:p-chord}}
 
-{{item:p-ahsme84}}
-
 {{item:p-amc07b}}
 
-{{item:p-amc12b12}}`
+{{item:p-amc12b12}}
+
+{{item:p-ahsme84}}`
     },
     "G2.13.4": {
       body: String.raw`The dot product measures how much two vectors agree in direction. The other natural number built from two vectors measures how much they disagree: the area they span. Start with a case to do by hand.
@@ -272,9 +272,9 @@ The determinant is also a quantity that can be optimized like any other expressi
 
 {{item:p-amc13}}
 
-{{item:p-aime05}}
+{{item:p-amc20}}
 
-{{item:p-amc20}}`
+{{item:p-aime05}}`
     },
     "G2.13.5": {
       body: String.raw`With vectors, some proofs take one line, and how long a computation runs depends on where the origin is. This section is about choosing it.
@@ -729,7 +729,7 @@ so $OH=\frac{\sqrt{265}}8\approx2.03$.
 
 {{fig:oh}}
 
-__Checking with coordinates.__ Chapter G2.8 placed this triangle at $B=(0,0)$, $C=(14,0)$, $A=(5,12)$. There $O=\left(7,\frac{33}8\right)$, and $H$ is on the altitude $x=5$ and on the altitude from $B$, $y=\frac34x$, so $H=\left(5,\frac{15}4\right)$ ({{ref:fig:oh}}). Then $OH^2=2^2+\left(\frac38\right)^2=\frac{265}{64}$. The formula needed only $R$ and the sides; the coordinates needed both centers.
+__Checking with coordinates.__ The altitude from $A$ splits $BC$ into $5$ and $9$, so the triangle can be placed at $B=(0,0)$, $C=(14,0)$, $A=(5,12)$. There $O=\left(7,\frac{33}8\right)$, and $H$ is on the altitude $x=5$ and on the altitude from $B$, $y=\frac34x$, so $H=\left(5,\frac{15}4\right)$ ({{ref:fig:oh}}). Then $OH^2=2^2+\left(\frac38\right)^2=\frac{265}{64}$. The formula needed only $R$ and the sides; the coordinates needed both centers.
 
 A consequence comes free: since $OH^2\ge0$, every triangle has $a^2+b^2+c^2\le9R^2$, with equality only when $O=H$, that is, for the equilateral triangle.`
     },
@@ -843,7 +843,7 @@ and $m+n+p=5+26+13=44$, choice (A).`
       answer: "3/4", prompt: "Enter AD.",
       solution: String.raw`Take the circumcenter as origin, so $|A|=|B|=|C|=1$. Since $\angle A=60^\circ$, $BC=2\sin60^\circ=\sqrt3$ and $B\cdot C=1-\frac32=-\frac12$, so $|B+C|^2=2-1=1$. Then
 $$AG^2=\left|\tfrac{B+C-2A}3\right|^2=\frac{1-4A\cdot(B+C)+4}9=\frac69,$$
-so $A\cdot(B+C)=-\frac14$. Let $M=\frac12(B+C)$, the midpoint of $BC$; $|M|=\frac12$, and $OM\perp BC$. Every point $X$ of line $BC$ has $X\cdot M=B\cdot M=\frac{1-\frac12}2=\frac14$, so the distance from $A$ to $BC$ is $\frac{|A\cdot M-\frac14|}{|M|}=\frac{\left|-\frac18-\frac14\right|}{\frac12}=\frac34$.`
+so $A\cdot(B+C)=-\frac14$. Let $M=\frac12(B+C)$, the midpoint of $BC$; $|M|=\frac12$, and $OM\perp BC$. Every point $X$ of line $BC$ has $X\cdot M=B\cdot M=\dfrac{1-\frac12}2=\frac14$, so the distance from $A$ to $BC$ is $\dfrac{|A\cdot M-\frac14|}{|M|}=\dfrac{\left|-\frac18-\frac14\right|}{\frac12}=\frac34$.`
     },
     "r-polar": {
       kind: "practice",
@@ -933,5 +933,5 @@ So $m+n=676+5=681$.`
     }
   },
   review: { title: "Review Problems", items: ["r-smt14", "r-ahsme70", "r-utah10", "r-bmt15", "r-amc24b", "r-polar", "r-ahsme91", "r-amc18", "r-aime17", "r-amc13b", "r-ahsme92", "r-chmmc19", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-aime09b", "ch-aime15", "ch-aime86", "ch-hmmt26", "ch-smt13", "ch-aime26"] }
+  challenge: { title: "Challenge Problems", items: ["ch-aime15", "ch-hmmt26", "ch-aime86", "ch-aime09b", "ch-smt13", "ch-aime26"] }
 };
