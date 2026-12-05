@@ -1,5 +1,91 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2020-pumac-division-a-number-theory-5": {
+    "practiceCard": "numeral-as-polynomial",
+    "insight": "The divisibility must hold for every large c. Evaluate both digit polynomials modulo the value of the second polynomial at the smaller base.",
+    "check": "An algebraic identity represents a base expansion only when every coefficient is a legal digit. Test the proposed bases separately at n=6 and n=9.",
+    "diagnostic": {
+      "question": "Which step in characterizing divable numbers needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Reading numerals as polynomials",
+          "task": "Write P(a)=n and Q(b)=n for the two expansions. Explain why Q(a) is a proper integer between one and n.",
+          "card": "numeral-as-polynomial"
+        },
+        "starting": {
+          "label": "Using the universal quantifier",
+          "task": "Choose c greater than b and congruent to a modulo Q(a). Trace divisibility through Q(c) and P(c)."
+        },
+        "recognition": {
+          "label": "Constructing bases for a composite",
+          "task": "Write n=pq with q at least p+2. Express it in bases q−1 and n−1, then compare the digit polynomials.",
+          "card": "base-conversion"
+        },
+        "carelessness": {
+          "label": "Checking the digit bounds",
+          "task": "In the proposed base q−1, decide when the repeated digit p is too large. Treat 6 separately."
+        },
+        "timing": {
+          "label": "Handling a prime square",
+          "task": "Expand p² in base p−1. Check the digit two, then find a substitute expansion for 9."
+        },
+        "connect": {
+          "label": "Counting the exceptions",
+          "task": "Test the only possible base pair for 4 at c=4. Add the isolated exceptions to the prime count."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Give a proper divisor for every candidate that satisfies the condition and valid base witnesses for both 6 and 9."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pumac-division-a-number-theory-2": {
+    "practiceCard": "bounding-diophantine",
+    "insight": "Compare the magnitude of twice the product with the sum using the largest absolute coordinate. Once a unit coordinate is forced, factor the two-variable equation.",
+    "check": "Some signed divisor pairs give a zero coordinate. Discard them before counting the different orders of a triple with a repeated entry.",
+    "diagnostic": {
+      "question": "Which step in counting the nonzero triples needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Forcing a small coordinate",
+          "task": "Assume every absolute value is at least two and bound both sides using the largest absolute value.",
+          "card": "bounding-diophantine"
+        },
+        "starting": {
+          "label": "Handling both possible signs",
+          "task": "Use symmetry to place a unit coordinate first, then write one equation for each sign."
+        },
+        "recognition": {
+          "label": "Factoring after fixing a coordinate",
+          "task": "For a=1, multiply the remaining equation by two and complete a product of two odd factors.",
+          "card": "factor-pair-counting"
+        },
+        "carelessness": {
+          "label": "Removing forbidden zero entries",
+          "task": "Translate each signed divisor pair back to b and c before accepting it."
+        },
+        "timing": {
+          "label": "Avoiding duplicated orders",
+          "task": "List the unordered triples first, then count permutations with the repeated coordinate."
+        },
+        "connect": {
+          "label": "Checking the negative unit case",
+          "task": "Recompute the constant in the factored equation for a=−1 and check each allowed signed pair."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Substitute your triples into the original equation and explain why a triple with no unit entries is impossible."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2025-smt-discrete-4": {
     "practiceCard": "number-of-divisors",
     "insight": "Factor the divisor count to list exponent patterns. Minimize the odd product before asking whether its factors can be equal.",

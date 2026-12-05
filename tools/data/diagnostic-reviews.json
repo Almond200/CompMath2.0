@@ -3698,5 +3698,37 @@
       "elo": 1650,
       "reason": "2000 to 1650. After the short divisor-count classification, equality is attained by an equal pair. This is close to the 2017 AMC 10A #16 divisibility anchor at 1600."
     }
+  },
+  "2020-pumac-division-a-number-theory-2": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton divisions give 6. The same statement occurs verbatim. Bounding by the largest absolute value forces a unit coordinate; two signed factor equations exhaust the possibilities.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_A_2020_Solutions.pdf",
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_B_2020_Solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1950,
+      "elo": 1800,
+      "reason": "1950 to 1800. An absolute-value bound precedes the signed divisor enumeration, a modest increase over the 2017 AMC 10A #16 divisibility anchor at 1600."
+    }
+  },
+  "2020-pumac-division-a-number-theory-5": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton solutions give 27. A single congruence class c ≡ a modulo Q(a) rules out prime n, avoiding polynomial division. The small exceptions 6 and 9 require explicit base choices because the generic formulas can produce illegal digits. An independent exact digit-polynomial enumeration through 100 produced exactly the primes, 1 and 4.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_A_2020_Solutions.pdf",
+      "https://pumac.princeton.edu/s/PuMaC_Number_Theory_B_2020_Solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3270,
+      "elo": 2450,
+      "reason": "3270 to 2450. Choosing c in a useful residue class proves compositeness in one step. The converse then needs a family of base constructions and two genuine digit-carry exceptions, comparable to the linked deductions in 2007 AIME I #9 (2400)."
+    }
   }
 }

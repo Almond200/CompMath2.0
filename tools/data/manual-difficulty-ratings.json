@@ -25139,8 +25139,8 @@
       "Reduce the large base power modulo one hundred, then sum its repeated powers. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2020 PUMaC Division A Number Theory, Problem 2": [
-      1950,
-      "Bound a symmetric three-integer product equation until one variable is a signed unit, then enumerate its divisor cases. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      1800,
+      "1950 to 1800. An absolute-value bound precedes the signed divisor enumeration, a modest increase over the 2017 AMC 10A #16 divisibility anchor at 1600."
     ],
     "2020 PUMaC Division A Number Theory, Problem 3": [
       1570,
@@ -25151,8 +25151,8 @@
       "Keep 2200 on both papers. As in the 2000-rated 2018 PUMaC B Number Theory #2 anchor, a congruence simplifies the count. Here the solver first proves the least distinguishing positive divisor is a prime power and then checks divisibility by 3 before counting the parity classes."
     ],
     "2020 PUMaC Division A Number Theory, Problem 5": [
-      3270,
-      "Classify numeral-polynomial divisibility across bases; exhaustive rational polynomial division and integer-valued quotient checks verify all one hundred cases. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2450,
+      "3270 to 2450. Choosing c in a useful residue class proves compositeness in one step. The converse then needs a family of base constructions and two genuine digit-carry exceptions, comparable to the linked deductions in 2007 AIME I #9 (2400)."
     ],
     "2020 PUMaC Division A Number Theory, Problem 6": [
       3080,
@@ -25179,8 +25179,8 @@
       "Reduce the large base power modulo one hundred, then sum its repeated powers. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
     ],
     "2020 PUMaC Division B Number Theory, Problem 4": [
-      1950,
-      "Bound a symmetric three-integer product equation until one variable is a signed unit, then enumerate its divisor cases. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      1800,
+      "1950 to 1800. An absolute-value bound precedes the signed divisor enumeration, a modest increase over the 2017 AMC 10A #16 divisibility anchor at 1600."
     ],
     "2020 PUMaC Division B Number Theory, Problem 5": [
       1570,
@@ -25191,8 +25191,8 @@
       "Keep 2200 on both papers. As in the 2000-rated 2018 PUMaC B Number Theory #2 anchor, a congruence simplifies the count. Here the solver first proves the least distinguishing positive divisor is a prime power and then checks divisibility by 3 before counting the parity classes."
     ],
     "2020 PUMaC Division B Number Theory, Problem 7": [
-      3270,
-      "Classify numeral-polynomial divisibility across bases; exhaustive rational polynomial division and integer-valued quotient checks verify all one hundred cases. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2450,
+      "3270 to 2450. Choosing c in a useful residue class proves compositeness in one step. The converse then needs a family of base constructions and two genuine digit-carry exceptions, comparable to the linked deductions in 2007 AIME I #9 (2400)."
     ],
     "2020 PUMaC Division B Number Theory, Problem 8": [
       3080,
