@@ -2,9 +2,9 @@
 
 This file collects the project audits, reviews and repair logs. The 2026-11-12 consolidation preserves the original historical sections. The grading checkpoint and its source audits are linked below.
 
-## Problem diagnostics through PR #514
+## Problem diagnostics through PR #515
 
-As of December 2, 2026, **68 distinct problems** have a completed mathematical and instructional review. They account for **91 catalog appearances**. The four pilots are included. Of the 64 contest identities, 22 are BMT, 21 PUMaC and 21 SMT. Confirmed repeats include 20 PUMaC division pairs, two Stanford Geometry/General pairs and one AMC 10/12 pilot. The 12-problem handoff in PR #502 is included in these totals. Subsequent batches added 56 identities. [Live register and derivations](tools/data/diagnostic-reviews.json) · [Catalog aliases](js/data/problems/problem-aliases.json)
+As of December 4, 2026, **182 distinct problems** have a completed mathematical and instructional review. They account for **242 catalog appearances**. The four pilots are included. Of the 178 contest identities, 56 are BMT, 57 PUMaC and 65 SMT. Confirmed repeats include 48 PUMaC division pairs, 11 Stanford subject/General pairs and one AMC 10/12 pilot. The 12-problem handoff in PR #502 is included in these totals. Subsequent batches added 170 identities, 114 of them in PR #515. [Live register and derivations](tools/data/diagnostic-reviews.json) · [Catalog aliases](js/data/problems/problem-aliases.json)
 
 | Checkpoint | Distinct problems at checkpoint |
 | --- | ---: |
@@ -18,6 +18,7 @@ As of December 2, 2026, **68 distinct problems** have a completed mathematical a
 | [PR #511](https://github.com/Almond200/CompMath2.0/pull/511) | 42 |
 | [PR #513](https://github.com/Almond200/CompMath2.0/pull/513) | 57 |
 | [PR #514](https://github.com/Almond200/CompMath2.0/pull/514) | 68 |
+| [PR #515](https://github.com/Almond200/CompMath2.0/pull/515) | 182 |
 
 ### Grading and proof decisions
 
@@ -26,6 +27,9 @@ As of December 2, 2026, **68 distinct problems** have a completed mathematical a
 - **2020 PUMaC Geometry A #4 / B #6.** Princeton corrected its original 625 to 2500. The ellipse’s semiminor axis equals the radius of the circle on diameter $PQ$. Both appearances use 2500. [Princeton solutions](https://pumac.princeton.edu/s/2020GeometryASols.pdf)
 - **2021 PUMaC Combinatorics A #4 / B #6.** The frog walk alternates parities. Equilibrium alone cannot rule out a finite-time crossing. An exact integer recurrence gives the first crossing for 12 pads at step 49. For each smaller board a bound using the stationary weights certifies all future steps after checking the initial steps. Both divisions give 12. [PR #513](https://github.com/Almond200/CompMath2.0/pull/513)
 - **2023 SMT Geometry #5 / General #24.** The three squared side lengths are 16, 24 and 32. Both appearances share the answer $64\sqrt3$, the 2000 estimate and the same worked route and follow-ups. [Geometry solutions](https://www.stanfordmathtournament.org/pdfs/smt2023/geometry-solutions.pdf) · [General solutions](https://www.stanfordmathtournament.org/pdfs/smt2023/general-solutions.pdf)
+- **Imported keys corrected in PR #515.** 2018 SMT Geometry #4 is $4-2\sqrt3$ (the import read −42√3, negative for an area ratio). 2020 SMT Algebra #5 is $10\sqrt{101}$ (the import read √10101). 2023 SMT Algebra #7 / General #25 is $\frac{\sqrt{17}}2$ on both appearances (the import dropped the radical). [PR #515](https://github.com/Almond200/CompMath2.0/pull/515)
+- **2020 SMT Geometry #4.** The paper says only “quadrilateral”, with no diagram or convexity condition. Stanford's 25 is the convex kite; the simple concave kite gives 5. Practice accepts either. [PR #515](https://github.com/Almond200/CompMath2.0/pull/515)
+- **2023 PUMaC Algebra A #7.** Princeton's 1643751 averages all 120 interpolants, including the constant polynomial 1. The printed statement requires degree exactly four; an exact enumeration in the 60th cyclotomic field leaves 119 quartics with fifth-power total 197250119, so the app grades $\frac{197250119}{119}$ and its grading note explains the difference. [PR #515](https://github.com/Almond200/CompMath2.0/pull/515)
 - **2022 PUMaC Algebra A #5 / B #7.** Both original prompts are void and excluded from the register. The published 29 assumes a unit-interval restriction. On the printed domain the objective is unbounded. [Derivation and adapted-prompt question](QUESTIONS.md#pumac-radical-domain)
 - **2022 BMT Geometry #5.** The original remains void and is excluded from the completed count. The official $114\sqrt{1601}$ degrees assumes the two rear wheels turn together. Whether to offer an adapted, graded prompt is an owner decision. [Open question](QUESTIONS.md#bmt-tricycle-wording)
 
@@ -46,82 +50,198 @@ Each row is one identity. The key is the app’s graded answer or multiple-choic
 
 | Contest appearance | Also appears as | Key | Elo |
 | --- | --- | ---: | ---: |
+| 2018 BMT Algebra #5 | — | 1 | 2340 → 2250 |
+| 2018 BMT Algebra #6 | — | 7 | 2050 → 1850 |
+| 2019 BMT Geometry #2 | — | 4 | 2030 → 2000 |
+| 2019 BMT Geometry #7 | — | (5−2√3)/2 | 2290 → 2050 |
 | 2020 BMT Algebra #7 | — | 77 | 2240 |
 | 2020 BMT Algebra #8 | — | 4 | 2490 |
+| 2020 BMT Algebra #9 | — | 113 | 3280 → 2750 |
+| 2020 BMT Algebra #10 | — | 157 | 2600 → 2250 |
 | 2020 BMT Discrete Math #6 | — | 2 | 2190 → 2000 |
 | 2020 BMT Discrete Math #7 | — | 15 | 2500 |
+| 2020 BMT Discrete Math #8 | — | 27 | 2640 → 2450 |
 | 2020 BMT Discrete Math #9 | — | 76 | 2630 → 2450 |
 | 2020 BMT Discrete Math #10 | — | 54 | 2770 → 2700 |
 | 2020 BMT Geometry #4 | — | 156 | 2110 → 2150 |
 | 2020 BMT Geometry #5 | — | 3031 | 2130 → 2050 |
 | 2020 BMT Geometry #6 | — | 252 | 2440 → 2200 |
 | 2020 BMT Geometry #7 | — | 89 | 2070 |
+| 2020 BMT Geometry #8 | — | 629 | 2340 → 2100 |
 | 2021 BMT Algebra #8 | — | ∛2 / 9 | 2290 → 2250 |
+| 2021 BMT Algebra #9 | — | 1648 | 3340 → 3100 |
+| 2021 BMT Algebra #10 | — | 60 | 2940 → 2650 |
 | 2021 BMT Discrete Math #6 | — | 93 | 2080 → 2100 |
+| 2021 BMT Discrete Math #7 | — | 377 | 2450 → 2300 |
+| 2021 BMT Discrete Math #8 | — | 10/19 | 2130 → 2000 |
+| 2021 BMT Geometry #2 | — | 12+7√3 | 3150 |
+| 2021 BMT Geometry #4 | — | 2+2√2−2√3 | 1950 |
 | 2021 BMT Geometry #5 | — | 56/9 | 2030 → 2150 |
 | 2022 BMT Algebra #8 | — | 2022! + 2²⁰²² − 1 | 2280 → 2300 |
+| 2022 BMT Algebra #9 | — | 10 | 2410 → 2400 |
+| 2022 BMT Algebra #10 | — | −674 | 3340 → 2750 |
 | 2022 BMT Discrete Math #6 | — | 111/128 | 2210 → 2100 |
+| 2022 BMT Discrete Math #8 | — | 3010 | 2100 |
+| 2022 BMT Discrete Math #9 | — | 1355 | 2730 → 2500 |
 | 2022 BMT Geometry #8 | — | π³/4 | 2150 → 2250 |
 | 2023 BMT Algebra #7 | — | 376 | 2330 → 2350 |
 | 2023 BMT Algebra #8 | — | 5 + 3√2 | 2290 → 2250 |
+| 2023 BMT Algebra #9 | — | 2²⁰²¹+1 | 2230 → 2000 |
+| 2023 BMT Algebra #10 | — | 55 | 3160 → 2700 |
+| 2023 BMT Discrete Math #6 | — | 51 | 1950 → 2000 |
 | 2023 BMT Discrete Math #7 | — | 11/18 | 2010 → 2150 |
+| 2023 BMT Discrete Math #8 | — | 232 | 2210 → 2150 |
 | 2023 BMT Geometry #7 | — | 3√11 / 11 | 2560 → 2350 |
 | 2024 BMT Algebra #5 | — | 6072 | 2100 → 2150 |
+| 2024 BMT Algebra #7 | — | 89 | 2230 → 2300 |
+| 2024 BMT Algebra #8 | — | 128 | 2520 → 2300 |
+| 2024 BMT Algebra #9 | — | 2√3/3 − 1 | 2340 → 2350 |
+| 2024 BMT Algebra #10 | — | 91 | 2930 → 2750 |
+| 2024 BMT Discrete Math #7 | — | 2/5 | 2030 → 2100 |
+| 2024 BMT Discrete Math #8 | — | 2160 | 2190 → 2100 |
+| 2024 BMT Discrete Math #9 | — | 81 | 2520 → 2550 |
 | 2024 BMT Geometry #6 | — | 448/15 | 2450 → 2300 |
+| 2024 BMT Geometry #7 | — | 48/5 | 2400 → 2250 |
+| 2024 BMT Geometry #8 | — | 81/20 | 2180 → 2200 |
+| 2024 BMT Geometry #9 | — | 128 | 2480 → 2550 |
+| 2025 BMT Algebra #6 | — | 1/(10^π−1) | 2210 → 2100 |
+| 2025 BMT Algebra #8 | — | 72 | 2340 → 2350 |
 
 #### PUMaC
 
 | Contest appearance | Also appears as | Key | Elo |
 | --- | --- | ---: | ---: |
+| 2015 PUMaC Division A Number Theory #7 | 2015 PUMaC Division B Number Theory #8 | 1847 | 1950 → 2050 |
+| 2015 PUMaC Division A Number Theory #8 | — | 382 | 2580 → 2450 |
+| 2016 PUMaC Division A Algebra #6 | — | 204 | 2580 → 2600 |
+| 2016 PUMaC Division A Algebra #7 | 2016 PUMaC Division B Algebra #8 | 12321 | 2100 → 2450 |
+| 2017 PUMaC Division A Combinatorics #7 | — | 840 | 2330 → 2550 |
+| 2017 PUMaC Division A Combinatorics #8 | — | 19 | 2190 → 2600 |
+| 2018 PUMaC Division A Algebra #3 | 2018 PUMaC Division B Algebra #5 | 128 | 2050 |
+| 2018 PUMaC Division A Algebra #5 | 2018 PUMaC Division B Algebra #7 | 174762 | 2200 → 1850 |
+| 2018 PUMaC Division A Geometry #3 | 2018 PUMaC Division B Geometry #4 | 22 | 2020 → 1850 |
+| 2018 PUMaC Division A Geometry #4 | 2018 PUMaC Division B Geometry #6 | 23 | 2520 → 2300 |
+| 2019 PUMaC Division A Algebra #4 | 2019 PUMaC Division B Algebra #6 | 10201 | 1980 → 1850 |
 | 2019 PUMaC Division A Algebra #5 | 2019 PUMaC Division B Algebra #7 | 4072323 | 2200 → 2350 |
 | 2019 PUMaC Division A Algebra #6 | 2019 PUMaC Division B Algebra #8 | 3290 | 2450 |
+| 2019 PUMaC Division A Algebra #7 | — | 27 | 2820 → 2450 |
 | 2019 PUMaC Division A Combinatorics #4 | 2019 PUMaC Division B Combinatorics #6 | 191 | 2250 |
 | 2019 PUMaC Division A Combinatorics #5 | 2019 PUMaC Division B Combinatorics #7 | 3003 | 1880 |
 | 2019 PUMaC Division A Geometry #2 | 2019 PUMaC Division B Geometry #3 | 29 | 2050 → 2250 |
 | 2019 PUMaC Division A Geometry #3 | 2019 PUMaC Division B Geometry #4 | 10 | 1780 → 1850 |
 | 2019 PUMaC Division A Geometry #4 | 2019 PUMaC Division B Geometry #5 | 1288 | 1950 |
 | 2019 PUMaC Division A Geometry #7 | 2019 PUMaC Division B Geometry #8 | 17 | 2680 → 2500 |
+| 2019 PUMaC Division A Number Theory #3 | 2019 PUMaC Division B Number Theory #5 | 999981 | 2350 → 2300 |
 | 2019 PUMaC Division A Number Theory #4 | 2019 PUMaC Division B Number Theory #7 | 1013 | 2400 → 2250 |
+| 2019 PUMaC Division A Number Theory #5 | 2019 PUMaC Division B Number Theory #8 | 14112 | 3450 → 2750 |
 | 2019 PUMaC Division A Number Theory #6 | — | 24 | 2820 |
+| 2020 PUMaC Division A Algebra #3 | 2020 PUMaC Division B Algebra #5 | 1019595 | 2200 → 1750 |
 | 2020 PUMaC Division A Algebra #4 | 2020 PUMaC Division B Algebra #6 | 19 | 2250 → 2150 |
+| 2020 PUMaC Division A Algebra #5 | 2020 PUMaC Division B Algebra #7 | 1018 | 2820 → 2450 |
+| 2020 PUMaC Division A Combinatorics #2 | 2020 PUMaC Division B Combinatorics #3 | 79200 | 2020 → 2050 |
+| 2020 PUMaC Division A Combinatorics #3 | 2020 PUMaC Division B Combinatorics #4 | 6384 | 2020 → 1900 |
 | 2020 PUMaC Division A Geometry #4 | 2020 PUMaC Division B Geometry #6 | 2500 | 2020 → 2150 |
 | 2020 PUMaC Division A Number Theory #4 | 2020 PUMaC Division B Number Theory #6 | 706 | 2200 |
 | 2021 PUMaC Division A Algebra #6 | 2021 PUMaC Division B Algebra #8 | 49 | 2350 → 2100 |
 | 2021 PUMaC Division A Combinatorics #4 | 2021 PUMaC Division B Combinatorics #6 | 12 | 2900 |
+| 2021 PUMaC Division A Number Theory #3 | 2021 PUMaC Division B Number Theory #5 | 16 | 2020 → 2050 |
+| 2021 PUMaC Division A Number Theory #4 | 2021 PUMaC Division B Number Theory #6 | 818 | 2400 → 2350 |
 | 2021 PUMaC Division A Number Theory #5 | 2021 PUMaC Division B Number Theory #7 | 8983 | 2820 → 2400 |
 | 2022 PUMaC Division A Combinatorics #5 | 2022 PUMaC Division B Combinatorics #7 | 14043 | 2680 → 2500 |
+| 2022 PUMaC Division A Geometry #2 | 2022 PUMaC Division B Geometry #4 | 30 | 2020 → 2150 |
 | 2022 PUMaC Division A Geometry #5 | 2022 PUMaC Division B Geometry #7 | 2189 | 2450 → 2250 |
+| 2022 PUMaC Division A Number Theory #3 | 2022 PUMaC Division B Number Theory #5 | 112 | 1980 → 2000 |
+| 2022 PUMaC Division A Number Theory #4 | 2022 PUMaC Division B Number Theory #6 | 3927 | 2200 |
 | 2022 PUMaC Division A Number Theory #6 | 2022 PUMaC Division B Number Theory #8 | 4451 | 2600 → 2250 |
 | 2023 PUMaC Division A Algebra #5 | 2023 PUMaC Division B Algebra #7 | 91 | 2100 → 2200 |
+| 2023 PUMaC Division A Algebra #6 | 2023 PUMaC Division B Algebra #8 | 101 | 2520 → 2450 |
+| 2023 PUMaC Division A Algebra #7 | — | 197250119/119 | 2900 |
+| 2023 PUMaC Division A Combinatorics #4 | 2023 PUMaC Division B Combinatorics #6 | 238 | 2250 → 2400 |
 | 2023 PUMaC Division A Combinatorics #5 | 2023 PUMaC Division B Combinatorics #7 | 1023 | 2600 → 2500 |
+| 2023 PUMaC Division A Combinatorics #6 | 2023 PUMaC Division B Combinatorics #8 | 121 | 2600 → 2450 |
+| 2023 PUMaC Division A Combinatorics #7 | — | 810 | 3270 → 2900 |
+| 2023 PUMaC Division A Geometry #3 | 2023 PUMaC Division B Geometry #5 | 80 | 2020 → 2200 |
+| 2023 PUMaC Division A Geometry #4 | 2023 PUMaC Division B Geometry #6 | 36 | 2050 → 2250 |
+| 2023 PUMaC Division A Geometry #5 | 2023 PUMaC Division B Geometry #7 | 361 | 2350 → 2050 |
+| 2023 PUMaC Division A Geometry #6 | 2023 PUMaC Division B Geometry #8 | 55 | 2600 |
+| 2023 PUMaC Division A Geometry #7 | — | 15 | 2990 → 2800 |
+| 2023 PUMaC Division A Number Theory #4 | 2023 PUMaC Division B Number Theory #6 | 74 | 2600 → 2300 |
+| 2025 PUMaC Division A Algebra #4 | 2025 PUMaC Division B Algebra #6 | 7 | 2200 |
+| 2025 PUMaC Division A Algebra #5 | 2025 PUMaC Division B Algebra #7 | 1013 | 2520 → 2500 |
 
 #### SMT
 
 | Contest appearance | Also appears as | Key | Elo |
 | --- | --- | ---: | ---: |
+| 2018 SMT Algebra #7 | — | 18 | 2200 → 2000 |
+| 2018 SMT Algebra #8 | — | 113 | 2400 → 1950 |
+| 2018 SMT Geometry #4 | — | 4−2√3 | 2300 → 1900 |
+| 2018 SMT Geometry #5 | — | 85° | 2400 → 1950 |
 | 2019 SMT Algebra #5 | — | 1/6 | 2000 |
 | 2019 SMT Algebra #6 | — | 5/3 | 2500 → 2100 |
+| 2019 SMT Discrete #3 | — | 7350 | 2100 → 1600 |
 | 2019 SMT Discrete #4 | — | 9/2 | 2300 → 1650 |
 | 2019 SMT Discrete #5 | — | 90 | 2200 → 1900 |
 | 2019 SMT Discrete #6 | — | 1/182 | 2600 → 2200 |
+| 2019 SMT Discrete #7 | — | 2950 | 2500 → 1950 |
 | 2019 SMT General #17 | — | 45 | 2000 → 1900 |
 | 2019 SMT General #21 | — | 4 | 2300 → 1400 |
+| 2019 SMT Geometry #4 | — | 6 | 2200 → 2050 |
+| 2019 SMT Geometry #5 | — | 6√3/5 | 2300 → 1850 |
 | 2019 SMT Geometry #6 | — | 441/4 | 2300 → 2150 |
 | 2019 SMT Geometry #7 | — | 9/4 | 2600 → 2250 |
+| 2020 SMT Algebra #4 | — | −480 | 2000 → 1750 |
+| 2020 SMT Algebra #5 | — | 10√101 | 2300 → 1950 |
+| 2020 SMT Geometry #4 | — | 25 or 5 | 2200 → 1900 |
+| 2020 SMT Geometry #5 | — | 19 | 2600 → 2650 |
+| 2021 SMT Algebra #2 | — | 2 | 2000 |
+| 2021 SMT Algebra #3 | — | 21, 291 | 2000 → 1750 |
 | 2021 SMT Algebra #5 | — | √((√101 − 1)/2) | 2400 → 1850 |
+| 2021 SMT Geometry #2 | — | 7225(4π−3√3)/6 | 2000 → 1950 |
+| 2021 SMT Geometry #4 | — | 845/33 | 2100 → 1850 |
 | 2021 SMT Geometry #5 | — | 1 | 2200 → 1850 |
+| 2021 SMT Number Theory #3 | — | 120 | 2000 → 1900 |
+| 2021 SMT Number Theory #4 | — | 91 | 2000 → 1850 |
 | 2021 SMT Number Theory #5 | — | 300 | 2300 → 2000 |
+| 2021 SMT Number Theory #6 | — | 436 | 2400 → 2050 |
 | 2022 SMT Algebra #5 | — | 760 | 2200 → 1850 |
+| 2022 SMT Discrete #3 | — | 131/243 | 2000 → 1950 |
+| 2022 SMT Discrete #4 | — | 3030 | 2400 → 1950 |
 | 2022 SMT Discrete #5 | — | 163/10 | 2300 → 1800 |
 | 2022 SMT General #19 | — | (8 + 2π − 3π√2)/8 | 2200 → 2100 |
+| 2022 SMT Geometry #3 | — | 21 | 2500 → 1900 |
+| 2023 SMT Algebra #3 | 2023 SMT General #11 | 5339 | 2100 → 2050 |
+| 2023 SMT Algebra #4 | 2023 SMT General #20 | 1012/2023 | 2200 → 1800 |
 | 2023 SMT Algebra #5 | — | 13/2 | 2400 → 1900 |
+| 2023 SMT Algebra #7 | 2023 SMT General #25 | √17/2 | 2500 → 2300 |
+| 2023 SMT Discrete #3 | 2023 SMT General #14 | 161 | 2000 → 1750 |
+| 2023 SMT Discrete #5 | 2023 SMT General #18 | 11760 | 2400 → 2000 |
 | 2023 SMT Discrete #6 | — | 52 | 2700 → 2200 |
+| 2023 SMT Geometry #1 | — | 4+2√3 | 2000 → 1850 |
 | 2023 SMT Geometry #4 | 2023 SMT General #21 | 3/16 | 2400 → 2050 |
 | 2023 SMT Geometry #5 | 2023 SMT General #24 | 64√3 | 2500 → 2000 |
+| 2024 SMT Algebra #4 | — | 832/2499 | 2000 → 1850 |
 | 2024 SMT Algebra #5 | — | 301833 | 2300 → 1900 |
 | 2024 SMT Discrete #5 | — | 288 | 2400 → 2100 |
+| 2024 SMT Discrete #6 | — | 8/5 | 2300 → 1950 |
+| 2024 SMT Discrete #7 | — | 384 | 2600 → 1950 |
+| 2024 SMT Discrete #8 | — | 257²⁴⁸ | 2900 → 2650 |
+| 2024 SMT General #12 | — | 968 | 2200 → 1550 |
+| 2024 SMT General #13 | — | 352 | 2100 → 1850 |
+| 2024 SMT General #17 | — | 15 | 2100 → 1700 |
+| 2024 SMT Geometry #3 | — | √7/14 | 2000 → 1850 |
+| 2024 SMT Geometry #4 | — | 4√3 | 2400 → 1900 |
+| 2024 SMT Geometry #5 | — | 2√34 | 2500 → 2000 |
+| 2024 SMT Geometry #6 | 2024 SMT General #23 | 11/14 | 2400 → 2050 |
+| 2024 SMT Geometry #7 | 2024 SMT General #18 | π/2−3√3/4 | 2600 → 1950 |
+| 2025 SMT Algebra #5 | 2025 SMT General #20 | −14 | 2300 → 1850 |
+| 2025 SMT Algebra #6 | 2025 SMT General #23 | 1002 | 2300 → 2000 |
+| 2025 SMT General #9 | — | 20064 | 2300 → 1450 |
+| 2025 SMT General #10 | — | 22 | 2000 → 1600 |
 
 **Verification.** PR #514 covers eleven completed identities across fifteen appearances. Chromium exercised eight choices per appearance in each of Practice and Arena, for 240 selection changes, and checked that Practice accepts each official answer. These checks cover suggestion replacement, card links, untimed retry and clearing the suggestion. The catalog test checks shared identity, rating, card assignments and solutions. [PR #514](https://github.com/Almond200/CompMath2.0/pull/514)
+
+PR #515 covers 114 identities across 151 appearances: 105 estimates moved (84 down, 21 up) and 9 were retained. Chromium accepted all 151 answers in Practice and exercised the eight follow-up choices on each appearance in Practice and Arena (2,416 selections), and rendered all 2,115 worked-solution expressions. The automatic Arena pool (17,783) and the expanded pool (19,308) both exclude the three voided appearances. [PR #515](https://github.com/Almond200/CompMath2.0/pull/515)
 
 ## Instructional-depth review of G2.1, G2.7 and G2.8 (2026-11-29)
 

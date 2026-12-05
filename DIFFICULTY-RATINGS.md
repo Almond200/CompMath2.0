@@ -32,7 +32,7 @@ The ten 2019 HMMT February Geometry problems and fifty 2026 AMC 10A/12A problems
 
 **Lehigh (2026-11-13).** Lehigh posts how many students solved each problem in most years, so these ratings come from the counts: 1500 + 300 ln((N - s + 1/2)/(s + 1/2)) for the whole field of N students with s solvers, with intercept 1700 when only the top students are counted; rounded to 10 and kept between 500 (600) and 2900. Years without counts get author estimates.
 
-The diagnostics register records previous and reviewed estimates alongside the shortest verified route. At the PR #514 checkpoint, 52 of 64 post-pilot estimates changed and 12 were retained. The pilot rows serve as examples and have no before-and-after rating entry. [Initial anchors](tools/data/initial-rating-anchors.json) · [Audit register](tools/data/diagnostic-reviews.json)
+The diagnostics register records previous and reviewed estimates alongside the shortest verified route. At the PR #515 checkpoint, 157 of 178 post-pilot estimates changed and 21 were retained (PR #515 alone: 105 of 114, 84 down and 21 up). The pilot rows serve as examples and have no before-and-after rating entry. [Initial anchors](tools/data/initial-rating-anchors.json) · [Audit register](tools/data/diagnostic-reviews.json)
 
 ## Selection
 

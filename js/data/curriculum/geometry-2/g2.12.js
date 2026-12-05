@@ -324,6 +324,10 @@ so $r^2=2$ and the small circle has area $2\pi$, choice (B).`
     },
     "p-cmimc20": {
       kind: "practice", slug: "2020-cmimc-geometry-5",
+      hints: [
+        String.raw`All four centers are on the $x$-axis. What happens to the $y$-coordinate under each dilation?`,
+        String.raw`Follow the $x$-coordinate through the four maps one at a time: each is $x\mapsto T+k(x-T)$.`
+      ],
       answer: "256", prompt: "Enter x + y.",
       solution: String.raw`All four centers are on the $x$-axis, so the $y$-coordinate is just multiplied by the factors: $y\cdot\frac12\cdot\frac23\cdot\frac12\cdot\frac23=\frac y9=20$, so $y=180$. The composition is a dilation with factor $\frac19$; track the $x$-coordinate through the four maps (centers $2$, $6$, $12$, $20$):
 $$x\mapsto\tfrac x2+1\mapsto\tfrac x3+\tfrac83\mapsto\tfrac x6+\tfrac{22}3\mapsto\tfrac x9+\tfrac{104}9.$$
@@ -511,11 +515,18 @@ So $p+q+r=19+3+5=27$. Without the centers of similarity, each tangent line needs
     },
     "p-aime22": {
       kind: "practice", slug: "2022-aime-ii-7",
+      hints: [
+        String.raw`Two of the three tangents meet at the external center of similarity. Where is it on the line of centers?`
+      ],
       answer: "192", prompt: "Enter the area.",
       solution: String.raw`Put the centers at $O_1=(0,0)$ and $O_2=(30,0)$; the circles touch at $T=(6,0)$, and the third common tangent is the line $x=6$. The two external tangents meet at the external center $E$ with $\frac{EO_1}{EO_2}=\frac6{24}$, so $E=(-10,0)$. Each makes an angle $\alpha$ with the axis, $\sin\alpha=\frac6{10}$, $\tan\alpha=\frac34$. They cross the line $x=6$ at height $\pm16\cdot\frac34=\pm12$. The triangle has base $24$ and height $16$: area $192$.`
     },
     "p-smt23": {
       kind: "practice", slug: "2023-smt-geometry-6",
+      hints: [
+        String.raw`The tangent to the incircle parallel to $BC$ cuts off a triangle similar to $ABC$. Find the ratio in terms of $\frac as$.`,
+        String.raw`Write $AX$ and $FG$ in terms of the semiperimeter and side of $ADE$, and use the given condition.`
+      ],
       answer: "12", prompt: "Enter the radius.",
       solution: String.raw`In a triangle with semiperimeter $s$ and side $a$ opposite $A$, the tangent to the incircle parallel to $a$ cuts off a triangle similar with ratio $k=1-\frac as$: its height from $A$ is the full height $h$ minus the incircle's diameter, and $\frac{2r}h=\frac{2K/s}{2K/a}=\frac as$.
 
@@ -596,6 +607,9 @@ $$\tfrac\pi3\left(1+\sqrt3+2+\sqrt3+1+0\right)=\frac{2\pi\left(2+\sqrt3\right)}3
     },
     "p-aime04": {
       kind: "practice", slug: "2004-aime-ii-7",
+      hints: [
+        String.raw`The fold reflects $B$ to $B'$ in the crease, so $EB'=EB$ and $FB'=FB$. Find $AB'$ first.`
+      ],
       answer: "293", prompt: "Enter m + n.",
       solution: String.raw`The fold reflects $B$ to $B'$ in the crease $EF$, so $EB'=EB=17$ and $FB'=FB$. With $AE=8$, $AB'=\sqrt{17^2-8^2}=15$. Put $A=(0,0)$, $B=(25,0)$, $D=(0,h)$; then $B'=(0,15)$ and $F=(22,h)$. From $FB=FB'$: $9+h^2=484+(h-15)^2$, so $30h=700$, $h=\frac{70}3$. The perimeter is $2\left(25+\frac{70}3\right)=\frac{290}3$, and $m+n=293$.`
     },
@@ -622,6 +636,9 @@ $$\tfrac\pi3\left(1+\sqrt3+2+\sqrt3+1+0\right)=\frac{2\pi\left(2+\sqrt3\right)}3
     },
     "r-lehigh17": {
       kind: "practice", slug: "2017-lehigh-math-contest-39",
+      hints: [
+        String.raw`Reflect the fixed midpoint in each of the other two sides. The perimeter becomes a path between the two images.`
+      ],
       answer: "sqrt(10)/4", prompt: "Enter the length.",
       solution: String.raw`Put the right angle at $C=(0,0)$, $A=(2,0)$, $B=(0,2)$, and let the fixed vertex be the midpoint $M=(1,0)$ of $CA$. The other two vertices are $R$ on $CB$ and $Q$ on $AB$. Reflect $M$ in $CB$ to $M_1=(-1,0)$ and in $AB$ to $M_2=(2,1)$. The perimeter $MR+RQ+QM=M_1R+RQ+QM_2\ge M_1M_2=\sqrt{10}$, with equality when $R$, $Q$ are on the line $M_1M_2$, $y=\frac{x+1}3$: $R=\left(0,\frac13\right)$ and $Q=\left(\frac54,\frac34\right)$. The sides are $MR=\frac{\sqrt{10}}3$, $RQ=\frac{5\sqrt{10}}{12}$ and $QM=\frac{\sqrt{10}}4$, the shortest. The midpoint of the other leg gives the mirror image.`
     },
@@ -685,6 +702,10 @@ so $B'C'=1+\sqrt{3(r^2-1)}$, choice (D). The $120^\circ$ rotation about the tria
     },
     "ch-aime12": {
       kind: "practice", slug: "2012-aime-i-13",
+      hints: [
+        String.raw`As in the concentric-circles Example, rotate about one vertex through $60^\circ$ so that one vertex goes to another, and follow the center $O$.`,
+        String.raw`The triangle formed by $O$, its image and a vertex has sides $3$, $4$, $5$.`
+      ],
       answer: "41", prompt: "Enter a + b + c + d.",
       solution: String.raw`Let the center be $O$ and the vertices $A$, $B$, $C$ with $OA=3$, $OB=4$, $OC=5$. As in {{ref:ex-amc25}}, rotate about $A$ through $60^\circ$ so that $C$ goes to $B$; $O$ goes to $O'$ with $OO'=AO=3$ and $O'B=OC=5$. Triangle $OO'B$ has sides $3$, $4$, $5$, a right angle at $O$. So $\angle AOB=\angle AOO'\pm\angle O'OB=60^\circ\pm90^\circ$, the two signs for the two ways the right triangle can lie.
 
@@ -694,6 +715,9 @@ and $a+b+c+d=9+25+4+3=41$.`
     },
     "ch-hmmt22": {
       kind: "practice", slug: "2022-hmmt-february-geometry-5",
+      hints: [
+        String.raw`Rotate triangle $ABD$ about $A$ so that $B$ goes to $C$. What is the angle at $C$ between $CD$ and the image of $BD$?`
+      ],
       answer: "36104", prompt: "Enter 100a + b.",
       solution: String.raw`Rotate triangle $ABD$ about $A$ so that $B$ goes to $C$ (possible since $AB=AC$), and let $D'$ be the image of $D$. Then $CD'=BD$, $AD'=AD=19$, and $\angle ACD'=\angle ABD$. So
 $$\begin{aligned}\angle DCD'&=\angle ACD+\angle ACD'\\&=\angle ACD+\angle ABD=90^\circ.\end{aligned}$$
@@ -703,6 +727,10 @@ and $100a+b=36104$.`
     },
     "ch-aime07": {
       kind: "practice", slug: "2007-aime-ii-11",
+      hints: [
+        String.raw`Count the large tube's turning, which totals one revolution. How much of it happens while the tube rolls over the small one?`,
+        String.raw`While the large tube rolls around the small one, its center moves on an arc of radius $96$. Find the arc's angle.`
+      ],
       answer: "179", prompt: "Enter a + b + c.",
       solution: String.raw`Count the large tube's turning, which must total one revolution, $2\pi$.
 
@@ -714,11 +742,18 @@ So $x=80\pi+96\sqrt3$ and $a+b+c=80+96+3=179$. Note that counting only the arc o
     },
     "ch-hmmt11": {
       kind: "practice", slug: "2011-hmmt-february-algebra-and-geometry-16",
+      hints: [
+        String.raw`Reflect $C$ in the lines $AB$ and $AD$. How long is the shortest path, and what triangle do the two images make with $A$?`
+      ],
       answer: "2", prompt: "Enter the maximum.",
       solution: String.raw`Reflect $C$ in the line $AB$ to $C_1$ and in the line $AD$ to $C_2$. Then $CP+PQ+QC=C_1P+PQ+QC_2\ge C_1C_2$, with equality when $P$ and $Q$ are on segment $C_1C_2$, which crosses the two rays because $\angle BAD=30^\circ<90^\circ$ and $C$ lies inside the angle. So $m=C_1C_2$. Now $AC_1=AC_2=AC$ and $\angle C_1AC_2=2\angle BAD=60^\circ$ (two reflections double the angle), so triangle $AC_1C_2$ is equilateral and $m=AC$. The largest chord of the unit circle is a diameter, and $AC=2$ is possible (take $C$ opposite $A$; then $\angle BCD=150^\circ$). The maximum of $m$ is $2$.`
     },
     "ch-aime05": {
       kind: "practice", slug: "2005-aime-i-14",
+      hints: [
+        String.raw`Suppose $A$, $C$ are on one pair of opposite sides and $B$, $D$ on the other. In a square, two perpendicular segments, each joining a pair of opposite sides, have equal lengths.`,
+        String.raw`The point $E=D+(12,8)$ is on the same side line as $B$.`
+      ],
       answer: "936", prompt: "Enter the remainder.",
       solution: String.raw`Suppose $A$ and $C$ are on one pair of opposite sides and $B$, $D$ on the other. Rotating the square through $90^\circ$ about its center exchanges the two directions of its sides. A segment joining the two sides of one pair and a segment joining the other two sides, perpendicular to it, have equal lengths: each is the side length divided by the cosine of the same angle. So if $E$ is the point with $DE\perp AC$ and $DE=AC$, then $E$ is on the same side line as $B$.
 
@@ -726,6 +761,10 @@ $AC=(8,-12)$, rotated by $90^\circ$ gives $(12,8)$, so $E=D+(12,8)=(8,15)$. The 
     },
     "ch-aime26b": {
       kind: "practice", slug: "2026-aime-i-10",
+      hints: [
+        String.raw`A rotation turns every line by its angle. By how much must line $CA$ turn to become perpendicular to $BC$?`,
+        String.raw`All six vertices are on the circumcircle: split the hexagon into six triangles with apex at the center.`
+      ],
       answer: "156", prompt: "Enter the integer.",
       solution: String.raw`The circumradius of the $13$–$14$–$15$ triangle is $R=\frac{65}8$, its area is $84$, and $\cos A=\frac{33}{65}$, $\cos B=\frac5{13}$, $\cos C=\frac35$.
 

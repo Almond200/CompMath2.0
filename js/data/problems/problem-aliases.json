@@ -681,5 +681,16 @@
   "2018-pumac-division-b-algebra-7": "2018-pumac-division-a-algebra-5",
   "2015-pumac-division-b-number-theory-8": "2015-pumac-division-a-number-theory-7",
   "2015-pumac-division-b-geometry-8": "2015-pumac-division-a-geometry-6",
-  "2016-pumac-division-b-number-theory-8": "2016-pumac-division-a-number-theory-7"
+  "2016-pumac-division-b-number-theory-8": "2016-pumac-division-a-number-theory-7",
+  "2013-smt-general-6": "2013-smt-algebra-1",
+  "2013-smt-general-9": "2013-smt-algebra-2",
+  "2013-smt-general-21": "2013-smt-advanced-1",
+  "2014-smt-general-20": "2014-smt-algebra-4",
+  "2014-smt-general-10": "2014-smt-geometry-1",
+  "2014-smt-general-18": "2014-smt-geometry-3",
+  "2014-smt-general-25": "2014-smt-geometry-4",
+  "2014-smt-general-3": "2014-smt-advanced-1",
+  "2014-smt-general-17": "2014-smt-advanced-3",
+  "2014-smt-general-22": "2014-smt-advanced-4",
+  "2014-smt-general-24": "2014-smt-advanced-5"
 }
