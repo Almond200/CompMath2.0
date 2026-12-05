@@ -1,5 +1,2263 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2013-smt-algebra-3": {
+    "practiceCard": "coefficient-extraction",
+    "insight": "Every such quadratic is (x−17)(x−r) with r an integer from 0 to 34. Its coefficient sum is its value at x=1, which is 16r−16.",
+    "check": "There are 35 polynomials, and the average of 16r−16 over them is 16·17−16=256; 35·256=8960.",
+    "diagnostic": {
+      "question": "Which step in computing the sum needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Sum of coefficients",
+          "task": "Explain why the sum of the coefficients of a polynomial is its value at x=1.",
+          "card": "coefficient-extraction"
+        },
+        "starting": {
+          "label": "Describing Karl's polynomials",
+          "task": "Write every monic quadratic with root 17 as (x−17)(x−r)."
+        },
+        "recognition": {
+          "label": "The other root is an integer",
+          "task": "Use the x-coefficient −(17+r) to show r is an integer."
+        },
+        "carelessness": {
+          "label": "The range of r",
+          "task": "Turn 'the roots differ by at most 17' into 0≤r≤34, including both ends."
+        },
+        "timing": {
+          "label": "Adding polynomial by polynomial",
+          "task": "Sum the coefficient sums as one arithmetic series.",
+          "card": "arithmetic-series"
+        },
+        "connect": {
+          "label": "Including the double root",
+          "task": "Check whether r=17, a double root, should be counted."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Recompute the total as 35 times the average value 256."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-algebra-4": {
+    "practiceCard": "functional-substitution",
+    "insight": "The map x→8−x swaps 2 and 6. Substituting both values gives two equations in f(2) and f(6).",
+    "check": "f(2)=68/3 and f(6)=−28/3 give 68/3+2(−28/3)=4 and −28/3+2(68/3)=36.",
+    "diagnostic": {
+      "question": "Which step in finding f(2) needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Substituting a paired value",
+          "task": "Substitute x and 8−x to get a second equation with the same two unknowns.",
+          "card": "functional-substitution"
+        },
+        "starting": {
+          "label": "Choosing the substitutions",
+          "task": "Find the value whose partner under x→8−x is 2."
+        },
+        "recognition": {
+          "label": "Seeing the pairing",
+          "task": "Notice that replacing x by 8−x turns f(8−x) back into f(x)."
+        },
+        "carelessness": {
+          "label": "Solving the system",
+          "task": "Solve f(2)+2f(6)=4 and f(6)+2f(2)=36 carefully."
+        },
+        "timing": {
+          "label": "Finding f in general",
+          "task": "Only two values are needed; skip solving for f(x) at every x."
+        },
+        "connect": {
+          "label": "Squaring the right value",
+          "task": "Use x²=36 when x=6, not when x=2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Substitute your f(2) and f(6) back into both equations."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-algebra-5": {
+    "practiceCard": "tangency-condition",
+    "insight": "A line meets a parabola once when the combined quadratic has discriminant 0. That condition is itself a quadratic in b, so Vieta's formulas give b₁²+b₂².",
+    "check": "b=2±4√5: their squares are 84±16√5, which add to 168.",
+    "diagnostic": {
+      "question": "Which step in finding b₁²+b₂² needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Tangency and the discriminant",
+          "task": "Explain why one intersection point means the combined quadratic has a double root.",
+          "card": "tangency-condition"
+        },
+        "starting": {
+          "label": "Combining the equations",
+          "task": "Set the line equal to the parabola and collect terms in x."
+        },
+        "recognition": {
+          "label": "A quadratic in b",
+          "task": "Write the discriminant condition as a quadratic equation in b."
+        },
+        "carelessness": {
+          "label": "Signs in the discriminant",
+          "task": "Check that the constant term is 3+17=20, not 3−17."
+        },
+        "timing": {
+          "label": "Finding each b",
+          "task": "Use the sum and product of the b-values instead of computing each one.",
+          "card": "vietas-quadratic"
+        },
+        "connect": {
+          "label": "Sum of squares",
+          "task": "Write b₁²+b₂²=(b₁+b₂)²−2b₁b₂."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute b=2±4√5 and add their squares."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-geometry-1": {
+    "practiceCard": "thales-theorem",
+    "insight": "D is equidistant from A, B and C, so it is the center of a circle through all three, and AB is a diameter. The angle at C is therefore a right angle.",
+    "check": "AB=10, AC=7, BC=√51: 49+51=100.",
+    "diagnostic": {
+      "question": "Which step in finding BC needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Angles in a semicircle",
+          "task": "Explain why C sees the diameter AB at a right angle.",
+          "card": "thales-theorem"
+        },
+        "starting": {
+          "label": "Using the equal lengths",
+          "task": "Draw the circle centred at D through A, B and C."
+        },
+        "recognition": {
+          "label": "Seeing the right angle",
+          "task": "Use the isosceles triangles ACD and BCD to show ∠ACB=∠A+∠B."
+        },
+        "carelessness": {
+          "label": "The hypotenuse",
+          "task": "Use AB=AD+DB=10 as the hypotenuse."
+        },
+        "timing": {
+          "label": "Law of cosines",
+          "task": "Find the right angle first; then no cosine is needed."
+        },
+        "connect": {
+          "label": "Pythagorean theorem",
+          "task": "Compute √(10²−7²).",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that 7² plus your BC² equals 10²."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-geometry-2": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The diagonal is a diameter of length 8, so a²+b²=64. With ab=32, (a−b)²=0 and the rectangle is a square.",
+    "check": "Side 4√2: area 32, diagonal 4√2·√2=8.",
+    "diagnostic": {
+      "question": "Which step in finding the perimeter needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The diagonal of a rectangle",
+          "task": "Write the diagonal of an a-by-b rectangle and set it equal to the diameter.",
+          "card": "pythagorean-theorem"
+        },
+        "starting": {
+          "label": "Setting up the equations",
+          "task": "Write one equation from the area and one from the diagonal."
+        },
+        "recognition": {
+          "label": "Seeing the square",
+          "task": "Compute (a−b)² from a²+b² and ab."
+        },
+        "carelessness": {
+          "label": "Equality in AM-GM",
+          "task": "Explain why a²+b²=2ab forces a=b.",
+          "card": "am-gm"
+        },
+        "timing": {
+          "label": "Solving for a and b separately",
+          "task": "Find a+b directly: (a+b)²=64+64."
+        },
+        "connect": {
+          "label": "From side to perimeter",
+          "task": "Multiply the side 4√2 by four."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your rectangle has area 32 and diagonal 8."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-geometry-4": {
+    "practiceCard": "midsegment-theorem",
+    "insight": "Each side of the section is a midsegment of a face, parallel to BC or to AD and half as long. Opposite edges of a regular tetrahedron are perpendicular, so the section is a square of side 1/2.",
+    "check": "A square with side 1/2 has area 1/4; its diagonals MO and NP both join midpoints of opposite edges, length √2/2.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Midsegments in the faces",
+          "task": "Show that the segment joining the midpoints of AB and AC is parallel to BC and half as long.",
+          "card": "midsegment-theorem"
+        },
+        "starting": {
+          "label": "Finding the fourth vertex",
+          "task": "Find where the plane meets the edge BD."
+        },
+        "recognition": {
+          "label": "Seeing the shape",
+          "task": "Show the section is a parallelogram with sides parallel to BC and AD."
+        },
+        "carelessness": {
+          "label": "Opposite edges are perpendicular",
+          "task": "Explain why BC is perpendicular to AD in a regular tetrahedron.",
+          "card": "regular-tetrahedron"
+        },
+        "timing": {
+          "label": "Coordinates in space",
+          "task": "Use midsegments and one symmetry fact instead of computing a 3D cross-section."
+        },
+        "connect": {
+          "label": "Rhombus or square",
+          "task": "Check the angle of the rhombus before using side² as the area."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Place the tetrahedron at alternate vertices of a cube and compute the section there."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-advanced-2": {
+    "practiceCard": "mean-median-mode",
+    "insight": "The median depends on where x sits among 24, 27, 55, 64. The median condition forces x<55, which bounds the prime mean between 34 and 45.",
+    "check": "x=15: mean 37, median 27. x=45: mean 43, median 45. Both work; x=35 has median 35.",
+    "diagnostic": {
+      "question": "Which step in finding the values of x needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Median of a list",
+          "task": "Find the median of 24, 27, 55, 64, x when x is small, middle-sized or large.",
+          "card": "mean-median-mode"
+        },
+        "starting": {
+          "label": "Using the median condition first",
+          "task": "Decide which values of x keep the median a multiple of 3."
+        },
+        "recognition": {
+          "label": "Bounding the mean",
+          "task": "Use x<55 to find the possible primes (170+x)/5."
+        },
+        "carelessness": {
+          "label": "Checking each candidate",
+          "task": "Test the median for each of x=15, 35 and 45.",
+          "card": "casework-method"
+        },
+        "timing": {
+          "label": "Trying many x",
+          "task": "Bound x first so only three primes remain."
+        },
+        "connect": {
+          "label": "Integer mean",
+          "task": "Note that (170+x)/5 must be an integer, so x is a multiple of 5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the mean and the median for each value of x you found."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-advanced-3": {
+    "practiceCard": "geometric-probability",
+    "insight": "Plot the two random times as a point in a 2-by-2 square. Sleeping 6 to 7 hours is a diagonal band in that square.",
+    "check": "The band is the half of the square below the diagonal minus a corner triangle of area 1/2: 2−1/2=3/2, and (3/2)/4=3/8.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Probability as area",
+          "task": "Represent the two independent uniform times as a point in a square and the event as a region.",
+          "card": "geometric-probability"
+        },
+        "starting": {
+          "label": "Setting up the variables",
+          "task": "Measure the two times from 4 AM and 11 AM so both run from 0 to 2."
+        },
+        "recognition": {
+          "label": "Writing the condition",
+          "task": "Write the sleep length in terms of the two variables and the 7-hour gap."
+        },
+        "carelessness": {
+          "label": "Area of the band",
+          "task": "Compute the band's area as a triangle minus a smaller triangle."
+        },
+        "timing": {
+          "label": "Averaging over cases",
+          "task": "Use the square picture instead of conditioning on the bedtime."
+        },
+        "connect": {
+          "label": "Which side of the line",
+          "task": "Check whether 6 to 7 hours means b−a between −1 and 0 or between 0 and 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Sketch the square and shade the band before computing its area."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-advanced-4": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Fixing the first digit leaves 6!=720 orderings, fixing two leaves 5!=120, and so on. Divide the position by these block sizes to read off each digit.",
+    "check": "Before 3657214 come 2·720+4·120+3·24+3·6+1·2=2012 numbers, so it is the 2013th.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Counting arrangements",
+          "task": "Count the permutations that start with a given digit, and with two given digits.",
+          "card": "permutations-combinations"
+        },
+        "starting": {
+          "label": "Organizing by blocks",
+          "task": "Group the sorted list into blocks by the first digit, then by the second."
+        },
+        "recognition": {
+          "label": "Off-by-one positions",
+          "task": "Decide whether to work with 2013 or with the 2012 numbers that come before it."
+        },
+        "carelessness": {
+          "label": "Remaining digits",
+          "task": "After each step, list the digits not yet used in increasing order.",
+          "card": "organized-listing"
+        },
+        "timing": {
+          "label": "Listing permutations",
+          "task": "Skip whole blocks of 720, 120, 24, … instead of listing."
+        },
+        "connect": {
+          "label": "Reading the remainder",
+          "task": "Turn each quotient into a position among the unused digits."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count how many permutations come before your answer and check it is 2012."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-general-1": {
+    "practiceCard": "setting-up-proportions",
+    "insight": "The pigeons are the fraction 1−2/3−1/8=5/24 of all birds. Five birds make 5/24, so there are 24 birds.",
+    "check": "16 robins, 3 penguins and 5 pigeons make 24 birds.",
+    "diagnostic": {
+      "question": "Which step in finding the number of robins needs practice?",
+      "choices": {
+        "concept": {
+          "label": "From a part to the whole",
+          "task": "If 5 birds are 5/24 of the total, set up the proportion for the total.",
+          "card": "setting-up-proportions"
+        },
+        "starting": {
+          "label": "Finding the pigeons' fraction",
+          "task": "Subtract the robins' and penguins' fractions from 1."
+        },
+        "recognition": {
+          "label": "Adding fractions",
+          "task": "Add 2/3 and 1/8 over the common denominator 24."
+        },
+        "carelessness": {
+          "label": "Answering the question",
+          "task": "Take 2/3 of the total, not the total itself."
+        },
+        "timing": {
+          "label": "Guessing totals",
+          "task": "Use the pigeons' fraction rather than testing totals."
+        },
+        "connect": {
+          "label": "Checking the total",
+          "task": "Check that the three counts add to the total."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your robins, penguins and pigeons add up to the total."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-general-2": {
+    "practiceCard": "setting-up-proportions",
+    "insight": "Divide each supply by the amount one pizza needs. The smallest quotient is the limit; the four toppings form one 35-pound pool.",
+    "check": "80 pizzas need exactly 20 lb of cheese, and less than the supply of everything else.",
+    "diagnostic": {
+      "question": "Which step in finding the number of pizzas needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Amount per item",
+          "task": "Find how many pizzas a supply allows by dividing it by the amount per pizza.",
+          "card": "setting-up-proportions"
+        },
+        "starting": {
+          "label": "Finding the limit",
+          "task": "Compute a limit for every ingredient and take the smallest."
+        },
+        "recognition": {
+          "label": "Pooling the toppings",
+          "task": "Notice that any topping can be used, so add the four topping supplies."
+        },
+        "carelessness": {
+          "label": "Dividing by fractions",
+          "task": "Compute 20÷(1/4)=80 and 20÷(1/6)=120."
+        },
+        "timing": {
+          "label": "Checking one ingredient at a time",
+          "task": "List all four limits at once and compare."
+        },
+        "connect": {
+          "label": "Reading the recipe",
+          "task": "Check which amount goes with cheese, sauce and toppings."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your number of pizzas uses no more than each supply."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-general-3": {
+    "practiceCard": "permutations-combinations",
+    "insight": "The hand must come from the 4 queens and 4 jacks, so count 5-card subsets of those 8 cards.",
+    "check": "C(8,5)=C(8,3)=8·7·6/6=56.",
+    "diagnostic": {
+      "question": "Which step in counting the hands needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Choosing a subset",
+          "task": "Count the 5-card subsets of an 8-card set.",
+          "card": "permutations-combinations"
+        },
+        "starting": {
+          "label": "Restricting the deck",
+          "task": "Count the cards that a liked hand may contain."
+        },
+        "recognition": {
+          "label": "Ignoring the split",
+          "task": "Notice that you need not split by the number of queens."
+        },
+        "carelessness": {
+          "label": "Computing C(8,5)",
+          "task": "Use C(8,5)=C(8,3)."
+        },
+        "timing": {
+          "label": "Casework on queens",
+          "task": "One binomial coefficient replaces the casework on the number of queens."
+        },
+        "connect": {
+          "label": "Order of cards",
+          "task": "Count hands, not ordered deals."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Recount by cases on the number of queens and compare."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-general-4": {
+    "practiceCard": "lcm-common-multiples",
+    "insight": "Being divisible by 2, 3, 5 and 7 means being divisible by 2·3·5·7=210.",
+    "check": "9030/210=43, and 42·210=8820<9000.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Common multiples",
+          "task": "Explain why a number divisible by 2, 3, 5 and 7 is divisible by 210.",
+          "card": "lcm-common-multiples"
+        },
+        "starting": {
+          "label": "Listing the first primes",
+          "task": "List the first four primes."
+        },
+        "recognition": {
+          "label": "Combining the conditions",
+          "task": "Replace the four conditions by one."
+        },
+        "carelessness": {
+          "label": "Dividing 9000 by 210",
+          "task": "Find the quotient 42.86 and round up."
+        },
+        "timing": {
+          "label": "Testing numbers above 9000",
+          "task": "Divide once instead of testing 9001, 9002, …"
+        },
+        "connect": {
+          "label": "Strictly over 9000",
+          "task": "Check that your multiple is greater than 9000."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Divide your answer by 2, 3, 5 and 7."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-general-7": {
+    "practiceCard": "unfold-the-surface",
+    "insight": "Unfold the two faces the ant crosses into a 1-by-2 rectangle; its shortest path is that rectangle's diagonal, √5.",
+    "check": "√5≈2.236 and √3≈1.732, so the difference is about 0.504.",
+    "diagnostic": {
+      "question": "Which step in comparing the paths needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Unfolding a surface",
+          "task": "Unfold two adjacent faces of a cube into a plane and draw the straight path.",
+          "card": "unfold-the-surface"
+        },
+        "starting": {
+          "label": "Starting the ant's path",
+          "task": "Decide which faces the shortest surface path crosses."
+        },
+        "recognition": {
+          "label": "Seeing the rectangle",
+          "task": "Show that two adjacent faces unfold into a 1-by-2 rectangle."
+        },
+        "carelessness": {
+          "label": "Space diagonal",
+          "task": "Compute the cube's space diagonal √(1+1+1).",
+          "card": "space-diagonal"
+        },
+        "timing": {
+          "label": "Paths along edges",
+          "task": "Compare with the straight path on the unfolded faces, not an edge route."
+        },
+        "connect": {
+          "label": "Subtracting in the right order",
+          "task": "Subtract the fly's length from the ant's."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that √5 is shorter than any path along edges, which has length 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-general-8": {
+    "practiceCard": "exponent-laws",
+    "insight": "After k years there are 2ᵏ pairs. A mismatched pair takes any left shoe and a right shoe from one of the other 2ᵏ−1 pairs.",
+    "check": "2017: 16·15=240; 2018: 32·31=992.",
+    "diagnostic": {
+      "question": "Which step in finding the year needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Repeated doubling",
+          "task": "Write the number of pairs in year 2013+k as a power of 2.",
+          "card": "exponent-laws"
+        },
+        "starting": {
+          "label": "Counting mismatched pairs",
+          "task": "Count the ways to choose a left shoe and a right shoe from different pairs.",
+          "card": "permutations-combinations"
+        },
+        "recognition": {
+          "label": "Ordered versus unordered",
+          "task": "Explain why a left–right choice is already ordered, so there is no division by 2."
+        },
+        "carelessness": {
+          "label": "Counting years",
+          "task": "Check which year has 2⁵ pairs when 2013 has 2⁰."
+        },
+        "timing": {
+          "label": "Year-by-year listing",
+          "task": "Solve n(n−1)≥500 for n first."
+        },
+        "connect": {
+          "label": "Reading 'at least'",
+          "task": "Check that 992 meets 'at least 500' and 240 does not."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List the pairs and mismatched counts for 2016 to 2018."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-general-10": {
+    "practiceCard": "cycle-hunting",
+    "insight": "Modulo 7 the sequence is 1, 1, 1, 5, 2, 4 and then repeats, because three consecutive 1s come back and each term depends only on the three before it.",
+    "check": "a₃=1+3+1=5, a₄=5+3+1=9≡2, a₅=2+15+1=18≡4, a₆=4+6+5=15≡1.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding a period",
+          "task": "Compute terms until the starting block of three repeats, then use the period.",
+          "card": "cycle-hunting"
+        },
+        "starting": {
+          "label": "Working modulo 7",
+          "task": "Reduce every term modulo 7 as you compute it.",
+          "card": "modular-basics"
+        },
+        "recognition": {
+          "label": "Why the sequence repeats",
+          "task": "Explain why a repeated block of three terms forces the sequence to repeat."
+        },
+        "carelessness": {
+          "label": "Using the period",
+          "task": "Reduce 2013 modulo 6 and match it to the right term."
+        },
+        "timing": {
+          "label": "Computing actual terms",
+          "task": "Reduce mod 7 at each step instead of computing large terms."
+        },
+        "connect": {
+          "label": "Indexing from 0",
+          "task": "Count the terms from a₀ when matching 2013≡3 to a₃."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the first twelve terms modulo 7 and check the period."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-general-11": {
+    "practiceCard": "cone-formulas",
+    "insight": "Only the cone's lateral surface and the hemisphere's curved surface are exposed. The slant height is √(1²+(2√2)²)=3.",
+    "check": "3π+2π=5π; the flat circle where they meet is not on the outside.",
+    "diagnostic": {
+      "question": "Which step in finding the surface area needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Lateral area of a cone",
+          "task": "Compute πrℓ with the slant height ℓ.",
+          "card": "cone-formulas"
+        },
+        "starting": {
+          "label": "Which surfaces are exposed",
+          "task": "Decide which surfaces of the cone and hemisphere are on the outside."
+        },
+        "recognition": {
+          "label": "The slant height",
+          "task": "Find ℓ from the radius 1 and height 2√2."
+        },
+        "carelessness": {
+          "label": "Hemisphere area",
+          "task": "Use 2πr² for the curved part of a hemisphere.",
+          "card": "sphere-formulas"
+        },
+        "timing": {
+          "label": "Volume formulas",
+          "task": "This asks for surface area; use the area formulas only."
+        },
+        "connect": {
+          "label": "Diameter versus radius",
+          "task": "Halve the diameter 2 before using the formulas."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Add the two exposed areas and check that the joining circle is not counted."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-general-12": {
+    "practiceCard": "quadratic-formula",
+    "insight": "A quadratic has a real solution when the discriminant b²−4ac is at least 0.",
+    "check": "At c=25/4, x²+5x+25/4=(x+5/2)².",
+    "diagnostic": {
+      "question": "Which step in finding c needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The discriminant",
+          "task": "Write the discriminant of x²+5x+c and say when the roots are real.",
+          "card": "quadratic-formula"
+        },
+        "starting": {
+          "label": "Setting up the condition",
+          "task": "Turn 'at least one real solution' into an inequality."
+        },
+        "recognition": {
+          "label": "The boundary case",
+          "task": "Check that a double root counts as a real solution."
+        },
+        "carelessness": {
+          "label": "Solving the inequality",
+          "task": "Solve 25−4c≥0 for c."
+        },
+        "timing": {
+          "label": "Trying values of c",
+          "task": "Solve the inequality instead of testing values."
+        },
+        "connect": {
+          "label": "Greatest versus least",
+          "task": "Check which end of c≤25/4 the question asks for."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Factor the quadratic at your value of c."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-general-14": {
+    "practiceCard": "distance-midpoint",
+    "insight": "Both run the same distance, 17√5, along the line. The delay is Rob's travel time minus Peter's.",
+    "check": "17√5/2−17√5/3=17√5/6≈6.34 seconds.",
+    "diagnostic": {
+      "question": "Which step in finding t needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The distance formula",
+          "task": "Compute the distance from (0,5) to (17,39).",
+          "card": "distance-midpoint"
+        },
+        "starting": {
+          "label": "Setting up the times",
+          "task": "Write each runner's travel time as distance divided by speed."
+        },
+        "recognition": {
+          "label": "Seeing the common distance",
+          "task": "Explain why both runners cover the same distance."
+        },
+        "carelessness": {
+          "label": "Simplifying the radical",
+          "task": "Simplify √(17²+34²)=17√5."
+        },
+        "timing": {
+          "label": "Using relative speed",
+          "task": "Compare total travel times; no relative speed is needed."
+        },
+        "connect": {
+          "label": "Which time is longer",
+          "task": "Subtract Peter's time from Rob's, since Peter starts later."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that both runners arrive at (17,39) at the same moment."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-general-15": {
+    "practiceCard": "regular-hexagon-area",
+    "insight": "Tile the hexagon with 24 small equilateral triangles of side half the hexagon's side. Triangle PQR covers exactly 9 of them.",
+    "check": "With hexagon side 1, PQR is equilateral with side 3/2 and area 9√3/16; the hexagon has area 3√3/2, and the ratio is 3/8.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Area of a regular hexagon",
+          "task": "Split a regular hexagon into six equilateral triangles.",
+          "card": "regular-hexagon-area"
+        },
+        "starting": {
+          "label": "Choosing a method",
+          "task": "Decide between a triangle grid and computing both areas with coordinates."
+        },
+        "recognition": {
+          "label": "Seeing the grid",
+          "task": "Divide each of the six triangles into four by joining midpoints."
+        },
+        "carelessness": {
+          "label": "Side of triangle PQR",
+          "task": "Show PQR is equilateral with side 3/2 times the hexagon's side.",
+          "card": "equilateral-triangle-facts"
+        },
+        "timing": {
+          "label": "Coordinates for every point",
+          "task": "Count small triangles instead of computing coordinates."
+        },
+        "connect": {
+          "label": "Counting the small triangles",
+          "task": "Count the triangles inside PQR: 6 around the center and 3 more."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute both areas with side length 2 and divide."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-general-16": {
+    "practiceCard": "counting-blocks",
+    "insight": "Treat each pair that must stand together as one block. Arrange the six units, then order the people inside each block.",
+    "check": "6!·2·2=2880.",
+    "diagnostic": {
+      "question": "Which step in counting the arrangements needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Gluing into blocks",
+          "task": "Replace each adjacent pair by one block and count the units.",
+          "card": "counting-blocks"
+        },
+        "starting": {
+          "label": "Starting the count",
+          "task": "Decide how to handle 'must stand next to each other'."
+        },
+        "recognition": {
+          "label": "Counting the units",
+          "task": "Count six units: two blocks and four people."
+        },
+        "carelessness": {
+          "label": "Orders inside the blocks",
+          "task": "Multiply by 2 for each block's two internal orders."
+        },
+        "timing": {
+          "label": "Casework on positions",
+          "task": "Use blocks instead of placing the pairs position by position."
+        },
+        "connect": {
+          "label": "Arranging the units",
+          "task": "Arrange the six units in 6! ways.",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the method on four people with one required pair: 3!·2=12."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-general-17": {
+    "practiceCard": "circular-segment",
+    "insight": "The hypotenuse is a diameter, and the legs cut off two equal segments, each a 90° sector minus a right triangle.",
+    "check": "Two segments: 2(25π/4−25/2)=25π/2−25≈14.27.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Area of a circular segment",
+          "task": "Compute a 90° sector minus the triangle on its chord, for radius 5.",
+          "card": "circular-segment"
+        },
+        "starting": {
+          "label": "Identifying the regions",
+          "task": "Sketch the circle and the triangle and name the four regions."
+        },
+        "recognition": {
+          "label": "The hypotenuse is a diameter",
+          "task": "Explain why the right angle's opposite side is a diameter.",
+          "card": "thales-theorem"
+        },
+        "carelessness": {
+          "label": "Sector minus triangle",
+          "task": "Subtract the triangle with legs 5 and 5, area 25/2, from each quarter circle."
+        },
+        "timing": {
+          "label": "Coordinates or integration",
+          "task": "Use the sector-minus-triangle formula for each segment."
+        },
+        "connect": {
+          "label": "Choosing the smallest regions",
+          "task": "Compare the four region areas before adding."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that all four region areas add to 25π."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-general-18": {
+    "practiceCard": "casework-method",
+    "insight": "Compare the cost of each additional tree: apples cost 1, 3, 5, 7, …; apricots 5 each; plums 1, 7, 19, …. Take the ten cheapest increments.",
+    "check": "3 apple, 6 apricot and 1 plum: 9+30+1=40; 2 apple, 7 apricot and 1 plum also gives 40.",
+    "diagnostic": {
+      "question": "Which step in finding the least space needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Organizing the cases",
+          "task": "Fix the number of plum trees, then choose apple and apricot counts.",
+          "card": "casework-method"
+        },
+        "starting": {
+          "label": "Extra cost of one more tree",
+          "task": "Compute n²−(n−1)² and n³−(n−1)³ for small n."
+        },
+        "recognition": {
+          "label": "Seeing the greedy choice",
+          "task": "Explain why the ten smallest extra costs give the minimum."
+        },
+        "carelessness": {
+          "label": "Adding the costs",
+          "task": "Recompute n² + 5m + k³ for your counts."
+        },
+        "timing": {
+          "label": "Checking every split",
+          "task": "Compare extra costs instead of trying all 66 splits."
+        },
+        "connect": {
+          "label": "Ties at cost 5",
+          "task": "Notice that the third apple tree and an apricot tree both cost 5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the space for your counts and for one tree moved to another type."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-general-19": {
+    "practiceCard": "trig-area",
+    "insight": "With sides 2 and 3 the area is 3 sin θ, which equals 3 only when θ=90°.",
+    "check": "A right triangle with legs 2 and 3 has area 3 and hypotenuse √13.",
+    "diagnostic": {
+      "question": "Which step in finding the third side needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Area from two sides",
+          "task": "Write the area as ½ab sin θ.",
+          "card": "trig-area"
+        },
+        "starting": {
+          "label": "Using the area",
+          "task": "Set the area formula equal to 3."
+        },
+        "recognition": {
+          "label": "Seeing the right angle",
+          "task": "Explain why sin θ=1 forces a right angle."
+        },
+        "carelessness": {
+          "label": "The hypotenuse",
+          "task": "Compute √(2²+3²).",
+          "card": "pythagorean-theorem"
+        },
+        "timing": {
+          "label": "Heron's formula",
+          "task": "The sine formula is much shorter than solving Heron's formula for the third side."
+        },
+        "connect": {
+          "label": "Which side is unknown",
+          "task": "Check that 2 and 3 are the sides around the angle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the area of your triangle with Heron's formula."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-general-20": {
+    "practiceCard": "expected-value",
+    "insight": "The score is constant on each ring between radii k−1 and k. Those rings have areas π, 3π, 5π, 7π, 9π and scores 5, 4, 3, 2, 1.",
+    "check": "5·1+4·3+3·5+2·7+1·9=55, and 55/25=11/5.",
+    "diagnostic": {
+      "question": "Which step in finding the expected score needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Expected value as a weighted average",
+          "task": "Multiply each score by its probability and add.",
+          "card": "expected-value"
+        },
+        "starting": {
+          "label": "Splitting the target",
+          "task": "Find the distances x where ⌈5−x⌉ changes value."
+        },
+        "recognition": {
+          "label": "Ring probabilities",
+          "task": "Compute each ring's area as a fraction of the whole target.",
+          "card": "geometric-probability"
+        },
+        "carelessness": {
+          "label": "The ceiling function",
+          "task": "Check the score on the ring 0<x≤1 is 5, not 4."
+        },
+        "timing": {
+          "label": "Integrating over x",
+          "task": "Use the five rings instead of integrating the score."
+        },
+        "connect": {
+          "label": "Radius versus diameter",
+          "task": "Use the radius 5, not the diameter 10."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that the ring probabilities add to 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-general-23": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "Build up from a+b=7 and ab=17: first a²+b², then a⁴+b⁴=(a²+b²)²−2(ab)².",
+    "check": "a²+b²=15 and a⁴+b⁴=225−578=−353; a negative value is possible because the roots are not real.",
+    "diagnostic": {
+      "question": "Which step in computing a⁴+b⁴ needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Sum and product of roots",
+          "task": "Read a+b and ab from x²−7x+17.",
+          "card": "vietas-quadratic"
+        },
+        "starting": {
+          "label": "Building power sums",
+          "task": "Express a²+b² in terms of a+b and ab."
+        },
+        "recognition": {
+          "label": "The second squaring",
+          "task": "Express a⁴+b⁴ in terms of a²+b² and ab."
+        },
+        "carelessness": {
+          "label": "Arithmetic",
+          "task": "Compute 15² and 2·17²."
+        },
+        "timing": {
+          "label": "Using the quadratic formula",
+          "task": "Avoid the complex roots; work with a+b and ab only."
+        },
+        "connect": {
+          "label": "Newton's sums",
+          "task": "Use p_k=7p_{k−1}−17p_{k−2} to reach p₄.",
+          "card": "newtons-sums"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Recompute with Newton's sums: p₁=7, p₂=15, p₃=−14, p₄=−353."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-general-24": {
+    "practiceCard": "euler-distance-theorem",
+    "insight": "In any triangle OI²=R²−2Rr. For a right triangle, R is half the hypotenuse and r=(a+b−c)/2.",
+    "check": "R=1 and r≈0.366, so 1−2·0.366≈0.268=2−√3.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Euler's distance formula",
+          "task": "Use OI²=R²−2Rr.",
+          "card": "euler-distance-theorem"
+        },
+        "starting": {
+          "label": "The side lengths",
+          "task": "Find the legs of a 30-60-90 triangle with hypotenuse 2."
+        },
+        "recognition": {
+          "label": "Inradius of a right triangle",
+          "task": "Compute r=(a+b−c)/2.",
+          "card": "right-triangle-inradius"
+        },
+        "carelessness": {
+          "label": "Circumradius",
+          "task": "Use that the circumcenter of a right triangle is the midpoint of its hypotenuse."
+        },
+        "timing": {
+          "label": "Coordinates",
+          "task": "Euler's formula avoids placing both centers."
+        },
+        "connect": {
+          "label": "Square versus distance",
+          "task": "Give the square of the distance, as asked."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Place the triangle in coordinates and compute |OI|² directly."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-smt-algebra-1": {
+    "practiceCard": "work-rates",
+    "insight": "The first half takes the pair 10 hours. Alice then needs 20 hours for the second half alone, so her rate is half the pair's rate, and Bob's rate is the other half.",
+    "check": "With both rates 1/40, the pair paints 1/20 of the house per hour, so 20 hours for the whole house.",
+    "diagnostic": {
+      "question": "Which step in finding Bob's time needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Combining work rates",
+          "task": "Write each painter's rate in houses per hour and add the rates for joint work.",
+          "card": "work-rates"
+        },
+        "starting": {
+          "label": "Setting up the second plan",
+          "task": "Split the 30 hours into the time the pair works and the time Alice works alone."
+        },
+        "recognition": {
+          "label": "Seeing the halves",
+          "task": "Note that the pair reaches the halfway point after 10 hours in both plans."
+        },
+        "carelessness": {
+          "label": "Rate versus time",
+          "task": "Invert Bob's rate 1/40 to get his time, not the other way round."
+        },
+        "timing": {
+          "label": "Solving two equations",
+          "task": "Use halves of the house directly instead of solving a system in a and b."
+        },
+        "connect": {
+          "label": "Subtracting Alice's share",
+          "task": "Find Alice's share of the first half, then subtract it to find Bob's."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that rates 1/40 and 1/40 give 20 hours together and 30 hours when Bob stops halfway."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-smt-algebra-2": {
+    "practiceCard": "binomial-theorem",
+    "insight": "The coefficients 1, 6, 15, 20, 15, 6 are a row of Pascal's triangle. The sum is (9+1)⁶ without its constant term 1.",
+    "check": "(9+1)⁶=1,000,000, and removing the term 1 leaves 999,999.",
+    "diagnostic": {
+      "question": "Which step in evaluating the sum needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The binomial theorem",
+          "task": "Expand (x+1)⁶ and compare its coefficients with those in the sum.",
+          "card": "binomial-theorem"
+        },
+        "starting": {
+          "label": "Spotting a pattern",
+          "task": "Write the coefficients 1, 6, 15, 20, 15, 6 in a row and look for where they come from."
+        },
+        "recognition": {
+          "label": "Recognizing Pascal's triangle",
+          "task": "Compare the coefficients with row 6 of Pascal's triangle."
+        },
+        "carelessness": {
+          "label": "The missing term",
+          "task": "Find which term of (9+1)⁶ is absent from the sum."
+        },
+        "timing": {
+          "label": "Computing powers of 9",
+          "task": "Use the binomial theorem instead of computing 9⁶, 9⁵ and so on."
+        },
+        "connect": {
+          "label": "Matching powers and coefficients",
+          "task": "Check that the coefficient 6 goes with 9⁵ and with 9¹."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Add the six terms directly and compare with 10⁶−1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-smt-algebra-3": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "Regroup the expression as (x₃+x₄)−(x₁+x₂). Each bracket is the sum of the roots of one quadratic.",
+    "check": "The sums of the roots are 1 and 2, so the answer is 2−1=1.",
+    "diagnostic": {
+      "question": "Which step in evaluating the expression needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Sum of the roots",
+          "task": "Write the sum of the roots of x²+bx+c in terms of b.",
+          "card": "vietas-quadratic"
+        },
+        "starting": {
+          "label": "Regrouping the terms",
+          "task": "Rearrange (x₄−x₂)+(x₃−x₁) so that roots of the same quadratic are together."
+        },
+        "recognition": {
+          "label": "Ignoring the ordering",
+          "task": "Explain why the conditions x₁<x₂ and x₃<x₄ do not affect the answer."
+        },
+        "carelessness": {
+          "label": "Signs in Vieta's formulas",
+          "task": "Check that x²−x−2014 has root sum +1, not −1."
+        },
+        "timing": {
+          "label": "Using the quadratic formula",
+          "task": "Avoid computing √8057 and √2015; Vieta's formulas give the sums."
+        },
+        "connect": {
+          "label": "Pairing differences",
+          "task": "Rewrite the sum of two differences as a difference of two sums."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Approximate the four roots and check that the expression is close to 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-smt-geometry-2": {
+    "practiceCard": "equal-chords-arcs",
+    "insight": "B is the midpoint of arc AC, so BC=AB=5. The circle is the circumcircle of a triangle with sides 5, 5 and 7.",
+    "check": "R=25/√51≈3.50 exceeds half of 7, as it must for a chord of length 7.",
+    "diagnostic": {
+      "question": "Which step in finding the circle's area needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Equal arcs and equal chords",
+          "task": "Explain why equal arcs of one circle have equal chords.",
+          "card": "equal-chords-arcs"
+        },
+        "starting": {
+          "label": "Placing B",
+          "task": "Decide where B lies relative to arc AC when arc AC is twice arc AB."
+        },
+        "recognition": {
+          "label": "Finding the third side",
+          "task": "Use the arc condition to find BC before doing any computation."
+        },
+        "carelessness": {
+          "label": "The circumradius formula",
+          "task": "Compute R=abc/(4K) for the triangle with sides 5, 5 and 7.",
+          "card": "circumradius-area"
+        },
+        "timing": {
+          "label": "Working with central angles",
+          "task": "Replace the angle equations by the isosceles triangle with sides 5, 5, 7."
+        },
+        "connect": {
+          "label": "The height of the triangle",
+          "task": "Find the height of the 5-5-7 triangle with the Pythagorean theorem.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that a chord of length 7 fits in your circle and that the 5-5-7 triangle's vertices lie on it."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-smt-advanced-2": {
+    "practiceCard": "primes-6k",
+    "insight": "A prime above 3 is 6k±1, so p²−1=12k(3k±1), and k(3k±1) is even. The case p=5 gives exactly 24.",
+    "check": "p=5, 7 and 11 give 24, 48 and 120, whose greatest common divisor is 24.",
+    "diagnostic": {
+      "question": "Which step in finding the divisor needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Primes of the form 6k±1",
+          "task": "Explain why every prime greater than 3 is one more or one less than a multiple of 6.",
+          "card": "primes-6k"
+        },
+        "starting": {
+          "label": "Using a small case",
+          "task": "Compute p²−1 for p=5 to bound the answer."
+        },
+        "recognition": {
+          "label": "Factoring p²−1",
+          "task": "Write p²−1=(p−1)(p+1) and look at three consecutive integers p−1, p, p+1."
+        },
+        "carelessness": {
+          "label": "Counting the factors of 2",
+          "task": "Show that one of p−1 and p+1 is divisible by 4."
+        },
+        "timing": {
+          "label": "Testing many primes",
+          "task": "Prove divisibility by 24 once instead of testing primes one by one."
+        },
+        "connect": {
+          "label": "Squares modulo 8 and 3",
+          "task": "Use that odd squares are 1 mod 8 and squares of non-multiples of 3 are 1 mod 3.",
+          "card": "squares-mod-small"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check p=5 and p=7 and take the greatest common divisor."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-smt-general-1": {
+    "practiceCard": "quadratic-formula",
+    "insight": "Six more than five times x is 5x+6, so x²=5x+6. Factor the quadratic and keep the positive root.",
+    "check": "6²=36 and 5·6+6=36.",
+    "diagnostic": {
+      "question": "Which step in finding the integer needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Solving a quadratic",
+          "task": "Solve x²−5x−6=0 by factoring or with the quadratic formula.",
+          "card": "quadratic-formula"
+        },
+        "starting": {
+          "label": "Translating the sentence",
+          "task": "Write 'six more than five times itself' as an expression in x."
+        },
+        "recognition": {
+          "label": "Choosing the root",
+          "task": "Discard the negative root because the integer is positive."
+        },
+        "carelessness": {
+          "label": "Factoring signs",
+          "task": "Check which factorization of −6 gives the middle coefficient −5."
+        },
+        "timing": {
+          "label": "Guessing and checking",
+          "task": "Write the equation first; guessing works here but does not scale."
+        },
+        "connect": {
+          "label": "Reading 'more than'",
+          "task": "Check whether the equation is x²=5x+6 or 5x=x²+6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Substitute your integer into both sides of x²=5x+6."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-smt-general-2": {
+    "practiceCard": "break-even-plans",
+    "insight": "Write both times for n floors in seconds: 20n for the stairs and 180+3n for the elevator. The elevator wins once 17n exceeds 180.",
+    "check": "At 11 floors the elevator takes 213 s and the stairs 220 s; at 10 floors the stairs win, 200 s to 210 s.",
+    "diagnostic": {
+      "question": "Which step in comparing the two plans needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Comparing two linear plans",
+          "task": "Write each plan's time as a linear function of n and find where they cross.",
+          "card": "break-even-plans"
+        },
+        "starting": {
+          "label": "Setting up the times",
+          "task": "Write the time for each option in seconds for n floors."
+        },
+        "recognition": {
+          "label": "Converting units",
+          "task": "Convert the 3-minute wait to 180 seconds before comparing."
+        },
+        "carelessness": {
+          "label": "Rounding the crossing point",
+          "task": "Decide whether 180/17≈10.6 rounds up or down for a strict inequality."
+        },
+        "timing": {
+          "label": "Testing floor counts",
+          "task": "Solve the inequality once instead of testing each number of floors."
+        },
+        "connect": {
+          "label": "Strict versus non-strict",
+          "task": "Check whether the elevator must be strictly faster."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute both times at your answer and at one floor fewer."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-smt-general-4": {
+    "practiceCard": "clock-angle",
+    "insight": "The minute hand is at 240°. The hour hand is at 90° plus 0.5° for each of the 40 minutes, so at 110°.",
+    "check": "|30·3−5.5·40|=|90−220|=130, which is under 180, so it is the smaller angle.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Positions of the hands",
+          "task": "Find each hand's angle from 12 at h hours and m minutes.",
+          "card": "clock-angle"
+        },
+        "starting": {
+          "label": "Starting the computation",
+          "task": "Measure both hands' positions from 12 o'clock in degrees."
+        },
+        "recognition": {
+          "label": "The hour hand moves",
+          "task": "Account for the hour hand's movement during the 40 minutes."
+        },
+        "carelessness": {
+          "label": "Degrees per minute",
+          "task": "Use 6° per minute for the minute hand and 0.5° per minute for the hour hand."
+        },
+        "timing": {
+          "label": "Counting tick marks",
+          "task": "Use the formula instead of counting minute marks between the hands."
+        },
+        "connect": {
+          "label": "The smaller angle",
+          "task": "If the difference exceeds 180°, subtract it from 360°."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check with |30h−5.5m| for h=3 and m=40."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-smt-general-5": {
+    "practiceCard": "divisibility-rules",
+    "insight": "A permutation can put any digit last, so every digit must be odd and not 5. Only numbers made of 1, 3, 7 and 9 can work.",
+    "check": "113, 131 and 311 are prime; 111=3·37 is not.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Last digits of primes",
+          "task": "Explain why a prime greater than 5 cannot end in 0, 2, 4, 5, 6 or 8.",
+          "card": "divisibility-rules"
+        },
+        "starting": {
+          "label": "Restricting the digits",
+          "task": "Use the fact that any digit can be moved to the end."
+        },
+        "recognition": {
+          "label": "Listing candidates in order",
+          "task": "List the numbers above 100 made only of 1, 3, 7 and 9, in increasing order.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Testing primality",
+          "task": "Check 111, 113, 131 and 311 for small prime factors."
+        },
+        "timing": {
+          "label": "Checking every number above 100",
+          "task": "Restrict the digits first; most numbers above 100 are ruled out at once."
+        },
+        "connect": {
+          "label": "Repeated digits",
+          "task": "Remember that 113 has only three distinct permutations."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check every permutation of your number for primality."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-smt-general-6": {
+    "practiceCard": "percent-change",
+    "insight": "Increasing by 300% multiplies by 4, not 3. Decreasing by 75% multiplies by 1/4. The two factors cancel.",
+    "check": "4·(1/4)=1, so the salary returns to its starting value.",
+    "diagnostic": {
+      "question": "Which step in finding the salary needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Percent change as a multiplier",
+          "task": "Convert an increase of p% to the factor 1+p/100 and a decrease to 1−p/100.",
+          "card": "percent-change"
+        },
+        "starting": {
+          "label": "Setting up the two years",
+          "task": "Apply the two changes one after the other to the starting salary."
+        },
+        "recognition": {
+          "label": "Seeing the factors cancel",
+          "task": "Multiply the two factors before touching the salary."
+        },
+        "carelessness": {
+          "label": "Increase by 300%",
+          "task": "Check whether a 300% increase multiplies by 3 or by 4."
+        },
+        "timing": {
+          "label": "Multiplying large numbers",
+          "task": "Combine the factors first so that no large multiplication is needed."
+        },
+        "connect": {
+          "label": "Order of the changes",
+          "task": "Explain why the order of the two changes does not matter."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Apply the two factors to 100 dollars and see where it ends."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-smt-general-7": {
+    "practiceCard": "trapezoid-parallelogram-areas",
+    "insight": "The area gives the height 12. In an isosceles trapezoid each leg spans half the difference of the bases horizontally, here 5.",
+    "check": "A 5-12-13 right triangle: 25+144=169.",
+    "diagnostic": {
+      "question": "Which step in finding BC needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Trapezoid area",
+          "task": "Write the area of a trapezoid with bases 10 and 20 and height h.",
+          "card": "trapezoid-parallelogram-areas"
+        },
+        "starting": {
+          "label": "Drawing the heights",
+          "task": "Drop perpendiculars from the short base to the long base and label the pieces."
+        },
+        "recognition": {
+          "label": "The overhang",
+          "task": "Explain why each end piece has length (20−10)/2."
+        },
+        "carelessness": {
+          "label": "Right triangle",
+          "task": "Apply the Pythagorean theorem with legs 5 and 12.",
+          "card": "pythagorean-theorem"
+        },
+        "timing": {
+          "label": "Coordinates",
+          "task": "Use the height and the overhang directly instead of placing coordinates."
+        },
+        "connect": {
+          "label": "Averaging the bases",
+          "task": "Check that the area formula uses the average of the bases, 15."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that a trapezoid with height 12 and legs 13 has area 180."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-smt-general-8": {
+    "practiceCard": "basic-probability",
+    "insight": "Count sets: choose one of the two socks of each colour, 2·2·2=8 ways, out of C(6,3)=20 sets of three socks.",
+    "check": "Sequentially: 4/5 for the second sock and 2/4 for the third give 2/5.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Equally likely outcomes",
+          "task": "Count the favourable sets and all sets of three socks.",
+          "card": "basic-probability"
+        },
+        "starting": {
+          "label": "Choosing a method",
+          "task": "Decide whether to count sets or to multiply probabilities for draws in order."
+        },
+        "recognition": {
+          "label": "Counting one of each colour",
+          "task": "Count the ways to take one red, one blue and one green sock.",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Remaining socks",
+          "task": "After the first sock, count how many of the 5 remaining have a new colour."
+        },
+        "timing": {
+          "label": "Listing all outcomes",
+          "task": "Count with C(6,3) and 2³ instead of listing all 20 sets."
+        },
+        "connect": {
+          "label": "Socks of the same colour",
+          "task": "Treat the two socks of one colour as different socks."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the probability both by counting sets and by drawing in order."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-smt-general-9": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Six divisors means the exponents plus one multiply to 6: either p⁵ or p²q. Give the larger exponent to the smaller prime.",
+    "check": "12 has divisors 1, 2, 3, 4, 6, 12; no smaller number has six.",
+    "diagnostic": {
+      "question": "Which step in finding the integer needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Counting divisors",
+          "task": "Find the number of divisors of p^a·q^b from the exponents.",
+          "card": "number-of-divisors"
+        },
+        "starting": {
+          "label": "Factoring 6",
+          "task": "List the ways to write 6 as a product of integers greater than 1."
+        },
+        "recognition": {
+          "label": "The two shapes",
+          "task": "Turn each factorization of 6 into a shape p⁵ or p²q."
+        },
+        "carelessness": {
+          "label": "Choosing the primes",
+          "task": "Give the exponent 2 to the prime 2 rather than to 3."
+        },
+        "timing": {
+          "label": "Counting divisors of each number",
+          "task": "Use the shapes instead of counting divisors of 1, 2, 3, … in turn."
+        },
+        "connect": {
+          "label": "Comparing candidates",
+          "task": "Compare 2⁵=32 with 2²·3=12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List the divisors of your number and count them."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-smt-general-11": {
+    "practiceCard": "conditional-probability",
+    "insight": "Restrict to games that did not tie: wins and losses have probabilities 1/3 and 1/6, so a win is twice as likely as a loss.",
+    "check": "Wins and losses in the ratio 2:1 give 2/3.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Conditional probability",
+          "task": "Write P(win | not tie) as a quotient of two probabilities.",
+          "card": "conditional-probability"
+        },
+        "starting": {
+          "label": "Identifying the condition",
+          "task": "Decide which outcomes remain once ties are excluded."
+        },
+        "recognition": {
+          "label": "Restricting the sample space",
+          "task": "Compare the probabilities of a win and a loss among non-ties."
+        },
+        "carelessness": {
+          "label": "Adding the denominator",
+          "task": "Add 1/3 and 1/6 to get 1/2."
+        },
+        "timing": {
+          "label": "Using a tree diagram",
+          "task": "Use the formula directly; only two given numbers are needed."
+        },
+        "connect": {
+          "label": "Which probability is which",
+          "task": "Check that the tie probability 1/2 is excluded, not included."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your answer and the conditional probability of a loss add to 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-smt-general-12": {
+    "practiceCard": "geometric-series",
+    "insight": "The sum of an infinite geometric series is a/(1−r). A sum smaller than the first term forces a negative ratio.",
+    "check": "12−4+4/3−… has sum 12/(4/3)=9.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Infinite geometric sums",
+          "task": "Write the sum of an infinite geometric series with first term a and ratio r.",
+          "card": "geometric-series"
+        },
+        "starting": {
+          "label": "Setting up the equation",
+          "task": "Set 12/(1−r) equal to 9 and solve for r."
+        },
+        "recognition": {
+          "label": "Expecting a negative ratio",
+          "task": "Explain why the sum 9 being less than 12 means r is negative."
+        },
+        "carelessness": {
+          "label": "Solving for r",
+          "task": "Check the algebra from 1−r=4/3 to r=−1/3."
+        },
+        "timing": {
+          "label": "Adding terms",
+          "task": "Use the formula instead of adding terms until the sum settles."
+        },
+        "connect": {
+          "label": "Convergence",
+          "task": "Check that |r|<1 so the formula applies."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Add the first few terms 12, −4, 4/3 and watch the partial sums approach 9."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-smt-general-13": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Exactly one divisor besides 1 and p means three divisors in all, and only squares of primes have three divisors.",
+    "check": "4, 9 and 25 have divisors {1,2,4}, {1,3,9} and {1,5,25}.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Counting divisors",
+          "task": "Show that a number with exactly three divisors is the square of a prime.",
+          "card": "number-of-divisors"
+        },
+        "starting": {
+          "label": "Translating the definition",
+          "task": "Count the divisors of an almost prime, including 1 and itself."
+        },
+        "recognition": {
+          "label": "Seeing prime squares",
+          "task": "Check small numbers with three divisors and look for a pattern."
+        },
+        "carelessness": {
+          "label": "Skipping candidates",
+          "task": "Check that 16 and 36 have more than three divisors."
+        },
+        "timing": {
+          "label": "Testing every number",
+          "task": "Use the prime-square description to list candidates directly."
+        },
+        "connect": {
+          "label": "The three smallest",
+          "task": "List the squares of the three smallest primes."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List the divisors of each of your three numbers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-smt-general-14": {
+    "practiceCard": "permutations-combinations",
+    "insight": "An increasing pair of digits is just a 2-element subset. Fix the bottom digit c, then count subsets of the digits above c.",
+    "check": "c=1 occurs once with C(8,2)=28, and c=0 occurs twice with C(9,2)=36: 28+72=100.",
+    "diagnostic": {
+      "question": "Which step in counting the valley numbers needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Increasing strings as subsets",
+          "task": "Explain why the number of increasing pairs from k digits is C(k,2).",
+          "card": "permutations-combinations"
+        },
+        "starting": {
+          "label": "Splitting by the bottom digit",
+          "task": "Organize the count by the value of c."
+        },
+        "recognition": {
+          "label": "The descending part",
+          "task": "List the pairs (b,c) with 3>b>c."
+        },
+        "carelessness": {
+          "label": "Digits above c",
+          "task": "Count the digits strictly greater than c that d and e can use."
+        },
+        "timing": {
+          "label": "Listing every number",
+          "task": "Count each case with a binomial coefficient instead of listing numbers."
+        },
+        "connect": {
+          "label": "Counting the cases twice",
+          "task": "Notice that c=0 occurs for two values of b."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List the three cases for (b,c) and add their counts."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-smt-general-15": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "Each base angle of an outer triangle is the exterior angle of the polygon, 360°/2014=180°/1007. The apex takes the rest of 180°.",
+    "check": "Two base angles of 180/1007 and an apex of 180900/1007 add to 181260/1007=180.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Interior and exterior angles",
+          "task": "Find the exterior angle of a regular n-gon and relate it to the interior angle.",
+          "card": "polygon-angle-sums"
+        },
+        "starting": {
+          "label": "Drawing one triangle",
+          "task": "Extend two adjacent sides beyond one edge and mark the angles at the edge's ends."
+        },
+        "recognition": {
+          "label": "Base angles",
+          "task": "Explain why each base angle equals the polygon's exterior angle."
+        },
+        "carelessness": {
+          "label": "Fractions of 180°",
+          "task": "Simplify 360/2014 to 180/1007 before subtracting."
+        },
+        "timing": {
+          "label": "Computing the interior angle first",
+          "task": "Use the exterior angle 360°/2014 directly."
+        },
+        "connect": {
+          "label": "The isosceles triangle",
+          "task": "Use the triangle's angle sum with two equal base angles.",
+          "card": "isosceles-triangle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your three angles add to 180°."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-smt-general-16": {
+    "practiceCard": "calendar-problems",
+    "insight": "The rule repeats every 400 years, so average over one cycle. Count the leap years by adding and removing multiples of 4, 100 and 400.",
+    "check": "146,097 days in 400 years; 146,097−400·365=97.",
+    "diagnostic": {
+      "question": "Which step in finding the average needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Calendar cycles",
+          "task": "Find the length of the cycle after which the leap-year rule repeats.",
+          "card": "calendar-problems"
+        },
+        "starting": {
+          "label": "Averaging over a cycle",
+          "task": "Explain why the average over all years equals the average over one 400-year cycle."
+        },
+        "recognition": {
+          "label": "Seeing the corrections",
+          "task": "Separate the rule into the multiples of 4, the exceptions at 100, and the exceptions at 400."
+        },
+        "carelessness": {
+          "label": "Counting leap years",
+          "task": "Count 100−4+1 leap years in 400 years.",
+          "card": "inclusion-exclusion"
+        },
+        "timing": {
+          "label": "Listing years",
+          "task": "Count multiples instead of listing leap years."
+        },
+        "connect": {
+          "label": "Writing a mixed number",
+          "task": "Write 365+97/400 as the mixed number 365 97/400."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that 400 years contain 146,097 days."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-smt-general-19": {
+    "practiceCard": "digit-manipulation",
+    "insight": "With x=10a+b, the sum x+x′ is 11(a+b). For a square, 11 must divide a+b, so a+b=11.",
+    "check": "29+92=121=11², and the eight numbers 29, 38, …, 92 all give 121.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Writing numbers with digits",
+          "task": "Write x and x′ in terms of the digits a and b and add them.",
+          "card": "digit-manipulation"
+        },
+        "starting": {
+          "label": "Setting up the digits",
+          "task": "Name the tens digit a and the units digit b of x."
+        },
+        "recognition": {
+          "label": "Using the factor 11",
+          "task": "Explain why 11(a+b) is a square only if 11 divides a+b."
+        },
+        "carelessness": {
+          "label": "The range of a+b",
+          "task": "Find the possible values of a+b for a two-digit number."
+        },
+        "timing": {
+          "label": "Checking all 90 numbers",
+          "task": "Use the factor 11 to avoid testing each number."
+        },
+        "connect": {
+          "label": "Counting the pairs",
+          "task": "Count the digit pairs with a+b=11 and a, b at most 9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List your numbers and add each one to its reversal."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-smt-general-21": {
+    "practiceCard": "symmetry-probability",
+    "insight": "Changing each face v to 5−v turns total s into 20−s, so totals above and below 10 are equally likely. Only the total 10 needs counting.",
+    "check": "44 dice have total 10, so (256−44)/2=106 have a total above 10, and 106/256=53/128.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Probability by symmetry",
+          "task": "Show that the totals s and 20−s are equally likely.",
+          "card": "symmetry-probability"
+        },
+        "starting": {
+          "label": "Starting the count",
+          "task": "Decide whether to count totals above 10 directly or to use a symmetry."
+        },
+        "recognition": {
+          "label": "Finding the symmetry",
+          "task": "Find a change of face values that reverses the order of the totals."
+        },
+        "carelessness": {
+          "label": "Counting arrangements",
+          "task": "Count the orderings of each multiset with total 10, such as 4!/3!=4 for {2,2,2,4}.",
+          "card": "casework-method"
+        },
+        "timing": {
+          "label": "Counting all totals",
+          "task": "Count only the total 10 and use the symmetry for the rest."
+        },
+        "connect": {
+          "label": "Listing the multisets",
+          "task": "List all multisets of four values from 1 to 4 with sum 10."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that the counts of the five multisets add to 44."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-algebra-10": {
+    "practiceCard": "roots-of-unity",
+    "insight": "The exponents 1, 3, 4, 9, 10, 12 are the squares mod 13. The sum over them and the sum over the non-squares add to −1 and multiply to −3, so each is a root of t²+t−3.",
+    "check": "(−1+√13)/2≈1.303 and (−1−√13)/2≈−2.303 add to −1 and multiply to −3; z=1 gives 6.",
+    "diagnostic": {
+      "question": "Which step in finding the values needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Sums of roots of unity",
+          "task": "Show that the twelve powers z, …, z¹² of a primitive 13th root of unity add to −1.",
+          "card": "roots-of-unity"
+        },
+        "starting": {
+          "label": "Starting the computation",
+          "task": "Compute ω² or ω·ω′ and reduce exponents mod 13."
+        },
+        "recognition": {
+          "label": "Seeing the squares mod 13",
+          "task": "List the squares of 1 to 6 mod 13 and compare them with the exponents."
+        },
+        "carelessness": {
+          "label": "A quadratic from sum and product",
+          "task": "Form the quadratic with roots ω and ω′ from their sum and product.",
+          "card": "vietas-quadratic"
+        },
+        "timing": {
+          "label": "Computing with cosines",
+          "task": "Avoid trigonometric sums; the sum and product relations finish the problem."
+        },
+        "connect": {
+          "label": "The case z=1",
+          "task": "Remember that z=1 also satisfies z¹³=1 and gives the value 6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Evaluate the sum numerically for z=e^{2πi/13} and z=e^{4πi/13}."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-geometry-10": {
+    "practiceCard": "rotation-90",
+    "insight": "Each square vertex is a side vertex plus a quarter turn of a side vector. Subtracting L, the vectors LK and LJ are half of BC and AB turned by the same quarter turn.",
+    "check": "LK=10, LJ=8 and sin B=(2·5√1023)/(16·20), so the area is ½·10·8·sin B=5√1023/4.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Rotating a vector by 90°",
+          "task": "Write the vertices D and E of the square on AC using a quarter turn of C−A.",
+          "card": "rotation-90"
+        },
+        "starting": {
+          "label": "Choosing coordinates or vectors",
+          "task": "Express D, E, G and H in terms of A, B, C and one rotation."
+        },
+        "recognition": {
+          "label": "Seeing the rotated sides",
+          "task": "Simplify K−L and J−L and compare them with C−B and B−A."
+        },
+        "carelessness": {
+          "label": "The angle between LK and LJ",
+          "task": "Explain why the angle KLJ is supplementary to angle B.",
+          "card": "trig-area"
+        },
+        "timing": {
+          "label": "Coordinates for every point",
+          "task": "Use vectors with a single rotation instead of computing all six square vertices."
+        },
+        "connect": {
+          "label": "Heron's formula",
+          "task": "Compute the area of the triangle with sides 16, 20 and 26.",
+          "card": "herons-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check numerically with A=(0,0), C=(26,0) and B placed so that AB=16 and BC=20."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-advanced-8": {
+    "practiceCard": "monovariant",
+    "insight": "62 mutual enemies need ⌈62/4⌉=16 groups. With 16 groups, a cow with 4 or more enemies in her group can always move to a group with at most 3, and each move lowers the number of enemy pairs inside groups.",
+    "check": "16·4=64 exceeds 61, so some group always holds at most 3 of a cow's enemies; 15·4=60 is less than 62.",
+    "diagnostic": {
+      "question": "Which step in finding G needs practice?",
+      "choices": {
+        "concept": {
+          "label": "A quantity that decreases",
+          "task": "Show that moving the cow lowers the number of enemy pairs within groups.",
+          "card": "monovariant"
+        },
+        "starting": {
+          "label": "Finding the worst case",
+          "task": "Find a set of cows whose mutual enmity forces many groups."
+        },
+        "recognition": {
+          "label": "The lower bound",
+          "task": "Use 62 mutual enemies to show that 15 groups are not enough.",
+          "card": "pigeonhole"
+        },
+        "carelessness": {
+          "label": "Counting enemies across groups",
+          "task": "Show that a cow with at most 61 enemies has at most 3 in some group when there are 16 groups."
+        },
+        "timing": {
+          "label": "Building a grouping directly",
+          "task": "Start from any grouping and improve it rather than constructing one."
+        },
+        "connect": {
+          "label": "Why the moves stop",
+          "task": "Explain why the process cannot continue forever."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check both bounds: 62 mutual enemies with 15 groups, and the counting step with 16 groups."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-advanced-9": {
+    "practiceCard": "bezouts-identity",
+    "insight": "Times you can measure are built from 16 and 7 by adding and subtracting, and 7·7−3·16=1. The cheap route makes small leftovers (2, then 5) and reuses them.",
+    "check": "16−7−7=2, then 7−2=5 twice, then 7−5=2 twice, then 5−2−2=1: one big and six small candles, 58 cents.",
+    "diagnostic": {
+      "question": "Which step in finding the cheapest set needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Combining 16 and 7 to make 1",
+          "task": "Find integers x and y with 7x+16y=1 and read each step as burning candles side by side.",
+          "card": "bezouts-identity"
+        },
+        "starting": {
+          "label": "Starting the schedule",
+          "task": "Burn a big candle beside small candles and see what remains."
+        },
+        "recognition": {
+          "label": "Reusing leftovers",
+          "task": "Use a short leftover candle as a timer to cut other candles."
+        },
+        "carelessness": {
+          "label": "Counting the candles",
+          "task": "Recount how many small candles each stage uses."
+        },
+        "timing": {
+          "label": "Trying every schedule",
+          "task": "Build the leftovers 2 and 5 first, then aim for 1."
+        },
+        "connect": {
+          "label": "Proving nothing cheaper works",
+          "task": "List the sets under 58 cents and show none can isolate one minute."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Trace your schedule minute by minute and check every candle's remaining time."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-smt-advanced-10": {
+    "practiceCard": "crt",
+    "insight": "N/b is a perfect b-th power exactly when every exponent v_p(N)−v_p(b) is a multiple of b. So for each prime the exponent of N must satisfy three congruences, which are solvable when they agree pairwise.",
+    "check": "632 values of b are coprime to 2, 3 and 17, and 20 more have the form 2m² with m coprime to 3 and 17, m≤31.",
+    "diagnostic": {
+      "question": "Which step in counting the b needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Congruences with common factors",
+          "task": "State when x≡a (mod m) and x≡c (mod n) have a common solution if m and n share a factor.",
+          "card": "crt"
+        },
+        "starting": {
+          "label": "Perfect powers and exponents",
+          "task": "Write 'N/b is a perfect b-th power' as a condition on v_p(N) for every prime p.",
+          "card": "p-adic-valuation"
+        },
+        "recognition": {
+          "label": "Seeing the compatibility conditions",
+          "task": "Compare the congruences mod 17, mod 18 and mod b for one prime at a time."
+        },
+        "carelessness": {
+          "label": "Counting the coprime b",
+          "task": "Count b≤2013 coprime to 2, 3 and 17 by inclusion–exclusion."
+        },
+        "timing": {
+          "label": "Searching for N",
+          "task": "Decide existence prime by prime instead of looking for N itself."
+        },
+        "connect": {
+          "label": "The even case",
+          "task": "Show that an even b coprime to 3 and 17 works exactly when b=2m²."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check small cases such as b=1, 2, 5, 8 and 9 against the conditions."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2018-bmt-discrete-math-4": {
     "practiceCard": "inclusion-exclusion",
     "insight": "Generate all eight digits first. Mark the five possible starting positions and test which pairs can occur in the same string.",
