@@ -146,11 +146,13 @@ class Fig:
         for k in range(n):
             c = pt(m, u, (k - (n - 1) / 2) * g)
             self.seg(pt(c, v, -h), pt(c, v, h), role)
-    def free(self, x, y, text, size=LENGTH_SIZE, anchor="middle"):
-        """Fixed text at svg coordinates (a legend line); still checked for collisions."""
+    def free(self, x, y, text, size=LENGTH_SIZE, anchor="middle", italic=False):
+        """Fixed text at svg coordinates (a legend line); still checked for collisions. `italic` for a
+        variable or a set's name, as the text writes them."""
         w = text_width(text, size); x0 = x - w / 2 if anchor == "middle" else x
         self.boxes.append((x0, y - size * 0.78, x0 + w, y + size * 0.22))
-        self.labels.append(f'<text x="{self.f(x)}" y="{self.f(y)}" font-size="{size}" text-anchor="{anchor}">{text}</text>')
+        style = ' font-style="italic"' if italic else ''
+        self.labels.append(f'<text x="{self.f(x)}" y="{self.f(y)}" font-size="{size}" text-anchor="{anchor}"{style}>{text}</text>')
 
     # ---- labels ----
     def point(self, p, name, toward=None, at=None):

@@ -43,7 +43,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
-| [A2.1](books/algebra-2/A2.01-sets-and-mappings.md) | Sets and Mappings | Year 2 L1 | 7 | S0 |  |
+| [A2.1](books/algebra-2/A2.01-sets-and-mappings.md) | Sets and Mappings | Year 2 L1 | 7 | S4 | Batch 7 ([plan](batches/B7-functions-i.md)); [packet](packets/A2.1.md); written and verified 2026-12-05: 11 Examples, 12 Checkpoints, 22 Practice, 13 Review (1 proof), 5 Challenge; 6 figures; 51 values verified; two disputed keys sent to QUESTIONS.md |
 | [A2.2](books/algebra-2/A2.02-power-and-exponential-functions.md) | Power and Exponential Functions | Year 2 L2 | 6 | S0 |  |
 | [A2.3](books/algebra-2/A2.03-logarithms-and-logarithmic-functions-i.md) | Logarithms and Logarithmic Functions I | Year 2 L3 | 4 | S0 |  |
 | [A2.4](books/algebra-2/A2.04-logarithms-and-logarithmic-functions-ii.md) | Logarithms and Logarithmic Functions II | Year 2 L4 | 4 | S0 |  |
