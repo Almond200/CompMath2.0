@@ -248,7 +248,7 @@ __The angles.__ Arc $MA=40^\circ$ gives the central angle $\angle MCA=40^\circ$,
       kind: "example",
       title: "The tangent at a vertex",
       problem: String.raw`Triangle $ABC$ has $\angle B=70^\circ$ and $\angle C=40^\circ$. The tangent at $A$ to its circumcircle meets line $BC$ at $P$, with $B$ between $P$ and $C$. Find $\angle APB$.`,
-      solution: String.raw`__Reading the figure.__ A tangent at a vertex and a side from that vertex: the angle between them is an inscribed angle from the opposite vertex.
+      solution: String.raw`__Reading the figure.__ A tangent at a vertex and a side from that vertex: the angle between them is an inscribed angle from the opposite vertex ({{ref:fig:vertex}}).
 
 {{fig:vertex}}
 
@@ -265,7 +265,7 @@ __A similarity for later.__ Triangles $PAB$ and $PCA$ share the angle at $P$, an
     "ex-mbmt22": {
       kind: "example", slug: "2022-mbmt-upper-geometry-7",
       title: "Tangency turns a parallel into an arc",
-      solution: String.raw`__The tangent point.__ $D$ is on the circle and on line $AB$, which is tangent to the circle, so the circle touches $AB$ at $D$.
+      solution: String.raw`__The tangent point.__ $D$ is on the circle and on line $AB$, which is tangent to the circle, so the circle touches $AB$ at $D$ ({{ref:fig:mbmt22}}).
 
 {{fig:mbmt22}}
 
@@ -337,7 +337,7 @@ __A check with the other pair.__ $BC^2=4^2+8^2=80$ and $DA^2=4^2+2^2=20$ also ad
       kind: "example",
       title: "Proving a tangent from lengths",
       problem: String.raw`In triangle $ABC$, $D$ is the point of side $AC$ with $AB^2=AD\cdot AC$. Prove that $AB$ is tangent to the circle through $B$, $C$, $D$, and that $\angle ABD=\angle ACB$.`,
-      solution: String.raw`__The test.__ $A$ is on line $DC$ outside the segment $DC$, with $D$ between $A$ and $C$, and $AB^2=AD\cdot AC$. By the {{ref:thm-tangent-test}}, $AB$ is tangent at $B$ to the circle through $D$, $C$, $B$.
+      solution: String.raw`__The test.__ $A$ is on line $DC$ outside the segment $DC$, with $D$ between $A$ and $C$, and $AB^2=AD\cdot AC$. By the {{ref:thm-tangent-test}}, $AB$ is tangent at $B$ to the circle through $D$, $C$, $B$ ({{ref:fig:tangent-test}}).
 
 {{fig:tangent-test}}
 
@@ -378,7 +378,7 @@ __Why it matters.__ The equation $AB^2=AD\cdot AC$ is the same as similar triang
     "ex-hmmt12": {
       kind: "example", slug: "2012-hmmt-february-geometry-4",
       title: "One circle for a length, one for an angle",
-      solution: String.raw`__The length.__ $B$ is outside $\omega_2$, with tangent $BA$ and secant $BDC$, so $BA^2=BD\cdot BC=3\cdot16=48$ and $BA=4\sqrt3$.
+      solution: String.raw`__The length.__ $B$ is outside $\omega_2$, with tangent $BA$ and secant $BDC$, so $BA^2=BD\cdot BC=3\cdot16=48$ and $BA=4\sqrt3$ ({{ref:fig:two-circles-tangents}}).
 
 {{fig:two-circles-tangents}}
 

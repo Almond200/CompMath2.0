@@ -505,7 +505,7 @@ __The area.__ $[CDE]=\frac12CD^2\sin30^\circ=\frac14\cdot25\left(4-2\sqrt3\right
 
 In triangle $ABD$ the angles are $45^\circ$ at $B$, $120^\circ$ at $D$, and so $15^\circ$ at $A$. The law of sines gives $\frac{BD}{\sin15^\circ}=\frac{AD}{\sin45^\circ}$, so $BD=\frac{2\sin15^\circ}{\sin45^\circ}=2\sqrt2\cdot\frac{\sqrt6-\sqrt2}4=\sqrt3-1$.
 
-In triangle $ADC$, $\angle ADC=180^\circ-120^\circ=60^\circ$ and $\angle C=30^\circ$, so $\angle DAC=90^\circ$, and $\frac{DC}{\sin90^\circ}=\frac{AD}{\sin30^\circ}$ gives $DC=4$. (This triangle is a $30^\circ$–$60^\circ$–$90^\circ$ triangle, which a solver should notice before reaching for the law.) So $BC=3+\sqrt3$.
+In triangle $ADC$, $\angle ADC=180^\circ-120^\circ=60^\circ$ and $\angle C=30^\circ$, so $\angle DAC=90^\circ$, and $\frac{DC}{\sin90^\circ}=\frac{AD}{\sin30^\circ}$ gives $DC=4$. (This triangle is a $30^\circ$–$60^\circ$–$90^\circ$ triangle, which a solver should notice before reaching for the law.) So $BC=3+\sqrt3$ ({{ref:fig:shared}}).
 
 {{fig:shared}}
 
@@ -523,7 +523,7 @@ __Solve.__ $\sin(135^\circ-B)=\frac{\sqrt2}2(\cos B+\sin B)$. Dividing by $\sin 
 $$\begin{aligned}\frac{\sqrt2}4(\cot B+1)&=\sin15^\circ,\\\cot B&=2\sqrt2\sin15^\circ-1\\&=\left(\sqrt3-1\right)-1=\sqrt3-2,\end{aligned}$$
 using $\sin15^\circ=\frac{\sqrt6-\sqrt2}4$. So $\tan B=\frac1{\sqrt3-2}=-(2+\sqrt3)=-\tan75^\circ$, and since $0^\circ<B<135^\circ$, $B=105^\circ$, the only solution.
 
-__A check.__ With $B=105^\circ$ and $C=30^\circ$: $\frac{\sin30^\circ}{\sin105^\circ}$ and $\frac{\sin15^\circ}{\sin30^\circ}$ are equal because $\sin15^\circ\sin105^\circ=\sin15^\circ\cos15^\circ=\frac12\sin30^\circ=\frac14=\sin^230^\circ$.
+__A check.__ With $B=105^\circ$ and $C=30^\circ$ ({{ref:fig:lehigh19}}): $\frac{\sin30^\circ}{\sin105^\circ}$ and $\frac{\sin15^\circ}{\sin30^\circ}$ are equal because $\sin15^\circ\sin105^\circ=\sin15^\circ\cos15^\circ=\frac12\sin30^\circ=\frac14=\sin^230^\circ$.
 
 {{fig:lehigh19}}
 
@@ -649,7 +649,7 @@ __The quadratic.__ The side opposite $C$ is $AB=13$, so
 $$\begin{aligned}169&=\left(12\sqrt2\right)^2+b^2-2\cdot12\sqrt2\cdot b\cdot\tfrac{\sqrt2}2\\&=288+b^2-24b,\end{aligned}$$
 that is, $b^2-24b+119=0$, with roots $b=7$ and $b=17$, both positive.
 
-__The areas.__ Each area is $\frac12\cdot BC\cdot CA\sin45^\circ=\frac12\cdot12\sqrt2\cdot b\cdot\frac{\sqrt2}2=6b$, so the areas are $42$ and $102$, and their difference is $60$. (By Vieta, the roots differ by $\sqrt{24^2-4\cdot119}=10$, so the difference is $6\cdot10$ without solving.)
+__The areas.__ Each area is $\frac12\cdot BC\cdot CA\sin45^\circ=\frac12\cdot12\sqrt2\cdot b\cdot\frac{\sqrt2}2=6b$, so the areas are $42$ and $102$, and their difference is $60$ ({{ref:fig:mbmt18}}). (By Vieta, the roots differ by $\sqrt{24^2-4\cdot119}=10$, so the difference is $6\cdot10$ without solving.)
 
 {{fig:mbmt18}}
 
@@ -731,7 +731,7 @@ __The diagonal AC.__ In triangle $ACD$, $AC^2=3^2+5^2-2\cdot3\cdot5\cos120^\circ
 
 __The side AB.__ The quadrilateral is cyclic, so $\angle ABC=180^\circ-120^\circ=60^\circ$. In triangle $ABC$, with $AB=x$, $49=x^2+9-3x$, so $x^2-3x-40=0$ and $x=8$ (the other root is negative).
 
-__The other diagonal.__ By Ptolemy's theorem (G2.5.1), $AC\cdot BD=AB\cdot CD+AD\cdot BC=8\cdot3+5\cdot3=39$, so $BD=\frac{39}7$. Since $\frac{39}7<7$, the shorter diagonal is $\frac{39}7$, choice (D).
+__The other diagonal.__ By Ptolemy's theorem (G2.5.1), $AC\cdot BD=AB\cdot CD+AD\cdot BC=8\cdot3+5\cdot3=39$, so $BD=\frac{39}7$. Since $\frac{39}7<7$, the shorter diagonal is $\frac{39}7$ ({{ref:fig:amc24}}), choice (D).
 
 {{fig:amc24}}
 
@@ -805,7 +805,7 @@ The law of cosines, $48^2=x^2+y^2-xy$, also works, but maximizing $x$ then needs
       problem: String.raw`Use trigonometric Ceva to prove that the three altitudes of an acute triangle pass through one point.`,
       solution: String.raw`The altitude from $A$ meets $BC$ at a point $D$ inside the side (the triangle is acute), and the right triangle $ABD$ gives $\angle BAD=90^\circ-B$; likewise $\angle DAC=90^\circ-C$. At each vertex the altitude splits the angle into the complements of the other two angles, so the product in {{ref:thm-trigceva}} is
 $$\begin{aligned}&\frac{\sin(90^\circ-B)}{\sin(90^\circ-C)}\cdot\frac{\sin(90^\circ-A)}{\sin(90^\circ-B)}\cdot\frac{\sin(90^\circ-C)}{\sin(90^\circ-A)}\\&\quad=\frac{\cos B}{\cos C}\cdot\frac{\cos A}{\cos B}\cdot\frac{\cos C}{\cos A}=1,\end{aligned}$$
-and by the converse the altitudes are concurrent.
+and by the converse the altitudes are concurrent ({{ref:fig:altitudes}}).
 
 {{fig:altitudes}}
 
@@ -816,7 +816,7 @@ The same check, with the factors $\frac{\sin(A/2)}{\sin(A/2)}$, proves that the 
       title: "A missing angle from trigonometric Ceva",
       solution: String.raw`Five angles around $M$ are given and one is asked for, and no length is known. Angle chasing gives one relation: $A=10^\circ+40^\circ=50^\circ$, and if $x=\angle MBC$ and $y=\angle MCB$, the angle sum $50^\circ+(20^\circ+x)+(30^\circ+y)=180^\circ$ gives $x+y=80^\circ$. A second relation must come from {{ref:thm-trigceva}}:
 $$\begin{gathered}\frac{\sin10^\circ}{\sin40^\circ}\cdot\frac{\sin30^\circ}{\sin(80^\circ-x)}\cdot\frac{\sin x}{\sin20^\circ}=1,\\\text{so}\quad\frac{\sin x}{\sin(80^\circ-x)}=\frac{\sin40^\circ\sin20^\circ}{\sin10^\circ\sin30^\circ}.\end{gathered}$$
-The left side increases with $x$, so there is exactly one solution between $0^\circ$ and $80^\circ$.
+The left side increases with $x$, so there is exactly one solution between $0^\circ$ and $80^\circ$ ({{ref:fig:pumac09}}).
 
 {{fig:pumac09}}
 

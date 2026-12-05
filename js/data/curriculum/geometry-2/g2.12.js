@@ -237,7 +237,7 @@ A polygon rolling along a line pivots about one vertex at a time: each stage is 
 
 {{item:ex-lehigh20}}
 
-A disk rolling without slipping is the limit of such pivoting. Its center moves parallel to the surface, and the disk turns through $\frac{s}{r}$ radians when its center has moved a distance $s$ along a flat surface. Rolling around a curved surface adds the turning of the line from the center to the contact point. A disk of radius $R$ rolling on the outside of a fixed circle of radius $r$, with its center sweeping the angle $\alpha$ about the fixed center, turns through $\frac{R+r}R\,\alpha$: the angle $\alpha$ by which the contact direction turns, plus $\frac{r\alpha}R$ for the arc rolled. {{ref:ch-aime07}} depends on exactly this.
+A disk rolling without slipping is the limit of such pivoting. Its center moves parallel to the surface, and the disk turns through $\frac{s}{r}$ radians when its center has moved a distance $s$ along a flat surface. Rolling around a curved surface adds the turning of the line from the center to the contact point. A disk of radius $R$ rolling on the outside of a fixed circle of radius $r$ ({{ref:fig:tubes}}), with its center sweeping the angle $\alpha$ about the fixed center, turns through $\frac{R+r}R\,\alpha$: the angle $\alpha$ by which the contact direction turns, plus $\frac{r\alpha}R$ for the arc rolled. {{ref:ch-aime07}} depends on exactly this.
 
 {{fig:tubes}}
 

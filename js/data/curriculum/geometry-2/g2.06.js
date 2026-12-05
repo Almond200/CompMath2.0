@@ -91,7 +91,7 @@ $$Q=P-\frac{2\left(Ax_0+By_0+C\right)}{A^2+B^2}\,(A,B).$$
 
 $Q$ is $P$ moved along the normal direction $(A,B)$, so $PQ\perp\ell$. Moving from $P$ by $t(A,B)$ changes $Ax+By+C$ by $t(A^2+B^2)$; the midpoint corresponds to half the move, and it changes $Ax_0+By_0+C$ into $0$, so it lies on $\ell$.
 
-A reflection keeps all distances and angles, which is why it is useful beyond computation: a path that bounces off a line has the same length as the straight path to the mirror image.
+A reflection keeps all distances and angles, which is why it is useful beyond computation: a path that bounces off a line has the same length as the straight path to the mirror image ({{ref:fig:reflect-path}}).
 
 {{fig:reflect-path}}
 
@@ -496,7 +496,7 @@ __A check.__ The circle is $(x-2)^2+(y-3)^2=25$: center $O=(2,3)$, radius $5$. T
       title: "The tangent at a point of the circle",
       solution: String.raw`__The radius.__ The center is $(7,4)$ and the point of contact $(3,7)$, so the radius has direction $(-4,3)$, of slope $-\tfrac34$.
 
-__The tangent.__ It is perpendicular to the radius, so its slope is $\tfrac43$, and it is $y-7=\tfrac43(x-3)$. At $x=0$, $y=7-4=3$: so $b=3$, choice (C).
+__The tangent.__ It is perpendicular to the radius ({{ref:fig:umd13}}), so its slope is $\tfrac43$, and it is $y-7=\tfrac43(x-3)$. At $x=0$, $y=7-4=3$: so $b=3$, choice (C).
 
 {{fig:umd13}}`
     },
@@ -512,7 +512,7 @@ __The tangent.__ It is perpendicular to the radius, so its slope is $\tfrac43$, 
       problem: String.raw`Find the length of the chord that the line $3x-4y+5=0$ cuts from the circle $x^2+y^2=9$.`,
       solution: String.raw`__The distance.__ From the center $(0,0)$: $d=\tfrac{5}{5}=1<3$, so the line cuts a chord.
 
-__The chord.__ By the {{ref:cor-chord}}, its length is $2\sqrt{9-1}=4\sqrt2$.
+__The chord.__ By the {{ref:cor-chord}}, its length is $2\sqrt{9-1}=4\sqrt2$ ({{ref:fig:chord}}).
 
 {{fig:chord}}
 

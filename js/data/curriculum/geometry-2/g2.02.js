@@ -93,7 +93,7 @@ The habit to build now is to look at a chord and ask which points see it under t
 
 $$PA\cdot PB = PC\cdot PD.$$
 
-Rewrite the goal as a ratio, $\dfrac{PA}{PC}=\dfrac{PD}{PB}$, and ask which triangles have these sides. The sides $PA$ and $PC$ belong to triangle $PAC$; the sides $PD$ and $PB$ belong to triangle $PDB$. So the goal is to show that these two triangles are similar, with $P\leftrightarrow P$, $A\leftrightarrow D$ and $C\leftrightarrow B$.
+Rewrite the goal as a ratio, $\dfrac{PA}{PC}=\dfrac{PD}{PB}$, and ask which triangles have these sides. The sides $PA$ and $PC$ belong to triangle $PAC$; the sides $PD$ and $PB$ belong to triangle $PDB$. So the goal is to show that these two triangles are similar, with $P\leftrightarrow P$, $A\leftrightarrow D$ and $C\leftrightarrow B$ ({{ref:fig:crossing-chords}}).
 
 {{fig:crossing-chords}}
 
@@ -243,7 +243,7 @@ In every case so far the rule reads the same way: along a line through $P$, mult
 
 {{fig:power-cases}}
 
-The three lines are one expression, $OP^2-r^2$, up to sign. This suggests giving that number its own name.
+{{ref:fig:power-cases}} shows the three cases. The three lines are one expression, $OP^2-r^2$, up to sign. This suggests giving that number its own name.
 
 :::definition def-power | Power of a point | definition of power
 The __power__ of a point $P$ with respect to a circle with center $O$ and radius $r$ is
@@ -444,7 +444,7 @@ __A check by another route.__ Half of $GH$ is a leg of the right triangle with h
     "p-ahsme56": {
       kind: "example", slug: "1956-ahsme-14",
       title: "A tangent and a secant from one point",
-      solution: String.raw`__What signals the method.__ One point, $P$, has a tangent and a secant through it, and the unknown is a distance from $P$ along the secant: the {{ref:thm-tangent}} applies directly.
+      solution: String.raw`__What signals the method.__ One point, $P$, has a tangent and a secant through it, and the unknown is a distance from $P$ along the secant: the {{ref:thm-tangent}} applies directly ({{ref:fig:tangent-secant-example}}).
 
 {{fig:tangent-secant-example}}
 
@@ -459,7 +459,7 @@ A length is positive, so $x=10$: $PB=10$, choice (B). The rejected root $-30$ is
     "p-amc20b10": {
       kind: "example", slug: "2020-amc-12b-10",
       title: "A secant through an inscribed circle",
-      solution: String.raw`__What signals the method.__ $P$ and $M$ are the two points where line $AM$ meets $\omega$, and $A$ is outside $\omega$. A point outside a circle, with a secant through it and a tangent from it that is easy to measure: this is the tangent–secant theorem.
+      solution: String.raw`__What signals the method.__ $P$ and $M$ are the two points where line $AM$ meets $\omega$, and $A$ is outside $\omega$. A point outside a circle, with a secant through it and a tangent from it that is easy to measure: this is the tangent–secant theorem ({{ref:fig:square-incircle}}).
 
 {{fig:square-incircle}}
 
@@ -481,7 +481,7 @@ __A check by coordinates.__ With $A=(0,0)$ and $\omega$ centered at $(\tfrac12,\
       problem: String.raw`From an outside point $P$, one secant meets a circle at $A$ and $B$ with $PA=4$ and $AB=5$. A second secant meets it at $C$ and $D$, with $C$ nearer to $P$, and $PC=3$. Find $CD$.`,
       solution: String.raw`{{fig:two-secants-example}}
 
-__The distances from $P$.__ The {{ref:thm-secants}} multiplies distances from $P$, so first convert the given chord into one: $PB=PA+AB=4+5=9$. The common product is $PA\cdot PB=36$. Then $PD=36/3=12$ and $CD=PD-PC=9$.
+__The distances from $P$.__ The {{ref:thm-secants}} multiplies distances from $P$ ({{ref:fig:two-secants-example}}), so first convert the given chord into one: $PB=PA+AB=4+5=9$. The common product is $PA\cdot PB=36$. Then $PD=36/3=12$ and $CD=PD-PC=9$.
 
 __The mistake.__ It is tempting to multiply the outside piece by the chord, writing $PA\cdot AB=PC\cdot CD$, that is, $4\cdot5=3\cdot CD$. That gives $CD=\tfrac{20}{3}$, a plausible-looking but wrong answer. The chord $AB$ is not a distance from $P$. The proof of the {{ref:thm-tangent}} shows why only $PA\cdot PB$ is constant: it equals $PM^2-MA^2$, and nothing like that holds for $PA\cdot AB$. Concretely, as a secant turns toward the tangent, its chord shrinks to $0$ while $PA$ stays positive, so $PA\cdot AB$ goes to $0$, whereas $PA\cdot PB$ stays at $PT^2$.`
     },
@@ -513,7 +513,7 @@ __The mistake.__ It is tempting to multiply the outside piece by the chord, writ
     "p-amc20b12": {
       kind: "example", slug: "2020-amc-12b-12",
       title: "When the answer does not depend on the data",
-      solution: String.raw`__What the question really asks.__ The target $CE^2+DE^2$ is a sum of squares of the two pieces of chord $CD$ through $E$. Write it as $(CE+DE)^2-2\,CE\cdot DE=CD^2-2\,CE\cdot DE$. Now both parts are things power of a point and chord geometry control.
+      solution: String.raw`__What the question really asks.__ The target $CE^2+DE^2$ is a sum of squares of the two pieces of chord $CD$ through $E$. Write it as $(CE+DE)^2-2\,CE\cdot DE=CD^2-2\,CE\cdot DE$. Now both parts are things power of a point and chord geometry control ({{ref:fig:chord-45}}).
 
 {{fig:chord-45}}
 
@@ -545,7 +545,7 @@ Adding the two equations gives $2r^2=48$, so $r^2=24$ and the area is $24\pi$, c
     "p-hmmt06": {
       kind: "example", slug: "2006-hmmt-february-geometry-3",
       title: "Two points, two equations",
-      solution: String.raw`__Finding the points.__ The unknown lengths lie on line $XY$, and two points of that line are on known chords: $P$ on $AB$ and $Q$ on $CD$. Each gives one equation, which is exactly what two unknowns need.
+      solution: String.raw`__Finding the points.__ The unknown lengths lie on line $XY$, and two points of that line are on known chords: $P$ on $AB$ and $Q$ on $CD$. Each gives one equation, which is exactly what two unknowns need ({{ref:fig:two-points}}).
 
 {{fig:two-points}}
 
@@ -572,7 +572,7 @@ $$CX\cdot CB=2013.$$
 
 __Using integrality.__ $BX$ and $CX$ are integers, so $CB=CX+XB$ is too. Thus $CX$ and $CB$ are complementary divisors of $2013=3\cdot11\cdot61$ with $CX<CB$: the pairs are $(1,2013)$, $(3,671)$, $(11,183)$ and $(33,61)$.
 
-__Using the triangle.__ The triangle inequality requires $97-86<BC<97+86$, that is, $11<BC<183$. Only $(33,61)$ survives, so $BC=61$, with $CX=33$ and $BX=28$, choice (D). Such a triangle exists, since $61$, $86$ and $97$ satisfy the triangle inequality. (This step is number theory, the factor pairs of N1.4, serving geometry.)
+__Using the triangle.__ The triangle inequality requires $97-86<BC<97+86$, that is, $11<BC<183$. Only $(33,61)$ survives, so $BC=61$, with $CX=33$ and $BX=28$, choice (D). Such a triangle exists ({{ref:fig:hidden-circle}}), since $61$, $86$ and $97$ satisfy the triangle inequality. (This step is number theory, the factor pairs of N1.4, serving geometry.)
 
 {{fig:hidden-circle}}`
     },
@@ -580,7 +580,7 @@ __Using the triangle.__ The triangle inequality requires $97-86<BC<97+86$, that 
       kind: "example",
       title: "A tangent you have to notice",
       problem: String.raw`Triangle $ABC$ has a right angle at $C$, with $AC=6$ and $BC=8$. The circle with diameter $BC$ meets $AB$ again at $D$. Find $AD$.`,
-      solution: String.raw`__Looking for the point.__ The circle has diameter $BC$, so its center is the midpoint of $BC$, and $C$ is on the circle. The segment $AC$ is perpendicular to $BC$ at $C$, so it is perpendicular to a radius at its endpoint: $AC$ is a __tangent__ to the circle. The point $A$ is therefore outside the circle, with one tangent ($AC$) and one secant ($ADB$) through it.
+      solution: String.raw`__Looking for the point.__ The circle has diameter $BC$, so its center is the midpoint of $BC$, and $C$ is on the circle. The segment $AC$ is perpendicular to $BC$ at $C$, so it is perpendicular to a radius at its endpoint: $AC$ is a __tangent__ to the circle. The point $A$ is therefore outside the circle, with one tangent ($AC$) and one secant ($ADB$) through it ({{ref:fig:hidden-tangent}}).
 
 {{fig:hidden-tangent}}
 
@@ -647,7 +647,7 @@ __What would finish it.__ One more independent fact: the radius, or the distance
         String.raw`The vertical chord is symmetric about the horizontal diameter, so its far end is as far above that diameter as $G$ is below it.`
       ],
       answer: "251", prompt: String.raw`Enter $10n+m$.`,
-      solution: String.raw`__Setting up.__ Give square $ABCD$ side $2$ and center at the origin, so its circumcircle has radius $\sqrt2$, with $CD$ on the line $y=-1$. Square $EFGH$ has side $s$, with $E$ and $F$ on $CD$ and $G$ and $H$ on the circle, below $CD$. By symmetry about the vertical axis, $E=(-\tfrac s2,-1)$, $F=(\tfrac s2,-1)$, $G=(\tfrac s2,-1-s)$ and $H=(-\tfrac s2,-1-s)$.
+      solution: String.raw`__Setting up.__ Give square $ABCD$ side $2$ and center at the origin, so its circumcircle has radius $\sqrt2$, with $CD$ on the line $y=-1$. Square $EFGH$ has side $s$, with $E$ and $F$ on $CD$ and $G$ and $H$ on the circle, below $CD$. By symmetry about the vertical axis, $E=(-\tfrac s2,-1)$, $F=(\tfrac s2,-1)$, $G=(\tfrac s2,-1-s)$ and $H=(-\tfrac s2,-1-s)$ ({{ref:fig:squares-in-circle}}).
 
 {{fig:squares-in-circle}}
 
@@ -666,7 +666,7 @@ __The answer.__ The area ratio is $\dfrac{s^2}{2^2}=\dfrac{4/25}{4}=\dfrac1{25}$
       answer: "42", prompt: "Enter the length of the chord.",
       solution: String.raw`__Positions along the chord.__ Let the chord of $\Omega$ be $AD$, cut by $\omega$ at $B$ and $C$ with $AB:BC:CD=1:2:3$. Put $AB=k$, so $AD=6k$; measured from $A$, the points are at $0$, $k$, $3k$ and $6k$. The midpoint of $AD$ is at $3k$: it is $C$.
 
-__What the midpoint gives.__ Let $O$ be the center of $\Omega$. The perpendicular from $O$ to a chord meets it at the chord's midpoint, so $OC\perp AD$. If $C=O$, the chord passes through the center and is a diameter, which is excluded. Otherwise $\angle OCB=90^\circ$. The points $O$, $C$ and $B$ all lie on $\omega$ (the center of $\Omega$ is on $\omega$), so the right angle at $C$ is an angle in a semicircle of $\omega$, and $OB$ is a diameter of $\omega$: $OB=122$.
+__What the midpoint gives.__ Let $O$ be the center of $\Omega$. The perpendicular from $O$ to a chord meets it at the chord's midpoint, so $OC\perp AD$. If $C=O$, the chord passes through the center and is a diameter, which is excluded. Otherwise $\angle OCB=90^\circ$. The points $O$, $C$ and $B$ all lie on $\omega$ (the center of $\Omega$ is on $\omega$), so the right angle at $C$ is an angle in a semicircle of $\omega$, and $OB$ is a diameter of $\omega$: $OB=122$ ({{ref:fig:two-circles-chord}}).
 
 {{fig:two-circles-chord}}
 
@@ -683,7 +683,7 @@ __Checking the configuration.__ With $k=7$, $C$ is the chord's midpoint, so $OC^
       answer: "104", prompt: String.raw`Enter $CE$.`,
       solution: String.raw`__Coordinates.__ Put line $DF$ on the $x$-axis with $D=(0,0)$, so $A=(0,16)$ and $C=(107,0)$. Let $E=(e,0)$ with $0<e<107$; then $F=(e+184,0)$, $H=(e,-17)$ and $G=(e+184,-17)$.
 
-__The center.__ The center of the circle through $A$, $D$, $H$ and $G$ is on the perpendicular bisector of $AD$, the line $y=8$, and on that of $HG$, the line $x=e+92$.
+__The center.__ The center of the circle through $A$, $D$, $H$ and $G$ is on the perpendicular bisector of $AD$, the line $y=8$, and on that of $HG$, the line $x=e+92$ ({{ref:fig:rectangles-circle}}).
 
 {{fig:rectangles-circle}}
 
@@ -720,7 +720,7 @@ __The answer.__ $CD=2x+2=2\sqrt{21}$. As a check, the line is at distance $\sqrt
     "p-hmmt15n": {
       kind: "practice", slug: "2015-hmmt-november-general-4",
       answer: "130pi", prompt: "Enter the area (type pi for π).",
-      solution: String.raw`__The pieces of $CD$.__ By the {{ref:thm-chords}}, $CP\cdot PD=AP\cdot PB=72$, and $CP+PD=22$. So $CP$ and $PD$ are the roots of $t^2-22t+72=0$, namely $4$ and $18$.
+      solution: String.raw`__The pieces of $CD$.__ By the {{ref:thm-chords}}, $CP\cdot PD=AP\cdot PB=72$, and $CP+PD=22$. So $CP$ and $PD$ are the roots of $t^2-22t+72=0$, namely $4$ and $18$ ({{ref:fig:perpendicular-chords}}).
 
 {{fig:perpendicular-chords}}
 
@@ -774,7 +774,7 @@ __The answer.__ $CD=54-24=30$, so $CB^2=30\cdot54=1620$ and $CB=18\sqrt5$. Check
         String.raw`With $PD=2\,PB$ and a $60^\circ$ angle at $P$, what kind of triangle is $PBD$?`
       ],
       answer: "73", prompt: String.raw`Enter $r^2$.`,
-      solution: String.raw`__The other distances from $P$.__ By the {{ref:thm-secants}}, $PC\cdot PD=PB\cdot PA=8\cdot18=144$. With $PC=x$, $x(x+7)=144$, so $x^2+7x-144=(x-9)(x+16)=0$, $PC=9$ and $PD=16$.
+      solution: String.raw`__The other distances from $P$.__ By the {{ref:thm-secants}}, $PC\cdot PD=PB\cdot PA=8\cdot18=144$. With $PC=x$, $x(x+7)=144$, so $x^2+7x-144=(x-9)(x+16)=0$, $PC=9$ and $PD=16$ ({{ref:fig:secants-60}}).
 
 {{fig:secants-60}}
 
@@ -796,7 +796,7 @@ Check with power: $OB^2=OM^2+BM^2=18$, and the {{ref:cor-inside}} requires $AB\c
         String.raw`$P$ is inside the circle on the chord $BC$.`
       ],
       answer: "sqrt(17)", prompt: String.raw`Enter $OP$.`,
-      solution: String.raw`__The radius.__ $\angle BAC=45^\circ$ is an inscribed angle, so the central angle $\angle BOC$ on the same arc is $90^\circ$ (Section G2.2.1). Triangle $BOC$ is an isosceles right triangle with hypotenuse $BC=8$, so $R=OB=4\sqrt2$.
+      solution: String.raw`__The radius.__ $\angle BAC=45^\circ$ is an inscribed angle, so the central angle $\angle BOC$ on the same arc is $90^\circ$ (Section G2.2.1). Triangle $BOC$ is an isosceles right triangle with hypotenuse $BC=8$, so $R=OB=4\sqrt2$ ({{ref:fig:circumcenter-power}}).
 
 {{fig:circumcenter-power}}
 
@@ -812,7 +812,7 @@ __The inside point $D$.__ $D$ is on chord $CE$, so $DC\cdot DE=r^2-OD^2$: $3\cdo
     "p-mbmt19": {
       kind: "practice", slug: "2019-mbmt-upper-geometry-6",
       answer: "7+2sqrt(111)/3", prompt: String.raw`Enter $AB$.`,
-      solution: String.raw`__Two points with known secants.__ Let $s=AB$ and let $T$ be the point where the circle touches $BC$. From $B$, the tangent $BT$ and the secant $BEA$ give $BT^2=BE\cdot BA=s(s-10)$. From $C$, $CT^2=CF\cdot CA=s(s-11)$. And $BT+CT=BC=s$.
+      solution: String.raw`__Two points with known secants.__ Let $s=AB$ and let $T$ be the point where the circle touches $BC$. From $B$, the tangent $BT$ and the secant $BEA$ give $BT^2=BE\cdot BA=s(s-10)$. From $C$, $CT^2=CF\cdot CA=s(s-11)$. And $BT+CT=BC=s$ ({{ref:fig:equilateral-tangent}}).
 
 {{fig:equilateral-tangent}}
 
@@ -834,7 +834,7 @@ __The power of $A$.__ $A$ is outside this circle. Line $AB$ meets it at $O$ and 
     "p-hmmt14t": {
       kind: "practice", slug: "2014-hmmt-february-geometry-2",
       answer: "169/24", prompt: "Enter the radius.",
-      solution: String.raw`__The hidden right triangle.__ Let $T'$ be the point of the circle diametrically opposite $T$. The radius at $T$ is perpendicular to $\ell$, so $TT'\perp\ell$, and $\angle TPT'=90^\circ$ because $TT'$ is a diameter.
+      solution: String.raw`__The hidden right triangle.__ Let $T'$ be the point of the circle diametrically opposite $T$. The radius at $T$ is perpendicular to $\ell$, so $TT'\perp\ell$, and $\angle TPT'=90^\circ$ because $TT'$ is a diameter ({{ref:fig:tangent-line-circle}}).
 
 {{fig:tangent-line-circle}}
 
@@ -900,7 +900,7 @@ The same answer comes without coordinates: $DE^2=2r\cdot 1$, where $1$ is the di
         String.raw`$AB$ is tangent at $A$, so the power of $B$ gives $AB$. Then write the power of $C$ using its distance to $T$.`
       ],
       answer: "7sqrt(3)/3", prompt: String.raw`Enter $\ell$.`,
-      solution: String.raw`__The hidden circle and its tangent.__ The circle $\Gamma$ with center $T$ and radius $\ell$ passes through $A$, $X$ and $Y$. $T$ lies on $AC$ and $AC\perp AB$, so $AB$ is perpendicular to the radius $TA$ at $A$: $AB$ is tangent to $\Gamma$.
+      solution: String.raw`__The hidden circle and its tangent.__ The circle $\Gamma$ with center $T$ and radius $\ell$ passes through $A$, $X$ and $Y$. $T$ lies on $AC$ and $AC\perp AB$, so $AB$ is perpendicular to the radius $TA$ at $A$: $AB$ is tangent to $\Gamma$ ({{ref:fig:right-triangle-circle}}).
 
 {{fig:right-triangle-circle}}
 
@@ -917,7 +917,7 @@ __Check.__ With $A=(0,0)$, $B=(6,0)$ and $C=(0,6\sqrt3)$: $X=(4,2\sqrt3)$, $Y=(\
         String.raw`So $M$ is the midpoint of $PQ$, and the heights $12$ and $3$ give the ratio $MA:MB$.`
       ],
       answer: "315", prompt: String.raw`Enter $AB$.`,
-      solution: String.raw`__The point that sees both circles.__ $A$ and $B$ are at different heights, so line $AB$ meets the $x$-axis at a point $M$, outside segment $AB$ (both points are above the axis). $M$ is on line $AB$, which meets each circle at $A$ and $B$, and on the $x$-axis, which is tangent to $C_1$ at $P$ and to $C_2$ at $Q$. So $MP^2=MA\cdot MB=MQ^2$: $MP=MQ$.
+      solution: String.raw`__The point that sees both circles.__ $A$ and $B$ are at different heights, so line $AB$ meets the $x$-axis at a point $M$, outside segment $AB$ (both points are above the axis). $M$ is on line $AB$, which meets each circle at $A$ and $B$, and on the $x$-axis, which is tangent to $C_1$ at $P$ and to $C_2$ at $Q$. So $MP^2=MA\cdot MB=MQ^2$: $MP=MQ$ ({{ref:fig:two-tangent-circles}}).
 
 {{fig:two-tangent-circles}}
 
@@ -932,7 +932,7 @@ __The ratio.__ The heights of $A$ and $B$ above the axis are $12$ and $3$, and $
         String.raw`The radius to $A$ is perpendicular to $AB$, hence to the parallel chord $PX$, so $A$ lies directly over the midpoint of $PX$; likewise $B$ over the midpoint of $PY$.`
       ],
       answer: "33", prompt: String.raw`Enter $m+n$.`,
-      solution: String.raw`__The midpoint of $AB$.__ Line $PQ$ meets $AB$ at a point $M$. Its power with respect to $\omega_1$ is $MA^2=MP\cdot MQ$ (tangent $MA$), and with respect to $\omega_2$ it is $MB^2=MP\cdot MQ$. So $MA=MB$: $M$ is the midpoint of $AB$.
+      solution: String.raw`__The midpoint of $AB$.__ Line $PQ$ meets $AB$ at a point $M$. Its power with respect to $\omega_1$ is $MA^2=MP\cdot MQ$ (tangent $MA$), and with respect to $\omega_2$ it is $MB^2=MP\cdot MQ$. So $MA=MB$: $M$ is the midpoint of $AB$ ({{ref:fig:two-circles-trapezoid}}).
 
 {{fig:two-circles-trapezoid}}
 
@@ -951,7 +951,7 @@ __The area.__ $\tfrac12(XY+AB)\cdot h=\tfrac12(24+12)\sqrt{15}=18\sqrt{15}$, so 
       answer: "150", prompt: String.raw`Enter $m+n$.`,
       solution: String.raw`__Two tangent lengths from power.__ From $A$, the secant $APQ$ gives the square of the tangent length: $3\cdot12=36$, so the tangents from $A$ have length $6$. From $C$, $CQ\cdot CP=16\cdot25=400$, so the tangent from $C$ has length $20$.
 
-__The tangency points.__ Let the circle touch $AD$ at $K$, $AB$ at $L$ and $BC$ at $M$. $AD\parallel BC$ and both are tangent, so $KM$ is a diameter, perpendicular to both, and the height of the parallelogram is $2r$. $AK=AL=6$, $CM=20$, and $BL=BM=b$ for some $b$.
+__The tangency points.__ Let the circle touch $AD$ at $K$, $AB$ at $L$ and $BC$ at $M$. $AD\parallel BC$ and both are tangent, so $KM$ is a diameter, perpendicular to both, and the height of the parallelogram is $2r$. $AK=AL=6$, $CM=20$, and $BL=BM=b$ for some $b$ ({{ref:fig:parallelogram-circle}}).
 
 {{fig:parallelogram-circle}}
 

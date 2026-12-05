@@ -431,7 +431,18 @@
     if (chapter) { progress().read[chapterKey + "/" + (page || "intro")] = Date.now(); save(); }
     const target = pendingAnchor && document.getElementById(pendingAnchor);
     pendingAnchor = null;
-    if (target) requestAnimationFrame(() => target.scrollIntoView({ block: "start" }));
+    if (target) landOn(target);
+  }
+  // A cross-reference opens its page at the target. Archive statements, figures and math above the
+  // target finish loading after the first scroll and push it down, so the scroll is repeated while
+  // the page settles, and stops as soon as the reader scrolls for themselves.
+  function landOn(el) {
+    const ac = new AbortController(); let moved = false;
+    for (const t of ["wheel", "touchstart", "keydown", "mousedown"]) addEventListener(t, () => { moved = true; }, { once: true, passive: true, signal: ac.signal });
+    const go = () => { if (!moved && el.isConnected) el.scrollIntoView({ block: "start" }); };
+    requestAnimationFrame(go);
+    [250, 700, 1500].forEach(ms => setTimeout(go, ms));
+    setTimeout(() => ac.abort(), 1600);
   }
   function typeset(el) {
     if (root.renderMathInElement) root.renderMathInElement(el, {

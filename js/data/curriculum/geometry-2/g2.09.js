@@ -34,7 +34,7 @@ The set of points equidistant from the focus $(0,p)$ and the directrix $y=-p$ is
 
 {{fig:parabola}}
 
-The last sentence is the parabola's most useful property, and it is just the definition read backward: a distance to the focus, which would need a square root, equals a height plus $p$. Whenever a problem mentions the focus, convert focal distances into heights.
+{{ref:fig:parabola}} shows a point of the parabola at the same distance from the focus and the directrix. The last sentence of the theorem is the parabola's most useful property, and it is just the definition read backward: a distance to the focus, which would need a square root, equals a height plus $p$. Whenever a problem mentions the focus, convert focal distances into heights.
 
 The parameter $p$ is a length, not a coefficient. The graph $y=ax^2$ is $x^2=\frac1ay$, so $4p=\frac1a$ and the focus is at height $\frac1{4a}$: a narrow parabola (large $a$) has its focus close to the vertex. Moving the vertex to $(h,k)$ gives $(x-h)^2=4p(y-k)$; a parabola opening sideways is $y^2=4px$, with focus $(p,0)$.
 
@@ -120,7 +120,7 @@ $$\frac{x^2}{a^2}-\frac{y^2}{b^2}=1.$$
 On it $PF_1=|ex+a|$ and $PF_2=|ex-a|$ with $e=\frac ca>1$; on the right branch ($x\ge a$) these are $ex+a$ and $ex-a$.
 :::
 
-The computation of $PF_1^2$ from the equation is the one in the ellipse proof with the signs of $b^2$ changed, and it gives $\left(a+\frac cax\right)^2$ again. On the right branch $x\ge a$, so both $ex+a$ and $ex-a$ are positive and their difference is $2a$; on the left branch the signs reverse.
+The computation of $PF_1^2$ from the equation is the one in the ellipse proof with the signs of $b^2$ changed, and it gives $\left(a+\frac cax\right)^2$ again. On the right branch $x\ge a$, so both $ex+a$ and $ex-a$ are positive and their difference is $2a$; on the left branch the signs reverse ({{ref:fig:hyperbola}}).
 
 {{fig:hyperbola}}
 
