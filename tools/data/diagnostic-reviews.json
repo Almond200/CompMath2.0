@@ -3438,5 +3438,265 @@
       "elo": 2600,
       "reason": "3100 to 2600. Upgrading the one-way condition to an equivalence turns the permutation into a symmetry of divisibility, and counting divisors and multiples shows only primes with equal ⌊50/p⌋ can move. Constructing that structure and checking which classes are free is substantial, between the 2400 and 2800 anchors."
     }
+  },
+  "2019-bmt-algebra-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley lists the same three pairs. Filtering the six signed divisors modulo three leaves exactly three integral values of b.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2019/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2130,
+      "elo": 1850,
+      "reason": "2130 to 1850. One cubic power-sum identity reduces the problem to the short divisor check of the 2017 AMC 10A #16 (1600) anchor. Recognizing that identity adds a step below the 2000 hidden-identity anchor."
+    }
+  },
+  "2019-bmt-algebra-8": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 67 and exhibits the minimizing tuple. The coprime numerator and denominator give separate divisibility conditions for every representation. The finite numerator check and denominator valuations prove the claimed minimum including unreduced fractions.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2019/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3150,
+      "elo": 2700,
+      "reason": "3150 to 2700. The fourth-root filter and polar computation are linked steps like the 2400 AIME deduction anchor. Proving that the displayed representation minimizes the sum adds independent divisibility bounds, approaching the 2800 AIME I #14 end-proof anchor."
+    }
+  },
+  "2015-pumac-division-a-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton papers give 11. Division B spells out the definition of the orthocenter. Their hypotheses and requested area agree. The altitude condition fixes the product of two tangents; the arithmetic progression fixes their ratio.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2015_GeometryASol.pdf",
+      "https://pumac.princeton.edu/s/PUMaC2015_GeometryBSol.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2250,
+      "reason": "2100 to 2250. Combining the orthocenter product, tangent contact lengths and the ordered progression requires more geometric translation than 2018 AMC 10B #17 (2000), but each deduction is direct once the tangents are named, below the 2400 AIME I #9 anchor."
+    }
+  },
+  "2015-pumac-division-a-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Princeton identifies the ABC circumcircle via the converse of Pascal and quadrilateral Miquel lemmas. The coordinate derivation proves the same locus directly and recovers the variable line in reverse. Both routes give 1291 for the enclosed area coefficient.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2015_GeometryASol.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2790,
+      "elo": 2750,
+      "reason": "2790 to 2750. Identifying a moving intersection with a fixed circumcircle needs either two specialized projective deductions or a representation that eliminates both intercepts, followed by a converse. This fits the 2800 AIME I #14 end-proof anchor much more closely than 2400."
+    }
+  },
+  "2022-smt-algebra-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 25/23. The difference formula telescopes with endpoints 1 and 24. The angles are positive and acute, which fixes the inverse-function branch. No General-paper duplicate was found.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2022/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 1850,
+      "reason": "2300 to 1850. Recognizing one inverse-tangent difference is akin to the hidden identity at 2018 AMC 10B #16 (2000). After that recognition only two endpoints and one reciprocal remain."
+    }
+  },
+  "2022-smt-algebra-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford cycles triples in the graph of the function. Cycling the ordered input pairs gives exactly the same partition and excludes every function. No General-paper duplicate was found.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2022/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2050,
+      "reason": "2400 to 2050. The input-pair permutation is the hidden representation. Its fixed-point obstruction and the residue of the domain size are immediate thereafter, close to the 2018 AMC 10B #16 (2000) identity anchor."
+    }
+  },
+  "2024-bmt-discrete-math-10": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 20616. Four equal sums pair eight labels; double counting corresponds to Hamilton paths and the center rules out a triple overlap. Independent exhaustive enumeration of all 9! grids gave 6832 placements for each unique mode and 40 for each pair of modes.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2024/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2940,
+      "elo": 2550,
+      "reason": "2940 to 2550. The domino model and the Hamilton-path overlap count are two separate representations. Their combination exceeds the linked-deduction 2400 AIME I #9 anchor, while the final exclusion is immediate compared with the 2800 AIME I #14 end proof."
+    }
+  },
+  "2016-pumac-division-a-number-theory-7": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton divisions give 30576. The same interval and congruence appear verbatim. A complete period decouples the exponent from the base, and the local gcd sums give the three official factors.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2016_NumberTheoryASol.pdf",
+      "https://pumac.princeton.edu/s/PUMaC2016_NumberTheoryBSol.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2150,
+      "reason": "2200 to 2150. The power-cycle idea at the 2000 PUMaC B Number Theory #2 anchor must be combined with CRT and a short prime-power count, below the longer sequence of linked steps at 2400."
+    }
+  },
+  "2016-pumac-division-a-number-theory-8": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Princeton gives 1410. The only coupling between local exponent choices is the missing factor of two at the saturated fifth power of 5. The even-prime root count differs at modulus four and is handled separately.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2016_NumberTheoryASol.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2590,
+      "elo": 2450,
+      "reason": "2590 to 2450. Combining local root counts, even-prime exceptions and the final dependency between the 2- and 5-adic exponents matches the linked deductions in 2007 AIME I #9 (2400)."
+    }
+  },
+  "2024-smt-discrete-2": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford reports 9108 by permitting a zero-padded suffix. The printed phrase “1012 digit number” can instead require a nonzero leading digit, giving 9013. The proof compares all smaller first blocks under each reading. Independent Python integer-square-root and JavaScript BigInt computations agree. No General-paper duplicate was found.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2024/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 1750,
+      "reason": "2200 to 1750 on Stanford’s intended reading. Expanding the largest square and bounding the next first block is little beyond the 1600 AMC one-observation anchor. The computational literal variant is documented separately and does not set the contest rating."
+    }
+  },
+  "2024-smt-discrete-9": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 128. The normalized convolution square root is determined by its prime-power coefficients. The odd factors only decrease its 2-adic valuation; directly checking the first seven central binomial coefficients suffices to establish minimality. No General-paper copy was found.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2024/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2900,
+      "elo": 2600,
+      "reason": "2900 to 2600. The convolution square root and the prime-power generating function go beyond the 2400 linked-deduction anchor. A short valuation bound and seven coefficients finish the minimality proof before the 2800 AIME I #14 threshold."
+    }
+  },
+  "2019-bmt-discrete-math-8": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 218. Splitting on the origin of the factor five in the totient gives exactly five integers.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2019/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2190,
+      "elo": 1900,
+      "reason": "2190 to 1900. Restricting prime factors and finding the source of one factor of five is slightly below the 2018 PUMaC B Number Theory #2 power-cycle anchor at 2000."
+    }
+  },
+  "2019-bmt-discrete-math-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley uses the same logarithmic derivative and gives 14. The nonzero denominator at one justifies evaluation.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2019/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2290,
+      "elo": 1950,
+      "reason": "2290 to 1950. A single polynomial product identity collapses all fourteen fractions, similar to the hidden identity in 2018 AMC 10B #16 (2000)."
+    }
+  },
+  "2019-pumac-division-a-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton solutions give 16. The empty sector determines the 120-degree angle at Z. Using secant in the right triangle gives the official cubic directly without an extra cyclic-quadrilateral construction.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2019Geometry_A-SOLS.pdf",
+      "https://pumac.princeton.edu/s/2019Geometry_B-SOLS.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2100,
+      "reason": "2050 to 2100. Two angle translations and a right-triangle substitution produce one factorable cubic, just above the 2018 AMC 10B #17 geometric anchor at 2000."
+    }
+  },
+  "2019-pumac-division-a-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton divisions explicitly accept 6065 and 4046 according to the corner convention. The common hull and exponent follow from half-step midpoint positions. The algebraic-integer observation also proves that powers one through three cannot use a rational coefficient.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2019Geometry_A-SOLS.pdf",
+      "https://pumac.princeton.edu/s/2019Geometry_B-SOLS.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3500,
+      "elo": 2550,
+      "reason": "3500 to 2550. The essential step is distinguishing the order of the moving midpoint from its convex hull. Half-angle simplification and the justification of minimal exponent add work beyond the 2400 AIME I #9 anchor but fall below the 2800 end-proof anchor."
+    }
+  },
+  "2025-smt-discrete-3": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford’s Discrete #3 and General #15 give the same diagram problem and answer 79. After fixing the corner cells, the six outer choices split into disjoint three-cell detours.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2025/discrete-solutions.pdf",
+      "https://www.stanfordmathtournament.org/pdfs/smt2025/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 1900,
+      "reason": "2200 to 1900. Conditioning on one central diagonal and counting two overlapping detours is a modest extension of the 1600 seating-case anchor, below the 2000 hidden-representation anchor."
+    }
+  },
+  "2025-smt-discrete-4": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 90. The divisor count permits exactly two exponent patterns. The globally smallest product is a square, so equality in the AM–GM bound is attainable. The 2025 General paper has no matching problem.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2025/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 1650,
+      "reason": "2000 to 1650. After the short divisor-count classification, equality is attained by an equal pair. This is close to the 2017 AMC 10A #16 divisibility anchor at 1600."
+    }
   }
 }

@@ -1,5 +1,740 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2025-smt-discrete-4": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Factor the divisor count to list exponent patterns. Minimize the odd product before asking whether its factors can be equal.",
+    "check": "The two odd numbers may coincide. Test equality in AM–GM against the divisor count of their product.",
+    "diagnostic": {
+      "question": "Which part of minimizing the sum of the two odd numbers needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Converting a divisor count",
+          "task": "Write fifteen as a product of integers greater than one and subtract one from each factor to recover exponents.",
+          "card": "number-of-divisors"
+        },
+        "starting": {
+          "label": "Using oddness",
+          "task": "Choose the smallest eligible primes for each exponent pattern, checking that distinct prime bases are required."
+        },
+        "recognition": {
+          "label": "Assigning the larger exponent",
+          "task": "Compare three to the fourth times five squared with five to the fourth times three squared."
+        },
+        "carelessness": {
+          "label": "Comparing the single-prime case",
+          "task": "Bound the smallest odd fourteenth power against the smallest product with two prime divisors."
+        },
+        "timing": {
+          "label": "Moving from product to sum",
+          "task": "Use AM–GM for positive factors and decide whether the smallest product admits equal factors.",
+          "card": "am-gm"
+        },
+        "connect": {
+          "label": "Testing equality",
+          "task": "Factor 45 squared and compute its divisor count directly."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Explain why a larger product cannot yield a sum below the sum of the pair (45,45)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-discrete-3": {
+    "practiceCard": "casework-method",
+    "insight": "Fix the two corners first. Split on the central cell and draw only diagonals reachable from a vertex with even coordinate sum.",
+    "check": "In the detour case both routes may be present in a single drawing. Subtract that one double count.",
+    "diagnostic": {
+      "question": "Which part of counting the diagonal paths needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Identifying forced cells",
+          "task": "Look at the bottom-left and top-right vertices and mark the only diagonal that can meet each."
+        },
+        "starting": {
+          "label": "Splitting on the middle cell",
+          "task": "Draw both orientations of the central diagonal. Identify which orientation immediately joins the forced corner edges.",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Finding the two detours",
+          "task": "Starting at (1,1), follow only vertices of even coordinate sum to reach (2,2) without crossing the central cell."
+        },
+        "carelessness": {
+          "label": "Counting the free diagonals",
+          "task": "After fixing a specific three-cell detour, count how many of the nine cells still have a free choice."
+        },
+        "timing": {
+          "label": "Avoiding double counting",
+          "task": "Draw the unique configuration in which both three-cell detours work. Use it to correct the sum.",
+          "card": "inclusion-exclusion"
+        },
+        "connect": {
+          "label": "Separating paths from drawings",
+          "task": "For a fixed orientation of all nine cells, decide whether two successful paths should contribute once or twice."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Split your final count into drawings with the direct central link and drawings that require a detour."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-a-geometry-6": {
+    "practiceCard": "regular-polygon-area",
+    "insight": "Freeze the ants whenever one reaches a vertex. Their midpoint lies halfway between the circumradius and apothem, and between these events it moves along a straight line.",
+    "check": "The outer boundary of the star and the traced path have different corner counts. Compute the convex hull area once and apply each accepted convention.",
+    "diagnostic": {
+      "question": "Which part of tracking the midpoint or its convex hull needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Locating the midpoint events",
+          "task": "Join the vertex and the opposite side midpoint through the center. Subtract the apothem from the circumradius and halve the result.",
+          "card": "distance-midpoint"
+        },
+        "starting": {
+          "label": "Finding the order of the tips",
+          "task": "Follow the ants for half a side. Count how many vertex positions separate the old vertex from the new one."
+        },
+        "recognition": {
+          "label": "Showing the hull is regular",
+          "task": "Show the jump size is coprime to 2019 and that every intermediate midpoint stays on a segment between consecutive events."
+        },
+        "carelessness": {
+          "label": "Simplifying the hull radius",
+          "task": "Apply the half-angle identities to the difference between the circumradius and the apothem.",
+          "card": "double-angle"
+        },
+        "timing": {
+          "label": "Computing the hull area",
+          "task": "Divide the convex hull into central triangles using the tip radius, then compare the result to the printed form.",
+          "card": "regular-polygon-area"
+        },
+        "connect": {
+          "label": "Distinguishing the corner conventions",
+          "task": "Draw the five-point analogue. Count turns along its traced path and corners around its exterior outline separately."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your area coefficient and exponent before deciding which of the two accepted corner conventions you used."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-a-geometry-5": {
+    "practiceCard": "law-of-cosines",
+    "insight": "Start at the tangent intersection to find the center distance. The angle shared by the two triangles then expresses both XC and XY with one variable.",
+    "check": "The angle at A in triangle ACX is supplementary to CAB. Check the sign of its cosine before solving the cubic.",
+    "diagnostic": {
+      "question": "Which connection between the two circles needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Reading the empty sector",
+          "task": "Draw the radii normal to the two tangents. Identify which supplementary angle is AZC."
+        },
+        "starting": {
+          "label": "Computing the center separation",
+          "task": "Apply the cosine law to the triangle formed by Z and the two circle centers.",
+          "card": "law-of-cosines"
+        },
+        "recognition": {
+          "label": "Using the right angle at C",
+          "task": "Use opposite diameter rays CD and CY to show XC is perpendicular to CY. Express XC squared in terms of XY.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Reversing the radius at A",
+          "task": "Compare rays AB and AX before writing the cosine of angle CAX."
+        },
+        "timing": {
+          "label": "Eliminating an angle",
+          "task": "Use CY=1 and angle XYC to express cos(CAB) as the reciprocal of XY."
+        },
+        "connect": {
+          "label": "Factoring the resulting cubic",
+          "task": "Try the negative square root of three as a root, then use the quadratic factor to identify the positive length."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that the distance you obtain is positive and satisfies both formulas for XC squared."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmt-discrete-math-9": {
+    "practiceCard": "products-over-roots",
+    "insight": "Recognize the denominators as one minus each root of the same polynomial. Differentiate the polynomial in product form.",
+    "check": "Reduce the fourteenth power of z modulo its order eight, then match the requested minus sign when reading off b.",
+    "diagnostic": {
+      "question": "Which step in summing the fourteen reciprocals needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Identifying the polynomial",
+          "task": "Raise each rotated copy of z to the fourteenth power and show the copies are distinct.",
+          "card": "roots-of-unity"
+        },
+        "starting": {
+          "label": "Matching the reciprocals",
+          "task": "Differentiate the product over all roots and divide by the original product.",
+          "card": "products-over-roots"
+        },
+        "recognition": {
+          "label": "Choosing the evaluation point",
+          "task": "Compare the variable denominator t minus a root with the denominator in the printed sum."
+        },
+        "carelessness": {
+          "label": "Reducing the complex phase",
+          "task": "Express z as an eighth root of unity and determine its fourteenth power."
+        },
+        "timing": {
+          "label": "Avoiding fourteen evaluations",
+          "task": "Compute the derivative of the two-term polynomial before substituting t=1."
+        },
+        "connect": {
+          "label": "Reading the imaginary coefficient",
+          "task": "Rationalize the denominator and compare the result term by term with a−bi."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use the finite geometric-series identity on each reciprocal and check which powers survive the sum over rotations."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmt-discrete-math-8": {
+    "practiceCard": "eulers-totient",
+    "insight": "For each prime divisor of n, its predecessor divides twenty. Track which allowed prime power can contribute a factor of five to the totient.",
+    "check": "Multiplying an odd n by two preserves its totient. Include this possibility whenever it produces a distinct integer.",
+    "diagnostic": {
+      "question": "Which part of reversing the totient needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Restricting candidate primes",
+          "task": "Add one to each positive divisor of twenty and keep only prime results.",
+          "card": "eulers-totient"
+        },
+        "starting": {
+          "label": "Bounding the prime exponents",
+          "task": "Use the prime-power totient formula to bound the exponent of each allowed prime.",
+          "card": "exponent-tracking"
+        },
+        "recognition": {
+          "label": "Locating the factor five",
+          "task": "Identify the two sources of five in the product formula and explain why they cannot occur together."
+        },
+        "carelessness": {
+          "label": "Including an optional factor two",
+          "task": "In the case with a factor 25, list all coprime multipliers whose totient equals one."
+        },
+        "timing": {
+          "label": "Enumerating the remaining totient two",
+          "task": "When eleven divides n, find every possible coprime multiplier of totient two."
+        },
+        "connect": {
+          "label": "Checking the final list",
+          "task": "Compute the totient directly for each of the five candidates and add the candidates themselves."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Show why your list excludes every integer with both a prime factor 11 and a factor of 25."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-discrete-9": {
+    "practiceCard": "dirichlet-convolution",
+    "insight": "Normalize by the square of n so the right side becomes a divisor convolution equal to a constant. Study powers of one prime before combining primes.",
+    "check": "Check both signs at n=1 and explain why an odd prime factor cannot supply a missing factor of two in the denominator.",
+    "diagnostic": {
+      "question": "Which part of the convolution or the minimum needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Normalizing the divisor sum",
+          "task": "Substitute g(n)=8f(n)/n² into every term of the divisor sum and cancel the common factor.",
+          "card": "dirichlet-convolution"
+        },
+        "starting": {
+          "label": "Handling the sign",
+          "task": "Determine the two possible values at one. Explain how changing the sign at every input affects integrality."
+        },
+        "recognition": {
+          "label": "Finding the prime-power coefficients",
+          "task": "Write the convolution at a prime power as an ordinary coefficient sum and take the generating-function square root."
+        },
+        "carelessness": {
+          "label": "Justifying multiplicativity",
+          "task": "Extend the prime-power values by products. Check the divisor equation and use the two end terms to prove uniqueness.",
+          "card": "multiplicative-functions"
+        },
+        "timing": {
+          "label": "Reducing the minimality search",
+          "task": "For an odd prime factor compare the central binomial coefficient to its full binomial row sum. Deduce what happens to the power of two."
+        },
+        "connect": {
+          "label": "Testing powers of two",
+          "task": "List the central binomial coefficients through exponent seven and check divisibility by eight."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Verify that f(128) is an integer for either sign and explain why the test covers smaller inputs with odd factors."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-discrete-2": {
+    "practiceCard": "squeeze-between-squares",
+    "insight": "Write the number as a first block times a power of ten plus a suffix. Square the largest possible root first and compare the next smaller root.",
+    "check": "Check whether you treated the suffix as a padded block or as a number with exactly 1012 decimal digits. The two readings have different unique maximizers.",
+    "diagnostic": {
+      "question": "Which part of maximizing the block difference needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Splitting the square into blocks",
+          "task": "Divide the square by ten to the power 1012. Identify the quotient and remainder.",
+          "card": "digit-manipulation"
+        },
+        "starting": {
+          "label": "Choosing the largest eligible root",
+          "task": "Use the strict upper bound of ten to the power 2024 on the square to bound its integer root."
+        },
+        "recognition": {
+          "label": "Comparing the nearest competitor",
+          "task": "Expand the next smaller square and bound every other first block by its first block.",
+          "card": "squeeze-between-squares"
+        },
+        "carelessness": {
+          "label": "Counting the digits of the extremizer",
+          "task": "Write the blocks for the official square separately. Count the nines, the eight, and the final one."
+        },
+        "timing": {
+          "label": "Bounding instead of searching",
+          "task": "Use nonnegativity of the suffix to turn the bound on the first block into a bound on every smaller score."
+        },
+        "connect": {
+          "label": "Interpreting a leading zero",
+          "task": "If the suffix must have 1012 digits, impose the lower bound M/10 and find the first admissible t for roots M−t."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "State your suffix convention and compare your proposed square with a bound that covers every competing root."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-pumac-division-a-number-theory-8": {
+    "practiceCard": "p-adic-valuation",
+    "insight": "Count roots locally by comparing twice the valuation of k with the modulus exponent. Separate odd moduli from powers of two before multiplying.",
+    "check": "When v₅(k)=5, the congruence at 5 is a zero-square condition. Its local count loses the factor of two supplied by the two unit signs.",
+    "diagnostic": {
+      "question": "Which local root count caused the divisibility error?",
+      "choices": {
+        "concept": {
+          "label": "Splitting the modulus",
+          "task": "Explain why local solutions combine independently and why the local counts multiply.",
+          "card": "crt"
+        },
+        "starting": {
+          "label": "Recognizing saturation",
+          "task": "When twice the valuation reaches the modulus exponent, count x whose square is zero.",
+          "card": "p-adic-valuation"
+        },
+        "recognition": {
+          "label": "Counting the unit lifts",
+          "task": "After dividing by the common square power, determine how many lifts of each unit solution remain."
+        },
+        "carelessness": {
+          "label": "Treating modulus four separately",
+          "task": "At v₂(k)=3, calculate the reduced modulus and count its odd unit roots directly."
+        },
+        "timing": {
+          "label": "Bounding possible prime factors",
+          "task": "Factor all possible local counts and identify which primes may occur in a divisor of their product."
+        },
+        "connect": {
+          "label": "Coupling the exponents",
+          "task": "Compare the powers of two supplied by 3, 5 and 7 when the exponent of 5 is four and when it is five."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Build a two-row count split at v₅(k)=5 and check the allowed upper bound on v₂(k) in each row."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-pumac-division-a-number-theory-7": {
+    "practiceCard": "crt",
+    "insight": "Track the residue of n modulo 2017 separately from its residue modulo 2016. A primitive-root exponent turns the power condition into divisibility of a product.",
+    "check": "The interval covers a full joint period. Its potentially disputed endpoints both fail the original condition.",
+    "diagnostic": {
+      "question": "Which part of counting the self-powers needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Separating the two moduli",
+          "task": "Write down the modulus that determines the base and the modulus that determines its exponent. Check their gcd.",
+          "card": "crt"
+        },
+        "starting": {
+          "label": "Choosing a primitive root",
+          "task": "Express a nonzero residue modulo 2017 as a power of one generator and translate the congruence.",
+          "card": "multiplicative-order"
+        },
+        "recognition": {
+          "label": "Counting generator exponents",
+          "task": "For fixed t, count the j modulo 2016 with 2016 dividing jt. Test the formula at t=0."
+        },
+        "carelessness": {
+          "label": "Checking the interval endpoints",
+          "task": "Find the length of a joint period and evaluate the original congruence at both printed endpoints."
+        },
+        "timing": {
+          "label": "Factoring the gcd sum",
+          "task": "Decompose 2016 into prime powers and use CRT to factor the sum over its complete residue system.",
+          "card": "multiplicative-functions"
+        },
+        "connect": {
+          "label": "Summing at a prime power",
+          "task": "For a fixed valuation below e, multiply the number of residues by their gcd with the modulus. Treat the zero residue separately."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare your local counts for moduli 32, 9 and 7 before multiplying them."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmt-discrete-math-10": {
+    "practiceCard": "tiling-a-board",
+    "insight": "Color the grid before placing digits. Each repeated sum pairs distinct labels on disjoint sides, so a choice of that sum produces a domino tiling with one uncovered cell.",
+    "check": "For two repeated sums, follow their forced edges alternately. Count the directed chain once for each starting cell and check whether three sums could coexist.",
+    "diagnostic": {
+      "question": "Which part of the grid count needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Turning repeated sums into dominoes",
+          "task": "Prove two distinct edges of equal sum cannot meet, then determine the three possible unused labels.",
+          "card": "tiling-a-board"
+        },
+        "starting": {
+          "label": "Counting the uncovered-cell positions",
+          "task": "Color the board like a checkerboard. Test a center hole and a corner hole separately."
+        },
+        "recognition": {
+          "label": "Assigning the four label pairs",
+          "task": "Fix one permitted sum and one tiling. Assign the pairs to dominoes, then choose the orientation of each pair."
+        },
+        "carelessness": {
+          "label": "Respecting path orientation",
+          "task": "Write the nine labels in their forced order for sums 9 and 10. Decide whether reversing the board path changes the placement."
+        },
+        "timing": {
+          "label": "Counting the double intersections",
+          "task": "Draw the paths starting at the center and at one fixed corner. Use board symmetry only after counting both.",
+          "card": "inclusion-exclusion"
+        },
+        "connect": {
+          "label": "Excluding three simultaneous modes",
+          "task": "Compare the twelve grid edges with the four distinct sums incident with the center."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that each single-sum count is 6912 and that your overlap count is 40 for each unordered pair of sums."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-smt-algebra-7": {
+    "practiceCard": "permutation-cycle-structure",
+    "insight": "Give the output on one ordered pair a name and follow what the identity forces on the next two ordered pairs.",
+    "check": "The diagonal rule excludes one-cycles. The whole domain has one member left over modulo three.",
+    "diagnostic": {
+      "question": "Which step in ruling out these functions needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Recognizing the cycle",
+          "task": "Set c=f(a,b). Apply the identity twice to compute f(b,c) and f(c,a).",
+          "card": "permutation-cycle-structure"
+        },
+        "starting": {
+          "label": "Choosing which objects to count",
+          "task": "Count ordered inputs in M times M. Each has exactly one output, so triples in the graph give the same count."
+        },
+        "recognition": {
+          "label": "Defining the permutation",
+          "task": "Map an ordered input to its second component paired with its output. Compute its third iterate."
+        },
+        "carelessness": {
+          "label": "Ruling out a shorter orbit",
+          "task": "A cycle length must divide three. Write down all equalities a fixed ordered pair would force."
+        },
+        "timing": {
+          "label": "Avoiding function enumeration",
+          "task": "Compute the size of the ordered domain modulo three before attempting to construct any tables."
+        },
+        "connect": {
+          "label": "Using the diagonal restriction",
+          "task": "Trace what happens when a pair has equal coordinates but its output is a different element."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check whether your counting argument partitions every ordered pair exactly once, including diagonal pairs."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-smt-algebra-6": {
+    "practiceCard": "arctan-telescoping",
+    "insight": "Sum the consecutive even integers first. The product of consecutive integers then appears in the denominator of the tangent difference formula.",
+    "check": "The last upper index is 24. The final function is cotangent, so invert the tangent of the surviving angle.",
+    "diagnostic": {
+      "question": "Which step in telescoping the inverse cotangents needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Recognizing the inverse-tangent difference",
+          "task": "Compute the tangent of arctan(n+1) minus arctan(n) and compare its denominator with the inner sum.",
+          "card": "arctan-telescoping"
+        },
+        "starting": {
+          "label": "Simplifying the inner sum",
+          "task": "Factor out two and use the sum of the first n integers before applying any angle identities."
+        },
+        "recognition": {
+          "label": "Justifying the branch",
+          "task": "Bound the difference of the two positive arctangents between zero and a right angle."
+        },
+        "carelessness": {
+          "label": "Keeping the correct endpoints",
+          "task": "Write out the first two summands and the last summand and identify exactly which two angles survive."
+        },
+        "timing": {
+          "label": "Avoiding individual angle evaluations",
+          "task": "Cancel consecutive inverse tangents symbolically before using the difference formula at the endpoints."
+        },
+        "connect": {
+          "label": "Converting the result to cotangent",
+          "task": "Take the tangent of the remaining angle and invert its value once.",
+          "card": "angle-addition"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Verify the formula for a single summand at n=1 and check the upper endpoint of the full sum."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-pumac-division-a-geometry-7": {
+    "practiceCard": "circle-equation",
+    "insight": "Take the common intersection D as origin. For any circle through D, the squared norm equals a real linear form, so the two intercepts can be eliminated.",
+    "check": "Test the final circle at A, B and C. Reverse the intercept substitution at an ordinary point before using the circumradius.",
+    "diagnostic": {
+      "question": "Which step in determining the moving intersection needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Writing circles through the origin",
+          "task": "Write a circle through D as squared norm equal to a linear form. Determine that form by evaluating it at B and Q.",
+          "card": "circle-equation"
+        },
+        "starting": {
+          "label": "Encoding the two similar triangles",
+          "task": "Set D=0, B=1 and C=z. Use the order of vertices and the position of D to express A in z.",
+          "card": "complex-bash"
+        },
+        "recognition": {
+          "label": "Using the isosceles condition",
+          "task": "Factor 1−z² in the equality of distances AB and AC. Deduce an equation for z plus its conjugate."
+        },
+        "carelessness": {
+          "label": "Distinguishing oblique coordinates",
+          "task": "Expand the squared length of x+yz. Keep the cross term involving z plus its conjugate."
+        },
+        "timing": {
+          "label": "Eliminating both moving intercepts",
+          "task": "Solve one circle equation for p and the other for q, then use the intercept form of the line at A."
+        },
+        "connect": {
+          "label": "Establishing the full locus",
+          "task": "Starting from an ordinary point on the resulting circle, recover P and Q and check that their line passes through A."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Once the circumcircle is identified, restore the original side lengths and compute its squared radius from the base and altitude.",
+          "card": "circumradius-area"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-pumac-division-a-geometry-6": {
+    "practiceCard": "orthocenter-properties",
+    "insight": "The equality on the altitude fixes the product tan B tan C. Express the tangent triangle’s sides through three individual contact lengths before using the progression.",
+    "check": "The desired area belongs to the inscribed triangle with circumradius one. Convert the three tangents back to sines.",
+    "diagnostic": {
+      "question": "Which connection between the two triangles needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Using the midpoint on the altitude",
+          "task": "Place the foot at the origin. Take the dot product of BH and AC to determine the signed product of the base coordinates.",
+          "card": "orthocenter-properties"
+        },
+        "starting": {
+          "label": "Finding the contact lengths",
+          "task": "Draw the two radii to a pair of contacts and bisect their central angle. Express the tangent segment using the inscribed angle.",
+          "card": "incircle-tangent-lengths"
+        },
+        "recognition": {
+          "label": "Transferring the progression",
+          "task": "Write each side of the tangent triangle as the total of all three contact lengths minus one length. Find the middle term."
+        },
+        "carelessness": {
+          "label": "Ordering the three tangents",
+          "task": "Use their positive product and the angle addition formula to decide which tangent must be the largest."
+        },
+        "timing": {
+          "label": "Solving the two conditions",
+          "task": "Combine the progression with tan A=tan B+tan C before substituting the known product."
+        },
+        "connect": {
+          "label": "Returning to the inscribed area",
+          "task": "Use a=2R sin A and the other two sine-law identities to express the area in the three sines.",
+          "card": "trig-area-circumradius"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your three angles give both the midpoint condition and three tangent-triangle sides in arithmetic progression."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmt-algebra-8": {
+    "practiceCard": "roots-of-unity-filter",
+    "insight": "Attach a variable to the number of heads and average over the fourth roots of unity. After computing the probability, reduce the correction term before considering alternative representations.",
+    "check": "An explicit tuple gives an upper bound. Prove lower bounds on the two partial sums that still hold if the fraction has been scaled.",
+    "diagnostic": {
+      "question": "Which step in filtering or minimizing the coin probability needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Filtering exponents modulo four",
+          "task": "Average 1, iᵏ, (−1)ᵏ and (−i)ᵏ for each residue of k modulo four.",
+          "card": "roots-of-unity-filter"
+        },
+        "starting": {
+          "label": "Building the generating polynomial",
+          "task": "Mark each head with t and each tail with 1. Write the polynomial for 100 independent flips.",
+          "card": "binomial-probability"
+        },
+        "recognition": {
+          "label": "Evaluating the conjugate pair",
+          "task": "Find the modulus and argument of q+ip, then take the real part of its hundredth power.",
+          "card": "de-moivre"
+        },
+        "carelessness": {
+          "label": "Reducing the high-angle cosine",
+          "task": "Reduce 100 times 75 degrees modulo 360 before substituting its cosine."
+        },
+        "timing": {
+          "label": "Bounding the numerator search",
+          "task": "Assume a+b is at most 28. Filter the resulting pairs by size, then by powers modulo 25 and 125."
+        },
+        "connect": {
+          "label": "Handling unreduced fractions",
+          "task": "Prove the reduced denominator divides c times d to the e. Under a sum budget of 37, count how many factors of three d can supply."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your two lower bounds sum to 67 and give one tuple that attains both simultaneously."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmt-algebra-7": {
+    "practiceCard": "newtons-sums",
+    "insight": "Write the cubic power sum in the three elementary symmetric sums. The fractional constant disappears when multiplied by three.",
+    "check": "Include both signs of each divisor of four, then test which sign gives integral b.",
+    "diagnostic": {
+      "question": "Where did you lose a possible coefficient pair?",
+      "choices": {
+        "concept": {
+          "label": "Converting cubes to coefficients",
+          "task": "Write the identity for the sum of three cubes in terms of the root sum, pair sum and product.",
+          "card": "newtons-sums"
+        },
+        "starting": {
+          "label": "Assigning the signs in Vieta",
+          "task": "Read the three symmetric sums from the monic cubic. Check the sign of the product against the positive constant term."
+        },
+        "recognition": {
+          "label": "Seeing the divisor restriction",
+          "task": "Rearrange the zero cube sum so that one side is four and the other visibly has a factor a.",
+          "card": "factor-pair-counting"
+        },
+        "carelessness": {
+          "label": "Including negative values of a",
+          "task": "List all six signed divisors of four. Circle the three congruent to two modulo three."
+        },
+        "timing": {
+          "label": "Filtering before substitution",
+          "task": "Reduce the cubic equation modulo three and use the fact that the cube of any residue equals that residue."
+        },
+        "connect": {
+          "label": "Checking sufficiency",
+          "task": "Calculate b for each surviving a and substitute it into the cubic power sum."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare your coefficient pairs with the signed divisor condition and verify each one without solving the cubic."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2014-smt-algebra-4": {
     "practiceCard": "quadratic-root-location",
     "insight": "Only the signs are prescribed; the sizes of x₁, x₂ and x₃ are free. The equation is a sum of three nonzero terms, so it can vanish exactly when those terms do not all have the same sign.",

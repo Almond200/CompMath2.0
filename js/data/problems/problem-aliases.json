@@ -690,5 +690,10 @@
   "2014-smt-general-3": "2014-smt-advanced-1",
   "2014-smt-general-17": "2014-smt-advanced-3",
   "2014-smt-general-22": "2014-smt-advanced-4",
-  "2014-smt-general-24": "2014-smt-advanced-5"
+  "2014-smt-general-24": "2014-smt-advanced-5",
+  "2015-pumac-division-b-geometry-8": "2015-pumac-division-a-geometry-6",
+  "2016-pumac-division-b-number-theory-8": "2016-pumac-division-a-number-theory-7",
+  "2019-pumac-division-b-geometry-6": "2019-pumac-division-a-geometry-5",
+  "2019-pumac-division-b-geometry-7": "2019-pumac-division-a-geometry-6",
+  "2025-smt-general-15": "2025-smt-discrete-3"
 }

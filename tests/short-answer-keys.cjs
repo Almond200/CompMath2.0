@@ -667,6 +667,12 @@ for (const [slug, correct, former] of [
   check(slug, correct, 'Correct');
   check(slug, former, 'Incorrect');
 }
+const splitSquare = '2024-smt-discrete-2';
+check(splitSquare, '9108', 'Correct');
+check(splitSquare, '9013', 'Correct');
+check(splitSquare, '9090', 'Incorrect');
+assert.match(notes[splitSquare], /zero-padded/);
+
 const kite = '2020-smt-geometry-4';
 check(kite, '25', 'Correct');
 check(kite, '5', 'Correct');
