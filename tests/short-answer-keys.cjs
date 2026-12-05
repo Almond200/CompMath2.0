@@ -650,6 +650,10 @@ for (const slug of ['tiny-value', 'exact-one', 'factored-power', 'irrational-sum
 // Radical transcription errors can still produce valid, parseable key expressions.
 for (const [slug, correct, former] of [
   ['2013-smt-general-24', '2-sqrt(3)', '-2sqrt(3)'],
+  ['2018-smt-geometry-4', '2/(2+sqrt(3))', '-42sqrt(3)'],
+  ['2020-smt-algebra-5', 'sqrt(10100)', 'sqrt(10101)'],
+  ['2023-smt-algebra-7', 'sqrt(17/4)', '17/2'],
+  ['2023-smt-general-25', 'sqrt(17/4)', '17/2'],
   ['2023-smt-geometry-5', 'sqrt(12288)', 'sqrt(643)'],
   ['2023-smt-general-24', 'sqrt(12288)', 'sqrt(643)'],
   ['2012-hmmt-november-general-9', 'sqrt(145/81)', '145/9']
@@ -657,6 +661,17 @@ for (const [slug, correct, former] of [
   check(slug, correct, 'Correct');
   check(slug, former, 'Incorrect');
 }
+const kite = '2020-smt-geometry-4';
+check(kite, '25', 'Correct');
+check(kite, '5', 'Correct');
+check(kite, '15', 'Incorrect');
+assert.match(notes[kite], /concave/);
+
+const quartics = '2023-pumac-division-a-algebra-7';
+check(quartics, '(120*1643751-1)/119', 'Correct');
+check(quartics, '1643751', 'Incorrect');
+assert.match(notes[quartics], /119 quartics/);
+
 const spider = '2020-duke-math-meet-individual-7';
 assert(practice.needsSelfCheck({}, spider));
 assert.match(notes[spider], /5\/36/);

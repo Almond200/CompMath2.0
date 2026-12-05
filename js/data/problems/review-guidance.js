@@ -1,5 +1,4933 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2018-smt-geometry-5": {
+    "practiceCard": "law-of-sines",
+    "insight": "Express DE/EC by bisecting the small isosceles triangle. Express AB/BC using the sine law in the original triangle, keeping track of which angle is opposite each side.",
+    "check": "The two equal angles in DEC are the base angles. After finding C, subtract it from 180° and divide by two.",
+    "diagnostic": {
+      "question": "Which step in finding the base angle DEC needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Identifying the equal sides",
+          "task": "Match the equal angles at D and E with their opposite sides, then drop the perpendicular from C to the base.",
+          "card": "isosceles-triangle"
+        },
+        "starting": {
+          "label": "Using the given side ratio",
+          "task": "In triangle ABC match AB with angle C and BC with angle A before applying the sine law.",
+          "card": "law-of-sines"
+        },
+        "recognition": {
+          "label": "Simplifying the angle equation",
+          "task": "Expand sin C with the half-angle double-angle identity and cancel the positive common factor."
+        },
+        "carelessness": {
+          "label": "Selecting the obtuse branch",
+          "task": "Compare the ranges of A and 90°+C/2, and use injectivity of sine on that interval."
+        },
+        "timing": {
+          "label": "Finding C before the requested angle",
+          "task": "Combine A=90°+C/2 with the angle sum in ABC, then return to the small isosceles triangle.",
+          "card": "angle-chasing"
+        },
+        "connect": {
+          "label": "Checking the result against the givens",
+          "task": "Verify that C=10° gives an obtuse A and that both sides of the original ratio coincide."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the three angles in ABC and the three in DEC separately; the requested angle is at E."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-geometry-4": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "The three squares share a circumcircle. Their sides already give the apothem of the inner dodecagon; compare it with the apothem of the outer one.",
+    "check": "The contained area ratio must be positive and below one. Check that 4−2√3 satisfies both bounds.",
+    "diagnostic": {
+      "question": "Which step in comparing the dodecagon areas needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Identifying the intersection polygon",
+          "task": "Rotate the three-square configuration by 30°. Track the twelve supporting lines and their common distance from the center.",
+          "card": "regular-dodecagon"
+        },
+        "starting": {
+          "label": "Finding the square apothem",
+          "task": "Take the right triangle from the common center to a square vertex and a side midpoint. Express the apothem in terms of R."
+        },
+        "recognition": {
+          "label": "Finding the outer apothem",
+          "task": "Bisect a 30° central angle of the original dodecagon and find the perpendicular distance to a side."
+        },
+        "carelessness": {
+          "label": "Comparing area instead of length",
+          "task": "Decide which apothem belongs in the numerator, and square the linear ratio.",
+          "card": "similar-figures-ratios"
+        },
+        "timing": {
+          "label": "Simplifying the half-angle expression",
+          "task": "Apply 2cos²15°=1+cos30° before rationalizing the final denominator."
+        },
+        "connect": {
+          "label": "Checking the sign and scale",
+          "task": "Compare both apothems with R, then use containment to check whether your final area ratio is plausible."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check whether the square of your side-length ratio agrees with 1/(1+cos30°)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-pumac-division-a-number-theory-8": {
+    "practiceCard": "legendres-formula",
+    "insight": "Translate the digit sums into valuations of one binomial coefficient. Modulo four, an odd integer remembers whether its prime factors congruent to three occur an even or odd total number of times.",
+    "check": "Both endpoint binomial coefficients equal one. The problem excludes x=0 and x=n, so remove two after counting the full row.",
+    "diagnostic": {
+      "question": "Which part of counting the qualifying digit sums needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Recognizing the binomial valuation",
+          "task": "Apply Legendre’s formula to n!, x! and (n−x)!, then subtract the three valuations.",
+          "card": "legendres-formula"
+        },
+        "starting": {
+          "label": "Showing every coefficient is odd",
+          "task": "Write n as 2015 ones in binary. Compare the digits of x and n−x and check for carries.",
+          "card": "digit-sum-carries"
+        },
+        "recognition": {
+          "label": "Interpreting the modulus four",
+          "task": "Separate odd primes congruent to 1 and to 3 modulo 4 and determine each contribution to the digit-sum expression."
+        },
+        "carelessness": {
+          "label": "Pairing consecutive binomial coefficients",
+          "task": "Use the ratio of entries at indices 2j+1 and 2j. Show why its odd denominator is invertible modulo 4.",
+          "card": "binomial-theorem"
+        },
+        "timing": {
+          "label": "Handling the endpoints",
+          "task": "Count pairs starting with indices 0,2,…,n−1, then inspect the first and last entries against the requested x range."
+        },
+        "connect": {
+          "label": "Reducing the final power",
+          "task": "Use the coprime factors 8 and 125 to justify replacing exponent 2014 by 14 modulo 1000."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test the adjacent-pair rule on row n=7 and count the qualifying interior indices before generalizing."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-pumac-division-a-number-theory-7": {
+    "practiceCard": "primitive-roots",
+    "insight": "The exponents coprime to 72 are exactly 1 and 5 modulo 6. Group them before trying to sum the powers of individual primitive roots.",
+    "check": "If k is a multiple of 12 the geometric ratio is one. Check its sum separately before using the usual geometric quotient.",
+    "diagnostic": {
+      "question": "Which step in counting the admissible exponents needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Parametrizing primitive roots",
+          "task": "Fix one generator modulo 73. Determine exactly which of its powers remain generators.",
+          "card": "primitive-roots"
+        },
+        "starting": {
+          "label": "Listing the exponents efficiently",
+          "task": "Use the prime factors of 72 and write both surviving arithmetic progressions from 0 through 71."
+        },
+        "recognition": {
+          "label": "Summing the repeated ratio",
+          "task": "Factor h+h⁵ from the two progressions and sum the powers of h⁶ modulo 73 when h⁶≠1.",
+          "card": "geometric-series"
+        },
+        "carelessness": {
+          "label": "Dividing by zero in the exceptional case",
+          "task": "When h⁶=1 compute the geometric sum directly and determine the possible order of h⁴."
+        },
+        "timing": {
+          "label": "Testing every k",
+          "task": "Translate h⁶=1 into a divisibility condition on 6k using the order of the fixed generator."
+        },
+        "connect": {
+          "label": "Counting the strict upper endpoint",
+          "task": "Count eligible positive k among 1 through 2014 after removing multiples of 12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check separately k=1 and k=12 before using your criterion for the full range."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmt-algebra-10": {
+    "practiceCard": "vietas-general",
+    "insight": "The same three fractions occur in pairs. Name them first and expand their pair-sum product before imposing the Vieta relations.",
+    "check": "Verify p(q−1)+r(p−1)=−q(r−1) directly from pq+qr+rp=p+q+r. This single cancellation handles the other two by cycling.",
+    "diagnostic": {
+      "question": "Which part of simplifying the cyclic root expression needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Reading both Vieta sums",
+          "task": "Compute the sum of the roots, sum of their pair products and product of all three roots. Check their signs.",
+          "card": "vietas-general"
+        },
+        "starting": {
+          "label": "Identifying the repeated fractions",
+          "task": "Replace 2022 minus a root by the sum of the other two roots. Give names to the three resulting fractions."
+        },
+        "recognition": {
+          "label": "Expanding the pair-sum product",
+          "task": "Verify the identity for (a+b)(b+c)(c+a) by listing its mixed terms and the two copies of abc.",
+          "card": "symmetric-polynomial-strategies"
+        },
+        "carelessness": {
+          "label": "Matching a term with its denominator",
+          "task": "In px+qy+rz collect every copy of (r+p)/(r−1). Reduce its coefficient before canceling its denominator."
+        },
+        "timing": {
+          "label": "Avoiding a full expansion in three roots",
+          "task": "After subtracting qrx, rpy and pqz, factor the coefficient of x as pS and cycle the other two."
+        },
+        "connect": {
+          "label": "Recovering the final product term",
+          "task": "Write (p+q)(q+r)(r+p) in elementary symmetric sums, and keep track of the subtracted pqr."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the intermediate value px+qy+rz=−4044 before evaluating the requested cubic expression."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmt-algebra-9": {
+    "practiceCard": "angle-addition",
+    "insight": "Add the tangent of a sum and the tangent of a difference. The index three places back can then be interpreted as the difference of the preceding two angles.",
+    "check": "At the tenth step the product of the two preceding tangents is one. Check the nonzero right side of the printed equation.",
+    "diagnostic": {
+      "question": "Which step in locating the undefined sequence term needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Recognizing the tangent identity",
+          "task": "Add the formulas for tan(u+v) and tan(u−v) over one denominator. Compare both numerator and denominator with the recurrence.",
+          "card": "angle-addition"
+        },
+        "starting": {
+          "label": "Encoding the starting angles",
+          "task": "Write √3, −1 and 2−√3 as tangents of integer multiples of π/12."
+        },
+        "recognition": {
+          "label": "Getting the index relation",
+          "task": "Use the rule that each new angle is the sum of the preceding two. Express their difference as an earlier angle.",
+          "card": "linear-recurrence"
+        },
+        "carelessness": {
+          "label": "Detecting a pole with a negative index",
+          "task": "Reduce each angle index modulo 12, remembering that −18 and 6 are congruent."
+        },
+        "timing": {
+          "label": "Avoiding radical iteration",
+          "task": "Generate integer angle indices through the first one congruent to 6 instead of repeatedly evaluating the original rational expression."
+        },
+        "connect": {
+          "label": "Checking that undefined really follows",
+          "task": "Substitute the preceding tangent product into the original recurrence and verify that its two sides cannot agree."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that every update through x₉ has a nonzero denominator and identify the precise obstruction at x₁₀."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-smt-algebra-3": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Use the output as a nonnegative integer variable. Completing the square on the input leaves a fixed product of two integers.",
+    "check": "For each factor pair the requested output is the half-difference. The half-sum provides the shifted input needed to verify attainability.",
+    "diagnostic": {
+      "question": "Which step in finding the two integer function values needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Completing the square",
+          "task": "Compute 51²−2018 and rewrite the radicand as a square minus that number.",
+          "card": "completing-the-square"
+        },
+        "starting": {
+          "label": "Factoring the two squares",
+          "task": "Set t=|x−51| and factor t²−y², where y is the integer output.",
+          "card": "difference-of-squares"
+        },
+        "recognition": {
+          "label": "Listing the possible factor pairs",
+          "task": "Factor 583 and list all its positive ordered-by-size divisor pairs."
+        },
+        "carelessness": {
+          "label": "Confusing inputs and outputs",
+          "task": "Subtract the smaller factor from the larger and divide by two to recover y, then use their sum to recover t."
+        },
+        "timing": {
+          "label": "Avoiding duplicate signs",
+          "task": "Use the nonnegative t and y variables to explain why negative factor pairs add no outputs."
+        },
+        "connect": {
+          "label": "Checking integrality and order",
+          "task": "Check that the factors in each pair have the same parity, and sort the resulting two y-values."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Give one integer input for each claimed output and explain why no other positive factor pair remains."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-smt-algebra-2": {
+    "practiceCard": "squeeze-between-squares",
+    "insight": "Choose the square matching the three leading terms. A residual linear term can only move the polynomial to another square while the quadratic square gaps are small.",
+    "check": "At x=5 the correction vanishes; x=−3 and 0 must be checked separately. Sum the input values, not the square roots.",
+    "diagnostic": {
+      "question": "Which step in finding the square-producing integers needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Choosing the nearby square",
+          "task": "Expand (x²+3x+c)² and match the coefficient of x² before inspecting the remaining linear term.",
+          "card": "completing-the-square"
+        },
+        "starting": {
+          "label": "Bounding on the positive tail",
+          "task": "Compare the absolute correction with the smaller gap from Q² to a neighboring square.",
+          "card": "squeeze-between-squares"
+        },
+        "recognition": {
+          "label": "Handling the negative tail",
+          "task": "For x≤−6 verify that Q is positive and that the positive correction is smaller than 2Q+1."
+        },
+        "carelessness": {
+          "label": "Losing the zero correction",
+          "task": "Solve 15−3x=0 separately and substitute the result into the polynomial."
+        },
+        "timing": {
+          "label": "Reducing the finite check",
+          "task": "After the two tail bounds, list only the seven integers from −5 through 1 and test their polynomial values."
+        },
+        "connect": {
+          "label": "Computing the requested sum",
+          "task": "Collect the inputs giving 25, 16 and 1681 and add those inputs."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your proposed set against x=−3, 0 and 5, and justify the exclusion of every integer outside your test interval."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-pumac-division-a-algebra-5": {
+    "practiceCard": "square-of-sum",
+    "insight": "All sign dependence is in one square. Once the diagonal powers have been removed, find the smallest attainable absolute signed sum.",
+    "check": "The sign choice +512−256−⋯−1 gives 1. Check that each cross term in the square occurs twice.",
+    "diagnostic": {
+      "question": "Which step in minimizing the signed double sum needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Recognizing the square",
+          "task": "Expand the square of the signed sum through three terms and identify the diagonal and unordered cross terms.",
+          "card": "square-of-sum"
+        },
+        "starting": {
+          "label": "Handling the diagonal terms",
+          "task": "Use εᵢ²=1 to express the diagonal as a sum of powers of four."
+        },
+        "recognition": {
+          "label": "Proving the parity bound",
+          "task": "Separate the i=0 term and show why the signed sum cannot equal zero."
+        },
+        "carelessness": {
+          "label": "Showing the bound is attainable",
+          "task": "Compare the largest power of two with the sum of every previous power, then assign signs."
+        },
+        "timing": {
+          "label": "Evaluating the constant sum",
+          "task": "Use the first ten powers of four, starting at 4⁰, and compute their geometric sum.",
+          "card": "geometric-series"
+        },
+        "connect": {
+          "label": "Recovering the absolute minimum value",
+          "task": "Subtract the diagonal from the minimum square, divide by two, then apply the absolute value requested."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Verify that your sign choices give an odd sum and that no candidate can have a smaller square than one."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-pumac-division-a-algebra-3": {
+    "practiceCard": "cycle-hunting",
+    "insight": "Compute until two consecutive symbolic terms repeat the initial pair. At index 2018 the condition then becomes a shifted product in the original two integers.",
+    "check": "Choose the first factor a−1000. Its complementary divisor fixes b−1000, so the two orders are already counted.",
+    "diagnostic": {
+      "question": "Which step in counting the possible starting pairs needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Proving periodicity",
+          "task": "Compute x₂ through x₆ from symbolic a,b. State why the pair x₅,x₆ determines the same future as x₀,x₁.",
+          "card": "cycle-hunting"
+        },
+        "starting": {
+          "label": "Finding the requested index",
+          "task": "Reduce 2018 modulo five using x₀ as the index-zero term."
+        },
+        "recognition": {
+          "label": "Factoring the product condition",
+          "task": "Move the linear terms in ab=1000(a+b+1) to the left and add the constant needed to complete (a−1000)(b−1000).",
+          "card": "sfft"
+        },
+        "carelessness": {
+          "label": "Including invalid negative factors",
+          "task": "Use ab=1000(a+b+1) with a,b>0 to show each variable itself must exceed 1000."
+        },
+        "timing": {
+          "label": "Counting ordered pairs once",
+          "task": "Choose the first positive factor and explain how the other entry is recovered without another factor of two."
+        },
+        "connect": {
+          "label": "Counting the divisors",
+          "task": "Factor 1001000 as 1000 times 1001. Multiply the number of choices of each prime exponent.",
+          "card": "number-of-divisors"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that the starting pair repeats after five steps even when a particular numerical pair has a shorter period."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmt-algebra-10": {
+    "practiceCard": "useful-factorizations",
+    "insight": "Set T to zero to find three candidate linear factors. Restoring the T coefficients turns a cubic equation into one small product and a linear system.",
+    "check": "At B=46, M=−9 and T=18 the three factors are 17, 1 and 119. Verify both their product and the strict order.",
+    "diagnostic": {
+      "question": "Which step in decoding the cubic equation needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding the factors with T absent",
+          "task": "Set T=0 and factor the homogeneous cubic in B and M. Retain these three linear parts.",
+          "card": "useful-factorizations"
+        },
+        "starting": {
+          "label": "Restoring the missing T terms",
+          "task": "Add an unknown T coefficient to each trial factor. Compare the cubic and mixed terms and expand your candidate to verify it."
+        },
+        "recognition": {
+          "label": "Using the factorization of 2023",
+          "task": "List its positive divisors and select triples whose product is 7·17². Include signs if checking uniqueness independently.",
+          "card": "factor-pair-counting"
+        },
+        "carelessness": {
+          "label": "Mixing up the coordinate order",
+          "task": "Write separate columns for B,M,T and for X,Y,Z. Check B>T>M using the original variables."
+        },
+        "timing": {
+          "label": "Exploiting the stated uniqueness",
+          "task": "Test a divisor triple by solving its three linear equations; once a valid witness is found, use the uniqueness given in the question."
+        },
+        "connect": {
+          "label": "Eliminating for M",
+          "task": "Form X+3Y−Z and cancel the B and T terms. Substitute the resulting M into Y and Z.",
+          "card": "linear-elimination"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Verify your triple by recomputing all three factor values rather than evaluating the expanded cubic only numerically."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmt-algebra-9": {
+    "practiceCard": "recursive-counting",
+    "insight": "Count the values one step earlier, rather than expanding the iterated polynomial. The maximum of the parabola is the only target with a repeated predecessor.",
+    "check": "The first three backward counts are 2, 3 and 5. From index 1 to index 2023 there are 2022 transitions.",
+    "diagnostic": {
+      "question": "Which step in counting the possible starting values needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Counting preimages of the parabola",
+          "task": "Complete the square in 4x−4x². Solve for both real predecessors of a target y in [0,1].",
+          "card": "recursive-counting"
+        },
+        "starting": {
+          "label": "Starting from the terminal condition",
+          "task": "Solve F(x)=0 directly and write the entire first backward set."
+        },
+        "recognition": {
+          "label": "Finding the exceptional target",
+          "task": "Identify the y-value where the two square-root branches coincide. Show that this target occurs at every later backward level."
+        },
+        "carelessness": {
+          "label": "Counting one iteration too many",
+          "task": "Write the map from x₁ to x₂ and count how many repetitions reach x₂₀₂₃."
+        },
+        "timing": {
+          "label": "Avoiding an iterated polynomial expansion",
+          "task": "Track only the number of target values and the exceptional one-preimage case."
+        },
+        "connect": {
+          "label": "Solving the count recurrence",
+          "task": "Subtract one from both sides of Cₖ₊₁=2Cₖ−1 to get a geometric sequence.",
+          "card": "linear-recurrence"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your formula on one, two and three applications and explain why no input outside [0,1] can reach zero."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-geometry-7": {
+    "practiceCard": "axis-stretch-area",
+    "insight": "Use the original angle to find the chord height first. Horizontal compression preserves that height but changes the central angle.",
+    "check": "The area in the unit disk uses a 60° sector. Multiply the whole sector-minus-triangle result by three to get the ellipse area.",
+    "diagnostic": {
+      "question": "Which step in finding the elliptical cap area needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Locating the original chord",
+          "task": "Use the vertical symmetry axis to split the given 120° angle into two right-triangle calculations."
+        },
+        "starting": {
+          "label": "Substituting into the ellipse",
+          "task": "Express x in terms of y from the half-angle triangle and solve the ellipse equation for the positive height."
+        },
+        "recognition": {
+          "label": "Compressing to a circle",
+          "task": "Replace x by x/3 while keeping y fixed. Find the images of both endpoints.",
+          "card": "axis-stretch-area"
+        },
+        "carelessness": {
+          "label": "Preserving the wrong central angle",
+          "task": "Draw a unit vector to (1/2,√3/2). Compute its angle to the vertical and double it for the circular chord."
+        },
+        "timing": {
+          "label": "Computing the circular segment",
+          "task": "Subtract the isosceles triangle area from the sector with angle π/3.",
+          "card": "circular-segment"
+        },
+        "connect": {
+          "label": "Scaling the result back",
+          "task": "Identify the horizontal and vertical stretch factors and multiply the cap area by their product."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Verify that your chord lies at y=√3/2 and that the ellipse cap is three times its unit-circle counterpart."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-geometry-6": {
+    "practiceCard": "isosceles-triangle",
+    "insight": "Both A and G are equidistant from C and D. This makes AG the angle bisector in isosceles triangle ACD.",
+    "check": "Check that the two requested angles have different vertices. The first is a base angle of ABF, while the second comes from the angle sum in ABG.",
+    "diagnostic": {
+      "question": "Which step in comparing the pentagon angles needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Recognizing the two equilateral triangles",
+          "task": "Use the unit radii and side length to identify BCF and CDG."
+        },
+        "starting": {
+          "label": "Locating AG by symmetry",
+          "task": "List the equal distances from A and from G to C and D. Identify the common perpendicular bisector.",
+          "card": "isosceles-triangle"
+        },
+        "recognition": {
+          "label": "Bisecting the correct angle",
+          "task": "Compute the inscribed angle CAD from side CD and split it using AG."
+        },
+        "carelessness": {
+          "label": "Subtracting the correct angle at B",
+          "task": "First find CBG in isosceles BCG; then subtract it from the full pentagon angle ABC.",
+          "card": "angle-chasing"
+        },
+        "timing": {
+          "label": "Avoiding unnecessary pentagon lengths",
+          "task": "Mark every 60°, 108° and 36° angle supplied by the equilateral triangles and the pentagon."
+        },
+        "connect": {
+          "label": "Recovering the angle at G",
+          "task": "Use the two known angles in ABG to determine the remaining angle before forming the ratio."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your numerator and denominator angles separately against 66° and 84° before simplifying."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-pumac-division-a-algebra-7": {
+    "practiceCard": "roots-of-unity",
+    "insight": "Every root generates further roots by squaring and by shifting first and then squaring. A finite polynomial root set sharply restricts both moduli.",
+    "check": "Verify the candidate family in the original identity. At x=1 its value is a power of three, so it is the 3-adic exponent of 2016 that limits the degree.",
+    "diagnostic": {
+      "question": "Which step in classifying the polynomial solutions needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Generating both root maps",
+          "task": "Substitute x=r and x=r+1 when P(r)=0. List the two resulting roots."
+        },
+        "starting": {
+          "label": "Using finiteness under repeated squaring",
+          "task": "Consider how the magnitude changes when it lies strictly between zero and one, or strictly above one. Can that orbit be finite?",
+          "card": "extremal-principle"
+        },
+        "recognition": {
+          "label": "Intersecting the two unit circles",
+          "task": "Solve |r|=|r+1|=1 by locating the perpendicular bisector of their centers. Identify the resulting roots of unity.",
+          "card": "roots-of-unity"
+        },
+        "carelessness": {
+          "label": "Forgetting zero and minus one",
+          "task": "Track each exceptional real root through the two maps until it would force an unbounded orbit."
+        },
+        "timing": {
+          "label": "Matching multiplicities",
+          "task": "At a primitive cube root compare the vanishing orders in P(x²), P(x) and P(x−1).",
+          "card": "factor-remainder-theorem"
+        },
+        "connect": {
+          "label": "Checking the converse and degree",
+          "task": "Multiply the shifted quadratic factors explicitly, then maximize j subject to 3ʲ dividing 2016."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Explain why your candidate has leading coefficient one and why adding another independent root cannot give a higher degree."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-pumac-division-a-algebra-6": {
+    "practiceCard": "defined-operation",
+    "insight": "Subtract one from every entry. After this change a merge has a fixed loss of two from multiplication, and the question only needs bounds tight enough to round.",
+    "check": "For the descending order the first two relative losses total 2/9800. Restore the final one before interpreting any bound for V.",
+    "diagnostic": {
+      "question": "Which step in bounding the blackboard maximum needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Transforming the board operation",
+          "task": "Set u=a−1 and v=b−1. Compute the transformed output [a,b]−1 explicitly.",
+          "card": "defined-operation"
+        },
+        "starting": {
+          "label": "Finding a necessary loss",
+          "task": "Locate a pair of original leaves that merge before either one is used elsewhere. Bound its product unless they are 99 and 100."
+        },
+        "recognition": {
+          "label": "Handling the exceptional first pair",
+          "task": "If a different subtree with two or more leaves is present, find another original-leaf pair inside it. Otherwise inspect the next leaf merged with 99 and 100.",
+          "card": "extremal-principle"
+        },
+        "carelessness": {
+          "label": "Keeping the final shift",
+          "task": "Write V as the transformed final entry plus one. Track which side of the relative loss bound includes 1/100!."
+        },
+        "timing": {
+          "label": "Estimating later losses",
+          "task": "For the descending order compare successive denominator products after the first three merges. Bound the tail geometrically, including the final factor 1."
+        },
+        "connect": {
+          "label": "Choosing the nearest factorial",
+          "task": "Use the relative loss bound to compare V with the midpoint between 99! and 100! before rounding the scaled difference."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your attainable value and upper bound force the same nearest integer after multiplication by one million."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmt-geometry-8": {
+    "practiceCard": "power-of-a-point",
+    "insight": "Each axis cuts the sphere in a chord. The center projects to that chord’s midpoint; use signed endpoint coordinates relative to P.",
+    "check": "The common product is positive. Verify k=9 directly in 31−6k+k²/3=4(10−k) before calculating the volume.",
+    "diagnostic": {
+      "question": "Which step in the three-chord sphere problem needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding the common chord product",
+          "task": "Use the power of the interior point to relate the products on the three chords. Distinguish positive lengths from signed power.",
+          "card": "power-of-a-point"
+        },
+        "starting": {
+          "label": "Choosing perpendicular axes",
+          "task": "Take P as the origin and put A, B and C on the positive coordinate directions. Write the signed coordinates of D, E and F."
+        },
+        "recognition": {
+          "label": "Locating the sphere center",
+          "task": "Project the center onto each axis and use the midpoint of the chord on that axis.",
+          "card": "distance-3d"
+        },
+        "carelessness": {
+          "label": "Getting the quadratic sign",
+          "task": "Move 4(10−k) to the left before multiplying by three. Test each factor against the expanded equation."
+        },
+        "timing": {
+          "label": "Avoiding three unrelated unknowns",
+          "task": "Replace all three opposite endpoint lengths by the same k divided by the corresponding given length."
+        },
+        "connect": {
+          "label": "Finding the tetrahedron factor",
+          "task": "Use the right triangle on two of the three edges as a base and the third as perpendicular height.",
+          "card": "prism-pyramid-volumes"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your three opposite lengths give the same positive product 9 when combined with the three given lengths."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmt-geometry-7": {
+    "practiceCard": "thales-theorem",
+    "insight": "The rectangle AECG supplies a second diameter. Because F lies on the same circle, the direction EF measures distance perpendicular to GF.",
+    "check": "The horizontal component of a unit vector must have magnitude at most one. Use this to discard the extraneous sign in the distance equation.",
+    "diagnostic": {
+      "question": "Which part of computing CJ in the parallelogram needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding the common diameter circle",
+          "task": "Mark the right angles subtended by AC at E, F and G, then identify the other diagonal of the rectangle.",
+          "card": "thales-theorem"
+        },
+        "starting": {
+          "label": "Choosing coordinates for the rectangle",
+          "task": "Use AE as the horizontal axis and express all four rectangle corners with only the unknown height h.",
+          "card": "coordinate-bash"
+        },
+        "recognition": {
+          "label": "Using EF as a normal",
+          "task": "Write the unit vector v in the direction E to F. Explain why its dot product is constant on line GF.",
+          "card": "projection-formula"
+        },
+        "carelessness": {
+          "label": "Handling a signed distance",
+          "task": "Set the absolute normal coordinate equal to eight. Check whether both resulting horizontal components can belong to a unit vector."
+        },
+        "timing": {
+          "label": "Finding J without solving for F or h",
+          "task": "Use the known normal coordinate of G to get hw. Then express the horizontal change on EF required to reach height h."
+        },
+        "connect": {
+          "label": "Using the correct final distance",
+          "task": "C lies vertically above E. Which component of the displacement from E to J is CJ?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that the horizontal component of the E-to-F unit direction is 2/3 and that your final distance exceeds AE."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-algebra-6": {
+    "practiceCard": "floor-basics",
+    "insight": "Look immediately to either side of an integer input. The odd multiplier jumps, while the integer input itself supplies only the midpoint of the gap.",
+    "check": "At k=1 the two missing values are 1 and 3, but 2 is attained. The partial gap at the upper limit has not reached its center.",
+    "diagnostic": {
+      "question": "Which step in counting missing integer outputs needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Mapping a noninteger input interval",
+          "task": "For k<x<k+1 determine the floor, ceiling, multiplier and both endpoint limits of the output.",
+          "card": "floor-basics"
+        },
+        "starting": {
+          "label": "Handling integer inputs separately",
+          "task": "Set x=k exactly and compare its output with the two one-sided limits at k."
+        },
+        "recognition": {
+          "label": "Recognizing the missing gap",
+          "task": "Draw the two open output intervals on either side of k and insert the isolated attained value."
+        },
+        "carelessness": {
+          "label": "Counting the endpoints",
+          "task": "Count all integers in [2k²−k,2k²+k] inclusively, then remove its midpoint."
+        },
+        "timing": {
+          "label": "Summing the complete gaps",
+          "task": "Find the last complete gap below 2025 and sum 2k through that index.",
+          "card": "arithmetic-series"
+        },
+        "connect": {
+          "label": "Counting the final partial gap",
+          "task": "Compute the first missing integer for k=32 and check whether its midpoint lies within the requested range."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your list for k=1 and k=2, then compare the last complete endpoint with the next gap start."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-algebra-5": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Pair factors with opposite signs on both m and t. The next difference of squares leaves an expression symmetric in the squared variables.",
+    "check": "The coefficient of each mixed term s²m², s²t² and m²t² should be −2. Check the final sign by comparing 50 with 64.",
+    "diagnostic": {
+      "question": "Which step in expressing the four-factor product needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Pairing the four linear factors",
+          "task": "Match s+m+t with s−m−t. Identify the analogous remaining pair.",
+          "card": "difference-of-squares"
+        },
+        "starting": {
+          "label": "Reducing the second product",
+          "task": "Write (m+t)² and (m−t)² in terms of m²+t² and 2mt. Look for a second pair of conjugate expressions."
+        },
+        "recognition": {
+          "label": "Using the known power sums",
+          "task": "Expand (s²+m²+t²)² and isolate the sum of the three mixed terms."
+        },
+        "carelessness": {
+          "label": "Tracking the mixed-term signs",
+          "task": "Compare the coefficient of m²t² in (s²−m²−t²)² before and after subtracting 4m²t²."
+        },
+        "timing": {
+          "label": "Avoiding a cubic system",
+          "task": "Check the degrees in the target product and try expressing it with only the two even power sums."
+        },
+        "connect": {
+          "label": "Substituting the fourth powers",
+          "task": "Replace the sum of fourth powers as a whole, then subtract the square of the given sum of squares."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your polynomial identity at s=m=t=1 before using the supplied numerical data."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-pumac-division-a-combinatorics-8": {
+    "practiceCard": "expected-value",
+    "insight": "Just before each new bit, start another attempt at the target. When the first full match appears, shorter surviving attempts correspond exactly to suffixes matching prefixes.",
+    "check": "For target 0000 all four lengths survive, worth 2+4+8+16=30. For a target with no proper overlap the expected wait is 16.",
+    "diagnostic": {
+      "question": "Which step in averaging the first appearance time needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Using fair bets to track expectation",
+          "task": "Start one player per bit with one unit. For any active player, compare their current wealth with their expected wealth after the next bit.",
+          "card": "expected-value"
+        },
+        "starting": {
+          "label": "Identifying the active attempts",
+          "task": "At the final four-bit match, list the start times from which a player could still be active."
+        },
+        "recognition": {
+          "label": "Characterizing partial matches",
+          "task": "For a player who saw only the last k bits, compare those bits with both the start and end of the target."
+        },
+        "carelessness": {
+          "label": "Assuming overlaps are independent",
+          "task": "For k=3 explicitly list the four-bit words whose first three bits equal their last three. Count free bits instead."
+        },
+        "timing": {
+          "label": "Averaging over all sixteen words",
+          "task": "For each k multiply its terminal payout by the probability that the random word has this overlap.",
+          "card": "total-expectation"
+        },
+        "connect": {
+          "label": "Justifying the stopping argument",
+          "task": "Use disjoint four-bit blocks to bound the expected wait and bound the sum of surviving payouts by 30 at each stopped time."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the conditional waiting time for 0000 and for a word such as 0001 before averaging all targets."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-pumac-division-a-combinatorics-7": {
+    "practiceCard": "permutation-cycle-structure",
+    "insight": "Count r+c once per rook to force equality in two square-sum bounds. The resulting graph has degree two on both sides and decomposes into cycles.",
+    "check": "An alternating cycle can exchange its two colors independently. Divide by 2 for each cycle, not just once for the entire board.",
+    "diagnostic": {
+      "question": "Which part of counting the jumping-rook placements needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Forcing two rooks in each line",
+          "task": "Sum each occupied cell’s row and column counts. Apply a square-sum bound separately to the eight row counts and to the eight column counts.",
+          "card": "cauchy-schwarz"
+        },
+        "starting": {
+          "label": "Representing a board as a graph",
+          "task": "Make row and column vertices and one edge per occupied square. Translate the line occupancies into degrees."
+        },
+        "recognition": {
+          "label": "Obtaining the relative permutation",
+          "task": "Choose a first perfect matching to identify rows with columns. Explain why cycles of the second matching cannot have length one.",
+          "card": "permutation-cycle-structure"
+        },
+        "carelessness": {
+          "label": "Correcting the cycle-color overcount",
+          "task": "On a board with two disjoint alternating cycles, count the possible assignments of the first color. Generalize to h cycles.",
+          "card": "uniform-overcount"
+        },
+        "timing": {
+          "label": "Listing all cycle shapes",
+          "task": "Partition 8 into parts of size at least two and check that each partition has been counted exactly once."
+        },
+        "connect": {
+          "label": "Treating repeated cycles correctly",
+          "task": "For the type 4+4 identify the factors for two rotations and the interchange of equal-length cycles."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your total for the single 8-cycle type against (8!)²/16 before summing the other types."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-bmt-algebra-6": {
+    "practiceCard": "am-gm",
+    "insight": "At a fixed total S, the squares bound the magnitude of xyz. An upper bound for the right side of the constraint becomes a lower bound for S.",
+    "check": "Substitute x=y=z=2/3 back into 7S+9xyz. Checking the constraint is what turns the lower bound into an attained minimum.",
+    "diagnostic": {
+      "question": "Which step in minimizing the sum of squares needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Bounding a product of real variables",
+          "task": "Apply AM–GM to x²,y²,z² and take a square root before comparing xyz with its absolute value.",
+          "card": "am-gm"
+        },
+        "starting": {
+          "label": "Choosing a single variable",
+          "task": "Call the requested sum S and express the product bound using only S."
+        },
+        "recognition": {
+          "label": "Reading the inequality direction",
+          "task": "Replace xyz by its largest possible value for fixed S. Decide which values of S cannot produce 12."
+        },
+        "carelessness": {
+          "label": "Treating negative products as positive",
+          "task": "Compare xyz, |xyz| and the upper bound on |xyz| when one variable is negative."
+        },
+        "timing": {
+          "label": "Finding the crossing without solving a cubic",
+          "task": "Test the equal-positive case and then use monotonicity of 7S+9(S/3)³ᐟ²."
+        },
+        "connect": {
+          "label": "Verifying attainment",
+          "task": "Compute the sum of squares and the product for the proposed triple, then check the defining equation."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Show both that a smaller S is impossible and that S=4/3 occurs for actual real variables."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-bmt-algebra-5": {
+    "practiceCard": "products-over-roots",
+    "insight": "Express d using a root r, then factor r²+3 into two linear factors. Products of linear factors over all cubic roots can be read from P itself.",
+    "check": "If two cubic roots produced one d, the third would have to be −4/3. Substituting it tests this potential overcount.",
+    "diagnostic": {
+      "question": "Which step in taking the product over distinct d needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Turning a product into two evaluations",
+          "task": "Factor r²+3 over the complex numbers and write each product of linear factors in terms of P.",
+          "card": "products-over-roots"
+        },
+        "starting": {
+          "label": "Expressing d from a common root",
+          "task": "Solve r²+dr+3=0 for d and check that r cannot be zero.",
+          "card": "root-transformations"
+        },
+        "recognition": {
+          "label": "Checking whether different roots give the same d",
+          "task": "If r and t satisfy the same monic quadratic, find rt from its constant term. Use the product of all cubic roots.",
+          "card": "vietas-general"
+        },
+        "carelessness": {
+          "label": "Losing a sign in the denominator",
+          "task": "Write the product of the three minus signs and the product of the cubic roots separately."
+        },
+        "timing": {
+          "label": "Solving the cubic unnecessarily",
+          "task": "At x=±i√3 reduce x² before evaluating P(x). Compare the two results."
+        },
+        "connect": {
+          "label": "Checking multiplicities",
+          "task": "Look at the real derivative and then explain how complex conjugation constrains repeated nonreal roots in a real cubic."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your numerator product is four, and justify that exactly three distinct parameter values are being multiplied."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-smt-geometry-5": {
+    "practiceCard": "eulers-polyhedron-formula",
+    "insight": "Use Euler to narrow odd counts. At 15 edges pass to the dual; at 17 edges use the bipartition forced by even faces.",
+    "check": "Adding a line across a flat facet does not create a polyhedron edge. A creased convex roof realizes the diagonal as the intersection of two distinct face planes.",
+    "diagnostic": {
+      "question": "Which step in proving the minimum odd edge count needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Combining face and vertex bounds",
+          "task": "Use the face-size and vertex-degree handshakes, then eliminate F with Euler’s formula.",
+          "card": "eulers-polyhedron-formula"
+        },
+        "starting": {
+          "label": "Handling the 13-edge case",
+          "task": "Compute the integer upper bound on F and both resulting bounds on V. Check for a contradiction."
+        },
+        "recognition": {
+          "label": "Ruling out 15 edges",
+          "task": "Pass to the triangulated dual, remove the vertex corresponding to the hexagon, and inspect an ear of the remaining triangulated polygon."
+        },
+        "carelessness": {
+          "label": "Checking the 17-edge degree pattern",
+          "task": "Compute the total degree excess above three on eleven vertices. Locate that excess in the two parts of a bipartite graph.",
+          "card": "handshake-lemma"
+        },
+        "timing": {
+          "label": "Showing every cycle is even",
+          "task": "Sum the even lengths of faces on one side of a simple cycle. Count how often each interior edge is included."
+        },
+        "connect": {
+          "label": "Constructing a genuine 19th edge",
+          "task": "Crease the top face of a hexagonal prism along an opposite-vertex diagonal. Check both new face sizes and convexity.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Verify that your lower bound covers each of 13, 15 and 17, and that your example still has only even faces."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-smt-geometry-4": {
+    "practiceCard": "right-triangle-inradius",
+    "insight": "In each small right triangle, the incenter is one inradius from each coordinate axis. The relative sides of AC occupied by B and D determine whether to add or subtract the two inradii.",
+    "check": "The convex configuration gives a height of five. For the permitted concave placement, the same bases have a vertical separation of one.",
+    "diagnostic": {
+      "question": "Which step in finding the incenter trapezoid area needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Locating the four right angles",
+          "task": "Use the two equal distances from B to A and C, then do the same for D. Locate both vertices relative to the perpendicular bisector."
+        },
+        "starting": {
+          "label": "Computing the inradii",
+          "task": "Use AE=12 and compute BE and DE. Apply the right-triangle inradius formula to each pair of legs.",
+          "card": "right-triangle-inradius"
+        },
+        "recognition": {
+          "label": "Building the parallel bases",
+          "task": "Mark the points at horizontal distance r on either side of the vertical axis. Compute each base length."
+        },
+        "carelessness": {
+          "label": "Choosing the trapezoid height",
+          "task": "Draw B and D on opposite sides of AC, then on the same side. Find the separation of the two lines of incenters in each drawing.",
+          "card": "casework-method"
+        },
+        "timing": {
+          "label": "Computing the sides of the incenter trapezoid",
+          "task": "Use the two horizontal bases and perpendicular height directly, without finding its sloping sides."
+        },
+        "connect": {
+          "label": "Checking that the concave configuration is legal",
+          "task": "Take A=(−12,0), B=(0,5), C=(12,0), D=(0,9). Check the given four lengths and trace the simple quadrilateral."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Verify both possible results using the common average base length of five."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pumac-division-a-algebra-5": {
+    "practiceCard": "double-angle",
+    "insight": "The fixed-point angle has two possible congruences. Count the angles on either side of π/2 before choosing the two central cosines.",
+    "check": "Both central grid points use index q=m/4 but different denominators. Their average is small because the two roots have opposite signs.",
+    "diagnostic": {
+      "question": "Which step in estimating the median fixed point needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Converting iteration to angle multiplication",
+          "task": "Write x=cos θ and evaluate one and two iterations before generalizing.",
+          "card": "double-angle"
+        },
+        "starting": {
+          "label": "Finding all fixed-point branches",
+          "task": "Solve cos(mθ)=cos θ using both congruences modulo 2π. Verify the total distinct-root count against the polynomial degree.",
+          "card": "chebyshev-polynomials"
+        },
+        "recognition": {
+          "label": "Identifying the central pair",
+          "task": "For m=4q count the allowed indices below π/2 in each grid, remembering that zero is shared."
+        },
+        "carelessness": {
+          "label": "Averaging roots instead of angles",
+          "task": "Convert the two angles adjacent to π/2 into sines with opposite signs before taking their arithmetic mean."
+        },
+        "timing": {
+          "label": "Bounding the tiny difference",
+          "task": "Apply the mean-value theorem to sin on the short interval between the two offsets; bound the cosine there."
+        },
+        "connect": {
+          "label": "Proving first occurrence",
+          "task": "Use the lower bound to exclude every earlier N≥2, the upper bound for N=1013 and a direct check for N=1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the central pair for m=4 and explain why the median scale is 1/m² instead of 1/m."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-pumac-division-a-algebra-4": {
+    "practiceCard": "binomial-theorem",
+    "insight": "Mirror the positive and negative indices around the central binomial term. The size and sign of what remains determine the floor.",
+    "check": "The residual power is positive and less than one. After dividing by two, S is just above an integer; check which integer it is.",
+    "diagnostic": {
+      "question": "Which part of finding the binary valuation needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Creating the cosine sum",
+          "task": "Write the binomial expansion with opposite complex exponential bases. Pair the exponent +3ij with −3ij.",
+          "card": "eulers-formula"
+        },
+        "starting": {
+          "label": "Finding the unpaired term",
+          "task": "Identify the exponent-zero term at the center and explain why every other cosine gets a coefficient of two.",
+          "card": "binomial-theorem"
+        },
+        "recognition": {
+          "label": "Bounding the exponential remainder",
+          "task": "Locate 3/2 between π/3 and π/2 to compare 2cos(3/2) with zero and one."
+        },
+        "carelessness": {
+          "label": "Taking a floor of a negative number",
+          "task": "Write S as an integer plus a small positive quantity before applying the floor."
+        },
+        "timing": {
+          "label": "Evaluating the central coefficient valuation",
+          "task": "Add 2025 to itself in binary or apply the factorial valuation formula; count the carries.",
+          "card": "kummers-theorem"
+        },
+        "connect": {
+          "label": "Accounting for the halving",
+          "task": "Determine the power of two in C first, then translate that result to −C/2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your binary expansion by summing its powers of two and confirm that there are eight ones."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmt-algebra-8": {
+    "practiceCard": "change-of-base",
+    "insight": "Clear the two change-of-base denominators before factoring. Identifying a valid base leaves the question of all smaller bases.",
+    "check": "Base 11 comes closest to an integer argument: its value lies strictly between 51 and 52. Rounding it to 52 would change the answer.",
+    "diagnostic": {
+      "question": "Which part of finding the smallest logarithmic base needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Choosing common logarithms",
+          "task": "Express each of 30, 24, 15 and 6 in prime factors. Introduce one logarithm for each prime.",
+          "card": "change-of-base"
+        },
+        "starting": {
+          "label": "Clearing the nested denominators",
+          "task": "Multiply both large expressions by (x+y)(y+z), then factor the resulting quadratics."
+        },
+        "recognition": {
+          "label": "Reading the surviving ratio",
+          "task": "Convert 2x+y and 2x+y+z back to logarithms of single integers.",
+          "card": "log-rules"
+        },
+        "carelessness": {
+          "label": "Checking the minimum requirement",
+          "task": "For each integer m below 12, the only possible argument is m raised to h. State what must be ruled out."
+        },
+        "timing": {
+          "label": "Controlling near-integer rounding",
+          "task": "Use rational lower and upper bounds on h and raise to integer powers before comparing with neighboring integers."
+        },
+        "connect": {
+          "label": "Checking the closest comparison",
+          "task": "For m=11 use t=51 and test the two integer inequalities bounding 11ʰ without rounding a decimal."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Verify that base 12 gives exactly 60 and explain how your proof excludes each admissible smaller base."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-bmt-algebra-6": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "Fix one sine zero first. The two roots of its quadratic have a simple sum even though their individual values contain radicals.",
+    "check": "At x=0 the quadratic is negative, and at ±1/2 it is positive for every k≥1. The logarithmic expression itself is undefined at zero.",
+    "diagnostic": {
+      "question": "Which step in summing the infinitely many roots needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Indexing the sine zeros",
+          "task": "Write the log value as kπ with k an integer, retaining the radian period."
+        },
+        "starting": {
+          "label": "Using the bound on x",
+          "task": "Find a lower bound on (1+x)/x² across both halves of the domain. Use it to exclude nonpositive k."
+        },
+        "recognition": {
+          "label": "Pairing the two roots",
+          "task": "Rearrange for a fixed T into a quadratic and use its coefficient ratio to find the sum of its roots.",
+          "card": "vietas-quadratic"
+        },
+        "carelessness": {
+          "label": "Including an out-of-range root",
+          "task": "Test the quadratic at zero and both endpoints ±1/2 to locate its two roots."
+        },
+        "timing": {
+          "label": "Avoiding individual quadratic radicals",
+          "task": "Write down the first pair sum and the ratio between successive pair sums.",
+          "card": "geometric-series"
+        },
+        "connect": {
+          "label": "Justifying the infinite sum",
+          "task": "Use the quadratic formula to bound the magnitude of each root by a constant times the inverse square root of T."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check whether your method counts two roots per positive k and starts the geometric sum at k=1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-general-10": {
+    "practiceCard": "complementary-counting",
+    "insight": "Treat a domino as an edge between neighboring cells. Two edges conflict exactly when they meet at one cell.",
+    "check": "The same domino footprints can have two distinct checker assignments. Check that rotating a double-six domino end for end leaves its markings unchanged.",
+    "diagnostic": {
+      "question": "Which part of counting the finished board needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Modeling a domino placement",
+          "task": "Draw the six cell centers and join side-neighbors. Count the horizontal and vertical edges separately."
+        },
+        "starting": {
+          "label": "Selecting the pair of dominoes",
+          "task": "Count unordered pairs of different edges before imposing nonoverlap. Explain why swapping the identical dominoes creates no new board."
+        },
+        "recognition": {
+          "label": "Subtracting overlapping pairs",
+          "task": "At a cell with d neighbors choose two incident edges. Compare the corner cells with the two middle cells.",
+          "card": "complementary-counting"
+        },
+        "carelessness": {
+          "label": "Identifying boards under rotation",
+          "task": "Keep the grid positions fixed and compare two patterns related by a board rotation under the stated rules."
+        },
+        "timing": {
+          "label": "Checking all orientations efficiently",
+          "task": "Alternatively split by zero, one or two vertical dominoes. Count domino footprints before assigning checker colors.",
+          "card": "casework-method"
+        },
+        "connect": {
+          "label": "Accounting for the two checkers",
+          "task": "After covering four cells, choose which of the two remaining cells gets the black checker."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your footprint count is eleven before coloring the two uncovered cells."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-general-9": {
+    "practiceCard": "digit-count",
+    "insight": "Count one final equation. Each new index appears twice and each added term brings two variable names and one plus sign.",
+    "check": "From 1000 through 2025 there are 1026 four-digit indices. The terminal z=0 adds three characters only once.",
+    "diagnostic": {
+      "question": "Which part of counting the final equation needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Counting both subscripts",
+          "task": "Write the term with index 12 and count the digits in its x and y subscripts separately.",
+          "card": "digit-count"
+        },
+        "starting": {
+          "label": "Finding the fixed characters",
+          "task": "Remove the subscripts mentally and count the variables and plus sign contributed by one added term."
+        },
+        "recognition": {
+          "label": "Grouping indices by length",
+          "task": "Split the index set at 10, 100 and 1000. Record the number of indices and digits per index in each group."
+        },
+        "carelessness": {
+          "label": "Handling the final endpoint",
+          "task": "Count integers from 1000 through 2025 inclusively and check the total number of indices across all groups.",
+          "card": "fencepost-counting"
+        },
+        "timing": {
+          "label": "Adding every intermediate equation",
+          "task": "Write the final board for two students and identify exactly which characters remain on it."
+        },
+        "connect": {
+          "label": "Counting the original equation",
+          "task": "Count z, the equals sign and zero once. Determine which plus sign separates z from the first product."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your count of subscript digits against 13,986 before restoring the other characters."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-geometry-7": {
+    "practiceCard": "chord-length",
+    "insight": "Each auxiliary circle has diameter joining I to a vertex. Parametrize a line between two contact points and use its known first root to find the other intersection.",
+    "check": "The two second-intersection scales out of A₀ have opposite signs in this triangle. Use the absolute value of their product when computing an area.",
+    "diagnostic": {
+      "question": "Which part of summing the three constructed areas needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Identifying the diameter circle",
+          "task": "Use the two perpendicular radii at the tangent points adjacent to B to show that I, B and those points are concyclic."
+        },
+        "starting": {
+          "label": "Finding the nonzero intersection parameter",
+          "task": "Substitute P+t(Q−P) into X·X=B·X. Remove the known solution t=0 and use the equal lengths of P and Q.",
+          "card": "vector-dot-product"
+        },
+        "recognition": {
+          "label": "Computing the contact chord",
+          "task": "Find the central angle between radii to contacts on BC and CA. Use it to express their chord through r and C/2.",
+          "card": "chord-length"
+        },
+        "carelessness": {
+          "label": "Keeping the area positive",
+          "task": "Find the two signed scales along the sides from A₀. Decide when taking their product requires an absolute value."
+        },
+        "timing": {
+          "label": "Reducing the cyclic expression",
+          "task": "Replace s−a, s−b and s−c by three tangent lengths and expand the sum of (y−z)²/(yz).",
+          "card": "incircle-tangent-lengths"
+        },
+        "connect": {
+          "label": "Finding the contact-triangle area",
+          "task": "Split the contact triangle at I and sum the three areas using the two radii and the sine of their included angle.",
+          "card": "trig-area"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Divide your total area by the contact-triangle area and compare the result with √3−1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-geometry-6": {
+    "practiceCard": "spiral-similarity",
+    "insight": "Compare the two circumcenters by projecting their difference onto BB′ and CC′. Half of each displacement is the required projection.",
+    "check": "The original circumradius is 25. Check that the direct multiplier has |q−1|=(1+√3)/2, and that reflection is not implicitly being treated as the same multiplier.",
+    "diagnostic": {
+      "question": "Which part of finding the distance between circumcenters needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Connecting the two circumcenters",
+          "task": "On the line through D,B,B′ mark the midpoints of DB and DB′. Compute the difference of the two circumcenters’ projections.",
+          "card": "vector-dot-product"
+        },
+        "starting": {
+          "label": "Scaling the displacement triangle",
+          "task": "For a direct similarity z↦qz, express the displacement of each vertex as a single multiplier times its original vector.",
+          "card": "spiral-similarity"
+        },
+        "recognition": {
+          "label": "Computing the original circumradius",
+          "task": "Apply Heron to sides 14, 30 and 40, then divide their product by four times that area.",
+          "card": "circumradius-area"
+        },
+        "carelessness": {
+          "label": "Finding the multiplier’s magnitude",
+          "task": "Use the cosine of 75° in the squared distance between the complex numbers 1 and q.",
+          "card": "law-of-cosines"
+        },
+        "timing": {
+          "label": "Tracking more points than necessary",
+          "task": "Use the two projection equations to eliminate D before introducing the coordinates of the circumcenters."
+        },
+        "connect": {
+          "label": "Handling the orientation assumption",
+          "task": "Reflect C before applying the rotation and dilation. Check whether the squared distance you obtain could be the square of the required positive quadratic surd."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use B=14 and C=32+24i to test your formula in the direct orientation; check what assumption you need if C′ is on the other side of AB′."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmt-geometry-4": {
+    "practiceCard": "regular-polygon-area",
+    "insight": "Follow a pair of edges at a time. The chord joining two reflex vertices rotates by the same angle after every pair.",
+    "check": "The star has 16 edges, but the central octagon has eight sides. Each outward spike has two unit sides enclosing 15°.",
+    "diagnostic": {
+      "question": "Which step in finding the alternating-angle polygon area needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Computing the signed turn",
+          "task": "Subtract each interior angle from 180°. Keep the negative sign for the turn at a reflex vertex.",
+          "card": "polygon-angle-sums"
+        },
+        "starting": {
+          "label": "Finding the central polygon",
+          "task": "Join consecutive reflex vertices and track one such chord after a pair of unit sides. Determine its rotation."
+        },
+        "recognition": {
+          "label": "Computing the octagon side",
+          "task": "Bisect the narrow isosceles spike and express half its base in terms of the half-apex angle."
+        },
+        "carelessness": {
+          "label": "Counting the spikes",
+          "task": "Trace a complete turn in two-edge steps. Mark one triangular spike per step before adding areas."
+        },
+        "timing": {
+          "label": "Avoiding an unnecessary half-angle radical",
+          "task": "The octagon area uses b². Replace 4sin²7.5° by 2(1−cos15°) directly.",
+          "card": "regular-polygon-area"
+        },
+        "connect": {
+          "label": "Computing a spike area",
+          "task": "Use half the product of the two unit sides times the sine of their included angle.",
+          "card": "trig-area"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that the disjoint pieces add to the central octagon plus eight copies of a triangle of area sin(15°)/2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmt-geometry-2": {
+    "practiceCard": "tangent-circle-packing",
+    "insight": "Separate the triangle of centers from its outer tangent lines. A lower bound must allow different arrangements and scalene enclosing triangles.",
+    "check": "At side 4, the inner triangle gives 1+2+3=6 in Oler’s bound. The candidate must attain this count as well as the claimed area.",
+    "diagnostic": {
+      "question": "Which part of the six-circle minimum needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Distinguishing a packing from a minimum",
+          "task": "Draw the three-row packing and identify which direction of the area bound it proves. State the other direction still required.",
+          "card": "bound-and-construct"
+        },
+        "starting": {
+          "label": "Locating the three centers on the bottom row",
+          "task": "Place adjacent centers at distance 2. Determine the side length of the equilateral hull of all six centers.",
+          "card": "tangent-circle-packing"
+        },
+        "recognition": {
+          "label": "Accounting for the unit margins",
+          "task": "At an outer vertex draw its angle bisector. Use the 30° half-angle and unit perpendicular distance to find the extra length at one end.",
+          "card": "special-right-triangles"
+        },
+        "carelessness": {
+          "label": "Applying the inequality to the outer triangle",
+          "task": "Move each side inward by the disk radius before finding the area and perimeter in the packing bound."
+        },
+        "timing": {
+          "label": "Comparing different triangle shapes",
+          "task": "Fix the outer area and differentiate the center-count bound with respect to the outer perimeter. Check the sign of both terms."
+        },
+        "connect": {
+          "label": "Turning the count into a strict area bound",
+          "task": "Evaluate the bound in the equilateral candidate and explain what happens to its inner side, area and perimeter at any smaller feasible scale."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test whether your argument excludes every scalene container and whether it allows equality at the pictured equilateral packing."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-smt-discrete-7": {
+    "practiceCard": "wilsons-theorem",
+    "insight": "The two coprime factors of the triangular number serve different purposes: the factorial quotient is visibly zero modulo 50, and Wilson handles 101.",
+    "check": "Test your remainder by checking it is a multiple of 50, is below 5050, and multiplying it by 24 gives −1 modulo 101.",
+    "diagnostic": {
+      "question": "Which step in reducing the factorial quotient needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Recognizing Wilson’s prime",
+          "task": "Identify the prime whose immediately preceding factorial is 100!. Write its residue modulo that prime.",
+          "card": "wilsons-theorem"
+        },
+        "starting": {
+          "label": "Factoring the triangular modulus",
+          "task": "Evaluate 1+⋯+100 and keep its coprime factors 50 and 101 visible."
+        },
+        "recognition": {
+          "label": "Using the factor 50",
+          "task": "Write the quotient as the product of all integers from 5 through 100 and locate a multiple of 50."
+        },
+        "carelessness": {
+          "label": "Dividing modulo the wrong modulus",
+          "task": "Explain why 24 can be canceled modulo 101. Keep the separate zero condition modulo 50 intact."
+        },
+        "timing": {
+          "label": "Combining the residues efficiently",
+          "task": "Set the remainder equal to 50t and exploit 2·50≡−1 modulo 101 to obtain a small coefficient.",
+          "card": "crt"
+        },
+        "connect": {
+          "label": "Choosing the least representative",
+          "task": "After solving for t modulo 101, pick its representative between 0 and 100 and multiply by 50."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare your result modulo 101 with 21 and verify divisibility by 50."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-smt-discrete-3": {
+    "practiceCard": "gap-method",
+    "insight": "Place the other letters first. Distinct gaps keep the I letters separated without giving them labels.",
+    "check": "There are seven non-I letters and eight gaps. The two end gaps count even when neither is chosen.",
+    "diagnostic": {
+      "question": "Which step in rearranging MISSISSIPPI needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding a placement that prevents adjacency",
+          "task": "Arrange every non-I letter first and mark all safe positions for a single I.",
+          "card": "gap-method"
+        },
+        "starting": {
+          "label": "Counting the repeated letters",
+          "task": "Write down how many M, S and P remain. Divide the seven-letter factorial by the factorial of each repeated multiplicity.",
+          "card": "multiset-permutations"
+        },
+        "recognition": {
+          "label": "Choosing distinct gaps",
+          "task": "Explain why a valid arrangement uses at most one I per gap and how to recover the chosen gaps from the finished word."
+        },
+        "carelessness": {
+          "label": "Missing the end gaps",
+          "task": "Draw a line of seven letters and mark both outside positions as well as the six internal spaces."
+        },
+        "timing": {
+          "label": "Labeling the I letters unnecessarily",
+          "task": "Choose an unordered four-subset of the eight positions. Decide why permuting the four identical I letters creates no new word."
+        },
+        "connect": {
+          "label": "Combining the two counts",
+          "task": "For one fixed non-I order count the placements; then check whether two different non-I orders could give the same final word."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your method on M I I S: compare its count with arranging M,S and choosing two of their three gaps."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pumac-division-a-number-theory-4": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "Sum over multiples of a square-free divisor d first. Expanding produces reciprocal, constant and linear terms in d, each with a simple alternating sum.",
+    "check": "Check the sign of (1−2)(1−5)(1−101) and verify that 4039=7·577 before adding prime factors with multiplicity.",
+    "diagnostic": {
+      "question": "Which step in summing cubes over coprime residues needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Setting up inclusion-exclusion",
+          "task": "List the three prime divisibility conditions to exclude. Give the signs for products of zero, one, two or three primes.",
+          "card": "inclusion-exclusion"
+        },
+        "starting": {
+          "label": "Summing the multiples of d",
+          "task": "Write k=dj and sum j³ up to n/d. Expand the square and collect the powers of d.",
+          "card": "power-sums"
+        },
+        "recognition": {
+          "label": "Turning alternating sums into products",
+          "task": "Expand (1−1/2)(1−1/5)(1−1/101) and compare its terms with the reciprocal-divisor part."
+        },
+        "carelessness": {
+          "label": "Keeping the constant term",
+          "task": "Sum the eight signs from all subsets. Apply that sum to the term independent of d."
+        },
+        "timing": {
+          "label": "Handling the final large integer",
+          "task": "Factor out n² and 100 before multiplying anything out. Factor the remaining 4039.",
+          "card": "exponent-tracking"
+        },
+        "connect": {
+          "label": "Computing the requested statistic",
+          "task": "Tabulate each prime and its multiplicity, then sum prime times exponent instead of multiplying those entries."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your factored answer divided by 2020² equals 100·7·577."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pumac-division-a-number-theory-3": {
+    "practiceCard": "gaussian-integers",
+    "insight": "View the equation as a Gaussian norm. The four prime factors of the norm appear only once, so a conjugate pair must split between z and its conjugate.",
+    "check": "Multiplication by i rotates a solution. Swapping x and y generally gives another positive ordered pair, already accounted for by the conjugate choices.",
+    "diagnostic": {
+      "question": "Which step in counting the sum-of-squares representations needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Splitting the rational primes",
+          "task": "For each of 5, 13, 17 and 29 find two squares that sum to it. Write its Gaussian conjugate factors.",
+          "card": "gaussian-integers"
+        },
+        "starting": {
+          "label": "Starting from the norm",
+          "task": "Set z=x+iy, form z times its conjugate, and identify the rational integer whose factors are being distributed."
+        },
+        "recognition": {
+          "label": "Choosing one from each conjugate pair",
+          "task": "Explain why taking both Gaussian factors of the same rational prime into z would force a square of that rational prime in its norm."
+        },
+        "carelessness": {
+          "label": "Dividing by too many symmetries",
+          "task": "The problem asks for ordered pairs. Track unit rotations separately from interchange of the two coordinates."
+        },
+        "timing": {
+          "label": "Testing all possible x",
+          "task": "Count the independent conjugate choices for the four split primes before selecting a quadrant."
+        },
+        "connect": {
+          "label": "Excluding axis solutions",
+          "task": "If x or y is zero, what must be true of 32045? Compare that with its prime exponents."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your signed ordered count is 64 and explain how it becomes the first-quadrant count."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmt-discrete-math-9": {
+    "practiceCard": "geometric-series",
+    "insight": "The base has order 41. Make the second copy of the sum use negative squares, so multiplying the two copies produces a difference of squares.",
+    "check": "Check 9²≡−1 modulo 41. The two copies of the complete residue system in the original sum become a factor of four after squaring.",
+    "diagnostic": {
+      "question": "Which step in evaluating the modular square sum needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding the exponent modulus",
+          "task": "Use 4=2² and Fermat modulo 83. Since 41 is prime, explain why the order is exactly 41.",
+          "card": "fermats-little-theorem"
+        },
+        "starting": {
+          "label": "Identifying repeated terms",
+          "task": "Reduce all 82 indices modulo 41 and count how often each class occurs before forming the square."
+        },
+        "recognition": {
+          "label": "Changing a positive square to a negative one",
+          "task": "Check 9² modulo 41. Explain why replacing every index by nine times itself preserves the sum."
+        },
+        "carelessness": {
+          "label": "Losing the factor of four",
+          "task": "Write the original sum as 2G before squaring it. Track this scalar separately from the double sum."
+        },
+        "timing": {
+          "label": "Avoiding an 82-by-82 expansion",
+          "task": "Change from x,y to x−y,x+y modulo 41 and write its inverse.",
+          "card": "bijection-method"
+        },
+        "connect": {
+          "label": "Evaluating the product rows",
+          "task": "Fix u and sum (ζᵘ)ᵛ over all v. Treat u=0 separately from a ratio different from one.",
+          "card": "geometric-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that the square of a single complete sum is 41 modulo 83 before restoring the repeated indices."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmt-discrete-math-8": {
+    "practiceCard": "stars-and-bars",
+    "insight": "Divisibility leaves some exponent unused. Count that exponent as another slot, then optimize separately for each prime.",
+    "check": "The ratio at p=2, e=4 is exactly one. Include both adjacent exponents when forming the maximizing integers.",
+    "diagnostic": {
+      "question": "Which step in maximizing the ordered-tuple count needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Counting divisibility instead of equality",
+          "task": "Introduce the exponent left over after assigning copies of p to the five entries. Count the resulting six-part weak compositions.",
+          "card": "stars-and-bars"
+        },
+        "starting": {
+          "label": "Separating different primes",
+          "task": "Explain why choices of the 2-exponents place no restrictions on the 3-exponents in any of the five entries.",
+          "card": "multiplicative-functions"
+        },
+        "recognition": {
+          "label": "Locating the maximum exponent",
+          "task": "Divide the local factor at e+1 by its value at e. Determine where this ratio first becomes at most one."
+        },
+        "carelessness": {
+          "label": "Missing a tied exponent",
+          "task": "At p=2 compare the factors at e=4 and e=5 directly, then check the neighboring ratios."
+        },
+        "timing": {
+          "label": "Searching large primes",
+          "task": "Evaluate the first growth ratio at e=0. Show the later ratios are smaller, so p≥7 cannot improve the product."
+        },
+        "connect": {
+          "label": "Summing all maximizers",
+          "task": "Keep the optimal odd part fixed and form both integers from the two allowed powers of 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check why multiplying 720 by 2 preserves the ratio but multiplying 1440 by 2 reduces it."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-algebra-8": {
+    "practiceCard": "floor-basics",
+    "insight": "An integral sum of the two fractional parts can only be zero or one. Use the input to distinguish these cases, then count integer heights of one parabola.",
+    "check": "At height 56 the negative root is still in the interval. At height 72 only the positive root is in it. Both integer inputs must eventually be removed.",
+    "diagnostic": {
+      "question": "Which step in counting the fractional-part solutions needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Turning the equation into integrality",
+          "task": "Subtract the two integer floor terms from x²+x. List the possible integer sums of its two fractional parts.",
+          "card": "floor-basics"
+        },
+        "starting": {
+          "label": "Finding the branch ranges",
+          "task": "Complete the square in x²+x and evaluate the vertex and both endpoint heights."
+        },
+        "recognition": {
+          "label": "Counting roots per integer level",
+          "task": "Sketch each monotone branch and determine which levels from 0 through 72 hit both.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Keeping integer inputs",
+          "task": "Evaluate both fractional parts at an integer x, then count all integers in the closed interval."
+        },
+        "timing": {
+          "label": "Splitting into many unit intervals",
+          "task": "Count by the integer value of x²+x instead of separately tracking each floor."
+        },
+        "connect": {
+          "label": "Checking the converse",
+          "task": "If x is nonintegral and x²+x is integral, show that the fractional-part sum is positive and below two."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare your pre-exclusion count with 130, then check that each of the 17 integer inputs was excluded exactly once."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-algebra-7": {
+    "practiceCard": "completing-the-square",
+    "insight": "Split 18y² evenly between two squares. Adding their bases produces three positive terms whose product is known.",
+    "check": "At (2,1/3,1) both square bases equal 3, and x=6y=2z. Verify the original product before claiming equality.",
+    "diagnostic": {
+      "question": "Which step in minimizing the quadratic needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Recognizing the two squares",
+          "task": "Match 6xy and 12yz to cross terms, then check that the two y² contributions sum to 18y².",
+          "card": "completing-the-square"
+        },
+        "starting": {
+          "label": "Combining the squares",
+          "task": "Use (u−v)²≥0 to bound u²+v² in terms of u+v.",
+          "card": "cauchy-schwarz"
+        },
+        "recognition": {
+          "label": "Applying the fixed product",
+          "task": "Multiply x, 6y and 2z and use xyz=2/3. Apply the three-term arithmetic–geometric mean inequality.",
+          "card": "am-gm"
+        },
+        "carelessness": {
+          "label": "Mixing up equality conditions",
+          "task": "Write both conditions, equality of the two square bases and equality of the three AM–GM terms. Check them on the same triple."
+        },
+        "timing": {
+          "label": "Optimizing three variables directly",
+          "task": "Try bounding the single sum x+6y+2z before eliminating any variable from the product constraint."
+        },
+        "connect": {
+          "label": "Showing the bound is attained",
+          "task": "Solve x=6y=2z using the known product, then substitute into the original polynomial."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your candidate minimum is attained by (2,1/3,1) and that your lower bound applies to all feasible triples."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pumac-division-a-algebra-5": {
+    "practiceCard": "finite-differences",
+    "insight": "Within one square block only the numerator increases. Bound its final value, grouping block indices by their own integer square roots.",
+    "check": "At k=1017 the numerator 3(2k−1) is 6099; at 1018 it is 6105. Compare both with 6100 before dividing by 61.",
+    "diagnostic": {
+      "question": "Which step in finding the first term above 100 needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Removing the partial sum",
+          "task": "Subtract the identity at n−1 from the identity at n, then use positivity to determine a₁.",
+          "card": "finite-differences"
+        },
+        "starting": {
+          "label": "Finding the block endpoints",
+          "task": "For floor(√k)=j write both the first and last integer k. Use the last one to find the maximum.",
+          "card": "floor-basics"
+        },
+        "recognition": {
+          "label": "Bounding several blocks together",
+          "task": "Substitute aⱼ=(2j−1)/aᵤ into the block maximum and bound its rational factor by j+3 for j≥2."
+        },
+        "carelessness": {
+          "label": "Missing an isolated early crossing",
+          "task": "Use the five ranges for floor(√j) to bound every block through j=30 before studying j=31.",
+          "card": "casework-method"
+        },
+        "timing": {
+          "label": "Computing all thousand terms",
+          "task": "Tabulate only a₁ through a₅ and the largest j in each corresponding range."
+        },
+        "connect": {
+          "label": "Solving the strict inequality",
+          "task": "With a₃₁=61/3 compare 6k to 6103 and check the two adjacent candidate indices."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Verify that every block through j=30 stays below 100 and that indices 1017 and 1018 are on opposite sides."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pumac-division-a-algebra-3": {
+    "practiceCard": "arithmetic-series",
+    "insight": "A witness function may use all residue fractions with denominator n. Once that works, only the range restricts the pair.",
+    "check": "For denominator 4, include 2/4 even though 1/2 is counted for another denominator. The requested sum is over pairs.",
+    "diagnostic": {
+      "question": "Which part of summing the valid fractions needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Constructing a closed image",
+          "task": "Take all n residues divided by n. Add two values with the fractional-part rule and identify the residue of the result.",
+          "card": "floor-basics"
+        },
+        "starting": {
+          "label": "Respecting the domain size",
+          "task": "Explain how n≤2020 lets a function hit all n residue values while giving input 1 the prescribed value."
+        },
+        "recognition": {
+          "label": "Determining the allowable numerator",
+          "task": "Use the positivity of m and the half-open image interval to find its range for a fixed n."
+        },
+        "carelessness": {
+          "label": "Discarding unreduced fractions",
+          "task": "Compare the pairs (1,2) and (2,4). Decide how many terms the question asks you to count."
+        },
+        "timing": {
+          "label": "Classifying every possible function",
+          "task": "For each pair give just one witness image and one way to assign f(1)."
+        },
+        "connect": {
+          "label": "Summing by denominator",
+          "task": "Sum m/n for m from 1 to n−1 before adding over n.",
+          "card": "arithmetic-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your method counts every proper fraction representation for n=2, 3 and 4, with the repeated value included."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-bmt-geometry-8": {
+    "practiceCard": "symmedian-lemoine",
+    "insight": "Use the median to get an equation for two sines. The reflected median swaps those angles when computing the areas at K.",
+    "check": "Match each area with the square of its base: KAB uses 17², KBC uses 14², and KCA uses 12².",
+    "diagnostic": {
+      "question": "Which step in finding the three area ratios needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Recognizing the reflected median",
+          "task": "Draw the median at A and reflect it in the angle bisector. Identify the two angles exchanged by reflection.",
+          "card": "symmedian-lemoine"
+        },
+        "starting": {
+          "label": "Using equal areas before reflection",
+          "task": "Write the sine-area expressions for ABM and ACM. Cancel their common side AM and equal-area factor.",
+          "card": "trig-area"
+        },
+        "recognition": {
+          "label": "Finding the second side-length factor",
+          "task": "Write the two areas at K with common side AK and substitute the ratio of sines from the median identity."
+        },
+        "carelessness": {
+          "label": "Permuting area labels",
+          "task": "List AB, BC and CA in the same order as KAB, KBC and KCA before squaring."
+        },
+        "timing": {
+          "label": "Computing the symmedian lengths",
+          "task": "Try taking a ratio of two triangle areas first. Identify which unknown length cancels."
+        },
+        "connect": {
+          "label": "Reducing the final ratio",
+          "task": "Check the gcd of 289, 196 and 144 before adding the entries of the ratio."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your first-to-third ratio is (17/12)² and that you answer the corrected request for p+q+r."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-bmt-discrete-math-8": {
+    "practiceCard": "tree-basics",
+    "insight": "Trim the hierarchy to people whose own subtree can qualify them as a child of an executive. Its leaves account for disjoint groups of at least 71 people.",
+    "check": "With 27 branching vertices, a single full binary tree has 28 leaves. Count Dexter separately and check where the four unused people go.",
+    "diagnostic": {
+      "question": "Which step in maximizing the number of executives needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Choosing the size threshold",
+          "task": "Convert 70 people in a downline to the total size of that person’s subtree, including the person."
+        },
+        "starting": {
+          "label": "Handling Dexter’s unrestricted degree",
+          "task": "Delete Dexter and keep one root for each remaining large branch. Use a forest edge count.",
+          "card": "tree-basics"
+        },
+        "recognition": {
+          "label": "Relating executives to leaves",
+          "task": "Count the forest edges by their parents and again as vertices minus roots. Cancel the one-child vertices."
+        },
+        "carelessness": {
+          "label": "Double-counting descendants",
+          "task": "Identify which subtrees in your count are disjoint and which executives lie outside all of them."
+        },
+        "timing": {
+          "label": "Building a sharp example",
+          "task": "Start with a full binary tree having 27 branching points. Give each leaf its own qualifying chain.",
+          "card": "bound-and-construct"
+        },
+        "connect": {
+          "label": "Reaching exactly 2020 ambassadors",
+          "task": "Compute the population of the minimal construction and add its surplus along a chain without affecting existing branching points."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use your bound to explain why 28 executives would exceed the available population even with one large root."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-smt-geometry-4": {
+    "practiceCard": "circumradius-area",
+    "insight": "Compare circumradii of consecutive similar triangles. The later circumradius is exactly the earlier inradius.",
+    "check": "The first term of the sum is 13. The common ratio is smaller than one, so the total must be greater than 13 and finite.",
+    "diagnostic": {
+      "question": "Which step in summing the nested side lengths needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Choosing the radii to compare",
+          "task": "Name the circle that is both tangent to the old triangle and passes through the three new vertices. Which radii does this equate?",
+          "card": "circumradius-area"
+        },
+        "starting": {
+          "label": "Finding the original area",
+          "task": "Compute the semiperimeter of the 13–14–15 triangle and substitute its four Heron factors."
+        },
+        "recognition": {
+          "label": "Recovering the inradius",
+          "task": "Divide the triangle area by its semiperimeter and verify the result by decomposing into three triangles.",
+          "card": "inradius-area"
+        },
+        "carelessness": {
+          "label": "Inverting the scale ratio",
+          "task": "Compare the later circumradius with the earlier circumradius. Ensure that your factor shrinks the sides."
+        },
+        "timing": {
+          "label": "Constructing every triangle",
+          "task": "Use similarity to show r/R has the same value at each stage, independent of how the inscribed triangle is rotated."
+        },
+        "connect": {
+          "label": "Including the original side",
+          "task": "Write the first three terms beginning at i=0 and apply the infinite geometric series formula.",
+          "card": "geometric-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your total S satisfies S=13+(32/65)S."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-smt-geometry-2": {
+    "practiceCard": "circular-segment",
+    "insight": "The circle radius equals the distance between centers. This makes an equilateral triangle on each side of BD, fixing the sector angles.",
+    "check": "The radius should be 85. Each of the two circular segments has sector angle 120° and its triangular part has area √3r²/4.",
+    "diagnostic": {
+      "question": "Which step in finding the lens area needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Determining the sector angles",
+          "task": "Join each circle intersection to the centers. Use the two equilateral triangles to find the full central angle.",
+          "card": "circular-segment"
+        },
+        "starting": {
+          "label": "Finding the horizontal offsets",
+          "task": "Let the left offset be u. Express the right offset using the difference between the two base lengths."
+        },
+        "recognition": {
+          "label": "Eliminating the altitude",
+          "task": "Write the squared-length equations for both legs and subtract to remove h².",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Choosing the diagonal instead of a leg",
+          "task": "After finding the left setback, add the short base to get the horizontal component of BD."
+        },
+        "timing": {
+          "label": "Calculating more lengths than needed",
+          "task": "Carry r² through the area formula; identify which squared diagonal already gives it."
+        },
+        "connect": {
+          "label": "Finding the triangular part of a segment",
+          "task": "For a segment with angle 120°, compute the area of its central triangle from two radii and the sine of their included angle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare your answer divided by r² with 2π/3−√3/2, the lens area for unit radius."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-pumac-division-a-geometry-4": {
+    "practiceCard": "circle-equation",
+    "insight": "Put A at the origin and AC on the horizontal axis. Both perpendicular feet then have one zero coordinate, and FH is vertical.",
+    "check": "The correct J lies below AC and to the right of x=6. Its distance from line FH is horizontal.",
+    "diagnostic": {
+      "question": "Which part of finding the area of FHJ needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Writing the circumcircle equation",
+          "task": "Start with x²+y²=ux+vy through the origin. Substitute the intercepts B and C to determine u and v.",
+          "card": "circle-equation"
+        },
+        "starting": {
+          "label": "Finding the coordinates of D",
+          "task": "Use the slope of the 60° ray, substitute in the circumcircle, and discard its intersection A.",
+          "card": "coordinate-bash"
+        },
+        "recognition": {
+          "label": "Finding the second vertical intersection",
+          "task": "Set x=6 in the circle equation. Use the sum of its two y-roots together with the known ordinate of D."
+        },
+        "carelessness": {
+          "label": "Choosing the wrong arc",
+          "task": "Mark the center relative to AC. Decide which side of the chord contains the minor arc and test the sign of the ordinate of J."
+        },
+        "timing": {
+          "label": "Computing extra side lengths",
+          "task": "Use FH as a vertical base. Which single coordinate of J gives its altitude?"
+        },
+        "connect": {
+          "label": "Getting the horizontal offset",
+          "task": "Solve x²−9x+9=0, choose the correct root and subtract 6 before multiplying by half the base.",
+          "card": "quadratic-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that FH=2√3 and that the area simplifies to a positive difference of two square-free radicals."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-pumac-division-a-geometry-3": {
+    "practiceCard": "thales-theorem",
+    "insight": "The circle is symmetric in its diameter line, which is also the A-angle bisector. Find a known point on the circle to reflect.",
+    "check": "Since 70/3 is larger than 17, the reflected point on ray AB lies beyond B as required.",
+    "diagnostic": {
+      "question": "Which step in finding BD needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Putting C on the diameter circle",
+          "task": "Explain why the internal and external angle bisectors at C meet at right angles. Apply the diameter-circle criterion.",
+          "card": "thales-theorem"
+        },
+        "starting": {
+          "label": "Choosing the axis of reflection",
+          "task": "Locate both I and the excenter opposite A on the same line through A. Identify the rays exchanged by that line.",
+          "card": "reflect-across-the-line"
+        },
+        "recognition": {
+          "label": "Identifying the second intersection",
+          "task": "Prove that B also lies on the circle, and that the image of C lies strictly farther from A than B."
+        },
+        "carelessness": {
+          "label": "Subtracting lengths in the wrong order",
+          "task": "Write the ordered points along ray AB. Express BD using AD and AB before inserting any numbers."
+        },
+        "timing": {
+          "label": "Trying to use all three side lengths",
+          "task": "Look for a symmetry taking AC to AD, and check which supplied length then drops out."
+        },
+        "connect": {
+          "label": "Using the excenter at the correct vertex",
+          "task": "Draw the internal bisector at A and the external one at C. Mark where the excenter opposite A lies."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check whether your value of AD equals AC and whether it selects the circle intersection beyond B."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmt-discrete-math-9": {
+    "practiceCard": "roots-of-unity-filter",
+    "insight": "Apply the sign only to the number in the first box. Averaging with the unsigned count removes every odd first-box choice.",
+    "check": "The coefficient of x⁴² in (1−x²)⁴² has a minus sign. Test the final remainder separately modulo 41 and 43.",
+    "diagnostic": {
+      "question": "Which part of the two-box count needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Selecting the even occupancies",
+          "task": "Compare 1+(−1)ᵏ for even and odd k. Decide what to divide by after combining the signed and unsigned counts.",
+          "card": "roots-of-unity-filter"
+        },
+        "starting": {
+          "label": "Encoding the two independent boxes",
+          "task": "Write one binomial factor per box, marking the total degree. Explain how the same sweet can occur in both.",
+          "card": "generating-function-method"
+        },
+        "recognition": {
+          "label": "Reducing the high binomial powers",
+          "task": "For p=41 and p=43 replace (1+x)ᵖ by 1+xᵖ before extracting the requested degree.",
+          "card": "freshmans-dream"
+        },
+        "carelessness": {
+          "label": "Getting the sign of the central term",
+          "task": "Select 21 factors of −x² from (1−x²)⁴², and keep their total sign."
+        },
+        "timing": {
+          "label": "Computing enormous binomial coefficients",
+          "task": "Work modulo the two prime factors of 42²−1 and identify which small coefficients can reach degree 42."
+        },
+        "connect": {
+          "label": "Recovering N from the two residues",
+          "task": "Start with N=2+41t and solve its condition modulo 43.",
+          "card": "crt"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your result for twice the count: it should be 4 modulo 41 and 1 modulo 43."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmt-discrete-math-8": {
+    "practiceCard": "complex-basics",
+    "insight": "The recurrence has the real and imaginary parts of one product. The exponent 32 is one more than the modulus, making the multiplier pair with its conjugate.",
+    "check": "Multiplying 3+i by 3−i gives 10, matching the first update a₁=10, b₁=0.",
+    "diagnostic": {
+      "question": "Which step in reducing the 32 updates needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Choosing the complex multiplier",
+          "task": "Multiply (a+ib)(3−i) and compare both coefficients with the two recurrence formulas.",
+          "card": "complex-basics"
+        },
+        "starting": {
+          "label": "Keeping the initial factor",
+          "task": "Write z₀ and z₁. Use them to decide exactly how many multipliers and which initial factor occur in z₃₂."
+        },
+        "recognition": {
+          "label": "Using the prime exponent",
+          "task": "Expand (3−i)³¹ modulo 31. Explain why the intermediate binomial coefficients vanish.",
+          "card": "freshmans-dream"
+        },
+        "carelessness": {
+          "label": "Tracking the imaginary sign",
+          "task": "List the four powers of −i and evaluate its 31st power before recombining."
+        },
+        "timing": {
+          "label": "Iterating 32 times",
+          "task": "Compute the 31st power first, then multiply by one more factor to get a real norm."
+        },
+        "connect": {
+          "label": "Decoding the two residues",
+          "task": "Read off the real and imaginary coefficients, reduce them separately, and substitute them in 100r+s."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Whether you use a matrix or repeated squaring, check that 32 updates multiply the original pair by 10 modulo 31."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-smt-algebra-5": {
+    "practiceCard": "vertex-form",
+    "insight": "Group the four points by signed height. Each equal-height pair is symmetric about the same vertical axis.",
+    "check": "The squared separation is 4·2525=10100. Keep the 10 outside the square root in 10√101.",
+    "diagnostic": {
+      "question": "Which part of recovering the root separation needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Locating the shared axis",
+          "task": "For a horizontal line meeting a parabola twice, identify the midpoint of its two x-values. Repeat at the other height.",
+          "card": "vertex-form"
+        },
+        "starting": {
+          "label": "Assigning the signed heights",
+          "task": "Sketch an upward-opening parabola intersecting both horizontal levels. Label the two outer intersections."
+        },
+        "recognition": {
+          "label": "Using equal spacing",
+          "task": "Place the midpoint at zero and use half the common difference as d. Write all four coordinates in terms of d."
+        },
+        "carelessness": {
+          "label": "Taking the wrong vertical difference",
+          "task": "Subtract −2020 from +2020 and compare it with the difference between (3d)² and d²."
+        },
+        "timing": {
+          "label": "Solving for every original coefficient",
+          "task": "Shift the axis to zero and determine only the constant of the translated monic quadratic."
+        },
+        "connect": {
+          "label": "Distinguishing a root from the separation",
+          "task": "After finding the two opposite roots in shifted coordinates, subtract the negative root from the positive root."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Square your proposed separation and check it against four times the depth of the vertex below the x-axis."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-smt-algebra-4": {
+    "practiceCard": "factor-remainder-theorem",
+    "insight": "The quadratic divides x³+1. Use that identity to reduce all three powers before solving for the coefficients.",
+    "check": "Substitute b=−20 and c=24 into the linear remainder. Both its constant and linear terms should be zero.",
+    "diagnostic": {
+      "question": "Which step in reducing the polynomial needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Using divisibility by the quadratic",
+          "task": "Multiply the divisor by x+1, then write the resulting relation modulo the divisor.",
+          "card": "factor-remainder-theorem"
+        },
+        "starting": {
+          "label": "Finding the exponent period",
+          "task": "Square x³=−1 to obtain a period and reduce the three exponents modulo it.",
+          "card": "roots-of-unity"
+        },
+        "recognition": {
+          "label": "Reducing the remaining square",
+          "task": "Rewrite −x² with the original quadratic relation, retaining both its linear and constant terms."
+        },
+        "carelessness": {
+          "label": "Losing a minus sign",
+          "task": "Write x⁹, x¹⁰ and x¹¹ on separate lines before applying their coefficients."
+        },
+        "timing": {
+          "label": "Solving more equations than needed",
+          "task": "Collect just the constant and linear coefficients of the remainder. Set each to zero."
+        },
+        "connect": {
+          "label": "Recovering the requested product",
+          "task": "Check the signs and values of b and c separately before multiplying."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use the two distinct roots of the divisor to explain why a linear remainder that vanishes at both must vanish identically."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-combinatorics-7": {
+    "practiceCard": "cayleys-formula",
+    "insight": "Keep only the five hubs at first. Within a block, the chosen wires either connect its two hubs or form two trees, each attached to one hub.",
+    "check": "The hub-tree counts should sum to 125 and be symmetric under exchanging near and far edges. A disconnected block still contributes all nine interior houses.",
+    "diagnostic": {
+      "question": "Which step in counting the power networks needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Recognizing the hub tree",
+          "task": "Draw the five hubs and one block of nine other houses. Explain what a minimum network can leave inside that block."
+        },
+        "starting": {
+          "label": "Counting a connected block",
+          "task": "Apply the labeled-tree formula to all eleven houses in one block when its hubs are linked through that block.",
+          "card": "cayleys-formula"
+        },
+        "recognition": {
+          "label": "Counting a separated block",
+          "task": "Add the missing edge between its hubs. Double-count incidences of edges with labeled trees to find the fraction containing that edge.",
+          "card": "uniform-overcount"
+        },
+        "carelessness": {
+          "label": "Counting a hub edge twice",
+          "task": "Distinguish near edges realized inside a block from direct far edges. Assign each physical wire to exactly one part of your count."
+        },
+        "timing": {
+          "label": "Listing all 125 hub trees",
+          "task": "Classify by the number of near edges. For three near edges, split the two deleted cycle edges into adjacent and nonadjacent cases.",
+          "card": "casework-method"
+        },
+        "connect": {
+          "label": "Applying the block weights",
+          "task": "For k near edges identify how many blocks get the tree count and how many get the two-forest count before reducing modulo 1000."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your method by setting every hub-edge weight to one: it should give precisely 125 trees on the five hubs."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-combinatorics-6": {
+    "practiceCard": "stars-and-bars",
+    "insight": "Place the zeros first. Each word corresponds to one allocation of the ones among gaps, and choosing two ones in a gap accounts for the quadratic part of its score.",
+    "check": "For n=2 the six words give mean 6. Substituting n=22 should give an integer, not just an eligible index.",
+    "diagnostic": {
+      "question": "Which part of averaging the squared block lengths needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Making the gap model uniform",
+          "task": "List the gap counts for the six balanced words when n=2 and show that they are precisely the weak compositions.",
+          "card": "stars-and-bars"
+        },
+        "starting": {
+          "label": "Rewriting the square contribution",
+          "task": "Count one marked item or an ordered pair of distinct marked items inside a block of length k. Relate that count to k²."
+        },
+        "recognition": {
+          "label": "Extracting a marked-gap coefficient",
+          "task": "Multiply the series for a gap with two chosen ones by the ordinary series for the remaining gaps. Take the coefficient of tⁿ.",
+          "card": "coefficient-extraction"
+        },
+        "carelessness": {
+          "label": "Counting only the one-blocks",
+          "task": "Exchange the two symbols in each word. Compare the expected contributions of zero-blocks and one-blocks.",
+          "card": "expected-value"
+        },
+        "timing": {
+          "label": "Enumerating every balanced word",
+          "task": "Use symmetry among the n+1 gaps to evaluate one marked gap and multiply."
+        },
+        "connect": {
+          "label": "Maximizing the value instead of the index",
+          "task": "Find all possible divisors n+2 of 24 and justify that f increases for the admissible positive n."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your formula at n=1, n=2 and n=22, and show that no larger n yields an integer."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmt-geometry-7": {
+    "practiceCard": "geometric-probability",
+    "insight": "Measure E from the foot of the perpendicular dropped from A, rather than from the midpoint of CD. Symmetry turns half the target angle into a slope.",
+    "check": "At E equal to the midpoint of CD the angle is 60°. As E tends to the point directly below A, it tends to zero.",
+    "diagnostic": {
+      "question": "Which step in finding the probability for the trapezoid needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Locating the angle bisector",
+          "task": "Reflect A and E across the vertical symmetry axis. Determine where the intersection of the two reflected lines must lie."
+        },
+        "starting": {
+          "label": "Finding the trapezoid height",
+          "task": "Drop a perpendicular from A to the longer base. Use the horizontal offset and unit leg to find h."
+        },
+        "recognition": {
+          "label": "Measuring the half-angle",
+          "task": "Measure the horizontal distance from E to the foot below A. Divide that distance by h to obtain the tangent of the half-angle."
+        },
+        "carelessness": {
+          "label": "Losing positions on one side",
+          "task": "Compare E one tenth of a unit to either side of the foot below A. Explain why the half-angle is the same."
+        },
+        "timing": {
+          "label": "Splitting the base into many cases",
+          "task": "Find the one excluded interval around the parallel position and take its complement.",
+          "card": "geometric-probability"
+        },
+        "connect": {
+          "label": "Evaluating the angle threshold",
+          "task": "Use tan(45°−30°) to calculate the half-width h·tan 15°.",
+          "card": "angle-addition"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that the excluded length is 2√3−3 and that you divide the favorable length by the full base length of 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmt-geometry-2": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "Fix one point and aim a ray at another. The angle bound puts every point on one side of the perpendicular through the first point.",
+    "check": "Check both halves of an extremal claim: every triangle from the rectangle works, and every attempted five-point set fails.",
+    "diagnostic": {
+      "question": "Which part of bounding a full set needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Forcing a point onto the hull",
+          "task": "Draw the line through P perpendicular to PQ. Show how a point on the side away from Q makes angle QPR obtuse."
+        },
+        "starting": {
+          "label": "Finding a four-point example",
+          "task": "Draw a rectangle and inspect each choice of three vertices. Locate the right angle in every case."
+        },
+        "recognition": {
+          "label": "Using the polygon angle sum",
+          "task": "Compare the sum of the five hull angles with five right angles. Identify a triple producing the excessive angle.",
+          "card": "polygon-angle-sums"
+        },
+        "carelessness": {
+          "label": "Allowing three collinear points",
+          "task": "Take three distinct collinear points and inspect the angle at the middle point."
+        },
+        "timing": {
+          "label": "Considering every large set size",
+          "task": "Show why ruling out a five-point subset also rules out every set of six or more points."
+        },
+        "connect": {
+          "label": "Connecting the boundary to a vertex",
+          "task": "A boundary point which is not a vertex lies on a hull side. Explain why that would produce a forbidden triple."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test whether your proof handles both a convex pentagon and a point strictly inside the other four."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-smt-discrete-4": {
+    "practiceCard": "fermats-little-theorem",
+    "insight": "The exponent is three times 337. Reduce the 337th power first; the surviving cube has a short binomial expansion.",
+    "check": "The strict interval excludes 0 and 1011. The class −1 modulo 337 contains three positive representatives, while the class 0 contains two.",
+    "diagnostic": {
+      "question": "Which step in checking the false-prime congruence needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Reducing a power modulo 337",
+          "task": "Use u³³⁷≡u, including when 337 divides u, then cube both sides.",
+          "card": "fermats-little-theorem"
+        },
+        "starting": {
+          "label": "Splitting the original modulus",
+          "task": "Factor 1011 into primes and write the condition that must hold at each.",
+          "card": "crt"
+        },
+        "recognition": {
+          "label": "Handling the factor 3",
+          "task": "Test 0, 1 and −1 modulo 3 under any positive odd power. Apply the result to x and x+1."
+        },
+        "carelessness": {
+          "label": "Including an endpoint",
+          "task": "List the positive representatives of the class 0 modulo 337 strictly below 1011. Do the same for −1."
+        },
+        "timing": {
+          "label": "Expanding the full 1011th power",
+          "task": "After the exponent reduction expand only the cube and factor the difference."
+        },
+        "connect": {
+          "label": "Combining the local conclusions",
+          "task": "Explain why the automatic condition at 3 places no extra restriction on either class modulo 337."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test x=1 and x=336 in your criterion, then verify how many representatives of each successful class lie in range."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-smt-discrete-3": {
+    "practiceCard": "geometric-probability",
+    "insight": "Plot the two arrival times. Each person must start before the other finishes, imposing one upper and one lower bound.",
+    "check": "For your start at 7 AM the friend can start from 6 through 10 AM. A start before 2 AM gives no positive-area overlap.",
+    "diagnostic": {
+      "question": "Which part of the practice-room probability needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Describing overlap",
+          "task": "Write both inequalities saying that each person arrives before the other person leaves.",
+          "card": "geometric-probability"
+        },
+        "starting": {
+          "label": "Choosing the sample space",
+          "task": "Draw one axis for each arrival time. Use the arrival windows even when a practice session ends outside one."
+        },
+        "recognition": {
+          "label": "Locating the change in slice width",
+          "task": "Find the t-value where t−1 first reaches 5 and determine the vertical length on either side."
+        },
+        "carelessness": {
+          "label": "Counting exactly one meeting",
+          "task": "Choose which of the five days succeeds before multiplying the corresponding probabilities.",
+          "card": "binomial-probability"
+        },
+        "timing": {
+          "label": "Enumerating all meeting patterns",
+          "task": "Identify the two possible meeting counts excluded by “at least two” and work with their complement."
+        },
+        "connect": {
+          "label": "Checking the daily probability",
+          "task": "Add the triangle area and rectangle area. Divide by the full start-time rectangle before combining days."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your one-day answer against 1/3 and your five-day probability of at most one meeting against 112/243."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-a-number-theory-5": {
+    "practiceCard": "multiplicative-order",
+    "insight": "A residue repeated infinitely often proves sufficiency. For necessity, build an entire sequence from one residue of maximum order.",
+    "check": "Check the two components of the witness separately. Its order modulo 673 must be 672, and its residue modulo 3 must be a unit.",
+    "diagnostic": {
+      "question": "Which direction of the compactness criterion needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Identifying the relevant group order",
+          "task": "Find the order of a primitive root modulo the prime 673. Compare it with the possible orders modulo 3.",
+          "card": "multiplicative-order"
+        },
+        "starting": {
+          "label": "Finding equal residues in a sequence",
+          "task": "Discard the two primes dividing 2019 and use finitely many residue classes to find an infinite constant-residue subsequence.",
+          "card": "pigeonhole"
+        },
+        "recognition": {
+          "label": "Constructing a counterexample sequence",
+          "task": "Choose a unit residue of order 672 and apply the theorem on primes in arithmetic progressions.",
+          "card": "dirichlet-primes-progression"
+        },
+        "carelessness": {
+          "label": "Assuming every integer residue contains primes",
+          "task": "Specify the witness modulo 3 and modulo 673 so it is coprime to 2019 before invoking the progression theorem.",
+          "card": "crt"
+        },
+        "timing": {
+          "label": "Searching individual n",
+          "task": "Determine which n are divisible by every possible unit order. Sum the resulting arithmetic progression below 4038."
+        },
+        "connect": {
+          "label": "Reversing the quantifiers",
+          "task": "For a nonmultiple of 672, describe one infinite prime sequence for which every choice of n terms fails."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Explain both why every sequence works for n=672 and how a chosen sequence defeats n=336."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-a-number-theory-3": {
+    "practiceCard": "digit-sum-carries",
+    "insight": "Whole decades expose the obstruction. Advancing their index by one can preserve its digit sum modulo 11 only through a carry chain.",
+    "check": "The digit sums at 999980 and 1000019 are 44 and 11. Verify that neither boundary can belong to the run.",
+    "diagnostic": {
+      "question": "Which part of finding the first 38-number run needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Characterizing a full decade",
+          "task": "List the ten digit sums for 10q through 10q+9. Which starting residue makes all ten nonzero modulo 11?"
+        },
+        "starting": {
+          "label": "Finding an unavoidable aligned block",
+          "task": "Remove the partial decade at each end of a 38-number interval. How many complete decades must remain?"
+        },
+        "recognition": {
+          "label": "Measuring the carry chain",
+          "task": "Increment a number with t trailing nines and derive the change in digit sum, including the digit before the nines.",
+          "card": "digit-sum-carries"
+        },
+        "carelessness": {
+          "label": "Locating the start instead of the middle",
+          "task": "Work backward from the first full decade. Test the ten unit digits in the preceding decade."
+        },
+        "timing": {
+          "label": "Searching integers one by one",
+          "task": "Solve 9t≡1 modulo 11, then write the smallest nonnegative decade index ending in that many nines."
+        },
+        "connect": {
+          "label": "Proving first occurrence",
+          "task": "Explain why any earlier run must either use an earlier complete pair or cross the forbidden number immediately before this run."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test both endpoints just outside your proposed run and count the 38 interior numbers by decades."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmt-algebra-10": {
+    "practiceCard": "double-summation",
+    "insight": "One sum counts square-free kernels of integers. In the other, taking a difference isolates the triples whose product is exactly n.",
+    "check": "For n=60, τ(60²)=5·3·3=45 and the change is 238−270. At n=68 even τ(n²)=45 would give change zero.",
+    "diagnostic": {
+      "question": "Which part of analyzing the first difference needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Evaluating the diagonal terms",
+          "task": "Write each positive integer through n as its square-free part times its largest square factor. Count how often each integer contributes.",
+          "card": "double-summation"
+        },
+        "starting": {
+          "label": "Choosing what to group together",
+          "task": "In fₙ(ij) introduce the square-free variable k. State the condition on the product ijk."
+        },
+        "recognition": {
+          "label": "Splitting a prime exponent",
+          "task": "For pᵉ dividing the product, consider separately whether k uses a copy of p. Count the ordered splits of the remaining exponent.",
+          "card": "exponent-tracking"
+        },
+        "carelessness": {
+          "label": "Taking the first difference",
+          "task": "Compute 2n²−2(n−1)² and check which product layer in the triple sum survives."
+        },
+        "timing": {
+          "label": "Testing all hundred values",
+          "task": "Bound the divisor count of the square from the possible prime-exponent patterns below 101. Find where even the upper bound stops working.",
+          "card": "number-of-divisors"
+        },
+        "connect": {
+          "label": "Certifying the maximum",
+          "task": "Factor each integer from 61 through 67 and compare its τ(n²) with the threshold for a negative difference."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your formula for the change at 60 against −32, then justify why no n from 61 through 100 can qualify."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmt-algebra-9": {
+    "practiceCard": "root-transformations",
+    "insight": "A cube root supplies a family of factors. To prove necessity, reverse just one factor and compare its product with its reversal.",
+    "check": "At n=2 the whole quadratic is cyclotomic. A proper factor first occurs at n=5.",
+    "diagnostic": {
+      "question": "Which step in proving the reducibility criterion needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Reversing just one factor",
+          "task": "Write F=GH and K=GH*. Show directly that both products with their reversals are equal.",
+          "card": "root-transformations"
+        },
+        "starting": {
+          "label": "Reading the central coefficient",
+          "task": "Multiply a polynomial by its coefficient reversal and collect terms of total degree n. Identify a sum of squares."
+        },
+        "recognition": {
+          "label": "Recovering the signs",
+          "task": "Use both the sum of the coefficient squares and K(1). List the possibilities for the signs of the three nonzero coefficients."
+        },
+        "carelessness": {
+          "label": "Forgetting the quadratic exception",
+          "task": "For n=2 test whether the proposed divisor has strictly smaller degree than the original polynomial."
+        },
+        "timing": {
+          "label": "Testing all exponents separately",
+          "task": "Subtract the reciprocal trinomial at a common nonzero root. Reduce the original equation to a quadratic in that root.",
+          "card": "roots-of-unity"
+        },
+        "connect": {
+          "label": "Forcing the middle exponent",
+          "task": "In K times its reversal, a term of degree one requires a linear term in one of the factors. Determine both possible positions for the middle monomial."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your argument excludes noncyclotomic factorizations when n is 0 or 1 modulo 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-general-17": {
+    "practiceCard": "expected-value",
+    "insight": "Balance the expected gain of one inch against losing one third of the current height. The resulting change is linear in the height plus a constant.",
+    "check": "From height 15 the next height is 16 or 10. Their weighted mean is 15 even though neither outcome equals 15.",
+    "diagnostic": {
+      "question": "Which step in keeping the expected sandcastle height constant needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Weighting gains and losses",
+          "task": "Write the change under each outcome at height h, then multiply each change by its probability.",
+          "card": "expected-value"
+        },
+        "starting": {
+          "label": "Interpreting the collapse",
+          "task": "If the height is 15, calculate the amount lost and the remaining height separately."
+        },
+        "recognition": {
+          "label": "Finding the fixed starting height",
+          "task": "Set the expected one-scoop change to zero. Solve for the current height."
+        },
+        "carelessness": {
+          "label": "Confusing the mean with an outcome",
+          "task": "List the two possible heights one scoop after starting at 15 and compute their mean with the given weights."
+        },
+        "timing": {
+          "label": "Building a large outcome tree",
+          "task": "Average the one-step formula using mₙ as the current expected height. This gives one recurrence for all scoops.",
+          "card": "states-recursion-prob"
+        },
+        "connect": {
+          "label": "Proving the condition for every scoop",
+          "task": "Substitute mₙ=15 into the recurrence and use the starting value to complete induction."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check whether your method makes the expected change positive below 15 and negative above 15."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-general-13": {
+    "practiceCard": "casework-method",
+    "insight": "The outermost string AE is as unrestricted as the four adjacent strings. Only the other five can cross.",
+    "check": "The empty pattern is included. With two diagonals sharing a vertex, the pentagon is already triangulated.",
+    "diagnostic": {
+      "question": "Which part of counting the noncrossing light patterns needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Translating semicircles into chords",
+          "task": "Compare the endpoint orders for AC with BD and for AE with BD. Draw both examples on a pentagon.",
+          "card": "bijection-method"
+        },
+        "starting": {
+          "label": "Finding the independent strings",
+          "task": "List the four adjacent pairs and the pair enclosing every other string. Check each is compatible with all strings."
+        },
+        "recognition": {
+          "label": "Counting pairs of diagonals",
+          "task": "Fix a shared vertex and draw its two diagonals. Count how many different pairs this produces.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Missing the empty diagonal set",
+          "task": "List possible numbers of diagonals starting at zero. Decide how many ways realize the zero case."
+        },
+        "timing": {
+          "label": "Testing all string subsets",
+          "task": "First remove the five freely selectable strings. Count only the possible subsets of the other five."
+        },
+        "connect": {
+          "label": "Ruling out three diagonals",
+          "task": "Draw a compatible pair. Locate the three triangular regions and try to insert a new diagonal without crossing either drawn one."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Separate your patterns by zero, one, or two diagonals and compare the counts with 32, 160 and 160."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pumac-division-a-number-theory-4": {
+    "practiceCard": "crt-solution-counting",
+    "insight": "On the units, x/y recovers the common parameter. Treat multiples of 17 separately before using division.",
+    "check": "Modulo 289, there are 17 choices for each nonunit coordinate, including zero. Any such pair satisfies the congruence.",
+    "diagnostic": {
+      "question": "Which part of counting solutions to the cusp congruence needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding a reversible parametrization",
+          "task": "Set t=x/y for units. Compute its square and cube using x²=y³, then recover t from your proposed pair.",
+          "card": "bijection-method"
+        },
+        "starting": {
+          "label": "Splitting the composite modulus",
+          "task": "Factor 2023 into coprime prime powers. Write down the local equation at each factor.",
+          "card": "crt-solution-counting"
+        },
+        "recognition": {
+          "label": "Recognizing the nonunit pairs",
+          "task": "Reduce the equation modulo 17. Show that if one coordinate vanishes, the other does too."
+        },
+        "carelessness": {
+          "label": "Dividing by a multiple of 17",
+          "task": "Try x=y=17 modulo 289. Check the equation and explain why x/y cannot serve as its parameter."
+        },
+        "timing": {
+          "label": "Listing every solution modulo 289",
+          "task": "Count units by subtracting the multiples of 17, then count the nonunit coordinate choices independently."
+        },
+        "connect": {
+          "label": "Recombining ordered pairs",
+          "task": "Given a pair at each local modulus, reconstruct x from its two residues and do the same for y."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your local totals against 7 modulo 7 and 561 modulo 289 before multiplying."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pumac-division-a-number-theory-3": {
+    "practiceCard": "uniform-overcount",
+    "insight": "Assign each prime to a labeled slot first. Discard ties before sorting within the two pairs.",
+    "check": "With two distinct primes, 16 assignments minus four ties of each kind leaves eight, or two after dividing by four.",
+    "diagnostic": {
+      "question": "Which part of counting the ordered prime products needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Using the pair-swap symmetry",
+          "task": "Start with an assignment with both pairs unequal. Write all four orderings and identify the one satisfying both inequalities.",
+          "card": "uniform-overcount"
+        },
+        "starting": {
+          "label": "Assigning the primes",
+          "task": "For one prime list its possible slots, then repeat independently for each of the other primes."
+        },
+        "recognition": {
+          "label": "Counting a tied pair",
+          "task": "If a=b>1, what happens to a prime divisor of a in abcd? Determine how many slots remain when a=b.",
+          "card": "complementary-counting"
+        },
+        "carelessness": {
+          "label": "Subtracting overlapping ties",
+          "task": "Set a=b and c=d simultaneously. Compare the resulting product with the prescribed product."
+        },
+        "timing": {
+          "label": "Reducing the large powers",
+          "task": "Use moduli 8 and 125. Reduce exponents only for the factor on which the base is a unit.",
+          "card": "eulers-theorem"
+        },
+        "connect": {
+          "label": "Recovering the residue modulo 1000",
+          "task": "Start with 112 modulo 125. Check the modulus 8 condition and use coprimality to establish uniqueness."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Apply your counting formula to the product of two different primes and list the two admissible tuples."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmt-discrete-math-8": {
+    "practiceCard": "multiplicative-functions",
+    "insight": "Split the divisor sum over coprime factors before iterating the recurrence. Each prime then has only two divisors.",
+    "check": "For k=1, the formula gives (1+2)(1+3)(1+5)=72, the sum of the divisors of 30.",
+    "diagnostic": {
+      "question": "Where did the iterated divisor sum become difficult?",
+      "choices": {
+        "concept": {
+          "label": "Justifying multiplicativity",
+          "task": "For coprime a and b write a divisor of ab as uv. Factor a summand using multiplicativity at the previous stage.",
+          "card": "multiplicative-functions"
+        },
+        "starting": {
+          "label": "Starting the induction",
+          "task": "Check the constant base function at ab and at a and b. Compute the value at 1 for every later stage."
+        },
+        "recognition": {
+          "label": "Finding the prime recurrence",
+          "task": "List the divisors of p and substitute them into the definition of the next stage."
+        },
+        "carelessness": {
+          "label": "Losing the constant term",
+          "task": "Write S₀(p), S₁(p) and S₂(p). Count how many terms occur at stage 30.",
+          "card": "geometric-series"
+        },
+        "timing": {
+          "label": "Evaluating every divisor at every stage",
+          "task": "Replace the calculation at 30 by three calculations at primes, then use exponentiation modulo 1001."
+        },
+        "connect": {
+          "label": "Dividing after modular reduction",
+          "task": "To check the sum for 5, multiply the proposed residue by 4 and compare it with 5³¹−1 modulo 1001."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare your computation at k=1 with 72, then check the three factors separately at k=30."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-bmt-discrete-math-6": {
+    "practiceCard": "crt-solution-counting",
+    "insight": "An lcm divides 2023 exactly when each gcd does. Test the prime exponents against the factorization of 2023.",
+    "check": "Check that x+17 divisible by 7 just once is allowed. The forbidden class for that factor has modulus 49.",
+    "diagnostic": {
+      "question": "Which step in counting the admissible integers needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Extracting a fixed gcd",
+          "task": "Subtract x+17 from x+1732 and factor the constant difference.",
+          "card": "euclidean-algorithm"
+        },
+        "starting": {
+          "label": "Interpreting the lcm condition",
+          "task": "Compare each gcd separately with 7·17². List one restriction for each prime that could occur too often."
+        },
+        "recognition": {
+          "label": "Choosing between 7 and 49",
+          "task": "Try x+17=7 and x+17=49 in the second gcd. Determine when its 7-exponent first becomes too large."
+        },
+        "carelessness": {
+          "label": "Shifting a forbidden residue",
+          "task": "Solve x+17≡0 modulo 5 and modulo 49. Count the remaining options separately."
+        },
+        "timing": {
+          "label": "Looping over all x",
+          "task": "Build a single period using 2, 3, 5 and 49. Multiply the allowable class counts.",
+          "card": "crt-solution-counting"
+        },
+        "connect": {
+          "label": "Handling the strict endpoints",
+          "task": "Use the interval from zero through one less than the upper bound. Check whether zero would contribute."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your count in the first 1470 residues against 384 before summing prime factors."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-smt-geometry-5": {
+    "practiceCard": "prism-pyramid-volumes",
+    "insight": "When the prism lies on its side, inspect a hexagonal end. The waterline lies halfway between the bottom edge and the widest horizontal chord.",
+    "check": "The top of the water strip is wider than s and narrower than 2s. Its average width should be 5s/4.",
+    "diagnostic": {
+      "question": "Which part of comparing water volumes after the turn needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Choosing the two prism cross-sections",
+          "task": "Identify the perpendicular extrusion length for the water’s hexagonal base before the turn and its trapezoidal end after the turn.",
+          "card": "prism-pyramid-volumes"
+        },
+        "starting": {
+          "label": "Locating the waterline",
+          "task": "Compute the apothem of the regular hexagon and compare it with the given water depth.",
+          "card": "regular-hexagon-area"
+        },
+        "recognition": {
+          "label": "Finding the upper width of the strip",
+          "task": "Mark the widths at the bottom edge and the horizontal midline. Interpolate to the halfway height along the straight sides."
+        },
+        "carelessness": {
+          "label": "Using the top width for the whole strip",
+          "task": "Average the two parallel widths before multiplying by the depth."
+        },
+        "timing": {
+          "label": "Carrying radicals through both volumes",
+          "task": "Keep the common depth as d until the two volume expressions are equated. Identify factors that cancel."
+        },
+        "connect": {
+          "label": "Distinguishing the prism height from the water depth",
+          "task": "Label the distance between the hexagonal ends h even when the prism lies horizontally. Use it as the length of the water prism."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Calculate your strip’s area divided by sd and check that the result lies between one and three halves."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-smt-geometry-4": {
+    "practiceCard": "tangent-chord-angle",
+    "insight": "The common tangent transfers an angle at each contact. Use the equal base angles in triangle MPN to connect the two transfers.",
+    "check": "Write the correspondence P↔M, M↔N, Q↔Q. Check which side appears once in each ratio before multiplying.",
+    "diagnostic": {
+      "question": "Which part of the two-circle similarity needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Applying the tangent–chord theorem at M",
+          "task": "Mark the angle between MN and MQ and identify the angle on the first circle that subtends chord MQ.",
+          "card": "tangent-chord-angle"
+        },
+        "starting": {
+          "label": "Using the given equal lengths",
+          "task": "In triangle MPN mark the angles opposite MN and PN. Record their common value before subtracting any angles."
+        },
+        "recognition": {
+          "label": "Transferring the second angle",
+          "task": "Subtract the matching angles from the equal base angles, then use the tangent at N to identify the remaining angle in triangle MNQ."
+        },
+        "carelessness": {
+          "label": "Reversing the side correspondence",
+          "task": "Write the two triangles in matching vertex order. Pair PQ, MQ and NQ before forming a proportion.",
+          "card": "triangle-similarity"
+        },
+        "timing": {
+          "label": "Introducing circle radii unnecessarily",
+          "task": "Try to establish two equal angle pairs before assigning variables to any lengths other than PQ, QM and QN."
+        },
+        "connect": {
+          "label": "Recovering the requested square",
+          "task": "Cross-multiply the two corresponding side ratios so that QM appears twice on the same side."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use your computed QM to check whether PQ/QM and QM/QN agree."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-a-algebra-7": {
+    "practiceCard": "generating-function-method",
+    "insight": "Sum in n first with m fixed. The correction at m=1 is exactly canceled by the exceptional initial coefficient at (0,0).",
+    "check": "The inner ratio between rows at t=1/3 is 2/5. The original factor 3ᵐ changes the outer common ratio to 6x/5.",
+    "diagnostic": {
+      "question": "Which step in evaluating the double series needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Encoding a row of the recurrence",
+          "task": "Multiply the recurrence by tⁿ, sum for n≥2 and identify the factor 1−t−t² on the left.",
+          "card": "generating-function-method"
+        },
+        "starting": {
+          "label": "Starting the row m=0",
+          "task": "Use a₀,₀=1 and a₀,₁=0 to compute the numerator of the first row series."
+        },
+        "recognition": {
+          "label": "Accounting for the exceptional second column",
+          "task": "For m=1 write out the shift of the m=0 row explicitly. Match the missing term with a₁,₁t."
+        },
+        "carelessness": {
+          "label": "Dropping the factor 3ᵐ",
+          "task": "Rewrite the summand as a product of a power depending on m and a power depending on n before substituting t."
+        },
+        "timing": {
+          "label": "Computing the coefficients one by one",
+          "task": "Evaluate the recurrence between row generating functions directly at 1/3. Find the ratio between consecutive row sums."
+        },
+        "connect": {
+          "label": "Checking convergence at the proposed root",
+          "task": "Compute the outer common ratio for x=−1/6 and compare its magnitude to one.",
+          "card": "geometric-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the first two coefficients of your outer series against F₀(1/3) and 3F₁(1/3)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-a-algebra-4": {
+    "practiceCard": "completing-the-square",
+    "insight": "Rearrange the inequality so its right side is one minus a square. Only two nonnegative integer multipliers can remain in the recurrence.",
+    "check": "Check the recurrence at n=1 and the inequality with a=b=0 in each case. The value f(0) matters.",
+    "diagnostic": {
+      "question": "Which step in determining f(b+100) needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Bounding the recurrence multiplier",
+          "task": "Complete the square in 2√u−u and use the fact that f(b) is a nonnegative integer.",
+          "card": "completing-the-square"
+        },
+        "starting": {
+          "label": "Using the zero-multiplier case",
+          "task": "Set f(b)=0 in the recurrence for n>0. Which index could still give function value zero?"
+        },
+        "recognition": {
+          "label": "Integrating the odd increments",
+          "task": "When f(b)=1, sum the first n positive odd numbers and recover f(0) from f(1)."
+        },
+        "carelessness": {
+          "label": "Treating a function value as its index",
+          "task": "For each formula solve f(b)=v for b before substituting into f(b+100)."
+        },
+        "timing": {
+          "label": "Searching many possible functions",
+          "task": "Make one row for each possible v, recording the recurrence, the starting value and a witness.",
+          "card": "casework-method"
+        },
+        "connect": {
+          "label": "Checking the inequality is attainable",
+          "task": "Try a=b=0 in each candidate function. Evaluate the two sides without discarding the equality case."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check whether your formulas include a function with f(0)=0 and one with f(0)=1, and calculate their two distinct outputs."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmt-algebra-10": {
+    "practiceCard": "roots-of-unity",
+    "insight": "Remove the common phase first. The five possible shifts of c give all fifth roots, and opposite shifts of b then have opposite q-values.",
+    "check": "Verify that (−6)⁵ is 1 modulo 101 and that 40·37 and 62·85 give the two required numerators modulo 101.",
+    "diagnostic": {
+      "question": "Which part of reducing the 125-factor product needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Multiplying over the five c-values",
+          "task": "Evaluate the polynomial with roots the five fifth roots at −q. Keep the sign from its odd degree.",
+          "card": "products-over-roots"
+        },
+        "starting": {
+          "label": "Removing the common rotation",
+          "task": "Factor ωᵃ and rewrite both other exponents relative to a. Count the total power contributed by this factor for one fixed a."
+        },
+        "recognition": {
+          "label": "Rewriting the secant term",
+          "task": "Express cos θ as (z+1/z)/2 and simplify 1−z sec θ.",
+          "card": "eulers-formula"
+        },
+        "carelessness": {
+          "label": "Pairing opposite index differences",
+          "task": "Replace z by its reciprocal in (1−z²)/(1+z²). Multiply the two resulting fifth-power terms, keeping their signs."
+        },
+        "timing": {
+          "label": "Expanding the entire integer product",
+          "task": "Verify a nontrivial fifth root modulo 101 and use it to evaluate just q₁ and q₂.",
+          "card": "roots-of-unity"
+        },
+        "connect": {
+          "label": "Checking modular division",
+          "task": "For each proposed q multiply it by 1+z² modulo 101. Recover the numerator before raising q to the tenth power."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Group your result into five identical products, one for each a. Check the contribution from b=a separately."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-pumac-division-a-geometry-2": {
+    "practiceCard": "ellipse-properties",
+    "insight": "Equal areas fix the radius. The two foci form a chord, so their separation can never exceed its diameter.",
+    "check": "At the proposed maximum check the strict order of the semiminor axis, focal radius and semimajor axis. This gives an actual third point.",
+    "diagnostic": {
+      "question": "Which step in maximizing the ellipse eccentricity needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Converting eccentricity to semiaxes",
+          "task": "Write the focal distance in terms of the two semiaxes, then express the minor-to-major ratio using e.",
+          "card": "ellipse-properties"
+        },
+        "starting": {
+          "label": "Getting a universal bound from a chord",
+          "task": "Draw any circle through the two foci and compare their separation to its diameter.",
+          "card": "circle-basics"
+        },
+        "recognition": {
+          "label": "Using equal areas",
+          "task": "Set πR² equal to the ellipse area and divide the chord inequality by the square of the semimajor axis."
+        },
+        "carelessness": {
+          "label": "Introducing an extraneous root",
+          "task": "Use x=e² and its interval [0,1) before squaring x≤√(1−x). Identify which quadratic root can be the maximum."
+        },
+        "timing": {
+          "label": "Solving for the third point in coordinates",
+          "task": "At equality use a circle centered on the ellipse center. Compare its radius with the distances to the two axis vertices."
+        },
+        "connect": {
+          "label": "Proving the upper bound is reached",
+          "task": "Trace one quadrant between the two axis vertices and explain why a nonaxial point lies on the centered circle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check whether your candidate provides an ellipse and three distinct points giving a genuine circumcircle of the required area."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-smt-number-theory-6": {
+    "practiceCard": "euclidean-algorithm",
+    "insight": "Order the triple. Then the largest minus three must divide the difference of the two smaller numbers, but the full spread is at most three.",
+    "check": "Verify both repeated-minimum triples and count their products once, regardless of permutations.",
+    "diagnostic": {
+      "question": "Which step in narrowing the symmetric gcd system needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Using the gcd of a difference",
+          "task": "Explain why gcd(a,b) divides b−a and apply this to c−3.",
+          "card": "euclidean-algorithm"
+        },
+        "starting": {
+          "label": "Bounding the spread",
+          "task": "Order a≤b≤c and use the formula for c to compare c with a."
+        },
+        "recognition": {
+          "label": "Eliminating three distinct values",
+          "task": "Combine the bound on c−a with strict ordering to bound b−a. Compare this with the smallest possible c−3."
+        },
+        "carelessness": {
+          "label": "Keeping an impossible repeated maximum",
+          "task": "Set b=c in the equation defining a. Compare its value with the assumed ordering."
+        },
+        "timing": {
+          "label": "Listing possibilities for all three variables",
+          "task": "After forcing a=b, substitute c=a+3 and simplify the one remaining gcd."
+        },
+        "connect": {
+          "label": "Checking the surviving values",
+          "task": "For each of a=4 and a=6, form c=a+3 and verify the original three equations before multiplying."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use your case list to check why permutations do not change the number of distinct products."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-smt-number-theory-4": {
+    "practiceCard": "sum-of-divisors",
+    "insight": "For two distinct primes the divisor sum uses plus signs where the totient uses minus signs. Their sum isolates n.",
+    "check": "Subtract n itself to obtain the proper-divisor sum. Cross-check the result by adding 1, 43 and 47.",
+    "diagnostic": {
+      "question": "Which step in finding the proper-divisor sum needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Classifying the four divisors",
+          "task": "Apply the divisor-count formula. Write the two possible prime-exponent patterns before evaluating σ or φ.",
+          "card": "number-of-divisors"
+        },
+        "starting": {
+          "label": "Writing the two arithmetic functions",
+          "task": "For n=pq with different primes, expand (p+1)(q+1) and (p−1)(q−1).",
+          "card": "eulers-totient"
+        },
+        "recognition": {
+          "label": "Eliminating the unwanted prime sum",
+          "task": "Add the expanded expressions and identify the term involving n that survives."
+        },
+        "carelessness": {
+          "label": "Including n among the proper divisors",
+          "task": "Write the divisor set for 43·47 and cross out the one excluded by the word proper.",
+          "card": "sum-of-divisors"
+        },
+        "timing": {
+          "label": "Factoring 2112 and 1932 separately",
+          "task": "Try their sum in the distinct-prime case and their difference in the prime-cube case."
+        },
+        "connect": {
+          "label": "Excluding the prime cube",
+          "task": "For n=p³ compute σ−φ and bound its required value between the evaluations at p=9 and p=10."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Verify that the n obtained by your method has four divisors and reproduces both given function values."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-smt-number-theory-3": {
+    "practiceCard": "number-of-divisors",
+    "insight": "The map d↦n/d reverses the list of six divisors. Track the index of 3 before using a as an index.",
+    "check": "List all six divisors of 45 and of 75. Check both appearances of a in the question for each.",
+    "diagnostic": {
+      "question": "Which step in relating divisor values and positions needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Using the six-divisor condition",
+          "task": "Factor six into allowable products of exponent-plus-one values. Which shape can contain both primes 3 and 5?",
+          "card": "number-of-divisors"
+        },
+        "starting": {
+          "label": "Locating 3 in the sorted list",
+          "task": "Use n/3 being a divisor to place 3 in the list. Count how many positive integers can precede it."
+        },
+        "recognition": {
+          "label": "Pairing a divisor with its complement",
+          "task": "Write the indices from one to six in reverse order. Identify the position of n/3 for each possible position of 3."
+        },
+        "carelessness": {
+          "label": "Confusing the third divisor with its index",
+          "task": "If the third divisor were 3, compare the required index of n/3 with its actual complementary index."
+        },
+        "timing": {
+          "label": "Searching six-divisor numbers individually",
+          "task": "Once 3 and 5 are both required, distribute the two possible exponents and test just those candidates."
+        },
+        "connect": {
+          "label": "Verifying both candidates",
+          "task": "For each suggested n, check that its fifth divisor is n/3 and its third divisor really is 5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Show why a number with any additional prime factor cannot survive your list of candidates."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-bmt-algebra-10": {
+    "practiceCard": "vector-dot-product",
+    "insight": "Complete the squares in the denominator first. Each length belongs to a vector with second coordinate one, and the next length is the same expression at the next index.",
+    "check": "The first vector is vertical. The directions approach the positive horizontal axis, so the total angle must be a quarter-turn.",
+    "diagnostic": {
+      "question": "Which step in summing the inverse cosines needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Reading a cosine from the fraction",
+          "task": "Compute the dot product and lengths of (a−2,1) and (2a−2,1). Compare numerator and denominator separately.",
+          "card": "vector-dot-product"
+        },
+        "starting": {
+          "label": "Finding the repeated expression under the radicals",
+          "task": "Complete the square in each quadratic and replace 2aₖ by aₖ₊₁."
+        },
+        "recognition": {
+          "label": "Turning consecutive angles into a telescoping sum",
+          "task": "Write the first three angles as differences of vector directions. Mark the two endpoint directions left over.",
+          "card": "telescoping"
+        },
+        "carelessness": {
+          "label": "Assigning the wrong sign to an angle",
+          "task": "As k increases, decide which way the vectors turn. Explain why the principal arccosine equals the earlier direction minus the later one."
+        },
+        "timing": {
+          "label": "Evaluating inverse cosines one at a time",
+          "task": "Draw the first three vectors from the origin and compare the sum of adjacent angles with their total sweep."
+        },
+        "connect": {
+          "label": "Passing to the floor",
+          "task": "Determine the limiting direction before multiplying by 100. Bound 50π between consecutive integers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your partial sum for one term against the angle from (0,1) to (2,1), then identify the limiting endpoint."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-bmt-algebra-9": {
+    "practiceCard": "cubes-minus-3abc",
+    "insight": "Encode a triple as a+bt+ct² at the three roots of t³=3. Squaring preserves a product of one and can move the coefficients into the required range.",
+    "check": "Use t³=3 and t⁴=3t when squaring. Evaluate the resulting integer triple in the original equation before invoking uniqueness.",
+    "diagnostic": {
+      "question": "Which step in growing a two-digit solution needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Recognizing the three-cube identity",
+          "task": "Take x=a, y=b∛3, z=c∛9 and expand the three conjugate linear factors of x³+y³+z³−3xyz.",
+          "card": "cubes-minus-3abc"
+        },
+        "starting": {
+          "label": "Finding a small starting point",
+          "task": "Use c=2 and try a and b near c∛9 and c∛3. Check (4,3,2) directly before imposing the two-digit condition."
+        },
+        "recognition": {
+          "label": "Seeing why squaring preserves the equation",
+          "task": "Square each of the three conjugate factors and multiply them. What happens to a product equal to one?",
+          "card": "roots-of-unity"
+        },
+        "carelessness": {
+          "label": "Reducing the fourth power incorrectly",
+          "task": "Write t³ and t⁴ in the basis 1,t,t², then collect the three coefficients of the square."
+        },
+        "timing": {
+          "label": "Testing all two-digit triples",
+          "task": "Work with the small seed first. Check whether a single squaring already puts every coefficient between 10 and 99."
+        },
+        "connect": {
+          "label": "Deciding when the witness suffices",
+          "task": "Read the uniqueness clause, verify the digits and equation for the constructed triple, and explain why a search for further triples is unnecessary."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check any proposed ordered coefficients against the weighted cubic before summing the unordered entries."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-smt-geometry-3": {
+    "practiceCard": "nine-point-circle",
+    "insight": "The altitude feet identify the circle. Its other three points on those same lines are midpoints between the vertices and H.",
+    "check": "The new side lengths are one half of the original ones, so the two areas must be in ratio one to four.",
+    "diagnostic": {
+      "question": "Which step in finding the area of the midpoint triangle needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Identifying the circle through the feet",
+          "task": "List the three families of points on the nine-point circle. Which family lies on the altitudes besides the feet?",
+          "card": "nine-point-circle"
+        },
+        "starting": {
+          "label": "Choosing the center of dilation",
+          "task": "Draw H and the segments AH, BH and CH. Identify the image of each vertex under a scale factor of one half about H."
+        },
+        "recognition": {
+          "label": "Matching I, J and K to the vertices",
+          "task": "On altitude AD mark its known intersection D. Which midpoint on that same line must be its second intersection?"
+        },
+        "carelessness": {
+          "label": "Halving the area only once",
+          "task": "Use the side-length scale to compute the area scale, then apply it to the original area.",
+          "card": "similar-figures-ratios"
+        },
+        "timing": {
+          "label": "Calculating all three second intersections",
+          "task": "Look for a single transformation sending the three vertices to the requested points before introducing coordinates."
+        },
+        "connect": {
+          "label": "Evaluating the original area",
+          "task": "Compute the semiperimeter and the four factors in Heron’s formula for sides 13, 14 and 15.",
+          "card": "triangle-13-14-15"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that the three side lengths your construction gives are half the original side lengths, up to their order."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pumac-division-a-combinatorics-3": {
+    "practiceCard": "multiset-permutations",
+    "insight": "A retained piece is always a rectangle containing the center. A cut changes just one of its four margins, whose possible histories are fixed.",
+    "check": "If all four margins use two cuts, the count is 8!/(2!)⁴. If none does, the count is 4!.",
+    "diagnostic": {
+      "question": "Which part of counting the cuts around the center needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Counting interleavings of the margin cuts",
+          "task": "Write a word with one letter per cut and one letter type per margin. Divide the factorial by the repeats of each doubled letter.",
+          "card": "multiset-permutations"
+        },
+        "starting": {
+          "label": "Identifying independent choices",
+          "task": "Mark the squares strictly to each side of the center. Draw a cut and identify the single margin it shortens."
+        },
+        "recognition": {
+          "label": "Classifying a two-square margin",
+          "task": "List the ways for its length to decrease strictly from two to zero. Record how many cuts each requires."
+        },
+        "carelessness": {
+          "label": "Forgetting which margins were doubled",
+          "task": "Before counting orders, choose the particular k margins that take two cuts."
+        },
+        "timing": {
+          "label": "Building the whole rectangle after every cut",
+          "task": "For one fixed pattern of doubled margins, reconstruct the gridline from each letter of a margin word."
+        },
+        "connect": {
+          "label": "Checking the endpoint cases",
+          "task": "Compute the contributions when k=0 and k=4 separately. Use these to check the denominator of the interleaving formula."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try the same rule on a three-by-three bar and explain why all four single-margin moves can occur in any order."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-pumac-division-a-combinatorics-2": {
+    "practiceCard": "casework-method",
+    "insight": "The 1-coin and 4-coin single out one round each. After these rounds are fixed, only the placements of the 2-coin need counting.",
+    "check": "The final totals identify every labeled coin. Multiply by 6! only after counting schedules for one assignment.",
+    "diagnostic": {
+      "question": "Which part of counting the five coin draws needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Splitting by exceptional rounds",
+          "task": "Mark the one appearance of the 1-coin and the one absence of the 4-coin in a five-row table. Separate coincident and distinct rows.",
+          "card": "casework-method"
+        },
+        "starting": {
+          "label": "Determining how many rounds there are",
+          "task": "Sum the six target dot totals and divide by the number of dots added in each draw."
+        },
+        "recognition": {
+          "label": "Filling the coincident-round case",
+          "task": "Fix both exceptional events in the same row. Check why each of the five rounds has one slot for either the 2- or 3-coin."
+        },
+        "carelessness": {
+          "label": "Treating the two exceptional rows as unordered",
+          "task": "When the rows differ, label which contains the 1-coin and which omits the 4-coin before counting the ordered choices."
+        },
+        "timing": {
+          "label": "Enumerating every full draw sequence",
+          "task": "In the distinct-round case fill the two special rounds first. Count where the one remaining appearance of the 2-coin can go."
+        },
+        "connect": {
+          "label": "Recovering labels from dot totals",
+          "task": "Explain why a finished schedule identifies its 0- through 5-coins uniquely, then count assignments to the six distinct coins.",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "With the labeled totals fixed, check whether your two case counts add to 110."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmt-discrete-math-8": {
+    "practiceCard": "total-expectation",
+    "insight": "Subtract every digit from 9. Its expected gap halves at each step, and later gaps also carry less decimal weight.",
+    "check": "The first-place expected gap is 4.5/10. Each subsequent contribution is one twentieth of its predecessor.",
+    "diagnostic": {
+      "question": "Which step in computing the expected decimal needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Averaging the next digit conditionally",
+          "task": "If the current gap is d, list all possible next gaps. Find their arithmetic mean before averaging over d.",
+          "card": "total-expectation"
+        },
+        "starting": {
+          "label": "Finding a quantity with a simpler update",
+          "task": "Subtract each digit from nine and translate the printed transition rule into a rule for this gap."
+        },
+        "recognition": {
+          "label": "Combining the two shrinkage factors",
+          "task": "Track one factor from the expected gap and one from its decimal position to get the common ratio.",
+          "card": "geometric-series"
+        },
+        "carelessness": {
+          "label": "Putting the first digit in the units place",
+          "task": "Write the contribution from p₀ explicitly and check its denominator against the printed decimal point."
+        },
+        "timing": {
+          "label": "Calculating all ten digit probabilities at every step",
+          "task": "Use just the conditional mean of the gap. Explain why its next unconditional mean needs no probability table."
+        },
+        "connect": {
+          "label": "Passing from finitely many digits to the full decimal",
+          "task": "Bound the total value hidden beyond the first m digits, then explain what happens to that bound."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Evaluate your formula for just one and two digits. Check that the expected omitted tail can fit in the remaining decimal places."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmt-discrete-math-7": {
+    "practiceCard": "recursive-counting",
+    "insight": "Prove the first move of an optimal path before counting reverse paths. Otherwise a number can be reached more than once.",
+    "check": "Write down the levels of exact cost zero, one and two. The odd predecessor formula would wrongly put 1 at level two.",
+    "diagnostic": {
+      "question": "Which step in counting numbers by their shortest route needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Counting by exact distance",
+          "task": "Draw reverse edges of costs one and two from a number k. Group the children by total cost instead of counting all paths.",
+          "card": "recursive-counting"
+        },
+        "starting": {
+          "label": "Proving immediate halving is optimal",
+          "task": "From 2k compare incrementing 2j times before halving with halving first and incrementing j times."
+        },
+        "recognition": {
+          "label": "Finding the odd predecessor",
+          "task": "Solve (n+1)/2=k for odd n and count both operations it takes n to reach k."
+        },
+        "carelessness": {
+          "label": "Creating a reverse edge from 1 to itself",
+          "task": "Separate the terminal state before using the odd-child formula. Check every number at distance at most two."
+        },
+        "timing": {
+          "label": "Testing every starting integer",
+          "task": "After establishing the forced first moves, tabulate exact-distance counts from three through twelve."
+        },
+        "connect": {
+          "label": "Explaining why two paths cannot double-count a number",
+          "task": "Given a child, use its parity to recover the parent uniquely. Explain why adding the two source levels is valid."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare your counts at distances three and four with explicitly generated shortest routes, then justify the general recurrence."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-geometry-4": {
+    "practiceCard": "perpendicular-bisector-locus",
+    "insight": "Reflecting across AM exchanges X and Y. The perpendicular bisector places both above or below the midpoint of DM, so one squared distance suffices.",
+    "check": "Check the two contributions separately: the product AD·AM is 20, and the squared circle radius is 16.",
+    "diagnostic": {
+      "question": "Which part of computing the bisector-chord product needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Using the symmetry of X and Y",
+          "task": "Draw the two intersections on the perpendicular bisector of DM and reflect the picture across AM. Which two lengths agree?",
+          "card": "perpendicular-bisector-locus"
+        },
+        "starting": {
+          "label": "Choosing coordinates on the bisector",
+          "task": "Put A at zero with D and M at d and m. Give the axial coordinate of the midpoint of XY."
+        },
+        "recognition": {
+          "label": "Eliminating the unknown chord height",
+          "task": "Write AX² and MX² using the same height. Subtract the squares and simplify the difference of squared half-sums."
+        },
+        "carelessness": {
+          "label": "Matching corresponding sides in the similar triangles",
+          "task": "Mark the angles at A in triangles ABD and AMC and the two angles subtending AC. Write the proportion giving AD·AM.",
+          "card": "triangle-similarity"
+        },
+        "timing": {
+          "label": "Trying to find both AD and AM",
+          "task": "Look for the product of these lengths in the coordinate expression. Compute that product directly from the side proportion."
+        },
+        "connect": {
+          "label": "Computing the arc-midpoint radius",
+          "task": "Find cos A from the three sides. Halve the apex angle in isosceles triangle BMC to relate MB to half of BC.",
+          "card": "law-of-cosines"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use your value for AX to compute AX²−MB². Check whether it equals AB·AC."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-geometry-1": {
+    "practiceCard": "regular-dodecagon",
+    "insight": "Compare the squared distances between adjacent tips. The shared original vertex gives two unit sides and an included angle for each distance.",
+    "check": "The inner dodecagon has squared side 2−√3. Use it as the denominator when forming the ratio of areas.",
+    "diagnostic": {
+      "question": "Which part of comparing the two tip dodecagons needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding the dodecagon angle",
+          "task": "Use the central angle of a regular twelve-gon to obtain its interior angle.",
+          "card": "regular-dodecagon"
+        },
+        "starting": {
+          "label": "Picking two sides to compare",
+          "task": "At one original vertex mark the two neighboring outer tips and the two neighboring inner tips."
+        },
+        "recognition": {
+          "label": "Choosing the angles between the tip rays",
+          "task": "Subtract the two equilateral angles from the interior angle for the inner rays. Use the exterior region for the outer pair."
+        },
+        "carelessness": {
+          "label": "Dividing by the original area",
+          "task": "Name both polygons in the requested ratio. Which pair of tips determines the denominator side?"
+        },
+        "timing": {
+          "label": "Taking unnecessary square roots",
+          "task": "Use the cosine rule to compute each squared side directly. Keep both values squared in the area calculation.",
+          "card": "law-of-cosines"
+        },
+        "connect": {
+          "label": "Using similarity to compare areas",
+          "task": "Explain why a 30-degree rotation takes each tip to the next and why area scales as the square of a side.",
+          "card": "similar-figures-ratios"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you used circumradii, check that the square of your outer-to-inner radius ratio equals the ratio of squared side lengths."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-discrete-5": {
+    "practiceCard": "constructive-counting",
+    "insight": "Choose the largest sets first. At each step compare the required size with the number of unused elements in each successive gap.",
+    "check": "For S₅={1,2,3,4,5}, S₄={1,2,3,4}, S₃={1,2,3}, list all four valid pairs before counting singletons.",
+    "diagnostic": {
+      "question": "Which step in choosing the nested-or-disjoint sets needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Ordering the construction",
+          "task": "Choose the largest set and record its complement size. Count the choices left for the next-largest set.",
+          "card": "constructive-counting"
+        },
+        "starting": {
+          "label": "Forcing the first three sets into a chain",
+          "task": "Compare the size of S₃ with the complement of S₅ and with the single element of S₅ outside S₄."
+        },
+        "recognition": {
+          "label": "Finding the extra pair outside the chain",
+          "task": "Write down the complement of S₅. Check its relation to each of S₃, S₄ and S₅."
+        },
+        "carelessness": {
+          "label": "Admitting a pair that crosses a boundary",
+          "task": "Try a pair with one point in S₃ and one in S₄ outside S₃. Test the intersection condition with S₃."
+        },
+        "timing": {
+          "label": "Listing families starting from singletons",
+          "task": "Fix one chain of sizes five, four and three. Count all completions of sizes two and one for that chain."
+        },
+        "connect": {
+          "label": "Showing that every singleton works",
+          "task": "Pick a point in any one of the regions and check its intersection with each larger set."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use the chain {1,…,5}, {1,…,4}, {1,2,3} and verify that your method counts exactly 28 completions."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-discrete-3": {
+    "practiceCard": "legendres-formula",
+    "insight": "Pull one five from each factor. Before counting further fives, count the twos in the resulting factorial quotient.",
+    "check": "The quotient includes 60. Its denominator must stop at 59!, and there are 220−60+1 terms.",
+    "diagnostic": {
+      "question": "Which part of counting trailing zeros in the stepped product needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Counting powers of two in a factorial",
+          "task": "Add the floors of 220 divided by successive powers of two. Stop when the quotient first becomes zero.",
+          "card": "legendres-formula"
+        },
+        "starting": {
+          "label": "Rewriting the arithmetic progression",
+          "task": "Divide the first and last factors by five. Write the resulting consecutive product as a quotient of factorials."
+        },
+        "recognition": {
+          "label": "Choosing the limiting prime",
+          "task": "Compare the exact number of twos with the lower bound on fives from the extracted factors.",
+          "card": "trailing-zeros"
+        },
+        "carelessness": {
+          "label": "Dropping the first multiple",
+          "task": "Check that 60 survives when you expand your factorial quotient. Verify its inclusive term count."
+        },
+        "timing": {
+          "label": "Counting every factor of five",
+          "task": "Keep one guaranteed five from each term. Determine how many twos you would need before any additional fives matter."
+        },
+        "connect": {
+          "label": "Accounting for higher powers of two",
+          "task": "Pick a multiple of eight in the range and track which floor-sum terms count its first three factors of two."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your method on 300·305·310 and compare its counted twos and fives with direct factorization."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-algebra-7": {
+    "practiceCard": "linear-recurrence",
+    "insight": "The product of the two characteristic roots is the ratio of successive determinants. Their sum then follows from one early term.",
+    "check": "The squared separation is 17/4. Take its positive square root to get the requested difference.",
+    "diagnostic": {
+      "question": "Which step in recovering the two characteristic roots needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Deriving a recurrence from the two powers",
+          "task": "Write the monic quadratic with roots r₁ and r₂. Multiply its identity by powers of each root, then combine the two sequences.",
+          "card": "linear-recurrence"
+        },
+        "starting": {
+          "label": "Computing the next sequence term",
+          "task": "Use the determinant equation at n=1. Substitute F₀ and F₁ before solving for F₂."
+        },
+        "recognition": {
+          "label": "Finding the product without guessing the roots",
+          "task": "Expand Fₙ₊₂Fₙ−Fₙ₊₁² using the recurrence. Compare the result with the previous determinant."
+        },
+        "carelessness": {
+          "label": "Losing the alternating sign",
+          "task": "Write the first two prescribed determinants in order. Divide the second by the first to determine the sign of the root product."
+        },
+        "timing": {
+          "label": "Solving for the two coefficients a and b",
+          "task": "Use the root sum and product as unknowns in the recurrence; the initial amplitudes are unnecessary."
+        },
+        "connect": {
+          "label": "Converting a discriminant to a difference",
+          "task": "Expand (r₁−r₂)² in the root sum and product, then take the positive square root.",
+          "card": "vietas-quadratic"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your recurrence reproduces F₂=7/2 and changes the sign of the determinant at every step."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-algebra-4": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "Exponentiating the sum turns it into a product. For each k, only the product of the two positive quadratic roots is needed.",
+    "check": "At k=2 the factor is 3/4. Keep it in the partial product to check the lower endpoint.",
+    "diagnostic": {
+      "question": "Which step in collapsing the product of exponential roots needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Taking the product of the two roots",
+          "task": "Substitute u=2ˣ and use the constant term of the monic quadratic to obtain its root product.",
+          "card": "vietas-quadratic"
+        },
+        "starting": {
+          "label": "Converting the sum of exponents",
+          "task": "Write 2 raised to x₁+x₂ as a product and extend this step over all k.",
+          "card": "log-rules"
+        },
+        "recognition": {
+          "label": "Factoring the product for cancellation",
+          "task": "Write 1−1/k² as two neighboring-integer fractions. Line up the first three factors of each product.",
+          "card": "telescoping"
+        },
+        "carelessness": {
+          "label": "Including inadmissible transformed roots",
+          "task": "Check the sign of the smaller root at k=2 and explain why it stays positive for every later k."
+        },
+        "timing": {
+          "label": "Computing individual logarithms",
+          "task": "For k=3 find the product of the two transformed roots directly. Use that step for all indices."
+        },
+        "connect": {
+          "label": "Identifying the surviving endpoints",
+          "task": "Write the last factors for k=2023 in both chains. Keep track of the initial denominator 2 in the increasing chain."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Replace 2023 by 3 and verify your expression against the four explicit transformed roots."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-algebra-3": {
+    "practiceCard": "smoothing-method",
+    "insight": "Two unlike moves reach the same rectangle in either order. Their cost difference reveals which dimension should grow first.",
+    "check": "From a 3-by-2 rectangle, compare both routes to 4-by-3 and check the difference against twice the imbalance.",
+    "diagnostic": {
+      "question": "Which part of proving the cheapest chocolate-bar schedule needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding a comparison that preserves dimensions",
+          "task": "Write the cost of two unlike moves in both orders from a w-by-h rectangle. Subtract and factor.",
+          "card": "smoothing-method"
+        },
+        "starting": {
+          "label": "Tracking which length sets the price",
+          "task": "Draw a rectangle with more columns than rows. Label the cost of adding one row and of adding one column."
+        },
+        "recognition": {
+          "label": "Turning a local saving into a global proof",
+          "task": "If the longer side grows again, locate the next move that increases the shorter side. Slide it left across those moves and track each saving."
+        },
+        "carelessness": {
+          "label": "Counting the endpoint squares twice",
+          "task": "Write the terms for growing from 1-by-1 to 3-by-3. Identify which squares are paid once and which are paid twice."
+        },
+        "timing": {
+          "label": "Enumerating complete schedules",
+          "task": "Calculate the minimum cost of a single transition from k-by-k to the next square, then sum over k."
+        },
+        "connect": {
+          "label": "Handling the tie at a square",
+          "task": "Compare the two ways to leave a square and return to the next one. Explain what may be chosen freely."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your claimed optimum for a 4-by-4 target and give a lower bound attained by your proposed schedule."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmt-geometry-9": {
+    "practiceCard": "incenter-excenter-lemma",
+    "insight": "The arc midpoint centers circle IBC. Its position across BC determines which half of the secant through M is longer.",
+    "check": "Both 14 and 56 solve the chord-product equation. Use the position of the chord midpoint before adding a distance to AP.",
+    "diagnostic": {
+      "question": "Which part of the incenter-circle and median argument needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding the center of circle IBC",
+          "task": "Draw the arc midpoint of BC opposite A. Use the incenter–excenter lemma to identify three equal distances from it.",
+          "card": "incenter-excenter-lemma"
+        },
+        "starting": {
+          "label": "Relating the power from A to the triangle sides",
+          "task": "Apply Ptolemy to A, B, the arc midpoint and C. Use the equal chords to express AK in terms of the radius and the side sum.",
+          "card": "ptolemys-theorem"
+        },
+        "recognition": {
+          "label": "Using the second power relation at M",
+          "task": "Write the intersecting-chord product for BC and PQ. Combine it with the known length PQ.",
+          "card": "power-of-a-point"
+        },
+        "carelessness": {
+          "label": "Interchanging MP and MQ",
+          "task": "Project the circle center onto AM. Decide which side of M contains this chord midpoint before assigning the distances."
+        },
+        "timing": {
+          "label": "Trying to solve for the sides individually",
+          "task": "Use the median to get b²+c² and the secant to get bc. Combine these directly into the square of the side sum.",
+          "card": "apollonius-theorem"
+        },
+        "connect": {
+          "label": "Justifying the secant order",
+          "task": "Use the positive power at A and the negative power at the chord midpoint M of BC. Locate P and Q on the ray from A through M."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test both possible median lengths against the location of the circle center relative to BC. Identify what eliminates the longer median."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-general-12": {
+    "practiceCard": "modular-basics",
+    "insight": "Squaring gives the same residue at equal distances on either side of 1000. Find the smallest positive root to determine the largest.",
+    "check": "For any candidate above 968 the reflected positive root would be less than 32. Its square would have to be 24.",
+    "diagnostic": {
+      "question": "Which part of finding the largest modular square root needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Seeing the reflection of a root",
+          "task": "Expand (1000−x)² and compare its remainder modulo 1000 with x².",
+          "card": "modular-basics"
+        },
+        "starting": {
+          "label": "Looking for the smallest positive root",
+          "task": "Write the first two nonnegative numbers with remainder 24 after division by 1000. Test each for being square."
+        },
+        "recognition": {
+          "label": "Turning the minimum into the maximum",
+          "task": "Draw the interval from 0 to 1000 and reflect 32 about its midpoint. Explain why the order of positive roots reverses."
+        },
+        "carelessness": {
+          "label": "Subtracting the square instead of its root",
+          "task": "Identify which of 1024 and 32 solves the original congruence before applying the reflection."
+        },
+        "timing": {
+          "label": "Enumerating residue classes modulo 8 and 125",
+          "task": "Try first to certify the smallest root by examining only squares below 1025."
+        },
+        "connect": {
+          "label": "Proving that a larger root is impossible",
+          "task": "Assume a root lies strictly between your answer and 1000. Bound its reflected root and identify the only possible square there."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use your list of solutions to check that the smallest and largest sum to 1000 and that no smaller positive root works."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-geometry-5": {
+    "practiceCard": "power-of-a-point",
+    "insight": "The two endpoint powers contain the same factor 1−k. Taking their square roots expresses both pieces of BC using that one factor.",
+    "check": "The resulting tangent segments should be 9 and 12. Check their sum and compare their squares with the two secant products.",
+    "diagnostic": {
+      "question": "Which step in finding the parallel chord length needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Choosing the tangent–secant products",
+          "task": "At B trace the secant through D and A. Write the power once using that secant and once using BT. Repeat at C.",
+          "card": "power-of-a-point"
+        },
+        "starting": {
+          "label": "Introducing one scale for both sides",
+          "task": "Use DE parallel to BC to compare triangles ADE and ABC. Write their three equal ratios.",
+          "card": "triangle-similarity"
+        },
+        "recognition": {
+          "label": "Combining the two tangent lengths",
+          "task": "Take the positive square roots of both power equations. Use the fact that T is on segment BC to combine them."
+        },
+        "carelessness": {
+          "label": "Confusing AD with BD",
+          "task": "Mark the portion AD as k times AB. Express the remaining portion BD before forming the power product."
+        },
+        "timing": {
+          "label": "Calculating the angle bisector length",
+          "task": "Work only from B and C. Identify the common factor in the expressions for BT² and CT² and solve for it directly."
+        },
+        "connect": {
+          "label": "Converting the scale to the requested integer",
+          "task": "Multiply the scale by 21, reduce the fraction, then add its numerator and denominator."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use your proposed DE to infer the common scale and predict both tangent lengths. Check that they fill BC."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-geometry-3": {
+    "practiceCard": "isosceles-tetrahedron",
+    "insight": "Folding preserves all six edge lengths. The matching pairs fit the three pairs of parallel face diagonals joining alternate corners of a box.",
+    "check": "The four omitted corners together occupy two thirds of the box. The required tetrahedron occupies the other third.",
+    "diagnostic": {
+      "question": "Which step in recovering the volume from the folded net needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Recognizing equal opposite edges",
+          "task": "Label each edge of the folded tetrahedron by its length in the flat net. Match the three pairs that share no endpoint.",
+          "card": "isosceles-tetrahedron"
+        },
+        "starting": {
+          "label": "Choosing a box for the folded solid",
+          "task": "Mark alternate corners of a rectangular box. Check that each segment between selected corners is a face diagonal."
+        },
+        "recognition": {
+          "label": "Recovering the box dimensions",
+          "task": "Write three pair sums of squared box lengths. Add two and subtract the remaining one to isolate one doubled square."
+        },
+        "carelessness": {
+          "label": "Using the original triangle’s full side lengths",
+          "task": "Trace DG and EF back to the flat sheet. Compare both lengths to the original side AB."
+        },
+        "timing": {
+          "label": "Computing a dihedral angle",
+          "task": "Use only edge lengths: match all three face diagonals, then compute the volume of the enclosing box."
+        },
+        "connect": {
+          "label": "Explaining the factor of one third",
+          "task": "Compute one omitted tri-rectangular corner pyramid as base times height divided by three. Subtract four of them from the box.",
+          "card": "prism-pyramid-volumes"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use your volume and the area of one folded face to recover a height. Explain which plane that height is perpendicular to."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-discrete-8": {
+    "practiceCard": "primitive-roots",
+    "insight": "The nonzero residues form a cycle of length 256. A power sum selects coefficient indices by their divisibility by powers of two.",
+    "check": "The single index 256 is a group by itself. Its coefficient must be zero, while the constant coefficient has 257 choices.",
+    "diagnostic": {
+      "question": "Which step in counting the cool polynomials needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Evaluating a power sum in the finite field",
+          "task": "Write the nonzero residues as consecutive powers of a primitive root and sum the resulting geometric progression.",
+          "card": "primitive-roots"
+        },
+        "starting": {
+          "label": "Handling the constant term",
+          "task": "Evaluate the sum for a constant polynomial directly, including the input zero. Compare it with a positive-degree monomial."
+        },
+        "recognition": {
+          "label": "Removing the quantifier over j",
+          "task": "Rewrite 256 dividing ij as a condition on i involving gcd(256,j). List the possible divisors that result."
+        },
+        "carelessness": {
+          "label": "Counting nested equations as unrelated restrictions",
+          "task": "Subtract the condition for multiples of 2d from the condition for multiples of d. Which coefficient indices remain?"
+        },
+        "timing": {
+          "label": "Checking 256 exponents individually",
+          "task": "Group the positive indices by their exact power of two. Locate 1, 2, 6, 128 and 256 in these groups."
+        },
+        "connect": {
+          "label": "Proving the coefficient count is sufficient",
+          "task": "Choose all but one coefficient freely in each group and solve for the last. Rebuild every nested sum from the group sums."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Repeat your count over the field modulo 5 with degrees below 5. Locate the free constant and the three nonempty index groups."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-discrete-7": {
+    "practiceCard": "eulers-totient",
+    "insight": "Test the numerator at each prime factor of the common denominator. Only one prime leaves a relation between A and B.",
+    "check": "For any legal A, exactly six residues modulo 70 work for B, and each appears twice in the allowed interval.",
+    "diagnostic": {
+      "question": "Which part of counting the reducible sums needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Counting legal numerators",
+          "task": "Compute φ(60) from the prime factors and explain why the interval for A contains two copies of every unit class.",
+          "card": "eulers-totient"
+        },
+        "starting": {
+          "label": "Choosing the denominator for the cancellation test",
+          "task": "Find the least common multiple of 60 and 70 and write down the numerator it gives.",
+          "card": "gcd-lcm-product"
+        },
+        "recognition": {
+          "label": "Eliminating three candidate primes",
+          "task": "Reduce 7A+6B modulo 2, 3 and 7. For each reduction identify the input coprimality that keeps it nonzero."
+        },
+        "carelessness": {
+          "label": "Counting all residues modulo five",
+          "task": "Check that A and B cannot be 0 modulo 5. For a fixed legal A, determine the single allowable residue for B."
+        },
+        "timing": {
+          "label": "Trying every pair of numerators",
+          "task": "Work modulo 70 for B. Combine its required residue modulo 5 with the units modulo 14."
+        },
+        "connect": {
+          "label": "Accounting for the range ending at 139",
+          "task": "Extend the range to 140 and show why the extra endpoint contributes zero. Count complete periods."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Fix A=1 and list the six permitted values of B in the first block of 70. Use the congruence to check your general count."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-discrete-6": {
+    "practiceCard": "indicator-variables",
+    "insight": "After multiplication, the first block has no sign magnet. Every later block is equally likely to have either sign.",
+    "check": "When the expression starts with two multiplication signs, the first block is 6. Its increase over the one-multiplication case is 4.",
+    "diagnostic": {
+      "question": "Which part of the magnet expectation needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Conditioning on the multiplication slots",
+          "task": "Fix the positions of both multiplication signs. Pair each arrangement of the other signs with the one that interchanges plus and minus.",
+          "card": "total-expectation"
+        },
+        "starting": {
+          "label": "Deciding what multiplies before signs are applied",
+          "task": "Write one example having two neighboring multiplication signs and one having separated multiplications. Mark the resulting blocks."
+        },
+        "recognition": {
+          "label": "Expressing the first block as increments",
+          "task": "Write the block value using its baseline 1 and indicators for the first slot and the first two slots both being multiplication.",
+          "card": "indicator-variables"
+        },
+        "carelessness": {
+          "label": "Treating the two slots as independent",
+          "task": "After using a multiplication magnet in slot one, count the multiplication magnets and total magnets still available for slot two."
+        },
+        "timing": {
+          "label": "Enumerating the signed expressions",
+          "task": "Ignore everything after the first signed boundary. List just the three possible values of the initial product."
+        },
+        "connect": {
+          "label": "Checking cancellation for a later block",
+          "task": "Fix its factors and swap all four sign magnets. Identify its two contributions in the paired expressions."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Group your outcomes by their initial multiplication run and compare the mean within each group with its initial product."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmt-discrete-math-7": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "Label a possible start by its G. The first gap must contain exactly one I, while the gap after the next G needs at least one.",
+    "check": "For starts at the first and third G, the two required positive gaps are different. Compare that intersection with two consecutive starts.",
+    "diagnostic": {
+      "question": "Which part of counting strings that contain GIGI needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Counting an occurrence in gap coordinates",
+          "task": "Fix one internal gap at one and reserve one I in the next gap. Count the remaining allocations.",
+          "card": "stars-and-bars"
+        },
+        "starting": {
+          "label": "Choosing candidate starts",
+          "task": "Number the four G’s from left to right. Identify which can begin GIGI and which two gaps each start constrains."
+        },
+        "recognition": {
+          "label": "Recognizing repeated counts",
+          "task": "Write the three-event inclusion–exclusion formula and mark which pair intersections involve consecutive starts.",
+          "card": "inclusion-exclusion"
+        },
+        "carelessness": {
+          "label": "Forcing both gaps to equal one",
+          "task": "Try a string beginning GIGII. Which of its first two relevant gaps is allowed to contain more than one I?"
+        },
+        "timing": {
+          "label": "Listing all 330 strings",
+          "task": "Make one row for a single start, consecutive starts, separated starts and all three starts. Count free I’s and free gaps in each row."
+        },
+        "connect": {
+          "label": "Restoring the triple intersection",
+          "task": "Fix all three internal gaps at one and require a trailing I. Split the remaining I’s between the two end gaps."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your rule on GIGIGIGIIII. Count how many starts it has and check that its net contribution is one."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-algebra-7": {
+    "practiceCard": "lagrange-interpolation-formula",
+    "insight": "Interpolation gives both the constant term to average and a leading coefficient to test. Average over all tuples first, then remove the unique lower-degree interpolant.",
+    "check": "The all-ones tuple gives h=1 and leading coefficient zero. Remove its fifth power from the total before dividing by 119.",
+    "diagnostic": {
+      "question": "Which step in the exact-degree average needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Reading the constant term from five values",
+          "task": "Evaluate each Lagrange basis polynomial at zero to recover the weights 5, −10, 10, −5, 1.",
+          "card": "lagrange-interpolation-formula"
+        },
+        "starting": {
+          "label": "Counting the unrestricted sample",
+          "task": "List the possible values of f at each node. Multiply their counts, then test whether the all-ones tuple really has degree four."
+        },
+        "recognition": {
+          "label": "Deciding which mixed terms survive",
+          "task": "Average each factor over its own root set. Record the allowed exponents for b, c, d and e before expanding.",
+          "card": "roots-of-unity-filter"
+        },
+        "carelessness": {
+          "label": "Forgetting the multinomial factors",
+          "task": "For the term containing b²c³ compute both the multinomial coefficient and the powers of its two weights.",
+          "card": "multinomial-theorem"
+        },
+        "timing": {
+          "label": "Testing the degree of 120 interpolants separately",
+          "task": "Use the fourth finite difference at the five equally spaced nodes as a single test for loss of degree."
+        },
+        "connect": {
+          "label": "Proving that only the constant tuple drops out",
+          "task": "Compare the magnitude of the imaginary part of 6c with the largest possible contribution from −4d+e. Then repeat the argument with c real."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Evaluate your counting rule on f=1 and state exactly how the numerator and denominator of the unrestricted mean must change."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-geometry-5": {
+    "practiceCard": "coordinate-bash",
+    "insight": "With the legs as axes, the only needed center coordinates are the inradius and one third of the vertical leg.",
+    "check": "The line through B has negative slope. X and Y lie in opposite quadrants, so their separation uses the full differences 6 and 10.",
+    "diagnostic": {
+      "question": "Which part of locating X and Y on the parallel needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Turning the picture into coordinates",
+          "task": "Put the right-angle vertex at the origin and put both legs on positive coordinate axes. Mark the projections before writing the parallel line.",
+          "card": "coordinate-bash"
+        },
+        "starting": {
+          "label": "Finding the incenter’s distance from B along AB",
+          "task": "Find the hypotenuse, then evaluate the right-triangle inradius and locate the foot D.",
+          "card": "right-triangle-inradius"
+        },
+        "recognition": {
+          "label": "Locating the centroid’s projection",
+          "task": "Average the three vertex heights. Transfer the resulting height to E on the vertical leg.",
+          "card": "centroid-division"
+        },
+        "carelessness": {
+          "label": "Using the wrong sign for the parallel",
+          "task": "Walk from D to E and record the signs of the horizontal and vertical changes before writing the slope."
+        },
+        "timing": {
+          "label": "Computing unused coordinates",
+          "task": "Write only the fixed x-coordinate on ID and the fixed y-coordinate on GE. Intersect each line with the parallel."
+        },
+        "connect": {
+          "label": "Seeing why the length doubles",
+          "task": "Compare the horizontal and vertical components of the displacement from X to Y with those from D to E."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check whether your construction puts B at the midpoint of XY and gives BY=DE."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-geometry-4": {
+    "practiceCard": "law-of-sines",
+    "insight": "Use the circumradius in triangle OAB′ to find AB′ before applying the cosine rule in that same triangle.",
+    "check": "Substitute x=4√3 into x²+1+√3x. It should give the square of the chord length, 61.",
+    "diagnostic": {
+      "question": "Which step in finding the unknown equilateral side needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Using the circumradius to get a side",
+          "task": "In triangle OAB′, pair the side AB′ with the angle at O and write the extended sine rule.",
+          "card": "law-of-sines"
+        },
+        "starting": {
+          "label": "Choosing which triangle to draw",
+          "task": "Draw only OA, OB and the two possible rays OB′ perpendicular to OB. Put a unit tick on OB′."
+        },
+        "recognition": {
+          "label": "Choosing between the two angles",
+          "task": "Combine the 60-degree angle with the right angle in each direction. Keep the one that is obtuse."
+        },
+        "carelessness": {
+          "label": "Getting the sign of the cross term",
+          "task": "Evaluate cos 150° before expanding the cosine rule for AB′².",
+          "card": "law-of-cosines"
+        },
+        "timing": {
+          "label": "Solving for both equilateral triangles at once",
+          "task": "Get AB′ from the circumradius first. How many unknown side lengths still occur in triangle OAB′?"
+        },
+        "connect": {
+          "label": "Keeping the geometric root",
+          "task": "Factor the side-length quadratic and check which root is compatible with OA being a distance."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use your proposed length to compute AB′, then recover the circumradius from the angle opposite it."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-combinatorics-4": {
+    "practiceCard": "generating-function-method",
+    "insight": "A unit lost at an early step costs several units at position nine. The Fibonacci weights turn the endpoint into a weighted sum of independent deficits.",
+    "check": "The two weights of one belong to different positions. With only those weights available, there are fifteen ways to make fourteen.",
+    "diagnostic": {
+      "question": "Which step in counting the sub-Fibonacci sequences needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Encoding the weighted choices",
+          "task": "For a deficit of weight w, write a generating function allowing zero or more copies. Identify the coefficient that encodes the endpoint.",
+          "card": "generating-function-method"
+        },
+        "starting": {
+          "label": "Choosing what to measure at each position",
+          "task": "At step i subtract the actual term from the permitted maximum. Recover the next term from this difference and its two predecessors."
+        },
+        "recognition": {
+          "label": "Finding the deficit weights",
+          "task": "Decrease the third term alone by one and take every later term at its permitted maximum. Track the loss through position nine."
+        },
+        "carelessness": {
+          "label": "Merging the two unit weights",
+          "task": "Allocate a deficit of two between positions eight and nine. List all three allocations and compare their sequences."
+        },
+        "timing": {
+          "label": "Enumerating every sequence separately",
+          "task": "Keep counts for totals zero through fourteen. Introduce one weight at a time, updating in ascending order to permit repetitions."
+        },
+        "connect": {
+          "label": "Checking the tenth term",
+          "task": "Bound the seventh term by its Fibonacci maximum, then use the ninth-term constraint to bound the eighth term from below."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use a shorter sequence with fixed fifth term 4. Enumerate it directly and check that your counting method gives the same number."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmt-algebra-9": {
+    "practiceCard": "half-angle",
+    "insight": "The two initial angles differ by a factor of two, and both recurrences halve the angle. The product is a tangent double-angle quotient.",
+    "check": "Use the pair of indices 1 and n. Their separation approaches the proposed M from below.",
+    "diagnostic": {
+      "question": "Which part of bounding the separation between two products needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Recognizing the half-angle recurrences",
+          "task": "Rewrite the first radical as a cosecant and the second as a secant using acute starting angles.",
+          "card": "half-angle"
+        },
+        "starting": {
+          "label": "Choosing the two starting angles",
+          "task": "Find acute u and v with cot u=√3 and tan v=√3. Track the ratio v/u after both are halved."
+        },
+        "recognition": {
+          "label": "Simplifying the product",
+          "task": "Use the double-angle formula to divide tan(2x) by tan x before trying to take a limit.",
+          "card": "double-angle"
+        },
+        "carelessness": {
+          "label": "Starting the range at index zero",
+          "task": "Compute a₁ and b₁ from the initial terms. Identify the first index the pairwise inequality allows."
+        },
+        "timing": {
+          "label": "Expanding nested radicals term by term",
+          "task": "Find xₙ explicitly from x₀=π/6 and repeated halving. Express the entire product in terms of that single angle."
+        },
+        "connect": {
+          "label": "Handling a strict upper bound",
+          "task": "Show every finite product exceeds 2, then explain how a pair containing the first product rules out every smaller bound."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check whether your method proves all three facts: the largest allowed product, the lower limit, and whether a finite term reaches it."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-geometry-3": {
+    "practiceCard": "power-of-a-point",
+    "insight": "The incircle touches both side midpoints. One gives a tangent of known length from A and the other is the far endpoint of the secant.",
+    "check": "AP·AM must equal 1/4. Because AM exceeds one, AP must be less than 1/4.",
+    "diagnostic": {
+      "question": "Which length or circle relation in the hexagon needs another attempt?",
+      "choices": {
+        "concept": {
+          "label": "Using the tangent–secant identity",
+          "task": "Draw the tangent from A along AB. Label its contact N and write the product of the two secant distances from A.",
+          "card": "power-of-a-point"
+        },
+        "starting": {
+          "label": "Locating the contact points",
+          "task": "Join the hexagon center to the midpoints of AB and BC. Use symmetry to explain why each of these radii is perpendicular to its side."
+        },
+        "recognition": {
+          "label": "Choosing the included angle in triangle ABM",
+          "task": "Draw the rays BA and BM. Identify their angle before substituting into the cosine rule.",
+          "card": "law-of-cosines"
+        },
+        "carelessness": {
+          "label": "Multiplying AP by PM",
+          "task": "Trace the secant starting at A and label the two distances measured from A. Which is the full secant length?"
+        },
+        "timing": {
+          "label": "Introducing coordinates for the entire hexagon",
+          "task": "Work in triangle ABM alone. Compute AM using just AB, BM and the included angle."
+        },
+        "connect": {
+          "label": "Converting the power product to AP",
+          "task": "Divide the square of the half-side by AM and check that the result is less than one quarter."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use your computed distances to verify AP·AM=1/4 independently."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-number-theory-4": {
+    "practiceCard": "casework-method",
+    "insight": "Each original entry occurs in exactly five of the six prime sums. Fixing the largest prime bounds their total from above and the original total from below.",
+    "check": "For the proposed witness subtract every entry from 74, then add the six differences. Their sum must be 370.",
+    "diagnostic": {
+      "question": "Which part of proving the least prime-complement total needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding the double count",
+          "task": "Write the six sums as S−aᵢ and add. Count how many times one original entry contributes."
+        },
+        "starting": {
+          "label": "Obtaining a lower bound for S",
+          "task": "Explain why each five-entry sum is an odd prime, then use differences of these sums to find the parity of all six entries.",
+          "card": "only-even-prime"
+        },
+        "recognition": {
+          "label": "Bounding six distinct primes at once",
+          "task": "Fix the largest prime p. Which five other primes maximize the sum, and why does anything smaller only strengthen the exclusion?",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Allowing the largest prime to equal S",
+          "task": "The largest omitted-entry sum leaves out the smallest positive integer. Use this to write the correct lower bound on S in terms of p."
+        },
+        "timing": {
+          "label": "Enumerating sets of six original integers",
+          "task": "Make one row per possible largest prime instead. Keep a running sum of its six-prime window as you move to the next row."
+        },
+        "connect": {
+          "label": "Turning a candidate total into an example",
+          "task": "At S=74 try the six largest primes below 74. Their sum exceeds 370 by 14. Replace one prime by a smaller prime to make the sum 370, then take complements."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Show separately that your six entries work and that every smaller total fails. Try the last possible smaller even total as a test of your exclusion argument."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmt-algebra-8": {
+    "practiceCard": "subtract-and-factor",
+    "insight": "Sort only to identify equal entries. The weight on the exceptional entry still depends on its position in the original objective.",
+    "check": "At α=128 take (w,x,y,z)=(28,4,4,4). Check both a pairing sum and the weighted objective.",
+    "diagnostic": {
+      "question": "Which part of minimizing the weighted sum needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Extracting equality from the pairing equations",
+          "task": "Order a≤b≤c≤d and factor the difference (ab+cd)−(ad+bc).",
+          "card": "subtract-and-factor"
+        },
+        "starting": {
+          "label": "Sorting without losing the original weights",
+          "task": "After sorting the entries, label the weight of the exceptional one j. List its four possible values."
+        },
+        "recognition": {
+          "label": "Seeing why three entries must coincide",
+          "task": "If the smallest equals the third smallest, identify the entries squeezed between them. Repeat for the second smallest and the largest."
+        },
+        "carelessness": {
+          "label": "Eliminating the exceptional entry",
+          "task": "With three entries t and one entry s, isolate s from t(t+s)=α and substitute into (10−j)t+js."
+        },
+        "timing": {
+          "label": "Minimizing four expressions separately",
+          "task": "Apply AM–GM once with j symbolic. Tabulate j(10−2j) for the four weights.",
+          "card": "am-gm"
+        },
+        "connect": {
+          "label": "Checking that the lower bound is attained",
+          "task": "Try weight one for the exceptional entry. Set the two AM–GM terms equal and verify that the resulting s is positive."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Evaluate your bound at (7t,t,t,t). Explain whether your equality conditions allow that arrangement."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-algebra-4": {
+    "practiceCard": "telescoping",
+    "insight": "Pair the first and third denominator factors. Moving that pair one position gives the complementary denominator needed for a telescoping difference.",
+    "check": "The final negative term starts at 49, one position beyond the last summand.",
+    "diagnostic": {
+      "question": "Which step in collapsing the 48-term sum needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Deciding what telescoping would cancel",
+          "task": "Write (u₁−u₂)+(u₂−u₃)+(u₃−u₄) and identify which two terms survive.",
+          "card": "telescoping"
+        },
+        "starting": {
+          "label": "Choosing the two denominator pairs",
+          "task": "Use k(k+2) as the first denominator. Shift it by one and check that their product contains all four factors.",
+          "card": "partial-fractions"
+        },
+        "recognition": {
+          "label": "Matching the odd numerator",
+          "task": "Subtract the two fractions symbolically and expand just the numerator. Compare it with 5, 7, … at k=1, 2."
+        },
+        "carelessness": {
+          "label": "Stopping the cancellation one index too early",
+          "task": "Write the last summand as u₄₈−u₄₉ and evaluate the denominator of u₄₉."
+        },
+        "timing": {
+          "label": "Adding the fractions in order",
+          "task": "Retry with only the first two terms. Find the matching piece that appears with opposite signs."
+        },
+        "connect": {
+          "label": "Combining the surviving endpoint values",
+          "task": "Use 49·51 as the common denominator for 1/3 and 1/(49·51). How many units of that denominator equal one third?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your partial-sum expression on one term, then subtract consecutive partial sums to recover the printed summand."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pumac-division-a-algebra-6": {
+    "practiceCard": "geometric-series",
+    "insight": "Subtracting one from each coefficient leaves the product pattern of two equal finite geometric sums, shifted one place.",
+    "check": "Use n=2 to check the powers and signs. The coefficients are 1, 1+k, 1, and the root condition gives k=7/3.",
+    "diagnostic": {
+      "question": "Which step in recovering the allowed mountain slopes needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Summing the polynomial at −3",
+          "task": "Evaluate a finite geometric sum at −3. Keep the sign of the last power when you write the numerator.",
+          "card": "geometric-series"
+        },
+        "starting": {
+          "label": "Finding what to subtract from each coefficient",
+          "task": "Write the five coefficients for n=3, subtract 1 from each, and divide the remainders by k."
+        },
+        "recognition": {
+          "label": "Recognizing the triangular coefficients",
+          "task": "Expand (1+x+x²)². Compare its coefficients with the nonzero part left after subtracting the baseline for n=4."
+        },
+        "carelessness": {
+          "label": "Losing a shift or a minus sign",
+          "task": "Divide p(x) by x, locate the first coefficient containing k, and check the resulting formula against n=2."
+        },
+        "timing": {
+          "label": "Testing more and more exponents",
+          "task": "Use t=(−3)^(n−1) and write each cutoff as a quadratic inequality. Bound each quadratic below in terms of |t|."
+        },
+        "connect": {
+          "label": "Showing that the two small exponents qualify",
+          "task": "Substitute t=−3 and t=9 in the formula for k, then compare each result with both cutoffs."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use your expression to compute the step sizes for n=2 and n=3, then give a bound covering every n≥4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmt-algebra-7": {
+    "practiceCard": "normalization",
+    "insight": "Dividing each entry by the geometric mean gives product one. The expanded product of their three differences from one then vanishes.",
+    "check": "Try the count for ratio 3/2. The increasing triples are (4,6,9) and (8,12,18).",
+    "diagnostic": {
+      "question": "Which part of the geometric-progression count needs another attempt?",
+      "choices": {
+        "concept": {
+          "label": "Choosing a scale for B, M and T",
+          "task": "Divide all three by their geometric mean and rewrite both the product and the given equality.",
+          "card": "normalization"
+        },
+        "starting": {
+          "label": "Finding a factor that must vanish",
+          "task": "Expand (1−x)(1−y)(1−z). Cancel terms using the two normalized identities.",
+          "card": "useful-factorizations"
+        },
+        "recognition": {
+          "label": "Recognizing a geometric progression",
+          "task": "If the middle-sized entry equals the geometric mean, cube it and divide by that entry. Recover the relation between the endpoints."
+        },
+        "carelessness": {
+          "label": "Counting the equal entries six times",
+          "task": "Separate the 23 constant triples before assigning permutations to the remaining triples."
+        },
+        "timing": {
+          "label": "Listing all ordered triples by hand",
+          "task": "Make three rows indexed by the numerator of the reduced ratio. For each row count its allowed denominators and scales.",
+          "card": "organized-listing"
+        },
+        "connect": {
+          "label": "Justifying the integer parametrization",
+          "task": "For ratio n/m in lowest terms, explain why the integrality of the third entry forces the first entry to be divisible by m²."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use your condition to generate every increasing triple with largest entry at most 9, then check each in the original equation."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2023-bmt-algebra-8": {
     "practiceCard": "vietas-general",
     "insight": "Vieta turns the parameter into a scale-invariant quotient. With unit hypotenuse, the sum of the legs determines their product.",
