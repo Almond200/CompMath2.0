@@ -115,7 +115,9 @@ canon = lambda s: alias.get(s, s)
 placed, forwards = {}, {}
 for pk in sorted((CUR / "packets").glob("*.md")):
     t = pk.read_text(encoding="utf-8"); cid = pk.stem
-    if cid not in chap: err(f"{pk.name}: no chapter {cid}"); continue
+    # A book's volume review set has its own packet, "<prefix>-review.md" (B6 §5.5); its rows are "Mixed".
+    if cid.endswith("-review") and cid[:-7] in {b["prefix"] for b in books}: pass
+    elif cid not in chap: err(f"{pk.name}: no chapter {cid}"); continue
     if "A2.22" in t: err(f"{pk.name}: cites the deferred chapter A2.22")
     for row in re.finditer(r"^\| ([PF]\d+) \| `([a-z0-9-]+)` \| ([^|]+) \| ([^|]+) \| ([^|]+) \| ([^|]+) \|$", t, re.M):
         rid, s, role, place, key, check = (x.strip() for x in row.groups())

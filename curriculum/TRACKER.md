@@ -101,7 +101,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Geometry II — Circle Geometry, Triangle Methods and Analytic Geometry
 
-[Volume file](books/geometry-2/README.md) · 14 chapters · 97 concept sections · **All 14 chapters written (S4); the volume review is batch 6 ([plan](batches/B6-geometry-ii-review.md)).**
+[Volume file](books/geometry-2/README.md) · 14 chapters · 97 concept sections · **All 14 chapters written (S4); the volume review is batch 6 ([plan](batches/B6-geometry-ii-review.md)): stages A–F done, with front and back matter and the Geometry II Review ([packet](packets/G2-review.md)); Stage G (the owner's approval) next.**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|

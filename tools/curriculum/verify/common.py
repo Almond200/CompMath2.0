@@ -18,11 +18,17 @@ ROOT = Path(__file__).resolve().parents[3]
 
 def _items(chapter_key):
     book, ch = chapter_key.split("/")
-    a, b = ch.split(".")
-    rel = f"./js/data/curriculum/{book}/{a.lower()}.{int(b):02d}.js"
+    # A book's front matter (its Prerequisites self-check) and its volume review set have their own files.
+    if ch == "front":
+        rel, expr = f"./js/data/curriculum/{book}/matter.js", f"window.MATH_CURRICULUM_MATTER[{json.dumps(book)}]"
+    elif ch == "review":
+        rel, expr = f"./js/data/curriculum/{book}/review.js", f"window.MATH_CURRICULUM_REVIEW[{json.dumps(book)}]"
+    else:
+        a, b = ch.split(".")
+        rel, expr = f"./js/data/curriculum/{book}/{a.lower()}.{int(b):02d}.js", f"window.MATH_CURRICULUM[{json.dumps(chapter_key)}]"
     js = subprocess.run(["node", "-e", f"""
 global.window = {{}}; require({json.dumps(rel)});
-const c = window.MATH_CURRICULUM[{json.dumps(chapter_key)}];
+const c = {expr};
 const out = {{}}; for (const [id, it] of Object.entries(c.items)) out[id] = {{ kind: it.kind, choices: !!it.choices, proof: !!it.proof, answer: it.answer || null, slug: it.slug || null, variable: it.variable || null }};
 console.log(JSON.stringify(out));"""], cwd=ROOT, capture_output=True, text=True, check=True)
     return json.loads(js.stdout)

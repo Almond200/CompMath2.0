@@ -12272,7 +12272,9 @@ The book remembers the last lesson you opened, in this browser, and the contents
   // problem lookup, statement display and card names. The preview keeps its own rendering,
   // answer checking and storage ("mq-learn2"), so the live textbooks' state is never touched.
   const CURRICULUM_KIT = Object.freeze({
-    problem: slug => { const p = PROBLEM_BY_SLUG[slug]; return p ? { slug: p.slug, ref: p.ref, short: refShort(p.ref), hasStatement: hasProblemStatement(p), url: p.url || null } : null; },
+    problem: slug => { const p = PROBLEM_BY_SLUG[slug]; return p ? { slug: p.slug, ref: p.ref, short: refShort(p.ref), hasStatement: hasProblemStatement(p), url: p.url || null, fam: p.fam, year: p.year, cname: p.cname, num: p.num } : null; },
+    // The credit line a contest's statements carry (the References page of a new book).
+    credit: slug => { const p = PROBLEM_BY_SLUG[slug]; if (!p) return null; if (MAA_RE.test(p.ref)) return MAA_CREDIT; const a = archiveStatement(p); return a && a.credit || null; },
     fillStatement: (slug, el) => { const p = PROBLEM_BY_SLUG[slug]; if (p && hasProblemStatement(p)) showStatement(p, el, false, false); },
     cardName: id => BY_ID[id] ? BY_ID[id].formula.name : null,
     storageFailed: () => storageFailed(),
