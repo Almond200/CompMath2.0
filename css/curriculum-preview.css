@@ -173,7 +173,7 @@
 .cp-ix li { padding: 3px 0; font-size: calc(15px * var(--tx)); line-height: 1.6; }
 .cp-ix .cp-ix-t { color: var(--text); }
 .cp-views { display: flex; gap: 8px; margin: 4px 0 8px; }
-.cp-views .hp-btn[aria-pressed="true"] { background: var(--space-soft, var(--bg-panel)); color: var(--bk-ink); font-weight: 700; }
+.cp-views .hp-btn[aria-pressed="true"] { background: var(--space-soft, var(--bg-panel)); color: var(--text); font-weight: 700; }
 .cp-src-list { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 14px; margin: 0 0 12px; }
 .cp-src-list dt { font-weight: 700; color: var(--text-dim); font-variant-numeric: tabular-nums; }
 .cp-src-list dd { margin: 0; display: flex; flex-wrap: wrap; gap: 2px 16px; font-size: 14px; }
