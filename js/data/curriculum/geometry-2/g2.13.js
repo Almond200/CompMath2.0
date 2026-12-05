@@ -843,7 +843,7 @@ and $m+n+p=5+26+13=44$, choice (A).`
       answer: "3/4", prompt: "Enter AD.",
       solution: String.raw`Take the circumcenter as origin, so $|A|=|B|=|C|=1$. Since $\angle A=60^\circ$, $BC=2\sin60^\circ=\sqrt3$ and $B\cdot C=1-\frac32=-\frac12$, so $|B+C|^2=2-1=1$. Then
 $$AG^2=\left|\tfrac{B+C-2A}3\right|^2=\frac{1-4A\cdot(B+C)+4}9=\frac69,$$
-so $A\cdot(B+C)=-\frac14$. Let $M=\frac12(B+C)$, the midpoint of $BC$; $|M|=\frac12$, and $OM\perp BC$. Every point $X$ of line $BC$ has $X\cdot M=B\cdot M=\frac{1-\frac12}2=\frac14$, so the distance from $A$ to $BC$ is $\frac{|A\cdot M-\frac14|}{|M|}=\frac{\left|-\frac18-\frac14\right|}{\frac12}=\frac34$.`
+so $A\cdot(B+C)=-\frac14$. Let $M=\frac12(B+C)$, the midpoint of $BC$; $|M|=\frac12$, and $OM\perp BC$. Every point $X$ of line $BC$ has $X\cdot M=B\cdot M=\dfrac{1-\frac12}2=\frac14$, so the distance from $A$ to $BC$ is $\dfrac{|A\cdot M-\frac14|}{|M|}=\dfrac{\left|-\frac18-\frac14\right|}{\frac12}=\frac34$.`
     },
     "r-polar": {
       kind: "practice",

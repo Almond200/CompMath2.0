@@ -495,7 +495,7 @@ __The area.__ $[CDE]=\frac12CD^2\sin30^\circ=\frac14\cdot25\left(4-2\sqrt3\right
       kind: "checkpoint",
       q: String.raw`In triangle $ABC$, $A=30^\circ$, $B=45^\circ$ and $a=6$. Find $b$.`,
       answer: "6sqrt(2)",
-      solution: String.raw`$b=\frac{a\sin B}{\sin A}=\frac{6\cdot\frac{\sqrt2}2}{\frac12}=6\sqrt2$ ({{ref:thm-los}}). The third angle is $105^\circ$.`
+      solution: String.raw`$b=\frac{a\sin B}{\sin A}=\dfrac{6\cdot\frac{\sqrt2}2}{\frac12}=6\sqrt2$ ({{ref:thm-los}}). The third angle is $105^\circ$.`
     },
     "ex-shared": {
       kind: "example",
@@ -772,7 +772,7 @@ __The area.__ $\frac12\cdot AB\cdot AC\sin60^\circ=\frac12\cdot12(\sqrt3+1)\cdot
 
 __The foot of the altitude.__ The altitude from $C$ meets $AB$ at $H$ with $BH=BC\cos B=45\cdot\frac7{18}=\frac{35}2$.
 
-__Along the bisector.__ $P$ is on the altitude, so triangle $BHP$ has a right angle at $H$ and angle $\frac B2$ at $B$: $BP=\frac{BH}{\cos(B/2)}$. By the half-angle formula, $\cos^2\frac B2=\frac{1+\frac7{18}}2=\frac{25}{36}$, so $\cos\frac B2=\frac56$ and $BP=\frac{35}2\cdot\frac65=21$, choice (D).`
+__Along the bisector.__ $P$ is on the altitude, so triangle $BHP$ has a right angle at $H$ and angle $\frac B2$ at $B$: $BP=\frac{BH}{\cos(B/2)}$. By the half-angle formula, $\cos^2\frac B2=\dfrac{1+\frac7{18}}2=\frac{25}{36}$, so $\cos\frac B2=\frac56$ and $BP=\frac{35}2\cdot\frac65=21$, choice (D).`
     },
     "ex-aime89": {
       kind: "example", slug: "1989-aime-6",
@@ -871,7 +871,7 @@ __Equate.__ $AP=BC$ gives $\sin(84^\circ-x)=\sin102^\circ=\sin78^\circ$. So $84^
     "r-ahsme72": {
       kind: "practice", slug: "1972-ahsme-14",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$\frac8{\sin45^\circ}=\frac x{\sin30^\circ}$, so $x=\frac{8\cdot\frac12}{\frac{\sqrt2}2}=4\sqrt2$, choice (B).`
+      solution: String.raw`$\frac8{\sin45^\circ}=\frac x{\sin30^\circ}$, so $x=\dfrac{8\cdot\frac12}{\frac{\sqrt2}2}=4\sqrt2$, choice (B).`
     },
     "r-umd16": {
       kind: "practice", slug: "2016-umd-hsmc-part-i-13",

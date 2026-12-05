@@ -629,7 +629,7 @@ __Surface.__ The three right faces have areas $\frac12\cdot6\cdot4=12$, $\frac12
 
 __Radius.__ $r=\frac{3V}S=\frac{24}{36}=\frac23$, and $m+n=5$.
 
-As a check, the center is $(r,r,r)$, at distance $r$ from the three coordinate planes. The slanted face is $2x+3y+6z=12$ (its normal is $(8,12,24)$, scaled), and the distance from $\left(\frac23,\frac23,\frac23\right)$ to it is $\frac{12-\frac{22}3}{7}=\frac23$.`
+As a check, the center is $(r,r,r)$, at distance $r$ from the three coordinate planes. The slanted face is $2x+3y+6z=12$ (its normal is $(8,12,24)$, scaled), and the distance from $\left(\frac23,\frac23,\frac23\right)$ to it is $\dfrac{12-\frac{22}3}{7}=\frac23$.`
     },
     "p-amc08": {
       kind: "practice", slug: "2008-amc-12b-11",

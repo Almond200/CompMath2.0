@@ -92,7 +92,7 @@ The radius formula avoids the area altogether, which is what makes it useful in 
 Let the bisector of angle $A$ in triangle $ABC$ meet $BC$ at $D$. Then $\dfrac{BD}{DC}=\dfrac cb$. If $b\ne c$, the external bisector at $A$ meets line $BC$ at a point $E$ outside segment $BC$, and $\dfrac{EB}{EC}=\dfrac cb$.
 :::
 
-Triangles $ABD$ and $ACD$ have the same height from $A$, so their areas are in the ratio $BD:DC$; by the sine area formula they are also $\frac12c\cdot AD\sin\frac A2$ and $\frac12b\cdot AD\sin\frac A2$, in the ratio $c:b$. For the external bisector ({{ref:fig:bisectors}}), the angles $\angle BAE$ and $\angle EAC$ are supplementary, so their sines are equal, and the same comparison of areas gives $\frac{EB}{EC}=\frac{[ABE]}{[ACE]}=\frac{\frac12c\cdot AE\sin\angle BAE}{\frac12b\cdot AE\sin\angle EAC}=\frac cb$. The external bisector is parallel to $BC$ exactly when $b=c$.
+Triangles $ABD$ and $ACD$ have the same height from $A$, so their areas are in the ratio $BD:DC$; by the sine area formula they are also $\frac12c\cdot AD\sin\frac A2$ and $\frac12b\cdot AD\sin\frac A2$, in the ratio $c:b$. For the external bisector ({{ref:fig:bisectors}}), the angles $\angle BAE$ and $\angle EAC$ are supplementary, so their sines are equal, and the same comparison of areas gives $\frac{EB}{EC}=\frac{[ABE]}{[ACE]}=\dfrac{\frac12c\cdot AE\sin\angle BAE}{\frac12b\cdot AE\sin\angle EAC}=\frac cb$. The external bisector is parallel to $BC$ exactly when $b=c$.
 
 {{fig:bisectors}}
 
@@ -191,7 +191,7 @@ If the bisector of angle $A$ meets $BC$ at $D$, then
 $$AD^2=bc-BD\cdot DC=bc\left(1-\frac{a^2}{(b+c)^2}\right).$$
 :::
 
-By the {{ref:thm-bisector}}, $m=BD=\frac{ac}{b+c}$ and $n=DC=\frac{ab}{b+c}$. Then $b^2m+c^2n=\frac{abc(b+c)}{b+c}=abc$, and Stewart's theorem reads $abc=a\left(d^2+mn\right)$, so $d^2=bc-mn$. Substituting $mn=\frac{a^2bc}{(b+c)^2}$ gives the second form. A third form comes from areas, as in Section G2.7.10: $\frac12bc\sin A=\frac12(b+c)d\sin\frac A2$ gives $d=\frac{2bc\cos\frac A2}{b+c}$, the quickest when $A$ is known.
+By the {{ref:thm-bisector}}, $m=BD=\frac{ac}{b+c}$ and $n=DC=\frac{ab}{b+c}$. Then $b^2m+c^2n=\frac{abc(b+c)}{b+c}=abc$, and Stewart's theorem reads $abc=a\left(d^2+mn\right)$, so $d^2=bc-mn$. Substituting $mn=\frac{a^2bc}{(b+c)^2}$ gives the second form. A third form comes from areas, as in Section G2.7.10: $\frac12bc\sin A=\frac12(b+c)d\sin\frac A2$ gives $d=\dfrac{2bc\cos\frac A2}{b+c}$, the quickest when $A$ is known.
 
 {{item:c-bislen}}
 
@@ -585,7 +585,7 @@ __A check.__ The sides $1$, $2$, $\sqrt2$ form a triangle ($1+\sqrt2>2$), and th
     "p-ahsme83": {
       kind: "practice", slug: "1983-ahsme-19",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$AD$ bisects the $120^\circ$ angle. By the area form, $AD=\frac{2\cdot AB\cdot AC\cos60^\circ}{AB+AC}=\frac{2\cdot6\cdot3\cdot\frac12}9=2$, choice (A). (Directly: $\frac12\cdot6\cdot AD\sin60^\circ+\frac12\cdot3\cdot AD\sin60^\circ=\frac12\cdot6\cdot3\sin120^\circ$ gives $9AD=18$.)`
+      solution: String.raw`$AD$ bisects the $120^\circ$ angle. By the area form, $AD=\frac{2\cdot AB\cdot AC\cos60^\circ}{AB+AC}=\dfrac{2\cdot6\cdot3\cdot\frac12}9=2$, choice (A). (Directly: $\frac12\cdot6\cdot AD\sin60^\circ+\frac12\cdot3\cdot AD\sin60^\circ=\frac12\cdot6\cdot3\sin120^\circ$ gives $9AD=18$.)`
     },
     "p-lehigh09": {
       kind: "practice", slug: "2009-lehigh-math-contest-28",
@@ -819,7 +819,7 @@ __The distance.__ $A'O^2=\frac{189}4+\left(\frac{5\sqrt3}2+2\sqrt3\right)^2=\fra
     "r-pumac14": {
       kind: "practice", slug: "2014-pumac-division-a-geometry-5",
       answer: "12", prompt: "Enter the length.",
-      solution: String.raw`$K$ is on $AM$ with $AK=8$, $KM=6$, and $KA=KB$, so the foot $N$ of the perpendicular from $K$ to $AB$ is the midpoint of $AB$. The altitude $CH$ is also perpendicular to $AB$, so $KN\parallel CH$. Project the line $AM$ onto $AB$ along this direction: $A\mapsto A$, $K\mapsto N$, $I\mapsto H$, and $M$, the midpoint of $BC$, maps to the midpoint of $B$ and $H$. Such a projection keeps ratios along the line. With $AB=2n$ and $AH=h$: $\frac{AK}{AM}=\frac{AN}{\frac12(2n+h)}$, that is, $\frac8{14}=\frac{2n}{2n+h}$, so $h=\frac32n$. Then $\frac{AI}{AK}=\frac{AH}{AN}=\frac32$ and $AI=12$.`
+      solution: String.raw`$K$ is on $AM$ with $AK=8$, $KM=6$, and $KA=KB$, so the foot $N$ of the perpendicular from $K$ to $AB$ is the midpoint of $AB$. The altitude $CH$ is also perpendicular to $AB$, so $KN\parallel CH$. Project the line $AM$ onto $AB$ along this direction: $A\mapsto A$, $K\mapsto N$, $I\mapsto H$, and $M$, the midpoint of $BC$, maps to the midpoint of $B$ and $H$. Such a projection keeps ratios along the line. With $AB=2n$ and $AH=h$: $\frac{AK}{AM}=\dfrac{AN}{\frac12(2n+h)}$, that is, $\frac8{14}=\frac{2n}{2n+h}$, so $h=\frac32n$. Then $\frac{AI}{AK}=\frac{AH}{AN}=\frac32$ and $AI=12$.`
     },
     "r-aime99": {
       kind: "practice", slug: "1999-aime-12",

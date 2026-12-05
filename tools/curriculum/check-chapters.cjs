@@ -133,6 +133,19 @@ function markupErrors(src, inlineOnly) {
   if (/<[a-z\/!]/i.test(prose)) out.push("raw HTML or a bare < outside math");
   const m = prose.match(/\{\{(?!(?:ref|fig|item):[\w:-]+\}\})[^}]*\}\}/);
   if (m) out.push(`an unknown macro ${m[0]}`);
+  // Inline \frac shrinks a fraction inside it to script size, unreadable on a phone: the outer one is \dfrac.
+  for (const im of s.replace(/\$\$[\s\S]*?\$\$/g, "").matchAll(/\$([^$]+)\$/g)) {
+    const t = im[1];
+    // One argument of \frac: a brace group, a control word, or a single character.
+    const arg = j => { while (t[j] === " ") j++;
+      if (t[j] === "{") { let d = 0, e = j; for (; e < t.length; e++) { if (t[e] === "{") d++; else if (t[e] === "}" && --d === 0) break; } return e + 1; }
+      if (t[j] === "\\") { let e = j + 1; while (e < t.length && /[a-zA-Z]/.test(t[e])) e++; return e === j + 1 ? j + 2 : e; }
+      return j + 1; };
+    for (const fm of t.matchAll(/\\frac/g)) {
+      const a = fm.index + 5, b = arg(a), c = arg(b);
+      if (/\\[dt]?frac/.test(t.slice(a, c))) { out.push(`inline \\frac containing a fraction: use \\dfrac for the outer one (${t.slice(0, 40)})`); break; }
+    }
+  }
   if (inlineOnly) {
     if (raw.length > 1) out.push("more than one line in a field rendered as a single line");
     if (/^\s*(- |\d+\. |### |\||:::)/m.test(s) || /\{\{(fig|item):/.test(s)) out.push("block markup in a field rendered as a single line");

@@ -516,7 +516,7 @@ The size, the starting angle and even the number of sides did not matter: the ve
       kind: "checkpoint",
       q: String.raw`The conic $r=\frac6{2+\cos\theta}$ has a focus at the pole. Find the length of its major axis.`,
       answer: "8",
-      solution: String.raw`$r=\frac3{1+\frac12\cos\theta}$, so $e=\frac12$: an ellipse. Its vertices are at $\theta=0$, $r=2$, and $\theta=\pi$, $r=6$, on opposite sides of the focus, so the major axis is $2+6=8$.`
+      solution: String.raw`$r=\dfrac3{1+\frac12\cos\theta}$, so $e=\frac12$: an ellipse. Its vertices are at $\theta=0$, $r=2$, and $\theta=\pi$, $r=6$, on opposite sides of the focus, so the major axis is $2+6=8$.`
     },
     "ex-hmmt14": {
       kind: "example", slug: "2014-hmmt-november-theme-9",
@@ -714,7 +714,7 @@ $$\begin{aligned}[PQS]&=[OPQ]+[OQS]-[OPS]\\&=\tfrac12\cdot2\cdot4\sin\tfrac\pi3+
       kind: "practice",
       problem: String.raw`The conic $r=\frac{15}{3-2\cos\theta}$ has a focus at the pole. Find the length of its major axis.`,
       answer: "18", prompt: "Enter the length.",
-      solution: String.raw`$r=\frac5{1-\frac23\cos\theta}$, so $e=\frac23$: an ellipse. At $\theta=0$, $r=15$; at $\theta=\pi$, $r=3$. The major axis is $15+3=18$.`
+      solution: String.raw`$r=\dfrac5{1-\frac23\cos\theta}$, so $e=\frac23$: an ellipse. At $\theta=0$, $r=15$; at $\theta=\pi$, $r=3$. The major axis is $15+3=18$.`
     },
     "r-sph": {
       kind: "practice",

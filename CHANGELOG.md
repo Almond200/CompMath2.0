@@ -20,6 +20,7 @@
 
 **2026-12-05**
 
+- **Geometry II Stage E, technical and visual review: done.** All 682 stored answers are accepted on their pages; all 459 references and every previous/next link are right. 47 figures the text never cited are now cited (AUTHORING-STANDARD §9.7, now enforced by the lint). A cross-reference opening another page now lands on its target even when content above it loads late. Short inline formulas no longer split over two lines (about 300 places on phones), and inline fractions inside fractions use `\dfrac` (new rule in AUTHORING-STANDARD §8). B6 §6.3.
 - **G2.2 difficulty order (owner).** Its Challenge set now rises, its G2.2.3 Practice block rises, and the Practice pairs under G2.2.6's strategy subheadings rise. Packet G2.2 §13.
 - **Geometry II volume pass, D5 (difficulty); Stage D complete.** With the ratings after PR #515, twelve Challenge sets now rise, and 22 Practice lists that had a drop of more than 250 points were reordered. Our own unrated problems keep their places, and Review sets stay mixed on purpose. G2.2, frozen, keeps its order (its few inversions are noted for the owner). B6 §6.3.
 - **Geometry II volume pass, D4 (notation).** Vector and signed-quantity notation is consistent across the book. $[ABC]$ is now defined where G2.1 first uses it; G2.13 states how its line form $ax+by=c$ matches G2.6's $Ax+By+C=0$; a G2.1 degree computation gained its units. B6 §6.3.
