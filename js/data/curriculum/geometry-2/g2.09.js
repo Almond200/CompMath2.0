@@ -279,7 +279,7 @@ Each conic is a distance condition and an equation, and the work is in moving be
 
 ### Where this goes next
 
-Chapter G2.10 describes curves by a moving point, $(a\cos t,b\sin t)$ for the ellipse among them; Chapter G2.11 gives all three conics one polar equation, $r=\frac{ed}{1+e\cos\theta}$; Chapter G2.12 studies rotations and stretches as maps of the plane.
+Chapter G2.10 describes curves by a moving point, $(a\cos t,b\sin t)$ for the ellipse among them; Chapter G2.11 gives all three conics one polar equation, $r=\frac{ed}{1+e\cos\theta}$; Chapter G2.12 studies rotations, reflections and dilations as maps of the plane.
 
 ### Reference cards
 

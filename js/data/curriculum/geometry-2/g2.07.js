@@ -399,7 +399,7 @@ A height is a side times a sine, so the area is $\frac12bc\sin A$ for every angl
 
 ### Where this goes next
 
-Chapter G2.8 asks where special lines of a triangle meet, and uses the laws here for the lengths of medians and bisectors and the distances between centers. Coordinates and vectors (Chapters G2.6 and G2.13) turn the law of cosines into the dot product, $|\mathbf u-\mathbf v|^2=|\mathbf u|^2+|\mathbf v|^2-2\,\mathbf u\cdot\mathbf v$.
+Chapter G2.8 asks where special lines of a triangle meet, and uses the laws here for the lengths of medians and bisectors and the distances between centers. Chapter G2.13 turns the law of cosines into the dot product, $|\mathbf u-\mathbf v|^2=|\mathbf u|^2+|\mathbf v|^2-2\,\mathbf u\cdot\mathbf v$.
 
 ### Reference cards
 

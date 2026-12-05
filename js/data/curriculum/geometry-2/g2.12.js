@@ -272,7 +272,7 @@ A dilation with factor $k$ multiplies lengths by $|k|$ and areas by $k^2$, keeps
 
 ### Where this goes next
 
-Chapter G2.13 writes translations as added vectors and dilations as scaled ones, and computes rotations and reflections with the dot product. Geometry III adds spiral similarity (a rotation and a dilation about one center) and inversion.
+Chapter G2.13 writes translations as added vectors and dilations as scaled ones, finds reflections with the projection formula, and turns a vector a quarter turn by $(a,b)\mapsto(-b,a)$. Geometry III adds spiral similarity (a rotation and a dilation about one center) and inversion.
 
 ### Reference cards
 
