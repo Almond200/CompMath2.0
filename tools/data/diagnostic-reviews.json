@@ -3775,5 +3775,65 @@
       "elo": 1700,
       "reason": "1950 to 1700. The five-window count has only one repeated string and a direct correction, comparable to the finite counting cases at the 1600 AMC seating anchor."
     }
+  },
+  "2018-bmt-discrete-math-2": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Independently obtained 1190. Berkeley’s text identifies five choices of an oversubscribed subject, but its printed 1694 subtracts only one. The existing corrected key and worked pairing construction agree with the independent count. Pairing opposite slots proves feasibility for every allowed degree vector.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2018/COSP18A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2010,
+      "elo": 1800,
+      "reason": "2010 to 1800. Stars and bars plus a disjoint upper-bound correction is near the 1600 AMC seating-case anchor. Justifying that each bounded vector is achievable requires one additional pairing observation."
+    }
+  },
+  "2018-bmt-discrete-math-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 2575. Every connected play ends its safe phase at a spanning tree, so its length is invariant. Testing move parity replaces an analysis of strategic board positions.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2018/COSP18A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2340,
+      "elo": 1850,
+      "reason": "2340 to 1850. Once the spanning-tree stopping point is recognized, only parity and two short progressions remain. The invariant is a single observation, below the 2000 hidden-identity anchor."
+    }
+  },
+  "2023-smt-discrete-4": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 4. Strictly increasing projection proves that an alternating walk cannot hit any earlier segment. The first repeated turn sign closes a triangle, giving a geometric waiting time. No General-paper match was found.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2023/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 1850,
+      "reason": "2400 to 1850. Characterizing the stopping event reduces the entire walk to one geometric waiting time. This is shorter than the linked 2400 AIME route and close to the single recognition step at 2000."
+    }
+  },
+  "2023-smt-discrete-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 270. First prove that the output residue depends only on the input residue; then the zero class and opposite pairs are forced. Every orientation and within-class lift counted this way satisfies the biconditional. No General-paper copy was found.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2023/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2900,
+      "elo": 2400,
+      "reason": "2900 to 2400. Descending to a permutation of residue classes, identifying its paired orbits and lifting it back are linked deductions comparable to 2007 AIME I #9 (2400); the valuation then follows directly."
+    }
   }
 }
