@@ -237,7 +237,7 @@ For problems the second form is the useful one. An ellipse with known foci tange
 
 If the axes turn by $\theta$, a point with new coordinates $(X,Y)$ has old coordinates
 $$x=X\cos\theta-Y\sin\theta,\qquad y=X\sin\theta+Y\cos\theta,$$
-which is the rotation of Chapter G2.6 written for coordinates. Substituting into $Ax^2+Bxy+Cy^2$ and collecting terms gives a quadratic $A'X^2+B'XY+C'Y^2$ with
+by the sum formulas: a point at distance $\rho$ from the origin and at angle $\varphi$ from the new $X$-axis is at angle $\varphi+\theta$ from the old $x$-axis, so $x=\rho\cos(\varphi+\theta)$ and $y=\rho\sin(\varphi+\theta)$, with $X=\rho\cos\varphi$ and $Y=\rho\sin\varphi$. Substituting into $Ax^2+Bxy+Cy^2$ and collecting terms gives a quadratic $A'X^2+B'XY+C'Y^2$ with
 $$B'=B\cos2\theta-(A-C)\sin2\theta,$$
 by the double-angle formulas.
 

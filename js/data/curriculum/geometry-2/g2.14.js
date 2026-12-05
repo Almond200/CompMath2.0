@@ -274,7 +274,7 @@ Let a plane be at distance $d$ from the center $C$, and let $F$ be the foot of t
 
 ### Two spheres
 
-Two spheres meet, if at all, in a circle. Subtracting their equations cancels $x^2+y^2+z^2$ and leaves a linear equation: a plane, perpendicular to the line of centers. It is the three-dimensional radical axis of Chapter G2.2, the set of points with equal power with respect to both spheres. The intersection is the section of either sphere by that plane.
+Two spheres meet, if at all, in a circle. Subtracting their equations cancels $x^2+y^2+z^2$ and leaves a linear equation: a plane, perpendicular to the line of centers. It is the three-dimensional radical axis of Chapter G2.6, the set of points with equal power with respect to both spheres. The intersection is the section of either sphere by that plane.
 
 {{item:ex-twospheres}}
 

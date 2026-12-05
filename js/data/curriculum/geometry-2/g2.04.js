@@ -128,7 +128,7 @@ The equation says $\dfrac{PA}{PD}=\dfrac{PC}{PB}$, and triangles $PAC$ and $PDB$
 Let $P$ be a point on line $AB$ outside the segment, with $A$ between $P$ and $B$, and let $T$ be a point not on the line with $PT^2=PA\cdot PB$. Then $PT$ is tangent at $T$ to the circle through $A$, $B$, $T$.
 :::
 
-The equation says $\dfrac{PT}{PA}=\dfrac{PB}{PT}$, and triangles $PTA$ and $PBT$ share the angle at $P$ ({{ref:fig:secant-tests}}, right), so they are similar and $\angle PTA=\angle PBT=\angle ABT$. That is the angle between line $PT$ and chord $TA$. Since $A$ lies between $P$ and $B$, the points $P$ and $B$ are on opposite sides of line $TA$, so $\angle ABT$ is the inscribed angle on $TA$ from the other side, and $PT$ is tangent by the {{ref:thm-tc-converse}}.
+The equation says $\dfrac{PT}{PA}=\dfrac{PB}{PT}$, and triangles $PTA$ and $PBT$ share the angle at $P$ ({{ref:fig:secant-tests}}, right), so they are similar and $\angle PTA=\angle PBT=\angle ABT$. That is the angle between line $PT$ and chord $TA$. Since $A$ lies between $P$ and $B$, the points $P$ and $B$ are on opposite sides of line $TA$, so $\angle ABT$ is the inscribed angle on $TA$ from the other side, and $PT$ is tangent by the {{ref:thm-tc-converse}}. Read in the other direction, the same triangles prove the tangent–secant theorem of Chapter G2.2: if $PT$ is tangent at $T$, the {{ref:thm-tc}} gives $\angle PTA=\angle TBA=\angle PBT$, so triangles $PTA$ and $PBT$ are similar and $PT^2=PA\cdot PB$.
 
 ### One statement with signs
 

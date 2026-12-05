@@ -131,7 +131,7 @@ Combining this with the {{ref:thm-sinarea}}, $K=\frac12bc\sin A=\frac12bc\cdot\f
 For every triangle, $K=\dfrac{abc}{4R}$, so $R=\dfrac{abc}{4K}$.
 :::
 
-Two consequences are worth knowing by heart. A chord of a circle of radius $R$ that subtends an inscribed angle $\theta$ has length $2R\sin\theta$; in a regular $n$-gon the side is $2R\sin\frac{180^\circ}n$ (Chapter G2.1). And two triangles inscribed in the same circle, or in equal circles, have sides proportional to the sines of their opposite angles with the same constant. That is the hidden invariant in the next Example.
+Two consequences are worth knowing by heart. A chord of a circle of radius $R$ that subtends an inscribed angle $\theta$ has length $2R\sin\theta$; each side of a regular $n$-gon (Chapter G2.1) subtends the inscribed angle $\frac{180^\circ}n$, so the side is $2R\sin\frac{180^\circ}n$. And two triangles inscribed in the same circle, or in equal circles, have sides proportional to the sines of their opposite angles with the same constant. That is the hidden invariant in the next Example.
 
 {{item:ex-hmmt08}}
 

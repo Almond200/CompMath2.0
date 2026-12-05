@@ -729,7 +729,7 @@ so $OH=\frac{\sqrt{265}}8\approx2.03$.
 
 {{fig:oh}}
 
-__Checking with coordinates.__ Chapter G2.8 placed this triangle at $B=(0,0)$, $C=(14,0)$, $A=(5,12)$. There $O=\left(7,\frac{33}8\right)$, and $H$ is on the altitude $x=5$ and on the altitude from $B$, $y=\frac34x$, so $H=\left(5,\frac{15}4\right)$ ({{ref:fig:oh}}). Then $OH^2=2^2+\left(\frac38\right)^2=\frac{265}{64}$. The formula needed only $R$ and the sides; the coordinates needed both centers.
+__Checking with coordinates.__ The altitude from $A$ splits $BC$ into $5$ and $9$, so the triangle can be placed at $B=(0,0)$, $C=(14,0)$, $A=(5,12)$. There $O=\left(7,\frac{33}8\right)$, and $H$ is on the altitude $x=5$ and on the altitude from $B$, $y=\frac34x$, so $H=\left(5,\frac{15}4\right)$ ({{ref:fig:oh}}). Then $OH^2=2^2+\left(\frac38\right)^2=\frac{265}{64}$. The formula needed only $R$ and the sides; the coordinates needed both centers.
 
 A consequence comes free: since $OH^2\ge0$, every triangle has $a^2+b^2+c^2\le9R^2$, with equality only when $O=H$, that is, for the equilateral triangle.`
     },
