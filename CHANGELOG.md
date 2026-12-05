@@ -1,6 +1,8 @@
 # Changelog
 
-**Problem diagnostics through PR #514 (2026-12-02).** The register grew from 12 identities at #502 to 68 across 91 appearances, including the four pilots. PR #508 finished at 27, #510 at 39, #511 at 42 and #513 at 57. The next eleven include tangencies, rounded roots, modular products, cubic roots, prefix sums, area ratios, a circular game and decimal digit counts. The 2022 Princeton radical problem was also withdrawn from app scoring on both papers because its printed objective is unbounded. Confirmed duplicates share reviewed answers, ratings, cards and follow-ups. The audit log lists every completed identity and the plan tracks the remaining work. [Audit and grading decisions](AUDITS.md#problem-diagnostics-through-pr-514) · [Tricycle wording](QUESTIONS.md#bmt-tricycle-wording) · [Princeton radical domain](QUESTIONS.md#pumac-radical-domain)
+**Problem diagnostics through PR #515 (Codex, merged 2026-12-04).** The register grew from 68 identities across 91 appearances to 182 across 242: 56 BMT, 57 PUMaC and 65 SMT, plus the four pilots. Of the 114 new estimates, 105 moved (84 down, 21 up) and 9 were kept. Four imported keys were wrong and are corrected: 2018 SMT Geometry 4 ($4-2\sqrt3$), 2020 SMT Algebra 5 ($10\sqrt{101}$) and 2023 SMT Algebra 7 / General 25 ($\frac{\sqrt{17}}2$). 2020 SMT Geometry 4 accepts both kite areas (25 convex, 5 concave), and 2023 PUMaC Algebra A7 is graded over the 119 quartics the statement allows ($\frac{197250119}{119}$, not Princeton's 1643751). The two open wording questions (BMT tricycle, PUMaC radical domain) remain with the owner. [Audit and grading decisions](AUDITS.md#problem-diagnostics-through-pr-515) · [PR #515](https://github.com/Almond200/CompMath2.0/pull/515)
+
+**Problem diagnostics through PR #514 (2026-12-02).** The register grew from 12 identities at #502 to 68 across 91 appearances, including the four pilots. PR #508 finished at 27, #510 at 39, #511 at 42 and #513 at 57. The next eleven include tangencies, rounded roots, modular products, cubic roots, prefix sums, area ratios, a circular game and decimal digit counts. The 2022 Princeton radical problem was also withdrawn from app scoring on both papers because its printed objective is unbounded. Confirmed duplicates share reviewed answers, ratings, cards and follow-ups. The audit log lists every completed identity and the plan tracks the remaining work. [Audit and grading decisions](AUDITS.md#problem-diagnostics-through-pr-515) · [Tricycle wording](QUESTIONS.md#bmt-tricycle-wording) · [Princeton radical domain](QUESTIONS.md#pumac-radical-domain)
 
 **Filtered Practice sets (PR #512).** Topic and Card sets draw new matching problems before previously worked matches. Shared contest appearances count as the same problem. Browser checks cover all-new sets, mixed sets and exhausted filters, alongside the desktop and mobile Topic and Card flows. [Practice instructions](README.md#practice-a-topic) · [PR #512](https://github.com/Almond200/CompMath2.0/pull/512)
 
@@ -15,6 +17,11 @@
 **Problem diagnostics audit resumed (2026-11-28).** The first post-pilot batch starts from main after PR #499. [Scope and pilot examples](PLAN.md)
 
 **Problem diagnostics checkpoint (2026-11-28).** Migrated primary and alternate solution card fields and checked four problems across four subjects. Follow-up choices can now select different study activities in Practice review and Arena. Topic ancestry follows the topic tree. The audit is paused. [Reviewed examples and resumption instructions](PLAN.md)
+
+**2026-12-05**
+
+- **G2.13 Vectors, Dot Products and Analytic Geometry: batch 6 chapter pass (Stage C).** Packet G2.13 §7. Every route checked; `verify/g2_13.py` passes (67 values); no defect. The shoelace formula now follows a Checkpoint that adds the four determinants of a fan from an interior point, and the sum-of-squares formula one that measures $PA^2+PB^2+PC^2$ at the centroid and at another point. Five hints added (2005 AIME I 10, 2020 AMC 12A 17, 2022 AMC 12B 19, 2017 AIME II 3, 2019 CHMMC 11).
+- **Main merged into the branch** after PRs #515 and #516 merged (2026-12-04); no conflict.
 
 **2026-12-04**
 
