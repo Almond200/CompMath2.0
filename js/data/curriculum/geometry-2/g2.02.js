@@ -195,11 +195,11 @@ The next problem has the same structure in a different figure. Find the tangent 
 
 ### Practice
 
+{{item:p-bmmt25}}
+
 {{item:p-ahsme59}}
 
-{{item:p-smt12}}
-
-{{item:p-bmmt25}}`
+{{item:p-smt12}}`
     },
     "G2.2.4": {
       body: String.raw`Two secants from the same outside point need no new work: each has product $PT^2$ by the {{ref:thm-tangent}}, so if one meets the circle at $A$ and $B$ and the other at $C$ and $D$,
@@ -305,17 +305,17 @@ Power of a point is a statement about one point. So the first question is always
 
 {{item:p-hmmt06}}
 
-{{item:p-ahsme76}}
-
 {{item:p-mbmt19}}
+
+{{item:p-ahsme76}}
 
 ### Look for the circle you are not shown
 
 A problem that says "the circle with center $A$ through $B$" has handed you a circle and a radius, $AB$. Any point whose distance from $A$ you know then has a known power, and any line through that point that meets the circle twice gives an equation. Ask: which points have known distances to the center? Which lines through them meet the circle twice?
 
-{{item:p-amc13}}
-
 {{item:p-ahsme57}}
+
+{{item:p-amc13}}
 
 ### Notice a tangent hiding as a right angle
 
@@ -965,5 +965,5 @@ __Check.__ $B=(-\tfrac92,-r)$ lies to the right of $A=(-6,r)$, on the same side 
     }
   },
   review: { title: "Review Problems", items: ["rv-ahsme54", "r1", "r3", "rv-ahsme62", "r2", "rv-hmmt02", "r4", "rv-ahsme74", "r5", "rv-amc04", "rv-hmmt11", "r6", "rv-pumac18", "rv-ahsme67", "rv-hmmt21"] },
-  challenge: { title: "Challenge Problems", items: ["ch-hmmt26", "ch1", "ch-duke19", "ch2", "ch3", "ch-aime23", "ch-aime22"] }
+  challenge: { title: "Challenge Problems", items: ["ch2", "ch-hmmt26", "ch1", "ch3", "ch-duke19", "ch-aime23", "ch-aime22"] }
 };
