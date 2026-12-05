@@ -213,6 +213,98 @@ for X_ in (A, B, I): f.seg(Dd, X_, "key2")
 for X_, n, at in ((A, "A", 180), (B, "B", 0), (C, "C", 90), (I, "I", 0), (L, "L", 30), (Dd, "D", -90)): f.point(X_, n, at=at)
 keep(f)
 
+# ---- 2012 AMC 12A 18 (Example): BI from a tangent length and r ----
+B, C = (0.0, 0.0), (25.0, 0.0); ax_ = 678 / 50; A = (ax_, math.sqrt(729 - ax_ * ax_))
+I = incenter(A, B, C); Ft = foot(I, A, B); r = dist(I, Ft)
+assert close(dist(A, B), 27) and close(dist(A, C), 26) and close(dist(B, Ft), 13) and close(r * r, 56) and close(dist(B, I), 15)
+f = Fig("amc12", "Triangle ABC with sides AB 27, BC 25, CA 26 and its incircle centered at I, touching AB at F; the right triangle BFI is shaded",
+        "The incircle touches $AB$ at $F$. In the right triangle $BFI$, $BF=s-b=13$ and $IF=r=\\sqrt{56}$, so $BI=15$.",
+        (-3.0, 28.0, -3.0, 26.0), width=360)
+f.circle(I, r, "aux"); f.poly([B, Ft, I], "ff"); tri(A, B, C); f.seg(I, Ft, "key2"); f.seg(B, I, "key"); f.right(Ft, I, A, 7)
+f.length(B, Ft, "13", side=1); f.length(I, B, "15", side=1)
+for X_, n, at in ((A, "A", 90), (B, "B", 210), (C, "C", -30), (I, "I", -30), (Ft, "F", 150)): f.point(X_, n, at=at)
+keep(f)
+
+# ---- 2009 AIME I 5 (Example): the parallelogram APCM and the masses on CL ----
+cg = -0.02; C = (0.0, 0.0); A = (450.0, 0.0); B = (300 * cg, 300 * math.sqrt(1 - cg * cg)); K = lerp(A, C, .5)
+L = lerp(A, B, 3 / 5); P = meet(B, K, C, L); M = add(K, sub(K, P))
+assert close(dist(A, L) / dist(L, B), 450 / 300) and close(ang(C, A, L), ang(C, L, B)) and close(dist(A, M), 180, 1e-6)
+assert close(dist(C, P), 180, 1e-6) and close(dist(L, P), 72, 1e-6)
+f = Fig("aime09", "Triangle ABC with K the midpoint of AC, the bisector CL from C meeting BK at P, and M on line BK beyond K with KM equal to KP; APCM is a parallelogram",
+        "$K$ bisects both $AC$ and $PM$, so $APCM$ is a parallelogram and $CP=AM=180$. The masses $2$, $3$, $2$ at $A$, $B$, $C$ give $CP:PL=5:2$.",
+        (-60.0, 500.0, -110.0, 340.0), width=380)
+f.poly([A, P, C, M], "ff"); tri(A, B, C); f.seg(C, L, "key"); f.seg(B, M, "aux"); f.seg(A, M, "key2"); f.seg(A, P, "aux")
+f.angle(C, B, L, 1, 26, "key"); f.angle(C, L, A, 1, 30, "key"); f.ticks(A, K, 1); f.ticks(K, C, 1); f.ticks(P, K, 2, "aux"); f.ticks(K, M, 2, "aux")
+for X_, n, at in ((A, "A", -30), (B, "B", 90), (C, "C", 210), (K, "K", -90), (L, "L", 30), (P, "P", 160), (M, "M", -60)): f.point(X_, n, at=at)
+keep(f)
+
+# ---- Menelaus Example: where the line leaves the triangle ----
+A, B, C = (1.8, 5.0), (0.0, 0.0), (6.0, 0.0); F = lerp(A, B, 1 / 3); E = lerp(A, C, 3 / 4); D = meet(F, E, B, C)
+assert close(dist(B, D) / dist(D, C), 6) and close(dist(C, D), dist(B, C) / 5) and D[0] > C[0]
+f = Fig("menelaus-ex", "Triangle ABC with F on AB one third of the way from A, E on AC three quarters of the way from A, and the line FE meeting line BC beyond C at D",
+        "$AF:FB=1:2$ and $AE:EC=3:1$. The line $FE$ leaves the triangle through the extension of $BC$ beyond $C$, at $D$ with $BD:DC=6:1$, so $CD=\\frac15BC$.",
+        (-1.0, 8.4, -1.4, 6.0), width=400)
+tri(A, B, C); f.seg(C, D, "aux"); f.seg(F, D, "key"); f.ticks(A, F, 1); f.ticks(F, lerp(F, B, .5), 1); f.ticks(lerp(F, B, .5), B, 1)
+for i_ in range(4): f.ticks(lerp(A, C, i_ / 4), lerp(A, C, (i_ + 1) / 4), 2)
+for X_, n, at in ((A, "A", 90), (B, "B", 210), (C, "C", -90), (D, "D", -90), (E, "E", 40), (F, "F", 160)): f.point(X_, n, at=at)
+keep(f)
+
+# ---- 2011 AIME II 4 (Example): Menelaus in triangle ADC ----
+A = (0.0, 0.0); C = (11 * math.cos(math.radians(70)), 11 * math.sin(math.radians(70))); B = (20.0, 0.0)
+D = lerp(B, C, 20 / 31); Mm = lerp(A, D, .5); P = meet(B, Mm, A, C)
+assert close(ang(A, B, D), ang(A, D, C)) and close(dist(C, P) / dist(P, A), 31 / 20)
+f = Fig("aime11", "Triangle ABC with AB = 20/11 AC, the bisector AD, its midpoint M, and the line BM meeting AC at P; triangle ADC is shaded",
+        "The line $B$–$M$–$P$ crosses $AD$ at its midpoint, $AC$ at $P$ and the line $DC$ at $B$, outside segment $DC$: Menelaus in the shaded triangle $ADC$.",
+        (-2.0, 22.0, -2.4, 12.4), width=420)
+f.poly([A, D, C], "ff"); tri(A, B, C); f.seg(A, D, "key2"); f.seg(B, P, "key"); f.ticks(A, Mm, 1, "key2"); f.ticks(Mm, D, 1, "key2")
+f.angle(A, B, D, 1, 34, "key2"); f.angle(A, D, C, 1, 40, "key2")
+for X_, n, at in ((A, "A", 210), (B, "B", -30), (C, "C", 90), (D, "D", 40), (Mm, "M", -90), (P, "P", 150)): f.point(X_, n, at=at)
+keep(f)
+
+# ---- 2002 AMC 12B 23 (Example): a median equal to its side ----
+r2 = math.sqrt(2); B, C = (0.0, 0.0), (r2, 0.0); A = (-1 / (2 * r2), math.sqrt(1 - 1 / 8)); Mm = lerp(B, C, .5)
+assert close(dist(A, B), 1) and close(dist(A, C), 2) and close(dist(A, Mm), r2)
+f = Fig("amc02", "Triangle ABC with AB = 1, AC = 2 and the median AM from A to the midpoint M of BC; the median and BC have the same length",
+        "$AB=1$, $AC=2$, and the median $AM$ equals $BC$. The angle at $B$ is obtuse: $BC=\\sqrt2$.",
+        (-0.9, 1.9, -0.4, 1.3), width=320)
+tri(A, B, C); f.seg(A, Mm, "key"); f.ticks(B, Mm, 1, "key2"); f.ticks(Mm, C, 1, "key2")
+f.length(A, B, "1", side=1); f.length(C, A, "2", side=1)
+for X_, n, at in ((A, "A", 90), (B, "B", 210), (C, "C", -30), (Mm, "M", -90)): f.point(X_, n, at=at)
+keep(f)
+
+# ---- 2019 HMMT November Theme 3 (Example): three distances and the incircle ----
+h = 7.0; sd = 2 * h / math.sqrt(3); A, B, C = (sd / 2, h), (0.0, 0.0), (sd, 0.0)
+# P is 1 from BC, 4 from AB, 2 from CA: on y = 1 and the line parallel to AB at distance 4.
+nAB = (math.sqrt(3) / 2, -0.5); P = ((4 + 0.5) / (math.sqrt(3) / 2), 1.0)
+Dp, Ep, Fp = foot(P, B, C), foot(P, C, A), foot(P, A, B)
+assert close(dist(P, Dp), 1) and close(dist(P, Fp), 4) and close(dist(P, Ep), 2)
+Ic = (sd / 2, h / 3)
+f = Fig("hmmt19", "An equilateral triangle with an interior point P at distances 1, 2 and 4 from the sides, and the incircle of radius 7/3",
+        "The distances $1$, $2$, $4$ from $P$ add up to the height $7$. The incircle's radius is a third of the height.",
+        (-1.0, sd + 1.0, -1.2, h + 0.8), width=340)
+f.circle(Ic, h / 3, "aux"); tri(A, B, C)
+for X_, Y_, t in ((Dp, C, "1"), (Ep, A, "2"), (Fp, B, "4")): f.seg(P, X_, "key"); f.right(X_, P, Y_, 7); f.length(P, X_, t, side=-1)
+f.dot(P); f.point(P, "P", at=60)
+for X_, n, at in ((A, "A", 90), (B, "B", 210), (C, "C", -30)): f.point(X_, n, at=at)
+keep(f)
+
+# ---- 2020 BMT Geometry 8 (Example): the reflected medians are the symmedians ----
+B, C = (0.0, 0.0), (14.0, 0.0); ax_ = (14 * 14 + 17 * 17 - 12 * 12) / 28; A = (ax_, math.sqrt(17 * 17 - ax_ * ax_))
+I = incenter(A, B, C); Ma = lerp(B, C, .5); Mr = reflect(Ma, A, I); D = meet(A, Mr, B, C)
+a, b, c = 14, 12, 17; Kp = ((a * a * A[0] + b * b * B[0] + c * c * C[0]) / (a * a + b * b + c * c), (a * a * A[1] + b * b * B[1] + c * c * C[1]) / (a * a + b * b + c * c))
+E, F = meet(B, Kp, C, A), meet(C, Kp, A, B)
+assert close(dist(B, D) / dist(D, C), c * c / (b * b)) and close(cross(sub(D, A), sub(Kp, A)), 0, 1e-9)
+assert close(dist(C, E) / dist(E, A), a * a / (c * c)) and close(dist(A, F) / dist(F, B), b * b / (a * a))
+assert close(area(Kp, A, B) / area(Kp, B, C), c * c / (a * a)) and close(area(Kp, C, A) / area(Kp, B, C), b * b / (a * a))
+Pb = meet(A, I, B, C)
+f = Fig("bmt20", "Triangle ABC with sides 17, 14, 12; from A the median AM, the bisector AP and the reflected median AD; the three reflected medians AD, BE, CF meet at K",
+        "From $A$: the median $AM$, the bisector $AP$, and the reflection $AD$ of the median in the bisector, which is the symmedian. The three symmedians meet at $K$, and $[KAB]:[KBC]:[KCA]=c^2:a^2:b^2$.",
+        (-1.6, 15.6, -1.6, 13.4), width=380)
+tri(A, B, C); f.seg(A, Ma, "key2"); f.seg(A, Pb, "aux"); f.seg(A, D, "key"); f.seg(B, E, "key"); f.seg(C, F, "key")
+f.angle(A, B, Ma, 1, 40, "key2"); f.angle(A, D, C, 1, 40, "key2")
+for X_, n, at in ((A, "A", 90), (B, "B", 210), (C, "C", -30), (Ma, "M", -90), (Pb, "P", -90), (D, "D", -90), (E, "E", 30), (F, "F", 150), (Kp, "K", 0)): f.point(X_, n, at=at)
+keep(f)
+
 js = ("// Generated by tools/curriculum/figures/g2_08.py from exact coordinates; do not edit by hand.\n"
       "window.MATH_CURRICULUM_FIGURES = window.MATH_CURRICULUM_FIGURES || {};\n"
       f"window.MATH_CURRICULUM_FIGURES[\"{KEY}\"] = {json.dumps(FIGS, ensure_ascii=False, indent=1)};\n")

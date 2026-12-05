@@ -238,7 +238,11 @@ When the vertices have integer coordinates the determinant is an integer, so a l
 
 ### The shoelace formula
 
-A polygon can be cut into triangles from one point, and signed areas add without casework.
+A polygon can be cut into triangles from one point. Start with the point inside.
+
+{{item:c-fan}}
+
+Each term used only two consecutive vertices, so the sum makes sense for any number of vertices. Checkpoint {{ref:c-fan}} needed the origin inside the polygon; with the signs kept, it is not needed at all, and signed areas add without casework.
 
 :::theorem thm-shoelace | Shoelace formula | shoelace formula
 Let $P_1P_2\cdots P_n$ be a polygon whose sides do not cross, with vertices $P_i=(x_i,y_i)$ listed in order around it, and let $P_{n+1}=P_1$. Its area is $\frac12\left|\sum_{i=1}^n\det(P_i,P_{i+1})\right|$, where $\det(P_i,P_{i+1})=x_iy_{i+1}-x_{i+1}y_i$, and the sum is positive exactly when the vertices are listed counterclockwise.
@@ -293,7 +297,11 @@ __The centroid as origin.__ Then $A+B+C=\mathbf 0$, and the midpoint of $BC$ is 
 
 {{item:ex-ahsme61}}
 
-The same origin proves a formula for sums of squared distances, the tool for loci and minima involving $PA^2+PB^2+PC^2$.
+A sum of squared distances to the three vertices behaves in a definite way. Measure it at two points.
+
+{{item:c-sumsq}}
+
+In Checkpoint {{ref:c-sumsq}} the excess was exactly $3PG^2$, and the value at $G$ was a third of the sum of the squared sides. The centroid as origin proves that both always happen, which makes this the tool for loci and minima involving $PA^2+PB^2+PC^2$.
 
 :::theorem thm-leibniz | Sums of squared distances | sum-of-squares formula
 Let $G$ be the centroid of triangle $ABC$, with side lengths $a$, $b$, $c$. For every point $P$,
@@ -623,6 +631,12 @@ Since $x$ and $y$ are integers, $12y-5x$ is an integer, and it is not $0$, for t
 
 The determinant turned a geometric minimum into a question about integers: which values can $36y-15x$ take? Exactly the multiples of $\gcd(36,15)=3$. The route through the distance from $C$ to line $AB$ reaches the same expression, $\frac{|36y-15x|}{39}$ times the base $39$, but less directly. Notice also that the minimizing points lie on the lines parallel to $AB$ nearest to it, where the height is smallest.`
     },
+    "c-fan": {
+      kind: "checkpoint",
+      q: String.raw`The quadrilateral with vertices $P_1=(2,-1)$, $P_2=(3,2)$, $P_3=(-1,3)$ and $P_4=(-2,-1)$, listed counterclockwise, contains the origin $O$. The segments from $O$ cut it into the triangles $OP_1P_2$, $OP_2P_3$, $OP_3P_4$ and $OP_4P_1$. Find the area of each with the determinant, and add.`,
+      answer: "29/2", prompt: "Enter the area.",
+      solution: String.raw`$\det(P_1,P_2)=4+3=7$, $\det(P_2,P_3)=9+2=11$, $\det(P_3,P_4)=1+6=7$ and $\det(P_4,P_1)=2+2=4$. All four are positive, because each triangle runs counterclockwise. The area is $\frac12(7+11+7+4)=\frac{29}2$.`
+    },
     "ex-ahsme78": {
       kind: "example", slug: "1978-ahsme-29",
       title: "Lengths that do not matter",
@@ -664,6 +678,9 @@ Both points lie on the hyperbola $xy=120$ ({{ref:fig:arml10}}). The determinant 
     },
     "p-aime05": {
       kind: "practice", slug: "2005-aime-i-10",
+      hints: [
+        String.raw`The median from $A$ goes through the midpoint $M$ of $BC$. Write $A=M+t(1,-5)$ and use triangle $AMC$, half of $ABC$.`
+      ],
       answer: "47", prompt: "Enter the largest value of p + q.",
       solution: String.raw`The median from $A$ goes to the midpoint $M=\left(\frac{35}2,\frac{39}2\right)$ of $BC$ with slope $-5$, so $A=M+t(1,-5)$. Triangle $AMC$ is half of triangle $ABC$, so $\frac12|\det(A-M,\,C-M)|=35$. With $C-M=\left(\frac{11}2,\frac12\right)$,
 $$\det\left(t(1,-5),\left(\tfrac{11}2,\tfrac12\right)\right)=t\left(\tfrac12+\tfrac{55}2\right)=28t,$$
@@ -671,6 +688,9 @@ so $|28t|=70$ and $t=\pm\frac52$. Then $p+q=\frac{35}2+\frac{39}2+t(1-5)=37-4t$,
     },
     "p-amc20": {
       kind: "practice", slug: "2020-amc-12a-17",
+      hints: [
+        String.raw`Each side of the quadrilateral, with its drop to the $x$-axis, bounds a trapezoid. Write the area as the trapezoids under the three short sides less the one under the long side.`
+      ],
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Regroup the shoelace sum: $\sum(x_iy_{i+1}-x_{i+1}y_i)=-\sum(x_{i+1}-x_i)(y_i+y_{i+1})$ (expand; the terms $x_iy_i$ cancel around the polygon). Each term on the right is twice a signed trapezoid under a side. For vertices at $x=n,n+1,n+2,n+3$ on $y=\ln x$, the three short sides have trapezoids of width $1$ and the long side, traversed backward, one of width $3$, so
 $$\begin{aligned}\text{area}&=\tfrac12\big(\ln n+2\ln(n+1)\\&\qquad+2\ln(n+2)+\ln(n+3)\big)\\&\quad-\tfrac32\big(\ln n+\ln(n+3)\big)\\&=\ln\frac{(n+1)(n+2)}{n(n+3)}.\end{aligned}$$
@@ -692,6 +712,12 @@ Adding, $BC^2+AC^2=5\big(|A|^2+|B|^2\big)=5\,AB^2$. So $AB^2=\frac{49+36}5=17$ a
 {{fig:origin-g}}
 
 The relation $BC^2+AC^2=5AB^2$ holds in every triangle whose medians from $A$ and $B$ are perpendicular, and the centroid made it two lines long. With a vertex as origin, the condition would be the dot product of two medians, $\left(\frac{B+C}2-A\right)\cdot\left(\frac{A+C}2-B\right)$, which expands into many more terms.`
+    },
+    "c-sumsq": {
+      kind: "checkpoint",
+      q: String.raw`Triangle $ABC$ has $A=(0,0)$, $B=(6,0)$ and $C=(0,3)$, and centroid $G=(2,1)$. Compute $PA^2+PB^2+PC^2$ at $P=G$ and at $P=(5,5)$. By how much does the second value exceed the first?`,
+      answer: "75", prompt: "Enter the difference.",
+      solution: String.raw`At $G$: $5+17+8=30$. At $(5,5)$: $50+26+29=105$. The excess is $75$. Notice that $PG^2=3^2+4^2=25$, so the excess is $3PG^2$; and $30$ is a third of $AB^2+BC^2+CA^2=36+45+9=90$.`
     },
     "ex-oh": {
       kind: "example",
@@ -737,6 +763,9 @@ The lengths $AP=12$ and $BP=26$ only place $P$ inside the square; the area does 
     },
     "p-amc22": {
       kind: "practice", slug: "2022-amc-12b-19",
+      hints: [
+        String.raw`Take $G$ as origin, so $A+B+C=\mathbf 0$ and $E=-\frac12B$. Write $\overrightarrow{CA}$ and $\overrightarrow{CB}$ through $A$ and $E$ alone.`
+      ],
       answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`Take $G$ as origin, so $A+B+C=\mathbf 0$ and $E=\frac12(A+C)=-\frac12B$. Scale so that the equilateral triangle $AGE$ has side $1$: $|A|=|E|=1$ and $A\cdot E=\cos60^\circ=\frac12$. Then $B=-2E$ and $C=2E-A$, so
 $$\overrightarrow{CA}=2A-2E,\qquad\overrightarrow{CB}=A-4E.$$
@@ -761,6 +790,9 @@ and $m+n+p=5+26+13=44$, choice (A).`
     },
     "r-aime17": {
       kind: "practice", slug: "2017-aime-ii-3",
+      hints: [
+        String.raw`The points closer to $B$ than to $A$ form a half-plane bounded by the perpendicular bisector of $AB$. Find the region cut from the triangle by two such half-planes.`
+      ],
       answer: "409", prompt: "Enter p + q.",
       solution: String.raw`Closer to $B$ than to $A$ is the side of the perpendicular bisector $x=6$ containing $B$. Closer to $B$ than to $C$: with $\overrightarrow{BC}=(-4,10)$ and midpoint $(10,5)$, the bisector is $-4(x-10)+10(y-5)=0$, that is, $-2x+5y=5$, and $B$'s side is $-2x+5y<5$. The region is the quadrilateral with vertices $(6,0)$, $(12,0)$, $(10,5)$ and $\left(6,\frac{17}5\right)$. Its shoelace sum is $0+60+\left(34-30\right)-\frac{102}5=\frac{218}5$, so its area is $\frac{109}5$. The triangle has area $\frac12\cdot12\cdot10=60$, so the probability is $\frac{109}{300}$ and $p+q=409$.`
     },
@@ -804,6 +836,10 @@ and $m+n+p=5+26+13=44$, choice (A).`
     },
     "r-chmmc19": {
       kind: "practice", slug: "2019-chmmc-individual-11",
+      hints: [
+        String.raw`Take the circumcenter as origin. Use $AG$ to find $A\cdot(B+C)$.`,
+        String.raw`The midpoint $M$ of $BC$ is perpendicular to $BC$ as a vector from $O$, so the distance from $A$ to $BC$ is a projection on $M$.`
+      ],
       answer: "3/4", prompt: "Enter AD.",
       solution: String.raw`Take the circumcenter as origin, so $|A|=|B|=|C|=1$. Since $\angle A=60^\circ$, $BC=2\sin60^\circ=\sqrt3$ and $B\cdot C=1-\frac32=-\frac12$, so $|B+C|^2=2-1=1$. Then
 $$AG^2=\left|\tfrac{B+C-2A}3\right|^2=\frac{1-4A\cdot(B+C)+4}9=\frac69,$$
