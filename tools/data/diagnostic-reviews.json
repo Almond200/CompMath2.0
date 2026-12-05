@@ -3040,5 +3040,403 @@
       "elo": 1100,
       "reason": "Keep 1100. Two familiar rhombus facts, the area from the diagonals and the perpendicular bisecting diagonals, apply in sequence. A familiar rule with one step to track, near the 1200 anchor."
     }
+  },
+  "2014-smt-algebra-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 12. Enumerating all 16 sign patterns, a pattern is solvable exactly when the signs of x₁, x₂x₄ and x₃ are not all equal, which leaves 12. The official case split by the signs of b and c, using Vieta's formulas for x²+bx+c, excludes the same four tuples 1111, 1010, 0000 and 0101.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/algebra-solutions.pdf",
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 1700,
+      "reason": "2100 to 1700. Dividing by x₁ makes x₄ a root of a monic quadratic whose coefficients have prescribed signs, and the sign rules from Vieta's formulas settle four short cases; a pairing doubles the count. A standard representation with short casework, at the 1600 anchors."
+    }
+  },
+  "2014-smt-algebra-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 10π−29. With a=10π−29 and b=π, |sin(ax+b)−sin 29x| stays below 10⁻¹¹ for all integers −500≤x<500. The derivation shows cos a=cos 29 is necessary, giving a≡±29 (mod 2π); 29 lies between 9π and 10π, so 10π−29≈2.416 is smaller than 29−8π≈3.867.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2100,
+      "reason": "2300 to 2100. Adding the identities at x−1 and x+1 is an unstated structural step that turns the condition on all integers into cos a=cos 29; the two sign branches and the comparison with multiples of π follow. A discovery step and then routine branches, near the 2000 anchors."
+    }
+  },
+  "2014-smt-algebra-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 5/∛68. A numerical minimization over a>0, with b solving ab(a+b)=17, gives 1.2249933…, equal to 5/∛68=5∛578/34. The minimum occurs at a=b=∛68/2.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2000,
+      "reason": "2300 to 2000. The substitution for the two gaps turns the expression into a function of s alone, and AM-GM gives the range s³≥68; a short monotonicity check finishes. An unstated reduction that makes the problem routine, at the 2000 anchors."
+    }
+  },
+  "2014-smt-algebra-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives −39/4. Numerically x³+x²+qx+9 has three real roots at q=−9.76 and one at q=−9.74, −5, 0 and 10. At q=−39/4 it factors as (x−3/2)²(x+4).",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2500,
+      "elo": 1900,
+      "reason": "2500 to 1900. The boundary where the root count changes is a double root, and Vieta's formulas with roots r, r, s reduce it to a cubic with the rational root 3/2. A standard representation with a short finish, between the 1600 and 2000 anchors."
+    }
+  },
+  "2014-smt-algebra-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 35. With P=x¹⁶+x³, P(P(x))−P(x)¹⁶−x⁴⁸=3x³⁵+3x²²+x⁹, of degree 35, confirmed by expansion. The argument assumes real coefficients, as the official solution does implicitly: with complex coefficients P=cx³ and c¹⁶=−1 gives Q=c⁴x⁹.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2800,
+      "elo": 2400,
+      "reason": "2800 to 2400. Degree counting forces deg P=16 and a monic cubic correction R, and expanding (x¹⁶+R)³ shows the term 3x³⁵ cannot cancel. Several linked degree and coefficient deductions after the first observation, at the 2400 anchor."
+    }
+  },
+  "2014-smt-algebra-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 3. Numerically b₁, b₂ and b₅ are about 1.817, 2.468 and 2.972, and b₂₀ is within 3·10⁻⁹ of 3; the values increase towards 3. The identity (k²+3k+3)(k+3)=(k+2)³+1 is checked by expansion.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2600,
+      "elo": 2500,
+      "reason": "2600 to 2500. The identity (k+2)³+1=a_k(k+3) has to be constructed, and showing the bound is sharp needs an error recursion whose ratios telescope. A hidden relationship plus a real limiting argument, between the 2400 and 2800 anchors."
+    }
+  },
+  "2014-smt-algebra-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives (3y₂₀₁₄−x₂₀₁₄)/(3y₂₀₁₄)=−y₂₀₁₅/(3y₂₀₁₄). Exact rational arithmetic confirms that the sum equals 1−x_N/(3y_N) for N=5, N=8 and N=2014.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3300,
+      "elo": 2900,
+      "reason": "3300 to 2900. The solver must build the combination u_i that vanishes at i=2014 and then find the multiplier u_i that makes the recurrence telescope into a sum of squares. Constructing a hidden relationship and proving it gives the exact value, at the 2800 anchor; the official rectangle tiling is harder to find."
+    }
+  },
+  "2014-smt-geometry-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 18. The cross product of B−A=(1,3) and C−A=(−6,0) is 18, which is twice the area of triangle ABC.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/geometry-solutions.pdf",
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1000,
+      "elo": 900,
+      "reason": "1000 to 900. A diagonal splits the parallelogram into two copies of triangle ABC, whose base and height can be read from the coordinates. A stated procedure with familiar arithmetic, near the 800 anchor."
+    }
+  },
+  "2014-smt-geometry-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 2√5, centring the sphere on the opening so that its lower hemisphere lies in the cone. The distance from the opening's center to the slant line is 5·10/(5√5)=2√5. The imported key √25, which is 5, did not match; Practice now grades 2√5. Read literally, the volume condition allows a slightly larger sphere: numerical integration shows a sphere of radius about 4.92, centred lower on the axis, keeps exactly half its volume inside the cone.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/geometry-solutions.pdf",
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 1700,
+      "reason": "2000 to 1700. Once the scoop is centred on the opening, one axial cross-section with a tangent radius gives a single similar-triangle ratio. A standard axial section with familiar formulas, near the 1600 PUMaC cone anchor."
+    }
+  },
+  "2014-smt-geometry-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 50/3. The minimizing point (4/3,1) is the centroid of A, B and C, and the sum there is (AB²+BC²+CA²)/3=(9+16+25)/3=50/3.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/geometry-solutions.pdf",
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1800,
+      "elo": 1500,
+      "reason": "1800 to 1500. Coordinates on the right angle split the sum into two one-variable quadratics, and completing the square finishes. A standard representation followed by a direct computation, at the 1600 anchors."
+    }
+  },
+  "2014-smt-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 150. Coordinate constructions for three triangles with ∠A=30° give ∠BDC=90°, AX=DB and AY=DC to within 10⁻¹⁴, and with BC=20 and DB−DC=10 the product AX·AY is 150.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2600,
+      "elo": 2300,
+      "reason": "2600 to 2300. Two equal inscribed angles give isosceles trapezoids, transferring AX and AY to DB and DC, and an angle sum shows ∠BDC=90°; the algebra is then one line. Two linked structural deductions, near the 2400 anchor."
+    }
+  },
+  "2014-smt-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 192√3/169. With t=8√3/13, B=(t,1−√3t)≈(1.0659,−0.8462) satisfies x²/4+y²=1, and AB=BC=2t. The area √3t² equals 192√3/169≈1.9677.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 1700,
+      "reason": "2400 to 1700. Coordinates with A at the end of the minor axis reduce the problem to one point on the ellipse and a linear equation in t. A standard representation finished directly, at the 1600 anchors; the official stretch to a circle is an alternative, not a requirement."
+    }
+  },
+  "2014-smt-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 39π/4. With B=(0,0), C=(14,0) and A=(5,12), the orthocenter is (5,15/4), and C, D, E lie on a circle of radius 39/8 centred at the midpoint of CH.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2000,
+      "reason": "2300 to 2000. Recognizing that the two feet of the altitudes lie on the circle with diameter CH is the unstated relationship; CH then follows from known facts about the 13-14-15 triangle. One discovery and a routine finish, at the 2000 anchors."
+    }
+  },
+  "2014-smt-geometry-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives π/8+√2/2+1/4≈1.3498. A Monte Carlo estimate with 4,000,000 points of the set described above gives 1.3483, and the stadium-minus-lens computation gives the exact value.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2900,
+      "elo": 2600,
+      "reason": "2900 to 2600. The midsegment view makes MN a translate of half of AB by C/2, so the locus is a union of equal circles along a segment; describing that union as a stadium minus a lens and computing the lens are further linked steps. Between the 2400 and 2800 anchors."
+    }
+  },
+  "2014-smt-geometry-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 5√11, and shows the area does not depend on the shape. Admissible quadrilaterals built in coordinates on circles of radius 3.2, 3.6 and 4.5 all have shoelace area 16.5831…=5√11. The imported key √511≈22.6 did not match; Practice now grades 5√11.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2700,
+      "elo": 2300,
+      "reason": "2700 to 2300. Ptolemy's theorem gives BC+CD=10, and a cut-and-move along the supplementary angle turns the quadrilateral into an isosceles triangle with known sides. Two linked standard deductions, near the 2400 anchor; the maximum is in fact constant."
+    }
+  },
+  "2014-smt-geometry-10": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 1560/119≈13.1092. With B=(0,0), A=(0,12) and C=(5,0), a numerical construction gives F=(0,−600/119), X=(1440/169,600/169), the reflection of B in AC, and G=(1440/119,0) on line BC; FG=13.109244 agrees with 1560/119.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3100,
+      "elo": 2600,
+      "reason": "3100 to 2600. The perpendicular bisectors make DE a diameter, and the reflection in AC carries F, B and line AB to G, X and line AX, which identifies FG as a second diameter. Constructing and proving that hidden symmetry is the core; the lengths are routine. Between the 2400 and 2800 anchors."
+    }
+  },
+  "2014-smt-general-23": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 5. A search over 1≤a<200 finds that the average of the distinct values c(a−c) equals a only at a=5, where the values are 4 and 6.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 1500,
+      "reason": "2100 to 1500. Vieta's formulas turn b into products c(a−c), and listing them for small a finds 5 at once. A standard representation and a short check, at the 1600 anchors; the statement already promises uniqueness."
+    }
+  },
+  "2014-smt-advanced-1": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 1/16. Of the 32 equally likely sequences, the 2 sequences TTTHT and TTTHH qualify, and 2/32=1/16.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/advanced-solutions.pdf",
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 900,
+      "elo": 800,
+      "reason": "900 to 800. The event is a fixed pattern of four independent flips. A stated procedure with familiar arithmetic, at the 800 anchor."
+    }
+  },
+  "2014-smt-advanced-3": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 30. A brute-force check of all 4-digit integers finds exactly 30 whose digits form an arithmetic sequence.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/advanced-solutions.pdf",
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1400,
+      "elo": 1300,
+      "reason": "1400 to 1300. Casework on the common difference with one range condition per case. A familiar rule with a branch to track, near the 1200 anchor; the asymmetry between positive and negative differences is the only trap."
+    }
+  },
+  "2014-smt-advanced-4": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 23. A direct computation of the product of distinct prime factors for every 2≤x<100 finds 23 values below 10.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/advanced-solutions.pdf",
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1600,
+      "elo": 1500,
+      "reason": "1600 to 1500. Listing the prime sets with product below 10 turns the condition into five short families to enumerate. A standard representation with an organized finite list, at the 1600 anchors."
+    }
+  },
+  "2014-smt-advanced-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 49. Testing all C(27,3)=2925 triples of points of {−1,0,1}³ for collinearity with a cross product finds 49, matching the 49 lines of the 3×3×3 grid.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/advanced-solutions.pdf",
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 1900,
+      "reason": "2200 to 1900. Seeing that the middle point must be the midpoint makes the coordinates independent, and the count is then 5³−27 halved. An unstated structural relationship that makes the count routine, just below the 2000 anchors."
+    }
+  },
+  "2014-smt-advanced-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 11/20. Enumerating all permutations for n=6 gives (n+1)/(2n)=7/12 exactly, the general formula; for n=10 it gives 11/20.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/advanced-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2000,
+      "reason": "2400 to 2000. Recognizing the teleporters as a random permutation and using that the cycle containing a fixed element has uniformly distributed length makes the computation one line. An unstated structural relationship that makes the problem routine, at the 2000 anchors."
+    }
+  },
+  "2014-smt-advanced-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 13·2¹¹=26624. A memoized count of all flip sequences on the 13 cards with the 3-apart rule, ending with one face-up card, gives 26624.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/advanced-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2700,
+      "elo": 2300,
+      "reason": "2700 to 2300. Reordering the circle by steps of 3 turns the rule into a neighbour rule, and the arcs of face-up cards give a monovariant that forces flips at the ends. Two linked structural deductions, near the 2400 anchor."
+    }
+  },
+  "2014-smt-advanced-8": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 2¹⁰⁰⁷3⁶⁷¹. Computing a_n directly as the least common multiple of a_ia_{n−i} for n≤60 matches 2^⌊n/2⌋3^⌊n/3⌋ throughout; a₄ to a₈ are 12, 12, 72, 72 and 144.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/advanced-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2900,
+      "elo": 2400,
+      "reason": "2900 to 2400. Rewriting the condition as an lcm separates the primes 2 and 3, and the exponents satisfy a max-plus recursion whose floor-function solution must be guessed and proved by induction. Linked deductions with substantial work, at the 2400 anchor."
+    }
+  },
+  "2014-smt-advanced-9": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 53. Computing 2ⁿ exactly, the first n whose leading digit is 9 is 53: 2⁵³=9007199254740992.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/advanced-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 1900,
+      "reason": "2400 to 1900. Taking logarithms turns the leading digit into a fractional-part condition, and grouping n by tens uses 2¹⁰≈10³ to make the search short. A standard representation followed by a careful but short estimate, just below the 2000 anchors."
+    }
+  },
+  "2014-smt-advanced-10": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 4320. A backtracking search over all permutations of 1 to 50 that preserve divisibility finds exactly 4320=3!·6!.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/advanced-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3100,
+      "elo": 2600,
+      "reason": "3100 to 2600. Upgrading the one-way condition to an equivalence turns the permutation into a symmetry of divisibility, and counting divisors and multiples shows only primes with equal ⌊50/p⌋ can move. Constructing that structure and checking which classes are free is substantial, between the 2400 and 2800 anchors."
+    }
   }
 }
