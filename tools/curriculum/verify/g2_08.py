@@ -184,6 +184,10 @@ best = min(3 * k + 8 * k + 11 for k in range(1, 100) if 3 * k + 11 > 8 * k and 3
 assert best == 33; V["p-amc10"] = "B"; LETTER["2010-amc-10a-16"] = ("B", 33)
 
 # ---- G2.8.3: Ceva and Menelaus ----
+A, B, C = tri(10, 9, 6); Ic = incenter(A, B, C)   # c-incprod: AB = 6, AC = 9, BC = 10
+Dq, Eq, Fq = meet(A, Ic, B, C), meet(B, Ic, C, A), meet(C, Ic, A, B)
+assert close(d(A, B), 6) and close(d(A, C), 9) and close(d(B, C), 10)
+assert close(d(B, Dq) / d(Dq, C) * d(C, Eq) / d(Eq, A) * d(A, Fq) / d(Fq, B), 1); V["c-incprod"] = 1
 V["c-ceva"] = R(1, 6)
 A, B, C = (0.0, 0.0), (6.0, 1.0), (2.0, 5.0); F = lerp(A, B, 1 / 3); E = lerp(A, C, 3 / 4); Dm = meet(F, E, B, C)   # ex-menelaus
 assert close(d(B, Dm) / d(Dm, C), 6) and close(d(C, Dm) / d(B, C), 1 / 5) and d(B, Dm) > d(B, C)
@@ -221,6 +225,11 @@ C = (0.0, 0.0); B = (math.sqrt(2), 0.0); A = (6 * math.cos(math.radians(135)), 6
 assert close(d(C, lerp(A, B, .5)), math.sqrt(26) / 2); V["p-lehigh09"] = S(26) / 2
 A, B, C = tri(7, 8, 9); Dq, E = lerp(B, C, .5), lerp(C, A, .5); G = meet(A, Dq, B, E); Gp = (2 * Dq[0] - G[0], 2 * Dq[1] - G[1])
 P = meet(Gp, E, C, G); assert close(d(P, G), math.sqrt(145) / 9); V["p-hmmt12"] = S(145) / 9
+
+A, B, C = tri(5, 4, 3); Ic = incenter(A, B, C)   # c-incsum: BC = 5, CA = 4, AB = 3
+Dq, Eq, Fq = meet(A, Ic, B, C), meet(B, Ic, C, A), meet(C, Ic, A, B)
+assert close(d(Ic, Dq) / d(A, Dq), 5 / 12) and close(d(Ic, Eq) / d(B, Eq), 4 / 12) and close(d(Ic, Fq) / d(C, Fq), 3 / 12)
+V["c-incsum"] = 1
 
 # ---- G2.8.5: areas ----
 # 1985 AIME 6: the four areas fix the point; total by solving the two ratio equations

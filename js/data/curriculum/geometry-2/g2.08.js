@@ -126,7 +126,11 @@ To use the theorem, read masses off the given ratios: a foot that divides a side
 {{item:p-amc10}}`
     },
     "G2.8.3": {
-      body: String.raw`Mass points produce concurrent cevians from masses. The converse question is the useful one: given three cevians, do they pass through one point? Chapter G2.7 proved one direction while deriving trigonometric Ceva (Section G2.7.10).
+      body: String.raw`Mass points produce concurrent cevians from masses. The converse question is the useful one: given three cevians, do they pass through one point? Chapter G2.7 proved one direction while deriving trigonometric Ceva (Section G2.7.10). Start with three cevians already known to meet.
+
+{{item:c-incprod}}
+
+Nothing about the numbers $6$, $9$, $10$ mattered: the three ratios are $\frac cb$, $\frac ac$, $\frac ba$, and every side cancels. The theorem says that this product detects concurrence for any three cevians.
 
 :::theorem thm-ceva | Ceva's theorem | Ceva's theorem
 Let $D$, $E$, $F$ be points of the sides $BC$, $CA$, $AB$ of triangle $ABC$, other than the vertices. The cevians $AD$, $BE$, $CF$ pass through one point if and only if
@@ -206,7 +210,11 @@ The choice among these is the usual one. Use the median formula when the cevian 
     "G2.8.5": {
       body: String.raw`Sections G2.8.2 and G2.8.3 found ratios one cevian at a time. When a figure has three cevians through a point and areas are the data, it is often faster to work with all six small triangles at once. Two facts organize that work.
 
-The first is the area form of a ratio on a line: if $P$ is on cevian $AD$, the triangles $ABP$ and $ACP$ have areas in the ratio $BD:DC$ (Section G2.7.10). The second relates the pieces of the three cevians.
+The first is the area form of a ratio on a line: if $P$ is on cevian $AD$, the triangles $ABP$ and $ACP$ have areas in the ratio $BD:DC$ (Section G2.7.10). The second relates the pieces of the three cevians. Try one point first.
+
+{{item:c-incsum}}
+
+At the centroid each fraction is $\frac13$ (the centroid is two thirds of the way down each median), and the sum is again $1$.
 
 :::theorem thm-ratio-sum | The cevian ratio sum | cevian ratio sum
 Let $AD$, $BE$, $CF$ be cevians of triangle $ABC$ through an interior point $P$. Then
@@ -421,7 +429,9 @@ Short reference versions: [[triangle-center-angles]], [[incircle-tangent-lengths
     "ex-amc12": {
       kind: "example", slug: "2012-amc-12a-18",
       title: "A distance to the incenter from tangent lengths",
-      solution: String.raw`A distance from a vertex to the incenter. The incircle touches $AB$ at $F$, and $BFI$ is a right triangle with legs $BF$ (a tangent length) and $IF=r$.
+      solution: String.raw`A distance from a vertex to the incenter. The incircle touches $AB$ at $F$, and $BFI$ is a right triangle with legs $BF$ (a tangent length) and $IF=r$ ({{ref:fig:amc12}}).
+
+{{fig:amc12}}
 
 __The two legs.__ Here $a=BC=25$, $b=CA=26$, $c=AB=27$ and $s=39$. By the {{ref:thm-tangent}}, $BF=s-b=13$ and
 $$r^2=\frac{(s-a)(s-b)(s-c)}s=\frac{14\cdot13\cdot12}{39}=56.$$
@@ -467,7 +477,9 @@ Menelaus's theorem in triangle $ADC$ with the line $B$–$T$–$E$ finds the sam
     "ex-aime09": {
       kind: "example", slug: "2009-aime-i-5",
       title: "A bisector, a midpoint and a parallelogram",
-      solution: String.raw`__The parallelogram.__ $K$ is the midpoint of both $AC$ and $PM$, so the diagonals of $APCM$ bisect each other: it is a parallelogram, and $CP=AM=180$.
+      solution: String.raw`__The parallelogram.__ $K$ is the midpoint of both $AC$ and $PM$, so the diagonals of $APCM$ bisect each other: it is a parallelogram, and $CP=AM=180$ ({{ref:fig:aime09}}).
+
+{{fig:aime09}}
 
 __The ratio on CL.__ The bisector from $C$ divides $AB$ in the ratio $AL:LB=CA:CB=450:300=3:2$ ({{ref:thm-bisector}}). Give masses $m_A=2$, $m_B=3$ so that $L$ balances $A$ and $B$, and $m_C=2$ so that $K$, the midpoint of $AC$, balances $A$ and $C$. Then $P=BK\cap CL$ divides $CL$ with $\frac{CP}{PL}=\frac{m_A+m_B}{m_C}=\frac52$ ({{ref:thm-mass}}).
 
@@ -490,6 +502,12 @@ __What was not needed.__ The side $AB$ is never found; neither are the positions
       answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`By the {{ref:thm-bisector}}, $AB:BC=AD:DC=3:8$, so $AB=3k$, $BC=8k$, and $AC=11$. Since $3\cdot3k-8k=k$ is an integer when $3k$ and $8k$ are, $k$ is an integer. The triangle inequality needs $3k+11>8k$, so $k<\frac{11}5$, and $3k+8k>11$, so $k>1$. Hence $k=2$ and the perimeter is $6+16+11=33$, choice (B).`
     },
+    "c-incprod": {
+      kind: "checkpoint",
+      q: String.raw`Triangle $ABC$ has $AB=6$, $AC=9$ and $BC=10$. The bisectors from $A$, $B$, $C$ meet the opposite sides at $D$, $E$, $F$. Find $\frac{BD}{DC}\cdot\frac{CE}{EA}\cdot\frac{AF}{FB}$.`,
+      answer: "1",
+      solution: String.raw`By the {{ref:thm-bisector}}, $\frac{BD}{DC}=\frac{AB}{AC}=\frac69$, $\frac{CE}{EA}=\frac{BC}{BA}=\frac{10}6$ and $\frac{AF}{FB}=\frac{CA}{CB}=\frac9{10}$. The product is $1$.`
+    },
     "c-ceva": {
       kind: "checkpoint",
       q: String.raw`Cevians $AD$, $BE$, $CF$ of triangle $ABC$ meet at one point, with $\frac{BD}{DC}=2$ and $\frac{CE}{EA}=3$. Find $\frac{AF}{FB}$.`,
@@ -509,14 +527,18 @@ __What was not needed.__ The side $AB$ is never found; neither are the positions
       problem: String.raw`A line meets side $AB$ of triangle $ABC$ at $F$ with $AF:FB=1:2$, and side $AC$ at $E$ with $AE:EC=3:1$. It meets line $BC$ at $D$. Where is $D$?`,
       solution: String.raw`The line crosses two sides, so by {{ref:thm-menelaus}} the third point $D$ is outside segment $BC$, and the product of the three ratios is $1$. In the cyclic order, $\frac{AF}{FB}=\frac12$ and $\frac{CE}{EA}=\frac13$, so
 $$\frac{BD}{DC}\cdot\frac13\cdot\frac12=1,\qquad\frac{BD}{DC}=6.$$
-$D$ is outside the segment and farther from $B$ than from $C$, so it lies beyond $C$, with $BD=6\,DC$: since $BD=BC+CD$, $CD=\frac15BC$.
+$D$ is outside the segment and farther from $B$ than from $C$, so it lies beyond $C$, with $BD=6\,DC$: since $BD=BC+CD$, $CD=\frac15BC$ ({{ref:fig:menelaus-ex}}).
+
+{{fig:menelaus-ex}}
 
 Compare Ceva's theorem with the same two ratios: the point of $BC$ with $\frac{BD}{DC}=6$ inside the segment is where the cevian from $A$ through the crossing of $BE$ and $CF$ would land. The equation is the same; what differs is the side of $C$ on which $D$ lies, and that is decided by the count of points outside: none or two for Ceva, one or three for Menelaus.`
     },
     "ex-aime11": {
       kind: "example", slug: "2011-aime-ii-4",
       title: "Menelaus in the right triangle",
-      solution: String.raw`A line, $B$–$M$–$P$, cuts across triangle $ADC$: it meets $AD$ at its midpoint $M$, $AC$ at $P$, and the line $DC$ at $B$, outside segment $DC$. That is Menelaus's configuration.
+      solution: String.raw`A line, $B$–$M$–$P$, cuts across triangle $ADC$: it meets $AD$ at its midpoint $M$, $AC$ at $P$, and the line $DC$ at $B$, outside segment $DC$. That is Menelaus's configuration ({{ref:fig:aime11}}).
+
+{{fig:aime11}}
 
 __The ratio on BC.__ By the {{ref:thm-bisector}}, $\frac{BD}{DC}=\frac{AB}{AC}=\frac{20}{11}$, so $\frac{DB}{BC}=\frac{20}{31}$.
 
@@ -552,7 +574,9 @@ Mass points work too: $m_B=11$, $m_C=20$, $m_D=31$, $m_A=31$ (so that $M$ balanc
     "ex-amc02": {
       kind: "example", slug: "2002-amc-12b-23",
       title: "A median equal to its side",
-      solution: String.raw`A median and the three sides, one unknown: the median formula is one equation in one unknown.
+      solution: String.raw`A median and the three sides, one unknown: the median formula is one equation in one unknown ({{ref:fig:amc02}}).
+
+{{fig:amc02}}
 
 __The equation.__ With $a=BC$, the median from $A$ has $m_a^2=\frac{2\cdot2^2+2\cdot1^2-a^2}4=\frac{10-a^2}4$. Setting $m_a=a$ gives $10-a^2=4a^2$, so $a^2=2$ and $BC=\sqrt2$, choice (C).
 
@@ -574,6 +598,12 @@ __A check.__ The sides $1$, $2$, $\sqrt2$ form a triangle ($1+\sqrt2>2$), and th
       solution: String.raw`__A second triangle.__ The centroid divides the median $AD$ with $AG=2GD$, and reflecting $G$ in $D$ makes $GG'=2GD=AG$. So $G$ is the midpoint of $AG'$. In triangle $ACG'$, the segment $CG$ joins a vertex to the midpoint of the opposite side, and so does $G'E$, since $E$ is the midpoint of $AC$. Both are medians of triangle $ACG'$, and $P$, where they meet, is its centroid: $PG=\frac13CG$.
 
 __The length.__ In triangle $ABC$, $CG=\frac23m_c$, and the median formula gives $m_c^2=\frac{2\cdot7^2+2\cdot8^2-9^2}4=\frac{145}4$. So $PG=\frac13\cdot\frac23\cdot\frac{\sqrt{145}}2=\frac{\sqrt{145}}9$.`
+    },
+    "c-incsum": {
+      kind: "checkpoint",
+      q: String.raw`Triangle $ABC$ has $BC=5$, $CA=4$ and $AB=3$, and $P$ is its incenter. The bisectors $AD$, $BE$, $CF$ pass through $P$. Find $\frac{PD}{AD}+\frac{PE}{BE}+\frac{PF}{CF}$.`,
+      answer: "1",
+      solution: String.raw`Masses $5$, $4$, $3$ at $A$, $B$, $C$ (the opposite sides) balance each bisector's foot ({{ref:thm-bisector}}), so by {{ref:thm-mass}} $\frac{AP}{PD}=\frac{4+3}5$, and $\frac{PD}{AD}=\frac5{12}$. In the same way $\frac{PE}{BE}=\frac4{12}$ and $\frac{PF}{CF}=\frac3{12}$. The sum is $\frac{12}{12}=1$.`
     },
     "ex-aime85": {
       kind: "example", slug: "1985-aime-6",
@@ -597,6 +627,10 @@ __Not special to equilateral triangles.__ Nothing used the angles: the ratio is 
     },
     "p-aime88": {
       kind: "practice", slug: "1988-aime-12",
+      hints: [
+        String.raw`Each fraction $\frac d{a+d}$ compares a piece of a cevian with the whole cevian. Which ratio of areas is it?`,
+        String.raw`The three fractions add up to $1$. Clear the denominators: the products of pairs cancel.`
+      ],
       answer: "441", prompt: "Enter abc.",
       solution: String.raw`By the {{ref:thm-ratio-sum}}, $\frac d{a+d}+\frac d{b+d}+\frac d{c+d}=1$ with $d=3$. Clearing denominators,
 $$\begin{aligned}&3\big[(b+3)(c+3)+(c+3)(a+3)\\&\qquad+(a+3)(b+3)\big]\\&\quad=(a+3)(b+3)(c+3).\end{aligned}$$
@@ -604,6 +638,9 @@ The left side is $3(ab+bc+ca)+18(a+b+c)+81$ and the right side is $abc+3(ab+bc+c
     },
     "p-aime92": {
       kind: "practice", slug: "1992-aime-14",
+      hints: [
+        String.raw`Write $x=\frac{AO}{OA'}$. Then $\frac{OA'}{AA'}=\frac1{x+1}$. What do the three such fractions add up to?`
+      ],
       answer: "94", prompt: "Enter the product.",
       solution: String.raw`Write $x=\frac{AO}{OA'}$, so $\frac{OA'}{AA'}=\frac1{x+1}$, and similarly $y$, $z$. The {{ref:thm-ratio-sum}} gives $\frac1{x+1}+\frac1{y+1}+\frac1{z+1}=1$. Clearing denominators, $(y+1)(z+1)+(z+1)(x+1)+(x+1)(y+1)=(x+1)(y+1)(z+1)$, which simplifies to $xyz=x+y+z+2=92+2=94$.`
     },
@@ -665,7 +702,9 @@ $$\begin{aligned}OI^2&=\left(\tfrac12-r\right)^2+\left(\tfrac{\sqrt3}2-r\right)^
       title: "Three distances fix the triangle",
       solution: String.raw`Distances from an interior point to the three sides of an equilateral triangle: their sum is the height, wherever the point is.
 
-__The height.__ By the {{ref:thm-viviani}}, the height is $1+2+4=7$.
+__The height.__ By the {{ref:thm-viviani}}, the height is $1+2+4=7$ ({{ref:fig:hmmt19}}).
+
+{{fig:hmmt19}}
 
 __The circle.__ The cheese is the incircle, whose radius is a third of the height (the incenter is the centroid): $r=\frac73$. Its area is $\frac{49\pi}9$. The seed's position never mattered.`
     },
@@ -720,7 +759,9 @@ With distances $1$, $4$ and $3r-5$: $(1-r)^2+(4-r)^2+(2r-5)^2=\frac32r^2$, which
     "ex-bmt20": {
       kind: "example", slug: "2020-bmt-geometry-8",
       title: "Reflected medians meet at the symmedian point",
-      solution: String.raw`Each line $AM_A'$ is the median $AM_A$ reflected in the bisector of angle $A$: it is the symmedian from $A$. So $K$ is the symmedian point.
+      solution: String.raw`Each line $AM_A'$ is the median $AM_A$ reflected in the bisector of angle $A$: it is the symmedian from $A$. So $K$ is the symmedian point ({{ref:fig:bmt20}}).
+
+{{fig:bmt20}}
 
 __The areas.__ $K$ lies on the symmedian from $A$, which divides $BC$ in the ratio $c^2:b^2$, so $[KAB]:[KAC]=c^2:b^2$; similarly at $B$. Hence $[KAB]:[KBC]:[KCA]=c^2:a^2:b^2=17^2:14^2:12^2=289:196:144$.
 
@@ -741,6 +782,9 @@ __What the long statement hides.__ All the construction (midpoints, bisector fee
     },
     "r-amc11b": {
       kind: "practice", slug: "2011-amc-10b-25",
+      hints: [
+        String.raw`Find the tangent lengths of a triangle with sides $n-1$, $n$, $n+1$. What kind of triple are they?`
+      ],
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`If the sides are $n-1$, $n$, $n+1$, then $s=\frac{3n}2$ and the tangent lengths are $\frac n2+1$, $\frac n2$, $\frac n2-1$ ({{ref:thm-tangent}}): again three sides differing by $1$, with middle side $\frac n2$ and half the perimeter. The sides $n-1$, $n$, $n+1$ form a triangle exactly when $n>2$. Starting from $n=2012$ and halving, $\frac{2012}{512}\approx3.9$ still works and $\frac{2012}{1024}<2$ does not. The last perimeter is $3\cdot\frac{2012}{512}=\frac{1509}{128}$, choice (D).`
     },
@@ -779,6 +823,9 @@ __The distance.__ $A'O^2=\frac{189}4+\left(\frac{5\sqrt3}2+2\sqrt3\right)^2=\fra
     },
     "r-aime99": {
       kind: "practice", slug: "1999-aime-12",
+      hints: [
+        String.raw`Call the tangent length from $C$ $z$. Then the tangent lengths are $23$, $27$, $z$ and $s=50+z$. Which formula connects them with the radius?`
+      ],
       answer: "345", prompt: "Enter the perimeter.",
       solution: String.raw`Let $z$ be the tangent length from $C$. The tangent lengths are $23$, $27$, $z$, so $s=50+z$ and $s-a$, $s-b$, $s-c$ are $23$, $27$, $z$ in some order. By the {{ref:thm-tangent}}'s radius formula, $21^2=\frac{23\cdot27\cdot z}{50+z}$, so $441(50+z)=621z$ and $z=\frac{245}2$. The perimeter is $2s=345$.`
     },
@@ -819,6 +866,10 @@ __The distance.__ $A'O^2=\frac{189}4+\left(\frac{5\sqrt3}2+2\sqrt3\right)^2=\fra
     },
     "ch-aime16": {
       kind: "practice", slug: "2016-aime-i-6",
+      hints: [
+        String.raw`$D$ is the midpoint of arc $AB$. Which three segments from $D$ are equal?`,
+        String.raw`Find two similar triangles with a vertex at $D$ that give $DL\cdot DC$.`
+      ],
       answer: "13", prompt: "Enter p + q.",
       solution: String.raw`__The arc midpoint.__ $D$ is where the bisector from $C$ meets the circle again: the midpoint of arc $AB$ ({{ref:fig:aime16}}). As in {{ref:r-ahsme66}}, $DA=DB=DI$: $\angle DAI=\angle DAB+\angle BAI=\frac C2+\frac A2=\angle DIA$.
 
@@ -830,11 +881,18 @@ __The numbers.__ On the line, $C$, $I$, $L$, $D$ come in this order, with $DI=DL
     },
     "ch-aime01": {
       kind: "practice", slug: "2001-aime-i-7",
+      hints: [
+        String.raw`Triangle $ADE$ is similar to $ABC$, and $DE$ is at distance $r$ from $BC$. Compare the heights from $A$.`,
+        String.raw`Write $\frac r{h_a}$ through the area: $K=rs=\frac12ah_a$.`
+      ],
       answer: "923", prompt: "Enter m + n.",
       solution: String.raw`Triangle $ADE$ is similar to $ABC$, and its height from $A$ is $h_a-r$, where $h_a$ is the height to $BC$. So $\frac{DE}{BC}=1-\frac r{h_a}$. With $K=rs$ and $K=\frac12ah_a$, $\frac r{h_a}=\frac a{2s}=\frac{20}{63}$. So $DE=20\cdot\frac{43}{63}=\frac{860}{63}$, and $m+n=923$.`
     },
     "ch-pumac11": {
       kind: "practice", slug: "2011-pumac-division-a-geometry-7",
+      hints: [
+        String.raw`Reflect $C$ in the external bisector at $B$. Where does its image land, and how is $M$ related to $C$ and the image?`
+      ],
       answer: "87", prompt: "Enter a + b.",
       solution: String.raw`__Reflections.__ Reflecting in the external bisector at $B$ takes line $BC$ to line $AB$, beyond $B$: $C$ goes to $C'$ on ray $AB$ with $BC'=5$, so $AC'=7$, and $M$ is the midpoint of $CC'$. Likewise $N$ is the midpoint of $BB''$, where $B''$ is on ray $AC$ with $AB''=9$.
 
@@ -844,11 +902,19 @@ __The area.__ The shoelace sum for $B$, $C$, $N$, $M$ is $1-\frac12-\frac{55}{32
     },
     "ch-aime93": {
       kind: "practice", slug: "1993-aime-15",
+      hints: [
+        String.raw`In each right triangle, the incircle touches $CH$ at a tangent length from $C$. Write both distances and subtract.`,
+        String.raw`You need only $AH-BH$. Compute $AH^2-BH^2$ first, from the two right triangles.`
+      ],
       answer: "997", prompt: "Enter m + n.",
       solution: String.raw`In the right triangle $ACH$, the incircle touches $CH$ at distance $\frac{CH+AC-AH}2$ from $C$ ({{ref:thm-tangent}}); in $BCH$ the distance is $\frac{CH+BC-BH}2$. So $RS=\frac12\left|(AC-BC)-(AH-BH)\right|$. Since $AH^2-BH^2=AC^2-BC^2$ (both are the hypotenuse squared minus $CH^2$), $AH-BH=\frac{AC^2-BC^2}{AB}=\frac{3987}{1995}$. With $AC-BC=1$, $RS=\frac12\cdot\frac{1992}{1995}=\frac{332}{665}$, and $m+n=997$.`
     },
     "ch-bmt19": {
       kind: "practice", slug: "2019-bmt-geometry-8",
+      hints: [
+        String.raw`First show that the isogonal conjugate of a point $P$ is equidistant from the reflections of $P$ in $CA$ and in $AB$.`,
+        String.raw`With $P=G$, the line $AO_G$ is the symmedian from $A$.`
+      ],
       answer: "196/197", prompt: "Enter the length.",
       solution: String.raw`__A lemma.__ For a point $P$ inside a triangle with isogonal conjugate $Q$, the reflections $P_B$, $P_C$ of $P$ in $CA$ and $AB$ are equidistant from $Q$: $AP_B=AP=AP_C$, and $\angle P_BAQ=\angle P_BAC+\angle CAQ=\angle PAC+\angle BAP=A$, and likewise $\angle P_CAQ=A$, so triangles $AP_BQ$ and $AP_CQ$ are congruent (SAS). The same at the other vertices makes $Q$ the circumcenter of the three reflections.
 
@@ -856,6 +922,10 @@ __Here.__ $P=G$, so $O_G$ is the isogonal conjugate of the centroid, the symmedi
     },
     "ch-aime02": {
       kind: "practice", slug: "2002-aime-i-10",
+      hints: [
+        String.raw`Find $[ADC]$ by the bisector theorem in triangle $ABC$, then take away triangle $AGF$.`,
+        String.raw`$G$ lies on the bisector of angle $A$, so in triangle $AEF$ it divides $EF$ in the ratio $AE:AF$.`
+      ],
       answer: "148", prompt: "Enter the integer.",
       solution: String.raw`$AB=12$, $AC=37$, so $BC=35$ and $[ABC]=210$. The bisector gives $BD:DC=12:37$, so $[ADC]=\frac{37}{49}\cdot210=\frac{1110}7$. In triangle $AEF$, $AG$ bisects the angle at $A$, so $EG:GF=AE:AF=3:10$ and $[AGF]=\frac{10}{13}[AEF]$, where $[AEF]=\frac3{12}\cdot\frac{10}{37}\cdot210=\frac{525}{37}$. So $[AGF]=\frac{5250}{481}$, and $[DCFG]=[ADC]-[AGF]=\frac{1110}7-\frac{5250}{481}\approx158.57-10.91=147.66$. The nearest integer is $148$.`
     }

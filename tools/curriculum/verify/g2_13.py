@@ -461,4 +461,14 @@ for _ in range(20000):
     if min(s) > 0 and abs(sum(x * x for x in s) - 308) < 3 and abs(diag_sq(s) - 800) < 6: found = True; break
 assert found
 
+# c-fan: fan of four triangles from an interior origin
+fan = [(2, -1), (3, 2), (-1, 3), (-2, -1)]
+dets = [fan[i][0] * fan[(i + 1) % 4][1] - fan[(i + 1) % 4][0] * fan[i][1] for i in range(4)]
+assert dets == [7, 11, 7, 4] and close(area(fan), 14.5); V["c-fan"] = R(29, 2)
+# c-sumsq: PA^2+PB^2+PC^2 at G and at (5,5)
+tA, tB, tC, tG = (0, 0), (6, 0), (0, 3), (2, 1)
+ssq = lambda P: sum(dist(P, X) ** 2 for X in (tA, tB, tC))
+assert close(ssq(tG), 30) and close(ssq((5, 5)), 105) and close(ssq((5, 5)) - ssq(tG), 3 * dist((5, 5), tG) ** 2)
+V["c-sumsq"] = sp.Integer(75)
+
 finish("geometry-2/G2.13", V, LETTER)

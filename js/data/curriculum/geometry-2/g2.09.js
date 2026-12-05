@@ -440,6 +440,10 @@ The invariant $\frac1{r_1^2}+\frac1{r_2^2}$ is the key: perpendicular radii of a
     },
     "p-amc17": {
       kind: "practice", slug: "2017-amc-10b-24",
+      hints: [
+        String.raw`An equilateral triangle's centroid is also its circumcenter. Write the circle about the vertex $(-1,-1)$ through points $\left(x,\frac1x\right)$ as an equation in $x$.`,
+        String.raw`The quartic has four roots, and three of them are the vertices. Compare the sum of all four with the sum of the three.`
+      ],
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`The vertices of $xy=1$ are $(1,1)$ and $(-1,-1)$; by symmetry let the centroid be $G=(-1,-1)$. An equilateral triangle's centroid is its circumcenter, so the vertices lie on a circle about $G$: $(x+1)^2+\left(\frac1x+1\right)^2=r^2$, which becomes the quartic $x^4+2x^3+\left(2-r^2\right)x^2+2x+1=0$. Its roots add to $-2$, while the three vertices' $x$-coordinates add to $3\cdot(-1)=-3$, so the fourth root is $1$. That root gives $r^2=8$, and the quartic is $(x-1)^2\left(x^2+4x+1\right)$: the vertices are at $x=1$ and $x=-2\pm\sqrt3$. The area is $\frac{3\sqrt3}4r^2=6\sqrt3$, whose square is $108$, choice (C).`
     },
@@ -626,11 +630,18 @@ Rotating by the angle with $\tan\theta=3$ would also work, but the square roots 
     },
     "r-aime01": {
       kind: "practice", slug: "2001-aime-i-5",
+      hints: [
+        String.raw`The sides from $(0,1)$ make $30^\circ$ with the $y$-axis. Write the other two vertices with one unknown $t$.`
+      ],
       answer: "937", prompt: "Enter m + n.",
       solution: String.raw`The other two vertices are $\left(\pm t,1-\sqrt3\,t\right)$, since the sides from $(0,1)$ make $30^\circ$ with the vertical altitude. On the ellipse: $t^2+4\left(1-\sqrt3t\right)^2=4$, so $13t^2=8\sqrt3t$ and $t=\frac{8\sqrt3}{13}$. The side is $2t$, with square $\frac{768}{169}$, and $m+n=937$.`
     },
     "r-hmmt00": {
       kind: "practice", slug: "2000-hmmt-february-geometry-7",
+      hints: [
+        String.raw`Shrink the ellipse to a circle. What happens to the centroid, and to areas?`,
+        String.raw`A triangle in a circle whose centroid is the center has its centroid at its circumcenter. What kind of triangle is it?`
+      ],
       answer: "9sqrt(3)/2", prompt: "Enter the area.",
       solution: String.raw`Map the ellipse to the unit circle by $(x,y)\mapsto\left(\frac x2,\frac y3\right)$. This map keeps centroids (it keeps averages of coordinates) and multiplies every area by $\frac16$. A triangle inscribed in a circle with its centroid at the center has centroid equal to circumcenter, so it is equilateral, with area $\frac{3\sqrt3}4$. Back in the ellipse the area is $6\cdot\frac{3\sqrt3}4=\frac{9\sqrt3}2$, whichever triangle it was.`
     },
@@ -646,6 +657,9 @@ Rotating by the angle with $\tan\theta=3$ would also work, but the square roots 
     },
     "r-umd21": {
       kind: "practice", slug: "2021-umd-hsmc-part-i-25",
+      hints: [
+        String.raw`Write $\frac1{|OA|^2}$ for the point of the ellipse in the direction $\phi$. It is a combination of $\cos^2\phi$ and $\sin^2\phi$.`
+      ],
       answer: "E", prompt: "Enter the letter of your choice.",
       solution: String.raw`A point at angle $\phi$ and distance $r$ from $O$ on the ellipse satisfies $\frac{r^2\cos^2\phi}2+\frac{r^2\sin^2\phi}5=1$, so $\frac1{r^2}=\frac{\cos^2\phi}2+\frac{\sin^2\phi}5$. The angles are $0^\circ,18^\circ,\dots,342^\circ$; over these twenty angles $\sum\cos^2\phi=\sum\sin^2\phi=10$ (the two sums are equal by symmetry and add to $20$). The total is $\frac{10}2+\frac{10}5=7$, choice (E).`
     },
@@ -658,11 +672,19 @@ The vertical tangents $x=\pm a$ give $(a-c)(a+c)=a^2-c^2=b^2$.`
     },
     "ch-amc05": {
       kind: "practice", slug: "2005-amc-12b-24",
+      hints: [
+        String.raw`The chord of $y=x^2$ between $x=p$ and $x=q$ has slope $p+q$. What do the three side slopes add up to?`,
+        String.raw`The other two slopes are $\tan(\alpha\pm60^\circ)$ with $\tan\alpha=2$.`
+      ],
       answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`The chord of $y=x^2$ between $x=p$ and $x=q$ has slope $\frac{q^2-p^2}{q-p}=p+q$. So if the vertices have $x$-coordinates $a$, $b$, $c$, the side slopes are $a+b$, $b+c$, $c+a$, and they add to $2(a+b+c)$. The sides of an equilateral triangle make angles $60^\circ$ apart: with one slope $2=\tan\alpha$, the others are $\tan(\alpha\pm60^\circ)=\frac{2\pm\sqrt3}{1\mp2\sqrt3}$, which simplify to $-\frac{8+5\sqrt3}{11}$ and $-\frac{8-5\sqrt3}{11}$ and add to $-\frac{16}{11}$. Then $2(a+b+c)=2-\frac{16}{11}=\frac6{11}$, so the sum is $\frac3{11}$ and $m+n=14$, choice (A).`
     },
     "ch-amc14": {
       kind: "practice", slug: "2014-amc-12a-25",
+      hints: [
+        String.raw`Both given points are $5$ from the focus, so both are $5$ from the directrix. Where can the directrix be?`,
+        String.raw`Use the coordinates $u=4x+3y$ and $v=3x-4y$, and decide which integers $u$, $v$ come from integer points.`
+      ],
       answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`__The directrix.__ Both given points are $5$ from the focus, so both are $5$ from the directrix. Write the directrix as $\alpha x+\beta y=\gamma$ with $\alpha^2+\beta^2=1$; then $|4\alpha+3\beta-\gamma|=|{-4\alpha}-3\beta-\gamma|=5$. Either $\gamma=0$, so the directrix passes through the focus and there is no parabola, or $4\alpha+3\beta=0$ and $|\gamma|=5$: the directrix is parallel to $(4,3)$, namely $3x-4y=\pm25$. The two choices are mirror images through the origin and give the same count; take $3x-4y=-25$.
 
@@ -672,6 +694,10 @@ __The count.__ If $x$ and $y$ are integers, so are $u$ and $v$, and $u^2=50v+625
     },
     "ch-cmimc17": {
       kind: "practice", slug: "2017-cmimc-geometry-8",
+      hints: [
+        String.raw`$B$ and $C$ are on the parabola, so their distances to the directrix are $23$ and $27$. How does the distance to the directrix change along line $BC$?`,
+        String.raw`Write the distance to the directrix as $n\cdot X+\text{constant}$ with $n$ a unit vector, and find $n$.`
+      ],
       answer: "96", prompt: "Enter the value.",
       solution: String.raw`__Distances along BC.__ Put $D$ at the origin with $BC$ on the $x$-axis and $A=(0,h)$. From $AB^2-BD^2=AC^2-DC^2$, $529-BD^2=729-(20-BD)^2$, so $BD=5$, $DC=15$ and $h^2=504$. The directrix $\ell$ is at distance $AB=23$ from $B$ and $AC=27$ from $C$ (both are on the parabola). Along the line $BC$ the distance to $\ell$ changes linearly (both points are on the same side of $\ell$, the side of the focus), by $\frac{27-23}{20}=\frac15$ per unit, so $D$, $5$ units from $B$, is at distance $24$.
 
@@ -681,16 +707,27 @@ __The answer.__ $DT^2-DA^2=600-504=96$, for either sign of $n_2$. The parabola's
     },
     "ch-smt25": {
       kind: "practice", slug: "2025-smt-geometry-6",
+      hints: [
+        String.raw`The centroid lies on the axis, so $B$ and $C$ are mirror images in it and have the same distance from the directrix. Find that distance from the centroid.`,
+        String.raw`Use the focal distance: $FB$ is the distance from $B$ to the directrix.`
+      ],
       answer: "54sqrt(6)/25", prompt: "Enter the area.",
       solution: String.raw`Put the vertex at the origin with the parabola $y^2=4px$ and focus $(p,0)$. The centroid of $A$, $B$, $C$ is on the axis, so the $y$-coordinates of $B$ and $C$ are opposite, and then (since $x=\frac{y^2}{4p}$) their $x$-coordinates are equal: $B=(x_0,y_0)$, $C=(x_0,-y_0)$. The centroid's $x$-coordinate is $\frac{2x_0}3=p$, so $x_0=\frac32p$. The focal distance is $FB=x_0+p=\frac52p=3$, so $p=\frac65$, $x_0=\frac95$ and $y_0^2=4px_0=6p^2$. The area is $\frac12\cdot2y_0\cdot x_0=\sqrt6\,p\cdot\frac32p=\frac32\sqrt6\cdot\frac{36}{25}=\frac{54\sqrt6}{25}$.`
     },
     "ch-smt13": {
       kind: "practice", slug: "2013-smt-geometry-7",
+      hints: [
+        String.raw`$CD$ is parallel to $AB$, so it lies on a line $y=x+k$. Express both sides of the square through $k$.`
+      ],
       answer: "68", prompt: "Enter the sum.",
       solution: String.raw`$CD$ is parallel to $AB$: it lies on a line $y=x+k$. Its ends are on $y^2=x$, so $y^2-y+k=0$, and the two $y$-values differ by $\sqrt{1-4k}$; the side $CD$ is $\sqrt2\sqrt{1-4k}$. The side $AD$ is the distance between the parallel lines, $\frac{|4-k|}{\sqrt2}$. Equal sides: $(4-k)^2=4(1-4k)$, so $k^2+8k+12=0$ and $k=-2$ or $k=-6$, both with $1-4k>0$. The areas are $\frac{(4-k)^2}2=18$ and $50$, with sum $68$.`
     },
     "ch-hmmt25": {
       kind: "practice", slug: "2025-hmmt-november-theme-10",
+      hints: [
+        String.raw`Any combination $\lambda(\text{first})+\mu(\text{second})=0$ passes through all four points. A pair of opposite sides is such a curve.`,
+        String.raw`Two parallel lines form a conic whose quadratic part is a perfect square: $B^2-4AC=0$.`
+      ],
       answer: "(sqrt(7)+1)/2", prompt: "Enter the slope.",
       solution: String.raw`__A family of curves through the four points.__ For any numbers $\lambda$, $\mu$, the curve
 $$\begin{aligned}&\lambda\left(x^2+xy+y^2-20\right)\\&\quad+\mu\left(2x^2-xy+y^2-25\right)=0\end{aligned}$$
