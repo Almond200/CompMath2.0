@@ -7011,8 +7011,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): divisors that are multiples of 100 are 100 times divisors of 100."
     ],
     "2024 SMT Discrete, Problem 2": [
-      2200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the best square sits just above a power of ten."
+      1750,
+      "2200 to 1750 on Stanford’s intended reading. Expanding the largest square and bounding the next first block is little beyond the 1600 AMC one-observation anchor. The computational literal variant is documented separately and does not set the contest rating."
     ],
     "2024 SMT Discrete, Problem 3": [
       1800,
@@ -7039,8 +7039,8 @@
       "2900 to 2650. The finite-field power-sum filter and the conversion from nested divisibility conditions to independent coefficient groups are separate discoveries beyond the 2400 anchor 2007 AIME I #9. Once these are found, sufficiency and the count are quicker than the invariant-and-growth proof at 2800 in 2007 AIME I #14."
     ],
     "2024 SMT Discrete, Problem 9": [
-      2900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): f is the Dirichlet square root; compute it on prime powers."
+      2600,
+      "2900 to 2600. The convolution square root and the prime-power generating function go beyond the 2400 linked-deduction anchor. A short valuation bound and seven coefficients finish the minimality proof before the 2800 AIME I #14 threshold."
     ],
     "2024 SMT Discrete, Problem 10": [
       3200,
@@ -23479,8 +23479,8 @@
       "2520 to 2550. A solver must identify the exponent modulus, reindex to reverse one sign and factor the quadratic double sum, beyond the two linked deductions in 2007 AIME I #9 (2400). Evaluating each remaining geometric row is immediate."
     ],
     "2024 BMT Discrete Math, Problem 10": [
-      2940,
-      "Represent repeated grid-edge sums by domino matchings and correct the count when two modal sums coexist. Rescaled 2026-11-20 (owner review of difficulty inflation): BMT estimates matched HMMT February at every position in the paper, though BMT is the easier tournament; every BMT estimate was mapped by one increasing scale, keeping their order, to sit between HMMT November and February."
+      2550,
+      "2940 to 2550. The domino model and the Hamilton-path overlap count are two separate representations. Their combination exceeds the linked-deduction 2400 AIME I #9 anchor, while the final exclusion is immediate compared with the 2800 AIME I #14 end proof."
     ],
     "2024 BMT Geometry, Problem 1": [
       850,
@@ -40651,12 +40651,12 @@
       "Reviewed against the printed paper. Beyond the primes dividing 2015, the order is 239. Only the first possible new prime needs checking."
     ],
     "2016 PUMaC Division A Number Theory, Problem 7": [
-      2200,
-      "Reviewed against the printed paper. One full CRT period reduces the count to a multiplicative divisor sum of element orders."
+      2150,
+      "2200 to 2150. The power-cycle idea at the 2000 PUMaC B Number Theory #2 anchor must be combined with CRT and a short prime-power count, below the longer sequence of linked steps at 2400."
     ],
     "2016 PUMaC Division A Number Theory, Problem 8": [
-      2590,
-      "Reviewed against the printed paper. Count local square roots by valuations, including the separate two-power cases. Combine the allowed exponents by CRT."
+      2450,
+      "2590 to 2450. Combining local root counts, even-prime exceptions and the final dependency between the 2- and 5-adic exponents matches the linked deductions in 2007 AIME I #9 (2400)."
     ],
     "2016 PUMaC Division B Number Theory, Problem 1": [
       820,
@@ -40687,8 +40687,8 @@
       "Reviewed against the printed paper. The sum factors across primes, with each term set by the absolute difference of the two exponents."
     ],
     "2016 PUMaC Division B Number Theory, Problem 8": [
-      2200,
-      "Reviewed against the printed paper. One full CRT period reduces the count to a multiplicative divisor sum of element orders."
+      2150,
+      "2200 to 2150. The power-cycle idea at the 2000 PUMaC B Number Theory #2 anchor must be combined with CRT and a short prime-power count, below the longer sequence of linked steps at 2400."
     ],
     "2015 PUMaC Division A Algebra, Problem 1": [
       1120,

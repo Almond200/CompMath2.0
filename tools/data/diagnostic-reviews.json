@@ -2828,5 +2828,81 @@
       "elo": 2050,
       "reason": "2400 to 2050. The input-pair permutation is the hidden representation. Its fixed-point obstruction and the residue of the domain size are immediate thereafter, close to the 2018 AMC 10B #16 (2000) identity anchor."
     }
+  },
+  "2024-bmt-discrete-math-10": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 20616. Four equal sums pair eight labels; double counting corresponds to Hamilton paths and the center rules out a triple overlap. Independent exhaustive enumeration of all 9! grids gave 6832 placements for each unique mode and 40 for each pair of modes.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2024/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2940,
+      "elo": 2550,
+      "reason": "2940 to 2550. The domino model and the Hamilton-path overlap count are two separate representations. Their combination exceeds the linked-deduction 2400 AIME I #9 anchor, while the final exclusion is immediate compared with the 2800 AIME I #14 end proof."
+    }
+  },
+  "2016-pumac-division-a-number-theory-7": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton divisions give 30576. The same interval and congruence appear verbatim. A complete period decouples the exponent from the base, and the local gcd sums give the three official factors.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2016_NumberTheoryASol.pdf",
+      "https://pumac.princeton.edu/s/PUMaC2016_NumberTheoryBSol.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2150,
+      "reason": "2200 to 2150. The power-cycle idea at the 2000 PUMaC B Number Theory #2 anchor must be combined with CRT and a short prime-power count, below the longer sequence of linked steps at 2400."
+    }
+  },
+  "2016-pumac-division-a-number-theory-8": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Princeton gives 1410. The only coupling between local exponent choices is the missing factor of two at the saturated fifth power of 5. The even-prime root count differs at modulus four and is handled separately.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2016_NumberTheoryASol.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2590,
+      "elo": 2450,
+      "reason": "2590 to 2450. Combining local root counts, even-prime exceptions and the final dependency between the 2- and 5-adic exponents matches the linked deductions in 2007 AIME I #9 (2400)."
+    }
+  },
+  "2024-smt-discrete-2": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford reports 9108 by permitting a zero-padded suffix. The printed phrase “1012 digit number” can instead require a nonzero leading digit, giving 9013. The proof compares all smaller first blocks under each reading. Independent Python integer-square-root and JavaScript BigInt computations agree. No General-paper duplicate was found.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2024/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 1750,
+      "reason": "2200 to 1750 on Stanford’s intended reading. Expanding the largest square and bounding the next first block is little beyond the 1600 AMC one-observation anchor. The computational literal variant is documented separately and does not set the contest rating."
+    }
+  },
+  "2024-smt-discrete-9": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 128. The normalized convolution square root is determined by its prime-power coefficients. The odd factors only decrease its 2-adic valuation; directly checking the first seven central binomial coefficients suffices to establish minimality. No General-paper copy was found.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2024/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2900,
+      "elo": 2600,
+      "reason": "2900 to 2600. The convolution square root and the prime-power generating function go beyond the 2400 linked-deduction anchor. A short valuation bound and seven coefficients finish the minimality proof before the 2800 AIME I #14 threshold."
+    }
   }
 }

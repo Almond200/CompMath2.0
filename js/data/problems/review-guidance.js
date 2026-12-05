@@ -1,5 +1,221 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2024-smt-discrete-9": {
+    "practiceCard": "dirichlet-convolution",
+    "insight": "Normalize by the square of n so the right side becomes a divisor convolution equal to a constant. Study powers of one prime before combining primes.",
+    "check": "Check both signs at n=1 and explain why an odd prime factor cannot supply a missing factor of two in the denominator.",
+    "diagnostic": {
+      "question": "Which part of the convolution or the minimum needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Normalizing the divisor sum",
+          "task": "Substitute g(n)=8f(n)/n² into every term of the divisor sum and cancel the common factor.",
+          "card": "dirichlet-convolution"
+        },
+        "starting": {
+          "label": "Handling the sign",
+          "task": "Determine the two possible values at one. Explain how changing the sign at every input affects integrality."
+        },
+        "recognition": {
+          "label": "Finding the prime-power coefficients",
+          "task": "Write the convolution at a prime power as an ordinary coefficient sum and take the generating-function square root."
+        },
+        "carelessness": {
+          "label": "Justifying multiplicativity",
+          "task": "Extend the prime-power values by products. Check the divisor equation and use the two end terms to prove uniqueness.",
+          "card": "multiplicative-functions"
+        },
+        "timing": {
+          "label": "Reducing the minimality search",
+          "task": "For an odd prime factor compare the central binomial coefficient to its full binomial row sum. Deduce what happens to the power of two."
+        },
+        "connect": {
+          "label": "Testing powers of two",
+          "task": "List the central binomial coefficients through exponent seven and check divisibility by eight."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Verify that f(128) is an integer for either sign and explain why the test covers smaller inputs with odd factors."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-smt-discrete-2": {
+    "practiceCard": "squeeze-between-squares",
+    "insight": "Write the number as a first block times a power of ten plus a suffix. Square the largest possible root first and compare the next smaller root.",
+    "check": "Check whether you treated the suffix as a padded block or as a number with exactly 1012 decimal digits. The two readings have different unique maximizers.",
+    "diagnostic": {
+      "question": "Which part of maximizing the block difference needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Splitting the square into blocks",
+          "task": "Divide the square by ten to the power 1012. Identify the quotient and remainder.",
+          "card": "digit-manipulation"
+        },
+        "starting": {
+          "label": "Choosing the largest eligible root",
+          "task": "Use the strict upper bound of ten to the power 2024 on the square to bound its integer root."
+        },
+        "recognition": {
+          "label": "Comparing the nearest competitor",
+          "task": "Expand the next smaller square and bound every other first block by its first block.",
+          "card": "squeeze-between-squares"
+        },
+        "carelessness": {
+          "label": "Counting the digits of the extremizer",
+          "task": "Write the blocks for the official square separately. Count the nines, the eight, and the final one."
+        },
+        "timing": {
+          "label": "Bounding instead of searching",
+          "task": "Use nonnegativity of the suffix to turn the bound on the first block into a bound on every smaller score."
+        },
+        "connect": {
+          "label": "Interpreting a leading zero",
+          "task": "If the suffix must have 1012 digits, impose the lower bound M/10 and find the first admissible t for roots M−t."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "State your suffix convention and compare your proposed square with a bound that covers every competing root."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-pumac-division-a-number-theory-8": {
+    "practiceCard": "p-adic-valuation",
+    "insight": "Count roots locally by comparing twice the valuation of k with the modulus exponent. Separate odd moduli from powers of two before multiplying.",
+    "check": "When v₅(k)=5, the congruence at 5 is a zero-square condition. Its local count loses the factor of two supplied by the two unit signs.",
+    "diagnostic": {
+      "question": "Which local root count caused the divisibility error?",
+      "choices": {
+        "concept": {
+          "label": "Splitting the modulus",
+          "task": "Explain why local solutions combine independently and why the local counts multiply.",
+          "card": "crt"
+        },
+        "starting": {
+          "label": "Recognizing saturation",
+          "task": "When twice the valuation reaches the modulus exponent, count x whose square is zero.",
+          "card": "p-adic-valuation"
+        },
+        "recognition": {
+          "label": "Counting the unit lifts",
+          "task": "After dividing by the common square power, determine how many lifts of each unit solution remain."
+        },
+        "carelessness": {
+          "label": "Treating modulus four separately",
+          "task": "At v₂(k)=3, calculate the reduced modulus and count its odd unit roots directly."
+        },
+        "timing": {
+          "label": "Bounding possible prime factors",
+          "task": "Factor all possible local counts and identify which primes may occur in a divisor of their product."
+        },
+        "connect": {
+          "label": "Coupling the exponents",
+          "task": "Compare the powers of two supplied by 3, 5 and 7 when the exponent of 5 is four and when it is five."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Build a two-row count split at v₅(k)=5 and check the allowed upper bound on v₂(k) in each row."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-pumac-division-a-number-theory-7": {
+    "practiceCard": "crt",
+    "insight": "Track the residue of n modulo 2017 separately from its residue modulo 2016. A primitive-root exponent turns the power condition into divisibility of a product.",
+    "check": "The interval covers a full joint period. Its potentially disputed endpoints both fail the original condition.",
+    "diagnostic": {
+      "question": "Which part of counting the self-powers needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Separating the two moduli",
+          "task": "Write down the modulus that determines the base and the modulus that determines its exponent. Check their gcd.",
+          "card": "crt"
+        },
+        "starting": {
+          "label": "Choosing a primitive root",
+          "task": "Express a nonzero residue modulo 2017 as a power of one generator and translate the congruence.",
+          "card": "multiplicative-order"
+        },
+        "recognition": {
+          "label": "Counting generator exponents",
+          "task": "For fixed t, count the j modulo 2016 with 2016 dividing jt. Test the formula at t=0."
+        },
+        "carelessness": {
+          "label": "Checking the interval endpoints",
+          "task": "Find the length of a joint period and evaluate the original congruence at both printed endpoints."
+        },
+        "timing": {
+          "label": "Factoring the gcd sum",
+          "task": "Decompose 2016 into prime powers and use CRT to factor the sum over its complete residue system.",
+          "card": "multiplicative-functions"
+        },
+        "connect": {
+          "label": "Summing at a prime power",
+          "task": "For a fixed valuation below e, multiply the number of residues by their gcd with the modulus. Treat the zero residue separately."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare your local counts for moduli 32, 9 and 7 before multiplying them."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-bmt-discrete-math-10": {
+    "practiceCard": "tiling-a-board",
+    "insight": "Color the grid before placing digits. Each repeated sum pairs distinct labels on disjoint sides, so a choice of that sum produces a domino tiling with one uncovered cell.",
+    "check": "For two repeated sums, follow their forced edges alternately. Count the directed chain once for each starting cell and check whether three sums could coexist.",
+    "diagnostic": {
+      "question": "Which part of the grid count needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Turning repeated sums into dominoes",
+          "task": "Prove two distinct edges of equal sum cannot meet, then determine the three possible unused labels.",
+          "card": "tiling-a-board"
+        },
+        "starting": {
+          "label": "Counting the uncovered-cell positions",
+          "task": "Color the board like a checkerboard. Test a center hole and a corner hole separately."
+        },
+        "recognition": {
+          "label": "Assigning the four label pairs",
+          "task": "Fix one permitted sum and one tiling. Assign the pairs to dominoes, then choose the orientation of each pair."
+        },
+        "carelessness": {
+          "label": "Respecting path orientation",
+          "task": "Write the nine labels in their forced order for sums 9 and 10. Decide whether reversing the board path changes the placement."
+        },
+        "timing": {
+          "label": "Counting the double intersections",
+          "task": "Draw the paths starting at the center and at one fixed corner. Use board symmetry only after counting both.",
+          "card": "inclusion-exclusion"
+        },
+        "connect": {
+          "label": "Excluding three simultaneous modes",
+          "task": "Compare the twelve grid edges with the four distinct sums incident with the center."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that each single-sum count is 6912 and that your overlap count is 40 for each unordered pair of sums."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2022-smt-algebra-7": {
     "practiceCard": "permutation-cycle-structure",
     "insight": "Give the output on one ordered pair a name and follow what the identity forces on the next two ordered pairs.",
