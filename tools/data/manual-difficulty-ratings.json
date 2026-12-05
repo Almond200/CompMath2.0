@@ -6627,12 +6627,12 @@
       "2200 to 1850. Splitting the y² term twice makes the product fixed, close to the single concealed identity in the 2000-rated 2018 AMC 10B #16. Once the exponents match, one AM–GM inequality and a feasible equality check suffice."
     ],
     "2022 SMT Algebra, Problem 6": [
-      2300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): each arccot is a difference of arctangents."
+      1850,
+      "2300 to 1850. Recognizing one inverse-tangent difference is akin to the hidden identity at 2018 AMC 10B #16 (2000). After that recognition only two endpoints and one reciprocal remain."
     ],
     "2022 SMT Algebra, Problem 7": [
-      2400,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the two conditions together force f(x, x) = x; no function exists."
+      2050,
+      "2400 to 2050. The input-pair permutation is the hidden representation. Its fixed-point obstruction and the residue of the domain size are immediate thereafter, close to the 2018 AMC 10B #16 (2000) identity anchor."
     ],
     "2022 SMT Algebra, Problem 8": [
       2800,
@@ -25223,12 +25223,12 @@
       "Reviewed against the printed paper. A line of constant ratio through the origin is tangent when its distance to the center is the radius. The resulting quadratic has two short roots."
     ],
     "2019 BMT Algebra, Problem 7": [
-      2130,
-      "Convert a cubic root-cube sum to an integer relation between coefficients and enumerate the possible divisors. Rescaled 2026-11-20 (owner review of difficulty inflation): BMT estimates matched HMMT February at every position in the paper, though BMT is the easier tournament; every BMT estimate was mapped by one increasing scale, keeping their order, to sit between HMMT November and February."
+      1850,
+      "2130 to 1850. One cubic power-sum identity reduces the problem to the short divisor check of the 2017 AMC 10A #16 (1600) anchor. Recognizing that identity adds a step below the 2000 hidden-identity anchor."
     ],
     "2019 BMT Algebra, Problem 8": [
-      3150,
-      "Reviewed against the printed paper. A fourth-root filter gives the probability. Proving that the resulting exponent encoding is globally minimal requires a divisibility search beyond the exhibited tuple."
+      2700,
+      "3150 to 2700. The fourth-root filter and polar computation are linked steps like the 2400 AIME deduction anchor. Proving that the displayed representation minimizes the sum adds independent divisibility bounds, approaching the 2800 AIME I #14 end-proof anchor."
     ],
     "2019 BMT Algebra, Problem 9": [
       2160,
@@ -40839,12 +40839,12 @@
       "Reviewed against the printed paper. Find the common circumdiameter, then subtract the half-angles belonging to two known chord lengths."
     ],
     "2015 PUMaC Division A Geometry, Problem 6": [
-      2100,
-      "Reviewed against the printed paper. The midpoint orthocenter fixes the product of two tangents. The tangent triangle condition then specifies all three."
+      2250,
+      "2100 to 2250. Combining the orthocenter product, tangent contact lengths and the ordered progression requires more geometric translation than 2018 AMC 10B #17 (2000), but each deduction is direct once the tangents are named, below the 2400 AIME I #9 anchor."
     ],
     "2015 PUMaC Division A Geometry, Problem 7": [
-      2790,
-      "Reviewed against the printed paper. The two circles through the fixed point lead to a common-coordinate equation. The triangle similarity makes the locus a circle."
+      2750,
+      "2790 to 2750. Identifying a moving intersection with a fixed circumcircle needs either two specialized projective deductions or a representation that eliminates both intercepts, followed by a converse. This fits the 2800 AIME I #14 end-proof anchor much more closely than 2400."
     ],
     "2015 PUMaC Division A Geometry, Problem 8": [
       2430,
@@ -40879,8 +40879,8 @@
       "Reviewed against the printed paper. Find the common circumdiameter, then subtract the half-angles belonging to two known chord lengths."
     ],
     "2015 PUMaC Division B Geometry, Problem 8": [
-      2100,
-      "Reviewed against the printed paper. The midpoint orthocenter fixes the product of two tangents. The tangent triangle condition then specifies all three."
+      2250,
+      "2100 to 2250. Combining the orthocenter product, tangent contact lengths and the ordered progression requires more geometric translation than 2018 AMC 10B #17 (2000), but each deduction is direct once the tangents are named, below the 2400 AIME I #9 anchor."
     ],
     "2015 PUMaC Division A Number Theory, Problem 1": [
       900,

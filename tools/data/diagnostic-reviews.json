@@ -2737,5 +2737,96 @@
       "elo": 1950,
       "reason": "2400 to 1950. The sine law turns the side-ratio condition into a single angle equation, comparable to the geometric correspondence in 2018 AMC 10B #17 (2000). The obtuse hypothesis selects the branch immediately."
     }
+  },
+  "2019-bmt-algebra-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley lists the same three pairs. Filtering the six signed divisors modulo three leaves exactly three integral values of b.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2019/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2130,
+      "elo": 1850,
+      "reason": "2130 to 1850. One cubic power-sum identity reduces the problem to the short divisor check of the 2017 AMC 10A #16 (1600) anchor. Recognizing that identity adds a step below the 2000 hidden-identity anchor."
+    }
+  },
+  "2019-bmt-algebra-8": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 67 and exhibits the minimizing tuple. The coprime numerator and denominator give separate divisibility conditions for every representation. The finite numerator check and denominator valuations prove the claimed minimum including unreduced fractions.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2019/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3150,
+      "elo": 2700,
+      "reason": "3150 to 2700. The fourth-root filter and polar computation are linked steps like the 2400 AIME deduction anchor. Proving that the displayed representation minimizes the sum adds independent divisibility bounds, approaching the 2800 AIME I #14 end-proof anchor."
+    }
+  },
+  "2015-pumac-division-a-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton papers give 11. Division B spells out the definition of the orthocenter. Their hypotheses and requested area agree. The altitude condition fixes the product of two tangents; the arithmetic progression fixes their ratio.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2015_GeometryASol.pdf",
+      "https://pumac.princeton.edu/s/PUMaC2015_GeometryBSol.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2250,
+      "reason": "2100 to 2250. Combining the orthocenter product, tangent contact lengths and the ordered progression requires more geometric translation than 2018 AMC 10B #17 (2000), but each deduction is direct once the tangents are named, below the 2400 AIME I #9 anchor."
+    }
+  },
+  "2015-pumac-division-a-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Princeton identifies the ABC circumcircle via the converse of Pascal and quadrilateral Miquel lemmas. The coordinate derivation proves the same locus directly and recovers the variable line in reverse. Both routes give 1291 for the enclosed area coefficient.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2015_GeometryASol.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2790,
+      "elo": 2750,
+      "reason": "2790 to 2750. Identifying a moving intersection with a fixed circumcircle needs either two specialized projective deductions or a representation that eliminates both intercepts, followed by a converse. This fits the 2800 AIME I #14 end-proof anchor much more closely than 2400."
+    }
+  },
+  "2022-smt-algebra-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 25/23. The difference formula telescopes with endpoints 1 and 24. The angles are positive and acute, which fixes the inverse-function branch. No General-paper duplicate was found.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2022/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 1850,
+      "reason": "2300 to 1850. Recognizing one inverse-tangent difference is akin to the hidden identity at 2018 AMC 10B #16 (2000). After that recognition only two endpoints and one reciprocal remain."
+    }
+  },
+  "2022-smt-algebra-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford cycles triples in the graph of the function. Cycling the ordered input pairs gives exactly the same partition and excludes every function. No General-paper duplicate was found.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2022/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2050,
+      "reason": "2400 to 2050. The input-pair permutation is the hidden representation. Its fixed-point obstruction and the residue of the domain size are immediate thereafter, close to the 2018 AMC 10B #16 (2000) identity anchor."
+    }
   }
 }

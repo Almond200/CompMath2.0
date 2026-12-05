@@ -1,5 +1,265 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2022-smt-algebra-7": {
+    "practiceCard": "permutation-cycle-structure",
+    "insight": "Give the output on one ordered pair a name and follow what the identity forces on the next two ordered pairs.",
+    "check": "The diagonal rule excludes one-cycles. The whole domain has one member left over modulo three.",
+    "diagnostic": {
+      "question": "Which step in ruling out these functions needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Recognizing the cycle",
+          "task": "Set c=f(a,b). Apply the identity twice to compute f(b,c) and f(c,a).",
+          "card": "permutation-cycle-structure"
+        },
+        "starting": {
+          "label": "Choosing which objects to count",
+          "task": "Count ordered inputs in M times M. Each has exactly one output, so triples in the graph give the same count."
+        },
+        "recognition": {
+          "label": "Defining the permutation",
+          "task": "Map an ordered input to its second component paired with its output. Compute its third iterate."
+        },
+        "carelessness": {
+          "label": "Ruling out a shorter orbit",
+          "task": "A cycle length must divide three. Write down all equalities a fixed ordered pair would force."
+        },
+        "timing": {
+          "label": "Avoiding function enumeration",
+          "task": "Compute the size of the ordered domain modulo three before attempting to construct any tables."
+        },
+        "connect": {
+          "label": "Using the diagonal restriction",
+          "task": "Trace what happens when a pair has equal coordinates but its output is a different element."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check whether your counting argument partitions every ordered pair exactly once, including diagonal pairs."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-smt-algebra-6": {
+    "practiceCard": "arctan-telescoping",
+    "insight": "Sum the consecutive even integers first. The product of consecutive integers then appears in the denominator of the tangent difference formula.",
+    "check": "The last upper index is 24. The final function is cotangent, so invert the tangent of the surviving angle.",
+    "diagnostic": {
+      "question": "Which step in telescoping the inverse cotangents needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Recognizing the inverse-tangent difference",
+          "task": "Compute the tangent of arctan(n+1) minus arctan(n) and compare its denominator with the inner sum.",
+          "card": "arctan-telescoping"
+        },
+        "starting": {
+          "label": "Simplifying the inner sum",
+          "task": "Factor out two and use the sum of the first n integers before applying any angle identities."
+        },
+        "recognition": {
+          "label": "Justifying the branch",
+          "task": "Bound the difference of the two positive arctangents between zero and a right angle."
+        },
+        "carelessness": {
+          "label": "Keeping the correct endpoints",
+          "task": "Write out the first two summands and the last summand and identify exactly which two angles survive."
+        },
+        "timing": {
+          "label": "Avoiding individual angle evaluations",
+          "task": "Cancel consecutive inverse tangents symbolically before using the difference formula at the endpoints."
+        },
+        "connect": {
+          "label": "Converting the result to cotangent",
+          "task": "Take the tangent of the remaining angle and invert its value once.",
+          "card": "angle-addition"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Verify the formula for a single summand at n=1 and check the upper endpoint of the full sum."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-pumac-division-a-geometry-7": {
+    "practiceCard": "circle-equation",
+    "insight": "Take the common intersection D as origin. For any circle through D, the squared norm equals a real linear form, so the two intercepts can be eliminated.",
+    "check": "Test the final circle at A, B and C. Reverse the intercept substitution at an ordinary point before using the circumradius.",
+    "diagnostic": {
+      "question": "Which step in determining the moving intersection needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Writing circles through the origin",
+          "task": "Write a circle through D as squared norm equal to a linear form. Determine that form by evaluating it at B and Q.",
+          "card": "circle-equation"
+        },
+        "starting": {
+          "label": "Encoding the two similar triangles",
+          "task": "Set D=0, B=1 and C=z. Use the order of vertices and the position of D to express A in z.",
+          "card": "complex-bash"
+        },
+        "recognition": {
+          "label": "Using the isosceles condition",
+          "task": "Factor 1−z² in the equality of distances AB and AC. Deduce an equation for z plus its conjugate."
+        },
+        "carelessness": {
+          "label": "Distinguishing oblique coordinates",
+          "task": "Expand the squared length of x+yz. Keep the cross term involving z plus its conjugate."
+        },
+        "timing": {
+          "label": "Eliminating both moving intercepts",
+          "task": "Solve one circle equation for p and the other for q, then use the intercept form of the line at A."
+        },
+        "connect": {
+          "label": "Establishing the full locus",
+          "task": "Starting from an ordinary point on the resulting circle, recover P and Q and check that their line passes through A."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Once the circumcircle is identified, restore the original side lengths and compute its squared radius from the base and altitude.",
+          "card": "circumradius-area"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-pumac-division-a-geometry-6": {
+    "practiceCard": "orthocenter-properties",
+    "insight": "The equality on the altitude fixes the product tan B tan C. Express the tangent triangle’s sides through three individual contact lengths before using the progression.",
+    "check": "The desired area belongs to the inscribed triangle with circumradius one. Convert the three tangents back to sines.",
+    "diagnostic": {
+      "question": "Which connection between the two triangles needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Using the midpoint on the altitude",
+          "task": "Place the foot at the origin. Take the dot product of BH and AC to determine the signed product of the base coordinates.",
+          "card": "orthocenter-properties"
+        },
+        "starting": {
+          "label": "Finding the contact lengths",
+          "task": "Draw the two radii to a pair of contacts and bisect their central angle. Express the tangent segment using the inscribed angle.",
+          "card": "incircle-tangent-lengths"
+        },
+        "recognition": {
+          "label": "Transferring the progression",
+          "task": "Write each side of the tangent triangle as the total of all three contact lengths minus one length. Find the middle term."
+        },
+        "carelessness": {
+          "label": "Ordering the three tangents",
+          "task": "Use their positive product and the angle addition formula to decide which tangent must be the largest."
+        },
+        "timing": {
+          "label": "Solving the two conditions",
+          "task": "Combine the progression with tan A=tan B+tan C before substituting the known product."
+        },
+        "connect": {
+          "label": "Returning to the inscribed area",
+          "task": "Use a=2R sin A and the other two sine-law identities to express the area in the three sines.",
+          "card": "trig-area-circumradius"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your three angles give both the midpoint condition and three tangent-triangle sides in arithmetic progression."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmt-algebra-8": {
+    "practiceCard": "roots-of-unity-filter",
+    "insight": "Attach a variable to the number of heads and average over the fourth roots of unity. After computing the probability, reduce the correction term before considering alternative representations.",
+    "check": "An explicit tuple gives an upper bound. Prove lower bounds on the two partial sums that still hold if the fraction has been scaled.",
+    "diagnostic": {
+      "question": "Which step in filtering or minimizing the coin probability needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Filtering exponents modulo four",
+          "task": "Average 1, iᵏ, (−1)ᵏ and (−i)ᵏ for each residue of k modulo four.",
+          "card": "roots-of-unity-filter"
+        },
+        "starting": {
+          "label": "Building the generating polynomial",
+          "task": "Mark each head with t and each tail with 1. Write the polynomial for 100 independent flips.",
+          "card": "binomial-probability"
+        },
+        "recognition": {
+          "label": "Evaluating the conjugate pair",
+          "task": "Find the modulus and argument of q+ip, then take the real part of its hundredth power.",
+          "card": "de-moivre"
+        },
+        "carelessness": {
+          "label": "Reducing the high-angle cosine",
+          "task": "Reduce 100 times 75 degrees modulo 360 before substituting its cosine."
+        },
+        "timing": {
+          "label": "Bounding the numerator search",
+          "task": "Assume a+b is at most 28. Filter the resulting pairs by size, then by powers modulo 25 and 125."
+        },
+        "connect": {
+          "label": "Handling unreduced fractions",
+          "task": "Prove the reduced denominator divides c times d to the e. Under a sum budget of 37, count how many factors of three d can supply."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your two lower bounds sum to 67 and give one tuple that attains both simultaneously."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmt-algebra-7": {
+    "practiceCard": "newtons-sums",
+    "insight": "Write the cubic power sum in the three elementary symmetric sums. The fractional constant disappears when multiplied by three.",
+    "check": "Include both signs of each divisor of four, then test which sign gives integral b.",
+    "diagnostic": {
+      "question": "Where did you lose a possible coefficient pair?",
+      "choices": {
+        "concept": {
+          "label": "Converting cubes to coefficients",
+          "task": "Write the identity for the sum of three cubes in terms of the root sum, pair sum and product.",
+          "card": "newtons-sums"
+        },
+        "starting": {
+          "label": "Assigning the signs in Vieta",
+          "task": "Read the three symmetric sums from the monic cubic. Check the sign of the product against the positive constant term."
+        },
+        "recognition": {
+          "label": "Seeing the divisor restriction",
+          "task": "Rearrange the zero cube sum so that one side is four and the other visibly has a factor a.",
+          "card": "factor-pair-counting"
+        },
+        "carelessness": {
+          "label": "Including negative values of a",
+          "task": "List all six signed divisors of four. Circle the three congruent to two modulo three."
+        },
+        "timing": {
+          "label": "Filtering before substitution",
+          "task": "Reduce the cubic equation modulo three and use the fact that the cube of any residue equals that residue."
+        },
+        "connect": {
+          "label": "Checking sufficiency",
+          "task": "Calculate b for each surviving a and substitute it into the cubic power sum."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare your coefficient pairs with the signed divisor condition and verify each one without solving the cubic."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2018-smt-geometry-5": {
     "practiceCard": "law-of-sines",
     "insight": "Express DE/EC by bisecting the small isosceles triangle. Express AB/BC using the sine law in the original triangle, keeping track of which angle is opposite each side.",
