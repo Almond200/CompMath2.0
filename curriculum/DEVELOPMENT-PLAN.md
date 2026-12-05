@@ -49,6 +49,34 @@ No mass production happens in this phase (owner, 2026-11-27).
    - After that, prioritise the foundational and intermediate areas with the largest practice pools and the weakest existing granularity (spec/coverage-audit.md): arithmetic and rates (A1.1–A1.3), polygons and circles (G1.5, G1.7), introductory probability (C1.5–C1.7).
 4. For every exercise, record its canonical slug, required concepts, teaching role, difficulty and verification status. Use unlabeled mixed problems to assess method choice. A concept is not complete just because its theorem or card exists.
 
+**Geometry II is complete (owner's approval, 2026-12-05).** It is the model volume, and AUTHORING-STANDARD §15 holds how a volume is finished.
+
+**The order after Geometry II (owner, 2026-12-05: the other Volume II books next, in Claude's judgement). Proposed, awaiting the owner's go-ahead:**
+
+1. **Algebra II** (21 core chapters, 123 sections; A2.22 is deferred; A2.8 is written).
+2. **Combinatorics & Probability II** (11 chapters, 67 sections; C2.5 is written).
+3. **Number Theory II** (11 chapters, 59 sections; N2.1 is written).
+
+Why this order:
+- **Algebra II is what the finished books lean on.** Geometry II already cites Algebra II 31 times (trigonometry A2.15–A2.17 and A2.19 for the triangle laws and polar graphs, AM–GM A2.11, complex numbers A2.20, matrices A2.21), and those links lead to chapters that do not exist yet. The written C2 and N2 chapters cite A2.1, A2.10 and A2.8.
+- **It feeds the other two Volume II books** (spec/shelf-and-levels.md, "Cross-subject prerequisite bridges"): A2.1 before C2.2, A2.10 before C2.5, A2.14 before C2.7, A2.21 before C2.10, A2.13 before N2.5. Writing it first means their bridges point at real chapters.
+- **It holds the rest of the Year 2 anchor**: 13 of the 22 Think Academy lessons (L1–L10, L20–L22), so it is the volume whose structure is best supported.
+- **Combinatorics II before Number Theory II**, because C2.2 (inclusion–exclusion) is the bridge into N2.4 (the totient); Number Theory II is the smallest volume and depends on the other two only through A2.13 and C2.2.
+
+Algebra II would be written in reading order, in internal batches of three to five chapters as for Geometry II, then finished by §15.2:
+
+| Batch | Chapters | Sections |
+|---|---|---:|
+| B7 Functions I | A2.1 Sets and Mappings, A2.2 Power and Exponential Functions, A2.3–A2.4 Logarithms I–II | 21 |
+| B8 Functions II | A2.5 Odd, Even and Periodic Functions, A2.6 Advanced Quadratic Functions, A2.7 Special Functions, A2.9 Functional Equations and Induction (A2.8, written before §13, gets its chapter pass here) | 23 |
+| B9 Sequences and inequalities | A2.10 Recursive Sequences, A2.11 AM–GM, A2.12 Cauchy–Schwarz and Optimization | 17 |
+| B10 Polynomials and rational functions | A2.13 Advanced Polynomials and Symmetric Expressions, A2.14 Rational Functions and Partial Fractions | 13 |
+| B11 Trigonometry I | A2.15 Introduction to Trigonometry, A2.16–A2.17 Trigonometric Identities I–II | 22 |
+| B12 Trigonometry II, complex numbers and matrices | A2.18 Trigonometric Graphs and Equations, A2.19 Inverse Trigonometric Functions, A2.20 Complex Numbers and Roots of Unity, A2.21 Matrices and Linear Transformations | 23 |
+| B13 Finishing Algebra II | Chapter pass, volume pass, technical review, front and back matter with the Algebra II Review, review note (§15.2) | |
+
+Each chapter goes to the volume's open PR as it is finished; nothing reaches the live Learn without a release decision.
+
 ## Phase 5: Test and migrate (roadmap Stage 5)
 
 1. Pilot with learners: first steps, misconception contrasts, independent solutions and delayed transfer (S6).

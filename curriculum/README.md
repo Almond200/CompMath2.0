@@ -8,14 +8,14 @@
 
 The aim is genuine teaching resources, not explanatory encyclopedias (spec/overview.md, spec/authoring-standards.md).
 
-## Current state (updated 2026-11-28)
+## Current state (updated 2026-12-05)
 
-- **Prototype stage concluded.** The owner approved G2.2 Power of a Point as the completed textbook prototype (2026-11-28; PRs #476 and #482 merged): its instructional structure, practice quantity, UI, mathematical presentation and editorial standards are the benchmark for production. G2.2 is frozen: it changes only for a genuine mathematical error or technical defect.
-- **Production, batch 1 (complete):** the connected circle sequence G2.3 Cyclic Quadrilaterals I, G2.4 Cyclic Quadrilaterals II, G2.5 Ptolemy's and Stewart's Theorems, G2.6 Equations of Straight Lines and Circles ([plan](batches/B1-circles.md)), written and verified (S4), merged into `main` by the owner (PRs #483, #485, #487), with the owner's review fixes on the branch (AUDITS.md, "Batch 1 review fixes").
-- **Production, batch 2 (complete, awaiting review):** one chapter per subject, A2.8 Composite and Inverse Functions, C2.5 Counting with Recurrence Relations, N2.1 Modular Inverses and the Chinese Remainder Theorem, A3.3 Advanced Polynomial Structure and Root Problems ([plan](batches/B2-four-subjects.md)); all four written and verified (S4), preview only. A2.8 is merged (PR #493); C2.5, N2.1 and A3.3 are in PR #494. The next batch waits for the owner's review.
-- **How to read the new books:** `#/preview` on a deployment of the branch or a local server (`python3 -m http.server 8765`, then `http://localhost:8765/#/preview`).
-- **Checks:** `tools/gates.sh` runs the curriculum checks (specification, shelf, figures, chapter data, verification); `tools/curriculum/check-preview.cjs` is the browser check (see `tools/curriculum/README.md`).
-- **Branch:** `claude/textbook-redesign`, restarted from `main` after each merge.
+- **Geometry II is complete and approved (owner, 2026-12-05).** All fourteen chapters are at S5, with front matter (Preface, How to Use This Book, Prerequisites with a self-check, Notation), detailed contents, and back matter (the Geometry II Review, Glossary, theorem and formula index, subject index, references and sources). It was finished in batch 6 ([plan](batches/B6-geometry-ii-review.md)). It is the model volume: [AUTHORING-STANDARD §15](AUTHORING-STANDARD.md) records what a finished volume contains and how it is finished. It stays in preview until a release decision (S7).
+- **Also written (S4):** A2.8, C2.5, N2.1 and A3.3, the pilot batch ([plan](batches/B2-four-subjects.md)), approved 2026-11-28.
+- **Next:** the other Volume II books, proposed in [DEVELOPMENT-PLAN](DEVELOPMENT-PLAN.md), Phase 4: Algebra II, then Combinatorics & Probability II, then Number Theory II. No other volume is started until the owner gives the go-ahead.
+- **How to read the new books:** `#/preview` on a deployment or a local server (`python3 -m http.server 8765`, then `http://localhost:8765/#/preview`), also reached from Learn, "All new books".
+- **Checks:** `tools/gates.sh` runs the curriculum checks (specification, shelf, figures, chapter data, front and back matter, verification); `tools/curriculum/check-preview.cjs` is the browser check (see `tools/curriculum/README.md`).
+- **Branches:** each piece of work is on a `claude/` branch restarted from `main`, merged by PR only with the owner's approval.
 
 ## Layout
 
