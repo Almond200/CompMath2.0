@@ -5855,16 +5855,16 @@
       "Keep 1300. One day's update and its fixed point decide the question, a familiar rule with one condition to track, in line with the 1200 anchor. The official one-day check needs the fixed-point argument to show larger x fails."
     ],
     "2013 SMT Algebra, Problem 3": [
-      1600,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): sum of coefficients is the value at 1, over all allowed roots."
+      1500,
+      "1600 to 1500. Writing the quadratic as (x−17)(x−r), evaluating at 1 for the coefficient sum and adding an arithmetic series is a standard representation finished directly, at the 1600 anchors; the integrality of r and the endpoints are the details to track."
     ],
     "2013 SMT Algebra, Problem 4": [
-      1500,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): substitute x and 8 - x and solve the pair."
+      1200,
+      "1500 to 1200. Substituting the pair x and 8−x gives two linear equations in f(2) and f(6). A familiar substitution with one system to solve, at the 1200 anchor."
     ],
     "2013 SMT Algebra, Problem 5": [
-      1600,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): a zero discriminant gives a quadratic in b."
+      1300,
+      "1600 to 1300. One discriminant condition gives a quadratic in b, and Vieta's formulas give the sum of squares. A familiar rule with a short follow-up, near the 1200 anchor."
     ],
     "2013 SMT Algebra, Problem 6": [
       1700,
@@ -5883,24 +5883,24 @@
       "2500 to 2050. Recognizing the alternating sum as a complete symmetric polynomial is one standard identity; the second step is choosing pairwise sums, each of which is a single radical. Two linked observations with light computation, in the upper half of the 2000 band."
     ],
     "2013 SMT Algebra, Problem 10": [
-      2900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): a quadratic Gauss sum: its square is found from the exponents."
+      2300,
+      "2900 to 2300. The exponents form the squares mod 13, and pairing ω with the complementary sum gives a quadratic from its sum and product. Recognizing that structure and computing the product are linked deductions with real work, near the 2400 anchor; the z=1 case is the trap."
     ],
     "2013 SMT Advanced, Problem 1": [
       1500,
       "1600 to 1500. Summing nine month lengths and noticing that every two-digit-month reading is already a January date finishes the count. A standard case split with a direct finish, at the 1600 anchors' level or slightly below."
     ],
     "2013 SMT Advanced, Problem 2": [
-      1700,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): bound the mean and test the primes."
+      1400,
+      "1700 to 1400. Casework on where x falls fixes the median, and the bound x<55 leaves three primes to test. A familiar rule with a branch to track, between the 1200 and 1600 anchors."
     ],
     "2013 SMT Advanced, Problem 3": [
-      1700,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): a band in a square of times."
+      1500,
+      "1700 to 1500. Two independent uniform times become a point in a square, and the condition is a diagonal band whose area is a square minus two triangles. A standard representation with a direct area count, near the 1600 anchors."
     ],
     "2013 SMT Advanced, Problem 4": [
-      1700,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): count blocks of 6!, 5!, ... down to the 2013th."
+      1400,
+      "1700 to 1400. Dividing the position by factorials digit by digit locates the permutation. A standard procedure with careful bookkeeping, between the 1200 and 1600 anchors."
     ],
     "2013 SMT Advanced, Problem 5": [
       1500,
@@ -5915,32 +5915,32 @@
       "2400 to 1550. A fair walk between two absorbing ends is the standard gambler's-ruin setting; the only care is counting 39 of the 87 steps. Comparable to the 1600 anchors' direct use of a familiar representation."
     ],
     "2013 SMT Advanced, Problem 8": [
-      2900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): a clique bound and a recolouring argument for the matching construction."
+      2500,
+      "2900 to 2500. A clique of 62 gives the bound 16, and a local-move monovariant on enemy pairs proves 16 suffices. Two linked standard arguments, a pigeonhole bound and a monovariant, a little above the 2400 anchor."
     ],
     "2013 SMT Advanced, Problem 9": [
-      2800,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): timing with candles lit from both ends; no card fits."
+      2600,
+      "2800 to 2600. The construction must be invented from the relation 5·7−2≡1 (mod 16), and minimality needs a case check of the few cheaper sets. Constructing the schedule is the core, and the lower bound is substantial, between the 2400 and 2800 anchors."
     ],
     "2013 SMT Advanced, Problem 10": [
-      3100,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): exponent conditions mod 17, 18 and b solved together."
+      2600,
+      "3100 to 2600. Translating perfect powers into congruences on exponents, then applying the Chinese remainder theorem for non-coprime moduli, reduces the problem to compatibility conditions and a count. Constructing that reduction and checking the cases is substantial, between the 2400 and 2800 anchors."
     ],
     "2013 SMT Geometry, Problem 1": [
-      1300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): D is the circumcentre, so C is a right angle."
+      1200,
+      "1300 to 1200. The three equal distances make AB a diameter, so the angle at C is right; the Pythagorean theorem finishes. A familiar rule with one recognition step, at the 1200 anchor."
     ],
     "2013 SMT Geometry, Problem 2": [
-      1300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): a diagonal of 8 and area 32 force a square."
+      1100,
+      "1300 to 1100. The diagonal gives a²+b²=64, and with ab=32 the identity (a−b)²=a²+b²−2ab forces a square. A familiar rule with one algebraic step, between the 800 and 1200 anchors."
     ],
     "2013 SMT Geometry, Problem 3": [
       1750,
       "2000 to 1750. The corner piece is a 30° sector minus two congruent triangles, and the only observation is the 30-60-90 position of the arc endpoints. Comparing with the edge pieces is one subtraction. Slightly above the 1600 anchors' standard decomposition."
     ],
     "2013 SMT Geometry, Problem 4": [
-      1800,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the section is a square of midsegments."
+      1500,
+      "1800 to 1500. Midsegments show the section is a parallelogram with sides parallel to the opposite edges BC and AD, and the perpendicularity of opposite edges makes it a square. A standard representation with one known fact, near the 1600 anchors."
     ],
     "2013 SMT Geometry, Problem 5": [
       1850,
@@ -5963,20 +5963,20 @@
       "3000 to 2450. Symmetry puts X and Y on MN; in each symmetric cross-section the incenter ratio on a bisector feeds a mass-point computation, and MN comes from two right triangles. Several linked standard deductions with substantial work, at the 2400 anchor."
     ],
     "2013 SMT Geometry, Problem 10": [
-      3100,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): a lemma by vectors: the midpoints form a square."
+      2500,
+      "3100 to 2500. Writing the square vertices with a quarter turn shows LK and LJ are half of BC and AB rotated together, so the area is a quarter of ABC's; Heron's formula finishes. Constructing that vector relationship is the core, a little above the 2400 anchor."
     ],
     "2014 SMT Algebra, Problem 1": [
       1200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): half the house in 10 hours together, the rest alone."
+      "Keep 1200. Two work-rate facts, the joint time for the first half and Alice's time for the second half, give Bob's share by subtraction. A familiar rule with one condition to track, at the 1200 anchor."
     ],
     "2014 SMT Algebra, Problem 2": [
-      1100,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the row of binomial coefficients is (9+1)^6 - 1."
+      1200,
+      "1100 to 1200. The coefficients must be recognized as a row of Pascal's triangle with the constant term missing; then the binomial theorem finishes. A familiar rule with one adjustment, at the 1200 anchor."
     ],
     "2014 SMT Algebra, Problem 3": [
-      1300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): regroup as two sums of roots."
+      1000,
+      "1300 to 1000. Regrouping the four roots into two pair sums makes Vieta's formula for the sum of the roots finish at once; the ordering of the roots plays no role. A stated rule with a short regrouping, between the 800 and 1200 anchors."
     ],
     "2014 SMT Algebra, Problem 4": [
       1700,
@@ -6011,8 +6011,8 @@
       "900 to 800. The event is a fixed pattern of four independent flips. A stated procedure with familiar arithmetic, at the 800 anchor."
     ],
     "2014 SMT Advanced, Problem 2": [
-      1300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): p^2 - 1 = (p-1)(p+1) is divisible by 8 and 3."
+      1200,
+      "1300 to 1200. The form 6k±1 of primes above 3 gives 24 at once, and p=5 shows nothing larger works. A familiar fact with one check, at the 1200 anchor."
     ],
     "2014 SMT Advanced, Problem 3": [
       1300,
@@ -6051,8 +6051,8 @@
       "1000 to 900. A diagonal splits the parallelogram into two copies of triangle ABC, whose base and height can be read from the coordinates. A stated procedure with familiar arithmetic, near the 800 anchor."
     ],
     "2014 SMT Geometry, Problem 2": [
-      1900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): BC = 5 too, then the circumradius of an isosceles triangle."
+      1600,
+      "1900 to 1600. Equal arcs give equal chords, turning the problem into the circumradius of a 5-5-7 triangle. A standard representation finished by a familiar formula, at the 1600 anchors."
     ],
     "2014 SMT Geometry, Problem 3": [
       1700,
@@ -8151,20 +8151,20 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): k = x^2 + 3/x; its range by AM-GM."
     ],
     "2013 SMT General, Problem 1": [
-      900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): the remaining fraction of the birds is 13 birds."
+      800,
+      "900 to 800. One complementary fraction turns 5 pigeons into the total. A stated procedure with familiar arithmetic, at the 800 anchor."
     ],
     "2013 SMT General, Problem 2": [
-      1000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): the scarcest ingredient limits the pizzas."
+      900,
+      "1000 to 900. Each ingredient gives one quotient, and the minimum is the answer; the toppings combine into one pool. A stated procedure near the 800 anchor, with one reading step."
     ],
     "2013 SMT General, Problem 3": [
-      900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): choose 5 of the 8 queens and jacks."
+      800,
+      "900 to 800. One binomial coefficient on the 8 queens and jacks. A stated procedure with familiar arithmetic, at the 800 anchor."
     ],
     "2013 SMT General, Problem 4": [
-      900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): the first multiple of 210 above 9000."
+      800,
+      "900 to 800. Divisibility by four primes means divisibility by their product, and one division finishes. A stated procedure, at the 800 anchor."
     ],
     "2013 SMT General, Problem 5": [
       1100,
@@ -8175,60 +8175,60 @@
       "Keep 1100. Average speed is total distance over total time, and one subtraction of times finishes. A familiar rule with one trap, averaging the speeds, between the 800 and 1200 anchors."
     ],
     "2013 SMT General, Problem 7": [
-      1300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): space diagonal against the unfolded path."
+      1200,
+      "1300 to 1200. The space diagonal is a formula, and unfolding two faces turns the ant's path into a rectangle's diagonal. A familiar trick with one figure, at the 1200 anchor."
     ],
     "2013 SMT General, Problem 8": [
-      1200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): doubling until the count passes the target."
+      1100,
+      "1200 to 1100. Doubling gives the number of pairs, and choosing a left and a non-matching right shoe gives n(n−1). A familiar rule with a short check, near the 1200 anchor."
     ],
     "2013 SMT General, Problem 9": [
       1300,
       "Keep 1300. One day's update and its fixed point decide the question, a familiar rule with one condition to track, in line with the 1200 anchor. The official one-day check needs the fixed-point argument to show larger x fails."
     ],
     "2013 SMT General, Problem 10": [
-      1700,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): the recurrence mod 7 is periodic."
+      1300,
+      "1700 to 1300. Reducing modulo 7 and computing until three consecutive terms repeat gives period 6. A familiar procedure with one justification of periodicity, between the 1200 and 1600 anchors."
     ],
     "2013 SMT General, Problem 11": [
-      1300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): lateral cone area plus a hemisphere."
+      1100,
+      "1300 to 1100. Two surface-area formulas and one slant height, with the base circle hidden. Familiar formulas with one condition to track, near the 1200 anchor."
     ],
     "2013 SMT General, Problem 12": [
-      900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): a nonnegative discriminant."
+      800,
+      "900 to 800. The discriminant condition gives the bound directly. A stated procedure, at the 800 anchor."
     ],
     "2013 SMT General, Problem 13": [
       1900,
       "2000 to 1900. The lower bound and the strategy rest on forced replies: Blue's block after two red points, then Red's block that also creates a fork. Close to the 2000 anchors, slightly simpler because each step is forced."
     ],
     "2013 SMT General, Problem 14": [
-      1600,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): distances along the line at the two speeds."
+      1200,
+      "1600 to 1200. The distance formula gives the common path length, and the delay is the difference of two travel times. Familiar rules with one condition to track, at the 1200 anchor."
     ],
     "2013 SMT General, Problem 15": [
-      1600,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): PQR is equilateral; compare with the hexagon."
+      1400,
+      "1600 to 1400. A grid of small equilateral triangles turns the ratio into a count of 9 out of 24. A familiar decomposition with a careful count, between the 1200 and 1600 anchors."
     ],
     "2013 SMT General, Problem 16": [
-      1200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): glue each pair and arrange."
+      1100,
+      "1200 to 1100. Two adjacency conditions become two blocks, and the internal orders multiply in. A familiar rule with one adjustment, near the 1200 anchor."
     ],
     "2013 SMT General, Problem 17": [
-      1500,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): the two small segments cut by the legs."
+      1200,
+      "1500 to 1200. The hypotenuse is a diameter, and each small region is a quarter-circle segment. Familiar formulas with one region count, at the 1200 anchor."
     ],
     "2013 SMT General, Problem 18": [
-      1600,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): split the ten trees to minimise the total area."
+      1400,
+      "1600 to 1400. Comparing the extra cost of each additional tree turns the optimization into picking the ten smallest increments. A standard idea with short casework, between the 1200 and 1600 anchors."
     ],
     "2013 SMT General, Problem 19": [
-      1300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): the area gives the angle, then the law of cosines."
+      1100,
+      "1300 to 1100. The sine area formula shows the given area is the maximum possible, which forces a right angle. A familiar rule with one recognition step, near the 1200 anchor."
     ],
     "2013 SMT General, Problem 20": [
-      1700,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): rings of equal score weighted by area."
+      1400,
+      "1700 to 1400. The ceiling splits the target into five rings, each with area proportional to an odd number, and the expectation is one weighted sum. A familiar representation with a careful ceiling, between the 1200 and 1600 anchors."
     ],
     "2013 SMT General, Problem 21": [
       1500,
@@ -8239,12 +8239,12 @@
       "2300 to 1800. One characterization, that every other element exceeds n, reduces the count to a short binomial sum. A single structural observation with a direct finish, just below the 2000 anchors."
     ],
     "2013 SMT General, Problem 23": [
-      1400,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): power sums from a + b and ab."
+      1200,
+      "1400 to 1200. Vieta's formulas and two squaring identities, applied in sequence. A familiar rule with a short chain, at the 1200 anchor; the negative answer for complex roots is the only surprise."
     ],
     "2013 SMT General, Problem 24": [
-      1700,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): OI^2 = R(R - 2r)."
+      1400,
+      "1700 to 1400. Euler's distance formula with the right-triangle inradius formula finishes in two lines; coordinates also work. A familiar formula pair, between the 1200 and 1600 anchors."
     ],
     "2013 SMT General, Problem 25": [
       2000,
@@ -8252,11 +8252,11 @@
     ],
     "2014 SMT General, Problem 1": [
       800,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): solve n^2 = 5n + 6."
+      "Keep 800. Translating the sentence into one quadratic and factoring it is a stated procedure with familiar arithmetic, at the 800 anchor."
     ],
     "2014 SMT General, Problem 2": [
-      1100,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): compare the two travel times; no card fits."
+      1000,
+      "1100 to 1000. Two linear costs and one strict inequality, with the minutes converted to seconds. A stated procedure with one conversion and a rounding step, between the 800 and 1200 anchors."
     ],
     "2014 SMT General, Problem 3": [
       800,
@@ -8264,55 +8264,55 @@
     ],
     "2014 SMT General, Problem 4": [
       900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): 30h - 5.5m degrees."
+      "Keep 900. The standard clock-angle positions, 6° per minute for the minute hand and 0.5° per minute for the hour hand, finish in one subtraction. A stated procedure near the 800 anchor, with the hour hand's drift as the only trap."
     ],
     "2014 SMT General, Problem 5": [
-      1700,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): only digits 1, 3, 7, 9; test the permutations."
+      1300,
+      "1700 to 1300. The last-digit rule restricts the digits to 1, 3, 7 and 9, after which the first two candidates settle the answer. A familiar rule with a short check, near the 1200 anchor."
     ],
     "2014 SMT General, Problem 6": [
-      900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): multiply by 4, then by 1/4."
+      800,
+      "900 to 800. Two percent changes become multipliers whose product is 1. A stated procedure with familiar arithmetic, at the 800 anchor."
     ],
     "2014 SMT General, Problem 7": [
       1000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): height from the area, then the leg."
+      "Keep 1000. The trapezoid area gives the height, and the symmetric overhang gives a 5-12-13 right triangle. Two familiar steps, between the 800 and 1200 anchors."
     ],
     "2014 SMT General, Problem 8": [
-      1100,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): one of each colour over all triples."
+      1000,
+      "1100 to 1000. Either sequential draws or a count of one-of-each-colour sets gives the answer in two short steps. A familiar rule, between the 800 and 1200 anchors."
     ],
     "2014 SMT General, Problem 9": [
-      900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): forms p^5 or p^2 q."
+      1000,
+      "900 to 1000. The divisor-count formula gives two shapes for 6 divisors, and the smaller minimum is 12. A familiar rule with one branch, between the 800 and 1200 anchors."
     ],
     "2014 SMT General, Problem 10": [
       900,
       "1000 to 900. A diagonal splits the parallelogram into two copies of triangle ABC, whose base and height can be read from the coordinates. A stated procedure with familiar arithmetic, near the 800 anchor."
     ],
     "2014 SMT General, Problem 11": [
-      1000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): condition on no tie."
+      900,
+      "1000 to 900. One application of the conditional-probability formula to two given probabilities. A stated procedure near the 800 anchor."
     ],
     "2014 SMT General, Problem 12": [
-      1000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): a/(1 - r) = 9."
+      900,
+      "1000 to 900. One substitution into the infinite geometric series formula. A stated procedure near the 800 anchor; the negative ratio is the only surprise."
     ],
     "2014 SMT General, Problem 13": [
-      1100,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): exactly three divisors means a prime squared."
+      1000,
+      "1100 to 1000. The divisor-count formula shows three divisors means a prime square. A familiar rule with a short list, between the 800 and 1200 anchors."
     ],
     "2014 SMT General, Problem 14": [
-      1500,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): choose digits for each strictly monotone run."
+      1300,
+      "1500 to 1300. Casework on the valley digit c, with each increasing pair counted as a 2-element subset. A familiar subset count over three short cases, near the 1200 anchor."
     ],
     "2014 SMT General, Problem 15": [
-      1800,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): base angles are exterior angles of the polygon."
+      1400,
+      "1800 to 1400. The interior angle formula and one supplementary angle give the base angles, and the triangle's angle sum gives the apex. Familiar steps with large numbers to track, between the 1200 and 1600 anchors."
     ],
     "2014 SMT General, Problem 16": [
-      1300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): leap years in a 400-year cycle."
+      1100,
+      "1300 to 1100. One full cycle of the leap-year rule and an inclusion–exclusion count of 97 leap years. A familiar rule with a branch to track, near the 1200 anchor."
     ],
     "2014 SMT General, Problem 17": [
       1300,
@@ -8323,16 +8323,16 @@
       "2000 to 1700. Once the scoop is centred on the opening, one axial cross-section with a tangent radius gives a single similar-triangle ratio. A standard axial section with familiar formulas, near the 1600 PUMaC cone anchor."
     ],
     "2014 SMT General, Problem 19": [
-      1300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): x + x' = 11(a + b) must be a square."
+      1100,
+      "1300 to 1100. Writing the number in digits gives x+x′=11(a+b), and the range of a+b leaves one case. A familiar representation with a short count, near the 1200 anchor."
     ],
     "2014 SMT General, Problem 20": [
       1700,
       "2100 to 1700. Dividing by x₁ makes x₄ a root of a monic quadratic whose coefficients have prescribed signs, and the sign rules from Vieta's formulas settle four short cases; a pairing doubles the count. A standard representation with short casework, at the 1600 anchors."
     ],
     "2014 SMT General, Problem 21": [
-      1800,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): count the face totals of the misprinted die."
+      1500,
+      "1800 to 1500. The symmetry v→5−v halves the problem, leaving a short count of the arrangements with total 10. A standard symmetry and a careful multiset count, near the 1600 anchors."
     ],
     "2014 SMT General, Problem 22": [
       1500,

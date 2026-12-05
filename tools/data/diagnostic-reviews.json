@@ -3776,6 +3776,801 @@
       "reason": "1950 to 1700. The five-window count has only one repeated string and a direct correction, comparable to the finite counting cases at the 1600 AMC seating anchor."
     }
   },
+  "2014-smt-algebra-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 40. With rates a and b houses per hour, a+b=1/20 and 10(a+b)+20a=1 give a=1/40 and b=1/40, so Bob alone takes 40 hours.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Keep 1200. Two work-rate facts, the joint time for the first half and Alice's time for the second half, give Bob's share by subtraction. A familiar rule with one condition to track, at the 1200 anchor."
+    }
+  },
+  "2014-smt-algebra-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 999999. Direct computation of the six terms gives 531441+354294+98415+14580+1215+54=999999.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1100,
+      "elo": 1200,
+      "reason": "1100 to 1200. The coefficients must be recognized as a row of Pascal's triangle with the constant term missing; then the binomial theorem finishes. A familiar rule with one adjustment, at the 1200 anchor."
+    }
+  },
+  "2014-smt-algebra-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 1. Numerically the roots are about −44.38, 45.38, −43.89 and 45.89, and (x₄−x₂)+(x₃−x₁)=1.000000.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1000,
+      "reason": "1300 to 1000. Regrouping the four roots into two pair sums makes Vieta's formula for the sum of the roots finish at once; the ordering of the roots plays no role. A stated rule with a short regrouping, between the 800 and 1200 anchors."
+    }
+  },
+  "2014-smt-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 625π/51. With central angles t and 2t, 5=2R sin(t/2) and 7=2R sin t give cos(t/2)=7/10 and R=5/(2·√51/10)=25/√51, so πR²=625π/51≈38.50.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1900,
+      "elo": 1600,
+      "reason": "1900 to 1600. Equal arcs give equal chords, turning the problem into the circumradius of a 5-5-7 triangle. A standard representation finished by a familiar formula, at the 1600 anchors."
+    }
+  },
+  "2014-smt-advanced-2": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 24. The greatest common divisor of p²−1 over all primes 5≤p<2000 is 24.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/advanced-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1200,
+      "reason": "1300 to 1200. The form 6k±1 of primes above 3 gives 24 at once, and p=5 shows nothing larger works. A familiar fact with one check, at the 1200 anchor."
+    }
+  },
+  "2014-smt-general-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 6. The roots of x²−5x−6 are 6 and −1, and 6²=36=5·6+6.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 800,
+      "elo": 800,
+      "reason": "Keep 800. Translating the sentence into one quadratic and factoring it is a stated procedure with familiar arithmetic, at the 800 anchor."
+    }
+  },
+  "2014-smt-general-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 11. At 10 floors the stairs take 200 s and the elevator 210 s; at 11 floors they take 220 s and 213 s.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1100,
+      "elo": 1000,
+      "reason": "1100 to 1000. Two linear costs and one strict inequality, with the minutes converted to seconds. A stated procedure with one conversion and a rounding step, between the 800 and 1200 anchors."
+    }
+  },
+  "2014-smt-general-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 130. The formula |30h−5.5m| with h=3, m=40 gives |90−220|=130.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 900,
+      "elo": 900,
+      "reason": "Keep 900. The standard clock-angle positions, 6° per minute for the minute hand and 0.5° per minute for the hour hand, finish in one subtraction. A stated procedure near the 800 anchor, with the hour hand's drift as the only trap."
+    }
+  },
+  "2014-smt-general-5": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 113. A search over 101 to 999 confirms that 113 is the first number all of whose digit permutations are prime: 113, 131 and 311.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1700,
+      "elo": 1300,
+      "reason": "1700 to 1300. The last-digit rule restricts the digits to 1, 3, 7 and 9, after which the first two candidates settle the answer. A familiar rule with a short check, near the 1200 anchor."
+    }
+  },
+  "2014-smt-general-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives $123,456,789. 123,456,789·4=493,827,156, and a quarter of that is 123,456,789.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 900,
+      "elo": 800,
+      "reason": "900 to 800. Two percent changes become multipliers whose product is 1. A stated procedure with familiar arithmetic, at the 800 anchor."
+    }
+  },
+  "2014-smt-general-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 13. With h=12 and overhang 5 on each side, the area is 15·12=180 and the leg is √(25+144)=13.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1000,
+      "elo": 1000,
+      "reason": "Keep 1000. The trapezoid area gives the height, and the symmetric overhang gives a 5-12-13 right triangle. Two familiar steps, between the 800 and 1200 anchors."
+    }
+  },
+  "2014-smt-general-8": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 2/5. Enumerating all 20 sets of three of the six socks, 8 contain one sock of each colour, and 8/20=2/5.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1100,
+      "elo": 1000,
+      "reason": "1100 to 1000. Either sequential draws or a count of one-of-each-colour sets gives the answer in two short steps. A familiar rule, between the 800 and 1200 anchors."
+    }
+  },
+  "2014-smt-general-9": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 12. A search shows 12 (divisors 1, 2, 3, 4, 6, 12) is the smallest positive integer with exactly six divisors.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 900,
+      "elo": 1000,
+      "reason": "900 to 1000. The divisor-count formula gives two shapes for 6 divisors, and the smaller minimum is 12. A familiar rule with one branch, between the 800 and 1200 anchors."
+    }
+  },
+  "2014-smt-general-11": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 2/3. P(win | not tie)=(1/3)/(1/3+1/6)=(1/3)/(1/2)=2/3.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1000,
+      "elo": 900,
+      "reason": "1000 to 900. One application of the conditional-probability formula to two given probabilities. A stated procedure near the 800 anchor."
+    }
+  },
+  "2014-smt-general-12": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives −1/3. With r=−1/3, the sum 12/(1+1/3)=9.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1000,
+      "elo": 900,
+      "reason": "1000 to 900. One substitution into the infinite geometric series formula. A stated procedure near the 800 anchor; the negative ratio is the only surprise."
+    }
+  },
+  "2014-smt-general-13": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 38. A search finds the numbers with exactly three divisors begin 4, 9, 25, 49, and 4+9+25=38.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1100,
+      "elo": 1000,
+      "reason": "1100 to 1000. The divisor-count formula shows three divisors means a prime square. A familiar rule with a short list, between the 800 and 1200 anchors."
+    }
+  },
+  "2014-smt-general-14": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 100. A brute-force count of all digit strings 3bcde with 3>b>c<d<e gives 100.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1500,
+      "elo": 1300,
+      "reason": "1500 to 1300. Casework on the valley digit c, with each increasing pair counted as a 2-element subset. A familiar subset count over three short cases, near the 1200 anchor."
+    }
+  },
+  "2014-smt-general-15": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 180900/1007 degrees. Exact arithmetic gives the base angle 180−180·2012/2014=180/1007 and the apex 180−360/1007=180900/1007≈179.64°.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1800,
+      "elo": 1400,
+      "reason": "1800 to 1400. The interior angle formula and one supplementary angle give the base angles, and the triangle's angle sum gives the apex. Familiar steps with large numbers to track, between the 1200 and 1600 anchors."
+    }
+  },
+  "2014-smt-general-16": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 365 97/400. Summing the days in years 1 to 400 by the rule gives 146,097, and 146,097/400=365 97/400.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1100,
+      "reason": "1300 to 1100. One full cycle of the leap-year rule and an inclusion–exclusion count of 97 leap years. A familiar rule with a branch to track, near the 1200 anchor."
+    }
+  },
+  "2014-smt-general-19": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 8. Checking all two-digit x finds exactly eight with x+x′ a perfect square, each sum being 121.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1100,
+      "reason": "1300 to 1100. Writing the number in digits gives x+x′=11(a+b), and the range of a+b leaves one case. A familiar representation with a short count, near the 1200 anchor."
+    }
+  },
+  "2014-smt-general-21": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 53/128. Enumerating all 4⁴=256 dice, 106 have total greater than 10, and 106/256=53/128.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2014/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1800,
+      "elo": 1500,
+      "reason": "1800 to 1500. The symmetry v→5−v halves the problem, leaving a short count of the arrangements with total 10. A standard symmetry and a careful multiset count, near the 1600 anchors."
+    }
+  },
+  "2013-smt-algebra-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 6 and (−1±√13)/2. Evaluating the sum at all thirteen 13th roots of unity gives exactly three values: 6, 1.3027756… and −2.3027756…, which are (−1±√13)/2.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2900,
+      "elo": 2300,
+      "reason": "2900 to 2300. The exponents form the squares mod 13, and pairing ω with the complementary sum gives a quadratic from its sum and product. Recognizing that structure and computing the product are linked deductions with real work, near the 2400 anchor; the z=1 case is the trap."
+    }
+  },
+  "2013-smt-geometry-10": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 5√1023/4≈39.98. Coordinates with A=(0,0), C=(26,0) and outward squares give [JKL]=39.9805, with LK=10 and LJ=8; a symbolic computation confirms K−L=ρ(C−B)/2 and J−L=ρ(B−A)/2 for every triangle.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3100,
+      "elo": 2500,
+      "reason": "3100 to 2500. Writing the square vertices with a quarter turn shows LK and LJ are half of BC and AB rotated together, so the area is a quarter of ABC's; Heron's formula finishes. Constructing that vector relationship is the core, a little above the 2400 anchor."
+    }
+  },
+  "2013-smt-advanced-8": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 16. The clique of 62 mutual enemies needs ⌈62/4⌉=16 groups. Simulations of the move process on random enemy graphs with 2013 cows and maximum degree 61 always stopped with every cow having at most 3 enemies in her group.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/advanced-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2900,
+      "elo": 2500,
+      "reason": "2900 to 2500. A clique of 62 gives the bound 16, and a local-move monovariant on enemy pairs proves 16 suffices. Two linked standard arguments, a pigeonhole bound and a monovariant, a little above the 2400 anchor."
+    }
+  },
+  "2013-smt-advanced-9": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 58. An exhaustive search over burning schedules (candles burned whole, lit at known moments, or burned between two known moments) finds a 1-minute measurement with 1 big and 6 small candles, and none with 3 big and 1 small, 2 big and 3 small, or 1 big and 5 small; every remaining set under 58 cents is contained in one of these or uses only small candles.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/advanced-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2800,
+      "elo": 2600,
+      "reason": "2800 to 2600. The construction must be invented from the relation 5·7−2≡1 (mod 16), and minimality needs a case check of the few cheaper sets. Constructing the schedule is the core, and the lower bound is substantial, between the 2400 and 2800 anchors."
+    }
+  },
+  "2013-smt-advanced-10": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 652. A direct check of the pairwise compatibility conditions for every b≤2013 other than 17 and 18 finds 652 valid values: 632 coprime to 2, 3 and 17, and 20 of the form 2m².",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/advanced-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3100,
+      "elo": 2600,
+      "reason": "3100 to 2600. Translating perfect powers into congruences on exponents, then applying the Chinese remainder theorem for non-coprime moduli, reduces the problem to compatibility conditions and a count. Constructing that reduction and checking the cases is substantial, between the 2400 and 2800 anchors."
+    }
+  },
+  "2013-smt-algebra-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 8960. Summing (1−17)(1−r) over the integers 0≤r≤34 gives 8960.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1600,
+      "elo": 1500,
+      "reason": "1600 to 1500. Writing the quadratic as (x−17)(x−r), evaluating at 1 for the coefficient sum and adding an arithmetic series is a standard representation finished directly, at the 1600 anchors; the integrality of r and the endpoints are the details to track."
+    }
+  },
+  "2013-smt-algebra-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 68/3. With f(2)=68/3 and f(6)=−28/3, both equations hold: 68/3−56/3=4 and −28/3+136/3=36.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1500,
+      "elo": 1200,
+      "reason": "1500 to 1200. Substituting the pair x and 8−x gives two linear equations in f(2) and f(6). A familiar substitution with one system to solve, at the 1200 anchor."
+    }
+  },
+  "2013-smt-algebra-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 168. The two values are b=2±4√5, and (2+4√5)²+(2−4√5)²=2·4+2·80=168.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1600,
+      "elo": 1300,
+      "reason": "1600 to 1300. One discriminant condition gives a quadratic in b, and Vieta's formulas give the sum of squares. A familiar rule with a short follow-up, near the 1200 anchor."
+    }
+  },
+  "2013-smt-geometry-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives √51. With A=(−5,0), B=(5,0) and C on the circle x²+y²=25 at distance 7 from A, BC=√51≈7.141.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1200,
+      "reason": "1300 to 1200. The three equal distances make AB a diameter, so the angle at C is right; the Pythagorean theorem finishes. A familiar rule with one recognition step, at the 1200 anchor."
+    }
+  },
+  "2013-smt-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 16√2. A square of side 4√2 has area 32 and diagonal 8, the diameter, and perimeter 16√2≈22.63.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1100,
+      "reason": "1300 to 1100. The diagonal gives a²+b²=64, and with ab=32 the identity (a−b)²=a²+b²−2ab forces a square. A familiar rule with one algebraic step, between the 800 and 1200 anchors."
+    }
+  },
+  "2013-smt-geometry-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 1/4. With vertices (1,1,1), (1,−1,−1), (−1,1,−1), (−1,−1,1) (edge 2√2), the four midpoints are coplanar and the section has area 2=¼·(2√2)², so a unit edge gives 1/4.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1800,
+      "elo": 1500,
+      "reason": "1800 to 1500. Midsegments show the section is a parallelogram with sides parallel to the opposite edges BC and AD, and the perpendicularity of opposite edges makes it a square. A standard representation with one known fact, near the 1600 anchors."
+    }
+  },
+  "2013-smt-advanced-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 60. A search over positive integers x below 1000 finds exactly x=15 and x=45 with a prime mean and a median divisible by 3.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/advanced-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1700,
+      "elo": 1400,
+      "reason": "1700 to 1400. Casework on where x falls fixes the median, and the bound x<55 leaves three primes to test. A familiar rule with a branch to track, between the 1200 and 1600 anchors."
+    }
+  },
+  "2013-smt-advanced-3": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 3/8. A 2000×2000 midpoint grid over the square gives 0.3754, and the exact band area 3/2 out of 4 gives 3/8.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/advanced-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1700,
+      "elo": 1500,
+      "reason": "1700 to 1500. Two independent uniform times become a point in a square, and the condition is a diagonal band whose area is a square minus two triangles. A standard representation with a direct area count, near the 1600 anchors."
+    }
+  },
+  "2013-smt-advanced-4": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 3657214. Sorting all 5040 permutations of 1234567 and taking the 2013th gives 3657214.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/advanced-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1700,
+      "elo": 1400,
+      "reason": "1700 to 1400. Dividing the position by factorials digit by digit locates the permutation. A standard procedure with careful bookkeeping, between the 1200 and 1600 anchors."
+    }
+  },
+  "2013-smt-general-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 16. With 24 birds: 16 robins, 3 penguins and 5 pigeons, which add to 24.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 900,
+      "elo": 800,
+      "reason": "900 to 800. One complementary fraction turns 5 pigeons into the total. A stated procedure with familiar arithmetic, at the 800 anchor."
+    }
+  },
+  "2013-smt-general-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 80. The four limits are 200, 80, 120 and 105, and 80 pizzas use 80, 20, 13⅓ and 26⅔ pounds.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1000,
+      "elo": 900,
+      "reason": "1000 to 900. Each ingredient gives one quotient, and the minimum is the answer; the toppings combine into one pool. A stated procedure near the 800 anchor, with one reading step."
+    }
+  },
+  "2013-smt-general-3": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 56. C(8,5)=C(8,3)=56.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 900,
+      "elo": 800,
+      "reason": "900 to 800. One binomial coefficient on the 8 queens and jacks. A stated procedure with familiar arithmetic, at the 800 anchor."
+    }
+  },
+  "2013-smt-general-4": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 9030. 9030=210·43, and the previous multiple 8820 is below 9000.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 900,
+      "elo": 800,
+      "reason": "900 to 800. Divisibility by four primes means divisibility by their product, and one division finishes. A stated procedure, at the 800 anchor."
+    }
+  },
+  "2013-smt-general-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives √5−√3≈0.504. The unfolded 1×2 rectangle has diagonal √5, and the space diagonal is √3.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1200,
+      "reason": "1300 to 1200. The space diagonal is a formula, and unfolding two faces turns the ant's path into a rectangle's diagonal. A familiar trick with one figure, at the 1200 anchor."
+    }
+  },
+  "2013-smt-general-8": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 2018. The counts n(n−1) for n=1, 2, 4, 8, 16, 32 are 0, 2, 12, 56, 240 and 992, so 32 pairs, in 2018, are the first to reach 500.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1100,
+      "reason": "1200 to 1100. Doubling gives the number of pairs, and choosing a left and a non-matching right shoe gives n(n−1). A familiar rule with a short check, near the 1200 anchor."
+    }
+  },
+  "2013-smt-general-10": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 5. Computing the recurrence modulo 7 up to n=2013 gives a₂₀₁₃≡5, with period 6 starting 1, 1, 1, 5, 2, 4.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1700,
+      "elo": 1300,
+      "reason": "1700 to 1300. Reducing modulo 7 and computing until three consecutive terms repeat gives period 6. A familiar procedure with one justification of periodicity, between the 1200 and 1600 anchors."
+    }
+  },
+  "2013-smt-general-11": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 5π. The slant height √(1+8)=3 gives lateral area 3π; the curved hemisphere has area 2π·1²=2π.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1100,
+      "reason": "1300 to 1100. Two surface-area formulas and one slant height, with the base circle hidden. Familiar formulas with one condition to track, near the 1200 anchor."
+    }
+  },
+  "2013-smt-general-12": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 25/4. At c=25/4 the quadratic is (x+5/2)², with a real double root; for larger c the discriminant is negative.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 900,
+      "elo": 800,
+      "reason": "900 to 800. The discriminant condition gives the bound directly. A stated procedure, at the 800 anchor."
+    }
+  },
+  "2013-smt-general-14": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 17√5/6≈6.336. The point (17,39) lies on y=2x+5, the distance from (0,5) is √1445=17√5, and the travel times are 17√5/2 and 17√5/3.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1600,
+      "elo": 1200,
+      "reason": "1600 to 1200. The distance formula gives the common path length, and the delay is the difference of two travel times. Familiar rules with one condition to track, at the 1200 anchor."
+    }
+  },
+  "2013-smt-general-15": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 3/8. With unit circumradius, the triangle through the midpoints of AB, CD and EF has area 9√3/16 and the hexagon 3√3/2, a ratio of 0.375.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1600,
+      "elo": 1400,
+      "reason": "1600 to 1400. A grid of small equilateral triangles turns the ratio into a count of 9 out of 24. A familiar decomposition with a careful count, between the 1200 and 1600 anchors."
+    }
+  },
+  "2013-smt-general-16": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 2880. A brute-force count of the 40,320 orderings of eight people gives 2880 with both pairs adjacent.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1100,
+      "reason": "1200 to 1100. Two adjacency conditions become two blocks, and the internal orders multiply in. A familiar rule with one adjustment, near the 1200 anchor."
+    }
+  },
+  "2013-smt-general-17": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 25π/2−25≈14.27. Each segment has area 25π/4−25/2≈7.13, smaller than the triangle (25) and the semicircle (≈39.27).",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1500,
+      "elo": 1200,
+      "reason": "1500 to 1200. The hypotenuse is a diameter, and each small region is a quarter-circle segment. Familiar formulas with one region count, at the 1200 anchor."
+    }
+  },
+  "2013-smt-general-18": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 40. A search over all splits of 10 trees into apple, apricot and plum gives the minimum 40, reached by (2,7,1) and (3,6,1).",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1600,
+      "elo": 1400,
+      "reason": "1600 to 1400. Comparing the extra cost of each additional tree turns the optimization into picking the ten smallest increments. A standard idea with short casework, between the 1200 and 1600 anchors."
+    }
+  },
+  "2013-smt-general-19": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives √13. With θ=90°, the area is ½·2·3=3 and the third side is √13≈3.606.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1100,
+      "reason": "1300 to 1100. The sine area formula shows the given area is the maximum possible, which forces a right angle. A familiar rule with one recognition step, near the 1200 anchor."
+    }
+  },
+  "2013-smt-general-20": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 11/5. Exact arithmetic gives (5+12+15+14+9)/25=55/25=11/5.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1700,
+      "elo": 1400,
+      "reason": "1700 to 1400. The ceiling splits the target into five rings, each with area proportional to an odd number, and the expectation is one weighted sum. A familiar representation with a careful ceiling, between the 1200 and 1600 anchors."
+    }
+  },
+  "2013-smt-general-23": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives −353. The roots (7±i√19)/2 give a⁴+b⁴=−353 numerically.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1400,
+      "elo": 1200,
+      "reason": "1400 to 1200. Vieta's formulas and two squaring identities, applied in sequence. A familiar rule with a short chain, at the 1200 anchor; the negative answer for complex roots is the only surprise."
+    }
+  },
+  "2013-smt-general-24": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 2−√3. With the right angle at the origin, I=(r,r) with r=(√3−1)/2 and O=(1/2,√3/2), and |OI|²=0.267949…=2−√3.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2013/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1700,
+      "elo": 1400,
+      "reason": "1700 to 1400. Euler's distance formula with the right-triangle inradius formula finishes in two lines; coordinates also work. A familiar formula pair, between the 1200 and 1600 anchors."
+    }
+  },
   "2018-bmt-discrete-math-2": {
     "subject": "combinatorics",
     "mathVerified": true,
