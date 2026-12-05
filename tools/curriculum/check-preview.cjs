@@ -21,9 +21,19 @@ const CHAPTERS = SHELF.written.map(key => {
     // AUTHORING-STANDARD §7: the only instructional labels, numbered by chapter.
     label: new RegExp(`^(?:(?:Example|Checkpoint|Practice Problem|Review Problem|Challenge Problem|Theorem|Corollary|Lemma|Definition|Figure) ${n}\\.\\d+\\.?|Recall)$`) };
 });
+// A book's front and back matter (B6 §5): its contents page, the written front pages, the volume review set
+// and the generated back pages. Their only labels are "Checkpoint k" (the self-check) and "Review Problem k".
+const MATTER = SHELF.books.filter(b => fs.existsSync(`${__dirname}/../../js/data/curriculum/${b.id}/matter.js`)).map(b => {
+  require(`../../js/data/curriculum/${b.id}/matter.js`);
+  if (fs.existsSync(`${__dirname}/../../js/data/curriculum/${b.id}/review.js`)) require(`../../js/data/curriculum/${b.id}/review.js`);
+  const M = window.MATH_CURRICULUM_MATTER[b.id], R = (window.MATH_CURRICULUM_REVIEW || {})[b.id];
+  const back = [...(R ? ["review"] : []), "glossary", "theorems", "index", "sources"];
+  return { chId: b.id + " matter", n: "", matter: true, label: /^(?:Checkpoint|Review Problem) \d+$/,
+    pages: [`#/preview/${b.id}`, ...M.front.map(p => `#/preview/${b.id}/front/${p.slug}`), ...back.map(x => `#/preview/${b.id}/back/${x}`)] };
+});
 const ONLY = process.env.CHAPTERS ? process.env.CHAPTERS.split(",") : null;   // e.g. CHAPTERS=G2.3,G2.4 to check some chapters only
 const RUN = CHAPTERS.filter(c => !ONLY || ONLY.includes(c.chId));
-const PAGES = [["#/preview", null], ...RUN.flatMap(c => c.pages.map(p => [p, c]))];
+const PAGES = [["#/preview", null], ...RUN.flatMap(c => c.pages.map(p => [p, c])), ...(ONLY ? [] : MATTER).flatMap(c => c.pages.map(p => [p, c]))];
 const fails = [];
 const fail = m => { fails.push(m); console.log("FAIL", m); };
 
@@ -47,6 +57,8 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
         katex: document.querySelectorAll(".cp-root .katex-error").length,
         raw: [...document.querySelectorAll(".cp-root .lp-body p, .cp-root .lp-body li, .cp-root h1, .cp-root figcaption, .cp-root .cp-table td")].filter(e => /\$|\{\{|\[\[|__/.test(e.textContent)).map(e => e.textContent.slice(0, 50)),
         overflow: document.documentElement.scrollWidth > window.innerWidth + 1,
+        // A link with no text is usually one link written inside another (the browser splits the two).
+        empty: [...document.querySelectorAll(".cp-root a[href]")].filter(a => !a.textContent.trim() && !a.querySelector("img, svg, .bk-cover")).map(a => a.getAttribute("href")),
         missing: [...document.querySelectorAll(".cp-root .prob-note")].filter(e => /Missing|\[[a-z]/.test(e.textContent)).length,
         hidden: [...document.querySelectorAll("[data-cp-statement]")].filter(e => e.hidden).length,
         labels: [...document.querySelectorAll(".cp-root .cp-k, .cp-root .lp-prob-n, .cp-root .cp-stmt-k, .cp-root .cp-fig-n")].map(e => e.textContent.trim()),
@@ -68,6 +80,7 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
       if (width === 375 && r.smallest < 11) fail(`${tag}: a figure label renders ${r.smallest.toFixed(1)} px tall on a phone`);
       if (chap) for (const l of r.labels) { if (l !== "Recall") { (seen[chap.chId + "|" + l] ||= new Set()).add(p); } }
       if (r.overflow) fail(`${tag}: horizontal overflow`);
+      if (r.empty.length) fail(`${tag}: links with no text (a link inside a link?) ${JSON.stringify(r.empty.slice(0, 3))}`);
       if (r.missing) fail(`${tag}: ${r.missing} missing figures or items`);
       if (r.hidden) fail(`${tag}: ${r.hidden} archive statements did not load`);
       if (r.split.length) fail(`${tag}: short inline math split over two lines: ${JSON.stringify(r.split.slice(0, 3))}`);
@@ -81,7 +94,7 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
   for (const [l, pages] of Object.entries(seen)) if (pages.size > 1) fail(`label ${l} appears on ${[...pages].join(", ")}`);
   // Each chapter's counts (AUTHORING-STANDARD §11 gives the ranges; a chapter outside them says why in its packet).
   // G2.2, the approved prototype, is held to its ranges.
-  for (const c of RUN) {
+  for (const c of RUN.filter(c => !c.matter)) {
     const count = kind => Object.keys(seen).filter(l => l.startsWith(c.chId + "|" + kind + " ")).length;
     const kinds = ["Example", "Checkpoint", "Practice Problem", "Review Problem", "Challenge Problem"];
     if (c.chId === "G2.2") { const ranges = { "Practice Problem": [15, 20], "Review Problem": [12, 18], "Challenge Problem": [5, 8] };
@@ -218,6 +231,29 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
   await go("#/preview/geometry-2/g2.2");
   const read = await pg.evaluate(() => document.querySelectorAll(".lb-chapter-page .cp-read").length);
   if (read < 1) fail("the chapter's contents shows no read marks");
+  // The volume review set: a Review Problem is answered like any problem and stored under the book's back
+  // matter; only its hardest problems have hints, and a page's links all have text.
+  if (MATTER.some(m => m.chId === "geometry-2 matter") && window.MATH_CURRICULUM_REVIEW && window.MATH_CURRICULUM_REVIEW["geometry-2"]) {
+    const R = window.MATH_CURRICULUM_REVIEW["geometry-2"];
+    await go("#/preview/geometry-2/back/review");
+    const head = await pg.evaluate(() => ({ title: document.querySelector(".learn-h").textContent, labels: [...document.querySelectorAll(".cp-root .lp-prob-n, .cp-root .cp-k")].map(e => e.textContent.trim()),
+      hints: document.querySelectorAll(".cp-root .cp-hint").length }));
+    if (head.title !== R.title) fail("the review page's title is " + head.title);
+    if (head.labels[0] !== "Review Problem 1" || head.labels.length !== R.order.length) fail("the review set's labels: " + JSON.stringify(head.labels.slice(0, 3)) + " of " + head.labels.length);
+    const nh = Object.values(R.items).reduce((n, it) => n + (it.hints ? it.hints.length : 0), 0);
+    if (head.hints !== nh) fail(`the review set shows ${head.hints} hint lines, not ${nh}`);
+    await answer("rv-ships", "4"); s = await state("rv-ships");
+    if (!/lc-wrong/.test(s.cls)) fail("a wrong Review Problem answer is accepted");
+    await answer("rv-ships", "4sqrt(5)"); s = await state("rv-ships");
+    if (!/lc-right/.test(s.cls) || s.solHidden) fail("a right Review Problem answer is not accepted: " + JSON.stringify(s));
+    await go("#/preview/geometry-2/back/review"); s = await state("rv-ships");
+    if (!/lc-right/.test(s.cls)) fail("a Review Problem's answer did not persist across reload");
+    // The contents page lists the front and back matter and links to the review set.
+    await go("#/preview/geometry-2");
+    const toc = await pg.evaluate(() => [...document.querySelectorAll(".cp-root a[href]")].map(a => a.getAttribute("href")));
+    for (const h of ["#/preview/geometry-2/front/preface", "#/preview/geometry-2/back/review", "#/preview/geometry-2/back/index"]) if (!toc.includes(h)) fail("the contents page does not link to " + h);
+    await go("#/preview/geometry-2/g2.2/2");
+  }
   console.log("interactions, persistence and isolation checked");
 
   // ---------- 3. export and import ----------

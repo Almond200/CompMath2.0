@@ -144,3 +144,60 @@
 .cp-hint-btn:hover { text-decoration: underline; }
 .cp-hint-btn:focus-visible { outline: 1px solid var(--accent); outline-offset: 1px; border-radius: 3px; }
 .cp-hint.is-open .cp-hint-btn { font-style: italic; }
+
+/* Front and back matter (B6 §5). The header bars carry the book search beside the two bars, as in
+   the live books; below 1000px wide the live rule gives them two columns, on a phone none. */
+.cp-root .cp-bars.cp-has-search { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; }
+.cp-book-link { color: inherit; text-decoration: none; }
+.cp-book-link:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+/* The contents page: the detailed view lists each section's Theorems and Examples beneath it. */
+.cp-toc-top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 14px; margin: 30px 0 4px; }
+.cp-toc-top .bk-toc-h { margin: 0; }
+.cp-toc .lb-lessons li.cp-toc-s { flex-wrap: wrap; }
+.cp-toc .cp-toc-s > a, .cp-toc .cp-toc-s > span { flex: 1 1 100%; display: flex; align-items: baseline; gap: 10px; min-width: 0; }
+.cp-toc-d { display: none; list-style: none; margin: 2px 0 6px; padding: 0 0 0 1.4em; }
+.cp-toc.is-detailed .cp-toc-d { display: block; }
+.cp-root .bk-toc .cp-toc-d li { display: grid; grid-template-columns: 7.6em minmax(0, 1fr); gap: 8px; padding: 1px 0; font-size: 13.5px; color: var(--text-dim); }
+.cp-toc-d .cp-ref { font-weight: 600; }
+.cp-toc-matter .lb-lessons { padding-left: calc(2.2em + 10px); }
+@media (max-width: 760px) { .cp-toc-d { padding-left: 1.2em; } .cp-toc-matter .lb-lessons { padding-left: 4px; } }
+/* Glossary, indexes and sources: a letter bar, letter headings, and compact rows. */
+.cp-az { margin: 4px 0 6px; line-height: 2; }
+.cp-az .cp-ref { display: inline-block; min-width: 1.4em; text-align: center; }
+.cp-root .lp-body .cp-az-h { margin: 22px 0 6px; }
+.cp-gloss { margin: 0 0 12px; }
+.cp-gloss dt { margin: 12px 0 2px; font-weight: 700; color: var(--text); }
+.cp-gloss dd { margin: 0 0 0 0; font-size: calc(15px * var(--tx)); line-height: 1.7; color: var(--text); }
+.cp-at { font-size: 13.5px; color: var(--text-dim); }
+.cp-ix { list-style: none; margin: 0 0 12px; padding: 0; }
+.cp-ix li { padding: 3px 0; font-size: calc(15px * var(--tx)); line-height: 1.6; }
+.cp-ix .cp-ix-t { color: var(--text); }
+.cp-views { display: flex; gap: 8px; margin: 4px 0 8px; }
+.cp-views .hp-btn[aria-pressed="true"] { background: var(--space-soft, var(--bg-panel)); color: var(--bk-ink); font-weight: 700; }
+.cp-src-list { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 14px; margin: 0 0 12px; }
+.cp-src-list dt { font-weight: 700; color: var(--text-dim); font-variant-numeric: tabular-nums; }
+.cp-src-list dd { margin: 0; display: flex; flex-wrap: wrap; gap: 2px 16px; font-size: 14px; }
+.cp-src-row { white-space: nowrap; }
+.cp-missing { color: #c0392b; }
+
+/* Covers (owner, 2026-12-05): the live books' cover (styles.css .bk-cover) in each subject's colours,
+   lighter for Volume I and darker for Volume III. */
+.bk-cover.cp-bk-algebra { --bk-a: #e0566a; --bk-b: #8f1f33; }
+.bk-cover.cp-bk-number-theory { --bk-a: #d6a021; --bk-b: #7a5508; }
+.bk-cover.cp-bk-combinatorics { --bk-a: #2f9e8f; --bk-b: #145249; }
+.bk-cover.cp-bk-geometry { --bk-a: #6c6fd8; --bk-b: #2f3187; }
+.bk-cover.cp-bkv1 { background: linear-gradient(155deg, color-mix(in srgb, var(--bk-a) 86%, #fff), color-mix(in srgb, var(--bk-a) 62%, var(--bk-b))); }
+.bk-cover.cp-bkv3 { background: linear-gradient(155deg, color-mix(in srgb, var(--bk-a) 45%, var(--bk-b)), color-mix(in srgb, var(--bk-b) 72%, #000)); }
+.cp-shelf-grid { margin: 8px 0 26px; }
+/* One row per subject: its three volumes side by side. */
+@media (min-width: 600px) { .cp-shelf-grid.bk-shelf-m { grid-template-columns: repeat(3, minmax(0, 200px)); } }
+.cp-root .bk-hero .bk-cover { flex: 0 0 200px; width: 200px; }
+@media (max-width: 760px) { .cp-root .bk-hero .bk-cover { width: 130px; flex-basis: auto; } }
+/* The header bars hold the small cover at their left, as the live books do. */
+.cp-root .cp-bars.cp-has-cover { grid-template-columns: 40px minmax(0, 1fr); }
+.cp-root .cp-bars.cp-has-cover.cp-has-search { grid-template-columns: 40px minmax(0, 1fr) minmax(0, 1fr); }
+@media (max-width: 1000px) {
+  .cp-root .cp-bars.cp-has-cover { grid-template-columns: minmax(0, 1fr); }
+  .cp-root .cp-bars.cp-has-cover.cp-has-search { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .cp-root .cp-bars-cover { display: none; }
+}
