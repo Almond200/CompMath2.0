@@ -758,5 +758,5 @@ __The probability.__ An octagon has $\binom82-8=20$ diagonals and $\binom{20}2=1
     }
   },
   review: { title: "Review Problems", items: ["r-ahsme61", "r-amc06", "r-ahsme94", "r-utah16", "r-ahsme99b", "r-smt13", "r-amc05", "r-lehigh99", "r-lehigh14", "r-amc02", "r-umd01", "r-pumac09", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-amc10", "ch-pumac08", "ch-amc21", "ch-hmmt22", "ch-pumac21", "ch-smt23"] }
+  challenge: { title: "Challenge Problems", items: ["ch-pumac21", "ch-pumac08", "ch-hmmt22", "ch-amc10", "ch-smt23", "ch-amc21"] }
 };

@@ -114,9 +114,9 @@ This is a seventh test for concyclic points, and the first that uses only length
 
 {{item:pp-converse-bisect}}
 
-{{item:p-hmmt01}}
+{{item:p-mmaths16}}
 
-{{item:p-mmaths16}}`
+{{item:p-hmmt01}}`
     },
     "G2.5.4": {
       body: String.raw`### Regular polygons
@@ -690,5 +690,5 @@ __When equality holds.__ Equality needs $P$ on the arc $BC$ of the circle throug
     }
   },
   review: { title: "Review Problems", items: ["r-ptolemy", "r-median", "r-lehigh12", "r-pitot", "r-isosceles", "r-converse", "r-lehigh16", "r-ahsme88", "r-amc13", "r-chmmc14", "r-ahsme80", "r-lehigh09"] },
-  challenge: { title: "Challenge Problems", items: ["ch-aime01", "ch-aime03", "ch-gmy23", "ch-amc14", "ch-aime91", "ch-fermat"] }
+  challenge: { title: "Challenge Problems", items: ["ch-gmy23", "ch-aime03", "ch-amc14", "ch-aime91", "ch-aime01", "ch-fermat"] }
 };

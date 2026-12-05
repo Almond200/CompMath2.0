@@ -171,9 +171,9 @@ A ratio along one cevian, such as $\frac{AP}{PD}$, is a Menelaus problem in disg
 
 {{item:p-columbus10}}
 
-{{item:p-ahsme75}}
+{{item:p-ahsme51}}
 
-{{item:p-ahsme51}}`
+{{item:p-ahsme75}}`
     },
     "G2.8.4": {
       body: String.raw`Ratios say where a cevian's foot is. Lengths need a metric tool, and Chapter G2.5 has it.
@@ -234,11 +234,11 @@ The same bookkeeping finds the area of the triangle cut out by three cevians. Th
 
 ### Practice
 
-{{item:p-aime88}}
+{{item:p-amc06}}
 
 {{item:p-aime92}}
 
-{{item:p-amc06}}`
+{{item:p-aime88}}`
     },
     "G2.8.6": {
       body: String.raw`This section is a second pass: it returns to the centers with coordinates and adds the excircles. Nothing earlier in the chapter depends on it.
@@ -287,9 +287,9 @@ From each of $A$, $B$, $C$ the two tangents are equal: $BX=BZ$ and $CX=CY$. So $
 
 {{item:p-bmt23}}
 
-{{item:p-hmmt16}}
+{{item:p-smt13}}
 
-{{item:p-smt13}}`
+{{item:p-hmmt16}}`
     },
     "G2.8.7": {
       body: String.raw`Choose a point inside an equilateral triangle and measure its distances to the three sides. Move the point and measure again.
@@ -931,5 +931,5 @@ __Here.__ $P=G$, so $O_G$ is the isogonal conjugate of the centroid, the symmedi
     }
   },
   review: { title: "Review Problems", items: ["r-amc00", "r-ahsme66", "r-cmimc16", "r-amc11b", "r-amc08", "r-lehigh22", "r-bmt16", "r-aime99", "r-amc05", "r-umd22", "r-pumac18", "r-chmmc22", "r-pumac14", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-aime01", "ch-aime93", "ch-aime16", "ch-aime02", "ch-pumac11", "ch-bmt19"] }
+  challenge: { title: "Challenge Problems", items: ["ch-pumac11", "ch-aime01", "ch-bmt19", "ch-aime93", "ch-aime16", "ch-aime02"] }
 };

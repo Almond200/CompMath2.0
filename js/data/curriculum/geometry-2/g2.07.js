@@ -72,9 +72,9 @@ The formula contains the shared-angle area ratio of Section G2.1.4: two triangle
 
 {{item:p-armlloc14}}
 
-{{item:p-amc12}}
-
 {{item:p-umd18}}
+
+{{item:p-amc12}}
 
 {{item:p-amc15}}`
     },
@@ -105,9 +105,9 @@ When the law of sines is the right tool, the triangle in which to apply it is th
 
 {{item:p-umd00}}
 
-{{item:p-lehigh08}}
+{{item:p-smt21}}
 
-{{item:p-smt21}}`
+{{item:p-lehigh08}}`
     },
     "G2.7.4": {
       body: String.raw`The common ratio $\frac a{\sin A}$ is the same for all three sides. A number attached to a triangle that does not depend on which side you choose should have a meaning. Try an example first.
@@ -207,9 +207,9 @@ The law of cosines handles the ambiguity automatically. Written at the given ang
 
 ### Practice
 
-{{item:p-hmmt18}}
+{{item:p-lehigh04}}
 
-{{item:p-lehigh04}}`
+{{item:p-hmmt18}}`
     },
     "G2.7.7": {
       body: String.raw`Heron's formula (G1.6.5) gives the area from the three sides. With the two laws it takes a few lines to prove, and the proof shows where its factors come from.
@@ -293,9 +293,9 @@ The subtracted term is never negative, and it is zero exactly when $\cos\frac{A+
 
 ### Practice
 
-{{item:p-aime01}}
+{{item:p-amc25b}}
 
-{{item:p-amc25b}}`
+{{item:p-aime01}}`
     },
     "G2.7.9": {
       body: String.raw`In a problem with several triangles the first decision is not which formula to use but which triangle to solve first: the one whose data are complete. A triangle with SAS or SSS data is solved by the law of cosines; one with an opposite side-angle pair is solved by the law of sines; and a quantity needed only as a ratio may come from areas or similar triangles without solving anything.
@@ -1034,5 +1034,5 @@ __The circumradius.__ For the $13$–$14$–$15$ triangle, $K=84$ and $R=\frac{1
     }
   },
   review: { title: "Review Problems", items: ["r-ahsme72", "r-umd16", "r-smt13", "r-ahsme80", "r-amc21", "r-amc04", "r-ahsme68", "r-umd13", "r-amc09", "r-amc14", "r-hmmt13", "r-smt18", "r-amc19", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-chmmc12", "ch-hmmt14", "ch-aime05", "ch-aime03", "ch-amc10", "ch-hmmt17", "ch-aime21"] }
+  challenge: { title: "Challenge Problems", items: ["ch-chmmc12", "ch-amc10", "ch-aime05", "ch-hmmt17", "ch-hmmt14", "ch-aime03", "ch-aime21"] }
 };

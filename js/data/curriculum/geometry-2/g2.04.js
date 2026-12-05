@@ -40,11 +40,11 @@ A hidden center is the least obvious of the tests, because the circle's center i
 
 ### Practice
 
-{{item:p-ahsme83}}
+{{item:p-umd12}}
 
 {{item:p-ahsme98}}
 
-{{item:p-umd12}}
+{{item:p-ahsme83}}
 
 {{item:pp-equilateral}}`
     },
@@ -547,5 +547,5 @@ __The answer.__ $100+27+7+4=138$.`
     }
   },
   review: { title: "Review Problems", items: ["r-tc", "r-strategy", "r-right", "r-perp", "r-vertex", "r-ahsme56", "r-two-tangents", "r-converse", "r-ahsme72", "r-tangent-num", "r-mbmt25", "r-parallel-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-pumac25", "ch-hmmt14", "ch-tangents", "ch-smt19", "ch-hmmt24"] }
+  challenge: { title: "Challenge Problems", items: ["ch-hmmt24", "ch-pumac25", "ch-tangents", "ch-hmmt14", "ch-smt19"] }
 };

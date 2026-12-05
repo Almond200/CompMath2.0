@@ -20,6 +20,7 @@
 
 **2026-12-05**
 
+- **Geometry II volume pass, D5 (difficulty); Stage D complete.** With the ratings after PR #515, twelve Challenge sets now rise, and 22 Practice lists that had a drop of more than 250 points were reordered. Our own unrated problems keep their places, and Review sets stay mixed on purpose. G2.2, frozen, keeps its order (its few inversions are noted for the owner). B6 §6.3.
 - **Geometry II volume pass, D4 (notation).** Vector and signed-quantity notation is consistent across the book. $[ABC]$ is now defined where G2.1 first uses it; G2.13 states how its line form $ax+by=c$ matches G2.6's $Ax+By+C=0$; a G2.1 degree computation gained its units. B6 §6.3.
 - **Geometry II volume pass, D3 (repetition).** Each fact is taught once; a later chapter may re-derive it with a new tool when that helps, naming the home (owner: enforce it only as far as it helps the book). The section formula, $H=A+B+C$, the point–line distance and dilations already met this. Two fixes: G2.13's reflection by projection now names G2.6's reflection formula, and a G2.14 check misnamed the Pythagorean theorem as the section formula. B6 §6.3.
 - **Geometry II volume pass, D2 (the arc).** Every chapter's "Where this goes next" was read against the next opening and the chapters it names; the hand-offs are continuous. Three promises were wrong and are rewritten: G2.7 (the dot product is G2.13's, not G2.6's), G2.9 (G2.12 has no axis stretches) and G2.12 (G2.13 does reflections by projection and quarter turns, not rotations by the dot product). B6 §6.3.

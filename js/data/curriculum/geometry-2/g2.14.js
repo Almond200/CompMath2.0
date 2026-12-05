@@ -62,11 +62,11 @@ Four points need not lie in one plane either. Three points that are not collinea
 
 {{item:p-meet}}
 
-{{item:p-cmimc19}}
+{{item:p-hmmt20}}
 
 {{item:p-amc21b}}
 
-{{item:p-hmmt20}}`
+{{item:p-cmimc19}}`
     },
     "G2.14.2": {
       body: String.raw`A plane through three points $A$, $B$, $C$ needs a normal: a vector $\mathbf n=(n_1,n_2,n_3)$ perpendicular to both $\mathbf u=B-A$ and $\mathbf v=C-A$. That is two equations,
@@ -190,9 +190,9 @@ Two cautions decide whether the straight segment is really the answer. Different
 
 {{item:p-amc26b}}
 
-{{item:p-ahsme95}}
-
 {{item:p-hmmt05}}
+
+{{item:p-ahsme95}}
 
 {{item:p-aime07}}`
     },
@@ -882,5 +882,5 @@ __The height.__ $h$ is the distance from $T$ to it: $\frac{|0-156+12|}{\sqrt{64+
     }
   },
   review: { title: "Review Problems", items: ["r-diag", "r-cmimc16", "r-reflect", "r-dilate", "r-umd98", "r-skew", "r-aime84", "r-amc05", "r-amc14", "r-chmmc12", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-aime02", "ch-aime86", "ch-aime06", "ch-aime16", "ch-aime26a", "ch-aime26b"] }
+  challenge: { title: "Challenge Problems", items: ["ch-aime02", "ch-aime26b", "ch-aime86", "ch-aime26a", "ch-aime06", "ch-aime16"] }
 };

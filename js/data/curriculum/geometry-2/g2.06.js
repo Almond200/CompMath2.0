@@ -101,11 +101,11 @@ A reflection keeps all distances and angles, which is why it is useful beyond co
 
 ### Practice
 
+{{item:p-pumac10}}
+
 {{item:p-ahsme92}}
 
-{{item:p-ahsme98}}
-
-{{item:p-pumac10}}`
+{{item:p-ahsme98}}`
     },
     "G2.6.4": {
       body: String.raw`A circle with center $(a,b)$ and radius $r$ is the set of points at distance $r$ from the center, so by the distance formula it is
@@ -124,9 +124,9 @@ There are two ways to find the circle through three noncollinear points. Substit
 
 ### Practice
 
-{{item:p-lehigh01}}
+{{item:p-pumac16}}
 
-{{item:p-pumac16}}`
+{{item:p-lehigh01}}`
     },
     "G2.6.5": {
       body: String.raw`Chapter G2.2 measured a point's power with lengths along a line. In coordinates it costs one substitution.
@@ -257,9 +257,9 @@ The same idea with a ratio: $\dfrac yx$ is the slope from the origin, and its ex
 
 ### Practice
 
-{{item:p-bmt19}}
-
 {{item:p-lehigh20}}
+
+{{item:p-bmt19}}
 
 {{item:p-line-dist}}`
     },
@@ -787,5 +787,5 @@ __The value.__ At $x=20$ the line has $y=-15+40s$, so $g=15-40s$. Positive $g$ n
     }
   },
   review: { title: "Review Problems", items: ["r-ahsme94", "r-amc09", "r-umd15", "r-ahsme57", "r-lehigh07", "r-amc05", "r-lehigh01b", "r-common-chord", "r-radical", "r-ahsme90", "r-lehigh10", "r-lehigh17"] },
-  challenge: { title: "Challenge Problems", items: ["ch-hmmt21", "ch-lehigh05", "ch-ahsme84", "ch-smt23", "ch-lehigh24", "ch-amc25"] }
+  challenge: { title: "Challenge Problems", items: ["ch-lehigh05", "ch-hmmt21", "ch-amc25", "ch-smt23", "ch-lehigh24", "ch-ahsme84"] }
 };

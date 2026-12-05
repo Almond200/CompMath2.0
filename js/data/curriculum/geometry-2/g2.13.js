@@ -196,11 +196,11 @@ The last Example uses the shadow for a quantity the problem names only indirectl
 
 {{item:p-chord}}
 
-{{item:p-ahsme84}}
-
 {{item:p-amc07b}}
 
-{{item:p-amc12b12}}`
+{{item:p-amc12b12}}
+
+{{item:p-ahsme84}}`
     },
     "G2.13.4": {
       body: String.raw`The dot product measures how much two vectors agree in direction. The other natural number built from two vectors measures how much they disagree: the area they span. Start with a case to do by hand.
@@ -272,9 +272,9 @@ The determinant is also a quantity that can be optimized like any other expressi
 
 {{item:p-amc13}}
 
-{{item:p-aime05}}
+{{item:p-amc20}}
 
-{{item:p-amc20}}`
+{{item:p-aime05}}`
     },
     "G2.13.5": {
       body: String.raw`With vectors, some proofs take one line, and how long a computation runs depends on where the origin is. This section is about choosing it.
@@ -933,5 +933,5 @@ So $m+n=676+5=681$.`
     }
   },
   review: { title: "Review Problems", items: ["r-smt14", "r-ahsme70", "r-utah10", "r-bmt15", "r-amc24b", "r-polar", "r-ahsme91", "r-amc18", "r-aime17", "r-amc13b", "r-ahsme92", "r-chmmc19", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-aime09b", "ch-aime15", "ch-aime86", "ch-hmmt26", "ch-smt13", "ch-aime26"] }
+  challenge: { title: "Challenge Problems", items: ["ch-aime15", "ch-hmmt26", "ch-aime86", "ch-aime09b", "ch-smt13", "ch-aime26"] }
 };

@@ -101,11 +101,11 @@ The two readings answer different questions. The focal one is for distances to t
 
 ### Practice
 
-{{item:p-amc06}}
-
 {{item:p-amc25}}
 
-{{item:p-pumac12}}`
+{{item:p-pumac12}}
+
+{{item:p-amc06}}`
     },
     "G2.9.3": {
       body: String.raw`Replace the sum by a difference: the points $P$ with $|PF_1-PF_2|=2a$, where now $2a<F_1F_2=2c$. The triangle inequality explains the condition on $a$: in triangle $PF_1F_2$, the difference of two sides is less than the third, so $|PF_1-PF_2|<2c$. A difference of $2c$ is possible only on the line $F_1F_2$ outside the segment, and a larger difference is impossible.
@@ -201,15 +201,15 @@ Tangency also finds extremes. The largest value of $ux+vy$ on an ellipse is foun
 
 ### Practice
 
-{{item:p-bmt18}}
+{{item:p-columbus15}}
+
+{{item:p-utah17}}
 
 {{item:p-amc12b}}
 
-{{item:p-amc04}}
+{{item:p-bmt18}}
 
-{{item:p-columbus15}}
-
-{{item:p-utah17}}`
+{{item:p-amc04}}`
     },
     "G2.9.6": {
       body: String.raw`This section is an extension: it explains why conics reflect light the way they do, and nothing later depends on it. The argument is a minimization, and it is worth seeing because the same reflection trick solves shortest-path problems.
@@ -741,5 +741,5 @@ The member of the family through the origin ($20\lambda+25\mu=0$) is the pair of
     }
   },
   review: { title: "Review Problems", items: ["r-ahsme69", "r-umd00", "r-ahsme66", "r-utah18", "r-amc04b", "r-ahsme58", "r-amc08", "r-aime01", "r-hmmt00", "r-umd21", "r-amc15b", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-smt13", "ch-smt25", "ch-amc05", "ch-amc14", "ch-cmimc17", "ch-hmmt25"] }
+  challenge: { title: "Challenge Problems", items: ["ch-amc05", "ch-smt13", "ch-smt25", "ch-amc14", "ch-hmmt25", "ch-cmimc17"] }
 };

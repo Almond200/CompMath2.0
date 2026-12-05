@@ -108,13 +108,13 @@ Several lines visited in a given order are handled by reflecting several times, 
 
 ### Practice
 
-{{item:p-ahsme69}}
-
-{{item:p-ahsme53}}
-
 {{item:p-smt18}}
 
-{{item:p-lehigh22}}`
+{{item:p-ahsme69}}
+
+{{item:p-lehigh22}}
+
+{{item:p-ahsme53}}`
     },
     "G2.12.4": {
       body: String.raw`Doing one transformation after another gives a new transformation. Which one? Start with two reflections. If the lines $\ell_1$ and $\ell_2$ meet at $O$ at the angle $\theta$, reflecting in $\ell_1$ and then in $\ell_2$ keeps every distance from $O$ and turns every ray from $O$ by twice the angle between the lines ({{ref:fig:two-reflections}}). The angle of $OP$ from $\ell_1$ is reversed by the first reflection and then measured again from $\ell_2$, and the two parts add to $2\theta$.
@@ -182,11 +182,11 @@ The same reasoning applies to nested similar figures. A triangle cut off by a li
 
 ### Practice
 
+{{item:p-umd24}}
+
 {{item:p-aime22}}
 
-{{item:p-smt23}}
-
-{{item:p-umd24}}`
+{{item:p-smt23}}`
     },
     "G2.12.6": {
       body: String.raw`This section is a second pass. The transformations above are ways of reasoning about a figure that is given. Constructions reason about a figure that is not yet known: which points satisfy the conditions, and how many are there? The method is to translate each condition into a locus, then intersect.
@@ -243,15 +243,15 @@ A disk rolling without slipping is the limit of such pivoting. Its center moves 
 
 ### Practice
 
-{{item:p-lehigh15}}
+{{item:p-umd98}}
 
 {{item:p-smt21}}
 
-{{item:p-aime04}}
+{{item:p-lehigh15}}
 
 {{item:p-aime08}}
 
-{{item:p-umd98}}
+{{item:p-aime04}}
 
 {{item:p-belt}}`
     }
@@ -778,5 +778,5 @@ The nearest integer is $156$.`
     }
   },
   review: { title: "Review Problems", items: ["r-rot2", "r-dil", "r-area", "r-reflect", "r-two", "r-fix", "r-lehigh08", "r-smt23g", "r-lehigh16", "r-lehigh17", "r-ahsme79", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-hmmt11", "ch-aime05", "ch-aime12", "ch-hmmt22", "ch-aime07", "ch-aime26b"] }
+  challenge: { title: "Challenge Problems", items: ["ch-hmmt22", "ch-aime26b", "ch-aime07", "ch-aime05", "ch-aime12", "ch-hmmt11"] }
 };

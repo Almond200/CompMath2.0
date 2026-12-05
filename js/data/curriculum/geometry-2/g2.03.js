@@ -95,13 +95,13 @@ In a parallelogram, opposite angles are equal; if they also add to $180^\circ$, 
 
 ### Practice
 
-{{item:p-ahsme74}}
-
-{{item:p-amc15}}
-
 {{item:p-columbus12}}
 
+{{item:p-ahsme74}}
+
 {{item:p-ahsme58}}
+
+{{item:p-amc15}}
 
 {{item:pp-bisectors}}`
     },
@@ -592,5 +592,5 @@ __The isosceles triangle.__ $DE=DC$ and $\angle CDE=\angle CDA=30^\circ$, so $\a
     }
   },
   review: { title: "Review Problems", items: ["r-twice", "r-amc07", "r-isosceles", "r-hypotenuse", "r-not-cyclic", "r-parallelogram", "r-products", "r-hmmt98", "r-trapezoid", "r-ahsme72", "r-smt22", "r-reim"] },
-  challenge: { title: "Challenge Problems", items: ["ch-hmmt13", "ch-pumac11", "ch-hmmt07", "ch-cmimc17", "ch-brahmagupta2"] }
+  challenge: { title: "Challenge Problems", items: ["ch-pumac11", "ch-cmimc17", "ch-hmmt07", "ch-hmmt13", "ch-brahmagupta2"] }
 };

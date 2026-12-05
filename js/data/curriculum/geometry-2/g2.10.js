@@ -616,5 +616,5 @@ The centroid $G$ is $\frac23$ of the way from $A$ to $D$, so the midpoint of $AD
     }
   },
   review: { title: "Review Problems", items: ["r-focus", "r-ahsme78", "r-amc18", "r-cars", "r-maxcirc", "r-sincos", "r-lehigh14", "r-amc08", "r-bmt19", "r-pumac20", "r-bmt22", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-amc07", "ch-mmaths25", "ch-lehigh17", "ch-smt19", "ch-amc21"] }
+  challenge: { title: "Challenge Problems", items: ["ch-lehigh17", "ch-mmaths25", "ch-amc21", "ch-smt19", "ch-amc07"] }
 };
