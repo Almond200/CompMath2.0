@@ -3730,5 +3730,50 @@
       "elo": 2450,
       "reason": "3270 to 2450. Choosing c in a useful residue class proves compositeness in one step. The converse then needs a family of base constructions and two genuine digit-carry exceptions, comparable to the linked deductions in 2007 AIME I #9 (2400)."
     }
+  },
+  "2021-bmt-discrete-math-9": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 5. Clearing the common factorial before reducing avoids division by zero modulo the prime. Wilson’s theorem converts every term to a signed index.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2021/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2080,
+      "elo": 1850,
+      "reason": "2080 to 1850. Once the common factorial is cleared, Wilson’s theorem gives a single repeating congruence and five immediate cancellations, slightly below the 2000 power-cycle anchor."
+    }
+  },
+  "2021-bmt-discrete-math-10": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 23/24. The extremal bound excludes a shortest odd cycle and disconnected graphs. Only two bipartitions survive, and the connectedness proof ensures their label counts have the right multiplicity.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2021/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3060,
+      "elo": 2500,
+      "reason": "3060 to 2500. Two structural deductions are required before choosing missing edges is legitimate, close to the linked 2400 AIME I #9 anchor. A single shortest-cycle inequality covers all odd cycles."
+    }
+  },
+  "2018-bmt-discrete-math-4": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 1279/2¹⁶. Working with a fixed eight-digit sample space turns the stopping event into a union with exactly one nonempty pairwise intersection.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2018/COSP18A.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1950,
+      "elo": 1700,
+      "reason": "1950 to 1700. The five-window count has only one repeated string and a direct correction, comparable to the finite counting cases at the 1600 AMC seating anchor."
+    }
   }
 }

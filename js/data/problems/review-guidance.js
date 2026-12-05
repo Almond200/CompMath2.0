@@ -1,5 +1,133 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2018-bmt-discrete-math-4": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "Generate all eight digits first. Mark the five possible starting positions and test which pairs can occur in the same string.",
+    "check": "Compare the word’s proper prefixes with its proper suffixes. The only compatible pair of windows consists of two disjoint copies.",
+    "diagnostic": {
+      "question": "Which part of the stopping probability needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Replacing the stopping rule",
+          "task": "Imagine continuing the digit generator after a hit. State the equivalent event in the first eight digits."
+        },
+        "starting": {
+          "label": "Counting possible starts",
+          "task": "List the first and last positions at which a four-digit word can start in an eight-digit string."
+        },
+        "recognition": {
+          "label": "Testing overlapping windows",
+          "task": "Compare proper prefixes of 2018 with suffixes of equal length and rule out starts one to three positions apart."
+        },
+        "carelessness": {
+          "label": "Handling the repeated event",
+          "task": "Write the unique eight-digit string counted twice and compute its probability.",
+          "card": "inclusion-exclusion"
+        },
+        "timing": {
+          "label": "Avoiding a long recurrence",
+          "task": "Use the five occurrence events and identify their nonempty intersections before counting."
+        },
+        "connect": {
+          "label": "Checking the denominator",
+          "task": "Express the one-window and two-window probabilities using the same eight-digit sample space."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare the probability of stopping at digits four through seven with the probability of first stopping at digit eight."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmt-discrete-math-10": {
+    "practiceCard": "turans-theorem",
+    "insight": "To justify counting bipartitions, first bound the edges around a shortest odd cycle. Then ask what happens if there is more than one component.",
+    "check": "Only an equal-size bipartition needs division by two. Check the number of edges to delete in each size split.",
+    "diagnostic": {
+      "question": "Which part of counting the triangle-free graphs needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Ruling out an odd cycle",
+          "task": "Take a shortest odd cycle. Show it has no chord and that an outside vertex cannot touch consecutive cycle vertices."
+        },
+        "starting": {
+          "label": "Bounding the graph outside the cycle",
+          "task": "Use Mantel’s bound on the remaining vertices and add the cycle edges and edges across the two sets.",
+          "card": "turans-theorem"
+        },
+        "recognition": {
+          "label": "Proving the partition is unique",
+          "task": "Bound edges across separate components and explain why a connected bipartite graph has just two swapped colorings."
+        },
+        "carelessness": {
+          "label": "Avoiding duplicate label counts",
+          "task": "Compare choosing four of ten vertices with choosing five of ten. Identify exactly when swapping the sides repeats a choice."
+        },
+        "timing": {
+          "label": "Counting missing edges",
+          "task": "In the complete bipartite graph for each allowed split, choose the two or three edges that must be omitted.",
+          "card": "permutations-combinations"
+        },
+        "connect": {
+          "label": "Testing all admissible side sizes",
+          "task": "Use the side-size product to rule out every split smaller than 4+6 on its smaller side."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your count includes every connected 5+5 and 4+6 graph exactly once before dividing by nine factorial."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmt-discrete-math-9": {
+    "practiceCard": "wilsons-theorem",
+    "insight": "Multiply by the common factorial before reducing modulo the prime. Compare each remaining factorial product with (p−1)!.",
+    "check": "At k=1 the term is (p−1)! and must be −1 modulo p. This fixes the alternating sign for every index.",
+    "diagnostic": {
+      "question": "Which step in reducing the factorial numerator needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Clearing the denominators",
+          "task": "Write the reciprocal binomial coefficient as a factorial fraction and multiply by p! over the integers."
+        },
+        "starting": {
+          "label": "Choosing the Wilson product",
+          "task": "Identify the exact factorial congruent to minus one modulo a prime.",
+          "card": "wilsons-theorem"
+        },
+        "recognition": {
+          "label": "Restoring the missing factors",
+          "task": "List the k−1 factors from p−k+1 through p−1 and reduce each modulo p."
+        },
+        "carelessness": {
+          "label": "Checking the sign",
+          "task": "Evaluate the reduced formula at k=1 and k=2 before applying it to all ten indices."
+        },
+        "timing": {
+          "label": "Pairing consecutive terms",
+          "task": "Group the alternating signed indices in five adjacent pairs.",
+          "card": "fx-pairing"
+        },
+        "connect": {
+          "label": "Handling modular division",
+          "task": "Explain why (k−1)! can be canceled modulo p and why the denominator p! cannot."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Verify that your method sends each term of the numerator to plus or minus its index."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2020-pumac-division-a-number-theory-5": {
     "practiceCard": "numeral-as-polynomial",
     "insight": "The divisibility must hold for every large c. Evaluate both digit polynomials modulo the value of the second polynomial at the smaller base.",
