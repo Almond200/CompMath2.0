@@ -714,7 +714,7 @@ The coordinate planes are the natural frame because three mutually perpendicular
 
 {{fig:two-spheres}}
 
-Check with the section formula: the plane is $4$ from the first center, and $\sqrt{25-16}=3$; it is $2$ from the second, and $\sqrt{13-4}=3$. The centers and a point of the circle form a triangle with sides $5$, $\sqrt{13}$ and $6$, and the circle's radius is that triangle's height to the side $6$.`
+Check by the Pythagorean theorem: the plane is $4$ from the first center, and $\sqrt{25-16}=3$; it is $2$ from the second, and $\sqrt{13-4}=3$. The centers and a point of the circle form a triangle with sides $5$, $\sqrt{13}$ and $6$, and the circle's radius is that triangle's height to the side $6$.`
     },
     "p-bmt15": {
       kind: "practice", slug: "2015-bmt-geometry-6",

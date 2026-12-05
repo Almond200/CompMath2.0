@@ -170,7 +170,7 @@ The paragraph before the theorem is its proof: the condition $\mathbf w\cdot\mat
 
 Apply the theorem to a line through $A$ with direction $\mathbf d$, and a point $P$ ({{ref:fig:foot-reflect}}). Split $\overrightarrow{AP}$ along $\mathbf d$. The part along $\mathbf d$ ends at the foot $F$ of the perpendicular, and the perpendicular part is the segment from $F$ to $P$:
 $$F=A+\frac{\overrightarrow{AP}\cdot\mathbf d}{\mathbf d\cdot\mathbf d}\,\mathbf d.$$
-The distance from $P$ to the line is $PF$, and the reflection of $P$ in the line is $P'=2F-P$, because $F$ is the midpoint of $PP'$.
+The distance from $P$ to the line is $PF$, and the reflection of $P$ in the line is $P'=2F-P$, because $F$ is the midpoint of $PP'$. This is the reflection formula of Chapter G2.6 in a form that needs no equation for the line.
 
 {{fig:foot-reflect}}
 
