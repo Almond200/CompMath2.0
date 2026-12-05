@@ -1,5 +1,264 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2025-smt-discrete-4": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Factor the divisor count to list exponent patterns. Minimize the odd product before asking whether its factors can be equal.",
+    "check": "The two odd numbers may coincide. Test equality in AM–GM against the divisor count of their product.",
+    "diagnostic": {
+      "question": "Which part of minimizing the sum of the two odd numbers needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Converting a divisor count",
+          "task": "Write fifteen as a product of integers greater than one and subtract one from each factor to recover exponents.",
+          "card": "number-of-divisors"
+        },
+        "starting": {
+          "label": "Using oddness",
+          "task": "Choose the smallest eligible primes for each exponent pattern, checking that distinct prime bases are required."
+        },
+        "recognition": {
+          "label": "Assigning the larger exponent",
+          "task": "Compare three to the fourth times five squared with five to the fourth times three squared."
+        },
+        "carelessness": {
+          "label": "Comparing the single-prime case",
+          "task": "Bound the smallest odd fourteenth power against the smallest product with two prime divisors."
+        },
+        "timing": {
+          "label": "Moving from product to sum",
+          "task": "Use AM–GM for positive factors and decide whether the smallest product admits equal factors.",
+          "card": "am-gm"
+        },
+        "connect": {
+          "label": "Testing equality",
+          "task": "Factor 45 squared and compute its divisor count directly."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Explain why a larger product cannot yield a sum below the sum of the pair (45,45)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-smt-discrete-3": {
+    "practiceCard": "casework-method",
+    "insight": "Fix the two corners first. Split on the central cell and draw only diagonals reachable from a vertex with even coordinate sum.",
+    "check": "In the detour case both routes may be present in a single drawing. Subtract that one double count.",
+    "diagnostic": {
+      "question": "Which part of counting the diagonal paths needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Identifying forced cells",
+          "task": "Look at the bottom-left and top-right vertices and mark the only diagonal that can meet each."
+        },
+        "starting": {
+          "label": "Splitting on the middle cell",
+          "task": "Draw both orientations of the central diagonal. Identify which orientation immediately joins the forced corner edges.",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Finding the two detours",
+          "task": "Starting at (1,1), follow only vertices of even coordinate sum to reach (2,2) without crossing the central cell."
+        },
+        "carelessness": {
+          "label": "Counting the free diagonals",
+          "task": "After fixing a specific three-cell detour, count how many of the nine cells still have a free choice."
+        },
+        "timing": {
+          "label": "Avoiding double counting",
+          "task": "Draw the unique configuration in which both three-cell detours work. Use it to correct the sum.",
+          "card": "inclusion-exclusion"
+        },
+        "connect": {
+          "label": "Separating paths from drawings",
+          "task": "For a fixed orientation of all nine cells, decide whether two successful paths should contribute once or twice."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Split your final count into drawings with the direct central link and drawings that require a detour."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-a-geometry-6": {
+    "practiceCard": "regular-polygon-area",
+    "insight": "Freeze the ants whenever one reaches a vertex. Their midpoint lies halfway between the circumradius and apothem, and between these events it moves along a straight line.",
+    "check": "The outer boundary of the star and the traced path have different corner counts. Compute the convex hull area once and apply each accepted convention.",
+    "diagnostic": {
+      "question": "Which part of tracking the midpoint or its convex hull needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Locating the midpoint events",
+          "task": "Join the vertex and the opposite side midpoint through the center. Subtract the apothem from the circumradius and halve the result.",
+          "card": "distance-midpoint"
+        },
+        "starting": {
+          "label": "Finding the order of the tips",
+          "task": "Follow the ants for half a side. Count how many vertex positions separate the old vertex from the new one."
+        },
+        "recognition": {
+          "label": "Showing the hull is regular",
+          "task": "Show the jump size is coprime to 2019 and that every intermediate midpoint stays on a segment between consecutive events."
+        },
+        "carelessness": {
+          "label": "Simplifying the hull radius",
+          "task": "Apply the half-angle identities to the difference between the circumradius and the apothem.",
+          "card": "double-angle"
+        },
+        "timing": {
+          "label": "Computing the hull area",
+          "task": "Divide the convex hull into central triangles using the tip radius, then compare the result to the printed form.",
+          "card": "regular-polygon-area"
+        },
+        "connect": {
+          "label": "Distinguishing the corner conventions",
+          "task": "Draw the five-point analogue. Count turns along its traced path and corners around its exterior outline separately."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your area coefficient and exponent before deciding which of the two accepted corner conventions you used."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-pumac-division-a-geometry-5": {
+    "practiceCard": "law-of-cosines",
+    "insight": "Start at the tangent intersection to find the center distance. The angle shared by the two triangles then expresses both XC and XY with one variable.",
+    "check": "The angle at A in triangle ACX is supplementary to CAB. Check the sign of its cosine before solving the cubic.",
+    "diagnostic": {
+      "question": "Which connection between the two circles needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Reading the empty sector",
+          "task": "Draw the radii normal to the two tangents. Identify which supplementary angle is AZC."
+        },
+        "starting": {
+          "label": "Computing the center separation",
+          "task": "Apply the cosine law to the triangle formed by Z and the two circle centers.",
+          "card": "law-of-cosines"
+        },
+        "recognition": {
+          "label": "Using the right angle at C",
+          "task": "Use opposite diameter rays CD and CY to show XC is perpendicular to CY. Express XC squared in terms of XY.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Reversing the radius at A",
+          "task": "Compare rays AB and AX before writing the cosine of angle CAX."
+        },
+        "timing": {
+          "label": "Eliminating an angle",
+          "task": "Use CY=1 and angle XYC to express cos(CAB) as the reciprocal of XY."
+        },
+        "connect": {
+          "label": "Factoring the resulting cubic",
+          "task": "Try the negative square root of three as a root, then use the quadratic factor to identify the positive length."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that the distance you obtain is positive and satisfies both formulas for XC squared."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmt-discrete-math-9": {
+    "practiceCard": "products-over-roots",
+    "insight": "Recognize the denominators as one minus each root of the same polynomial. Differentiate the polynomial in product form.",
+    "check": "Reduce the fourteenth power of z modulo its order eight, then match the requested minus sign when reading off b.",
+    "diagnostic": {
+      "question": "Which step in summing the fourteen reciprocals needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Identifying the polynomial",
+          "task": "Raise each rotated copy of z to the fourteenth power and show the copies are distinct.",
+          "card": "roots-of-unity"
+        },
+        "starting": {
+          "label": "Matching the reciprocals",
+          "task": "Differentiate the product over all roots and divide by the original product.",
+          "card": "products-over-roots"
+        },
+        "recognition": {
+          "label": "Choosing the evaluation point",
+          "task": "Compare the variable denominator t minus a root with the denominator in the printed sum."
+        },
+        "carelessness": {
+          "label": "Reducing the complex phase",
+          "task": "Express z as an eighth root of unity and determine its fourteenth power."
+        },
+        "timing": {
+          "label": "Avoiding fourteen evaluations",
+          "task": "Compute the derivative of the two-term polynomial before substituting t=1."
+        },
+        "connect": {
+          "label": "Reading the imaginary coefficient",
+          "task": "Rationalize the denominator and compare the result term by term with a−bi."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use the finite geometric-series identity on each reciprocal and check which powers survive the sum over rotations."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-bmt-discrete-math-8": {
+    "practiceCard": "eulers-totient",
+    "insight": "For each prime divisor of n, its predecessor divides twenty. Track which allowed prime power can contribute a factor of five to the totient.",
+    "check": "Multiplying an odd n by two preserves its totient. Include this possibility whenever it produces a distinct integer.",
+    "diagnostic": {
+      "question": "Which part of reversing the totient needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Restricting candidate primes",
+          "task": "Add one to each positive divisor of twenty and keep only prime results.",
+          "card": "eulers-totient"
+        },
+        "starting": {
+          "label": "Bounding the prime exponents",
+          "task": "Use the prime-power totient formula to bound the exponent of each allowed prime.",
+          "card": "exponent-tracking"
+        },
+        "recognition": {
+          "label": "Locating the factor five",
+          "task": "Identify the two sources of five in the product formula and explain why they cannot occur together."
+        },
+        "carelessness": {
+          "label": "Including an optional factor two",
+          "task": "In the case with a factor 25, list all coprime multipliers whose totient equals one."
+        },
+        "timing": {
+          "label": "Enumerating the remaining totient two",
+          "task": "When eleven divides n, find every possible coprime multiplier of totient two."
+        },
+        "connect": {
+          "label": "Checking the final list",
+          "task": "Compute the totient directly for each of the five candidates and add the candidates themselves."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Show why your list excludes every integer with both a prime factor 11 and a factor of 25."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2024-smt-discrete-9": {
     "practiceCard": "dirichlet-convolution",
     "insight": "Normalize by the square of n so the right side becomes a divisor convolution equal to a constant. Study powers of one prime before combining primes.",

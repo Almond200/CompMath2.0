@@ -2904,5 +2904,98 @@
       "elo": 2600,
       "reason": "2900 to 2600. The convolution square root and the prime-power generating function go beyond the 2400 linked-deduction anchor. A short valuation bound and seven coefficients finish the minimality proof before the 2800 AIME I #14 threshold."
     }
+  },
+  "2019-bmt-discrete-math-8": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley gives 218. Splitting on the origin of the factor five in the totient gives exactly five integers.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2019/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2190,
+      "elo": 1900,
+      "reason": "2190 to 1900. Restricting prime factors and finding the source of one factor of five is slightly below the 2018 PUMaC B Number Theory #2 power-cycle anchor at 2000."
+    }
+  },
+  "2019-bmt-discrete-math-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Berkeley uses the same logarithmic derivative and gives 14. The nonzero denominator at one justifies evaluation.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2019/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2290,
+      "elo": 1950,
+      "reason": "2290 to 1950. A single polynomial product identity collapses all fourteen fractions, similar to the hidden identity in 2018 AMC 10B #16 (2000)."
+    }
+  },
+  "2019-pumac-division-a-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton solutions give 16. The empty sector determines the 120-degree angle at Z. Using secant in the right triangle gives the official cubic directly without an extra cyclic-quadrilateral construction.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2019Geometry_A-SOLS.pdf",
+      "https://pumac.princeton.edu/s/2019Geometry_B-SOLS.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2100,
+      "reason": "2050 to 2100. Two angle translations and a right-triangle substitution produce one factorable cubic, just above the 2018 AMC 10B #17 geometric anchor at 2000."
+    }
+  },
+  "2019-pumac-division-a-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both Princeton divisions explicitly accept 6065 and 4046 according to the corner convention. The common hull and exponent follow from half-step midpoint positions. The algebraic-integer observation also proves that powers one through three cannot use a rational coefficient.",
+    "sources": [
+      "https://pumac.princeton.edu/s/2019Geometry_A-SOLS.pdf",
+      "https://pumac.princeton.edu/s/2019Geometry_B-SOLS.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3500,
+      "elo": 2550,
+      "reason": "3500 to 2550. The essential step is distinguishing the order of the moving midpoint from its convex hull. Half-angle simplification and the justification of minimal exponent add work beyond the 2400 AIME I #9 anchor but fall below the 2800 end-proof anchor."
+    }
+  },
+  "2025-smt-discrete-3": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford’s Discrete #3 and General #15 give the same diagram problem and answer 79. After fixing the corner cells, the six outer choices split into disjoint three-cell detours.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2025/discrete-solutions.pdf",
+      "https://www.stanfordmathtournament.org/pdfs/smt2025/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 1900,
+      "reason": "2200 to 1900. Conditioning on one central diagonal and counting two overlapping detours is a modest extension of the 1600 seating-case anchor, below the 2000 hidden-representation anchor."
+    }
+  },
+  "2025-smt-discrete-4": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford gives 90. The divisor count permits exactly two exponent patterns. The globally smallest product is a square, so equality in the AM–GM bound is attainable. The 2025 General paper has no matching problem.",
+    "sources": [
+      "https://www.stanfordmathtournament.org/pdfs/smt2025/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 1650,
+      "reason": "2000 to 1650. After the short divisor-count classification, equality is attained by an equal pair. This is close to the 2017 AMC 10A #16 divisibility anchor at 1600."
+    }
   }
 }

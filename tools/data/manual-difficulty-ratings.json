@@ -6895,12 +6895,12 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): after the first a, every letter is a."
     ],
     "2025 SMT Discrete, Problem 3": [
-      2200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): corner cells forced; count connected diagonal paths."
+      1900,
+      "2200 to 1900. Conditioning on one central diagonal and counting two overlapping detours is a modest extension of the 1600 seating-case anchor, below the 2000 hidden-representation anchor."
     ],
     "2025 SMT Discrete, Problem 4": [
-      2000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the product is p^14 or p^4 q^2; split it near the square root."
+      1650,
+      "2000 to 1650. After the short divisor-count classification, equality is attained by an equal pair. This is close to the 2017 AMC 10A #16 divisibility anchor at 1600."
     ],
     "2025 SMT Discrete, Problem 5": [
       2400,
@@ -9095,8 +9095,8 @@
       "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): each digit's distance separately."
     ],
     "2025 SMT General, Problem 15": [
-      2200,
-      "Author estimate: the same problem as 2025 SMT Discrete, Problem 3; its rating is carried over."
+      1900,
+      "2200 to 1900. Conditioning on one central diagonal and counting two overlapping detours is a modest extension of the 1600 seating-case anchor, below the 2000 hidden-representation anchor."
     ],
     "2025 SMT General, Problem 16": [
       2200,
@@ -25267,12 +25267,12 @@
       "Reviewed against the printed paper. Only three-digit numbers can change direction. Count peaks and valleys by their middle digit."
     ],
     "2019 BMT Discrete Math, Problem 8": [
-      2190,
-      "Invert a small totient value by constraining each prime minus one and its allowable exponent. Rescaled 2026-11-20 (owner review of difficulty inflation): BMT estimates matched HMMT February at every position in the paper, though BMT is the easier tournament; every BMT estimate was mapped by one increasing scale, keeping their order, to sit between HMMT November and February."
+      1900,
+      "2190 to 1900. Restricting prime factors and finding the source of one factor of five is slightly below the 2018 PUMaC B Number Theory #2 power-cycle anchor at 2000."
     ],
     "2019 BMT Discrete Math, Problem 9": [
-      2290,
-      "Reviewed against the printed paper. Recognize the rotated points as roots of X^14−z^14 and take its logarithmic derivative at 1."
+      1950,
+      "2290 to 1950. A single polynomial product identity collapses all fourteen fractions, similar to the hidden identity in 2018 AMC 10B #16 (2000)."
     ],
     "2019 BMT Discrete Math, Problem 10": [
       2350,
@@ -25463,12 +25463,12 @@
       "Keep 1950 on both papers. As in the 2000-rated 2018 AMC 10B #16 anchor, one structural observation removes the extraneous unknowns. Center the coordinates at F and notice that the difference of squared distances to B and C depends only on the horizontal coordinate, which A and X share."
     ],
     "2019 PUMaC Division A Geometry, Problem 5": [
-      2050,
-      "Identify a cyclic quadrilateral from tangent-circle angles and reduce its diameter to a positive quadratic root. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2100,
+      "2050 to 2100. Two angle translations and a right-triangle substitution produce one factorable cubic, just above the 2018 AMC 10B #17 geometric anchor at 2000."
     ],
     "2019 PUMaC Division A Geometry, Problem 6": [
-      3500,
-      "Track antipodal perimeter walkers through their midpoint star and convex hull; the ordinary-corner interpretation is accepted, while the source self-intersection count is incorrect. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2550,
+      "3500 to 2550. The essential step is distinguishing the order of the moving midpoint from its convex hull. Half-angle simplification and the justification of minimal exponent add work beyond the 2400 AIME I #9 anchor but fall below the 2800 end-proof anchor."
     ],
     "2019 PUMaC Division A Geometry, Problem 7": [
       2500,
@@ -25499,12 +25499,12 @@
       "Keep 1950 on both papers. As in the 2000-rated 2018 AMC 10B #16 anchor, one structural observation removes the extraneous unknowns. Center the coordinates at F and notice that the difference of squared distances to B and C depends only on the horizontal coordinate, which A and X share."
     ],
     "2019 PUMaC Division B Geometry, Problem 6": [
-      2050,
-      "Identify a cyclic quadrilateral from tangent-circle angles and reduce its diameter to a positive quadratic root. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2100,
+      "2050 to 2100. Two angle translations and a right-triangle substitution produce one factorable cubic, just above the 2018 AMC 10B #17 geometric anchor at 2000."
     ],
     "2019 PUMaC Division B Geometry, Problem 7": [
-      3500,
-      "Track antipodal perimeter walkers through their midpoint star and convex hull; the ordinary-corner interpretation is accepted, while the source self-intersection count is incorrect. Rescaled 2026-11-20 (owner review of difficulty inflation): PUMaC estimates sat above HMMT February at every position in the paper, though HMMT February, rated from official solve counts, is the harder tournament; every PUMaC estimate was mapped by one increasing scale, keeping their order and keeping problems shared by Divisions A and B equal, so Division A sits just below HMMT February and Division B between HMMT November and February."
+      2550,
+      "3500 to 2550. The essential step is distinguishing the order of the moving midpoint from its convex hull. Half-angle simplification and the justification of minimal exponent add work beyond the 2400 AIME I #9 anchor but fall below the 2800 end-proof anchor."
     ],
     "2019 PUMaC Division B Geometry, Problem 8": [
       2500,
