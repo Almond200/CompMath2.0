@@ -176,7 +176,7 @@ The distance from $P$ to the line is $PF$, and the reflection of $P$ in the line
 
 When the line is given by an equation $ax+by=c$, the vector $\mathbf n=(a,b)$ is perpendicular to it (Chapter G2.6), and it is quicker to project onto $\mathbf n$. For any point $X$ of the line, the distance from $P=(x_0,y_0)$ to the line is the length of the shadow of $\overrightarrow{XP}$ on $\mathbf n$:
 $$\frac{|\mathbf n\cdot(P-X)|}{|\mathbf n|}=\frac{|ax_0+by_0-c|}{\sqrt{a^2+b^2}},$$
-because $\mathbf n\cdot X=c$. This is the point–line distance formula of Chapter G2.6, now with a meaning for its numerator: $ax_0+by_0-c$ measures, in units of $|\mathbf n|$, how far $P$ is from the line along the normal, with a sign that tells the side.
+because $\mathbf n\cdot X=c$. This is the point–line distance formula of Chapter G2.6 (there the line is $Ax+By+C=0$, which is this form with $C=-c$), now with a meaning for its numerator: $ax_0+by_0-c$ measures, in units of $|\mathbf n|$, how far $P$ is from the line along the normal, with a sign that tells the side.
 
 The first Example asks a question that does not mention perpendiculars at all.
 
