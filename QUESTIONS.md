@@ -18,7 +18,7 @@ P54–P69 and TQ6–TQ19 are settled (P64–P69 approved 2026-11-11 and written 
 
 The shared Princeton summand, positive-divisor, ellipse and frog-walk cases are resolved. Their answers and the reason for each decision are recorded in the [diagnostics audit](AUDITS.md#grading-and-proof-decisions).
 
-### Geometry II supporting material and review (2026-11-29, waiting for the owner)
+### Geometry II supporting material and review (2026-11-29; decided 2026-12-05)
 
 The plan for finishing Geometry II is in [curriculum/batches/B6-geometry-ii-review.md](curriculum/batches/B6-geometry-ii-review.md). Its Section 5.5 lists five decisions:
 1. the front-matter pages (preface, how to use this book, prerequisites with a self-check, notation, detailed contents);
@@ -27,7 +27,7 @@ The plan for finishing Geometry II is in [curriculum/batches/B6-geometry-ii-revi
 4. whether to add a cumulative volume review, and in what form;
 5. whether the frozen prototype G2.2 may receive its missing Example diagram and hints.
 
-Until these are decided, the review continues with what is already approved: hints, the chapter pass, the volume pass and the technical review.
+**Decided (owner, 2026-12-05):** 1 to 3 approved as proposed (every front- and back-matter page, the interface changes and book search); 4, the review, is wanted as a separately titled set "Geometry II Review" with hints on its hardest problems only; 5, G2.2 gets its missing Example diagram and hints. The owner is taking the two problem-database wording questions above (PUMaC radical domain, BMT tricycle) to Codex.
 
 ### Answer key checked (found 2026-11-28; resolved 2026-11-28)
 

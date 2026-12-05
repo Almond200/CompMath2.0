@@ -120,6 +120,8 @@ Questions for the owner:
 
 ### 5.5 Decisions needed
 
+**Decided by the owner on 2026-12-05:** all four front-matter pages and the detailed contents (5.1), all four back-matter pages with the proposed generated/written split (5.2), and every interface change including book search (5.3) are approved as proposed. The cumulative review (5.4) is wanted, as a **separately titled set, "Geometry II Review"**, whose items are Review Problems not counted as a 15th unit, with one or two hints on its hardest problems only (§14). G2.2 (decision 5) **gets its missing Example diagram (ex-not-enough) and hints**; nothing else in it changes.
+
 1. Approve, change or drop each front-matter page (5.1).
 2. Approve, change or drop each back-matter page (5.2), and the generated-versus-written split.
 3. Approve the interface changes (5.3), including the book search.
@@ -164,9 +166,9 @@ These have no figure of their own, no figure placed next to them, and no diagram
 | Stage | Status |
 |---|---|
 | A Hints | **Done** (2026-11-29): renderer, lint (placement, count, answer leak) and browser test; first hints written for the hardest problems of G2.13 and G2.14 (9 each). The other chapters get theirs in Stage C. |
-| B Supporting material | Proposal written (Section 5); waiting for the owner |
+| B Supporting material | **Decided** (owner, 2026-12-05): everything in Section 5 approved; the review is a separately titled set with hints on its hardest problems; G2.2 gets its diagram and hints (Section 5.5) |
 | C Chapter pass | Started with the diagrams the owner pointed to: G2.9 to G2.12 gained 28 Example figures (2026-11-29), so every Example in them now has, cites or does not need one. The full checklist runs G2.1→G2.14: **G2.1 done** (2026-12-04; packet G2.1 §7). **G2.2 defect pass done** (2026-12-04; packet G2.2 §12: two cross-references linked, no mathematical defect; its diagram and hints wait on decision 5). **G2.3 done** (2026-12-04; packet G2.3 §8). **G2.4 done** (2026-12-04; packet G2.4 §8). **G2.5 done** (2026-12-04; packet G2.5 §8). **G2.6 done** (2026-12-04; packet G2.6 §8). **G2.7 done** (2026-12-04; packet G2.7 §8). **G2.8 done** (2026-12-04; packet G2.8 §10). **G2.9 done** (2026-12-04; packet G2.9 §7). **G2.10 done** (2026-12-04; packet G2.10 §7). **G2.11 done** (2026-12-04; packet G2.11 §7). **G2.12 done** (2026-12-04; packet G2.12 §8). **G2.13 done** (2026-12-05; packet G2.13 §7). **G2.14 done** (2026-12-05; packet G2.14 §7). **Stage C is complete**, except G2.2's Example diagram and hints, which wait on decision 5. |
 | D Volume pass | **Started 2026-12-05.** **D1 cross-references done** (2026-12-05): all 231 references inside the volume and the 36 distinct IDs in other volumes resolve to the right chapter or section; five claimed content their target does not have and were fixed (G2.4 now proves the tangent–secant theorem by similar triangles, as frozen G2.2.3 promises; G2.7.4 no longer credits $2R\sin\frac{180^\circ}n$ to G2.1; G2.9.7 derives the rotation of axes from the sum formulas instead of citing G2.6; G2.13's 13–14–15 check no longer says G2.8 placed the triangle; G2.14.7's radical axis is G2.6's). Forward references are pointers, not dependencies. Next: D2 arc, D3 repetition, D4 notation, D5 difficulty. |
 | E Technical review | Not started |
-| F Supporting material | Waits for B |
+| F Supporting material | Approved (B decided 2026-12-05); after D and E, since the Notation page is checked against the chapters in D |
 | G Finalize | Waits for the owner's approval of the volume |
