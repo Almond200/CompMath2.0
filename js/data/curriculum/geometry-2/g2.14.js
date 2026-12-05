@@ -561,6 +561,9 @@ The wrong answer from the straight segment, $6\sqrt5$, is among the choices: the
     },
     "p-ahsme95": {
       kind: "practice", slug: "1995-ahsme-30",
+      hints: [
+        String.raw`Put the large cube at $[0,3]^3$. As a point runs over one unit cube, over which interval does $x+y+z$ range?`
+      ],
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Put the big cube at $[0,3]^3$; the plane perpendicular to the diagonal through its midpoint is $x+y+z=\frac92$. The unit cube $[i,i+1]\times[j,j+1]\times[k,k+1]$ has $x+y+z$ ranging over $[i+j+k,\;i+j+k+3]$, so the plane passes through its interior exactly when $i+j+k<\frac92<i+j+k+3$, that is, $i+j+k\in\{2,3,4\}$. With $i,j,k\in\{0,1,2\}$ there are $6$, $7$ and $6$ such triples, so $19$ cubes, choice (D).`
     },
@@ -571,6 +574,10 @@ The wrong answer from the straight segment, $6\sqrt5$, is among the choices: the
     },
     "p-aime07": {
       kind: "practice", slug: "2007-aime-i-13",
+      hints: [
+        String.raw`Place the pyramid in coordinates and find the plane through the three midpoints. Which other edges of the pyramid does it cut?`,
+        String.raw`The section is a pentagon. Find the area of its shadow on the base, and divide by the cosine of the angle between the two planes.`
+      ],
       answer: "80", prompt: "Enter p.",
       solution: String.raw`__Coordinates.__ All edges are $4$, so the height is $2\sqrt2$: take $A=(2,-2,0)$, $B=(2,2,0)$, $C=(-2,2,0)$, $D=(-2,-2,0)$, $E=(0,0,2\sqrt2)$. The midpoints are $(1,-1,\sqrt2)$ on $AE$, $(0,2,0)$ on $BC$ and $(-2,0,0)$ on $CD$. The plane through them is $x-y-2\sqrt2\,z=-2$.
 
@@ -721,6 +728,9 @@ Check with the section formula: the plane is $4$ from the first center, and $\sq
     },
     "p-cmimc17": {
       kind: "practice", slug: "2017-cmimc-geometry-4",
+      hints: [
+        String.raw`The tangent plane is perpendicular to the radius at the point of tangency. Write its equation, then set $z=0$.`
+      ],
       answer: "40/21", prompt: "Enter z_0.",
       solution: String.raw`The tangent plane at $T=(x_0,y_0,z_0)$ is perpendicular to the radius $(x_0,\,y_0,\,z_0-1)$: it is $x_0x+y_0y+(z_0-1)(z-1)=1$, since $T$ satisfies it. Setting $z=0$ gives the line $x_0x+y_0y=z_0$, which must be $2x+y=10$. So $(x_0,y_0,z_0)=k(2,1,10)$ for some $k>0$, and $T$ is on the sphere: $4k^2+k^2+(10k-1)^2=1$, so $105k^2=20k$ and $k=\frac4{21}$. Then $z_0=\frac{40}{21}$.`
     },
@@ -734,6 +744,9 @@ Check with the section formula: the plane is $4$ from the first center, and $\sq
     },
     "r-cmimc16": {
       kind: "practice", slug: "2016-cmimc-geometry-5",
+      hints: [
+        String.raw`Write the four space diagonals in terms of the three edge vectors from one vertex, and add their squared lengths.`
+      ],
       answer: "371", prompt: "Enter x^2 + y^2 + z^2.",
       solution: String.raw`With edge vectors $\mathbf u$, $\mathbf v$, $\mathbf w$ from one vertex, the space diagonals are $\mathbf u\pm\mathbf v\pm\mathbf w$ (up to sign). Adding their squared lengths, every cross term appears twice with each sign and cancels, leaving $4\left(|\mathbf u|^2+|\mathbf v|^2+|\mathbf w|^2\right)$. So $x^2+y^2+z^2=\frac{225+289+441+529}4=371$.`
     },
@@ -778,6 +791,9 @@ Check with the section formula: the plane is $4$ from the first center, and $\sq
     },
     "r-amc14": {
       kind: "practice", slug: "2014-amc-10b-23",
+      hints: [
+        String.raw`Cut through the axis. Equal tangent lengths give the slant side in terms of the two base radii; then find the height and the sphere's radius.`
+      ],
       answer: "E", prompt: "Enter the letter of your choice.",
       solution: String.raw`As in Example {{ref:ex-amc04}}, a frustum with radii $R$ and $r$ around an inscribed sphere has height $h=2\sqrt{Rr}$ and sphere radius $\sqrt{Rr}$. The condition is $\frac{\pi h}3\left(R^2+Rr+r^2\right)=2\cdot\frac43\pi(Rr)^{3/2}$, which with $h=2\sqrt{Rr}$ becomes $R^2+Rr+r^2=4Rr$, that is, $R^2-3Rr+r^2=0$. So $\frac Rr=\frac{3+\sqrt5}2$, choice (E).`
     },

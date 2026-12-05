@@ -20,6 +20,7 @@
 
 **2026-12-05**
 
+- **G2.14 Three-Dimensional Analytic Geometry: batch 6 chapter pass (Stage C).** Packet G2.14 §7. Every route checked; `verify/g2_14.py` passes (67 values); no defect. Five hints added (2007 AIME I 13, 1995 AHSME 30, 2017 CMIMC Geometry 4, 2016 CMIMC Geometry 5, 2014 AMC 10B 23). **Stage C of batch 6 is complete**; the volume pass (Stage D) is next.
 - **G2.13 Vectors, Dot Products and Analytic Geometry: batch 6 chapter pass (Stage C).** Packet G2.13 §7. Every route checked; `verify/g2_13.py` passes (67 values); no defect. The shoelace formula now follows a Checkpoint that adds the four determinants of a fan from an interior point, and the sum-of-squares formula one that measures $PA^2+PB^2+PC^2$ at the centroid and at another point. Five hints added (2005 AIME I 10, 2020 AMC 12A 17, 2022 AMC 12B 19, 2017 AIME II 3, 2019 CHMMC 11).
 - **Main merged into the branch** after PRs #515 and #516 merged (2026-12-04); no conflict.
 
