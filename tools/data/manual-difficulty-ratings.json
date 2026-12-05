@@ -6779,8 +6779,8 @@
       "2000 to 1750. Converting a stepped product to a factorial quotient takes one representation change, followed by the standard valuation sum. It adds more arithmetic than the short finite check of 2017 AMC 10A #16 (1600)."
     ],
     "2023 SMT Discrete, Problem 4": [
-      2400,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): a random walk on the triangular lattice; states by position."
+      1850,
+      "2400 to 1850. Characterizing the stopping event reduces the entire walk to one geometric waiting time. This is shorter than the linked 2400 AIME route and close to the single recognition step at 2000."
     ],
     "2023 SMT Discrete, Problem 5": [
       2000,
@@ -6791,8 +6791,8 @@
       "2700 to 2200. As in the 2000-rated 2018 PUMaC B Number Theory #2, an exact collision condition controls which residues to count. Factoring two equal outputs gives representatives immediately, and Wilson’s theorem evaluates their product without listing any quadratic residues."
     ],
     "2023 SMT Discrete, Problem 7": [
-      2900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): f permutes residue classes; count bijections and factor the count."
+      2400,
+      "2900 to 2400. Descending to a permutation of residue classes, identifying its paired orbits and lifting it back are linked deductions comparable to 2007 AIME I #9 (2400); the valuation then follows directly."
     ],
     "2023 SMT Discrete, Problem 8": [
       2900,
@@ -25619,8 +25619,8 @@
       "Count color choices for three distinct pens; the printed wording permits reusing colors, while the official falling factorial assumes an omitted distinct-color condition. Rescaled 2026-11-20 (owner review of difficulty inflation): BMT estimates matched HMMT February at every position in the paper, though BMT is the easier tournament; every BMT estimate was mapped by one increasing scale, keeping their order, to sit between HMMT November and February."
     ],
     "2018 BMT Discrete Math, Problem 2": [
-      2010,
-      "Reviewed against the printed paper. Verify that every valid count vector is realizable by pairing slots six apart, then use bounded stars and bars."
+      1800,
+      "2010 to 1800. Stars and bars plus a disjoint upper-bound correction is near the 1600 AMC seating-case anchor. Justifying that each bounded vector is achievable requires one additional pairing observation."
     ],
     "2018 BMT Discrete Math, Problem 3": [
       1450,
@@ -25631,8 +25631,8 @@
       "1950 to 1700. The five-window count has only one repeated string and a direct correction, comparable to the finite counting cases at the 1600 AMC seating anchor."
     ],
     "2018 BMT Discrete Math, Problem 5": [
-      2340,
-      "Use the fixed edge count of every spanning tree to determine the parity of the last safe move in an edge-removal game. Rescaled 2026-11-20 (owner review of difficulty inflation): BMT estimates matched HMMT February at every position in the paper, though BMT is the easier tournament; every BMT estimate was mapped by one increasing scale, keeping their order, to sit between HMMT November and February."
+      1850,
+      "2340 to 1850. Once the spanning-tree stopping point is recognized, only parity and two short progressions remain. The invariant is a single observation, below the 2000 hidden-identity anchor."
     ],
     "2018 BMT Discrete Math, Problem 6": [
       1600,

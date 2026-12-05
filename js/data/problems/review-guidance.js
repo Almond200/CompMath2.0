@@ -1,5 +1,178 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2023-smt-discrete-7": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Compare two congruent inputs against an input whose image has residue opposite to one of their images. This exposes the induced permutation of residues.",
+    "check": "There are two independent layers of choice: the permutation of opposite residue pairs and the seventeen bijections within the classes. Take powers of two only after counting both layers.",
+    "diagnostic": {
+      "question": "Which step in counting the residue-preserving bijections needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Showing the residue map exists",
+          "task": "For two congruent inputs choose a third input whose image cancels the image of the first. Apply the biconditional to both sums.",
+          "card": "modular-basics"
+        },
+        "starting": {
+          "label": "Proving that zero is fixed",
+          "task": "Let h be the preimage residue of zero. Substitute the pair h,0 into the residue condition."
+        },
+        "recognition": {
+          "label": "Pairing the nonzero residues",
+          "task": "List the eight unordered pairs of opposite nonzero residues. Decide which assignments between pairs preserve cancellation."
+        },
+        "carelessness": {
+          "label": "Counting orientations",
+          "task": "After matching two opposite pairs, count the possible images of a designated member of the input pair.",
+          "card": "permutations-combinations"
+        },
+        "timing": {
+          "label": "Lifting back to the whole set",
+          "task": "For a fixed permutation of residues, count the bijections on one 17-element class and combine the seventeen independent choices."
+        },
+        "connect": {
+          "label": "Taking the final valuation",
+          "task": "Compute the powers of two in 8! and 17! separately, including the term from 16 in the latter.",
+          "card": "legendres-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Prove your counted maps satisfy both directions of the condition and compare your result with the factor for the within-class permutations."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-smt-discrete-4": {
+    "practiceCard": "geometric-distribution",
+    "insight": "Track the signs of successive turns. Draw two equal signs and two alternating signs, then look for a direction of strictly increasing progress.",
+    "check": "The first turn establishes the sign to compare with. The final segment that closes the triangle counts in the waiting time.",
+    "diagnostic": {
+      "question": "Which part of the turning walk needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Recognizing the stopping pattern",
+          "task": "Draw three consecutive unit segments with two clockwise turns. Check where the third segment ends."
+        },
+        "starting": {
+          "label": "Ruling out an earlier hit",
+          "task": "For alternating signs, project both possible segment directions onto their common angle bisector."
+        },
+        "recognition": {
+          "label": "Finding the chance to continue",
+          "task": "Given a safe path and the preceding sign, determine how many of the two next turns keep the path safe."
+        },
+        "carelessness": {
+          "label": "Counting the initial segments",
+          "task": "Identify how many segments have already been drawn when there is first a sign with which to compare a new turn."
+        },
+        "timing": {
+          "label": "Using the geometric waiting time",
+          "task": "Count draws up to and including the first turn that matches its predecessor.",
+          "card": "geometric-distribution"
+        },
+        "connect": {
+          "label": "Checking by a recurrence",
+          "task": "Let E be the additional number of segments after the initial two. Condition on whether the next turn repeats.",
+          "card": "expected-value"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check both that repeated signs force a hit and that an arbitrarily long alternating sequence cannot produce one."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-bmt-discrete-math-5": {
+    "practiceCard": "tree-basics",
+    "insight": "Count how many edges a connected graph can lose before it has to be a tree. Check whether any safe move is available at that point.",
+    "check": "The player who starts a turn on the tree loses. Test n=2 and n=3 to orient the parity condition correctly.",
+    "diagnostic": {
+      "question": "Which step in the edge-removal game needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding a safe deletion",
+          "task": "Show that removing an edge on a cycle leaves its endpoints connected by the rest of the cycle.",
+          "card": "tree-basics"
+        },
+        "starting": {
+          "label": "Identifying the losing position",
+          "task": "Prove that every edge of a connected acyclic graph is a bridge."
+        },
+        "recognition": {
+          "label": "Counting the safe moves",
+          "task": "Subtract the number of tree edges from the edge count of the starting complete graph."
+        },
+        "carelessness": {
+          "label": "Orienting the winning parity",
+          "task": "Play the cases n=2 and n=3, keeping track of who faces the first unavoidable disconnection."
+        },
+        "timing": {
+          "label": "Reducing modulo four",
+          "task": "Test the four possible residues in (n−1)(n−2)/2, doing the division before reducing modulo two.",
+          "card": "modular-basics"
+        },
+        "connect": {
+          "label": "Summing eligible sizes",
+          "task": "Write the two progressions and check that n=100 is included."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Explain why choosing different safe edges can change the resulting tree but cannot change the number of safe turns."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-bmt-discrete-math-2": {
+    "practiceCard": "stars-and-bars",
+    "insight": "Count the ordered list of five subject totals. Then check that it can be divided among six students so no student receives a subject twice.",
+    "check": "For a subject with at least seven students, subtract seven before applying stars and bars. Account for all five possible choices of that subject.",
+    "diagnostic": {
+      "question": "Which step in counting subject distributions needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Deciding what is being counted",
+          "task": "Write a five-entry vector of subject totals. Explain why permuting the students preserves this vector."
+        },
+        "starting": {
+          "label": "Counting without the upper bound",
+          "task": "Distribute twelve identical enrollments among five labeled subjects before limiting each total.",
+          "card": "stars-and-bars"
+        },
+        "recognition": {
+          "label": "Correcting for oversubscription",
+          "task": "Choose the subject with at least seven enrollments, subtract seven, then distribute the remaining five.",
+          "card": "complementary-counting"
+        },
+        "carelessness": {
+          "label": "Checking the factor of five",
+          "task": "Compute the subtraction for one forbidden subject and for all five. Compare both numbers with the unrestricted total."
+        },
+        "timing": {
+          "label": "Avoiding unnecessary overlap cases",
+          "task": "Explain why a total of twelve prevents two subjects from each receiving at least seven."
+        },
+        "connect": {
+          "label": "Realizing a legal distribution",
+          "task": "Arrange each subject’s slots consecutively and pair each of the first six with the slot six places later."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Verify that your enumeration counts every achievable five-entry vector exactly once, independent of student identities."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2013-smt-algebra-3": {
     "practiceCard": "coefficient-extraction",
     "insight": "Every such quadratic is (x−17)(x−r) with r an integer from 0 to 34. Its coefficient sum is its value at x=1, which is 16r−16.",
