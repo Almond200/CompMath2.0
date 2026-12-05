@@ -48,6 +48,6 @@ Volume II's level (§12): AMC 10/12 to AIME. Problems rated below about 1100 are
 | Chapter | Stage | Notes |
 |---|---|---|
 | A2.1 | S4 | Written, verified (51 values) and through the chapter pass, 2026-12-05. [Packet](../packets/A2.1.md). |
-| A2.2 | Next | |
-| A2.3 | — | |
+| A2.2 | S4 | Written, verified (47 values) and through the chapter pass, 2026-12-05. [Packet](../packets/A2.2.md). |
+| A2.3 | Next | |
 | A2.4 | — | |
