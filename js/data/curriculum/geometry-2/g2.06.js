@@ -603,7 +603,7 @@ __A check.__ The circle meets the axis at $(2,0)$ and $(6,0)$; for both, the dis
 
 __The level lines.__ $3x+4y=c$ is a family of parallel lines. A value $c$ occurs exactly when its line meets the circle, that is, when the distance from the center is at most $8$: $\dfrac{|21+12-c|}{5}\le8$, so $|c-33|\le40$.
 
-__The answer.__ The largest value is $33+40=73$, choice (B), reached where the line $3x+4y=73$ touches the circle ({{ref:fig:ahsme96}}).
+The largest value is $33+40=73$, choice (B), reached where the line $3x+4y=73$ touches the circle ({{ref:fig:ahsme96}}).
 
 {{fig:ahsme96}}`
     },
@@ -665,7 +665,7 @@ __The pattern.__ Dividing $2\sqrt{r_1r}+2\sqrt{r_2r}=2\sqrt{r_1r_2}$ by $2\sqrt{
     "p-ahsme76": {
       kind: "practice", slug: "1976-ahsme-26",
       hints: [
-        String.raw`Use equal tangents from $P$ and from $Q$ (G1.7.6). They turn every piece of the two external tangents into a piece of $PQ$.`
+        String.raw`Which tangent lengths from $P$ and from $Q$ are equal (G1.7.6)? How do the pieces of the two external tangents compare with $PQ$?`
       ],
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`Let the external tangents touch circle $O$ at $A$, $A'$ and circle $O'$ at $B$, $B'$, with $P$ on $AB$ and $Q$ on $A'B'$, and let the internal tangent touch the circles at $X$ and $Y$. Equal tangents from $P$ give $PA=PX$ and $PB=PY$; from $Q$, $QA'=QX$ and $QB'=QY$. Then
@@ -736,7 +736,7 @@ because $X$ and $Y$ lie on segment $PQ$ with $PX+QX=PQ=PY+QY$. The two external 
     "ch-hmmt21": {
       kind: "practice", slug: "2021-hmmt-february-geometry-1",
       hints: [
-        String.raw`The center is on the $x$-axis. The open unit disk is inside the circle exactly when the circle of radius $1$ about the origin does not cross it: compare the distance between the centers with the radii (Section G2.6.7).`
+        String.raw`Where is the center? The open unit disk is inside the circle exactly when the circle of radius $1$ about the origin does not cross it: what must be true of the distance between the centers (Section G2.6.7)?`
       ],
       answer: "61", prompt: "Enter the radius.",
       solution: String.raw`The center is on the perpendicular bisector of the two points, the $x$-axis: $(h,0)$, with $R=\sqrt{h^2+121}$. The open unit disk is inside exactly when the circle of radius $1$ about the origin fits inside, $|h|+1\le R$ (Section G2.6.7). Squaring, $h^2+2|h|+1\le h^2+121$, so $|h|\le60$. The largest radius is $\sqrt{3600+121}=61$.`
@@ -752,7 +752,7 @@ because $X$ and $Y$ lie on segment $PQ$ with $PX+QX=PQ=PY+QY$. The two external 
     "ch-smt23": {
       kind: "practice", slug: "2023-smt-general-22",
       hints: [
-        String.raw`Divide the top and the bottom by $a^2$. The expression depends only on the slope $\tfrac ba$, and it moves one way as $\left(\tfrac ba\right)^2$ grows.`
+        String.raw`Can the expression be written through the slope $\tfrac ba$ alone? How does it change as that slope grows?`
       ],
       answer: "121/34", prompt: "Enter the maximum.",
       solution: String.raw`On the circle $a\ge1>0$. With $t=\left(\tfrac ba\right)^2$, the expression is $\dfrac{1+7t}{2+t}=7-\dfrac{13}{2+t}$, which increases with $t$. So we need the largest slope $\tfrac ba$ from the origin: the tangent from the origin to the circle with center $(5,0)$ and radius $4$, where $\tfrac{|5m|}{\sqrt{1+m^2}}=4$ gives $m^2=\tfrac{16}9$. The maximum is $\dfrac{1+\frac{112}9}{2+\frac{16}9}=\dfrac{121}{34}$.`
@@ -760,7 +760,7 @@ because $X$ and $Y$ lie on segment $PQ$ with $PX+QX=PQ=PY+QY$. The two external 
     "ch-amc25": {
       kind: "practice", slug: "2025-amc-10a-20",
       hints: [
-        String.raw`Put the silo's center at the origin. The line of sight is tangent to the circle of radius $10$, so its distance from the origin is $10$.`
+        String.raw`Where is the line of sight relative to the silo's circle, and how far is it from the center?`
       ],
       answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`__Coordinates.__ Center $(0,0)$, radius $10$; MacDonald at $(-20,-15)$, McGregor at $(20,-g)$.

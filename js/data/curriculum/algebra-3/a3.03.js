@@ -468,7 +468,7 @@ Seven unknowns and three equations look underdetermined; the polynomial structur
 
 __Reduce.__ $2021=3\cdot673+2$, so $z^{2021}\equiv z^2\equiv-z-1$, using $z^2+z+1\equiv0$. Then $z^{2021}+1\equiv-z$.
 
-__The answer.__ $R(z)=-z$, choice (A). The same computation at a root $\omega$ of $z^2+z+1$ reads $\omega^{2021}+1=\omega^2+1=-\omega$.`
+So $R(z)=-z$, choice (A). The same computation at a root $\omega$ of $z^2+z+1$ reads $\omega^{2021}+1=\omega^2+1=-\omega$.`
     },
     "c-rem": {
       kind: "checkpoint",
@@ -543,7 +543,7 @@ __Eliminate $\sqrt3$.__ $\alpha^3-9\alpha=2\sqrt2$, so $P(x)=\dfrac{x^3-9x}2$ sa
 
 __Least degree, and only one.__ Suppose a rational polynomial $p+q\alpha+r\alpha^2$ of degree at most $2$ worked. It equals $(p+5r)+q\sqrt2+q\sqrt3+2r\sqrt6$, so it equals $\sqrt2$ only if $(p+5r)+(q-1)\sqrt2+q\sqrt3+2r\sqrt6=0$. By {{ref:lem-indep}} this needs $q=1$ and $q=0$ at once, so no such polynomial exists. A second polynomial of degree at most $3$ with value $\sqrt2$ at $\alpha$ would agree with $P$ at $\alpha$, and so would equal $P$, by the lemma's second consequence.
 
-__The answer.__ $P$ is the least-degree polynomial, and $P(10)=\dfrac{1000-90}2=455$.`
+So $P$ is the least-degree polynomial, and $P(10)=\dfrac{1000-90}2=455$.`
     },
     "c-pal": {
       kind: "checkpoint",
@@ -581,7 +581,7 @@ __Nothing of lower degree.__ $\alpha^3=\alpha\cdot\alpha^2=46\sqrt7+34\sqrt{13}$
 $$\begin{aligned}&(d_0+20d_2)+(d_1+46d_3)\sqrt7\\&\quad+(d_1+34d_3)\sqrt{13}+2d_2\sqrt{91}=0.\end{aligned}$$
 By {{ref:lem-indep}} (with the primes $7$ and $13$), $d_2=0$, then $d_0=0$, and $d_1+46d_3=d_1+34d_3=0$ gives $d_1=d_3=0$. So no polynomial of degree below $4$ with rational, let alone integer, coefficients has root $\alpha$.
 
-__The answer.__ A monic integer quartic $f$ with $f(\alpha)=0$ differs from $x^4-40x^2+36$ by a polynomial of degree at most $3$ vanishing at $\alpha$, which must be $0$. So $f=x^4-40x^2+36$ and $f(10)=6036$.`
+A monic integer quartic $f$ with $f(\alpha)=0$ differs from $x^4-40x^2+36$ by a polynomial of degree at most $3$ vanishing at $\alpha$, which must be $0$. So $f=x^4-40x^2+36$ and $f(10)=6036$.`
     },
     "p-umd97": {
       kind: "practice", slug: "1997-umd-hsmc-part-i-24",
@@ -608,7 +608,7 @@ __The middle exponent.__ For $x$ in $(-1,0)$, $\lvert x\rvert^{13}<\lvert x\rver
 $$r^{17}+2018r^{11}+1=r^{17}-r^{19}=r^{17}(1-r^2)<0.$$
 (B) is negative at $r$ and positive at $0$, so its root lies in $(r,0)$: it is greater. The same evaluation shows (B) beats (D).
 
-__The answer.__ (B).`
+So the answer is (B).`
     },
     "p-amc21f": {
       kind: "practice", slug: "2021-fall-amc-12b-14",

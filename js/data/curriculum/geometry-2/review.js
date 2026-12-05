@@ -8,10 +8,10 @@ window.MATH_CURRICULUM_REVIEW["geometry-2"] = {
   title: "Geometry II Review",
   intro: String.raw`These problems review the whole book. Each needs ideas from at least two chapters, and nothing says which: deciding what a problem calls for is part of the work, as in a contest. They come in mixed order, roughly easier first. Every solution says what signalled its method, and many compare a second route. Only the hardest problems have a hint.`,
   order: [
-    "rv-ships", "rv-hmmt07", "rv-amc09", "rv-pumac08", "rv-chmmc12", "rv-bmt20", "rv-polar-tri",
+    "rv-ships", "rv-hmmt07", "rv-amc09", "rv-pumac08", "rv-chmmc12", "rv-amc21sp", "rv-polar-tri",
     "rv-lehigh26", "rv-hmmt14", "rv-chmmc22", "rv-amc26", "rv-focal", "rv-amc06", "rv-aime96",
-    "rv-cube", "rv-hmmt13", "rv-amc24", "rv-amc21", "rv-ellipse", "rv-hmmt24", "rv-aime10",
-    "rv-bmt25", "rv-aime95d", "rv-bmt24", "rv-aime95c", "rv-hmmt18", "rv-amc17"
+    "rv-cube", "rv-amc12", "rv-pumac12", "rv-amc21", "rv-ellipse", "rv-hmmt24", "rv-aime10",
+    "rv-bmt25", "rv-aime95d", "rv-bmt24", "rv-aime95c", "rv-aime21", "rv-amc17"
   ],
   items: {
     "rv-ships": {
@@ -73,19 +73,18 @@ __Where the cones cross.__ At distance $x$ from $A$ along $AB$ (with $0\le x\le7
 __The volume.__ For $x\le3$ the smaller disc is the first cone's, and for $x\ge3$ the second's. So the common region is two cones on one base of radius $\frac{12}7$, with apexes $A$ and $B$ and heights $3$ and $4$. Its volume is
 $$\tfrac13\pi\left(\tfrac{12}7\right)^2(3+4)=\tfrac13\pi\cdot\tfrac{144}{49}\cdot7=\tfrac{48\pi}7.$$`
     },
-    "rv-bmt20": {
-      kind: "review", slug: "2020-bmt-geometry-7", uses: ["G2.3", "G2.7"],
-      answer: "89", prompt: "Enter m+n.",
-      solution: String.raw`$AP$ is a circumradius, so it comes from a triangle's sides and area; $AQ$ is a chord from the end of a diameter, so it is the diameter times a cosine.
+    "rv-amc21sp": {
+      kind: "review", slug: "2021-spring-amc-12b-11", uses: ["G2.5", "G2.6"],
+      answer: "D", prompt: "Enter the letter of your choice.",
+      solution: String.raw`A cevian whose foot divides a known side in a known ratio: {{go:G2.5:thm-stewart|Stewart's theorem}} gives its length. Each trapezoid is a pair of parallel lines through the ends of a crossing, so similar triangles at $P$ place $D$ and $E$ on line $BP$.
 
-__$AP$.__ Triangle $ABC$ has a right angle at $C$ (a diameter), with $AB=20$ and $AC=12$, so $BC=16$ and $[ABC]=96$. The median $CO$ halves the area: $[AOC]=48$. Triangle $AOC$ has sides $10$, $10$, $12$, so by the {{go:G2.7:cor-abc|area–circumradius formula}} its circumradius is
-$$AP=\frac{10\cdot10\cdot12}{4\cdot48}=\frac{25}4.$$
+__The cevian.__ $AP=5$ and $PC=10$. By Stewart's theorem for the cevian $BP$ of triangle $ABC$,
+$$13^2\cdot10+14^2\cdot5=15\,(BP^2+5\cdot10),$$
+that is $2670=15\,BP^2+750$, so $BP^2=128$ and $BP=8\sqrt2$.
 
-__$AQ$.__ Triangle $APO$ is isosceles with $PA=PO=\frac{25}4$ and base $AO=10$, so $\cos\angle PAO=\frac{5}{25/4}=\frac45$. Since $AB$ is a diameter, $\angle AQB=90^\circ$, and $AQ=AB\cos\angle QAB=20\cdot\frac45=16$.
+__The two points.__ With $D$ on line $BP$, the trapezoid $ABCD$ has $AD\parallel BC$ or $CD\parallel AB$, and each choice gives one point. If $AD\parallel BC$, triangles $PAD$ and $PCB$ are similar with ratio $PA:PC=1:2$, and since $P$ lies between $A$ and $C$ it also lies between $B$ and $D$: $PD=\frac12PB=4\sqrt2$. If $CE\parallel AB$, triangles $PCE$ and $PAB$ are similar with ratio $PC:PA=2$, so $P$ lies between $B$ and $E$ and $PE=2PB=16\sqrt2$. Both points are beyond $P$, so $DE=16\sqrt2-4\sqrt2=12\sqrt2$, choice (D).
 
-So $\frac{AP}{AQ}=\frac{25/4}{16}=\frac{25}{64}$, and $m+n=89$.
-
-__In coordinates.__ With $O$ at the origin, $A=(-10,0)$, $C=\left(-\frac{14}5,\frac{48}5\right)$, and $P$ is on the perpendicular bisector $x=-5$ of $AO$ with $PA=PC$, which gives $P=\left(-5,\frac{15}4\right)$ and the same $\cos\angle PAO=\frac45$. The trigonometric route avoids solving for $P$.`
+__In coordinates.__ With $B=(0,0)$, $C=(14,0)$ and $A=(5,12)$, the point $P=A+\frac13(C-A)=(8,8)$, and line $BP$ is $y=x$. The parallel to $BC$ through $A$ is $y=12$, which gives $D=(12,12)$; the parallel to $AB$ through $C$ is the line of points $(14+5s,\,12s)$, which meets $y=x$ at $s=2$, giving $E=(24,24)$. So $DE=12\sqrt2$ again. Here the coordinates are as quick as Stewart's theorem, because the $13$–$14$–$15$ triangle has integer coordinates; with other sides, Stewart's theorem is the shorter route.`
     },
     "rv-polar-tri": {
       kind: "review", uses: ["G2.11", "G2.7", "G2.13"],
@@ -197,29 +196,43 @@ $$\frac{|\overrightarrow{AB}\cdot\mathbf n|}{|\mathbf n|}=\frac{6}{\sqrt6}=\sqrt
 
 __Without coordinates.__ $BD$ is perpendicular to the diagonal $AC$ and to the edge $AE$, so it is perpendicular to the plane $ACGE$, which contains $AG$ and meets $BD$ at the center $O$ of the bottom face. So the distance is the distance from $O$ to $AG$ inside the rectangle $ACGE$, which has sides $AC=6\sqrt2$ and $CG=6$. There, $AO=3\sqrt2$ and $\sin\angle GAC=\frac{CG}{AG}=\frac6{6\sqrt3}$, so the distance is $3\sqrt2\cdot\frac1{\sqrt3}=\sqrt6$.`
     },
-    "rv-hmmt13": {
-      kind: "review", slug: "2013-hmmt-february-geometry-5", uses: ["G2.2", "G2.7"],
-      answer: "-1/8", prompt: "Enter the cosine.",
-      solution: String.raw`A chord through the midpoint $M$ of another chord, with a given ratio $AM:MD$: the power of $M$ ({{go:G2.2:thm-chords|intersecting chords}}) turns the ratio into lengths. The angle $AOD$ is a central angle on the chord $AD$, so it needs only $AD$ and the radius.
+    "rv-amc12": {
+      kind: "review", slug: "2012-amc-12a-16", uses: ["G2.2", "G2.4"],
+      answer: "E", prompt: "Enter the letter of your choice.",
+      solution: String.raw`The center $O$ of one circle lies on the other, so the radii $OX$ and $OY$ are equal chords of $C_2$, and equal chords give equal inscribed angles. An angle between a line and a chord that equals the angle the chord subtends elsewhere says the line is a tangent ({{go:G2.4:thm-tc-converse|tangent test}}), and a tangent gives a product.
 
-__The chord $AD$.__ Let $a=BC$. The chords $BC$ and $AD$ cross at $M$, so $MB\cdot MC=MA\cdot MD$: $\frac{a^2}4=2\,MD^2$, so $MD=\frac{a}{2\sqrt2}$, $AM=\frac a{\sqrt2}$ and $AD=\frac{3a}{2\sqrt2}$.
+__Where the points are.__ The arc $XOY$ of $C_2$ lies inside $C_1$, so $Z$, outside $C_1$, is on the other arc: the order on $C_2$ is $X$, $O$, $Y$, $Z$. Let $ZO$ meet the chord $XY$ at $W$, and let $r$ be the radius of $C_1$.
 
-__The radius.__ By the {{go:G2.7:thm-los|extended law of sines}}, $2R=\frac a{\sin45^\circ}=\sqrt2\,a$, so $R=\frac a{\sqrt2}$.
+__Equal angles.__ The chords $OX$ and $OY$ of $C_2$ are equal, so $\angle XZO=\angle OZY$. The angle $\angle OXY$ stands on the chord $OY$, as $\angle OZY$ does, so $\angle OXW=\angle OZY=\angle XZW$.
 
-__The angle.__ In the isosceles triangle $AOD$, the law of cosines gives
-$$\cos\angle AOD=1-\frac{AD^2}{2R^2}=1-\frac{9a^2/8}{a^2}=-\frac18.$$
-(Such triangles exist: the {{go:G2.5:cor-median|median length}} $AM^2=\frac{2b^2+2c^2-a^2}4=\frac{a^2}2$ gives $b^2+c^2=\frac32a^2$, and the law of cosines at $A$ gives $bc=\frac{a^2}{2\sqrt2}$; since $\frac32>2\cdot\frac1{2\sqrt2}$, positive $b$ and $c$ satisfy both.)`
+__The radius squared.__ So the line $OX$ makes with the chord $XW$ of the circle through $X$, $W$, $Z$ the angle that chord subtends at $Z$, on the other side of $XW$. By the tangent test, $OX$ is tangent to that circle at $X$, and the {{go:G2.2:thm-tangent|tangent–secant theorem}} from $O$ gives $r^2=OX^2=OW\cdot OZ$.
+
+__The rest of $OZ$.__ Triangles $ZXW$ and $ZOY$ have $\angle XZW=\angle OZY$, and $\angle ZXW=\angle ZXY=\angle ZOY$ (both stand on the chord $ZY$ of $C_2$), so they are similar, and $ZW\cdot ZO=ZX\cdot ZY=91$.
+
+__Adding.__ $W$ lies between $O$ and $Z$, so
+$$OZ^2=OZ\,(OW+WZ)=r^2+91,$$
+and $r^2=121-91=30$. The radius is $\sqrt{30}$, choice (E).
+
+__With Ptolemy.__ {{go:G2.5:thm-ptolemy|Ptolemy's theorem}} in $XOYZ$ gives $11\,XY=7r+13r$, so $XY=\frac{20r}{11}$, but it needs a second relation. The angles at $Z$ and $O$ are supplementary, and the {{go:G2.7:thm-loc|law of cosines}} in triangles $XZY$ and $XOY$ gives $XY^2=218-182\cos Z=2r^2(1+\cos Z)$. With $XY^2=\frac{400r^2}{121}$ these give $\cos Z=\frac{79}{121}$ and again $r^2=30$. The tangent route needs no angle at all, and it proves more: $OZ^2-ZX\cdot ZY=r^2$ for every point $Z$ on that arc.`
     },
-    "rv-amc24": {
-      kind: "review", slug: "2024-amc-12b-23", uses: ["G2.1", "G2.7", "G2.14"],
-      answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`In a right pyramid the apex is above the center, so every lateral edge has the same length $\ell$ and $h^2=\ell^2-R^2$, where $R$ is the base's circumradius. The right angle at $V$ gives $\ell$ from the chord $AD$.
+    "rv-pumac12": {
+      kind: "review", slug: "2012-pumac-division-a-geometry-7", uses: ["G2.4", "G2.5", "G2.13", "G2.14"],
+      answer: "541", prompt: "Enter a+b.",
+      solution: String.raw`The octahedron is two pyramids on the cyclic quadrilateral, with their apexes on the perpendicular through its circumcenter. So everything comes from the quadrilateral's circumradius and area, and the sides hide a coincidence: $7^2+24^2=625=15^2+20^2$, with $7$ and $24$ opposite, as are $15$ and $20$.
 
-__The octagon.__ A regular octagon with side $1$ has $R^2=\frac1{4\sin^2 22.5^\circ}=\frac1{2-\sqrt2}=\frac{2+\sqrt2}2$ ({{go:G2.1:thm-oct|the regular octagon}}). The vertices $A$ and $D$ are three steps apart, a central angle of $135^\circ$, so by the law of cosines at the center, $AD^2=2R^2(1-\cos135^\circ)=R^2(2+\sqrt2)$.
+__The diagonals are perpendicular.__ Call the quadrilateral $ABCD$, with $AB=7$, $BC=15$, $CD=24$, $DA=20$. For any four points, expanding each square as a {{go:G2.13:def-dot|dot product}} makes the squares of $A$, $B$, $C$, $D$ cancel, and
+$$AB^2+CD^2-BC^2-DA^2=2\,\overrightarrow{CA}\cdot\overrightarrow{BD}.$$
+Here the left side is $49+576-225-400=0$, so $AC\perp BD$.
 
-__The pyramid.__ Triangle $AVD$ is isosceles with a right angle at $V$, so $AD^2=2\ell^2$ and $\ell^2=\frac{2+\sqrt2}2R^2$. Then
-$$\begin{aligned}h^2&=\ell^2-R^2=\frac{\sqrt2}2R^2\\&=\frac{\sqrt2}2\cdot\frac{2+\sqrt2}2=\frac{1+\sqrt2}2,\end{aligned}$$
-choice (B).`
+__The circle and the area.__ By the {{go:G2.4:thm-perp|perpendicular-chord theorem}}, $4R^2=AB^2+CD^2=625$, so $R=\frac{25}2$. A quadrilateral with perpendicular diagonals has area $\frac12\,AC\cdot BD$, and {{go:G2.5:thm-ptolemy|Ptolemy's theorem}} gives $AC\cdot BD=7\cdot24+15\cdot20=468$, so the area is $234$.
+
+__The height.__ The plane bisects the third diagonal at the circumcenter $O$, so the solid is two pyramids of the same height $h$ on this base: $2\cdot\frac13\cdot234\cdot h=1040$, and $h=\frac{20}3$.
+
+__The edges.__ Put $O$ at the origin with the quadrilateral in the plane $z=0$. Each of its vertices is at distance $R$ from $O$, and the apexes are $(0,0,\pm h)$, so each of the eight slanted edges has length (Section G2.14.1)
+$$\sqrt{R^2+h^2}=\sqrt{\frac{625}4+\frac{400}9}=\sqrt{\frac{7225}{36}}=\frac{85}6.$$
+The total is $66+8\cdot\frac{85}6=\frac{538}3$, and $a+b=541$.
+
+__Without the coincidence.__ {{go:G2.5:thm-brahmagupta|Brahmagupta's formula}} gives the area of any cyclic quadrilateral from its sides (here $s=33$ and $\sqrt{26\cdot18\cdot9\cdot13}=234$), but the circumradius would then need the angle between the diagonals or a longer formula. The perpendicular diagonals give both numbers at once.`
     },
     "rv-amc21": {
       kind: "review", slug: "2021-fall-amc-12b-24", uses: ["G2.2", "G2.3", "G2.7"],
@@ -318,7 +331,7 @@ $$\frac16\cdot\frac{729}{\sqrt{900}}=\frac{729}{180}=\frac{81}{20}.$$`
     "rv-aime95c": {
       kind: "review", slug: "1995-aime-14", uses: ["G2.2", "G2.7"],
       hints: [
-        String.raw`The power of the crossing point splits each chord: the two pieces have product $42^2-18^2$ and sum $78$.`
+        String.raw`The two chords cross. What does the power of the crossing point say about the pieces of each chord?`
       ],
       answer: "378", prompt: "Enter m+n+d.",
       solution: String.raw`A point inside a circle at a known distance from the center, on chords of known length: the power of the point ({{go:G2.2:cor-inside|chord products from the center}}) gives the pieces.
@@ -331,27 +344,30 @@ __The region.__ One of them is triangle $PXY$ with $PX=48$, $PY=30$, $\angle XPY
 $$\begin{aligned}&\tfrac12\cdot48\cdot30\cdot\tfrac{\sqrt3}2+\left(\tfrac{1764\pi}6-\tfrac{\sqrt3}4\cdot1764\right)\\&\quad=360\sqrt3+294\pi-441\sqrt3\\&\quad=294\pi-81\sqrt3,\end{aligned}$$
 and $m+n+d=294+81+3=378$.`
     },
-    "rv-hmmt18": {
-      kind: "review", slug: "2018-hmmt-november-general-8", uses: ["G2.3", "G2.7"],
+    "rv-aime21": {
+      kind: "review", slug: "2021-aime-i-11", uses: ["G2.5", "G2.13"],
       hints: [
-        String.raw`Equal chords cut off equal arcs: $DE=BC$ makes the arcs $AD$ and $AE$ add up to $120^\circ$. Write both given areas with the sine area formula in terms of one angle.`
+        String.raw`Let $P$ be the point where the diagonals cross. How do the lengths $PA_1$ and $PB_1$ compare with $PA$ and $PB$?`,
+        String.raw`The answer depends only on the angle between the diagonals. Which facts tie a quadrilateral's four sides to its two diagonals?`
       ],
-      answer: "37/7", prompt: "Enter the area.",
-      solution: String.raw`$DE=BC$ on one circle is a statement about arcs: the arc $DAE$ is $120^\circ$, like the arc $BC$. Every length and angle in the figure is then a function of one angle, and the inscribed angle theorem with the {{go:G2.7:thm-sinarea|sine area formula}} turns both areas into that angle.
+      answer: "301", prompt: "Enter m+n.",
+      solution: String.raw`Feet of perpendiculars on the diagonals are projections, and projecting onto a line through the crossing point $P$ multiplies distances from $P$ by the cosine of the angle between the lines. So the small quadrilateral should be the large one shrunk by that cosine, and the work is to find the angle between the diagonals from the sides.
 
-__One angle.__ Let $s$ be the side and $R=\frac s{\sqrt3}$ the circumradius. Let the arc $AE$ be $2\alpha$; then the arc $AD$ is $120^\circ-2\alpha$. Chords are $2R$ times the sine of half their arc, so $AE=2R\sin\alpha$ and $AD=2R\sin(60^\circ-\alpha)$. The inscribed angles are $\angle BAE=\frac12(\text{arc }BCE)=\frac12(120^\circ+120^\circ-2\alpha)=120^\circ-\alpha$ and likewise $\angle CAD=60^\circ+\alpha$, whose sines are equal.
+__Each side shrinks by the same factor.__ Let $\varphi=\angle APB$. The right triangles $AA_1P$ and $BB_1P$ give $PA_1=PA\,|\cos\varphi|$ and $PB_1=PB\,|\cos\varphi|$. The angle $A_1PB_1$ equals $\varphi$: if $\varphi<90^\circ$ the feet lie on the rays $PB$ and $PA$, and if $\varphi>90^\circ$ both lie on the opposite rays, which form the vertical angle. So triangles $PA_1B_1$ and $PAB$ are similar, and $A_1B_1=AB\,|\cos\varphi|$. The other three sides work the same way (the angle $BPC$ is $180^\circ-\varphi$, with the same $|\cos|$), so the perimeter is $(4+5+6+7)\,|\cos\varphi|=22\,|\cos\varphi|$.
 
-__The two areas.__
-$$\begin{aligned}[ABE]&=sR\sin\alpha\sin(60^\circ+\alpha)=3,\\ [ACD]&=sR\sin(60^\circ-\alpha)\sin(60^\circ+\alpha)=4.\end{aligned}$$
-Dividing, $4\sin\alpha=3\sin(60^\circ-\alpha)=\frac{3\sqrt3}2\cos\alpha-\frac32\sin\alpha$, so $\tan\alpha=\frac{3\sqrt3}{11}$ and $\sin^2\alpha=\frac{27}{148}$.
+__The angle from the sides.__ For any four points, expanding each square as a {{go:G2.13:def-dot|dot product}} makes the squares of $A$, $B$, $C$, $D$ cancel, and
+$$AB^2+CD^2-BC^2-DA^2=2\,\overrightarrow{CA}\cdot\overrightarrow{BD}.$$
+The left side is $16+36-25-49=-22$, so by the {{go:G2.13:thm-dot|angle form of the dot product}}, $AC\cdot BD\,|\cos\varphi|=11$. The quadrilateral is cyclic, so {{go:G2.5:thm-ptolemy|Ptolemy's theorem}} gives $AC\cdot BD=4\cdot6+5\cdot7=59$, and $|\cos\varphi|=\frac{11}{59}$.
 
-__The triangle.__ $\sin(60^\circ-\alpha)\sin(60^\circ+\alpha)=\sin^260^\circ-\sin^2\alpha=\frac34-\frac{27}{148}=\frac{21}{37}$, so $sR=4\cdot\frac{37}{21}=\frac{148}{21}$. Finally $[ABC]=\frac{\sqrt3}4s^2=\frac34\,sR=\frac34\cdot\frac{148}{21}=\frac{37}7$.`
+So the perimeter is $22\cdot\frac{11}{59}=\frac{242}{59}$, and $m+n=301$.
+
+__Without vectors.__ The law of cosines in the four triangles around $P$, at the angles $\varphi$ and $180^\circ-\varphi$, gives the same identity: the squares $PA^2,\dots,PD^2$ cancel, and the cross terms collect into $-2\cos\varphi\,(PA+PC)(PB+PD)=-2\,AC\cdot BD\cos\varphi$. Either way the cyclic hypothesis is used once, through Ptolemy's theorem, to give the product of the diagonals without finding either diagonal.`
     },
     "rv-amc17": {
       kind: "review", slug: "2017-amc-12a-24", uses: ["G2.2", "G2.3", "G2.7", "G2.12"],
       hints: [
-        String.raw`Both parallels make dilations centered at $X$ with the same ratio: compare $\frac{XF}{XC}$ with $\frac{XY}{XD}$.`,
-        String.raw`Then $XF\cdot XG$ is a fixed multiple of $XC\cdot XG$, which is a product of chord pieces through $X$.`
+        String.raw`Both parallels give dilations centered at $X$. How do $\frac{XF}{XC}$ and $\frac{XY}{XD}$ compare?`,
+        String.raw`How is $XF\cdot XG$ related to a product of chord pieces through $X$?`
       ],
       answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`The construction is two parallels through points on lines through $X$: each is a dilation centered at $X$ (Section G2.12.1). And $XG$ is a chord piece through $X$, which pairs with $XC$ in the power of $X$.

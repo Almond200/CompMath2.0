@@ -221,7 +221,7 @@ __The angles.__ Arc $MA=40^\circ$ gives the central angle $\angle MCA=40^\circ$,
     },
     "p-ahsme98": {
       hints: [
-        String.raw`Extend $BA$ beyond $A$ and $CD$ beyond $D$ until they meet. What triangles appear?`
+        String.raw`Where would the lines $BA$ and $CD$ meet, and what triangles would that make?`
       ],
       kind: "practice", slug: "1998-ahsme-26",
       answer: "B", prompt: "Enter the letter of your choice.",
@@ -271,7 +271,7 @@ __A similarity for later.__ Triangles $PAB$ and $PCA$ share the angle at $P$, an
 
 __The angle.__ $DE\parallel BC$, so $\angle ADE=\angle ABC=40^\circ$ (corresponding angles). By the {{ref:thm-tc}}, the angle between the tangent $DA$ and the chord $DE$ equals half the arc $DE$ inside it, so that arc is $80^\circ$.
 
-__The answer.__ The central angle on that arc is $\angle DOE=80^\circ$. (The arc inside $\angle ADE$ is the arc $DE$ not containing $C$, because $C$ is on the other side of $DE$ from $A$; the central angle on it is the convex angle $\angle DOE$.)`
+The central angle on that arc is $\angle DOE=80^\circ$. (The arc inside $\angle ADE$ is the arc $DE$ not containing $C$, because $C$ is on the other side of $DE$ from $A$; the central angle on it is the convex angle $\angle DOE$.)`
     },
     "p-calgary24": {
       kind: "practice", slug: "2024-calgary-junior-math-contest-4",
@@ -402,7 +402,7 @@ __Checking the configuration.__ The similarity also gives $DE\cdot DA=DB^2$, the
     },
     "p-gmy24": {
       hints: [
-        String.raw`First show $DE\parallel CA$, with the tangent–chord angle at $D$.`
+        String.raw`Is $DE$ parallel to $CA$? Look at the tangent–chord angle at $D$.`
       ],
       kind: "practice", slug: "2024-girls-in-math-at-yale-individual-9",
       answer: "231", prompt: "Enter the perimeter.",
@@ -485,7 +485,7 @@ __The perimeter.__ $PD+PF+DF=\tfrac{2200}{21}+\tfrac{2420}{21}+11=220+11=231$.`
     },
     "ch-hmmt14": {
       hints: [
-        String.raw`$ABCD$ is not cyclic: the angles at $A$ and $B$ are supplementary, not equal. Reflect $A$ in line $CD$.`
+        String.raw`Is $ABCD$ cyclic? Compare the angles at $A$ and $B$. Where does the mirror image of $A$ in line $CD$ lie?`
       ],
       kind: "practice", slug: "2014-hmmt-february-geometry-4",
       answer: "28", prompt: String.raw`Enter $\angle ACD$ in degrees.`,
@@ -495,11 +495,11 @@ __Reflect.__ Let $A'$ be the reflection of $A$ in line $CD$. Then $\angle DA'C=9
 
 __Equal chords.__ $A'D=AD=BC$. In the cyclic quadrilateral $BCA'D$, the opposite sides $BC$ and $A'D$ are equal chords, so the quadrilateral is an isosceles trapezoid with $CA'\parallel BD$.
 
-__The answer.__ $\angle ACD=\angle A'CD$ (reflection), and $\angle A'CD=\angle CDB$ (alternate angles, $CA'\parallel BD$). In triangle $BCD$, $\angle CDB=180^\circ-82^\circ-70^\circ=28^\circ$.`
+Finally, $\angle ACD=\angle A'CD$ (reflection), and $\angle A'CD=\angle CDB$ (alternate angles, $CA'\parallel BD$). In triangle $BCD$, $\angle CDB=180^\circ-82^\circ-70^\circ=28^\circ$.`
     },
     "ch-smt19": {
       hints: [
-        String.raw`Line $PQ$ bisects $MN$ ({{ref:pp-midpoint}}). At the midpoint, power of a point gives a pair of similar triangles.`
+        String.raw`Where does line $PQ$ meet $MN$ ({{ref:pp-midpoint}})? What does power of a point say at that point?`
       ],
       kind: "practice", slug: "2019-smt-geometry-4",
       answer: "6", prompt: String.raw`Enter $QM^2$.`,
@@ -513,7 +513,7 @@ __The length.__ Put $X$ at the origin and $MN$ on the $x$-axis, $M=(-2,0)$, $N=(
     },
     "ch-hmmt24": {
       hints: [
-        String.raw`Let $\omega$ touch $BC$ at $W$, with $BZ=BW=t$. Write the powers of $A$ and of $C$ in terms of $t$.`
+        String.raw`Let $\omega$ touch $BC$ at $W$, with $BZ=BW=t$. What are the powers of $A$ and of $C$?`
       ],
       kind: "practice", slug: "2024-hmmt-november-general-7",
       answer: "40sqrt(3)/39", prompt: "Enter the radius.",
@@ -527,7 +527,7 @@ __The radius.__ $r=\dfrac{40}{13\sqrt3}=\dfrac{40\sqrt3}{39}$. Check: $AY=\tfrac
     },
     "ch-pumac25": {
       hints: [
-        String.raw`$M$ is on two chords: $AD$, and the chord along line $MN$. Compare its two products.`
+        String.raw`$M$ is on two chords: $AD$, and the chord along line $MN$. How do its two products compare?`
       ],
       kind: "practice", slug: "2025-pumac-division-a-geometry-3",
       answer: "138", prompt: "Enter the sum.",
@@ -535,11 +535,11 @@ __The radius.__ $r=\dfrac{40}{13\sqrt3}=\dfrac{40\sqrt3}{39}$. Check: $AY=\tfrac
 
 __Integers.__ Multiply by $4$: $(2k+21)^2-(2m)^2=441$, so $(2k+21-2m)(2k+21+2m)=441=3^2\cdot7^2$. The factor pairs $(u,v)$ with $u<v$ are $(1,441)$, $(3,147)$, $(7,63)$, $(9,49)$, giving $2k+21=\tfrac{u+v}2=221,75,35,29$ and $k=100,27,7,4$ (with $m=110,36,14,10$). Each gives a real trapezoid, since a leg $2m$ of at least $20$ exceeds the horizontal offset $1$.
 
-__The answer.__ $100+27+7+4=138$.`
+The sum asked for is $100+27+7+4=138$.`
     },
     "ch-tangents": {
       hints: [
-        String.raw`Use the tangent–chord angle at $A$ and at $B$, and compare $\angle ATB$ with $\angle AQB$.`
+        String.raw`What are the tangent–chord angles at $A$ and at $B$? How does $\angle ATB$ compare with $\angle AQB$?`
       ],
       kind: "practice", proof: true,
       problem: String.raw`Two circles meet at $P$ and $Q$. A line through $P$ meets the first circle again at $A$ and the second again at $B$, with $P$ between $A$ and $B$. The tangents at $A$ (to the first circle) and at $B$ (to the second) meet at $T$. Prove that $A$, $T$, $B$, $Q$ are concyclic.`,

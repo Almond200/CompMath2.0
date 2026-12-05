@@ -530,8 +530,8 @@ __What to notice.__ $OE$ cancelled. The value $BE=2\sqrt5$ in the problem never 
     "p-ahsme95": {
       kind: "practice", slug: "1995-ahsme-26",
       hints: [
-        String.raw`Call the radius $r$ and $OE=x$. The power of $E$ gives one equation in them.`,
-        String.raw`Triangle $DOE$ has a right angle at $O$: that is the second equation.`
+        String.raw`There are two unknowns, the radius and $OE$. Which two facts about the figure relate them?`,
+        String.raw`One of them is the power of $E$. For the other, look at the angle at $O$ in triangle $DOE$.`
       ],
       answer: "24pi", prompt: String.raw`Enter the area of the circle (type pi for $\pi$).`,
       solution: String.raw`Let the radius be $r$ and $OE=x$. Two facts are available.
@@ -563,7 +563,7 @@ __Checking.__ $1\cdot30=30$ and $3\cdot28=84$. Both equations hold, and the posi
       kind: "practice", slug: "2013-amc-10a-23",
       hints: [
         String.raw`The circle has center $A$. Is $C$ inside or outside it, and what is its power?`,
-        String.raw`$CX$ and $CB$ are integers with a known product; the triangle inequality leaves one pair.`
+        String.raw`$CX$ and $CB$ are integers. What do you know about their product, and which triangle limits them?`
       ],
       answer: "61", prompt: String.raw`Enter $BC$.`,
       solution: String.raw`__The hidden power.__ The circle has center $A$ and radius $AB=86$. The point $C$ has $CA=97>86$, so it is outside, with power $97^2-86^2=(97-86)(97+86)=11\cdot183=2013$. Line $CB$ meets the circle at $X$ and $B$, so by the {{ref:thm-power}}
@@ -644,7 +644,7 @@ __What would finish it.__ One more independent fact: the radius, or the distance
       kind: "practice", slug: "2001-aime-ii-6",
       hints: [
         String.raw`$F$ lies on two chords: $CD$, and the vertical chord through $F$ and $G$.`,
-        String.raw`The vertical chord is symmetric about the horizontal diameter, so its far end is as far above that diameter as $G$ is below it.`
+        String.raw`The vertical chord is symmetric about the horizontal diameter. Where, then, is its far end?`
       ],
       answer: "251", prompt: String.raw`Enter $10n+m$.`,
       solution: String.raw`__Setting up.__ Give square $ABCD$ side $2$ and center at the origin, so its circumcircle has radius $\sqrt2$, with $CD$ on the line $y=-1$. Square $EFGH$ has side $s$, with $E$ and $F$ on $CD$ and $G$ and $H$ on the circle, below $CD$. By symmetry about the vertical axis, $E=(-\tfrac s2,-1)$, $F=(\tfrac s2,-1)$, $G=(\tfrac s2,-1-s)$ and $H=(-\tfrac s2,-1-s)$ ({{ref:fig:squares-in-circle}}).
@@ -655,13 +655,13 @@ __The point and its two lines.__ $F$ is inside the circle, on chord $CD$ and on 
 
 __The equation.__ By the {{ref:thm-chords}} at $F$, $s(2+s)=\left(1+\tfrac s2\right)\left(1-\tfrac s2\right)=1-\tfrac{s^2}{4}$, so $\tfrac54s^2+2s-1=0$, that is, $5s^2+8s-4=(5s-2)(s+2)=0$, and $s=\tfrac25$.
 
-__The answer.__ The area ratio is $\dfrac{s^2}{2^2}=\dfrac{4/25}{4}=\dfrac1{25}$, so $m=1$, $n=25$ and $10n+m=251$. Check: $G=(\tfrac15,-\tfrac75)$ has $\tfrac1{25}+\tfrac{49}{25}=2$, so it is on the circle.`
+The area ratio is $\dfrac{s^2}{2^2}=\dfrac{4/25}{4}=\dfrac1{25}$, so $m=1$, $n=25$ and $10n+m=251$. Check: $G=(\tfrac15,-\tfrac75)$ has $\tfrac1{25}+\tfrac{49}{25}=2$, so it is on the circle.`
     },
     "ch2": {
       kind: "practice", slug: "2024-hmmt-february-geometry-3",
       hints: [
         String.raw`Measured along the chord, one of the two points where $\omega$ cuts it is the chord's midpoint. What angle does the center of $\Omega$ make there?`,
-        String.raw`That right angle is inscribed in $\omega$, so it stands on a diameter of $\omega$. Then take the power of the other cut point with respect to $\Omega$.`
+        String.raw`That right angle is inscribed in $\omega$. What does it stand on, and what is the power of the other cut point with respect to $\Omega$?`
       ],
       answer: "42", prompt: "Enter the length of the chord.",
       solution: String.raw`__Positions along the chord.__ Let the chord of $\Omega$ be $AD$, cut by $\omega$ at $B$ and $C$ with $AB:BC:CD=1:2:3$. Put $AB=k$, so $AD=6k$; measured from $A$, the points are at $0$, $k$, $3k$ and $6k$. The midpoint of $AD$ is at $3k$: it is $C$.
@@ -677,8 +677,8 @@ __Checking the configuration.__ With $k=7$, $C$ is the chord's midpoint, so $OC^
     "ch3": {
       kind: "practice", slug: "2024-aime-i-5",
       hints: [
-        String.raw`The center of the circle is on the perpendicular bisectors of $AD$ and $HG$: one coordinate is known outright and the other depends on $DE$.`,
-        String.raw`Line $DF$ and line $EH$ are two chords through $E$. Find each chord's second endpoint by reflecting a known one.`
+        String.raw`The center lies on the perpendicular bisectors of $AD$ and $HG$. Which of its coordinates is known outright?`,
+        String.raw`Lines $DF$ and $EH$ are chords through $E$. Is there a symmetry that gives each chord's second endpoint?`
       ],
       answer: "104", prompt: String.raw`Enter $CE$.`,
       solution: String.raw`__Coordinates.__ Put line $DF$ on the $x$-axis with $D=(0,0)$, so $A=(0,16)$ and $C=(107,0)$. Let $E=(e,0)$ with $0<e<107$; then $F=(e+184,0)$, $H=(e,-17)$ and $G=(e+184,-17)$.
@@ -715,7 +715,7 @@ So the integer lengths are $24$ (one chord), $25$ to $29$ (two chords each, $10$
 
 __Symmetry.__ The perpendicular from $O$ to the line bisects both $AB$ and $CD$, so $CA=BD$. Call it $x$. Then $AD=AB+BD=x+2$, and $x(x+2)=20$, so $x^2+2x-20=0$ and $x=-1+\sqrt{21}$ (the positive root).
 
-__The answer.__ $CD=2x+2=2\sqrt{21}$. As a check, the line is at distance $\sqrt{4^2-1^2}=\sqrt{15}$ from $O$, so $CD=2\sqrt{6^2-15}=2\sqrt{21}$.`
+Therefore $CD=2x+2=2\sqrt{21}$. As a check, the line is at distance $\sqrt{4^2-1^2}=\sqrt{15}$ from $O$, so $CD=2\sqrt{6^2-15}=2\sqrt{21}$.`
     },
     "p-hmmt15n": {
       kind: "practice", slug: "2015-hmmt-november-general-4",
@@ -749,7 +749,7 @@ __The equation.__ $AP\cdot AM=\left(\tfrac12\right)^2$, so $AP=\dfrac{1/4}{\sqrt
 
 __Finding $CA$.__ $AB$ is a diameter, so $\angle ADB=90^\circ$; and $\angle ABC=90^\circ$ because $BC$ is tangent at $B$. In the right triangle $ABC$, $BD$ is the altitude to the hypotenuse, so $AB^2=AD\cdot AC$ (G1.4.3): $36^2=24\cdot AC$ and $AC=54$.
 
-__The answer.__ $CD=54-24=30$, so $CB^2=30\cdot54=1620$ and $CB=18\sqrt5$. Check: $AC^2-AB^2=2916-1296=1620$.`
+Hence $CD=54-24=30$, so $CB^2=30\cdot54=1620$ and $CB=18\sqrt5$. Check: $AC^2-AB^2=2916-1296=1620$.`
     },
     "p-bmmt25": {
       kind: "practice", slug: "2025-bmmt-individual-13",
@@ -770,7 +770,7 @@ __The answer.__ $CD=54-24=30$, so $CB^2=30\cdot54=1620$ and $CB=18\sqrt5$. Check
     "p-ahsme92": {
       kind: "practice", slug: "1992-ahsme-27",
       hints: [
-        String.raw`The two secants from $P$ give $PC$ and $PD$.`,
+        String.raw`What do the two secants from $P$ tell you about $PC$ and $PD$?`,
         String.raw`With $PD=2\,PB$ and a $60^\circ$ angle at $P$, what kind of triangle is $PBD$?`
       ],
       answer: "73", prompt: String.raw`Enter $r^2$.`,
@@ -792,7 +792,7 @@ Check with power: $OB^2=OM^2+BM^2=18$, and the {{ref:cor-inside}} requires $AB\c
     "p-hmmt08": {
       kind: "practice", slug: "2008-hmmt-february-geometry-6",
       hints: [
-        String.raw`The inscribed angle at $A$ fixes the central angle $\angle BOC$, and with it the radius.`,
+        String.raw`What does the inscribed angle at $A$ tell you about $\angle BOC$, and so about the radius?`,
         String.raw`$P$ is inside the circle on the chord $BC$.`
       ],
       answer: "sqrt(17)", prompt: String.raw`Enter $OP$.`,
@@ -880,8 +880,8 @@ __Check.__ With $T=(0,0)$, $\ell$ the $x$-axis and $P=(5,12)$, the center is $(0
     "rv-ahsme67": {
       kind: "practice", slug: "1967-ahsme-29",
       hints: [
-        String.raw`From $D$, the tangent $DA$ and the secant through the common point and $B$ give $a^2$ as a product.`,
-        String.raw`$AD\parallel BC$, so the two triangles at the common point are similar, and it divides $DB$ in the ratio $a:b$.`
+        String.raw`From $D$ there are a tangent, $DA$, and a secant through the common point and $B$. What do they say about $a^2$?`,
+        String.raw`$AD\parallel BC$. Which two triangles at the common point are similar, and in what ratio does that point divide $DB$?`
       ],
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`Let the lines meet at $X$ on the circle. From $D$, the tangent $DA$ and the secant $DXB$ give $a^2=DX\cdot DB$; from $C$, $b^2=CX\cdot CA$. Both tangents are perpendicular to $AB$, so $AD\parallel BC$ and triangles $XAD$ and $XCB$ are similar: $\dfrac{DX}{XB}=\dfrac{AD}{CB}=\dfrac ab$. Write $DX=ak$ and $XB=bk$. Then $a^2=ak(a+b)k$, so $k^2=\dfrac{a}{a+b}$, and in the right triangle $DAB$, $AB^2=DB^2-a^2=(a+b)^2k^2-a^2=a(a+b)-a^2=ab$. The diameter is $\sqrt{ab}$, choice (C).`
@@ -897,7 +897,7 @@ The same answer comes without coordinates: $DE^2=2r\cdot 1$, where $1$ is the di
       kind: "practice", slug: "2026-hmmt-february-geometry-4",
       hints: [
         String.raw`$T$ is on $AC$, and $TA$ is a radius of the circle through $A$, $X$ and $Y$. How does line $AB$ meet that circle?`,
-        String.raw`$AB$ is tangent at $A$, so the power of $B$ gives $AB$. Then write the power of $C$ using its distance to $T$.`
+        String.raw`$AB$ is tangent at $A$. What is the power of $B$, and how can the power of $C$ be expressed through its distance to $T$?`
       ],
       answer: "7sqrt(3)/3", prompt: String.raw`Enter $\ell$.`,
       solution: String.raw`__The hidden circle and its tangent.__ The circle $\Gamma$ with center $T$ and radius $\ell$ passes through $A$, $X$ and $Y$. $T$ lies on $AC$ and $AC\perp AB$, so $AB$ is perpendicular to the radius $TA$ at $A$: $AB$ is tangent to $\Gamma$ ({{ref:fig:right-triangle-circle}}).
@@ -913,8 +913,8 @@ __Check.__ With $A=(0,0)$, $B=(6,0)$ and $C=(0,6\sqrt3)$: $X=(4,2\sqrt3)$, $Y=(\
     "ch-duke19": {
       kind: "practice", slug: "2019-duke-math-meet-individual-8",
       hints: [
-        String.raw`Let line $AB$ meet the $x$-axis at $M$, and compare the power of $M$ with respect to the two circles.`,
-        String.raw`So $M$ is the midpoint of $PQ$, and the heights $12$ and $3$ give the ratio $MA:MB$.`
+        String.raw`Line $AB$ meets the $x$-axis at a point $M$. How do its powers with respect to the two circles compare?`,
+        String.raw`Where is $M$ on $PQ$? How do the heights $12$ and $3$ compare with $MA$ and $MB$?`
       ],
       answer: "315", prompt: String.raw`Enter $AB$.`,
       solution: String.raw`__The point that sees both circles.__ $A$ and $B$ are at different heights, so line $AB$ meets the $x$-axis at a point $M$, outside segment $AB$ (both points are above the axis). $M$ is on line $AB$, which meets each circle at $A$ and $B$, and on the $x$-axis, which is tangent to $C_1$ at $P$ and to $C_2$ at $Q$. So $MP^2=MA\cdot MB=MQ^2$: $MP=MQ$ ({{ref:fig:two-tangent-circles}}).
@@ -928,8 +928,8 @@ __The ratio.__ The heights of $A$ and $B$ above the axis are $12$ and $3$, and $
     "ch-aime23": {
       kind: "practice", slug: "2023-aime-ii-9",
       hints: [
-        String.raw`Let line $PQ$ meet $AB$ at $M$, and write the power of $M$ with respect to each circle.`,
-        String.raw`The radius to $A$ is perpendicular to $AB$, hence to the parallel chord $PX$, so $A$ lies directly over the midpoint of $PX$; likewise $B$ over the midpoint of $PY$.`
+        String.raw`Line $PQ$ meets $AB$ at a point $M$. What is its power with respect to each circle?`,
+        String.raw`The radius to $A$ is perpendicular to $AB$. What is it, then, to the chord $PX$, and where does that put $A$ relative to $PX$?`
       ],
       answer: "33", prompt: String.raw`Enter $m+n$.`,
       solution: String.raw`__The midpoint of $AB$.__ Line $PQ$ meets $AB$ at a point $M$. Its power with respect to $\omega_1$ is $MA^2=MP\cdot MQ$ (tangent $MA$), and with respect to $\omega_2$ it is $MB^2=MP\cdot MQ$. So $MA=MB$: $M$ is the midpoint of $AB$ ({{ref:fig:two-circles-trapezoid}}).
@@ -945,8 +945,8 @@ __The area.__ $\tfrac12(XY+AB)\cdot h=\tfrac12(24+12)\sqrt{15}=18\sqrt{15}$, so 
     "ch-aime22": {
       kind: "practice", slug: "2022-aime-i-11",
       hints: [
-        String.raw`From $A$ and from $C$, the secant along the diagonal gives the length of the tangents from that point.`,
-        String.raw`$AD$ and $BC$ are parallel tangents, so the height of the parallelogram is a diameter. Put the center at the origin and use the tangent lengths as horizontal distances.`
+        String.raw`From $A$ and from $C$ there are a secant along the diagonal and a tangent. What does each pair tell you?`,
+        String.raw`$AD$ and $BC$ are parallel tangents. What is the height of the parallelogram, and where are the points of tangency?`
       ],
       answer: "150", prompt: String.raw`Enter $m+n$.`,
       solution: String.raw`__Two tangent lengths from power.__ From $A$, the secant $APQ$ gives the square of the tangent length: $3\cdot12=36$, so the tangents from $A$ have length $6$. From $C$, $CQ\cdot CP=16\cdot25=400$, so the tangent from $C$ has length $20$.

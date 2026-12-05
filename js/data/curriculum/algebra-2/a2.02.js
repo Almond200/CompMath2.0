@@ -404,7 +404,7 @@ The bound is deliberately generous: when one number is far larger than another, 
     },
     "p-utah16": {
       kind: "practice", slug: "2016-utah-state-math-contest-junior-22",
-      hints: [String.raw`Raise all three numbers to the sixth power.`],
+      hints: [String.raw`All three numbers are close to $1$, under roots of orders $2$ and $3$. Which power removes both roots?`],
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`All three are positive, so raising them to the sixth power preserves their order:
 $$\begin{aligned}x^6&=(1+2\epsilon)^3=1+6\epsilon+12\epsilon^2+8\epsilon^3,\\ y^6&=(1+3\epsilon)^2=1+6\epsilon+9\epsilon^2,\\ z^6&=(1+\epsilon)^6=1+6\epsilon+15\epsilon^2+\dots,\end{aligned}$$
@@ -574,7 +574,7 @@ The constant $2$ in $4^x+2$ is what makes the pairing work: it equals $\sqrt4$, 
     },
     "p-pumac21": {
       kind: "practice", slug: "2021-pumac-division-a-algebra-1",
-      hints: [String.raw`Put $t=2^x$. One root of the resulting cubic is easy to guess.`],
+      hints: [String.raw`What does the equation become in $t=2^x$? Look for an obvious root.`],
       answer: "5",
       solution: String.raw`With $t=2^x>0$ the equation is $t^3-19t^2=2(16-25t)$, as long as $16-25t\ne0$, that is,
 $$t^3-19t^2+50t-32=0.$$
@@ -645,13 +645,13 @@ If $a>b$, the base $\tfrac ab$ exceeds $1$ and the exponent $a-b$ is positive, s
     },
     "r-aime10": {
       kind: "practice", slug: "2010-aime-i-3",
-      hints: [String.raw`Replace $y$ by $\tfrac34x$ and take the $x$-th root of both sides.`],
+      hints: [String.raw`With $y=\tfrac34x$, which root of both sides removes the exponent $x$?`],
       answer: "529",
       solution: String.raw`$x^y=y^x$ needs $x,y>0$ for real powers of a variable base, so take $x$-th roots (the exponent laws with $\tfrac1x$): $x^{y/x}=y$, that is, $x^{3/4}=\tfrac34x$. Dividing by $x^{3/4}$ gives $x^{1/4}=\tfrac43$, so $x=\left(\tfrac43\right)^4=\tfrac{256}{81}$ and $y=\tfrac34x=\tfrac{64}{27}=\tfrac{192}{81}$. Then $x+y=\tfrac{448}{81}$, in lowest terms since $448=2^6\cdot7$, and $r+s=529$.`
     },
     "ch-smt20": {
       kind: "practice", slug: "2020-smt-discrete-5",
-      hints: [String.raw`Write $16^{16^{16^{16}}}$ as a power of $2$, then compare exponents, and the exponents of the exponents.`],
+      hints: [String.raw`Which power of $2$ is $16^{16^{16^{16}}}$? How do towers of $2$ compare with it, level by level?`],
       answer: "7",
       solution: String.raw`Let $T_1=2$ and $T_{k+1}=2^{T_k}$, the tower of $k$ twos: $T_2=4$, $T_3=16$, $T_4=65536$. The right side is $16^{16^{16^{16}}}=2^{4\cdot16^{16^{16}}}$, and $4\cdot16^{16^{16}}=2^{2+4\cdot16^{16}}$, and $2+4\cdot16^{16}=2+2^{66}$.
 
@@ -667,7 +667,7 @@ The $867$ intervals for $n=0,1,\dots,866$ cover $1\le t<5^{867}$, which contains
     },
     "ch-ahsme85": {
       kind: "practice", slug: "1985-ahsme-27",
-      hints: [String.raw`Every $x_n$ is a power of $3$. Find its exponent.`],
+      hints: [String.raw`Every $x_n$ is a power of $3$. What is its exponent?`],
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`Write $x_n=3^{e_n}$. Then $e_1=\tfrac13$, and the recursion gives $3^{e_n}=\left(3^{e_{n-1}}\right)^{3^{1/3}}=3^{e_{n-1}\cdot3^{1/3}}$, so $e_n=e_{n-1}\cdot3^{1/3}$. Hence $e_n=\tfrac13\cdot3^{(n-1)/3}=3^{(n-4)/3}$.
 
@@ -675,7 +675,7 @@ For $n=4$, $e_4=1$ and $x_4=3$, an integer. For $n=1,2,3$ the exponents satisfy 
     },
     "ch-amc12": {
       kind: "practice", slug: "2012-amc-12a-24",
-      hints: [String.raw`All the bases and all the terms lie between $0$ and $1$. For such a base $c$, $c^t$ decreases as $t$ grows, and for a fixed exponent $t>0$, $c^t$ grows with $c$.`, String.raw`Show that the odd-numbered terms increase, the even-numbered terms decrease, and every odd-numbered term is less than every even-numbered term.`],
+      hints: [String.raw`All the bases and all the terms lie between $0$ and $1$. For such a base $c$, $c^t$ decreases as $t$ grows, and for a fixed exponent $t>0$, $c^t$ grows with $c$.`, String.raw`How do the odd-numbered terms move, how do the even-numbered terms move, and how do the two kinds compare?`],
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`Write $a_k=c_k^{a_{k-1}}$, where $c_k$ is the $k$-th base, and set $a_0=1$ so that $a_1=c_1^{a_0}$ too. The odd bases are $0.201<0.20101<0.2010101<\cdots$, increasing; the even bases are $0.2011>0.201011>0.20101011>\cdots$, decreasing; and every even base is greater than every odd base, since at the first place where their digits differ the even base has a $1$ and the odd base a $0$. All bases and all terms lie in $(0,1)$. We use two facts for $0<c<1$ and $t>0$: $c^t$ decreases as $t$ grows, and $c^t$ increases with $c$ ({{ref:thm-exp}}).
 

@@ -62,14 +62,18 @@ x_ = sp.symbols("x", nonnegative=True)
 r1, r2 = R_(4, 7) * x_, R_(3, 7) * (7 - x_)
 V["rv-chmmc12"] = sp.integrate(sp.pi * r1 ** 2, (x_, 0, 3)) + sp.integrate(sp.pi * r2 ** 2, (x_, 3, 7))
 
-# BMT 2020: coordinates; P circumcenter of AOC, Q second intersection of AP with the circle.
-O, A = M([0, 0]), M([-10, 0]); C = M([R_(-14, 5), R_(48, 5)])
-px, py = sp.symbols("px py", real=True)
-P = sp.solve([(px + 10) ** 2 + py ** 2 - px ** 2 - py ** 2, (px - C[0]) ** 2 + (py - C[1]) ** 2 - px ** 2 - py ** 2], [px, py], dict=True)[0]
-P = M([P[px], P[py]]); u = (P - A)
-s_ = sp.solve((A + t * u).dot(A + t * u) - 100, t); s_ = [v for v in s_ if v != 0][0]
-ratio = sp.nsimplify((P - A).norm() / (s_ * u).norm())
-V["rv-bmt20"] = sp.fraction(ratio)[0] + sp.fraction(ratio)[1]
+# AMC 12B 2021 Spring #11: coordinates; D on line BP with AD || BC, E on line BP with CE || AB.
+Bs, Cs, As = M([0, 0]), M([14, 0]), M([5, 12])
+assert (dist(As, Bs), dist(Bs, Cs), dist(As, Cs)) == (13, 14, 15)
+Ps = As + R_(1, 3) * (Cs - As)                          # PC = 10, AP = 5
+assert dist(Ps, Cs) == 10
+k1, k2 = sp.symbols("k1 k2")
+Ds = k1 * Ps; Es = k2 * Ps                              # points of line BP
+k1v = sp.solve((Ds - As)[1] * (Cs - Bs)[0] - (Ds - As)[0] * (Cs - Bs)[1], k1)[0]   # AD parallel to BC
+k2v = sp.solve((Es - Cs)[1] * (As - Bs)[0] - (Es - Cs)[0] * (As - Bs)[1], k2)[0]   # CE parallel to AB
+DE = sp.simplify(dist(Ds.subs(k1, k1v), Es.subs(k2, k2v)))
+LETTER["2021-spring-amc-12b-11"] = ("D", DE); V["rv-amc21sp"] = "D"
+assert sp.simplify(DE - 12 * S(2)) == 0 and sp.simplify(dist(Bs, Ps) - 8 * S(2)) == 0
 
 # Polar triangle: convert and use the shoelace formula.
 pol = lambda r, a: (r * sp.cos(a), r * sp.sin(a))
@@ -138,39 +142,37 @@ f = (Pc - Qc).dot(Pc - Qc)
 crit = sp.solve([sp.diff(f, s1), sp.diff(f, s2)], [s1, s2], dict=True)[0]
 V["rv-cube"] = sp.sqrt(sp.simplify(f.subs(crit)))
 
-# HMMT February 2013 #5: build a triangle with A=45 and AM=2MD numerically, then measure angle AOD.
-# Circumcircle unit; A fixed; B, C with angle A = 45 means arc BC = 90 degrees. Solve for the position.
+# AMC 12A 2012 #16: C2 centered at the origin with radius rho; O=(rho,0), X and Y at angles +-al, Z at angle be
+# (order X, O, Y, Z). Solve the three given lengths numerically and read off r = OX.
 import mpmath as mp
-def resid(ph, a_ang):
-    Ac = M([mp.cos(a_ang), mp.sin(a_ang)]); Bc = M([mp.cos(ph), mp.sin(ph)]); Cc_ = M([mp.cos(ph + mp.pi / 2), mp.sin(ph + mp.pi / 2)])
-    Mc = (Bc + Cc_) / 2; d = Mc - Ac
-    # second intersection of line A + s d with unit circle: s = -2 A.d/|d|^2
-    s_end = -2 * Ac.dot(d) / d.dot(d)
-    return float(s_end - mp.mpf(3) / 2), Ac, Ac + s_end * d
-# A on the major arc (angle 45 is inscribed on the minor arc BC of 90 degrees); fix B, C and move A.
-best = None
-for k in range(1, 2000):
-    a_ang = mp.pi / 2 + mp.mpf(k) / 2000 * (3 * mp.pi / 2)
-    r_, Ac, Dc = resid(0, a_ang)
-    if best is not None and (best[0] > 0) != (r_ > 0):
-        lo, hi = best[1], a_ang
-        for _ in range(80):
-            mid = (lo + hi) / 2
-            rm = resid(0, mid)[0]
-            if (rm > 0) == (resid(0, lo)[0] > 0): lo = mid
-            else: hi = mid
-        _, Ac, Dc = resid(0, lo)
-        break
-    best = (r_, a_ang)
-V["rv-hmmt13"] = sp.nsimplify(float(Ac.dot(Dc)), tolerance=1e-10, rational=True)
+mp.mp.dps = 40
+chord = lambda rho, a, b: 2 * rho * mp.sin(abs(a - b) / 2)
+def eqs(rho, al, be):
+    return [chord(rho, 0, be) - 11, chord(rho, al, be) - 13, chord(rho, -al, be - 2 * mp.pi) - 7]
+sol = mp.findroot(eqs, (6, 1.5, 3.5))
+rho_, al_, be_ = sol
+assert al_ < be_ < 2 * mp.pi - al_                      # Z on the arc away from O
+r_ = chord(rho_, 0, al_)
+assert r_ < 11                                          # Z is outside C1
+r2 = sp.nsimplify(float(r_ ** 2), tolerance=1e-12, rational=True)
+LETTER["2012-amc-12a-16"] = ("E", sp.sqrt(r2)); V["rv-amc12"] = "E"
+assert r2 == 30
 
-# AMC 12B 2024 #23: octagon side 1, V above center with AV perpendicular to DV.
-Rr2 = 1 / (2 - 2 * sp.cos(sp.pi / 4))
-Ao = M([sp.sqrt(Rr2), 0, 0]); Do = M([sp.sqrt(Rr2) * sp.cos(3 * sp.pi / 4), sp.sqrt(Rr2) * sp.sin(3 * sp.pi / 4), 0])
-h = sp.symbols("h", positive=True); Vo = M([0, 0, h])
-h2 = sp.solve((Ao - Vo).dot(Do - Vo), h)[0] ** 2
-LETTER["2024-amc-12b-23"] = ("B", sp.nsimplify(sp.simplify(h2))); V["rv-amc24"] = "B"
-assert sp.simplify(h2 - (1 + S(2)) / 2) == 0
+# PUMaC 2012 A7: build the cyclic quadrilateral 7, 15, 24, 20 from its central angles, then the octahedron.
+sides = [7, 15, 24, 20]
+Rq = mp.findroot(lambda R: sum(2 * mp.asin(mp.mpf(s_) / (2 * R)) for s_ in sides) - 2 * mp.pi, 13)
+angs, a0 = [], mp.mpf(0)
+for s_ in sides:
+    angs.append(a0); a0 += 2 * mp.asin(mp.mpf(s_) / (2 * Rq))
+Q = [(Rq * mp.cos(a), Rq * mp.sin(a)) for a in angs]
+areaQ = abs(sum(Q[i][0] * Q[(i + 1) % 4][1] - Q[(i + 1) % 4][0] * Q[i][1] for i in range(4))) / 2
+hq = mp.mpf(1040) / (2 * areaQ / 3)                     # two pyramids of height h on the base
+apex = [(0, 0, hq), (0, 0, -hq)]
+total = sum(mp.sqrt(sum((p_[i] - q_[i]) ** 2 for i in range(2))) for p_, q_ in zip(Q, Q[1:] + Q[:1]))
+total += sum(mp.sqrt(v[0] ** 2 + v[1] ** 2 + w[2] ** 2) for v in Q for w in apex)
+tot = sp.nsimplify(float(total), tolerance=1e-12, rational=True)
+assert tot == R_(538, 3) and abs(Rq - mp.mpf(25) / 2) < 1e-30
+V["rv-pumac12"] = sp.fraction(tot)[0] + sp.fraction(tot)[1]
 
 # AMC 12B 2021 Fall #24: coordinates.
 Ba, Ca = M([0, 0]), M([24, 0]); axa = R_(121 - 400 + 576, 48); Aa2 = M([axa, sp.sqrt(121 - axa ** 2)])
@@ -260,19 +262,23 @@ region = sp.nsimplify(sp.simplify(region))
 assert sp.simplify(region - (294 * sp.pi - 81 * S(3))) == 0
 V["rv-aime95c"] = 294 + 81 + 3
 
-# HMMT November 2018 #8: solve for D, E on the unit circle numerically, then scale.
-def areas(al):
-    # unit circumradius; A at 90 deg, B at 210, C at 330; E on minor arc AC, D on minor arc AB
-    a0 = mp.pi / 2
-    Ap_ = (mp.cos(a0), mp.sin(a0)); Bp_ = (mp.cos(a0 + 2 * mp.pi / 3), mp.sin(a0 + 2 * mp.pi / 3)); Cp_ = (mp.cos(a0 - 2 * mp.pi / 3), mp.sin(a0 - 2 * mp.pi / 3))
-    Ep = (mp.cos(a0 - 2 * al), mp.sin(a0 - 2 * al)); Dp = (mp.cos(a0 + (2 * mp.pi / 3 - 2 * al)), mp.sin(a0 + (2 * mp.pi / 3 - 2 * al)))
-    ar_ = lambda P_, Q_, R__: abs((Q_[0] - P_[0]) * (R__[1] - P_[1]) - (R__[0] - P_[0]) * (Q_[1] - P_[1])) / 2
-    assert abs(mp.sqrt((Dp[0] - Ep[0]) ** 2 + (Dp[1] - Ep[1]) ** 2) - mp.sqrt(3)) < 1e-20
-    return ar_(Ap_, Bp_, Ep), ar_(Ap_, Cp_, Dp), ar_(Ap_, Bp_, Cp_)
-mp.mp.dps = 40
-al = mp.findroot(lambda q: areas(q)[0] / areas(q)[1] - mp.mpf(3) / 4, 0.2)
-abe, acd, abc = areas(al)
-V["rv-hmmt18"] = sp.nsimplify(float(abc * 3 / abe), tolerance=1e-12, rational=True)
+# AIME I 2021 #11: cyclic quadrilateral 4, 5, 6, 7 on a circle; feet of the perpendiculars to the diagonals.
+sides = [4, 5, 6, 7]
+Rq = mp.findroot(lambda R: sum(2 * mp.asin(mp.mpf(s_) / (2 * R)) for s_ in sides) - 2 * mp.pi, 4)
+angs, a0 = [], mp.mpf(0)
+for s_ in sides:
+    angs.append(a0); a0 += 2 * mp.asin(mp.mpf(s_) / (2 * Rq))
+Aq, Bq, Cq, Dq = [mp.matrix([Rq * mp.cos(a), Rq * mp.sin(a)]) for a in angs]
+dot = lambda u, v: u[0] * v[0] + u[1] * v[1]
+def foot(X, P1, P2):
+    d = P2 - P1
+    return P1 + (dot(X - P1, d) / dot(d, d)) * d
+A1, C1 = foot(Aq, Bq, Dq), foot(Cq, Bq, Dq); B1, D1 = foot(Bq, Aq, Cq), foot(Dq, Aq, Cq)
+ln = lambda u: mp.sqrt(dot(u, u))
+per = ln(B1 - A1) + ln(C1 - B1) + ln(D1 - C1) + ln(A1 - D1)
+per = sp.nsimplify(float(per), tolerance=1e-12, rational=True)
+assert per == R_(242, 59)
+V["rv-aime21"] = sp.fraction(per)[0] + sp.fraction(per)[1]
 
 # AMC 12A 2017 #24: coordinates on a circle with the four given sides.
 cA = sp.symbols("cA")

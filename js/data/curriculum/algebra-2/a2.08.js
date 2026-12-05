@@ -326,7 +326,7 @@ __A warning.__ Here the formulas $\sqrt{\dfrac{4x-5}{x-1}}$ and $\dfrac1{\sqrt{4
 
 __Why it always cycles.__ $f$ is defined for $x\ne1$. Then $f(f(x))=\dfrac1{1-\frac1{1-x}}=\dfrac{1-x}{-x}=\dfrac{x-1}x$, which also needs $f(x)\ne1$, that is $x\ne0$; and $f\bigl(f(f(x))\bigr)=\dfrac1{1-\frac{x-1}x}=x$, which needs $\frac{x-1}x\ne1$, true for every $x$. So $f^{[3]}(x)=x$ for every $x$ except $0$ and $1$: $f^{[3]}$ is the identity on its domain, not on all real numbers ($0\mapsto1\mapsto$ undefined).
 
-__The answer.__ The values reached from $2$ are $2,-1,\tfrac12$, never $0$ or $1$, so the cycle applies at every step. $100=3\cdot33+1$, so $f^{[100]}(2)=f(2)=-1$.`
+The values reached from $2$ are $2,-1,\tfrac12$, never $0$ or $1$, so the cycle applies at every step. $100=3\cdot33+1$, so $f^{[100]}(2)=f(2)=-1$.`
     },
     "p-utah10": {
       kind: "practice", slug: "2010-utah-state-math-contest-senior-18",
@@ -396,7 +396,7 @@ __Domains.__ $f$ never takes the value $2$ (that would need $-1=6$), so $2$ is o
 
 __Solve.__ $y=(x-2)^2-3$ gives $(x-2)^2=y+3$, and since $x-2\ge0$ we take the nonnegative root: $x=2+\sqrt{y+3}$.
 
-__The answer.__ $f^{-1}(x)=2+\sqrt{x+3}$, with domain $x\ge-3$, the range of $f$. Taking $x\le2$ instead would give $2-\sqrt{x+3}$: the sign of the root records which half was kept.`
+So $f^{-1}(x)=2+\sqrt{x+3}$, with domain $x\ge-3$, the range of $f$. Taking $x\le2$ instead would give $2-\sqrt{x+3}$: the sign of the root records which half was kept.`
     },
     "c-restrict": {
       kind: "checkpoint",
@@ -480,7 +480,7 @@ __The general rule.__ By {{ref:thm-selfinv}}, $\dfrac{ax+b}{cx+d}$ with $ad-bc\n
 
 __Its properties.__ $h$ is increasing (a sum of increasing functions), so it is one-to-one; and $h$ is odd, so its inverse is odd.
 
-__The answer.__ $x-1=h^{-1}(-1)=-h^{-1}(1)=-(y-1)$. So $x+y=2$, choice (B), without solving either cubic.`
+Hence $x-1=h^{-1}(-1)=-h^{-1}(1)=-(y-1)$. So $x+y=2$, choice (B), without solving either cubic.`
     },
     "ex-meet": {
       kind: "example",
@@ -601,7 +601,7 @@ __Check.__ $P(x)=x^2-\tfrac12x-\tfrac32$ has roots $\tfrac32$ and $-1$, and $P(1
 
 __Vieta.__ The roots of $P$ add to $2h=-108$: $2q+20=-108$, $q=-64$. The roots of $Q$ add to $2k=-38$: $2p+34=-38$, $p=-36$.
 
-__The answer.__ $p+q=-100$, choice (A).`
+So $p+q=-100$, choice (A).`
     },
     "ch-aime97": {
       kind: "practice", slug: "1997-aime-12",
@@ -619,7 +619,7 @@ __The missing value.__ $f$ is one-to-one on its domain $x\ne\tfrac ac$, and $f$ 
 
 __Iterate.__ $f(x+1)-3=\tfrac12\bigl(f(x)-3\bigr)$, so the distance from $3$ halves at each step: $f(n)-3=\dfrac{f(1)-3}{2^{n-1}}=\dfrac1{2^{n-1}}$.
 
-__The answer.__ $f(100)=3+\dfrac1{2^{99}}$.`
+So $f(100)=3+\dfrac1{2^{99}}$.`
     },
     "ch-pumac11": {
       kind: "practice", slug: "2011-pumac-division-a-algebra-5",
@@ -638,7 +638,7 @@ $$\begin{gathered}f^{[2]}(z)=\frac{\phi-z}{\phi^2-\phi z-1}=\frac{\phi-z}{\phi(1
 $$\begin{aligned}f^{[4]}(z)&=\frac{1-\phi z}{\phi(1-\phi z)-\phi(1-z)}\\&=\frac{1-\phi z}{\phi(1-\phi)z}=\phi-\frac1z,\end{aligned}$$
 using $\phi(1-\phi)=\phi-\phi^2=-1$. Then $f^{[5]}(z)=\dfrac1{\phi-\left(\phi-\frac1z\right)}=z$: five steps return $z$ to itself, for every $z$ whose values never reach $\phi$, where $f$ is undefined. The excluded points are $\phi$ and the points that lead to it, $0\mapsto\tfrac1\phi\mapsto1\mapsto\phi$. The values from $2$ avoid them (none of the computed iterates at $2$ is $0$, $\tfrac1\phi$, $1$ or $\phi$).
 
-__The answer.__ $2019=5\cdot403+4$, so $f^{[2019]}(2)=f^{[4]}(2)=\phi-\tfrac12=\dfrac{2\phi-1}2$, choice (C).`
+Since $2019=5\cdot403+4$, $f^{[2019]}(2)=f^{[4]}(2)=\phi-\tfrac12=\dfrac{2\phi-1}2$, choice (C).`
     }
   },
   review: { title: "Review Problems", items: ["r-lehigh05", "p-ahsme74", "r-ahsme52", "r-log", "r-domain", "p-ahsme58", "r-inv-comp", "r-ahsme83", "r-quad-inverse", "p-columbus20", "r-iterate", "r-graph-sym", "r-idempotent", "r-oneone-proof"] },

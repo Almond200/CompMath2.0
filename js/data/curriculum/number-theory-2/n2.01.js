@@ -334,7 +334,7 @@ $$\begin{gathered}a\equiv1\ (2),\ a\equiv0\ (3),\ a\equiv0\ (5);\\b\equiv0\ (2),
 
 __Solve each system modulo $30$.__ $a$ is an odd multiple of $15$: $a=15$. $b$ is a multiple of $10$ that is $1$ more than a multiple of $3$: $b=10$. $c$ is a multiple of $6$ that is $1$ more than a multiple of $5$: $c=6$.
 
-__The answer.__ $n=2^{15}3^{10}5^6$ and $a+b+c=31$. The CRT appears because each exponent must satisfy three conditions with coprime moduli $2,3,5$.`
+So $n=2^{15}3^{10}5^6$ and $a+b+c=31$. The CRT appears because each exponent must satisfy three conditions with coprime moduli $2,3,5$.`
     },
     "p-amc06": {
       kind: "practice", slug: "2006-amc-8-23",
@@ -381,7 +381,7 @@ __Note the modulus.__ The answer is unique modulo $\operatorname{lcm}(4,6)=12$, 
 
 __Merge.__ The moduli are not coprime, but the conditions agree (they all say the same thing), so by {{ref:thm-compat}} they merge into $n\equiv3\pmod L$ with $L=\operatorname{lcm}(3,4,\dots,9)=2^3\cdot3^2\cdot5\cdot7=2520$.
 
-__The answer.__ The solutions are $3, 2523, 5043,\dots$; the next after $3$ is $2523$.`
+The solutions are $3, 2523, 5043,\dots$; the next after $3$ is $2523$.`
     },
     "p-ahsme51": {
       kind: "practice", slug: "1951-ahsme-37",
@@ -493,7 +493,7 @@ __Modulo $5$ and $9$.__ $(x-1)(x+1)$ must be divisible by $5$ (or $9$). The two 
 
 __Modulo $16$.__ Here both factors are even, so the argument changes: $x$ odd, and $(x-1)(x+1)$ is a product of two consecutive even numbers, one of which is divisible by $4$. Checking the odd residues, $x\equiv1,7,9,15\pmod{16}$: $4$ solutions.
 
-__The answer.__ $4\cdot2\cdot2=16$ residues modulo $720$. The range $0\le n\le720$ adds only $720\equiv0$, which is not a solution, so the count is $16$.`
+This gives $4\cdot2\cdot2=16$ residues modulo $720$. The range $0\le n\le720$ adds only $720\equiv0$, which is not a solution, so the count is $16$.`
     },
     "p-lehigh11": {
       kind: "practice", slug: "2011-lehigh-math-contest-21",
@@ -602,7 +602,7 @@ __Combine.__ $n\equiv5\pmod{14}$ and $n\equiv3\pmod5$: $n=5+14t$, $4t\equiv3$, $
 
 __Reduce modulo each prime.__ Modulo $5$: $403\equiv3$, so $3a\equiv1$ and $a\equiv2$. Modulo $13$: $155\equiv12\equiv-1$, so $-b\equiv1$ and $b\equiv12$. With $0\le a<5$ and $0\le b<13$: $a=2$, $b=12$. (Then $65c=1-806-1860=-2665$ and $c=-41$, an integer, as it must be.)
 
-__The answer.__ $a+b=14$. The decomposition is the CRT in disguise: $\frac a5+\frac b{13}+\frac c{31}$ with prescribed numerators modulo $5$ and $13$ is the construction formula of {{ref:thm-crt}} read backward.`
+So $a+b=14$. The decomposition is the CRT in disguise: $\frac a5+\frac b{13}+\frac c{31}$ with prescribed numerators modulo $5$ and $13$ is the construction formula of {{ref:thm-crt}} read backward.`
     },
     "ch-hmmt20f": {
       kind: "practice", slug: "2020-hmmt-february-combinatorics-2",
@@ -618,7 +618,7 @@ __Modulo $2$:__ $a+b+c\equiv0$ and $b\equiv0$, which some $b,c$ satisfy for ever
 
 __Modulo $13$:__ $a+10b+2c\equiv2$ and $2a+5b+c\equiv8$. Doubling the second, $4a+10b+2c\equiv16$; subtracting the first, $3a\equiv14\equiv1$, so $a\equiv3^{-1}\equiv9$. Conversely, for $a\equiv9$ choose any $b$ and then $c\equiv8-2a-5b$ from the second; the first then holds automatically.
 
-__The answer.__ $a\equiv9\pmod{13}$ with $1\le a\le26$: $a=9,22$, sum $31$.`
+Then $a\equiv9\pmod{13}$ with $1\le a\le26$: $a=9,22$, sum $31$.`
     },
     "ch-hmmt21": {
       kind: "practice", slug: "2021-hmmt-february-algebra-and-number-theory-3",

@@ -442,7 +442,7 @@ In a chain, once an element is in $T$, everything after it must be in $T$. So $T
     },
     "p-hmmt05": {
       kind: "practice", slug: "2005-hmmt-february-combinatorics-2",
-      hints: [String.raw`Fix the smallest element. Which elements are then free to be in or out?`],
+      hints: [String.raw`Once the smallest element is chosen, which elements are free to be in or out?`],
       answer: "1365",
       solution: String.raw`Let the smallest element be $a$; then the largest is $13-a$, which needs $a<13-a$, so $a\le6$ (a one-element set would need $2a=13$). The elements strictly between $a$ and $13-a$, of which there are $12-2a$, are each in or out freely. So the count is
 $$\begin{aligned}\sum_{a=1}^{6}2^{12-2a}&=2^{10}+2^8+2^6+2^4+2^2+2^0\\&=1365.\end{aligned}$$`
@@ -710,7 +710,7 @@ Altogether the bad families number $4+3\cdot12=40$, and $256-40=216$ are disting
     },
     "ch-aime93": {
       kind: "practice", slug: "1993-aime-8",
-      hints: [String.raw`Count ordered pairs first. Which ordered pairs are counted only once when the order is forgotten?`],
+      hints: [String.raw`How do the counts of ordered and unordered pairs differ? Which ordered pairs have no partner?`],
       answer: "365",
       solution: String.raw`__Ordered pairs.__ For $A\cup B=S$, each of the six elements is in $A$ only, in $B$ only, or in both: $3^6=729$ ordered pairs $(A,B)$.
 
@@ -718,7 +718,7 @@ __Forgetting the order.__ A pair with $A\ne B$ is counted twice, as $(A,B)$ and 
     },
     "ch-amc11": {
       kind: "practice", slug: "2011-amc-12a-21",
-      hints: [String.raw`$f_n(x)$ is defined exactly when $x\le n^2$ and $\sqrt{n^2-x}$ is in the domain of $f_{n-1}$. Find the domains one at a time.`],
+      hints: [String.raw`When is $f_n(x)$ defined, in terms of the domain of $f_{n-1}$?`],
       answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`Let $D_n$ be the domain of $f_n$. Then $x\in D_n$ exactly when $x\le n^2$ and $\sqrt{n^2-x}\in D_{n-1}$.
 
@@ -747,7 +747,7 @@ So $a=0$ and $a=-4$: two values, choice (C).`
     },
     "ch-aime13": {
       kind: "practice", slug: "2013-aime-ii-11",
-      hints: [String.raw`Let $c$ be the constant value. Show that $f(c)=c$, and that $f$ sends every element of its image to $c$.`, String.raw`Count by the image $I$ of $f$: the elements of $I$ other than $c$ must each be the image of something outside $I$.`],
+      hints: [String.raw`Let $c$ be the constant value. What are $f(c)$, and $f$ of an element of the image?`, String.raw`Look at the image $I$ of $f$. What must be true of its elements other than $c$?`],
       answer: "399",
       solution: String.raw`__Structure.__ Let $f(f(x))=c$ for all $x$, and let $I$ be the image of $f$. For $y\in I$, say $y=f(x)$, we have $f(y)=f(f(x))=c$: every element of the image goes to $c$. In particular $c\in I$, so $f(c)=c$. Conversely, if $f(c)=c$, every element of $I$ goes to $c$, and every element of $A$ goes into $I$, then $f(f(x))=c$ for all $x$.
 
