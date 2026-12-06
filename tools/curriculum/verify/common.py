@@ -7,6 +7,8 @@ A chapter script recomputes each answer independently of the written solution an
   equals it under the app's own answer comparison (js/learn-answer.js);
 - checks every contest problem against the stored live key: a letter key against LETTER[slug] =
   (letter, value of that choice), a value key against the verified value;
+- compares a stored key the app's numerical check cannot read (KEY_FORMS: slug -> note, for example a
+  "formal-log" key such as log(2007/2006), whose base is the statement's) exactly with sympy instead;
 - reports, without failing, the keys listed in KNOWN_KEY_ISSUES (a stored key that the independent
   computation contradicts; the chapter uses the verified value and the owner is told).
 """
@@ -54,10 +56,12 @@ def _same_all(pairs):
 
 def num(v):
     """A sympy value as a high-precision decimal string the answer comparison can read."""
-    return str(sp.N(v, 15)) if not isinstance(v, str) else v
+    if isinstance(v, str): return v
+    if isinstance(v, int) or isinstance(v, sp.Integer): return str(int(v))   # exact, however large
+    return str(sp.N(v, 15))
 
-def finish(chapter_key, V, LETTER=None, KNOWN_KEY_ISSUES=None):
-    LETTER = LETTER or {}; KNOWN_KEY_ISSUES = KNOWN_KEY_ISSUES or {}
+def finish(chapter_key, V, LETTER=None, KNOWN_KEY_ISSUES=None, KEY_FORMS=None):
+    LETTER = LETTER or {}; KNOWN_KEY_ISSUES = KNOWN_KEY_ISSUES or {}; KEY_FORMS = KEY_FORMS or {}
     items, keys, errors = _items(chapter_key), live_keys(), []
     checks = []   # (kind, item id, a, b, variable)
     vstr = lambda iid, it: str(V[iid]).replace("**", "^") if it.get("variable") else num(V[iid])
@@ -77,6 +81,12 @@ def finish(chapter_key, V, LETTER=None, KNOWN_KEY_ISSUES=None):
         if slug in KNOWN_KEY_ISSUES:
             print(f"KEY ISSUE ({iid}, {slug}): {KNOWN_KEY_ISSUES[slug]}; live key {live!r}"); continue
         if live is None: errors.append(f"{iid}: {slug} has no live key"); continue
+        if slug in KEY_FORMS:
+            want = V[iid] if isinstance(V[iid], sp.Basic) else sp.nsimplify(V[iid])
+            ok = any(sp.simplify(sp.sympify(k.replace("^", "**")) - want) == 0 for k in (live if isinstance(live, list) else [live]))
+            print(f"KEY FORM ({iid}, {slug}): {KEY_FORMS[slug]}; live key {live!r} {'equals' if ok else 'DIFFERS FROM'} the verified value")
+            if not ok: errors.append(f"{iid}: live key {live!r} != verified {V[iid]}")
+            continue
         if slug in LETTER:
             letter, val = LETTER[slug]
             if live != letter: errors.append(f"{iid}: live key {live} != {letter}")

@@ -19,7 +19,7 @@ This chapter moves between the two descriptions of each curve, the distance cond
 
 - The distance formula and the equation of a circle; completing the square (G1.8, Chapter G2.6).
 - The quadratic formula, the discriminant and Vieta's formulas (Algebra I and II).
-- The Cauchy–Schwarz and AM–GM inequalities for two or more terms (A2.11).
+- The AM–GM (A2.11) and Cauchy–Schwarz (A2.12) inequalities for two or more terms.
 - Sine and cosine of a sum and the double-angle formulas (A2.16, A2.17), for Section G2.9.7.`
   },
   sections: {

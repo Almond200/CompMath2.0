@@ -26,7 +26,7 @@ The second internal batch of Geometry II's completion (authorized by the owner o
 |---|---|---|
 | Distance formula; circle equation; completing the square | G1.8, G2.6 | G2.9 throughout |
 | Quadratic discriminant and Vieta | A1, A2 | G2.9.5, G2.10.5 |
-| Cauchy–Schwarz (two terms), AM–GM | A2.11 | G2.9.5 |
+| Cauchy–Schwarz (two terms), AM–GM | A2.12, A2.11 | G2.9.5 |
 | Sine, cosine, sum formulas, double angle | A2.15–A2.17 | G2.9.7, G2.10.3, G2.11 |
 | Law of cosines | G2.7.5 | G2.11.6 |
 | Polar form of complex numbers (contrast only) | A2.20 | G2.11.1 |

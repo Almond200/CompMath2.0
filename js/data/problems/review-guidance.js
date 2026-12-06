@@ -13822,5 +13822,47 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2016-mbmt-upper-algebra-8": {
+    "practiceCard": "functional-substitution",
+    "insight": "Choose inputs that make one side simple: x=0 pins f(0), x=y=1 pins f(1), and y=1 turns the equation into a formula for f(x).",
+    "check": "Put f(x)=kx back into f(x)f(y)−f(xy)=xy: it holds exactly when k²−k=1, so f(2016) takes both values 2016k.",
+    "diagnostic": {
+      "question": "Which step in finding M − m needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Choosing the substitutions",
+          "task": "List what x=0, x=y=1 and y=1 each turn the equation into.",
+          "card": "functional-substitution"
+        },
+        "starting": {
+          "label": "Finding f(0)",
+          "task": "Put x=0, factor f(0)(f(y)−1)=0, and explain why f(y)=1 for every y is impossible."
+        },
+        "recognition": {
+          "label": "Getting a formula for f(x)",
+          "task": "Put y=1 and solve (f(1)−1)f(x)=x for f(x); then use k²−k=1 to write 1/(k−1) as k."
+        },
+        "carelessness": {
+          "label": "Writing the radical",
+          "task": "Compute 2016k₁−2016k₂ for k=(1±√5)/2 and keep the factor 2016 outside the root."
+        },
+        "timing": {
+          "label": "Checking both functions",
+          "task": "Substitute f(x)=kx into the equation for each root k and confirm both work."
+        },
+        "connect": {
+          "label": "I understood the steps but could not connect them.",
+          "task": "Find f(0), then f(1), then f(x) in terms of f(1), then check, and only then compare the two values of f(2016)."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you guessed f(x)=kx, also prove that no other function works, starting from y=1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };
