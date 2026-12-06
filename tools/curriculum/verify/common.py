@@ -56,7 +56,9 @@ def _same_all(pairs):
 
 def num(v):
     """A sympy value as a high-precision decimal string the answer comparison can read."""
-    return str(sp.N(v, 15)) if not isinstance(v, str) else v
+    if isinstance(v, str): return v
+    if isinstance(v, int) or isinstance(v, sp.Integer): return str(int(v))   # exact, however large
+    return str(sp.N(v, 15))
 
 def finish(chapter_key, V, LETTER=None, KNOWN_KEY_ISSUES=None, KEY_FORMS=None):
     LETTER = LETTER or {}; KNOWN_KEY_ISSUES = KNOWN_KEY_ISSUES or {}; KEY_FORMS = KEY_FORMS or {}
