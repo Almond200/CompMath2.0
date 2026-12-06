@@ -56,4 +56,4 @@ Volume II's level (§12): AMC 10/12 to AIME. Problems rated below about 1100 are
 | Chapter | Stage | Notes |
 |---|---|---|
 | A2.13 | S4 | Written 2026-12-06 ([packet](../packets/A2.13.md)): 19 Examples, 8 Checkpoints, 26 Practice, 13 Review, 6 Challenge, 1 figure; 49 values verified. |
-| A2.14 | S0 | Next. |
+| A2.14 | S4 | Written 2026-12-06 ([packet](../packets/A2.14.md)): 13 Examples, 8 Checkpoints, 22 Practice, 12 Review, 6 Challenge, 1 figure; 44 values verified. **Batch 10 is complete.** |
