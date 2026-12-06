@@ -54,6 +54,6 @@ Volume II's level (§12): AMC 10/12 to AIME. The archive has about 110 unplaced 
 | Chapter | Stage | Notes |
 |---|---|---|
 | A2.18 | S4 | Written and verified 2026-12-06 ([packet](../packets/A2.18.md)): 12 Examples, 7 Checkpoints, 23 Practice, 13 Review, 6 Challenge, 6 figures. |
-| A2.19 | S0 | Next. Start from the 28 problems A2.18's packet sends here (§5, "Considered and not placed"). |
-| A2.20 | S0 | |
+| A2.19 | S4 | Written and verified 2026-12-06 ([packet](../packets/A2.19.md)): 16 Examples, 6 Checkpoints, 23 Practice, 12 Review, 6 Challenge, 5 figures. The 2020 Columbus 39 key is corrected to (d) on the way. |
+| A2.20 | S0 | Next. 2005 AIME II 9 and 2012 AIME I 6 come from A2.19's packet (§5). |
 | A2.21 | S0 | |

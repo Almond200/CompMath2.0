@@ -10861,7 +10861,7 @@ window.MATH_PROBLEM_DB = [
   { ref: "2020 Columbus State Tournament, Problem 36", cards: [], strategy: "", offtree: "calculus" },
   { ref: "2020 Columbus State Tournament, Problem 37", cards: ["telescoping"], strategy: "", tree: ["alg.seq.sum.telescope"] },
   { ref: "2020 Columbus State Tournament, Problem 38", cards: [], strategy: "", tree: ["nt.mod.basic.arith"] },
-  { ref: "2020 Columbus State Tournament, Problem 39", cards: ["double-angle"], strategy: "", tree: ["alg.trig.eq.solve"] },
+  { ref: "2020 Columbus State Tournament, Problem 39", cards: ["reduction-identities"], strategy: "", tree: ["alg.trig.eq.solve"] },
   { ref: "2020 Columbus State Tournament, Problem 40", cards: ["prism-pyramid-volumes"], strategy: "", tree: ["geo.solid.round.pyramid"] },
   { ref: "2020 Columbus State Tournament, Problem 41", cards: ["sfft"], strategy: "", tree: ["nt.dio.factor.sfft"] },
   { ref: "2020 Columbus State Tournament, Problem 42", cards: ["pigeonhole"], strategy: "", tree: ["nt.mod.basic.arith"] },
