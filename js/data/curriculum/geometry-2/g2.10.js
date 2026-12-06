@@ -17,7 +17,7 @@ Chapter G2.9 described curves by equations in $x$ and $y$, a description of wher
 
 - Lines, distances and circles in coordinates (G1.8, Chapter G2.6); conics and their equations (Chapter G2.9).
 - Sine and cosine, $\cos^2t+\sin^2t=1$, the sum and double-angle formulas, radian measure (A2.15–A2.17).
-- The vertex of a quadratic and the discriminant; Cauchy–Schwarz (A2.11).`
+- The vertex of a quadratic and the discriminant; Cauchy–Schwarz (A2.12).`
   },
   sections: {
     "G2.10.1": {

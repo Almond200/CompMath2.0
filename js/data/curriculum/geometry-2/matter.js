@@ -92,7 +92,7 @@ Sections G2.9.6, G2.11.7 and G2.14.6 are marked "(extension)" and can be left fo
 ### From Algebra I and II
 
 - Quadratic equations: completing the square, the discriminant and Vieta's formulas (A1.5).
-- The AM–GM and Cauchy–Schwarz inequalities for two or more terms (A2.11).
+- The AM–GM (A2.11) and Cauchy–Schwarz (A2.12) inequalities for two or more terms.
 - Trigonometry: acute-angle values (A2.15), sine and cosine of any angle (A2.16.2), the sum and double-angle formulas (A2.16, A2.17), radian measure, and the inverse sine (A2.19.1). Chapter G2.7 is the first to use them.
 - $2\times2$ matrices (A2.21), only for the optional Section G2.14.6.
 

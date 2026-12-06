@@ -54,7 +54,7 @@ Volume II's level (§12): AMC 10/12 to AIME. Problems rated below about 1100 are
 |---|---|---|
 | A2.10 | S4 | Written 2026-12-06 ([packet](../packets/A2.10.md)): 17 Examples, 11 Checkpoints, 24 Practice, 14 Review, 6 Challenge, 1 figure; 52 values verified. |
 | A2.11 | S4 | Written 2026-12-06 ([packet](../packets/A2.11.md)): 11 Examples, 5 Checkpoints, 18 Practice, 14 Review, 6 Challenge, 1 figure; 38 values verified. |
-| A2.12 | S0 | Next. |
+| A2.12 | S4 | Written 2026-12-06 ([packet](../packets/A2.12.md)): 13 Examples, 6 Checkpoints, 21 Practice, 12 Review, 6 Challenge, 1 figure; 40 values verified. Geometry II's three Cauchy–Schwarz citations corrected to A2.12. **Batch 9 is complete.** |
 
 ## 6. A2.10 candidates (noted while planning)
 
