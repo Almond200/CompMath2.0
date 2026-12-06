@@ -17,7 +17,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Python packages for the curriculum verification scripts
-        run: python3 -m pip install --disable-pip-version-check sympy==1.14.0
+        run: python3 -m pip install --disable-pip-version-check sympy==1.14.0 numpy
       - name: Gates (conventions, topics, lists, shelf, tree, practice gaps, diagrams, statements, lab, database)
         run: ./tools/gates.sh
       - name: Generated files are current
