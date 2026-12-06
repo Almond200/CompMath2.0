@@ -13735,5 +13735,92 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2022-pumac-division-a-algebra-5": {
+    "practiceCard": "trig-substitution",
+    "insight": "Each root pairs a variable with one minus another, which is how cos² and sin² pair. With x=cos²A and so on, the left side is a single cosine of A+B+C.",
+    "check": "The maximum (2+√3)/4 needs z=0 and x=y=cos²(π/12): check that the original equation then reads −√((1−x)y)−√(x(1−y))=−1/2.",
+    "diagnostic": {
+      "question": "Which step in maximizing √(xy) needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Choosing the substitution",
+          "task": "List the four products under the roots and match each factor with cos² or sin² of one angle.",
+          "card": "trig-substitution"
+        },
+        "starting": {
+          "label": "Using the interval [0,1]",
+          "task": "Explain why every x in [0,1] equals cos²A for exactly one A in [0,π/2]."
+        },
+        "recognition": {
+          "label": "Recognizing the cosine of a sum",
+          "task": "Expand cos(A+B+C) with angle addition and compare it, term by term, with the left side.",
+          "card": "angle-addition"
+        },
+        "carelessness": {
+          "label": "Bounding cos A cos B",
+          "task": "Write cos A cos B with product-to-sum and decide which angle sum makes it largest.",
+          "card": "product-sum"
+        },
+        "timing": {
+          "label": "Checking both cases",
+          "task": "Solve cos(A+B+C)=−1/2 for A+B+C in [0,3π/2] and bound A+B in each case."
+        },
+        "connect": {
+          "label": "I understood the steps but could not connect them.",
+          "task": "Substitute, recognize cos(A+B+C), then turn the maximum of cos A cos B into a bound on A+B."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you tested symmetric points or used Lagrange multipliers, check that your maximum has z=0 and equals (2+√3)/4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-bmt-geometry-5": {
+    "practiceCard": "circle-basics",
+    "insight": "Wheels that turn together make the same number of turns, so the distances they roll are in the ratio of their radii.",
+    "check": "The front wheel rolls 9.5√1601 · 2π cm, which is 9.5√1601/30 turns, so 114√1601 degrees.",
+    "diagnostic": {
+      "question": "Which step in counting the front wheel's turns needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Relating distance rolled to turns",
+          "task": "Write the distance a wheel of radius r rolls in one turn, and in n turns.",
+          "card": "circle-basics"
+        },
+        "starting": {
+          "label": "Using that the back wheels turn together",
+          "task": "Explain why the two back wheels' traced circles have lengths in the ratio 10:9."
+        },
+        "recognition": {
+          "label": "Finding the distance between contact points",
+          "task": "Draw the axle with both wheel radii perpendicular to it and find the distance between the contact points.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Converting turns to degrees",
+          "task": "Write the front wheel's turns as a fraction, then multiply by 360."
+        },
+        "timing": {
+          "label": "Setting up the traced radii",
+          "task": "Call the traced radii 10k and 9k and use their difference to find k."
+        },
+        "connect": {
+          "label": "I understood the steps but could not connect them.",
+          "task": "Find the ratio of the traced radii, then their difference, then the front radius, and only then count turns."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you used similar triangles to the centre of the circles, check that they give the same ratio 10:9 and the difference √1601."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

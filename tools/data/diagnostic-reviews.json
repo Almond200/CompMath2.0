@@ -4717,5 +4717,36 @@
     "sources": [
       "https://live.poshenloh.com/past-contests/amc12/1955"
     ]
+  },
+  "2022-pumac-division-a-algebra-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Owner decision taken by Claude, 2026-12-06: Practice shows the restriction x,y,z∈[0,1] that both Princeton solutions use, so both appearances grade 29 again; the note gives the printed wording, under which √(xy) is unbounded (x=y=t≥2 with z from 1 to 2). With x=cos²A, y=cos²B, z=cos²C the left side is cos(A+B+C), so A+B+C=2π/3 or 4π/3, and √(xy)=cos A cos B≤(1+cos(π/6))/2=(2+√3)/4, attained at A=B=π/12, C=π/2. A grid search over [0,1]³ finds no larger value. The counterexample cards were replaced by the cards of the substitution route.",
+    "sources": [
+      "https://pumac.princeton.edu/s/Algebra_A_2022_Sol.pdf",
+      "https://pumac.princeton.edu/s/Algebra_B_2022_Sol.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Unchanged. Seeing cos² and sin² behind the four roots, recognizing a cosine of a sum and bounding a product are linked deductions just below 2007 AIME I #9 (2400)."
+    }
+  },
+  "2022-bmt-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Owner decision taken by Claude, 2026-12-06: Practice states that the back wheels turn together, the assumption of Berkeley's solution, and grades its 114√1601 degrees. The traced radii are then in the ratio 10:9 and differ by √(40²+1²)=√1601, so the front circle has radius 9.5√1601 and the front wheel turns 360·9.5√1601/30=114√1601 degrees. The cone filing and the similarity card belonged to another route; the shortest route uses only circumference and the Pythagorean Theorem.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2022/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2130,
+      "elo": 2130,
+      "reason": "Unchanged. Turning the shared axle into equal turns and the tilted axle into a right triangle is an unstated relationship of the 2000 anchors' kind, with a longer set-up."
+    }
   }
 }
