@@ -52,5 +52,5 @@ Volume II's level (§12): AMC 10/12 to AIME. Problems rated below about 1100 are
 | Chapter | Stage | Notes |
 |---|---|---|
 | A2.15 | S4 | Written 2026-12-06 ([packet](../packets/A2.15.md)): 12 Examples, 7 Checkpoints, 22 Practice, 12 Review, 6 Challenge, 5 figures; 43 values verified. |
-| A2.16 | S0 | Next. Problems set aside while selecting A2.15 are listed in its packet, §5 ("Considered and not placed"). |
-| A2.17 | S0 | |
+| A2.16 | S4 | Written 2026-12-06 ([packet](../packets/A2.16.md)): 20 Examples, 10 Checkpoints, 28 Practice, 14 Review, 6 Challenge, 5 figures; 54 values verified. |
+| A2.17 | S0 | Next. Double-angle, product-to-sum and auxiliary-angle problems set aside while selecting A2.16 are listed in its packet, §5 ("Considered and not placed"). |
