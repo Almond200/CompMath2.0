@@ -15,7 +15,7 @@ The sixth batch of Algebra II (`DEVELOPMENT-PLAN.md`, Phase 4). Batch 11 built t
 
 ## 2. Dividing overlapping material
 
-- **Graphs and equations versus inverse functions.** A2.18 owns graphs, transformations of graphs and the number and location of solutions on an interval, found from the graph and periodicity; it names solutions only by special values or as "the angle in $(0,\frac\pi2)$ with $\tan x=2$". A2.19 owns $\arcsin$, $\arccos$, $\arctan$, principal values, compositions and the general solution families written with them. A problem that counts solutions goes to A2.18; one whose answer or statement contains an inverse function, or that asks for every solution in closed form, goes to A2.19.
+- **Graphs and equations versus inverse functions.** A2.18 owns graphs, transformations of graphs and the number and location of solutions on an interval, found from the graph and periodicity; it names solutions only by special values or as "the angle in $(0,\frac\pi2)$ with $\tan x=2$". A2.19 owns $\arcsin$, $\arccos$, $\arctan$, principal values, compositions and the general solution families written with them. A problem that counts solutions by comparing two graphs (a line or a logarithm against a sine, $\tan x$ against a line) or by counting periods of one function goes to A2.18. A problem that needs the solution families ($\sin u=\sin v$ exactly when $u=v+2k\pi$ or $u=\pi-v+2k\pi$), even to count, goes to A2.19.3–A2.19.4, and so does one whose answer or statement contains an inverse function.
 - **Extrema.** A2.17.6 owns $|a\sin x+b\cos x|\le\sqrt{a^2+b^2}$ and quadratic forms over all angles. A2.18.4 owns extrema on a restricted range and of expressions whose frequencies differ (where the auxiliary angle alone does not apply).
 - **Triangles.** G2.7 (written) owns the law of sines, the ambiguous SSA case and the triangle laws; A2.19.5 recovers angles from ratios, slopes and vectors and cites G2.7.6 for the ambiguous case rather than reteaching it.
 - **Polar coordinates and rotations in Geometry II.** G2.11 (written) owns polar coordinates and polar graphs; G2.12 owns rotations as geometric maps and their composition; G2.13 owns vectors and the dot product. A2.20.2 owns the polar form of a complex number and multiplication as rotation; A2.21.4 owns rotation and reflection matrices. Problems that are synthetic geometry with a rotation stay in G2.12; problems whose question is algebraic (a power, a product, a matrix) come here.
@@ -53,7 +53,7 @@ Volume II's level (§12): AMC 10/12 to AIME. The archive has about 110 unplaced 
 
 | Chapter | Stage | Notes |
 |---|---|---|
-| A2.18 | S0 | Next. Start from the solution-count problems A2.16's and A2.17's packets set aside. |
-| A2.19 | S0 | |
+| A2.18 | S4 | Written and verified 2026-12-06 ([packet](../packets/A2.18.md)): 12 Examples, 7 Checkpoints, 23 Practice, 13 Review, 6 Challenge, 6 figures. |
+| A2.19 | S0 | Next. Start from the 28 problems A2.18's packet sends here (§5, "Considered and not placed"). |
 | A2.20 | S0 | |
 | A2.21 | S0 | |

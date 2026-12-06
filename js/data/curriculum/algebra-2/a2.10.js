@@ -255,7 +255,7 @@ __Proof.__ By {{ref:thm-affine}}, $a_n-c=p^{n-1}(a_1-c)$, and each case is a sta
 
 ### Possible limits and actual limits
 
-For a recurrence $a_{n+1}=f(a_n)$, where $f$ is built from the arithmetic operations and roots and is defined at $L$: if the sequence converges to $L$, then $L=f(L)$. (The left side of $a_{n+1}=f(a_n)$ approaches $L$, and the right side approaches $f(L)$ because $f$ is continuous, a fact A2.2 states for these functions; we use this without proof.) So the fixed points are the only __possible__ limits. The equation $L=f(L)$ says nothing about whether there is a limit.
+For a recurrence $a_{n+1}=f(a_n)$, where $f$ is built from the arithmetic operations and roots and is defined at $L$: if the sequence converges to $L$, then $L=f(L)$. (The left side of $a_{n+1}=f(a_n)$ approaches $L$, and the right side approaches $f(L)$ because $f$ is continuous: its graph has no breaks, a fact about these functions that we use without proof.) So the fixed points are the only __possible__ limits. The equation $L=f(L)$ says nothing about whether there is a limit.
 
 {{item:c-osc}}
 
