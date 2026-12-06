@@ -10,7 +10,7 @@ $$\begin{cases}\sin\left(x^2-y\right)=0\\|x|+|y|=2\pi\end{cases}$$
 === division-a-algebra-4
 The set $C$ of all complex numbers $z$ satisfying $(z+1)^2=az$ for some $a\in[-10,3]$ is the union of two curves intersecting at a single point in the complex plane. If the sum of the lengths of these two curves is $\ell$, find $\lfloor\ell\rfloor$.
 === division-a-algebra-5
-Suppose that $x,y,z$ are nonnegative real numbers satisfying the equation
+Suppose that $x,y,z$ are real numbers in the interval $[0,1]$ satisfying the equation
 $$\sqrt{xyz}-\sqrt{(1-x)(1-y)z}-\sqrt{(1-x)y(1-z)}-\sqrt{x(1-y)(1-z)}=-\frac12.$$
 The largest possible value of $\sqrt{xy}$ equals $\frac{a+\sqrt b}c$, where $a$, $b$, and $c$ are positive integers such that $b$ is not divisible by the square of any prime. Find $a^2+b^2+c^2$.
 === division-a-algebra-6
@@ -35,7 +35,7 @@ $$\begin{cases}\sin\left(x^2-y\right)=0\\|x|+|y|=2\pi\end{cases}$$
 === division-b-algebra-6
 The set $C$ of all complex numbers $z$ satisfying $(z+1)^2=az$ for some $a\in[-10,3]$ is the union of two curves intersecting at a single point in the complex plane. If the sum of the lengths of these two curves is $\ell$, find $\lfloor\ell\rfloor$.
 === division-b-algebra-7
-Suppose that $x,y,z$ are nonnegative real numbers satisfying the equation
+Suppose that $x,y,z$ are real numbers in the interval $[0,1]$ satisfying the equation
 $$\sqrt{xyz}-\sqrt{(1-x)(1-y)z}-\sqrt{(1-x)y(1-z)}-\sqrt{x(1-y)(1-z)}=-\frac12.$$
 The largest possible value of $\sqrt{xy}$ equals $\frac{a+\sqrt b}c$, where $a$, $b$, and $c$ are positive integers such that $b$ is not divisible by the square of any prime. Find $a^2+b^2+c^2$.
 === division-b-algebra-8

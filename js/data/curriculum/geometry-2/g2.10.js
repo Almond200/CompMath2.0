@@ -569,7 +569,7 @@ Each of the three sides adds one such triangle, so the area is $3\sqrt3+\frac{3\
     "ch-amc21": {
       kind: "practice", slug: "2021-fall-amc-10a-19",
       hints: [
-        String.raw`Find each swept area as a function of $s$. Inside, the disk cannot reach the four corners of the square.`
+        String.raw`What is each swept area as a function of $s$? Which parts of the square can the disk not reach?`
       ],
       answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`__Inside.__ The disk's center moves on the square of side $s-2$ inset by $1$. It covers everything within $1$ of that path inside the big square, which is the band between the big square and the square of side $s-4$, except the four corners the disk cannot reach: each is a unit square minus a quarter disk, area $1-\frac\pi4$. So $A=s^2-(s-4)^2-(4-\pi)=8s-20+\pi$.
@@ -581,7 +581,7 @@ __The equation.__ $8s+4\pi=2(8s-20+\pi)$ gives $s=5+\frac\pi4$, so $a+b+c=5+1+4=
     "ch-smt19": {
       kind: "practice", slug: "2019-smt-general-24",
       hints: [
-        String.raw`The region is everything within $2$ of the hexagon's boundary. Split it into the part outside the hexagon and the part inside.`
+        String.raw`The region is everything within $2$ of the hexagon's boundary. What does it look like outside the hexagon, and inside?`
       ],
       answer: "72+4pi-8sqrt(3)", prompt: "Enter the area.",
       solution: String.raw`The swept region is everything within $2$ of the hexagon's boundary. Outside the hexagon it is a band of width $2$: six $3\times2$ rectangles and six sectors that together form a full disk of radius $2$, area $36+4\pi$. Inside, it is the hexagon minus the smaller hexagon of points farther than $2$ from every side. The hexagon's apothem is $\frac{3\sqrt3}2$, so the inner one has apothem $\frac{3\sqrt3}2-2$ and area $2\sqrt3\left(\frac{3\sqrt3}2-2\right)^2=\frac{43\sqrt3}2-36$ (a regular hexagon with apothem $h$ has area $2\sqrt3h^2$). The inside part is $\frac{27\sqrt3}2-\frac{43\sqrt3}2+36=36-8\sqrt3$. Total: $72+4\pi-8\sqrt3$.`
@@ -589,7 +589,7 @@ __The equation.__ $8s+4\pi=2(8s-20+\pi)$ gives $s=5+\frac\pi4$, so $a+b+c=5+1+4=
     "ch-mmaths25": {
       kind: "practice", slug: "2025-mmaths-individual-8",
       hints: [
-        String.raw`Apply Ptolemy's inequality to the quadrilateral $ABPC$. When is it an equality?`
+        String.raw`Look at the quadrilateral $ABPC$. Which inequality relates its sides and diagonals, and when is it an equality?`
       ],
       answer: "453", prompt: "Enter m + n.",
       solution: String.raw`By Ptolemy's inequality in quadrilateral $ABPC$, $PA\cdot BC\le PB\cdot AC+PC\cdot AB$, that is, $PA\le PB+PC$ (all sides equal), with equality exactly when $P$ is on the arc $BC$ of the circumcircle not containing $A$ (Chapter G2.5). So the curve is that arc, one third of a circle of radius $R=\frac{2025}{\sqrt3}=675\sqrt3$, with length $\frac{2\pi R}3=450\sqrt3\pi$. Then $m+n=453$.`
@@ -597,7 +597,7 @@ __The equation.__ $8s+4\pi=2(8s-20+\pi)$ gives $s=5+\frac\pi4$, so $a+b+c=5+1+4=
     "ch-amc07": {
       kind: "practice", slug: "2007-amc-12b-22",
       hints: [
-        String.raw`While each particle stays on one side, the midpoint moves in a straight line. Find the midpoint every half side.`,
+        String.raw`While each particle stays on one side, how does the midpoint move? Where is it after every half side?`,
         String.raw`The corners of the path are the midpoints of the three medians.`
       ],
       answer: "A", prompt: "Enter the letter of your choice.",

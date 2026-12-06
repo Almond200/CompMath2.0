@@ -679,7 +679,7 @@ Both points lie on the hyperbola $xy=120$ ({{ref:fig:arml10}}). The determinant 
     "p-aime05": {
       kind: "practice", slug: "2005-aime-i-10",
       hints: [
-        String.raw`The median from $A$ goes through the midpoint $M$ of $BC$. Write $A=M+t(1,-5)$ and use triangle $AMC$, half of $ABC$.`
+        String.raw`The median from $A$ goes through the midpoint $M$ of $BC$. Where can $A$ be on it, and what is the area of triangle $AMC$?`
       ],
       answer: "47", prompt: "Enter the largest value of p + q.",
       solution: String.raw`The median from $A$ goes to the midpoint $M=\left(\frac{35}2,\frac{39}2\right)$ of $BC$ with slope $-5$, so $A=M+t(1,-5)$. Triangle $AMC$ is half of triangle $ABC$, so $\frac12|\det(A-M,\,C-M)|=35$. With $C-M=\left(\frac{11}2,\frac12\right)$,
@@ -689,7 +689,7 @@ so $|28t|=70$ and $t=\pm\frac52$. Then $p+q=\frac{35}2+\frac{39}2+t(1-5)=37-4t$,
     "p-amc20": {
       kind: "practice", slug: "2020-amc-12a-17",
       hints: [
-        String.raw`Each side of the quadrilateral, with its drop to the $x$-axis, bounds a trapezoid. Write the area as the trapezoids under the three short sides less the one under the long side.`
+        String.raw`Which trapezoid does each side bound together with the $x$-axis? How do the four trapezoids combine into the area?`
       ],
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Regroup the shoelace sum: $\sum(x_iy_{i+1}-x_{i+1}y_i)=-\sum(x_{i+1}-x_i)(y_i+y_{i+1})$ (expand; the terms $x_iy_i$ cancel around the polygon). Each term on the right is twice a signed trapezoid under a side. For vertices at $x=n,n+1,n+2,n+3$ on $y=\ln x$, the three short sides have trapezoids of width $1$ and the long side, traversed backward, one of width $3$, so
@@ -764,7 +764,7 @@ The lengths $AP=12$ and $BP=26$ only place $P$ inside the square; the area does 
     "p-amc22": {
       kind: "practice", slug: "2022-amc-12b-19",
       hints: [
-        String.raw`Take $G$ as origin, so $A+B+C=\mathbf 0$ and $E=-\frac12B$. Write $\overrightarrow{CA}$ and $\overrightarrow{CB}$ through $A$ and $E$ alone.`
+        String.raw`With $G$ at the origin, $A+B+C=\mathbf 0$. What is $E$, and how can $\overrightarrow{CA}$ and $\overrightarrow{CB}$ be expressed with $A$ and $E$?`
       ],
       answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`Take $G$ as origin, so $A+B+C=\mathbf 0$ and $E=\frac12(A+C)=-\frac12B$. Scale so that the equilateral triangle $AGE$ has side $1$: $|A|=|E|=1$ and $A\cdot E=\cos60^\circ=\frac12$. Then $B=-2E$ and $C=2E-A$, so
@@ -791,7 +791,7 @@ and $m+n+p=5+26+13=44$, choice (A).`
     "r-aime17": {
       kind: "practice", slug: "2017-aime-ii-3",
       hints: [
-        String.raw`The points closer to $B$ than to $A$ form a half-plane bounded by the perpendicular bisector of $AB$. Find the region cut from the triangle by two such half-planes.`
+        String.raw`Which points are closer to $B$ than to $A$? What region of the triangle do the two conditions cut out?`
       ],
       answer: "409", prompt: "Enter p + q.",
       solution: String.raw`Closer to $B$ than to $A$ is the side of the perpendicular bisector $x=6$ containing $B$. Closer to $B$ than to $C$: with $\overrightarrow{BC}=(-4,10)$ and midpoint $(10,5)$, the bisector is $-4(x-10)+10(y-5)=0$, that is, $-2x+5y=5$, and $B$'s side is $-2x+5y<5$. The region is the quadrilateral with vertices $(6,0)$, $(12,0)$, $(10,5)$ and $\left(6,\frac{17}5\right)$. Its shoelace sum is $0+60+\left(34-30\right)-\frac{102}5=\frac{218}5$, so its area is $\frac{109}5$. The triangle has area $\frac12\cdot12\cdot10=60$, so the probability is $\frac{109}{300}$ and $p+q=409$.`
@@ -809,7 +809,7 @@ and $m+n+p=5+26+13=44$, choice (A).`
     "r-ahsme92": {
       kind: "practice", slug: "1992-ahsme-24",
       hints: [
-        String.raw`Use $\overrightarrow{AB}$ and $\overrightarrow{AD}$ as the two directions, and find every point's coefficients.`
+        String.raw`Which two vectors from $A$ describe every point of the figure, and with what coefficients?`
       ],
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`Take $A$ as origin with $\mathbf b=\overrightarrow{AB}$ and $\mathbf d=\overrightarrow{AD}$, so $|\det(\mathbf b,\mathbf d)|=10$. Then $E=\frac23\mathbf b$, $F=\mathbf b+\frac25\mathbf d$, $G=\frac25\mathbf d$, and $\overrightarrow{EF}=\frac13\mathbf b+\frac25\mathbf d$. The point $H=G+k\,\overrightarrow{EF}$ is on $CD$, whose points have $\mathbf d$-coefficient $1$: $\frac25+\frac{2k}5=1$, $k=\frac32$, $H=\frac12\mathbf b+\mathbf d$. Since $\det(x_1\mathbf b+y_1\mathbf d,\,x_2\mathbf b+y_2\mathbf d)=(x_1y_2-x_2y_1)\det(\mathbf b,\mathbf d)$, the shoelace formula can be run on the coefficient pairs $E=\left(\frac23,0\right)$, $F=\left(1,\frac25\right)$, $H=\left(\frac12,1\right)$, $G=\left(0,\frac25\right)$: the sum is $\frac4{15}+\frac45+\frac15-\frac4{15}=1$. So $[EFHG]=\frac12\cdot1\cdot10=5$, choice (C), for every parallelogram with these data.`
@@ -837,8 +837,8 @@ and $m+n+p=5+26+13=44$, choice (A).`
     "r-chmmc19": {
       kind: "practice", slug: "2019-chmmc-individual-11",
       hints: [
-        String.raw`Take the circumcenter as origin. Use $AG$ to find $A\cdot(B+C)$.`,
-        String.raw`The midpoint $M$ of $BC$ is perpendicular to $BC$ as a vector from $O$, so the distance from $A$ to $BC$ is a projection on $M$.`
+        String.raw`With the circumcenter as origin, what does $AG$ tell you about $A\cdot(B+C)$?`,
+        String.raw`As vectors from $O$, the midpoint $M$ of $BC$ is perpendicular to $BC$. How can the distance from $A$ to $BC$ be read off along $M$?`
       ],
       answer: "3/4", prompt: "Enter AD.",
       solution: String.raw`Take the circumcenter as origin, so $|A|=|B|=|C|=1$. Since $\angle A=60^\circ$, $BC=2\sin60^\circ=\sqrt3$ and $B\cdot C=1-\frac32=-\frac12$, so $|B+C|^2=2-1=1$. Then
@@ -861,7 +861,7 @@ because the cross terms $\pm2\,\mathbf u\cdot\mathbf v$ cancel. The right side i
     "ch-aime09b": {
       kind: "practice", slug: "2009-aime-i-11",
       hints: [
-        String.raw`Compute $\det(P,Q)$ for two lattice points of the line, and factor it.`
+        String.raw`What is $\det(P,Q)$ for two lattice points of the line, and how does it factor?`
       ],
       answer: "600", prompt: "Enter the number of triangles.",
       solution: String.raw`The lattice points of the line are $(x,\,2009-41x)$ for $x=0,1,\dots,49$, since $41\cdot49=2009$. For $P=(p,\,2009-41p)$ and $Q=(q,\,2009-41q)$,
@@ -881,7 +881,7 @@ so $x^2=507$. The answer has a reason: the rotation about $B$ through $60^\circ$
     "ch-aime86": {
       kind: "practice", slug: "1986-aime-15",
       hints: [
-        String.raw`Put the origin at the centroid. Each vertex then lies on its own median line through the origin.`
+        String.raw`Where do the median lines meet? Where is each vertex relative to its own median line?`
       ],
       answer: "400", prompt: "Enter the area.",
       solution: String.raw`The medians meet at the centroid $G=(-1,2)$, where $y=x+3$ and $y=2x+4$ cross. Take $G$ as origin. The two lines become the lines through the origin with directions $(1,1)$ and $(1,2)$, and each contains its vertex: $A=a(1,1)$, $B=b(1,2)$, and $C=-A-B$. Then $|A|^2=2a^2$, $|B|^2=5b^2$ and $A\cdot B=3ab$.
@@ -895,7 +895,7 @@ Substituting into the first equation, $7200+27ab=0$, so $ab=-\frac{800}3$. The t
     "ch-smt13": {
       kind: "practice", slug: "2013-smt-geometry-10",
       hints: [
-        String.raw`Write each new vertex of a square as a vertex plus a quarter turn of a side vector. Then express $J$ and $K$ starting from $L$.`
+        String.raw`How is each new vertex of a square obtained from a vertex and a side vector? How are $J$ and $K$ reached from $L$?`
       ],
       answer: "5sqrt(1023)/4", prompt: "Enter the area.",
       solution: String.raw`Let $\rho$ be the quarter turn that points outward from side $CA$; for the other two sides, traversed $A\to B$ and $B\to C$, the outward quarter turn is $-\rho$. Then $E=A+\rho(C-A)$, $D=C+\rho(C-A)$, $G=A-\rho(B-A)$ and $H=C-\rho(C-B)$, where these signs follow the order of the vertices in the names $ACDE$, $ABFG$, $BCHI$. With $L=\frac12(A+C)$,
@@ -906,7 +906,7 @@ $$[JKL]=\tfrac12\cdot8\cdot10\cdot\sin B=\frac{5\sqrt{1023}}4.$$`
     "ch-hmmt26": {
       kind: "practice", slug: "2026-hmmt-november-theme-10",
       hints: [
-        String.raw`Write the centroid condition in terms of the three displacements $D-A$, $E-B$, $F-C$.`,
+        String.raw`What does the centroid condition say about the three displacements $D-A$, $E-B$, $F-C$?`,
         String.raw`Three vectors of lengths $1$, $2$, $3$ add to $\mathbf 0$. What does that force?`
       ],
       answer: "4sqrt(3)+2sqrt(21)", prompt: "Enter the maximum area.",
@@ -918,7 +918,7 @@ With $ABC$ counterclockwise, the first term is $2\cdot4\sqrt3=8\sqrt3$. The seco
       kind: "practice", slug: "2026-aime-i-14",
       hints: [
         String.raw`Walk around the pentagon: its sides are vectors in five directions, each turned $72^\circ$ from the last, adding to $\mathbf 0$.`,
-        String.raw`Express the sum of the squared diagonals, and the squared length of the closing sum, through $\sum s_ks_{k+1}$ and $\sum s_ks_{k+2}$.`
+        String.raw`How do the sum of the squared diagonals and the squared length of the closing sum depend on $\sum s_ks_{k+1}$ and $\sum s_ks_{k+2}$?`
       ],
       answer: "681", prompt: "Enter m + n.",
       solution: String.raw`Walk around the pentagon: the sides are $s_k\mathbf u_k$, where the unit vectors $\mathbf u_k$ turn by the exterior angle $72^\circ$ each time, and they add to $\mathbf 0$. Adjacent unit vectors have $\mathbf u_k\cdot\mathbf u_{k+1}=\cos72^\circ$, and those two apart have $\mathbf u_k\cdot\mathbf u_{k+2}=\cos144^\circ=-\cos36^\circ$. Let $X=\sum s_ks_{k+1}$ and $Y=\sum s_ks_{k+2}$ (indices mod $5$).

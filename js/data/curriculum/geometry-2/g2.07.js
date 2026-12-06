@@ -658,7 +658,7 @@ The law of sines also works: it gives $\sin A=\frac{12\sqrt2\sin45^\circ}{13}=\f
     "p-hmmt18": {
       kind: "practice", slug: "2018-hmmt-february-geometry-3",
       hints: [
-        String.raw`Where can the $60^\circ$ angle be? It can lie between the sides $20$ and $17$, or across from either one; treat the three places separately.`
+        String.raw`Where can the $60^\circ$ angle be? Is each placement possible?`
       ],
       answer: "2", prompt: "Enter the number of triangles.",
       solution: String.raw`Place the $60^\circ$ angle and let $x$ be the third side.
@@ -755,7 +755,7 @@ __Equality.__ Take the cyclic quadrilateral with these sides, of area $42\sqrt6$
     "p-aime01": {
       kind: "practice", slug: "2001-aime-i-4",
       hints: [
-        String.raw`Find all the angles first. Triangle $ATC$ has two equal angles.`
+        String.raw`What are all the angles of the figure? Look at triangle $ATC$.`
       ],
       answer: "291", prompt: "Enter a + b + c.",
       solution: String.raw`__The angles.__ $C=75^\circ$ and the bisector makes $\angle BAT=\angle TAC=30^\circ$. In triangle $ATC$, $\angle ATC=180^\circ-30^\circ-75^\circ=75^\circ=\angle C$, so the triangle is isosceles: $AC=AT=24$.
@@ -963,7 +963,7 @@ __Why the answer is unique.__ The positive solution is unique because the point 
     "ch-aime03": {
       kind: "practice", slug: "2003-aime-ii-7",
       hints: [
-        String.raw`The side $AD$ belongs to both triangles. Write it twice with the extended law of sines; the two opposite angles are related through the right angle where the diagonals cross.`
+        String.raw`The side $AD$ belongs to both triangles. How are the angles opposite it related, given the right angle where the diagonals cross?`
       ],
       answer: "400", prompt: "Enter the area.",
       solution: String.raw`__One side, two circles.__ Let the diagonals meet at $O$, at right angles, and let $\beta=\angle ABD$. The side $AD$ is a side of both triangles. In triangle $ABD$ it is opposite $\angle ABD=\beta$; in triangle $ACD$ it is opposite $\angle ACD$, and $\angle ACD=\angle OCD=90^\circ-\angle ODC=90^\circ-\beta$ (the right triangle $OCD$, with $\angle ODC=\angle OBA=\beta$ by symmetry). By the extended law of sines,
@@ -975,7 +975,7 @@ __The rhombus.__ Then $\sin\beta=\frac2{\sqrt5}$ and $AD=10\sqrt5$. In the right
     "ch-aime05": {
       kind: "practice", slug: "2005-aime-i-7",
       hints: [
-        String.raw`Two $60^\circ$ angles at the ends of $AB$: extend $AD$ and $BC$ until they meet.`
+        String.raw`Two $60^\circ$ angles stand at the ends of $AB$. What figure would the lines $AD$ and $BC$ make with $AB$?`
       ],
       answer: "150", prompt: "Enter p + q.",
       solution: String.raw`__Complete the triangle.__ Angles of $60^\circ$ at $A$ and $B$: extend $AD$ and $BC$ to meet at $E$ ({{ref:fig:aime05}}). Triangle $ABE$ has angles $60^\circ$ at $A$ and $B$, so it is equilateral, with side $x=AB$.
@@ -989,7 +989,7 @@ So $x^2-18x-60=0$ and $x=9\pm\sqrt{141}$. The configuration needs $x>10$, so $AB
     "ch-hmmt17": {
       kind: "practice", slug: "2017-hmmt-november-general-9",
       hints: [
-        String.raw`Write $x=\cos\theta$. Each square root is then a side of a triangle with two known sides; put the two triangles together around one point.`
+        String.raw`With $x=\cos\theta$, can each square root be read as a side of a triangle with two known sides?`
       ],
       answer: "sqrt(109)", prompt: "Enter the minimum.",
       solution: String.raw`__Read the roots as sides.__ Write $x=\cos\theta$ with $0^\circ\le\theta\le180^\circ$, so $\sqrt{1-x^2}=\sin\theta$. Then
@@ -1015,7 +1015,7 @@ __The interval.__ So $\tau(s)$ has two non-congruent triangles for $s<4\sqrt{21}
     "ch-amc10": {
       kind: "practice", slug: "2010-amc-12b-22",
       hints: [
-        String.raw`Write $BD^2$ with the law of cosines in triangles $ABD$ and $CBD$. The angles at $A$ and $C$ are supplementary, and the given condition makes the cosine terms cancel when you add.`
+        String.raw`$BD$ lies in triangles $ABD$ and $CBD$. How are the angles at $A$ and $C$ related, and what does the given condition do to the two expressions for $BD^2$?`
       ],
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`__The diagonal.__ Write $AB=a$, $BC=b$, $CD=c$, $DA=d$, with $bc=ad=p$. The angles at $A$ and $C$ are supplementary, so the law of cosines on $BD$ from both sides gives $BD^2=a^2+d^2-2p\cos A$ and $BD^2=b^2+c^2+2p\cos A$. Adding, $BD^2=\frac{a^2+b^2+c^2+d^2}2$.

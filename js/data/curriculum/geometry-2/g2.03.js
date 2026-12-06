@@ -316,7 +316,7 @@ Three types: choice (C).`
 
 __Two similarities.__ In triangles $APB$ and $DPC$: $\angle BAP=\angle BAC=\angle BDC=\angle PDC$ (both on arc $BC$), and $\angle APB=\angle DPC$ (vertical). So $APB\sim DPC$ with ratio $\dfrac{AB}{DC}=\dfrac36=\dfrac12$, giving $\dfrac{AP}{DP}=\dfrac12$. In the same way $APD\sim BPC$ with ratio $\dfrac{AD}{BC}=\dfrac45$, giving $\dfrac{PD}{PC}=\dfrac45$.
 
-__The answer.__ $\dfrac{AP}{CP}=\dfrac{AP}{DP}\cdot\dfrac{DP}{CP}=\dfrac12\cdot\dfrac45=\dfrac25$.
+Multiplying the two ratios, $\dfrac{AP}{CP}=\dfrac{AP}{DP}\cdot\dfrac{DP}{CP}=\dfrac12\cdot\dfrac45=\dfrac25$.
 
 __What to notice.__ The same two similarities give the general rule $\dfrac{AP}{CP}=\dfrac{AB\cdot AD}{CB\cdot CD}$: the ratio in which a diagonal is cut is the ratio of the products of the sides meeting at its ends.`
     },
@@ -419,7 +419,7 @@ __Where this recurs.__ Every acute triangle carries these six hidden circles (tw
 
 __The angles of the triangle.__ $AC=BC$ and $\angle C=40^\circ$, so $\angle A=\angle B=70^\circ$.
 
-__The answer.__ By {{ref:ex-altitudes}}, $\angle BFC=180^\circ-\angle A=110^\circ$, choice (D).
+By {{ref:ex-altitudes}}, $\angle BFC=180^\circ-\angle A=110^\circ$, choice (D).
 
 __Check by direct angle chasing.__ In right triangle $BDC$, $\angle DBC=90^\circ-40^\circ=50^\circ$; in right triangle $BEC$, $\angle ECB=90^\circ-70^\circ=20^\circ$. In triangle $FBC$, $\angle BFC=180^\circ-50^\circ-20^\circ=110^\circ$.`
     },
@@ -516,7 +516,7 @@ The vertices $A$ and $P$ of the convex quadrilateral $ACQP$ lie on the same side
     "r-ahsme72": {
       kind: "practice", slug: "1972-ahsme-25",
       hints: [
-        String.raw`Look for Pythagorean triples among the sides: $25$ and $60$, then $39$ and $52$.`
+        String.raw`Are there right angles hidden among the side lengths?`
       ],
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`$25^2+60^2=4225=65^2$ and $39^2+52^2=4225$. The diagonal joining the vertex between sides $25$ and $39$ to the vertex between $52$ and $60$ splits the quadrilateral into triangles with sides $25,60$ and $39,52$ around it. If it were longer than $65$, both opposite angles would be obtuse, which is impossible since they add to $180^\circ$; if shorter, both would be acute. So it is $65$, the opposite angles are right angles, and the diagonal is a diameter: $65$, choice (C).`
@@ -539,19 +539,19 @@ The vertices $A$ and $P$ of the convex quadrilateral $ACQP$ lie on the same side
     "ch-cmimc17": {
       kind: "practice", slug: "2017-cmimc-geometry-6",
       hints: [
-        String.raw`Find $\angle PCQ$. Which point on the bisector of $\angle PAQ$ sees $PQ$ under $90^\circ+\tfrac12\angle PAQ$?`
+        String.raw`What is $\angle PCQ$? Which point on the bisector of $\angle PAQ$ sees $PQ$ under $90^\circ+\tfrac12\angle PAQ$?`
       ],
       answer: "40", prompt: "Enter the difference in degrees.",
       solution: String.raw`__The angles of $ABCD$.__ In triangle $ABD$, $\angle BAD=60^\circ$. $BC=CD$, so $C$ is the midpoint of arc $BD$ and $\angle CBD=\angle CDB=\angle BAC=\angle CAD=30^\circ$. Hence $\angle ABC=70^\circ+30^\circ=100^\circ$ and $\angle ADC=50^\circ+30^\circ=80^\circ$.
 
 __Where $C$ sits in triangle $APQ$.__ $C$ lies on the bisector $AC$ of $\angle PAQ=60^\circ$, and $\angle PCQ=\angle BCD=180^\circ-60^\circ=120^\circ=90^\circ+\tfrac12\angle PAQ$ (vertical angles, then {{ref:thm-opposite}}). The incenter $I$ of triangle $APQ$ also lies on that bisector and satisfies $\angle PIQ=90^\circ+\tfrac12\angle A$ (in triangle $PIQ$ the other two angles are half of $\angle P$ and half of $\angle Q$). Along the bisector, $\angle PXQ$ strictly increases as $X$ moves from $A$ toward side $PQ$: if $X'$ is farther from $A$ than $X$, then $X'$ lies inside triangle $PXQ$, and a point inside a triangle sees a side under a larger angle than the opposite vertex does (extend $PX'$ to meet $XQ$ and use the exterior angle twice). So only one point of the bisector inside the triangle sees $PQ$ under $120^\circ$, and $C=I$.
 
-__The answer.__ $PC$ bisects $\angle APQ$, and $\angle APC=\angle APD=180^\circ-60^\circ-80^\circ=40^\circ$ (triangle $APD$), so $\angle APQ=80^\circ$. Likewise $\angle AQC=\angle AQB=180^\circ-60^\circ-100^\circ=20^\circ$, so $\angle AQP=40^\circ$. The difference is $40^\circ$.`
+Now $PC$ bisects $\angle APQ$, and $\angle APC=\angle APD=180^\circ-60^\circ-80^\circ=40^\circ$ (triangle $APD$), so $\angle APQ=80^\circ$. Likewise $\angle AQC=\angle AQB=180^\circ-60^\circ-100^\circ=20^\circ$, so $\angle AQP=40^\circ$. The difference is $40^\circ$.`
     },
     "ch-pumac11": {
       kind: "practice", slug: "2011-pumac-division-a-geometry-4",
       hints: [
-        String.raw`Reflect $B$ in the bisector $AI$. Where does its image land, and is it on the circle through $I$, $B$ and $C$?`
+        String.raw`Which point of line $AC$ is as far from $A$ as $B$ is? Is it on the circle through $I$, $B$ and $C$?`
       ],
       answer: "6", prompt: String.raw`Enter $CP$.`,
       solution: String.raw`__A guess from symmetry.__ Let $B'$ be the reflection of $B$ in line $AI$, the bisector of $\angle A$. It lies on line $AC$ with $AB'=AB=15<21$, so it is on side $AC$, and $CB'=6$. We show $B'$ is on the circle $IBC$; since that circle meets line $AC$ only at $C$ and one other point, $B'=P$.
@@ -561,19 +561,19 @@ __The angle.__ Reflection keeps angles: $\angle AB'I=\angle ABI=\tfrac12\angle B
     "ch-hmmt13": {
       kind: "practice", slug: "2013-hmmt-february-geometry-6",
       hints: [
-        String.raw`Two right angles stand on $AC$. Draw the circle they give, and drop the perpendicular from its center to $BD$.`
+        String.raw`Two right angles stand on $AC$. Which circle do they give, and where is its center relative to $BD$?`
       ],
       answer: "9", prompt: "Enter the product.",
       solution: String.raw`__The hidden circle.__ $\angle ABC=\angle CDA=90^\circ$ stand on $AC$, so $A$, $B$, $C$, $D$ lie on the circle with diameter $AC$ ({{ref:ex-right}}); its center $O$ is the midpoint of $AC$.
 
 __Projecting onto $BD$.__ Project $A$, $O$, $C$ onto line $BD$: they go to $E$, the foot $N$ of the perpendicular from $O$, and $F$. Projection keeps midpoints, so $N$ is the midpoint of $EF$. But the perpendicular from the center to the chord $BD$ bisects it (G1.7.2), so $N$ is also the midpoint of $BD$. Hence $NE=NF$ and $NB=ND$, and subtracting, $DF=BE=3$ in every possible configuration.
 
-__The answer.__ The smallest and the largest possible $DF$ are both $3$, so the product is $9$. (The length $BC=7$ only ensures the configuration exists.)`
+The smallest and the largest possible $DF$ are both $3$, so the product is $9$. (The length $BC=7$ only ensures the configuration exists.)`
     },
     "ch-hmmt07": {
       kind: "practice", slug: "2007-hmmt-february-geometry-8",
       hints: [
-        String.raw`First show that $ABCD$ is cyclic: let the bisector of $\angle BAD$ meet the circle through $A$, $B$, $D$ again, and compare that point with $C$.`
+        String.raw`Is $ABCD$ cyclic? Where does the bisector of $\angle BAD$ meet the circle through $A$, $B$ and $D$ again?`
       ],
       answer: "55", prompt: String.raw`Enter $\angle ACE$ in degrees.`,
       solution: String.raw`__A lemma: the bisector meets the circle at the arc midpoint.__ Let the bisector of $\angle BAD$ meet the circle through $A$, $B$, $D$ again at $C'$. Equal inscribed angles give equal arcs, so $C'B=C'D$: $C'$ is on the perpendicular bisector of $BD$ too. The bisector of $\angle A$ and the perpendicular bisector of $BD$ are different lines (they coincide only if $AB=AD$), so they meet in one point. $C$ is on both, so $C=C'$, and $ABCD$ is cyclic.

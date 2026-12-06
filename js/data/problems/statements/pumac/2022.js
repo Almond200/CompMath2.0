@@ -8,7 +8,7 @@ Object.assign(window.MATH_STATEMENTS = window.MATH_STATEMENTS || {}, {
 "2022-pumac-division-a-algebra-3": { s: String.raw`Find the number of real solutions $(x,y)$ to the system of equations:
 $$\begin{cases}\sin\left(x^2-y\right)=0\\|x|+|y|=2\pi\end{cases}$$`, u: "https://pumac.princeton.edu/s/Algebra_A_2022_.pdf" },
 "2022-pumac-division-a-algebra-4": { s: String.raw`The set $C$ of all complex numbers $z$ satisfying $(z+1)^2=az$ for some $a\in[-10,3]$ is the union of two curves intersecting at a single point in the complex plane. If the sum of the lengths of these two curves is $\ell$, find $\lfloor\ell\rfloor$.`, u: "https://pumac.princeton.edu/s/Algebra_A_2022_.pdf" },
-"2022-pumac-division-a-algebra-5": { s: String.raw`Suppose that $x,y,z$ are nonnegative real numbers satisfying the equation
+"2022-pumac-division-a-algebra-5": { s: String.raw`Suppose that $x,y,z$ are real numbers in the interval $[0,1]$ satisfying the equation
 $$\sqrt{xyz}-\sqrt{(1-x)(1-y)z}-\sqrt{(1-x)y(1-z)}-\sqrt{x(1-y)(1-z)}=-\frac12.$$
 The largest possible value of $\sqrt{xy}$ equals $\frac{a+\sqrt b}c$, where $a$, $b$, and $c$ are positive integers such that $b$ is not divisible by the square of any prime. Find $a^2+b^2+c^2$.`, u: "https://pumac.princeton.edu/s/Algebra_A_2022_.pdf" },
 "2022-pumac-division-a-algebra-6": { s: String.raw`Let $x,y,z$ be positive real numbers satisfying $4x^2-2xy+y^2=64$, $y^2-3yz+3z^2=36$, and $4x^2+3z^2=49$. If the maximum possible value of $2xy+yz-4zx$ can be expressed as $\sqrt n$ for some positive integer $n$, find $n$.`, u: "https://pumac.princeton.edu/s/Algebra_A_2022_.pdf" },
@@ -23,7 +23,7 @@ The largest possible value of $\sqrt{xy}$ equals $\frac{a+\sqrt b}c$, where $a$,
 "2022-pumac-division-b-algebra-5": { s: String.raw`Find the number of real solutions $(x,y)$ to the system of equations:
 $$\begin{cases}\sin\left(x^2-y\right)=0\\|x|+|y|=2\pi\end{cases}$$`, u: "https://pumac.princeton.edu/s/Algebra_B_2022_.pdf" },
 "2022-pumac-division-b-algebra-6": { s: String.raw`The set $C$ of all complex numbers $z$ satisfying $(z+1)^2=az$ for some $a\in[-10,3]$ is the union of two curves intersecting at a single point in the complex plane. If the sum of the lengths of these two curves is $\ell$, find $\lfloor\ell\rfloor$.`, u: "https://pumac.princeton.edu/s/Algebra_B_2022_.pdf" },
-"2022-pumac-division-b-algebra-7": { s: String.raw`Suppose that $x,y,z$ are nonnegative real numbers satisfying the equation
+"2022-pumac-division-b-algebra-7": { s: String.raw`Suppose that $x,y,z$ are real numbers in the interval $[0,1]$ satisfying the equation
 $$\sqrt{xyz}-\sqrt{(1-x)(1-y)z}-\sqrt{(1-x)y(1-z)}-\sqrt{x(1-y)(1-z)}=-\frac12.$$
 The largest possible value of $\sqrt{xy}$ equals $\frac{a+\sqrt b}c$, where $a$, $b$, and $c$ are positive integers such that $b$ is not divisible by the square of any prime. Find $a^2+b^2+c^2$.`, u: "https://pumac.princeton.edu/s/Algebra_B_2022_.pdf" },
 "2022-pumac-division-b-algebra-8": { s: String.raw`Let $x,y,z$ be positive real numbers satisfying $4x^2-2xy+y^2=64$, $y^2-3yz+3z^2=36$, and $4x^2+3z^2=49$. If the maximum possible value of $2xy+yz-4zx$ can be expressed as $\sqrt n$ for some positive integer $n$, find $n$.`, u: "https://pumac.princeton.edu/s/Algebra_B_2022_.pdf" },

@@ -302,7 +302,7 @@ __The sum $AP+PC$.__ We know the product, $AP\cdot PC=10$, and need the sum. The
 $$\begin{aligned}AC^2&=\left(PC+\tfrac12AP\right)^2+\tfrac34AP^2\\&=AP^2+AP\cdot PC+PC^2.\end{aligned}$$
 So $36=AP^2+PC^2+10$, and $(AP+PC)^2=AP^2+PC^2+2\cdot10=26+20=46$.
 
-__The answer.__ $BP=AP+PC=\sqrt{46}$. (The identity $AC^2=AP^2+AP\cdot PC+PC^2$ for a $120^\circ$ angle reappears in Chapter G2.7 as a case of the law of cosines.)`
+Therefore $BP=AP+PC=\sqrt{46}$. (The identity $AC^2=AP^2+AP\cdot PC+PC^2$ for a $120^\circ$ angle reappears in Chapter G2.7 as a case of the law of cosines.)`
     },
     "p-ahsme57": {
       kind: "practice", slug: "1957-ahsme-48",
@@ -430,7 +430,7 @@ __The number.__ This is the golden ratio $\varphi\approx1.618$. The same quadril
     "p-lehigh18": {
       kind: "practice",
       hints: [
-        String.raw`Name the three chord lengths from $A_1$, then apply Ptolemy's theorem to $A_1A_3A_4A_5$.`
+        String.raw`What are the three chord lengths from $A_1$? Which quadrilateral of the polygon involves all three?`
       ], slug: "2018-lehigh-math-contest-37",
       answer: "7", prompt: "Enter n.",
       solution: String.raw`Write $a=A_1A_2$, $b=A_1A_3$, $c=A_1A_4$; every chord spanning one, two or three sides has length $a$, $b$ or $c$. Apply the {{ref:thm-ptolemy}} to the cyclic quadrilateral $A_1A_3A_4A_5$ (this needs $n\ge5$): its sides are $A_1A_3=b$, $A_3A_4=a$, $A_4A_5=a$, $A_5A_1$, and its diagonals $A_1A_4=c$, $A_3A_5=b$. So
@@ -486,7 +486,7 @@ __The computation.__ $36\cdot3+25\cdot1=4\left(CD^2+3\right)$, so $133=4CD^2+12$
     "p-ahsme81": {
       kind: "practice",
       hints: [
-        String.raw`Use the angle bisector theorem in triangles $ABE$ and $ADC$, then Stewart's theorem in each.`
+        String.raw`In what ratio does each bisector cut the opposite side? Which theorem gives the length of a cevian from such a ratio?`
       ], slug: "1981-ahsme-25",
       answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`__Bisectors.__ $AD$ bisects $\angle BAE$, so $\dfrac{AB}{AE}=\dfrac{BD}{DE}=\dfrac23$; $AE$ bisects $\angle DAC$, so $\dfrac{AD}{AC}=\dfrac{DE}{EC}=\dfrac12$. Write $AB=2u$, $AE=3u$, $AD=v$, $AC=2v$.
@@ -608,7 +608,7 @@ __Ptolemy.__ The order on the circle is $A$, $F$, $D$, $B$, so $AD\cdot FB=AF\cd
     "ch-amc14": {
       kind: "practice",
       hints: [
-        String.raw`Equal chords span equal arcs, so three of the diagonals are equal. Ptolemy's theorem on three of the quadrilaterals gives three equations.`
+        String.raw`Equal chords span equal arcs. How many different diagonal lengths are there, and which quadrilaterals relate them?`
       ], slug: "2014-amc-12b-24",
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`__Equal diagonals.__ Equal chords span equal arcs, so $AC$ (arcs $AB+BC$), $BD$ (arcs $BC+CD$) and $CE$ (arcs $CD+DE$) are equal; call them $x$. Let $y=AD$ and $z=BE$.
@@ -622,7 +622,7 @@ __The sum.__ $3x+y+z=36+\tfrac{27}2+\tfrac{44}3=\tfrac{385}6$, so $m+n=391$, cho
     "ch-aime91": {
       kind: "practice",
       hints: [
-        String.raw`Chords spanning the same number of $81$-sides are equal. Name the three diagonals from $A$ and apply Ptolemy's theorem to three quadrilaterals.`
+        String.raw`Chords spanning the same number of sides are equal. How many different diagonals from $A$ are there, and which quadrilaterals relate them?`
       ], slug: "1991-aime-14",
       answer: "384", prompt: "Enter the sum.",
       solution: String.raw`__Name the chords.__ Let the hexagon be $ABCDEF$ with $AB=31$ and the other sides $81$. Chords spanning two sides of length $81$ are equal: $BD=CE=DF=AE=y$. Chords spanning three sides of length $81$ are equal: $AD=BE=CF=z$. Let $x=AC$.
@@ -634,12 +634,12 @@ __Three Ptolemy equations.__
 
 __Solving.__ The first gives $z=\tfrac{y^2}{81}-81$, the second $x=\tfrac{zy}{81}-y=\tfrac{y^3}{81^2}-2y$. Substituting in the third: $\tfrac{y^4}{81^2}-2y^2=2511+y^2-6561$, so $y^4-19683y^2+26572050=0$ and $y^2=18225$ or $1458$. The second gives $z=18-81<0$, so $y=135$, $z=144$ and $x=375-270=105$.
 
-__The answer.__ $AC+AD+AE=105+144+135=384$.`
+Adding, $AC+AD+AE=105+144+135=384$.`
     },
     "ch-gmy23": {
       kind: "practice",
       hints: [
-        String.raw`$D$ and $E$ are arc midpoints, so $BD=CD$ and $AE=CE$. Find $BD$ and $AE$ from Stewart's theorem, power of a point and Ptolemy's theorem.`
+        String.raw`$D$ and $E$ are arc midpoints, so $BD=CD$ and $AE=CE$. Which lengths are still missing, and which relations among chords could give them?`
       ], slug: "2023-girls-in-math-at-yale-individual-9",
       answer: "512", prompt: "Enter the product.",
       solution: String.raw`__Equal sides.__ $D$ is the midpoint of arc $BC$ and $E$ of arc $CA$, so $BD=CD$ and $AE=CE$. The product is $AB\cdot AE\cdot EC\cdot CD\cdot DB=4\cdot AE^2\cdot BD^2$.
@@ -648,36 +648,36 @@ __$BD$.__ Let $AD$ meet $BC$ at $L$: the angle bisector theorem gives $BL=2$, $L
 
 __$AE$.__ Let $BE$ meet $AC$ at $M$: $AM=\tfrac83$, $MC=\tfrac{10}3$, Stewart gives $BM^2=\tfrac{16\cdot\frac{10}3+25\cdot\frac83}{6}-\tfrac{80}9=\tfrac{100}9$, and power of $M$ gives $ME=\tfrac{80/9}{10/3}=\tfrac83$, so $BE=6$. Ptolemy for $ABCE$: $BE\cdot AC=AB\cdot CE+BC\cdot AE=9\,AE$, so $AE=4$.
 
-__The answer.__ $4\cdot16\cdot8=512$.`
+The product is $4\cdot16\cdot8=512$.`
     },
     "ch-aime03": {
       kind: "practice",
       hints: [
-        String.raw`Stewart's theorem for the cevian $DB$ of triangle $ACD$ makes $AD^2-BD^2$ a constant.`
+        String.raw`Look at the cevian $DB$ of triangle $ACD$. What can you say about $AD^2-BD^2$?`
       ], slug: "2003-aime-i-7",
       answer: "380", prompt: "Enter the sum.",
       solution: String.raw`__Stewart.__ With $AD=CD=x$ and $BD=y$, the {{ref:thm-stewart}} for the cevian $DB$ of triangle $ACD$ gives $x^2\cdot21+x^2\cdot9=30\left(y^2+9\cdot21\right)$, that is, $x^2-y^2=189$.
 
 __Factoring.__ $(x-y)(x+y)=189=3^3\cdot7$ with $x>y>0$: the pairs $(1,189)$, $(3,63)$, $(7,27)$, $(9,21)$ give $(x,y)=(95,94)$, $(33,30)$, $(17,10)$, $(15,6)$. The last has $x=15=\tfrac12AC$, which puts $D$ on $AC$, so it is excluded.
 
-__The answer.__ The perimeters $2x+30$ are $220$, $96$, $64$, with sum $380$.`
+The perimeters $2x+30$ are $220$, $96$, $64$, with sum $380$.`
     },
     "ch-aime01": {
       kind: "practice",
       hints: [
-        String.raw`Put four points on the circle, each $d$ degrees further on than the last, and apply Ptolemy's theorem.`
+        String.raw`Look at four points of the circle, each the same number of degrees further on than the last. What relation holds among their chords?`
       ], slug: "2001-aime-i-13",
       answer: "174", prompt: "Enter m + n.",
       solution: String.raw`__Four points.__ Mark four points $P_0$, $P_1$, $P_2$, $P_3$ on the circle, each $d$ degrees further on than the one before (possible since $3d<360$). Then $P_0P_1=P_1P_2=P_2P_3=22$, the diagonals $P_0P_2$ and $P_1P_3$ are chords of $2d$-degree arcs, of length $y$, and $P_0P_3$ is the chord of a $3d$-degree arc, of length $z$.
 
 __Ptolemy.__ The {{ref:thm-ptolemy}} for $P_0P_1P_2P_3$ gives $y^2=22\cdot22+22z$, and we are told $y=z+20$. So $(z+20)^2=484+22z$, that is, $z^2+18z-84=0$, and the positive root is $z=-9+\sqrt{165}$.
 
-__The answer.__ $m+n=9+165=174$. (This is the method of {{ref:ex-pentagon}}: any four equally spaced points on a circle give one equation among three chord lengths.)`
+So $m+n=9+165=174$. (This is the method of {{ref:ex-pentagon}}: any four equally spaced points on a circle give one equation among three chord lengths.)`
     },
     "ch-fermat": {
       kind: "practice",
       hints: [
-        String.raw`Ptolemy's inequality in $PBXC$, as in Pompeiu's inequality, then the triangle inequality.`
+        String.raw`Look at the quadrilateral $PBXC$. Which inequality holds among its sides and diagonals?`
       ], proof: true,
       problem: String.raw`Triangle $ABC$ has all its angles less than $120^\circ$. The equilateral triangle $BCX$ is built on $BC$ outside $ABC$. Prove that every point $P$ inside triangle $ABC$ satisfies $PA+PB+PC\ge AX$.`,
       solution: String.raw`__A convex quadrilateral.__ The angles at $B$ and $C$ are less than $120^\circ$, so $\angle ABX=\angle ABC+60^\circ<180^\circ$ and likewise at $C$: the triangle $ABC$ lies inside the $60^\circ$ angle $BXC$. So $P$ is inside that angle and on the other side of $BC$ from $X$, and $PBXC$ is a convex quadrilateral.

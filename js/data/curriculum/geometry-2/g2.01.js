@@ -739,7 +739,7 @@ $m+n+p=36+16+3=55$, choice (C). The individual sides are not determined; the per
     "ch-smt23": {
       kind: "practice", slug: "2023-smt-geometry-5",
       hints: [
-        String.raw`Find the area of the pentagon between $OA_3$ and $OB_3$ in terms of $a$ and $b$ alone.`,
+        String.raw`Look at the pentagon between $OA_3$ and $OB_3$. Can its area be written with $a$ and $b$ alone?`,
         String.raw`Compare that pentagon with triangle $OAB$: what is missing near $A$, and near $B$?`
       ],
       answer: "64sqrt(3)", prompt: "Enter abc.",

@@ -629,7 +629,7 @@ __Not special to equilateral triangles.__ Nothing used the angles: the ratio is 
       kind: "practice", slug: "1988-aime-12",
       hints: [
         String.raw`Each fraction $\frac d{a+d}$ compares a piece of a cevian with the whole cevian. Which ratio of areas is it?`,
-        String.raw`The three fractions add up to $1$. Clear the denominators: the products of pairs cancel.`
+        String.raw`What do the three fractions add up to? What survives when the denominators are cleared?`
       ],
       answer: "441", prompt: "Enter abc.",
       solution: String.raw`By the {{ref:thm-ratio-sum}}, $\frac d{a+d}+\frac d{b+d}+\frac d{c+d}=1$ with $d=3$. Clearing denominators,
@@ -639,7 +639,7 @@ The left side is $3(ab+bc+ca)+18(a+b+c)+81$ and the right side is $abc+3(ab+bc+c
     "p-aime92": {
       kind: "practice", slug: "1992-aime-14",
       hints: [
-        String.raw`Write $x=\frac{AO}{OA'}$. Then $\frac{OA'}{AA'}=\frac1{x+1}$. What do the three such fractions add up to?`
+        String.raw`With $x=\frac{AO}{OA'}$, what is $\frac{OA'}{AA'}$, and what do the three such fractions add up to?`
       ],
       answer: "94", prompt: "Enter the product.",
       solution: String.raw`Write $x=\frac{AO}{OA'}$, so $\frac{OA'}{AA'}=\frac1{x+1}$, and similarly $y$, $z$. The {{ref:thm-ratio-sum}} gives $\frac1{x+1}+\frac1{y+1}+\frac1{z+1}=1$. Clearing denominators, $(y+1)(z+1)+(z+1)(x+1)+(x+1)(y+1)=(x+1)(y+1)(z+1)$, which simplifies to $xyz=x+y+z+2=92+2=94$.`
@@ -783,7 +783,7 @@ __What the long statement hides.__ All the construction (midpoints, bisector fee
     "r-amc11b": {
       kind: "practice", slug: "2011-amc-10b-25",
       hints: [
-        String.raw`Find the tangent lengths of a triangle with sides $n-1$, $n$, $n+1$. What kind of triple are they?`
+        String.raw`What are the tangent lengths of a triangle with sides $n-1$, $n$, $n+1$?`
       ],
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`If the sides are $n-1$, $n$, $n+1$, then $s=\frac{3n}2$ and the tangent lengths are $\frac n2+1$, $\frac n2$, $\frac n2-1$ ({{ref:thm-tangent}}): again three sides differing by $1$, with middle side $\frac n2$ and half the perimeter. The sides $n-1$, $n$, $n+1$ form a triangle exactly when $n>2$. Starting from $n=2012$ and halving, $\frac{2012}{512}\approx3.9$ still works and $\frac{2012}{1024}<2$ does not. The last perimeter is $3\cdot\frac{2012}{512}=\frac{1509}{128}$, choice (D).`
@@ -824,7 +824,7 @@ __The distance.__ $A'O^2=\frac{189}4+\left(\frac{5\sqrt3}2+2\sqrt3\right)^2=\fra
     "r-aime99": {
       kind: "practice", slug: "1999-aime-12",
       hints: [
-        String.raw`Call the tangent length from $C$ $z$. Then the tangent lengths are $23$, $27$, $z$ and $s=50+z$. Which formula connects them with the radius?`
+        String.raw`What are the tangent lengths, with $z$ the one from $C$? Which formula links them with the semiperimeter and the inradius?`
       ],
       answer: "345", prompt: "Enter the perimeter.",
       solution: String.raw`Let $z$ be the tangent length from $C$. The tangent lengths are $23$, $27$, $z$, so $s=50+z$ and $s-a$, $s-b$, $s-c$ are $23$, $27$, $z$ in some order. By the {{ref:thm-tangent}}'s radius formula, $21^2=\frac{23\cdot27\cdot z}{50+z}$, so $441(50+z)=621z$ and $z=\frac{245}2$. The perimeter is $2s=345$.`
@@ -868,7 +868,7 @@ __The distance.__ $A'O^2=\frac{189}4+\left(\frac{5\sqrt3}2+2\sqrt3\right)^2=\fra
       kind: "practice", slug: "2016-aime-i-6",
       hints: [
         String.raw`$D$ is the midpoint of arc $AB$. Which three segments from $D$ are equal?`,
-        String.raw`Find two similar triangles with a vertex at $D$ that give $DL\cdot DC$.`
+        String.raw`Which two similar triangles with a vertex at $D$ involve $DL$ and $DC$?`
       ],
       answer: "13", prompt: "Enter p + q.",
       solution: String.raw`__The arc midpoint.__ $D$ is where the bisector from $C$ meets the circle again: the midpoint of arc $AB$ ({{ref:fig:aime16}}). As in {{ref:r-ahsme66}}, $DA=DB=DI$: $\angle DAI=\angle DAB+\angle BAI=\frac C2+\frac A2=\angle DIA$.
@@ -883,7 +883,7 @@ __The numbers.__ On the line, $C$, $I$, $L$, $D$ come in this order, with $DI=DL
       kind: "practice", slug: "2001-aime-i-7",
       hints: [
         String.raw`Triangle $ADE$ is similar to $ABC$, and $DE$ is at distance $r$ from $BC$. Compare the heights from $A$.`,
-        String.raw`Write $\frac r{h_a}$ through the area: $K=rs=\frac12ah_a$.`
+        String.raw`How can $\frac r{h_a}$ be expressed through the area of the triangle?`
       ],
       answer: "923", prompt: "Enter m + n.",
       solution: String.raw`Triangle $ADE$ is similar to $ABC$, and its height from $A$ is $h_a-r$, where $h_a$ is the height to $BC$. So $\frac{DE}{BC}=1-\frac r{h_a}$. With $K=rs$ and $K=\frac12ah_a$, $\frac r{h_a}=\frac a{2s}=\frac{20}{63}$. So $DE=20\cdot\frac{43}{63}=\frac{860}{63}$, and $m+n=923$.`
@@ -891,7 +891,7 @@ __The numbers.__ On the line, $C$, $I$, $L$, $D$ come in this order, with $DI=DL
     "ch-pumac11": {
       kind: "practice", slug: "2011-pumac-division-a-geometry-7",
       hints: [
-        String.raw`Reflect $C$ in the external bisector at $B$. Where does its image land, and how is $M$ related to $C$ and the image?`
+        String.raw`What is the mirror image of $C$ in the external bisector at $B$, and how is $M$ related to $C$ and that image?`
       ],
       answer: "87", prompt: "Enter a + b.",
       solution: String.raw`__Reflections.__ Reflecting in the external bisector at $B$ takes line $BC$ to line $AB$, beyond $B$: $C$ goes to $C'$ on ray $AB$ with $BC'=5$, so $AC'=7$, and $M$ is the midpoint of $CC'$. Likewise $N$ is the midpoint of $BB''$, where $B''$ is on ray $AC$ with $AB''=9$.
@@ -903,8 +903,8 @@ __The area.__ The shoelace sum for $B$, $C$, $N$, $M$ is $1-\frac12-\frac{55}{32
     "ch-aime93": {
       kind: "practice", slug: "1993-aime-15",
       hints: [
-        String.raw`In each right triangle, the incircle touches $CH$ at a tangent length from $C$. Write both distances and subtract.`,
-        String.raw`You need only $AH-BH$. Compute $AH^2-BH^2$ first, from the two right triangles.`
+        String.raw`Where does each incircle touch $CH$? How far is that point from $C$?`,
+        String.raw`Only $AH-BH$ is needed. Is $AH^2-BH^2$ easier to find?`
       ],
       answer: "997", prompt: "Enter m + n.",
       solution: String.raw`In the right triangle $ACH$, the incircle touches $CH$ at distance $\frac{CH+AC-AH}2$ from $C$ ({{ref:thm-tangent}}); in $BCH$ the distance is $\frac{CH+BC-BH}2$. So $RS=\frac12\left|(AC-BC)-(AH-BH)\right|$. Since $AH^2-BH^2=AC^2-BC^2$ (both are the hypotenuse squared minus $CH^2$), $AH-BH=\frac{AC^2-BC^2}{AB}=\frac{3987}{1995}$. With $AC-BC=1$, $RS=\frac12\cdot\frac{1992}{1995}=\frac{332}{665}$, and $m+n=997$.`
@@ -912,8 +912,8 @@ __The area.__ The shoelace sum for $B$, $C$, $N$, $M$ is $1-\frac12-\frac{55}{32
     "ch-bmt19": {
       kind: "practice", slug: "2019-bmt-geometry-8",
       hints: [
-        String.raw`First show that the isogonal conjugate of a point $P$ is equidistant from the reflections of $P$ in $CA$ and in $AB$.`,
-        String.raw`With $P=G$, the line $AO_G$ is the symmedian from $A$.`
+        String.raw`Is the isogonal conjugate of a point $P$ equally far from the reflections of $P$ in $CA$ and in $AB$?`,
+        String.raw`With $P=G$, what is the line $AO_G$?`
       ],
       answer: "196/197", prompt: "Enter the length.",
       solution: String.raw`__A lemma.__ For a point $P$ inside a triangle with isogonal conjugate $Q$, the reflections $P_B$, $P_C$ of $P$ in $CA$ and $AB$ are equidistant from $Q$: $AP_B=AP=AP_C$, and $\angle P_BAQ=\angle P_BAC+\angle CAQ=\angle PAC+\angle BAP=A$, and likewise $\angle P_CAQ=A$, so triangles $AP_BQ$ and $AP_CQ$ are congruent (SAS). The same at the other vertices makes $Q$ the circumcenter of the three reflections.
@@ -923,8 +923,8 @@ __Here.__ $P=G$, so $O_G$ is the isogonal conjugate of the centroid, the symmedi
     "ch-aime02": {
       kind: "practice", slug: "2002-aime-i-10",
       hints: [
-        String.raw`Find $[ADC]$ by the bisector theorem in triangle $ABC$, then take away triangle $AGF$.`,
-        String.raw`$G$ lies on the bisector of angle $A$, so in triangle $AEF$ it divides $EF$ in the ratio $AE:AF$.`
+        String.raw`What does the bisector theorem in triangle $ABC$ give for $[ADC]$? What is left when triangle $AGF$ is removed?`,
+        String.raw`$G$ lies on the bisector of angle $A$. In what ratio does it divide $EF$?`
       ],
       answer: "148", prompt: "Enter the integer.",
       solution: String.raw`$AB=12$, $AC=37$, so $BC=35$ and $[ABC]=210$. The bisector gives $BD:DC=12:37$, so $[ADC]=\frac{37}{49}\cdot210=\frac{1110}7$. In triangle $AEF$, $AG$ bisects the angle at $A$, so $EG:GF=AE:AF=3:10$ and $[AGF]=\frac{10}{13}[AEF]$, where $[AEF]=\frac3{12}\cdot\frac{10}{37}\cdot210=\frac{525}{37}$. So $[AGF]=\frac{5250}{481}$, and $[DCFG]=[ADC]-[AGF]=\frac{1110}7-\frac{5250}{481}\approx158.57-10.91=147.66$. The nearest integer is $148$.`

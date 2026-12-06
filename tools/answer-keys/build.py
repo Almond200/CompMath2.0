@@ -68,6 +68,9 @@ for year, choices in columbus_reviewed_choices.items():
     for number, letter in choices.items():
         col[f'{year}-columbus-state-tournament-{number}'] = letter
 fixes = {
+    '2015-utah-state-math-contest-junior-16': ('B', "The official solution requires only 3x − 2 ≥ 0 and gives D. The radicand is (x² − 1)(3x − 2), so x = 0 and x = −1 are also in the domain, which is [−1, 2/3] ∪ (1, ∞). Only B holds for every x in the domain."),
+    '2015-utah-state-math-contest-senior-14': ('B', "The official solution requires only 3x − 2 ≥ 0 and gives D. The radicand is (x² − 1)(3x − 2), so x = 0 and x = −1 are also in the domain, which is [−1, 2/3] ∪ (1, ∞). Only B holds for every x in the domain."),
+    '2020-utah-state-math-contest-senior-4': ('C', "With b = 0 and a = 1, A is the line x = 1, but B still requires √y to be defined, so A ∩ B = {(1, y) | y ≥ 0}, which is none of A to D. The official C reads 0·√y as 0 for every y. Practice credits both."),
     '1997-umd-hsmc-part-i-25': ('C', 'If one species may be absent, the largest unique total is 31 extremities from three elephants and four hippopotamuses. If the herd must contain both species, the largest unique total is 40 from four elephants and five hippopotamuses. Practice accepts C or D.'),
     '1998-umd-hsmc-part-i-16': ('D', 'The official solution says 250. In fact, 1,000 − 9³ = 271 numbers have at least one 7. Both counts fall in the interval given by D.'),
     '2002-columbus-state-tournament-43': ('E', 'The official reasoning gives a = −2. The sum of the real roots is −a = 2, which is choice E. The solution prints C, which is the letter for −2.'),
@@ -97,6 +100,7 @@ fixes = {
     '2022-columbus-state-tournament-18': ('F', 'The prompt defines an intersection X, so the key conditions on the rays meeting. They meet with probability 1/4 and meet within 1 of O with probability 1/8, giving a conditional probability of 1/2.'),
 }
 choice_answers = {
+    '2020-utah-state-math-contest-senior-4': ['C', 'E'],
     '1997-umd-hsmc-part-i-25': ['C', 'D'],
     '2012-utah-state-math-contest-junior-2': ['A', 'D'],
     '2012-utah-state-math-contest-senior-6': ['A', 'B'],

@@ -562,7 +562,7 @@ The wrong answer from the straight segment, $6\sqrt5$, is among the choices: the
     "p-ahsme95": {
       kind: "practice", slug: "1995-ahsme-30",
       hints: [
-        String.raw`Put the large cube at $[0,3]^3$. As a point runs over one unit cube, over which interval does $x+y+z$ range?`
+        String.raw`With the large cube at $[0,3]^3$, over which interval does $x+y+z$ range on one unit cube?`
       ],
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Put the big cube at $[0,3]^3$; the plane perpendicular to the diagonal through its midpoint is $x+y+z=\frac92$. The unit cube $[i,i+1]\times[j,j+1]\times[k,k+1]$ has $x+y+z$ ranging over $[i+j+k,\;i+j+k+3]$, so the plane passes through its interior exactly when $i+j+k<\frac92<i+j+k+3$, that is, $i+j+k\in\{2,3,4\}$. With $i,j,k\in\{0,1,2\}$ there are $6$, $7$ and $6$ such triples, so $19$ cubes, choice (D).`
@@ -575,8 +575,8 @@ The wrong answer from the straight segment, $6\sqrt5$, is among the choices: the
     "p-aime07": {
       kind: "practice", slug: "2007-aime-i-13",
       hints: [
-        String.raw`Place the pyramid in coordinates and find the plane through the three midpoints. Which other edges of the pyramid does it cut?`,
-        String.raw`The section is a pentagon. Find the area of its shadow on the base, and divide by the cosine of the angle between the two planes.`
+        String.raw`Which edges of the pyramid does the plane through the three midpoints cut?`,
+        String.raw`What shape is the section? How is its area related to the area of its shadow on the base?`
       ],
       answer: "80", prompt: "Enter p.",
       solution: String.raw`__Coordinates.__ All edges are $4$, so the height is $2\sqrt2$: take $A=(2,-2,0)$, $B=(2,2,0)$, $C=(-2,2,0)$, $D=(-2,-2,0)$, $E=(0,0,2\sqrt2)$. The midpoints are $(1,-1,\sqrt2)$ on $AE$, $(0,2,0)$ on $BC$ and $(-2,0,0)$ on $CD$. The plane through them is $x-y-2\sqrt2\,z=-2$.
@@ -729,7 +729,7 @@ Check by the Pythagorean theorem: the plane is $4$ from the first center, and $\
     "p-cmimc17": {
       kind: "practice", slug: "2017-cmimc-geometry-4",
       hints: [
-        String.raw`The tangent plane is perpendicular to the radius at the point of tangency. Write its equation, then set $z=0$.`
+        String.raw`How is the tangent plane related to the radius at the point of tangency, and where does it meet the plane $z=0$?`
       ],
       answer: "40/21", prompt: "Enter z_0.",
       solution: String.raw`The tangent plane at $T=(x_0,y_0,z_0)$ is perpendicular to the radius $(x_0,\,y_0,\,z_0-1)$: it is $x_0x+y_0y+(z_0-1)(z-1)=1$, since $T$ satisfies it. Setting $z=0$ gives the line $x_0x+y_0y=z_0$, which must be $2x+y=10$. So $(x_0,y_0,z_0)=k(2,1,10)$ for some $k>0$, and $T$ is on the sphere: $4k^2+k^2+(10k-1)^2=1$, so $105k^2=20k$ and $k=\frac4{21}$. Then $z_0=\frac{40}{21}$.`
@@ -745,7 +745,7 @@ Check by the Pythagorean theorem: the plane is $4$ from the first center, and $\
     "r-cmimc16": {
       kind: "practice", slug: "2016-cmimc-geometry-5",
       hints: [
-        String.raw`Write the four space diagonals in terms of the three edge vectors from one vertex, and add their squared lengths.`
+        String.raw`How can the four space diagonals be expressed through the three edge vectors from one vertex?`
       ],
       answer: "371", prompt: "Enter x^2 + y^2 + z^2.",
       solution: String.raw`With edge vectors $\mathbf u$, $\mathbf v$, $\mathbf w$ from one vertex, the space diagonals are $\mathbf u\pm\mathbf v\pm\mathbf w$ (up to sign). Adding their squared lengths, every cross term appears twice with each sign and cancels, leaving $4\left(|\mathbf u|^2+|\mathbf v|^2+|\mathbf w|^2\right)$. So $x^2+y^2+z^2=\frac{225+289+441+529}4=371$.`
@@ -792,7 +792,7 @@ Check by the Pythagorean theorem: the plane is $4$ from the first center, and $\
     "r-amc14": {
       kind: "practice", slug: "2014-amc-10b-23",
       hints: [
-        String.raw`Cut through the axis. Equal tangent lengths give the slant side in terms of the two base radii; then find the height and the sphere's radius.`
+        String.raw`What does a cut through the axis look like? Which tangent lengths are equal?`
       ],
       answer: "E", prompt: "Enter the letter of your choice.",
       solution: String.raw`As in Example {{ref:ex-amc04}}, a frustum with radii $R$ and $r$ around an inscribed sphere has height $h=2\sqrt{Rr}$ and sphere radius $\sqrt{Rr}$. The condition is $\frac{\pi h}3\left(R^2+Rr+r^2\right)=2\cdot\frac43\pi(Rr)^{3/2}$, which with $h=2\sqrt{Rr}$ becomes $R^2+Rr+r^2=4Rr$, that is, $R^2-3Rr+r^2=0$. So $\frac Rr=\frac{3+\sqrt5}2$, choice (E).`
@@ -828,7 +828,7 @@ and $m+n=161$. (Such a plane $\mathcal T$ exists: the unit normal $\left(\frac6{
     "ch-aime26b": {
       kind: "practice", slug: "2026-aime-ii-12",
       hints: [
-        String.raw`Find the two pairs of opposite edges, and use the tetrahedron's symmetry to put both centers on one line.`
+        String.raw`Which are the pairs of opposite edges? Where does the tetrahedron's symmetry put the two centers?`
       ],
       answer: "223", prompt: "Enter m + n.",
       solution: String.raw`__Coordinates.__ The edges $10$ and $18$ are opposite (each of the four faces has one of them as its base). Put $A=(-5,0,0)$, $B=(5,0,0)$ and $C=(0,9,c)$, $D=(0,-9,c)$; then $AC^2=25+81+c^2=250$ gives $c=12$, and all four slanted edges are $5\sqrt{10}$. The reflections $x\mapsto-x$ and $y\mapsto-y$ preserve the tetrahedron, so both centers are on the $z$-axis.
@@ -842,7 +842,7 @@ So $RS=\frac{25}3-\frac{75}{16}=\frac{175}{48}$, and $m+n=223$.`
     "ch-aime86": {
       kind: "practice", slug: "1986-aime-14",
       hints: [
-        String.raw`Find the distance from the diagonal to one edge it misses, in terms of the box's three edge lengths.`
+        String.raw`How far is the diagonal from an edge it misses, in terms of the box's three edge lengths?`
       ],
       answer: "750", prompt: "Enter the volume.",
       solution: String.raw`Let the box be $[0,a]\times[0,b]\times[0,c]$ and the diagonal run from the origin to $(a,b,c)$. An edge it misses, say the one through $(a,0,0)$ parallel to the $y$-axis, has direction $(0,1,0)$; the common perpendicular has direction $(a,b,c)\times(0,1,0)=(-c,0,a)$, and the distance is $\frac{|(a,0,0)\cdot(-c,0,a)|}{\sqrt{a^2+c^2}}=\frac{ac}{\sqrt{a^2+c^2}}$. The three distances are $\frac{bc}{\sqrt{b^2+c^2}}$, $\frac{ca}{\sqrt{c^2+a^2}}$, $\frac{ab}{\sqrt{a^2+b^2}}$, whose reciprocals squared are $\frac1{b^2}+\frac1{c^2}$ and so on. These equal $\frac1{20}$, $\frac{13}{900}$, $\frac{2}{45}$, which add to $\frac{98}{900}$, so $\frac1{a^2}+\frac1{b^2}+\frac1{c^2}=\frac{49}{900}$. Subtracting each gives $\frac1{a^2}=\frac4{900}$, $\frac1{b^2}=\frac{36}{900}$, $\frac1{c^2}=\frac9{900}$ for a suitable naming: the edges are $15$, $5$, $10$, and the volume is $750$.`
@@ -851,7 +851,7 @@ So $RS=\frac{25}3-\frac{75}{16}=\frac{175}{48}$, and $m+n=223$.`
       kind: "practice", slug: "2016-aime-ii-14",
       hints: [
         String.raw`Each of $P$, $Q$ and $O$ is equally far from $A$, $B$ and $C$. Where can such points lie?`,
-        String.raw`Measure the dihedral angle at the midpoint of $AB$.`
+        String.raw`At which point of $AB$ is the dihedral angle seen in a plane perpendicular to $AB$?`
       ],
       answer: "450", prompt: "Enter d.",
       solution: String.raw`$P$ and $Q$ are equidistant from $A$, $B$, $C$, so both are on the axis of the triangle through its center $Z$: $P$ at height $p$ above, $Q$ at depth $q$ below. $O$ is also on the axis, and $OP=OQ$ puts it at height $\frac{p-q}2$, with $d=\frac{p+q}2$. Then $OA^2=ZA^2+\left(\frac{p-q}2\right)^2=d^2$ gives $ZA^2=pq$. With $ZA=200\sqrt3$ and $m=ZM=100\sqrt3$ for the midpoint $M$ of $AB$, $pq=4m^2$.
@@ -863,7 +863,7 @@ so $p+q=3\sqrt3\,m=900$ and $d=450$.`
     "ch-aime02": {
       kind: "practice", slug: "2002-aime-i-11",
       hints: [
-        String.raw`Reflect the cube instead of the beam, as a billiard path was straightened in Chapter G2.12.`
+        String.raw`What if the cube is reflected instead of the beam, as for the billiard paths of Chapter G2.12?`
       ],
       answer: "230", prompt: "Enter m + n.",
       solution: String.raw`Put $B$ at the origin with the face $BCFG$ in the plane $x=0$, $C$ along the $y$-axis and $G$ along the $z$-axis, and $A=(12,0,0)$. Then $P=(0,7,5)$: $7$ from line $BG$ and $5$ from line $BC$. The beam's direction is $(-12,7,5)$. Reflecting the cube in its faces instead of the beam (Chapter G2.12, now in space) turns the path into a straight line through a grid of copies of the cube, whose vertices are the points with all coordinates multiples of $12$. The line from $A$ in direction $(-12,7,5)$ first reaches such a point after $12$ steps of that vector, when the coordinates have changed by $(-144,84,60)$. The length is $12\sqrt{144+49+25}=12\sqrt{218}$, and $m+n=230$.`

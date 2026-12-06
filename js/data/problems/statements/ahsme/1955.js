@@ -103,7 +103,7 @@ Object.assign(window.MATH_STATEMENTS = window.MATH_STATEMENTS || {}, {
 (E) in one point on the $y$-axis`, u: "https://live.poshenloh.com/past-contests/amc12/1955" },
 "1955-ahsme-29": { s: String.raw`In the figure $\overline{PA}$ is tangent to semicircle $SAR;$ $\overline{PB}$ is tangent to semicircle $RBT;$ $SRT$ is a straight line; the arcs are indicated in the figure. Angle $APB$ is measured by:
 
-@@fig:amc12/1955/29.svg@@
+@@fig:amc12/1955/29-scale.svg@@
 
 (A) $\dfrac12(a-b)$  (B) $\dfrac12(a+b)$  (C) $(c-a)-(d-b)$  (D) $a-b$  (E) $a+b$`, u: "https://live.poshenloh.com/past-contests/amc12/1955" },
 "1955-ahsme-30": { s: String.raw`Each of the equations $3x^2-2=25,$ $(2x-1)^2=(x-1)^2,$ $\sqrt{x^2-7}=\sqrt{x-1}$ has:

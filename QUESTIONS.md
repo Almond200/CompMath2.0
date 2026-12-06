@@ -10,11 +10,15 @@ P54–P69 and TQ6–TQ19 are settled (P64–P69 approved 2026-11-11 and written 
 
 ### PUMaC radical domain
 
-**Open owner decision, 2026-12-02.** Should 2022 PUMaC Algebra A #5 and B #7 also offer an adapted, graded prompt with $x,y,z\in[0,1]$? Both printed prompts say only that the variables are nonnegative. For any $t\ge2$, set $x=y=t$ and vary $z$ from 1 to 2. The left side becomes $\sqrt z-2\sqrt{t(t-1)(z-1)}$. It falls from 1 to a value below $-1/2$ by the endpoint, so continuity gives a solution with $\sqrt{xy}=t$. Both original appearances are void. With the extra restriction, substituting $x=\cos^2 A$, $y=\cos^2 B$, $z=\cos^2 C$ gives a maximum of $\cos^2(\pi/12)=(2+\sqrt3)/4$ and the published answer 29. [Princeton A](https://pumac.princeton.edu/s/Algebra_A_2022_Sol.pdf) · [Princeton B](https://pumac.princeton.edu/s/Algebra_B_2022_Sol.pdf)
+**Decided (Claude, 2026-12-06, for the owner, who handed Codex's questions to Claude): yes. The owner left the choice to Claude and it stands (2026-12-06).** Practice shows the restriction $x,y,z\in[0,1]$ that both official solutions use and grades 29, as 2020 PUMaC Number Theory A #4 shows the official solutions' positive divisors; the note keeps the printed wording and the counterexample below. [Decision](AUDITS.md#grading-and-proof-decisions)
+
+The question was: should 2022 PUMaC Algebra A #5 and B #7 also offer an adapted, graded prompt with $x,y,z\in[0,1]$? Both printed prompts say only that the variables are nonnegative. For any $t\ge2$, set $x=y=t$ and vary $z$ from 1 to 2. The left side becomes $\sqrt z-2\sqrt{t(t-1)(z-1)}$. It falls from 1 to a value below $-1/2$ by the endpoint, so continuity gives a solution with $\sqrt{xy}=t$. Both original appearances are void. With the extra restriction, substituting $x=\cos^2 A$, $y=\cos^2 B$, $z=\cos^2 C$ gives a maximum of $\cos^2(\pi/12)=(2+\sqrt3)/4$ and the published answer 29. [Princeton A](https://pumac.princeton.edu/s/Algebra_A_2022_Sol.pdf) · [Princeton B](https://pumac.princeton.edu/s/Algebra_B_2022_Sol.pdf)
 
 ### BMT tricycle wording
 
-**Open owner decision, 2026-12-02.** Should 2022 BMT Geometry #5 also have an adapted, graded prompt explicitly requiring the two rear wheels to rotate together? The printed problem specifies a common axle and rolling without slipping. The difference in track radii is $\sqrt{40^2+1^2}$ cm. To obtain the official front-wheel rotation of $114\sqrt{1601}$ degrees, the solution also needs the rear track radii to have ratio $10:9$. Independently rotating rear wheels permit other radii. The printed problem remains void and outside the diagnostics count. [Berkeley solutions](https://berkeley.mt/archives/bmt-2022/geometry-solutions.pdf) · [Audit handoff](https://github.com/Almond200/CompMath2.0/pull/513)
+**Decided (Claude, 2026-12-06): yes. The owner left the choice to Claude and it stands (2026-12-06).** The displayed problem adds "The back wheels are fixed to the axle, so they turn together", and Practice grades $114\sqrt{1601}$ degrees. [Decision](AUDITS.md#grading-and-proof-decisions)
+
+The question was: should 2022 BMT Geometry #5 also have an adapted, graded prompt explicitly requiring the two rear wheels to rotate together? The printed problem specifies a common axle and rolling without slipping. The difference in track radii is $\sqrt{40^2+1^2}$ cm. To obtain the official front-wheel rotation of $114\sqrt{1601}$ degrees, the solution also needs the rear track radii to have ratio $10:9$. Independently rotating rear wheels permit other radii. The printed problem remains void and outside the diagnostics count. [Berkeley solutions](https://berkeley.mt/archives/bmt-2022/geometry-solutions.pdf) · [Audit handoff](https://github.com/Almond200/CompMath2.0/pull/513)
 
 The shared Princeton summand, positive-divisor, ellipse and frog-walk cases are resolved. Their answers and the reason for each decision are recorded in the [diagnostics audit](AUDITS.md#grading-and-proof-decisions).
 
@@ -40,13 +44,16 @@ The plan for finishing Geometry II is in [curriculum/batches/B6-geometry-ii-revi
 - **2013 SMT General #24.** The key now gives $2-\sqrt3$. The legs are $1,\sqrt3$, so $R=1$ and $r=(1+\sqrt3-2)/2$. Euler's identity gives $OI^2=R^2-2Rr=2-\sqrt3$. [Official solutions](https://www.stanfordmathtournament.org/pdfs/smt2013/general-solutions.pdf)
 - **2012 HMMT November General #9.** The key now gives $\sqrt{145}/9$. Since $AG=2GD=GG'$, $G$ is the midpoint of $AG'$. In triangle $ACG'$, $P$ is the centroid and $PG=CG/3$. In triangle $ABC$, $CG$ is two thirds of the median from $C$, whose square is $(2\cdot7^2+2\cdot8^2-9^2)/4=145/4$. [Official solutions](https://hmmt-archive.s3.amazonaws.com/tournaments/2012/nov/gen/solutions.pdf)
 
-### Tags to check (found 2026-12-05, for Codex's database lane)
+### Database items found while writing the new books (found 2026-11-28 to 2026-12-06; resolved by Claude 2026-12-06)
 
-- **`2020-chmmc-individual-14`** is filed under `ellipse-properties` and `geo.coord.conic.ellipse`, but no ellipse occurs. With $d_1,d_2$ the distances to $(0,\mp a)$, the law of cosines gives $d_1^2+d_2^2-4a^2=2d_1d_2\cos\angle Z$, so the two equations say $\cos\angle Z=\pm\frac12$: the point sees the segment of length $2a$ at $60^\circ$ or $120^\circ$. Both graphs are arcs of the same two circles (inscribed angles, G2.3), and the problem is a chord computation on them. Suggested: cards `law-of-cosines` with an inscribed-angle card; tree a circle or locus node. Not placed in the new books (seen while choosing the Geometry II Review).
+Addressed to Codex's database lane; Claude settled them after the owner's decision of 2026-12-06 (Codex has stopped). Each was re-solved and checked against the official source, and each now has a register entry and a Mark your mistake follow-up. [Decisions](AUDITS.md#grading-and-proof-decisions) · [Register](tools/data/diagnostic-reviews.json)
 
-### Figure to check (found 2026-11-28, for Codex's database lane)
-
-- **`1955-ahsme-29`** (`js/data/problems/figures/amc12/1955/29.svg`). The key (E) $a+b$ is right for the intended configuration, but the stored figure is not to scale. The segments drawn as $PA$ and $PB$ are not perpendicular to the radii at $A$ and $B$. The drawn arcs measure about $a\approx83^\circ$ and $b\approx138^\circ$, and the drawn $\angle APB\approx162^\circ$, which matches none of the choices. Depending on where $P$ lies, the tangents meet at $\angle APB=a+b$ or at $180^\circ-(a+b)$. A redraw to scale would remove the ambiguity, for example radii $2$ and $1.5$ with $a=40^\circ$ and $b=60^\circ$, which puts $P$ just above $R$ with $\angle APB=100^\circ$. The new G2.4 does not place the problem for this reason (`curriculum/packets/G2.4.md`).
+- **2015 Utah Junior #16 = Senior #14.** Grades (b): the official (d) drops the factor $x^2-1$ of the radicand, and $x=0$ is in the domain. The two appearances are now one identity; rating 900 → 1100.
+- **2020 Utah Senior #4.** Credits (c), the official answer, and (e), which keeps the domain of $\sqrt y$.
+- **2015 CHMMC Individual #12.** Grades $-\frac{11}2$: CHMMC's own solution slips to $t_3+t_1=-20$. (The earlier note here guessed at a transcription change; the app's statement matches the official paper.)
+- **2020 Lehigh #23.** Grades $\sqrt3$, the official answer; the import had dropped the radical.
+- **2020 CHMMC Individual #14.** Re-filed: the Law of Cosines at $60^\circ$ and $120^\circ$, the Inscribed Angle Theorem and chord lengths, under inscribed angles and chords; the key 144 was checked and is right.
+- **1955 AHSME #29.** LIVE's figure is replaced by one drawn to scale (`figures/amc12/1955/29-scale.svg`); the key (E) is unchanged.
 
 ### Role sentences that state a count (found 2026-11-11)
 

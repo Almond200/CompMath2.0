@@ -256,7 +256,7 @@ Short reference versions: [[recursive-counting]], [[tiling-a-board]], [[walk-cou
 
 __One row.__ A $1\times10$ strip tiled by $1\times1$ and $1\times2$ tiles: the last tile has length $1$ or $2$, so the counts satisfy the domino recurrence, $1,1,2,3,5,\dots$, and the strip of length $10$ has $89$ tilings.
 
-__The answer.__ $89^2=7921$. A recurrence for the whole $2\times n$ grid would also work, but it needs states for a half-filled column; noticing the independence makes them unnecessary.`
+So the count is $89^2=7921$. A recurrence for the whole $2\times n$ grid would also work, but it needs states for a half-filled column; noticing the independence makes them unnecessary.`
     },
     "p-amc8": {
       kind: "practice", slug: "2010-amc-8-25",
@@ -323,7 +323,7 @@ __The table.__ Each group's new count is the sum, over the groups next to it, of
 
 (For example, at minute $3$: each of the $3$ walks at $A$ has $3$ ways out, and each of the $6$ walks at distance $2$ has $2$ ways back to distance $1$: $9+12=21$.)
 
-__The answer.__ $21$ walks return to $A$. The total $21+60=81=3^4$ is a check: every walk has $3$ choices per minute.`
+So $21$ walks return to $A$. The total $21+60=81=3^4$ is a check: every walk has $3$ choices per minute.`
     },
     "c-triangle": {
       kind: "checkpoint",
@@ -449,7 +449,7 @@ __The table.__ $s_4=6$, $s_5=9$, $s_6=13$, $s_7=19$, $s_8=28$, $s_9=41$, $s_{10}
 __The recurrence.__ The first passenger takes seat $1$ (then everyone, including the last, sits correctly), seat $n$ (failure), or seat $k$ for some $1<k<n$, each with probability $\tfrac1n$. In the last case passengers $2,\dots,k-1$ sit correctly and passenger $k$ is displaced among $n-k+1$ free seats, still including seats $1$ and $n$: probability $p_{n-k+1}$. So
 $$p_n=\frac1n\Bigl(1+0+\sum_{k=2}^{n-1}p_{n-k+1}\Bigr),\qquad p_2=\tfrac12.$$
 
-__The answer.__ If $p_2=\dots=p_{n-1}=\tfrac12$, then $p_n=\frac1n\bigl(1+\frac{n-2}2\bigr)=\frac12$. So $p_5=\tfrac12$, and the same holds for any number of seats.
+If $p_2=\dots=p_{n-1}=\tfrac12$, then $p_n=\frac1n\bigl(1+\frac{n-2}2\bigr)=\frac12$. So $p_5=\tfrac12$, and the same holds for any number of seats.
 
 __A symmetry check.__ The process ends as soon as seat $1$ or seat $n$ is taken, and at every step those two seats are equally likely to be chosen.`
     },

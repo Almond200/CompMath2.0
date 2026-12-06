@@ -69,7 +69,9 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
         // check without the reader's path, so their math is measured only when a reader opens one.
         split: [...document.querySelectorAll(".cp-root .katex")].filter(k => !k.closest(".katex-display, .cp-sol") && k.getClientRects().length > 1)
           .filter(k => { let w = 0; for (const b of k.querySelectorAll(".katex-html > .base")) w += b.getBoundingClientRect().width;
-            return w <= 0.45 * (k.closest(".lp-body") || document.body).clientWidth; }).map(k => k.textContent.slice(0, 30)),
+            // The same threshold as keepShortMath in js/curriculum-preview.js: a formula longer than that may break.
+            const col = (k.closest(".lp-body") || document.body).clientWidth;
+            return w <= Math.min(Math.max(160, 0.25 * col), 0.45 * col); }).map(k => k.textContent.slice(0, 30)),
         wide: [...document.querySelectorAll(".cp-display, .cp-root .katex-display")].filter(e => !e.closest(".prob-statement") && e.scrollWidth > e.clientWidth + 1).map(e => e.textContent.slice(0, 40)) }));
       const tag = `${width}/${theme} ${p}`;
       if (r.katex) fail(`${tag}: ${r.katex} KaTeX errors`);

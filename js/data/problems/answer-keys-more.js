@@ -3031,7 +3031,7 @@ window.MATH_EXTRA_KEYS = {
   "2015-utah-state-math-contest-junior-13": "B",
   "2015-utah-state-math-contest-junior-14": "D",
   "2015-utah-state-math-contest-junior-15": "B",
-  "2015-utah-state-math-contest-junior-16": "D",
+  "2015-utah-state-math-contest-junior-16": "B",
   "2015-utah-state-math-contest-junior-17": "A",
   "2015-utah-state-math-contest-junior-18": "C",
   "2015-utah-state-math-contest-junior-19": "B",
@@ -3069,7 +3069,7 @@ window.MATH_EXTRA_KEYS = {
   "2015-utah-state-math-contest-senior-11": "D",
   "2015-utah-state-math-contest-senior-12": "B",
   "2015-utah-state-math-contest-senior-13": "E",
-  "2015-utah-state-math-contest-senior-14": "D",
+  "2015-utah-state-math-contest-senior-14": "B",
   "2015-utah-state-math-contest-senior-15": "A",
   "2015-utah-state-math-contest-senior-16": "C",
   "2015-utah-state-math-contest-senior-17": "B",
@@ -5401,6 +5401,10 @@ window.MATH_EXTRA_KEYS = {
   "2026-umd-hsmc-part-i-9": "A"
  },
  "choiceAnswers": {
+  "2020-utah-state-math-contest-senior-4": [
+   "C",
+   "E"
+  ],
   "1997-umd-hsmc-part-i-25": [
    "C",
    "D"
@@ -5451,6 +5455,9 @@ window.MATH_EXTRA_KEYS = {
   "2015-columbus-state-tournament-31": "Practice ruling. The printed angles and lengths are incompatible. The angles give BD/AD ≈ 2.879 and the lengths give BD/AD = 3."
  },
  "notes": {
+  "2015-utah-state-math-contest-junior-16": "The official solution requires only 3x − 2 ≥ 0 and gives D. The radicand is (x² − 1)(3x − 2), so x = 0 and x = −1 are also in the domain, which is [−1, 2/3] ∪ (1, ∞). Only B holds for every x in the domain.",
+  "2015-utah-state-math-contest-senior-14": "The official solution requires only 3x − 2 ≥ 0 and gives D. The radicand is (x² − 1)(3x − 2), so x = 0 and x = −1 are also in the domain, which is [−1, 2/3] ∪ (1, ∞). Only B holds for every x in the domain.",
+  "2020-utah-state-math-contest-senior-4": "With b = 0 and a = 1, A is the line x = 1, but B still requires √y to be defined, so A ∩ B = {(1, y) | y ≥ 0}, which is none of A to D. The official C reads 0·√y as 0 for every y. Practice credits both.",
   "1997-umd-hsmc-part-i-25": "If one species may be absent, the largest unique total is 31 extremities from three elephants and four hippopotamuses. If the herd must contain both species, the largest unique total is 40 from four elephants and five hippopotamuses. Practice accepts C or D.",
   "1998-umd-hsmc-part-i-16": "The official solution says 250. In fact, 1,000 − 9³ = 271 numbers have at least one 7. Both counts fall in the interval given by D.",
   "2002-columbus-state-tournament-43": "The official reasoning gives a = −2. The sum of the real roots is −a = 2, which is choice E. The solution prints C, which is the letter for −2.",

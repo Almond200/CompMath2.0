@@ -662,8 +662,8 @@ So the first-quadrant part of the region is the triangle with vertices $O$, $(1,
     "p-amc04b": {
       kind: "practice", slug: "2004-amc-10b-25",
       hints: [
-        String.raw`Find the centers of the two large circles: each lies on the line through its point of tangency and the small circle's center.`,
-        String.raw`The region inside both large circles is a lens. Split it by its chord into two circular segments, or into sectors and a triangle.`
+        String.raw`Where are the centers of the two large circles? Which line through each point of tangency contains a center?`,
+        String.raw`The region inside both large circles is a lens. How can it be split into pieces with known areas?`
       ],
       answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`Put the small circle's center at the origin, $A=(-1,0)$ and $B=(1,0)$. The large circle tangent at $A$ has its center on the line through $A$ and the origin, at distance $2$ from $A$ on the inside: $(1,0)$. Likewise the other is centered at $(-1,0)$. The two large circles meet where $x=0$, at $\left(0,\pm\sqrt3\right)$. Take the region above the $x$-axis and double.
@@ -673,7 +673,7 @@ Above the axis, the region inside both large circles is bounded by the arc of th
     "p-amc21": {
       kind: "practice", slug: "2021-spring-amc-10a-19",
       hints: [
-        String.raw`In polar form, use $|u-v|+|u+v|=2\max(|u|,|v|)$.`
+        String.raw`In polar form, what is $|u-v|+|u+v|$ in terms of $|u|$ and $|v|$?`
       ],
       answer: "E", prompt: "Enter the letter of your choice.",
       solution: String.raw`In polar form, $r=3\left(|\cos\theta-\sin\theta|+|\cos\theta+\sin\theta|\right)$. The sum $|u-v|+|u+v|$ equals $2\max(|u|,|v|)$, so $r=6\max(|\cos\theta|,|\sin\theta|)$. For $|\theta|\le\frac\pi4$ this is $r=6\cos\theta$, the circle with center $(3,0)$ and radius $3$, traced from $(3,-3)$ through $(6,0)$ to $(3,3)$: a half circle on the segment from $(3,-3)$ to $(3,3)$. The other three quarters of directions give the same picture rotated. The region is the square with vertices $(\pm3,\pm3)$, area $36$, with four half-disks of radius $3$ on its sides, area $4\cdot\frac{9\pi}2=18\pi$. So $m+n=36+18=54$, choice (E).`
@@ -750,7 +750,7 @@ $$\begin{aligned}[PQS]&=[OPQ]+[OQS]-[OPS]\\&=\tfrac12\cdot2\cdot4\sin\tfrac\pi3+
     "ch-octagon": {
       kind: "practice",
       hints: [
-        String.raw`Solve $\cos2\theta=-\frac12$ as well: those points are drawn with $r=-\frac12$, in the opposite directions.`
+        String.raw`What about the angles where $\cos2\theta=-\frac12$? Which points does a negative $r$ give?`
       ],
       problem: String.raw`The rose $r=\cos2\theta$ and the circle $r=\frac12$ meet in $8$ points. Find the area of the octagon they form.`,
       answer: "(1+sqrt(3))/4", prompt: "Enter the area.",
@@ -773,7 +773,7 @@ Solving only $\cos2\theta=\frac12$ would have produced a quadrilateral.`
       kind: "practice", slug: "2020-hmmt-february-combinatorics-8",
       hints: [
         String.raw`A side meets $\Gamma_1$ exactly when the arc it cuts off, as a fraction of the turn, lies between $\frac13$ and $\frac23$.`,
-        String.raw`Count the complement: either every gap is at most $\frac13$, or one gap is at least $\frac23$. Use inclusion–exclusion on the gaps.`
+        String.raw`Is the complement easier? When does no side meet $\Gamma_1$, in terms of the gaps between the points?`
       ],
       answer: "22/27", prompt: "Enter the probability.",
       solution: String.raw`__One side at a time.__ Measure arcs as fractions of a full turn. A side of the quadrilateral joins two consecutive points; call the arc between them that contains no other point its __gap__ $g$. The side is a chord whose smaller central angle is $\min(g,1-g)$ of a turn. As in {{ref:ex-amc14}}, it meets $\Gamma_1$ exactly when that angle exceeds $\frac13$, that is, when $\frac13<g<\frac23$.
@@ -802,7 +802,7 @@ The rings play the role of the radius and the position along a ring the role of 
       kind: "practice", slug: "2020-hmmt-february-geometry-5",
       hints: [
         String.raw`Where does the circle cross the boundary of $BCDE$? Compare the distances from $A$ to the vertices and to the lines $CD$ and $DE$ with $3$.`,
-        String.raw`Find $BP$ and $BQ$ by the law of cosines, then show that $PQ=3$.`
+        String.raw`What are $BP$ and $BQ$, and how long is $PQ$?`
       ],
       answer: "4sqrt(3)-3pi/2", prompt: "Enter the area.",
       solution: String.raw`Use the circle's center $A$ as the pole and work with distances and angles from $A$ and from $B$. The vertex $B$ is inside the circle ($AB=2$), while $C$, $D$, $E$ are outside ($AC=AE=2\sqrt3>3$, $AD=4$). The lines $CD$ and $DE$ are at distance $2\sqrt3>3$ from $A$, so the circle crosses the boundary of $BCDE$ only on the sides $BC$ and $EB$, at points $P$ and $Q$.
