@@ -233,7 +233,7 @@ The Cauchy–Schwarz inequality $\left(\sum a_ib_i\right)^2\le\left(\sum a_i^2\r
 
 ### Where this goes next
 
-A2.13 uses these bounds on symmetric expressions in the roots of polynomials. A2.16 returns to the form $a\cos x+b\sin x\le\sqrt{a^2+b^2}$, which is Cauchy–Schwarz for the lists $(a,b)$ and $(\cos x,\sin x)$. A3.4 treats weighted bounds and tangent lines, Chebyshev and rearrangement in proofs, and the general power mean inequality.
+A2.14.5 uses AM–GM and the discriminant method to find the ranges of rational functions. A2.16 returns to the form $a\cos x+b\sin x\le\sqrt{a^2+b^2}$, which is Cauchy–Schwarz for the lists $(a,b)$ and $(\cos x,\sin x)$. A3.4 treats weighted bounds and tangent lines, Chebyshev and rearrangement in proofs, and the general power mean inequality.
 
 ### Reference cards
 
