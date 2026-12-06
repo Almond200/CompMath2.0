@@ -81,7 +81,7 @@ If $g(f(a))=g(f(b))$, then $f(a)=f(b)$ because $g$ is one-to-one, and then $a=b$
 
 ### Iteration
 
-Write $f^{[n]}$ for $f$ applied $n$ times. Its domain follows from the rule for composites, applied at every step: $f^{[n]}(x)$ is defined exactly when $x$, $f(x)$, $f^{[2]}(x)$, …, $f^{[n-1]}(x)$ all lie in the domain of $f$. Each new step can remove points, namely those whose next value would land outside the domain, so the domains of $f,f^{[2]},f^{[3]},\dots$ can only shrink.
+The domain of $f^{[n]}$ follows from the rule for composites, applied at every step: $f^{[n]}(x)$ is defined exactly when $x$, $f(x)$, $f^{[2]}(x)$, …, $f^{[n-1]}(x)$ all lie in the domain of $f$. Each new step can remove points, namely those whose next value would land outside the domain, so the domains of $f,f^{[2]},f^{[3]},\dots$ can only shrink.
 
 Composing a function with itself repeatedly can cycle. When it does, a huge iterate reduces to a small one. A formula such as "$f^{[3]}(x)=x$" found by simplifying is then true only on the domain of $f^{[3]}$; before using it at a particular $x$, check that the values reached from $x$ never leave the domain.
 
@@ -159,7 +159,9 @@ Three more properties follow from the definition.
 
 {{item:ex-pumac21}}
 
-A function with $f\bigl(f(x)\bigr)=x$ for every $x$ in its domain is its own inverse, or __self-inverse__; its graph is symmetric about $y=x$.
+A function with $f\bigl(f(x)\bigr)=x$ for every $x$ in its domain is its own inverse, or __self-inverse__; its graph is symmetric about $y=x$. Which fractions have this property?
+
+{{item:c-selfinv}}
 
 :::theorem thm-selfinv | Self-inverse fractions | self-inverse fractional linear functions
 Let $f(x)=\dfrac{ax+b}{cx+d}$ with $ad-bc\ne0$. Then $f\bigl(f(x)\bigr)=x$ for every $x$ in the domain of $f$ exactly when either
@@ -190,13 +192,15 @@ You rarely need the formula for $f^{-1}$. To find $f^{-1}(c)$, solve $f(x)=c$; i
 
 ### Where a function meets its inverse
 
+{{item:c-meet}}
+
 :::theorem thm-meet | Increasing functions meet their inverses on the line y = x | intersection theorem
-If $f$ is increasing, then $f(a)=f^{-1}(a)$ exactly when $f(a)=a$.
+Let $f$ be increasing, and let $a$ be in the domains of both $f$ and $f^{-1}$. Then $f(a)=f^{-1}(a)$ exactly when $f(a)=a$.
 :::
 
 {{fig:meet}}
 
-If $f(a)=a$ then $f^{-1}(a)=a$ too. Conversely, let $f(a)=f^{-1}(a)=b$. Then $f(a)=b$ and $f(b)=a$. If $a<b$, applying the increasing $f$ gives $f(a)<f(b)$, that is, $b<a$, which is impossible; $a>b$ fails in the same way. So $a=b$. For decreasing functions the theorem fails ({{ref:fig:meet}}): the graphs can cross off the line.
+If $f(a)=a$ then $f^{-1}(a)=a$ too. Conversely, let $f(a)=f^{-1}(a)=b$. Then $f(a)=b$, and $f^{-1}(a)=b$ means that $b$ is in the domain of $f$ and $f(b)=a$. If $a<b$, applying the increasing $f$ gives $f(a)<f(b)$, that is, $b<a$, which is impossible; $a>b$ fails in the same way. So $a=b$. For decreasing functions the theorem fails ({{ref:fig:meet}}): the graphs can cross off the line.
 
 {{item:ex-meet}}
 
@@ -356,6 +360,7 @@ The values reached from $2$ are $2,-1,\tfrac12$, never $0$ or $1$, so the cycle 
     },
     "p-pairs": {
       kind: "practice",
+      hints: [String.raw`If $f$ sends two inputs to the same value, can $g\circ f$ be one-to-one?`],
       problem: String.raw`How many ordered pairs $(f,g)$ of functions from $\{1,2,3,4\}$ to itself have $g\circ f$ one-to-one?`,
       answer: "576",
       solution: String.raw`__$f$ must be one-to-one.__ If $f(a)=f(b)$ with $a\ne b$, then $g(f(a))=g(f(b))$, so $g\circ f$ is not one-to-one.
@@ -428,14 +433,15 @@ __The idea.__ Solving $f\circ g=g^{-1}$ for $f$ is the same algebra as solving $
     "p-smt20": {
       kind: "practice", slug: "2020-smt-algebra-2",
       answer: "202020", prompt: "Enter a + b.",
-      solution: String.raw`The two equations are mirror images, because $x\mapsto2020^x$ and $x\mapsto\log_{2020}x$ are inverse functions. If $b$ satisfies $2020^b=202020-b$, put $a=2020^b$; then $\log_{2020}a=b=202020-a$, so this $a$ satisfies the first equation, and it is the only one. Hence $a=2020^b$ and $a+b=2020^b+b=202020$.`
+      solution: String.raw`The two equations are mirror images, because $x\mapsto2020^x$ and $x\mapsto\log_{2020}x$ are inverse functions. If $b$ satisfies $2020^b=202020-b$, put $a=2020^b$; then $\log_{2020}a=b=202020-a$, so this $a$ satisfies the first equation, and it is the only one, since $a+\log_{2020}a$ is increasing. Hence $a=2020^b$ and $a+b=2020^b+b=202020$.`
     },
     "p-smt22": {
       kind: "practice", slug: "2022-smt-algebra-2",
+      hints: [String.raw`Is $t\mapsto\sqrt{2022+t}$ increasing? If $x$ were less than $\sqrt{2022+x}$, what would the right side of the equation be?`],
       answer: "(1+sqrt(8089))/2", prompt: "Enter the sum.",
       solution: String.raw`__An increasing function applied twice.__ Let $f(t)=\sqrt{2022+t}$, which is increasing. The equation is $x=f(f(x))$. If $f(x)>x$, then $f(f(x))>f(x)>x$; if $f(x)<x$, then $f(f(x))<x$. So $f(x)=x$ (the argument of the {{ref:thm-meet}}).
 
-__Solve.__ $x=\sqrt{2022+x}$ means $x\ge0$ and $x^2-x-2022=0$, so $x=\dfrac{1+\sqrt{8089}}2$, the only solution; the sum is this number.`
+Then $x=\sqrt{2022+x}$ means $x\ge0$ and $x^2-x-2022=0$, so $x=\dfrac{1+\sqrt{8089}}2$, the only solution; the sum is this number.`
     },
     "p-smt13": {
       kind: "practice", slug: "2013-smt-algebra-7",
@@ -467,6 +473,18 @@ __Compare.__ This equals $x$ for all allowed $x$ exactly when $c^2x=2cx^2+6x^2+9
 
 __The general rule.__ By {{ref:thm-selfinv}}, $\dfrac{ax+b}{cx+d}$ with $ad-bc\ne0$ is its own inverse exactly when $d=-a$, or when it is the identity. Here the coefficient of $x$ on top is $c$ and the constant below is $3$, so $d=-a$ gives $c=-3$ at once, and $f$ cannot be the identity because its denominator contains $x$. The graph of such a function is symmetric about $y=x$.`
     },
+    "c-selfinv": {
+      kind: "checkpoint",
+      q: String.raw`Let $f(x)=\dfrac{3x+5}{x-3}$. Compute $f\bigl(f(2)\bigr)+f\bigl(f(0)\bigr)$.`,
+      answer: "2",
+      solution: String.raw`$f(2)=\tfrac{11}{-1}=-11$ and $f(-11)=\tfrac{-28}{-14}=2$; $f(0)=-\tfrac53$ and $f\left(-\tfrac53\right)=\tfrac{0}{-14/3}=0$. The sum is $2+0=2$. Both inputs came back: this $f$ undoes itself. Notice that the coefficient of $x$ on top, $3$, and the constant below, $-3$, are opposite.`
+    },
+    "c-meet": {
+      kind: "checkpoint",
+      q: String.raw`Let $f(x)=2x-3$. Find the $x$ with $f(x)=f^{-1}(x)$.`,
+      answer: "3",
+      solution: String.raw`$f^{-1}(x)=\tfrac{x+3}2$, and $2x-3=\tfrac{x+3}2$ gives $x=3$. Then $f(3)=3$: the two graphs cross at $(3,3)$, on the line $y=x$.`
+    },
     "c-inverse-value": {
       kind: "checkpoint",
       q: String.raw`Let $f(x)=x^3+2x+1$. Find $f^{-1}(4)$.`,
@@ -488,7 +506,7 @@ Hence $x-1=h^{-1}(-1)=-h^{-1}(1)=-(y-1)$. So $x+y=2$, choice (B), without solvin
       problem: String.raw`Let $f(x)=x^3+x-1$. Find every $x$ with $f(x)=f^{-1}(x)$.`,
       solution: String.raw`__The theorem applies.__ $f$ is increasing, so by the {{ref:thm-meet}} the solutions are the solutions of $f(x)=x$.
 
-__Solve.__ $x^3+x-1=x$ gives $x^3=1$, so $x=1$.
+Here $x^3+x-1=x$ gives $x^3=1$, so $x=1$.
 
 __Why this is a shortcut.__ The inverse of a cubic has no simple formula, and solving $f(x)=f^{-1}(x)$ directly would mean solving $f(f(x))=x$, an equation of degree $9$.`
     },
@@ -510,6 +528,7 @@ __Why this is a shortcut.__ The inverse of a cubic has no simple formula, and so
     },
     "p-pairing": {
       kind: "practice",
+      hints: [String.raw`How are $f(x)$ and $f(1-x)$ related?`],
       problem: String.raw`Let $f(x)=\dfrac{9^x}{9^x+3}$. Compute $\displaystyle\sum_{k=1}^{99}f^{-1}\left(\frac k{100}\right)$.`,
       answer: "99/2",
       solution: String.raw`__A symmetry of $f$.__ $f(1-x)=\dfrac{9/9^x}{9/9^x+3}=\dfrac{3}{3+9^x}$, so $f(x)+f(1-x)=1$.
@@ -564,6 +583,7 @@ __Pairing.__ The terms for $k$ and $100-k$ add to $1$, for $k=1,\dots,49$, and t
     },
     "r-idempotent": {
       kind: "practice",
+      hints: [String.raw`What must $f$ do to a number that is one of its own values?`],
       problem: String.raw`How many functions $f\colon\{1,2,3\}\to\{1,2,3\}$ satisfy $f\circ f=f$?`,
       answer: "10",
       solution: String.raw`$f(f(x))=f(x)$ says $f$ fixes every value it takes. So choose the range $S$, fix each element of $S$, and send each element outside $S$ anywhere in $S$. Ranges of size $1$, $2$, $3$ give $3\cdot1^2+3\cdot2^1+1=10$.`
@@ -587,6 +607,7 @@ __Pairing.__ The terms for $k$ and $100-k$ add to $1$, for $k=1,\dots,49$, and t
     },
     "ch-hmmt14": {
       kind: "practice", slug: "2014-hmmt-february-algebra-4",
+      hints: [String.raw`What are the two numbers $P(1)$ and $P(2)$ to the quadratic $P$?`],
       answer: "-3/2", prompt: "Enter P(0).",
       solution: String.raw`__The roots.__ $P(P(1))=0$ says $P(1)$ is a root of $P$, and so is $P(2)$; they are different, so they are both roots: $P(1)+P(2)=-b$ and $P(1)P(2)=c$.
 
@@ -596,6 +617,7 @@ __Check.__ $P(x)=x^2-\tfrac12x-\tfrac32$ has roots $\tfrac32$ and $-1$, and $P(1
     },
     "ch-amc10": {
       kind: "practice", slug: "2010-amc-12b-23",
+      hints: [String.raw`About which line are the four zeros of $P\bigl(Q(x)\bigr)$ symmetric, and what does that say about $Q$?`, String.raw`At those four zeros, what values does $Q$ take, and how are they related to the roots of $P$?`],
       answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`__The shapes.__ Write $P(x)=(x-h)^2+p$ and $Q(x)=(x-k)^2+q$, so $p$ and $q$ are the minimum values. $P(Q(x))=0$ means $Q(x)$ is a root of $P$. The four zeros of $P\circ Q$ are symmetric about $-19$, so $k=-19$, and $(x+19)^2$ takes the values $16$ and $4$ there: the roots of $P$ are $q+16$ and $q+4$. Likewise the zeros of $Q\circ P$ are symmetric about $-54$, so $h=-54$, and the roots of $Q$ are $p+25$ and $p+9$.
 
@@ -605,6 +627,7 @@ So $p+q=-100$, choice (A).`
     },
     "ch-aime97": {
       kind: "practice", slug: "1997-aime-12",
+      hints: [String.raw`What does $f\bigl(f(x)\bigr)=x$ force about the coefficients?`, String.raw`Which number is missing from the domain of $f^{-1}$?`],
       answer: "58", prompt: "Enter the number.",
       solution: String.raw`__Self-inverse.__ $f(f(x))=x$ forces $d=-a$ by {{ref:thm-selfinv}}: $f$ is not the identity, since $b,c\ne0$. So $f(x)=\dfrac{ax+b}{cx-a}$.
 
@@ -614,6 +637,7 @@ __The missing value.__ $f$ is one-to-one on its domain $x\ne\tfrac ac$, and $f$ 
     },
     "ch-lehigh24": {
       kind: "practice", slug: "2024-lehigh-math-contest-26",
+      hints: [String.raw`Since $g=f^{-1}$, what does $G\bigl(F(x)\bigr)=x$ say about $f(x)$ and $f(x+1)$?`],
       answer: "3+1/2^99", prompt: "Enter f(100).",
       solution: String.raw`__The condition.__ $G(F(x))=g\bigl(2f(x+1)-3\bigr)=x$. Since $g=f^{-1}$, this says $2f(x+1)-3=f(x)$, that is, $f(x+1)=\dfrac{f(x)+3}2$.
 
@@ -623,6 +647,7 @@ So $f(100)=3+\dfrac1{2^{99}}$.`
     },
     "ch-pumac11": {
       kind: "practice", slug: "2011-pumac-division-a-algebra-5",
+      hints: [String.raw`How many different functions can be built from $\frac1x$ and $1-x$?`],
       answer: "2", prompt: "Enter N.",
       solution: String.raw`__Only six functions.__ Composing $\tfrac1x$ and $1-x$ in every way gives just six functions: $x$, $\tfrac1x$, $1-x$, $\tfrac1{1-x}$, $\tfrac{x-1}x$, $\tfrac x{x-1}$. (Composing any of the six with $\tfrac1x$ or with $1-x$ gives one of the six again, as a short table confirms, so no new function ever appears.)
 
@@ -632,6 +657,7 @@ __Reaching 2.__ For $h(x)=\tfrac1{1-x}$: $h(\pi)=\pi$ would need $\pi^2-\pi+1=0$
     },
     "ch-columbus19": {
       kind: "practice", slug: "2019-columbus-state-tournament-26",
+      hints: [String.raw`Write the first few iterates $f^{[n]}(z)$ as fractions in $z$, simplifying with $\phi^2=\phi+1$. Does one of them give back $z$?`],
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`__Iterate, using $\phi^2=\phi+1$.__ Each step replaces $z$ by $\tfrac1{\phi-z}$:
 $$\begin{gathered}f^{[2]}(z)=\frac{\phi-z}{\phi^2-\phi z-1}=\frac{\phi-z}{\phi(1-z)},\\f^{[3]}(z)=\frac{\phi(1-z)}{\phi^2(1-z)-(\phi-z)}=\frac{\phi(1-z)}{1-\phi z},\end{gathered}$$

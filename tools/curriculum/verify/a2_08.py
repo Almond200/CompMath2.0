@@ -260,4 +260,12 @@ assert not any(sp.simplify(o - e) == 0 for o in orbit for e in (0, 1 / phi, 1, p
 assert [sp.simplify(1 / (phi - e)) for e in (0, 1 / phi, 1)] == [1 / phi, 1, phi] or all(
     sp.simplify(1 / (phi - e) - g) == 0 for e, g in zip((0, 1 / phi, 1), (1 / phi, 1, phi)))
 
+# Chapter pass (2026-12-06): the two discovery Checkpoints.
+fs = (3 * x + 5) / (x - 3)
+assert sp.simplify(fs.subs(x, fs) - x) == 0                                 # c-selfinv: f is its own inverse
+V["c-selfinv"] = fs.subs(x, fs.subs(x, 2)) + fs.subs(x, fs.subs(x, 0)); assert V["c-selfinv"] == 2
+assert fs.subs(x, 2) == -11 and fs.subs(x, 0) == R(-5, 3)
+sol = sp.solve(sp.Eq(2 * x - 3, (x + 3) / 2), x); assert sol == [3]
+V["c-meet"] = sol[0]; assert 2 * V["c-meet"] - 3 == V["c-meet"]           # the crossing is on y = x
+
 finish("algebra-2/A2.8", V, LETTER)

@@ -51,7 +51,9 @@ Volume II's level (§12): AMC 10/12 to AIME. Problems rated below about 1100 are
 |---|---|---|
 | A2.5 | S4 | Written, verified (49 values) and through the chapter pass, 2026-12-06. [Packet](../packets/A2.5.md). |
 | A2.6 | S4 | Written, verified (45 values) and through the chapter pass, 2026-12-06. [Packet](../packets/A2.6.md). |
-| A2.7 | S4 | Written, verified (48 values) and through the chapter pass, 2026-12-06. [Packet](../packets/A2.7.md). Batch 8 is complete. |
+| A2.7 | S4 | Written, verified (48 values) and through the chapter pass, 2026-12-06. [Packet](../packets/A2.7.md). |
+| A2.8 | S4 | Written 2026-11-28 (Batch 2); chapter pass 2026-12-06: two discovery Checkpoints, 12 hints, 49 values verified. [Packet](../packets/A2.8.md) §9. |
+| A2.9 | S0 | Next. The development plan assigns it to this batch, which this plan's first version left out (§7). |
 
 ## 6. A2.7 candidates (noted while selecting for A2.5 and A2.6)
 
@@ -60,3 +62,7 @@ Unplaced archive problems to read first for A2.7; each is to be solved and check
 - Piecewise and absolute value: 2018 HMMT February Algebra and Number Theory 1, 1983 AIME 2, 1999 AHSME 22, 2003 AMC 12B 24, 2010 AMC 12A 22, 2023 UMD 21, 1963 AHSME 37, 2017 BMT Analysis 5, 2021 AIME I 8, 2014 AMC 12A 24, 2018 Duke Individual 4, 2021 Fall AMC 10A 14 and 16.
 - Floor, ceiling and fractional part: 1982 AHSME 15, 2023 AMC 10B 22, 2018 AMC 10B 25, 1985 AHSME 30, 2020 AMC 10B 24, 2014 AMC 12A 21, 2025 AMC 10B 18, 2024 BMT Algebra 4, 2022 BMT Algebra 4, 2021 BMT Algebra 5, 2018 SMT Algebra 8, 2024 Lehigh 8, 2014 MMATHS 4.
 - Maximum and minimum: 2015 CHMMC 12, 2019 HMMT November General 8, 2025 Lehigh 5, 2002 AMC 12A 19.
+
+## 7. The rest of the batch (added 2026-12-06)
+
+`DEVELOPMENT-PLAN.md` gives Batch 8 four chapters: A2.5–A2.7, A2.9, and A2.8's chapter pass. This plan's first version covered only A2.5–A2.7, and Batch 8 was wrongly reported complete after A2.7. The chapter pass of A2.8 is done (table above). A2.9 Functional Equations and Mathematical Induction comes next. Its plan is in [A2.9's packet](../packets/A2.9.md) once written, following §2's division (substitution systems such as $f(x)+2f(1-x)=x^2$ belong to A2.9.3, and periods derived from relations to A2.5.6).
