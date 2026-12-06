@@ -13477,5 +13477,263 @@ window.MATH_REVIEW_GUIDANCE = {
       }
     ],
     check: "Bound the correction to the integer strictly between zero and one before taking the floor."
+  },
+  "2015-utah-state-math-contest-junior-16": {
+    "practiceCard": "sign-chart",
+    "insight": "A square root needs its whole radicand nonnegative. Here the radicand is a product of three factors, so its sign changes at −1, 2/3 and 1, not only at 2/3.",
+    "check": "Test x=0 in the original function: the radicand is 2 and the denominator is −1, so 0 is in the domain and any choice that excludes it is false.",
+    "diagnostic": {
+      "question": "Which step in finding the domain needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Which conditions define the domain",
+          "task": "List every operation in f that can fail: an even root of a negative number and a zero denominator. Write one condition for each."
+        },
+        "starting": {
+          "label": "Factoring the radicand",
+          "task": "Factor x²−1 and list the three numbers where the radicand can change sign before testing any interval."
+        },
+        "recognition": {
+          "label": "Making a sign chart for three factors",
+          "task": "Mark −1, 2/3 and 1 on a line and find the sign of (x−1)(x+1)(3x−2) on each of the four intervals.",
+          "card": "sign-chart"
+        },
+        "carelessness": {
+          "label": "Keeping only one factor",
+          "task": "Check a value such as x=0 that your domain excludes. If it makes the radicand positive, find the factor you dropped."
+        },
+        "timing": {
+          "label": "Reading what the question asks",
+          "task": "The question asks which statement holds for every x in the domain. Test each choice at x=−1 and x=0 instead of looking for an exact description."
+        },
+        "connect": {
+          "label": "I understood the steps but could not connect them.",
+          "task": "Write the domain as a union of intervals first. Then check each choice at the endpoints and at one interior point of each interval."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you simplified f first, check that the simplified form has the same domain as the original at x=0 and x=−1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-utah-state-math-contest-senior-4": {
+    "practiceCard": "difference-of-squares",
+    "insight": "The point (1,4) gives two equations in a and b. Factoring a²−4b² lets the linear equation substitute into it at once.",
+    "check": "With b=0 the set B still contains only points where √y is defined, so B is the ray x=1, y≥0, not the whole line.",
+    "diagnostic": {
+      "question": "Which step in identifying the intersection needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Turning membership into equations",
+          "task": "Write what (1,4)∈A and (1,4)∈B each say about a and b, as two equations."
+        },
+        "starting": {
+          "label": "Solving for a and b",
+          "task": "Use a+2b=1 to simplify a²−4b² before substituting anything.",
+          "card": "difference-of-squares"
+        },
+        "recognition": {
+          "label": "Using the factorization",
+          "task": "Factor a²−4b² and replace the factor a+2b by 1. Solve what is left for b.",
+          "card": "difference-of-squares"
+        },
+        "carelessness": {
+          "label": "Forgetting where √y is defined",
+          "task": "Take y=−1 and decide whether (1,−1) satisfies the condition for B."
+        },
+        "timing": {
+          "label": "Describing the two sets",
+          "task": "After finding a and b, rewrite each set's condition and sketch both sets before comparing them with the choices."
+        },
+        "connect": {
+          "label": "I understood the steps but could not connect them.",
+          "task": "Find a and b first. Then substitute them into the definitions of A and B and describe each set separately before intersecting."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you tested the choices instead, substitute a=1 and b=0 into both conditions and check one point of each choice, including a point with y negative."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-chmmc-individual-12": {
+    "practiceCard": "tangency-equation",
+    "insight": "Tangency of a quadratic and a line at t means their difference is a multiple of (x−t)². Subtracting two such differences cancels p completely.",
+    "check": "Solve the three pair sums together: t₁+t₂=−6, t₂+t₃=−1 and t₁+t₃=−4. The answer is half of their total, −11/2.",
+    "diagnostic": {
+      "question": "Which step in locating the three points of tangency needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Writing tangency as a square",
+          "task": "Write p(x)−L(x) for a line tangent to p at x=t, using the leading coefficient a of p.",
+          "card": "tangency-equation"
+        },
+        "starting": {
+          "label": "Seeing that p touches each line once",
+          "task": "Explain why a parabola cannot touch one line at two points, so the three points lie on three different pieces."
+        },
+        "recognition": {
+          "label": "Subtracting to eliminate p",
+          "task": "Subtract the tangency equations for two lines and factor the right side as a difference of squares."
+        },
+        "carelessness": {
+          "label": "Matching the coefficients",
+          "task": "For L₃−L₁=20x+40, match the coefficient of x and the constant term, and solve for t₁+t₃.",
+          "card": "comparing-coefficients"
+        },
+        "timing": {
+          "label": "Checking that the answer is consistent",
+          "task": "Find a from one pair of lines and check that the other two pairs give the same a."
+        },
+        "connect": {
+          "label": "I understood the steps but could not connect them.",
+          "task": "Write the three tangency equations, subtract them in pairs, and read off one sum of two points from each difference."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you wrote p with unknown coefficients and set three discriminants to zero, compare your equations with the subtracted forms and recheck t₁+t₃."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-lehigh-math-contest-23": {
+    "practiceCard": "tangency-equation",
+    "insight": "Set the target x−y equal to k and ask for which k the line meets the curve. The extreme k makes the line tangent, and a discriminant detects it.",
+    "check": "The answer must keep both logarithms defined: at y=√3/3 and x=4√3/3 both x+2y and x−2y are positive.",
+    "diagnostic": {
+      "question": "Which step in minimizing x−y needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Combining the logarithms",
+          "task": "Rewrite log₄(x+2y)+log₄(x−2y)=1 as one equation without logarithms, and list the conditions the logarithms impose.",
+          "card": "log-rules"
+        },
+        "starting": {
+          "label": "Bringing in the target",
+          "task": "Set k=x−y, substitute x=y+k and collect a quadratic in y."
+        },
+        "recognition": {
+          "label": "Using the discriminant for an extreme value",
+          "task": "Write the condition for the quadratic in y to have a real root and solve it for k.",
+          "card": "tangency-equation"
+        },
+        "carelessness": {
+          "label": "Losing the radical",
+          "task": "Solve 16k²−48≥0 again and keep the square root: k≥√3, not k≥3."
+        },
+        "timing": {
+          "label": "Checking the domain",
+          "task": "Find the point where k=√3 and check that x+2y>0 and x−2y>0 there."
+        },
+        "connect": {
+          "label": "I understood the steps but could not connect them.",
+          "task": "Turn the logarithms into x²−4y²=4, then write x−y=k as a line and ask when the line meets the curve."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you parametrized the curve or used calculus, check that your minimizing point satisfies x−2y>0 and gives x−y=√3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-chmmc-individual-14": {
+    "practiceCard": "law-cosines-60-120",
+    "insight": "d₁²+d₂²−4a²=±d₁d₂ is the Law of Cosines in the triangle with base 2a at an angle of 60° or 120°, so both graphs are arcs of two circles.",
+    "check": "The circles through F₁ and F₂ have radius R=2a/√3 and centres R apart, and the answer a²=(29+2√109)/4 gives 144.",
+    "diagnostic": {
+      "question": "Which step in finding a² needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Reading the equation as a Law of Cosines",
+          "task": "Name the triangle whose sides are d₁, d₂ and 2a, and write the Law of Cosines for the angle opposite 2a.",
+          "card": "law-cosines-60-120"
+        },
+        "starting": {
+          "label": "Naming the distances",
+          "task": "Write x²+(y+a)² and x²+(y−a)² as squared distances to two named points."
+        },
+        "recognition": {
+          "label": "Seeing the graphs as arcs",
+          "task": "Describe the points that see a fixed segment at 60°, and at 120°, and draw both sets for one segment.",
+          "card": "inscribed-angle-theorem"
+        },
+        "carelessness": {
+          "label": "Ordering the four points",
+          "task": "Mark the arcs that Z₁ and Z₄ lie on and the arcs that Z₂ and Z₃ lie on, then name the two chords Z₁Z₃ and Z₂Z₄."
+        },
+        "timing": {
+          "label": "Solving for the radius",
+          "task": "Write each chord's distance from its centre with the chord-length formula, then use the distance between the centres.",
+          "card": "chord-length"
+        },
+        "connect": {
+          "label": "I understood the steps but could not connect them.",
+          "task": "Translate the equations into angles, the angles into two circles, and the four points into two overlapping chords before computing anything."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you used coordinates for the line, check that your points satisfy the 60° equation at Z₁ and Z₄ and the 120° equation at Z₂ and Z₃."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1955-ahsme-29": {
+    "practiceCard": "tangent-chord-angle",
+    "insight": "The two semicircles share the tangent line at R. The chords RA and RB turn every angle in the figure into half an arc.",
+    "check": "Two tangents can meet at a+b or at 180°−(a+b), depending on where P lies. In the figure P is inside triangle ARB, which gives a+b.",
+    "diagnostic": {
+      "question": "Which step in measuring angle APB needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The tangent-chord angle",
+          "task": "State the angle between a tangent and a chord through the point of tangency in terms of the arc it cuts off.",
+          "card": "tangent-chord-angle"
+        },
+        "starting": {
+          "label": "Drawing the chords",
+          "task": "Draw RA, RB and the common tangent at R, and mark each angle that is half of a or half of b."
+        },
+        "recognition": {
+          "label": "Using the common tangent at R",
+          "task": "Explain why the line through R perpendicular to SRT touches both semicircles, and use it to find angle ARB."
+        },
+        "carelessness": {
+          "label": "Adding the angles at P",
+          "task": "For a point P inside triangle ARB, write angle APB as angle ARB plus angles PAR and PBR, and check the sum against the figure.",
+          "card": "angle-chasing"
+        },
+        "timing": {
+          "label": "Choosing the arcs",
+          "task": "Before computing, label which arc is a and which is b, and check which arcs the angles at A and B cut off."
+        },
+        "connect": {
+          "label": "I understood the steps but could not connect them.",
+          "task": "Find the three angles of the dart APBR (at A, R and B) in terms of a and b, then use the angle sum."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you used the radii to A and B, the angles at A and B are right angles. Add the angles of the pentagon formed with the two centres to check a+b."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

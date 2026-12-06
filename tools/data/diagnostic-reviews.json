@@ -4630,5 +4630,92 @@
       "elo": 2400,
       "reason": "2900 to 2400. Descending to a permutation of residue classes, identifying its paired orbits and lifting it back are linked deductions comparable to 2007 AIME I #9 (2400); the valuation then follows directly."
     }
+  },
+  "2015-utah-state-math-contest-junior-16": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both official solutions (Junior #16, Senior #14) keep only 3x−2≥0 and x≠1 and give (d). The radicand is (x²−1)(3x−2): a sign chart gives the domain [−1,2/3]∪(1,∞), which contains 0 (radicand 2, denominator −1) and −1. No choice describes the domain exactly, and only (b) holds for every x in it, so both appearances grade (b) with a note. The two appearances are one problem and now share this identity.",
+    "sources": [
+      "https://www.weber.edu/wsuimages/statemathcontest/Exams/SMC2015_Junior_Exam_Solutions.pdf",
+      "https://www.weber.edu/wsuimages/statemathcontest/Exams/SMC2015_Senior_Exam_Solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 900,
+      "elo": 1100,
+      "reason": "900 to 1100. The whole radicand needs a three-factor sign chart, and the trap is the official reading that keeps only 3x−2≥0. Tracking that condition and x≠1 is the 1200 anchor's work (2019 AMC 8 #20), on a short computation."
+    }
+  },
+  "2020-utah-state-math-contest-senior-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The official solution finds b=0 and a=1 from (1,4) and gives (c). With b=0 the condition for B is x+0·√y=1, which still needs √y defined, so A∩B={(1,y)|y≥0}, matching none of (a) to (d). Practice credits (c), the official reading of 0·√y as 0, and (e), which keeps the domain of √y. The route is the factorization a²−4b²=(a+2b)(a−2b), not linear elimination, so the card changed.",
+    "sources": [
+      "https://www.weber.edu/wsuimages/statemathcontest/Exams/SMC2020_Senior_Exam_Solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Unchanged. A substitution and a factorization find a and b; the remaining step is the domain of √y, the 1200 anchor's work of applying a rule while tracking a condition."
+    }
+  },
+  "2015-chmmc-individual-12": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Tangency gives p−Lᵢ=a(x−tᵢ)². Subtracting pairs gives t₁+t₂=−6, t₂+t₃=−1 and t₁+t₃=−4, so the sum is −11/2 for every such p (a=2; the points −9/2, −3/2 and 1/2 lie on the pieces where their lines are greatest). CHMMC's solution writes t₃+t₁=−20 for the pair 20x+40 and prints −27/2, which the stored key followed. The app statement matches the official paper, including its 'maximum over all p'.",
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_c129634d052f4c138b7f094e8ae6bbfd.pdf",
+      "https://www.caltechmathmeet.org/_files/ugd/006423_c81ee1cb9d604acaa66aa80c1fc9f9cb.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Unchanged. Writing tangency as a squared difference is the one structural step and matching coefficients finishes, just below the 2000 anchors (2018 AMC 10B #16), with less to discover."
+    }
+  },
+  "2020-lehigh-math-contest-23": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Lehigh's solution prints √3. The equation gives x²−4y²=4 with x>2|y|. Substituting x=y+k gives 3y²−2ky−(k²−4)=0, real exactly when k≥√3, attained at (4√3/3, √3/3), where both logarithms are defined. A numerical scan of √(4+4y²)−y agrees. The stored 3 had dropped the radical. The discriminant is used to find an extreme value, so the quadratic-formula card became Writing the Tangency Equation.",
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest20.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1740,
+      "elo": 1740,
+      "reason": "Unchanged. Combining the logarithms and minimizing a linear expression on a conic by a discriminant is a standard representation finished directly (the 1600 anchors), with a domain check added."
+    }
+  },
+  "2020-chmmc-individual-14": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Re-solved: the Law of Cosines turns the equations into the angles 60° and 120° subtended by F₁F₂, so both graphs lie on two circles of radius R=2a/√3 whose centres are R apart. The chords Z₁Z₃=6 and Z₂Z₄=4 give 3R⁴−58R²+135=0, R²=(29+2√109)/3 and a²=(29+2√109)/4, so 144 (key unchanged). A numerical construction places Z₁ and Z₄ on the 60° graph and Z₂ and Z₃ on the 120° graph, at 0, 5, 6 and 9 along the line. No ellipse occurs: Ellipse Properties and the conic filing were replaced by the cards and nodes for inscribed angles and chords.",
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_8a6df432c9e34aa7b9d9129202117b7e.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Unchanged. Recognizing the Law of Cosines, then the two circles, then the chord geometry are linked deductions, as in 2007 AIME I #9 (2400)."
+    }
+  },
+  "1955-ahsme-29": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The key (E) a+b is right for the intended configuration. LIVE's figure was not to scale: its segments PA and PB were not perpendicular to the radii and its drawn angle matched no choice. The replacement figure (radii 2 and 1.5, a=60°, b=75°) has angle APB=135°=a+b with P inside triangle ARB. The common tangent at R and the tangent-chord angle give angle ARB=(a+b)/2, angle PAR=a/2 and angle PBR=b/2, which add to angle APB. The rating is LIVE's and is unchanged.",
+    "sources": [
+      "https://live.poshenloh.com/past-contests/amc12/1955"
+    ]
   }
 }

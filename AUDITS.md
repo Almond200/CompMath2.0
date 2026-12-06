@@ -4,6 +4,8 @@ This file collects the project audits, reviews and repair logs. The 2026-11-12 c
 
 ## Problem diagnostics through PR #515
 
+**Continued by Claude (owner, 2026-12-06).** Codex has stopped, and Claude continues the register by the same procedure (CONTRIBUTING, "Cards, solution routes and follow-up questions"). The first six identities are the database items found while writing the new books; they are listed under [Claude's continuation](#claudes-continuation-2026-12-06). Before that, PRs after this checkpoint (Codex's [#518](https://github.com/Almond200/CompMath2.0/pull/518), [#520](https://github.com/Almond200/CompMath2.0/pull/520) and [#522](https://github.com/Almond200/CompMath2.0/pull/522) on BMT, PUMaC and SMT, and Claude's [#517](https://github.com/Almond200/CompMath2.0/pull/517) and [#521](https://github.com/Almond200/CompMath2.0/pull/521) on the 2013 and 2014 SMT papers) had brought the register to 307 identities across 385 appearances by 2026-12-05 (66 BMT, 65 PUMaC, 172 SMT and the 4 pilots); their derivations are in the register, not in the tables below. With the six, the register has 313 identities across 392 appearances.
+
 As of December 4, 2026, **182 distinct problems** have a completed mathematical and instructional review. They account for **242 catalog appearances**. The four pilots are included. Of the 178 contest identities, 56 are BMT, 57 PUMaC and 65 SMT. Confirmed repeats include 48 PUMaC division pairs, 11 Stanford subject/General pairs and one AMC 10/12 pilot. The 12-problem handoff in PR #502 is included in these totals. Subsequent batches added 170 identities, 114 of them in PR #515. [Live register and derivations](tools/data/diagnostic-reviews.json) · [Catalog aliases](js/data/problems/problem-aliases.json)
 
 | Checkpoint | Distinct problems at checkpoint |
@@ -32,6 +34,10 @@ As of December 4, 2026, **182 distinct problems** have a completed mathematical 
 - **2023 PUMaC Algebra A #7.** Princeton's 1643751 averages all 120 interpolants, including the constant polynomial 1. The printed statement requires degree exactly four; an exact enumeration in the 60th cyclotomic field leaves 119 quartics with fifth-power total 197250119, so the app grades $\frac{197250119}{119}$ and its grading note explains the difference. [PR #515](https://github.com/Almond200/CompMath2.0/pull/515)
 - **2022 PUMaC Algebra A #5 / B #7.** Both original prompts are void and excluded from the register. The published 29 assumes a unit-interval restriction. On the printed domain the objective is unbounded. [Derivation and adapted-prompt question](QUESTIONS.md#pumac-radical-domain)
 - **2022 BMT Geometry #5.** The original remains void and is excluded from the completed count. The official $114\sqrt{1601}$ degrees assumes the two rear wheels turn together. Whether to offer an adapted, graded prompt is an owner decision. [Open question](QUESTIONS.md#bmt-tricycle-wording)
+- **2015 Utah Junior #16 / Senior #14.** The official solution keeps only $3x-2\ge0$ and $x\ne1$ and gives (d). The radicand is $(x^2-1)(3x-2)$, so the domain is $[-1,\frac23]\cup(1,\infty)$, which contains $0$ and $-1$. No choice describes it exactly; only (b) holds for every $x$ in it, and Practice grades (b) with a note. [Junior solutions](https://www.weber.edu/wsuimages/statemathcontest/Exams/SMC2015_Junior_Exam_Solutions.pdf) · [Senior solutions](https://www.weber.edu/wsuimages/statemathcontest/Exams/SMC2015_Senior_Exam_Solutions.pdf)
+- **2020 Utah Senior #4.** With $b=0$ and $a=1$, $B$ still requires $\sqrt y$ to be defined, so $A\cap B=\{(1,y)\mid y\ge0\}$, choice (e). The official (c) reads $0\cdot\sqrt y$ as $0$ for every $y$. Practice credits both. [Official solutions](https://www.weber.edu/wsuimages/statemathcontest/Exams/SMC2020_Senior_Exam_Solutions.pdf)
+- **2015 CHMMC Individual #12.** CHMMC prints $-\frac{27}2$ after writing $t_3+t_1=-20$; the difference $20x+40$ gives $t_1+t_3=-4$, so the sum is $-\frac{11}2$ for every such $p$. Practice grades $-\frac{11}2$ with a note. [Official solutions](https://www.caltechmathmeet.org/_files/ugd/006423_c129634d052f4c138b7f094e8ae6bbfd.pdf)
+- **1955 AHSME #29.** The key (E) $a+b$ is right for the intended configuration, but LIVE's figure was not to scale (its tangents were not perpendicular to the radii, and its drawn angle matched no choice; where $P$ lies decides between $a+b$ and $180^\circ-(a+b)$). The app shows a figure drawn to scale, registered in `tools/fetch-live-statements.py` so a new fetch keeps it.
 
 ### Completed problems
 
@@ -242,6 +248,21 @@ Each row is one identity. The key is the app’s graded answer or multiple-choic
 **Verification.** PR #514 covers eleven completed identities across fifteen appearances. Chromium exercised eight choices per appearance in each of Practice and Arena, for 240 selection changes, and checked that Practice accepts each official answer. These checks cover suggestion replacement, card links, untimed retry and clearing the suggestion. The catalog test checks shared identity, rating, card assignments and solutions. [PR #514](https://github.com/Almond200/CompMath2.0/pull/514)
 
 PR #515 covers 114 identities across 151 appearances: 105 estimates moved (84 down, 21 up) and 9 were retained. Chromium accepted all 151 answers in Practice and exercised the eight follow-up choices on each appearance in Practice and Arena (2,416 selections), and rendered all 2,115 worked-solution expressions. The automatic Arena pool (17,783) and the expanded pool (19,308) both exclude the three voided appearances. [PR #515](https://github.com/Almond200/CompMath2.0/pull/515)
+
+#### Claude's continuation (2026-12-06)
+
+| Contest appearance | Also appears as | Key | Elo |
+| --- | --- | ---: | ---: |
+| 1955 AHSME #29 | — | E | 2310 |
+| 2015 CHMMC Individual #12 | — | −11/2 | 1900 |
+| 2015 Utah Junior #16 | 2015 Utah Senior #14 | B | 900 → 1100 |
+| 2020 CHMMC Individual #14 | — | 144 | 2400 |
+| 2020 Lehigh #23 | — | √3 | 1740 |
+| 2020 Utah Senior #4 | — | C or E | 1200 |
+
+**Corrections.** Two keys were wrong at the source (2015 Utah, 2015 CHMMC #12) and one was an import that dropped a radical (2020 Lehigh #23). Three routes changed their cards: 2020 Utah Senior #4 uses a difference of squares, not linear elimination; 2020 Lehigh #23 uses a discriminant to find an extreme value (Writing the Tangency Equation), not the quadratic formula; and 2020 CHMMC #14 contains no ellipse. Every entry now has a written route naming its cards.
+
+**Verification.** `node tests/problem-catalog.cjs` checks each new identity's rating, cards, follow-up cards and recommendations, and that the Utah alias shares them; `node tests/answer-keys.cjs` and `node tests/problem-difficulty.cjs` pass, and `python3 tools/import-live-ratings.py --check` confirms the generated ratings. In Chromium, a wrong answer to each of the seven appearances grades Incorrect, and all eight follow-up choices of each (56) select and show their task under Next steps; the corrected answers grade Correct ($-\frac{11}2$ and $-5.5$, $\sqrt3$, (b), (c) and (e)) and the old keys Incorrect. Arena's recommendations for every choice are checked by the catalog test. The 1955 figure was checked on its problem page (no KaTeX or page errors).
 
 ## Instructional-depth review of G2.1, G2.7 and G2.8 (2026-11-29)
 

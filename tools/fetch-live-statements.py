@@ -155,8 +155,10 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 from manual_statements import FALL_2021_PDF
 MANUAL_STATEMENTS.update({k: {"s": v[1], "u": v[0]} for k, v in FALL_2021_PDF.items()})
 
-# A figure Stanley replaced by hand: the statement points at the file kept in figures/ instead of LIVE's.
-FIGURE_FILE_OVERRIDE = {"amc10/2024B/25.svg": "amc10/2024B/25.png"}
+# Figures replaced by hand: the statement points at the file kept in figures/ instead of LIVE's.
+# 1955 AHSME 29: LIVE's figure is not to scale (its "tangents" are not perpendicular to the radii and the
+# drawn angle matches no choice); 29-scale.svg is drawn to scale (its comment gives the radii and arcs).
+FIGURE_FILE_OVERRIDE = {"amc10/2024B/25.svg": "amc10/2024B/25.png", "amc12/1955/29.svg": "amc12/1955/29-scale.svg"}
 
 def question_with_context(qs, c, y, n):
     """Carry a paper's shared premise onto independently displayed follow-up questions.

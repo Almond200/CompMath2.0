@@ -21091,8 +21091,8 @@
       "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): remove multiples of 2, 3 and 5 by inclusion-exclusion."
     ],
     "2015 Utah State Math Contest Junior, Problem 16": [
-      900,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): the radicand nonnegative and the denominator nonzero."
+      1100,
+      "900 to 1100. The whole radicand $(x^2-1)(3x-2)$ needs a three-factor sign chart, and the trap is the official reading that keeps only $3x-2\\ge0$; tracking that condition and $x\\ne1$ is the 1200 anchor's work (2019 AMC 8 #20), on a short computation."
     ],
     "2015 Utah State Math Contest Junior, Problem 17": [
       900,
@@ -21243,8 +21243,8 @@
       "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): square repeatedly from 2 up to 256."
     ],
     "2015 Utah State Math Contest Senior, Problem 14": [
-      900,
-      "Author estimate (the Utah State Math Contest publishes no solve counts; placed on the collection’s scale by its route, the Junior exam running from an early AMC 10 problem to a late one and the Senior exam to a late AMC 12 one): the radicand nonnegative and the denominator nonzero."
+      1100,
+      "900 to 1100. The whole radicand $(x^2-1)(3x-2)$ needs a three-factor sign chart, and the trap is the official reading that keeps only $3x-2\\ge0$; tracking that condition and $x\\ne1$ is the 1200 anchor's work (2019 AMC 8 #20), on a short computation."
     ],
     "2015 Utah State Math Contest Senior, Problem 15": [
       900,
@@ -48424,7 +48424,7 @@
     ],
     "2015 CHMMC Individual, Problem 12": [
       1900,
-      "Author estimate (CHMMC publishes no solve counts; placed on the collection’s scale by its route, the round running from an easy AMC 12 problem to a late AIME one): the quadratic minus each linear piece is a perfect square a(x - t)^2, so subtracting two of them matches coefficients: t1 + t2 = -6, t2 + t3 = -1, t3 + t1 = -20, sum -27/2."
+      "Author estimate (CHMMC publishes no solve counts; placed on the collection’s scale by its route, the round running from an easy AMC 12 problem to a late AIME one): the quadratic minus each linear piece is a perfect square a(x - t)^2, so subtracting two of them matches coefficients: t1 + t2 = -6, t2 + t3 = -1, t3 + t1 = -4, sum -11/2 (the official -27/2 slips to -20 in the last pair)."
     ],
     "2015 CHMMC Individual, Problem 13": [
       1900,
