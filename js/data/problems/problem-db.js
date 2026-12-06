@@ -10522,7 +10522,7 @@ window.MATH_PROBLEM_DB = [
   { ref: "2016 MBMT Upper Algebra, Problem 5", cards: ["arithmetic-series"], strategy: "", tree: ["alg.seq.sum.powers"] },
   { ref: "2016 MBMT Upper Algebra, Problem 6", cards: [], strategy: "", tree: ["alg.fn.feq"] },
   { ref: "2016 MBMT Upper Algebra, Problem 7", cards: ["telescoping"], strategy: "", tree: ["alg.seq.sum.telescope"] },
-  { ref: "2016 MBMT Upper Algebra, Problem 8", cards: [], strategy: "", tree: ["alg.fn.feq"] },
+  { ref: "2016 MBMT Upper Algebra, Problem 8", cards: ["functional-substitution"], mainCards: ["functional-substitution"], tree: ["alg.fn.feq"], strategy: "Put $x=0$: $f(0)\\bigl(f(y)-1\\bigr)=0$ for every $y$; the constant $f\\equiv1$ fails at $x=y=1$, so $f(0)=0$. Put $x=y=1$: $k=f(1)$ satisfies $k^2-k=1$. Put $y=1$: $(k-1)f(x)=x$, and $k-1=\\tfrac1k$, so $f(x)=kx$. Both roots work, since $k^2xy-kxy=xy$. So $f(2016)=2016k$ with $k=\\tfrac{1\\pm\\sqrt5}2$, and $M-m=2016\\sqrt5$." },
   { ref: "2016 MBMT Upper Geometry, Problem 1", cards: ["pythagorean-theorem"], strategy: "", tree: ["geo.circ.power.chord"] },
   { ref: "2016 MBMT Upper Geometry, Problem 2", cards: ["abs-value-graphing"], strategy: "", tree: ["geo.coord.area.region"] },
   { ref: "2016 MBMT Upper Geometry, Problem 3", cards: ["right-triangle-altitude"], strategy: "", tree: ["geo.basic.pyth.altitude"] },

@@ -53,7 +53,7 @@ Volume II's level (§12): AMC 10/12 to AIME. Problems rated below about 1100 are
 | A2.6 | S4 | Written, verified (45 values) and through the chapter pass, 2026-12-06. [Packet](../packets/A2.6.md). |
 | A2.7 | S4 | Written, verified (48 values) and through the chapter pass, 2026-12-06. [Packet](../packets/A2.7.md). |
 | A2.8 | S4 | Written 2026-11-28 (Batch 2); chapter pass 2026-12-06: two discovery Checkpoints, 12 hints, 49 values verified. [Packet](../packets/A2.8.md) §9. |
-| A2.9 | S0 | Next. The development plan assigns it to this batch, which this plan's first version left out (§7). |
+| A2.9 | S4 | Written, verified (53 values) and through the chapter pass, 2026-12-06 (§7). [Packet](../packets/A2.9.md). |
 
 ## 6. A2.7 candidates (noted while selecting for A2.5 and A2.6)
 
@@ -66,3 +66,5 @@ Unplaced archive problems to read first for A2.7; each is to be solved and check
 ## 7. The rest of the batch (added 2026-12-06)
 
 `DEVELOPMENT-PLAN.md` gives Batch 8 four chapters: A2.5–A2.7, A2.9, and A2.8's chapter pass. This plan's first version covered only A2.5–A2.7, and Batch 8 was wrongly reported complete after A2.7. The chapter pass of A2.8 is done (table above). A2.9 Functional Equations and Mathematical Induction comes next. Its plan is in [A2.9's packet](../packets/A2.9.md) once written, following §2's division (substitution systems such as $f(x)+2f(1-x)=x^2$ belong to A2.9.3, and periods derived from relations to A2.5.6).
+
+**Batch 8 is complete (2026-12-06).** A2.5–A2.7 and A2.9 are written and verified, and A2.8 has had its chapter pass; all five chapters are at S4, awaiting the owner's review. Two answers in A2.9 needed care with the book's answer check: 2017 CMIMC Algebra 2 became an Example, since its answer $\frac{2^{2017}}{2^{2017}-1}$ is within the check's tolerance of $1$, and 2007 HMMT February Algebra 8 asks for the answer with $\ln$ (the book's $\log$ is base $10$). One database key was corrected on the way (2016 MBMT Upper Algebra 8; AUDITS.md). Batch 9 (A2.10–A2.12) is next.

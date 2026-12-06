@@ -4748,5 +4748,20 @@
       "elo": 2130,
       "reason": "Unchanged. Turning the shared axle into equal turns and the tilted axle into a right triangle is an unstated relationship of the 2000 anchors' kind, with a longer set-up."
     }
+  },
+  "2016-mbmt-upper-algebra-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Found while selecting problems for A2.9. x=0 gives f(0)(f(y)−1)=0, and f≡1 fails at x=y=1, so f(0)=0; x=y=1 gives k=f(1) with k²−k=1; y=1 gives f(x)=x/(k−1)=kx, and both roots satisfy the equation. So M−m=2016·√5 ≈ 4507.8; sympy confirms that kx satisfies the equation for both roots and that no other value of f(1) is possible. The stored √20165 ≈ 142.0 ran 2016√5 together. The official solutions (MBMT archive) could not be reached on 2026-12-06, directly or through the Wayback Machine. The problem had no card; the route is Functional Equation Substitution.",
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2016/lobachevsky/algebra/solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Unchanged. Three standard substitutions (x=0, x=y=1, y=1) and a check, with one trap (the constant 1), at the level of the 1500 anchors."
+    }
   }
 }

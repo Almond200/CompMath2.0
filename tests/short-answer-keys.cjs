@@ -160,11 +160,19 @@ check('2022-bmt-geometry-7', 'sqrt(435)', 'Incorrect');
 check('2022-bmt-geometry-10', '2sqrt(21)', 'Correct');
 check('2022-bmt-geometry-10', 'sqrt(12/7)', 'Correct');
 check('2022-bmt-geometry-10', 'sqrt(221)', 'Incorrect');
-assert.match(practice.voidReason('2022-bmt-geometry-5'), /rear wheels turn together/);
+// The adapted prompts (owner, 2026-12-06): graded, with a note on what Practice adds to the printed question.
+assert.equal(practice.voidReason('2022-bmt-geometry-5'), undefined);
+assert.match(notes['2022-bmt-geometry-5'], /back wheels turn together/);
+check('2022-bmt-geometry-5', '114sqrt(1601)', 'Correct');
 for (const slug of ['2022-pumac-division-a-algebra-5', '2022-pumac-division-b-algebra-7']) {
-  assert.match(practice.voidReason(slug), /arbitrarily large/);
-  assert.equal(practice.exactKey(slug), undefined);
+  assert.equal(practice.voidReason(slug), undefined);
+  assert.match(notes[slug], /arbitrarily large/);
+  check(slug, '29', 'Correct');
 }
+// 2016 MBMT Upper Algebra 8: the import ran 2016√5 together as √20165.
+check('2016-mbmt-upper-algebra-8', '2016sqrt(5)', 'Correct');
+check('2016-mbmt-upper-algebra-8', 'sqrt(20165)', 'Incorrect');
+assert.match(notes['2016-mbmt-upper-algebra-8'], /2016√5/);
 assert(practice.needsSelfCheck({}, '2022-bmt-geometry-9'));
 assert.match(notes['2022-bmt-geometry-9'], /configuration gives 725/);
 for (const [number, correct, imported] of [

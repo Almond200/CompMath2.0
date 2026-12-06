@@ -37,6 +37,7 @@ As of December 4, 2026, **182 distinct problems** have a completed mathematical 
 - **2015 Utah Junior #16 / Senior #14.** The official solution keeps only $3x-2\ge0$ and $x\ne1$ and gives (d). The radicand is $(x^2-1)(3x-2)$, so the domain is $[-1,\frac23]\cup(1,\infty)$, which contains $0$ and $-1$. No choice describes it exactly; only (b) holds for every $x$ in it, and Practice grades (b) with a note. [Junior solutions](https://www.weber.edu/wsuimages/statemathcontest/Exams/SMC2015_Junior_Exam_Solutions.pdf) · [Senior solutions](https://www.weber.edu/wsuimages/statemathcontest/Exams/SMC2015_Senior_Exam_Solutions.pdf)
 - **2020 Utah Senior #4.** With $b=0$ and $a=1$, $B$ still requires $\sqrt y$ to be defined, so $A\cap B=\{(1,y)\mid y\ge0\}$, choice (e). The official (c) reads $0\cdot\sqrt y$ as $0$ for every $y$. Practice credits both. [Official solutions](https://www.weber.edu/wsuimages/statemathcontest/Exams/SMC2020_Senior_Exam_Solutions.pdf)
 - **2015 CHMMC Individual #12.** CHMMC prints $-\frac{27}2$ after writing $t_3+t_1=-20$; the difference $20x+40$ gives $t_1+t_3=-4$, so the sum is $-\frac{11}2$ for every such $p$. Practice grades $-\frac{11}2$ with a note. [Official solutions](https://www.caltechmathmeet.org/_files/ugd/006423_c129634d052f4c138b7f094e8ae6bbfd.pdf)
+- **2016 MBMT Upper Algebra #8.** Found while selecting problems for A2.9. Every solution is $f(x)=kx$ with $k^2-k=1$ ($x=0$ forces $f(0)=0$, since $f\equiv1$ fails at $x=y=1$; $y=1$ gives $f(x)=\frac x{k-1}=kx$), so $M-m=2016\sqrt5$. The stored $\sqrt{20165}$ ran the answer together. The official solutions could not be reached on 2026-12-06 (the MBMT site returned errors, and the Wayback Machine refused the connection); the fix rests on the derivation, and the problem now cites Functional Equation Substitution with a written route and a follow-up.
 - **1955 AHSME #29.** The key (E) $a+b$ is right for the intended configuration, but LIVE's figure was not to scale (its tangents were not perpendicular to the radii, and its drawn angle matched no choice; where $P$ lies decides between $a+b$ and $180^\circ-(a+b)$). The app shows a figure drawn to scale, registered in `tools/fetch-live-statements.py` so a new fetch keeps it.
 
 ### Completed problems
@@ -255,6 +256,7 @@ PR #515 covers 114 identities across 151 appearances: 105 estimates moved (84 do
 | --- | --- | ---: | ---: |
 | 1955 AHSME #29 | — | E | 2310 |
 | 2015 CHMMC Individual #12 | — | −11/2 | 1900 |
+| 2016 MBMT Upper Algebra #8 | — | 2016√5 | 1500 |
 | 2015 Utah Junior #16 | 2015 Utah Senior #14 | B | 900 → 1100 |
 | 2020 CHMMC Individual #14 | — | 144 | 2400 |
 | 2020 Lehigh #23 | — | √3 | 1740 |
@@ -262,7 +264,7 @@ PR #515 covers 114 identities across 151 appearances: 105 estimates moved (84 do
 | 2022 BMT Geometry #5 | — | 114√1601° | 2130 |
 | 2022 PUMaC Algebra A #5 | 2022 PUMaC Algebra B #7 | 29 | 2300 |
 
-**Corrections.** Two keys were wrong at the source (2015 Utah, 2015 CHMMC #12) and one was an import that dropped a radical (2020 Lehigh #23). Three routes changed their cards: 2020 Utah Senior #4 uses a difference of squares, not linear elimination; 2020 Lehigh #23 uses a discriminant to find an extreme value (Writing the Tangency Equation), not the quadratic formula; and 2020 CHMMC #14 contains no ellipse. Every entry now has a written route naming its cards.
+**Corrections.** Two keys were wrong at the source (2015 Utah, 2015 CHMMC #12) and two were imports that lost a radical (2020 Lehigh #23 dropped it; 2016 MBMT Upper Algebra #8 ran $2016\sqrt5$ together as $\sqrt{20165}$). Three routes changed their cards: 2020 Utah Senior #4 uses a difference of squares, not linear elimination; 2020 Lehigh #23 uses a discriminant to find an extreme value (Writing the Tangency Equation), not the quadratic formula; and 2020 CHMMC #14 contains no ellipse. Every entry now has a written route naming its cards.
 
 **Verification.** `node tests/problem-catalog.cjs` checks each new identity's rating, cards, follow-up cards and recommendations, and that the Utah alias shares them; `node tests/answer-keys.cjs` and `node tests/problem-difficulty.cjs` pass, and `python3 tools/import-live-ratings.py --check` confirms the generated ratings. In Chromium, a wrong answer to each of the ten appearances grades Incorrect, and all eight follow-up choices of each (80) select and show their task under Next steps; the corrected answers grade Correct ($-\frac{11}2$ and $-5.5$, $\sqrt3$, (b), (c) and (e), 29, $114\sqrt{1601}$) and the old keys and a decimal approximation Incorrect. Arena's recommendations for every choice are checked by the catalog test. The 1955 figure was checked on its problem page (no KaTeX or page errors).
 

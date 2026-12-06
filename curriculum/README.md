@@ -8,11 +8,12 @@
 
 The aim is genuine teaching resources, not explanatory encyclopedias (spec/overview.md, spec/authoring-standards.md).
 
-## Current state (updated 2026-12-05)
+## Current state (updated 2026-12-06)
 
 - **Geometry II is complete and approved (owner, 2026-12-05).** All fourteen chapters are at S5, with front matter (Preface, How to Use This Book, Prerequisites with a self-check, Notation), detailed contents, and back matter (the Geometry II Review, Glossary, theorem and formula index, subject index, references and sources). It was finished in batch 6 ([plan](batches/B6-geometry-ii-review.md)). It is the model volume: [AUTHORING-STANDARD §15](AUTHORING-STANDARD.md) records what a finished volume contains and how it is finished. It stays in preview until a release decision (S7).
 - **Also written (S4):** A2.8, C2.5, N2.1 and A3.3, the pilot batch ([plan](batches/B2-four-subjects.md)), approved 2026-11-28.
-- **Next:** the other Volume II books, proposed in [DEVELOPMENT-PLAN](DEVELOPMENT-PLAN.md), Phase 4: Algebra II, then Combinatorics & Probability II, then Number Theory II. No other volume is started until the owner gives the go-ahead.
+- **Algebra II is under way (owner's go-ahead, 2026-12-05).** Batch 7 ([plan](batches/B7-functions-i.md)) wrote A2.1–A2.4 and Batch 8 ([plan](batches/B8-functions-ii.md)) A2.5–A2.7 and A2.9, with A2.8's chapter pass; A2.1–A2.9 are at S4, awaiting the owner's review.
+- **Next:** Batch 9 (A2.10–A2.12), then Batches 10–13 as [DEVELOPMENT-PLAN](DEVELOPMENT-PLAN.md), Phase 4, sets out; then Combinatorics & Probability II and Number Theory II.
 - **How to read the new books:** `#/preview` on a deployment or a local server (`python3 -m http.server 8765`, then `http://localhost:8765/#/preview`), also reached from Learn, "All new books".
 - **Checks:** `tools/gates.sh` runs the curriculum checks (specification, shelf, figures, chapter data, front and back matter, verification); `tools/curriculum/check-preview.cjs` is the browser check (see `tools/curriculum/README.md`).
 - **Branches:** each piece of work is on a `claude/` branch restarted from `main`, merged by PR only with the owner's approval.

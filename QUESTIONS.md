@@ -53,6 +53,7 @@ Addressed to Codex's database lane; Claude settled them after the owner's decisi
 - **2015 CHMMC Individual #12.** Grades $-\frac{11}2$: CHMMC's own solution slips to $t_3+t_1=-20$. (The earlier note here guessed at a transcription change; the app's statement matches the official paper.)
 - **2020 Lehigh #23.** Grades $\sqrt3$, the official answer; the import had dropped the radical.
 - **2020 CHMMC Individual #14.** Re-filed: the Law of Cosines at $60^\circ$ and $120^\circ$, the Inscribed Angle Theorem and chord lengths, under inscribed angles and chords; the key 144 was checked and is right.
+- **2016 MBMT Upper Algebra #8** (found while writing A2.9). Grades $2016\sqrt5$: every solution is $f(x)=kx$ with $k^2-k=1$, and the stored $\sqrt{20165}$ ran the answer together. The official solutions were unreachable on 2026-12-06; the derivation is recorded in the register.
 - **1955 AHSME #29.** LIVE's figure is replaced by one drawn to scale (`figures/amc12/1955/29-scale.svg`); the key (E) is unchanged.
 
 ### Role sentences that state a count (found 2026-11-11)
