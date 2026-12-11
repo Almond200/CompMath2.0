@@ -35,8 +35,8 @@ The fact behind most counts of "at least one of several conditions" that cannot 
 `,
 "permutations-combinations": String.raw`
 ## Key forms
-- $P(n, k) = \dfrac{n!}{(n - k)!}$ — the number of ordered selections of $k$ from $n$ distinct objects
-- $\dbinom nk = \dfrac{n!}{k!\,(n - k)!}$ — the number of unordered selections, subsets of size $k$
+- $P(n, k) = \frac{n!}{(n - k)!}$ — the number of ordered selections of $k$ from $n$ distinct objects
+- $\dbinom nk = \frac{n!}{k!\,(n - k)!}$ — the number of unordered selections, subsets of size $k$
 - $P(n, k) = k!\dbinom nk$ — the two counts differ by the $k!$ orderings of a chosen set
 - $\dbinom nk = \dbinom n{n-k}$ — choosing what to take is choosing what to leave
 
@@ -67,8 +67,8 @@ The atoms of all counting, which is why they are rarely the whole answer; [[case
 
 "multiset-permutations": String.raw`
 ## Key forms
-- $\dfrac{n!}{n_1!\,n_2!\cdots n_k!}$ — the arrangements of $n$ objects in a row when $n_1, \ldots, n_k$ of them are identical in groups (a multinomial coefficient)
-- $\dbinom nk = \dfrac{n!}{k!\,(n - k)!}$ — the case of two kinds, such as $k$ identical A's and $n - k$ identical B's
+- $\frac{n!}{n_1!\,n_2!\cdots n_k!}$ — the arrangements of $n$ objects in a row when $n_1, \ldots, n_k$ of them are identical in groups (a multinomial coefficient)
+- $\dbinom nk = \frac{n!}{k!\,(n - k)!}$ — the case of two kinds, such as $k$ identical A's and $n - k$ identical B's
 
 ## Conditions
 The $n_i$ are the sizes of the groups of identical objects and add up to $n$. Objects in different groups are distinguishable.
@@ -98,7 +98,7 @@ Almost never alone: it counts the pieces of a [[casework-method|casework]] split
 "circular-permutations": String.raw`
 ## Key forms
 - $(n - 1)!$ — the ways to seat $n$ people around a round table, when only the order around the table matters
-- $\dfrac{(n - 1)!}{2}$ — the same when the arrangement can be flipped over, as a necklace or key ring can, for $n \ge 3$
+- $\frac{(n - 1)!}{2}$ — the same when the arrangement can be flipped over, as a necklace or key ring can, for $n \ge 3$
 - $(n - k)!\,k!$ — the arrangements in which a chosen group of $k$ of the $n$ people sit together
 - $n!$ — the arrangements at a table whose seats are labeled or distinguishable, where rotating gives a different arrangement
 
@@ -184,8 +184,8 @@ Usually a quick step inside an arrangement problem, often followed by complement
 ## Key forms
 - $\dbinom{m + n}{m}$ — the shortest paths along grid lines from $(0, 0)$ to $(m, n)$ using unit steps right and up
 - $\dbinom{a + b}{a} \dbinom{c + d}{c}$ — the paths that pass through a waypoint, the product of the paths to it and the paths from it
-- $\dfrac{(a + b + c)!}{a!\,b!\,c!}$ — the same count in three dimensions, with steps in three directions
-- $\dfrac1{n + 1}\dbinom{2n}{n}$ — the paths from $(0, 0)$ to $(n, n)$ that never go above the line $y = x$, the Catalan number
+- $\frac{(a + b + c)!}{a!\,b!\,c!}$ — the same count in three dimensions, with steps in three directions
+- $\frac1{n + 1}\dbinom{2n}{n}$ — the paths from $(0, 0)$ to $(n, n)$ that never go above the line $y = x$, the Catalan number
 
 ## Conditions
 Every step goes right or up, so every shortest path has exactly $m + n$ steps. A path that may also turn back is a different count.
@@ -213,7 +213,7 @@ Spread from the AMC 8 to the AIME and rarely the whole solution; the usual partn
 ## Key forms
 - $\dbinom{m+1}{2}\dbinom{n+1}{2}$ — the rectangles in an $m \times n$ grid of unit squares, choosing two of the $m + 1$ vertical lines and two of the $n + 1$ horizontal lines
 - $\alt{\sum_{k=1}^{\min(m,n)}(m + 1 - k)(n + 1 - k)}{m \cdot n + (m - 1)(n - 1) + \cdots}$ — the squares of every side length in an $m \times n$ grid
-- $\alt{\sum_{k=1}^{n}k^2}{1^2 + 2^2 + \cdots + n^2} = \dfrac{n(n+1)(2n+1)}{6}$ — the squares in an $n \times n$ grid
+- $\alt{\sum_{k=1}^{n}k^2}{1^2 + 2^2 + \cdots + n^2} = \frac{n(n+1)(2n+1)}{6}$ — the squares in an $n \times n$ grid
 - $i(m - i + 1)\,j(n - j + 1)$ — the rectangles containing the unit cell in column $i$ and row $j$
 
 ## Conditions
@@ -240,8 +240,8 @@ Counting the rectangles or squares in a grid appears verbatim on MATHCOUNTS and 
 
 "handshakes-diagonals": String.raw`
 ## Key forms
-- $\dbinom n2 = \dfrac{n(n-1)}{2}$ — the handshakes among $n$ people, the games in a round robin among $n$ teams, and the segments joining $n$ points
-- $\dfrac{n(n-3)}{2}$ — the diagonals of a convex $n$-gon: all the pairs of vertices, less the $n$ sides
+- $\dbinom n2 = \frac{n(n-1)}{2}$ — the handshakes among $n$ people, the games in a round robin among $n$ teams, and the segments joining $n$ points
+- $\frac{n(n-3)}{2}$ — the diagonals of a convex $n$-gon: all the pairs of vertices, less the $n$ sides
 - $\dbinom n3$ — the triangles determined by $n$ points with no three on a line
 - $\dbinom n4$ — the points where the diagonals of a convex $n$-gon cross, when no three diagonals meet at one point
 
@@ -300,7 +300,7 @@ $2^n$ subset counts and $k^n$ assignment counts anchor countless problems; recog
 ## Key forms
 - $\dbinom nk = \dbinom{n-1}{k-1} + \dbinom{n-1}{k}$ — each entry is the sum of the two above it
 - $\dbinom nk = \dbinom n{n-k}$ — every row reads the same forwards and backwards
-- $\dfrac{\binom n{k+1}}{\binom nk} = \dfrac{n - k}{k + 1}$ — stepping one place along a row multiplies by this ratio
+- $\frac{\binom n{k+1}}{\binom nk} = \frac{n - k}{k + 1}$ — stepping one place along a row multiplies by this ratio
 
 ## Conditions
 $0 \le k \le n$, with $\binom nk = 0$ outside that range. The ratio form needs $\binom nk \ne 0$, that is $0 \le k < n$.
@@ -445,7 +445,7 @@ Split between the AIME and the AMC 12. Typical uses count how often each element
 - $k\dbinom nk = n\dbinom{n-1}{k-1}$ — the absorption rule, from choosing a committee and its chair in two orders
 - $\alt{\sum_{k=0}^{n}k\dbinom nk = n \cdot 2^{n-1}}{0 \cdot \dbinom n0 + 1 \cdot \dbinom n1 + \cdots + n\dbinom nn = n \cdot 2^{n-1}}$ — the weighted sum
 - $\alt{\sum_{k=0}^{n}k^2\dbinom nk = n(n+1)2^{n-2}}{0 + \dbinom n1 + 4\dbinom n2 + \cdots + n^2\dbinom nn = n(n+1)2^{n-2}}$ — the next weight, after writing $k^2 = k(k-1) + k$
-- $\dfrac n2$ — the expected size of a random subset of an $n$-element set, this identity divided by $2^n$
+- $\frac n2$ — the expected size of a random subset of an $n$-element set, this identity divided by $2^n$
 
 ## Conditions
 $n \ge 1$ and $1 \le k \le n$ for the absorption rule. The sums are over all $k$ from $0$ to $n$, and the terms with $k = 0$ vanish.
@@ -472,8 +472,8 @@ Weighted binomial sums on AMC 12 and AIME, with a linear or quadratic weight on 
 
 "multinomial-theorem": String.raw`
 ## Key forms
-- $\alt{(x_1 + \cdots + x_m)^n = \sum_{k_1 + \cdots + k_m = n} \dbinom{n}{k_1, \dots, k_m} x_1^{k_1} \cdots x_m^{k_m}}{(x_1 + \cdots + x_m)^n = \cdots + \dfrac{n!}{k_1!\cdots k_m!}\,x_1^{k_1} \cdots x_m^{k_m} + \cdots}$ — the expansion, with one term for each way to split the exponent $n$
-- $\dbinom{n}{k_1, \dots, k_m} = \dfrac{n!}{k_1!\,k_2!\cdots k_m!}$ — the multinomial coefficient, also the number of ordered splits of $n$ objects into groups of sizes $k_1, \dots, k_m$
+- $\alt{(x_1 + \cdots + x_m)^n = \sum_{k_1 + \cdots + k_m = n} \dbinom{n}{k_1, \dots, k_m} x_1^{k_1} \cdots x_m^{k_m}}{(x_1 + \cdots + x_m)^n = \cdots + \frac{n!}{k_1!\cdots k_m!}\,x_1^{k_1} \cdots x_m^{k_m} + \cdots}$ — the expansion, with one term for each way to split the exponent $n$
+- $\dbinom{n}{k_1, \dots, k_m} = \frac{n!}{k_1!\,k_2!\cdots k_m!}$ — the multinomial coefficient, also the number of ordered splits of $n$ objects into groups of sizes $k_1, \dots, k_m$
 - $m^n$ — the sum of all the coefficients, from setting every $x_i = 1$
 - $\dbinom{n + m - 1}{m - 1}$ — the number of terms in the expansion
 
@@ -599,7 +599,7 @@ Bounded dice sums, digit-sum counts with digits capped at nine (the canonical us
 
 "balls-boxes-table": String.raw`
 ## Key forms
-- distinct balls into distinct boxes: $k^n$ with no restriction, $\dfrac{k!}{(k - n)!}$ with at most one per box, and $k!\,S(n, k)$ with no box empty
+- distinct balls into distinct boxes: $k^n$ with no restriction, $\frac{k!}{(k - n)!}$ with at most one per box, and $k!\,S(n, k)$ with no box empty
 - identical balls into distinct boxes: $\dbinom{n + k - 1}{k - 1}$ with no restriction, $\dbinom kn$ with at most one per box, and $\dbinom{n - 1}{k - 1}$ with no box empty
 - distinct balls into identical boxes: $\alt{\sum_{j=1}^{k}S(n, j)}{S(n, 1) + S(n, 2) + \cdots + S(n, k)}$ with no restriction, $1$ if $n \le k$ (and $0$ otherwise) with at most one per box, and $S(n, k)$ with no box empty
 - identical balls into identical boxes: $p_{\le k}(n)$ with no restriction, $1$ if $n \le k$ (and $0$ otherwise) with at most one per box, and $p_k(n)$ with no box empty, the partitions of $n$ into at most $k$ parts and into exactly $k$ parts
@@ -667,7 +667,7 @@ Usually the counting engine of an AIME problem, set up after complementary count
 
 "derangements": String.raw`
 ## Key forms
-- $\alt{D_n = n!\sum_{k=0}^{n}\frac{(-1)^k}{k!}}{D_n = n!\left(1 - \frac1{1!} + \frac1{2!} - \cdots + \frac{(-1)^n}{n!}\right)}$ and $D_n = \left[\dfrac{n!}{e}\right]$, the nearest integer — the permutations of $n$ objects with no fixed point
+- $\alt{D_n = n!\sum_{k=0}^{n}\frac{(-1)^k}{k!}}{D_n = n!\left(1 - \frac1{1!} + \frac1{2!} - \cdots + \frac{(-1)^n}{n!}\right)}$ and $D_n = \left[\frac{n!}{e}\right]$, the nearest integer — the permutations of $n$ objects with no fixed point
 - $D_n = (n - 1)(D_{n-1} + D_{n-2})$ and $D_n = nD_{n-1} + (-1)^n$ — the recurrences
 - the first values are $D_1 = 0$, $D_2 = 1$, $D_3 = 2$, $D_4 = 9$, $D_5 = 44$, and $D_6 = 265$, worth knowing by heart because small cases come up directly
 - $\dbinom nk D_{n-k}$ — the permutations with exactly $k$ fixed points
@@ -697,7 +697,7 @@ Hat checks, mismatched letters and envelopes, and "no one gets their own" scenar
 
 "catalan-numbers": String.raw`
 ## Key forms
-- $C_n = \dfrac{1}{n + 1}\dbinom{2n}{n} = \dbinom{2n}{n} - \dbinom{2n}{n + 1}$ — the $n$th Catalan number
+- $C_n = \frac{1}{n + 1}\dbinom{2n}{n} = \dbinom{2n}{n} - \dbinom{2n}{n + 1}$ — the $n$th Catalan number
 - the values worth recognizing on sight are $1, 1, 2, 5, 14, 42, 132, 429, 1430$ for $n = 0$ through $8$, so any guessed count can be checked by hand against the first few
 - $\alt{C_{n+1} = \sum_{i=0}^{n} C_iC_{n-i}}{C_{n+1} = C_0C_n + C_1C_{n-1} + \cdots + C_nC_0}$ — the recurrence, from the first return to the diagonal
 - balanced parenthesizations of $n$ pairs, monotone lattice paths from $(0, 0)$ to $(n, n)$ staying weakly below the diagonal, triangulations of an $(n + 2)$-gon, and binary trees with $n$ nodes — all counted by $C_n$
@@ -726,8 +726,8 @@ The values $1, 2, 5, 14, 42, 132, 429, 1430$ should be recognizable on sight. AI
 
 "ballot-problem": String.raw`
 ## Key forms
-- $\dfrac{a - b}{a + b}$ — the probability that candidate $A$, with $a$ votes, is strictly ahead throughout a random count against $B$, with $b \lt a$ votes
-- $\dfrac{a - b + 1}{a + 1}$ — the probability that $A$ is never behind, ties allowed
+- $\frac{a - b}{a + b}$ — the probability that candidate $A$, with $a$ votes, is strictly ahead throughout a random count against $B$, with $b \lt a$ votes
+- $\frac{a - b + 1}{a + 1}$ — the probability that $A$ is never behind, ties allowed
 - the boundary case $a = b$ is the Catalan count
 
 ## Conditions
@@ -755,10 +755,10 @@ Vote-counting and queue problems on the AIME; also the engine behind Catalan pat
 
 "burnsides-lemma": String.raw`
 ## Key forms
-- $\alt{\dfrac1{|G|}\sum_{g \in G}|\mathrm{Fix}(g)|}{\dfrac{|\mathrm{Fix}(g_1)| + |\mathrm{Fix}(g_2)| + \cdots + |\mathrm{Fix}(g_{|G|})|}{|G|}}$ — the number of orbits, as the average over the symmetries $g$ of the arrangements each one leaves unchanged
+- $\alt{\frac1{|G|}\sum_{g \in G}|\mathrm{Fix}(g)|}{\frac{|\mathrm{Fix}(g_1)| + |\mathrm{Fix}(g_2)| + \cdots + |\mathrm{Fix}(g_{|G|})|}{|G|}}$ — the number of orbits, as the average over the symmetries $g$ of the arrangements each one leaves unchanged
 - $|\mathrm{Fix}(g)| = k^{c(g)}$ — with $k$ colors, where $c(g)$ is the number of cycles in which $g$ moves the positions, since every cycle must be a single color
 - rotation by $d$ places on a ring of $n$ positions has $\gcd(n, d)$ cycles — the subcount behind every necklace problem
-- $\dfrac{k^6 + 3k^4 + 12k^3 + 8k^2}{24}$ — the colorings of a cube's faces with $k$ colors, up to rotation
+- $\frac{k^6 + 3k^4 + 12k^3 + 8k^2}{24}$ — the colorings of a cube's faces with $k$ colors, up to rotation
 
 ## Conditions
 $G$ is a finite group of symmetries acting on a finite set of arrangements, and two arrangements count as the same exactly when some element of $G$ carries one to the other.
@@ -819,7 +819,7 @@ Partitioning a group of students into study groups, where the wording decides be
 "non-adjacent-selection": String.raw`
 ## Key forms
 - $\dbinom{n - k + 1}{k}$ — the ways to choose $k$ of $n$ objects in a row with no two chosen ones adjacent
-- $\dfrac{n}{n - k}\dbinom{n - k}{k}$ — the same around a circle, where the first and last are also neighbors
+- $\frac{n}{n - k}\dbinom{n - k}{k}$ — the same around a circle, where the first and last are also neighbors
 - $\dbinom{n - (k - 1)(d - 1)}{k}$ — in a row with chosen objects at least $d$ apart
 - $\dbinom nk - \dbinom{n - k + 1}{k}$ — at least two chosen ones adjacent, by complement
 
@@ -854,7 +854,7 @@ Almost never alone; the count often becomes a [[basic-probability|probability]] 
 - $\dbinom{n - 1}{k - 1}$ — the compositions of $n$ into exactly $k$ parts
 - partitions of $n$ into at most $k$ parts $=$ partitions of $n$ with every part at most $k$ — by reflecting the Ferrers diagram
 - partitions into odd parts $=$ partitions into distinct parts — Euler's Theorem
-- $\alt{\prod_{k \ge 1}\dfrac1{1 - x^k}}{\dfrac{1}{(1-x)(1-x^2)(1-x^3)\cdots}}$ — the generating function that counts all partitions
+- $\alt{\prod_{k \ge 1}\frac1{1 - x^k}}{\frac{1}{(1-x)(1-x^2)(1-x^3)\cdots}}$ — the generating function that counts all partitions
 
 ## Conditions
 The parts are positive integers. Partitions ignore order and compositions do not, and the two counts are very different, so which one a problem asks for is the first thing to decide.
@@ -915,7 +915,7 @@ Mailboxes that must each receive a letter, colorings in which every color is use
 "permutation-cycle-structure": String.raw`
 ## Key forms
 - $\operatorname{ord}(f) = \operatorname{lcm}$ of the cycle lengths — so $f^{\,k} = \mathrm{id}$ exactly when every cycle length divides $k$, which turns a condition on the function into a condition on a partition of $n$
-- $\alt{\dfrac{n!}{\prod_c c^{m_c} m_c!}}{\dfrac{n!}{1^{m_1}m_1!\cdot 2^{m_2}m_2!\cdots}}$ permutations have $m_c$ cycles of each length $c$ — divide by $c$ per cycle, since a cycle can be written starting anywhere, and by $m_c!$ because equal-length cycles are interchangeable
+- $\alt{\frac{n!}{\prod_c c^{m_c} m_c!}}{\frac{n!}{1^{m_1}m_1!\cdot 2^{m_2}m_2!\cdots}}$ permutations have $m_c$ cycles of each length $c$ — divide by $c$ per cycle, since a cycle can be written starting anywhere, and by $m_c!$ because equal-length cycles are interchangeable
 - $f = f^{-1}$ means every cycle has length $1$ or $2$ — an involution, the $k = 2$ case, counted by $\alt{\sum_j \binom{n}{2j}(2j-1)!!}{1+\binom n2\cdot 1+\binom n4\cdot 3+\binom n6\cdot 15+\cdots}$
 - the sign of a permutation with $c$ cycles is $(-1)^{n - c}$; every swap of two elements flips it, so a permutation is a product of only an even or only an odd number of swaps, and it is even exactly when it has an even number of cycles of even length
 - a single $c$-cycle on a chosen set of $c$ elements can be written $(c-1)!$ ways — the [[circular-permutations|circular arrangement]] count, which is where the $c^{m_c}$ comes from
@@ -958,7 +958,7 @@ Variations forbid every cycle shorter than some length or ask about stepping aro
 - $c(n, k)$ counts the permutations of $n$ elements with exactly $k$ cycles
 - $c(n, k) = (n - 1)\,c(n-1, k) + c(n-1, k-1)$
 - $\alt{x(x + 1)\cdots(x + n - 1) = \sum_k c(n, k)\,x^k}{x(x+1)(x+2)\cdots(x+n-1) = c(n,1)x + c(n,2)x^2 + \cdots + c(n,n)x^n}$
-- the row sums are $n!$, and the chance that a random permutation is one single cycle is $\dfrac1n$
+- the row sums are $n!$, and the chance that a random permutation is one single cycle is $\frac1n$
 
 ## Conditions
 These are the unsigned numbers; the signed ones come from the falling factorial. They are different from the Stirling numbers of the second kind, which count set partitions.
@@ -982,9 +982,9 @@ Cycle-structure counts and random-permutation probability questions.
 
 "necklace-formula": String.raw`
 ## Key forms
-- $\alt{\dfrac1n\sum_{d \mid n}\varphi(d)\,k^{n/d}}{\dfrac{\varphi(d_1)k^{n/d_1} + \varphi(d_2)k^{n/d_2} + \cdots}{n}}$ over the divisors $d_i$ of $n$ — the number of colorings of $n$ beads in a ring with $k$ colors, up to rotation
+- $\alt{\frac1n\sum_{d \mid n}\varphi(d)\,k^{n/d}}{\frac{\varphi(d_1)k^{n/d_1} + \varphi(d_2)k^{n/d_2} + \cdots}{n}}$ over the divisors $d_i$ of $n$ — the number of colorings of $n$ beads in a ring with $k$ colors, up to rotation
 - rotation by $j$ positions has $\gcd(n, j)$ cycles, so it fixes $k^{\gcd(n, j)}$ colorings
-- for prime $n = p$ the count is $\dfrac{k^p + (p - 1)k}{p}$, which is an integer, so $p \mid k^p - k$
+- for prime $n = p$ the count is $\frac{k^p + (p - 1)k}{p}$, which is an integer, so $p \mid k^p - k$
 
 ## Conditions
 Rotations alone are the symmetries. If flips also count as the same arrangement, the group is dihedral and reflection terms are added: $n$ of them, with the count depending on whether $n$ is odd or even.
@@ -1010,7 +1010,7 @@ Circular strings and bead necklaces up to rotation. The prime-length case double
 
 "basic-probability": String.raw`
 ## Key forms
-- $P(A) = \dfrac{\#\text{favorable}}{\#\text{total}}$ — when every outcome is equally likely
+- $P(A) = \frac{\#\text{favorable}}{\#\text{total}}$ — when every outcome is equally likely
 - $P(A \cup B) = P(A) + P(B) - P(A \cap B)$ — "$A$ or $B$": add, then remove the overlap counted twice
 - $P(\text{not } A) = 1 - P(A)$ — the complement
 - $P(A \cap B) = P(A)\,P(B)$ — for independent events only
@@ -1041,7 +1041,7 @@ The frame around most probability problems rather than the step that solves them
 
 "conditional-probability": String.raw`
 ## Key forms
-- $P(A \mid B) = \dfrac{P(A \cap B)}{P(B)}$ — the probability of $A$ once $B$ is known to have happened
+- $P(A \mid B) = \frac{P(A \cap B)}{P(B)}$ — the probability of $A$ once $B$ is known to have happened
 - $P(A \cap B) = P(B)\,P(A \mid B)$ — multiply along a sequence of dependent steps
 - turning the condition around is Bayes' Theorem, on its own card
 - $A$ and $B$ are independent exactly when $P(A \mid B) = P(A)$, that is $P(A \cap B) = P(A)\,P(B)$
@@ -1137,9 +1137,9 @@ AIME expected-value problems are almost always linearity of indicators in disgui
 
 "geometric-distribution": String.raw`
 ## Key forms
-- $E[\text{trials until the first success}] = \dfrac1p$ — and the first success is on trial $k$ with probability $(1 - p)^{k-1}p$
-- $\dfrac{1 - p}{p}$ — the expected number of failures before the first success
-- $E[\text{trials until the } r\text{th success}] = \dfrac rp$, with the $r$th success on trial $k$ with probability $\dbinom{k - 1}{r - 1}p^r(1 - p)^{k - r}$; the expected number of failures before it is $\dfrac{r(1 - p)}{p}$ — waiting for the $r$th success (the negative binomial)
+- $E[\text{trials until the first success}] = \frac1p$ — and the first success is on trial $k$ with probability $(1 - p)^{k-1}p$
+- $\frac{1 - p}{p}$ — the expected number of failures before the first success
+- $E[\text{trials until the } r\text{th success}] = \frac rp$, with the $r$th success on trial $k$ with probability $\dbinom{k - 1}{r - 1}p^r(1 - p)^{k - r}$; the expected number of failures before it is $\frac{r(1 - p)}{p}$ — waiting for the $r$th success (the negative binomial)
 - $\alt{E[\text{collect all } n \text{ types}] = nH_n = n\sum_{k=1}^{n}\frac1k}{E[\text{collect all } n \text{ types}] = n\left(1 + \frac12 + \cdots + \frac1n\right)}$ — the coupon collector
 
 ## Conditions
@@ -1202,8 +1202,8 @@ An AIME and AMC probability setup, recognized by a quantity that goes up or down
 
 "turn-based-games": String.raw`
 ## Key forms
-- $P(\text{first player wins}) = \dfrac{p}{p + q - pq}$ — when the first player succeeds with probability $p$ on each turn and the second with probability $q$
-- $\dfrac{1}{2 - p}$ — the case $q = p$, always more than $\frac12$
+- $P(\text{first player wins}) = \frac{p}{p + q - pq}$ — when the first player succeeds with probability $p$ on each turn and the second with probability $q$
+- $\frac{1}{2 - p}$ — the case $q = p$, always more than $\frac12$
 - $P = p + (1 - p)(1 - q)P$ — the restart equation behind the formula
 
 ## Conditions
@@ -1393,10 +1393,10 @@ Usually a shortcut that replaces a long computation: a probability that looks li
 
 "hypergeometric": String.raw`
 ## Key forms
-- $\dfrac{\dbinom Kk\dbinom{N-K}{n-k}}{\dbinom Nn}$ — the probability that a draw of $n$ from $N$ objects, $K$ of them special, without replacement contains exactly $k$ special ones
-- $n\dfrac KN$ — the expected number of special objects drawn, the same as in the binomial case
-- $n\dfrac KN\left(1 - \dfrac KN\right)\dfrac{N - n}{N - 1}$ — the variance, the binomial variance with a finite-population correction
-- $\dfrac{\dbinom Kk\dbinom{N-K}{n-k}}{\dbinom Nn} = \dfrac{\dbinom nk\dbinom{N-n}{K-k}}{\dbinom NK}$ — the roles of the draw and the special set can be exchanged
+- $\frac{\dbinom Kk\dbinom{N-K}{n-k}}{\dbinom Nn}$ — the probability that a draw of $n$ from $N$ objects, $K$ of them special, without replacement contains exactly $k$ special ones
+- $n\frac KN$ — the expected number of special objects drawn, the same as in the binomial case
+- $n\frac KN\left(1 - \frac KN\right)\frac{N - n}{N - 1}$ — the variance, the binomial variance with a finite-population correction
+- $\frac{\dbinom Kk\dbinom{N-K}{n-k}}{\dbinom Nn} = \frac{\dbinom nk\dbinom{N-n}{K-k}}{\dbinom NK}$ — the roles of the draw and the special set can be exchanged
 
 ## Conditions
 The pool is fixed and sampled without replacement, every draw is equally likely, and order does not matter. Terms with $k \gt K$ or $n - k \gt N - K$ are zero.
@@ -1457,8 +1457,8 @@ Rare directly on the AMC and AIME, but it appears in expected-square computation
 "expected-fixed-points": String.raw`
 ## Key forms
 - $E[\#\text{fixed points}] = 1$ — for a random permutation of $n$ objects, for every $n$
-- $P(\text{exactly } k) = \dfrac{\dbinom nk D_{n-k}}{n!}$ — the exact distribution, using the derangement numbers $D_m$
-- $P(\text{exactly } k) \approx \dfrac{1}{e\,k!}$ — the Poisson limit with mean $1$
+- $P(\text{exactly } k) = \frac{\dbinom nk D_{n-k}}{n!}$ — the exact distribution, using the derangement numbers $D_m$
+- $P(\text{exactly } k) \approx \frac{1}{e\,k!}$ — the Poisson limit with mean $1$
 
 ## Conditions
 The permutation is uniformly random. The expectation is exactly $1$ for every $n \ge 1$, and the Poisson form is an approximation that is accurate even for small $n$.
@@ -1482,9 +1482,9 @@ Both a one-line quotable fact and a proof pattern: AIME expected-value questions
 
 "coprime-probability": String.raw`
 ## Key forms
-- the density of coprime pairs is $\dfrac{6}{\pi^2} = \dfrac1{\zeta(2)} \approx 0.608$
+- the density of coprime pairs is $\frac{6}{\pi^2} = \frac1{\zeta(2)} \approx 0.608$
 - the density of squarefree integers is the same constant
-- the density of $k$-tuples of integers with no common factor is $\dfrac1{\zeta(k)}$, and of $k$th-power-free integers also $\dfrac1{\zeta(k)}$
+- the density of $k$-tuples of integers with no common factor is $\frac1{\zeta(k)}$, and of $k$th-power-free integers also $\frac1{\zeta(k)}$
 
 ## Conditions
 "Probability" means a limiting density over a growing range, since there is no uniform measure on the integers.
@@ -1509,7 +1509,7 @@ Mostly enrichment. Finite coprime-pair counts go through exact sums instead of t
 
 "pigeonhole": String.raw`
 ## Key forms
-- $n$ objects in $k$ boxes $\implies$ some box holds at least $\left\lceil\dfrac nk\right\rceil$, and some holds at most $\left\lfloor\dfrac nk\right\rfloor$
+- $n$ objects in $k$ boxes $\implies$ some box holds at least $\left\lceil\frac nk\right\rceil$, and some holds at most $\left\lfloor\frac nk\right\rfloor$
 - $n > k(r - 1) \implies$ some box holds at least $r$ — the form that forces a given number into one box
 - $n > k \implies$ some box holds at least two — the simplest case
 
@@ -1706,7 +1706,7 @@ Drawing a figure without lifting the pencil, closed walks that use every street 
 
 "plane-regions": String.raw`
 ## Key forms
-- $R_{\text{lines}} = \dfrac{n^2 + n + 2}{2}$ — the maximum regions from $n$ lines, no two parallel and no three through one point
+- $R_{\text{lines}} = \frac{n^2 + n + 2}{2}$ — the maximum regions from $n$ lines, no two parallel and no three through one point
 - $R_{\text{circles}} = n^2 - n + 2$ — the maximum regions from $n$ circles, each pair meeting in two points
 - regions $= 1 + (\text{lines}) + (\text{crossings})$ for lines in the plane: each new line adds one region per crossing plus one, while each new circle that crosses the earlier curves at $k \gt 0$ points adds $k$ (a closed curve is cut into $k$ arcs, not $k + 1$)
 
@@ -1737,12 +1737,12 @@ Direct AMC questions ask for the most pieces from a few straight cuts, such as $
 
 "order-statistics": String.raw`
 ## Key forms
-- $E[\max] = \dfrac{n}{n+1}$, $E[\min] = \dfrac{1}{n+1}$, and $E[X_{(k)}] = \dfrac{k}{n+1}$ — for $n$ independent uniform points on $[0, 1]$
-- $E[\text{gap}] = \dfrac{1}{n+1}$ — each of the $n + 1$ gaps
+- $E[\max] = \frac{n}{n+1}$, $E[\min] = \frac{1}{n+1}$, and $E[X_{(k)}] = \frac{k}{n+1}$ — for $n$ independent uniform points on $[0, 1]$
+- $E[\text{gap}] = \frac{1}{n+1}$ — each of the $n + 1$ gaps
 - $P(\max \le x) = x^n$ and $P(\min \ge x) = (1 - x)^n$ — the distribution functions
-- $E[\max - \min] = \dfrac{n - 1}{n + 1}$ — the expected range
-- discrete, without replacement: $k$ distinct draws from $\{1, \ldots, n\}$ give $E[\max] = \dfrac{k(n + 1)}{k + 1}$
-- discrete, with replacement: $k$ independent draws from $\{1, \ldots, n\}$ give $E[\max] = \alt{n - \displaystyle\sum_{j=1}^{n-1}\left(\dfrac jn\right)^k}{n - \left[\left(\dfrac1n\right)^k + \left(\dfrac2n\right)^k + \cdots + \left(\dfrac{n-1}{n}\right)^k\right]}$ — the other formula does not apply here
+- $E[\max - \min] = \frac{n - 1}{n + 1}$ — the expected range
+- discrete, without replacement: $k$ distinct draws from $\{1, \ldots, n\}$ give $E[\max] = \frac{k(n + 1)}{k + 1}$
+- discrete, with replacement: $k$ independent draws from $\{1, \ldots, n\}$ give $E[\max] = \alt{n - \displaystyle\sum_{j=1}^{n-1}\left(\frac jn\right)^k}{n - \left[\left(\frac1n\right)^k + \left(\frac2n\right)^k + \cdots + \left(\frac{n-1}{n}\right)^k\right]}$ — the other formula does not apply here
 
 ## Conditions
 The points are independent and uniform on $[0, 1]$. The first discrete form is for $k$ distinct values drawn from $\{1, \ldots, n\}$ without replacement; with replacement the draws are independent and the second form applies. Using the wrong one is the usual slip: for $n = 6$ and $k = 3$ they give $\frac{21}{4}$ and $\frac{119}{24}$.
@@ -2002,9 +2002,9 @@ Object.assign(window.MATH_DETAILS, {
 
 "bayes-theorem": String.raw`
 ## Key forms
-- $P(A \mid B) = \dfrac{P(B \mid A)\,P(A)}{P(B)}$ — the chance of the cause given the evidence, from the chance of the evidence given the cause
+- $P(A \mid B) = \frac{P(B \mid A)\,P(A)}{P(B)}$ — the chance of the cause given the evidence, from the chance of the evidence given the cause
 - $\alt{P(B) = \sum_i P(B \mid A_i)\,P(A_i)}{P(B) = P(B \mid A_1)P(A_1) + P(B \mid A_2)P(A_2) + \cdots}$ — the total probability of the evidence, summed over disjoint and exhaustive causes
-- $\dfrac{P(A_1 \mid B)}{P(A_2 \mid B)} = \dfrac{P(A_1)}{P(A_2)} \cdot \dfrac{P(B \mid A_1)}{P(B \mid A_2)}$ — the odds form: prior odds times the likelihood ratio
+- $\frac{P(A_1 \mid B)}{P(A_2 \mid B)} = \frac{P(A_1)}{P(A_2)} \cdot \frac{P(B \mid A_1)}{P(B \mid A_2)}$ — the odds form: prior odds times the likelihood ratio
 
 ## Conditions
 $P(B) \gt 0$, and the causes $A_i$ are disjoint and together cover every outcome, so that the evidence happens through exactly one of them.
@@ -2312,10 +2312,10 @@ Olympiad extremal set theory. Two things are carried: the size of the largest fa
 
 "polya-enumeration": String.raw`
 ## Key forms
-- $Z_G = \dfrac{1}{\lvert G\rvert}\alt{\sum_g\prod_k t_k^{\,c_k(g)}}{\left(t_1^{c_1(g_1)}t_2^{c_2(g_1)}\cdots + t_1^{c_1(g_2)}t_2^{c_2(g_2)}\cdots + \cdots\right)}$, the cycle index, with $c_k(g)$ the number of $k$-cycles of $g$
+- $Z_G = \frac{1}{\lvert G\rvert}\alt{\sum_g\prod_k t_k^{\,c_k(g)}}{\left(t_1^{c_1(g_1)}t_2^{c_2(g_1)}\cdots + t_1^{c_1(g_2)}t_2^{c_2(g_2)}\cdots + \cdots\right)}$, the cycle index, with $c_k(g)$ the number of $k$-cycles of $g$
 - substituting $t_k = m$ recovers Burnside's count of colorings with $m$ colors
 - substituting $t_k = \alt{\sum_j y_j^{\,k}}{y_1^{\,k} + y_2^{\,k} + \cdots + y_m^{\,k}}$ gives a generating function whose coefficients count colorings with a prescribed number of each color
-- for rotations of an $n$-bead necklace, $Z_{C_n} = \dfrac1n\alt{\sum_{d \mid n}\varphi(d)\,t_d^{\,n/d}}{\left(t_1^{\,n} + \cdots + \varphi(n)\,t_n\right)}$
+- for rotations of an $n$-bead necklace, $Z_{C_n} = \frac1n\alt{\sum_{d \mid n}\varphi(d)\,t_d^{\,n/d}}{\left(t_1^{\,n} + \cdots + \varphi(n)\,t_n\right)}$
 
 ## Conditions
 $G$ is a finite group acting on the positions. A coloring is fixed by $g$ exactly when it is constant on each cycle of $g$.
@@ -2392,7 +2392,7 @@ Olympiad combinatorics on grids and bipartite structures. The min-max duality is
 
 "turans-theorem": String.raw`
 ## Key forms
-- a $K_{r+1}$-free graph on $n$ vertices has $e \le \left(1 - \dfrac1r\right)\dfrac{n^2}{2}$ edges, with equality for the Turán graph, the complete $r$-partite graph with parts as equal as possible
+- a $K_{r+1}$-free graph on $n$ vertices has $e \le \left(1 - \frac1r\right)\frac{n^2}{2}$ edges, with equality for the Turán graph, the complete $r$-partite graph with parts as equal as possible
 - Mantel's theorem, $r = 2$: a triangle-free graph has at most $\lfloor n^2/4\rfloor$ edges, attained by the balanced complete bipartite graph
 
 ## Conditions
@@ -2569,9 +2569,9 @@ Object.assign(window.MATH_DETAILS, {
 
 "exponential-generating-functions": String.raw`
 ## Key forms
-- $\alt{\hat A(x) = \sum_{n \ge 0}a_n\dfrac{x^n}{n!}}{\hat A(x) = a_0 + a_1x + a_2\dfrac{x^2}{2!} + a_3\dfrac{x^3}{3!} + \cdots}$
+- $\alt{\hat A(x) = \sum_{n \ge 0}a_n\frac{x^n}{n!}}{\hat A(x) = a_0 + a_1x + a_2\frac{x^2}{2!} + a_3\frac{x^3}{3!} + \cdots}$
 - $\widehat{A\cdot B}(x) = \hat A(x)\hat B(x)$ means $\alt{c_n = \sum_k\binom nk a_kb_{n-k}}{c_n = \binom n0a_0b_n + \binom n1a_1b_{n-1} + \cdots + \binom nna_nb_0}$, the labeled product
-- $e^x$ is one structure on each label set, $e^x - 1$ a nonempty set, $\dfrac1{1 - x}$ a linear order, and $\exp(\text{connected})$ counts structures built from connected pieces
+- $e^x$ is one structure on each label set, $e^x - 1$ a nonempty set, $\frac1{1 - x}$ a linear order, and $\exp(\text{connected})$ counts structures built from connected pieces
 
 ## Conditions
 The objects are labeled. The coefficient of $\frac{x^n}{n!}$ gives the count $a_n$, so the final factor $n!$ must be restored when reading off a coefficient.
@@ -2627,7 +2627,7 @@ Usually the whole count for a non-adjacency condition, sometimes inside casework
 "matrix-tree-theorem": String.raw`
 ## Key forms
 - the number of spanning trees of a graph is any cofactor of its Laplacian $L = D - A$, degree matrix minus adjacency matrix
-- equivalently it is $\dfrac1n\lambda_1\lambda_2\cdots\lambda_{n-1}$, where $\lambda_1, \ldots, \lambda_{n-1}$ are the Laplacian eigenvalues left after removing one $0$; for a connected graph these are exactly the nonzero ones, while a disconnected graph has a second $0$ and no spanning tree (an edge plus an isolated vertex has eigenvalues $0, 0, 2$)
+- equivalently it is $\frac1n\lambda_1\lambda_2\cdots\lambda_{n-1}$, where $\lambda_1, \ldots, \lambda_{n-1}$ are the Laplacian eigenvalues left after removing one $0$; for a connected graph these are exactly the nonzero ones, while a disconnected graph has a second $0$ and no spanning tree (an edge plus an isolated vertex has eigenvalues $0, 0, 2$)
 - for the complete graph $K_n$ it gives $n^{n-2}$
 
 ## Conditions
@@ -2735,8 +2735,8 @@ An AIME-level identity that shows up when a problem manufactures an alternating 
 
 "markovs-inequality": String.raw`
 ## Key forms
-- for $X \ge 0$ and $a > 0$: $P(X \ge a) \le \dfrac{E[X]}{a}$
-- applying it to $(X - \mu)^2$ gives Chebyshev: $P(\lvert X - \mu\rvert \ge k\sigma) \le \dfrac1{k^2}$
+- for $X \ge 0$ and $a > 0$: $P(X \ge a) \le \frac{E[X]}{a}$
+- applying it to $(X - \mu)^2$ gives Chebyshev: $P(\lvert X - \mu\rvert \ge k\sigma) \le \frac1{k^2}$
 - the existence form: if $E[X] < a$, then $P(X < a) > 0$, so some outcome is below the average
 
 ## Conditions
