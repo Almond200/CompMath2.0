@@ -1302,9 +1302,9 @@ AMC and AIME questions: how many numbers in a range are differences of squares, 
 
 "farey-sequences": String.raw`
 ## Key forms
-- $\dfrac ab < \dfrac cd$ are neighbors in a Farey sequence exactly when $bc - ad = 1$
-- the mediant $\dfrac{a + c}{b + d}$ of two neighbors is the first fraction to appear between them, in $F_{b+d}$
-- $\alt{\lvert F_n\rvert = 1 + \sum_{k \le n}\varphi(k)}{\lvert F_n\rvert = 1 + \varphi(1) + \varphi(2) + \cdots + \varphi(n)}$, which is about $\dfrac{3n^2}{\pi^2}$
+- $\frac ab < \frac cd$ are neighbors in a Farey sequence exactly when $bc - ad = 1$
+- the mediant $\frac{a + c}{b + d}$ of two neighbors is the first fraction to appear between them, in $F_{b+d}$
+- $\alt{\lvert F_n\rvert = 1 + \sum_{k \le n}\varphi(k)}{\lvert F_n\rvert = 1 + \varphi(1) + \varphi(2) + \cdots + \varphi(n)}$, which is about $\frac{3n^2}{\pi^2}$
 
 ## Conditions
 $F_n$ lists the reduced fractions in $[0, 1]$ with denominator at most $n$, in increasing order.
@@ -1696,8 +1696,8 @@ Object.assign(window.MATH_DETAILS, {
 
 "floor-sum-reciprocity": String.raw`
 ## Key forms
-- $\alt{\sum_{k=1}^{q-1}\left\lfloor\dfrac{kp}{q}\right\rfloor = \dfrac{(p - 1)(q - 1)}{2}}{\left\lfloor\tfrac pq\right\rfloor + \left\lfloor\tfrac{2p}{q}\right\rfloor + \cdots + \left\lfloor\tfrac{(q-1)p}{q}\right\rfloor = \dfrac{(p-1)(q-1)}{2}}$ for $\gcd(p, q) = 1$
-- $\left\lfloor\dfrac{kp}{q}\right\rfloor + \left\lfloor\dfrac{(q - k)p}{q}\right\rfloor = p - 1$ for $0 < k < q$
+- $\alt{\sum_{k=1}^{q-1}\left\lfloor\frac{kp}{q}\right\rfloor = \frac{(p - 1)(q - 1)}{2}}{\left\lfloor\tfrac pq\right\rfloor + \left\lfloor\tfrac{2p}{q}\right\rfloor + \cdots + \left\lfloor\tfrac{(q-1)p}{q}\right\rfloor = \frac{(p-1)(q-1)}{2}}$ for $\gcd(p, q) = 1$
+- $\left\lfloor\frac{kp}{q}\right\rfloor + \left\lfloor\frac{(q - k)p}{q}\right\rfloor = p - 1$ for $0 < k < q$
 
 ## Conditions
 $p$ and $q$ are positive and coprime, so that no interior lattice point lies on the diagonal of the rectangle.
@@ -2145,8 +2145,8 @@ Occasional AIME and olympiad appearances (Fibonacci representations, Wythoff and
 
 "beatty-theorem": String.raw`
 ## Key forms
-- if $\alpha, \beta > 1$ are irrational with $\dfrac1\alpha + \dfrac1\beta = 1$, the sequences $\lfloor n\alpha\rfloor$ and $\lfloor n\beta\rfloor$ for $n \ge 1$ hit every positive integer exactly once between them
-- the partner of $\alpha$ is $\beta = \dfrac{\alpha}{\alpha - 1}$
+- if $\alpha, \beta > 1$ are irrational with $\frac1\alpha + \frac1\beta = 1$, the sequences $\lfloor n\alpha\rfloor$ and $\lfloor n\beta\rfloor$ for $n \ge 1$ hit every positive integer exactly once between them
+- the partner of $\alpha$ is $\beta = \frac{\alpha}{\alpha - 1}$
 
 ## Conditions
 $\alpha$ and $\beta$ are irrational and greater than $1$. If one of them were rational the two sequences would collide or leave gaps.
@@ -2568,7 +2568,7 @@ Mostly MATHCOUNTS and early AMC: a short column-by-column argument, with a littl
 
 "base10-curiosities": String.raw`
 ## Key forms
-- $\dfrac17 = 0.\overline{142857}$ — the cyclic number $142857$, whose multiples by $1$ through $6$ are rotations of its digits and which times $7$ is $999999$
+- $\frac17 = 0.\overline{142857}$ — the cyclic number $142857$, whose multiples by $1$ through $6$ are rotations of its digits and which times $7$ is $999999$
 - $153 = 1^3 + 5^3 + 3^3$, also $370$, $371$, $407$ — the narcissistic numbers, equal to the sum of their digits each raised to the digit count
 - $6174$ — Kaprekar's constant: any four-digit number whose digits are not all equal reaches it within $7$ steps of subtracting the ascending arrangement from the descending one
 - $1089$ — reversing a three-digit number with distinct end digits, subtracting, and adding the result to its own reverse always gives $1089$

@@ -57,7 +57,7 @@ The reason a symmetric expression in the roots is computable at all; on contests
 `,
 "quadratic-formula": String.raw`
 ## Key forms
-- $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$ — the solutions of $ax^2 + bx + c = 0$
+- $x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$ — the solutions of $ax^2 + bx + c = 0$
 - $\Delta = b^2 - 4ac$ — the discriminant, the number under the square root
 - $\Delta > 0$: two distinct real roots; $\Delta = 0$: one repeated real root; $\Delta < 0$: two complex conjugate roots
 - integer coefficients: the roots are rational exactly when $\Delta$ is a perfect square
@@ -213,7 +213,7 @@ A high-frequency polynomial tool on the AMC 12 and AIME. Remainder questions are
 
 "rational-root-theorem": String.raw`
 ## Key forms
-- $x = \dfrac pq$ in lowest terms is a root of $a_nx^n + \cdots + a_0 \implies p \mid a_0$ and $q \mid a_n$
+- $x = \frac pq$ in lowest terms is a root of $a_nx^n + \cdots + a_0 \implies p \mid a_0$ and $q \mid a_n$
 - a monic polynomial with integer coefficients has only integer rational roots, each dividing the constant term
 - $(p - kq) \mid f(k)$ for every integer $k$ — a second test on a candidate, for instance $(p - q) \mid f(1)$
 
@@ -244,7 +244,7 @@ Mostly an AIME tool and rarely the whole solution: it usually factors a cubic th
 ## Key forms
 - $P(1) = a_0 + a_1 + a_2 + \cdots$ — the sum of all the coefficients, and $P(0) = a_0$, the constant term
 - $P(-1) = a_0 - a_1 + a_2 - \cdots$ — the alternating sum of the coefficients
-- $\dfrac{P(1) + P(-1)}{2}$ is the sum of the coefficients of the even powers, and $\dfrac{P(1) - P(-1)}{2}$ the sum of the coefficients of the odd powers
+- $\frac{P(1) + P(-1)}{2}$ is the sum of the coefficients of the even powers, and $\frac{P(1) - P(-1)}{2}$ the sum of the coefficients of the odd powers
 - when the signs of the coefficients are known, $P(\pm 1)$ also gives the sum of their absolute values
 
 ## Conditions
@@ -370,7 +370,7 @@ An AMC 12 and AIME step: a quartic or sextic with palindromic coefficients, and 
 
 "vertex-form": String.raw`
 ## Key forms
-- $x = -\dfrac{b}{2a}$ and $y = c - \dfrac{b^2}{4a}$ — the vertex of $y = ax^2 + bx + c$
+- $x = -\frac{b}{2a}$ and $y = c - \frac{b^2}{4a}$ — the vertex of $y = ax^2 + bx + c$
 - $y = a(x - h)^2 + k$ — the vertex form, with the vertex at $(h, k)$
 - a minimum when $a \gt 0$ and a maximum when $a \lt 0$
 - the axis $x = -\frac{b}{2a}$ lies halfway between any two points at the same height, and in particular halfway between the two roots
@@ -628,7 +628,7 @@ Usually the first step of an AIME Diophantine problem, after which listing or co
 "cubes-minus-3abc": String.raw`
 ## Key forms
 - $a^3 + b^3 + c^3 - 3abc = (a + b + c)(a^2 + b^2 + c^2 - ab - bc - ca)$ — the factorization
-- $a^2 + b^2 + c^2 - ab - bc - ca = \dfrac12\left[(a - b)^2 + (b - c)^2 + (c - a)^2\right]$ — the second factor, a sum of squares
+- $a^2 + b^2 + c^2 - ab - bc - ca = \frac12\left[(a - b)^2 + (b - c)^2 + (c - a)^2\right]$ — the second factor, a sum of squares
 - $a^3 + b^3 + c^3 \ge 3abc$ for $a, b, c \ge 0$, with equality exactly when $a = b = c$ — the cubic AM-GM inequality
 - the special case $a + b + c = 0 \implies a^3 + b^3 + c^3 = 3abc$
 
@@ -742,9 +742,9 @@ AIME problems asking for numbers expressible as a sum of two squares in multiple
 "arithmetic-series": String.raw`
 ## Key forms
 - $a_n = a_1 + (n - 1)d$ — the $n$th term of a sequence that changes by $d$ each step
-- $n = \dfrac{a_n - a_1}{d} + 1$ — the number of terms from $a_1$ to $a_n$ in steps of $d$
-- $S_n = \dfrac{n(a_1 + a_n)}{2}$ — the sum is the number of terms times the average of the first and last
-- $S_n = \dfrac n2\left(2a_1 + (n - 1)d\right)$ — the same sum when the last term is not known
+- $n = \frac{a_n - a_1}{d} + 1$ — the number of terms from $a_1$ to $a_n$ in steps of $d$
+- $S_n = \frac{n(a_1 + a_n)}{2}$ — the sum is the number of terms times the average of the first and last
+- $S_n = \frac n2\left(2a_1 + (n - 1)d\right)$ — the same sum when the last term is not known
 
 ## Conditions
 The difference $d$ between consecutive terms is constant, and $n$ is a positive integer. The formulas hold for every $d$, including negative or zero, and for any $n$, odd or even.
@@ -778,9 +778,9 @@ Everywhere, and very often alone: it is among the cards most often the entire so
 "geometric-series": String.raw`
 ## Key forms
 - $a_n = a\,r^{n-1}$ — the $n$th term, each term being the previous one times the ratio $r$
-- $S_n = a\,\dfrac{1 - r^n}{1 - r}$ for $r \ne 1$, and $S_n = na$ for $r = 1$ — the first $n$ terms
-- $S_\infty = \dfrac{a}{1 - r}$ for $|r| < 1$ — the sum of all the terms; for $|r| \ge 1$ the infinite sum does not exist
-- $a + ar^2 + ar^4 + \cdots = \dfrac{a}{1 - r^2}$ — every other term is a geometric series with ratio $r^2$
+- $S_n = a\,\frac{1 - r^n}{1 - r}$ for $r \ne 1$, and $S_n = na$ for $r = 1$ — the first $n$ terms
+- $S_\infty = \frac{a}{1 - r}$ for $|r| < 1$ — the sum of all the terms; for $|r| \ge 1$ the infinite sum does not exist
+- $a + ar^2 + ar^4 + \cdots = \frac{a}{1 - r^2}$ — every other term is a geometric series with ratio $r^2$
 
 ## Conditions
 The ratio $r$ between consecutive terms is constant. The infinite sum needs $|r| < 1$, and the finite formula needs $r \ne 1$.
@@ -810,9 +810,9 @@ Unusually self-sufficient for a tool this common: it is often the whole solution
 
 "power-sums": String.raw`
 ## Key forms
-- $\alt{\sum_{k=1}^{n} k = \dfrac{n(n+1)}{2}}{1 + 2 + \cdots + n = \dfrac{n(n+1)}{2}}$ — the sum of the first $n$ integers
-- $\alt{\sum_{k=1}^{n} k^2 = \dfrac{n(n+1)(2n+1)}{6}}{1^2 + 2^2 + \cdots + n^2 = \dfrac{n(n+1)(2n+1)}{6}}$ — the sum of the squares
-- $\alt{\sum_{k=1}^{n} k^3 = \left(\dfrac{n(n+1)}{2}\right)^2}{1^3 + 2^3 + \cdots + n^3 = \left(\dfrac{n(n+1)}{2}\right)^2}$ — the sum of the cubes, the square of the sum of the numbers
+- $\alt{\sum_{k=1}^{n} k = \frac{n(n+1)}{2}}{1 + 2 + \cdots + n = \frac{n(n+1)}{2}}$ — the sum of the first $n$ integers
+- $\alt{\sum_{k=1}^{n} k^2 = \frac{n(n+1)(2n+1)}{6}}{1^2 + 2^2 + \cdots + n^2 = \frac{n(n+1)(2n+1)}{6}}$ — the sum of the squares
+- $\alt{\sum_{k=1}^{n} k^3 = \left(\frac{n(n+1)}{2}\right)^2}{1^3 + 2^3 + \cdots + n^3 = \left(\frac{n(n+1)}{2}\right)^2}$ — the sum of the cubes, the square of the sum of the numbers
 - $\alt{\sum_{k=1}^{n}(2k-1) = n^2}{1 + 3 + \cdots + (2n-1) = n^2}$ and $\alt{\sum_{k=1}^{n}2k = n(n+1)}{2 + 4 + \cdots + 2n = n(n+1)}$ — the odd numbers and the even numbers
 - $\alt{\sum_{k=a}^{b} f(k) = \sum_{k=1}^{b} f(k) - \sum_{k=1}^{a-1} f(k)}{f(a) + \cdots + f(b) = \big(f(1) + \cdots + f(b)\big) - \big(f(1) + \cdots + f(a-1)\big)}$ — a sum that does not start at $1$
 
@@ -884,9 +884,9 @@ Common at every level, usually as the main move: AMC problems telescope after on
 
 "arithmetico-geometric": String.raw`
 ## Key forms
-- $\alt{\sum_{k=1}^{\infty} kx^k = \dfrac{x}{(1-x)^2}}{x + 2x^2 + 3x^3 + \cdots = \dfrac{x}{(1-x)^2}}$ for $\lvert x \rvert \lt 1$
-- $\alt{\sum_{k=1}^{\infty} k^2x^k = \dfrac{x(1+x)}{(1-x)^3}}{x + 4x^2 + 9x^3 + \cdots = \dfrac{x(1+x)}{(1-x)^3}}$ for $\lvert x \rvert \lt 1$
-- $\alt{\sum_{k=1}^{n} kx^k = \dfrac{x\left(1 - (n+1)x^n + nx^{n+1}\right)}{(1-x)^2}}{x + 2x^2 + \cdots + nx^n = \dfrac{x\left(1 - (n+1)x^n + nx^{n+1}\right)}{(1-x)^2}}$ — the finite sum
+- $\alt{\sum_{k=1}^{\infty} kx^k = \frac{x}{(1-x)^2}}{x + 2x^2 + 3x^3 + \cdots = \frac{x}{(1-x)^2}}$ for $\lvert x \rvert \lt 1$
+- $\alt{\sum_{k=1}^{\infty} k^2x^k = \frac{x(1+x)}{(1-x)^3}}{x + 4x^2 + 9x^3 + \cdots = \frac{x(1+x)}{(1-x)^3}}$ for $\lvert x \rvert \lt 1$
+- $\alt{\sum_{k=1}^{n} kx^k = \frac{x\left(1 - (n+1)x^n + nx^{n+1}\right)}{(1-x)^2}}{x + 2x^2 + \cdots + nx^n = \frac{x\left(1 - (n+1)x^n + nx^{n+1}\right)}{(1-x)^2}}$ — the finite sum
 - $\alt{\sum_{k=1}^{n} k2^k = (n-1)2^{n+1} + 2}{1\cdot 2 + 2 \cdot 4 + \cdots + n2^n = (n-1)2^{n+1} + 2}$ — the finite sum at $x = 2$
 
 ## Conditions
@@ -917,8 +917,8 @@ Expected-value problems, such as the expected number of flips, and sums whose te
 
 "binets-formula": String.raw`
 ## Key forms
-- $F_n = \dfrac{\varphi^n - \psi^n}{\sqrt5}$ with $\varphi = \dfrac{1+\sqrt5}{2}$ and $\psi = \dfrac{1-\sqrt5}{2}$ — the closed form for the Fibonacci numbers, with $F_0 = 0$ and $F_1 = 1$
-- $F_n$ is the nearest integer to $\dfrac{\varphi^n}{\sqrt5}$ — since $\lvert\psi\rvert \lt 1$, the second term is tiny
+- $F_n = \frac{\varphi^n - \psi^n}{\sqrt5}$ with $\varphi = \frac{1+\sqrt5}{2}$ and $\psi = \frac{1-\sqrt5}{2}$ — the closed form for the Fibonacci numbers, with $F_0 = 0$ and $F_1 = 1$
+- $F_n$ is the nearest integer to $\frac{\varphi^n}{\sqrt5}$ — since $\lvert\psi\rvert \lt 1$, the second term is tiny
 - $\alt{\sum_{i=1}^{n} F_i = F_{n+2} - 1}{F_1 + F_2 + \cdots + F_n = F_{n+2} - 1}$ and $\alt{\sum_{i=1}^{n} F_i^2 = F_nF_{n+1}}{F_1^2 + F_2^2 + \cdots + F_n^2 = F_nF_{n+1}}$ — the two sums that telescope
 - $F_{n-1}F_{n+1} - F_n^2 = (-1)^n$ — Cassini's identity
 - $F_{m+n} = F_mF_{n+1} + F_{m-1}F_n$ — the addition rule
@@ -987,9 +987,9 @@ It rarely stands alone, with [[periodic-sequences|periodicity]] and [[binets-for
 
 "am-gm": String.raw`
 ## Key forms
-- $\dfrac{a_1 + a_2 + \cdots + a_n}{n} \ge \sqrt[n]{a_1a_2\cdots a_n}$ for $a_i \ge 0$, with equality exactly when all the numbers are equal
+- $\frac{a_1 + a_2 + \cdots + a_n}{n} \ge \sqrt[n]{a_1a_2\cdots a_n}$ for $a_i \ge 0$, with equality exactly when all the numbers are equal
 - $a + b \ge 2\sqrt{ab}$ — the two-number form
-- $x + \dfrac1x \ge 2$ for $x > 0$, and $\dfrac ab + \dfrac ba \ge 2$
+- $x + \frac1x \ge 2$ for $x > 0$, and $\frac ab + \frac ba \ge 2$
 - a sum with fixed product is smallest, and a product with fixed sum is largest, when the terms are equal
 
 ## Conditions
@@ -1019,8 +1019,8 @@ Typically the whole solution once the right split is found. The AMC uses it for 
 
 "mean-chain": String.raw`
 ## Key forms
-- $\sqrt{\dfrac{a_1^2 + \cdots + a_n^2}{n}} \ge \dfrac{a_1 + \cdots + a_n}{n} \ge \sqrt[n]{a_1 \cdots a_n} \ge \dfrac{n}{\frac1{a_1} + \cdots + \frac1{a_n}}$ — quadratic mean, arithmetic mean, geometric mean, and harmonic mean
-- for two numbers, $\sqrt{\dfrac{a^2 + b^2}{2}} \ge \dfrac{a + b}{2} \ge \sqrt{ab} \ge \dfrac{2ab}{a + b}$
+- $\sqrt{\frac{a_1^2 + \cdots + a_n^2}{n}} \ge \frac{a_1 + \cdots + a_n}{n} \ge \sqrt[n]{a_1 \cdots a_n} \ge \frac{n}{\frac1{a_1} + \cdots + \frac1{a_n}}$ — quadratic mean, arithmetic mean, geometric mean, and harmonic mean
+- for two numbers, $\sqrt{\frac{a^2 + b^2}{2}} \ge \frac{a + b}{2} \ge \sqrt{ab} \ge \frac{2ab}{a + b}$
 - all the equalities hold exactly when all the values are equal
 
 ## Conditions
@@ -1061,9 +1061,9 @@ AMC comparison problems and AIME bounding steps.
 "cauchy-schwarz": String.raw`
 ## Key forms
 - $\alt{\left(\sum a_ib_i\right)^2 \le \left(\sum a_i^2\right)\left(\sum b_i^2\right)}{(a_1b_1 + \cdots + a_nb_n)^2 \le (a_1^2 + \cdots + a_n^2)(b_1^2 + \cdots + b_n^2)}$ — the plain form, with equality exactly when the two sequences are proportional
-- $\alt{\sum \dfrac{x_i^2}{y_i} \ge \dfrac{\left(\sum x_i\right)^2}{\sum y_i}}{\dfrac{x_1^2}{y_1} + \cdots + \dfrac{x_n^2}{y_n} \ge \dfrac{(x_1 + \cdots + x_n)^2}{y_1 + \cdots + y_n}}$ — Titu's lemma, also called the Engel form, for squares over positive denominators
+- $\alt{\sum \frac{x_i^2}{y_i} \ge \frac{\left(\sum x_i\right)^2}{\sum y_i}}{\frac{x_1^2}{y_1} + \cdots + \frac{x_n^2}{y_n} \ge \frac{(x_1 + \cdots + x_n)^2}{y_1 + \cdots + y_n}}$ — Titu's lemma, also called the Engel form, for squares over positive denominators
 - $|\mathbf a \cdot \mathbf b| \le \lVert\mathbf a\rVert\,\lVert\mathbf b\rVert$ — the vector reading: the [[vector-dot-product|dot product]] carries a $\cos\theta$ that never exceeds $1$
-- $a_i = \sqrt{w_i}\cdot\dfrac{a_i}{\sqrt{w_i}}$ — the weighting trick: splitting each term this way before applying the inequality gives a weighted version for free
+- $a_i = \sqrt{w_i}\cdot\frac{a_i}{\sqrt{w_i}}$ — the weighting trick: splitting each term this way before applying the inequality gives a weighted version for free
 
 ## Conditions
 The numbers are real. Titu's lemma needs every $y_i > 0$. Equality holds exactly when the two sequences are proportional (for Titu: when $\frac{x_i}{y_i}$ is the same for every $i$).
@@ -1204,9 +1204,9 @@ Common in estimation and bounding problems on the AMC and AIME, and a standard l
 
 "log-rules": String.raw`
 ## Key forms
-- $\log_b(xy) = \log_b x + \log_b y$ and $\log_b\dfrac xy = \log_b x - \log_b y$ — products become sums, quotients become differences
+- $\log_b(xy) = \log_b x + \log_b y$ and $\log_b\frac xy = \log_b x - \log_b y$ — products become sums, quotients become differences
 - $\log_b x^n = n\log_b x$ — a power on the argument comes out front
-- $\log_{b^m} x^n = \dfrac nm\log_b x$ — a power on the base divides
+- $\log_{b^m} x^n = \frac nm\log_b x$ — a power on the base divides
 - $b^{\log_b x} = x$ and $\log_b b^p = p$ — taking a power and taking a log undo each other
 
 ## Conditions
@@ -1239,10 +1239,10 @@ Seldom alone: its inseparable partner is change of base, because the rules apply
 
 "change-of-base": String.raw`
 ## Key forms
-- $\log_b a = \dfrac{\log_c a}{\log_c b}$ — any logarithm is a ratio of logarithms in a base of your choice
-- $\log_a b = \dfrac{1}{\log_b a}$ — inverting the base inverts the logarithm, which flips an awkward base
+- $\log_b a = \frac{\log_c a}{\log_c b}$ — any logarithm is a ratio of logarithms in a base of your choice
+- $\log_a b = \frac{1}{\log_b a}$ — inverting the base inverts the logarithm, which flips an awkward base
 - $\log_a b \cdot \log_b c = \log_a c$ — the two-term chain, the case that actually turns up; the longer chains are the same idea extended
-- $\log_{a^m}\!\left(b^n\right) = \dfrac nm \log_a b$ — powers in the base and the argument come out as a ratio
+- $\log_{a^m}\!\left(b^n\right) = \frac nm \log_a b$ — powers in the base and the argument come out as a ratio
 - $a^{\log_b c} = c^{\log_b a}$ — the base and the argument of an exponent of a logarithm can be exchanged
 - $\log_a b + \log_b a \ge 2$ for $a, b > 1$ — immediate from $t + \frac1t \ge 2$, a standard way these appear inside an inequality
 
@@ -1296,9 +1296,9 @@ Occasional but decisive on the AMC 12 and AIME: these problems are engineered so
 
 "exponent-laws": String.raw`
 ## Key forms
-- $a^ma^n = a^{m+n}$ and $\dfrac{a^m}{a^n} = a^{m-n}$ — equal bases add or subtract exponents
+- $a^ma^n = a^{m+n}$ and $\frac{a^m}{a^n} = a^{m-n}$ — equal bases add or subtract exponents
 - $(a^m)^n = a^{mn}$ and $(ab)^n = a^nb^n$ — a power of a power multiplies exponents, and a power of a product distributes
-- $a^0 = 1$, $a^{-n} = \dfrac{1}{a^n}$, and $a^{1/n} = \sqrt[n]{a}$ — the meanings of zero, negative, and fractional exponents
+- $a^0 = 1$, $a^{-n} = \frac{1}{a^n}$, and $a^{1/n} = \sqrt[n]{a}$ — the meanings of zero, negative, and fractional exponents
 - $a^{b^c} = a^{(b^c)}$ — a tower is read from the top down, not as $(a^b)^c$
 
 ## Conditions
@@ -1325,10 +1325,10 @@ An AMC staple at every level, usually the whole solution of an early problem; so
 "complex-basics": String.raw`
 ## Key forms
 - $z = a + bi$, $\bar z = a - bi$, $|z| = \sqrt{a^2 + b^2}$ — a complex number, its conjugate, and its modulus (its distance from $0$)
-- $z\bar z = |z|^2 = a^2 + b^2$ and $\dfrac1z = \dfrac{\bar z}{|z|^2}$ — the conjugate makes a denominator real
+- $z\bar z = |z|^2 = a^2 + b^2$ and $\frac1z = \frac{\bar z}{|z|^2}$ — the conjugate makes a denominator real
 - $i^2 = -1$ and $i, -1, -i, 1$ repeating — the powers of $i$ have period $4$
 - $|zw| = |z||w|$ and $\overline{zw} = \bar z\,\bar w$ — moduli multiply, conjugation respects products
-- $|z| = 1 \implies \bar z = \dfrac1z$ — on the unit circle the conjugate is the reciprocal
+- $|z| = 1 \implies \bar z = \frac1z$ — on the unit circle the conjugate is the reciprocal
 - $z + \bar z = 2\operatorname{Re}(z)$ and $z - \bar z = 2i\operatorname{Im}(z)$; $z$ is real exactly when $z = \bar z$
 
 ## Conditions
@@ -1364,7 +1364,7 @@ Often alone; its usual partner is [[roots-of-unity|roots of unity]], where the u
 - $e^{i\theta} = \cos\theta + i\sin\theta$ — Euler's Formula, with $e^{i\pi} + 1 = 0$ as the special case $\theta = \pi$
 - $z = re^{i\theta}$ — the polar form of a complex number with modulus $r$ and angle $\theta$
 - $e^{i\alpha}e^{i\beta} = e^{i(\alpha + \beta)}$ — multiplication multiplies moduli and adds angles
-- $\cos\theta = \dfrac{e^{i\theta} + e^{-i\theta}}{2}$ and $\sin\theta = \dfrac{e^{i\theta} - e^{-i\theta}}{2i}$ — the exponential forms of cosine and sine
+- $\cos\theta = \frac{e^{i\theta} + e^{-i\theta}}{2}$ and $\sin\theta = \frac{e^{i\theta} - e^{-i\theta}}{2i}$ — the exponential forms of cosine and sine
 - $p + e^{i\theta}(z - p)$ — the rotation of $z$ about $p$ by $\theta$
 
 ## Conditions
@@ -1393,7 +1393,7 @@ The bridge between trigonometry and algebra on the AIME: products of cosines, su
 ## Key forms
 - $(\cos\theta + i\sin\theta)^n = \cos n\theta + i\sin n\theta$ — raising a number of length $1$ to the $n$th power multiplies its angle by $n$
 - $\big(r(\cos\theta + i\sin\theta)\big)^n = r^n(\cos n\theta + i\sin n\theta)$ — the general power, with the length raised to the $n$th power as well
-- $z^{1/n}$ has the $n$ values $r^{1/n}\left(\cos\dfrac{\theta + 2\pi k}{n} + i\sin\dfrac{\theta + 2\pi k}{n}\right)$ for $k = 0, 1, \ldots, n - 1$ — the $n$th roots of $z = r(\cos\theta + i\sin\theta)$
+- $z^{1/n}$ has the $n$ values $r^{1/n}\left(\cos\frac{\theta + 2\pi k}{n} + i\sin\frac{\theta + 2\pi k}{n}\right)$ for $k = 0, 1, \ldots, n - 1$ — the $n$th roots of $z = r(\cos\theta + i\sin\theta)$
 - $\cos 3\theta = 4\cos^3\theta - 3\cos\theta$ and $\sin 3\theta = 3\sin\theta - 4\sin^3\theta$ — the multiple-angle formulas that come from expanding
 
 ## Conditions
@@ -1422,7 +1422,7 @@ Almost never the whole problem, and most often paired with roots of unity, since
 
 "roots-of-unity": String.raw`
 ## Key forms
-- $\omega^k = \cos\dfrac{2\pi k}{n} + i\sin\dfrac{2\pi k}{n}$ for $k = 0, 1, \ldots, n - 1$ — the $n$ solutions of $z^n = 1$, the vertices of a regular $n$-gon on the unit circle with one vertex at $1$
+- $\omega^k = \cos\frac{2\pi k}{n} + i\sin\frac{2\pi k}{n}$ for $k = 0, 1, \ldots, n - 1$ — the $n$ solutions of $z^n = 1$, the vertices of a regular $n$-gon on the unit circle with one vertex at $1$
 - $x^n - 1 = (x - 1)(x - \omega)\cdots(x - \omega^{n-1})$, so $1 + x + \cdots + x^{n-1} = (x - \omega)(x - \omega^2)\cdots(x - \omega^{n-1})$
 - the sum of the roots is $0$ for $n > 1$, and their product is $(-1)^{n+1}$
 - $\alt{\sum_{k=0}^{n-1}\omega^{jk} = \begin{cases} n & n \mid j \\ 0 & n \nmid j\end{cases}}{1 + \omega^j + \omega^{2j} + \cdots + \omega^{(n-1)j} = \begin{cases} n & n \mid j \\ 0 & n \nmid j\end{cases}}$ — summing a power over all the roots keeps only the exponents that are multiples of $n$
@@ -1492,7 +1492,7 @@ Rare but decisive: one AIME or AMC 12 problem in a while counts subsets or binom
 "roots-unity-distance-product": String.raw`
 ## Key forms
 - $\alt{\prod_{k=1}^{n-1}\left\lvert 1 - \omega^k\right\rvert = n}{\lvert 1 - \omega\rvert\,\lvert 1 - \omega^2\rvert\cdots\lvert 1 - \omega^{n-1}\rvert = n}$ with $\omega = e^{2\pi i/n}$ — the product of the distances from one $n$th root of unity to all the others
-- $\lvert 1 - \omega^k\rvert = 2\sin\dfrac{k\pi}{n}$ — each distance is a chord of the unit circle
+- $\lvert 1 - \omega^k\rvert = 2\sin\frac{k\pi}{n}$ — each distance is a chord of the unit circle
 - $nR^{n-1}$ — the product of the distances from one vertex of a regular $n$-gon inscribed in a circle of radius $R$ to the other vertices
 
 ## Conditions
@@ -1552,7 +1552,7 @@ The sum-and-product squaring trick is a permanent AMC favorite, and the identiti
 
 "common-angle-values": String.raw`
 ## Key forms
-- $\sin$ at $0^\circ$, $30^\circ$, $45^\circ$, $60^\circ$, $90^\circ$ is $\dfrac{\sqrt0}{2}, \dfrac{\sqrt1}{2}, \dfrac{\sqrt2}{2}, \dfrac{\sqrt3}{2}, \dfrac{\sqrt4}{2}$, and $\cos$ is the same list backwards, since $\cos\theta = \sin(90^\circ - \theta)$
+- $\sin$ at $0^\circ$, $30^\circ$, $45^\circ$, $60^\circ$, $90^\circ$ is $\frac{\sqrt0}{2}, \frac{\sqrt1}{2}, \frac{\sqrt2}{2}, \frac{\sqrt3}{2}, \frac{\sqrt4}{2}$, and $\cos$ is the same list backwards, since $\cos\theta = \sin(90^\circ - \theta)$
 - $\tan$ is the quotient: $0$, $\frac{\sqrt3}{3}$, $1$, $\sqrt3$, and undefined at $90^\circ$
 - the reference angle of $\theta$ is the acute angle it makes with the $x$-axis, and the values at $\theta$, $180^\circ - \theta$, $180^\circ + \theta$, and $360^\circ - \theta$ differ only in sign
 - all three functions are positive in the first quadrant, sine in the second, tangent in the third, and cosine in the fourth
@@ -1618,7 +1618,7 @@ Routine simplification on the AMC and AIME, and the key to symmetric trigonometr
 ## Key forms
 - $\sin(a \pm b) = \sin a\cos b \pm \cos a\sin b$ — the sine of a sum or difference
 - $\cos(a \pm b) = \cos a\cos b \mp \sin a\sin b$ — the cosine, with the sign flipped
-- $\tan(a \pm b) = \dfrac{\tan a \pm \tan b}{1 \mp \tan a\tan b}$ and $\cot(a \pm b) = \dfrac{\cot a\cot b \mp 1}{\cot b \pm \cot a}$
+- $\tan(a \pm b) = \frac{\tan a \pm \tan b}{1 \mp \tan a\tan b}$ and $\cot(a \pm b) = \frac{\cot a\cot b \mp 1}{\cot b \pm \cot a}$
 
 ## Conditions
 The formulas hold for all real angles $a$, $b$. The tangent and cotangent forms need the denominators and the tangents to exist.
@@ -1649,7 +1649,7 @@ An AIME and AMC 12 tool. Its usual partners are [[trig-substitution|trigonometri
 
 "harmonic-addition": String.raw`
 ## Key forms
-- $a\sin\theta + b\cos\theta = R\sin(\theta + \varphi)$ with $R = \sqrt{a^2 + b^2}$, $\cos\varphi = \dfrac aR$, and $\sin\varphi = \dfrac bR$ — a linear combination of sine and cosine is one shifted sine wave
+- $a\sin\theta + b\cos\theta = R\sin(\theta + \varphi)$ with $R = \sqrt{a^2 + b^2}$, $\cos\varphi = \frac aR$, and $\sin\varphi = \frac bR$ — a linear combination of sine and cosine is one shifted sine wave
 - $a\sin\theta + b\cos\theta = R\cos(\theta - \varphi')$ — the cosine form, when the phase is more natural measured from the cosine
 - the expression ranges over $[-R, R]$, so its maximum is $\sqrt{a^2 + b^2}$ and its minimum the negative
 - $a\sin\theta + b\cos\theta = c$ has a solution exactly when $\lvert c \rvert \le \sqrt{a^2 + b^2}$
@@ -1680,8 +1680,8 @@ A high-frequency AMC 12 and AIME shape whenever a trigonometric expression must 
 ## Key forms
 - $\sin 2\theta = 2\sin\theta\cos\theta$
 - $\cos 2\theta = \cos^2\theta - \sin^2\theta = 2\cos^2\theta - 1 = 1 - 2\sin^2\theta$ — three forms, so either function can be kept
-- $\tan 2\theta = \dfrac{2\tan\theta}{1 - \tan^2\theta}$
-- with $t = \tan\theta$: $\sin 2\theta = \dfrac{2t}{1 + t^2}$ and $\cos 2\theta = \dfrac{1 - t^2}{1 + t^2}$
+- $\tan 2\theta = \frac{2\tan\theta}{1 - \tan^2\theta}$
+- with $t = \tan\theta$: $\sin 2\theta = \frac{2t}{1 + t^2}$ and $\cos 2\theta = \frac{1 - t^2}{1 + t^2}$
 
 ## Conditions
 All angles for sine and cosine; the tangent form needs $\tan\theta$ defined and $\tan^2\theta \ne 1$.
@@ -1716,8 +1716,8 @@ Mostly an AIME tool. It converts an angle the figure gives into the doubled or h
 
 "half-angle": String.raw`
 ## Key forms
-- $\sin^2\dfrac\theta2 = \dfrac{1 - \cos\theta}{2}$ and $\cos^2\dfrac\theta2 = \dfrac{1 + \cos\theta}{2}$ — the squares of the half angle
-- $\tan\dfrac\theta2 = \dfrac{\sin\theta}{1 + \cos\theta} = \dfrac{1 - \cos\theta}{\sin\theta}$ — the tangent, with no square roots
+- $\sin^2\frac\theta2 = \frac{1 - \cos\theta}{2}$ and $\cos^2\frac\theta2 = \frac{1 + \cos\theta}{2}$ — the squares of the half angle
+- $\tan\frac\theta2 = \frac{\sin\theta}{1 + \cos\theta} = \frac{1 - \cos\theta}{\sin\theta}$ — the tangent, with no square roots
 
 ## Conditions
 Taking the square root of the first two needs a sign, decided by the quadrant of $\frac\theta2$. The tangent forms need $1 + \cos\theta \ne 0$ and $\sin\theta \ne 0$ respectively.
@@ -1747,8 +1747,8 @@ Used with [[tangent-facts|tangent lengths]] through the incircle form, and after
 - $2\sin a\cos b = \sin(a + b) + \sin(a - b)$
 - $2\cos a\cos b = \cos(a + b) + \cos(a - b)$
 - $2\sin a\sin b = \cos(a - b) - \cos(a + b)$
-- $\sin a \pm \sin b = 2\sin\dfrac{a \pm b}{2}\cos\dfrac{a \mp b}{2}$
-- $\cos a + \cos b = 2\cos\dfrac{a + b}{2}\cos\dfrac{a - b}{2}$ and $\cos a - \cos b = -2\sin\dfrac{a + b}{2}\sin\dfrac{a - b}{2}$
+- $\sin a \pm \sin b = 2\sin\frac{a \pm b}{2}\cos\frac{a \mp b}{2}$
+- $\cos a + \cos b = 2\cos\frac{a + b}{2}\cos\frac{a - b}{2}$ and $\cos a - \cos b = -2\sin\frac{a + b}{2}\sin\frac{a - b}{2}$
 
 ## Conditions
 The identities hold for all angles, in degrees or radians. The product forms put a product on the left and a sum on the right, and the sum forms are the same identities read the other way.
@@ -1776,10 +1776,10 @@ Mostly AIME and rarely the whole solution: it feeds a telescoping sum such as $\
 
 "special-trig-values": String.raw`
 ## Key forms
-- $\sin 18^\circ = \dfrac{\sqrt5 - 1}{4}$ and $\cos 36^\circ = \dfrac{1 + \sqrt5}{4}$ — the pentagon family, with $\cos 72^\circ = \dfrac{\sqrt5 - 1}{4}$
-- $\cos 36^\circ = \dfrac\varphi2$ and $\sin 18^\circ = \dfrac{\varphi - 1}{2}$ — the same values in terms of the golden ratio $\varphi$
-- $\cos 36^\circ - \cos 72^\circ = \dfrac12$ and $\cos 36^\circ\cos 72^\circ = \dfrac14$ — two products of the pentagon values
-- $\sin 15^\circ = \dfrac{\sqrt6 - \sqrt2}{4}$, $\tan 15^\circ = 2 - \sqrt3$, and $\tan 75^\circ = 2 + \sqrt3$ — the $15^\circ$ family, detailed on [[15-75-90-triangle|its own card]]
+- $\sin 18^\circ = \frac{\sqrt5 - 1}{4}$ and $\cos 36^\circ = \frac{1 + \sqrt5}{4}$ — the pentagon family, with $\cos 72^\circ = \frac{\sqrt5 - 1}{4}$
+- $\cos 36^\circ = \frac\varphi2$ and $\sin 18^\circ = \frac{\varphi - 1}{2}$ — the same values in terms of the golden ratio $\varphi$
+- $\cos 36^\circ - \cos 72^\circ = \frac12$ and $\cos 36^\circ\cos 72^\circ = \frac14$ — two products of the pentagon values
+- $\sin 15^\circ = \frac{\sqrt6 - \sqrt2}{4}$, $\tan 15^\circ = 2 - \sqrt3$, and $\tan 75^\circ = 2 + \sqrt3$ — the $15^\circ$ family, detailed on [[15-75-90-triangle|its own card]]
 
 ## Conditions
 The values are exact, with $\sin 15^\circ = \sin(45^\circ - 30^\circ)$ and the $18^\circ$ family following from the regular pentagon.
@@ -1809,7 +1809,7 @@ Pentagon problems and $15^\circ$ configurations reduce to these. The AIME expect
 ## Key forms
 - $\sin 3\theta = 3\sin\theta - 4\sin^3\theta$
 - $\cos 3\theta = 4\cos^3\theta - 3\cos\theta$
-- $\tan 3\theta = \dfrac{3\tan\theta - \tan^3\theta}{1 - 3\tan^2\theta}$
+- $\tan 3\theta = \frac{3\tan\theta - \tan^3\theta}{1 - 3\tan^2\theta}$
 
 ## Conditions
 The identities hold for all angles; the tangent form needs $\cos 3\theta \ne 0$ and $\tan\theta$ defined. In the cubic $4x^3 - 3x = c$ the trigonometric solution needs $\lvert c \rvert \le 1$.
@@ -1837,8 +1837,8 @@ Cubic-to-trigonometric conversion appears in hard AMC 12 and AIME algebra, after
 
 "trig-telescoping-product": String.raw`
 ## Key forms
-- $\alt{\prod_{k=0}^{n-1}\cos(2^k\theta)}{\cos\theta\cos2\theta\cos4\theta\cdots\cos2^{n-1}\theta} = \dfrac{\sin(2^n\theta)}{2^n\sin\theta}$
-- $\cos x = \dfrac{\sin 2x}{2\sin x}$ — the one-step relation each factor uses
+- $\alt{\prod_{k=0}^{n-1}\cos(2^k\theta)}{\cos\theta\cos2\theta\cos4\theta\cdots\cos2^{n-1}\theta} = \frac{\sin(2^n\theta)}{2^n\sin\theta}$
+- $\cos x = \frac{\sin 2x}{2\sin x}$ — the one-step relation each factor uses
 
 ## Conditions
 $\sin\theta \ne 0$. The angles double each step, or can be reordered or complemented so that they do.
@@ -1860,9 +1860,9 @@ A named AIME and AMC 12 pattern, which also handles products of cosines at angle
 
 "arctan-telescoping": String.raw`
 ## Key forms
-- $\arctan a - \arctan b = \arctan\dfrac{a - b}{1 + ab}$ — the subtraction formula, valid exactly when $ab > -1$; for $ab < -1$ the true difference differs from the right side by $\pi$ (for example $a = 2$, $b = -0.9$ gives $1.840$ on the left and $-1.302$ on the right)
-- $\arctan\dfrac{1}{n^2 + n + 1} = \arctan(n + 1) - \arctan n$ — the denominators $1 + n(n + 1)$
-- $\arctan\dfrac{1}{2n^2} = \arctan\dfrac{1}{2n - 1} - \arctan\dfrac{1}{2n + 1}$ — another standard family
+- $\arctan a - \arctan b = \arctan\frac{a - b}{1 + ab}$ — the subtraction formula, valid exactly when $ab > -1$; for $ab < -1$ the true difference differs from the right side by $\pi$ (for example $a = 2$, $b = -0.9$ gives $1.840$ on the left and $-1.302$ on the right)
+- $\arctan\frac{1}{n^2 + n + 1} = \arctan(n + 1) - \arctan n$ — the denominators $1 + n(n + 1)$
+- $\arctan\frac{1}{2n^2} = \arctan\frac{1}{2n - 1} - \arctan\frac{1}{2n + 1}$ — another standard family
 - $\arctan 1 + \arctan 2 + \arctan 3 = \pi$ — a classic, proved by two applications of the addition formula
 
 ## Conditions
@@ -1892,9 +1892,9 @@ AIME arctangent sums are built for this; the family with a quadratic denominator
 
 "sin-cos-ap-sum": String.raw`
 ## Key forms
-- $\alt{\sum_{k=0}^{n-1}\sin(a + kd)}{\sin a + \sin(a + d) + \cdots + \sin(a + (n-1)d)} = \dfrac{\sin\frac{nd}{2}}{\sin\frac d2}\sin\left(a + \dfrac{(n-1)d}{2}\right)$ — the sum of sines in arithmetic progression
-- the same formula with cosine on the right, $\dfrac{\sin\frac{nd}{2}}{\sin\frac d2}\cos\left(a + \dfrac{(n-1)d}{2}\right)$, for cosine sums
-- $\alt{\sum_{k=1}^{n-1}\sin\dfrac{k\pi}{n}}{\sin\frac\pi n + \sin\frac{2\pi}{n} + \cdots + \sin\frac{(n-1)\pi}{n}} = \cot\dfrac{\pi}{2n}$ — a special case worth remembering
+- $\alt{\sum_{k=0}^{n-1}\sin(a + kd)}{\sin a + \sin(a + d) + \cdots + \sin(a + (n-1)d)} = \frac{\sin\frac{nd}{2}}{\sin\frac d2}\sin\left(a + \frac{(n-1)d}{2}\right)$ — the sum of sines in arithmetic progression
+- the same formula with cosine on the right, $\frac{\sin\frac{nd}{2}}{\sin\frac d2}\cos\left(a + \frac{(n-1)d}{2}\right)$, for cosine sums
+- $\alt{\sum_{k=1}^{n-1}\sin\frac{k\pi}{n}}{\sin\frac\pi n + \sin\frac{2\pi}{n} + \cdots + \sin\frac{(n-1)\pi}{n}} = \cot\frac{\pi}{2n}$ — a special case worth remembering
 - sums of cosines of equally spaced angles around a full circle vanish
 
 ## Conditions
@@ -1926,8 +1926,8 @@ AIME sums of sines at equally spaced degrees are direct applications. The vanish
 - $x = \lfloor x \rfloor + \{x\}$ with $0 \le \{x\} < 1$ — the floor is the integer part, the fractional part is what is left
 - $\lfloor x + n \rfloor = \lfloor x \rfloor + n$ for an integer $n$ — integers pass through a floor unchanged
 - $\lfloor x \rfloor + \lfloor -x \rfloor = -1$ unless $x$ is an integer, when it is $0$
-- $\left\lfloor \dfrac nd \right\rfloor$ — the number of multiples of $d$ from $1$ to $n$
-- $\left\lfloor \dfrac{n}{ab} \right\rfloor = \left\lfloor \dfrac{\lfloor n/a \rfloor}{b} \right\rfloor$ — nested division collapses
+- $\left\lfloor \frac nd \right\rfloor$ — the number of multiples of $d$ from $1$ to $n$
+- $\left\lfloor \frac{n}{ab} \right\rfloor = \left\lfloor \frac{\lfloor n/a \rfloor}{b} \right\rfloor$ — nested division collapses
 - $\lfloor b \rfloor - \lceil a \rceil + 1$ — the number of integers in $[a, b]$
 
 ## Conditions
@@ -1961,7 +1961,7 @@ Floor equations and floor-counting problems permeate the AMC and AIME, and the c
 
 "hermite-identity": String.raw`
 ## Key forms
-- $\lfloor nx\rfloor = \lfloor x\rfloor + \left\lfloor x + \dfrac1n\right\rfloor + \cdots + \left\lfloor x + \dfrac{n-1}{n}\right\rfloor$ — Hermite's Identity
+- $\lfloor nx\rfloor = \lfloor x\rfloor + \left\lfloor x + \frac1n\right\rfloor + \cdots + \left\lfloor x + \frac{n-1}{n}\right\rfloor$ — Hermite's Identity
 - $\lfloor x\rfloor + \lfloor -x\rfloor$ is $0$ or $-1$ — a companion for symmetric summations
 
 ## Conditions
@@ -2359,7 +2359,7 @@ Common on the AMC and AIME: a term numbered in the thousands, the last digits of
 "triangle-angle-identities": String.raw`
 ## Key forms
 - $\tan A + \tan B + \tan C = \tan A\tan B\tan C$ — for a triangle with no right angle
-- $\cos A + \cos B + \cos C = 1 + \dfrac rR$ and $\sin A + \sin B + \sin C = \dfrac sR$ — the sums, with inradius $r$, circumradius $R$, and semiperimeter $s$
+- $\cos A + \cos B + \cos C = 1 + \frac rR$ and $\sin A + \sin B + \sin C = \frac sR$ — the sums, with inradius $r$, circumradius $R$, and semiperimeter $s$
 - $\sin 2A + \sin 2B + \sin 2C = 4\sin A\sin B\sin C$
 - $\cot A\cot B + \cot B\cot C + \cot C\cot A = 1$
 
@@ -2418,8 +2418,8 @@ An AIME favorite in its harder forms, nested bars or two sawtooth curves, and a 
 
 "work-rates": String.raw`
 ## Key forms
-- $\alt{\dfrac1{t_{\text{together}}} = \sum_i \dfrac1{t_i}}{\dfrac1{t_{\text{together}}} = \dfrac1{t_1} + \dfrac1{t_2} + \cdots}$ — rates add, and the time together is the reciprocal of the total rate
-- $\dfrac{ab}{a + b}$ — the time for two workers who take $a$ and $b$ alone
+- $\alt{\frac1{t_{\text{together}}} = \sum_i \frac1{t_i}}{\frac1{t_{\text{together}}} = \frac1{t_1} + \frac1{t_2} + \cdots}$ — rates add, and the time together is the reciprocal of the total rate
+- $\frac{ab}{a + b}$ — the time for two workers who take $a$ and $b$ alone
 - a drain or leak is a negative rate, so a filling pipe and a drain together fill at $\frac1a - \frac1b$ per unit of time
 - (rate) $\times$ (time) $=$ fraction of the job, and the fractions done in each stage add up to $1$
 
@@ -2448,10 +2448,10 @@ Mostly AMC 10 and 12, and usually the whole solution: once every worker is a rat
 
 "average-speed": String.raw`
 ## Key forms
-- $v_{\text{avg}} = \dfrac{\text{total distance}}{\text{total time}}$ — the one definition that cannot go wrong
-- $\dfrac{2v_1v_2}{v_1 + v_2}$ — the average over two equal distances at speeds $v_1$ and $v_2$, the harmonic mean
-- $\alt{\dfrac{n}{\sum_i \frac1{v_i}}}{\dfrac{n}{\frac1{v_1} + \frac1{v_2} + \cdots + \frac1{v_n}}}$ — the average over $n$ equal distances
-- $\dfrac{v_1 + v_2}{2}$ — the average over two equal times, the ordinary mean
+- $v_{\text{avg}} = \frac{\text{total distance}}{\text{total time}}$ — the one definition that cannot go wrong
+- $\frac{2v_1v_2}{v_1 + v_2}$ — the average over two equal distances at speeds $v_1$ and $v_2$, the harmonic mean
+- $\alt{\frac{n}{\sum_i \frac1{v_i}}}{\frac{n}{\frac1{v_1} + \frac1{v_2} + \cdots + \frac1{v_n}}}$ — the average over $n$ equal distances
+- $\frac{v_1 + v_2}{2}$ — the average over two equal times, the ordinary mean
 
 ## Conditions
 The speed on each leg is constant. The harmonic-mean shortcut needs equal distances and the arithmetic mean needs equal times; any other split needs total over total.
@@ -2475,9 +2475,9 @@ Almost entirely an AMC problem, and often the whole solution. On the AMC it is a
 "relative-motion": String.raw`
 ## Key forms
 - closing speed $= v_1 + v_2$ for movers approaching head-on, and $|v_1 - v_2|$ when one chases the other
-- time to meet $= \dfrac{\text{gap}}{\text{closing speed}}$
+- time to meet $= \frac{\text{gap}}{\text{closing speed}}$
 - in a current $c$: a boat of still-water speed $v$ moves at $v - c$ upstream and $v + c$ downstream
-- circular track of length $L$: runners going the same way meet every $\dfrac{L}{|v_1 - v_2|}$, runners going opposite ways every $\dfrac{L}{v_1 + v_2}$
+- circular track of length $L$: runners going the same way meet every $\frac{L}{|v_1 - v_2|}$, runners going opposite ways every $\frac{L}{v_1 + v_2}$
 
 ## Conditions
 Constant speeds along a line or a closed track. A current, wind, or moving walkway adds the same drift to everything in it.
@@ -2510,8 +2510,8 @@ Once the right frame is chosen there is usually nothing left to do, so it is ver
 
 "weighted-average": String.raw`
 ## Key forms
-- $\bar x = \dfrac{w_1x_1 + w_2x_2}{w_1 + w_2}$ — the weighted average of $x_1$ and $x_2$ with weights $w_1$ and $w_2$
-- $\dfrac{w_1}{w_2} = \dfrac{x_2 - \bar x}{\bar x - x_1}$ — the weights are inversely proportional to the distances from the average (the seesaw rule)
+- $\bar x = \frac{w_1x_1 + w_2x_2}{w_1 + w_2}$ — the weighted average of $x_1$ and $x_2$ with weights $w_1$ and $w_2$
+- $\frac{w_1}{w_2} = \frac{x_2 - \bar x}{\bar x - x_1}$ — the weights are inversely proportional to the distances from the average (the seesaw rule)
 - $x_1 \le \bar x \le x_2$ — the average lies between the two values, closer to the heavier one
 
 ## Conditions
@@ -2545,7 +2545,7 @@ Object.assign(window.MATH_DETAILS, {
 
 "sos-identity": String.raw`
 ## Key forms
-- $x^2 + y^2 + z^2 - xy - yz - zx = \dfrac12\left[(x - y)^2 + (y - z)^2 + (z - x)^2\right]$ — the sum-of-squares form
+- $x^2 + y^2 + z^2 - xy - yz - zx = \frac12\left[(x - y)^2 + (y - z)^2 + (z - x)^2\right]$ — the sum-of-squares form
 - $x^2 + y^2 + z^2 \ge xy + yz + zx$ for all reals, with equality exactly when $x = y = z$
 - $(x + y + z)^2 \ge 3(xy + yz + zx)$ — an equivalent statement, since the left side minus the right is the same expression
 - $\alt{\sum_{i \lt j}(x_i - x_j)^2 = n\sum_i x_i^2 - \Big(\sum_i x_i\Big)^2}{(x_1 - x_2)^2 + (x_1 - x_3)^2 + \cdots = n(x_1^2 + \cdots + x_n^2) - (x_1 + \cdots + x_n)^2}$ — the version for $n$ variables
@@ -2656,7 +2656,7 @@ Common on the AIME and in olympiad algebra when a symmetric or cyclic quantity m
 ## Key forms
 - $a^3 + b^3 + c^3 = 3abc$ and $a^2 + b^2 + c^2 = -2(ab + bc + ca)$ — what the cube and square sums become when $a + b + c = 0$
 - $a^3+b^3+c^3 - 3abc = (a+b+c)(a^2+b^2+c^2-ab-bc-ca)$ — the parent factorization; setting the first factor to zero is what makes the whole card work
-- $a^4 + b^4 + c^4 = \dfrac12(a^2 + b^2 + c^2)^2$ and $\dfrac{a^5 + b^5 + c^5}{5} = \dfrac{a^3 + b^3 + c^3}{3} \cdot \dfrac{a^2 + b^2 + c^2}{2}$ — the higher power sums
+- $a^4 + b^4 + c^4 = \frac12(a^2 + b^2 + c^2)^2$ and $\frac{a^5 + b^5 + c^5}{5} = \frac{a^3 + b^3 + c^3}{3} \cdot \frac{a^2 + b^2 + c^2}{2}$ — the higher power sums
 - $p_k = -e_2\,p_{k-2} + e_3\,p_{k-3}$ — with $e_1 = 0$ [[newtons-sums|Newton's Sums]] collapse to this, and every higher power sum follows from it
 - $p_5 = -5e_2e_3$, $p_7 = 7e_2^2e_3$ — the clean consequences, and the source of the power-sum ratios these problems ask for
 
@@ -2716,8 +2716,8 @@ A frequent AMC and AIME setup, and it exposes the tie to $\cos n\theta$ that som
 "factorial-telescoping": String.raw`
 ## Key forms
 - $k \cdot k! = (k + 1)! - k!$, so $\alt{\sum_{k=1}^{n}k \cdot k!}{1\cdot1! + 2\cdot2! + \cdots + n\cdot n!} = (n + 1)! - 1$
-- $\dfrac{k}{(k+1)!} = \dfrac1{k!} - \dfrac1{(k+1)!}$, so $\alt{\sum_{k=1}^{n}\dfrac{k}{(k+1)!}}{\dfrac{1}{2!} + \dfrac{2}{3!} + \cdots + \dfrac{n}{(n+1)!}} = 1 - \dfrac1{(n+1)!}$
-- $\dfrac{k - 1}{k!} = \dfrac{1}{(k-1)!} - \dfrac{1}{k!}$ — the other shape that telescopes
+- $\frac{k}{(k+1)!} = \frac1{k!} - \frac1{(k+1)!}$, so $\alt{\sum_{k=1}^{n}\frac{k}{(k+1)!}}{\frac{1}{2!} + \frac{2}{3!} + \cdots + \frac{n}{(n+1)!}} = 1 - \frac1{(n+1)!}$
+- $\frac{k - 1}{k!} = \frac{1}{(k-1)!} - \frac{1}{k!}$ — the other shape that telescopes
 
 ## Conditions
 The terms must be rewritten as a difference of consecutive factorial expressions; the sum then collapses to its two ends. The index range decides the boundary terms.
@@ -2747,7 +2747,7 @@ Object.assign(window.MATH_DETAILS, {
 
 "jensens-inequality": String.raw`
 ## Key forms
-- $f$ convex $\implies f\!\left(\dfrac{x_1 + \cdots + x_n}{n}\right) \le \dfrac{f(x_1) + \cdots + f(x_n)}{n}$ — the value at the average is at most the average of the values
+- $f$ convex $\implies f\!\left(\frac{x_1 + \cdots + x_n}{n}\right) \le \frac{f(x_1) + \cdots + f(x_n)}{n}$ — the value at the average is at most the average of the values
 - $f$ concave $\implies$ the inequality reverses
 - $\alt{f\Big(\sum\lambda_ix_i\Big) \le \sum\lambda_if(x_i)}{f(\lambda_1x_1 + \cdots + \lambda_nx_n) \le \lambda_1f(x_1) + \cdots + \lambda_nf(x_n)}$ with nonnegative weights $\lambda_i$ that add to $1$ — the weighted version
 - AM-GM is Jensen applied to the concave $\ln x$
@@ -2880,7 +2880,7 @@ The rigorous stamp for "bunching" steps in olympiad solutions: a chain of majori
 
 "maclaurin-inequality": String.raw`
 ## Key forms
-- for nonnegative reals with $p_k = \dfrac{e_k}{\binom nk}$ the averaged elementary symmetric polynomials, $p_1 \ge \sqrt{p_2} \ge \sqrt[3]{p_3} \ge \cdots \ge \sqrt[n]{p_n}$ (Maclaurin)
+- for nonnegative reals with $p_k = \frac{e_k}{\binom nk}$ the averaged elementary symmetric polynomials, $p_1 \ge \sqrt{p_2} \ge \sqrt[3]{p_3} \ge \cdots \ge \sqrt[n]{p_n}$ (Maclaurin)
 - $p_k^2 \ge p_{k-1}p_{k+1}$ (Newton), the log-concavity of the $p_k$
 - the two ends are the AM and the GM, so the chain refines AM–GM; equality throughout exactly when all the $x_i$ are equal
 
@@ -2980,8 +2980,8 @@ A common AMC 10 and AMC 12 topic, usually an area or a count of lattice points, 
 
 "absolute-value-identities": String.raw`
 ## Key forms
-- $\lvert ab\rvert = \lvert a\rvert\lvert b\rvert$, $\left\lvert\dfrac ab\right\rvert = \dfrac{\lvert a\rvert}{\lvert b\rvert}$, and $\lvert a^n\rvert = \lvert a\rvert^n$ — absolute value is multiplicative
-- $\lvert ax + b\rvert = \lvert a\rvert\left\lvert x + \dfrac ba\right\rvert$ — the factoring move, and the one worth drilling
+- $\lvert ab\rvert = \lvert a\rvert\lvert b\rvert$, $\left\lvert\frac ab\right\rvert = \frac{\lvert a\rvert}{\lvert b\rvert}$, and $\lvert a^n\rvert = \lvert a\rvert^n$ — absolute value is multiplicative
+- $\lvert ax + b\rvert = \lvert a\rvert\left\lvert x + \frac ba\right\rvert$ — the factoring move, and the one worth drilling
 - $\lvert a\rvert^2 = a^2$ and $\sqrt{a^2} = \lvert a\rvert$ — the pair that lets bars be squared away and brought back
 - $\lvert -a\rvert = \lvert a\rvert$, $\lvert a - b\rvert = \lvert b - a\rvert$, and $\lvert a + b\rvert$ obeys no identity, only the triangle inequality
 
@@ -3252,10 +3252,10 @@ Olympiad inequalities, especially symmetric ones whose extremum is at a boundary
 
 "generalized-binomial-series": String.raw`
 ## Key forms
-- $\alt{(1 + x)^{\alpha} = \sum_{n \ge 0}\dbinom{\alpha}{n}x^n}{1 + \alpha x + \dbinom\alpha2x^2 + \dbinom\alpha3x^3 + \cdots}$ for $\lvert x\rvert \lt 1$, with $\dbinom{\alpha}{n} = \dfrac{\alpha(\alpha - 1)\cdots(\alpha - n + 1)}{n!}$ — Newton's Binomial Theorem for any real exponent
-- $\alt{\dfrac{1}{(1 - x)^{k}} = \sum_{n \ge 0}\dbinom{n + k - 1}{k - 1}x^n}{1 + kx + \dbinom{k+1}{2}x^2 + \cdots}$ — the case $\alpha = -k$
-- $\alt{\dfrac{1}{1 - x} = \sum x^n}{\dfrac1{1 - x} = 1 + x + x^2 + \cdots}$ and $\alt{\dfrac{1}{(1 - x)^2} = \sum (n + 1)x^n}{\dfrac{1}{(1-x)^2} = 1 + 2x + 3x^2 + \cdots}$ — the two to know cold
-- $\sqrt{1 + x} = 1 + \dfrac x2 - \dfrac{x^2}{8} + \dfrac{x^3}{16} - \cdots$ — the fractional case
+- $\alt{(1 + x)^{\alpha} = \sum_{n \ge 0}\dbinom{\alpha}{n}x^n}{1 + \alpha x + \dbinom\alpha2x^2 + \dbinom\alpha3x^3 + \cdots}$ for $\lvert x\rvert \lt 1$, with $\dbinom{\alpha}{n} = \frac{\alpha(\alpha - 1)\cdots(\alpha - n + 1)}{n!}$ — Newton's Binomial Theorem for any real exponent
+- $\alt{\frac{1}{(1 - x)^{k}} = \sum_{n \ge 0}\dbinom{n + k - 1}{k - 1}x^n}{1 + kx + \dbinom{k+1}{2}x^2 + \cdots}$ — the case $\alpha = -k$
+- $\alt{\frac{1}{1 - x} = \sum x^n}{\frac1{1 - x} = 1 + x + x^2 + \cdots}$ and $\alt{\frac{1}{(1 - x)^2} = \sum (n + 1)x^n}{\frac{1}{(1-x)^2} = 1 + 2x + 3x^2 + \cdots}$ — the two to know cold
+- $\sqrt{1 + x} = 1 + \frac x2 - \frac{x^2}{8} + \frac{x^3}{16} - \cdots$ — the fractional case
 
 ## Conditions
 The numerical series converges for $\lvert x\rvert \lt 1$. For formal coefficient extraction in a generating function, convergence never matters.
@@ -3283,8 +3283,8 @@ The engine behind AIME and olympiad generating-function counts; it is [[stars-an
 
 "cardano-cubic": String.raw`
 ## Key forms
-- $t^3 + pt + q = 0 \implies t = \sqrt[3]{-\dfrac q2 + \sqrt{\dfrac{q^2}{4} + \dfrac{p^3}{27}}} + \sqrt[3]{-\dfrac q2 - \sqrt{\dfrac{q^2}{4} + \dfrac{p^3}{27}}}$ — a root of the depressed cubic
-- $x = t - \dfrac{b}{3a}$ — the substitution that depresses $ax^3 + bx^2 + cx + d = 0$
+- $t^3 + pt + q = 0 \implies t = \sqrt[3]{-\frac q2 + \sqrt{\frac{q^2}{4} + \frac{p^3}{27}}} + \sqrt[3]{-\frac q2 - \sqrt{\frac{q^2}{4} + \frac{p^3}{27}}}$ — a root of the depressed cubic
+- $x = t - \frac{b}{3a}$ — the substitution that depresses $ax^3 + bx^2 + cx + d = 0$
 - $\Delta = -4p^3 - 27q^2$ — the discriminant: $\Delta \gt 0$ three distinct real roots, $\Delta = 0$ a repeated root, $\Delta \lt 0$ one real and two complex
 
 ## Conditions
@@ -3315,7 +3315,7 @@ Object.assign(window.MATH_DETAILS, {
 
 "power-mean-inequality": String.raw`
 ## Key forms
-- $\alt{M_p = \left(\dfrac1n\sum a_i^{\,p}\right)^{1/p}}{M_p = \left(\dfrac{a_1^{\,p} + a_2^{\,p} + \cdots + a_n^{\,p}}{n}\right)^{1/p}}$ is nondecreasing in $p$, so $M_p \le M_q$ whenever $p \lt q$
+- $\alt{M_p = \left(\frac1n\sum a_i^{\,p}\right)^{1/p}}{M_p = \left(\frac{a_1^{\,p} + a_2^{\,p} + \cdots + a_n^{\,p}}{n}\right)^{1/p}}$ is nondecreasing in $p$, so $M_p \le M_q$ whenever $p \lt q$
 - $M_{-1} \le M_0 \le M_1 \le M_2$, that is HM $\le$ GM $\le$ AM $\le$ QM — with $M_0$, the limit as $p \to 0$, equal to the geometric mean
 - equality throughout exactly when all the $a_i$ are equal
 
@@ -3427,9 +3427,9 @@ An olympiad and advanced-AIME tool that turns an intractable sum of products int
 
 "inverse-trig-identities": String.raw`
 ## Key forms
-- $\arcsin x + \arccos x = \dfrac\pi2$ — the complement identity
-- $\arctan x + \arctan\dfrac1x = \dfrac\pi2\operatorname{sgn}(x)$ — $+\frac\pi2$ for $x \gt 0$ and $-\frac\pi2$ for $x \lt 0$
-- $\arctan x + \arctan y = \arctan\dfrac{x + y}{1 - xy}$, with $\pm\pi$ added when $xy \gt 1$ — the addition formula and its correction
+- $\arcsin x + \arccos x = \frac\pi2$ — the complement identity
+- $\arctan x + \arctan\frac1x = \frac\pi2\operatorname{sgn}(x)$ — $+\frac\pi2$ for $x \gt 0$ and $-\frac\pi2$ for $x \lt 0$
+- $\arctan x + \arctan y = \arctan\frac{x + y}{1 - xy}$, with $\pm\pi$ added when $xy \gt 1$ — the addition formula and its correction
 - $\arcsin x \in \left[-\frac\pi2, \frac\pi2\right]$, $\arctan x \in \left(-\frac\pi2, \frac\pi2\right)$, $\arccos x \in [0, \pi]$ — the principal ranges, with both ends of the arctan range excluded
 
 ## Conditions
@@ -3583,9 +3583,9 @@ AIME problems that give $\cos^2$ or $\sin\sin\cos$ relations among a triangle's 
 "chebyshev-polynomials": String.raw`
 ## Key forms
 - $T_n(\cos\theta) = \cos n\theta$ — the polynomial that turns the cosine of a multiple angle into a polynomial in $\cos\theta$
-- $U_n(\cos\theta) = \dfrac{\sin(n + 1)\theta}{\sin\theta}$ — the second kind
+- $U_n(\cos\theta) = \frac{\sin(n + 1)\theta}{\sin\theta}$ — the second kind
 - $T_{n+1} = 2x\,T_n - T_{n-1}$ with $T_0 = 1$ and $T_1 = x$ — the recurrence, the same for $U_n$
-- $\dfrac{1}{2^{n-1}}T_n$ is the monic degree-$n$ polynomial with the least maximum of $\lvert\cdot\rvert$ on $[-1, 1]$, equioscillating between $\pm\dfrac{1}{2^{n-1}}$
+- $\frac{1}{2^{n-1}}T_n$ is the monic degree-$n$ polynomial with the least maximum of $\lvert\cdot\rvert$ on $[-1, 1]$, equioscillating between $\pm\frac{1}{2^{n-1}}$
 
 ## Conditions
 The trigonometric form uses $x = \cos\theta$ with $\lvert x\rvert \le 1$; the polynomial identities hold for all $x$. The roots of $T_n$ are $x_k = \cos\frac{(2k - 1)\pi}{2n}$.
@@ -3668,7 +3668,7 @@ A frequent AMC and occasional AIME tool: one picture replaces a dozen sign cases
 
 "first-order-recurrence": String.raw`
 ## Key forms
-- $L = \dfrac{d}{1 - r}$ for $r \ne 1$ — the fixed point of $a_n = ra_{n-1} + d$, the value the rule leaves unchanged
+- $L = \frac{d}{1 - r}$ for $r \ne 1$ — the fixed point of $a_n = ra_{n-1} + d$, the value the rule leaves unchanged
 - $a_n - L = r^n(a_0 - L)$ — measured from $L$ the sequence is geometric
 - $a_n = r^n(a_0 - L) + L$ — the closed form
 - $a_n = a_0 + nd$ when $r = 1$, where the sequence is arithmetic (no fixed point if $d \ne 0$; every value fixed if $d = 0$)
@@ -3712,10 +3712,10 @@ Object.assign(window.MATH_DETAILS, {
 
 "proportion-properties": String.raw`
 ## Key forms
-- $\dfrac{a_1}{b_1} = \dfrac{a_2}{b_2} = \cdots = \dfrac{a_n}{b_n} = k \implies \dfrac{a_1 + a_2 + \cdots + a_n}{b_1 + b_2 + \cdots + b_n} = k$ — addendo, which also holds with any weights: $\dfrac{w_1a_1 + \cdots + w_na_n}{w_1b_1 + \cdots + w_nb_n} = k$
-- $\dfrac ab = \dfrac cd \implies \dfrac{a + b}{b} = \dfrac{c + d}{d}$ — componendo
-- $\dfrac ab = \dfrac cd \implies \dfrac{a - b}{b} = \dfrac{c - d}{d}$ — dividendo
-- $\dfrac ab = \dfrac cd \implies \dfrac{a + b}{a - b} = \dfrac{c + d}{c - d}$ — both together, which clears a sum-and-difference form in one step
+- $\frac{a_1}{b_1} = \frac{a_2}{b_2} = \cdots = \frac{a_n}{b_n} = k \implies \frac{a_1 + a_2 + \cdots + a_n}{b_1 + b_2 + \cdots + b_n} = k$ — addendo, which also holds with any weights: $\frac{w_1a_1 + \cdots + w_na_n}{w_1b_1 + \cdots + w_nb_n} = k$
+- $\frac ab = \frac cd \implies \frac{a + b}{b} = \frac{c + d}{d}$ — componendo
+- $\frac ab = \frac cd \implies \frac{a - b}{b} = \frac{c - d}{d}$ — dividendo
+- $\frac ab = \frac cd \implies \frac{a + b}{a - b} = \frac{c + d}{c - d}$ — both together, which clears a sum-and-difference form in one step
 
 ## Conditions
 Every denominator is nonzero. Addendo also needs $b_1 + \cdots + b_n \ne 0$, since $\frac21 = \frac{-2}{-1}$ has denominators adding to $0$. The combined form needs $a \ne b$, that is $k \ne 1$, so that $a - b$ and $c - d$ are not zero.
@@ -3803,9 +3803,9 @@ Behind many AIME optimization answers as an unstated step, and an olympiad metho
 
 "evenly-spaced-angle-products": String.raw`
 ## Key forms
-- $\alt{\prod_{k=0}^{n-1}\sin\!\Big(\theta + \dfrac{k\pi}{n}\Big) = \dfrac{\sin n\theta}{2^{n-1}}}{\sin\theta\sin\!\Big(\theta + \dfrac\pi n\Big)\cdots\sin\!\Big(\theta + \dfrac{(n-1)\pi}{n}\Big) = \dfrac{\sin n\theta}{2^{n-1}}}$ — equally spaced sines collapse to one sine
-- $\alt{\prod_{k=1}^{n-1}\sin\dfrac{k\pi}{n} = \dfrac{n}{2^{n-1}}}{\sin\dfrac\pi n\sin\dfrac{2\pi}n\cdots\sin\dfrac{(n-1)\pi}{n} = \dfrac{n}{2^{n-1}}}$ — the product hiding inside the roots of unity
-- $\sin\theta\sin(60^\circ - \theta)\sin(60^\circ + \theta) = \dfrac14\sin3\theta$ — the $n = 3$ case, with the same shape for cosines and $\tan\theta\tan(60^\circ - \theta)\tan(60^\circ + \theta) = \tan3\theta$
+- $\alt{\prod_{k=0}^{n-1}\sin\!\Big(\theta + \frac{k\pi}{n}\Big) = \frac{\sin n\theta}{2^{n-1}}}{\sin\theta\sin\!\Big(\theta + \frac\pi n\Big)\cdots\sin\!\Big(\theta + \frac{(n-1)\pi}{n}\Big) = \frac{\sin n\theta}{2^{n-1}}}$ — equally spaced sines collapse to one sine
+- $\alt{\prod_{k=1}^{n-1}\sin\frac{k\pi}{n} = \frac{n}{2^{n-1}}}{\sin\frac\pi n\sin\frac{2\pi}n\cdots\sin\frac{(n-1)\pi}{n} = \frac{n}{2^{n-1}}}$ — the product hiding inside the roots of unity
+- $\sin\theta\sin(60^\circ - \theta)\sin(60^\circ + \theta) = \frac14\sin3\theta$ — the $n = 3$ case, with the same shape for cosines and $\tan\theta\tan(60^\circ - \theta)\tan(60^\circ + \theta) = \tan3\theta$
 
 ## Conditions
 The angles are equally spaced by $\frac\pi n$. The constant $\frac{1}{2^{n-1}}$ is what the factorization of $z^n \pm 1$ leaves behind.
@@ -3958,10 +3958,10 @@ An AIME favorite: a product such as $\prod(r^2 + 1)$ over ugly roots, where one 
 
 "even-power-sin-cos-sums": String.raw`
 ## Key forms
-- $\sin^4\theta + \cos^4\theta = 1 - \dfrac12\sin^2 2\theta$
-- $\sin^6\theta + \cos^6\theta = 1 - \dfrac34\sin^2 2\theta$
+- $\sin^4\theta + \cos^4\theta = 1 - \frac12\sin^2 2\theta$
+- $\sin^6\theta + \cos^6\theta = 1 - \frac34\sin^2 2\theta$
 - $\sin^4\theta - \cos^4\theta = -\cos 2\theta$ — a difference, from $(u - v)(u + v)$
-- $\sin^8\theta + \cos^8\theta = 1 - \sin^2 2\theta + \dfrac18\sin^4 2\theta$ — the pattern does not stop at the sixth power, it just stops being a single correction term
+- $\sin^8\theta + \cos^8\theta = 1 - \sin^2 2\theta + \frac18\sin^4 2\theta$ — the pattern does not stop at the sixth power, it just stops being a single correction term
 
 ## Conditions
 The expressions are symmetric in $\sin^2\theta$ and $\cos^2\theta$, with $\sin^2\theta + \cos^2\theta = 1$.
@@ -3987,9 +3987,9 @@ A staple of AMC 12 and early AIME trigonometry, usually disguised: "find the ran
 
 "cosecant-cotangent-square-sums": String.raw`
 ## Key forms
-- $\alt{\sum_{k=1}^{n-1}\csc^2\dfrac{k\pi}{n} = \dfrac{n^2 - 1}{3}}{\csc^2\dfrac\pi n + \csc^2\dfrac{2\pi}{n} + \cdots + \csc^2\dfrac{(n-1)\pi}{n} = \dfrac{n^2 - 1}{3}}$
-- $\alt{\sum_{k=1}^{n-1}\cot^2\dfrac{k\pi}{n} = \dfrac{(n - 1)(n - 2)}{3}}{\cot^2\dfrac\pi n + \cdots + \cot^2\dfrac{(n-1)\pi}{n} = \dfrac{(n-1)(n-2)}{3}}$
-- $\dfrac1{1 - \omega^k} = \dfrac12 + \dfrac i2\cot\dfrac{k\pi}{n}$ — the reusable bridge from roots of unity to cotangents, with $\omega = e^{2\pi i/n}$
+- $\alt{\sum_{k=1}^{n-1}\csc^2\frac{k\pi}{n} = \frac{n^2 - 1}{3}}{\csc^2\frac\pi n + \csc^2\frac{2\pi}{n} + \cdots + \csc^2\frac{(n-1)\pi}{n} = \frac{n^2 - 1}{3}}$
+- $\alt{\sum_{k=1}^{n-1}\cot^2\frac{k\pi}{n} = \frac{(n - 1)(n - 2)}{3}}{\cot^2\frac\pi n + \cdots + \cot^2\frac{(n-1)\pi}{n} = \frac{(n-1)(n-2)}{3}}$
+- $\frac1{1 - \omega^k} = \frac12 + \frac i2\cot\frac{k\pi}{n}$ — the reusable bridge from roots of unity to cotangents, with $\omega = e^{2\pi i/n}$
 
 ## Conditions
 The sums run over the $n - 1$ nontrivial $n$th roots of unity. The two sums differ by exactly $n - 1$ because $\csc^2 = \cot^2 + 1$, so proving either gives the other.
@@ -4204,11 +4204,11 @@ A supporting move in AIME sums and in number theory: swapping a divisor sum into
 
 "triangular-numbers": String.raw`
 ## Key forms
-- $T_n = \dfrac{n(n+1)}{2} = \dbinom{n+1}{2}$ — the $n$th triangular number, the dots in a triangular array with $n$ rows, and the pairs among $n + 1$ objects
+- $T_n = \frac{n(n+1)}{2} = \dbinom{n+1}{2}$ — the $n$th triangular number, the dots in a triangular array with $n$ rows, and the pairs among $n + 1$ objects
 - $T_{n-1} + T_n = n^2$ — two consecutive triangular numbers add to a perfect square
 - $8T_n + 1 = (2n+1)^2$ — so $T$ is triangular exactly when $8T + 1$ is an odd perfect square
 - $T_{n+1} = T_n + (n + 1)$ — each triangular number adds one more row
-- $\alt{\sum_{k=1}^{n} T_k = \dfrac{n(n+1)(n+2)}{6}}{T_1 + T_2 + \cdots + T_n = \dfrac{n(n+1)(n+2)}{6}}$ — the tetrahedral numbers
+- $\alt{\sum_{k=1}^{n} T_k = \frac{n(n+1)(n+2)}{6}}{T_1 + T_2 + \cdots + T_n = \frac{n(n+1)(n+2)}{6}}$ — the tetrahedral numbers
 
 ## Conditions
 $n$ is a positive integer, with $T_0 = 0$. The test $8T + 1$ is a square must be an odd square, and every odd square greater than $1$ arises this way, since $(2n + 1)^2$ is the value at $T_n$.
@@ -4276,7 +4276,7 @@ Determinants are not on the AMC or AIME syllabus, yet several cards in this libr
 "determinant-geometric": String.raw`
 ## Key forms
 - $\begin{vmatrix} u_1 & u_2 \\ v_1 & v_2 \end{vmatrix} = u_1v_2 - u_2v_1$ — the signed area of the parallelogram on $\vec u$ and $\vec v$, positive when $\vec v$ is counterclockwise from $\vec u$
-- $[ABC] = \dfrac12\left\lvert \begin{vmatrix} x_B - x_A & y_B - y_A \\ x_C - x_A & y_C - y_A \end{vmatrix} \right\rvert$ — the triangle on the same two edges; the same number is $\dfrac12 \left\lvert \begin{vmatrix} x_A & y_A & 1 \\ x_B & y_B & 1 \\ x_C & y_C & 1 \end{vmatrix} \right\rvert$
+- $[ABC] = \frac12\left\lvert \begin{vmatrix} x_B - x_A & y_B - y_A \\ x_C - x_A & y_C - y_A \end{vmatrix} \right\rvert$ — the triangle on the same two edges; the same number is $\frac12 \left\lvert \begin{vmatrix} x_A & y_A & 1 \\ x_B & y_B & 1 \\ x_C & y_C & 1 \end{vmatrix} \right\rvert$
 - $A$, $B$, $C$ are collinear exactly when that determinant is $0$, and four points of space are coplanar exactly when the corresponding $3 \times 3$ determinant of edge vectors is $0$
 - the $3 \times 3$ determinant of three vectors is the signed volume of the parallelepiped on them, and the tetrahedron has one sixth of its absolute value
 - a linear map multiplies every area by $\lvert \det \rvert$, and in space every volume
@@ -4336,7 +4336,7 @@ Matrices themselves are essentially never asked for on the AMC or AIME. They app
 
 "cramers-rule": String.raw`
 ## Key forms
-- $A\mathbf x = \mathbf b$ with $\det A \ne 0$ gives $x_i = \dfrac{\det A_i}{\det A}$ — where $A_i$ is $A$ with column $i$ replaced by $\mathbf b$
+- $A\mathbf x = \mathbf b$ with $\det A \ne 0$ gives $x_i = \frac{\det A_i}{\det A}$ — where $A_i$ is $A$ with column $i$ replaced by $\mathbf b$
 - $\det A \ne 0$ gives exactly one solution, while $\det A = 0$ gives none or infinitely many
 
 ## Conditions
@@ -5160,7 +5160,7 @@ A MATHCOUNTS and AMC 8 and 10 staple that returns on the AIME with several legs 
 - $f(-x) = f(x)$ for every $x$ in the domain: $f$ is even, and its graph is symmetric in the $y$-axis
 - $f(-x) = -f(x)$ for every $x$ in the domain: $f$ is odd, its graph is symmetric about the origin, and $f(0) = 0$ whenever $0$ is in the domain
 - Combinations: a sum of two even functions is even and a sum of two odd functions is odd; a product or quotient is even when the two parities match and odd when they differ; a composition is odd when both functions are odd and even in every other case where both have a parity
-- $f(x) = \dfrac{f(x) + f(-x)}{2} + \dfrac{f(x) - f(-x)}{2}$, an even part plus an odd part, and the split is unique
+- $f(x) = \frac{f(x) + f(-x)}{2} + \frac{f(x) - f(-x)}{2}$, an even part plus an odd part, and the split is unique
 - $\displaystyle\int_{-a}^{a} f(x)\,\mathrm{d}x = 0$ for odd $f$ and $2\displaystyle\int_{0}^{a} f(x)\,\mathrm{d}x$ for even $f$
 - Standard parities: $x^n$ is even for even $n$ and odd for odd $n$; $\cos x$ and $\lvert x\rvert$ are even; $\sin x$ and $\tan x$ are odd; $a^x$ and $\log x$ are neither
 
@@ -5196,7 +5196,7 @@ Parity usually appears as a quiet step rather than a headline: the problem suppl
 - The domain of $f^{-1}$ is the range of $f$ and the range of $f^{-1}$ is the domain of $f$; the point $(a, b)$ is on the graph of $f$ exactly when $(b, a)$ is on the graph of $f^{-1}$, so the two graphs are mirror images in $y = x$
 - $(f \circ g)^{-1} = g^{-1} \circ f^{-1}$, the last step undone first
 - If $f$ is strictly increasing then so is $f^{-1}$, and $f(x) = f^{-1}(x)$ holds exactly where $f(x) = x$
-- The inverse of $f(x) = \dfrac{ax + b}{cx + d}$ with $ad - bc \ne 0$ is $f^{-1}(x) = \dfrac{dx - b}{-cx + a}$
+- The inverse of $f(x) = \frac{ax + b}{cx + d}$ with $ad - bc \ne 0$ is $f^{-1}(x) = \frac{dx - b}{-cx + a}$
 
 ## Conditions
 $f$ must be one-to-one on the domain used: no horizontal line meets its graph twice. When it is not, a piece of the domain on which it is one-to-one is chosen first, and the inverse belongs to that piece alone. The statement about $f(x) = f^{-1}(x)$ needs $f$ strictly increasing; a decreasing function can meet its inverse away from the line $y = x$.
@@ -5614,7 +5614,7 @@ Object.assign(window.MATH_DETAILS, {
 "gauss-lucas": String.raw`
 ## Key forms
 - $P'(w) = 0 \implies w \in \operatorname{conv}\{z_1, \ldots, z_n\}$ — the critical points lie in the convex hull of the roots
-- $\dfrac{P'(w)}{P(w)} = \dfrac{1}{w - z_1} + \cdots + \dfrac{1}{w - z_n}$ — the logarithmic derivative behind the proof
+- $\frac{P'(w)}{P(w)} = \frac{1}{w - z_1} + \cdots + \frac{1}{w - z_n}$ — the logarithmic derivative behind the proof
 - for real roots, every root of $P'$ lies between the least and the greatest root — the real-line case, which Rolle's theorem sharpens to one root in each gap
 
 ## Conditions
@@ -6051,7 +6051,7 @@ A standard step on the AMC 10 and 12 and the AIME whenever a polynomial is writt
 Object.assign(window.MATH_DETAILS, {
 "higher-power-sums": String.raw`
 ## Key forms
-- $\alt{\sum_{k=1}^n k^4 = \dfrac{n(n+1)(2n+1)(3n^2+3n-1)}{30}}{1^4 + 2^4 + \cdots + n^4 = \dfrac{n(n+1)(2n+1)(3n^2+3n-1)}{30}}$ and $\alt{\sum_{k=1}^n k^5 = \dfrac{n^2(n+1)^2(2n^2+2n-1)}{12}}{1^5 + 2^5 + \cdots + n^5 = \dfrac{n^2(n+1)^2(2n^2+2n-1)}{12}}$ — the next two after the [[power-sums|sums of squares and cubes]]
+- $\alt{\sum_{k=1}^n k^4 = \frac{n(n+1)(2n+1)(3n^2+3n-1)}{30}}{1^4 + 2^4 + \cdots + n^4 = \frac{n(n+1)(2n+1)(3n^2+3n-1)}{30}}$ and $\alt{\sum_{k=1}^n k^5 = \frac{n^2(n+1)^2(2n^2+2n-1)}{12}}{1^5 + 2^5 + \cdots + n^5 = \frac{n^2(n+1)^2(2n^2+2n-1)}{12}}$ — the next two after the [[power-sums|sums of squares and cubes]]
 - $k^4 = 24\binom k4 + 36\binom k3 + 14\binom k2 + \binom k1$, so $\alt{\sum_{k=1}^n k^4}{1^4 + \cdots + n^4} = 24\binom{n+1}5 + 36\binom{n+1}4 + 14\binom{n+1}3 + \binom{n+1}2$ — the binomial basis with the hockey stick identity
 - $(n+1)^{m+1} - 1 = \alt{\sum_{j=0}^{m} \binom{m+1}{j} S_j(n)}{\binom{m+1}0 S_0(n) + \binom{m+1}1 S_1(n) + \cdots + \binom{m+1}m S_m(n)}$, where $S_j(n) = 1^j + \cdots + n^j$ — the telescoping relation that gives each power sum from the smaller ones
 
@@ -6260,7 +6260,7 @@ Object.assign(window.MATH_DETAILS, {
 - $(a - b)^2 = (a + b)^2 - 4ab$ — the difference from the sum and the product, up to its sign
 - $(a + b)^2 + (a - b)^2 = 2(a^2 + b^2)$ and $(a + b)^2 - (a - b)^2 = 4ab$ — comparing the two squares
 - $a^3 + b^3 = (a + b)^3 - 3ab(a + b)$ — the cubes from the sum and the product
-- $x^2 + \dfrac{1}{x^2} = \left(x + \dfrac1x\right)^2 - 2$ — the case $ab = 1$
+- $x^2 + \frac{1}{x^2} = \left(x + \frac1x\right)^2 - 2$ — the case $ab = 1$
 
 ## Conditions
 Valid for all numbers or expressions. Recovering $a + b$ or $a - b$ from its square leaves the sign open, so it is settled from the problem, for example by $a$ and $b$ being lengths.
@@ -6499,8 +6499,8 @@ A rare move on hard AIME-level and invitational tournament problems that disguis
 Object.assign(window.MATH_DETAILS, {
 "trig-power-reduction": String.raw`
 ## Key forms
-- $\sin^2\theta=\dfrac{1-\cos 2\theta}{2}$ and $\cos^2\theta=\dfrac{1+\cos 2\theta}{2}$ — squared sine and cosine
-- $\tan^2\theta=\dfrac{1-\cos 2\theta}{1+\cos 2\theta}$ — squared tangent
+- $\sin^2\theta=\frac{1-\cos 2\theta}{2}$ and $\cos^2\theta=\frac{1+\cos 2\theta}{2}$ — squared sine and cosine
+- $\tan^2\theta=\frac{1-\cos 2\theta}{1+\cos 2\theta}$ — squared tangent
 
 ## Conditions
 The first two work for every real angle. The tangent form requires $\cos\theta\ne0$.

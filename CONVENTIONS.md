@@ -240,6 +240,7 @@ full proof" button. "Pattern and method anatomy" at the end of this file says wh
   of a row give the same circular arrangement`. It does not lead with a bolded phrase; bold never
   renders, so `- **the division** — ...` reaches the reader as literal asterisks. The ` — ` here is a
   structural separator and does not count against the em-dash budget.
+- **On a card page the gloss reads like the rest of the bullet** (owner, 2026-12-11): the ` — ` becomes a colon and the gloss keeps the bullet's colour and size, never a dimmer or smaller note (`.detail .key-forms .kf-note` in `css/styles.css`). Key form fractions are `\frac`, never `\dfrac`, so a bullet stays the height of the text around it (owner, 2026-12-11: 602 were converted on 201 cards); the formula box and displayed proofs keep their display fractions.
 
 ### Prose rules
 

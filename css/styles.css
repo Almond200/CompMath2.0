@@ -3143,7 +3143,8 @@ html[data-text="large"] .detail .prob-note, html[data-text="large"] .detail .det
 .detail .detail-body .detail-list li, .detail .key-forms .detail-list li {
   margin: 0 0 6px; padding: 0 0 0 2px; background: none; border: none; border-radius: 0;
 }
-.detail .key-forms .kf-note { display: inline; margin: 0; font-size: inherit; color: var(--text-dim); }
+/* A Key form's gloss reads in the bullet's own colour and size (owner, 2026-12-11). */
+.detail .key-forms .kf-note { display: inline; margin: 0; font-size: inherit; color: inherit; }
 .detail .key-forms .kf-note::before { content: ": "; }
 .detail .sec-note, .detail .kf-note { font-size: 13.5px; }
 .detail .sec-note { color: var(--text-faint); }

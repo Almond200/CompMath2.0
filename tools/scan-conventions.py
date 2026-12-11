@@ -305,8 +305,11 @@ for _k, _v in DETAILS.items():
         _t = _line.strip()
         if not _t.startswith("- "):
             continue
-        _d = len(re.findall(r"\d", _t))
-        _l = len(re.findall(r"[A-Za-z]", _t))
+        # Fraction size is typesetting, not content: count \frac as the \dfrac that Key forms used until
+        # 2026-12-11, so the threshold reads every bullet as it did before the switch to \frac.
+        _u = re.sub(r"\\[dt]?frac", r"\\dfrac", _t)
+        _d = len(re.findall(r"\d", _u))
+        _l = len(re.findall(r"[A-Za-z]", _u))
         if _d >= 6 and _d > _l * 0.5:
             kf_examples.append((_k, _t[:90]))
 print("  worked examples inside Key forms: %d  (must stay 0)" % len(kf_examples))

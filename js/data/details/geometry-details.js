@@ -758,7 +758,7 @@ An AIME workhorse: problems give distances from vertices to touch points and exp
 - $\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C} = 2R$
 - a chord of a circle of radius $R$ seen at inscribed angle $\theta$ has length $2R\sin\theta$
 - $a : b : c = \sin A : \sin B : \sin C$
-- $\cos 2A = 1 - \dfrac{a^2}{2R^2}$ — the double angle at a vertex from the opposite side and the circumradius
+- $\cos 2A = 1 - \frac{a^2}{2R^2}$ — the double angle at a vertex from the opposite side and the circumradius
 
 ## Conditions
 Any triangle, with $R$ its circumradius. Given two sides and an angle not between them, $\sin A = \sin(180^\circ - A)$ allows two triangles.
@@ -941,9 +941,9 @@ Constant from AMC 10 through AIME, rarely alone: it supplies a ratio that power 
 "angle-bisector-length": String.raw`
 ## Key forms
 - $d^2 = ab - mn$ — the bisector of angle $C$, where $a$ and $b$ are the sides at $C$ and $m$, $n$ are the segments it cuts the opposite side into
-- $d = \dfrac{2ab\cos(C/2)}{a + b}$ — the same length in terms of the angle
+- $d = \frac{2ab\cos(C/2)}{a + b}$ — the same length in terms of the angle
 - $d'^2 = m'n' - ab$ — the external bisector, where $m'$, $n'$ are the distances from its foot $D'$ to the other two vertices
-- $d' = \dfrac{2ab\sin(C/2)}{|a - b|}$ — the external bisector in terms of the angle
+- $d' = \frac{2ab\sin(C/2)}{|a - b|}$ — the external bisector in terms of the angle
 
 ## Conditions
 The external bisector has a length only when $a \ne b$: if $a = b$ it runs parallel to the opposite side and never meets it.
@@ -1001,7 +1001,7 @@ An AIME tool, rarely alone. Its most frequent partner is power of a point, when 
 
 "cevas-theorem": String.raw`
 ## Key forms
-- $\dfrac{AF}{FB} \cdot \dfrac{BD}{DC} \cdot \dfrac{CE}{EA} = 1$ — for cevians $AD$, $BE$, $CF$ through a common point, ratios taken in order around the triangle
+- $\frac{AF}{FB} \cdot \frac{BD}{DC} \cdot \frac{CE}{EA} = 1$ — for cevians $AD$, $BE$, $CF$ through a common point, ratios taken in order around the triangle
 - conversely, if the product is $1$ for points $D$, $E$, $F$ on the three sides, the cevians are concurrent
 - with directed segments the product is $+1$, which also covers cevians that are parallel
 
@@ -1033,7 +1033,7 @@ AIME problems typically give two of the ratios and ask for the third, or give a 
 
 "menelaus-theorem": String.raw`
 ## Key forms
-- $\dfrac{AF}{FB} \cdot \dfrac{BD}{DC} \cdot \dfrac{CE}{EA} = 1$ — for a line meeting $BC$, $CA$, $AB$ at $D$, $E$, $F$, with unsigned lengths
+- $\frac{AF}{FB} \cdot \frac{BD}{DC} \cdot \frac{CE}{EA} = 1$ — for a line meeting $BC$, $CA$, $AB$ at $D$, $E$, $F$, with unsigned lengths
 - the same product is $-1$ with directed segments
 - conversely, three such points with product $1$ (and an even number on the sides themselves) are collinear
 
@@ -1063,10 +1063,10 @@ The professional's tool for AIME problems where a line cuts across a cevian conf
 
 "apollonius-theorem": String.raw`
 ## Key forms
-- $b^2 + c^2 = 2m_a^2 + \dfrac{a^2}{2}$ — the median $m_a$ to side $a$
-- $m_a = \dfrac12\sqrt{2b^2 + 2c^2 - a^2}$ — the median from the sides
-- $m_a^2 + m_b^2 + m_c^2 = \dfrac34\left(a^2 + b^2 + c^2\right)$ — the three medians together
-- $a^2 = \dfrac49\left(2m_b^2 + 2m_c^2 - m_a^2\right)$ — a side from the three medians
+- $b^2 + c^2 = 2m_a^2 + \frac{a^2}{2}$ — the median $m_a$ to side $a$
+- $m_a = \frac12\sqrt{2b^2 + 2c^2 - a^2}$ — the median from the sides
+- $m_a^2 + m_b^2 + m_c^2 = \frac34\left(a^2 + b^2 + c^2\right)$ — the three medians together
+- $a^2 = \frac49\left(2m_b^2 + 2m_c^2 - m_a^2\right)$ — a side from the three medians
 
 ## Conditions
 $a$, $b$, $c$ are the sides of a triangle and $m_a$ is the median from the vertex opposite $a$, ending at the midpoint of $a$.
@@ -1094,7 +1094,7 @@ Appears at AIME level, mostly as the one-line step that finishes a setup of two 
 
 "median-triangle-area": String.raw`
 ## Key forms
-- $[ABC] = \dfrac43\,[\text{triangle with sides } m_a, m_b, m_c]$ — the area from the three medians
+- $[ABC] = \frac43\,[\text{triangle with sides } m_a, m_b, m_c]$ — the area from the three medians
 - the three medians of any triangle satisfy the triangle inequality, so they always form a triangle
 
 ## Conditions
@@ -1120,8 +1120,8 @@ A recurring AMC and AIME setup, "a triangle has medians of lengths ... find its 
 
 "rouths-theorem": String.raw`
 ## Key forms
-- $\dfrac{[PQR]}{[ABC]} = \dfrac{(xyz - 1)^2}{(xy + y + 1)(yz + z + 1)(zx + x + 1)}$ — the inner triangle $PQR$ cut out by the three cevians
-- $x = \dfrac{DC}{BD}$, $y = \dfrac{EA}{CE}$, $z = \dfrac{FB}{AF}$ — the ratios in which the cevians $AD$, $BE$, $CF$ cut the sides $BC$, $CA$, $AB$
+- $\frac{[PQR]}{[ABC]} = \frac{(xyz - 1)^2}{(xy + y + 1)(yz + z + 1)(zx + x + 1)}$ — the inner triangle $PQR$ cut out by the three cevians
+- $x = \frac{DC}{BD}$, $y = \frac{EA}{CE}$, $z = \frac{FB}{AF}$ — the ratios in which the cevians $AD$, $BE$, $CF$ cut the sides $BC$, $CA$, $AB$
 - $xyz = 1$ makes the numerator $0$, which is Ceva's condition: the cevians are concurrent and the inner triangle collapses to a point
 
 ## Conditions
@@ -1234,7 +1234,7 @@ AIME problems have asked for $OI$ outright; learn the formula together with the 
 "nine-point-circle": String.raw`
 ## Key forms
 - the circle passes through the midpoints of the three sides, the feet of the three altitudes, and the midpoints of $HA$, $HB$, $HC$, where $H$ is the orthocenter
-- $R_9 = \dfrac R2$ — its radius is half the circumradius
+- $R_9 = \frac R2$ — its radius is half the circumradius
 - $N$ = the midpoint of $OH$ — its center, so $N$ is on the Euler line, with $NG = \tfrac16OH$
 
 ## Conditions
@@ -1315,7 +1315,7 @@ A niche but decisive AIME and olympiad tool: when a problem drops three perpendi
 "brocard-angle": String.raw`
 ## Key forms
 - $\cot\omega = \cot A + \cot B + \cot C$ — the Brocard angle $\omega$, at which the cevians from each vertex to the Brocard point meet the sides
-- $\cot\omega = \dfrac{a^2 + b^2 + c^2}{4K}$ — in terms of the sides and the area $K$
+- $\cot\omega = \frac{a^2 + b^2 + c^2}{4K}$ — in terms of the sides and the area $K$
 - $\csc^2\omega = \csc^2A + \csc^2B + \csc^2C$, and $\omega \le 30^\circ$ with equality for the equilateral triangle
 
 ## Conditions
@@ -1615,8 +1615,8 @@ On the AMC it is usually one step in an angle chase, trading an angle at a tange
 "two-tangents-angle": String.raw`
 ## Key forms
 - $\angle APB = 180^\circ - \angle AOB$ — the angle between two tangents from $P$ and the central angle over the chord of contact are supplementary
-- $\angle APB = \dfrac12\left(\text{arc}_{\text{far}} - \text{arc}_{\text{near}}\right)$ — the exterior-vertex rule
-- $PA = PB = \sqrt{OP^2 - r^2}$ and $\sin\dfrac{\angle APB}{2} = \dfrac{r}{OP}$ — the tangent length and the half-angle
+- $\angle APB = \frac12\left(\text{arc}_{\text{far}} - \text{arc}_{\text{near}}\right)$ — the exterior-vertex rule
+- $PA = PB = \sqrt{OP^2 - r^2}$ and $\sin\frac{\angle APB}{2} = \frac{r}{OP}$ — the tangent length and the half-angle
 - $OP$ bisects $\angle APB$ and is perpendicular to the chord of contact $AB$
 
 ## Conditions
@@ -1702,7 +1702,7 @@ Rare, on the AMC 10 and the AIME: four mutually tangent circles, where the cente
 "caseys-theorem": String.raw`
 ## Key forms
 - $t_{12}t_{34} + t_{14}t_{23} = t_{13}t_{24}$ for four circles $\omega_1, \ldots, \omega_4$ all tangent to a fifth circle $\Gamma$, internally or all externally, listed in order around $\Gamma$, where $t_{ij}$ is the length of a common external tangent of $\omega_i$ and $\omega_j$
-- $t_{ij} = \dfrac{T_iT_j}{R}\sqrt{(R - r_i)(R - r_j)}$ when the circles touch $\Gamma$ internally at $T_i$, $T_j$, and the same with $R + r$ in place of $R - r$ when they touch it externally
+- $t_{ij} = \frac{T_iT_j}{R}\sqrt{(R - r_i)(R - r_j)}$ when the circles touch $\Gamma$ internally at $T_i$, $T_j$, and the same with $R + r$ in place of $R - r$ when they touch it externally
 - a circle of radius $0$ is a point, and a tangent length from a point is the usual tangent length
 
 ## Conditions
@@ -2066,9 +2066,9 @@ Occasional on the AIME when a problem gives all four sides and one diagonal and 
 "distance-midpoint": String.raw`
 ## Key forms
 - $d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$ — the distance between two points
-- $M = \left(\dfrac{x_1 + x_2}{2}, \dfrac{y_1 + y_2}{2}\right)$ — the midpoint, the average of the coordinates
-- $m = \dfrac{y_2 - y_1}{x_2 - x_1}$ — the slope, rise over run; perpendicular lines have slopes whose product is $-1$
-- $\dfrac{P_1 + kP_2}{1 + k}$ — the point dividing the segment from $P_1$ to $P_2$ in the ratio $k : 1$ (the section formula)
+- $M = \left(\frac{x_1 + x_2}{2}, \frac{y_1 + y_2}{2}\right)$ — the midpoint, the average of the coordinates
+- $m = \frac{y_2 - y_1}{x_2 - x_1}$ — the slope, rise over run; perpendicular lines have slopes whose product is $-1$
+- $\frac{P_1 + kP_2}{1 + k}$ — the point dividing the segment from $P_1$ to $P_2$ in the ratio $k : 1$ (the section formula)
 
 ## Conditions
 Points in the coordinate plane; slope needs $x_1 \ne x_2$ (a vertical line has no slope). The perpendicular rule applies when neither line is vertical.
@@ -2099,9 +2099,9 @@ In most problems it is the measuring step of a larger plan, often with a [[rotat
 
 "shoelace-formula": String.raw`
 ## Key forms
-- $A = \dfrac12\left|\alt{\sum_{i=1}^{n}(x_iy_{i+1} - y_ix_{i+1})}{(x_1y_2 - y_1x_2) + (x_2y_3 - y_2x_3) + \cdots + (x_ny_1 - y_nx_1)}\right|$ — the area of a polygon from its vertices in order, with the last vertex followed by the first
-- $A = \dfrac12\left|x_1(y_2 - y_3) + x_2(y_3 - y_1) + x_3(y_1 - y_2)\right|$ — the triangle case
-- $A = \dfrac12\left|x_2y_3 - x_3y_2\right|$ — a triangle with one vertex at the origin
+- $A = \frac12\left|\alt{\sum_{i=1}^{n}(x_iy_{i+1} - y_ix_{i+1})}{(x_1y_2 - y_1x_2) + (x_2y_3 - y_2x_3) + \cdots + (x_ny_1 - y_nx_1)}\right|$ — the area of a polygon from its vertices in order, with the last vertex followed by the first
+- $A = \frac12\left|x_1(y_2 - y_3) + x_2(y_3 - y_1) + x_3(y_1 - y_2)\right|$ — the triangle case
+- $A = \frac12\left|x_2y_3 - x_3y_2\right|$ — a triangle with one vertex at the origin
 
 ## Conditions
 The vertices go once around the boundary, in order, either direction, and the polygon does not cross itself. Listing the corners of a quadrilateral as $A, C, B, D$ traces a bow tie, and the formula then returns a wrong area with no warning.
@@ -2138,10 +2138,10 @@ Never alone: it is the last step once [[coordinate-bash|coordinates]] are set up
 
 "picks-theorem": String.raw`
 ## Key forms
-- $A = I + \dfrac B2 - 1$ — the area of a lattice polygon with $I$ interior lattice points and $B$ boundary lattice points
+- $A = I + \frac B2 - 1$ — the area of a lattice polygon with $I$ interior lattice points and $B$ boundary lattice points
 - $\gcd(\lvert\Delta x\rvert, \lvert\Delta y\rvert)$ — the number of boundary lattice points on a side, counting one endpoint, so the side contributes $\gcd - 1$ interior points
-- $I + B = A + \dfrac B2 + 1$ — the total number of lattice points in the polygon
-- $A = I + \dfrac B2 + h - 1$ for a polygon with $h$ holes
+- $I + B = A + \frac B2 + 1$ — the total number of lattice points in the polygon
+- $A = I + \frac B2 + h - 1$ for a polygon with $h$ holes
 
 ## Conditions
 The polygon is simple, with no self-crossings, and every vertex is a lattice point. A hole is a separate boundary and changes the formula as above.
@@ -2168,8 +2168,8 @@ AMC and AIME lattice-polygon problems: the shoelace formula for $A$, gcd sums fo
 
 "point-line-distance": String.raw`
 ## Key forms
-- $d = \dfrac{|Ax_0 + By_0 + C|}{\sqrt{A^2 + B^2}}$ — the distance from $(x_0, y_0)$ to the line $Ax + By + C = 0$
-- a circle with center $(h, k)$ and radius $r$ is tangent to the line exactly when $\dfrac{|Ah + Bk + C|}{\sqrt{A^2 + B^2}} = r$
+- $d = \frac{|Ax_0 + By_0 + C|}{\sqrt{A^2 + B^2}}$ — the distance from $(x_0, y_0)$ to the line $Ax + By + C = 0$
+- a circle with center $(h, k)$ and radius $r$ is tangent to the line exactly when $\frac{|Ah + Bk + C|}{\sqrt{A^2 + B^2}} = r$
 - without the absolute value, the sign of $Ax_0 + By_0 + C$ says which side of the line the point is on
 
 ## Conditions
@@ -2352,10 +2352,10 @@ Mostly an AIME topic. The volume is usually the frame, with [[pythagorean-theore
 
 "sphere-formulas": String.raw`
 ## Key forms
-- $SA = 4\pi r^2$ and $V = \dfrac43\pi r^3$ — surface area and volume of a sphere of radius $r$
-- $\dfrac{\pi h^2(3r - h)}{3}$ — the volume of a spherical cap of height $h$
+- $SA = 4\pi r^2$ and $V = \frac43\pi r^3$ — surface area and volume of a sphere of radius $r$
+- $\frac{\pi h^2(3r - h)}{3}$ — the volume of a spherical cap of height $h$
 - $2\pi rh$ — the area of a spherical zone of height $h$ (and so of a cap): only the height matters
-- the sphere takes $\dfrac23$ of the volume and of the surface area of its circumscribing cylinder
+- the sphere takes $\frac23$ of the volume and of the surface area of its circumscribing cylinder
 
 ## Conditions
 The cap has $0 \le h \le 2r$. The zone formula holds for the curved surface between any two parallel planes, whatever their distance from the center.
@@ -2386,7 +2386,7 @@ Spheres inscribed in or circumscribed about solids are common on the AIME; the w
 - $\ell = \sqrt{r^2 + h^2}$ — the slant height, from the tip to the edge of the base
 - $\pi r\ell$ — the lateral surface area (not $\pi rh$)
 - $SA = \pi r\ell + \pi r^2$ — the total surface area, lateral plus base
-- $\theta = \dfrac{2\pi r}{\ell}$ — the angle of the sector that the lateral surface unrolls to
+- $\theta = \frac{2\pi r}{\ell}$ — the angle of the sector that the lateral surface unrolls to
 
 ## Conditions
 A right circular cone with base radius $r$ and height $h$ measured along the axis. The lateral formulas use the slant height $\ell$, never $h$.
@@ -2415,8 +2415,8 @@ Mostly an AIME topic. The classic setups are an ant walking around a cone, a con
 
 "frustum-volume": String.raw`
 ## Key forms
-- $V = \dfrac h3\left(A_1 + A_2 + \sqrt{A_1A_2}\right)$ — the volume of a truncated pyramid or cone with parallel base areas $A_1$ and $A_2$ and height $h$ between them
-- $V = \dfrac{\pi h}{3}\left(R^2 + Rr + r^2\right)$ — the frustum of a cone with radii $R$ and $r$
+- $V = \frac h3\left(A_1 + A_2 + \sqrt{A_1A_2}\right)$ — the volume of a truncated pyramid or cone with parallel base areas $A_1$ and $A_2$ and height $h$ between them
+- $V = \frac{\pi h}{3}\left(R^2 + Rr + r^2\right)$ — the frustum of a cone with radii $R$ and $r$
 - the frustum is a large pyramid minus a similar small one, so heights scale like lengths and volumes like cubes
 
 ## Conditions
@@ -2444,8 +2444,8 @@ Truncated-solid problems on the AMC and AIME nearly always reward apex restorati
 "distance-3d": String.raw`
 ## Key forms
 - $d = \sqrt{(\Delta x)^2 + (\Delta y)^2 + (\Delta z)^2}$ — the distance between two points of space
-- $M = \left(\dfrac{x_1 + x_2}{2}, \dfrac{y_1 + y_2}{2}, \dfrac{z_1 + z_2}{2}\right)$ — the midpoint, coordinate by coordinate
-- $\dfrac{P_1 + kP_2}{1 + k}$ — the point dividing $P_1P_2$ in the ratio $k : 1$
+- $M = \left(\frac{x_1 + x_2}{2}, \frac{y_1 + y_2}{2}, \frac{z_1 + z_2}{2}\right)$ — the midpoint, coordinate by coordinate
+- $\frac{P_1 + kP_2}{1 + k}$ — the point dividing $P_1P_2$ in the ratio $k : 1$
 - $(x - a)^2 + (y - b)^2 + (z - c)^2 = r^2$ — the sphere of center $(a, b, c)$ and radius $r$, from fixing $d = r$
 
 ## Conditions
@@ -2473,7 +2473,7 @@ The most common use is a sphere condition in disguise: a point at a fixed distan
 ## Key forms
 - $d = \sqrt{\ell^2 + w^2 + h^2}$ — the space diagonal of a box with edges $\ell$, $w$, $h$
 - cube of side $s$: space diagonal $s\sqrt3$, face diagonal $s\sqrt2$
-- $d = \sqrt{\dfrac{p^2 + q^2 + r^2}{2}}$ — from the three face diagonals $p$, $q$, $r$
+- $d = \sqrt{\frac{p^2 + q^2 + r^2}{2}}$ — from the three face diagonals $p$, $q$, $r$
 - $d^2 = (\ell + w + h)^2 - 2(\ell w + wh + h\ell)$ — from the edge sum and the surface area
 
 ## Conditions
@@ -2499,8 +2499,8 @@ Never alone: the square-of-a-sum identity is the usual partner. Typical versions
 
 "cross-product-area": String.raw`
 ## Key forms
-- $[\triangle] = \dfrac12\lvert\vec u \times \vec v\rvert$ — the area of the triangle on edge vectors $\vec u$ and $\vec v$ from one vertex
-- $V_{\text{tetrahedron}} = \dfrac16\left\lvert\vec u \cdot (\vec v \times \vec w)\right\rvert$ — the volume of the tetrahedron on three edge vectors from one vertex
+- $[\triangle] = \frac12\lvert\vec u \times \vec v\rvert$ — the area of the triangle on edge vectors $\vec u$ and $\vec v$ from one vertex
+- $V_{\text{tetrahedron}} = \frac16\left\lvert\vec u \cdot (\vec v \times \vec w)\right\rvert$ — the volume of the tetrahedron on three edge vectors from one vertex
 - $\lvert\vec u \times \vec v\rvert = \lvert\vec u\rvert\lvert\vec v\rvert\sin\theta$ — the parallelogram area, and the cross product is perpendicular to both vectors
 - $\vec u \cdot (\vec v \times \vec w) = 0$ exactly when the three vectors are coplanar
 
@@ -2532,8 +2532,8 @@ AIME three-dimensional problems, tetrahedra with given coordinates or edge relat
 "de-guas-theorem": String.raw`
 ## Key forms
 - $A_0^2 = A_1^2 + A_2^2 + A_3^2$ — in a tetrahedron with three mutually perpendicular edges at one vertex, the squared area of the face opposite that vertex is the sum of the squared areas of the three right-angle faces
-- $V = \dfrac{abc}{6}$ — the volume, for perpendicular edges $a, b, c$
-- $\dfrac{1}{h^2} = \dfrac1{a^2} + \dfrac1{b^2} + \dfrac1{c^2}$ — the altitude $h$ from the right-angle vertex to the opposite face
+- $V = \frac{abc}{6}$ — the volume, for perpendicular edges $a, b, c$
+- $\frac{1}{h^2} = \frac1{a^2} + \frac1{b^2} + \frac1{c^2}$ — the altitude $h$ from the right-angle vertex to the opposite face
 
 ## Conditions
 The three edges at one vertex are mutually perpendicular, a trirectangular corner, like a sliced box corner. The theorem does not hold for a general tetrahedron.
@@ -2654,7 +2654,7 @@ Shaded-region problems found by counting small triangles, distances between two 
 "15-75-90-triangle": String.raw`
 ## Key forms
 - $(\sqrt6 - \sqrt2) : (\sqrt6 + \sqrt2) : 4$ — the sides opposite the $15^\circ$, $75^\circ$, and $90^\circ$ angles
-- $\sin 15^\circ = \dfrac{\sqrt6 - \sqrt2}{4}$ and $\cos 15^\circ = \dfrac{\sqrt6 + \sqrt2}{4}$
+- $\sin 15^\circ = \frac{\sqrt6 - \sqrt2}{4}$ and $\cos 15^\circ = \frac{\sqrt6 + \sqrt2}{4}$
 - $\tan 15^\circ = 2 - \sqrt3$ and $\tan 75^\circ = 2 + \sqrt3$
 - the altitude to the hypotenuse is one quarter of the hypotenuse, since $\sin 15^\circ\cos 15^\circ = \frac14$
 
@@ -2711,9 +2711,9 @@ An AMC 10 and 12 topic, usually reached through [[similar-figures-ratios|similar
 
 "inscribed-square": String.raw`
 ## Key forms
-- $x = \dfrac{ah}{a + h}$ — the square on the base $a$, height $h$, when the altitude's foot lies on that base
-- $x = \dfrac{ab}{a + b}$ — the square in the right angle of a right triangle with legs $a$ and $b$
-- $x = \dfrac{abc}{ab + c^2}$ — the square with a side on the hypotenuse $c$ of a right triangle with legs $a$ and $b$
+- $x = \frac{ah}{a + h}$ — the square on the base $a$, height $h$, when the altitude's foot lies on that base
+- $x = \frac{ab}{a + b}$ — the square in the right angle of a right triangle with legs $a$ and $b$
+- $x = \frac{abc}{ab + c^2}$ — the square with a side on the hypotenuse $c$ of a right triangle with legs $a$ and $b$
 
 ## Conditions
 The square has one side on the base and its two upper corners on the other two sides. The formula $x = \frac{ah}{a + h}$ needs the foot of the altitude to that base to lie on the base, that is, neither base angle obtuse; this holds for the longest side of every triangle. When a base angle is obtuse, the square resting on that side is held by the obtuse vertex instead and is smaller: for the triangle with vertices $(0, 0)$, $(12, 0)$, $(18, 6)$ and base from $(0,0)$ to $(12,0)$, the formula gives $4$ but the largest square on that base has side $3$.
@@ -2868,10 +2868,10 @@ An AIME coordinate problem in conic dress: the tangency pins down an ellipse, an
 
 "conic-sections": String.raw`
 ## Key forms
-- $\dfrac{x^2}{a^2} + \dfrac{y^2}{b^2} = 1$ with $c^2 = a^2 - b^2$ — the ellipse: a constant sum of distances to two foci
-- $\dfrac{x^2}{a^2} - \dfrac{y^2}{b^2} = 1$ with $c^2 = a^2 + b^2$ — the hyperbola: a constant difference of distances
+- $\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1$ with $c^2 = a^2 - b^2$ — the ellipse: a constant sum of distances to two foci
+- $\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1$ with $c^2 = a^2 + b^2$ — the hyperbola: a constant difference of distances
 - $x^2 = 4py$ — the parabola: equal distance to a focus and a line
-- centered at $(h, k)$: replace $x$ by $x - h$ and $y$ by $y - k$, as in $\dfrac{(x - h)^2}{a^2} + \dfrac{(y - k)^2}{b^2} = 1$
+- centered at $(h, k)$: replace $x$ by $x - h$ and $y$ by $y - k$, as in $\frac{(x - h)^2}{a^2} + \frac{(y - k)^2}{b^2} = 1$
 
 ## Conditions
 The forms above are in standard position, with the axes along the coordinate axes. For an ellipse $a \ge b$ and the foci are $(\pm c, 0)$; for the hyperbola the foci are $(\pm c, 0)$ with $c > a$; the parabola $x^2 = 4py$ has focus $(0, p)$ and directrix $y = -p$.
@@ -2902,8 +2902,8 @@ The AMC 12 tests the standard forms and focal definitions directly; on the AIME 
 
 "insphere-radius": String.raw`
 ## Key forms
-- $V = \dfrac13 rS$ — the volume of a polyhedron with an inscribed sphere of radius $r$ and total surface area $S$
-- $r = \dfrac{3V}{S}$ — the insphere radius
+- $V = \frac13 rS$ — the volume of a polyhedron with an inscribed sphere of radius $r$ and total surface area $S$
+- $r = \frac{3V}{S}$ — the insphere radius
 - $A = rs$ — the planar twin, for the incircle of a polygon with area $A$ and semiperimeter $s$
 
 ## Conditions
@@ -2991,7 +2991,7 @@ Object.assign(window.MATH_DETAILS, {
 
 "trig-ceva": String.raw`
 ## Key forms
-- $\dfrac{\sin\angle BAD}{\sin\angle DAC} \cdot \dfrac{\sin\angle CBE}{\sin\angle EBA} \cdot \dfrac{\sin\angle ACF}{\sin\angle FCB} = 1$ — for cevians $AD$, $BE$, $CF$ through a common point
+- $\frac{\sin\angle BAD}{\sin\angle DAC} \cdot \frac{\sin\angle CBE}{\sin\angle EBA} \cdot \frac{\sin\angle ACF}{\sin\angle FCB} = 1$ — for cevians $AD$, $BE$, $CF$ through a common point
 - conversely, if the product is $1$, the three cevians are concurrent
 
 ## Conditions
@@ -3042,7 +3042,7 @@ An olympiad inequality, and the occasional AIME-adjacent bound; a sanity check f
 ## Key forms
 - $BE : EC = c^2 : b^2$ — the $A$-symmedian meets $BC$ at $E$, dividing it in the ratio of the squares of the adjacent sides
 - the symmedian is the median reflected over the angle bisector from the same vertex
-- the symmedian is the locus of points $P$ with $\dfrac{d(P, AB)}{d(P, AC)} = \dfrac cb$, where $c = AB$ and $b = AC$
+- the symmedian is the locus of points $P$ with $\frac{d(P, AB)}{d(P, AC)} = \frac cb$, where $c = AB$ and $b = AC$
 - the symmedian passes through the point where the tangents to the circumcircle at $B$ and $C$ meet
 
 ## Conditions
@@ -3075,7 +3075,7 @@ The ratio itself is the usable half at AIME level, since the squared side ratio 
 - $\overset{\frown}{AB} + \overset{\frown}{CD} = \overset{\frown}{BC} + \overset{\frown}{DA} = 180^\circ$ — the arcs cut off by opposite sides are supplementary, and conversely a cyclic quadrilateral whose opposite arcs sum to $180^\circ$ has perpendicular diagonals
 - $a^2 + c^2 = b^2 + d^2$ holds for any quadrilateral with perpendicular diagonals; only the value $4R^2$ needs cyclicity
 - the perpendicular from the diagonals' intersection to a side, extended, bisects the opposite side — Brahmagupta's theorem
-- $\dfrac12 d_1d_2$ — the area, for perpendicular diagonals
+- $\frac12 d_1d_2$ — the area, for perpendicular diagonals
 
 ## Conditions
 The quadrilateral is cyclic and its diagonals are perpendicular. The equality of the two opposite-side pairs needs only perpendicular diagonals.
@@ -3131,9 +3131,9 @@ Uncommon on the AMC; on hard AIME and olympiad geometry it appears as an unexpla
 
 "arbelos": String.raw`
 ## Key forms
-- $[\text{arbelos}] = \dfrac\pi4BD^2 = \pi ab$ — the area equals that of the circle whose diameter is the perpendicular $BD$ to $AC$ at $B$, where $a$ and $b$ are the radii of the two small semicircles and $D$ is on the big one
+- $[\text{arbelos}] = \frac\pi4BD^2 = \pi ab$ — the area equals that of the circle whose diameter is the perpendicular $BD$ to $AC$ at $B$, where $a$ and $b$ are the radii of the two small semicircles and $D$ is on the big one
 - $BD = 2\sqrt{ab}$ — the half-chord at $B$, from $AB = 2a$ and $BC = 2b$
-- $r_{\text{twin}} = \dfrac{ab}{a + b}$ — the common radius of Archimedes' two circles squeezed against $BD$ in each lobe
+- $r_{\text{twin}} = \frac{ab}{a + b}$ — the common radius of Archimedes' two circles squeezed against $BD$ in each lobe
 
 ## Conditions
 The three semicircles stand on the collinear diameters $AB = 2a$, $BC = 2b$, and $AC$, all on the same side of the line.
@@ -3161,8 +3161,8 @@ Rare, and essentially absent from the AMC and AIME, which is why this is filed a
 "corner-circle-chain": String.raw`
 ## Key forms
 - $r = d\sin\theta$ — a circle tangent to both sides of an angle $2\theta$ has its center on the bisector at distance $d$ from the vertex
-- $\dfrac{r_{k+1}}{r_k} = \dfrac{1 + \sin\theta}{1 - \sin\theta}$ — consecutive tangent circles in the corner, so the radii form a geometric progression
-- $\dfrac{1}{\sqrt{r_3}} = \dfrac{1}{\sqrt{r_1}} + \dfrac{1}{\sqrt{r_2}}$ — the flat case: three mutually tangent circles all touching one line
+- $\frac{r_{k+1}}{r_k} = \frac{1 + \sin\theta}{1 - \sin\theta}$ — consecutive tangent circles in the corner, so the radii form a geometric progression
+- $\frac{1}{\sqrt{r_3}} = \frac{1}{\sqrt{r_1}} + \frac{1}{\sqrt{r_2}}$ — the flat case: three mutually tangent circles all touching one line
 
 ## Conditions
 The circles are tangent to both sides of the angle and to their neighbors, with centers on the bisector. For the flat case the circles are tangent to one line and to each other.
@@ -3353,7 +3353,7 @@ An AMC 12 and AIME tool for areas of slanted regions and lattice points on hyper
 "polar-coordinates": String.raw`
 ## Key forms
 - $x = r\cos\theta$ and $y = r\sin\theta$ — from polar to rectangular coordinates
-- $r^2 = x^2 + y^2$ and $\tan\theta = \dfrac yx$ — from rectangular to polar, with the quadrant chosen to match the signs of $x$ and $y$
+- $r^2 = x^2 + y^2$ and $\tan\theta = \frac yx$ — from rectangular to polar, with the quadrant chosen to match the signs of $x$ and $y$
 - area of a polar cell $\approx r\,\Delta r\,\Delta\theta$ — larger far from the origin
 - $z = r(\cos\theta + i\sin\theta)$ — the same two numbers as the modulus and argument of a complex number
 
@@ -3458,7 +3458,7 @@ AIME problems about a circle tangent to one side and the extensions of the other
 
 "ratio-lemma": String.raw`
 ## Key forms
-- $\dfrac{BD}{DC} = \dfrac{AB}{AC} \cdot \dfrac{\sin\angle BAD}{\sin\angle DAC}$ — for any cevian $AD$
+- $\frac{BD}{DC} = \frac{AB}{AC} \cdot \frac{\sin\angle BAD}{\sin\angle DAC}$ — for any cevian $AD$
 - bisector: the sine ratio is $1$, giving $\frac{BD}{DC} = \frac{AB}{AC}$
 - median: $BD = DC$, giving $\frac{\sin\angle BAD}{\sin\angle DAC} = \frac{AC}{AB}$
 
@@ -3491,8 +3491,8 @@ The clean way through AIME problems that give one cevian angle and ask for a len
 ## Key forms
 - $MB = MC = MI = MI_A$ — where $M$ is the midpoint of arc $BC$ not containing $A$, so $B$, $C$, $I$, and $I_A$ lie on a circle centered at $M$
 - $A$, $I$, $M$, $I_A$ lie on the bisector of $\angle A$, and $M$ is the midpoint of $II_A$
-- $MB = 2R\sin\dfrac A2 = \dfrac{a}{2\cos\frac A2}$ — the radius of that circle
-- $AI = \dfrac{r}{\sin\frac A2}$ and $AI \cdot IM = 2Rr$
+- $MB = 2R\sin\frac A2 = \frac{a}{2\cos\frac A2}$ — the radius of that circle
+- $AI = \frac{r}{\sin\frac A2}$ and $AI \cdot IM = 2Rr$
 
 ## Conditions
 $M$ is the arc midpoint on the circumcircle, on the side of $BC$ away from $A$, and $I_A$ is the excenter opposite $A$. The lemma holds for every triangle, acute, right, or obtuse.
@@ -3587,8 +3587,8 @@ The engine behind "shortest total cable" problems and AIME minimizations of the 
 
 "point-plane-distance": String.raw`
 ## Key forms
-- $d = \dfrac{|ax_0 + by_0 + cz_0 + d_0|}{\sqrt{a^2 + b^2 + c^2}}$ — the distance from $(x_0, y_0, z_0)$ to the plane $ax + by + cz + d_0 = 0$
-- $h = \dfrac{3V}{A}$ — the distance from a vertex to the opposite face of a pyramid with volume $V$ and face area $A$
+- $d = \frac{|ax_0 + by_0 + cz_0 + d_0|}{\sqrt{a^2 + b^2 + c^2}}$ — the distance from $(x_0, y_0, z_0)$ to the plane $ax + by + cz + d_0 = 0$
+- $h = \frac{3V}{A}$ — the distance from a vertex to the opposite face of a pyramid with volume $V$ and face area $A$
 - a sphere with center $P$ and radius $r$ is tangent to the plane exactly when the distance from $P$ to the plane equals $r$
 
 ## Conditions
@@ -3653,7 +3653,7 @@ Object.assign(window.MATH_DETAILS, {
 "center-distance-formulas": String.raw`
 ## Key forms
 - $OH^2 = 9R^2 - (a^2 + b^2 + c^2)$ — the distance between the circumcenter and the orthocenter
-- $OG^2 = R^2 - \dfrac19(a^2 + b^2 + c^2)$ — the distance to the centroid, $OG = \dfrac{OH}{3}$
+- $OG^2 = R^2 - \frac19(a^2 + b^2 + c^2)$ — the distance to the centroid, $OG = \frac{OH}{3}$
 - $R^2 - OI^2 = 2Rr$ — the power of the incenter with respect to the circumcircle, equivalent to $OI^2 = R(R - 2r)$
 - $OH^2 = R^2(1 - 8\cos A\cos B\cos C)$ — the same distance in terms of the angles
 
@@ -3682,8 +3682,8 @@ Decisive in problems that give two centers' distance and ask for side data, or t
 
 "feuerbach-theorem": String.raw`
 ## Key forms
-- $NI = \dfrac R2 - r$: the distance from the nine-point center $N$ to the incenter $I$ is the difference of the two radii, so the nine-point circle (radius $\frac R2$) is internally tangent to the incircle
-- $NI_A = \dfrac R2 + r_A$: the nine-point circle is externally tangent to the excircle opposite $A$, and likewise for $B$ and $C$
+- $NI = \frac R2 - r$: the distance from the nine-point center $N$ to the incenter $I$ is the difference of the two radii, so the nine-point circle (radius $\frac R2$) is internally tangent to the incircle
+- $NI_A = \frac R2 + r_A$: the nine-point circle is externally tangent to the excircle opposite $A$, and likewise for $B$ and $C$
 - the point where the nine-point circle touches the incircle is the Feuerbach point
 
 ## Conditions
@@ -3721,7 +3721,7 @@ Rare, and mostly olympiad-level: it is the hidden reason behind claims that two 
 "leibniz-formula": String.raw`
 ## Key forms
 - $PA^2 + PB^2 + PC^2 = 3\,PG^2 + GA^2 + GB^2 + GC^2$, with $G$ the centroid and $P$ any point
-- $GA^2 + GB^2 + GC^2 = \dfrac{a^2 + b^2 + c^2}{3}$, so $PA^2 + PB^2 + PC^2 = 3\,PG^2 + \dfrac{a^2 + b^2 + c^2}{3}$
+- $GA^2 + GB^2 + GC^2 = \frac{a^2 + b^2 + c^2}{3}$, so $PA^2 + PB^2 + PC^2 = 3\,PG^2 + \frac{a^2 + b^2 + c^2}{3}$
 - $\alt{\sum m_iPA_i^2 = M\,PG^2 + \sum m_iGA_i^2}{m_1PA_1^2 + \cdots + m_nPA_n^2 = M\,PG^2 + m_1GA_1^2 + \cdots + m_nGA_n^2}$ for masses $m_i$ at points $A_i$, with total mass $M$ and center of mass $G$
 
 ## Conditions
@@ -3750,10 +3750,10 @@ Locus questions where a sum of squared distances to the vertices is fixed, and m
 
 "incenter-coordinates": String.raw`
 ## Key forms
-- $G = \dfrac{A + B + C}{3}$ — the centroid, the average of the vertices
-- $I = \dfrac{aA + bB + cC}{a + b + c}$ — the incenter, the side-length-weighted average, with weights $a : b : c$ the [[barycentric-coordinates|barycentric coordinates]] of the incenter
-- $\dfrac{m_AA + m_BB + m_CC}{m_A + m_B + m_C}$ — the point with masses $m_A$, $m_B$, $m_C$ at the vertices
-- $I_A = \dfrac{-aA + bB + cC}{-a + b + c}$ — the $A$-excenter, one sign flipped
+- $G = \frac{A + B + C}{3}$ — the centroid, the average of the vertices
+- $I = \frac{aA + bB + cC}{a + b + c}$ — the incenter, the side-length-weighted average, with weights $a : b : c$ the [[barycentric-coordinates|barycentric coordinates]] of the incenter
+- $\frac{m_AA + m_BB + m_CC}{m_A + m_B + m_C}$ — the point with masses $m_A$, $m_B$, $m_C$ at the vertices
+- $I_A = \frac{-aA + bB + cC}{-a + b + c}$ — the $A$-excenter, one sign flipped
 
 ## Conditions
 The weights are $a = BC$, $b = CA$, $c = AB$, each attached to the opposite vertex. The coordinates are Cartesian, and the formula applies coordinate by coordinate.
@@ -3782,8 +3782,8 @@ The quiet workhorse of coordinate solutions to incircle problems: AIME problems 
 
 "law-of-tangents": String.raw`
 ## Key forms
-- $\dfrac{a - b}{a + b} = \dfrac{\tan\frac{A - B}{2}}{\tan\frac{A + B}{2}}$ — the sum and difference of two sides against the half-difference and half-sum of their opposite angles
-- $\dfrac{A + B}{2} = 90^\circ - \dfrac C2$ — so the denominator is $\cot\frac C2$
+- $\frac{a - b}{a + b} = \frac{\tan\frac{A - B}{2}}{\tan\frac{A + B}{2}}$ — the sum and difference of two sides against the half-difference and half-sum of their opposite angles
+- $\frac{A + B}{2} = 90^\circ - \frac C2$ — so the denominator is $\cot\frac C2$
 
 ## Conditions
 $a$ and $b$ are two sides of a triangle and $A$, $B$ the opposite angles.
@@ -3807,8 +3807,8 @@ An occasional AIME trigonometry shortcut, handy for setups that give the differe
 "napoleons-theorem": String.raw`
 ## Key forms
 - the centers of the equilateral triangles erected on the three sides of any triangle, all outward or all inward, form an equilateral triangle
-- $[\text{outer}] = \dfrac{\sqrt3}{24}\left(a^2 + b^2 + c^2\right) + \dfrac{[ABC]}{2}$ — the outer Napoleon triangle's area
-- $[\text{inner}] = \dfrac{\sqrt3}{24}\left(a^2 + b^2 + c^2\right) - \dfrac{[ABC]}{2}$ — the inner one's, so outer minus inner is $[ABC]$
+- $[\text{outer}] = \frac{\sqrt3}{24}\left(a^2 + b^2 + c^2\right) + \frac{[ABC]}{2}$ — the outer Napoleon triangle's area
+- $[\text{inner}] = \frac{\sqrt3}{24}\left(a^2 + b^2 + c^2\right) - \frac{[ABC]}{2}$ — the inner one's, so outer minus inner is $[ABC]$
 
 ## Conditions
 All three equilateral triangles are erected on the same side of their base lines, all outward from $ABC$ or all inward.
@@ -3832,9 +3832,9 @@ An occasional AMC and AIME cameo, and the Fermat-point connection makes the conf
 
 "cyclic-quad-radius": String.raw`
 ## Key forms
-- $R = \dfrac{1}{4K}\sqrt{(ab + cd)(ac + bd)(ad + bc)}$ — the circumradius of a cyclic quadrilateral with sides $a, b, c, d$ in order and area $K$
+- $R = \frac{1}{4K}\sqrt{(ab + cd)(ac + bd)(ad + bc)}$ — the circumradius of a cyclic quadrilateral with sides $a, b, c, d$ in order and area $K$
 - the three paired products $ab + cd$, $ac + bd$, $ad + bc$ are the same ones that give the diagonals, on [[ptolemy-second-theorem|Ptolemy's Second Theorem]]
-- $R = \dfrac14\sqrt{\dfrac{(ab + cd)(ac + bd)(ad + bc)}{(s - a)(s - b)(s - c)(s - d)}}$ — the same with $K$ written out by Brahmagupta's Formula, $K = \sqrt{(s - a)(s - b)(s - c)(s - d)}$, where $s = \frac{a + b + c + d}{2}$ is the semiperimeter, so the four sides alone give $R$
+- $R = \frac14\sqrt{\frac{(ab + cd)(ac + bd)(ad + bc)}{(s - a)(s - b)(s - c)(s - d)}}$ — the same with $K$ written out by Brahmagupta's Formula, $K = \sqrt{(s - a)(s - b)(s - c)(s - d)}$, where $s = \frac{a + b + c + d}{2}$ is the semiperimeter, so the four sides alone give $R$
 
 ## Conditions
 The quadrilateral is cyclic. The area $K$ comes from Brahmagupta's Formula, and the products are the ones in Ptolemy's Theorem, where $ac + bd = pq$.
@@ -3985,10 +3985,10 @@ An AIME and AMC area step, rarely alone: the central angle usually comes from a 
 
 "angle-between-lines": String.raw`
 ## Key forms
-- $\tan\theta = \left\lvert\dfrac{m_1 - m_2}{1 + m_1m_2}\right\rvert$ — the acute angle between lines of slopes $m_1$ and $m_2$
+- $\tan\theta = \left\lvert\frac{m_1 - m_2}{1 + m_1m_2}\right\rvert$ — the acute angle between lines of slopes $m_1$ and $m_2$
 - $m_1m_2 = -1$ — the lines are perpendicular, which is where the denominator vanishes
 - $m_1 = m_2$ — the lines are parallel and $\theta = 0$
-- $\tan\theta = \left\lvert\dfrac1m\right\rvert$ — the angle between a line of slope $m$ and a vertical line
+- $\tan\theta = \left\lvert\frac1m\right\rvert$ — the angle between a line of slope $m$ and a vertical line
 
 ## Conditions
 Neither line is vertical for the main formula, because a vertical line has no slope. The formula gives the acute angle; the obtuse angle between the lines is its supplement.
@@ -4014,7 +4014,7 @@ AMC 12 asks it directly, for the angle between two given slopes; it also convert
 
 "reflection-coordinates": String.raw`
 ## Key forms
-- $P' = P - \dfrac{2(ax_0 + by_0 + c)}{a^2 + b^2}\,(a, b)$ — the image of $P = (x_0, y_0)$ in the line $ax + by + c = 0$: a step of twice the signed distance along the normal
+- $P' = P - \frac{2(ax_0 + by_0 + c)}{a^2 + b^2}\,(a, b)$ — the image of $P = (x_0, y_0)$ in the line $ax + by + c = 0$: a step of twice the signed distance along the normal
 - over the $x$-axis $(x, -y)$; over the $y$-axis $(-x, y)$; over $y = x$ the swap $(y, x)$; over $y = -x$ the point $(-y, -x)$; over $x = k$ the point $(2k - x, y)$
 - the mirror is the perpendicular bisector of $PP'$, so the midpoint of $PP'$ lies on the line and $PP'$ is perpendicular to it
 
@@ -4045,8 +4045,8 @@ Most appearances are folds, paired with the perpendicular bisector that the crea
 
 "skew-lines-distance": String.raw`
 ## Key forms
-- $d = \dfrac{\left\lvert(P_2 - P_1) \cdot (\vec d_1 \times \vec d_2)\right\rvert}{\left\lvert\vec d_1 \times \vec d_2\right\rvert}$ — the distance between lines through $P_1$ and $P_2$ with direction vectors $\vec d_1$ and $\vec d_2$
-- $d = \dfrac{6V}{AB \cdot CD \cdot \sin\theta}$ — equivalently, for a tetrahedron with edge $AB$ on one line and edge $CD$ on the other, the lines meeting at angle $\theta$; the denominator is the area of the parallelogram on the two edges
+- $d = \frac{\left\lvert(P_2 - P_1) \cdot (\vec d_1 \times \vec d_2)\right\rvert}{\left\lvert\vec d_1 \times \vec d_2\right\rvert}$ — the distance between lines through $P_1$ and $P_2$ with direction vectors $\vec d_1$ and $\vec d_2$
+- $d = \frac{6V}{AB \cdot CD \cdot \sin\theta}$ — equivalently, for a tetrahedron with edge $AB$ on one line and edge $CD$ on the other, the lines meeting at angle $\theta$; the denominator is the area of the parallelogram on the two edges
 
 ## Conditions
 The lines are skew. Parallel lines give $\vec d_1 \times \vec d_2 = 0$, so the point-to-line distance is used instead, and intersecting lines give distance $0$.
@@ -4069,9 +4069,9 @@ AIME three-dimensional problems: the distance between skew edges or face diagona
 
 "isoperimetric-facts": String.raw`
 ## Key forms
-- $A \le \dfrac{P^2}{4\pi}$ — among all shapes of perimeter $P$, the circle has the largest area
-- $A_{\text{rect}} \le \dfrac{P^2}{16}$ — among rectangles, the square
-- $A_\triangle \le \dfrac{P^2}{12\sqrt3}$ — among triangles, the equilateral one
+- $A \le \frac{P^2}{4\pi}$ — among all shapes of perimeter $P$, the circle has the largest area
+- $A_{\text{rect}} \le \frac{P^2}{16}$ — among rectangles, the square
+- $A_\triangle \le \frac{P^2}{12\sqrt3}$ — among triangles, the equilateral one
 - $K \le \sqrt{(s - a)(s - b)(s - c)(s - d)}$ — among quadrilaterals with sides $a, b, c, d$ (semiperimeter $s$), the cyclic one has the largest area
 - the regular $n$-gon has the largest area among $n$-gons of a given perimeter, and for fixed side lengths the cyclic polygon has the largest area
 
@@ -4234,10 +4234,10 @@ Object.assign(window.MATH_DETAILS, {
 
 "section-formula": String.raw`
 ## Key forms
-- $P = \left(\dfrac{nx_1 + mx_2}{m + n},\; \dfrac{ny_1 + my_2}{m + n}\right)$ — the point dividing $A(x_1, y_1)$ to $B(x_2, y_2)$ internally with $AP : PB = m : n$, a weighted average leaning toward $B$
-- $\left(\dfrac{x_1 + x_2}{2}, \dfrac{y_1 + y_2}{2}\right)$ — the midpoint, the case $m = n$
-- $\dfrac{mB - nA}{m - n}$ — external division, where the point lies beyond the segment
-- $\left(\dfrac{x_1 + x_2 + x_3}{3}, \dfrac{y_1 + y_2 + y_3}{3}\right)$ — the centroid of a triangle
+- $P = \left(\frac{nx_1 + mx_2}{m + n},\; \frac{ny_1 + my_2}{m + n}\right)$ — the point dividing $A(x_1, y_1)$ to $B(x_2, y_2)$ internally with $AP : PB = m : n$, a weighted average leaning toward $B$
+- $\left(\frac{x_1 + x_2}{2}, \frac{y_1 + y_2}{2}\right)$ — the midpoint, the case $m = n$
+- $\frac{mB - nA}{m - n}$ — external division, where the point lies beyond the segment
+- $\left(\frac{x_1 + x_2 + x_3}{3}, \frac{y_1 + y_2 + y_3}{3}\right)$ — the centroid of a triangle
 
 ## Conditions
 The ratio $m : n$ is read as $AP : PB$, so the larger coefficient goes on the endpoint the point is closer to. For external division $m \ne n$.
@@ -4264,9 +4264,9 @@ The workhorse for coordinate solutions to ratio problems. When a problem gives a
 "vector-dot-product": String.raw`
 ## Key forms
 - $\vec u \cdot \vec v = u_1v_1 + u_2v_2 = \lvert\vec u\rvert\,\lvert\vec v\rvert\cos\theta$ — in three dimensions add $u_3v_3$
-- $\cos\theta = \dfrac{\vec u \cdot \vec v}{\lvert\vec u\rvert\,\lvert\vec v\rvert}$ — the angle between two vectors
+- $\cos\theta = \frac{\vec u \cdot \vec v}{\lvert\vec u\rvert\,\lvert\vec v\rvert}$ — the angle between two vectors
 - $\vec u \cdot \vec v = 0 \iff \vec u \perp \vec v$ — the perpendicularity test
-- $\dfrac{\vec u \cdot \vec v}{\lvert\vec v\rvert}$ — the scalar projection of $\vec u$ onto $\vec v$, and $\vec u \cdot \vec u = \lvert\vec u\rvert^2$
+- $\frac{\vec u \cdot \vec v}{\lvert\vec v\rvert}$ — the scalar projection of $\vec u$ onto $\vec v$, and $\vec u \cdot \vec u = \lvert\vec u\rvert^2$
 
 ## Conditions
 The angle formula needs nonzero vectors. The sign of the dot product is the sign of $\cos\theta$: positive for an acute angle, zero for a right angle, and negative for an obtuse angle.
@@ -4657,8 +4657,8 @@ Object.assign(window.MATH_DETAILS, {
 "triangle-center-angles": String.raw`
 ## Key forms
 - $\angle BOC = 2A$ — the circumcenter $O$ sees side $BC$ at twice the angle at $A$
-- $\angle BIC = 90^\circ + \dfrac A2$ — the incenter $I$
-- $\angle BI_AC = 90^\circ - \dfrac A2$ — the $A$-excenter $I_A$, the supplement of the incenter's angle
+- $\angle BIC = 90^\circ + \frac A2$ — the incenter $I$
+- $\angle BI_AC = 90^\circ - \frac A2$ — the $A$-excenter $I_A$, the supplement of the incenter's angle
 - $\angle BHC = 180^\circ - A$ — the orthocenter $H$
 
 ## Conditions
@@ -4776,7 +4776,7 @@ A cheap AMC and AIME identity, handy inside trigonometric computations and whene
 ## Key forms
 - $r = 4R\sin\frac A2\sin\frac B2\sin\frac C2$ — the inradius from the angles and the circumradius alone
 - $\cos\frac A2\cos\frac B2\cos\frac C2 = \frac{s}{4R}$ — the semiperimeter from the same data
-- $\sin\frac A2 = \sqrt{\dfrac{(s - b)(s - c)}{bc}}$, $\cos\frac A2 = \sqrt{\dfrac{s(s - a)}{bc}}$ — half-angles from the sides alone
+- $\sin\frac A2 = \sqrt{\frac{(s - b)(s - c)}{bc}}$, $\cos\frac A2 = \sqrt{\frac{s(s - a)}{bc}}$ — half-angles from the sides alone
 
 ## Conditions
 $A$, $B$, $C$ are the angles of a triangle with opposite sides $a$, $b$, $c$, semiperimeter $s$, inradius $r$, and circumradius $R$. Every half-angle is acute, so the square roots are positive.
@@ -4802,8 +4802,8 @@ AIME triangle problems that supply $R$ and $r$ and ask about angle sums or produ
 
 "mollweides-formula": String.raw`
 ## Key forms
-- $\dfrac{a + b}{c} = \dfrac{\cos\frac{A - B}{2}}{\sin\frac C2}$ — the sum of two sides
-- $\dfrac{a - b}{c} = \dfrac{\sin\frac{A - B}{2}}{\cos\frac C2}$ — the difference of two sides
+- $\frac{a + b}{c} = \frac{\cos\frac{A - B}{2}}{\sin\frac C2}$ — the sum of two sides
+- $\frac{a - b}{c} = \frac{\sin\frac{A - B}{2}}{\cos\frac C2}$ — the difference of two sides
 
 ## Conditions
 $a$, $b$, $c$ are the sides opposite $A$, $B$, $C$ in any triangle.
@@ -4828,7 +4828,7 @@ An olympiad-level consistency check, and the bridge to the Law of Tangents.
 "morleys-theorem": String.raw`
 ## Key forms
 - the intersections of adjacent angle trisectors of any triangle form an equilateral triangle, the Morley triangle
-- $8R\sin\dfrac A3\sin\dfrac B3\sin\dfrac C3$ — the side of the Morley triangle
+- $8R\sin\frac A3\sin\frac B3\sin\frac C3$ — the side of the Morley triangle
 
 ## Conditions
 Each angle is trisected, and the vertex of the Morley triangle nearest a side is where the two trisectors adjacent to that side meet. $R$ is the circumradius of the original triangle.
@@ -4853,7 +4853,7 @@ Famous and beautiful but almost never the intended method; ordinary angle chasin
 
 "gergonne-nagel-points": String.raw`
 ## Key forms
-- the cevians to the touch points of the incircle concur at the Gergonne point, with barycentric coordinates $\left(\dfrac1{s-a} : \dfrac1{s-b} : \dfrac1{s-c}\right)$
+- the cevians to the touch points of the incircle concur at the Gergonne point, with barycentric coordinates $\left(\frac1{s-a} : \frac1{s-b} : \frac1{s-c}\right)$
 - the cevians to the touch points of the excircles concur at the Nagel point, with barycentric coordinates $(s - a : s - b : s - c)$
 - the $A$-excircle touches $BC$ at $X'$ with $BX' = s - c$ and $CX' = s - b$
 - the Nagel point $N$, the centroid $G$, and the incenter $I$ are collinear on the Nagel line, with $NG = 2\,GI$
@@ -5098,7 +5098,7 @@ A recurring AIME configuration: the answer usually falls out of $AB \cdot AC = A
 "isogonal-conjugate": String.raw`
 ## Key forms
 - reflecting the cevians $AP$, $BP$, $CP$ in the angle bisectors at $A$, $B$, $C$ gives three lines that concur at $P^*$, the isogonal conjugate of $P$
-- $(x : y : z) \mapsto \left(\dfrac{a^2}{x} : \dfrac{b^2}{y} : \dfrac{c^2}{z}\right)$ — the map in barycentric coordinates
+- $(x : y : z) \mapsto \left(\frac{a^2}{x} : \frac{b^2}{y} : \frac{c^2}{z}\right)$ — the map in barycentric coordinates
 - $\angle BAP = \angle P^*AC$ at each vertex, and $P$ and $P^*$ have the same pedal circle, centered at the midpoint of $PP^*$
 - the pairs: $O \leftrightarrow H$, $G \leftrightarrow K$, the incenter and the excenters are their own conjugates, and the Fermat points are conjugate to the isodynamic points
 
@@ -5128,7 +5128,7 @@ Olympiad geometry, where naming an isogonal pair collapses a concurrency or coll
 
 "pedal-triangle": String.raw`
 ## Key forms
-- $[\text{pedal of } P] = \dfrac{\left|R^2 - OP^2\right|}{4R^2}\,[ABC]$ — the area of the triangle of the feet of the perpendiculars from $P$
+- $[\text{pedal of } P] = \frac{\left|R^2 - OP^2\right|}{4R^2}\,[ABC]$ — the area of the triangle of the feet of the perpendiculars from $P$
 - $OP = R$ makes the area $0$: for $P$ on the circumcircle the three feet are collinear, on the Simson line of $P$
 - $EF = PA\sin A$, $FD = PB\sin B$, $DE = PC\sin C$ — the sides of the pedal triangle $DEF$
 
@@ -5159,7 +5159,7 @@ Simson-line problems and "area of the triangle formed by the three feet" questio
 ## Key forms
 - sides $a\cos A$, $b\cos B$, $c\cos C$ — the sides of the orthic triangle of an acute triangle
 - angles $180^\circ - 2A$, $180^\circ - 2B$, $180^\circ - 2C$, with $H$ as its incenter
-- $\text{perimeter} = \dfrac{2[ABC]}{R} = 4R\sin A\sin B\sin C$
+- $\text{perimeter} = \frac{2[ABC]}{R} = 4R\sin A\sin B\sin C$
 - $[\text{orthic}] = 2\cos A\cos B\cos C\,[ABC]$ — the area
 
 ## Conditions
@@ -5190,8 +5190,8 @@ The least-perimeter inscribed triangle and the reflect-$H$ facts are the recurri
 "medial-triangle": String.raw`
 ## Key forms
 - the medial triangle is similar to $ABC$ with ratio $\frac12$, with sides parallel to those of $ABC$
-- $[\text{medial}] = \dfrac14[ABC]$ and $\text{perimeter} = s = \dfrac{a + b + c}{2}$
-- its circumcircle is the nine-point circle, of radius $\dfrac R2$ and center $N$
+- $[\text{medial}] = \frac14[ABC]$ and $\text{perimeter} = s = \frac{a + b + c}{2}$
+- its circumcircle is the nine-point circle, of radius $\frac R2$ and center $N$
 - its orthocenter is $O$, and its incircle is the Spieker circle, centered at the [[spieker-point|Spieker point]]
 
 ## Conditions
@@ -5253,7 +5253,7 @@ Object.assign(window.MATH_DETAILS, {
 
 "altitude-bisector-angle": String.raw`
 ## Key forms
-- $\angle(\text{altitude}, \text{bisector}) = \dfrac{|B - C|}{2}$ — the angle between the altitude and the bisector from $A$
+- $\angle(\text{altitude}, \text{bisector}) = \frac{|B - C|}{2}$ — the angle between the altitude and the bisector from $A$
 - the $A$-altitude and $AO$ are isogonal: they are reflections of each other across the $A$-bisector
 - $\angle HAO = |B - C|$ — the angle between the altitude and the line to the circumcenter
 
@@ -5311,7 +5311,7 @@ Olympiad figures built on a triangle and its orthocenter, where swapping $H$ wit
 
 "common-chord-length": String.raw`
 ## Key forms
-- $d_1 = \dfrac{d^2 + R^2 - r^2}{2d}$ — the distance from the center of the circle of radius $R$ to the common chord, where $d$ is the distance between the centers
+- $d_1 = \frac{d^2 + R^2 - r^2}{2d}$ — the distance from the center of the circle of radius $R$ to the common chord, where $d$ is the distance between the centers
 - $\text{chord} = 2\sqrt{R^2 - d_1^{\,2}}$ — the length of the common chord
 - $d_2 = d - d_1$ — the distance from the other center, which must give the same half-chord $\sqrt{r^2 - d_2^{\,2}}$
 
@@ -5558,7 +5558,7 @@ An AIME and olympiad move: in trapezoids and triangles with a bisector plus a le
 "isotomic-conjugate": String.raw`
 ## Key forms
 - reflecting each cevian foot of $P$ over the midpoint of its side gives three new cevians that concur at $P^*$, the isotomic conjugate
-- $(x : y : z) \mapsto \left(\dfrac1x : \dfrac1y : \dfrac1z\right)$ — the map in barycentric coordinates
+- $(x : y : z) \mapsto \left(\frac1x : \frac1y : \frac1z\right)$ — the map in barycentric coordinates
 - the centroid is its own isotomic conjugate, and the Gergonne point and the Nagel point are an isotomic pair
 
 ## Conditions
@@ -5584,9 +5584,9 @@ An advanced triangle-center tool: recognizing an isotomic pair collapses a two-p
 "contact-triangle": String.raw`
 ## Key forms
 - $s - a$, $s - b$, $s - c$ — the tangent lengths from $A$, $B$, $C$ to the incircle, which are the distances from each vertex to its two touch points
-- angles $90^\circ - \dfrac A2$, $90^\circ - \dfrac B2$, $90^\circ - \dfrac C2$, and sides $2r\cos\dfrac A2$, $2r\cos\dfrac B2$, $2r\cos\dfrac C2$
+- angles $90^\circ - \frac A2$, $90^\circ - \frac B2$, $90^\circ - \frac C2$, and sides $2r\cos\frac A2$, $2r\cos\frac B2$, $2r\cos\frac C2$
 - circumradius $r$, since the touch points lie on the incircle
-- $[\text{contact}] = \dfrac{r}{2R}[ABC]$
+- $[\text{contact}] = \frac{r}{2R}[ABC]$
 
 ## Conditions
 The contact (intouch) triangle has the three points where the incircle touches the sides as its vertices; $s$ is the semiperimeter of $ABC$.
@@ -5612,9 +5612,9 @@ Standard at AIME and olympiad level for incircle-tangency lengths and Gergonne-p
 ## Key forms
 - vertices $I_A$, $I_B$, $I_C$ — the three excenters
 - $I$ is the orthocenter of $I_AI_BI_C$, and $ABC$ is its orthic triangle
-- angles $90^\circ - \dfrac A2$, $90^\circ - \dfrac B2$, $90^\circ - \dfrac C2$ at $I_A$, $I_B$, $I_C$
-- sides $4R\cos\dfrac A2$, $4R\cos\dfrac B2$, $4R\cos\dfrac C2$, circumradius $R_{\text{ex}} = 2R$
-- $[I_AI_BI_C] = \dfrac{2R}{r}[ABC] = 2Rs$
+- angles $90^\circ - \frac A2$, $90^\circ - \frac B2$, $90^\circ - \frac C2$ at $I_A$, $I_B$, $I_C$
+- sides $4R\cos\frac A2$, $4R\cos\frac B2$, $4R\cos\frac C2$, circumradius $R_{\text{ex}} = 2R$
+- $[I_AI_BI_C] = \frac{2R}{r}[ABC] = 2Rs$
 
 ## Conditions
 $I_A$, $I_B$, $I_C$ are the centers of the excircles opposite $A$, $B$, $C$ of triangle $ABC$, with circumradius $R$, inradius $r$, and semiperimeter $s$.
@@ -5669,8 +5669,8 @@ A workhorse olympiad angle-chasing lemma, used whenever two circles meet in two 
 
 "mixtilinear-incircle": String.raw`
 ## Key forms
-- the $A$-mixtilinear incircle $\omega$ touches $AB$ at $E$, $AC$ at $F$, and the circumcircle at $T$, with $AE = AF = \dfrac{bc}{s}$
-- its radius is $\rho = \dfrac{r}{\cos^2(A/2)} = \dfrac{r\,bc}{s(s - a)}$
+- the $A$-mixtilinear incircle $\omega$ touches $AB$ at $E$, $AC$ at $F$, and the circumcircle at $T$, with $AE = AF = \frac{bc}{s}$
+- its radius is $\rho = \frac{r}{\cos^2(A/2)} = \frac{r\,bc}{s(s - a)}$
 - $I$ is the midpoint of the chord $EF$
 - $T$, $I$, and the midpoint $M_A$ of arc $BAC$ are collinear, so $TI$ bisects $\angle BTC$
 
@@ -5705,7 +5705,7 @@ A recurring configuration in olympiad geometry whenever a circle touches two sid
 "descartes-sphere-theorem": String.raw`
 ## Key forms
 - five mutually tangent spheres with curvatures $k_i = \frac{1}{r_i}$ satisfy $(k_1 + k_2 + k_3 + k_4 + k_5)^2 = 3\left(k_1^2 + k_2^2 + k_3^2 + k_4^2 + k_5^2\right)$
-- given four mutually tangent spheres, write $S = k_1 + k_2 + k_3 + k_4$ and $Q = k_1^2 + k_2^2 + k_3^2 + k_4^2$; the two spheres tangent to all four have $k_5 = \dfrac{S}{2} \pm \dfrac{\sqrt3}{2}\sqrt{S^2 - 2Q}$
+- given four mutually tangent spheres, write $S = k_1 + k_2 + k_3 + k_4$ and $Q = k_1^2 + k_2^2 + k_3^2 + k_4^2$; the two spheres tangent to all four have $k_5 = \frac{S}{2} \pm \frac{\sqrt3}{2}\sqrt{S^2 - 2Q}$
 - in $n$ dimensions, $\alt{\left(\sum_{i=1}^{n+2}k_i\right)^2 = n\sum_{i=1}^{n+2}k_i^2}{(k_1 + \cdots + k_{n+2})^2 = n(k_1^2 + \cdots + k_{n+2}^2)}$, the Soddy–Gosset relation
 
 ## Conditions
@@ -5779,9 +5779,9 @@ Core projective-geometry material at the olympiad level, used whenever a center 
 
 "cross-ratio": String.raw`
 ## Key forms
-- $(A, B; C, D) = \dfrac{AC \cdot BD}{BC \cdot AD}$ — for four collinear points, with signed lengths: the quotient of the two ratios $\frac{AC}{BC}$ and $\frac{AD}{BD}$
-- $\dfrac{\sin\angle(a, c)\,\sin\angle(b, d)}{\sin\angle(b, c)\,\sin\angle(a, d)}$ — the same number for four concurrent lines $a, b, c, d$, measured by the angles between them
-- $\dfrac{(a - c)(b - d)}{(b - c)(a - d)}$ for complex numbers, which is real exactly when the four points are concyclic or collinear
+- $(A, B; C, D) = \frac{AC \cdot BD}{BC \cdot AD}$ — for four collinear points, with signed lengths: the quotient of the two ratios $\frac{AC}{BC}$ and $\frac{AD}{BD}$
+- $\frac{\sin\angle(a, c)\,\sin\angle(b, d)}{\sin\angle(b, c)\,\sin\angle(a, d)}$ — the same number for four concurrent lines $a, b, c, d$, measured by the angles between them
+- $\frac{(a - c)(b - d)}{(b - c)(a - d)}$ for complex numbers, which is real exactly when the four points are concyclic or collinear
 - $(A, B; C, D) = -1$ — the harmonic case, where $C$ and $D$ divide $AB$ internally and externally in the same ratio
 - the six rearrangements of the four points give the values $\lambda,\ \frac1\lambda,\ 1 - \lambda,\ \frac{1}{1-\lambda},\ \frac{\lambda - 1}{\lambda},\ \frac{\lambda}{\lambda - 1}$
 
@@ -5813,7 +5813,7 @@ The backbone of projective olympiad problems and of "moving points" and projecti
 
 "harmonic-bundle": String.raw`
 ## Key forms
-- $(A, B;\, C, D) = -1 \iff \dfrac{AC}{CB} = \dfrac{AD}{DB}$ in unsigned lengths, with one of $C, D$ inside segment $AB$ and the other outside
+- $(A, B;\, C, D) = -1 \iff \frac{AC}{CB} = \frac{AD}{DB}$ in unsigned lengths, with one of $C, D$ inside segment $AB$ and the other outside
 - $MA^2 = MC \cdot MD$, where $M$ is the midpoint of $AB$, if and only if $(A, B; C, D) = -1$ — the midpoint criterion
 - the value $-1$ is unchanged when $C$ and $D$ are swapped, or when $A$ and $B$ are swapped
 
@@ -5961,10 +5961,10 @@ A recurring AMC and early AIME optimization one-liner; knowing the maximum is ex
 
 "triangle-sin2-sum-ratio": String.raw`
 ## Key forms
-- $\dfrac{\sin 2A + \sin 2B + \sin 2C}{\sin A + \sin B + \sin C} = \dfrac{2r}{R}$ — the ratio depends only on the radii
+- $\frac{\sin 2A + \sin 2B + \sin 2C}{\sin A + \sin B + \sin C} = \frac{2r}{R}$ — the ratio depends only on the radii
 - $\sin 2A + \sin 2B + \sin 2C = 4\sin A\sin B\sin C$ — the numerator, by sum-to-product
-- $\sin 2A + \sin 2B + \sin 2C = \dfrac{2[ABC]}{R^2} = \dfrac{abc}{2R^3}$ — cut the triangle at its circumcenter into three isosceles pieces with legs $R$ and apex angles $2A$, $2B$, $2C$, each of area $\frac12R^2\sin 2A$, and add; the side form uses $[ABC] = \frac{abc}{4R}$
-- $\sin A + \sin B + \sin C = \dfrac sR = 4\cos\frac A2\cos\frac B2\cos\frac C2$ — the denominator
+- $\sin 2A + \sin 2B + \sin 2C = \frac{2[ABC]}{R^2} = \frac{abc}{2R^3}$ — cut the triangle at its circumcenter into three isosceles pieces with legs $R$ and apex angles $2A$, $2B$, $2C$, each of area $\frac12R^2\sin 2A$, and add; the side form uses $[ABC] = \frac{abc}{4R}$
+- $\sin A + \sin B + \sin C = \frac sR = 4\cos\frac A2\cos\frac B2\cos\frac C2$ — the denominator
 
 ## Conditions
 $A$, $B$, $C$ are the angles of a triangle with opposite sides $a$, $b$, $c$, area $[ABC]$, inradius $r$, circumradius $R$, and semiperimeter $s$.
@@ -5995,7 +5995,7 @@ Seldom the statement of a problem and often its last step: a computation that en
 "half-angle-tangent-identity": String.raw`
 ## Key forms
 - $\tan\frac A2\tan\frac B2 + \tan\frac B2\tan\frac C2 + \tan\frac C2\tan\frac A2 = 1$ — for the angles of a triangle
-- $\tan\frac A2 = \dfrac{r}{s - a}$ — each half-angle tangent in terms of the inradius and a tangent length
+- $\tan\frac A2 = \frac{r}{s - a}$ — each half-angle tangent in terms of the inradius and a tangent length
 - $r^2s = (s - a)(s - b)(s - c)$ — the identity rewritten in $r$ and $s$
 
 ## Conditions
@@ -6024,8 +6024,8 @@ Appears at AIME level in problems that mix the incircle with trigonometry, and i
 ## Key forms
 - $y = mx + b$ — slope-intercept: slope $m$ and $y$-intercept $b$
 - $y - y_1 = m(x - x_1)$ — point-slope: a point and the slope
-- $Ax + By = C$ — standard form: slope $-\dfrac AB$, with $(A, B)$ perpendicular to the line
-- $\dfrac xa + \dfrac yb = 1$ — intercept form: the $x$-intercept $a$ and the $y$-intercept $b$
+- $Ax + By = C$ — standard form: slope $-\frac AB$, with $(A, B)$ perpendicular to the line
+- $\frac xa + \frac yb = 1$ — intercept form: the $x$-intercept $a$ and the $y$-intercept $b$
 
 ## Conditions
 The first three need the line not to be vertical (slope-intercept and point-slope) and intercept form needs both intercepts nonzero. A vertical line is $x = k$ and only standard form writes it.
@@ -6054,10 +6054,10 @@ Bedrock at MATHCOUNTS and AMC 10, where converting between forms is usually the 
 
 "plane-intercept-form": String.raw`
 ## Key forms
-- $\dfrac xa + \dfrac yb + \dfrac zc = 1$ — the plane meeting the axes at $(a, 0, 0)$, $(0, b, 0)$, and $(0, 0, c)$, for nonzero intercepts
+- $\frac xa + \frac yb + \frac zc = 1$ — the plane meeting the axes at $(a, 0, 0)$, $(0, b, 0)$, and $(0, 0, c)$, for nonzero intercepts
 - $bc\,x + ca\,y + ab\,z = abc$ — the standard form, with normal vector $(bc, ca, ab)$
-- $\dfrac{abc}{6}$ — the volume of the tetrahedron the plane cuts from the first octant
-- $\dfrac{abc}{\sqrt{a^2b^2 + b^2c^2 + c^2a^2}}$ — the distance from the origin to the plane
+- $\frac{abc}{6}$ — the volume of the tetrahedron the plane cuts from the first octant
+- $\frac{abc}{\sqrt{a^2b^2 + b^2c^2 + c^2a^2}}$ — the distance from the origin to the plane
 
 ## Conditions
 All three intercepts exist and are nonzero. The form fails for a plane through the origin or parallel to an axis, since then an intercept is $0$ or does not exist.
@@ -6084,8 +6084,8 @@ An AIME tool, never the whole solution, and it always follows setting up [[coord
 "harmonic-quadrilateral": String.raw`
 ## Key forms
 - the tangents at $B$ and $C$ to the circumcircle meet at the pole $X$ of $BC$, and $AX$ is the $A$-symmedian
-- $\dfrac{BD}{CD} = \dfrac{AB}{AC}$, equivalently $AB \cdot CD = AC \cdot BD$ — the harmonic condition for the quadrilateral $ABDC$, where $D$ is the second intersection of $AX$ with the circle
-- $\dfrac{BE}{CE} = \left(\dfrac{AB}{AC}\right)^2$ where $E = AD \cap BC$ — the same statement read on the side
+- $\frac{BD}{CD} = \frac{AB}{AC}$, equivalently $AB \cdot CD = AC \cdot BD$ — the harmonic condition for the quadrilateral $ABDC$, where $D$ is the second intersection of $AX$ with the circle
+- $\frac{BE}{CE} = \left(\frac{AB}{AC}\right)^2$ where $E = AD \cap BC$ — the same statement read on the side
 - $XB = XC$ and $XB^2 = XA \cdot XD$ — equal tangent lengths plus power of a point, which together give the similar triangles $\triangle XBA \sim \triangle XDB$ and $\triangle XCA \sim \triangle XDC$
 
 ## Conditions
@@ -6145,7 +6145,7 @@ Rare, and almost always olympiad rather than AIME. It appears either as the conc
 "spieker-point": String.raw`
 ## Key forms
 - $S = (b + c : c + a : a + b)$ in barycentric coordinates: the incenter of the medial triangle, and the center of mass of the three sides taken as uniform rods
-- the Spieker circle, the incircle of the medial triangle, has radius $\dfrac r2$
+- the Spieker circle, the incircle of the medial triangle, has radius $\frac r2$
 - $I$, $G$, $S$, and the Nagel point $N$ lie on one line, the Nagel line, with $S$ the midpoint of $IN$ and $IG : GN = 1 : 2$
 
 ## Conditions
@@ -6176,7 +6176,7 @@ Uncommon, and usually olympiad-level: a configuration that hands you the medial 
 
 "mobius-transformations": String.raw`
 ## Key forms
-- $f(z) = \dfrac{az + b}{cz + d}$ with $ad - bc \ne 0$ is a Möbius transformation of the extended complex plane
+- $f(z) = \frac{az + b}{cz + d}$ with $ad - bc \ne 0$ is a Möbius transformation of the extended complex plane
 - it sends lines and circles to lines and circles, preserves angles, and preserves the cross-ratio
 - three distinct points can be sent to any three distinct points in exactly one way
 - $c = 0$ gives the affine maps $z \mapsto \alpha z + \beta$
@@ -6239,8 +6239,8 @@ Iterated-reflection problems on the AIME reduce to finding the order of the resu
 
 "vector-projection": String.raw`
 ## Key forms
-- $\operatorname{proj}_{\vec v}\vec u = \dfrac{\vec u \cdot \vec v}{\vec v \cdot \vec v}\,\vec v$ — the part of $\vec u$ along $\vec v$
-- $\lvert\operatorname{proj}_{\vec v}\vec u\rvert = \dfrac{\lvert\vec u \cdot \vec v\rvert}{\lvert\vec v\rvert} = \lvert\vec u\rvert\lvert\cos\theta\rvert$ — its length, and $\dfrac{\vec u \cdot \vec v}{\lvert\vec v\rvert}$ is the signed shadow length
+- $\operatorname{proj}_{\vec v}\vec u = \frac{\vec u \cdot \vec v}{\vec v \cdot \vec v}\,\vec v$ — the part of $\vec u$ along $\vec v$
+- $\lvert\operatorname{proj}_{\vec v}\vec u\rvert = \frac{\lvert\vec u \cdot \vec v\rvert}{\lvert\vec v\rvert} = \lvert\vec u\rvert\lvert\cos\theta\rvert$ — its length, and $\frac{\vec u \cdot \vec v}{\lvert\vec v\rvert}$ is the signed shadow length
 - $\vec u - \operatorname{proj}_{\vec v}\vec u$ — the part perpendicular to $\vec v$, the shortest vector from the line spanned by $\vec v$ to the tip of $\vec u$
 
 ## Conditions
@@ -6299,11 +6299,11 @@ AMC 12 and AIME rarely say "matrix," so this is a tool brought rather than one h
 
 "ellipse-properties": String.raw`
 ## Key forms
-- $\dfrac{x^2}{a^2} + \dfrac{y^2}{b^2} = 1$ with $a > b$ — the ellipse centered at the origin, with semi-major axis $a$ and semi-minor axis $b$
+- $\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1$ with $a > b$ — the ellipse centered at the origin, with semi-major axis $a$ and semi-minor axis $b$
 - $PF_1 + PF_2 = 2a$ — every point has focal distances adding to $2a$, for foci $(\pm c, 0)$
 - $c^2 = a^2 - b^2$ — the focal distance from the center
 - $[\text{ellipse}] = \pi ab$ — the area
-- $\dfrac{2b^2}{a}$ — the length of the latus rectum, the focal chord perpendicular to the major axis
+- $\frac{2b^2}{a}$ — the length of the latus rectum, the focal chord perpendicular to the major axis
 
 ## Conditions
 Foci on the $x$-axis when the larger denominator is under $x^2$. If the $y^2$ denominator is larger, the foci sit on the $y$-axis and every formula transposes.
@@ -6333,10 +6333,10 @@ Recognizing the constant sum is the problem, and the algebra afterward is routin
 
 "hyperbola-properties": String.raw`
 ## Key forms
-- $\dfrac{x^2}{a^2} - \dfrac{y^2}{b^2} = 1$ — the hyperbola centered at the origin
+- $\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1$ — the hyperbola centered at the origin
 - $|PF_1 - PF_2| = 2a$ — every point has focal distances differing by $2a$, for foci $(\pm c, 0)$
 - $c^2 = a^2 + b^2$ — now $c$ exceeds $a$
-- $y = \pm\dfrac bax$ — the asymptotes
+- $y = \pm\frac bax$ — the asymptotes
 - $xy = k$ — the rectangular hyperbola ($a = b$) turned $45^\circ$
 
 ## Conditions
@@ -6367,7 +6367,7 @@ A recurring AIME shape asks for the infimum of a length over figures inscribed i
 ## Key forms
 - $x^2 = 4py$ — the parabola with focus $(0, p)$ and directrix $y = -p$
 - $y^2 = 4px$ — the parabola opening sideways, with focus $(p, 0)$ and directrix $x = -p$
-- $y = ax^2 \implies p = \dfrac{1}{4a}$ — the focal distance from the vertex along the axis of symmetry
+- $y = ax^2 \implies p = \frac{1}{4a}$ — the focal distance from the vertex along the axis of symmetry
 - the latus rectum, the focal chord perpendicular to the axis, has length $\lvert 4p\rvert$
 
 ## Conditions
@@ -6394,9 +6394,9 @@ Parabolas reach the AIME as constraint curves rather than as objects to describe
 
 "eccentricity": String.raw`
 ## Key forms
-- $e = \dfrac{PF}{\operatorname{dist}(P, \ell)}$ — the locus of points whose distance to a focus is $e$ times their distance to a directrix: an ellipse for $0 \lt e \lt 1$, a parabola for $e = 1$, a hyperbola for $e \gt 1$, and a circle for $e = 0$
-- $e = \dfrac ca$ with $c^2 = a^2 - b^2$ for an ellipse and $c^2 = a^2 + b^2$ for a hyperbola
-- $x = \pm\dfrac ae$ — the directrices of an ellipse or hyperbola centered at the origin
+- $e = \frac{PF}{\operatorname{dist}(P, \ell)}$ — the locus of points whose distance to a focus is $e$ times their distance to a directrix: an ellipse for $0 \lt e \lt 1$, a parabola for $e = 1$, a hyperbola for $e \gt 1$, and a circle for $e = 0$
+- $e = \frac ca$ with $c^2 = a^2 - b^2$ for an ellipse and $c^2 = a^2 + b^2$ for a hyperbola
+- $x = \pm\frac ae$ — the directrices of an ellipse or hyperbola centered at the origin
 - two conics of the same type are similar exactly when their eccentricities agree
 
 ## Conditions
@@ -6426,7 +6426,7 @@ Equal eccentricity is the phrase to watch for: two ellipses with the same eccent
 "conic-classification": String.raw`
 ## Key forms
 - $B^2 - 4AC \lt 0$ — an ellipse, $B^2 - 4AC = 0$ a parabola, and $B^2 - 4AC \gt 0$ a hyperbola, for $Ax^2 + Bxy + Cy^2 + Dx + Ey + F = 0$
-- $\cot 2\theta = \dfrac{A - C}{B}$ — the rotation that removes the $xy$ term
+- $\cot 2\theta = \frac{A - C}{B}$ — the rotation that removes the $xy$ term
 - the degenerate members: a point or nothing, one line or a pair of parallel lines, and two crossing lines respectively
 
 ## Conditions
@@ -6482,7 +6482,7 @@ The property also appears stated outright on the AMC, usually as a whispering ga
 "projected-area-cosine": String.raw`
 ## Key forms
 - $[\text{shadow}] = [\text{original}]\cdot\cos\theta$ — the orthogonal projection of a plane region onto another plane multiplies every area by $\cos\theta$, where $\theta$ is the dihedral angle between the planes
-- $[\text{slanted section}] = \dfrac{[\text{shadow}]}{\cos\theta}$ — the form that is used
+- $[\text{slanted section}] = \frac{[\text{shadow}]}{\cos\theta}$ — the form that is used
 - a circle projects to an ellipse with the same major axis and the minor axis shortened by $\cos\theta$
 
 ## Conditions
@@ -6576,8 +6576,8 @@ Used constantly and rarely named: two circle centers placed on the bisector of a
 
 "cotangent-rule": String.raw`
 ## Key forms
-- $\cot A = \dfrac{b^2 + c^2 - a^2}{4K}$ — the cotangent of any angle from the sides and the area $K$
-- $\cot A + \cot B = \dfrac{c^2}{2K}$ — a sum of two cotangents leaves only the side opposite neither angle
+- $\cot A = \frac{b^2 + c^2 - a^2}{4K}$ — the cotangent of any angle from the sides and the area $K$
+- $\cot A + \cot B = \frac{c^2}{2K}$ — a sum of two cotangents leaves only the side opposite neither angle
 
 ## Conditions
 $a$, $b$, $c$ are the sides opposite $A$, $B$, $C$ and $K$ is the area of the triangle.
@@ -6718,10 +6718,10 @@ Olympiad and the occasional hard AIME geometry problem built on midpoints.
 
 "ptolemy-second-theorem": String.raw`
 ## Key forms
-- $\dfrac{AC}{BD} = \dfrac{AB \cdot AD + CB \cdot CD}{BA \cdot BC + DA \cdot DC}$ — for a cyclic quadrilateral $ABCD$, the ratio of the diagonals
+- $\frac{AC}{BD} = \frac{AB \cdot AD + CB \cdot CD}{BA \cdot BC + DA \cdot DC}$ — for a cyclic quadrilateral $ABCD$, the ratio of the diagonals
 - the numerator, which belongs to $AC$, is built at $A$ and $C$ (the products of the two sides at $A$ and of the two sides at $C$), and the denominator, which belongs to $BD$, at $B$ and $D$
-- with sides $a = AB$, $b = BC$, $c = CD$, $d = DA$ and diagonals $p = AC$, $q = BD$: $\dfrac pq = \dfrac{ad + bc}{ab + cd}$
-- $p^2 = \dfrac{(ac + bd)(ad + bc)}{ab + cd}$ and $q^2 = \dfrac{(ac + bd)(ab + cd)}{ad + bc}$ — each diagonal explicitly from the four sides
+- with sides $a = AB$, $b = BC$, $c = CD$, $d = DA$ and diagonals $p = AC$, $q = BD$: $\frac pq = \frac{ad + bc}{ab + cd}$
+- $p^2 = \frac{(ac + bd)(ad + bc)}{ab + cd}$ and $q^2 = \frac{(ac + bd)(ab + cd)}{ad + bc}$ — each diagonal explicitly from the four sides
 - together with Ptolemy's product $pq = ac + bd$, the ratio determines each diagonal separately
 
 ## Conditions
@@ -6749,7 +6749,7 @@ Cyclic quadrilateral problems on the AIME that hand over four sides and want a d
 "poncelet-closure": String.raw`
 ## Key forms
 - a triangle inscribed in a circle of radius $R$ and circumscribed about a circle of radius $r$ whose centers are $d$ apart has $d^2 = R^2 - 2Rr$
-- a quadrilateral with the same property has $\dfrac{1}{(R - d)^2} + \dfrac{1}{(R + d)^2} = \dfrac{1}{r^2}$ (Fuss)
+- a quadrilateral with the same property has $\frac{1}{(R - d)^2} + \frac{1}{(R + d)^2} = \frac{1}{r^2}$ (Fuss)
 - Poncelet closure: if one $n$-gon is inscribed in the outer circle and circumscribed about the inner one, then every point of the outer circle is a vertex of such an $n$-gon
 - Poncelet's porism: for two conics, one inside the other, the tangent path from a starting point either closes after $n$ steps from every starting point or from none
 
@@ -6783,7 +6783,7 @@ Olympiad, and uncommon even there. Its value is that the triangle case is Euler'
 "sawayama-thebault": String.raw`
 ## Key forms
 - $D$ is a point of side $BC$, and a circle $\omega$ touches the segments $DA$ and $DC$ at $E$ and $F$ and touches the circumcircle internally, on the arc $AC$: then $E$, $I$, $F$ are collinear, where $I$ is the incenter of $ABC$
-- $DE = DF = \dfrac{a\cdot AD + c\cdot CD - b\cdot BD}{a + b + c}$
+- $DE = DF = \frac{a\cdot AD + c\cdot CD - b\cdot BD}{a + b + c}$
 - for $D = B$, $\omega$ is the $B$-mixtilinear incircle and the statement says that $I$ lies on its chord of contact
 
 ## Conditions
@@ -6900,7 +6900,7 @@ Olympiad, in projective-flavoured problems, paired with [[desargues-theorem|Desa
 
 "picks-theorem-general": String.raw`
 ## Key forms
-- $A = d\left(I + \dfrac B2 - 1\right)$ — for a polygon with vertices in a lattice generated by $\vec u$ and $\vec v$, where $d = \lvert\vec u \times \vec v\rvert$ is the area of the fundamental parallelogram
+- $A = d\left(I + \frac B2 - 1\right)$ — for a polygon with vertices in a lattice generated by $\vec u$ and $\vec v$, where $d = \lvert\vec u \times \vec v\rvert$ is the area of the fundamental parallelogram
 - Pick's count measures area in units of the fundamental domain, and the familiar statement is the case where that domain is a unit square
 - On the triangular grid, with area counted in unit triangles, $A = 2I + B - 2$
 
@@ -6936,7 +6936,7 @@ Rare in this form, because the AMC and AIME draw most of their grids square; the
 
 "picks-hexagonal-grid": String.raw`
 ## Key forms
-- the centers of the cells of a hexagonal tiling form a triangular lattice, so in units of the smallest lattice triangle (area $\dfrac{3\sqrt3}{4}s^2$) the area is $2I + B - 2$, and a cell of side $s$, with area $\dfrac{3\sqrt3}{2}s^2$, is two such units
+- the centers of the cells of a hexagonal tiling form a triangular lattice, so in units of the smallest lattice triangle (area $\frac{3\sqrt3}{4}s^2$) the area is $2I + B - 2$, and a cell of side $s$, with area $\frac{3\sqrt3}{2}s^2$, is two such units
 - the corners of the tiling (the honeycomb) are not a lattice, and no formula in $I$ and $B$ alone gives the area there
 
 ## Conditions
@@ -6961,8 +6961,8 @@ Never asked as a statement. It matters because the instinct to apply Pick's Theo
 
 "picks-with-holes": String.raw`
 ## Key forms
-- $A = I + \dfrac B2 + h - 1$ — a lattice region with $h$ holes, where $B$ counts the boundary points over every boundary curve, the outer one and each hole
-- $A = I + \dfrac B2 - \chi$ with $\chi = 1 - h$ the Euler characteristic — the form that keeps working as the region gets stranger
+- $A = I + \frac B2 + h - 1$ — a lattice region with $h$ holes, where $B$ counts the boundary points over every boundary curve, the outer one and each hole
+- $A = I + \frac B2 - \chi$ with $\chi = 1 - h$ the Euler characteristic — the form that keeps working as the region gets stranger
 - $I$ counts only points strictly inside the region: a point on a hole's edge is a boundary point, not an interior one
 
 ## Conditions
@@ -8038,8 +8038,8 @@ An olympiad tool that turns a claim about many division points into one similari
 "axis-stretch-area": String.raw`## Key forms
 - $(x, y) \mapsto (x, ky)$ — stretching the $y$-direction by $k$ multiplies the area of every region by $|k|$
 - $(x, y) \mapsto (px, qy)$ — stretching both axes multiplies every area by $|pq|$
-- $\dfrac{[S']}{[T']} = \dfrac{[S]}{[T]}$ — the ratio of the areas of any two regions does not change
-- $\dfrac{x^2}{a^2} + \dfrac{y^2}{b^2} = 1$ is the unit circle stretched by $a$ and $b$, so its area is $\pi ab$
+- $\frac{[S']}{[T']} = \frac{[S]}{[T]}$ — the ratio of the areas of any two regions does not change
+- $\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1$ is the unit circle stretched by $a$ and $b$, so its area is $\pi ab$
 - in space, stretching one axis by $k$ multiplies every volume by $|k|$, so the ellipsoid with semi-axes $a$, $b$, $c$ has volume $\frac43\pi abc$
 
 ## Conditions
@@ -8105,10 +8105,10 @@ Olympiad geometry, in figures with a cyclic quadrilateral whose opposite sides a
 
 "parallel-lines-distance": String.raw`
 ## Key forms
-- $d = \dfrac{\lvert c_1 - c_2\rvert}{\sqrt{a^2 + b^2}}$ for the parallel lines $ax + by + c_1 = 0$ and $ax + by + c_2 = 0$, with the coefficients of $x$ and $y$ identical
-- $d = \dfrac{\lvert k_1 - k_2\rvert}{\sqrt{1 + m^2}}$ for the lines $y = mx + k_1$ and $y = mx + k_2$
-- $d = \dfrac{\lvert d_1 - d_2\rvert}{\sqrt{a^2 + b^2 + c^2}}$ for the parallel planes $ax + by + cz + d_1 = 0$ and $ax + by + cz + d_2 = 0$
-- The line halfway between them is $ax + by + \dfrac{c_1 + c_2}{2} = 0$
+- $d = \frac{\lvert c_1 - c_2\rvert}{\sqrt{a^2 + b^2}}$ for the parallel lines $ax + by + c_1 = 0$ and $ax + by + c_2 = 0$, with the coefficients of $x$ and $y$ identical
+- $d = \frac{\lvert k_1 - k_2\rvert}{\sqrt{1 + m^2}}$ for the lines $y = mx + k_1$ and $y = mx + k_2$
+- $d = \frac{\lvert d_1 - d_2\rvert}{\sqrt{a^2 + b^2 + c^2}}$ for the parallel planes $ax + by + cz + d_1 = 0$ and $ax + by + cz + d_2 = 0$
+- The line halfway between them is $ax + by + \frac{c_1 + c_2}{2} = 0$
 
 ## Conditions
 The lines must be parallel, which means the coefficients of $x$ and $y$ are proportional. The formula needs them equal, so one equation is multiplied through by the right constant first; skipping that step gives a wrong distance with no sign that anything went wrong. Lines that are not parallel meet, and their distance is $0$.
@@ -8421,7 +8421,7 @@ Object.assign(window.MATH_DETAILS, {
 ## Key forms
 - with the incircle touching $CA$ at $E$ and $AB$ at $F$, the lines $BI$ and $EF$ meet at a point $K$ with $CK \perp BI$
 - $K$ lies on the midline parallel to $AB$, through the midpoints of $CA$ and $CB$
-- $BK = BC\cos\dfrac B2$ and $CK = BC\sin\dfrac B2$
+- $BK = BC\cos\frac B2$ and $CK = BC\sin\frac B2$
 - $\angle BKC = 90^\circ$, so $K$ lies on the circle with diameter $BC$
 
 ## Conditions
@@ -8448,8 +8448,8 @@ An olympiad lemma that is usually quoted and proved in two lines inside a larger
 
 "steiner-ratio-theorem": String.raw`
 ## Key forms
-- $\dfrac{BD}{DC} \cdot \dfrac{BE}{EC} = \dfrac{AB^2}{AC^2}$ — for isogonal cevians $AD$ and $AE$, that is $\angle BAD = \angle EAC$, with $D$ and $E$ on side $BC$
-- converse: if $D$ and $E$ lie on side $BC$ and $\dfrac{BD}{DC} \cdot \dfrac{BE}{EC} = \dfrac{AB^2}{AC^2}$, then $AD$ and $AE$ are isogonal
+- $\frac{BD}{DC} \cdot \frac{BE}{EC} = \frac{AB^2}{AC^2}$ — for isogonal cevians $AD$ and $AE$, that is $\angle BAD = \angle EAC$, with $D$ and $E$ on side $BC$
+- converse: if $D$ and $E$ lie on side $BC$ and $\frac{BD}{DC} \cdot \frac{BE}{EC} = \frac{AB^2}{AC^2}$, then $AD$ and $AE$ are isogonal
 - with directed lengths the same product holds when $D$ and $E$ lie on line $BC$ outside the side; the two ratios are then both negative
 - each classical isogonal pair is an instance: the median and the symmedian, the altitude and the line through the circumcenter, and the bisector paired with itself
 
@@ -8481,7 +8481,7 @@ An olympiad tool for isogonal configurations, used when a problem pairs a line t
 "isogonal-line-lemma": String.raw`
 ## Key forms
 - $\angle BAX = \angle YAC \implies \angle BAP = \angle QAC$ — where $P = BX \cap CY$ and $Q = BY \cap CX$
-- $s(P)\,s(Q) = s(X)\,s(Y)$ for any points $X$, $Y$, where $s(Z) = \dfrac{\sin\angle BAZ}{\sin\angle ZAC}$ — the identity behind the lemma, with $P$ and $Q$ built as above
+- $s(P)\,s(Q) = s(X)\,s(Y)$ for any points $X$, $Y$, where $s(Z) = \frac{\sin\angle BAZ}{\sin\angle ZAC}$ — the identity behind the lemma, with $P$ and $Q$ built as above
 - if $X$ and $Y$ are isogonal conjugates in triangle $ABC$, then so are $P$ and $Q$
 
 ## Conditions
@@ -8862,7 +8862,7 @@ It is an olympiad inequality comparing the area with the sides; AMC and AIME que
 "steiner-lehmus": String.raw`
 ## Key forms
 - $t_b^2 = ac\left[1 - \left(\frac{b}{a + c}\right)^2\right]$ — the bisector from $B$, by the bisector length formula
-- $t_b^2 - t_c^2 = \dfrac{a(c - b)(a + b + c)(a^3 + a^2b + a^2c + 3abc + b^2c + bc^2)}{(a + b)^2(a + c)^2}$ — every factor but $c - b$ is positive
+- $t_b^2 - t_c^2 = \frac{a(c - b)(a + b + c)(a^3 + a^2b + a^2c + 3abc + b^2c + bc^2)}{(a + b)^2(a + c)^2}$ — every factor but $c - b$ is positive
 - $B > C \iff t_b < t_c$ — the larger angle has the shorter bisector
 
 ## Conditions
@@ -8887,7 +8887,7 @@ A classical olympiad result, quoted to conclude that a triangle is isosceles; co
 `,
 "cevian-nest": String.raw`
 ## Key forms
-- $\dfrac{BX'}{X'C} = \dfrac{FX}{XE} \cdot \dfrac{AB}{AF} \cdot \dfrac{AE}{AC}$ — where line $AX$ meets $BC$ at $X'$, from two area ratios
+- $\frac{BX'}{X'C} = \frac{FX}{XE} \cdot \frac{AB}{AF} \cdot \frac{AE}{AC}$ — where line $AX$ meets $BC$ at $X'$, from two area ratios
 - the converse: if $AX$, $BY$, $CZ$ concur, then so do $DX$, $EY$, $FZ$
 
 ## Conditions
@@ -9046,8 +9046,8 @@ An AMC 8 and AMC 10 problem, often phrased as a probability or a fraction of pai
 "angle-bisectors-of-lines": String.raw`
 ## Key forms
 - $m = \frac34 \to m' = \frac13$, $\ m = \frac43 \to m' = \frac12$, $\ m = \frac{5}{12} \to m' = \frac15$, $\ m = \frac{12}{5} \to m' = \frac23$ — the bisector of the $x$-axis and a slope from a Pythagorean triple
-- $m' = \dfrac{m}{1 + \sqrt{1 + m^2}}$ — the same slope with the root in the denominator, from $\tan\frac\theta2 = \frac{\sin\theta}{1 + \cos\theta}$
-- $m' = \dfrac{m_1m_2 - 1 \pm \sqrt{(1 + m_1^2)(1 + m_2^2)}}{m_1 + m_2}$ — the two bisectors of lines with slopes $m_1$ and $m_2$, for $m_1 + m_2 \ne 0$
+- $m' = \frac{m}{1 + \sqrt{1 + m^2}}$ — the same slope with the root in the denominator, from $\tan\frac\theta2 = \frac{\sin\theta}{1 + \cos\theta}$
+- $m' = \frac{m_1m_2 - 1 \pm \sqrt{(1 + m_1^2)(1 + m_2^2)}}{m_1 + m_2}$ — the two bisectors of lines with slopes $m_1$ and $m_2$, for $m_1 + m_2 \ne 0$
 - the two bisectors are perpendicular: their slopes multiply to $-1$
 
 ## Conditions
@@ -9073,7 +9073,7 @@ It appears on the AMC 12 and the AIME when a circle is tangent to two lines thro
 "diagonal-angle-from-sides": String.raw`
 ## Key forms
 - $\vec{AC}\cdot\vec{BD} = \frac12\left(b^2 + d^2 - a^2 - c^2\right)$ — the signed form, with $a = AB$, $b = BC$, $c = CD$, $d = DA$
-- $\tan\theta = \dfrac{4K}{\left|a^2 + c^2 - b^2 - d^2\right|}$ — the angle from the four sides and the area $K$
+- $\tan\theta = \frac{4K}{\left|a^2 + c^2 - b^2 - d^2\right|}$ — the angle from the four sides and the area $K$
 - $a^2 + c^2 = b^2 + d^2 \iff AC \perp BD$ — the test for perpendicular diagonals
 - $16K^2 = 4d_1^2d_2^2 - \left(a^2 + c^2 - b^2 - d^2\right)^2$ — the area from the sides and the diagonals, by $\sin^2\theta + \cos^2\theta = 1$
 
@@ -9135,7 +9135,7 @@ Uncommon; it appears when squares are erected on a triangle's sides, sometimes i
 `,
 "parallel-sided-hexagon": String.raw`
 ## Key forms
-- $s = \dfrac{abc}{ab + bc + ca}$ — the same formula solved for $s$, a third of the harmonic mean of $a$, $b$, $c$
+- $s = \frac{abc}{ab + bc + ca}$ — the same formula solved for $s$, a third of the harmonic mean of $a$, $b$, $c$
 - $a = \frac sb a + s + \frac sc a$ — the side of length $a$, on line $AB$, as two corner pieces and the hexagon's side $AB$
 - $[ABCDEF] = T\left(1 - \frac{s^2}{a^2} - \frac{s^2}{b^2} - \frac{s^2}{c^2}\right)$ — the area, with $T$ the triangle's area
 - $a = b = c \implies s = \frac a3$ — the regular hexagon, inside an equilateral triangle of three times its side
@@ -9949,8 +9949,8 @@ Rare but memorable on the AMC and AIME: a beam of light in a cube, or a path in 
 Object.assign(window.MATH_DETAILS, {
 "cone-insphere": String.raw`
 ## Key forms
-- $r = \dfrac{[PAB]}{s}$ — the radius of the largest sphere in a cone is the inradius of the section $PAB$ through the vertex, perpendicular to the base, through its center
-- $r = \dfrac{Rh}{R + \ell}$ with $\ell = \sqrt{R^2 + h^2}$ — a right cone of base radius $R$ and height $h$
+- $r = \frac{[PAB]}{s}$ — the radius of the largest sphere in a cone is the inradius of the section $PAB$ through the vertex, perpendicular to the base, through its center
+- $r = \frac{Rh}{R + \ell}$ with $\ell = \sqrt{R^2 + h^2}$ — a right cone of base radius $R$ and height $h$
 - $AT = s - PB$ — where the sphere touches the base: the incircle's point of contact $T$ on $AB$
 - $\rho = \sqrt{R_1R_2}$ — the sphere in a frustum with base radii $R_1$ and $R_2$, the incircle of its trapezoid section
 
@@ -9984,7 +9984,7 @@ Object.assign(window.MATH_DETAILS, {
 "parallel-lines-height-change": String.raw`
 ## Key forms
 - $\vec d_{CD}=k\vec d_{AB}\ \Longrightarrow\ h_D-h_C=k(h_B-h_A)$ — proportional horizontal displacements
-- $\dfrac{h_B-h_A}{\lVert\vec d_{AB}\rVert}=\dfrac{h_D-h_C}{\lVert\vec d_{CD}\rVert}$ for $k\gt0$ — equal slopes in the same direction
+- $\frac{h_B-h_A}{\lVert\vec d_{AB}\rVert}=\frac{h_D-h_C}{\lVert\vec d_{CD}\rVert}$ for $k\gt0$ — equal slopes in the same direction
 
 ## Conditions
 All four points lie on one nonvertical plane. Here $h_P$ is the height of point $P$ and $\vec d_{PQ}$ is the vector from the horizontal projection of $P$ to that of $Q$. Use nonzero runs when dividing. The multiplier $k$ is negative for opposite directions.
