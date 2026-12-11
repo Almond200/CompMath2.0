@@ -4,10 +4,13 @@
   'use strict';
   const activity = typeof module === 'undefined' ? null : require('./learning-activity');
   const KEY = 'mq-arena', BASE = 1500, DAY = 86400000;
-  const PLACEMENT_SIZE = 10, LEGACY_PLACEMENT_SIZE = 12, SUBJECT_PROVISIONAL = 6;
+  // Placement has 15 problems (owner, 2026-12-11). New placement answers record that size; a placement
+  // finished earlier (ten problems, or twelve before that) carries no size and keeps its baseline at ten.
+  const PLACEMENT_SIZE = 15, EARLIER_PLACEMENT_SIZE = 10, LEGACY_PLACEMENT_SIZE = 12, SUBJECT_PROVISIONAL = 6;
+  const MAX_SESSION_LENGTH = Math.max(PLACEMENT_SIZE, LEGACY_PLACEMENT_SIZE);
   const SUBJECTS = ['alg','cp','geo','nt'];
   // Questions near the estimate are most informative. The outer pairs cover a broad starting range.
-  const PLACEMENT_OFFSETS = [0,-350,350,0,-200,200,0,-100,100,0];
+  const PLACEMENT_OFFSETS = [0,-350,350,0,-250,250,0,-150,150,0,-100,100,0,-50,50];
   const PACES = { warmup: -200, matched: 50, stretch: 200 };
   const LENGTHS = [2, 3, 5];
   const canonical = id => root.ProblemCatalog?.canonicalId(root.MATH_PROBLEM_CATALOG, id) || id;
@@ -55,9 +58,10 @@
       e && validId(e.slug) && validId(e.identity) && validId(e.session) && Number.isFinite(e.at) &&
       Number.isFinite(e.elo) && Array.isArray(e.subjects) && e.subjects.every(validId) &&
       outcomes.includes(e.outcome) && typeof e.answer === 'string' && optionalText(e.firstMiss) &&
-      optionalText(e.invalidDraft) && (e.focus == null || validId(e.focus)) && optionalFlag(e.external) && (e.limitMs == null || Number.isFinite(e.limitMs))) ||
+      optionalText(e.invalidDraft) && (e.focus == null || validId(e.focus)) && optionalFlag(e.external) && (e.limitMs == null || Number.isFinite(e.limitMs)) &&
+      (e.placementSize == null || Number.isInteger(e.placementSize) && e.placementSize > 0)) ||
       (s != null && !(validId(s.id) && Number.isFinite(s.updated) && validId(s.focus) &&
-        validPace(s.pace) && Number.isInteger(s.length) && s.length > 0 && s.length <= LEGACY_PLACEMENT_SIZE && typeof s.placement === 'boolean' &&
+        validPace(s.pace) && Number.isInteger(s.length) && s.length > 0 && s.length <= MAX_SESSION_LENGTH && typeof s.placement === 'boolean' &&
         typeof s.closed === 'boolean' && (!s.last || validId(s.last)) &&
         (!s.slot || validDraft(s.slot)) && (!s.round || validRound(s.round,s.placement))))) {
       throw Error('This Arena record could not be read.');
@@ -160,15 +164,16 @@
   function placementStats(state) {
     const items = state.session.round?.items || [];
     return ratings([...state.events, ...items.filter(answered).map(item => ({
-      ...item, session:state.session.id, placement:true
+      ...item, session:state.session.id, placement:true, placementSize:PLACEMENT_SIZE
     }))], state.session.id);
   }
   function placementLength(state) {
     const s = state.session;
-    if (!s?.placement || s.closed || !s.round?.adaptive || s.round.items.length >= s.length) return s?.length;
+    if (!s?.placement || s.closed || !s.round?.adaptive) return s?.length;
     const needed = PLACEMENT_SIZE - ratings(state.events,s.id).overall.count;
-    // Keep a problem the learner already opened, as well as all earlier work.
-    return Math.max(s.round.items.length, Math.min(s.length, needed));
+    // A placement saved under an earlier size (ten, or twelve) takes the current size, so its answers and the
+    // size they record agree. Keep a problem the learner already opened, as well as all earlier work.
+    return Math.max(s.round.items.length, needed);
   }
   function openRound(state, id, problems, now = Date.now()) {
     const s = state.session;
@@ -231,7 +236,7 @@
         (item.draft !== item.firstMiss && judge(item.slug, item.draft)) || (item.firstMiss ? {outcome:'incorrect', answer:''} : {outcome:'unanswered', answer:''});
       addEvent(state, item, item.subjects, result.outcome, result.answer, {
         limitMs:s.placement ? 0 : s.round.limitMs, timedOut, ...(s.placement ? {} : {focus:s.focus}),
-        ...(item.external ? {external:true} : {}), ...(s.placement ? {placement:true} : {}),
+        ...(item.external ? {external:true} : {}), ...(s.placement ? {placement:true, placementSize:PLACEMENT_SIZE} : {}),
         ...(item.firstMiss ? {firstMiss:item.firstMiss} : {}), ...(result.outcome === 'unanswered' && item.draft ? {invalidDraft:item.draft} : {})
       }, timedOut ? s.round.deadline : now);
     }
@@ -256,7 +261,7 @@
     if (!['correct', 'incorrect', 'seen'].includes(outcome) || !s || s.id !== sessionId || s.closed || s.round || !remaining(state) || s.slot?.slug !== problem.slug ||
         state.events.some(e => canonical(e.identity) === canonical(problem.identity))) return false;
     addEvent(state, problem, subjects, outcome, answer, s.placement ?
-      {placement:true, ...(s.slot.firstMiss ? {firstMiss:s.slot.firstMiss} : {})} : {});
+      {placement:true, placementSize:PLACEMENT_SIZE, ...(s.slot.firstMiss ? {firstMiss:s.slot.firstMiss} : {})} : {});
     s.slot = null;
     s.last = outcome === 'seen' ? null : problem.slug;
     s.closed = !remaining(state);
@@ -309,7 +314,8 @@
         }
         const end = ends.get(event.session);
         // A saved placement can span several submissions under the old rules.
-        if (end.index === i && !end.nextPlacement && event.session !== incompleteId && evidence.length >= PLACEMENT_SIZE) {
+        if (end.index === i && !end.nextPlacement && event.session !== incompleteId &&
+            evidence.length >= (event.placementSize ?? EARLIER_PLACEMENT_SIZE)) {
           baseline = {rating,event};
           for (const id of SUBJECTS) subjects.set(id,track(rating));
         }

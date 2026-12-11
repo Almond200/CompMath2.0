@@ -7,7 +7,8 @@ global.MATH_PROBLEM_CATALOG = { aliases: { 'amc12-twin': 'amc10-original' } };
 const state = A.merge(null, null);
 A.start(state, 'geo', 'stretch', 3);
 const session = state.session.id;
-assert.deepEqual([state.session.focus, state.session.pace, state.session.length], ['mixed','matched',10]);
+assert.deepEqual([state.session.focus, state.session.pace, state.session.length], ['mixed','matched',A.PLACEMENT_SIZE]);
+assert.equal(A.PLACEMENT_SIZE, 15, 'placement has fifteen problems (owner, 2026-12-11)');
 state.session.length = 6; // A saved session from the sequential placement flow.
 const problem = (slug, elo = 1500, subjects = ['geo']) => ({ slug, identity: A.canonical(slug), elo, subjects });
 function attempt(p, outcome, subjects = p.subjects) {
@@ -38,6 +39,8 @@ placed.events.push(...Array.from({length:6},(_,i) => ({
   ...state.events[i+1], slug:'extension-'+i, identity:'extension-'+i, session:'placement-set', at:state.events.at(-1).at+i+1,
   elo:1200+i*200, placement:true
 })));
+// These answers were saved before placement grew to fifteen, so they carry no placement size.
+placed.events = placed.events.map(({placementSize, ...event}) => event);
 assert.equal(stats.baseline, null, 'an old six-question placement does not set the new baseline');
 const calibrated = A.ratings(placed.events);
 assert(calibrated.baseline);
@@ -155,9 +158,12 @@ async function checkHistory() {
   A.openRound(single,setId,mixed.slice(0,1),now);
   const legacy = structuredClone(single);
   legacy.session.length = 12;
-  assert.equal(A.placementLength(A.merge(legacy,null)),10,'an active twelve-question placement can shorten to ten');
-  legacy.session.round.items.push(...Array.from({length:10},(_,i) => ({...problem('legacy-'+i),draft:i === 9 ? 'B' : ''})));
-  assert.equal(A.placementLength(legacy),11,'a question already opened survives shortening');
+  assert.equal(A.placementLength(A.merge(legacy,null)),A.PLACEMENT_SIZE,'an active twelve-question placement takes the current size');
+  const earlier = structuredClone(single);
+  earlier.session.length = 10;
+  assert.equal(A.placementLength(earlier),A.PLACEMENT_SIZE,'an active ten-question placement grows to fifteen');
+  legacy.session.round.items.push(...Array.from({length:A.PLACEMENT_SIZE},(_,i) => ({...problem('legacy-'+i),draft:i === A.PLACEMENT_SIZE-1 ? 'B' : ''})));
+  assert.equal(A.placementLength(legacy),A.PLACEMENT_SIZE+1,'a question already opened is kept');
   const initial = A.placementStats(single).overall.rating;
   assert.equal(A.advancePlacement(single,setId,0,mixed[1],now),false);
   A.checkRoundAnswer(single,setId,'mix-0',{outcome:'incorrect',answer:'A'},now);
@@ -178,13 +184,16 @@ async function checkHistory() {
   assert.equal(single.events[0].outcome,'correct');
   assert.equal(single.events[0].firstMiss,'A');
   assert.equal(A.ratings(single.events).baseline.event.session,setId);
+  assert(single.events.every(e => e.placementSize === A.PLACEMENT_SIZE), 'new placement answers record the placement size');
+  assert.equal(A.ratings(single.events.slice(0,10)).baseline,null,'ten answers do not finish a fifteen-problem placement');
+  assert(A.ratings(single.events.slice(0,10).map(({placementSize,...e}) => e)).baseline,'a ten-problem placement finished earlier keeps its baseline');
   assert.equal(A.ratings(single.events.map(e => ({...e,outcome:'unanswered',answer:''}))).baseline,null);
   const partial = {version:1,session:null,events:single.events.slice(0,4).map((e,i)=>
     i === 3 ? {...e,outcome:'unanswered',answer:''} : e)};
   A.start(partial,'geo','matched',5);
-  assert.equal(partial.session.length,7,'only remaining placement problems are generated');
+  assert.equal(partial.session.length,A.PLACEMENT_SIZE-3,'only remaining placement problems are generated');
   A.openRound(partial,partial.session.id,[problem('fresh-placement')]);
-  assert.equal(partial.session.length,7);
+  assert.equal(partial.session.length,A.PLACEMENT_SIZE-3);
   assert.equal(A.submitRound(partial,partial.session.id,()=>null),false,'unfinished placement cannot submit');
   assert.equal(partial.session.closed,false);
   assert.equal(A.ratings(partial.events).overall.count,3,'legacy blank placement problems do not supply placement evidence');
