@@ -4280,7 +4280,7 @@ window.MATH_EXTRA_KEYS = {
   "2020-columbus-state-tournament-36": "C",
   "2020-columbus-state-tournament-37": "E",
   "2020-columbus-state-tournament-38": "E",
-  "2020-columbus-state-tournament-39": "E",
+  "2020-columbus-state-tournament-39": "D",
   "2020-columbus-state-tournament-4": "B",
   "2020-columbus-state-tournament-40": "B",
   "2020-columbus-state-tournament-41": "B",
@@ -5455,6 +5455,7 @@ window.MATH_EXTRA_KEYS = {
   "2015-columbus-state-tournament-31": "Practice ruling. The printed angles and lengths are incompatible. The angles give BD/AD ≈ 2.879 and the lengths give BD/AD = 3."
  },
  "notes": {
+  "2020-columbus-state-tournament-39": "The key gives E, which counts all seven solutions of 7x/2 = π/2 + kπ in [0, 2π]. At x = π both tan(x/2) and cot 3x are undefined, so the equation has 6 solutions.",
   "2015-utah-state-math-contest-junior-16": "The official solution requires only 3x − 2 ≥ 0 and gives D. The radicand is (x² − 1)(3x − 2), so x = 0 and x = −1 are also in the domain, which is [−1, 2/3] ∪ (1, ∞). Only B holds for every x in the domain.",
   "2015-utah-state-math-contest-senior-14": "The official solution requires only 3x − 2 ≥ 0 and gives D. The radicand is (x² − 1)(3x − 2), so x = 0 and x = −1 are also in the domain, which is [−1, 2/3] ∪ (1, ∞). Only B holds for every x in the domain.",
   "2020-utah-state-math-contest-senior-4": "With b = 0 and a = 1, A is the line x = 1, but B still requires √y to be defined, so A ∩ B = {(1, y) | y ≥ 0}, which is none of A to D. The official C reads 0·√y as 0 for every y. Practice credits both.",

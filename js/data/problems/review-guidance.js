@@ -13864,5 +13864,47 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2020-columbus-state-tournament-39": {
+    "practiceCard": "reduction-identities",
+    "insight": "Rewrite cot 3x as tan(π/2 − 3x). Two tangents are equal exactly when their angles differ by a multiple of π, so x/2 = π/2 − 3x + kπ.",
+    "check": "The candidates are x = (2k+1)π/7. Check each one in the original equation: at x = π both tan(x/2) and cot 3x are undefined, so it is not a solution.",
+    "diagnostic": {
+      "question": "Which step in counting the solutions needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Writing cotangent as a tangent",
+          "task": "Write cot θ as a tangent of another angle, and check your formula at θ = π/6.",
+          "card": "reduction-identities"
+        },
+        "starting": {
+          "label": "Solving tan A = tan B",
+          "task": "Find every solution of tan A = tan(π/5) and explain why the angles differ by a multiple of π, not 2π."
+        },
+        "recognition": {
+          "label": "Turning the equation into one cosine",
+          "task": "Cross-multiply to sin(x/2) sin 3x = cos(x/2) cos 3x and write the difference as a single cosine."
+        },
+        "carelessness": {
+          "label": "Keeping a point where the equation is undefined",
+          "task": "List the x in [0, 2π] where tan(x/2) or cot 3x is undefined, and remove any candidate on that list."
+        },
+        "timing": {
+          "label": "Counting the values in the interval",
+          "task": "Find every integer k with 0 ≤ (2k+1)π/7 ≤ 2π, and count them before checking the domain."
+        },
+        "connect": {
+          "label": "I understood the steps but could not connect them.",
+          "task": "Write the general solution first, list the candidates in [0, 2π], then test each candidate in the original equation."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you squared or multiplied through by a denominator, check every candidate in the original equation at the end."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

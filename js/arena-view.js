@@ -135,7 +135,7 @@
     draw();
   }
   const rules = `<details class="arena-rules"><summary>How ratings work</summary>
-    <p>Placement is untimed. The next problem adapts to how you answered the previous ones. You get two tries per problem in placement and in rated sets. Each result is compared with that problem’s own Elo. A first-try solve earns full rating credit. A second-try solve earns half, or a tenth on a multiple-choice question, where a second guess is often lucky.</p>
+    <p>Placement is untimed. The next problem adapts to how you answered the previous ones. You get two tries per problem in placement and in rated sets. Each result is compared with that problem’s own Elo. A first-try solve earns full rating credit and a second-try solve half. Multiple-choice questions allow for guessing: a first-try solve earns half the usual gain, and a second-try solve lowers your rating a little, less than a miss. Arena serves a multiple-choice question only when no typed-answer question fits your level.</p>
     <p>The placement set establishes a provisional starting rating for all four subjects. Later sets update each subject independently. Each subject stays provisional until you correctly answer ${A.SUBJECT_PROVISIONAL} rated problems in that subject. Overall Elo stays provisional while any subject rating is provisional.</p>
     <p>Rated sets share one timer across all problems. Each problem adds 3 to 20 minutes based on its difficulty. The same timing scale applies to every subject. Submitting grades any saved answers. Unanswered problems count as misses.</p>
     <p>Each problem updates the subjects it covers. Overall Elo is the average of your three lowest subject ratings. Solving a harder problem earns more Elo, and missing an easier one costs more. Early ratings adjust faster. The minimum rating is 0 Elo.</p></details>`;
@@ -294,7 +294,7 @@
         `<p>Take one set of ${placementTotal} problems across a range of difficulties. Your starting Elo applies to all four subjects.</p>
         ${placementCompleted ? `<small>${placementCompleted} of ${placementTotal} placement problems completed</small>` : ''}`}</div>
       ${placed ? trendPlot('Overall') :
-        `<div class="arena-placement"><h4>How placement works</h4><p>You get two tries per problem. A second-try solve earns half credit toward your placement rating, or a tenth on a multiple-choice question. Save and exit whenever you need a break.</p></div>`}
+        `<div class="arena-placement"><h4>How placement works</h4><p>You get two tries per problem. A second-try solve earns half credit toward your placement rating. On a multiple-choice question a first-try solve earns half the usual gain, and a second-try solve lowers the estimate a little, less than a miss. Save and exit whenever you need a break.</p></div>`}
       ${placed ? `<div class="arena-metrics">
         <div><strong>${number(setPoints(stats.points).reduce((max,p) => Math.max(max, p.rating), stats.baseline.rating))}</strong><small>Peak Elo</small></div>
         ${postPlacement.length ? `<div><strong>${new Set(postPlacement.map(p => p.event.session)).size}</strong><small>Rated sets</small></div>` : ''}</div>

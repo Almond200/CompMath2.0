@@ -15,17 +15,27 @@
   const blank = () => ({ version: 1, events: [], session: null });
   const validPace = pace => Object.hasOwn(PACES, pace);
   const outcomes = ['correct', 'incorrect', 'seen', 'unanswered'];
-  // A second-try solve earns half credit. On a multiple-choice question it earns much less: after one
-  // wrong letter, a guess among the rest is right often enough that the solve says little (owner, 2026-11-29).
-  const SECOND_TRY = 0.5, SECOND_TRY_CHOICE = 0.1;
-  function multipleChoice(event) {
+  // A typed answer earns full credit on the first try and half on the second. A multiple-choice question
+  // is discounted for guessing (owner, 2026-12-11): a first-try solve earns only CHOICE_GAIN of the usual
+  // gain, and a second-try solve, which a guess among the remaining letters often finds, costs
+  // CHOICE_RETRY_LOSS of a miss instead of earning anything. A pure guesser on five choices gains only on
+  // problems far above their rating (expected score below about 0.13).
+  const SECOND_TRY = 0.5, CHOICE_GAIN = 0.5, CHOICE_RETRY_LOSS = 0.4;
+  // True or false from the answer keys when they are loaded; null when they are not.
+  function choiceProblem(slug) {
     const grade = root.PracticeSessions;
-    if (grade?.choiceAnswers && event.slug && grade.officialKey?.(event.slug) != null)
-      return grade.choiceAnswers(event.slug).length > 0 || grade.allowsMultipleChoices(event.slug);
-    return /^[A-F]{1,6}$/.test(String(event.firstMiss || '').trim());
+    if (!grade?.choiceAnswers || !slug || grade.officialKey?.(slug) == null) return null;
+    return grade.choiceAnswers(slug).length > 0 || grade.allowsMultipleChoices(slug);
   }
-  const resultScore = event => event.outcome !== 'correct' ? 0 :
-    !event.firstMiss ? 1 : multipleChoice(event) ? SECOND_TRY_CHOICE : SECOND_TRY;
+  const isLetter = text => /^[A-F]{1,6}$/.test(String(text || '').trim());
+  const multipleChoice = event => choiceProblem(event.slug) ?? isLetter(event.firstMiss);
+  const resultScore = event => event.outcome !== 'correct' ? 0 : !event.firstMiss ? 1 : SECOND_TRY;
+  // The signed result that a rating update multiplies by K: the score minus the expected score.
+  function residual(event, rating) {
+    const p = expected(rating, event.elo);
+    if (event.outcome !== 'correct' || !multipleChoice(event)) return resultScore(event) - p;
+    return event.firstMiss ? -CHOICE_RETRY_LOSS * p : CHOICE_GAIN * (1 - p);
+  }
   const answered = event => event.outcome === 'correct' || event.outcome === 'incorrect';
   const optionalFlag = value => value == null || typeof value === 'boolean';
   const optionalText = value => value == null || typeof value === 'string';
@@ -260,7 +270,7 @@
     let low = BASE - span, high = BASE + span;
     while (high - low > 0.125) {
       const rating = (low + high) / 2;
-      const score = evidence.reduce((sum, e) => sum + resultScore(e) - expected(rating,e.elo), 0);
+      const score = evidence.reduce((sum, e) => sum + residual(e, rating), 0);
       if (scale * score > (rating - BASE) / variance) low = rating;
       else high = rating;
     }
@@ -270,7 +280,7 @@
     const win = Number(event.outcome === 'correct');
     t.count++;
     t.wins += win;
-    if (k) t.rating = Math.max(0, Math.round(t.rating + k * (resultScore(event) - expected(t.rating,event.elo))));
+    if (k) t.rating = Math.max(0, Math.round(t.rating + k * residual(event, t.rating)));
   }
   function ratings(events, incompleteId) {
     const overall = track(), subjects = new Map(), points = [], evidence = [];
@@ -360,7 +370,10 @@
       // Use the weak-topic preference only inside the normal difficulty band.
       const inRange = placement || Math.abs(p.elo - center) <= 100;
       const targeted = inRange && !placement && weakTopics?.size && p.tree?.some(id => weakTopics.has(id));
-      const priority = targeted ? 2 : inRange ? 1 : 0;
+      // Multiple-choice questions come last within the band: guessing makes them weaker evidence, so they
+      // are served only when no typed-answer question fits (owner, 2026-12-11).
+      const typed = !(p.choice ?? choiceProblem(p.slug));
+      const priority = (inRange ? 4 : 0) + (typed ? 2 : 0) + (targeted ? 1 : 0);
       if (priority < bestPriority) continue;
       const coverage = subjects.length ? Math.min(...subjects.map(id => stats.subjects.get(id)?.count || 0)) : 0;
       const penalty = focus === 'mixed' ? Math.min(coverage, 5) * (placement ? 35 : 4) : 0;

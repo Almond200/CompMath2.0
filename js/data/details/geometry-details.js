@@ -758,6 +758,7 @@ An AIME workhorse: problems give distances from vertices to touch points and exp
 - $\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C} = 2R$
 - a chord of a circle of radius $R$ seen at inscribed angle $\theta$ has length $2R\sin\theta$
 - $a : b : c = \sin A : \sin B : \sin C$
+- $\cos 2A = 1 - \dfrac{a^2}{2R^2}$ — the double angle at a vertex from the opposite side and the circumradius
 
 ## Conditions
 Any triangle, with $R$ its circumradius. Given two sides and an angle not between them, $\sin A = \sin(180^\circ - A)$ allows two triangles.
@@ -771,9 +772,12 @@ Draw the circumcircle, with center $O$ and radius $R$, and look at side $a = BC$
 
 If $A$ is obtuse, $A'$ lands on the other arc and the inscribed angle there is $180^\circ - A$, which has the same sine. Nothing about side $a$ was special, so the same argument gives $\frac{b}{\sin B} = 2R$ and $\frac{c}{\sin C} = 2R$, and all three ratios agree.
 
+The double-angle form is the same fact squared. Since $\cos 2A = 1 - 2\sin^2 A$ and $\sin A = \frac{a}{2R}$, $$\cos 2A = 1 - 2\cdot\frac{a^2}{4R^2} = 1 - \frac{a^2}{2R^2}.$$ It also has a picture: the central angle $BOC$ is $2A$ when $A$ is acute (and $360^\circ - 2A$ when $A$ is obtuse, with the same cosine), so the [[law-of-cosines|Law of Cosines]] in the isosceles triangle $OBC$ with legs $R$ gives $a^2 = 2R^2 - 2R^2\cos 2A$, the same equation.
+
 ## Useful observations
 - Triangles inscribed in one circle share the same $2R$, so a single side and its opposite angle fix every chord in the figure.
 - The larger side faces the larger angle, since sine increases on $(0^\circ, 90^\circ]$ and an obtuse angle is the largest in its triangle.
+- The double-angle form gives $\cos 2A$ without finding $A$, which is what a sum such as $\cos 2A + \cos 2B + \cos 2C$ over a triangle of known sides and circumradius needs.
 - The ratio form compares two cevians or two pieces of a side through sines alone, which is the Ratio Lemma $\frac{BD}{DC} = \frac{AB\sin\angle BAD}{AC\sin\angle DAC}$.
 - With two sides and a non-included angle, a second triangle exists exactly when the given angle is acute and the side opposite it is shorter than the other given side but longer than the height.
 
@@ -5958,16 +5962,19 @@ A recurring AMC and early AIME optimization one-liner; knowing the maximum is ex
 "triangle-sin2-sum-ratio": String.raw`
 ## Key forms
 - $\dfrac{\sin 2A + \sin 2B + \sin 2C}{\sin A + \sin B + \sin C} = \dfrac{2r}{R}$ — the ratio depends only on the radii
-- $\sin 2A + \sin 2B + \sin 2C = 4\sin A\sin B\sin C = \dfrac{2[ABC]}{R^2}$ — the numerator
+- $\sin 2A + \sin 2B + \sin 2C = 4\sin A\sin B\sin C$ — the numerator, by sum-to-product
+- $\sin 2A + \sin 2B + \sin 2C = \dfrac{2[ABC]}{R^2} = \dfrac{abc}{2R^3}$ — cut the triangle at its circumcenter into three isosceles pieces with legs $R$ and apex angles $2A$, $2B$, $2C$, each of area $\frac12R^2\sin 2A$, and add; the side form uses $[ABC] = \frac{abc}{4R}$
 - $\sin A + \sin B + \sin C = \dfrac sR = 4\cos\frac A2\cos\frac B2\cos\frac C2$ — the denominator
 
 ## Conditions
-$A$, $B$, $C$ are the angles of a triangle, with inradius $r$, circumradius $R$, and semiperimeter $s$.
+$A$, $B$, $C$ are the angles of a triangle with opposite sides $a$, $b$, $c$, area $[ABC]$, inradius $r$, circumradius $R$, and semiperimeter $s$.
 
 ## Why it works
 For the numerator, sum-to-product gives $\sin 2A + \sin 2B = 2\sin(A + B)\cos(A - B) = 2\sin C\cos(A - B)$, and $\sin 2C = 2\sin C\cos C = -2\sin C\cos(A + B)$. Adding,
 $$2\sin C\bigl[\cos(A - B) - \cos(A + B)\bigr] = 4\sin A\sin B\sin C.$$
 With $\sin A = \frac{a}{2R}$ this is $\frac{abc}{2R^3}$, and $abc = 4R[ABC]$ turns it into $\frac{2[ABC]}{R^2}$.
+
+The same numerator also comes from dividing the area at the circumcenter $O$. When the triangle is acute, $O$ lies inside it and cuts it into $OBC$, $OCA$, and $OAB$, isosceles with legs $R$ and apex angles $2A$, $2B$, and $2C$ (the central angle on an arc is twice the inscribed angle). Each piece has area $\frac12R^2\sin 2A$ by the sine area formula, so adding the three and dividing by $\frac12R^2$ gives $$\sin 2A + \sin 2B + \sin 2C = \frac{2[ABC]}{R^2}.$$ When $A$ is obtuse, $O$ lies outside, beyond $BC$, and the area is $[OCA] + [OAB] - [OBC]$; the angle $BOC$ is then $360^\circ - 2A$, and $\sin 2A = -\sin(360^\circ - 2A)$ is negative, so the same formula holds with the sign doing the subtraction. A right angle puts $O$ on the hypotenuse, where $\sin 2A = 0$. With $[ABC] = 2R^2\sin A\sin B\sin C$ ([[trig-area-circumradius|the area from the circumradius]]) the right side is $4\sin A\sin B\sin C$ again, and with $[ABC] = \frac{abc}{4R}$ it is $\frac{abc}{2R^3}$.
 
 For the denominator, $\sin A + \sin B + \sin C = \frac{a + b + c}{2R} = \frac sR$. In product form, $\sin A + \sin B = 2\cos\frac C2\cos\frac{A - B}2$ and $\sin C = 2\cos\frac C2\cos\frac{A + B}2$, and adding the two cosines gives $4\cos\frac A2\cos\frac B2\cos\frac C2$.
 

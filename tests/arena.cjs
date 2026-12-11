@@ -236,12 +236,33 @@ async function checkHistory() {
   const half = A.ratings([...placed.events,{...newAnswer,firstMiss:'A'}]);
   assert(half.subjects.get('geo').rating > weaker.subjects.get('geo').rating);
   assert(half.subjects.get('geo').rating < updated.subjects.get('geo').rating);
-  // A second-try multiple-choice solve is mostly a guess: it earns a tenth of a win, a typed answer half.
+  // A second-try multiple-choice solve is mostly a guess: it costs a little rating, less than a miss;
+  // a typed second try earns half a win.
   const typedRetry = A.ratings([...placed.events,{...newAnswer,firstMiss:'12'}]);
-  assert(typedRetry.subjects.get('geo').rating > half.subjects.get('geo').rating);
-  assert(half.subjects.get('geo').rating < typedRetry.subjects.get('geo').rating);
-  const geoOf = r => r.subjects.get('geo').rating, missGeo = geoOf(weaker);
-  assert(geoOf(half) - missGeo < (geoOf(typedRetry) - missGeo) / 3, 'a multiple-choice retry is close to a miss');
+  const geoOf = r => r.subjects.get('geo').rating, missGeo = geoOf(weaker), base = calibrated.baseline.rating;
+  assert(geoOf(typedRetry) > base, 'a typed second try gains');
+  assert(geoOf(half) < base && geoOf(half) > missGeo, 'a multiple-choice second try loses, but less than a miss');
+  assert(base - geoOf(half) <= 0.5 * (base - missGeo), 'it loses well under a miss (rounded to whole Elo)');
+  // With the answer keys loaded, a first-try multiple-choice solve gains less than a typed one.
+  global.PracticeSessions = {officialKey: slug => slug.startsWith('mc-') ? 'B' : '7',
+    choiceAnswers: slug => slug.startsWith('mc-') ? ['B'] : [], allowsMultipleChoices: () => false};
+  const typedFirst = A.ratings([...placed.events,{...newAnswer,slug:'typed-1',identity:'typed-1'}]);
+  const choiceFirst = A.ratings([...placed.events,{...newAnswer,slug:'mc-1',identity:'mc-1'}]);
+  const choiceMiss = A.ratings([...placed.events,{...newAnswer,slug:'mc-1',identity:'mc-1',outcome:'incorrect'}]);
+  const choiceRetry = A.ratings([...placed.events,{...newAnswer,slug:'mc-1',identity:'mc-1',firstMiss:'C'}]);
+  assert(geoOf(choiceFirst) > base && geoOf(choiceFirst) - base < geoOf(typedFirst) - base, 'limited first-try gain');
+  assert.equal(geoOf(choiceMiss), missGeo, 'a multiple-choice miss costs what any miss costs');
+  assert(geoOf(choiceRetry) < base && geoOf(choiceRetry) > missGeo);
+  // Selection serves a typed-answer question in the band before any multiple-choice one.
+  const band = [{slug:'mc-near',identity:'mc-near',elo:base},{slug:'typed-near',identity:'typed-near',elo:base+90},
+    {slug:'typed-far',identity:'typed-far',elo:base+400}];
+  const pickSession = {focus:'geo',pace:'matched',placement:false,length:3};
+  const statsNow = A.ratings(placed.events);
+  for (let i = 0; i < 5; i++)
+    assert.equal(A.choose(band,new Set(),statsNow,pickSession,() => ['geo'],Math.random).slug,'typed-near');
+  assert.equal(A.choose(band.filter(p => p.slug !== 'typed-near'),new Set(),statsNow,pickSession,() => ['geo'],Math.random).slug,
+    'mc-near','with no typed question in the band, a multiple-choice one in the band beats a far typed one');
+  delete global.PracticeSessions;
   const retryStudy = A.recommendations([{kind:'problem',source:'arena',item:'retry',outcome:'correct',retry:true,at:nowForStudy}],
     () => ({tree:['geo.retry']}),nowForStudy);
   assert.equal(retryStudy[0].examples[0].item,'retry');

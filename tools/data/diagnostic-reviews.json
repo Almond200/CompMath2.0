@@ -4763,5 +4763,20 @@
       "elo": 1500,
       "reason": "Unchanged. Three standard substitutions (x=0, x=y=1, y=1) and a check, with one trap (the constant 1), at the level of the 1500 anchors."
     }
+  },
+  "2020-columbus-state-tournament-39": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Found while selecting problems for A2.19. cot 3x = tan(π/2 − 3x), and tangents agree exactly when their angles differ by a multiple of π, so x/2 = π/2 − 3x + kπ, that is x = (2k+1)π/7. In [0, 2π] this gives k = 0, …, 6, seven values, but at x = π (k = 3) tan(π/2) and cot 3π are both undefined. The other six make both sides defined and equal (checked numerically to 1e-12), so the count is 6, choice (d); the stored (e) counts x = π. Cross-multiplying, sin(x/2) sin 3x = cos(x/2) cos 3x, i.e. cos(7x/2) = 0, gives the same seven candidates and the same exclusion. The route is a cofunction reduction, not a double angle, so the card is Reduction Formulas.",
+    "sources": [
+      "https://www.columbusstate.edu/math/_docs/tournament/2020-individual-exam.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1400,
+      "elo": 1400,
+      "reason": "Unchanged. One cofunction rewrite and a count of an arithmetic progression, with one trap (a point where both sides are undefined), at the level of the 1400 anchors."
+    }
   }
 }
