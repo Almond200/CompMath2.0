@@ -13865,6 +13865,48 @@ window.MATH_REVIEW_GUIDANCE = {
       }
     }
   },
+  "2012-chmmc-fall-individual-6": {
+    "practiceCard": "roots-unity-distance-product",
+    "insight": "Place the points at the nth roots of unity. From one point the distances to the other n − 1 multiply to n, so the product over all pairs is (n^n)^(1/2) = n^(n/2).",
+    "check": "Split by parity: n^(n/2) is an integer for every even n, and for odd n it is rational only when n is a perfect square. Count both kinds.",
+    "diagnostic": {
+      "question": "Which step in counting the values of n needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The product of distances from one vertex",
+          "task": "Show that |1 − ω||1 − ω²|⋯|1 − ω^(n−1)| = n by evaluating (z^n − 1)/(z − 1) at z = 1, and check it for the square, n = 4.",
+          "card": "roots-unity-distance-product"
+        },
+        "starting": {
+          "label": "Placing the points as roots of unity",
+          "task": "Write the n equally spaced points on the unit circle as complex numbers and say why rotating them does not change any distance."
+        },
+        "recognition": {
+          "label": "Passing from one vertex to all pairs",
+          "task": "Multiply the n vertex products together and explain why each pairwise distance appears exactly twice."
+        },
+        "carelessness": {
+          "label": "Forgetting the even values of n",
+          "task": "Decide whether 6^3 and 7^(7/2) are rational, then state the rule for even and for odd n."
+        },
+        "timing": {
+          "label": "Counting the values in the range",
+          "task": "Count the even n from 2 to 2013 and the odd squares in the same range, and add."
+        },
+        "connect": {
+          "label": "I understood the steps but could not connect them.",
+          "task": "Find the product for one vertex, square-root the product over all ordered pairs, then decide rationality by parity."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you multiplied chord lengths 2 sin(kπ/n) directly, compare your product with n^(n/2) for n = 3 and n = 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2020-columbus-state-tournament-39": {
     "practiceCard": "reduction-identities",
     "insight": "Rewrite cot 3x as tan(π/2 − 3x). Two tangents are equal exactly when their angles differ by a multiple of π, so x/2 = π/2 − 3x + kπ.",

@@ -5761,7 +5761,7 @@ window.MATH_PROBLEM_DB = [
   { ref: "2012 CHMMC Fall Individual, Problem 3", cards: ["clock-angle"], strategy: "", tree: ["alg.word.rates.clock"] },
   { ref: "2012 CHMMC Fall Individual, Problem 4", cards: [], strategy: "", tree: ["alg.eq.radical.eq"] },
   { ref: "2012 CHMMC Fall Individual, Problem 5", cards: [], strategy: "", tree: ["alg.exp.rules.eq"] },
-  { ref: "2012 CHMMC Fall Individual, Problem 6", cards: ["roots-of-unity"], strategy: "", tree: ["alg.cx.unity.poly", "nt.seq.power.squares"] },
+  { ref: "2012 CHMMC Fall Individual, Problem 6", cards: ["roots-unity-distance-product"], strategy: "", tree: ["alg.cx.unity.poly", "nt.seq.power.squares"] },
   { ref: "2012 CHMMC Fall Individual, Problem 7", cards: [], strategy: "", offtree: "calculus" },
   { ref: "2012 CHMMC Fall Individual, Problem 8", cards: [], strategy: "", tree: ["nt.dio.squares.sums"] },
   { ref: "2012 CHMMC Fall Individual, Problem 9", cards: ["first-order-recurrence"], strategy: "", tree: ["alg.seq.rec.linear"] },
