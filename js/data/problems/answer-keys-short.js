@@ -675,6 +675,7 @@ window.MATH_SHORT_ANSWER_KEYS = {
     "2022-cmimc-algebra-and-number-theory-division-1-6": "Organizer ruling. The organizers excluded the question from scoring after finding an error in the original answer.",
   },
   notes: {
+    "2012-chmmc-fall-individual-6": "CHMMC's answer 21 counts only the odd perfect squares. The product of all pairwise distances is n^(n/2), an integer for every even n, so the 1,006 even values from 2 to 2012 count as well, giving 1,027.",
     "2022-pumac-division-a-algebra-5": "Practice shows the restriction x, y, z ∈ [0, 1] that both official solutions use. The printed question asks only for nonnegative numbers, which allows an arbitrarily large √(xy): with x = y = t ≥ 2, as z goes from 1 to 2 the left side goes from 1 to √2 − 2√(t(t−1)), below −1/2.",
     "2022-pumac-division-b-algebra-7": "Practice shows the restriction x, y, z ∈ [0, 1] that both official solutions use. The printed question asks only for nonnegative numbers, which allows an arbitrarily large √(xy): with x = y = t ≥ 2, as z goes from 1 to 2 the left side goes from 1 to √2 − 2√(t(t−1)), below −1/2.",
     "2022-bmt-geometry-5": "Practice adds that the back wheels turn together, as the official solution assumes. The printed problem gives only the shared axle and rolling without slipping, and back wheels that turn independently allow other track radii.",
@@ -2513,7 +2514,7 @@ window.MATH_SHORT_ANSWER_KEYS = {
     "2012-chmmc-fall-individual-3": {"answers": ["25"]},
     "2012-chmmc-fall-individual-4": {"answers": ["(3-sqrt(3))/2"]},
     "2012-chmmc-fall-individual-5": {"answers": ["ln(6)"]},
-    "2012-chmmc-fall-individual-6": {"answers": ["21"]},
+    "2012-chmmc-fall-individual-6": {"answers": ["1027"]},
     "2012-chmmc-fall-individual-7": {"answers": ["2"]},
     "2012-chmmc-fall-individual-8": {"format": "tuple-set", "answers": ["(201, 10), (199, 30)"]},
     "2012-chmmc-fall-individual-9": {"format": "text", "answers": ["forever","never","infinite","infinite time","it never reaches 1000","never reaches 1000"]},
