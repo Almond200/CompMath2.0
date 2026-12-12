@@ -585,7 +585,7 @@ Here that is $\frac1{16}-\frac1{64}=\frac3{64}$, and $\log_2\frac3{64}=\log_23-6
       problem: String.raw`Find $\sin17^\circ\cos43^\circ+\sin73^\circ\cos47^\circ$.`,
       answer: "sqrt(3)/2", prompt: "Enter the exact value.",
       solution: String.raw`By the complementary reduction formulas, $\sin73^\circ=\cos17^\circ$ and $\cos47^\circ=\sin43^\circ$. The expression becomes
-$$\sin17^\circ\cos43^\circ+\cos17^\circ\sin43^\circ=\sin60^\circ=\frac{\sqrt3}2.$$`
+$$\begin{aligned}&\sin17^\circ\cos43^\circ\\&\quad+\cos17^\circ\sin43^\circ\\&=\sin60^\circ=\frac{\sqrt3}2.\end{aligned}$$`
     },
     "p-amc18": {
       kind: "practice", slug: "2018-amc-12a-9",
@@ -887,7 +887,7 @@ Which of the two is the triangle's angle? $OB^2+BC^2=20+2<26=OC^2$, so the angle
       kind: "practice", slug: "1996-aime-10",
       answer: "159", prompt: "Enter the integer.",
       solution: String.raw`Divide the numerator and the denominator by $\cos96^\circ\ne0$:
-$$\begin{aligned}\frac{\cos96^\circ+\sin96^\circ}{\cos96^\circ-\sin96^\circ}&=\frac{1+\tan96^\circ}{1-\tan96^\circ}\\&=\tan\left(45^\circ+96^\circ\right)=\tan141^\circ.\end{aligned}$$
+$$\begin{aligned}&\frac{\cos96^\circ+\sin96^\circ}{\cos96^\circ-\sin96^\circ}\\&=\frac{1+\tan96^\circ}{1-\tan96^\circ}\\&=\tan\left(45^\circ+96^\circ\right)=\tan141^\circ.\end{aligned}$$
 Two angles have the same tangent exactly when they differ by a multiple of $180^\circ$ (A2.16.3), so $19x\equiv141\pmod{180}$. Since $19\cdot19=361\equiv1\pmod{180}$, multiply by $19$: $x\equiv19\cdot141=2679\equiv159\pmod{180}$. The smallest positive solution is $159$.`
     },
     "r-amc24": {
@@ -1027,7 +1027,7 @@ $$\cos u=-\sqrt{1-\frac{169}{196}}=-\frac{\sqrt{27}}{14}=-\frac{3\sqrt3}{14}.$$`
     "chp-cos": {
       kind: "practice", proof: true,
       problem: String.raw`Prove that if $\alpha+\beta+\gamma=180^\circ$, then
-$$\cos^2\alpha+\cos^2\beta+\cos^2\gamma+2\cos\alpha\cos\beta\cos\gamma=1.$$`,
+$$\begin{aligned}&\cos^2\alpha+\cos^2\beta+\cos^2\gamma\\&\quad+2\cos\alpha\cos\beta\cos\gamma=1.\end{aligned}$$`,
       hints: [String.raw`Replace $\cos\gamma$ by $-\cos(\alpha+\beta)$ and collect the two terms that contain it.`],
       solution: String.raw`By the reduction formula for $180^\circ-\theta$, $\cos\gamma=-\cos(\alpha+\beta)$. The two terms containing $\cos\gamma$ are
 $$\begin{aligned}&\cos^2\gamma+2\cos\alpha\cos\beta\cos\gamma\\&\quad=\cos(\alpha+\beta)\left(\cos(\alpha+\beta)-2\cos\alpha\cos\beta\right)\\&\quad=-\cos(\alpha+\beta)\left(\cos\alpha\cos\beta+\sin\alpha\sin\beta\right)\\&\quad=-\cos(\alpha+\beta)\cos(\alpha-\beta),\end{aligned}$$

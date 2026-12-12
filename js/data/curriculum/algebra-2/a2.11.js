@@ -431,7 +431,7 @@ Equality needs $4h=2a=2b=20$: $h=5$ and $a=b=10$, a volume of exactly $500$. So 
       title: "Adding three AM–GMs",
       problem: String.raw`Prove that $a^2+b^2+c^2\ge ab+bc+ca$ for all real $a,b,c$, with equality exactly when $a=b=c$.`,
       solution: String.raw`By {{ref:thm-amgm2}} in the form $x^2+y^2\ge2xy$:
-$$a^2+b^2\ge2ab,\qquad b^2+c^2\ge2bc,\qquad c^2+a^2\ge2ca.$$
+$$\begin{gathered}a^2+b^2\ge2ab,\\b^2+c^2\ge2bc,\\c^2+a^2\ge2ca.\end{gathered}$$
 Adding and halving gives the inequality. Equality needs equality in all three: $a=b$, $b=c$ and $c=a$. All three equality cases are the same point, so the bound is sharp.
 
 Adding $2(ab+bc+ca)$ to both sides gives a useful form: $(a+b+c)^2\ge3(ab+bc+ca)$.`
