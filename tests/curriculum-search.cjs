@@ -7,7 +7,7 @@ const grab = (start, end) => { const i = source.indexOf(start); assert(i >= 0, s
 const code = [
   grab('  const plain = t =>', ';\n'), grab('  const norm = t =>', ';\n'), grab('  const KIND_RANK =', ';\n'),
   grab('  function searchLev(', '\n  }\n'), grab('  function searchTypo(', '\n  }\n'), grab('  function searchWordScore(', '\n  }\n'),
-  grab('  const SEARCH_STOP =', ';\n'), grab('  function searchRank(', '\n  }\n'),
+  grab('  const SEARCH_STOP =', ';\n'), grab('  const SEARCH_KIND =', ';\n'), grab('  function searchRank(', '\n  }\n'),
 ].join('');
 const ctx = vm.createContext({ window: {} });
 vm.runInContext(code + '\nthis.searchRank = searchRank; this.norm = norm;', ctx);
@@ -43,6 +43,12 @@ assert.equal(top('periodic functions'), 'Odd, Even and Periodic Functions', 'wor
 // The word still being typed, with a slip
 assert.equal(top('partial frac'), 'Partial fractions with distinct linear factors', 'partial last word');
 assert.equal(top('roots of unty'), 'Complex Numbers and Roots of Unity', 'typo in the last word');
+// A word naming a kind of entry lifts that kind instead of having to match (owner, 2026-12-12)
+assert.equal(top('logarithms chapter'), 'Logarithms and Logarithmic Functions I', 'chapter word after the topic');
+assert.equal(top('chapter on recursive sequences'), 'Recursive Sequences', 'chapter word before the topic');
+assert.equal(searchRank(entries, norm('logarithms section'))[0].kind, 'section', 'section word lifts sections');
+assert.equal(searchRank(entries, norm('vieta glossary'))[0].kind, 'glossary', 'glossary word lifts the glossary');
+assert.equal(count('zzzz chapter'), 0, 'a kind word does not rescue nonsense');
 // Not excessively forgiving
 assert.equal(count('zzzzqqqq'), 0, 'nonsense');
 assert.equal(count('derivative'), 0, 'a word the book does not use');

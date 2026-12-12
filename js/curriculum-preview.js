@@ -80,7 +80,8 @@
   function pageInfo(data, ch, page) {
     if (ch.matter) { const p = ch.pages.find(x => x.slug === page); return p ? { code: "", title: p.title, matter: ch.matter } : null; }
     if (!data) return page === "" ? { code: ch.id, title: ch.title, body: null } : null;
-    if (page === "") return { code: "", title: "Introduction", body: data.opening.body };
+    // The introduction is section 0, so every page of a chapter has a number (owner, 2026-12-12).
+    if (page === "") return { code: `${ch.id}.0`, title: "Introduction", body: data.opening.body };
     if (isSection(page)) {
       const s = ch.sections[+page - 1];
       return s && data.sections[s.id] ? { code: s.id, title: s.title, body: data.sections[s.id].body } : null;
@@ -937,19 +938,26 @@
     }
     return best;
   }
-  const SEARCH_STOP = new Set("the a an of and to in on for with is are how do i what".split(" "));
+  const SEARCH_STOP = new Set("the a an of and to in on for with is are how do i what about page pages book".split(" "));
+  // "logarithms chapter" or "section on fixed points": a word naming a kind of entry is not required
+  // to match; it lifts entries of that kind instead (owner, 2026-12-12).
+  const SEARCH_KIND = { chapter: "chapter", chapters: "chapter", section: "section", sections: "section", theorem: "statement", theorems: "statement", definition: "statement", glossary: "glossary", index: "index" };
   // Entries carry t (the title) and s (title and snippet), each normalised; the score is highest for
   // the exact title, then a title that starts with the query, then every word in the title, then
   // every word anywhere, then (for three words or more) all but one word with at least one in the title.
   function searchRank(entries, nq) {
     if (!nq) return [];
-    const all = nq.split(" "), ws = all.filter(w => !SEARCH_STOP.has(w));
+    const all = nq.split(" "), content = all.filter(w => !SEARCH_STOP.has(w));
+    const kinds = new Set(content.filter(w => SEARCH_KIND[w]).map(w => SEARCH_KIND[w]));
+    let ws = content.filter(w => !SEARCH_KIND[w]);
+    if (!ws.length) { ws = content; kinds.clear(); }
     if (!ws.length) return [];
-    const lastOpen = !SEARCH_STOP.has(all[all.length - 1]);
+    const lastOpen = ws[ws.length - 1] === all[all.length - 1];
     return entries.map(e => {
       let sc = 0;
-      if (e.t === nq) sc = 100;
-      else if (e.t.startsWith(nq)) sc = 70;
+      const nw = ws.join(" ");
+      if (e.t === nq || e.t === nw) sc = 100;
+      else if (e.t.startsWith(nq) || e.t.startsWith(nw)) sc = 70;
       else {
         const tw = e.tw || (e.tw = e.t.split(" ")), sw = e.sw || (e.sw = e.s.split(" "));
         const tS = ws.map((w, i) => searchWordScore(w, tw, lastOpen && i === ws.length - 1));
@@ -959,7 +967,7 @@
         else if (aS.every(x => x)) sc = 6 + 14 * avg(aS);
         else if (ws.length >= 3 && aS.filter(x => !x).length === 1 && tS.some(x => x)) sc = 6 * avg(aS);
       }
-      return sc ? { e, sc: sc + KIND_RANK[e.kind] } : null;
+      return sc ? { e, sc: sc + KIND_RANK[e.kind] + (kinds.has(e.kind) ? 30 : 0) } : null;
     }).filter(Boolean).sort((x, y) => y.sc - x.sc || x.e.t.length - y.e.t.length).slice(0, 12).map(x => x.e);
   }
   function searchBook(b, q) { return searchRank(searchEntries(b), norm(q)); }
