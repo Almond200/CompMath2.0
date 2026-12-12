@@ -2,8 +2,9 @@
 """Build js/data/curriculum/shelf.js (window.MATH_CURRICULUM_SHELF) from curriculum/data/index.json.
 
 The preview shelf lists every book, chapter and concept section of the new curriculum, and which
-chapters are written: a chapter is written when js/data/curriculum/<book-id>/<code>.js exists,
-for example geometry-2/g2.02.js for G2.2.
+chapters are written. A deferred chapter stays in the specification and is left off the shelf, so the
+app shows no sign of it (the owner shelved A2.22, 2026-12-12). A chapter is written when
+js/data/curriculum/<book-id>/<code>.js exists, for example geometry-2/g2.02.js for G2.2.
 
 usage: python3 tools/curriculum/build-shelf.py [--check]
 """
@@ -19,6 +20,7 @@ books, written = [], []
 for b in idx["books"]:
     chs = []
     for c in b["chapters"]:
+        if c["status"] == "deferred": continue
         chs.append({"id": c["id"], "title": c["title"], "status": c["status"], "sections": [{"id": s["id"], "title": s["title"]} for s in c["sections"]]})
         if code_file(b["id"], c["id"]).exists(): written.append(b["id"] + "/" + c["id"])
     title = b["title"].split(" — ")[0]

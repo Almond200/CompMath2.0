@@ -955,33 +955,6 @@ window.MATH_CURRICULUM_SHELF = {
        "title": "Determinant computation and change of coordinates"
       }
      ]
-    },
-    {
-     "id": "A2.22",
-     "title": "Limits, Continuity and Convergence (Optional Precalculus Enrichment)",
-     "status": "deferred",
-     "sections": [
-      {
-       "id": "A2.22.1",
-       "title": "Intuitive limits and one-sided behavior"
-      },
-      {
-       "id": "A2.22.2",
-       "title": "Algebraic limit techniques and restrictions"
-      },
-      {
-       "id": "A2.22.3",
-       "title": "Continuity, intermediate values and root existence"
-      },
-      {
-       "id": "A2.22.4",
-       "title": "Sequence convergence and infinite geometric series"
-      },
-      {
-       "id": "A2.22.5",
-       "title": "Bounds, squeeze reasoning and the number e"
-      }
-     ]
     }
    ]
   },
