@@ -177,11 +177,11 @@ An equation such as $x^{\log x}=c$ has the unknown in two places. Taking the log
 
 {{item:p-utah11}}
 
-{{item:p-ahsme65b}}
-
 {{item:p-umd21}}
 
 {{item:p-ahsme62}}
+
+{{item:p-ahsme65b}}
 
 {{item:p-aime95}}`
     },

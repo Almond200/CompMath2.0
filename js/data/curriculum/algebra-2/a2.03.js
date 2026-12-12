@@ -67,11 +67,11 @@ A logarithm of a logarithm is undone from the outside in: each layer, rewritten 
 
 ### Practice
 
-{{item:p-ahsme83}}
+{{item:p-ahsme66}}
 
 {{item:p-amc15}}
 
-{{item:p-ahsme66}}`
+{{item:p-ahsme83}}`
     },
     "A2.3.2": {
       body: String.raw`The exponent in $b^x=a$ is unique, and that single fact becomes a method for equations.
@@ -692,5 +692,5 @@ With the plus sign, $a=c=2$ and $b=1+\log2$: $(x,y,z)=(100,20,100)$. With the mi
     }
   },
   review: { title: "Review Problems", items: ["r-umd97", "r-amc19", "r-amc08", "r-aime88", "r-amc14", "r-aime84", "r-aime24", "r-aime23", "r-proof", "r-aime09", "r-aime24b", "r-aime10"] },
-  challenge: { title: "Challenge Problems", items: ["ch-amc23", "ch-aime22", "ch-aime16", "ch-aime19", "ch-hmmt25", "ch-aime00"] }
+  challenge: { title: "Challenge Problems", items: ["ch-amc23", "ch-aime16", "ch-aime22", "ch-aime19", "ch-hmmt25", "ch-aime00"] }
 };

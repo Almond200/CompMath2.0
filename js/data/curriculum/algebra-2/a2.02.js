@@ -404,7 +404,6 @@ The bound is deliberately generous: when one number is far larger than another, 
     },
     "p-utah16": {
       kind: "practice", slug: "2016-utah-state-math-contest-junior-22",
-      hints: [String.raw`All three numbers are close to $1$, under roots of orders $2$ and $3$. Which power removes both roots?`],
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`All three are positive, so raising them to the sixth power preserves their order:
 $$\begin{aligned}x^6&=(1+2\epsilon)^3=1+6\epsilon+12\epsilon^2+8\epsilon^3,\\ y^6&=(1+3\epsilon)^2=1+6\epsilon+9\epsilon^2,\\ z^6&=(1+\epsilon)^6=1+6\epsilon+15\epsilon^2+\dots,\end{aligned}$$

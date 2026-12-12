@@ -215,13 +215,13 @@ An expression that changes sign when two variables are swapped vanishes when the
 
 ### Practice
 
-{{item:p-aime86}}
+{{item:p-lehigh00}}
+
+{{item:p-utah18}}
 
 {{item:p-aime25}}
 
-{{item:p-lehigh00}}
-
-{{item:p-utah18}}`
+{{item:p-aime86}}`
     },
     "A2.13.6": {
       body: String.raw`__Second-pass extension.__ This section reads the graph of a polynomial from its factored form. It can be left until the rest of the chapter is secure.
@@ -294,13 +294,13 @@ So $p$ and $q$ are the roots of $t^2-ut+v$, and the radical __denests__ when the
 
 ### Practice
 
-{{item:p-ahsme55}}
-
 {{item:p-columbus11}}
 
-{{item:p-aime90}}
+{{item:p-ahsme55}}
 
 {{item:p-gmy20}}
+
+{{item:p-aime90}}
 
 {{item:pp-germ}}`
     }
@@ -820,5 +820,5 @@ __Solve.__ $9-\frac3c=24$ gives $c=-\frac15$, and $f(0)=c(-2)(-3)(-4)=-24c=\frac
     }
   },
   review: { title: "Review Problems", items: ["r-chmmc13", "r-amc01", "r-ahsme67", "r-pumac14", "r-mbmt24", "r-amc25", "r-chmmc18", "r-mbmt17", "r-hmmt03", "r-smt20", "r-amc03", "rp-germ", "rp-int"] },
-  challenge: { title: "Challenge Problems", items: ["ch-aime87", "ch-hmmt21", "ch-smt13", "ch-duke09", "ch-lehigh03", "ch-amc17b"] }
+  challenge: { title: "Challenge Problems", items: ["ch-lehigh03", "ch-smt13", "ch-hmmt21", "ch-duke09", "ch-amc17b", "ch-aime87"] }
 };

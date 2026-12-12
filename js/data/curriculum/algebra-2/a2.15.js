@@ -742,5 +742,5 @@ Adding, the expression is at least $1+2\sqrt2+2=3+2\sqrt2$. Equality needs $s=c$
     }
   },
   review: { title: "Review Problems", items: ["r-ahsme87", "r-col26", "r-amc25", "r-iso", "r-dodec", "r-diff", "r-alt", "r-area15", "r-flag", "r-build", "r-min", "rp-half"] },
-  challenge: { title: "Challenge Problems", items: ["ch-aime06", "ch-ahsme72", "ch-aime94", "ch-aime12", "ch-75", "chp-ineq"] }
+  challenge: { title: "Challenge Problems", items: ["ch-ahsme72", "ch-aime94", "ch-aime06", "ch-aime12", "ch-75", "chp-ineq"] }
 };

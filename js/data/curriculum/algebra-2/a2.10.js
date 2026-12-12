@@ -82,9 +82,9 @@ A process that alternates between two rules is a recurrence of the same kind if 
 
 ### Practice
 
-{{item:p-lehigh26}}
-
 {{item:p-smt13}}
+
+{{item:p-lehigh26}}
 
 {{item:p-amc19}}`
     },
@@ -118,9 +118,9 @@ Sometimes neither the terms nor the ratios are the right object, and a sequence 
 
 ### Practice
 
-{{item:p-pumac10}}
-
 {{item:p-pumac15}}
+
+{{item:p-pumac10}}
 
 {{item:p-amc24}}`
     },
@@ -393,7 +393,7 @@ __Check.__ Without the shift we would have to undo the machine twelve times, $x\
 
 __The conditions.__ The sequence decreases exactly when $a_0>4$ (if $a_0<4$ it increases, and if $a_0=4$ it is constant). Every term is an integer, so $a_{10}-4=\frac{a_0-4}{1024}$ is an integer, and $a_0-4$ is a positive multiple of $1024$. Conversely, if $a_0-4=1024m$ with $m\ge1$, every $a_k=4+2^{10-k}m$ is a positive integer.
 
-__The answer.__ The smallest $a_0$ is $1028$, and its digits add up to $11$: choice (D).`
+The smallest $a_0$ is $1028$, and its digits add up to $11$: choice (D).`
     },
     "p-lehigh26": {
       kind: "practice", slug: "2026-lehigh-math-contest-8",
@@ -509,7 +509,7 @@ Since $\left(\frac56\right)^4=\frac{625}{1296}<\frac12$, the last term is less t
 
 __Positivity.__ Suppose $B\ne0$. Then $a_n=(-3)^n\left(B+A\left(-\frac23\right)^n\right)$. For large $n$, $\lvert A\rvert\left(\frac23\right)^n<\lvert B\rvert$, so the bracket has the sign of $B$, and $a_n$ has the sign of $B(-3)^n$, which alternates. Some term would be negative. So $B=0$, $A=1$, and $a_n=2^n$, which is positive and obeys the rule.
 
-__The answer.__ $a_{2007}=2^{2007}$, the only possible value. The condition did the work of the missing initial term.`
+$a_{2007}=2^{2007}$, the only possible value. The condition did the work of the missing initial term.`
     },
     "p-utah12": {
       kind: "practice", slug: "2012-utah-state-math-contest-senior-29",
@@ -570,7 +570,7 @@ so $\dfrac{a_{n+1}-1}{a_{n+1}-2}=\dfrac32\cdot\dfrac{a_n-1}{a_n-2}$. Since every
 $$\frac{a_n-1}{a_n-2}=t_n,\qquad t_n=2\left(\tfrac32\right)^{n-1}.$$
 __Solve for $a_n$.__ $a_n-1=t_n(a_n-2)$ gives $a_n=\dfrac{2t_n-1}{t_n-1}$. Check: $t_1=2$ gives $3$, and $t_2=3$ gives $\frac52$, which is $\frac{12-2}{3+1}$.
 
-__The limit.__ $t_n$ grows without bound, and $a_n=2+\frac1{t_n-1}$ decreases to $2$. The other fixed point, $1$, is never approached from this start.`
+$t_n$ grows without bound, and $a_n=2+\frac1{t_n-1}$ decreases to $2$. The other fixed point, $1$, is never approached from this start.`
     },
     "p-col19": {
       kind: "practice", slug: "2019-columbus-state-tournament-27",
@@ -609,7 +609,7 @@ __Check.__ $T_2=3$: small disc to the middle, large disc to the third peg, small
 $$a_{n+1}=3^n-a_n.$$
 __Solve.__ A particular solution $C\cdot3^n$ needs $3C=1-C$, so $C=\frac14$. Every solution is $\frac{3^n}4+D(-1)^n$, and $a_0=1$ gives $D=\frac34$:
 $$a_n=\frac{3^n+3(-1)^n}4.$$
-__The answer.__ $a_6=\frac{729+3}4=183$. Check small cases: $a_1=0$ and $a_2=3$, the passes away and straight back.`
+$a_6=\frac{729+3}4=183$. Check small cases: $a_1=0$ and $a_2=3$, the passes away and straight back.`
     },
     "c-model": {
       kind: "checkpoint",
@@ -709,7 +709,7 @@ __Increasing.__ For $0<x<2$,
 $$\begin{aligned}\sqrt{2+x}>x&\iff2+x>x^2\\&\iff(2-x)(1+x)>0,\end{aligned}$$
 which is true. So $x_{n+1}>x_n$.
 
-__The limit.__ The sequence is increasing and bounded above, so it converges to some $L$ with $\sqrt2\le L\le2$. Then $L=\sqrt{2+L}$, so $L^2-L-2=0$, and $L=2$ (the other root, $-1$, is negative). {{ref:fig:cobweb}} shows the terms climbing toward $2$.
+The sequence is increasing and bounded above, so it converges to some $L$ with $\sqrt2\le L\le2$. Then $L=\sqrt{2+L}$, so $L^2-L-2=0$, and $L=2$ (the other root, $-1$, is negative). {{ref:fig:cobweb}} shows the terms climbing toward $2$.
 
 {{fig:cobweb}}`
     },
@@ -822,7 +822,7 @@ $$\begin{aligned}\sum_{k=1}^nF_k&=\sum_{k=1}^n\left(F_{k+2}-F_{k+1}\right)\\&=F_
 
 __Increasing.__ For $0<x<3$, $\sqrt{3+2x}>x$ exactly when $x^2-2x-3<0$, that is, $(x-3)(x+1)<0$, which holds. So $a_{n+1}>a_n$.
 
-__The limit.__ An increasing sequence bounded above converges, to some $L$ with $1\le L\le3$, and $L=\sqrt{3+2L}$ gives $L^2-2L-3=0$. The roots are $3$ and $-1$, so $L=3$.`
+An increasing sequence bounded above converges, to some $L$ with $1\le L\le3$, and $L=\sqrt{3+2L}$ gives $L^2-2L-3=0$. The roots are $3$ and $-1$, so $L=3$.`
     },
     "ch-hmmt16": {
       kind: "practice", slug: "2016-hmmt-february-algebra-5",
@@ -852,7 +852,7 @@ so $c_k=\frac k{a_k}$ satisfies $c_k=1-c_{k-1}$. Applied twice, $c_k=c_{k-2}$: t
 
 __The condition.__ $c_{20}$ and $c_{23}$ are of opposite parity, so $c_{23}=1-c_{20}$. With $a=a_{20}=a_{23}$: $\frac{23}a=1-\frac{20}a$, so $a=43$ and $c_{20}=\frac{20}{43}$.
 
-__The answer.__ $c_{100}=c_{20}=\frac{20}{43}$, so $a_{100}=\frac{100\cdot43}{20}=215$. Every $c_k$ is $\frac{20}{43}$ or $\frac{23}{43}$, so every $a_k$ is positive and no denominator vanishes.`
+$c_{100}=c_{20}=\frac{20}{43}$, so $a_{100}=\frac{100\cdot43}{20}=215$. Every $c_k$ is $\frac{20}{43}$ or $\frac{23}{43}$, so every $a_k$ is positive and no denominator vanishes.`
     },
     "ch-fall21": {
       kind: "practice", slug: "2021-fall-amc-12b-18",
@@ -892,9 +892,9 @@ A truncation stops inside some block $K$, and there $0<V_K<K+3$; so the last ter
 $$V_1=\sum_{k\ge1}\frac k{2^{k-1}}+\frac12\sum_{k\ge1}\frac1{2^{k-1}}=4+1=5.$$
 (The linear solution $V_k=2k+3$ of the block relation gives the same value.)
 
-__The answer.__ $u(v)=5$, so $v=1+\frac15=\frac65$, and $\frac pq=\frac{2017\cdot5}6=\frac{10085}6$. These are coprime, and $p+q=10091$.`
+$u(v)=5$, so $v=1+\frac15=\frac65$, and $\frac pq=\frac{2017\cdot5}6=\frac{10085}6$. These are coprime, and $p+q=10091$.`
     }
   },
   review: { title: "Review Problems", items: ["r-aime85", "r-amc08", "r-umd99", "r-smt11", "r-poly", "r-utah26", "r-lehigh00", "r-aime03", "r-umd21", "r-hmmt99", "r-utah17", "r-pumac25", "rp-fibsum", "rp-bound"] },
-  challenge: { title: "Challenge Problems", items: ["ch-fall21", "ch-hmmt23", "ch-hmmt16", "ch-duke22", "ch-pumac17", "ch-amc19b"] }
+  challenge: { title: "Challenge Problems", items: ["ch-hmmt23", "ch-fall21", "ch-hmmt16", "ch-duke22", "ch-pumac17", "ch-amc19b"] }
 };

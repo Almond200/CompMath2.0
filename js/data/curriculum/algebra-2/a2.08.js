@@ -44,9 +44,9 @@ Often a problem gives a composite and asks for one of its pieces, as in "$f(3x-1
 
 {{item:p-amc09}}
 
-{{item:p-amc00}}
+{{item:p-hmmt12}}
 
-{{item:p-hmmt12}}`
+{{item:p-amc00}}`
     },
     "A2.8.2": {
       body: String.raw`### Order and grouping
@@ -89,9 +89,9 @@ Composing a function with itself repeatedly can cycle. When it does, a huge iter
 
 ### Practice
 
-{{item:p-utah10}}
-
 {{item:p-bmt21}}
+
+{{item:p-utah10}}
 
 {{item:p-ahsme90}}
 
@@ -130,13 +130,13 @@ A function that fails the horizontal line test can be made one-to-one by keeping
 
 ### Practice
 
-{{item:p-utah12}}
-
-{{item:p-amc04}}
-
 {{item:p-columbus02}}
 
+{{item:p-utah12}}
+
 {{item:p-smt21}}
+
+{{item:p-amc04}}
 
 {{item:p-exp}}`
     },
@@ -668,5 +668,5 @@ Since $2019=5\cdot403+4$, $f^{[2019]}(2)=f^{[4]}(2)=\phi-\tfrac12=\dfrac{2\phi-1
     }
   },
   review: { title: "Review Problems", items: ["r-lehigh05", "p-ahsme74", "r-ahsme52", "r-log", "r-domain", "p-ahsme58", "r-inv-comp", "r-ahsme83", "r-quad-inverse", "p-columbus20", "r-iterate", "r-graph-sym", "r-idempotent", "r-oneone-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-lehigh24", "ch-hmmt14", "ch-aime97", "ch-amc10", "ch-pumac11", "ch-columbus19"] }
+  challenge: { title: "Challenge Problems", items: ["ch-columbus19", "ch-lehigh24", "ch-pumac11", "ch-hmmt14", "ch-amc10", "ch-aime97"] }
 };

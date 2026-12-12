@@ -8,15 +8,15 @@
 
 The aim is genuine teaching resources, not explanatory encyclopedias (spec/overview.md, spec/authoring-standards.md).
 
-## Current state (updated 2026-12-06)
+## Current state (updated 2026-12-12)
 
-- **Geometry II is complete and approved (owner, 2026-12-05).** All fourteen chapters are at S5, with front matter (Preface, How to Use This Book, Prerequisites with a self-check, Notation), detailed contents, and back matter (the Geometry II Review, Glossary, theorem and formula index, subject index, references and sources). It was finished in batch 6 ([plan](batches/B6-geometry-ii-review.md)). It is the model volume: [AUTHORING-STANDARD §15](AUTHORING-STANDARD.md) records what a finished volume contains and how it is finished. It stays in preview until a release decision (S7).
-- **Also written (S4):** A2.8, C2.5, N2.1 and A3.3, the pilot batch ([plan](batches/B2-four-subjects.md)), approved 2026-11-28.
-- **Algebra II is under way (owner's go-ahead, 2026-12-05).** Batch 7 ([plan](batches/B7-functions-i.md)) wrote A2.1–A2.4 and Batch 8 ([plan](batches/B8-functions-ii.md)) A2.5–A2.7 and A2.9, with A2.8's chapter pass; A2.1–A2.9 are at S4, awaiting the owner's review. Batch 9 ([plan](batches/B9-sequences-and-inequalities.md)) has begun: A2.10 Recursive Sequences, A2.11 Inequality of Arithmetic and Geometric Means and A2.12 Cauchy–Schwarz, Weighted Means and Optimization are at S4 (2026-12-06); Batch 9 is complete.
-- **Next:** Batch 11 ([plan](batches/B11-trigonometry-i.md)) is complete: A2.15–A2.17 are at S4 (2026-12-06). Batch 12 ([plan](batches/B12-trigonometry-ii-complex-matrices.md)), A2.18–A2.21, is under way: A2.18 and A2.19 are at S4 (2026-12-06), A2.20 and A2.21 are at S4 (2026-12-11), so Batch 12 is complete and all 21 core chapters of Algebra II are written (A2.22 is deferred). Next is Batch 13, the Algebra II volume pass (front and back matter and the revision to S5, as Batch 6 did for Geometry II; [DEVELOPMENT-PLAN](DEVELOPMENT-PLAN.md), Phase 4); then Combinatorics & Probability II and Number Theory II.
-- **How to read the new books:** `#/preview` on a deployment or a local server (`python3 -m http.server 8765`, then `http://localhost:8765/#/preview`), also reached from Learn, "All new books".
-- **Checks:** `tools/gates.sh` runs the curriculum checks (specification, shelf, figures, chapter data, front and back matter, verification); `tools/curriculum/check-preview.cjs` is the browser check (see `tools/curriculum/README.md`).
-- **Branches:** each piece of work is on a `claude/` branch restarted from `main`, merged by PR only with the owner's approval.
+- **Geometry II is complete and approved (owner, 2026-12-05).** All fourteen chapters are at S5, with front matter (Preface, How to Use This Book, Prerequisites with a self-check, Notation), detailed contents, and back matter (the Geometry II Review, Glossary, theorem and formula index, subject index, references and sources). It was finished in Batch 6 ([plan](batches/B6-geometry-ii-review.md)). It is the model volume: [AUTHORING-STANDARD §15](AUTHORING-STANDARD.md) records what a finished volume contains and how it is finished.
+- **Algebra II is complete and awaits the owner's review (2026-12-12).** Its 21 core chapters were written in Batches 7–12 ([B7](batches/B7-functions-i.md) A2.1–A2.4, [B8](batches/B8-functions-ii.md) A2.5–A2.7 and A2.9 with A2.8's chapter pass, [B9](batches/B9-sequences-and-inequalities.md) A2.10–A2.12, [B10](batches/B10-polynomials-and-rational-functions.md) A2.13–A2.14, [B11](batches/B11-trigonometry-i.md) A2.15–A2.17, [B12](batches/B12-trigonometry-ii-complex-matrices.md) A2.18–A2.21; A2.22 is deferred, D8). [Batch 13](batches/B13-algebra-ii-review.md) finished the volume by §15: the second chapter pass, the volume pass, the technical review, the front and back matter and the Algebra II Review ([packet](packets/A2-review.md)). Its review note for the owner is B13 §6; on approval the chapters move from S4 to S5.
+- **Also written (S4):** C2.5, N2.1 and A3.3, from the pilot batch ([plan](batches/B2-four-subjects.md)), approved as pilots on 2026-11-28.
+- **Next (owner, 2026-12-11):** an in-depth accuracy scan of this documentation, then Combinatorics & Probability II, then Number Theory II ([DEVELOPMENT-PLAN.md](DEVELOPMENT-PLAN.md), Phase 4).
+- **How to read the new books:** `#/preview` on a deployment or a local server (`python3 -m http.server 8765`, then `http://localhost:8765/#/preview`); no page of the live app links to it (the browser check asserts this). Inside the preview, "All new books" in the page menu returns to the shelf. The books stay out of the live Learn, search and recommendations until a release decision (S7).
+- **Checks:** `tools/gates.sh` runs the curriculum checks: the specification (`check-spec.py`, `build-curriculum.py`), the shelf (`build-shelf.py --check`), the figure scripts, the chapter data (`check-chapters.cjs`), the front and back matter (`check-matter.cjs`) and every verification script (`tools/curriculum/verify/`). The browser check is `tools/curriculum/check-preview.cjs`; its header comment gives the usage, and `CHAPTERS=A2.1,A2.2` limits it to some chapters.
+- **Branches:** the work is done on a `claude/` branch and reaches `main` through pull requests the owner merges; each push updates the branch's open PR, or opens a new one once the last has merged.
 
 ## Layout
 
@@ -38,7 +38,8 @@ The aim is genuine teaching resources, not explanatory encyclopedias (spec/overv
 | [`MIGRATION-MAP.md`](MIGRATION-MAP.md) | Skeleton for mapping each of the 103 live teaching chapters to reuse, split, merge, rewrite, reference-only or retire. |
 | [`REVIEW-NOTES.md`](REVIEW-NOTES.md) | The completeness verification, the inconsistencies found in the source, the owner's decisions and the change log. |
 | [`AUTHORING-STANDARD.md`](AUTHORING-STANDARD.md) | The final teaching standard for the new books. |
-| [`packets/`](packets/) | Authoring packets: narrative arc, objectives, dependency check, section plan and verified problem selection. |
+| [`packets/`](packets/) | Authoring packets: narrative arc, objectives, dependency check, section plan and verified problem selection; the last section records the chapter pass. `<V>-review.md` is a volume review set's packet. |
+| [`batches/`](batches/) | Batch plans: the chapters of each batch, their division against the rest of the shelf, the status table, and for a volume's final batch the review note for the owner. |
 | [`PREVIEW-PLAN.md`](PREVIEW-PLAN.md) | The minimal plan for rendering the first chapter in a separate preview. |
 | [`YEAR2-SOURCES.md`](YEAR2-SOURCES.md) | What Think Academy material was received, how it may be used, and what has been reviewed. |
 | [`data/index.json`](data/index.json) | Generated by `tools/curriculum/check-spec.py --write` from the chapter files: books, chapters (basis, status, file) and concept sections. |
@@ -56,4 +57,4 @@ The book IDs are `algebra-1`…`algebra-3`, `geometry-1`…`geometry-3`, `number
 
 ## Ownership
 
-Claude keeps this directory's planning files, the same way it keeps the shared Markdown (CLAUDE.md, item 5). Claude is the sole author and implementer of the new books (D2, owner 2026-11-27), in `js/data/curriculum/`. Codex continues the problem database, tags and ratings and may review manuscripts later; do not interfere with its work.
+Claude keeps this directory's planning files, the same way it keeps the shared Markdown (CLAUDE.md, item 5). Claude is the sole author and implementer of the new books (D2, owner 2026-11-27), in `js/data/curriculum/`. Codex kept the problem database, tags and ratings until it stopped on 2026-12-06; since then Claude fixes a database item (a key, tag or figure) when a chapter's problem selection finds it, by the established revision procedure (CLAUDE.md, item 5).

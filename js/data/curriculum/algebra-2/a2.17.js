@@ -23,7 +23,7 @@ A2.16 proved the formulas for $\sin(\alpha\pm\beta)$, $\cos(\alpha\pm\beta)$ and
 - The functions of any angle, the reduction formulas and the sum and difference formulas (A2.16).
 - The values at the special angles, including $18^\circ$ and $36^\circ$ (A2.15).
 - Quadratics on an interval (A2.6), Vieta's formulas and the rational root theorem for cubics (A1.5, A2.13).
-- Telescoping and induction (A2.9, A2.14); Cauchy–Schwarz (A2.12), once, in A2.17.6.`
+- Telescoping and induction (A2.9.2, A2.10.1, A2.14.6); Cauchy–Schwarz (A2.12), once, in A2.17.6.`
   },
   sections: {
     "A2.17.1": {
@@ -100,9 +100,9 @@ Indeed $\sin\theta=2sc=\frac{2sc}{c^2+s^2}$ and $\cos\theta=\frac{c^2-s^2}{c^2+s
 
 ### Practice
 
-{{item:p-ahsme73}}
-
 {{item:p-pumac12}}
+
+{{item:p-ahsme73}}
 
 {{item:p-lehigh09}}
 
@@ -213,9 +213,9 @@ The two directions do different jobs. A sum turned into a product can be factore
 
 ### Practice
 
-{{item:p-umd06}}
-
 {{item:p-pumac23}}
+
+{{item:p-umd06}}
 
 {{item:p-chmmc10}}`
     },
@@ -263,7 +263,7 @@ a constant plus a combination of $\sin2x$ and $\cos2x$, so its extreme values ar
 
 __Equally spaced angles.__ In $S=\sin a+\sin(a+d)+\dots+\sin(a+(n-1)d)$ the angles step by $d$. Multiply each term by $2\sin\frac d2$ and use {{ref:thm-ps}}:
 $$\begin{aligned}&2\sin(a+kd)\sin\tfrac d2\\&\quad=\cos\left(a+\left(k-\tfrac12\right)d\right)-\cos\left(a+\left(k+\tfrac12\right)d\right).\end{aligned}$$
-The second term for $k$ cancels the first term for $k+1$, so the sum telescopes (A2.14) to $\cos\left(a-\frac d2\right)-\cos\left(a+\left(n-\frac12\right)d\right)$, which {{ref:thm-sp}} turns back into a product.
+The second term for $k$ cancels the first term for $k+1$, so the sum telescopes (A2.10.1) to $\cos\left(a-\frac d2\right)-\cos\left(a+\left(n-\frac12\right)d\right)$, which {{ref:thm-sp}} turns back into a product.
 
 :::theorem thm-ap | Sums of equally spaced sines and cosines | equally spaced sines and cosines
 If $\sin\frac d2\ne0$, then
@@ -298,17 +298,33 @@ wherever both sides are defined. For the first two, $2\cot2x=\frac{\cos^2x-\sin^
 
 ### Practice
 
-{{item:p-aime97}}
-
 {{item:p-umd25}}
 
 {{item:p-mmaths21}}
+
+{{item:p-aime97}}
 
 {{item:pp-tel}}`
     }
   },
   close: {
-    body: String.raw`Every identity of this chapter came from the sum formulas of A2.16: equal angles gave the double-, half- and triple-angle formulas; solving them for powers gave power reduction; adding and subtracting gave products and sums; reading $a\sin x+b\cos x$ as a point gave the auxiliary angle; and multiplying by the right factor made sums and products telescope.
+    body: String.raw`### What this chapter established
+
+Every identity of this chapter came from the sum formulas of A2.16: equal angles gave the double-, half- and triple-angle formulas; solving them for powers gave power reduction; adding and subtracting gave products and sums; reading $a\sin x+b\cos x$ as a point gave the auxiliary angle; and multiplying by the right factor made sums and products telescope.
+
+### Signals to look for
+
+- $\sin2x$ or $\cos2x$ beside $\sin x$ and $\cos x$: a double-angle formula, with the form of $\cos2x$ that matches the rest.
+- $1\pm\cos x$, or the root of $\frac{1\pm\cos x}2$: the half-angle forms.
+- $\cos3x$, or a cubic such as $4c^3-3c$: the triple-angle formula, which makes $\cos20^\circ$, $\cos40^\circ$, $\cos80^\circ$ roots of one cubic.
+- Squares or fourth powers of sines and cosines: power reduction.
+- A sum of two sines or cosines: sum-to-product; a product of two: product-to-sum.
+- $a\sin x+b\cos x$ with any coefficients, its range or its extremes: the auxiliary angle, with $R=\sqrt{a^2+b^2}$.
+- $\sum\sin(a+kd)$ or $\sum\cos(a+kd)$: multiply by $2\sin\frac d2$ and telescope.
+- $\cos x\cos2x\cos4x\cdots$: multiply by $\sin x$ and double, step by step.
+- A rational expression in $\sin x$ and $\cos x$: the substitution $t=\tan\frac x2$.
+
+### Where this goes next
 
 A2.18 draws the graphs of the sinusoids $A\sin(\omega x+\varphi)+C$ and of the tangent, and A2.19 solves trigonometric equations completely, with the inverse functions. A2.20 recovers the multiple-angle formulas from de Moivre's formula and sums $\cos k\theta$ with roots of unity. A3.7 and A3.8 return to harder telescoping and to identities that are hidden in an algebraic problem, including the substitution $t=\tan\frac\theta2$ as a strategy and products such as $\prod\sin\frac{k\pi}n$. G2.7 uses the half-angle formulas in triangles.
 
@@ -846,5 +862,5 @@ Use induction on $n$. For $n=1$ this identity with $y=x$ is the claim, after div
     }
   },
   review: { title: "Review Problems", items: ["r-amc04", "r-ahsme80", "r-smt24", "r-arml09", "r-aime12", "r-hmmt09", "r-aime85", "r-ahsme98", "r-hmmt07", "r-arml19", "r-amc13", "r-amc21s", "rp-tri"] },
-  challenge: { title: "Challenge Problems", items: ["ch-aime00", "ch-bmt24", "ch-mmaths20", "ch-aime15i", "ch-aime15", "chp-dbl"] }
+  challenge: { title: "Challenge Problems", items: ["ch-bmt24", "ch-mmaths20", "ch-aime00", "ch-aime15i", "ch-aime15", "chp-dbl"] }
 };

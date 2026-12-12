@@ -4,9 +4,13 @@ Style and judgment calls found while working through `PLAN.md`. Verified errors 
 
 A candidate card lists, under "Needed by", the problems whose routes would cite it. A card needs at least two practice problems before it ships (CONVENTIONS §3b); when fewer than two real problems use it, the row says so and the card gets supplementary exercises.
 
-## Current decision status (checked 2026-11-08)
+## Current decision status (checked 2026-11-08; the new-textbook entries below are current to 2026-12-12)
 
 P54–P69 and TQ6–TQ19 are settled (P64–P69 approved 2026-11-11 and written 2026-11-12); P70 to P73 are settled (approved 2026-11-13: P70 to P72 written, P73 as an extension of `lagrange-roots-mod-p`); TQ20 is implemented following the owner’s request to fix the audited tree issues; the next available ids are P74 and TQ22 (TQ21, a Calculus area for SMT, was applied for the owner's four-test request and can be reversed). Approved/rejected rows and older proposals below are retained as the decision record; technical follow-ups are tracked in PLAN.md and TEXTBOOK-REVISION.md.
+
+### Algebra II volume review (2026-12-12; open)
+
+Algebra II is complete as a volume and waits for the owner's review: the review note is [curriculum/batches/B13-algebra-ii-review.md](curriculum/batches/B13-algebra-ii-review.md) §6 (what to look at first, and three decisions taken without asking, each reversible: the two A2.20 Checkpoints with complex answers now ask for a real quantity; five hints removed and 50 problem sets reordered by rating; index terms whose pattern would match ordinary words omitted). On approval its 21 chapters move from S4 to S5, as Geometry II's did. Also still proposed (2026-12-05): an eye pass over Geometry II's 228 figures.
 
 ### PUMaC radical domain
 

@@ -99,7 +99,7 @@ $$\arctan a+\arctan b=\arctan\frac{a+b}{1-ab}+k\pi,$$
 where $k=0$ if $ab<1$, $k=1$ if $ab>1$ and $a>0$, and $k=-1$ if $ab>1$ and $a<0$.
 :::
 
-__Proof.__ Let $\alpha=\arctan a$ and $\beta=\arctan b$, both in $\left(-\frac\pi2,\frac\pi2\right)$. Then $\tan(\alpha+\beta)=\frac{a+b}{1-ab}$ (A2.16.4), so $\alpha+\beta$ differs from $\arctan\frac{a+b}{1-ab}$ by a multiple of $\pi$. Since $\alpha+\beta$ lies in $(-\pi,\pi)$, the multiple is $0$ if $\alpha+\beta$ lies in $\left(-\frac\pi2,\frac\pi2\right)$, $\pi$ if it lies in $\left(\frac\pi2,\pi\right)$ and $-\pi$ if it lies in $\left(-\pi,-\frac\pi2\right)$. Now
+__Proof.__ Let $\alpha=\arctan a$ and $\beta=\arctan b$, both in $\left(-\frac\pi2,\frac\pi2\right)$. Then $\tan(\alpha+\beta)=\frac{a+b}{1-ab}$ (A2.16.6), so $\alpha+\beta$ differs from $\arctan\frac{a+b}{1-ab}$ by a multiple of $\pi$. Since $\alpha+\beta$ lies in $(-\pi,\pi)$, the multiple is $0$ if $\alpha+\beta$ lies in $\left(-\frac\pi2,\frac\pi2\right)$, $\pi$ if it lies in $\left(\frac\pi2,\pi\right)$ and $-\pi$ if it lies in $\left(-\pi,-\frac\pi2\right)$. Now
 $$\begin{aligned}\cos(\alpha+\beta)&=\cos\alpha\cos\beta\,(1-\tan\alpha\tan\beta)\\ &=\cos\alpha\cos\beta\,(1-ab),\end{aligned}$$
 and $\cos\alpha\cos\beta>0$. If $ab<1$ this cosine is positive, and $k=0$. If $ab>1$ it is negative, and $a$ and $b$ have the same sign: both angles are positive when $a>0$, so $\alpha+\beta$ lies in $\left(\frac\pi2,\pi\right)$, and both are negative when $a<0$. $\square$
 
@@ -117,11 +117,11 @@ and sums of such arctangents collapse.
 
 {{item:p-col05}}
 
-{{item:p-hmmt04}}
+{{item:p-col11}}
 
 {{item:p-utah19}}
 
-{{item:p-col11}}
+{{item:p-hmmt04}}
 
 {{item:p-chmmc20}}
 
@@ -199,11 +199,11 @@ The first is zero exactly when $\frac{u-v}2=k\pi$ or $\frac{u+v}2=\frac\pi2+k\pi
 
 {{item:p-lehigh19}}
 
-{{item:p-umd08b}}
+{{item:p-col18}}
 
 {{item:p-amc26}}
 
-{{item:p-col18}}
+{{item:p-umd08b}}
 
 {{item:p-cmimc20}}`
     },
@@ -218,7 +218,7 @@ $$\tan\theta=\left|\frac{m_2-m_1}{1+m_1m_2}\right|.$$
 If $m_1m_2=-1$, they are perpendicular.
 :::
 
-__Proof.__ Let $\alpha=\arctan m_1$ and $\beta=\arctan m_2$ be the inclinations (Figure {{ref:fig:lines}}). The angles between the lines are $|\beta-\alpha|$ and $\pi-|\beta-\alpha|$, whose tangents are $\pm\tan(\beta-\alpha)=\pm\frac{m_2-m_1}{1+m_1m_2}$ (A2.16.4); the acute one has the positive tangent. If $m_1m_2=-1$, then $\cos(\beta-\alpha)=\cos\alpha\cos\beta\,(1+m_1m_2)=0$, as in the proof of {{ref:thm-atan}}. $\square$
+__Proof.__ Let $\alpha=\arctan m_1$ and $\beta=\arctan m_2$ be the inclinations (Figure {{ref:fig:lines}}). The angles between the lines are $|\beta-\alpha|$ and $\pi-|\beta-\alpha|$, whose tangents are $\pm\tan(\beta-\alpha)=\pm\frac{m_2-m_1}{1+m_1m_2}$ (A2.16.6); the acute one has the positive tangent. If $m_1m_2=-1$, then $\cos(\beta-\alpha)=\cos\alpha\cos\beta\,(1+m_1m_2)=0$, as in the proof of {{ref:thm-atan}}. $\square$
 
 {{fig:lines}}
 
@@ -248,7 +248,23 @@ __Models.__ In a periodic model, {{ref:thm-solve}} lists every time at which a l
     }
   },
   close: {
-    body: String.raw`The inverse functions name the one angle that a calculator, a slope or a dot product produces; the complete solutions name all the others, two families for the sine and the cosine, one for the tangent. Every harder equation was reduced to these by a substitution, a factorization or a product formula, with an eye on the values a function can take and the angles a denominator excludes.
+    body: String.raw`### What this chapter established
+
+The inverse functions name the one angle that a calculator, a slope or a dot product produces; the complete solutions name all the others, two families for the sine and the cosine, one for the tangent. Every harder equation was reduced to these by a substitution, a factorization or a product formula, with an eye on the values a function can take and the angles a denominator excludes.
+
+### Signals to look for
+
+- A value given and an angle asked: name one angle with an inverse function, then write the family ($\pi-a+2k\pi$ as well for the sine, $\pm a+2k\pi$ for the cosine, $a+k\pi$ for the tangent).
+- $\arcsin(\sin x)$ or $\arccos(\cos x)$ with $x$ outside the principal range: bring $x$ back into the range along the zigzag.
+- $\sin(\arccos x)$ or $\tan(\arcsin x)$: a right triangle, with the sign taken from the principal range.
+- A sum of arctangents: the tangent of the sum, then decide which angle in the range it is.
+- A sum of terms $\arctan\frac{b-a}{1+ab}$: each is $\arctan b-\arctan a$, and the sum telescopes.
+- $\sin u=\sin v$ or $\cos u=\cos v$: the conditions for equal values, never a division.
+- A common factor on both sides: factor, and do not divide it away.
+- $\sin x+\cos x$ and $\sin x\cos x$ in one equation: put $u=\sin x+\cos x$, with $\lvert u\rvert\le\sqrt2$.
+- An angle of a triangle from the law of sines: two candidates, each checked against the other angles.
+
+### Where this goes next
 
 A2.20 writes the point at angle $\theta$ on the unit circle as the complex number $\cos\theta+i\sin\theta$. Adding angles becomes multiplying numbers, and the families of solutions reappear as the $n$th roots of a complex number. Volume III uses the inverse functions in harder substitutions and telescoping sums (A3.8).
 
@@ -328,7 +344,7 @@ which is $135^\circ$: (b). The tempting $\arctan(-1)=-45^\circ$ cannot be right:
       title: "Adding arctangents one at a time",
       solution: String.raw`Add the known arctangents first; each product below is less than $1$, so $k=0$ each time:
 $$\begin{gathered}\arctan\frac13+\arctan\frac14=\arctan\frac{\frac7{12}}{\frac{11}{12}}=\arctan\frac7{11},\\ \arctan\frac7{11}+\arctan\frac15=\arctan\frac{\frac{46}{55}}{\frac{48}{55}}=\arctan\frac{23}{24}.\end{gathered}$$
-So $\arctan\frac1n=\frac\pi4-\arctan\frac{23}{24}$, and taking tangents (A2.16.4),
+So $\arctan\frac1n=\frac\pi4-\arctan\frac{23}{24}$, and taking tangents (A2.16.6),
 $$\frac1n=\frac{1-\frac{23}{24}}{1+\frac{23}{24}}=\frac1{47}.$$
 So $n=47$.`
     },
@@ -517,7 +533,7 @@ If $s=c$, then $\tan\theta=1$ ($\theta=\frac\pi4$ works) and $\tan^2\theta=1$. I
 
 For the angle with $(1,1)$, the dot product is $-2-2\sqrt3$ and the lengths are $4$ and $\sqrt2$, so the cosine of the angle is
 $$\frac{-2-2\sqrt3}{4\sqrt2}=-\frac{\sqrt2+\sqrt6}4=-\cos\frac\pi{12}=\cos\frac{11\pi}{12}$$
-(A2.16.4), and the angle is $\frac{11\pi}{12}$, or $165^\circ$. The directions $\frac{4\pi}3$ and $\frac\pi4$ differ by $\frac{13\pi}{12}$; the angle between the vectors is the other way round, $2\pi-\frac{13\pi}{12}=\frac{11\pi}{12}$.`
+(A2.15.2, A2.16.3), and the angle is $\frac{11\pi}{12}$, or $165^\circ$. The directions $\frac{4\pi}3$ and $\frac\pi4$ differ by $\frac{13\pi}{12}$; the angle between the vectors is the other way round, $2\pi-\frac{13\pi}{12}=\frac{11\pi}{12}$.`
     },
     "ex-wheel30": {
       kind: "example",
@@ -576,7 +592,7 @@ $$\tan\theta=\frac{\sin\varphi}{1+\cos\varphi}=\frac{\frac35}{\frac95}=\frac13.$
     "r-smt22": {
       kind: "practice", slug: "2022-smt-algebra-6",
       answer: "25/23", prompt: "Enter a fraction.",
-      solution: String.raw`$1+\sum_{k=1}^n2k=1+n(n+1)$. For $y>0$, $\cot^{-1}y=\arctan\frac1y$, so the $n$th term is $\arctan\frac1{1+n(n+1)}=\arctan(n+1)-\arctan n$ (A2.19.2). The sum collapses to $\arctan24-\arctan1=\arctan24-\frac\pi4$, and by A2.16.4
+      solution: String.raw`$1+\sum_{k=1}^n2k=1+n(n+1)$. For $y>0$, $\cot^{-1}y=\arctan\frac1y$, so the $n$th term is $\arctan\frac1{1+n(n+1)}=\arctan(n+1)-\arctan n$ (A2.19.2). The sum collapses to $\arctan24-\arctan1=\arctan24-\frac\pi4$, and by A2.16.6
 $$\tan\left(\arctan24-\frac\pi4\right)=\frac{24-1}{1+24}=\frac{23}{25}.$$
 The cotangent is $\frac{25}{23}$.`
     },
@@ -675,5 +691,5 @@ Taking tangents can add a root. If $x^2=\frac{15+8\sqrt3}{33}\approx0.87$, then 
     }
   },
   review: { title: "Review Problems", items: ["r-arccos", "r-tan3", "r-col08", "r-smt22", "r-hmmt08", "r-amc21s", "r-amc07", "r-bmt25", "r-pumac22", "r-amc23b", "rp-atan", "rp-arcsin2"] },
-  challenge: { title: "Challenge Problems", items: ["ch-amc09", "ch-amc14", "ch-aime06", "ch-aime03", "ch-arml09", "ch-bmt20"] }
+  challenge: { title: "Challenge Problems", items: ["ch-bmt20", "ch-amc09", "ch-aime03", "ch-amc14", "ch-arml09", "ch-aime06"] }
 };

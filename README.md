@@ -1,11 +1,13 @@
 # Competition Math Reference
 
-A searchable reference for AMC 10/12, AIME and olympiad training: 791 cards covering formulas,
-methods, and patterns (558 formulas, 183 methods, 50 patterns); 13 Learn textbooks (103 chapters,
-595 lessons); and a database of 19,456 past contest problems from 35 contests, 1950 to 2026
+A searchable reference for AMC 10/12, AIME and olympiad training: 793 cards covering formulas,
+methods, and patterns (560 formulas, 183 methods, 50 patterns); 13 Learn textbooks (103 chapters,
+595 lessons); and a database of 19,456 past contest problems from 38 contest families, 1950 to 2026
 (17,931 with their statements shown in the app, the rest linked to the official paper), every one
-rated and filed in a 457-node topic tree, and 15,949 cross-linked to the cards their solutions run
-through. Special:Statistics in the app recomputes these counts.
+rated, 19,379 filed in a 457-node topic tree, and 15,964 cross-linked to the cards their solutions run
+through (counts of 2026-12-12). Special:Statistics in the app recomputes these counts. A new
+twelve-book curriculum is being written beside the live books, in preview only (`#/preview`;
+`curriculum/README.md`).
 
 Static, with no server or required deployment build. KaTeX 0.16.11 and its fonts are
 vendored under `vendor/katex/`; statement scripts and semantic vectors load on demand from
@@ -308,13 +310,18 @@ js/data/details/*.js           long write-ups, keyed by card id
 js/data/examples-supplement.js worked examples, keyed by card id
 js/data/diagrams/*.js          computed SVG figures, keyed by card id
 js/data/problems/problem-db.js contest problem database: tags, strategies and topic-tree nodes
-js/data/problems/difficulty-ratings.js  all 4,725 Elo values, with LIVE/manual provenance
+js/data/problems/difficulty-ratings.js  all 19,456 Elo values (6,600 from LIVE, the rest manual estimates)
 js/problem-difficulty.js       contextual rank quintiles and uniform random selection
 js/mock-contests.js            full-paper catalog, recent Elo curves, generation and scoring
 js/practice-sessions.js        saved topic/mock sets, answer grading and active-time clocks
 js/data/problems/mock-extras.js  ten separately attributed HMMT prompts/answer values
 js/data/topic-tree.js          the topic tree, generated from TOPIC-TREE.md by tools/build-topic-tree.py
 js/data/learn-summary.js       chapter and lesson summaries generated from the versioned chapter files
+js/curriculum-preview.js       the new curriculum's preview (#/preview): its own renderer, answer box and progress store
+js/learn-answer.js             answer comparison shared by the live books and the preview
+js/data/curriculum/            the new books: shelf.js (generated), and per book its chapter files, figures, matter.js and review.js
+curriculum/                    the new curriculum's specification, tracker, batch plans and packets (start at curriculum/README.md)
+tools/curriculum/              its checks (spec, shelf, chapters, matter, preview), figure scripts and verification scripts
 js/data/topic-homes.js         every card's home node in the topic tree (hand-written)
 js/data/problems/*-problems.js per-card practice questions and contest references
 js/data/problems/statements/   problem statements by year, loaded on demand

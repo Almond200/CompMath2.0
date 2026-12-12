@@ -41,7 +41,7 @@ On a circle of radius $r$, a central angle of $\theta$ radians, $0<\theta\le2\pi
 
 __Proof.__ The arc length is the definition of radian measure. The sector is the same fraction $\frac\theta{2\pi}$ of the disk as its arc is of the circumference (G1.7), so its area is $\frac\theta{2\pi}\cdot\pi r^2=\frac12r^2\theta$. $\square$
 
-In degrees the same facts read $\frac{\pi r\theta}{180}$ and $\frac{\pi r^2\theta}{360}$. Radians remove the conversion factor, which is why calculus (A2.22) measures angles in radians.
+In degrees the same facts read $\frac{\pi r\theta}{180}$ and $\frac{\pi r^2\theta}{360}$. Radians remove the conversion factor, which is why calculus measures angles in radians.
 
 {{item:ex-sector}}
 
@@ -157,9 +157,9 @@ __Sums over a period.__ A sum of values at equally spaced angles that run throug
 
 {{item:p-umd12}}
 
-{{item:p-amc21}}
-
 {{item:p-lehigh25}}
+
+{{item:p-amc21}}
 
 {{item:pp-cyc}}
 
@@ -344,7 +344,7 @@ Two cautions. Squaring loses signs, so a value found this way must be checked ag
 {{item:pp-mix}}`
     },
     "A2.16.9": {
-      body: String.raw`__Optional.__ Nothing later depends on this section.
+      body: String.raw`__Extension.__ Nothing later depends on this section.
 
 A bound on a trigonometric expression comes from three sources: the ranges, $|\sin x|\le1$ and $|\cos x|\le1$; the identities, which turn an expression in one angle into a function of a single quantity, such as $\tan x$ or $\sin x+\cos x$; and the inequalities of A2.11 and A2.12, applied to that quantity. In every case the bound is the answer only if some angle attains it, in the stated range or in an actual triangle.
 
@@ -362,7 +362,22 @@ A bound on a trigonometric expression comes from three sources: the ranges, $|\s
     }
   },
   close: {
-    body: String.raw`Sine and cosine are now functions of every angle, read from the unit circle, with signs by quadrant and the reduction formulas to bring any angle back to an acute one. One lemma, the distance between two points of the circle, gave $\cos(\alpha-\beta)$, and from it came the sine, cosine and tangent of every sum and difference, the rotation of a point, the angle between two lines, single-sine forms of $a\sin x+b\cos x$ with special coefficients, and the square-and-add method for two angles.
+    body: String.raw`### What this chapter established
+
+Sine and cosine are now functions of every angle, read from the unit circle, with signs by quadrant and the reduction formulas to bring any angle back to an acute one. One lemma, the distance between two points of the circle, gave $\cos(\alpha-\beta)$, and from it came the sine, cosine and tangent of every sum and difference, the rotation of a point, the angle between two lines, single-sine forms of $a\sin x+b\cos x$ with special coefficients, and the square-and-add method for two angles.
+
+### Signals to look for
+
+- An angle outside $0^\circ$ to $90^\circ$: subtract whole turns, then use a reduction formula and the signs of the quadrant.
+- One value and the quadrant given: the Pythagorean identity gives the size of another value, and the quadrant its sign.
+- $15^\circ$, $75^\circ$, $105^\circ$, or any sum or difference of special angles: the addition formulas.
+- $\cos a\cos b\mp\sin a\sin b$ or $\sin a\cos b\pm\cos a\sin b$ written out: read the formula backwards as one cosine or sine.
+- $\dfrac{\tan a\pm\tan b}{1\mp\tan a\tan b}$, or two slopes and an angle: the tangent of a sum or a difference.
+- $a\sin x+b\cos x$ with special coefficients: take out $\sqrt{a^2+b^2}$ and write one sine.
+- Two equations in the sines and cosines of two angles: square and add.
+- A point turned about the origin: the rotation formula.
+
+### Where this goes next
 
 A2.17 takes $\beta=\alpha$ and $\beta=-\alpha$ in the sum formulas and derives everything else: the double-, half- and triple-angle formulas, products and sums of sines and cosines, the general auxiliary angle, and telescoping sums and products. A2.18 draws the graphs and A2.19 solves equations completely, with the inverse functions. G2.7 uses A2.16.2 for the triangle laws, and A2.20 writes the rotation formula as multiplication by $\cos\theta+i\sin\theta$.
 
@@ -979,5 +994,5 @@ using {{ref:thm-cos}} twice. By the product formula of A2.16.5 this is $-\cos^2\
     }
   },
   review: { title: "Review Problems", items: ["r-ahsme99", "r-umd26", "r-ahsme83", "r-lehigh07", "r-lehigh10", "r-aime96", "r-amc24", "r-smt21", "r-pumac14", "r-aime91", "r-aime95", "r-arml10", "r-arml16", "rp-tri"] },
-  challenge: { title: "Challenge Problems", items: ["ch-duke11", "ch-amc09", "ch-amc04", "ch-hmmt18", "ch-hmmt23", "chp-cos"] }
+  challenge: { title: "Challenge Problems", items: ["ch-duke11", "ch-hmmt23", "ch-amc04", "ch-amc09", "ch-hmmt18", "chp-cos"] }
 };

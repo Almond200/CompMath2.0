@@ -403,7 +403,23 @@ Substituting into a quadratic expression $ax^2+bxy+cy^2$ gives another quadratic
     }
   },
   close: {
-    body: String.raw`A linear rule of the plane is a matrix, and its columns are the images of $\mathbf e_1$ and $\mathbf e_2$. Applying one rule after another multiplies the matrices, from right to left. The determinant is the factor by which areas change; it decides whether the rule can be undone and whether a system has exactly one solution. Rotations and reflections are the matrices that keep lengths, with determinants $1$ and $-1$. Powers of a matrix step a recurrence forward and count walks in a graph, and $A^2=tA-\Delta I$ turns those powers back into a recurrence. In the extensions, elimination classifies every linear system, and $3\times3$ determinants follow the same rules as $2\times2$ ones.
+    body: String.raw`### What this chapter established
+
+A linear rule of the plane is a matrix, and its columns are the images of $\mathbf e_1$ and $\mathbf e_2$. Applying one rule after another multiplies the matrices, from right to left. The determinant is the factor by which areas change; it decides whether the rule can be undone and whether a system has exactly one solution. Rotations and reflections are the matrices that keep lengths, with determinants $1$ and $-1$. Powers of a matrix step a recurrence forward and count walks in a graph, and $A^2=tA-\Delta I$ turns those powers back into a recurrence. In the extensions, elimination classifies every linear system, and $3\times3$ determinants follow the same rules as $2\times2$ ones.
+
+### Signals to look for
+
+- A rule that sends $(x,y)$ to two linear expressions: its matrix, whose columns are the images of $\mathbf e_1$ and $\mathbf e_2$.
+- The images of two other vectors given: use linearity, or solve for the matrix.
+- Two transformations in turn: multiply, the first one on the right, and do not assume they commute.
+- An area after a linear map: multiply by $\lvert\det A\rvert$.
+- A system with a parameter: the determinant; where it is $0$, check the constants for no solution or infinitely many.
+- Rotations and reflections: $R_\theta$ and $F_\varphi$; two reflections make a rotation through twice the angle between their lines.
+- A turn about a point other than the origin: translate it to the origin, turn, and translate back.
+- $A^n$ for a large $n$: repeated squaring, a pattern, or $A^2=tA-\Delta I$.
+- A second-order linear recurrence, or a count of walks: a power of a matrix.
+
+### Where this goes next
 
 Volume III's A3.9.5 compares matrices with complex multiplication for repeated transformations, and C2.10.6 and Volume III's counting chapters count walks and states with matrices.
 

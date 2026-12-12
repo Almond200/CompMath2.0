@@ -15,7 +15,7 @@ The square won, and completing the square showed why. This chapter turns that ob
 ### What you need
 
 - Inequalities, sign analysis and vertex-form bounds (A1.8).
-- Square roots and $n$th roots, and the monotonicity of powers (A1.7, A2.2).
+- Square roots and $n$th roots, and the monotonicity of powers (A1.4, A2.2).
 - Two-term inequalities from a square or a discriminant (A2.6.4).
 - Induction (A2.9.2).`
   },
@@ -102,13 +102,13 @@ __A picture for two numbers.__ In {{ref:fig:means}}, the diameter $AB$ is split 
 
 ### Practice
 
-{{item:p-ahsme52}}
-
 {{item:p-lehigh07}}
 
-{{item:p-ahsme64}}
+{{item:p-ahsme52}}
 
-{{item:p-col18b}}`
+{{item:p-col18b}}
+
+{{item:p-ahsme64}}`
     },
     "A2.11.3": {
       body: String.raw`{{item:c-x9}}
@@ -142,17 +142,17 @@ When the variables must be integers, equality may also be impossible. Then the p
 
 ### Practice
 
+{{item:p-umd08}}
+
 {{item:p-amc16}}
 
-{{item:p-cmimc16}}
-
-{{item:p-ahsme58}}
+{{item:p-gmy26}}
 
 {{item:p-aime08}}
 
-{{item:p-umd08}}
+{{item:p-ahsme58}}
 
-{{item:p-gmy26}}`
+{{item:p-cmimc16}}`
     },
     "A2.11.4": {
       body: String.raw`AM–GM also proves inequalities that hold for every choice of the variables. The usual method is to write down several AM–GMs, each with its own equality case, and add or multiply them.
@@ -316,7 +316,6 @@ The nearest integer is $14$: choice (D). By {{ref:thm-amgm2}} the ratio of the m
     },
     "p-col18b": {
       kind: "practice", slug: "2018-columbus-state-tournament-34",
-      hints: [String.raw`Let $F=3^{-x}+3^{-y}+3^{-z}$. Which mean of $3^x,3^y,3^z$ involves $F$?`],
       answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`Let $E=3^x+3^y+3^z$ and $F=3^{-x}+3^{-y}+3^{-z}$, so $E+F=10$. The harmonic mean of $3^x,3^y,3^z$ is $\frac3F$ and their arithmetic mean is $\frac E3$; by {{ref:thm-chain}}, $\frac3F\le\frac E3$, so $EF\ge9$. Then $E(10-E)\ge9$, that is, $(E-1)(E-9)\le0$, and $1\le E\le9$. Both ends occur: $x=y=z=-1$ gives $E=1$, $F=9$, and $x=y=z=1$ gives $E=9$, $F=1$. The difference is $8$: choice (A).`
     },

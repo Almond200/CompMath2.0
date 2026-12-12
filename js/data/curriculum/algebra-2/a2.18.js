@@ -151,9 +151,9 @@ On the line $y=\frac x{10}$: solutions have $|x|\le10$; for $0<x\le10$ the sine 
 
 ### Practice
 
-{{item:p-hmmt98}}
-
 {{item:p-col04}}
+
+{{item:p-hmmt98}}
 
 {{item:p-cosabs}}
 
@@ -256,7 +256,22 @@ by {{ref:thm-sinx}}. On a branch, $\tan x-x-c$ is therefore increasing; it is ne
     }
   },
   close: {
-    body: String.raw`The unit circle drew all six graphs: sine and cosine from the coordinates of a turning point, tangent from the slope of its radius, the other three as reciprocals. Shifts and stretches turned them into the sinusoids of periodic motion; comparing two graphs piece by piece counted solutions; and a restriction on the angle became a restriction on the value of $\sin x$, $\cos x$ or $\tan x$.
+    body: String.raw`### What this chapter established
+
+The unit circle drew all six graphs: sine and cosine from the coordinates of a turning point, tangent from the slope of its radius, the other three as reciprocals. Shifts and stretches turned them into the sinusoids of periodic motion; comparing two graphs piece by piece counted solutions; and a restriction on the angle became a restriction on the value of $\sin x$, $\cos x$ or $\tan x$.
+
+### Signals to look for
+
+- How many solutions on an interval: draw both sides and count the crossings, one period at a time.
+- $A\sin(\omega x+\varphi)+C$: amplitude $\lvert A\rvert$, period $\frac{2\pi}{\lvert\omega\rvert}$, midline $y=C$, and the graph of $\sin\omega x$ shifted by $-\frac\varphi\omega$.
+- An expression on a restricted interval: find the interval the inner angle runs over, then read the range there.
+- An expression that is a function of one quantity, such as $\sin x$, $\tan x$ or $\sin x+\cos x$: substitute $t$ and keep the interval $t$ fills.
+- A periodic model (a wheel, a tide): the midline is the average of the extremes, and the amplitude half their difference.
+- A sum or product of periodic functions: a common multiple of the periods is a period, though not always the least one.
+- Comparing $\sin x$, $x$ and $\tan x$ for small $x$: $\sin x<x<\tan x$.
+- Secant, cosecant and cotangent: asymptotes where the reciprocal function is $0$.
+
+### Where this goes next
 
 Counting the solutions of $\sin x=\frac13$ on an interval did not name them. A2.19 does: it restricts each function to an interval where it is one-to-one, defines $\arcsin$, $\arccos$ and $\arctan$, and writes the complete solution of every elementary trigonometric equation. A2.20 represents the turning point as the complex number $\cos x+i\sin x$. Geometry II traces curves by their parameter (G2.10) and in polar coordinates (G2.11).
 
@@ -737,5 +752,5 @@ Suppose $p>0$ were a period. Then $f(p)=f(0)=0$, so $p=\sqrt{j\pi}$ with $j\ge1$
     }
   },
   review: { title: "Review Problems", items: ["r-amc03", "r-period", "r-tan", "r-amc24", "r-sinpi", "r-umd09", "r-lehigh17", "r-hmmt11", "r-amc21b", "r-ahsme85", "r-umd25", "rp-sqrt2", "rp-sin1"] },
-  challenge: { title: "Challenge Problems", items: ["ch-aime25", "ch-aime21", "ch-aime91", "ch-amc20", "ch-amc10", "chp-sq"] }
+  challenge: { title: "Challenge Problems", items: ["ch-amc10", "ch-aime91", "ch-amc20", "ch-aime25", "ch-aime21", "chp-sq"] }
 };

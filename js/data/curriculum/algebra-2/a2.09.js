@@ -14,8 +14,8 @@ Two well-chosen inputs gave two equations in two unknowns. This chapter is about
 
 ### What you need
 
-- Linear systems (A1.3, A1.4) and arithmetic and geometric sums (A1.9).
-- Prime factorization, gcd and lcm, and representations in base $2$ and $3$ (N1.2, N1.3, N1.7).
+- Linear systems (A1.2) and arithmetic and geometric sums (A1.9).
+- Prime factorization, gcd and lcm, and representations in base $2$ and $3$ (N1.2, N1.3, N1.5).
 - Even, odd and increasing functions, and relations that force a period (A2.5).
 - Composition, one-to-one functions and inverses (A2.8).`
   },
@@ -47,11 +47,11 @@ The opposite mistake is a condition that says too much. A condition that holds "
 
 ### Practice
 
-{{item:p-ahsme75}}
+{{item:p-utah13}}
 
 {{item:p-necsuff}}
 
-{{item:p-utah13}}`
+{{item:p-ahsme75}}`
     },
     "A2.9.2": {
       body: String.raw`{{item:c-sumodd}}
@@ -100,9 +100,9 @@ Here is the standard example. __Every integer $n\ge2$ is a product of primes.__ 
 
 ### Practice
 
-{{item:p-amc04}}
-
 {{item:p-hmmt24}}
+
+{{item:p-amc04}}
 
 {{item:pp-power}}`
     },
@@ -143,17 +143,17 @@ __Optional: the real numbers.__ On all real numbers, Cauchy's equation alone doe
 
 ### Practice
 
-{{item:p-amc01}}
-
 {{item:p-columbus12}}
+
+{{item:p-amc01}}
 
 {{item:p-hmmt08}}
 
-{{item:p-ahsme79}}
-
 {{item:p-amc21}}
 
-{{item:p-chmmc15}}`
+{{item:p-chmmc15}}
+
+{{item:p-ahsme79}}`
     },
     "A2.9.4": {
       body: String.raw`Section A2.5.6 showed that some relations between $f(x)$ and a shifted value force a period: $f(x+a)=-f(x)$ gives the period $2a$, and two axes of symmetry give twice the distance between them. This section is about relations that fix a difference, a sum or a ratio instead. They force no period, but they still let us compute $f(x+nh)$ from $f(x)$ one step at a time.
@@ -210,11 +210,11 @@ A rule such as $f(n)=f\bigl(f(n+5)\bigr)$ defines a value through values at larg
 
 ### Practice
 
-{{item:p-umd17}}
-
 {{item:p-umd99}}
 
-{{item:p-lehigh20}}`
+{{item:p-lehigh20}}
+
+{{item:p-umd17}}`
     },
     "A2.9.6": {
       body: String.raw`Every claim in this chapter carries a __quantifier__: "for every $x$" or "there is an $x$". A "for every" statement is disproved by one counterexample and proved only by an argument. A "there is" statement is proved by one example. Negation exchanges the two: the negation of "for every $x$, $P(x)$" is "there is an $x$ for which $P(x)$ fails".
@@ -278,9 +278,9 @@ Sometimes one element makes the result independent of the other input. A long ch
 
 {{item:p-ahsme82}}
 
-{{item:p-ahsme74}}
+{{item:p-amc11}}
 
-{{item:p-amc11}}`
+{{item:p-ahsme74}}`
     }
   },
   close: {
@@ -361,7 +361,6 @@ __The lesson.__ Before using a condition for every $x$, try the special inputs $
     },
     "p-utah13": {
       kind: "practice", slug: "2013-utah-state-math-contest-senior-21",
-      hints: [String.raw`How much can $f$ change across a very short interval? A long interval is many short ones.`],
       answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`Let $a<b$ and $n$ be a positive integer, and cut $[a,b]$ into $n$ pieces of length $h=\frac{b-a}n$ at the points $a=x_0<x_1<\dots<x_n=b$. Then
 $$\begin{aligned}\lvert f(b)-f(a)\rvert&\le\sum_{k=1}^n\lvert f(x_k)-f(x_{k-1})\rvert\\&\le n\cdot h^2=\frac{(b-a)^2}n.\end{aligned}$$
@@ -420,7 +419,6 @@ __Solve.__ $f(x)=19$ means $x=2^{k+1}-19$ with $2^k\le x$, that is, $2^k\ge19$, 
     },
     "p-hmmt24": {
       kind: "practice", slug: "2024-hmmt-november-general-5",
-      hints: [String.raw`Write some values of $m$ and $f(m)$ in base $3$, side by side.`],
       answer: "156", prompt: "Enter the sum.",
       solution: String.raw`__The rule.__ The conditions say $f(3n)=3f(n)$ and $f(3n+1)=f(3n+2)=3f(n)+1$.
 
@@ -709,7 +707,7 @@ __Why the brackets matter.__ $\circ$ is commutative, but it is not associative: 
 $$\frac1{2^1}+\frac1{2^2}+\dots+\frac1{2^{2017}}=1-\frac1{2^{2017}}.$$
 Every intermediate value is positive, so no step divides by $0$.
 
-__The value.__ It is $\dfrac1{1-2^{-2017}}=\dfrac{2^{2017}}{2^{2017}-1}$.`
+The value is $\dfrac1{1-2^{-2017}}=\dfrac{2^{2017}}{2^{2017}-1}$.`
     },
 
     "p-amc11": {
@@ -818,7 +816,7 @@ So $a=\frac12\left(\log2007-\log\tfrac{2006}{2007}+\log\tfrac1{2006}\right)=\fra
       answer: "429", prompt: "Enter x.",
       solution: String.raw`__The shape.__ For $x$ in $[3^k,3^{k+1}]$, $f(x)=3^kf\left(\frac x{3^k}\right)=3^k-\lvert x-2\cdot3^k\rvert$: a tent of height $3^k$ over that interval, with its peak at $2\cdot3^k$.
 
-__The value.__ $2001$ lies in $[729,2187]$, so $f(2001)=729-\lvert2001-1458\rvert=186$.
+So $2001$ lies in $[729,2187]$, so $f(2001)=729-\lvert2001-1458\rvert=186$.
 
 __The first $x$.__ On the interval with $3^k<186$ every value is below $186$, so the smallest solution lies in $[243,729]$, where $243-\lvert x-486\rvert=186$ gives $x=486\pm57$. The smaller is $429$.`
     },
@@ -856,9 +854,9 @@ __Check.__ All three satisfy the equation: for the constant $1$, $1+1=1+1$; for 
 
 __Down to the gcd.__ Reducing the larger entry by the smaller one is the Euclidean algorithm (N1.3); it ends at $(g,g)$ with $g=\gcd(x,y)$, where $\frac fL=\frac gg=1$. So $f=L$ everywhere (strong induction on $x+y$).
 
-__The value.__ $f(14,52)=\operatorname{lcm}(14,52)=364$.`
+So $f(14,52)=\operatorname{lcm}(14,52)=364$.`
     }
   },
   review: { title: "Review Problems", items: ["r-lehigh25", "r-umd09", "r-amc03", "r-period", "r-utah14", "r-umd00", "r-factorial", "r-ahsme70", "r-duke07", "r-ahsme73", "r-umd06", "r-ahsme71", "rp-cubes", "rp-ffinj"] },
-  challenge: { title: "Challenge Problems", items: ["ch-aime01", "ch-hmmt07", "ch-ahsme87", "ch-aime88", "ch-pumac14", "ch-pumac09"] }
+  challenge: { title: "Challenge Problems", items: ["ch-pumac14", "ch-pumac09", "ch-aime88", "ch-ahsme87", "ch-aime01", "ch-hmmt07"] }
 };
