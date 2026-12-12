@@ -2,6 +2,8 @@
 
 This file says what each Learn book holds: its chapters, its lessons, and the cards each lesson teaches. `PLAN.md` says what to do next, and CONVENTIONS §14 says how a lesson and a chapter are written. `tools/build-learn-shelf.py` builds the app's shelf (`js/data/learn/shelf.js`) from the "Book:" sections below, so they always match the app.
 
+This is the live shelf. The new twelve-book curriculum that will replace it volume by volume, now in preview, is specified and tracked in `curriculum/` (`curriculum/README.md`, `curriculum/TRACKER.md`).
+
 The map follows the owner's curriculum proposal, "An Expanded AMC-to-AIME Curriculum" (2026-10-31), which grew the first draft into chapters with lesson-level syllabi; this file added real card ids for every lesson.
 
 **Status (checked 2026-11-08):**

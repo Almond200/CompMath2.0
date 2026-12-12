@@ -30,7 +30,7 @@ Do not include another task's staged changes accidentally. Deployment depends on
 
 ## Two agents: shared files and merges
 
-Claude and Codex work on separate branches; the division of files is in `CLAUDE.md` (item 5). When their work meets:
+Claude and Codex worked on separate branches; the division of files is in `CLAUDE.md` (item 5). **Codex stopped on 2026-12-06 (owner), so only Claude works on the repository now;** these rules stay for any branch that still carries Codex's work, and for any second agent the owner adds. When two lines of work meet:
 
 - **Keep both sides' source changes.** Never resolve a conflict by taking one side of a whole file.
 - **`index.html` asset versions:** keep both agents' bumps, then run `python3 tools/bump-versions.py --changed` on the result and `python3 tools/sync-lab-versions.py`, so every changed asset has a new `?v=` and the lab pages agree (`tools/check-lab.sh` fails if they drift).

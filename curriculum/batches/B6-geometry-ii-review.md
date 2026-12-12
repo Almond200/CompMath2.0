@@ -179,7 +179,7 @@ These have no figure of their own, no figure placed next to them, and no diagram
 
 **Decided (owner, 2026-12-05):** 1, the volume is approved as it stands; 2, it goes to `main` by PR (its content already reached `main` with PR #525; the approval records follow); 3, the next volume follows the order of the Volume II books, by Claude's judgement (DEVELOPMENT-PLAN, Phase 4).
 
-Geometry II is complete as one textbook: fourteen chapters, front matter and back matter, on the branch `claude/determined-johnson-59kajp`. Nothing is merged into the live app; the preview is reached from Learn, "All new books".
+Geometry II is complete as one textbook: fourteen chapters, front matter and back matter, on the branch `claude/determined-johnson-59kajp`. Nothing is merged into the live app; the preview is opened at `#/preview` (no live page links to it).
 
 **Where to look first**
 
