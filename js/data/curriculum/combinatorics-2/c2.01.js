@@ -117,7 +117,7 @@ The last rule says that a grid with $m+1$ vertical and $n+1$ horizontal lines ha
 
 {{item:ex-ahsme95}}
 
-Squares whose sides are not upright are easy to miss. Sort them by the smallest upright box that contains them (Figure {{ref:fig:tilted}}).
+Squares whose sides are not upright are easy to miss. Sort them by the smallest upright box that contains them ({{ref:fig:tilted}}).
 
 {{fig:tilted}}
 
@@ -129,7 +129,7 @@ Sometimes the shape of a figure does not matter at all, only which parts are joi
 
 {{item:ex-aime16}}
 
-The same reduction works for a figure drawn flat. In Figure {{ref:fig:routes}} there is no level to sort by, since a route may move in any direction, so the count follows the first step and uses the symmetry of the figure.
+The same reduction works for a figure drawn flat. In {{ref:fig:routes}} there is no level to sort by, since a route may move in any direction, so the count follows the first step and uses the symmetry of the figure.
 
 {{fig:routes}}
 
@@ -382,7 +382,7 @@ The answer is $6+14+16+15+10=61$.`
       kind: "example",
       title: "Squares with any orientation",
       problem: String.raw`How many squares have all four vertices among the $25$ points $(x,y)$ with $x,y\in\{0,1,2,3,4\}$?`,
-      solution: String.raw`Each such square lies in a smallest upright square box with lattice corners, and touches each side of the box at one vertex. In a $k\times k$ box, start $t$ units along the bottom side, for $t=0,1,\dots,k-1$; going around, the vertices are $(t,0)$, $(k,t)$, $(k-t,k)$ and $(0,k-t)$, which is a square (Figure {{ref:fig:tilted}} shows $k=3$). So a $k\times k$ box holds exactly $k$ squares. A $k\times k$ box can be placed in $(5-k)^2$ ways, so the total is
+      solution: String.raw`Each such square lies in a smallest upright square box with lattice corners, and touches each side of the box at one vertex. In a $k\times k$ box, start $t$ units along the bottom side, for $t=0,1,\dots,k-1$; going around, the vertices are $(t,0)$, $(k,t)$, $(k-t,k)$ and $(0,k-t)$, which is a square ({{ref:fig:tilted}} shows $k=3$). So a $k\times k$ box holds exactly $k$ squares. A $k\times k$ box can be placed in $(5-k)^2$ ways, so the total is
 $$\sum_{k=1}^{4}k(5-k)^2=16+18+12+4=50.$$
 Counting only the upright squares would give $16+9+4+1=30$: the sort by bounding box found $20$ more.`
     },
@@ -397,7 +397,7 @@ The signal was the one-way rule. Without it, a path could return to the upper pe
     },
     "p-paths": {
       kind: "practice",
-      problem: String.raw`In Figure {{ref:fig:routes}}, how many routes along the segments lead from $S$ to $T$ without visiting any point twice?`,
+      problem: String.raw`In {{ref:fig:routes}}, how many routes along the segments lead from $S$ to $T$ without visiting any point twice?`,
       answer: "10",
       solution: String.raw`The figure is symmetric in $A$ and $B$, so count the routes whose first step is to $A$ and double. From $A$ (with $S$ and $A$ used): straight to $T$, $1$ route; to $C$, then to $T$ or through $B$ to $T$, $2$ routes; to $B$, then to $T$ or through $C$ to $T$, $2$ routes. That is $5$, and the total is $10$.`
     },

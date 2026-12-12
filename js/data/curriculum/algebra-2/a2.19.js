@@ -41,7 +41,7 @@ For example, $\arcsin\frac12=\frac\pi6$, $\arccos\left(-\frac12\right)=\frac{2\p
 
 __Proof.__ The first two statements say that the restricted function and its inverse undo each other (A2.8); and $\arcsin(\sin x)$ lies in $\left[-\frac\pi2,\frac\pi2\right]$, so it cannot equal an $x$ outside that interval, and likewise for the others. An increasing function has an increasing inverse and a decreasing function a decreasing one, and the reflection is A2.8's. Since $-\theta$ lies in the principal range of sine with $\theta$ and $\sin(-\theta)=-\sin\theta$, $\arcsin(-s)=-\arcsin s$; the same holds for $\arctan$. Finally $\arctan t<\frac\pi2$ always, and $\arctan t>\frac\pi2-\varepsilon$ as soon as $t>\tan\left(\frac\pi2-\varepsilon\right)$, however small $\varepsilon>0$ is: the asymptote. $\square$
 
-Figure {{ref:fig:arcs}} shows $\arcsin$ and $\arccos$, and Figure {{ref:fig:atan}} shows $\arctan$.
+{{ref:fig:arcs}} shows $\arcsin$ and $\arccos$, and {{ref:fig:atan}} shows $\arctan$.
 
 {{fig:arcs}}
 
@@ -51,7 +51,7 @@ Figure {{ref:fig:arcs}} shows $\arcsin$ and $\arccos$, and Figure {{ref:fig:atan
 
 Outside the principal range, $\arcsin(\sin x)$ is the angle in $\left[-\frac\pi2,\frac\pi2\right]$ with the same sine as $x$. The angles with the same sine as $x$ are $x-2k\pi$ and $\pi-x+2k\pi$ (A2.16.3), and for each $x$ one of them lies in the range. Write $x=2k\pi+t$ with $-\frac\pi2\le t<\frac{3\pi}2$; then
 $$\arcsin(\sin x)=\begin{cases}t&\text{if }t\le\frac\pi2,\\ \pi-t&\text{if }t\ge\frac\pi2.\end{cases}$$
-In the same way, $\arccos(\cos x)=|x-2k\pi|$ for $(2k-1)\pi\le x\le(2k+1)\pi$. Both graphs are zigzags of slope $\pm1$ (Figure {{ref:fig:saw}}).
+In the same way, $\arccos(\cos x)=|x-2k\pi|$ for $(2k-1)\pi\le x\le(2k+1)\pi$. Both graphs are zigzags of slope $\pm1$ ({{ref:fig:saw}}).
 
 {{fig:saw}}
 
@@ -128,7 +128,7 @@ and sums of such arctangents collapse.
 {{item:pp-machin}}`
     },
     "A2.19.3": {
-      body: String.raw`A2.18 counted the solutions of $\sin x=\frac13$; now we name them. For $-1<s<1$ the horizontal line $y=s$ meets the unit circle in two points, at the angles $a=\arcsin s$ and $\pi-a$ (Figure {{ref:fig:circle}}). Every angle with sine $s$ ends at one of them.
+      body: String.raw`A2.18 counted the solutions of $\sin x=\frac13$; now we name them. For $-1<s<1$ the horizontal line $y=s$ meets the unit circle in two points, at the angles $a=\arcsin s$ and $\pi-a$ ({{ref:fig:circle}}). Every angle with sine $s$ ends at one of them.
 
 {{fig:circle}}
 
@@ -218,7 +218,7 @@ $$\tan\theta=\left|\frac{m_2-m_1}{1+m_1m_2}\right|.$$
 If $m_1m_2=-1$, they are perpendicular.
 :::
 
-__Proof.__ Let $\alpha=\arctan m_1$ and $\beta=\arctan m_2$ be the inclinations (Figure {{ref:fig:lines}}). The angles between the lines are $|\beta-\alpha|$ and $\pi-|\beta-\alpha|$, whose tangents are $\pm\tan(\beta-\alpha)=\pm\frac{m_2-m_1}{1+m_1m_2}$ (A2.16.6); the acute one has the positive tangent. If $m_1m_2=-1$, then $\cos(\beta-\alpha)=\cos\alpha\cos\beta\,(1+m_1m_2)=0$, as in the proof of {{ref:thm-atan}}. $\square$
+__Proof.__ Let $\alpha=\arctan m_1$ and $\beta=\arctan m_2$ be the inclinations ({{ref:fig:lines}}). The angles between the lines are $|\beta-\alpha|$ and $\pi-|\beta-\alpha|$, whose tangents are $\pm\tan(\beta-\alpha)=\pm\frac{m_2-m_1}{1+m_1m_2}$ (A2.16.6); the acute one has the positive tangent. If $m_1m_2=-1$, then $\cos(\beta-\alpha)=\cos\alpha\cos\beta\,(1+m_1m_2)=0$, as in the proof of {{ref:thm-atan}}. $\square$
 
 {{fig:lines}}
 
@@ -653,7 +653,7 @@ For $x=-\frac12$ the left side is $2\left(-\frac\pi6\right)=-\frac\pi3$, which i
     },
     "ch-amc09": {
       kind: "practice", slug: "2009-amc-12b-24",
-      hints: [String.raw`What is $\cos^{-1}(\cos x)$ for $x$ in $[0,\pi]$? Which values can the left side take?`, String.raw`On $\left[0,\frac\pi2\right]$, write $\sin^{-1}(\sin6x)$ piece by piece, as in Figure {{ref:fig:saw}}.`],
+      hints: [String.raw`What is $\cos^{-1}(\cos x)$ for $x$ in $[0,\pi]$? Which values can the left side take?`, String.raw`On $\left[0,\frac\pi2\right]$, write $\sin^{-1}(\sin6x)$ piece by piece, as in {{ref:fig:saw}}.`],
       answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`For $x$ in $[0,\pi]$, $\cos^{-1}(\cos x)=x$. The left side lies in $\left[-\frac\pi2,\frac\pi2\right]$, so $x\le\frac\pi2$. Put $u=6x$, in $[0,3\pi]$. By the zigzag formula of A2.19.1, $\sin^{-1}(\sin u)$ is $u$ on $\left[0,\frac\pi2\right]$, $\pi-u$ on $\left[\frac\pi2,\frac{3\pi}2\right]$, $u-2\pi$ on $\left[\frac{3\pi}2,\frac{5\pi}2\right]$ and $3\pi-u$ on $\left[\frac{5\pi}2,3\pi\right]$. Setting each equal to $x=\frac u6$: $u=\frac u6$ gives $u=0$; $\pi-u=\frac u6$ gives $u=\frac{6\pi}7$; $u-2\pi=\frac u6$ gives $u=\frac{12\pi}5$; $3\pi-u=\frac u6$ gives $u=\frac{18\pi}7$. Each lies in its own piece, so there are four solutions, $x=0,\frac\pi7,\frac{2\pi}5,\frac{3\pi}7$: (B).`
     },

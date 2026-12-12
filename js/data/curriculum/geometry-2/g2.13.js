@@ -95,7 +95,7 @@ The computation hides a pattern. Write the law of cosines for the triangle with 
 $$|\mathbf u-\mathbf v|^2=|\mathbf u|^2+|\mathbf v|^2-2|\mathbf u|\,|\mathbf v|\cos\theta.$$
 Now expand the left side in coordinates:
 $$\begin{aligned}|\mathbf u-\mathbf v|^2&=(u_1-v_1)^2+(u_2-v_2)^2\\&=|\mathbf u|^2+|\mathbf v|^2-2(u_1v_1+u_2v_2).\end{aligned}$$
-Both lines contain $|\mathbf u|^2+|\mathbf v|^2$, and what remains says that $u_1v_1+u_2v_2$ and $|\mathbf u|\,|\mathbf v|\cos\theta$ are the same number. In Checkpoint {{ref:c-cos}}, $3\cdot1+1\cdot2=5$, and indeed $\sqrt{10}\cdot\sqrt5\cdot\cos45^\circ=5$.
+Both lines contain $|\mathbf u|^2+|\mathbf v|^2$, and what remains says that $u_1v_1+u_2v_2$ and $|\mathbf u|\,|\mathbf v|\cos\theta$ are the same number. In {{ref:c-cos}}, $3\cdot1+1\cdot2=5$, and indeed $\sqrt{10}\cdot\sqrt5\cdot\cos45^\circ=5$.
 
 {{fig:dot-cos}}
 
@@ -242,7 +242,7 @@ A polygon can be cut into triangles from one point. Start with the point inside.
 
 {{item:c-fan}}
 
-Each term used only two consecutive vertices, so the sum makes sense for any number of vertices. Checkpoint {{ref:c-fan}} needed the origin inside the polygon; with the signs kept, it is not needed at all, and signed areas add without casework.
+Each term used only two consecutive vertices, so the sum makes sense for any number of vertices. {{ref:c-fan}} needed the origin inside the polygon; with the signs kept, it is not needed at all, and signed areas add without casework.
 
 :::theorem thm-shoelace | Shoelace formula | shoelace formula
 Let $P_1P_2\cdots P_n$ be a polygon whose sides do not cross, with vertices $P_i=(x_i,y_i)$ listed in order around it, and let $P_{n+1}=P_1$. Its area is $\frac12\left|\sum_{i=1}^n\det(P_i,P_{i+1})\right|$, where $\det(P_i,P_{i+1})=x_iy_{i+1}-x_{i+1}y_i$, and the sum is positive exactly when the vertices are listed counterclockwise.
@@ -301,7 +301,7 @@ A sum of squared distances to the three vertices behaves in a definite way. Meas
 
 {{item:c-sumsq}}
 
-In Checkpoint {{ref:c-sumsq}} the excess was exactly $3PG^2$, and the value at $G$ was a third of the sum of the squared sides. The centroid as origin proves that both always happen, which makes this the tool for loci and minima involving $PA^2+PB^2+PC^2$.
+In {{ref:c-sumsq}} the excess was exactly $3PG^2$, and the value at $G$ was a third of the sum of the squared sides. The centroid as origin proves that both always happen, which makes this the tool for loci and minima involving $PA^2+PB^2+PC^2$.
 
 :::theorem thm-leibniz | Sums of squared distances | sum-of-squares formula
 Let $G$ be the centroid of triangle $ABC$, with side lengths $a$, $b$, $c$. For every point $P$,
@@ -376,7 +376,7 @@ Short reference versions: [[vector-dot-product]], [[vector-projection]], [[deter
       q: String.raw`Two vectors of the same length are drawn from one point. Their sum points`,
       choices: [String.raw`along the bisector of the angle between them`, String.raw`along the longer of the two`, String.raw`perpendicular to the first of them`, String.raw`in a direction that depends on the common length, not only on the two directions`],
       answer: "A",
-      solution: String.raw`Drawn head to tail from one point, the two vectors and their sum make a parallelogram with equal sides: a rhombus. A diagonal of a rhombus bisects its angles (it splits the rhombus into two congruent triangles, SSS). Scaling both vectors by the same factor scales the sum without changing its direction. Example {{ref:ex-open}} finishes the opening problem with this.`
+      solution: String.raw`Drawn head to tail from one point, the two vectors and their sum make a parallelogram with equal sides: a rhombus. A diagonal of a rhombus bisects its angles (it splits the rhombus into two congruent triangles, SSS). Scaling both vectors by the same factor scales the sum without changing its direction. {{ref:ex-open}} finishes the opening problem with this.`
     },
     "ex-amc24": {
       kind: "example", slug: "2024-amc-12a-7",
@@ -401,7 +401,7 @@ The positions of the individual points were never needed. A sum of vectors from 
       title: "Two unit vectors and their bisector",
       solution: String.raw`__The displacement $MN$.__ As in the opening, $\overrightarrow{MN}=\frac12\big(\overrightarrow{PU}+\overrightarrow{AG}\big)$. Both vectors have length $1$. The vector $\overrightarrow{PU}$ points from $P$ toward $T$, at $36^\circ$ from the direction of $\overrightarrow{PA}$. The vector $\overrightarrow{AG}$ points from $A$ toward $T$; it makes $56^\circ$ with $\overrightarrow{AP}$, so it is at $180^\circ-56^\circ=124^\circ$ from the direction of $\overrightarrow{PA}$, on the same side.
 
-__The angle.__ Two vectors of equal length add to a vector along the bisector of their angle (Checkpoint {{ref:c-open}}; {{ref:fig:unit-sum}}). Measured from the direction of $PA$, the bisector of the directions $36^\circ$ and $124^\circ$ is at $\frac{36^\circ+124^\circ}2=80^\circ$. So $MN$ meets $PA$ at $80^\circ$, choice (E).
+__The angle.__ Two vectors of equal length add to a vector along the bisector of their angle ({{ref:c-open}}; {{ref:fig:unit-sum}}). Measured from the direction of $PA$, the bisector of the directions $36^\circ$ and $124^\circ$ is at $\frac{36^\circ+124^\circ}2=80^\circ$. So $MN$ meets $PA$ at $80^\circ$, choice (E).
 
 {{fig:unit-sum}}
 
