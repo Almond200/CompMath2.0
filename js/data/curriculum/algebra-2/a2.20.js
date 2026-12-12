@@ -162,7 +162,7 @@ Roots come from reading de Moivre's formula backwards.
 :::theorem thm-roots | The $n$th roots of a complex number | nth roots of a complex number
 Let $w=R(\cos\varphi+i\sin\varphi)\ne0$ and $n\ge1$. The equation $z^n=w$ has exactly $n$ solutions,
 $$z_k=\sqrt[n]R\left(\cos\frac{\varphi+2k\pi}n+i\sin\frac{\varphi+2k\pi}n\right),$$
-for $k=0,1,\dots,n-1$. They lie on the circle $|z|=\sqrt[n]R$, a fraction $\frac{2\pi}n$ of a turn apart: for $n\ge3$, at the vertices of a regular $n$-gon centred at $0$.
+for $k=0,1,\dots,n-1$. They lie on the circle $|z|=\sqrt[n]R$, a fraction $\frac{2\pi}n$ of a turn apart: for $n\ge3$, at the vertices of a regular $n$-gon centered at $0$.
 :::
 
 __Proof.__ Write $z=r(\cos\theta+i\sin\theta)$ with $r>0$. By {{ref:thm-dm}}, $z^n=w$ says $r^n=R$ and $n\theta=\varphi+2k\pi$ for some integer $k$, that is $r=\sqrt[n]R$ and $\theta=\frac{\varphi+2k\pi}n$. Values of $k$ that differ by a multiple of $n$ give the same angle up to $2\pi$, so the solutions are the $z_k$ with $0\le k\le n-1$, and these are $n$ different points, a fraction $\frac{2\pi}n$ of a turn apart. $\square$
@@ -534,9 +534,9 @@ $$6\cdot\frac{\sqrt3}4\sqrt[3]{12\cdot18}=\frac{3\sqrt3}2\cdot6=9\sqrt3.$$`
     },
     "p-amc18b": {
       kind: "practice", slug: "2018-amc-12b-16",
-      hints: [String.raw`Join the centre to the three vertices. How do the three central angles determine the area?`],
+      hints: [String.raw`Join the center to the three vertices. How do the three central angles determine the area?`],
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The solutions are $z=-6+\sqrt3\left(\cos45k^\circ+i\sin45k^\circ\right)$: a regular octagon with circumradius $R=\sqrt3$ about $-6$. Join the centre to $A$, $B$, $C$; the arcs between consecutive chosen vertices are $45^\circ$ times positive integers $p,q,r$ with $p+q+r=8$. Each piece is an isosceles triangle with legs $R$ and apex angle $45p^\circ$, of area $\frac12R^2\sin45p^\circ$, and an apex angle over $180^\circ$ gives a negative sine, which subtracts the piece when the centre is outside the triangle. So the area is $\frac32\left(\sin45p^\circ+\sin45q^\circ+\sin45r^\circ\right)$. Over $(p,q,r)=(1,1,6),(1,2,5),(1,3,4),(2,2,4),(2,3,3)$ the sums are $\sqrt2-1$, $1$, $\sqrt2$, $2$, $1+\sqrt2$. The least is $\sqrt2-1$, three consecutive vertices, with area $\frac32\sqrt2-\frac32$: (B).`
+      solution: String.raw`The solutions are $z=-6+\sqrt3\left(\cos45k^\circ+i\sin45k^\circ\right)$: a regular octagon with circumradius $R=\sqrt3$ about $-6$. Join the center to $A$, $B$, $C$; the arcs between consecutive chosen vertices are $45^\circ$ times positive integers $p,q,r$ with $p+q+r=8$. Each piece is an isosceles triangle with legs $R$ and apex angle $45p^\circ$, of area $\frac12R^2\sin45p^\circ$, and an apex angle over $180^\circ$ gives a negative sine, which subtracts the piece when the center is outside the triangle. So the area is $\frac32\left(\sin45p^\circ+\sin45q^\circ+\sin45r^\circ\right)$. Over $(p,q,r)=(1,1,6),(1,2,5),(1,3,4),(2,2,4),(2,3,3)$ the sums are $\sqrt2-1$, $1$, $\sqrt2$, $2$, $1+\sqrt2$. The least is $\sqrt2-1$, three consecutive vertices, with area $\frac32\sqrt2-\frac32$: (B).`
     },
     "c-omega": {
       kind: "checkpoint",
@@ -737,7 +737,7 @@ For a fixed $v$ this increases with $p$, so some $p\ge0$ makes it $16$ exactly w
     },
     "rp-equi": {
       kind: "practice", proof: true,
-      problem: String.raw`Let $\omega=e^{2\pi i/3}$. Prove that the points $a$, $b$, $c$ of the complex plane are the vertices of an equilateral triangle, labelled counterclockwise, exactly when $a+b\omega+c\omega^2=0$.`,
+      problem: String.raw`Let $\omega=e^{2\pi i/3}$. Prove that the points $a$, $b$, $c$ of the complex plane are the vertices of an equilateral triangle, labeled counterclockwise, exactly when $a+b\omega+c\omega^2=0$.`,
       solution: String.raw`The triangle $abc$ is equilateral and counterclockwise exactly when $c$ is $b$ turned about $a$ through $+60^\circ$, that is $c-a=(b-a)e^{i\pi/3}$. Now $e^{i\pi/3}=-e^{4\pi i/3}=-\omega^2$, and $1+\omega^2=-\omega$, so the condition is
 $$c-a=-\omega^2(b-a)\iff c+\omega^2b+\omega a=0.$$
 Multiplying by $\omega^2$ (which is not $0$, so nothing is lost) and using $\omega^3=1$ gives $\omega^2c+\omega b+a=0$, the stated equation. $\square$`
@@ -772,7 +772,7 @@ The roots of $z^2-z+1$ divide $z^3+1=(z+1)\left(z^2-z+1\right)$, so they are $e^
       kind: "practice", slug: "2010-pumac-division-a-algebra-7",
       hints: [String.raw`$\sin2k^\circ=\sin\frac{k\pi}{90}$, and $2\sin\frac{k\pi}{90}$ is the chord from $1$ to a $90$th root of unity. A2.20.4 multiplies those chords.`, String.raw`Pair $k$ with $90-k$.`],
       answer: "192", prompt: "Enter the integer answer.",
-      solution: String.raw`Let $\zeta=e^{2\pi i/90}$. By A2.20.4, $\prod_{k=1}^{89}\left|1-\zeta^k\right|=90$, and $\left|1-\zeta^k\right|=2\sin\frac{k\pi}{90}$ (the chord subtending the angle $\frac{2k\pi}{90}$ at the centre), so $\prod_{k=1}^{89}\sin\frac{k\pi}{90}=\frac{90}{2^{89}}$. Since $\sin\frac{(90-k)\pi}{90}=\sin\frac{k\pi}{90}$ and $\sin\frac\pi2=1$, this product is $P^2$ with $P=\prod_{k=1}^{44}\sin2k^\circ>0$. So
+      solution: String.raw`Let $\zeta=e^{2\pi i/90}$. By A2.20.4, $\prod_{k=1}^{89}\left|1-\zeta^k\right|=90$, and $\left|1-\zeta^k\right|=2\sin\frac{k\pi}{90}$ (the chord subtending the angle $\frac{2k\pi}{90}$ at the center), so $\prod_{k=1}^{89}\sin\frac{k\pi}{90}=\frac{90}{2^{89}}$. Since $\sin\frac{(90-k)\pi}{90}=\sin\frac{k\pi}{90}$ and $\sin\frac\pi2=1$, this product is $P^2$ with $P=\prod_{k=1}^{44}\sin2k^\circ>0$. So
 $$P=\frac{\sqrt{90}}{2^{89/2}}=\frac{3\sqrt{10}}{2^{44}\sqrt2}=\frac{3\sqrt5}{2^{44}}=\frac{192\sqrt5}{2^{50}},$$
 and multiplying by $\sin90^\circ=1$ changes nothing: $p=192$.`
     },

@@ -38,14 +38,14 @@ f.tag((-D + 2, 1), "P", at=60); f.tag((-D - 2, 1), "P′", at=120)
 f.tag((D + 2, 1), "Q", at=0); f.tag((D - 2, -1), "Q′", at=180)
 keep(f)
 
-# 2. The centre of the cubic x^3 - 6x^2 + 9x - 1 and a symmetric pair of points.
+# 2. The center of the cubic x^3 - 6x^2 + 9x - 1 and a symmetric pair of points.
 cu = lambda x: x ** 3 - 6 * x * x + 9 * x - 1
 for t in samples(-2.5, 2.5, 50):
     assert close(cu(2 + t) + cu(2 - t), 2) and close(cu(2 + t), t ** 3 - 3 * t + 1)
 VS = 0.55                                                # vertical scale
 P = lambda x, y: (x, VS * y)
-f = Fig("cubic", "The graph of y = x cubed minus 6x squared plus 9x minus 1, rising, then falling, then rising again. Its centre C = (2, 1) is marked, and the points A and B at x = 0 and x = 4 are joined by a dashed segment whose midpoint is the centre",
-        "The graph of $f(x)=x^3-6x^2+9x-1$ (vertical scale compressed) is symmetric about its centre $C=(2,1)$. The points $A$ and $B$ at $x=2-t$ and $x=2+t$ (here $t=2$) are mirror images through $C$, and $f(2-t)+f(2+t)=2$.",
+f = Fig("cubic", "The graph of y = x cubed minus 6x squared plus 9x minus 1, rising, then falling, then rising again. Its center C = (2, 1) is marked, and the points A and B at x = 0 and x = 4 are joined by a dashed segment whose midpoint is the center",
+        "The graph of $f(x)=x^3-6x^2+9x-1$ (vertical scale compressed) is symmetric about its center $C=(2,1)$. The points $A$ and $B$ at $x=2-t$ and $x=2+t$ (here $t=2$) are mirror images through $C$, and $f(2-t)+f(2+t)=2$.",
         (-0.9, 4.9, -2.6, 3.8), width=400)
 f.arrow((-0.7, 0), (4.7, 0)); f.arrow((0, -2.5), (0, 3.6))
 f.curve([P(x, cu(x)) for x in samples(-0.25, 4.25)], "key")

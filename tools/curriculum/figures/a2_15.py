@@ -24,7 +24,7 @@ t = math.radians(38)
 O, A = (0.0, 0.0), (1.0, 0.0)
 P, H, T = (math.cos(t), math.sin(t)), (math.cos(t), 0.0), (1.0, math.tan(t))
 assert close(dist(O, P), 1) and close(T[1] / 1, P[1] / P[0]) and close(angle_at(O, A, T), 38)
-f = Fig("unit", "A quarter of the unit circle centred at O. A ray from O at an acute angle theta meets the circle at P and the vertical tangent line at A = (1, 0) at T. The drop from P to the horizontal axis has foot H. OH has length cos theta, HP has length sin theta, AT has length tan theta, and OP has length 1",
+f = Fig("unit", "A quarter of the unit circle centered at O. A ray from O at an acute angle theta meets the circle at P and the vertical tangent line at A = (1, 0) at T. The drop from P to the horizontal axis has foot H. OH has length cos theta, HP has length sin theta, AT has length tan theta, and OP has length 1",
         "The unit quarter circle. The ray at angle $\\theta$ meets the circle at $P=(\\cos\\theta,\\sin\\theta)$ and the tangent line $x=1$ at $T=(1,\\tan\\theta)$.",
         (-0.2, 1.35, -0.25, 1.12), width=360)
 f.arrow((-0.1, 0), (1.32, 0)); f.arrow((0, -0.1), (0, 1.1))

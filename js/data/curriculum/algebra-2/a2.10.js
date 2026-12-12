@@ -371,7 +371,7 @@ The product had no obvious structure until each term was written as a ratio of c
       answer: "1/120", prompt: "Enter a fraction.",
       solution: String.raw`Group the difference as two differences of the sequence $\frac1k$:
 $$\begin{aligned}&-\frac2{n+2}+\frac4{n+1}-\frac2n\\&\quad=2\left[\left(\frac1{n+1}-\frac1{n+2}\right)-\left(\frac1n-\frac1{n+1}\right)\right].\end{aligned}$$
-Adding for $n=1,\dots,14$, each bracket telescopes:
+Adding for $n=1,\dots,14$, each difference in parentheses telescopes:
 $$\begin{aligned}a_{15}&=1+2\left[\left(\frac12-\frac1{16}\right)-\left(1-\frac1{15}\right)\right]\\&=1+2\left(-\frac12+\frac1{240}\right)=\frac1{120}.\end{aligned}$$`
     },
     "p-umd26": {
@@ -531,7 +531,7 @@ Since $\left(\frac56\right)^4=\frac{625}{1296}<\frac12$, the last term is less t
       title: "Positivity fixes a constant",
       solution: String.raw`__The general solution.__ The characteristic equation of $a_{n+2}=-a_{n+1}+6a_n$ is $r^2+r-6=0$, with roots $2$ and $-3$. So $a_n=A\cdot2^n+B(-3)^n$, where $A+B=1$ and $a_1$ is not given.
 
-__Positivity.__ Suppose $B\ne0$. Then $a_n=(-3)^n\left(B+A\left(-\frac23\right)^n\right)$. For large $n$, $\lvert A\rvert\left(\frac23\right)^n<\lvert B\rvert$, so the bracket has the sign of $B$, and $a_n$ has the sign of $B(-3)^n$, which alternates. Some term would be negative. So $B=0$, $A=1$, and $a_n=2^n$, which is positive and obeys the rule.
+__Positivity.__ Suppose $B\ne0$. Then $a_n=(-3)^n\left(B+A\left(-\frac23\right)^n\right)$. For large $n$, $\lvert A\rvert\left(\frac23\right)^n<\lvert B\rvert$, so the factor in parentheses has the sign of $B$, and $a_n$ has the sign of $B(-3)^n$, which alternates. Some term would be negative. So $B=0$, $A=1$, and $a_n=2^n$, which is positive and obeys the rule.
 
 $a_{2007}=2^{2007}$, the only possible value. The condition did the work of the missing initial term.`
     },

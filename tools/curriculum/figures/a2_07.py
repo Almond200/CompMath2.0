@@ -19,7 +19,7 @@ def text_at(f, p, text, size=LENGTH_SIZE, italic=False):
 def samples(a, b, n=400): return [a + (b - a) * i / n for i in range(n + 1)]
 R_OPEN = 3.6
 def odot(f, p):
-    """An open (hollow) endpoint: a ring in the text colour; labels avoid it like a dot."""
+    """An open (hollow) endpoint: a ring in the text color; labels avoid it like a dot."""
     x, y = f.X(p)
     f.parts.append(f'<circle cx="{f.f(x)}" cy="{f.f(y)}" r="{R_OPEN}" fill="none" stroke="currentColor" stroke-width="1.5"/>')
     f.dots.append((x, y, R_OPEN))
@@ -125,7 +125,7 @@ assert abs(min(up(x) for x in xs) - 4) < 1e-6 and abs(up(2) - 4) < 1e-12
 assert abs(max(lo(x) for x in xs) - 8 / 3) < 1e-3 and abs(lo(10 / 3) - 8 / 3) < 1e-12
 VS4 = 0.5
 E = lambda x, y: (x, VS4 * y)
-f = Fig("envelope", "Three lines: y = 3x - 2 rising steeply, y = 6 - x falling, and y = x/2 + 1 rising gently. The upper envelope, the highest of the three at each x, is drawn thick in one colour: it follows 6 - x down to its lowest point P = (2, 4) and then 3x - 2 up. The lower envelope, the lowest of the three, is drawn thick in a second colour: it follows 3x - 2, then x/2 + 1 up to its highest point Q = (10/3, 8/3), then 6 - x down",
+f = Fig("envelope", "Three lines: y = 3x - 2 rising steeply, y = 6 - x falling, and y = x/2 + 1 rising gently. The upper envelope, the highest of the three at each x, is drawn thick in one color: it follows 6 - x down to its lowest point P = (2, 4) and then 3x - 2 up. The lower envelope, the lowest of the three, is drawn thick in a second color: it follows 3x - 2, then x/2 + 1 up to its highest point Q = (10/3, 8/3), then 6 - x down",
         "The three lines $y=3x-2$, $y=6-x$ and $y=\\frac x2+1$. Their maximum (upper envelope) falls along $6-x$ and rises along $3x-2$, so it is least where those two cross, at $P=(2,4)$. Their minimum (lower envelope) is greatest where $\\frac x2+1$ meets $6-x$, at $Q=\\left(\\frac{10}3,\\frac83\\right)$.",
         (-1.0, 5.6, -3.6, 8.4), width=400)
 f.arrow((-0.8, 0), (5.4, 0)); f.arrow((0, -1.7), (0, 4.0))

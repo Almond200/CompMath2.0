@@ -77,8 +77,8 @@ for x in (-1.3, 0.1, 0.25, 2.2):
     assert close(F(x) + F(1 - x), 1)
 assert close(F(0.5), 0.5)
 S = 3.0  # vertical scale
-f = Fig("sym", "The increasing S-shaped curve y = 4^x/(4^x + 2) between the lines y = 0 and y = 1, with the points at x = −0.8 and x = 1.8 joined through the centre (1/2, 1/2)",
-        "$f(x)=\\dfrac{4^x}{4^x+2}$ rises from $0$ towards $1$ (dashed). Its graph is symmetric about $\\left(\\tfrac12,\\tfrac12\\right)$: the values at $x$ and $1-x$ add up to $1$. Vertical scale tripled.",
+f = Fig("sym", "The increasing S-shaped curve y = 4^x/(4^x + 2) between the lines y = 0 and y = 1, with the points at x = −0.8 and x = 1.8 joined through the center (1/2, 1/2)",
+        "$f(x)=\\dfrac{4^x}{4^x+2}$ rises from $0$ toward $1$ (dashed). Its graph is symmetric about $\\left(\\tfrac12,\\tfrac12\\right)$: the values at $x$ and $1-x$ add up to $1$. Vertical scale tripled.",
         (-2.7, 3.7, -0.7, 3.6), width=420)
 axes(f, -2.5, 3.5, -0.4, 3.4)
 f.seg((-2.4, S), (3.4, S), "aux")

@@ -10,9 +10,9 @@ window.MATH_CURRICULUM["algebra-2/A2.5"] = {
 
 {{item:open-shift}}
 
-No formula for $f$ was needed. The relation alone forced a pattern that repeats every $6$, and one value was enough to find another two thousand units away. This chapter studies such properties: a function that only goes up, a graph with a mirror line or a centre, a pattern that repeats. Each lets us reason about a function from its shape instead of its values.
+No formula for $f$ was needed. The relation alone forced a pattern that repeats every $6$, and one value was enough to find another two thousand units away. This chapter studies such properties: a function that only goes up, a graph with a mirror line or a center, a pattern that repeats. Each lets us reason about a function from its shape instead of its values.
 
-Section A2.5.1 treats increasing and decreasing functions in general. Sections A2.5.2 and A2.5.3 study even and odd functions and split any function into an even and an odd part. Section A2.5.4 moves the mirror and the centre away from the origin. Sections A2.5.5 and A2.5.6 define periods and find them in relations like the one above.
+Section A2.5.1 treats increasing and decreasing functions in general. Sections A2.5.2 and A2.5.3 study even and odd functions and split any function into an even and an odd part. Section A2.5.4 moves the mirror and the center away from the origin. Sections A2.5.5 and A2.5.6 define periods and find them in relations like the one above.
 
 ### What you need
 
@@ -82,7 +82,7 @@ A composite is handled by part 3 of {{ref:thm-rules}}: find where the inner func
     "A2.5.2": {
       body: String.raw`{{item:c-table}}
 
-The values at $x$ and $-x$ were opposite because every term of $x^3+5x$ has an odd power. For $x^4-3x^2$ they would be equal. These two behaviours have names.
+The values at $x$ and $-x$ were opposite because every term of $x^3+5x$ has an odd power. For $x^4-3x^2$ they would be equal. These two behaviors have names.
 
 :::definition def-parity | Even and odd functions | even function
 Let $f$ have a domain $D$ that is symmetric about $0$: whenever $x$ is in $D$, so is $-x$. Then $f$ is __even__ if $f(-x)=f(x)$ for every $x$ in $D$, and __odd__ if $f(-x)=-f(x)$ for every $x$ in $D$.
@@ -188,11 +188,11 @@ The graph is symmetric in $x=a$ when the image $(2a-x,f(x))$ of every point $(x,
 
 A shift turns the general case into the one at the origin, so everything in Sections A2.5.2 and A2.5.3 applies. The relations in the theorem are also how such symmetry appears in a problem: $f(x)+f(1-x)=10$ says that the graph is symmetric about $\left(\tfrac12,5\right)$, without any formula.
 
-### The centre of a cubic
+### The center of a cubic
 
-Every quadratic has an axis. Every cubic has a centre.
+Every quadratic has an axis. Every cubic has a center.
 
-:::corollary cor-cubic | Centre of a cubic | centre of a cubic
+:::corollary cor-cubic | Center of a cubic | center of a cubic
 Let $f(x)=ax^3+bx^2+cx+d$ with $a\ne0$, and let $h=-\dfrac b{3a}$. Then the graph of $f$ is symmetric about the point $(h,f(h))$.
 :::
 
@@ -206,7 +206,7 @@ The choice of $h$ makes the coefficient of $t^2$ zero, so $f(h+t)-f(h)$ has only
 
 ### Pairing values
 
-A sum over points placed symmetrically about the centre can be computed in pairs. The signal is a relation $f(x)+f(c-x)=k$, or a list of inputs that is symmetric about some number.
+A sum over points placed symmetrically about the center can be computed in pairs. The signal is a relation $f(x)+f(c-x)=k$, or a list of inputs that is symmetric about some number.
 
 {{item:ex-umd07}}
 
@@ -297,7 +297,7 @@ Two reflections in parallel mirrors make a translation by twice the distance bet
 
 ### Parity and a sign change
 
-An odd function with $f(x+k)=-f(x)$ has both an axis and a centre: $f(x+k)=-f(x)=f(-x)$ says the graph is symmetric in $x=\tfrac k2$.
+An odd function with $f(x+k)=-f(x)$ has both an axis and a center: $f(x+k)=-f(x)=f(-x)$ says the graph is symmetric in $x=\tfrac k2$.
 
 {{item:ex-utah17}}
 
@@ -321,7 +321,7 @@ A recurrence that subtracts earlier terms often hides a relation $a_{n+k}=-a_n$.
   close: {
     body: String.raw`### What this chapter established
 
-A function is increasing on an interval if larger inputs always give larger values ({{ref:def-mono}}). Sums, positive multiples and composites of monotonic functions are monotonic ({{ref:thm-rules}}), and a monotonic function takes each value at most once and can be removed from both sides of an inequality ({{ref:thm-once}}). An even function has $f(-x)=f(x)$ and an odd one $f(-x)=-f(x)$, on a domain symmetric about $0$ ({{ref:def-parity}}); every function on such a domain is uniquely an even part plus an odd part ({{ref:thm-decomp}}), and for a polynomial the parts give the sums of the even and odd coefficients ({{ref:cor-coef}}). A graph is symmetric in $x=a$ when $f(2a-x)=f(x)$ and about $(a,b)$ when $f(x)+f(2a-x)=2b$ ({{ref:thm-sym}}); every cubic has a centre ({{ref:cor-cubic}}). Periods combine by sums, differences and greatest common divisors ({{ref:thm-periods}}), and $f(x+k)=-f(x)$, two axes, two centres, or an axis and a centre each force a period ({{ref:thm-rel}}).
+A function is increasing on an interval if larger inputs always give larger values ({{ref:def-mono}}). Sums, positive multiples and composites of monotonic functions are monotonic ({{ref:thm-rules}}), and a monotonic function takes each value at most once and can be removed from both sides of an inequality ({{ref:thm-once}}). An even function has $f(-x)=f(x)$ and an odd one $f(-x)=-f(x)$, on a domain symmetric about $0$ ({{ref:def-parity}}); every function on such a domain is uniquely an even part plus an odd part ({{ref:thm-decomp}}), and for a polynomial the parts give the sums of the even and odd coefficients ({{ref:cor-coef}}). A graph is symmetric in $x=a$ when $f(2a-x)=f(x)$ and about $(a,b)$ when $f(x)+f(2a-x)=2b$ ({{ref:thm-sym}}); every cubic has a center ({{ref:cor-cubic}}). Periods combine by sums, differences and greatest common divisors ({{ref:thm-periods}}), and $f(x+k)=-f(x)$, two axes, two centers, or an axis and a center each force a period ({{ref:thm-rel}}).
 
 ### Signals to look for
 
@@ -330,8 +330,8 @@ A function is increasing on an interval if larger inputs always give larger valu
 - Only odd powers plus a constant, or a polynomial whose value is given at $-x$: use parity.
 - A sum of coefficients of the even or odd powers: evaluate at $1$ and $-1$.
 - $f$ even and $g$ odd with $f+g$ given: replace $x$ by $-x$.
-- $f(a+x)=f(a-x)$ or $f(x)+f(c-x)=k$: an axis or a centre; pair the inputs.
-- A cubic: shift to its centre $x=-\frac b{3a}$.
+- $f(a+x)=f(a-x)$ or $f(x)+f(c-x)=k$: an axis or a center; pair the inputs.
+- A cubic: shift to its center $x=-\frac b{3a}$.
 - A value at a huge input: find a period, from the relation if none is given.
 - A recurrence with alternating signs: combine two consecutive instances to find $a_{n+k}=-a_n$.
 
@@ -454,13 +454,13 @@ The constant was what spoiled the parity; moving it aside made the rest odd. Cho
       kind: "example",
       title: "Odd after a shift",
       problem: String.raw`Real numbers $a$ and $b$ satisfy $a^3-3a^2+5a=1$ and $b^3-3b^2+5b=5$. Find $a+b$.`,
-      solution: String.raw`The two equations have the same left side, $p(x)=x^3-3x^2+5x$, with right sides $1$ and $5$, which are symmetric about $3$. That suggests a centre. Shift by $1$ to remove the $x^2$ term: with $x=t+1$,
+      solution: String.raw`The two equations have the same left side, $p(x)=x^3-3x^2+5x$, with right sides $1$ and $5$, which are symmetric about $3$. That suggests a center. Shift by $1$ to remove the $x^2$ term: with $x=t+1$,
 $$p(t+1)=t^3+2t+3.$$
 So, with $s=a-1$ and $r=b-1$, the equations are $s^3+2s=-2$ and $r^3+2r=2$.
 
 Let $g(t)=t^3+2t$. It is odd, and it is increasing on $\mathbb R$ as a sum of increasing functions. Then $g(r)=2=-g(s)=g(-s)$, and $g$ takes each value once ({{ref:thm-once}}), so $r=-s$. Hence $(a-1)+(b-1)=0$ and $a+b=2$.
 
-Each equation has exactly one real solution, by the same monotonicity, so the pair $(a,b)$ exists and the answer does not depend on which root is meant. Solving the cubics would have needed Cardano's formula; parity and monotonicity together needed neither root. The shift that made $p$ odd plus a constant is the centre of the cubic, which Section A2.5.4 finds in general.`
+Each equation has exactly one real solution, by the same monotonicity, so the pair $(a,b)$ exists and the answer does not depend on which root is meant. Solving the cubics would have needed Cardano's formula; parity and monotonicity together needed neither root. The shift that made $p$ odd plus a constant is the center of the cubic, which Section A2.5.4 finds in general.`
     },
     "p-utah20": {
       kind: "practice", slug: "2020-utah-state-math-contest-senior-6",
@@ -543,9 +543,9 @@ These are the even and odd parts of $\dfrac1{x-1}$ given by {{ref:thm-decomp}}, 
     },
     "ex-cubic": {
       kind: "example",
-      title: "The centre of a cubic and a sum",
+      title: "The center of a cubic and a sum",
       problem: String.raw`Find the point about which the graph of $f(x)=x^3-6x^2+9x-1$ is symmetric, and compute $f(-2)+f(-1)+f(0)+\cdots+f(6)$.`,
-      solution: String.raw`By {{ref:cor-cubic}} the centre has $x=-\frac{-6}{3}=2$, and $f(2)=8-24+18-1=1$. In fact, with $x=2+t$,
+      solution: String.raw`By {{ref:cor-cubic}} the center has $x=-\frac{-6}{3}=2$, and $f(2)=8-24+18-1=1$. In fact, with $x=2+t$,
 $$f(2+t)=t^3-3t+1,$$
 which is $1$ plus an odd function of $t$. So $f(2+t)+f(2-t)=2$ for every $t$ ({{ref:thm-sym}}), as {{ref:fig:cubic}} shows.
 
@@ -555,7 +555,7 @@ Computing the nine values would also work, but the pairing explains the answer a
     },
     "ex-umd07": {
       kind: "example", slug: "2007-umd-hsmc-part-i-12",
-      title: "A relation is a centre",
+      title: "A relation is a center",
       solution: String.raw`The relation $f(x)+f(1-x)=10$ says that the graph is symmetric about $\left(\tfrac12,5\right)$ ({{ref:thm-sym}}, part 2, with $a=\frac12$, $b=5$). The inputs $\frac1{100},\dots,\frac{99}{100}$ are symmetric about $\frac12$: pair $\frac k{100}$ with $\frac{100-k}{100}$ for $k=1,\dots,49$, which gives $49$ pairs, each with sum $10$. The middle input $\frac12$ is its own partner, and $x=\frac12$ in the relation gives $2f\left(\tfrac12\right)=10$, so $f\left(\tfrac12\right)=5$. The sum is $490+5=495$: choice (B).
 
 Choice (E) is the trap: $f$ is not determined, but the sum is.`
@@ -686,7 +686,7 @@ So $t_{n+2}=-\dfrac1{t_n}$, and $t_{n+4}=t_n$. The terms are $2$, $\frac13$, $-\
       kind: "practice",
       problem: String.raw`A function $f$ on $\mathbb R$ has a graph symmetric in the line $x=1$ and about the point $(3,0)$, and $f(x)=3-x$ for $1\le x\le3$. Find $f(2029.5)$.`,
       answer: "-3/2",
-      solution: String.raw`By {{ref:thm-rel}}, part 4, $4(3-1)=8$ is a period. Since $2029.5=8\cdot253+5.5$, $f(2029.5)=f(5.5)$. The centre gives $f(5.5)=-f(6-5.5)=-f(0.5)$, and the axis gives $f(0.5)=f(1.5)=1.5$. So $f(2029.5)=-\frac32$.`
+      solution: String.raw`By {{ref:thm-rel}}, part 4, $4(3-1)=8$ is a period. Since $2029.5=8\cdot253+5.5$, $f(2029.5)=f(5.5)$. The center gives $f(5.5)=-f(6-5.5)=-f(0.5)$, and the axis gives $f(0.5)=f(1.5)=1.5$. So $f(2029.5)=-\frac32$.`
     },
     "p-aime01": {
       kind: "practice", slug: "2001-aime-ii-3",
@@ -742,7 +742,7 @@ So $t_{n+2}=-\dfrac1{t_n}$, and $t_{n+4}=t_n$. The terms are $2$, $\frac13$, $-\
       kind: "practice",
       problem: String.raw`Let $f(x)=x^3+3x^2+5x+2$. Compute $f(-11)+f(-10)+\cdots+f(9)$.`,
       answer: "-21",
-      solution: String.raw`The centre of the cubic has $x=-\frac33=-1$ ({{ref:cor-cubic}}), and $f(-1+t)=t^3+2t-1$. So $f(-1+t)+f(-1-t)=-2$. The $21$ inputs $-11,\dots,9$ are symmetric about $-1$: ten pairs with sum $-2$ each and the middle term $f(-1)=-1$. The total is $-20-1=-21$.`
+      solution: String.raw`The center of the cubic has $x=-\frac33=-1$ ({{ref:cor-cubic}}), and $f(-1+t)=t^3+2t-1$. So $f(-1+t)+f(-1-t)=-2$. The $21$ inputs $-11,\dots,9$ are symmetric about $-1$: ten pairs with sum $-2$ each and the middle term $f(-1)=-1$. The total is $-20-1=-21$.`
     },
     "r-own-dec": {
       kind: "practice",
@@ -787,7 +787,7 @@ valid for $n\ge7$. So $f$ is periodic up to a constant step: $g(n)=f(n)-n$ satis
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`__Every such function has period $24$.__ Replacing $x$ by $x+4$, $f(x+8)=f(x+4)-f(x)$. Substituting $f(x+4)=f(x)-f(x-4)$, $f(x+8)=-f(x-4)$, that is, $f(y+12)=-f(y)$. By {{ref:thm-rel}}, part 1, $24$ is a period.
 
-__No smaller common period.__ Let $a_k$ be the sequence $0,1,1,0,-1,-1$ repeated, which satisfies $a_{k+1}+a_{k-1}=a_k$, and let $f(x)=a_k$ for $4k\le x<4k+4$. For $x$ in that interval, $x\pm4$ lie in the neighbouring intervals, so $f(x+4)+f(x-4)=a_{k+1}+a_{k-1}=a_k=f(x)$. On $[0,24)$ this $f$ is $0$ on $[0,4)$ and $[12,16)$, $1$ on $[4,12)$ and $-1$ on $[16,24)$. A period $p$ with $0<p<24$ would have to send $[0,4)$, where $f=0$, into the zero set, so $p=12$; but $f(4)=1\ne f(16)=-1$. So the least common period is $24$: choice (D).`
+__No smaller common period.__ Let $a_k$ be the sequence $0,1,1,0,-1,-1$ repeated, which satisfies $a_{k+1}+a_{k-1}=a_k$, and let $f(x)=a_k$ for $4k\le x<4k+4$. For $x$ in that interval, $x\pm4$ lie in the neighboring intervals, so $f(x+4)+f(x-4)=a_{k+1}+a_{k-1}=a_k=f(x)$. On $[0,24)$ this $f$ is $0$ on $[0,4)$ and $[12,16)$, $1$ on $[4,12)$ and $-1$ on $[16,24)$. A period $p$ with $0<p<24$ would have to send $[0,4)$, where $f=0$, into the zero set, so $p=12$; but $f(4)=1\ne f(16)=-1$. So the least common period is $24$: choice (D).`
     },
     "ch-squeeze": {
       kind: "practice",

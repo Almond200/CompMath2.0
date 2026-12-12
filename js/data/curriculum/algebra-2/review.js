@@ -6,7 +6,7 @@
 window.MATH_CURRICULUM_REVIEW = window.MATH_CURRICULUM_REVIEW || {};
 window.MATH_CURRICULUM_REVIEW["algebra-2"] = {
   title: "Algebra II Review",
-  intro: String.raw`These problems review the whole book. Each needs ideas from at least two chapters, and nothing says which: deciding what a problem calls for is part of the work, as in a contest. They come in mixed order, roughly easier first. Every solution says what signalled its method, and some compare a second route. Only the hardest problems have a hint.`,
+  intro: String.raw`These problems review the whole book. Each needs ideas from at least two chapters, and nothing says which: deciding what a problem calls for is part of the work, as in a contest. They come in mixed order, roughly easier first. Every solution says what signaled its method, and some compare a second route. Only the hardest problems have a hint.`,
   order: [
     "rv-columbus09", "rv-gmy23", "rv-umd99", "rv-utah15", "rv-idem", "rv-mmaths14", "rv-cs",
     "rv-pumac09", "rv-pumac19b", "rv-turn", "rv-utah16", "rv-pumac19", "rv-umd06", "rv-amc04",

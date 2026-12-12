@@ -28,7 +28,7 @@ for x in samples(-1, 1, 40):
     assert close(math.sin(math.asin(x)), x) and -PI / 2 <= math.asin(x) <= PI / 2 and 0 <= math.acos(x) <= PI
     assert close(math.asin(x) + math.acos(x), PI / 2)
 f = Fig("arcs", "The graphs of y = arcsin x and y = arccos x for x from minus 1 to 1. The arcsin curve rises from minus pi over 2 at x = minus 1 through the origin to pi over 2 at x = 1. The arccos curve falls from pi at x = minus 1 through pi over 2 at x = 0 to 0 at x = 1. The two curves cross at x = square root of 2 over 2, at height pi over 4",
-        "$y=\\arcsin x$ (solid), with range $\\left[-\\frac\\pi2,\\frac\\pi2\\right]$, and $y=\\arccos x$ (second colour), with range $[0,\\pi]$. At every $x$ the two heights add to $\\frac\\pi2$.",
+        "$y=\\arcsin x$ (solid), with range $\\left[-\\frac\\pi2,\\frac\\pi2\\right]$, and $y=\\arccos x$ (second color), with range $[0,\\pi]$. At every $x$ the two heights add to $\\frac\\pi2$.",
         (-1.75, 1.75, -1.85, 3.45), width=300)
 f.arrow((-1.6, 0), (1.65, 0)); f.arrow((0, -1.8), (0, 3.4))
 f.curve([(x, math.asin(x)) for x in samples(-1, 1, 400)], "key")
@@ -43,7 +43,7 @@ keep(f)
 for t in samples(-6, 6, 60):
     assert close(math.tan(math.atan(t)), t, 1e-9) and abs(math.atan(t)) < PI / 2 and close(math.atan(-t), -math.atan(t))
 assert PI / 2 - math.atan(6) < 0.17
-f = Fig("atan", "The graph of y = arctan x for x from about minus 6 to 6. It rises through the origin, flattening out towards the dashed horizontal lines y = pi over 2 above and y = minus pi over 2 below, which it never reaches",
+f = Fig("atan", "The graph of y = arctan x for x from about minus 6 to 6. It rises through the origin, flattening out toward the dashed horizontal lines y = pi over 2 above and y = minus pi over 2 below, which it never reaches",
         "$y=\\arctan x$: increasing and odd, with range $\\left(-\\frac\\pi2,\\frac\\pi2\\right)$ and the horizontal asymptotes $y=\\pm\\frac\\pi2$ (dashed).",
         (-6.4, 6.4, -2.1, 2.1), width=420)
 f.arrow((-6.3, 0), (6.3, 0)); f.arrow((0, -2.0), (0, 2.05))
@@ -61,7 +61,7 @@ for x in samples(-2 * PI, 2 * PI, 400):
     if abs(r) <= PI / 2: assert close(asin_sin(x), r, 1e-7)
     else: assert close(asin_sin(x), (PI - r) if r > 0 else (-PI - r), 1e-7)
 f = Fig("saw", "Two zigzag graphs over x from minus 2 pi to 2 pi. The graph of y = arcsin(sin x) rises with slope 1 from minus pi over 2 to pi over 2 on the interval from minus pi over 2 to pi over 2, falls with slope minus 1 to minus pi over 2 at 3 pi over 2, and repeats. The graph of y = arccos(cos x) is the absolute value of x on the interval from minus pi to pi, between 0 and pi, and repeats with period 2 pi",
-        "$y=\\arcsin(\\sin x)$ (solid) and $y=\\arccos(\\cos x)$ (second colour). Each equals $x$ only on its principal range, and both repeat with period $2\\pi$.",
+        "$y=\\arcsin(\\sin x)$ (solid) and $y=\\arccos(\\cos x)$ (second color). Each equals $x$ only on its principal range, and both repeat with period $2\\pi$.",
         (-6.9, 6.9, -2.2, 3.75), width=440)
 f.arrow((-6.8, 0), (6.8, 0)); f.arrow((0, -2.1), (0, 3.7))
 f.curve([(x, asin_sin(x)) for x in samples(-2 * PI, 2 * PI, 1600)], "key")
