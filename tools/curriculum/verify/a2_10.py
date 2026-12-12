@@ -315,4 +315,27 @@ for K in (25, 40):
     for last in (2, 3): assert abs(trunc(K, last) - Fr(6, 5)) < Fr(1, 10 ** 6)
 pq = Fr(2017) / Fr(6, 5); V["ch-pumac17"] = pq.numerator + pq.denominator
 
+# ---- Teaching read, 2026-12-12 ----
+# A2.10.2 Checkpoint c-twostep: double, subtract 3, alternately from 5; even terms satisfy a_{2k} - 3 = 2^(k+1)
+_a = [5]
+for _m in range(20): _a.append(2 * _a[-1] if _m % 2 == 0 else _a[-1] - 3)
+assert _a[:5] == [5, 10, 7, 14, 11] and all(_a[2 * k] - 3 == 2 ** (k + 1) for k in range(11))
+assert sp.solve(sp.Eq(c, 2 * c - 3), c) == [3]
+V["c-twostep"] = _a[20]; assert _a[20] == 2051
+# A2.10.3 Checkpoint c-partic: a_{n+1} = 3 a_n + 2^n, a_0 = 1; closed form 2*3^n - 2^n; and C n 2^n for c-normal
+_a = [1]
+for _m in range(10): _a.append(3 * _a[-1] + 2 ** _m)
+assert _a[1:3] == [4, 14] and all(_a[k] == 2 * 3 ** k - 2 ** k for k in range(11))
+V["c-partic"] = _a[10]; assert _a[10] == 117074
+_C = sp.symbols("C")
+assert sp.solve(sp.Eq(_C * (n_ + 1) * 2 ** (n_ + 1), 2 * _C * n_ * 2 ** n_ + 2 ** (n_ + 1)), _C) == [1]
+# A2.10.7 Example ex-tworoots: a_{n+1} = (a_n^2 + 6)/5; fixed points 2, 3; f(x) - x = (x-2)(x-3)/5
+_xx = sp.symbols("xx")
+assert sp.factor((_xx ** 2 + 6) / 5 - _xx) == (_xx - 2) * (_xx - 3) / 5
+_f = lambda t: (t * t + 6) / 5
+assert it(_f, Fr(1), 2)[1:] == [Fr(7, 5), Fr(199, 125)] and it(_f, Fr(14, 5), 1)[1] == Fr(346, 125) and it(_f, Fr(4), 1)[1] == Fr(22, 5)
+_s = it(_f, D(1), 400); assert all(_s[i] < _s[i + 1] < 2 for i in range(400)) and 2 - _s[400] < D(10) ** -30
+_s = it(_f, D(14) / 5, 400); assert all(2 < _s[i + 1] < _s[i] for i in range(400)) and _s[400] - 2 < D(10) ** -30
+_s = it(_f, D(4), 10); assert all(_s[i] < _s[i + 1] for i in range(10)) and _s[10] > 10 ** 6
+
 finish("algebra-2/A2.10", V, LETTER)

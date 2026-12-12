@@ -166,7 +166,15 @@ __Sums over a period.__ A sum of values at equally spaced angles that run throug
 {{item:pp-six}}`
     },
     "A2.16.4": {
-      body: String.raw`The sine of a sum is not the sum of the sines: $\sin\left(30^\circ+60^\circ\right)=1$, while $\sin30^\circ+\sin60^\circ=\frac{1+\sqrt3}2$. The correct rule rests on one computation, the distance between two points of the unit circle.
+      body: String.raw`The sine of a sum is not the sum of the sines: $\sin\left(30^\circ+60^\circ\right)=1$, while $\sin30^\circ+\sin60^\circ=\frac{1+\sqrt3}2$. So the rule must mix the sines with the cosines, and there is a natural place where the sines and cosines of two angles meet: two points of the unit circle, and the distance between them.
+
+{{item:c-chord}}
+
+The chord depends only on the angle between the two radii. Turning the whole picture about $O$ moves $P$ and $Q$ together and keeps $PQ$, so any two points $60^\circ$ apart are $1$ apart. The distance formula sees the same chord through coordinates instead:
+$$\begin{aligned}PQ^2&=\left(\cos100^\circ-\cos40^\circ\right)^2\\&\qquad+\left(\sin100^\circ-\sin40^\circ\right)^2\\&=2-2\bigl(\cos100^\circ\cos40^\circ\\&\qquad\quad+\sin100^\circ\sin40^\circ\bigr),\end{aligned}$$
+after expanding and using $\sin^2+\cos^2=1$ for each angle. Since $PQ^2=1$, the bracket is $\frac12$, which is $\cos60^\circ$:
+$$\begin{aligned}&\cos100^\circ\cos40^\circ+\sin100^\circ\sin40^\circ\\&\quad=\cos\left(100^\circ-40^\circ\right).\end{aligned}$$
+None of the four values on the left is special, yet the combination is. The proof below makes the same comparison with letters in place of $100^\circ$ and $40^\circ$, and a rotation in place of the equilateral triangle.
 
 :::lemma thm-dist | The cosine of a difference | cosine difference formula
 For all angles $\alpha$ and $\beta$,
@@ -312,6 +320,14 @@ Once a combination is a single sine, its range, its largest value and its equati
 {{item:c-comb}}
 
 {{item:ex-comb}}
+
+The range of a single sine is $[-1,1]$ only when its angle is free to run through a whole turn. When $x$ is restricted, so is the shifted angle, and the extremes must be read on the arc it actually covers.
+
+{{item:ex-range}}
+
+The method needs one angle. It rewrites a sine and a cosine of the same $x$, possibly after the sum formulas have expanded a shifted angle into $\sin x$ and $\cos x$. When the two terms involve independent angles, nothing ties them together, and each can reach its own extreme.
+
+{{item:c-one}}
 
 ### Practice
 
@@ -546,6 +562,12 @@ which is the identity. Since $a,b\ge0$, $ab\ge0$, with equality exactly when $\s
       answer: "(sqrt(6)-sqrt(2))/4",
       solution: String.raw`$\sin\left(120^\circ+45^\circ\right)=\sin120^\circ\cos45^\circ+\cos120^\circ\sin45^\circ=\frac{\sqrt3}2\cdot\frac{\sqrt2}2-\frac12\cdot\frac{\sqrt2}2=\frac{\sqrt6-\sqrt2}4$. (Also $\sin165^\circ=\sin15^\circ$ by the reduction formula for $180^\circ-\theta$.)`
     },
+    "c-chord": {
+      kind: "checkpoint",
+      q: String.raw`The points $P$ and $Q$ of the unit circle are at angles $100^\circ$ and $40^\circ$. Find the distance $PQ$.`,
+      answer: "1",
+      solution: String.raw`The radii $OP$ and $OQ$ have length $1$ and meet at $\angle POQ=100^\circ-40^\circ=60^\circ$. An isosceles triangle with a $60^\circ$ apex angle has all three angles $60^\circ$, so triangle $POQ$ is equilateral and $PQ=1$. No sine or cosine of $100^\circ$ or $40^\circ$ was needed.`
+    },
     "ex-ahsme83": {
       kind: "example", slug: "1983-ahsme-11",
       title: "Recognizing the formula",
@@ -697,6 +719,25 @@ The smallest possible base is $m=2$, with $n=507$, and $m+n=509$: choice (A).`
       solution: String.raw`As shown above, $\sqrt3\sin x+\cos x=2\sin\left(x+30^\circ\right)$. So the equation is $\sin\left(x+30^\circ\right)=\frac{\sqrt2}2$. As $x$ runs over $[0^\circ,360^\circ)$, the angle $u=x+30^\circ$ runs over $[30^\circ,390^\circ)$. The sine is $\frac{\sqrt2}2$ at $45^\circ$ and $135^\circ$ in one turn, and the next solution, $405^\circ$, is beyond $390^\circ$. So $u=45^\circ$ or $135^\circ$, and $x=15^\circ$ or $105^\circ$. The largest value of $2\sin u$ is $2$, at $u=90^\circ$, that is, $x=60^\circ$.
 
 Check: $\sqrt3\sin15^\circ+\cos15^\circ=\frac{\sqrt3\left(\sqrt6-\sqrt2\right)+\sqrt6+\sqrt2}4=\frac{3\sqrt2-\sqrt6+\sqrt6+\sqrt2}4=\sqrt2$.`
+    },
+    "ex-range": {
+      kind: "example",
+      problem: String.raw`Find the largest and the smallest values of $\sin x+\sqrt3\cos x$ for $0^\circ\le x\le90^\circ$.`,
+      title: "A shifted sine on part of a turn",
+      solution: String.raw`Taken term by term the question is awkward: $\sin x$ rises from $0$ to $1$ while $\sqrt3\cos x$ falls from $\sqrt3$ to $0$, and nothing says where their sum peaks. A sine and a cosine of the same angle, with coefficients $1$ and $\sqrt3$, signal a single sine. One of the common forms gives
+$$\sin x+\sqrt3\cos x=2\sin\left(x+60^\circ\right).$$
+As $x$ runs from $0^\circ$ to $90^\circ$, the angle $u=x+60^\circ$ runs from $60^\circ$ to $150^\circ$. On that arc the sine rises from $\sin60^\circ=\frac{\sqrt3}2$ to $1$ at $u=90^\circ$, then falls to $\sin150^\circ=\frac12$. So the largest value is $2\cdot1=2$, at $x=30^\circ$, and the smallest is $2\cdot\frac12=1$, at $x=90^\circ$.
+
+The tempting answer $-2$ for the smallest value is the minimum over all $x$, reached at $u=270^\circ$, that is, at $x=210^\circ$, far outside the interval. The largest value happens to be the global one because $u=90^\circ$ lies on the arc. Had the interval been $60^\circ\le x\le90^\circ$, the arc would have run from $120^\circ$ to $150^\circ$, and the largest value would have been $2\sin120^\circ=\sqrt3$.
+
+Check at the ends: $x=0^\circ$ gives $\sqrt3\approx1.73$ and $x=90^\circ$ gives $1$, both between $1$ and $2$.`
+    },
+    "c-one": {
+      kind: "checkpoint",
+      q: String.raw`Which expression has largest value $\sqrt2$? In (A), $x$ and $y$ vary independently.`,
+      choices: [String.raw`$\sin x+\cos y$`, String.raw`$\sin x+\cos\left(x+90^\circ\right)$`, String.raw`$\sin\left(x+30^\circ\right)+\cos\left(x-60^\circ\right)$`, String.raw`$\sin x-\cos x$`],
+      answer: "D",
+      solution: String.raw`(D) is $\sqrt2\sin\left(x-45^\circ\right)$, whose largest value is $\sqrt2$, at $x=135^\circ$; the minus sign only shifts the angle. In (A) the angles are independent, so $x=90^\circ$ and $y=0^\circ$ give $2$. In (B), $\cos\left(x+90^\circ\right)=-\sin x$, so the sum is always $0$. In (C), $\cos\left(x-60^\circ\right)=\sin\left(150^\circ-x\right)$ by the complementary reduction formula, and $\sin\left(150^\circ-x\right)=\sin\left(x+30^\circ\right)$ by the one for $180^\circ-\theta$; the sum is $2\sin\left(x+30^\circ\right)$, with largest value $2$. A sine plus a cosine is $\sqrt2$ times a single sine only when, written through $\sin x$ and $\cos x$ of one angle, its coefficients are $1$ and $\pm1$.`
     },
     "pp-shift": {
       kind: "practice",

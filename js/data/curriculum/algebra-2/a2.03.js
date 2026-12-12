@@ -156,9 +156,25 @@ Using a law to combine two logarithms into one can enlarge the set where the exp
 
 {{item:ex-ahsme68}}
 
+### Taking logarithms of both sides
+
+Section A2.3.2 finished $2^x=5$ because the unknown sat in the exponent of a single base. In $2^{x+1}=3^{x-1}$ there are two bases, and neither can be rewritten as a power of the other: $3$ is not a power of $2$ with a rational exponent ({{ref:r-proof}}). Writing both sides with one base, the move of Chapter A2.2, is no longer available.
+
+Two equal positive numbers have equal logarithms ({{ref:thm-one}}, part 2), and the power law turns each exponent into a coefficient. So taking the logarithm of both sides moves the unknown out of the exponents, and what remains is an ordinary equation in $x$.
+
+{{item:ex-takelogs}}
+
+The same move handles several equations at once, and often the unknowns are never needed individually.
+
+{{item:c-halves}}
+
+The move has a limit. It works when each side is a product of powers, because the product and power laws then split the logarithm into a sum of multiples. The logarithm of a sum does not split, so in $2^x+3^x=13$ taking logarithms gives $\log\left(2^x+3^x\right)=\log13$ and nothing more.
+
+{{item:c-nolog}}
+
 ### Products become sums
 
-Taking logarithms turns a product of powers into a sum of multiples, so a system of multiplicative equations becomes a linear system in the logarithms.
+Taking logarithms turns a product of powers into a sum of multiples, so a system of multiplicative equations becomes a linear system in the logarithms. In {{ref:ex-amc03}} the logarithms are already taken; in {{ref:p-takelogs}} you take them yourself.
 
 {{item:ex-amc03}}
 
@@ -175,6 +191,8 @@ By unique factorization, different products of prime powers are different number
 {{item:p-lehigh99}}
 
 {{item:p-umd14}}
+
+{{item:p-takelogs}}
 
 {{item:p-utah17}}
 
@@ -206,6 +224,8 @@ Let $a$, $b$, $c$ be positive, with $a\ne1$, and $b\ne1$ wherever $b$ is a base.
 With any common base, (1) is $\dfrac{\log b}{\log a}\cdot\dfrac{\log a}{\log b}=1$, (2) is $\dfrac{\log b}{\log a}\cdot\dfrac{\log c}{\log b}=\dfrac{\log c}{\log a}$, and (3) is $\dfrac{n\log b}{m\log a}$ by the power law.
 
 {{item:c-chain}}
+
+{{item:c-power}}
 
 The signal for change of base is a problem with several bases, or with an unknown in a base. Choose one base, usually the smallest prime that appears or the one in which the given numbers are powers, and write everything in it.
 
@@ -416,6 +436,43 @@ __The check.__ $x=0$ fails the conditions: $\log(0-1)$ does not exist. So no rea
 
 The trap is choice (D): the algebra produces $x=0$, and a solver who never wrote down the conditions would report it. Combining $\log(x+3)+\log(x-1)$ into $\log\big((x+3)(x-1)\big)$ also enlarges the domain, to include $x<-3$, where both factors are negative. So the conditions must be read from the original equation, before any law is used.`
     },
+    "ex-takelogs": {
+      kind: "example",
+      title: "Two bases that cannot be matched",
+      problem: String.raw`Solve $2^{x+1}=3^{x-1}$.`,
+      solution: String.raw`The signal is an unknown in the exponents of two different bases that are not powers of a common base. Both sides are positive for every $x$, so the equation holds exactly when their common logarithms are equal ({{ref:thm-one}}, part 2). By the power law that is
+$$(x+1)\log2=(x-1)\log3.$$
+The exponents have become coefficients, and the equation is linear in $x$. Collecting the terms in $x$,
+$$x(\log3-\log2)=\log3+\log2.$$
+Here $\log3-\log2\ne0$, because equal logarithms would need $3=2$. Dividing, and using the product and quotient laws,
+$$x=\frac{\log3+\log2}{\log3-\log2}=\frac{\log6}{\log\frac32}\approx4.42.$$
+Each step can be reversed, so this is the only solution. As a check, both sides at $x\approx4.419$ are about $42.78$.
+
+Base $10$ was a choice, not a requirement. Taking $\log_2$ instead gives $x+1=(x-1)\log_23$ and $x=\dfrac{\log_23+1}{\log_23-1}$, the same number in another form. Section A2.3.4 explains why every base gives the same answer.`
+    },
+    "c-halves": {
+      kind: "checkpoint",
+      q: String.raw`Real numbers $a$ and $b$ satisfy $2^a=5^b=100$. Find $\dfrac1a+\dfrac1b$.`,
+      answer: "1/2",
+      solution: String.raw`Taking common logarithms, $a\log2=2$ and $b\log5=2$. So $\dfrac1a=\dfrac{\log2}2$ and $\dfrac1b=\dfrac{\log5}2$, and the sum is $\dfrac{\log2+\log5}2=\dfrac{\log10}2=\dfrac12$. Neither $a$ nor $b$ had to be computed: the reciprocals are what the logarithms give directly.`
+    },
+    "c-nolog": {
+      kind: "checkpoint",
+      q: String.raw`For which equation does taking the common logarithm of both sides lead directly to a linear equation in $x$?`,
+      choices: [String.raw`$5^{2x}=3\cdot7^x$`, String.raw`$2^x+3^x=13$`, String.raw`$4^x-2^x=12$`, String.raw`$x^x=27$`],
+      answer: "A",
+      solution: String.raw`In (A) each side is a product of powers, and the laws give $2x\log5=\log3+x\log7$, which is linear. In (B) and (C) one side is a sum or a difference, and $\log\left(2^x+3^x\right)$ does not split. (B) is solved by $x=2$ (and by no other $x$, since both terms increase with $x$); (C) is a quadratic in $t=2^x$, $t^2-t-12=0$, whose only positive root is $t=4$, so $x=2$. In (D) taking logarithms gives $x\log x=\log27$, which is not linear because $x$ appears both outside and inside the logarithm.`
+    },
+    "p-takelogs": {
+      kind: "practice",
+      problem: String.raw`Real numbers $x$ and $y$ satisfy $2^x3^y=12$ and $3^x2^y=18$. Find $x$.`,
+      answer: "2", prompt: "Enter x.",
+      solution: String.raw`Write $p=\log2$ and $q=\log3$. Since $12=2^2\cdot3$ and $18=2\cdot3^2$, taking common logarithms gives
+$$\begin{aligned}px+qy&=2p+q,\\ qx+py&=p+2q.\end{aligned}$$
+Adding, $(p+q)(x+y)=3(p+q)$, and $p+q=\log6\ne0$, so $x+y=3$. Subtracting the second from the first, $(p-q)(x-y)=p-q$, and $p-q=\log\frac23\ne0$, so $x-y=1$. Hence $x=2$ and $y=1$, and indeed $2^2\cdot3=12$ and $3^2\cdot2=18$.
+
+Guessing $x=2$, $y=1$ from the factorizations finds a solution. The logarithms show it is the only one among all real numbers, not only among integers.`
+    },
     "ex-amc03": {
       kind: "example", slug: "2003-amc-12b-17",
       title: "A linear system in disguise",
@@ -485,6 +542,13 @@ that is, $(m+1)^2+(n+1)^2=202$. Checking the squares below $202$, the only way t
       q: String.raw`Evaluate $\log_23\cdot\log_34\cdot\log_45\cdot\log_56\cdot\log_67\cdot\log_78$.`,
       answer: "3",
       solution: String.raw`By {{ref:cor-cob}}, part 2, applied five times, the chain collapses to $\log_28=3$. In base $10$ it is $\dfrac{\log3}{\log2}\cdot\dfrac{\log4}{\log3}\cdots\dfrac{\log8}{\log7}=\dfrac{\log8}{\log2}$.`
+    },
+    "c-power": {
+      kind: "checkpoint",
+      q: String.raw`Which expression equals $\log_8\left(x^6\right)$ for every $x>0$?`,
+      choices: [String.raw`$2\log_2x$`, String.raw`$18\log_2x$`, String.raw`$\tfrac12\log_2x$`, String.raw`$\tfrac34\log_2x$`],
+      answer: "A",
+      solution: String.raw`Since $8=2^3$, {{ref:cor-cob}}, part 3, with $m=3$ and $n=6$ gives $\log_{2^3}\left(x^6\right)=\dfrac63\log_2x=2\log_2x$. At $x=2$: $\log_864=2$ and $2\log_22=2$. Choice (B) multiplies the exponents instead of dividing, (C) divides them the wrong way round, and (D) divides by the base $8$ instead of by its exponent $3$.`
     },
     "ex-amc18b": {
       kind: "example", slug: "2018-amc-12b-7",

@@ -78,7 +78,11 @@ The number $c$ is a __fixed point__ of the map $x\mapsto px+q$ (A2.8.2): a seque
 
 ### Two steps at a time
 
-A process that alternates between two rules is a recurrence of the same kind if we look only at every other term: the composition of $x\mapsto p_1x+q_1$ and $x\mapsto p_2x+q_2$ is again of the form $x\mapsto px+q$. The third Practice Problem uses this.
+A process that alternates between two rules is a recurrence of the same kind if we look only at every other term: the composition of $x\mapsto p_1x+q_1$ and $x\mapsto p_2x+q_2$ is again of the form $x\mapsto px+q$. Its fixed point is not the fixed point of either rule, so it has to be found from the composition.
+
+{{item:c-twostep}}
+
+The odd-numbered terms form a second sequence of the same kind, with the two rules composed in the other order. {{ref:p-amc19}} needs both.
 
 ### Practice
 
@@ -106,7 +110,9 @@ In {{ref:c-normal}}, $P_n=2^n$ and $\frac{q_n}{P_{n+1}}=\frac{2^{n+1}}{2^{n+1}}=
 
 When $p$ is constant and $q_n$ is a polynomial in $n$, or a power such as $2^n$, there is usually a quicker way. Find one sequence of the same shape that obeys the recurrence, a __particular solution__: a polynomial of the same degree, or a multiple of the same power. The difference of two solutions of $a_{n+1}=pa_n+q_n$ obeys $a_{n+1}=pa_n$, so every solution is the particular one plus $C\,p^n$. Then the constant $C$ is fixed by the initial term, or, as in the next Example, by a condition on the whole sequence.
 
-The guess fails in one case: when the power in $q_n$ is $p^n$ itself. In {{ref:c-normal}}, $C\cdot2^n$ cannot obey $a_{n+1}=2a_n+2^{n+1}$, since it would need $2C=2C+2$; normalization gave $n\cdot2^n$ instead.
+{{item:c-partic}}
+
+The guess fails in one case: when the power in $q_n$ is $p^n$ itself. In {{ref:c-normal}}, $C\cdot2^n$ cannot obey $a_{n+1}=2a_n+2^{n+1}$, since it would need $2C=2C+2$; normalization gave $n\cdot2^n$ instead. The reason is that $C\,p^n$ already solves $a_{n+1}=pa_n$, so it contributes nothing to the added term. The cure is to multiply the guess by $n$: $Cn\cdot2^n$ needs $2C(n+1)=2Cn+2$, so $C=1$, as normalization found. The same thing happens with polynomials when $p=1$. Then $a_{n+1}=a_n+q_n$ adds up the values of $q_n$, and the sum of a polynomial of degree $d$ has degree $d+1$, so the guess needs one more degree.
 
 {{item:ex-pumac17}}
 
@@ -263,6 +269,10 @@ For a recurrence $a_{n+1}=f(a_n)$, where $f$ is built from the arithmetic operat
 
 So a limit is found in two steps. First prove that the sequence converges, usually by showing that it is monotone and bounded, or that its distance from the fixed point shrinks by a fixed factor. Then solve $L=f(L)$, and use the bounds to choose among the solutions.
 
+{{item:ex-tworoots}}
+
+The terms need not be monotone. In {{ref:ex-utah40}} they alternate about the limit, and every number $L$ solves the limit equation $L=\frac{L+L}2$, so that equation cannot choose the limit. A quantity that stays the same from step to step finds it instead.
+
 {{item:ex-utah40}}
 
 ### Practice
@@ -395,6 +405,12 @@ __The conditions.__ The sequence decreases exactly when $a_0>4$ (if $a_0<4$ it i
 
 The smallest $a_0$ is $1028$, and its digits add up to $11$: choice (D).`
     },
+    "c-twostep": {
+      kind: "checkpoint",
+      q: String.raw`A number starts at $a_0=5$ and is alternately doubled and decreased by $3$: $a_1=2a_0$, $a_2=a_1-3$, $a_3=2a_2$, $a_4=a_3-3$, and so on. Find $a_{20}$.`,
+      answer: "2051",
+      solution: String.raw`Two steps send $x$ to $2x-3$. Its fixed point is $3$, while doubling alone fixes only $0$ and subtracting $3$ fixes nothing. So $a_{2k}-3=2^k(a_0-3)=2^{k+1}$, and $a_{20}=3+2^{11}=2051$. By hand: $5,10,7,14,11$, and $a_4-3=8=2^3$.`
+    },
     "p-lehigh26": {
       kind: "practice", slug: "2026-lehigh-math-contest-8",
       answer: "5/3", prompt: "Enter a fraction.",
@@ -419,6 +435,14 @@ If $10-11x<0$, the right side is negative and grows without bound, so eventually
       q: String.raw`Let $a_0=0$ and $a_{n+1}=2a_n+2^{n+1}$. Find $a_5$.`,
       answer: "160",
       solution: String.raw`$a_1=2$, $a_2=4+4=8$, $a_3=16+8=24$, $a_4=48+16=64$, $a_5=128+32=160$. Dividing by $2^n$: $\frac{a_n}{2^n}=0,1,2,3,4,5$. The quotients go up by $1$, so $a_n=n\cdot2^n$.`
+    },
+    "c-partic": {
+      kind: "checkpoint",
+      q: String.raw`Let $a_0=1$ and $a_{n+1}=3a_n+2^n$. Find $a_{10}$.`,
+      answer: "117074",
+      solution: String.raw`Try a particular solution $C\cdot2^n$: $C\cdot2^{n+1}=3C\cdot2^n+2^n$, so $2C=3C+1$ and $C=-1$. Every solution is $D\cdot3^n-2^n$, and $a_0=1$ gives $D=2$. So $a_n=2\cdot3^n-2^n$ and
+$$a_{10}=2\cdot59049-1024=117074.$$
+Check: the rule gives $a_1=4$ and $a_2=14$, and the formula gives $6-2$ and $18-4$.`
     },
     "ex-pumac17": {
       kind: "example", slug: "2017-pumac-division-a-algebra-4",
@@ -658,6 +682,20 @@ __The units digit.__ $2^{2023}$ ends in $8$, since $2023\equiv3\pmod4$, and $202
 - $a_1=2$: $a_n=2^{2^{n-1}}$ grows without bound; there is no limit.
 
 Starts near $1$ move away from it: $a_1=1.01$ gives terms that grow without bound, and $a_1=0.99$ gives terms that tend to $0$. Both fixed points solve $L=L^2$, but only the behavior near each one, and the start, decide which limit, if any, a sequence has.`
+    },
+    "ex-tworoots": {
+      kind: "example",
+      title: "Choosing between two fixed points",
+      problem: String.raw`Let $a_{n+1}=\dfrac{a_n^2+6}5$. Decide whether the sequence converges, and find its limit if it does, for $a_1=1$, for $a_1=\frac{14}5$ and for $a_1=4$.`,
+      solution: String.raw`__The possible limits.__ $L=\frac{L^2+6}5$ gives $L^2-5L+6=0$, so $L=2$ or $L=3$. There is no closed form to read the answer from, so we work with two facts about $f(x)=\frac{x^2+6}5$ for $x\ge0$. First, $f$ keeps order: if $0\le x<y$ then $f(x)<f(y)$, since $f(y)-f(x)=\frac{y^2-x^2}5>0$. Second, the step from $x$ to $f(x)$ has a known sign:
+$$f(x)-x=\frac{x^2-5x+6}5=\frac{(x-2)(x-3)}5.$$
+__From $a_1=1$.__ If $0<a_n<2$, then $a_{n+1}=f(a_n)<f(2)=2$, and $a_{n+1}-a_n=\frac{(a_n-2)(a_n-3)}5>0$, a product of two negative factors. By induction the terms $1,\frac75,\frac{199}{125},\dots$ increase and stay below $2$. So they converge, to a fixed point between $1$ and $2$, and the only one is $2$.
+
+__From $a_1=\frac{14}5$.__ The start is nearer to $3$ than to $2$. If $2<a_n<3$, then $a_{n+1}>f(2)=2$ and $a_{n+1}-a_n<0$, since one factor is positive and the other negative. So the terms $\frac{14}5,\frac{346}{125},\dots$ decrease and stay above $2$. They converge to a fixed point between $2$ and $\frac{14}5$, which again can only be $2$.
+
+__From $a_1=4$.__ If $a_n>3$, then $a_{n+1}>f(3)=3$ and $a_{n+1}-a_n>0$. The terms $4,\frac{22}5,\dots$ increase. If they converged, the limit would be a fixed point at least $4$, and there is none. So there is no limit: an increasing sequence that does not converge cannot be bounded above, and the terms grow without bound.
+
+__What decided it.__ The sign of $f(x)-x$ pushes the terms toward $2$ from both sides and away from $3$ on both sides. The equation $L=f(L)$ found both candidates; the bounds proved in each case chose between them, or showed that neither is a limit.`
     },
     "ex-utah40": {
       kind: "example", slug: "2016-utah-state-math-contest-senior-40",
