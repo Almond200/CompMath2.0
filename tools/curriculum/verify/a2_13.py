@@ -380,4 +380,14 @@ for (p0, q0) in (((2, 4), (3, 9)), ((2, 4), (4, 16)), ((3, 9), (4, 16))):
 assert sum(xs) == 24 and f.subs(x, 0) == R(24, 5)
 V["ch-amc17b"] = "D"; LETTER["2017-amc-12b-23"] = ("D", R(24, 5))
 
+# ---- A2.13.1, other symmetric expressions (teaching read, 2026-12-12) ----
+# The opening cubic, Example: squares 6, reciprocal squares 9, (a+b)(b+c)(c+a) = 1, and the intermediate sums
+assert near(sum(q ** 2 for q in r3), 6) and near(sum(1 / q ** 2 for q in r3), 9)
+assert near(sum(1 / q for q in r3), 3) and near(1 / (r3[0] * r3[1]) + 1 / (r3[1] * r3[2]) + 1 / (r3[2] * r3[0]), 0)
+assert near((r3[0] + r3[1]) * (r3[1] + r3[2]) * (r3[2] + r3[0]), 1) and near(r3[0] * r3[1] * r3[2], -1)
+_r = roots(x ** 3 - 2 * x ** 2 + 3 * x - 5)
+assert near(sum(_r[i] ** 2 * _r[j] for i in range(3) for j in range(3) if i != j), -9)
+assert sp.expand((a + b + c) * (a * b + b * c + c * a) - 3 * a * b * c - (a**2*b + a**2*c + b**2*a + b**2*c + c**2*a + c**2*b)) == 0
+V["c-sym"] = -9
+
 finish("algebra-2/A2.13", V, LETTER)

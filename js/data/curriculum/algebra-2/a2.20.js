@@ -98,6 +98,12 @@ This is the __polar form__ of $z$; $\theta$ is an __argument__ of $z$, written $
 
 {{item:c-polar}}
 
+What does a product do to the two numbers that describe a point, its distance from $0$ and its angle?
+
+{{item:c-mult}}
+
+The moduli multiplied, which {{ref:thm-conj}} already proved. The angles added, and that is new. It always happens.
+
 :::theorem thm-mult | Multiplying in polar form | polar form, product; argument of a product
 $$\begin{gathered}r(\cos\alpha+i\sin\alpha)\cdot s(\cos\beta+i\sin\beta)\\=rs\left(\cos(\alpha+\beta)+i\sin(\alpha+\beta)\right).\end{gathered}$$
 So $|zw|=|z|\,|w|$ and $\arg(zw)=\arg z+\arg w$, up to a multiple of $2\pi$. If $w\ne0$, then $\left|\frac zw\right|=\frac{|z|}{|w|}$ and $\arg\frac zw=\arg z-\arg w$.
@@ -388,6 +394,12 @@ $$\begin{aligned}b&=uv+\bar u\bar v+(u+v)(\bar u+\bar v)\\&=(13+i)+(13-i)+(3-4i)
       q: String.raw`Find the argument of $-1+\sqrt3\,i$ in $[0,2\pi)$.`,
       answer: "2pi/3",
       solution: String.raw`The modulus is $\sqrt{1+3}=2$, so $\cos\theta=-\frac12$ and $\sin\theta=\frac{\sqrt3}2$. The point is in the second quadrant, and $\theta=\frac{2\pi}3$. The tangent alone, $-\sqrt3$, would also allow $-\frac\pi3$, which belongs to $1-\sqrt3\,i$.`
+    },
+    "c-mult": {
+      kind: "checkpoint",
+      q: String.raw`The numbers $1+\sqrt3\,i$ and $\sqrt3+i$ both have modulus $2$, with arguments $60^\circ$ and $30^\circ$. Multiply them. What is the argument of the product, in degrees?`,
+      answer: "90",
+      solution: String.raw`$(1+\sqrt3\,i)(\sqrt3+i)=\sqrt3+i+3i+\sqrt3\,i^2=4i$. It lies on the positive imaginary axis, so its argument is $90^\circ=60^\circ+30^\circ$, and its modulus is $4=2\cdot2$.`
     },
     "ex-ahsme84": {
       kind: "example", slug: "1984-ahsme-10",
