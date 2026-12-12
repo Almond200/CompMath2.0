@@ -1600,20 +1600,29 @@ html[data-text="larger"] .prob-statement { font-size: 21px; }
 .list-grid:has(+ .list-more) { margin-bottom: 10px; }
 .list-more { margin-top: 4px; }
 
+/* Every button that shows more of a list (or folds it back) has this one look (owner, 2026-12-12):
+   small, outlined, never dashed; gray text at rest and the area's color on hover. The label says
+   how many more when that is known ("Show 12 more years") and "Show fewer" once open. */
 .show-more-btn {
-  margin-top: 4px;
+  display: inline-flex;
+  align-items: center;
+  margin-top: 8px;
   font: inherit;
   font-size: 13px;
-  font-weight: 600;
-  color: var(--accent);
+  font-weight: 650;
+  line-height: 1.2;
+  color: var(--text-dim);
   background: transparent;
   border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: 7px 16px;
+  border-radius: 9px;
+  padding: 6px 14px;
   cursor: pointer;
-  transition: border-color 0.12s, background 0.12s;
+  transition: color 0.12s, border-color 0.12s;
 }
-.show-more-btn:hover { border-color: var(--accent); background: var(--accent-soft); }
+.show-more-btn:hover { color: var(--space); border-color: var(--space); }
+body[data-space="none"] .show-more-btn:hover { color: var(--accent); border-color: var(--accent); }
+.show-more-btn[hidden] { display: none; }
+@media (pointer: coarse) { .show-more-btn { min-height: 40px; } }
 #settings-btn { line-height: 1; }
 #settings-btn svg { display: block; width: 20px; height: 20px; flex: none; }
 
@@ -2656,8 +2665,7 @@ body.is-landing .content { padding: 0 0 70px; }
 /* ---------- Learn: book covers and the book view (owner, 2026-10-31) ---------- */
 .bk-shelf { display: grid; gap: 18px; }
 .bk-shelf .bk-tile[hidden] { display: none; }
-.bk-more { display: block; width: 100%; margin-top: 16px; }
-.bk-more[hidden] { display: none; }
+.bk-more { margin-top: 16px; }
 .bk-shelf-m { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); margin-top: 14px; }
 .bk-shelf-s { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
 .bk-tile { display: flex; flex-direction: column; gap: 9px; text-decoration: none; color: var(--text); }
@@ -2918,8 +2926,9 @@ details[open] > summary.set-panel-title::after { transform: rotate(90deg); }
   background: var(--space-soft); color: var(--space);
 }
 .ct-years a:hover { filter: brightness(1.15); }
-.ct-years-more { font: inherit; font-size: 12.5px; font-weight: 650; padding: 3px 9px; border: 1px dashed var(--border); border-radius: 7px; background: none; color: var(--text-dim); cursor: pointer; }
-.ct-years-more:hover { color: var(--space); border-color: var(--space); }
+/* In a row of year links the show-more button sits in line, as tall as the years beside it. */
+.ct-years .ct-years-more { margin: 0; padding: 3px 10px; font-size: 12.5px; border-radius: 7px; }
+@media (pointer: coarse) { .ct-years .ct-years-more { min-height: 0; } }
 @media (max-width: 640px) { .ct-row { grid-template-columns: 1fr; gap: 6px; } }
 .pl-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 6px; }
 .hp-panel .pl-list { grid-template-columns: 1fr; gap: 0; }
@@ -4199,7 +4208,7 @@ body[data-space="practice"] .sh-recent .hp-label { display: block; margin: 0 0 1
 }
 
 .practice-history-list { margin-top: 12px; }
-.practice-history-list > [hidden], .practice-history-more[hidden] { display: none; }
+.practice-history-list > [hidden] { display: none; }
 
 .practice-history-more { margin-top: 10px; }
 
@@ -4661,7 +4670,7 @@ button.tt-tw:hover { background: var(--border); color: var(--text); }
 .br-row:hover { border-color: var(--space, var(--accent)); color: var(--space, var(--accent)); }
 .br-ref { font-weight: 650; font-size: 13.5px; white-space: nowrap; }
 .br-elo { margin-left: auto; font-size: 12px; font-weight: 650; color: var(--text-faint); font-variant-numeric: tabular-nums; }
-.br-group .ct-toggle { margin-top: 8px; }
+.br-group .show-more-btn { margin-top: 8px; }
 /* Problems by difficulty: the chart in its own panel, then the chosen range with steps either way. */
 .elo-panel { margin-top: 14px; padding: 14px 18px 8px; border: 1px solid var(--border); border-radius: 12px; background: var(--bg-card); }
 .elo-panel .fam-chips { margin-bottom: 18px; }

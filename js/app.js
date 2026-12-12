@@ -3085,7 +3085,7 @@
       share: (() => {
         const seen = FAMILIES.map(x => [x, probs.filter(p => p.fam === x).length]).filter(x => x[1]);
         return `<div class="pf-stat pf-odds">${seen.map(([x, n], i) =>
-        `<span class="pf-odd"${famExtra(i >= CONTEST_PREVIEW, "profile-odds")}><b>${all.fam[x] >= 100 ? `1 in ${Math.max(1, Math.round(all.fam[x] / n)).toLocaleString("en-US")}` : `${n} of ${all.fam[x]}`}</b>${escapeAttr(x)}</span>`).join("")}${famMoreBtn(seen.length - CONTEST_PREVIEW, "ct-toggle pf-more", "profile-odds")}</div>`;
+        `<span class="pf-odd"${famExtra(i >= CONTEST_PREVIEW, "profile-odds")}><b>${all.fam[x] >= 100 ? `1 in ${Math.max(1, Math.round(all.fam[x] / n)).toLocaleString("en-US")}` : `${n} of ${all.fam[x]}`}</b>${escapeAttr(x)}</span>`).join("")}${famMoreBtn(seen.length - CONTEST_PREVIEW, "show-more-btn pf-more", "profile-odds")}</div>`;
       })(),
       med: med != null ? stat(med, elos.length === 1 ? "rating" : "median rating") : "",
       years: stat(y0 === y1 ? y0 : `${y0}&ndash;${y1}`, y0 === y1 ? "year seen" : "years seen")
@@ -3099,7 +3099,7 @@
       const sized = x => all.fam[x.fam] >= 100;
       const shareMax = Math.max(0, ...fams.filter(sized).map(x => x.share));
       // A few problems are named in a line; shares and bars of one or two problems say nothing.
-      const moreContests = famMoreBtn(fams.length - CONTEST_PREVIEW, "ct-toggle", "profile-contests");
+      const moreContests = famMoreBtn(fams.length - CONTEST_PREVIEW, "show-more-btn", "profile-contests");
       if (few) out.rows.contests = row("Contests", fams.map((x, i) =>
         `<span${famExtra(i >= CONTEST_PREVIEW, "profile-contests")}>${i ? ' <span class="pf-dot">&middot;</span> ' : ''}${famDot(x.fam)}${escapeAttr(x.fam)} <span class="pf-sub">${x.ps.map(p => "#" + p.num).join(", ")}</span></span>`).join("") + moreContests);
       else out.rows.contests = row("Contests", `<table class="pf-table"><thead><tr><th scope="col" aria-label="Contest"></th><th class="pf-meter-cell"></th><th scope="col">Problems</th><th scope="col">${duo("Of the contest", "Share")}</th><th scope="col">${duo("Typical question", "Typical #")}</th></tr></thead><tbody>${fams.map((x, i) =>
@@ -3438,7 +3438,7 @@
       <div class="practice contest-refs">
         <h4>Practice problems <span class="practice-note">${probs.length}</span></h4>
         ${body}
-        ${famMoreBtn(fams.length - CONTEST_PREVIEW, "ct-toggle", "card-problems")}
+        ${famMoreBtn(fams.length - CONTEST_PREVIEW, "show-more-btn", "card-problems")}
       </div>`;
   }
 
@@ -6236,7 +6236,7 @@
         const kind = s.clock ? 'Mock' : isMock(s) ? 'Past contest' : 'Practice';
         return `<a class="pl-item" href="#/practice/set/${encodeURIComponent(s.id)}"><span>${escapeAttr(practiceSetLabel(s))}<small class="practice-history-meta">${kind} · ${total} problem${total === 1 ? '' : 's'} · ${new Date(s.created).toLocaleDateString()}</small></span><span class="pl-n">${status}</span></a>`;
       }).join('');
-      return `<div class="pl-list practice-history-list" id="${listId}">${rows}</div><button type="button" class="hp-btn hp-btn-soft practice-history-more" aria-controls="${listId}" aria-expanded="false" hidden>Show all</button>`;
+      return `<div class="pl-list practice-history-list" id="${listId}">${rows}</div><button type="button" class="show-more-btn practice-history-more" aria-controls="${listId}" aria-expanded="false" hidden>Show all</button>`;
     };
     return `<section class="sh-section" id="resume-practice-sets"><h3>Resume a set</h3>${group(false)}</section><section class="sh-section" id="past-practice-sets"><h3>Completed sets</h3>${group(true)}</section>`;
   }
@@ -6254,7 +6254,8 @@
         const expanded = button.getAttribute('aria-expanded') === 'true';
         [...list.children].forEach((item, i) => { item.hidden = !expanded && i >= limit; });
         button.hidden = list.children.length <= limit;
-        button.textContent = expanded ? 'Show less' : 'Show all';
+        const more = list.children.length - limit;
+        button.textContent = expanded ? 'Show fewer' : `Show ${more} more set${more === 1 ? '' : 's'}`;
       });
     };
     lists.forEach(list => list.nextElementSibling.addEventListener('click', e => {
@@ -7494,7 +7495,7 @@
               <div class="ct-name">${escapeAttr(c.name)}<span class="ct-n">Coming soon</span></div>
               <div class="ct-note">${escapeAttr(c.host)}. ${escapeAttr(c.note)}</div>
             </div>`).join("")}</div>
-            <button type="button" class="ct-toggle" id="ct-unwritten" aria-expanded="${showUnwritten}">${showUnwritten ? "Hide unwritten contests" : "Show unwritten contests (" + planned.length + ")"}</button>`;
+            <button type="button" class="show-more-btn" id="ct-unwritten" aria-expanded="${showUnwritten}">${showUnwritten ? "Hide unwritten contests" : "Show unwritten contests (" + planned.length + ")"}</button>`;
             })()}
           </div>
         </section>`;
@@ -7683,7 +7684,7 @@
       if (extra <= 0) { btn.textContent = ""; return; }
       if (!showAllBooks) tiles.slice(keep).forEach(t => { t.hidden = true; });
       btn.setAttribute("aria-expanded", String(showAllBooks));
-      btn.textContent = showAllBooks ? "Show fewer textbooks" : "Show all textbooks (" + extra + " more)";
+      btn.textContent = showAllBooks ? "Show fewer" : `Show ${extra} more textbook${extra === 1 ? "" : "s"}`;
     };
     btn.addEventListener("click", () => { showAllBooks = !showAllBooks; shelfFit(); });
     requestAnimationFrame(shelfFit);
@@ -7702,7 +7703,7 @@
         <h3>Textbooks</h3>
         <p class="learn-note">Books from the AMC to the AIME and on to olympiads. Open one to see its chapters and lessons; each lesson teaches from the cards and ends with contest problems.</p>
         ${learnCoversHtml("m")}
-        <button type="button" class="ct-toggle bk-more" id="bk-more" hidden></button>
+        <button type="button" class="show-more-btn bk-more" id="bk-more" hidden></button>
       </section>`;
   }
   // Where to pick up: the lesson after the last one read, else the first written lesson.
@@ -9071,11 +9072,12 @@ The book remembers the last lesson you opened, in this browser, and the contents
     const parts = [];
     parts.push(`<h1 class="results-meta"><strong>${total}</strong> result${total === 1 ? "" : "s"} for &ldquo;<strong>${escapeAttr(state.query.trim())}</strong>&rdquo;${counts ? ` <span class="rm-kinds">${counts}</span>` : ""}${partialNote}</h1>`);
     if (precise && !named && numberedPapers.length) parts.push(`<p class="practice-panel-intro">No problem #${number.num} appears in the matching papers.</p>`);
+    const moreLabel = n => { const k = Math.min(PAGE, n); return `Show ${k} more result${k === 1 ? "" : "s"}`; };
     if (!total) {
       parts.push(`<div class="empty-state"><div class="big">${uiIcon("empty")}</div>No matches. Try broader keywords, such as &ldquo;area&rdquo;, &ldquo;mod&rdquo;, &ldquo;roots&rdquo;, or a contest like &ldquo;2024 AIME&rdquo;.</div>`);
     } else {
       parts.push(`<div class="cards search-results">${items.slice(0, PAGE).map(itemHtml).join("")}</div>`);
-      if (total > PAGE) parts.push(`<button type="button" class="show-more-btn rs-more">Show more results</button>`);
+      if (total > PAGE) parts.push(`<button type="button" class="show-more-btn rs-more">${moreLabel(total - PAGE)}</button>`);
     }
     $content.innerHTML = parts.join("");
     let shown = PAGE;
@@ -9087,6 +9089,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
       for (const card of [...resultsList.children].slice(first)) card.dataset.math = "0";
       shown += PAGE;
       if (shown >= total) moreBtn.remove();
+      else moreBtn.textContent = moreLabel(total - shown);
       fitCardFormulas($content);
       if (event.detail === 0) {
         const card = resultsList.children[first];
@@ -11066,7 +11069,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
     return out;
   };
   const ctYearsHtml = (f, years) => (ctYearsOpen.has(f) ? years : years.slice(0, CT_YEARS)).map(y => `<a href="#/problems/${famSlug(f)}/${y}">${y}</a>`).join("") + (years.length > CT_YEARS
-    ? `<button type="button" class="ct-years-more" data-ct-years="${escapeAttr(f)}" aria-expanded="${ctYearsOpen.has(f)}">${ctYearsOpen.has(f) ? "Fewer years" : `Show ${years.length - CT_YEARS} more year${years.length - CT_YEARS === 1 ? "" : "s"}`}</button>` : "");
+    ? `<button type="button" class="show-more-btn ct-years-more" data-ct-years="${escapeAttr(f)}" aria-expanded="${ctYearsOpen.has(f)}">${ctYearsOpen.has(f) ? "Show fewer" : `Show ${years.length - CT_YEARS} more year${years.length - CT_YEARS === 1 ? "" : "s"}`}</button>` : "");
   function contestFinderHtml(fams) {
     const groups = ctGroupsOf(fams);
     return `<div class="ct-find mock-paper-search"><input id="ct-find" class="set-find-input" type="search" placeholder="Find a contest or year" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="ct-find-options" aria-label="Find a contest or year">
@@ -11200,8 +11203,8 @@ The book remembers the last lesson you opened, in this browser, and the contents
   const famsOpen = key => contestExpansions.get(key) ?? state.contestLists === "show";
   const famShown = (f, key = "browse-contests") => famsOpen(key) || CORE_FAMS.has(f);
   // n counts the contests hidden when the list is folded.
-  const famMoreLabel = (n, open) => open ? "Show fewer contests" : `Show ${n} more contest${n === 1 ? "" : "s"}`;
-  const famMoreBtn = (n, cls = "ct-toggle", key = "browse-contests") => n > 0 ? `<button type="button" class="${cls} fam-more-btn" data-fam-list="${key}" data-fam-n="${n}" aria-expanded="${famsOpen(key)}">${famMoreLabel(n, famsOpen(key))}</button>` : "";
+  const famMoreLabel = (n, open) => open ? "Show fewer" : `Show ${n} more contest${n === 1 ? "" : "s"}`;
+  const famMoreBtn = (n, cls = "show-more-btn", key = "browse-contests") => n > 0 ? `<button type="button" class="${cls} fam-more-btn" data-fam-list="${key}" data-fam-n="${n}" aria-expanded="${famsOpen(key)}">${famMoreLabel(n, famsOpen(key))}</button>` : "";
   // Every contest is rendered; a folded row carries the list's key and is hidden
   // while the list is folded, so the button only shows or hides it, without redrawing the page
   // (owner, 2026-11-15: a redraw cleared typed input and moved the page).
@@ -11248,8 +11251,8 @@ The book remembers the last lesson you opened, in this browser, and the contents
       const shown = browseOpen.has(f) ? list : list.slice(0, BROWSE_PAGE);
       return `<section class="br-group"><h3 class="br-group-h">${famDot(f)}${f}<span class="br-count">${list.length} problem${list.length === 1 ? "" : "s"}</span></h3>
         <div class="br-list">${shown.map(p => `<a class="br-row" href="#/problem/${p.slug}" title="${escapeAttr(refShort(p.ref))}"><span class="br-ref">${refInGroup(p.ref)}</span><span class="br-elo">${Number.isFinite(p.elo) ? p.elo : "–"}</span></a>`).join("")}</div>
-        ${list.length > shown.length ? `<button type="button" class="ct-toggle" data-br-more="${escapeAttr(f)}">Show all ${list.length}</button>`
-          : list.length > BROWSE_PAGE ? `<button type="button" class="ct-toggle" data-br-less="${escapeAttr(f)}">Show less</button>` : ""}</section>`;
+        ${list.length > shown.length ? `<button type="button" class="show-more-btn" data-br-more="${escapeAttr(f)}">Show ${list.length - shown.length} more problem${list.length - shown.length === 1 ? "" : "s"}</button>`
+          : list.length > BROWSE_PAGE ? `<button type="button" class="show-more-btn" data-br-less="${escapeAttr(f)}">Show fewer</button>` : ""}</section>`;
     }).join("");
     return groups || `<p class="chain-empty">${FAMILIES.every(f => browseOff.has(f) || !problems.some(p => p.fam === f)) ? "No contest is chosen: choose one above." : "No problems here."}</p>`;
   }
@@ -11299,7 +11302,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
     }
     const fam = e.target.closest("[data-br-fam]"), more = e.target.closest("[data-br-more]"), less = e.target.closest("[data-br-less]"), mob = e.target.closest(".tt-mobile-btn");
     if (mob) { const open = mob.closest(".browse-topics").classList.toggle("rail-open"); mob.setAttribute("aria-expanded", String(open)); return; }
-    // Show less folds a contest's list back to its first rows and brings its heading into view,
+    // Show fewer folds a contest's list back to its first rows and brings its heading into view,
     // since the button sat at the foot of a long list that has just gone.
     if (less) {
       const f = less.dataset.brLess;

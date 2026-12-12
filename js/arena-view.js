@@ -189,11 +189,13 @@
     }
     appendRows(groups.slice(0,previewSize));
     if (groups.length <= previewSize) return;
+    const more = groups.length - previewSize, moreLabel = `Show ${more} more`;
+    button.textContent = moreLabel;
     button.hidden = false;
     button.onclick = () => {
       const expanded = button.getAttribute('aria-expanded') !== 'true';
       button.setAttribute('aria-expanded', String(expanded));
-      button.textContent = expanded ? 'Show less' : 'Show all';
+      button.textContent = expanded ? 'Show fewer' : moreLabel;
       if (expanded) {
         appendRows(groups.slice(previewSize));
         box.children[previewSize].querySelector('a').focus();
@@ -319,8 +321,8 @@
       <section class="sh-section" id="arena-study"><h3>What to study</h3>
         <p class="arena-note">Based on the Arena problems you’ve worked on recently.</p>
         <div data-study-items aria-live="polite">${initialStudy}</div>
-        <button type="button" class="hp-btn hp-btn-soft" data-study-all aria-haspopup="dialog"${allStudy.length > studyPreviewSize ? '' : ' hidden'}>See all</button></section>
-      <section class="sh-section" id="arena-history"><h3>Contest history</h3><div id="arena-history-list"></div><button type="button" class="hp-btn hp-btn-soft" data-arena-history-toggle aria-controls="arena-history-list" aria-expanded="false" hidden>Show all</button></section></div>`;
+        <button type="button" class="show-more-btn" data-study-all aria-haspopup="dialog"${allStudy.length > studyPreviewSize ? '' : ' hidden'}>See all</button></section>
+      <section class="sh-section" id="arena-history"><h3>Contest history</h3><div id="arena-history-list"></div><button type="button" class="show-more-btn" data-arena-history-toggle aria-controls="arena-history-list" aria-expanded="false" hidden>Show all</button></section></div>`;
     const overallPlot = ctx.container.querySelector('#arena-overview [data-rating-plot]');
     if (overallPlot) wireTrend(overallPlot,ratingHistory(stats));
     for (const button of ctx.container.querySelectorAll('[data-subject-toggle]')) {
