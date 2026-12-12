@@ -37,7 +37,7 @@ __The other acute angle.__ The two acute angles of a right triangle add to $90^\
 $$\sin\left(90^\circ-\theta\right)=\cos\theta,\qquad\tan\left(90^\circ-\theta\right)=\cot\theta,$$
 and likewise with the roles reversed. The "co" in cosine, cotangent and cosecant means "of the complement".
 
-__The unit quarter circle.__ The cleanest triangle to read the ratios from has hypotenuse $1$. Put the vertex of $\theta$ at the origin $O$, one side along the positive $x$-axis, and let the other side meet the circle of radius $1$ about $O$ at $P$ (Figure {{ref:fig:unit}}). The perpendicular from $P$ to the $x$-axis has foot $H$, and in the right triangle $OHP$ the hypotenuse is $1$, so
+__The unit quarter circle.__ The cleanest triangle to read the ratios from has hypotenuse $1$. Put the vertex of $\theta$ at the origin $O$, one side along the positive $x$-axis, and let the other side meet the circle of radius $1$ about $O$ at $P$ ({{ref:fig:unit}}). The perpendicular from $P$ to the $x$-axis has foot $H$, and in the right triangle $OHP$ the hypotenuse is $1$, so
 $$OH=\cos\theta,\qquad HP=\sin\theta,\qquad P=(\cos\theta,\sin\theta).$$
 The same ray meets the vertical line $x=1$ at $T$; the right triangle $OAT$, with $A=(1,0)$, has adjacent side $1$, so $AT=\tan\theta$. Sine, cosine and tangent are three lengths in one picture.
 
@@ -68,7 +68,7 @@ To find all six ratios from one, draw any right triangle with that ratio, comple
 | $60^\circ$ | $\frac{\sqrt3}2$ | $\frac12$ | $\sqrt3$ |
 | $90^\circ$ | $1$ | $0$ | undefined |
 
-The rows for $0^\circ$ and $90^\circ$ are not ratios of a triangle, which has no zero or right acute angle. They are the natural values from Figure {{ref:fig:unit}}: as $\theta$ shrinks to $0^\circ$ the point $P$ moves to $(1,0)$, and as $\theta$ grows to $90^\circ$ it moves to $(0,1)$, where the ray never meets the line $x=1$. We use them as definitions: $\sin0^\circ=\cos90^\circ=0$, $\cos0^\circ=\sin90^\circ=1$, $\tan0^\circ=0$. A2.16 confirms them as the values of the functions of any angle.
+The rows for $0^\circ$ and $90^\circ$ are not ratios of a triangle, which has no zero or right acute angle. They are the natural values from {{ref:fig:unit}}: as $\theta$ shrinks to $0^\circ$ the point $P$ moves to $(1,0)$, and as $\theta$ grows to $90^\circ$ it moves to $(0,1)$, where the ray never meets the line $x=1$. We use them as definitions: $\sin0^\circ=\cos90^\circ=0$, $\cos0^\circ=\sin90^\circ=1$, $\tan0^\circ=0$. A2.16 confirms them as the values of the functions of any angle.
 
 There is no need to memorize the table: the two triangles produce it in a moment. Other angles take a construction.
 
@@ -79,7 +79,7 @@ $$\tan\frac\theta2=\frac{BC}{AC+AB}=\frac{\sin\theta}{1+\cos\theta}.$$
 
 __Proof.__ Triangle $ABD$ is isosceles with $AD=AB$, so its base angles $\angle ADB$ and $\angle ABD$ are equal (G1.2.3). The angle $\theta$ at $A$ is an exterior angle of triangle $ABD$, so it equals the sum of these two base angles (G1.1), and each is $\frac\theta2$. In the right triangle $BCD$ the angle at $D$ is $\frac\theta2$, its opposite side is $BC$ and its adjacent side is $CD=CA+AD=AC+AB$. Dividing the numerator and denominator by $AB$ gives the second form. $\square$
 
-__The values at $15^\circ$ and $75^\circ$.__ Start from the $30^\circ$ angle of the triangle with sides $1$, $\sqrt3$, $2$ (Figure {{ref:fig:half}}). Then $CD=2+\sqrt3$, and
+__The values at $15^\circ$ and $75^\circ$.__ Start from the $30^\circ$ angle of the triangle with sides $1$, $\sqrt3$, $2$ ({{ref:fig:half}}). Then $CD=2+\sqrt3$, and
 $$\begin{gathered}\tan15^\circ=\frac1{2+\sqrt3}=2-\sqrt3,\\\tan75^\circ=\cot15^\circ=2+\sqrt3.\end{gathered}$$
 The hypotenuse $BD$ satisfies $BD^2=1+\left(2+\sqrt3\right)^2=8+4\sqrt3=\left(\sqrt6+\sqrt2\right)^2$, so $BD=\sqrt6+\sqrt2$ and
 $$\begin{gathered}\sin15^\circ=\cos75^\circ=\frac{\sqrt6-\sqrt2}4,\\\cos15^\circ=\sin75^\circ=\frac{\sqrt6+\sqrt2}4,\end{gathered}$$
@@ -91,7 +91,7 @@ after rationalizing $\frac1{\sqrt6+\sqrt2}$ and $\frac{2+\sqrt3}{\sqrt6+\sqrt2}$
 $$\begin{gathered}\sin18^\circ=\cos72^\circ=\frac{\sqrt5-1}4,\\\cos36^\circ=\sin54^\circ=\frac{\sqrt5+1}4.\end{gathered}$$
 :::
 
-__Proof.__ Take an isosceles triangle $ABC$ with $AB=AC=1$ and apex angle $\angle A=36^\circ$, so that the base angles are $72^\circ$, and let $x=BC$. The bisector of $\angle B$ meets $AC$ at $D$ (Figure {{ref:fig:golden}}). Then $\angle ABD=36^\circ=\angle A$, so $AD=BD$; and in triangle $BCD$ the angles are $36^\circ$ at $B$ and $72^\circ$ at $C$, so $\angle BDC=72^\circ$ and $BD=BC=x$. So $AD=x$ and $DC=1-x$. Triangle $BCD$ has the same angles as $ABC$, so $\dfrac{DC}{BC}=\dfrac{BC}{AB}$, that is, $\dfrac{1-x}x=x$, or $x^2+x-1=0$. The positive root is $x=\frac{\sqrt5-1}2$.
+__Proof.__ Take an isosceles triangle $ABC$ with $AB=AC=1$ and apex angle $\angle A=36^\circ$, so that the base angles are $72^\circ$, and let $x=BC$. The bisector of $\angle B$ meets $AC$ at $D$ ({{ref:fig:golden}}). Then $\angle ABD=36^\circ=\angle A$, so $AD=BD$; and in triangle $BCD$ the angles are $36^\circ$ at $B$ and $72^\circ$ at $C$, so $\angle BDC=72^\circ$ and $BD=BC=x$. So $AD=x$ and $DC=1-x$. Triangle $BCD$ has the same angles as $ABC$, so $\dfrac{DC}{BC}=\dfrac{BC}{AB}$, that is, $\dfrac{1-x}x=x$, or $x^2+x-1=0$. The positive root is $x=\frac{\sqrt5-1}2$.
 
 The altitude from $A$ bisects the base and the apex angle, so $\sin18^\circ=\dfrac{x/2}1=\dfrac{\sqrt5-1}4$. In the isosceles triangle $ABD$ ($AD=BD=x$, $AB=1$, base angles $36^\circ$), the altitude from $D$ bisects $AB$, so $\cos36^\circ=\dfrac{1/2}x=\dfrac1{\sqrt5-1}=\dfrac{\sqrt5+1}4$. The complementary angles give the other two values. $\square$
 
@@ -112,7 +112,7 @@ The ratio $\frac{1}{x}=\frac{1+\sqrt5}2$ is the golden ratio, which is why $ABC$
 {{item:pp-gold}}`
     },
     "A2.15.3": {
-      body: String.raw`How do the ratios change as the angle grows? In Figure {{ref:fig:unit}}, as $\theta$ increases the point $P$ climbs the quarter circle, so $\sin\theta$ should increase and $\cos\theta$ decrease. The cleanest proof goes through the tangent.
+      body: String.raw`How do the ratios change as the angle grows? In {{ref:fig:unit}}, as $\theta$ increases the point $P$ climbs the quarter circle, so $\sin\theta$ should increase and $\cos\theta$ decrease. The cleanest proof goes through the tangent.
 
 :::theorem thm-mono | Monotonicity and ranges | monotonicity of trigonometric ratios
 On $0^\circ<\theta<90^\circ$, the sine and the tangent are increasing, and the cosine and the cotangent are decreasing. The values of $\sin\theta$ and $\cos\theta$ are exactly the numbers strictly between $0$ and $1$; the values of $\tan\theta$ and $\cot\theta$ are exactly the positive numbers.
@@ -203,7 +203,7 @@ Four ways to use them:
 
 The method is to find the right triangle that connects what is known to what is wanted, name its acute angle, and choose the ratio that contains the two lengths in question. When the figure has no right triangle, draw one: an altitude, a perpendicular from a center to a tangent, or the line from a center to the midpoint of a chord.
 
-__The altitude.__ If a triangle $ABC$ has $\angle B=\beta$ and $AB=c$, the altitude from $A$ has length $c\sin\beta$ when $\beta$ is acute: it is the leg opposite $\beta$ in the right triangle with hypotenuse $AB$. For the same reason the height of a parallelogram with sides $a$, $b$ and an acute angle $\theta$ is $b\sin\theta$, and its area is $ab\sin\theta$. An altitude also splits a triangle with two known angles into two right triangles that share a leg (Figure {{ref:fig:alt}}): with $AD=h$, $BD=h\cot B$ and $DC=h\cot C$, so $BC=h(\cot B+\cot C)$ when $B$ and $C$ are acute.
+__The altitude.__ If a triangle $ABC$ has $\angle B=\beta$ and $AB=c$, the altitude from $A$ has length $c\sin\beta$ when $\beta$ is acute: it is the leg opposite $\beta$ in the right triangle with hypotenuse $AB$. For the same reason the height of a parallelogram with sides $a$, $b$ and an acute angle $\theta$ is $b\sin\theta$, and its area is $ab\sin\theta$. An altitude also splits a triangle with two known angles into two right triangles that share a leg ({{ref:fig:alt}}): with $AD=h$, $BD=h\cot B$ and $DC=h\cot C$, so $BC=h(\cot B+\cot C)$ when $B$ and $C$ are acute.
 
 {{fig:alt}}
 
@@ -237,7 +237,7 @@ From two points $P$ and $Q$ on level ground, in line with the foot $F$ of a towe
 $$h=\frac d{\cot\alpha-\cot\beta}.$$
 :::
 
-__Proof.__ In the right triangles $PFT$ and $QFT$ (Figure {{ref:fig:two}}), $PF=h\cot\alpha$ and $QF=h\cot\beta$. Since $Q$ is between $P$ and $F$, $d=PF-QF=h(\cot\alpha-\cot\beta)$. This is positive, so $\cot\alpha>\cot\beta$, and since the cotangent decreases ({{ref:thm-mono}}), $\alpha<\beta$. $\square$
+__Proof.__ In the right triangles $PFT$ and $QFT$ ({{ref:fig:two}}), $PF=h\cot\alpha$ and $QF=h\cot\beta$. Since $Q$ is between $P$ and $F$, $d=PF-QF=h(\cot\alpha-\cot\beta)$. This is positive, so $\cot\alpha>\cot\beta$, and since the cotangent decreases ({{ref:thm-mono}}), $\alpha<\beta$. $\square$
 
 {{fig:two}}
 
@@ -329,7 +329,7 @@ Check: the legs are $AC=2\sqrt5$ and $BC=\frac12AC=\sqrt5$, and $\frac{AC\cdot B
       kind: "checkpoint",
       q: String.raw`Find $\tan75^\circ$.`,
       answer: "2+sqrt(3)",
-      solution: String.raw`$\tan75^\circ=\cot15^\circ=\dfrac1{2-\sqrt3}=2+\sqrt3$. In Figure {{ref:fig:half}}, $75^\circ$ is the angle at $B$ in the right triangle $BCD$, with opposite side $CD=2+\sqrt3$ and adjacent side $BC=1$.`
+      solution: String.raw`$\tan75^\circ=\cot15^\circ=\dfrac1{2-\sqrt3}=2+\sqrt3$. In {{ref:fig:half}}, $75^\circ$ is the angle at $B$ in the right triangle $BCD$, with opposite side $CD=2+\sqrt3$ and adjacent side $BC=1$.`
     },
     "ex-lehigh15": {
       kind: "example", slug: "2015-lehigh-math-contest-20",
@@ -353,7 +353,7 @@ The area of the equilateral triangle is $\frac{\sqrt3}4AE^2=2\sqrt3-3$: choice (
       answer: "1/4", prompt: "Enter the exact value.",
       solution: String.raw`$\sin15^\circ\cos15^\circ=\dfrac{\left(\sqrt6-\sqrt2\right)\left(\sqrt6+\sqrt2\right)}{16}=\dfrac{6-2}{16}=\dfrac14$.
 
-In Figure {{ref:fig:half}}, $\sin15^\circ\cos15^\circ=\frac{BC\cdot CD}{BD^2}$, and twice the area of triangle $BCD$ over $BD^2$ is the same product. A2.17 will read the answer as $\frac12\sin30^\circ$.`
+In {{ref:fig:half}}, $\sin15^\circ\cos15^\circ=\frac{BC\cdot CD}{BD^2}$, and twice the area of triangle $BCD$ over $BD^2$ is the same product. A2.17 will read the answer as $\frac12\sin30^\circ$.`
     },
     "pp-gold": {
       kind: "practice",
@@ -361,7 +361,7 @@ In Figure {{ref:fig:half}}, $\sin15^\circ\cos15^\circ=\frac{BC\cdot CD}{BD^2}$, 
       answer: "1/2", prompt: "Enter the exact value.",
       solution: String.raw`By {{ref:thm-gold}}, $\cos36^\circ=\frac{\sqrt5+1}4$ and $\cos72^\circ=\sin18^\circ=\frac{\sqrt5-1}4$. The difference is $\frac24=\frac12$.
 
-In Figure {{ref:fig:golden}} this says $\frac1{2x}-\frac x2=\frac12$, that is, $1-x^2=x$: the equation $x^2+x-1=0$ that defined $x$.`
+In {{ref:fig:golden}} this says $\frac1{2x}-\frac x2=\frac12$, that is, $1-x^2=x$: the equation $x^2+x-1=0$ that defined $x$.`
     },
     "c-order": {
       kind: "checkpoint",
@@ -493,7 +493,7 @@ using $2ab\le a^2+b^2$, which is $(a-b)^2\ge0$. Both sides are positive, so $\si
       kind: "example",
       problem: String.raw`In triangle $ABC$, $\angle B=45^\circ$, $\angle C=30^\circ$ and $BC=2+2\sqrt3$. Find the area of the triangle.`,
       title: "An altitude makes two right triangles",
-      solution: String.raw`Drop the altitude $AD=h$ to $BC$ (Figure {{ref:fig:alt}}). Both base angles are acute, so $D$ lies between $B$ and $C$. In the right triangle $ABD$, $BD=h\cot45^\circ=h$; in the right triangle $ACD$, $DC=h\cot30^\circ=h\sqrt3$. So
+      solution: String.raw`Drop the altitude $AD=h$ to $BC$ ({{ref:fig:alt}}). Both base angles are acute, so $D$ lies between $B$ and $C$. In the right triangle $ABD$, $BD=h\cot45^\circ=h$; in the right triangle $ACD$, $DC=h\cot30^\circ=h\sqrt3$. So
 $$h\left(1+\sqrt3\right)=2+2\sqrt3,\qquad h=2,$$
 and the area is $\frac12\cdot BC\cdot h=2+2\sqrt3$. The other sides follow as well: $AB=h\csc45^\circ=2\sqrt2$ and $AC=h\csc30^\circ=4$.
 

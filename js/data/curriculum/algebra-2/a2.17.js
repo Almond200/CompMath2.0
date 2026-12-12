@@ -6,7 +6,7 @@ window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
 window.MATH_CURRICULUM["algebra-2/A2.17"] = {
   title: "Trigonometric Identities II",
   opening: {
-    body: String.raw`Take a $3$–$4$–$5$ right triangle $ACB$, with the right angle at $C$, and let $\alpha$ be its angle at $A$, so $\sin\alpha=\frac35$ and $\cos\alpha=\frac45$. Reflect it in the leg $AC$. The two copies form an isosceles triangle $ABB'$ with sides $5$, $5$ and $6$ and angle $2\alpha$ at $A$ (Figure {{ref:fig:open}}). What is $\sin2\alpha$?
+    body: String.raw`Take a $3$–$4$–$5$ right triangle $ACB$, with the right angle at $C$, and let $\alpha$ be its angle at $A$, so $\sin\alpha=\frac35$ and $\cos\alpha=\frac45$. Reflect it in the leg $AC$. The two copies form an isosceles triangle $ABB'$ with sides $5$, $5$ and $6$ and angle $2\alpha$ at $A$ ({{ref:fig:open}}). What is $\sin2\alpha$?
 
 {{fig:open}}
 
@@ -78,7 +78,7 @@ __Proof.__ The squares are {{ref:thm-dbl}} at the angle $\frac\theta2$. For the 
 $$\frac{\sin\theta}{1+\cos\theta}=\frac{2sc}{2c^2}=\frac sc,\qquad\frac{1-\cos\theta}{\sin\theta}=\frac{2s^2}{2sc}=\frac sc.$$
 The first quotient needs $c\ne0$, that is, $\cos\theta\ne-1$; the second needs $sc\ne0$, that is, $\sin\theta\ne0$. $\square$
 
-The square roots carry a sign to be chosen; the tangent formulas do not, because $\sin\theta$ and $1\pm\cos\theta$ carry it already. For an acute $\theta$ the first tangent formula is the halving construction of A2.15.2, and Figure {{ref:fig:half}} shows it for any $\theta$: the inscribed angle $PAO$ is half the central angle $POH$, and the right triangle $AHP$ has legs $1+\cos\theta$ and $\sin\theta$.
+The square roots carry a sign to be chosen; the tangent formulas do not, because $\sin\theta$ and $1\pm\cos\theta$ carry it already. For an acute $\theta$ the first tangent formula is the halving construction of A2.15.2, and {{ref:fig:half}} shows it for any $\theta$: the inscribed angle $PAO$ is half the central angle $POH$, and the right triangle $AHP$ has legs $1+\cos\theta$ and $\sin\theta$.
 
 {{fig:half}}
 
@@ -220,7 +220,7 @@ The two directions do different jobs. A sum turned into a product can be factore
 {{item:p-chmmc10}}`
     },
     "A2.17.6": {
-      body: String.raw`A2.16.7 combined $a\sin x+b\cos x$ when $a$ and $b$ were proportional to the sine and cosine of a special angle. The same works for any coefficients. If $(a,b)\ne(0,0)$ and $R=\sqrt{a^2+b^2}$, the point $\left(\frac aR,\frac bR\right)$ lies on the unit circle, so it is $(\cos\varphi,\sin\varphi)$ for some angle $\varphi$ (Figure {{ref:fig:aux}}).
+      body: String.raw`A2.16.7 combined $a\sin x+b\cos x$ when $a$ and $b$ were proportional to the sine and cosine of a special angle. The same works for any coefficients. If $(a,b)\ne(0,0)$ and $R=\sqrt{a^2+b^2}$, the point $\left(\frac aR,\frac bR\right)$ lies on the unit circle, so it is $(\cos\varphi,\sin\varphi)$ for some angle $\varphi$ ({{ref:fig:aux}}).
 
 {{fig:aux}}
 

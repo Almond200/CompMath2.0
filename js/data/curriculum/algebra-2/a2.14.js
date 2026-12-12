@@ -338,7 +338,7 @@ __Divide.__ $x^2-x-1=(x-2)(x+1)+1$, so
 $$f(x)=x+1+\frac1{x-2}.$$
 The slant asymptote is $y=x+1$ ({{ref:thm-small}}). The difference $f(x)-(x+1)=\frac1{x-2}$ is never $0$, so the graph never crosses the asymptote; it is below it for $x<2$ and above it for $x>2$.
 
-__The turning points without calculus.__ Put $u=x-2$, so $f=u+\frac1u+3$. For $u>0$, AM–GM gives $u+\frac1u\ge2$, so $f\ge5$, with equality at $u=1$, $x=3$. For $u<0$, the same bound for $-u$ gives $u+\frac1u\le-2$, so $f\le1$, with equality at $x=1$. The right branch has a lowest point $(3,5)$ and the left branch a highest point $(1,1)$; no value strictly between $1$ and $5$ is taken. Figure {{ref:fig:sketch}} shows the result; the $y$-intercept is $f(0)=\frac12$.
+__The turning points without calculus.__ Put $u=x-2$, so $f=u+\frac1u+3$. For $u>0$, AM–GM gives $u+\frac1u\ge2$, so $f\ge5$, with equality at $u=1$, $x=3$. For $u<0$, the same bound for $-u$ gives $u+\frac1u\le-2$, so $f\le1$, with equality at $x=1$. The right branch has a lowest point $(3,5)$ and the left branch a highest point $(1,1)$; no value strictly between $1$ and $5$ is taken. {{ref:fig:sketch}} shows the result; the $y$-intercept is $f(0)=\frac12$.
 
 {{fig:sketch}}`
     },

@@ -29,7 +29,7 @@ __Coterminal angles.__ Angles in standard position with the same terminal side a
 
 {{item:c-cot}}
 
-__Radians.__ Degrees divide a turn into $360$ equal parts, a choice made for convenience. The __radian__ measure comes from the circle itself. Draw a circle of radius $r$ about the vertex; the angle cuts off an arc of length $s$, and the angle measures $\theta=\dfrac sr$ radians. The ratio does not depend on $r$, because the arcs that one angle cuts off on circles of different radii are proportional to the radii (G1.7). One radian is the angle whose arc is as long as the radius (Figure {{ref:fig:rad}}), and a full turn, whose arc is the whole circumference $2\pi r$, is $2\pi$ radians:
+__Radians.__ Degrees divide a turn into $360$ equal parts, a choice made for convenience. The __radian__ measure comes from the circle itself. Draw a circle of radius $r$ about the vertex; the angle cuts off an arc of length $s$, and the angle measures $\theta=\dfrac sr$ radians. The ratio does not depend on $r$, because the arcs that one angle cuts off on circles of different radii are proportional to the radii (G1.7). One radian is the angle whose arc is as long as the radius ({{ref:fig:rad}}), and a full turn, whose arc is the whole circumference $2\pi r$, is $2\pi$ radians:
 $$360^\circ=2\pi,\qquad180^\circ=\pi,\qquad1=\frac{180^\circ}\pi\approx57.3^\circ.$$
 A radian measure is written as a plain number: $\sin2$ is the sine of $2$ radians, and the sine of $2$ degrees is written $\sin2^\circ$. The common angles are $30^\circ=\frac\pi6$, $45^\circ=\frac\pi4$, $60^\circ=\frac\pi3$, $90^\circ=\frac\pi2$, $180^\circ=\pi$ and $270^\circ=\frac{3\pi}2$, and in radians coterminal angles differ by $2\pi k$.
 
@@ -82,7 +82,7 @@ __Signs.__ The signs of $x$ and $y$ in each quadrant give the signs of the funct
 
 At the quadrantal angles $P$ is $(1,0)$, $(0,1)$, $(-1,0)$ or $(0,-1)$: for instance $\cos180^\circ=-1$ and $\sin270^\circ=-1$, while $\tan90^\circ$ is undefined.
 
-__The reference angle.__ When $\theta$ is not quadrantal, the acute angle $\theta'$ between its terminal side and the $x$-axis is its __reference angle__. The perpendicular from $P$ to the $x$-axis makes a right triangle with hypotenuse $1$ and the angle $\theta'$ at $O$ (Figure {{ref:fig:circle}}), so $|x|=\cos\theta'$ and $|y|=\sin\theta'$. Each function of $\theta$ is therefore the same function of $\theta'$ up to sign, and the quadrant decides the sign. For example, $150^\circ$ has reference angle $30^\circ$ and lies in Quadrant II, so $\sin150^\circ=\frac12$, $\cos150^\circ=-\frac{\sqrt3}2$ and $\tan150^\circ=-\frac{\sqrt3}3$.
+__The reference angle.__ When $\theta$ is not quadrantal, the acute angle $\theta'$ between its terminal side and the $x$-axis is its __reference angle__. The perpendicular from $P$ to the $x$-axis makes a right triangle with hypotenuse $1$ and the angle $\theta'$ at $O$ ({{ref:fig:circle}}), so $|x|=\cos\theta'$ and $|y|=\sin\theta'$. Each function of $\theta$ is therefore the same function of $\theta'$ up to sign, and the quadrant decides the sign. For example, $150^\circ$ has reference angle $30^\circ$ and lies in Quadrant II, so $\sin150^\circ=\frac12$, $\cos150^\circ=-\frac{\sqrt3}2$ and $\tan150^\circ=-\frac{\sqrt3}3$.
 
 __Ranges.__ Since $x^2+y^2=1$, both coordinates lie in $[-1,1]$, and each value $c$ in $[-1,1]$ is taken, at the points $\left(c,\pm\sqrt{1-c^2}\right)$ and $\left(\pm\sqrt{1-c^2},c\right)$. So sine and cosine both have range $[-1,1]$. The tangent, a slope, takes every real value.
 
@@ -112,7 +112,7 @@ __Proof.__ The point $(\cos\theta,\sin\theta)$ is at distance $1$ from $O$, whic
 
 An identity decides the size of a value from another value, never its sign: $\sin\theta=\frac35$ gives $\cos\theta=\pm\frac45$, and only the quadrant chooses. Two devices of A2.15.4 return with a sign attached. The product $(\sec\theta-\tan\theta)(\sec\theta+\tan\theta)=\sec^2\theta-\tan^2\theta=1$ turns either factor into the other. And $(\sin\theta+\cos\theta)^2=1+2\sin\theta\cos\theta$ gives $\sin\theta\cos\theta$ from $\sin\theta+\cos\theta$, but gives $\sin\theta+\cos\theta$ from $\sin\theta\cos\theta$ only up to sign. Since $2|\sin\theta\cos\theta|\le\sin^2\theta+\cos^2\theta=1$, also $|\sin\theta\cos\theta|\le\frac12$ and $|\sin\theta+\cos\theta|\le\sqrt2$.
 
-__Symmetries of the circle.__ Each symmetry of the unit circle relates the functions at two angles (Figure {{ref:fig:sym}}). Let $P=(x,y)$ be the point at angle $\theta$.
+__Symmetries of the circle.__ Each symmetry of the unit circle relates the functions at two angles ({{ref:fig:sym}}). Let $P=(x,y)$ be the point at angle $\theta$.
 
 - Reflection in the $x$-axis fixes the positive $x$-axis and reverses the sense of turning, so it carries the terminal side of $\theta$ to that of $-\theta$: the point at $-\theta$ is $(x,-y)$.
 - Reflection in the $y$-axis swaps the two halves of the $x$-axis and reverses the sense of turning, so it carries the side at $\theta$ to the side at $180^\circ-\theta$: that point is $(-x,y)$.
@@ -181,7 +181,7 @@ For all angles $\alpha$ and $\beta$,
 $$\cos(\alpha-\beta)=\cos\alpha\cos\beta+\sin\alpha\sin\beta.$$
 :::
 
-__Proof.__ Let $P=(\cos\alpha,\sin\alpha)$ and $Q=(\cos\beta,\sin\beta)$ (Figure {{ref:fig:dist}}). By the distance formula and $\sin^2+\cos^2=1$, used twice,
+__Proof.__ Let $P=(\cos\alpha,\sin\alpha)$ and $Q=(\cos\beta,\sin\beta)$ ({{ref:fig:dist}}). By the distance formula and $\sin^2+\cos^2=1$, used twice,
 $$\begin{aligned}PQ^2&=(\cos\alpha-\cos\beta)^2+(\sin\alpha-\sin\beta)^2\\&=2-2(\cos\alpha\cos\beta+\sin\alpha\sin\beta).\end{aligned}$$
 Now rotate the plane about $O$ through $-\beta$. A rotation keeps distances (G1.8); it carries $Q$ to $Q'=(1,0)$ and $P$ to the point $P'$ at angle $\alpha-\beta$. So
 $$\begin{aligned}PQ^2=P'Q'^2&=\left(\cos(\alpha-\beta)-1\right)^2+\sin^2(\alpha-\beta)\\&=2-2\cos(\alpha-\beta).\end{aligned}$$
@@ -283,7 +283,7 @@ $$\begin{gathered}\frac{1+\tan x}{1-\tan x}=\tan\left(45^\circ+x\right),\\\frac{
 __Pairs that add to $45^\circ$.__ If $\alpha+\beta=45^\circ$, then $\tan\alpha+\tan\beta=1-\tan\alpha\tan\beta$, which rearranges to
 $$(1+\tan\alpha)(1+\tan\beta)=2.$$
 
-__The angle between two lines.__ A line that is not vertical makes an __angle of inclination__ $\alpha$, $0^\circ\le\alpha<180^\circ$, with the positive $x$-direction, and its slope is $\tan\alpha$, since the tangent is the slope of the terminal side. Let two lines have inclinations $\alpha>\beta$ and slopes $m_1=\tan\alpha$ and $m_2=\tan\beta$. They meet at the angle $\alpha-\beta$, measured from the second line to the first (Figure {{ref:fig:lines}}: in triangle $ABP$ the exterior angle at $A$ is $\alpha=\beta+\angle APB$), and its supplement. So, when $m_1m_2\ne-1$,
+__The angle between two lines.__ A line that is not vertical makes an __angle of inclination__ $\alpha$, $0^\circ\le\alpha<180^\circ$, with the positive $x$-direction, and its slope is $\tan\alpha$, since the tangent is the slope of the terminal side. Let two lines have inclinations $\alpha>\beta$ and slopes $m_1=\tan\alpha$ and $m_2=\tan\beta$. They meet at the angle $\alpha-\beta$, measured from the second line to the first ({{ref:fig:lines}}: in triangle $ABP$ the exterior angle at $A$ is $\alpha=\beta+\angle APB$), and its supplement. So, when $m_1m_2\ne-1$,
 $$\tan(\alpha-\beta)=\frac{m_1-m_2}{1+m_1m_2},$$
 and the acute angle $\varphi$ between the lines has $\tan\varphi=\left|\dfrac{m_1-m_2}{1+m_1m_2}\right|$. When $m_1m_2=-1$, the angle $\alpha-\beta$ is $90^\circ$ and the lines are perpendicular.
 

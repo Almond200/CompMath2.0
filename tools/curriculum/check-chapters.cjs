@@ -31,7 +31,8 @@ const errors = [];
 const KINDS = new Set(["checkpoint", "example", "practice"]);
 const BANNED = [[/Guided Practice|Try it|Finish this one|Worked example/, "a retired label"],
   [/\b(example|problem|checkpoint|figure|theorem|definition)s? (above|below)\b/i, "a positional reference (cite with {{ref:id}})"],
-  [/\*\*|(^|[^\w$*])\*[^*\s][^*]*\*(?!\*)/, "asterisk emphasis (use __bold__)"]];
+  [/\*\*|(^|[^\w$*])\*[^*\s][^*]*\*(?!\*)/, "asterisk emphasis (use __bold__)"],
+  [/\b(figures?|examples?|checkpoints?|theorems?|corollary|lemma|definition|problems?) \{\{ref:/i, "a label before {{ref:id}}, which renders its own (\"Figure Figure 2.1\")"]];
 const fileOf = (book, id) => { const [a, b] = id.split("."); return path.join(ROOT, "js/data/curriculum", book, `${a.toLowerCase()}.${b.padStart(2, "0")}`); };
 const summary = [];
 for (const key of MATH_CURRICULUM_SHELF.written) {
