@@ -759,7 +759,7 @@ The answer is (C).`
     "c-bip": {
       kind: "checkpoint",
       q: String.raw`Which of these graphs is not bipartite?`,
-      choices: ["The vertices and edges of a cube", "A cycle of length $10$", "The grid graph of a $3\times5$ board", "$K_4$ with one edge removed"],
+      choices: [String.raw`The vertices and edges of a cube`, String.raw`A cycle of length $10$`, String.raw`The grid graph of a $3\times5$ board`, String.raw`$K_4$ with one edge removed`],
       answer: "D",
       solution: String.raw`$K_4$ with one edge removed still contains a triangle, an odd cycle, so by {{ref:thm-bip}} it is not bipartite. The cube and the grid are coloured by parity, and a cycle of even length alternates.`
     },
