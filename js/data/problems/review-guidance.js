@@ -13907,6 +13907,49 @@ window.MATH_REVIEW_GUIDANCE = {
       }
     }
   },
+  "2021-chmmc-individual-14": {
+    "practiceCard": "eulers-criterion",
+    "insight": "Double and complete the square: 2(2g(m) + 2021) = (2m + 1)² + 2021². So an odd n works exactly when x² ≡ −2021² (mod n) has a solution, and modulo a prime p not dividing 2021 that needs −1 to be a square, that is p ≡ 1 (mod 4).",
+    "check": "2021 = 43·47, so 43 and 47 work too, though they are 3 more than a multiple of 4. Then count the odd n below 100 built from these primes: 17.",
+    "diagnostic": {
+      "question": "Which step in counting the g-friendly numbers needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Knowing when −1 is a square modulo p",
+          "task": "Use Euler's criterion to decide whether −1 is a square modulo 13 and modulo 19, then find a square root of −1 modulo 13.",
+          "card": "eulers-criterion"
+        },
+        "starting": {
+          "label": "Turning 2g(m) + 2021 into a sum of two squares",
+          "task": "Multiply 2m² + 2m + c by 2 and complete the square in 2m + 1. Do it for c = 3 and say which odd primes can divide the result.",
+          "card": "completing-the-square"
+        },
+        "recognition": {
+          "label": "Going from primes to all odd n",
+          "task": "Explain why 25 and 65 work once 5 and 13 do, and why 3 can never be a factor."
+        },
+        "carelessness": {
+          "label": "Forgetting the prime factors of 2021",
+          "task": "Factor 2021 and check directly that 43 divides (2m + 1)² + 2021² when 43 divides 2m + 1."
+        },
+        "timing": {
+          "label": "Listing the n below 100",
+          "task": "List the primes below 100 that are one more than a multiple of 4, then the products of two of them below 100."
+        },
+        "connect": {
+          "label": "I understood the steps but could not connect them.",
+          "task": "Write the condition as x² ≡ −2021² (mod n), test it prime by prime, then combine the primes by the Chinese remainder theorem."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you tested n one at a time, check your list against the rule: every prime factor is 43, 47 or one more than a multiple of 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2020-columbus-state-tournament-39": {
     "practiceCard": "reduction-identities",
     "insight": "Rewrite cot 3x as tan(π/2 − 3x). Two tangents are equal exactly when their angles differ by a multiple of π, so x/2 = π/2 − 3x + kπ.",
