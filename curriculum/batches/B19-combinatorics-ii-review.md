@@ -153,7 +153,7 @@ Decisions taken without asking, each reversible:
 
 Questions for the owner:
 - C2.5 ex-mmaths16 (exactly one of six letters correct, $\frac{11}{30}$) has the same numbers as C2.2 p-hmmt00 (exactly one of six hats correct). Keep both, or replace one?
-- Other books still have British spellings (Algebra II: "centre" 30 times, and "colour", "neighbour", "labelled"; Geometry II: "neighbour" 10 times; Algebra III: "labelled" once). Convert them as C2 was converted?
+- Algebra II is now in American English (#552), apart from "disc" (13 times, the Tower of Hanoi), which would be "disk". Geometry II still has about 25 British forms ("neighbour" and its forms 12 times, "recognise" and "recognising" 7, "disc" 3, "colour", "centred", "favours") and Algebra III two ("labelled", "recognising"). Convert them as C2 was converted?
 - Should Algebra II get the same full reading (every page and solution) that C2 has had?
 
 On approval the 12 chapters move to S5 (owner-approved), as Geometry II's and Algebra II's did.

@@ -48,7 +48,7 @@ Archive slugs below are the problems this set places; the candidate tool treats 
 | P25 | `2024-amc-12b-25` | Review | Mixed | A | Item 25; uses C2.9, C2.2, C2.7. Recomputed in c2_review.py. |
 | P26 | `2017-pumac-division-a-combinatorics-6` | Review | Mixed | 13446 | Item 26; uses C2.9, C2.10, C2.3; 1 hint. Recomputed in c2_review.py. |
 | P27 | `2025-pumac-division-a-combinatorics-3` | Review | Mixed | 12 | Item 27; uses C2.4, C2.11; 2 hints. Recomputed in c2_review.py. |
-| P28 | `2008-pumac-division-b-combinatorics-4` | Review | Mixed | 4068434225296 | Item 28; uses C2.4, C2.11; 2 hints. Recomputed in c2_review.py. |
+| P28 | `2008-pumac-division-b-combinatorics-4` | Review | Mixed | (2008*2009/2)^2 | Item 28; uses C2.4, C2.11; 2 hints. Equals 4068434225296 (the answer the book prints); recomputed in c2_review.py. |
 | P29 | `2026-hmmt-november-general-10` | Review | Mixed | 4950/197 | Item 29; uses C2.11, C2.10; 2 hints. Recomputed in c2_review.py. |
 
 ## 3. Choices and exclusions
