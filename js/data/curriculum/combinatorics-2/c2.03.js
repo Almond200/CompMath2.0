@@ -313,7 +313,7 @@ Short reference versions: [[bijection-method]], [[gap-method]], [[double-countin
     },
     "c-msets": {
       kind: "checkpoint",
-      q: String.raw`A student maps each triple $(a,b,c)$ with $1\le a\le b\le c\le5$ to the set $\{a,\ b+1,\ c+2\}$. Of which set of sets is this map a bijection onto?`,
+      q: String.raw`A student maps each triple $(a,b,c)$ with $1\le a\le b\le c\le5$ to the set $\{a,\ b+1,\ c+2\}$. Onto which collection of sets is this map a bijection?`,
       choices: [String.raw`The $3$-element subsets of $\{1,\dots,5\}$`, String.raw`The $3$-element subsets of $\{1,\dots,7\}$`, String.raw`The $3$-element subsets of $\{1,\dots,8\}$`, String.raw`The triples $(a,b,c)$ with $a<b<c$ from $\{1,\dots,5\}$`],
       answer: "B",
       solution: String.raw`From $a\le b\le c$ we get $a<b+1<c+2$, so the image has three different elements, the largest at most $5+2=7$. Every $3$-element subset $\{p<q<r\}$ of $\{1,\dots,7\}$ comes back from $(p,\,q-1,\,r-2)$, which satisfies $1\le p\le q-1\le r-2\le5$. The two maps undo each other, so the triples are counted by $\binom73=35$.`
@@ -363,7 +363,7 @@ Map each list to the word of $9$ letters that records, for $a_2,\dots,a_{10}$, w
     "p-aime01": {
       kind: "practice", slug: "2001-aime-i-6",
       answer: "79", prompt: "Enter the integer answer.",
-      solution: String.raw`Each roll is at least as large as the one before exactly when the rolls are nondecreasing, and a nondecreasing list of four rolls is the same as a multiset of four values from $\{1,\dots,6\}$. There are $\binom{6+4-1}4=\binom94=126$ of them, by the shift that adds $0,1,2,3$. The probability is $\frac{126}{1296}=\frac7{72}$, and $m+n=79$.`
+      solution: String.raw`The condition says that the four rolls are nondecreasing, and a nondecreasing list of four rolls is the same as a multiset of four values from $\{1,\dots,6\}$. There are $\binom{6+4-1}4=\binom94=126$ of them, by the shift that adds $0,1,2,3$. The probability is $\frac{126}{1296}=\frac7{72}$, and $m+n=79$.`
     },
     "p-aime11": {
       kind: "practice", slug: "2011-aime-ii-6",
@@ -384,7 +384,7 @@ The quadruples with $a+d=b+c$ have $b-a=d-c=s$. For given $s$, the pair $(a,c)$ 
       title: "Pairs of a student and a problem solved",
       solution: String.raw`Let there be $p$ problems, and let the tenth student solve $x$ of them. Count the pairs (student, problem the student solved). By problems there are $7p$. By students there are $9\cdot4+x$. So $7p=36+x$.
 
-The tenth student solved at most all the problems, so $0\le x\le p$, and $36\le7p\le36+p$. That gives $\frac{36}7\le p\le6$, so $p=6$ and $x=7\cdot6-36=6$. The tenth student solved every problem.`
+Since $0\le x\le p$, we have $36\le7p\le36+p$. That gives $\frac{36}7\le p\le6$, so $p=6$ and $x=7\cdot6-36=6$. The tenth student solved every problem.`
     },
     "ex-hmmt03": {
       kind: "example", slug: "2003-hmmt-february-combinatorics-4",
@@ -617,7 +617,7 @@ We may use only powers of different primes. A length $L=ab$ with $a,b>1$ coprime
 
 The choice $8,9,5,7$ has sum $29$ and product $2520$. Any other choice does worse:
 - Without a prime of at least $11$, the primes are among $2,3,5,7$. With $5$ and $7$ both used, $2^a+3^b\le17$, and $8\cdot9$ is the largest product. Leaving out $5$ or $7$ loses a factor of at least $5$, and the space it frees cannot make up for it (for instance $16\cdot9\cdot7=1008$ uses $32$).
-- With a prime $p\ge11$, the other prime powers add up to at most $29-p\le18$. The largest product with sum at most $18$ is $4\cdot5\cdot9=180$, so the order is at most $11\cdot180=1980$. For $p\ge13$ it is smaller still: $13\cdot140$, $17\cdot60$ and so on.
+- With a prime $p\ge11$, the other prime powers add up to at most $29-p\le18$. The largest product with sum at most $18$ is $2\cdot3\cdot5\cdot7=210$, so the order is at most $11\cdot210=2310$. For $p\ge13$ it is smaller still: $13\cdot140$, $17\cdot60$ and so on.
 
 So the maximum is $2520$, from cycles of lengths $5$, $7$, $8$ and $9$.`
     },

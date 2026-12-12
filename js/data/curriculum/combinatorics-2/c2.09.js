@@ -61,7 +61,7 @@ The tree of {{ref:fig:tree}} shows why. The test never misses an ill person, but
 
 Total probability can also be read backwards. When one of the conditional probabilities is unknown and the overall probability is given, {{ref:thm-total}} is an equation for it; {{ref:p-aime16}} is solved this way.
 
-#### Practice Problems
+### Practice
 
 {{item:p-bmt19}}
 
@@ -120,7 +120,7 @@ Conditioning on a count works as in C2.9.1, with the counts of {{ref:thm-hyper}}
 
 {{item:ex-aime24}}
 
-#### Practice Problems
+### Practice
 
 {{item:p-ahsme74}}
 
@@ -175,13 +175,13 @@ So the trials outside $A$ can be ignored: what decides the question is a single 
 
 {{item:ex-hmmt18}}
 
-#### Practice Problems
+### Practice
 
 {{item:p-ahsme96}}
 
-{{item:p-aime23}}
+{{item:p-socks}}
 
-{{item:p-socks}}`
+{{item:p-aime23}}`
     },
     "C2.9.4": {
       body: String.raw`A number chosen at random from an interval, or a point chosen at random in a region, is a continuous choice: each single value has probability $0$, and probability is length, area or volume instead of a count.
@@ -208,17 +208,17 @@ The theorem-like part of this section is a warning. "At random" means nothing un
 
 {{item:ex-hmmt15}}
 
-#### Practice Problems
+### Practice
 
 {{item:p-amc17a}}
+
+{{item:p-amc26b}}
 
 {{item:p-aime10}}
 
 {{item:p-aime20}}
 
-{{item:p-amc03}}
-
-{{item:p-amc26b}}`
+{{item:p-amc03}}`
     },
     "C2.9.5": {
       body: String.raw`In C2.9.1 the evidence was one outcome. Often it is several: a die is chosen and rolled twice, a box is chosen and two balls are drawn. The hidden source (the die, the box) is a partition $H_1,\dots,H_k$ with prior probabilities, and the evidence $O$ is the whole record of what was seen.
@@ -251,15 +251,15 @@ Three remarks prevent most errors.
 
 As a final check on any such computation, the posterior probabilities of the hypotheses must add up to $1$.
 
-#### Practice Problems
-
-{{item:p-chmmc10}}
-
-{{item:p-hmmt19}}
+### Practice
 
 {{item:p-lehigh20}}
 
-{{item:p-cmimc16}}`
+{{item:p-chmmc10}}
+
+{{item:p-cmimc16}}
+
+{{item:p-hmmt19}}`
     },
     "C2.9.6": {
       body: String.raw`In C2.9.2 the number of trials was fixed and the number of successes random. Now turn it around: repeat Bernoulli trials until a success, or until the $r$th success, and ask how many trials it takes.
@@ -296,17 +296,17 @@ A __series__ in which the first team to win $n$ games wins is the race of two ne
 
 When two players take turns until someone succeeds, {{ref:lem-first}} applied to whole rounds decides it in one line: ignore the rounds in which nobody succeeds. The expected number of trials, $\frac1p$ for the first success, is a question about expectation and belongs to C2.10.
 
-#### Practice Problems
-
-{{item:p-amc16b}}
+### Practice
 
 {{item:p-amc17b}}
 
-{{item:p-hmmt07}}
-
 {{item:p-bmt23}}
 
+{{item:p-hmmt07}}
+
 {{item:p-amc24}}
+
+{{item:p-amc16b}}
 
 {{item:p-series}}`
     }

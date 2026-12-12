@@ -73,7 +73,7 @@ Every graph with at least two vertices has two vertices of the same degree.
 
 __Proof.__ With $n$ vertices, every degree is one of $0,1,\dots,n-1$. A vertex of degree $n-1$ is adjacent to all the others, so if one exists, no vertex has degree $0$. Either way the $n$ degrees take at most $n-1$ values, and by the pigeonhole principle (C2.4.1) two are equal. $\square$
 
-#### Practice Problems
+### Practice
 
 {{item:p-bmt19}}
 
@@ -142,11 +142,11 @@ A __Hamilton path__ is a path that visits every vertex of the graph. A __Hamilto
 
 Euler's question is about the edges, and its answer is a test that takes a moment to check. Hamilton's question is about the vertices, and no such test is known. Section C2.11.7 gives the obstructions that contests use. Until then, a Hamilton path is shown to exist by exhibiting one.
 
-#### Practice Problems
+### Practice
 
-{{item:p-hmmt22}}
+{{item:p-ahsme57}}
 
-{{item:p-ahsme57}}`
+{{item:p-hmmt22}}`
     },
     "C2.11.3": {
       body: String.raw`How few edges can a connected graph have, and what does it look like when it has that few?
@@ -209,7 +209,7 @@ So a network that must stay connected can lose exactly $m-n+1$ of its links and 
 
 Choosing a vertex $r$ of a tree as its __root__ orders the tree. Every other vertex $v$ has a unique path to $r$ ({{ref:cor-treechar}}), and its next vertex on that path is the __parent__ of $v$; the vertices whose parent is $v$ are its __children__. A family tree, the bracket of a knockout tournament and a formation in which everyone follows one leader are rooted trees. Removing the root leaves one smaller rooted tree for each child, so rooted trees are counted by the recursions of C2.5, as the Catalan and Motzkin numbers were in C2.7.
 
-#### Practice Problems
+### Practice
 
 {{item:p-leaves}}
 
@@ -284,11 +284,11 @@ This is the chessboard argument of C2.4.4: a board with two opposite corners rem
 
 {{item:ex-hmmt03}}
 
-#### Practice Problems
+### Practice
 
-{{item:p-amc11}}
+{{item:p-hmmt20}}
 
-{{item:p-hmmt20}}`
+{{item:p-amc11}}`
     },
     "C2.11.5": {
       body: String.raw`:::definition def-plane | Plane drawing, planar graph and face | plane drawing; planar graph; face; outer face; length of a face
@@ -352,13 +352,13 @@ Three houses cannot each be joined to three utilities by nine lines that do not 
 
 {{item:c-maxe}}
 
-#### Practice Problems
+### Practice
+
+{{item:p-hmmtnov17}}
 
 {{item:p-aime04}}
 
 {{item:p-aime88}}
-
-{{item:p-hmmtnov17}}
 
 {{item:p-deg5}}`
     },
@@ -411,7 +411,7 @@ A closed walk of length $k$ in $K_n$ is the same as a colouring of a ring of $k$
 
 {{item:ex-hmmt06}}
 
-#### Practice Problems
+### Practice
 
 {{item:p-k4closed}}
 
@@ -468,7 +468,7 @@ __Proof.__ Deleting $k$ vertices from a Hamilton cycle leaves at most $k$ arcs, 
 
 Neither lemma is a test: a graph can pass both and still have no Hamilton path. They are obstructions, and when they do not apply, the next step is to search for a path.
 
-#### Practice Problems
+### Practice
 
 {{item:p-strokes}}
 
@@ -534,21 +534,21 @@ In a knockout tournament every game eliminates exactly one player, and every pla
 
 {{item:ex-hmmt21}}
 
-#### Practice Problems
+### Practice
 
-{{item:p-amc12b}}
-
-{{item:p-amc23}}
-
-{{item:p-amc15}}
-
-{{item:p-cmimc17}}
+{{item:p-amc03}}
 
 {{item:p-pumac16}}
 
 {{item:p-ahsme88}}
 
-{{item:p-amc03}}`
+{{item:p-amc12b}}
+
+{{item:p-amc15}}
+
+{{item:p-amc23}}
+
+{{item:p-cmimc17}}`
     }
   },
   close: {
@@ -1196,6 +1196,6 @@ __Count.__ The group sizes, in order, are odd and add up to $6$: all six $1$s gi
   },
   challenge: {
     title: "Challenge Problems",
-    items: ["ch-cmimc19", "ch-cmimc20", "ch-bmt21", "ch-hmmt25", "ch-aime17", "ch-hmmt14"]
+    items: ["ch-hmmt25", "ch-bmt21", "ch-cmimc19", "ch-cmimc20", "ch-aime17", "ch-hmmt14"]
   }
 };

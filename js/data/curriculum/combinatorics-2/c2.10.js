@@ -8,7 +8,7 @@ window.MATH_CURRICULUM["combinatorics-2/C2.10"] = {
   opening: {
     body: String.raw`{{item:open-hats}}
 
-The long way is to find the whole distribution: the probability that exactly $k$ people get their own hat is a derangement count (C2.2.4) divided by $10!$, and the expected value is $\sum_k k\,P(\text{exactly }k)$. That works, and it gives $1$. But the answer is $1$ for every number of people, which asks for a reason. Here it is. Let $X_i$ be $1$ if person $i$ gets their own hat and $0$ otherwise. The number of matches is $X_1+\dots+X_{10}$, each $X_i$ has expected value $\frac1{10}$, and the expected value of a sum is the sum of the expected values, although the $X_i$ are far from independent. So the answer is $10\cdot\frac1{10}=1$.
+The long way is to find the whole distribution: the probability that exactly $k$ people get their own hat is a derangement count (C2.2.6) divided by $10!$, and the expected value is $\sum_k k\,P(\text{exactly }k)$. That works, and it gives $1$. But the answer is $1$ for every number of people, which asks for a reason. Here it is. Let $X_i$ be $1$ if person $i$ gets their own hat and $0$ otherwise. The number of matches is $X_1+\dots+X_{10}$, each $X_i$ has expected value $\frac1{10}$, and the expected value of a sum is the sum of the expected values, although the $X_i$ are far from independent. So the answer is $10\cdot\frac1{10}=1$.
 
 This chapter is about computing averages without computing distributions. Two tools do almost all of the work. The first is __linearity__: split the quantity into simple pieces, often one piece for each place where something can happen, and add their averages. The second is __conditioning on the first step__: when a process runs until something happens, the expected remaining time from each situation satisfies an equation, and the situations are the states of C2.6.
 
@@ -90,7 +90,7 @@ __Proof.__ If $X(\omega)<E[X]$ for every outcome, then $E[X]=\sum_\omega X(\omeg
 
 So to show that a coloring, an arrangement or a choice with few bad features exists, choose one at random, compute the expected number of bad features with indicators, and apply {{ref:lem-avg}}. {{ref:r-method}} is an example.
 
-#### Practice Problems
+### Practice
 
 {{item:p-hmmt09}}
 
@@ -155,15 +155,15 @@ Solving gives $E[T]=\frac1p$, in one line. There is one gap. The equation was so
 
 {{item:ex-aime15}}
 
-#### Practice Problems
+### Practice
 
 {{item:p-smt13}}
 
-{{item:p-hmmt07}}
-
 {{item:p-pumac09}}
 
-{{item:p-smt19}}`
+{{item:p-smt19}}
+
+{{item:p-hmmt07}}`
     },
     "C2.10.3": {
       body: String.raw`A frog hops between lily pads; a game is at deuce; a walker wanders on a grid. In each case the future depends on the past only through a __state__: the pad, the score difference, the square. These are the states of C2.6, now with probabilities on the transitions.
@@ -218,13 +218,13 @@ When the probabilities change from state to state there is no formula, but the e
 
 {{item:ex-smt12}}
 
-#### Practice Problems
+### Practice
 
-{{item:p-aime19}}
+{{item:p-ahsme81}}
 
 {{item:p-amc25}}
 
-{{item:p-ahsme81}}
+{{item:p-aime19}}
 
 {{item:p-amc17}}
 
@@ -293,7 +293,7 @@ The number of fixed points has mean $1$ and variance $1$ for every $n\ge2$: the 
 
 {{item:ex-hmmt17}}
 
-#### Practice Problems
+### Practice
 
 {{item:p-models}}
 
@@ -332,7 +332,7 @@ Two patterns can also race. The same states answer which comes first, now as an 
 
 {{item:ex-hmmt04}}
 
-#### Practice Problems
+### Practice
 
 {{item:p-hth}}
 
@@ -380,19 +380,19 @@ __Choosing to maximize an average.__ In a game with choices, the best expected s
 
 {{item:ex-aime23}}
 
-#### Practice Problems
-
-{{item:p-hmmt02b}}
-
-{{item:p-hmmt15}}
+### Practice
 
 {{item:p-mmaths15}}
 
-{{item:p-pumac12}}
-
 {{item:p-smt24}}
 
-{{item:p-hmmt19}}`
+{{item:p-pumac12}}
+
+{{item:p-hmmt15}}
+
+{{item:p-hmmt19}}
+
+{{item:p-hmmt02b}}`
     }
   },
   close: {
@@ -447,7 +447,7 @@ Short reference versions: [[expected-value]], [[indicator-variables]], [[expecte
 __One place.__ The two people in positions $i$ and $i+1$ are a uniformly random pair of the $20$, in random order. So
 $$\begin{aligned}P(\text{one boy, one girl})&=\frac{7\cdot13\cdot2}{20\cdot19}\\&=\frac{91}{190}.\end{aligned}$$
 
-__Add.__ By {{ref:thm-ind}}, $E[S]=19\cdot\frac{91}{190}=\frac{91}{10}=9.1$, closest to $9$: (A). The adjacent pairs overlap and are far from independent, and none of that entered the computation.`
+By {{ref:thm-ind}}, $E[S]=19\cdot\frac{91}{190}=\frac{91}{10}=9.1$, closest to $9$: (A). The adjacent pairs overlap and are far from independent, and none of that entered the computation.`
     },
     "ex-amc21": {
       kind: "example", slug: "2021-fall-amc-12b-23",
@@ -457,7 +457,7 @@ __Add.__ By {{ref:thm-ind}}, $E[S]=19\cdot\frac{91}{190}=\frac{91}{10}=9.1$, clo
 __One place.__ The subset contains both $k$ and $k+1$ when the other $3$ elements are any $3$ of the remaining $28$:
 $$\begin{aligned}P&=\frac{\binom{28}{3}}{\binom{30}{5}}\\&=\frac{5\cdot4}{30\cdot29}\\&=\frac{2}{87}.\end{aligned}$$
 
-__Add.__ The expected number is $29\cdot\frac2{87}=\frac23$: (A).`
+The expected number is $29\cdot\frac2{87}=\frac23$: (A).`
     },
     "ex-lehigh26": {
       kind: "example", slug: "2026-lehigh-math-contest-17",
@@ -535,7 +535,7 @@ The answer is (D). The rare outcome is the expensive one: after the likelier fir
 __Tails.__ $X\ge k$ means that the subset lies inside $\{k,\dots,2015\}$, a set of $2016-k$ numbers, so
 $$\begin{gathered}P(X\ge k)=\frac{\binom{2016-k}{1000}}{\binom{2015}{1000}},\\1\le k\le1016.\end{gathered}$$
 
-__Sum.__ By {{ref:thm-tail}} and the hockey-stick identity (C2.3),
+By {{ref:thm-tail}} and the hockey-stick identity (C2.3),
 $$\begin{aligned}E[X]&=\frac{\sum_{k=1}^{1016}\binom{2016-k}{1000}}{\binom{2015}{1000}}\\&=\frac{\binom{2016}{1001}}{\binom{2015}{1000}}\\&=\frac{2016}{1001}\\&=\frac{288}{143}.\end{aligned}$$
 So $p+q=431$. The tail sum replaced a weighted sum $\sum_kk\,P(X=k)$ by a plain sum of binomial coefficients.`
     },
@@ -787,7 +787,7 @@ __The sixteen strings.__ Exchanging $0$ and $1$ does not change the waiting time
 
 For example, for $0010$ the wrong bit in state $2$ gives $001$, whose longest final block beginning $0010$ is $00$, so $f(2)=2$ and $D_2=2$; in state $3$ it gives $0011$, and $f(3)=0$, so $D_3=2+D_0+D_1+D_2=10$.
 
-__Average.__ The eight values sum to $30+3\cdot16+3\cdot18+20=152$, so the average over all sixteen strings is $\frac{2\cdot152}{16}=19$.`
+The eight values sum to $30+3\cdot16+3\cdot18+20=152$, so the average over all sixteen strings is $\frac{2\cdot152}{16}=19$.`
     },
     "c-condexp": {
       kind: "checkpoint",
@@ -802,7 +802,7 @@ __Average.__ The eight values sum to $30+3\cdot16+3\cdot18+20=152$, so the avera
 
 __Total of the sums.__ Over all of $\{1,\dots,5\}^3$, each die takes each value $25$ times, so the sums total $3\cdot25\cdot15=1125$. Over $\{1,\dots,4\}^3$ they total $3\cdot16\cdot10=480$. The difference is $645$.
 
-__Average.__ $E[\text{sum}\mid\max=5]=\frac{645}{61}$, and $a+b=706$. Subtracting the outcomes with maximum at most $4$ from those with maximum at most $5$ is the same move as for probabilities of a maximum.`
+$E[\text{sum}\mid\max=5]=\frac{645}{61}$, and $a+b=706$. Subtracting the outcomes with maximum at most $4$ from those with maximum at most $5$ is the same move as for probabilities of a maximum.`
     },
     "c-coupon": {
       kind: "checkpoint",
@@ -815,7 +815,7 @@ __Average.__ $E[\text{sum}\mid\max=5]=\frac{645}{61}$, and $a+b=706$. Subtractin
       title: "All seven weekdays",
       solution: String.raw`__Stages.__ The first person names a new day. When $j-1$ days have been named, each further person names a new one with probability $\frac{8-j}7$, so that stage lasts $\frac7{8-j}$ people on average ({{ref:thm-geomexp}}).
 
-__Add.__ By {{ref:thm-coupon}},
+By {{ref:thm-coupon}},
 $$\begin{aligned}7\Bigl(1+\frac12+\dots+\frac17\Bigr)&=7\cdot\frac{363}{140}\\&=\frac{363}{20}\\&=18.15.\end{aligned}$$
 The last new day alone takes $7$ people on average.`
     },
@@ -896,7 +896,7 @@ Then $p_k-\frac12=-\frac13\bigl(p_{k-1}-\frac12\bigr)$, so $p_6-\frac12=\bigl(-\
       answer: "25/9", prompt: "Enter the expected distance.",
       solution: String.raw`__The last person is uniform.__ Fix a person $x\ne$ Moor, with neighbours $x^-$ and $x^+$. The bottle reaches one of the neighbours before $x$, since it must pass through one to reach $x$; say $x^-$ comes first. At that moment $x$ is last exactly when the bottle then reaches $x^+$ before $x$. Going round the table away from $x$, $x^+$ is $8$ passes from $x^-$, while $x$ is $1$ pass away, so by {{ref:thm-ruin}} this has probability $\frac19$. The same holds if $x^+$ comes first. So each of the $9$ others is last with probability $\frac19$.
 
-__Average.__ The distances of the $9$ others from Moor are $1,2,3,4,5,4,3,2,1$, so the expected distance is $\frac{25}9$.`
+The distances of the $9$ others from Moor are $1,2,3,4,5,4,3,2,1$, so the expected distance is $\frac{25}9$.`
     },
     "r-hmmt18": {
       kind: "practice", slug: "2018-hmmt-february-combinatorics-5",
@@ -944,7 +944,7 @@ So $100m+n=754$.`
 
 __Differences.__ Let $e_y$ be the expected number of jumps from height $y$, $e_{24}=0$, and $d_y=e_y-e_{y+1}$. At $0$, $e_0=1+\frac13e_1+\frac23e_0$ gives $d_0=3$. For $y\ge1$, $e_y=1+\frac14e_{y+1}+\frac14e_{y-1}+\frac12e_y$ gives $2e_y=4+e_{y+1}+e_{y-1}$, that is, $d_y=d_{y-1}+4$. So $d_y=4y+3$.
 
-__Sum.__ $e_{21}=d_{21}+d_{22}+d_{23}=87+91+95=273$.`
+So $e_{21}=d_{21}+d_{22}+d_{23}=87+91+95=273$.`
     },
     "ch-aime21": {
       kind: "practice", slug: "2021-aime-i-12",
@@ -981,7 +981,7 @@ __Chords and diameters.__ A chord joins two of the four quadrants, each of the $
 
 __Two chords.__ If the two chords use a common quadrant, the order of their two endpoints in it is equally likely either way, and exchanging it turns a crossing into a non-crossing, so they cross with probability $\frac12$. If they use four different quadrants, they cross for certain when both join opposite quadrants ($2$ of the $36$ ordered type pairs) and never when they join the two halves on either side of a diameter ($4$ type pairs). So the probability is $\dfrac{30\cdot\frac12+2}{36}=\dfrac{17}{36}$.
 
-__Add.__ By {{ref:thm-ind}} and {{ref:thm-linear}},
+By {{ref:thm-ind}} and {{ref:thm-linear}},
 $$\begin{aligned}4+25+25\cdot\frac43+\binom{25}2\cdot\frac{17}{36}&=29+\frac{100}3+\frac{425}3\\&=204.\end{aligned}$$`
     },
     "ch-aime16b": {
@@ -992,7 +992,7 @@ $$\begin{aligned}4+25+25\cdot\frac43+\binom{25}2\cdot\frac{17}{36}&=29+\frac{100
 $$\begin{gathered}5\cdot5!=600,\\4^3\cdot3!=384,\\3^4\cdot2=162,\\2^5=32,\\1,\end{gathered}$$
 and $0$ for $s\ge8$.
 
-__Sum.__ The score is always at least $2$, so $P(\text{score}\ge1)=P(\text{score}\ge2)=1$, and by {{ref:thm-tail}}
+The score is always at least $2$, so $P(\text{score}\ge1)=P(\text{score}\ge2)=1$, and by {{ref:thm-tail}}
 $$\begin{aligned}E&=2+\frac{600+384+162+32+1}{720}\\&=2+\frac{1179}{720}=\frac{291}{80},\end{aligned}$$
 so $p+q=371$.`
     },
@@ -1012,6 +1012,6 @@ __Total.__ $f(p)=70p^6+1120p^9+2520p^{11}-3710p^{12}$, and the sum of the absolu
   },
   challenge: {
     title: "Challenge Problems",
-    items: ["ch-aime16", "ch-aime21", "ch-aime18", "ch-aime25", "ch-aime16b", "ch-pumac22"]
+    items: ["ch-pumac22", "ch-aime21", "ch-aime16b", "ch-aime16", "ch-aime18", "ch-aime25"]
   }
 };

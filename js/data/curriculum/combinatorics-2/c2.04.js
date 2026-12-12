@@ -210,7 +210,7 @@ The ringed squares do the proving. A king guards its own square and the eight ar
 
 ### When the counting bound is not sharp
 
-The count gave $3$ games for the six players, and $3$ games turned out to be impossible. A counting bound is only a bound. When no construction reaches it, the true answer needs a second argument for the impossibility. Here the second argument was parity.
+The count gave $3$ games for the six players, and $3$ games turned out to be impossible. A counting bound is only a bound. When no construction reaches it, the true answer needs a second argument for the impossibility. Here the second argument looked closer at the first game: it counted the $9$ pairs split by that game and what one later game can cover.
 
 ### Practice
 
@@ -468,7 +468,7 @@ An increasing subsequence stays inside one group of three, and a decreasing subs
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`Three stones of $10$ pounds have total $30$, and every division leaves a group with at most one stone, so at most $10$ pounds. So the total can be $30$.
 
-Now suppose the total $W$ is more than $30$. Among all divisions into two groups, choose one whose lighter group $L$ is as heavy as possible ({{ref:thm-ext}}; there are finitely many divisions). By assumption $L\le10$, so the heavier group weighs $W-L>20$. Take any stone $s$ of the heavier group and move it. The new groups weigh $L+s$ and $W-L-s$. Both are more than $L$: $s>0$, and $W-L-s>20-10=10\ge L$. This contradicts the choice of the division. So $W\le30$, and the answer is $30$ pounds, (C).`
+Now suppose the total $W$ is more than $30$. Among all divisions into two groups, choose one whose lighter group $L$ is as heavy as possible ({{ref:thm-ext}}; there are finitely many divisions). By assumption $L\le10$, so the heavier group weighs $W-L>20$. Take any stone $s$ of the heavier group and move it. The new groups weigh $L+s$ and $W-L-s$. Both are more than $L$: $s>0$, and since $s\le10$, $W-L-s>20-10=10\ge L$. This contradicts the choice of the division. So $W\le30$, and the answer is $30$ pounds, (C).`
     },
     "c-mono": {
       kind: "checkpoint",
@@ -512,7 +512,7 @@ By {{ref:thm-mono}} the moves stop. They stop only when no member has $2$ or mor
     "p-jerry": {
       kind: "practice", slug: "2024-amc-10b-16",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Each step replaces four numbers by one, so the count drops by $3$. Follow the number of even numbers on the board: $1012$ at the start, $0$ at the end. Suppose a step erases $e$ even numbers. If $e=4$, both the sum and the product are even, so the even count falls by $3$. If $e=3$, the product is even and the sum is odd, so it falls by at most $4-1=3$. If $e\le2$, it falls by at most $2$. So every step lowers the even count by at most $3$, and removing $1012$ even numbers takes at least $\lceil1012/3\rceil=338$ steps. At most $2024-3\cdot338=1010$ numbers remain.
+      solution: String.raw`Each step replaces four numbers by one, so the count drops by $3$. Follow the number of even numbers on the board: $1012$ at the start, $0$ at the end. Suppose a step erases $e$ even numbers. If $e=4$, both the sum and the product are even, so the even count falls by $3$. If $e=3$, the product is even and the sum is odd, so it falls by $2$ or by $3$. If $e\le2$, it falls by at most $2$. So every step lowers the even count by at most $3$, and removing $1012$ even numbers takes at least $\lceil1012/3\rceil=338$ steps. At most $2024-3\cdot338=1010$ numbers remain.
 
 $1010$ is reached. Do $337$ steps that each erase three even numbers and one odd number and write their sum, which is odd. They remove $1011$ even numbers. A last step erases the remaining even number with three odd numbers and writes their sum, which is odd. The answer is $1010$, (A).`
     },
@@ -589,7 +589,7 @@ Eleven is reached: put the $27$ multiples of $3$ in a block of $5$ rows and $6$ 
       kind: "practice", slug: "2017-duke-math-meet-individual-5",
       hints: [String.raw`Group the coloured squares that share a row or a column. How many rows and columns can a group of $j$ coloured squares meet?`],
       answer: "8", prompt: "Enter the integer answer.",
-      solution: String.raw`Join two coloured squares when they share a row or a column, and split the coloured squares into connected groups. A group of $j$ squares meets at most $j+1$ rows and columns in all: start from one square, which meets one row and one column, and add the others one at a time, each joined to a square already added, so each adds at most one new row or column. Every group has $j\ge2$ squares, so $j+1\le\frac32j$. All $12$ rows and columns must be met, so the number $s$ of coloured squares satisfies $\frac32s\ge12$, and $s\ge8$.
+      solution: String.raw`Join two coloured squares when they share a row or a column, and split the coloured squares into connected groups. A group of $j$ squares meets at most $j+1$ rows and columns in all: start from one square, which meets one row and one column, and add the others one at a time, each joined to a square already added, so each adds at most one new row or column. By the second condition every group has $j\ge2$ squares, so $j+1\le\frac32j$. All $12$ rows and columns must be met, so the number $s$ of coloured squares satisfies $\frac32s\ge12$, and $s\ge8$.
 
 Eight are enough. Colour the squares $(1,1),(2,1)$, then $(3,2),(4,2)$, then $(5,3),(5,4)$, then $(6,5),(6,6)$, written as (row, column). Each square shares a row or a column with its partner, and every row and every column is met. The answer is $8$.`
     },
@@ -757,7 +757,7 @@ Thirty-eight is possible. Put bishops on all $28$ squares of the border. A diago
       answer: "905", prompt: "Enter the integer answer.",
       solution: String.raw`First, a block of $11$ consecutive integers contains at most $5$ members of $S$. Shift the block to $\{0,1,\dots,10\}$ and arrange it in the cycle $0,4,8,1,5,9,2,6,10,3,7$, each number $4$ more than the one before modulo $11$. Neighbours in this cycle differ by $4$ or by $7$, so $S$ contains no two neighbours, and a cycle of $11$ allows at most $5$ such members.
 
-Since $1989=11\cdot180+9$, the numbers $1,\dots,1980$ form $180$ blocks, holding at most $900$ members. The last $9$ numbers $1981,\dots,1989$ hold at most $5$: the members $1,4,6,7,9$ of the first block show the pattern, and $9$ numbers can hold no more than the $5$ that fit in the block of $11$ containing them. So $|S|\le905$.
+Since $1989=11\cdot180+9$, the numbers $1,\dots,1980$ form $180$ blocks, holding at most $900$ members. The last $9$ numbers $1981,\dots,1989$ lie in the block $1981,\dots,1991$ of $11$ consecutive integers, so they hold at most $5$. So $|S|\le905$.
 
 The set of numbers congruent to $1,4,6,7,9$ modulo $11$ reaches it. Two such remainders never differ by $4$ or $7$ modulo $11$ (the differences are $3,5,6,8,2,3,5,1,3,2$ and their negatives), and there are $5$ of them in each full block and $5$ among $1981,\dots,1989$. The answer is $905$.`
     },
@@ -767,7 +767,7 @@ The set of numbers congruent to $1,4,6,7,9$ modulo $11$ reaches it. Two such rem
       answer: "373", prompt: "Enter the integer answer.",
       solution: String.raw`Each jump changes $x+y$ by $9$ or $-15$, a multiple of $3$, and $x-y$ by $\pm5$. So every reachable point has $3\mid x+y$ and $5\mid x-y$.
 
-Every such point is reachable. Write $x+y=3u$ and $x-y=5v$. The four jumps change $(u,v)$ by $(3,1)$, $(3,-1)$, $(-5,1)$ and $(-5,-1)$. Their combinations with integer coefficients give $(1,1)=2(3,1)+(-5,-1)$ and $(0,2)=(3,1)-(3,-1)$, so they give every $(u,v)$ with $u+v$ even, and every reachable point has $u+v$ even (here $u+v=\frac{2(4x+y)}{15}$). Negative coefficients are allowed too, since five jumps of each of the first two kinds and three of each of the last two return to the start: $5(7,2)+5(2,7)+3(-5,-10)+3(-10,-5)=(0,0)$. Adding that loop enough times makes every coefficient nonnegative.
+Every such point is reachable. Write $x+y=3u$ and $x-y=5v$. The four jumps change $(u,v)$ by $(3,1)$, $(3,-1)$, $(-5,1)$ and $(-5,-1)$. Their combinations with integer coefficients give $(1,1)=2(3,1)+(-5,-1)$ and $(0,2)=(3,1)-(3,-1)$, so they give every $(u,v)$ with $u+v$ even, and every reachable point has $u+v$ even (each jump changes $u+v$ by an even number). Negative coefficients are allowed too, since five jumps of each of the first two kinds and three of each of the last two return to the start: $5(7,2)+5(2,7)+3(-5,-10)+3(-10,-5)=(0,0)$. Adding that loop enough times makes every coefficient nonnegative.
 
 Now count. For a point with $x+y=3u$ and $x-y=5v$, $|x|+|y|=\max(3|u|,5|v|)$, so the conditions are $|u|\le33$, $|v|\le20$ and $u\equiv v\pmod2$. There are $34$ odd and $33$ even values of $u$, and $20$ odd and $21$ even values of $v$. So $M=34\cdot20+33\cdot21=1373$, and the remainder is $373$.`
     },
