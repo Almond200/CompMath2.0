@@ -74,6 +74,11 @@ V["p-aime95"] = sp.Poly(quart, x).coeff_monomial(x ** 2); assert V["p-aime95"] =
 
 # A2.20.2
 V["c-polar"] = 2 * pi / 3; assert sp.arg(-1 + S(3) * I) == 2 * pi / 3 and sp.Abs(-1 + S(3) * I) == 2
+# Discovery Checkpoint before the product theorem (teaching read, 2026-12-12)
+_u, _v = 1 + S(3) * I, S(3) + I
+assert sp.Abs(_u) == 2 and sp.Abs(_v) == 2 and sp.arg(_u) == pi / 3 and sp.arg(_v) == pi / 6
+assert sp.expand(_u * _v) == 4 * I and sp.arg(4 * I) == pi / 2
+V["c-mult"] = 90
 pts = [1 + 2 * I, -2 + I, -1 - 2 * I]
 fourth = pts[0] + pts[2] - pts[1]                       # the vertex opposite -2 + i
 assert all(sp.Abs(sp.expand(p - q)) in (S(10), S(20)) for p, q in itertools.combinations(pts + [fourth], 2))

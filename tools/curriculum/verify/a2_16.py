@@ -116,6 +116,11 @@ assert sums == {1.5, -0.375}; V["p-lehigh25"] = "3/2,-3/8"
 V["pp-cyc"] = sp.nsimplify(sum(sp.cos(n * pi / 3) for n in range(1, 2027))); assert V["pp-cyc"] == R(-3, 2)
 
 # ---- A2.16.4 ----
+# Teaching read, 2026-12-12: the chord between 100 and 40 degrees, and the discovery computation before the lemma
+P_, Q_ = (mp.cos(D(100)), mp.sin(D(100))), (mp.cos(D(40)), mp.sin(D(40)))
+pq2 = (P_[0] - Q_[0]) ** 2 + (P_[1] - Q_[1]) ** 2; assert near(pq2, 1)
+assert near(pq2, 2 - 2 * (P_[0] * Q_[0] + P_[1] * Q_[1])) and near(P_[0] * Q_[0] + P_[1] * Q_[1], mp.cos(D(60)))
+V["c-chord"] = 1
 V["c-sin"] = sp.nsimplify(sp.sin(165 * pi / 180)); assert sp.simplify(V["c-sin"] - (S(6) - S(2)) / 4) == 0
 assert key("1983-ahsme-11") == "B"
 for x, y in ((mp.mpf("0.3"), mp.mpf("1.7")), (mp.mpf("2.2"), mp.mpf("-0.9"))):
@@ -176,6 +181,21 @@ assert len(sols) == 2 and near(sols[0], 15, 1e-15) and near(sols[1], 105, 1e-15)
 _, m_ = argmax(lambda x: mp.sin(x + D(20)) + mp.sin(x + D(80)), 0, 2 * mp.pi); assert near(m_, mp.sqrt(3)); V["pp-shift"] = S(3)
 _, m_ = argmax(lambda x: (mp.sin(x) + mp.sqrt(3) * mp.cos(x)) * (mp.sqrt(3) * mp.sin(x) - mp.cos(x)), 0, 2 * mp.pi); assert near(m_, 2); V["pp-max"] = 2
 assert near(1 / mp.sin(D(10)) - mp.sqrt(3) / mp.cos(D(10)), 4); V["pp-10"] = 4
+
+# Teaching read, 2026-12-12: sin x + sqrt3 cos x on [0, 90] degrees (and on [60, 90]); the one-angle contrast checkpoint
+f_ = lambda x: mp.sin(D(x)) + mp.sqrt(3) * mp.cos(D(x))
+assert all(near(f_(x), 2 * mp.sin(D(x + 60))) for x in (0, 17, 45, 90, 210))
+xm, m_ = argmax(f_, 0, 90); assert near(m_, 2) and near(xm, 30, 1e-10)
+xn, n_ = argmax(lambda x: -f_(x), 0, 90); assert near(-n_, 1) and near(xn, 90, 1e-10)
+assert near(f_(0), mp.sqrt(3)) and near(f_(90), 1) and near(f_(210), -2)
+_, m2 = argmax(f_, 60, 90); assert near(m2, mp.sqrt(3))
+cands = {"A": argmax(lambda t: mp.sin(t) + 1, 0, 2 * mp.pi)[1],   # sin x + cos y: y = 0 gives cos y = 1
+         "B": argmax(lambda t: mp.sin(t) + mp.cos(t + D(90)), 0, 2 * mp.pi)[1],
+         "C": argmax(lambda t: mp.sin(t + D(30)) + mp.cos(t - D(60)), 0, 2 * mp.pi)[1],
+         "D": argmax(lambda t: mp.sin(t) - mp.cos(t), 0, 2 * mp.pi)[1]}
+assert near(cands["A"], 2) and near(cands["B"], 0) and near(cands["C"], 2) and near(cands["D"], mp.sqrt(2))
+assert [L for L, v in cands.items() if near(v, mp.sqrt(2))] == ["D"] and near(mp.sin(D(135)) - mp.cos(D(135)), mp.sqrt(2))
+V["c-one"] = "D"
 
 # ---- A2.16.8 ----
 def solve2(eqs, guess): return mp.findroot(eqs, guess)

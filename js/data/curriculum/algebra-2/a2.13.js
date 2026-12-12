@@ -68,6 +68,14 @@ The common slip is the factor $k$ in front of $e_k$: $p_2=e_1^2-2e_2$, not $e_1^
 
 {{item:ex-chmmc17}}
 
+### Other symmetric expressions
+
+Power sums have a recurrence; other symmetric expressions are rewritten by hand, and three moves do most of the work. A sum that leaves out one root is $e_1$ minus that root, so a product of such sums is a value of $P$. A sum of reciprocals goes over the common denominator $e_n$. And a product such as $e_1e_2$, expanded, contains the expression we want plus terms we already know; counting terms keeps the bookkeeping honest.
+
+{{item:ex-open}}
+
+{{item:c-sym}}
+
 ### Practice
 
 {{item:p-lehigh04}}
@@ -366,6 +374,26 @@ Equivalently $a^4+b^4=\left(a^2+b^2\right)^2-2(ab)^2=225-578=-353$. A sum of fou
 
 __The sum of cubes.__ By {{ref:thm-newton}}, $p_3=e_1^3-3e_1e_2+3e_3$. The same formula for $\alpha,\beta,\gamma$ gives $\alpha^3+\beta^3+\gamma^3$, with $3\alpha\beta\gamma$ in place of $3\left(\alpha\beta\gamma+\frac13\right)$. So
 $$\begin{aligned}r^3+s^3+t^3&=\left(\alpha^3+\beta^3+\gamma^3\right)+3\cdot\tfrac13\\&=13+53+103+1=170.\end{aligned}$$`
+    },
+    "ex-open": {
+      kind: "example",
+      title: "The numbers the opening promised",
+      problem: String.raw`The roots of $x^3-3x+1$ are $a$, $b$, $c$. Find $a^2+b^2+c^2$, $\dfrac1{a^2}+\dfrac1{b^2}+\dfrac1{c^2}$ and $(a+b)(b+c)(c+a)$.`,
+      solution: String.raw`The cubic is $x^3+0x^2-3x+1$, so by {{ref:thm-vieta}} $e_1=0$, $e_2=-3$ and $e_3=(-1)^3\cdot1=-1$.
+
+__The squares.__ By {{ref:thm-newton}}, $a^2+b^2+c^2=e_1^2-2e_2=0+6=6$.
+
+__The reciprocals.__ Over the common denominator,
+$$\begin{gathered}\frac1a+\frac1b+\frac1c=\frac{ab+bc+ca}{abc}=\frac{e_2}{e_3}=3,\\ \frac1{ab}+\frac1{bc}+\frac1{ca}=\frac{a+b+c}{abc}=\frac{e_1}{e_3}=0.\end{gathered}$$
+So $\frac1a$, $\frac1b$, $\frac1c$ are three numbers whose sum is $3$ and whose products two at a time add up to $0$, and the sum of their squares is $3^2-2\cdot0=9$. Those are the two values the opening claimed, found without a single root.
+
+__The product.__ Each factor leaves out one root: $a+b=e_1-c=-c$, and so on. So $(a+b)(b+c)(c+a)=(-c)(-a)(-b)=-abc=1$. In general $(e_1-a)(e_1-b)(e_1-c)=P(e_1)$ for the monic $P$, and here $P(0)=1$. Expanding gives a check: $(a+b)(b+c)(c+a)=e_1e_2-e_3=0-(-1)=1$.`
+    },
+    "c-sym": {
+      kind: "checkpoint",
+      q: String.raw`The roots of $x^3-2x^2+3x-5$ are $a$, $b$, $c$. Find $a^2b+a^2c+b^2a+b^2c+c^2a+c^2b$.`,
+      answer: "-9",
+      solution: String.raw`Here $e_1=2$, $e_2=3$, $e_3=5$. The product $e_1e_2=(a+b+c)(ab+bc+ca)$ has $3\cdot3=9$ terms: the six wanted, and $abc$ three times. So the sum is $e_1e_2-3e_3=6-15=-9$.`
     },
     "p-lehigh04": {
       kind: "practice", slug: "2004-lehigh-math-contest-20",
