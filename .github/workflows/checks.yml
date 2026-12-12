@@ -30,7 +30,7 @@ jobs:
           done
   arena-browser:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -49,3 +49,13 @@ jobs:
           trap 'kill "$!"' EXIT
           curl --retry 10 --retry-connrefused --retry-delay 1 --fail --silent http://127.0.0.1:8765/ >/dev/null
           NODE_PATH="$RUNNER_TEMP/arena-browser/node_modules" node tools/check-arena-storage.cjs
+      # Phone-width and desktop rendering of the Algebra II chapters changed by the teaching read (owner, 2026-12-12).
+      - name: Check the preview pages of the Algebra II teaching-read chapters
+        env:
+          CHAPTERS: A2.3,A2.9,A2.10,A2.11,A2.13,A2.16,A2.20
+          COMPMATH_URL: http://127.0.0.1:8765
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/preview-http.log 2>&1 &
+          trap 'kill "$!"' EXIT
+          curl --retry 10 --retry-connrefused --retry-delay 1 --fail --silent http://127.0.0.1:8765/ >/dev/null
+          NODE_PATH="$RUNNER_TEMP/arena-browser/node_modules" node tools/curriculum/check-preview.cjs
