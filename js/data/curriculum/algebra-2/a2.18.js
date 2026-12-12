@@ -25,7 +25,7 @@ A2.16 and A2.17 asked for values, identities and extremes over all angles. This 
   },
   sections: {
     "A2.18.1": {
-      body: String.raw`Let the point $P$ move around the unit circle, starting at $(1,0)$, and let $x$ be the angle it has turned through, in radians. Then $\sin x$ is the height of $P$ and $\cos x$ its first coordinate (A2.16.2). As $x$ runs from $0$ to $\frac\pi2$ the height rises from $0$ to $1$; it falls back to $0$ at $\pi$, to $-1$ at $\frac{3\pi}2$, and returns to $0$ at $2\pi$, when $P$ is back where it started. Plotting the height against $x$ gives the sine graph, and the first coordinate gives the cosine graph (Figure {{ref:fig:sincos}}).
+      body: String.raw`Let the point $P$ move around the unit circle, starting at $(1,0)$, and let $x$ be the angle it has turned through, in radians. Then $\sin x$ is the height of $P$ and $\cos x$ its first coordinate (A2.16.2). As $x$ runs from $0$ to $\frac\pi2$ the height rises from $0$ to $1$; it falls back to $0$ at $\pi$, to $-1$ at $\frac{3\pi}2$, and returns to $0$ at $2\pi$, when $P$ is back where it started. Plotting the height against $x$ gives the sine graph, and the first coordinate gives the cosine graph ({{ref:fig:sincos}}).
 
 {{fig:sincos}}
 
@@ -44,7 +44,7 @@ Finally, for any real $m$ the line $y=mx$ through the origin meets the right hal
 
 {{fig:tan}}
 
-Near an excluded point $\frac\pi2+k\pi$ the cosine is close to $0$ and the sine close to $\pm1$, so $|\tan x|$ is as large as we like: the vertical lines $x=\frac\pi2+k\pi$ are __asymptotes__ of the graph (Figure {{ref:fig:tan}}).
+Near an excluded point $\frac\pi2+k\pi$ the cosine is close to $0$ and the sine close to $\pm1$, so $|\tan x|$ is as large as we like: the vertical lines $x=\frac\pi2+k\pi$ are __asymptotes__ of the graph ({{ref:fig:tan}}).
 
 One comparison is used throughout the chapter: near $0$, $\sin x$ is close to $x$, and never larger.
 
@@ -54,7 +54,7 @@ $$\sin x<x<\tan x.$$
 Hence $|\sin x|\le|x|$ for every real $x$, with equality only at $x=0$.
 :::
 
-__Proof.__ Let $O$ be the centre of the unit circle, $A=(1,0)$, $P$ the point at angle $x$, and $T$ the point where the ray $OP$ meets the tangent line at $A$ (Figure {{ref:fig:ineq}}). The triangle $OAP$ lies inside the sector $OAP$, which lies inside the triangle $OAT$. Their areas are $\frac12\cdot1\cdot\sin x$, $\frac x2$ (A2.16.1) and $\frac12\cdot1\cdot\tan x$, so $\sin x<x<\tan x$. If $|x|\ge\frac\pi2$, then $|\sin x|\le1<|x|$; and $\sin(-x)=-\sin x$ handles negative $x$. $\square$
+__Proof.__ Let $O$ be the centre of the unit circle, $A=(1,0)$, $P$ the point at angle $x$, and $T$ the point where the ray $OP$ meets the tangent line at $A$ ({{ref:fig:ineq}}). The triangle $OAP$ lies inside the sector $OAP$, which lies inside the triangle $OAT$. Their areas are $\frac12\cdot1\cdot\sin x$, $\frac x2$ (A2.16.1) and $\frac12\cdot1\cdot\tan x$, so $\sin x<x<\tan x$. If $|x|\ge\frac\pi2$, then $|\sin x|\le1<|x|$; and $\sin(-x)=-\sin x$ handles negative $x$. $\square$
 
 {{fig:ineq}}
 
@@ -88,7 +88,7 @@ __Proof.__ Put $u=\omega x+\varphi$. As $x$ runs over all reals so does $u$, and
 
 {{fig:sinus}}
 
-Figure {{ref:fig:sinus}} shows $y=3\sin\left(2x-\frac\pi3\right)+1$: the midline is $y=1$, the range $[-2,4]$, the period $\pi$, and a period starts at $x=\frac\pi6$. Read backwards, a graph gives its parameters: the amplitude is half the distance from the highest to the lowest value, the midline is halfway between them, and a maximum and the next minimum are half a period apart.
+{{ref:fig:sinus}} shows $y=3\sin\left(2x-\frac\pi3\right)+1$: the midline is $y=1$, the range $[-2,4]$, the period $\pi$, and a period starts at $x=\frac\pi6$. Read backwards, a graph gives its parameters: the amplitude is half the distance from the highest to the lowest value, the midline is halfway between them, and a maximum and the next minimum are half a period apart.
 
 Sums and products of periodic functions are periodic when the periods fit together.
 
@@ -117,7 +117,7 @@ The theorem gives a period, not always the least one: $\sin x$ and $\sin x\cos x
 {{item:p-per}}`
     },
     "A2.18.3": {
-      body: String.raw`How many real numbers satisfy $\sin x=\frac x{10}$? No algebra isolates $x$. But the solutions are the first coordinates of the points where the graph of $y=\sin x$ meets the line $y=\frac x{10}$ (Figure {{ref:fig:count}}), and those can be counted.
+      body: String.raw`How many real numbers satisfy $\sin x=\frac x{10}$? No algebra isolates $x$. But the solutions are the first coordinates of the points where the graph of $y=\sin x$ meets the line $y=\frac x{10}$ ({{ref:fig:count}}), and those can be counted.
 
 {{fig:count}}
 
@@ -222,7 +222,7 @@ __Proof.__ $-\tan\left(x-\frac\pi2\right)=-\dfrac{\sin\left(x-\frac\pi2\right)}{
 
 {{fig:recip}}
 
-Figure {{ref:fig:recip}} shows the cosecant with the sine. So the secant and cosecant never take values strictly between $-1$ and $1$: their range is in two pieces, $(-\infty,-1]$ and $[1,\infty)$. A formula that mixes these functions is defined only where every piece is defined. Its domain can be smaller than it looks after simplifying, and the period must respect that domain too.
+{{ref:fig:recip}} shows the cosecant with the sine. So the secant and cosecant never take values strictly between $-1$ and $1$: their range is in two pieces, $(-\infty,-1]$ and $[1,\infty)$. A formula that mixes these functions is defined only where every piece is defined. Its domain can be smaller than it looks after simplifying, and the period must respect that domain too.
 
 One more comparison counts the solutions of $\tan x=x+c$. On a branch of the tangent, the tangent rises faster than any line of slope $1$.
 

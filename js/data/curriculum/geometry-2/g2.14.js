@@ -524,7 +524,7 @@ The formula $\frac{|\overrightarrow{P_0Q_0}\cdot(\mathbf u\times\mathbf v)|}{|\m
       title: "A square inside a tetrahedron",
       solution: String.raw`__Where the plane cuts.__ The plane passes through the midpoints $K$, $L$, $N$ of $AB$, $AC$ and $CD$. $KL$ is parallel to $BC$ and $LN$ to $AD$ (midpoint theorem, Section G2.13.5), so the plane is parallel to both $BC$ and $AD$. By the procedure, it cuts the edges $AB$, $AC$, $CD$ and $BD$, each at its midpoint (the signed distance is the same at $B$ and $C$, and at $A$ and $D$), and it misses $BC$ and $AD$. The section is $KLNM$ with $M$ the midpoint of $BD$ ({{ref:fig:tet-section}}).
 
-__Its shape.__ By the midpoint theorem, $KL$ and $MN$ are parallel to $BC$ with length $\frac12$, and $LN$ and $KM$ are parallel to $AD$ with length $\frac12$. In a regular tetrahedron opposite edges are perpendicular (in the cube model of Example {{ref:ex-ahsme79}} they are perpendicular face diagonals of parallel faces). So $KLNM$ is a square of side $\frac12$, with area $\frac14$.
+__Its shape.__ By the midpoint theorem, $KL$ and $MN$ are parallel to $BC$ with length $\frac12$, and $LN$ and $KM$ are parallel to $AD$ with length $\frac12$. In a regular tetrahedron opposite edges are perpendicular (in the cube model of {{ref:ex-ahsme79}} they are perpendicular face diagonals of parallel faces). So $KLNM$ is a square of side $\frac12$, with area $\frac14$.
 
 {{fig:tet-section}}`
     },
@@ -570,7 +570,7 @@ The wrong answer from the straight segment, $6\sqrt5$, is among the choices: the
     "p-hmmt05": {
       kind: "practice", slug: "2005-hmmt-february-geometry-2",
       answer: "1+2sqrt(3)", prompt: "Enter the surface area.",
-      solution: String.raw`The plane halfway between $AB$ and $CD$, parallel to both, cuts the other four edges at their midpoints, and, as in Example {{ref:ex-smt13}}, the section is a square with sides half of $AB$ and $CD$: side $1$, area $1$. Take the piece containing $AB$. From faces $ABC$ and $ABD$ it keeps trapezoids, each the face minus a corner triangle of a quarter of its area: $\frac34\sqrt3$ each (a face has area $\sqrt3$). From faces $ACD$ and $BCD$ it keeps the corner triangles at $A$ and $B$: $\frac14\sqrt3$ each. The total is $1+2\cdot\frac34\sqrt3+2\cdot\frac14\sqrt3=1+2\sqrt3$. (By symmetry the other piece has the same surface area.)`
+      solution: String.raw`The plane halfway between $AB$ and $CD$, parallel to both, cuts the other four edges at their midpoints, and, as in {{ref:ex-smt13}}, the section is a square with sides half of $AB$ and $CD$: side $1$, area $1$. Take the piece containing $AB$. From faces $ABC$ and $ABD$ it keeps trapezoids, each the face minus a corner triangle of a quarter of its area: $\frac34\sqrt3$ each (a face has area $\sqrt3$). From faces $ACD$ and $BCD$ it keeps the corner triangles at $A$ and $B$: $\frac14\sqrt3$ each. The total is $1+2\cdot\frac34\sqrt3+2\cdot\frac14\sqrt3=1+2\sqrt3$. (By symmetry the other piece has the same surface area.)`
     },
     "p-aime07": {
       kind: "practice", slug: "2007-aime-i-13",
@@ -660,7 +660,7 @@ As a check, the center is $(r,r,r)$, at distance $r$ from the three coordinate p
       kind: "example",
       title: "How a map scales volume",
       problem: String.raw`A linear map sends $\mathbf e_1$, $\mathbf e_2$, $\mathbf e_3$ to $(1,1,0)$, $(0,1,1)$ and $(1,0,1)$. By what factor does it multiply volumes, and does it keep orientation?`,
-      solution: String.raw`The factor is $|\det M|$ with columns $\mathbf a=(1,1,0)$, $\mathbf b=(0,1,1)$, $\mathbf c=(1,0,1)$. $\mathbf b\times\mathbf c=(1-0,\;1-0,\;0-1)=(1,1,-1)$, and $\mathbf a\cdot(1,1,-1)=2$. So volumes double, and since the determinant is positive the map keeps orientation. The unit cube goes to the parallelepiped on the three face diagonals from one corner of a cube, a box of volume $2$, and the regular tetrahedron inside it (Example {{ref:ex-ahsme79}}) is the image of the corner tetrahedron with volume $\frac16$, so it has volume $\frac13$.`
+      solution: String.raw`The factor is $|\det M|$ with columns $\mathbf a=(1,1,0)$, $\mathbf b=(0,1,1)$, $\mathbf c=(1,0,1)$. $\mathbf b\times\mathbf c=(1-0,\;1-0,\;0-1)=(1,1,-1)$, and $\mathbf a\cdot(1,1,-1)=2$. So volumes double, and since the determinant is positive the map keeps orientation. The unit cube goes to the parallelepiped on the three face diagonals from one corner of a cube, a box of volume $2$, and the regular tetrahedron inside it ({{ref:ex-ahsme79}}) is the image of the corner tetrahedron with volume $\frac16$, so it has volume $\frac13$.`
     },
     "c-reflect": {
       kind: "checkpoint",
@@ -770,7 +770,7 @@ Check by the Pythagorean theorem: the plane is $4$ from the first center, and $\
       kind: "practice",
       problem: String.raw`Two diagonals of adjacent faces of a cube start at the same vertex. What is the angle between them, in degrees?`,
       answer: "60", prompt: "Enter the angle in degrees.",
-      solution: String.raw`With the vertex at the origin, the diagonals are $(1,1,0)$ and $(0,1,1)$, each of length $\sqrt2$, with dot product $1$. So $\cos\theta=\frac12$ and $\theta=60^\circ$. (Their endpoints and the vertex form an equilateral triangle of face diagonals, as in Example {{ref:ex-aime02}}.)`
+      solution: String.raw`With the vertex at the origin, the diagonals are $(1,1,0)$ and $(0,1,1)$, each of length $\sqrt2$, with dot product $1$. So $\cos\theta=\frac12$ and $\theta=60^\circ$. (Their endpoints and the vertex form an equilateral triangle of face diagonals, as in {{ref:ex-aime02}}.)`
     },
     "r-skew": {
       kind: "practice",
@@ -795,7 +795,7 @@ Check by the Pythagorean theorem: the plane is $4$ from the first center, and $\
         String.raw`What does a cut through the axis look like? Which tangent lengths are equal?`
       ],
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`As in Example {{ref:ex-amc04}}, a frustum with radii $R$ and $r$ around an inscribed sphere has height $h=2\sqrt{Rr}$ and sphere radius $\sqrt{Rr}$. The condition is $\frac{\pi h}3\left(R^2+Rr+r^2\right)=2\cdot\frac43\pi(Rr)^{3/2}$, which with $h=2\sqrt{Rr}$ becomes $R^2+Rr+r^2=4Rr$, that is, $R^2-3Rr+r^2=0$. So $\frac Rr=\frac{3+\sqrt5}2$, choice (E).`
+      solution: String.raw`As in {{ref:ex-amc04}}, a frustum with radii $R$ and $r$ around an inscribed sphere has height $h=2\sqrt{Rr}$ and sphere radius $\sqrt{Rr}$. The condition is $\frac{\pi h}3\left(R^2+Rr+r^2\right)=2\cdot\frac43\pi(Rr)^{3/2}$, which with $h=2\sqrt{Rr}$ becomes $R^2+Rr+r^2=4Rr$, that is, $R^2-3Rr+r^2=0$. So $\frac Rr=\frac{3+\sqrt5}2$, choice (E).`
     },
     "r-chmmc12": {
       kind: "practice", slug: "2012-chmmc-spring-individual-14",

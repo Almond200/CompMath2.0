@@ -42,7 +42,7 @@ __Proof.__ If $T(\mathbf v)=A\mathbf v$, then each entry of $A(\mathbf u+\mathbf
 $$\begin{aligned}T(x,y)&=xT(\mathbf e_1)+yT(\mathbf e_2)\\&=(ax+by,\;cx+dy),\end{aligned}$$
 which is $A\mathbf v$ for the matrix $A$ with columns $(a,c)$ and $(b,d)$. $\square$
 
-So a linear map is known as soon as we know where it sends $\mathbf e_1$ and $\mathbf e_2$. It sends $\mathbf 0$ to $\mathbf 0$, since $T(\mathbf 0)=T(0\cdot\mathbf 0)=0\cdot T(\mathbf 0)$, and it sends the grid of unit squares to a grid of equal parallelograms spanned by its two columns (Figure {{ref:fig:basis}}).
+So a linear map is known as soon as we know where it sends $\mathbf e_1$ and $\mathbf e_2$. It sends $\mathbf 0$ to $\mathbf 0$, since $T(\mathbf 0)=T(0\cdot\mathbf 0)=0\cdot T(\mathbf 0)$, and it sends the grid of unit squares to a grid of equal parallelograms spanned by its two columns ({{ref:fig:basis}}).
 
 {{fig:basis}}
 
@@ -71,7 +71,7 @@ For $2\times2$ matrices: $(AB)C=A(BC)$; $A(B+C)=AB+AC$ and $(A+B)C=AC+BC$; $AI=I
 __Proof.__ $(AB)C$ and $A(BC)$ are both the matrix of $\mathbf v\mapsto A(B(C\mathbf v))$, so they are equal by {{ref:thm-columns}}. For the first distributive law, $A\big((B+C)\mathbf v\big)=A(B\mathbf v+C\mathbf v)=AB\mathbf v+AC\mathbf v$ for every $\mathbf v$, by linearity; the second, and the rules for $I$ and $k$, are checked the same way. For the last statement one pair suffices: the shear $S=\begin{pmatrix}1&1\\0&1\end{pmatrix}$ and the quarter turn $R=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$ give
 $$SR=\begin{pmatrix}1&-1\\1&0\end{pmatrix},\qquad RS=\begin{pmatrix}0&-1\\1&1\end{pmatrix}. \qquad\square$$
 
-Figure {{ref:fig:order}} shows the two orders acting on the unit square. As with composite functions in A2.8, the order is read from right to left, and changing it usually changes the result. Some pairs do commute: every matrix commutes with $I$, with every multiple $kI$, and with its own powers.
+{{ref:fig:order}} shows the two orders acting on the unit square. As with composite functions in A2.8, the order is read from right to left, and changing it usually changes the result. Some pairs do commute: every matrix commutes with $I$, with every multiple $kI$, and with its own powers.
 
 {{fig:order}}
 
@@ -200,7 +200,7 @@ Multiplying out $R_\alpha R_\beta$ and comparing its first column with that of $
 $$\begin{aligned}\cos(\alpha+\beta)&=\cos\alpha\cos\beta-\sin\alpha\sin\beta,\\ \sin(\alpha+\beta)&=\sin\alpha\cos\beta+\cos\alpha\sin\beta:\end{aligned}$$
 A2.16's addition formulas are the product of two rotation matrices, entry by entry. Rotations about $\mathbf 0$ commute, as their angles add.
 
-Reflection in the $x$-axis is $F_0=\begin{pmatrix}1&0\\0&-1\end{pmatrix}$. To reflect in the line $\ell$ through $\mathbf 0$ at the angle $\varphi$, turn $\ell$ onto the $x$-axis, reflect, and turn back: $F_\varphi=R_\varphi F_0R_{-\varphi}$ (Figure {{ref:fig:refl}}).
+Reflection in the $x$-axis is $F_0=\begin{pmatrix}1&0\\0&-1\end{pmatrix}$. To reflect in the line $\ell$ through $\mathbf 0$ at the angle $\varphi$, turn $\ell$ onto the $x$-axis, reflect, and turn back: $F_\varphi=R_\varphi F_0R_{-\varphi}$ ({{ref:fig:refl}}).
 
 {{fig:refl}}
 
@@ -639,7 +639,7 @@ Now $-2970^\circ=-8\cdot360^\circ-90^\circ$, and $R_{-90^\circ}(2,4)=(4,-2)$. So
     "ex-walk": {
       kind: "example",
       title: "Walks in a small graph",
-      problem: String.raw`In the graph of Figure {{ref:fig:graph}}, how many walks of length $4$ start and end at vertex $1$? How many go from vertex $2$ to vertex $4$?`,
+      problem: String.raw`In the graph of {{ref:fig:graph}}, how many walks of length $4$ start and end at vertex $1$? How many go from vertex $2$ to vertex $4$?`,
       solution: String.raw`Square the adjacency matrix, then square again:
 $$\begin{aligned}A^2&=\begin{pmatrix}3&1&2&1\\1&2&1&2\\2&1&3&1\\1&2&1&2\end{pmatrix},\\ A^4&=\begin{pmatrix}15&9&14&9\\9&10&9&10\\14&9&15&9\\9&10&9&10\end{pmatrix}.\end{aligned}$$
 By {{ref:thm-walk}} there are $15$ closed walks of length $4$ at vertex $1$ and $10$ walks of length $4$ from $2$ to $4$. The diagonal of $A^2$ gives the degrees, $3,2,3,2$, as it must: a closed walk of length $2$ goes out along an edge and comes straight back. Computing $A^4$ as $(A^2)^2$ takes two products instead of three.`

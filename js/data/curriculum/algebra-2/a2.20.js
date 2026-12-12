@@ -88,7 +88,7 @@ The second sentence follows from the first by the factor theorem, one root at a 
 {{item:p-aime95}}`
     },
     "A2.20.2": {
-      body: String.raw`The number $a+bi$ is determined by the pair $(a,b)$, so we draw it as the point $(a,b)$: the __complex plane__ has the real numbers along the horizontal axis and the multiples of $i$ up the vertical one. Then $|z|=\sqrt{a^2+b^2}$ is the distance from $0$ to $z$, and $|z-w|$ is the distance between the points $z$ and $w$. Adding $w$ moves every point by the same amount, a translation. The conjugate is the reflection in the real axis (Figure {{ref:fig:plane}}).
+      body: String.raw`The number $a+bi$ is determined by the pair $(a,b)$, so we draw it as the point $(a,b)$: the __complex plane__ has the real numbers along the horizontal axis and the multiples of $i$ up the vertical one. Then $|z|=\sqrt{a^2+b^2}$ is the distance from $0$ to $z$, and $|z-w|$ is the distance between the points $z$ and $w$. Adding $w$ moves every point by the same amount, a translation. The conjugate is the reflection in the real axis ({{ref:fig:plane}}).
 
 {{fig:plane}}
 
@@ -113,7 +113,7 @@ __Proof.__ Multiply out and use the addition formulas (A2.16.4–A2.16.5):
 $$\begin{aligned}&(\cos\alpha+i\sin\alpha)(\cos\beta+i\sin\beta)\\&=(\cos\alpha\cos\beta-\sin\alpha\sin\beta)\\&\quad+i(\sin\alpha\cos\beta+\cos\alpha\sin\beta)\\&=\cos(\alpha+\beta)+i\sin(\alpha+\beta).\end{aligned}$$
 For the quotient, $\frac zw$ is the number whose product with $w$ is $z$, and the number with modulus $\frac{|z|}{|w|}$ and argument $\arg z-\arg w$ is that number. $\square$
 
-Figure {{ref:fig:mult}} shows the theorem. Multiplying by a number of modulus $1$, $\cos\theta+i\sin\theta$, turns every point about $0$ through the angle $\theta$; written out in coordinates,
+{{ref:fig:mult}} shows the theorem. Multiplying by a number of modulus $1$, $\cos\theta+i\sin\theta$, turns every point about $0$ through the angle $\theta$; written out in coordinates,
 $$\begin{aligned}&(x+iy)(\cos\theta+i\sin\theta)\\&=(x\cos\theta-y\sin\theta)+i(x\sin\theta+y\cos\theta),\end{aligned}$$
 which is A2.16.5's rotation formula. Multiplying by $i$ turns through $90^\circ$, and multiplying by $-1$ through $180^\circ$. To turn $z$ about a point $c$ instead, move $c$ to $0$, turn, and move back: $c+(z-c)(\cos\theta+i\sin\theta)$.
 
@@ -167,7 +167,7 @@ for $k=0,1,\dots,n-1$. They lie on the circle $|z|=\sqrt[n]R$, a fraction $\frac
 
 __Proof.__ Write $z=r(\cos\theta+i\sin\theta)$ with $r>0$. By {{ref:thm-dm}}, $z^n=w$ says $r^n=R$ and $n\theta=\varphi+2k\pi$ for some integer $k$, that is $r=\sqrt[n]R$ and $\theta=\frac{\varphi+2k\pi}n$. Values of $k$ that differ by a multiple of $n$ give the same angle up to $2\pi$, so the solutions are the $z_k$ with $0\le k\le n-1$, and these are $n$ different points, a fraction $\frac{2\pi}n$ of a turn apart. $\square$
 
-For example, $8i=8\left(\cos90^\circ+i\sin90^\circ\right)$, so its cube roots have modulus $2$ and arguments $30^\circ$, $150^\circ$, $270^\circ$: they are $\sqrt3+i$, $-\sqrt3+i$ and $-2i$ (Figure {{ref:fig:roots}}). Square roots can also be found from real and imaginary parts: $(p+qi)^2=w$ says $p^2-q^2=\operatorname{Re}w$ and $2pq=\operatorname{Im}w$, with $p^2+q^2=|w|$ as a check.
+For example, $8i=8\left(\cos90^\circ+i\sin90^\circ\right)$, so its cube roots have modulus $2$ and arguments $30^\circ$, $150^\circ$, $270^\circ$: they are $\sqrt3+i$, $-\sqrt3+i$ and $-2i$ ({{ref:fig:roots}}). Square roots can also be found from real and imaginary parts: $(p+qi)^2=w$ says $p^2-q^2=\operatorname{Re}w$ and $2pq=\operatorname{Im}w$, with $p^2+q^2=|w|$ as a check.
 
 {{fig:roots}}
 
@@ -217,7 +217,7 @@ Hence, for every integer $m$, $\sum_{k=0}^{n-1}\zeta^{mk}$ is $n$ if $n$ divides
 
 __Proof.__ The geometric sum is $\frac{\varepsilon^n-1}{\varepsilon-1}=\frac0{\varepsilon-1}=0$. For the second statement, take $\varepsilon=\zeta^m$, which is $1$ exactly when $n$ divides $m$; if it is $1$, each of the $n$ terms is $1$. $\square$
 
-Figure {{ref:fig:unity}} shows the case $n=5$: adding the five roots head to tail, each arrow turns $72^\circ$ from the one before, and the path closes. Taking real and imaginary parts, $\sum_{k=0}^{n-1}\cos\frac{2k\pi}n=0$ and $\sum_{k=0}^{n-1}\sin\frac{2k\pi}n=0$ for $n\ge2$, sums that A2.17.7 found with a telescoping product.
+{{ref:fig:unity}} shows the case $n=5$: adding the five roots head to tail, each arrow turns $72^\circ$ from the one before, and the path closes. Taking real and imaginary parts, $\sum_{k=0}^{n-1}\cos\frac{2k\pi}n=0$ and $\sum_{k=0}^{n-1}\sin\frac{2k\pi}n=0$ for $n\ge2$, sums that A2.17.7 found with a telescoping product.
 
 {{fig:unity}}
 
