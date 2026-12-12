@@ -331,7 +331,7 @@ The sixty-one nested sums were never evaluated. The first step was to say what o
       kind: "example", slug: "1989-aime-2",
       title: "Polygons as subsets",
       solution: String.raw`Points on a circle are in convex position, so any $3$ or more of them, joined in order around the circle, form a convex polygon with exactly those vertices. Different sets of points give polygons with different vertex sets. So the polygons correspond to the subsets of size at least $3$:
-$$2^{10}-\binom{10}0-\binom{10}1-\binom{10}2=1024-1-10-45=968.$$`
+$$\begin{aligned}2^{10}-\binom{10}0-\binom{10}1-\binom{10}2&=1024-1-10-45\\&=968.\end{aligned}$$`
     },
     "ex-amc10": {
       kind: "example", slug: "2010-amc-10a-22",
@@ -399,7 +399,7 @@ The numbers $a$, $b$, $c$ are not determined: both $(60,0,100)$ and $(10,75,75)$
       kind: "example", slug: "2023-aime-i-3",
       title: "Pairs of lines counted at their crossings",
       solution: String.raw`No two lines are parallel, so every pair of lines meets at exactly one point. Count the pairs of lines in two ways. Directly there are $\binom{40}2=780$. By meeting points, a point where exactly $k$ lines meet is where $\binom k2$ of the pairs meet. With $x$ points of exactly $2$ lines,
-$$780=x+3\binom32+4\binom42+5\binom52+6\binom62=x+9+24+50+90,$$
+$$\begin{aligned}780&=x+3\binom32+4\binom42+5\binom52+6\binom62\\&=x+9+24+50+90,\end{aligned}$$
 so $x=780-173=607$.`
     },
     "p-amc23": {
@@ -481,7 +481,7 @@ The closest choice is $0.20$, (C).`
       kind: "practice", slug: "2021-spring-amc-12a-15",
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Describe a group by the $t$ tenors chosen and the $8-b$ basses left out. The condition $4\mid t-b$ is the same as $4\mid t+(8-b)$, since the two differ by $8$. By {{ref:thm-vand}}, the number of groups with $t+(8-b)=j$ is $\binom{14}j$. So the groups, the empty one included, number
-$$\binom{14}0+\binom{14}4+\binom{14}8+\binom{14}{12}=1+1001+3003+91=4096.$$
+$$\begin{aligned}&\binom{14}0+\binom{14}4+\binom{14}8+\binom{14}{12}\\&\quad=1+1001+3003+91=4096.\end{aligned}$$
 Without the empty group there are $4095$, with remainder $95$, (D).`
     },
     "p-hmmt07": {
@@ -554,6 +554,7 @@ That is $1+1+2+2+2=8$ patterns, (C), and the pairs add up to $4+4+6+6+16=36$, so
 - One colour on three faces and another on one: the odd face can be turned to the bottom, so the pattern depends only on the two colours, $3\cdot2=6$ patterns.
 - Two colours on two faces each: one pattern for each pair of colours, $3$.
 - One colour on two faces and the other two colours on one face each: put one single face at the bottom and turn the other to the front; there is one pattern for each choice of the repeated colour, $3$.
+
 The total is $3+6+3+3=15$, (A).`
     },
     "c-mark": {
@@ -593,7 +594,7 @@ Counting by pairs first would need the distribution of $|A\cap B|$ over all $102
       problem: String.raw`For each nonempty subset of $\{1,2,\dots,10\}$, write down its largest element. What is the total of all these numbers?`,
       answer: "9217",
       solution: String.raw`Sort by the largest element. The number $m$ is the largest element of exactly $2^{m-1}$ subsets: $m$ together with any subset of $\{1,\dots,m-1\}$. So the total is
-$$\sum_{m=1}^{10}m\cdot2^{m-1}=1+4+12+32+80+192+448+1024+2304+5120=9217.$$`
+$$\begin{aligned}\sum_{m=1}^{10}m\cdot2^{m-1}&=1+4+12+32+80+192\\&\quad+448+1024+2304+5120\\&=9217.\end{aligned}$$`
     },
     "c-order": {
       kind: "checkpoint",
@@ -647,7 +648,7 @@ $$\frac1{10}\sum_{k=1}^{10}\frac k{10}=\frac{55}{100}=\frac{11}{20}.$$`
       hints: [String.raw`Which functions satisfy $f^6=$ identity, and what do rows $2$ to $6$ say?`],
       answer: "1470", prompt: "Enter the integer answer.",
       solution: String.raw`Row $r$ shows $f^{r-1}$ applied to the top row, so the conditions say that $f^6$ is the identity and $f,f^2,\dots,f^5$ are not. Then $f^5$ undoes $f$, so $f$ is a permutation, and its order is exactly $6$: the lcm of its cycle lengths is $6$. The cycle types of $7$ elements with lcm $6$ are $6+1$, $3+2+1+1$ and $3+2+2$, and {{ref:thm-type}} counts them:
-$$\frac{7!}6+\frac{7!}{3\cdot2\cdot2!}+\frac{7!}{3\cdot2^2\cdot2!}=840+420+210=1470.$$`
+$$\begin{aligned}&\frac{7!}6+\frac{7!}{3\cdot2\cdot2!}+\frac{7!}{3\cdot2^2\cdot2!}\\&\quad=840+420+210=1470.\end{aligned}$$`
     },
     "r-amc04": {
       kind: "practice", slug: "2004-amc-10a-13",
@@ -729,7 +730,7 @@ A rotation can carry any labelling to one with $8$ at a chosen corner and $1$ at
       solution: String.raw`When letter $8$ was typed, letters $1$ to $8$ had all been delivered. Let $S$ be the set of letters among $1,\dots,7$ not yet typed at lunch. They are in the pile in the order delivered, so they will be typed in decreasing order. Every subset $S$ is possible: type each letter of the complement as soon as it arrives, and type $8$.
 
 Letter $9$ may already be typed, and then the after-lunch order is $S$ in decreasing order. Otherwise $9$ is typed after lunch. It arrives at some moment and is typed before anything beneath it, so it can come at any of the $|S|+1$ places in the decreasing list. So a set $S$ of size $k$ gives $k+2$ orders, all different, and different sets give different orders. The total is
-$$\sum_{k=0}^{7}\binom7k(k+2)=7\cdot2^6+2\cdot2^7=448+256=704,$$
+$$\begin{aligned}\sum_{k=0}^{7}\binom7k(k+2)&=7\cdot2^6+2\cdot2^7\\&=448+256=704,\end{aligned}$$
 using {{ref:cor-ksum}}.`
     },
     "ch-aime17": {
@@ -757,7 +758,7 @@ Five consecutive integers always include a multiple of $5$. Seven divides $P$ wh
       solution: String.raw`Read the arrangement as a permutation, and let $c(\sigma)$ be its number of cycles, fixed points included. Swapping two entries of the same cycle splits it into two cycles, and swapping entries of different cycles merges them. So each transposition changes $c$ by exactly $1$. The identity has $7$ cycles, so $f(\sigma)\ge7-c(\sigma)$, and splitting off one entry at a time reaches the identity in that many steps. So $f(\sigma)=7-c(\sigma)$.
 
 Now total $c(\sigma)$ over all $\sigma$ by counting pairs ($\sigma$, cycle of $\sigma$). A cycle of length $k$ is chosen in $\binom7k(k-1)!$ ways and the rest permuted in $(7-k)!$ ways, which is $\frac{7!}k$. So
-$$\sum_\sigma c(\sigma)=7!\left(1+\frac12+\cdots+\frac17\right)=5040\cdot\frac{363}{140}=13068,$$
+$$\begin{aligned}\sum_\sigma c(\sigma)&=7!\left(1+\frac12+\cdots+\frac17\right)\\&=5040\cdot\frac{363}{140}=13068,\end{aligned}$$
 and $\sum f(\sigma)=7\cdot5040-13068=22212$.`
     },
     "ch-aime22": {
@@ -767,7 +768,7 @@ and $\sum f(\sigma)=7\cdot5040-13068=22212$.`
       solution: String.raw`$S_n$ counts the triples $(A,B,x)$ with $|A|=|B|$ and $x\in A\cap B$. Choose $x$ in $n$ ways. Then $A=\{x\}\cup A'$ and $B=\{x\}\cup B'$, where $A'$ and $B'$ are subsets of the other $n-1$ elements with $|A'|=|B'|$. By {{ref:cor-squares}} there are $\sum_j\binom{n-1}j^2=\binom{2n-2}{n-1}$ such pairs, so $S_n=n\binom{2n-2}{n-1}$. As a check, $S_2=2\binom21=4$.
 
 Then
-$$\frac{S_{2022}}{S_{2021}}=\frac{2022}{2021}\cdot\frac{\binom{4042}{2021}}{\binom{4040}{2020}}=\frac{2022}{2021}\cdot\frac{4042\cdot4041}{2021\cdot2021}=\frac{4044\cdot4041}{2021^2}.$$
+$$\begin{aligned}\frac{S_{2022}}{S_{2021}}&=\frac{2022}{2021}\cdot\frac{\binom{4042}{2021}}{\binom{4040}{2020}}\\&=\frac{2022}{2021}\cdot\frac{4042\cdot4041}{2021\cdot2021}\\&=\frac{4044\cdot4041}{2021^2}.\end{aligned}$$
 Here $2021=43\cdot47$, and neither prime divides $4044=2^2\cdot3\cdot337$ or $4041=3^2\cdot449$. So $p+q=16341804+4084441=20426245$, and the remainder is $245$.`
     }
   },

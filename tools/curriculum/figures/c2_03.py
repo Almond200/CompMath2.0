@@ -48,7 +48,7 @@ keep(f)
 sigma = {1: 2, 2: 3, 3: 1, 4: 5, 5: 4, 6: 7, 7: 8, 8: 9, 9: 6}
 pos = {}
 for k, a in zip((1, 2, 3), (90, 330, 210)): pos[k] = add((-2.6, 0.0), mul(deg(a), 0.75))
-pos[4], pos[5] = (-0.55, 0.0), (0.55, 0.0)
+pos[4], pos[5] = (-0.75, 0.0), (0.75, 0.0)
 for k, a in zip((6, 7, 8, 9), (135, 45, -45, -135)): pos[k] = add((2.55, 0.0), mul(deg(a), 0.85))
 R = 0.24
 f = Fig("cycles", "Nine small circles numbered 1 to 9 with arrows from each number to its image. Arrows go 1 to 2, 2 to 3 and 3 to 1 in a triangle; 4 to 5 and 5 to 4 as a pair; and 6 to 7, 7 to 8, 8 to 9 and 9 to 6 around a square",
@@ -59,7 +59,7 @@ for k, p in pos.items():
     x, y = f.X(p); f.free(x, y + 6, str(k), size=POINT_SIZE)
 for i, j in sigma.items():
     a, b = pos[i], pos[j]
-    u = unit(sub(b, a)); off = mul(perp(u), 0.09) if {i, j} == {4, 5} else (0, 0)
+    u = unit(sub(b, a)); off = mul(perp(u), 0.12) if {i, j} == {4, 5} else (0, 0)
     s, e = add(add(a, mul(u, R + 0.05)), off), add(sub(b, mul(u, R + 0.05)), off)
     f.arrow(s, e, "key", head=9)
     assert sigma[i] == j
