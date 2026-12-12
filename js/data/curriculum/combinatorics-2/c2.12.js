@@ -111,11 +111,11 @@ A monovariant bounds a process from one side, and an extreme strategy usually sh
 
 {{item:p-leo}}
 
+{{item:p-lame}}
+
 {{item:p-penny}}
 
 {{item:p-nuts}}
-
-{{item:p-lame}}
 
 {{item:p-beetles}}`
     },
@@ -167,19 +167,19 @@ A condition on the digit sum turns a random number into a random way to share a 
 
 #### Practice Problems
 
+{{item:p-hmmt20}}
+
 {{item:p-amc12}}
 
 {{item:p-smt21}}
 
 {{item:p-cmimc17}}
 
+{{item:p-hmmt14}}
+
 {{item:p-aime05}}
 
 {{item:p-aime04}}
-
-{{item:p-hmmt14}}
-
-{{item:p-hmmt20}}
 
 {{item:p-penta}}`
     },
@@ -226,13 +226,13 @@ When a problem has a size in it, solve the same problem for small sizes by hand 
 
 #### Practice Problems
 
-{{item:p-gimy26}}
+{{item:p-rooks}}
 
-{{item:p-amc24}}
+{{item:p-gimy26}}
 
 {{item:p-hmmt10}}
 
-{{item:p-rooks}}
+{{item:p-amc24}}
 
 {{item:p-regbound}}`
     },
@@ -949,5 +949,5 @@ The largest size is $11$, choice __(C)__.`
     }
   },
   review: { title: "Review Problems", items: ["r-dominoes", "r-aime84", "r-hmmt19", "r-coins", "r-pumac14", "r-aime10", "r-flora", "r-hmmt22", "r-jokers", "r-elevator", "r-subsets", "r-tiles"] },
-  challenge: { title: "Challenge Problems", items: ["ch-gcd", "ch-cosmic", "ch-mmaths", "ch-umd05", "ch-aime87", "ch-umd14"] }
+  challenge: { title: "Challenge Problems", items: ["ch-cosmic", "ch-umd05", "ch-umd14", "ch-mmaths", "ch-aime87", "ch-gcd"] }
 };

@@ -15,7 +15,7 @@ The first batch of Combinatorics & Probability II, the volume after Algebra II (
 | B16 Counting II | C2.7 Restricted Distributions, Lattice Paths and Catalan Structure, C2.8 Generating Functions | 12 |
 | B17 Probability | C2.9 Conditional Probability and Distributions, C2.10 Expectations, Indicators and Random Processes | 12 |
 | B18 Graphs and synthesis | C2.11 Graph Theory and Discrete Networks, C2.12 Combinatorial Reasoning and Synthesis | 13 |
-| B19 Finishing the volume | Chapter pass, volume pass, technical review, front and back matter with the Combinatorics & Probability II Review, review note (§15.2) | |
+| B19 Finishing the volume | Chapter pass, volume pass, technical review, front and back matter with the Combinatorics & Probability II Review, review note (§15.2); [plan](B19-combinatorics-ii-review.md) | |
 
 ## 1. Narrative
 

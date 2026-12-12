@@ -1,0 +1,70 @@
+<!-- nav --> [Curriculum](../README.md) · [Tracker](../TRACKER.md) · Batch 19
+
+# Batch 19: finishing Combinatorics & Probability II as one textbook
+
+All twelve chapters of Combinatorics & Probability II are written and verified (Batch 18 ended 2026-12-12). This batch finishes the volume as AUTHORING-STANDARD §15.2 lays down, with Algebra II's Batch 13 (`B13-algebra-ii-review.md`) and Geometry II's Batch 6 as the models:
+- the book is read as one course, and its cross-references, arc, notation and difficulty order are checked across chapters;
+- the rendered book is reviewed in the browser;
+- the front matter, the back matter and the Combinatorics & Probability II Review are written;
+- a review note goes to the owner.
+
+**Unchanged throughout:** the five item kinds and their quantities (§7, §11), the difficulty system, the editorial rules and the reference cards. No new feature or category is introduced.
+
+## 1. Order of work
+
+| Stage | What |
+|---|---|
+| A | **Plan and inventory** (this file). |
+| B | **Second chapter pass**, C2.1 to C2.12 in reading order: repeated run-in headings, hints on problems that do not need them, statements that rely on something not yet taught. |
+| B2 | **Full reading** (owner, 2026-12-12): every chapter read from opening to close, every solution included, for flow between sections and chapters, editorial mistakes (garbled or unclear sentences, typos, wrong words), solutions that skip a step or argue loosely, and claims that do not match what was taught. Fixes are made as found and listed per chapter in Section 4. |
+| C | **Volume pass** (§15.4): cross-references, the arc, one home per fact, one notation, difficulty order. |
+| D | **Technical and visual review** (§15.5): every stored answer accepted on its page, the eye read at 375 px. |
+| E | **Supporting material** (§15.1): front matter (Preface, How to Use This Book, Prerequisites with a self-check, Notation and conventions); back matter (the Combinatorics & Probability II Review, the Glossary, the subject index, and the generated theorem index and sources). |
+| F | **Review note for the owner** (Section 5). |
+
+## 2. Inventory (Stage A, 2026-12-12)
+
+Measured with a script over the chapter data (the counts `check-chapters.cjs` prints).
+
+| | Combinatorics & Probability II |
+|---|---:|
+| Chapters | 12 (73 sections) |
+| Examples | 183 |
+| Checkpoints | 130 |
+| Practice Problems | 301 |
+| Review Problems | 146 |
+| Challenge Problems | 72 |
+| Practice and Review Problems with hints | 31 of 447 (1 in 14) |
+| Challenge Problems with hints | 50 of 72 |
+| Hints | 88 |
+
+**Hints** are sparser than in Algebra II (1 in 6.5) and Geometry II (1 in 9): the chapters gave hints only to hard problems from the start, so Stage B removes none.
+
+**Run-in headings.** Repeated three or more times in one chapter:
+- "Proof." (C2.2–C2.11), the label of a proof;
+- the steps of the states method: "The state.", "The recurrence.", "The table." (C2.5, C2.6), "States.", "Equations.", "Solve." (C2.10);
+- "The generating function." and "Extract." (C2.8);
+- "Count." (C2.7, C2.11);
+- "The bound." and "The construction." (C2.12), the two halves of an extreme value, which that chapter teaches;
+- "Check." and "Comparison." (C2.12.5), the laboratory's two required parts;
+- "Add." ×4, "Sum." ×3 and "Average." ×3 (C2.10), which name no step of a method.
+
+**Difficulty order.** By the archive ratings and §15.4's rule (Practice reordered where a problem is more than 250 points harder than a later one in the same section; Challenge sets rise; our own unrated problems keep their places; Review sets stay mixed), 47 pairs were out of order, in C2.9–C2.12.
+
+**Cross-references.** 427 citations of a chapter or section, in any volume.
+
+## 3. Status
+
+| Stage | Status |
+|---|---|
+| A Plan and inventory | **Done** (2026-12-12): this file. |
+| B Second chapter pass | **Done** (2026-12-12). C2.10's "Add.", "Sum." and "Average." (9 headings) are folded into the prose. The other repeated headings name the steps of a method and stay, as B13 kept A2.9's Solve, Guess and Check. No hint was removed: the 31 hints in Practice and Review are on archive problems rated 1860 or more, or on three of our own multi-step problems. |
+| B2 Full reading | In progress. |
+| C Volume pass | **Done** (2026-12-12). All 427 citations name an existing chapter or section; the 114 that cite another chapter's section were read against their targets, and one was wrong (C2.10 sent derangements to C2.2.4; they are in C2.2.6). Difficulty order: 13 Practice lists and 3 Challenge sets reordered in C2.9–C2.12 (no solution cites another problem by position); the packets of C2.10–C2.12 now describe the new Challenge order. One notation throughout: $\binom nk$, $P(A)$, $P(A\mid B)$, $E[X]$, $\operatorname{Var}(X)$, $[x^n]$, $\overline A$ for a complement, $|A|$ for a size. The arc (counting C2.1–C2.4, recursion and states C2.5–C2.8, probability C2.9–C2.10, graphs C2.11, synthesis C2.12) and the homes of the shared facts (B14 §3) were already consistent. |
+| D Technical review | **Done** (2026-12-12). Every stored answer typed or chosen on its page: 121 pages, 603 typed and 19 chosen answers, all accepted, no page errors. `check-preview.cjs`: C2.1–C2.12 clean at 375 px in light and dark (nine C2.12 displays were split in Batch 18). |
+| E Supporting material | In progress. |
+| F Review note | To do. |
+
+## 4. Full reading (Stage B2)
+
+One entry per chapter, in reading order, with what was changed.

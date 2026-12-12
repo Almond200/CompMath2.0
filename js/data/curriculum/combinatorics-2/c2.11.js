@@ -144,9 +144,9 @@ Euler's question is about the edges, and its answer is a test that takes a momen
 
 #### Practice Problems
 
-{{item:p-hmmt22}}
+{{item:p-ahsme57}}
 
-{{item:p-ahsme57}}`
+{{item:p-hmmt22}}`
     },
     "C2.11.3": {
       body: String.raw`How few edges can a connected graph have, and what does it look like when it has that few?
@@ -286,9 +286,9 @@ This is the chessboard argument of C2.4.4: a board with two opposite corners rem
 
 #### Practice Problems
 
-{{item:p-amc11}}
+{{item:p-hmmt20}}
 
-{{item:p-hmmt20}}`
+{{item:p-amc11}}`
     },
     "C2.11.5": {
       body: String.raw`:::definition def-plane | Plane drawing, planar graph and face | plane drawing; planar graph; face; outer face; length of a face
@@ -354,11 +354,11 @@ Three houses cannot each be joined to three utilities by nine lines that do not 
 
 #### Practice Problems
 
+{{item:p-hmmtnov17}}
+
 {{item:p-aime04}}
 
 {{item:p-aime88}}
-
-{{item:p-hmmtnov17}}
 
 {{item:p-deg5}}`
     },
@@ -536,19 +536,19 @@ In a knockout tournament every game eliminates exactly one player, and every pla
 
 #### Practice Problems
 
-{{item:p-amc12b}}
-
-{{item:p-amc23}}
-
-{{item:p-amc15}}
-
-{{item:p-cmimc17}}
+{{item:p-amc03}}
 
 {{item:p-pumac16}}
 
 {{item:p-ahsme88}}
 
-{{item:p-amc03}}`
+{{item:p-amc12b}}
+
+{{item:p-amc15}}
+
+{{item:p-amc23}}
+
+{{item:p-cmimc17}}`
     }
   },
   close: {
@@ -1196,6 +1196,6 @@ __Count.__ The group sizes, in order, are odd and add up to $6$: all six $1$s gi
   },
   challenge: {
     title: "Challenge Problems",
-    items: ["ch-cmimc19", "ch-cmimc20", "ch-bmt21", "ch-hmmt25", "ch-aime17", "ch-hmmt14"]
+    items: ["ch-hmmt25", "ch-bmt21", "ch-cmimc19", "ch-cmimc20", "ch-aime17", "ch-hmmt14"]
   }
 };
