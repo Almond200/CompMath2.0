@@ -378,12 +378,12 @@ Three broken caps would need $30>27$. The answer is $220$, (D).`
     },
     "p-amc19": {
       kind: "practice", slug: "2019-amc-8-25",
-      answer: "C", prompt: "Choose the letter.",
+      answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`Give each person two apples first; the remaining $18$ are shared freely among three people: $\binom{20}2=190$, (C).`
     },
     "p-amc18": {
       kind: "practice", slug: "2018-amc-10a-11",
-      answer: "E", prompt: "Choose the letter.",
+      answer: "E", prompt: "Enter the letter of your choice.",
       solution: String.raw`The faces $x_i\in\{1,\dots,6\}$ add to $10$. With $y_i=x_i-1$, the $y_i$ add to $3$, so no $y_i$ can exceed its cap of $5$. Stars and bars for $7$ variables adding to $3$: $\binom{3+6}{6}=84$. So $n=84$, (E).`
     },
     "p-hmmt13": {
@@ -398,7 +398,7 @@ Three broken caps would need $30>27$. The answer is $220$, (D).`
     },
     "p-amc08": {
       kind: "practice", slug: "2008-amc-12a-19",
-      answer: "C", prompt: "Choose the letter.",
+      answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`The coefficient of $x^{28}$ counts the choices of exponents $a+b+c=28$ with $a\le27$, $b\le14$, $c\le14$. Without caps, $\binom{30}2=435$. Breaking $a\le27$ leaves total $0$: $1$ solution. Breaking $b\le14$ leaves total $13$: $\binom{15}2=105$, and the same for $c$. Breaking two caps needs at least $28+15$ or $15+15$, more than $28$. So $435-1-105-105=224$, (C).`
     },
     "p-pumac19": {
@@ -483,7 +483,7 @@ __No stops.__ A path with no level move is a Dyck path of semilength $4$: $C_4=1
     },
     "p-amc8": {
       kind: "practice", slug: "2024-amc-8-13",
-      answer: "B", prompt: "Choose the letter.",
+      answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`Buzz cannot go below the ground, so the hops form a mountain range of $3$ ups and $3$ downs: $C_3=5$, (B). They are $UUUDDD$, $UUDUDD$, $UUDDUD$, $UDUUDD$, $UDUDUD$.`
     },
     "p-paren": {
@@ -528,7 +528,7 @@ $$\sum_{j=0}^{1003}(2j+1)=1004^2=1008016,$$
     },
     "p-amc19b": {
       kind: "practice", slug: "2019-amc-10a-17",
-      answer: "D", prompt: "Choose the letter.",
+      answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Case on the cube left out. Leaving out a red: $\frac{8!}{1!\,3!\,4!}=280$. A blue: $\frac{8!}{2!\,2!\,4!}=420$. A green: $\frac{8!}{2!\,3!\,3!}=560$. Total $1260$, (D). Faster: adding the left-out cube on top as a ninth cube is a bijection to all towers of all $9$ cubes, $\frac{9!}{2!\,3!\,4!}=1260$.`
     },
     "p-aime07": {
@@ -538,7 +538,7 @@ $$\sum_{j=0}^{1003}(2j+1)=1004^2=1008016,$$
     },
     "p-amc16": {
       kind: "practice", slug: "2016-amc-10a-20",
-      answer: "B", prompt: "Choose the letter.",
+      answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`By {{ref:thm-multi}} with five variables, every exponent choice $a^{p}b^{q}c^{r}d^{s}1^{t}$ with $p+q+r+s+t=N$ appears. Those with $p,q,r,s\ge1$: shift by $1$ each, giving $p'+q'+r'+s'+t=N-4$ in nonnegative integers, $\binom{N}{4}$ of them. $\binom{14}4=1001$, so $N=14$, (B).`
     },
     "p-aime25": {
@@ -550,7 +550,7 @@ The remainder is $16$.`
     },
     "p-amc24": {
       kind: "practice", slug: "2024-amc-10b-22",
-      answer: "A", prompt: "Choose the letter.",
+      answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`Split $16$ people into four unlabeled committees of $4$: $\frac{16!}{(4!)^4\,4!}$. Then each committee chooses a chair and a secretary in $4\cdot3=12$ ways. The powers of $3$: $16!$ has $5+1=6$, $(4!)^4$ has $4$, $4!$ has $1$ and $12^4$ has $4$. So $r=6-4-1+4=5$, (A).`
     },
     "c-c6": {
@@ -619,7 +619,7 @@ so $|a|+|b|+|c|+|d|+|e|=16+1+13+0+1=31$.`
     },
     "p-umd26": {
       kind: "practice", slug: "2026-umd-hsmc-part-i-13",
-      answer: "A", prompt: "Choose the letter.",
+      answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`Tails is never behind heads over $6$ flips, with any final result. By {{ref:thm-ballot}}(c) with $m=3$, $\binom63=20$ of the $64$ sequences qualify: $\frac{20}{64}=\frac5{16}$, (A).`
     },
     "p-ballot": {
@@ -651,7 +651,7 @@ $$\begin{aligned}&1\cdot1+2\cdot15+6\cdot25+24\cdot10+120\cdot1\\&\quad=1+30+150
     },
     "p-amc820": {
       kind: "practice", slug: "2020-amc-8-23",
-      answer: "B", prompt: "Choose the letter.",
+      answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`Onto functions from $5$ awards to $3$ students: $3!\,S(5,3)=6\cdot25=150$, (B). By inclusion–exclusion, $3^5-3\cdot2^5+3=243-96+3=150$.`
     },
     "p-aime00": {
@@ -661,12 +661,12 @@ $$\begin{aligned}&1\cdot1+2\cdot15+6\cdot25+24\cdot10+120\cdot1\\&\quad=1+30+150
     },
     "p-amc13": {
       kind: "practice", slug: "2013-amc-12a-15",
-      answer: "D", prompt: "Choose the letter.",
+      answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Case on the parents. Same store: $4$ ways, and each child goes to one of the other $3$ stores: $4\cdot27=108$. Different stores: $4\cdot3=12$ ways, and each child goes to one of the other $2$: $12\cdot8=96$. Total $204$, (D).`
     },
     "p-amc26": {
       kind: "practice", slug: "2026-amc-10a-20",
-      answer: "C", prompt: "Choose the letter.",
+      answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`$510510=2\cdot3\cdot5\cdot7\cdot11\cdot13\cdot17$, a product of seven different primes. A box is an unordered triple of side lengths at least $2$ with this product, that is, a partition of the seven primes into three nonempty blocks (each side is the product of its block). There are $S(7,3)=301$, (C).`
     },
     "r-bmt18": {
@@ -703,7 +703,7 @@ and $\frac{5130}{3^{10}}=\frac{190}{2187}$. So $m=190$.`
     },
     "r-amc13": {
       kind: "practice", slug: "2013-amc-10a-24",
-      answer: "E", prompt: "Choose the letter.",
+      answer: "E", prompt: "Enter the letter of your choice.",
       solution: String.raw`Number each school's players $0,1,2$. A round pairs every Central player with a different Northern player: it is one of the $6$ permutations of $\{0,1,2\}$. The three rotations $i\mapsto i+r$ (mod $3$) together use each of the $9$ pairs once, and so do the three reflections $i\mapsto r-i$. Each pair $(i,j)$ is in exactly one rotation ($r=j-i$) and one reflection ($r=i+j$), and every rotation and reflection share exactly one pair. If rotation $\rho$ is used $x_\rho$ times and reflection $\sigma$ is used $y_\sigma$ times, their common pair is played $x_\rho+y_\sigma=2$ times. So all $x_\rho$ are equal, say $x$, and all $y_\sigma=2-x$. The multisets of rounds are: each rotation twice ($x=2$), each reflection twice ($x=0$), or every permutation once ($x=1$). Their orders number $\frac{6!}{2!\,2!\,2!}=90$, $90$ and $6!=720$: $900$ in all, (E).`
     },
     "r-cmimc16": {
@@ -724,7 +724,7 @@ and $\frac{5130}{3^{10}}=\frac{190}{2187}$. So $m=190$.`
     },
     "r-amc823": {
       kind: "practice", slug: "2023-amc-8-21",
-      answer: "C", prompt: "Choose the letter.",
+      answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`The total is $45$, so each group sums to $15$. The group containing $9$ needs two more numbers adding to $6$: $\{1,5\}$ or $\{2,4\}$. With $\{9,1,5\}$, the group with $8$ needs $7$ from $2,3,4,6,7$: only $\{3,4\}$, leaving $\{2,6,7\}$. With $\{9,2,4\}$, the group with $8$ needs $7$ from $1,3,5,6,7$: only $\{1,6\}$, leaving $\{3,5,7\}$. Two ways, (C).`
     },
     "r-s2": {

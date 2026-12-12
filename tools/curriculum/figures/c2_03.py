@@ -29,7 +29,7 @@ def meet(a, b, c, d):
 angles = [100, 140, 185, 230, 280, 320, 15, 55]          # eight irregularly spaced points on the unit circle
 P = [deg(a) for a in angles]
 chosen = [1, 2, 4, 5, 6, 7]                               # six of the eight; points 0 and 3 are left out
-f = Fig("hexagon", "Eight points on a circle, six of them labelled 1 to 6 in order around the circle. The three chords joining 1 to 4, 2 to 5 and 3 to 6 are drawn thick and cross in three points, which are the corners of a small shaded triangle inside the circle. The two unlabelled points are left out",
+f = Fig("hexagon", "Eight points on a circle, six of them labeled 1 to 6 in order around the circle. The three chords joining 1 to 4, 2 to 5 and 3 to 6 are drawn thick and cross in three points, which are the corners of a small shaded triangle inside the circle. The two unlabeled points are left out",
         "The inverse map. Six chosen points, numbered in order around the circle, give the three chords $14$, $25$, $36$, which cross pairwise inside the circle: the shaded triangle.",
         (-1.35, 1.35, -1.3, 1.35), width=300)
 f.circle((0, 0), 1)

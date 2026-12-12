@@ -70,7 +70,7 @@ The sum rule for paths of C2.5.3 is the case in which the state is the point, an
 ### Too little information
 
 :::theorem thm-future | Same state, same future | same state, same future
-If a labelling is a state, then two partial objects with the same state can be finished by exactly the same sequences of steps.
+If a labeling is a state, then two partial objects with the same state can be finished by exactly the same sequences of steps.
 :::
 
 __Proof.__ Let $P$ and $Q$ have the same state, and let $\tau_1,\dots,\tau_m$ be steps. By (i), $\tau_1$ is allowed after $P$ exactly when it is allowed after $Q$, and the two new objects again have the same state. Repeating this $m$ times, either the steps can be taken after both or after neither, and the two results have the same state; by (ii) both are finished or neither is. $\square$
@@ -83,7 +83,7 @@ So to show that a proposed label is __not__ a state, it is enough to find two pa
 
 {{item:c-merge}}
 
-In the row of seven squares the state "last colour" has three values, but each of them sends exactly two arrows, so the three can be counted as one. The general rule:
+In the row of seven squares the state "last color" has three values, but each of them sends exactly two arrows, so the three can be counted as one. The general rule:
 
 :::theorem thm-merge | Merging states | merging states
 Split the states of a state graph into groups. Suppose that whenever $s$ and $s'$ lie in the same group $H$, then for every group $G$ the number of arrows from $s$ into $G$ equals the number from $s'$ into $G$ (call it $a(H,G)$), and $s$ and $s'$ are both accepting or both not. Let $M_k(G)$ be the sum of $N_k(t)$ over the states $t$ in $G$. Then
@@ -94,7 +94,7 @@ __Proof.__ By {{ref:thm-state}},
 $$\begin{aligned}M_{k+1}(G)&=\sum_{t\in G}\ \sum_{\text{arrows }s\to t}N_k(s)\\&=\sum_{s}N_k(s)\cdot\#\{\text{arrows from }s\text{ into }G\}.\end{aligned}$$
 Grouping the states $s$ by their group $H$, the last factor is $a(H,G)$ for every $s$ in $H$, so the sum is $\sum_H a(H,G)\,M_k(H)$. $\square$
 
-The groups behave like states of a smaller graph, with $a(H,G)$ arrows from $H$ to $G$. The usual source of groups is symmetry: renaming the letters, the colours or the instruments turns one state into another, and states that are renamings of each other usually satisfy the hypothesis. Usually is not always, so check the arrow counts. A second source is to keep only what the rule looks at. A rule about runs looks at the length of the current run, not at which letter it is made of.
+The groups behave like states of a smaller graph, with $a(H,G)$ arrows from $H$ to $G$. The usual source of groups is symmetry: renaming the letters, the colors or the instruments turns one state into another, and states that are renamings of each other usually satisfy the hypothesis. Usually is not always, so check the arrow counts. A second source is to keep only what the rule looks at. A rule about runs looks at the length of the current run, not at which letter it is made of.
 
 {{item:ex-aime01}}
 
@@ -177,7 +177,7 @@ The same idea handles boards with other pieces. The pieces decide which profiles
 
 {{item:c-diag}}
 
-The numbers on the diagonal, $1,1,2,5,14$, are the __Catalan numbers__. They count paths that stay on one side of a diagonal, and also ballot sequences in which one candidate is never behind, as in the score sequences of C2.5.4. Their formula, and the many other objects they count, are C2.7.3 and C2.7.5; here they are only computed. A reflection argument gives a formula when the region is a half-plane. The table works for any region.
+The numbers on the diagonal, $1,1,2,5,14$, are the __Catalan numbers__. They count paths that stay on one side of a diagonal, and also ballot sequences in which one candidate is never behind, as in the score sequences of C2.5.4. Their formula, and the many other objects they count, are in Sections C2.7.3 and C2.7.5; here they are only computed. A reflection argument gives a formula when the region is a half-plane. The table works for any region.
 
 ### Paths in a strip
 
@@ -240,7 +240,7 @@ A state is a label on partial objects that decides which steps may come next, th
 
 - A step-by-step construction with a local rule: ask what you need to know at each step, and check that it decides the future.
 - Two partial objects you are counting together that can be finished differently: the state is too small.
-- Letters, colours or instruments that play the same role: merge their states by symmetry.
+- Letters, colors or instruments that play the same role: merge their states by symmetry.
 - "Does not contain" a word: states are the beginnings of the word.
 - A board wider than two cells: tile column by column and track the profile.
 - A path that must stay in a region: the same table with $0$ on the forbidden points.
@@ -314,7 +314,7 @@ starting from $(a,b,c)=(1,1,0)$ at length $1$. The totals for lengths $1$ to $12
     "pp-notstate": {
       kind: "practice", proof: true,
       problem: String.raw`Strings of the letters $H$ and $T$ are built letter by letter, and no three equal letters may be consecutive. Prove that the last letter alone is not a state, and that the pair (last letter, length of the final run of that letter) is a state.`,
-      solution: String.raw`__Not a state.__ The strings $HH$ and $TH$ both end in $H$. The letter $H$ may be added to $TH$ (giving $THH$) but not to $HH$. So two partial objects with the same label have different allowed steps, and (i) fails; equivalently, by {{ref:thm-future}}, they have different futures.
+      solution: String.raw`__Not a state.__ The strings $HH$ and $TH$ both end in $H$. The letter $H$ may be added to $TH$ (giving $THH$) but not to $HH$. So two partial objects with the same label have different allowed steps, and (i) fails.
 
 __A state.__ Let the label be $(x,\ell)$, where $x$ is the last letter and $\ell\in\{1,2\}$ is the length of the final run (every allowed string has $\ell\le2$). Adding the other letter is always allowed and gives the label (other letter, $1$). Adding $x$ again is allowed exactly when $\ell=1$, and gives $(x,2)$. Both the allowed steps and the new labels depend only on $(x,\ell)$, which is (i). Every allowed string is finished, so (ii) holds. $\square$`
     },
@@ -359,7 +359,7 @@ Every state is accepting, so the answer is $151+114+86=351$. {{ref:p-umd25}} has
     "ex-smt21": {
       kind: "example", slug: "2021-smt-combinatorics-9",
       title: "Merging by symmetry",
-      solution: String.raw`__What do you need to know?__ For each instrument, how many days in a row it has been missed: $0$ if it was practised today, otherwise $1$ or $2$. The state is the pair $(v,p)$ of these numbers for violin and piano. Practising violin turns $(v,p)$ into $(0,p+1)$, piano into $(v+1,0)$, and a break into $(v+1,p+1)$; a step is allowed when both numbers stay at most $2$.
+      solution: String.raw`__What do you need to know?__ For each instrument, how many days in a row it has been missed: $0$ if it was practiced today, otherwise $1$ or $2$. The state is the pair $(v,p)$ of these numbers for violin and piano. Practicing violin turns $(v,p)$ into $(0,p+1)$, piano into $(v+1,0)$, and a break into $(v+1,p+1)$; a step is allowed when both numbers stay at most $2$.
 
 __The states.__ Before day $1$ the state is $(0,0)$, and on day $1$ it becomes $(0,1)$, $(1,0)$ or $(1,1)$. From $(1,1)$ the day-$2$ moves give $(0,2)$, $(2,0)$ or $(2,2)$, and $(2,2)$ has no allowed move at all, since every choice leaves one instrument missed three days. From then on only the six states with one coordinate $0$ or the pair $\{1,2\}$ occur.
 

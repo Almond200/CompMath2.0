@@ -159,11 +159,11 @@ The rewriting $\binom nj=\binom n{n-j}$ also has a meaning, and saying it aloud 
 {{item:p-hmmt07}}`
     },
     "C2.3.4": {
-      body: String.raw`Colour two corners of a square black and two white. There are $\binom42=6$ colourings. Two colourings that differ by a rotation of the square look the same, and it is natural to ask how many different patterns there are.
+      body: String.raw`Color two corners of a square black and two white. There are $\binom42=6$ colorings. Two colorings that differ by a rotation of the square look the same, and it is natural to ask how many different patterns there are.
 
 {{item:c-square}}
 
-The square has $4$ rotations, but $6/4$ is not even a whole number. The patterns are the __classes__: two colourings are in the same class when a rotation turns one into the other. Dividing by the number of rotations assumes that every class has $4$ members.
+The square has $4$ rotations, but $6/4$ is not even a whole number. The patterns are the __classes__: two colorings are in the same class when a rotation turns one into the other. Dividing by the number of rotations assumes that every class has $4$ members.
 
 {{item:c-small}}
 
@@ -356,7 +356,7 @@ The triangles correspond to the $6$-element subsets of the $8$ points, and there
       kind: "practice", slug: "2012-amc-10b-22",
       hints: [String.raw`After each step, what do the numbers placed so far look like?`],
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`After each step the numbers placed so far form a block of consecutive integers. This holds after the first step. A new number has a neighbour in the block and is not in it, so it is the number just below or just above the block, and the block stays consecutive.
+      solution: String.raw`After each step the numbers placed so far form a block of consecutive integers. This holds after the first step. A new number has a neighbor in the block and is not in it, so it is the number just below or just above the block, and the block stays consecutive.
 
 Map each list to the word of $9$ letters that records, for $a_2,\dots,a_{10}$, whether the new number was below (L) or above (R) the block. For the inverse, a word with $j$ letters L must start at $a_1=j+1$, so that the block grows to exactly $\{1,\dots,10\}$, and then the word gives every later entry. The maps undo each other, so there are $2^9=512$ lists, (B).`
     },
@@ -428,11 +428,11 @@ Twelve is possible. Put the members in a $3\times3$ array, numbered $(i,j)$ with
       kind: "practice", slug: "2016-aime-ii-4",
       hints: [String.raw`How many green cubes are in the whole box? Answer it twice.`],
       answer: "180", prompt: "Enter the integer answer.",
-      solution: String.raw`Count the cubes of each colour in two ways, by the $a$ layers and by the $b$ layers. Green: $12a=20b$. Yellow: each $a$-layer has $bc-21$ yellow cubes, so $a(bc-21)=25b$. Red: each $b$-layer has $ac-45$ red cubes, so $9a=b(ac-45)$.
+      solution: String.raw`Count the cubes of each color in two ways, by the $a$ layers and by the $b$ layers. Green: $12a=20b$. Yellow: each $a$-layer has $bc-21$ yellow cubes, so $a(bc-21)=25b$. Red: each $b$-layer has $ac-45$ red cubes, so $9a=b(ac-45)$.
 
 From $3a=5b$ write $a=5k$, $b=3k$. The yellow equation becomes $5k(3kc-21)=75k$, so $kc=12$. The red equation then holds: $45k=3k(5kc-45)=3k\cdot15$. The volume is $abc=15k^2c=180k$, smallest for $k=1$: $a=5$, $b=3$, $c=12$.
 
-This box can be coloured. Colour every line of $12$ cubes parallel to the $c$-edges in the same way: $3$ red, $4$ green and $5$ yellow. An $a$-layer holds $3$ such lines, so $9$ red and $12$ green. A $b$-layer holds $5$, so $20$ green and $25$ yellow. The answer is $180$.`
+This box can be colored. Color every line of $12$ cubes parallel to the $c$-edges in the same way: $3$ red, $4$ green and $5$ yellow. An $a$-layer holds $3$ such lines, so $9$ red and $12$ green. A $b$-layer holds $5$, so $20$ green and $25$ yellow. The answer is $180$.`
     },
     "c-vand": {
       kind: "checkpoint",
@@ -493,25 +493,25 @@ $$\sum_{k=1}^{8}\binom8k^2=\binom{16}8-1=12869.$$`
     },
     "c-square": {
       kind: "checkpoint",
-      q: String.raw`Two corners of a square are coloured black and the other two white. Colourings that differ by a rotation of the square count as the same. How many different colourings are there?`,
+      q: String.raw`Two corners of a square are colored black and the other two white. Colorings that differ by a rotation of the square count as the same. How many different colorings are there?`,
       answer: "2",
-      solution: String.raw`The two black corners are adjacent or opposite. The $4$ colourings with adjacent black corners are all rotations of one another, and so are the $2$ with opposite black corners. So there are $2$ colourings.`
+      solution: String.raw`The two black corners are adjacent or opposite. The $4$ colorings with adjacent black corners are all rotations of one another, and so are the $2$ with opposite black corners. So there are $2$ colorings.`
     },
     "c-small": {
       kind: "checkpoint",
-      q: String.raw`In the previous Checkpoint, why does the class of the colouring with black corners opposite have only $2$ members, while the square has $4$ rotations?`,
-      choices: [String.raw`A half turn leaves that colouring unchanged, so the four rotations give only two different colourings.`, String.raw`Reflections were not allowed.`, String.raw`The two black corners can be swapped.`, String.raw`Every class has $2$ members.`],
+      q: String.raw`In the previous Checkpoint, why does the class of the coloring with black corners opposite have only $2$ members, while the square has $4$ rotations?`,
+      choices: [String.raw`A half turn leaves that coloring unchanged, so the four rotations give only two different colorings.`, String.raw`Reflections were not allowed.`, String.raw`The two black corners can be swapped.`, String.raw`Every class has $2$ members.`],
       answer: "A",
-      solution: String.raw`Rotating by $0$ or $180$ degrees gives the same colouring, and rotating by $90$ or $270$ degrees gives the same other colouring. The four rotations produce each member of the class twice. A colouring fixed by a rotation other than the identity has a smaller class.`
+      solution: String.raw`Rotating by $0$ or $180$ degrees gives the same coloring, and rotating by $90$ or $270$ degrees gives the same other coloring. The four rotations produce each member of the class twice. A coloring fixed by a rotation other than the identity has a smaller class.`
     },
     "ex-pumac13": {
       kind: "example", slug: "2013-pumac-division-a-combinatorics-2",
       title: "Edges of a hexagon up to rotation",
-      solution: String.raw`There are $2^6=64$ colourings and $6$ rotations, but $64/6$ is not a whole number: some classes are small. Sort by the number $j$ of black edges.
+      solution: String.raw`There are $2^6=64$ colorings and $6$ rotations, but $64/6$ is not a whole number: some classes are small. Sort by the number $j$ of black edges.
 
 - $j=0$ or $6$: one pattern each. $j=1$ or $5$: one pattern each.
-- $j=2$: the black edges are $1$, $2$ or $3$ places apart: $3$ patterns. $j=4$ is the same with the colours swapped: $3$.
-- $j=3$: there are $\binom63=20$ colourings. Three black edges in a row, the pattern BBOBOO and its mirror image BBOOBO each have $6$ rotations, all different. That accounts for $18$. The alternating BOBOBO is fixed by a turn of two places and has only $2$ rotations, for $20$ in all. So there are $4$ patterns.
+- $j=2$: the black edges are $1$, $2$ or $3$ places apart: $3$ patterns. $j=4$ is the same with the colors swapped: $3$.
+- $j=3$: there are $\binom63=20$ colorings. Three black edges in a row, the pattern BBOBOO and its mirror image BBOOBO each have $6$ rotations, all different. That accounts for $18$. The alternating BOBOBO is fixed by a turn of two places and has only $2$ rotations, for $20$ in all. So there are $4$ patterns.
 
 The total is $1+1+3+4+3+1+1=14$. The mirror-image patterns count separately because flips are not allowed.`
     },
@@ -520,16 +520,16 @@ The total is $1+1+3+4+3+1+1=14$. The mirror-image patterns count separately beca
       title: "Separating the symmetric configurations",
       solution: String.raw`There are $\binom{49}2=1176$ schemes and $4$ rotations. Find the schemes that some rotation other than the identity fixes.
 
-A quarter turn moves every square except the centre around a cycle of $4$ squares. A set of $2$ squares that it fixes would be made of such cycles and the centre, which is impossible. A half turn fixes a scheme exactly when the two yellow squares are symmetric about the centre. The $48$ other squares form $24$ such pairs, so $24$ schemes. A half turn fixes each of them, so the four rotations give only $2$ schemes, and they form $12$ classes of $2$.
+A quarter turn moves every square except the center around a cycle of $4$ squares. A set of $2$ squares that it fixes would be made of such cycles and the center, which is impossible. A half turn fixes a scheme exactly when the two yellow squares are symmetric about the center. The $48$ other squares form $24$ such pairs, so $24$ schemes. A half turn fixes each of them, so the four rotations give only $2$ schemes, and they form $12$ classes of $2$.
 
 No rotation other than the identity fixes the other $1176-24=1152$ schemes. They form classes of $4$, by {{ref:thm-classes}} applied to them alone: $288$ classes. The answer is $12+288=300$.`
     },
     "ex-ajhsme90": {
       kind: "example", slug: "1990-ajhsme-25",
       title: "Casework by shape",
-      solution: String.raw`The $3\times3$ grid has $8$ motions, $4$ turns and $4$ flips, and $\binom92=36$ ways to shade two squares; $36/8$ is not a whole number. Sort the squares into the centre, the $4$ corners and the $4$ edge squares, and the pairs by kind.
+      solution: String.raw`The $3\times3$ grid has $8$ motions, $4$ turns and $4$ flips, and $\binom92=36$ ways to shade two squares; $36/8$ is not a whole number. Sort the squares into the center, the $4$ corners and the $4$ edge squares, and the pairs by kind.
 
-- Centre and corner: $4$ pairs, $1$ pattern. Centre and edge: $4$ pairs, $1$ pattern.
+- Center and corner: $4$ pairs, $1$ pattern. Center and edge: $4$ pairs, $1$ pattern.
 - Two corners: on a common side ($4$ pairs) or opposite ($2$ pairs): $2$ patterns.
 - Two edges: opposite ($2$) or at a right angle ($4$): $2$ patterns.
 - Corner and edge: the edge square next to the corner ($8$ pairs) or not ($8$ pairs). The flip in the diagonal through the corner swaps the two edge squares of each kind, so $2$ patterns.
@@ -539,21 +539,21 @@ That is $1+1+2+2+2=8$ patterns, (C), and the pairs add up to $4+4+6+6+16=36$, so
     "p-hmmt00": {
       kind: "practice", slug: "2000-hmmt-february-advanced-topics-1",
       answer: "2", prompt: "Enter the integer answer.",
-      solution: String.raw`There are $4!=24$ colourings and $12$ rotations: any face can be turned to the bottom, and then turned in $3$ ways. A rotation other than the identity moves some face to another, and with four different colours that changes the colouring. So no colouring is fixed, and by {{ref:thm-classes}} there are $24/12=2$ classes.`
+      solution: String.raw`There are $4!=24$ colorings and $12$ rotations: any face can be turned to the bottom, and then turned in $3$ ways. A rotation other than the identity moves some face to another, and with four different colors that changes the coloring. So no coloring is fixed, and by {{ref:thm-classes}} there are $24/12=2$ classes.`
     },
     "p-amc18": {
       kind: "practice", slug: "2018-amc-10a-20",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A symmetric code gives the same colour to any two squares that one of the $8$ motions carries one to the other. So it is a choice of colour for each class of squares. Measured from the centre, a square has coordinates $(x,y)$ with $|x|,|y|\le3$. Each class contains exactly one square with $0\le y\le x\le3$, and there are $10$ of these. Every choice of colours on the $10$ classes is symmetric, so there are $2^{10}$ symmetric colourings. Removing the all-black and all-white ones leaves $1022$, (B).`
+      solution: String.raw`A symmetric code gives the same color to any two squares that one of the $8$ motions carries one to the other. So it is a choice of color for each class of squares. Measured from the center, a square has coordinates $(x,y)$ with $|x|,|y|\le3$. Each class contains exactly one square with $0\le y\le x\le3$, and there are $10$ of these. Every choice of colors on the $10$ classes is symmetric, so there are $2^{10}$ symmetric colorings. Removing the all-black and all-white ones leaves $1022$, (B).`
     },
     "p-amc07b": {
       kind: "practice", slug: "2007-amc-12b-16",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Sort by the colours used on the four faces. Any two faces of a tetrahedron share an edge, and a rotation can carry any face to any other face.
-- One colour on all four faces: $3$ patterns.
-- One colour on three faces and another on one: the odd face can be turned to the bottom, so the pattern depends only on the two colours, $3\cdot2=6$ patterns.
-- Two colours on two faces each: one pattern for each pair of colours, $3$.
-- One colour on two faces and the other two colours on one face each: put one single face at the bottom and turn the other to the front; there is one pattern for each choice of the repeated colour, $3$.
+      solution: String.raw`Sort by the colors used on the four faces. Any two faces of a tetrahedron share an edge, and a rotation can carry any face to any other face.
+- One color on all four faces: $3$ patterns.
+- One color on three faces and another on one: the odd face can be turned to the bottom, so the pattern depends only on the two colors, $3\cdot2=6$ patterns.
+- Two colors on two faces each: one pattern for each pair of colors, $3$.
+- One color on two faces and the other two colors on one face each: put one single face at the bottom and turn the other to the front; there is one pattern for each choice of the repeated color, $3$.
 
 The total is $3+6+3+3=15$, (A).`
     },
@@ -683,11 +683,11 @@ $$\begin{aligned}&\frac{7!}6+\frac{7!}{3\cdot2\cdot2!}+\frac{7!}{3\cdot2^2\cdot2
     "r-amc16": {
       kind: "practice", slug: "2016-amc-10a-18",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Each face sums to $18$. Let $x,y,z$ be the neighbours of the vertex labelled $8$, let $p,q,r$ be the three vertices two edges away, and let $w$ be the opposite vertex. Name them so that the faces at $8$ are $\{8,x,y,r\}$, $\{8,y,z,p\}$ and $\{8,z,x,q\}$. Adding these three face equations gives $2(x+y+z)+(p+q+r)=30$. With $x+y+z+p+q+r+w=28$, this gives $x+y+z=w+2$.
+      solution: String.raw`Each face sums to $18$. Let $x,y,z$ be the neighbors of the vertex labeled $8$, let $p,q,r$ be the three vertices two edges away, and let $w$ be the opposite vertex. Name them so that the faces at $8$ are $\{8,x,y,r\}$, $\{8,y,z,p\}$ and $\{8,z,x,q\}$. Adding these three face equations gives $2(x+y+z)+(p+q+r)=30$. With $x+y+z+p+q+r+w=28$, this gives $x+y+z=w+2$.
 
 If $w=1$, then $x+y+z=3$, which is impossible. If $1$ is one of $p,q,r$, say $r=1$, then $x+y=9$ and $z=w-7$, which is impossible. So $1$ is next to $8$, say $x=1$. Then $y+r=9$ and $z+q=9$, and the remaining pair also has $p+w=9$. So $\{y,r\}$, $\{z,q\}$ and $\{p,w\}$ are the pairs $\{2,7\}$, $\{3,6\}$ and $\{4,5\}$ in some order. The face $\{8,y,z,p\}$ needs $y+z+p=10$, using one number from each pair, and only $2+3+5$ works. So $y,z,p$ are $2,3,5$ in any of $3!=6$ orders, and the rest follow.
 
-A rotation can carry any labelling to one with $8$ at a chosen corner and $1$ at a chosen neighbour, and only the identity keeps both there. So the labellings just found are one from each class, and there are $6$ arrangements, (C).`
+A rotation can carry any labeling to one with $8$ at a chosen corner and $1$ at a chosen neighbor, and only the identity keeps both there. So the labelings just found are one from each class, and there are $6$ arrangements, (C).`
     },
     "r-amc24": {
       kind: "practice", slug: "2024-amc-10a-9",

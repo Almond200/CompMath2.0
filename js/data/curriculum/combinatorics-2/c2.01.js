@@ -334,9 +334,9 @@ Built forward from Sunday instead, the tree branches unevenly. Sunday has $4$ ch
     "ex-amc19": {
       kind: "example", slug: "2019-amc-12a-13",
       title: "Choose the most connected numbers first",
-      solution: String.raw`The conditions link $2,4,8$ (each divides the next), link $2,3$ to $6$, link $3$ to $9$, and leave $5$ and $7$ free. Choose in the order $2,4,8$ first: $3$, $2$ and $1$ ways, so $2,4,8$ get three different colours.
+      solution: String.raw`The conditions link $2,4,8$ (each divides the next), link $2,3$ to $6$, link $3$ to $9$, and leave $5$ and $7$ free. Choose in the order $2,4,8$ first: $3$, $2$ and $1$ ways, so $2,4,8$ get three different colors.
 
-Next $3$. Its choice affects $6$, which must differ from both $2$ and $3$. If $3$ gets the colour of $2$ ($1$ way), then $6$ has $2$ choices; if not ($2$ ways), then $6$ has $1$. That is $1\cdot2+2\cdot1=4$ ways for $3$ and $6$. Then $9$ differs from $3$: $2$ ways. Finally $5$ and $7$: $3$ each.
+Next $3$. Its choice affects $6$, which must differ from both $2$ and $3$. If $3$ gets the color of $2$ ($1$ way), then $6$ has $2$ choices; if not ($2$ ways), then $6$ has $1$. That is $1\cdot2+2\cdot1=4$ ways for $3$ and $6$. Then $9$ differs from $3$: $2$ ways. Finally $5$ and $7$: $3$ each.
 
 In all $6\cdot4\cdot2\cdot9=432$: (E). The branching at $3$ was not uniform, so the two branches were added, not multiplied.`
     },
@@ -355,7 +355,7 @@ which is $\sum m^2+\sum m=285+45=330$.`
     "p-hmmt12": {
       kind: "practice", slug: "2012-hmmt-february-combinatorics-3",
       answer: "61", prompt: "Enter the integer answer.",
-      solution: String.raw`Number the bricks of each row $1$ to $5$ from the left. In the figure a brick touches the brick directly below it and one neighbour of that brick, and the end bricks touch only one or two. A tree of all choices is large, but two partial selections ending at the same brick have the same completions, so merge them: write on each brick the number of ways to reach it from the top row.
+      solution: String.raw`Number the bricks of each row $1$ to $5$ from the left. In the figure a brick touches the brick directly below it and one neighbor of that brick, and the end bricks touch only one or two. A tree of all choices is large, but two partial selections ending at the same brick have the same completions, so merge them: write on each brick the number of ways to reach it from the top row.
 
 Top row: $1,1,1,1,1$. Second row (shifted right): each brick touches bricks $i$ and $i+1$ above it, except the last, which touches only brick $5$: $2,2,2,2,1$. Third row: brick $1$ touches only brick $1$ of the second row, and brick $i$ touches bricks $i-1$ and $i$: $2,4,4,4,3$. Fourth row: $6,8,8,7,3$. Fifth row: $6,14,16,15,10$.
 
@@ -376,7 +376,7 @@ The answer is $6+14+16+15+10=61$.`
     "ex-ahsme95": {
       kind: "example", slug: "1995-ahsme-9",
       title: "Triangles sorted by size",
-      solution: String.raw`The diagonals and the midlines cut the square into $8$ small congruent right triangles, each with a vertex at the centre. Count by size. One small piece: $8$ triangles. Two pieces: two small triangles sharing a half-midline form a triangle with a side of the square as base and the centre as apex, $4$ of them (two pieces sharing a half-diagonal form a quadrilateral, not a triangle). Four pieces: half the square, cut off by a diagonal, $4$ of them. No other union of pieces is a triangle. The total is $8+4+4=16$: (D).`
+      solution: String.raw`The diagonals and the midlines cut the square into $8$ small congruent right triangles, each with a vertex at the center. Count by size. One small piece: $8$ triangles. Two pieces: two small triangles sharing a half-midline form a triangle with a side of the square as base and the center as apex, $4$ of them (two pieces sharing a half-diagonal form a quadrilateral, not a triangle). Four pieces: half the square, cut off by a diagonal, $4$ of them. No other union of pieces is a triangle. The total is $8+4+4=16$: (D).`
     },
     "ex-tilted": {
       kind: "example",
@@ -391,7 +391,7 @@ Counting only the upright squares would give $16+9+4+1=30$: the sort by bounding
       title: "A solid reduced to levels",
       solution: String.raw`The solid itself does not matter; only which vertices are joined, and the rule that a path never goes up. So the vertices fall into four levels: the top, the upper pentagon, the lower pentagon and the bottom. A path goes down from the top into the upper pentagon, may walk around that pentagon, goes down into the lower pentagon, may walk around it, and goes down to the bottom. It can never come back to a level it has left.
 
-That splits the count into stages with uniform branching. Entering the upper pentagon: $5$ vertices. Walking horizontally without repeating a vertex: stay put, or go $1,2,3$ or $4$ steps clockwise or counterclockwise, $9$ ways, ending at different places but always with the same number of ways to continue. Going down: each upper vertex has $2$ lower neighbours. Walking in the lower pentagon: again $9$ ways. Going down to the bottom: $1$ way. The total is $5\cdot9\cdot2\cdot9=810$.
+That splits the count into stages with uniform branching. Entering the upper pentagon: $5$ vertices. Walking horizontally without repeating a vertex: stay put, or go $1,2,3$ or $4$ steps clockwise or counterclockwise, $9$ ways, ending at different places but always with the same number of ways to continue. Going down: each upper vertex has $2$ lower neighbors. Walking in the lower pentagon: again $9$ ways. Going down to the bottom: $1$ way. The total is $5\cdot9\cdot2\cdot9=810$.
 
 The signal was the one-way rule. Without it, a path could return to the upper pentagon, and the levels would no longer separate the count into independent stages.`
     },
@@ -404,7 +404,7 @@ The signal was the one-way rule. Without it, a path could return to the upper pe
     "p-amc04": {
       kind: "practice", slug: "2004-amc-10a-16",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Number the rows and columns $0$ to $4$; the centre square is in row $2$ and column $2$. A $k\times k$ square starting at column $x$ covers column $2$ when $x\le2<x+k$, with $0\le x\le5-k$. That gives $1,2,3,2,1$ starting columns for $k=1,\dots,5$, and the same number of starting rows. So the count is $1+4+9+4+1=19$: (D).`
+      solution: String.raw`Number the rows and columns $0$ to $4$; the center square is in row $2$ and column $2$. A $k\times k$ square starting at column $x$ covers column $2$ when $x\le2<x+k$, with $0\le x\le5-k$. That gives $1,2,3,2,1$ starting columns for $k=1,\dots,5$, and the same number of starting rows. So the count is $1+4+9+4+1=19$: (D).`
     },
     "p-amc19l": {
       kind: "practice", slug: "2019-amc-10a-14",
@@ -430,10 +430,10 @@ The signal was the one-way rule. Without it, a path could return to the upper pe
       kind: "practice", slug: "2008-umd-hsmc-part-i-24",
       hints: [String.raw`Keep only the corners and edges of the cube. After the first two steps, how much freedom is left?`],
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Only the corners and edges matter. Call the home corner $H$. The first step goes to one of $3$ neighbours $X$, and the second to one of the $2$ other neighbours $Y$ of $X$; by the symmetry of the cube these $6$ starts all look alike, so count the tours for one of them and multiply by $6$. Take coordinates with $H=000$, $X=100$ and $Y=110$. The tour must visit the other five corners and end at a neighbour of $H$, which can only be $010$ or $001$.
+      solution: String.raw`Only the corners and edges matter. Call the home corner $H$. The first step goes to one of $3$ neighbors $X$, and the second to one of the $2$ other neighbors $Y$ of $X$; by the symmetry of the cube these $6$ starts all look alike, so count the tours for one of them and multiply by $6$. Take coordinates with $H=000$, $X=100$ and $Y=110$. The tour must visit the other five corners and end at a neighbor of $H$, which can only be $010$ or $001$.
 
 From $110$ the bug goes to $010$ or $111$; prune each branch as soon as it is stuck.
-- To $010$: next is $011$, the only new neighbour. From $011$, going to $001$ leaves $101$ and $111$, visited as $101,111$, and $111$ is not next to $H$: dead. Going to $111$ gives $101$, then $001$, then home: $1$ tour.
+- To $010$: next is $011$, the only new neighbor. From $011$, going to $001$ leaves $101$ and $111$, visited as $101,111$, and $111$ is not next to $H$: dead. Going to $111$ gives $101$, then $001$, then home: $1$ tour.
 - To $111$: from there $011$ or $101$. From $011$, the corners $010$, $001$ and $101$ remain; going to $010$ is stuck at once, and going to $001$ leads to $101$, which is stuck with $010$ unvisited: dead. From $101$ the bug is forced through $001$, $011$, $010$ and home: $1$ tour.
 
 So each start gives $2$ tours, and the answer is $6\cdot2=12$: (C).`
@@ -567,7 +567,7 @@ The total is $22680$.`
     "r-amc23": {
       kind: "practice", slug: "2023-amc-10a-20",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Colour the upper left $2\times2$ block first: $4!=24$ ways, say $a,b$ in the top row and $c,d$ below. The upper right block forces the two right-hand cells of the top two rows to be $a$ and $c$ in some order, and the lower left block forces the two left-hand cells of the bottom row to be $a$ and $b$ in some order. The lower right block holds $d$, the right-hand cell of the middle row and the middle cell of the bottom row; these must differ, which fails only when both are $a$. Of the $4$ combinations, $3$ remain, and the corner is then forced. So $24\cdot3=72$: (D).`
+      solution: String.raw`Color the upper left $2\times2$ block first: $4!=24$ ways, say $a,b$ in the top row and $c,d$ below. The upper right block forces the two right-hand cells of the top two rows to be $a$ and $c$ in some order, and the lower left block forces the two left-hand cells of the bottom row to be $a$ and $b$ in some order. The lower right block holds $d$, the right-hand cell of the middle row and the middle cell of the bottom row; these must differ, which fails only when both are $a$. Of the $4$ combinations, $3$ remain, and the corner is then forced. So $24\cdot3=72$: (D).`
     },
     "r-amc01b": {
       kind: "practice", slug: "2001-amc-8-23",
@@ -678,7 +678,7 @@ The total is $16+18+24+168=226$: (A).`
       kind: "practice", slug: "2025-amc-10a-24",
       hints: [String.raw`Where can the smallest digit of a fair number stand?`],
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The smallest digit of a fair number must stand at an end: anywhere else its two neighbours are greater. Removing it leaves a fair number, and conversely, putting a new smallest digit at either end of a fair number keeps it fair. So a fair number with $k$ given digits is built from the largest by placing each smaller digit at the left or right end, $2^{k-1}$ ways (the largest digit needs no choice). The total is
+      solution: String.raw`The smallest digit of a fair number must stand at an end: anywhere else its two neighbors are greater. Removing it leaves a fair number, and conversely, putting a new smallest digit at either end of a fair number keeps it fair. So a fair number with $k$ given digits is built from the largest by placing each smaller digit at the left or right end, $2^{k-1}$ ways (the largest digit needs no choice). The total is
 $$\sum_{k=1}^{9}\binom9k2^{k-1}=\frac{3^9-1}2=9841:$$
 (C). The fair numbers are those whose digits rise and then fall.`
     },

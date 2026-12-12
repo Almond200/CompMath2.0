@@ -20,7 +20,7 @@ Section C2.4.1 makes that argument precise and shows how to design the boxes. Se
 
 - Statements, implications, counterexamples and contrapositives (C1.10).
 - Remainders and congruences modulo $m$, floors and ceilings, divisibility (N1).
-- Sets, subsets and mappings (A2.1); organised casework (C2.1).`
+- Sets, subsets and mappings (A2.1); organized casework (C2.1).`
   },
   sections: {
     "C2.4.1": {
@@ -165,15 +165,15 @@ If every move of a process decreases a quantity that is always a nonnegative int
 
 __Proof.__ Each move lowers the quantity by at least $1$, and it can never go below $0$. After $m$ moves it is at most its starting value minus $m$, so $m$ is at most the starting value. $\square$
 
-### Colourings
+### Colorings
 
-Colouring a board is a way of finding an invariant. Each piece covers squares of known colours, so the colour counts of the region it tiles are fixed.
+Coloring a board is a way of finding an invariant. Each piece covers squares of known colors, so the color counts of the region it tiles are fixed.
 
 {{item:c-board}}
 
 {{fig:board}}
 
-The count fails for the board in {{ref:fig:board}}. Every domino covers one square of each colour, so $31$ dominoes cover $31$ of each, but the board has $30$ and $32$. Removing two squares of __different__ colours passes the colour test. It turns out such a board can always be tiled, but that needs a construction, not the invariant.
+The count fails for the board in {{ref:fig:board}}. Every domino covers one square of each color, so $31$ dominoes cover $31$ of each, but the board has $30$ and $32$. Removing two squares of __different__ colors passes the color test. It turns out such a board can always be tiled, but that needs a construction, not the invariant.
 
 {{item:ex-swaps}}
 
@@ -262,7 +262,7 @@ A bound and a construction that meet are a complete answer. When they do not mee
 - The pigeonhole principle: $N$ objects in $k$ boxes put at least $\lceil N/k\rceil$ in some box, and numbers with sum $T$ include one at least $T/k$. The boxes are designed from the conclusion: remainders, equal or opposite remainders, intervals, regions.
 - Partial sums turn blocks of consecutive terms into differences. Any $n$ integers have a block with sum divisible by $n$, and the bound $n$ is sharp. A shifted copy of the partial sums finds a block with an exact sum.
 - A finite set has extreme elements, and a set of positive integers has a least one. A largest, smallest or closest object, or a smallest counterexample, often carries the proof. Extremal labels, compared by pigeonhole, give the Erdős–Szekeres theorem.
-- An invariant proves that a position cannot be reached. A decreasing nonnegative integer proves that a process stops. Colourings supply invariants for boards.
+- An invariant proves that a position cannot be reached. A decreasing nonnegative integer proves that a process stops. Colorings supply invariants for boards.
 - "The least number that guarantees" and "the most possible" each need a bound and a construction that meet.
 
 ### Signals to look for
@@ -271,7 +271,7 @@ A bound and a construction that meet are a complete answer. When they do not mee
 - "The least number to be sure": find the largest configuration that fails, then add one.
 - A sum of consecutive terms, or a total over days: partial sums, and two with the same remainder or a fixed difference.
 - "Show there is one with ..." for a finite collection: take the largest or smallest and argue by contradiction.
-- A process with moves: look for what does not change (parity, a sum, a colour count, a residue). If the question is whether it stops, look for what always decreases.
+- A process with moves: look for what does not change (parity, a sum, a color count, a residue). If the question is whether it stops, look for what always decreases.
 - "Largest subset with no two ...": partition into pairs or chains, bound each part, then choose from every part at once.
 
 ### Where this goes next
@@ -322,7 +322,7 @@ With $7$ integers and $6$ boxes, two share a box, so $n=7$ is enough. Six are no
       title: "Regions as boxes",
       solution: String.raw`Cut the square into four squares of side $\frac12$ by its two midlines. Each of the five points lies in at least one of these closed squares, so two of the points lie in the same small square ({{ref:thm-php}}). Two points of a square of side $\frac12$ are at most its diagonal, $\frac{\sqrt2}2$, apart. So a pair at distance at most $\frac{\sqrt2}2$ can always be found.
 
-No smaller number works. Take the four corners and the centre, as in {{ref:fig:square5}}: the centre is $\frac{\sqrt2}2$ from each corner, and the corners are at least $1$ apart, so no pair is closer than $\frac{\sqrt2}2$. Hence $a=\frac{\sqrt2}2$, (B).`
+No smaller number works. Take the four corners and the center, as in {{ref:fig:square5}}: the center is $\frac{\sqrt2}2$ from each corner, and the corners are at least $1$ apart, so no pair is closer than $\frac{\sqrt2}2$. Hence $a=\frac{\sqrt2}2$, (B).`
     },
     "p-smt19": {
       kind: "practice", slug: "2019-smt-general-3",
@@ -354,11 +354,11 @@ So $1015$ integers are enough. The $1014$ integers $0,1,2,\dots,1013$ are not: a
     },
     "p-lehigh02": {
       kind: "practice", slug: "2002-lehigh-math-contest-39",
-      hints: [String.raw`If no number of travellers occurred at three destinations, how small could the total be?`],
+      hints: [String.raw`If no number of travelers occurred at three destinations, how small could the total be?`],
       answer: "3", prompt: "Enter the integer answer.",
-      solution: String.raw`Suppose no three destinations receive the same number of travellers, so every number occurs at most twice among the $100$ destinations. The total is smallest when the numbers are as small as possible: $0,0,1,1,\dots,49,49$, with total $2(0+1+\dots+49)=2450$. That is more than $1800$, so some number occurs at three destinations, and $d\ge3$.
+      solution: String.raw`Suppose no three destinations receive the same number of travelers, so every number occurs at most twice among the $100$ destinations. The total is smallest when the numbers are as small as possible: $0,0,1,1,\dots,49,49$, with total $2(0+1+\dots+49)=2450$. That is more than $1800$, so some number occurs at three destinations, and $d\ge3$.
 
-Four is not forced. Give $0,1,\dots,32$ travellers to three destinations each, which is $99$ destinations and $3(0+1+\dots+32)=1584$ travellers, and the remaining $216$ travellers to the last destination. No number occurs four times. So $d=3$.`
+Four is not forced. Give $0,1,\dots,32$ travelers to three destinations each, which is $99$ destinations and $3(0+1+\dots+32)=1584$ travelers, and the remaining $216$ travelers to the last destination. No number occurs four times. So $d=3$.`
     },
     "c-block": {
       kind: "checkpoint",
@@ -478,9 +478,9 @@ Now suppose the total $W$ is more than $30$. Among all divisions into two groups
     },
     "c-board": {
       kind: "checkpoint",
-      q: String.raw`Two opposite corner squares are removed from an $8\times8$ chessboard. The remaining $62$ squares are coloured as on a chessboard. How many more squares does one colour have than the other?`,
+      q: String.raw`Two opposite corner squares are removed from an $8\times8$ chessboard. The remaining $62$ squares are colored as on a chessboard. How many more squares does one color have than the other?`,
       answer: "2",
-      solution: String.raw`Opposite corners have the same colour (their row and column numbers have the same parity). The board had $32$ of each colour, so $30$ of that colour and $32$ of the other remain. The difference is $2$.`
+      solution: String.raw`Opposite corners have the same color (their row and column numbers have the same parity). The board had $32$ of each color, so $30$ of that color and $32$ of the other remain. The difference is $2$.`
     },
     "ex-swaps": {
       kind: "example", slug: "2024-amc-10a-6",
@@ -565,7 +565,7 @@ put every one of the $15$ pairs on a team together at least once. The answer is 
     "p-hmmt23": {
       kind: "practice", slug: "2023-hmmt-november-theme-3",
       answer: "7", prompt: "Enter the integer answer.",
-      solution: String.raw`Pairs form within a reputation or between neighbouring reputations. Go up from reputation $1$: pair people of the same reputation, and pair a leftover person with someone of the next reputation if there is one. A leftover stays unpaired only when the next reputation is empty. So at most one person is unpaired for each run of consecutive nonempty reputations. Five reputations have at most three runs (for example $1$, $3$, $5$), so at most $3$ people are unpaired and at least $\frac{17-3}2=7$ pairs form.
+      solution: String.raw`Pairs form within a reputation or between neighboring reputations. Go up from reputation $1$: pair people of the same reputation, and pair a leftover person with someone of the next reputation if there is one. A leftover stays unpaired only when the next reputation is empty. So at most one person is unpaired for each run of consecutive nonempty reputations. Five reputations have at most three runs (for example $1$, $3$, $5$), so at most $3$ people are unpaired and at least $\frac{17-3}2=7$ pairs form.
 
 Seven is the most that is certain: with $1$, $15$ and $1$ people of reputations $1$, $3$ and $5$, the two outsiders cannot be paired and the $15$ form only $7$ pairs. The answer is $7$.`
     },
@@ -576,7 +576,7 @@ Seven is the most that is certain: with $1$, $15$ and $1$ people of reputations 
 $$\begin{aligned}&\{(1,1),(1,2)\},\quad \{(1,3),(2,3)\},\\&\{(3,3),(3,2)\},\quad \{(3,1),(2,1)\},\end{aligned}$$
 written as (row, column), have no square in common. If every answer is "no", three guesses meet at most three of them, and the hidden rectangle may be the fourth.
 
-Four turns are enough: guess the middle square of each side. Colour the grid like a chessboard with the corners dark. The four side middles are exactly the light squares, and every $2\times1$ rectangle covers one light and one dark square. So one of the guesses is covered. The answer is $4$, (C).`
+Four turns are enough: guess the middle square of each side. Color the grid like a chessboard with the corners dark. The four side middles are exactly the light squares, and every $2\times1$ rectangle covers one light and one dark square. So one of the guesses is covered. The answer is $4$, (C).`
     },
     "p-amc8": {
       kind: "practice", slug: "2024-amc-8-16",
@@ -587,11 +587,11 @@ Eleven is reached: put the $27$ multiples of $3$ in a block of $5$ rows and $6$ 
     },
     "p-duke17": {
       kind: "practice", slug: "2017-duke-math-meet-individual-5",
-      hints: [String.raw`Group the coloured squares that share a row or a column. How many rows and columns can a group of $j$ coloured squares meet?`],
+      hints: [String.raw`Group the colored squares that share a row or a column. How many rows and columns can a group of $j$ colored squares meet?`],
       answer: "8", prompt: "Enter the integer answer.",
-      solution: String.raw`Join two coloured squares when they share a row or a column, and split the coloured squares into connected groups. A group of $j$ squares meets at most $j+1$ rows and columns in all: start from one square, which meets one row and one column, and add the others one at a time, each joined to a square already added, so each adds at most one new row or column. By the second condition every group has $j\ge2$ squares, so $j+1\le\frac32j$. All $12$ rows and columns must be met, so the number $s$ of coloured squares satisfies $\frac32s\ge12$, and $s\ge8$.
+      solution: String.raw`Join two colored squares when they share a row or a column, and split the colored squares into connected groups. A group of $j$ squares meets at most $j+1$ rows and columns in all: start from one square, which meets one row and one column, and add the others one at a time, each joined to a square already added, so each adds at most one new row or column. By the second condition every group has $j\ge2$ squares, so $j+1\le\frac32j$. All $12$ rows and columns must be met, so the number $s$ of colored squares satisfies $\frac32s\ge12$, and $s\ge8$.
 
-Eight are enough. Colour the squares $(1,1),(2,1)$, then $(3,2),(4,2)$, then $(5,3),(5,4)$, then $(6,5),(6,6)$, written as (row, column). Each square shares a row or a column with its partner, and every row and every column is met. The answer is $8$.`
+Eight are enough. Color the squares $(1,1),(2,1)$, then $(3,2),(4,2)$, then $(5,3),(5,4)$, then $(6,5),(6,6)$, written as (row, column). Each square shares a row or a column with its partner, and every row and every column is met. The answer is $8$.`
     },
     "c-pair": {
       kind: "checkpoint",
@@ -654,7 +654,7 @@ One multiple of $7$ with all of classes $1$, $2$ and $3$ reaches $23$: two numbe
       kind: "practice", slug: "1990-ahsme-29",
       hints: [String.raw`Group the numbers into chains $m,3m,9m,\dots$ with $m$ not divisible by $3$.`],
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Each number is $3^a m$ with $3\nmid m$, so the numbers fall into chains $m,3m,9m,\dots$. Inside a chain, a member and the next one cannot both be chosen, and members of different chains are never in ratio $3$. From a chain of length $L$ at most $\lceil L/2\rceil$ can be chosen (no two neighbours), and taking the first, third, fifth members reaches it. Count the chains by length:
+      solution: String.raw`Each number is $3^a m$ with $3\nmid m$, so the numbers fall into chains $m,3m,9m,\dots$. Inside a chain, a member and the next one cannot both be chosen, and members of different chains are never in ratio $3$. From a chain of length $L$ at most $\lceil L/2\rceil$ can be chosen (no two neighbors), and taking the first, third, fifth members reaches it. Count the chains by length:
 - length $5$: $m=1$ ($1,3,9,27,81$), contributing $3$;
 - length $4$: $m=2$ ($2,6,18,54$), contributing $2$;
 - length $3$: $m$ from $4$ to $11$ not divisible by $3$, that is $4,5,7,8,10,11$, contributing $2$ each, $12$;
@@ -671,7 +671,7 @@ The total is $3+2+12+14+45=76$, (D).`
     "r-amc8-05": {
       kind: "practice", slug: "2005-amc-8-16",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Twelve socks can fail, four of each colour. A $13$th sock gives some colour $\lceil13/3\rceil=5$ socks by {{ref:thm-php}}. The answer is $13$, (D).`
+      solution: String.raw`Twelve socks can fail, four of each color. A $13$th sock gives some color $\lceil13/3\rceil=5$ socks by {{ref:thm-php}}. The answer is $13$, (D).`
     },
     "r-amc8-18": {
       kind: "practice", slug: "2018-amc-8-19",
@@ -686,7 +686,7 @@ The total is $3+2+12+14+45=76$, (D).`
     "r-amc16": {
       kind: "practice", slug: "2016-amc-10b-15",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Colour the grid like a chessboard, with the corners and the centre one colour (five squares) and the edge-middle squares the other (four). Consecutive numbers are in adjacent squares, which have different colours, so the numbers alternate colours. Nine numbers alternate starting and ending on the five-square colour, so the odd numbers $1,3,5,7,9$ fill the corners and the centre. The corners add up to $18$, so the centre is $1+3+5+7+9-18=7$, (C).`
+      solution: String.raw`Color the grid like a chessboard, with the corners and the center one color (five squares) and the edge-middle squares the other (four). Consecutive numbers are in adjacent squares, which have different colors, so the numbers alternate colors. Nine numbers alternate starting and ending on the five-square color, so the odd numbers $1,3,5,7,9$ fill the corners and the center. The corners add up to $18$, so the center is $1+3+5+7+9-18=7$, (C).`
     },
     "r-amc8-25": {
       kind: "practice", slug: "2025-amc-8-16",
@@ -696,7 +696,7 @@ The total is $3+2+12+14+45=76$, (D).`
     "r-ahsme86": {
       kind: "practice", slug: "1986-ahsme-17",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Each colour leaves at most one sock out of its pairs, so $s$ socks make at least $\frac{s-4}2$ pairs. For $s=23$ that is $9.5$, so at least $10$ pairs. Twenty-two socks are not enough: $19$ red socks and one each of green, blue and black make only $9$ pairs. The answer is $23$, (B).`
+      solution: String.raw`Each color leaves at most one sock out of its pairs, so $s$ socks make at least $\frac{s-4}2$ pairs. For $s=23$ that is $9.5$, so at least $10$ pairs. Twenty-two socks are not enough: $19$ red socks and one each of green, blue and black make only $9$ pairs. The answer is $23$, (B).`
     },
     "r-umd03": {
       kind: "practice", slug: "2003-umd-hsmc-part-i-25",
@@ -719,12 +719,12 @@ Twelve is reached, for example with rows $\{1,2,3\},\{1,4,5\},\{2,4\},\{3,5\},\{
     },
     "r-circle": {
       kind: "practice",
-      problem: String.raw`The numbers $1,2,\dots,10$ are placed around a circle in some order. What is the largest $k$ such that, in every placement, some three neighbouring numbers have sum at least $k$?`,
+      problem: String.raw`The numbers $1,2,\dots,10$ are placed around a circle in some order. What is the largest $k$ such that, in every placement, some three neighboring numbers have sum at least $k$?`,
       hints: [String.raw`Averaging over all ten triples gives $16.5$. Which triples should be averaged instead?`],
       answer: "18", prompt: "Enter the integer answer.",
-      solution: String.raw`Remove the $1$ from the circle. The other nine places, read around the circle from the place after $1$, form three blocks of three neighbouring places with total $2+3+\dots+10=54$. By {{ref:cor-avg}} one block has sum at least $18$. So $k\ge18$.
+      solution: String.raw`Remove the $1$ from the circle. The other nine places, read around the circle from the place after $1$, form three blocks of three neighboring places with total $2+3+\dots+10=54$. By {{ref:cor-avg}} one block has sum at least $18$. So $k\ge18$.
 
-The placement $10,1,4,9,5,3,7,8,2,6$ has neighbouring sums $15,14,18,17,15,18,17,16,18,17$ going around, never more than $18$. So $k=18$.
+The placement $10,1,4,9,5,3,7,8,2,6$ has neighboring sums $15,14,18,17,15,18,17,16,18,17$ going around, never more than $18$. So $k=18$.
 
 Averaging over all ten triples only gives $\frac{3\cdot55}{10}=16.5$, so some triple has sum at least $17$; that bound is true but not sharp. Choosing the blocks well gives the right answer.`
     },
@@ -743,7 +743,7 @@ Fifteen are not always enough. Let $62$ of the cows be all enemies of each other
     },
     "ch-hmmt05": {
       kind: "practice", slug: "2005-hmmt-february-combinatorics-7",
-      hints: [String.raw`Bishops on white squares never share a diagonal with bishops on black squares. Count the diagonals of each colour.`],
+      hints: [String.raw`Bishops on white squares never share a diagonal with bishops on black squares. Count the diagonals of each color.`],
       answer: "38", prompt: "Enter the integer answer.",
       solution: String.raw`Each of the two diagonal directions has $15$ diagonals, of lengths $1,2,3,\dots,8,\dots,3,2,1$. A diagonal of length $L$ holds at most $\min(L,3)$ bishops, so the bishops number at most $1+2+3\cdot11+2+1=39$.
 
@@ -755,7 +755,7 @@ Thirty-eight is possible. Put bishops on all $28$ squares of the border. A diago
       kind: "practice", slug: "1989-aime-13",
       hints: [String.raw`Look at blocks of $11$ consecutive integers.`],
       answer: "905", prompt: "Enter the integer answer.",
-      solution: String.raw`First, a block of $11$ consecutive integers contains at most $5$ members of $S$. Shift the block to $\{0,1,\dots,10\}$ and arrange it in the cycle $0,4,8,1,5,9,2,6,10,3,7$, each number $4$ more than the one before modulo $11$. Neighbours in this cycle differ by $4$ or by $7$, so $S$ contains no two neighbours, and a cycle of $11$ allows at most $5$ such members.
+      solution: String.raw`First, a block of $11$ consecutive integers contains at most $5$ members of $S$. Shift the block to $\{0,1,\dots,10\}$ and arrange it in the cycle $0,4,8,1,5,9,2,6,10,3,7$, each number $4$ more than the one before modulo $11$. Neighbors in this cycle differ by $4$ or by $7$, so $S$ contains no two neighbors, and a cycle of $11$ allows at most $5$ such members.
 
 Since $1989=11\cdot180+9$, the numbers $1,\dots,1980$ form $180$ blocks, holding at most $900$ members. The last $9$ numbers $1981,\dots,1989$ lie in the block $1981,\dots,1991$ of $11$ consecutive integers, so they hold at most $5$. So $|S|\le905$.
 

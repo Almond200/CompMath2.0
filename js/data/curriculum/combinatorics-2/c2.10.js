@@ -8,7 +8,7 @@ window.MATH_CURRICULUM["combinatorics-2/C2.10"] = {
   opening: {
     body: String.raw`{{item:open-hats}}
 
-The long way is to find the whole distribution: the probability that exactly $k$ people get their own hat is a derangement count (C2.2.6) divided by $10!$, and the expected value is $\sum_k k\,P(\text{exactly }k)$. That works, and it gives $1$. But the answer is $1$ for every number of people, which asks for a reason. Here it is. Let $X_i$ be $1$ if person $i$ gets their own hat and $0$ otherwise. The number of matches is $X_1+\dots+X_{10}$, each $X_i$ has expected value $\frac1{10}$, and the expected value of a sum is the sum of the expected values, although the $X_i$ are far from independent. So the answer is $10\cdot\frac1{10}=1$.
+The long way is to find the whole distribution: the probability that exactly $k$ people get their own hat is a derangement count (C2.2.6) divided by $10!$, and the expected value is $\sum_k k\,P(\text{exactly }k)$. That works, and it gives $1$. But the answer is $1$ for every number of people, which asks for a reason, and the solution above gives it: the number of matches is $X_1+\dots+X_{10}$, and the expected value of a sum is the sum of the expected values, although the $X_i$ are far from independent.
 
 This chapter is about computing averages without computing distributions. Two tools do almost all of the work. The first is __linearity__: split the quantity into simple pieces, often one piece for each place where something can happen, and add their averages. The second is __conditioning on the first step__: when a process runs until something happens, the expected remaining time from each situation satisfies an equation, and the situations are the states of C2.6.
 
@@ -487,7 +487,7 @@ $$7+\frac12(5+1+12+5)=7+\frac{23}2=\frac{37}2.$$`
     },
     "p-amc26": {
       kind: "practice", slug: "2026-amc-10b-23",
-      answer: "D", prompt: "Choose the letter.",
+      answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Use one indicator for each of the $6$ faces. A face has $4$ vertices, each blue with probability $\frac13$ independently. It has at most one blue vertex with probability $\bigl(\frac23\bigr)^4+4\cdot\frac13\bigl(\frac23\bigr)^3=\frac{16}{81}+\frac{32}{81}=\frac{48}{81}=\frac{16}{27}$, so at least two with probability $\frac{11}{27}$. The expected number of faces is $6\cdot\frac{11}{27}=\frac{22}9$: (D).`
     },
     "p-hmmt26": {
@@ -500,7 +500,7 @@ $$7+\frac12(5+1+12+5)=7+\frac{23}2=\frac{37}2.$$`
       answer: "35/1296", prompt: "Enter the expected number.",
       solution: String.raw`A run of exactly three sixes occupies rolls $i,i+1,i+2$ for some $1\le i\le8$, with the rolls just outside (where they exist) not sixes. Use one indicator for each $i$.
 
-For $i=1$ and $i=8$ only one neighbour exists: probability $\bigl(\frac16\bigr)^3\cdot\frac56=\frac5{1296}$. For $2\le i\le7$ both neighbours must fail: $\bigl(\frac16\bigr)^3\bigl(\frac56\bigr)^2=\frac{25}{7776}$. The expected number is
+For $i=1$ and $i=8$ only one neighbor exists: probability $\bigl(\frac16\bigr)^3\cdot\frac56=\frac5{1296}$. For $2\le i\le7$ both neighbors must fail: $\bigl(\frac16\bigr)^3\bigl(\frac56\bigr)^2=\frac{25}{7776}$. The expected number is
 $$\begin{aligned}2\cdot\frac5{1296}+6\cdot\frac{25}{7776}&=\frac{10}{1296}+\frac{25}{1296}\\&=\frac{35}{1296}.\end{aligned}$$`
     },
     "c-six": {
@@ -596,10 +596,10 @@ __Solve.__ Substituting, $a_0=0.36+0.24a_0+0.24a_0$, so $0.52\,a_0=0.36$ and $a_
     },
     "ex-smt12": {
       kind: "example", slug: "2012-smt-general-18",
-      title: "Walking to the centre",
-      solution: String.raw`__Merge by symmetry.__ The symmetries of the square permute the corners and permute the edge squares, so only three states matter: a corner $C$, an edge square $E$, and the centre, which is terminal. From any square the centre is at most $2$ moves away and each move has probability at least $\frac14$, so {{ref:lem-finite}} applies.
+      title: "Walking to the center",
+      solution: String.raw`__Merge by symmetry.__ The symmetries of the square permute the corners and permute the edge squares, so only three states matter: a corner $C$, an edge square $E$, and the center, which is terminal. From any square the center is at most $2$ moves away and each move has probability at least $\frac14$, so {{ref:lem-finite}} applies.
 
-__Equations.__ Both neighbours of a corner are edge squares; an edge square has three neighbours, two corners and the centre. So
+__Equations.__ Both neighbors of a corner are edge squares; an edge square has three neighbors, two corners and the center. So
 $$m_C=1+m_E,\qquad m_E=1+\frac23m_C.$$
 
 __Solve.__ $m_C=2+\frac23m_C$, so $m_C=6$ minutes.`
@@ -613,22 +613,22 @@ and $p+q=107$.`
     },
     "p-amc25": {
       kind: "practice", slug: "2025-amc-10b-24",
-      answer: "E", prompt: "Choose the letter.",
+      answer: "E", prompt: "Enter the letter of your choice.",
       solution: String.raw`The frog vanishes with probability at least $\frac12$ at every hop, so {{ref:lem-finite}} applies with $L=1$. Let $a_n$ be the probability of reaching $4$ from $n$, with $a_4=1$:
 $$\begin{gathered}a_0=\tfrac12a_1,\\a_n=\tfrac14(a_{n-1}+a_{n+1})\quad(n=1,2,3).\end{gathered}$$
 In terms of $a_1$: the equation at $1$ gives $4a_1=\frac12a_1+a_2$, so $a_2=\frac72a_1$; the equation at $2$ gives $a_3=4a_2-a_1=13a_1$; the equation at $3$ gives $52a_1=\frac72a_1+1$, so $a_1=\frac2{97}$ and $a_0=\frac1{97}$: (E).`
     },
     "p-ahsme81": {
       kind: "practice", slug: "1981-ahsme-26",
-      answer: "D", prompt: "Choose the letter.",
+      answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Let $c$ be the probability that Carol is first. Partition by the first round of three tosses. Carol wins in that round if Alice and Bob miss and she hits: $\bigl(\frac56\bigr)^2\frac16=\frac{25}{216}$. If all three miss, probability $\frac{125}{216}$, the game starts afresh. So $c=\frac{25}{216}+\frac{125}{216}c$, giving $c=\frac{25}{91}$: (D).`
     },
     "p-amc17": {
       kind: "practice", slug: "2017-amc-12a-22",
-      answer: "E", prompt: "Choose the letter.",
+      answer: "E", prompt: "Enter the letter of your choice.",
       solution: String.raw`The particle lives on the $9$ points with $|x|,|y|\le1$ until it steps onto the square. By symmetry there are three states: the origin $O$, an edge point $E$ such as $(1,0)$, and a corner point $K$ such as $(1,1)$. From any of them, two steps outward reach the square, so {{ref:lem-finite}} applies.
 
-From $K=(1,1)$ the eight neighbours are the corner $(2,2)$, four side points, two edge points and $O$; from $E=(1,0)$ they are three side points, two corner points $K$, two edge points and $O$; from $O$ they are four $E$ and four $K$. With $o,e,k$ the probabilities of reaching a corner,
+From $K=(1,1)$ the eight neighbors are the corner $(2,2)$, four side points, two edge points and $O$; from $E=(1,0)$ they are three side points, two corner points $K$, two edge points and $O$; from $O$ they are four $E$ and four $K$. With $o,e,k$ the probabilities of reaching a corner,
 $$\begin{gathered}o=\tfrac{e+k}2,\\k=\tfrac18+\tfrac28e+\tfrac18o,\\e=\tfrac28k+\tfrac28e+\tfrac18o.\end{gathered}$$
 The third gives $6e=2k+o$, and with the first, $e=\frac5{11}k$ and $o=\frac8{11}k$. The second then gives $8k=1+\frac{18}{11}k$, so $k=\frac{11}{70}$ and $o=\frac4{35}$. So $m+n=39$: (E).`
     },
@@ -785,7 +785,7 @@ __The sixteen strings.__ Exchanging $0$ and $1$ does not change the waiting time
 | $0110$ | $0,1,1,0$ | $2,2,4,10$ | $18$ |
 | $0111$ | $0,1,1,1$ | $2,2,4,8$ | $16$ |
 
-For example, for $0010$ the wrong bit in state $2$ gives $001$, whose longest final block beginning $0010$ is $00$, so $f(2)=2$ and $D_2=2$; in state $3$ it gives $0011$, and $f(3)=0$, so $D_3=2+D_0+D_1+D_2=10$.
+For example, for $0010$ the wrong bit in state $2$ gives $000$, whose longest final block beginning $0010$ is $00$, so $f(2)=2$ and $D_2=2$; in state $3$ it gives $0011$, and $f(3)=0$, so $D_3=2+D_0+D_1+D_2=10$.
 
 The eight values sum to $30+3\cdot16+3\cdot18+20=152$, so the average over all sixteen strings is $\frac{2\cdot152}{16}=19$.`
     },
@@ -821,10 +821,10 @@ The last new day alone takes $7$ people on average.`
     },
     "ex-aime23": {
       kind: "example", slug: "2023-aime-i-6",
-      title: "Guessing the colours",
+      title: "Guessing the colors",
       solution: String.raw`__States.__ What matters before each guess is how many red and black cards remain, $(r,b)$. Let $V(r,b)$ be the largest expected number of correct guesses still to come.
 
-__The best guess.__ Guessing red is right with probability $\frac r{r+b}$, and the card revealed, hence the next state, does not depend on the guess. So the guess affects only the current card, and the best guess is the colour with more cards left (either one on a tie):
+__The best guess.__ Guessing red is right with probability $\frac r{r+b}$, and the card revealed, hence the next state, does not depend on the guess. So the guess affects only the current card, and the best guess is the color with more cards left (either one on a tie):
 $$\begin{aligned}V(r,b)=\frac{\max(r,b)}{r+b}&+\frac r{r+b}V(r-1,b)\\&+\frac b{r+b}V(r,b-1).\end{aligned}$$
 
 __Fill the table.__ $V(k,0)=V(0,k)=k$; $V(1,1)=\frac32$; $V(2,1)=\frac23+\frac23\cdot\frac32+\frac13\cdot2=\frac73$; $V(2,2)=\frac12+\frac73=\frac{17}6$; $V(3,1)=\frac34+\frac34\cdot\frac73+\frac14\cdot3=\frac{13}4$; $V(3,2)=\frac35+\frac35\cdot\frac{17}6+\frac25\cdot\frac{13}4=\frac{18}5$; and $V(3,3)=\frac12+\frac{18}5=\frac{41}{10}$. So $m+n=51$.`
@@ -842,7 +842,7 @@ __Fill the table.__ $V(k,0)=V(0,k)=k$; $V(1,1)=\frac32$; $V(2,1)=\frac23+\frac23
     "p-mmaths15": {
       kind: "practice", slug: "2015-mmaths-individual-4",
       answer: "137/12", prompt: "Enter the expected number of selections.",
-      solution: String.raw`Each selection shows each of the $5$ colours with probability $\frac15$, independently, so by {{ref:thm-coupon}} the expected number is $5\bigl(1+\frac12+\frac13+\frac14+\frac15\bigr)=5\cdot\frac{137}{60}=\frac{137}{12}$.`
+      solution: String.raw`Each selection shows each of the $5$ colors with probability $\frac15$, independently, so by {{ref:thm-coupon}} the expected number is $5\bigl(1+\frac12+\frac13+\frac14+\frac15\bigr)=5\cdot\frac{137}{60}=\frac{137}{12}$.`
     },
     "p-pumac12": {
       kind: "practice", slug: "2012-pumac-division-a-combinatorics-5",
@@ -863,7 +863,7 @@ and $m+n=137$.`
     },
     "r-amc25a": {
       kind: "practice", slug: "2025-amc-10a-16",
-      answer: "D", prompt: "Choose the letter.",
+      answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Of the $27$ equally likely placements, $3$ put all coins in one jar (largest count $3$), $6$ put one coin in each jar (largest count $1$), and the other $18$ have largest count $2$. The expected value is $\frac{3\cdot3+6\cdot1+18\cdot2}{27}=\frac{51}{27}=\frac{17}9$: (D).`
     },
     "r-pumac15": {
@@ -894,7 +894,7 @@ Then $p_k-\frac12=-\frac13\bigl(p_{k-1}-\frac12\bigr)$, so $p_6-\frac12=\bigl(-\
     "r-bmt18": {
       kind: "practice", slug: "2018-bmt-discrete-math-8",
       answer: "25/9", prompt: "Enter the expected distance.",
-      solution: String.raw`__The last person is uniform.__ Fix a person $x\ne$ Moor, with neighbours $x^-$ and $x^+$. The bottle reaches one of the neighbours before $x$, since it must pass through one to reach $x$; say $x^-$ comes first. At that moment $x$ is last exactly when the bottle then reaches $x^+$ before $x$. Going round the table away from $x$, $x^+$ is $8$ passes from $x^-$, while $x$ is $1$ pass away, so by {{ref:thm-ruin}} this has probability $\frac19$. The same holds if $x^+$ comes first. So each of the $9$ others is last with probability $\frac19$.
+      solution: String.raw`__The last person is uniform.__ Fix a person $x\ne$ Moor, with neighbors $x^-$ and $x^+$. The bottle reaches one of the neighbors before $x$, since it must pass through one to reach $x$; say $x^-$ comes first. At that moment $x$ is last exactly when the bottle then reaches $x^+$ before $x$. Going round the table away from $x$, $x^+$ is $8$ passes from $x^-$, while $x$ is $1$ pass away, so by {{ref:thm-ruin}} this has probability $\frac19$. The same holds if $x^+$ comes first. So each of the $9$ others is last with probability $\frac19$.
 
 The distances of the $9$ others from Moor are $1,2,3,4,5,4,3,2,1$, so the expected distance is $\frac{25}9$.`
     },
@@ -934,8 +934,8 @@ So $100m+n=754$.`
     },
     "r-method": {
       kind: "practice", proof: true,
-      problem: String.raw`Prove that the edges of the complete graph on $n$ vertices can be coloured red and blue so that at most $\frac14\binom n3$ of its triangles have all three edges the same colour.`,
-      solution: String.raw`Colour each edge red or blue by an independent fair coin. A given triangle is monochromatic when its three edges are all red or all blue, with probability $2\cdot\bigl(\frac12\bigr)^3=\frac14$. By {{ref:thm-ind}} the expected number of monochromatic triangles is $\frac14\binom n3$. By {{ref:lem-avg}} some colouring has at most this many. $\square$`
+      problem: String.raw`Prove that the edges of the complete graph on $n$ vertices can be colored red and blue so that at most $\frac14\binom n3$ of its triangles have all three edges the same color.`,
+      solution: String.raw`Color each edge red or blue by an independent fair coin. A given triangle is monochromatic when its three edges are all red or all blue, with probability $2\cdot\bigl(\frac12\bigr)^3=\frac14$. By {{ref:thm-ind}} the expected number of monochromatic triangles is $\frac14\binom n3$. By {{ref:lem-avg}} some coloring has at most this many. $\square$`
     },
     "ch-aime16": {
       kind: "practice", slug: "2016-aime-i-13",

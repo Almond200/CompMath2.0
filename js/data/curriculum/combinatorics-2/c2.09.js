@@ -8,7 +8,7 @@ window.MATH_CURRICULUM["combinatorics-2/C2.9"] = {
   opening: {
     body: String.raw`{{item:open-cards}}
 
-The tempting answer is $\frac12$: the card is either the red–red card or the red–blue card. But those two cards are not equally likely once a red face is showing. The equally likely outcomes of the experiment are the six pairs (card, side facing up). Three of them show red: both sides of the red–red card and the red side of the red–blue card. In two of those three the hidden side is red. The answer is $\frac23$.
+The tempting answer is $\frac12$: the card is either the red–red card or the red–blue card. But those two cards are not equally likely once a red face is showing: the red–red card shows red whichever side is up, the red–blue card only half the time. So the red–red card is twice as likely, and the answer is $\frac23$.
 
 This chapter is about experiments that happen in stages, and about what a piece of information does to the probabilities. Two habits make the difference. First, name the equally likely outcomes, or the stages and their probabilities, before conditioning: the cards were not the right outcomes, the faces were. Second, write down how the information was obtained, because "a red face is showing" and "the card has a red face" are different events with different answers.
 
@@ -194,7 +194,7 @@ On an interval or a curve, length takes the place of area; in space, volume.
 
 Two numbers chosen independently and uniformly, $x$ from $[a,b]$ and $y$ from $[c,d]$, give a point $(x,y)$ uniform in the rectangle $[a,b]\times[c,d]$. For intervals $I$ and $J$, independence gives $P(x\in I,\ y\in J)=\frac{|I|}{b-a}\cdot\frac{|J|}{d-c}$, which is the area of the small rectangle $I\times J$ divided by the area of the whole; and every region is filled out by small rectangles (C1.6.4). Three independent numbers give a point uniform in a box. A boundary has area $0$, so "$<$" and "$\le$" give the same answer.
 
-The theorem-like part of this section is a warning. "At random" means nothing until we say uniform in what. A point uniform on a circle is uniform in its angle; a point uniform in a disk is not uniform in its distance from the centre, because more area lies far out. The next examples show the area method, and then one question with three different answers.
+The main lesson of this section is a warning. "At random" means nothing until we say uniform in what. A point uniform on a circle is uniform in its angle; a point uniform in a disk is not uniform in its distance from the center, because more area lies far out. The next examples show the area method, and then one question with three different answers.
 
 {{item:c-meet}}
 
@@ -380,12 +380,12 @@ __Bayes.__ The sophomores' share of that is $P(\text{sophomore}\mid\text{Latin})
     },
     "p-amc17": {
       kind: "practice", slug: "2017-amc-10b-11",
-      answer: "D", prompt: "Choose the letter.",
+      answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`The students who say they dislike dancing are $0.6\cdot0.2=0.12$ of the school (they like it) plus $0.4\cdot0.9=0.36$ (they do not), $0.48$ in all. The fraction who actually like it is $\frac{0.12}{0.48}=25\%$, (D).`
     },
     "p-ahsme94": {
       kind: "practice", slug: "1994-ahsme-27",
-      answer: "D", prompt: "Choose the letter.",
+      answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`The popping paths have weights $\frac23\cdot\frac12=\frac13$ (white) and $\frac13\cdot\frac23=\frac29$ (yellow). The kernel was white with probability $\dfrac{1/3}{1/3+2/9}=\dfrac35$, (D).`
     },
     "p-aime16": {
@@ -432,7 +432,7 @@ __The answer.__ $P(X=3)=\binom53\bigl(\frac13\bigr)^3\bigl(\frac23\bigr)^2=10\cd
       kind: "checkpoint",
       q: String.raw`An urn holds $4$ red and $6$ blue balls. Three balls are drawn without replacement. What is the probability that exactly two of them are red?`,
       answer: "3/10",
-      solution: String.raw`By {{ref:thm-hyper}}, $\dfrac{\binom42\binom61}{\binom{10}3}=\dfrac{36}{120}=\dfrac3{10}$. With replacement it would be $\binom32(0.4)^2(0.6)=0.288$: a little less, as the text explains.`
+      solution: String.raw`By {{ref:thm-hyper}}, $\dfrac{\binom42\binom61}{\binom{10}3}=\dfrac{36}{120}=\dfrac3{10}$. With replacement it would be $\binom32(0.4)^2(0.6)=0.288$: a little less, as the next paragraph explains.`
     },
     "ex-aime24": {
       kind: "example", slug: "2024-aime-i-4",
@@ -444,17 +444,17 @@ __Condition.__ The grand prize is contained in the event of a prize, so $P(\text
     },
     "p-ahsme74": {
       kind: "practice", slug: "1974-ahsme-24",
-      answer: "A", prompt: "Choose the letter.",
+      answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`A roll of at least $5$ has probability $\frac13$. By {{ref:thm-binom}} the probability of $5$ or $6$ such rolls in $6$ is $\binom65\bigl(\frac13\bigr)^5\frac23+\bigl(\frac13\bigr)^6=\frac{12}{729}+\frac1{729}=\frac{13}{729}$, (A).`
     },
     "p-amc15": {
       kind: "practice", slug: "2015-amc-12b-17",
-      answer: "D", prompt: "Choose the letter.",
+      answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`By {{ref:cor-ratio}} with $k=2$, $1=\frac{P(X=3)}{P(X=2)}=\frac{n-2}{3}\cdot\frac{1/4}{3/4}=\frac{n-2}9$, so $n=11$, (D).`
     },
     "p-amc10": {
       kind: "practice", slug: "2010-amc-12a-15",
-      answer: "D", prompt: "Choose the letter.",
+      answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`By {{ref:thm-binom}}, $\binom42p^2q^2=\frac16$, so $(pq)^2=\frac1{36}$ and $p(1-p)=\frac16$. Then $p^2-p+\frac16=0$ gives $p=\frac{3\pm\sqrt3}6$, and $p<\frac12$ picks $\frac{3-\sqrt3}6$, (D).`
     },
     "p-aime15": {
@@ -492,7 +492,7 @@ __Condition.__ Both conditions say that neither Zack nor Andrew is on Mihir's te
     },
     "p-ahsme96": {
       kind: "practice", slug: "1996-ahsme-16",
-      answer: "D", prompt: "Choose the letter.",
+      answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`The outcomes in the condition are the triples $(a,b,a+b)$ with $a,b\ge1$ and $a+b\le6$, all equally likely: $\binom62=15$ of them. A $2$ appears when $a=2$ ($4$ triples), or $b=2$ with $a\ne2$ ($3$ more), or $a+b=2$ ($1$ more): $8$. The probability is $\frac8{15}$, (D).`
     },
     "p-aime23": {
@@ -502,8 +502,8 @@ __Condition.__ Both conditions say that neither Zack nor Andrew is on Mihir's te
     },
     "p-socks": {
       kind: "practice", slug: "2026-amc-10a-12",
-      answer: "D", prompt: "Choose the letter.",
-      solution: String.raw`Imagine all $200$ socks removed in a random order. Exactly $2$ are left when the colour of the $198$th sock is used up there, that is, when the last two socks have one colour and the $198$th has the other. By {{ref:thm-exch}}(a), the last three socks are distributed like the first three, so the probability is
+      answer: "D", prompt: "Enter the letter of your choice.",
+      solution: String.raw`Imagine all $200$ socks removed in a random order. Exactly $2$ are left when the color of the $198$th sock is used up there, that is, when the last two socks have one color and the $198$th has the other. By {{ref:thm-exch}}(a), the last three socks are distributed like the first three, so the probability is
 $$2\cdot\frac{100}{200}\cdot\frac{99}{199}\cdot\frac{100}{198}=\frac{50}{199},$$
 (D).`
     },
@@ -526,7 +526,7 @@ taking the positive root as $m<60$. So $m=60-12\sqrt{15}$ and $a+b+c=60+12+15=87
       kind: "example",
       title: "Three random chords",
       problem: String.raw`A chord of a circle of radius $1$ is chosen at random. What is the probability that it is longer than $\sqrt3$, the side of an inscribed equilateral triangle? Answer for three ways of choosing the chord: (a) its two endpoints are independent uniform points of the circle; (b) a radius is chosen, then a point uniform along it, and the chord is the one with that point as its midpoint; (c) its midpoint is a uniform point of the disk.`,
-      solution: String.raw`__The condition.__ A chord at distance $d$ from the centre has length $2\sqrt{1-d^2}$, which exceeds $\sqrt3$ exactly when $d<\frac12$. In terms of the central angle $\theta$ it cuts off, its length is $2\sin\frac\theta2$, which exceeds $\sqrt3$ exactly when $\theta>120^\circ$ (taking $\theta\le180^\circ$).
+      solution: String.raw`__The condition.__ A chord at distance $d$ from the center has length $2\sqrt{1-d^2}$, which exceeds $\sqrt3$ exactly when $d<\frac12$. In terms of the central angle $\theta$ it cuts off, its length is $2\sin\frac\theta2$, which exceeds $\sqrt3$ exactly when $\theta>120^\circ$ (taking $\theta\le180^\circ$).
 
 __(a)__ By rotating, fix the first endpoint. The second is uniform on the circle, and the chord is long when the second endpoint lies on the third of the circle opposite the first: probability $\frac13$.
 
@@ -547,29 +547,29 @@ The same question, with $x,y$ in place of $a,b$, is 2018 AMC 10B Problem 22, whe
     },
     "p-amc17a": {
       kind: "practice", slug: "2017-amc-10a-15",
-      answer: "C", prompt: "Choose the letter.",
+      answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`The point (Chloé, Laurent) is uniform in a $2017\times4034$ rectangle, of area $2\cdot2017^2$. Laurent's number is at most Chloé's in the triangle under the diagonal from $(0,0)$ to $(2017,2017)$, of area $\frac{2017^2}2$, which is a quarter of the rectangle. So the probability is $\frac34$, (C).`
     },
     "p-aime10": {
       kind: "practice", slug: "2010-aime-ii-2",
       answer: "281", prompt: "Enter $m+n$.",
-      solution: String.raw`$d(P)\ge t$ exactly when $P$ lies in the square of side $1-2t$ with the same centre. So $P\bigl(\frac15\le d(P)\le\frac13\bigr)=\bigl(\frac35\bigr)^2-\bigl(\frac13\bigr)^2=\frac{56}{225}$, and $m+n=281$.`
+      solution: String.raw`$d(P)\ge t$ exactly when $P$ lies in the square of side $1-2t$ with the same center. So $P\bigl(\frac15\le d(P)\le\frac13\bigr)=\bigl(\frac35\bigr)^2-\bigl(\frac13\bigr)^2=\frac{56}{225}$, and $m+n=281$.`
     },
     "p-aime20": {
       kind: "practice", slug: "2020-aime-ii-2",
       answer: "171", prompt: "Enter $m+n$.",
-      solution: String.raw`The line of slope $\frac12$ through $\bigl(\frac58,\frac38\bigr)$ is $y=\frac x2+\frac1{16}$. The slope from that point to $P$ is at least $\frac12$ when $P$ is on or above this line to the right of $x=\frac58$, or on or below it to the left. The two areas are
-$$\begin{gathered}\int_{5/8}^{1}\Bigl(\frac{15}{16}-\frac x2\Bigr)dx=\frac{51}{256},\\ \int_0^{5/8}\Bigl(\frac x2+\frac1{16}\Bigr)dx=\frac{35}{256},\end{gathered}$$
-(each is a trapezoid, so the areas can also be read off as width times average height). The probability is $\frac{86}{256}=\frac{43}{128}$, and $m+n=171$.`
+      solution: String.raw`The line of slope $\frac12$ through $\bigl(\frac58,\frac38\bigr)$ is $y=\frac x2+\frac1{16}$. The slope from that point to $P$ is at least $\frac12$ when $P$ is on or above this line to the right of $x=\frac58$, or on or below it to the left. Both regions are trapezoids, with area width times average height. On the right the height above the line is $\frac{15}{16}-\frac x2$, from $\frac{10}{16}$ at $x=\frac58$ to $\frac7{16}$ at $x=1$; on the left the height below it is $\frac x2+\frac1{16}$, from $\frac1{16}$ at $x=0$ to $\frac6{16}$ at $x=\frac58$. So the areas are
+$$\begin{gathered}\frac38\cdot\frac{17}{32}=\frac{51}{256},\\ \frac58\cdot\frac{7}{32}=\frac{35}{256}.\end{gathered}$$
+The probability is $\frac{86}{256}=\frac{43}{128}$, and $m+n=171$.`
     },
     "p-amc03": {
       kind: "practice", slug: "2003-amc-12b-25",
-      answer: "D", prompt: "Choose the letter.",
+      answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`A chord is shorter than the radius exactly when its central angle is less than $60^\circ$. Fix the first point at angle $0$; the angles $u,v\in(-180^\circ,180^\circ]$ of the other two are independent and uniform. All three distances are short when $|u|<60^\circ$, $|v|<60^\circ$ and $|u-v|<60^\circ$: a $120^\circ\times120^\circ$ square without two corner triangles with legs $60^\circ$, of area $14400-3600=10800$ out of $360^2=129600$. The probability is $\frac1{12}$, (D).`
     },
     "p-amc26b": {
       kind: "practice", slug: "2026-amc-10b-13",
-      answer: "E", prompt: "Choose the letter.",
+      answer: "E", prompt: "Enter the letter of your choice.",
       solution: String.raw`Fix $P$; the central angle $\theta\in[0^\circ,180^\circ]$ of the shorter arc $PQ$ is uniform. The point of $\overline{PQ}$ nearest the origin is its midpoint, at distance $2\cos\frac\theta2$. This is at least $1$ exactly when $\theta\le120^\circ$, with probability $\frac{120}{180}=\frac23$, (E).`
     },
     "c-post": {
@@ -586,7 +586,7 @@ $$\begin{gathered}\int_{5/8}^{1}\Bigl(\frac{15}{16}-\frac x2\Bigr)dx=\frac{51}{2
 
 __(b)__ Under each coin, "exactly two heads" has $3$ times the probability of "heads, heads, tails", one for each position of the tail. The factor $3$ cancels, and the posteriors are again $\frac8{17}$ and $\frac9{17}$.
 
-__(c)__ By {{ref:thm-update}}(c), $P(\text{heads})=\frac8{17}\cdot\frac12+\frac9{17}\cdot\frac34=\frac{16}{68}+\frac{27}{68}=\frac{43}{68}$. Before any toss it was $\frac12\cdot\frac12+\frac12\cdot\frac34=\frac58=\frac{42.5}{68}$: two heads in three tosses moved the weights slightly toward the biased coin.`
+__(c)__ By {{ref:thm-update}}(c), $P(\text{heads})=\frac8{17}\cdot\frac12+\frac9{17}\cdot\frac34=\frac{16}{68}+\frac{27}{68}=\frac{43}{68}$. Before any toss it was $\frac12\cdot\frac12+\frac12\cdot\frac34=\frac58$. Since $\frac58=\frac{85}{136}$ and $\frac{43}{68}=\frac{86}{136}$, two heads in three tosses moved the weights only slightly toward the biased coin.`
     },
     "ex-aime14": {
       kind: "example", slug: "2014-aime-ii-6",
@@ -662,12 +662,12 @@ __Total.__ $\frac1{11}+\frac{10}{66}=\frac{16}{66}=\frac8{33}$, so $m+n=41$.`
     },
     "p-amc16b": {
       kind: "practice", slug: "2016-amc-12b-19",
-      answer: "B", prompt: "Choose the letter.",
+      answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`Each player needs exactly $k$ flips with probability $2^{-k}$, independently. All three need $k$ with probability $8^{-k}$, and $\sum_{k\ge1}8^{-k}=\frac{1/8}{1-1/8}=\frac17$, (B).`
     },
     "p-amc17b": {
       kind: "practice", slug: "2017-amc-10a-18",
-      answer: "D", prompt: "Choose the letter.",
+      answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Take a round to be Amelia's toss and then Blaine's. Amelia wins in the round with probability $\frac13$, Blaine with probability $\frac23\cdot\frac25=\frac4{15}$, and nobody with probability $\frac25$. By {{ref:lem-first}} over rounds, Amelia wins with probability $\dfrac{1/3}{1/3+4/15}=\dfrac59$, so $q-p=4$, (D).`
     },
     "p-hmmt07": {
@@ -684,7 +684,7 @@ so the answer is $\frac6{11}$.`
     },
     "p-amc24": {
       kind: "practice", slug: "2024-amc-10a-17",
-      answer: "E", prompt: "Choose the letter.",
+      answer: "E", prompt: "Enter the letter of your choice.",
       solution: String.raw`Team A wins games $1$ and $2$ with probability $\frac23p$, games $1$ and $3$ only with probability $\frac23(1-p)p$, and games $2$ and $3$ only with probability $\frac13p^2$. So $\frac43p-\frac13p^2=\frac12$, that is $2p^2-8p+3=0$, and $p=\frac{8-\sqrt{40}}4=\frac12\bigl(4-\sqrt{10}\bigr)$ (the other root exceeds $1$). Then $m+n=14$, (E).`
     },
     "p-series": {
@@ -698,7 +698,7 @@ __As a tail.__ A wins the series exactly when A would win at least $4$ of all $7
     },
     "r-amc19b": {
       kind: "practice", slug: "2019-amc-10b-21",
-      answer: "B", prompt: "Choose the letter.",
+      answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`Until Debra stops, her flips alternate. A start with H gives the second head on the third flip, before any second tail; the start THH ends with only one tail. So the sequence starts T, H, T, then alternates and ends with two heads: THTHH, THTHTHH, and so on, with probabilities $2^{-5},2^{-7},\dots$. The sum is $\dfrac{1/32}{1-1/4}=\dfrac1{24}$, (B).`
     },
     "r-aime14": {
@@ -708,7 +708,7 @@ __As a tail.__ A wins the series exactly when A would win at least $4$ of all $7
     },
     "r-amc26": {
       kind: "practice", slug: "2026-amc-10a-16",
-      answer: "D", prompt: "Choose the letter.",
+      answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Let the draw have $r$ red, $b$ black and $w$ white balls, $r+b+w=7$, so the score is $\min(r,3)+\min(b,2)+\min(w,2)$.
 
 __The lowest score is $4$.__ If $r\ge3$, the score is at least $3+1$, since $b+w\ge1$; it is $4$ only when $r=6$ and $b+w=1$. If $r\le2$, then $b+w\ge5$ with $b,w\le4$, so both are positive and one is at least $2$: the score is at least $r+3$. For $r=1$ or $2$ that is at least $4$, and in fact $r=1$ gives $b+w=6$, score $5$, and $r=2$ gives score $5$ as well; for $r=0$, $b+w=7$ forces $\{b,w\}=\{3,4\}$ and the score $4$.
@@ -724,7 +724,7 @@ Exactly one smaller number on each side means exactly two smaller numbers, $m=3$
     },
     "r-amc19": {
       kind: "practice", slug: "2019-amc-10a-22",
-      answer: "B", prompt: "Choose the letter.",
+      answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`Each number is $0$ with probability $\frac14$, $1$ with probability $\frac14$, and uniform on $[0,1]$ with probability $\frac12$, independently. By {{ref:thm-total}} over the three kinds of pairs:
 
 - both from the coin ($\frac14$): $|x-y|>\frac12$ only for $\{0,1\}$, which is half of those cases: $\frac14\cdot\frac12=\frac18$;
@@ -735,7 +735,7 @@ The total is $\frac18+\frac14+\frac1{16}=\frac7{16}$, (B).`
     },
     "r-amc12": {
       kind: "practice", slug: "2012-amc-10a-25",
-      answer: "D", prompt: "Choose the letter.",
+      answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`The point $(x,y,z)$ is uniform in the cube $[0,n]^3$, and the six orders of the three numbers have equal volume. Within the order $x<y<z$, the condition is $y-x>1$ and $z-y>1$, and $(x,y,z)\mapsto(x,\,y-1,\,z-2)$ moves this region onto $\{0\le x'<y'<z'\le n-2\}$ without changing volume. That has volume $\frac{(n-2)^3}6$, so the probability is $\frac{(n-2)^3}{n^3}$. For $n=9$ it is $\frac{343}{729}<\frac12$; for $n=10$ it is $\frac{512}{1000}>\frac12$. The answer is $10$, (D).`
     },
     "r-aime91": {
@@ -799,20 +799,20 @@ The answer is barely above $\frac13$, and that has a reason: twenty primes take 
     },
     "ch-hmmt15": {
       kind: "practice", slug: "2015-hmmt-february-combinatorics-9",
-      hints: [String.raw`Exchange the $65$ balls drawn with the $65$ left, and then exchange the colours red and blue. What happens to the condition, and to the number $r$ of red balls drawn?`],
+      hints: [String.raw`Exchange the $65$ balls drawn with the $65$ left, and then exchange the colors red and blue. What happens to the condition, and to the number $r$ of red balls drawn?`],
       answer: "9/26", prompt: "Enter the probability.",
       solution: String.raw`__The next ball.__ Let $r,b,y$ be the numbers of red, blue and yellow balls among the first $65$, with $r=b+5$, so $y=70-2r$. Given the first $65$ balls, the next is uniform among the $65$ left (by {{ref:thm-condcount}}), and it is red with probability $\frac{50-r}{65}$. By {{ref:thm-total}} over the values of $r$, we need the conditional distribution of $r$.
 
-__A symmetry.__ Put all $130$ balls in a random order. Exchanging the first $65$ positions with the last $65$ is a one-to-one map of orders onto orders, and so is exchanging the colours red and blue (both have $50$ balls). Their composition sends an order in which the first half has $r$ red and $b$ blue balls to one in which the first half has $50-b$ red and $50-r$ blue. The difference red minus blue stays $r-b=5$, so the composition maps the condition onto itself, and it sends the value $r$ to $50-b=55-r$. Hence, given the condition, $r$ and $55-r$ have the same distribution.
+__A symmetry.__ Put all $130$ balls in a random order. Exchanging the first $65$ positions with the last $65$ is a one-to-one map of orders onto orders, and so is exchanging the colors red and blue (both have $50$ balls). Their composition sends an order in which the first half has $r$ red and $b$ blue balls to one in which the first half has $50-b$ red and $50-r$ blue. The difference red minus blue stays $r-b=5$, so the composition maps the condition onto itself, and it sends the value $r$ to $50-b=55-r$. Hence, given the condition, $r$ and $55-r$ have the same distribution.
 
 __Average.__ Pair each value $r$ with $55-r$: $\frac{50-r}{65}$ and $\frac{50-(55-r)}{65}$ average to $\frac{45/2}{65}$. So the probability is $\frac{45}{130}=\frac9{26}$.`
     },
     "ch-aime04": {
       kind: "practice", slug: "2004-aime-i-10",
       answer: "817", prompt: "Enter $m+n$.",
-      solution: String.raw`__The centre.__ The circle lies in the rectangle exactly when its centre lies in the inner $34\times13$ rectangle, at distance at least $1$ from every side, and the centre is uniform there. Put $A=(0,0)$ and $C=(36,15)$; then $AC=39$ and the distance from $(x,y)$ to line $AC$ is $\frac{|15x-36y|}{39}$.
+      solution: String.raw`__The center.__ The circle lies in the rectangle exactly when its center lies in the inner $34\times13$ rectangle, at distance at least $1$ from every side, and the center is uniform there. Put $A=(0,0)$ and $C=(36,15)$; then $AC=39$ and the distance from $(x,y)$ to line $AC$ is $\frac{|15x-36y|}{39}$.
 
-__The good region.__ Below the diagonal, the circle misses $AC$ when $15x-36y>39$. Inside $[1,35]\times[1,14]$ this is the right triangle with vertices $(5,1)$, $(35,1)$ and $\bigl(35,\frac{27}2\bigr)$, with legs $30$ and $\frac{25}2$ and area $\frac{375}2$ (it is similar to triangle $ABC$). The region above the diagonal is its image under the half-turn about the centre of the rectangle, with the same area.
+__The good region.__ Below the diagonal, the circle misses $AC$ when $15x-36y>39$. Inside $[1,35]\times[1,14]$ this is the right triangle with vertices $(5,1)$, $(35,1)$ and $\bigl(35,\frac{27}2\bigr)$, with legs $30$ and $\frac{25}2$ and area $\frac{375}2$ (it is similar to triangle $ABC$). The region above the diagonal is its image under the half-turn about the center of the rectangle, with the same area.
 
 __Answer.__ $\frac{375}{34\cdot13}=\frac{375}{442}$, and $m+n=817$.`
     },

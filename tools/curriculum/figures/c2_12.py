@@ -47,8 +47,8 @@ assert len(X) == math.comb(6, 4)
 assert min(dist(p, q) for p, q in itertools.combinations(X, 2)) > 0.04
 V_ = 6 + len(X); E_ = 6 + sum(1 + sum(1 for c2 in chords if crosses(c1, c2)) for c1 in chords)
 assert E_ - V_ + 2 - 1 == 31
-f = Fig("moser", "A circle with six points on it and all fifteen segments joining pairs of them drawn. The segments cross at fifteen points inside the circle and cut the disc into thirty-one regions",
-        "Six points on a circle, no three chords through one point: the $15$ chords cross at $\\binom64=15$ points and cut the disc into $31$ regions, not $32$.",
+f = Fig("moser", "A circle with six points on it and all fifteen segments joining pairs of them drawn. The segments cross at fifteen points inside the circle and cut the disk into thirty-one regions",
+        "Six points on a circle, no three chords through one point: the $15$ chords cross at $\\binom64=15$ points and cut the disk into $31$ regions, not $32$.",
         (-1.2, 1.2, -1.2, 1.2), width=280)
 f.circle((0.0, 0.0), 1.0)
 for a, b in chords: f.seg(P[a], P[b])

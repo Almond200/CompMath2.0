@@ -999,7 +999,7 @@ review and are worth keeping:
 - **Dropdowns and dialogs contain their scrolling** (`overscroll-behavior: contain`), and the
   scroll-speed handler respects it, so reaching the end of a list never scrolls the page behind.
 - **The A to Z subject page has a sticky row of letters**, the same `letter-jump` row as
-  Special:AllPages.
+  Special:AllCards.
 - **A clicked "On this page" link stays marked** (`tocPinned`) until the reader scrolls by hand
   (wheel, touch, or a scrolling key): the last sections of a page can never reach the marking
   line, so scroll position alone could not mark them.

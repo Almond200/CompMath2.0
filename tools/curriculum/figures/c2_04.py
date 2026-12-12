@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Figures for combinatorics-2/C2.4 (Pigeonhole, Extremal Reasoning and Constructive Proof).
 - square5: the unit square cut into four quarter squares (the boxes), with the five points of the extreme
-  configuration, the four corners and the centre; the script asserts every distance is at least sqrt2/2.
-- board: an 8 x 8 board with two opposite corners removed; the script asserts 32 squares of one colour and 30 of
+  configuration, the four corners and the center; the script asserts every distance is at least sqrt2/2.
+- board: an 8 x 8 board with two opposite corners removed; the script asserts 32 squares of one color and 30 of
   the other remain.
-- kings: an 8 x 8 board with nine kings whose 3 x 3 neighbourhoods cover it, and nine marked squares no two of
+- kings: an 8 x 8 board with nine kings whose 3 x 3 neighborhoods cover it, and nine marked squares no two of
   which one king can reach; the script asserts both facts.
 Output: js/data/curriculum/combinatorics-2/c2.04-figures.js.
 
@@ -21,8 +21,8 @@ FIGS = {}
 def keep(f): FIGS[f.name] = f.svg()
 
 # --- square5 -----------------------------------------------------------------------------------------------
-f = Fig("square5", "A unit square divided by its two midlines into four quarter squares. Five dots: the four corners of the square and its centre. The centre is the common corner of the four quarter squares, and its distance to each corner, half the diagonal, is drawn",
-        "Four boxes for five points. Any five points of the square put two in one quarter square, at most $\\frac{\\sqrt2}2$ apart. The corners and the centre show that $\\frac{\\sqrt2}2$ cannot be lowered.",
+f = Fig("square5", "A unit square divided by its two midlines into four quarter squares. Five dots: the four corners of the square and its center. The center is the common corner of the four quarter squares, and its distance to each corner, half the diagonal, is drawn",
+        "Four boxes for five points. Any five points of the square put two in one quarter square, at most $\\frac{\\sqrt2}2$ apart. The corners and the center show that $\\frac{\\sqrt2}2$ cannot be lowered.",
         (-0.12, 1.12, -0.12, 1.12), width=230)
 sq = [(0, 0), (1, 0), (1, 1), (0, 1)]
 for a, b in zip(sq, sq[1:] + sq[:1]): f.seg(a, b)
@@ -35,8 +35,8 @@ for p in pts: f.dot(p)
 keep(f)
 
 # --- board -------------------------------------------------------------------------------------------------
-f = Fig("board", "An 8 by 8 chessboard coloured in the usual way, with the bottom-left and top-right corner squares removed. Both removed squares have the same colour, so 30 squares of that colour and 32 of the other remain",
-        "Two opposite corners removed. Both are the same colour, so $30$ squares of that colour remain and $32$ of the other; a domino always covers one of each.",
+f = Fig("board", "An 8 by 8 chessboard colored in the usual way, with the bottom-left and top-right corner squares removed. Both removed squares have the same color, so 30 squares of that color and 32 of the other remain",
+        "Two opposite corners removed. Both are the same color, so $30$ squares of that color remain and $32$ of the other; a domino always covers one of each.",
         (-0.3, 8.3, -0.3, 8.3), width=260)
 gone = {(0, 0), (7, 7)}
 count = [0, 0]

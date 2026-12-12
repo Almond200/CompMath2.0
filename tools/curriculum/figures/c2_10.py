@@ -49,7 +49,7 @@ def absorb(start, steps=400):
 for k in range(1, N):
     hit, left = absorb(k); assert abs(hit - Fr(k, N)) <= left + Fr(1, 10**12)
 probs = ["0", "1/5", "2/5", "3/5", "4/5", "1"]
-f = Fig("ruin", "Six circles in a row labelled 0 to 5; the circles 0 and 5 are drawn double. Between each pair of neighbouring circles there are two arrows, one each way, and every arrow out of 1, 2, 3 or 4 is labelled one half. Under the circles are the numbers 0, 1/5, 2/5, 3/5, 4/5 and 1",
+f = Fig("ruin", "Six circles in a row labeled 0 to 5; the circles 0 and 5 are drawn double. Between each pair of neighboring circles there are two arrows, one each way, and every arrow out of 1, 2, 3 or 4 is labeled one half. Under the circles are the numbers 0, 1/5, 2/5, 3/5, 4/5 and 1",
         "The fair walk on $0$ to $5$. From each inner state it steps up or down with probability $\\frac12$; $0$ and $5$ end the walk. Under each state is the probability $\\frac k5$ of ending at $5$.",
         (-0.7, 10.7, -1.45, 1.0), width=560)
 P = [(2.0 * k, 0.0) for k in range(N + 1)]
@@ -70,7 +70,7 @@ for n in range(0, 7):
         for c in "HT": trans.setdefault((st(s), c), set()).add("end" if W in s + c else st(s + c))
 assert trans == {(0, "H"): {1}, (0, "T"): {0}, (1, "H"): {"end"}, (1, "T"): {0}}
 P = [(0.0, 0.0), (2.0, 0.0), (4.0, 0.0)]
-f = Fig("hh", "Three circles in a row labelled empty set, H and HH; the circle HH is drawn double. An arrow labelled H goes from the empty state to H, and another labelled H from H to HH. A loop labelled T sits on the empty state. A curved arrow labelled T runs below from H back to the empty state",
+f = Fig("hh", "Three circles in a row labeled empty set, H and HH; the circle HH is drawn double. An arrow labeled H goes from the empty state to H, and another labeled H from H to HH. A loop labeled T sits on the empty state. A curved arrow labeled T runs below from H back to the empty state",
         "Waiting for $HH$: the state is the longest end of the tosses so far that begins $HH$. Each arrow is one toss, with probability $\\frac12$; a tail always returns to $\\varnothing$.",
         (-0.9, 4.9, -1.45, 1.35), width=380)
 for p, t, term in zip(P, ("∅", "H", "HH"), (False, False, True)): node(f, p, t, term)

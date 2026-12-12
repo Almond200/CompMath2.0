@@ -321,12 +321,12 @@ So the count is $89^2=7921$. A recurrence for the whole $2\times n$ grid would a
       q: String.raw`Why is $k(k-1)^{n-1}$ wrong for the colorings of a ring of $n$ sectors?`,
       choices: ["It counts colorings in which the first and last sectors have the same color", "It misses colorings that use only two colors", "It counts each coloring twice, once in each direction", "It is right, since every sector still has two neighbors"],
       answer: "A",
-      solution: String.raw`The row count never compares sector $n$ with sector $1$, so it includes the row colorings whose ends match, which are not valid ring colorings. It does not double count: the sectors are labelled, so rotations count as different.`
+      solution: String.raw`The row count never compares sector $n$ with sector $1$, so it includes the row colorings whose ends match, which are not valid ring colorings. It does not double count: the sectors are labeled, so rotations count as different.`
     },
     "ex-ring": {
       kind: "example",
       title: "Five sectors, three colors",
-      problem: String.raw`A circle is divided into $5$ sectors, labelled in order. In how many ways can they be colored red, green or blue so that neighboring sectors have different colors?`,
+      problem: String.raw`A circle is divided into $5$ sectors, labeled in order. In how many ways can they be colored red, green or blue so that neighboring sectors have different colors?`,
       solution: String.raw`__By the recurrence.__ With $k=3$: $a_n=3\cdot2^{n-1}-a_{n-1}$, $a_2=6$. Then $a_3=12-6=6$, $a_4=24-6=18$, $a_5=48-18=30$.
 
 __By the formula.__ $a_5=2^5+(-1)^5\cdot2=30$ ({{ref:thm-ring}}).
@@ -345,7 +345,7 @@ __A check on $a_3$.__ Three sectors in a ring are all mutually adjacent, so they
     },
     "p-ring": {
       kind: "practice",
-      problem: String.raw`A wheel has $6$ sectors, labelled in order, to be colored with $4$ colors so that neighboring sectors differ. How many colorings are there?`,
+      problem: String.raw`A wheel has $6$ sectors, labeled in order, to be colored with $4$ colors so that neighboring sectors differ. How many colorings are there?`,
       answer: "732",
       solution: String.raw`By {{ref:thm-ring}} with $n=6$, $k=4$: $3^6+3=732$. (By the recurrence: $a_2=12$, $a_3=36-12=24$, $a_4=108-24=84$, $a_5=324-84=240$, $a_6=972-240=732$.)`
     },
@@ -631,9 +631,9 @@ __The pattern.__ Exactly $j$ fixed points: $\binom njD_{n-j}$ permutations.`
     },
     "p-hats": {
       kind: "practice",
-      problem: String.raw`Seven guests check their hats, which are returned at random. What is the probability that at most one guest gets the right hat? Enter it as a fraction.`,
-      answer: "3709/5040",
-      solution: String.raw`No guest right: $D_7=1854$. Exactly one right: choose the guest, then derange the other six, $7D_6=7\cdot265=1855$. The probability is $\dfrac{1854+1855}{7!}=\dfrac{3709}{5040}$, in lowest terms since $5040=2^4\cdot3^2\cdot5\cdot7$ and $3709$ is divisible by none of $2,3,5,7$. (Notice $1855=1854+1$: this is $D_7=7D_6-1$ from {{ref:thm-derange}}.)`
+      problem: String.raw`Eight guests check their hats, which are returned at random. Given that $D_7=1854$, what is the probability that no guest gets the right hat? Enter it as a fraction in lowest terms.`,
+      answer: "2119/5760",
+      solution: String.raw`By the second form of {{ref:thm-derange}}, $D_8=8D_7+(-1)^8=8\cdot1854+1=14833$, so the probability is $\dfrac{14833}{8!}=\dfrac{14833}{40320}$. Here $14833=7\cdot13\cdot163$ and $40320=2^7\cdot3^2\cdot5\cdot7$, so the fraction reduces to $\dfrac{2119}{5760}$. It is already within $10^{-5}$ of $\frac1e\approx0.36788$.`
     },
     "c-runs": {
       kind: "checkpoint",
@@ -755,10 +755,12 @@ __The table.__ $S(1)=2$ (start at $0$ or $2$) and $S(2)=3$ ($0,-1$; $0,1$; $2,1$
     },
     "r-proof": {
       kind: "practice", proof: true,
-      problem: String.raw`Give a direct counting proof that $D_n=nD_{n-1}+(-1)^n$ for $n=1,2,3,4$ by checking the table, and then prove it for all $n$ from $D_n=(n-1)(D_{n-1}+D_{n-2})$.`,
-      solution: String.raw`The table gives $0=1\cdot1-1$, $1=2\cdot0+1$, $2=3\cdot1-1$, $9=4\cdot2+1$. For the general step, suppose $D_{n-1}=(n-1)D_{n-2}+(-1)^{n-1}$. Then
-$$\begin{aligned}D_n&=(n-1)D_{n-1}+(n-1)D_{n-2}\\&=(n-1)D_{n-1}+\bigl(D_{n-1}-(-1)^{n-1}\bigr)\\&=nD_{n-1}+(-1)^n,\end{aligned}$$
-which completes the induction.`
+      problem: String.raw`Prove that the derangement number $D_n$ is even exactly when $n$ is odd ($n\ge1$).`,
+      solution: String.raw`Use $D_n=nD_{n-1}+(-1)^n$ from {{ref:thm-derange}}, and $D_0=1$.
+
+If $n$ is even, $nD_{n-1}$ is even and $D_n=nD_{n-1}+1$ is odd.
+
+If $n$ is odd, then $n-1$ is even, so $D_{n-1}$ is odd: by the case just proved when $n-1\ge2$, and because $D_0=1$ when $n=1$. Then $nD_{n-1}$ is a product of two odd numbers, so it is odd, and $D_n=nD_{n-1}-1$ is even. $\square$ (The table agrees: $0,1,2,9,44,265,1854$ for $n=1,\dots,7$.)`
     },
     "ch-amc19": {
       kind: "practice", slug: "2019-amc-10b-25",
@@ -774,7 +776,7 @@ __A check by runs.__ With $k$ blocks, of total length $18-k$, each $1$ or $2$: $
     "ch-lehigh21": {
       kind: "practice", slug: "2021-lehigh-math-contest-24",
       answer: "171/1024", prompt: "Enter the probability.",
-      solution: String.raw`__Three states.__ Group the octahedron's six vertices as the start $A$, its four neighbours (the middle), and the opposite vertex. From $A$ or the opposite vertex all four moves go to the middle; from a middle vertex one move goes to $A$, one to the opposite vertex and two stay in the middle.
+      solution: String.raw`__Three states.__ Group the octahedron's six vertices as the start $A$, its four neighbors (the middle), and the opposite vertex. From $A$ or the opposite vertex all four moves go to the middle; from a middle vertex one move goes to $A$, one to the opposite vertex and two stay in the middle.
 
 __The recurrence.__ Let $a_n$ and $c_n$ be the probabilities of being at $A$ and at the opposite vertex after $n$ moves; the ant is in the middle with probability $1-a_n-c_n$. Then $a_{n+1}=c_{n+1}=\tfrac14(1-a_n-c_n)$. From the first move on, $a_n=c_n$, so $a_{n+1}=\tfrac14(1-2a_n)$ with $a_1=0$.
 

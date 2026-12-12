@@ -59,11 +59,11 @@ Measured with a script over the chapter data (the counts `check-chapters.cjs` pr
 |---|---|
 | A Plan and inventory | **Done** (2026-12-12): this file. |
 | B Second chapter pass | **Done** (2026-12-12). C2.10's "Add.", "Sum." and "Average." (9 headings) are folded into the prose. The other repeated headings name the steps of a method and stay, as B13 kept A2.9's Solve, Guess and Check. No hint was removed: the 31 hints in Practice and Review are on archive problems rated 1860 or more, or on three of our own multi-step problems. |
-| B2 Full reading | In progress. |
+| B2 Full reading | **Done** (2026-12-12): every page of the twelve chapters read; fixes in §4. |
 | C Volume pass | **Done** (2026-12-12). All 427 citations name an existing chapter or section; the 114 that cite another chapter's section were read against their targets, and one was wrong (C2.10 sent derangements to C2.2.4; they are in C2.2.6). Difficulty order: 13 Practice lists and 3 Challenge sets reordered in C2.9–C2.12 (no solution cites another problem by position); the packets of C2.10–C2.12 now describe the new Challenge order. One notation throughout: $\binom nk$, $P(A)$, $P(A\mid B)$, $E[X]$, $\operatorname{Var}(X)$, $[x^n]$, $\overline A$ for a complement, $|A|$ for a size. The arc (counting C2.1–C2.4, recursion and states C2.5–C2.8, probability C2.9–C2.10, graphs C2.11, synthesis C2.12) and the homes of the shared facts (B14 §3) were already consistent. |
 | D Technical review | **Done** (2026-12-12). Every stored answer typed or chosen on its page: 121 pages, 603 typed and 19 chosen answers, all accepted, no page errors. `check-preview.cjs`: C2.1–C2.12 clean at 375 px in light and dark (nine C2.12 displays were split in Batch 18). |
-| E Supporting material | In progress. |
-| F Review note | To do. |
+| E Supporting material | **Done** (2026-12-12). `matter.js`: Preface, How to Use This Book, Prerequisites with a 10-item self-check (`verify/c2_front.py`), Notation and conventions; a glossary of 104 terms (each with its place and, for 82, a card) and a subject index of 261 terms (49 with curated places, 28 "see" entries). `review.js`: the Combinatorics & Probability II Review, 29 archive problems, each using two or more chapters and all 12 used, hints on the four hardest; packet `packets/C2-review.md`, every answer recomputed in `verify/c2_review.py`. `check-matter.cjs` passes; `check-preview.cjs` renders every matter page at 1280 and 375 px in both themes (six wide displays in the review set were split). Four British spellings missed earlier (C2.3 "Centre", "labellings"; C2.11 "neighbours", "colouring") are now American. |
+| F Review note | **Done** (2026-12-12): Section 5. |
 
 ## 4. Full reading (Stage B2)
 
@@ -97,3 +97,63 @@ The rest of C2.2 reads well, including the ménage challenge: its counts $1,12,5
 - p-duke17: says that groups of one square are excluded by the second condition.
 - ch-aime89: the last nine numbers are bounded by the block $1981,\dots,1991$ of eleven, replacing a confusing sentence about "the pattern".
 - ch-aime12: the reason every reachable point has $u+v$ even is now the right one (each jump changes $u+v$ by an even number), not a formula that does not show it.
+
+**All chapters: spelling.** The app writes American spelling (CONVENTIONS, "American spellings in anything you write"; the reference data has "color" 2,398 times against "colour" 6). C2 was mixed: C2.5 to C2.8 were American, the rest British. Every chapter and figure description is now American: color, neighbor, center, labeled, favorable, traveler, canceled, practiced, about 540 words in all. Card links and ids were not touched. The figure scripts were changed and the figures rebuilt. Other books still have a few British forms: Algebra II has "centre" 30 times against "center" 18, plus "colour", "neighbour" and "labelled". Geometry II has "neighbour" 10 times and "centre" once. Algebra III has "labelled" once. Those are listed for the owner and left alone.
+
+**C2.5.** Read in full. Two of our own problems replaced, one wording fix:
+- p-hats repeated C2.2's r-hats almost exactly (seven hats, with "at most one right" here and "at least two" there). It now asks for $D_8$ from $D_7$ by the second recurrence: $\frac{14833}{40320}=\frac{2119}{5760}$, verified.
+- r-proof asked the reader to redo the proof of $D_n=nD_{n-1}+(-1)^n$ given in full in Section C2.5.6, and called a table check "a direct counting proof". It now asks for a new proof from the same recurrence: $D_n$ is even exactly when $n$ is odd. The verification script checks this for $n<30$.
+- Left for the owner: ex-mmaths16 (exactly one of six letters correct, $\frac{11}{30}$) has the same numbers as C2.2's p-hmmt00 (exactly one of six hats correct). Both are archive problems placed by their packets. Swapping one out would change a packet, so it is noted, not changed.
+
+**C2.6.** Read in full. Two fixes:
+- pp-notstate (a Practice problem of C2.6.1) cited the same-future theorem, which is only proved in C2.6.2. The forward citation is removed; the argument does not need it.
+- "Their formula ... are C2.7.3 and C2.7.5" now reads "are in Sections C2.7.3 and C2.7.5".
+
+**C2.7.** Read in full. No mathematical or wording faults. One book-wide fix found here: 65 multiple-choice prompts across C2.7 to C2.12 read "Choose the letter." where the rest of C2 and every other book say "Enter the letter of your choice."; and four C2.12 prompts read "Enter m + n." for "Enter $m+n$.". All are now uniform.
+
+**C2.8.** Read in full. Two wording fixes:
+- p-bmt20 justified $b=2020$ with "$\frac13$ is not a power of a fraction with a larger exponent"; it now says that $3$ is prime, so $\frac13$ is no square, cube or higher power of a fraction.
+- The proof of the partition generating functions said "the multiplicity of $k$, contributing $x^{k}$ to the power of the multiplicity"; it now says that using $k$ exactly $m$ times contributes $x^{mk}$.
+
+**C2.9.** Read in full. Five fixes:
+- The opening repeated its checkpoint's solution almost word for word; the paragraph now says only why $\frac12$ is tempting and why the red–red card is twice as likely.
+- c-repl said "as the text explains" of the paragraph after it; now "as the next paragraph explains".
+- "The theorem-like part of this section is a warning" is now "The main lesson of this section is a warning".
+- p-aime20 found two areas by integrals, though the book assumes no calculus; it now finds them as trapezoids, width times average height (same values, $\frac{51}{256}$ and $\frac{35}{256}$).
+- ex-report wrote $\frac58=\frac{42.5}{68}$; it now compares $\frac{85}{136}$ with $\frac{86}{136}$.
+
+**C2.10.** Read in full. One error, one repetition:
+- p-pumac17's worked line said that in the wait for $0010$ the wrong bit in state $2$ gives $001$; it gives $000$ (the right bit there is $1$). The table and the answer, $19$, were right and are unchanged.
+- The opening repeated its checkpoint's solution; it now points to it.
+
+**C2.11.** Read in full. The close used "Summary", "Common mistakes" and "Where this leads", unlike the ten chapters before it and the other volumes. It now has "What this chapter established" (a paragraph), "Signals to look for" (the old common mistakes folded in as signals), "Where this goes next" and "Reference cards".
+
+**C2.12.** Read in full. Five fixes:
+- The close was restructured as in C2.11.
+- 47 answers were set in bold ($\mathbf{\dots}$) and 16 as "choice __(B)__", unlike every other chapter and book; they are now plain, as "(B)".
+- ex-amc16 found a volume as "the integral of $1-x-y$ over the triangle"; it now names the tetrahedron and uses $\frac13\cdot$ base $\cdot$ height.
+- ex-sudoku ended with an unverified claim about a computer search; the sentence is removed.
+- British forms missed by the spelling pass ("disc", "recognising", and "Practising" in C2.6) are now "disk", "recognizing", "practicing"; the C2.12 figure was rebuilt.
+
+**Stage B2 is complete.** In all: three mathematical errors (C2.3 ex-pumac22, C2.10 p-pumac17's worked line, and C2.4's wrong remark about parity), two of our own problems replaced (C2.5), about 25 solutions or sentences tightened, and four book-wide consistency fixes (practice headings, spelling, prompts, closes and answer style). Every verification script passes after the edits.
+
+## 5. Review note for the owner
+
+Combinatorics & Probability II is complete as a volume: 12 chapters (73 sections), the front matter, and the back matter (the Combinatorics & Probability II Review, the glossary, the subject index, the theorem and formula index and the sources). Every chapter has been through the second pass, a full reading of every page and solution, the volume pass and the technical review. What to look at first, in the preview:
+
+1. **The Combinatorics & Probability II Review** (back matter): 29 archive problems in rising order, from 2023 MMATHS 7 (a grid of lights) to 2026 HMMT November General 10 (expected components of a random funding graph). Each needs two or more chapters; the hardest four have hints.
+2. **The Preface and How to Use This Book**, which describe the course as one arc and say how to use small cases as a check.
+3. **The closes of C2.11 and C2.12**, now in the standard four-heading form, and the two solutions that no longer use calculus (C2.9 AIME 2020, C2.12 AMC 2016).
+
+Decisions taken without asking, each reversible:
+- the review set uses only archive problems (no problem of our own was needed to cover a chapter);
+- 2024 HMMT February Combinatorics 6 was left out of the review set because its natural solution needs a coloring fact the book does not prove (packet §3);
+- 2016 HMMT November Theme 8 says "line"; the solution follows the official answer and reads it as a segment, and says so;
+- the index omits a term when its pattern would match ordinary words, and gives curated places instead where a pattern would mislead.
+
+Questions for the owner:
+- C2.5 ex-mmaths16 (exactly one of six letters correct, $\frac{11}{30}$) has the same numbers as C2.2 p-hmmt00 (exactly one of six hats correct). Keep both, or replace one?
+- Algebra II is now in American English (#552), apart from "disc" (13 times, the Tower of Hanoi), which would be "disk". Geometry II still has about 25 British forms ("neighbour" and its forms 12 times, "recognise" and "recognising" 7, "disc" 3, "colour", "centred", "favours") and Algebra III two ("labelled", "recognising"). Convert them as C2 was converted?
+- Should Algebra II get the same full reading (every page and solution) that C2 has had?
+
+On approval the 12 chapters move to S5 (owner-approved), as Geometry II's and Algebra II's did.
