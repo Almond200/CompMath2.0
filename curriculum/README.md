@@ -1,6 +1,6 @@
 # CompMath curriculum redesign
 
-**The canonical specification for the new Learn shelf.** On 2026-11-27 the owner adopted the *Master Curriculum and Development Roadmap* as the canonical specification for a complete redesign of the CompMath textbooks. This directory holds it in Markdown, with the plan to build it. It covers twelve textbooks in four subjects, each in three volumes: 136 teaching chapters (one optional) and 791 numbered concept sections.
+**The canonical specification for the new Learn shelf.** On 2026-11-27 the owner adopted the *Master Curriculum and Development Roadmap* as the canonical specification for a complete redesign of the CompMath textbooks. This directory holds it in Markdown, with the plan to build it. It covers twelve textbooks in four subjects, each in three volumes: 136 teaching chapters (one optional) and 791 numbered concept sections. Change request CR-10 (2026-12-12) added C2.6, States and Transitions: 137 chapters and 797 sections (REVIEW-NOTES §4).
 
 - **Volume I** builds foundational mathematical fluency.
 - **Volume II** builds comprehensive intermediate mathematics and technical depth. It is anchored by the 22 supplied Think Academy Year 2 lessons.

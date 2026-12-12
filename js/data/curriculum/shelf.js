@@ -3629,7 +3629,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "C2.5.3",
-       "title": "Recursive counting with graphs and diagrams"
+       "title": "Dynamic programming on grids and graphs"
       },
       {
        "id": "C2.5.4",
@@ -3651,190 +3651,221 @@ window.MATH_CURRICULUM_SHELF = {
     },
     {
      "id": "C2.6",
-     "title": "Restricted Distributions, Lattice Paths and Catalan Structure",
+     "title": "States and Transitions",
      "status": "core",
      "sections": [
       {
        "id": "C2.6.1",
-       "title": "Bounded stars and bars"
+       "title": "States, transitions and the state graph"
       },
       {
        "id": "C2.6.2",
-       "title": "Constrained paths and forbidden regions"
+       "title": "Choosing and merging states"
       },
       {
        "id": "C2.6.3",
-       "title": "Catalan numbers"
+       "title": "Strings with forbidden patterns"
       },
       {
        "id": "C2.6.4",
-       "title": "Multinomial and distribution identities"
+       "title": "Tilings and profiles"
       },
       {
        "id": "C2.6.5",
-       "title": "Catalan counts and boundary shifts"
+       "title": "Paths that stay in a region"
       },
       {
        "id": "C2.6.6",
-       "title": "Ballot paths, reflections and boundary conventions"
-      },
-      {
-       "id": "C2.6.7",
-       "title": "Set partitions and occupancy structures"
+       "title": "Counters, running totals and transfer matrices"
       }
      ]
     },
     {
      "id": "C2.7",
-     "title": "Generating Functions for Counting and Recurrences",
+     "title": "Restricted Distributions, Lattice Paths and Catalan Structure",
      "status": "core",
      "sections": [
       {
        "id": "C2.7.1",
-       "title": "Coefficient encoding"
+       "title": "Bounded stars and bars"
       },
       {
        "id": "C2.7.2",
-       "title": "Product rule and convolution"
+       "title": "Constrained paths and forbidden regions"
       },
       {
        "id": "C2.7.3",
-       "title": "Recurrences and rational functions"
+       "title": "Catalan numbers"
       },
       {
        "id": "C2.7.4",
-       "title": "Restricted selections and partitions"
+       "title": "Multinomial and distribution identities"
       },
       {
        "id": "C2.7.5",
-       "title": "Coefficient transformations and binomial identities"
+       "title": "Catalan counts and boundary shifts"
+      },
+      {
+       "id": "C2.7.6",
+       "title": "Ballot paths, reflections and boundary conventions"
+      },
+      {
+       "id": "C2.7.7",
+       "title": "Set partitions and occupancy structures"
       }
      ]
     },
     {
      "id": "C2.8",
-     "title": "Conditional Probability and Probability Distributions",
+     "title": "Generating Functions for Counting and Recurrences",
      "status": "core",
      "sections": [
       {
        "id": "C2.8.1",
-       "title": "Total probability and Bayes’ theorem"
+       "title": "Coefficient encoding"
       },
       {
        "id": "C2.8.2",
-       "title": "Binomial and hypergeometric distributions"
+       "title": "Product rule and convolution"
       },
       {
        "id": "C2.8.3",
-       "title": "Conditional counting and symmetry"
+       "title": "Recurrences and rational functions"
       },
       {
        "id": "C2.8.4",
-       "title": "Geometric probability and continuous models"
+       "title": "Restricted selections and partitions"
       },
       {
        "id": "C2.8.5",
-       "title": "Inference from repeated or partial observations"
-      },
-      {
-       "id": "C2.8.6",
-       "title": "Geometric and negative-binomial distributions"
+       "title": "Coefficient transformations and binomial identities"
       }
      ]
     },
     {
      "id": "C2.9",
-     "title": "Expectations, Indicators and Random Processes",
+     "title": "Conditional Probability and Probability Distributions",
      "status": "core",
      "sections": [
       {
        "id": "C2.9.1",
-       "title": "Linearity and indicator variables"
+       "title": "Total probability and Bayes’ theorem"
       },
       {
        "id": "C2.9.2",
-       "title": "Waiting times and first-step analysis"
+       "title": "Binomial and hypergeometric distributions"
       },
       {
        "id": "C2.9.3",
-       "title": "Finite-state probability recurrences"
+       "title": "Conditional counting and symmetry"
       },
       {
        "id": "C2.9.4",
-       "title": "Variance and dependence (extension)"
+       "title": "Geometric probability and continuous models"
       },
       {
        "id": "C2.9.5",
-       "title": "First-step equations and constructive expectation"
+       "title": "Inference from repeated or partial observations"
       },
       {
        "id": "C2.9.6",
-       "title": "Conditional expectation and the law of total expectation"
+       "title": "Geometric and negative-binomial distributions"
       }
      ]
     },
     {
      "id": "C2.10",
-     "title": "Graph Theory and Discrete Networks",
+     "title": "Expectations, Indicators and Random Processes",
      "status": "core",
      "sections": [
       {
        "id": "C2.10.1",
-       "title": "Graphs, degrees and the handshaking lemma"
+       "title": "Linearity and indicator variables"
       },
       {
        "id": "C2.10.2",
-       "title": "Paths, cycles and connectivity"
+       "title": "Waiting times and first-step analysis"
       },
       {
        "id": "C2.10.3",
-       "title": "Trees and spanning trees"
+       "title": "Finite-state probability recurrences"
       },
       {
        "id": "C2.10.4",
-       "title": "Bipartite graphs, coloring and matchings"
+       "title": "Variance and dependence (extension)"
       },
       {
        "id": "C2.10.5",
-       "title": "Planar graphs and Euler characteristic"
+       "title": "First-step equations and constructive expectation"
       },
       {
        "id": "C2.10.6",
-       "title": "Walk counting and state transitions"
-      },
-      {
-       "id": "C2.10.7",
-       "title": "Euler trails, Hamilton cycles and graph construction"
-      },
-      {
-       "id": "C2.10.8",
-       "title": "Tournaments, brackets and degree constraints"
+       "title": "Conditional expectation and the law of total expectation"
       }
      ]
     },
     {
      "id": "C2.11",
-     "title": "Combinatorial Reasoning and Synthesis",
+     "title": "Graph Theory and Discrete Networks",
      "status": "core",
      "sections": [
       {
        "id": "C2.11.1",
-       "title": "Pigeonhole and existence"
+       "title": "Graphs, degrees and the handshaking lemma"
       },
       {
        "id": "C2.11.2",
-       "title": "Invariants and parity"
+       "title": "Paths, cycles and connectivity"
       },
       {
        "id": "C2.11.3",
-       "title": "Mixed counting and probability"
+       "title": "Trees and spanning trees"
       },
       {
        "id": "C2.11.4",
-       "title": "Proof and counterexample"
+       "title": "Bipartite graphs, coloring and matchings"
       },
       {
        "id": "C2.11.5",
+       "title": "Planar graphs and Euler characteristic"
+      },
+      {
+       "id": "C2.11.6",
+       "title": "Walk counting and state transitions"
+      },
+      {
+       "id": "C2.11.7",
+       "title": "Euler trails, Hamilton cycles and graph construction"
+      },
+      {
+       "id": "C2.11.8",
+       "title": "Tournaments, brackets and degree constraints"
+      }
+     ]
+    },
+    {
+     "id": "C2.12",
+     "title": "Combinatorial Reasoning and Synthesis",
+     "status": "core",
+     "sections": [
+      {
+       "id": "C2.12.1",
+       "title": "Pigeonhole and existence"
+      },
+      {
+       "id": "C2.12.2",
+       "title": "Invariants and parity"
+      },
+      {
+       "id": "C2.12.3",
+       "title": "Mixed counting and probability"
+      },
+      {
+       "id": "C2.12.4",
+       "title": "Proof and counterexample"
+      },
+      {
+       "id": "C2.12.5",
        "title": "Intermediate mixed counting laboratory"
       }
      ]
@@ -4229,6 +4260,14 @@ window.MATH_CURRICULUM_SHELF = {
   "number-theory-2/N2.3",
   "combinatorics-2/C2.1",
   "combinatorics-2/C2.2",
-  "combinatorics-2/C2.5"
+  "combinatorics-2/C2.3",
+  "combinatorics-2/C2.4",
+  "combinatorics-2/C2.5",
+  "combinatorics-2/C2.6",
+  "combinatorics-2/C2.7",
+  "combinatorics-2/C2.8",
+  "combinatorics-2/C2.9",
+  "combinatorics-2/C2.10",
+  "combinatorics-2/C2.11"
  ]
 };

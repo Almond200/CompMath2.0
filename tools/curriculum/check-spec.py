@@ -4,7 +4,7 @@
 Reads the chapter files under curriculum/books/ as they now stand (they are edited under change
 control; tools/curriculum/build-curriculum.py only verifies the original import). Checks:
 
-  * 12 books, 136 chapters, 791 concept sections; file names match chapter IDs; sections are
+  * 12 books, 137 chapters, 797 concept sections (136 and 791 in the import; CR-10 added C2.6); file names match chapter IDs; sections are
     numbered 1, 2, 3, ... within each chapter;
   * every "Next in this volume" link points to the following chapter's file;
   * every curriculum ID cited in the books, spec, packets and authoring standard exists
@@ -61,7 +61,8 @@ for bdir in sorted((CUR / "books").iterdir()):
 order = {"A": 0, "G": 1, "N": 2, "C": 3}
 books.sort(key=lambda b: (order[b["prefix"][0]], b["prefix"]))
 nb, nc, ns = len(books), sum(len(b["chapters"]) for b in books), sum(len(c["sections"]) for b in books for c in b["chapters"])
-for k, v, want in (("books", nb, 12), ("chapters", nc, 136), ("sections", ns, 791)):
+# CR-10 (2026-12-12) added C2.6 States and Transitions: 137 chapters and 797 sections.
+for k, v, want in (("books", nb, 12), ("chapters", nc, 137), ("sections", ns, 797)):
     if v != want: err(f"{k}: {v}, expected {want}")
 chap = {c["id"]: c for b in books for c in b["chapters"]}
 sect = {s["id"] for c in chap.values() for s in c["sections"]}

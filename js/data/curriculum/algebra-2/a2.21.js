@@ -294,7 +294,7 @@ The matrix $\begin{pmatrix}a&-b\\b&a\end{pmatrix}$ sends $(x,y)$ to $(ax-by,\,bx
 
 ### Counting walks
 
-A __graph__ is a set of vertices, some pairs of which are joined by edges (C2.10 studies graphs in general). A __walk__ of length $k$ is a sequence of $k$ steps, each along an edge, and it may repeat vertices and edges. Number the vertices $1,2,\dots,m$. The __adjacency matrix__ is the $m\times m$ matrix whose entry in row $i$ and column $j$ is $1$ if $i$ and $j$ are joined and $0$ if not. Square matrices of any size multiply by the same row-times-column rule.
+A __graph__ is a set of vertices, some pairs of which are joined by edges (C2.11 studies graphs in general). A __walk__ of length $k$ is a sequence of $k$ steps, each along an edge, and it may repeat vertices and edges. Number the vertices $1,2,\dots,m$. The __adjacency matrix__ is the $m\times m$ matrix whose entry in row $i$ and column $j$ is $1$ if $i$ and $j$ are joined and $0$ if not. Square matrices of any size multiply by the same row-times-column rule.
 
 :::theorem thm-walk | Counting walks with powers | walks, counted by matrix powers; adjacency matrix
 Let $A$ be the adjacency matrix of a graph. For $k\ge1$, the entry in row $i$ and column $j$ of $A^k$ is the number of walks of length $k$ from vertex $i$ to vertex $j$.
@@ -421,7 +421,7 @@ A linear rule of the plane is a matrix, and its columns are the images of $\math
 
 ### Where this goes next
 
-Volume III's A3.9.5 compares matrices with complex multiplication for repeated transformations, and C2.10.6 and Volume III's counting chapters count walks and states with matrices.
+Volume III's A3.9.5 compares matrices with complex multiplication for repeated transformations, and C2.11.6 and Volume III's counting chapters count walks and states with matrices.
 
 ### Reference cards
 

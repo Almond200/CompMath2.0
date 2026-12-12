@@ -218,7 +218,7 @@ Answer values are checked solution results; R/E/N are defined in the validation-
 
 ### AIME II \#7 \| 754 · R
 
-**Prerequisites** C1.5.3–4; C2.9.3, C3.10.4.
+**Prerequisites** C1.5.3–4; C2.10.3, C3.10.4.
 
 **Route check** After first three rolls without Carol, Alice/Bob splits are 2–1 or 3–0 with probabilities 6/27 and 2/27. Remaining named-player wins before Carol have probabilities 1/2 or 1/4 by ignoring other rolls. Total 7/54; 100m+n=754.
 

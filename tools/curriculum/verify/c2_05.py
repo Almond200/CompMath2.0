@@ -249,5 +249,46 @@ amc19 = sum(1 for t in itertools.product("01", repeat=17) if (lambda w: "00" not
 assert amc19 == 65; V["ch-amc19"] = "C"; LETTER["2019-amc-10b-25"] = ("C", 65)
 octa = {v: [w for w in range(6) if w != v and w != v ^ 1] for v in range(6)}   # opposite vertices are v and v^1
 V["ch-lehigh21"] = sp.Rational(walks(octa, 0, 10, 0), 4 ** 10)
+
+# ---- added with the grid lesson (C2.5.3, CR-10): every count by listing paths ----
+V["c-block"] = paths(2, 2, lambda x, y: (x, y) != (1, 1))
+V["c-arrive"] = paths(2, 2, lambda x, y: True); assert paths(1, 2, lambda x, y: True) == paths(2, 1, lambda x, y: True) == 3
+V["p-pumac13"] = paths(3, 10, lambda x, y: (x, y) != (2, 4))
+holes = {(1, 4), (2, 4), (1, 5), (2, 5), (3, 1), (4, 1), (3, 2), (4, 2)}
+V["p-smt18"] = paths(6, 6, lambda x, y: (x, y) not in holes)
+def jump_seqs(target, steps):   # every sequence of jumps from (0, 0) that lands exactly on target, by listing
+    out = 0; stack = [(0, 0)]
+    while stack:
+        x, y = stack.pop()
+        if (x, y) == target: out += 1; continue
+        for dx, dy in steps:
+            if x + dx <= target[0] and y + dy <= target[1]: stack.append((x + dx, y + dy))
+    return out
+V["ex-aime18"] = jump_seqs((4, 4), ((1, 0), (2, 0), (0, 1), (0, 2)))
+def lehigh26():   # sequences of steps (1,0), (0,1), (1,1) to (14,14), no landing point with m+n divisible by 3
+    out = 0; stack = [(0, 0)]
+    while stack:
+        x, y = stack.pop()
+        if (x, y) == (14, 14): out += 1; continue
+        for dx, dy in ((1, 0), (0, 1), (1, 1)):
+            u, v = x + dx, y + dy
+            if u <= 14 and v <= 14 and (u + v) % 3: stack.append((u, v))
+    return out
+V["p-lehigh26"] = lehigh26()
+assert paths(4, 3, lambda x, y: y <= x) == 14                                   # ex-score
+V["p-votes"] = paths(5, 3, lambda x, y: (x, y) == (0, 0) or x > y)
+c_ = [1, 1, 2]
+for _ in range(3, 2016): c_.append(c_[-1] + c_[-2] + c_[-3])
+assert all(2 * c_[n] == sum(1 for t in itertools.product("AB", repeat=n) if "AAAA" not in "".join(t) and "BBBB" not in "".join(t)) for n in range(1, 13))
+V["p-amc15"] = "D"; LETTER["2015-amc-12a-22"] = ("D", (2 * c_[2015]) % 12); assert (2 * c_[2015]) % 12 == 8
+def frog39():   # every move sequence from 0 to 39, listed
+    out = 0; stack = [0]
+    while stack:
+        q = stack.pop()
+        if q == 39: out += 1; continue
+        nxt = {min(x for x in range(q + 1, 40) if x % 3 == 0), min(x for x in range(q + 1, 40) if x % 13 == 0)}
+        stack.extend(nxt)
+    return out
+V["ch-aime07"] = frog39()
 V = {k: (v if isinstance(v, str) else (v if isinstance(v, sp.Basic) else S(v))) for k, v in V.items()}
 finish("combinatorics-2/C2.5", V, LETTER)

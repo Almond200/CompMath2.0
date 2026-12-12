@@ -96,10 +96,10 @@ The counts below are actual archive pools including descendants. A problem may a
 | Trigonometry                                      | 286                             | 5/6                                     | A2.15–19, A3.8                   |
 | Complex numbers                                   | 247                             | 5/5                                     | A2.20, A3.9                      |
 | Inequalities and optimization                     | 525                             | 6/8                                     | A1.8, A2.6, A2.11–12, A3.4       |
-| Choices, arrangements and distributions           | 1,144                           | 18/27                                   | C1.1–4, C2.1–6, C3.1–4, C3.7     |
-| Paths, graphs and boards                          | 520                             | 6/11                                    | C1.8, C2.5–6, C2.10, C3.5, C3.8  |
-| Sets and coefficient counts                       | 281                             | 4/9                                     | C1.4, C2.2–3, C2.7, C3.6, N2.5   |
-| Probability and expectation                       | 1,277                           | 11/18                                   | C1.5–7, C2.8–9, C3.9–10          |
+| Choices, arrangements and distributions           | 1,144                           | 18/27                                   | C1.1–4, C2.1–7, C3.1–4, C3.7     |
+| Paths, graphs and boards                          | 520                             | 6/11                                    | C1.8, C2.5–7, C2.11, C3.5, C3.8  |
+| Sets and coefficient counts                       | 281                             | 4/9                                     | C1.4, C2.2–3, C2.8, C3.6, N2.5   |
+| Probability and expectation                       | 1,277                           | 11/18                                   | C1.5–7, C2.9–10, C3.9–10          |
 | Logic, games and bounds                           | 509                             | 3/10                                    | C1.10, C2.4, C3.10               |
 | Angles, similarity and transformations            | 512                             | 5/7                                     | G1.1–3, G1.8, G2.12              |
 | Triangles                                         | 1,456                           | 19/24                                   | G1.2–6, G2.5, G2.7–8, G3.2       |

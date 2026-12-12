@@ -264,7 +264,7 @@ The domain of $\dfrac PQ$ is read before cancelling; after cancelling, a root of
 
 ### Where this goes next
 
-C2.7 uses partial fractions on generating functions, where a fraction such as $\dfrac1{(1-x)(1-2x)}$ splits into geometric series. A2.15 begins trigonometry, whose multiple-angle identities lead back to polynomial and rational relations. A3.7 returns to harder sums: factorial and trigonometric telescoping and double sums.
+C2.8 uses partial fractions on generating functions, where a fraction such as $\dfrac1{(1-x)(1-2x)}$ splits into geometric series. A2.15 begins trigonometry, whose multiple-angle identities lead back to polynomial and rational relations. A3.7 returns to harder sums: factorial and trigonometric telescoping and double sums.
 
 ### Reference cards
 
