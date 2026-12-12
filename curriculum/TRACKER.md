@@ -2,7 +2,7 @@
 
 # Chapter tracker
 
-One row per chapter of the new curriculum (136). Update a row whenever a chapter changes stage, in the same commit as the work. `python3 tools/curriculum/build-curriculum.py --check` fails if a chapter has no row.
+One row per chapter of the new curriculum (137). Update a row whenever a chapter changes stage, in the same commit as the work. `python3 tools/curriculum/build-curriculum.py --check` fails if a chapter has no row.
 
 ## Stages
 
@@ -206,21 +206,22 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Combinatorics & Probability II — Enumeration, Recurrences and Advanced Probability
 
-[Volume file](books/combinatorics-2/README.md) · 11 chapters · 67 concept sections
+[Volume file](books/combinatorics-2/README.md) · 12 chapters · 73 concept sections
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
-| [C2.1](books/combinatorics-2/C2.01-enumeration-basics.md) | Enumeration Basics | Year 2 L17 | 5 | S0 |  |
-| [C2.2](books/combinatorics-2/C2.02-principle-of-inclusion-and-exclusion.md) | Principle of Inclusion and Exclusion | Year 2 L18 | 6 | S0 |  |
-| [C2.3](books/combinatorics-2/C2.03-bijections-double-counting-and-binomial-structure.md) | Bijections, Double Counting and Binomial Structure | Proposed | 6 | S0 |  |
-| [C2.4](books/combinatorics-2/C2.04-pigeonhole-extremal-reasoning-and-constructive-proof.md) | Pigeonhole, Extremal Reasoning and Constructive Proof | Proposed | 6 | S0 | Pilot D uses C2.4.6 |
-| [C2.5](books/combinatorics-2/C2.05-counting-with-recurrence-relations.md) | Counting with Recurrence Relations | Year 2 L19 | 7 | S4 | Batch 2 ([plan](batches/B2-four-subjects.md)); [packet](packets/C2.5.md); written and verified 2026-11-28: 11 Examples, 9 Checkpoints, 21 Practice, 12 Review (1 proof), 6 Challenge; 47 values verified by brute force; awaiting the owner's review |
-| [C2.6](books/combinatorics-2/C2.06-restricted-distributions-lattice-paths-and-catalan-structure.md) | Restricted Distributions, Lattice Paths and Catalan Structure | Proposed | 7 | S0 | 1 second-pass extension |
-| [C2.7](books/combinatorics-2/C2.07-generating-functions-for-counting-and-recurrences.md) | Generating Functions for Counting and Recurrences | Proposed | 5 | S0 |  |
-| [C2.8](books/combinatorics-2/C2.08-conditional-probability-and-probability-distributions.md) | Conditional Probability and Probability Distributions | Proposed | 6 | S0 | 1 second-pass extension |
-| [C2.9](books/combinatorics-2/C2.09-expectations-indicators-and-random-processes.md) | Expectations, Indicators and Random Processes | Proposed | 6 | S0 | 1 second-pass extension |
-| [C2.10](books/combinatorics-2/C2.10-graph-theory-and-discrete-networks.md) | Graph Theory and Discrete Networks | Proposed | 8 | S0 | 1 second-pass extension |
-| [C2.11](books/combinatorics-2/C2.11-combinatorial-reasoning-and-synthesis.md) | Combinatorial Reasoning and Synthesis | Proposed | 5 | S0 |  |
+| [C2.1](books/combinatorics-2/C2.01-enumeration-basics.md) | Enumeration Basics | Year 2 L17 | 5 | S4 | Batch 14 ([plan](batches/B14-counting-i.md)); [packet](packets/C2.1.md); written and verified 2026-12-12: 12 Examples, 10 Checkpoints, 27 Practice (1 proof), 14 Review, 6 Challenge; 68 values verified |
+| [C2.2](books/combinatorics-2/C2.02-principle-of-inclusion-and-exclusion.md) | Principle of Inclusion and Exclusion | Year 2 L18 | 6 | S4 | Batch 14; [packet](packets/C2.2.md); written and verified 2026-12-12: 16 Examples, 10 Checkpoints, 21 Practice, 12 Review (1 proof), 6 Challenge; 64 values verified |
+| [C2.3](books/combinatorics-2/C2.03-bijections-double-counting-and-binomial-structure.md) | Bijections, Double Counting and Binomial Structure | Proposed | 6 | S4 | Batch 14; [packet](packets/C2.3.md); written and verified 2026-12-12: 16 Examples, 9 Checkpoints, 23 Practice, 12 Review (1 proof), 6 Challenge; 64 values verified |
+| [C2.4](books/combinatorics-2/C2.04-pigeonhole-extremal-reasoning-and-constructive-proof.md) | Pigeonhole, Extremal Reasoning and Constructive Proof | Proposed | 6 | S4 | Pilot D uses C2.4.6; Batch 14; [packet](packets/C2.4.md); written and verified 2026-12-12: 19 Examples, 9 Checkpoints, 24 Practice (3 proofs), 12 Review (1 proof), 6 Challenge; 61 values verified |
+| [C2.5](books/combinatorics-2/C2.05-counting-with-recurrence-relations.md) | Counting with Recurrence Relations | Year 2 L19 | 7 | S4 | Batch 2 ([plan](batches/B2-four-subjects.md)); [packet](packets/C2.5.md); written and verified 2026-11-28; revised in Batch 15 (CR-10, 2026-12-12): C2.5.3 is the grid dynamic-programming lesson; 13 Examples, 11 Checkpoints, 25 Practice, 12 Review (1 proof), 6 Challenge; 56 values verified |
+| [C2.6](books/combinatorics-2/C2.06-states-and-transitions.md) | States and Transitions | Proposed (CR-10) | 6 | S4 | Owner, 2026-12-12: the grid lesson in C2.5.3 leads into it; Batch 15; [packet](packets/C2.6.md); written and verified 2026-12-12: 12 Examples, 11 Checkpoints, 22 Practice (1 proof), 12 Review (2 proofs), 6 Challenge; 61 values verified |
+| [C2.7](books/combinatorics-2/C2.07-restricted-distributions-lattice-paths-and-catalan-structure.md) | Restricted Distributions, Lattice Paths and Catalan Structure | Proposed | 7 | S4 | 1 second-pass extension; Batch 16; [packet](packets/C2.7.md); written and verified 2026-12-12: 14 Examples, 12 Checkpoints, 25 Practice, 12 Review (2 proofs), 6 Challenge; 66 values verified |
+| [C2.8](books/combinatorics-2/C2.08-generating-functions-for-counting-and-recurrences.md) | Generating Functions for Counting and Recurrences | Proposed | 5 | S4 | Batch 16; [packet](packets/C2.8.md); written and verified 2026-12-12: 11 Examples, 10 Checkpoints, 24 Practice, 12 Review (2 proofs), 6 Challenge; 59 values verified |
+| [C2.9](books/combinatorics-2/C2.09-conditional-probability-and-probability-distributions.md) | Conditional Probability and Probability Distributions | Proposed | 6 | S4 | 1 second-pass extension; Batch 17; [packet](packets/C2.9.md); written and verified 2026-12-12: 15 Examples, 11 Checkpoints, 27 Practice, 12 Review (2 proofs), 6 Challenge; 67 values verified |
+| [C2.10](books/combinatorics-2/C2.10-expectations-indicators-and-random-processes.md) | Expectations, Indicators and Random Processes | Proposed | 6 | S4 | 1 second-pass extension; Batch 17; [packet](packets/C2.10.md); written and verified 2026-12-12: 16 Examples, 12 Checkpoints, 29 Practice, 12 Review (2 proofs), 6 Challenge; 73 values verified |
+| [C2.11](books/combinatorics-2/C2.11-graph-theory-and-discrete-networks.md) | Graph Theory and Discrete Networks | Proposed | 8 | S4 | 1 second-pass extension; Batch 18; [packet](packets/C2.11.md); written and verified 2026-12-12: 17 Examples, 17 Checkpoints, 28 Practice (1 proof), 12 Review (2 proofs), 6 Challenge; 77 values verified |
+| [C2.12](books/combinatorics-2/C2.12-combinatorial-reasoning-and-synthesis.md) | Combinatorial Reasoning and Synthesis | Proposed | 5 | S1 | Batch 18; in progress |
 
 ## Combinatorics & Probability III — Advanced Combinatorial Problem Solving
 
