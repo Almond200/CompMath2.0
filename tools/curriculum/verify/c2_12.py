@@ -246,9 +246,14 @@ def small(rooms, per):
         s, d = q.popleft()
         if len(set(s)) == 1: return d
         for c in itertools.combinations(range(rooms), per):
-            t = tuple(x + (i in c) for i, x in enumerate(s))
-            if max(t) - min(t) <= rooms and t not in seen: seen.add(t); q.append((t, d + 1))
-assert small(4, 3) == nutdays(4, 3)[0] and small(5, 3) == nutdays(5, 3)[0] and small(6, 4) == nutdays(6, 4)[0]
+            t = tuple(x + (i in c) for i, x in enumerate(s)); t = tuple(x - min(t) for x in t)   # only differences matter
+            if max(t) <= rooms and t not in seen: seen.add(t); q.append((t, d + 1))
+assert all(small(r, k) == nutdays(r, k)[0] for r, k in ((4, 2), (4, 3), (5, 3), (6, 3), (5, 4)))
+# the schedule in the solution: list omissions (room i, i-1 times), day d omits places d and D+d
+L = [i for i in range(1, 21) for _ in range(i - 1)]
+assert len(L) == 2 * D and all(L[d] != L[D + d] for d in range(D))
+got = [D - sum(1 for d in range(D) if i in (L[d], L[D + d])) for i in range(1, 21)]
+assert all(i + got[i - 1] == T for i in range(1, 21))
 V["p-nuts"] = setL("2026-amc-10a-25", dict(A=75, B=95, C=105, D=190, E=195), D)
 # 2024 HMMT February C2: lame king on 7x7
 def lame_nb(x):
@@ -257,19 +262,10 @@ def lame_nb(x):
 odd_cols = sum(1 for r in range(7) for c in range(7) if c % 2 == 0); even_cols = 49 - odd_cols
 bound = 2 * even_cols + 1
 assert (odd_cols, even_cols, bound) == (28, 21, 43)
-# a path of length 43 by explicit construction: down column pairs in a zigzag
-def find_path():
-    random.seed(1)
-    for attempt in range(2000):
-        path = [(0, 0)]; seen = {(0, 0)}
-        while True:
-            opts = [y for y in lame_nb(path[-1]) if y not in seen]
-            if not opts: break
-            opts.sort(key=lambda y: (len([z for z in lame_nb(y) if z not in seen]), random.random()))
-            y = opts[0]; path.append(y); seen.add(y)
-        if len(path) == bound: return path
-found = find_path()
-assert found and len(found) == 43
+# the path written in the solution: columns 1-2 down, 3-4 up, 5-6 down, then (7,7)  [(row, col) from 0]
+sw = lambda cols, rows: [(r, c) for r in rows for c in cols]
+P = sw((0, 1), range(7)) + sw((2, 3), range(6, -1, -1)) + sw((4, 5), range(7)) + [(6, 6)]
+assert len(P) == len(set(P)) == 43 and all(b in lame_nb(a) for a, b in zip(P, P[1:]))
 V["p-lame"] = 43
 
 # ================= C2.12.3 =================
@@ -312,14 +308,16 @@ def consec(s, ch):
     idx = [i for i, c in enumerate(s) if c == ch]
     return not idx or idx[-1] - idx[0] + 1 == len(idx)
 def count12(n): return sum(1 for t in itertools.product("01", repeat=n) if consec(t, "0") or consec(t, "1"))
-for n in range(1, 12): assert count12(n) == (n * (n + 1) + 2 if n >= 2 else 2) - (2 if n >= 2 else 0), n
-setL("2012-amc-12b-12", dict(A=190, B=192, C=211, D=380, E=382), 20 * 21 + 2 - 2)
+for n in range(1, 12): assert count12(n) == n * n - n + 2, n
+V["p-amc12"] = setL("2012-amc-12b-12", dict(A=190, B=192, C=211, D=380, E=382), 2 * (1 + 210) - 40)
 # 2021 SMT General 18: four couples in a row; two fighting couples not adjacent
 cnt = 0
 for p in itertools.permutations(range(8)):
     pos = {x: i for i, x in enumerate(p)}
-    # couples (0,1),(2,3),(4,5),(6,7); couples A = {0,1} and B = {2,3} are fighting: no member of A next to a member of B
-    if all(abs(pos[a] - pos[b]) != 1 for a in (0, 1) for b in (2, 3)): cnt += 1
+    # couples (0,1),(2,3),(4,5),(6,7); in the fighting couples {0,1} and {2,3} the partners may not sit side by side
+    # (the reading behind the official 23040; the other reading, no member of one next to a member of the other, gives 10560)
+    if abs(pos[0] - pos[1]) != 1 and abs(pos[2] - pos[3]) != 1: cnt += 1
+assert cnt == 40320 - 2 * 2 * 5040 + 4 * 720
 V["p-smt21"] = cnt
 # 2017 CMIMC C4: unordered pairs of pizzas (possibly equal)
 subs = range(32)
@@ -394,14 +392,18 @@ assert diffs([2 ** i for i in range(99)]) == 99 * 98 + 1
 V["p-gimy26"] = (2 * 99 - 1) + (99 * 98 + 1)
 # 2024 AMC 10A 20: gaps > 2, odd gaps > 6, by a dynamic program over the last chosen and last odd chosen
 def amc24(N):
-    @lru_cache(None)
-    def go(x, last, lastodd):
-        if x > N: return 0
-        best = go(x + 1, last, lastodd)
-        if x - last > 2 and (x % 2 == 0 or x - lastodd > 6): best = max(best, 1 + go(x + 1, x, x if x % 2 else lastodd))
-        return best
-    sys.setrecursionlimit(20000)
-    return go(1, -100, -100)
+    # state: (steps since the last element, capped at 3; steps since the last odd element, capped at 7)
+    best = {(3, 7): 0}
+    for x in range(1, N + 1):
+        nb_ = {}
+        for (g, go_), v in best.items():
+            g1, o1 = min(g + 1, 3), min(go_ + 1, 7)
+            if nb_.get((g1, o1), -1) < v: nb_[(g1, o1)] = v
+            if g1 >= 3 and (x % 2 == 0 or o1 >= 7):
+                ns = (0, 0 if x % 2 else o1)
+                if nb_.get(ns, -1) < v + 1: nb_[ns] = v + 1
+        best = nb_
+    return max(best.values())
 def amc24_brute(N):
     best = 0
     for mask in range(1 << N):
@@ -410,6 +412,11 @@ def amc24_brute(N):
             best = max(best, len(S))
     return best
 for N in range(1, 17): assert amc24(N) == amc24_brute(N)
+# the solution's construction and its block bound
+Sc = [x for x in range(1, 2021) if x % 10 in (1, 4, 8)] + [2021, 2024]
+Od = [x for x in Sc if x % 2]
+assert len(Sc) == 608 and all(b - a >= 3 for a, b in zip(Sc, Sc[1:])) and all(b - a >= 7 for a, b in zip(Od, Od[1:]))
+assert amc24(10) == 3 and amc24(4) == 2
 V["p-amc24"] = setL("2024-amc-10a-20", dict(A=436, B=506, C=608, D=654, E=675), amc24(2024))
 # 2010 HMMT February C2: sums of distinct factorials (0! and 1! distinct) up to 240
 facts = [1, 1, 2, 6, 24, 120]
@@ -421,35 +428,11 @@ def rooks_ok(B, W):
         seq = [occ[p] for p in line if p in occ]
         if any(a == b for a, b in zip(seq, seq[1:])): return False
     return True
-Bk = [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6)]
-Wk = [(0, 0), (0, 2), (1, 1), (1, 3), (2, 2), (2, 4), (3, 3), (3, 5), (4, 4), (4, 6), (5, 5), (5, 7), (6, 6), (7, 7)]
+Bk = [(i, i) for i in range(1, 7)]                                   # (2,2)..(7,7) counted from 1
+Wk = [(i, i - 1) for i in range(1, 7)] + [(i, i + 1) for i in range(1, 7)] + [(0, 1), (7, 6)]
 assert len(Wk) == 14 and not set(Bk) & set(Wk) and rooks_ok(Bk, Wk)
 # bound: in each row the colours alternate, so a row holds at most one more white than black: 8 + 6 = 14
 V["p-rooks"] = 14
-# 2014 CHMMC 2: socks, 5 colours and 3 lengths present, 14 socks
-def socks():
-    best = 0
-    def mats(rows, cols):
-        # all 5x3 nonnegative matrices with the given row sums and column sums
-        def rec(i, colrem):
-            if i == len(rows):
-                if all(c == 0 for c in colrem): yield ()
-                return
-            for a in range(min(rows[i], colrem[0]) + 1):
-                for b in range(min(rows[i] - a, colrem[1]) + 1):
-                    c = rows[i] - a - b
-                    if c <= colrem[2]:
-                        for rest in rec(i + 1, (colrem[0] - a, colrem[1] - b, colrem[2] - c)): yield ((a, b, c),) + rest
-        yield from rec(0, tuple(cols))
-    for rows in itertools.product(range(1, 11), repeat=5):
-        if sum(rows) != 14 or list(rows) != sorted(rows, reverse=True): continue
-        for cols in itertools.product(range(1, 13), repeat=3):
-            if sum(cols) != 14: continue
-            base = math.comb(14, 2) - sum(math.comb(r, 2) for r in rows) - sum(math.comb(c, 2) for c in cols)
-            for M in mats(rows, cols):
-                best = max(best, base + sum(math.comb(v, 2) for row in M for v in row))
-    return best
-V["p-socks"] = socks()
 
 # ================= C2.12.5 =================
 def ring(n, k): return sum(1 for t in itertools.product(range(k), repeat=n) if all(t[i] != t[(i + 1) % n] for i in range(n)))
@@ -478,8 +461,8 @@ def survive(days, buys, size):
                 have -= 1
             c += ok
     return c
-V["ex-bananas"] = survive(15, 3, 5)
-assert V["ex-bananas"] == math.comb(7, 3)
+V["p-bananas"] = survive(15, 3, 5)
+assert V["p-bananas"] == 35
 # 2026 HMMT November Theme 7: ten soldiers pointing
 mut = Counter()
 for t in itertools.product((-1, 1), repeat=8):
@@ -508,17 +491,22 @@ V["p-stick"] = stick(5)
 vals = [Fr(eval("".join(str(i + 1) + op for i, op in enumerate(ops)) + "7")) for ops in set(itertools.permutations("++--**"))]
 V["p-magnets"] = sum(vals) / len(vals)
 # 2015 HMMT November Theme 9: super-sudoku (every 3x3 subsquare) is impossible: backtracking finds no grid
-def supersudoku():
-    g = [[0] * 9 for _ in range(9)]
+# 2015 HMMT November Theme 9: no 9x9 grid has every row, column and 3x3 window a permutation; already the
+# top-left n x n corner cannot be filled (corner block relabelled 1..9 without loss)
+def sub(n):
+    g = [[0] * n for _ in range(n)]
+    for i in range(3):
+        for j in range(3): g[i][j] = 3 * i + j + 1          # relabel so the corner block reads 1..9
+    cells = [(r, c) for r in range(n) for c in range(n) if not (r < 3 and c < 3)]
     def ok(r, c, v):
-        if v in g[r] or any(g[i][c] == v for i in range(9)): return False
-        for r0 in range(max(0, r - 2), min(r, 6) + 1):
-            for c0 in range(max(0, c - 2), min(c, 6) + 1):
+        if v in g[r] or any(g[i][c] == v for i in range(n)): return False
+        for r0 in range(max(0, r - 2), min(r, n - 3) + 1):
+            for c0 in range(max(0, c - 2), min(c, n - 3) + 1):
                 if any(g[i][j] == v for i in range(r0, r0 + 3) for j in range(c0, c0 + 3)): return False
         return True
     def go(k):
-        if k == 81: return True
-        r, c = divmod(k, 9)
+        if k == len(cells): return True
+        r, c = cells[k]
         for v in range(1, 10):
             if ok(r, c, v):
                 g[r][c] = v
@@ -526,7 +514,7 @@ def supersudoku():
                 g[r][c] = 0
         return False
     return go(0)
-assert not supersudoku()
+assert not sub(4) and not sub(7)
 V["ex-sudoku"] = 0
 
 # ================= Review =================

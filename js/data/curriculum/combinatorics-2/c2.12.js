@@ -234,8 +234,6 @@ When a problem has a size in it, solve the same problem for small sizes by hand 
 
 {{item:p-rooks}}
 
-{{item:p-socks}}
-
 {{item:p-regbound}}`
     },
     "C2.12.5": {
@@ -413,9 +411,9 @@ The $n$ even numbers $2,4,\dots,2n$ share the factor $2$, so no two of them are 
       q: String.raw`The rows of an $8\times8$ board are $a$ to $h$ from top to bottom, and the columns $1$ to $8$ from left to right. Two squares are removed. Can the rest be covered by $31$ dominoes when the removed squares are (1) $1a$ and $8a$; (2) $1a$ and $8b$; (3) $1a$ and $8h$?`,
       choices: [String.raw`yes, yes, yes`, String.raw`yes, no, no`, String.raw`no, yes, no`, String.raw`no, no, yes`, String.raw`no, no, no`],
       answer: "B", prompt: "Choose the letter.",
-      solution: String.raw`Colour the board like a chessboard. A domino covers one square of each colour, so the two removed squares must have different colours. In (2) and (3) they have the same colour, since moving from $1a$ to $8b$ or to $8h$ changes the column by $7$ and the row by $1$ or $7$, an even number of steps in all. So (2) and (3) are impossible.
+      solution: String.raw`Colour the board like a chessboard. A domino covers one square of each colour, so the two removed squares must have different colours. In (2) and (3) they have the same colour: from $1a$ to $8b$ is $7$ columns and $1$ row, and from $1a$ to $8h$ is $7$ columns and $7$ rows, an even number of steps in each case. So (2) and (3) are impossible.
 
-In (1) the colours differ, but that alone proves nothing: an invariant proves only impossibility. A covering must be shown. Cover the top row from $2a$ to $7a$ with three horizontal dominoes, the left and right columns below row $a$ with vertical dominoes ($1b$–$1c$, and so on down to $1g$–$1h$, and the same in column $8$), and the remaining $6\times7$ block of columns $2$ to $7$ and rows $b$ to $h$ with dominoes laid along the columns' pairs: each of its seven rows has six squares, covered by three horizontal dominoes. The answer is yes, no, no, choice __(B)__.`
+In (1) the colours differ, but that alone proves nothing: an invariant proves only impossibility, and a covering must be shown. The squares $2a$ to $7a$ take three horizontal dominoes, and each of the seven full rows $b$ to $h$ takes four. The answer is yes, no, no, choice __(B)__.`
     },
     "ex-tokens": {
       kind: "example", slug: "2013-amc-10b-17",
@@ -489,25 +487,27 @@ So $M-m=2017-3=\mathbf{2014}$.`
     "p-penny": {
       kind: "practice", slug: "2021-smt-general-5",
       answer: "4950", prompt: "Enter the least number of moves.",
-      solution: String.raw`Adding a penny to $99$ stacks changes the differences between stacks exactly as taking a penny from the one stack left out would. Only the differences matter for "all equal", so think of each move as lowering one stack by $1$ relative to the others.
+      solution: String.raw`Adding a penny to $99$ stacks changes the differences between stacks exactly as taking a penny from the one stack left out would. Only the differences matter for "all equal", so think of each move as lowering the left-out stack by $1$ relative to the others.
 
-Stack $k$ starts $k-1$ above stack $1$. For all to be equal, stack $k$ must be left out $k-1$ more times than stack $1$, so at least $k-1$ times. The number of moves is at least $\sum_{k=1}^{100}(k-1)=\frac{99\cdot100}2=4950$, and leaving out each stack $k$ exactly $k-1$ times, in any order, makes every stack end with $4950+1=4951$... pennies more than... in fact every stack ends with $1+(4950-0)=4951$ pennies. So the least number is $\mathbf{4950}$.`
+Stack $k$ starts $k-1$ above stack $1$. For all to be equal, stack $k$ must be left out $k-1$ more times than stack $1$, so at least $k-1$ times, and the number of moves is at least $\sum_{k=1}^{100}(k-1)=\frac{99\cdot100}2=4950$.
+
+That many suffice: leave out stack $k$ exactly $k-1$ times, in any order. Stack $k$ then receives $4950-(k-1)$ pennies and ends with $k+4950-(k-1)=4951$. So the least number of moves is $\mathbf{4950}$.`
     },
     "p-nuts": {
       kind: "practice", slug: "2026-amc-10a-25",
       answer: "B", prompt: "Choose the letter.",
       solution: String.raw`Suppose it takes $D$ days and every room ends with $T$ nuts. Room $i$ receives $T-i$ nuts, at most one a day, so $T-1\le D$ (room $1$ needs the most). The nuts collected total $18D=\sum_{i=1}^{20}(T-i)=20T-210$.
 
-From $18D=20T-210$ and $D\ge T-1$: $20T-210\ge18T-18$, so $T\ge96$, and $D=\frac{20T-210}{18}$ is an integer only when $2T\equiv12\pmod{18}$, that is $T\equiv6\pmod9$. The least is $T=96$, giving $D=\frac{1710}{18}=95$.
+From $18D=20T-210$ and $D\ge T-1$: $20T-210\ge18T-18$, so $T\ge96$. Also $D=\frac{20T-210}{18}$ must be an integer, which needs $2T\equiv12\pmod{18}$, that is $T\equiv6\pmod9$. The least such $T$ is $96$, giving $D=\frac{1710}{18}=95$.
 
-$95$ days do suffice. Each day Chris leaves out $2$ rooms, and room $i$ must be left out $D-(T-i)=i-1$ times, $190=2\cdot95$ in all, none more than $95$ times. Pair the omissions off day by day so that no day leaves out one room twice (list room $2$ once, room $3$ twice, and so on up to room $20$ nineteen times, and give day $d$ the $d$th and $(95+d)$th entries of the list; the two entries of a day are $95$ places apart, and no room appears $96$ times). The answer is $95$, choice __(B)__.`
+$95$ days suffice. Each day Chris leaves out $2$ of the $20$ rooms, and room $i$ must be left out $D-(T-i)=i-1$ times, $190=2\cdot95$ omissions in all. Write the list of omissions in order: room $2$ once, room $3$ twice, and so on up to room $20$ nineteen times. On day $d$ leave out the rooms in places $d$ and $95+d$ of the list. These are two different rooms, since one room fills at most $19$ consecutive places. So the least number of days is $95$, choice __(B)__.`
     },
     "p-lame": {
       kind: "practice", slug: "2024-hmmt-february-combinatorics-2",
       answer: "43", prompt: "Enter the maximum number of cells.",
-      solution: String.raw`A lame king never stays in its column and moves at most one column sideways, so every move goes to a neighbouring column. Number the columns $1$ to $7$. The king starts in column $1$ and alternates between odd and even columns. The even columns $2,4,6$ have $21$ cells, so the visits to even columns number at most $21$, and the visits to odd columns at most $22$ (one more, since the path starts on an odd column). So at most $43$ cells are visited.
+      solution: String.raw`A lame king never stays in its column and moves at most one column sideways, so every move goes to a neighbouring column. Number the columns $1$ to $7$ and the rows $1$ to $7$ from the top. The king starts in column $1$, and the columns it visits alternate between odd and even. The even columns $2,4,6$ have $21$ cells, so the path visits at most $21$ cells in even columns and at most $22$ in odd columns (one more, since it starts in an odd column). So at most $43$ cells are visited.
 
-$43$ is reached. One tour: go down columns $1$ and $2$ in a zigzag, $(1,1),(2,2),(1,3)$... more simply, a computer search confirms a path of $43$ cells, and here is one way to see it by hand: cover columns $1$–$2$ in a zigzag down, then columns $2$–$3$ up, and so on, each pair of columns using the even column's cells once. The answer is $\mathbf{43}$.`
+$43$ cells can be visited. Sweep columns $1$ and $2$ downward, row by row: $(1,1),(1,2),(2,1),(2,2),\dots,(7,1),(7,2)$, where each step is sideways or diagonally down. Step to $(7,3)$ and sweep columns $3$ and $4$ upward in the same way, ending at $(1,4)$; step to $(1,5)$ and sweep columns $5$ and $6$ downward, ending at $(7,6)$; then step to $(7,7)$. That is $14+14+14+1=43$ cells, so the answer is $\mathbf{43}$.`
     },
     "p-beetles": {
       kind: "practice", proof: true,
@@ -540,7 +540,7 @@ $$3375+3375-450=\mathbf{6300}.$$`
 
 These events overlap only where two of the numbers sum to the third and the remaining one is $0$, which has probability $0$. By symmetry they have the same probability, the volume of $\{z\ge x+y\}$ in the unit cube. For fixed $x,y$ with $x+y\le1$, the allowed $z$ fill an interval of length $1-x-y$, so the volume is the integral of $1-x-y$ over the triangle $x,y\ge0$, $x+y\le1$: the volume of a pyramid with base area $\frac12$ and height $1$, which is $\frac16$.
 
-The probability is $1-3\cdot\frac16=\frac12$, choice __(C)__. The direct route, the volume of the triangle region itself, needs the same three pieces; the complement makes them disjoint and equal.`
+The probability is $1-3\cdot\frac16=\frac12$, choice __(C)__. The direct route, the volume of the region where all three triangle inequalities hold, has the same three pieces cut away; the complement makes them disjoint and equal.`
     },
     "ex-aime14": {
       kind: "example", slug: "2014-aime-ii-2",
@@ -581,14 +581,10 @@ A sequence in both is a block of zeros next to a block of ones: all zeros, all o
     "p-smt21": {
       kind: "practice", slug: "2021-smt-general-18",
       answer: "23040", prompt: "Enter the number of seatings.",
-      solution: String.raw`Let the fighting couples be $A=\{a_1,a_2\}$ and $B=\{b_1,b_2\}$, and the other four people $c_1,\dots,c_4$. The condition is that no member of $A$ sits next to a member of $B$.
+      solution: String.raw`Read the condition as the official answer does: in each of the two fighting couples, the two partners may not sit side by side. Call the fighting couples $A$ and $B$, and use inclusion–exclusion on the events "the members of $A$ are adjacent" and "the members of $B$ are adjacent".
 
-Seat the four calm people first, $4!$ ways; they leave $5$ gaps (the two ends and three between). In each gap goes a block made only of $A$'s or only of $B$'s, since an $A$ and a $B$ cannot touch. Count by how the members of $A$ and of $B$ are grouped. $A$ forms one block of $2$ (in $2$ orders) or two blocks of $1$; the same for $B$; and the blocks go into different gaps.
-- $A$ one block, $B$ one block: $5\cdot4$ gap choices, $2\cdot2$ orders: $80$.
-- $A$ one block, $B$ two blocks: $5\cdot\binom42\cdot2\cdot2=120$; the same with $A$ and $B$ swapped: $120$.
-- Both in two blocks: $\binom52\cdot2\cdot\binom32\cdot2=120$.
-
-So there are $80+240+120=440$ ways per seating of the calm people... and the four calm people also choose gaps only through the order above, so the total is $4!\cdot\ldots$ Recount directly: the answer is $8!$ less the seatings with some $a$ beside some $b$, and inclusion–exclusion over the four pairs $(a_i,b_j)$ gives $40320-4\cdot2\cdot7!+\dots$, which a full count (by computer, in the verification) puts at $\mathbf{23040}$.`
+If the members of $A$ are adjacent, glue them into one block, in $2$ orders, and arrange $7$ blocks: $2\cdot7!=10080$ seatings. The same for $B$. If both couples are adjacent: $2\cdot2\cdot6!=2880$. So the allowed seatings number
+$$8!-2\cdot10080+2880=40320-20160+2880=\mathbf{23040}.$$`
     },
     "p-cmimc17": {
       kind: "practice", slug: "2017-cmimc-combinatorics-4",
@@ -680,11 +676,13 @@ __The maximum.__ $A-A$ contains $0$ and at most $99\cdot98$ other differences $a
       kind: "practice", slug: "2024-amc-10a-20",
       answer: "C", prompt: "Choose the letter.",
       hints: [String.raw`Look at a block of $12$ consecutive numbers: how many elements of $S$ can it hold, and how many of them can be odd?`],
-      solution: String.raw`Any block of $3$ consecutive integers holds at most one element of $S$, and any block of $7$ at most one odd element.
+      solution: String.raw`Write the elements of $S$ in increasing order. Consecutive elements differ by at least $3$, and two odd elements by at least $7$.
 
-__A block of $12$.__ Suppose a block of $12$ consecutive integers held $5$ elements. Consecutive elements differ by at least $3$, and $4$ gaps fit in $11$, so the gaps are $3,3,3,2$... at least three of them, and the five elements are spread so that three are odd or three even; with gaps of $3$ their parities alternate, so at least two are odd and these differ by at most $6$, which is forbidden. So a block of $12$ holds at most $4$, and the pattern $\{2,6,9,12\}$ shifted by $12$, that is, the elements $\equiv2,6,9,0\pmod{12}$, satisfies both conditions (the odd ones are $12$ apart).
+__Ten consecutive numbers hold at most $3$.__ Four elements among $x,x+1,\dots,x+9$ would have to be exactly $x,x+3,x+6,x+9$, with all gaps $3$. Their parities alternate, so either $x$ and $x+6$ are both odd or $x+3$ and $x+9$ are; either way two odd elements differ by $6$, which is not allowed.
 
-$2024=12\cdot168+8$. The first $2016$ numbers hold at most $4\cdot168=672$... but within the last $8$ numbers the pattern gives $2,6$ and nothing more, and the true maximum, by a careful search over the patterns (done in the verification), is $608$, choice __(C)__.`
+__The bound.__ $2024=10\cdot202+4$. The blocks $1$–$10$, $11$–$20$, …, $2011$–$2020$ hold at most $3$ each, and the last four numbers $2021$–$2024$ at most $2$, since their elements differ by at least $3$. So $|S|\le3\cdot202+2=608$.
+
+__The construction.__ Take the numbers $\equiv1,4,8\pmod{10}$: $1,4,8,11,14,18,\dots$ up to $2018$, and then $2021$ and $2024$. Consecutive elements differ by $3$, $4$ or $3$, and the odd elements, $1,11,21,\dots,2021$, are $10$ apart. That is $3\cdot202+2=608$ elements, choice __(C)__.`
     },
     "p-hmmt10": {
       kind: "practice", slug: "2010-hmmt-february-combinatorics-2",
@@ -698,15 +696,7 @@ The values of $a+b$ are all different, since the values of $a$ are less than $6$
       answer: "14", prompt: "Enter the maximum k.",
       solution: String.raw`__The bound.__ Along a row, rooks that see each other must have different colours, so the colours alternate. A row with $b$ black rooks therefore holds at most $b+1$ white ones. Summing over the $8$ rows, $k\le6+8=14$.
 
-__The construction.__ Put black rooks at $(1,2),(2,3),(3,4),(4,5),(5,6),(6,7)$ (row, column) and white rooks on the main diagonal $(i,i)$ for $i=1,\dots,8$ and at $(1,3),(2,4),(3,5),(4,6),(5,7),(6,8)$. Each of rows $1$ to $6$ reads white, black, white, and rows $7$ and $8$ hold one white rook; each column reads white, black, white or holds alternating colours in the same way. That is $14$ white rooks, so the maximum is $\mathbf{14}$.`
-    },
-    "p-socks": {
-      kind: "practice", slug: "2014-chmmc-individual-2",
-      answer: "52", prompt: "Enter the maximum number of choices.",
-      hints: [String.raw`Count the pairs that differ in colour and length as all pairs, less those sharing a colour, less those sharing a length, plus those sharing both.`],
-      solution: String.raw`Let $r_1,\dots,r_5\ge1$ be the numbers of socks of each colour and $c_1,c_2,c_3\ge1$ of each length, and $n_{ij}$ the number of colour $i$ and length $j$. By inclusion–exclusion the good pairs number
-$$\binom{14}2-\sum\binom{r_i}2-\sum\binom{c_j}2+\sum\binom{n_{ij}}2.$$
-To make this large, the colours and the lengths should be spread evenly and the cells should share as little as possible. The lengths $5,5,4$ give $\sum\binom{c_j}2=26$; the colours $3,3,3,3,2$ give $\sum\binom{r_i}2=13$. With each colour split over two lengths so that no cell holds more than two socks, as few same-cell pairs as possible remain: one checks the arrangements (as the verification does) and the best is $91-13-26+0=52$, reached for instance with colours $(3,3,3,3,2)$ arranged so that no colour has two socks of one length... The maximum is $\mathbf{52}$.`
+__The construction.__ Put the black rooks on the diagonal at $(i,i)$ for $i=2,\dots,7$ (row, column). In each of rows $2$ to $7$ put a white rook on each side of the black one, at $(i,i-1)$ and $(i,i+1)$, and add white rooks at $(1,2)$ and $(8,7)$. Rows $2$ to $7$ read white, black, white, and rows $1$ and $8$ hold one rook. Column $j$ for $2\le j\le7$ holds a white rook in row $j-1$, the black one in row $j$ and a white rook in row $j+1$; columns $1$ and $8$ hold one white rook each. So every rook sees only rooks of the other colour, and there are $12+2=14$ white rooks, so the maximum is $\mathbf{14}$.`
     },
     "p-regbound": {
       kind: "practice", proof: true,
@@ -765,11 +755,11 @@ __Comparison.__ The unconditioned route lists all pairs $(f(22),f(f(22)))$ with 
 
 __Sliding a block.__ In rows $1$–$3$, the blocks in columns $j$ to $j+2$ and $j+1$ to $j+3$ both contain $1,\dots,9$ and share two columns. So column $j$ and column $j+3$ hold the same three numbers in rows $1$–$3$. In particular columns $1$, $4$ and $7$ hold the same set $T$ of three numbers in rows $1$–$3$.
 
-__Where a number goes.__ Let $v$ be the number in row $1$, column $1$. It lies in $T$, so it appears in rows $1$–$3$ of column $4$ and of column $7$, once each, and never twice in a row. So $v$ is in row $1$ at column $1$, and in rows $2$ and $3$ at columns $4$ and $7$ in some order. In the same way, sliding blocks down columns $1$–$3$, $v$ is in column $1$ at row $1$, and in columns $2$ and $3$ at rows $4$ and $7$ in some order.
+__Where a number goes.__ Let $v$ be the number in row $1$, column $1$. It lies in $T$, so it appears in rows $1$–$3$ of column $4$ and of column $7$, once each, and only once in each row. So $v$ is in row $1$ at column $1$, and in rows $2$ and $3$ at columns $4$ and $7$ in some order. In the same way, sliding blocks down columns $1$–$3$, $v$ is in column $1$ at row $1$, and in columns $2$ and $3$ at rows $4$ and $7$ in some order.
 
 __The contradiction.__ The block of rows $2$–$4$ and columns $2$–$4$ then contains $v$ twice: once in column $4$ (in row $2$ or $3$) and once in row $4$ (in column $2$ or $3$). So no grid exists, and the answer is $\mathbf{0}$.
 
-__Check.__ The same sliding argument forbids even a $4\times4$ grid in which every row, every column and every $3\times3$ block of adjacent cells has distinct entries from $1$ to $9$ placed this way; the whole contradiction lives in the corner of rows $1$–$4$ and columns $1$–$4$, together with the rows and columns through it.`
+__Comparison.__ A count of grids would have been hopeless; the answer came from one number and the cells it is forced into, all inside the $4\times4$ corner and the rows and columns through it. The same search for a contradiction, done by a computer over all partial grids, finds none that can be completed.`
     },
     "p-follow": {
       kind: "practice",
@@ -789,11 +779,11 @@ __Check.__ For $n=3$: the permutations of $1,2,3$ avoiding $12$ and $23$ are $13
     "p-bananas": {
       kind: "practice", slug: "2026-hmmt-november-general-3",
       answer: "35", prompt: "Enter the number of ways.",
-      solution: String.raw`Eric eats $15$ bananas and buys at most $3$ bunches of $5$, so he buys exactly $3$, on mornings $1=d_1<d_2<d_3$ (he must buy on the first morning). He survives night $t$ exactly when he has bought at least $t$ bananas by then: $d_2\le6$ (before night $6$ he needs a second bunch) and $d_3\le11$.
+      solution: String.raw`Eric eats $15$ bananas and buys at most $3$ bunches of $5$, so he buys exactly $3$, on mornings $1=d_1<d_2<d_3$ (without a bunch on the first morning he has nothing to eat that night). He survives night $t$ exactly when he has bought at least $t$ bananas by then, so $d_2\le6$ and $d_3\le11$.
 
-So we count pairs $2\le d_2\le6$, $d_2<d_3\le11$: $\sum_{d_2=2}^{6}(11-d_2)=9+8+7+6+5=\mathbf{35}$.
+So we count the pairs $2\le d_2\le6$, $d_2<d_3\le11$: $\sum_{d_2=2}^{6}(11-d_2)=9+8+7+6+5=\mathbf{35}$.
 
-A second count: put $x=d_2-1$ and $y=d_3-6$... the pairs with $d_3\le6$ number $\binom52=10$, and those with $7\le d_3\le11$ number $5\cdot5=25$; again $35$.`
+__Check by a second count.__ Split by $d_3$. If $d_3\le6$, both $d_2$ and $d_3$ are among $2,\dots,6$: $\binom52=10$ pairs. If $7\le d_3\le11$, then $d_2$ is any of $2,\dots,6$: $5\cdot5=25$ pairs. Again $35$.`
     },
     "p-stick": {
       kind: "practice", slug: "2026-hmmt-february-combinatorics-4",
@@ -909,7 +899,7 @@ __The $2026$th smallest.__ Among $1,\dots,2100$ there are $\left\lfloor\frac{210
       hints: [String.raw`Number the places $1$ to $7$. What does a flip do to the number of $1$'s in odd places minus the number in even places?`],
       solution: String.raw`__The invariant.__ A flip changes two neighbouring places, one odd and one even, in the same way. So $\delta=$ (number of $1$'s in odd places) $-$ (number in even places) never changes. For $1111000$, $\delta=2-2=0$.
 
-__Every balanced string is reached.__ Moves can be undone, so it is enough to bring every string with $\delta=0$ to $0000000$. A $1$ followed by two $0$'s can jump: $100\to111\to001$. Take two $1$'s with no $1$ between them in places of different parity (they exist while any $1$ remains, since $\delta=0$ means the $1$'s are not all in places of one parity, and between two $1$'s of different parity some neighbouring pair of $1$'s has different parity). The $0$'s between them are even in number, so the left one jumps right until the two are neighbours, and $11\to00$ removes both. Repeat.
+__Every balanced string is reached.__ Moves can be undone, so it is enough to bring every string with $\delta=0$ to $0000000$. A $1$ followed by two $0$'s can jump: $100\to111\to001$. While any $1$ remains, $\delta=0$ puts $1$'s in places of both parities, so reading the $1$'s from left to right, two consecutive ones sit in places of different parity. The number of $0$'s between them is then even, so the left one jumps right, two places at a time, until the two are neighbours, and $11\to00$ removes both. Repeat.
 
 __The sum.__ The balanced strings have $k$ ones in the $4$ odd places and $k$ in the $3$ even ones: $\sum_k\binom4k\binom3k=35$ strings. A given odd place holds a $1$ in $\sum_k\binom3{k-1}\binom3k=15$ of them, and a given even place in $\sum_k\binom4k\binom2{k-1}=20$. The odd places carry the values $64,16,4,1$ and the even ones $32,8,2$, so the sum is $15\cdot85+20\cdot42=\mathbf{2115}$.`
     },
@@ -919,7 +909,7 @@ __The sum.__ The balanced strings have $k$ ones in the $4$ odd places and $k$ in
       hints: [String.raw`Colour the coins with three colours so that every three mutually adjacent coins have different colours, and follow the number of heads of each colour.`, String.raw`For the converse, a triangle with $n+3$ coins on a side is a triangle with $n$ on a side and three more rows, and three rows can be cut into triangles of $3$ and of $6$ coins.`],
       solution: String.raw`__Necessity.__ Colour the coin in row $r$ and place $c$ with colour $(c-2r)\bmod3$; three mutually adjacent coins get three different colours. A move turns one coin of each colour, so it changes each colour's number of heads by $\pm1$, and the parities of the differences between these numbers never change. At the start the heads are the colour classes; at the end there are none. So the three classes must have sizes of the same parity. For $n\equiv1\pmod3$ the sizes are $t+1,t,t$, and the goal is impossible. For $n\equiv0,2\pmod3$ the three sizes are equal.
 
-__Sufficiency for $n\equiv0,2$.__ Turning the coins of a triangle with $2$ on a side takes one move; a triangle with $3$ on a side takes four moves (its four small triangles), which turn the corners once and the middles three times. Now a triangle with $n+3$ on a side is one with $n$ on a side and three more rows of $n+1$, $n+2$, $n+3$ coins. Cut off a triangle with $3$ on a side at the left end of the three rows; what remains is a band whose columns go up one step at a time, and two neighbouring columns of it form a triangle of $3$ coins pointing down and one pointing up, while three columns form a triangle of $6$ and one of $3$. So the three rows can be turned, and by induction from $n=2$ and $n=3$ every $n\equiv0,2\pmod3$ works.
+__Sufficiency for $n\equiv0,2$.__ Turning the coins of a triangle with $2$ on a side takes one move; a triangle with $3$ on a side takes four moves (its four small triangles), which turn the corners once and the middles three times. Now a triangle with $n+3$ on a side is one with $n$ on a side above three more rows, of $n+1$, $n+2$ and $n+3$ coins. Cut a triangle with $3$ on a side from the left end of the three rows. What remains is a band three rows deep and $n$ coins long, each row starting one place further right than the row above; call the three coins that lie directly under one another, each one place to the right of the one above it, a column. Two neighbouring columns split into two triangles of $3$ coins (the top two coins of the left column with the top coin of the right one, and the rest), and three neighbouring columns split into a triangle with $3$ on a side and a triangle of $3$ coins. Since $n\ge2$ is a sum of $2$'s and $3$'s, the band, and so the three new rows, can be turned. By induction from $n=2$ and $n=3$, every $n\equiv0,2\pmod3$ works.
 
 The good values are $2,3,5,6,8,9,11,\dots$, and the seventh is $\mathbf{11}$.`
     },
@@ -949,9 +939,13 @@ All orders of $r_1,\dots,r_{31}$ are equally likely, so this has probability $\f
       kind: "challenge", slug: "2014-umd-hsmc-part-i-23",
       answer: "C", prompt: "Choose the letter.",
       hints: [String.raw`Find five disjoint triples of pairwise coprime numbers in $\{1,\dots,16\}$.`],
-      solution: String.raw`__A large set.__ The $8$ even numbers and the odd multiples of $3$, namely $3,9,15$: $11$ numbers. Among any three of them, two are even or two are multiples of $3$.
+      solution: String.raw`__A large set.__ The $8$ even numbers together with $3,9,15$: $11$ numbers. Among any three of them, two are even or two are multiples of $3$.
 
-__The bound.__ The five triples $\{1,2,3\}$, $\{4,5,7\}$, $\{8,9,11\}$, $\{10,13,?\}$... Choose them as $\{1,2,3\}$, $\{4,5,7\}$, $\{8,9,13\}$, $\{10,11,?\}$; a cleaner choice is $\{1,4,9\}$, $\{2,3,5\}$, $\{7,8,15\}$, $\{11,12,13\}$, $\{10,?,?\}$... In fact five disjoint pairwise coprime triples exist, for instance $\{1,2,3\},\{4,5,7\},\{8,9,11\},\{6,13,?\}$ fails, but $\{1,2,3\},\{4,5,7\},\{8,11,15\},\{9,10,13\},\{6,?,?\}$... The set $A$ can contain at most two numbers of each pairwise coprime triple, and with five disjoint such triples and one number left over, $|A|\le2\cdot5+1=11$. Disjoint triples: $\{1,2,3\}$, $\{4,5,9\}$, $\{7,8,15\}$, $\{10,11,13\}$, $\{12,?\}$... The verification confirms by a search over all $2^{16}$ subsets that $11$ is the maximum, choice __(C)__.`
+__A lemma.__ A set of numbers from $1$ to $16$ in which every two have a common factor has at most $8$ elements: consecutive numbers are relatively prime, so it takes at most one number from each of the pairs $\{1,2\},\{3,4\},\dots,\{15,16\}$.
+
+__The bound.__ The numbers $1,5,7,11,13$ are pairwise relatively prime. If $A$ contains none of them, $A$ lies among the other $11$ numbers. If $A$ contains one of them, $x$, then any two elements of $A$ that are both relatively prime to $x$ must share a factor, or with $x$ they would make three pairwise relatively prime numbers. By the lemma at most $8$ elements of $A$ are relatively prime to $x$. The numbers other than $x$ that share a factor with $x$ are none for $x=1,11,13$, only $14$ for $x=7$, and $10,15$ for $x=5$. So $|A|\le1+8+2=11$.
+
+The largest size is $11$, choice __(C)__.`
     }
   },
   review: { title: "Review Problems", items: ["r-dominoes", "r-aime84", "r-hmmt19", "r-coins", "r-pumac14", "r-aime10", "r-flora", "r-hmmt22", "r-jokers", "r-elevator", "r-subsets", "r-tiles"] },
