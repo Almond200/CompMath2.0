@@ -18,7 +18,7 @@ A contest algebra problem is rarely hard because the computation is long. It is 
 - __Seeing the form.__ An expression that is a perfect square in disguise; a sum that telescopes once each term is split; a relation that says a function is periodic; a polynomial whose roots are the numbers asked about, although no polynomial is written down. Much of the book is about finding such forms and knowing what each one gives.
 - __Transforming before computing.__ A substitution, a change of base, a symmetric function of the roots or a rotation of the axes can turn a long calculation into a short one. A computation that grows long is usually a sign that a better form exists.
 - __Bounding.__ Many answers are a least or greatest value. A bound is only half of the answer: the other half is a case where it is reached.
-- __Checking what a transformation loses.__ Squaring, taking logarithms, dividing by an expression or cancelling a factor can add or lose solutions. Every chapter shows where its own transformations can go wrong.
+- __Checking what a transformation loses.__ Squaring, taking logarithms, dividing by an expression or canceling a factor can add or lose solutions. Every chapter shows where its own transformations can go wrong.
 
 ### The idea of the book
 
@@ -53,9 +53,9 @@ Every chapter has the same parts, each on its own page.
 | Item | What it is | How to use it |
 |---|---|---|
 | Checkpoint | A short question in the running text, on the idea just explained | Answer it before reading on. If your answer is wrong, reread the paragraph above it. |
-| Example | A problem with a full solution | Try it for a few minutes first, then read the solution and notice what signalled the method. |
+| Example | A problem with a full solution | Try it for a few minutes first, then read the solution and notice what signaled the method. |
 | Practice Problem | Problems at the end of a section, in rising difficulty | Work them alone, without first looking back at the Examples. |
-| Review Problem | Problems from the whole chapter, in mixed order | Nothing says which section a problem needs: recognising the tool is the exercise. |
+| Review Problem | Problems from the whole chapter, in mixed order | Nothing says which section a problem needs: recognizing the tool is the exercise. |
 | Challenge Problem | Harder problems that combine the chapter's ideas, in rising difficulty | Expect to spend real time on each. A first reading can leave the last few for later. |
 
 Items are numbered through the chapter by kind: "Example 13.4" is the fourth Example of Chapter A2.13. Theorems, Corollaries and Definitions share one count ("Theorem 13.1", "Definition 13.4"), and figures have their own ("Figure 13.1").
@@ -360,7 +360,7 @@ Ten short problems on the facts above. If you solve eight or more without help, 
     { term: "Cauchy–Schwarz inequality", find: String.raw`Cauchy[–-]Schwarz` },
     { term: "Cayley–Hamilton theorem", find: String.raw`Cayley[–-]Hamilton|A\^2=tA-\\Delta I` },
     { term: "ceiling function", find: String.raw`\\lceil|ceiling` },
-    { term: "centre of symmetry", find: String.raw`centre of symmetry|symmetric about the point|cor-cubic` },
+    { term: "center of symmetry", find: String.raw`center of symmetry|symmetric about the point|cor-cubic` },
     { term: "change of base", find: String.raw`change[- ]of[- ]base` },
     { term: "characteristic equation", find: String.raw`characteristic (equation|roots?)` },
     { term: "Chebyshev's sum inequality", find: String.raw`Chebyshev` },

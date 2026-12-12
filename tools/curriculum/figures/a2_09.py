@@ -21,7 +21,7 @@ def text(f, p, s, size=LENGTH_SIZE, italic=False):
 u = lambda t: (t - 1) / t
 vals = [Fr(2), Fr(1, 2), Fr(-1)]
 assert [u(v) for v in vals] == vals[1:] + vals[:1]
-f = Fig("cycle", "Three points 2, 1/2 and -1 joined by arrows labelled u, each sent to the next by u(x) = (x - 1)/x",
+f = Fig("cycle", "Three points 2, 1/2 and -1 joined by arrows labeled u, each sent to the next by u(x) = (x - 1)/x",
         "The map $u(x)=\\frac{x-1}x$ sends $2$ to $\\frac12$, $\\frac12$ to $-1$, and $-1$ back to $2$. Writing the equation at $2$, $\\frac12$ and $-1$ gives three equations in the same three unknowns $F(2)$, $F\\bigl(\\frac12\\bigr)$, $F(-1)$.",
         (-3.4, 3.4, -2.4, 3.0), width=340)
 R0 = 2.2

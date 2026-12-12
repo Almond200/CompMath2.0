@@ -15,7 +15,7 @@ FIGS = {}
 def keep(f): FIGS[f.name] = f.svg()
 def close(a, b, tol=1e-9): return abs(a - b) < tol
 
-# The four means of a = 2 and b = 8 in one semicircle: diameter AB = a + b, C splits it, O is the centre.
+# The four means of a = 2 and b = 8 in one semicircle: diameter AB = a + b, C splits it, O is the center.
 a, b = 2.0, 8.0
 A, B = (0.0, 0.0), (a + b, 0.0); O = ((a + b) / 2, 0.0); C = (a, 0.0)
 R = (a + b) / 2
@@ -29,7 +29,7 @@ assert close(dd(C, D), GM) and close(dd(O, D), AM) and close(dd(D, E), HM) and c
 assert close((C[0] - E[0]) * (D[0] - O[0]) + (C[1] - E[1]) * (D[1] - O[1]), 0)
 assert HM < GM < AM < QM and (HM, GM, AM) == (3.2, 4.0, 5.0)
 
-f = Fig("means", "A semicircle on the diameter AB, split at C into AC = 2 and CB = 8, with centre O. The half-chord CD above C has length 4, the radius OD has length 5, the perpendicular from C to OD meets it at E with DE = 3.2, and the segment from C to the top point F of the circle has length the square root of 34",
+f = Fig("means", "A semicircle on the diameter AB, split at C into AC = 2 and CB = 8, with center O. The half-chord CD above C has length 4, the radius OD has length 5, the perpendicular from C to OD meets it at E with DE = 3.2, and the segment from C to the top point F of the circle has length the square root of 34",
         "The semicircle on $AB=a+b$ with $a=2$, $b=8$. The radius $OD=OF=\\frac{a+b}2=5$, the half-chord $CD=\\sqrt{ab}=4$, the segment $DE=\\frac{2ab}{a+b}=3.2$ and $CF=\\sqrt{\\frac{a^2+b^2}2}=\\sqrt{34}$. Each is a leg of a right triangle whose hypotenuse is the next, so $DE\\le CD\\le OD\\le CF$.",
         (-0.9, 10.9, -1.4, 5.9), width=400)
 f.seg(A, B)

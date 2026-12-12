@@ -841,7 +841,7 @@ So $a=63$, $b=89$, $n=64$ and $a+b+n=216$.`
       answer: "2sqrt(3)/3-1", prompt: "Enter the exact value.",
       solution: String.raw`If $a=\cot x$ with $0<x<90^\circ$, then $a+\sqrt{1+a^2}=\cot x+\csc x=\frac{1+\cos x}{\sin x}=\cot\frac x2$; if $b=\tan x$, then $\frac b{1+\sqrt{1+b^2}}=\frac{\sin x}{1+\cos x}=\tan\frac x2$ (A2.17.2). So $a_n=\cot\frac{30^\circ}{2^n}$, $b_n=\tan\frac{60^\circ}{2^n}$, and with $y=\frac{30^\circ}{2^n}$,
 $$a_nb_n=\frac{\tan2y}{\tan y}=\frac2{1-\tan^2y}.$$
-For $n\ge1$, $y\le15^\circ$, and as $n$ grows $y$ decreases to $0$, so $a_nb_n$ decreases strictly towards $2$ without reaching it. The largest value is at $n=1$: $\tan^215^\circ=7-4\sqrt3$, so $a_1b_1=\frac2{4\sqrt3-6}=1+\frac{2\sqrt3}3$. The differences $|a_ib_i-a_jb_j|$ come arbitrarily close to $a_1b_1-2=\frac{2\sqrt3}3-1$ but never reach it, so $M=\frac{2\sqrt3}3-1$.`
+For $n\ge1$, $y\le15^\circ$, and as $n$ grows $y$ decreases to $0$, so $a_nb_n$ decreases strictly toward $2$ without reaching it. The largest value is at $n=1$: $\tan^215^\circ=7-4\sqrt3$, so $a_1b_1=\frac2{4\sqrt3-6}=1+\frac{2\sqrt3}3$. The differences $|a_ib_i-a_jb_j|$ come arbitrarily close to $a_1b_1-2=\frac{2\sqrt3}3-1$ but never reach it, so $M=\frac{2\sqrt3}3-1$.`
     },
     "ch-aime15i": {
       kind: "practice", slug: "2015-aime-i-11",

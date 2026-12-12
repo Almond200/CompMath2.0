@@ -194,7 +194,7 @@ with equality exactly when $a=b=c$.
 
 __Proof.__ Substitute $x=b+c$, $y=c+a$, $z=a+b$. Then $a=\frac{y+z-x}2$, and similarly for $b$ and $c$, so the sum is
 $$\frac12\left[\left(\frac yx+\frac xy\right)+\left(\frac zx+\frac xz\right)+\left(\frac zy+\frac yz\right)-3\right].$$
-Each bracket is at least $2$ by {{ref:thm-amgm2}}, so the sum is at least $\frac12(6-3)=\frac32$. Equality needs $x=y=z$, that is, $a=b=c$.
+Each sum in parentheses is at least $2$ by {{ref:thm-amgm2}}, so the sum is at least $\frac12(6-3)=\frac32$. Equality needs $x=y=z$, that is, $a=b=c$.
 
 The substitution turned denominators that are sums into single letters, and then each pair $\frac yx+\frac xy$ had a constant product.
 
@@ -532,7 +532,7 @@ with equality at $x=1$. Choice (E).`
     },
     "r-hmmt04": {
       kind: "practice", slug: "2004-hmmt-february-algebra-7",
-      hints: [String.raw`Let $t=\frac xy+\frac yx$. Write the other bracket in terms of $t$; how small can $t$ be?`],
+      hints: [String.raw`Let $t=\frac xy+\frac yx$. Write the other factor in terms of $t$; how small can $t$ be?`],
       answer: "(sqrt(7)-1)/2", prompt: "Enter the exact value.",
       solution: String.raw`Let $t=\frac xy+\frac yx\ge2$. Then $\frac{x^2}{y^2}+\frac{y^2}{x^2}=t^2-2\ge2$, so
 $$3=k^2(t^2-2)+kt\ge2k^2+2k.$$

@@ -66,7 +66,7 @@ assert close(img[0], math.cos(2 * phi)) and close(img[1], math.sin(2 * phi))
 mid = ((1 + img[0]) / 2, img[1] / 2)
 assert close(mid[1] / mid[0], math.tan(phi))                      # the midpoint of e1 and its image is on the line
 assert close((img[0] - 1) * math.cos(phi) + img[1] * math.sin(phi), 0)  # the segment is perpendicular to the line
-f = Fig("refl", "Axes, and a line through the origin rising at 30 degrees, labelled l. The arrow e 1 points along the positive x-axis, and its mirror image in the line points at 60 degrees. A dashed segment joins the two tips and crosses the line at a right angle. Two equal arcs at the origin mark the angle phi from the x-axis to the line and from the line to the image",
+f = Fig("refl", "Axes, and a line through the origin rising at 30 degrees, labeled l. The arrow e 1 points along the positive x-axis, and its mirror image in the line points at 60 degrees. A dashed segment joins the two tips and crosses the line at a right angle. Two equal arcs at the origin mark the angle phi from the x-axis to the line and from the line to the image",
         "Reflection in the line $\\ell$ at the angle $\\varphi$ sends $\\mathbf e_1$ to $(\\cos2\\varphi,\\sin2\\varphi)$: the line bisects the angle between $\\mathbf e_1$ and its image. This is the first column of $F_\\varphi$.",
         (-0.4, 1.9, -0.4, 1.35), width=330)
 f.seg((-0.3, 0), (1.7, 0), "aux"); f.seg((0, -0.3), (0, 1.25), "aux")

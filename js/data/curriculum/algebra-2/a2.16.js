@@ -172,7 +172,7 @@ __Sums over a period.__ A sum of values at equally spaced angles that run throug
 
 The chord depends only on the angle between the two radii. Turning the whole picture about $O$ moves $P$ and $Q$ together and keeps $PQ$, so any two points $60^\circ$ apart are $1$ apart. The distance formula sees the same chord through coordinates instead:
 $$\begin{aligned}PQ^2&=\left(\cos100^\circ-\cos40^\circ\right)^2\\&\qquad+\left(\sin100^\circ-\sin40^\circ\right)^2\\&=2-2\bigl(\cos100^\circ\cos40^\circ\\&\qquad\quad+\sin100^\circ\sin40^\circ\bigr),\end{aligned}$$
-after expanding and using $\sin^2+\cos^2=1$ for each angle. Since $PQ^2=1$, the bracket is $\frac12$, which is $\cos60^\circ$:
+after expanding and using $\sin^2+\cos^2=1$ for each angle. Since $PQ^2=1$, the expression in parentheses is $\frac12$, which is $\cos60^\circ$:
 $$\begin{aligned}&\cos100^\circ\cos40^\circ+\sin100^\circ\sin40^\circ\\&\quad=\cos\left(100^\circ-40^\circ\right).\end{aligned}$$
 None of the four values on the left is special, yet the combination is. The proof below makes the same comparison with letters in place of $100^\circ$ and $40^\circ$, and a rotation in place of the equilateral triangle.
 

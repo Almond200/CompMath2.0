@@ -26,9 +26,9 @@ This chapter is about choosing the form on purpose. It reads holes, zeros, poles
   },
   sections: {
     "A2.14.1": {
-      body: String.raw`A __rational function__ is a quotient $f(x)=\dfrac{P(x)}{Q(x)}$ of polynomials, with $Q$ not the zero polynomial. Its __domain__ is the set of real $x$ with $Q(x)\ne0$, read from $Q$ as it is given, before anything is cancelled.
+      body: String.raw`A __rational function__ is a quotient $f(x)=\dfrac{P(x)}{Q(x)}$ of polynomials, with $Q$ not the zero polynomial. Its __domain__ is the set of real $x$ with $Q(x)\ne0$, read from $Q$ as it is given, before anything is canceled.
 
-If $P$ and $Q$ have a common real root $a$, both have the factor $x-a$ (A1.10), and it may be cancelled, but only for $x\ne a$. Cancel every common linear factor, as many times as it divides both, and call the result $\dfrac{P_1}{Q_1}$. Then $P_1$ and $Q_1$ have no common real root, and $f(x)=\dfrac{P_1(x)}{Q_1(x)}$ at every $x$ in the domain of $f$. For example $\dfrac{(x-1)^2}{x-1}$ reduces to $x-1$, and $\dfrac{x-1}{(x-1)^2}$ to $\dfrac1{x-1}$; both are undefined at $1$, but in different ways.
+If $P$ and $Q$ have a common real root $a$, both have the factor $x-a$ (A1.10), and it may be canceled, but only for $x\ne a$. Cancel every common linear factor, as many times as it divides both, and call the result $\dfrac{P_1}{Q_1}$. Then $P_1$ and $Q_1$ have no common real root, and $f(x)=\dfrac{P_1(x)}{Q_1(x)}$ at every $x$ in the domain of $f$. For example $\dfrac{(x-1)^2}{x-1}$ reduces to $x-1$, and $\dfrac{x-1}{(x-1)^2}$ to $\dfrac1{x-1}$; both are undefined at $1$, but in different ways.
 
 :::theorem thm-points | Holes, zeros and poles | rational function
 Let $f=\dfrac PQ$ reduce to $\dfrac{P_1}{Q_1}$ as above, and let $a$ be real.
@@ -38,7 +38,7 @@ Let $f=\dfrac PQ$ reduce to $\dfrac{P_1}{Q_1}$ as above, and let $a$ be real.
 3. If $Q_1(a)=0$, then $|f(x)|$ becomes as large as we like for $x$ close to $a$: a __pole__ of $f$, and the line $x=a$ is a __vertical asymptote__.
 :::
 
-__Proof.__ Parts 1 and 2 hold because the cancelled factors are nonzero at every point of the domain. For part 3, $P_1(a)\ne0$ (there is no common root), and $Q_1(x)=(x-a)^mR(x)$ with $m\ge1$ and $R(a)\ne0$. For any polynomial $h$, $h(x)-h(a)=(x-a)k(x)$ for a polynomial $k$, and $|k(x)|\le K$ for $|x-a|\le1$, where $K$ is the sum of the absolute values of the coefficients of $k$ times $(|a|+1)^{\deg k}$. So $|h(x)-h(a)|\le K|x-a|$ there: a polynomial changes little near a point. Taking $x$ close enough to $a$ makes $|P_1(x)|\ge\frac12|P_1(a)|$ and $|R(x)|\le2|R(a)|$, and then
+__Proof.__ Parts 1 and 2 hold because the canceled factors are nonzero at every point of the domain. For part 3, $P_1(a)\ne0$ (there is no common root), and $Q_1(x)=(x-a)^mR(x)$ with $m\ge1$ and $R(a)\ne0$. For any polynomial $h$, $h(x)-h(a)=(x-a)k(x)$ for a polynomial $k$, and $|k(x)|\le K$ for $|x-a|\le1$, where $K$ is the sum of the absolute values of the coefficients of $k$ times $(|a|+1)^{\deg k}$. So $|h(x)-h(a)|\le K|x-a|$ there: a polynomial changes little near a point. Taking $x$ close enough to $a$ makes $|P_1(x)|\ge\frac12|P_1(a)|$ and $|R(x)|\le2|R(a)|$, and then
 $$|f(x)|\ge\frac{|P_1(a)|}{4|R(a)|}\cdot\frac1{|x-a|^m},$$
 which exceeds any given number when $|x-a|$ is small enough. $\square$
 
@@ -250,7 +250,7 @@ A telescoped sum is also a closed form, and a closed form found this way can be 
   close: {
     body: String.raw`### What this chapter established
 
-The domain of $\dfrac PQ$ is read before cancelling; after cancelling, a root of the denominator alone is a pole, and a cancelled root is a hole ({{ref:thm-points}}). The sign of $\dfrac{P_1}{Q_1}$ is the sign of $P_1Q_1$. Division writes $\dfrac PQ=S+\dfrac RQ$ with a proper fraction that is small far out ({{ref:thm-small}}), so $S$ is the asymptote; the sign of $\dfrac RQ$ says from which side the graph approaches, and the graph crosses $S$ where $R=0$. A proper fraction over distinct linear factors splits uniquely, by the cover-up rule ({{ref:thm-pf}}); repeated factors need every power ({{ref:thm-pf2}}), and quadratic factors without real roots take linear numerators. A number $k$ is a value of a fraction in lowest terms when $P-kQ$ has a real root ({{ref:thm-range}}), with special care where the degree drops. A sum of differences at a gap $d$ leaves $d$ terms at each end ({{ref:thm-tele}}).
+The domain of $\dfrac PQ$ is read before canceling; after canceling, a root of the denominator alone is a pole, and a canceled root is a hole ({{ref:thm-points}}). The sign of $\dfrac{P_1}{Q_1}$ is the sign of $P_1Q_1$. Division writes $\dfrac PQ=S+\dfrac RQ$ with a proper fraction that is small far out ({{ref:thm-small}}), so $S$ is the asymptote; the sign of $\dfrac RQ$ says from which side the graph approaches, and the graph crosses $S$ where $R=0$. A proper fraction over distinct linear factors splits uniquely, by the cover-up rule ({{ref:thm-pf}}); repeated factors need every power ({{ref:thm-pf2}}), and quadratic factors without real roots take linear numerators. A number $k$ is a value of a fraction in lowest terms when $P-kQ$ has a real root ({{ref:thm-range}}), with special care where the degree drops. A sum of differences at a gap $d$ leaves $d$ terms at each end ({{ref:thm-tele}}).
 
 ### Signals to look for
 
@@ -288,7 +288,7 @@ Short reference versions: [[sign-chart]], [[polynomial-division]], [[partial-fra
       title: "Cancel only after recording the domain",
       solution: String.raw`The left side is defined when $x^2-5x=x(x-5)\ne0$, that is, for $x\ne0,5$. There it is $\dfrac{2x(x-5)}{x(x-5)}=2$. So the equation says $2=x-3$, that is, $x=5$, which is excluded. There are no solutions: choice (A).
 
-The tempting answer (B) comes from cancelling first and forgetting where the cancelled factor was zero. The graph of the left side is the line $y=2$ with holes at $x=0$ and $x=5$, and the line $y=x-3$ passes through the hole at $(5,2)$.`
+The tempting answer (B) comes from canceling first and forgetting where the canceled factor was zero. The graph of the left side is the line $y=2$ with holes at $x=0$ and $x=5$, and the line $y=x-3$ passes through the hole at $(5,2)$.`
     },
     "ex-ahsme69": {
       kind: "example", slug: "1969-ahsme-14",
@@ -544,7 +544,7 @@ __Another route.__ The cover-up rule gives $\frac1{k(k+1)(k+2)}=\frac1{2k}-\frac
 
 __Two products.__ The first factors give $\prod_{k=2}^{16}\frac{k-1}{k+1}=\frac{1\cdot2\cdots15}{3\cdot4\cdots17}=\frac{1\cdot2}{16\cdot17}=\frac1{136}$: a gap of two, so two factors survive. For the second, let $h(k)=k^2-k+1$; then $h(k+1)=k^2+k+1$, so $\prod_{k=2}^{16}\frac{h(k+1)}{h(k)}=\frac{h(17)}{h(2)}=\frac{273}3=91$.
 
-__The answer.__ $\frac{91}{136}$, in lowest terms since $91=7\cdot13$ and $136=8\cdot17$. The signal was the pair of quadratic factors $k^2\pm k+1$, which are $h$ at neighbouring integers.`
+__The answer.__ $\frac{91}{136}$, in lowest terms since $91=7\cdot13$ and $136=8\cdot17$. The signal was the pair of quadratic factors $k^2\pm k+1$, which are $h$ at neighboring integers.`
     },
     "p-ahsme77": {
       kind: "practice", slug: "1977-ahsme-24",

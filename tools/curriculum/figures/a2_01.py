@@ -51,7 +51,7 @@ assert (-1) ** 2 == 2 * (-1) + 3 and 3 ** 2 == 2 * 3 + 3
 keep(f)
 
 # Lehigh 2021: the four complements have 10 + 20 + 30 + 40 = 100 students and are disjoint.
-f = Fig("strip", "A bar of 100 students split into four blocks of 10, 20, 30 and 40, labelled S, F, G and I; G and I are shaded",
+f = Fig("strip", "A bar of 100 students split into four blocks of 10, 20, 30 and 40, labeled S, F, G and I; G and I are shaded",
         "Each of the $100$ students misses exactly one language. The blocks are the students missing Spanish ($S$), French ($F$), German ($G$) and Italian ($I$); the shaded blocks, $G$ and $I$, are the students who study both Spanish and French.",
         (0, 100, -9, 9), width=440)
 miss = [("S", 10), ("F", 20), ("G", 30), ("I", 40)]
@@ -99,7 +99,7 @@ for k, p in bot.items():
 keep(f)
 
 # 1992 AHSME 14: three different graphs.
-f = Fig("graphs", "Three graphs side by side, labelled I, II and III below: the line y = x - 2; the same line with a hole at (-2, -4); the line together with the vertical line x = -2",
+f = Fig("graphs", "Three graphs side by side, labeled I, II and III below: the line y = x - 2; the same line with a hole at (-2, -4); the line together with the vertical line x = -2",
         "I: the line $y=x-2$. II: the same line without the point $(-2,-4)$ (open circle). III: the line together with the whole vertical line $x=-2$.",
         (-0.4, 21.4, -7.0, 3.6), width=460)
 for i, ox in enumerate((4.0, 11.0, 18.0)):

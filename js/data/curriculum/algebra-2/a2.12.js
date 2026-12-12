@@ -32,7 +32,7 @@ __First proof: a quadratic that is never negative.__ Write $A=\sum a_i^2$, $B=\s
 $$0\le\sum_{i=1}^n(a_it-b_i)^2=At^2-2Ct+B.$$
 A quadratic with positive leading coefficient that is never negative has at most one real root, so its discriminant is at most $0$ (A2.6.4): $4C^2-4AB\le0$, which is the inequality. The discriminant is $0$ exactly when the quadratic has a root $t$, that is, when every $a_it-b_i=0$.
 
-__Second proof: Lagrange's identity.__ Expanding both products and cancelling the terms with $i=j$,
+__Second proof: Lagrange's identity.__ Expanding both products and canceling the terms with $i=j$,
 $$\begin{aligned}&\left(\sum a_i^2\right)\left(\sum b_i^2\right)-\left(\sum a_ib_i\right)^2\\&\quad=\sum_{i<j}\left(a_ib_j-a_jb_i\right)^2,\end{aligned}$$
 since for each pair $i<j$ the leftover terms are $a_i^2b_j^2+a_j^2b_i^2-2a_ib_ia_jb_j$. The right side is a sum of squares, and it is $0$ exactly when every $a_ib_j=a_jb_i$, that is, when the lists are proportional. For two terms this is the identity of {{ref:c-lag}}.
 
