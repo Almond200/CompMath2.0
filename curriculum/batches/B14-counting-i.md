@@ -4,15 +4,18 @@
 
 The first batch of Combinatorics & Probability II, the volume after Algebra II (owner, 2026-12-11: finish Algebra II, scan the documentation, then Combinatorics & Probability II, then Number Theory II; DEVELOPMENT-PLAN, Phase 4). The standard is AUTHORING-STANDARD.md, with §12 (competition purpose), §13 (instructional development), §14 (hints) and §15 (the model volume). Each chapter is written, verified and committed separately and goes to the open PR as it is finished.
 
-**The volume's batches.** Combinatorics & Probability II has 11 chapters and 67 sections; C2.5 is written (pilot, 2026-11-28).
+**The volume's batches.** Combinatorics & Probability II has 12 chapters and 73 sections; C2.5 is written (pilot, 2026-11-28).
+
+**Plan change, 2026-12-12 (owner; CR-10 in REVIEW-NOTES §4).** The owner asked for an explicit lesson on dynamic programming on a grid, built the usual way (the binomial count of lattice paths, then a blocked square or an odd move that breaks the formula, so that the student discovers that each point's count is the sum of the counts at the points leading into it), leading into a more rigorous chapter on states and transitions in general. The lesson is C2.5.3, "Dynamic programming on grids and graphs"; the chapter is a new **C2.6 States and Transitions** (six sections), inserted after C2.5. The specification's C2.6–C2.11 become C2.7–C2.12. Later chapters use the method and point back to C2.5.3 and C2.6 instead of teaching it again. The volume needs one more batch, B19; the B15–B18 numbers were already reserved for this volume (Number Theory II begins at B20). Also from 2026-12-12, every chapter's introduction is numbered as section 0 (C2.1.0), a renderer change made on `main`.
 
 | Batch | Chapters | Sections |
 |---|---|---:|
 | B14 Counting I | C2.1 Enumeration Basics, C2.2 Inclusion and Exclusion, C2.3 Bijections, Double Counting and Binomial Structure, C2.4 Pigeonhole, Extremal Reasoning and Constructive Proof | 23 |
-| B15 Counting II | C2.6 Restricted Distributions, Lattice Paths and Catalan Structure, C2.7 Generating Functions (C2.5, written before §13–§15, gets its chapter pass here) | 12 (+7) |
-| B16 Probability | C2.8 Conditional Probability and Distributions, C2.9 Expectations, Indicators and Random Processes | 12 |
-| B17 Graphs and synthesis | C2.10 Graph Theory and Discrete Networks, C2.11 Combinatorial Reasoning and Synthesis | 13 |
-| B18 Finishing the volume | Chapter pass, volume pass, technical review, front and back matter with the Combinatorics & Probability II Review, review note (§15.2) | |
+| B15 States | C2.5's chapter pass with the new grid lesson (C2.5.3, rewritten; C2.5.4 reworked to use it), C2.6 States and Transitions | 6 (+7) |
+| B16 Counting II | C2.7 Restricted Distributions, Lattice Paths and Catalan Structure, C2.8 Generating Functions | 12 |
+| B17 Probability | C2.9 Conditional Probability and Distributions, C2.10 Expectations, Indicators and Random Processes | 12 |
+| B18 Graphs and synthesis | C2.11 Graph Theory and Discrete Networks, C2.12 Combinatorial Reasoning and Synthesis | 13 |
+| B19 Finishing the volume | Chapter pass, volume pass, technical review, front and back matter with the Combinatorics & Probability II Review, review note (§15.2) | |
 
 ## 1. Narrative
 
@@ -29,10 +32,10 @@ The first batch of Combinatorics & Probability II, the volume after Algebra II (
 - **Two-set counting.** A1 and A2.1.4 (Venn regions) have it; C2.2.1 recalls it in one line and proves it by contributions, the proof that generalizes.
 - **The totient.** C2.2.5 owns the formula $\varphi(n)=n\prod(1-1/p)$ as an inclusion–exclusion count. N2.4 owns multiplicativity, Euler's theorem and the arithmetic-function view; C2.2.5 points to it.
 - **Derangements.** C2.2.6 owns the inclusion–exclusion formula; C2.5.6 (written) owns the recurrences and cites C2.2.
-- **Double counting and identities.** C1.4.4–C1.4.7 introduce double counting, the binomial theorem, Pascal and hockey stick. C2.3 owns Vandermonde, marking ($k\binom nk=n\binom{n-1}{k-1}$), and the incidence count as a method; C2.7.5 owns identities by generating functions.
+- **Double counting and identities.** C1.4.4–C1.4.7 introduce double counting, the binomial theorem, Pascal and hockey stick. C2.3 owns Vandermonde, marking ($k\binom nk=n\binom{n-1}{k-1}$), and the incidence count as a method; C2.8.5 owns identities by generating functions.
 - **Symmetry.** C2.3.4 counts orbits by explicit casework only; Burnside's lemma is C3's. Circular arrangements are C1.3.2's.
 - **Permutation cycles.** C2.3.6 owns cycle decomposition and order; A2.8 (written) owns composition and inverses of functions, and N2.2 owns orders modulo $n$. C2.3.6 cites A2.8.
-- **Pigeonhole and invariants.** C2.4 owns them in the core; C2.11.1–C2.11.2 revisit them in mixed problems and must not re-teach them. Graph language in C2.4.3 (a longest path) is kept to what a sentence defines; graphs are C2.10's.
+- **Pigeonhole and invariants.** C2.4 owns them in the core; C2.12.1–C2.12.2 revisit them in mixed problems and must not re-teach them. Graph language in C2.4.3 (a longest path) is kept to what a sentence defines; graphs are C2.11's.
 - **Grading.** Existence and impossibility results are proof problems with written solutions; a typed answer is always a real number (AUTHORING-STANDARD §11).
 
 ## 3. Prerequisites

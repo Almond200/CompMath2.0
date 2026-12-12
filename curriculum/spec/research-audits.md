@@ -23,8 +23,8 @@ AoPS public curricula provide an external coverage benchmark, not a prescribed o
 | Rational Approximation | [N2.9](../books/number-theory-2/N2.09-rational-approximation-continued-fractions-and-pell-equations.md): Continued fractions and Pell solutions.                                                                                |
 | Statistics             | [C1.6](../books/combinatorics-1/C1.06-statistics-weighted-averages-and-geometric-probability.md): Descriptive statistics, weighted means and geometric probability.                                                      |
 | Pigeonhole             | [C2.4](../books/combinatorics-2/C2.04-pigeonhole-extremal-reasoning-and-constructive-proof.md): Intermediate existence, invariant and extremal reasoning.                                                              |
-| Generating Functions   | [C2.7](../books/combinatorics-2/C2.07-generating-functions-for-counting-and-recurrences.md): Formal coefficient models and elementary recurrence extraction.                                                        |
-| Graph Theory           | [C2.10](../books/combinatorics-2/C2.10-graph-theory-and-discrete-networks.md): Graph degrees, walks, connectivity, trees, coloring and planarity.                                                   |
+| Generating Functions   | [C2.8](../books/combinatorics-2/C2.08-generating-functions-for-counting-and-recurrences.md): Formal coefficient models and elementary recurrence extraction.                                                        |
+| Graph Theory           | [C2.11](../books/combinatorics-2/C2.11-graph-theory-and-discrete-networks.md): Graph degrees, walks, connectivity, trees, coloring and planarity.                                                   |
 
 The same audit adds substantive advanced chapters for polynomial and nonlinear system problems, trigonometric summations, multi-circle configurations, complex and spatial geometry, exponent towers, valuations, digit constraints, restricted assignments, state modeling, generating functions, orbit counts and conditional random processes. Differential and integral calculus, abstract algebra, projective geometry, advanced Ramsey theory and full proof-olympiad specialization are deliberately not core requirements; selected tools may be offered later as extensions.
 
@@ -63,7 +63,7 @@ The following problems were inspected using the publicly available LIVE by Po-Sh
 | 2025 AIME I \#9     | Intersect a rotated parabola with its original using coordinate symmetry.               | G2.9/G2.12 → G3.6               |
 | 2025 AIME I \#10    | Count constrained grid fillings by canonical blocks and forced completions.             | C2.1 → C3.1                     |
 | 2025 AIME I \#12    | Factor inequalities and exploit coordinate-permutation symmetry on a plane.             | A1.8/G2.14 → A3.10              |
-| 2025 AIME I \#13    | Combine geometric crossing events with indicator expectation.                           | C2.9/G1.7 → C3.10               |
+| 2025 AIME I \#13    | Combine geometric crossing events with indicator expectation.                           | C2.10/G1.7 → C3.10               |
 | 2025 AIME I \#15    | Count power-residue fibers, classify prime valuations and recurse on smaller moduli.    | N3.3/N3.5 ↔ C3.5                |
 
 **Editorial implication.** The contest-level difference is primarily the discovery of a model. Volume II should explicitly teach a method and then vary the data and configuration; Volume III should remove that cue and make students decide whether to factor, change coordinates, use a residue, or count a complementary family. Difficulty ratings and actual solutions should guide final placements; a problem number is only a rough benchmark.

@@ -58,12 +58,12 @@ Each written chapter's answers are recomputed by its verification script and its
 **The order after Geometry II (owner, 2026-12-05: the other Volume II books next, in Claude's judgement; the owner gave the go-ahead the same day and confirmed the order on 2026-12-11):**
 
 1. **Algebra II** (21 core chapters, 123 sections; A2.22 is deferred). **Done (2026-12-12)**, awaiting the owner's review: Batches 7–13 below.
-2. **Combinatorics & Probability II** (11 chapters, 67 sections; C2.5 is written).
+2. **Combinatorics & Probability II** (12 chapters, 73 sections since CR-10 added C2.6 States and Transitions on 2026-12-12; C2.5 is written).
 3. **Number Theory II** (11 chapters, 59 sections; N2.1 is written).
 
 Why this order:
 - **Algebra II is what the finished books lean on.** Geometry II already cites Algebra II 31 times (trigonometry A2.15–A2.17 and A2.19 for the triangle laws and polar graphs, AM–GM A2.11, complex numbers A2.20, matrices A2.21), and those links lead to chapters that do not exist yet. The written C2 and N2 chapters cite A2.1, A2.10 and A2.8.
-- **It feeds the other two Volume II books** (spec/shelf-and-levels.md, "Cross-subject prerequisite bridges"): A2.1 before C2.2, A2.10 before C2.5, A2.14 before C2.7, A2.21 before C2.10, A2.13 before N2.5. Writing it first means their bridges point at real chapters.
+- **It feeds the other two Volume II books** (spec/shelf-and-levels.md, "Cross-subject prerequisite bridges"): A2.1 before C2.2, A2.10 before C2.5, A2.14 before C2.8, A2.21 before C2.11, A2.13 before N2.5. Writing it first means their bridges point at real chapters.
 - **It holds the rest of the Year 2 anchor**: 13 of the 22 Think Academy lessons (L1–L10, L20–L22), so it is the volume whose structure is best supported.
 - **Combinatorics II before Number Theory II**, because C2.2 (inclusion–exclusion) is the bridge into N2.4 (the totient); Number Theory II is the smallest volume and depends on the other two only through A2.13 and C2.2.
 

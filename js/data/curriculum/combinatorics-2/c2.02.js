@@ -300,7 +300,7 @@ Overlapping counts are corrected by inclusion–exclusion: add the single sets, 
 
 ### Where this goes next
 
-Chapter C2.3 counts one set through another by a one-to-one correspondence, and two ways at once by double counting, the idea behind every contribution argument here. Section C2.5.6 gives derangements their recurrences. In probability (C2.8) the same principle computes the chance that at least one of several events happens. N2.4 takes $\varphi$ further, to multiplicativity and Euler's theorem.
+Chapter C2.3 counts one set through another by a one-to-one correspondence, and two ways at once by double counting, the idea behind every contribution argument here. Section C2.5.6 gives derangements their recurrences. In probability (C2.9) the same principle computes the chance that at least one of several events happens. N2.4 takes $\varphi$ further, to multiplicativity and Euler's theorem.
 
 ### Reference cards
 

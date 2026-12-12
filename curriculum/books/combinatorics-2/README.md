@@ -2,7 +2,7 @@
 
 # Combinatorics & Probability II — Enumeration, Recurrences and Advanced Probability
 
-**TEXTBOOK C2 · 11 teaching chapters**
+**TEXTBOOK C2 · 12 teaching chapters**
 
 **Volume direction.** The supplied Year 2 counting sequence forms the center of this volume. Develop more powerful counting methods, then connect them to probability and combinatorial proof. Problems become richer in constraints and often require multiple representations.
 
@@ -21,9 +21,10 @@
 | [C2.3](../../books/combinatorics-2/C2.03-bijections-double-counting-and-binomial-structure.md)   | Bijections, Double Counting and Binomial Structure            | Proposed   |
 | [C2.4](../../books/combinatorics-2/C2.04-pigeonhole-extremal-reasoning-and-constructive-proof.md)   | Pigeonhole, Extremal Reasoning and Constructive Proof         | Proposed   |
 | [C2.5](../../books/combinatorics-2/C2.05-counting-with-recurrence-relations.md)   | Counting with Recurrence Relations                            | Year 2 L19 |
-| [C2.6](../../books/combinatorics-2/C2.06-restricted-distributions-lattice-paths-and-catalan-structure.md)   | Restricted Distributions, Lattice Paths and Catalan Structure | Proposed   |
-| [C2.7](../../books/combinatorics-2/C2.07-generating-functions-for-counting-and-recurrences.md)   | Generating Functions for Counting and Recurrences             | Proposed   |
-| [C2.8](../../books/combinatorics-2/C2.08-conditional-probability-and-probability-distributions.md)   | Conditional Probability and Probability Distributions         | Proposed   |
-| [C2.9](../../books/combinatorics-2/C2.09-expectations-indicators-and-random-processes.md)   | Expectations, Indicators and Random Processes                 | Proposed   |
-| [C2.10](../../books/combinatorics-2/C2.10-graph-theory-and-discrete-networks.md) | Graph Theory and Discrete Networks                            | Proposed   |
-| [C2.11](../../books/combinatorics-2/C2.11-combinatorial-reasoning-and-synthesis.md) | Combinatorial Reasoning and Synthesis                         | Proposed   |
+| [C2.6](../../books/combinatorics-2/C2.06-states-and-transitions.md)   | States and Transitions                                        | Proposed (CR-10) |
+| [C2.7](../../books/combinatorics-2/C2.07-restricted-distributions-lattice-paths-and-catalan-structure.md)   | Restricted Distributions, Lattice Paths and Catalan Structure | Proposed   |
+| [C2.8](../../books/combinatorics-2/C2.08-generating-functions-for-counting-and-recurrences.md)   | Generating Functions for Counting and Recurrences             | Proposed   |
+| [C2.9](../../books/combinatorics-2/C2.09-conditional-probability-and-probability-distributions.md)   | Conditional Probability and Probability Distributions         | Proposed   |
+| [C2.10](../../books/combinatorics-2/C2.10-expectations-indicators-and-random-processes.md)   | Expectations, Indicators and Random Processes                 | Proposed   |
+| [C2.11](../../books/combinatorics-2/C2.11-graph-theory-and-discrete-networks.md) | Graph Theory and Discrete Networks                            | Proposed   |
+| [C2.12](../../books/combinatorics-2/C2.12-combinatorial-reasoning-and-synthesis.md) | Combinatorial Reasoning and Synthesis                         | Proposed   |

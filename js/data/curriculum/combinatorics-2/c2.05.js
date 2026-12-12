@@ -230,7 +230,7 @@ A recurrence is a case split on the first or last piece that is disjoint, exhaus
 
 ### Where this goes next
 
-Chapter C2.6 counts paths with global restrictions (Catalan numbers, reflection). Chapter C2.7 turns recurrences into generating functions, and A2.10 solves linear recurrences in closed form.
+Chapter C2.7 counts paths with global restrictions (Catalan numbers, reflection). Chapter C2.8 turns recurrences into generating functions, and A2.10 solves linear recurrences in closed form.
 
 ### Reference cards
 

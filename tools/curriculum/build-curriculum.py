@@ -42,6 +42,13 @@ BOOKS = [  # (prefix, book id, short title) in shelf order
 ]
 BOOK_BY_PREFIX = {p: (i, t) for p, i, t in BOOKS}
 EXPECT = {"books": 12, "chapters": 136, "sections": 791}
+# Chapter files renamed under change control after the import. The import still splits into the old
+# names; --check looks for each file under its current name. CR-10 (2026-12-12): a new chapter C2.6,
+# States and Transitions, was inserted after C2.5, and the import's C2.6-C2.11 became C2.7-C2.12.
+RENAMED = {f"books/combinatorics-2/C2.{n:02d}-{slug}.md": f"books/combinatorics-2/C2.{n + 1:02d}-{slug}.md" for n, slug in (
+    (6, "restricted-distributions-lattice-paths-and-catalan-structure"), (7, "generating-functions-for-counting-and-recurrences"),
+    (8, "conditional-probability-and-probability-distributions"), (9, "expectations-indicators-and-random-processes"),
+    (10, "graph-theory-and-discrete-networks"), (11, "combinatorial-reasoning-and-synthesis"))}
 
 # Supporting files: (file, title, list of (first heading text, inclusive) ... ) resolved below by
 # the heading lines that open each block in the import.
@@ -234,7 +241,7 @@ def build(check=False, allow_edits=False):
         else:
             nav = f"<!-- nav --> [Curriculum]({up}README.md) · {nav_titles.get(f.split('/')[-1], '')}"
         text = nav + "\n\n" + "\n".join(body).strip("\n") + "\n"
-        path = CUR / f
+        path = CUR / (RENAMED.get(f, f) if allow_edits else f)
         if check:
             if not path.exists(): errors.append(f"missing {f}"); continue
             if not allow_edits and normalise(path.read_text(encoding="utf-8")) != normalise("\n".join(lines[a] for a0, z0 in rs for a in range(a0, z0))):

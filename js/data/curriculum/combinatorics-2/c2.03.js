@@ -91,7 +91,7 @@ The most common case is uniform: if every $a$ is in exactly $r$ pairs and every 
 
 {{item:c-clubs}}
 
-One case deserves a name. In a group of people, count the pairs (person, handshake that person took part in). Each handshake has two people, so the numbers of handshakes made by each person add up to twice the number of handshakes. In particular, the number of people who shook an odd number of hands is even. Chapter C2.10 states this in the language of graphs.
+One case deserves a name. In a group of people, count the pairs (person, handshake that person took part in). Each handshake has two people, so the numbers of handshakes made by each person add up to twice the number of handshakes. In particular, the number of people who shook an odd number of hands is even. Chapter C2.11 states this in the language of graphs.
 
 The skill is choosing what to count. Look for two kinds of object and a relation between them whose total is known from one side.
 
@@ -298,7 +298,7 @@ A set can be counted through another of the same size. A bijection is shown by g
 
 ### Where this goes next
 
-Chapter C2.4 changes the question from "how many?" to "must one exist?". Section C2.5.4 and Chapter C2.6 count lattice paths, where the reflection map is the key bijection. Chapter C2.7 proves identities again with generating functions. Burnside's lemma, which turns the casework of Section C2.3.4 into a formula, is in Volume III.
+Chapter C2.4 changes the question from "how many?" to "must one exist?". Section C2.5.4 and Chapter C2.7 count lattice paths, where the reflection map is the key bijection. Chapter C2.8 proves identities again with generating functions. Burnside's lemma, which turns the casework of Section C2.3.4 into a formula, is in Volume III.
 
 ### Reference cards
 
