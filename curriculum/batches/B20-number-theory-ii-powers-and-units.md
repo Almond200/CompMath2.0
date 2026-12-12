@@ -48,4 +48,4 @@ Volume II's level (§12): AMC 10/12 to AIME. The archive has about 170 unplaced 
 |---|---|---|
 | N2.2 | S4 | Written and verified 2026-12-12 ([packet](../packets/N2.2.md)): 8 Examples, 8 Checkpoints, 19 Practice, 13 Review, 6 Challenge, 1 figure, 46 values verified. |
 | N2.3 | S4 | Written and verified 2026-12-12 ([packet](../packets/N2.3.md)): 8 Examples, 7 Checkpoints, 15 Practice, 10 Review, 6 Challenge, 1 figure, 38 values verified. Review came in below the planned 12–14; more can be added from the excluded list if wanted. |
-| N2.4 | S0 | Not started. |
+| N2.4 | S4 | Written and verified 2026-12-12 ([packet](../packets/N2.4.md)): 9 Examples, 7 Checkpoints, 20 Practice, 11 Review, 6 Challenge, 1 figure, 44 values verified. Review came in one below the planned 12–14. |
