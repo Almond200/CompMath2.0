@@ -59,7 +59,7 @@ Measured with a script over the chapter data (the counts `check-chapters.cjs` pr
 |---|---|
 | A Plan and inventory | **Done** (2026-12-12): this file. |
 | B Second chapter pass | **Done** (2026-12-12). C2.10's "Add.", "Sum." and "Average." (9 headings) are folded into the prose. The other repeated headings name the steps of a method and stay, as B13 kept A2.9's Solve, Guess and Check. No hint was removed: the 31 hints in Practice and Review are on archive problems rated 1860 or more, or on three of our own multi-step problems. |
-| B2 Full reading | In progress. |
+| B2 Full reading | **Done** (2026-12-12): every page of the twelve chapters read; fixes in §4. |
 | C Volume pass | **Done** (2026-12-12). All 427 citations name an existing chapter or section; the 114 that cite another chapter's section were read against their targets, and one was wrong (C2.10 sent derangements to C2.2.4; they are in C2.2.6). Difficulty order: 13 Practice lists and 3 Challenge sets reordered in C2.9–C2.12 (no solution cites another problem by position); the packets of C2.10–C2.12 now describe the new Challenge order. One notation throughout: $\binom nk$, $P(A)$, $P(A\mid B)$, $E[X]$, $\operatorname{Var}(X)$, $[x^n]$, $\overline A$ for a complement, $|A|$ for a size. The arc (counting C2.1–C2.4, recursion and states C2.5–C2.8, probability C2.9–C2.10, graphs C2.11, synthesis C2.12) and the homes of the shared facts (B14 §3) were already consistent. |
 | D Technical review | **Done** (2026-12-12). Every stored answer typed or chosen on its page: 121 pages, 603 typed and 19 chosen answers, all accepted, no page errors. `check-preview.cjs`: C2.1–C2.12 clean at 375 px in light and dark (nine C2.12 displays were split in Batch 18). |
 | E Supporting material | In progress. |
@@ -108,3 +108,31 @@ The rest of C2.2 reads well, including the ménage challenge: its counts $1,12,5
 **C2.6.** Read in full. Two fixes:
 - pp-notstate (a Practice problem of C2.6.1) cited the same-future theorem, which is only proved in C2.6.2. The forward citation is removed; the argument does not need it.
 - "Their formula ... are C2.7.3 and C2.7.5" now reads "are in Sections C2.7.3 and C2.7.5".
+
+**C2.7.** Read in full. No mathematical or wording faults. One book-wide fix found here: 65 multiple-choice prompts across C2.7 to C2.12 read "Choose the letter." where the rest of C2 and every other book say "Enter the letter of your choice."; and four C2.12 prompts read "Enter m + n." for "Enter $m+n$.". All are now uniform.
+
+**C2.8.** Read in full. Two wording fixes:
+- p-bmt20 justified $b=2020$ with "$\frac13$ is not a power of a fraction with a larger exponent"; it now says that $3$ is prime, so $\frac13$ is no square, cube or higher power of a fraction.
+- The proof of the partition generating functions said "the multiplicity of $k$, contributing $x^{k}$ to the power of the multiplicity"; it now says that using $k$ exactly $m$ times contributes $x^{mk}$.
+
+**C2.9.** Read in full. Five fixes:
+- The opening repeated its checkpoint's solution almost word for word; the paragraph now says only why $\frac12$ is tempting and why the red–red card is twice as likely.
+- c-repl said "as the text explains" of the paragraph after it; now "as the next paragraph explains".
+- "The theorem-like part of this section is a warning" is now "The main lesson of this section is a warning".
+- p-aime20 found two areas by integrals, though the book assumes no calculus; it now finds them as trapezoids, width times average height (same values, $\frac{51}{256}$ and $\frac{35}{256}$).
+- ex-report wrote $\frac58=\frac{42.5}{68}$; it now compares $\frac{85}{136}$ with $\frac{86}{136}$.
+
+**C2.10.** Read in full. One error, one repetition:
+- p-pumac17's worked line said that in the wait for $0010$ the wrong bit in state $2$ gives $001$; it gives $000$ (the right bit there is $1$). The table and the answer, $19$, were right and are unchanged.
+- The opening repeated its checkpoint's solution; it now points to it.
+
+**C2.11.** Read in full. The close used "Summary", "Common mistakes" and "Where this leads", unlike the ten chapters before it and the other volumes. It now has "What this chapter established" (a paragraph), "Signals to look for" (the old common mistakes folded in as signals), "Where this goes next" and "Reference cards".
+
+**C2.12.** Read in full. Five fixes:
+- The close was restructured as in C2.11.
+- 47 answers were set in bold ($\mathbf{\dots}$) and 16 as "choice __(B)__", unlike every other chapter and book; they are now plain, as "(B)".
+- ex-amc16 found a volume as "the integral of $1-x-y$ over the triangle"; it now names the tetrahedron and uses $\frac13\cdot$ base $\cdot$ height.
+- ex-sudoku ended with an unverified claim about a computer search; the sentence is removed.
+- British forms missed by the spelling pass ("disc", "recognising", and "Practising" in C2.6) are now "disk", "recognizing", "practicing"; the C2.12 figure was rebuilt.
+
+**Stage B2 is complete.** In all: three mathematical errors (C2.3 ex-pumac22, C2.10 p-pumac17's worked line, and C2.4's wrong remark about parity), two of our own problems replaced (C2.5), about 25 solutions or sentences tightened, and four book-wide consistency fixes (practice headings, spelling, prompts, closes and answer style). Every verification script passes after the edits.

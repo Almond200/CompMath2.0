@@ -184,7 +184,7 @@ A partition is decided by how many times each size $k$ is used, and these multip
 Let $S$ be a set of positive integers. The partitions of $n$ with all parts in $S$ number $[x^n]\prod_{k\in S}\frac1{1-x^k}$; those with all parts in $S$ and different number $[x^n]\prod_{k\in S}(1+x^k)$; and those in which each part of $S$ is used at most $m$ times number $[x^n]\prod_{k\in S}(1+x^k+\cdots+x^{mk})$.
 :::
 
-__Proof.__ {{ref:thm-encode}}, with one list per part size $k\in S$: the multiplicity of $k$, contributing $x^{k}$ to the power of the multiplicity. The three cases allow multiplicities $0,1,2,\dots$; $0$ or $1$; and $0$ to $m$. (For infinite $S$, the coefficient of $x^n$ involves only the factors with $k\le n$, so the product makes sense.) $\square$
+__Proof.__ {{ref:thm-encode}}, with one list per part size $k\in S$: the list is the possible multiplicities of $k$, and using $k$ exactly $m$ times contributes $x^{mk}$. The three cases allow multiplicities $0,1,2,\dots$; $0$ or $1$; and $0$ to $m$. (For infinite $S$, the coefficient of $x^n$ involves only the factors with $k\le n$, so the product makes sense.) $\square$
 
 The same product counts making change: paying $n$ cents with coins of values in $S$ is a partition of $n$ with parts in $S$.
 
@@ -337,7 +337,7 @@ $$\frac{F(1)+F(-1)}{2}=\frac{3^{10}+1^{10}}{2}=\frac{59049+1}{2}=29525.$$`
     },
     "p-amc06": {
       kind: "practice", slug: "2006-amc-10b-21",
-      answer: "C", prompt: "Choose the letter.",
+      answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`The probability of $k$ is $\frac{k}{21}$. The probability of a total of $7$ is the coefficient of $x^7$ in $\bigl(\frac{1}{21}\sum_kkx^k\bigr)^2$: $\frac{1}{441}\sum_{k=1}^6k(7-k)=\frac{6+10+12+12+10+6}{441}=\frac{56}{441}=\frac8{63}$, (C).`
     },
     "p-duke15": {
@@ -348,7 +348,7 @@ $$\frac{F(1)+F(-1)}{2}=\frac{3^{10}+1^{10}}{2}=\frac{59049+1}{2}=29525.$$`
     "p-bmt20": {
       kind: "practice", slug: "2020-bmt-discrete-math-5",
       answer: "2024", prompt: "Enter $m+n+b$.",
-      solution: String.raw`Each number is negative with probability $\frac13$ and positive with probability $\frac23$ (zero has probability $0$). The product is positive when an even number are negative. With $F(x)=\bigl(\frac23+\frac13x\bigr)^{2020}$, marking the negatives, $P=\frac{F(1)+F(-1)}{2}$, so $2P-1=F(-1)=\bigl(\frac13\bigr)^{2020}$. Since $\frac13$ is not a power of a fraction with a larger exponent, $m=1$, $n=3$, $b=2020$, and $m+n+b=2024$.`
+      solution: String.raw`Each number is negative with probability $\frac13$ and positive with probability $\frac23$ (zero has probability $0$). The product is positive when an even number are negative. With $F(x)=\bigl(\frac23+\frac13x\bigr)^{2020}$, marking the negatives, $P=\frac{F(1)+F(-1)}{2}$, so $2P-1=F(-1)=\bigl(\frac13\bigr)^{2020}$. Since $3$ is prime, $\frac13$ is not a square, cube or higher power of a fraction, so $b=2020$ is as large as possible: $m=1$, $n=3$, $b=2020$, and $m+n+b=2024$.`
     },
     "p-duke17": {
       kind: "practice", slug: "2017-duke-math-meet-individual-2",
@@ -515,7 +515,7 @@ __Conjugate.__ By {{ref:thm-conj}} these are the partitions of $8$ with every pa
     },
     "ch-amc12": {
       kind: "practice", slug: "2012-amc-12a-20",
-      answer: "B", prompt: "Choose the letter.",
+      answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`Choosing $x^{2^k}$ or $2^k$ from each factor, the power of $x$ is the sum of the chosen powers of $2$. Every number has one binary representation, so $x^{2012}$ arises once: the powers of $2$ left unchosen add up to $2047-2012=35=32+2+1$, that is $k=5,1,0$. The coefficient is $2^{5}\cdot2^1\cdot2^0=2^6$, (B).`
     },
     "p-change": {
@@ -564,7 +564,7 @@ __Count.__ $b>0$ exactly when $|2k-100|>10$, that is $|k-50|>5$: $k\le44$ or $k\
     },
     "p-amc25": {
       kind: "practice", slug: "2025-amc-10a-19",
-      answer: "A", prompt: "Choose the letter.",
+      answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`Write row $r$ as the coefficients of a polynomial. Summing neighbors, with the end numbers kept, is multiplying by $1+x$, so row $r$ is $(-1+3x+x^2)(1+x)^{r-1}$. Its sum, the value at $x=1$, is $3\cdot2^{r-1}=12288$, so $r-1=12$. The third number is
 $$\begin{aligned}&[x^2](-1+3x+x^2)(1+x)^{12}\\&\quad=-\binom{12}2+3\binom{12}1+1\\&\quad=-66+36+1=-29,\end{aligned}$$
 (A).`

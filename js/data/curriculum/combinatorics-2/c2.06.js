@@ -359,7 +359,7 @@ Every state is accepting, so the answer is $151+114+86=351$. {{ref:p-umd25}} has
     "ex-smt21": {
       kind: "example", slug: "2021-smt-combinatorics-9",
       title: "Merging by symmetry",
-      solution: String.raw`__What do you need to know?__ For each instrument, how many days in a row it has been missed: $0$ if it was practiced today, otherwise $1$ or $2$. The state is the pair $(v,p)$ of these numbers for violin and piano. Practising violin turns $(v,p)$ into $(0,p+1)$, piano into $(v+1,0)$, and a break into $(v+1,p+1)$; a step is allowed when both numbers stay at most $2$.
+      solution: String.raw`__What do you need to know?__ For each instrument, how many days in a row it has been missed: $0$ if it was practiced today, otherwise $1$ or $2$. The state is the pair $(v,p)$ of these numbers for violin and piano. Practicing violin turns $(v,p)$ into $(0,p+1)$, piano into $(v+1,0)$, and a break into $(v+1,p+1)$; a step is allowed when both numbers stay at most $2$.
 
 __The states.__ Before day $1$ the state is $(0,0)$, and on day $1$ it becomes $(0,1)$, $(1,0)$ or $(1,1)$. From $(1,1)$ the day-$2$ moves give $(0,2)$, $(2,0)$ or $(2,2)$, and $(2,2)$ has no allowed move at all, since every choice leaves one instrument missed three days. From then on only the six states with one coordinate $0$ or the pair $\{1,2\}$ occur.
 

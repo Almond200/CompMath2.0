@@ -552,29 +552,26 @@ In a knockout tournament every game eliminates exactly one player, and every pla
     }
   },
   close: {
-    body: String.raw`### Summary
+    body: String.raw`### What this chapter established
 
-- A graph records which pairs are related. The handshake lemma $\sum\deg v=2|E|$ ({{ref:thm-handshake}}) makes the number of odd-degree vertices even. Reconstruct graphs from their extreme degrees; pass to the complement when the graph is crowded.
-- Walks, trails, paths and cycles ({{ref:def-walk}}); components and distances, found layer by layer ({{ref:def-conn}}).
-- A tree has $n-1$ edges; a graph with $c$ components has at least $n-c$, with equality exactly when it has no cycle ({{ref:thm-forest}}). Every connected graph has a spanning tree.
-- Bipartite is the same as no odd cycle ({{ref:thm-bip}}); color by the parity of the distance. Color counts obstruct matchings and Hamilton paths ({{ref:lem-match}}, {{ref:lem-hamimb}}).
-- Euler's formula $V-E+F=2$ ({{ref:thm-eulerf}}), with $2E\ge3F$, bounds a planar graph by $E\le3V-6$, and $E\le2V-4$ without triangles; $K_5$ and $K_{3,3}$ are not planar.
-- $(A^k)_{ij}$ counts walks ({{ref:thm-adjwalks}}); traces count edges and triangles.
-- An Euler circuit exists exactly when all degrees are even and the edges are connected ({{ref:thm-euler}}). Hamilton paths have obstructions, not a test.
-- In a tournament the scores add to $\binom n2$; the cyclic triangles number $\binom n3-\sum\binom{s_i}2$; a knockout has $n-1$ games.
+A graph records which pairs are related, and the handshake lemma ({{ref:thm-handshake}}) makes the number of odd-degree vertices even; a graph is reconstructed from its extreme degrees, and a crowded one is seen through its complement. Walks, trails, paths and cycles ({{ref:def-walk}}) give components and distances, found layer by layer ({{ref:def-conn}}). A tree has $n-1$ edges, and a graph with $c$ components has at least $n-c$, with equality exactly when it has no cycle ({{ref:thm-forest}}); every connected graph has a spanning tree ({{ref:thm-spanning}}). A graph is bipartite exactly when it has no odd cycle ({{ref:thm-bip}}), its sides found by the parity of the distance, and color counts obstruct matchings and Hamilton paths ({{ref:lem-match}}, {{ref:lem-hamimb}}). Euler's formula $V-E+F=2$ ({{ref:thm-eulerf}}) with $2E\ge3F$ bounds a planar graph by $E\le3V-6$, and by $E\le2V-4$ without triangles ({{ref:thm-planarbound}}), so $K_5$ and $K_{3,3}$ are not planar. Powers of the adjacency matrix count walks ({{ref:thm-adjwalks}}), and their traces count edges and triangles ({{ref:cor-trace}}). An Euler circuit exists exactly when every degree is even and the edges are connected ({{ref:thm-euler}}); Hamilton paths have obstructions, not a test. In a tournament the scores add up to $\binom n2$ ({{ref:thm-scores}}), the cyclic triangles number $\binom n3-\sum\binom{s_i}2$ ({{ref:thm-cyclic}}), and a knockout has $n-1$ games.
 
-### Common mistakes
+### Signals to look for
 
-- Using Euler's test for a Hamilton question, or the other way around.
-- Forgetting that the degree conditions for an Euler trail say nothing unless the edges are connected.
-- Counting a cycle once for each starting point and direction: a cycle of length $k$ is $2k$ closed walks.
-- Applying $E\le3V-6$ to a multigraph, or $E\le2V-4$ to a graph that has a triangle.
-- Assuming the sides of a bipartite graph are determined when the graph is disconnected.
-- Treating a proposed score list as possible because its sum is right, without checking every subset or constructing the tournament.
+- Who knows, meets or plays whom: a graph; add the degrees and check the parity.
+- A list of degrees: start from the largest and the smallest; a crowded graph, pass to the complement.
+- "Connected", "every town reachable", "fewest roads": a tree has $n-1$ edges, and $c$ components need at least $n-c$.
+- A grid, a cube or a board with moves to a neighbor: color by parity, and compare the two colors before looking for a matching or a Hamilton path.
+- "Without lifting the pencil", "every road once": Euler's theorem, once the edges are known to be connected. "Every room once": a Hamilton question, which has no degree test.
+- Faces, edges and vertices of a polyhedron: Euler's formula and counts of incidences. $E\le3V-6$ is for simple graphs, $E\le2V-4$ for graphs without triangles.
+- Walks of a given length: a table, merged states or powers of the adjacency matrix; a cycle of length $k$ is $2k$ closed walks.
+- A round robin: the scores add up to $\binom n2$ and any $k$ of them to at least $\binom k2$, but a correct sum alone does not make a list possible. A knockout: $n-1$ games.
 
-### Where this leads
+### Where this goes next
 
 Chapter C2.12 mixes these tools with the rest of the volume in problems that carry no label. Volume III proves Hall's theorem, the converse of {{ref:lem-match}}, and goes on to extremal graph theory (how many edges force a triangle, a clique or a cycle), Ramsey's theorem and coloring of planar graphs.
+
+### Reference cards
 
 Short reference versions: [[handshake-lemma]], [[eulerian-paths]], [[tree-basics]], [[graph-coloring]], [[eulers-polyhedron-formula]], [[round-robin-tournaments]], [[coloring-arguments]] and [[turans-theorem]].`
   },
@@ -628,7 +625,7 @@ __Total.__ $2(15+70)=170$: (B).`
     },
     "p-amc26": {
       kind: "practice", slug: "2026-amc-10a-13",
-      answer: "C", prompt: "Choose the letter.",
+      answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`All $119+112=231$ handshakes together are every pair of the $n$ people, so $\binom n2=231$ and $n=22$. If the clubs have $a$ and $b$ members, the handshakes between clubs number $ab=112$, with $a+b=22$. So $a$ and $b$ are the roots of $x^2-22x+112=0$, which are $14$ and $8$. The difference is $6$: (C).`
     },
     "p-cmimc20": {
@@ -638,12 +635,12 @@ __Total.__ $2(15+70)=170$: (B).`
     },
     "p-ahsme78h": {
       kind: "practice", slug: "1978-ahsme-16",
-      answer: "E", prompt: "Choose the letter.",
+      answer: "E", prompt: "Enter the letter of your choice.",
       solution: String.raw`Some two people $P$ and $Q$ did not shake hands. Neither of them shook hands with everyone, so at most $N-2$ people did. If $P$ and $Q$ are the only pair that did not shake hands, the other $N-2$ people shook hands with everyone. The maximum is $N-2$, which is none of the listed values when $N>3$: (E).`
     },
     "p-amc09": {
       kind: "practice", slug: "2009-amc-12b-20",
-      answer: "C", prompt: "Choose the letter.",
+      answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`Each edge $V_iV_j$ of $Q$ is cut twice, once by $P_i$ near $V_i$ and once by $P_j$ near $V_j$, and its middle part survives as an edge of $R$: $100$ edges. The plane $P_k$ cuts the $\deg V_k$ edges at $V_k$, and the cut face is a polygon with $\deg V_k$ sides, all new edges of $R$. By {{ref:thm-handshake}} these number $\sum_k\deg V_k=2\cdot100=200$. So $R$ has $300$ edges: (C).`
     },
     "p-hmmt00": {
@@ -695,7 +692,7 @@ The total is $1+256=257$.`
     },
     "p-ahsme57": {
       kind: "practice", slug: "1957-ahsme-17",
-      answer: "A", prompt: "Choose the letter.",
+      answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`The cube has $8$ vertices. Before it reaches a vertex a second time, the fly arrives only at new vertices, at most $7$ of them, and then makes one more move: at most $8$ edges, $24$ inches. A Hamilton cycle ({{ref:def-ham}}) attains this: with vertices labeled by three bits, $000,001,011,010,110,111,101,100$ and back to $000$. So the answer is $24$ inches: (A).`
     },
     "c-forest": {
@@ -740,7 +737,7 @@ so $L+36=2L+18$ and $L=18$. (Such a tree exists: put the ten vertices of degree 
     },
     "p-amc21f": {
       kind: "practice", slug: "2021-fall-amc-12a-16",
-      answer: "B", prompt: "Choose the letter.",
+      answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`Before the last cable, the computers form a disconnected graph whose edges all join an A computer to a B computer. Split the computers into two nonempty groups with no cable between them, and count the A–B pairs that are not connected, which are at least the pairs split between the groups.
 
 If one group has no B computer, it has $a\ge1$ A computers, each missing all $10$ B computers: at least $10$ missing pairs. If one group has no A computer, at least $20$ are missing. Otherwise each group has computers of both brands, and each A computer misses the B computers of the other group, at least one: at least $20$ missing.
@@ -749,7 +746,7 @@ So there were at most $200-10=190$ cables before the last one, and $190$ is poss
     },
     "p-amc26a": {
       kind: "practice", slug: "2026-amc-12a-22",
-      answer: "C", prompt: "Choose the letter.",
+      answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`A formation is a rooted tree in which each bird has $0$, $1$ or $2$ followers, the two subflocks of a bird with two followers being ordered. Let $f(n)$ be the number of formations of $n$ birds whose leader may have any number of followers. Removing the leader leaves nothing, one formation, or an ordered pair of formations, so
 $$\begin{gathered}f(n)=f(n-1)+\sum_{a=1}^{n-2}f(a)f(n-1-a),\\f(1)=1.\end{gathered}$$
 This gives the Motzkin numbers of C2.7: $f(1),\dots,f(6)=1,1,2,4,9,21$. The leader of the flock has exactly two followers, with $7$ birds behind it split into two nonempty subflocks:
@@ -787,7 +784,7 @@ __The obstruction.__ A move to an adjacent chair changes the color ({{ref:def-bi
     },
     "p-amc11": {
       kind: "practice", slug: "2011-amc-10a-22",
-      answer: "C", prompt: "Choose the letter.",
+      answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`The diagonals of the pentagon are $AC$, $CE$, $EB$, $BD$, $DA$, which form a cycle $A,C,E,B,D$ of length $5$. So we count proper colorings of a ring of $5$ positions with $6$ colors, and by C2.5.2 this is
 $$(6-1)^5+(-1)^5(6-1)=3125-5=3120,$$
 which is (C).`
@@ -994,19 +991,19 @@ __Symmetry.__ Every pair of the $32$ players plays at most once, and the pairing
     },
     "p-amc12b": {
       kind: "practice", slug: "2012-amc-10b-15",
-      answer: "D", prompt: "Choose the letter.",
+      answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`The $15$ games give $15$ wins ({{ref:thm-scores}}). All $6$ teams cannot tie, since $15$ is not a multiple of $6$. Five teams can tie with $3$ wins each: let the five play a regular tournament among themselves, each winning $2$ (seat them around a table, each beating the next two), and let each beat the sixth team. So the answer is $5$: (D).`
     },
     "p-amc23": {
       kind: "practice", slug: "2023-amc-10a-16",
-      answer: "B", prompt: "Choose the letter.",
+      answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`With $\ell$ left-handers and $2\ell$ right-handers there are $\binom{3\ell}2$ games ({{ref:thm-scores}}). The left-handers won $\frac75$ as many as the right-handers, so $\frac7{12}$ of all games, and the right-handers $\frac5{12}$. The right-handers won at least their $\binom{2\ell}2$ games among themselves:
 $$\frac5{12}\cdot\frac{3\ell(3\ell-1)}2\ge\frac{2\ell(2\ell-1)}2,$$
 which simplifies to $15\ell-5\ge16\ell-8$, so $\ell\le3$. The left-handers' wins $\frac7{12}\binom{3\ell}2$ must be a whole number: for $\ell=1,2,3$ they are $\frac74$, $\frac{35}4$, $21$. So $\ell=3$, with $\binom92=36$ games: (B).`
     },
     "p-amc15": {
       kind: "practice", slug: "2015-amc-12a-13",
-      answer: "E", prompt: "Choose the letter.",
+      answer: "E", prompt: "Enter the letter of your choice.",
       solution: String.raw`Every game gives out $2$ points, so the scores add up to $2\binom{12}2=132$, an even number: (A) holds, and then (B), as $12$ minus an even number is even. Two teams with $0$ points played each other, and that game gave someone a point, so (C) holds; and $132\ge100$ gives (D). If every game is drawn, every team scores $11$, so the highest score need not be $12$: (E) is false.`
     },
     "p-cmimc17": {
@@ -1031,17 +1028,17 @@ which is $\frac{29}{31}\cdot\frac{12+264}{435}=\frac{92}{155}$. Then $m+n=247$.`
     },
     "p-ahsme88": {
       kind: "practice", slug: "1988-ahsme-18",
-      answer: "B", prompt: "Choose the letter.",
+      answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`There are $4$ games, and each has $2$ possible results. The results determine the prizes: the loser of the $k$-th game gets prize $6-k$ and the winner of the last game first prize. Different results give different orders, because the first game in which they differ gives its loser different prizes. So there are $2^4=16$ orders: (B).`
     },
     "p-amc03": {
       kind: "practice", slug: "2003-amc-10b-15",
-      answer: "E", prompt: "Choose the letter.",
+      answer: "E", prompt: "Enter the letter of your choice.",
       solution: String.raw`Every match eliminates exactly one player, and $99$ of the $100$ players are eliminated, so there are $99=9\cdot11$ matches, whatever the byes. The number is divisible by $11$: (E).`
     },
     "r-umd05": {
       kind: "practice", slug: "2005-umd-hsmc-part-i-23",
-      answer: "D", prompt: "Choose the letter.",
+      answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`From any island at most $3$ others are one bridge away, and each of those has at most $2$ further bridges, so at most $6$ are two bridges away. With every island within two bridges, $N\le1+3+6=10$. The Petersen graph attains $10$: its vertices are the $2$-element subsets of $\{1,2,3,4,5\}$, adjacent when disjoint. Each vertex has $\binom32=3$ neighbors. Two vertices that are not adjacent share one element, say $\{a,b\}$ and $\{a,c\}$, and the pair of the two remaining numbers is disjoint from both, a common neighbor. So $N=10$: (D).`
     },
     "r-aime12": {
@@ -1103,7 +1100,7 @@ So $240$ of the $2^{10}=1024$ tournaments have no $4$-cycle, and the probability
     },
     "r-ahsme78": {
       kind: "practice", slug: "1978-ahsme-30",
-      answer: "E", prompt: "Choose the letter.",
+      answer: "E", prompt: "Enter the letter of your choice.",
       solution: String.raw`There are $3n$ players and $\binom{3n}2$ matches ({{ref:thm-scores}}). The women won $\frac7{12}$ of them, which can be at most all the women's matches among themselves and against the men:
 $$\frac7{12}\cdot\frac{3n(3n-1)}2\le\binom n2+2n^2.$$
 This simplifies to $21n-7\le20n-4$, so $n\le3$. The women's wins $\frac7{12}\binom{3n}2$ must be a whole number: for $n=1,2,3$ they are $\frac74$, $\frac{35}4$, $21$. So $n=3$, which is not among (A) to (D): (E).`
