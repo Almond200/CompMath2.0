@@ -410,7 +410,7 @@ and $x=11$.`
       kind: "practice",
       problem: String.raw`A hundred lamps, numbered $1$ to $100$, are all off. One person presses the switch of every lamp whose number is a multiple of $2$, a second every multiple of $3$, a third every multiple of $5$. Each press changes a lamp from off to on or from on to off. How many lamps are on at the end?`,
       answer: "51",
-      solution: String.raw`A lamp is on when it was pressed an odd number of times, that is, when its number is in exactly $1$ or exactly $3$ of the sets of multiples. With $S_1=50+33+20=103$, $S_2=16+10+6=32$ and $S_3=3$, {{ref:thm-exactly}} give
+      solution: String.raw`A lamp is on when it was pressed an odd number of times, that is, when its number is in exactly $1$ or exactly $3$ of the sets of multiples. With $S_1=50+33+20=103$, $S_2=16+10+6=32$ and $S_3=3$, {{ref:thm-exactly}} gives
 $$\begin{aligned}E_1+E_3&=(S_1-2S_2+3S_3)+S_3\\&=103-64+12=51.\end{aligned}$$`
     },
     "p-amc02": {
@@ -421,7 +421,7 @@ $$\begin{aligned}E_1+E_3&=(S_1-2S_2+3S_3)+S_3\\&=103-64+12=51.\end{aligned}$$`
     "p-hmmt02": {
       kind: "practice", slug: "2002-hmmt-february-advanced-topics-2",
       answer: "230", prompt: "Enter the integer answer.",
-      solution: String.raw`Every sandwich holds two ingredients, so every meal contains at least two of them. Let $X$, $Y$, $Z$ be the customers whose meals contain ham and cheese, ham and tomato, tomato and cheese. Every customer is in at least one of these sets, and any two of them intersect in the customers with all three ingredients, as does all three. So the number of customers is $80+90+100-20-20-20+20=230$.`
+      solution: String.raw`Every sandwich holds two ingredients, so every meal contains at least two of them. Let $X$, $Y$, $Z$ be the customers whose meals contain ham and cheese, ham and tomato, tomato and cheese. Every customer is in at least one of these sets, and any two of them, or all three, intersect in the customers whose meals contain all three ingredients. So the number of customers is $80+90+100-20-20-20+20=230$.`
     },
     "c-sum": {
       kind: "checkpoint",

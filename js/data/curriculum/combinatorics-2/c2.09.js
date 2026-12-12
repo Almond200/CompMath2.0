@@ -61,7 +61,7 @@ The tree of {{ref:fig:tree}} shows why. The test never misses an ill person, but
 
 Total probability can also be read backwards. When one of the conditional probabilities is unknown and the overall probability is given, {{ref:thm-total}} is an equation for it; {{ref:p-aime16}} is solved this way.
 
-#### Practice Problems
+### Practice
 
 {{item:p-bmt19}}
 
@@ -120,7 +120,7 @@ Conditioning on a count works as in C2.9.1, with the counts of {{ref:thm-hyper}}
 
 {{item:ex-aime24}}
 
-#### Practice Problems
+### Practice
 
 {{item:p-ahsme74}}
 
@@ -175,7 +175,7 @@ So the trials outside $A$ can be ignored: what decides the question is a single 
 
 {{item:ex-hmmt18}}
 
-#### Practice Problems
+### Practice
 
 {{item:p-ahsme96}}
 
@@ -208,7 +208,7 @@ The theorem-like part of this section is a warning. "At random" means nothing un
 
 {{item:ex-hmmt15}}
 
-#### Practice Problems
+### Practice
 
 {{item:p-amc17a}}
 
@@ -251,7 +251,7 @@ Three remarks prevent most errors.
 
 As a final check on any such computation, the posterior probabilities of the hypotheses must add up to $1$.
 
-#### Practice Problems
+### Practice
 
 {{item:p-lehigh20}}
 
@@ -296,7 +296,7 @@ A __series__ in which the first team to win $n$ games wins is the race of two ne
 
 When two players take turns until someone succeeds, {{ref:lem-first}} applied to whole rounds decides it in one line: ignore the rounds in which nobody succeeds. The expected number of trials, $\frac1p$ for the first success, is a question about expectation and belongs to C2.10.
 
-#### Practice Problems
+### Practice
 
 {{item:p-amc17b}}
 

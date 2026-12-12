@@ -90,7 +90,7 @@ __Proof.__ If $X(\omega)<E[X]$ for every outcome, then $E[X]=\sum_\omega X(\omeg
 
 So to show that a coloring, an arrangement or a choice with few bad features exists, choose one at random, compute the expected number of bad features with indicators, and apply {{ref:lem-avg}}. {{ref:r-method}} is an example.
 
-#### Practice Problems
+### Practice
 
 {{item:p-hmmt09}}
 
@@ -155,7 +155,7 @@ Solving gives $E[T]=\frac1p$, in one line. There is one gap. The equation was so
 
 {{item:ex-aime15}}
 
-#### Practice Problems
+### Practice
 
 {{item:p-smt13}}
 
@@ -218,7 +218,7 @@ When the probabilities change from state to state there is no formula, but the e
 
 {{item:ex-smt12}}
 
-#### Practice Problems
+### Practice
 
 {{item:p-ahsme81}}
 
@@ -293,7 +293,7 @@ The number of fixed points has mean $1$ and variance $1$ for every $n\ge2$: the 
 
 {{item:ex-hmmt17}}
 
-#### Practice Problems
+### Practice
 
 {{item:p-models}}
 
@@ -332,7 +332,7 @@ Two patterns can also race. The same states answer which comes first, now as an 
 
 {{item:ex-hmmt04}}
 
-#### Practice Problems
+### Practice
 
 {{item:p-hth}}
 
@@ -380,7 +380,7 @@ __Choosing to maximize an average.__ In a game with choices, the best expected s
 
 {{item:ex-aime23}}
 
-#### Practice Problems
+### Practice
 
 {{item:p-mmaths15}}
 

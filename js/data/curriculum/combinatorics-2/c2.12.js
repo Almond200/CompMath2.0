@@ -64,7 +64,7 @@ A probability can be $0$ because the event is impossible, and proving impossibil
 
 {{item:ex-knights}}
 
-#### Practice Problems
+### Practice
 
 {{item:p-bugs}}
 
@@ -107,7 +107,7 @@ A monovariant bounds a process from one side, and an extreme strategy usually sh
 
 {{item:ex-pumac17}}
 
-#### Practice Problems
+### Practice
 
 {{item:p-leo}}
 
@@ -165,7 +165,7 @@ A condition on the digit sum turns a random number into a random way to share a 
 
 {{item:ex-amc25b}}
 
-#### Practice Problems
+### Practice
 
 {{item:p-hmmt20}}
 
@@ -224,7 +224,7 @@ To prove that a count is exactly $N$, it is not enough to produce $N$ objects. T
 
 When a problem has a size in it, solve the same problem for small sizes by hand or by a careful list, and compare. A proposed answer that is wrong for $n=3$ is wrong, and a proposed method that gives the right answer for $n=2,3,4$ is worth trusting enough to look for its proof.
 
-#### Practice Problems
+### Practice
 
 {{item:p-rooks}}
 
@@ -265,7 +265,7 @@ Some existence questions have a small configuration at their heart, and the whol
 
 {{item:ex-sudoku}}
 
-#### Practice Problems
+### Practice
 
 {{item:p-follow}}
 

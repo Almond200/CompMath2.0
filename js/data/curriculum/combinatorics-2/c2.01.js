@@ -44,7 +44,7 @@ Running the same count the other way finds the entry at a given position: divide
 
 ### Increasing digits
 
-A number whose digits strictly increase from left to right is decided by its set of digits: there is only one increasing order. Conversely, each set of at least two digits from $1$ to $9$ gives such a number. The number $0$ cannot be a digit, since it would have to come first.
+A number whose digits strictly increase from left to right is decided by its set of digits: there is only one increasing order. Conversely, each nonempty set of digits from $1$ to $9$ gives such a number. The number $0$ cannot be a digit, since it would have to come first.
 
 :::theorem thm-increasing | Increasing strings are subsets | increasing digits; subsets and increasing strings
 A string of distinct symbols in increasing order corresponds to exactly one set of symbols, and every set gives exactly one such string. So the number of increasing strings of length $k$ from $n$ ordered symbols is $\binom nk$.
@@ -256,7 +256,7 @@ Short reference versions: [[organized-listing]], [[casework-method]], [[construc
       kind: "example",
       title: "The position of a given permutation",
       problem: String.raw`The $120$ permutations of $1,2,3,4,5$ are listed in lexicographic order, from $12345$ to $54321$. In which position is $35142$?`,
-      solution: String.raw`Writing out $68$ or so permutations to find out is exactly what the blocks let us avoid. Count the permutations that come before $35142$, one position at a time.
+      solution: String.raw`Writing out the list as far as $35142$ is exactly what the blocks let us avoid. Count the permutations that come before it, one position at a time.
 
 They begin with a smaller first digit: $1$ or $2$, each heading a block of $4!=24$, so $48$ of them. Or they begin with $3$ and have a smaller second digit: after $3$, the digits left are $1,2,4,5$, and $1,2,4$ are smaller than $5$, each heading a block of $3!=6$, so $18$. Or they begin $35$ and have a smaller third digit: of $1,2,4$ none is smaller than $1$, so $0$. Or they begin $351$ and have a smaller fourth digit: of $2,4$, the digit $2$ is smaller than $4$, so $1$ (namely $35124$). Nothing can begin $3514$ and be smaller.
 
@@ -322,7 +322,7 @@ Inside the block, those beginning $23$ number $\binom63=20$ (positions $71$ to $
       kind: "checkpoint",
       q: String.raw`How many strings of four letters from $a,b,c$ have no two adjacent letters equal and a first letter different from the last?`,
       answer: "18",
-      solution: String.raw`With no two adjacent letters equal there are $3\cdot2\cdot2\cdot2=24$ strings. Count those whose first and last letters agree, choosing the last letter after the third: first $3$ ways, second $2$, third different from the second and from the first (it must also differ from the fourth, which equals the first), $1$ way. So $6$ strings have equal ends and $24-6=18$ do not.`
+      solution: String.raw`With no two adjacent letters equal there are $3\cdot2\cdot2\cdot2=24$ strings. Count those whose first and last letters agree. The first letter has $3$ choices and the second $2$. The fourth letter equals the first, so the third must differ from the second and from the first: $1$ choice. So $6$ strings have equal ends and $24-6=18$ do not.`
     },
     "ex-amc12": {
       kind: "example", slug: "2012-amc-10b-11",
@@ -609,12 +609,12 @@ Across a boundary, $n$ ends in $0$ or in $01$, so $n+1$ differs from $n$ only in
       kind: "practice",
       problem: String.raw`The permutations of $1,2,3,4,5,6,7$ are listed in lexicographic order. Which is the $2026$th? Enter it as a seven-digit number.`,
       answer: "3672451",
-      solution: String.raw`Work through the blocks, each time reducing the position. Blocks of $6!=720$: $2026=2\cdot720+586$, so the first digit is the third of $1,\dots,7$, namely $3$, and we need the $586$th of the rest. Blocks of $120$: $586=4\cdot120+106$, so the next digit is the fifth of $1,2,4,5,6,7$, namely $6$. Blocks of $24$: $106=4\cdot24+10$, the fifth of $1,2,4,5,7$, namely $7$. Blocks of $6$: $10=1\cdot6+4$, the second of $1,2,4,5$, namely $2$. Blocks of $2$: $4=1\cdot2+2$, the second of $1,4,5$, namely $4$. The last two are $5,1$, the second order of $1,5$. The answer is $3672451$.`
+      solution: String.raw`Work through the blocks, each time reducing the position. Blocks of $6!=720$: $2026=2\cdot720+586$, so the first digit is the third of $1,\dots,7$, namely $3$, and we need the $586$th of the rest. Blocks of $120$: $586=4\cdot120+106$, so the next digit is the fifth of $1,2,4,5,6,7$, namely $6$. Blocks of $24$: $106=4\cdot24+10$, the fifth of $1,2,4,5,7$, namely $7$. Blocks of $6$: $10=1\cdot6+4$, the second of $1,2,4,5$, namely $2$. Blocks of $2$: $4=1\cdot2+2$, the second of $1,4,5$, namely $4$. The remainder $2$ asks for the second of the two orders of $1,5$, namely $5,1$. The answer is $3672451$.`
     },
     "r-umd15": {
       kind: "practice", slug: "2015-umd-hsmc-part-i-17",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Forward, the tree branches at almost no digit, but we do not know where it starts. Backward it is forced. The two-digit multiples of $17$ or $23$ are $17,23,34,46,51,68,69,85,92$, and no two of them end in the same digit, so each digit has at most one possible predecessor. From the last digit $1$, reading backward: $1,5,8,6,4,3,2,9,6,4,3,2,9,\dots$ After the first three digits from the end, the digits $6,4,3,2,9$ repeat with period $5$. The first digit of $n$ is the $2015$th from the end, that is the $2012$th of the repeating part, and $2012=5\cdot402+2$, so it is the second of $6,4,3,2,9$: the digit $4$, (C).`
+      solution: String.raw`Read forward, the number has no known start. Read backward, every digit is forced. The two-digit multiples of $17$ or $23$ are $17,23,34,46,51,68,69,85,92$, and no two of them end in the same digit, so each digit has at most one possible predecessor. From the last digit $1$, reading backward: $1,5,8,6,4,3,2,9,6,4,3,2,9,\dots$ After the first three digits from the end, the digits $6,4,3,2,9$ repeat with period $5$. The first digit of $n$ is the $2015$th from the end, that is the $2012$th of the repeating part, and $2012=5\cdot402+2$, so it is the second of $6,4,3,2,9$: the digit $4$, (C).`
     },
     "rp-lex": {
       kind: "practice", proof: true,

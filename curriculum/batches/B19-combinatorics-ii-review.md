@@ -68,3 +68,18 @@ Measured with a script over the chapter data (the counts `check-chapters.cjs` pr
 ## 4. Full reading (Stage B2)
 
 One entry per chapter, in reading order, with what was changed.
+
+**C2.9 to C2.12, all chapters.** The practice heading was "#### Practice Problems" in four chapters; it is now "### Practice", as in C2.1 to C2.8.
+
+**C2.1.** Read in full. Five fixes:
+- ex-rankof: the lead-in now says what the blocks avoid ("Writing out the list as far as $35142$ is exactly what the blocks let us avoid").
+- Increasing digits: the converse is stated ("each nonempty set of digits from $1$ to $9$ gives such a number").
+- c-tree: the solution says why the third letter has one choice (it must differ from the second and from the first, which the fourth repeats).
+- r-perm: the step from remainder $2$ to the order $5,1$ is spelled out.
+- r-umd15: the solution opens with why it reads the number backward.
+
+**C2.2.** Read in full. Two fixes:
+- p-lamps: "give" corrected to "gives".
+- p-hmmt02: the intersection sentence was ungrammatical ("as does all three"). It now reads "any two of them, or all three, intersect in the customers whose meals contain all three ingredients".
+
+The rest of C2.2 reads well, including the ménage challenge: its counts $1,12,54,112,105,36,2$ match $\frac{12}{12-j}\binom{12-j}{j}$.
