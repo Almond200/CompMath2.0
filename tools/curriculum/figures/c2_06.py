@@ -45,7 +45,7 @@ for n in range(1, 7):
             if "MM" not in w + c and "EEE" not in w + c: arrows.add((state(w), state(w + c)))
 assert arrows == {("M", "E"), ("E", "M"), ("E", "EE"), ("EE", "M")}
 pos = {"M": (0.0, 1.5), "E": (-1.3, 0.0), "EE": (1.3, 0.0)}
-f = Fig("mail", "Three circles labelled M, E and EE. Arrows go from M to E and from E back to M, from E to EE, and from EE to M",
+f = Fig("mail", "Three circles labeled M, E and EE. Arrows go from M to E and from E back to M, from E to EE, and from EE to M",
         "The state graph for the mail carrier: a pattern ends in $M$ (mail), in exactly one empty house $E$, or in two empty houses $EE$. Each arrow adds one house.",
         (-2.0, 2.0, -0.6, 2.05), width=300)
 for s, p in pos.items(): node(f, p, s)
@@ -65,7 +65,7 @@ for n in range(0, 7):
             trans.setdefault((st(s), c), set()).add(None if W in s + c else st(s + c))
 assert {k: v for k, v in trans.items()} == {(0, "H"): {1}, (0, "T"): {0}, (1, "H"): {1}, (1, "T"): {2}, (2, "T"): {0}, (2, "H"): {None}}
 P = [(0.0, 0.0), (2.0, 0.0), (4.0, 0.0)]
-f = Fig("hth", "Three circles in a row labelled empty set, H and HT. An arrow labelled H goes from the empty state to H, and one labelled T from H to HT. A loop labelled T sits on the empty state and a loop labelled H on the state H. A curved arrow labelled T runs below from HT back to the empty state. There is no arrow for H out of HT",
+f = Fig("hth", "Three circles in a row labeled empty set, H and HT. An arrow labeled H goes from the empty state to H, and one labeled T from H to HT. A loop labeled T sits on the empty state and a loop labeled H on the state H. A curved arrow labeled T runs below from HT back to the empty state. There is no arrow for H out of HT",
         "Strings avoiding $HTH$: the state is the longest end of the string that begins $HTH$. From $HT$ the letter $H$ would finish the pattern, so it has no arrow.",
         (-0.9, 4.9, -1.75, 1.35), width=380)
 for p, t in zip(P, ("∅", "H", "HT")): node(f, p, t)

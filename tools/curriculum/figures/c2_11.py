@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Figures for combinatorics-2/C2.11 (Graph Theory and Discrete Networks): the 3 by 3 grid graph coloured by parity,
+"""Figures for combinatorics-2/C2.11 (Graph Theory and Discrete Networks): the 3 by 3 grid graph colored by parity,
 a plane drawing of K4 with its faces, and the splice of two closed trails. Each figure asserts what it shows.
 Output: js/data/curriculum/combinatorics-2/c2.11-figures.js.
 
@@ -19,13 +19,13 @@ def label(f, p, text, size=15, italic=False):
 def black(f, p): f.dot(p, r=7)
 def white(f, p): f.circle(p, 0.13);
 
-# --- grid: the 3 x 3 grid graph, coloured by the parity of i + j --------------------------------------------
+# --- grid: the 3 x 3 grid graph, colored by the parity of i + j --------------------------------------------
 cells = [(i, j) for i in range(3) for j in range(3)]
 edges = [(a, b) for a, b in itertools.combinations(cells, 2) if abs(a[0] - b[0]) + abs(a[1] - b[1]) == 1]
 assert len(edges) == 12 and all((a[0] + a[1]) % 2 != (b[0] + b[1]) % 2 for a, b in edges)
 assert sum(1 for c in cells if (c[0] + c[1]) % 2 == 0) == 5
-f = Fig("grid", "Nine points in a 3 by 3 square array, each joined to the points directly beside, above and below it by twelve segments. The four corners and the centre are filled black; the four middles of the sides are open circles",
-        "The grid graph of a $3\\times3$ board, coloured by the parity of $i+j$: five black and four white vertices, and every edge joins two colours.",
+f = Fig("grid", "Nine points in a 3 by 3 square array, each joined to the points directly beside, above and below it by twelve segments. The four corners and the center are filled black; the four middles of the sides are open circles",
+        "The grid graph of a $3\\times3$ board, colored by the parity of $i+j$: five black and four white vertices, and every edge joins two colors.",
         (-0.5, 2.5, -0.5, 2.5), width=240)
 for a, b in edges:
     u = unit(sub(b, a)); f.seg(add(a, mul(u, 0.13)), sub(b, mul(u, 0.13)))
@@ -44,7 +44,7 @@ def cross(p1, p2, q1, q2):
     return d(p1, p2, q1) * d(p1, p2, q2) < 0 and d(q1, q2, p1) * d(q1, q2, p2) < 0
 assert not any(cross(P[a], P[b], P[c], P[d]) for (a, b), (c, d) in itertools.combinations(E4, 2) if not {a, b} & {c, d})
 assert 4 - 6 + 4 == 2
-f = Fig("faces", "A large triangle with a point inside it joined to the three corners. The three small triangles inside are labelled 1, 2 and 3, and the region outside the large triangle is labelled 4",
+f = Fig("faces", "A large triangle with a point inside it joined to the three corners. The three small triangles inside are labeled 1, 2 and 3, and the region outside the large triangle is labeled 4",
         "$K_4$ without crossings. Its four faces, the three inner triangles and the outer face, each have length $3$, and $V-E+F=4-6+4=2$.",
         (-0.8, 4.8, -0.9, 3.9), width=300)
 for a, b in E4: f.seg(P[a], P[b])
@@ -61,7 +61,7 @@ tri = [u, add(u, (-1.1, 1.5)), add(u, (1.1, 1.5))]
 Ce = [(hexa[k], hexa[(k + 1) % 6]) for k in range(6)]
 Cp = [(tri[k], tri[(k + 1) % 3]) for k in range(3)]
 assert not set(map(frozenset, Ce)) & set(map(frozenset, Cp))   # no shared edge, only the vertex u
-f = Fig("splice", "A hexagon drawn with solid lines and labelled C. At its top vertex u a triangle drawn with dashed lines is attached, labelled C prime; the hexagon and the triangle share only the vertex u",
+f = Fig("splice", "A hexagon drawn with solid lines and labeled C. At its top vertex u a triangle drawn with dashed lines is attached, labeled C prime; the hexagon and the triangle share only the vertex u",
         "Splicing: follow $C$ to $u$, go around $C'$, then finish $C$. The result is one closed trail that uses the edges of both.",
         (-2.4, 2.4, -2.1, 3.5), width=260)
 for a, b in Ce: f.seg(a, b, "key")

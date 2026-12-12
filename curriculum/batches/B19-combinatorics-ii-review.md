@@ -97,3 +97,14 @@ The rest of C2.2 reads well, including the ménage challenge: its counts $1,12,5
 - p-duke17: says that groups of one square are excluded by the second condition.
 - ch-aime89: the last nine numbers are bounded by the block $1981,\dots,1991$ of eleven, replacing a confusing sentence about "the pattern".
 - ch-aime12: the reason every reachable point has $u+v$ even is now the right one (each jump changes $u+v$ by an even number), not a formula that does not show it.
+
+**All chapters: spelling.** The app writes American spelling (CONVENTIONS, "American spellings in anything you write"; the reference data has "color" 2,398 times against "colour" 6). C2 was mixed: C2.5 to C2.8 were American, the rest British. Every chapter and figure description is now American: color, neighbor, center, labeled, favorable, traveler, canceled, practiced, about 540 words in all. Card links and ids were not touched. The figure scripts were changed and the figures rebuilt. Other books still have a few British forms: Algebra II has "centre" 30 times against "center" 18, plus "colour", "neighbour" and "labelled". Geometry II has "neighbour" 10 times and "centre" once. Algebra III has "labelled" once. Those are listed for the owner and left alone.
+
+**C2.5.** Read in full. Two of our own problems replaced, one wording fix:
+- p-hats repeated C2.2's r-hats almost exactly (seven hats, with "at most one right" here and "at least two" there). It now asks for $D_8$ from $D_7$ by the second recurrence: $\frac{14833}{40320}=\frac{2119}{5760}$, verified.
+- r-proof asked the reader to redo the proof of $D_n=nD_{n-1}+(-1)^n$ given in full in Section C2.5.6, and called a table check "a direct counting proof". It now asks for a new proof from the same recurrence: $D_n$ is even exactly when $n$ is odd. The verification script checks this for $n<30$.
+- Left for the owner: ex-mmaths16 (exactly one of six letters correct, $\frac{11}{30}$) has the same numbers as C2.2's p-hmmt00 (exactly one of six hats correct). Both are archive problems placed by their packets. Swapping one out would change a packet, so it is noted, not changed.
+
+**C2.6.** Read in full. Two fixes:
+- pp-notstate (a Practice problem of C2.6.1) cited the same-future theorem, which is only proved in C2.6.2. The forward citation is removed; the argument does not need it.
+- "Their formula ... are C2.7.3 and C2.7.5" now reads "are in Sections C2.7.3 and C2.7.5".

@@ -17,7 +17,7 @@ Sections C2.12.1 and C2.12.2 return to the pigeonhole principle and to invariant
 ### What you need
 
 - The whole of this volume, and in particular:
-- complements and organised casework (C2.1), inclusion–exclusion (C2.2), bijections and double counting (C2.3);
+- complements and organized casework (C2.1), inclusion–exclusion (C2.2), bijections and double counting (C2.3);
 - the pigeonhole principle, extremal arguments, invariants and bound-and-construction (C2.4);
 - recurrences and states (C2.5, C2.6), conditional probability (C2.9), indicators and the law of total expectation (C2.10);
 - graphs, trees and Euler's formula (C2.11).`
@@ -161,7 +161,7 @@ A forbidden block in a word is a property, "the block starts at position $i$". I
 
 ### Conditioning on a sum
 
-A condition on the digit sum turns a random number into a random way to share a deficit among the digits. Count the outcomes in the condition first, then the favourable ones among them.
+A condition on the digit sum turns a random number into a random way to share a deficit among the digits. Count the outcomes in the condition first, then the favorable ones among them.
 
 {{item:ex-amc25b}}
 
@@ -198,9 +198,9 @@ regions.
 
 __Proof.__ Turn the drawing into a plane graph (C2.11.5). Its vertices are the $n$ points and the crossing points of chords. Four of the $n$ points determine exactly one crossing, of the two diagonals of the quadrilateral they span, and every crossing arises this way, so there are $n+\binom n4$ vertices.
 
-The edges are the $n$ arcs of the circle between neighbouring points, and the pieces of the chords. A chord crossed at $k$ points is cut into $k+1$ pieces. Each crossing lies on two chords, so the pieces number $\binom n2+2\binom n4$. In all,
+The edges are the $n$ arcs of the circle between neighboring points, and the pieces of the chords. A chord crossed at $k$ points is cut into $k+1$ pieces. Each crossing lies on two chords, so the pieces number $\binom n2+2\binom n4$. In all,
 $$E=n+\binom n2+2\binom n4.$$
-The graph is connected, since the circle passes through every point and every crossing lies on a chord. When $n=2$, or when a chord joins neighbouring points, two edges (an arc and a chord) join the same pair of vertices. The proof of Euler's formula in C2.11.5 applies unchanged, because two such edges form a closed curve, which is all the proof used of a cycle. So $V-E+F=2$, and
+The graph is connected, since the circle passes through every point and every crossing lies on a chord. When $n=2$, or when a chord joins neighboring points, two edges (an arc and a chord) join the same pair of vertices. The proof of Euler's formula in C2.11.5 applies unchanged, because two such edges form a closed curve, which is all the proof used of a cycle. So $V-E+F=2$, and
 $$F=2-V+E=\binom n4+\binom n2+2.$$
 One face is the outside of the circle; the rest are the regions of the disc. $\square$
 
@@ -237,11 +237,11 @@ When a problem has a size in it, solve the same problem for small sizes by hand 
 {{item:p-regbound}}`
     },
     "C2.12.5": {
-      body: String.raw`This section is a laboratory. Each of its four problems is done twice, by methods from different chapters, and each answer is checked on a small case. The point is not the answers but the comparison: which method was shorter, which one generalised, and which one would have caught a mistake in the other.
+      body: String.raw`This section is a laboratory. Each of its four problems is done twice, by methods from different chapters, and each answer is checked on a small case. The point is not the answers but the comparison: which method was shorter, which one generalized, and which one would have caught a mistake in the other.
 
 ### Inclusion–exclusion or a recurrence
 
-C2.5.2 counted the colourings of a ring by a recurrence. The same count falls to inclusion–exclusion over the places where neighbours agree.
+C2.5.2 counted the colorings of a ring by a recurrence. The same count falls to inclusion–exclusion over the places where neighbors agree.
 
 {{item:ex-ring}}
 
@@ -298,7 +298,7 @@ Some existence questions have a small configuration at their heart, and the whol
 
 ### Where this leads
 
-This chapter ends Volume II. Volume III takes each thread further: Ramsey theory and extremal combinatorics grow out of the pigeonhole principle, algebraic invariants out of the parity and colouring arguments, and the counting methods of this volume meet generating functions in several variables, the probabilistic method and Markov chains. The problems will again carry no labels.
+This chapter ends Volume II. Volume III takes each thread further: Ramsey theory and extremal combinatorics grow out of the pigeonhole principle, algebraic invariants out of the parity and coloring arguments, and the counting methods of this volume meet generating functions in several variables, the probabilistic method and Markov chains. The problems will again carry no labels.
 
 Short reference versions: [[pigeonhole]], [[pigeonhole-argument]], [[invariants-coloring]], [[monovariant]], [[bound-and-construct]], [[complementary-counting]], [[pie]], [[bijection-method]], [[conditional-probability]], [[total-expectation]] and [[small-cases-pattern]].`
   },
@@ -323,9 +323,9 @@ The four points $(0,0)$, $(0,1)$, $(1,0)$, $(1,1)$ lie in different classes, so 
       title: "Boxes made of partial information",
       solution: String.raw`Each participant has a triple of scores $(s_1,s_2,s_3)$ with each $s_i\in\{0,1,2,3\}$, and no two triples agree in two or more places.
 
-__The bound.__ Put each participant in the box labelled by $(s_1,s_2)$. There are $16$ boxes. Two participants in one box agree on the first two problems, which is forbidden. So each box holds at most one participant, and there are at most $16$.
+__The bound.__ Put each participant in the box labeled by $(s_1,s_2)$. There are $16$ boxes. Two participants in one box agree on the first two problems, which is forbidden. So each box holds at most one participant, and there are at most $16$.
 
-__The construction.__ Give the participant labelled $(a,b)$, for $a,b\in\{0,1,2,3\}$, the third score $c\equiv a+b\pmod4$. Two different labels $(a,b)\ne(a',b')$ agree in at most one of the first two places. If $a=a'$, then $b\ne b'$ and $a+b\not\equiv a'+b'$, so the third scores differ. If $b=b'$, the same. So any two of these $16$ participants agree in at most one place.
+__The construction.__ Give the participant labeled $(a,b)$, for $a,b\in\{0,1,2,3\}$, the third score $c\equiv a+b\pmod4$. Two different labels $(a,b)\ne(a',b')$ agree in at most one of the first two places. If $a=a'$, then $b\ne b'$ and $a+b\not\equiv a'+b'$, so the third scores differ. If $b=b'$, the same. So any two of these $16$ participants agree in at most one place.
 
 The largest number is $16$, choice __(D)__.`
     },
@@ -334,7 +334,7 @@ The largest number is $16$, choice __(D)__.`
       title: "Regions as boxes, and a configuration that meets the bound",
       solution: String.raw`__The bound.__ The segments joining the midpoints of the sides cut the triangle into four equilateral triangles of side $1$ ({{ref:fig:tri4}}). Five points in four pieces put two in one piece. Two points of an equilateral triangle of side $1$ (boundary included) are at most $1$ apart, since the farthest two points of a triangle are two of its vertices. So $k\ge1$.
 
-__The construction.__ The centre $G$ of the big triangle is at distance $\frac2{\sqrt3}\approx1.155$ from each vertex. Put three points very close to the three vertices, and two points very close to $G$ and to each other. Points near different vertices are nearly $2$ apart; a point near a vertex and a point near $G$ are more than $1$ apart if both are close enough; and the two points near $G$ are less than $1$ apart. So exactly one pair is within $1$.
+__The construction.__ The center $G$ of the big triangle is at distance $\frac2{\sqrt3}\approx1.155$ from each vertex. Put three points very close to the three vertices, and two points very close to $G$ and to each other. Points near different vertices are nearly $2$ apart; a point near a vertex and a point near $G$ are more than $1$ apart if both are close enough; and the two points near $G$ are less than $1$ apart. So exactly one pair is within $1$.
 
 The smallest possible $k$ is $\mathbf{1}$.`
     },
@@ -411,9 +411,9 @@ The $n$ even numbers $2,4,\dots,2n$ share the factor $2$, so no two of them are 
       q: String.raw`The rows of an $8\times8$ board are $a$ to $h$ from top to bottom, and the columns $1$ to $8$ from left to right. Two squares are removed. Can the rest be covered by $31$ dominoes when the removed squares are (1) $1a$ and $8a$; (2) $1a$ and $8b$; (3) $1a$ and $8h$?`,
       choices: [String.raw`yes, yes, yes`, String.raw`yes, no, no`, String.raw`no, yes, no`, String.raw`no, no, yes`, String.raw`no, no, no`],
       answer: "B", prompt: "Choose the letter.",
-      solution: String.raw`Colour the board like a chessboard. A domino covers one square of each colour, so the two removed squares must have different colours. In (2) and (3) they have the same colour: from $1a$ to $8b$ is $7$ columns and $1$ row, and from $1a$ to $8h$ is $7$ columns and $7$ rows, an even number of steps in each case. So (2) and (3) are impossible.
+      solution: String.raw`Color the board like a chessboard. A domino covers one square of each color, so the two removed squares must have different colors. In (2) and (3) they have the same color: from $1a$ to $8b$ is $7$ columns and $1$ row, and from $1a$ to $8h$ is $7$ columns and $7$ rows, an even number of steps in each case. So (2) and (3) are impossible.
 
-In (1) the colours differ, but that alone proves nothing: an invariant proves only impossibility, and a covering must be shown. The squares $2a$ to $7a$ take three horizontal dominoes, and each of the seven full rows $b$ to $h$ takes four. The answer is yes, no, no, choice __(B)__.`
+In (1) the colors differ, but that alone proves nothing: an invariant proves only impossibility, and a covering must be shown. The squares $2a$ to $7a$ take three horizontal dominoes, and each of the seven full rows $b$ to $h$ takes four. The answer is yes, no, no, choice __(B)__.`
     },
     "ex-tokens": {
       kind: "example", slug: "2013-amc-10b-17",
@@ -482,7 +482,7 @@ So $M-m=2017-3=\mathbf{2014}$.`
     "p-leo": {
       kind: "practice", slug: "2021-hmmt-february-combinatorics-1",
       answer: "169", prompt: "Enter the sum.",
-      solution: String.raw`Consecutive numbers are in adjacent squares, which have different colours, so the colours alternate along $1,2,\dots,25$: the odd numbers are on one colour and the even numbers on the other. There are $13$ odd numbers and $12$ even ones, and the centre's colour has $13$ squares, the other $12$. So the odd numbers are exactly on the centre's colour, and the sum is $1+3+\dots+25=13^2=\mathbf{169}$, whatever the path. (A path exists: snake along the rows.)`
+      solution: String.raw`Consecutive numbers are in adjacent squares, which have different colors, so the colors alternate along $1,2,\dots,25$: the odd numbers are on one color and the even numbers on the other. There are $13$ odd numbers and $12$ even ones, and the center's color has $13$ squares, the other $12$. So the odd numbers are exactly on the center's color, and the sum is $1+3+\dots+25=13^2=\mathbf{169}$, whatever the path. (A path exists: snake along the rows.)`
     },
     "p-penny": {
       kind: "practice", slug: "2021-smt-general-5",
@@ -505,14 +505,14 @@ $95$ days suffice. Each day Chris leaves out $2$ of the $20$ rooms, and room $i$
     "p-lame": {
       kind: "practice", slug: "2024-hmmt-february-combinatorics-2",
       answer: "43", prompt: "Enter the maximum number of cells.",
-      solution: String.raw`A lame king never stays in its column and moves at most one column sideways, so every move goes to a neighbouring column. Number the columns $1$ to $7$ and the rows $1$ to $7$ from the top. The king starts in column $1$, and the columns it visits alternate between odd and even. The even columns $2,4,6$ have $21$ cells, so the path visits at most $21$ cells in even columns and at most $22$ in odd columns (one more, since it starts in an odd column). So at most $43$ cells are visited.
+      solution: String.raw`A lame king never stays in its column and moves at most one column sideways, so every move goes to a neighboring column. Number the columns $1$ to $7$ and the rows $1$ to $7$ from the top. The king starts in column $1$, and the columns it visits alternate between odd and even. The even columns $2,4,6$ have $21$ cells, so the path visits at most $21$ cells in even columns and at most $22$ in odd columns (one more, since it starts in an odd column). So at most $43$ cells are visited.
 
 $43$ cells can be visited. Sweep columns $1$ and $2$ downward, row by row: $(1,1),(1,2),(2,1),(2,2),\dots,(7,1),(7,2)$, where each step is sideways or diagonally down. Step to $(7,3)$ and sweep columns $3$ and $4$ upward in the same way, ending at $(1,4)$; step to $(1,5)$ and sweep columns $5$ and $6$ downward, ending at $(7,6)$; then step to $(7,7)$. That is $14+14+14+1=43$ cells, so the answer is $\mathbf{43}$.`
     },
     "p-beetles": {
       kind: "practice", proof: true,
       problem: String.raw`A beetle sits on each square of a $5\times5$ board. At a signal every beetle crawls to a square that shares a side with its own. Prove that afterwards some square is empty.`,
-      solution: String.raw`Colour the board like a chessboard, with $13$ black squares (the corners' colour) and $12$ white. A beetle moving to a neighbouring square changes colour. So the $12$ beetles on white squares move to black squares, and they occupy at most $12$ of the $13$ black squares. The other black squares receive no beetle from a white square, and none from a black square either, since beetles on black squares move to white. So at least one black square is empty. $\square$`
+      solution: String.raw`Color the board like a chessboard, with $13$ black squares (the corners' color) and $12$ white. A beetle moving to a neighboring square changes color. So the $12$ beetles on white squares move to black squares, and they occupy at most $12$ of the $13$ black squares. The other black squares receive no beetle from a white square, and none from a black square either, since beetles on black squares move to white. So at least one black square is empty. $\square$`
     },
     "c-pie": {
       kind: "checkpoint",
@@ -626,9 +626,9 @@ The probability is $\frac{174}{512}=\frac{87}{256}$, and $100a+b=\mathbf{8956}$.
     "p-penta": {
       kind: "practice", slug: "2021-fall-amc-10b-23",
       answer: "D", prompt: "Choose the letter.",
-      solution: String.raw`Count the colourings of the $10$ segments with __no__ triangle of one colour. At each vertex, the four segments must split $2$ and $2$: if three had the same colour, say red, to $u,v,w$, then $uv$, $vw$, $uw$ would all be blue, or one of them red would complete a red triangle. So each colour class is a graph on $5$ vertices in which every vertex has degree $2$ with no triangle, which means a single $5$-cycle (C2.11).
+      solution: String.raw`Count the colorings of the $10$ segments with __no__ triangle of one color. At each vertex, the four segments must split $2$ and $2$: if three had the same color, say red, to $u,v,w$, then $uv$, $vw$, $uw$ would all be blue, or one of them red would complete a red triangle. So each color class is a graph on $5$ vertices in which every vertex has degree $2$ with no triangle, which means a single $5$-cycle (C2.11).
 
-The red segments form a $5$-cycle, and then the blue ones form the complementary $5$-cycle, which also has no triangle. There are $\frac{4!}2=12$ cycles through five labelled points, so $12$ colourings have no one-colour triangle. The probability is $1-\frac{12}{1024}=\frac{253}{256}$, choice __(D)__.`
+The red segments form a $5$-cycle, and then the blue ones form the complementary $5$-cycle, which also has no triangle. There are $\frac{4!}2=12$ cycles through five labeled points, so $12$ colorings have no one-color triangle. The probability is $1-\frac{12}{1024}=\frac{253}{256}$, choice __(D)__.`
     },
     "c-regions": {
       kind: "checkpoint",
@@ -694,9 +694,9 @@ The values of $a+b$ are all different, since the values of $a$ are less than $6$
     "p-rooks": {
       kind: "practice", slug: "2023-hmmt-november-general-5",
       answer: "14", prompt: "Enter the maximum k.",
-      solution: String.raw`__The bound.__ Along a row, rooks that see each other must have different colours, so the colours alternate. A row with $b$ black rooks therefore holds at most $b+1$ white ones. Summing over the $8$ rows, $k\le6+8=14$.
+      solution: String.raw`__The bound.__ Along a row, rooks that see each other must have different colors, so the colors alternate. A row with $b$ black rooks therefore holds at most $b+1$ white ones. Summing over the $8$ rows, $k\le6+8=14$.
 
-__The construction.__ Put the black rooks on the diagonal at $(i,i)$ for $i=2,\dots,7$ (row, column). In each of rows $2$ to $7$ put a white rook on each side of the black one, at $(i,i-1)$ and $(i,i+1)$, and add white rooks at $(1,2)$ and $(8,7)$. Rows $2$ to $7$ read white, black, white, and rows $1$ and $8$ hold one rook. Column $j$ for $2\le j\le7$ holds a white rook in row $j-1$, the black one in row $j$ and a white rook in row $j+1$; columns $1$ and $8$ hold one white rook each. So every rook sees only rooks of the other colour, and there are $12+2=14$ white rooks, so the maximum is $\mathbf{14}$.`
+__The construction.__ Put the black rooks on the diagonal at $(i,i)$ for $i=2,\dots,7$ (row, column). In each of rows $2$ to $7$ put a white rook on each side of the black one, at $(i,i-1)$ and $(i,i+1)$, and add white rooks at $(1,2)$ and $(8,7)$. Rows $2$ to $7$ read white, black, white, and rows $1$ and $8$ hold one rook. Column $j$ for $2\le j\le7$ holds a white rook in row $j-1$, the black one in row $j$ and a white rook in row $j+1$; columns $1$ and $8$ hold one white rook each. So every rook sees only rooks of the other color, and there are $12+2=14$ white rooks, so the maximum is $\mathbf{14}$.`
     },
     "p-regbound": {
       kind: "practice", proof: true,
@@ -707,28 +707,28 @@ The sum $2^{n-1}=\sum_{k=0}^{n-1}\binom{n-1}k$ has the same first five terms. Fo
     },
     "ex-ring": {
       kind: "example",
-      problem: String.raw`In how many ways can the $6$ sectors of a ring be coloured with $4$ colours so that neighbouring sectors have different colours? Answer by the recurrence of C2.5.2 and by inclusion–exclusion, and check both on a ring of $3$ sectors.`,
-      title: "Ring colourings two ways",
-      solution: String.raw`__By the recurrence.__ C2.5.2 gives $(k-1)^n+(-1)^n(k-1)$ colourings of a ring of $n$ sectors with $k$ colours: $3^6+3=732$.
+      problem: String.raw`In how many ways can the $6$ sectors of a ring be colored with $4$ colors so that neighboring sectors have different colors? Answer by the recurrence of C2.5.2 and by inclusion–exclusion, and check both on a ring of $3$ sectors.`,
+      title: "Ring colorings two ways",
+      solution: String.raw`__By the recurrence.__ C2.5.2 gives $(k-1)^n+(-1)^n(k-1)$ colorings of a ring of $n$ sectors with $k$ colors: $3^6+3=732$.
 
-__By inclusion–exclusion.__ Let $E_i$ be "sectors $i$ and $i+1$ agree", for the $6$ pairs of neighbours around the ring. Choose $j$ of the pairs to agree. If $j<6$, the chosen pairs glue the sectors into $6-j$ blocks (each agreement joins two neighbouring blocks, and with $j<6$ no cycle is closed), and the blocks can be coloured freely: $4^{6-j}$ colourings. If $j=6$, all sectors agree: $4$ colourings, not $4^0$. So
+__By inclusion–exclusion.__ Let $E_i$ be "sectors $i$ and $i+1$ agree", for the $6$ pairs of neighbors around the ring. Choose $j$ of the pairs to agree. If $j<6$, the chosen pairs glue the sectors into $6-j$ blocks (each agreement joins two neighboring blocks, and with $j<6$ no cycle is closed), and the blocks can be colored freely: $4^{6-j}$ colorings. If $j=6$, all sectors agree: $4$ colorings, not $4^0$. So
 $$\sum_{j=0}^{5}(-1)^j\binom6j4^{6-j}+4=(4-1)^6-1+4=732,$$
 using the binomial theorem for $(4-1)^6=\sum_{j=0}^6(-1)^j\binom6j4^{6-j}$, whose last term is $1$.
 
-__Check.__ For $3$ sectors every colouring uses three different colours: $4\cdot3\cdot2=24$. The recurrence gives $3^3-3=24$; inclusion–exclusion gives $4^3-3\cdot4^2+3\cdot4-4=24$.
+__Check.__ For $3$ sectors every coloring uses three different colors: $4\cdot3\cdot2=24$. The recurrence gives $3^3-3=24$; inclusion–exclusion gives $4^3-3\cdot4^2+3\cdot4-4=24$.
 
 __Comparison.__ The recurrence needed a second count (rows with equal ends); inclusion–exclusion needed only the observation that the agreements close a cycle exactly when all of them are chosen. Both give the general formula: the same computation with $n$ and $k$ gives $(k-1)^n-(-1)^n+(-1)^nk$.`
     },
     "c-ring4": {
       kind: "checkpoint",
-      q: String.raw`Check the formula on a small case by listing. In how many ways can a ring of $4$ sectors be coloured with $3$ colours so that neighbours differ?`,
-      answer: "18", prompt: "Enter the number of colourings.",
-      solution: String.raw`Sectors $1$ and $3$ are not neighbours. If they have the same colour ($3$ ways), sectors $2$ and $4$ each have $2$ choices: $12$. If they differ ($3\cdot2=6$ ways), sectors $2$ and $4$ must each take the third colour: $6$. In all $18$, and the formula gives $2^4+2=18$.`
+      q: String.raw`Check the formula on a small case by listing. In how many ways can a ring of $4$ sectors be colored with $3$ colors so that neighbors differ?`,
+      answer: "18", prompt: "Enter the number of colorings.",
+      solution: String.raw`Sectors $1$ and $3$ are not neighbors. If they have the same color ($3$ ways), sectors $2$ and $4$ each have $2$ choices: $12$. If they differ ($3\cdot2=6$ ways), sectors $2$ and $4$ must each take the third color: $6$. In all $18$, and the formula gives $2^4+2=18$.`
     },
     "ex-mulan": {
       kind: "example", slug: "2026-hmmt-november-theme-7",
       title: "Mark where the pattern changes",
-      solution: String.raw`__The bijection.__ Record each soldier's choice as $R$ (points right) or $L$ (points left). The first soldier must point right and the last left, so the record is a word of length $10$ that begins with $R$ and ends with $L$; the $8$ middle letters are free and equally likely, $2^8=256$ words. Two neighbours point at each other exactly where the word has $R$ followed by $L$, which is where a run of $R$'s ends.
+      solution: String.raw`__The bijection.__ Record each soldier's choice as $R$ (points right) or $L$ (points left). The first soldier must point right and the last left, so the record is a word of length $10$ that begins with $R$ and ends with $L$; the $8$ middle letters are free and equally likely, $2^8=256$ words. Two neighbors point at each other exactly where the word has $R$ followed by $L$, which is where a run of $R$'s ends.
 
 A word that begins with $R$ and ends with $L$ alternates runs $R,L,R,L,\dots,L$, and has as many $RL$'s as runs of $R$'s. With exactly $3$ runs of $R$'s it has $6$ runs, so $5$ places among the $9$ gaps between letters where the letter changes. Conversely, any $5$ of the $9$ gaps, with the first letter $R$, give such a word. So the words with exactly $3$ mutual pairs number $\binom95=126$.
 
@@ -736,7 +736,7 @@ The probability is $\frac{126}{256}=\mathbf{\dfrac{63}{128}}$.
 
 __Check.__ With $4$ soldiers, the words are $R??L$: $RRRL,RRLL,RLRL,RLLL$. One mutual pair for $3$ of them and two for $RLRL$. The bijection gives $\binom31=3$ words with one pair and $\binom33=1$ with two.
 
-__Comparison.__ A direct count would place the three mutual pairs and then the soldiers between them, with cases on what neighbours a pair; the bijection turns the whole problem into choosing $5$ gaps.`
+__Comparison.__ A direct count would place the three mutual pairs and then the soldiers between them, with cases on what neighbors a pair; the bijection turns the whole problem into choosing $5$ gaps.`
     },
     "ex-bmt13": {
       kind: "example", slug: "2013-bmt-discrete-math-8",
@@ -806,7 +806,7 @@ $$\begin{aligned}E&=\frac23\cdot1+\frac8{30}\cdot2+\frac2{30}\cdot6\\&=\frac{20+
       answer: "328", prompt: "Enter the number of patterns.",
       solution: String.raw`Look at the board column by column. A vertical domino makes a column whose two squares differ ($2$ ways). Two horizontal dominoes stacked in columns $i,i+1$ make either two differing columns, a pattern a pair of vertical dominoes also gives, or columns $(c,c)$ and $(\bar c,\bar c)$ with both squares of a column alike ($2$ ways).
 
-So a pattern is a sequence of units: a differing column ($2$ ways) or a pair of alike columns of opposite colours ($2$ ways). The decomposition is unique: reading from the left, an alike column must pair with the next column. If $a_n$ counts patterns of length $n$, then $a_n=2a_{n-1}+2a_{n-2}$ with $a_0=1$, $a_1=2$: $a_2=6$, $a_3=16$, $a_4=44$, $a_5=120$, $a_6=\mathbf{328}$.`
+So a pattern is a sequence of units: a differing column ($2$ ways) or a pair of alike columns of opposite colors ($2$ ways). The decomposition is unique: reading from the left, an alike column must pair with the next column. If $a_n$ counts patterns of length $n$, then $a_n=2a_{n-1}+2a_{n-2}$ with $a_0=1$, $a_1=2$: $a_2=6$, $a_3=16$, $a_4=44$, $a_5=120$, $a_6=\mathbf{328}$.`
     },
     "r-aime84": {
       kind: "practice", slug: "1984-aime-11",
@@ -826,7 +826,7 @@ So a pattern is a sequence of units: a differing column ($2$ ways) or a pair of 
     "r-pumac14": {
       kind: "practice", slug: "2014-pumac-division-b-combinatorics-7",
       answer: "916", prompt: "Enter the largest size.",
-      solution: String.raw`__A block of $11$.__ Among $11$ consecutive integers $x,\dots,x+10$, join two numbers if they differ by $4$ or $7$. Going $x\to x+4\to x+8\to x+1\to x+5\to x+9\to x+2\to x+6\to x+10\to x+3\to x+7\to x$, each step $+4$ or $-7$, visits all $11$ numbers in one cycle. A set with no two joined takes no two neighbours on an $11$-cycle, so at most $5$.
+      solution: String.raw`__A block of $11$.__ Among $11$ consecutive integers $x,\dots,x+10$, join two numbers if they differ by $4$ or $7$. Going $x\to x+4\to x+8\to x+1\to x+5\to x+9\to x+2\to x+6\to x+10\to x+3\to x+7\to x$, each step $+4$ or $-7$, visits all $11$ numbers in one cycle. A set with no two joined takes no two neighbors on an $11$-cycle, so at most $5$.
 
 __The bound.__ $2014=11\cdot183+1$. Cut $1,\dots,2013$ into $183$ blocks of $11$: at most $5\cdot183+1=916$ elements, counting $2014$.
 
@@ -877,9 +877,9 @@ In all $1+1+1+2+7+32=\mathbf{44}$.`
     "r-tiles": {
       kind: "practice", proof: true,
       problem: String.raw`Prove that a $10\times10$ board cannot be covered by $25$ tiles of size $1\times4$.`,
-      solution: String.raw`Number the rows and columns $0$ to $9$ and give the square $(i,j)$ the colour $(i+j)\bmod 4$. Four squares in a row or a column have four consecutive values of $i+j$, so every tile covers one square of each colour, and a covering would use $25$ squares of each colour.
+      solution: String.raw`Number the rows and columns $0$ to $9$ and give the square $(i,j)$ the color $(i+j)\bmod 4$. Four squares in a row or a column have four consecutive values of $i+j$, so every tile covers one square of each color, and a covering would use $25$ squares of each color.
 
-Count colour $1$. Among $0,\dots,9$ there are $3$ numbers $\equiv0$, $3$ numbers $\equiv1$, $2$ numbers $\equiv2$ and $2$ numbers $\equiv3$. The squares with $i+j\equiv1$ number $3\cdot3+3\cdot3+2\cdot2+2\cdot2=26\ne25$. So no covering exists. $\square$`
+Count color $1$. Among $0,\dots,9$ there are $3$ numbers $\equiv0$, $3$ numbers $\equiv1$, $2$ numbers $\equiv2$ and $2$ numbers $\equiv3$. The squares with $i+j\equiv1$ number $3\cdot3+3\cdot3+2\cdot2+2\cdot2=26\ne25$. So no covering exists. $\square$`
     },
     "ch-gcd": {
       kind: "practice", slug: "2026-hmmt-february-algebra-and-number-theory-6",
@@ -897,19 +897,19 @@ __The $2026$th smallest.__ Among $1,\dots,2100$ there are $\left\lfloor\frac{210
       kind: "practice", slug: "2025-pumac-division-a-combinatorics-5",
       answer: "2115", prompt: "Enter the sum.",
       hints: [String.raw`Number the places $1$ to $7$. What does a flip do to the number of $1$'s in odd places minus the number in even places?`],
-      solution: String.raw`__The invariant.__ A flip changes two neighbouring places, one odd and one even, in the same way. So $\delta=$ (number of $1$'s in odd places) $-$ (number in even places) never changes. For $1111000$, $\delta=2-2=0$.
+      solution: String.raw`__The invariant.__ A flip changes two neighboring places, one odd and one even, in the same way. So $\delta=$ (number of $1$'s in odd places) $-$ (number in even places) never changes. For $1111000$, $\delta=2-2=0$.
 
-__Every balanced string is reached.__ Moves can be undone, so it is enough to bring every string with $\delta=0$ to $0000000$. A $1$ followed by two $0$'s can jump: $100\to111\to001$. While any $1$ remains, $\delta=0$ puts $1$'s in places of both parities, so reading the $1$'s from left to right, two consecutive ones sit in places of different parity. The number of $0$'s between them is then even, so the left one jumps right, two places at a time, until the two are neighbours, and $11\to00$ removes both. Repeat.
+__Every balanced string is reached.__ Moves can be undone, so it is enough to bring every string with $\delta=0$ to $0000000$. A $1$ followed by two $0$'s can jump: $100\to111\to001$. While any $1$ remains, $\delta=0$ puts $1$'s in places of both parities, so reading the $1$'s from left to right, two consecutive ones sit in places of different parity. The number of $0$'s between them is then even, so the left one jumps right, two places at a time, until the two are neighbors, and $11\to00$ removes both. Repeat.
 
 __The sum.__ The balanced strings have $k$ ones in the $4$ odd places and $k$ in the $3$ even ones: $\sum_k\binom4k\binom3k=35$ strings. A given odd place holds a $1$ in $\sum_k\binom3{k-1}\binom3k=15$ of them, and a given even place in $\sum_k\binom4k\binom2{k-1}=20$. The odd places carry the values $64,16,4,1$ and the even ones $32,8,2$, so the sum is $15\cdot85+20\cdot42=\mathbf{2115}$.`
     },
     "ch-mmaths": {
       kind: "practice", slug: "2015-mmaths-individual-11",
       answer: "11", prompt: "Enter n.",
-      hints: [String.raw`Colour the coins with three colours so that every three mutually adjacent coins have different colours, and follow the number of heads of each colour.`, String.raw`For the converse, a triangle with $n+3$ coins on a side is a triangle with $n$ on a side and three more rows, and three rows can be cut into triangles of $3$ and of $6$ coins.`],
-      solution: String.raw`__Necessity.__ Colour the coin in row $r$ and place $c$ with colour $(c-2r)\bmod3$; three mutually adjacent coins get three different colours. A move turns one coin of each colour, so it changes each colour's number of heads by $\pm1$, and the parities of the differences between these numbers never change. At the start the heads are the colour classes; at the end there are none. So the three classes must have sizes of the same parity. For $n\equiv1\pmod3$ the sizes are $t+1,t,t$, and the goal is impossible. For $n\equiv0,2\pmod3$ the three sizes are equal.
+      hints: [String.raw`Color the coins with three colors so that every three mutually adjacent coins have different colors, and follow the number of heads of each color.`, String.raw`For the converse, a triangle with $n+3$ coins on a side is a triangle with $n$ on a side and three more rows, and three rows can be cut into triangles of $3$ and of $6$ coins.`],
+      solution: String.raw`__Necessity.__ Color the coin in row $r$ and place $c$ with color $(c-2r)\bmod3$; three mutually adjacent coins get three different colors. A move turns one coin of each color, so it changes each color's number of heads by $\pm1$, and the parities of the differences between these numbers never change. At the start the heads are the color classes; at the end there are none. So the three classes must have sizes of the same parity. For $n\equiv1\pmod3$ the sizes are $t+1,t,t$, and the goal is impossible. For $n\equiv0,2\pmod3$ the three sizes are equal.
 
-__Sufficiency for $n\equiv0,2$.__ Turning the coins of a triangle with $2$ on a side takes one move; a triangle with $3$ on a side takes four moves (its four small triangles), which turn the corners once and the middles three times. Now a triangle with $n+3$ on a side is one with $n$ on a side above three more rows, of $n+1$, $n+2$ and $n+3$ coins. Cut a triangle with $3$ on a side from the left end of the three rows. What remains is a band three rows deep and $n$ coins long, each row starting one place further right than the row above; call the three coins that lie directly under one another, each one place to the right of the one above it, a column. Two neighbouring columns split into two triangles of $3$ coins (the top two coins of the left column with the top coin of the right one, and the rest), and three neighbouring columns split into a triangle with $3$ on a side and a triangle of $3$ coins. Since $n\ge2$ is a sum of $2$'s and $3$'s, the band, and so the three new rows, can be turned. By induction from $n=2$ and $n=3$, every $n\equiv0,2\pmod3$ works.
+__Sufficiency for $n\equiv0,2$.__ Turning the coins of a triangle with $2$ on a side takes one move; a triangle with $3$ on a side takes four moves (its four small triangles), which turn the corners once and the middles three times. Now a triangle with $n+3$ on a side is one with $n$ on a side above three more rows, of $n+1$, $n+2$ and $n+3$ coins. Cut a triangle with $3$ on a side from the left end of the three rows. What remains is a band three rows deep and $n$ coins long, each row starting one place further right than the row above; call the three coins that lie directly under one another, each one place to the right of the one above it, a column. Two neighboring columns split into two triangles of $3$ coins (the top two coins of the left column with the top coin of the right one, and the rest), and three neighboring columns split into a triangle with $3$ on a side and a triangle of $3$ coins. Since $n\ge2$ is a sum of $2$'s and $3$'s, the band, and so the three new rows, can be turned. By induction from $n=2$ and $n=3$, every $n\equiv0,2\pmod3$ works.
 
 The good values are $2,3,5,6,8,9,11,\dots$, and the seventh is $\mathbf{11}$.`
     },

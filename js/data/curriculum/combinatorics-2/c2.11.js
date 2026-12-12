@@ -12,20 +12,20 @@ Now try seven people, each shaking hands with exactly three of the others. Every
 
 The argument never used who the people were or how they stood, only which pairs shook hands. Drawing each person as a point and each handshake as a line joining two points gives a __graph__, and a surprising number of problems are about nothing else: friendships, roads between towns, doors between rooms, games in a round robin, the edges of a polyhedron. This chapter is a first course in graphs, with the theorems that contest problems lean on and their proofs.
 
-Section C2.11.1 sets up the language and proves the handshake lemma. Section C2.11.2 moves around a graph: walks, paths, distances, components, and the conditions for tracing every edge once. Section C2.11.3 studies trees, the connected graphs with as few edges as possible. Section C2.11.4 splits vertices into two sides and colours them. Section C2.11.5 draws graphs in the plane and proves Euler's formula $V-E+F=2$. Section C2.11.6 counts walks with the adjacency matrix. Section C2.11.7 proves Euler's theorem on tracing edges and shows how to rule out a route through every vertex. Section C2.11.8 records round robins and knockouts as graphs.
+Section C2.11.1 sets up the language and proves the handshake lemma. Section C2.11.2 moves around a graph: walks, paths, distances, components, and the conditions for tracing every edge once. Section C2.11.3 studies trees, the connected graphs with as few edges as possible. Section C2.11.4 splits vertices into two sides and colors them. Section C2.11.5 draws graphs in the plane and proves Euler's formula $V-E+F=2$. Section C2.11.6 counts walks with the adjacency matrix. Section C2.11.7 proves Euler's theorem on tracing edges and shows how to rule out a route through every vertex. Section C2.11.8 records round robins and knockouts as graphs.
 
 ### What you need
 
 - Double counting (C2.3.2) and the cycle type of a permutation (C2.3.6).
 - The pigeonhole principle and induction on a largest or smallest object (C2.4.1, C2.4.3).
-- Counting walks step by step (C2.5.3), colourings of a ring (C2.5.2), merging states and the transfer matrix (C2.6.2, C2.6.6).
+- Counting walks step by step (C2.5.3), colorings of a ring (C2.5.2), merging states and the transfer matrix (C2.6.2, C2.6.6).
 - Inclusion and exclusion (C2.2) and indicator variables (C2.10.1), for a few probability questions.
 - Polyhedra and their faces, edges and vertices (Geometry I).`
   },
   sections: {
     "C2.11.1": {
-      body: String.raw`:::definition def-graph | Graph | simple graph; vertex; edge; adjacent; neighbour; degree
-A __graph__ $G$ consists of a finite set $V$ of __vertices__ and a set $E$ of __edges__, each edge an unordered pair $\{u,v\}$ of distinct vertices, written $uv$. Then $u$ and $v$ are __adjacent__, or __neighbours__, and the edge $uv$ is __incident__ to each of them. The __degree__ $\deg v$ of a vertex $v$ is the number of edges incident to it, that is, the number of its neighbours.
+      body: String.raw`:::definition def-graph | Graph | simple graph; vertex; edge; adjacent; neighbor; degree
+A __graph__ $G$ consists of a finite set $V$ of __vertices__ and a set $E$ of __edges__, each edge an unordered pair $\{u,v\}$ of distinct vertices, written $uv$. Then $u$ and $v$ are __adjacent__, or __neighbours__, and the edge $uv$ is __incident__ to each of them. The __degree__ $\deg v$ of a vertex $v$ is the number of edges incident to it, that is, the number of its neighbors.
 :::
 
 These graphs are __simple__: no edge joins a vertex to itself (a __loop__), and no two edges join the same pair (__multiple edges__). When a problem needs multiple edges, two roads between the same two towns, we say __multigraph__. In a __directed graph__ each edge is an ordered pair, drawn as an arrow, as in the state graphs of C2.6. Unless we say otherwise, a graph is simple.
@@ -53,7 +53,7 @@ __Proof.__ By {{ref:thm-handshake}} the sum of all the degrees is even. The vert
 
 The list of the degrees is the graph's __degree sequence__. Not every list of nonnegative integers is one. An odd sum is ruled out by {{ref:thm-handshake}}, but a list with an even sum can fail too. On six vertices the list $5,5,4,3,2,1$ has sum $20$, yet the two vertices of degree $5$ are each adjacent to all the others, so every vertex has degree at least $2$, and no vertex can have degree $1$.
 
-To reconstruct a graph from its degrees, start at the extremes. A vertex of degree $n-1$ in a graph with $n$ vertices is adjacent to every other vertex. A vertex of degree $0$ is adjacent to none, and one of degree $1$ has a single neighbour, which other degrees may force. Each forced edge lowers the degrees still to be found, and the reasoning repeats.
+To reconstruct a graph from its degrees, start at the extremes. A vertex of degree $n-1$ in a graph with $n$ vertices is adjacent to every other vertex. A vertex of degree $0$ is adjacent to none, and one of degree $1$ has a single neighbor, which other degrees may force. Each forced edge lowers the degrees still to be found, and the reasoning repeats.
 
 {{item:ex-gim25}}
 
@@ -159,13 +159,13 @@ A __forest__ is a graph with no cycle. A __tree__ is a connected forest. A __lea
 Every tree with at least two vertices has at least two leaves.
 :::
 
-__Proof.__ Take a longest path $v_0v_1\dots v_k$ in the tree (C2.4.3); since the tree is connected and has an edge, $k\ge1$. Every neighbour of $v_0$ lies on the path, since otherwise the path could be extended. A neighbour $v_i$ with $i\ge2$ would close the cycle $v_0v_1\dots v_iv_0$. So $v_1$ is the only neighbour of $v_0$, and $v_0$ is a leaf. By the same argument, so is $v_k$. $\square$
+__Proof.__ Take a longest path $v_0v_1\dots v_k$ in the tree (C2.4.3); since the tree is connected and has an edge, $k\ge1$. Every neighbor of $v_0$ lies on the path, since otherwise the path could be extended. A neighbor $v_i$ with $i\ge2$ would close the cycle $v_0v_1\dots v_iv_0$. So $v_1$ is the only neighbor of $v_0$, and $v_0$ is a leaf. By the same argument, so is $v_k$. $\square$
 
 :::theorem thm-tree | Edges of a tree | a tree has n-1 edges; leaf removal
 A tree with $n$ vertices has $n-1$ edges.
 :::
 
-__Proof.__ By induction on $n$; a tree with one vertex has no edge. For $n\ge2$, take a leaf $\ell$ ({{ref:lem-leaves}}) and delete it with its edge. What remains has no cycle. It is connected, because a path between two other vertices never passes through $\ell$: a vertex in the middle of a path has two neighbours on it, and $\ell$ has only one. So it is a tree with $n-1$ vertices, with $n-2$ edges by induction, and the tree had $n-1$. $\square$
+__Proof.__ By induction on $n$; a tree with one vertex has no edge. For $n\ge2$, take a leaf $\ell$ ({{ref:lem-leaves}}) and delete it with its edge. What remains has no cycle. It is connected, because a path between two other vertices never passes through $\ell$: a vertex in the middle of a path has two neighbors on it, and $\ell$ has only one. So it is a tree with $n-1$ vertices, with $n-2$ edges by induction, and the tree had $n-1$. $\square$
 
 Removing leaves one at a time is the standard way to argue about trees by induction. For graphs that may be disconnected, counting the components gives more.
 
@@ -218,11 +218,11 @@ Choosing a vertex $r$ of a tree as its __root__ orders the tree. Every other ver
 {{item:p-amc26a}}`
     },
     "C2.11.4": {
-      body: String.raw`:::definition def-bip | Bipartite graph | bipartite; sides of a bipartite graph; complete bipartite graph; two-colouring
-A graph is __bipartite__ if its vertices can be split into two sets $X$ and $Y$, its __sides__, so that every edge joins a vertex of $X$ to a vertex of $Y$. Equivalently, its vertices can be coloured black and white so that adjacent vertices have different colours. The __complete bipartite graph__ $K_{a,b}$ has sides of sizes $a$ and $b$ and all $ab$ edges between them.
+      body: String.raw`:::definition def-bip | Bipartite graph | bipartite; sides of a bipartite graph; complete bipartite graph; two-coloring
+A graph is __bipartite__ if its vertices can be split into two sets $X$ and $Y$, its __sides__, so that every edge joins a vertex of $X$ to a vertex of $Y$. Equivalently, its vertices can be colored black and white so that adjacent vertices have different colors. The __complete bipartite graph__ $K_{a,b}$ has sides of sizes $a$ and $b$ and all $ab$ edges between them.
 :::
 
-Grids are bipartite. Colour the point or cell $(i,j)$ by the parity of $i+j$, as on a chessboard ({{ref:fig:grid}}); a step to a neighbour changes $i$ or $j$ by $1$, so it changes the colour. The cube is bipartite in the same way: label its vertices by strings of three bits, adjacent when they differ in one place, and colour them by the parity of the number of $1$s.
+Grids are bipartite. Color the point or cell $(i,j)$ by the parity of $i+j$, as on a chessboard ({{ref:fig:grid}}); a step to a neighbor changes $i$ or $j$ by $1$, so it changes the color. The cube is bipartite in the same way: label its vertices by strings of three bits, adjacent when they differ in one place, and color them by the parity of the number of $1$s.
 
 {{fig:grid}}
 
@@ -246,21 +246,21 @@ The proof shows how to find the sides: in each component, the parity of the dist
 
 {{item:c-bip}}
 
-### Colouring
+### Coloring
 
-:::definition def-colour | Proper colouring and chromatic number | proper colouring; chromatic number; clique
-A __proper colouring__ of a graph with $k$ colours gives each vertex one of $k$ colours so that adjacent vertices have different colours. The __chromatic number__ $\chi(G)$ is the least $k$ for which one exists. A __clique__ is a set of vertices that are pairwise adjacent.
+:::definition def-color | Proper coloring and chromatic number | proper coloring; chromatic number; clique
+A __proper colouring__ of a graph with $k$ colors gives each vertex one of $k$ colors so that adjacent vertices have different colors. The __chromatic number__ $\chi(G)$ is the least $k$ for which one exists. A __clique__ is a set of vertices that are pairwise adjacent.
 :::
 
-So $\chi(G)\le2$ exactly when $G$ is bipartite. A lower bound for $\chi(G)$ comes from a small piece that already needs many colours: a clique of $k$ vertices needs $k$ colours, and an odd cycle needs $3$. An upper bound comes from a colouring that you exhibit, or from the following bound, which costs nothing.
+So $\chi(G)\le2$ exactly when $G$ is bipartite. A lower bound for $\chi(G)$ comes from a small piece that already needs many colors: a clique of $k$ vertices needs $k$ colors, and an odd cycle needs $3$. An upper bound comes from a coloring that you exhibit, or from the following bound, which costs nothing.
 
-:::theorem thm-greedy | The greedy bound | greedy colouring; chromatic number at most maximum degree plus one
+:::theorem thm-greedy | The greedy bound | greedy coloring; chromatic number at most maximum degree plus one
 If every vertex of $G$ has degree at most $\Delta$, then $\chi(G)\le\Delta+1$.
 :::
 
-__Proof.__ Colour the vertices one at a time, in any order, from $\Delta+1$ colours. When a vertex's turn comes, its at most $\Delta$ neighbours use at most $\Delta$ colours, so a colour is free for it. $\square$
+__Proof.__ Color the vertices one at a time, in any order, from $\Delta+1$ colors. When a vertex's turn comes, its at most $\Delta$ neighbors use at most $\Delta$ colors, so a color is free for it. $\square$
 
-The bound can be far from the truth: a star with one centre and $100$ leaves has $\Delta=100$ and $\chi=2$. Finding $\chi(G)$ means matching a lower bound with a colouring. Counting the colourings is a different question, already answered for a ring of positions in C2.5.2.
+The bound can be far from the truth: a star with one center and $100$ leaves has $\Delta=100$ and $\chi=2$. Finding $\chi(G)$ means matching a lower bound with a coloring. Counting the colorings is a different question, already answered for a ring of positions in C2.5.2.
 
 {{item:c-chrom}}
 
@@ -274,13 +274,13 @@ A __matching__ is a set of edges no two of which share a vertex. It __covers__ t
 
 A tiling of a board by dominoes is a perfect matching of the grid graph of its cells. Assigning people to tasks, each to a task they can do, is a matching in the bipartite graph whose sides are the people and the tasks.
 
-:::lemma lem-match | The neighbour count | neighbourhood condition for matchings; obstruction to a perfect matching
-Let $G$ be bipartite with sides $X$ and $Y$. If a matching covers $X$, then every set $S\subseteq X$ has at least $|S|$ neighbours in $Y$. In particular, a perfect matching requires $|X|=|Y|$.
+:::lemma lem-match | The neighbor count | neighborhood condition for matchings; obstruction to a perfect matching
+Let $G$ be bipartite with sides $X$ and $Y$. If a matching covers $X$, then every set $S\subseteq X$ has at least $|S|$ neighbors in $Y$. In particular, a perfect matching requires $|X|=|Y|$.
 :::
 
-__Proof.__ The matching pairs the vertices of $S$ with $|S|$ different vertices of $Y$, all neighbours of $S$. For a perfect matching, take $S=X$ and the same argument from $Y$'s side. $\square$
+__Proof.__ The matching pairs the vertices of $S$ with $|S|$ different vertices of $Y$, all neighbors of $S$. For a perfect matching, take $S=X$ and the same argument from $Y$'s side. $\square$
 
-This is the chessboard argument of C2.4.4: a board with two opposite corners removed has $32$ cells of one colour and $30$ of the other, so its grid graph has no perfect matching. The converse of the lemma, that the neighbour condition always allows a matching covering $X$, is Hall's theorem; Volume III proves it.
+This is the chessboard argument of C2.4.4: a board with two opposite corners removed has $32$ cells of one color and $30$ of the other, so its grid graph has no perfect matching. The converse of the lemma, that the neighbor condition always allows a matching covering $X$, is Hall's theorem; Volume III proves it.
 
 {{item:ex-hmmt03}}
 
@@ -375,7 +375,7 @@ $A$ is symmetric, its diagonal is zero, and its row sums are the degrees.
 For every $k\ge0$, the entry $(A^k)_{ij}$ is the number of walks of length $k$ from $v_i$ to $v_j$.
 :::
 
-__Proof.__ $A$ is the transfer matrix (C2.6.6) of the state graph whose states are the vertices, with one arrow each way along every edge, so this is the transfer-matrix theorem. Directly: a walk of length $k+1$ to $v_j$ is a walk of length $k$ to some neighbour $v_l$ of $v_j$, followed by the edge $v_lv_j$, so the counts satisfy $(A^{k+1})_{ij}=\sum_l(A^k)_{il}A_{lj}$, which is the rule for multiplying matrices. $\square$
+__Proof.__ $A$ is the transfer matrix (C2.6.6) of the state graph whose states are the vertices, with one arrow each way along every edge, so this is the transfer-matrix theorem. Directly: a walk of length $k+1$ to $v_j$ is a walk of length $k$ to some neighbor $v_l$ of $v_j$, followed by the edge $v_lv_j$, so the counts satisfy $(A^{k+1})_{ij}=\sum_l(A^k)_{il}A_{lj}$, which is the rule for multiplying matrices. $\square$
 
 {{item:c-k4}}
 
@@ -385,7 +385,7 @@ The diagonal entries count closed walks, and the short ones see the structure of
 $(A^2)_{ii}=\deg v_i$, so $\operatorname{tr}A^2=2|E|$. $(A^3)_{ii}$ is twice the number of triangles containing $v_i$, so $\operatorname{tr}A^3$ is six times the number of triangles.
 :::
 
-__Proof.__ A closed walk of length $2$ from $v_i$ goes to a neighbour and back, one for each neighbour. A closed walk of length $3$ from $v_i$ is $v_i,x,y,v_i$ with $x$ and $y$ distinct neighbours of $v_i$ that are adjacent to each other: a triangle through $v_i$, traversed in one of its two directions. Summing over $i$, each triangle is counted at each of its $3$ vertices in $2$ directions. $\square$
+__Proof.__ A closed walk of length $2$ from $v_i$ goes to a neighbor and back, one for each neighbor. A closed walk of length $3$ from $v_i$ is $v_i,x,y,v_i$ with $x$ and $y$ distinct neighbors of $v_i$ that are adjacent to each other: a triangle through $v_i$, traversed in one of its two directions. Summing over $i$, each triangle is counted at each of its $3$ vertices in $2$ directions. $\square$
 
 {{item:c-octa3}}
 
@@ -405,7 +405,7 @@ Here is the third way for the complete graph $K_n$. Its adjacency matrix is $A=J
 $$\begin{aligned}(J-I)^k&=(-1)^kI+\sum_{m=1}^{k}\binom km n^{m-1}(-1)^{k-m}J\\&=(-1)^kI+\frac{(n-1)^k-(-1)^k}{n}J.\end{aligned}$$
 So in $K_n$ the number of closed walks of length $k$ from a vertex, and of walks of length $k$ between two different vertices, are
 $$\frac{(n-1)^k+(n-1)(-1)^k}{n},\qquad\frac{(n-1)^k-(-1)^k}{n}.$$
-A closed walk of length $k$ in $K_n$ is the same as a colouring of a ring of $k$ positions with $n$ colours, neighbours different, and indeed $n$ times the first count is the ring formula of C2.5.2.
+A closed walk of length $k$ in $K_n$ is the same as a coloring of a ring of $k$ positions with $n$ colors, neighbors different, and indeed $n$ times the first count is the ring formula of C2.5.2.
 
 {{item:ex-smt11}}
 
@@ -448,9 +448,9 @@ Enough: add a new vertex $z$ joined to all $2k$ odd vertices. Every degree is no
 
 ### Ruling out a Hamilton path
 
-There is no degree test for Hamilton paths. The cube has every degree equal to $3$, so it has no Euler trail at all, yet it has a Hamilton cycle. To show that a Hamilton path exists, exhibit one; to show that none exists, find an obstruction. The two that contests use most are a count of colours and a count of pieces.
+There is no degree test for Hamilton paths. The cube has every degree equal to $3$, so it has no Euler trail at all, yet it has a Hamilton cycle. To show that a Hamilton path exists, exhibit one; to show that none exists, find an obstruction. The two that contests use most are a count of colors and a count of pieces.
 
-:::lemma lem-hamimb | Colour count for Hamilton paths | bipartite imbalance; colour count for Hamilton paths
+:::lemma lem-hamimb | Color count for Hamilton paths | bipartite imbalance; color count for Hamilton paths
 Let $G$ be bipartite with sides $X$ and $Y$. A Hamilton cycle requires $|X|=|Y|$. A Hamilton path requires $\bigl||X|-|Y|\bigr|\le1$; if $|X|=|Y|+1$ it starts and ends in $X$, and if $|X|=|Y|$ it starts and ends on different sides.
 :::
 
@@ -513,7 +513,7 @@ For a tournament on $n$ players, the following are equivalent.
 2. The players can be ranked so that each beat every player below it.
 3. The scores are $0,1,\dots,n-1$.
 
-There are $n!$ such tournaments on $n$ labelled players.
+There are $n!$ such tournaments on $n$ labeled players.
 :::
 
 __Proof.__ From 1 to 2: let $v$ have the largest score. If some $u$ beat $v$, then $u$ also beat every player $w$ that $v$ beat, since otherwise $u,v,w$ would be cyclic; so $s_u\ge s_v+1$, which is impossible. So $v$ beat everyone; rank $v$ first and continue with the other $n-1$ players by induction. From 2 to 3: the player ranked $j$-th from the bottom beat exactly $j-1$ players. From 3 to 1: by {{ref:thm-cyclic}} and the hockey-stick identity (C2.3), the number of cyclic triangles is $\binom n3-\sum_{j=0}^{n-1}\binom j2=0$. A ranking determines the tournament and the tournament determines the ranking, which gives $n!$. $\square$
@@ -557,7 +557,7 @@ In a knockout tournament every game eliminates exactly one player, and every pla
 - A graph records which pairs are related. The handshake lemma $\sum\deg v=2|E|$ ({{ref:thm-handshake}}) makes the number of odd-degree vertices even. Reconstruct graphs from their extreme degrees; pass to the complement when the graph is crowded.
 - Walks, trails, paths and cycles ({{ref:def-walk}}); components and distances, found layer by layer ({{ref:def-conn}}).
 - A tree has $n-1$ edges; a graph with $c$ components has at least $n-c$, with equality exactly when it has no cycle ({{ref:thm-forest}}). Every connected graph has a spanning tree.
-- Bipartite is the same as no odd cycle ({{ref:thm-bip}}); colour by the parity of the distance. Colour counts obstruct matchings and Hamilton paths ({{ref:lem-match}}, {{ref:lem-hamimb}}).
+- Bipartite is the same as no odd cycle ({{ref:thm-bip}}); color by the parity of the distance. Color counts obstruct matchings and Hamilton paths ({{ref:lem-match}}, {{ref:lem-hamimb}}).
 - Euler's formula $V-E+F=2$ ({{ref:thm-eulerf}}), with $2E\ge3F$, bounds a planar graph by $E\le3V-6$, and $E\le2V-4$ without triangles; $K_5$ and $K_{3,3}$ are not planar.
 - $(A^k)_{ij}$ counts walks ({{ref:thm-adjwalks}}); traces count edges and triangles.
 - An Euler circuit exists exactly when all degrees are even and the edges are connected ({{ref:thm-euler}}). Hamilton paths have obstructions, not a test.
@@ -574,7 +574,7 @@ In a knockout tournament every game eliminates exactly one player, and every pla
 
 ### Where this leads
 
-Chapter C2.12 mixes these tools with the rest of the volume in problems that carry no label. Volume III proves Hall's theorem, the converse of {{ref:lem-match}}, and goes on to extremal graph theory (how many edges force a triangle, a clique or a cycle), Ramsey's theorem and colouring of planar graphs.
+Chapter C2.12 mixes these tools with the rest of the volume in problems that carry no label. Volume III proves Hall's theorem, the converse of {{ref:lem-match}}, and goes on to extremal graph theory (how many edges force a triangle, a clique or a cycle), Ramsey's theorem and coloring of planar graphs.
 
 Short reference versions: [[handshake-lemma]], [[eulerian-paths]], [[tree-basics]], [[graph-coloring]], [[eulers-polyhedron-formula]], [[round-robin-tournaments]], [[coloring-arguments]] and [[turans-theorem]].`
   },
@@ -605,13 +605,13 @@ Person $3$'s friends are $5$, $7$ and $8$, with sum $20$.`
     "ex-amc12a": {
       kind: "example", slug: "2012-amc-10a-23",
       title: "Everyone with the same number of friends",
-      solution: String.raw`__The model.__ We count graphs on six labelled vertices in which every vertex has the same degree $d$. "Some, but not all" rules out $d=0$ and $d=5$, so $1\le d\le4$.
+      solution: String.raw`__The model.__ We count graphs on six labeled vertices in which every vertex has the same degree $d$. "Some, but not all" rules out $d=0$ and $d=5$, so $1\le d\le4$.
 
 __Complements.__ A graph is $d$-regular exactly when its complement is $(5-d)$-regular, and complementing is a bijection. So the $4$-regular graphs are as many as the $1$-regular ones, and the $3$-regular as the $2$-regular.
 
 __$d=1$.__ The friendships pair the six people off: $5\cdot3\cdot1=15$ ways.
 
-__$d=2$.__ A $2$-regular graph splits into cycles: start anywhere and keep walking, and with every degree $2$ the walk must close up. Six vertices give either one $6$-cycle or two triangles. Arranging six labelled vertices in a cycle, up to rotation and reflection, can be done in $\frac{5!}2=60$ ways; splitting them into two triangles in $\frac12\binom63=10$. So there are $70$.
+__$d=2$.__ A $2$-regular graph splits into cycles: start anywhere and keep walking, and with every degree $2$ the walk must close up. Six vertices give either one $6$-cycle or two triangles. Arranging six labeled vertices in a cycle, up to rotation and reflection, can be done in $\frac{5!}2=60$ ways; splitting them into two triangles in $\frac12\binom63=10$. So there are $70$.
 
 __Total.__ $2(15+70)=170$: (B).`
     },
@@ -660,7 +660,7 @@ __Total.__ $2(15+70)=170$: (B).`
     "ex-amc23": {
       kind: "example", slug: "2023-amc-10a-25",
       title: "Distances on an icosahedron",
-      solution: String.raw`__Layers.__ Fix a vertex $R$ of the icosahedron. Its $5$ neighbours are at distance $1$. The opposite vertex is joined to the other $5$, and these are at distance $2$, each being a neighbour of a neighbour of $R$. The opposite vertex is at distance $3$. So, besides $R$, there are $5$, $5$ and $1$ vertices at distances $1$, $2$, $3$.
+      solution: String.raw`__Layers.__ Fix a vertex $R$ of the icosahedron. Its $5$ neighbors are at distance $1$. The opposite vertex is joined to the other $5$, and these are at distance $2$, each being a neighbor of a neighbor of $R$. The opposite vertex is at distance $3$. So, besides $R$, there are $5$, $5$ and $1$ vertices at distances $1$, $2$, $3$.
 
 __Symmetry.__ Exchanging $Q$ and $S$ does not change the probabilities, so $P(d(Q,R)>d(R,S))=P(d(Q,R)<d(R,S))$, and each is $\frac{1-p}2$, where $p$ is the probability of a tie.
 
@@ -687,7 +687,7 @@ The total is $4+12=16$: (D).`
     "p-hmmt22": {
       kind: "practice", slug: "2022-hmmt-november-general-5",
       answer: "257", prompt: "Enter the number of ways.",
-      solution: String.raw`Pair each room with the room opposite it: $10$ with $20$, $11$ with $1$, and so on, giving ten pairs that we place in order $0,1,\dots,9$ around the circle (pair $j$ is $\{10+j,j\}$, pair $0$ being $\{10,20\}$). A clockwise step moves to the next pair, and a move across the centre stays in the same pair.
+      solution: String.raw`Pair each room with the room opposite it: $10$ with $20$, $11$ with $1$, and so on, giving ten pairs that we place in order $0,1,\dots,9$ around the circle (pair $j$ is $\{10+j,j\}$, pair $0$ being $\{10,20\}$). A clockwise step moves to the next pair, and a move across the center stays in the same pair.
 
 One route goes straight across, from $10$ to $20$. Any other route starts with the step to $11$ and must come back to pair $0$, which it can reach only by a clockwise step from pair $9$. It passes the pairs $1,2,\dots,9$ in order, crossing within each pair or not: it cannot go around a second time, because the only way back into pair $0$ that avoids $10$ is to arrive at $20$, which ends the route. Going clockwise from $19$ leads to $20$, and from $9$ leads back to $10$, which is forbidden. So the route must be in room $19$ at pair $9$: it started on the side of $10,11,\dots,19$ and must cross an even number of times among the $9$ pairs. That is $2^8=256$ choices.
 
@@ -696,7 +696,7 @@ The total is $1+256=257$.`
     "p-ahsme57": {
       kind: "practice", slug: "1957-ahsme-17",
       answer: "A", prompt: "Choose the letter.",
-      solution: String.raw`The cube has $8$ vertices. Before it reaches a vertex a second time, the fly arrives only at new vertices, at most $7$ of them, and then makes one more move: at most $8$ edges, $24$ inches. A Hamilton cycle ({{ref:def-ham}}) attains this: with vertices labelled by three bits, $000,001,011,010,110,111,101,100$ and back to $000$. So the answer is $24$ inches: (A).`
+      solution: String.raw`The cube has $8$ vertices. Before it reaches a vertex a second time, the fly arrives only at new vertices, at most $7$ of them, and then makes one more move: at most $8$ edges, $24$ inches. A Hamilton cycle ({{ref:def-ham}}) attains this: with vertices labeled by three bits, $000,001,011,010,110,111,101,100$ and back to $000$. So the answer is $24$ inches: (A).`
     },
     "c-forest": {
       kind: "checkpoint",
@@ -761,43 +761,43 @@ The answer is (C).`
       q: String.raw`Which of these graphs is not bipartite?`,
       choices: [String.raw`The vertices and edges of a cube`, String.raw`A cycle of length $10$`, String.raw`The grid graph of a $3\times5$ board`, String.raw`$K_4$ with one edge removed`],
       answer: "D",
-      solution: String.raw`$K_4$ with one edge removed still contains a triangle, an odd cycle, so by {{ref:thm-bip}} it is not bipartite. The cube and the grid are coloured by parity, and a cycle of even length alternates.`
+      solution: String.raw`$K_4$ with one edge removed still contains a triangle, an odd cycle, so by {{ref:thm-bip}} it is not bipartite. The cube and the grid are colored by parity, and a cycle of even length alternates.`
     },
     "c-chrom": {
       kind: "checkpoint",
       q: String.raw`What is the chromatic number of a cycle of length $7$?`,
       answer: "3",
-      solution: String.raw`An odd cycle is not bipartite ({{ref:thm-bip}}), so it needs at least $3$ colours. Colour the vertices $1,2,1,2,1,2,3$ in order around the cycle: $3$ colours suffice.`
+      solution: String.raw`An odd cycle is not bipartite ({{ref:thm-bip}}), so it needs at least $3$ colors. Color the vertices $1,2,1,2,1,2,3$ in order around the cycle: $3$ colors suffice.`
     },
     "ex-bmt16": {
       kind: "example", slug: "2016-bmt-discrete-math-7",
-      title: "Colouring the divisibility graph",
-      solution: String.raw`__A lower bound.__ The numbers $1,2,4,\dots,512$ each divide the next, so they are pairwise adjacent: a clique of $10$ vertices, which needs $10$ colours.
+      title: "Coloring the divisibility graph",
+      solution: String.raw`__A lower bound.__ The numbers $1,2,4,\dots,512$ each divide the next, so they are pairwise adjacent: a clique of $10$ vertices, which needs $10$ colors.
 
-__A colouring.__ Colour $n$ by $\Omega(n)$, the number of prime factors of $n$ counted with multiplicity. If $i$ divides $j$ and $i<j$, then $j=i\cdot m$ with $m>1$, so $\Omega(j)=\Omega(i)+\Omega(m)>\Omega(i)$: adjacent vertices get different colours. For $n\le1000$ we have $\Omega(n)\le9$, since $2^{10}>1000$, so the colours are $0,1,\dots,9$.
+__A coloring.__ Color $n$ by $\Omega(n)$, the number of prime factors of $n$ counted with multiplicity. If $i$ divides $j$ and $i<j$, then $j=i\cdot m$ with $m>1$, so $\Omega(j)=\Omega(i)+\Omega(m)>\Omega(i)$: adjacent vertices get different colors. For $n\le1000$ we have $\Omega(n)\le9$, since $2^{10}>1000$, so the colors are $0,1,\dots,9$.
 
-The lower bound and the colouring agree: the chromatic number is $10$.`
+The lower bound and the coloring agree: the chromatic number is $10$.`
     },
     "ex-hmmt03": {
       kind: "example", slug: "2003-hmmt-february-combinatorics-6",
       title: "Everyone moves one seat",
-      solution: String.raw`__Colour the room.__ Colour the $35$ chairs like a chessboard with the corners black: $18$ black and $17$ white. The centre chair, in row $3$ and column $4$, is white, so the students sit on $18$ black chairs and $16$ white ones.
+      solution: String.raw`__Colour the room.__ Color the $35$ chairs like a chessboard with the corners black: $18$ black and $17$ white. The center chair, in row $3$ and column $4$, is white, so the students sit on $18$ black chairs and $16$ white ones.
 
-__The obstruction.__ A move to an adjacent chair changes the colour ({{ref:def-bip}}). So the $18$ students now on black chairs must move to $18$ different white chairs. There are only $17$ white chairs, the empty centre included. By {{ref:lem-match}} there is no such reassignment, and the number of ways is $0$.`
+__The obstruction.__ A move to an adjacent chair changes the color ({{ref:def-bip}}). So the $18$ students now on black chairs must move to $18$ different white chairs. There are only $17$ white chairs, the empty center included. By {{ref:lem-match}} there is no such reassignment, and the number of ways is $0$.`
     },
     "p-amc11": {
       kind: "practice", slug: "2011-amc-10a-22",
       answer: "C", prompt: "Choose the letter.",
-      solution: String.raw`The diagonals of the pentagon are $AC$, $CE$, $EB$, $BD$, $DA$, which form a cycle $A,C,E,B,D$ of length $5$. So we count proper colourings of a ring of $5$ positions with $6$ colours, and by C2.5.2 this is
+      solution: String.raw`The diagonals of the pentagon are $AC$, $CE$, $EB$, $BD$, $DA$, which form a cycle $A,C,E,B,D$ of length $5$. So we count proper colorings of a ring of $5$ positions with $6$ colors, and by C2.5.2 this is
 $$(6-1)^5+(-1)^5(6-1)=3125-5=3120,$$
 which is (C).`
     },
     "p-hmmt20": {
       kind: "practice", slug: "2020-hmmt-february-combinatorics-1",
-      answer: "8", prompt: "Enter the number of colourings.",
-      solution: String.raw`Each vertex must have at least two of its three neighbours in its own colour. Suppose both colours are used. The red vertices then form a graph in which every vertex has degree at least $2$, which contains a cycle: walk without stepping straight back until a vertex repeats. The cube is bipartite with no cycle shorter than $4$, so there are at least $4$ red vertices, and likewise at least $4$ blue. So each colour has exactly $4$ vertices containing a cycle of length $4$, and a $4$-cycle of the cube is a face. So the red vertices are a face and the blue ones the opposite face, which does work: every vertex has its two neighbours in its own face.
+      answer: "8", prompt: "Enter the number of colorings.",
+      solution: String.raw`Each vertex must have at least two of its three neighbors in its own color. Suppose both colors are used. The red vertices then form a graph in which every vertex has degree at least $2$, which contains a cycle: walk without stepping straight back until a vertex repeats. The cube is bipartite with no cycle shorter than $4$, so there are at least $4$ red vertices, and likewise at least $4$ blue. So each color has exactly $4$ vertices containing a cycle of length $4$, and a $4$-cycle of the cube is a face. So the red vertices are a face and the blue ones the opposite face, which does work: every vertex has its two neighbors in its own face.
 
-That gives $3\cdot2=6$ colourings, and with the $2$ one-colour colourings, $8$.`
+That gives $3\cdot2=6$ colorings, and with the $2$ one-color colorings, $8$.`
     },
     "c-faces": {
       kind: "checkpoint",
@@ -938,13 +938,13 @@ __A trail of that length.__ Delete a matching of $19$ edges that pairs off $38$ 
     "ex-amc15": {
       kind: "example", slug: "2015-amc-10b-20",
       title: "A Hamilton path on the cube",
-      solution: String.raw`__Where it ends.__ Label the corners by three bits, Erin starting at $000$. The cube is bipartite by the parity of the number of $1$s, with $4$ vertices on each side, so by {{ref:lem-hamimb}} a Hamilton path from $000$ ends on the odd side: at a neighbour of $000$ or at $111$. It must not end next to the start, so it ends at $111$.
+      solution: String.raw`__Where it ends.__ Label the corners by three bits, Erin starting at $000$. The cube is bipartite by the parity of the number of $1$s, with $4$ vertices on each side, so by {{ref:lem-hamimb}} a Hamilton path from $000$ ends on the odd side: at a neighbor of $000$ or at $111$. It must not end next to the start, so it ends at $111$.
 
-__Count.__ The first step goes to one of $3$ neighbours, say $100$, and the next to $110$ or $101$, say $110$. From $110$ the path cannot yet go to $111$, so it goes to $010$, and then is forced: $011$ (as $111$ must wait), $001$, $101$, $111$. So each of the $3\cdot2$ first two steps gives exactly one path, $6$ in all: (A).`
+__Count.__ The first step goes to one of $3$ neighbors, say $100$, and the next to $110$ or $101$, say $110$. From $110$ the path cannot yet go to $111$, so it goes to $010$, and then is forced: $011$ (as $111$ must wait), $001$, $101$, $111$. So each of the $3\cdot2$ first two steps gives exactly one path, $6$ in all: (A).`
     },
     "p-strokes": {
       kind: "practice",
-      problem: String.raw`A square grid of $4\times4$ dots has the $24$ unit segments joining neighbouring dots drawn. What is the least number of strokes needed to draw it, if no segment may be drawn twice and each stroke is drawn without lifting the pencil?`,
+      problem: String.raw`A square grid of $4\times4$ dots has the $24$ unit segments joining neighboring dots drawn. What is the least number of strokes needed to draw it, if no segment may be drawn twice and each stroke is drawn without lifting the pencil?`,
       answer: "4", prompt: "Enter the number of strokes.",
       solution: String.raw`The corners have degree $2$, the interior dots degree $4$, and the $8$ other dots on the boundary degree $3$. The graph is connected with $8$ odd vertices, so by {{ref:cor-strokes}} its edges split into $4$ trails and no fewer.`
     },
@@ -1042,30 +1042,30 @@ which is $\frac{29}{31}\cdot\frac{12+264}{435}=\frac{92}{155}$. Then $m+n=247$.`
     "r-umd05": {
       kind: "practice", slug: "2005-umd-hsmc-part-i-23",
       answer: "D", prompt: "Choose the letter.",
-      solution: String.raw`From any island at most $3$ others are one bridge away, and each of those has at most $2$ further bridges, so at most $6$ are two bridges away. With every island within two bridges, $N\le1+3+6=10$. The Petersen graph attains $10$: its vertices are the $2$-element subsets of $\{1,2,3,4,5\}$, adjacent when disjoint. Each vertex has $\binom32=3$ neighbours. Two vertices that are not adjacent share one element, say $\{a,b\}$ and $\{a,c\}$, and the pair of the two remaining numbers is disjoint from both, a common neighbour. So $N=10$: (D).`
+      solution: String.raw`From any island at most $3$ others are one bridge away, and each of those has at most $2$ further bridges, so at most $6$ are two bridges away. With every island within two bridges, $N\le1+3+6=10$. The Petersen graph attains $10$: its vertices are the $2$-element subsets of $\{1,2,3,4,5\}$, adjacent when disjoint. Each vertex has $\binom32=3$ neighbors. Two vertices that are not adjacent share one element, say $\{a,b\}$ and $\{a,c\}$, and the pair of the two remaining numbers is disjoint from both, a common neighbor. So $N=10$: (D).`
     },
     "r-aime12": {
       kind: "practice", slug: "2012-aime-ii-14",
       answer: "16", prompt: "Enter the remainder.",
-      solution: String.raw`The handshake graph is $2$-regular on $9$ labelled vertices, so it is a set of disjoint cycles of lengths at least $3$ adding up to $9$: $9$, $6+3$, $5+4$ or $3+3+3$. As in C2.3.6, $k$ labelled vertices form an (undirected) cycle in $\frac{(k-1)!}2$ ways. So
+      solution: String.raw`The handshake graph is $2$-regular on $9$ labeled vertices, so it is a set of disjoint cycles of lengths at least $3$ adding up to $9$: $9$, $6+3$, $5+4$ or $3+3+3$. As in C2.3.6, $k$ labeled vertices form an (undirected) cycle in $\frac{(k-1)!}2$ ways. So
 $$\begin{aligned}N&=\frac{8!}2+\binom93\cdot1\cdot\frac{5!}2+\binom94\cdot\frac{3!}2\cdot\frac{4!}2+\frac{9!}{3!^3\,3!}\\&=20160+5040+4536+280=30016,\end{aligned}$$
 and the remainder is $16$.`
     },
     "r-hmmtnov19": {
       kind: "practice", slug: "2019-hmmt-november-general-7",
       answer: "30", prompt: "Enter the number of ways.",
-      solution: String.raw`The centre city belongs to one nation; by the symmetry that turns the grid half a turn and swaps the nations, count the divisions in which it belongs to Gondor and double.
+      solution: String.raw`The center city belongs to one nation; by the symmetry that turns the grid half a turn and swaps the nations, count the divisions in which it belongs to Gondor and double.
 
-The eight other cities form a ring around the centre. Mordor does not contain the centre, so Mordor's cities are connected through the ring alone: they form an arc of the ring containing Mordor's capital and not Gondor's. Gondor's cities on the ring form the complementary arc, which contains Gondor's capital, a corner. A corner is not adjacent to the centre, so Gondor's arc must also contain a middle city of a side, that is, it must not be the capital alone; and then Gondor is connected through the centre.
+The eight other cities form a ring around the center. Mordor does not contain the center, so Mordor's cities are connected through the ring alone: they form an arc of the ring containing Mordor's capital and not Gondor's. Gondor's cities on the ring form the complementary arc, which contains Gondor's capital, a corner. A corner is not adjacent to the center, so Gondor's arc must also contain a middle city of a side, that is, it must not be the capital alone; and then Gondor is connected through the center.
 
 Number the ring $0$ to $7$ starting from Gondor's capital, so that Mordor's capital is $4$. Mordor's arc runs from some $a$ to some $b$ with $1\le a\le4\le b\le7$: $16$ arcs. The one with $a=1$, $b=7$ leaves Gondor only its capital. So there are $15$ divisions, and $30$ in all.`
     },
     "r-hmmtnov16": {
       kind: "practice", slug: "2016-hmmt-november-theme-9",
       answer: "54", prompt: "Enter $mn$.",
-      solution: String.raw`Number the vertices $0$ to $8$. The equilateral triangles are $T_0=\{0,3,6\}$, $T_1=\{1,4,7\}$, $T_2=\{2,5,8\}$; each needs $3$ colours, so $m\ge3$, and we count colourings with $3$ colours, which give each triangle all three.
+      solution: String.raw`Number the vertices $0$ to $8$. The equilateral triangles are $T_0=\{0,3,6\}$, $T_1=\{1,4,7\}$, $T_2=\{2,5,8\}$; each needs $3$ colors, so $m\ge3$, and we count colorings with $3$ colors, which give each triangle all three.
 
-Colour $T_0$ with $a,b,c$ at $0,3,6$: $3!=6$ ways. Vertices $1,4,7$ must differ from their neighbours $0,3,6$ and use all three colours, so they are $b,c,a$ or $c,a,b$. In the first case vertex $2$ avoids $c(1)=c(3)=b$, vertex $5$ avoids $c(4)=c(6)=c$, and vertex $8$ avoids $c(7)=c(0)=a$, with all three different: $(a,b,c)$ or $(c,a,b)$, $2$ ways. In the second case vertex $2$ avoids $c$ and $b$, vertex $5$ avoids $a$ and $c$, vertex $8$ avoids $b$ and $a$: $1$ way. So $m=3$ and $n=6\cdot3=18$, and $mn=54$.`
+Color $T_0$ with $a,b,c$ at $0,3,6$: $3!=6$ ways. Vertices $1,4,7$ must differ from their neighbors $0,3,6$ and use all three colors, so they are $b,c,a$ or $c,a,b$. In the first case vertex $2$ avoids $c(1)=c(3)=b$, vertex $5$ avoids $c(4)=c(6)=c$, and vertex $8$ avoids $c(7)=c(0)=a$, with all three different: $(a,b,c)$ or $(c,a,b)$, $2$ ways. In the second case vertex $2$ avoids $c$ and $b$, vertex $5$ avoids $a$ and $c$, vertex $8$ avoids $b$ and $a$: $1$ way. So $m=3$ and $n=6\cdot3=18$, and $mn=54$.`
     },
     "r-lehigh15": {
       kind: "practice", slug: "2015-lehigh-math-contest-36",
@@ -1111,7 +1111,7 @@ This simplifies to $21n-7\le20n-4$, so $n\le3$. The women's wins $\frac7{12}\bin
     "r-mantel": {
       kind: "practice", proof: true,
       problem: String.raw`(Mantel's theorem.) Prove that a graph with $n$ vertices and no triangle has at most $\frac{n^2}4$ edges.`,
-      solution: String.raw`Let the graph have $m$ edges. If $uv$ is an edge, $u$ and $v$ have no common neighbour, which would close a triangle, so $\deg u+\deg v\le n$. Add this over the $m$ edges. A vertex $v$ appears in $\deg v$ edges, so the left side is $\sum_v(\deg v)^2$, and
+      solution: String.raw`Let the graph have $m$ edges. If $uv$ is an edge, $u$ and $v$ have no common neighbor, which would close a triangle, so $\deg u+\deg v\le n$. Add this over the $m$ edges. A vertex $v$ appears in $\deg v$ edges, so the left side is $\sum_v(\deg v)^2$, and
 $$\sum_v(\deg v)^2\le nm.$$
 By the Cauchy–Schwarz inequality and {{ref:thm-handshake}}, $\sum_v(\deg v)^2\ge\frac1n\bigl(\sum_v\deg v\bigr)^2=\frac{4m^2}n$. So $\frac{4m^2}n\le nm$, and $m\le\frac{n^2}4$. $\square$
 
@@ -1119,19 +1119,19 @@ The bound is attained for even $n$ by $K_{n/2,n/2}$, which is bipartite and so h
     },
     "r-cheese": {
       kind: "practice", proof: true,
-      problem: String.raw`A $3\times3\times3$ cube of cheese is cut into $27$ unit cubes. A mouse starts by eating a corner cube, and each cube it eats next shares a face with the cube it has just eaten. Prove that the mouse cannot eat the centre cube last.`,
-      solution: String.raw`Give the unit cubes coordinates $(x,y,z)$ with entries $0,1,2$ and colour them by the parity of $x+y+z$. Cubes sharing a face differ by $1$ in one coordinate, so the graph of the cubes is bipartite with this colouring. The even side has $14$ cubes, including the corners, and the odd side $13$, including the centre $(1,1,1)$. The mouse's order is a Hamilton path, and by {{ref:lem-hamimb}} a Hamilton path in a bipartite graph whose sides have $14$ and $13$ vertices starts and ends on the larger side. It ends at an even cube, so not at the centre. $\square$`
+      problem: String.raw`A $3\times3\times3$ cube of cheese is cut into $27$ unit cubes. A mouse starts by eating a corner cube, and each cube it eats next shares a face with the cube it has just eaten. Prove that the mouse cannot eat the center cube last.`,
+      solution: String.raw`Give the unit cubes coordinates $(x,y,z)$ with entries $0,1,2$ and color them by the parity of $x+y+z$. Cubes sharing a face differ by $1$ in one coordinate, so the graph of the cubes is bipartite with this coloring. The even side has $14$ cubes, including the corners, and the odd side $13$, including the center $(1,1,1)$. The mouse's order is a Hamilton path, and by {{ref:lem-hamimb}} a Hamilton path in a bipartite graph whose sides have $14$ and $13$ vertices starts and ends on the larger side. It ends at an even cube, so not at the center. $\square$`
     },
     "ch-cmimc19": {
       kind: "practice", slug: "2019-cmimc-combinatorics-and-computer-science-9",
       answer: "88", prompt: "Enter the minimum number of loops.",
-      hints: [String.raw`A triangle that is not monochromatic has exactly two corners where its two edges have different colours. Count such corners at each city.`],
-      solution: String.raw`__Counting mixed corners.__ Colour each line by its company. A loop of three cities is a triangle. Call a corner of a triangle mixed if its two edges have different colours: a monochromatic triangle has no mixed corner, and every other triangle, which we call mixed, has exactly two. A city with $r$ lines of one company and $14-r$ of the other is the corner of $r(14-r)$ mixed pairs of edges. So
+      hints: [String.raw`A triangle that is not monochromatic has exactly two corners where its two edges have different colors. Count such corners at each city.`],
+      solution: String.raw`__Counting mixed corners.__ Color each line by its company. A loop of three cities is a triangle. Call a corner of a triangle mixed if its two edges have different colors: a monochromatic triangle has no mixed corner, and every other triangle, which we call mixed, has exactly two. A city with $r$ lines of one company and $14-r$ of the other is the corner of $r(14-r)$ mixed pairs of edges. So
 $$\begin{aligned}&\#\text{mixed triangles}\\&\quad=\frac12\sum_v r_v(14-r_v).\end{aligned}$$
 
 __The bound.__ Each $r(14-r)$ is at most $49$, with equality only at $r=7$; the next largest value is $48$. The $r_v$ add up to twice the number of one company's lines, an even number, so they are not all $7$ (that would add up to $105$). So the sum is at most $14\cdot49+48=734$, at most $367$ triangles are mixed, and at least $\binom{15}3-367=455-367=88$ are monochromatic.
 
-__Equality.__ The count is exact, so any colouring in which fourteen cities have $7$ lines of each company and one has $6$ and $8$ gives $88$. Put cities $0,\dots,13$ around a circle and give Carnegie the lines between cities whose circular distance is $1$, $2$, $3$ or $7$, except $0$–$1$, $2$–$3$, $4$–$5$; give Carnegie also the lines from city $14$ to cities $0,\dots,5$, and everything else to Mellon. Then cities $0$ to $13$ have $7$ Carnegie lines each and city $14$ has $6$. The minimum is $88$.`
+__Equality.__ The count is exact, so any coloring in which fourteen cities have $7$ lines of each company and one has $6$ and $8$ gives $88$. Put cities $0,\dots,13$ around a circle and give Carnegie the lines between cities whose circular distance is $1$, $2$, $3$ or $7$, except $0$–$1$, $2$–$3$, $4$–$5$; give Carnegie also the lines from city $14$ to cities $0,\dots,5$, and everything else to Mellon. Then cities $0$ to $13$ have $7$ Carnegie lines each and city $14$ has $6$. The minimum is $88$.`
     },
     "ch-cmimc20": {
       kind: "practice", slug: "2020-cmimc-combinatorics-and-computer-science-7",
@@ -1147,7 +1147,7 @@ __The count.__ With classes of sizes $a$ and $2020-a$ there are $\binom a2+\bino
       kind: "practice", slug: "2021-bmt-discrete-math-10",
       answer: "23/24", prompt: "Enter the value.",
       hints: [String.raw`Show that a triangle-free graph on $10$ vertices that is not bipartite has at most $21$ edges, by looking at a shortest odd cycle and the vertices off it, and using {{ref:r-mantel}} for the rest.`],
-      solution: String.raw`__The graph is bipartite.__ Suppose a triangle-free graph on the $10$ points is not bipartite, and let $C$ be a shortest odd cycle ({{ref:thm-bip}}), of length $2k+1\ge5$. A chord of $C$ would split it into two shorter cycles, one of them odd, so $C$ has exactly $2k+1$ edges among its vertices. A vertex $x$ off $C$ has at most $2$ neighbours on $C$: with three or more, the arcs of $C$ between consecutive neighbours have lengths adding up to $2k+1$, each at least $2$ (two neighbours adjacent on $C$ would make a triangle), so some arc has odd length at most $2k-3$, and with $x$ it closes an odd cycle shorter than $C$. The $9-2k$ vertices off $C$ form a triangle-free graph, with at most $\frac{(9-2k)^2}4$ edges by {{ref:r-mantel}}. For $k=2,3,4$ the total is at most
+      solution: String.raw`__The graph is bipartite.__ Suppose a triangle-free graph on the $10$ points is not bipartite, and let $C$ be a shortest odd cycle ({{ref:thm-bip}}), of length $2k+1\ge5$. A chord of $C$ would split it into two shorter cycles, one of them odd, so $C$ has exactly $2k+1$ edges among its vertices. A vertex $x$ off $C$ has at most $2$ neighbors on $C$: with three or more, the arcs of $C$ between consecutive neighbors have lengths adding up to $2k+1$, each at least $2$ (two neighbors adjacent on $C$ would make a triangle), so some arc has odd length at most $2k-3$, and with $x$ it closes an odd cycle shorter than $C$. The $9-2k$ vertices off $C$ form a triangle-free graph, with at most $\frac{(9-2k)^2}4$ edges by {{ref:r-mantel}}. For $k=2,3,4$ the total is at most
 $$\begin{gathered}5+10+6=21,\quad7+6+2=15,\\9+2+0=11.\end{gathered}$$
 So a triangle-free graph with $22$ edges is bipartite.
 
@@ -1175,7 +1175,7 @@ __A path.__ Go around the boundary. On the top side, leave out the doors between
 
 __Dominant sets.__ If some town $v$ cannot be reached from a town $u$, the set $D$ of towns reachable from $u$ is dominant and proper: a road from $D$ to a town outside would make that town reachable. Conversely, if a proper dominant set exists, no town outside it can be reached from inside. So a tournament is strongly connected exactly when it has no proper dominant set. Two dominant sets are nested (a town in each but not the other would have beaten the other), so a tournament that is not strongly connected has a smallest dominant set $S$, which is proper. The tournament on $S$ is strongly connected: a proper dominant subset of $S$ would be dominant in the whole tournament.
 
-__Recursion.__ So a tournament on $n$ towns that is not strongly connected is described by its smallest dominant set $S$ of size $k<n$, a strongly connected tournament on $S$, and any tournament on the other $n-k$ towns. With $s_n$ strongly connected tournaments on $n$ labelled towns,
+__Recursion.__ So a tournament on $n$ towns that is not strongly connected is described by its smallest dominant set $S$ of size $k<n$, a strongly connected tournament on $S$, and any tournament on the other $n-k$ towns. With $s_n$ strongly connected tournaments on $n$ labeled towns,
 $$s_n=2^{\binom n2}-\sum_{k=1}^{n-1}\binom nks_k2^{\binom{n-k}2}.$$
 From $s_1=1$: $s_2=2-2=0$, $s_3=8-6=2$, $s_4=64-(32+8)=24$, and
 $$s_5=1024-(5\cdot64+10\cdot2\cdot2+5\cdot24)=544.$$`

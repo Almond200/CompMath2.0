@@ -194,7 +194,7 @@ On an interval or a curve, length takes the place of area; in space, volume.
 
 Two numbers chosen independently and uniformly, $x$ from $[a,b]$ and $y$ from $[c,d]$, give a point $(x,y)$ uniform in the rectangle $[a,b]\times[c,d]$. For intervals $I$ and $J$, independence gives $P(x\in I,\ y\in J)=\frac{|I|}{b-a}\cdot\frac{|J|}{d-c}$, which is the area of the small rectangle $I\times J$ divided by the area of the whole; and every region is filled out by small rectangles (C1.6.4). Three independent numbers give a point uniform in a box. A boundary has area $0$, so "$<$" and "$\le$" give the same answer.
 
-The theorem-like part of this section is a warning. "At random" means nothing until we say uniform in what. A point uniform on a circle is uniform in its angle; a point uniform in a disk is not uniform in its distance from the centre, because more area lies far out. The next examples show the area method, and then one question with three different answers.
+The theorem-like part of this section is a warning. "At random" means nothing until we say uniform in what. A point uniform on a circle is uniform in its angle; a point uniform in a disk is not uniform in its distance from the center, because more area lies far out. The next examples show the area method, and then one question with three different answers.
 
 {{item:c-meet}}
 
@@ -503,7 +503,7 @@ __Condition.__ Both conditions say that neither Zack nor Andrew is on Mihir's te
     "p-socks": {
       kind: "practice", slug: "2026-amc-10a-12",
       answer: "D", prompt: "Choose the letter.",
-      solution: String.raw`Imagine all $200$ socks removed in a random order. Exactly $2$ are left when the colour of the $198$th sock is used up there, that is, when the last two socks have one colour and the $198$th has the other. By {{ref:thm-exch}}(a), the last three socks are distributed like the first three, so the probability is
+      solution: String.raw`Imagine all $200$ socks removed in a random order. Exactly $2$ are left when the color of the $198$th sock is used up there, that is, when the last two socks have one color and the $198$th has the other. By {{ref:thm-exch}}(a), the last three socks are distributed like the first three, so the probability is
 $$2\cdot\frac{100}{200}\cdot\frac{99}{199}\cdot\frac{100}{198}=\frac{50}{199},$$
 (D).`
     },
@@ -526,7 +526,7 @@ taking the positive root as $m<60$. So $m=60-12\sqrt{15}$ and $a+b+c=60+12+15=87
       kind: "example",
       title: "Three random chords",
       problem: String.raw`A chord of a circle of radius $1$ is chosen at random. What is the probability that it is longer than $\sqrt3$, the side of an inscribed equilateral triangle? Answer for three ways of choosing the chord: (a) its two endpoints are independent uniform points of the circle; (b) a radius is chosen, then a point uniform along it, and the chord is the one with that point as its midpoint; (c) its midpoint is a uniform point of the disk.`,
-      solution: String.raw`__The condition.__ A chord at distance $d$ from the centre has length $2\sqrt{1-d^2}$, which exceeds $\sqrt3$ exactly when $d<\frac12$. In terms of the central angle $\theta$ it cuts off, its length is $2\sin\frac\theta2$, which exceeds $\sqrt3$ exactly when $\theta>120^\circ$ (taking $\theta\le180^\circ$).
+      solution: String.raw`__The condition.__ A chord at distance $d$ from the center has length $2\sqrt{1-d^2}$, which exceeds $\sqrt3$ exactly when $d<\frac12$. In terms of the central angle $\theta$ it cuts off, its length is $2\sin\frac\theta2$, which exceeds $\sqrt3$ exactly when $\theta>120^\circ$ (taking $\theta\le180^\circ$).
 
 __(a)__ By rotating, fix the first endpoint. The second is uniform on the circle, and the chord is long when the second endpoint lies on the third of the circle opposite the first: probability $\frac13$.
 
@@ -553,7 +553,7 @@ The same question, with $x,y$ in place of $a,b$, is 2018 AMC 10B Problem 22, whe
     "p-aime10": {
       kind: "practice", slug: "2010-aime-ii-2",
       answer: "281", prompt: "Enter $m+n$.",
-      solution: String.raw`$d(P)\ge t$ exactly when $P$ lies in the square of side $1-2t$ with the same centre. So $P\bigl(\frac15\le d(P)\le\frac13\bigr)=\bigl(\frac35\bigr)^2-\bigl(\frac13\bigr)^2=\frac{56}{225}$, and $m+n=281$.`
+      solution: String.raw`$d(P)\ge t$ exactly when $P$ lies in the square of side $1-2t$ with the same center. So $P\bigl(\frac15\le d(P)\le\frac13\bigr)=\bigl(\frac35\bigr)^2-\bigl(\frac13\bigr)^2=\frac{56}{225}$, and $m+n=281$.`
     },
     "p-aime20": {
       kind: "practice", slug: "2020-aime-ii-2",
@@ -799,20 +799,20 @@ The answer is barely above $\frac13$, and that has a reason: twenty primes take 
     },
     "ch-hmmt15": {
       kind: "practice", slug: "2015-hmmt-february-combinatorics-9",
-      hints: [String.raw`Exchange the $65$ balls drawn with the $65$ left, and then exchange the colours red and blue. What happens to the condition, and to the number $r$ of red balls drawn?`],
+      hints: [String.raw`Exchange the $65$ balls drawn with the $65$ left, and then exchange the colors red and blue. What happens to the condition, and to the number $r$ of red balls drawn?`],
       answer: "9/26", prompt: "Enter the probability.",
       solution: String.raw`__The next ball.__ Let $r,b,y$ be the numbers of red, blue and yellow balls among the first $65$, with $r=b+5$, so $y=70-2r$. Given the first $65$ balls, the next is uniform among the $65$ left (by {{ref:thm-condcount}}), and it is red with probability $\frac{50-r}{65}$. By {{ref:thm-total}} over the values of $r$, we need the conditional distribution of $r$.
 
-__A symmetry.__ Put all $130$ balls in a random order. Exchanging the first $65$ positions with the last $65$ is a one-to-one map of orders onto orders, and so is exchanging the colours red and blue (both have $50$ balls). Their composition sends an order in which the first half has $r$ red and $b$ blue balls to one in which the first half has $50-b$ red and $50-r$ blue. The difference red minus blue stays $r-b=5$, so the composition maps the condition onto itself, and it sends the value $r$ to $50-b=55-r$. Hence, given the condition, $r$ and $55-r$ have the same distribution.
+__A symmetry.__ Put all $130$ balls in a random order. Exchanging the first $65$ positions with the last $65$ is a one-to-one map of orders onto orders, and so is exchanging the colors red and blue (both have $50$ balls). Their composition sends an order in which the first half has $r$ red and $b$ blue balls to one in which the first half has $50-b$ red and $50-r$ blue. The difference red minus blue stays $r-b=5$, so the composition maps the condition onto itself, and it sends the value $r$ to $50-b=55-r$. Hence, given the condition, $r$ and $55-r$ have the same distribution.
 
 __Average.__ Pair each value $r$ with $55-r$: $\frac{50-r}{65}$ and $\frac{50-(55-r)}{65}$ average to $\frac{45/2}{65}$. So the probability is $\frac{45}{130}=\frac9{26}$.`
     },
     "ch-aime04": {
       kind: "practice", slug: "2004-aime-i-10",
       answer: "817", prompt: "Enter $m+n$.",
-      solution: String.raw`__The centre.__ The circle lies in the rectangle exactly when its centre lies in the inner $34\times13$ rectangle, at distance at least $1$ from every side, and the centre is uniform there. Put $A=(0,0)$ and $C=(36,15)$; then $AC=39$ and the distance from $(x,y)$ to line $AC$ is $\frac{|15x-36y|}{39}$.
+      solution: String.raw`__The center.__ The circle lies in the rectangle exactly when its center lies in the inner $34\times13$ rectangle, at distance at least $1$ from every side, and the center is uniform there. Put $A=(0,0)$ and $C=(36,15)$; then $AC=39$ and the distance from $(x,y)$ to line $AC$ is $\frac{|15x-36y|}{39}$.
 
-__The good region.__ Below the diagonal, the circle misses $AC$ when $15x-36y>39$. Inside $[1,35]\times[1,14]$ this is the right triangle with vertices $(5,1)$, $(35,1)$ and $\bigl(35,\frac{27}2\bigr)$, with legs $30$ and $\frac{25}2$ and area $\frac{375}2$ (it is similar to triangle $ABC$). The region above the diagonal is its image under the half-turn about the centre of the rectangle, with the same area.
+__The good region.__ Below the diagonal, the circle misses $AC$ when $15x-36y>39$. Inside $[1,35]\times[1,14]$ this is the right triangle with vertices $(5,1)$, $(35,1)$ and $\bigl(35,\frac{27}2\bigr)$, with legs $30$ and $\frac{25}2$ and area $\frac{375}2$ (it is similar to triangle $ABC$). The region above the diagonal is its image under the half-turn about the center of the rectangle, with the same area.
 
 __Answer.__ $\frac{375}{34\cdot13}=\frac{375}{442}$, and $m+n=817$.`
     },

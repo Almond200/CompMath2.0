@@ -17,7 +17,7 @@ def keep(f): FIGS[f.name] = f.svg()
 
 r = 1.55
 C = {"A": (-0.85, 0.5), "B": (0.85, 0.5), "C": (0.0, -0.95)}
-f = Fig("venn", "Three overlapping circles labelled A, B and C. Each of the seven regions carries the number of circles that contain it: 1 in the three outer regions, 2 in the three regions shared by exactly two circles, and 3 in the centre",
+f = Fig("venn", "Three overlapping circles labeled A, B and C. Each of the seven regions carries the number of circles that contain it: 1 in the three outer regions, 2 in the three regions shared by exactly two circles, and 3 in the center",
         "Each region is marked with the number $k$ of the sets $A$, $B$, $C$ that contain it. An element in a region marked $k$ is counted $k$ times in $|A|+|B|+|C|$, $\\binom k2$ times in the pairwise intersections and $\\binom k3$ times in $|A\\cap B\\cap C|$.",
         (-2.7, 2.7, -2.75, 2.35), width=340)
 for name, c in C.items(): f.circle(c, r)

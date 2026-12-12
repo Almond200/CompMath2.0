@@ -221,7 +221,7 @@ For every $n$, the partitions of $n$ into odd parts are as many as the partition
 
 __Proof.__ By {{ref:thm-part}}, the two generating functions are $\prod_{k\text{ odd}}\frac1{1-x^k}$ and $\prod_{k\ge1}(1+x^k)$. Since $1+x^k=\frac{1-x^{2k}}{1-x^k}$,
 $$\prod_{k\ge1}(1+x^k)=\prod_{k\ge1}\frac{1-x^{2k}}{1-x^k}.$$
-Each factor $1-x^{2k}$ in the numerator cancels the factor with the even exponent $2k$ in the denominator, and every even exponent is cancelled exactly once, leaving $\prod_{k\text{ odd}}\frac1{1-x^k}$. To make this exact for the coefficient of $x^n$, use only the factors with exponents at most $2n$ on both sides; the others do not affect that coefficient. $\square$
+Each factor $1-x^{2k}$ in the numerator cancels the factor with the even exponent $2k$ in the denominator, and every even exponent is canceled exactly once, leaving $\prod_{k\text{ odd}}\frac1{1-x^k}$. To make this exact for the coefficient of $x^n$, use only the factors with exponents at most $2n$ on both sides; the others do not affect that coefficient. $\square$
 
 {{item:c-euler}}
 
@@ -565,7 +565,7 @@ __Count.__ $b>0$ exactly when $|2k-100|>10$, that is $|k-50|>5$: $k\le44$ or $k\
     "p-amc25": {
       kind: "practice", slug: "2025-amc-10a-19",
       answer: "A", prompt: "Choose the letter.",
-      solution: String.raw`Write row $r$ as the coefficients of a polynomial. Summing neighbours, with the end numbers kept, is multiplying by $1+x$, so row $r$ is $(-1+3x+x^2)(1+x)^{r-1}$. Its sum, the value at $x=1$, is $3\cdot2^{r-1}=12288$, so $r-1=12$. The third number is
+      solution: String.raw`Write row $r$ as the coefficients of a polynomial. Summing neighbors, with the end numbers kept, is multiplying by $1+x$, so row $r$ is $(-1+3x+x^2)(1+x)^{r-1}$. Its sum, the value at $x=1$, is $3\cdot2^{r-1}=12288$, so $r-1=12$. The third number is
 $$\begin{aligned}&[x^2](-1+3x+x^2)(1+x)^{12}\\&\quad=-\binom{12}2+3\binom{12}1+1\\&\quad=-66+36+1=-29,\end{aligned}$$
 (A).`
     },

@@ -361,7 +361,7 @@ Counting $A$ and $B$ separately is easy; the only thought is what the overlap lo
       kind: "practice", slug: "2001-aime-ii-2",
       hints: [String.raw`Every student studies at least one language. What does that make $|S\cup F|$?`],
       answer: "298", prompt: "Enter the integer answer.",
-      solution: String.raw`Every student studies a language, so $|S\cup F|=2001$ and the number studying both is $|S|+|F|-2001$. The bounds are on whole numbers of students: $0.80\cdot2001=1600.8$ and $0.85\cdot2001=1700.85$, so $1601\le|S|\le1700$; and $0.30\cdot2001=600.3$, $0.40\cdot2001=800.4$, so $601\le|F|\le800$. Both can be chosen independently, so the overlap ranges from $m=1601+601-2001=201$ to $M=1700+800-2001=499$, each realised. So $M-m=298$.`
+      solution: String.raw`Every student studies a language, so $|S\cup F|=2001$ and the number studying both is $|S|+|F|-2001$. The bounds are on whole numbers of students: $0.80\cdot2001=1600.8$ and $0.85\cdot2001=1700.85$, so $1601\le|S|\le1700$; and $0.30\cdot2001=600.3$, $0.40\cdot2001=800.4$, so $601\le|F|\le800$. Both can be chosen independently, so the overlap ranges from $m=1601+601-2001=201$ to $M=1700+800-2001=499$, each realized. So $M-m=298$.`
     },
     "c-three": {
       kind: "checkpoint",
@@ -453,7 +453,7 @@ A first count chooses the row of triangles ($3$ ways), the row of circles ($2$ w
     "p-amc25": {
       kind: "practice", slug: "2025-amc-10b-16",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The sectors are different, so the six positions are fixed. Without the restriction there are $\frac{6!}{2!\,2!\,2!}=90$ colourings. Let a colour be bad if its two sectors are neighbours. One bad colour: put its pair on one of the $6$ neighbouring pairs of sectors, and colour the other four sectors, a row of four, with the two remaining pairs: $\frac{4!}{2!\,2!}=6$ ways, so $36$. Two bad colours: place one pair ($6$ ways); the other must be a neighbouring pair inside the row of four left, with the last colour on the other two sectors: $3$ ways, so $18$. All three bad: the circle is cut into three neighbouring pairs in $2$ ways, coloured in $3!$ ways: $12$. The answer is $90-3\cdot36+3\cdot18-12=24$, (D).`
+      solution: String.raw`The sectors are different, so the six positions are fixed. Without the restriction there are $\frac{6!}{2!\,2!\,2!}=90$ colorings. Let a color be bad if its two sectors are neighbors. One bad color: put its pair on one of the $6$ neighboring pairs of sectors, and color the other four sectors, a row of four, with the two remaining pairs: $\frac{4!}{2!\,2!}=6$ ways, so $36$. Two bad colors: place one pair ($6$ ways); the other must be a neighboring pair inside the row of four left, with the last color on the other two sectors: $3$ ways, so $18$. All three bad: the circle is cut into three neighboring pairs in $2$ ways, colored in $3!$ ways: $12$. The answer is $90-3\cdot36+3\cdot18-12=24$, (D).`
     },
     "p-amc12": {
       kind: "practice", slug: "2012-amc-10b-24",
@@ -466,7 +466,7 @@ $$\begin{aligned}&7^4-3\cdot6^4+3\cdot5^4-4^4\\&\qquad=2401-3888+1875-256=132,\e
       kind: "practice", slug: "2021-spring-amc-10b-22",
       hints: [String.raw`Given where Ang's blocks went, when is box $i$ monochrome? And how likely is that for $j$ given boxes at once?`],
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`By symmetry fix Ang's placement. Box $i$ is monochrome when Ben and Jasmin both put Ang's colour there. For $j$ given boxes, each of Ben and Jasmin must place $j$ given blocks in given boxes, which happens with probability $\frac{(5-j)!}{5!}$ each. By inclusion–exclusion the probability that some box is monochrome is
+      solution: String.raw`By symmetry fix Ang's placement. Box $i$ is monochrome when Ben and Jasmin both put Ang's color there. For $j$ given boxes, each of Ben and Jasmin must place $j$ given blocks in given boxes, which happens with probability $\frac{(5-j)!}{5!}$ each. By inclusion–exclusion the probability that some box is monochrome is
 $$\begin{aligned}&\sum_{j=1}^{5}(-1)^{j+1}\binom5j\left(\frac{(5-j)!}{120}\right)^2\\&\quad=\frac5{25}-\frac{10}{400}+\frac{10}{3600}-\frac5{14400}+\frac1{14400}\\&\quad=\frac{2556}{14400}=\frac{71}{400}.\end{aligned}$$
 So $m+n=471$, (D).`
     },
@@ -590,7 +590,7 @@ Nothing in the statement mentions letters or envelopes. The signal was "one per 
     },
     "ex-succ": {
       kind: "example",
-      title: "Forbidden neighbours instead of fixed points",
+      title: "Forbidden neighbors instead of fixed points",
       problem: String.raw`In how many permutations of $1,2,3,4,5$ is no number immediately followed by the next larger number? (So $1$ is not directly followed by $2$, $2$ not by $3$, and so on.)`,
       solution: String.raw`Name the four bad properties: "$i$ is immediately followed by $i+1$", for $i=1,2,3,4$. If $j$ of them are forced, the forced pairs glue the numbers into blocks. For example, forcing $1\to2$ and $2\to3$ glues $123$, and forcing $1\to2$ and $4\to5$ gives blocks $12$ and $45$. In every case the $5$ numbers become $5-j$ blocks, arranged freely: $(5-j)!$ permutations. So $S_j=\binom4j(5-j)!$ and
 $$\begin{aligned}&5!-4\cdot4!+6\cdot3!-4\cdot2!+1\cdot1!\\&\qquad=120-96+36-8+1=53.\end{aligned}$$
@@ -612,9 +612,9 @@ So the front row holds one child of each family: $2^3$ choices of children and $
       kind: "practice", slug: "2022-cmimc-combinatorics-and-computer-science-division-1-3",
       hints: [String.raw`If a dish moves one place, where must the dish from that place go?`],
       answer: "49", prompt: "Enter the integer answer.",
-      solution: String.raw`Number the seats $1$ to $8$ around the table, and let dish $i$ go to seat $\sigma(i)\in\{i-1,i,i+1\}$, read around the circle. Suppose dish $i$ moves right, $\sigma(i)=i+1$. Dish $i+1$ cannot stay, since its seat is taken; so either it moves left, and the two dishes exchange, or it moves right too. Hence a right move that is not an exchange forces a right move at the next seat, and then at the next, all the way round: the whole table turns one place. The same holds for left moves. So apart from the $2$ turns of the whole table, every dish stays or exchanges with a neighbour, and such an arrangement is a choice of neighbouring pairs of seats, no two sharing a seat.
+      solution: String.raw`Number the seats $1$ to $8$ around the table, and let dish $i$ go to seat $\sigma(i)\in\{i-1,i,i+1\}$, read around the circle. Suppose dish $i$ moves right, $\sigma(i)=i+1$. Dish $i+1$ cannot stay, since its seat is taken; so either it moves left, and the two dishes exchange, or it moves right too. Hence a right move that is not an exchange forces a right move at the next seat, and then at the next, all the way round: the whole table turns one place. The same holds for left moves. So apart from the $2$ turns of the whole table, every dish stays or exchanges with a neighbor, and such an arrangement is a choice of neighboring pairs of seats, no two sharing a seat.
 
-Count $j$ pairwise disjoint neighbouring pairs on the circle of $8$ seats by whether the pair $\{8,1\}$ is used. If it is not, we need $j$ disjoint pairs in the row $1,\dots,8$: the $j$ pairs and the $8-2j$ other seats form $8-j$ blocks in a row, of which $j$ are pairs, so $\binom{8-j}j$ ways. If it is, we need $j-1$ disjoint pairs in the row $2,\dots,7$ of six seats: $\binom{7-j}{j-1}$ ways. For $j=0,1,2,3,4$ this gives $1$, $8$, $20$, $16$, $2$, which is $47$. The answer is $47+2=49$.`
+Count $j$ pairwise disjoint neighboring pairs on the circle of $8$ seats by whether the pair $\{8,1\}$ is used. If it is not, we need $j$ disjoint pairs in the row $1,\dots,8$: the $j$ pairs and the $8-2j$ other seats form $8-j$ blocks in a row, of which $j$ are pairs, so $\binom{8-j}j$ ways. If it is, we need $j-1$ disjoint pairs in the row $2,\dots,7$ of six seats: $\binom{7-j}{j-1}$ ways. For $j=0,1,2,3,4$ this gives $1$, $8$, $20$, $16$, $2$, which is $47$. The answer is $47+2=49$.`
     },
     "r-amc06": {
       kind: "practice", slug: "2006-amc-10a-21",
@@ -726,7 +726,7 @@ For $k=0,1,2$: $1\cdot3\cdot1=3$, $2\cdot3\cdot3=18$, $1\cdot1\cdot3=3$, so $24$
       answer: "80",
       solution: String.raw`A seating is a permutation $\sigma$ (person $i$ takes seat $\sigma(i)$) avoiding the twelve squares $(i,i)$ and $(i,i+1)$ of the board, with $6+1$ read as $1$. For inclusion–exclusion we need, for each $j$, the number of ways to choose $j$ forbidden squares that can be occupied together, that is, no two in one row or column. Then the other $6-j$ people sit freely: $(6-j)!$ ways.
 
-List the forbidden squares around a ring, $(1,1),(1,2),(2,2),(2,3),\dots,(6,6),(6,1)$. Two of them share a row or a column exactly when they are neighbours in the ring: $(i,i)$ and $(i,i+1)$ share row $i$, and $(i,i+1)$ and $(i+1,i+1)$ share column $i+1$. So we choose $j$ pairwise non-neighbouring places on a ring of $12$. In a row of $m$ places, $k$ pairwise non-neighbouring places can be chosen in $\binom{m-k+1}k$ ways: remove one unchosen place after each chosen place but the last, and any $k$ of the remaining $m-k+1$ places can be chosen freely. If the place $(1,1)$ is not used, we choose $j$ places in a row of $11$, $\binom{12-j}j$ ways. If it is used, its two neighbours are not, which leaves $j-1$ places in a row of $9$, $\binom{11-j}{j-1}$ ways. For $j=0,\dots,6$ the counts are $1,12,54,112,105,36,2$. So
+List the forbidden squares around a ring, $(1,1),(1,2),(2,2),(2,3),\dots,(6,6),(6,1)$. Two of them share a row or a column exactly when they are neighbors in the ring: $(i,i)$ and $(i,i+1)$ share row $i$, and $(i,i+1)$ and $(i+1,i+1)$ share column $i+1$. So we choose $j$ pairwise non-neighboring places on a ring of $12$. In a row of $m$ places, $k$ pairwise non-neighboring places can be chosen in $\binom{m-k+1}k$ ways: remove one unchosen place after each chosen place but the last, and any $k$ of the remaining $m-k+1$ places can be chosen freely. If the place $(1,1)$ is not used, we choose $j$ places in a row of $11$, $\binom{12-j}j$ ways. If it is used, its two neighbors are not, which leaves $j-1$ places in a row of $9$, $\binom{11-j}{j-1}$ ways. For $j=0,\dots,6$ the counts are $1,12,54,112,105,36,2$. So
 $$\begin{aligned}&720-12\cdot120+54\cdot24-112\cdot6\\&\quad+105\cdot2-36\cdot1+2\cdot1\\&\qquad=720-1440+1296-672\\&\qquad\quad+210-36+2=80.\end{aligned}$$`
     }
   },

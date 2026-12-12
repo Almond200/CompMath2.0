@@ -47,7 +47,7 @@ cnt = {v: 1 if v == (0, 0, 0) else 0 for v in V}
 for _ in range(4): cnt = {v: sum(cnt[u] for u in adj[v]) for v in V}
 assert cnt[(0, 0, 0)] == 21 and sum(cnt.values()) == 81
 P = lambda v: (v[0] * 3.0 + v[2] * 1.5, v[1] * 3.0 + v[2] * 1.2)
-f = Fig("cube-walks", "A cube with each vertex labelled by its distance from the starting vertex A: 0 at A, 1 at its three neighbours, 2 at the next three, 3 at the opposite vertex",
+f = Fig("cube-walks", "A cube with each vertex labeled by its distance from the starting vertex A: 0 at A, 1 at its three neighbors, 2 at the next three, 3 at the opposite vertex",
         "Vertices grouped by distance from $A$. From distance $d$, $d$ edges lead one step closer and $3-d$ one step further, so four numbers describe all walks.",
         (-1.6, 6.2, -1.2, 5.6), width=300)
 for v in V:
@@ -65,7 +65,7 @@ for i in range(5):
     for j in range(4):
         Pt[i, j] = 0 if (i, j) == (2, 1) else (1 if (i, j) == (0, 0) else Pt.get((i - 1, j), 0) + Pt.get((i, j - 1), 0))
 assert Pt[4, 3] == 17
-f = Fig("lattice", "A 4 by 3 grid of lattice points; each point is labelled with the number of right-and-up paths reaching it from the origin, with a zero at the forbidden point (2, 1)",
+f = Fig("lattice", "A 4 by 3 grid of lattice points; each point is labeled with the number of right-and-up paths reaching it from the origin, with a zero at the forbidden point (2, 1)",
         "Each entry is the sum of the entry to the left and the entry below. The forbidden point $(2,1)$ gets $0$; the corner gets $17$.",
         (-0.8, 4.9, -0.8, 3.7), width=360)
 for i in range(5): f.seg((i, 0), (i, 3), "aux")

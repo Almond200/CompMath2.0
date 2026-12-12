@@ -198,7 +198,13 @@ def fixed(n, j): return sum(1 for p in itertools.permutations(range(n)) if sum(p
 assert Fr(fixed(6, 1), 720) == Fr(11, 30)                                            # ex-mmaths16
 V["p-lehigh14"] = D(5)
 assert Fr(fixed(6, 2), 720) == Fr(3, 16); V["p-amc25"] = "B"; LETTER["2025-amc-10b-11"] = ("B", sp.Rational(3, 16))
-V["p-hats"] = sp.Rational(fixed(7, 0) + fixed(7, 1), 5040); assert V["p-hats"] == sp.Rational(3709, 5040)
+_D8 = D(8); assert _D8 == 8*1854 + 1 == 14833 == 7*13*163 and D(7) == 1854
+_Dt = [1, 0]
+for _n in range(2, 30): _Dt.append((_n - 1)*(_Dt[-1] + _Dt[-2]))
+assert all((_Dt[_n] % 2 == 0) == (_n % 2 == 1) for _n in range(1, 30))   # r-proof: D_n even iff n odd
+assert all(_Dt[_n] == _n*_Dt[_n-1] + (-1)**_n for _n in range(1, 30))
+V["p-hats"] = sp.Rational(_D8, 40320); assert V["p-hats"] == sp.Rational(2119, 5760)
+assert abs(float(V["p-hats"]) - 1/sp.E.evalf()) < 1e-5
 V["r-umd16"] = "B"; LETTER["2016-umd-hsmc-part-i-12"] = ("B", D(4))
 
 # ---- strings and runs ----
