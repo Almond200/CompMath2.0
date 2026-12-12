@@ -25,7 +25,7 @@ Section C2.11.1 sets up the language and proves the handshake lemma. Section C2.
   sections: {
     "C2.11.1": {
       body: String.raw`:::definition def-graph | Graph | simple graph; vertex; edge; adjacent; neighbor; degree
-A __graph__ $G$ consists of a finite set $V$ of __vertices__ and a set $E$ of __edges__, each edge an unordered pair $\{u,v\}$ of distinct vertices, written $uv$. Then $u$ and $v$ are __adjacent__, or __neighbours__, and the edge $uv$ is __incident__ to each of them. The __degree__ $\deg v$ of a vertex $v$ is the number of edges incident to it, that is, the number of its neighbors.
+A __graph__ $G$ consists of a finite set $V$ of __vertices__ and a set $E$ of __edges__, each edge an unordered pair $\{u,v\}$ of distinct vertices, written $uv$. Then $u$ and $v$ are __adjacent__, or __neighbors__, and the edge $uv$ is __incident__ to each of them. The __degree__ $\deg v$ of a vertex $v$ is the number of edges incident to it, that is, the number of its neighbors.
 :::
 
 These graphs are __simple__: no edge joins a vertex to itself (a __loop__), and no two edges join the same pair (__multiple edges__). When a problem needs multiple edges, two roads between the same two towns, we say __multigraph__. In a __directed graph__ each edge is an ordered pair, drawn as an arrow, as in the state graphs of C2.6. Unless we say otherwise, a graph is simple.
@@ -249,7 +249,7 @@ The proof shows how to find the sides: in each component, the parity of the dist
 ### Coloring
 
 :::definition def-color | Proper coloring and chromatic number | proper coloring; chromatic number; clique
-A __proper colouring__ of a graph with $k$ colors gives each vertex one of $k$ colors so that adjacent vertices have different colors. The __chromatic number__ $\chi(G)$ is the least $k$ for which one exists. A __clique__ is a set of vertices that are pairwise adjacent.
+A __proper coloring__ of a graph with $k$ colors gives each vertex one of $k$ colors so that adjacent vertices have different colors. The __chromatic number__ $\chi(G)$ is the least $k$ for which one exists. A __clique__ is a set of vertices that are pairwise adjacent.
 :::
 
 So $\chi(G)\le2$ exactly when $G$ is bipartite. A lower bound for $\chi(G)$ comes from a small piece that already needs many colors: a clique of $k$ vertices needs $k$ colors, and an odd cycle needs $3$. An upper bound comes from a coloring that you exhibit, or from the following bound, which costs nothing.
@@ -778,7 +778,7 @@ The lower bound and the coloring agree: the chromatic number is $10$.`
     "ex-hmmt03": {
       kind: "example", slug: "2003-hmmt-february-combinatorics-6",
       title: "Everyone moves one seat",
-      solution: String.raw`__Colour the room.__ Color the $35$ chairs like a chessboard with the corners black: $18$ black and $17$ white. The center chair, in row $3$ and column $4$, is white, so the students sit on $18$ black chairs and $16$ white ones.
+      solution: String.raw`__Color the room.__ Color the $35$ chairs like a chessboard with the corners black: $18$ black and $17$ white. The center chair, in row $3$ and column $4$, is white, so the students sit on $18$ black chairs and $16$ white ones.
 
 __The obstruction.__ A move to an adjacent chair changes the color ({{ref:def-bip}}). So the $18$ students now on black chairs must move to $18$ different white chairs. There are only $17$ white chairs, the empty center included. By {{ref:lem-match}} there is no such reassignment, and the number of ways is $0$.`
     },

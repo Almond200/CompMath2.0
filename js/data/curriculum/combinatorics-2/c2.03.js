@@ -529,7 +529,7 @@ No rotation other than the identity fixes the other $1176-24=1152$ schemes. They
       title: "Casework by shape",
       solution: String.raw`The $3\times3$ grid has $8$ motions, $4$ turns and $4$ flips, and $\binom92=36$ ways to shade two squares; $36/8$ is not a whole number. Sort the squares into the center, the $4$ corners and the $4$ edge squares, and the pairs by kind.
 
-- Centre and corner: $4$ pairs, $1$ pattern. Centre and edge: $4$ pairs, $1$ pattern.
+- Center and corner: $4$ pairs, $1$ pattern. Center and edge: $4$ pairs, $1$ pattern.
 - Two corners: on a common side ($4$ pairs) or opposite ($2$ pairs): $2$ patterns.
 - Two edges: opposite ($2$) or at a right angle ($4$): $2$ patterns.
 - Corner and edge: the edge square next to the corner ($8$ pairs) or not ($8$ pairs). The flip in the diagonal through the corner swaps the two edge squares of each kind, so $2$ patterns.
@@ -687,7 +687,7 @@ $$\begin{aligned}&\frac{7!}6+\frac{7!}{3\cdot2\cdot2!}+\frac{7!}{3\cdot2^2\cdot2
 
 If $w=1$, then $x+y+z=3$, which is impossible. If $1$ is one of $p,q,r$, say $r=1$, then $x+y=9$ and $z=w-7$, which is impossible. So $1$ is next to $8$, say $x=1$. Then $y+r=9$ and $z+q=9$, and the remaining pair also has $p+w=9$. So $\{y,r\}$, $\{z,q\}$ and $\{p,w\}$ are the pairs $\{2,7\}$, $\{3,6\}$ and $\{4,5\}$ in some order. The face $\{8,y,z,p\}$ needs $y+z+p=10$, using one number from each pair, and only $2+3+5$ works. So $y,z,p$ are $2,3,5$ in any of $3!=6$ orders, and the rest follow.
 
-A rotation can carry any labeling to one with $8$ at a chosen corner and $1$ at a chosen neighbor, and only the identity keeps both there. So the labellings just found are one from each class, and there are $6$ arrangements, (C).`
+A rotation can carry any labeling to one with $8$ at a chosen corner and $1$ at a chosen neighbor, and only the identity keeps both there. So the labelings just found are one from each class, and there are $6$ arrangements, (C).`
     },
     "r-amc24": {
       kind: "practice", slug: "2024-amc-10a-9",

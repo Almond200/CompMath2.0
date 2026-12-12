@@ -62,8 +62,8 @@ Measured with a script over the chapter data (the counts `check-chapters.cjs` pr
 | B2 Full reading | **Done** (2026-12-12): every page of the twelve chapters read; fixes in §4. |
 | C Volume pass | **Done** (2026-12-12). All 427 citations name an existing chapter or section; the 114 that cite another chapter's section were read against their targets, and one was wrong (C2.10 sent derangements to C2.2.4; they are in C2.2.6). Difficulty order: 13 Practice lists and 3 Challenge sets reordered in C2.9–C2.12 (no solution cites another problem by position); the packets of C2.10–C2.12 now describe the new Challenge order. One notation throughout: $\binom nk$, $P(A)$, $P(A\mid B)$, $E[X]$, $\operatorname{Var}(X)$, $[x^n]$, $\overline A$ for a complement, $|A|$ for a size. The arc (counting C2.1–C2.4, recursion and states C2.5–C2.8, probability C2.9–C2.10, graphs C2.11, synthesis C2.12) and the homes of the shared facts (B14 §3) were already consistent. |
 | D Technical review | **Done** (2026-12-12). Every stored answer typed or chosen on its page: 121 pages, 603 typed and 19 chosen answers, all accepted, no page errors. `check-preview.cjs`: C2.1–C2.12 clean at 375 px in light and dark (nine C2.12 displays were split in Batch 18). |
-| E Supporting material | In progress. |
-| F Review note | To do. |
+| E Supporting material | **Done** (2026-12-12). `matter.js`: Preface, How to Use This Book, Prerequisites with a 10-item self-check (`verify/c2_front.py`), Notation and conventions; a glossary of 104 terms (each with its place and, for 82, a card) and a subject index of 261 terms (49 with curated places, 28 "see" entries). `review.js`: the Combinatorics & Probability II Review, 29 archive problems, each using two or more chapters and all 12 used, hints on the four hardest; packet `packets/C2-review.md`, every answer recomputed in `verify/c2_review.py`. `check-matter.cjs` passes; `check-preview.cjs` renders every matter page at 1280 and 375 px in both themes (six wide displays in the review set were split). Four British spellings missed earlier (C2.3 "Centre", "labellings"; C2.11 "neighbours", "colouring") are now American. |
+| F Review note | **Done** (2026-12-12): Section 5. |
 
 ## 4. Full reading (Stage B2)
 
@@ -136,3 +136,24 @@ The rest of C2.2 reads well, including the ménage challenge: its counts $1,12,5
 - British forms missed by the spelling pass ("disc", "recognising", and "Practising" in C2.6) are now "disk", "recognizing", "practicing"; the C2.12 figure was rebuilt.
 
 **Stage B2 is complete.** In all: three mathematical errors (C2.3 ex-pumac22, C2.10 p-pumac17's worked line, and C2.4's wrong remark about parity), two of our own problems replaced (C2.5), about 25 solutions or sentences tightened, and four book-wide consistency fixes (practice headings, spelling, prompts, closes and answer style). Every verification script passes after the edits.
+
+## 5. Review note for the owner
+
+Combinatorics & Probability II is complete as a volume: 12 chapters (73 sections), the front matter, and the back matter (the Combinatorics & Probability II Review, the glossary, the subject index, the theorem and formula index and the sources). Every chapter has been through the second pass, a full reading of every page and solution, the volume pass and the technical review. What to look at first, in the preview:
+
+1. **The Combinatorics & Probability II Review** (back matter): 29 archive problems in rising order, from 2023 MMATHS 7 (a grid of lights) to 2026 HMMT November General 10 (expected components of a random funding graph). Each needs two or more chapters; the hardest four have hints.
+2. **The Preface and How to Use This Book**, which describe the course as one arc and say how to use small cases as a check.
+3. **The closes of C2.11 and C2.12**, now in the standard four-heading form, and the two solutions that no longer use calculus (C2.9 AIME 2020, C2.12 AMC 2016).
+
+Decisions taken without asking, each reversible:
+- the review set uses only archive problems (no problem of our own was needed to cover a chapter);
+- 2024 HMMT February Combinatorics 6 was left out of the review set because its natural solution needs a coloring fact the book does not prove (packet §3);
+- 2016 HMMT November Theme 8 says "line"; the solution follows the official answer and reads it as a segment, and says so;
+- the index omits a term when its pattern would match ordinary words, and gives curated places instead where a pattern would mislead.
+
+Questions for the owner:
+- C2.5 ex-mmaths16 (exactly one of six letters correct, $\frac{11}{30}$) has the same numbers as C2.2 p-hmmt00 (exactly one of six hats correct). Keep both, or replace one?
+- Other books still have British spellings (Algebra II: "centre" 30 times, and "colour", "neighbour", "labelled"; Geometry II: "neighbour" 10 times; Algebra III: "labelled" once). Convert them as C2 was converted?
+- Should Algebra II get the same full reading (every page and solution) that C2 has had?
+
+On approval the 12 chapters move to S5 (owner-approved), as Geometry II's and Algebra II's did.
