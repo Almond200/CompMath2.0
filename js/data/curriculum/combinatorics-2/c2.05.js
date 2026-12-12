@@ -79,16 +79,50 @@ $$\begin{aligned}&k(k-1)^{n-1}-(k-1)^{n-1}-(-1)^{n-1}(k-1)\\&\quad=(k-1)^n+(-1)^
 {{item:p-ring}}`
     },
     "C2.5.3": {
-      body: String.raw`A walk on a graph moves along edges, one step at a time. To count walks of $n$ steps, record how many walks end at each vertex, and push the counts forward one step at a time.
+      body: String.raw`Chapter C1.8 counted paths on a grid of points that move one unit right ($R$) or one unit up ($U$) at each step. A path from $(0,0)$ to $(m,n)$ is a word of $m$ letters $R$ and $n$ letters $U$, and every such word is a path, so there are $\binom{m+n}m$ of them. The formula depends on that last fact. Change the grid a little and it fails.
+
+{{item:c-block}}
+
+Subtraction repairs one blocked point, but two blocked points need inclusion–exclusion, and ten need much more. A new kind of step breaks the formula in a different way. If a path may also move diagonally, from $(i,j)$ to $(i+1,j+1)$, its words no longer all have the same length, and no single binomial coefficient counts them. Both kinds of change call for a method that does not depend on a formula.
+
+### Counting point by point
+
+Look at the last step of a path. A right/up path that ends at $(2,2)$ arrives either from $(1,2)$, by a step $R$, or from $(2,1)$, by a step $U$.
+
+{{item:c-arrive}}
+
+The count at a point is the sum of the counts at the points one step before it. Nothing in that sentence uses the formula, so it still holds when the grid is changed. A blocked point is reached by no path, so its count is $0$, and the points after it simply receive nothing from it. An extra kind of step adds one more point to look back to.
+
+:::theorem thm-grid | Counting paths point by point | sum rule for paths
+Paths start at a point $S$ and use a fixed set of steps, each of which increases $i+j$; some points are blocked. Let $F(P)$ be the number of paths from $S$ to $P$ that avoid the blocked points. Then $F(S)=1$, $F(P)=0$ at a blocked point, and at every other point
+$$F(P)=\sum F(Q),$$
+the sum over the points $Q$ from which one allowed step leads to $P$.
+:::
+
+__Proof.__ A path to an unblocked point $P\ne S$ has a last step, which comes from one of the points $Q$. Cutting off that step leaves a path to $Q$ avoiding the blocked points, and appending the step to such a path gives a path to $P$. So the paths to $P$ whose last step comes from $Q$ match the paths to $Q$ one to one. Paths with different last steps are different, and every path has a last step, so adding over $Q$ counts each path to $P$ exactly once. $\square$
+
+Every step increases $i+j$, so the points can be filled in order of $i+j$: each point's count needs only counts that are already written. This way of computing, one point at a time from the points before it, is called __dynamic programming__, and the grid is its first picture.
+
+{{item:c-lattice}}
+
+{{item:ex-lattice}}
+
+{{fig:lattice}}
+
+{{item:ex-aime18}}
+
+### Walks on a graph
+
+The same rule works on any network of points and connections. A __graph__ is a set of points, its __vertices__, some pairs of which are joined by __edges__. A __walk__ moves along edges, one step at a time, and may return to a vertex it has visited. Now the steps do not increase anything, so the table is indexed by the number of steps as well as the vertex.
 
 :::theorem thm-walk | Counting walks step by step | walk recurrence
 Let $w_n(v)$ be the number of $n$-step walks from a fixed start that end at the vertex $v$. Then
 $$w_{n+1}(v)=\sum_{u\text{ adjacent to }v}w_n(u).$$
 :::
 
-A walk of $n+1$ steps ending at $v$ is a walk of $n$ steps ending at a neighbor $u$ of $v$, followed by the step $u\to v$; different walks or different neighbors give different longer walks. This is the same last-step argument as for tilings, with the vertex as the state.
+The proof is the one for {{ref:thm-grid}}: a walk of $n+1$ steps ending at $v$ is a walk of $n$ steps ending at a neighbor $u$ of $v$, followed by the step $u\to v$, and different walks or different neighbors give different longer walks. Here the pair (number of steps, vertex) plays the part of a point of the grid.
 
-When the graph is symmetric, vertices that look alike can share a state, which shrinks the table.
+When the graph is symmetric, vertices that look alike can share an entry, which shrinks the table.
 
 {{fig:cube-walks}}
 
@@ -98,38 +132,46 @@ When the graph is symmetric, vertices that look alike can share a state, which s
 
 {{item:ex-pumac09b}}
 
+Chapter C2.6 takes the method further: it asks in general what must be recorded at each step, as the point or the vertex is recorded here, and proves that the table is right.
+
 ### Practice
 
 {{item:p-calgary22}}
 
-{{item:p-lehigh15}}
-
-{{item:p-lehigh03}}`
-    },
-    "C2.5.4": {
-      body: String.raw`A lattice path from $(0,0)$ with unit steps right ($R$) and up ($U$) is a walk on the grid graph in which every edge points right or up. Its state is its position, and the walk recurrence becomes
-$$P(i,j)=P(i-1,j)+P(i,j-1),$$
-with $P(0,0)=1$ and $P=0$ off the board. Without restrictions this gives $P(i,j)=\binom{i+j}i$, but the table is more useful than the formula: a forbidden point is handled by writing $0$ there and carrying on.
-
-{{item:c-lattice}}
-
-{{fig:lattice}}
-
-{{item:ex-lattice}}
-
-### Paths with a boundary
-
-Many sequence problems are lattice paths in disguise. A sequence of coin tosses is a walk that goes up for heads and down for tails, and "heads are always ahead" is a walk that stays above the line $0$.
-
-{{item:ex-amc26}}
-
-### Practice
-
-{{item:p-hmmt12}}
+{{item:p-pumac13}}
 
 {{item:p-avoid}}
 
-{{item:p-gmy19}}`
+{{item:p-lehigh03}}
+
+{{item:p-smt18}}
+
+{{item:p-lehigh15}}
+
+{{item:p-lehigh26}}`
+    },
+    "C2.5.4": {
+      body: String.raw`Many problems about sequences are path problems in disguise. Once a sequence is drawn as a path, the table of {{ref:thm-grid}} counts it, with a $0$ at every point the conditions forbid. This section is about the drawing; the counting is the method of Section C2.5.3.
+
+A sequence of two kinds of events, such as goals by two teams, votes for two candidates or heads and tails, is a right/up path: the point $(i,j)$ records $i$ events of the first kind and $j$ of the second. A condition on every beginning of the sequence, such as "the home team is never behind", is a set of forbidden points.
+
+{{item:ex-score}}
+
+### Paths with a boundary
+
+The same sequence can also be drawn as a walk that goes up for one kind of event and down for the other. Then the conditions become a line the walk must not cross.
+
+{{item:ex-amc26}}
+
+Chapter C2.7 counts paths with a boundary by a formula, using reflection; the table works for every boundary, including those no formula fits.
+
+### Practice
+
+{{item:p-gmy19}}
+
+{{item:p-votes}}
+
+{{item:p-hmmt12}}`
     },
     "C2.5.5": {
       body: String.raw`In an unfamiliar problem no one tells you the state. A reliable way to find it: build the object from left to right, and ask what you must remember about what has been built so far in order to know which next moves are allowed. Remember exactly that and nothing more.
@@ -202,35 +244,36 @@ The first statement holds because a run ends exactly where the symbol changes. F
 
 {{item:ex-aime86}}
 
-### Patterns and a counter in the state
+### Beyond runs
 
-To count strings avoiding a pattern, the state records how much of the pattern has just been written. To count strings with __exactly__ $j$ occurrences, add the count so far to the state. Both are tables like the ones above, only with more columns.
+Runs describe a string by its blocks. Some conditions are not about blocks: a string that must avoid $ABBA$, or must contain a pattern exactly twice. For those, the table of Section C2.5.3 is used with a fuller record of the past, and Chapter C2.6 shows how to choose that record (Section C2.6.3 for patterns, Section C2.6.6 for counts).
 
 ### Practice
 
 {{item:p-adjacent}}
 
-{{item:p-lehigh17}}
+{{item:p-pumac25}}
 
-{{item:p-pumac25}}`
+{{item:p-amc15}}`
     }
   },
   close: {
     body: String.raw`### What this chapter established
 
-A recurrence is a case split on the first or last piece that is disjoint, exhaustive and reversible ({{ref:thm-domino}}), with initial values checked against small cases, including the empty object. When a single count loses information, a state is added: the first color of a ring ({{ref:thm-ring}}), the current vertex of a walk ({{ref:thm-walk}}), the position of a path, what has just been written. Derangements satisfy $D_n=(n-1)(D_{n-1}+D_{n-2})$ ({{ref:thm-derange}}). Strings can be counted by their runs ({{ref:lem-runs}}).
+A recurrence is a case split on the first or last piece that is disjoint, exhaustive and reversible ({{ref:thm-domino}}), with initial values checked against small cases, including the empty object. Paths are counted point by point: the count at a point is the sum of the counts at the points one step before it, with $0$ at a blocked point ({{ref:thm-grid}}), and the same rule counts walks on a graph ({{ref:thm-walk}}). When a single count loses information, more is recorded: the first color of a ring ({{ref:thm-ring}}), the current vertex of a walk, the position of a path, what has just been written. Derangements satisfy $D_n=(n-1)(D_{n-1}+D_{n-2})$ ({{ref:thm-derange}}). Strings can be counted by their runs ({{ref:lem-runs}}).
 
 ### Signals to look for
 
 - "In how many ways" with a size $n$ and a local rule: try the last piece.
 - A ring or a cycle: track the first choice, or subtract the row colorings with equal ends.
 - Moves on a graph or a board: a table of counts per vertex, using symmetry to merge vertices.
-- Restricted sequences: a lattice path, with forbidden points or a boundary line.
+- A grid with blocked points or unusual steps: fill in the table point by point.
+- Restricted sequences: draw them as a lattice path, with forbidden points or a boundary line.
 - A rule about neighbors in a string: runs, or a state recording the last few symbols.
 
 ### Where this goes next
 
-Chapter C2.7 counts paths with global restrictions (Catalan numbers, reflection). Chapter C2.8 turns recurrences into generating functions, and A2.10 solves linear recurrences in closed form.
+Chapter C2.6 makes the table a general method: it asks what must be recorded at each step, proves that the table counts correctly, and applies it to patterns, tilings, regions and running totals. Chapter C2.7 counts paths with global restrictions by formulas (Catalan numbers, reflection). Chapter C2.8 turns recurrences into generating functions, and A2.10 solves linear recurrences in closed form.
 
 ### Reference cards
 
@@ -352,7 +395,7 @@ __Counting.__ The lengths are $4j+5$ and $4j+6$, at most $100$: $j=0,\dots,23$ i
     "p-lehigh15": {
       kind: "practice", slug: "2015-lehigh-math-contest-32",
       answer: "90", prompt: "Enter the number of paths.",
-      solution: String.raw`Going from the top-left to the bottom-right corner needs $4$ steps right and $4$ down. A diagonal step does one of each, so a $6$-move path has $2$ diagonal, $2$ right and $2$ down moves, in any order: $\dfrac{6!}{2!\,2!\,2!}=90$. (The table $K(i,j)=K(i-1,j)+K(i,j-1)+K(i-1,j-1)$, kept separately by number of moves, gives the same.)`
+      solution: String.raw`Going from the top-left to the bottom-right corner needs $4$ steps right and $4$ down. A diagonal step does one of each, so a $6$-move path has $2$ diagonal, $2$ right and $2$ down moves, in any order: $\dfrac{6!}{2!\,2!\,2!}=90$. (The table of {{ref:thm-grid}}, kept separately by number of moves, gives the same.)`
     },
     "p-lehigh03": {
       kind: "practice", slug: "2003-lehigh-math-contest-29",
@@ -360,6 +403,70 @@ __Counting.__ The lengths are $4j+5$ and $4j+6$, at most $100$: $j=0,\dots,23$ i
       solution: String.raw`__The state is the distance from the diagonal.__ The letter in row $r$, column $c$ depends only on $d=|r-c|$: $\mathrm L,\mathrm E,\mathrm H,\mathrm I,\mathrm G,\mathrm H$ for $d=0,1,\dots,5$. Each move changes $d$ by exactly $1$. Spelling LEHIGH needs $d=0,1,2,3,4$ and then an $\mathrm H$; from $d=4$ the next square has $d=3$ (an $\mathrm I$) or $d=5$. So $d$ rises by $1$ at every move, and the path ends at a corner with $d=5$.
 
 __Count backward from the corner.__ From the top-right corner, a path back to the diagonal makes $5$ moves, each left or down; every such choice stays in the table and ends on the diagonal. That is $2^5=32$ paths, and $32$ more for the other corner: $64$.`
+    },
+    "c-block": {
+      kind: "checkpoint",
+      q: String.raw`How many paths with unit steps right and up go from $(0,0)$ to $(2,2)$ without passing through $(1,1)$?`,
+      answer: "2",
+      solution: String.raw`Of the $\binom42=6$ words, the four that start $RU$ or $UR$ pass through $(1,1)$. Only $RRUU$ and $UURR$ are left: $2$ paths.`
+    },
+    "c-arrive": {
+      kind: "checkpoint",
+      q: String.raw`With unit steps right and up and no blocked points, $3$ paths go from $(0,0)$ to $(1,2)$ and $3$ go to $(2,1)$. How many go to $(2,2)$?`,
+      answer: "6",
+      solution: String.raw`Every path to $(2,2)$ arrives from $(1,2)$ or from $(2,1)$, and each path to one of those points extends to $(2,2)$ in one way. So $3+3=6$, which agrees with $\binom42=6$.`
+    },
+    "ex-aime18": {
+      kind: "example", slug: "2018-aime-ii-8",
+      title: "Unusual steps, the same rule",
+      solution: String.raw`__The rule.__ A jump into $(x,y)$ comes from $(x-1,y)$, $(x-2,y)$, $(x,y-1)$ or $(x,y-2)$. By {{ref:thm-grid}}, with $F(0,0)=1$ and $F=0$ at points with a negative coordinate,
+$$\begin{aligned}F(x,y)={}&F(x-1,y)+F(x-2,y)\\&+F(x,y-1)+F(x,y-2).\end{aligned}$$
+
+__The table.__ Fill the rows from $y=0$ upward, each row from left to right:
+
+| | $x=0$ | $1$ | $2$ | $3$ | $4$ |
+| $y=4$ | $5$ | $20$ | $71$ | $207$ | $556$ |
+| $y=3$ | $3$ | $10$ | $32$ | $84$ | $207$ |
+| $y=2$ | $2$ | $5$ | $14$ | $32$ | $71$ |
+| $y=1$ | $1$ | $2$ | $5$ | $10$ | $20$ |
+| $y=0$ | $1$ | $1$ | $2$ | $3$ | $5$ |
+
+For example, $F(2,2)=F(1,2)+F(0,2)+F(2,1)+F(2,0)=5+2+5+2=14$. The answer is $556$.
+
+__Why not a formula.__ A route is a choice of jump lengths in each direction and an interleaving of them, so a formula exists, but it is a sum over all ways of writing $4$ as $1$s and $2$s twice over. The table is shorter and harder to get wrong.`
+    },
+    "p-pumac13": {
+      kind: "practice", slug: "2013-pumac-division-b-combinatorics-3",
+      answer: "181", prompt: "Enter the integer answer.",
+      solution: String.raw`Put Fine Hall at $(0,0)$, McCosh at $(3,10)$ and Frist at $(2,4)$, and fill the table of {{ref:thm-grid}} with a $0$ at $(2,4)$; the entry at $(3,10)$ is $181$. With one blocked point, subtraction checks it: $\binom{13}3=286$ routes in all, and $\binom62\binom71=15\cdot7=105$ through Frist, leaving $181$.`
+    },
+    "p-smt18": {
+      kind: "practice", slug: "2018-smt-general-14",
+      answer: "208", prompt: "Enter the integer answer.",
+      solution: String.raw`The forbidden points are the corners of the two black holes: $(1,4),(2,4),(1,5),(2,5)$ and $(3,1),(4,1),(3,2),(4,2)$. Fill the table of {{ref:thm-grid}} with $0$ at those eight points. Row by row from $y=0$, for $x=0,\dots,6$:
+
+| | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ |
+| $y=6$ | $1$ | $1$ | $1$ | $11$ | $41$ | $102$ | $208$ |
+| $y=5$ | $1$ | $0$ | $0$ | $10$ | $30$ | $61$ | $106$ |
+| $y=4$ | $1$ | $0$ | $0$ | $10$ | $20$ | $31$ | $45$ |
+| $y=3$ | $1$ | $4$ | $10$ | $10$ | $10$ | $11$ | $14$ |
+| $y=2$ | $1$ | $3$ | $6$ | $0$ | $0$ | $1$ | $3$ |
+| $y=1$ | $1$ | $2$ | $3$ | $0$ | $0$ | $1$ | $2$ |
+| $y=0$ | $1$ | $1$ | $1$ | $1$ | $1$ | $1$ | $1$ |
+
+The answer is $208$. (Subtraction would need inclusion–exclusion over eight points; the table needs eight zeros.)`
+    },
+    "p-lehigh26": {
+      kind: "practice", slug: "2026-lehigh-math-contest-20",
+      hints: [String.raw`After the start, which points with $m+n\equiv1$ or $2\pmod3$ can lead to which?`],
+      answer: "322", prompt: "Enter the integer answer.",
+      solution: String.raw`The table of {{ref:thm-grid}} works, with $F(m,n)=F(m-1,n)+F(m,n-1)+F(m-1,n-1)$ and $0$ at the forbidden points, but the forbidden points also make the path rigid. Follow the sum $m+n$: a single step raises it by $1$ and a diagonal step by $2$. From a sum $\equiv1\pmod3$ a diagonal step would land on a multiple of $3$, so the step is single. From a sum $\equiv2$ a single step would, so the step is diagonal. Only the first step, from the origin, has a choice.
+
+__First step single.__ The sums are $0,1,2,4,5,7,\dots,26,28$: one single step, then $9$ pairs (single, diagonal). The $9$ diagonals reach $(9,9)$, so the $10$ single steps make up $(5,5)$: choose which $5$ go right, $\binom{10}5=252$ ways.
+
+__First step diagonal.__ The sums are $0,2,4,5,7,\dots,26,28$: two diagonals, then $8$ pairs. The $10$ diagonals reach $(10,10)$ and the $8$ single steps make up $(4,4)$: $\binom84=70$ ways.
+
+Every such choice keeps away from the forbidden points, since only the sums matter. The answer is $252+70=322$.`
     },
     "c-lattice": {
       kind: "checkpoint",
@@ -371,7 +478,7 @@ __Count backward from the corner.__ From the top-right corner, a path back to th
       kind: "example",
       title: "A forbidden point, handled by a zero",
       problem: String.raw`How many paths with unit steps right and up go from $(0,0)$ to $(4,3)$ without passing through $(2,1)$?`,
-      solution: String.raw`__The table.__ Fill in $P(i,j)$ row by row, adding the entries to the left and below, and write $0$ at $(2,1)$ ({{ref:fig:lattice}}). The bottom row and left column are all $1$s; the entry at $(4,3)$ is $17$.
+      solution: String.raw`__The table.__ Fill in the counts of {{ref:thm-grid}} row by row, adding the entries to the left and below, and write $0$ at $(2,1)$ ({{ref:fig:lattice}}). The bottom row and left column are all $1$s; the entry at $(4,3)$ is $17$.
 
 __A check by subtraction.__ All paths: $\binom73=35$. Paths through $(2,1)$: $\binom31$ to reach it and $\binom42$ from it to $(4,3)$, $3\cdot6=18$. So $35-18=17$.
 
@@ -396,16 +503,38 @@ __The table.__ Count walks by position, with position $0$ forbidden. After each 
 
 __The probability.__ $10$ of the $2^5=32$ equally likely sequences of the last five tosses qualify: $\tfrac{10}{32}=\tfrac5{16}$, choice (D).`
     },
+    "ex-score": {
+      kind: "example",
+      title: "A score that is never behind",
+      problem: String.raw`A hockey game ends $4$ to $3$ for the home team. In how many orders can the seven goals have been scored if the home team was never behind?`,
+      solution: String.raw`__The drawing.__ Record the score as a point $(h,a)$: $h$ home goals and $a$ away goals. A goal is a step right (home) or up (away), and the game is a right/up path from $(0,0)$ to $(4,3)$. "Never behind" means the path never visits a point with $a>h$, so those points are blocked.
+
+__The table.__ By {{ref:thm-grid}}, with $0$ above the diagonal:
+
+| | $h=0$ | $1$ | $2$ | $3$ | $4$ |
+| $a=3$ | $0$ | $0$ | $0$ | $5$ | $14$ |
+| $a=2$ | $0$ | $0$ | $2$ | $5$ | $9$ |
+| $a=1$ | $0$ | $1$ | $2$ | $3$ | $4$ |
+| $a=0$ | $1$ | $1$ | $1$ | $1$ | $1$ |
+
+There are $14$ orders. Every goal sequence with a forbidden beginning has been left out at the first point where the away team led.`
+    },
+    "p-votes": {
+      kind: "practice",
+      problem: String.raw`In an election, candidate $A$ receives $5$ votes and candidate $B$ receives $3$. The votes are counted one at a time. In how many orders of counting is $A$ strictly ahead of $B$ after every vote?`,
+      answer: "14", prompt: "Enter the integer answer.",
+      solution: String.raw`Draw the count as a right/up path from $(0,0)$ to $(5,3)$, with $A$'s votes as steps right. "Strictly ahead after every vote" blocks every point $(a,b)$ with $a\le b$ other than the start. So the first vote goes to $A$, and the table of {{ref:thm-grid}} with those points set to $0$ gives, row by row from $b=0$: $1,1,1,1,1$ for $a=1,\dots,5$; then $0,1,2,3,4$ for $a=1,\dots,5$ at $b=1$ (with $(1,1)$ blocked); then $0,0,2,5,9$ at $b=2$; and $0,0,0,5,14$ at $b=3$. The answer is $14$.`
+    },
     "p-hmmt12": {
       kind: "practice", slug: "2012-hmmt-february-combinatorics-4",
       answer: "330", prompt: "Enter the number of ways.",
-      solution: String.raw`The table $P(i,j)=P(i-1,j)+P(i,j-1)$ with $0$ at every point with both coordinates odd gives $330$ at $(8,14)$. A shortcut confirms it: a path can pass between points with even coordinates only through points with one odd coordinate, so it moves from even point to even point by two steps in a straight line; that is a lattice path from $(0,0)$ to $(4,7)$ in a grid of double steps: $\binom{11}4=330$.`
+      solution: String.raw`The table of {{ref:thm-grid}} with $0$ at every point with both coordinates odd gives $330$ at $(8,14)$. A shortcut confirms it: a path can pass between points with even coordinates only through points with one odd coordinate, so it moves from even point to even point by two steps in a straight line; that is a lattice path from $(0,0)$ to $(4,7)$ in a grid of double steps: $\binom{11}4=330$.`
     },
     "p-avoid": {
       kind: "practice",
       problem: String.raw`How many paths with unit steps right and up go from $(0,0)$ to $(5,5)$ avoiding both $(2,2)$ and $(3,3)$?`,
       answer: "84",
-      solution: String.raw`Fill the table with $0$ at $(2,2)$ and $(3,3)$: the corner gets $84$. By inclusion–exclusion: $252$ paths, $\binom42\binom63=120$ through $(2,2)$, $120$ through $(3,3)$, and $\binom42\binom21\binom42=72$ through both: $252-240+72=84$.`
+      solution: String.raw`Fill the table of {{ref:thm-grid}} with $0$ at $(2,2)$ and $(3,3)$: the corner gets $84$. By inclusion–exclusion: $252$ paths, $\binom42\binom63=120$ through $(2,2)$, $120$ through $(3,3)$, and $\binom42\binom21\binom42=72$ through both: $252-240+72=84$.`
     },
     "p-gmy19": {
       kind: "practice", slug: "2019-girls-in-math-at-yale-individual-2",
@@ -537,27 +666,20 @@ __Count.__ Split $6$ into $4$ positive parts and $9$ into $4$ positive parts: $\
       answer: "105",
       solution: String.raw`The chosen numbers form $3$ blocks: one pair and two singles, separated by gaps of unchosen numbers. Choose which block is the pair ($3$ ways). The $6$ unchosen numbers form $4$ gaps (before, between, after), the two inner gaps at least $1$: give each inner gap $1$, and distribute the remaining $4$ freely into $4$ gaps, $\binom73=35$ ways. Total $3\cdot35=105$.`
     },
-    "p-lehigh17": {
-      kind: "practice", slug: "2017-lehigh-math-contest-29",
-      answer: "338", prompt: "Enter the number of strings.",
-      solution: String.raw`__The state.__ Record the longest ending of the string so far that is a beginning of $ABBA$: none, $A$, $AB$ or $ABB$. The next letter moves between these:
-
-- after none: $A$ gives $A$, $B$ gives none;
-- after $A$: $A$ gives $A$, $B$ gives $AB$;
-- after $AB$: $A$ gives $A$, $B$ gives $ABB$;
-- after $ABB$: $B$ gives none, and $A$ would complete $ABBA$, which is forbidden.
-
-__The table.__ With counts $(n_0,n_1,n_2,n_3)$ for the four states, $n_0'=n_0+n_3$, $n_1'=n_0+n_1+n_2$, $n_2'=n_1$, $n_3'=n_2$. From $(1,0,0,0)$ at length $0$:
-
-| length | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ | $7$ | $8$ | $9$ |
-| total | $2$ | $4$ | $8$ | $15$ | $28$ | $52$ | $97$ | $181$ | $338$ |
-
-At length $9$ the four counts are $(52,157,84,45)$, total $338$. A check: at length $4$ only $ABBA$ itself is excluded, and $16-1=15$.`
-    },
     "p-pumac25": {
       kind: "practice", slug: "2025-pumac-division-a-combinatorics-1",
       answer: "151", prompt: "Enter the number of strings.",
       solution: String.raw`The state is the last symbol. The rules forbid $0$ followed by $1$ and $1$ followed by $2$, so after $0$ comes $0$ or $2$; after $1$ comes $0$ or $1$; after $2$ comes anything. Start with $0$ or $1$ (not $2$), and at the end drop strings ending in $0$. With counts $(z,o,t)$ of strings ending in $0,1,2$: length $1$ is $(1,1,0)$; then $z'=z+o+t$, $o'=o+t$, $t'=z+t$. Length $2$: $(2,1,1)$; $3$: $(4,2,3)$; $4$: $(9,5,7)$; $5$: $(21,12,16)$; $6$: $(49,28,37)$; $7$: $(114,65,86)$. Strings not ending in $0$: $65+86=151$. (Check at length $3$: $2+3=5$, as the statement says.)`
+    },
+    "p-amc15": {
+      kind: "practice", slug: "2015-amc-12a-22",
+      hints: [String.raw`Describe a good string by its first letter and its run lengths, then look at the counts modulo $12$ for small lengths.`],
+      answer: "D", prompt: "Enter the letter of your choice.",
+      solution: String.raw`__Runs.__ By {{ref:lem-runs}}, a good string is a first letter and a list of run lengths, each $1$, $2$ or $3$, adding up to $n$. So $S(n)=2c_n$, where $c_n$ counts ordered sums of $1$s, $2$s and $3$s equal to $n$. Splitting on the last part, $c_n=c_{n-1}+c_{n-2}+c_{n-3}$, with $c_0=1$, $c_1=1$, $c_2=2$.
+
+__Modulo $2$ and modulo $3$.__ Since $S(n)=2c_n$, it is enough to know $c_n$ modulo $6$, that is, modulo $2$ and modulo $3$. Each value depends only on the three before it, so once three consecutive remainders repeat, everything after repeats. Modulo $2$ the remainders are $1,1,0,0,1,1,0,0,\dots$, with period $4$. Modulo $3$ they are
+$$1,1,2,1,1,1,0,2,0,2,1,0,0,\ 1,1,2,\dots,$$
+with period $13$. Now $2015=4\cdot503+3$ and $2015=13\cdot155$, so $c_{2015}\equiv c_3\equiv0\pmod2$ and $c_{2015}\equiv c_0\equiv1\pmod3$. Then $c_{2015}\equiv4\pmod6$, and $S(2015)=2c_{2015}\equiv8\pmod{12}$, choice (D).`
     },
     "r-lehigh00": {
       kind: "practice", slug: "2000-lehigh-math-contest-39",
@@ -688,17 +810,24 @@ __Split on a crossing.__ After $8$ steps every path is on the line $x+y=0$, at e
 
 __Each case is unrestricted.__ A path to $(-2,2)$ has $x\le-2$ throughout, and from $(-2,2)$ on it has $y\ge2$, so it never meets the inside of the square: $\binom82^2=784$ paths. Likewise $\binom81^2=64$ through $(-3,3)$ and $1$ through $(-4,4)$. Doubling for the mirror images: $2(784+64+1)=1698$, choice (D).
 
-__The table as a check.__ Filling $P(x,y)$ from $(-4,-4)$ with $0$ at the nine forbidden points gives the same $1698$. The table always works; the split on a line is faster when, as here, each case turns out to be unrestricted.`
+__The table as a check.__ Filling the table of {{ref:thm-grid}} from $(-4,-4)$ with $0$ at the nine forbidden points gives the same $1698$. The table always works; the split on a line is faster when, as here, each case turns out to be unrestricted.`
     },
-    "ch-3x8": {
-      kind: "practice",
-      problem: String.raw`In how many ways can a $3\times8$ board be tiled by $1\times2$ dominoes?`,
-      answer: "153",
-      solution: String.raw`__States.__ Cut the board after each column; dominoes sticking out of a column into the next are the state. Let $f_n$ count tilings of a $3\times n$ board and $g_n$ count tilings of a $3\times n$ board with one corner square removed. Splitting on the left column: $f_n=f_{n-2}+2g_{n-1}$ (three horizontal dominoes, or a vertical domino plus one horizontal one, in two mirror positions) and $g_n=f_{n-1}+g_{n-2}$.
+    "ch-aime07": {
+      kind: "practice", slug: "2007-aime-i-6",
+      hints: [String.raw`List the points the frog can land on, and count the move sequences ending at each, from left to right.`],
+      answer: "169", prompt: "Enter the integer answer.",
+      solution: String.raw`The frog only lands on multiples of $3$ or of $13$ from $0$ to $39$, and every move goes right, so {{ref:thm-grid}} applies on a line: the count at a point is the sum of the counts at the points one move before it. A point $q$ leads to the next multiple of $3$ after $q$ and to the next multiple of $13$ after $q$.
 
-__The table.__ $f_0=1$, $g_1=1$, $f_2=3$, $g_3=f_2+g_1=4$, $f_4=f_2+2g_3=11$, $g_5=15$, $f_6=41$, $g_7=56$, $f_8=41+112=153$. (Odd widths have no tilings: the area is odd.)`
-    }
+- $0,3,6,9,12$: one way each (only steps to the next multiple of $3$, since $13$ is the next multiple of $13$ for all of them).
+- $13$: from $0,3,6,9,12$, so $5$.
+- $15$: from $12$ and $13$, so $1+5=6$; then $18,21,24$: $6$ each.
+- $26$: from every landing point from $13$ to $24$, so $5+6+6+6+6=29$.
+- $27$: from $24$ and $26$, so $6+29=35$; then $30,33,36$: $35$ each.
+- $39$: from $36$ by a step of $3$, and from $26,27,30,33,36$ by a step to the next multiple of $13$. Counting $36$ once (both of its moves land on $39$, and they are the same move), the total is $29+35+35+35+35=169$.
+
+The answer is $169$.`
+    },
   },
   review: { title: "Review Problems", items: ["r-lehigh00", "r-umd16", "r-lehigh14", "r-umd17", "r-round", "r-pumac13", "r-amc20", "r-smt11", "r-mmaths16", "r-tiles", "r-runs", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-3x8", "ch-amc19", "ch-lehigh21", "ch-hmmt22", "ch-amc10", "ch-pumac13"] }
+  challenge: { title: "Challenge Problems", items: ["ch-pumac13", "ch-hmmt22", "ch-amc10", "ch-lehigh21", "ch-amc19", "ch-aime07"] }
 };
