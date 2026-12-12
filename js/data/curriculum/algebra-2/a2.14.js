@@ -232,15 +232,15 @@ A gap of $d$ leaves $d$ terms at each end. By {{ref:thm-small}}, any proper rati
 
 {{item:ex-smt12}}
 
-A telescoped sum is also a closed form, and a closed form found this way can be proved directly by induction (A2.9.2), with no decomposition at all; the last problem of this section asks for that.
+A telescoped sum is also a closed form, and a closed form found this way can be proved directly by induction (A2.9.2), with no decomposition at all; {{ref:pp-ind}} asks for that.
 
 ### Practice
-
-{{item:p-ahsme77}}
 
 {{item:p-arml12}}
 
 {{item:p-pumac18}}
+
+{{item:p-ahsme77}}
 
 {{item:p-amc25}}
 
@@ -728,5 +728,5 @@ __(b)__ Put $x=1$: the left side is $\frac1{(n+1)!}$, so $\sum_k\frac{(-1)^k\bin
     }
   },
   review: { title: "Review Problems", items: ["r-smt21", "r-duke11", "r-aime02a", "r-aime02b", "r-smt24", "r-bmt20", "r-hmmt03", "r-ahsme91", "r-chmmc16", "r-duke19", "r-ahsme86", "rp-gap"] },
-  challenge: { title: "Challenge Problems", items: ["ch-aime84", "ch-hmmt06", "ch-smt12", "ch-pumac13", "ch-pumac17", "chp-binom"] }
+  challenge: { title: "Challenge Problems", items: ["ch-pumac17", "ch-pumac13", "ch-smt12", "ch-hmmt06", "ch-aime84", "chp-binom"] }
 };

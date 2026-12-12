@@ -206,9 +206,9 @@ The quadratic $x^2+x+41$ is prime at $x=0,1,\dots,39$, but $40^2+40+41=41^2$. No
 
 {{item:p-ahsme75}}
 
-{{item:p-amc14}}
-
 {{item:p-hmmt25}}
+
+{{item:p-amc14}}
 
 {{item:p-own-intval}}`
     },
@@ -735,5 +735,5 @@ For real $u$ and $v$, one of $|u+v|$ and $|u-v|$ is $|u|+|v|$ and the other is $
     }
   },
   review: { title: "Review Problems", items: ["r-ahsme69", "r-own-sym", "r-amc13", "r-own-interval", "r-hmmt22", "r-own-int", "r-ahsme79", "r-own-loc", "r-umd22", "r-smt13", "r-own-comp", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-amc09", "ch-arml11", "ch-hmmt11", "ch-arml13", "ch-aime17", "ch-own-abc"] }
+  challenge: { title: "Challenge Problems", items: ["ch-arml13", "ch-amc09", "ch-aime17", "ch-arml11", "ch-hmmt11", "ch-own-abc"] }
 };

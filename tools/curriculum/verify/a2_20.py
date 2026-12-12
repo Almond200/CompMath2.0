@@ -44,7 +44,8 @@ def cis(t): return sp.cos(t) + I * sp.sin(t)
 # Opening and A2.20.1
 V["open-first"] = sp.expand((1 + I) ** 4); assert V["open-first"] == -4
 assert sp.expand((1 + I) ** 2 - 2 * (1 + I) + 2) == 0          # 1 + i is a root of x^2 - 2x + 2
-V["c-div"] = "-1+2i"; assert eq((3 + 4 * I) / (1 - 2 * I), -1 + 2 * I)
+_q = sp.nsimplify((3 + 4 * I) / (1 - 2 * I)); assert eq(_q, -1 + 2 * I)
+V["c-div"] = "1"; assert sp.re(_q) + sp.im(_q) == 1
 setL("2025-amc-12b-3", {"A": 6 - 5 * I, "B": -10 * I, "C": 10 * I, "D": -10, "E": 10}, sp.expand(I * (I - 1) * (I - 2) * (I - 3)))
 a = sp.symbols("a", real=True)
 sol = [s for s in sp.solve(sp.Eq(a + sp.sqrt(a ** 2 + 64), 2), a)]; assert sol == [-15]
@@ -191,7 +192,8 @@ z5 = cmath.exp(2j * math.pi / 5)
 p21 = fz(z5) * fz(z5 ** 2) * fz(z5 ** 3) * fz(z5 ** 4); assert abs(p21 - 125) < 1e-9; V["p-pumac21"] = 125
 
 # A2.20.5
-V["c-exp"] = "i"; assert abs(cmath.exp(1j * math.pi / 3) * cmath.exp(1j * math.pi / 6) - 1j) < 1e-12
+_w = cmath.exp(1j * math.pi / 3) * cmath.exp(1j * math.pi / 6); assert abs(_w - 1j) < 1e-12
+V["c-exp"] = "1"; assert abs(_w.imag - 1) < 1e-12
 # 2012 AIME I 6: z^143 = z, |z| = 1, z = cis(2 pi k / 142); Im z = sin(m pi / n) with m < n coprime
 ns = set()
 for k in range(142):

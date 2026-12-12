@@ -246,7 +246,7 @@ Sometimes a problem does not give the domain at all, only conditions the functio
 {{item:p-range}}`
     },
     "A2.1.7": {
-      body: String.raw`__Optional.__ Nothing later depends on this section.
+      body: String.raw`__Extension.__ Nothing later depends on this section.
 
 The definition of a set asked only for a precise condition. It seems that any precise condition should define a set. In 1901 Bertrand Russell showed that this cannot be right.
 

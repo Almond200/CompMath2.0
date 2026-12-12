@@ -60,17 +60,17 @@ with equality exactly when all $a_i$ are equal. This is $AM\le QM$ from the chai
 
 {{item:p-bmt13}}
 
-{{item:p-ahsme77}}
-
-{{item:p-duke13}}
+{{item:p-pumac14}}
 
 {{item:p-pumac18}}
 
-{{item:p-pumac14}}
+{{item:p-duke13}}
 
-{{item:p-hmmt00}}
+{{item:p-ahsme77}}
 
-{{item:p-pumac13}}`
+{{item:p-pumac13}}
+
+{{item:p-hmmt00}}`
     },
     "A2.12.2": {
       body: String.raw`Fractions with squares on top and sums below appear often. One choice of the lists in Cauchy–Schwarz handles them all.
@@ -209,11 +209,11 @@ A problem may need two tools in turn, or a choice of how to split a term so that
 
 ### Practice
 
+{{item:p-pumac09}}
+
 {{item:p-gmy25}}
 
-{{item:p-umd26}}
-
-{{item:p-pumac09}}`
+{{item:p-umd26}}`
     }
   },
   close: {
@@ -269,7 +269,7 @@ Cauchy–Schwarz says only that this is at least $0$; the identity gives its exa
       title: "The range of one variable",
       solution: String.raw`__Isolate $c$.__ Then $a+b=2-c$ and $a^2+b^2=12-c^2$.
 
-__The bound.__ By the quadratic-mean form, $(a+b)^2\le2\left(a^2+b^2\right)$:
+By the quadratic-mean form, $(a+b)^2\le2\left(a^2+b^2\right)$:
 $$(2-c)^2\le2\left(12-c^2\right),$$
 that is, $3c^2-4c-20\le0$, or $(3c-10)(c+2)\le0$. So $-2\le c\le\frac{10}3$.
 
@@ -302,7 +302,7 @@ __Both ends occur.__ Equality needs $a=b$. At $c=-2$, $a=b=2$: $4+4+4=12$. At $c
 
 __Bound each pair.__ By the quadratic-mean form, $a^2+c^2\ge\frac{s^2}2$ and $b^2+d^2\ge\frac{t^2}2$, so
 $$\begin{aligned}a^2+b^2+c^2+d^2&\ge\frac{s^2+t^2}2\\&=\frac{17^2-2\cdot46}2=\frac{197}2.\end{aligned}$$
-__Equality.__ It needs $a=c=\frac s2$ and $b=d=\frac t2$, where $s,t$ are the roots of $u^2-17u+46=0$; its discriminant is $289-184=105>0$, so they are real. So $p+q=199$.`
+Equality needs $a=c=\frac s2$ and $b=d=\frac t2$, where $s,t$ are the roots of $u^2-17u+46=0$; its discriminant is $289-184=105>0$, so they are real. So $p+q=199$.`
     },
     "p-pumac14": {
       kind: "practice", slug: "2014-pumac-division-a-algebra-5",
@@ -326,9 +326,9 @@ __The range.__ $\frac{s^2-4s}2=\frac{(s-2)^2-4}2$ on $[0,12]$ runs from $-2$ (at
 $$x^2+y^2+z^2+4y+4z=S^2+2wS-386,$$
 that is, $x^2+(y+2)^2+(z+2)^2=S^2+2wS-378$.
 
-__The bound.__ The three numbers $x$, $y+2$, $z+2$ add up to $S+4$, so by the quadratic-mean form their squares add up to at least $\frac{(S+4)^2}3$. Hence $3\left(S^2+2wS-378\right)\ge(S+4)^2$. With $S=25-w$ this simplifies to $2w^2-29w+50\le0$, that is, $(2w-25)(w-2)\le0$, so $w\le\frac{25}2$.
+The three numbers $x$, $y+2$, $z+2$ add up to $S+4$, so by the quadratic-mean form their squares add up to at least $\frac{(S+4)^2}3$. Hence $3\left(S^2+2wS-378\right)\ge(S+4)^2$. With $S=25-w$ this simplifies to $2w^2-29w+50\le0$, that is, $(2w-25)(w-2)\le0$, so $w\le\frac{25}2$.
 
-__Equality.__ At $w=\frac{25}2$, $S=\frac{25}2$ and equality needs $x=y+2=z+2=\frac{S+4}3=\frac{11}2$: $x=\frac{11}2$, $y=z=\frac72$. They add up to $\frac{25}2$, and the condition holds (both sides are $207$). So $w_1+w_2=25+2=27$.`
+At $w=\frac{25}2$, $S=\frac{25}2$ and equality needs $x=y+2=z+2=\frac{S+4}3=\frac{11}2$: $x=\frac{11}2$, $y=z=\frac72$. They add up to $\frac{25}2$, and the condition holds (both sides are $207$). So $w_1+w_2=25+2=27$.`
     },
     "c-engel": {
       kind: "checkpoint",
@@ -363,7 +363,7 @@ __Bound the others.__ By {{ref:thm-engel}} with all numerators $1$, the reciproc
 $$\left(101-x\right)\left(101-\frac1x\right)\ge99^2.$$
 Expanding, $10201-101\left(x+\frac1x\right)+1\ge9801$, so $x+\frac1x\le\frac{401}{101}$.
 
-__Equality.__ It needs the other $99$ numbers equal. Take $x$ with $x+\frac1x=\frac{401}{101}$, and the others equal to $\frac{101-x}{99}$; then the condition on reciprocals holds exactly because the inequality above is an equality. So the largest value is $\frac{401}{101}$.`
+Equality needs the other $99$ numbers equal. Take $x$ with $x+\frac1x=\frac{401}{101}$, and the others equal to $\frac{101-x}{99}$; then the condition on reciprocals holds exactly because the inequality above is an equality. So the largest value is $\frac{401}{101}$.`
     },
     "p-recip": {
       kind: "practice",
@@ -386,7 +386,7 @@ Equality needs $d:e:f=3:4:5$, that is, $d=\frac{18}{25}$, $e=\frac{24}{25}$, $f=
 
 __Engel.__ $\frac{BC}{PD}=\frac{8^2}{8\cdot PD}$, and similarly, so by {{ref:thm-engel}}
 $$\begin{aligned}\frac{BC}{PD}+\frac{CA}{PE}+\frac{AB}{PF}&\ge\frac{(8+9+7)^2}{24\sqrt5}\\&=\frac{24}{\sqrt5}=\frac{24}5\sqrt5.\end{aligned}$$
-__Equality.__ It needs $\frac8{8PD}=\frac9{9PE}=\frac7{7PF}$, that is, $PD=PE=PF$: $P$ is the incenter. So $a=24$, $b=5$, $c=5$ and $abc=600$.`
+Equality needs $\frac8{8PD}=\frac9{9PE}=\frac7{7PF}$, that is, $PD=PE=PF$: $P$ is the incenter. So $a=24$, $b=5$, $c=5$ and $abc=600$.`
     },
     "pp-titu": {
       kind: "practice", proof: true,
@@ -423,7 +423,7 @@ __AM–GM on $11$ parts.__ The parts are $\frac{x^3}2$ twice, $\frac{4y^2}3$ thr
 $$\frac{x^6}4\cdot\frac{64y^6}{27}\cdot\frac{729z^6}{64}=\frac{27}4(xyz)^6=\frac{27}4.$$
 So by AM–GM, $x^3+4y^2+9z\ge11\sqrt[11]{\frac{27}4}$.
 
-__Equality.__ It needs $\frac{x^3}2=\frac{4y^2}3=\frac{3z}2=m$ for some $m>0$. Then $x^3=2m$, $y^2=\frac{3m}4$ and $z=\frac{2m}3$, so
+Equality needs $\frac{x^3}2=\frac{4y^2}3=\frac{3z}2=m$ for some $m>0$. Then $x^3=2m$, $y^2=\frac{3m}4$ and $z=\frac{2m}3$, so
 $$\begin{aligned}(xyz)^6&=\left(x^3\right)^2\left(y^2\right)^3z^6\\&=4m^2\cdot\frac{27m^3}{64}\cdot\frac{64m^6}{729}=\frac4{27}m^{11},\end{aligned}$$
 which is $1$ when $m^{11}=\frac{27}4$. At that $m$ all eleven parts are equal, and the sum is $11m=11\sqrt[11]{\frac{27}4}$, the minimum.`
     },
@@ -448,7 +448,7 @@ so $\lvert x+y+z\rvert\le3^{3/4}$, with equality when $\lvert x\rvert=\lvert y\r
 $$\begin{aligned}&\frac{x^4}4\cdot9x^2y^2\cdot18y^2\cdot36y^2z^2\cdot4z^4\\&\quad=5832(xyz)^6=5832\cdot\frac{64}{729}=512.\end{aligned}$$
 __AM–GM.__ So the sum is at least $9\sqrt[9]{512}=18$.
 
-__Equality.__ All nine parts equal $2$: $x^2=4$, $3xy=2$, $18y^2=2$, $6yz=2$, $2z^2=2$, satisfied by $x=2$, $y=\frac13$, $z=1$, and $xyz=\frac23$. The minimum is $18$.`
+Equality holds when all nine parts equal $2$: $x^2=4$, $3xy=2$, $18y^2=2$, $6yz=2$, $2z^2=2$, satisfied by $x=2$, $y=\frac13$, $z=1$, and $xyz=\frac23$. The minimum is $18$.`
     },
     "c-rearr": {
       kind: "checkpoint",
@@ -634,7 +634,7 @@ __Compute $\mu$.__ $a=\sqrt{\frac{2\mu}3}$ and $b=c=\sqrt{\frac\mu6}$, so $a^3+2
 $$\begin{aligned}\lvert p(-1)\rvert&=\left(1+\tfrac rq\right)(1+r)(1+rq)\\&=1+10+10r+r^3,\end{aligned}$$
 because the pairwise products add up to $\frac{r^2}q+r^2q+r^2=r\cdot10$ and the product of the roots is $r^3$.
 
-__The bound.__ $q+\frac1q\ge2$, so $10\ge3r$ and $r\le\frac{10}3$; the expression increases with $r$. At $q=1$ (a triple root $\frac{10}3$), $\lvert p(-1)\rvert=11+\frac{100}3+\frac{1000}{27}=\frac{2197}{27}$, and $m+n=2224$.`
+Now $q+\frac1q\ge2$, so $10\ge3r$ and $r\le\frac{10}3$; the expression increases with $r$. At $q=1$ (a triple root $\frac{10}3$), $\lvert p(-1)\rvert=11+\frac{100}3+\frac{1000}{27}=\frac{2197}{27}$, and $m+n=2224$.`
     },
     "ch-cmimc16": {
       kind: "practice", slug: "2016-cmimc-algebra-7",
@@ -666,7 +666,7 @@ Adding, the coefficients of $a^2$ and $d^2$ are $k$, and those of $b^2$ and $c^2
 
 __Choose $k$.__ They are equal when $4k^2-2k-1=0$, that is, $k=\frac{1+\sqrt5}4$. Then $ab+bc+cd\le k\left(a^2+b^2+c^2+d^2\right)$.
 
-__Equality.__ The three bounds are equalities when $b=2ka$, $c=b$ and $c=2kd$: for example $(a,b,c,d)=(1,2k,2k,1)$. So the maximum is $\frac{\sqrt5+1}4$.`
+The three bounds are equalities when $b=2ka$, $c=b$ and $c=2kd$: for example $(a,b,c,d)=(1,2k,2k,1)$. So the maximum is $\frac{\sqrt5+1}4$.`
     },
     "ch-smt24": {
       kind: "practice", slug: "2024-smt-algebra-8",
@@ -680,7 +680,7 @@ and with the lists $(a_i)$ and $\left(\frac1{c_i}\right)$,
 $$\begin{aligned}\sum\frac{a_i}{c_i}&\le\sqrt{\sum a_i^2}\sqrt{\sum\frac1{c_i^2}}\\&=\sqrt{\frac{16+9+4+1}{576}}=\frac{\sqrt{30}}{24}.\end{aligned}$$
 So $T\ge\frac{24}{\sqrt{30}}=\frac{4\sqrt{30}}5$.
 
-__Equality.__ The second step needs $a_i$ proportional to $\frac1{c_i}$, that is, to $(4,3,2,1)$; with $\sum a_i^2=1$, $a_i=\frac{(4,3,2,1)_i}{\sqrt{30}}$. Then $c_ia_i^2$ is the same for every $i$, which is the first step's equality case too. The value is $\frac{6\cdot64+8\cdot27+12\cdot8+24}{30\sqrt{30}}=\frac{24}{\sqrt{30}}$.`
+For equality, the second step needs $a_i$ proportional to $\frac1{c_i}$, that is, to $(4,3,2,1)$; with $\sum a_i^2=1$, $a_i=\frac{(4,3,2,1)_i}{\sqrt{30}}$. Then $c_ia_i^2$ is the same for every $i$, which is the first step's equality case too. The value is $\frac{6\cdot64+8\cdot27+12\cdot8+24}{30\sqrt{30}}=\frac{24}{\sqrt{30}}$.`
     }
   },
   review: { title: "Review Problems", items: ["r-lin", "r-pow", "r-ahsme51", "r-pumac19", "r-pumac17", "r-utah17", "r-umd17", "r-smt11", "r-sq", "r-umd22", "rp-cs", "rp-cheb"] },

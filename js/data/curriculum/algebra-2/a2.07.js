@@ -185,13 +185,13 @@ In an equation that contains $\lfloor x\rfloor$, give the floor a name, $n=\lflo
 
 {{item:p-lehigh24}}
 
-{{item:p-bmt24}}
-
-{{item:p-ahsme85}}
+{{item:p-amc19}}
 
 {{item:p-bmt21}}
 
-{{item:p-amc19}}`
+{{item:p-bmt24}}
+
+{{item:p-ahsme85}}`
     },
     "A2.7.5": {
       body: String.raw`The graph of the floor function is a staircase ({{ref:fig:stairs}}).
@@ -220,13 +220,13 @@ Two methods come from the theorem. On each tooth $[n,n+1)$ the fractional part i
 
 ### Practice
 
-{{item:p-amc20}}
-
 {{item:p-bmt23}}
+
+{{item:p-fall21sym}}
 
 {{item:p-ahsme80}}
 
-{{item:p-fall21sym}}`
+{{item:p-amc20}}`
     },
     "A2.7.6": {
       body: String.raw`For functions $f$ and $g$, the function $M(x)=\max\big(f(x),g(x)\big)$ takes, at each $x$, the larger of the two values: its graph is the __upper envelope__ of the two graphs. Likewise $m(x)=\min\big(f(x),g(x)\big)$ has the __lower envelope__ as its graph. Both are piecewise, with breakpoints where $f(x)=g(x)$.
@@ -768,5 +768,5 @@ Equality holds at $c=\frac{20}3$, $a=b=\frac53$: then $a+b+c=10$, $ab+bc+ca=\fra
     }
   },
   review: { title: "Review Problems", items: ["r-ahsme82", "r-umd23", "r-own-abs", "r-fall21", "r-amc03", "r-arml18", "r-smt18", "r-amc14", "r-hmmt04", "r-smt25", "r-smt23", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-aime21", "ch-amc14", "ch-hmmt25", "ch-aime85", "ch-aime09", "ch-hmmt15"] }
+  challenge: { title: "Challenge Problems", items: ["ch-hmmt25", "ch-aime85", "ch-hmmt15", "ch-aime09", "ch-amc14", "ch-aime21"] }
 };

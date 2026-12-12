@@ -26,6 +26,7 @@ for (const p of walk(path.join(ROOT, "js/data/problems/statements"))) if (p.ends
 const norm = s => String(s || "").replace(/@@[^@]*@@/g, "").replace(/\s+/g, " ").trim();
 const SAME = {}; for (const [k, v] of Object.entries(window.MATH_STATEMENTS || {})) (SAME[norm(v.s)] ||= []).push(k);
 const ALIAS = JSON.parse(fs.readFileSync(path.join(ROOT, "js/data/problems/problem-aliases.json"), "utf8"));
+const LA = require(path.join(ROOT, "js/learn-answer.js"));
 const errors = [];
 const KINDS = new Set(["checkpoint", "example", "practice"]);
 const BANNED = [[/Guided Practice|Try it|Finish this one|Worked example/, "a retired label"],
@@ -94,6 +95,9 @@ for (const key of MATH_CURRICULUM_SHELF.written) {
       if (it.kind === "checkpoint" && !it.q) err(`${id}: a checkpoint needs a question`);
       if (it.choices && !/^[A-Z]$/.test(it.answer) ) err(`${id}: a choice answer must be a letter`);
       if (it.choices && it.answer.charCodeAt(0) - 65 >= it.choices.length) err(`${id}: the answer letter is not among the choices`);
+      // A typed answer must be one the answer box can grade: the key compared with itself by the preview's own
+      // comparison (a complex number such as -1+2i cannot be, so such a question asks for a real part instead).
+      if (it.answer && !it.choices && !/^[A-E]$/.test(it.answer) && !(it.variable ? LA.sameExpression(it.answer, it.answer, it.variable) : LA.same(it.answer, it.answer))) err(`${id}: the answer ${it.answer} cannot be graded by the answer box`);
       if (verify && !new RegExp(`V\\["${id}"\\]`).test(verify)) err(`${id}: answer ${it.answer} is not recomputed in ${path.basename(verifyPath)}`);
     }
     // Hints (AUTHORING-STANDARD §14): only on Practice, Review and Challenge Problems, one or two, never

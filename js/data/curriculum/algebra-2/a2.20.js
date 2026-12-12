@@ -77,9 +77,9 @@ The second sentence follows from the first by the factor theorem, one root at a 
 
 ### Practice
 
-{{item:p-ahsme94}}
-
 {{item:p-utah15}}
+
+{{item:p-ahsme94}}
 
 {{item:p-arml14}}
 
@@ -127,11 +127,11 @@ Two consequences are used constantly. The points $0$, $z$, $w$ (with $z\ne0$) li
 
 {{item:p-amc25}}
 
-{{item:p-ahsme91}}
+{{item:p-chmmc18}}
 
 {{item:p-smt20}}
 
-{{item:p-chmmc18}}
+{{item:p-ahsme91}}
 
 {{item:p-aime99}}`
     },
@@ -240,9 +240,9 @@ Three more facts follow from the factorization.
 
 {{item:p-hmmtn17}}
 
-{{item:p-aime90}}
+{{item:p-pumac21}}
 
-{{item:p-pumac21}}`
+{{item:p-aime90}}`
     },
     "A2.20.5": {
       body: String.raw`The rule $\cos\alpha+i\sin\alpha$ times $\cos\beta+i\sin\beta$ equals $\cos(\alpha+\beta)+i\sin(\alpha+\beta)$ has the shape of the law of exponents $a^\alpha a^\beta=a^{\alpha+\beta}$. That suggests a shorter name.
@@ -279,17 +279,33 @@ with $C=A+B$ and $D=i(A-B)$. For a real sequence $C$ and $D$ are real, found fro
 
 {{item:p-amc23}}
 
-{{item:p-amc05}}
-
 {{item:p-amc19b}}
 
 {{item:p-chmmc22}}
+
+{{item:p-amc05}}
 
 {{item:p-aime05}}`
     }
   },
   close: {
-    body: String.raw`A complex number is a point of the plane, and multiplying by it turns and stretches the plane: moduli multiply and arguments add. De Moivre's formula raises to powers, the $n$th roots sit at the corners of a regular polygon, and the roots of unity add up to $0$. Four habits did the work: multiply by a conjugate to make a denominator real; take moduli before arguments; reduce exponents of a root of unity; and evaluate at $\omega$, or at $\zeta$, to test a factor or collapse a sum.
+    body: String.raw`### What this chapter established
+
+A complex number is a point of the plane, and multiplying by it turns and stretches the plane: moduli multiply and arguments add. De Moivre's formula raises to powers, the $n$th roots sit at the corners of a regular polygon, and the roots of unity add up to $0$. Four habits did the work: multiply by a conjugate to make a denominator real; take moduli before arguments; reduce exponents of a root of unity; and evaluate at $\omega$, or at $\zeta$, to test a factor or collapse a sum.
+
+### Signals to look for
+
+- A quotient of complex numbers: multiply above and below by the conjugate of the denominator.
+- Products, quotients or powers: polar form, with moduli multiplying and arguments adding.
+- $z^n=w$: $n$ roots equally spaced on a circle.
+- $x^2+x+1$, $\omega$, or powers that repeat: roots of unity, with $1+\omega+\omega^2=0$ and $\omega^3=1$.
+- A sum $\sum\cos k\theta$ or a product of chords of a regular polygon: the real part of a geometric series, or $\prod(1-\zeta^k)=n$.
+- Whether one polynomial divides another: evaluate at the roots of the divisor.
+- An equation with $\bar z$ or $\lvert z\rvert$: write $z=a+bi$, or use $\lvert z\rvert^2=z\bar z$.
+- A real polynomial with a nonreal root: the conjugate is a root too.
+- A linear recurrence whose characteristic roots are not real: write the roots in polar form.
+
+### Where this goes next
 
 A2.21 writes linear rules, such as the turn $z\mapsto(\cos\theta+i\sin\theta)z$ and the step of a recurrence, as matrices, which can be multiplied like the numbers of this chapter. Volume III returns to complex numbers in roots-of-unity filters, in counting with generating functions and in geometry done with coordinates in the complex plane.
 
@@ -306,10 +322,11 @@ Short reference versions: [[complex-basics]], [[complex-modulus-argument]], [[de
     },
     "c-div": {
       kind: "checkpoint",
-      q: String.raw`Write $\dfrac{3+4i}{1-2i}$ in the form $a+bi$.`,
-      answer: "-1+2i",
+      q: String.raw`Write $\dfrac{3+4i}{1-2i}$ in the form $a+bi$, with $a$ and $b$ real, and give $a+b$.`,
+      answer: "1",
       solution: String.raw`Multiply above and below by $1+2i$:
-$$\begin{aligned}\frac{(3+4i)(1+2i)}{(1-2i)(1+2i)}&=\frac{3+6i+4i-8}{5}\\&=\frac{-5+10i}5=-1+2i.\end{aligned}$$`
+$$\begin{aligned}\frac{(3+4i)(1+2i)}{(1-2i)(1+2i)}&=\frac{3+6i+4i-8}{5}\\&=\frac{-5+10i}5=-1+2i.\end{aligned}$$
+So $a=-1$, $b=2$ and $a+b=1$.`
     },
     "ex-amc25": {
       kind: "example", slug: "2025-amc-12b-3",
@@ -417,7 +434,6 @@ The imaginary parts give $\sqrt3\,a+11=74$, so $a=21\sqrt3$, and then $b=\frac{2
     },
     "p-chmmc18": {
       kind: "practice", slug: "2018-chmmc-individual-4",
-      hints: [String.raw`$z\bar w+\bar zw$ is a number plus its conjugate. What does it say about the angle between $z$ and $w$?`],
       answer: "sqrt(3)", prompt: "Enter the exact value.",
       solution: String.raw`Write $z=e^{i\alpha}$ and $w=e^{i\beta}$ (A2.20.5's notation, or $\cos\alpha+i\sin\alpha$). Then $z\bar w+\bar zw=2\operatorname{Re}(z\bar w)=2\cos(\alpha-\beta)=1$, so $\alpha-\beta=\pm60^\circ$ up to $360^\circ$. By sum-to-product (A2.17.5),
 $$\begin{aligned}\operatorname{Re}(z+w)&=\cos\alpha+\cos\beta\\&=2\cos\frac{\alpha+\beta}2\cos\frac{\alpha-\beta}2,\end{aligned}$$
@@ -579,9 +595,9 @@ With $x=a-b$ and $y=b-c$ this is $x^2+xy+y^2=\frac12\left(x^2+y^2+(x+y)^2\right)
     },
     "c-exp": {
       kind: "checkpoint",
-      q: String.raw`Write $e^{i\pi/3}\cdot e^{i\pi/6}$ in the form $a+bi$.`,
-      answer: "i",
-      solution: String.raw`By the product rule, $e^{i\pi/3}e^{i\pi/6}=e^{i\pi/2}=\cos\frac\pi2+i\sin\frac\pi2=i$.`
+      q: String.raw`Write $e^{i\pi/3}\cdot e^{i\pi/6}$ in the form $a+bi$, with $a$ and $b$ real, and give $b$.`,
+      answer: "1",
+      solution: String.raw`By the product rule, $e^{i\pi/3}e^{i\pi/6}=e^{i\pi/2}=\cos\frac\pi2+i\sin\frac\pi2=i$, so $a=0$ and $b=1$.`
     },
     "ex-aime12": {
       kind: "example", slug: "2012-aime-i-6",
@@ -756,5 +772,5 @@ and multiplying by $\sin90^\circ=1$ changes nothing: $p=192$.`
     }
   },
   review: { title: "Review Problems", items: ["r-ahsme74", "r-amc09", "r-amc23b", "r-amc19a", "r-amc20a", "r-amc25a", "r-amc21b", "r-ahsme80", "r-amc09a21", "r-mmaths23", "r-amc23a", "r-aime85", "rp-equi"] },
-  challenge: { title: "Challenge Problems", items: ["ch-aime96", "ch-amc19a21", "ch-amc08", "ch-aime22", "ch-pumac10", "ch-chmmc12"] }
+  challenge: { title: "Challenge Problems", items: ["ch-chmmc12", "ch-amc19a21", "ch-amc08", "ch-pumac10", "ch-aime96", "ch-aime22"] }
 };
