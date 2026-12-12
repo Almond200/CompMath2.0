@@ -344,7 +344,8 @@ In all $6\cdot4\cdot2\cdot9=432$: (E). The branching at $3$ was not uniform, so 
       kind: "practice", slug: "2007-hmmt-february-combinatorics-2",
       answer: "330", prompt: "Enter the integer answer.",
       solution: String.raw`Choose $c$ first, since both conditions involve it. Then $a$ runs over $1,\dots,9-c$ and $e$ over $0,\dots,9-c$, and $b$ and $d$ are forced. So the count is
-$$\sum_{c=0}^{8}(9-c)(10-c)=\sum_{m=1}^{9}m(m+1)=285+45=330.$$`
+$$\sum_{c=0}^{8}(9-c)(10-c)=\sum_{m=1}^{9}m(m+1),$$
+which is $\sum m^2+\sum m=285+45=330$.`
     },
     "p-amc25": {
       kind: "practice", slug: "2025-amc-10a-12",
