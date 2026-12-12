@@ -64,7 +64,7 @@ Volume II's level (§12): AMC 10/12 to AIME. Problems rated below about 1100 are
 
 | Chapter | Stage | Notes |
 |---|---|---|
-| C2.1 | S0 | Next. |
-| C2.2 | S0 | |
-| C2.3 | S0 | |
-| C2.4 | S0 | |
+| C2.1 | S4 | Written and verified ([packet](../packets/C2.1.md)). |
+| C2.2 | S4 | Written and verified ([packet](../packets/C2.2.md)). |
+| C2.3 | S4 | Written and verified ([packet](../packets/C2.3.md)). |
+| C2.4 | S4 | Written and verified ([packet](../packets/C2.4.md)), 2026-12-12. Batch 14 is complete; Batch 15 (the C2.5 pass and C2.6) is next. |
