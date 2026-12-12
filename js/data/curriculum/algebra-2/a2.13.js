@@ -512,7 +512,7 @@ and $f(-2)=1004$: choice (A).`
       answer: "6723", prompt: "Enter the value.",
       hints: [String.raw`Let $g(x)=f(x+6)-f(x)$. What is its degree, and at which five points does $g(x)-x^4$ vanish?`],
       solution: String.raw`__A difference polynomial.__ $g(x)=f(x+6)-f(x)$ has degree $5$, and the data say $g(k)=k^4$ for $k=1,\dots,5$. So $g(x)-x^4$, of degree $5$, vanishes at $1,\dots,5$:
-$$\begin{aligned}g(x)&=x^4\\&\quad+c(x-1)(x-2)(x-3)(x-4)(x-5).\end{aligned}$$
+$$\begin{aligned}g(x)&=x^4+c(x-1)(x-2)\\&\qquad\cdot(x-3)(x-4)(x-5).\end{aligned}$$
 
 __Telescope.__ $f(15)-f(-3)=g(9)+g(3)+g(-3)$. The products are $8\cdot7\cdot6\cdot5\cdot4=6720$ at $9$, $0$ at $3$, and $(-4)(-5)(-6)(-7)(-8)=-6720$ at $-3$, so $c$ cancels:
 $$\begin{aligned}f(15)-f(-3)&=9^4+3^4+(-3)^4\\&=6561+81+81=6723.\end{aligned}$$`

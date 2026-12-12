@@ -579,7 +579,7 @@ By induction the identity holds for every $n\ge1$.`
       kind: "example", slug: "2019-amc-10a-15",
       title: "Reciprocals in arithmetic progression",
       solution: String.raw`Take reciprocals: with $b_n=\frac1{a_n}$,
-$$b_n=\frac{2a_{n-2}-a_{n-1}}{a_{n-2}a_{n-1}}=\frac2{a_{n-1}}-\frac1{a_{n-2}}=2b_{n-1}-b_{n-2}.$$
+$$\begin{aligned}b_n&=\frac{2a_{n-2}-a_{n-1}}{a_{n-2}a_{n-1}}\\&=\frac2{a_{n-1}}-\frac1{a_{n-2}}\\&=2b_{n-1}-b_{n-2}.\end{aligned}$$
 So $b_n-b_{n-1}=b_{n-1}-b_{n-2}$: the reciprocals are arithmetic. With $b_1=1$ and $b_2=\frac73$, the difference is $\frac43$, and $b_n=\frac{4n-1}3$. Then $a_{2019}=\frac3{8075}$, already in lowest terms because $8075$ is not a multiple of $3$, and $p+q=8078$: choice (E). No term is $0$ and no denominator vanishes, since every $b_n$ is positive.`
     },
     "ex-twofixed": {

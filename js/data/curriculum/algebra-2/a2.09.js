@@ -844,7 +844,7 @@ which is the formula for $n+1$.`
       solution: String.raw`__Which side of $1$.__ By strong induction, every $t_n$ is positive, $t_n>1$ for even $n$ (it is $1$ plus a positive number) and $t_n<1$ for odd $n>1$ (it is the reciprocal of a number greater than $1$). So the value of $t_n$ tells us whether $n$ is even or odd.
 
 __Backward.__ A value below $1$ comes from an odd $n$, and $t_{n-1}$ is its reciprocal; a value above $1$ comes from an even $n$, and $t_{n/2}$ is $1$ less. Starting from $\frac{19}{87}$, the values run back
-$$\tfrac{19}{87},\tfrac{87}{19},\tfrac{68}{19},\tfrac{49}{19},\tfrac{30}{19},\tfrac{11}{19},\tfrac{19}{11},\tfrac8{11},\tfrac{11}8,\tfrac38,\tfrac83,\tfrac53,\tfrac23,\tfrac32,\tfrac12,2,1.$$
+$$\begin{gathered}\tfrac{19}{87},\tfrac{87}{19},\tfrac{68}{19},\tfrac{49}{19},\tfrac{30}{19},\tfrac{11}{19},\\\tfrac{19}{11},\tfrac8{11},\tfrac{11}8,\tfrac38,\tfrac83,\tfrac53,\\\tfrac23,\tfrac32,\tfrac12,2,1.\end{gathered}$$
 
 __Forward again.__ The value $1$ is $t_1$. Reading the chain from the end, each step either doubles the index or adds $1$: the indices are $1,2,3,6,7,14,28,29,58,59,118,119,238,476,952,1904,1905$. So $n=1905$, whose digit sum is $15$, choice (A).`
     },
