@@ -4794,5 +4794,20 @@
       "elo": 1900,
       "reason": "Unchanged. The distance product from one vertex, the double count over all pairs, and a parity split with a perfect-square count; the trap is the even case, which the published answer itself missed."
     }
+  },
+  "2021-chmmc-individual-14": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Found while selecting problems for N2.6. Doubling gives 2(2g(m) + 2021) = 4m² + 4m + 4,084,442 = (2m + 1)² + 2021², and n is odd, so n works exactly when n divides x² + 2021² for some odd x; since every residue modulo an odd n is hit by an odd x, this is x² ≡ −2021² (mod n). 2021 = 43·47. For a prime p not dividing 2021 this needs −1 to be a square modulo p, so p ≡ 1 (mod 4), and then every power of p works (lift the root); 43 and 47 work with x a multiple of them, but 43², 47² and 43·47 exceed 100. By the CRT the odd n < 100 are 1, the eleven primes 5, 13, 17, 29, 37, 41, 53, 61, 73, 89, 97, the products 25, 65, 85, and 43, 47: 17 in all. A direct search over every odd n < 100 and every residue m mod n gives the same 17. CHMMC's answer list gives 18; the official solution PDF could not be opened from this session to see where the extra value comes from. The route is completing the square, then −1 as a quadratic residue, so the cards are completing-the-square and eulers-criterion; squares-mod-small (the tables modulo 3, 4 and 8) is not used and was removed.",
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_f9910d7abbe4409ba9138e2dd2e1b4e5.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Unchanged. Completing the square after doubling, −1 as a residue modulo each prime factor, and a CRT count of the odd n below 100; the trap is forgetting the prime factors 43 and 47 of 2021 itself."
+    }
   }
 }

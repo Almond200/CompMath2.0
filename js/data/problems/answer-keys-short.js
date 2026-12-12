@@ -675,6 +675,7 @@ window.MATH_SHORT_ANSWER_KEYS = {
     "2022-cmimc-algebra-and-number-theory-division-1-6": "Organizer ruling. The organizers excluded the question from scoring after finding an error in the original answer.",
   },
   notes: {
+    "2021-chmmc-individual-14": "CHMMC's answer list gives 18, but there are 17. Doubling gives 2(2g(m) + 2021) = (2m + 1)² + 2021², with 2021 = 43·47, so an odd n works exactly when each of its prime factors is 43, 47 or one more than a multiple of 4. Below 100 these n are 1, the eleven primes 5, 13, 17, 29, 37, 41, 53, 61, 73, 89, 97, then 25, 65, 85, 43 and 47. A direct check of every odd n below 100 gives the same 17.",
     "2012-chmmc-fall-individual-6": "CHMMC's answer 21 counts only the odd perfect squares. The product of all pairwise distances is n^(n/2), an integer for every even n, so the 1,006 even values from 2 to 2012 count as well, giving 1,027.",
     "2022-pumac-division-a-algebra-5": "Practice shows the restriction x, y, z ∈ [0, 1] that both official solutions use. The printed question asks only for nonnegative numbers, which allows an arbitrarily large √(xy): with x = y = t ≥ 2, as z goes from 1 to 2 the left side goes from 1 to √2 − 2√(t(t−1)), below −1/2.",
     "2022-pumac-division-b-algebra-7": "Practice shows the restriction x, y, z ∈ [0, 1] that both official solutions use. The printed question asks only for nonnegative numbers, which allows an arbitrarily large √(xy): with x = y = t ≥ 2, as z goes from 1 to 2 the left side goes from 1 to √2 − 2√(t(t−1)), below −1/2.",
@@ -6002,7 +6003,7 @@ window.MATH_SHORT_ANSWER_KEYS = {
     "2021-chmmc-individual-11": {"answers": ["39"]},
     "2021-chmmc-individual-12": {"answers": ["2311"]},
     "2021-chmmc-individual-13": {"answers": ["1043"]},
-    "2021-chmmc-individual-14": {"answers": ["18"]},
+    "2021-chmmc-individual-14": {"answers": ["17"]},
     "2021-chmmc-individual-15": {"answers": ["46"]},
     "2021-chmmc-individual-2": {"answers": ["135225"]},
     "2021-chmmc-individual-3": {"answers": ["3060300"]},

@@ -5625,7 +5625,7 @@ window.MATH_PROBLEM_DB = [
   { ref: "2021 CHMMC Individual, Problem 11", cards: ["angle-addition"], strategy: "", tree: ["geo.coord.transform.reflect"] },
   { ref: "2021 CHMMC Individual, Problem 12", cards: ["eulers-totient"], strategy: "", tree: ["nt.divisor.phi.phi"] },
   { ref: "2021 CHMMC Individual, Problem 13", cards: ["fermats-little-theorem"], strategy: "", tree: ["alg.seq.rec.nonlinear", "nt.mod.basic.arith"] },
-  { ref: "2021 CHMMC Individual, Problem 14", cards: ["completing-the-square", "squares-mod-small"], strategy: "", tree: ["nt.mod.qr"] },
+  { ref: "2021 CHMMC Individual, Problem 14", cards: ["completing-the-square", "eulers-criterion"], strategy: "", tree: ["nt.mod.qr"] },
   { ref: "2021 CHMMC Individual, Problem 15", cards: ["orthocenter-properties", "euler-line-ratio"], strategy: "", tree: ["geo.tri.centers.euler"] },
   // ---- 2020 CHMMC Individual round. Topics, cards and rating only (Step H); the official PDFs are linked by the app.
   { ref: "2020 CHMMC Individual, Problem 1", cards: ["prism-pyramid-volumes", "right-triangle-inradius"], strategy: "", tree: ["geo.solid.round.pyramid"] },
