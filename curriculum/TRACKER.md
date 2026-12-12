@@ -221,7 +221,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 | [C2.9](books/combinatorics-2/C2.09-conditional-probability-and-probability-distributions.md) | Conditional Probability and Probability Distributions | Proposed | 6 | S4 | 1 second-pass extension; Batch 17; [packet](packets/C2.9.md); written and verified 2026-12-12: 15 Examples, 11 Checkpoints, 27 Practice, 12 Review (2 proofs), 6 Challenge; 67 values verified |
 | [C2.10](books/combinatorics-2/C2.10-expectations-indicators-and-random-processes.md) | Expectations, Indicators and Random Processes | Proposed | 6 | S4 | 1 second-pass extension; Batch 17; [packet](packets/C2.10.md); written and verified 2026-12-12: 16 Examples, 12 Checkpoints, 29 Practice, 12 Review (2 proofs), 6 Challenge; 73 values verified |
 | [C2.11](books/combinatorics-2/C2.11-graph-theory-and-discrete-networks.md) | Graph Theory and Discrete Networks | Proposed | 8 | S4 | 1 second-pass extension; Batch 18; [packet](packets/C2.11.md); written and verified 2026-12-12: 17 Examples, 17 Checkpoints, 28 Practice (1 proof), 12 Review (2 proofs), 6 Challenge; 77 values verified |
-| [C2.12](books/combinatorics-2/C2.12-combinatorial-reasoning-and-synthesis.md) | Combinatorial Reasoning and Synthesis | Proposed | 5 | S1 | Batch 18; in progress |
+| [C2.12](books/combinatorics-2/C2.12-combinatorial-reasoning-and-synthesis.md) | Combinatorial Reasoning and Synthesis | Proposed | 5 | S4 | Batch 18; [packet](packets/C2.12.md); written and verified 2026-12-12: 22 Examples, 8 Checkpoints, 26 Practice (3 proofs), 12 Review (2 proofs), 6 Challenge; 58 values verified |
 
 ## Combinatorics & Probability III — Advanced Combinatorial Problem Solving
 

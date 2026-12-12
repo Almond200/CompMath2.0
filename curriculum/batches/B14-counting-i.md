@@ -75,3 +75,4 @@ Volume II's level (§12): AMC 10/12 to AIME. Problems rated below about 1100 are
 | C2.9 | S4 | Written and verified ([packet](../packets/C2.9.md)), 2026-12-12. C2.10 is next, to complete Batch 17. |
 | C2.10 | S4 | Written and verified ([packet](../packets/C2.10.md)), 2026-12-12. Batch 17 is complete; Batch 18 (C2.11, C2.12) is next. |
 | C2.11 | S4 | Written and verified ([packet](../packets/C2.11.md)), 2026-12-12. C2.12 is next, to complete Batch 18. |
+| C2.12 | S4 | Written and verified ([packet](../packets/C2.12.md)), 2026-12-12. Batch 18 is complete; Batch 19 (the volume's front and back matter, review set and review passes) is next. |
