@@ -248,6 +248,13 @@ def partitions(n, mx=None):
     for k in range(min(n, mx), 0, -1):
         for rest in partitions(n - k, k): yield (k,) + rest
 V["ex-pumac22"] = max(math.lcm(*t) for t in partitions(29)); assert V["ex-pumac22"] == 2520 == int(key("2022-pumac-division-a-combinatorics-3"))
+# the bounds in the case p >= 11: best product of prime powers of distinct primes with sum <= S
+def _best_pp(S):
+    pp = {2: [1, 2, 4, 8, 16], 3: [1, 3, 9, 27], 5: [1, 5, 25], 7: [1, 7]}
+    return max(a*b*c*d for a in pp[2] for b in pp[3] for c in pp[5] for d in pp[7]
+               if sum(x for x in (a, b, c, d) if x > 1) <= S)
+assert [_best_pp(18), _best_pp(16), _best_pp(12)] == [210, 140, 60]
+assert 11*210 < 2520 and 13*140 < 2520 and 17*60 < 2520 and 16*9*7 == 1008
 f3 = 0
 for p in itertools.permutations(range(9)):
     if all(p[p[p[s]]] == s and (p[s] - s) % 3 for s in range(9)): f3 += 1

@@ -83,3 +83,17 @@ One entry per chapter, in reading order, with what was changed.
 - p-hmmt02: the intersection sentence was ungrammatical ("as does all three"). It now reads "any two of them, or all three, intersect in the customers whose meals contain all three ingredients".
 
 The rest of C2.2 reads well, including the ménage challenge: its counts $1,12,54,112,105,36,2$ match $\frac{12}{12-j}\binom{12-j}{j}$.
+
+**C2.3.** Read in full. One mathematical error and three wording fixes:
+- ex-pumac22: the case with a prime $p\ge11$ said the largest product of prime powers with sum at most $18$ is $4\cdot5\cdot9=180$. In fact $2\cdot3\cdot5\cdot7=210$ is larger (sum $17$). The bound is now $11\cdot210=2310$, still below $2520$, so the answer stands. The verification script now checks these bounds ($210$, $140$, $60$) by computation.
+- c-msets: the question "Of which set of sets is this map a bijection onto?" now reads "Onto which collection of sets is this map a bijection?".
+- p-aime01: the circular opening ("at least as large as the one before exactly when the rolls are nondecreasing") now says what the condition means.
+- ex-hmmt04: "solved at most all the problems" simplified to "Since $0\le x\le p$".
+
+**C2.4.** Read in full. One wrong remark, five solutions tightened:
+- "When the counting bound is not sharp" said the second argument in ex-teams was parity. It was not: it counted the $9$ pairs split by the first game, and how many of them one later game can cover. Corrected.
+- p-umd15: the step $W-L-s>20-10$ uses $s\le10$, which the statement gives; that is now said.
+- p-jerry: "falls by at most $4-1=3$" (for three even numbers erased) now reads "falls by $2$ or by $3$".
+- p-duke17: says that groups of one square are excluded by the second condition.
+- ch-aime89: the last nine numbers are bounded by the block $1981,\dots,1991$ of eleven, replacing a confusing sentence about "the pattern".
+- ch-aime12: the reason every reachable point has $u+v$ even is now the right one (each jump changes $u+v$ by an even number), not a formula that does not show it.
