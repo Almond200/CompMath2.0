@@ -34,11 +34,11 @@ The third batch of Number Theory II, after Batch 20 (N2.2–N2.4). Batch 20 aske
 | Chapter | Sections | Optional / extension | Practice | Review | Challenge |
 |---|---|---|---|---|---|
 | N2.5 | 6 | N2.5.6 Lucas (intermediate extension) | 22–25 | 10–12 | 6 |
-| N2.6 | 5 | — | 18–22 | 10–12 | 6 |
+| N2.6 | 5 | — | 22–26 (raised from 18–22 when written: four short own Practice Problems on root counts) | 10–12 | 6 |
 
 ## 5. Status
 
 | Chapter | Stage | Notes |
 |---|---|---|
 | N2.5 | S4 | Written and verified 2026-12-12 ([packet](../packets/N2.5.md)): 12 Examples, 5 Checkpoints, 25 Practice, 10 Review, 6 Challenge, 1 figure, 46 values verified. |
-| N2.6 | S1 | Planned. |
+| N2.6 | S4 | Written and verified 2026-12-12 ([packet](../packets/N2.6.md)): 11 Examples, 5 Checkpoints, 26 Practice, 10 Review, 6 Challenge, 1 figure, 47 values verified. |
