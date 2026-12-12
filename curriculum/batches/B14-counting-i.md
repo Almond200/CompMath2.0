@@ -67,4 +67,6 @@ Volume II's level (§12): AMC 10/12 to AIME. Problems rated below about 1100 are
 | C2.1 | S4 | Written and verified ([packet](../packets/C2.1.md)). |
 | C2.2 | S4 | Written and verified ([packet](../packets/C2.2.md)). |
 | C2.3 | S4 | Written and verified ([packet](../packets/C2.3.md)). |
-| C2.4 | S4 | Written and verified ([packet](../packets/C2.4.md)), 2026-12-12. Batch 14 is complete; Batch 15 (the C2.5 pass and C2.6) is next. |
+| C2.4 | S4 | Written and verified ([packet](../packets/C2.4.md)), 2026-12-12. Batch 14 is complete. |
+| C2.5 | S4 | Revised for CR-10 in Batch 15 ([packet](../packets/C2.5.md)): C2.5.3 is the grid lesson. |
+| C2.6 | S4 | Written and verified ([packet](../packets/C2.6.md)), 2026-12-12. Batch 15 is complete; Batch 16 (C2.7 and C2.8) is next. |
