@@ -5383,7 +5383,7 @@
       return;
     }
     // "#" first, then A-Z. Within a letter, by name, so the index reads as an index. A row of
-    // letters at the top jumps to each heading, as on Special:AllPages.
+    // letters at the top jumps to each heading, as on Special:AllCards.
     const keys = [...buckets.keys()].sort((a, b) =>
       a === "#" ? -1 : b === "#" ? 1 : a.localeCompare(b));
     const anchorOf = k => `alpha-${section.id}-${k === "#" ? "num" : k}`;
@@ -11718,7 +11718,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
     const buckets = new Map();
     entries.forEach(e => { const k = alphaKey(e.formula.name); if (!buckets.has(k)) buckets.set(k, []); buckets.get(k).push(e); });
     const keys = [...buckets.keys()].sort((a, b) => a === "#" ? -1 : b === "#" ? 1 : a.localeCompare(b));
-    return `<nav class="letter-jump">${keys.map(k => `<button type="button" data-jump="special-${k === "#" ? "num" : k}">${k}</button>`).join("")}</nav>` +
+    return `<nav class="letter-jump" aria-label="Jump to a letter">${keys.map(k => `<button type="button" data-jump="special-${k === "#" ? "num" : k}">${k}</button>`).join("")}</nav>` +
       keys.map(k => `<section class="wiki-letter" id="special-${k === "#" ? "num" : k}"><h3>${k}</h3>${cardLinks(buckets.get(k))}</section>`).join("");
   };
   // Filters typed after Browse or Random, in any order, separated by "/" or spaces: a kind
@@ -11879,9 +11879,10 @@ The book remembers the last lesson you opened, in this browser, and the contents
           ? { title: "New cards, every batch", body: `<p class="special-note">${batches.length} batch${batches.length === 1 ? "" : "es"}, newest first.</p>` + batches.map(block).join("") }
           : { title: "New cards", body: `<p class="special-note">The latest batch. <a href="${specialHref("NewCards", "All")}">Every batch</a>.</p>` + block(batches[0]) };
       } },
-    { name: "AllPages", example: "Special:AllPages",
+    // Special:AllPages was its name until 2026-12-12; the old name still opens it (formerNames).
+    { name: "AllCards", formerNames: ["allpages"], example: "Special:AllCards",
       desc: "Every card in the library, A to Z.",
-      page: () => ({ title: "All pages", body: `<p class="special-note">${ALL.length} cards, A to Z.</p>` + cardIndex(ALL) }) },
+      page: () => ({ title: "All cards", body: `<p class="special-note">${ALL.length} cards, A to Z.</p>` + cardIndex(ALL) }) },
     { name: "LonelyPages", example: "Special:LonelyPages",
       desc: "Cards that no other card's explanation links to.",
       page: () => { const bl = getBacklinks(); const lonely = ALL.filter(e => !(bl[e.formula.id] || []).length);
@@ -12006,12 +12007,15 @@ The book remembers the last lesson you opened, in this browser, and the contents
       desc: "Search for the rest of the command.",
       search: arg => arg },
   ];
+  // A command by its lowercased name, or by a name it had before (old links and habits still work).
+  const commandNamed = name => COMMANDS.find(c => c.name.toLowerCase() === name) ||
+    COMMANDS.find(c => (c.formerNames || []).includes(name));
   function parseCommand(text) {
     const t = String(text || "").trim().replace(/^special:\s*/i, "");
     const slash = t.indexOf("/");
     const name = (slash < 0 ? t : t.slice(0, slash)).replace(/\s+/g, "").toLowerCase();
     const arg = slash < 0 ? "" : t.slice(slash + 1).trim();
-    return { cmd: COMMANDS.find(c => c.name.toLowerCase() === name), name, arg };
+    return { cmd: commandNamed(name), name, arg };
   }
   // Runs a typed command; false when there is no such command, so the caller can say so.
   function runCommand(text) {
@@ -12030,7 +12034,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
   }
   function renderSpecial(route) {
     shownIds = [];
-    const cmd = COMMANDS.find(c => c.name.toLowerCase() === route.name);
+    const cmd = commandNamed(route.name);
     if (cmd && cmd.go) {
       const to = cmd.go(route.arg);
       // replace, not push: Back should return to where the command was typed, not re-roll it
@@ -12186,7 +12190,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
     const slash = t.indexOf("/");
     const typedName = (slash < 0 ? t : t.slice(0, slash)).replace(/\s+/g, "");
     const arg = slash < 0 ? "" : t.slice(slash + 1);
-    const exact = COMMANDS.find(c => c.name.toLowerCase() === typedName.toLowerCase());
+    const exact = commandNamed(typedName.toLowerCase());
     const cmd = exact || (slash >= 0 ? rankBy(typedName, COMMANDS, c => c.name, 1)[0] : null);
     if (cmd && slash >= 0) {
       const items = argSuggestions(cmd, arg);
@@ -12444,7 +12448,10 @@ The book remembers the last lesson you opened, in this browser, and the contents
     updateSpaceNavigation(space);
     // A list page's sidebar holds only the list's sections, under "On this list", drawn in the
     // same panel as a card's "On this page", so the section being read is marked the same way.
-    const noSidebar = (state.studySidebars === "hide" && !!SPACE_SECTIONS[space]) || onLanding || searching || ["problems", "problem", "browse", "lists", "settings", "learn", "preview"].includes(route.type)
+    // Study sidebars hides a space's section navigation (Learn, Practice, Arena). A list page's
+    // sidebar is not that: it is the list's own "On this list" and its page tools, like a card's
+    // "On this page", so it stays (the setting once hid it too, from 2026-11-28 to 2026-12-12).
+    const noSidebar = (state.studySidebars === "hide" && !!SPACE_SECTIONS[space] && route.type !== "list") || onLanding || searching || ["problems", "problem", "browse", "lists", "settings", "learn", "preview"].includes(route.type)
       || (route.type === "space" && (route.practiceSet || route.playing || route.review || !SPACE_SECTIONS[route.name]))
       || (route.type === "list" && !$content.querySelector(".list-section[id]"));
     const $tree = document.getElementById("formula-nav");

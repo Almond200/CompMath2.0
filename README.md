@@ -257,7 +257,7 @@ by a point or two; compare warm runs to warm runs.
   arrow on each side; pointing at a setting brings the screen it changes into view.
 - **Special pages**, run from the search box or from Settings → Commands, in the style of
   Wikipedia's: `Special:Random`, `Special:RandomProblem/<contest>`, `Special:RandomStarred`,
-  `Special:WhatLinksHere/<card>`, `Special:AllPages` (an A-Z index with a letter bar),
+  `Special:WhatLinksHere/<card>`, `Special:AllCards` (All cards: an A-Z index with a letter bar; the old name Special:AllPages still works),
   `Special:LonelyPages`, `Special:Statistics`, `Special:Search/<query>`,
   `Special:Browse/<filters>` (every card of a kind, subject, contest tier, or level, given in any
   order, as in `Special:Browse/Method/Geometry`), `Special:ProblemsUsing/<card>`,

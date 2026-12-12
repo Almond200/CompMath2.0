@@ -2145,13 +2145,14 @@ html[data-captions="hide"] .card-glance .diagram-cap { display: none; }
    lab names 14px, buttons 13px (the app's show-more size), option labels, notes, hints and
    descriptions 12.5px. */
 .command-toggle { margin-top: 12px; }
-/* The letter row on Special:AllPages and Special:LonelyPages. */
-.letter-jump { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 6px; }
+/* The letter row on the special pages (All cards, Lonely pages) and the A to Z view:
+   plain blue letters, as in a book's glossary and index (curriculum-preview.css, .cp-az). */
+.letter-jump { display: flex; flex-wrap: wrap; gap: 2px 6px; margin: 4px 0 6px; line-height: 2; }
 .letter-jump button {
-  font: inherit; font-size: 13px; font-weight: 600; min-width: 30px; padding: 3px 8px; cursor: pointer;
-  color: var(--accent); background: var(--bg-card); border: 1px solid var(--border); border-radius: 7px;
+  font: inherit; font-size: 15px; font-weight: 600; min-width: 1.4em; padding: 0 2px; cursor: pointer;
+  color: var(--accent); background: none; border: 0; border-radius: 4px; text-align: center; line-height: inherit;
 }
-.letter-jump button:hover { border-color: var(--accent); }
+.letter-jump button:hover { text-decoration: underline; text-underline-offset: 3px; }
 .special-page .wiki-letter { scroll-margin-top: 76px; }
 /* Only the one-line notes link in the accent colour; the card lists stay black like the wiki index. */
 .special-note a, .section-header p a { color: var(--accent); text-decoration: none; }
@@ -3403,7 +3404,7 @@ html[data-density="spacious"] .pv-shell { margin: -24px -34px; }
 html[data-density="compact"] .pv-main { padding: 16px; }
 html[data-density="spacious"] .pv-main { padding: 24px 34px; }
 
-/* The A to Z subject page has the same row of letters as Special:AllPages. */
+/* The A to Z subject page has the same row of letters as Special:AllCards. */
 .wiki-jump { margin: 14px 0 4px; }
 .wiki-letter { scroll-margin-top: calc(var(--topbar-h, 66px) + 12px); }
 
@@ -3635,9 +3636,10 @@ html[data-density="spacious"] .page-tools { margin: -24px 0 -140px; padding-top:
   .sol-toggle, .show-more-btn, .ref-ext-link { display: none !important; }
   /* Nothing that floats over the page, or only works on screen, prints (owner, 2026-10-31): a
      toast such as "Link copied", the menus and dropdowns, the drawer and its backdrop, the
-     phone's book navigation, and the card buttons. */
+     phone's book navigation, the card buttons, and the Skip to main content link, which is for
+     keyboard use on screen (it printed over the text when it had focus). */
   .toast, #mq-toast, .space-ref-menu, .book-search, .set-find-list, .nav-backdrop, .bk-mnav, .pv-nav, .lp-drawer,
-  .star-btn, .addlist-btn, .copy-btn, .more-hint, .chain-toggle, .pl-new-btn, .toc-tool { display: none !important; }
+  .star-btn, .addlist-btn, .copy-btn, .more-hint, .chain-toggle, .pl-new-btn, .toc-tool, .skip-link { display: none !important; }
   .layout, .detail-with-tools { display: block; }
   .content { max-width: none; margin: 0; }
   .problem-sol[hidden] { display: block !important; }
@@ -4972,8 +4974,7 @@ body[data-space="practice"] .practice-session .cn-num.practice-answered {
 }
 
 /* Center reading and problem-solving surfaces within their available column. */
-body:is([data-space="learn"], [data-space="practice"], [data-space="arena"]) .layout.no-sidebar > .content:not(:has(.browse-topics)),
-[data-study-sidebars="hide"] body:is([data-space="learn"], [data-space="practice"], [data-space="arena"]) .layout > .content:not(:has(.browse-topics)) {
+body:is([data-space="learn"], [data-space="practice"], [data-space="arena"]) .layout.no-sidebar > .content:not(:has(.browse-topics)) {
   box-sizing: border-box;
   width: min(100%, 1124px);
   margin-inline: auto;
