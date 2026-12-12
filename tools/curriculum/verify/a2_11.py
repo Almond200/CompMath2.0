@@ -336,4 +336,24 @@ def aime_feas(p):
 no_better(lambda p: T(list(p) + [1 - sum(p)]), 19 / 540, lambda: [random.uniform(0, 0.33) for _ in range(5)], aime_feas, sense=-1, starts=600)
 V["ch-aime11"] = sp.Integer(19 + 540); assert math.gcd(19, 540) == 1
 
+# ---- Teaching read, 2026-12-12 ----
+# A2.11.1 discovery table: AM, GM and their gap, which is half the square of the difference of the roots
+for _a, _b, _am, _gm, _d in [(2, 18, 10, 6, 4), (1, 16, sp.Rational(17, 2), 4, sp.Rational(9, 2)), (4, 9, sp.Rational(13, 2), 6, sp.Rational(1, 2)), (5, 5, 5, 5, 0)]:
+    assert sp.Rational(_a + _b, 2) == _am and sp.sqrt(_a * _b) == _gm and _am - _gm == _d
+    assert sp.nsimplify((sp.sqrt(_a) - sp.sqrt(_b)) ** 2 / 2) == _d
+# A2.11.4 Matching the exponents: the three weighted AM-GMs add up to the inequality, and random checks
+import random as _rnd
+_A, _B, _C = sp.symbols("A B C", nonnegative=True)
+_lhs = (2 * _A**3 + _B**3) / 3 + (2 * _B**3 + _C**3) / 3 + (2 * _C**3 + _A**3) / 3
+assert sp.expand(_lhs - (_A**3 + _B**3 + _C**3)) == 0
+assert sp.simplify(sp.root(_A**3 * _A**3 * _B**3, 3) - _A**2 * _B) == 0
+_lhs4 = (2 * _A**4 + _B**4 + _C**4) / 4 + (_A**4 + 2 * _B**4 + _C**4) / 4 + (_A**4 + _B**4 + 2 * _C**4) / 4
+assert sp.expand(_lhs4 - (_A**4 + _B**4 + _C**4)) == 0
+assert sp.simplify(sp.root(_A**8 * _B**4 * _C**4, 4) - _A**2 * _B * _C) == 0
+_rnd.seed(11)
+for _ in range(20000):
+    p_, q_, r_ = (_rnd.random() * 5 for _ in range(3))
+    assert p_**3 + q_**3 + r_**3 >= p_**2 * q_ + q_**2 * r_ + r_**2 * p_ - 1e-9
+    assert p_**4 + q_**4 + r_**4 >= p_ * q_ * r_ * (p_ + q_ + r_) - 1e-9
+
 finish("algebra-2/A2.11", V, LETTER)

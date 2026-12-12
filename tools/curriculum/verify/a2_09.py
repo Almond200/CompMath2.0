@@ -293,5 +293,23 @@ def g88(p, q_):
     return Fr(q_, q_ - p) * g88(p, q_ - p)
 V["ch-aime88"] = int(g88(14, 52)); assert V["ch-aime88"] == 364 == 14 * 52 // math.gcd(14, 52)
 
+# Teaching read, 2026-12-12
+# A2.9.4 c-alt: f(x) + f(x-1) = x^2, f(0) = 0, stepped one at a time; values two apart differ by g(x) - g(x-1)
+fa = {0: 0}
+for n in range(1, 7): fa[n] = n * n - fa[n - 1]
+assert [fa[n] for n in range(7)] == [0, 1, 3, 6, 10, 15, 21] and all(fa[n] == n * (n + 1) // 2 for n in fa)
+assert fa[4] - fa[2] == 7 == 4**2 - 3**2 and fa[6] - fa[4] == 11 == 6**2 - 5**2
+assert zero(x * (x + 1) / 2 + (x - 1) * x / 2 - x ** 2)
+V["c-alt"] = fa[6]; assert V["c-alt"] == 21
+# A2.9.4 ex-squeeze: x - 1 meets f(x) <= x but fails subadditivity at 0; 2x is additive but 2 > 1; f(x) = x meets both
+assert not (-1 <= -2) and 2 * 1 > 1
+grid = [Fr(k, 4) for k in range(-40, 41)]
+assert all(t <= t for t in grid) and all((p_ + q_) <= p_ + q_ for p_ in grid for q_ in grid)
+# A2.9.5 c-selfref: f(n) = n - 2 for n >= 10, f(n) = f(f(n+3)) below; every value below 10 is 8
+@functools.lru_cache(None)
+def fsr(n): return n - 2 if n >= 10 else fsr(fsr(n + 3))
+assert [fsr(n) for n in range(9, 4, -1)] == [8] * 5 and all(fsr(n) == 8 for n in range(-200, 10))
+V["c-selfref"] = fsr(5); assert V["c-selfref"] == 8
+
 KEY_FORMS = {"2007-hmmt-february-algebra-8": "a formal-log key: log has the statement's base, read here as ln"}
 finish("algebra-2/A2.9", V, LETTER, KEY_FORMS=KEY_FORMS)

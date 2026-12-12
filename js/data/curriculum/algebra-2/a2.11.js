@@ -23,6 +23,17 @@ The square won, and completing the square showed why. This chapter turns that ob
     "A2.11.1": {
       body: String.raw`{{item:c-two}}
 
+Try a few more pairs.
+
+| $a$ | $b$ | $\frac{a+b}2$ | $\sqrt{ab}$ | Difference |
+|---|---|---|---|---|
+| $2$ | $18$ | $10$ | $6$ | $4$ |
+| $1$ | $16$ | $8.5$ | $4$ | $4.5$ |
+| $4$ | $9$ | $6.5$ | $6$ | $0.5$ |
+| $5$ | $5$ | $5$ | $5$ | $0$ |
+
+The average is never the smaller of the two, and the gap closes only when the numbers are equal. The checkpoint's solution suggests why: there the gap was half the square of $\sqrt{18}-\sqrt2$, and a square is never negative. The same holds in every row: $\frac12\left(\sqrt{16}-\sqrt1\right)^2=4.5$ and $\frac12\left(\sqrt9-\sqrt4\right)^2=0.5$.
+
 :::definition def-means | Arithmetic and geometric means | arithmetic mean
 The __arithmetic mean__ of numbers $a_1,\dots,a_n$ is $\dfrac{a_1+\dots+a_n}n$. The __geometric mean__ of nonnegative numbers $a_1,\dots,a_n$ is $\sqrt[n]{a_1a_2\cdots a_n}$.
 :::
@@ -167,6 +178,12 @@ When the variables must be integers, equality may also be impossible. Then the p
 
 Adding two inequalities gives an inequality, but its equality case needs equality in both at the same point. From $x^2+1\ge2x$ (equality at $x=1$) and $x^2+4\ge4x$ (equality at $x=2$), adding gives $2x^2+5\ge6x$. That is true, but no $x$ makes it an equality: in fact $2x^2-6x+5=2\left(x-\frac32\right)^2+\frac12\ge\frac12$. A bound obtained by adding AM–GMs is the minimum only if one point is the equality case of every one of them.
 
+### Choosing the AM–GMs
+
+In {{ref:ex-sq}} the right AM–GMs were easy to see, because each term on the right was the geometric mean of two squares on the left. When the terms have different shapes, the exponents decide. Write each term of the smaller side as a geometric mean of terms of the larger side with the same total degree; its exponents must be the average of theirs.
+
+{{item:ex-weights}}
+
 ### Nesbitt's inequality
 
 :::theorem thm-nesbitt | Nesbitt's inequality | Nesbitt's inequality
@@ -192,6 +209,8 @@ __When AM–GM is not enough.__ Each AM–GM is an equality only when its terms 
 {{item:p-lehigh16b}}
 
 {{item:pp-cyc}}
+
+{{item:pp-weights}}
 
 {{item:pp-nine}}`
     }
@@ -427,6 +446,18 @@ Equality needs $a=b=c$ (or two of the numbers $0$).
 
 __Why "nonnegative" matters.__ Inequalities can be multiplied only when both sides are nonnegative: $-3<1$ and $-3<1$, but $9>1$.`
     },
+    "ex-weights": {
+      kind: "example",
+      title: "Matching the exponents",
+      problem: String.raw`Prove that $a^3+b^3+c^3\ge a^2b+b^2c+c^2a$ for nonnegative $a,b,c$.`,
+      solution: String.raw`__One term at a time.__ The left side is made of cubes, so look for cubes whose geometric mean is $a^2b$. In the exponents of $a$, $b$, $c$, the term $a^2b$ is $(2,1,0)$, and that is the average of $(3,0,0)$, $(3,0,0)$ and $(0,3,0)$. So the geometric mean of $a^3$, $a^3$ and $b^3$ is $\sqrt[3]{a^6b^3}=a^2b$, and by {{ref:thm-amgm}}
+$$\frac{a^3+a^3+b^3}3\ge a^2b.$$
+__The other two, and add.__ In the same way $\frac{2b^3+c^3}3\ge b^2c$ and $\frac{2c^3+a^3}3\ge c^2a$. Adding the three, each cube appears three times on the left, divided by $3$, which gives $a^3+b^3+c^3\ge a^2b+b^2c+c^2a$.
+
+__Equality.__ Each of the three is an equality exactly when its terms are equal, and all three hold together exactly when $a=b=c$. The equality cases agree, so the inequality is sharp.
+
+__Why not the obvious AM–GM.__ The two-term $a^2+b^2\ge2ab$ has degree $2$, while both sides here have degree $3$; no sum of such inequalities can produce cubes. The degree fixes how many terms each AM–GM takes, and the exponents fix how many copies of each.`
+    },
     "ex-col18": {
       kind: "example", slug: "2018-columbus-state-tournament-27",
       title: "Nesbitt in disguise",
@@ -452,6 +483,15 @@ So $\frac1a+\frac1b\ge2\sqrt2$, with equality when $ab=1$. Then $(a-b)^2=4$, and
       kind: "practice", proof: true,
       problem: String.raw`Prove that $\dfrac ab+\dfrac bc+\dfrac ca\ge3$ for positive $a,b,c$, and find when equality holds.`,
       solution: String.raw`The three terms are positive and their product is $\frac ab\cdot\frac bc\cdot\frac ca=1$. By {{ref:thm-amgm}}, their sum is at least $3\sqrt[3]1=3$, with equality exactly when $\frac ab=\frac bc=\frac ca$. Each of these is then $1$, since their product is $1$ and they are equal, so equality holds exactly when $a=b=c$.`
+    },
+    "pp-weights": {
+      kind: "practice", proof: true,
+      problem: String.raw`Prove that $a^4+b^4+c^4\ge abc(a+b+c)$ for nonnegative $a,b,c$.`,
+      solution: String.raw`__By matching exponents.__ The right side is $a^2bc+ab^2c+abc^2$. The exponents $(2,1,1)$ of $a^2bc$ are the average of $(4,0,0)$, $(4,0,0)$, $(0,4,0)$ and $(0,0,4)$, so by {{ref:thm-amgm}}
+$$\frac{a^4+a^4+b^4+c^4}4\ge\sqrt[4]{a^8b^4c^4}=a^2bc.$$
+Likewise $\frac{a^4+2b^4+c^4}4\ge ab^2c$ and $\frac{a^4+b^4+2c^4}4\ge abc^2$. Adding, each fourth power appears four times, divided by $4$, which gives the inequality. Equality needs $a=b=c$ in all three.
+
+__A second route.__ Apply {{ref:ex-sq}} twice: first to $a^2,b^2,c^2$, which gives $a^4+b^4+c^4\ge a^2b^2+b^2c^2+c^2a^2$, then to $ab,bc,ca$, which gives $(ab)^2+(bc)^2+(ca)^2\ge ab\cdot bc+bc\cdot ca+ca\cdot ab=abc(a+b+c)$.`
     },
     "pp-nine": {
       kind: "practice", proof: true,

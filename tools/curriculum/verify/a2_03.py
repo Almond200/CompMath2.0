@@ -345,4 +345,34 @@ for (X_, Y_, Z_) in ((100, 20, 100), (1, 5, 1)):
     assert near((a_ - 1) * (b_ - 1), log(2)) and near((b_ - 1) * (c_ - 1), log(2)) and near((c_ - 1) * (a_ - 1), 1)
 V["ch-aime00"] = 20 + 5
 
+# Teaching read, 2026-12-12
+# ex-takelogs: 2^(x+1) = 3^(x-1) has the one root log 6 / log(3/2) ~ 4.419, both sides ~ 42.78; base-2 form agrees.
+xt = (log(3) + log(2)) / (log(3) - log(2))
+assert near(xt, log(6) / log(mp.mpf(3) / 2)) and near(2 ** (xt + 1), 3 ** (xt - 1))
+assert near(xt, (log(3, 2) + 1) / (log(3, 2) - 1)) and abs(xt - mp.mpf("4.42")) < mp.mpf("0.005")
+assert abs(2 ** (xt + 1) - mp.mpf("42.78")) < mp.mpf("0.005")
+assert near(mp.findroot(lambda t: 2 ** (t + 1) - 3 ** (t - 1), 4), xt)
+# c-halves: 2^a = 5^b = 100, 1/a + 1/b = 1/2.
+a_, b_ = log(100, 2), log(100, 5)
+assert near(2 ** a_, 100) and near(5 ** b_, 100) and near(1 / a_ + 1 / b_, mp.mpf(1) / 2)
+V["c-halves"] = Fr(1, 2)
+# c-nolog: (A) linear after logs; (B) 2^x + 3^x = 13 at x = 2; (C) t^2 - t - 12 = (t-4)(t+3), x = 2.
+assert near(2 ** 2 + 3 ** 2, 13) and sp.solve(x ** 2 - x - 12, x) == [-3, 4] and 4 ** 2 - 2 ** 2 == 12
+xa = log(3) / (2 * log(5) - log(7))
+assert near(5 ** (2 * xa), 3 * 7 ** xa)
+V["c-nolog"] = "A"
+# p-takelogs: 2^x 3^y = 12, 3^x 2^y = 18 -> unique real solution (2, 1).
+p_, q_ = sp.log(2), sp.log(3)
+X, Y = sp.symbols("X Y")
+assert near(log(12), 2 * log(2) + log(3)) and near(log(18), log(2) + 2 * log(3))
+st = sp.solve([p_ * X + q_ * Y - (2 * p_ + q_), q_ * X + p_ * Y - (p_ + 2 * q_)], [X, Y], dict=True)
+assert len(st) == 1 and sp.simplify(st[0][X] - 2) == 0 and sp.simplify(st[0][Y] - 1) == 0
+assert 2 ** 2 * 3 == 12 and 3 ** 2 * 2 == 18
+V["p-takelogs"] = 2
+# c-power: log_8(x^6) = 2 log_2 x; the wrong options differ at x = 2.
+for t in (mp.mpf("0.3"), 2, 7):
+    assert near(log(t ** 6, 8), 2 * log(t, 2))
+assert [near(log(64, 8), c * log(2, 2)) for c in (2, 18, mp.mpf(1) / 2, mp.mpf(3) / 4)] == [True, False, False, False]
+V["c-power"] = "A"
+
 finish("algebra-2/A2.3", V, LETTER)

@@ -156,7 +156,7 @@ __Optional: the real numbers.__ On all real numbers, Cauchy's equation alone doe
 {{item:p-ahsme79}}`
     },
     "A2.9.4": {
-      body: String.raw`Section A2.5.6 showed that some relations between $f(x)$ and a shifted value force a period: $f(x+a)=-f(x)$ gives the period $2a$, and two axes of symmetry give twice the distance between them. This section is about relations that fix a difference, a sum or a ratio instead. They force no period, but they still let us compute $f(x+nh)$ from $f(x)$ one step at a time.
+      body: String.raw`Section A2.5.6 showed that some relations between $f(x)$ and a shifted value force a period: $f(x+a)=-f(x)$ gives the period $2a$, and two axes of symmetry give twice the distance between them. This section is about relations that fix a difference, a sum or a ratio instead. They force no period, but they still let us compute $f(x+nh)$ from $f(x)$ one step at a time. At the end of the section, two inequalities do the work of one equation.
 
 ### Differences that telescope
 
@@ -167,9 +167,13 @@ $$\begin{aligned}f(x+nh)=f(x)&+g(x)+g(x+h)\\&+\dots+g\bigl(x+(n-1)h\bigr).\end{a
 
 ### Sums that alternate
 
-If $f(x)+f(x-1)=g(x)$, subtract the same relation written at $x-1$:
+{{item:c-alt}}
+
+Each value in {{ref:c-alt}} needed the one before it, and an error early on would spoil every later value. Look instead at every second value: $f(2)$, $f(4)$, $f(6)$ are $3$, $10$, $21$, and the gaps $7$ and $11$ are $4^2-3^2$ and $6^2-5^2$. The odd-indexed values are skipped entirely.
+
+The reason is general. If $f(x)+f(x-1)=g(x)$, subtract the same relation written at $x-1$. The term $f(x-1)$ cancels:
 $$f(x)-f(x-2)=g(x)-g(x-1).$$
-This is a difference with step $2$, and it telescopes. Points whose distance is odd are joined by one use of the original relation.
+This is a difference with step $2$, and it telescopes, so a value far away is reached by one sum instead of many separate steps. Points whose distance is odd are joined by one use of the original relation.
 
 {{item:ex-aime94}}
 
@@ -178,6 +182,14 @@ This is a difference with step $2$, and it telescopes. Points whose distance is 
 {{item:c-ratio}}
 
 If $f(x+1)=r(x)f(x)$, then $f(x+n)=r(x)r(x+1)\cdots r(x+n-1)\,f(x)$. The relation can also be used backward, as $f(x)=\frac{f(x+1)}{r(x)}$, wherever $r(x)\ne0$.
+
+### Inequalities that squeeze
+
+A condition may bound $f$ without fixing it. One inequality gives a bound, never a value; a value appears only when a second inequality supplies the bound in the other direction.
+
+{{item:ex-squeeze}}
+
+A chain of inequalities that starts and ends at the same quantity works the same way. If $A\le B\le C\le A$, the two ends are equal, so every link in the chain is an equality, and each link is an equation we can use.
 
 ### Practice
 
@@ -204,7 +216,13 @@ Two consequences are used constantly. If $g(a)=a$, then $g\bigl(f(a)\bigr)=f\big
 
 ### Definitions that refer to themselves
 
-A rule such as $f(n)=f\bigl(f(n+5)\bigr)$ defines a value through values at larger arguments. Such a rule determines $f$ only if the computation always reaches the region where $f$ is given directly. The working method is to compute near the boundary of that region, guess the pattern, and prove it by induction moving away from the boundary.
+A rule such as $f(n)=f\bigl(f(n+5)\bigr)$ defines a value through values at larger arguments. Try a small one before reading on.
+
+{{item:c-selfref}}
+
+Starting from $f(5)$ leads nowhere at first: it asks for $f\bigl(f(8)\bigr)$, and $f(8)$ is not yet known. Starting just below the boundary $10$, each value needs only the given formula or a value already found. So the order of computation matters, and the right order runs away from the boundary.
+
+Such a rule determines $f$ only if the computation always reaches the region where $f$ is given directly. The working method is to compute near the boundary of that region, guess the pattern, and prove it by induction moving away from the boundary. In {{ref:c-selfref}} every value below $10$ turns out to be $8$; in {{ref:ex-aime84}} the values alternate.
 
 {{item:ex-aime84}}
 
@@ -540,6 +558,28 @@ The remainder on division by $1000$ is $561$.`
       answer: "195/2",
       solution: String.raw`Forward, $f(5)=2^5\cdot3=96$. Backward, $f(-1)=\frac{f(0)}2=\frac32$. The sum is $\frac{195}2$.`
     },
+    "c-alt": {
+      kind: "checkpoint",
+      q: String.raw`A function on the integers satisfies $f(x)+f(x-1)=x^2$ for every integer $x$, and $f(0)=0$. Find $f(6)$.`,
+      answer: "21",
+      solution: String.raw`One step at a time, $f(x)=x^2-f(x-1)$: $f(1)=1$, $f(2)=4-1=3$, $f(3)=9-3=6$, $f(4)=16-6=10$, $f(5)=25-10=15$, $f(6)=36-15=21$. (These are the triangular numbers $\frac{x(x+1)}2$, and indeed $\frac{x(x+1)}2+\frac{(x-1)x}2=x^2$.)`
+    },
+    "ex-squeeze": {
+      kind: "example",
+      title: "Two inequalities make an equation",
+      problem: String.raw`A function $f$ on the real numbers satisfies $f(x)\le x$ and $f(x+y)\le f(x)+f(y)$ for all real $x$ and $y$. Prove that $f(x)=x$ for every $x$.`,
+      solution: String.raw`__Neither condition is enough alone.__ The function $x-1$ satisfies the first condition but not the second, since at $x=y=0$ it would need $-1\le-2$. The function $2x$ satisfies the second, with equality, but not the first, since $2>1$ at $x=1$. So the proof must use both, and what it needs is a bound on $f(x)$ from below, to set against $f(x)\le x$.
+
+__The value at $0$.__ With $x=y=0$ the second condition says $f(0)\le2f(0)$, so $f(0)\ge0$. The first says $f(0)\le0$. So $f(0)=0$.
+
+__A bound from below.__ With $y=-x$ the second condition gives $f(0)\le f(x)+f(-x)$, and the first condition at $-x$ gives $f(-x)\le-x$. So
+$$0\le f(x)+f(-x)\le f(x)-x,$$
+that is, $f(x)\ge x$.
+
+__The squeeze.__ Now $x\le f(x)\le x$, so $f(x)=x$ for every $x$. Conversely $f(x)=x$ satisfies both conditions, the second with equality, so exactly one function has both properties.
+
+__What signalled it.__ The conditions are inequalities, yet the problem asks for the function. An inequality can only give a value when it is paired with an inequality the other way, so the search is for a substitution that turns the bound around; here $y=-x$ did it, by bringing $f(-x)$ in where the first condition could bound it.`
+    },
     "p-columbus18": {
       kind: "practice", slug: "2018-columbus-state-tournament-30",
       answer: "C", prompt: "Enter the letter of your choice.",
@@ -586,6 +626,12 @@ __Guess.__ For $n<1000$, $f(n)=997$ when $n$ is even and $998$ when $n$ is odd.
 __Proof by induction downward.__ The guess holds for $995\le n\le999$. Let $n\le994$ and suppose it holds for every integer from $n+1$ to $999$. Then $n+5\le999$ has the opposite parity to $n$. If $n$ is even, $f(n+5)=998$ and $f(n)=f(998)=997$; if $n$ is odd, $f(n+5)=997$ and $f(n)=f(997)=998$. (This is strong induction counted downward: the case $n$ uses the cases $n+5$, $997$ and $998$.)
 
 So $f(84)=997$.`
+    },
+    "c-selfref": {
+      kind: "checkpoint",
+      q: String.raw`For integers $n$, let $f(n)=n-2$ when $n\ge10$ and $f(n)=f\bigl(f(n+3)\bigr)$ when $n<10$. Find $f(5)$.`,
+      answer: "8",
+      solution: String.raw`Work down from the boundary. $f(9)=f\bigl(f(12)\bigr)=f(10)=8$, $f(8)=f\bigl(f(11)\bigr)=f(9)=8$, $f(7)=f\bigl(f(10)\bigr)=f(8)=8$, $f(6)=f\bigl(f(9)\bigr)=f(8)=8$, and $f(5)=f\bigl(f(8)\bigr)=f(8)=8$.`
     },
     "p-umd17": {
       kind: "practice", slug: "2017-umd-hsmc-part-i-22",
