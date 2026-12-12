@@ -4207,6 +4207,8 @@ body[data-space="practice"] .sh-recent .hp-label { display: block; margin: 0 0 1
 .bk-bars-cover { grid-row: auto; }
 .book-search { min-width: 0; }
 .bk-bars > .book-search { max-width: none; margin: 0; padding-left: 14px; border-left: 1px solid var(--border); }
+/* The list starts under the field, not under the divider before it, so it lines up with the field (owner, 2026-12-12). */
+.bk-bars > .book-search > .set-find-list { left: 14px; }
 .book-search-option > span:first-child { min-width: 0; }
 .bk-hero-text > .book-search { max-width: 420px; margin: 12px 0; }
 .book-search-mobile { display: none; }

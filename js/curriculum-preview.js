@@ -80,7 +80,8 @@
   function pageInfo(data, ch, page) {
     if (ch.matter) { const p = ch.pages.find(x => x.slug === page); return p ? { code: "", title: p.title, matter: ch.matter } : null; }
     if (!data) return page === "" ? { code: ch.id, title: ch.title, body: null } : null;
-    if (page === "") return { code: "", title: "Introduction", body: data.opening.body };
+    // The introduction is section 0, so every page of a chapter has a number (owner, 2026-12-12).
+    if (page === "") return { code: `${ch.id}.0`, title: "Introduction", body: data.opening.body };
     if (isSection(page)) {
       const s = ch.sections[+page - 1];
       return s && data.sections[s.id] ? { code: s.id, title: s.title, body: data.sections[s.id].body } : null;
@@ -437,9 +438,9 @@
             ${units.map(c => `<optgroup label="${c.matter ? esc(c.title) : `Chapter ${esc(chapterNum(c))}: ${esc(c.title)}`}">${pages.filter(x => x.ch === c).map(x => `<option value="${hashFor(b, c, x.page)}"${x === here ? " selected" : ""}>${esc(plain(pageLabel(x)))}</option>`).join("")}</optgroup>`).join("")}
           </select>${step(next, 1)}</div>
       </nav>`;
-    // Book search (B6 §5.3) is in the header bars, and above the page on a phone; the contents page
-    // has it under the title instead.
-    const search = matterOf(b) && ch ? bookSearchHtml("header") : "";
+    // Book search (B6 §5.3) is in the header bars on every page of the book, the contents page
+    // included, and above the page on a phone, so it stays in one place from page to page (owner, 2026-12-12).
+    const search = matterOf(b) ? bookSearchHtml("header") : "";
     return `<div class="learn-page lesson-page bk-view cp-root cp-${b.id.replace(/-\d$/, "")}" data-chapter="${esc(b.id + "/" + (ch ? ch.id : "contents"))}">
         ${railHtml(b, ch, pages)}
         <div class="bk-body">
@@ -546,7 +547,6 @@
     return `${note}<div class="bk-hero">${coverHtml(b, "l")}<div class="bk-hero-text">
         <h1 class="learn-h">${esc(b.title)}</h1>
         <p class="learn-note">${esc(b.subtitle || "")}</p>
-        ${bookSearchHtml("hero")}
         <p class="bk-stats">${b.chapters.length} chapters &middot; ${nSec} sections</p>
         <a class="hp-btn bk-start" href="${start.href}">${esc(start.label)} ${kit.icon("arrow-right")}</a>
       </div></div>
@@ -898,16 +898,79 @@
     return out;
   }
   const KIND_RANK = { chapter: 6, section: 5, page: 5, statement: 4, glossary: 3, index: 2 };
-  function searchBook(b, q) {
-    const nq = norm(q); if (!nq) return [];
-    const ws = nq.split(" ").filter(w => !/^(the|a|an|of|and)$/.test(w));
+  // Typos (owner, 2026-12-12): like the settings search and the live books' search, a word of four
+  // letters or more may be one edit off (two from eight letters, three from eleven) if its first
+  // letter is right, and words under six letters must also share their second letter. Word endings fall
+  // away ("triangles" finds "triangle"), and the word still being typed matches the start of a word,
+  // with one slip allowed from five letters. Exact and title matches rank first; a typo counts for
+  // less than a prefix, which counts for less than the word itself.
+  // Edits between two words (a swap of neighbouring letters counts as one), stopping above cap.
+  function searchLev(a, b, cap) {
+    if (Math.abs(a.length - b.length) > cap) return cap + 1;
+    let pp = null, prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+    for (let i = 1; i <= a.length; i++) {
+      const cur = [i]; let low = i;
+      for (let j = 1; j <= b.length; j++) {
+        cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+        if (pp && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) cur[j] = Math.min(cur[j], pp[j - 2] + 1);
+        low = Math.min(low, cur[j]);
+      }
+      if (low > cap) return cap + 1;
+      pp = prev; prev = cur;
+    }
+    return prev[b.length];
+  }
+  function searchTypo(w, x) {
+    if (w.length < 4 || x.length < 4 || w[0] !== x[0]) return false;
+    const n = Math.max(w.length, x.length);
+    if (n < 6 && w[1] !== x[1]) return false;
+    const cap = n >= 11 ? 3 : n >= 8 ? 2 : 1;
+    return searchLev(w, x, cap) <= cap;
+  }
+  // How well the query word w matches a list of words: 1 for the word, .85 for a prefix or another
+  // ending, .6 for a typo, 0 for none. `last` is the word still being typed.
+  function searchWordScore(w, words, last) {
+    let best = 0;
+    for (const x of words) {
+      if (x === w) return 1;
+      if (x.startsWith(w) || (w.length >= 5 && x.length >= 4 && w.startsWith(x) && w.length - x.length <= 3)) best = Math.max(best, 0.85);
+      else if (best < 0.6 && (searchTypo(w, x) || (last && w.length >= 5 && x.length > w.length && searchTypo(w, x.slice(0, w.length))))) best = 0.6;
+    }
+    return best;
+  }
+  const SEARCH_STOP = new Set("the a an of and to in on for with is are how do i what about page pages book".split(" "));
+  // "logarithms chapter" or "section on fixed points": a word naming a kind of entry is not required
+  // to match; it lifts entries of that kind instead (owner, 2026-12-12).
+  const SEARCH_KIND = { chapter: "chapter", chapters: "chapter", section: "section", sections: "section", theorem: "statement", theorems: "statement", definition: "statement", glossary: "glossary", index: "index" };
+  // Entries carry t (the title) and s (title and snippet), each normalised; the score is highest for
+  // the exact title, then a title that starts with the query, then every word in the title, then
+  // every word anywhere, then (for three words or more) all but one word with at least one in the title.
+  function searchRank(entries, nq) {
+    if (!nq) return [];
+    const all = nq.split(" "), content = all.filter(w => !SEARCH_STOP.has(w));
+    const kinds = new Set(content.filter(w => SEARCH_KIND[w]).map(w => SEARCH_KIND[w]));
+    let ws = content.filter(w => !SEARCH_KIND[w]);
+    if (!ws.length) { ws = content; kinds.clear(); }
     if (!ws.length) return [];
-    const has = (text, w) => (" " + text).includes(" " + w);
-    return searchEntries(b).map(e => {
-      let sc = e.t === nq ? 100 : e.t.startsWith(nq) ? 70 : ws.every(w => has(e.t, w)) ? 45 : ws.every(w => has(e.s, w)) ? 15 : 0;
-      return sc ? { e, sc: sc + KIND_RANK[e.kind] } : null;
+    const lastOpen = ws[ws.length - 1] === all[all.length - 1];
+    return entries.map(e => {
+      let sc = 0;
+      const nw = ws.join(" ");
+      if (e.t === nq || e.t === nw) sc = 100;
+      else if (e.t.startsWith(nq) || e.t.startsWith(nw)) sc = 70;
+      else {
+        const tw = e.tw || (e.tw = e.t.split(" ")), sw = e.sw || (e.sw = e.s.split(" "));
+        const tS = ws.map((w, i) => searchWordScore(w, tw, lastOpen && i === ws.length - 1));
+        const aS = ws.map((w, i) => Math.max(tS[i], searchWordScore(w, sw, lastOpen && i === ws.length - 1)));
+        const avg = xs => xs.reduce((p, q) => p + q, 0) / xs.length;
+        if (tS.every(x => x)) sc = 20 + 30 * avg(tS);
+        else if (aS.every(x => x)) sc = 6 + 14 * avg(aS);
+        else if (ws.length >= 3 && aS.filter(x => !x).length === 1 && tS.some(x => x)) sc = 6 * avg(aS);
+      }
+      return sc ? { e, sc: sc + KIND_RANK[e.kind] + (kinds.has(e.kind) ? 30 : 0) } : null;
     }).filter(Boolean).sort((x, y) => y.sc - x.sc || x.e.t.length - y.e.t.length).slice(0, 12).map(x => x.e);
   }
+  function searchBook(b, q) { return searchRank(searchEntries(b), norm(q)); }
   const searchState = new WeakMap();
   function searchUpdate(box) {
     const input = box.querySelector("input"), list = box.querySelector('[role="listbox"]');

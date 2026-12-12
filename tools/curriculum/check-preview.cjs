@@ -31,9 +31,9 @@ const MATTER = SHELF.books.filter(b => fs.existsSync(`${__dirname}/../../js/data
   return { chId: b.id + " matter", n: "", matter: true, label: /^(?:Checkpoint|Review Problem) \d+$/,
     pages: [`#/preview/${b.id}`, ...M.front.map(p => `#/preview/${b.id}/front/${p.slug}`), ...back.map(x => `#/preview/${b.id}/back/${x}`)] };
 });
-const ONLY = process.env.CHAPTERS ? process.env.CHAPTERS.split(",") : null;   // e.g. CHAPTERS=G2.3,G2.4 to check some chapters only
+const ONLY = process.env.CHAPTERS ? process.env.CHAPTERS.split(",") : null;   // e.g. CHAPTERS=G2.3,G2.4 to check some chapters only; "algebra-2 matter" adds a book's contents, front and back pages
 const RUN = CHAPTERS.filter(c => !ONLY || ONLY.includes(c.chId));
-const PAGES = [["#/preview", null], ...RUN.flatMap(c => c.pages.map(p => [p, c])), ...(ONLY ? [] : MATTER).flatMap(c => c.pages.map(p => [p, c]))];
+const PAGES = [["#/preview", null], ...RUN.flatMap(c => c.pages.map(p => [p, c])), ...MATTER.filter(c => !ONLY || ONLY.includes(c.chId)).flatMap(c => c.pages.map(p => [p, c]))];
 const fails = [];
 const fail = m => { fails.push(m); console.log("FAIL", m); };
 
@@ -254,6 +254,14 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
     await go("#/preview/geometry-2");
     const toc = await pg.evaluate(() => [...document.querySelectorAll(".cp-root a[href]")].map(a => a.getAttribute("href")));
     for (const h of ["#/preview/geometry-2/front/preface", "#/preview/geometry-2/back/review", "#/preview/geometry-2/back/index"]) if (!toc.includes(h)) fail("the contents page does not link to " + h);
+    // The book search box is in the header bars on the contents page, as on every other page, and
+    // nowhere under the title (owner, 2026-12-12).
+    const boxes = await pg.evaluate(() => ({ bars: document.querySelectorAll(".cp-bars .cp-search").length, hero: document.querySelectorAll(".bk-hero .cp-search").length }));
+    if (boxes.bars !== 1 || boxes.hero) fail("the contents page's search box is not in the header bars: " + JSON.stringify(boxes));
+    // A2.22 is shelved (owner, 2026-12-12): Algebra II's contents shows no sign of it.
+    await go("#/preview/algebra-2");
+    const a2 = await pg.evaluate(() => document.querySelector(".cp-root").textContent);
+    if (/A2\.22|Limits, Continuity/.test(a2) || !/21 chapters/.test(a2)) fail("Algebra II's contents still shows A2.22, or its count is not 21 chapters");
     await go("#/preview/geometry-2/g2.2/2");
   }
   console.log("interactions, persistence and isolation checked");
