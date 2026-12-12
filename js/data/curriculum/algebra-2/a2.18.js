@@ -6,7 +6,7 @@ window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
 window.MATH_CURRICULUM["algebra-2/A2.18"] = {
   title: "Trigonometric Functions, Graphs and Equations",
   opening: {
-    body: String.raw`A Ferris wheel of radius $20$ m turns at a steady rate, once every $8$ minutes, and its centre is $22$ m above the ground. A car starts at the bottom. After $t$ minutes the wheel has turned through the angle $\frac{2\pi t}8=\frac{\pi t}4$, so the car is $20\cos\frac{\pi t}4$ below the centre (A2.16.2), and its height is
+    body: String.raw`A Ferris wheel of radius $20$ m turns at a steady rate, once every $8$ minutes, and its center is $22$ m above the ground. A car starts at the bottom. After $t$ minutes the wheel has turned through the angle $\frac{2\pi t}8=\frac{\pi t}4$, so the car is $20\cos\frac{\pi t}4$ below the center (A2.16.2), and its height is
 $$h(t)=22-20\cos\frac{\pi t}4.$$
 For how long during each turn is the car more than $32$ m above the ground?
 
@@ -54,7 +54,7 @@ $$\sin x<x<\tan x.$$
 Hence $|\sin x|\le|x|$ for every real $x$, with equality only at $x=0$.
 :::
 
-__Proof.__ Let $O$ be the centre of the unit circle, $A=(1,0)$, $P$ the point at angle $x$, and $T$ the point where the ray $OP$ meets the tangent line at $A$ ({{ref:fig:ineq}}). The triangle $OAP$ lies inside the sector $OAP$, which lies inside the triangle $OAT$. Their areas are $\frac12\cdot1\cdot\sin x$, $\frac x2$ (A2.16.1) and $\frac12\cdot1\cdot\tan x$, so $\sin x<x<\tan x$. If $|x|\ge\frac\pi2$, then $|\sin x|\le1<|x|$; and $\sin(-x)=-\sin x$ handles negative $x$. $\square$
+__Proof.__ Let $O$ be the center of the unit circle, $A=(1,0)$, $P$ the point at angle $x$, and $T$ the point where the ray $OP$ meets the tangent line at $A$ ({{ref:fig:ineq}}). The triangle $OAP$ lies inside the sector $OAP$, which lies inside the triangle $OAT$. Their areas are $\frac12\cdot1\cdot\sin x$, $\frac x2$ (A2.16.1) and $\frac12\cdot1\cdot\tan x$, so $\sin x<x<\tan x$. If $|x|\ge\frac\pi2$, then $|\sin x|\le1<|x|$; and $\sin(-x)=-\sin x$ handles negative $x$. $\square$
 
 {{fig:ineq}}
 
@@ -295,7 +295,7 @@ Short reference versions: [[reading-graphs]], [[piecewise-graph-counting]], [[ha
     "ex-ahsme99": {
       kind: "example", slug: "1999-ahsme-18",
       title: "Infinitely many zeros in a bounded interval",
-      solution: String.raw`Put $u=\log x$. As $x$ runs over $(0,1)$, $u$ runs over all negative numbers, each exactly once, since the logarithm increases (A2.3). So the zeros of $f$ in $(0,1)$ correspond to the negative zeros of $\cos u$, which are $u=-\frac\pi2-k\pi$ for $k=0,1,2,\dots$ (A2.18.1). There are infinitely many: (E). They crowd towards $x=0$, where $u$ runs off to $-\infty$.`
+      solution: String.raw`Put $u=\log x$. As $x$ runs over $(0,1)$, $u$ runs over all negative numbers, each exactly once, since the logarithm increases (A2.3). So the zeros of $f$ in $(0,1)$ correspond to the negative zeros of $\cos u$, which are $u=-\frac\pi2-k\pi$ for $k=0,1,2,\dots$ (A2.18.1). There are infinitely many: (E). They crowd toward $x=0$, where $u$ runs off to $-\infty$.`
     },
     "ex-lehigh11": {
       kind: "example", slug: "2011-lehigh-math-contest-23",
@@ -526,7 +526,7 @@ For $k=0$ and $k=1$ the whole interval, of length $\frac83$, lies in $[0,20]$. F
     },
     "p-tide": {
       kind: "practice",
-      problem: String.raw`The depth of water in a harbour is $d(t)=8+3\sin\frac{\pi t}6$ metres, $t$ hours after midnight. A ship needs a depth of at least $8+\frac{3\sqrt3}2\approx10.6$ m. For how many hours of the day ($0\le t\le24$) can it enter?`,
+      problem: String.raw`The depth of water in a harbor is $d(t)=8+3\sin\frac{\pi t}6$ meters, $t$ hours after midnight. A ship needs a depth of at least $8+\frac{3\sqrt3}2\approx10.6$ m. For how many hours of the day ($0\le t\le24$) can it enter?`,
       answer: "4", prompt: "Enter the number.",
       solution: String.raw`The condition is $\sin\frac{\pi t}6\ge\frac{\sqrt3}2$, that is, $\frac{\pi t}6$ in $\left[\frac\pi3,\frac{2\pi}3\right]$ plus a multiple of $2\pi$, so $t$ in $[2,4]$ or $[14,16]$ (the period is $12$ hours). That is $4$ hours.`
     },
@@ -591,7 +591,7 @@ The number $\pi$ is a period: the domain is unchanged by adding $\pi$, and $\fra
     "r-ahsme85": {
       kind: "practice", slug: "1985-ahsme-10",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Take a very large circle through the origin with its centre on the negative $y$-axis, at $(0,-R)$. Near the origin its top is almost flat: for $|x|\le\sqrt R$, the circle's height $-R+\sqrt{R^2-x^2}$ lies between $-1$ and $0$ (since $R^2-x^2\ge(R-1)^2$ when $x^2\le2R-1$). On each arch of the sine below the axis in that range, the sine starts above the arc ($0$ against a negative height), dips below it (to $-1$) and comes back: two crossings. With $R$ large there are as many such arches as we like; for $R=10^4$ the range $|x|\le100$ holds more than $30$ of them, so more than $60$ crossings. So more than $16$ points are possible: (E).`
+      solution: String.raw`Take a very large circle through the origin with its center on the negative $y$-axis, at $(0,-R)$. Near the origin its top is almost flat: for $|x|\le\sqrt R$, the circle's height $-R+\sqrt{R^2-x^2}$ lies between $-1$ and $0$ (since $R^2-x^2\ge(R-1)^2$ when $x^2\le2R-1$). On each arch of the sine below the axis in that range, the sine starts above the arc ($0$ against a negative height), dips below it (to $-1$) and comes back: two crossings. With $R$ large there are as many such arches as we like; for $R=10^4$ the range $|x|\le100$ holds more than $30$ of them, so more than $60$ crossings. So more than $16$ points are possible: (E).`
     },
     "r-amc24": {
       kind: "practice", slug: "2024-amc-12a-8",

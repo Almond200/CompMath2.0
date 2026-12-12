@@ -18,10 +18,10 @@ def close(a, b, tol=1e-9): return abs(a - b) < tol
 # The unit circle and the parallel lines 3x + 4y = c; the line c = 5 touches the circle at T = (3/5, 4/5).
 T = (0.6, 0.8)
 assert close(T[0] ** 2 + T[1] ** 2, 1) and close(3 * T[0] + 4 * T[1], 5)
-for c in (0.0, 2.5, 5.0):   # distance |c| / 5 from the centre: c = 5 is tangent, smaller c cut the circle
+for c in (0.0, 2.5, 5.0):   # distance |c| / 5 from the center: c = 5 is tangent, smaller c cut the circle
     assert (abs(c) / 5 < 1) == (c < 5)
 line = lambda c, x: (c - 3 * x) / 4
-f = Fig("tangent", "The unit circle centred at the origin O, with three parallel lines 3x + 4y = c for c = 0, 2.5 and 5. The first two cut the circle; the line 3x + 4y = 5 touches it at T = (3/5, 4/5), where the radius OT points in the direction of (3, 4)",
+f = Fig("tangent", "The unit circle centered at the origin O, with three parallel lines 3x + 4y = c for c = 0, 2.5 and 5. The first two cut the circle; the line 3x + 4y = 5 touches it at T = (3/5, 4/5), where the radius OT points in the direction of (3, 4)",
         "The lines $3x+4y=c$ are parallel. As $c$ grows they move away from the origin, and the last one that meets the circle, $3x+4y=5$, touches it at $T=\\left(\\frac35,\\frac45\\right)$. The radius $OT$ is perpendicular to that line and points in the direction of $(3,4)$: the equality case of Cauchy–Schwarz.",
         (-1.5, 2.1, -1.35, 1.95), width=380)
 f.seg((-1.4, 0), (2.0, 0)); f.seg((0, -1.3), (0, 1.85))

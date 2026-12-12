@@ -82,7 +82,7 @@ A sequence or function defined by a rule can often be computed for small inputs,
 
 {{item:c-start}}
 
-The base case is the first index the claim is about, and the step must work for every $n$ from there on. One broken step breaks everything after it. A well-known false proof shows how: "In any group of $n$ horses, all have the same colour. This is true for $n=1$. Given $n+1$ horses, the first $n$ have one colour, and so do the last $n$; the groups overlap, so all $n+1$ have one colour." The step from $n=1$ to $n=2$ fails, because the first horse and the last horse do not overlap. Every later step is valid, but none of them is ever reached.
+The base case is the first index the claim is about, and the step must work for every $n$ from there on. One broken step breaks everything after it. A well-known false proof shows how: "In any group of $n$ horses, all have the same color. This is true for $n=1$. Given $n+1$ horses, the first $n$ have one color, and so do the last $n$; the groups overlap, so all $n+1$ have one color." The step from $n=1$ to $n=2$ fails, because the first horse and the last horse do not overlap. Every later step is valid, but none of them is ever reached.
 
 ### Strong induction
 
@@ -578,7 +578,7 @@ that is, $f(x)\ge x$.
 
 __The squeeze.__ Now $x\le f(x)\le x$, so $f(x)=x$ for every $x$. Conversely $f(x)=x$ satisfies both conditions, the second with equality, so exactly one function has both properties.
 
-__What signalled it.__ The conditions are inequalities, yet the problem asks for the function. An inequality can only give a value when it is paired with an inequality the other way, so the search is for a substitution that turns the bound around; here $y=-x$ did it, by bringing $f(-x)$ in where the first condition could bound it.`
+__What signaled it.__ The conditions are inequalities, yet the problem asks for the function. An inequality can only give a value when it is paired with an inequality the other way, so the search is for a substitution that turns the bound around; here $y=-x$ did it, by bringing $f(-x)$ in where the first condition could bound it.`
     },
     "p-columbus18": {
       kind: "practice", slug: "2018-columbus-state-tournament-30",
@@ -716,7 +716,7 @@ So $-35$ is the only good integer, and the sum is $-35$.`
       problem: String.raw`For $x\star y=x+y+xy$, show that $(x\star y)+1=(x+1)(y+1)$. Use it to compute $1\star2\star3\star\dots\star10$, and to find the identity of $\star$ and the numbers that have inverses.`,
       solution: String.raw`__The disguise.__ $(x\star y)+1=x+y+xy+1=(x+1)(y+1)$. Write $\hat x=x+1$. Then $\widehat{x\star y}=\hat x\,\hat y$: the operation is ordinary multiplication, seen through the shift by $1$.
 
-__Consequences.__ Multiplication is commutative and associative, so $\star$ is too, and brackets do not matter. Hence $1\star2\star\dots\star10=2\cdot3\cdots11-1=11!-1=39916799$.
+__Consequences.__ Multiplication is commutative and associative, so $\star$ is too, and parentheses do not matter. Hence $1\star2\star\dots\star10=2\cdot3\cdots11-1=11!-1=39916799$.
 
 __Identity and inverses.__ $e$ is an identity when $(e+1)(y+1)=y+1$ for every $y$, that is, $e=0$. An inverse of $x$ is a $y$ with $(x+1)(y+1)=1$, that is, $y=\frac1{x+1}-1=-\frac x{x+1}$; it exists unless $x=-1$. The number $-1$ has the opposite property: $(-1)\star y=-1$ for every $y$.`
     },
@@ -733,7 +733,7 @@ __Identity and inverses.__ $e$ is an identity when $(e+1)(y+1)=y+1$ for every $y
 
 __Finish.__ $\frac12\circ1=\dfrac{3/2}{9/2}=\dfrac13$, and $\frac13\circ0=\dfrac{1/3}{4}=\dfrac1{12}$, choice (D).
 
-__Why the brackets matter.__ $\circ$ is commutative, but it is not associative: $(1\circ1)\circ0=\frac25\cdot\frac14=\frac1{10}$, while $1\circ(1\circ0)=1\circ\frac14=\frac{5/4}{17/4}=\frac5{17}$. The problem fixes the order, and the order is what makes the collapse at $2$ useful.`
+__Why the parentheses matter.__ $\circ$ is commutative, but it is not associative: $(1\circ1)\circ0=\frac25\cdot\frac14=\frac1{10}$, while $1\circ(1\circ0)=1\circ\frac14=\frac{5/4}{17/4}=\frac5{17}$. The problem fixes the order, and the order is what makes the collapse at $2$ useful.`
     },
     "p-ahsme82": {
       kind: "practice", slug: "1982-ahsme-7",

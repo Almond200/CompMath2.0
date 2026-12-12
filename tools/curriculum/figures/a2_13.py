@@ -22,7 +22,7 @@ Pf = lambda x: (x + 2) * (x - 1) ** 2 * (x - 3)
 assert close(Pf(-2), 0) and close(Pf(1), 0) and close(Pf(3), 0)
 assert Pf(-2.1) > 0 and Pf(-1.9) < 0 and Pf(2.9) < 0 and Pf(3.1) > 0       # sign changes at the simple roots
 assert Pf(0.9) < 0 and Pf(1.1) < 0                                          # no change at the double root
-assert all(Pf(x) <= 0 for x in samples(-2, 3)) and Pf(-2.5) > 0 and Pf(3.5) > 0   # end behaviour of x^4
+assert all(Pf(x) <= 0 for x in samples(-2, 3)) and Pf(-2.5) > 0 and Pf(3.5) > 0   # end behavior of x^4
 VS = 0.25
 P = lambda x, y: (x, VS * y)
 f = Fig("mult", "The graph of y = (x + 2)(x - 1)^2(x - 3). It comes down from the upper left, crosses the x-axis at x = -2, stays below the axis while it rises to touch it at x = 1, falls again, and crosses the axis at x = 3 before rising to the upper right",

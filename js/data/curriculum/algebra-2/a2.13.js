@@ -245,7 +245,7 @@ Let $r$ be a root of multiplicity $m$ of a real polynomial $P$.
 
 __Proof.__ Write $P(x)=(x-r)^mQ(x)$ with $Q(r)\ne0$. A polynomial is continuous, so $Q$ keeps the sign of $Q(r)$ on some interval around $r$ (as in A2.6.4). There the sign of $P$ is the sign of $Q(r)$ times the sign of $(x-r)^m$, which changes at $r$ when $m$ is odd and does not when $m$ is even. $\square$
 
-__End behaviour.__ For large $|x|$ the leading term $a_nx^n$ outweighs the rest, so $P(x)$ has the sign of $a_nx^n$: positive at both ends when $n$ is even and $a_n>0$, and opposite signs at the two ends when $n$ is odd.
+__End behavior.__ For large $|x|$ the leading term $a_nx^n$ outweighs the rest, so $P(x)$ has the sign of $a_nx^n$: positive at both ends when $n$ is even and $a_n>0$, and opposite signs at the two ends when $n$ is odd.
 
 {{fig:mult}}
 

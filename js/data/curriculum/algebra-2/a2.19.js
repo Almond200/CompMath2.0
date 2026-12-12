@@ -537,7 +537,7 @@ $$\frac{-2-2\sqrt3}{4\sqrt2}=-\frac{\sqrt2+\sqrt6}4=-\cos\frac\pi{12}=\cos\frac{
     },
     "ex-wheel30": {
       kind: "example",
-      problem: String.raw`The Ferris wheel of A2.18 has height $h(t)=22-20\cos\frac{\pi t}4$ metres after $t$ minutes. Find every time in the first $16$ minutes at which the car is $30$ m above the ground.`,
+      problem: String.raw`The Ferris wheel of A2.18 has height $h(t)=22-20\cos\frac{\pi t}4$ meters after $t$ minutes. Find every time in the first $16$ minutes at which the car is $30$ m above the ground.`,
       title: "Every time a level is reached",
       solution: String.raw`$h(t)=30$ when $\cos\frac{\pi t}4=-\frac25$. Let $b=\arccos\left(-\frac25\right)$, an angle in $\left(\frac\pi2,\pi\right)$ ($b\approx1.98$). By {{ref:thm-solve}}, $\frac{\pi t}4=\pm b+2k\pi$, that is $t=\pm\frac{4b}\pi+8k$. In $[0,16]$ these are
 $$\begin{gathered}\frac{4b}\pi\approx2.52,\qquad8-\frac{4b}\pi\approx5.48,\\ 8+\frac{4b}\pi\approx10.52,\qquad16-\frac{4b}\pi\approx13.48:\end{gathered}$$
@@ -568,7 +568,7 @@ $$\tan\theta=\frac{\sin\varphi}{1+\cos\varphi}=\frac{\frac35}{\frac95}=\frac13.$
     },
     "p-tide2": {
       kind: "practice",
-      problem: String.raw`The depth of water in a harbour is $d(t)=8+3\sin\frac{\pi t}6$ metres, $t$ hours after midnight. Find the sum of all times $t$ in $[0,24]$ at which the depth is exactly $9$ m.`,
+      problem: String.raw`The depth of water in a harbor is $d(t)=8+3\sin\frac{\pi t}6$ meters, $t$ hours after midnight. Find the sum of all times $t$ in $[0,24]$ at which the depth is exactly $9$ m.`,
       answer: "36", prompt: "Enter the sum.",
       solution: String.raw`The depth is $9$ m when $\sin\frac{\pi t}6=\frac13$. Let $a=\arcsin\frac13$, in $\left(0,\frac\pi2\right)$, and $c=\frac{6a}\pi\approx0.65$. By {{ref:thm-solve}}, $\frac{\pi t}6=a+2k\pi$ or $\pi-a+2k\pi$, so $t=c+12k$ or $t=6-c+12k$. In $[0,24]$ these are $c$, $6-c$, $12+c$ and $18-c$, with sum $36$, although $a$ is not a special angle.`
     },

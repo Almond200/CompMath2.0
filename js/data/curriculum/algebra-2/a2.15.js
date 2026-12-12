@@ -6,7 +6,7 @@ window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
 window.MATH_CURRICULUM["algebra-2/A2.15"] = {
   title: "Introduction to Trigonometry",
   opening: {
-    body: String.raw`Stand $50$ metres from the foot of a tower and look up at its top. The line of sight rises at some angle, say $40^\circ$, and the tower, the ground and the line of sight form a right triangle. Every right triangle with a $40^\circ$ angle has the same shape, so in all of them the side opposite the $40^\circ$ angle divided by the side next to it is one and the same number. Find that number once, on a small triangle drawn on paper, and the height of the tower is $50$ times it. No one has to climb the tower.
+    body: String.raw`Stand $50$ meters from the foot of a tower and look up at its top. The line of sight rises at some angle, say $40^\circ$, and the tower, the ground and the line of sight form a right triangle. Every right triangle with a $40^\circ$ angle has the same shape, so in all of them the side opposite the $40^\circ$ angle divided by the side next to it is one and the same number. Find that number once, on a small triangle drawn on paper, and the height of the tower is $50$ times it. No one has to climb the tower.
 
 {{item:open-ratio}}
 
@@ -585,7 +585,7 @@ There is also a shortcut here. The angle at the top in the triangle formed by th
     "pp-cloud": {
       kind: "practice",
       problem: String.raw`From a point $20$ m above a still lake, the angle of elevation of a cloud is $30^\circ$ and the angle of depression of the cloud's reflection in the lake is $60^\circ$. How high is the cloud above the lake?`,
-      answer: "40", prompt: "Enter the height in metres.",
+      answer: "40", prompt: "Enter the height in meters.",
       solution: String.raw`Let the cloud be $H$ m above the lake and $d$ m away horizontally. The reflection is $H$ m below the surface, the same horizontal distance away. From the observer, the cloud is $H-20$ above eye level and the reflection $H+20$ below it, so
 $$\tan30^\circ=\frac{H-20}d,\qquad\tan60^\circ=\frac{H+20}d.$$
 Dividing, $\frac{H+20}{H-20}=\frac{\sqrt3}{1/\sqrt3}=3$, so $H+20=3H-60$ and $H=40$.`

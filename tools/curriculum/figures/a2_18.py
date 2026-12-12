@@ -25,7 +25,7 @@ def tick(f, x, label, below=True, h=0.07):
 for x in samples(-3, 9, 60):
     assert close(math.cos(x), math.sin(x + PI / 2)) and close(math.sin(x + 2 * PI), math.sin(x))
 f = Fig("sincos", "The graphs of y = sin x and y = cos x from minus pi over 2 to a little past 2 pi, both waves between minus 1 and 1. The sine curve passes through the origin, rises to 1 at pi over 2, returns to 0 at pi, falls to minus 1 at 3 pi over 2 and returns to 0 at 2 pi. The cosine curve is the same wave moved pi over 2 to the left, with value 1 at 0",
-        "$y=\\sin x$ (solid) and $y=\\cos x$ (second colour) on $\\left[-\\frac\\pi2,2\\pi\\right]$. Each repeats with period $2\\pi$; the cosine graph is the sine graph moved left by $\\frac\\pi2$.",
+        "$y=\\sin x$ (solid) and $y=\\cos x$ (second color) on $\\left[-\\frac\\pi2,2\\pi\\right]$. Each repeats with period $2\\pi$; the cosine graph is the sine graph moved left by $\\frac\\pi2$.",
         (-1.9, 7.3, -1.75, 1.75), width=440)
 f.arrow((-1.8, 0), (7.2, 0)); f.arrow((0, -1.6), (0, 1.65))
 f.curve([(x, math.sin(x)) for x in samples(-PI / 2, 2 * PI + 0.3)], "key")

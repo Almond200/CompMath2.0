@@ -59,7 +59,7 @@ Composition is not commutative: $f\circ g$ and $g\circ f$ are usually different 
 For functions $f$, $g$, $h$, $(h\circ g)\circ f=h\circ(g\circ f)$.
 :::
 
-Both sides send $x$ to $h\bigl(g(f(x))\bigr)$, and both are defined exactly when $x$ is in the domain of $f$, $f(x)$ in the domain of $g$, and $g(f(x))$ in the domain of $h$. So we write $h\circ g\circ f$ without brackets, and the $n$-fold composite $f\circ f\circ\dots\circ f$ as $f^{[n]}$ (some books write $f^n$, which is easily confused with a power).
+Both sides send $x$ to $h\bigl(g(f(x))\bigr)$, and both are defined exactly when $x$ is in the domain of $f$, $f(x)$ in the domain of $g$, and $g(f(x))$ in the domain of $h$. So we write $h\circ g\circ f$ without parentheses, and the $n$-fold composite $f\circ f\circ\dots\circ f$ as $f^{[n]}$ (some books write $f^n$, which is easily confused with a power).
 
 ### The domain of a composite
 
