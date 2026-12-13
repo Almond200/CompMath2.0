@@ -49,9 +49,9 @@ Often the squaring chain finds something better than a value: a power that is $1
     },
     "N2.2.2": {
       body: String.raw`Why should every nonzero residue modulo $7$ have sixth power $1$? Multiply the six nonzero residues by $3$:
-$$3\cdot1,\ 3\cdot2,\ 3\cdot3,\ 3\cdot4,\ 3\cdot5,\ 3\cdot6\equiv3,\ 6,\ 2,\ 5,\ 1,\ 4\pmod7.$$
+$$\begin{aligned}&3\cdot1,\ 3\cdot2,\ 3\cdot3,\ 3\cdot4,\ 3\cdot5,\ 3\cdot6\\&\qquad\equiv3,\ 6,\ 2,\ 5,\ 1,\ 4\pmod7.\end{aligned}$$
 The same six residues come back, in a different order. So the two lists have the same product:
-$$3^6\cdot(1\cdot2\cdot3\cdot4\cdot5\cdot6)\equiv1\cdot2\cdot3\cdot4\cdot5\cdot6\pmod7.$$
+$$\begin{aligned}&3^6\cdot(1\cdot2\cdot3\cdot4\cdot5\cdot6)\\&\qquad\equiv1\cdot2\cdot3\cdot4\cdot5\cdot6\pmod7.\end{aligned}$$
 The product $6!$ is coprime to $7$, so it can be canceled (N2.1.1), and $3^6\equiv1$. Nothing here used the number $3$ except that $7\nmid3$.
 
 :::theorem thm-flt | Fermat's little theorem | Fermat's little theorem
@@ -127,7 +127,7 @@ The pattern of the Example is common: $-1$ halfway round the cycle. If $\operato
     },
     "N2.2.4": {
       body: String.raw`The powers of $2$ modulo $40$ do not return to $1$:
-$$2^0,2^1,2^2,\dots\equiv1,\ 2,\ 4,\ 8,\ 16,\ 32,\ 24,\ 8,\ 16,\ 32,\ 24,\ 8,\dots\pmod{40}.$$
+$$\begin{aligned}&2^0,2^1,2^2,\dots\\&\qquad\equiv1,\ 2,\ 4,\ 8,\ 16,\ 32,\ 24,\ 8,\\&\qquad\phantom{{}\equiv{}}16,\ 32,\ 24,\ 8,\dots\pmod{40}.\end{aligned}$$
 After a tail of three terms the sequence enters a cycle of length $4$ ({{ref:fig:rho}}). The base $2$ is not a unit modulo $40$, so there is no order, and the start is lost for good: no later power is $\equiv1$.
 
 {{fig:rho}}
@@ -228,11 +228,11 @@ Short reference versions: [[fermats-little-theorem]], [[multiplicative-order]], 
       title: "A power by repeated squaring",
       problem: String.raw`Find the remainder when $3^{45}$ is divided by $101$.`,
       solution: String.raw`Write the exponent in binary: $45=32+8+4+1$. Square repeatedly, reducing modulo $101$ each time:
-$$3^1=3,\quad3^2=9,\quad3^4=81\equiv-20,\quad3^8\equiv400\equiv-4,\quad3^{16}\equiv16,\quad3^{32}\equiv256\equiv54.$$
+$$\begin{gathered}3^1=3,\quad3^2=9,\quad3^4=81\equiv-20,\\3^8\equiv400\equiv-4,\quad3^{16}\equiv16,\quad3^{32}\equiv256\equiv54.\end{gathered}$$
 Negative representatives, such as $-20$ for $81$, keep the numbers small.
 
 Now multiply the powers that $45$ uses:
-$$3^{45}=3^{32}\cdot3^8\cdot3^4\cdot3\equiv54\cdot(-4)\cdot(-20)\cdot3=54\cdot240.$$
+$$\begin{aligned}3^{45}&=3^{32}\cdot3^8\cdot3^4\cdot3\\&\equiv54\cdot(-4)\cdot(-20)\cdot3=54\cdot240.\end{aligned}$$
 Here $240=2\cdot101+38$, so this is $54\cdot38=2052=20\cdot101+32$. The remainder is $32$.
 
 Eight multiplications replaced forty-four. Nothing about $101$ was used except the reductions, which is why the method works for any modulus.`
@@ -287,7 +287,7 @@ The same remark shows that no square of a prime divides every value: $p^2\nmid p
       kind: "example", slug: "2019-smt-discrete-1",
       title: "A polynomial that Fermat collapses",
       solution: String.raw`The degree-$8$ polynomial looks as if it needs a table of $7$ residues. But for $7\nmid x$, Fermat gives $x^6\equiv1$, so $x^8\equiv x^2$ and
-$$x^8+4x^6-x^2+3\equiv x^2+4-x^2+3=7\equiv0\pmod7.$$
+$$\begin{aligned}x^8+4x^6-x^2+3&\equiv x^2+4-x^2+3\\&=7\equiv0\pmod7.\end{aligned}$$
 So every $x$ not divisible by $7$ is a solution. For $7\mid x$ the value is $\equiv3$, not a solution.
 
 The non-solutions in $0\le x<2019$ are the multiples of $7$: $0,7,\dots,2016$, which is $2016/7+1=289$ numbers.
@@ -369,7 +369,7 @@ so $6^k+2\cdot5^k-1\equiv15,\ 54\equiv23,\ 0,\ 3,\ 44\equiv13,\ 2$. Only $k\equi
       kind: "practice", slug: "2008-pumac-division-a-number-theory-7",
       answer: "50", prompt: "Enter $n$.",
       solution: String.raw`The condition is $2^{5n}\equiv2\pmod{167}$, that is $2^{5n-1}\equiv1$. The order of $2$ divides $166=2\cdot83$, and it is not $1$ or $2$, so it is $83$ or $166$. Test $2^{83}$ by repeated squaring, with $83=64+16+2+1$:
-$$2^8=256\equiv89,\quad2^{16}\equiv89^2=7921\equiv72,\quad2^{32}\equiv72^2=5184\equiv7,\quad2^{64}\equiv49,$$
+$$\begin{gathered}2^8=256\equiv89,\quad2^{16}\equiv89^2=7921\equiv72,\\2^{32}\equiv72^2=5184\equiv7,\quad2^{64}\equiv49,\end{gathered}$$
 $$2^{83}\equiv49\cdot72\cdot4\cdot2=28224=169\cdot167+1\equiv1.$$
 So the order is $83$, and we need $83\mid5n-1$: $5n\equiv1\pmod{83}$. Since $5\cdot50=250=3\cdot83+1$, $n\equiv50\pmod{83}$, and the smallest positive $n$ is $50$.`
     },
@@ -440,7 +440,7 @@ Each level of a tower is reduced modulo the period of the level above it, and ea
       solution: String.raw`Since $2013\equiv13\pmod{1000}$, we need $\operatorname{ord}_{1000}(13)$. Split $1000=8\cdot125$. Every odd number satisfies $a^2\equiv1\pmod8$, and $\varphi(125)=100$, so $13^{100}\equiv1$ modulo both $8$ and $125$, hence modulo $1000$. The order divides $100$.
 
 To show it is exactly $100$, test $100/2=50$ and $100/5=20$ modulo $125$:
-$$13^2=169\equiv44,\quad13^4\equiv44^2=1936\equiv61,\quad13^5\equiv61\cdot13=793\equiv43,\quad13^{10}\equiv43^2=1849\equiv-26.$$
+$$\begin{gathered}13^2=169\equiv44,\quad13^4\equiv44^2=1936\equiv61,\\13^5\equiv61\cdot13=793\equiv43,\\13^{10}\equiv43^2=1849\equiv-26.\end{gathered}$$
 Then $13^{20}\equiv26^2=676\equiv51$, not $1$. For $13^{50}=\left(13^{10}\right)^5$: $(-26)^2\equiv51$, $(-26)^4\equiv51^2=2601\equiv-24$, $(-26)^5\equiv(-24)(-26)=624\equiv-1$. Not $1$ either.
 
 So the order is $100$, and the smallest $n$ is $100$. A period from Euler or a split is only an upper bound; its divisors still have to be tested.`

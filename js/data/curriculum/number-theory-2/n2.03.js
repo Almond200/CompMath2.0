@@ -68,7 +68,7 @@ If $p$ is an odd prime and $0\le k\le p-1$, then $k!\,(p-1-k)!\equiv(-1)^{k+1}\p
     },
     "N2.3.2": {
       body: String.raw`Inside the powers of one residue, the orders follow a simple rule. Modulo $13$ the powers of $2$ are
-$$2^0,2^1,\dots,2^{11}\equiv1,\ 2,\ 4,\ 8,\ 3,\ 6,\ 12,\ 11,\ 9,\ 5,\ 10,\ 7,$$
+$$\begin{aligned}&2^0,2^1,\dots,2^{11}\\&\qquad\equiv1,\ 2,\ 4,\ 8,\ 3,\ 6,\ 12,\ 11,\ 9,\ 5,\ 10,\ 7,\end{aligned}$$
 so $2$ has order $12$. Its square $4$ runs through every second term and returns after $6$ steps; $2^3=8$ returns after $4$; $2^8=9$ after $3$, because $8\cdot3=24$ is the first multiple of $8$ that $12$ divides.
 
 :::theorem thm-ordpow | Order of a power | order of a power
@@ -148,10 +148,10 @@ A primitive root also finishes a question left open in N2.2.2. If $(p-1)\nmid(k-
     },
     "N2.3.4": {
       body: String.raw`Fix a primitive root $g$ modulo $p$. Every unit $a$ is $g^t$ for exactly one $t$ in $0\le t\le p-2$; this $t$ is the __index__ (or discrete logarithm) of $a$, written $\operatorname{ind}_g a$. Modulo $13$ with $g=2$, the table of powers in N2.3.2 read backward gives the indices:
-$$\begin{array}{c|cccccccccccc}a&1&2&3&4&5&6&7&8&9&10&11&12\\\hline\operatorname{ind}_2a&0&1&4&2&9&5&11&3&8&10&7&6\end{array}$$
+$$\begin{gathered}\begin{array}{c|cccccc}a&1&2&3&4&5&6\\\hline\operatorname{ind}_2a&0&1&4&2&9&5\end{array}\\[8pt]\begin{array}{c|cccccc}a&7&8&9&10&11&12\\\hline\operatorname{ind}_2a&11&3&8&10&7&6\end{array}\end{gathered}$$
 
 Since $g^sg^t=g^{s+t}$ and exponents of $g$ matter only modulo $p-1$,
-$$\operatorname{ind}(ab)\equiv\operatorname{ind}a+\operatorname{ind}b,\qquad\operatorname{ind}\left(a^k\right)\equiv k\,\operatorname{ind}a\pmod{p-1}.$$
+$$\begin{gathered}\operatorname{ind}(ab)\equiv\operatorname{ind}a+\operatorname{ind}b\pmod{p-1},\\\operatorname{ind}\left(a^k\right)\equiv k\,\operatorname{ind}a\pmod{p-1}.\end{gathered}$$
 Multiplication modulo $p$ becomes addition modulo $p-1$, as logarithms turn products into sums. The likeness stops there: an index is a whole number defined only modulo $p-1$, it depends on the choice of $g$, and it does not grow with $a$ (in the table, $\operatorname{ind}12=6$ but $\operatorname{ind}5=9$). For small $p$ a table finds it; for primes with hundreds of digits no fast method is known, which is why modern cryptography relies on it.
 
 ### Solving $x^k\equiv a$
@@ -174,7 +174,7 @@ A primitive root also evaluates sums of powers over all residues.
 
 :::theorem thm-powersum | Sums of k-th powers modulo p | power sums
 Let $p$ be prime and $k\ge1$. Then
-$$1^k+2^k+\dots+(p-1)^k\equiv\begin{cases}-1&\text{if }(p-1)\mid k,\\0&\text{otherwise}\end{cases}\pmod p.$$
+$$\begin{aligned}&1^k+2^k+\dots+(p-1)^k\\&\qquad\equiv\begin{cases}-1&\text{if }(p-1)\mid k,\\0&\text{otherwise}\end{cases}\pmod p.\end{aligned}$$
 :::
 
 __Proof.__ If $(p-1)\mid k$, each term is $1$ by Fermat and there are $p-1\equiv-1$ of them. Otherwise take a primitive root $g$; then $g^k\not\equiv1$. Multiplying the residues $1,\dots,p-1$ by $g$ only reorders them, so the sum $S$ satisfies $g^kS\equiv S$, that is $\left(g^k-1\right)S\equiv0$, and canceling the unit $g^k-1$ gives $S\equiv0$.
@@ -261,7 +261,7 @@ Short reference versions: [[wilsons-theorem]], [[multiplicative-order]], [[primi
       kind: "example", slug: "2020-bmt-discrete-math-3",
       title: "A factorial two below p",
       solution: String.raw`$101$ is prime, so $100!\equiv-1\pmod{101}$. The two factors above $98!$ are $99\equiv-2$ and $100\equiv-1$:
-$$-1\equiv100!=98!\cdot99\cdot100\equiv98!\cdot(-2)(-1)=2\cdot98!.$$
+$$\begin{aligned}-1\equiv100!&=98!\cdot99\cdot100\\&\equiv98!\cdot(-2)(-1)=2\cdot98!.\end{aligned}$$
 So $98!\equiv-2^{-1}$. The inverse of $2$ is $51$ ($2\cdot51=102$), so $98!\equiv-51\equiv50$.
 
 A factorial just below $p-1$ is Wilson's theorem with a few factors divided off, each read as a small negative number.`
@@ -272,7 +272,7 @@ A factorial just below $p-1$ is Wilson's theorem with a few factors divided off,
       solution: String.raw`The product $\prod_{k=1}^{40}(k!)^2$ has two copies of each factorial. Match the factorials of one copy with those of the other from opposite ends: $k!$ with $(40-k)!$.
 
 Precisely, $\prod_{k=1}^{40}k!=40!\cdot\prod_{k=1}^{39}k!$, and the second product is also $\prod_{k=1}^{39}(40-k)!$. So
-$$\prod_{k=1}^{40}(k!)^2=(40!)^2\prod_{k=1}^{39}k!\,(40-k)!\equiv(-1)^2\prod_{k=1}^{39}(-1)^{k+1}\pmod{41},$$
+$$\begin{aligned}\prod_{k=1}^{40}(k!)^2&=(40!)^2\prod_{k=1}^{39}k!\,(40-k)!\\&\equiv(-1)^2\prod_{k=1}^{39}(-1)^{k+1}\pmod{41},\end{aligned}$$
 using Wilson for $40!$ and the {{ref:cor-factpair}} with $p=41$.
 
 The exponent is $\sum_{k=1}^{39}(k+1)=2+3+\dots+40=819$, which is odd. So the product is $\equiv-1\equiv40$, and $x=40$.`
@@ -583,7 +583,7 @@ __The search.__ The odd $n<161$ in the classes $3,14,27,38\pmod{41}$ are $3,27,5
       answer: "1847", prompt: "Enter the number.",
       hints: [String.raw`Write the primitive roots as $g^j$ with $\gcd(j,72)=1$, and count those $j$ by inclusion and exclusion over the primes $2$ and $3$.`],
       solution: String.raw`Let $g$ be a primitive root modulo $73$. The primitive roots are $g^j$ with $1\le j\le72$, $\gcd(j,72)=1$, so with $\zeta=g^k$,
-$$f(k)\equiv\sum_{\gcd(j,72)=1}\zeta^j=T(1)-T(2)-T(3)+T(6),\qquad T(m)=\sum_{1\le j\le72,\ m\mid j}\zeta^j,$$
+$$\begin{gathered}f(k)\equiv\sum_{\gcd(j,72)=1}\zeta^j\\=T(1)-T(2)-T(3)+T(6),\\T(m)=\sum_{1\le j\le72,\ m\mid j}\zeta^j,\end{gathered}$$
 by inclusion and exclusion over the prime factors $2,3$ of $72$.
 
 Each $T(m)$ is a geometric series in $\zeta^m$ with $\frac{72}m$ terms and $\left(\zeta^m\right)^{72/m}=\zeta^{72}\equiv1$, so $T(m)\equiv\frac{72}m$ if $\zeta^m\equiv1$ and $T(m)\equiv0$ otherwise. Let $d=\operatorname{ord}(\zeta)=\frac{72}{\gcd(72,k)}$. Then:
