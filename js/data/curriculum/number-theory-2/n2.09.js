@@ -504,7 +504,7 @@ So $y=180$. The trap is to stop at $\frac{18}5$: it is the end of the first peri
       kind: "practice",
       problem: String.raw`Find the smallest positive integer $x$ for which $x^2-14y^2=1$ has a solution in positive integers $y$.`,
       answer: "15", prompt: "Enter the number.",
-      hints: [String.raw`Find the period of $\sqrt{14}$ first. Is it even or odd?`],
+      hints: [String.raw`What is the period of the continued fraction of $\sqrt{14}$, and is it even or odd?`],
       solution: String.raw`The complete quotients of $\sqrt{14}$ are $\frac{\sqrt{14}+3}5$, $\frac{\sqrt{14}+2}2$, $\frac{\sqrt{14}+2}5$, $\sqrt{14}+3$, with integer parts $1,2,1,6$, so $\sqrt{14}=\left[3;\overline{1,2,1,6}\right]$ and $r=4$. The convergents are $\frac31,\frac41,\frac{11}3,\frac{15}4$, and by {{ref:thm-pellcf}} the fundamental solution is $(15,4)$: $225-224=1$. Checking $y=1,2,3$ ($15$, $57$, $127$) confirms it.`
     },
     "c-tri": {
@@ -643,7 +643,7 @@ __The answer.__ $u^{19}+u^{82}=s_{19}+s_{82}-\left(v^{19}+v^{82}\right)$, and $0
     "ch-pumac11": {
       kind: "practice", slug: "2011-pumac-division-b-number-theory-7",
       answer: "592", prompt: "Enter the sum.",
-      hints: [String.raw`The sum of the first $n$ cubes is the square of the $n$th triangular number.`],
+      hints: [String.raw`What is $1^3+2^3+\dots+n^3$ in closed form?`],
       solution: String.raw`__The equation.__ With $T_j=\frac{j(j+1)}2$ and $1^3+\cdots+j^3=T_j^2$, the condition is $T_n^2-T_k^2=3T_k^2$, so $T_n=2T_k$, that is, $n(n+1)=2k(k+1)$. Multiply by $4$ and add $1$ and $2$:
 $$(2n+1)^2-2(2k+1)^2=-1.$$
 
@@ -684,7 +684,7 @@ __Check.__ $\frac{338\cdot675}6=38025=195^2$. So $n=337$.`
       kind: "practice",
       problem: String.raw`Find the smallest positive integer $n$ for which $2n+1$ and $3n+1$ are both perfect squares.`,
       answer: "40", prompt: "Enter $n$.",
-      hints: [String.raw`Write $2n+1=a^2$ and $3n+1=b^2$. Which combination of the two equations has no $n$?`],
+      hints: [String.raw`If $2n+1$ and $3n+1$ are both squares, which combination of them has no $n$?`],
       solution: String.raw`__Eliminate $n$.__ With $2n+1=a^2$ and $3n+1=b^2$, $3a^2-2b^2=3(2n+1)-2(3n+1)=1$, and $a$ is odd.
 
 __Search.__ For $n>0$, $a\ge3$. The odd $a$ below $9$ give $\frac{a^2-1}2=4,12,24$, and $3n+1=13,37,73$, none a square. $a=9$ gives $n=40$ and $3n+1=121=11^2$. So $n=40$.

@@ -320,7 +320,7 @@ Short reference versions: [[sfft]], [[chicken-mcnugget]], [[pell-equation]] and 
     "p-bmt19": {
       kind: "practice", slug: "2019-bmt-discrete-math-4",
       answer: "72", prompt: "Enter the number.",
-      hints: [String.raw`Multiply by $35ab$ and then by $2$ before factoring.`],
+      hints: [String.raw`With the fractions cleared, which product of two linear factors is the equation one step away from?`],
       solution: String.raw`$35(a+b)=2ab$, so $4ab-70a-70b=0$ and $(2a-35)(2b-35)=1225=5^2\cdot7^2$. Both factors are positive (as in {{ref:thm-recip}}), odd, and below $2\cdot100-35=165$. With $a>b$ the pair is $(2a-35,2b-35)=(49,25)$; the pairs $(245,5)$ and $(1225,1)$ are too large, and $(35,35)$ has $a=b$. So $a=42$, $b=30$, and $a+b=72$.`
     },
     "c-frob": {
@@ -362,7 +362,7 @@ Each is the smallest in its class, since it uses the fewest $9$s and $20$s with 
     "p-pumac13": {
       kind: "practice", slug: "2013-pumac-division-a-number-theory-6",
       answer: "84", prompt: "Enter the number.",
-      hints: [String.raw`Work modulo $13$; $17\equiv4$ and $23\equiv10$.`],
+      hints: [String.raw`Which modulus makes one of the three numbers disappear?`],
       solution: String.raw`Work modulo $13$, as in {{ref:thm-frob}}: for each remainder class find the smallest sum $17b+23c$ in it. The sums below $97$ are
 $$\begin{gathered}0,17,23,34,40,46,51,57,\\63,68,69,74,80,85,86,91,92,\end{gathered}$$
 with remainders $0,4,10,8,1,7,12,5,11,3,4,9,2,7,8,0,1$. Every class except $6$ appears, the last new one being class $2$ at $80$. Class $6$ first appears at $97=17\cdot3+23\cdot2$. So the largest number that cannot be expressed is $97-13=84$.`
@@ -467,7 +467,7 @@ The total is $10$, choice (B).`
     "p-pumac09": {
       kind: "practice", slug: "2009-pumac-division-a-number-theory-4",
       answer: "1", prompt: "Enter the number.",
-      hints: [String.raw`Put $d=x-y$. Then $x^3-y^3=d\left(d^2+3xy\right)$. Which sign can $d$ have, and how large can it be?`],
+      hints: [String.raw`How does $x^3-y^3$ factor? Which sign can $x-y$ have, and how large can it be?`],
       solution: String.raw`Let $d=x-y$. Then $x^3-y^3=d\left(x^2+xy+y^2\right)=d^3+3dxy$, so the equation is $(3d-1)xy=61-d^3$.
 
 If $d\le0$, then $x^3-y^3\le0$, so $xy\le-61$ and $x<0<y$. With $u=-x>0$: $u^3+y^3=uy-61$, but $u^3+y^3\ge uy(u+y)>uy-61$. No solutions. So $d\ge1$.
@@ -514,7 +514,7 @@ Now $3x^2+1$ is a positive divisor of $507$ that is $\equiv1\pmod3$: $1$, $13$ o
     "p-aime97": {
       kind: "practice", slug: "1997-aime-3",
       answer: "126", prompt: "Enter the number.",
-      hints: [String.raw`The condition is $1000a+b=9ab$. Solve for $b$, or factor after multiplying by $9$.`],
+      hints: [String.raw`Which equation in the two numbers does the condition give? Which number must then divide what?`],
       solution: String.raw`With $a$ the two-digit and $b$ the three-digit number, $1000a+b=9ab$. Then $b(9a-1)=1000a$, and multiplying by $9$: $(9a-1)(9b-1000)=1000$. Since $10\le a\le99$, $9a-1$ is a divisor of $1000$ between $89$ and $890$ that is $\equiv8\pmod9$: the divisors $100,125,200,250,500$ are $1,8,2,7,5$ modulo $9$, so $9a-1=125$, $a=14$. Then $9b-1000=8$, $b=112$, and $a+b=126$.`
     },
     "p-amc08": {
@@ -527,7 +527,7 @@ As in {{ref:fig:floor}}, the painted rectangle is $(a-2)\times(b-2)$ and is half
     "p-umd23": {
       kind: "practice", slug: "2023-umd-hsmc-part-i-18",
       answer: "B", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Add the equations, and subtract them. Both factor.`],
+      hints: [String.raw`What do the sum and the difference of the two equations look like?`],
       solution: String.raw`Adding: $ab+bc+a+c=36$, so $(a+c)(b+1)=36$. Subtracting: $ab-bc-a+c=-2$, so $(a-c)(b-1)=-2$. So $b-1$ divides $2$: $b\in\{-1,0,2,3\}$. Then $b+1$ must divide $36$, which rules out $b=-1$.
 - $b=0$: $a-c=2$ and $a+c=36$: $(a,c)=(19,17)$.
 - $b=2$: $a-c=-2$ and $a+c=12$: $(5,7)$.
@@ -626,7 +626,7 @@ The pairs are $(2,2)$ and $(1,4)$, with sums $4$ and $5$, and the answer is $9$.
     "r-amc24": {
       kind: "practice", slug: "2024-amc-10a-23",
       answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Subtract two equations and factor.`],
+      hints: [String.raw`What does the difference of two of the equations look like?`],
       solution: String.raw`Subtract the second equation from the first: $ab-bc+c-a=13$, that is, $(a-c)(b-1)=13$. So $b-1\in\{1,-1,13,-13\}$; in each case use the first equation with $c=a-(a-c)$:
 - $b=2$, $c=a-13$: $3a-13=100$, no integer $a$.
 - $b=0$, $c=a+13$: then $c=100$, $a=87$, but $ca+b=8700\ne60$.
@@ -638,7 +638,7 @@ So $ab+bc+ca=108+96+72=276$, choice (D).`
     "r-duke15": {
       kind: "practice", slug: "2015-duke-math-meet-individual-10",
       answer: "6", prompt: "Enter the number.",
-      hints: [String.raw`Write $2^a3^b=(c-3)(c+3)$.`],
+      hints: [String.raw`Which two numbers, $6$ apart, multiply to $2^a3^b$?`],
       solution: String.raw`$(c-3)(c+3)=2^a3^b$, with factors $6$ apart.
 - If $3\nmid c$, then $b=0$, and the factors are powers of $2$ that differ by $6$: $2$ and $8$, so $c=5$.
 - If $3\mid c$, write $c=3e$; then $(e-1)(e+1)=2^a3^{b-2}$, and $e\ge2$. If $e$ is even, $e\pm1$ are odd and coprime, so they are powers of $3$ that differ by $2$: $1$ and $3$, $e=2$, $c=6$. If $e$ is odd, $e-1=2u$ and $e+1=2(u+1)$, where $u$ and $u+1$ are coprime, so one is a power of $2$ and the other a power of $3$. Consecutive such pairs are $(1,2)$, $(2,3)$, $(3,4)$, $(8,9)$ (the text's equation $3^m=2^n+1$, and $2^n=3^m+1$, which modulo $8$ forces $2^n\le4$). So $u=1,2,3,8$, $e=3,5,7,17$, and $c=9,15,21,51$.
@@ -648,7 +648,7 @@ Each $c$ gives one triple: $c=5,6,9,15,21,51$, that is, $6$ triples.`
     "r-pumac20": {
       kind: "practice", slug: "2020-pumac-division-a-number-theory-2",
       answer: "6", prompt: "Enter the number.",
-      hints: [String.raw`Order the absolute values and bound the smallest.`],
+      hints: [String.raw`If the three numbers are ordered by absolute value, how large can the smallest be?`],
       solution: String.raw`Suppose $|a|\le|b|\le|c|$. If $|a|,|b|\ge2$, then $|2abc|\ge8|c|$, while $|a+b+c+4|\le3|c|+4$, so $8|c|\le3|c|+4$ and $|c|\le\frac45$, impossible. So $|a|=1$ (as $a\ne0$).
 - $a=1$: $2bc=b+c+5$, so $(2b-1)(2c-1)=11$: $\{2b-1,2c-1\}=\{1,11\}$ or $\{-1,-11\}$, giving $\{b,c\}=\{1,6\}$ or $\{0,-5\}$; the second has a zero. So $(1,1,6)$.
 - $a=-1$: $-2bc=b+c+3$, so $(2b+1)(2c+1)=-5$: $\{2b+1,2c+1\}=\{5,-1\}$ or $\{1,-5\}$, giving $\{b,c\}=\{2,-1\}$ or $\{0,-3\}$; the second has a zero. So $(-1,2,-1)$.
@@ -663,13 +663,13 @@ The solutions are the arrangements of $\{1,1,6\}$ (three) and of $\{-1,-1,2\}$ (
     "r-bmt20": {
       kind: "practice", slug: "2020-bmt-discrete-math-7",
       answer: "15", prompt: "Enter the number.",
-      hints: [String.raw`Substitute $x=a-1$, $y=b-1$, $z=c-1$ and expand.`],
+      hints: [String.raw`What do $a-1$, $b-1$ and $c-1$ have to do with the equation?`],
       solution: String.raw`The equation says $abc-(ab+bc+ca)-(a+b+c)+1=0$. Since $(a-1)(b-1)(c-1)=abc-(ab+bc+ca)+(a+b+c)-1$, the left side equals $(a-1)(b-1)(c-1)-2(a+b+c)+2$, so $(a-1)(b-1)(c-1)=2(a+b+c)-2$. With $x=a-1$ etc.: $xyz=2(x+y+z)+4$. Here $x,y,z\ge0$, and if one of them is $0$ the left side is $0$ while the right side is at least $4$. So $x,y,z\ge1$, and this is the equation of the PUMaC example in N2.8.4, which has $15$ ordered triples.`
     },
     "r-aime84": {
       kind: "practice", slug: "1984-aime-10",
       answer: "119", prompt: "Enter the number.",
-      hints: [String.raw`For a given score $s$, which $c$ are possible? Use $c+w\le30$.`],
+      hints: [String.raw`For a given score $s$, which numbers $c$ of correct answers are possible, with only $30$ questions?`],
       solution: String.raw`With $c$ correct, the score $s=30+4c-w$ ranges over $5c\le s\le4c+30$ (from $w=30-c$ down to $w=0$). The intervals $[5c,4c+30]$ and $[5(c+1),4(c+1)+30]$ overlap when $5c+5\le4c+30$, that is, for $c\le25$. So for $81\le s\le118$, the score lies in the interval for $c=\left\lfloor s/5\right\rfloor$ and also in the one for $c-1$ or $c+1$: two values of $c$ are possible, and John could not decide. The score $119$ lies in $[115,122]$ ($c=23$) but not in $[110,118]$ ($c=22$) or $[120,126]$ ($c=24$). So the answer is $119$.`
     },
     "r-ahsme89": {
@@ -680,7 +680,7 @@ The solutions are the arrangements of $\{1,1,6\}$ (three) and of $\{-1,-1,2\}$ (
     "ch-aime94": {
       kind: "practice", slug: "1994-aime-11",
       answer: "465", prompt: "Enter the number.",
-      hints: [String.raw`Start from $94\cdot4$ and count the possible extra heights $6b+15c$ with $b+c\le94$.`],
+      hints: [String.raw`How tall is the tower if every brick lies at its smallest height? Which extra heights can the other orientations add?`],
       solution: String.raw`With $b$ bricks contributing $10$ and $c$ contributing $19$, the height is $376+6b+15c=376+3(2b+5c)$ with $b+c\le94$. So count the values $v=2b+5c$ with $b,c\ge0$ and $b+c\le94$.
 
 For $8\le v\le458$, choose $b\in\{0,1,2,3,4\}$ with $2b\equiv v\pmod5$ and $c=\frac{v-2b}5$; then $b+c=\frac{v+3b}5\le\frac{458+12}5=94$. The values $0,2,4,5,6,7$ are reachable and $1,3$ are not ({{ref:thm-frob}} for $2$ and $5$). Near the top, put $c=94-k$ and $b\le k$: $v=470-5k+2b$. With $k$ even $v$ is even and at most $470-3k$; with $k$ odd $v$ is odd and at most $470-3k$. So $470$ and $460,462,464$ are reached but not $466,468$; $465,467$ and $455,\dots,461$ are reached but not $463,469$.
@@ -690,7 +690,7 @@ So the gaps are $1,3,463,466,468,469$, and the number of heights is $471-6=465$.
     "ch-aime19": {
       kind: "practice", slug: "2019-aime-ii-14",
       answer: "71", prompt: "Enter the number.",
-      hints: [String.raw`With $n$ and $n+1$ alone, which amounts can be paid? Then add $5$s.`],
+      hints: [String.raw`Which amounts can be paid with $n$ and $n+1$ alone? What do the $5$s add?`],
       solution: String.raw`With $k$ stamps of values $n$ and $n+1$, the amounts are exactly $kn,kn+1,\dots,kn+k$. With $5$s added, work modulo $5$ as in {{ref:thm-frob}}: the answer is the largest, over the classes, of the smallest payable amount in the class, minus $5$. So that smallest amount must be $96$ in class $1$ and at most $96$ in every other class.
 
 The block $4n,\dots,4n+4$ meets every class, so every class starts by $4n+4$. Hence $96$ lies in one of the blocks for $k\le4$, and the classes are checked case by case:
@@ -704,7 +704,7 @@ So $n=24$ or $n=47$, and the sum is $71$.`
     "ch-mmaths15": {
       kind: "practice", slug: "2015-mmaths-individual-12",
       answer: "0", prompt: "Enter the number.",
-      hints: [String.raw`If $28a^2+1=m^2$, then $\frac{m-1}2\cdot\frac{m+1}2=7a^2$, and the two factors are consecutive integers.`],
+      hints: [String.raw`If $28a^2+1=m^2$, what can be said about $\frac{m-1}2$ and $\frac{m+1}2$?`],
       solution: String.raw`$2+2\sqrt{28a^2+1}$ is an integer exactly when $28a^2+1=m^2$ is a square, a Pell equation with $D=28$ and smallest solution $(127,24)$. Then $m$ is odd and
 $$\frac{m-1}2\cdot\frac{m+1}2=7a^2.$$
 The two factors are consecutive, so coprime, and their product is $7$ times a square. So one is $7u^2$ and the other $v^2$. If $\frac{m+1}2=7u^2$ and $\frac{m-1}2=v^2$, then $v^2+1=7u^2$, so $v^2\equiv-1\pmod7$, impossible (N2.6.3). Hence $\frac{m+1}2=v^2$ and $2+2m=4v^2$ is always a perfect square. The number of $a$ for which it is not a square is $0$.`
@@ -712,7 +712,7 @@ The two factors are consecutive, so coprime, and their product is $7$ times a sq
     "ch-pumac08": {
       kind: "practice", slug: "2008-pumac-division-a-number-theory-9",
       answer: "8", prompt: "Enter the number.",
-      hints: [String.raw`Use $x^2+2\ge2\sqrt2\,x$ and the like.`],
+      hints: [String.raw`Each factor is at least a constant times its variable. Which constant, and when is there equality?`],
       solution: String.raw`Divide by $xyz$: $\left(x+\frac2x\right)\left(y+\frac3y\right)\left(z+\frac4z\right)=60$. By AM–GM the three factors are at least $2\sqrt2$, $2\sqrt3$ and $4$, which bounds each one from above:
 $$\begin{gathered}x+\tfrac2x\le\tfrac{60}{8\sqrt3}<4.4,\\y+\tfrac3y\le\tfrac{60}{8\sqrt2}<5.4,\\z+\tfrac4z\le\tfrac{60}{4\sqrt6}<6.2.\end{gathered}$$
 So $x\le3$, $y\le4$, $z\le5$. The possible values are $x+\frac2x\in\left\{3,\frac{11}3\right\}$, $y+\frac3y\in\left\{4,\frac72,\frac{19}4\right\}$ and $z+\frac4z\in\left\{5,4,\frac{13}3,\frac{29}5\right\}$. The factor $\frac{11}3$ would leave an $11$ in a denominator, so $x+\frac2x=3$ and the other two multiply to $20$; the only way is $4\cdot5$. So $x\in\{1,2\}$, $y\in\{1,3\}$, $z\in\{1,4\}$: $8$ solutions.`
@@ -720,7 +720,7 @@ So $x\le3$, $y\le4$, $z\le5$. The possible values are $x+\frac2x\in\left\{3,\fra
     "ch-aime11": {
       kind: "practice", slug: "2011-aime-i-7",
       answer: "16", prompt: "Enter the number.",
-      hints: [String.raw`Reduce modulo $m-1$.`],
+      hints: [String.raw`Which modulus turns every power of $m$ into $1$?`],
       solution: String.raw`Modulo $m-1$, every power of $m$ is $1$, so the equation gives $1\equiv2011\pmod{m-1}$, that is, $m-1\mid2010$. (And $m=1$ fails, since $1\ne2011$.)
 
 Conversely, suppose $2010=(m-1)q$. Start from $m^q$ and split one term $m^j$ with $j\ge1$ into $m$ copies of $m^{j-1}$, $q$ times in a row (always splitting a term just created). Each split adds $m-1$ terms, so the result is a sum of $1+q(m-1)=2011$ powers of $m$ equal to $m^q$. So every $m$ with $m-1\mid2010$ works. Since $2010=2\cdot3\cdot5\cdot67$ has $16$ divisors, there are $16$ values of $m$.`
@@ -728,7 +728,7 @@ Conversely, suppose $2010=(m-1)q$. Start from $m^q$ and split one term $m^j$ wit
     "ch-smt11": {
       kind: "practice", slug: "2011-smt-general-22",
       answer: "72381", prompt: "Enter the number.",
-      hints: [String.raw`For which $y$ is $x=\frac{n-3y}2$ a nonnegative integer? Write $n=6k+r$ with $0\le r\le5$.`],
+      hints: [String.raw`For which $y$ is $x=\frac{n-3y}2$ a nonnegative integer? How does the count depend on $n$ modulo $6$?`],
       solution: String.raw`For a given $n$, a solution is a choice of $y$ with $3y\le n$ and $n-3y$ even, that is, $y\equiv n\pmod2$. So $y$ runs through $y_0,y_0+2,y_0+4,\dots$ up to $\frac n3$, where $y_0\in\{0,1\}$ has the parity of $n$. Write $n=6k+r$ with $0\le r\le5$.
 - $r=0,2,4$: $y_0=0$ and $y=0,2,\dots,2k$ (since $3(2k+2)=6k+6>n$): $k+1$ solutions.
 - $r=3,5$: $y_0=1$ and $y=1,3,\dots,2k+1$ (since $3(2k+1)\le6k+3\le n$): $k+1$ solutions.

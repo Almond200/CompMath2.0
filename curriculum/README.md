@@ -57,4 +57,4 @@ The book IDs are `algebra-1`…`algebra-3`, `geometry-1`…`geometry-3`, `number
 
 ## Ownership
 
-Claude keeps this directory's planning files, the same way it keeps the shared Markdown (CLAUDE.md, item 5). Claude is the sole author and implementer of the new books (D2, owner 2026-11-27), in `js/data/curriculum/`. Codex kept the problem database, tags and ratings until it stopped on 2026-12-06; since then Claude fixes a database item (a key, tag or figure) when a chapter's problem selection finds it, by the established revision procedure (CLAUDE.md, item 5).
+Claude keeps this directory's planning files, the same way it keeps the shared Markdown (CLAUDE.md, item 5). Claude is the sole author and implementer of the new books (D2, owner 2026-11-27), in `js/data/curriculum/`. Claude is the only worker (owner, 2026-12-13): every issue Claude finds, in a chapter or in the problem database, Claude fixes and marks (a changed answer key gets a grading note, AUTHORING-STANDARD §11), by the established revision procedure (CLAUDE.md, item 5).
