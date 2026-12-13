@@ -232,7 +232,7 @@ Squares take only a few values modulo small numbers ({{ref:thm-tables}}), and ex
 
 ### Where this goes next
 
-N2.7 decides exactly which numbers are sums of two squares, and goes on to Pell's equation. Quadratic reciprocity, which predicts residues modulo different primes from each other, is not needed in this volume.
+N2.7 decides exactly which numbers are sums of two squares and counts the ways; Pell's equation comes in N2.8 and N2.9. Quadratic reciprocity, which predicts residues modulo different primes from each other, is not needed in this volume.
 
 ### Reference cards
 
