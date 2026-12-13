@@ -187,7 +187,9 @@ body {
   padding: 0;
   cursor: pointer;
 }
-.nav-toggle:hover { color: var(--btn-hi); border-color: var(--btn-hi); }
+/* The top bar's controls, like the add-to-list and Copy buttons, work the same in every area, so they
+   hover in the app's blue, not the area's color (owner, 2026-12-13). */
+.nav-toggle:hover { color: var(--accent); border-color: var(--accent); }
 
 .topbar-tools {
   flex: 0 0 auto;
@@ -229,7 +231,7 @@ body {
   white-space: nowrap;
   transition: color 0.15s, border-color 0.15s;
 }
-.tool-btn:hover { color: var(--btn-hi); border-color: var(--btn-hi); }
+.tool-btn:hover { color: var(--accent); border-color: var(--accent); }
 
 .brand-sigma {
   font-size: 34px;
@@ -850,7 +852,7 @@ html[data-text="large"] .card-crumb { font-size: 13px; }
 }
 
 .card:hover .copy-btn { opacity: 1; }
-.copy-btn:hover { color: var(--btn-hi); border-color: var(--btn-hi); }
+.copy-btn:hover { color: var(--accent); border-color: var(--accent); }
 .copy-btn.copied { color: var(--level-mc); border-color: var(--level-mc); opacity: 1; }
 
 /* Full width by design, but tight vertically: the figure should fill the band rather than
@@ -1398,7 +1400,7 @@ html[data-text="larger"] .prob-statement { font-size: 21px; }
   transition: color 0.12s, border-color 0.12s, opacity 0.12s;
 }
 .card:hover .addlist-btn { opacity: 1; }
-.addlist-btn:hover { color: var(--btn-hi); border-color: var(--btn-hi); opacity: 1; }
+.addlist-btn:hover { color: var(--accent); border-color: var(--accent); opacity: 1; }
 
 /* ---------- Topic chips ---------- */
 /* The same pill as a keyword tag, outlined in a light tint of the accent, so a topic reads as
@@ -2368,7 +2370,8 @@ html[data-captions="hide"] .card-glance .diagram-cap { display: none; }
 /* ---------- Buttons: shared sizes and colors (owner, 2026-12-13) ----------
    Five styles share these values: Primary (filled), Secondary (outlined), Show more, Chip and
    Text button. Text is colored at rest only on Primary and Text buttons; every outlined button
-   and chip turns the area's color (--btn-hi) on hover. --btn-on is the text on a filled button:
+   and chip turns the area's color (--btn-hi) on hover, except controls that work the same in every
+   area (the top bar's buttons, add-to-list, Copy), which use the app's blue (--accent). --btn-on is the text on a filled button:
    dark in the dark theme, where light text on the blue or purple fill read at about 2:1. */
 :root {
   --btn-radius: 9px; --btn-pill: 999px;
@@ -3052,7 +3055,8 @@ html[data-cols="spacious"] .content .cards.search-results { grid-template-column
   font: inherit; font-size: 13px; font-weight: 700; padding: 7px 12px; border-radius: 9px; cursor: pointer;
   background: var(--bg-panel); color: var(--text); border: 1px solid var(--border);
 }
-.rand-btns button:where(:not(:disabled):not([aria-disabled="true"])):hover { border-color: var(--space); color: var(--space); }
+/* Hovering a choice changes only its border, never its text (owner, 2026-12-13). */
+.rand-btns button:where(:not(:disabled):not([aria-disabled="true"])):hover { border-color: var(--space); }
 .rand-btns button[aria-checked="true"], .concept-modes button[aria-selected="true"] { background: var(--space); border-color: var(--space); color: #fff; }
 .rand-diff { display: flex; align-items: center; gap: 12px; margin-top: 14px; font-size: 13px; font-weight: 650; color: var(--text-dim); }
 #topic-practice-form .hp-btn, #card-practice-form .hp-btn { white-space: nowrap; }
@@ -3807,15 +3811,25 @@ body.is-landing .content { padding: 0 0 50px; }
 html .content:has(> .bk-view), html[data-density] .content:has(> .bk-view) { padding-top: 0; }
 .bk-view, .bk-contents { --bk-ink: var(--bk-b); --bk-soft: color-mix(in srgb, var(--bk-a) 16%, transparent); }
 .bk-view {
-  display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 18px; max-width: 1240px; margin: 0 auto; }
+  --bk-rail-w: 40px; --bk-text-w: 1080px;
+  display: grid; grid-template-columns: minmax(var(--bk-rail-w), 1fr) minmax(0, var(--bk-text-w)) minmax(0, 1fr); column-gap: 18px; }
+/* The page's text is centered on the page by itself, and the chapter rail sits to its left,
+   outside the centering (owner, 2026-12-13): the side columns share the spare width equally,
+   and only when the screen is tight does the left one keep the rail's room. */
+.bk-view > .bk-rail { grid-column: 1; justify-self: end; width: var(--bk-rail-w); box-sizing: border-box; }
+.bk-view > .bk-body { grid-column: 2; }
+[data-book-rail="hide"] .bk-view { grid-template-columns: minmax(0, 1fr) minmax(0, var(--bk-text-w)) minmax(0, 1fr); }
+[data-book-rail="hide"] .bk-view > .bk-rail { display: none; }
 :root[data-theme="dark"] :is(.bk-view, .bk-contents) { --bk-ink: var(--bk-a); --bk-soft: color-mix(in srgb, var(--bk-a) 22%, transparent); }
 /* The rail starts at the top like the header, and stays beside the page as it scrolls (the owner
    asked for the sidebar not to scroll away); it is a side rail, not a header. */
-.bk-rail { position: sticky; top: var(--topbar-h); align-self: start; z-index: 30; display: flex; flex-direction: column; gap: 3px;
-  padding: 5px; border: 1px solid var(--border); border-top: none; border-radius: 0 0 12px 12px; background: var(--bg-panel); }
-.bk-tab { position: relative; display: flex; align-items: center; justify-content: center; height: 36px; border-radius: 8px;
-  font-size: 14px; font-weight: 750; color: var(--text-dim); text-decoration: none; transition: background 0.12s, color 0.12s; }
-.bk-tab:first-child { font-size: 12.5px; letter-spacing: 0.04em; margin-bottom: 3px; }
+/* A compact rail (owner, 2026-12-13): with seventeen or more chapters the old 36px tabs ran far
+   down the page, so the tabs are short and close together. */
+.bk-rail { position: sticky; top: var(--topbar-h); align-self: start; z-index: 30; display: flex; flex-direction: column; gap: 1px;
+  padding: 3px; border: 1px solid var(--border); border-top: none; border-radius: 0 0 10px 10px; background: var(--bg-panel); }
+.bk-tab { position: relative; display: flex; align-items: center; justify-content: center; height: 24px; border-radius: 6px;
+  font-size: 12.5px; font-weight: 750; color: var(--text-dim); text-decoration: none; transition: background 0.12s, color 0.12s; }
+.bk-tab:first-child { font-size: 11px; letter-spacing: 0.04em; margin-bottom: 2px; }
 .bk-tab:hover { background: var(--bg-card); color: var(--text); }
 .bk-tab.is-current, .bk-tab.is-current:hover { background: var(--bk-soft); color: var(--bk-ink); }
 .bk-tip { display: none; position: absolute; left: calc(100% + 12px); top: 50%; transform: translateY(-50%); white-space: nowrap; padding: 6px 11px;
@@ -3905,9 +3919,9 @@ a.bk-bar-t:hover { color: var(--bk-ink); }
 .bk-foot-t { position: relative; display: block; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 @media (max-width: 899px) {
   .content:has(> .bk-view) { padding-top: 0; padding-left: 10px; padding-right: 10px; }
-  .bk-view { grid-template-columns: 38px minmax(0, 1fr); gap: 10px; }
-  .bk-rail { padding: 3px; }
-  .bk-tab { height: 32px; font-size: 13px; }
+  .bk-view { --bk-rail-w: 34px; column-gap: 10px; }
+  .bk-rail { padding: 2px; }
+  .bk-tab { height: 22px; font-size: 12px; }
   .bk-tip { display: none; width: max-content; max-width: calc(100vw - 72px); white-space: normal; }
   .bk-tab:hover .bk-tip { display: none; }
   .bk-scrub.is-scrub .bk-tip { display: block; }
@@ -4003,7 +4017,8 @@ a.bk-bar-t:hover { color: var(--bk-ink); }
    bar. Less empty space at the end, and the bottom links centred. Wider screens keep the rail. */
 .bk-mnav { display: none; }
 @media (max-width: 760px) {
-  .bk-view { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .bk-view, [data-book-rail="hide"] .bk-view { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .bk-view > .bk-body { grid-column: 1; }
   .bk-view .bk-rail, .bk-view .bk-bars { display: none; }
   .bk-mnav { display: contents; }
   .bk-mnav-k { padding: 12px 2px 6px; font-size: 12px; color: var(--text-faint); }
@@ -4988,9 +5003,6 @@ a.pq-bar:hover .pq-n { color: var(--text); font-weight: 700; }
   .arena-subject-table td, .arena-subject-table th { padding: 8px 2px; }
 }
 
-/* Keep chapter navigation in the book header when study sidebars are hidden. */
-[data-study-sidebars="hide"] body[data-space="learn"] .bk-view { grid-template-columns: minmax(0, 1fr); gap: 0; }
-[data-study-sidebars="hide"] body[data-space="learn"] .bk-rail { display: none; }
 .arena :is([data-arena-history-toggle], [data-study-all])[hidden] { display: none; }
 
 /* Selections in study forms use a quiet tint; the submit action keeps the solid fill. */
@@ -5001,7 +5013,8 @@ body[data-space="practice"] .ct-years a[aria-current="page"] {
 }
 
 /* Center reading and problem-solving surfaces within their available column. */
-body:is([data-space="learn"], [data-space="practice"], [data-space="arena"]) .layout.no-sidebar > .content:not(:has(.browse-topics)) {
+/* A book page sets its own width, so its text can be centered with the rail beside it. */
+body:is([data-space="learn"], [data-space="practice"], [data-space="arena"]) .layout.no-sidebar > .content:not(:has(.browse-topics)):not(:has(> .bk-view)) {
   box-sizing: border-box;
   width: min(100%, 1124px);
   margin-inline: auto;
