@@ -665,7 +665,7 @@ __The pattern.__ Dividing $2\sqrt{r_1r}+2\sqrt{r_2r}=2\sqrt{r_1r_2}$ by $2\sqrt{
     "p-ahsme76": {
       kind: "practice", slug: "1976-ahsme-26",
       hints: [
-        String.raw`Which tangent lengths from $P$ and from $Q$ are equal (G1.7.6)? How do the pieces of the two external tangents compare with $PQ$?`
+        String.raw`Which tangent lengths from $P$ and from $Q$ are equal? How do the pieces of the two external tangents compare with $PQ$?`
       ],
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`Let the external tangents touch circle $O$ at $A$, $A'$ and circle $O'$ at $B$, $B'$, with $P$ on $AB$ and $Q$ on $A'B'$, and let the internal tangent touch the circles at $X$ and $Y$. Equal tangents from $P$ give $PA=PX$ and $PB=PY$; from $Q$, $QA'=QX$ and $QB'=QY$. Then
@@ -736,7 +736,7 @@ because $X$ and $Y$ lie on segment $PQ$ with $PX+QX=PQ=PY+QY$. The two external 
     "ch-hmmt21": {
       kind: "practice", slug: "2021-hmmt-february-geometry-1",
       hints: [
-        String.raw`Where is the center? The open unit disk is inside the circle exactly when the circle of radius $1$ about the origin does not cross it: what must be true of the distance between the centers (Section G2.6.7)?`
+        String.raw`Where is the center? When does a circle contain the whole open unit disk, in terms of the distance between the centers?`
       ],
       answer: "61", prompt: "Enter the radius.",
       solution: String.raw`The center is on the perpendicular bisector of the two points, the $x$-axis: $(h,0)$, with $R=\sqrt{h^2+121}$. The open unit disk is inside exactly when the circle of radius $1$ about the origin fits inside, $|h|+1\le R$ (Section G2.6.7). Squaring, $h^2+2|h|+1\le h^2+121$, so $|h|\le60$. The largest radius is $\sqrt{3600+121}=61$.`

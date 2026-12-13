@@ -395,7 +395,7 @@ Choice (D).`
     },
     "p-arml09": {
       kind: "practice", slug: "2009-arml-local-individual-10",
-      hints: [String.raw`Write $\sin4\theta$ in terms of $\sin2\theta$ and $\cos2\theta$, and the arithmetic-sequence condition as one equation.`],
+      hints: [String.raw`What single equation does the arithmetic-sequence condition give, and how is $\sin4\theta$ related to the angle $2\theta$?`],
       answer: "-1/8", prompt: "Enter the exact value.",
       solution: String.raw`The condition is $\sin\theta+\sin4\theta=2\sin2\theta$. Since $\sin4\theta=2\sin2\theta\cos2\theta$, this says
 $$\begin{aligned}\sin\theta&=2\sin2\theta\,(1-\cos2\theta)\\&=2\cdot2\sin\theta\cos\theta\cdot2\sin^2\theta.\end{aligned}$$
@@ -447,7 +447,7 @@ So $a+b+c=2+3+4=9$.`
     },
     "p-lehigh09": {
       kind: "practice", slug: "2009-lehigh-math-contest-35",
-      hints: [String.raw`Write $1\pm\sin\theta$ as squares in the half angle, and compare $\sin\frac\theta2$ with $\cos\frac\theta2$.`],
+      hints: [String.raw`Can $1\pm\sin\theta$ be written as squares of expressions in the half angle? Which is larger, $\sin\frac\theta2$ or $\cos\frac\theta2$?`],
       answer: "0,-4/3", prompt: "Enter all values, separated by commas.",
       solution: String.raw`Let $s=\sin\frac\theta2$ and $c=\cos\frac\theta2$; for $0\le\theta\le\pi$ both are $\ge0$. Since $1\pm\sin\theta=s^2+c^2\pm2sc=(s\pm c)^2$,
 $$\sqrt{1+\sin\theta}-\sqrt{1-\sin\theta}=(s+c)-|s-c|.$$
@@ -604,7 +604,7 @@ and $a+b+c=1+73+36=110$.`
     },
     "p-chmmc10": {
       kind: "practice", slug: "2010-chmmc-fall-individual-13",
-      hints: [String.raw`Which of the three can be the middle term? Compare $\sin\theta$ with the other two when $\theta<45^\circ$.`],
+      hints: [String.raw`Which of the three can be the middle term? When $\theta<45^\circ$, how does $\sin\theta$ compare with the other two?`],
       answer: "sqrt(14)/4", prompt: "Enter the exact value.",
       solution: String.raw`The middle term is the average of the other two. For an acute $\theta\ne0$:
 
@@ -697,7 +697,7 @@ So $\lfloor100x\rfloor=241$.`
     },
     "p-umd25": {
       kind: "practice", slug: "2025-umd-hsmc-part-i-25",
-      hints: [String.raw`Turn each product into a difference of cosines. When is $\cos\left(n(n+1)\right)^\circ=0$?`],
+      hints: [String.raw`Can each product $\sin k^\circ\sin\left(k^2\right)^\circ$ be written so that the sum collapses? When is $\cos\left(n(n+1)\right)^\circ=0$?`],
       answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`By {{ref:thm-ps}}, $\sin k^\circ\sin\left(k^2\right)^\circ=\frac12\left[\cos\left(k^2-k\right)^\circ-\cos\left(k^2+k\right)^\circ\right]$, and $k^2+k=(k+1)^2-(k+1)$, so the sum telescopes:
 $$f(n)=\frac{1-\cos\left(n(n+1)\right)^\circ}2.$$
@@ -736,7 +736,7 @@ The sum is $\frac32-\frac{19}{29}=\frac{49}{58}$, and $p+q=107$.`
     },
     "r-aime85": {
       kind: "practice", slug: "1985-aime-9",
-      hints: [String.raw`A chord of length $\ell$ with central angle $\theta$ in a circle of radius $r$ has $\ell=2r\sin\frac\theta2$. Apply the sine addition formula to the half angles.`],
+      hints: [String.raw`How is a chord's length related to the radius and half its central angle? Which identity connects the half angles of $\alpha$, $\beta$ and $\alpha+\beta$?`],
       answer: "49", prompt: "Enter the sum.",
       solution: String.raw`Let $p=\frac\alpha2$ and $q=\frac\beta2$; they are acute with $p+q<\frac\pi2$. With $r$ the radius, $\sin p=\frac1r$, $\sin q=\frac3{2r}$ and $\sin(p+q)=\frac2r$. The sine addition formula, multiplied by $2r$, gives $4=2\cos q+3\cos p$. Square $2\cos q=4-3\cos p$:
 $$4-\frac9{r^2}=16-24\cos p+9\left(1-\frac1{r^2}\right),$$
@@ -756,7 +756,7 @@ So $\tan^4\theta+\cot^4\theta=194$, hence $\left(\tan^2\theta+\cot^2\theta\right
     },
     "r-amc13": {
       kind: "practice", slug: "2013-amc-12b-20",
-      hints: [String.raw`All four points lie on $y=t^2$, and the chord between the points with first coordinates $u$ and $v$ has slope $u+v$.`],
+      hints: [String.raw`On which curve do all four points lie? What is the slope of the chord between two of its points?`],
       answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`The four points lie on the parabola $y=t^2$, and a chord between $t=u$ and $t=v$ has slope $u+v$. A trapezoid has two parallel sides, so the four first coordinates split into two pairs with equal sums. Write $s=\sin x$, $c=\cos x$, $u=s+c$; for $135^\circ<x<180^\circ$, $u=\sqrt2\sin\left(x+45^\circ\right)\in(-1,0)$, and $sc=\frac{u^2-1}2$.
 
@@ -775,7 +775,7 @@ So $AD=\frac1c-1=\sqrt[3]2-1$.`
     },
     "r-arml19": {
       kind: "practice", slug: "2019-arml-individual-10",
-      hints: [String.raw`Factor out $\sin12^\circ\sin24^\circ\sin42^\circ$, and write $1+\sin6^\circ$ as a square.`],
+      hints: [String.raw`Which factor do the two products share? What is left beside it, and can that be written as a square?`],
       answer: "1/16", prompt: "Enter the value.",
       solution: String.raw`The expression is $\sin12^\circ\sin24^\circ\sin42^\circ\left(1+\sin6^\circ\right)$, and $1+\sin6^\circ=1+\cos84^\circ=2\cos^242^\circ$. Since $2\sin42^\circ\cos42^\circ=\sin84^\circ=\cos6^\circ$, it equals
 $$\begin{aligned}&\sin12^\circ\sin24^\circ\cos42^\circ\cos6^\circ\\&\quad=\left(\cos6^\circ\cos66^\circ\right)\left(\cos42^\circ\cos78^\circ\right).\end{aligned}$$
@@ -811,7 +811,7 @@ by {{ref:thm-ps}}. $\square$`
     },
     "ch-aime00": {
       kind: "practice", slug: "2000-aime-ii-15",
-      hints: [String.raw`Write each term as $\frac{\cot k^\circ-\cot(k+1)^\circ}{\sin1^\circ}$.`, String.raw`The terms skip every other difference. Use $\cot\left(180^\circ-x\right)=-\cot x$ to pair what is left.`],
+      hints: [String.raw`Can $\frac{\sin1^\circ}{\sin k^\circ\sin(k+1)^\circ}$ be written as a difference of two values of one function?`, String.raw`Only every other such difference appears. Which of the remaining terms cancel in pairs?`],
       answer: "1", prompt: "Enter $n$.",
       solution: String.raw`By the third cotangent identity of A2.17.7, $\frac1{\sin k^\circ\sin(k+1)^\circ}=\frac{\cot k^\circ-\cot(k+1)^\circ}{\sin1^\circ}$. So $\sin1^\circ$ times the sum is
 $$\begin{aligned}&\sum_{j=45}^{134}(-1)^{j-45}\cot j^\circ\\&\quad=\cot45^\circ-\cot46^\circ+\cot47^\circ\\&\qquad-\dots+\cot133^\circ-\cot134^\circ.\end{aligned}$$
@@ -819,7 +819,7 @@ For $46\le j\le134$ the partner $180-j$ is also in the range, with $(j-45)+(135-
     },
     "ch-aime15": {
       kind: "practice", slug: "2015-aime-ii-13",
-      hints: [String.raw`Find $a_n$ in closed form with A2.17.7, then turn the product into a difference of cosines.`, String.raw`$a_n<0$ exactly when $\cos\left(n+\frac12\right)>\cos\frac12$. Where is $n+\frac12$ then?`],
+      hints: [String.raw`What closed form does a sum of sines of angles in arithmetic progression have?`, String.raw`Written as a difference of cosines, when is $a_n$ negative? Where must $n+\frac12$ lie?`],
       answer: "628", prompt: "Enter the index.",
       solution: String.raw`By {{ref:thm-ap}} with $a=d=1$, $a_n=\dfrac{\sin\frac n2\sin\frac{n+1}2}{\sin\frac12}$, and by {{ref:thm-ps}}
 $$a_n=\frac{\cos\frac12-\cos\left(n+\frac12\right)}{2\sin\frac12}.$$
@@ -827,7 +827,7 @@ So $a_n<0$ exactly when $\cos\left(n+\frac12\right)>\cos\frac12$, that is, when 
     },
     "ch-mmaths20": {
       kind: "practice", slug: "2020-mmaths-individual-12",
-      hints: [String.raw`$\frac14-\sin^2x=\sin^230^\circ-\sin^2x$. Factor it with A2.17.5.`, String.raw`Compare with $4\cos x\cos\left(60^\circ-x\right)\cos\left(60^\circ+x\right)=\cos3x$.`],
+      hints: [String.raw`Which squared sine is $\frac14$? What does a difference of two squared sines become as a product?`, String.raw`Where in this chapter have $\cos\left(60^\circ-x\right)$ and $\cos\left(60^\circ+x\right)$ appeared together?`],
       answer: "216", prompt: "Enter $a+b+n$.",
       solution: String.raw`$p\left(\frac14\right)=\prod\left(\frac14-\sin^2x\right)$ over $x=1^\circ,3^\circ,9^\circ$. By {{ref:thm-ps}},
 $$\begin{aligned}\frac14-\sin^2x&=\sin\left(30^\circ+x\right)\sin\left(30^\circ-x\right)\\&=\cos\left(60^\circ-x\right)\cos\left(60^\circ+x\right),\end{aligned}$$
@@ -837,7 +837,7 @@ So $a=63$, $b=89$, $n=64$ and $a+b+n=216$.`
     },
     "ch-bmt24": {
       kind: "practice", slug: "2024-bmt-algebra-9",
-      hints: [String.raw`$a_0=\cot30^\circ$ and $b_0=\tan60^\circ$. What do the two steps do to an angle?`, String.raw`$\cot y\tan2y=\frac2{1-\tan^2y}$. How does it change as $y$ decreases?`],
+      hints: [String.raw`Of which angle is $\sqrt3$ the cotangent, and of which the tangent? What do the two steps do to such an angle?`, String.raw`What is $a_nb_n$ in terms of a single angle, and how does it change as $n$ grows?`],
       answer: "2sqrt(3)/3-1", prompt: "Enter the exact value.",
       solution: String.raw`If $a=\cot x$ with $0<x<90^\circ$, then $a+\sqrt{1+a^2}=\cot x+\csc x=\frac{1+\cos x}{\sin x}=\cot\frac x2$; if $b=\tan x$, then $\frac b{1+\sqrt{1+b^2}}=\frac{\sin x}{1+\cos x}=\tan\frac x2$ (A2.17.2). So $a_n=\cot\frac{30^\circ}{2^n}$, $b_n=\tan\frac{60^\circ}{2^n}$, and with $y=\frac{30^\circ}{2^n}$,
 $$a_nb_n=\frac{\tan2y}{\tan y}=\frac2{1-\tan^2y}.$$
@@ -845,7 +845,7 @@ For $n\ge1$, $y\le15^\circ$, and as $n$ grows $y$ decreases to $0$, so $a_nb_n$ 
     },
     "ch-aime15i": {
       kind: "practice", slug: "2015-aime-i-11",
-      hints: [String.raw`With $\theta=\frac B2$, the foot $M$ of the altitude from $A$ gives $\cos\theta=\frac{BM}{BI}$.`, String.raw`Express $AB$ through $\cos B=2\cos^2\theta-1$ and look for integers.`],
+      hints: [String.raw`Where is $I$ relative to the altitude from $A$? Which right triangle contains $\frac B2$ and the segment $BI$?`, String.raw`How are $\cos B$ and $\cos\frac B2$ related, and what does that say about $AB$ in terms of $BC$?`],
       answer: "108", prompt: "Enter the perimeter.",
       solution: String.raw`Let $BC=a$, $AB=AC=b$, $\theta=\frac B2$, and $M$ the midpoint of $BC$; $I$ lies on $AM$. In the right triangle $BMI$, $\cos\theta=\frac{a/2}8=\frac a{16}$. In the right triangle $BMA$, $\cos B=\frac a{2b}$, and $\cos B=2\cos^2\theta-1=\frac{a^2}{128}-1$, so
 $$b=\frac{64a}{a^2-128}.$$
@@ -853,7 +853,7 @@ The angle $B$ is acute, so $\cos B>0$, $a^2>128$ and $a\ge12$; and $\cos\theta<1
     },
     "chp-dbl": {
       kind: "practice", proof: true,
-      hints: [String.raw`Multiply $2\cos y-1$ by $2\cos y+1$.`],
+      hints: [String.raw`What is $(2\cos y-1)(2\cos y+1)$?`],
       problem: String.raw`Prove that if $2\cos x+1\ne0$, then for every $n\ge1$
 $$\prod_{k=0}^{n-1}\left(2\cos2^kx-1\right)=\frac{2\cos2^nx+1}{2\cos x+1}.$$`,
       solution: String.raw`For every $y$, by {{ref:thm-dbl}},

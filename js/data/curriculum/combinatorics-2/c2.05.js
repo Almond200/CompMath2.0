@@ -673,7 +673,7 @@ __Count.__ Split $6$ into $4$ positive parts and $9$ into $4$ positive parts: $\
     },
     "p-amc15": {
       kind: "practice", slug: "2015-amc-12a-22",
-      hints: [String.raw`Describe a good string by its first letter and its run lengths, then look at the counts modulo $12$ for small lengths.`],
+      hints: [String.raw`Besides its first letter, what determines a good string? Do the counts modulo $12$ repeat?`],
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`__Runs.__ By {{ref:lem-runs}}, a good string is a first letter and a list of run lengths, each $1$, $2$ or $3$, adding up to $n$. So $S(n)=2c_n$, where $c_n$ counts ordered sums of $1$s, $2$s and $3$s equal to $n$. Splitting on the last part, $c_n=c_{n-1}+c_{n-2}+c_{n-3}$, with $c_0=1$, $c_1=1$, $c_2=2$.
 
@@ -816,7 +816,7 @@ __The table as a check.__ Filling the table of {{ref:thm-grid}} from $(-4,-4)$ w
     },
     "ch-aime07": {
       kind: "practice", slug: "2007-aime-i-6",
-      hints: [String.raw`List the points the frog can land on, and count the move sequences ending at each, from left to right.`],
+      hints: [String.raw`Which points can the frog land on, and from which earlier points can it reach each one?`],
       answer: "169", prompt: "Enter the integer answer.",
       solution: String.raw`The frog only lands on multiples of $3$ or of $13$ from $0$ to $39$, and every move goes right, so {{ref:thm-grid}} applies on a line: the count at a point is the sum of the counts at the points one move before it. A point $q$ leads to the next multiple of $3$ after $q$ and to the next multiple of $13$ after $q$.
 

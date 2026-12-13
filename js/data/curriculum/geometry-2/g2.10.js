@@ -485,7 +485,7 @@ The boundary $x^{2/3}+y^{2/3}=1$ (an __astroid__) touches every segment once and
       kind: "practice", slug: "2013-amc-10a-20",
       hints: [
         String.raw`Look from the center, direction by direction: how far out does the region reach in each direction?`,
-        String.raw`Where a corner passes, the region reaches the corner's distance. Elsewhere it reaches only the starting or the final square.`
+        String.raw`In which directions does a corner pass by, and how far out does the region reach in the other directions?`
       ],
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`Look from the center $O$, direction by direction, at how far the region reaches. The corners are at distance $\frac{\sqrt2}2$, and each turns through $45^\circ$. In a direction between a corner's starting and final positions, that corner passes through, and the region reaches distance $\frac{\sqrt2}2$: four $45^\circ$ sectors of radius $\frac{\sqrt2}2$, total area $4\cdot\frac12\cdot\frac12\cdot\frac\pi4=\frac\pi4$.
@@ -547,7 +547,7 @@ In each of the other four $45^\circ$ windows, between a corner's final position 
     "r-bmt22": {
       kind: "practice", slug: "2022-bmt-geometry-4",
       hints: [
-        String.raw`By symmetry the bears always form an equilateral triangle about the center. Follow one side: what does it sweep beyond the starting side?`
+        String.raw`By symmetry the bears always form an equilateral triangle about the center. What does one side of it sweep beyond the starting side?`
       ],
       answer: "15sqrt(3)/4", prompt: "Enter the area.",
       solution: String.raw`Put the hexagon's center at the origin with the labels running clockwise: $G=(0,2)$, $O=(\sqrt3,1)$, $B=(\sqrt3,-1)$, $E=(0,-2)$. By symmetry the bears always form an equilateral triangle centered at the origin; it starts as $GBA$, area $3\sqrt3$.
@@ -598,7 +598,7 @@ __The equation.__ $8s+4\pi=2(8s-20+\pi)$ gives $s=5+\frac\pi4$, so $a+b+c=5+1+4=
       kind: "practice", slug: "2007-amc-12b-22",
       hints: [
         String.raw`While each particle stays on one side, how does the midpoint move? Where is it after every half side?`,
-        String.raw`The corners of the path are the midpoints of the three medians.`
+        String.raw`At those half-side moments, where are the two particles, and where is their midpoint?`
       ],
       answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`Take the side to be $1$ and the speed $1$. During each half unit of time each particle stays on one side, so the midpoint of the two moves at constant velocity: the path is a polygon whose corners are the midpoints at $t=0,\frac12,1,\dots$. Let $D$, $E$, $F$ be the midpoints of $BC$, $CA$, $AB$. At $t=0$ the particles are at $A$ and $D$; at $t=\frac12$ at $F$ and $C$; at $t=1$ at $B$ and $E$; at $t=\frac32$ at $D$ and $A$, and the pattern repeats. So the path is the triangle whose vertices are the midpoints of the medians $AD$, $CF$ and $BE$.
@@ -609,7 +609,7 @@ The centroid $G$ is $\frac23$ of the way from $A$ to $D$, so the midpoint of $AD
       kind: "practice", slug: "2017-lehigh-math-contest-30",
       hints: [
         String.raw`Where does the large circle's center travel? It stays $4$ from the small circle's center.`,
-        String.raw`The region is everything within $3$ of that path: an annular sector and two half disks.`
+        String.raw`Which points lie within $3$ of that path, and into which familiar shapes does that region split?`
       ],
       answer: "25pi", prompt: "Enter the area.",
       solution: String.raw`The small circle has center $(0,1)$. The large circle's center is at distance $4$ from it and at height $3$, so it starts at $\left(-2\sqrt3,3\right)$ and ends at $\left(2\sqrt3,3\right)$, moving on an arc of radius $4$ about $(0,1)$ through $120^\circ$ (from $150^\circ$ to $30^\circ$). The region passed over is everything within $3$ of that arc: an annular sector between radii $1$ and $7$ over $120^\circ$, area $\frac13\pi(49-1)=16\pi$, plus a half disk of radius $3$ at each end, outside the sector, area $\frac92\pi$ each (the two end disks are $4\sqrt3>6$ apart and do not overlap). Total $25\pi$.`

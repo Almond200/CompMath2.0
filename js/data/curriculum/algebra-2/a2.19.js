@@ -313,7 +313,7 @@ Short reference versions: [[inverse-trig-identities]], [[arctan-telescoping]] an
     },
     "p-aime13": {
       kind: "practice", slug: "2013-aime-i-8",
-      hints: [String.raw`For which $x$ is $\arcsin(\log_m(nx))$ defined? Write the length of that interval in terms of $m$ and $n$.`],
+      hints: [String.raw`For which $x$ is $\arcsin(\log_m(nx))$ defined, and how long is that interval?`],
       answer: "371", prompt: "Enter the integer answer.",
       solution: String.raw`The arcsine is defined on $[-1,1]$, so we need $-1\le\log_m(nx)\le1$, that is $\frac1m\le nx\le m$ (as $m>1$), that is $\frac1{mn}\le x\le\frac mn$. The length is
 $$\begin{gathered}\frac mn-\frac1{mn}=\frac{m^2-1}{mn}=\frac1{2013},\\ \text{so}\quad n=\frac{2013\left(m^2-1\right)}m.\end{gathered}$$
@@ -374,7 +374,7 @@ $$\begin{aligned}\arctan x+\arctan\frac1{2x}&=\arctan\frac{x+\frac1{2x}}{1-\frac
     },
     "p-chmmc20": {
       kind: "practice", slug: "2020-chmmc-individual-8",
-      hints: [String.raw`Each $j^2-j+1$ is positive. Write $\tan^{-1}\left(j^2-j+1\right)$ with $\tan^{-1}\dfrac1{j^2-j+1}$, and note that $j^2-j+1=1+j(j-1)$.`],
+      hints: [String.raw`How is $\tan^{-1}\left(j^2-j+1\right)$ related to $\tan^{-1}\dfrac1{j^2-j+1}$? Can $j^2-j+1$ be written as $1$ plus a product?`],
       answer: "4045", prompt: "Enter $m+n$.",
       solution: String.raw`Since $j^2-j+1=\left(j-\frac12\right)^2+\frac34>0$, {{ref:thm-sym}} and the difference formula (with $a=j$, $b=j-1$, $ab=j(j-1)\ge0$) give
 $$\begin{aligned}&\tan^{-1}\left(j^2-j+1\right)\\ &\quad=\frac\pi2-\tan^{-1}\frac1{1+j(j-1)}\\ &\quad=\frac\pi2-\left(\tan^{-1}j-\tan^{-1}(j-1)\right).\end{aligned}$$
@@ -385,7 +385,7 @@ As $4041=9\cdot449$ is odd, the fraction is in lowest terms, and $m+n=4045$.`
     "pp-machin": {
       kind: "practice", proof: true,
       problem: String.raw`Prove that $4\arctan\frac15-\arctan\frac1{239}=\frac\pi4$.`,
-      hints: [String.raw`Write $2\arctan\frac15$, and then $4\arctan\frac15$, as single arctangents.`],
+      hints: [String.raw`What single arctangent is $2\arctan\frac15$? And $4\arctan\frac15$?`],
       solution: String.raw`By {{ref:thm-atan}} with $a=b=\frac15$ ($ab<1$), and then with $a=b=\frac5{12}$ ($ab=\frac{25}{144}<1$),
 $$\begin{gathered}2\arctan\frac15=\arctan\frac{\frac25}{1-\frac1{25}}=\arctan\frac5{12},\\ 4\arctan\frac15=\arctan\frac{\frac56}{1-\frac{25}{144}}=\arctan\frac{120}{119}.\end{gathered}$$
 By the difference formula with $a=\frac{120}{119}$ and $b=\frac1{239}$ ($ab>0>-1$), multiplying numerator and denominator by $119\cdot239$,
@@ -441,7 +441,7 @@ The least positive members are $\frac{180\pi}{180+\pi}$ and $\frac{180\pi}{180-\
     },
     "p-umd24": {
       kind: "practice", slug: "2024-umd-hsmc-part-i-22",
-      hints: [String.raw`Write $\cos68x$ as a sine and use {{ref:thm-same}}. Then ask whether a number can lie in both families.`],
+      hints: [String.raw`Can $\cos68x$ be written as a sine? When are two sines equal, and can a number belong to both resulting families?`],
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`$\cos68x=\sin\left(\frac\pi2-68x\right)$. By {{ref:thm-same}}, $14x=\frac\pi2-68x+2k\pi$, so $x=\frac{(4k+1)\pi}{164}$; or $14x=\frac\pi2+68x+2k\pi$, so $x=-\frac{(4k+1)\pi}{108}$, which we write as $\frac{(4m-1)\pi}{108}$ with $m=-k$. For $0\le x<2\pi$, the first family needs $0\le4k+1<328$: $k=0,1,\dots,81$, giving $82$ solutions. The second needs $0<4m-1<216$: $m=1,\dots,54$, giving $54$.
 
@@ -492,7 +492,7 @@ On $[0,2\pi)$: $\cos\frac{5x}2=0$ gives $x=\frac{(2k+1)\pi}5$, that is $\frac\pi
     },
     "p-amc26": {
       kind: "practice", slug: "2026-amc-12a-19",
-      hints: [String.raw`Pair $\sin x$ with $\sin3x$, and $1$ with $\cos2x$.`],
+      hints: [String.raw`What do $\sin x+\sin3x$ and $1+\cos2x$ become as products?`],
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`By A2.17.5, $\sin x+\sin3x=2\sin2x\cos x$, so the left side is $\sin2x\,(2\cos x+1)$. On the right, $1+\cos2x=2\cos^2x$, so the right side is $\cos x\,(1+2\cos x)$. The equation becomes
 $$\begin{aligned}(2\cos x+1)(\sin2x-\cos x)&=0,\\ (2\cos x+1)\cos x\,(2\sin x-1)&=0.\end{aligned}$$
@@ -500,7 +500,7 @@ On $[0,2\pi]$: $\cos x=-\frac12$ at $\frac{2\pi}3,\frac{4\pi}3$; $\cos x=0$ at $
     },
     "p-col18": {
       kind: "practice", slug: "2018-columbus-state-tournament-50",
-      hints: [String.raw`Call the exponents $A$ and $B$. Write $A-B$ in terms of $\cos2x$, and compare the signs of the two sides.`],
+      hints: [String.raw`How does the difference of the two exponents compare with $\cos2x$? What does that say about the signs of the two sides?`],
       answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`Let $A=\sin^4x-\cos^2x$ and $B=\cos^4x-\sin^2x$. Since $\sin^4x-\cos^4x=\sin^2x-\cos^2x$,
 $$A-B=2\left(\sin^2x-\cos^2x\right)=-2\cos2x,$$
@@ -513,7 +513,7 @@ so the equation reads $2^A-2^B=\frac{B-A}2$. If $A>B$ the left side is positive 
     },
     "p-cmimc20": {
       kind: "practice", slug: "2020-cmimc-algebra-and-number-theory-4",
-      hints: [String.raw`Factor $P(\sin\theta)-P(\cos\theta)$.`],
+      hints: [String.raw`Which factor must $P(\sin\theta)-P(\cos\theta)$ have, and what is left?`],
       answer: "231/25", prompt: "Enter the sum.",
       solution: String.raw`With $s=\sin\theta$ and $c=\cos\theta$, and $s^2+c^2=1$,
 $$\begin{aligned}P(s)-P(c)&=16\left(s^3-c^3\right)-21(s-c)\\ &=(s-c)\left(16\left(s^2+sc+c^2\right)-21\right)\\ &=(s-c)(16sc-5).\end{aligned}$$
@@ -608,7 +608,7 @@ The cotangent is $\frac{25}{23}$.`
     },
     "r-amc07": {
       kind: "practice", slug: "2007-amc-12a-24",
-      hints: [String.raw`Write the two families of solutions of $\sin nx=\sin x$, count each on $[0,\pi]$, and ask which numbers can lie in both.`],
+      hints: [String.raw`When are two sines equal? How many solutions does each family have on $[0,\pi]$, and can a number lie in both?`],
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`By {{ref:thm-same}}, $nx=x+2k\pi$ or $nx=\pi-x+2k\pi$: $x=\frac{2k\pi}{n-1}$ or $x=\frac{(2k+1)\pi}{n+1}$. On $[0,\pi]$ the first family has $\left\lfloor\frac{n-1}2\right\rfloor+1$ members and the second $\left\lfloor\frac n2\right\rfloor+1$; since $\left\lfloor\frac{n-1}2\right\rfloor+\left\lfloor\frac n2\right\rfloor=n-1$, that is $n+1$ in all.
 
@@ -618,14 +618,14 @@ and the $501$ values $n=5,9,\dots,2005$ each lose $1$: $2016532$, (D).`
     },
     "r-bmt25": {
       kind: "practice", slug: "2025-bmt-algebra-6",
-      hints: [String.raw`Put $y=\frac1x$. Which values can $y^2+y$ take when $|y|\ge2$?`],
+      hints: [String.raw`In terms of $y=\frac1x$, what is inside the logarithm, and which values can it take when $|y|\ge2$?`],
       answer: "1/(10^pi-1)", prompt: "Enter the exact value.",
       solution: String.raw`Put $y=\frac1x$; then $|x|\le\frac12$ with $x\ne0$ means $|y|\ge2$, and the equation is $\sin\left(\log_{10}\left(y^2+y\right)\right)=0$, that is $y^2+y=10^{k\pi}$ for an integer $k$ (A2.19.3). For $|y|\ge2$, $y^2+y\ge2$, with equality at $y=-2$, so $10^{k\pi}\ge2$ and $k\ge1$. For each $k\ge1$, $c=10^{k\pi}>6$, and $y^2+y=c$ has a root above $2$ and a root below $-2$, both allowed. They give $x_1+x_2=\frac1{y_1}+\frac1{y_2}=\frac{y_1+y_2}{y_1y_2}=\frac{-1}{-c}=\frac1c$. The sum over all $k$ is the geometric series
 $$\sum_{k\ge1}10^{-k\pi}=\frac{10^{-\pi}}{1-10^{-\pi}}=\frac1{10^\pi-1}.$$`
     },
     "r-pumac22": {
       kind: "practice", slug: "2022-pumac-division-a-algebra-3",
-      hints: [String.raw`On each edge of the square $|x|+|y|=2\pi$, write $x^2-y$ as a function of $x$ and find which multiples of $\pi$ it takes.`],
+      hints: [String.raw`On each edge of the square $|x|+|y|=2\pi$, which multiples of $\pi$ does $x^2-y$ take, and how often each?`],
       answer: "52", prompt: "Enter the number.",
       solution: String.raw`The first equation says $x^2-y=k\pi$ for an integer $k$. Both equations are unchanged when $x$ is replaced by $-x$, so we count the solutions with $x>0$, double, and add those with $x=0$. For $x=0$ the points are $(0,\pm2\pi)$, where $x^2-y=\mp2\pi$: two solutions.
 
@@ -633,7 +633,7 @@ On the upper edge, $y=2\pi-x$ with $0<x\le2\pi$, $x^2-y=x^2+x-2\pi$ increases fr
     },
     "r-amc23b": {
       kind: "practice", slug: "2023-amc-12b-20",
-      hints: [String.raw`Let $\varphi$ be the angle between the directions of the two jumps. Write the distance from the start with the law of cosines.`],
+      hints: [String.raw`How does the distance from the start depend on the angle between the two jumps, and how is that angle distributed?`],
       answer: "E", prompt: "Enter the letter of your choice.",
       solution: String.raw`Measured from the first direction, the second is equally likely to be any angle, so the angle $\varphi$ between the two directions is equally likely to be anywhere in $[0,\pi]$. The final distance $d$ satisfies $d^2=2^2+2^2+2\cdot2\cdot2\cos\varphi=8+8\cos\varphi$ (law of cosines; the triangle's angle at the turning point is $\pi-\varphi$). So $d<1$ exactly when $\cos\varphi<-\frac78$, that is $\varphi>\pi-\arccos\frac78$, with probability $\frac1\pi\arccos\frac78$. To match the choices, let $\beta=\arcsin\frac14$: $\cos2\beta=1-2\sin^2\beta=\frac78$ and $2\beta$ lies in $[0,\pi]$, so $\arccos\frac78=2\arcsin\frac14$. The probability is $\dfrac{2\arcsin\frac14}\pi$: (E).`
     },
@@ -653,31 +653,31 @@ For $x=-\frac12$ the left side is $2\left(-\frac\pi6\right)=-\frac\pi3$, which i
     },
     "ch-amc09": {
       kind: "practice", slug: "2009-amc-12b-24",
-      hints: [String.raw`What is $\cos^{-1}(\cos x)$ for $x$ in $[0,\pi]$? Which values can the left side take?`, String.raw`On $\left[0,\frac\pi2\right]$, write $\sin^{-1}(\sin6x)$ piece by piece, as in {{ref:fig:saw}}.`],
+      hints: [String.raw`What is $\cos^{-1}(\cos x)$ for $x$ in $[0,\pi]$? Which values can the left side take?`, String.raw`On $\left[0,\frac\pi2\right]$, what is $\sin^{-1}(\sin6x)$ on each piece of the zigzag in {{ref:fig:saw}}?`],
       answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`For $x$ in $[0,\pi]$, $\cos^{-1}(\cos x)=x$. The left side lies in $\left[-\frac\pi2,\frac\pi2\right]$, so $x\le\frac\pi2$. Put $u=6x$, in $[0,3\pi]$. By the zigzag formula of A2.19.1, $\sin^{-1}(\sin u)$ is $u$ on $\left[0,\frac\pi2\right]$, $\pi-u$ on $\left[\frac\pi2,\frac{3\pi}2\right]$, $u-2\pi$ on $\left[\frac{3\pi}2,\frac{5\pi}2\right]$ and $3\pi-u$ on $\left[\frac{5\pi}2,3\pi\right]$. Setting each equal to $x=\frac u6$: $u=\frac u6$ gives $u=0$; $\pi-u=\frac u6$ gives $u=\frac{6\pi}7$; $u-2\pi=\frac u6$ gives $u=\frac{12\pi}5$; $3\pi-u=\frac u6$ gives $u=\frac{18\pi}7$. Each lies in its own piece, so there are four solutions, $x=0,\frac\pi7,\frac{2\pi}5,\frac{3\pi}7$: (B).`
     },
     "ch-amc14": {
       kind: "practice", slug: "2014-amc-12b-25",
-      hints: [String.raw`Write $\cos4x-1$ in terms of $\cos2x$ and simplify.`, String.raw`When is a product of two cosines equal to $1$?`],
+      hints: [String.raw`What is $\cos4x-1$ in terms of $\cos2x$, and what is left of the equation?`, String.raw`When is a product of two cosines equal to $1$?`],
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Since $\cos4x-1=2\cos^22x-2$, the equation becomes $\cos2x\cos\frac{2014\pi^2}x=1$. Each factor has absolute value at most $1$, so both equal $1$ or both equal $-1$. Then $\cos2x=\pm1$ means $2x=m\pi$, $x=\frac{m\pi}2$ with $m$ a positive integer, and $\cos\frac{4028\pi}m$ must equal $\cos m\pi=(-1)^m$. So $\frac{4028}m=n$ is an integer with $(-1)^n=(-1)^m$. As $mn=4028$ is even, $m$ and $n$ are both even: $m=2m'$, $n=2n'$, $m'n'=1007=19\cdot53$. So $x=m'\pi$ with $m'$ in $\{1,19,53,1007\}$, and the sum is $1080\pi$: (D).`
     },
     "ch-aime06": {
       kind: "practice", slug: "2006-aime-i-12",
-      hints: [String.raw`Write $8\cos^34x\cos^3x$ as the cube of a sum (A2.17.5).`, String.raw`If $a^3+b^3=(a+b)^3$, what can you say about $a$, $b$ and $a+b$?`],
+      hints: [String.raw`Is $2\cos4x\cos x$ related to the other two cosines in the equation?`, String.raw`If $a^3+b^3=(a+b)^3$, what can you say about $a$, $b$ and $a+b$?`],
       answer: "906", prompt: "Enter the sum.",
       solution: String.raw`By A2.17.5, $2\cos4x\cos x=\cos5x+\cos3x$, so with $a=\cos3x$ and $b=\cos5x$ the equation is $a^3+b^3=(a+b)^3$, that is $3ab(a+b)=0$. So $\cos3x=0$, $\cos5x=0$ or $\cos4x\cos x=0$. In degrees, for $100<x<200$: $\cos3x=0$ gives $x=30+60k$, that is $150$; $\cos5x=0$ gives $x=18+36k$, that is $126$, $162$, $198$; $\cos4x=0$ gives $x=22.5+45k$, that is $112.5$, $157.5$; $\cos x=0$ gives none. The six values are different, and their sum is $906$.`
     },
     "ch-aime03": {
       kind: "practice", slug: "2003-aime-i-11",
-      hints: [String.raw`Which of the three numbers can be too long to be a side? Write the failing inequality with $2x$.`, String.raw`For $x<45^\circ$, compare $\cos2x$ with $\frac12\sin2x$.`],
+      hints: [String.raw`Which of the three numbers can be too long to be a side? What does that inequality say in terms of $2x$?`, String.raw`For $x<45^\circ$, when is $\cos2x$ at least $\frac12\sin2x$?`],
       answer: "92", prompt: "Enter $m+n$.",
       solution: String.raw`Since $\sin^2x+\cos^2x=1>\frac12\ge\sin x\cos x$, the triangle fails only if $\cos^2x\ge\sin^2x+\sin x\cos x$ or $\sin^2x\ge\cos^2x+\sin x\cos x$. The first says $\cos2x\ge\frac12\sin2x$. For $45^\circ\le x<90^\circ$ it is false, since $\cos2x\le0<\sin2x$; for $0^\circ<x<45^\circ$, $\cos2x>0$ and it says $\tan2x\le2$, that is $x\le\frac12\arctan2$. The second is the first with $x$ replaced by $90^\circ-x$, which swaps the sine and the cosine, so it holds exactly for $x\ge90^\circ-\frac12\arctan2$. The two ranges do not overlap and have total length $\arctan2$ degrees, so $p=\frac d{90}$ with $d$ the number of degrees in $\arctan2$. Then $m=2$, $n=90$ and $m+n=92$.`
     },
     "ch-arml09": {
       kind: "practice", slug: "2009-arml-individual-10",
-      hints: [String.raw`Put $\alpha=\tan^{-1}x$ and $\beta=\tan^{-1}3x$. What does the equation say about $3\alpha$ and $2\beta$?`, String.raw`Taking tangents gives two values of $x^2$. The size of the angles decides between them.`],
+      hints: [String.raw`With $\alpha=\tan^{-1}x$ and $\beta=\tan^{-1}3x$, what does the equation say about $3\alpha$ and $2\beta$?`, String.raw`Taking tangents gives two values of $x^2$. The size of the angles decides between them.`],
       answer: "(15-8sqrt(3))/33", prompt: "Enter the exact value.",
       solution: String.raw`The left side increases with $x$ and is $0$ at $x=0$, so there is exactly one solution, and it is positive. With $\alpha=\tan^{-1}x$ and $\beta=\tan^{-1}3x$ in $\left(0,\frac\pi2\right)$, the equation says $3\alpha=\frac\pi2-2\beta$, so $\tan3\alpha=\cot2\beta$. By A2.17.1 and A2.17.3,
 $$\begin{gathered}\frac{3x-x^3}{1-3x^2}=\frac{1-9x^2}{6x},\\ \text{so}\quad33x^4-30x^2+1=0,\qquad x^2=\frac{15\pm8\sqrt3}{33}.\end{gathered}$$
@@ -685,7 +685,7 @@ Taking tangents can add a root. If $x^2=\frac{15+8\sqrt3}{33}\approx0.87$, then 
     },
     "ch-bmt20": {
       kind: "practice", slug: "2020-bmt-algebra-10",
-      hints: [String.raw`Write $a^2-4a+5$ and $4a^2-8a+5$ as sums of two squares. The fraction is the cosine of the angle between two vectors.`, String.raw`Each term is the difference of two directions; the sum collapses.`],
+      hints: [String.raw`Can $a^2-4a+5$ and $4a^2-8a+5$ be written as sums of two squares? What does the fraction then measure?`, String.raw`How are the vectors of consecutive terms related, and what does the sum become?`],
       answer: "157", prompt: "Enter the integer answer.",
       solution: String.raw`With $a=a_k$, $a^2-4a+5=(a-2)^2+1$, $4a^2-8a+5=(2a-2)^2+1$ and $(a-2)(2a-2)+1=2a^2-6a+5$. So the $k$th term is the angle between the vectors $(a_k-2,1)$ and $(2a_k-2,1)=(a_{k+1}-2,1)$ (A2.19.5). The vector $(p,1)$ has a direction $\delta(p)$ in $(0,\pi)$ with $\cot\delta(p)=p$, and $\delta$ decreases as $p$ increases; so the angle between the two vectors is $\delta(a_k-2)-\delta(a_{k+1}-2)$. The sum of the first $N$ terms collapses to $\delta(0)-\delta\left(2^{N+1}-2\right)=\frac\pi2-\arctan\frac1{2^{N+1}-2}$, which approaches $\frac\pi2$. So $S=\frac\pi2$, $100S=50\pi\approx157.08$, and $\lfloor100S\rfloor=157$.`
     }

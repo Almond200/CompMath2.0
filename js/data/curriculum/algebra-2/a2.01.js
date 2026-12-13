@@ -434,7 +434,7 @@ So the answer is $-2\sqrt2<b<2\sqrt2$ or $b=3$. A solution that tested only "bot
     },
     "p-hmmt10": {
       kind: "practice", slug: "2010-hmmt-february-combinatorics-1",
-      hints: [String.raw`Follow $1$ under repeated doubling. Which other numbers are tied together in the same way?`],
+      hints: [String.raw`Where does $1$ lead under repeated doubling? Which other numbers are tied together in the same way?`],
       answer: "180",
       solution: String.raw`The condition only links $x$ with $2x$, so split $S$ into the chains $1\to2\to4\to8$, $3\to6$, $5\to10$, $7$, $9$. The decisions in different chains are independent.
 
@@ -654,7 +654,7 @@ Each of (A)–(D) would allow some $x$ with $x\ne\tfrac1x$, and with it a contra
     },
     "r-aime06": {
       kind: "practice", slug: "2006-aime-i-2",
-      hints: [String.raw`A $90$-element subset is determined by the $10$ elements it leaves out.`],
+      hints: [String.raw`What does a $90$-element subset leave out?`],
       answer: "901",
       solution: String.raw`Let $B$ be the complement of $\mathcal A$, a $10$-element subset; then $S=5050-\Sigma(B)$, where $\Sigma(B)$ is the sum of $B$. The sum $\Sigma(B)$ ranges from $1+\dots+10=55$ to $91+\dots+100=955$, and takes every value in between: from any $10$-element set other than $\{91,\dots,100\}$, raise by $1$ the largest element $b$ with $b<100$ and $b+1\notin B$ (one exists, or $B$ would be $\{91,\dots,100\}$). This gives another $10$-element set whose sum is one larger, so the sums climb from $55$ to $955$ in steps of $1$. So $\Sigma(B)$, and with it $S$, takes $955-55+1=901$ values.`
     },
@@ -733,7 +733,7 @@ So $N=5$, $c=-231$ and $N+c=-226$, choice (A).`
     },
     "ch-amc03": {
       kind: "practice", slug: "2003-amc-12a-25",
-      hints: [String.raw`The range of a square root is inside $[0,\infty)$. What does that say about the domain, and so about the sign of $a$?`],
+      hints: [String.raw`Which numbers can be in the range of a square root? What does that force on the domain, and so on the sign of $a$?`],
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`The range of $f$ is a set of nonnegative numbers, so the domain must be too. Take $b>0$.
 
@@ -747,7 +747,7 @@ So $a=0$ and $a=-4$: two values, choice (C).`
     },
     "ch-aime13": {
       kind: "practice", slug: "2013-aime-ii-11",
-      hints: [String.raw`Let $c$ be the constant value. What are $f(c)$, and $f$ of an element of the image?`, String.raw`Look at the image $I$ of $f$. What must be true of its elements other than $c$?`],
+      hints: [String.raw`If the constant value is $c$, what are $f(c)$, and $f$ of an element of the image?`, String.raw`Look at the image $I$ of $f$. What must be true of its elements other than $c$?`],
       answer: "399",
       solution: String.raw`__Structure.__ Let $f(f(x))=c$ for all $x$, and let $I$ be the image of $f$. For $y\in I$, say $y=f(x)$, we have $f(y)=f(f(x))=c$: every element of the image goes to $c$. In particular $c\in I$, so $f(c)=c$. Conversely, if $f(c)=c$, every element of $I$ goes to $c$, and every element of $A$ goes into $I$, then $f(f(x))=c$ for all $x$.
 

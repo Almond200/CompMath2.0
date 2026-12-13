@@ -657,7 +657,7 @@ __Reaching 2.__ For $h(x)=\tfrac1{1-x}$: $h(\pi)=\pi$ would need $\pi^2-\pi+1=0$
     },
     "ch-columbus19": {
       kind: "practice", slug: "2019-columbus-state-tournament-26",
-      hints: [String.raw`Write the first few iterates $f^{[n]}(z)$ as fractions in $z$, simplifying with $\phi^2=\phi+1$. Does one of them give back $z$?`],
+      hints: [String.raw`What do the first few iterates $f^{[n]}(z)$ look like as fractions in $z$? Does one of them give back $z$?`],
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`__Iterate, using $\phi^2=\phi+1$.__ Each step replaces $z$ by $\tfrac1{\phi-z}$:
 $$\begin{gathered}f^{[2]}(z)=\frac{\phi-z}{\phi^2-\phi z-1}=\frac{\phi-z}{\phi(1-z)},\\f^{[3]}(z)=\frac{\phi(1-z)}{\phi^2(1-z)-(\phi-z)}=\frac{\phi(1-z)}{1-\phi z},\end{gathered}$$

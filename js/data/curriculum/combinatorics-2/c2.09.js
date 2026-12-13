@@ -740,7 +740,7 @@ The total is $\frac18+\frac14+\frac1{16}=\frac7{16}$, (B).`
     },
     "r-aime91": {
       kind: "practice", slug: "1991-aime-13",
-      hints: [String.raw`With $r$ red and $b$ blue socks and $t=r+b$, write the condition with $t$ and $r-b$ only.`],
+      hints: [String.raw`With $r$ red and $b$ blue socks, which two combinations of $r$ and $b$ does the condition really involve?`],
       answer: "990", prompt: "Enter the number of red socks.",
       solution: String.raw`With $r$ red, $b$ blue and $t=r+b$ socks, the condition is $\dfrac{r(r-1)+b(b-1)}{t(t-1)}=\dfrac12$, that is, $2(r^2+b^2)-2t=t^2-t$. Since $2(r^2+b^2)=t^2+(r-b)^2$, this says $(r-b)^2=t$. So $t$ is a perfect square and $r=\frac{t+\sqrt t}2$, which increases with $t$. The largest square at most $1991$ is $44^2=1936$, giving $r=\frac{1936+44}2=990$.`
     },
@@ -781,7 +781,7 @@ so $P(A\mid B)-P(A)=\bigl(1-P(B)\bigr)\bigl(P(A\mid B)-P(A\mid\overline B)\bigr)
     },
     "ch-cmimc18": {
       kind: "practice", slug: "2018-cmimc-combinatorics-6",
-      hints: [String.raw`Rolls of $1$ change nothing. Sort the other rolls into $2$ (prime and even), $3$ or $5$ (prime only), and $4$ or $6$ (even only). When is the last roll not prime?`],
+      hints: [String.raw`Which rolls change nothing, and into what kinds do the others fall? When is the last roll not prime?`],
       answer: "31789157162171/95367431640625", prompt: "Enter the probability.",
       solution: String.raw`__The relevant rolls.__ By {{ref:lem-first}}, the rolls other than $1$ are, independently, B $=2$ with probability $\frac15$, P $\in\{3,5\}$ with probability $\frac25$, and E $\in\{4,6\}$ with probability $\frac25$. The game ends when the primes (P or B) reach $20$ or the evens (E or B) reach $2$. The last roll fails to be prime only when the game ends on an E that is the second even, before the $20$th prime.
 
@@ -799,7 +799,7 @@ The answer is barely above $\frac13$, and that has a reason: twenty primes take 
     },
     "ch-hmmt15": {
       kind: "practice", slug: "2015-hmmt-february-combinatorics-9",
-      hints: [String.raw`Exchange the $65$ balls drawn with the $65$ left, and then exchange the colors red and blue. What happens to the condition, and to the number $r$ of red balls drawn?`],
+      hints: [String.raw`Is there a symmetry, of positions and of colors, that keeps the condition? What does it do to the number $r$ of red balls drawn?`],
       answer: "9/26", prompt: "Enter the probability.",
       solution: String.raw`__The next ball.__ Let $r,b,y$ be the numbers of red, blue and yellow balls among the first $65$, with $r=b+5$, so $y=70-2r$. Given the first $65$ balls, the next is uniform among the $65$ left (by {{ref:thm-condcount}}), and it is red with probability $\frac{50-r}{65}$. By {{ref:thm-total}} over the values of $r$, we need the conditional distribution of $r$.
 
@@ -823,7 +823,7 @@ __Answer.__ $\frac{375}{34\cdot13}=\frac{375}{442}$, and $m+n=817$.`
     },
     "ch-aime10": {
       kind: "practice", slug: "2010-aime-ii-13",
-      hints: [String.raw`Given the cards of Alex and Dylan, Blair and Corey hold a uniform pair of the other $50$ cards. Alex and Dylan are on the same team exactly when Blair and Corey are both below $a$ or both above $a+9$.`],
+      hints: [String.raw`Given the cards of Alex and Dylan, what do you know about the cards of Blair and Corey? Where must those cards be for Alex and Dylan to be on the same team?`],
       answer: "263", prompt: "Enter $m+n$.",
       solution: String.raw`__The formula.__ By {{ref:thm-condcount}}, given the cards $a$ and $a+9$ of Alex and Dylan, the pair of cards of Blair and Corey is uniform among the $\binom{50}2=1225$ pairs of other cards. Alex and Dylan are together exactly when both other cards are below $a$ ($a-1$ choices each) or both above $a+9$ ($43-a$ choices), so
 $$\begin{aligned}p(a)&=\frac{\binom{a-1}2+\binom{43-a}2}{1225}\\&=\frac{(a-1)(a-2)+(43-a)(42-a)}{2450}.\end{aligned}$$

@@ -440,7 +440,7 @@ Check with coterminal angles: $-\frac{9\pi}2=-2\cdot2\pi-\frac\pi2$, a quarter-t
     },
     "p-hmmt06": {
       kind: "practice", slug: "2006-hmmt-february-algebra-5",
-      hints: [String.raw`Measure the angle that the minute hand has turned past the hour hand. On the correct clock it grows by $5.5^\circ$ per minute; on the slow clock by half as much. When do two such angles give the same angle between $0^\circ$ and $180^\circ$?`],
+      hints: [String.raw`How fast does the minute hand gain on the hour hand, on each clock? When do two such turning angles show the same angle between $0^\circ$ and $180^\circ$?`],
       answer: "33", prompt: "Enter the number.",
       solution: String.raw`__The angle shown.__ Let the minute hand be $\varphi$ ahead of the hour hand, measured counterclockwise in the direction the hands run. The angle the clock shows depends only on the terminal side of $\varphi$, and two angles $\varphi$ and $\psi$ show the same angle exactly when the second ray is the first or its mirror image: when $\varphi\equiv\psi$ or $\varphi\equiv-\psi\pmod{360^\circ}$.
 
@@ -750,7 +750,7 @@ The largest value is $\sqrt3$, at $u=90^\circ$, that is, $x=40^\circ$.`
     "pp-max": {
       kind: "practice",
       problem: String.raw`Find the largest value of $\left(\sin x+\sqrt3\cos x\right)\left(\sqrt3\sin x-\cos x\right)$.`,
-      hints: [String.raw`Write each factor as $2\sin(\ldots)$. How are the two shifted angles related?`],
+      hints: [String.raw`What single sine is each factor? How are the two angles related?`],
       answer: "2", prompt: "Enter the maximum.",
       solution: String.raw`The factors are $2\sin\left(x+60^\circ\right)$ and $2\sin\left(x-30^\circ\right)$. With $u=x+60^\circ$, the second angle is $u-90^\circ$, and $\sin\left(u-90^\circ\right)=-\cos u$. So the product is $-4\sin u\cos u$. Since $2|\sin u\cos u|\le\sin^2u+\cos^2u=1$, the product is at most $2$, with equality when $\sin u=-\cos u$ and $\sin u\cos u<0$, for instance $u=135^\circ$, $x=75^\circ$.
 
@@ -759,7 +759,7 @@ Check at $x=75^\circ$: the factors are $2\sin135^\circ=\sqrt2$ and $2\sin45^\cir
     "pp-10": {
       kind: "practice",
       problem: String.raw`Find $\dfrac1{\sin10^\circ}-\dfrac{\sqrt3}{\cos10^\circ}$.`,
-      hints: [String.raw`Over a common denominator the numerator is $\cos10^\circ-\sqrt3\sin10^\circ$. Write it as a single cosine, and the denominator with $\sin(10^\circ+10^\circ)$.`],
+      hints: [String.raw`Over a common denominator, what single cosine is the numerator a multiple of? And the denominator, which sine?`],
       answer: "4", prompt: "Enter the exact value.",
       solution: String.raw`Over a common denominator,
 $$\begin{aligned}&\frac{\cos10^\circ-\sqrt3\sin10^\circ}{\sin10^\circ\cos10^\circ}\\&\quad=\frac{2\left(\cos60^\circ\cos10^\circ-\sin60^\circ\sin10^\circ\right)}{\sin10^\circ\cos10^\circ}\\&\quad=\frac{2\cos70^\circ}{\sin10^\circ\cos10^\circ}.\end{aligned}$$
@@ -838,7 +838,7 @@ $$\frac{2/\sqrt5}{\sqrt{1+4/5}}=\frac{2/\sqrt5}{3/\sqrt5}=\frac23.$$`
     },
     "p-pumac09": {
       kind: "practice", slug: "2009-pumac-division-b-algebra-7",
-      hints: [String.raw`For odd $n$, try an angle where both sine and cosine are negative. For even $n=2k$, put $a=\sin^2x$ and $b=\cos^2x$: what is the smallest value of $a^k+b^k$ when $a+b=1$?`],
+      hints: [String.raw`What goes wrong for odd $n$ when the sine and the cosine are both negative? For even $n=2k$, how small can $a^k+b^k$ be when $a+b=1$ and $a,b\ge0$?`],
       answer: "8", prompt: "Enter $n$.",
       solution: String.raw`__Odd $n$ fail.__ At $x=225^\circ$, $\sin x=\cos x=-\frac{\sqrt2}2$, and for odd $n$ the sum $\sin^nx+\cos^nx$ is negative, below $\frac1n$.
 
@@ -846,7 +846,7 @@ __Even $n=2k$.__ With $a=\sin^2x$ and $b=\cos^2x$, $a+b=1$ and $a,b\ge0$. By the
     },
     "p-lehigh21": {
       kind: "practice", slug: "2021-lehigh-math-contest-26",
-      hints: [String.raw`Write everything in terms of $t=\sin x+\cos x$, using $\sin x\cos x=\frac{t^2-1}2$.`],
+      hints: [String.raw`Can every term be expressed through $t=\sin x+\cos x$? What is $\sin x\cos x$ in terms of $t$?`],
       answer: "2sqrt(2)-1", prompt: "Enter the minimum.",
       solution: String.raw`Let $s=\sin x$, $c=\cos x$ and $t=s+c$; the expression is defined when $sc\ne0$, and then $sc=\frac{t^2-1}2$, so $t\ne\pm1$. Now $\tan x+\cot x=\frac{s^2+c^2}{sc}=\frac1{sc}$ and $\sec x+\csc x=\frac{s+c}{sc}=\frac t{sc}$, so the expression inside the absolute value is
 $$E=t+\frac{1+t}{sc}=t+\frac{2(1+t)}{(t-1)(t+1)}=t+\frac2{t-1}.$$
@@ -904,7 +904,7 @@ The third angle is $\gamma=90^\circ-(\alpha+\beta)$, so $\tan\gamma=\cot(\alpha+
     },
     "r-pumac14": {
       kind: "practice", slug: "2014-pumac-division-a-algebra-3",
-      hints: [String.raw`The rule is the tangent addition formula. If $f(1)=\tan\theta$, what is $f(n)$?`],
+      hints: [String.raw`Where have you seen a rule of the form $\frac{a+b}{1-ab}$? What does that suggest about $f(n)$?`],
       answer: "14", prompt: "Enter the value.",
       solution: String.raw`__A tangent.__ Let $\theta$ be the angle in $\left[0^\circ,90^\circ\right)$ with $\tan\theta=f(1)$. The rule with $y=1$ is $f(n+1)=\dfrac{f(n)+\tan\theta}{1-f(n)\tan\theta}$. Suppose $f(n)=\tan n\theta$ with $0\le n\theta<90^\circ$, for some $n\le10$. Then $f(n+1)=\tan(n+1)\theta$ by {{ref:thm-tan}}, and $(n+1)\theta<180^\circ$. The angle $(n+1)\theta$ cannot be $90^\circ$, where the denominator would be $0$, and cannot be in $\left(90^\circ,180^\circ\right)$, where the tangent is negative but $f(n+1)\ge0$. So $(n+1)\theta<90^\circ$, and by induction $f(n)=\tan n\theta$ with $n\theta<90^\circ$ for $n=0,\ldots,11$.
 
@@ -929,7 +929,7 @@ or directly, $(1-\sin t)(1-\cos t)=1-u+\sin t\cos t=\frac54-2u=\frac{13}4-\sqrt{
     },
     "r-arml10": {
       kind: "practice", slug: "2010-arml-individual-6",
-      hints: [String.raw`Exactly one pair among the four values is equal. Go through the six pairs.`],
+      hints: [String.raw`Exactly one pair among the four values is equal. Which pairs can be equal, and what do the other values do then?`],
       answer: "990", prompt: "Enter the sum.",
       solution: String.raw`All four values are finite, so $x$ is not a multiple of $90$, and exactly one pair of them is equal.
 
@@ -943,7 +943,7 @@ The sum is $135+315+\left(x_1+360-x_1\right)+\left(x_2+180-x_2\right)=990$.`
     },
     "r-arml16": {
       kind: "practice", slug: "2016-arml-individual-7",
-      hints: [String.raw`The sides are lengths, so all three are positive. Which side is the hypotenuse? Try each.`],
+      hints: [String.raw`All three lengths are positive. Which of them can be the hypotenuse?`],
       answer: "2^(1/4)*(2-sqrt(2))/4", prompt: "Enter the area.",
       solution: String.raw`All three lengths are positive, so $x$ may be taken acute. Try each side as the hypotenuse.
 
@@ -965,7 +965,7 @@ Multiply by $1-\tan A\tan B$: $\tan C-\tan A\tan B\tan C=-\tan A-\tan B$, which 
     },
     "ch-duke11": {
       kind: "practice", slug: "2011-duke-math-meet-individual-9",
-      hints: [String.raw`Put $a_1=\sin\theta$ with $0^\circ<\theta<90^\circ$. What is $a_2$?`, String.raw`Write $a_n=\sin\varphi_n$ with $0^\circ<\varphi_n\le90^\circ$. Then $a_{n+1}=\sin(\varphi_n+\theta)$. What happens to the sequence once $\varphi_n+\theta$ passes $90^\circ$?`],
+      hints: [String.raw`What does the recurrence become if $a_1=\sin\theta$? What is $a_2$ then?`, String.raw`If $a_n=\sin\varphi_n$, what is $a_{n+1}$? What happens to the sequence once the angle passes $90^\circ$?`],
       answer: "sqrt(3)/2", prompt: "Enter the exact value.",
       solution: String.raw`__A sine.__ Every term is positive and every radicand $1-a_n^2$ is nonnegative, so $0<a_n\le1$; write $a_n=\sin\varphi_n$ with $0^\circ<\varphi_n\le90^\circ$, and $\theta=\varphi_1$, which is less than $90^\circ$ as $a_1<1$. Then $\sqrt{1-a_1^2}=\cos\theta$ and $\sqrt{1-a_n^2}=\cos\varphi_n$, and
 $$a_{n+1}=\sin\varphi_n\cos\theta+\cos\varphi_n\sin\theta=\sin(\varphi_n+\theta).$$
@@ -978,7 +978,7 @@ __The values.__ $a_{10}=\sin10\theta=\frac12$ with $10\theta<90^\circ$, so $10\t
     },
     "ch-amc09": {
       kind: "practice", slug: "2009-amc-12a-25",
-      hints: [String.raw`$a_1=\tan45^\circ$ and $a_2=\tan30^\circ$. Write $a_3$ as a tangent.`, String.raw`If $a_n=\tan\theta_n$, then $\theta_{n+2}=\theta_n+\theta_{n+1}$. Measure the angles in units of $15^\circ$, and remember that the tangent has period $180^\circ$.`],
+      hints: [String.raw`Of which angles are $a_1$ and $a_2$ the tangents? What is $a_3$ then?`, String.raw`How do the angles behind consecutive terms grow? Since the tangent repeats every $180^\circ$, what is all you need to track?`],
       answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`__Angles.__ If $a_n=\tan\theta_n$ and $a_{n+1}=\tan\theta_{n+1}$, the recursion is the tangent addition formula ({{ref:thm-tan}}): $a_{n+2}=\tan\left(\theta_n+\theta_{n+1}\right)$. So with $\theta_1=45^\circ$ and $\theta_2=30^\circ$, $\theta_{n+2}=\theta_n+\theta_{n+1}$ for as long as the terms are defined.
 
@@ -990,7 +990,7 @@ __The answer.__ $2009=24\cdot83+17$, so $\theta_{2009}\equiv\theta_{17}\equiv0$,
     },
     "ch-amc04": {
       kind: "practice", slug: "2004-amc-12b-24",
-      hints: [String.raw`Let $\alpha=\angle DBE$ and $\beta=\angle DBC=\angle ABD$. Express $\angle CBE$ and $\angle ABE$ in terms of $\alpha$ and $\beta$.`, String.raw`The geometric progression forces $\tan\alpha=1$.`],
+      hints: [String.raw`With $\alpha=\angle DBE$ and $\beta=\angle DBC=\angle ABD$, what are $\angle CBE$ and $\angle ABE$?`, String.raw`What does the geometric progression say about $\tan\alpha$?`],
       answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`__The angles.__ The altitude $BD$ of the isosceles triangle bisects $\angle ABC$; let $\beta=\angle ABD=\angle DBC$ and $\alpha=\angle DBE$, with $\alpha>\beta$ because $E$ lies beyond $C$. Then $\angle CBE=\alpha-\beta$ and $\angle ABE=\alpha+\beta$, all acute.
 
@@ -1004,7 +1004,7 @@ __The area.__ The right triangle $BDE$ has hypotenuse $10$ and a $45^\circ$ angl
     },
     "ch-hmmt18": {
       kind: "practice", slug: "2018-hmmt-february-algebra-and-number-theory-6",
-      hints: [String.raw`Move $\alpha$ to the right-hand side. How long can $(\cos\beta+\cos\gamma,\ \sin\beta+\sin\gamma)$ be?`, String.raw`Show that $\sin\alpha+\cos\alpha\ge-\frac12$; then find the smallest cosine that allows it.`],
+      hints: [String.raw`With $\alpha$ on the other side, how long can the vector $(\cos\beta+\cos\gamma,\ \sin\beta+\sin\gamma)$ be?`, String.raw`What condition on $\sin\alpha+\cos\alpha$ does that give? How small can $\cos\alpha$ be under it?`],
       answer: "(-1-sqrt(7))/4", prompt: "Enter the exact value.",
       solution: String.raw`__A necessary condition.__ By A2.16.8, $(\cos\beta+\cos\gamma)^2+(\sin\beta+\sin\gamma)^2=2+2\cos(\beta-\gamma)\le4$. The equations make this $(1-\cos\alpha)^2+(1-\sin\alpha)^2=3-2(\sin\alpha+\cos\alpha)$, so
 $$\sin\alpha+\cos\alpha\ge-\frac12.$$
@@ -1015,7 +1015,7 @@ __Attained.__ At $c=\frac{-1-\sqrt7}4$ take $\sin\alpha=-\frac12-c=\frac{\sqrt7-
     },
     "ch-hmmt23": {
       kind: "practice", slug: "2023-hmmt-february-algebra-and-number-theory-3",
-      hints: [String.raw`Compare the two arguments, using $\sin^2x=1-\cos^2x$ inside $\sin^4x$.`, String.raw`Between which multiples of $\frac\pi2$ does the argument lie?`],
+      hints: [String.raw`How do the two arguments compare, given $\sin^2x+\cos^2x=1$?`, String.raw`Between which multiples of $\frac\pi2$ does the argument lie?`],
       answer: "-3sqrt(3)/14", prompt: "Enter the exact value.",
       solution: String.raw`__One argument.__ Write $s=\sin^2x$ and $c=\cos^2x$, so $s+c=1$. Then $s^2=s(1-c)=s-sc$ and $c^2=c-sc$, so
 $$1+c+s^2=2-sc,\qquad1+s+c^2=2-sc.$$
@@ -1028,7 +1028,7 @@ $$\cos u=-\sqrt{1-\frac{169}{196}}=-\frac{\sqrt{27}}{14}=-\frac{3\sqrt3}{14}.$$`
       kind: "practice", proof: true,
       problem: String.raw`Prove that if $\alpha+\beta+\gamma=180^\circ$, then
 $$\begin{aligned}&\cos^2\alpha+\cos^2\beta+\cos^2\gamma\\&\quad+2\cos\alpha\cos\beta\cos\gamma=1.\end{aligned}$$`,
-      hints: [String.raw`Replace $\cos\gamma$ by $-\cos(\alpha+\beta)$ and collect the two terms that contain it.`],
+      hints: [String.raw`What is $\cos\gamma$ in terms of $\alpha$ and $\beta$? Which two terms contain it?`],
       solution: String.raw`By the reduction formula for $180^\circ-\theta$, $\cos\gamma=-\cos(\alpha+\beta)$. The two terms containing $\cos\gamma$ are
 $$\begin{aligned}&\cos^2\gamma+2\cos\alpha\cos\beta\cos\gamma\\&\quad=\cos(\alpha+\beta)\left(\cos(\alpha+\beta)-2\cos\alpha\cos\beta\right)\\&\quad=-\cos(\alpha+\beta)\left(\cos\alpha\cos\beta+\sin\alpha\sin\beta\right)\\&\quad=-\cos(\alpha+\beta)\cos(\alpha-\beta),\end{aligned}$$
 using {{ref:thm-cos}} twice. By the product formula of A2.16.5 this is $-\cos^2\alpha+\sin^2\beta$. Adding $\cos^2\alpha+\cos^2\beta$ leaves $\sin^2\beta+\cos^2\beta=1$.`

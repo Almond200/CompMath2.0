@@ -477,7 +477,7 @@ Comparing entries: $a=a+c$ gives $c=0$; $a+b=b+d$ gives $a=d$; the others then a
     "p-nilp": {
       kind: "practice",
       problem: String.raw`How many $2\times2$ matrices with every entry in $\{-1,0,1\}$ satisfy $A^2=O$, where $O$ is the matrix of zeros?`,
-      hints: [String.raw`Write $A^2$ entry by entry for $A=\begin{pmatrix}a&b\\c&d\end{pmatrix}$. What do its two off-diagonal entries say about $a+d$?`],
+      hints: [String.raw`What are the entries of $A^2$ for $A=\begin{pmatrix}a&b\\c&d\end{pmatrix}$? What do the off-diagonal ones say?`],
       answer: "9",
       solution: String.raw`$A^2=\begin{pmatrix}a^2+bc&b(a+d)\\c(a+d)&d^2+bc\end{pmatrix}$. If $a+d\ne0$, the off-diagonal entries force $b=c=0$, and then $a^2=d^2=0$, so $a+d=0$ after all. So $d=-a$, and the conditions reduce to $a^2+bc=0$. If $a=0$, then $bc=0$: $5$ choices of $(b,c)$. If $a=\pm1$, then $bc=-1$: $(b,c)=(1,-1)$ or $(-1,1)$, $2$ choices for each sign of $a$. In all, $5+4=9$.`
     },
@@ -658,7 +658,7 @@ By {{ref:thm-walk}} there are $15$ closed walks of length $4$ at vertex $1$ and 
     "p-k3": {
       kind: "practice",
       problem: String.raw`Three vertices are joined in pairs to form a triangle. How many walks of length $6$ start and end at the same given vertex?`,
-      hints: [String.raw`The adjacency matrix is $A=J-I$, where every entry of $J$ is $1$. What is $J^2$?`],
+      hints: [String.raw`How is the adjacency matrix related to the matrix $J$ of all ones, and what is $J^2$?`],
       answer: "22",
       solution: String.raw`$J^2=3J$, so $A^2=J^2-2J+I=J+I=A+2I$. Then $A^3=A^2+2A=3A+2I$, $A^6=(A^3)^2=9A^2+12A+4I=21A+22I$. The diagonal entry of $A$ is $0$, so the answer is $22$.`
     },
@@ -821,7 +821,7 @@ The sum is $260+580+328=1168$.`
     "r-ellipse": {
       kind: "practice",
       problem: String.raw`Find the area enclosed by the curve $5x^2+6xy+5y^2=8$.`,
-      hints: [String.raw`Turn the axes through $45^\circ$. What do $x^2+y^2$ and $xy$ become?`],
+      hints: [String.raw`Which turn of the axes removes the $xy$ term, and what does the curve become?`],
       answer: "2pi",
       solution: String.raw`Turn the axes through $45^\circ$: $x=\frac{X-Y}{\sqrt2}$, $y=\frac{X+Y}{\sqrt2}$. Then $x^2+y^2=X^2+Y^2$ and $xy=\frac{X^2-Y^2}2$, so the curve is $8X^2+2Y^2=8$, or $X^2+\frac{Y^2}4=1$. A turn keeps areas ($\det R_\theta=1$), and by {{ref:ex-ellipse}} this ellipse, with semi-axes $1$ and $2$, encloses $2\pi$.`
     },
@@ -839,12 +839,12 @@ The sum is $260+580+328=1168$.`
     "rp-center": {
       kind: "practice", proof: true,
       problem: String.raw`Prove that a $2\times2$ matrix that commutes with every $2\times2$ matrix is a multiple of $I$.`,
-      hints: [String.raw`Try the two matrices $\begin{pmatrix}1&0\\0&0\end{pmatrix}$ and $\begin{pmatrix}0&1\\0&0\end{pmatrix}$.`],
+      hints: [String.raw`Which simple matrices, with a single nonzero entry, would force the entries of $A$ by commuting with it?`],
       solution: String.raw`Let $A=\begin{pmatrix}a&b\\c&d\end{pmatrix}$ and $E=\begin{pmatrix}1&0\\0&0\end{pmatrix}$. Then $AE=\begin{pmatrix}a&0\\c&0\end{pmatrix}$ and $EA=\begin{pmatrix}a&b\\0&0\end{pmatrix}$, so $AE=EA$ forces $b=c=0$. With $N=\begin{pmatrix}0&1\\0&0\end{pmatrix}$, $AN=\begin{pmatrix}0&a\\0&0\end{pmatrix}$ and $NA=\begin{pmatrix}0&d\\0&0\end{pmatrix}$, so $a=d$. Hence $A=aI$. Conversely every $aI$ commutes with every matrix. $\square$`
     },
     "ch-amc22": {
       kind: "practice", slug: "2022-amc-10b-18",
-      hints: [String.raw`Count the systems with only the zero solution: the three rows, as vectors, must not lie in one plane through the origin. Choose the rows one at a time.`, String.raw`Once two different nonzero rows are chosen, which vectors with entries $0$ and $1$ lie in the plane they span?`],
+      hints: [String.raw`Is it easier to count the systems with only the zero solution? When do three rows, as vectors, give only that?`, String.raw`Once two different nonzero rows are chosen, which vectors with entries $0$ and $1$ lie in the plane they span?`],
       answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`By A2.21.6, a nonzero solution exists exactly when the three rows, as vectors in space, lie in a plane through the origin (or a line). Count the other systems. The first row is any of the $7$ nonzero vectors, and the second is any of the $6$ others. The two span a plane, and the third row must avoid the $0$–$1$ vectors in it: $\mathbf 0$, the two rows, and in most cases exactly one more. If the rows have disjoint supports (the positions of their ones), the fourth is their sum; if one support contains the other, it is their difference. Only when both rows have two ones and share one position, such as $(1,1,0)$ and $(0,1,1)$, is there no fourth vector: then $\alpha\mathbf r_1+\beta\mathbf r_2$ has entries $\alpha$, $\alpha+\beta$, $\beta$, which are $0$ or $1$ only for the three obvious choices. There are $6$ such ordered pairs and $42-6=36$ others, so
 $$6\cdot(8-3)+36\cdot(8-4)=30+144=174$$
@@ -852,7 +852,7 @@ systems have only the zero solution, and $2^9-174=338$ have another: (B).`
     },
     "ch-aime11": {
       kind: "practice", slug: "2011-aime-ii-11",
-      hints: [String.raw`Expand $D_n$ along its first row. The second minor has a single nonzero entry in its first column.`, String.raw`You should get $D_n=10D_{n-1}-9D_{n-2}$. Solve it as in A2.10.4.`],
+      hints: [String.raw`What does $D_n$ become when expanded along its first row? Look at the first column of the second minor.`, String.raw`What recurrence links $D_n$ to $D_{n-1}$ and $D_{n-2}$, and what closed form does it have?`],
       answer: "73", prompt: "Enter the integer answer.",
       solution: String.raw`Expanding along the first row, $D_n=10D_{n-1}-3C$, where $C$ is the determinant left after deleting row $1$ and column $2$. Its first column is $3,0,0,\dots$, so $C=3D_{n-2}$. Hence $D_n=10D_{n-1}-9D_{n-2}$, with $D_1=10$ and $D_2=100-9=91$. The characteristic roots are $1$ and $9$, and $D_n=\frac{9^{n+1}-1}8$ fits both starting values. So $8D_n+1=9^{n+1}$, and
 $$\sum_{n\ge1}\frac1{9^{n+1}}=\frac{1/81}{1-1/9}=\frac1{72}.$$
@@ -860,7 +860,7 @@ The answer is $1+72=73$.`
     },
     "ch-pumac20": {
       kind: "practice", slug: "2020-pumac-division-a-algebra-1",
-      hints: [String.raw`Composing $\frac{px+q}{rx+s}$ with $\frac{p'x+q'}{r'x+s'}$ gives a fraction whose coefficients are the entries of a product of matrices.`, String.raw`$f^3$ is the identity when $M^3$ is a multiple of $I$. Use $M^2=tM-\Delta I$ to write $M^3$.`],
+      hints: [String.raw`When two functions of the form $\frac{px+q}{rx+s}$ are composed, how are the new coefficients related to the old ones?`, String.raw`For which matrices $M$ does $M^3$ give the identity function? How can $M^3$ be written with $M$ and $I$ alone?`],
       answer: "7", prompt: "Enter the integer answer.",
       solution: String.raw`Substituting $\frac{p'x+q'}{r'x+s'}$ into $\frac{px+q}{rx+s}$ and clearing the inner denominator gives $\frac{(pp'+qr')x+(pq'+qs')}{(rp'+sr')x+(rq'+ss')}$, whose coefficients are those of $\begin{pmatrix}p&q\\r&s\end{pmatrix}\begin{pmatrix}p'&q'\\r'&s'\end{pmatrix}$. So $f^3$ comes from $M^3$ with $M=\begin{pmatrix}1&a\\1&b\end{pmatrix}$, and $f^3(x)=x$ for all $x$ exactly when $M^3$ is a nonzero multiple of $I$. By {{ref:thm-ch}}, with $t=1+b$ and $\Delta=b-a$,
 $$M^3=(t^2-\Delta)M-t\Delta I.$$
@@ -868,7 +868,7 @@ $M$ is not a multiple of $I$ (its lower left entry is $1$), so we need $t^2=\Del
     },
     "ch-aime20": {
       kind: "practice", slug: "2020-aime-i-8",
-      hints: [String.raw`Each day's walk is the previous one turned through $60^\circ$ and halved: a fixed matrix $M$ applied to it.`, String.raw`The total walk is $(I+M+M^2+\cdots)\mathbf w_1$. What is this sum, if $M^n\to O$?`],
+      hints: [String.raw`How is each day's walk related to the walk of the day before? Which matrix does that?`, String.raw`The total walk is $(I+M+M^2+\cdots)\mathbf w_1$. What is this sum, if $M^n\to O$?`],
       answer: "103", prompt: "Enter the integer answer.",
       solution: String.raw`Day $n$'s walk is $\mathbf w_n=M^{n-1}\mathbf w_1$ with $\mathbf w_1=(5,0)$ and $M=\frac12R_{60^\circ}$. The partial sums satisfy $(I-M)(I+M+\cdots+M^{n-1})=I-M^n$, and $M^n=2^{-n}R_{60n^\circ}$ tends to $O$, so $P=(I-M)^{-1}\mathbf w_1$. Here
 $$I-M=\begin{pmatrix}\frac34&\frac{\sqrt3}4\\-\frac{\sqrt3}4&\frac34\end{pmatrix},$$
@@ -878,7 +878,7 @@ $I-M$ is $\sqrt{3/4}$ times a rotation, so $|(I-M)^{-1}\mathbf w_1|^2=\frac{|\ma
     "ch-pell": {
       kind: "practice", proof: true,
       problem: String.raw`Let $a_0=1$, $b_0=0$, and $a_{n+1}=a_n+2b_n$, $b_{n+1}=a_n+b_n$. Prove that $a_n^2-2b_n^2=(-1)^n$ for every $n\ge0$.`,
-      hints: [String.raw`Write the step as a matrix $M$. Find a $2\times2$ matrix built from $a_n$ and $b_n$ whose determinant is $a_n^2-2b_n^2$, and show that it is $M^n$.`],
+      hints: [String.raw`Which matrix $M$ takes $(a_n,b_n)$ to $(a_{n+1},b_{n+1})$? Is there a matrix built from $a_n$ and $b_n$, with determinant $a_n^2-2b_n^2$, that could equal $M^n$?`],
       solution: String.raw`Let $M=\begin{pmatrix}1&2\\1&1\end{pmatrix}$, so $(a_{n+1},b_{n+1})=M(a_n,b_n)$. We claim $M^n=\begin{pmatrix}a_n&2b_n\\b_n&a_n\end{pmatrix}$. This holds for $n=0$. If it holds for $n$, then
 $$\begin{aligned}M^{n+1}=MM^n&=\begin{pmatrix}a_n+2b_n&2b_n+2a_n\\a_n+b_n&2b_n+a_n\end{pmatrix}\\&=\begin{pmatrix}a_{n+1}&2b_{n+1}\\b_{n+1}&a_{n+1}\end{pmatrix}.\end{aligned}$$
 Taking determinants, $a_n^2-2b_n^2=\det(M^n)=(\det M)^n=(-1)^n$ by {{ref:thm-detprod}}. $\square$ (So $\frac{a_n}{b_n}$, namely $1,\frac32,\frac75,\frac{17}{12},\dots$, are fractions whose squares are within $\frac1{b_n^2}$ of $2$.)`

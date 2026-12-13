@@ -649,7 +649,7 @@ choice (E).`
     "r-own-abs": {
       kind: "practice",
       problem: String.raw`For which real number $k$ does the equation $\left|x^2-6|x|+5\right|=k$ have exactly three real solutions?`,
-      hints: [String.raw`Is the left side an even function, an odd function, or neither?`],
+      hints: [String.raw`What symmetry does the set of solutions have?`],
       answer: "5", prompt: "Enter the value.",
       solution: String.raw`The left side $g(x)$ is an even function ({{ref:thm-absgraph}}, part 2), so nonzero solutions come in pairs $\pm x$. An odd number of solutions forces $x=0$ to be one of them, so $k=g(0)=5$. Then for $x>0$: $(x-1)(x-5)=5$ gives $x^2-6x=0$, so $x=6$; and $(x-1)(x-5)=-5$ gives $x^2-6x+10=0$, with no real roots. The solutions are $0$ and $\pm6$: exactly three. So $k=5$.`
     },
@@ -742,7 +742,7 @@ $y$ is an integer exactly when the odd number $2j+1\le1999$ divides $4050=2\cdot
     },
     "ch-aime85": {
       kind: "practice", slug: "1985-aime-10",
-      hints: [String.raw`Compare $f\left(x+\tfrac12\right)$ with $f(x)$, where $f(x)$ is the given sum of floors.`],
+      hints: [String.raw`Over what length of $x$ does the sum of floors repeat its pattern, up to a shift?`],
       answer: "600", prompt: "Enter the integer answer.",
       solution: String.raw`Let $f(x)=\lfloor2x\rfloor+\lfloor4x\rfloor+\lfloor6x\rfloor+\lfloor8x\rfloor$. By {{ref:thm-floorprops}}, part 1, $f\left(x+\frac12\right)=f(x)+1+2+3+4=f(x)+10$. So it is enough to know the values on $\left[0,\frac12\right)$. There $f$ is a nondecreasing staircase starting at $0$, which jumps where $2x$, $4x$, $6x$ or $8x$ is an integer: at $\frac18,\frac16,\frac14,\frac13,\frac38$. Its values are
 $$0,\ 1,\ 2,\ 4,\ 5,\ 6$$

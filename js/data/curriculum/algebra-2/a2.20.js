@@ -507,7 +507,7 @@ so $p+q=3$.`
     },
     "p-hmmt09": {
       kind: "practice", slug: "2009-hmmt-february-algebra-2",
-      hints: [String.raw`The coefficient of $x^k$ is $\binom{2009}ki^k$. Which ones are real, and what does putting $x=1$ do to them?`],
+      hints: [String.raw`Which coefficients $\binom{2009}ki^k$ are real? How can their sum be read from one value of the polynomial?`],
       answer: "1004", prompt: "Enter the integer answer.",
       solution: String.raw`The coefficient of $x^k$ is $\binom{2009}ki^k$: real for even $k$, purely imaginary for odd $k$. So the sum of the real coefficients is the real part of the sum of all of them, $\operatorname{Re}(1+i)^{2009}$. Now $(1+i)^{2009}=2^{2009/2}\left(\cos(2009\cdot45^\circ)+i\sin(2009\cdot45^\circ)\right)$, and $2009\cdot45=251\cdot360+45$, so
 $$(1+i)^{2009}=2^{2009/2}\cdot\frac{1+i}{\sqrt2}=2^{1004}(1+i).$$
@@ -515,7 +515,7 @@ So $S=2^{1004}$ and $\log_2S=1004$.`
     },
     "p-amc24": {
       kind: "practice", slug: "2024-amc-12b-12",
-      hints: [String.raw`Split the quadrilateral along the diagonal from $0$ to $z^2$. What are the two angles at $0$?`],
+      hints: [String.raw`Which diagonal cuts the quadrilateral into two triangles with a vertex at $0$? What are their angles there?`],
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Write $z=2\left(\cos\theta+i\sin\theta\right)$; $\operatorname{Re}z>1$ means $0<\theta<60^\circ$. Then $z$, $z^2$, $z^3$ are at distances $2$, $4$, $8$ from $0$ and angles $\theta$, $2\theta$, $3\theta$, with $3\theta<180^\circ$, so the quadrilateral is the triangles $0zz^2$ and $0z^2z^3$, each with angle $\theta$ at $0$:
 $$\frac12\cdot2\cdot4\sin\theta+\frac12\cdot4\cdot8\sin\theta=20\sin\theta=15.$$
@@ -534,7 +534,7 @@ $$6\cdot\frac{\sqrt3}4\sqrt[3]{12\cdot18}=\frac{3\sqrt3}2\cdot6=9\sqrt3.$$`
     },
     "p-amc18b": {
       kind: "practice", slug: "2018-amc-12b-16",
-      hints: [String.raw`Join the center to the three vertices. How do the three central angles determine the area?`],
+      hints: [String.raw`With the center joined to the three vertices, how do the three central angles determine the area?`],
       answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`The solutions are $z=-6+\sqrt3\left(\cos45k^\circ+i\sin45k^\circ\right)$: a regular octagon with circumradius $R=\sqrt3$ about $-6$. Join the center to $A$, $B$, $C$; the arcs between consecutive chosen vertices are $45^\circ$ times positive integers $p,q,r$ with $p+q+r=8$. Each piece is an isosceles triangle with legs $R$ and apex angle $45p^\circ$, of area $\frac12R^2\sin45p^\circ$, and an apex angle over $180^\circ$ gives a negative sine, which subtracts the piece when the center is outside the triangle. So the area is $\frac32\left(\sin45p^\circ+\sin45q^\circ+\sin45r^\circ\right)$. Over $(p,q,r)=(1,1,6),(1,2,5),(1,3,4),(2,2,4),(2,3,3)$ the sums are $\sqrt2-1$, $1$, $\sqrt2$, $2$, $1+\sqrt2$. The least is $\sqrt2-1$, three consecutive vertices, with area $\frac32\sqrt2-\frac32$: (B).`
     },
@@ -588,7 +588,7 @@ $$\left(-3^{1005}-1\right)x-2\cdot3^{1005}-1.$$`
     },
     "p-hmmtn17": {
       kind: "practice", slug: "2017-hmmt-november-general-5",
-      hints: [String.raw`Multiply $a+b\omega+c\omega^2$ by its conjugate $a+b\omega^2+c\omega$.`, String.raw`The square of the modulus is $x^2+xy+y^2$ with $x=a-b$ and $y=b-c$. Which small values can it take?`],
+      hints: [String.raw`What is the squared modulus, written as the number times its conjugate?`, String.raw`Written with $a-b$ and $b-c$, which small values can the squared modulus take for integers?`],
       answer: "sqrt(3)", prompt: "Enter the exact value.",
       solution: String.raw`By {{ref:thm-conj}}, with $\bar\omega=\omega^2$ and $\omega+\omega^2=-1$,
 $$\begin{aligned}&\left|a+b\omega+c\omega^2\right|^2\\&=\left(a+b\omega+c\omega^2\right)\left(a+b\omega^2+c\omega\right)\\&=a^2+b^2+c^2-ab-bc-ca.\end{aligned}$$
@@ -601,7 +601,7 @@ With $x=a-b$ and $y=b-c$ this is $x^2+xy+y^2=\frac12\left(x^2+y^2+(x+y)^2\right)
     },
     "p-pumac21": {
       kind: "practice", slug: "2021-pumac-division-a-algebra-3",
-      hints: [String.raw`Multiply $f(x)$ by $1-x$. What is left at a fifth root of unity?`],
+      hints: [String.raw`What is $(1-x)f(x)$, and what is left of it at a fifth root of unity?`],
       answer: "125", prompt: "Enter the integer answer.",
       solution: String.raw`Multiplying out, $(1-x)f(x)=1+x+x^2+x^3+x^4-5x^5$. At $x=\zeta^k$ with $1\le k\le4$, the first five terms add to $0$ ({{ref:thm-cancel}}) and $x^5=1$, so $f\left(\zeta^k\right)=\frac{-5}{1-\zeta^k}$. By A2.20.4, $\prod_{k=1}^4\left(1-\zeta^k\right)=5$, so the product is $\frac{(-5)^4}5=125$.`
     },
@@ -648,7 +648,7 @@ $$\begin{aligned}\sum_{n\ge0}\frac{a_nb_n}{7^n}&=\frac12\operatorname{Im}\frac1{
     },
     "p-amc05": {
       kind: "practice", slug: "2005-amc-12b-22",
-      hints: [String.raw`Every $z_n$ has modulus $1$, so $\overline{z_n}=\frac1{z_n}$. Write $z_{n+1}$ without the conjugate.`],
+      hints: [String.raw`What is the modulus of every $z_n$, and what does that make $\overline{z_n}$?`],
       answer: "E", prompt: "Enter the letter of your choice.",
       solution: String.raw`Each step keeps the modulus $1$, so $\overline{z_n}=\frac1{z_n}$ and $z_{n+1}=iz_n^2$. By induction $z_n=i^{2^n-1}z_0^{2^n}$: the step gives $i\cdot i^{2^{n+1}-2}z_0^{2^{n+1}}$. So $z_{2005}=1$ says $z_0^{2^{2005}}=i^{1-2^{2005}}$, a fixed number of modulus $1$. By {{ref:thm-roots}} there are exactly $2^{2005}$ such $z_0$, all of modulus $1$: (E).`
     },
@@ -659,7 +659,7 @@ $$\begin{aligned}\sum_{n\ge0}\frac{a_nb_n}{7^n}&=\frac12\operatorname{Im}\frac1{
     },
     "p-chmmc22": {
       kind: "practice", slug: "2022-chmmc-individual-6",
-      hints: [String.raw`Combine the two sequences into $c_n=a_n+ib_n$. What is the recurrence for $c_n$?`, String.raw`$c_n$ is a power of $1+i$. The ratio $\frac{a_n}{b_n}$ depends only on the exponent modulo $8$.`],
+      hints: [String.raw`The two rules look like the real and imaginary parts of a product. What recurrence does $a_n+ib_n$ satisfy?`, String.raw`Of which number is $a_n+ib_n$ a power? What does $\frac{a_n}{b_n}$ depend on?`],
       answer: "675", prompt: "Enter the integer answer.",
       solution: String.raw`With $c_n=a_n+ib_n$, the two rules say exactly $c_n=c_{n-1}c_{n-2}$, and $c_1=c_2=1+i$. So $c_n=(1+i)^{F_n}$, where $F_1=F_2=1$, $F_n=F_{n-1}+F_{n-2}$ are the Fibonacci numbers, and $c_n=2^{F_n/2}e^{iF_n\pi/4}$. Then $\frac{a_n}{b_n}=\cot\frac{F_n\pi}4$ when $b_n\ne0$: it is $1$ if $F_n\equiv1\pmod4$, $0$ if $F_n\equiv2$, $-1$ if $F_n\equiv3$, and $b_n=0$ if $F_n\equiv0$. Modulo $4$ the Fibonacci numbers repeat $1,1,2,3,1,0$ with period $6$, contributing $1+1+0-1+1=2$ per period. Since $2023=6\cdot337+1$, the sum is $2\cdot337+1=675$.`
     },
@@ -700,7 +700,7 @@ $$\begin{aligned}\sum_{n\ge0}\frac{a_nb_n}{7^n}&=\frac12\operatorname{Im}\frac1{
     },
     "r-amc21b": {
       kind: "practice", slug: "2021-spring-amc-12b-18",
-      hints: [String.raw`Write every modulus as a product with a conjugate and collect the terms as two squares of real numbers.`],
+      hints: [String.raw`With each squared modulus written as a number times its conjugate, can the equation be arranged as a sum of squares of real numbers?`],
       answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`With $|w|^2=w\bar w$ and $z^2+\bar z^2=(z+\bar z)^2-2z\bar z$, moving everything to one side gives
 $$\left(z\bar z-6\right)^2+\left(z+\bar z+2\right)^2=0.$$
@@ -718,13 +718,13 @@ Both are squares of real numbers, so $|z|^2=6$ and $z+\bar z=-2$. Then $\frac6z=
     },
     "r-mmaths23": {
       kind: "practice", slug: "2023-mmaths-individual-6",
-      hints: [String.raw`For fixed $i$, compare the terms for $j$ and $2023-j$.`],
+      hints: [String.raw`For fixed $i$, how are the terms for $j$ and $2023-j$ related?`],
       answer: "1011", prompt: "Enter the integer answer.",
       solution: String.raw`Let $N=2023$. For fixed $i$, $\cos\frac{i(N-j)\pi}N=\cos\left(i\pi-\frac{ij\pi}N\right)=(-1)^i\cos\frac{ij\pi}N$. For odd $i$ the terms for $j$ and $N-j$ cancel, so the inner sum is $0$. For even $i=2m$, the inner sum is the real part of $\sum_{j=1}^{N-1}\zeta^{mj}$ with $\zeta=e^{2\pi i/N}$, and by {{ref:thm-cancel}} that is $0-1=-1$, since $N$ does not divide $m$. There are $1011$ even $i$, so the double sum is $-1011$ and its absolute value is $1011$.`
     },
     "r-amc23a": {
       kind: "practice", slug: "2023-amc-12a-16",
-      hints: [String.raw`Complete the square: $1+z+z^2=\left(z+\frac12\right)^2+\frac34$.`],
+      hints: [String.raw`Which shift of $z$ turns $1+z+z^2$ into a square plus a constant, without changing the imaginary part?`],
       answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`Let $w=z+\frac12=u+vi$, with the same imaginary part as $z$. Then $1+z+z^2=w^2+\frac34$, and with $p=u^2\ge0$,
 $$\begin{aligned}\left|w^2+\tfrac34\right|^2&=\left(p-v^2+\tfrac34\right)^2+4pv^2\\&=p^2+2p\left(v^2+\tfrac34\right)+\left(v^2-\tfrac34\right)^2.\end{aligned}$$
@@ -744,7 +744,7 @@ Multiplying by $\omega^2$ (which is not $0$, so nothing is lost) and using $\ome
     },
     "ch-aime96": {
       kind: "practice", slug: "1996-aime-11",
-      hints: [String.raw`Look for the factor $z^2-z+1$, whose roots satisfy $z^3=-1$.`, String.raw`The other factor is $z^4+z^3+z^2+z+1$. Which roots of unity are its roots?`],
+      hints: [String.raw`Does the polynomial factor into two pieces whose roots are roots of unity?`, String.raw`One factor is $z^4+z^3+z^2+z+1$. Which roots of unity are its roots, and what is the other factor?`],
       answer: "276", prompt: "Enter the integer answer.",
       solution: String.raw`Multiplying out checks that
 $$\begin{aligned}&z^6+z^4+z^3+z^2+1\\&=\left(z^2-z+1\right)\left(z^4+z^3+z^2+z+1\right).\end{aligned}$$
@@ -752,25 +752,25 @@ The roots of $z^2-z+1$ divide $z^3+1=(z+1)\left(z^2-z+1\right)$, so they are $e^
     },
     "ch-amc19a21": {
       kind: "practice", slug: "2019-amc-12a-21",
-      hints: [String.raw`$z^8=1$. What is $k^2$ modulo $8$?`, String.raw`For $|z|=1$, the second factor is the conjugate of the first.`],
+      hints: [String.raw`Which power of $z$ is $1$, and what does that make of the exponents $k^2$?`, String.raw`How is the second factor related to the first when $|z|=1$?`],
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`$z=e^{i\pi/4}$, so $z^8=1$ and only $k^2\bmod8$ matters: it is $1$ for odd $k$, $4$ for $k\equiv2\pmod4$ and $0$ for $k\equiv0\pmod4$. For $k=1,\dots,12$ the first factor is $6z+3z^4+3=6z-3+3=6z$. Since $\frac1{z^m}=\overline{z^m}$, the second factor is its conjugate, $6\bar z$. The product is $36|z|^2=36$: (C).`
     },
     "ch-amc08": {
       kind: "practice", slug: "2008-amc-12a-23",
-      hints: [String.raw`The coefficients $1,4,6,4,1$ suggest a fourth power. Expand $(z+i)^4$.`, String.raw`The four solutions are a square. What is its circumradius?`],
+      hints: [String.raw`Where have you seen the coefficients $1,4,6,4,1$? Which fourth power does the left side resemble?`, String.raw`The four solutions are a square. What is its circumradius?`],
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`$(z+i)^4=z^4+4iz^3-6z^2-4iz+1$, so the equation is $(z+i)^4=1+i$. The four values of $z+i$ are the fourth roots of $1+i=\sqrt2e^{i\pi/4}$: a square with circumradius $R=2^{1/8}$, moved by $-i$. Its area is $2R^2=2\cdot2^{1/4}=2^{5/4}$: (D).`
     },
     "ch-aime22": {
       kind: "practice", slug: "2022-aime-i-4",
-      hints: [String.raw`Write $i$, $w$ and $z$ as $e^{i\theta}$. The equation becomes a congruence between angles.`, String.raw`For each $s$, which residue must $r$ have modulo $12$?`],
+      hints: [String.raw`Where do $i$, $w$ and $z$ lie on the unit circle, and what does the equation say about their angles?`, String.raw`For each $s$, which residue must $r$ have modulo $12$?`],
       answer: "834", prompt: "Enter the integer answer.",
       solution: String.raw`$i=e^{i\cdot90^\circ}$, $w=e^{i\cdot30^\circ}$ and $z=e^{i\cdot120^\circ}$, so the equation says $90+30r\equiv120s\pmod{360}$, that is $r\equiv4s-3\pmod{12}$. For $s\equiv1,2,0\pmod3$ this is $r\equiv1,5,9\pmod{12}$. Up to $100$ there are $9$ values of $r\equiv1$ and $8$ each of $r\equiv5$ and $r\equiv9$, and there are $34$, $33$, $33$ values of $s$ in the three classes. The count is $34\cdot9+33\cdot8+33\cdot8=834$.`
     },
     "ch-pumac10": {
       kind: "practice", slug: "2010-pumac-division-a-algebra-7",
-      hints: [String.raw`$\sin2k^\circ=\sin\frac{k\pi}{90}$, and $2\sin\frac{k\pi}{90}$ is the chord from $1$ to a $90$th root of unity. A2.20.4 multiplies those chords.`, String.raw`Pair $k$ with $90-k$.`],
+      hints: [String.raw`How is $2\sin\frac{k\pi}{90}$ related to the $90$th roots of unity?`, String.raw`How are the sines for $k$ and $90-k$ related?`],
       answer: "192", prompt: "Enter the integer answer.",
       solution: String.raw`Let $\zeta=e^{2\pi i/90}$. By A2.20.4, $\prod_{k=1}^{89}\left|1-\zeta^k\right|=90$, and $\left|1-\zeta^k\right|=2\sin\frac{k\pi}{90}$ (the chord subtending the angle $\frac{2k\pi}{90}$ at the center), so $\prod_{k=1}^{89}\sin\frac{k\pi}{90}=\frac{90}{2^{89}}$. Since $\sin\frac{(90-k)\pi}{90}=\sin\frac{k\pi}{90}$ and $\sin\frac\pi2=1$, this product is $P^2$ with $P=\prod_{k=1}^{44}\sin2k^\circ>0$. So
 $$P=\frac{\sqrt{90}}{2^{89/2}}=\frac{3\sqrt{10}}{2^{44}\sqrt2}=\frac{3\sqrt5}{2^{44}}=\frac{192\sqrt5}{2^{50}},$$
@@ -778,7 +778,7 @@ and multiplying by $\sin90^\circ=1$ changes nothing: $p=192$.`
     },
     "ch-chmmc12": {
       kind: "practice", slug: "2012-chmmc-fall-individual-6",
-      hints: [String.raw`Place the points at the $n$th roots of unity. What is the product of the distances from one point to all the others?`, String.raw`Multiplying over all the points counts each pair twice. When is the result rational?`],
+      hints: [String.raw`If the points are the $n$th roots of unity, what is the product of the distances from one point to all the others?`, String.raw`Multiplying over all the points counts each pair twice. When is the result rational?`],
       answer: "1027", prompt: "Enter the integer answer.",
       solution: String.raw`Rotations do not change distances, so place the points at the $n$th roots of unity. From $1$ the distances multiply to $\prod_{k=1}^{n-1}\left|1-\zeta^k\right|=n$ (A2.20.4), and by symmetry the same holds from every point. Multiplying over all $n$ points counts each pair twice, so the requested product is $\sqrt{n^n}=n^{n/2}$. For even $n$ this is an integer. For odd $n$ it is $n^{(n-1)/2}\sqrt n$, rational exactly when $n$ is a perfect square. From $2$ to $2013$ there are $1006$ even numbers and $21$ odd squares, $3^2,5^2,\dots,43^2$, so the answer is $1027$. (The contest's published answer, $21$, left out the even $n$.)`
     }

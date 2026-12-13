@@ -320,7 +320,7 @@ __The range.__ $\frac{s^2-4s}2=\frac{(s-2)^2-4}2$ on $[0,12]$ runs from $-2$ (at
     },
     "p-pumac13": {
       kind: "practice", slug: "2013-pumac-division-a-algebra-5",
-      hints: [String.raw`Write the condition in terms of $S=x+y+z=25-w$ and a sum of squares. Which shifts of $y$ and $z$ remove the terms $2y+2z$?`],
+      hints: [String.raw`How is $xy+yz+zx$ related to $x^2+y^2+z^2$ and $(x+y+z)^2$, with $x+y+z=25-w$? Which squares do the terms $2y+2z$ suggest?`],
       answer: "27", prompt: "Enter $w_1+w_2$.",
       solution: String.raw`__Rewrite.__ Let $S=x+y+z=25-w$. Since $xy+yz+zx=\frac{S^2-(x^2+y^2+z^2)}2$, the condition becomes
 $$x^2+y^2+z^2+4y+4z=S^2+2wS-386,$$
@@ -380,7 +380,7 @@ Equality needs $d:e:f=3:4:5$, that is, $d=\frac{18}{25}$, $e=\frac{24}{25}$, $f=
     },
     "p-pumac10": {
       kind: "practice", slug: "2010-pumac-division-b-geometry-8",
-      hints: [String.raw`The areas of $PBC$, $PCA$, $PAB$ add up to the area of $ABC$. Write each term as a square over a positive denominator whose sum you know.`],
+      hints: [String.raw`What fixed quantity do $PD$, $PE$, $PF$ satisfy together? Look at the three triangles with vertex $P$.`],
       answer: "600", prompt: "Enter abc.",
       solution: String.raw`__The constraint.__ Let $K$ be the area. Heron's formula with $s=12$ gives $K=\sqrt{12\cdot5\cdot4\cdot3}=12\sqrt5$, and the three small triangles give $8\cdot PD+9\cdot PE+7\cdot PF=2K=24\sqrt5$.
 
@@ -442,7 +442,7 @@ so $\lvert x+y+z\rvert\le3^{3/4}$, with equality when $\lvert x\rvert=\lvert y\r
     },
     "p-smt18": {
       kind: "practice", slug: "2018-smt-algebra-7",
-      hints: [String.raw`Split $x^2$, $6xy$, $12yz$ and $4z^2$ into two equal parts each, and keep $18y^2$ whole. What is the product of the nine parts?`],
+      hints: [String.raw`Into which equal parts can the five terms be split, so that the product of all the parts is a power of $xyz$?`],
       answer: "18", prompt: "Enter the minimum.",
       solution: String.raw`__Choose the parts.__ The product of the parts must be a power of $xyz$. Splitting $x^2$, $6xy$, $12yz$, $4z^2$ into halves and keeping $18y^2$ gives nine parts with product
 $$\begin{aligned}&\frac{x^4}4\cdot9x^2y^2\cdot18y^2\cdot36y^2z^2\cdot4z^4\\&\quad=5832(xyz)^6=5832\cdot\frac{64}{729}=512.\end{aligned}$$
@@ -593,14 +593,14 @@ So $u=1$, $v=2$, $w=3$: $x=2$, $y=6$, $z=12$, the only solution, and $x+2y+3z=50
     },
     "r-sq": {
       kind: "practice",
-      hints: [String.raw`Bound the sum of two squares by the square of a sum, then use $x+y=1$ on what remains.`],
+      hints: [String.raw`What is the sum of the two quantities being squared, and how small can it be?`],
       problem: String.raw`Positive numbers $x$ and $y$ satisfy $x+y=1$. Find the smallest value of $\left(x+\dfrac1y\right)^2+\left(y+\dfrac1x\right)^2$.`,
       answer: "25/2", prompt: "Enter a fraction.",
       solution: String.raw`By the quadratic-mean form, the sum is at least $\frac12\left(x+y+\frac1x+\frac1y\right)^2=\frac12\left(1+\frac1x+\frac1y\right)^2$. By the Engel form, $\frac1x+\frac1y\ge\frac4{x+y}=4$. So the sum is at least $\frac{25}2$, and both steps are equalities at $x=y=\frac12$.`
     },
     "r-umd22": {
       kind: "practice", slug: "2022-umd-hsmc-part-i-24",
-      hints: [String.raw`Combine the first two equations into a sum of two squares.`],
+      hints: [String.raw`Which combination of the first two equations has a sign you can control?`],
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`$(a-d)^2+(b+c)^2=a^2+b^2+c^2+d^2-2(ad-bc)=2-2=0$, so $d=a$ and $c=-b$. The third equation becomes $5a-b=5$, and $a^2+b^2=1$ gives $a^2+(5a-5)^2=1$, that is, $13a^2-25a+12=0$, so $a=1$ or $a=\frac{12}{13}$. The smaller is $\frac{12}{13}$, and $m+n=25$: choice (C).`
     },
@@ -616,7 +616,7 @@ So $u=1$, $v=2$, $w=3$: $x=2$, $y=6$, $z=12$, the only solution, and $x+2y+3z=50
     },
     "ch-pumac14": {
       kind: "practice", slug: "2014-pumac-division-a-algebra-7",
-      hints: [String.raw`For $t>0$, AM–GM on $u^3,t^3,t^3$ gives $u^3\ge3t^2u-2t^3$. Use it for each of $x$, $y$, $z$ with its own $t$.`, String.raw`Choose the three values of $t$ so that the coefficients of $x$, $y$, $z$ are in the ratio $2:1:3$, and so that equality happens at a point of the surface.`],
+      hints: [String.raw`Each cube can be bounded below by a linear function of its variable, touching at a point of your choice. What does AM–GM give for $u^3$ and two equal cubes?`, String.raw`Where must the three touching points be, for the linear parts to combine into a multiple of $2x+y+3z$, with equality at a point of the surface?`],
       answer: "35", prompt: "Enter $k^n+n$.",
       solution: String.raw`__Tangent bounds.__ For $t>0$, AM–GM on $u^3,t^3,t^3$ gives $u^3+2t^3\ge3t^2u$, with equality at $u=t$. With values $a,b,c$ for $x,y,z$:
 $$\begin{aligned}&x^3+2y^3+6z^3\\&\quad\ge3a^2x+6b^2y+18c^2z-2\left(a^3+2b^3+6c^3\right).\end{aligned}$$
@@ -628,7 +628,7 @@ __Compute $\mu$.__ $a=\sqrt{\frac{2\mu}3}$ and $b=c=\sqrt{\frac\mu6}$, so $a^3+2
     },
     "ch-pumac21": {
       kind: "practice", slug: "2021-pumac-division-a-algebra-4",
-      hints: [String.raw`Call the roots $\frac rq$, $r$, $rq$. Write $\lvert p(-1)\rvert$ in terms of $r$ alone.`],
+      hints: [String.raw`If the roots are $\frac rq$, $r$, $rq$, how much of $\lvert p(-1)\rvert$ is determined by $r$ and the sum $10$?`],
       answer: "2224", prompt: "Enter $m+n$.",
       solution: String.raw`__One variable.__ Let the roots be $\frac rq$, $r$, $rq$ with $r,q>0$; their sum is $r\left(q+1+\frac1q\right)=10$. Since $p(x)=(x-\frac rq)(x-r)(x-rq)$,
 $$\begin{aligned}\lvert p(-1)\rvert&=\left(1+\tfrac rq\right)(1+r)(1+rq)\\&=1+10+10r+r^3,\end{aligned}$$
@@ -638,7 +638,7 @@ Now $q+\frac1q\ge2$, so $10\ge3r$ and $r\le\frac{10}3$; the expression increases
     },
     "ch-cmimc16": {
       kind: "practice", slug: "2016-cmimc-algebra-7",
-      hints: [String.raw`Add the three equations. What do they say about $ab+ac+ad+bc+bd+cd$, and so about $a^2+b^2+c^2+d^2$ in terms of $s=a+b+c+d$?`],
+      hints: [String.raw`What do the three equations say together about the pairwise products, and so about $a^2+b^2+c^2+d^2$ in terms of $s=a+b+c+d$?`],
       answer: "214", prompt: "Enter the smallest value.",
       solution: String.raw`__The sum of squares.__ Each product such as $(a+b)(c+d)$ contains four of the six pairwise products, and the three products together contain each pair twice. So the pairwise products add up to $\frac{143+150+169}2=231$, and with $s=a+b+c+d$, $a^2+b^2+c^2+d^2=s^2-462$.
 
@@ -658,7 +658,7 @@ The products cannot all be equal, since $13824$ is not a fourth power; the const
     },
     "ch-smt11g": {
       kind: "practice", slug: "2011-smt-general-25",
-      hints: [String.raw`Look for a number $k$ with $ab+bc+cd\le k\left(a^2+b^2+c^2+d^2\right)$, by bounding each of $ab$, $bc$, $cd$ by a combination of squares.`, String.raw`Use $ab\le ka^2+\frac{b^2}{4k}$, $bc\le\frac{b^2+c^2}2$ and $cd\le\frac{c^2}{4k}+kd^2$. Which $k$ makes the four coefficients equal?`],
+      hints: [String.raw`Is there a constant $k$ with $ab+bc+cd\le k\left(a^2+b^2+c^2+d^2\right)$ for all reals, and equality possible?`, String.raw`Each of $ab$, $bc$, $cd$ is at most a weighted sum of two squares. Which weights make the four squares' coefficients equal?`],
       answer: "(sqrt(5)+1)/4", prompt: "Enter the exact value.",
       solution: String.raw`__The bounds.__ For $k>0$, $ka^2+\frac{b^2}{4k}-ab=\left(\sqrt ka-\frac b{2\sqrt k}\right)^2\ge0$. So
 $$\begin{gathered}ab\le ka^2+\tfrac{b^2}{4k},\qquad bc\le\tfrac{b^2+c^2}2,\\cd\le\tfrac{c^2}{4k}+kd^2.\end{gathered}$$
@@ -670,7 +670,7 @@ The three bounds are equalities when $b=2ka$, $c=b$ and $c=2kd$: for example $(a
     },
     "ch-smt24": {
       kind: "practice", slug: "2024-smt-algebra-8",
-      hints: [String.raw`Write $a_i^2=\sqrt{c_ia_i^3}\cdot\sqrt{\frac{a_i}{c_i}}$, where $c_i$ is the coefficient, and apply Cauchy–Schwarz.`, String.raw`The second factor is $\sum\frac{a_i}{c_i}$. Bound it with Cauchy–Schwarz once more, using $\sum a_i^2=1$.`],
+      hints: [String.raw`How can $\sum a_i^2$ be written as a sum of products, one factor of each involving $c_ia_i^3$?`, String.raw`What is left to bound after that, and what does $\sum a_i^2=1$ say about it?`],
       answer: "4sqrt(30)/5", prompt: "Enter the exact value.",
       solution: String.raw`Let $(c_1,c_2,c_3,c_4)=(6,8,12,24)$ and $T=\sum c_ia_i^3$.
 

@@ -882,7 +882,7 @@ __The numbers.__ On the line, $C$, $I$, $L$, $D$ come in this order, with $DI=DL
     "ch-aime01": {
       kind: "practice", slug: "2001-aime-i-7",
       hints: [
-        String.raw`Triangle $ADE$ is similar to $ABC$, and $DE$ is at distance $r$ from $BC$. Compare the heights from $A$.`,
+        String.raw`Triangle $ADE$ is similar to $ABC$. How do their heights from $A$ differ?`,
         String.raw`How can $\frac r{h_a}$ be expressed through the area of the triangle?`
       ],
       answer: "923", prompt: "Enter $m+n$.",

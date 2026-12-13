@@ -256,7 +256,7 @@ The probability is $\frac{252+720}{4096}=\frac{972}{4096}=\frac{243}{1024}$, so 
     "rv-pumac17": {
       kind: "review", slug: "2017-pumac-division-a-combinatorics-6", uses: ["C2.9", "C2.10", "C2.3"],
       answer: "13446", prompt: "Enter $n$.",
-      hints: [String.raw`The number of steps forward is binomial. Write $E_n$ as a sum over that number, and look for an identity that removes the $\frac1{k+1}$.`],
+      hints: [String.raw`How is the number of steps forward distributed? In the sum for $E_n$, can the factor $\frac1{k+1}$ be absorbed into the binomial coefficient?`],
       solution: String.raw`After $n$ steps Jackson has moved forward a {{go:C2.9:thm-binom|binomial}} number $X$ of times, and $d_n=1+X$. The expectation of $\frac1{1+X}$ is a sum with $\frac1{k+1}$ in each term, and the {{go:C2.3:thm-chair|committee–chair identity}} in the form $\frac1{k+1}\binom nk=\frac1{n+1}\binom{n+1}{k+1}$ turns it into a binomial sum that adds up.
 
 With $p=0.15$ and $q=0.85$, by the {{go:C2.10:def-exp|definition of expected value}},
@@ -268,7 +268,7 @@ For $n$ in the thousands, $0.85^{n+1}$ is far below $10^{-900}$, so $\frac1{E_n}
     "rv-pumac25": {
       kind: "review", slug: "2025-pumac-division-a-combinatorics-3", uses: ["C2.4", "C2.11"],
       answer: "12", prompt: "Enter the number of squares.",
-      hints: [String.raw`Color the board like a checkerboard, with the corners black. If the squares other than the start can be covered by dominoes, which player can always answer a move?`, String.raw`If the start is white, take dominoes covering every square but one black square, and have Alice always move to the partner of the stone's square. Why can Bob never reach the uncovered square?`],
+      hints: [String.raw`In a checkerboard coloring with black corners, how many squares has each color? If the squares other than the start can be covered by dominoes, which player can always answer a move?`, String.raw`If the start is white, can Alice answer every move with a domino partner? Which square should the dominoes leave out, and why can Bob never reach it?`],
       solution: String.raw`A game on a board where each move goes to an adjacent square is played on the grid {{go:C2.11:def-graph|graph}}, and a strategy that always has an answer comes from pairing squares by dominoes, a {{go:C2.11:def-match|matching}}. Which player can use the pairing is decided by a coloring count ({{go:C2.4.4|Chapter C2.4}}).
 
 Color the board like a checkerboard with black corners: $13$ black squares and $12$ white. A domino covers one of each.
@@ -282,7 +282,7 @@ Alice wins exactly from the $12$ white squares.`
     "rv-pumac08": {
       kind: "review", slug: "2008-pumac-division-b-combinatorics-4", uses: ["C2.4", "C2.11"],
       answer: "4068434225296", prompt: "Enter the number of pairs.",
-      hints: [String.raw`Color the board like a checkerboard. Which pairs can never work?`, String.raw`For the other pairs, find a route through all the squares that returns to its start, moving between neighbors.`],
+      hints: [String.raw`In a checkerboard coloring, what does each domino cover? Which pairs can never work?`, String.raw`For the other pairs, is there one closed route through all the squares, moving between neighbors, that would settle every pair at once?`],
       solution: String.raw`A domino covers one square of each checkerboard color, the {{go:C2.4.4|coloring argument}}, so the colors of the removed squares are the first thing to check. That rules out half the pairs; for the rest a construction is needed, and a {{go:C2.11:def-ham|Hamilton cycle}} through all the squares gives one for every pair at once.
 
 __Necessary.__ The board has $2008\cdot2009$ squares, half of each color. If both removed squares had one color, the rest would have two more squares of the other color, and dominoes could not cover it. So the two squares have different colors.
@@ -294,7 +294,7 @@ So the pairs that work are exactly a black square with a white square: $\left(\f
     "rv-hmmtn26": {
       kind: "review", slug: "2026-hmmt-november-general-10", uses: ["C2.11", "C2.10"],
       answer: "4950/197", prompt: "Enter the expected number.",
-      hints: [String.raw`Show that the built tunnels contain no cycle. What does that say about the number of components?`, String.raw`Each city funds one tunnel. When are fewer than $100$ tunnels built?`],
+      hints: [String.raw`Can the built tunnels contain a cycle? What does the answer say about the number of components?`, String.raw`Each city funds one tunnel. When are fewer than $100$ tunnels built?`],
       solution: String.raw`The number of components of a graph is hard to reach directly, but for a {{go:C2.11:def-tree|forest}} it is the number of vertices minus the number of edges ({{go:C2.11:thm-forest|edges and components}}). So first show the built tunnels form a forest; then the expectation is about the number of tunnels, which {{go:C2.10:thm-ind|indicators}} handle.
 
 __No cycle.__ Suppose the built tunnels contained a cycle of $k$ cities and $k$ tunnels. Each tunnel on it is funded by one of its ends, and a city funds only one tunnel, so the $k$ cities fund the $k$ tunnels, one each. Going around the cycle, each city then funds the tunnel to the next city and not the one from the previous city, so each tunnel is cheaper than the one before it. Around the whole cycle this is impossible.

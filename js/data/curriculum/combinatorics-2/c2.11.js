@@ -1089,7 +1089,7 @@ $E=6$ forces $V=F=4$: the tetrahedron, with four vertices of degree $3$. $E=7$ w
     "r-hmmtnov17": {
       kind: "practice", slug: "2017-hmmt-november-general-10",
       answer: "49/64", prompt: "Enter the probability.",
-      hints: [String.raw`Count the tournaments with no $4$-cycle. Take a cyclic triangle $a\to b\to c\to a$ and another player $x$; if $a$ beat $x$, what must happen between $x$ and $b$?`],
+      hints: [String.raw`Which tournaments have no $4$-cycle? Given a cyclic triangle $a\to b\to c\to a$ and another player $x$ whom $a$ beat, what must happen between $x$ and $b$?`],
       solution: String.raw`Count the tournaments on the five players with no $4$-cycle.
 
 __No cyclic triangle.__ Then by {{ref:thm-transitive}} the tournament is a ranking, which has no cycle at all: $5!=120$.
@@ -1122,7 +1122,7 @@ The bound is attained for even $n$ by $K_{n/2,n/2}$, which is bipartite and so h
     "ch-cmimc19": {
       kind: "practice", slug: "2019-cmimc-combinatorics-and-computer-science-9",
       answer: "88", prompt: "Enter the minimum number of loops.",
-      hints: [String.raw`A triangle that is not monochromatic has exactly two corners where its two edges have different colors. Count such corners at each city.`],
+      hints: [String.raw`What does a triangle that is not monochromatic look like at its corners? How many such corners does each city have?`],
       solution: String.raw`__Counting mixed corners.__ Color each line by its company. A loop of three cities is a triangle. Call a corner of a triangle mixed if its two edges have different colors: a monochromatic triangle has no mixed corner, and every other triangle, which we call mixed, has exactly two. A city with $r$ lines of one company and $14-r$ of the other is the corner of $r(14-r)$ mixed pairs of edges. So
 $$\begin{aligned}&\#\text{mixed triangles}\\&\quad=\frac12\sum_v r_v(14-r_v).\end{aligned}$$
 
@@ -1133,7 +1133,7 @@ __Equality.__ The count is exact, so any coloring in which fourteen cities have 
     "ch-cmimc20": {
       kind: "practice", slug: "2020-cmimc-combinatorics-and-computer-science-7",
       answer: "1019090", prompt: "Enter the least number.",
-      hints: [String.raw`Fix one vertex $v$. Given which edges at $v$ are marked, the rule forces every other edge.`],
+      hints: [String.raw`Given which edges at one vertex $v$ are marked, how much freedom is left for the other edges?`],
       solution: String.raw`__The structure.__ Write $x_e=1$ if the edge $e$ is marked and $0$ if not; every triangle needs $x$ to add up to an odd number. Fix a vertex $v$, give $v$ the label $1$, and give every other vertex $u$ the label $x_{vu}$. For $u,w\ne v$ the triangle $vuw$ forces
 $$x_{uw}\equiv1+x_{vu}+x_{vw}\pmod2,$$
 so $uw$ is marked exactly when $u$ and $w$ have the same label; and $vu$ is marked exactly when $u$ has label $1$, the label of $v$. So the marked edges are exactly the edges inside the two label classes. Conversely, marking all edges inside two classes works: a triangle has all three vertices in one class (three marked edges) or two in one and one in the other (one marked edge).
@@ -1143,7 +1143,7 @@ __The count.__ With classes of sizes $a$ and $2020-a$ there are $\binom a2+\bino
     "ch-bmt21": {
       kind: "practice", slug: "2021-bmt-discrete-math-10",
       answer: "23/24", prompt: "Enter the value.",
-      hints: [String.raw`Show that a triangle-free graph on $10$ vertices that is not bipartite has at most $21$ edges, by looking at a shortest odd cycle and the vertices off it, and using {{ref:r-mantel}} for the rest.`],
+      hints: [String.raw`Must a triangle-free graph with $22$ edges on $10$ vertices be bipartite? Look at a shortest odd cycle and the vertices off it.`],
       solution: String.raw`__The graph is bipartite.__ Suppose a triangle-free graph on the $10$ points is not bipartite, and let $C$ be a shortest odd cycle ({{ref:thm-bip}}), of length $2k+1\ge5$. A chord of $C$ would split it into two shorter cycles, one of them odd, so $C$ has exactly $2k+1$ edges among its vertices. A vertex $x$ off $C$ has at most $2$ neighbors on $C$: with three or more, the arcs of $C$ between consecutive neighbors have lengths adding up to $2k+1$, each at least $2$ (two neighbors adjacent on $C$ would make a triangle), so some arc has odd length at most $2k-3$, and with $x$ it closes an odd cycle shorter than $C$. The $9-2k$ vertices off $C$ form a triangle-free graph, with at most $\frac{(9-2k)^2}4$ edges by {{ref:r-mantel}}. For $k=2,3,4$ the total is at most
 $$\begin{gathered}5+10+6=21,\quad7+6+2=15,\\9+2+0=11.\end{gathered}$$
 So a triangle-free graph with $22$ edges is bipartite.
@@ -1157,7 +1157,7 @@ and $\dfrac N{9!}=\dfrac{347760}{362880}=\dfrac{23}{24}$.`
     "ch-hmmt25": {
       kind: "practice", slug: "2025-hmmt-february-combinatorics-5",
       answer: "200", prompt: "Enter the maximum number of doors.",
-      hints: [String.raw`Count the doors the path cannot use. On each side of the grid, look at the $9$ cells of odd degree and the unused doors among them.`],
+      hints: [String.raw`Which doors must the path leave unused? Which cells force that, and how are they placed along each side?`],
       solution: String.raw`__The graph.__ Cells are vertices and doors are edges: $2\cdot11\cdot10=220$ doors. Corner cells have degree $2$, the other $36$ cells on the boundary degree $3$, and interior cells degree $4$. The path is a closed trail, so at every cell it uses an even number of doors (as in {{ref:thm-eulernec}}). So at each of the $36$ odd cells some door is unused; let $R$ be the set of unused doors.
 
 __A bound.__ Two odd cells are adjacent only if they lie next to each other on the same side. Fix a side, with its $9$ odd cells in a row, and let $s$ be the number of doors of $R$ joining two of them. By {{ref:cor-odd}}, applied to these $s$ doors, an even number of the $9$ cells meet an odd number of them; so an odd number $e\ge1$ of the cells meet an even number of them, and each of these needs another door of $R$ leading off the side, which touches no other odd cell. The other $9-e$ cells are covered by the $s$ doors, so $9-e\le2s$. The side accounts for at least $s+e\ge\frac{9-e}2+e\ge5$ doors of $R$, different for different sides. So $|R|\ge20$, and the path uses at most $200$ doors.
@@ -1167,7 +1167,7 @@ __A path.__ Go around the boundary. On the top side, leave out the doors between
     "ch-aime17": {
       kind: "practice", slug: "2017-aime-ii-11",
       answer: "544", prompt: "Enter the number of ways.",
-      hints: [String.raw`If the tournament is not strongly connected, look at the smallest nonempty set of towns all of whose roads to the other towns point outward.`],
+      hints: [String.raw`When an orientation fails, some town cannot be reached from some town $u$. Which way do the roads between the towns reachable from $u$ and the rest point?`],
       solution: String.raw`An orientation of the roads is a tournament on the $5$ towns. Call a nonempty set $D$ of towns dominant if every road between $D$ and the other towns points out of $D$.
 
 __Dominant sets.__ If some town $v$ cannot be reached from a town $u$, the set $D$ of towns reachable from $u$ is dominant and proper: a road from $D$ to a town outside would make that town reachable. Conversely, if a proper dominant set exists, no town outside it can be reached from inside. So a tournament is strongly connected exactly when it has no proper dominant set. Two dominant sets are nested (a town in each but not the other would have beaten the other), so a tournament that is not strongly connected has a smallest dominant set $S$, which is proper. The tournament on $S$ is strongly connected: a proper dominant subset of $S$ would be dominant in the whole tournament.

@@ -800,7 +800,7 @@ Check by the Pythagorean theorem: the plane is $4$ from the first center, and $\
     "r-chmmc12": {
       kind: "practice", slug: "2012-chmmc-spring-individual-14",
       hints: [
-        String.raw`With a unit normal, the condition that a sphere touches the plane is linear in the normal's coordinates.`
+        String.raw`With a unit normal for the second plane, what does tangency to each sphere say about the normal's coordinates?`
       ],
       answer: "-31/8", prompt: "Enter $c/a$.",
       solution: String.raw`Each sphere is tangent to the $xy$-plane, so its radius is its center's $z$-coordinate: $4$, $4$, $5$. Let the second plane be $\mathbf n\cdot X=d$ with $\mathbf n=(p,q,w)$ a unit vector chosen so that the centers are on its positive side. Tangency says the signed distance of each center is its radius: $\mathbf n\cdot C_i-d=z_i$. Subtracting the equations for two centers removes $d$: the first two give $-4p+4q=0$, so $p=q$; the first and third give $-6p-2q+(w-1)(-1)=0$, so $w=1-8p$. Being a unit vector, $2p^2+(1-8p)^2=1$, so $66p^2=16p$. The root $p=0$ gives $\mathbf n=(0,0,1)$, the $xy$-plane; the other gives $p=\frac8{33}$ and $w=-\frac{31}{33}$. So $\frac ca=\frac wp=-\frac{31}8$.`
@@ -814,7 +814,7 @@ Check by the Pythagorean theorem: the plane is $4$ from the first center, and $\
       kind: "practice", slug: "2026-aime-i-12",
       hints: [
         String.raw`A sphere touching both planes has its center equally far from them. On what kind of set do such centers lie?`,
-        String.raw`On the plane $\mathcal P$, the radius is then a linear function of the point of tangency.`
+        String.raw`On the plane $\mathcal P$, how does the radius then depend on the point of tangency?`
       ],
       answer: "161", prompt: "Enter $m+n$.",
       solution: String.raw`__Radius as a linear function.__ Put $\mathcal P$ as the plane $z=0$ with $A=(0,0)$, $B=(6,0)$, $C=(0,4)$. A sphere tangent to $\mathcal P$ at $X$ with radius $r$ has center $(X,r)$. It is tangent to $\mathcal T$ exactly when that center is at distance $r$ from $\mathcal T$; with a unit normal $\mathbf n$ and the centers on the positive side, $\mathbf n\cdot(X,r)-k=r$. Solving for $r$, $r=\frac{n_1x+n_2y-k}{1-n_3}$: on $\mathcal P$, the radius is a linear function of the point of tangency. (Geometrically, the centers are equidistant from $\mathcal P$ and $\mathcal T$, so they lie on a plane bisecting the angle between them, and a plane's height is linear.)
@@ -863,7 +863,7 @@ so $p+q=3\sqrt3\,m=900$ and $d=450$.`
     "ch-aime02": {
       kind: "practice", slug: "2002-aime-i-11",
       hints: [
-        String.raw`What if the cube is reflected instead of the beam, as for the billiard paths of Chapter G2.12?`
+        String.raw`What if the cube is reflected in its faces instead of the beam?`
       ],
       answer: "230", prompt: "Enter $m+n$.",
       solution: String.raw`Put $B$ at the origin with the face $BCFG$ in the plane $x=0$, $C$ along the $y$-axis and $G$ along the $z$-axis, and $A=(12,0,0)$. Then $P=(0,7,5)$: $7$ from line $BG$ and $5$ from line $BC$. The beam's direction is $(-12,7,5)$. Reflecting the cube in its faces instead of the beam (Chapter G2.12, now in space) turns the path into a straight line through a grid of copies of the cube, whose vertices are the points with all coordinates multiples of $12$. The line from $A$ in direction $(-12,7,5)$ first reaches such a point after $12$ steps of that vector, when the coordinates have changed by $(-144,84,60)$. The length is $12\sqrt{144+49+25}=12\sqrt{218}$, and $m+n=230$.`
@@ -871,7 +871,7 @@ so $p+q=3\sqrt3\,m=900$ and $d=450$.`
     "ch-aime06": {
       kind: "practice", slug: "2006-aime-i-14",
       hints: [
-        String.raw`Keep the tripod fixed and move the floor: which plane is the new floor?`
+        String.raw`If the tripod stays fixed and the floor moves instead, which plane is the new floor?`
       ],
       answer: "183", prompt: "Enter the floor value.",
       solution: String.raw`__The unbroken tripod.__ With the top at $T=(0,0,4)$ and legs of length $5$, the feet are $3$ from the axis: $F_1=(3,0,0)$, $F_2=\left(-\frac32,\frac{3\sqrt3}2,0\right)$, $F_3=\left(-\frac32,-\frac{3\sqrt3}2,0\right)$.

@@ -763,7 +763,7 @@ Solving only $\cos2\theta=\frac12$ would have produced a quadrilateral.`
     "ch-focal": {
       kind: "practice",
       hints: [
-        String.raw`With the pole at the focus, a chord through the focus is cut into pieces $a$, $b$ with $\frac1a+\frac1b=\frac2\ell$, where $\ell$ is the semi-latus rectum.`
+        String.raw`With the pole at the focus, what are $AF$ and $BF$ in polar form? Is there a relation between $\frac1{AF}$ and $\frac1{BF}$?`
       ],
       problem: String.raw`The chord $AB$ of the parabola $y^2=4x$ passes through the focus $F$, and $AF=3$. Find the area of triangle $OAB$, where $O$ is the vertex.`,
       answer: "3sqrt(2)/2", prompt: "Enter the area.",
@@ -772,7 +772,7 @@ Solving only $\cos2\theta=\frac12$ would have produced a quadrilateral.`
     "ch-hmmt20c8": {
       kind: "practice", slug: "2020-hmmt-february-combinatorics-8",
       hints: [
-        String.raw`A side meets $\Gamma_1$ exactly when the arc it cuts off, as a fraction of the turn, lies between $\frac13$ and $\frac23$.`,
+        String.raw`When does a chord of $\Gamma_2$ meet $\Gamma_1$? How does that depend on the arc the chord cuts off?`,
         String.raw`Is the complement easier? When does no side meet $\Gamma_1$, in terms of the gaps between the points?`
       ],
       answer: "22/27", prompt: "Enter the probability.",
@@ -787,7 +787,7 @@ the second because two gaps cannot both be that large. The answer is $1-\frac1{2
     "ch-amc15": {
       kind: "practice", slug: "2015-amc-10b-24",
       hints: [
-        String.raw`Follow whole sides of the spiral, not single steps. How long is each side, and how far does each group of four sides move the ant?`
+        String.raw`How long is each whole side of the spiral, and how far does each group of four sides move the ant?`
       ],
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Follow the sides of the spiral rather than the single steps. The walk goes $1$ east, $1$ north, $2$ west, $2$ south, $3$ east, $3$ north, $4$ west, $4$ south, and so on: each length is used twice, and the lengths grow by $1$ after every two sides. (Check: $p_1=(1,0)$, $p_2=(1,1)$, $p_4=(-1,1)$, $p_6=(-1,-1)$, as given.)
@@ -801,7 +801,7 @@ The rings play the role of the radius and the position along a ring the role of 
     "ch-hmmt20g5": {
       kind: "practice", slug: "2020-hmmt-february-geometry-5",
       hints: [
-        String.raw`Where does the circle cross the boundary of $BCDE$? Compare the distances from $A$ to the vertices and to the lines $CD$ and $DE$ with $3$.`,
+        String.raw`Where does the circle cross the boundary of $BCDE$? Which vertices, and which of the lines $CD$ and $DE$, are within $3$ of $A$?`,
         String.raw`What are $BP$ and $BQ$, and how long is $PQ$?`
       ],
       answer: "4sqrt(3)-3pi/2", prompt: "Enter the area.",

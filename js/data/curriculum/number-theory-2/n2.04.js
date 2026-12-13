@@ -466,7 +466,7 @@ So $n=2^a$ or $n=2^a3^b$ with $a,b\ge1$, and these all work ($\frac n{\varphi(n)
     "p-mbmt26": {
       kind: "practice", slug: "2026-mbmt-upper-number-theory-8",
       answer: "384", prompt: "Enter the number.",
-      hints: [String.raw`Sort $i$ by $g=\gcd(i,n)$, as in the proof of {{ref:thm-gauss}}. What is $f(p)$ for a prime $p$?`],
+      hints: [String.raw`How many $i$ have a given value of $\gcd(i,n)$? And what is $f(p)$ for a prime $p$?`],
       solution: String.raw`Sort $i=1,\dots,n$ by $g=\gcd(i,n)$: as in the proof of {{ref:thm-gauss}}, $g$ occurs $\varphi\left(\frac ng\right)$ times, so $f(n)=\sum_{g\mid n}g\,\varphi\left(\frac ng\right)$. This is multiplicative (split $g$ over coprime factors as in {{ref:thm-multfn}}), and $f(p)=p+(p-1)=2p-1$.
 
 For $k=2\cdot3\cdot5\cdot7\cdot11\cdot13\cdot17\cdot19$,
@@ -560,7 +560,7 @@ The largest is $90$, with $\varphi(90)=1\cdot6\cdot4=24$.`
     "r-hmmt23": {
       kind: "practice", slug: "2023-hmmt-november-general-8",
       answer: "3480", prompt: "Enter the sum.",
-      hints: [String.raw`Both $a$ and $b$ are products of one factor per prime of $d$. Sum each over all divisors prime by prime.`],
+      hints: [String.raw`Both $a$ and $b$ are products of one factor per prime of $d$. What does that make their sums over all divisors?`],
       solution: String.raw`$8!=2^7\cdot3^2\cdot5\cdot7$. For $d=\prod p^{e_p}$, $a=\prod p^{\lfloor e_p/2\rfloor}$ and $b=\prod p^{e_p\bmod2}$. As $d$ runs over the divisors, the exponents run independently, so each sum over $d$ is a product over primes:
 $$\sum a=(1+1+2+2+4+4+8+8)(1+1+3)(1+1)(1+1)=30\cdot5\cdot2\cdot2=600,$$
 $$\sum b=(4\cdot1+4\cdot2)(1+3+1)(1+5)(1+7)=12\cdot5\cdot6\cdot8=2880.$$
@@ -577,13 +577,12 @@ and $\frac Sn=1024$.`
     "r-lehigh21": {
       kind: "practice", slug: "2021-lehigh-math-contest-25",
       answer: "41", prompt: "Enter the number.",
-      hints: [String.raw`{{ref:ex-cmimc18}} found every $n$ with $\varphi(n)\mid n$.`],
       solution: String.raw`By {{ref:ex-cmimc18}}, $\varphi(n)\mid n$ exactly for $n=1$, $n=2^a$ and $n=2^a3^b$ with $a,b\ge1$. Below $2021$: $n=1$; the $10$ powers $2,\dots,1024$; and for $b=1,2,3,4,5,6$ the exponent $a$ runs up to $9,7,6,4,3,1$ (from $2^a<\frac{2021}{3^b}$), which is $30$ more. The total is $1+10+30=41$.`
     },
     "r-amc23": {
       kind: "practice", slug: "2023-amc-12a-22",
       answer: "B", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Find $f$ on prime powers from the equation, then check that the multiplicative function with those values satisfies it.`],
+      hints: [String.raw`What does the equation give at $n=p$ and $n=p^2$? Could $f$ be multiplicative?`],
       solution: String.raw`On prime powers: $n=1$ gives $f(1)=1$; $n=p$ gives $f(p)+p=1$, $f(p)=1-p$; and for $n=p^k$, if $f\left(p^j\right)=1-p$ for $1\le j<k$, then
 $$f\left(p^k\right)+\sum_{j=1}^{k-1}p^j(1-p)+p^k=1,\quad\text{so}\quad f\left(p^k\right)=1-p^k-\left(p-p^k\right)=1-p.$$
 Let $g$ be the multiplicative function with $g\left(p^k\right)=1-p$. The sum $\sum_{d\mid n}d\,g(n/d)$ is multiplicative in $n$ (split $d$ and $n/d$ over coprime parts, as in {{ref:thm-multfn}}) and equals $1$ on prime powers by the computation above, so it is $1$ for all $n$. The equation determines $f$ one $n$ at a time, so $f=g$.
@@ -614,7 +613,7 @@ The total is $7+8+8=23$.`
     "ch-hmmt17": {
       kind: "practice", slug: "2017-hmmt-february-algebra-and-number-theory-5",
       answer: "49140", prompt: "Enter the sum.",
-      hints: [String.raw`By symmetry the sum is $3\sum a$. Since $2310$ is a product of distinct primes, decide where each prime goes.`],
+      hints: [String.raw`By symmetry the sum is $3\sum a$. Since $2310$ is a product of distinct primes, what choices make up a triple $(a,b,c)$?`],
       solution: String.raw`By symmetry among $a,b,c$, the sum is $3\sum_{abc=2310}a$. Now $2310=2\cdot3\cdot5\cdot7\cdot11$, and a triple is a choice, for each prime, of which of $a,b,c$ it goes into. The value of $a$ is the product of the primes sent to $a$. So
 $$\sum a=\prod_{p}(p+1+1)=4\cdot5\cdot7\cdot9\cdot13=16380,$$
 each factor being $p$ (sent to $a$) plus $1$ (sent to $b$) plus $1$ (sent to $c$). The answer is $3\cdot16380=49140$.`
@@ -622,7 +621,7 @@ each factor being $p$ (sent to $a$) plus $1$ (sent to $b$) plus $1$ (sent to $c$
     "ch-chmmc21": {
       kind: "practice", slug: "2021-chmmc-individual-12",
       answer: "2311", prompt: "Enter $N$.",
-      hints: [String.raw`$\varphi(n)\ge484$ fails at $n=2310$. For larger $n$, bound $\frac{\varphi(n)}n$ below by the number of distinct primes of $n$.`],
+      hints: [String.raw`Which $n$ have $\varphi(n)$ small compared with $n$? How small can $\frac{\varphi(n)}n$ be when $n$ has $r$ distinct primes?`],
       solution: String.raw`The condition is $\varphi(n)\ge484$. Since $\varphi(2310)=1\cdot2\cdot4\cdot6\cdot10=480$, $N>2310$. We show $\varphi(n)\ge484$ for all $n\ge2311$.
 
 Let $n$ have $r$ distinct primes $p_1<\dots<p_r$. Since $p_i$ is at least the $i$-th prime, $\frac{\varphi(n)}n=\prod\left(1-\frac1{p_i}\right)$ is at least the same product over the first $r$ primes.
@@ -636,7 +635,7 @@ So $N=2311$.`
     "ch-pumac16": {
       kind: "practice", slug: "2016-pumac-division-a-number-theory-7",
       answer: "30576", prompt: "Enter the number.",
-      hints: [String.raw`$n^n\bmod2017$ depends on $n\bmod2017$ and on $n\bmod2016$. Count the pairs, sorting the bases by their order.`],
+      hints: [String.raw`On which two remainders of $n$ does $n^n\bmod2017$ depend? For a base of a given order, which exponents give $1$?`],
       solution: String.raw`Let $p=2017$. The endpoint $p^2$ fails, and the $p(p-1)$ consecutive integers from $p$ to $p^2-1$ run once through every pair $(r,s)=(n\bmod p,\ n\bmod(p-1))$, by the CRT (the moduli $p$ and $p-1$ are coprime). By Fermat, $n^n\equiv r^s\pmod p$, so we count pairs with $r\ne0$ and $r^s\equiv1$.
 
 For $r$ of order $d$, $r^s\equiv1$ exactly when $d\mid s$: $\frac{p-1}d$ values of $s$. By {{ref:thm-ordcount}} there are $\varphi(d)$ such $r$. So the count is
@@ -646,7 +645,7 @@ As a function of $n$, $h(n)=\sum_{d\mid n}\varphi(d)\frac nd$ is multiplicative:
     "ch-chmmc12s": {
       kind: "practice", slug: "2012-chmmc-spring-individual-15",
       answer: "520", prompt: "Enter the number.",
-      hints: [String.raw`Check that $2$ has order $100$ modulo $125$, so every unit is a power of $2$. Then count solutions of $a^b\equiv1$ for each $b$.`],
+      hints: [String.raw`Is there a unit modulo $125$ whose powers give every unit? For a fixed $b$, how many units satisfy $a^b\equiv1$?`],
       solution: String.raw`$a$ must be a unit modulo $125$; among $1,\dots,125$ there are $\varphi(125)=100$, one per unit residue.
 
 __$2$ has order $100$.__ It divides $\varphi(125)=100$; $2^{10}=1024\equiv24$, $2^{20}\equiv576\equiv76$, $2^{40}\equiv76^2\equiv26$, $2^{50}\equiv26\cdot24=624\equiv-1$. So the order divides neither $50$ nor $20$, and it is $100$. Hence the units are $2^t$, $0\le t\le99$.

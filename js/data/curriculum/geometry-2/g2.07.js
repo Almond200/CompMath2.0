@@ -700,7 +700,7 @@ __Why this triangle.__ The $13$–$14$–$15$ triangle is the most common non-ri
     "p-amc25": {
       kind: "practice", slug: "2025-amc-12b-21",
       hints: [
-        String.raw`Equal areas and the same two sides mean equal sines of the angles between them. What does that make the two angles, and what does it do to the sum of the squares of the third sides?`
+        String.raw`The triangles share the sides $8$ and $9$ and have equal areas. How are the angles between those sides related, and what does that do to the third sides?`
       ],
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`__Equal areas.__ Both triangles have sides $8$ and $9$, so equal areas mean equal values of $\sin\theta$ for the angle between them ({{ref:thm-sinarea}}). The triangles are not congruent, so the angles are supplementary, $\theta$ and $180^\circ-\theta$.
@@ -1003,7 +1003,7 @@ __The straight line.__ $AB+BC\ge AC=\sqrt{3^2+10^2}=\sqrt{109}$, with equality w
     "ch-aime21": {
       kind: "practice", slug: "2021-aime-ii-5",
       hints: [
-        String.raw`For a given area the angle between the sides $4$ and $10$ is $\theta$ or $180^\circ-\theta$. The triangle with the obtuse angle is always obtuse; when is the other one?`
+        String.raw`For a given area, how many angles between the sides $4$ and $10$ are possible? Which of the resulting triangles are obtuse?`
       ],
       answer: "736", prompt: "Enter $a^2+b^2$.",
       solution: String.raw`__Two candidates for each area.__ A triangle with sides $4$ and $10$ and the angle $\theta$ between them has area $20\sin\theta$. For $0<s<20$, the area $s$ comes from two angles, $\theta_1$ acute and $\theta_2=180^\circ-\theta_1$, which give non-congruent triangles; for $s=20$ only the right angle, which is not obtuse.

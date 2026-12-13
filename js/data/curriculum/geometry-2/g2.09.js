@@ -639,7 +639,7 @@ Rotating by the angle with $\tan\theta=3$ would also work, but the square roots 
     "r-hmmt00": {
       kind: "practice", slug: "2000-hmmt-february-geometry-7",
       hints: [
-        String.raw`Shrink the ellipse to a circle. What happens to the centroid, and to areas?`,
+        String.raw`Which map turns the ellipse into a circle, and what does it do to centroids and to areas?`,
         String.raw`A triangle in a circle whose centroid is the center has its centroid at its circumcenter. What kind of triangle is it?`
       ],
       answer: "9sqrt(3)/2", prompt: "Enter the area.",
@@ -673,7 +673,7 @@ The vertical tangents $x=\pm a$ give $(a-c)(a+c)=a^2-c^2=b^2$.`
     "ch-amc05": {
       kind: "practice", slug: "2005-amc-12b-24",
       hints: [
-        String.raw`The chord of $y=x^2$ between $x=p$ and $x=q$ has slope $p+q$. What do the three side slopes add up to?`,
+        String.raw`What is the slope of the chord of $y=x^2$ between $x=p$ and $x=q$? What do the three side slopes add up to?`,
         String.raw`If one side has slope $2$, what are the slopes of the other two sides of an equilateral triangle?`
       ],
       answer: "A", prompt: "Enter the letter of your choice.",
@@ -683,7 +683,7 @@ The vertical tangents $x=\pm a$ give $(a-c)(a+c)=a^2-c^2=b^2$.`
       kind: "practice", slug: "2014-amc-12a-25",
       hints: [
         String.raw`Both given points are $5$ from the focus, so both are $5$ from the directrix. Where can the directrix be?`,
-        String.raw`Which coordinates make both conditions simple? Look at $4x+3y$ and $3x-4y$.`
+        String.raw`Which coordinates, measured along $(4,3)$ and across it, make both conditions simple?`
       ],
       answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`__The directrix.__ Both given points are $5$ from the focus, so both are $5$ from the directrix. Write the directrix as $\alpha x+\beta y=\gamma$ with $\alpha^2+\beta^2=1$; then $|4\alpha+3\beta-\gamma|=|{-4\alpha}-3\beta-\gamma|=5$. Either $\gamma=0$, so the directrix passes through the focus and there is no parabola, or $4\alpha+3\beta=0$ and $|\gamma|=5$: the directrix is parallel to $(4,3)$, namely $3x-4y=\pm25$. The two choices are mirror images through the origin and give the same count; take $3x-4y=-25$.
@@ -725,8 +725,8 @@ So $DT^2-DA^2=600-504=96$, for either sign of $n_2$. The parabola's focal proper
     "ch-hmmt25": {
       kind: "practice", slug: "2025-hmmt-november-theme-10",
       hints: [
-        String.raw`Any combination $\lambda(\text{first})+\mu(\text{second})=0$ passes through all four points. A pair of opposite sides is such a curve.`,
-        String.raw`Two parallel lines form a conic whose quadratic part is a perfect square: $B^2-4AC=0$.`
+        String.raw`Which curves pass through all four intersection points? Is a pair of opposite sides of the parallelogram one of them?`,
+        String.raw`What does the equation of a pair of parallel lines look like, and what does that ask of its quadratic part?`
       ],
       answer: "(sqrt(7)+1)/2", prompt: "Enter the slope.",
       solution: String.raw`__A family of curves through the four points.__ For any numbers $\lambda$, $\mu$, the curve

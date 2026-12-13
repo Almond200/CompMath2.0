@@ -499,7 +499,7 @@ Finally, $\angle ACD=\angle A'CD$ (reflection), and $\angle A'CD=\angle CDB$ (al
     },
     "ch-smt19": {
       hints: [
-        String.raw`Where does line $PQ$ meet $MN$ ({{ref:pp-midpoint}})? What does power of a point say at that point?`
+        String.raw`Where does line $PQ$ meet $MN$? What is the power of that point with respect to each circle?`
       ],
       kind: "practice", slug: "2019-smt-geometry-4",
       answer: "6", prompt: String.raw`Enter $QM^2$.`,

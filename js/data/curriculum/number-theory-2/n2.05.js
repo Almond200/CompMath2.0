@@ -516,7 +516,7 @@ Any $k$ from $2600_7$ to $2626_7$ has $7$s digit at most $2$ and all other digit
     "p-gimy23": {
       kind: "practice", slug: "2023-girls-in-math-at-yale-individual-7",
       answer: "240", prompt: "Enter the sum.",
-      hints: [String.raw`Modulo $2$, squaring a polynomial squares each term. Write $24=16+8$.`],
+      hints: [String.raw`Modulo $2$, what is $(f+g)^2$? How is $24$ built from powers of $2$?`],
       solution: String.raw`Modulo $2$, $(f+g)^2\equiv f^2+g^2$ (the middle term $2fg$ vanishes), so $\left(x^3+x+1\right)^{2^i}\equiv x^{3\cdot2^i}+x^{2^i}+1$. With $24=16+8$,
 $$\left(x^3+x+1\right)^{24}\equiv\left(x^{48}+x^{16}+1\right)\left(x^{24}+x^8+1\right).$$
 The nine products have exponents $72,56,48,40,24,16,24,8,0$; the two $x^{24}$ cancel modulo $2$. The odd coefficients sit at $72,56,48,40,16,8,0$, with exponent sum $240$.`
@@ -560,7 +560,7 @@ The nine products have exponents $72,56,48,40,24,16,24,8,0$; the two $x^{24}$ ca
     "r-amc06": {
       kind: "practice", slug: "2006-amc-12b-22",
       answer: "B", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Twos are plentiful, so count fives. How small can $\left\lfloor\frac a{5^i}\right\rfloor+\left\lfloor\frac b{5^i}\right\rfloor+\left\lfloor\frac c{5^i}\right\rfloor$ be when $a+b+c=2006$?`],
+      hints: [String.raw`Which prime is scarcer in $a!\,b!\,c!$? How small can $\left\lfloor\frac a{5^i}\right\rfloor+\left\lfloor\frac b{5^i}\right\rfloor+\left\lfloor\frac c{5^i}\right\rfloor$ be when $a+b+c=2006$?`],
       solution: String.raw`Twos are plentiful, so $n=v_5(a!)+v_5(b!)+v_5(c!)$. By {{ref:thm-legendre}} this is a sum over $i$ of $\left\lfloor\frac a{5^i}\right\rfloor+\left\lfloor\frac b{5^i}\right\rfloor+\left\lfloor\frac c{5^i}\right\rfloor$. Each floor loses less than $1$, so this integer is greater than $\frac{2006}{5^i}-3$, and since $\frac{2006}{5^i}$ is never an integer it is at least $\left\lfloor\frac{2006}{5^i}\right\rfloor-2$. For $i=1,2,3,4$ that gives $399$, $78$, $14$ and $1$, so $n\ge492$.
 
 The bound is reached when $a$ and $b$ lose as much as possible in every place: $a=b=624=4444_5$ and $c=758$. Then $v_5(624!)=124+24+4=152$ twice and $v_5(758!)=151+30+6+1=188$, a total of $492$. Choice (B).`
@@ -576,13 +576,13 @@ So $n\le3s_5(n)$. A number below $125$ has at most three base-$5$ digits, so $s_
     "r-aime06": {
       kind: "practice", slug: "2006-aime-i-4",
       answer: "124", prompt: "Enter the remainder.",
-      hints: [String.raw`$N=\sum_{k=1}^{100}v_5(k!)$. Count how many factorials each multiple of $5$ appears in.`],
+      hints: [String.raw`$N=\sum_{k=1}^{100}v_5(k!)$. In how many of these factorials does a given number $d$ appear as a factor?`],
       solution: String.raw`$N=\sum_{k=1}^{100}v_5(k!)=\sum_{d=1}^{100}(101-d)\,v_5(d)$, since $d$ is a factor of $k!$ for $k=d,\dots,100$. Over the multiples of $5$, $\sum(101-d)=96+91+\dots+1=970$; over the multiples of $25$ (counted once more), $76+51+26+1=154$. So $N=1124$, and the remainder is $124$.`
     },
     "r-lehigh15": {
       kind: "practice", slug: "2015-lehigh-math-contest-29",
       answer: "3", prompt: "Enter $n$.",
-      hints: [String.raw`Which terms $\frac1i$ have the most threes in the denominator? Group the rest by valuation.`],
+      hints: [String.raw`Which terms $\frac1i$ have the most threes in the denominator, and what is their sum?`],
       solution: String.raw`$\frac1i$ has $v_3=-v_3(i)$. The smallest, $-4$, comes from $i=81$ and $162$: $\frac1{81}+\frac1{162}=\frac3{162}=\frac1{54}$, with $v_3=-3$. The terms with $v_3(i)=3$ are $i=27,54,108,135$: $\frac1{27}\left(1+\frac12+\frac14+\frac15\right)=\frac1{27}\cdot\frac{39}{20}=\frac{13}{180}$, with $v_3=-2$. All other terms have $v_3\ge-2$. So the sum is $\frac1{54}$ plus terms with $v_3\ge-2$, and by {{ref:thm-valrules}} its valuation is exactly $-3$: $n=3$.`
     },
     "r-pumac13": {
@@ -596,7 +596,7 @@ So some $m\in\{n,\dots,n-3\}$ is a multiple of $625$ and some $m'$ within $3$ of
     "ch-aime20": {
       kind: "practice", slug: "2020-aime-i-12",
       answer: "270", prompt: "Enter the number of divisors.",
-      hints: [String.raw`$149-2=147=3\cdot7^2$. For $5$, first find the least power that makes $149^n\equiv2^n\pmod5$.`],
+      hints: [String.raw`$149-2=147=3\cdot7^2$. Modulo $5$, when is $149^n\equiv2^n$?`],
       solution: String.raw`Treat each prime separately.
 
 __$p=3$ and $p=7$.__ $149-2=147=3\cdot7^2$, so {{ref:thm-lte}} applies: $v_3=1+v_3(n)\ge3$ needs $9\mid n$, and $v_7=2+v_7(n)\ge7$ needs $7^5\mid n$.
@@ -608,7 +608,7 @@ So $n=\operatorname{lcm}\left(9,7^5,4\cdot5^4\right)=2^2\cdot3^2\cdot5^4\cdot7^5
     "ch-pumac12": {
       kind: "practice", slug: "2012-pumac-division-a-number-theory-6",
       answer: "2012", prompt: "Enter $k$.",
-      hints: [String.raw`Factor the smaller power out of $p_n-p_{n-1}$. The base is $1$ more than the prime $2011$, so lifting the exponent applies to what is left.`],
+      hints: [String.raw`What common factor do $p_n$ and $p_{n-1}$ share, and what is the base modulo the prime $2011$?`],
       solution: String.raw`$2011$ is prime and $2012\equiv1$. For $n\ge3$,
 $$p_n-p_{n-1}=2012^{p_{n-2}}\left(2012^{p_{n-1}-p_{n-2}}-1\right),$$
 and by {{ref:thm-lte}} with $a=2012$, $b=1$: $v_{2011}(p_n-p_{n-1})=1+v_{2011}(p_{n-1}-p_{n-2})$. At the start, $p_2-p_1=2012\left(2012^{2011}-1\right)$ has $v_{2011}=1+v_{2011}(2011)=2$. So $v_{2011}(p_n-p_{n-1})=n$, and $k=2012$.`
@@ -616,7 +616,7 @@ and by {{ref:thm-lte}} with $a=2012$, $b=1$: $v_{2011}(p_n-p_{n-1})=1+v_{2011}(p
     "ch-pumac08": {
       kind: "practice", slug: "2008-pumac-division-a-number-theory-3",
       answer: "2009", prompt: "Enter $n$.",
-      hints: [String.raw`Call the number in the exponents $x$. The bases are $1+x$ and $x-1$, so the number is $\left((1+x)^{E}-1\right)-\left((1-x)^{F}-1\right)$ for two odd exponents. Find the valuation of each bracket at each prime factor of $x$.`],
+      hints: [String.raw`The bases are one less and one more than the number that appears in both exponents, and the exponents are odd. How close is each term to $1$ or $-1$, prime by prime in that number?`],
       solution: String.raw`$2009=7^2\cdot41$. With $x=2009$, $E=2009^{2008}$ and $F=2009^{2010}$ (both odd),
 $$2008^F+2010^E=(1+x)^E-(1-x)^F=\left[(1+x)^E-1\right]-\left[(1-x)^F-1\right].$$
 For $p=41$: by {{ref:thm-lte}}, the first bracket has $v_{41}=v_{41}(x)+v_{41}(E)=1+2008$ and the second $1+2010$. They differ, so the sum has $v_{41}=2009$ ({{ref:thm-valrules}}).
@@ -628,13 +628,13 @@ So $2009^n=7^{2n}41^n$ divides exactly when $n\le2009$: $n=2009$.`
     "ch-hmmt03": {
       kind: "practice", slug: "2003-hmmt-february-algebra-9",
       answer: "990", prompt: "Enter the number.",
-      hints: [String.raw`By Kummer, $v_2\binom{2n}n$ is the number of carries in $n+n$ in base $2$.`],
+      hints: [String.raw`How many factors of $2$ does $\binom{2n}n$ have, and what happens when $n+n$ is added in base $2$?`],
       solution: String.raw`Adding $n+n$ in base $2$ carries once for every $1$ digit of $n$, so $v_2\binom{2n}n=s_2(n)$ by {{ref:thm-kummer}}. Then $\frac12\binom{2n}n$ is even exactly when $s_2(n)\ge2$, that is, when $n$ is not a power of $2$. There are $10$ powers of $2$ from $1$ to $512$, so the answer is $1000-10=990$.`
     },
     "ch-smt25": {
       kind: "practice", slug: "2025-smt-discrete-6",
       answer: "2024", prompt: "Enter the sum.",
-      hints: [String.raw`Write $n=23a+b$ with $0\le b\le22$. What does Lucas's theorem say about $\binom n{20}$ modulo $23$?`],
+      hints: [String.raw`With $n=23a+b$ and $0\le b\le22$, what are the base-$23$ digits of $n$ and of $20$?`],
       solution: String.raw`$20$ is a single digit in base $23$. With $n=23a+b$, {{ref:thm-lucas}} gives $\binom n{20}\equiv\binom a0\binom b{20}=\binom b{20}$, which is $0$ unless $b\in\{20,21,22\}$, where it is $1$, $21$ and $\binom{22}{20}=231\equiv1$. Each $a$ contributes $1+21+1=23$.
 
 From $20$ to $2023$, the $n$ with $b\ge20$ are $23a+20,23a+21,23a+22$ for $a=0,\dots,87$ (the last is $2001+22=2023$). So the sum is $88\cdot23=2024$.`
@@ -642,7 +642,7 @@ From $20$ to $2023$, the $n$ with $b\ge20$ are $23a+20,23a+21,23a+22$ for $a=0,\
     "ch-aime92": {
       kind: "practice", slug: "1992-aime-15",
       answer: "396", prompt: "Enter the number.",
-      hints: [String.raw`The number of zeros of $m!$ jumps only at multiples of $5$. Find $m$ with exactly $1991$ zeros, and count how many values were reached on the way.`],
+      hints: [String.raw`Where does the number of zeros of $m!$ change, and how many values does it skip when it does?`],
       solution: String.raw`Let $f(m)=v_5(m!)$, the number of zeros. It is constant between multiples of $5$ and strictly increases at each multiple of $5$, so the values it takes are $f(5),f(10),\dots$, one new value per multiple of $5$.
 
 $f(7975)=1595+319+63+12+2=1991$ and $f(7980)>1991$, so the values from $1$ to $1991$ that occur are $f(5),\dots,f(7975)$: $1595$ values. The others, $1991-1595=396$, are not factorial tails.`

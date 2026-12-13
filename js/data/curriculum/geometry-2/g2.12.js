@@ -326,7 +326,7 @@ so $r^2=2$ and the small circle has area $2\pi$, choice (B).`
       kind: "practice", slug: "2020-cmimc-geometry-5",
       hints: [
         String.raw`All four centers are on the $x$-axis. What happens to the $y$-coordinate under each dilation?`,
-        String.raw`Follow the $x$-coordinate through the four maps one at a time. What does each map do to it?`
+        String.raw`What does each of the four maps, one at a time, do to the $x$-coordinate?`
       ],
       answer: "256", prompt: "Enter $x+y$.",
       solution: String.raw`All four centers are on the $x$-axis, so the $y$-coordinate is just multiplied by the factors: $y\cdot\frac12\cdot\frac23\cdot\frac12\cdot\frac23=\frac y9=20$, so $y=180$. The composition is a dilation with factor $\frac19$; track the $x$-coordinate through the four maps (centers $2$, $6$, $12$, $20$):
@@ -703,7 +703,7 @@ so $B'C'=1+\sqrt{3(r^2-1)}$, choice (D). The $120^\circ$ rotation about the tria
     "ch-aime12": {
       kind: "practice", slug: "2012-aime-i-13",
       hints: [
-        String.raw`As in the concentric-circles Example: which rotation about one vertex sends a second vertex to the third, and where does it send $O$?`,
+        String.raw`Which rotation about one vertex sends a second vertex to the third, and where does it send $O$?`,
         String.raw`What are the sides of the triangle formed by $O$, its image and a vertex?`
       ],
       answer: "41", prompt: "Enter $a+b+c+d$.",
@@ -728,7 +728,7 @@ and $100a+b=36104$.`
     "ch-aime07": {
       kind: "practice", slug: "2007-aime-ii-11",
       hints: [
-        String.raw`Count the large tube's turning, which totals one revolution. How much of it happens while the tube rolls over the small one?`,
+        String.raw`The large tube turns one revolution in all. How much of that turning happens while it rolls over the small one?`,
         String.raw`While the large tube rolls around the small one, where does its center move, and through what angle?`
       ],
       answer: "179", prompt: "Enter $a+b+c$.",
@@ -751,8 +751,8 @@ So $x=80\pi+96\sqrt3$ and $a+b+c=80+96+3=179$. Note that counting only the arc o
     "ch-aime05": {
       kind: "practice", slug: "2005-aime-i-14",
       hints: [
-        String.raw`Suppose $A$, $C$ are on one pair of opposite sides and $B$, $D$ on the other. In a square, two perpendicular segments, each joining a pair of opposite sides, have equal lengths.`,
-        String.raw`The point $E=D+(12,8)$ is on the same side line as $B$.`
+        String.raw`Suppose $A$, $C$ are on one pair of opposite sides and $B$, $D$ on the other. In a square, how do two perpendicular segments, each joining a pair of opposite sides, compare?`,
+        String.raw`Which point, reached from $D$ by a segment perpendicular to $AC$ and as long as it, lies on the same side line as $B$?`
       ],
       answer: "936", prompt: "Enter the remainder.",
       solution: String.raw`Suppose $A$ and $C$ are on one pair of opposite sides and $B$, $D$ on the other. Rotating the square through $90^\circ$ about its center exchanges the two directions of its sides. A segment joining the two sides of one pair and a segment joining the other two sides, perpendicular to it, have equal lengths: each is the side length divided by the cosine of the same angle. So if $E$ is the point with $DE\perp AC$ and $DE=AC$, then $E$ is on the same side line as $B$.

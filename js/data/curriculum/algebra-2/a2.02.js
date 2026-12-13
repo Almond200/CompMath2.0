@@ -573,7 +573,7 @@ The constant $2$ in $4^x+2$ is what makes the pairing work: it equals $\sqrt4$, 
     },
     "p-pumac21": {
       kind: "practice", slug: "2021-pumac-division-a-algebra-1",
-      hints: [String.raw`What does the equation become in $t=2^x$? Look for an obvious root.`],
+      hints: [String.raw`Of which single quantity are $8^x$, $4^x$ and $2^x$ all powers? What equation does it satisfy?`],
       answer: "5",
       solution: String.raw`With $t=2^x>0$ the equation is $t^3-19t^2=2(16-25t)$, as long as $16-25t\ne0$, that is,
 $$t^3-19t^2+50t-32=0.$$
@@ -633,7 +633,7 @@ If $a>b$, the base $\tfrac ab$ exceeds $1$ and the exponent $a-b$ is positive, s
     },
     "r-ahsme68": {
       kind: "practice", slug: "1968-ahsme-29",
-      hints: [String.raw`All three numbers are powers of the same base $x<1$. Compare their exponents.`],
+      hints: [String.raw`All three numbers are powers of the same base $x<1$. How do their exponents compare?`],
       answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`Write all three as powers of $x$: $x=x^1$, $y=x^x$, $z=x^{x^x}$. Since $0<x<1$, the power $x^t$ is decreasing in $t$ ({{ref:thm-exp}}), so the order of the numbers is the reverse of the order of the exponents $1$, $x$ and $x^x$. Now $x<1$; and $x^x>x^1=x$ because $x<1$; and $x^x<x^0=1$. So the exponents satisfy $x<x^x<1$, and the numbers satisfy $x^1<x^{x^x}<x^x$, that is, $x<z<y$: choice (A).`
     },
@@ -644,7 +644,7 @@ If $a>b$, the base $\tfrac ab$ exceeds $1$ and the exponent $a-b$ is positive, s
     },
     "r-aime10": {
       kind: "practice", slug: "2010-aime-i-3",
-      hints: [String.raw`With $y=\tfrac34x$, which root of both sides removes the exponent $x$?`],
+      hints: [String.raw`In $x^y=y^x$, what is the ratio of the exponent $y$ to the exponent $x$?`],
       answer: "529",
       solution: String.raw`$x^y=y^x$ needs $x,y>0$ for real powers of a variable base, so take $x$-th roots (the exponent laws with $\tfrac1x$): $x^{y/x}=y$, that is, $x^{3/4}=\tfrac34x$. Dividing by $x^{3/4}$ gives $x^{1/4}=\tfrac43$, so $x=\left(\tfrac43\right)^4=\tfrac{256}{81}$ and $y=\tfrac34x=\tfrac{64}{27}=\tfrac{192}{81}$. Then $x+y=\tfrac{448}{81}$, in lowest terms since $448=2^6\cdot7$, and $r+s=529$.`
     },
@@ -658,7 +658,7 @@ Comparing powers of $2$ by their exponents three times, $T_n\ge16^{16^{16^{16}}}
     },
     "ch-amc14": {
       kind: "practice", slug: "2014-amc-10a-25",
-      hints: [String.raw`Between two consecutive powers of $5$ there are either two or three powers of $2$.`],
+      hints: [String.raw`How many powers of $2$ can lie between two consecutive powers of $5$?`],
       answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`Since $2^2<5<2^3$, each interval $5^n\le t<5^{n+1}$ contains either two or three consecutive powers of $2$ (one factor of $5$ is more than two doublings and less than three). The pairs $(m,n)$ in the problem are exactly the intervals that contain three powers of $2$, $2^m,2^{m+1},2^{m+2}$, all strictly inside and with $m\ge1$.
 
@@ -674,7 +674,7 @@ For $n=4$, $e_4=1$ and $x_4=3$, an integer. For $n=1,2,3$ the exponents satisfy 
     },
     "ch-amc12": {
       kind: "practice", slug: "2012-amc-12a-24",
-      hints: [String.raw`All the bases and all the terms lie between $0$ and $1$. For such a base $c$, $c^t$ decreases as $t$ grows, and for a fixed exponent $t>0$, $c^t$ grows with $c$.`, String.raw`How do the odd-numbered terms move, how do the even-numbered terms move, and how do the two kinds compare?`],
+      hints: [String.raw`Where do the bases and the terms lie? For such a base $c$, how does $c^t$ depend on $t$, and how on $c$?`, String.raw`How do the odd-numbered terms move, how do the even-numbered terms move, and how do the two kinds compare?`],
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`Write $a_k=c_k^{a_{k-1}}$, where $c_k$ is the $k$-th base, and set $a_0=1$ so that $a_1=c_1^{a_0}$ too. The odd bases are $0.201<0.20101<0.2010101<\cdots$, increasing; the even bases are $0.2011>0.201011>0.20101011>\cdots$, decreasing; and every even base is greater than every odd base, since at the first place where their digits differ the even base has a $1$ and the odd base a $0$. All bases and all terms lie in $(0,1)$. We use two facts for $0<c<1$ and $t>0$: $c^t$ decreases as $t$ grows, and $c^t$ increases with $c$ ({{ref:thm-exp}}).
 
@@ -688,7 +688,7 @@ So $a_1<a_3<\cdots<a_{2011}<a_{2010}<\cdots<a_4<a_2$. In decreasing order, $b_i=
     },
     "ch-aime05": {
       kind: "practice", slug: "2005-aime-i-8",
-      hints: [String.raw`Every power of $2$ in the equation is a power of $2^{111x}$, up to a constant factor.`],
+      hints: [String.raw`Up to constant factors, the three powers of $2$ are powers of one quantity. Which one, and what does the equation say about it?`],
       answer: "113",
       solution: String.raw`Let $t=2^{111x}>0$. Then $2^{333x-2}=\tfrac{t^3}4$, $2^{111x+2}=4t$ and $2^{222x+1}=2t^2$, so the equation becomes
 $$t^3-8t^2+16t-4=0.$$

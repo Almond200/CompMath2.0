@@ -671,7 +671,7 @@ __The maximum.__ $A-A$ contains $0$ and at most $99\cdot98$ other differences $a
     "p-amc24": {
       kind: "practice", slug: "2024-amc-10a-20",
       answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Show that ten consecutive numbers hold at most three elements of $S$: what would four of them have to be?`],
+      hints: [String.raw`Which block length suits both conditions, and how many elements of $S$ can such a block hold?`],
       solution: String.raw`Write the elements of $S$ in increasing order. Consecutive elements differ by at least $3$, and two odd elements by at least $7$.
 
 __Ten consecutive numbers hold at most $3$.__ Four elements among $x,x+1,\dots,x+9$ would have to be exactly $x,x+3,x+6,x+9$, with all gaps $3$. Their parities alternate, so either $x$ and $x+6$ are both odd or $x+3$ and $x+9$ are; either way two odd elements differ by $6$, which is not allowed.
@@ -761,7 +761,7 @@ __Comparison.__ A count of grids would have been hopeless; the answer came from 
       kind: "practice",
       problem: String.raw`How many permutations of $1,2,\dots,6$ have no number immediately followed by the next larger number? Count them by inclusion–exclusion, and again by proving that their number $Q_n$ for $1,\dots,n$ equals $D_n+D_{n-1}$, where $D_n$ counts derangements.`,
       answer: "309", prompt: "Enter the number of permutations.",
-      hints: [String.raw`For the second method, write $D_n$ by inclusion–exclusion and split $\binom nj=\binom{n-1}j+\binom{n-1}{j-1}$.`],
+      hints: [String.raw`For the second method, how do the inclusion–exclusion sums for $Q_n$ and $D_n$ differ? How is $\binom nj$ related to binomial coefficients with top $n-1$?`],
       solution: String.raw`__Inclusion–exclusion.__ The bad properties are "$i$ is immediately followed by $i+1$", for $i=1,\dots,n-1$. If $j$ of them hold, the numbers are glued into $n-j$ blocks, which can be arranged in $(n-j)!$ ways (C2.2). So
 $$Q_n=\sum_{j=0}^{n-1}(-1)^j\binom{n-1}j(n-j)!,$$
 and $Q_6=720-5\cdot120+10\cdot24-10\cdot6+5\cdot2-1=309$.
@@ -892,7 +892,7 @@ __The $2026$th smallest.__ Among $1,\dots,2100$ there are $\left\lfloor\frac{210
     "ch-cosmic": {
       kind: "practice", slug: "2025-pumac-division-a-combinatorics-5",
       answer: "2115", prompt: "Enter the sum.",
-      hints: [String.raw`Number the places $1$ to $7$. What does a flip do to the number of $1$'s in odd places minus the number in even places?`],
+      hints: [String.raw`A flip changes two neighboring places. What quantity, comparing places of different parity, does it leave unchanged?`],
       solution: String.raw`__The invariant.__ A flip changes two neighboring places, one odd and one even, in the same way. So $\delta=$ (number of $1$'s in odd places) $-$ (number in even places) never changes. For $1111000$, $\delta=2-2=0$.
 
 __Every balanced string is reached.__ Moves can be undone, so it is enough to bring every string with $\delta=0$ to $0000000$. A $1$ followed by two $0$'s can jump: $100\to111\to001$. While any $1$ remains, $\delta=0$ puts $1$'s in places of both parities, so reading the $1$'s from left to right, two consecutive ones sit in places of different parity. The number of $0$'s between them is then even, so the left one jumps right, two places at a time, until the two are neighbors, and $11\to00$ removes both. Repeat.
@@ -902,7 +902,7 @@ __The sum.__ The balanced strings have $k$ ones in the $4$ odd places and $k$ in
     "ch-mmaths": {
       kind: "practice", slug: "2015-mmaths-individual-11",
       answer: "11", prompt: "Enter $n$.",
-      hints: [String.raw`Color the coins with three colors so that every three mutually adjacent coins have different colors, and follow the number of heads of each color.`, String.raw`For the converse, a triangle with $n+3$ coins on a side is a triangle with $n$ on a side and three more rows, and three rows can be cut into triangles of $3$ and of $6$ coins.`],
+      hints: [String.raw`Is there a coloring of the coins with three colors in which every move turns one coin of each color? What does a move then do to the numbers of heads of each color?`, String.raw`For the converse, which small triangles can be turned over completely? How is a triangle with $n+3$ coins on a side related to one with $n$?`],
       solution: String.raw`__Necessity.__ Color the coin in row $r$ and place $c$ with color $(c-2r)\bmod3$; three mutually adjacent coins get three different colors. A move turns one coin of each color, so it changes each color's number of heads by $\pm1$, and the parities of the differences between these numbers never change. At the start the heads are the color classes; at the end there are none. So the three classes must have sizes of the same parity. For $n\equiv1\pmod3$ the sizes are $t+1,t,t$, and the goal is impossible. For $n\equiv0,2\pmod3$ the three sizes are equal.
 
 __Sufficiency for $n\equiv0,2$.__ Turning the coins of a triangle with $2$ on a side takes one move; a triangle with $3$ on a side takes four moves (its four small triangles), which turn the corners once and the middles three times. Now a triangle with $n+3$ on a side is one with $n$ on a side above three more rows, of $n+1$, $n+2$ and $n+3$ coins. Cut a triangle with $3$ on a side from the left end of the three rows. What remains is a band three rows deep and $n$ coins long, each row starting one place further right than the row above; call the three coins that lie directly under one another, each one place to the right of the one above it, a column. Two neighboring columns split into two triangles of $3$ coins (the top two coins of the left column with the top coin of the right one, and the rest), and three neighboring columns split into a triangle with $3$ on a side and a triangle of $3$ coins. Since $n\ge2$ is a sum of $2$'s and $3$'s, the band, and so the three new rows, can be turned. By induction from $n=2$ and $n=3$, every $n\equiv0,2\pmod3$ works.
@@ -912,7 +912,7 @@ The good values are $2,3,5,6,8,9,11,\dots$, and the seventh is $11$.`
     "ch-umd05": {
       kind: "practice", slug: "2005-umd-hsmc-part-i-25",
       answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Count the skaters who receive at least one first place. Every place such a skater receives is at most $4$.`],
+      hints: [String.raw`How many skaters can share the first places, and what places can such a skater receive?`],
       solution: String.raw`A skater who receives a first place receives only places $1$ to $4$, so at most $4$ skaters share the $9$ first places. Let $k$ skaters share them.
 
 - $k=1$: that skater has sum $9$.
@@ -934,7 +934,7 @@ All orders of $r_1,\dots,r_{31}$ are equally likely, so this has probability $\f
     "ch-umd14": {
       kind: "practice", slug: "2014-umd-hsmc-part-i-23",
       answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`The numbers $1,5,7,11,13$ are relatively prime to each other. If $A$ contains one of them, say $x$, what can you say about the elements of $A$ that are relatively prime to $x$?`],
+      hints: [String.raw`Can you find many numbers from $1$ to $16$ that are relatively prime to each other? If $A$ contains one of them, $x$, what can you say about the elements of $A$ that are relatively prime to $x$?`],
       solution: String.raw`__A large set.__ The $8$ even numbers together with $3,9,15$: $11$ numbers. Among any three of them, two are even or two are multiples of $3$.
 
 __A lemma.__ A set of numbers from $1$ to $16$ in which every two have a common factor has at most $8$ elements: consecutive numbers are relatively prime, so it takes at most one number from each of the pairs $\{1,2\},\{3,4\},\dots,\{15,16\}$.

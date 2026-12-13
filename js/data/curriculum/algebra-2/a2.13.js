@@ -420,7 +420,7 @@ so $3e_3=-\frac3{16}$ and $abc=e_3=-\frac1{16}$: choice (B).`
     "p-smt22": {
       kind: "practice", slug: "2022-smt-general-11",
       answer: "-286", prompt: "Enter the value.",
-      hints: [String.raw`Let $s=x+y$ and $q=xy$, both unknown. Which relation links $x^4+y^4$ to the two power sums before it?`],
+      hints: [String.raw`If $x+y$ and $xy$ were known, how would each power sum follow from the two before it? Which of the data could find those two numbers?`],
       solution: String.raw`__Find $s$ and $q$.__ With $s=x+y$, $q=xy$, the power sums satisfy $p_k=sp_{k-1}-qp_{k-2}$ ({{ref:thm-newton}}). For $k=4$ and $k=5$:
 $$23=20s-11q,\qquad-25=23s-20q.$$
 Eliminating $q$: $20\cdot23-11\cdot(-25)=(400-253)s$, so $735=147s$, $s=5$, and $q=\frac{100-23}{11}=7$. Check against the first data: $s^2-2q=11$ and $s\cdot11-q\cdot5=20$.
@@ -467,7 +467,7 @@ __Read off $B-M+T$.__ $Q(-1)=-1+B-M+T$, so $B-M+T=Q(-1)+1=-P(3)+1$. And $P(3)=27
     "p-lehigh21": {
       kind: "practice", slug: "2021-lehigh-math-contest-15",
       answer: "-416/81", prompt: "Enter the exact value.",
-      hints: [String.raw`Each factor is the sum of all four roots minus one of them. What is that sum?`],
+      hints: [String.raw`How is each factor related to the sum of all four roots?`],
       solution: String.raw`The four roots sum to $\frac39=\frac13$, so the factors are $\frac13-r_i$, and their product is $\prod\left(\frac13-r_i\right)=\dfrac{P\left(\frac13\right)}9$. Now
 $$P\left(\tfrac13\right)=\tfrac19-\tfrac19-\tfrac{101}9+65-100=-\tfrac{416}9,$$
 so the product is $-\frac{416}{81}$.`
@@ -510,7 +510,7 @@ and $f(-2)=1004$: choice (A).`
     "p-bmt22": {
       kind: "practice", slug: "2022-bmt-algebra-6",
       answer: "6723", prompt: "Enter the value.",
-      hints: [String.raw`Let $g(x)=f(x+6)-f(x)$. What is its degree, and at which five points does $g(x)-x^4$ vanish?`],
+      hints: [String.raw`Each datum compares $f$ at two points $6$ apart. What can be said about the polynomial $f(x+6)-f(x)$?`],
       solution: String.raw`__A difference polynomial.__ $g(x)=f(x+6)-f(x)$ has degree $5$, and the data say $g(k)=k^4$ for $k=1,\dots,5$. So $g(x)-x^4$, of degree $5$, vanishes at $1,\dots,5$:
 $$\begin{aligned}g(x)&=x^4+c(x-1)(x-2)\\&\qquad\cdot(x-3)(x-4)(x-5).\end{aligned}$$
 
@@ -778,7 +778,7 @@ Then $\sum\frac1{y_i}=\frac{e_2}{e_3}=\frac{67}{-109}=-\frac{67}{109}$.`
     },
     "ch-aime87": {
       kind: "practice", slug: "1987-aime-14",
-      hints: [String.raw`$324=4\cdot3^4$. Factor $x^4+324$ by {{ref:thm-factor}}, and write each factor as a square plus $9$.`, String.raw`List the factors $(x-3)^2+9$ and $(x+3)^2+9$ for each $x$ above and below. Which ones appear in both?`],
+      hints: [String.raw`How does $x^4+324$ factor, and can each factor be written as a square plus a constant?`, String.raw`Which factors of the numerator also appear in the denominator?`],
       answer: "373", prompt: "Enter the value.",
       solution: String.raw`__Factor.__ With $b=3$, $x^4+324=\left(x^2-6x+18\right)\left(x^2+6x+18\right)=\left((x-3)^2+9\right)\left((x+3)^2+9\right)$.
 
@@ -799,7 +799,7 @@ __The values.__ $P(1,2,3)=k(-1)(-1)(2)(6)=12k=1$, so $k=\frac1{12}$. Then $P(2,4
     },
     "ch-smt13": {
       kind: "practice", slug: "2013-smt-algebra-9",
-      hints: [String.raw`Put the three fractions over the denominator $(a-b)(b-c)(c-a)$. The numerator vanishes when $a=b$; what does that say about its factors?`],
+      hints: [String.raw`Over a common denominator, when does the numerator vanish? What does that say about its factors?`],
       answer: "30", prompt: "Enter the value.",
       solution: String.raw`__An identity.__ Over the common denominator $(a-b)(b-c)(c-a)$, the sum is $-\frac N{(a-b)(b-c)(c-a)}$, where $N=a^4(b-c)+b^4(c-a)+c^4(a-b)$. $N$ vanishes when any two variables are equal, so by {{ref:thm-multi}} it is $(a-b)(b-c)(c-a)$ times a symmetric polynomial of degree $2$, which has the form $\lambda\left(a^2+b^2+c^2\right)+\mu(ab+bc+ca)$.
 
@@ -814,7 +814,7 @@ Then $ab+bc+ca=\frac{s^2-\left(60-s^2\right)}2=s^2-30$, and the sum is $\left(60
     },
     "ch-duke09": {
       kind: "practice", slug: "2009-duke-math-meet-individual-8",
-      hints: [String.raw`Expand each square: the sum is $\sum r_i^2+6+\sum\frac1{r_i^2}$. Which polynomial has the roots $\frac1{r_i}$?`],
+      hints: [String.raw`What does each square contribute once expanded? Which polynomial has the roots $\frac1{r_i}$?`],
       answer: "13", prompt: "Enter the minimum.",
       solution: String.raw`__Expand.__ $\sum\left(r_i+\frac1{r_i}\right)^2=\sum r_i^2+6+\sum\frac1{r_i^2}$, and no root is $0$ since the constant term is $1$.
 
@@ -824,7 +824,7 @@ __Minimize.__ The total is $16+2a+6+a^2-8=(a+1)^2+13$, which is least, $13$, at 
     },
     "ch-lehigh03": {
       kind: "practice", slug: "2003-lehigh-math-contest-40",
-      hints: [String.raw`Which $x$ are possible: what sign must $x$ have, and what does each radicand require?`, String.raw`Move $\sqrt{1-\frac1x}$ to the left and square. Which single expression in $x$ then appears twice?`],
+      hints: [String.raw`Which $x$ are possible: what sign must $x$ have, and what does each radicand require?`, String.raw`Which radical is better isolated before squaring? What expression in $x$ then appears twice?`],
       answer: "(1+sqrt(5))/2", prompt: "Enter the exact value.",
       solution: String.raw`__The domain.__ The right side is nonnegative, so $x\ge0$, and $x\ne0$; then $1-\frac1x\ge0$ forces $x\ge1$.
 
@@ -836,7 +836,7 @@ __Check the branch.__ Squaring can add solutions, so check: at $x=\frac{1+\sqrt5
     },
     "ch-amc17b": {
       kind: "practice", slug: "2017-amc-12b-23",
-      hints: [String.raw`$f(x)-x^2$ vanishes at $2$, $3$ and $4$. What does that make $f$?`, String.raw`Where does $f$ meet the line through $A$ and $B$? Subtract the line from $f$ and factor.`],
+      hints: [String.raw`The three given points lie on a familiar curve. What does $f$ have in common with it?`, String.raw`Where does $f$ meet the line $AB$? Which two roots of that equation are already known?`],
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`__The form of $f$.__ $f(x)-x^2$ has degree $3$ and vanishes at $2$, $3$, $4$, so $f(x)=x^2+c(x-2)(x-3)(x-4)$ with $c\ne0$.
 

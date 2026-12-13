@@ -816,7 +816,7 @@ __The answer.__ The probability is $23\cdot\bigl(\tfrac25\bigr)^4\bigl(\tfrac35\
     },
     "ch-smt11": {
       kind: "practice", slug: "2011-smt-advanced-10",
-      hints: [String.raw`Fill the box slice by slice. Which sets of cells of the next $2\times2$ slice can bricks from the current slice cover, and which of them behave alike?`],
+      hints: [String.raw`What can the bricks of one $2\times2$ slice leave sticking into the next slice, and which of those patterns behave alike?`],
       answer: "23409", prompt: "Enter the number of ways.",
       solution: String.raw`__Profiles.__ Fill the box one $1\times2\times2$ slice at a time. The profile is the set of cells of the next slice already covered by bricks sticking out. In a slice, the cells not yet covered are either covered by bricks lying in the slice or by bricks sticking into the next slice, and the bricks lying in the slice must tile what is left.
 
@@ -836,7 +836,7 @@ The answer is $23409$. Curiously, $9$, $121$, $1681$, $23409$ are the squares of
     },
     "ch-aime18b": {
       kind: "practice", slug: "2018-aime-i-12",
-      hints: [String.raw`Decide the elements three at a time. How does the difference between the counts at residue $0$ and at residue $1$ change after each block?`],
+      hints: [String.raw`What residues modulo $3$ do the sums of the subsets of $\{3j+1,3j+2,3j+3\}$ have?`],
       answer: "683", prompt: "Enter the integer $m$.",
       solution: String.raw`__The state__ is $s(T)$ modulo $3$; let $(x_0,x_1,x_2)$ be the counts. Decide the elements in the blocks $\{1,2,3\},\{4,5,6\},\dots,\{16,17,18\}$. The $8$ subsets of one block have sums with residues $0,1,2,0,0,1,2,0$, that is, four with residue $0$ and two each with residues $1$ and $2$, and every block gives the same residues. So one block changes the counts to
 $$x_r'=4x_r+2x_{r-1}+2x_{r-2}.$$
@@ -847,7 +847,7 @@ so $m=683$.`
     },
     "ch-aime18": {
       kind: "practice", slug: "2018-aime-i-14",
-      hints: [String.raw`Remove $E$. What graph is left, and where can a jump into $E$ come from?`],
+      hints: [String.raw`What graph do the vertices other than $E$ form, and from where can a jump into $E$ come?`],
       answer: "351", prompt: "Enter the number of sequences.",
       solution: String.raw`__The graph.__ Without $E$, the heptagon is the path $P_4,P_5,S,P_1,P_2,P_3$; number its vertices $1$ to $6$, so the frog starts at $3$, and a jump into $E$ is possible from vertex $1$ ($P_4$) and from vertex $6$ ($P_3$). A sequence of $k$ jumps ending at $E$ is a walk of $k-1$ jumps on the path from $3$ to vertex $1$ or $6$, followed by the jump into $E$.
 
