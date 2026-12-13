@@ -77,7 +77,6 @@
   border-radius: 8px; border: 1px solid var(--border); background: var(--bg); color: var(--text); }
 .cp-input:focus { outline: none; border-color: var(--bk-ink); }
 .cp-btns { display: inline-flex; gap: 8px; }
-.cp-root .cp-btns .hp-btn, .cp-root .cp-work-choice .hp-btn { padding: 8px 14px; }
 :root[data-theme] .cp-root .cp-go { background: color-mix(in srgb, var(--bk-a) 72%, var(--bk-b)); color: #fff; }
 .cp-show:disabled { cursor: not-allowed; opacity: 0.45; }
 .cp-work-proof { align-items: flex-start; }
