@@ -1,0 +1,127 @@
+// CHROME=/usr/bin/chromium COMPMATH_URL=http://localhost:8765 node tools/check-ui-buttons.cjs
+// Checks the button and layout changes of PRs 560 and 561 (owner, 2026-12-13) in a real browser:
+// - a textbook's text is centered on the page whether the chapter rail is shown or hidden, in the
+//   live books and the preview books, and the rail sits to its left;
+// - the rail follows its own Learn setting (Textbook chapter sidebar, hidden by default), and Study
+//   sidebars only hides the section navigation of the Learn, Practice and Arena pages;
+// - the compact rail's tabs are 24px tall;
+// - controls that work the same everywhere (the top bar's buttons, add-to-list, Copy) hover in the
+//   app's blue in every area; an answer choice's hover changes its border, never its text;
+// - the Filters dialog's chosen chips and the page tools' Text size and Theme switches are blue;
+//   the contest box's current problem is filled in the area's color;
+// - Study recommendations closes with an X (an icon button named Close).
+const {chromium}=require('playwright'),assert=require('node:assert/strict');
+const base=process.env.COMPMATH_URL||'http://localhost:8765';
+let checks=0;
+const ok=(cond,msg)=>{assert.ok(cond,msg);checks++;};
+const eq=(a,b,msg)=>{assert.equal(a,b,msg);checks++;};
+async function open(browser,{width=1280,theme='light',prefs={}}={}){
+  const page=await browser.newPage({viewport:{width,height:900}}),errors=[];
+  page.on('pageerror',e=>errors.push(e.message));page.setDefaultTimeout(15000);
+  await page.addInitScript(([t,p])=>{localStorage.setItem('theme',t);const s=JSON.parse(localStorage.getItem('mq-settings')||'{}');s.prefs=Object.assign(s.prefs||{},p);localStorage.setItem('mq-settings',JSON.stringify(s));},[theme,prefs]);
+  page.errors=errors;return page;
+}
+// The computed color of a CSS variable, read through a probe inside the page's body (so the
+// area's variables apply).
+const varColor=(page,name)=>page.evaluate(n=>{const d=document.createElement('span');d.style.color=`var(${n})`;document.body.appendChild(d);const c=getComputedStyle(d).color;d.remove();return c;},name);
+const style=(loc,prop)=>loc.evaluate((el,p)=>getComputedStyle(el)[p],prop);
+async function settle(page){await page.mouse.move(1,899);await page.waitForTimeout(250);}
+
+(async()=>{const browser=await chromium.launch({executablePath:process.env.CHROME||undefined,args:['--no-sandbox']});try{
+for(const theme of ['light','dark']){
+  // 1. Textbook layout: centered text, the rail to its left, its own setting.
+  for(const width of [1100,1280,1700])for(const [sidebars,rail] of [['hide','hide'],['hide','show'],['show','hide'],['show','show']])
+  for(const url of ['#/learn/amc-geometry/s5/5','#/preview/algebra-2/a2.1/1']){
+    const page=await open(browser,{width,theme,prefs:{studySidebars:sidebars,bookRail:rail}});
+    await page.goto(base+'/'+url);await page.locator('.bk-body').waitFor();await page.waitForTimeout(300);
+    const where=`${url} ${width}px ${theme}, study sidebars ${sidebars}, rail ${rail}`;
+    eq(await page.locator('.bk-view > .bk-rail').isVisible(),rail==='show',`the chapter rail follows its own setting (${where})`);
+    const box=await page.evaluate(()=>{const r=e=>e.getBoundingClientRect(),b=r(document.querySelector('.bk-body .lp-grid')||document.querySelector('.bk-body')),k=document.querySelector('.bk-view > .bk-rail');
+      return{page:document.documentElement.clientWidth/2,text:(b.left+b.right)/2,left:b.left,width:b.width,rail:k&&k.offsetParent?r(k).right:null,tab:k&&k.offsetParent?r(k.querySelector('.bk-tab')).height:null};});
+    ok(Math.abs(box.page-box.text)<=2,`the text is centered on the page (${where}): ${JSON.stringify(box)}`);
+    if(rail==='show'){ok(box.rail<=box.left,`the rail sits left of the text (${where})`);eq(Math.round(box.tab),24,`compact rail tabs (${where})`);}
+    ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),`no horizontal overflow (${where})`);
+    assert.deepEqual(page.errors,[]);await page.close();
+  }
+  // 2. Study sidebars hides only the section navigation on the space pages.
+  for(const sidebars of ['hide','show']){
+    const page=await open(browser,{theme,prefs:{studySidebars:sidebars}});
+    for(const url of ['#/learn','#/practice','#/arena']){
+      await page.goto(base+'/'+url);await page.locator('#content h1, #content h2').first().waitFor();await page.waitForTimeout(300);
+      eq(await page.locator('.layout').evaluate(el=>el.classList.contains('no-sidebar')),sidebars==='hide',`Study sidebars ${sidebars} on ${url}`);
+    }
+    assert.deepEqual(page.errors,[]);await page.close();
+  }
+  // 3. Settings: the textbook rail's own setting, hidden by default, switches the page's attribute.
+  {
+    const page=await open(browser,{theme});
+    await page.goto(base+'/#/settings');await page.locator('.settings-head').waitFor();
+    const group=page.getByRole('radiogroup',{name:'Textbook chapter sidebar'});
+    eq((await group.locator('[aria-checked="true"]').innerText()).trim(),'Hide','the textbook rail is hidden by default');
+    await group.getByRole('radio',{name:'Show'}).click();
+    eq(await page.evaluate(()=>document.documentElement.dataset.bookRail),'show','choosing Show shows the rail');
+    eq(await page.evaluate(()=>document.documentElement.dataset.studySidebars),'hide','Study sidebars is unchanged');
+    assert.deepEqual(page.errors,[]);await page.close();
+  }
+  // 4. App-wide controls hover blue in every area; an answer choice's hover changes only its border.
+  for(const url of ['#/practice','#/arena','#/learn','#/formulas/geometry']){
+    const page=await open(browser,{theme});
+    await page.goto(base+'/'+url);await page.locator('#content h1, #content h2').first().waitFor();await page.waitForTimeout(300);
+    const accent=await varColor(page,'--accent');
+    for(const id of ['#adv-btn','#settings-btn']){
+      const btn=page.locator(id);await btn.hover();await page.waitForTimeout(250);
+      eq(await style(btn,'borderTopColor'),accent,`${id} hovers blue on ${url} (${theme})`);
+      await settle(page);
+    }
+    if(url!=='#/formulas/geometry'){
+      await page.evaluate(()=>{const d=document.createElement('div');d.className='rand-btns';d.innerHTML='<button type="button" role="radio" aria-checked="false" id="probe-choice">A</button>';document.querySelector('#content').prepend(d);});
+      const choice=page.locator('#probe-choice');await settle(page);
+      const before={c:await style(choice,'color'),b:await style(choice,'borderTopColor')};
+      await choice.hover();await page.waitForTimeout(250);
+      const after={c:await style(choice,'color'),b:await style(choice,'borderTopColor')};
+      eq(after.c,before.c,`an answer choice keeps its text color on hover (${url}, ${theme})`);
+      ok(after.b!==before.b,`an answer choice's border changes on hover (${url}, ${theme})`);
+    }
+    assert.deepEqual(page.errors,[]);await page.close();
+  }
+  // The add-to-list button on a card hovers blue on a reference page too.
+  {
+    const page=await open(browser,{theme});
+    await page.goto(base+'/#/formulas/geometry');const add=page.locator('.addlist-btn').first();await add.waitFor();
+    await add.hover();await page.waitForTimeout(250);
+    eq(await style(add,'borderTopColor'),await varColor(page,'--accent'),`add-to-list hovers blue (${theme})`);
+    // 5. Filters dialog: a chosen chip is tinted blue.
+    await settle(page);await page.locator('#filters-btn').click();
+    const chip=page.locator('#s-tiers .filter-chip').first();await chip.waitFor();
+    if(!(await chip.getAttribute('class')).includes('active'))await chip.click();
+    const on=page.locator('#s-tiers .filter-chip.active').first();await on.waitFor();
+    eq(await style(on,'borderTopColor'),await varColor(page,'--accent'),`a chosen filter chip is blue (${theme})`);
+    assert.deepEqual(page.errors,[]);await page.close();
+  }
+  // The add-to-list popup's Create button hovers blue on a card page and on a list page alike.
+  for(const url of ['#/formulas/geometry','#/list/route-amc-geometry']){
+    const page=await open(browser,{theme});
+    await page.goto(base+'/'+url);const add=page.locator('.addlist-btn').first();await add.waitFor();
+    await add.click();const create=page.locator('.lm-new button[type="submit"]');await create.waitFor();
+    await create.hover();await page.waitForTimeout(250);
+    eq(await style(create,'borderTopColor'),await varColor(page,'--accent'),`the add-to-list Create button hovers blue on ${url} (${theme})`);
+    assert.deepEqual(page.errors,[]);await page.close();
+  }
+  // 6. Page tools: Text size and Theme are switches in blue.
+  {
+    const page=await open(browser,{theme,prefs:{tools:'on'}});
+    await page.goto(base+'/#/f/pythagorean-theorem');await page.locator('.page-tools').waitFor();
+    const chosen=page.locator('.page-tools [role="radiogroup"][aria-label="Text size"] [aria-checked="true"]');
+    eq(await style(chosen,'color'),await varColor(page,'--accent'),`the chosen text size is blue (${theme})`);
+    assert.deepEqual(page.errors,[]);await page.close();
+  }
+  // 7. The contest box on a problem page: the current problem is filled in Practice's color.
+  {
+    const page=await open(browser,{theme});
+    await page.goto(base+'/#/problem/2018-amc-10a-1');const here=page.locator('.contest-nav .cn-here').first();await here.waitFor();
+    eq(await style(here,'backgroundColor'),await varColor(page,'--c-practice'),`the current contest problem is filled purple (${theme})`);
+    assert.deepEqual(page.errors,[]);await page.close();
+  }
+}
+console.log(`textbook centering and rail, Study sidebars, app-wide blue controls, answer choices, filter chips, page tools and the contest box: ${checks} checks passed`);
+}finally{await browser.close();}})().catch(e=>{console.error(e);process.exit(1);});

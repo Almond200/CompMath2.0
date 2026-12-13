@@ -2526,6 +2526,9 @@ body[data-space="patterns"] .space-ref-menu [data-space-go="patterns"] { backgro
 .hp-btn-soft { background: var(--bg-panel); color: var(--text); border: 1px solid var(--border); font-weight: var(--btn-weight); }
 body .hp-btn.hp-btn-soft:not(:disabled):hover,
 :root[data-theme="dark"] .hp-btn.hp-btn-soft:not(:disabled):hover { border-color: var(--btn-hi); color: var(--btn-hi); filter: none; }
+/* The add-to-list popup works the same on every page, so its Create button hovers in the app's
+   blue everywhere; it was green on list pages and blue on card pages (owner, 2026-12-13). */
+:root body .lm-new .hp-btn.hp-btn-soft:not(:disabled):hover { border-color: var(--accent); color: var(--accent); }
 .hp-link { display: inline-block; margin-top: 6px; font-size: 13px; font-weight: 700; color: var(--accent); text-decoration: none; }
 .hp-mine-foot { margin-top: 10px; display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; }
 .hp-mine-foot a { color: var(--text-dim); text-decoration: none; font-weight: 600; }
@@ -3812,13 +3815,16 @@ html .content:has(> .bk-view), html[data-density] .content:has(> .bk-view) { pad
 .bk-view, .bk-contents { --bk-ink: var(--bk-b); --bk-soft: color-mix(in srgb, var(--bk-a) 16%, transparent); }
 .bk-view {
   --bk-rail-w: 40px; --bk-text-w: 1080px;
-  display: grid; grid-template-columns: minmax(var(--bk-rail-w), 1fr) minmax(0, var(--bk-text-w)) minmax(0, 1fr); column-gap: 18px; }
+  /* The book view spans the whole content width (its .learn-page class would cap it at 1180px,
+     flush left, which put the text left of center: PR 561, fixed 2026-12-13). */
+  max-width: none; margin: 0;
+  display: grid; grid-template-columns: minmax(var(--bk-rail-w), 1fr) minmax(0, var(--bk-text-w)) minmax(var(--bk-rail-w), 1fr); column-gap: 18px; }
 /* The page's text is centered on the page by itself, and the chapter rail sits to its left,
-   outside the centering (owner, 2026-12-13): the side columns share the spare width equally,
-   and only when the screen is tight does the left one keep the rail's room. */
+   outside the centering (owner, 2026-12-13): the side columns share the spare width equally and
+   each keeps the rail's room, so on a narrower screen the text narrows but stays centered. */
 .bk-view > .bk-rail { grid-column: 1; justify-self: end; width: var(--bk-rail-w); box-sizing: border-box; }
 .bk-view > .bk-body { grid-column: 2; }
-[data-book-rail="hide"] .bk-view { grid-template-columns: minmax(0, 1fr) minmax(0, var(--bk-text-w)) minmax(0, 1fr); }
+[data-book-rail="hide"] .bk-view { grid-template-columns: minmax(0, 1fr) minmax(0, var(--bk-text-w)) minmax(0, 1fr); column-gap: 0; }
 [data-book-rail="hide"] .bk-view > .bk-rail { display: none; }
 :root[data-theme="dark"] :is(.bk-view, .bk-contents) { --bk-ink: var(--bk-a); --bk-soft: color-mix(in srgb, var(--bk-a) 22%, transparent); }
 /* The rail starts at the top like the header, and stays beside the page as it scrolls (the owner

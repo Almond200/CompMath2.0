@@ -278,7 +278,7 @@ Short reference versions: [[difference-of-squares-rep]], [[sum-of-two-squares]],
     "p-lehigh12": {
       kind: "practice", slug: "2012-lehigh-math-contest-29",
       answer: "45", prompt: "Enter the number.",
-      hints: [String.raw`With positive squares, a representation is a factor pair $d<e$ of $n$ with equal parity. How many divisors does $n$ need?`],
+      hints: [String.raw`Which factor pairs of $n$ come from a difference of two positive squares? How many divisors does that ask of $n$?`],
       solution: String.raw`Three representations with $y\ge1$ need three factor pairs $d<e$ of equal parity. An odd $n$ then needs at least $6$ divisors, and the smallest odd numbers with $6$ divisors are $45=3^2\cdot5$ and $63$; for $n=4m$ the number $m$ needs $6$ divisors, so $n\ge4\cdot12=48$. Even numbers $\equiv2\pmod4$ have none. So the answer is $45$: $45=23^2-22^2=9^2-6^2=7^2-2^2$.`
     },
     "c-65": {
@@ -317,7 +317,7 @@ Without the theorem this is a search over $x$ up to $257$; with it, over $u$ up 
     "p-amc02": {
       kind: "practice", slug: "2002-amc-10b-20",
       answer: "B", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Rewrite the equations as $a+8c=4+7b$ and $8a-c=7-4b$, and square.`],
+      hints: [String.raw`Each equation sets an expression in $a$ and $c$ against one in $b$. What is the sum of the squares of the two expressions in $a$ and $c$?`],
       solution: String.raw`The equations say $a+8c=4+7b$ and $8a-c=7-4b$. Square and add; the cross terms cancel exactly as in {{ref:thm-bf}}:
 $$(a+8c)^2+(8a-c)^2=65\left(a^2+c^2\right),$$
 $$(4+7b)^2+(7-4b)^2=65\left(1+b^2\right).$$
@@ -398,7 +398,7 @@ The familiar $8$-$15$-$17$ triangle does not count: there $17$ is the hypotenuse
     "p-cayley05": {
       kind: "practice", slug: "2005-cayley-contest-25",
       answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Multiply through by $a^2b^2$: then $\left(\frac{ab}c\right)^2=a^2+b^2$, so $(a,b,ab/c)$ is a Pythagorean triple.`],
+      hints: [String.raw`With the fractions cleared, which Pythagorean triple is hiding in the equation?`],
       solution: String.raw`Multiplying by $a^2b^2$ gives $a^2+b^2=\left(\frac{ab}c\right)^2$, so $d=\frac{ab}c$ is rational with $d^2$ an integer, hence an integer, and $(a,b,d)$ is a Pythagorean triple with $c=\frac{ab}d$. Write $(a,b,d)=k\left(a_0,b_0,d_0\right)$ with the triple primitive. Then $c=\frac{k\,a_0b_0}{d_0}$, and $\gcd(d_0,a_0b_0)=1$, so $d_0\mid k$. So $a$ is a multiple of $d_0a_0$, a leg times the hypotenuse of a primitive triple, and every such multiple works. With $a\le100$: $(3,4,5)$ gives multiples of $15$ and $20$; $(5,12,13)$ gives $65$; every other product is over $100$. The values are $15,30,45,60,75,90,20,40,80,100,65$ (with $60$ counted once), and their sum is $620$, choice (E).`
     },
     "c-bound": {
@@ -440,7 +440,7 @@ A congruence gives a shorter route from the other side: modulo $41$, $x^2\equiv2
     "p-pumac14": {
       kind: "practice", slug: "2014-pumac-division-a-number-theory-5",
       answer: "6", prompt: "Enter the number.",
-      hints: [String.raw`Expand both sides and multiply by $4$; the left side should become a sum of two squares.`],
+      hints: [String.raw`Once everything is on one side, can the equation be written as a sum of two squares equal to a constant?`],
       solution: String.raw`Expand: $(x-y)^2-4=-(xy-2x-2y+4)$, so $x^2-xy+y^2-2x-2y=0$. Multiply by $4$ and complete squares in $u=x+y$ and $w=x-y$: since $x^2-xy+y^2=\frac{u^2+3w^2}4$,
 $$u^2+3w^2-8u=0,\qquad (u-4)^2+3w^2=16.$$
 So $|w|\le2$. For $w=0$, $(u-4)^2=16$ and $u=0$ or $8$; for $w=\pm1$, $(u-4)^2=13$, impossible; for $w=\pm2$, $(u-4)^2=4$ and $u=2$ or $6$. In each case $u\equiv w\pmod2$, so $x=\frac{u+w}2$ and $y=\frac{u-w}2$ are integers. The solutions are $(0,0)$, $(4,4)$, $(2,0)$, $(0,2)$, $(4,2)$, $(2,4)$: there are $6$.`
@@ -503,20 +503,20 @@ The right side is an integer. Since $\sqrt2$, $\sqrt3$ and $\sqrt6$ are irration
     "ch-aime94": {
       kind: "practice", slug: "1994-aime-7",
       answer: "72", prompt: "Enter the number.",
-      hints: [String.raw`The circle has $12$ lattice points. The line must meet the circle only at lattice points: through two of them, or tangent at one.`],
+      hints: [String.raw`How many lattice points does the circle have? Where can a line meet the circle so that every common point is one of them?`],
       solution: String.raw`The circle $x^2+y^2=50$ has $12$ lattice points ({{ref:thm-r2}}: $50=2\cdot5^2$), namely $(\pm1,\pm7)$, $(\pm7,\pm1)$, $(\pm5,\pm5)$. The line $ax+by=1$ meets the circle in one or two points, and all must be lattice points. So it is a line through two of the $12$ points, or the tangent at one of them. There are $\binom{12}2=66$ lines through two points, but the $6$ through opposite points pass through the origin and cannot have the form $ax+by=1$. Every other such line misses the origin, and so has exactly one equation $ax+by=1$. With the $12$ tangents that makes $66-6+12=72$.`
     },
     "ch-bmt22": {
       kind: "practice", slug: "2022-bmt-discrete-math-10",
       answer: "648", prompt: "Enter the number.",
-      hints: [String.raw`Sum the number of representations $x^2+y^2=d$ over all divisors $d$ of $10!$, using {{ref:thm-r2}}.`],
+      hints: [String.raw`For each divisor $d$ of $10!$, how many pairs have $a^2+b^2=d$?`],
       solution: String.raw`$10!=2^8\cdot3^4\cdot5^2\cdot7$. The pairs $(a,b)$ with $a^2+b^2=d$ for a divisor $d=2^i3^j5^k7^l$ number $4(k+1)$ when $j$ is even and $l=0$, and none otherwise ({{ref:thm-r2}}). Summing over $i\in\{0,\dots,8\}$, $j\in\{0,2,4\}$, $k\in\{0,1,2\}$:
 $$9\cdot3\cdot4(1+2+3)=648.$$`
     },
     "ch-aime23": {
       kind: "practice", slug: "2023-aime-i-15",
       answer: "349", prompt: "Enter the number.",
-      hints: [String.raw`With $z=a+bi$, $p=a^2+b^2$, and the real and imaginary parts $X$, $Y$ of $z^3$ satisfy $X^2+Y^2=p^3$. Which triangle inequality can fail? Factor $|X|-|Y|$.`],
+      hints: [String.raw`If $X$ and $Y$ are the real and imaginary parts of $z^3$, how do $X^2+Y^2$ and $p$ compare? Which of the three triangle inequalities can fail?`],
       solution: String.raw`Let $z=a+bi$, so $p=a^2+b^2$ (a prime, so $p\equiv1\pmod4$ or $p=2$, and $a,b\ne0$ with $a\ne b$ unless $p=2$). Replacing $z$ by $\pm z$, $\pm iz$ or their conjugates changes the signs of the parts of $z^3$ and can swap them, so we may take $a>b>0$ and only ask for a triangle with sides $p$, $|X|$, $|Y|$, where
 $$X=a^3-3ab^2,\qquad Y=3a^2b-b^3.$$
 Since $X^2+Y^2=\left|z^3\right|^2=p^3>p^2$, we get $|X|+|Y|>p$, and the condition left is $\bigl||X|-|Y|\bigr|<p$. Now
@@ -528,19 +528,19 @@ The middle factor is a nonzero integer, and since $a+b>\sqrt{a^2+b^2}$ it must b
     "ch-lehigh26": {
       kind: "practice", slug: "2026-lehigh-math-contest-23",
       answer: "5184", prompt: "Enter the number.",
-      hints: [String.raw`By {{ref:thm-diff}}, the number of ways is about half a divisor count. Which divisor counts give exactly $13$?`],
+      hints: [String.raw`How is the number of ways related to the number of divisors? Which divisor counts give exactly $13$?`],
       solution: String.raw`By {{ref:thm-diff}}, an odd $n$ has $\left\lceil\frac{\tau(n)}2\right\rceil$ representations (one per factor pair $d\le e$), $n=4m$ has $\left\lceil\frac{\tau(m)}2\right\rceil$, and $n\equiv2\pmod4$ has none. Exactly $13$ means $\tau=25$ or $26$. The smallest odd number with $25$ or $26$ divisors is $3^4\cdot5^4=50625$. The smallest $m$ with $25$ divisors is $2^4\cdot3^4=1296$, and with $26$ it is $2^{12}\cdot3$; so the best multiple of $4$ is $4\cdot1296=5184$, which is the answer.`
     },
     "ch-bmt19": {
       kind: "practice", slug: "2019-bmt-algebra-10",
       answer: "1401", prompt: "Enter the number.",
-      hints: [String.raw`Write the left side as $(x+y)^2+(x+z)^2+2(y-z)^2$.`],
+      hints: [String.raw`Can the left side be written as a sum of squares? Which pairs of variables belong together?`],
       solution: String.raw`The left side is $(x+y)^2+(x+z)^2+2(y-z)^2$. With $u=x+y$ and $v=x+z$, $y-z=u-v$, so the condition is $u^2+v^2+2(u-v)^2<5$, that is, $3u^2-4uv+3v^2<5$. This positive form allows only $(u,v)=(0,0)$, $(\pm1,0)$, $(0,\pm1)$, $(1,1)$, $(-1,-1)$ (each other small pair gives at least $7$). For each, $y=u-x$ and $z=v-x$, and $x$ ranges over the values with $|x|,|u-x|,|v-x|\le100$: $201$ values for $(0,0)$ and $200$ for each of the other six. The total is $201+6\cdot200=1401$.`
     },
     "ch-cmimc16": {
       kind: "practice", slug: "2016-cmimc-number-theory-5",
       answer: "5", prompt: "Enter the number.",
-      hints: [String.raw`$p^n=(r-q)(r+q)$, so both factors are powers of $p$. Consider parity.`],
+      hints: [String.raw`What does $r^2-q^2$ factor into, and what can the factors be when their product is a power of a prime?`],
       solution: String.raw`$p^n=(r-q)(r+q)$, so $r-q=p^i$ and $r+q=p^j$ with $i<j$, $i+j=n$.
 
 If $q=2$, then $r$ is odd and $p^j-p^i=4$, so $p$ is odd and $i=0$: $r=3$ and $p^n=5$, giving $n=1$.
@@ -552,7 +552,7 @@ So $n\in\{1,4\}$, and the sum is $5$.`
     "ch-amc23": {
       kind: "practice", slug: "2023-amc-10a-17",
       answer: "A", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Triangle $ABP$ has legs $30$ and $BP<28$. Which $BP$ makes the hypotenuse an integer?`],
+      hints: [String.raw`Which of the three right triangles has a known leg, and what limits its other leg?`],
       solution: String.raw`{{fig:rect30}}
 
 In {{ref:fig:rect30}}, triangle $ABP$ is right with legs $30$ and $BP$, and $30^2=(AP-BP)(AP+BP)=900$ with both factors even ({{ref:thm-diff}}): the pairs $2\cdot450$, $6\cdot150$, $10\cdot90$, $18\cdot50$ give $BP=224,72,40,16$. Only $BP=16<28$ fits, with $AP=34$. Likewise triangle $QDA$ has legs $28$ and $DQ<30$, and $28^2=784$ gives $2\cdot392$, $4\cdot196$, $8\cdot98$, $14\cdot56$, that is, $DQ=195,96,45,21$; so $DQ=21$, $AQ=35$. Then $PC=12$, $CQ=9$, and $PQ=15$, an integer as required. The perimeter of $APQ$ is $34+15+35=84$, choice (A).`
