@@ -172,3 +172,4 @@ All twelve decisions are made. Each now governs the work; AUTHORING-STANDARD.md 
   - A new chapter **C2.6 States and Transitions** (six sections, `books/combinatorics-2/C2.06-states-and-transitions.md`) is inserted after C2.5. The import's C2.6–C2.11 become C2.7–C2.12: their files are renamed, and every citation in `books/`, `spec/`, `packets/`, the batch plans, DEVELOPMENT-PLAN.md and the written chapters is renumbered. This log and the frozen import keep the old numbers.
   - C2.7.2 cites the state table instead of teaching it.
   - Totals: 137 chapters and 797 sections. `check-spec.py` expects them; `build-curriculum.py --check` maps the import's file names to the renamed files.
+- **2026-12-13, faults list.** At the owner's request, AUTHORING-STANDARD.md §15.3 gains "Faults found before": the thirteen faults the A2/C2 content review found in several chapters, to avoid when writing and to look for when reviewing; §6 points to it. No curriculum text changed.
