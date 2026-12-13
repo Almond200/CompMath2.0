@@ -56,7 +56,7 @@ The specification is the canonical plan. The Think Academy Year 2 lessons (suppl
 
 ## 6. Acceptance
 
-A chapter reaches S5 in TRACKER.md only when: every section's purpose in the packet is met; the prerequisite check passes (no later concept is required without a bridge or an optional label); every number and answer is verified; it reads sequentially as a student without opening a card; and the acceptance gates in `spec/teaching-pilots.md` §6 (prerequisite check, first-step diagnostic, misconception contrast, exact-answer verification, delayed transfer) are satisfied, with the specification's "faded guidance" gate replaced by progressively less scaffolded independent practice (§11); and the chapter meets §11's practice ranges or records why it departs from them. From Geometry II on, a chapter reaches S5 with its volume: after the chapter pass, the volume pass and the technical review of §15, on the owner's approval of the whole volume.
+A chapter reaches S5 in TRACKER.md only when: every section's purpose in the packet is met; the prerequisite check passes (no later concept is required without a bridge or an optional label); every number and answer is verified; it reads sequentially as a student without opening a card; and the acceptance gates in `spec/teaching-pilots.md` §6 (prerequisite check, first-step diagnostic, misconception contrast, exact-answer verification, delayed transfer) are satisfied, with the specification's "faded guidance" gate replaced by progressively less scaffolded independent practice (§11); and the chapter meets §11's practice ranges or records why it departs from them. From Geometry II on, a chapter reaches S5 with its volume: after the chapter pass, the volume pass and the technical review of §15, on the owner's approval of the whole volume. Writing and reviewing a chapter both use the list of past faults at the end of §15.3.
 
 ## 7. Naming and numbering (owner, 2026-11-28)
 
@@ -272,6 +272,21 @@ Each chapter is read as a student who has read only the earlier chapters and the
 **Diagrams.**
 - Every Example whose solution names points, lines or lengths that its statement and archive diagram do not show gets a figure, and every synthetic proof has one (§9). An Example that is a computation in one variable needs none, and the batch plan says so (Geometry II: 228 figures; 11 of its 165 Examples, each an equation or a computation, deliberately have none). In the other subjects the same test applies to graphs, tables, state diagrams and lattice drawings: draw one where the solution uses a picture, not for uniformity. Every Practice, Review or Challenge Problem with a visual element also gets one (§9, owner, 2026-12-12).
 - Every figure is cited by number where it is first used (§9.7; `check-chapters.cjs` enforces it).
+
+**Faults found before: avoid them when writing, look for them when reviewing** (owner, 2026-12-13, from the content review of Algebra II and Combinatorics II, PR #560). Each was found in several chapters, so a chapter is not finished until it has been read against this list.
+1. **Hints that hand over the method.** A hint that opens with a verb of action, names the theorem, or gives the key fact (§14). The review rewrote 349 hints across A2, C2, N2 and G2, and 30 more in N2.7–N2.9.
+2. **No conceptual Checkpoint.** Every chapter has at least one lettered Checkpoint whose wrong choices are real misconceptions, and whose solution names the misconception behind the most tempting one (§10). Fourteen chapters had none.
+3. **Practice running hard to easy.** A section's own warm-up problems come before the hard archive problems, not after them (§11).
+4. **Visual problems with no diagram.** Every problem with a visual element gets one: a grid, board, path, tiling, coloring, walk on a graph, state diagram, polyhedron, geometric configuration, or a graph that the solution reasons from (§9). C2.5.3 had none.
+5. **"Optional" material that later work uses.** A section labeled optional, extension or second pass must have nothing later depend on it; if something does, say what (§1).
+6. **A term used before it is defined.** Define each term where it is first used, and cite that place when a later chapter uses it (A2.8 used "fixed point" undefined).
+7. **A false sentence inside a correct solution.** Read every sentence of a solution, not only its answer (A2.11 said three factors had no constant sum when they did).
+8. **Tools from outside the chapter.** No calculus, and no theorem cited by a bare name the books never taught (C2.3 used a derivative; A2.12 cited "Apollonius's theorem" instead of G2.5.5).
+9. **A result stated before it is seen.** Show the small cases or the table first, then state the theorem (§13; C2.5's ring formula was stated cold).
+10. **Answers given away.** A table, a figure or a worked line must not print the answer to a later Practice or Review Problem (C2.5's tables showed four).
+11. **Review sets that are all hard archive problems.** A Review set opens with a few problems a student who read the chapter can do, rising to the hard ones (C2.6, 7, 9, 10, 12; A2.17, 20).
+12. **Vague prerequisites.** Name the section ("A2.10.3"), not the book ("A1, A2").
+13. **Lost backslashes.** A title or caption with TeX goes in `String.raw` (JavaScript) or `r"..."` (Python figure scripts); a plain string turns `\circ` or `\to` into a control character.
 
 **Records.** The packet (changes and counts), TRACKER, `verify/` and `figures/` are updated, and every gate and `check-preview.cjs` passes.
 
