@@ -379,14 +379,18 @@ So $21$ walks return to $A$. The total $21+60=81=3^4$ is a check: every walk has
       title: "Two states are enough",
       solution: String.raw`__The state.__ Only one thing matters: whether Macky has the ball. Let $m_n$ count pass sequences of length $n$ ending with Macky and $o_n$ those ending with one of the other two.
 
-__The transitions.__ From Macky the ball goes to either other player; from another player it goes to Macky or to the third player. So $m_{n+1}=o_n$ and $o_{n+1}=2m_n+o_n$.
+__The transitions.__ From Macky the ball goes to either other player; from another player it goes to Macky or to the third player. So $m_{n+1}=o_n$ and $o_{n+1}=2m_n+o_n$ ({{ref:fig:pass-states}}).
+
+{{fig:pass-states}}
 
 __The table.__ From $(m_0,o_0)=(1,0)$: $(0,2)$, $(2,2)$, $(2,6)$, $(6,10)$, $(10,22)$, $(22,42)$, $(42,86)$. After seven passes, $m_7=42$. (Check: $42+86=128=2^7$.)`
     },
     "p-calgary22": {
       kind: "practice", slug: "2022-calgary-junior-math-contest-9",
       answer: "48", prompt: "Enter the number of integers.",
-      solution: String.raw`__The graph.__ The allowed pairs are the two-digit squares and three times squares: $16,25,36,49,64,81$ and $12,27,48,75$. Draw an arrow from the first digit to the second: $1\to6$, $2\to5$, $3\to6$, $4\to9$, $6\to4$, $8\to1$, $1\to2$, $2\to7$, $4\to8$, $7\to5$. The number is a walk in this graph from $4$ to $5$.
+      solution: String.raw`__The graph.__ The allowed pairs are the two-digit squares and three times squares: $16,25,36,49,64,81$ and $12,27,48,75$. Draw an arrow from the first digit to the second: $1\to6$, $2\to5$, $3\to6$, $4\to9$, $6\to4$, $8\to1$, $1\to2$, $2\to7$, $4\to8$, $7\to5$. The number is a walk in this graph from $4$ to $5$ ({{ref:fig:digit-graph}}).
+
+{{fig:digit-graph}}
 
 __Walks from $4$ to $5$.__ From $4$: to $9$ (a dead end) or to $8$, then $8\to1$, then $1\to6$ (which leads $6\to4$, back to the start) or $1\to2$, then $2\to5$ or $2\to7\to5$. So a number is some number $j\ge0$ of loops $4816$, then $4812$, then $5$ or $75$. Each loop adds $4$ digits; the final part $48125$ or $481275$ has $5$ or $6$ digits.
 
@@ -431,7 +435,9 @@ __The table.__ Fill the rows from $y=0$ upward, each row from left to right:
 | $y=1$ | $1$ | $2$ | $5$ | $10$ | $20$ |
 | $y=0$ | $1$ | $1$ | $2$ | $3$ | $5$ |
 
-For example, $F(2,2)=F(1,2)+F(0,2)+F(2,1)+F(2,0)=5+2+5+2=14$. The answer is $556$.
+For example, $F(2,2)=F(1,2)+F(0,2)+F(2,1)+F(2,0)=5+2+5+2=14$ ({{ref:fig:frog-jumps}}). The answer is $556$.
+
+{{fig:frog-jumps}}
 
 __Why not a formula.__ A route is a choice of jump lengths in each direction and an interleaving of them, so a formula exists, but it is a sum over all ways of writing $4$ as $1$s and $2$s twice over. The table is shorter and harder to get wrong.`
     },
@@ -443,16 +449,9 @@ __Why not a formula.__ A route is a choice of jump lengths in each direction and
     "p-smt18": {
       kind: "practice", slug: "2018-smt-general-14",
       answer: "208", prompt: "Enter the integer answer.",
-      solution: String.raw`The forbidden points are the corners of the two black holes: $(1,4),(2,4),(1,5),(2,5)$ and $(3,1),(4,1),(3,2),(4,2)$. Fill the table of {{ref:thm-grid}} with $0$ at those eight points. Row by row from $y=0$, for $x=0,\dots,6$:
+      solution: String.raw`The forbidden points are the corners of the two black holes: $(1,4),(2,4),(1,5),(2,5)$ and $(3,1),(4,1),(3,2),(4,2)$. Fill the table of {{ref:thm-grid}} with $0$ at those eight points, row by row from $y=0$, each entry the sum of the one to its left and the one below ({{ref:fig:black-holes}}).
 
-| | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ |
-| $y=6$ | $1$ | $1$ | $1$ | $11$ | $41$ | $102$ | $208$ |
-| $y=5$ | $1$ | $0$ | $0$ | $10$ | $30$ | $61$ | $106$ |
-| $y=4$ | $1$ | $0$ | $0$ | $10$ | $20$ | $31$ | $45$ |
-| $y=3$ | $1$ | $4$ | $10$ | $10$ | $10$ | $11$ | $14$ |
-| $y=2$ | $1$ | $3$ | $6$ | $0$ | $0$ | $1$ | $3$ |
-| $y=1$ | $1$ | $2$ | $3$ | $0$ | $0$ | $1$ | $2$ |
-| $y=0$ | $1$ | $1$ | $1$ | $1$ | $1$ | $1$ | $1$ |
+{{fig:black-holes}}
 
 The answer is $208$. (Subtraction would need inclusion–exclusion over eight points; the table needs eight zeros.)`
     },
