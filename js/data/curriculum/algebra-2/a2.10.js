@@ -153,6 +153,8 @@ __The initial terms can be matched.__ In part 1 we need $A+B=a_0$ and $Ar_1+Br_2
 
 __Nothing else is a solution.__ The formula with these $A,B$ obeys the recurrence and has the right initial terms, so it is the sequence (Section A2.10.1).
 
+{{item:c-double}}
+
 A recurrence for $a_n$ with an added constant, $a_{n+2}=pa_{n+1}+qa_n+s$, is shifted to this form by a constant $c$ with $c=pc+qc+s$, as in Section A2.10.2. When $1$ is a root of the characteristic equation that constant does not exist, and the differences $a_{n+1}-a_n$ obey a recurrence of order one instead (Section A2.10.1; {{ref:ex-pumac11}}).
 
 {{item:c-repeat}}
@@ -184,7 +186,7 @@ Two sequences defined together, such as $a_{n+1}=-b_n$ and $b_{n+1}=2a_n-3b_n$, 
 {{item:pp-cassini}}`
     },
     "A2.10.5": {
-      body: String.raw`__Extension.__ Nothing later in this volume depends on this section.
+      body: String.raw`__Extension.__ Nothing later in the volume's chapters depends on this section, but two of this chapter's Challenge Problems ({{ref:ch-hmmt23}} and {{ref:ch-pumac17}}) use its methods; read it before them.
 
 A recurrence $a_{n+1}=f(a_n)$ iterates the function $f$ (A2.8.2). When $f$ is linear we can solve it (Section A2.10.2). This section solves it for the next simplest functions, the __linear-fractional__ ones, $f(x)=\dfrac{px+q}{rx+s}$ with $r\ne0$ and $ps-qr\ne0$. The idea is the same: transform the sequence until it becomes arithmetic or geometric.
 
@@ -242,7 +244,7 @@ In each model, the recurrence came from a statement about one step: the largest 
 {{item:p-amc23}}`
     },
     "A2.10.7": {
-      body: String.raw`__Extension.__ A second-pass section: it can be read after the rest of the chapter.
+      body: String.raw`__Extension.__ A second-pass section. Section A2.10.8 uses its results, so read the two together.
 
 Many problems ask what a sequence approaches. A sequence $a_n$ __converges__ to $L$, or has __limit__ $L$, if $\lvert a_n-L\rvert$ becomes and stays smaller than any positive number we name. This volume uses only the facts A1.9 used for infinite geometric series: if $0\le\lvert p\rvert<1$, then $p^n$ tends to $0$; and a sequence that is __increasing and bounded above__ (or decreasing and bounded below) converges. The second fact is a property of the real numbers; we use it without proof.
 
@@ -394,7 +396,7 @@ Choice (D). (In fact $a_n=\frac{n(n+1)}2$.)`
 $$n+1=\frac{827392}{4096}=202,$$
 and $n=201$, choice (C).
 
-__Check.__ Without the shift we would have to undo the machine twelve times, $x\mapsto\frac{x-1}2$, and the same answer would appear only at the end.`
+__The slow route.__ Without the shift we would have to undo the machine twelve times, $x\mapsto\frac{x-1}2$, and the same answer would appear only at the end.`
     },
     "ex-amc26": {
       kind: "example", slug: "2026-amc-10a-18",
@@ -466,7 +468,7 @@ __Check.__ $a_2=2\cdot1=2$ and $a_3=3(1+2)=9$; the formula $a_n=n\cdot\frac{n!}2
     },
     "p-pumac10": {
       kind: "practice", slug: "2010-pumac-division-b-algebra-7",
-      hints: [String.raw`Restrict to integers, $a_n=f(n)$, and find a particular solution of the form $C\cdot2^n$.`],
+      hints: [String.raw`Which values of $f$ does the question involve, and what kind of recurrence do they satisfy?`],
       answer: "51", prompt: "Enter the last two digits.",
       solution: String.raw`__The closed form.__ On the integers, $a_n=f(n)$ satisfies $a_{n+1}=-a_n+2^n$. The particular solution $C\cdot2^n$ needs $2C=-C+1$, so $C=\frac13$, and
 $$a_n=\frac{2^n}3+(-1)^n\left(2010-\frac13\right).$$
@@ -483,7 +485,7 @@ So $\frac1{r_k}=\frac1{2015}+\frac13+\frac14+\dots+\frac1k$, and $a_k<a_{k-1}$ e
     },
     "p-amc24": {
       kind: "practice", slug: "2024-amc-12a-21",
-      hints: [String.raw`Clear the denominators. Which multiple of $a_n$ appears on the left, and which multiple of $a_{n-1}$ on the right?`],
+      hints: [String.raw`Without the fractions, which multiple of $a_n$ appears on the left, and which multiple of $a_{n-1}$ on the right?`],
       answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`__Normalize.__ Multiply by $n(n-1)$: $n(a_n-1)=(n-1)(a_{n-1}+1)$, that is, $na_n=(n-1)a_{n-1}+2n-1$. So $c_n=na_n$ has known differences, $c_n-c_{n-1}=2n-1$, and $c_1=2$. Adding, $c_n=2+(3+5+\dots+(2n-1))=n^2+1$, so $a_n=n+\frac1n$.
 
@@ -496,6 +498,15 @@ The last sum is more than $1$ and less than $1+\sum_{n=2}^{100}\frac1{n(n-1)}=2-
       q: String.raw`Let $a_0=2$, $a_1=5$ and $a_{n+2}=5a_{n+1}-6a_n$. Find $a_4$.`,
       answer: "97",
       solution: String.raw`$a_2=25-12=13$, $a_3=65-30=35$, $a_4=175-78=97$. Compare with powers: $2=1+1$, $5=2+3$, $13=4+9$, $35=8+27$, $97=16+81$.`
+    },
+    "c-double": {
+      kind: "checkpoint",
+      q: String.raw`Which sequence can satisfy $a_{n+2}=4a_{n+1}-4a_n$ for all $n\ge0$?`,
+      choices: [String.raw`$2^n+(-2)^n$`, String.raw`$(1+n)\,2^n$`, String.raw`$n^2\,2^n$`, String.raw`$3\cdot2^n+4^n$`],
+      answer: "B",
+      solution: String.raw`The characteristic equation is $r^2-4r+4=(r-2)^2=0$, with the double root $2$. By part 2 of the theorem every solution is $(A+Bn)2^n$, and $(1+n)2^n$ has this form with $A=B=1$: its terms $1,4,12,32$ obey the rule ($4\cdot12-4\cdot4=32$).
+
+The tempting choice $2^n+(-2)^n$ treats the repeated root as the pair $\pm2$. Those are the roots of $r^2-4=0$, the equation of the different recurrence $a_{n+2}=4a_n$; here the terms $2,0,8,0$ fail the rule, since $4\cdot8-4\cdot0=32\ne0$. A double root contributes $2^n$ and $n2^n$, so $n^2\,2^n$ (which would need a triple root) fails too, and $4^n$ takes a coefficient of the rule for a root.`
     },
     "c-repeat": {
       kind: "checkpoint",
@@ -554,7 +565,7 @@ __The units digits.__ Modulo $10$: $1,3,7,9,7,3,1,3,\dots$. Two consecutive term
     },
     "p-aime90": {
       kind: "practice", slug: "1990-aime-15",
-      hints: [String.raw`Let $s_n=ax^n+by^n$. If $x$ and $y$ are the roots of $t^2-Pt-Q=0$, what recurrence does $s_n$ obey?`],
+      hints: [String.raw`The four given numbers are terms of one sequence $ax^n+by^n$. What kind of rule links its consecutive terms?`],
       answer: "20", prompt: "Enter the value.",
       solution: String.raw`Let $s_n=ax^n+by^n$, $P=x+y$ and $Q=-xy$. Since $x^2=Px+Q$, we get $ax^{n+2}=P\,ax^{n+1}+Q\,ax^n$, and the same for $y$; adding, $s_{n+2}=Ps_{n+1}+Qs_n$. From the data,
 $$16=7P+3Q,\qquad42=16P+7Q.$$
@@ -609,7 +620,7 @@ $$x_{100}=1+\left(100+\sqrt3\right)^2=10004+200\sqrt3.$$`
     },
     "p-umd23": {
       kind: "practice", slug: "2023-umd-hsmc-part-i-22",
-      hints: [String.raw`Write $\frac52=t+\frac1t$. What is $\left(t+\frac1t\right)^2-2$?`],
+      hints: [String.raw`Which familiar expression in $t$ turns into one of the same shape when it is squared and $2$ is subtracted? Is $\frac52$ of that form?`],
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Since $\left(t+\frac1t\right)^2-2=t^2+\frac1{t^2}$, the substitution $a_n=t_n+\frac1{t_n}$ turns the rule into $t_{n+1}=t_n^2$. With $a_1=\frac52=2+\frac12$, $t_1=2$, so $t_n=2^{2^{n-1}}$ and
 $$a_{2023}=2^{2^{2022}}+2^{-2^{2022}}.$$
@@ -817,7 +828,7 @@ __The inequality.__ $R-y>7$ means $\sqrt{1+4a}>13+2y$. For $a=42$, $\sqrt{169}=1
     },
     "r-aime03": {
       kind: "practice", slug: "2003-aime-ii-13",
-      hints: [String.raw`If the bug is at its starting vertex after $n$ moves, can it be there after $n+1$? Write $P_{n+1}$ in terms of $P_n$.`],
+      hints: [String.raw`If the bug is at its starting vertex after $n$ moves, can it be there after $n+1$? How does the probability after $n+1$ moves depend on the one after $n$?`],
       answer: "683", prompt: "Enter $m+n$.",
       solution: String.raw`Let $P_n$ be the probability that the bug is at its starting vertex after $n$ moves. It is there after $n+1$ moves exactly when it was elsewhere after $n$ moves (probability $1-P_n$) and chose the starting vertex (probability $\frac12$). So $P_{n+1}=\frac12(1-P_n)$, with $P_0=1$. The fixed point is $\frac13$, and $P_n-\frac13=\left(-\frac12\right)^n\cdot\frac23$. Then
 $$P_{10}=\frac13+\frac23\cdot\frac1{1024}=\frac{1026}{3072}=\frac{171}{512},$$
@@ -864,7 +875,7 @@ An increasing sequence bounded above converges, to some $L$ with $1\le L\le3$, a
     },
     "ch-hmmt16": {
       kind: "practice", slug: "2016-hmmt-february-algebra-5",
-      hints: [String.raw`Do not solve the recurrence. Add it up for $n=1,2,\dots,97$, and write each of the four sums in terms of $S=a_1+\dots+a_{100}$ and a few terms at the ends.`],
+      hints: [String.raw`The question asks for a sum, not a term. Which combination of the given relations involves $a_1+\dots+a_{100}$?`],
       answer: "3", prompt: "Enter the sum.",
       solution: String.raw`Let $S=a_1+\dots+a_{100}$. Adding the rule for $n=1,\dots,97$, each sum is $S$ minus three terms:
 $$\begin{aligned}S-a_1-a_2-a_3&=\left(S-a_1-a_2-a_{100}\right)\\&\quad-2\left(S-a_1-a_{99}-a_{100}\right)\\&\quad+\left(S-a_{98}-a_{99}-a_{100}\right).\end{aligned}$$
@@ -874,7 +885,7 @@ The characteristic equation $r^3-r^2+2r-1=0$ has no rational root; adding the ru
     },
     "ch-duke22": {
       kind: "practice", slug: "2022-duke-math-meet-individual-9",
-      hints: [String.raw`Find one solution of the form $C\cdot2^n$. What does the rest of the sequence, $a_n-C\cdot2^n$, look like, and what does it do to the sign of $a_{n+1}-a_n$?`],
+      hints: [String.raw`What does the general solution look like, and which part of it can change the sign of $a_{n+1}-a_n$?`],
       answer: "1/5", prompt: "Enter a fraction.",
       solution: String.raw`__The general solution.__ The particular solution $C\cdot2^n$ needs $2C=-3C+1$, so $C=\frac15$, and $a_n=\frac{2^n}5+c(-3)^n$ with $c=a_0-\frac15$.
 
@@ -882,7 +893,7 @@ __Monotonicity.__ $a_{n+1}-a_n=\frac{2^n}5-4c(-3)^n$. If $c>0$, take $n$ even an
     },
     "ch-hmmt23": {
       kind: "practice", slug: "2023-hmmt-february-algebra-and-number-theory-6",
-      hints: [String.raw`Take reciprocals and multiply by $k$. What rule does $c_k=\frac k{a_k}$ obey?`],
+      hints: [String.raw`The rule has $a_{k-1}$ in a denominator. What does it look like for the reciprocals, and which multiple of $\frac1{a_k}$ behaves most simply?`],
       answer: "215", prompt: "Enter the value.",
       solution: String.raw`__The transformation.__ Taking reciprocals,
 $$\frac1{a_k}=\frac{a_{k-1}-(k-1)}{ka_{k-1}}=\frac1k-\frac{k-1}{k\,a_{k-1}},$$
@@ -894,7 +905,7 @@ $c_{100}=c_{20}=\frac{20}{43}$, so $a_{100}=\frac{100\cdot43}{20}=215$. Every $c
     },
     "ch-fall21": {
       kind: "practice", slug: "2021-fall-amc-12b-18",
-      hints: [String.raw`The limit is a fixed point. Write $\frac12-u_{k+1}$ in terms of $\frac12-u_k$.`],
+      hints: [String.raw`Which fixed point is the limit, and how does the distance from it change at each step?`],
       answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`__The distance from the fixed point.__ The fixed points of $u\mapsto2u-2u^2$ are $0$ and $\frac12$, and
 $$\tfrac12-u_{k+1}=\tfrac12-2u_k+2u_k^2=2\left(\tfrac12-u_k\right)^2.$$
@@ -904,7 +915,7 @@ __The count.__ $\lvert u_k-L\rvert=2^{-2^k-1}\le2^{-1000}$ exactly when $2^k\ge9
     },
     "ch-amc19b": {
       kind: "practice", slug: "2019-amc-10b-24",
-      hints: [String.raw`Find the fixed point, and write $x_{n+1}-4$ in terms of $x_n-4$.`, String.raw`With $y_n=x_n-4$, by what factor does $y_n$ shrink at each step? Bound it above and below, using $0<y_n\le1$.`],
+      hints: [String.raw`What is the fixed point, and how does the distance from it change at each step?`, String.raw`By what factor does $x_n-4$ shrink at each step, and between which two constants does that factor lie?`],
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`__The distance from $4$.__ The fixed point solves $x(x+6)=x^2+5x+4$, so it is $4$, and
 $$x_{n+1}-4=\frac{x_n^2+x_n-20}{x_n+6}=\frac{(x_n-4)(x_n+5)}{x_n+6}.$$
@@ -916,7 +927,7 @@ __The interval.__ $\left(\frac9{10}\right)^4=0.6561>\frac12$, so $y_{80}\ge\left
     },
     "ch-pumac17": {
       kind: "practice", slug: "2017-pumac-division-a-algebra-8",
-      hints: [String.raw`Both maps $x\mapsto2-\frac1x$ and $x\mapsto3-\frac2x$ fix $x=1$. Rewrite each in terms of $u=\frac1{x-1}$.`, String.raw`In terms of $u$, the first map adds $1$ and the second sends $u$ to $\frac{u+1}2$. Let $V_k$ be the value of $u$ at the start of the block of $k$ maps of the first kind. How is $V_k$ related to $V_{k+1}$?`],
+      hints: [String.raw`Which point do both maps $x\mapsto2-\frac1x$ and $x\mapsto3-\frac2x$ fix? What do they do to the reciprocal of the distance from it?`, String.raw`In that coordinate both maps are simple. How is its value at the start of one block of the first map related to its value at the start of the next block?`],
       answer: "10091", prompt: "Enter $p+q$.",
       solution: String.raw`__The structure.__ Let $v$ be the denominator, so $\frac pq=\frac{2017}v$. Reading from the outside, $v$ applies $T(x)=2-\frac1x$, then $S(x)=3-\frac2x$, then $T$ twice, $S$, $T$ three times, $S$, and so on: blocks of $k$ copies of $T$ followed by one $S$, for $k=1,2,3,\dots$.
 

@@ -759,7 +759,7 @@ So $t_{n+2}=-\dfrac1{t_n}$, and $t_{n+4}=t_n$. The terms are $2$, $\frac13$, $-\
     },
     "r-proof": {
       kind: "practice", proof: true,
-      hints: [String.raw`Suppose $f(x)\ne x$ for some $x$. Which is larger, and what does applying $f$ do to the comparison?`],
+      hints: [String.raw`What if $f(x)>x$ for some $x$? What does an increasing $f$ do to that inequality?`],
       problem: String.raw`A function $f$ is increasing on $\mathbb R$ and satisfies $f(f(x))=x$ for every real $x$. Prove that $f(x)=x$ for every $x$.`,
       solution: String.raw`Suppose $f(x)>x$ for some $x$. Applying the increasing function $f$ keeps the inequality: $f(f(x))>f(x)$. So $x=f(f(x))>f(x)>x$, a contradiction. If $f(x)<x$, the same argument gives $x=f(f(x))<f(x)<x$, again a contradiction. Hence $f(x)=x$.
 

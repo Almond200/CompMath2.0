@@ -585,7 +585,7 @@ __The isosceles triangle.__ $DE=DC$ and $\angle CDE=\angle CDA=30^\circ$, so $\a
     "ch-brahmagupta2": {
       kind: "practice", proof: true,
       hints: [
-        String.raw`Brahmagupta's theorem applies to side $BC$ and also to side $AD$. What do the two lines it gives have in common with $ON$ and $OM$?`
+        String.raw`Let $P$ be where the diagonals cross, and $M$, $N$ the midpoints of $AD$, $BC$. Which segments from $P$ are parallel to $ON$ and to $OM$?`
       ],
       problem: String.raw`$ABCD$ is a cyclic quadrilateral with perpendicular diagonals, and $O$ is the center of its circle. Prove that the distance from $O$ to side $BC$ equals half of side $AD$.`,
       solution: String.raw`Let $P$ be the intersection of the diagonals, $N$ the midpoint of $BC$ and $M$ the midpoint of $AD$. Then $ON\perp BC$ (the perpendicular from the center bisects a chord), so the distance is $ON$. By {{ref:ex-brahmagupta}}, the line through $P$ perpendicular to $BC$ passes through $M$; so $PM\perp BC$, and $PM\parallel ON$. The same theorem with the roles of the sides exchanged says the line through $P$ perpendicular to $AD$ passes through $N$; so $PN\perp AD$, and since $OM\perp AD$ too, $PN\parallel OM$. So $OMPN$ is a parallelogram, and $ON=PM$. Finally, $M$ is the midpoint of the hypotenuse of the right triangle $APD$, so $PM=\tfrac12AD$ ({{ref:ex-right}}). Hence $ON=\tfrac12AD$. (If $P$, $O$, $M$, $N$ are collinear the parallelogram is degenerate, and the same equalities hold along the line.)`

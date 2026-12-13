@@ -290,12 +290,16 @@ async function check(browser) {
   await page.getByText('First try was incorrect. You have one try left.').waitFor();
   assert.equal(await page.locator('[aria-current="step"]').getAttribute('data-result'),'Incorrect');
   await page.getByRole('link',{name:/^Problem 1,/}).click();
+  // Wait for the set to re-render on problem 1, so the tile measured below is the new one.
+  await page.waitForFunction(() => document.querySelector('.arena-set-nav [aria-current="step"]')?.dataset.problemIndex === '0');
   const retryTile = page.getByRole('link',{name:/^Problem 2, Incorrect/});
   await retryTile.waitFor();
+  // A problem with a try left keeps its number in the area's color, and hovering never changes
+  // the number's color (owner, 2026-12-13).
   const unhovered = await retryTile.evaluate(el => getComputedStyle(el).color);
   await retryTile.hover();
   const hovered = await retryTile.evaluate(el => getComputedStyle(el).color);
-  assert.notEqual(unhovered,hovered);
+  assert.ok(unhovered); assert.equal(unhovered,hovered);
   await retryTile.click();
   await page.getByText('First try was incorrect. You have one try left.').waitFor();
   await page.locator('[data-clear]').click();

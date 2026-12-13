@@ -257,7 +257,7 @@ A problem that asks whether a value is forced is asking about existence: a value
 
 ### A pattern is not a proof
 
-Checking cases can prove a "there is" statement, by exhibiting the case, and can disprove a "for every" statement, by finding the counterexample. It never proves a "for every" statement about infinitely many cases. Induction can prove a formula that a pattern suggests; it cannot replace the proof, and it does not apply to a pattern with no step to justify it.
+Checking cases can prove a "there is" statement, by exhibiting the case, and can disprove a "for every" statement, by finding the counterexample. It never proves a "for every" statement about infinitely many cases. Induction can turn a pattern into a proof, but only by proving the step from each case to the next. Where no such step can be found, the pattern proves nothing, however many cases it covers.
 
 ### Practice
 
@@ -594,7 +594,7 @@ since the product telescopes to its last three numerators over its first three d
     },
     "p-lehigh00": {
       kind: "practice", slug: "2000-lehigh-math-contest-20",
-      hints: [String.raw`What do you get by adding the equation for $m=1,2,\dots,2000$?`],
+      hints: [String.raw`How is $f(2)+f(3)+\dots+f(2001)$ related to the sum you want?`],
       answer: "-1000/3", prompt: "Enter the sum.",
       solution: String.raw`Let $S=f(1)+\dots+f(2000)$. Adding the equation for $m=1,\dots,2000$, the left side is $f(2)+\dots+f(2001)=S-f(1)+f(2001)=S$. The right side is $(1-2+3-4+\dots-2000)-2S=-1000-2S$. So $3S=-1000$ and $S=-\frac{1000}3$.`
     },
@@ -635,7 +635,7 @@ So $f(84)=997$.`
     },
     "p-umd17": {
       kind: "practice", slug: "2017-umd-hsmc-part-i-22",
-      hints: [String.raw`$f$ is increasing. What does $f(u)<f(v)$ say about $u$ and $v$?`],
+      hints: [String.raw`Which number does $f$ send to $-552$, and what does $f$ do to order?`],
       answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`$f(x)=x^3+4x-8$ is increasing (a sum of increasing functions, A2.5.1), so $f(u)<f(v)$ exactly when $u<v$. Since $f(-8)=-512-32-8=-552$, the inequality reads $f(-8)<f\bigl(f(x)\bigr)<f(4x)$, which is equivalent to $-8<f(x)<4x$. The first part is $x^3+4x>0$, that is, $x>0$; the second is $x^3<8$, that is, $x<2$. So $0<x<2$ and $b-a=2$, choice (B).`
     },
@@ -839,7 +839,7 @@ which is the formula for $n+1$.`
     },
     "ch-ahsme87": {
       kind: "practice", slug: "1987-ahsme-29",
-      hints: [String.raw`For which $n$ is $t_n>1$, and for which is $t_n<1$?`, String.raw`Run the rule backward from $\frac{19}{87}$, one step at a time.`],
+      hints: [String.raw`For which $n$ is $t_n>1$, and for which is $t_n<1$?`, String.raw`Which value comes just before $\frac{19}{87}$ in the sequence, and which before that?`],
       answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`__Which side of $1$.__ By strong induction, every $t_n$ is positive, $t_n>1$ for even $n$ (it is $1$ plus a positive number) and $t_n<1$ for odd $n>1$ (it is the reciprocal of a number greater than $1$). So the value of $t_n$ tells us whether $n$ is even or odd.
 
@@ -868,7 +868,7 @@ __The first $x$.__ On the interval with $3^k<186$ every value is below $186$, so
     },
     "ch-pumac14": {
       kind: "practice", slug: "2014-pumac-division-b-algebra-2",
-      hints: [String.raw`Follow $n,f(n),f\bigl(f(n)\bigr),\dots$. How does $a_{k+1}-a_k-1$ change from one step to the next?`],
+      hints: [String.raw`What happens along the chain $n,f(n),f\bigl(f(n)\bigr),\dots$? How does each step compare with the step before it?`],
       answer: "2015", prompt: "Enter $f(2014)$.",
       solution: String.raw`__An orbit.__ Fix $n$ and let $a_0=n$, $a_{k+1}=f(a_k)$. The equation at $a_k$ says $a_{k+2}+a_{k+1}=2a_k+3$. Let $e_k=a_{k+1}-a_k-1$. Then $e_{k+1}=a_{k+2}-a_{k+1}-1=2a_k+2-2a_{k+1}=-2e_k$, so $e_k=(-2)^ke_0$.
 
@@ -880,7 +880,7 @@ __Check.__ $f(n)=n+1$ gives $f\bigl(f(n)\bigr)+f(n)=(n+2)+(n+1)=2n+3$. So $f(201
     },
     "ch-pumac09": {
       kind: "practice", slug: "2009-pumac-division-a-algebra-6",
-      hints: [String.raw`Find $f(0)$; then see what $k=1$ gives.`, String.raw`What does $h=2$, $k=-1$ say about $f(-2)$?`],
+      hints: [String.raw`What is $f(0)$? What does the equation say when $k=1$?`, String.raw`What does $h=2$, $k=-1$ say about $f(-2)$?`],
       answer: "3", prompt: "Enter the number of functions.",
       solution: String.raw`__$f(0)$.__ With $h=k=0$: $2f(0)=f(0)^2+1$, so $f(0)=1$.
 
@@ -894,7 +894,7 @@ __Check.__ All three satisfy the equation: for the constant $1$, $1+1=1+1$; for 
     },
     "ch-aime88": {
       kind: "practice", slug: "1988-aime-8",
-      hints: [String.raw`Compute $f(1,2)$, $f(2,3)$ and $f(2,4)$ from the rules. Which familiar function of two integers do they match?`],
+      hints: [String.raw`What are $f(1,2)$, $f(2,3)$ and $f(2,4)$? Which familiar function of two integers do they match?`],
       answer: "364", prompt: "Enter $f(14, 52)$.",
       solution: String.raw`__The step.__ The third rule says $f(x,x+y)=\frac{x+y}y\,f(x,y)$. Let $L(x,y)=\operatorname{lcm}(x,y)$. Since $\gcd(x,x+y)=\gcd(x,y)$, we have $L(x,x+y)=\frac{x(x+y)}{\gcd(x,y)}=\frac{x+y}y\,L(x,y)$. So the ratio $\frac fL$ is unchanged when $(x,y)$ becomes $(x,x+y)$, and by symmetry when the larger entry is reduced by the smaller.
 

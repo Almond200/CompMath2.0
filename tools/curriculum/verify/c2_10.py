@@ -89,6 +89,13 @@ V["open-hats"] = Fr(sum(k * c for k, c in enumerate(fc)), math.factorial(10))
 # ---------------- C2.10.1 ----------------
 V["c-dice"] = mean([(sum(r), 1) for r in itertools.product(range(1, 7), repeat=4)])
 V["c-pairs"] = mean([(sum(s[i] == s[i + 1] == 1 for i in range(9)), 1) for s in itertools.product((0, 1), repeat=10)])
+# c-indep: the overlapping events are dependent (1/8 != 1/16), yet the exact mean is 9/4
+_seqs = list(itertools.product((0, 1), repeat=10))
+_p12 = Fr(sum(1 for t in _seqs if t[0] == t[1] == 1), len(_seqs)); _p23 = Fr(sum(1 for t in _seqs if t[1] == t[2] == 1), len(_seqs))
+_both = Fr(sum(1 for t in _seqs if t[0] == t[1] == t[2] == 1), len(_seqs))
+assert _p12 == _p23 == Fr(1, 4) and _both == Fr(1, 8) != _p12 * _p23 and _both / _p12 > _p23
+assert V["c-pairs"] == Fr(9, 4)
+V["c-indep"] = "C"
 # 1989 AHSME 30: every placement of the 7 boys among 20 places
 tot = cnt = 0
 for B in itertools.combinations(range(20), 7):

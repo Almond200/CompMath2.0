@@ -102,6 +102,8 @@ The theorem gives a period, not always the least one: $\sin x$ and $\sin x\cos x
 
 {{item:c-amp}}
 
+{{item:c-shift}}
+
 {{item:ex-recover}}
 
 {{item:ex-utah10}}
@@ -320,7 +322,7 @@ Since $s<0.01$, $\frac s4>s^2=A$. The order from smallest to largest is $B,A,D,C
     },
     "pp-cos": {
       kind: "practice", proof: true,
-      hints: [String.raw`Write $\sin(\cos x)$ as a cosine. On which interval does cosine decrease?`],
+      hints: [String.raw`Can $\sin(\cos x)$ be written as a cosine too? On which interval does cosine decrease?`],
       problem: String.raw`Prove that $\cos(\sin x)>\sin(\cos x)$ for every real $x$.`,
       solution: String.raw`Since cosine is even, $\cos(\sin x)=\cos|\sin x|$, and $\sin(\cos x)=\cos\left(\frac\pi2-\cos x\right)$. Both $|\sin x|$ and $\frac\pi2-\cos x$ lie in $[0,\pi]$: the first in $[0,1]$, the second in $\left[\frac\pi2-1,\frac\pi2+1\right]$. Cosine decreases on $[0,\pi]$ ({{ref:thm-graph}}), so it suffices to show $|\sin x|<\frac\pi2-\cos x$, that is, $|\sin x|+\cos x<\frac\pi2$. By A2.17.6, $|\sin x|+\cos x\le\sqrt2$, and $\sqrt2<1.42<\frac\pi2$. $\square$`
     },
@@ -329,6 +331,13 @@ Since $s<0.01$, $\frac s4>s^2=A$. The order from smallest to largest is $B,A,D,C
       q: String.raw`What is the least positive period of $y=-2\cos\frac{\pi x}4+1$?`,
       answer: "8",
       solution: String.raw`Here $\omega=\frac\pi4$, so the period is $\frac{2\pi}{\pi/4}=8$. The sign of the amplitude and the shift $+1$ do not change it.`
+    },
+    "c-shift": {
+      kind: "checkpoint",
+      q: String.raw`How is the graph of $y=\sin\left(2x-\frac\pi3\right)$ obtained from the graph of $y=\sin2x$?`,
+      choices: [String.raw`Shift it right by $\frac\pi3$`, String.raw`Shift it right by $\frac\pi6$`, String.raw`Shift it left by $\frac\pi3$`, String.raw`Shift it left by $\frac\pi6$`],
+      answer: "B",
+      solution: String.raw`Factor out $\omega$: $\sin\left(2x-\frac\pi3\right)=\sin\left(2\left(x-\frac\pi6\right)\right)$, so the new function takes at $x$ the value that $\sin2x$ took at $x-\frac\pi6$, and every point of the graph moves $\frac\pi6$ to the right. That is the phase shift $-\frac\varphi\omega=\frac{\pi/3}2$ of {{ref:thm-sinus}}: the zero of $\sin2x$ at $x=0$ moves to $x=\frac\pi6$. Choice (A) is the tempting one: it reads the shift off the angle $2x-\frac\pi3$ without dividing by $\omega=2$, but the graph of $\sin2x$ moved right by $\frac\pi3$ is $\sin\left(2x-\frac{2\pi}3\right)$. Choices (C) and (D) take the minus sign to mean a move to the left.`
     },
     "ex-recover": {
       kind: "example",
@@ -364,7 +373,7 @@ At $x=0$: $4\cos\left(-\frac\pi3\right)+3=2+3=5$.`
     },
     "p-per": {
       kind: "practice",
-      hints: [String.raw`If $p$ is a period of $f$, it is also a period of $f(x)+f(-x)$ and of $f(x)-f(-x)$.`],
+      hints: [String.raw`If $p$ is a period of $f$, what about $f(-x)$? Which simpler functions built from $f$ then have the period $p$?`],
       problem: String.raw`Find the least positive period of $f(x)=\sin\frac{2x}3+\cos\frac x2$.`,
       answer: "12pi", prompt: "Enter the exact value.",
       solution: String.raw`The two terms have periods $\frac{2\pi}{2/3}=3\pi$ and $\frac{2\pi}{1/2}=4\pi$, so $12\pi$ is a period ({{ref:thm-commonp}}).
@@ -437,7 +446,7 @@ So $3$ positive solutions and $6$ in all.`
     },
     "p-negline": {
       kind: "practice",
-      hints: [String.raw`Both sides take the same value at $x=4\pi$. What does the substitution $x=4\pi+y$ do to the equation?`],
+      hints: [String.raw`Where do the two sides meet in the middle of the range of $x$, and what symmetry does the picture have about that point?`],
       problem: String.raw`How many real solutions does $\sin x=1-\dfrac x{4\pi}$ have?`,
       answer: "9", prompt: "Enter the number.",
       solution: String.raw`The right side lies in $[-1,1]$ exactly for $0\le x\le8\pi$. Put $x=4\pi+y$: the equation becomes $\sin y=-\frac y{4\pi}$, with both sides odd in $y$. So $y=0$ ($x=4\pi$) is a solution and the others come in pairs $\pm y$; count $0<y\le4\pi$.
@@ -469,7 +478,7 @@ so $c\left(1-c^2\right)\le\sqrt{\frac4{27}}=\frac2{3\sqrt3}$ and $2c\left(1-c^2\
     },
     "p-max": {
       kind: "practice",
-      hints: [String.raw`Put $t=\sin x+\cos x$. What is $t^2$, and which values can $t$ take?`],
+      hints: [String.raw`How are $\sin x+\cos x$ and $\sin x\cos x$ related? Which values can $\sin x+\cos x$ take?`],
       problem: String.raw`Find the greatest value of $\sin x+\cos x+\sin x\cos x$.`,
       answer: "1/2+sqrt(2)", prompt: "Enter the exact value.",
       solution: String.raw`Let $t=\sin x+\cos x=\sqrt2\sin\left(x+\frac\pi4\right)$, which fills $\left[-\sqrt2,\sqrt2\right]$. Since $t^2=1+2\sin x\cos x$, the expression is
@@ -484,7 +493,7 @@ On $\left[-\sqrt2,\sqrt2\right]$ this is largest at $t=\sqrt2$: $\frac{\left(\sq
     },
     "p-col19": {
       kind: "practice", slug: "2019-columbus-state-tournament-30",
-      hints: [String.raw`Write everything in $u=\tan^2x$, which fills $(0,\infty)$ on $\left(0,\frac\pi2\right)$.`],
+      hints: [String.raw`Which single quantity can all three terms be written in, and which values does it take on $\left(0,\frac\pi2\right)$?`],
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`With $u=\tan^2x>0$, $\sec^2x=1+u$ and $\csc^2x=1+\frac1u$. The expression is
 $$\begin{aligned}&1+u+2+\frac2u+3(1+u)\left(1+\frac1u\right)\\ &\quad=9+4u+\frac5u.\end{aligned}$$
@@ -492,7 +501,7 @@ By AM–GM, $4u+\frac5u\ge2\sqrt{20}=4\sqrt5$, with equality at $u=\frac{\sqrt5}
     },
     "p-amc22": {
       kind: "practice", slug: "2022-amc-12a-17",
-      hints: [String.raw`On $(0,\pi)$, $\sin x\ne0$. Divide by it and write both sides in $c=\cos x$.`],
+      hints: [String.raw`Which factor do the three sines share on $(0,\pi)$? What is left, in terms of $\cos x$?`],
       answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`On $(0,\pi)$, $\sin x>0$. With $c=\cos x$, $\sin2x=2\sin x\,c$ and $\sin3x=\sin x\left(4c^2-1\right)$ (A2.17.3), so dividing by $\sin x$,
 $$\begin{gathered}a(1+2c)=(2c-1)(2c+1),\\ (2c+1)(2c-1-a)=0.\end{gathered}$$
@@ -579,7 +588,7 @@ The number $\pi$ is a period: the domain is unchanged by adding $\pi$, and $\fra
     },
     "p-amc17": {
       kind: "practice", slug: "2017-amc-12a-15",
-      hints: [String.raw`Find the sign of $f$ on $\left(0,\frac\pi2\right)$ and on $\left(\frac\pi2,\pi\right]$. Then try $x=\frac{5\pi}4$.`],
+      hints: [String.raw`What sign does $f$ have on $\left(0,\frac\pi2\right)$ and on $\left(\frac\pi2,\pi\right]$? Where beyond $\pi$ does it first become positive?`],
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`On $\left(0,\frac\pi2\right)$ all three terms are positive. On $\left(\frac\pi2,\pi\right]$, $-1\le\cos x<0$, so $\frac3{\cos x}\le-3$ and $\sin x+3\tan x=\sin x\left(1+\frac3{\cos x}\right)\le0$, while $2\cos x<0$: $f<0$. So the first zero is beyond $\pi$. At $\pi$, $f=-2$; at $\frac{5\pi}4$, $f=-\frac{\sqrt2}2-\sqrt2+3=3-\frac{3\sqrt2}2>0$. There is no asymptote between (the next is $\frac{3\pi}2$), so a zero lies in $\left(\pi,\frac{5\pi}4\right)\subset(3,4)$: (D).`
     },
@@ -608,7 +617,7 @@ If $a>\frac{5\pi}2$, then $[a,2a]$ has length more than $2\pi$ and contains a pe
     },
     "r-hmmt11": {
       kind: "practice", slug: "2011-hmmt-november-general-7",
-      hints: [String.raw`One of the three is the geometric mean of the other two. Treat the three choices separately.`],
+      hints: [String.raw`Which of the three is the middle term of the sequence? What equation does each choice give?`],
       answer: "4", prompt: "Enter the number.",
       solution: String.raw`With $\theta$ not a multiple of $\frac\pi2$, all three numbers are defined and nonzero. Three numbers form a geometric sequence in some order exactly when the square of one is the product of the other two.
 
@@ -678,7 +687,7 @@ since $|\cos x|\le1$ and $|\cos(x+1)|\le1$. $\square$`
     },
     "ch-aime91": {
       kind: "practice", slug: "1991-aime-4",
-      hints: [String.raw`Where can solutions be? Find the range of $x$ from $|\sin|\le1$, then split it at $x=1$.`, String.raw`The sine has period $\frac25$. For $x>1$, how many arches above the axis are there, and how many crossings on each?`],
+      hints: [String.raw`Where can solutions be, given $\lvert\sin\rvert\le1$? What is special about $x=1$?`, String.raw`The sine has period $\frac25$. For $x>1$, how many arches above the axis are there, and how many crossings on each?`],
       answer: "159", prompt: "Enter the number.",
       solution: String.raw`Solutions need $\left|\frac15\log_2x\right|\le1$, so $\frac1{32}\le x\le32$. The sine $\sin5\pi x$ has period $\frac25$; its arches above the axis are $\left(\frac{2k}5,\frac{2k+1}5\right)$ and below $\left(\frac{2k+1}5,\frac{2k+2}5\right)$. The left side $\frac15\log_2x$ changes very slowly compared with the sine.
 
@@ -702,7 +711,7 @@ So $n=139$. At the $10$ points where $\sin5x=\pm1$, $\sin5x$ reaches $\pm1$ and 
     },
     "ch-aime21": {
       kind: "practice", slug: "2021-aime-i-7",
-      hints: [String.raw`Both sines must equal $1$. Write the conditions on $mx$ and $nx$ and eliminate $x$.`, String.raw`Divide $m$ and $n$ by their greatest common divisor. When can an odd number times one of them be $1$ more than a multiple of $4$, while the same odd number times the other is too?`],
+      hints: [String.raw`Both sines must equal $1$. What does that say about $mx$ and $nx$, and what relation between $m$ and $n$ follows?`, String.raw`With the common factor of $m$ and $n$ removed, when can one odd number times each of them be $1$ more than a multiple of $4$?`],
       answer: "63", prompt: "Enter the number.",
       solution: String.raw`The sum is $2$ only if both sines are $1$: $mx=\frac\pi2+2a\pi$ and $nx=\frac\pi2+2b\pi$ for integers $a$, $b$ ({{ref:thm-graph}}). Eliminating $x$: $n(4a+1)=m(4b+1)$. Conversely, such $a$ and $b$ give $x=\frac{(4a+1)\pi}{2m}$.
 
@@ -718,7 +727,7 @@ Total $63$.`
     },
     "ch-amc20": {
       kind: "practice", slug: "2020-amc-12b-25",
-      hints: [String.raw`For $x,y$ in $[0,1]$, write the condition as $\sin\pi y>|\cos\pi x|$, and $|\cos\pi x|$ as the sine of an angle in $\left[0,\frac\pi2\right]$.`, String.raw`For fixed $x$, the good $y$ form an interval. Its length, as a function of $x$, has a simple graph.`],
+      hints: [String.raw`For $x,y$ in $[0,1]$, how does the condition compare $\sin\pi y$ with $\cos\pi x$? Can $\lvert\cos\pi x\rvert$ be written as a sine?`, String.raw`For fixed $x$, the good $y$ form an interval. Its length, as a function of $x$, has a simple graph.`],
       answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`The condition is $\sin^2\pi y>1-\sin^2\pi x=\cos^2\pi x$, and for $x,y$ in $[0,1]$ it reads $\sin\pi y>|\cos\pi x|$. Since $\cos\pi x=-\sin\left(\pi x-\frac\pi2\right)$, we have $|\cos\pi x|=\sin c$ with $c=\pi\left|x-\frac12\right|$ in $\left[0,\frac\pi2\right]$. With $\pi y$ in $[0,\pi]$, $\sin\pi y>\sin c$ holds exactly for $c<\pi y<\pi-c$, because sine rises on $\left[0,\frac\pi2\right]$ and falls on $\left[\frac\pi2,\pi\right]$. So for fixed $x$ the good $y$ form an interval of length
 $$\ell(x)=1-2\left|x-\tfrac12\right|.$$
@@ -730,7 +739,7 @@ By AM–GM, $a+\frac1{2a}\ge2\sqrt{\frac12}=\sqrt2$, with equality at $a=\frac1{
     },
     "ch-amc10": {
       kind: "practice", slug: "2010-amc-12a-24",
-      hints: [String.raw`The product can change sign only at the fractions $\frac jk$ with $k\le8$. At such a fraction in lowest terms $\frac pq$, which of the eight factors vanish?`, String.raw`Use the symmetry $x\mapsto1-x$ to halve the work.`],
+      hints: [String.raw`The product can change sign only at the fractions $\frac jk$ with $k\le8$. At such a fraction in lowest terms $\frac pq$, which of the eight factors vanish?`, String.raw`What symmetry does the product have on $[0,1]$?`],
       answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`The domain is where the product $P(x)$ of the eight sines is positive. The factor $\sin k\pi x$ vanishes on $[0,1]$ at the fractions $\frac jk$, so the product vanishes exactly at the fractions in $[0,1]$ with denominator at most $8$; in $(0,1)$ there are $21$ of them in lowest terms, cutting $(0,1)$ into $22$ open intervals, on each of which $P$ has one sign.
 

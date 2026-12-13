@@ -497,7 +497,7 @@ Check $k=6$: the right side is $1$ for $x\ne6$, and $\frac{x-1}{x-2}=1$ has no s
     },
     "p-smt13": {
       kind: "practice", slug: "2013-smt-algebra-8",
-      hints: [String.raw`Subtract the left numerator from the right numerator, and the left denominator from the right denominator.`],
+      hints: [String.raw`How do the two numerators differ, and the two denominators? What do the differences have in common?`],
       answer: "-11/3", prompt: "Enter the exact value.",
       solution: String.raw`Write the equation as $\frac ab=\frac cd$ with $a=4x^2+15x+17$, $b=x^2+4x+12$, $c=5x^2+16x+18$, $d=2x^2+5x+13$. All four are positive for every real $x$ (each has a negative discriminant), and $c-a=d-b=x^2+x+1$.
 
@@ -576,7 +576,7 @@ Now $n(n+3)^2+4=n^3+6n^2+9n+4=(n+1)^2(n+4)$, so the sum is $\dfrac{(n+1)(n+4)}{4
     },
     "r-smt21": {
       kind: "practice", slug: "2021-smt-general-16",
-      hints: [String.raw`Split into the cases $x>1$ and $x<1$, so that the absolute value can be removed.`],
+      hints: [String.raw`Where does $\frac1{x-1}$ change sign, and what does the absolute value become on each side?`],
       answer: "4-2sqrt(2)", prompt: "Enter the exact value.",
       solution: String.raw`The domain is $x\ne0,1,2$.
 
@@ -588,7 +588,7 @@ The solution set is $\left(0,2-\sqrt2\right)\cup\left(\sqrt2,2\right)$, of total
     },
     "r-duke11": {
       kind: "practice", slug: "2011-duke-math-meet-individual-8",
-      hints: [String.raw`Divide first. What must the divisor then divide, and how large can that be?`],
+      hints: [String.raw`Which expression of lower degree must $n^2+2n+2$ also divide? How large can a divisor of it be?`],
       answer: "-11", prompt: "Enter the sum.",
       solution: String.raw`__Divide.__ $n^3+4n^2+4n-14=(n+2)\left(n^2+2n+2\right)-2n-18$. So $n^2+2n+2$ divides the cubic exactly when it divides $2n+18$.
 
@@ -610,14 +610,14 @@ where $\varepsilon=\frac1{9999}+\frac1{10000}+\frac1{10001}+\frac1{10002}$ is ab
     },
     "r-smt24": {
       kind: "practice", slug: "2024-smt-algebra-4",
-      hints: [String.raw`The numerator $2k+3$ is half the difference of $(k+2)(k+3)$ and $k(k+1)$.`],
+      hints: [String.raw`How is the numerator $2k+3$ related to products of two consecutive factors of the denominator?`],
       answer: "832/2499", prompt: "Enter the exact value.",
       solution: String.raw`The $k$-th term is $\frac{2k+3}{k(k+1)(k+2)(k+3)}$ for $k=1,\dots,48$. Since $(k+2)(k+3)-k(k+1)=4k+6$, it equals $\frac12\left(\frac1{k(k+1)}-\frac1{(k+2)(k+3)}\right)$: with $g(k)=\frac1{k(k+1)}$, a gap of two. The sum is
 $$\begin{aligned}&\frac12\left(g(1)+g(2)-g(49)-g(50)\right)\\&\quad=\frac12\left(\frac23-\frac{100}{49\cdot50\cdot51}\right)\\&\quad=\frac13-\frac1{2499}=\frac{832}{2499}.\end{aligned}$$`
     },
     "r-bmt20": {
       kind: "practice", slug: "2020-bmt-algebra-6",
-      hints: [String.raw`Pascal's rule: how is $\binom{n}{2}$ related to $\binom{n+1}{3}$ and $\binom n3$?`],
+      hints: [String.raw`How is $\binom n2$ related to $\binom{n+1}3$ and $\binom n3$?`],
       answer: "329", prompt: "Enter $m+n$.",
       solution: String.raw`By Pascal's rule $\binom{n+1}3-\binom n3=\binom n2$, so the term is $\frac1{\binom n3}-\frac1{\binom{n+1}3}$. The sum for $n=3,\dots,10$ is $\frac1{\binom33}-\frac1{\binom{11}3}=1-\frac1{165}=\frac{164}{165}$, and $m+n=329$.`
     },
@@ -653,7 +653,7 @@ $$\begin{aligned}&\frac12\left(g(1)+g(2)-g(49)-g(50)\right)\\&\quad=\frac12\left
     },
     "ch-aime84": {
       kind: "practice", slug: "1984-aime-15",
-      hints: [String.raw`Replace $2^2,4^2,6^2,8^2$ by a variable $t$. Which four values of $t$ satisfy the same equation?`, String.raw`Clear denominators: the result is a polynomial in $t$ of degree four. Compare it with a product of four linear factors.`],
+      hints: [String.raw`Which single equation in a variable $t$ do $t=2^2,4^2,6^2,8^2$ all satisfy?`, String.raw`With its denominators cleared, that equation is a polynomial in $t$ of degree four. What are its roots, and its leading coefficient?`],
       answer: "36", prompt: "Enter the value.",
       solution: String.raw`__One equation in $t$.__ The four equations say that
 $$\frac{x^2}{t-1}+\frac{y^2}{t-9}+\frac{z^2}{t-25}+\frac{w^2}{t-49}=1$$
@@ -667,7 +667,7 @@ Read backwards, this is a partial fraction decomposition: $1-\dfrac{(t-4)(t-16)(
     },
     "ch-hmmt06": {
       kind: "practice", slug: "2006-hmmt-february-algebra-9",
-      hints: [String.raw`Split off $\frac{n^4+4}{2^n\left(n^4+4\right)}$ first. What is left over $n^4+4$, and how does $n^4+4$ factor?`, String.raw`Look for constants $A$, $B$ with $\frac{3n^2+10n+6}{n^4+4}=\frac A{n^2-2n+2}+\frac B{n^2+2n+2}$, and compare $n^2+2n+2$ with $n^2-2n+2$ at $n+2$.`],
+      hints: [String.raw`What remains of the numerator once $n^4+4$ is taken out, and how does $n^4+4$ factor?`, String.raw`Over the two quadratic factors, the remainder splits into two simple fractions. How is $n^2+2n+2$ related to $n^2-2n+2$ at $n+2$?`],
       answer: "11/10", prompt: "Enter the exact value.",
       solution: String.raw`__Split.__ The numerator is $\left(n^4+4\right)+\left(3n^2+10n+6\right)$, so the term is $\frac1{2^n}+\frac{3n^2+10n+6}{2^n\left(n^4+4\right)}$, and the first parts sum to $\frac12$ for $n\ge2$.
 
@@ -679,7 +679,7 @@ The total is $\frac12+\frac35=\frac{11}{10}$.`
     },
     "ch-smt12": {
       kind: "practice", slug: "2012-smt-advanced-9",
-      hints: [String.raw`Let $u=\frac1n-\frac1{n+1}=\frac1{n(n+1)}$. Express $u^2$, then $u^3$, by the square and cube of a difference.`],
+      hints: [String.raw`With $u=\frac1n-\frac1{n+1}=\frac1{n(n+1)}$, what do $u^2$ and $u^3$ become when the difference is expanded?`],
       answer: "10-pi^2", prompt: "Enter the exact value.",
       solution: String.raw`__Powers of a difference.__ Let $a=\frac1n$, $b=\frac1{n+1}$ and $u=a-b=ab$. Then
 $$\begin{aligned}u^2&=a^2+b^2-2ab=a^2+b^2-2u,\\u^3&=a^3-b^3-3ab(a-b)=a^3-b^3-3u^2.\end{aligned}$$
@@ -691,7 +691,7 @@ This is the partial fraction decomposition of $\frac1{n^3(n+1)^3}$ in disguise; 
     },
     "ch-pumac13": {
       kind: "practice", slug: "2013-pumac-division-b-algebra-3",
-      hints: [String.raw`Write the recurrence for $y_n=\frac1{x_n}$.`, String.raw`Compare $\frac{y_ny_{n+1}}{y_n+y_{n+1}}$, the term of the sum, with $\frac{y_n+y_{n+1}}2$ and $y_{n+2}$.`],
+      hints: [String.raw`What does the recurrence look like for the reciprocals $y_n=\frac1{x_n}$?`, String.raw`In the reciprocals, how does the term of the sum differ from $\frac{y_n+y_{n+1}}2$? How does that difference compare with $y_{n+2}$?`],
       answer: "23", prompt: "Enter the value.",
       solution: String.raw`__Reciprocals.__ Let $y_n=\frac1{x_n}$, so $y_1=20$, $y_2=13$. Inverting the recurrence and multiplying through by $y_n^2y_{n+1}^2$ gives
 $$y_{n+2}=\frac{y_n^2+y_{n+1}^2}{2\left(y_n+y_{n+1}\right)},$$
@@ -705,7 +705,7 @@ __The tail vanishes.__ All $y_n>0$, and $y_n^2+y_{n+1}^2\le\max\left(y_n,y_{n+1}
     },
     "ch-pumac17": {
       kind: "practice", slug: "2017-pumac-division-a-algebra-7",
-      hints: [String.raw`Write $X=5^{2^k}$, so that the next term involves $X^2$. Compare $\frac1{X+1}$ with $\frac1{X-1}$ and $\frac1{X^2-1}$.`],
+      hints: [String.raw`With $X=5^{2^k}$, the next term involves $X^2$. How is $\frac1{X+1}$ related to $\frac1{X-1}$ and to the same expression in $X^2$?`],
       answer: "5", prompt: "Enter $p+q$.",
       solution: String.raw`__A difference.__ For $X\ne\pm1$, $\frac1{X-1}-\frac1{X+1}=\frac2{X^2-1}$, so $\frac1{X+1}=\frac1{X-1}-\frac2{X^2-1}$. With $X=5^{2^k}$ we have $X^2=5^{2^{k+1}}$, so with $g(k)=\frac{2^k}{5^{2^k}-1}$,
 $$\frac{2^k}{5^{2^k}+1}=g(k)-g(k+1).$$
@@ -719,7 +719,7 @@ __The sum.__ The partial sums are $g(0)-g(N+1)$. Since $5^m-1\ge4^m$ for $m\ge1$
 (a) Prove that $\displaystyle\frac1{x(x+1)(x+2)\cdots(x+n)}=\frac1{n!}\sum_{k=0}^{n}\frac{(-1)^k\binom nk}{x+k}$.
 
 (b) Deduce that $\displaystyle\sum_{k=0}^{n}\frac{(-1)^k}{k+1}\binom nk=\frac1{n+1}$.`,
-      hints: [String.raw`Use the cover-up rule on the factor $x+k$. What is the product of the other factors at $x=-k$?`],
+      hints: [String.raw`At $x=-k$, what is the product of the factors other than $x+k$?`],
       solution: String.raw`__(a)__ The factors $x+k$, $k=0,\dots,n$, are different and the numerator $1$ has lower degree, so {{ref:thm-pf}} applies. Covering $x+k$ and putting $x=-k$ leaves
 $$\begin{aligned}\prod_{j\ne k}(j-k)&=\left[(-k)\cdots(-1)\right]\cdot\left[1\cdots(n-k)\right]\\&=(-1)^kk!\,(n-k)!.\end{aligned}$$
 So the numerator over $x+k$ is $\frac{(-1)^k}{k!(n-k)!}=\frac{(-1)^k}{n!}\binom nk$.

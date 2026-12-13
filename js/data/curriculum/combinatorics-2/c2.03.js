@@ -208,7 +208,7 @@ For $n\ge1$, $\displaystyle\sum_{k=0}^{n}k\binom nk=n\,2^{n-1}$.
 
 __Proof.__ The left side counts pairs $(S,x)$ with $S\subseteq\{1,\dots,n\}$ and $x\in S$, sorted by the size $k$ of $S$. Sorted by $x$ instead, there are $n$ choices of $x$, and then $S$ is $x$ together with any of the $2^{n-1}$ subsets of the other $n-1$ elements. $\square$
 
-As an algebraic check, differentiate $(1+x)^n=\sum\binom nkx^k$ to get $n(1+x)^{n-1}=\sum k\binom nkx^{k-1}$, and put $x=1$.
+As a check, {{ref:thm-chair}} gives the same sum term by term: $\sum_{k\ge1}k\binom nk=\sum_{k\ge1}n\binom{n-1}{k-1}=n\,2^{n-1}$, since row $n-1$ of Pascal's triangle adds to $2^{n-1}$ (C1.4).
 
 {{item:c-mark}}
 
@@ -426,7 +426,7 @@ Twelve is possible. Put the members in a $3\times3$ array, numbered $(i,j)$ with
     },
     "p-aime16": {
       kind: "practice", slug: "2016-aime-ii-4",
-      hints: [String.raw`How many green cubes are in the whole box? Answer it twice.`],
+      hints: [String.raw`How many green cubes are in the whole box? In how many ways can you see that number?`],
       answer: "180", prompt: "Enter the integer answer.",
       solution: String.raw`Count the cubes of each color in two ways, by the $a$ layers and by the $b$ layers. Green: $12a=20b$. Yellow: each $a$-layer has $bc-21$ yellow cubes, so $a(bc-21)=25b$. Red: each $b$-layer has $ac-45$ red cubes, so $9a=b(ac-45)$.
 
@@ -735,7 +735,7 @@ using {{ref:cor-ksum}}.`
     },
     "ch-aime17": {
       kind: "practice", slug: "2017-aime-i-7",
-      hints: [String.raw`Group the terms by the value of $a+b$.`],
+      hints: [String.raw`Which terms share the factor $\binom6{a+b}$?`],
       answer: "564", prompt: "Enter the integer answer.",
       solution: String.raw`Group the terms by $s=a+b$:
 $$S=\sum_{s=0}^{6}\binom6s\sum_{a+b=s}\binom6a\binom6b=\sum_{s=0}^{6}\binom6s\binom{12}s,$$
@@ -743,7 +743,7 @@ by {{ref:thm-vand}}. Write $\binom{12}s=\binom{12}{12-s}$; the lower indices add
     },
     "ch-amc17": {
       kind: "practice", slug: "2017-amc-12b-25",
-      hints: [String.raw`Count the pairs (subset of $9$ people, team inside it) in two ways.`],
+      hints: [String.raw`In how many of the $9$-person subsets does a given team lie?`],
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Let there be $T$ teams. Count the pairs (subset of $9$ people, team contained in it): each team lies in $\binom{n-5}4$ of the $9$-subsets. So the average over $9$-subsets is $T\binom{n-5}4/\binom n9$, and likewise over $8$-subsets $T\binom{n-5}3/\binom n8$. With $P=n(n-1)(n-2)(n-3)(n-4)$ these are $\frac{T\cdot9\cdot8\cdot7\cdot6\cdot5}{P}$ and $\frac{T\cdot8\cdot7\cdot6\cdot5\cdot4}{P}$. Their product is $1$ when
 $$T^2=\frac{P^2}{15120\cdot6720}=\left(\frac P{10080}\right)^2,$$
@@ -753,7 +753,7 @@ Five consecutive integers always include a multiple of $5$. Seven divides $P$ wh
     },
     "ch-hmmt12": {
       kind: "practice", slug: "2012-hmmt-february-combinatorics-6",
-      hints: [String.raw`What does one transposition do to the number of cycles?`, String.raw`Count the pairs (permutation, one of its cycles) by the cycle.`],
+      hints: [String.raw`What does one transposition do to the number of cycles?`, String.raw`How many permutations contain a given cycle of length $k$?`],
       answer: "22212", prompt: "Enter the integer answer.",
       solution: String.raw`Read the arrangement as a permutation, and let $c(\sigma)$ be its number of cycles, fixed points included. Swapping two entries of the same cycle splits it into two cycles, and swapping entries of different cycles merges them. So each transposition changes $c$ by exactly $1$. The identity has $7$ cycles, so $f(\sigma)\ge7-c(\sigma)$, and splitting off one entry at a time reaches the identity in that many steps. So $f(\sigma)=7-c(\sigma)$.
 
@@ -763,7 +763,7 @@ and $\sum f(\sigma)=7\cdot5040-13068=22212$.`
     },
     "ch-aime22": {
       kind: "practice", slug: "2022-aime-i-12",
-      hints: [String.raw`Mark an element of $A\cap B$.`, String.raw`After the marked element is removed, what is left is a pair of equal-sized subsets of a set with one element fewer.`],
+      hints: [String.raw`$|A\cap B|$ counts elements. What objects does $S_n$ count?`, String.raw`Once a common element $x$ of $A$ and $B$ is chosen and removed, what is left?`],
       answer: "245", prompt: "Enter the integer answer.",
       solution: String.raw`$S_n$ counts the triples $(A,B,x)$ with $|A|=|B|$ and $x\in A\cap B$. Choose $x$ in $n$ ways. Then $A=\{x\}\cup A'$ and $B=\{x\}\cup B'$, where $A'$ and $B'$ are subsets of the other $n-1$ elements with $|A'|=|B'|$. By {{ref:cor-squares}} there are $\sum_j\binom{n-1}j^2=\binom{2n-2}{n-1}$ such pairs, so $S_n=n\binom{2n-2}{n-1}$. As a check, $S_2=2\binom21=4$.
 

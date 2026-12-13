@@ -346,7 +346,6 @@ Ten do not: $1,3,7,15,31,63,127,255,511,1023$ each exceed twice the one before. 
     "p-2026": {
       kind: "practice",
       problem: String.raw`What is the least $n$ such that among any $n$ integers there are two whose sum or difference is divisible by $2026$?`,
-      hints: [String.raw`Which pairs of remainders modulo $2026$ give a sum or a difference divisible by $2026$?`],
       answer: "1015", prompt: "Enter the integer answer.",
       solution: String.raw`As in {{ref:ex-sumdiff}}, put the remainders modulo $2026$ into boxes: $\{0\}$, $\{1013\}$, and the $1012$ pairs $\{r,2026-r\}$ for $r=1,\dots,1012$. That is $1014$ boxes. Two integers whose remainders lie in one box have equal remainders, so their difference is divisible by $2026$, or remainders adding up to $2026$, so their sum is.
 
@@ -464,7 +463,7 @@ An increasing subsequence stays inside one group of three, and a decreasing subs
     },
     "p-umd15": {
       kind: "practice", slug: "2015-umd-hsmc-part-i-21",
-      hints: [String.raw`Divide the stones so that the lighter group is as heavy as possible. What happens to a stone moved from the heavier group?`],
+      hints: [String.raw`What if the lighter group is as heavy as possible? What happens then to a stone moved out of the heavier group?`],
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`Three stones of $10$ pounds have total $30$, and every division leaves a group with at most one stone, so at most $10$ pounds. So the total can be $30$.
 
@@ -587,7 +586,7 @@ Eleven is reached: put the $27$ multiples of $3$ in a block of $5$ rows and $6$ 
     },
     "p-duke17": {
       kind: "practice", slug: "2017-duke-math-meet-individual-5",
-      hints: [String.raw`Group the colored squares that share a row or a column. How many rows and columns can a group of $j$ colored squares meet?`],
+      hints: [String.raw`Colored squares that share a row or a column fall into connected groups. How many rows and columns can a group of $j$ colored squares meet?`],
       answer: "8", prompt: "Enter the integer answer.",
       solution: String.raw`Join two colored squares when they share a row or a column, and split the colored squares into connected groups. A group of $j$ squares meets at most $j+1$ rows and columns in all: start from one square, which meets one row and one column, and add the others one at a time, each joined to a square already added, so each adds at most one new row or column. By the second condition every group has $j\ge2$ squares, so $j+1\le\frac32j$. All $12$ rows and columns must be met, so the number $s$ of colored squares satisfies $\frac32s\ge12$, and $s\ge8$.
 
@@ -652,7 +651,7 @@ One multiple of $7$ with all of classes $1$, $2$ and $3$ reaches $23$: two numbe
     },
     "p-ahsme90": {
       kind: "practice", slug: "1990-ahsme-29",
-      hints: [String.raw`Group the numbers into chains $m,3m,9m,\dots$ with $m$ not divisible by $3$.`],
+      hints: [String.raw`Which numbers conflict with a given number, and how do the conflicts link up?`],
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Each number is $3^a m$ with $3\nmid m$, so the numbers fall into chains $m,3m,9m,\dots$. Inside a chain, a member and the next one cannot both be chosen, and members of different chains are never in ratio $3$. From a chain of length $L$ at most $\lceil L/2\rceil$ can be chosen (no two neighbors), and taking the first, third, fifth members reaches it. Count the chains by length:
 - length $5$: $m=1$ ($1,3,9,27,81$), contributing $3$;
@@ -720,7 +719,7 @@ Twelve is reached, for example with rows $\{1,2,3\},\{1,4,5\},\{2,4\},\{3,5\},\{
     "r-circle": {
       kind: "practice",
       problem: String.raw`The numbers $1,2,\dots,10$ are placed around a circle in some order. What is the largest $k$ such that, in every placement, some three neighboring numbers have sum at least $k$?`,
-      hints: [String.raw`Averaging over all ten triples gives $16.5$. Which triples should be averaged instead?`],
+      hints: [String.raw`Is averaging over all ten triples sharp? Which triples, with no number in two of them, would give a better bound?`],
       answer: "18", prompt: "Enter the integer answer.",
       solution: String.raw`Remove the $1$ from the circle. The other nine places, read around the circle from the place after $1$, form three blocks of three neighboring places with total $2+3+\dots+10=54$. By {{ref:cor-avg}} one block has sum at least $18$. So $k\ge18$.
 
@@ -735,7 +734,7 @@ Averaging over all ten triples only gives $\frac{3\cdot55}{10}=16.5$, so some tr
     },
     "ch-smt13": {
       kind: "practice", slug: "2013-smt-advanced-8",
-      hints: [String.raw`For the upper bound, move a cow with $4$ or more enemies in her group. For the lower bound, try $62$ cows who are all enemies.`],
+      hints: [String.raw`For the upper bound, what could a cow with too many enemies in her group make smaller by changing groups? For the lower bound, which cows are hardest to separate?`],
       answer: "16", prompt: "Enter the integer answer.",
       solution: String.raw`Sixteen groups always suffice. Start from any division into $16$ groups and let $E$ be the number of pairs of enemies in the same group. If a cow has at least $4$ enemies in her group, she has at most $61-4=57$ enemies in the other $15$ groups, so some other group holds at most $\lfloor57/15\rfloor=3$ of them. Move her there: $E$ drops by at least $4-3=1$. By {{ref:thm-mono}} this stops, and then every cow has at most $3$ enemies in her group.
 
@@ -743,7 +742,7 @@ Fifteen are not always enough. Let $62$ of the cows be all enemies of each other
     },
     "ch-hmmt05": {
       kind: "practice", slug: "2005-hmmt-february-combinatorics-7",
-      hints: [String.raw`Bishops on white squares never share a diagonal with bishops on black squares. Count the diagonals of each color.`],
+      hints: [String.raw`How many bishops can each diagonal hold? Can every diagonal be full at once?`],
       answer: "38", prompt: "Enter the integer answer.",
       solution: String.raw`Each of the two diagonal directions has $15$ diagonals, of lengths $1,2,3,\dots,8,\dots,3,2,1$. A diagonal of length $L$ holds at most $\min(L,3)$ bishops, so the bishops number at most $1+2+3\cdot11+2+1=39$.
 
@@ -753,7 +752,7 @@ Thirty-eight is possible. Put bishops on all $28$ squares of the border. A diago
     },
     "ch-aime89": {
       kind: "practice", slug: "1989-aime-13",
-      hints: [String.raw`Look at blocks of $11$ consecutive integers.`],
+      hints: [String.raw`The forbidden differences are $4$ and $7$. What period might a best set have?`],
       answer: "905", prompt: "Enter the integer answer.",
       solution: String.raw`First, a block of $11$ consecutive integers contains at most $5$ members of $S$. Shift the block to $\{0,1,\dots,10\}$ and arrange it in the cycle $0,4,8,1,5,9,2,6,10,3,7$, each number $4$ more than the one before modulo $11$. Neighbors in this cycle differ by $4$ or by $7$, so $S$ contains no two neighbors, and a cycle of $11$ allows at most $5$ such members.
 
@@ -763,7 +762,7 @@ The set of numbers congruent to $1,4,6,7,9$ modulo $11$ reaches it. Two such rem
     },
     "ch-aime12": {
       kind: "practice", slug: "2012-aime-i-11",
-      hints: [String.raw`Each jump changes $x+y$ by a multiple of $3$ and $x-y$ by a multiple of $5$.`],
+      hints: [String.raw`What does each jump do to $x+y$ and to $x-y$?`],
       answer: "373", prompt: "Enter the integer answer.",
       solution: String.raw`Each jump changes $x+y$ by $9$ or $-15$, a multiple of $3$, and $x-y$ by $\pm5$. So every reachable point has $3\mid x+y$ and $5\mid x-y$.
 
@@ -781,7 +780,7 @@ For $m=242$ there is a partition with no such triple: $A=\{3,\dots,8\}\cup\{81,\
     },
     "ch-aime09": {
       kind: "practice", slug: "2009-aime-ii-12",
-      hints: [String.raw`Compare the least possible total of the $2k$ chosen numbers with the largest possible total of $k$ distinct sums.`, String.raw`For the construction, use two families of pairs with constant differences.`],
+      hints: [String.raw`The $2k$ chosen numbers have a total. How small can it be, and how large can it be, given the sums?`, String.raw`For the construction, what pattern of differences $b_i-a_i$ would make the sums fill a block of consecutive values?`],
       answer: "803", prompt: "Enter the integer answer.",
       solution: String.raw`The $2k$ chosen numbers are distinct, so their total is at least $1+2+\dots+2k=k(2k+1)$. Their total is also the sum of the $k$ distinct sums, each at most $2009$, so at most $2009+2008+\dots+(2010-k)=2009k-\frac{k(k-1)}2$. Hence
 $$k(2k+1)\le2009k-\frac{k(k-1)}2,$$

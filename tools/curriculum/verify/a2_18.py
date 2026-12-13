@@ -230,4 +230,11 @@ LETTER["2010-amc-12a-24"] = (letter("2010-amc-12a-24", {"A": 2, "B": 12, "C": 18
 zeros = [math.sqrt(k * PI) for k in range(0, 50)]
 assert all(zeros[j + 1] - zeros[j] < math.sqrt(PI) for j in range(1, 49))
 
+# c-shift: sin(2x - pi/3) is sin 2x moved right by pi/6, and not by pi/3
+xs_ = [mp.mpf(k) / 7 for k in range(-20, 21)]
+assert all(near(mp.sin(2 * x - mp.pi / 3), mp.sin(2 * (x - mp.pi / 6))) for x in xs_)
+assert not all(near(mp.sin(2 * x - mp.pi / 3), mp.sin(2 * (x - mp.pi / 3)), 1e-6) for x in xs_)
+assert all(not all(near(mp.sin(2 * x - mp.pi / 3), mp.sin(2 * (x + d)), 1e-6) for x in xs_) for d in (mp.pi / 3, mp.pi / 6))
+V["c-shift"] = "B"
+
 finish("algebra-2/A2.18", V, LETTER)

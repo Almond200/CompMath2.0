@@ -207,7 +207,7 @@ __Proof.__ By {{ref:cor-none}},
 $$\begin{aligned}\varphi(n)={}&n-\sum_i\frac n{p_i}+\sum_{i<j}\frac n{p_ip_j}\\&-\cdots+(-1)^r\frac n{p_1\cdots p_r}.\end{aligned}$$
 Expanding the product $n\prod(1-1/p_i)$ gives one term for each choice of a subset of the primes, namely $n$ times $(-1)^{\text{size}}$ divided by the product of the chosen primes. These are exactly the terms above. $\square$
 
-The formula depends only on which primes divide $n$, not on their exponents beyond the factor $n$ in front. For example $\varphi(2^5)=32\cdot\frac12=16$: half of the numbers up to $32$ are odd.
+The formula depends only on which primes divide $n$, not on their exponents beyond the factor $n$ in front. For example $\varphi(2^5)=32\cdot\frac12=16$: half of the numbers up to $32$ are odd. Multiplying each factor $1-\frac1p$ into the power of $p$ in $n$ gives the same formula in whole numbers: if $n=p_1^{a_1}\cdots p_r^{a_r}$, then $\varphi(n)=p_1^{a_1-1}(p_1-1)\cdots p_r^{a_r-1}(p_r-1)$. For example $\varphi(72)=\varphi(2^3\cdot3^2)=2^2\cdot1\cdot3\cdot2=24$.
 
 {{item:c-phi360}}
 
@@ -564,7 +564,7 @@ So we count the $a<500$ coprime to $1000$. The map $a\mapsto1000-a$ pairs the co
     },
     "p-bmt19": {
       kind: "practice", slug: "2019-bmt-discrete-math-8",
-      hints: [String.raw`If a prime $p$ divides $n$, then $p-1$ divides $\varphi(n)$. Which primes are possible?`],
+      hints: [String.raw`If a prime $p$ divides $n$, what factor does it contribute to $\varphi(n)$? Which primes are possible?`],
       answer: "218", prompt: "Enter the integer answer.",
       solution: String.raw`Write $n=\prod p^{a}$; then $\varphi(n)=\prod p^{a-1}(p-1)$, so each prime $p\mid n$ has $p-1\mid20$: $p\in\{2,3,5,11\}$. Also $p^2\mid n$ forces $p\mid20$, so only $2$ and $5$ may repeat.
 
@@ -684,7 +684,7 @@ When does equality hold?`,
     },
     "ch-cmimc18": {
       kind: "practice", slug: "2018-cmimc-number-theory-6",
-      hints: [String.raw`By the product formula, $\frac n{\varphi(n)}$ depends only on the primes dividing $n$. When is it an integer?`],
+      hints: [String.raw`What is $\frac n{\varphi(n)}$ in terms of the primes dividing $n$, and when is it an integer?`],
       answer: "492", prompt: "Enter the integer answer.",
       solution: String.raw`By {{ref:thm-phi}}, $\frac n{\varphi(n)}=\prod_{p\mid n}\frac p{p-1}$. Each odd prime $p\mid n$ puts the even number $p-1$ in the denominator, while the numerator has at most one factor $2$. So $n$ has at most one odd prime, and if it has one, $2\mid n$ too. If $n=2^a$ ($a\ge1$) the ratio is $2$. If $n=2^ap^b$ the ratio is $\frac{2p}{p-1}$, an integer only when $p-1\mid2$, that is $p=3$, ratio $3$. And $n=p^b$ alone gives $\frac p{p-1}$, not an integer.
 
@@ -699,13 +699,13 @@ $$121+64+276-8-11-8+1=435.$$`
     },
     "ch-hmmt14": {
       kind: "practice", slug: "2014-hmmt-february-combinatorics-4",
-      hints: [String.raw`Once $A$ and $B$ are chosen, the eight elements fall into four regions of two. How many from each region can $C$ take?`],
+      hints: [String.raw`Once $A$ and $B$ are chosen, how do they split the eight elements, and how many from each part can $C$ take?`],
       answer: "45360", prompt: "Enter the integer answer.",
       solution: String.raw`Choose $A$: $\binom84=70$. Choose $B$ with two elements in $A$ and two outside: $\binom42^2=36$. Now the eight elements fall into four regions of two each: $A\cap B$, $A$ only, $B$ only, neither. Let $C$ take $x$, $y$, $z$, $w$ elements from them. The conditions say $x+y=2$, $x+z=2$ and $x+y+z+w=4$, so $y=z=2-x$ and $w=x$. For $x=0,1,2$ the number of choices is $\binom20^2\binom22^2=1$, $\binom21^4=16$ and $1$, so $18$. The answer is $70\cdot36\cdot18=45360$.`
     },
     "ch-aime12": {
       kind: "practice", slug: "2012-aime-i-3",
-      hints: [String.raw`After choosing the one person who gets the right type, the rest is a derangement of meal types. Where can the two remaining beef meals go?`, String.raw`Everything is decided by the number of chicken meals that go to beef people.`],
+      hints: [String.raw`Once the person who gets the right type is fixed, where can the two remaining beef meals go?`, String.raw`How many chicken meals go to beef people, and what does that number force?`],
       answer: "216", prompt: "Enter the integer answer.",
       solution: String.raw`Choose the person who gets their own type: $9$ ways; by symmetry say a beef person. Now $2$ beef, $3$ chicken and $3$ fish people receive $2$ beef, $3$ chicken and $3$ fish meals, nobody getting their own type.
 

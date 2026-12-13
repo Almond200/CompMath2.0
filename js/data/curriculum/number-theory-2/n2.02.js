@@ -410,7 +410,7 @@ The split did two jobs: it found where the tail ends and how long the cycle is, 
     "p-cmimc16": {
       kind: "practice", slug: "2016-cmimc-number-theory-3",
       answer: "720", prompt: "Enter the number of pairs.",
-      hints: [String.raw`Factor $2^b-2^a$ and split $2016$ into its power of $2$ and its odd part.`],
+      hints: [String.raw`Which part of $2^b-2^a$ is odd, and which part of $2016$ must that odd part carry?`],
       solution: String.raw`$2^b-2^a=2^a\left(2^{b-a}-1\right)$ and $2016=2^5\cdot63$. The second factor is odd, so we need $a\ge5$ and $63\mid2^{b-a}-1$. Modulo $63$, $2^6=64\equiv1$ and no smaller power is $1$, so the condition is $6\mid b-a$.
 
 For $5\le a<b\le100$ with $b=a+6t$, $t\ge1$: the number of $t$ is $\left\lfloor\dfrac{100-a}6\right\rfloor$. Summing over $a=5,\dots,100$, the values $100-a=0,1,\dots,95$ give $\sum_{k=0}^{95}\lfloor k/6\rfloor=6(0+1+\dots+15)=720$.`
@@ -453,7 +453,7 @@ So the order is $100$, and the smallest $n$ is $100$. A period from Euler or a s
     "p-pumac15": {
       kind: "practice", slug: "2015-pumac-division-a-number-theory-4",
       answer: "20", prompt: "Enter $n$.",
-      hints: [String.raw`Look for an exponent $e$ with $15e\equiv1\pmod{28}$ and raise both sides to it.`],
+      hints: [String.raw`Modulo $29$, exponents only matter modulo $28$. Can the power $15$ be undone?`],
       solution: String.raw`Since $\gcd(15,28)=1$ and $15\cdot15=225=8\cdot28+1$, raising $n^{15}\equiv20$ to the $15$th power gives $n^{225}=n\cdot\left(n^{28}\right)^8\equiv n$, so $n\equiv20^{15}\pmod{29}$. Conversely, that $n$ works, because the map $x\mapsto x^{15}$ is undone by $x\mapsto x^{15}$.
 
 Compute $20^{15}$: $20\equiv-9$, $(-9)^2=81\equiv23\equiv-6$, $(-9)^4\equiv36\equiv7$, $(-9)^8\equiv49\equiv20$, and $(-9)^{15}=(-9)^8(-9)^4(-9)^2(-9)\equiv20\cdot7\cdot(-6)\cdot(-9)=7560\equiv20$. So $n\equiv20$, and the smallest positive $n$ is $20$.`
@@ -520,7 +520,7 @@ Modulo $9$, $2^3\equiv-1$ and $\operatorname{ord}_9(2)=6$. Then $2^i+2^j=2^i\lef
     "r-umd18": {
       kind: "practice", slug: "2018-umd-hsmc-part-i-17",
       answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Follow $n_k+1$ instead of $n_k$.`],
+      hints: [String.raw`What happens to $n_k+1$ from one step to the next?`],
       solution: String.raw`Let $m_k=n_k+1$. Then $m_{k+1}\equiv2n_k+2=2m_k\pmod{124}$, so $m_\ell\equiv2^\ell m_0$, and $n_\ell=n_0$ means $m_0\left(2^\ell-1\right)\equiv0\pmod{124}$.
 
 Split $124=4\cdot31$. Modulo $4$, $2^\ell-1$ is odd, so $4\mid m_0$. Modulo $31$, either $31\mid m_0$ or $2^\ell\equiv1$. In the first case $124\mid m_0$, so $n_0=123$, which is a fixed point ($2\cdot123+1=247\equiv123$) and is excluded by $n_1\ne n_0$. So $2^\ell\equiv1\pmod{31}$, and since $\operatorname{ord}_{31}(2)=5$, $5\mid\ell$.
@@ -540,13 +540,13 @@ The value $\ell=5$ occurs: $n_0=3$ gives $3,7,15,31,63,3$. Choice (D).`
     "r-chmmc14": {
       kind: "practice", slug: "2014-chmmc-individual-7",
       answer: "6", prompt: "Enter the number of shuffles.",
-      hints: [String.raw`Number the positions from the bottom starting at $0$ and see where the card in position $i$ goes.`],
+      hints: [String.raw`With the positions numbered $0$ to $8$ from the bottom, where does the card in position $i$ go?`],
       solution: String.raw`Number positions $0$ (bottom) to $8$. The bottom pile holds positions $0$–$4$, which go to $0,2,4,6,8$; the top pile holds $5$–$8$, which go to $1,3,5,7$. In both cases position $i$ goes to $2i\bmod9$ ($2\cdot5=10\equiv1$, and so on). After $k$ shuffles the card at $i$ is at $2^ki\bmod9$, so the deck is restored exactly when $2^k\equiv1\pmod9$, that is $6\mid k$ since $\operatorname{ord}_9(2)=6$. The answer is $6$.`
     },
     "r-pumac22": {
       kind: "practice", slug: "2022-pumac-division-a-number-theory-1",
       answer: "344", prompt: "Enter the sum.",
-      hints: [String.raw`Reduce the bases modulo $p$, then the exponents modulo $p-1$.`],
+      hints: [String.raw`Modulo $p$, what are the two bases, and what are the exponents worth?`],
       solution: String.raw`__Primes not dividing $20\cdot22$.__ Modulo $p$ the bases are $20$ and $22$, and exponents reduce modulo $p-1$: $p^2+p+2\equiv1+1+2=4$ and $p^2-p+4\equiv1-1+4=4$. So $p$ divides the expression exactly when it divides $20^4+4\cdot22^4$. By the identity $x^4+4y^4=\left(x^2+2y^2+2xy\right)\left(x^2+2y^2-2xy\right)$,
 $$20^4+4\cdot22^4=2248\cdot488=\left(2^3\cdot281\right)\left(2^3\cdot61\right).$$
 The odd primes here are $61$ and $281$.
@@ -558,7 +558,7 @@ The sum is $2+61+281=344$.`
     "ch-lehigh25": {
       kind: "practice", slug: "2025-lehigh-math-contest-20",
       answer: "128", prompt: "Enter $k$.",
-      hints: [String.raw`With $t=2^{16}$, you know $t^2\equiv-1$. Square $t+1$.`],
+      hints: [String.raw`With $t=2^{16}$, what is $t^2$ modulo $641$? Is there a simpler form for $(t+1)^2$?`],
       solution: String.raw`Let $t=2^{16}$. Then $t^2=2^{32}\equiv-1\pmod{641}$, so $2^{64}\equiv1$ while $2^{32}\not\equiv1$: $\operatorname{ord}_{641}(2)=64$.
 
 Now $(t+1)^2=t^2+2t+1\equiv2t=2^{17}$. So $(t+1)^{2j}\equiv2^{17j}$, which is $1$ exactly when $64\mid17j$, that is $64\mid j$. Hence $(t+1)^{128}\equiv1$, and the order of $t+1$ divides $128$. But $(t+1)^{64}\equiv2^{17\cdot32}=2^{544}=\left(2^{64}\right)^8\cdot2^{32}\equiv-1$. So the order divides $128$ and not $64$: it is $128$, and $k=128$.`
@@ -566,7 +566,7 @@ Now $(t+1)^2=t^2+2t+1\equiv2t=2^{17}$. So $(t+1)^{2j}\equiv2^{17j}$, which is $1
     "ch-aime18": {
       kind: "practice", slug: "2018-aime-i-11",
       answer: "195", prompt: "Enter $n$.",
-      hints: [String.raw`The condition is $3^n\equiv1\pmod{143^2}$. Split $143^2=11^2\cdot13^2$ and find the order of $3$ modulo each.`],
+      hints: [String.raw`Which congruence do the last two base-$143$ digits $01$ describe, and into which prime powers does its modulus split?`],
       solution: String.raw`We need $\operatorname{ord}_{143^2}(3)=\operatorname{lcm}\left(\operatorname{ord}_{121}(3),\operatorname{ord}_{169}(3)\right)$.
 
 Modulo $121$: $3^5=243=2\cdot121+1$, so the order divides $5$, and it is $5$.
@@ -578,7 +578,7 @@ So $n=\operatorname{lcm}(5,39)=195$.`
     "ch-chmmc22": {
       kind: "practice", slug: "2022-chmmc-individual-9",
       answer: "68", prompt: "Enter $a+b$.",
-      hints: [String.raw`Split $6!\cdot11=2^4\cdot3^2\cdot5\cdot11$. For each prime power, ask what $a-b$ must be for the units and how large $b$ must be for the multiples of the prime.`],
+      hints: [String.raw`Modulo a prime power dividing $6!\cdot11$, an $x$ is either a unit or a multiple of the prime. What does each kind ask of $a$ and $b$?`],
       solution: String.raw`$M=6!\cdot11=2^4\cdot3^2\cdot5\cdot11$, and we need $x^b\left(x^{a-b}-1\right)\equiv0$ modulo $16$, $9$, $5$ and $11$ for every $x$. Modulo a prime power, $x$ is either a unit or a multiple of the prime.
 
 __Units.__ We need $x^{a-b}\equiv1$ for every unit, so $a-b$ is a multiple of every order. Modulo $16$, $3$ has order $4$ ($3^4=81\equiv1$), and every odd $x$ has $x^4\equiv1$ (since $x^2=1+8k$ gives $x^4=1+16k+64k^2$). Modulo $9$, $2$ has order $6$; modulo $5$, $2$ has order $4$; modulo $11$, $2$ has order $10$. In each case these largest orders are also common exponents (Euler: $\varphi(9)=6$, $\varphi(5)=4$, $\varphi(11)=10$). So the condition is $\operatorname{lcm}(4,6,4,10)=60\mid a-b$.
@@ -590,7 +590,7 @@ The smallest choice is $b=4$, $a=64$, and it works for every $x$. The minimum of
     "ch-hmmt16": {
       kind: "practice", slug: "2016-hmmt-november-general-9",
       answer: "50", prompt: "Enter the number.",
-      hints: [String.raw`$100\mid2^{x}-2^{y}$ asks for both exponents to be at least $2$ and for $x\equiv y\pmod{20}$.`],
+      hints: [String.raw`When is $2^x-2^y$ a multiple of $4$, and when is it a multiple of $25$?`],
       solution: String.raw`Write $a_{1000}-a_1=2^{a_{999}}-2^{a_0}$. Modulo $4$ both terms are $0$ once their exponents are $\ge2$; modulo $25$ the powers of $2$ have period $20$. So we need $a_{999}\equiv a_0=n\pmod{20}$, with $n\ge2$ (if $n=1$, $2^1\not\equiv0\pmod4$).
 
 For $n\ge2$, every $a_k$ with $k\ge1$ is a power of $2$ with exponent at least $2$, and $a_{999}=2^{a_{998}}$ with $a_{998}$ huge. Modulo $4$, $a_{999}\equiv0$. Modulo $5$, $2^{a_{998}}$ depends on $a_{998}\bmod4$, which is $0$, so $a_{999}\equiv1\pmod5$. Hence $a_{999}\equiv16\pmod{20}$, and we need $n\equiv16\pmod{20}$: $n=16,36,\dots,996$, which is $50$ values.`
@@ -598,7 +598,7 @@ For $n\ge2$, every $a_k$ with $k\ge1$ is a power of $2$ with exponent at least $
     "ch-smt22d": {
       kind: "practice", slug: "2022-smt-discrete-4",
       answer: "3030", prompt: "Enter the sum.",
-      hints: [String.raw`$1011=3\cdot337$. Check the congruence modulo $3$ and modulo $337$ separately.`],
+      hints: [String.raw`$1011=3\cdot337$, a product of two primes. What does the congruence become modulo each of them?`],
       solution: String.raw`Modulo $337$, a prime: $1011=3\cdot337$, so $y^{1011}=\left(y^{337}\right)^3\equiv y^3$ by $y^p\equiv y$. The congruence becomes $(x+1)^3\equiv x^3+1$, i.e. $3x^2+3x=3x(x+1)\equiv0$, so $x\equiv0$ or $-1\pmod{337}$.
 
 Modulo $3$: $y^{1011}=\left(y^3\right)^{337}\equiv y^{337}\equiv y$ (by $y^3\equiv y$ repeatedly), so the congruence is $x+1\equiv x+1$, always true.

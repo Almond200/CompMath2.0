@@ -428,7 +428,7 @@ The signal was the one-way rule. Without it, a path could return to the upper pe
     },
     "p-umd08": {
       kind: "practice", slug: "2008-umd-hsmc-part-i-24",
-      hints: [String.raw`Keep only the corners and edges of the cube. After the first two steps, how much freedom is left?`],
+      hints: [String.raw`How many ways are there to take the first two steps, and do they all look alike? After them, how much freedom is left?`],
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`Only the corners and edges matter. Call the home corner $H$. The first step goes to one of $3$ neighbors $X$, and the second to one of the $2$ other neighbors $Y$ of $X$; by the symmetry of the cube these $6$ starts all look alike, so count the tours for one of them and multiply by $6$. Take coordinates with $H=000$, $X=100$ and $Y=110$. The tour must visit the other five corners and end at a neighbor of $H$, which can only be $010$ or $001$.
 
@@ -577,7 +577,7 @@ The total is $22680$.`
     "r-hmmt17": {
       kind: "practice", slug: "2017-hmmt-november-theme-5",
       answer: "148", prompt: "Enter the integer answer.",
-      hints: [String.raw`An occurrence lies inside one number or across the boundary between $n$ and $n+1$. If $n$ ends in $0$, what do $n$ and $n+1$ have in common?`],
+      hints: [String.raw`Where in the string can an occurrence of $012$ lie, relative to the numbers written? When it straddles two numbers $n$ and $n+1$, what do they have in common?`],
       solution: String.raw`The numbers $1$ to $728$ have at most $6$ base-$3$ digits, and $729=1000000_3$ contains no $012$.
 
 Inside one number of length $L$: the $0$ cannot be the first digit, so the block starts at one of the positions $2,\dots,L-2$. With the block fixed, the first digit has $2$ choices and the other $L-4$ digits $3$ each. So $L=4,5,6$ give $1\cdot2$, $2\cdot2\cdot3$ and $3\cdot2\cdot9$ occurrences: $2+12+54=68$.
@@ -644,25 +644,25 @@ The multisets are $\{1,1,1,2,5\}$, $\{1,1,1,3,3\}$ and $\{1,1,2,2,2\}$, with $\f
     },
     "ch-hmmt13": {
       kind: "practice", slug: "2013-hmmt-february-algebra-3",
-      hints: [String.raw`In base $2$, the elements of $S$ are the numbers with exactly three digits $1$. How many have their highest $1$ below position $n$?`],
+      hints: [String.raw`What do the elements of $S$ look like in base $2$? How many of them are less than $2^n$?`],
       answer: "577", prompt: "Enter the integer answer.",
       solution: String.raw`The elements of $S$ are the numbers whose binary representation has exactly three $1$s, a set of three positions. Those with all positions below $9$ number $\binom93=84$, and those below $10$ number $\binom{10}3=120$. So the $100$th has its highest $1$ in position $9$ (value $512$) and is the $16$th such. Its other two positions are a pair from $0,\dots,8$, listed by value: pairs with top position $1,2,3,4,5$ number $1+2+3+4+5=15$, so the $16$th pair is the smallest with top position $6$, namely $\{0,6\}$. The answer is $512+64+1=577$.`
     },
     "ch-aime07": {
       kind: "practice", slug: "2007-aime-ii-6",
-      hints: [String.raw`Build the number from its last digit backward. How many digits may come just before a given digit $b$?`],
+      hints: [String.raw`How many digits may come just before a given digit $b$?`],
       answer: "640", prompt: "Enter the integer answer.",
       solution: String.raw`Forward, the number of choices for the next digit varies: $9-a$ after an odd $a$, $a$ after an even $a$. Backward it does not. A digit $a$ may precede $b$ when $a$ is odd and $a<b$, or $a$ is even and $a>b$. For every digit $b$ the odd digits below $b$ and the even digits above $b$ number exactly $4$: for $b=0,1,2,3,4,5,6,7,8,9$ the pairs are $(0,4),(0,4),(1,3),(1,3),(2,2),(2,2),(3,1),(3,1),(4,0),(4,0)$. So choose the last digit ($10$ ways) and then each earlier digit ($4$ ways each). No such string begins with $0$, since nothing may follow a $0$. The answer is $10\cdot4^3=640$. Building the tree from the other end made it uniform.`
     },
     "ch-aime04": {
       kind: "practice", slug: "2004-aime-ii-4",
-      hints: [String.raw`Split by the number of different digits. Where may a $0$ stand?`],
+      hints: [String.raw`How many different digits does the number use, and where may a $0$ stand?`],
       answer: "927", prompt: "Enter the integer answer.",
       solution: String.raw`One distinct digit: $9$ numbers of each length $1$ to $4$, $36$. Two distinct digits, length $L$: if neither is $0$, choose them ($\binom92=36$) and a string using both, $2^L-2$; if one is $0$, choose the other ($9$), put it first and fill the rest with not all of it, $2^{L-1}-1$. For $L=2,3,4$ this gives $36\cdot2+9\cdot1=81$, $36\cdot6+9\cdot3=243$ and $36\cdot14+9\cdot7=567$. The total is $36+81+243+567=927$.`
     },
     "ch-amc17": {
       kind: "practice", slug: "2017-amc-10a-25",
-      hints: [String.raw`A number has the property exactly when its multiset of digits is that of a three-digit multiple of $11$. Group the $81$ multiples by their digits.`, String.raw`$\overline{abc}$ is a multiple of $11$ when $b=a+c$ or $b=a+c-11$.`],
+      hints: [String.raw`Whether a number has the property depends only on its digits, not their order. Which collections of digits come from a three-digit multiple of $11$?`, String.raw`In a three-digit multiple $\overline{abc}$ of $11$, how is the middle digit related to $a$ and $c$? How many multiples share the same digits?`],
       answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`Count the multisets of digits of the $81$ multiples $110,121,\dots,990$ and the three-digit arrangements of each. A multiple $\overline{abc}$ has $b=a+c$ or $b=a+c-11$.
 

@@ -148,11 +148,11 @@ A number between the roots is a number where the graph is below the axis ({{ref:
 
 {{item:p-ahsme57}}
 
+{{item:p-own-roots}}
+
 {{item:p-hmmt08}}
 
-{{item:p-aime11}}
-
-{{item:p-own-roots}}`
+{{item:p-aime11}}`
     },
     "A2.6.3": {
       body: String.raw`When the coefficients are integers and the roots, or the values, must be integers too, the algebra of quadratics meets the number theory of Volume I.
@@ -204,13 +204,13 @@ The quadratic $x^2+x+41$ is prime at $x=0,1,\dots,39$, but $40^2+40+41=41^2$. No
 
 {{item:p-lehigh10}}
 
+{{item:p-own-intval}}
+
 {{item:p-ahsme75}}
 
 {{item:p-hmmt25}}
 
-{{item:p-amc14}}
-
-{{item:p-own-intval}}`
+{{item:p-amc14}}`
     },
     "A2.6.4": {
       body: String.raw`A quadratic can be an instrument rather than the object of a problem: build one from the data, and use what is true of every quadratic.
@@ -240,7 +240,7 @@ Part 1 of {{ref:thm-loc}} proves that a root exists, and on which side of a numb
 
 ### Compositions
 
-If $f(x)=x$, then $f(f(x))=f(x)=x$: a fixed point of $f$ is a fixed point of $f\circ f$. For a quadratic $f(x)=ax^2+bx+c$ this is an identity between polynomials. Since $f(u)-f(v)=(u-v)\big(a(u+v)+b\big)$, taking $u=f(x)$ and $v=x$ gives
+A number $x$ with $f(x)=x$ is a __fixed point__ of $f$. If $f(x)=x$, then $f(f(x))=f(x)=x$: a fixed point of $f$ is a fixed point of $f\circ f$. For a quadratic $f(x)=ax^2+bx+c$ this is an identity between polynomials. Since $f(u)-f(v)=(u-v)\big(a(u+v)+b\big)$, taking $u=f(x)$ and $v=x$ gives
 $$\begin{aligned}f(f(x))-x&=\big[f(f(x))-f(x)\big]+\big[f(x)-x\big]\\&=\big(f(x)-x\big)\big(a\,(f(x)+x)+b+1\big).\end{aligned}$$
 So the quartic equation $f(f(x))=x$ splits into two quadratic equations.
 
@@ -248,9 +248,9 @@ So the quartic equation $f(f(x))=x$ splits into two quadratic equations.
 
 ### Practice
 
-{{item:p-pumac22}}
-
 {{item:p-ahsme74}}
+
+{{item:p-pumac22}}
 
 {{item:p-own-max}}`
     }
@@ -650,7 +650,7 @@ choice (D).`
     },
     "r-umd22": {
       kind: "practice", slug: "2022-umd-hsmc-part-i-21",
-      hints: [String.raw`The equation is unchanged when $x$ is replaced by $\frac1x$. Which single quantity in $x$ and $\frac1x$ does that suggest?`],
+      hints: [String.raw`What happens to the equation when $x$ is replaced by $\frac1x$?`],
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Let $x>0$ be a root. Dividing by $x^2$ gives $a\left(x^2+\frac1{x^2}\right)+b\left(x+\frac1x\right)+1=0$. Put $t=x+\frac1x$; since $(x-1)^2\ge0$, $x^2+1\ge2x$, so $t\ge2$. Then $x^2+\frac1{x^2}=t^2-2$ and
 $$a\left(t^2-2\right)+bt+1=0,\qquad b=\frac{2a-1-at^2}t.$$
@@ -704,7 +704,7 @@ If $f(5)=2$, then $a=-\frac29$, $f$ opens downward with greatest value $2$, and 
     },
     "ch-hmmt11": {
       kind: "practice", slug: "2011-hmmt-february-algebra-and-combinatorics-11",
-      hints: [String.raw`$f(f(x))=0$ splits into two equations $f(x)=r$. How can three solutions be shared out between them?`],
+      hints: [String.raw`Which values must $f(x)$ take when $f(f(x))=0$? How can three solutions be shared out among them?`],
       answer: "(11-sqrt(13))/2", prompt: "Enter the exact value.",
       solution: String.raw`$f(x)=(x+3)^2+c-9$, with vertex value $c-9$. If $c\ge9$, the roots of $f$ are at most $-3$ (or absent), and $f(x)=r$ with $r\le-3<0\le c-9$ has no solution; so $c<9$. Then the roots of $f$ are $r_1=-3-s<r_2=-3+s$ with $s=\sqrt{9-c}>0$, and $f(f(x))=0$ means $f(x)=r_1$ or $f(x)=r_2$. The equation $f(x)=r$ has two, one or no solutions as $r$ is above, equal to or below $c-9$, and the two equations share no solution. Three solutions in all need one equation with one solution and the other with two: since $r_1<r_2$, this means $r_1=c-9<r_2$. (If $r_2=c-9$, then $r_1<c-9$ and there is only one solution.)
 
@@ -718,7 +718,7 @@ Now $c-9=-s^2$, so $-3-s=-s^2$, that is, $s^2-s-3=0$, and $s=\frac{1+\sqrt{13}}2
     },
     "ch-aime17": {
       kind: "practice", slug: "2017-aime-ii-6",
-      hints: [String.raw`Which perfect square is $4\left(n^2+85n\right)$ close to?`],
+      hints: [String.raw`Which perfect square is $n^2+85n$ close to, and how can the fraction in it be avoided?`],
       answer: "195", prompt: "Enter the integer answer.",
       solution: String.raw`Let $n^2+85n+2017=m^2$ with $m>0$. Multiply by $4$ and complete the square: $(2n+85)^2+843=4m^2$, so
 $$(2m-2n-85)(2m+2n+85)=843=3\cdot281,$$

@@ -481,13 +481,13 @@ The factorial was large compared with the small prime powers, which it swallows,
     "r-bmt21": {
       kind: "practice", slug: "2021-bmt-discrete-math-9",
       answer: "5", prompt: "Enter the remainder.",
-      hints: [String.raw`Write $\dfrac1{\binom pk}$ with denominator $p!$ and look at the numerator modulo $p$.`],
+      hints: [String.raw`Over the denominator $p!$, what is the numerator of $\dfrac1{\binom pk}$, and what is it modulo $p$?`],
       solution: String.raw`$\dfrac1{\binom pk}=\dfrac{k!\,(p-k)!}{p!}$, so $a=\sum_{k=1}^{10}k!\,(p-k)!$. Modulo $p$, write $k!\,(p-k)!=k\cdot(k-1)!\,(p-1-(k-1))!\equiv k\cdot(-1)^{k}$, by the {{ref:cor-factpair}} with $k-1$ in place of $k$. So $a\equiv\sum_{k=1}^{10}(-1)^kk=-1+2-3+\dots+10=5$.`
     },
     "r-pumac15": {
       kind: "practice", slug: "2015-pumac-division-a-number-theory-5",
       answer: "27", prompt: "Enter the number of pairs.",
-      hints: [String.raw`For $a\ne1$ use the geometric series, and ask when $p-1$ divides $(p-2)!$.`],
+      hints: [String.raw`For $a\ne1$, when is the sum a multiple of $p$? How does $(p-2)!$ compare with $p-1$?`],
       solution: String.raw`Let $E=(p-2)!$. For $a=1$ the sum is $E$, and $E\equiv1\pmod p$ by Wilson ($(p-1)!=E\cdot(p-1)\equiv-E$), so it is not divisible: every prime contributes $a=1$.
 
 For $a\ne1$, the sum is $a\cdot\frac{a^E-1}{a-1}$, divisible by $p$ exactly when $a^E\equiv1$. If $(p-1)\mid E$, this holds by Fermat. For $p\ge7$, $p-1$ is even and composite but not $4$, so $p-1=uv$ with $u,v<p-2$ distinct or $p-1=2u$, and in every case $(p-1)\mid(p-2)!$. So for $p\ge7$ only $a=1$ gives a non-multiple.
@@ -535,7 +535,7 @@ There are $22$ primes from $7$ to $97$. Total: $22+2+3=27$.`
     "ch-hmmt20f7": {
       kind: "practice", slug: "2020-hmmt-february-algebra-and-number-theory-7",
       answer: "90", prompt: "Enter the sum.",
-      hints: [String.raw`Show that $2n-3$ must be a prime larger than $n$, then compute $n!$ modulo that prime from $\left(\frac{p-1}2\right)!$.`],
+      hints: [String.raw`Can a prime at most $n$ divide $2n-3$? If $2n-3$ is a prime $p$, how is $n!$ related to $\left(\frac{p-1}2\right)!$?`],
       solution: String.raw`__Small cases.__ $n=1$ gives $2n-3=-1$ and $n=2$ gives $1$, both of which divide everything.
 
 __The divisor is a prime above $n$.__ For $n\ge3$, let $q=2n-3\ge3$. Any prime factor $r\le n$ of $q$ divides $n!$, hence divides $15\,n!^2$ and not $15\,n!^2+1$. A composite $q$ has a prime factor $\le\sqrt q<n$. So $q=p$ is a prime with $p>n$, $n=\frac{p+3}2$.
@@ -549,7 +549,7 @@ The values are $n=1,2,10,77$, with sum $90$.`
     "ch-smt21nt7": {
       kind: "practice", slug: "2021-smt-number-theory-7",
       answer: "3", prompt: "Enter the remainder.",
-      hints: [String.raw`Rewrite each $\frac{k}{k+1}$ as $1-\frac1{k+1}$. Modulo $17$, only one term of $30!\cdot\sum\frac1j$ survives.`],
+      hints: [String.raw`Each $\frac{k}{k+1}$ is $1$ minus a unit fraction. After multiplying through by $30!$, which terms are not multiples of $17$?`],
       solution: String.raw`$\sum_{k=1}^{29}\frac k{k+1}=29-\sum_{j=2}^{30}\frac1j$, so the left side is $30-\sum_{j=2}^{30}\frac1j=31-\sum_{j=1}^{30}\frac1j$, and $a=31\cdot30!-\sum_{j=1}^{30}\frac{30!}j$.
 
 Modulo $17$: $30!\equiv0$, and $\frac{30!}j$ still contains the factor $17$ unless $j=17$. So $a\equiv-\frac{30!}{17}$. Now $\frac{30!}{17}=16!\cdot(18\cdot19\cdots30)$ and $18,\dots,30\equiv1,\dots,13$, so $\frac{30!}{17}\equiv16!\cdot13!\equiv-13!$ by Wilson. Hence $a\equiv13!$.
@@ -559,7 +559,7 @@ Finally $16!=13!\cdot14\cdot15\cdot16\equiv13!\cdot(-3)(-2)(-1)=-6\cdot13!$, so 
     "ch-hmmt24f6": {
       kind: "practice", slug: "2024-hmmt-february-algebra-and-number-theory-6",
       answer: "222", prompt: "Enter the sum.",
-      hints: [String.raw`Let $q=2n+3$. The order of $2$ modulo $q$ divides $n!$ unless it has a prime factor larger than $n$. When can it?`],
+      hints: [String.raw`With $q=2n+3$, the condition is about $\operatorname{ord}_q(2)$. Which numbers fail to divide $n!$, and when can the order be one of them?`],
       solution: String.raw`Let $q=2n+3$, odd, $103\le q\le203$. We need $\operatorname{ord}_q(2)\nmid n!$.
 
 __$q$ composite.__ The order of $2$ modulo $q$ is the lcm of its orders modulo the prime powers $r^e$ of $q$, and each divides $\varphi\!\left(r^e\right)=r^{e-1}(r-1)$. If $q$ has two prime factors, each $r^e\le\frac q3<n$, so each order is at most $n$ and divides $n!$, and so does their lcm. If $q=r^e$ with $e\ge2$, then $r^{e-1}$ and $r-1$ are coprime and both less than $n$, so their product divides $n!$. Either way $q\mid2^{n!}-1$.
@@ -581,7 +581,7 @@ __The search.__ The odd $n<161$ in the classes $3,14,27,38\pmod{41}$ are $3,27,5
     "ch-pumac15a7": {
       kind: "practice", slug: "2015-pumac-division-a-number-theory-7",
       answer: "1847", prompt: "Enter the number.",
-      hints: [String.raw`Write the primitive roots as $g^j$ with $\gcd(j,72)=1$, and count those $j$ by inclusion and exclusion over the primes $2$ and $3$.`],
+      hints: [String.raw`For a primitive root $g$, which powers $g^j$ are primitive roots? How could the condition on $j$ be removed from the sum?`],
       solution: String.raw`Let $g$ be a primitive root modulo $73$. The primitive roots are $g^j$ with $1\le j\le72$, $\gcd(j,72)=1$, so with $\zeta=g^k$,
 $$f(k)\equiv\sum_{\gcd(j,72)=1}\zeta^j=T(1)-T(2)-T(3)+T(6),\qquad T(m)=\sum_{1\le j\le72,\ m\mid j}\zeta^j,$$
 by inclusion and exclusion over the prime factors $2,3$ of $72$.
@@ -595,7 +595,7 @@ None of $\pm24,\pm12$ is $\equiv0\pmod{73}$. So $73\mid f(k)$ exactly when $d\nm
     "ch-chmmc22": {
       kind: "practice", slug: "2022-chmmc-individual-12",
       answer: "1649", prompt: "Enter the remainder.",
-      hints: [String.raw`$2022=2\cdot3\cdot337$. Modulo $337$, sort $a$ by residue and use the power-sum theorem.`],
+      hints: [String.raw`$2022=2\cdot3\cdot337$. Modulo $337$, how often does each residue occur among $1,\dots,2021$, and what is $\sum x^k$ over the nonzero residues?`],
       solution: String.raw`Split $2022=2\cdot3\cdot337$.
 
 __Modulo $337$__ (prime): among $1,\dots,2021$, each nonzero residue occurs $6$ times ($2021=6\cdot337-1$), and the residue $0$ contributes nothing for $k\ge1$. So the sum is $\equiv6\sum_{k=1}^{2021}\sum_{x=1}^{336}x^k$. By {{ref:thm-powersum}} the inner sum is $-1$ for $336\mid k$ and $0$ otherwise; there are $6$ such $k$ ($336\cdot6=2016$). Total $\equiv-36\equiv301$.

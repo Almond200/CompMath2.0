@@ -233,7 +233,7 @@ $$\begin{gathered}T(x)=\left(x-\tfrac12\right)^2(x+2),\\T(5)=\frac{81}4\cdot7=\f
     "rv-smt14": {
       kind: "review", slug: "2014-smt-algebra-5", uses: ["A2.19", "A2.17", "A2.5"],
       answer: "10pi-29", prompt: "Enter the smallest value of $a$.",
-      hints: [String.raw`Put $x=0$ to find what $b$ can be. Then compare the equations for $x=1$ and $x=2$.`, String.raw`From $x=1$ and $x=2$, using $\sin2a=2\sin a\cos a$, show that $\cos a=\cos29$.`],
+      hints: [String.raw`What does $x=0$ say about $b$? How are the equations for $x=1$ and $x=2$ related?`, String.raw`How is the equation for $x=2$ related to the one for $x=1$ by a double-angle formula? What must $\cos a$ be?`],
       solution: String.raw`An identity between sines that must hold at infinitely many points: a few well-chosen values of $x$ force equal cosines, and {{go:A2.19:thm-same|equal cosines}} pin $a$ down to two families, $\pm29$ plus multiples of $2\pi$.
 
 __What $b$ can be.__ At $x=0$, $\sin b=\sin0=0$, so $b$ is a multiple of $\pi$, and $\sin(ax+b)=s\sin(ax)$ with $s=1$ if $b$ is an even multiple of $\pi$ and $s=-1$ if odd. So $s\sin(ax)=\sin(29x)$ for every integer $x$.
@@ -292,7 +292,7 @@ The product is $\frac{93}{13}$, and $m+n=106$.`
     "rv-amc10": {
       kind: "review", slug: "2010-amc-12b-24", uses: ["A2.14", "A2.13"],
       answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Each term $\frac1{x-c}$ decreases on each interval of its domain. What does the left side do between two consecutive poles?`, String.raw`On each of the three intervals where the inequality holds, the left end is a pole and the right end is a root of a cubic. The total length is the sum of the roots minus the sum of the poles.`],
+      hints: [String.raw`Each term $\frac1{x-c}$ decreases on each interval of its domain. What does the left side do between two consecutive poles?`, String.raw`On each interval where the inequality holds, what are the two endpoints? Which sums give the total length?`],
       solution: String.raw`A rational inequality is decided by the sign of a rational function between its poles and zeros ({{go:A2.14:thm-points|poles}}). The total length needs only the sum of the endpoints, and the sum of the roots of a polynomial is a coefficient ({{go:A2.13:thm-vieta|Vieta's formulas}}).
 
 Shift by $2010$: with $y=x-2010$ the inequality is $h(y)\ge1$, where $h(y)=\frac1{y+1}+\frac1y+\frac1{y-1}$; lengths do not change.
@@ -306,7 +306,7 @@ whose three roots are $p_1$, $p_2$, $p_3$. Their sum is $3$: answer (C).`
     "rv-amc24": {
       kind: "review", slug: "2024-amc-12a-23", uses: ["A2.20", "A2.13", "A2.15"],
       answer: "B", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`For $\theta$ an odd multiple of $\frac\pi{16}$, $\cos8\theta=0$. Write $\cos8\theta$ as $\cos^8\theta$ times a polynomial in $\tan\theta$, using $(\cos\theta+i\sin\theta)^8$.`, String.raw`The four values $\tan^2\frac{k\pi}{16}$ are the roots of one quartic. The sum asked for is missing two of the six products in $e_2$; what are those two?`],
+      hints: [String.raw`For $\theta$ an odd multiple of $\frac\pi{16}$, $\cos8\theta=0$. How can $\cos8\theta$ be expressed through $\tan\theta$?`, String.raw`Of which quartic are the four values $\tan^2\frac{k\pi}{16}$ the roots? How does the sum asked for compare with the sum of all six pairwise products?`],
       solution: String.raw`The squared tangents of the odd multiples of $\frac\pi{16}$ are the roots of one polynomial, which {{go:A2.20:thm-dm|de Moivre's formula}} produces from $\cos8\theta=0$. The sum asked for is almost an elementary symmetric sum of those roots ({{go:A2.13:thm-vieta|Vieta's formulas}}).
 
 __The quartic.__ Let $\theta=\frac{k\pi}{16}$ with $k=1,3,5,7$ and $t=\tan\theta$. Then $8\theta$ is an odd multiple of $\frac\pi2$, so $\cos8\theta=0$. By de Moivre, $\cos8\theta+i\sin8\theta=(\cos\theta+i\sin\theta)^8=\cos^8\theta\,(1+it)^8$, and taking real parts,
@@ -318,7 +318,7 @@ __The sum.__ The sum of all six products of two roots is $e_2=70$. The sum asked
     "rv-aime88": {
       kind: "review", slug: "1988-aime-13", uses: ["A2.10", "A2.13", "A2.21"],
       answer: "987", prompt: "Enter $a$.",
-      hints: [String.raw`If $\varphi^2=\varphi+1$, show by induction that $\varphi^n=F_n\varphi+F_{n-1}$, with $F_n$ the Fibonacci numbers.`, String.raw`Substitute $\varphi$ and use that $\varphi$ is irrational: you get two linear equations in $a$ and $b$. Their determinant is a famous identity.`],
+      hints: [String.raw`If $\varphi^2=\varphi+1$, what is $\varphi^n$ in the form $p\varphi+q$, and which sequence do the coefficients follow?`, String.raw`What two linear equations in $a$ and $b$ does the root $\varphi$ give? Which identity among Fibonacci numbers settles them?`],
       solution: String.raw`$x^2-x-1$ has the roots $\varphi=\frac{1+\sqrt5}2$ and $\psi=\frac{1-\sqrt5}2$, so the factor condition means the polynomial vanishes at both (the factor theorem). Powers of $\varphi$ reduce, by $\varphi^2=\varphi+1$, to Fibonacci numbers (Section A2.10.4), and the two conditions that result are a linear system in $a$ and $b$.
 
 __Reducing powers.__ By induction, $\varphi^n=F_n\varphi+F_{n-1}$ for $n\ge1$, where $F_0=0$, $F_1=1$, $F_{n+1}=F_n+F_{n-1}$: if it holds for $n$, then $\varphi^{n+1}=F_n\varphi^2+F_{n-1}\varphi=(F_n+F_{n-1})\varphi+F_n$.

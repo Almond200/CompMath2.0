@@ -217,6 +217,12 @@ V["r-hmmt16"] = Fr(num, den)
 # ---------------- C2.9.4 Geometric probability ----------------
 x, y, z, m = sp.symbols("x y z m", real=True)
 # two people meet within 15 minutes of an hour
+# c-disk: uniform in the unit disk, P(r <= t) = area ratio = t^2; at t = 1/2 it is 1/4, not 1/2
+_t, _r, _th = sp.symbols("t r theta", positive=True)
+_cdf = sp.integrate(sp.integrate(_r, (_r, 0, _t)), (_th, 0, 2 * sp.pi)) / sp.pi
+assert sp.simplify(_cdf - _t**2) == 0 and _cdf.subs(_t, sp.Rational(1, 2)) == sp.Rational(1, 4)
+assert (sp.pi * sp.Rational(1, 2)**2) / sp.pi == sp.Rational(1, 4)
+V["c-disk"] = "B"
 V["c-meet"] = 1 - Fr(45, 60) ** 2
 assert abs(grid_area(lambda a, b: abs(a - b) <= .25) - 7 / 16) < 3e-3
 # Bertrand: three models of a random chord in the unit circle, P(chord longer than sqrt 3)

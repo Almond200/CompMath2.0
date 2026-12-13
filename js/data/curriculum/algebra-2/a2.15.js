@@ -542,7 +542,7 @@ The circle does contain the whole sector. Put $O$ at the origin with the bisecto
     "pp-bis": {
       kind: "practice",
       problem: String.raw`In triangle $ABC$ the angle at $C$ is right and $AC=3$. The bisector of $\angle A$ meets $BC$ at $D$, and $CD=1$. Find $\tan A$.`,
-      hints: [String.raw`The bisector makes a right triangle $ACD$ with the angle $\frac A2$. What does {{ref:thm-half}} say about $\tan\frac A2$ in triangle $ABC$?`],
+      hints: [String.raw`Which right triangle contains the angle $\frac A2$? What else do you know about $\tan\frac A2$ in triangle $ABC$?`],
       answer: "3/4", prompt: "Enter the exact value.",
       solution: String.raw`In the right triangle $ACD$, $\tan\frac A2=\frac{CD}{AC}=\frac13$. By {{ref:thm-half}} in triangle $ABC$, $\tan\frac A2=\dfrac{BC}{AC+AB}$. Write $BC=a$, so $AB=\sqrt{9+a^2}$:
 $$\frac a{3+\sqrt{9+a^2}}=\frac13,\qquad3a-3=\sqrt{9+a^2}.$$
@@ -611,7 +611,7 @@ Halve $45^\circ$ ({{ref:thm-half}}): $\tan22.5^\circ=\dfrac{1}{1+\sqrt2}=\sqrt2-
     "r-dodec": {
       kind: "practice",
       problem: String.raw`A regular $12$-gon is inscribed in a circle of radius $1$. Find its side length.`,
-      hints: [String.raw`Join the center to two adjacent vertices. What is the angle at the center, and what does the altitude of that isosceles triangle do?`],
+      hints: [String.raw`What triangle do the center and two adjacent vertices form, and what is its angle at the center?`],
       answer: "(sqrt(6)-sqrt(2))/2", prompt: "Enter the exact value.",
       solution: String.raw`Two adjacent vertices and the center form an isosceles triangle with legs $1$ and apex angle $\frac{360^\circ}{12}=30^\circ$. Its base is $2\sin15^\circ=2\cdot\frac{\sqrt6-\sqrt2}4=\frac{\sqrt6-\sqrt2}2\approx0.518$ (A2.15.5).`
     },
@@ -644,7 +644,7 @@ taking the positive root since both are positive. Adding and subtracting, $\sin\
     "r-min": {
       kind: "practice",
       problem: String.raw`Find the minimum of $4\tan\theta+9\cot\theta$ over acute angles $\theta$.`,
-      hints: [String.raw`The two terms have a constant product.`],
+      hints: [String.raw`What is the product of the two terms?`],
       answer: "12", prompt: "Enter the minimum.",
       solution: String.raw`Both terms are positive and their product is $36\tan\theta\cot\theta=36$. By AM–GM (A2.11), $4\tan\theta+9\cot\theta\ge2\sqrt{36}=12$, with equality when $4\tan\theta=9\cot\theta$, that is, $\tan\theta=\frac32$. An acute angle with tangent $\frac32$ exists ({{ref:thm-mono}}), so the minimum $12$ is attained.`
     },
@@ -671,7 +671,7 @@ using {{ref:thm-pyth}}. Finally $\frac{1-\cos\theta}{\sin\theta}=\frac1{\sin\the
     },
     "ch-aime06": {
       kind: "practice", slug: "2006-aime-ii-6",
-      hints: [String.raw`Why is $\angle BAE=15^\circ$?`, String.raw`If the vertex of the small square on $\overline{AE}$ is $(s,s)$ with $B$ at the origin, what is the tangent of $\angle BAE$ in terms of $s$?`],
+      hints: [String.raw`What do the equilateral triangle and the symmetry of the square say about $\angle BAE$?`, String.raw`If the vertex of the small square on $\overline{AE}$ is $(s,s)$ with $B$ at the origin, what is the tangent of $\angle BAE$ in terms of $s$?`],
       answer: "12", prompt: "Enter the integer.",
       solution: String.raw`__The angle.__ The right triangles $ABE$ and $ADF$ have $AB=AD$ and $AE=AF$, so they are congruent and $\angle BAE=\angle DAF=\frac{90^\circ-60^\circ}2=15^\circ$.
 
@@ -683,7 +683,7 @@ Then $a+b+c=3+3+6=12$.`
     },
     "ch-ahsme72": {
       kind: "practice", slug: "1972-ahsme-30",
-      hints: [String.raw`Name the folded corner $C$, the ends of the crease $Q$ (bottom edge) and $R$ (right edge), and the point $P$ on the left edge where $C$ lands. Folding gives $QP=QC$ and $RP=RC$.`, String.raw`Let $y$ be the height of $P$. Write one Pythagorean equation for $QP$ and one for $RP$, then eliminate $y$.`],
+      hints: [String.raw`The fold is a reflection in the crease. Which segments does it make equal?`, String.raw`If the corner lands at height $y$ on the opposite edge, which right triangles relate $y$ to the distances from the two ends of the crease?`],
       answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`Let the crease run from $Q$ on the bottom edge to $R$ on the right edge, and let the bottom right corner $C$ land at $P$ on the left edge, at height $y$. The fold is a reflection in $QR$, so $QP=QC$, $RP=RC$ and $\angle QRP=\angle QRC=\theta$. In the right triangle $QCR$, $QC=L\sin\theta$ and $RC=L\cos\theta$.
 
@@ -697,7 +697,7 @@ by {{ref:thm-pyth}}, and $L=\dfrac{QC}{\sin\theta}=3\sec^2\theta\csc\theta$: cho
     },
     "ch-aime94": {
       kind: "practice", slug: "1994-aime-10",
-      hints: [String.raw`Read $\cos B$ in two right triangles, $BDC$ and $BCA$. What does that say about $BC^2$?`, String.raw`$29\cdot AB$ is a perfect square. Then $AC^2=AB^2-BC^2$ must be a perfect square too: factor a difference of squares.`],
+      hints: [String.raw`The angle $B$ lies in two right triangles, $BDC$ and $BCA$. What does that say about $BC^2$?`, String.raw`What must $AB$ look like for $BC^2$ to be a square? What does the third side then require?`],
       answer: "450", prompt: "Enter the integer.",
       solution: String.raw`__Two right triangles.__ The angle $B$ is in the right triangles $BDC$ and $BCA$, so $\cos B=\dfrac{BD}{BC}=\dfrac{BC}{AB}$. Hence $BC^2=BD\cdot AB=29^3\cdot AB$.
 
@@ -707,7 +707,7 @@ __The third side.__ $AC^2=AB^2-BC^2=29^2k^2\left(k^2-29^2\right)$, so $k^2-29^2$
     },
     "ch-aime12": {
       kind: "practice", slug: "2012-aime-i-12",
-      hints: [String.raw`$\overline{CE}$ bisects $\angle DCB$. What does the angle bisector theorem give?`, String.raw`Drop the perpendicular from $D$ to $\overline{CB}$; the angle $DCB$ is $60^\circ$.`],
+      hints: [String.raw`In which triangle is $\overline{CE}$ a special line, and what ratio does that give?`, String.raw`The angle $DCB$ is $60^\circ$. Which right triangle with a vertex at $D$ contains the angle $B$?`],
       answer: "18", prompt: "Enter the integer.",
       solution: String.raw`__A ratio.__ The trisectors make $\angle DCE=\angle ECB=30^\circ$, so $\overline{CE}$ bisects $\angle DCB$ in triangle $DCB$. By the angle bisector theorem (G1.3.4), $\frac{CD}{CB}=\frac{DE}{EB}=\frac8{15}$. Scale so that $CB=15$ and $CD=8$.
 
@@ -718,7 +718,7 @@ So $m+n+p=4+11+3=18$.`
     "ch-75": {
       kind: "practice",
       problem: String.raw`Find positive integers $a>b>c$ and $d$ with $\tan7.5^\circ=\sqrt a-\sqrt b+\sqrt c-d$, and give $a+b+c+d$.`,
-      hints: [String.raw`Use the half-angle construction on $15^\circ$, in the form of {{ref:rp-half}}: $\tan\frac\theta2=\frac{1-\cos\theta}{\sin\theta}$.`],
+      hints: [String.raw`Which angle is $7.5^\circ$ half of, and what do you know about that angle's sine and cosine?`],
       answer: "13", prompt: "Enter the integer.",
       solution: String.raw`With $\theta=15^\circ$ in $\tan\frac\theta2=\frac{1-\cos\theta}{\sin\theta}$ (proved in {{ref:rp-half}}) and the values of A2.15.2,
 $$\tan7.5^\circ=\frac{1-\frac{\sqrt6+\sqrt2}4}{\frac{\sqrt6-\sqrt2}4}=\frac{4-\sqrt6-\sqrt2}{\sqrt6-\sqrt2}.$$
@@ -731,7 +731,7 @@ So $\tan7.5^\circ=\sqrt6-\sqrt3+\sqrt2-2\approx0.1317$, and $a+b+c+d=6+3+2+2=13$
       problem: String.raw`Prove that for every acute angle $\theta$,
 $$\left(1+\frac1{\sin\theta}\right)\left(1+\frac1{\cos\theta}\right)\ge3+2\sqrt2,$$
 with equality only at $\theta=45^\circ$.`,
-      hints: [String.raw`Expand, and bound $\sin\theta\cos\theta$ first.`],
+      hints: [String.raw`After expanding, which term involves $\sin\theta\cos\theta$, and how large can that product be?`],
       solution: String.raw`Write $s=\sin\theta$ and $c=\cos\theta$, both positive. Expanding,
 $$\left(1+\frac1s\right)\left(1+\frac1c\right)=1+\frac1s+\frac1c+\frac1{sc}.$$
 __The product.__ $2sc\le s^2+c^2=1$ ({{ref:thm-pyth}}), so $sc\le\frac12$ and $\frac1{sc}\ge2$.

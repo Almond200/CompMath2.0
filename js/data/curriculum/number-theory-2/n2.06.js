@@ -362,7 +362,7 @@ The answer is $19$.`
     "p-cmimc21": {
       kind: "practice", slug: "2021-cmimc-algebra-and-number-theory-division-1-2",
       answer: "326", prompt: "Enter $n$.",
-      hints: [String.raw`Two pigeons $i<j$ share a hole when $n\mid(j-i)(j+i)$. Why must $n$ be more than $320$, and what goes wrong for $n$ from $321$ to $325$?`],
+      hints: [String.raw`When do pigeons $i<j$ share a hole? What do $j-i$ and $j+i$ have to do with it?`],
       solution: String.raw`Pigeons $i<j$ share a hole exactly when $n\mid j^2-i^2=(j-i)(j+i)$.
 
 __$n\le320$ fails.__ For $161\le n\le319$, pigeons $n-160$ and $160$ have $j+i=n$. For $n\le160$, pigeons $1$ and $n-1$ (or $1$ and $n+1$ when $n\le2$) collide. For $n=320$, pigeons $40$ and $120$ give $80\cdot160=40\cdot320$.
@@ -471,7 +471,7 @@ The squares are $4$, $9$ and $25$. The fact offered in the problem is not needed
     "p-ahsme80": {
       kind: "practice", slug: "1980-ahsme-29",
       answer: "A", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Add the three equations and complete squares.`],
+      hints: [String.raw`What does the sum of the three equations look like?`],
       solution: String.raw`Adding the three equations gives $x^2-2xy+2y^2+6yz+9z^2=175$, that is
 $$(x-y)^2+(y+3z)^2=175.$$
 But $175\equiv3\pmod4$, and a sum of two squares never is ({{ref:cor-sums}}). So there are no solutions: choice (A).`
@@ -578,13 +578,13 @@ The argument works because the equation is homogeneous (every term has degree $2
     "r-lehigh02": {
       kind: "practice", slug: "2002-lehigh-math-contest-26",
       answer: "2", prompt: "Enter the number.",
-      hints: [String.raw`Find the power of $2$ in the sum when $n\ge3$.`],
+      hints: [String.raw`For $n\ge3$, how many factors of $2$ can the sum have?`],
       solution: String.raw`For $n\ge3$, $2^n+4^n\equiv0\pmod8$, and $1+3^n\equiv1+3=4$ (odd $n$) or $1+1=2$ (even $n$) modulo $8$. So the sum has at most two factors of $2$, and at most $2$ zeros; for $n=1,2$ the sums are $10$ and $30$. And $n=3$ gives $1+8+27+64=100$. The answer is $2$.`
     },
     "r-hmmt22": {
       kind: "practice", slug: "2022-hmmt-february-algebra-and-number-theory-4",
       answer: "179", prompt: "Enter the sum.",
-      hints: [String.raw`$p$ is the last two digits of a square. An odd square is $1\bmod 8$, so its last two digits are $1\bmod4$; list the possibilities.`],
+      hints: [String.raw`$p$ is the last two digits of an odd square. Which two-digit endings can an odd square have?`],
       solution: String.raw`$p$ is the number formed by the last two digits of $n^2$, and $p$ is odd, so $n$ is odd and $n^2\equiv1\pmod8$; hence $p\equiv1\pmod4$ and $p\equiv n^2\pmod{25}$. The odd squares end in $01,09,21,25,29,41,49,61,69,81,89$, and the primes among these are $29,41,61,89$.
 - $29$: $23^2=529$, $q=5$.
 - $61$: $19^2=361$, $q=3$.
@@ -596,7 +596,7 @@ The sum is $29+61+89=179$.`
     "r-smt23": {
       kind: "practice", slug: "2023-smt-discrete-6",
       answer: "52", prompt: "Enter the remainder.",
-      hints: [String.raw`$4\left(n^2+n\right)+1=(2n+1)^2$. Which $x$ make $4x+1$ a square modulo $103$?`],
+      hints: [String.raw`Is some multiple of $n^2+n$ one less than a square? Which $x$ are square-ish, then?`],
       solution: String.raw`Since $4\left(n^2+n\right)+1=(2n+1)^2$ and $2n+1$ runs over all residues, $x$ is square-ish exactly when $4x+1\equiv s$ with $s$ a square modulo $103$ (including $0$). With $x\ne0$ we need $s\ne1$, so the square-ish $x$ are $\frac{s-1}4$ for $s=0$ and the $50$ nonzero residues $s\ne1$.
 
 By {{ref:thm-euler}} the $51$ nonzero residues are exactly the roots of $t^{51}-1$, so $t^{51}-1\equiv\prod_s(t-s)$, and dividing by $t-1$ and putting $t=1$: $\prod_{s\ne1}(1-s)\equiv51$. With $50$ factors, $\prod_{s\ne1}(s-1)\equiv51$ as well. The factor from $s=0$ is $-1$, and $4^{51}=2^{102}\equiv1$ by Fermat. So the product is $\equiv-51\equiv52$.`
@@ -604,7 +604,7 @@ By {{ref:thm-euler}} the $51$ nonzero residues are exactly the roots of $t^{51}-
     "ch-hmmt14": {
       kind: "practice", slug: "2014-hmmt-november-general-10",
       answer: "29", prompt: "Enter the number.",
-      hints: [String.raw`For odd $m$, try $n\equiv-1\pmod m$. For even $m$, $n$ must be odd, so $n^{n+1}$ is a square.`],
+      hints: [String.raw`For odd $m$, which $n$ makes $n^{n+1}$ easy to know modulo $m$? For even $m$, what is the parity of $n$, and what kind of power is $n^{n+1}$ then?`],
       solution: String.raw`__Odd $m$.__ By the CRT choose $n$ even with $n\equiv-1\pmod m$. Then $n+1$ is odd and $n^{n+1}\equiv-1$. All $25$ odd $m\le49$ work.
 
 __Even $m$.__ If $n$ were even, $n^{n+1}+1$ would be odd. So $n$ is odd, $n+1$ is even, and $x=n^{(n+1)/2}$ satisfies $x^2\equiv-1\pmod m$. Then $4\nmid m$ (squares are $0,1\bmod4$) and every odd prime factor of $m$ is $\equiv1\pmod4$ ({{ref:cor-minus1}}). The even $m\le49$ of this form are $2,10,26,34$. Each works: $n=1$ for $2$, $n=13$ for $10$ ($13^{14}\equiv3^{14}\equiv-1\pmod5$), $n=5$ for $26$, $n=7$ for $34$.
@@ -614,7 +614,7 @@ So $25+4=29$ values.`
     "ch-cmimc19": {
       kind: "practice", slug: "2019-cmimc-algebra-and-number-theory-5",
       answer: "121", prompt: "Enter the sum.",
-      hints: [String.raw`From a root $r$ modulo $7^k$, write $x=r+7^kt$ and solve for $t$ modulo $7$.`],
+      hints: [String.raw`How are the roots modulo $49$ related to the roots modulo $7$, and those modulo $343$ to those modulo $49$?`],
       solution: String.raw`Modulo $7$: $x^2\equiv2$ has roots $\pm3$, so $x_1=3$.
 
 Modulo $49$: put $x=3+7t$. Then $x^2-2=7+42t+49t^2$, which is $\equiv0\pmod{49}$ when $1+6t\equiv0\pmod7$, $t\equiv1$: $x\equiv10$. The other root is $-10\equiv39$, so $x_2=10$.
@@ -626,7 +626,7 @@ The sum is $3+10+108=121$. Each step had exactly one $t$, which is why each prim
     "ch-pumac17": {
       kind: "practice", slug: "2017-pumac-division-a-number-theory-7",
       answer: "112", prompt: "Enter the number of pairs.",
-      hints: [String.raw`Each $x$ gives $2$, $1$ or $0$ values of $y$. So the parity of the number of solutions is the number of roots of $x^3+ax+b$ modulo $17$.`],
+      hints: [String.raw`How many values of $y$ can one $x$ give? Which $x$ change the parity of the count?`],
       solution: String.raw`For each $x$, $y^2\equiv f(x)=x^3+ax+b$ has $2$ solutions if $f(x)$ is a nonzero residue, $1$ if $f(x)\equiv0$, and $0$ otherwise ({{ref:thm-half}}). So the number of solutions has the parity of the number $r$ of distinct roots of $f$, and we count the $f$ with $r=0$ or $r=2$. By {{ref:thm-lagrange}}, $r\le3$.
 
 - Three distinct roots $u,v,w$ with $u+v+w=0$ (no $x^2$ term): ordered pairs $u\ne v$ number $17\cdot16=272$; excluding $w=u$ ($v=-2u$, $16$ pairs) and $w=v$ ($16$ pairs) leaves $240$, so $40$ polynomials.
@@ -639,7 +639,7 @@ So $r=0$ for $289-40-16-1-136=96$ polynomials, and the answer is $96+16=112$.`
     "ch-pumac25": {
       kind: "practice", slug: "2025-pumac-division-a-number-theory-8",
       answer: "42", prompt: "Enter the number.",
-      hints: [String.raw`Put $t=x-2$. The right side becomes an odd function of $t$, and $-1$ is a non-residue modulo $47$.`],
+      hints: [String.raw`Which shift of $x$ simplifies the right side? How are its values at $t$ and $-t$ related, modulo $47$?`],
       solution: String.raw`With $t=x-2$: $x^2-4x+1=t^2-3$ and $x^3-6x^2+16=(x-2)\left(x^2-4x-8\right)=t\left(t^2-12\right)$. So the right side is $F(t)=t\left(t^2-3\right)\left(t^2-12\right)$, and $F(-t)=-F(t)$.
 
 Since $47\equiv3\pmod4$, $-1$ is a non-residue ({{ref:cor-minus1}}), so when $F(t)\ne0$ exactly one of $F(t)$ and $F(-t)=-F(t)$ is a residue. That one gives two values of $y$ and the other gives none: two solutions for the pair $\pm t$, as many as the pair has members. A $t$ with $F(t)=0$ gives only $y=0$, which is excluded. So the number of solutions is the number of $t$ with $F(t)\not\equiv0$.
@@ -649,7 +649,7 @@ The roots are $t=0$ and the roots of $t^2\equiv3$ and $t^2\equiv12$. Since $12^2
     "ch-cmimc17": {
       kind: "practice", slug: "2017-cmimc-number-theory-8",
       answer: "192", prompt: "Enter the last three digits.",
-      hints: [String.raw`Since $2017\equiv1\pmod4$, write $-1\equiv i^2$. Then $b^2+c^2=(b+ic)(b-ic)$. How many pairs $(b,c)$ give $b^2+c^2\equiv k$?`],
+      hints: [String.raw`How many pairs $(b,c)$ give $b^2+c^2\equiv k\pmod{2017}$? Since $2017\equiv1\pmod4$, does $b^2+c^2$ factor?`],
       solution: String.raw`Let $p=2017\equiv1\pmod4$, and $i^2\equiv-1$ ({{ref:cor-minus1}}). The map $(b,c)\mapsto(u,v)=(b+ic,b-ic)$ is a bijection of pairs modulo $p$ (it can be inverted since $2$ and $2i$ are units), and $b^2+c^2\equiv uv$. So the number of pairs with $b^2+c^2\equiv k$ is the number with $uv\equiv k$: $p-1$ if $k\not\equiv0$, and $2p-1$ if $k\equiv0$.
 
 Counting all triples modulo $p$ (zeros allowed) with $a^2+b^2+c^2\equiv0$: $a=0$ gives $2p-1$, and each of the $p-1$ other $a$ gives $p-1$, for $p^2$ in all. Now remove triples with a zero coordinate. A coordinate is $0$ in $2p-1$ triples (the other two satisfy $b^2+c^2\equiv0$); two coordinates are $0$ only in $(0,0,0)$. By inclusion and exclusion, $3(2p-1)-3+1=6p-5$ triples have a zero. So
@@ -659,7 +659,7 @@ and the last three digits are $192$.`
     "ch-pumac12": {
       kind: "practice", slug: "2012-pumac-division-a-number-theory-2",
       answer: "1", prompt: "Enter the number of ways.",
-      hints: [String.raw`Modulo $8$, can a sum of four squares that is $\equiv0$ contain an odd square? If not, halve everything.`],
+      hints: [String.raw`Modulo $8$, can a sum of four squares that is $\equiv0$ contain an odd square? What follows if not?`],
       solution: String.raw`Let $a^2+b^2+c^2+d^2=4^k$ with $k\ge2$, so the sum is $\equiv0\pmod8$. Odd squares are $\equiv1$ and even squares $\equiv0$ or $4\pmod8$. The number of odd squares is even. Two odd squares give $2$ plus two terms from $\{0,4\}$, which is $2$ or $6\pmod8$; four give $4$. Neither is $0$, so $a,b,c,d$ are all even, and $\left(\frac a2\right)^2+\dots+\left(\frac d2\right)^2=4^{k-1}$.
 
 Starting from $2^{2012}=4^{1006}$ and halving $1005$ times reaches $4=1^2+1^2+1^2+1^2$, the only way to write $4$ as four positive squares. So the only way is $a=b=c=d=2^{1005}$: $1$ way.`

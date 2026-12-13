@@ -275,4 +275,9 @@ for x in (mp.mpf("0.3"), mp.mpf("1.1")):
     for n in (1, 4, 7):
         assert near(mp.fprod(2 * mp.cos(2 ** k * x) - 1 for k in range(n)), (2 * mp.cos(2 ** n * x) + 1) / (2 * mp.cos(x) + 1), 1e-15)
 
+# c-halfsign: cos(theta) = 1/2 at 60 and 420 degrees, whose halves have cosines of opposite signs
+assert near(mp.cos(D(60)), mp.cos(D(420))) and near(mp.cos(D(60)), mp.mpf(1) / 2)
+assert near(mp.cos(D(30)), mp.sqrt(3) / 2) and near(mp.cos(D(210)), -mp.sqrt(3) / 2) and near((1 + mp.mpf(1) / 2) / 2, mp.mpf(3) / 4)
+V["c-halfsign"] = "C"
+
 finish("algebra-2/A2.17", V, LETTER)

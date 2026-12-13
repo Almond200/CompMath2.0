@@ -356,4 +356,19 @@ for _ in range(20000):
     assert p_**3 + q_**3 + r_**3 >= p_**2 * q_ + q_**2 * r_ + r_**2 * p_ - 1e-9
     assert p_**4 + q_**4 + r_**4 >= p_ * q_ * r_ * (p_ + q_ + r_) - 1e-9
 
+# A2.11.3 Checkpoint c-split: min of x^2 + 16/x for x > 0 is 12 at x = 2; the "equal terms" point gives 8*cbrt(4)
+_x = sp.symbols("x", positive=True)
+_g = _x**2 + 16 / _x
+assert sp.solve(sp.diff(_g, _x), _x) == [2] and _g.subs(_x, 2) == 12 and sp.diff(_g, _x, 2).subs(_x, 2) > 0
+assert sp.simplify(_x**2 * (8 / _x)**2 - 64) == 0 and sp.root(64, 3) * 3 == 12
+_xe = sp.solve(sp.Eq(_x**2, 16 / _x), _x)[0]
+assert sp.simplify(_g.subs(_x, _xe) - 8 * sp.root(4, 3)) == 0 and abs(float(8 * sp.root(4, 3)) - 12.70) < 0.005
+assert min(float(_g.subs(_x, sp.Rational(k, 100))) for k in range(1, 1000)) >= 12
+V["c-split"] = "C"
+# A2.11.3 ex-utah20: 8x + 4h = 16 means x + x + h = 4
+_h = sp.symbols("h"); assert sp.simplify((16 - 8 * _x) / 4 - (4 - 2 * _x)) == 0
+# ch-amc16: (x-r)(x-s)(x-t) expansion
+_r, _s, _t, _X = sp.symbols("r s t X")
+assert sp.expand((_X - _r) * (_X - _s) * (_X - _t) - (_X**3 - (_r + _s + _t) * _X**2 + (_r * _s + _s * _t + _t * _r) * _X - _r * _s * _t)) == 0
+
 finish("algebra-2/A2.11", V, LETTER)

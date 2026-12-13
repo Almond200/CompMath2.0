@@ -1677,8 +1677,9 @@ html[data-text="larger"] .prob-statement { font-size: 21px; }
   background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--btn-pill);
   padding: 0 12px; cursor: pointer; transition: color 0.12s, border-color 0.12s, background 0.12s;
 }
-.filter-chip:hover { border-color: var(--btn-hi); color: var(--btn-hi); }
-.filter-chip.active { color: var(--btn-hi); background: var(--btn-hi-soft); border-color: var(--btn-hi); }
+.filter-chip:hover { border-color: var(--accent); color: var(--accent); }
+/* Filters work the same on every page, so they take the tool color (blue), not the area's. */
+.filter-chip.active { color: var(--accent); background: var(--accent-soft); border-color: var(--accent); }
 .fc-count { opacity: 0.7; font-weight: 500; }
 .filter-chip.active .fc-count { opacity: 0.9; }
 /* Experimental corner of Settings. Deliberately looks like a side door rather than a setting:
@@ -2072,7 +2073,7 @@ select.tool-in { cursor: pointer; }
   font-weight: 600;
 }
 .cn-head a { color: var(--text); text-decoration: none; }
-.cn-head a:hover { color: var(--accent); }
+.cn-head a:hover { color: var(--btn-hi); }
 
 .cn-sides { display: grid; grid-template-columns: 1fr 1fr; }
 .cn-side {
@@ -2098,10 +2099,13 @@ select.tool-in { cursor: pointer; }
   text-align: center; border-radius: 5px;
   font-size: 12px; text-decoration: none;
   border: 1px solid var(--border);
-  color: var(--accent); background: var(--bg-card);
+  color: var(--btn-hi); background: var(--bg-card);
 }
-.cn-num:hover { border-color: var(--accent); }
-.cn-here { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+.cn-num:hover { border-color: var(--btn-hi); }
+/* The contest box on a problem page belongs to the area you are in (Practice), so its numbers
+   and links take the area's color, and the number you are on is solid. */
+.contest-nav .cn-here { background: var(--btn-hi); border-color: var(--btn-hi); color: var(--btn-on); font-weight: 600; }
+.contest-nav a.cn-side { color: var(--btn-hi); text-decoration: none; }
 .cn-missing { color: var(--text-faint); background: transparent; border-style: dashed; cursor: default; }
 
 .cn-foot {
@@ -2110,7 +2114,7 @@ select.tool-in { cursor: pointer; }
   font-size: 11.5px;
 }
 .cn-foot a { color: var(--text-dim); text-decoration: none; }
-.cn-foot a:hover { color: var(--accent); }
+.cn-foot a:hover { color: var(--btn-hi); }
 
 @media (max-width: 560px) {
   .cn-num { min-width: 20px; font-size: 11px; padding: 1px 4px; }
@@ -3627,7 +3631,7 @@ html[data-text="larger"] .try-block .try-sub, html[data-text="larger"] .detail-b
 .pt-inner { position: sticky; top: var(--topbar-h, 61px); margin: 20px -8px 0 -8px; padding: 20px 8px 20px 8px; max-height: calc(100vh - var(--topbar-h, 61px)); box-sizing: border-box;
   overflow-y: auto; overscroll-behavior: contain; scroll-padding-block: 20px; display: flex; flex-direction: column; gap: 18px; }
 .pt-inner :is(a, button):focus-visible { outline: 2px solid var(--btn-hi); outline-offset: 2px; border-radius: 6px; }
-.pt-seg button:focus-visible { border-radius: var(--btn-pill); }
+.pt-seg button:focus-visible { border-radius: 7px; }
 html[data-density="compact"] .page-tools { margin: -16px 0 -90px; padding-top: 16px; }
 html[data-density="spacious"] .page-tools { margin: -24px 0 -140px; padding-top: 24px; }
 .pt-block { display: flex; flex-direction: column; gap: 4px; }
@@ -3641,12 +3645,14 @@ html[data-density="spacious"] .page-tools { margin: -24px 0 -140px; padding-top:
 .pt-info b { color: var(--text); font-weight: 600; text-align: right; }
 .pt-info code { font-size: 11.5px; }
 .pt-label { color: var(--text-dim); margin-top: 4px; }
-.pt-seg { display: flex; flex-wrap: wrap; gap: 4px; }
-/* Text size and Theme in the page tools: chips; the chosen one is tinted. */
-.pt-seg button { display: inline-flex; align-items: center; height: var(--btn-h-sm); box-sizing: border-box; font: inherit; font-size: var(--btn-font-sm); font-weight: var(--btn-weight); padding: 0 11px;
-  border-radius: var(--btn-pill); border: 1px solid var(--border); background: var(--bg-card); color: var(--text); cursor: pointer; }
-.pt-seg button:hover { border-color: var(--btn-hi); color: var(--btn-hi); }
-.pt-seg button[aria-checked="true"] { border-color: var(--btn-hi); background: var(--btn-hi-soft); color: var(--btn-hi); }
+.pt-seg { align-self: flex-start; display: inline-flex; gap: 2px; padding: 3px; border-radius: 10px; background: var(--bg-panel); border: 1px solid var(--border); }
+/* Text size and Theme in the page tools: a switch like the ones in Settings, in the tool color
+   (blue): the chosen option sits on a card in the light theme and on a soft blue fill in the dark. */
+.pt-seg button { font: inherit; font-size: var(--btn-font-sm); font-weight: var(--btn-weight); padding: 5px 10px; border-radius: 7px; border: none;
+  background: transparent; color: var(--text-dim); cursor: pointer; white-space: nowrap; }
+.pt-seg button:hover { color: var(--text); }
+.pt-seg button[aria-checked="true"] { background: var(--bg-card); color: var(--accent); box-shadow: 0 1px 3px var(--ui-shadow-color); }
+:root[data-theme="dark"] .pt-seg button[aria-checked="true"] { background: var(--accent-soft); box-shadow: none; }
 @media (max-width: 1100px) {
   .detail-with-tools { grid-template-columns: 1fr; }
   .page-tools { margin: 0; padding: 16px 0 0; border-left: 0; border-top: 1px solid var(--border); }
@@ -4042,18 +4048,24 @@ a.bk-bar-t:hover { color: var(--bk-ink); }
 .practice-session-top p { color: var(--text-dim); margin: 4px 0 10px; font-size: 14px; }
 .practice-session .cn-nums { justify-content: flex-start; gap: 6px; margin: 0 0 14px; padding: 12px 0 8px; flex-wrap: wrap; }
 .practice-session .cn-num { position: relative; display: grid; place-items: center; box-sizing: border-box; width: 36px; height: 36px; min-width: 36px; padding: 0; border-radius: 8px; font: inherit; line-height: 1; cursor: pointer; }
-.practice-session .practice-marked::after { content: ""; position: absolute; top: 3px; right: 3px; width: 5px; height: 5px; border-radius: 50%; background: currentColor; }
-.practice-session .practice-reviewed { background: var(--bg-card); color: var(--text); }
+/* The number row of a practice set, an Arena set and a mock contest: one look for each state.
+   The number is in the area's color while the problem can still be answered (not answered yet,
+   answered but not checked, or wrong once with a try left) and in the text color once it is done
+   (right, out of tries, voided, or any problem when the set is in review). Green and red tints show
+   right and wrong; the problem you are on has a 2px border. Hovering changes only the border,
+   never the number's color (owner, 2026-12-13). */
+.practice-session .cn-num { color: var(--btn-hi); }
+.practice-session .cn-num:not(span):hover { border-color: var(--btn-hi); }
+.practice-session .practice-marked::after { content: ""; position: absolute; top: 3px; right: 3px; width: 5px; height: 5px; border-radius: 50%; background: var(--btn-hi); }
+.practice-session .cn-num.practice-answered { background: var(--btn-hi-soft); border-color: var(--btn-hi); }
+.practice-session .cn-num.cn-here { border-width: 2px; border-color: var(--btn-hi); outline: none; box-shadow: none; }
+.practice-session .practice-reviewed { color: var(--text); }
 .practice-session .practice-reviewed[data-result="Correct"] { background: rgba(42, 163, 88, .16); border-color: rgba(42, 163, 88, .45); }
 .practice-session .practice-reviewed[data-result="Incorrect"] { background: rgba(220, 67, 67, .16); border-color: rgba(220, 67, 67, .45); }
-.practice-session .cn-num.cn-here { background: var(--bg-card); color: var(--accent); border: 2px solid var(--accent); outline: none; box-shadow: none; }
-.practice-session .cn-num.practice-answered { background: var(--accent); color: #fff; border-color: var(--accent); }
-.practice-session .cn-num.practice-answered:hover { border-color: var(--border); }
-.practice-session .cn-num.practice-answered.cn-here { border: 2px solid var(--border); }
-.practice-session .practice-reviewed.cn-here[data-result="Correct"] { background: rgba(42, 163, 88, .16); }
-.practice-session .practice-reviewed.cn-here[data-result="Incorrect"] { background: rgba(220, 67, 67, .16); }
-.practice-session .cn-num[data-result="Voided"] { color: var(--text); }
-.practice-session .cn-num:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.practice-session .practice-reviewed[data-retry] { color: var(--btn-hi); }
+.practice-session .practice-reviewed[data-result="Correct"]:is(:hover, .cn-here) { border-color: #2a8358; }
+.practice-session .practice-reviewed[data-result="Incorrect"]:is(:hover, .cn-here) { border-color: #b7444e; }
+.practice-session .cn-num:focus-visible { outline: 2px solid var(--btn-hi); outline-offset: 3px; }
 .practice-session-actions { font-size: 14px; color: var(--text-dim); }
 .practice-session .cn-nums:has(+ .practice-review-actions) { margin-bottom: 10px; padding-bottom: 6px; }
 .practice-review-actions { display: flex; justify-content: flex-end; gap: 10px; flex-wrap: wrap; }
@@ -4987,9 +4999,6 @@ body:is([data-space="practice"], [data-space="arena"]) .rand-btns button { backg
 body[data-space="practice"] .ct-years a[aria-current="page"] {
   color: var(--space); background: var(--space-soft); border: 1px solid var(--space);
 }
-body[data-space="practice"] .practice-session .cn-num.practice-answered {
-  color: var(--accent); background: var(--accent-soft); border-color: var(--accent);
-}
 
 /* Center reading and problem-solving surfaces within their available column. */
 body:is([data-space="learn"], [data-space="practice"], [data-space="arena"]) .layout.no-sidebar > .content:not(:has(.browse-topics)) {
@@ -5031,8 +5040,6 @@ body:is([data-space="learn"], [data-space="practice"], [data-space="arena"]) .la
 
 .arena .arena-status { min-height: 1.55em; }
 .arena .arena-set-nav span.cn-num { cursor: default; }
-.arena .arena-set-nav .cn-here[data-result="Correct"] { border-color: #2a8358; }
-.arena .arena-set-nav .cn-here[data-result="Incorrect"] { border-color: #b7444e; }
 .arena .arena-result-status[data-result="incorrect"] { color: var(--text); font-weight: 650; }
 
 dialog.arena-study-dialog { width: min(780px, calc(100vw - 32px)); height: min(680px, calc(100dvh - 48px)); max-height: none; inset-block: 0; padding: 0; overflow: hidden; }
@@ -5046,8 +5053,6 @@ dialog.arena-study-dialog[open] { display: grid; grid-template-rows: auto minmax
 .study-filters { display: flex; flex-wrap: wrap; gap: 8px; }
 .arena-study-dialog-head .study-filters { margin-top: 12px; }
 .study-filter { padding: 5px 8px; border: 1px solid var(--border); border-radius: 6px; background: var(--bg-card); color: var(--text); font: inherit; }
-.arena .arena-set-nav .cn-num[data-result="Incorrect"] { color: var(--text); }
-.arena .arena-set-nav .cn-num[data-retry]:not(:hover) { color: var(--accent); }
 .arena-resume { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px; }
 .arena-resume-time { color: var(--text-dim); font-size: calc(14px * var(--tx)); }
 .arena-resume-time .arena-clock { display: inline-block; }

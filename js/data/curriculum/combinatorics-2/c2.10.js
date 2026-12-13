@@ -60,6 +60,8 @@ The method has three steps. First, write the count as a sum over the __places__ 
 
 {{item:c-pairs}}
 
+{{item:c-indep}}
+
 {{item:ex-ahsme89}}
 
 {{item:ex-amc21}}
@@ -92,11 +94,11 @@ So to show that a coloring, an arrangement or a choice with few bad features exi
 
 ### Practice
 
+{{item:p-duke10}}
+
 {{item:p-hmmt09}}
 
 {{item:p-pumac21}}
-
-{{item:p-duke10}}
 
 {{item:p-amc26}}
 
@@ -210,13 +212,13 @@ so it is the solution. $\square$
 
 {{item:c-dur}}
 
-When the probabilities change from state to state there is no formula, but the equations are as easy to write.
-
-{{item:ex-amc14}}
+When the walk is not fair, or its probabilities change from state to state, there is no formula, but the equations are as easy to write.
 
 {{item:ex-hmmt03}}
 
 {{item:ex-smt12}}
+
+{{item:ex-amc14}}
 
 ### Practice
 
@@ -433,6 +435,13 @@ Short reference versions: [[expected-value]], [[indicator-variables]], [[expecte
       answer: "14",
       solution: String.raw`Each die has expected value $\frac{1+2+\dots+6}6=\frac72$, so by {{ref:thm-linear}} the sum has expected value $4\cdot\frac72=14$.`
     },
+    "c-indep": {
+      kind: "checkpoint",
+      q: String.raw`In the last checkpoint, the events "tosses $1$ and $2$ are both heads" and "tosses $2$ and $3$ are both heads" are not independent: the first makes the second more likely. Does that spoil the answer $\frac94$?`,
+      choices: [String.raw`Yes: expected values of indicators add only when the indicators are independent.`, String.raw`Yes: the overlapping places must be corrected by inclusion–exclusion.`, String.raw`No: linearity of expectation holds for any random variables, independent or not.`, String.raw`No, but only because the dependence between neighboring places cancels out.`],
+      answer: "C",
+      solution: String.raw`{{ref:thm-linear}} adds values outcome by outcome and never multiplies probabilities, so $\frac94$ is exact. The tempting first choice mixes linearity up with the product rule $P(A\cap B)=P(A)\,P(B)$, which does need independence; so does $E[XY]=E[X]\,E[Y]$. Inclusion–exclusion corrects for overlap when the question is whether __at least one__ event happens; an expected count counts every place that occurs, so a toss sequence with two overlapping pairs of heads should count $2$. Dependence does matter for other questions about the count, such as its variance (C2.10.4).`
+    },
     "c-pairs": {
       kind: "checkpoint",
       q: String.raw`A fair coin is tossed $10$ times. What is the expected number of places where two consecutive tosses are both heads? (In $HHHT\dots$ the first three tosses give two such places.)`,
@@ -597,10 +606,12 @@ __Solve.__ Substituting, $a_0=0.36+0.24a_0+0.24a_0$, so $0.52\,a_0=0.36$ and $a_
     "ex-smt12": {
       kind: "example", slug: "2012-smt-general-18",
       title: "Walking to the center",
-      solution: String.raw`__Merge by symmetry.__ The symmetries of the square permute the corners and permute the edge squares, so only three states matter: a corner $C$, an edge square $E$, and the center, which is terminal. From any square the center is at most $2$ moves away and each move has probability at least $\frac14$, so {{ref:lem-finite}} applies.
+      solution: String.raw`__Merge by symmetry.__ The symmetries of the square permute the corners and permute the edge squares, so only three states matter: a corner $C$, an edge square $E$, and the center $O$, which is terminal ({{ref:fig:grid-states}}). From any square the center is at most $2$ moves away and each move has probability at least $\frac14$, so {{ref:lem-finite}} applies.
 
 __Equations.__ Both neighbors of a corner are edge squares; an edge square has three neighbors, two corners and the center. So
 $$m_C=1+m_E,\qquad m_E=1+\frac23m_C.$$
+
+{{fig:grid-states}}
 
 __Solve.__ $m_C=2+\frac23m_C$, so $m_C=6$ minutes.`
     },
@@ -767,7 +778,7 @@ These give $e_\varnothing=2+e_H$, $e_H=2+e_{HT}$, and so $e_\varnothing=5+\frac1
     "p-pumac17": {
       kind: "practice", slug: "2017-pumac-division-a-combinatorics-8",
       answer: "19", prompt: "Enter the expected value of $N$.",
-      hints: [String.raw`For a fixed string, let $e_k$ be the expected number of further bits from the state "the first $k$ bits are matched", and $D_k=e_k-e_{k+1}$. Show that $D_k=2+\sum_{i=f(k)}^{k-1}D_i$, where $f(k)$ is the state reached from $k$ by the wrong bit.`],
+      hints: [String.raw`For a fixed string, where does a wrong bit send the search from each state? Do the differences $e_k-e_{k+1}$ of the expected remaining times behave better than the $e_k$ themselves?`],
       solution: String.raw`__One string.__ By {{ref:thm-pattern}}, state $k$ means that the longest final block matching the beginning of the string has length $k$; $e_4=0$. From state $k$ the right bit leads to $k+1$ and the wrong bit to some state $f(k)\le k$, so $2e_k=2+e_{k+1}+e_{f(k)}$. With $D_k=e_k-e_{k+1}$ this reads
 $$D_k=2+\bigl(e_{f(k)}-e_k\bigr)=2+\sum_{i=f(k)}^{k-1}D_i,$$
 and $E[N]=e_0=D_0+D_1+D_2+D_3$.
@@ -960,7 +971,7 @@ The first and third give $x=\frac43+y$ and $z=\frac43+\frac13y$; then the second
     "ch-aime18": {
       kind: "practice", slug: "2018-aime-ii-13",
       answer: "647", prompt: "Enter $m+n$.",
-      hints: [String.raw`Use the states $\varnothing$, $1$ and $12$ of {{ref:thm-pattern}}, and let $o_s$ be the probability that an odd number of further rolls is needed from state $s$. After one roll, an odd number of further rolls from the new state means an even number from the old one.`],
+      hints: [String.raw`What are the states of the search for $1$-$2$-$3$? How is the parity of the number of rolls still needed from a state related to the parity from the state after one roll?`],
       solution: String.raw`__States.__ By {{ref:thm-pattern}} the states are $\varnothing$, $1$ and $12$. From $\varnothing$, a $1$ leads to $1$ and anything else to $\varnothing$. From $1$, a $2$ leads to $12$, a $1$ stays at $1$, and the other four lead to $\varnothing$. From $12$, a $3$ ends, a $1$ leads to $1$, and the other four lead to $\varnothing$.
 
 __Parity equations.__ Let $o_s$ be the probability that the number of rolls still to come from $s$ is odd. One roll is used, so the parity flips: if the roll leads to state $t$, the total is odd exactly when the rest is even, with probability $1-o_t$; ending at once counts as odd. So
@@ -973,7 +984,7 @@ __Solve.__ The first gives $o_1=6-11o_\varnothing$. Subtracting the third from t
     "ch-aime25": {
       kind: "practice", slug: "2025-aime-i-13",
       answer: "204", prompt: "Enter the expected number of regions.",
-      hints: [String.raw`A new segment that crosses $k$ earlier segments at $k$ distinct interior points adds $k+1$ regions. Two chords sharing a quadrant cross with probability $\frac12$.`],
+      hints: [String.raw`How many regions does a new segment add, in terms of the segments it crosses? How likely are two chords that share a quadrant to cross?`],
       solution: String.raw`__Counting regions.__ With probability $1$ no three segments meet at a point and no endpoints coincide. A new segment crossing $k$ earlier segments at $k$ points is cut into $k+1$ pieces, and each piece splits one region into two. The two diameters give $4$ regions, so
 $$\begin{aligned}\text{regions}=4+25&+(\text{chord–diameter crossings})\\&+(\text{chord–chord crossings}).\end{aligned}$$
 
@@ -987,7 +998,7 @@ $$\begin{aligned}4+25+25\cdot\frac43+\binom{25}2\cdot\frac{17}{36}&=29+\frac{100
     "ch-aime16b": {
       kind: "practice", slug: "2016-aime-ii-13",
       answer: "371", prompt: "Enter $p+q$.",
-      hints: [String.raw`Use the tail-sum formula: count the arrangements in which every rook stands on a square of value at least $s$.`],
+      hints: [String.raw`For which arrangements is the score at least $s$, and how many are there?`],
       solution: String.raw`__Tails.__ An arrangement is a permutation $\sigma$, the rook in row $i$ standing in column $\sigma(i)$. The score is at least $s$ when $i+\sigma(i)\ge s$ for every $i$. Row $i$ then allows the columns from $\max(1,s-i)$ to $6$, and these sets are nested. Choosing columns for the most restricted rows first, row $i$ (taken in increasing order) has $\min(6,7-s+i)-(i-1)$ free columns. For $s=3,4,5,6,7$ this gives
 $$\begin{gathered}5\cdot5!=600,\\4^3\cdot3!=384,\\3^4\cdot2=162,\\2^5=32,\\1,\end{gathered}$$
 and $0$ for $s\ge8$.

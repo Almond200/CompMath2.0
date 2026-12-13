@@ -60,13 +60,25 @@ Now bend the row into a ring of $n$ sectors, so that the last sector also touche
 
 The fix is to remember more. Among the row colorings with neighbors different, let $a_n$ count those whose two __end__ squares differ (exactly the ring colorings) and $b_n$ those whose end squares are equal.
 
+Every row coloring is counted once: $a_n+b_n=k(k-1)^{n-1}$. A row coloring of length $n$ with equal ends is the same as a coloring of the first $n-1$ squares whose ends differ (square $n$ is then forced to copy square $1$, which is allowed because square $n-1$ differs from square $1$): $b_n=a_{n-1}$. So
+$$a_n=k(k-1)^{n-1}-a_{n-1},$$
+starting from $a_2=k(k-1)$: in a row of two squares the ends are the two neighbors, so they always differ. With $k=3$ colors the recurrence is $a_n=3\cdot2^{n-1}-a_{n-1}$ with $a_2=6$:
+
+| $n$ | $2$ | $3$ | $4$ | $5$ | $6$ |
+|---|---|---|---|---|---|
+| $3\cdot2^{n-1}$ | $6$ | $12$ | $24$ | $48$ | $96$ |
+| $a_n$ | $6$ | $6$ | $18$ | $30$ | $66$ |
+
+Each $a_n$ is $2$ away from a power of $2$: $6=4+2$, $6=8-2$, $18=16+2$, $30=32-2$, $66=64+2$. The power is $2^n=(k-1)^n$, and the correction $\pm2=\pm(k-1)$ alternates in sign.
+
 :::theorem thm-ring | Colorings of a ring | ring-coloring formula
 The number of ways to color a ring of $n\ge2$ sectors with $k$ colors so that neighboring sectors differ is
 $$a_n=(k-1)^n+(-1)^n(k-1).$$
 :::
 
-Every row coloring is counted once: $a_n+b_n=k(k-1)^{n-1}$. A row coloring of length $n$ with equal ends is the same as a coloring of the first $n-1$ squares whose ends differ (square $n$ is then forced to copy square $1$, which is allowed because square $n-1$ differs from square $1$): $b_n=a_{n-1}$. So $a_n=k(k-1)^{n-1}-a_{n-1}$, starting from $a_2=k(k-1)$, and substituting the formula for $a_{n-1}$ gives the formula for $a_n$:
+__Proof.__ For $n=2$ the formula gives $(k-1)^2+(k-1)=k(k-1)=a_2$. If it holds for $a_{n-1}$, substituting it into the recurrence gives the formula for $a_n$:
 $$\begin{aligned}&k(k-1)^{n-1}-(k-1)^{n-1}-(-1)^{n-1}(k-1)\\&\quad=(k-1)^n+(-1)^n(k-1).\end{aligned}$$
+$\square$
 
 {{item:ex-ring}}
 
@@ -192,9 +204,9 @@ The same tables work for probabilities, with one change: each step's count is we
 
 {{item:p-bmt25}}
 
-{{item:p-amc19}}
+{{item:p-mbmt23}}
 
-{{item:p-mbmt23}}`
+{{item:p-amc19}}`
     },
     "C2.5.6": {
       body: String.raw`A __derangement__ of $n$ objects is a permutation that moves every object: no letter in its own envelope. Chapter C2.2 counted derangements by inclusion–exclusion. A recurrence gives the same numbers by a different route.
@@ -379,14 +391,18 @@ So $21$ walks return to $A$. The total $21+60=81=3^4$ is a check: every walk has
       title: "Two states are enough",
       solution: String.raw`__The state.__ Only one thing matters: whether Macky has the ball. Let $m_n$ count pass sequences of length $n$ ending with Macky and $o_n$ those ending with one of the other two.
 
-__The transitions.__ From Macky the ball goes to either other player; from another player it goes to Macky or to the third player. So $m_{n+1}=o_n$ and $o_{n+1}=2m_n+o_n$.
+__The transitions.__ From Macky the ball goes to either other player; from another player it goes to Macky or to the third player. So $m_{n+1}=o_n$ and $o_{n+1}=2m_n+o_n$ ({{ref:fig:pass-states}}).
+
+{{fig:pass-states}}
 
 __The table.__ From $(m_0,o_0)=(1,0)$: $(0,2)$, $(2,2)$, $(2,6)$, $(6,10)$, $(10,22)$, $(22,42)$, $(42,86)$. After seven passes, $m_7=42$. (Check: $42+86=128=2^7$.)`
     },
     "p-calgary22": {
       kind: "practice", slug: "2022-calgary-junior-math-contest-9",
       answer: "48", prompt: "Enter the number of integers.",
-      solution: String.raw`__The graph.__ The allowed pairs are the two-digit squares and three times squares: $16,25,36,49,64,81$ and $12,27,48,75$. Draw an arrow from the first digit to the second: $1\to6$, $2\to5$, $3\to6$, $4\to9$, $6\to4$, $8\to1$, $1\to2$, $2\to7$, $4\to8$, $7\to5$. The number is a walk in this graph from $4$ to $5$.
+      solution: String.raw`__The graph.__ The allowed pairs are the two-digit squares and three times squares: $16,25,36,49,64,81$ and $12,27,48,75$. Draw an arrow from the first digit to the second: $1\to6$, $2\to5$, $3\to6$, $4\to9$, $6\to4$, $8\to1$, $1\to2$, $2\to7$, $4\to8$, $7\to5$. The number is a walk in this graph from $4$ to $5$ ({{ref:fig:digit-graph}}).
+
+{{fig:digit-graph}}
 
 __Walks from $4$ to $5$.__ From $4$: to $9$ (a dead end) or to $8$, then $8\to1$, then $1\to6$ (which leads $6\to4$, back to the start) or $1\to2$, then $2\to5$ or $2\to7\to5$. So a number is some number $j\ge0$ of loops $4816$, then $4812$, then $5$ or $75$. Each loop adds $4$ digits; the final part $48125$ or $481275$ has $5$ or $6$ digits.
 
@@ -431,7 +447,9 @@ __The table.__ Fill the rows from $y=0$ upward, each row from left to right:
 | $y=1$ | $1$ | $2$ | $5$ | $10$ | $20$ |
 | $y=0$ | $1$ | $1$ | $2$ | $3$ | $5$ |
 
-For example, $F(2,2)=F(1,2)+F(0,2)+F(2,1)+F(2,0)=5+2+5+2=14$. The answer is $556$.
+For example, $F(2,2)=F(1,2)+F(0,2)+F(2,1)+F(2,0)=5+2+5+2=14$ ({{ref:fig:frog-jumps}}). The answer is $556$.
+
+{{fig:frog-jumps}}
 
 __Why not a formula.__ A route is a choice of jump lengths in each direction and an interleaving of them, so a formula exists, but it is a sum over all ways of writing $4$ as $1$s and $2$s twice over. The table is shorter and harder to get wrong.`
     },
@@ -443,16 +461,9 @@ __Why not a formula.__ A route is a choice of jump lengths in each direction and
     "p-smt18": {
       kind: "practice", slug: "2018-smt-general-14",
       answer: "208", prompt: "Enter the integer answer.",
-      solution: String.raw`The forbidden points are the corners of the two black holes: $(1,4),(2,4),(1,5),(2,5)$ and $(3,1),(4,1),(3,2),(4,2)$. Fill the table of {{ref:thm-grid}} with $0$ at those eight points. Row by row from $y=0$, for $x=0,\dots,6$:
+      solution: String.raw`The forbidden points are the corners of the two black holes: $(1,4),(2,4),(1,5),(2,5)$ and $(3,1),(4,1),(3,2),(4,2)$. Fill the table of {{ref:thm-grid}} with $0$ at those eight points, row by row from $y=0$, each entry the sum of the one to its left and the one below ({{ref:fig:black-holes}}).
 
-| | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ |
-| $y=6$ | $1$ | $1$ | $1$ | $11$ | $41$ | $102$ | $208$ |
-| $y=5$ | $1$ | $0$ | $0$ | $10$ | $30$ | $61$ | $106$ |
-| $y=4$ | $1$ | $0$ | $0$ | $10$ | $20$ | $31$ | $45$ |
-| $y=3$ | $1$ | $4$ | $10$ | $10$ | $10$ | $11$ | $14$ |
-| $y=2$ | $1$ | $3$ | $6$ | $0$ | $0$ | $1$ | $3$ |
-| $y=1$ | $1$ | $2$ | $3$ | $0$ | $0$ | $1$ | $2$ |
-| $y=0$ | $1$ | $1$ | $1$ | $1$ | $1$ | $1$ | $1$ |
+{{fig:black-holes}}
 
 The answer is $208$. (Subtraction would need inclusion–exclusion over eight points; the table needs eight zeros.)`
     },
@@ -673,7 +684,7 @@ __Count.__ Split $6$ into $4$ positive parts and $9$ into $4$ positive parts: $\
     },
     "p-amc15": {
       kind: "practice", slug: "2015-amc-12a-22",
-      hints: [String.raw`Describe a good string by its first letter and its run lengths, then look at the counts modulo $12$ for small lengths.`],
+      hints: [String.raw`Besides its first letter, what determines a good string? Do the counts modulo $12$ repeat?`],
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`__Runs.__ By {{ref:lem-runs}}, a good string is a first letter and a list of run lengths, each $1$, $2$ or $3$, adding up to $n$. So $S(n)=2c_n$, where $c_n$ counts ordered sums of $1$s, $2$s and $3$s equal to $n$. Splitting on the last part, $c_n=c_{n-1}+c_{n-2}+c_{n-3}$, with $c_0=1$, $c_1=1$, $c_2=2$.
 
@@ -816,7 +827,7 @@ __The table as a check.__ Filling the table of {{ref:thm-grid}} from $(-4,-4)$ w
     },
     "ch-aime07": {
       kind: "practice", slug: "2007-aime-i-6",
-      hints: [String.raw`List the points the frog can land on, and count the move sequences ending at each, from left to right.`],
+      hints: [String.raw`Which points can the frog land on, and from which earlier points can it reach each one?`],
       answer: "169", prompt: "Enter the integer answer.",
       solution: String.raw`The frog only lands on multiples of $3$ or of $13$ from $0$ to $39$, and every move goes right, so {{ref:thm-grid}} applies on a line: the count at a point is the sum of the counts at the points one move before it. A point $q$ leads to the next multiple of $3$ after $q$ and to the next multiple of $13$ after $q$.
 

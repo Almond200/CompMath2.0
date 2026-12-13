@@ -450,7 +450,7 @@ The same computation with $AM=\alpha\cdot AB$ and $AN=\beta\cdot AD$ gives $\fra
     "p-hmmt12": {
       kind: "practice", slug: "2012-hmmt-november-general-10",
       hints: [
-        String.raw`Read the expression as the squared length of one vector. Which parts of that vector can change, and how long are they?`
+        String.raw`Is the expression the squared length of one vector? Which parts of that vector can change, and how long are they?`
       ],
       answer: "100", prompt: "Enter the least value.",
       solution: String.raw`The expression is $|\mathbf u+\mathbf v-\mathbf w|^2$ with $\mathbf u=(2\cos\alpha,2\sin\alpha)$, $\mathbf v=(5\sin\beta,5\cos\beta)$ and $\mathbf w=(8,15)$. As $\alpha$ and $\beta$ vary, $\mathbf u$ is any vector of length $2$ and $\mathbf v$ any vector of length $5$, independently. By the triangle inequality,
@@ -871,7 +871,7 @@ so $[OPQ]=\frac{2009}2|p-q|$. This is a positive integer exactly when $p-q$ is e
     "ch-aime15": {
       kind: "practice", slug: "2015-aime-i-4",
       hints: [
-        String.raw`Look for a rotation about $B$ that carries one segment's endpoints to the other's.`
+        String.raw`Which two triangles with a vertex at $B$ are congruent, and what map carries one onto the other?`
       ],
       answer: "507", prompt: "Enter $x^2$.",
       solution: String.raw`Put $B$ at the origin, $A=(-16,0)$ and $C=(4,0)$, so $D=(-8,8\sqrt3)$ and $E=(2,2\sqrt3)$. Then $M=\frac12(A+E)=(-7,\sqrt3)$ and $N=\frac12(C+D)=(-2,4\sqrt3)$, and
@@ -917,7 +917,7 @@ With $ABC$ counterclockwise, the first term is $2\cdot4\sqrt3=8\sqrt3$. The seco
     "ch-aime26": {
       kind: "practice", slug: "2026-aime-i-14",
       hints: [
-        String.raw`Walk around the pentagon: its sides are vectors in five directions, each turned $72^\circ$ from the last, adding to $\mathbf 0$.`,
+        String.raw`As vectors, what do the five sides of the pentagon add up to, and what angle separates consecutive directions?`,
         String.raw`How do the sum of the squared diagonals and the squared length of the closing sum depend on $\sum s_ks_{k+1}$ and $\sum s_ks_{k+2}$?`
       ],
       answer: "681", prompt: "Enter $m+n$.",

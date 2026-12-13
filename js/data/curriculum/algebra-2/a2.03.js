@@ -677,7 +677,7 @@ and their sum is $-s=\frac{13}{12}$. Each equation is $2a-s=\frac12$ and so on, 
     },
     "r-aime10": {
       kind: "practice", slug: "2010-aime-ii-5",
-      hints: [String.raw`Let $a$, $b$, $c$ be the three logarithms. Which symmetric expressions in $a$, $b$, $c$ do the two conditions give?`],
+      hints: [String.raw`In terms of the three logarithms, which symmetric expressions do the two conditions give?`],
       answer: "75", prompt: "Enter the value.",
       solution: String.raw`Let $a=\log x$, $b=\log y$, $c=\log z$. The first condition gives $a+b+c=81$. The second is $a(b+c)+bc=ab+bc+ca=468$. So
 $$\begin{aligned}a^2+b^2+c^2&=(a+b+c)^2-2(ab+bc+ca)\\&=6561-936=5625,\end{aligned}$$
@@ -742,7 +742,7 @@ $$xyz=2^{-6-2k}=\frac1{2^6\cdot3^2}=\frac1{576}.$$`
     "ch-aime00": {
       kind: "practice", slug: "2000-aime-i-9",
       hints: [
-        String.raw`Written in $a=\log x$, $b=\log y$, $c=\log z$, each equation has the shape $u+v-uv=\text{constant}$. Where have you met the three terms $u$, $v$ and $uv$ together?`,
+        String.raw`In terms of $\log x$, $\log y$ and $\log z$, what do the left sides look like? Where have you met two numbers, their sum and their product side by side?`,
         String.raw`Two of the equations have the same right side. What does that say about $a$ and $c$?`
       ],
       answer: "25", prompt: "Enter the sum.",

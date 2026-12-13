@@ -139,6 +139,8 @@ The theorem applies only when the sum or the product is a constant, and the boun
 2. __Check the signs.__ AM–GM needs nonnegative terms.
 3. __Check equality.__ Find where the terms are equal, and check that this point lies in the domain. If it does not, the bound is not attained, and another argument is needed.
 
+{{item:c-split}}
+
 {{item:ex-ahsme65}}
 
 {{item:ex-utah20}}
@@ -204,15 +206,15 @@ __When AM–GM is not enough.__ Each AM–GM is an equality only when its terms 
 
 ### Practice
 
-{{item:p-col20}}
-
-{{item:p-lehigh16b}}
-
 {{item:pp-cyc}}
+
+{{item:pp-nine}}
+
+{{item:p-col20}}
 
 {{item:pp-weights}}
 
-{{item:pp-nine}}`
+{{item:p-lehigh16b}}`
     }
   },
   close: {
@@ -344,6 +346,15 @@ The nearest integer is $14$: choice (D). By {{ref:thm-amgm2}} the ratio of the m
       answer: "6",
       solution: String.raw`The product $x\cdot\frac9x=9$ is constant, so $x+\frac9x\ge2\sqrt9=6$, with equality when $x=\frac9x$, that is, $x=3$.`
     },
+    "c-split": {
+      kind: "checkpoint",
+      q: String.raw`What is the smallest value of $x^2+\dfrac{16}x$ for $x>0$?`,
+      choices: [String.raw`$8$`, String.raw`$8\sqrt[3]4$, at the $x$ where $x^2=\dfrac{16}x$`, String.raw`$12$`, String.raw`There is none: the product $x^2\cdot\dfrac{16}x=16x$ is not constant, so AM–GM gives no bound.`],
+      answer: "C",
+      solution: String.raw`Split $\frac{16}x$ into $\frac8x+\frac8x$. The three terms $x^2$, $\frac8x$, $\frac8x$ have the constant product $64$, so their sum is at least $3\sqrt[3]{64}=12$, with equality when $x^2=\frac8x$, that is, $x=2$: $4+8=12$.
+
+The tempting $8\sqrt[3]4\approx12.70$ makes the two given terms equal. But for these two terms AM–GM gives $x^2+\frac{16}x\ge2\sqrt{16x}$, a bound that changes with $x$, so its equality case is not the minimum: the value at $x=2$ is smaller. The answer $8$ treats the product as $16$, and a product that is not constant calls for a different split, not for giving up.`
+    },
     "ex-ahsme65": {
       kind: "example", slug: "1965-ahsme-34",
       title: "Shift, then divide",
@@ -358,7 +369,7 @@ __Domain.__ $t=\frac32$ means $x=\frac12\ge0$, which is allowed. The smallest va
       title: "Choosing factors with a constant sum",
       solution: String.raw`__The volume.__ With height $h$, the edges give $8x+4h=16$, so $h=4-2x$ and $V=x^2(4-2x)$.
 
-__A constant sum.__ The factors $x,x,h$ do not have a constant sum, but $x$, $x$ and $4-2x$ do: their sum is $4$. By {{ref:thm-opt}}, $V=x\cdot x\cdot(4-2x)\le\left(\frac43\right)^3$, with equality when $x=4-2x$, that is, $x=\frac43$ (and then $h=\frac43$: the box is a cube).
+__A constant sum.__ The edge condition says $2x+h=4$, so the three factors of $V=x\cdot x\cdot h$ already have a constant sum: $x+x+h=4$. By {{ref:thm-opt}}, $V=x\cdot x\cdot(4-2x)\le\left(\frac43\right)^3$, with equality when $x=4-2x$, that is, $x=\frac43$ (and then $h=\frac43$: the box is a cube).
 
 So $x=\frac43$ inches: choice (d).`
     },
@@ -532,7 +543,7 @@ with equality at $x=1$. Choice (E).`
     },
     "r-hmmt04": {
       kind: "practice", slug: "2004-hmmt-february-algebra-7",
-      hints: [String.raw`Let $t=\frac xy+\frac yx$. Write the other factor in terms of $t$; how small can $t$ be?`],
+      hints: [String.raw`Which single quantity do both brackets depend on, and how small can it be?`],
       answer: "(sqrt(7)-1)/2", prompt: "Enter the exact value.",
       solution: String.raw`Let $t=\frac xy+\frac yx\ge2$. Then $\frac{x^2}{y^2}+\frac{y^2}{x^2}=t^2-2\ge2$, so
 $$3=k^2(t^2-2)+kt\ge2k^2+2k.$$
@@ -547,7 +558,7 @@ This is a perfect square, so $11$ divides $(a-b)(a+b)$; with digits $1\le b<a\le
     },
     "r-smt19": {
       kind: "practice", slug: "2019-smt-algebra-7",
-      hints: [String.raw`The denominator factors as $(x-y)(x+y)$. Rewrite the numerator in terms of $p=x-y$ and $q=x+y$.`],
+      hints: [String.raw`How does the denominator factor? What does the numerator look like in terms of those two factors?`],
       answer: "2+2sqrt(2)", prompt: "Enter the exact value.",
       solution: String.raw`With $p=x-y>0$ and $q=x+y>0$, we have $x=\frac{p+q}2$ and $y=\frac{q-p}2$, and the numerator becomes $5x^2-2xy+y^2=2p^2+2pq+q^2$ (expand). So the expression is
 $$\frac{2p^2+2pq+q^2}{pq}=\frac{2p}q+2+\frac qp\ge2+2\sqrt2,$$
@@ -584,7 +595,7 @@ Chaining the two gives the result. Both steps are equalities when $x=y=z$.`
     },
     "ch-ahsme82": {
       kind: "practice", slug: "1982-ahsme-29",
-      hints: [String.raw`Order the numbers $x\le y\le z$. With $x$ fixed, how does $yz$ change if $y$ and $z$ move apart while keeping their sum?`],
+      hints: [String.raw`If $x\le y\le z$ and $x$ is fixed, how does $yz$ change when $y$ and $z$ move apart while keeping their sum?`],
       answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`Let $x\le y\le z$, so the condition is $z\le2x$. For a minimum the product should be as uneven as allowed: the opposite of smoothing.
 
@@ -602,7 +613,7 @@ __The minimum.__ Both cases give at least $\frac1{32}$, attained at $\left(\frac
     },
     "ch-amc23": {
       kind: "practice", slug: "2023-amc-12a-23",
-      hints: [String.raw`Each factor on the left is a sum of two positive terms. How does each compare with twice the square root of the product of its terms?`],
+      hints: [String.raw`Each factor on the left is a sum of two positive terms. How small can such a sum be, compared with its two terms?`],
       answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`By {{ref:thm-amgm2}} on each factor,
 $$\begin{gathered}1+2a\ge2\sqrt{2a},\qquad2+2b\ge4\sqrt b,\\2a+b\ge2\sqrt{2ab}.\end{gathered}$$
@@ -610,15 +621,15 @@ Multiplying, $(1+2a)(2+2b)(2a+b)\ge16\sqrt{2a\cdot b\cdot2ab}=32ab$. So the equa
     },
     "ch-amc16": {
       kind: "practice", slug: "2016-amc-12a-24",
-      hints: [String.raw`Let the roots be $r,s,t$. What are $r+s+t$ and $rst$, and why must the roots be positive?`],
+      hints: [String.raw`What do the coefficients say about the sum and the product of the roots, and what sign must the roots have?`],
       answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`__The roots are positive.__ For $x\le0$, each of $x^3$, $-ax^2$, $bx$ is at most $0$ and $-a<0$, so the polynomial is negative and has no root there.
 
-__AM–GM.__ With roots $r,s,t>0$, Vieta's formulas give $r+s+t=a$ and $rst=a$. So $a\ge3\sqrt[3]a$, that is, $a^3\ge27a$ and $a\ge3\sqrt3$. Equality needs $r=s=t=\sqrt3$, so at the smallest $a=3\sqrt3$ the roots are forced, and $b=rs+st+tr=9$. The polynomial is $\left(x-\sqrt3\right)^3$. Choice (B).`
+__AM–GM.__ With roots $r,s,t>0$, the polynomial is $(x-r)(x-s)(x-t)=x^3-(r+s+t)x^2+(rs+st+tr)x-rst$. Comparing coefficients with $x^3-ax^2+bx-a$ (Vieta's formulas, Section A2.13.1) gives $r+s+t=a$ and $rst=a$. So $a\ge3\sqrt[3]a$, that is, $a^3\ge27a$ and $a\ge3\sqrt3$. Equality needs $r=s=t=\sqrt3$, so at the smallest $a=3\sqrt3$ the roots are forced, and $b=rs+st+tr=9$. The polynomial is $\left(x-\sqrt3\right)^3$. Choice (B).`
     },
     "ch-hmmt05": {
       kind: "practice", slug: "2005-hmmt-february-algebra-7",
-      hints: [String.raw`Multiply the numerator by its conjugate $x^2+2+\sqrt{x^4+4}$, then divide the new numerator and denominator by $x$.`],
+      hints: [String.raw`What does the numerator become when multiplied by its conjugate? Which parts of the new denominator can then be bounded below?`],
       answer: "2sqrt(2)-2", prompt: "Enter the exact value.",
       solution: String.raw`__Rationalize.__ $(x^2+2)^2-(x^4+4)=4x^2$, so the expression is
 $$\frac{4x^2}{x\left(x^2+2+\sqrt{x^4+4}\right)}=\frac4{x+\frac2x+\sqrt{x^2+\frac4{x^2}}}.$$
@@ -627,7 +638,7 @@ $$\frac4{2\sqrt2+2}=\frac2{\sqrt2+1}=2\sqrt2-2.$$`
     },
     "ch-hmmt06": {
       kind: "practice", slug: "2006-hmmt-february-algebra-10",
-      hints: [String.raw`Divide the numerator and the denominator by $x^3$, and write everything in terms of $t=x-\frac1x$.`, String.raw`After the substitution, a term $\frac2t$ appears. Write it as $\frac1t+\frac1t$.`],
+      hints: [String.raw`Which power of $x$ balances the numerator and the denominator, and which single quantity in $x$ do they then depend on?`, String.raw`Beside $t^2$ there is a term $\frac2t$. How can these be split so that the product of the pieces does not depend on $t$?`],
       answer: "1/6", prompt: "Enter the maximum.",
       solution: String.raw`__Substitute.__ Dividing by $x^3$, the expression is $\dfrac{x-\frac1x}{x^3-\frac1{x^3}+2}$. With $t=x-\frac1x>0$, $x^3-\frac1{x^3}=t^3+3t$, so it becomes
 $$\frac t{t^3+3t+2}=\frac1{t^2+3+\frac2t}.$$
@@ -635,7 +646,7 @@ __Split.__ $t^2+\frac1t+\frac1t\ge3\sqrt[3]1=3$, with equality at $t=1$. So the 
     },
     "ch-aime11": {
       kind: "practice", slug: "2011-aime-ii-9",
-      hints: [String.raw`Expand $(x_1+x_4)(x_2+x_5)(x_3+x_6)$. Which of its eight terms appear in the target, and which in the condition?`, String.raw`The three factors add up to $1$. What does that cap?`],
+      hints: [String.raw`Which product of three sums contains the six terms of the target and the two of the condition?`, String.raw`The three factors add up to $1$. What does that cap?`],
       answer: "559", prompt: "Enter $p+q$.",
       solution: String.raw`__The key product.__ Expanding, $(x_1+x_4)(x_2+x_5)(x_3+x_6)$ has eight terms: the six of the target $T$ and the two of $A=x_1x_3x_5+x_2x_4x_6$. So $T+A$ is that product.
 

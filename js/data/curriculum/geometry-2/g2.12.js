@@ -131,6 +131,8 @@ Read backwards, the theorem says that every rotation is a pair of reflections, a
 
 {{item:c-two}}
 
+{{item:c-order}}
+
 {{item:ex-aime92}}
 
 ### Recovering a transformation
@@ -326,7 +328,7 @@ so $r^2=2$ and the small circle has area $2\pi$, choice (B).`
       kind: "practice", slug: "2020-cmimc-geometry-5",
       hints: [
         String.raw`All four centers are on the $x$-axis. What happens to the $y$-coordinate under each dilation?`,
-        String.raw`Follow the $x$-coordinate through the four maps one at a time. What does each map do to it?`
+        String.raw`What does each of the four maps, one at a time, do to the $x$-coordinate?`
       ],
       answer: "256", prompt: "Enter $x+y$.",
       solution: String.raw`All four centers are on the $x$-axis, so the $y$-coordinate is just multiplied by the factors: $y\cdot\frac12\cdot\frac23\cdot\frac12\cdot\frac23=\frac y9=20$, so $y=180$. The composition is a dilation with factor $\frac19$; track the $x$-coordinate through the four maps (centers $2$, $6$, $12$, $20$):
@@ -441,6 +443,13 @@ The straight segment does cross the three lines in the required order (first $y=
       q: String.raw`A rotation sends $X=(0,0)$ to $X'=(4,0)$ and $Y=(1,2)$ to $Y'=(3,2)$. Both perpendicular bisectors are the line $x=2$. Enter the $y$-coordinate of the center.`,
       answer: "4",
       solution: String.raw`The direction $(1,2)$ of $XY$ turns counterclockwise to the direction $(-1,2)$ of $X'Y'$. Since $\cos\theta=\frac{-1+4}{5}=\frac35$, $\theta\approx53.13^\circ$ and $\tan\frac\theta2=\frac{\sin\theta}{1+\cos\theta}=\frac{4/5}{8/5}=\frac12$. The center is on $x=2$ at distance $\frac12\cdot4\cdot\cot\frac\theta2=4$ from $(2,0)$. For a counterclockwise turn carrying $X$ to $X'$ it is above the $x$-axis: $O=(2,4)$. Check: $X-O=(-2,-4)$ and $X'-O=(2,-4)$, $Y-O=(-1,-2)$ and $Y'-O=(1,-2)$, and each pair turns counterclockwise by the same $\theta$. (The lines $XY$ and $X'Y'$ also meet at $(2,4)$.)`
+    },
+    "c-order": {
+      kind: "checkpoint",
+      q: String.raw`Lines $\ell_1$ and $\ell_2$ meet at $O$ at an angle of $25^\circ$, and reflecting in $\ell_1$ and then in $\ell_2$ is the rotation about $O$ through $50^\circ$ counterclockwise. What is reflecting in $\ell_2$ first and then in $\ell_1$?`,
+      choices: [String.raw`The same rotation, since the two reflections can be done in either order`, String.raw`The rotation about $O$ through $25^\circ$ clockwise`, String.raw`The reflection in the line that bisects the angle between $\ell_1$ and $\ell_2$`, String.raw`The rotation about $O$ through $50^\circ$ clockwise`],
+      answer: "D",
+      solution: String.raw`Each reflection undoes itself. So reflecting in $\ell_1$, then $\ell_2$, then $\ell_2$, then $\ell_1$ brings every point back: the reverse order undoes the first composite, and it is the inverse rotation, $50^\circ$ clockwise. {{ref:thm-two-reflections}} says the same, since the angle from $\ell_2$ to $\ell_1$ is the angle from $\ell_1$ to $\ell_2$ taken the other way. The tempting first choice treats composing like multiplying numbers, where order does not matter; here it matters, and the two orders agree only when the rotation is a half turn (perpendicular lines). Two reflections give a rotation, never a reflection, and the angle is doubled, not kept.`
     },
     "c-two": {
       kind: "checkpoint",
@@ -703,7 +712,7 @@ so $B'C'=1+\sqrt{3(r^2-1)}$, choice (D). The $120^\circ$ rotation about the tria
     "ch-aime12": {
       kind: "practice", slug: "2012-aime-i-13",
       hints: [
-        String.raw`As in the concentric-circles Example: which rotation about one vertex sends a second vertex to the third, and where does it send $O$?`,
+        String.raw`Which rotation about one vertex sends a second vertex to the third, and where does it send $O$?`,
         String.raw`What are the sides of the triangle formed by $O$, its image and a vertex?`
       ],
       answer: "41", prompt: "Enter $a+b+c+d$.",
@@ -728,7 +737,7 @@ and $100a+b=36104$.`
     "ch-aime07": {
       kind: "practice", slug: "2007-aime-ii-11",
       hints: [
-        String.raw`Count the large tube's turning, which totals one revolution. How much of it happens while the tube rolls over the small one?`,
+        String.raw`The large tube turns one revolution in all. How much of that turning happens while it rolls over the small one?`,
         String.raw`While the large tube rolls around the small one, where does its center move, and through what angle?`
       ],
       answer: "179", prompt: "Enter $a+b+c$.",
@@ -751,8 +760,8 @@ So $x=80\pi+96\sqrt3$ and $a+b+c=80+96+3=179$. Note that counting only the arc o
     "ch-aime05": {
       kind: "practice", slug: "2005-aime-i-14",
       hints: [
-        String.raw`Suppose $A$, $C$ are on one pair of opposite sides and $B$, $D$ on the other. In a square, two perpendicular segments, each joining a pair of opposite sides, have equal lengths.`,
-        String.raw`The point $E=D+(12,8)$ is on the same side line as $B$.`
+        String.raw`Suppose $A$, $C$ are on one pair of opposite sides and $B$, $D$ on the other. In a square, how do two perpendicular segments, each joining a pair of opposite sides, compare?`,
+        String.raw`Which point, reached from $D$ by a segment perpendicular to $AC$ and as long as it, lies on the same side line as $B$?`
       ],
       answer: "936", prompt: "Enter the remainder.",
       solution: String.raw`Suppose $A$ and $C$ are on one pair of opposite sides and $B$, $D$ on the other. Rotating the square through $90^\circ$ about its center exchanges the two directions of its sides. A segment joining the two sides of one pair and a segment joining the other two sides, perpendicular to it, have equal lengths: each is the side length divided by the cosine of the same angle. So if $E$ is the point with $DE\perp AC$ and $DE=AC$, then $E$ is on the same side line as $B$.

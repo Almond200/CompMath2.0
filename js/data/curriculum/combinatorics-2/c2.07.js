@@ -82,6 +82,8 @@ __Proof.__ Take a path from $A$ to $B$ that touches $L$, and let $P$ be the firs
 
 To count the paths from $A$ to $B$ that never go above a line $y=x+s$, take $L$ to be the line just past it, $y=x+s+1$: a lattice path goes above $y=x+s$ exactly when it touches $y=x+s+1$, since $y-x$ changes by $1$ at a time. Then subtract the paths from $A'$ to $B$. Which line is forbidden, and whether touching the boundary is allowed, decides $t$; the rest is the same every time.
 
+{{item:c-strict}}
+
 {{item:c-touch}}
 
 {{item:ex-smt21}}
@@ -92,11 +94,11 @@ A path can also be the boundary of a region. The next problem looks like a game,
 
 ### Practice
 
-{{item:p-aime24}}
-
 {{item:p-below}}
 
-{{item:p-river}}`
+{{item:p-river}}
+
+{{item:p-aime24}}`
     },
     "C2.7.3": {
       body: String.raw`The paths from $(0,0)$ to $(n,n)$ that never go above the diagonal $y=x$ were counted in C2.6.5 by a table: $1,1,2,5,14$. This section names them, decomposes them, and finds them inside other problems.
@@ -403,11 +405,18 @@ Three broken caps would need $30>27$. The answer is $220$, (D).`
     },
     "p-pumac19": {
       kind: "practice", slug: "2019-pumac-division-a-combinatorics-5",
-      hints: [String.raw`If at least $35$ pieces remain at the end, can any person's set ever be empty? Write each person's take as $i+5y_i$.`],
+      hints: [String.raw`If at least $35$ pieces remain at the end, can any person's set ever be empty? What form does person $i$'s take have?`],
       answer: "3003", prompt: "Enter the number of ways.",
       solution: String.raw`Since at least $35$ pieces remain at the end, at least $35\ge i$ remain when person $i$ chooses, so each person's set is nonempty and person $i$ takes $t_i=i+5y_i$ with $y_i\ge0$. Conversely, any such takes with total at most $65$ are possible and leave at least $35$. The condition is
 $$t_1+\dots+t_5=15+5(y_1+\dots+y_5)\le65,$$
 that is $y_1+\dots+y_5\le10$. With a slack variable this is six nonnegative variables adding to $10$: $\binom{15}5=3003$.`
+    },
+    "c-strict": {
+      kind: "checkpoint",
+      q: String.raw`To count the lattice paths from $(0,0)$ to $(3,3)$ that may touch the diagonal $y=x$ but never go above it, which paths should be subtracted from all $\binom63=20$?`,
+      choices: [String.raw`The paths that touch $y=x$`, String.raw`The paths that touch $y=x+1$`, String.raw`The paths that end above $y=x$`, String.raw`Half of them, since the diagonal splits the paths evenly`],
+      answer: "B",
+      solution: String.raw`Going above $y=x$ means reaching a point with $y-x=1$, and since $y-x$ changes by $1$ at a time, that is exactly touching $y=x+1$. Reflecting $(0,0)$ in that line gives $(-1,1)$, and there are $\binom62=15$ paths from it to $(3,3)$, so $20-15=5$ paths stay on or below the diagonal. The tempting choice is the first: the forbidden region's edge looks like the line to reflect in, but touching $y=x$ is allowed, and every path already touches it at both ends. Reflect in the line the path must __not__ touch. Halving fails because many paths cross the diagonal both ways: $5$ is not $10$.`
     },
     "c-touch": {
       kind: "checkpoint",
@@ -741,7 +750,7 @@ __By the recurrence.__ $S(1,2)=0=2^0-1$. For $n\ge2$, $S(n,2)=2S(n-1,2)+S(n-1,1)
     },
     "ch-hmmt26": {
       kind: "practice", slug: "2026-hmmt-february-combinatorics-5",
-      hints: [String.raw`Draw the divisors $2^a5^b$ as a $10\times10$ grid of cells. What shape is $T$, and what does the first condition say about its boundary?`],
+      hints: [String.raw`Where do the divisors $2^a5^b$ sit on a $10\times10$ board, and what shape is $T$ there? What does the first condition say about its boundary?`],
       answer: "252", prompt: "Enter the number of subsets.",
       solution: String.raw`__A staircase.__ Put the divisor $2^a5^b$ ($0\le a,b\le9$) at the cell $(a,b)$ of a $10\times10$ board. The second condition says that with a cell, $T$ contains every cell below it and to its left, so $T$ is a staircase as in {{ref:ex-aime92}}, and its boundary is a lattice path of $10$ steps right and $10$ steps down from the top-left corner of the board to the bottom-right corner.
 
@@ -770,7 +779,7 @@ and the remainder is $106$.`
     },
     "ch-hmmt08": {
       kind: "practice", slug: "2008-hmmt-february-combinatorics-10",
-      hints: [String.raw`For each $k$, the pair $(a_k,b_k)$ with $0\le a_k\le k$ looks like a remainder and a quotient. Combine them into one number.`],
+      hints: [String.raw`With $0\le a_k\le k$, what single number do $a_k$ and $b_k$ describe together?`],
       answer: "1540", prompt: "Enter the number of 8-tuples.",
       solution: String.raw`__Combine each pair.__ Let $c_k=a_k+(k+1)b_k$. Division with remainder by $k+1$ shows that every integer $c_k\ge0$ arises from exactly one pair with $0\le a_k\le k$ and $b_k\ge0$. And the equation becomes
 $$\begin{aligned}&c_1+c_2+c_3+c_4\\&\quad=a_1+a_2+a_3+a_4\\&\qquad+2b_1+3b_2+4b_3+5b_4\\&\quad=19.\end{aligned}$$
@@ -781,7 +790,7 @@ The caps $a_k\le k$ looked like a job for {{ref:thm-cap}}; the bijection removes
     },
     "ch-aime14": {
       kind: "practice", slug: "2014-aime-i-12",
-      hints: [String.raw`Fix the range $R$ of $f$. How many functions have exactly this range, and how many functions $g$ avoid it?`],
+      hints: [String.raw`Given the range $R$ of $f$, how many functions have exactly this range, and how many functions $g$ avoid it?`],
       answer: "453", prompt: "Enter $m$.",
       solution: String.raw`For a set $R$ of $r$ values, the functions $f$ with range exactly $R$ are the onto functions to $R$: $r!\,S(4,r)$, that is $1,14,36,24$ for $r=1,2,3,4$. The functions $g$ whose range misses $R$ map into the other $4-r$ values: $(4-r)^4$. Summing over $R$,
 $$\begin{aligned}&4\cdot1\cdot3^4+6\cdot14\cdot2^4+4\cdot36\cdot1^4+1\cdot24\cdot0\\&\quad=324+1344+144=1812.\end{aligned}$$

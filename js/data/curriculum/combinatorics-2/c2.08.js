@@ -46,6 +46,8 @@ The coefficient counts combinations of choices; it is not the value of anything 
 
 {{item:c-subset}}
 
+{{item:c-marbles}}
+
 {{item:ex-ahsme89}}
 
 ### Evaluating at $1$ and at $-1$
@@ -312,6 +314,13 @@ Short reference versions: [[generating-function-method]], [[coefficient-extracti
       q: String.raw`What is the coefficient of $x^7$ in $(x+x^2+x^3+x^4+x^5+x^6)^2$?`,
       answer: "6",
       solution: String.raw`By {{ref:thm-encode}} it is the number of ordered pairs of faces adding to $7$: $(1,6),(2,5),\dots,(6,1)$, six of them.`
+    },
+    "c-marbles": {
+      kind: "checkpoint",
+      q: String.raw`A bag holds $3$ identical red marbles and $2$ identical blue ones. Which generating function has as its coefficient of $x^n$ the number of different handfuls of $n$ marbles (the empty handful included)?`,
+      choices: [String.raw`$(1+x)^5$`, String.raw`$(x+x^2+x^3)(x+x^2)$`, String.raw`$(1+x+x^2+x^3)(1+x+x^2)$`, String.raw`$(1+x+x^2+x^3)+(1+x+x^2)$`],
+      answer: "C",
+      solution: String.raw`A handful is decided by how many reds it has ($0$ to $3$) and how many blues ($0$ to $2$): two independent choices whose sizes add. By {{ref:thm-encode}} each color gives a list that starts with $1$ (take none of that color), and the lists multiply. For $n=2$ the coefficient is $3$: two reds, one of each, or two blues. The tempting $(1+x)^5$ has one factor for each marble, so it treats the five marbles as different: its coefficient of $x^2$ is $\binom52=10$, though only $3$ handfuls look different. Leaving out the $1$s forces at least one marble of each color, and adding the lists instead of multiplying counts the handfuls of a single color.`
     },
     "c-subset": {
       kind: "checkpoint",
@@ -676,7 +685,7 @@ __The roots.__ $\binom{x-1}{2008}=\frac{(x-1)(x-2)\cdots(x-2008)}{2008!}$ vanish
     },
     "ch-bmt24": {
       kind: "practice", slug: "2024-bmt-discrete-math-5",
-      hints: [String.raw`Each die is a polynomial $d(x)=\sum x^{\text{face}}$ with $d(1)=9$ and $d(0)=0$, and the two dice multiply to $(x+\cdots+x^9)^2$. Factor $1+x+\cdots+x^8$.`],
+      hints: [String.raw`Which polynomial records the faces of a die, and what must the product be for a pair? How does $1+x+\cdots+x^8$ factor?`],
       answer: "5/81", prompt: "Enter the probability.",
       solution: String.raw`__Factor.__ $1+x+\cdots+x^8=\frac{1-x^9}{1-x}=(1+x+x^2)(1+x^3+x^6)$, and both factors are irreducible over the integers. So Justin's dice $d_1,d_2$ satisfy $d_1d_2=x^2(1+x+x^2)^2(1+x^3+x^6)^2$, and since integer polynomials factor uniquely, $d_1=x\,(1+x+x^2)^a(1+x^3+x^6)^b$ and $d_2$ the rest (each die needs one factor $x$, as $d(0)=0$). Each factor equals $3$ at $x=1$ and $d_1(1)=9$, so $a+b=2$.
 
@@ -691,7 +700,7 @@ __Equal results.__ Both show $1$ in $1\cdot1$ way and both show $4$ in $2\cdot2$
     },
     "ch-pumac23": {
       kind: "practice", slug: "2023-pumac-division-a-combinatorics-4",
-      hints: [String.raw`Let $d_i=a_{i-1}+a_{i-2}-a_i\ge0$ be the amount by which each term falls short of the Fibonacci rule. Express $a_9$ in terms of the $d_i$.`],
+      hints: [String.raw`By how much does each term fall short of the Fibonacci rule, and how does an early shortfall affect the later terms?`],
       answer: "238", prompt: "Enter the number of sequences.",
       solution: String.raw`__The shortfalls.__ Let $d_i=a_{i-1}+a_{i-2}-a_i\ge0$ for $i\ge3$. By induction on $n$, $a_n=F_n-\sum_{i=3}^{n}d_iF_{n-i+1}$ (Fibonacci numbers $F_1=F_2=1$): each shortfall $d_i$ lowers $a_i$ by $d_i$ and is then carried forward by the Fibonacci rule. The sequences correspond to the choices of $d_3,d_4,\dots\ge0$.
 
@@ -703,7 +712,7 @@ __Count.__ The number of solutions is $[x^{14}]\dfrac{1}{(1-x)^2(1-x^2)(1-x^3)(1
     },
     "ch-pumac20": {
       kind: "practice", slug: "2020-pumac-division-b-combinatorics-6",
-      hints: [String.raw`The number of ways to give exactly $i$ loaves is a coefficient of $(1+x)^{125}(1+x^2)^{125}(1+x^3)^{125}$. The expected value weights it by a multiple of $2^{-i}$.`],
+      hints: [String.raw`Which polynomial has the number of ways to give exactly $i$ loaves as a coefficient? What does weighting by $2^{-i}$ do to it?`],
       answer: "1011", prompt: "Enter $a+b+c$.",
       solution: String.raw`__The loaves.__ Billy makes $125(1+2+3)=750$ loaves, and $P(i)=\frac{2^{-i}}{Z}$ for $0\le i\le750$, where $Z=\sum_{i=0}^{750}2^{-i}=\frac{2^{751}-1}{2^{750}}$.
 

@@ -73,6 +73,12 @@ def candy():   # 2019 PUMaC A5: person i takes an element of {i, i+5, ...} not a
 V["p-pumac19"] = ikey("2019-pumac-division-a-combinatorics-5", candy())
 
 # ---------- C2.7.2 Constrained paths and forbidden regions ----------
+# c-strict: paths to (3,3) never above y = x; the bad ones touch y = x + 1 (not y = x); halving would give 10
+_all3 = list(paths(3, 3))
+assert len(_all3) == 20
+_bad3 = sum(1 for p in _all3 if any(y == x + 1 for x, y in p))
+assert _bad3 == math.comb(6, 2) == 15 and sum(1 for p in _all3 if all(y <= x for x, y in p)) == 20 - 15 == 5 != 20 // 2
+V["c-strict"] = "B"
 V["c-touch"] = sum(1 for p in paths(4, 4) if any(y == x + 1 for x, y in p))
 V["ex-smt21"] = ikey("2021-smt-combinatorics-6", sp.Rational(sum(1 for p in paths(13, 7) if all(y >= x - 6 for x, y in p)), 120))
 def chomp(rows, cols):   # 1992 AIME 12: subsets closed under the bite rule are the staircases; listed as column heights
