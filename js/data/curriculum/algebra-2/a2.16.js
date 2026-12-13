@@ -839,7 +839,7 @@ $$\frac{2/\sqrt5}{\sqrt{1+4/5}}=\frac{2/\sqrt5}{3/\sqrt5}=\frac23.$$`
     "p-pumac09": {
       kind: "practice", slug: "2009-pumac-division-b-algebra-7",
       hints: [String.raw`For odd $n$, try an angle where both sine and cosine are negative. For even $n=2k$, put $a=\sin^2x$ and $b=\cos^2x$: what is the smallest value of $a^k+b^k$ when $a+b=1$?`],
-      answer: "8", prompt: "Enter n.",
+      answer: "8", prompt: "Enter $n$.",
       solution: String.raw`__Odd $n$ fail.__ At $x=225^\circ$, $\sin x=\cos x=-\frac{\sqrt2}2$, and for odd $n$ the sum $\sin^nx+\cos^nx$ is negative, below $\frac1n$.
 
 __Even $n=2k$.__ With $a=\sin^2x$ and $b=\cos^2x$, $a+b=1$ and $a,b\ge0$. By the power mean inequality (A2.12.3), $\frac{a^k+b^k}2\ge\left(\frac{a+b}2\right)^k$, so $\sin^nx+\cos^nx=a^k+b^k\ge2^{1-k}$, with equality at $x=45^\circ$. The condition holds for all $x$ exactly when $2^{1-k}\ge\frac1{2k}$, that is, $2^k\le4k$. This holds for $k=1,2,3,4$ (at $k=4$, $16=16$) and fails for $k=5$, where $32>20$; and once $2^k>4k$ with $k\ge5$, then $2^{k+1}>8k\ge4(k+1)$, so it fails for every larger $k$. The largest $n$ is $8$.`
@@ -913,7 +913,7 @@ $$\begin{aligned}&f(2)^2+f(10)^2=\tan^215^\circ+\tan^275^\circ\\&\quad=\left(2-\
     },
     "r-aime91": {
       kind: "practice", slug: "1991-aime-9",
-      answer: "44", prompt: "Enter m + n.",
+      answer: "44", prompt: "Enter $m+n$.",
       solution: String.raw`Since $(\sec x+\tan x)(\sec x-\tan x)=1$, $\sec x-\tan x=\frac7{22}$. Adding and subtracting,
 $$\begin{gathered}2\sec x=\frac{22}7+\frac7{22}=\frac{533}{154},\\2\tan x=\frac{22}7-\frac7{22}=\frac{435}{154},\end{gathered}$$
 so $\cos x=\frac{308}{533}$ and $\tan x=\frac{435}{308}$, hence $\sin x=\tan x\cos x=\frac{435}{533}$. Then
@@ -922,7 +922,7 @@ since $841=29^2$ and $435=29\cdot15$. So $m+n=44$.`
     },
     "r-aime95": {
       kind: "practice", slug: "1995-aime-7",
-      answer: "27", prompt: "Enter k + m + n.",
+      answer: "27", prompt: "Enter $k+m+n$.",
       solution: String.raw`Let $u=\sin t+\cos t$, so $\sin t\cos t=\frac{u^2-1}2$. The first equation is $1+u+\frac{u^2-1}2=\frac54$, that is, $u^2+2u-\frac32=0$, so $u=-1\pm\frac{\sqrt{10}}2$. Since $|u|\le\sqrt2$ (A2.16.3), $u=\frac{\sqrt{10}}2-1$. Adding the two products,
 $$\begin{aligned}&(1+\sin t)(1+\cos t)+(1-\sin t)(1-\cos t)\\&\quad=2+2\sin t\cos t,\end{aligned}$$
 or directly, $(1-\sin t)(1-\cos t)=1-u+\sin t\cos t=\frac54-2u=\frac{13}4-\sqrt{10}$. So $m=13$, $n=4$, $k=10$, and $k+m+n=27$.`

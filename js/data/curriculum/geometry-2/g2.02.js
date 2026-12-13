@@ -135,7 +135,7 @@ Indeed, the diameter through $P$ is a chord through $P$, cut into $r-d$ and $r+d
 
 ### Practice
 
-The first problem is a direct use of the theorem. The others ask you to recognise it: in a count of chords, with a second circle, and alongside the perpendicular from the center.
+The first problem is a direct use of the theorem. The others ask you to recognize it: in a count of chords, with a second circle, and alongside the perpendicular from the center.
 
 {{item:p-hmmt07}}
 
@@ -172,7 +172,7 @@ Both squares come from right triangles with the right angle at $M$. In triangle 
 
 $$\begin{aligned}PA\cdot PB&=(OP^2-OM^2)\\&\qquad-(r^2-OM^2)\\&=OP^2-r^2.\end{aligned}$$
 
-The distance $OM$, the only quantity that depends on the direction of the secant, has cancelled. So every secant through $P$ has the same product $OP^2-r^2$. For the tangent, the radius $OT$ is perpendicular to $PT$ (G1.7.2), so by Pythagoras $PT^2=OP^2-r^2$ as well.
+The distance $OM$, the only quantity that depends on the direction of the secant, has canceled. So every secant through $P$ has the same product $OP^2-r^2$. For the tangent, the radius $OT$ is perpendicular to $PT$ (G1.7.2), so by Pythagoras $PT^2=OP^2-r^2$ as well.
 
 :::theorem thm-tangent | Tangent–secant | tangent–secant theorem
 Let $P$ be a point outside a circle with center $O$ and radius $r$. If a secant through $P$ meets the circle at $A$ and $B$, and $PT$ is tangent to the circle at $T$, then
@@ -206,7 +206,7 @@ The next problem has the same structure in a different figure. Find the tangent 
 
 $$PA\cdot PB=PT^2=PC\cdot PD.$$
 
-Still, there is a reason to prove it again without the tangent. The proof by similar triangles from Section G2.2.2 carries over, and seeing it is what will let you recognise the configuration later, when no circle center or tangent is anywhere in sight.
+Still, there is a reason to prove it again without the tangent. The proof by similar triangles from Section G2.2.2 carries over, and seeing it is what will let you recognize the configuration later, when no circle center or tangent is anywhere in sight.
 
 {{fig:two-secants}}
 
@@ -351,7 +351,7 @@ A point $P$ and a circle determine one number, the power $\operatorname{pow}(P)=
 - Two lines through one point, each meeting a circle twice, or once at a tangent.
 - A length along a chord or a secant that you cannot reach with right triangles alone.
 - A known distance from a point to a circle's center, or a known tangent length.
-- A problem that gives integer lengths along a line through a circle: the product will be an integer with few factorisations.
+- A problem that gives integer lengths along a line through a circle: the product will be an integer with few factorizations.
 
 ### Where this goes next
 
@@ -525,7 +525,7 @@ $$\begin{aligned}CD^2&=4\left(50-\frac{OE^2}{2}\right)\\&=200-2\,OE^2.\end{align
 
 __Putting it together.__ $CE^2+DE^2=200-2\,OE^2-2(50-OE^2)=100$, choice (E).
 
-__What to notice.__ $OE$ cancelled. The value $BE=2\sqrt5$ in the problem never mattered: every chord at $45^\circ$ through every point of $AB$ inside the circle gives $100$. A problem that supplies a number you never use is often telling you that the answer is an invariant.`
+__What to notice.__ $OE$ canceled. The value $BE=2\sqrt5$ in the problem never mattered: every chord at $45^\circ$ through every point of $AB$ inside the circle gives $100$. A problem that supplies a number you never use is often telling you that the answer is an invariant.`
     },
     "p-ahsme95": {
       kind: "practice", slug: "1995-ahsme-26",

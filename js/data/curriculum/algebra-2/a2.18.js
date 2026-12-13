@@ -135,8 +135,8 @@ __Proof.__ $f-g$ increases strictly, so it takes the value $0$ at most once. $\s
 To count the solutions of $f(x)=g(x)$:
 
 1. __Bound.__ Use the ranges ($|\sin x|\le1$, for instance) to find an interval outside which there are no solutions.
-2. __Cut.__ Split that interval into pieces on which lem-mono applies, or arches on which the second fact applies.
-3. __Count.__ On each piece, the signs of $f-g$ at the ends (and, on an arch, at its top) give the number of crossings: at least one at each change of sign, by the first fact, and at most one, or two, by lem-mono or the second fact.
+2. __Cut.__ Split that interval into pieces on which {{ref:lem-mono}} applies, or arches on which the second fact applies.
+3. __Count.__ On each piece, the signs of $f-g$ at the ends (and, on an arch, at its top) give the number of crossings: at least one at each change of sign, by the first fact, and at most one, or two, by {{ref:lem-mono}} or the second fact.
 4. __Check the joins.__ A solution at the end of a piece must be counted once.
 
 On the line $y=\frac x{10}$: solutions have $|x|\le10$; for $0<x\le10$ the sine is positive on the arches $(0,\pi)$ and $(2\pi,3\pi)$, and the line, which stays below $1$, crosses the first once after the origin and the second twice. With the mirror images and $x=0$ there are $1+2\cdot3=7$ solutions.

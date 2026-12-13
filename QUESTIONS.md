@@ -10,7 +10,11 @@ P54–P69 and TQ6–TQ19 are settled (P64–P69 approved 2026-11-11 and written 
 
 ### Algebra II volume review (2026-12-12; open)
 
-Algebra II is complete as a volume and waits for the owner's review: the review note is [curriculum/batches/B13-algebra-ii-review.md](curriculum/batches/B13-algebra-ii-review.md) §6 (what to look at first, and three decisions taken without asking, each reversible: the two A2.20 Checkpoints with complex answers now ask for a real quantity; five hints removed and 50 problem sets reordered by rating; index terms whose pattern would match ordinary words omitted). On approval its 21 chapters move from S4 to S5, as Geometry II's did. Also still proposed (2026-12-05): an eye pass over Geometry II's 228 figures.
+Algebra II is complete as a volume and waits for the owner's review: the review note is [curriculum/batches/B13-algebra-ii-review.md](curriculum/batches/B13-algebra-ii-review.md) §6 (what to look at first, and three decisions taken without asking, each reversible: the two A2.20 Checkpoints with complex answers now ask for a real quantity; five hints removed and 50 problem sets reordered by rating; index terms whose pattern would match ordinary words omitted). The 14 chapters the teaching read did not cover were then read in full (§7, 2026-12-13). On approval its 21 chapters move from S4 to S5, as Geometry II's did. Also still proposed (2026-12-05): an eye pass over Geometry II's 228 figures.
+
+### Combinatorics & Probability II volume review (2026-12-12; open)
+
+Combinatorics & Probability II is complete as a volume and waits for the owner's review: the review note is [curriculum/batches/B19-combinatorics-ii-review.md](curriculum/batches/B19-combinatorics-ii-review.md) §5 (what to look at first, and four decisions taken without asking, each reversible: the review set uses only archive problems; 2024 HMMT February Combinatorics 6 left out of it; 2016 HMMT November Theme 8's "line" read as a segment, as the official answer does; index terms whose pattern would match ordinary words omitted). Its three questions were answered on 2026-12-12 (same section). On approval its 12 chapters move from S4 to S5, as Geometry II's did.
 
 ### PUMaC radical domain
 

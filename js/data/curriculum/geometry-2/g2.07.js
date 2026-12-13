@@ -250,7 +250,7 @@ Let $D$ be on side $BC$, with $BD=m$, $DC=n$, $AD=d$, and $\theta=\angle ADB$ ({
 $$\begin{gathered}c^2=m^2+d^2-2md\cos\theta,\\b^2=n^2+d^2+2nd\cos\theta.\end{gathered}$$
 Multiply the first by $n$, the second by $m$, and add; the cosine terms cancel:
 $$b^2m+c^2n=(m+n)\left(d^2+mn\right)=a\left(d^2+mn\right).$$
-This is Stewart's theorem (G2.5.5), which Chapter G2.5 proved with two right triangles and a signed coordinate. The cosine proof is shorter, and its idea, cancelling a cosine between supplementary angles, applies wherever two triangles meet along a line.
+This is Stewart's theorem (G2.5.5), which Chapter G2.5 proved with two right triangles and a signed coordinate. The cosine proof is shorter, and its idea, canceling a cosine between supplementary angles, applies wherever two triangles meet along a line.
 
 {{fig:stewart}}
 
@@ -305,7 +305,7 @@ The signals, in order of how often they decide a contest problem:
 - an angle and the side across from it: the law of sines, and with it the circumradius;
 - two sides and the angle between them, or three sides: the law of cosines;
 - an angle of $60^\circ$ or $120^\circ$ with lengths that are sums or unknowns: the law of cosines, as a quadratic;
-- a ratio of areas or of segments on a line: the {{ref:thm-sinarea}}, with sines cancelling;
+- a ratio of areas or of segments on a line: the {{ref:thm-sinarea}}, with sines canceling;
 - something to maximize with one side and the opposite angle fixed: the law of sines, since $2R$ is then fixed.
 
 When the lengths are unknowns that change with time or position, the triangle still exists at each moment, and the law of cosines becomes an equation in the unknown. Each root must then be checked against the problem: a root can be negative, or correspond to a different configuration, or, as in the next Example, both roots can be real meetings and the problem asks for one of them.
@@ -383,7 +383,7 @@ The law of cosines, read as an equation in a side, decides which lengths are pos
   close: {
     body: String.raw`### What this chapter established
 
-A height is a side times a sine, so the area is $\frac12bc\sin A$ for every angle ({{ref:thm-sinarea}}). Equating the three forms gives the {{ref:thm-los}}, and the common ratio is the circumdiameter: $\frac a{\sin A}=2R$ and $K=\frac{abc}{4R}$ ({{ref:thm-2R}}, {{ref:cor-abc}}). Coordinates give the {{ref:thm-loc}}, $a^2=b^2+c^2-2bc\cos A$, which reads an angle from three sides ({{ref:cor-angle}}). Two sides and a non-included angle give zero, one or two triangles ({{ref:thm-ssa}}). The two laws together prove {{ref:thm-heron}} and, for quadrilaterals, {{ref:thm-bretsch}}, so the cyclic quadrilateral has the largest area ({{ref:cor-cyclicmax}}). Cancelling cosines between supplementary angles gives Stewart's theorem and the parallelogram law. Areas and sines give {{ref:thm-trigceva}}.
+A height is a side times a sine, so the area is $\frac12bc\sin A$ for every angle ({{ref:thm-sinarea}}). Equating the three forms gives the {{ref:thm-los}}, and the common ratio is the circumdiameter: $\frac a{\sin A}=2R$ and $K=\frac{abc}{4R}$ ({{ref:thm-2R}}, {{ref:cor-abc}}). Coordinates give the {{ref:thm-loc}}, $a^2=b^2+c^2-2bc\cos A$, which reads an angle from three sides ({{ref:cor-angle}}). Two sides and a non-included angle give zero, one or two triangles ({{ref:thm-ssa}}). The two laws together prove {{ref:thm-heron}} and, for quadrilaterals, {{ref:thm-bretsch}}, so the cyclic quadrilateral has the largest area ({{ref:cor-cyclicmax}}). Canceling cosines between supplementary angles gives Stewart's theorem and the parallelogram law. Areas and sines give {{ref:thm-trigceva}}.
 
 ### Signals to look for
 
@@ -391,7 +391,7 @@ A height is a side times a sine, so the area is $\frac12bc\sin A$ for every angl
 - A side and the angle across from it: the law of sines, and the circumradius.
 - Equal or given circumcircles: equal $2R$, so equal sines of the angles on a common chord.
 - $x^2\pm xy+y^2$ or a $60^\circ$ or $120^\circ$ angle: a law-of-cosines triangle, often hidden.
-- Products or ratios of areas around one point: the sine area formula, with the sines cancelling.
+- Products or ratios of areas around one point: the sine area formula, with the sines canceling.
 - Two sides and a non-included angle: count the triangles before computing; a quadratic in the unknown side finds them all.
 - A cevian, a parallelogram or a cyclic quadrilateral: cancel the cosines of supplementary angles.
 - Angles at three vertices around an interior point: trigonometric Ceva.
@@ -744,7 +744,7 @@ __Why Ptolemy last.__ The law of cosines could find $BD$ too, but it needs the a
 
 __A bound.__ Suppose first that $ABCD$ is convex and a circle of radius $r$ with center $P$ lies inside it. Each side's line has the whole quadrilateral, hence the circle, on one side, so the distance from $P$ to each side's line is at least $r$. Cutting $ABCD$ into four triangles from $P$,
 $$\begin{aligned}K&=\tfrac12\left(AB\cdot h_1+BC\cdot h_2+CD\cdot h_3+DA\cdot h_4\right)\\&\ge r\cdot s,\end{aligned}$$
-where the $h_i$ are the four distances and $s=21$. So $r\le\frac Ks$. If $ABCD$ is not convex, reflecting its reflex vertex across the diagonal through its two neighbours gives a convex quadrilateral with the same sides that contains it, so the convex case is enough.
+where the $h_i$ are the four distances and $s=21$. So $r\le\frac Ks$. If $ABCD$ is not convex, reflecting its reflex vertex across the diagonal through its two neighbors gives a convex quadrilateral with the same sides that contains it, so the convex case is enough.
 
 __The largest area.__ By the {{ref:cor-cyclicmax}}, $K\le\sqrt{(21-14)(21-9)(21-7)(21-12)}=\sqrt{7\cdot12\cdot14\cdot9}=42\sqrt6$. So $r\le\frac{42\sqrt6}{21}=2\sqrt6$.
 
@@ -757,7 +757,7 @@ __Equality.__ Take the cyclic quadrilateral with these sides, of area $42\sqrt6$
       hints: [
         String.raw`What are all the angles of the figure? Look at triangle $ATC$.`
       ],
-      answer: "291", prompt: "Enter a + b + c.",
+      answer: "291", prompt: "Enter $a+b+c$.",
       solution: String.raw`__The angles.__ $C=75^\circ$ and the bisector makes $\angle BAT=\angle TAC=30^\circ$. In triangle $ATC$, $\angle ATC=180^\circ-30^\circ-75^\circ=75^\circ=\angle C$, so the triangle is isosceles: $AC=AT=24$.
 
 __The side AB.__ In triangle $ABT$, $\angle ATB=105^\circ$, so by the {{ref:thm-los}}
@@ -824,7 +824,7 @@ To find it, evaluate the right side: $\frac{0.6428\cdot0.3420}{0.1736\cdot0.5}\a
 $$\sin20^\circ\cos20^\circ-\tfrac12\sin20^\circ=\tfrac12\left(\sin40^\circ-\sin20^\circ\right),$$
 and the left side doubled is $\sin10^\circ\sin60^\circ=\frac12\left(\cos50^\circ-\cos70^\circ\right)=\frac12\left(\sin40^\circ-\sin20^\circ\right)$. They agree, so $\angle MBC=60^\circ$.
 
-The plain law of sines also works, one triangle at a time, but it needs a length carried from triangle to triangle, $MA$ to $MB$ to $MC$; trigonometric Ceva is that chain of three laws of sines with the lengths already cancelled.`
+The plain law of sines also works, one triangle at a time, but it needs a length carried from triangle to triangle, $MA$ to $MB$ to $MC$; trigonometric Ceva is that chain of three laws of sines with the lengths already canceled.`
     },
     "c-ratio": {
       kind: "checkpoint",
@@ -863,7 +863,7 @@ So the triangle is obtuse for $6<x<2\sqrt{21}$ and for $2\sqrt{29}<x<14$, acute 
     },
     "p-pumac13": {
       kind: "practice", slug: "2013-pumac-division-a-geometry-7",
-      answer: "6", prompt: "Enter x.",
+      answer: "6", prompt: "Enter $x$.",
       solution: String.raw`__Carry AC.__ The angle $A=18^\circ+30^\circ=48^\circ$. In triangle $APC$, $\angle APC=180^\circ-30^\circ-48^\circ=102^\circ$, so by the {{ref:thm-los}}, $AP=\frac{AC\sin48^\circ}{\sin102^\circ}$. In triangle $ABC$, $\angle C=48^\circ+x$ and $\angle B=84^\circ-x$, so $BC=\frac{AC\sin48^\circ}{\sin(84^\circ-x)}$.
 
 __Equate.__ $AP=BC$ gives $\sin(84^\circ-x)=\sin102^\circ=\sin78^\circ$. So $84^\circ-x=78^\circ$ or $84^\circ-x=102^\circ$; the second gives $x<0$. Hence $x=6$. The triangle has angles $48^\circ$, $78^\circ$, $54^\circ$.`
@@ -977,7 +977,7 @@ __The rhombus.__ Then $\sin\beta=\frac2{\sqrt5}$ and $AD=10\sqrt5$. In the right
       hints: [
         String.raw`Two $60^\circ$ angles stand at the ends of $AB$. What figure would the lines $AD$ and $BC$ make with $AB$?`
       ],
-      answer: "150", prompt: "Enter p + q.",
+      answer: "150", prompt: "Enter $p+q$.",
       solution: String.raw`__Complete the triangle.__ Angles of $60^\circ$ at $A$ and $B$: extend $AD$ and $BC$ to meet at $E$ ({{ref:fig:aime05}}). Triangle $ABE$ has angles $60^\circ$ at $A$ and $B$, so it is equilateral, with side $x=AB$.
 
 {{fig:aime05}}
@@ -1005,7 +1005,7 @@ __The straight line.__ $AB+BC\ge AC=\sqrt{3^2+10^2}=\sqrt{109}$, with equality w
       hints: [
         String.raw`For a given area the angle between the sides $4$ and $10$ is $\theta$ or $180^\circ-\theta$. The triangle with the obtuse angle is always obtuse; when is the other one?`
       ],
-      answer: "736", prompt: "Enter a^2 + b^2.",
+      answer: "736", prompt: "Enter $a^2+b^2$.",
       solution: String.raw`__Two candidates for each area.__ A triangle with sides $4$ and $10$ and the angle $\theta$ between them has area $20\sin\theta$. For $0<s<20$, the area $s$ comes from two angles, $\theta_1$ acute and $\theta_2=180^\circ-\theta_1$, which give non-congruent triangles; for $s=20$ only the right angle, which is not obtuse.
 
 __Which are obtuse.__ The triangle with $\theta_2$ is obtuse. The one with $\theta_1$ has third side $c$ with $c^2=116-80\cos\theta_1$; its largest angle is opposite $10$ or $c$, and the angle opposite $c$ is $\theta_1$, acute. So it is obtuse exactly when $100>16+c^2$, that is, $c^2<84$, $\cos\theta_1>\frac25$, or $\sin\theta_1<\frac{\sqrt{21}}5$, which is $s<4\sqrt{21}$.

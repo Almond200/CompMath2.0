@@ -128,7 +128,7 @@ Moduli multiply and arguments add, so the product is $2$ at $90^\circ$, which is
     },
     "rv-pumac19": {
       kind: "review", slug: "2019-pumac-division-a-algebra-2", uses: ["A2.8", "A2.6"],
-      answer: "35", prompt: "Enter a+p+q.",
+      answer: "35", prompt: "Enter $a+p+q$.",
       solution: String.raw`Composing a quadratic with itself four times gives degree $16$, far too high to solve directly. But this quadratic is a shifted square, $f(x)=(x+2)^2-2$ ({{go:A2.6:thm-forms|vertex form}}), and after the shift by $2$ each composition only squares.
 
 Since $f(x)+2=(x+2)^2$, applying this to $f(x)$ in place of $x$ gives $f(f(x))+2=\left(f(x)+2\right)^2=(x+2)^4$, and in the same way
@@ -155,7 +155,7 @@ If the roots are $r$, $s$ and $t$, then $\log_2r+\log_2s+\log_2t=\log_2(rst)=5$,
     },
     "rv-pumac12": {
       kind: "review", slug: "2012-pumac-division-a-algebra-5", uses: ["A2.20", "A2.13"],
-      answer: "2015", prompt: "Enter n.",
+      answer: "2015", prompt: "Enter $n$.",
       solution: String.raw`Divisibility by a polynomial with distinct roots is tested at its roots, and the roots of $x^4+x^2+1$ are roots of unity, whose powers depend only on the remainder of the exponent (Section A2.20.4).
 
 __The roots.__ If $\zeta^4+\zeta^2+1=0$, then $y=\zeta^2$ satisfies $y^2+y+1=0$, so $y$ is $\omega$ or $\omega^2$, with $y^3=1$ and $1+y=-y^2$. The four roots are distinct, so $g$ divides $f$ exactly when $f(\zeta)=0$ at each of them (the factor theorem).
@@ -222,7 +222,7 @@ Each has constant term $-\rho^5$, which must be $2020$, so $\rho=-\sqrt[5]{2020}
     },
     "rv-arml10": {
       kind: "review", slug: "2010-arml-individual-4", uses: ["A2.13", "A2.15"],
-      answer: "567/4", prompt: "Enter T(5).",
+      answer: "567/4", prompt: "Enter $T(5)$.",
       solution: String.raw`The roots are given through one angle, and the coefficient of $x^2$ is known, so {{go:A2.13:thm-vieta|Vieta's formula}} for the sum of the roots gives an equation in $\alpha$, which the Pythagorean identities solve.
 
 The sum of the roots is $-1$:
@@ -232,7 +232,7 @@ $$\begin{gathered}T(x)=\left(x-\tfrac12\right)^2(x+2),\\T(5)=\frac{81}4\cdot7=\f
     },
     "rv-smt14": {
       kind: "review", slug: "2014-smt-algebra-5", uses: ["A2.19", "A2.17", "A2.5"],
-      answer: "10pi-29", prompt: "Enter the smallest value of a.",
+      answer: "10pi-29", prompt: "Enter the smallest value of $a$.",
       hints: [String.raw`Put $x=0$ to find what $b$ can be. Then compare the equations for $x=1$ and $x=2$.`, String.raw`From $x=1$ and $x=2$, using $\sin2a=2\sin a\cos a$, show that $\cos a=\cos29$.`],
       solution: String.raw`An identity between sines that must hold at infinitely many points: a few well-chosen values of $x$ force equal cosines, and {{go:A2.19:thm-same|equal cosines}} pin $a$ down to two families, $\pm29$ plus multiples of $2\pi$.
 
@@ -269,7 +269,7 @@ by the {{go:A2.3:thm-cob|change of base}}. Since $2^{10}=1024<2019<2048=2^{11}$ 
     },
     "rv-hmmt98": {
       kind: "review", slug: "1998-hmmt-february-algebra-9", uses: ["A2.9", "A2.21"],
-      answer: "67/20", prompt: "Enter f(-2).",
+      answer: "67/20", prompt: "Enter $f(-2)$.",
       solution: String.raw`The equation relates $f(x)$ and $f\left(\frac1x\right)$, and replacing $x$ by $\frac1x$ swaps them. That gives a second equation, and the two are a {{go:A2.21:thm-sys|linear system}} in the unknowns $f(x)$ and $f\left(\frac1x\right)$.
 
 With $u=f(x)$ and $v=f\left(\frac1x\right)$, the given equation and the one for $\frac1x$ are
@@ -280,7 +280,7 @@ Replacing $x$ by $\frac1x$ swaps the two equations, so the unique solution also 
     },
     "rv-aime25": {
       kind: "review", slug: "2025-aime-ii-4", uses: ["A2.3", "A2.10"],
-      answer: "106", prompt: "Enter m+n.",
+      answer: "106", prompt: "Enter $m+n$.",
       solution: String.raw`Every factor is a quotient of logarithms of powers of $5$. Bring the exponents down and change every logarithm to base $5$ ({{go:A2.3:thm-cob|change of base}}); each factor splits into two quotients, and each kind {{go:A2.10:thm-telescope|telescopes}}.
 
 Since $\log_k5^{e}=\frac e{\log_5k}$, the $k$th factor is
@@ -317,7 +317,7 @@ __The sum.__ The sum of all six products of two roots is $e_2=70$. The sum asked
     },
     "rv-aime88": {
       kind: "review", slug: "1988-aime-13", uses: ["A2.10", "A2.13", "A2.21"],
-      answer: "987", prompt: "Enter a.",
+      answer: "987", prompt: "Enter $a$.",
       hints: [String.raw`If $\varphi^2=\varphi+1$, show by induction that $\varphi^n=F_n\varphi+F_{n-1}$, with $F_n$ the Fibonacci numbers.`, String.raw`Substitute $\varphi$ and use that $\varphi$ is irrational: you get two linear equations in $a$ and $b$. Their determinant is a famous identity.`],
       solution: String.raw`$x^2-x-1$ has the roots $\varphi=\frac{1+\sqrt5}2$ and $\psi=\frac{1-\sqrt5}2$, so the factor condition means the polynomial vanishes at both (the factor theorem). Powers of $\varphi$ reduce, by $\varphi^2=\varphi+1$, to Fibonacci numbers (Section A2.10.4), and the two conditions that result are a linear system in $a$ and $b$.
 

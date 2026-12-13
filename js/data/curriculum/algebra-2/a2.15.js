@@ -718,9 +718,9 @@ So $m+n+p=4+11+3=18$.`
     "ch-75": {
       kind: "practice",
       problem: String.raw`Find positive integers $a>b>c$ and $d$ with $\tan7.5^\circ=\sqrt a-\sqrt b+\sqrt c-d$, and give $a+b+c+d$.`,
-      hints: [String.raw`Use the half-angle construction on $15^\circ$, in the form of the Review Problem: $\tan\frac\theta2=\frac{1-\cos\theta}{\sin\theta}$.`],
+      hints: [String.raw`Use the half-angle construction on $15^\circ$, in the form of {{ref:rp-half}}: $\tan\frac\theta2=\frac{1-\cos\theta}{\sin\theta}$.`],
       answer: "13", prompt: "Enter the integer.",
-      solution: String.raw`With $\theta=15^\circ$ in $\tan\frac\theta2=\frac{1-\cos\theta}{\sin\theta}$ (proved in the Review Problems) and the values of A2.15.2,
+      solution: String.raw`With $\theta=15^\circ$ in $\tan\frac\theta2=\frac{1-\cos\theta}{\sin\theta}$ (proved in {{ref:rp-half}}) and the values of A2.15.2,
 $$\tan7.5^\circ=\frac{1-\frac{\sqrt6+\sqrt2}4}{\frac{\sqrt6-\sqrt2}4}=\frac{4-\sqrt6-\sqrt2}{\sqrt6-\sqrt2}.$$
 Multiply the numerator and the denominator by $\sqrt6+\sqrt2$; the denominator becomes $6-2=4$, and
 $$\begin{aligned}&\left(4-\sqrt6-\sqrt2\right)\left(\sqrt6+\sqrt2\right)\\&\quad=4\sqrt6+4\sqrt2-\left(\sqrt6+\sqrt2\right)^2\\&\quad=4\sqrt6+4\sqrt2-8-4\sqrt3.\end{aligned}$$

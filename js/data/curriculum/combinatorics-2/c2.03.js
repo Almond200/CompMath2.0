@@ -565,7 +565,7 @@ The total is $3+6+3+3=15$, (A).`
     },
     "ex-hmmt99": {
       kind: "example", slug: "1999-hmmt-february-advanced-topics-5",
-      title: "Totalling sums over all subsets",
+      title: "Totaling sums over all subsets",
       solution: String.raw`We need $\sum_Ef(E)$, the total of all elements of all subsets. Count the pairs (subset $E$, element $x$ of $E$), each weighted by $x$. Sorted by $x$, each $x\in S$ lies in $2^{1998}$ subsets, half of the $2^{1999}$. So
 $$\sum_{E\subseteq S}f(E)=\sum_{x\in S}x\cdot2^{1998}=2^{1998}f(S),$$
 and the sum asked for is $2^{1998}$.`

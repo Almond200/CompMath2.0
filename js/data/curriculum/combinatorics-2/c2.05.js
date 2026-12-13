@@ -717,7 +717,7 @@ An "up" row adds the entries of the row above at smaller values, a "down" row th
     },
     "r-mmaths16": {
       kind: "practice", slug: "2016-mmaths-individual-8",
-      answer: "10", prompt: "Enter k.",
+      answer: "10", prompt: "Enter $k$.",
       solution: String.raw`__The moves.__ Terms alternate in parity, and $-1$, $2$ may not be neighbors. So from $0$ the next term is $-1$ or $1$; from $1$ it is $0$ or $2$; from $2$ only $1$; from $-1$ only $0$.
 
 __Two states are enough.__ Call $0$ and $1$ __free__ (two possible next terms) and $2$ and $-1$ __tied__ (one). Each free term is followed by one free and one tied term; each tied term by one free term. If $x_n$ and $y_n$ count the sequences of length $n$ ending in a free and a tied term, then $x_{n+1}=x_n+y_n=S(n)$ and $y_{n+1}=x_n=S(n-1)$, so

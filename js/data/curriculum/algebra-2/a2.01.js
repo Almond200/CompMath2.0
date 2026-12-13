@@ -325,7 +325,7 @@ The value $a=0$ is the one most solutions miss: "one element" was read as "discr
 
 __Which $k$.__ For a fixed $n$, the values $5n+2m$ are the numbers of the same parity as $n$ from $5n$ to $5n+200$. The runs for $n$ and $n+2$ start $10$ apart, so they overlap. The even $n=0,2,\dots,100$ therefore give every even $k$ from $0$ to $700$ ($351$ values), and the odd $n=1,3,\dots,99$ every odd $k$ from $5$ to $695$ ($346$ values). So $|X|=697$.
 
-__The sum.__ The map $k\mapsto700-k$ (replace $n,m$ by $100-n,100-m$) sends $X$ onto itself, so its elements pair off with average $\dfrac{700}{10\cdot2}=35$. The sum is $35\cdot697=24395$, choice (D).`
+__The sum.__ The map $k\mapsto700-k$ (replace $n,m$ by $100-n,100-m$) sends $X$ onto itself, so its elements pair off with average $\dfrac{700}{10\cdot2}=35$. The sum is $35\cdot697=24395$, choice (d).`
     },
     "p-cool": {
       kind: "practice", slug: "2008-umd-hsmc-part-i-18",
@@ -354,7 +354,7 @@ __(c)__ The same condition, read in $\mathbb Z$, keeps only the integers of $(-1
     "p-utah09": {
       kind: "practice", slug: "2009-utah-state-math-contest-junior-17",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Do not multiply by $x-3$, whose sign is unknown. Instead, $\dfrac{x-6}{x-3}-2=\dfrac{-x}{x-3}\ge0$, that is, $\dfrac x{x-3}\le0$. The quotient is zero at $x=0$, undefined at $x=3$, and negative between them. The solution set is $\{x\mid 0\le x<3\}$, choice (D): $0$ is included, $3$ is not.`
+      solution: String.raw`Do not multiply by $x-3$, whose sign is unknown. Instead, $\dfrac{x-6}{x-3}-2=\dfrac{-x}{x-3}\ge0$, that is, $\dfrac x{x-3}\le0$. The quotient is zero at $x=0$, undefined at $x=3$, and negative between them. The solution set is $\{x\mid 0\le x<3\}$, choice (d): $0$ is included, $3$ is not.`
     },
     "p-utah19": {
       kind: "practice", slug: "2019-utah-state-math-contest-senior-35",
@@ -367,7 +367,7 @@ __$B$.__ $3x^2(x+3)(x-3)^2\le0$: the factors $3x^2$ and $(x-3)^2$ are never nega
 
 __$C$.__ $\dfrac{(x-3)(x-2)^3}{x+3}\le0$ on $(-\infty,-3)\cup[2,3]$; $x=-3$ is excluded by the denominator.
 
-__The intersection.__ On $(-\infty,-3)$ all three hold; $x=-3$ is not in $C$; $0$ is not in $C$; $3$ is in all three. So $A\cap B\cap C=(-\infty,-3)\cup\{3\}$, which is none of (a)–(d): choice (E). The isolated point $3$ is what the other choices lose.`
+__The intersection.__ On $(-\infty,-3)$ all three hold; $x=-3$ is not in $C$; $0$ is not in $C$; $3$ is in all three. So $A\cap B\cap C=(-\infty,-3)\cup\{3\}$, which is none of (a)–(d): choice (e). The isolated point $3$ is what the other choices lose.`
     },
     "p-hmmt16": {
       kind: "practice", slug: "2016-hmmt-february-algebra-3",
@@ -500,7 +500,7 @@ Dividing by $2$ is right only because no pair has $A=B$; in {{ref:ch-aime93}} th
     "p-utah12": {
       kind: "practice", slug: "2012-utah-state-math-contest-junior-23",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$A\cap(A\cap B^c)=A\cap B^c$, and $(A\cap B^c)\cap B=\varnothing$, since no element is both in $B$ and not in $B$. The complement of $\varnothing$ is $U$, choice (D).`
+      solution: String.raw`$A\cap(A\cap B^c)=A\cap B^c$, and $(A\cap B^c)\cap B=\varnothing$, since no element is both in $B$ and not in $B$. The complement of $\varnothing$ is $U$, choice (d).`
     },
     "p-umd26": {
       kind: "practice", slug: "2026-umd-hsmc-part-i-5",
@@ -534,7 +534,7 @@ Dividing by $2$ is right only because no pair has $A=B$; in {{ref:ch-aime93}} th
       title: "A correspondence by toggling one element",
       solution: String.raw`__The correspondence.__ For a subset $T$ of $\{1,\dots,9\}$, let $T'$ be $T$ with the element $1$ toggled: removed if it is there, added if it is not. The sum changes by $\pm1$, so $T\mapsto T'$ sends even-sum subsets to odd-sum ones. It is a one-to-one correspondence: toggling twice gives $T$ back, so different sets have different images and every odd-sum set is the image of one even-sum set.
 
-So exactly half of the $2^9=512$ subsets have an even sum: $256$, including the empty set (sum $0$). The nonempty ones number $255$, choice (B).
+So exactly half of the $2^9=512$ subsets have an even sum: $256$, including the empty set (sum $0$). The nonempty ones number $255$, choice (b).
 
 Counting even-sum subsets directly would mean splitting by how many odd numbers are chosen, a sum of binomial coefficients; the correspondence avoids all of it.`
     },

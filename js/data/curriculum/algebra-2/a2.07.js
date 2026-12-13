@@ -714,7 +714,7 @@ The positive values are $2$ and $\frac92$, with sum $\frac{13}2$.`
       problem: String.raw`Prove that $\lfloor 2x\rfloor=\lfloor x\rfloor+\left\lfloor x+\tfrac12\right\rfloor$ for every real number $x$.`,
       solution: String.raw`Let $n=\lfloor x\rfloor$ and $f=\{x\}$, so $x=n+f$ with $0\le f<1$. By {{ref:thm-floorprops}}, part 1,
 $$\begin{gathered}\lfloor 2x\rfloor=2n+\lfloor 2f\rfloor,\\\lfloor x\rfloor+\left\lfloor x+\tfrac12\right\rfloor=2n+\left\lfloor f+\tfrac12\right\rfloor.\end{gathered}$$
-If $0\le f<\frac12$, then $0\le2f<1$ and $\frac12\le f+\frac12<1$, so both floors are $0$. If $\frac12\le f<1$, then $1\le2f<2$ and $1\le f+\frac12<\frac32$, so both floors are $1$. In either case the two sides are equal. $\blacksquare$`
+If $0\le f<\frac12$, then $0\le2f<1$ and $\frac12\le f+\frac12<1$, so both floors are $0$. If $\frac12\le f<1$, then $1\le2f<2$ and $1\le f+\frac12<\frac32$, so both floors are $1$. In either case the two sides are equal.`
     },
     "ch-aime21": {
       kind: "practice", slug: "2021-aime-i-8",

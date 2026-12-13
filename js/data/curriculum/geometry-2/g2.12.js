@@ -319,7 +319,7 @@ so $r^2=2$ and the small circle has area $2\pi$, choice (B).`
     "p-center12": {
       kind: "practice",
       problem: String.raw`A dilation sends $(1,1)$ to $(4,7)$ and $(2,1)$ to $(6,7)$. Its center is $(a,b)$. Find $a+b$.`,
-      answer: "-7", prompt: "Enter a + b.",
+      answer: "-7", prompt: "Enter $a+b$.",
       solution: String.raw`The segment from $(1,1)$ to $(2,1)$ has length $1$ and goes to a parallel segment of length $2$ in the same direction, so the factor is $2$. The center $Z$ satisfies $(4,7)=Z+2\big((1,1)-Z\big)$, so $Z=2(1,1)-(4,7)=(-2,-5)$, and $a+b=-7$.`
     },
     "p-cmimc20": {
@@ -328,7 +328,7 @@ so $r^2=2$ and the small circle has area $2\pi$, choice (B).`
         String.raw`All four centers are on the $x$-axis. What happens to the $y$-coordinate under each dilation?`,
         String.raw`Follow the $x$-coordinate through the four maps one at a time. What does each map do to it?`
       ],
-      answer: "256", prompt: "Enter x + y.",
+      answer: "256", prompt: "Enter $x+y$.",
       solution: String.raw`All four centers are on the $x$-axis, so the $y$-coordinate is just multiplied by the factors: $y\cdot\frac12\cdot\frac23\cdot\frac12\cdot\frac23=\frac y9=20$, so $y=180$. The composition is a dilation with factor $\frac19$; track the $x$-coordinate through the four maps (centers $2$, $6$, $12$, $20$):
 $$x\mapsto\tfrac x2+1\mapsto\tfrac x3+\tfrac83\mapsto\tfrac x6+\tfrac{22}3\mapsto\tfrac x9+\tfrac{104}9.$$
 Setting this to $20$ gives $x=76$. So $x+y=256$. (The composite dilation has center $13$ on the $x$-axis, its fixed point.)`
@@ -428,7 +428,7 @@ The straight segment does cross the three lines in the required order (first $y=
     },
     "p-smt18": {
       kind: "practice", slug: "2018-smt-geometry-2",
-      answer: "25", prompt: "Enter AM + MD.",
+      answer: "25", prompt: "Enter $AM+MD$.",
       solution: String.raw`The equal angles at $M$ are the law of reflection: $M$ is the point of $BC$ on the shortest path from $A$ to $BC$ to $D$. Reflect $A$ in $BC$; the image is $3$ from $BC$ on the far side, so it and $D$ are $3+4=7$ apart across $BC$ and $24$ apart along it. The path has length $\sqrt{24^2+7^2}=25$.`
     },
     "p-lehigh22": {
@@ -488,7 +488,7 @@ The point of the problem is to recognize the composition before computing: witho
     "p-compose": {
       kind: "practice",
       problem: String.raw`Rotate the plane counterclockwise through $90^\circ$ about $(0,0)$, then counterclockwise through $90^\circ$ about $(2,0)$. The result is a rotation through $180^\circ$ about a point $(a,b)$. Find $b$.`,
-      answer: "-1", prompt: "Enter b.",
+      answer: "-1", prompt: "Enter $b$.",
       solution: String.raw`The angles add to $180^\circ$, so the result is a half-turn; its center is its fixed point. Follow a general point: $(x,y)\mapsto(-y,x)$, then about $(2,0)$: $(-y-2,x)\mapsto(2-x,\,-y-2)$. The fixed point has $x=2-x$, $y=-y-2$: $(1,-1)$. So $b=-1$.`
     },
     "p-cmimc18": {
@@ -610,12 +610,12 @@ $$\tfrac\pi3\left(1+\sqrt3+2+\sqrt3+1+0\right)=\frac{2\pi\left(2+\sqrt3\right)}3
       hints: [
         String.raw`The fold reflects $B$ to $B'$ in the crease. Which lengths are preserved, and what is $AB'$?`
       ],
-      answer: "293", prompt: "Enter m + n.",
+      answer: "293", prompt: "Enter $m+n$.",
       solution: String.raw`The fold reflects $B$ to $B'$ in the crease $EF$, so $EB'=EB=17$ and $FB'=FB$. With $AE=8$, $AB'=\sqrt{17^2-8^2}=15$. Put $A=(0,0)$, $B=(25,0)$, $D=(0,h)$; then $B'=(0,15)$ and $F=(22,h)$. From $FB=FB'$: $9+h^2=484+(h-15)^2$, so $30h=700$, $h=\frac{70}3$. The perimeter is $2\left(25+\frac{70}3\right)=\frac{290}3$, and $m+n=293$.`
     },
     "p-aime08": {
       kind: "practice", slug: "2008-aime-i-5",
-      answer: "14", prompt: "Enter m + n.",
+      answer: "14", prompt: "Enter $m+n$.",
       solution: String.raw`The cone rolls about its vertex, and the point of the base on the table traces a circle of radius $L$, the slant height. Rolling without slipping, the base circle's circumference rolls along that circle: $2\pi L=17\cdot2\pi r$, so $L=17r$ and $h=\sqrt{289-1}\,r=12\sqrt2\,r$. So $m+n=14$.`
     },
     "p-umd98": {
@@ -680,7 +680,7 @@ so $B'C'=1+\sqrt{3(r^2-1)}$, choice (D). The $120^\circ$ rotation about the tria
     "r-reflect": {
       kind: "practice",
       problem: String.raw`A ray of light from $(0,1)$ reflects off the mirror $y=0$ and passes through $(6,2)$. At what $x$ does it hit the mirror?`,
-      answer: "2", prompt: "Enter x.",
+      answer: "2", prompt: "Enter $x$.",
       solution: String.raw`Reflect $(6,2)$ to $(6,-2)$; the ray is the segment from $(0,1)$ to $(6,-2)$, which drops $3$ over $6$ and reaches $y=0$ at $x=2$.`
     },
     "r-two": {
@@ -706,7 +706,7 @@ so $B'C'=1+\sqrt{3(r^2-1)}$, choice (D). The $120^\circ$ rotation about the tria
         String.raw`As in the concentric-circles Example: which rotation about one vertex sends a second vertex to the third, and where does it send $O$?`,
         String.raw`What are the sides of the triangle formed by $O$, its image and a vertex?`
       ],
-      answer: "41", prompt: "Enter a + b + c + d.",
+      answer: "41", prompt: "Enter $a+b+c+d$.",
       solution: String.raw`Let the center be $O$ and the vertices $A$, $B$, $C$ with $OA=3$, $OB=4$, $OC=5$. As in {{ref:ex-amc25}}, rotate about $A$ through $60^\circ$ so that $C$ goes to $B$; $O$ goes to $O'$ with $OO'=AO=3$ and $O'B=OC=5$. Triangle $OO'B$ has sides $3$, $4$, $5$, a right angle at $O$. So $\angle AOB=\angle AOO'\pm\angle O'OB=60^\circ\pm90^\circ$, the two signs for the two ways the right triangle can lie.
 
 The side is larger with the plus sign: $s^2=9+16-24\cos150^\circ=25+12\sqrt3$ (the other gives $25-12\sqrt3$). Putting the vertices on the circles in a different order exchanges the roles of the sides of the $3$–$4$–$5$ triangle, and the same computation gives the same two values. So the largest area is
@@ -718,7 +718,7 @@ and $a+b+c+d=9+25+4+3=41$.`
       hints: [
         String.raw`Which rotation about $A$ sends $B$ to $C$? What angle does the image of $BD$ make with $CD$?`
       ],
-      answer: "36104", prompt: "Enter 100a + b.",
+      answer: "36104", prompt: "Enter $100a+b$.",
       solution: String.raw`Rotate triangle $ABD$ about $A$ so that $B$ goes to $C$ (possible since $AB=AC$), and let $D'$ be the image of $D$. Then $CD'=BD$, $AD'=AD=19$, and $\angle ACD'=\angle ABD$. So
 $$\begin{aligned}\angle DCD'&=\angle ACD+\angle ACD'\\&=\angle ACD+\angle ABD=90^\circ.\end{aligned}$$
 Triangle $ADD'$ is isosceles with apex angle $\angle DAD'=\angle BAC$, similar to $ABC$, so $DD'=19\cdot\frac{BC}{AB}=19\cdot\frac{11}{22}=\frac{19}2$. In the right triangle $DCD'$,
@@ -731,7 +731,7 @@ and $100a+b=36104$.`
         String.raw`Count the large tube's turning, which totals one revolution. How much of it happens while the tube rolls over the small one?`,
         String.raw`While the large tube rolls around the small one, where does its center move, and through what angle?`
       ],
-      answer: "179", prompt: "Enter a + b + c.",
+      answer: "179", prompt: "Enter $a+b+c$.",
       solution: String.raw`Count the large tube's turning, which must total one revolution, $2\pi$.
 
 __Over the small tube.__ The large tube touches both the ground and the small tube when its center is $72+24=96$ from the small tube's center and $72-24=48$ higher: the line of centers makes $60^\circ$ with the vertical. From the first such position to the last, the center moves on an arc of radius $96$ through $120^\circ$, and the horizontal distance covered is $2\cdot96\sin60^\circ=96\sqrt3$ ({{ref:fig:tubes}}). During this, the large tube turns through $\frac{72+24}{72}\cdot\frac{2\pi}3=\frac{8\pi}9$: the $\frac{2\pi}3$ by which the line of centers turns, plus $\frac{24\cdot(2\pi/3)}{72}=\frac{2\pi}9$ for the arc rolled.

@@ -343,12 +343,12 @@ Check by digits: $792=11132_5$ has digit sum $8$, and $\frac{792-8}4=196$.`
     },
     "p-lehigh11": {
       kind: "practice", slug: "2011-lehigh-math-contest-14",
-      answer: "4", prompt: "Enter n.",
+      answer: "4", prompt: "Enter $n$.",
       solution: String.raw`$80^n=2^{4n}5^n$. $v_2(20!)=10+5+2+1=18$ allows $4n\le18$, so $n\le4$; $v_5(20!)=4$ allows $n\le4$. So $n=4$.`
     },
     "p-smt21": {
       kind: "practice", slug: "2021-smt-general-8",
-      answer: "335", prompt: "Enter n.",
+      answer: "335", prompt: "Enter $n$.",
       solution: String.raw`$v_7(2020!)=288+41+5=334$, so $7^{334}\mid2020!$ but $7^{335}\nmid2020!$. The answer is $335$.`
     },
     "p-hmmt01": {
@@ -368,7 +368,7 @@ Check by digits: $792=11132_5$ has digit sum $8$, and $\frac{792-8}4=196$.`
     },
     "p-aime06": {
       kind: "practice", slug: "2006-aime-ii-3",
-      answer: "49", prompt: "Enter k.",
+      answer: "49", prompt: "Enter $k$.",
       solution: String.raw`The odd numbers up to $199$ have product $P=\dfrac{200!}{2\cdot4\cdots200}=\dfrac{200!}{2^{100}\cdot100!}$. So $v_3(P)=v_3(200!)-v_3(100!)=(66+22+7+2)-(33+11+3+1)=97-48=49$.`
     },
     "c-carry": {
@@ -431,7 +431,7 @@ So $3^6$ is the largest power. The hypothesis $p\mid a-b$ was what made $10^{81}
     },
     "p-chmmc18": {
       kind: "practice", slug: "2018-chmmc-individual-3",
-      answer: "2", prompt: "Enter a.",
+      answer: "2", prompt: "Enter $a$.",
       solution: String.raw`$3^{2^{2018}}+3=3\left(3^{2^{2018}-1}+1\right)$, and the exponent $2^{2018}-1$ is odd. An odd power of $3$ is $\equiv3\pmod8$, so the bracket is $\equiv4\pmod8$, and $a=2$.`
     },
     "p-v7": {
@@ -442,13 +442,13 @@ So $3^6$ is the largest power. The hypothesis $p\mid a-b$ was what made $10^{81}
     },
     "p-mmaths14": {
       kind: "practice", slug: "2014-mmaths-individual-10",
-      answer: "509", prompt: "Enter n.",
+      answer: "509", prompt: "Enter $n$.",
       hints: [String.raw`For odd $a$, what is the smallest possible value of $v_2\left(a^{2^n}-1\right)$?`],
       solution: String.raw`The denominator is $4^{256}=2^{512}$. For odd $a\ne\pm1$, {{ref:thm-lte2}} gives $v_2\left(a^{2^n}-1\right)=v_2(a-1)+v_2(a+1)+n-1$. One of $a\pm1$ is $\equiv2\pmod4$ and the other is a multiple of $4$, so this is at least $1+2+n-1=n+2$, with equality for $a=3$. So some odd $a$ gives a non-integer exactly when $n+2<512$, and the largest such $n$ is $509$.`
     },
     "p-bmt20": {
       kind: "practice", slug: "2020-bmt-discrete-math-6",
-      answer: "2", prompt: "Enter k.",
+      answer: "2", prompt: "Enter $k$.",
       solution: String.raw`All nonempty subsets number $2^{2020}-1$; those with maximum at most $1000$ number $2^{1000}-1$. So $N=2^{2020}-2^{1000}=2^{1000}\left(4^{510}-1\right)$. By {{ref:thm-lte}} with $3\mid4-1$, $v_3=v_3(3)+v_3(510)=1+1=2$.`
     },
     "ex-ten": {
@@ -581,13 +581,13 @@ So $n\le3s_5(n)$. A number below $125$ has at most three base-$5$ digits, so $s_
     },
     "r-lehigh15": {
       kind: "practice", slug: "2015-lehigh-math-contest-29",
-      answer: "3", prompt: "Enter n.",
+      answer: "3", prompt: "Enter $n$.",
       hints: [String.raw`Which terms $\frac1i$ have the most threes in the denominator? Group the rest by valuation.`],
       solution: String.raw`$\frac1i$ has $v_3=-v_3(i)$. The smallest, $-4$, comes from $i=81$ and $162$: $\frac1{81}+\frac1{162}=\frac3{162}=\frac1{54}$, with $v_3=-3$. The terms with $v_3(i)=3$ are $i=27,54,108,135$: $\frac1{27}\left(1+\frac12+\frac14+\frac15\right)=\frac1{27}\cdot\frac{39}{20}=\frac{13}{180}$, with $v_3=-2$. All other terms have $v_3\ge-2$. So the sum is $\frac1{54}$ plus terms with $v_3\ge-2$, and by {{ref:thm-valrules}} its valuation is exactly $-3$: $n=3$.`
     },
     "r-pumac13": {
       kind: "practice", slug: "2013-pumac-division-b-number-theory-4",
-      answer: "8128", prompt: "Enter n.",
+      answer: "8128", prompt: "Enter $n$.",
       hints: [String.raw`$\binom n4=\frac{n(n-1)(n-2)(n-3)}{24}$. Where can the factors $5^4$ come from?`],
       solution: String.raw`We need $v_5$ and $v_2$ of $\binom n4=\frac{n(n-1)(n-2)(n-3)}{24}$ to be at least $4$. Among four consecutive numbers at most one is a multiple of $5$, so $625$ divides one of $n,n-1,n-2,n-3$. Similarly $2^{4+3}=2^7$ must divide the product, and at most two of the four are even, one of them $\equiv2\pmod4$; so $2^6$ divides the other even one.
 
@@ -607,7 +607,7 @@ So $n=\operatorname{lcm}\left(9,7^5,4\cdot5^4\right)=2^2\cdot3^2\cdot5^4\cdot7^5
     },
     "ch-pumac12": {
       kind: "practice", slug: "2012-pumac-division-a-number-theory-6",
-      answer: "2012", prompt: "Enter k.",
+      answer: "2012", prompt: "Enter $k$.",
       hints: [String.raw`Factor the smaller power out of $p_n-p_{n-1}$. The base is $1$ more than the prime $2011$, so lifting the exponent applies to what is left.`],
       solution: String.raw`$2011$ is prime and $2012\equiv1$. For $n\ge3$,
 $$p_n-p_{n-1}=2012^{p_{n-2}}\left(2012^{p_{n-1}-p_{n-2}}-1\right),$$
@@ -615,7 +615,7 @@ and by {{ref:thm-lte}} with $a=2012$, $b=1$: $v_{2011}(p_n-p_{n-1})=1+v_{2011}(p
     },
     "ch-pumac08": {
       kind: "practice", slug: "2008-pumac-division-a-number-theory-3",
-      answer: "2009", prompt: "Enter n.",
+      answer: "2009", prompt: "Enter $n$.",
       hints: [String.raw`Call the number in the exponents $x$. The bases are $1+x$ and $x-1$, so the number is $\left((1+x)^{E}-1\right)-\left((1-x)^{F}-1\right)$ for two odd exponents. Find the valuation of each bracket at each prime factor of $x$.`],
       solution: String.raw`$2009=7^2\cdot41$. With $x=2009$, $E=2009^{2008}$ and $F=2009^{2010}$ (both odd),
 $$2008^F+2010^E=(1+x)^E-(1-x)^F=\left[(1+x)^E-1\right]-\left[(1-x)^F-1\right].$$

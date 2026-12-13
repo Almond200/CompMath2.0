@@ -302,7 +302,7 @@ Short reference versions: [[pigeonhole]], [[pigeonhole-argument]], [[invariants-
     "open-mid": {
       kind: "checkpoint",
       q: String.raw`A __lattice point__ is a point with integer coordinates. What is the least $n$ such that among any $n$ lattice points there are two whose midpoint is also a lattice point?`,
-      answer: "5", prompt: "Enter the least n.",
+      answer: "5", prompt: "Enter the least $n$.",
       solution: String.raw`The midpoint of $(a,b)$ and $(c,d)$ is a lattice point exactly when $a+c$ and $b+d$ are both even, that is, when $a\equiv c$ and $b\equiv d\pmod 2$. So sort lattice points by the parities of their coordinates: there are four classes, (even, even), (even, odd), (odd, even), (odd, odd).
 
 The four points $(0,0)$, $(0,1)$, $(1,0)$, $(1,1)$ lie in different classes, so no two have a lattice midpoint, and $n\ge5$. Among any five lattice points, two lie in the same class by the pigeonhole principle, and their midpoint is a lattice point. So $n=5$.`
@@ -612,7 +612,7 @@ and $m+n=441$.`
     },
     "p-hmmt20": {
       kind: "practice", slug: "2020-hmmt-november-general-4",
-      answer: "8956", prompt: "Enter 100a + b.",
+      answer: "8956", prompt: "Enter $100a+b$.",
       solution: String.raw`Count the $2^9=512$ grids in which no row is all heads and no column is all tails. Use inclusionâ€“exclusion over the rows that are all heads, then count the columns.
 
 If a set of $i$ rows is all heads, each column has $3-i$ free coins and already contains $i$ heads. For $i\ge1$ no column can be all tails, so the $2^{3(3-i)}$ fillings all avoid all-tails columns. For $i=0$, each column is free but must not be all tails: $7^3$ ways. So the grids with no all-head row and no all-tail column number
@@ -634,7 +634,7 @@ The red segments form a $5$-cycle, and then the blue ones form the complementary
     },
     "ex-hmmt05": {
       kind: "example", slug: "2005-hmmt-february-combinatorics-1",
-      title: "Characterise, then count without omissions",
+      title: "Characterize, then count without omissions",
       solution: String.raw`__The worst answer sheet.__ Fix a key with $k$ answers "true". An answer sheet with five "true" and five "false" scores a point for each agreement. To score as little as possible, it puts its "true" answers on the key's "false" questions, $\min(5,10-k)$ of them, and its "false" answers on the key's "true" questions, $\min(5,k)$ of them. The rest agree. The lowest score is
 $$\bigl(5-\min(5,10-k)\bigr)+\bigl(5-\min(5,k)\bigr)=|k-5|.$$
 
@@ -663,7 +663,7 @@ So the least $n$ is $45$.`
     },
     "p-gimy26": {
       kind: "practice", slug: "2026-girls-in-math-at-yale-individual-5",
-      answer: "9900", prompt: "Enter N + M.",
+      answer: "9900", prompt: "Enter $N+M$.",
       solution: String.raw`__The minimum.__ Order $A$ as $a_1<\dots<a_{99}$. The differences $a_1-a_{99}<a_1-a_{98}<\dots<a_1-a_1=0<a_2-a_1<\dots<a_{99}-a_1$ are $197$ different numbers, so $|A-A|\ge197$; and $A=\{1,\dots,99\}$ gives exactly the $197$ numbers $-98,\dots,98$. So $N=197$.
 
 __The maximum.__ $A-A$ contains $0$ and at most $99\cdot98$ other differences $a_i-a_j$ with $i\ne j$, so $|A-A|\le9703$. For $A=\{1,2,4,\dots,2^{98}\}$ all these differences are different: $2^i-2^j$ determines $i$ and $j$ (its binary form). So $M=9703$, and $N+M=9900$.`
@@ -689,7 +689,7 @@ The values of $a+b$ are all different, since the values of $a$ are less than $6$
     },
     "p-rooks": {
       kind: "practice", slug: "2023-hmmt-november-general-5",
-      answer: "14", prompt: "Enter the maximum k.",
+      answer: "14", prompt: "Enter the maximum $k$.",
       solution: String.raw`__The bound.__ Along a row, rooks that see each other must have different colors, so the colors alternate. A row with $b$ black rooks therefore holds at most $b+1$ white ones. Summing over the $8$ rows, $k\le6+8=14$.
 
 __The construction.__ Put the black rooks on the diagonal at $(i,i)$ for $i=2,\dots,7$ (row, column). In each of rows $2$ to $7$ put a white rook on each side of the black one, at $(i,i-1)$ and $(i,i+1)$, and add white rooks at $(1,2)$ and $(8,7)$. Rows $2$ to $7$ read white, black, white, and rows $1$ and $8$ hold one rook. Column $j$ for $2\le j\le7$ holds a white rook in row $j-1$, the black one in row $j$ and a white rook in row $j+1$; columns $1$ and $8$ hold one white rook each. So every rook sees only rooks of the other color, and there are $12+2=14$ white rooks, so the maximum is $14$.`
@@ -849,7 +849,7 @@ Let $g(v)$ count the allowed sets inside the part of the tree below $v$ that con
     },
     "r-jokers": {
       kind: "practice", slug: "2021-hmmt-november-general-6",
-      answer: "1003", prompt: "Enter 100m + n.",
+      answer: "1003", prompt: "Enter $100m+n$.",
       solution: String.raw`Mario ends holding one complete joker pair. By linearity, the expected number of complete pairs is $1+7p$, where $p$ is the probability that a given number pair, say $a,a$, is complete when he stops.
 
 Only the relative order of $a,a$ and the four jokers $x,x,y,y$ matters. Among the $6$ equally likely orders of the jokers, $xxyy$ and $yyxx$ stop at the second joker and the other $4$ at the third. Independently, the positions of the two $a$'s among the six cards are equally likely, and both precede the $k$th joker with probability $\binom{k+1}2\big/\binom62$: $\frac3{15}$ for $k=2$ and $\frac6{15}$ for $k=3$. So
@@ -901,7 +901,7 @@ __The sum.__ The balanced strings have $k$ ones in the $4$ odd places and $k$ in
     },
     "ch-mmaths": {
       kind: "practice", slug: "2015-mmaths-individual-11",
-      answer: "11", prompt: "Enter n.",
+      answer: "11", prompt: "Enter $n$.",
       hints: [String.raw`Color the coins with three colors so that every three mutually adjacent coins have different colors, and follow the number of heads of each color.`, String.raw`For the converse, a triangle with $n+3$ coins on a side is a triangle with $n$ on a side and three more rows, and three rows can be cut into triangles of $3$ and of $6$ coins.`],
       solution: String.raw`__Necessity.__ Color the coin in row $r$ and place $c$ with color $(c-2r)\bmod3$; three mutually adjacent coins get three different colors. A move turns one coin of each color, so it changes each color's number of heads by $\pm1$, and the parities of the differences between these numbers never change. At the start the heads are the color classes; at the end there are none. So the three classes must have sizes of the same parity. For $n\equiv1\pmod3$ the sizes are $t+1,t,t$, and the goal is impossible. For $n\equiv0,2\pmod3$ the three sizes are equal.
 
@@ -924,7 +924,7 @@ So $c_1\le24$. It is reached: let $A,B,C$ take places $(1,4,3)$ from judges $1$â
     },
     "ch-aime87": {
       kind: "practice", slug: "1987-aime-13",
-      answer: "931", prompt: "Enter p + q.",
+      answer: "931", prompt: "Enter $p+q$.",
       solution: String.raw`In one bubble pass, a term moves right exactly while it is larger than the term it is compared with, and it is the largest term seen so far while it moves.
 
 So the term starting at place $20$ ends at place $30$ exactly when: it is larger than $r_1,\dots,r_{19}$ (so that when its turn comes it is carried along; if a larger earlier term existed, that term would be the one carried past place $20$); it is larger than $r_{21},\dots,r_{30}$ (so it is carried to place $30$); and it is smaller than $r_{31}$ (so it stops there). In other words, among $r_1,\dots,r_{31}$ the largest is $r_{31}$ and the second largest is $r_{20}$.

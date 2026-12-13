@@ -297,7 +297,7 @@ __Both ends occur.__ Equality needs $a=b$. At $c=-2$, $a=b=2$: $4+4+4=12$. At $c
     },
     "p-pumac18": {
       kind: "practice", slug: "2018-pumac-division-a-algebra-4",
-      answer: "199", prompt: "Enter p + q.",
+      answer: "199", prompt: "Enter $p+q$.",
       solution: String.raw`__Group.__ $ab+bc+cd+da=(a+c)(b+d)$. With $s=a+c$ and $t=b+d$: $s+t=17$ and $st=46$.
 
 __Bound each pair.__ By the quadratic-mean form, $a^2+c^2\ge\frac{s^2}2$ and $b^2+d^2\ge\frac{t^2}2$, so
@@ -306,7 +306,7 @@ Equality needs $a=c=\frac s2$ and $b=d=\frac t2$, where $s,t$ are the roots of $
     },
     "p-pumac14": {
       kind: "practice", slug: "2014-pumac-division-a-algebra-5",
-      answer: "28", prompt: "Enter M + 10m.",
+      answer: "28", prompt: "Enter $M+10m$.",
       solution: String.raw`Let $s=x+y+z$. Then $x^2+y^2+z^2=4s$ and $xy+yz+zx=\frac{s^2-4s}2$.
 
 __Which $s$ occur.__ By the quadratic-mean form, $4s=x^2+y^2+z^2\ge\frac{s^2}3$, so $0\le s\le12$. Every $s$ in this interval occurs: the sphere $x^2+y^2+z^2=4s$ meets the plane $x+y+z=s$, since the plane's nearest point $\left(\frac s3,\frac s3,\frac s3\right)$ is at squared distance $\frac{s^2}3\le4s$ from the origin.
@@ -321,7 +321,7 @@ __The range.__ $\frac{s^2-4s}2=\frac{(s-2)^2-4}2$ on $[0,12]$ runs from $-2$ (at
     "p-pumac13": {
       kind: "practice", slug: "2013-pumac-division-a-algebra-5",
       hints: [String.raw`Write the condition in terms of $S=x+y+z=25-w$ and a sum of squares. Which shifts of $y$ and $z$ remove the terms $2y+2z$?`],
-      answer: "27", prompt: "Enter w1 + w2.",
+      answer: "27", prompt: "Enter $w_1+w_2$.",
       solution: String.raw`__Rewrite.__ Let $S=x+y+z=25-w$. Since $xy+yz+zx=\frac{S^2-(x^2+y^2+z^2)}2$, the condition becomes
 $$x^2+y^2+z^2+4y+4z=S^2+2wS-386,$$
 that is, $x^2+(y+2)^2+(z+2)^2=S^2+2wS-378$.
@@ -512,7 +512,7 @@ __One equality point.__ The first step needs $\left(\sqrt2x,\sqrt3y\right)$ to b
     "ex-hmmt13": {
       kind: "example", slug: "2013-hmmt-november-general-7",
       title: "Finding the split from the equality case",
-      solution: String.raw`__Guess the equality point.__ The inequality is symmetric under $a\leftrightarrow d$, $b\leftrightarrow c$, so try $a=d$ and $b=c$. Then it reads $2a^2+2b^2\ge2ab+\lambda b^2$. With $a=1$, $b=2$ this gives $10\ge4+4\lambda$, so $\lambda\le\frac32$; this choice will turn out to be the equality point.
+      solution: String.raw`__Guess the equality point.__ The inequality is symmetric under $a\leftrightarrow d$, $b\leftrightarrow c$, so try $a=d$ and $b=c$. Then it reads $2a^2-2ab+2b^2\ge\lambda b^2$. For fixed $b$ the left side is smallest at $a=\frac b2$, where it is $\frac32b^2$, so $\lambda\le\frac32$. At $a=1$, $b=2$, for example, the inequality reads $10\ge4+4\lambda$: the point $(1,2,2,1)$ is where $\lambda=\frac32$ would be an equality.
 
 __Split to match it.__ To have equality at $(1,2,2,1)$, pair $a^2$ with a quarter of $b^2$, and $d^2$ with a quarter of $c^2$:
 $$\begin{gathered}a^2+\tfrac14b^2\ge ab,\qquad d^2+\tfrac14c^2\ge cd,\\\tfrac34\left(b^2+c^2\right)\ge\tfrac32bc.\end{gathered}$$
@@ -573,7 +573,7 @@ So $u=1$, $v=2$, $w=3$: $x=2$, $y=6$, $z=12$, the only solution, and $x+2y+3z=50
     },
     "r-pumac17": {
       kind: "practice", slug: "2017-pumac-division-a-algebra-3",
-      answer: "16", prompt: "Enter p + q.",
+      answer: "16", prompt: "Enter $p+q$.",
       solution: String.raw`Let the common value of the logarithms be $t$: $3a=8^t$, $3b=27^t$, $3c=125^t$ and $a+b+c=30^t$. So $2^{3t}+3^{3t}+5^{3t}=3\cdot30^t$: the arithmetic mean of $2^{3t},3^{3t},5^{3t}$ equals their geometric mean $30^t$. By AM–GM's equality case $2^t=3^t=5^t$, so $t=0$ and $a=b=c=\frac13$. The only triple gives $a+3b+9c=\frac{13}3$, and $p+q=16$.`
     },
     "r-utah17": {
@@ -617,7 +617,7 @@ So $u=1$, $v=2$, $w=3$: $x=2$, $y=6$, $z=12$, the only solution, and $x+2y+3z=50
     "ch-pumac14": {
       kind: "practice", slug: "2014-pumac-division-a-algebra-7",
       hints: [String.raw`For $t>0$, AM–GM on $u^3,t^3,t^3$ gives $u^3\ge3t^2u-2t^3$. Use it for each of $x$, $y$, $z$ with its own $t$.`, String.raw`Choose the three values of $t$ so that the coefficients of $x$, $y$, $z$ are in the ratio $2:1:3$, and so that equality happens at a point of the surface.`],
-      answer: "35", prompt: "Enter k^n + n.",
+      answer: "35", prompt: "Enter $k^n+n$.",
       solution: String.raw`__Tangent bounds.__ For $t>0$, AM–GM on $u^3,t^3,t^3$ gives $u^3+2t^3\ge3t^2u$, with equality at $u=t$. With values $a,b,c$ for $x,y,z$:
 $$\begin{aligned}&x^3+2y^3+6z^3\\&\quad\ge3a^2x+6b^2y+18c^2z-2\left(a^3+2b^3+6c^3\right).\end{aligned}$$
 __Choose the values.__ Take $3a^2=2\mu$, $6b^2=\mu$, $18c^2=3\mu$, so that the linear part is $\mu(2x+y+3z)$, and choose $\mu$ so that $a^3+2b^3+6c^3=1$, so that equality happens on the surface. Then
@@ -629,7 +629,7 @@ __Compute $\mu$.__ $a=\sqrt{\frac{2\mu}3}$ and $b=c=\sqrt{\frac\mu6}$, so $a^3+2
     "ch-pumac21": {
       kind: "practice", slug: "2021-pumac-division-a-algebra-4",
       hints: [String.raw`Call the roots $\frac rq$, $r$, $rq$. Write $\lvert p(-1)\rvert$ in terms of $r$ alone.`],
-      answer: "2224", prompt: "Enter m + n.",
+      answer: "2224", prompt: "Enter $m+n$.",
       solution: String.raw`__One variable.__ Let the roots be $\frac rq$, $r$, $rq$ with $r,q>0$; their sum is $r\left(q+1+\frac1q\right)=10$. Since $p(x)=(x-\frac rq)(x-r)(x-rq)$,
 $$\begin{aligned}\lvert p(-1)\rvert&=\left(1+\tfrac rq\right)(1+r)(1+rq)\\&=1+10+10r+r^3,\end{aligned}$$
 because the pairwise products add up to $\frac{r^2}q+r^2q+r^2=r\cdot10$ and the product of the roots is $r^3$.

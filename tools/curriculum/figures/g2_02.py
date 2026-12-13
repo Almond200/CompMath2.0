@@ -197,7 +197,7 @@ keep(f)
 
 # Example: two secants, PA = 4, AB = 5, PC = 3; CD = 9.
 P = (0, 0); u1, u2 = deg(14), deg(-16)
-# the centre c satisfies c.u1 = 6.5 and c.u2 = 7.5 (the chords' midpoints), and |c|^2 - R^2 = 36
+# the center c satisfies c.u1 = 6.5 and c.u2 = 7.5 (the chords' midpoints), and |c|^2 - R^2 = 36
 det = u1[0] * u2[1] - u1[1] * u2[0]
 c = ((6.5 * u2[1] - 7.5 * u1[1]) / det, (7.5 * u1[0] - 6.5 * u2[0]) / det); R = math.sqrt(dot(c, c) - 36)
 A, B, C, D = pt(P, u1, 4), pt(P, u1, 9), pt(P, u2, 3), pt(P, u2, 12)

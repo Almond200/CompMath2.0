@@ -177,7 +177,7 @@ Let $p$ be prime and $k\ge1$. Then
 $$1^k+2^k+\dots+(p-1)^k\equiv\begin{cases}-1&\text{if }(p-1)\mid k,\\0&\text{otherwise}\end{cases}\pmod p.$$
 :::
 
-__Proof.__ If $(p-1)\mid k$, each term is $1$ by Fermat and there are $p-1\equiv-1$ of them. Otherwise take a primitive root $g$; then $g^k\not\equiv1$. Multiplying the residues $1,\dots,p-1$ by $g$ only reorders them, so the sum $S$ satisfies $g^kS\equiv S$, that is $\left(g^k-1\right)S\equiv0$, and cancelling the unit $g^k-1$ gives $S\equiv0$.
+__Proof.__ If $(p-1)\mid k$, each term is $1$ by Fermat and there are $p-1\equiv-1$ of them. Otherwise take a primitive root $g$; then $g^k\not\equiv1$. Multiplying the residues $1,\dots,p-1$ by $g$ only reorders them, so the sum $S$ satisfies $g^kS\equiv S$, that is $\left(g^k-1\right)S\equiv0$, and canceling the unit $g^k-1$ gives $S\equiv0$.
 
 ### Practice
 
@@ -285,7 +285,7 @@ The exponent is $\sum_{k=1}^{39}(k+1)=2+3+\dots+40=819$, which is odd. So the pr
     "p-utah18": {
       kind: "practice", slug: "2018-utah-state-math-contest-senior-17",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$19$ is prime, so $18!\equiv-1\equiv18\pmod{19}$. Choice (E).`
+      solution: String.raw`$19$ is prime, so $18!\equiv-1\equiv18\pmod{19}$. Choice (e).`
     },
     "p-15fact": {
       kind: "practice",
@@ -335,7 +335,7 @@ So the four smallest prime divisors are $5,13,31,479$, with sum $528$. Writing $
     },
     "p-pumac10": {
       kind: "practice", slug: "2010-pumac-division-b-algebra-2",
-      answer: "19", prompt: "Enter q.",
+      answer: "19", prompt: "Enter $q$.",
       solution: String.raw`$n^2+n+1$ is odd, so $q\ne2$. If $q=3$, $n=1$ works. For $q>3$, $q\mid n^2+n+1$ gives $n^3-1=(n-1)\left(n^2+n+1\right)\equiv0$ with $n\not\equiv1$ (else $q\mid3$), so $\operatorname{ord}_q(n)=3$ and $3\mid q-1$. That rules out $5,11,17$. The primes $\equiv1\pmod3$ do work: $q=7$ with $n=2$, $q=13$ with $n=3$, $q=19$ with $n=7$ ($57=3\cdot19$). So the primes in order are $3,7,13,19,\dots$ and the fourth is $19$.`
     },
     "p-ordpow": {
@@ -404,7 +404,7 @@ If the right side had been $2$ (index $1$), then $3t\equiv1\pmod{12}$ would have
     "ex-smt21": {
       kind: "example", slug: "2021-smt-number-theory-2",
       title: "Counting roots before finding them",
-      solution: String.raw`Reduce the coefficients modulo $13$: $30\equiv4$, $143=11\cdot13\equiv0$, $117=9\cdot13\equiv0$, $-56\equiv-56+65=9$. The condition is $4n^3+9\equiv0$, that is $4n^3\equiv-9\equiv4$, and cancelling the unit $4$: $n^3\equiv1\pmod{13}$.
+      solution: String.raw`Reduce the coefficients modulo $13$: $30\equiv4$, $143=11\cdot13\equiv0$, $117=9\cdot13\equiv0$, $-56\equiv-56+65=9$. The condition is $4n^3+9\equiv0$, that is $4n^3\equiv-9\equiv4$, and canceling the unit $4$: $n^3\equiv1\pmod{13}$.
 
 By {{ref:thm-kth}} this has $\gcd(3,12)=3$ solutions. One is $n=1$, and $3^3=27\equiv1$ gives another; its square $9$ is the third. So $n\equiv1,3,9\pmod{13}$.
 
@@ -570,7 +570,7 @@ So the $n$ that work are those with $n+1$ and $2n+3$ both prime. For $51\le n+1\
     },
     "ch-smt21nt10": {
       kind: "practice", slug: "2021-smt-number-theory-10",
-      answer: "161", prompt: "Enter n.",
+      answer: "161", prompt: "Enter $n$.",
       hints: [String.raw`If an odd prime $q$ divides $n^{44}+1$, what can $\operatorname{ord}_q(n)$ be?`],
       solution: String.raw`__Which primes.__ If an odd prime $q\mid n^{44}+1$, then $n^{88}\equiv1$ and $n^{44}\equiv-1$, so $\operatorname{ord}_q(n)$ divides $88$ but not $44$: $8\mid\operatorname{ord}_q(n)$, hence $8\mid q-1$. The primes below $44$ with $8\mid q-1$ are $17$ and $41$, so the only primes below $44$ that can divide $n^{44}+1$ are $2$, $17$ and $41$. Three of them must, so $n$ is odd and $17$ and $41$ both divide $n^{44}+1$. Since $\gcd(88,16)=\gcd(88,40)=8$, the order is exactly $8$ in both cases: $n^4\equiv-1$ modulo $17$ and modulo $41$.
 

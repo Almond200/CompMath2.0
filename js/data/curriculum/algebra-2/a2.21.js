@@ -114,7 +114,7 @@ __Proof.__ Let $\mathbf u=(p,r)$ and $\mathbf v=(q,s)$. Then $A\mathbf u=(ap+br,
 $$\begin{aligned}\det(A\mathbf u,A\mathbf v)&=(ap+br)(cq+ds)\\&\quad-(aq+bs)(cp+dr)\\&=ad(ps-qr)+bc(rq-sp)\\&=(ad-bc)(ps-qr),\end{aligned}$$
 since the terms $acpq$ and $bdrs$ cancel. A triangle with vertices $P$, $Q$, $R$ goes to the triangle $AP$, $AQ$, $AR$, whose sides from $AP$ are $A(Q-P)$ and $A(R-P)$. By G2.13.4 its signed area is $\frac12\det\big(A(Q-P),A(R-P)\big)=\det A\cdot\frac12\det(Q-P,R-P)$, which is the old signed area times $\det A$; the sign gives the direction of the vertices. A polygon is cut into triangles. If $\det A=0$, the two columns are parallel (G2.13.4), so every $A\mathbf v=x\,(a,c)+y\,(b,d)$ lies on the line through $\mathbf 0$ that contains them, or is $\mathbf 0$ if both columns are $\mathbf 0$. $\square$
 
-A region bounded by a curve, such as a disc, is approximated from inside and outside by polygons, so its area is multiplied by $|\det A|$ as well. This is the same assumption about area that is made for the disc.
+A region bounded by a curve, such as a disk, is approximated from inside and outside by polygons, so its area is multiplied by $|\det A|$ as well. This is the same assumption about area that is made for the disk.
 
 {{item:ex-ellipse}}
 
@@ -337,7 +337,7 @@ Bring the augmented matrix of a system in $n$ unknowns to echelon form, and let 
 
 __Proof.__ The row operations do not change the set of solutions. A row $0=c$ with $c\ne0$ cannot hold. Otherwise, work up from the last nonzero row. Each row determines its pivot unknown from the unknowns to its right, all of which are either free or already found, and it places no other condition on them. So every choice of the free unknowns extends in exactly one way. $\square$
 
-The number $r$ is the __rank__. Different sequences of row operations always give the same $r$, a fact we do not need: the count of solutions, which is what the theorem decides, does not depend on how we got there. For a square system, A2.21.7 shows that there is exactly one solution when the $3\times3$ determinant is not $0$. A system whose constants are all $0$ always has the solution $x=y=z=0$, so it has another solution exactly when $r<n$.
+The number $r$ is the __rank__. Different sequences of row operations always give the same $r$, a fact we do not need: the count of solutions, which is what the theorem decides, does not depend on how we got there. For a square system of three equations, A2.21.7 states that the $3\times3$ determinant decides the count: exactly one solution when it is not $0$, and otherwise none or infinitely many. A system whose constants are all $0$ always has the solution $x=y=z=0$, so it has another solution exactly when $r<n$.
 
 {{item:c-rank}}
 
@@ -379,7 +379,7 @@ Let $M$ be a $3\times3$ matrix, and $M^{\mathsf T}$ its __transpose__, whose row
 
 __Proof.__ The six products are the same whether they are listed by rows or by columns, and each keeps its sign, so (1) holds. Swapping two columns pairs the six products off, each with one of the opposite sign: swapping $\mathbf b$ and $\mathbf c$, for example, exchanges $a_1b_2c_3$ with $a_1b_3c_2$. This gives (2). Each product has exactly one factor from each column, so the determinant is a linear expression in the entries of any one column, which is (3). By (2), a matrix with two equal columns has a determinant equal to its own negative, so it is $0$. Then by (3), adding $k\mathbf b$ to $\mathbf a$ adds $k\det(\mathbf b,\mathbf b,\mathbf c)=0$, which is (4). For (5), each expansion is the same six products grouped by the entries of one row or column, with the signs read off the six-term formula. $\square$
 
-Two more facts are stated without proof. First, $\det(MN)=\det M\det N$, because $M$ and $N$ multiply volumes by their determinants and the composite multiplies them by both. Second, a $3\times3$ system $M\mathbf x=\mathbf b$ has exactly one solution when $\det M\ne0$. In that case $M^{-1}$ is $\frac1{\det M}$ times the matrix whose entry in row $i$ and column $j$ is the signed minor of the entry in row $j$ and column $i$, the __adjugate__. In the $2\times2$ case this is {{ref:thm-inv}}.
+Two more facts are stated without proof. First, $\det(MN)=\det M\det N$, because $M$ and $N$ multiply volumes by their determinants and the composite multiplies them by both. Second, a $3\times3$ system $M\mathbf x=\mathbf b$ has exactly one solution when $\det M\ne0$, and none or infinitely many when $\det M=0$, as for two unknowns ({{ref:thm-sys}}). When $\det M\ne0$, $M^{-1}$ is $\frac1{\det M}$ times the matrix whose entry in row $i$ and column $j$ is the signed minor of the entry in row $j$ and column $i$, the __adjugate__. In the $2\times2$ case this is {{ref:thm-inv}}.
 
 {{item:ex-col06}}
 
@@ -491,7 +491,7 @@ Comparing entries: $a=a+c$ gives $c=0$; $a+b=b+d$ gives $a=d$; the others then a
       kind: "example",
       title: "The area of an ellipse",
       problem: String.raw`Find the area enclosed by the ellipse $\dfrac{x^2}9+\dfrac{y^2}4=1$.`,
-      solution: String.raw`The map $(u,v)\mapsto(3u,2v)$, with matrix $\begin{pmatrix}3&0\\0&2\end{pmatrix}$, sends the unit disc onto the region: $(x,y)=(3u,2v)$ satisfies $\frac{x^2}9+\frac{y^2}4=u^2+v^2\le1$ exactly when $(u,v)$ is in the disc. By {{ref:thm-area}} the area is $|\det|\cdot\pi=6\pi$. In the same way, an ellipse with semi-axes $a$ and $b$ encloses the area $\pi ab$.`
+      solution: String.raw`The map $(u,v)\mapsto(3u,2v)$, with matrix $\begin{pmatrix}3&0\\0&2\end{pmatrix}$, sends the unit disk onto the region: $(x,y)=(3u,2v)$ satisfies $\frac{x^2}9+\frac{y^2}4=u^2+v^2\le1$ exactly when $(u,v)$ is in the disk. By {{ref:thm-area}} the area is $|\det|\cdot\pi=6\pi$. In the same way, an ellipse with semi-axes $a$ and $b$ encloses the area $\pi ab$.`
     },
     "ex-amc09": {
       kind: "example", slug: "2009-amc-12b-22",
@@ -749,7 +749,7 @@ since $\cos^2\theta=\frac12$ when $\cos2\theta=0$.`
       kind: "practice",
       problem: String.raw`The system $x+ky+z=0$, $kx+y+z=0$, $x+y+kz=0$ has a solution other than $x=y=z=0$. Find the sum of all possible values of $k$.`,
       answer: "-1",
-      solution: String.raw`A nonzero solution exists exactly when the determinant is $0$ (A2.21.6). Expanding along the first row,
+      solution: String.raw`The constants are all $0$, so a nonzero solution exists exactly when the solution is not unique, that is when the determinant is $0$ (A2.21.6 and A2.21.7). Expanding along the first row,
 $$\begin{aligned}\det&=1\cdot(k-1)-k(k^2-1)+1\cdot(k-1)\\&=(k-1)(2-k^2-k)=-(k-1)^2(k+2).\end{aligned}$$
 So $k=1$ or $k=-2$, and their sum is $-1$. For $k=1$ all three equations are $x+y+z=0$; for $k=-2$, $(1,1,1)$ is a solution.`
     },

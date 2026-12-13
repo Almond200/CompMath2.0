@@ -162,7 +162,7 @@ def fold(t, L): t = t % (2 * L); return t if t <= L else 2 * L - t
 real = [(fold(t, 4), fold(t, 3)) for t in [12 * i / 600 for i in range(601)]]
 assert close(real[-1][0], 4) and close(real[-1][1], 0)
 f = Fig("billiard", "Copies of the 4 by 3 box tiling the plane by reflection; the straight line from the corner 0, 0 to 12, 12 crosses five tile edges; in the original box, the bouncing path",
-        "Reflected copies of the box (dashed) turn the bouncing path into the straight segment from $(0,0)$ to $(12,12)$ (heavy), which crosses $5$ tile edges before reaching a corner. Folded back into the box, it is the bouncing path (second colour).",
+        "Reflected copies of the box (dashed) turn the bouncing path into the straight segment from $(0,0)$ to $(12,12)$ (heavy), which crosses $5$ tile edges before reaching a corner. Folded back into the box, it is the bouncing path (second color).",
         (-0.78, 3.42, -0.78, 3.42), width=300)
 for x in (0, 4, 8, 12): f.seg(S((x, 0), k), S((x, 12), k), "aux")
 for y in (0, 3, 6, 9, 12): f.seg(S((0, y), k), S((12, y), k), "aux")

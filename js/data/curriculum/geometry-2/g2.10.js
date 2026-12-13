@@ -21,7 +21,7 @@ Chapter G2.9 described curves by equations in $x$ and $y$, a description of wher
   },
   sections: {
     "G2.10.1": {
-      body: String.raw`A __parametrization__ is a pair of functions $x(t)$, $y(t)$ on an interval of values of $t$. As $t$ runs through the interval, the point $(x(t),y(t))$ moves and traces a curve. The curve is a set of points; the parametrization is a way of travelling along it, and the same curve can be travelled in many ways.
+      body: String.raw`A __parametrization__ is a pair of functions $x(t)$, $y(t)$ on an interval of values of $t$. As $t$ runs through the interval, the point $(x(t),y(t))$ moves and traces a curve. The curve is a set of points; the parametrization is a way of traveling along it, and the same curve can be traveled in many ways.
 
 To see what $x=2\cos t$, $y=3\sin t$ traces, make a table. At $t=0$ the point is $(2,0)$; at $t=\frac\pi2$ it is $(0,3)$; at $t=\pi$, $(-2,0)$; at $t=\frac{3\pi}2$, $(0,-3)$; and in between it moves smoothly ({{ref:fig:param-ellipse}}). The table suggests an oval, and the identity $\cos^2t+\sin^2t=1$ confirms it: $\left(\frac x2\right)^2+\left(\frac y3\right)^2=1$, an ellipse.
 
@@ -194,7 +194,7 @@ Swept regions also arise from moving figures, a disk rolling along a path or a r
   close: {
     body: String.raw`### What this chapter established
 
-A parametrization $(x(t),y(t))$ describes a curve together with a way of travelling along it. Eliminating the parameter gives an equation whose graph may be larger than the curve, so the range of the coordinates, the direction and the number of passes must be read from the parametrization. Lines are $P_0+t(P_1-P_0)$, with $0\le t\le1$ the segment; crossing paths are not collisions. Circles and ellipses are $(h+r\cos t,k+r\sin t)$ and $(a\cos t,b\sin t)$, and $a\cos t+b\sin t=R\cos(t-\varphi)$ with $R=\sqrt{a^2+b^2}$, which is a projection. The circle also has the rational parametrization $\left(\frac{1-u^2}{1+u^2},\frac{2u}{1+u^2}\right)$. Two moving objects reduce to one by relative motion, and their squared distance is a quadratic in time; a bouncing motion is followed one coordinate at a time, or unfolded into a straight one. A family of lines sweeps a region whose edge is found by a zero discriminant in the family parameter, or by an inequality.
+A parametrization $(x(t),y(t))$ describes a curve together with a way of traveling along it. Eliminating the parameter gives an equation whose graph may be larger than the curve, so the range of the coordinates, the direction and the number of passes must be read from the parametrization. Lines are $P_0+t(P_1-P_0)$, with $0\le t\le1$ the segment; crossing paths are not collisions. Circles and ellipses are $(h+r\cos t,k+r\sin t)$ and $(a\cos t,b\sin t)$, and $a\cos t+b\sin t=R\cos(t-\varphi)$ with $R=\sqrt{a^2+b^2}$, which is a projection. The circle also has the rational parametrization $\left(\frac{1-u^2}{1+u^2},\frac{2u}{1+u^2}\right)$. Two moving objects reduce to one by relative motion, and their squared distance is a quadratic in time; a bouncing motion is followed one coordinate at a time, or unfolded into a straight one. A family of lines sweeps a region whose edge is found by a zero discriminant in the family parameter, or by an inequality.
 
 ### Signals to look for
 
@@ -241,7 +241,7 @@ an ellipse centered at $(5,-4)$ with semi-axes $20$ and $10$, choice (b). Every 
       problem: String.raw`Describe the curve $x=\cos t$, $y=\cos2t$, for all real $t$, and compare it with $x=s$, $y=2s^2-1$.`,
       solution: String.raw`The double-angle formula $\cos2t=2\cos^2t-1$ eliminates $t$: every point satisfies $y=2x^2-1$, a parabola. But $x=\cos t$ is always between $-1$ and $1$, so only the arc of the parabola with $-1\le x\le1$ is reached ({{ref:fig:cos2t}}). As $t$ runs from $0$ to $\pi$, $x$ decreases from $1$ to $-1$ and the point slides along the arc from $(1,1)$ through $(0,-1)$ to $(-1,1)$; from $\pi$ to $2\pi$ it slides back. Every point of the arc is visited twice in each period, except the ends.
 
-The parametrization $x=s$, $y=2s^2-1$ traces the whole parabola, once, left to right. Same equation, different curves: one is an arc travelled back and forth, the other the full parabola travelled once. An answer obtained from the equation alone (a lowest point, an intersection) must be checked against the range of $x$ that the parametrization allows.`
+The parametrization $x=s$, $y=2s^2-1$ traces the whole parabola, once, left to right. Same equation, different curves: one is an arc traveled back and forth, the other the full parabola traveled once. An answer obtained from the equation alone (a lowest point, an intersection) must be checked against the range of $x$ that the parametrization allows.`
     },
     "c-restrict": {
       kind: "checkpoint",
@@ -295,7 +295,7 @@ Writing both motions as parametrized points, Rob at $(0,5)+\frac{2t}{\sqrt5}(1,2
     "p-near": {
       kind: "practice",
       problem: String.raw`The point $P(t)=(2+3t,\,1-t)$ moves along a line. At what time $t$ is it closest to the origin?`,
-      answer: "-1/2", prompt: "Enter t.",
+      answer: "-1/2", prompt: "Enter $t$.",
       solution: String.raw`$|P(t)|^2=(2+3t)^2+(1-t)^2=10t^2+10t+5$, a quadratic with vertex at $t=-\frac12$. (At that moment $P=\left(\frac12,\frac32\right)$, and its direction $(3,-1)$ is perpendicular to $P$, as it must be at the closest point.)`
     },
     "p-cross": {
@@ -347,7 +347,7 @@ The parametrization by $\theta$ did two jobs: it turned the time into an angle, 
     "ex-cusp": {
       kind: "example",
       title: "A curve with a corner",
-      problem: String.raw`Describe the curve $x=t^2$, $y=t^3$: its equation, which points are reached, and how it is travelled.`,
+      problem: String.raw`Describe the curve $x=t^2$, $y=t^3$: its equation, which points are reached, and how it is traveled.`,
       solution: String.raw`Eliminating, $y^2=x^3$. Every point of this graph has $x\ge0$, and every point with $x\ge0$ on it is reached exactly once: from $(x,y)$, take $t=y^{1/3}$, which gives $t^2=y^{2/3}=x$ because $y^2=x^3$.
 
 For $t<0$ the point is below the $x$-axis, and as $t$ increases toward $0$ it moves up toward the origin; for $t>0$ it moves away above the axis. Near the origin $y$ is much smaller than $x$ (as $|y|=x^{3/2}$), so both halves arrive flat along the $x$-axis, and the curve has a cusp there ({{ref:fig:cusp}}).
@@ -379,13 +379,13 @@ Unlike the arc of the parabola in {{ref:ex-cos2t}}, nothing here is traced twice
     "p-cusp": {
       kind: "practice",
       problem: String.raw`On the curve $x=t^2$, $y=t^3$, which value of $t$ gives the point $(4,-8)$?`,
-      answer: "-2", prompt: "Enter t.",
+      answer: "-2", prompt: "Enter $t$.",
       solution: String.raw`$t^3=-8$ forces $t=-2$, and then $t^2=4$, as needed. (The $x$-coordinate alone would allow $t=\pm2$; the $y$-coordinate decides.)`
     },
     "p-loop": {
       kind: "practice",
       problem: String.raw`The curve $x=t^2-3$, $y=t^3-3t$ passes through one point twice, at two different values of $t$. Find the positive one.`,
-      answer: "sqrt(3)", prompt: "Enter the positive value of t.",
+      answer: "sqrt(3)", prompt: "Enter the positive value of $t$.",
       solution: String.raw`Two values $t\ne s$ give the same point when $t^2-3=s^2-3$ and $t^3-3t=s^3-3s$. The first forces $s=-t$, and then the second says $t^3-3t=-(t^3-3t)$, so $t^3=3t$ and $t=\pm\sqrt3$. The point is the origin, reached at $t=-\sqrt3$ and again at $t=\sqrt3$: between those times the curve runs around a loop. Elimination gives $y^2=x^2(x+3)$, which shows nothing about when the point is visited.`
     },
     "ex-aime97": {
@@ -407,7 +407,7 @@ The roots were never needed: the midpoint of the two times is the vertex of the 
 
 Before then $x$ reaches a wall at $t=4$ and $t=8$, and $y$ at $t=3$, $6$ and $9$; these five times are different, so the ball bounces $5$ times.
 
-The same count has a picture. Instead of bouncing the ball, reflect the box: tile the plane with copies of it, each the mirror image of its neighbours. In the tiled plane ({{ref:fig:billiard}}) the ball moves on the straight line $(t,t)$, and a bounce becomes a crossing of a tile edge. The segment from $(0,0)$ to $(12,12)$ crosses the vertical lines $x=4$, $8$ and the horizontal lines $y=3$, $6$, $9$, and first reaches a tile corner at $(12,12)$. Unfolding a path by reflection returns in Chapter G2.12.
+The same count has a picture. Instead of bouncing the ball, reflect the box: tile the plane with copies of it, each the mirror image of its neighbors. In the tiled plane ({{ref:fig:billiard}}) the ball moves on the straight line $(t,t)$, and a bounce becomes a crossing of a tile edge. The segment from $(0,0)$ to $(12,12)$ crosses the vertical lines $x=4$, $8$ and the horizontal lines $y=3$, $6$, $9$, and first reaches a tile corner at $(12,12)$. Unfolding a path by reflection returns in Chapter G2.12.
 
 {{fig:billiard}}`
     },
@@ -436,7 +436,7 @@ Geometrically, the map $X\mapsto\frac{P+X}2$ halves every distance from $P$ (a d
     },
     "p-hmmt13": {
       kind: "practice", slug: "2013-hmmt-november-theme-3",
-      answer: "47/24", prompt: "Enter t.",
+      answer: "47/24", prompt: "Enter $t$.",
       solution: String.raw`The triangle has the right angle at $C$, with $\sin A=\frac45$ and $\sin B=\frac35$. After $t$ seconds the ants' triangle is $ABC$ minus three corner triangles. At $A$ the corner has sides $t$ (along $AB$) and $3-t$ (along $AC$, the ant from $C$ having walked $t$ toward $A$), so its area is $\frac12t(3-t)\cdot\frac45$. At $B$ it is $\frac12t(5-t)\cdot\frac35$ and at $C$ it is $\frac12t(4-t)$. The corners total $\frac12\left(\frac{47}5t-\frac{12}5t^2\right)$, a quadratic with vertex at $t=\frac{47}{24}$, where the corners are largest and the ants' triangle smallest. Since $\frac{47}{24}<3$, it is allowed.`
     },
     "p-chmmc16": {
@@ -473,7 +473,7 @@ The boundary $x^{2/3}+y^{2/3}=1$ (an __astroid__) touches every segment once and
     "p-parab": {
       kind: "practice",
       problem: String.raw`The lines $y=2ax-a^2$, for all real $a$, cover part of the plane. The points that lie on exactly one of them form a curve $y=f(x)$. Find $f(3)$.`,
-      answer: "9", prompt: "Enter f(3).",
+      answer: "9", prompt: "Enter $f(3)$.",
       solution: String.raw`The point $(x,y)$ is on the line with parameter $a$ when $a^2-2xa+y=0$. There is exactly one such $a$ when the discriminant $4x^2-4y$ is zero, that is, on $y=x^2$; so $f(3)=9$. Points below the parabola are on two lines, points above it on none, and the line with parameter $a$ touches the parabola at $(a,a^2)$: these are its tangent lines.`
     },
     "p-pumac12b": {
@@ -533,7 +533,7 @@ In each of the other four $45^\circ$ windows, between a corner's final position 
     "r-sincos": {
       kind: "practice",
       problem: String.raw`The point $\left(\sin t+\cos t,\,\sin t\cos t\right)$ moves on an arc of a parabola. What is the largest $x$-coordinate it reaches?`,
-      answer: "sqrt(2)", prompt: "Enter the largest x.",
+      answer: "sqrt(2)", prompt: "Enter the largest $x$.",
       solution: String.raw`$x^2=1+2\sin t\cos t=1+2y$, so the point is on $y=\frac{x^2-1}2$. But $x=\sqrt2\cos\left(t-\frac\pi4\right)$ ranges only over $\left[-\sqrt2,\sqrt2\right]$, so the largest $x$ is $\sqrt2$.`
     },
     "r-pumac20": {
@@ -591,7 +591,7 @@ __The equation.__ $8s+4\pi=2(8s-20+\pi)$ gives $s=5+\frac\pi4$, so $a+b+c=5+1+4=
       hints: [
         String.raw`Look at the quadrilateral $ABPC$. Which inequality relates its sides and diagonals, and when is it an equality?`
       ],
-      answer: "453", prompt: "Enter m + n.",
+      answer: "453", prompt: "Enter $m+n$.",
       solution: String.raw`By Ptolemy's inequality in quadrilateral $ABPC$, $PA\cdot BC\le PB\cdot AC+PC\cdot AB$, that is, $PA\le PB+PC$ (all sides equal), with equality exactly when $P$ is on the arc $BC$ of the circumcircle not containing $A$ (Chapter G2.5). So the curve is that arc, one third of a circle of radius $R=\frac{2025}{\sqrt3}=675\sqrt3$, with length $\frac{2\pi R}3=450\sqrt3\pi$. Then $m+n=453$.`
     },
     "ch-amc07": {

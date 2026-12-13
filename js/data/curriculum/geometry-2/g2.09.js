@@ -388,7 +388,7 @@ The equilateral triangle becomes a non-equilateral triangle in the ellipse, and 
     },
     "p-pumac12": {
       kind: "practice", slug: "2012-pumac-division-a-geometry-4",
-      answer: "21", prompt: "Enter a + b + c.",
+      answer: "21", prompt: "Enter $a+b+c$.",
       solution: String.raw`By symmetry the square is centered at the ellipse's center with sides parallel to the axes: vertices $(\pm2,\pm2)$, and the sides $x=\pm2$ pass through the foci, so $c=2$. The vertex $(2,2)$ is at distances $2$ and $\sqrt{16+4}=2\sqrt5$ from the foci, so $2a=2+2\sqrt5$ and $b^2=a^2-c^2=(1+\sqrt5)^2-4=2+2\sqrt5$. The minor axis squared is $4b^2=8+8\sqrt5$, and $a+b+c=8+8+5=21$.`
     },
     "c-empty": {
@@ -633,7 +633,7 @@ Rotating by the angle with $\tan\theta=3$ would also work, but the square roots 
       hints: [
         String.raw`What angle do the sides from $(0,1)$ make with the $y$-axis? Can the other two vertices be written with one unknown?`
       ],
-      answer: "937", prompt: "Enter m + n.",
+      answer: "937", prompt: "Enter $m+n$.",
       solution: String.raw`The other two vertices are $\left(\pm t,1-\sqrt3\,t\right)$, since the sides from $(0,1)$ make $30^\circ$ with the vertical altitude. On the ellipse: $t^2+4\left(1-\sqrt3t\right)^2=4$, so $13t^2=8\sqrt3t$ and $t=\frac{8\sqrt3}{13}$. The side is $2t$, with square $\frac{768}{169}$, and $m+n=937$.`
     },
     "r-hmmt00": {

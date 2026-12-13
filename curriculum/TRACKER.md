@@ -39,7 +39,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Algebra II — Advanced Algebra and Precalculus
 
-[Volume file](books/algebra-2/README.md) · 22 chapters · 128 concept sections (21 chapters and 123 sections in the app; A2.22 is shelved) · **Written as a volume (2026-12-12): all 21 core chapters at S4, with front and back matter and the Algebra II Review ([packet](packets/A2-review.md)). Batch 13 ([plan](batches/B13-algebra-ii-review.md)) finished the volume (second chapter pass, volume pass, technical review, supporting material); awaiting the owner's review, after which the chapters move to S5. A2.22 is deferred (D8). Preview only.**
+[Volume file](books/algebra-2/README.md) · 22 chapters · 128 concept sections (21 chapters and 123 sections in the app; A2.22 is shelved) · **Written as a volume (2026-12-12): all 21 core chapters at S4, with front and back matter and the Algebra II Review ([packet](packets/A2-review.md)). Batch 13 ([plan](batches/B13-algebra-ii-review.md)) finished the volume (second chapter pass, volume pass, technical review, supporting material); every chapter read in full by 2026-12-13 (B13 §7); awaiting the owner's review, after which the chapters move to S5. A2.22 is deferred (D8). Preview only.**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|

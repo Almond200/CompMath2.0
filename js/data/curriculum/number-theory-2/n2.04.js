@@ -353,7 +353,7 @@ Choice (B).`
     },
     "p-pumac10s": {
       kind: "practice", slug: "2010-pumac-division-a-number-theory-2",
-      answer: "12", prompt: "Enter n.",
+      answer: "12", prompt: "Enter $n$.",
       solution: String.raw`$\sigma(n)$ is a product of values $\sigma\left(p^e\right)=1+p+\dots+p^e$, one for each prime power of $n$, and each value is at least $3$. The values up to $28$ are $3,7,15$ (from $2,4,8$), $4,13$ (from $3,9$) and $p+1$ for the primes $5$ to $23$: $6,8,12,14,18,20,24$.
 
 The divisors of $28$ that are at least $3$ are $4,7,14,28$. Now $28$ is not a value, and $14=\sigma(13)$ would leave the factor $2$, which is not one. That leaves $28=4\cdot7=\sigma(3)\,\sigma\left(2^2\right)$, so $n=12$ is the only such $n$, and so the largest.`
@@ -568,7 +568,7 @@ The total is $600+2880=3480$.`
     },
     "r-hmmt21": {
       kind: "practice", slug: "2021-hmmt-february-algebra-and-number-theory-5",
-      answer: "1024", prompt: "Enter S/n.",
+      answer: "1024", prompt: "Enter $S/n$.",
       hints: [String.raw`Since $n$ is squarefree, each prime of $n$ goes into $x$, into $y$, or into neither. What does one prime contribute?`],
       solution: String.raw`$n$ is a product of distinct primes, and $xy\mid n$ means each prime $p\mid n$ divides $x$, or $y$, or neither (not both). The term $\varphi(x)y$ is a product of one factor per prime: $p-1$ if $p\mid x$, $p$ if $p\mid y$, $1$ otherwise. So
 $$S=\prod_{p\mid n}\big((p-1)+p+1\big)=\prod_{p\mid n}2p=2^{10}n,$$
@@ -592,7 +592,7 @@ $2023=7\cdot17^2$, so $f(2023)=(1-7)(1-17)=96$. Choice (B).`
     },
     "ch-pumac10": {
       kind: "practice", slug: "2010-pumac-division-a-number-theory-4",
-      answer: "1", prompt: "Enter n.",
+      answer: "1", prompt: "Enter $n$.",
       hints: [String.raw`Look at the exponent of the largest prime of $n$ in $n\varphi(n)$.`],
       solution: String.raw`Let $n>1$ and let $p$ be its largest prime, $p^e\,\|\,n$. In $\varphi(n)=\prod q^{f-1}(q-1)$, the factor $p^{e-1}$ is the only source of $p$: for the other primes $q<p$ of $n$, $q-1<p$. So $p$ appears in $n\varphi(n)$ with exponent $e+(e-1)=2e-1$, which is odd, and $n\varphi(n)$ is not a square.
 
@@ -621,7 +621,7 @@ each factor being $p$ (sent to $a$) plus $1$ (sent to $b$) plus $1$ (sent to $c$
     },
     "ch-chmmc21": {
       kind: "practice", slug: "2021-chmmc-individual-12",
-      answer: "2311", prompt: "Enter N.",
+      answer: "2311", prompt: "Enter $N$.",
       hints: [String.raw`$\varphi(n)\ge484$ fails at $n=2310$. For larger $n$, bound $\frac{\varphi(n)}n$ below by the number of distinct primes of $n$.`],
       solution: String.raw`The condition is $\varphi(n)\ge484$. Since $\varphi(2310)=1\cdot2\cdot4\cdot6\cdot10=480$, $N>2310$. We show $\varphi(n)\ge484$ for all $n\ge2311$.
 

@@ -466,7 +466,7 @@ Base $10$ was a choice, not a requirement. Taking $\log_2$ instead gives $x+1=(x
     "p-takelogs": {
       kind: "practice",
       problem: String.raw`Real numbers $x$ and $y$ satisfy $2^x3^y=12$ and $3^x2^y=18$. Find $x$.`,
-      answer: "2", prompt: "Enter x.",
+      answer: "2", prompt: "Enter $x$.",
       solution: String.raw`Write $p=\log2$ and $q=\log3$. Since $12=2^2\cdot3$ and $18=2\cdot3^2$, taking common logarithms gives
 $$\begin{aligned}px+qy&=2p+q,\\ qx+py&=p+2q.\end{aligned}$$
 Adding, $(p+q)(x+y)=3(p+q)$, and $p+q=\log6\ne0$, so $x+y=3$. Subtracting the second from the first, $(p-q)(x-y)=p-q$, and $p-q=\log\frac23\ne0$, so $x-y=1$. Hence $x=2$ and $y=1$, and indeed $2^2\cdot3=12$ and $3^2\cdot2=18$.
@@ -498,7 +498,7 @@ The equation looked like one condition on three unknowns, which would leave many
     },
     "p-lehigh99": {
       kind: "practice", slug: "1999-lehigh-math-contest-23",
-      answer: "7", prompt: "Enter n.",
+      answer: "7", prompt: "Enter $n$.",
       solution: String.raw`By the quotient law the left side is $\log\dfrac{225!}{223!}=\log(225\cdot224)=\log50400$. The right side is $\log\left(10\cdot n!\right)$. By {{ref:thm-one}}, $10\cdot n!=50400$, so $n!=5040=7!$, and $n=7$.`
     },
     "p-umd14": {
@@ -514,7 +514,7 @@ The equation looked like one condition on three unknowns, which would leave many
 $$x=2^{k-2},\qquad y=3^{k-3},\qquad x+y=6^k.$$
 The quantity asked for is $\dfrac1x+\dfrac1y=\dfrac{x+y}{xy}$, and $xy=2^{k-2}3^{k-3}=\dfrac{6^k}{4\cdot27}$. So
 $$\frac1x+\frac1y=\frac{6^k}{6^k/108}=108,$$
-choice (C). The value of $k$ is never needed; the problem asserts that such $x$ and $y$ exist.`
+choice (c). The value of $k$ is never needed; the problem asserts that such $x$ and $y$ exist.`
     },
     "p-amc22": {
       kind: "practice", slug: "2022-amc-12a-14",
@@ -608,7 +608,7 @@ choice (D).`
     },
     "p-aime20": {
       kind: "practice", slug: "2020-aime-ii-3",
-      answer: "103", prompt: "Enter m+n.",
+      answer: "103", prompt: "Enter $m+n$.",
       solution: String.raw`By {{ref:cor-cob}}, part 3, the equation is $\dfrac{20}x\log_23=\dfrac{2020}{x+3}\log_23$. Since $\log_23\ne0$, $20(x+3)=2020x$, so $x=\frac{60}{2000}=\frac3{100}$, and $m+n=103$.`
     },
     "r-umd97": {
@@ -650,7 +650,7 @@ choice (B).`
     },
     "r-aime23": {
       kind: "practice", slug: "2023-aime-i-2",
-      answer: "881", prompt: "Enter j+k.",
+      answer: "881", prompt: "Enter $j+k$.",
       solution: String.raw`Let $L=\log_bn$. The first equation is $\sqrt L=\frac L2$, so $L=0$ or $L=4$. The second is $bL=\log_bb+\log_bn=1+L$. With $L=0$ it reads $0=1$, so $L=4$ and $4b=5$, $b=\frac54$. Then $n=b^4=\frac{625}{256}$ and $j+k=881$.`
     },
     "r-proof": {
@@ -670,7 +670,7 @@ The sum is $343+121+5=469$.`
     },
     "r-aime24b": {
       kind: "practice", slug: "2024-aime-ii-4",
-      answer: "33", prompt: "Enter m+n.",
+      answer: "33", prompt: "Enter $m+n$.",
       solution: String.raw`Let $a=\log_2x$, $b=\log_2y$, $c=\log_2z$, and $s=a+b+c$. The equations are
 $$a-b-c=\tfrac12,\quad b-a-c=\tfrac13,\quad c-a-b=\tfrac14,$$
 and their sum is $-s=\frac{13}{12}$. Each equation is $2a-s=\frac12$ and so on, so $a=-\frac7{24}$, $b=-\frac38$, $c=-\frac5{12}$. Then $\log_2\left(x^4y^3z^2\right)=4a+3b+2c=-\frac76-\frac98-\frac56=-\frac{25}8$, the absolute value is $\frac{25}8$, and $m+n=33$.`
@@ -694,7 +694,7 @@ Cross-multiplying, $t^2+(a+b)t+ab=1+t$, that is, $t^2=1-ab$. Since $0<ab<1$, the
     "ch-aime22": {
       kind: "practice", slug: "2022-aime-ii-4",
       hints: [String.raw`How are the bases $20x$ and $2x$ related, and how are the arguments $22x$ and $202x$?`],
-      answer: "112", prompt: "Enter m+n.",
+      answer: "112", prompt: "Enter $m+n$.",
       solution: String.raw`Let $t$ be the common value. By the definition,
 $$(20x)^t=22x,\qquad (2x)^t=202x.$$
 Dividing the first by the second, $10^t=\dfrac{22}{202}=\dfrac{11}{101}$, so $t=\log_{10}\dfrac{11}{101}$, and $m+n=112$.
@@ -716,7 +716,7 @@ So $\log_5x=32+3-125=-90$, $\log_5y=81+3-125=-41$, $\log_5z=256+3-125=134$ (thei
     "ch-aime19": {
       kind: "practice", slug: "2019-aime-ii-6",
       hints: [String.raw`What does the second equation say about $x$ in terms of $\log x$?`],
-      answer: "216", prompt: "Enter b.",
+      answer: "216", prompt: "Enter $b$.",
       solution: String.raw`Let $y=\log x$ (base $b$), positive since $x>1$. The second equation says $x=y^{54}$, so $y=\log x=54\log y$. The first is $3\left(\frac12\log x+\log y\right)=56$, that is,
 $$3\left(\frac y2+\frac y{54}\right)=56.$$
 So $\frac{28y}{18}=56$, $y=36$, and $\log_b36=\frac{36}{54}=\frac23$. Hence $b^{2/3}=36$ and $b=36^{3/2}=216$.

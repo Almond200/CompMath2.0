@@ -2,9 +2,9 @@
 
 Every figure is computed from exact coordinates, never sketched, and follows one visual standard:
 
-- Roles. `given` (solid, the text's colour) is what the problem states; `aux` (dashed, muted) is a
-  construction the solution adds; `key` (the book's colour, heavier) is the relationship the figure
-  is about; `key2` (a second colour) is its partner, such as the second of two similar triangles.
+- Roles. `given` (solid, the text's color) is what the problem states; `aux` (dashed, muted) is a
+  construction the solution adds; `key` (the book's color, heavier) is the relationship the figure
+  is about; `key2` (a second color) is its partner, such as the second of two similar triangles.
   Fills `ff` and `ff2` shade the two partners.
 - Labels. Points are italic capitals; lengths and angle values are upright. A label is never placed
   by hand: `point`, `length` and `angle_label` give a preferred side, and the layout tries nearby
@@ -92,7 +92,7 @@ class Fig:
         self.segs.append(((x1, y1), (x2, y2)))
     def arrow(self, a, b, role="given", head=11):
         """A vector from a to b: the segment and an open arrowhead at b (two strokes, so it takes the
-        role's colour without a fill). Labels avoid both strokes."""
+        role's color without a fill). Labels avoid both strokes."""
         self.seg(a, b, role)
         (x1, y1), (x2, y2) = self.X(a), self.X(b)
         L = math.hypot(x2 - x1, y2 - y1); ux, uy = (x2 - x1) / L, (y2 - y1) / L
@@ -211,7 +211,7 @@ class Fig:
             for rad in radii:
                 for o in offsets:
                     a = pref + o; ux, uy = math.cos(a), -math.sin(a)
-                    # push the box so its nearest edge, not its centre, is `rad` from the point
+                    # push the box so its nearest edge, not its center, is `rad` from the point
                     cx = px + ux * (rad + abs(ux) * w / 2); cy = py + uy * (rad + abs(uy) * h / 2)
                     cands.append(box_at(cx, cy))
         else:

@@ -214,7 +214,7 @@ Both common points satisfy it, so it is the line through them: the common chord.
 {{item:p-tangent-param}}`
     },
     "G2.6.8": {
-      body: String.raw`A __locus__ is the set of all points satisfying a condition. To find one with coordinates, write the condition as an equation in $x$ and $y$, simplify, and recognise the curve. When the moving point is described through another moving object, express its coordinates through a parameter and eliminate the parameter.
+      body: String.raw`A __locus__ is the set of all points satisfying a condition. To find one with coordinates, write the condition as an equation in $x$ and $y$, simplify, and recognize the curve. When the moving point is described through another moving object, express its coordinates through a parameter and eliminate the parameter.
 
 {{item:ex-apollonius}}
 
@@ -400,7 +400,7 @@ __A common slip.__ Comparing $6$ and $c$ directly, as if the distance were $|6-c
       title: "Reflecting in a line through the origin",
       solution: String.raw`__The formula.__ The line is $3x-y=0$, so $(A,B)=(3,-1)$ and $C=0$. For $P=(-5,5)$, $3(-5)-5=-20$, and the {{ref:thm-reflect}} gives
 $$\begin{aligned}Q&=(-5,5)-\frac{2(-20)}{10}(3,-1)\\&=(-5,5)+4(3,-1)=(7,1).\end{aligned}$$
-The $x$-coordinate is $7$, choice (D).
+The $x$-coordinate is $7$, choice (d).
 
 __A check by the definition.__ The midpoint of $PQ$ is $(1,3)$, which is on $y=3x$, and $PQ$ has direction $(12,-4)$, perpendicular to the line's direction $(1,3)$.`
     },
@@ -451,7 +451,7 @@ __The synthetic view.__ The angle at the origin is right, so the circle has diam
     },
     "p-pumac16": {
       kind: "practice", slug: "2016-pumac-division-a-geometry-2",
-      answer: "36", prompt: "Enter m + n.",
+      answer: "36", prompt: "Enter $m+n$.",
       solution: String.raw`Put $A=(0,0)$, $B=(8,0)$, $C=(8,8)$, $D=(0,8)$, so $M=(8,4)$. The center is on the perpendicular bisector $y=4$ of $AD$: $O=(h,4)$ with $h^2+16=(8-h)^2$, so $h=3$ and the radius is $5$. On $AB$ ($y=0$): $(x-3)^2+16=25$ gives $X=(6,0)$. Line $AM$ is $y=\tfrac x2$, and $OX$ is $(3+3t,\,4-4t)$; they meet when $4-4t=\tfrac{3+3t}2$, at $t=\tfrac5{11}$. Since $OX=5$, $OY=\tfrac{25}{11}$, and $m+n=36$.`
     },
     "c-classify": {
@@ -521,7 +521,7 @@ __The other way.__ Substituting $x=\tfrac{4y-5}3$ gives $25y^2-40y-56=0$, whose 
     "p-utah18": {
       kind: "practice", slug: "2018-utah-state-math-contest-senior-36",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Tangency means the distance from the origin to $x+y-a=0$ equals $1$: $\tfrac{a}{\sqrt2}=1$, so $a=\sqrt2$, choice (B).`
+      solution: String.raw`Tangency means the distance from the origin to $x+y-a=0$ equals $1$: $\tfrac{a}{\sqrt2}=1$, so $a=\sqrt2$, choice (b).`
     },
     "p-ahsme65": {
       kind: "practice", slug: "1965-ahsme-13",
@@ -689,7 +689,7 @@ because $X$ and $Y$ lie on segment $PQ$ with $PX+QX=PQ=PY+QY$. The two external 
     },
     "r-lehigh07": {
       kind: "practice", slug: "2007-lehigh-math-contest-19",
-      answer: "sqrt(2)", prompt: "Enter A.",
+      answer: "sqrt(2)", prompt: "Enter $A$.",
       solution: String.raw`$x^2=y^2$ is the pair of lines $y=\pm x$. The circle with center $(A,0)$ and radius $1$ meets them when its center is within $1$ of them: $\tfrac{|A|}{\sqrt2}\le1$. The largest $A$ is $\sqrt2$.`
     },
     "r-ahsme57": {

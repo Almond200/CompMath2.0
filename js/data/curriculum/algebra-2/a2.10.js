@@ -233,7 +233,7 @@ A recurrence also counts. The next Example counts the ways a process can go, by 
 
 ### Reading off the rule
 
-In each model, the recurrence came from a statement about one step: the largest disc moves once, the ball arrives from somewhere else, the culture triples and loses two. The initial term came from the start of the process, not from the formula, and the formula was checked against a stage counted by hand.
+In each model, the recurrence came from a statement about one step: the largest disk moves once, the ball arrives from somewhere else, the culture triples and loses two. The initial term came from the start of the process, not from the formula, and the formula was checked against a stage counted by hand.
 
 ### Practice
 
@@ -476,7 +476,7 @@ __The last two digits.__ $\dfrac{2^{2010}-1}3=\dfrac{4^{1005}-1}{4-1}=1+4+4^2+\d
     },
     "p-pumac15": {
       kind: "practice", slug: "2015-pumac-division-a-algebra-4",
-      answer: "7", prompt: "Enter k.",
+      answer: "7", prompt: "Enter $k$.",
       solution: String.raw`Let $r_n=\frac{a_n}{a_{n-1}}$, the ratio we must compare with $1$. Dividing the rule by $a_{n-1}$,
 $$\frac1{r_n}=\frac{a_{n-1}+na_{n-2}}{na_{n-1}}=\frac1n+\frac1{r_{n-1}}.$$
 So $\frac1{r_k}=\frac1{2015}+\frac13+\frac14+\dots+\frac1k$, and $a_k<a_{k-1}$ exactly when this exceeds $1$. Now $\frac13+\frac14+\frac15+\frac16=\frac{57}{60}$, and $\frac{57}{60}+\frac1{2015}<1$, while adding $\frac17$ gives more than $1$. So $k=7$.`
@@ -538,7 +538,7 @@ $a_{2007}=2^{2007}$, the only possible value. The condition did the work of the 
     "p-utah12": {
       kind: "practice", slug: "2012-utah-state-math-contest-senior-29",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The characteristic equation $r^2+6r+9=0$ has the double root $-3$, so $x_n=(A+Bn)(-3)^n$. From $x_0=1$, $A=1$; from $x_1=0$, $-3(1+B)=0$, so $B=-1$. Then $x_n=(1-n)(-3)^n$, and $x_5=(-4)(-243)=972$, choice (A).`
+      solution: String.raw`The characteristic equation $r^2+6r+9=0$ has the double root $-3$, so $x_n=(A+Bn)(-3)^n$. From $x_0=1$, $A=1$; from $x_1=0$, $-3(1+B)=0$, so $B=-1$. Then $x_n=(1-n)(-3)^n$, and $x_5=(-4)(-243)=972$, choice (a).`
     },
     "p-ahsme97": {
       kind: "practice", slug: "1997-ahsme-14",
@@ -618,12 +618,12 @@ The second term is tiny, so $M=2^{2^{2022}}$. The last digits of powers of $2$ r
     "ex-hanoi": {
       kind: "example",
       title: "The Tower of Hanoi",
-      problem: String.raw`Three pegs hold $n$ discs of different sizes, stacked on the first peg from largest at the bottom to smallest at the top. A move takes the top disc of one peg to another peg, never onto a smaller disc. Find the least number $T_n$ of moves that transfer the stack to the third peg.`,
-      solution: String.raw`__A recurrence from one move.__ The largest disc must move at least once. When it first moves, the other $n-1$ discs are all on the one peg it is not moving between, so they have been moved there as a stack: at least $T_{n-1}$ moves. After its last move, they must be moved onto it: at least $T_{n-1}$ more. So $T_n\ge2T_{n-1}+1$. Moving the top $n-1$ to the middle peg, the largest to the third, and the $n-1$ onto it takes exactly $2T_{n-1}+1$ moves, so $T_n=2T_{n-1}+1$, with $T_0=0$ (or $T_1=1$).
+      problem: String.raw`Three pegs hold $n$ disks of different sizes, stacked on the first peg from largest at the bottom to smallest at the top. A move takes the top disk of one peg to another peg, never onto a smaller disk. Find the least number $T_n$ of moves that transfer the stack to the third peg.`,
+      solution: String.raw`__A recurrence from one move.__ The largest disk must move at least once. When it first moves, the other $n-1$ disks are all on the one peg it is not moving between, so they have been moved there as a stack: at least $T_{n-1}$ moves. After its last move, they must be moved onto it: at least $T_{n-1}$ more. So $T_n\ge2T_{n-1}+1$. Moving the top $n-1$ to the middle peg, the largest to the third, and the $n-1$ onto it takes exactly $2T_{n-1}+1$ moves, so $T_n=2T_{n-1}+1$, with $T_0=0$ (or $T_1=1$).
 
 __Solve.__ The fixed point is $-1$: $T_n+1=2(T_{n-1}+1)$, so $T_n=2^n-1$.
 
-__Check.__ $T_2=3$: small disc to the middle, large disc to the third peg, small disc onto it.`
+__Check.__ $T_2=3$: small disk to the middle, large disk to the third peg, small disk onto it.`
     },
     "ex-pass": {
       kind: "example",
@@ -706,7 +706,7 @@ __The limit without $B$.__ The quantity $a_{n+1}+\frac12a_n$ does not change:
 $$\begin{aligned}a_{n+2}+\tfrac12a_{n+1}&=\tfrac12\left(a_{n+1}+a_n\right)+\tfrac12a_{n+1}\\&=a_{n+1}+\tfrac12a_n.\end{aligned}$$
 At the start it is $9+\frac12=\frac{19}2$, and in the limit it is $A+\frac12A$. So $A=\frac{19}3$.
 
-__The question.__ The terms above $\frac{19}3$ approach it from above. A number below $\frac{19}3$ is smaller than all of those, infinitely many; a number above $\frac{19}3$ is smaller than only finitely many terms. The number $\frac{19}3$ itself is smaller than infinitely many terms, so it is the answer: choice (B).`
+__The question.__ The terms above $\frac{19}3$ approach it from above. A number below $\frac{19}3$ is smaller than all of those, infinitely many; a number above $\frac{19}3$ is smaller than only finitely many terms. The number $\frac{19}3$ itself is smaller than infinitely many terms, so it is the answer: choice (b).`
     },
     "p-col12": {
       kind: "practice", slug: "2019-columbus-state-tournament-12",
@@ -718,11 +718,11 @@ __The question.__ The terms above $\frac{19}3$ approach it from above. A number 
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Subtract $x_{n-1}$ from both sides: $x_n-x_{n-1}=\frac12\left(x_{n-1}-x_{n-2}\right)$. The differences halve: $1,\frac12,\frac14,\dots$. So
 $$x_n=1+1+\tfrac12+\dots+\left(\tfrac12\right)^{n-1},$$
-which approaches $1+2=3$, choice (D). (The characteristic roots are $1$ and $\frac12$.)`
+which approaches $1+2=3$, choice (d). (The characteristic roots are $1$ and $\frac12$.)`
     },
     "p-chmmc16": {
       kind: "practice", slug: "2016-chmmc-individual-7",
-      answer: "4/3", prompt: "Enter L, or none.",
+      answer: "4/3", prompt: "Enter $L$, or none.",
       solution: String.raw`__The fixed points.__ $L=\dfrac{16}{16-3L}$ gives $3L^2-16L+16=0$, so $L=\frac43$ or $L=4$.
 
 __The sequence stays below $\frac43$ and increases.__ On $0\le x<\frac43$, $f$ is increasing (its denominator $16-3x$ is positive and decreasing), so $f(x)<f\left(\frac43\right)=\frac43$. Also
@@ -774,7 +774,7 @@ __The value.__ $L=6+\frac L{3L+1}$ gives $3L^2+L=18L+6+L$, that is, $L^2-6L-2=0$
     },
     "p-pumac12": {
       kind: "practice", slug: "2012-pumac-division-a-algebra-1",
-      answer: "43", prompt: "Enter a.",
+      answer: "43", prompt: "Enter $a$.",
       solution: String.raw`__The two values.__ For $a\ge1$ both truncation sequences converge (the radical's increase and are bounded, as in {{ref:ex-sqrt2}}; the fraction's contract). The radical $R$ solves $R^2=a+R$, so $R=\frac{1+\sqrt{1+4a}}2$. The fraction $y$ solves $y=\frac1{a+y}$, so $y^2+ay-1=0$ and $y=\frac{\sqrt{a^2+4}-a}2=\frac2{\sqrt{a^2+4}+a}$, which lies between $0$ and $\frac1a$.
 
 __The inequality.__ $R-y>7$ means $\sqrt{1+4a}>13+2y$. For $a=42$, $\sqrt{169}=13<13+2y$: it fails, and it fails for smaller $a$ too, since then $\sqrt{1+4a}<13$. For $a=43$, $\sqrt{173}>13.15$ while $13+2y<13+\frac2{43}<13.05$: it holds. So $a=43$.`
@@ -808,7 +808,7 @@ __The inequality.__ $R-y>7$ means $\sqrt{1+4a}>13+2y$. For $a=42$, $\sqrt{169}=1
     "r-utah26": {
       kind: "practice", slug: "2016-utah-state-math-contest-senior-26",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let $\varphi=\frac{1+\sqrt5}2$, the positive solution of $x^2=x+1$. For $x>\varphi$: $\sqrt{x+1}>\sqrt{\varphi+1}=\varphi$, and $\sqrt{x+1}<x$ because $x^2-x-1>0$. So from $63$ the terms decrease and stay above $\varphi$; they converge, and the limit solves $L=\sqrt{L+1}$, so $L=\varphi$: choice (B).`
+      solution: String.raw`Let $\varphi=\frac{1+\sqrt5}2$, the positive solution of $x^2=x+1$. For $x>\varphi$: $\sqrt{x+1}>\sqrt{\varphi+1}=\varphi$, and $\sqrt{x+1}<x$ because $x^2-x-1>0$. So from $63$ the terms decrease and stay above $\varphi$; they converge, and the limit solves $L=\sqrt{L+1}$, so $L=\varphi$: choice (b).`
     },
     "r-lehigh00": {
       kind: "practice", slug: "2000-lehigh-math-contest-34",
@@ -818,7 +818,7 @@ __The inequality.__ $R-y>7$ means $\sqrt{1+4a}>13+2y$. For $a=42$, $\sqrt{169}=1
     "r-aime03": {
       kind: "practice", slug: "2003-aime-ii-13",
       hints: [String.raw`If the bug is at its starting vertex after $n$ moves, can it be there after $n+1$? Write $P_{n+1}$ in terms of $P_n$.`],
-      answer: "683", prompt: "Enter m + n.",
+      answer: "683", prompt: "Enter $m+n$.",
       solution: String.raw`Let $P_n$ be the probability that the bug is at its starting vertex after $n$ moves. It is there after $n+1$ moves exactly when it was elsewhere after $n$ moves (probability $1-P_n$) and chose the starting vertex (probability $\frac12$). So $P_{n+1}=\frac12(1-P_n)$, with $P_0=1$. The fixed point is $\frac13$, and $P_n-\frac13=\left(-\frac12\right)^n\cdot\frac23$. Then
 $$P_{10}=\frac13+\frac23\cdot\frac1{1024}=\frac{1026}{3072}=\frac{171}{512},$$
 and $m+n=683$.`
@@ -832,13 +832,13 @@ This is positive exactly when $(k-1)^2<9999$, that is, $k-1\le99$. So $100$ term
     },
     "r-hmmt99": {
       kind: "practice", slug: "1999-hmmt-february-advanced-topics-2",
-      answer: "1023", prompt: "Enter d.",
+      answer: "1023", prompt: "Enter $d$.",
       solution: String.raw`Each lottery and shop sends Stacy's money $x$ to $2x-1024$, with fixed point $1024$. So her money minus $1024$ doubles at each round: after ten rounds it is $2^{10}(d-1024)$. She ends with $0$, so $2^{10}(d-1024)=-1024$, and $d=1023$. (The answer is unique, so it is also the minimum.)`
     },
     "r-utah17": {
       kind: "practice", slug: "2017-utah-state-math-contest-senior-23",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Eliminate $a$: $b_{n+2}=2a_{n+1}-3b_{n+1}=-2b_n-3b_{n+1}$. Then $b_{n+2}+b_{n+1}=-2\left(b_{n+1}+b_n\right)$. With $b_1=2$ and $b_2=2(-1)-3\cdot2=-8$, the first sum is $-6$, so $b_{n+1}+b_n=-6(-2)^{n-1}$. At $n=2016$: $-6(-2)^{2015}=6\cdot2^{2015}=3\cdot2^{2016}$, choice (D).`
+      solution: String.raw`Eliminate $a$: $b_{n+2}=2a_{n+1}-3b_{n+1}=-2b_n-3b_{n+1}$. Then $b_{n+2}+b_{n+1}=-2\left(b_{n+1}+b_n\right)$. With $b_1=2$ and $b_2=2(-1)-3\cdot2=-8$, the first sum is $-6$, so $b_{n+1}+b_n=-6(-2)^{n-1}$. At $n=2016$: $-6(-2)^{2015}=6\cdot2^{2015}=3\cdot2^{2016}$, choice (d).`
     },
     "r-pumac25": {
       kind: "practice", slug: "2025-pumac-division-a-algebra-1",
@@ -917,7 +917,7 @@ __The interval.__ $\left(\frac9{10}\right)^4=0.6561>\frac12$, so $y_{80}\ge\left
     "ch-pumac17": {
       kind: "practice", slug: "2017-pumac-division-a-algebra-8",
       hints: [String.raw`Both maps $x\mapsto2-\frac1x$ and $x\mapsto3-\frac2x$ fix $x=1$. Rewrite each in terms of $u=\frac1{x-1}$.`, String.raw`In terms of $u$, the first map adds $1$ and the second sends $u$ to $\frac{u+1}2$. Let $V_k$ be the value of $u$ at the start of the block of $k$ maps of the first kind. How is $V_k$ related to $V_{k+1}$?`],
-      answer: "10091", prompt: "Enter p + q.",
+      answer: "10091", prompt: "Enter $p+q$.",
       solution: String.raw`__The structure.__ Let $v$ be the denominator, so $\frac pq=\frac{2017}v$. Reading from the outside, $v$ applies $T(x)=2-\frac1x$, then $S(x)=3-\frac2x$, then $T$ twice, $S$, $T$ three times, $S$, and so on: blocks of $k$ copies of $T$ followed by one $S$, for $k=1,2,3,\dots$.
 
 __A coordinate that linearizes both maps.__ Both fix $1$. With $u(x)=\frac1{x-1}$: $T(x)-1=\frac{x-1}x$, so $u(T(x))=\frac x{x-1}=u(x)+1$; and $S(x)-1=\frac{2(x-1)}x$, so $u(S(x))=\frac x{2(x-1)}=\frac{u(x)+1}2$.

@@ -31,7 +31,7 @@ times. A product is odd exactly when every factor is odd. Now $x-1$ and $2023-x$
 
 The number of onto functions from $5$ boxes to $4$ colors is
 $$\begin{aligned}&4^5-\binom41 3^5+\binom42 2^5-\binom43 1^5\\&\qquad=1024-972+192-4=240.\end{aligned}$$
-So the probability is $\frac{240}{1024}=\frac{15}{64}$, choice (D).
+So the probability is $\frac{240}{1024}=\frac{15}{64}$, choice (d).
 
 A direct count agrees: five boxes and four colors with every color present means exactly one color appears twice. Choose the two boxes that match, $\binom52=10$ ways, and then give the four groups four different colors, $4!=24$ ways: $240$ again.`
     },
@@ -51,7 +51,7 @@ The four removed pads come from the seven pads other than the two corners, so th
     },
     "rv-pumac14": {
       kind: "review", slug: "2014-pumac-division-b-combinatorics-6", uses: ["C2.3", "C2.4"],
-      answer: "247", prompt: "Enter the value of log_2 n.",
+      answer: "247", prompt: "Enter $\\log_2 n$.",
       solution: String.raw`The conditions are parities of rows and columns, and a parity condition on a line can always be met by its last cell. That suggests filling most of the grid freely and letting the rest be forced: a {{go:C2.3:def-bij|bijection}} between the valid colorings and the free choices, once we check that the forced cells never conflict.
 
 Take the grid to have $20$ rows and $14$ columns. Color the top-left $19\times13$ block in any way. Then the last cell of each of the first $19$ rows is forced (it makes the row's count even), and the last cell of each of the first $13$ columns is forced in the same way. Only the corner cell remains, and it must make both the last row and the last column even.
@@ -97,7 +97,7 @@ A line holds three of the nine balls, a uniform choice without replacement ({{go
     },
     "rv-lehigh15": {
       kind: "review", slug: "2015-lehigh-math-contest-39", uses: ["C2.6", "C2.9"],
-      answer: "10", prompt: "Enter n.",
+      answer: "10", prompt: "Enter $n$.",
       solution: String.raw`"At least once" is easier from the complement: count the strings of tosses with no run of three heads. A forbidden word is followed by remembering how much of it the string has just built, the {{go:C2.6:thm-pattern|states for a forbidden word}}.
 
 Let $a_n$ be the number of strings of length $n$ with no three heads in a row. For $n\ge3$, such a string ends in T, TH or THH, after an allowed string of length $n-1$, $n-2$ or $n-3$. So $a_n=a_{n-1}+a_{n-2}+a_{n-3}$ for $n\ge3$, with $a_0=1$, $a_1=2$, $a_2=4$. For $n=0,\dots,10$ the values are $1$, $2$, $4$, $7$, $13$, $24$, $44$, $81$, $149$, $274$ and $504$.
@@ -255,7 +255,7 @@ The probability is $\frac{252+720}{4096}=\frac{972}{4096}=\frac{243}{1024}$, so 
     },
     "rv-pumac17": {
       kind: "review", slug: "2017-pumac-division-a-combinatorics-6", uses: ["C2.9", "C2.10", "C2.3"],
-      answer: "13446", prompt: "Enter n.",
+      answer: "13446", prompt: "Enter $n$.",
       hints: [String.raw`The number of steps forward is binomial. Write $E_n$ as a sum over that number, and look for an identity that removes the $\frac1{k+1}$.`],
       solution: String.raw`After $n$ steps Jackson has moved forward a {{go:C2.9:thm-binom|binomial}} number $X$ of times, and $d_n=1+X$. The expectation of $\frac1{1+X}$ is a sum with $\frac1{k+1}$ in each term, and the {{go:C2.3:thm-chair|committee–chair identity}} in the form $\frac1{k+1}\binom nk=\frac1{n+1}\binom{n+1}{k+1}$ turns it into a binomial sum that adds up.
 

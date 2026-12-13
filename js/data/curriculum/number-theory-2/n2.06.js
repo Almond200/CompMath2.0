@@ -288,7 +288,7 @@ The modulus $3$ was chosen because $p^2\equiv1$ and $26\equiv2$ add to $0$. For 
     },
     "p-mmaths16": {
       kind: "practice", slug: "2016-mmaths-individual-9",
-      answer: "7", prompt: "Enter p.",
+      answer: "7", prompt: "Enter $p$.",
       solution: String.raw`Work modulo $7$, where the squares of non-multiples of $7$ are $1,2,4$. The three numbers are $\equiv p^2-1$, $p^2-2$ and $p^2+3\pmod7$, so for $p\ne7$ one of them is a multiple of $7$. It equals $7$ only when $p^2-2=7$, that is $p=3$, and then $p^2-8=1$ is not prime. So no prime other than $7$ works, and $p=7$ does: $41$, $47$ and $59$ are prime. The answer is $7$.`
     },
     "p-ahsme82": {
@@ -334,7 +334,7 @@ So $n=2^a3^b$ with $a\le3$, $b\le1$: $n=1,2,3,4,6,8,12,24$.`
     },
     "p-bmmt17": {
       kind: "practice", slug: "2017-bmmt-individual-4",
-      answer: "6", prompt: "Enter x.",
+      answer: "6", prompt: "Enter $x$.",
       solution: String.raw`$x^2\equiv1\pmod7$ exactly when $x\equiv\pm1\pmod7$ ({{ref:thm-sq1}}). The smallest such $x>1$ is $6$.`
     },
     "p-sq120": {
@@ -351,7 +351,7 @@ So $n=2^a3^b$ with $a\le3$, $b\le1$: $n=1,2,3,4,6,8,12,24$.`
     },
     "p-chmmc16": {
       kind: "practice", slug: "2016-chmmc-individual-8",
-      answer: "19", prompt: "Enter n.",
+      answer: "19", prompt: "Enter $n$.",
       solution: String.raw`Modulo $5$, $n^2$ is $1$ or $4$; modulo $7$ it is $1$, $2$ or $4$. For $n^2\%5<n^2\%7$ we need $n^2\equiv1\pmod5$, so $n\equiv\pm1\pmod5$. The candidates are $1,4,6,9,16,19$ ($11$ and $14$ are excluded). Their remainders modulo $5,7,11,13$:
 - $1$: $1,1$; $6$: $1,1$; both fail at once.
 - $4$: $1,2,5,3$; $9$: $1,4,4$; $16$: $1,4,3$; all fail.
@@ -361,7 +361,7 @@ The answer is $19$.`
     },
     "p-cmimc21": {
       kind: "practice", slug: "2021-cmimc-algebra-and-number-theory-division-1-2",
-      answer: "326", prompt: "Enter n.",
+      answer: "326", prompt: "Enter $n$.",
       hints: [String.raw`Two pigeons $i<j$ share a hole when $n\mid(j-i)(j+i)$. Why must $n$ be more than $320$, and what goes wrong for $n$ from $321$ to $325$?`],
       solution: String.raw`Pigeons $i<j$ share a hole exactly when $n\mid j^2-i^2=(j-i)(j+i)$.
 
@@ -465,7 +465,7 @@ The squares are $4$, $9$ and $25$. The fact offered in the problem is not needed
     },
     "p-lehigh15": {
       kind: "practice", slug: "2015-lehigh-math-contest-35",
-      answer: "719", prompt: "Enter p.",
+      answer: "719", prompt: "Enter $p$.",
       solution: String.raw`By {{ref:lem-powres}}, a prime other than $5$ has fourth power $\equiv1\pmod5$, and a prime other than $3$ has fourth power $\equiv1\pmod3$. If none of $a,b,c$ is $5$, then $p\equiv1+1+1-3=0\pmod5$, and $p>5$; likewise one of them must be $3$. So two of them are $3$ and $5$, and $p=81+625+c^4-3=703+c^4$. For odd $c$ this is even, so $c=2$ and $p=719$, which is prime.`
     },
     "p-ahsme80": {
@@ -478,7 +478,7 @@ But $175\equiv3\pmod4$, and a sum of two squares never is ({{ref:cor-sums}}). So
     },
     "p-duke12": {
       kind: "practice", slug: "2012-duke-math-meet-individual-8",
-      answer: "7", prompt: "Enter k.",
+      answer: "7", prompt: "Enter $k$.",
       hints: [String.raw`For $m\ge2$, $2^{2m+1}$ is a multiple of $32$. What can $k$ be modulo $8$?`],
       solution: String.raw`For $m\ge2$, $k\equiv-n^2\pmod8$, which is $0$, $7$ or $4$. So $k=1,2,3,5,6$ are impossible.
 

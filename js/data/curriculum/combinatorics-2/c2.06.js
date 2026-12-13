@@ -837,7 +837,7 @@ The answer is $23409$. Curiously, $9$, $121$, $1681$, $23409$ are the squares of
     "ch-aime18b": {
       kind: "practice", slug: "2018-aime-i-12",
       hints: [String.raw`Decide the elements three at a time. How does the difference between the counts at residue $0$ and at residue $1$ change after each block?`],
-      answer: "683", prompt: "Enter the integer m.",
+      answer: "683", prompt: "Enter the integer $m$.",
       solution: String.raw`__The state__ is $s(T)$ modulo $3$; let $(x_0,x_1,x_2)$ be the counts. Decide the elements in the blocks $\{1,2,3\},\{4,5,6\},\dots,\{16,17,18\}$. The $8$ subsets of one block have sums with residues $0,1,2,0,0,1,2,0$, that is, four with residue $0$ and two each with residues $1$ and $2$, and every block gives the same residues. So one block changes the counts to
 $$x_r'=4x_r+2x_{r-1}+2x_{r-2}.$$
 

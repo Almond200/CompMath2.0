@@ -320,7 +320,7 @@ Short reference versions: [[distance-3d]], [[plane-cross-section]], [[prism-pyra
   items: {
     "c-open": {
       kind: "checkpoint",
-      q: String.raw`A unit square $ABCD$ stands in a vertical plane above a horizontal line, with $A$ its lowest vertex. The neighbour $B$ is $0.6$ higher than $A$. How much higher than $A$ is the other neighbour $D$?`,
+      q: String.raw`A unit square $ABCD$ stands in a vertical plane above a horizontal line, with $A$ its lowest vertex. The neighbor $B$ is $0.6$ higher than $A$. How much higher than $A$ is the other neighbor $D$?`,
       answer: "4/5", prompt: "Enter the height difference.",
       solution: String.raw`The edges $\overrightarrow{AB}$ and $\overrightarrow{AD}$ are perpendicular unit vectors. If $\overrightarrow{AB}=(\cos\alpha,\sin\alpha)$, then $\overrightarrow{AD}=(-\sin\alpha,\cos\alpha)$ (the quarter turn that keeps $D$ above $A$). Their heights above $A$ are $\sin\alpha=0.6$ and $\cos\alpha$, whose squares add to $1$. So $D$ is $\sqrt{1-0.36}=0.8$ higher.`
     },
@@ -373,12 +373,12 @@ In the plane, the first two equations alone would have settled the question, bec
     "p-meet": {
       kind: "practice",
       problem: String.raw`The line through $(1,2,3)$ and $(3,3,4)$ meets the plane $x+y+z=12$ at $(x,y,z)$. Find $z$.`,
-      answer: "9/2", prompt: "Enter z.",
+      answer: "9/2", prompt: "Enter $z$.",
       solution: String.raw`The line is $(1,2,3)+t(2,1,1)=(1+2t,\,2+t,\,3+t)$. Substituting, $6+4t=12$, so $t=\frac32$ and the point is $\left(4,\frac72,\frac92\right)$.`
     },
     "p-cmimc19": {
       kind: "practice", slug: "2019-cmimc-geometry-4",
-      answer: "180/71", prompt: "Enter s.",
+      answer: "180/71", prompt: "Enter $s$.",
       solution: String.raw`Put $A_0$ at the origin with $A_1=(5,0,0)$, $A_2=(0,12,0)$ and $A_3=(0,0,9)$. The face $A_1A_2A_3$ is the plane $\frac x5+\frac y{12}+\frac z9=1$ (each vertex satisfies it). The cube has its edges along the axes, and its vertex opposite $A_0$ is $G_0=(s,s,s)$, which lies on that face: $s\left(\frac15+\frac1{12}+\frac19\right)=1$. Since $\frac15+\frac1{12}+\frac19=\frac{36+15+20}{180}=\frac{71}{180}$, $s=\frac{180}{71}$.`
     },
     "p-amc21b": {
@@ -388,7 +388,7 @@ In the plane, the first two equations alone would have settled the question, bec
     },
     "p-hmmt20": {
       kind: "practice", slug: "2020-hmmt-november-general-6",
-      answer: "51", prompt: "Enter r^2.",
+      answer: "51", prompt: "Enter $r^2$.",
       solution: String.raw`The center $(a,b,c)$ is equally far from the three points, so it lies on the plane of points equidistant from $(2,0,0)$ and $(0,4,0)$, namely $-4a+4=-8b+16$, and on the one for $(0,4,0)$ and $(0,0,6)$, namely $-8b+16=-12c+36$. So $a=2b-3$ and $2b=3c-5$. For an integer $b$, $c$ is odd: $c=2m+1$, $b=3m-1$, $a=6m-5$. Then
 $$r^2=(a-2)^2+b^2+c^2=49m^2-86m+51.$$
 The sphere passes through the origin when $r^2=a^2+b^2+c^2$, that is, when $a=1$, which is $m=1$. Excluding it, $m=0$ gives the least value, $r^2=51$ ($m=2$ gives $75$).`
@@ -438,7 +438,7 @@ The answer is not a trick of the formula; it is the coplanarity test at work. A 
     "p-plane3": {
       kind: "practice",
       problem: String.raw`The plane through $(1,0,0)$, $(0,2,0)$ and $(0,0,3)$ has an equation $ax+by+cz=6$. Find $a+b+c$.`,
-      answer: "11", prompt: "Enter a + b + c.",
+      answer: "11", prompt: "Enter $a+b+c$.",
       solution: String.raw`A normal is $(-1,2,0)\times(-1,0,3)=(6,3,2)$, so the plane is $6x+3y+2z=6$ (the value at $(1,0,0)$), and $a+b+c=11$. The same plane is $\frac x1+\frac y2+\frac z3=1$, the intercept form: a plane meeting the axes at $p$, $q$, $r$ is $\frac xp+\frac yq+\frac zr=1$.`
     },
     "p-vol": {
@@ -450,7 +450,7 @@ The answer is not a trick of the formula; it is the coplanarity test at work. A 
     "p-copl": {
       kind: "practice",
       problem: String.raw`For which value of $k$ are the points $(0,0,0)$, $(1,2,3)$, $(2,1,k)$ and $(3,3,5)$ coplanar?`,
-      answer: "2", prompt: "Enter k.",
+      answer: "2", prompt: "Enter $k$.",
       solution: String.raw`$(2,1,k)\times(3,3,5)=(5-3k,\;3k-10,\;3)$, and $(1,2,3)\cdot(5-3k,\,3k-10,\,3)=5-3k+6k-20+9=3k-6$. The points are coplanar exactly when this is $0$: $k=2$. (Then $(3,3,5)=(1,2,3)+(2,1,2)$, visibly in the plane of the other two vectors.)`
     },
     "c-lineplane": {
@@ -463,7 +463,7 @@ The answer is not a trick of the formula; it is the coplanarity test at work. A 
     "ex-aime11": {
       kind: "example", slug: "2011-aime-i-13",
       title: "The hanging cube",
-      solution: String.raw`__Heights as dot products.__ Let $\mathbf k$ be the unit vector pointing straight up, so the height of a point $X$ is $\mathbf k\cdot X$ when the floor is the plane through the origin perpendicular to $\mathbf k$. Let $\mathbf f_1$, $\mathbf f_2$, $\mathbf f_3$ be unit vectors along the three edges from $A$ ({{ref:fig:cube-heights}}). The neighbour along $\mathbf f_i$ is $A+10\mathbf f_i$, at height $h+10\,(\mathbf k\cdot\mathbf f_i)$, where $h$ is the height of $A$.
+      solution: String.raw`__Heights as dot products.__ Let $\mathbf k$ be the unit vector pointing straight up, so the height of a point $X$ is $\mathbf k\cdot X$ when the floor is the plane through the origin perpendicular to $\mathbf k$. Let $\mathbf f_1$, $\mathbf f_2$, $\mathbf f_3$ be unit vectors along the three edges from $A$ ({{ref:fig:cube-heights}}). The neighbor along $\mathbf f_i$ is $A+10\mathbf f_i$, at height $h+10\,(\mathbf k\cdot\mathbf f_i)$, where $h$ is the height of $A$.
 
 __The key fact.__ The edges are perpendicular unit vectors, so they serve as axes: $\mathbf k=c_1\mathbf f_1+c_2\mathbf f_2+c_3\mathbf f_3$ with $c_i=\mathbf k\cdot\mathbf f_i$, and $1=|\mathbf k|^2=c_1^2+c_2^2+c_3^2$. This is the opening Checkpoint in three dimensions.
 
@@ -473,7 +473,7 @@ that is, $3h^2-66h+265=0$, with roots $h=\frac{33\pm\sqrt{294}}3$. Since $A$ is 
 
 {{fig:cube-heights}}
 
-__Checking the configuration.__ With this $h$, the $c_i$ are positive, so every vertex $A+10(\epsilon_1\mathbf f_1+\epsilon_2\mathbf f_2+\epsilon_3\mathbf f_3)$, with each $\epsilon_i$ equal to $0$ or $1$, is at least as high as $A$: $A$ really is the lowest vertex. The other root, about $16.7$, would put $A$ above its neighbours.`
+__Checking the configuration.__ With this $h$, the $c_i$ are positive, so every vertex $A+10(\epsilon_1\mathbf f_1+\epsilon_2\mathbf f_2+\epsilon_3\mathbf f_3)$, with each $\epsilon_i$ equal to $0$ or $1$, is at least as high as $A$: $A$ really is the lowest vertex. The other root, about $16.7$, would put $A$ above its neighbors.`
     },
     "ex-aime92": {
       kind: "example", slug: "1992-aime-7",
@@ -557,7 +557,7 @@ The wrong answer from the straight segment, $6\sqrt5$, is among the choices: the
     "p-amc26b": {
       kind: "practice", slug: "2026-amc-12b-8",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`With edge $\sqrt2$, the octahedron's vertices can be taken as $(\pm1,0,0)$, $(0,\pm1,0)$, $(0,0,\pm1)$: neighbouring vertices are $\sqrt2$ apart. It is the solid $|x|+|y|+|z|\le1$, and opposite vertices $(0,0,\pm1)$ are $2$ apart. The plane is $z=\frac12$, and the section is $|x|+|y|\le\frac12$: a square with diagonals $1$, of area $\frac12$, choice (B).`
+      solution: String.raw`With edge $\sqrt2$, the octahedron's vertices can be taken as $(\pm1,0,0)$, $(0,\pm1,0)$, $(0,0,\pm1)$: neighboring vertices are $\sqrt2$ apart. It is the solid $|x|+|y|+|z|\le1$, and opposite vertices $(0,0,\pm1)$ are $2$ apart. The plane is $z=\frac12$, and the section is $|x|+|y|\le\frac12$: a square with diagonals $1$, of area $\frac12$, choice (B).`
     },
     "p-ahsme95": {
       kind: "practice", slug: "1995-ahsme-30",
@@ -578,7 +578,7 @@ The wrong answer from the straight segment, $6\sqrt5$, is among the choices: the
         String.raw`Which edges of the pyramid does the plane through the three midpoints cut?`,
         String.raw`What shape is the section? How is its area related to the area of its shadow on the base?`
       ],
-      answer: "80", prompt: "Enter p.",
+      answer: "80", prompt: "Enter $p$.",
       solution: String.raw`__Coordinates.__ All edges are $4$, so the height is $2\sqrt2$: take $A=(2,-2,0)$, $B=(2,2,0)$, $C=(-2,2,0)$, $D=(-2,-2,0)$, $E=(0,0,2\sqrt2)$. The midpoints are $(1,-1,\sqrt2)$ on $AE$, $(0,2,0)$ on $BC$ and $(-2,0,0)$ on $CD$. The plane through them is $x-y-2\sqrt2\,z=-2$.
 
 __The section.__ The value $f=x-y-2\sqrt2z+2$ is $6$ at $A$, $2$ at $B$ and $D$, $-2$ at $C$, and $-6$ at $E$. So the plane cuts $AE$, $BC$, $CD$ (at the given midpoints) and also $BE$ and $DE$, each a quarter of the way from the base ($\frac2{2+6}$): at $\left(\frac32,\frac32,\frac{\sqrt2}2\right)$ and $\left(-\frac32,-\frac32,\frac{\sqrt2}2\right)$. The section is a pentagon.
@@ -653,7 +653,7 @@ As a check, the center is $(r,r,r)$, at distance $r$ from the three coordinate p
     },
     "p-aime22": {
       kind: "practice", slug: "2022-aime-ii-3",
-      answer: "21", prompt: "Enter m + n.",
+      answer: "21", prompt: "Enter $m+n$.",
       solution: String.raw`The height $h$ satisfies $\frac13\cdot36\cdot h=54$, so $h=\frac92$. By symmetry the sphere's center is on the pyramid's axis, at height $t$ above the base's center. It is equally far from a base vertex, at distance $3\sqrt2$ from the axis, and from the apex: $18+t^2=\left(\frac92-t\right)^2$, so $9t=\frac{81}4-18=\frac94$ and $t=\frac14$. The radius is $\frac92-\frac14=\frac{17}4$, and $m+n=21$.`
     },
     "ex-matrix": {
@@ -731,7 +731,7 @@ Check by the Pythagorean theorem: the plane is $4$ from the first center, and $\
       hints: [
         String.raw`How is the tangent plane related to the radius at the point of tangency, and where does it meet the plane $z=0$?`
       ],
-      answer: "40/21", prompt: "Enter z_0.",
+      answer: "40/21", prompt: "Enter $z_0$.",
       solution: String.raw`The tangent plane at $T=(x_0,y_0,z_0)$ is perpendicular to the radius $(x_0,\,y_0,\,z_0-1)$: it is $x_0x+y_0y+(z_0-1)(z-1)=1$, since $T$ satisfies it. Setting $z=0$ gives the line $x_0x+y_0y=z_0$, which must be $2x+y=10$. So $(x_0,y_0,z_0)=k(2,1,10)$ for some $k>0$, and $T$ is on the sphere: $4k^2+k^2+(10k-1)^2=1$, so $105k^2=20k$ and $k=\frac4{21}$. Then $z_0=\frac{40}{21}$.`
     },
     "p-aime22b": {
@@ -739,7 +739,7 @@ Check by the Pythagorean theorem: the plane is $4$ from the first center, and $\
       hints: [
         String.raw`Each sphere's center lies directly above the center of its circle. How high above it?`
       ],
-      answer: "756", prompt: "Enter AC^2.",
+      answer: "756", prompt: "Enter $AC^2$.",
       solution: String.raw`Let the circles have radius $\rho$ and the centers be at heights $h_1$, $h_2$, $h_3$ above $A$, $B$, $C$, so $h_i^2=R_i^2-\rho^2$. The centers of the spheres with radii $11$ and $13$ are $24$ apart, and $AB$ is their separation projected onto the plane, so $24^2=560+(h_2-h_1)^2$ and $h_2-h_1=4$ (the larger sphere's center is higher, since $h_2^2-h_1^2=169-121>0$). Also $h_2^2-h_1^2=48$, so $h_2+h_1=12$: $h_1=4$, $h_2=8$, and $\rho^2=121-16=105$. Then $h_3=\sqrt{361-105}=16$, and $AC^2=30^2-(16-4)^2=756$.`
     },
     "r-cmimc16": {
@@ -747,7 +747,7 @@ Check by the Pythagorean theorem: the plane is $4$ from the first center, and $\
       hints: [
         String.raw`How can the four space diagonals be expressed through the three edge vectors from one vertex?`
       ],
-      answer: "371", prompt: "Enter x^2 + y^2 + z^2.",
+      answer: "371", prompt: "Enter $x^2+y^2+z^2$.",
       solution: String.raw`With edge vectors $\mathbf u$, $\mathbf v$, $\mathbf w$ from one vertex, the space diagonals are $\mathbf u\pm\mathbf v\pm\mathbf w$ (up to sign). Adding their squared lengths, every cross term appears twice with each sign and cancels, leaving $4\left(|\mathbf u|^2+|\mathbf v|^2+|\mathbf w|^2\right)$. So $x^2+y^2+z^2=\frac{225+289+441+529}4=371$.`
     },
     "r-aime84": {
@@ -802,7 +802,7 @@ Check by the Pythagorean theorem: the plane is $4$ from the first center, and $\
       hints: [
         String.raw`With a unit normal, the condition that a sphere touches the plane is linear in the normal's coordinates.`
       ],
-      answer: "-31/8", prompt: "Enter c/a.",
+      answer: "-31/8", prompt: "Enter $c/a$.",
       solution: String.raw`Each sphere is tangent to the $xy$-plane, so its radius is its center's $z$-coordinate: $4$, $4$, $5$. Let the second plane be $\mathbf n\cdot X=d$ with $\mathbf n=(p,q,w)$ a unit vector chosen so that the centers are on its positive side. Tangency says the signed distance of each center is its radius: $\mathbf n\cdot C_i-d=z_i$. Subtracting the equations for two centers removes $d$: the first two give $-4p+4q=0$, so $p=q$; the first and third give $-6p-2q+(w-1)(-1)=0$, so $w=1-8p$. Being a unit vector, $2p^2+(1-8p)^2=1$, so $66p^2=16p$. The root $p=0$ gives $\mathbf n=(0,0,1)$, the $xy$-plane; the other gives $p=\frac8{33}$ and $w=-\frac{31}{33}$. So $\frac ca=\frac wp=-\frac{31}8$.`
     },
     "r-proof": {
@@ -816,7 +816,7 @@ Check by the Pythagorean theorem: the plane is $4$ from the first center, and $\
         String.raw`A sphere touching both planes has its center equally far from them. On what kind of set do such centers lie?`,
         String.raw`On the plane $\mathcal P$, the radius is then a linear function of the point of tangency.`
       ],
-      answer: "161", prompt: "Enter m + n.",
+      answer: "161", prompt: "Enter $m+n$.",
       solution: String.raw`__Radius as a linear function.__ Put $\mathcal P$ as the plane $z=0$ with $A=(0,0)$, $B=(6,0)$, $C=(0,4)$. A sphere tangent to $\mathcal P$ at $X$ with radius $r$ has center $(X,r)$. It is tangent to $\mathcal T$ exactly when that center is at distance $r$ from $\mathcal T$; with a unit normal $\mathbf n$ and the centers on the positive side, $\mathbf n\cdot(X,r)-k=r$. Solving for $r$, $r=\frac{n_1x+n_2y-k}{1-n_3}$: on $\mathcal P$, the radius is a linear function of the point of tangency. (Geometrically, the centers are equidistant from $\mathcal P$ and $\mathcal T$, so they lie on a plane bisecting the angle between them, and a plane's height is linear.)
 
 __The function.__ A linear $r=1+\alpha x+\beta y$ with $r(B)=2$ and $r(C)=3$ has $\alpha=\frac16$, $\beta=\frac12$: $r=1+\frac x6+\frac y2$.
@@ -830,7 +830,7 @@ and $m+n=161$. (Such a plane $\mathcal T$ exists: the unit normal $\left(\frac6{
       hints: [
         String.raw`Which are the pairs of opposite edges? Where does the tetrahedron's symmetry put the two centers?`
       ],
-      answer: "223", prompt: "Enter m + n.",
+      answer: "223", prompt: "Enter $m+n$.",
       solution: String.raw`__Coordinates.__ The edges $10$ and $18$ are opposite (each of the four faces has one of them as its base). Put $A=(-5,0,0)$, $B=(5,0,0)$ and $C=(0,9,c)$, $D=(0,-9,c)$; then $AC^2=25+81+c^2=250$ gives $c=12$, and all four slanted edges are $5\sqrt{10}$. The reflections $x\mapsto-x$ and $y\mapsto-y$ preserve the tetrahedron, so both centers are on the $z$-axis.
 
 __The circumcenter.__ $(0,0,s)$ with $25+s^2=81+(12-s)^2$ gives $s=\frac{25}3$.
@@ -853,7 +853,7 @@ So $RS=\frac{25}3-\frac{75}{16}=\frac{175}{48}$, and $m+n=223$.`
         String.raw`Each of $P$, $Q$ and $O$ is equally far from $A$, $B$ and $C$. Where can such points lie?`,
         String.raw`At which point of $AB$ is the dihedral angle seen in a plane perpendicular to $AB$?`
       ],
-      answer: "450", prompt: "Enter d.",
+      answer: "450", prompt: "Enter $d$.",
       solution: String.raw`$P$ and $Q$ are equidistant from $A$, $B$, $C$, so both are on the axis of the triangle through its center $Z$: $P$ at height $p$ above, $Q$ at depth $q$ below. $O$ is also on the axis, and $OP=OQ$ puts it at height $\frac{p-q}2$, with $d=\frac{p+q}2$. Then $OA^2=ZA^2+\left(\frac{p-q}2\right)^2=d^2$ gives $ZA^2=pq$. With $ZA=200\sqrt3$ and $m=ZM=100\sqrt3$ for the midpoint $M$ of $AB$, $pq=4m^2$.
 
 The dihedral angle along $AB$ is measured by the segments $MP$ and $MQ$, which are perpendicular to $AB$, so $\angle PMQ=120^\circ$. With $\tan\alpha=\frac pm$ and $\tan\beta=\frac qm$,
@@ -865,7 +865,7 @@ so $p+q=3\sqrt3\,m=900$ and $d=450$.`
       hints: [
         String.raw`What if the cube is reflected instead of the beam, as for the billiard paths of Chapter G2.12?`
       ],
-      answer: "230", prompt: "Enter m + n.",
+      answer: "230", prompt: "Enter $m+n$.",
       solution: String.raw`Put $B$ at the origin with the face $BCFG$ in the plane $x=0$, $C$ along the $y$-axis and $G$ along the $z$-axis, and $A=(12,0,0)$. Then $P=(0,7,5)$: $7$ from line $BG$ and $5$ from line $BC$. The beam's direction is $(-12,7,5)$. Reflecting the cube in its faces instead of the beam (Chapter G2.12, now in space) turns the path into a straight line through a grid of copies of the cube, whose vertices are the points with all coordinates multiples of $12$. The line from $A$ in direction $(-12,7,5)$ first reaches such a point after $12$ steps of that vector, when the coordinates have changed by $(-144,84,60)$. The length is $12\sqrt{144+49+25}=12\sqrt{218}$, and $m+n=230$.`
     },
     "ch-aime06": {

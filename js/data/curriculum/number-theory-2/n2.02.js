@@ -52,7 +52,7 @@ Often the squaring chain finds something better than a value: a power that is $1
 $$3\cdot1,\ 3\cdot2,\ 3\cdot3,\ 3\cdot4,\ 3\cdot5,\ 3\cdot6\equiv3,\ 6,\ 2,\ 5,\ 1,\ 4\pmod7.$$
 The same six residues come back, in a different order. So the two lists have the same product:
 $$3^6\cdot(1\cdot2\cdot3\cdot4\cdot5\cdot6)\equiv1\cdot2\cdot3\cdot4\cdot5\cdot6\pmod7.$$
-The product $6!$ is coprime to $7$, so it can be cancelled (N2.1.1), and $3^6\equiv1$. Nothing here used the number $3$ except that $7\nmid3$.
+The product $6!$ is coprime to $7$, so it can be canceled (N2.1.1), and $3^6\equiv1$. Nothing here used the number $3$ except that $7\nmid3$.
 
 :::theorem thm-flt | Fermat's little theorem | Fermat's little theorem
 Let $p$ be a prime. If $p\nmid a$, then $a^{p-1}\equiv1\pmod p$. For every integer $a$, $a^p\equiv a\pmod p$.
@@ -91,7 +91,7 @@ The same reasoning shows that $p\mid n^k-n$ for all $n$ exactly when $(p-1)\mid(
 Let $\gcd(a,m)=1$. The __order__ of $a$ modulo $m$, written $\operatorname{ord}_m(a)$, is the smallest positive integer $d$ with $a^d\equiv1\pmod m$.
 :::
 
-Such a $d$ exists. Among $a^1,a^2,\dots,a^{m+1}$ two powers agree, $a^i\equiv a^j$ with $i<j$, and cancelling the unit $a^i$ leaves $a^{j-i}\equiv1$.
+Such a $d$ exists. Among $a^1,a^2,\dots,a^{m+1}$ two powers agree, $a^i\equiv a^j$ with $i<j$, and canceling the unit $a^i$ leaves $a^{j-i}\equiv1$.
 
 :::theorem thm-orddiv | Every return exponent is a multiple of the order | order divisibility theorem
 Let $d=\operatorname{ord}_m(a)$. Then $a^n\equiv1\pmod m$ if and only if $d\mid n$. More generally, $a^i\equiv a^j\pmod m$ if and only if $i\equiv j\pmod d$.
@@ -157,7 +157,7 @@ For a base that is not a unit, split the modulus. Write $m=uv$ with $\gcd(u,v)=1
 {{item:p-cmimc16}}`
     },
     "N2.2.5": {
-      body: String.raw`For a composite modulus there is no $p-1$, but Fermat's proof did not really use primality. It used the set of residues that can be cancelled. Modulo $10$, these are the units $1,3,7,9$, and multiplying them by the unit $3$ gives $3,9,21\equiv1,27\equiv7$: the same four residues again. The product argument then gives $3^4\equiv1\pmod{10}$, and likewise for $7$ and $9$.
+      body: String.raw`For a composite modulus there is no $p-1$, but Fermat's proof did not really use primality. It used the set of residues that can be canceled. Modulo $10$, these are the units $1,3,7,9$, and multiplying them by the unit $3$ gives $3,9,21\equiv1,27\equiv7$: the same four residues again. The product argument then gives $3^4\equiv1\pmod{10}$, and likewise for $7$ and $9$.
 
 :::theorem thm-euler | The number of units is a common exponent | Euler's theorem
 Let $m\ge2$ and let $\varphi(m)$ be the number of units among $1,2,\dots,m$. If $\gcd(a,m)=1$, then $a^{\varphi(m)}\equiv1\pmod m$, and so $\operatorname{ord}_m(a)\mid\varphi(m)$.
@@ -302,7 +302,7 @@ Reducing exponents modulo $p-1$ applies to a whole polynomial at once, as long a
     "p-utah19": {
       kind: "practice", slug: "2019-utah-state-math-contest-junior-9",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`By Fermat, $2^{12}\equiv1\pmod{13}$, and $1000=12\cdot83+4$, so $2^{1000}\equiv2^4=16\equiv3$. Choice (B).`
+      solution: String.raw`By Fermat, $2^{12}\equiv1\pmod{13}$, and $1000=12\cdot83+4$, so $2^{1000}\equiv2^4=16\equiv3$. Choice (b).`
     },
     "p-amc17": {
       kind: "practice", slug: "2017-amc-10b-14",
@@ -367,7 +367,7 @@ so $6^k+2\cdot5^k-1\equiv15,\ 54\equiv23,\ 0,\ 3,\ 44\equiv13,\ 2$. Only $k\equi
     },
     "p-pumac08": {
       kind: "practice", slug: "2008-pumac-division-a-number-theory-7",
-      answer: "50", prompt: "Enter n.",
+      answer: "50", prompt: "Enter $n$.",
       solution: String.raw`The condition is $2^{5n}\equiv2\pmod{167}$, that is $2^{5n-1}\equiv1$. The order of $2$ divides $166=2\cdot83$, and it is not $1$ or $2$, so it is $83$ or $166$. Test $2^{83}$ by repeated squaring, with $83=64+16+2+1$:
 $$2^8=256\equiv89,\quad2^{16}\equiv89^2=7921\equiv72,\quad2^{32}\equiv72^2=5184\equiv7,\quad2^{64}\equiv49,$$
 $$2^{83}\equiv49\cdot72\cdot4\cdot2=28224=169\cdot167+1\equiv1.$$
@@ -394,7 +394,7 @@ The split did two jobs: it found where the tail ends and how long the cycle is, 
     },
     "p-lehigh11": {
       kind: "practice", slug: "2011-lehigh-math-contest-11",
-      answer: "20", prompt: "Enter p.",
+      answer: "20", prompt: "Enter $p$.",
       solution: String.raw`Modulo $4$, $2^n\equiv0$ for $n\ge2$. Modulo $25$, the period is $\operatorname{ord}_{25}(2)$, a divisor of $\varphi(25)=20$. Since $2^{10}=1024\equiv-1\pmod{25}$, the order divides $20$ but not $10$, and $2^4=16\not\equiv1$, so it is $20$. The period of the last two digits is $20$.`
     },
     "p-lehigh09": {
@@ -452,7 +452,7 @@ So the order is $100$, and the smallest $n$ is $100$. A period from Euler or a s
     },
     "p-pumac15": {
       kind: "practice", slug: "2015-pumac-division-a-number-theory-4",
-      answer: "20", prompt: "Enter n.",
+      answer: "20", prompt: "Enter $n$.",
       hints: [String.raw`Look for an exponent $e$ with $15e\equiv1\pmod{28}$ and raise both sides to it.`],
       solution: String.raw`Since $\gcd(15,28)=1$ and $15\cdot15=225=8\cdot28+1$, raising $n^{15}\equiv20$ to the $15$th power gives $n^{225}=n\cdot\left(n^{28}\right)^8\equiv n$, so $n\equiv20^{15}\pmod{29}$. Conversely, that $n$ works, because the map $x\mapsto x^{15}$ is undone by $x\mapsto x^{15}$.
 
@@ -477,7 +477,7 @@ Compute $20^{15}$: $20\equiv-9$, $(-9)^2=81\equiv23\equiv-6$, $(-9)^4\equiv36\eq
     },
     "r-lehigh18": {
       kind: "practice", slug: "2018-lehigh-math-contest-25",
-      answer: "101", prompt: "Enter n.",
+      answer: "101", prompt: "Enter $n$.",
       solution: String.raw`$3^n\equiv3\pmod{1000}$ means $3^{n-1}\equiv1$. Modulo $8$, $3^2\equiv1$; modulo $125$, the order of $3$ divides $100$. Testing: $3^5=243\equiv-7$, $3^{10}\equiv49$, $3^{20}\equiv2401\equiv26$, $3^{50}=3^{40}\cdot3^{10}\equiv26^2\cdot49=676\cdot49\equiv51\cdot49=2499\equiv-1$. So neither $3^{20}$ nor $3^{50}$ is $1$, and $\operatorname{ord}_{125}(3)=100$. Then $\operatorname{ord}_{1000}(3)=100$, so $n-1=100$ and $n=101$.`
     },
     "r-14": {
@@ -557,7 +557,7 @@ The sum is $2+61+281=344$.`
     },
     "ch-lehigh25": {
       kind: "practice", slug: "2025-lehigh-math-contest-20",
-      answer: "128", prompt: "Enter k.",
+      answer: "128", prompt: "Enter $k$.",
       hints: [String.raw`With $t=2^{16}$, you know $t^2\equiv-1$. Square $t+1$.`],
       solution: String.raw`Let $t=2^{16}$. Then $t^2=2^{32}\equiv-1\pmod{641}$, so $2^{64}\equiv1$ while $2^{32}\not\equiv1$: $\operatorname{ord}_{641}(2)=64$.
 
@@ -565,7 +565,7 @@ Now $(t+1)^2=t^2+2t+1\equiv2t=2^{17}$. So $(t+1)^{2j}\equiv2^{17j}$, which is $1
     },
     "ch-aime18": {
       kind: "practice", slug: "2018-aime-i-11",
-      answer: "195", prompt: "Enter n.",
+      answer: "195", prompt: "Enter $n$.",
       hints: [String.raw`The condition is $3^n\equiv1\pmod{143^2}$. Split $143^2=11^2\cdot13^2$ and find the order of $3$ modulo each.`],
       solution: String.raw`We need $\operatorname{ord}_{143^2}(3)=\operatorname{lcm}\left(\operatorname{ord}_{121}(3),\operatorname{ord}_{169}(3)\right)$.
 
@@ -577,7 +577,7 @@ So $n=\operatorname{lcm}(5,39)=195$.`
     },
     "ch-chmmc22": {
       kind: "practice", slug: "2022-chmmc-individual-9",
-      answer: "68", prompt: "Enter a + b.",
+      answer: "68", prompt: "Enter $a+b$.",
       hints: [String.raw`Split $6!\cdot11=2^4\cdot3^2\cdot5\cdot11$. For each prime power, ask what $a-b$ must be for the units and how large $b$ must be for the multiples of the prime.`],
       solution: String.raw`$M=6!\cdot11=2^4\cdot3^2\cdot5\cdot11$, and we need $x^b\left(x^{a-b}-1\right)\equiv0$ modulo $16$, $9$, $5$ and $11$ for every $x$. Modulo a prime power, $x$ is either a unit or a multiple of the prime.
 
@@ -607,7 +607,7 @@ So $x$ is any residue modulo $1011$ with $x\equiv0$ or $336\pmod{337}$. In $1\le
     },
     "ch-chmmc15": {
       kind: "practice", slug: "2015-chmmc-individual-14",
-      answer: "240", prompt: "Enter n.",
+      answer: "240", prompt: "Enter $n$.",
       hints: [String.raw`$527=17\cdot31$. If some $a_j$ is a multiple of $17$, the product takes care of $17$. When must the sum of powers be divisible by $17$?`],
       solution: String.raw`$527=17\cdot31$. Consider $17$ first. If some $a_j$ is a multiple of $17$, the product is $\equiv0$. Otherwise every $a_j$ is a unit and the sum must be $\equiv0$.
 

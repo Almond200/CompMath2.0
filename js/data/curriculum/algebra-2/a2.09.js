@@ -507,11 +507,11 @@ __The answer.__ $f(100)=100c+5000=-1175+5000=3825$.`
     "p-columbus12": {
       kind: "practice", slug: "2012-columbus-state-tournament-42",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Replacing $x$ by $\frac1x$: $f\left(\frac1x\right)-4f(x)=\frac1x$. Multiply this by $4$ and add it to the original: $-15f(x)=x+\frac4x$, so $f(x)=-\frac1{15}\left(x+\frac4x\right)$. For $x>0$, $x+\frac4x-4=\left(\sqrt x-\frac2{\sqrt x}\right)^2\ge0$, with equality at $x=2$. So the least value of $\lvert f(x)\rvert$ is $\frac4{15}$, choice (A).`
+      solution: String.raw`Replacing $x$ by $\frac1x$: $f\left(\frac1x\right)-4f(x)=\frac1x$. Multiply this by $4$ and add it to the original: $-15f(x)=x+\frac4x$, so $f(x)=-\frac1{15}\left(x+\frac4x\right)$. For $x>0$, $x+\frac4x-4=\left(\sqrt x-\frac2{\sqrt x}\right)^2\ge0$, with equality at $x=2$. So the least value of $\lvert f(x)\rvert$ is $\frac4{15}$, choice (a).`
     },
     "p-hmmt08": {
       kind: "practice", slug: "2008-hmmt-february-algebra-4",
-      answer: "-49", prompt: "Enter f(10).",
+      answer: "-49", prompt: "Enter $f(10)$.",
       solution: String.raw`Choose $y$ to make the two unknown arguments agree: $2x+y=3x-y$ when $y=\frac x2$. Then $f(2x+y)$ and $f(3x-y)$ cancel, leaving $f(x)+\frac52x^2=2x^2+1$, so $f(x)=1-\frac{x^2}2$. Check: with this $f$, the two sides differ by $-\frac{x^2}2-\frac{(2x+y)^2}2+5xy+\frac{(3x-y)^2}2-2x^2=0$. So $f(10)=-49$.`
     },
     "p-ahsme79": {
@@ -527,7 +527,7 @@ __The answer.__ $f(100)=100c+5000=-1175+5000=3825$.`
     "p-chmmc15": {
       kind: "practice", slug: "2015-chmmc-individual-9",
       hints: [String.raw`Starting from $3$, where do $x\mapsto\frac1{1-x}$ and $x\mapsto1-\frac1x$ lead?`],
-      answer: "113/9", prompt: "Enter f(3).",
+      answer: "113/9", prompt: "Enter $f(3)$.",
       solution: String.raw`The map $x\mapsto\frac1{1-x}$ sends $3\mapsto-\frac12\mapsto\frac23\mapsto3$, and $1-\frac1x$ is its inverse. Writing the equation at the three points of the cycle:
 $$\begin{aligned}f(3)+f\left(-\tfrac12\right)-f\left(\tfrac23\right)&=25,\\ f\left(-\tfrac12\right)+f\left(\tfrac23\right)-f(3)&=4,\\ f\left(\tfrac23\right)+f(3)-f\left(-\tfrac12\right)&=\tfrac19.\end{aligned}$$
 Adding the first and third, $2f(3)=25+\frac19$, so $f(3)=\frac{113}9$.`
@@ -646,7 +646,7 @@ So $f(84)=997$.`
     },
     "p-lehigh20": {
       kind: "practice", slug: "2020-lehigh-math-contest-30",
-      answer: "2201", prompt: "Enter f(2020).",
+      answer: "2201", prompt: "Enter $f(2020)$.",
       solution: String.raw`Near the boundary: $f(2200)=f(2203)=2201$, $f(2199)=f(2202)=2200$, $f(2198)=f(2201)=2199$, $f(2197)=f(2200)=2201$, $f(2196)=f(2199)=2200$. The values repeat with period $3$: for $n\le2200$, $f(n)$ is $2201$, $2200$ or $2199$ according as $2200-n$ is $0$, $1$ or $2$ modulo $3$. A downward induction as in {{ref:ex-aime84}} proves it: for $n\le2195$, $n+5\le2200$, and $f(n)=f\bigl(f(n+5)\bigr)$ is a value of $f$ at $2199$, $2200$ or $2201$. Since $2200-2020=180$ is divisible by $3$, $f(2020)=2201$.`
     },
     "c-negate": {
@@ -690,7 +690,7 @@ So $-35$ is the only good integer, and the sum is $-35$.`
     },
     "p-smt21": {
       kind: "practice", slug: "2021-smt-general-19",
-      answer: "8", prompt: "Enter f(3).",
+      answer: "8", prompt: "Enter $f(3)$.",
       solution: String.raw`With $y=0$: $f(1)=f(x)\bigl(f(0)+1\bigr)$ for every $x$. A quadratic is not constant, so $f(0)=-1$, and then $f(1)=0$. Write $f(x)=ax^2+bx-1$ with $a\ne0$ and $a+b=1$. Comparing the coefficients of $x^2y^2$ on the two sides, $a=a^2$, so $a=1$ and $b=0$. Check: with $f(x)=x^2-1$, both sides are $x^2y^2+2xy$. So $f(3)=8$. The hypothesis "quadratic" is needed: $f(x)=x-1$ also satisfies the equation, with $f(0)\ne0$.`
     },
     "p-amc23": {
@@ -768,7 +768,7 @@ The value is $\dfrac1{1-2^{-2017}}=\dfrac{2^{2017}}{2^{2017}-1}$.`
     },
     "r-duke07": {
       kind: "practice", slug: "2007-duke-math-meet-individual-6",
-      answer: "31/24", prompt: "Enter f(2).",
+      answer: "31/24", prompt: "Enter $f(2)$.",
       solution: String.raw`The maps $x\mapsto1-\frac1x$ and $x\mapsto\frac1{1-x}$ send $2$ to $\frac12$ and $-1$, and the three numbers $2,\frac12,-1$ form a cycle. At $x=2$, $\frac12$ and $-1$ the equation gives
 $$\begin{aligned}f\left(\tfrac12\right)+2f(-1)+3f(2)&=4,\\ f(-1)+2f(2)+3f\left(\tfrac12\right)&=\tfrac14,\\ f(2)+2f\left(\tfrac12\right)+3f(-1)&=1.\end{aligned}$$
 Solving the system, $f(2)=\frac{31}{24}$ (with $f\left(\frac12\right)=-\frac{23}{24}$ and $f(-1)=\frac{13}{24}$, which satisfy all three).`
@@ -851,7 +851,7 @@ __Forward again.__ The value $1$ is $t_1$. Reading the chain from the end, each 
     "ch-hmmt07": {
       kind: "practice", slug: "2007-hmmt-february-algebra-8",
       hints: [String.raw`Starting from $2007$, where does $x\mapsto1-\frac1x$ lead after one, two and three steps?`],
-      answer: "ln(2007/2006)", prompt: "Enter f(2007), writing ln for the natural logarithm.",
+      answer: "ln(2007/2006)", prompt: "Enter $f(2007)$, writing ln for the natural logarithm.",
       solution: String.raw`The map $u(x)=1-\frac1x$ sends $2007\mapsto\frac{2006}{2007}\mapsto-\frac1{2006}\mapsto2007$, and all three numbers are in $A$. Writing $a,b,c$ for $f$ at these points,
 $$\begin{aligned}a+b&=\log2007,\\ b+c&=\log\tfrac{2006}{2007},\\ c+a&=\log\tfrac1{2006}.\end{aligned}$$
 So $a=\frac12\left(\log2007-\log\tfrac{2006}{2007}+\log\tfrac1{2006}\right)=\frac12\cdot2\log\tfrac{2007}{2006}=\log\tfrac{2007}{2006}$.`
@@ -859,7 +859,7 @@ So $a=\frac12\left(\log2007-\log\tfrac{2006}{2007}+\log\tfrac1{2006}\right)=\fra
     "ch-aime01": {
       kind: "practice", slug: "2001-aime-ii-8",
       hints: [String.raw`What does the graph of $f$ look like on $[3^k,3^{k+1}]$?`],
-      answer: "429", prompt: "Enter x.",
+      answer: "429", prompt: "Enter $x$.",
       solution: String.raw`__The shape.__ For $x$ in $[3^k,3^{k+1}]$, $f(x)=3^kf\left(\frac x{3^k}\right)=3^k-\lvert x-2\cdot3^k\rvert$: a tent of height $3^k$ over that interval, with its peak at $2\cdot3^k$.
 
 So $2001$ lies in $[729,2187]$, so $f(2001)=729-\lvert2001-1458\rvert=186$.
@@ -869,7 +869,7 @@ __The first $x$.__ On the interval with $3^k<186$ every value is below $186$, so
     "ch-pumac14": {
       kind: "practice", slug: "2014-pumac-division-b-algebra-2",
       hints: [String.raw`Follow $n,f(n),f\bigl(f(n)\bigr),\dots$. How does $a_{k+1}-a_k-1$ change from one step to the next?`],
-      answer: "2015", prompt: "Enter f(2014).",
+      answer: "2015", prompt: "Enter $f(2014)$.",
       solution: String.raw`__An orbit.__ Fix $n$ and let $a_0=n$, $a_{k+1}=f(a_k)$. The equation at $a_k$ says $a_{k+2}+a_{k+1}=2a_k+3$. Let $e_k=a_{k+1}-a_k-1$. Then $e_{k+1}=a_{k+2}-a_{k+1}-1=2a_k+2-2a_{k+1}=-2e_k$, so $e_k=(-2)^ke_0$.
 
 __The values.__ Adding the differences, $a_k=n+k+e_0\left(1+(-2)+\dots+(-2)^{k-1}\right)=n+k+e_0\cdot\frac{1-(-2)^k}3$ (the geometric sum, {{ref:ex-geom}}).
@@ -895,7 +895,7 @@ __Check.__ All three satisfy the equation: for the constant $1$, $1+1=1+1$; for 
     "ch-aime88": {
       kind: "practice", slug: "1988-aime-8",
       hints: [String.raw`Compute $f(1,2)$, $f(2,3)$ and $f(2,4)$ from the rules. Which familiar function of two integers do they match?`],
-      answer: "364", prompt: "Enter f(14, 52).",
+      answer: "364", prompt: "Enter $f(14, 52)$.",
       solution: String.raw`__The step.__ The third rule says $f(x,x+y)=\frac{x+y}y\,f(x,y)$. Let $L(x,y)=\operatorname{lcm}(x,y)$. Since $\gcd(x,x+y)=\gcd(x,y)$, we have $L(x,x+y)=\frac{x(x+y)}{\gcd(x,y)}=\frac{x+y}y\,L(x,y)$. So the ratio $\frac fL$ is unchanged when $(x,y)$ becomes $(x,x+y)$, and by symmetry when the larger entry is reduced by the smaller.
 
 __Down to the gcd.__ Reducing the larger entry by the smaller one is the Euclidean algorithm (N1.3); it ends at $(g,g)$ with $g=\gcd(x,y)$, where $\frac fL=\frac gg=1$. So $f=L$ everywhere (strong induction on $x+y$).

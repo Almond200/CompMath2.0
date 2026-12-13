@@ -25,7 +25,7 @@ assert all(list(image.values()).count(r) == 2 for r in residues)               #
 assert all(image[x] == image[P - x] for x in range(1, P))                       # x and -x
 
 TOP, BOT = 3.0, 0.0
-f = Fig("sqmap", "Two rows of ten points. The top row is labelled 1 to 10 and stands for x; the bottom row is labelled 1 to 10 and stands for remainders modulo 11. A line joins each x to the remainder of x squared: 1 and 10 go to 1, 2 and 9 to 4, 3 and 8 to 9, 4 and 7 to 5, 5 and 6 to 3. The remainders 1, 3, 4, 5 and 9 are filled dots, each reached by two lines; 2, 6, 7, 8 and 10 are empty rings that no line reaches",
+f = Fig("sqmap", "Two rows of ten points. The top row is labeled 1 to 10 and stands for x; the bottom row is labeled 1 to 10 and stands for remainders modulo 11. A line joins each x to the remainder of x squared: 1 and 10 go to 1, 2 and 9 to 4, 3 and 8 to 9, 4 and 7 to 5, 5 and 6 to 3. The remainders 1, 3, 4, 5 and 9 are filled dots, each reached by two lines; 2, 6, 7, 8 and 10 are empty rings that no line reaches",
         "Squaring modulo $11$: each $x$ is joined to $x^2\\bmod11$. The five quadratic residues $1,3,4,5,9$ are each reached twice, from $x$ and $11-x$; the five non-residues are never reached.",
         (-1.6, 10.6, -1.0, 4.0), width=440)
 for x in range(1, P):
