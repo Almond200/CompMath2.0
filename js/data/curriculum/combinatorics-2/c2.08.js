@@ -46,6 +46,8 @@ The coefficient counts combinations of choices; it is not the value of anything 
 
 {{item:c-subset}}
 
+{{item:c-marbles}}
+
 {{item:ex-ahsme89}}
 
 ### Evaluating at $1$ and at $-1$
@@ -312,6 +314,13 @@ Short reference versions: [[generating-function-method]], [[coefficient-extracti
       q: String.raw`What is the coefficient of $x^7$ in $(x+x^2+x^3+x^4+x^5+x^6)^2$?`,
       answer: "6",
       solution: String.raw`By {{ref:thm-encode}} it is the number of ordered pairs of faces adding to $7$: $(1,6),(2,5),\dots,(6,1)$, six of them.`
+    },
+    "c-marbles": {
+      kind: "checkpoint",
+      q: String.raw`A bag holds $3$ identical red marbles and $2$ identical blue ones. Which generating function has as its coefficient of $x^n$ the number of different handfuls of $n$ marbles (the empty handful included)?`,
+      choices: [String.raw`$(1+x)^5$`, String.raw`$(x+x^2+x^3)(x+x^2)$`, String.raw`$(1+x+x^2+x^3)(1+x+x^2)$`, String.raw`$(1+x+x^2+x^3)+(1+x+x^2)$`],
+      answer: "C",
+      solution: String.raw`A handful is decided by how many reds it has ($0$ to $3$) and how many blues ($0$ to $2$): two independent choices whose sizes add. By {{ref:thm-encode}} each color gives a list that starts with $1$ (take none of that color), and the lists multiply. For $n=2$ the coefficient is $3$: two reds, one of each, or two blues. The tempting $(1+x)^5$ has one factor for each marble, so it treats the five marbles as different: its coefficient of $x^2$ is $\binom52=10$, though only $3$ handfuls look different. Leaving out the $1$s forces at least one marble of each color, and adding the lists instead of multiplying counts the handfuls of a single color.`
     },
     "c-subset": {
       kind: "checkpoint",

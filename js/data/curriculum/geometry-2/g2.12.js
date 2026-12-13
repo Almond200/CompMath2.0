@@ -131,6 +131,8 @@ Read backwards, the theorem says that every rotation is a pair of reflections, a
 
 {{item:c-two}}
 
+{{item:c-order}}
+
 {{item:ex-aime92}}
 
 ### Recovering a transformation
@@ -441,6 +443,13 @@ The straight segment does cross the three lines in the required order (first $y=
       q: String.raw`A rotation sends $X=(0,0)$ to $X'=(4,0)$ and $Y=(1,2)$ to $Y'=(3,2)$. Both perpendicular bisectors are the line $x=2$. Enter the $y$-coordinate of the center.`,
       answer: "4",
       solution: String.raw`The direction $(1,2)$ of $XY$ turns counterclockwise to the direction $(-1,2)$ of $X'Y'$. Since $\cos\theta=\frac{-1+4}{5}=\frac35$, $\theta\approx53.13^\circ$ and $\tan\frac\theta2=\frac{\sin\theta}{1+\cos\theta}=\frac{4/5}{8/5}=\frac12$. The center is on $x=2$ at distance $\frac12\cdot4\cdot\cot\frac\theta2=4$ from $(2,0)$. For a counterclockwise turn carrying $X$ to $X'$ it is above the $x$-axis: $O=(2,4)$. Check: $X-O=(-2,-4)$ and $X'-O=(2,-4)$, $Y-O=(-1,-2)$ and $Y'-O=(1,-2)$, and each pair turns counterclockwise by the same $\theta$. (The lines $XY$ and $X'Y'$ also meet at $(2,4)$.)`
+    },
+    "c-order": {
+      kind: "checkpoint",
+      q: String.raw`Lines $\ell_1$ and $\ell_2$ meet at $O$ at an angle of $25^\circ$, and reflecting in $\ell_1$ and then in $\ell_2$ is the rotation about $O$ through $50^\circ$ counterclockwise. What is reflecting in $\ell_2$ first and then in $\ell_1$?`,
+      choices: [String.raw`The same rotation, since the two reflections can be done in either order`, String.raw`The rotation about $O$ through $25^\circ$ clockwise`, String.raw`The reflection in the line that bisects the angle between $\ell_1$ and $\ell_2$`, String.raw`The rotation about $O$ through $50^\circ$ clockwise`],
+      answer: "D",
+      solution: String.raw`Each reflection undoes itself. So reflecting in $\ell_1$, then $\ell_2$, then $\ell_2$, then $\ell_1$ brings every point back: the reverse order undoes the first composite, and it is the inverse rotation, $50^\circ$ clockwise. {{ref:thm-two-reflections}} says the same, since the angle from $\ell_2$ to $\ell_1$ is the angle from $\ell_1$ to $\ell_2$ taken the other way. The tempting first choice treats composing like multiplying numbers, where order does not matter; here it matters, and the two orders agree only when the rotation is a half turn (perpendicular lines). Two reflections give a rotation, never a reflection, and the angle is doubled, not kept.`
     },
     "c-two": {
       kind: "checkpoint",

@@ -208,7 +208,7 @@ For $n\ge1$, $\displaystyle\sum_{k=0}^{n}k\binom nk=n\,2^{n-1}$.
 
 __Proof.__ The left side counts pairs $(S,x)$ with $S\subseteq\{1,\dots,n\}$ and $x\in S$, sorted by the size $k$ of $S$. Sorted by $x$ instead, there are $n$ choices of $x$, and then $S$ is $x$ together with any of the $2^{n-1}$ subsets of the other $n-1$ elements. $\square$
 
-As an algebraic check, differentiate $(1+x)^n=\sum\binom nkx^k$ to get $n(1+x)^{n-1}=\sum k\binom nkx^{k-1}$, and put $x=1$.
+As a check, {{ref:thm-chair}} gives the same sum term by term: $\sum_{k\ge1}k\binom nk=\sum_{k\ge1}n\binom{n-1}{k-1}=n\,2^{n-1}$, since row $n-1$ of Pascal's triangle adds to $2^{n-1}$ (C1.4).
 
 {{item:c-mark}}
 

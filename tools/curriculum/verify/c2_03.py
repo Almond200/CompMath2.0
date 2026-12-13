@@ -215,6 +215,7 @@ V["p-amc07b"] = setL("p-amc07b", "2007-amc-12b-16", {"A": 15, "B": 18, "C": 27, 
 for n in range(1, 12):
     assert sum(len(s) for s in subsets(n)) == n * 2 ** (n - 1)
     for k in range(1, n + 1): assert k * C(n, k) == n * C(n - 1, k - 1)
+    assert sum(n * C(n - 1, k - 1) for k in range(1, n + 1)) == n * sum(C(n - 1, j) for j in range(n)) == n * 2 ** (n - 1)   # the check after cor-ksum
 V["c-mark"] = sum(len(s) for s in subsets(6)); assert V["c-mark"] == 192
 for n in range(1, 11):   # 1999 HMMT: the sum of f(E)/f(S) over all subsets E of {1..n} is 2^(n-1)
     assert Fraction(sum(sum(s) for s in subsets(n)), n * (n + 1) // 2) == 2 ** (n - 1)

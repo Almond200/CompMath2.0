@@ -372,4 +372,14 @@ mn = min((lambda v: sum(c0 * abs(q) ** 3 for c0, q in zip(cs_, v)))(sphere(4)())
 assert mn >= float(4 * S(30) / 5) - 1e-9 and mn < float(4 * S(30) / 5) + 0.02
 V["ch-smt24"] = 4 * S(30) / 5
 
+# A2.12.1 Checkpoint c-eqcase: equality in Cauchy-Schwarz with (1, 2)
+_eq = lambda b: ((b[0] + 2 * b[1]) ** 2, 5 * (b[0] ** 2 + b[1] ** 2))
+assert _eq((2, 1)) == (16, 25) and _eq((-3, -6)) == (225, 225) and _eq((2, 3)) == (64, 65)
+assert -3 - 12 == -15 and 15 ** 2 == 5 * 45
+V["c-eqcase"] = "B"
+# A2.12.2 Checkpoint c-engel, AM-GM route: (1/a + 4/b)(a + b) = 5 + b/a + 4a/b >= 9
+_a, _b = sp.symbols("a b", positive=True)
+assert sp.simplify((1 / _a + 4 / _b) * (_a + _b) - (5 + _b / _a + 4 * _a / _b)) == 0 and 5 + 2 * sp.sqrt(4) == 9
+assert 1 / sp.Integer(1) + 4 / sp.Integer(2) == 3
+
 finish("algebra-2/A2.12", V, LETTER)

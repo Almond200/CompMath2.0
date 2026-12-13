@@ -92,6 +92,8 @@ Indeed $\sin\theta=2sc=\frac{2sc}{c^2+s^2}$ and $\cos\theta=\frac{c^2-s^2}{c^2+s
 
 {{item:c-half}}
 
+{{item:c-halfsign}}
+
 {{item:ex-sign}}
 
 {{item:ex-ahsme89}}
@@ -100,13 +102,13 @@ Indeed $\sin\theta=2sc=\frac{2sc}{c^2+s^2}$ and $\cos\theta=\frac{c^2-s^2}{c^2+s
 
 ### Practice
 
+{{item:pp-t}}
+
 {{item:p-pumac12}}
 
 {{item:p-ahsme73}}
 
-{{item:p-lehigh09}}
-
-{{item:pp-t}}`
+{{item:p-lehigh09}}`
     },
     "A2.17.3": {
       body: String.raw`Write $3\theta=2\theta+\theta$ and use the sum formulas with {{ref:thm-dbl}}.
@@ -252,9 +254,9 @@ a constant plus a combination of $\sin2x$ and $\cos2x$, so its extreme values ar
 
 {{item:p-col03}}
 
-{{item:p-arml10}}
-
 {{item:pp-quad}}
+
+{{item:p-arml10}}
 
 {{item:pp-k}}`
     },
@@ -263,7 +265,7 @@ a constant plus a combination of $\sin2x$ and $\cos2x$, so its extreme values ar
 
 __Equally spaced angles.__ In $S=\sin a+\sin(a+d)+\dots+\sin(a+(n-1)d)$ the angles step by $d$. Multiply each term by $2\sin\frac d2$ and use {{ref:thm-ps}}:
 $$\begin{aligned}&2\sin(a+kd)\sin\tfrac d2\\&\quad=\cos\left(a+\left(k-\tfrac12\right)d\right)-\cos\left(a+\left(k+\tfrac12\right)d\right).\end{aligned}$$
-The second term for $k$ cancels the first term for $k+1$, so the sum telescopes (A2.10.1) to $\cos\left(a-\frac d2\right)-\cos\left(a+\left(n-\frac12\right)d\right)$, which {{ref:thm-sp}} turns back into a product.
+The second term for $k$ cancels the first term for $k+1$, since both are $\cos\left(a+\left(k+\frac12\right)d\right)$; so every middle term cancels, and the sum telescopes (A2.10.1) to the first term for $k=0$ minus the second for $k=n-1$, $\cos\left(a-\frac d2\right)-\cos\left(a+\left(n-\frac12\right)d\right)$, which {{ref:thm-sp}} turns back into a product.
 
 :::theorem thm-ap | Sums of equally spaced sines and cosines | equally spaced sines and cosines
 If $\sin\frac d2\ne0$, then
@@ -408,6 +410,13 @@ Divide by $\sin\theta>0$: $1=8\cos\theta\sin^2\theta=8\left(\cos\theta-\cos^3\th
       solution: String.raw`$112.5^\circ=\frac12\cdot225^\circ$ is in Quadrant II, so its cosine is negative, and by {{ref:thm-half}}
 $$\begin{aligned}\cos112.5^\circ&=-\sqrt{\frac{1+\cos225^\circ}2}\\&=-\sqrt{\frac{1-\frac{\sqrt2}2}2}=-\frac{\sqrt{2-\sqrt2}}2.\end{aligned}$$`
     },
+    "c-halfsign": {
+      kind: "checkpoint",
+      q: String.raw`If $\cos\theta=\frac12$, what is $\cos\frac\theta2$?`,
+      choices: [String.raw`$\frac{\sqrt3}2$`, String.raw`$-\frac{\sqrt3}2$`, String.raw`Either $\frac{\sqrt3}2$ or $-\frac{\sqrt3}2$; the data don't decide`, String.raw`$\frac12$`],
+      answer: "C",
+      solution: String.raw`By {{ref:thm-half}}, $\cos^2\frac\theta2=\dfrac{1+\frac12}2=\frac34$, so $\cos\frac\theta2=\pm\frac{\sqrt3}2$, and the sign is the sign of the cosine at $\frac\theta2$, which $\cos\theta$ alone does not fix. Both happen: $\theta=60^\circ$ gives $\cos30^\circ=\frac{\sqrt3}2$, and the coterminal angle $\theta=420^\circ$ gives $\cos210^\circ=-\frac{\sqrt3}2$. Choice (A) is the tempting one: it drops the $\pm$ in the half-angle formula, as if $\theta$ were known to be $60^\circ$. But $\cos\theta$ determines $\theta$ only up to a multiple of $360^\circ$ (and a sign), and halving turns a full turn into a half-turn, which changes the sign. Choice (D) assumes that halving the angle leaves its cosine unchanged.`
+    },
     "ex-sign": {
       kind: "example",
       problem: String.raw`Given $\cos\theta=-\frac7{25}$ and $180^\circ<\theta<270^\circ$, find $\sin\frac\theta2$, $\cos\frac\theta2$ and $\tan\frac\theta2$.`,
@@ -529,7 +538,7 @@ Since $s<1$, $4s^2+2s-1=0$, whose roots are $\frac{-1\pm\sqrt5}4$. Since $s>0$, 
     },
     "ex-col16": {
       kind: "example", slug: "2016-columbus-state-tournament-43",
-      title: "A quadratic in $\sin2x$",
+      title: String.raw`A quadratic in $\sin2x$`,
       solution: String.raw`Write $s=\sin2x$, which takes every value in $[-1,1]$. Then $\sin^4x+\cos^4x=1-\frac{s^2}2$ and $\sin x\cos x=\frac s2$, so
 $$f=8-4s^2-4s=9-(2s+1)^2.$$
 As $s$ runs over $[-1,1]$, $2s+1$ runs over $[-1,3]$ and $(2s+1)^2$ over $[0,9]$. So the range is $[0,9]$, both ends attained: choice (D).`

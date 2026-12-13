@@ -211,4 +211,12 @@ V["ch-cmimc18"] = sum(n for n in range(2, 100) if n % phi(n) == 0); assert V["ch
 if "--print" in sys.argv:
     for k, v in V.items(): print(k, v)
     sys.exit(0)
+# text after thm-phi: the whole-number form phi(n) = prod p^(a-1)(p-1), and phi(72) = 24
+import sympy as _sp
+for _n in range(2, 400):
+    _prod = 1
+    for _p, _a in _sp.factorint(_n).items(): _prod *= _p ** (_a - 1) * (_p - 1)
+    assert phi(_n) == _prod
+assert phi(72) == 2 ** 2 * 1 * 3 * 2 == 24
+
 finish("combinatorics-2/C2.2", V, LETTER)

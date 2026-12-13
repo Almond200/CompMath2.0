@@ -207,7 +207,7 @@ __Proof.__ By {{ref:cor-none}},
 $$\begin{aligned}\varphi(n)={}&n-\sum_i\frac n{p_i}+\sum_{i<j}\frac n{p_ip_j}\\&-\cdots+(-1)^r\frac n{p_1\cdots p_r}.\end{aligned}$$
 Expanding the product $n\prod(1-1/p_i)$ gives one term for each choice of a subset of the primes, namely $n$ times $(-1)^{\text{size}}$ divided by the product of the chosen primes. These are exactly the terms above. $\square$
 
-The formula depends only on which primes divide $n$, not on their exponents beyond the factor $n$ in front. For example $\varphi(2^5)=32\cdot\frac12=16$: half of the numbers up to $32$ are odd.
+The formula depends only on which primes divide $n$, not on their exponents beyond the factor $n$ in front. For example $\varphi(2^5)=32\cdot\frac12=16$: half of the numbers up to $32$ are odd. Multiplying each factor $1-\frac1p$ into the power of $p$ in $n$ gives the same formula in whole numbers: if $n=p_1^{a_1}\cdots p_r^{a_r}$, then $\varphi(n)=p_1^{a_1-1}(p_1-1)\cdots p_r^{a_r-1}(p_r-1)$. For example $\varphi(72)=\varphi(2^3\cdot3^2)=2^2\cdot1\cdot3\cdot2=24$.
 
 {{item:c-phi360}}
 

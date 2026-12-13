@@ -390,4 +390,15 @@ assert near(sum(_r[i] ** 2 * _r[j] for i in range(3) for j in range(3) if i != j
 assert sp.expand((a + b + c) * (a * b + b * c + c * a) - 3 * a * b * c - (a**2*b + a**2*c + b**2*a + b**2*c + c**2*a + c**2*b)) == 0
 V["c-sym"] = -9
 
+# A2.13.5 Checkpoint c-intcoef: P(x) = x(x+1)/2 is integer-valued but a - b need not divide P(a) - P(b)
+_P = lambda t: sp.Rational(t * (t + 1), 2)
+assert all(_P(t).is_integer for t in range(-20, 21))
+assert _P(3) - _P(1) == 5 and 5 % 2 == 1 and _P(1) - _P(0) == 1
+_xq, _aq = sp.symbols("xq aq")
+assert sp.simplify((_xq * (_xq + 1) / 2 - _aq * (_aq + 1) / 2) - (_xq - _aq) * (_xq + _aq + 1) / 2) == 0
+V["c-intcoef"] = "B"
+# A2.13.5 Checkpoint c-p10: P(3) = 5, 30 < P(10) < 40, 7 | P(10) - 5
+_c = [v for v in range(31, 40) if (v - 5) % 7 == 0]; assert _c == [33] and 4 * 3 - 7 == 5 and 4 * 10 - 7 == 33
+V["c-p10"] = _c[0]
+
 finish("algebra-2/A2.13", V, LETTER)

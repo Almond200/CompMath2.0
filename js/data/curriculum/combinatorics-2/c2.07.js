@@ -82,6 +82,8 @@ __Proof.__ Take a path from $A$ to $B$ that touches $L$, and let $P$ be the firs
 
 To count the paths from $A$ to $B$ that never go above a line $y=x+s$, take $L$ to be the line just past it, $y=x+s+1$: a lattice path goes above $y=x+s$ exactly when it touches $y=x+s+1$, since $y-x$ changes by $1$ at a time. Then subtract the paths from $A'$ to $B$. Which line is forbidden, and whether touching the boundary is allowed, decides $t$; the rest is the same every time.
 
+{{item:c-strict}}
+
 {{item:c-touch}}
 
 {{item:ex-smt21}}
@@ -92,11 +94,11 @@ A path can also be the boundary of a region. The next problem looks like a game,
 
 ### Practice
 
-{{item:p-aime24}}
-
 {{item:p-below}}
 
-{{item:p-river}}`
+{{item:p-river}}
+
+{{item:p-aime24}}`
     },
     "C2.7.3": {
       body: String.raw`The paths from $(0,0)$ to $(n,n)$ that never go above the diagonal $y=x$ were counted in C2.6.5 by a table: $1,1,2,5,14$. This section names them, decomposes them, and finds them inside other problems.
@@ -408,6 +410,13 @@ Three broken caps would need $30>27$. The answer is $220$, (D).`
       solution: String.raw`Since at least $35$ pieces remain at the end, at least $35\ge i$ remain when person $i$ chooses, so each person's set is nonempty and person $i$ takes $t_i=i+5y_i$ with $y_i\ge0$. Conversely, any such takes with total at most $65$ are possible and leave at least $35$. The condition is
 $$t_1+\dots+t_5=15+5(y_1+\dots+y_5)\le65,$$
 that is $y_1+\dots+y_5\le10$. With a slack variable this is six nonnegative variables adding to $10$: $\binom{15}5=3003$.`
+    },
+    "c-strict": {
+      kind: "checkpoint",
+      q: String.raw`To count the lattice paths from $(0,0)$ to $(3,3)$ that may touch the diagonal $y=x$ but never go above it, which paths should be subtracted from all $\binom63=20$?`,
+      choices: [String.raw`The paths that touch $y=x$`, String.raw`The paths that touch $y=x+1$`, String.raw`The paths that end above $y=x$`, String.raw`Half of them, since the diagonal splits the paths evenly`],
+      answer: "B",
+      solution: String.raw`Going above $y=x$ means reaching a point with $y-x=1$, and since $y-x$ changes by $1$ at a time, that is exactly touching $y=x+1$. Reflecting $(0,0)$ in that line gives $(-1,1)$, and there are $\binom62=15$ paths from it to $(3,3)$, so $20-15=5$ paths stay on or below the diagonal. The tempting choice is the first: the forbidden region's edge looks like the line to reflect in, but touching $y=x$ is allowed, and every path already touches it at both ends. Reflect in the line the path must __not__ touch. Halving fails because many paths cross the diagonal both ways: $5$ is not $10$.`
     },
     "c-touch": {
       kind: "checkpoint",

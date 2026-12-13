@@ -59,6 +59,8 @@ Let $P$ have real coefficients. If $P(z)=0$, then $P(\bar z)=0$. If $z$ is not r
 
 __Proof.__ By {{ref:thm-conj}}, conjugation respects sums and products and leaves real coefficients alone, so $\overline{P(z)}=P(\bar z)$; if $P(z)=0$, then $P(\bar z)=\bar0=0$. If $z\ne\bar z$, the factor theorem (A1.10.2, whose proof works for complex numbers) gives $P(x)=(x-z)Q(x)$, and $0=P(\bar z)=(\bar z-z)Q(\bar z)$ gives $Q(\bar z)=0$, so $x-\bar z$ divides $Q$. The product $(x-z)(x-\bar z)$ has the real coefficients shown, by {{ref:thm-conj}}. $\square$
 
+{{item:c-pairs}}
+
 A2.13.3 promised that a polynomial of degree $n$ has exactly $n$ roots among the complex numbers. That is the following theorem, which we state without proof; its proofs use ideas beyond this course.
 
 :::theorem thm-fta | The fundamental theorem of algebra | fundamental theorem of algebra
@@ -228,9 +230,9 @@ Three more facts follow from the factorization.
 - __Testing divisibility.__ $x^2+x+1=(x-\omega)(x-\omega^2)$, so a polynomial with real coefficients is divisible by $x^2+x+1$ exactly when it vanishes at $\omega$ (then it vanishes at $\bar\omega=\omega^2$ too, by {{ref:thm-pairs}}). Use $1+\omega+\omega^2=0$ and $\omega^3=1$ to evaluate.
 - __Pairing a root with its conjugate.__ Since $\bar\varepsilon=\frac1\varepsilon$, sums over all the roots can be paired term by term with their reciprocals.
 
-{{item:ex-col22}}
-
 {{item:ex-amc17a}}
+
+{{item:ex-col22}}
 
 {{item:ex-bmt21}}
 
@@ -269,7 +271,7 @@ __Equations with conjugates and moduli.__ When an equation mixes $z$, $\bar z$ a
 
 __Recurrences with complex characteristic roots.__ A2.10.4 solved $a_{n+2}=pa_{n+1}+qa_n$ through the roots of $r^2-pr-q=0$ and left aside a negative discriminant. The proof of A2.10.4's theorem used only the arithmetic of the roots, so it holds for complex roots. If $p$ and $q$ are real and the roots are $\rho e^{\pm i\theta}$ with $\sin\theta\ne0$, then
 $$\begin{aligned}a_n&=A\rho^ne^{in\theta}+B\rho^ne^{-in\theta}\\&=\rho^n\left(C\cos n\theta+D\sin n\theta\right),\end{aligned}$$
-with $C=A+B$ and $D=i(A-B)$. For a real sequence $C$ and $D$ are real, found from $a_0$ and $a_1$. The sequence turns through $\theta$ at each step while its size changes by the factor $\rho$; when $\rho=1$ and $\theta$ is a rational multiple of $\pi$, it is periodic.
+with $C=A+B$ and $D=i(A-B)$. For a real sequence $C$ and $D$ are real: $n=0$ gives $C=a_0$, and $n=1$ gives $a_1=\rho\left(C\cos\theta+D\sin\theta\right)$, so $D=\dfrac{a_1/\rho-a_0\cos\theta}{\sin\theta}$, real since $a_0$, $a_1$, $\rho$ and $\theta$ are. (In the first form $A$ and $B$ are conjugates, $B=\bar A$, because the roots are conjugates and the sequence is real; then $C=A+\bar A=2\operatorname{Re}A$ and $D=i\left(A-\bar A\right)=-2\operatorname{Im}A$, and the two conjugate terms add up to a real number.) The sequence turns through $\theta$ at each step while its size changes by the factor $\rho$; when $\rho=1$ and $\theta$ is a rational multiple of $\pi$, it is periodic.
 
 {{item:ex-aime12}}
 
@@ -333,6 +335,13 @@ Short reference versions: [[complex-basics]], [[complex-modulus-argument]], [[de
       solution: String.raw`Multiply above and below by $1+2i$:
 $$\begin{aligned}\frac{(3+4i)(1+2i)}{(1-2i)(1+2i)}&=\frac{3+6i+4i-8}{5}\\&=\frac{-5+10i}5=-1+2i.\end{aligned}$$
 So $a=-1$, $b=2$ and $a+b=1$.`
+    },
+    "c-pairs": {
+      kind: "checkpoint",
+      q: String.raw`A polynomial $P$ has $P(1+i)=0$. What follows?`,
+      choices: [String.raw`$P(1-i)=0$ always`, String.raw`$P(1-i)=0$ if $P$ has real coefficients; otherwise not necessarily`, String.raw`$P(1-i)=0$ only if $P$ has even degree`, String.raw`$P(-1-i)=0$`],
+      answer: "B",
+      solution: String.raw`{{ref:thm-pairs}} needs real coefficients: its proof uses $\overline{P(z)}=P(\bar z)$, which holds because conjugation leaves each coefficient alone. Without that hypothesis the pairing fails: $P(x)=x-(1+i)$ has the root $1+i$, and $P(1-i)=-2i\ne0$. Choice (A) is the tempting one: it remembers the conclusion of the theorem and drops its hypothesis. Choice (C) mixes it up with a consequence: a real polynomial of odd degree has a real root, but the pairing itself holds in every degree, as $(x-1)\left(x^2-2x+2\right)$, with roots $1$ and $1\pm i$, shows. Choice (D) takes the conjugate to be the negative: $-1-i=-(1+i)$, not $\overline{1+i}$.`
     },
     "ex-amc25": {
       kind: "example", slug: "2025-amc-12b-3",
@@ -447,7 +456,7 @@ The imaginary parts give $\sqrt3\,a+11=74$, so $a=21\sqrt3$, and then $b=\frac{2
     "p-chmmc18": {
       kind: "practice", slug: "2018-chmmc-individual-4",
       answer: "sqrt(3)", prompt: "Enter the exact value.",
-      solution: String.raw`Write $z=e^{i\alpha}$ and $w=e^{i\beta}$ (A2.20.5's notation, or $\cos\alpha+i\sin\alpha$). Then $z\bar w+\bar zw=2\operatorname{Re}(z\bar w)=2\cos(\alpha-\beta)=1$, so $\alpha-\beta=\pm60^\circ$ up to $360^\circ$. By sum-to-product (A2.17.5),
+      solution: String.raw`Write $z=\cos\alpha+i\sin\alpha$ and $w=\cos\beta+i\sin\beta$. Then $z\bar w+\bar zw=2\operatorname{Re}(z\bar w)=2\cos(\alpha-\beta)=1$, so $\alpha-\beta=\pm60^\circ$ up to $360^\circ$. By sum-to-product (A2.17.5),
 $$\begin{aligned}\operatorname{Re}(z+w)&=\cos\alpha+\cos\beta\\&=2\cos\frac{\alpha+\beta}2\cos\frac{\alpha-\beta}2,\end{aligned}$$
 and $\left|\cos\frac{\alpha-\beta}2\right|=\cos30^\circ=\frac{\sqrt3}2$, so $\operatorname{Re}(z+w)\le\sqrt3$. Equality holds for $\alpha=30^\circ$, $\beta=-30^\circ$, when $z+w=\sqrt3$.`
     },

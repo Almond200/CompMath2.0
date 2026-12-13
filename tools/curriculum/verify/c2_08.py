@@ -51,6 +51,14 @@ V["open-coins"] = sum(1 for p in range(26) for n in range(6) for d in range(3) i
 
 # ---------- C2.8.1 Coefficient encoding ----------
 V["c-die"] = sum(1 for a in range(1, 7) for b in range(1, 7) if a + b == 7)
+# c-marbles: handfuls from 3 identical reds and 2 identical blues; the wrong choices at x^2
+_X = sp.Symbol("x")
+_hand = [r + b for r in range(4) for b in range(3)]
+_good = sp.Poly(sp.expand((1 + _X + _X**2 + _X**3) * (1 + _X + _X**2)), _X)
+assert all(_good.coeff_monomial(_X**n) == _hand.count(n) for n in range(6)) and _hand.count(2) == 3
+assert sp.expand((1 + _X)**5).coeff(_X, 2) == math.comb(5, 2) == 10
+assert sp.expand((_X + _X**2 + _X**3) * (_X + _X**2)).coeff(_X, 2) == 1 and sp.expand(1 + _X + _X**2 + _X**3 + 1 + _X + _X**2).coeff(_X, 2) == 2
+V["c-marbles"] = "C"
 V["c-subset"] = sum(1 for r in range(5) for s in itertools.combinations(range(1, 5), r) if sum(s) == 5)
 blocks = list(itertools.product(range(2), range(3), range(4), range(4)))
 V["ex-ahsme89"] = setL("1989-ahsme-22", {"A": 29, "B": 39, "C": 48, "D": 56, "E": 62},

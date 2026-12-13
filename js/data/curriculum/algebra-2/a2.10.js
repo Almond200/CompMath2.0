@@ -153,6 +153,8 @@ __The initial terms can be matched.__ In part 1 we need $A+B=a_0$ and $Ar_1+Br_2
 
 __Nothing else is a solution.__ The formula with these $A,B$ obeys the recurrence and has the right initial terms, so it is the sequence (Section A2.10.1).
 
+{{item:c-double}}
+
 A recurrence for $a_n$ with an added constant, $a_{n+2}=pa_{n+1}+qa_n+s$, is shifted to this form by a constant $c$ with $c=pc+qc+s$, as in Section A2.10.2. When $1$ is a root of the characteristic equation that constant does not exist, and the differences $a_{n+1}-a_n$ obey a recurrence of order one instead (Section A2.10.1; {{ref:ex-pumac11}}).
 
 {{item:c-repeat}}
@@ -184,7 +186,7 @@ Two sequences defined together, such as $a_{n+1}=-b_n$ and $b_{n+1}=2a_n-3b_n$, 
 {{item:pp-cassini}}`
     },
     "A2.10.5": {
-      body: String.raw`__Extension.__ Nothing later in this volume depends on this section.
+      body: String.raw`__Extension.__ Nothing later in the volume's chapters depends on this section, but two of this chapter's Challenge Problems ({{ref:ch-hmmt23}} and {{ref:ch-pumac17}}) use its methods; read it before them.
 
 A recurrence $a_{n+1}=f(a_n)$ iterates the function $f$ (A2.8.2). When $f$ is linear we can solve it (Section A2.10.2). This section solves it for the next simplest functions, the __linear-fractional__ ones, $f(x)=\dfrac{px+q}{rx+s}$ with $r\ne0$ and $ps-qr\ne0$. The idea is the same: transform the sequence until it becomes arithmetic or geometric.
 
@@ -242,7 +244,7 @@ In each model, the recurrence came from a statement about one step: the largest 
 {{item:p-amc23}}`
     },
     "A2.10.7": {
-      body: String.raw`__Extension.__ A second-pass section: it can be read after the rest of the chapter.
+      body: String.raw`__Extension.__ A second-pass section. Section A2.10.8 uses its results, so read the two together.
 
 Many problems ask what a sequence approaches. A sequence $a_n$ __converges__ to $L$, or has __limit__ $L$, if $\lvert a_n-L\rvert$ becomes and stays smaller than any positive number we name. This volume uses only the facts A1.9 used for infinite geometric series: if $0\le\lvert p\rvert<1$, then $p^n$ tends to $0$; and a sequence that is __increasing and bounded above__ (or decreasing and bounded below) converges. The second fact is a property of the real numbers; we use it without proof.
 
@@ -394,7 +396,7 @@ Choice (D). (In fact $a_n=\frac{n(n+1)}2$.)`
 $$n+1=\frac{827392}{4096}=202,$$
 and $n=201$, choice (C).
 
-__Check.__ Without the shift we would have to undo the machine twelve times, $x\mapsto\frac{x-1}2$, and the same answer would appear only at the end.`
+__The slow route.__ Without the shift we would have to undo the machine twelve times, $x\mapsto\frac{x-1}2$, and the same answer would appear only at the end.`
     },
     "ex-amc26": {
       kind: "example", slug: "2026-amc-10a-18",
@@ -496,6 +498,15 @@ The last sum is more than $1$ and less than $1+\sum_{n=2}^{100}\frac1{n(n-1)}=2-
       q: String.raw`Let $a_0=2$, $a_1=5$ and $a_{n+2}=5a_{n+1}-6a_n$. Find $a_4$.`,
       answer: "97",
       solution: String.raw`$a_2=25-12=13$, $a_3=65-30=35$, $a_4=175-78=97$. Compare with powers: $2=1+1$, $5=2+3$, $13=4+9$, $35=8+27$, $97=16+81$.`
+    },
+    "c-double": {
+      kind: "checkpoint",
+      q: String.raw`Which sequence can satisfy $a_{n+2}=4a_{n+1}-4a_n$ for all $n\ge0$?`,
+      choices: [String.raw`$2^n+(-2)^n$`, String.raw`$(1+n)\,2^n$`, String.raw`$n^2\,2^n$`, String.raw`$3\cdot2^n+4^n$`],
+      answer: "B",
+      solution: String.raw`The characteristic equation is $r^2-4r+4=(r-2)^2=0$, with the double root $2$. By part 2 of the theorem every solution is $(A+Bn)2^n$, and $(1+n)2^n$ has this form with $A=B=1$: its terms $1,4,12,32$ obey the rule ($4\cdot12-4\cdot4=32$).
+
+The tempting choice $2^n+(-2)^n$ treats the repeated root as the pair $\pm2$. Those are the roots of $r^2-4=0$, the equation of the different recurrence $a_{n+2}=4a_n$; here the terms $2,0,8,0$ fail the rule, since $4\cdot8-4\cdot0=32\ne0$. A double root contributes $2^n$ and $n2^n$, so $n^2\,2^n$ (which would need a triple root) fails too, and $4^n$ takes a coefficient of the rule for a root.`
     },
     "c-repeat": {
       kind: "checkpoint",

@@ -60,13 +60,25 @@ Now bend the row into a ring of $n$ sectors, so that the last sector also touche
 
 The fix is to remember more. Among the row colorings with neighbors different, let $a_n$ count those whose two __end__ squares differ (exactly the ring colorings) and $b_n$ those whose end squares are equal.
 
+Every row coloring is counted once: $a_n+b_n=k(k-1)^{n-1}$. A row coloring of length $n$ with equal ends is the same as a coloring of the first $n-1$ squares whose ends differ (square $n$ is then forced to copy square $1$, which is allowed because square $n-1$ differs from square $1$): $b_n=a_{n-1}$. So
+$$a_n=k(k-1)^{n-1}-a_{n-1},$$
+starting from $a_2=k(k-1)$: in a row of two squares the ends are the two neighbors, so they always differ. With $k=3$ colors the recurrence is $a_n=3\cdot2^{n-1}-a_{n-1}$ with $a_2=6$:
+
+| $n$ | $2$ | $3$ | $4$ | $5$ | $6$ |
+|---|---|---|---|---|---|
+| $3\cdot2^{n-1}$ | $6$ | $12$ | $24$ | $48$ | $96$ |
+| $a_n$ | $6$ | $6$ | $18$ | $30$ | $66$ |
+
+Each $a_n$ is $2$ away from a power of $2$: $6=4+2$, $6=8-2$, $18=16+2$, $30=32-2$, $66=64+2$. The power is $2^n=(k-1)^n$, and the correction $\pm2=\pm(k-1)$ alternates in sign.
+
 :::theorem thm-ring | Colorings of a ring | ring-coloring formula
 The number of ways to color a ring of $n\ge2$ sectors with $k$ colors so that neighboring sectors differ is
 $$a_n=(k-1)^n+(-1)^n(k-1).$$
 :::
 
-Every row coloring is counted once: $a_n+b_n=k(k-1)^{n-1}$. A row coloring of length $n$ with equal ends is the same as a coloring of the first $n-1$ squares whose ends differ (square $n$ is then forced to copy square $1$, which is allowed because square $n-1$ differs from square $1$): $b_n=a_{n-1}$. So $a_n=k(k-1)^{n-1}-a_{n-1}$, starting from $a_2=k(k-1)$, and substituting the formula for $a_{n-1}$ gives the formula for $a_n$:
+__Proof.__ For $n=2$ the formula gives $(k-1)^2+(k-1)=k(k-1)=a_2$. If it holds for $a_{n-1}$, substituting it into the recurrence gives the formula for $a_n$:
 $$\begin{aligned}&k(k-1)^{n-1}-(k-1)^{n-1}-(-1)^{n-1}(k-1)\\&\quad=(k-1)^n+(-1)^n(k-1).\end{aligned}$$
+$\square$
 
 {{item:ex-ring}}
 
@@ -192,9 +204,9 @@ The same tables work for probabilities, with one change: each step's count is we
 
 {{item:p-bmt25}}
 
-{{item:p-amc19}}
+{{item:p-mbmt23}}
 
-{{item:p-mbmt23}}`
+{{item:p-amc19}}`
     },
     "C2.5.6": {
       body: String.raw`A __derangement__ of $n$ objects is a permutation that moves every object: no letter in its own envelope. Chapter C2.2 counted derangements by inclusion–exclusion. A recurrence gives the same numbers by a different route.

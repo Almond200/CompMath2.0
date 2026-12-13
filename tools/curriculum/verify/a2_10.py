@@ -338,4 +338,12 @@ _s = it(_f, D(1), 400); assert all(_s[i] < _s[i + 1] < 2 for i in range(400)) an
 _s = it(_f, D(14) / 5, 400); assert all(2 < _s[i + 1] < _s[i] for i in range(400)) and _s[400] - 2 < D(10) ** -30
 _s = it(_f, D(4), 10); assert all(_s[i] < _s[i + 1] for i in range(10)) and _s[10] > 10 ** 6
 
+# A2.10.4 Checkpoint c-double: which sequence satisfies a_{n+2} = 4a_{n+1} - 4a_n
+_ok = lambda f: all(f(k + 2) == 4 * f(k + 1) - 4 * f(k) for k in range(20))
+_cands = {"A": lambda k: 2 ** k + (-2) ** k, "B": lambda k: (1 + k) * 2 ** k, "C": lambda k: k * k * 2 ** k, "D": lambda k: 3 * 2 ** k + 4 ** k}
+assert [L for L in "ABCD" if _ok(_cands[L])] == ["B"]
+assert [_cands["B"](k) for k in range(4)] == [1, 4, 12, 32] and 4 * 12 - 4 * 4 == 32
+assert [_cands["A"](k) for k in range(4)] == [2, 0, 8, 0] and 4 * 8 - 4 * 0 == 32
+V["c-double"] = "B"
+
 finish("algebra-2/A2.10", V, LETTER)

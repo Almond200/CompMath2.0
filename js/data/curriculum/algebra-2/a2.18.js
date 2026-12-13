@@ -102,6 +102,8 @@ The theorem gives a period, not always the least one: $\sin x$ and $\sin x\cos x
 
 {{item:c-amp}}
 
+{{item:c-shift}}
+
 {{item:ex-recover}}
 
 {{item:ex-utah10}}
@@ -329,6 +331,13 @@ Since $s<0.01$, $\frac s4>s^2=A$. The order from smallest to largest is $B,A,D,C
       q: String.raw`What is the least positive period of $y=-2\cos\frac{\pi x}4+1$?`,
       answer: "8",
       solution: String.raw`Here $\omega=\frac\pi4$, so the period is $\frac{2\pi}{\pi/4}=8$. The sign of the amplitude and the shift $+1$ do not change it.`
+    },
+    "c-shift": {
+      kind: "checkpoint",
+      q: String.raw`How is the graph of $y=\sin\left(2x-\frac\pi3\right)$ obtained from the graph of $y=\sin2x$?`,
+      choices: [String.raw`Shift it right by $\frac\pi3$`, String.raw`Shift it right by $\frac\pi6$`, String.raw`Shift it left by $\frac\pi3$`, String.raw`Shift it left by $\frac\pi6$`],
+      answer: "B",
+      solution: String.raw`Factor out $\omega$: $\sin\left(2x-\frac\pi3\right)=\sin\left(2\left(x-\frac\pi6\right)\right)$, so the new function takes at $x$ the value that $\sin2x$ took at $x-\frac\pi6$, and every point of the graph moves $\frac\pi6$ to the right. That is the phase shift $-\frac\varphi\omega=\frac{\pi/3}2$ of {{ref:thm-sinus}}: the zero of $\sin2x$ at $x=0$ moves to $x=\frac\pi6$. Choice (A) is the tempting one: it reads the shift off the angle $2x-\frac\pi3$ without dividing by $\omega=2$, but the graph of $\sin2x$ moved right by $\frac\pi3$ is $\sin\left(2x-\frac{2\pi}3\right)$. Choices (C) and (D) take the minus sign to mean a move to the left.`
     },
     "ex-recover": {
       kind: "example",

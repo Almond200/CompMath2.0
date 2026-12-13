@@ -257,7 +257,7 @@ A problem that asks whether a value is forced is asking about existence: a value
 
 ### A pattern is not a proof
 
-Checking cases can prove a "there is" statement, by exhibiting the case, and can disprove a "for every" statement, by finding the counterexample. It never proves a "for every" statement about infinitely many cases. Induction can prove a formula that a pattern suggests; it cannot replace the proof, and it does not apply to a pattern with no step to justify it.
+Checking cases can prove a "there is" statement, by exhibiting the case, and can disprove a "for every" statement, by finding the counterexample. It never proves a "for every" statement about infinitely many cases. Induction can turn a pattern into a proof, but only by proving the step from each case to the next. Where no such step can be found, the pattern proves nothing, however many cases it covers.
 
 ### Practice
 

@@ -49,9 +49,7 @@ In degrees the same facts read $\frac{\pi r\theta}{180}$ and $\frac{\pi r^2\thet
 
 ### Practice
 
-{{item:pp-seg}}
-
-{{item:p-hmmt06}}`
+{{item:pp-seg}}`
     },
     "A2.16.2": {
       body: String.raw`In A2.15.1 an acute angle $\theta$ put the point $(\cos\theta,\sin\theta)$ on the unit circle. The definition for every angle keeps that picture and lets the ray turn as far as it likes.
@@ -94,11 +92,11 @@ __Ranges.__ Since $x^2+y^2=1$, both coordinates lie in $[-1,1]$, and each value 
 
 ### Practice
 
+{{item:pp-val}}
+
 {{item:p-ahsme58}}
 
-{{item:p-amc06}}
-
-{{item:pp-val}}`
+{{item:p-amc06}}`
     },
     "A2.16.3": {
       body: String.raw`Because $P=(\cos\theta,\sin\theta)$ lies on the unit circle, the identities of A2.15.4 hold for every angle.
@@ -145,6 +143,8 @@ In radians, replace $180^\circ$ by $\pi$, $90^\circ$ by $\frac\pi2$ and $360^\ci
 
 {{item:c-red}}
 
+{{item:c-tanper}}
+
 {{item:ex-umd00}}
 
 {{item:ex-hmmt98}}
@@ -155,13 +155,13 @@ __Sums over a period.__ A sum of values at equally spaced angles that run throug
 
 ### Practice
 
+{{item:pp-cyc}}
+
 {{item:p-umd12}}
 
 {{item:p-lehigh25}}
 
 {{item:p-amc21}}
-
-{{item:pp-cyc}}
 
 {{item:pp-six}}`
     },
@@ -366,9 +366,9 @@ A bound on a trigonometric expression comes from three sources: the ranges, $|\s
 
 {{item:c-ext}}
 
-{{item:ex-tri}}
-
 {{item:ex-chmmc14}}
+
+{{item:ex-tri}}
 
 ### Practice
 
@@ -438,7 +438,7 @@ Check with coterminal angles: $-\frac{9\pi}2=-2\cdot2\pi-\frac\pi2$, a quarter-t
       answer: "6pi-9sqrt(3)", prompt: "Enter the area.",
       solution: String.raw`The chord and the two radii to its ends form an equilateral triangle of side $6$, so the central angle is $\frac\pi3$. The sector has area $\frac12\cdot6^2\cdot\frac\pi3=6\pi$ ({{ref:thm-arc}}) and the triangle has area $\frac{\sqrt3}4\cdot36=9\sqrt3$. The region between the chord and the shorter arc is the difference, $6\pi-9\sqrt3\approx3.27$.`
     },
-    "p-hmmt06": {
+    "ch-hmmt06": {
       kind: "practice", slug: "2006-hmmt-february-algebra-5",
       hints: [String.raw`How fast does the minute hand gain on the hour hand, on each clock? When do two such turning angles show the same angle between $0^\circ$ and $180^\circ$?`],
       answer: "33", prompt: "Enter the number.",
@@ -495,6 +495,13 @@ $$\left(-\frac{\sqrt3}2\right)\left(-\frac{\sqrt3}2\right)-1=\frac34-1=-\frac14.
       q: String.raw`Find $\tan840^\circ$.`,
       answer: "-sqrt(3)",
       solution: String.raw`$840^\circ=2\cdot360^\circ+120^\circ$, and $\tan120^\circ=\tan\left(180^\circ-60^\circ\right)=-\tan60^\circ=-\sqrt3$. (The tangent has period $180^\circ$, so $840^\circ-5\cdot180^\circ=-60^\circ$ gives the same answer at once.)`
+    },
+    "c-tanper": {
+      kind: "checkpoint",
+      q: String.raw`Angles $u$ and $v$ have $\tan u=\tan v$, both defined. What follows?`,
+      choices: [String.raw`$u=v$`, String.raw`$u-v$ is a multiple of $360^\circ$`, String.raw`$u-v$ is a multiple of $180^\circ$`, String.raw`$u+v$ is a multiple of $180^\circ$`],
+      answer: "C",
+      solution: String.raw`The tangent has period $180^\circ$ (the row for $180^\circ+\theta$) and increases on $\left(-90^\circ,90^\circ\right)$, so equal tangents mean angles that differ by a multiple of $180^\circ$, and every such pair works: $\tan225^\circ=\tan45^\circ=1$. That pair also rules out (A) and (B), since $225^\circ-45^\circ=180^\circ$. Choice (B) is the tempting one: it carries the period $360^\circ$ of sine and cosine over to the tangent, but the half-turn changes the signs of both coordinates and leaves their quotient alone. Choice (D) confuses the period with the row for $180^\circ-\theta$, which changes the sign of the tangent: $\tan30^\circ\ne\tan150^\circ$.`
     },
     "ex-umd00": {
       kind: "example", slug: "2000-umd-hsmc-part-i-18",
@@ -666,7 +673,7 @@ The same problem with the numbers $4$ and $5$ is 2009 HMMT February Algebra 3.`
     },
     "ex-ahsme85": {
       kind: "example", slug: "1985-ahsme-16",
-      title: "Two angles that add to $45^\circ$",
+      title: String.raw`Two angles that add to $45^\circ$`,
       solution: String.raw`Since $A+B=45^\circ$, the tangent formula gives $1=\tan45^\circ=\dfrac{\tan A+\tan B}{1-\tan A\tan B}$, so $\tan A+\tan B+\tan A\tan B=1$. Adding $1$ to both sides and factoring,
 $$(1+\tan A)(1+\tan B)=2.$$
 Choice (B). Neither $\tan20^\circ$ nor $\tan25^\circ$ has a simple exact value, but the product does.`
@@ -1035,5 +1042,5 @@ using {{ref:thm-cos}} twice. By the product formula of A2.16.5 this is $-\cos^2\
     }
   },
   review: { title: "Review Problems", items: ["r-ahsme99", "r-umd26", "r-ahsme83", "r-lehigh07", "r-lehigh10", "r-aime96", "r-amc24", "r-smt21", "r-pumac14", "r-aime91", "r-aime95", "r-arml10", "r-arml16", "rp-tri"] },
-  challenge: { title: "Challenge Problems", items: ["ch-duke11", "ch-hmmt23", "ch-amc04", "ch-amc09", "ch-hmmt18", "chp-cos"] }
+  challenge: { title: "Challenge Problems", items: ["ch-duke11", "ch-hmmt23", "ch-amc04", "ch-amc09", "ch-hmmt18", "ch-hmmt06", "chp-cos"] }
 };

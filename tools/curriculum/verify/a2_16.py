@@ -76,7 +76,7 @@ for a, b in zip(cuts, cuts[1:]):
         t = a + (b - a) * ha / (ha - hb)
         if a <= t <= b: zeros.add(t)
 zeros = {z for z in zeros if z < 1440}
-assert len(zeros) == 33 == int(key("2006-hmmt-february-algebra-5")); V["p-hmmt06"] = 33
+assert len(zeros) == 33 == int(key("2006-hmmt-february-algebra-5")); V["ch-hmmt06"] = 33
 
 # ---- A2.16.2 ----
 V["c-point"] = R(-5, 13) - R(-12, 13); assert V["c-point"] == R(7, 13)
@@ -326,5 +326,10 @@ edges = roots(feas, 0, 2 * mp.pi)
 assert near(min(mp.cos(a) for a in edges), (-1 - mp.sqrt(7)) / 4); V["ch-hmmt18"] = (-1 - S(7)) / 4
 xs = roots(lambda x: mp.sin(1 + mp.cos(x) ** 2 + mp.sin(x) ** 4) - mp.mpf(13) / 14, 0, mp.pi)
 assert xs and all(near(mp.cos(1 + mp.sin(x) ** 2 + mp.cos(x) ** 4), -3 * mp.sqrt(3) / 14) for x in xs); V["ch-hmmt23"] = -3 * S(3) / 14
+
+# c-tanper: equal tangents exactly when the angles differ by a multiple of 180 degrees
+assert near(mp.tan(D(225)), mp.tan(D(45))) and near(mp.tan(D(45)), 1) and not near(mp.tan(D(30)), mp.tan(D(150)))
+assert all(near(mp.tan(D(u)), mp.tan(D(u + 180 * k)), 1e-15) for u in range(-89, 90, 7) for k in (-2, -1, 1, 3))
+V["c-tanper"] = "C"
 
 finish("algebra-2/A2.16", V, LETTER)

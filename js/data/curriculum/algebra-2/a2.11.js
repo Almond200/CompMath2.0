@@ -139,6 +139,8 @@ The theorem applies only when the sum or the product is a constant, and the boun
 2. __Check the signs.__ AM–GM needs nonnegative terms.
 3. __Check equality.__ Find where the terms are equal, and check that this point lies in the domain. If it does not, the bound is not attained, and another argument is needed.
 
+{{item:c-split}}
+
 {{item:ex-ahsme65}}
 
 {{item:ex-utah20}}
@@ -204,15 +206,15 @@ __When AM–GM is not enough.__ Each AM–GM is an equality only when its terms 
 
 ### Practice
 
-{{item:p-col20}}
-
-{{item:p-lehigh16b}}
-
 {{item:pp-cyc}}
+
+{{item:pp-nine}}
+
+{{item:p-col20}}
 
 {{item:pp-weights}}
 
-{{item:pp-nine}}`
+{{item:p-lehigh16b}}`
     }
   },
   close: {
@@ -344,6 +346,15 @@ The nearest integer is $14$: choice (D). By {{ref:thm-amgm2}} the ratio of the m
       answer: "6",
       solution: String.raw`The product $x\cdot\frac9x=9$ is constant, so $x+\frac9x\ge2\sqrt9=6$, with equality when $x=\frac9x$, that is, $x=3$.`
     },
+    "c-split": {
+      kind: "checkpoint",
+      q: String.raw`What is the smallest value of $x^2+\dfrac{16}x$ for $x>0$?`,
+      choices: [String.raw`$8$`, String.raw`$8\sqrt[3]4$, at the $x$ where $x^2=\dfrac{16}x$`, String.raw`$12$`, String.raw`There is none: the product $x^2\cdot\dfrac{16}x=16x$ is not constant, so AM–GM gives no bound.`],
+      answer: "C",
+      solution: String.raw`Split $\frac{16}x$ into $\frac8x+\frac8x$. The three terms $x^2$, $\frac8x$, $\frac8x$ have the constant product $64$, so their sum is at least $3\sqrt[3]{64}=12$, with equality when $x^2=\frac8x$, that is, $x=2$: $4+8=12$.
+
+The tempting $8\sqrt[3]4\approx12.70$ makes the two given terms equal. But for these two terms AM–GM gives $x^2+\frac{16}x\ge2\sqrt{16x}$, a bound that changes with $x$, so its equality case is not the minimum: the value at $x=2$ is smaller. The answer $8$ treats the product as $16$, and a product that is not constant calls for a different split, not for giving up.`
+    },
     "ex-ahsme65": {
       kind: "example", slug: "1965-ahsme-34",
       title: "Shift, then divide",
@@ -358,7 +369,7 @@ __Domain.__ $t=\frac32$ means $x=\frac12\ge0$, which is allowed. The smallest va
       title: "Choosing factors with a constant sum",
       solution: String.raw`__The volume.__ With height $h$, the edges give $8x+4h=16$, so $h=4-2x$ and $V=x^2(4-2x)$.
 
-__A constant sum.__ The factors $x,x,h$ do not have a constant sum, but $x$, $x$ and $4-2x$ do: their sum is $4$. By {{ref:thm-opt}}, $V=x\cdot x\cdot(4-2x)\le\left(\frac43\right)^3$, with equality when $x=4-2x$, that is, $x=\frac43$ (and then $h=\frac43$: the box is a cube).
+__A constant sum.__ The edge condition says $2x+h=4$, so the three factors of $V=x\cdot x\cdot h$ already have a constant sum: $x+x+h=4$. By {{ref:thm-opt}}, $V=x\cdot x\cdot(4-2x)\le\left(\frac43\right)^3$, with equality when $x=4-2x$, that is, $x=\frac43$ (and then $h=\frac43$: the box is a cube).
 
 So $x=\frac43$ inches: choice (d).`
     },
@@ -614,7 +625,7 @@ Multiplying, $(1+2a)(2+2b)(2a+b)\ge16\sqrt{2a\cdot b\cdot2ab}=32ab$. So the equa
       answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`__The roots are positive.__ For $x\le0$, each of $x^3$, $-ax^2$, $bx$ is at most $0$ and $-a<0$, so the polynomial is negative and has no root there.
 
-__AM–GM.__ With roots $r,s,t>0$, Vieta's formulas give $r+s+t=a$ and $rst=a$. So $a\ge3\sqrt[3]a$, that is, $a^3\ge27a$ and $a\ge3\sqrt3$. Equality needs $r=s=t=\sqrt3$, so at the smallest $a=3\sqrt3$ the roots are forced, and $b=rs+st+tr=9$. The polynomial is $\left(x-\sqrt3\right)^3$. Choice (B).`
+__AM–GM.__ With roots $r,s,t>0$, the polynomial is $(x-r)(x-s)(x-t)=x^3-(r+s+t)x^2+(rs+st+tr)x-rst$. Comparing coefficients with $x^3-ax^2+bx-a$ (Vieta's formulas, Section A2.13.1) gives $r+s+t=a$ and $rst=a$. So $a\ge3\sqrt[3]a$, that is, $a^3\ge27a$ and $a\ge3\sqrt3$. Equality needs $r=s=t=\sqrt3$, so at the smallest $a=3\sqrt3$ the roots are forced, and $b=rs+st+tr=9$. The polynomial is $\left(x-\sqrt3\right)^3$. Choice (B).`
     },
     "ch-hmmt05": {
       kind: "practice", slug: "2005-hmmt-february-algebra-7",

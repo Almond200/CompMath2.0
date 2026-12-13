@@ -157,6 +157,14 @@ assert abs(best - 10) < 1e-2 and close(dist((-1, 7), (7, 1)), 10); V["p-lehigh22
 
 # ---------------- G2.12.4 compositions ----------------
 V["c-two"] = sp.Integer(50)
+# c-order: reflections in lines at 0 and 25 degrees; l1 then l2 turns by +50, l2 then l1 by -50 (exactly)
+def _refl(a): a = sp.rad(a); return sp.Matrix([[sp.cos(2 * a), sp.sin(2 * a)], [sp.sin(2 * a), -sp.cos(2 * a)]])
+def _rotm(a): a = sp.rad(a); return sp.Matrix([[sp.cos(a), -sp.sin(a)], [sp.sin(a), sp.cos(a)]])
+_R1, _R2 = _refl(0), _refl(25)
+assert sp.simplify(_R2 * _R1 - _rotm(50)) == sp.zeros(2) and sp.simplify(_R1 * _R2 - _rotm(-50)) == sp.zeros(2)
+assert sp.simplify((_R1 * _R2).det() - 1) == 0 and sp.simplify(_R1 * _R2 - _R2 * _R1) != sp.zeros(2)
+assert sp.simplify(_refl(0) * _refl(90) - _refl(90) * _refl(0)) == sp.zeros(2)   # perpendicular lines: the orders agree
+V["c-order"] = "D"
 # coincident perpendicular bisectors x = 2: search the line for the rotation centre sending X->X', Y->Y'
 Xs, Xi, Ys, Yi = (0, 0), (4, 0), (1, 2), (3, 2)
 th = math.degrees(math.atan2(2, -1) - math.atan2(2, 1))

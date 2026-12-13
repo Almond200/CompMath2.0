@@ -42,6 +42,8 @@ so $3x+4y\le5$, with equality when $(x,y)$ is a positive multiple of $(3,4)$: th
 
 {{fig:tangent}}
 
+{{item:c-eqcase}}
+
 {{item:ex-duke07}}
 
 {{item:ex-pumac23}}
@@ -99,9 +101,9 @@ To use it, write each term as a square over a positive denominator, so that the 
 
 {{item:p-recip}}
 
-{{item:p-duke16}}
-
 {{item:p-pumac10}}
+
+{{item:p-duke16}}
 
 {{item:pp-titu}}`
     },
@@ -252,6 +254,15 @@ Short reference versions: [[cauchy-schwarz]], [[lagranges-identity]], [[weighted
       answer: "4",
       solution: String.raw`$5\cdot25-11^2=125-121=4$. That is $(1\cdot4-2\cdot3)^2$: in general $(a^2+b^2)(c^2+d^2)-(ac+bd)^2=(ad-bc)^2$, which is never negative.`
     },
+    "c-eqcase": {
+      kind: "checkpoint",
+      q: String.raw`For which second list $(b_1,b_2)$ is Cauchy–Schwarz an equality with the first list $(1,2)$, that is, $(b_1+2b_2)^2=(1^2+2^2)\left(b_1^2+b_2^2\right)$?`,
+      choices: [String.raw`$(2,1)$`, String.raw`$(-3,-6)$`, String.raw`$(2,3)$`, String.raw`None of these: equality needs $(b_1,b_2)=t(1,2)$ with $t>0$.`],
+      answer: "B",
+      solution: String.raw`$(-3,-6)=-3\cdot(1,2)$ is a multiple of the first list, and the theorem allows any number $t$: the left side is $(-3-12)^2=225$ and the right side is $5\cdot45=225$.
+
+The tempting "none" carries over the opening's condition. There the bound $3x+4y\le5$ on the sum itself needed a positive multiple; a negative multiple makes the sum as small as possible, $-15=-\sqrt{5\cdot45}$, and the square does not see the sign. The list $(2,1)$ has the same entries in another order but is not proportional ($16<25$), and $(2,3)$ is a shift of $(1,2)$, not a multiple ($64<65$).`
+    },
     "ex-duke07": {
       kind: "example", slug: "2007-duke-math-meet-individual-3",
       title: "A sum on a circle",
@@ -316,7 +327,7 @@ __The range.__ $\frac{s^2-4s}2=\frac{(s-2)^2-4}2$ on $[0,12]$ runs from $-2$ (at
     "p-hmmt00": {
       kind: "practice", slug: "2000-hmmt-february-geometry-2",
       answer: "6sqrt(6)", prompt: "Enter the exact value.",
-      solution: String.raw`By Apollonius's theorem, the median to side $a$ has $m_a^2=\frac{2b^2+2c^2-a^2}4$. Adding the three, $m_a^2+m_b^2+m_c^2=\frac34\left(a^2+b^2+c^2\right)=72$. By the quadratic-mean form, $(m_a+m_b+m_c)^2\le3\cdot72=216$, so the sum of the medians is at most $6\sqrt6$, with equality when the medians are equal: for the equilateral triangle of side $\sqrt{32}$.`
+      solution: String.raw`By the median-length formula (G2.5.5), the median to side $a$ has $m_a^2=\frac{2b^2+2c^2-a^2}4$. Adding the three, $m_a^2+m_b^2+m_c^2=\frac34\left(a^2+b^2+c^2\right)=72$. By the quadratic-mean form, $(m_a+m_b+m_c)^2\le3\cdot72=216$, so the sum of the medians is at most $6\sqrt6$, with equality when the medians are equal: for the equilateral triangle of side $\sqrt{32}$.`
     },
     "p-pumac13": {
       kind: "practice", slug: "2013-pumac-division-a-algebra-5",
@@ -334,7 +345,7 @@ At $w=\frac{25}2$, $S=\frac{25}2$ and equality needs $x=y+2=z+2=\frac{S+4}3=\fra
       kind: "checkpoint",
       q: String.raw`Positive numbers $a$ and $b$ satisfy $a+b=3$. Find the smallest value of $\dfrac1a+\dfrac4b$.`,
       answer: "3",
-      solution: String.raw`By the Engel form, $\frac{1^2}a+\frac{2^2}b\ge\frac{(1+2)^2}{a+b}=3$, with equality when $\frac1a=\frac2b$, that is, $a=1$ and $b=2$: then $1+2=3$.`
+      solution: String.raw`Multiply by $a+b=3$: $\left(\frac1a+\frac4b\right)(a+b)=5+\frac ba+\frac{4a}b$, and the last two terms have the constant product $4$, so by AM–GM (A2.11) the product is at least $5+2\sqrt4=9$. Hence $\frac1a+\frac4b\ge\frac93=3$, with equality when $\frac ba=\frac{4a}b$, that is, $b=2a$: $a=1$ and $b=2$, and then $1+2=3$. {{ref:thm-engel}} does this in one step: $\frac{1^2}a+\frac{2^2}b\ge\frac{(1+2)^2}{a+b}=3$.`
     },
     "ex-nes": {
       kind: "example",

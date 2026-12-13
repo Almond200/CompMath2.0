@@ -148,11 +148,11 @@ A number between the roots is a number where the graph is below the axis ({{ref:
 
 {{item:p-ahsme57}}
 
+{{item:p-own-roots}}
+
 {{item:p-hmmt08}}
 
-{{item:p-aime11}}
-
-{{item:p-own-roots}}`
+{{item:p-aime11}}`
     },
     "A2.6.3": {
       body: String.raw`When the coefficients are integers and the roots, or the values, must be integers too, the algebra of quadratics meets the number theory of Volume I.
@@ -204,13 +204,13 @@ The quadratic $x^2+x+41$ is prime at $x=0,1,\dots,39$, but $40^2+40+41=41^2$. No
 
 {{item:p-lehigh10}}
 
+{{item:p-own-intval}}
+
 {{item:p-ahsme75}}
 
 {{item:p-hmmt25}}
 
-{{item:p-amc14}}
-
-{{item:p-own-intval}}`
+{{item:p-amc14}}`
     },
     "A2.6.4": {
       body: String.raw`A quadratic can be an instrument rather than the object of a problem: build one from the data, and use what is true of every quadratic.
@@ -240,7 +240,7 @@ Part 1 of {{ref:thm-loc}} proves that a root exists, and on which side of a numb
 
 ### Compositions
 
-If $f(x)=x$, then $f(f(x))=f(x)=x$: a fixed point of $f$ is a fixed point of $f\circ f$. For a quadratic $f(x)=ax^2+bx+c$ this is an identity between polynomials. Since $f(u)-f(v)=(u-v)\big(a(u+v)+b\big)$, taking $u=f(x)$ and $v=x$ gives
+A number $x$ with $f(x)=x$ is a __fixed point__ of $f$. If $f(x)=x$, then $f(f(x))=f(x)=x$: a fixed point of $f$ is a fixed point of $f\circ f$. For a quadratic $f(x)=ax^2+bx+c$ this is an identity between polynomials. Since $f(u)-f(v)=(u-v)\big(a(u+v)+b\big)$, taking $u=f(x)$ and $v=x$ gives
 $$\begin{aligned}f(f(x))-x&=\big[f(f(x))-f(x)\big]+\big[f(x)-x\big]\\&=\big(f(x)-x\big)\big(a\,(f(x)+x)+b+1\big).\end{aligned}$$
 So the quartic equation $f(f(x))=x$ splits into two quadratic equations.
 
@@ -248,9 +248,9 @@ So the quartic equation $f(f(x))=x$ splits into two quadratic equations.
 
 ### Practice
 
-{{item:p-pumac22}}
-
 {{item:p-ahsme74}}
+
+{{item:p-pumac22}}
 
 {{item:p-own-max}}`
     }

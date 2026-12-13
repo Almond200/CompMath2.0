@@ -205,6 +205,10 @@ __Proof.__ $P(x)-P(a)=\sum_kc_k\left(x^k-a^k\right)$, and each $x^k-a^k=(x-a)\le
 
 So an integer root $r$ of $P$ makes $r-b$ divide $P(b)$ for every integer $b$: each value of $P$ restricts where the root can be.
 
+{{item:c-intcoef}}
+
+{{item:c-p10}}
+
 {{item:ex-amc11}}
 
 ### Several variables
@@ -232,7 +236,7 @@ An expression that changes sign when two variables are swapped vanishes when the
 {{item:p-aime86}}`
     },
     "A2.13.6": {
-      body: String.raw`__Second-pass extension.__ This section reads the graph of a polynomial from its factored form. It can be left until the rest of the chapter is secure.
+      body: String.raw`This section reads the graph of a polynomial from its factored form. Its sign charts are used again for rational functions in A2.14.
 
 If $P(x)=(x-r)^mQ(x)$ with $Q(r)\ne0$, the root $r$ has __multiplicity__ $m$; a root of multiplicity $1$ is __simple__, of multiplicity $2$ __double__.
 
@@ -443,7 +447,7 @@ __The next power sum.__ $p_6=5\cdot(-25)-7\cdot23=-286$.`
       title: "Reciprocals, then squares",
       solution: String.raw`The reciprocals $\frac1a,\frac1b,\frac1c$ are the roots of the reversed polynomial $x^3-3x^2+0x+1$ (the coefficient $0$ is kept). For it $e_1=3$ and $e_2=0$, so
 $$\frac1{a^2}+\frac1{b^2}+\frac1{c^2}=e_1^2-2e_2=9.$$
-Choice (E). This answers the second question of the chapter's opening; the first is $a^2+b^2+c^2=0^2-2(-3)=6$.`
+Choice (E). {{ref:ex-open}} reached the same $9$ by putting the reciprocal sums over the denominator $abc$; the reversed polynomial does that bookkeeping once, and its $e_1$, $e_2$ go straight into Newton's identities.`
     },
     "ex-bmt23": {
       kind: "example", slug: "2023-bmt-algebra-5",
@@ -560,6 +564,21 @@ By {{ref:thm-rrt}} an integer root of $t^3-30t-700$ divides $700$, and $t=10$ wo
       solution: String.raw`__The polynomial.__ $x^2=5+2\sqrt6$, so $\left(x^2-5\right)^2=24$, that is, $x^4-10x^2+1=0$.
 
 __No rational root.__ The polynomial is monic with integer coefficients, so a rational root is an integer dividing $1$: $\pm1$. But $1-10+1=-8\ne0$. So the polynomial has no rational root, and its root $\sqrt2+\sqrt3$ is irrational.`
+    },
+    "c-intcoef": {
+      kind: "checkpoint",
+      q: String.raw`The polynomial $P(x)=\dfrac{x(x+1)}2$ takes an integer value at every integer. Does $a-b$ divide $P(a)-P(b)$ for all integers $a\ne b$?`,
+      choices: [String.raw`Yes: $P$ takes integer values at the integers, and that is all the proof uses.`, String.raw`No: integer values at the integers are not enough.`, String.raw`Yes, by part 1: $P(x)-P(a)=(x-a)Q(x)$ for every polynomial.`, String.raw`No: it fails for every pair $a\ne b$.`],
+      answer: "B",
+      solution: String.raw`$P(3)-P(1)=6-1=5$, which is not a multiple of $3-1=2$. Part 2 needs integer coefficients, because the proof divides each $x^k-a^k$ by $x-a$ coefficient by coefficient. Here the quotient is $Q(x)=\frac{x+a+1}2$, which is not an integer when $x+a$ is even.
+
+The tempting "yes, by part 1" forgets that part 1 says nothing about whether $Q(b)$ is an integer. The divisibility does not fail for every pair either: for $a=1$, $b=0$, $P(1)-P(0)=1$ is a multiple of $1$.`
+    },
+    "c-p10": {
+      kind: "checkpoint",
+      q: String.raw`A polynomial $P$ with integer coefficients has $P(3)=5$ and $30<P(10)<40$. Find $P(10)$.`,
+      answer: "33",
+      solution: String.raw`By {{ref:thm-diff}}, $10-3=7$ divides $P(10)-5$, so $P(10)$ is in the list $\dots,26,33,40,\dots$. Only $33$ lies strictly between $30$ and $40$. Such a $P$ exists: $P(x)=4x-7$ has $P(3)=5$ and $P(10)=33$.`
     },
     "ex-amc11": {
       kind: "example", slug: "2011-amc-12a-20",

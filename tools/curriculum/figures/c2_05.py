@@ -138,7 +138,7 @@ assert sorted(pairs) == sorted([k * k for k in range(4, 10)] + [3 * k * k for k 
 E = [(p // 10, p % 10) for p in pairs]
 pos = {4: (0, 0), 8: (1.6, 0), 1: (3.2, 0), 6: (1.6, 1.4), 2: (4.8, 0), 5: (6.4, 0), 7: (5.6, 1.2), 9: (0, -1.4), 3: (3.2, 1.4)}
 f = Fig("digit-graph", "Nine circles labeled with digits. Arrows: 4 to 9, 4 to 8, 8 to 1, 1 to 6, 6 to 4, 3 to 6, 1 to 2, 2 to 5, 2 to 7 and 7 to 5. The loop 4, 8, 1, 6 is drawn in the book's color",
-        "An arrow for each allowed pair of adjacent digits. A number is a walk from $4$ to $5$: some trips around the loop $4\to8\to1\to6\to4$, then $1\to2$, then $5$ directly or through $7$.",
+        r"An arrow for each allowed pair of adjacent digits. A number is a walk from $4$ to $5$: some trips around the loop $4\to8\to1\to6\to4$, then $1\to2$, then $5$ directly or through $7$.",
         (-0.8, 7.2, -2.2, 2.2), width=440)
 loop = {(4, 8), (8, 1), (1, 6), (6, 4)}
 for d, p in pos.items(): node(f, p, str(d))

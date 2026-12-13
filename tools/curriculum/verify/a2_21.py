@@ -274,4 +274,14 @@ for nn in range(30):
     assert Mpell ** nn == M([[an, 2 * bn], [bn, an]]) and an ** 2 - 2 * bn ** 2 == (-1) ** nn
     an, bn = an + 2 * bn, an + bn
 
+# c-square: (A+B)^2 = A^2+AB+BA+B^2 always; (A), (B), (D) fail for the shear S, quarter turn R and N
+_S, _R, _N = M([[1, 1], [0, 1]]), M([[0, -1], [1, 0]]), M([[0, 1], [0, 0]])
+assert _S * _R == M([[1, -1], [1, 0]]) and _R * _S == M([[0, -1], [1, 1]])
+assert (_S + _R) ** 2 - (_S ** 2 + 2 * _S * _R + _R ** 2) == _R * _S - _S * _R == M([[-1, 0], [0, 1]])
+assert (_S + _R) ** 2 == _S ** 2 + _S * _R + _R * _S + _R ** 2 and (_S * _R) ** 2 != _S ** 2 * _R ** 2
+assert _N * _N == sp.zeros(2, 2) and _N != sp.zeros(2, 2)
+_a = sp.Matrix(2, 2, sp.symbols("a0:4")); _b = sp.Matrix(2, 2, sp.symbols("b0:4"))
+assert sp.expand((_a + _b) ** 2 - (_a ** 2 + _a * _b + _b * _a + _b ** 2)) == sp.zeros(2, 2)
+V["c-square"] = "C"
+
 finish("algebra-2/A2.21", V, LETTER)

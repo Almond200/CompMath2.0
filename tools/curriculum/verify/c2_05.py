@@ -70,6 +70,12 @@ def ring(n, k): return sum(1 for c in itertools.product(range(k), repeat=n) if a
 for n in range(2, 8):
     for k in range(2, 5): assert ring(n, k) == (k - 1) ** n + (-1) ** n * (k - 1)       # thm-ring
 assert ring(5, 3) == 30                                                             # ex-ring
+# the k = 3 table before thm-ring: a_n = 3*2^(n-1) - a_(n-1), a_2 = 6, and each a_n = 2^n +- 2
+_a = {2: 6}
+for n in range(3, 7): _a[n] = 3 * 2 ** (n - 1) - _a[n - 1]
+assert [_a[n] for n in range(2, 7)] == [6, 6, 18, 30, 66] == [ring(n, 3) for n in range(2, 7)]
+assert [3 * 2 ** (n - 1) for n in range(2, 7)] == [6, 12, 24, 48, 96]
+assert [_a[n] - 2 ** n for n in range(2, 7)] == [2, -2, 2, -2, 2]
 V["p-ring"] = ring(6, 4)
 V["c-overcount"] = "A"; assert 3 * 2 ** 4 - ring(5, 3) == sum(1 for c in itertools.product(range(3), repeat=5)
                                                                 if all(c[i] != c[i + 1] for i in range(4)) and c[0] == c[4])

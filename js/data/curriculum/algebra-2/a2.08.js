@@ -83,7 +83,7 @@ If $g(f(a))=g(f(b))$, then $f(a)=f(b)$ because $g$ is one-to-one, and then $a=b$
 
 The domain of $f^{[n]}$ follows from the rule for composites, applied at every step: $f^{[n]}(x)$ is defined exactly when $x$, $f(x)$, $f^{[2]}(x)$, …, $f^{[n-1]}(x)$ all lie in the domain of $f$. Each new step can remove points, namely those whose next value would land outside the domain, so the domains of $f,f^{[2]},f^{[3]},\dots$ can only shrink.
 
-Composing a function with itself repeatedly can cycle. When it does, a huge iterate reduces to a small one. A formula such as "$f^{[3]}(x)=x$" found by simplifying is then true only on the domain of $f^{[3]}$; before using it at a particular $x$, check that the values reached from $x$ never leave the domain.
+A __fixed point__ of $f$ (Section A2.6.4) is a number $c$ with $f(c)=c$: every iterate leaves it in place. Composing a function with itself repeatedly can also cycle. When it does, a huge iterate reduces to a small one. A formula such as "$f^{[3]}(x)=x$" found by simplifying is then true only on the domain of $f^{[3]}$; before using it at a particular $x$, check that the values reached from $x$ never leave the domain.
 
 {{item:ex-iterate}}
 
@@ -208,13 +208,13 @@ If $f(a)=a$ then $f^{-1}(a)=a$ too. Conversely, let $f(a)=f^{-1}(a)=b$. Then $f(
 
 {{item:p-ahsme81}}
 
+{{item:p-decreasing}}
+
 {{item:p-smt20}}
 
 {{item:p-smt22}}
 
 {{item:p-smt13}}
-
-{{item:p-decreasing}}
 
 {{item:p-pairing}}
 

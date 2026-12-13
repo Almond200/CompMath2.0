@@ -75,6 +75,8 @@ $$SR=\begin{pmatrix}1&-1\\1&0\end{pmatrix},\qquad RS=\begin{pmatrix}0&-1\\1&1\en
 
 {{fig:order}}
 
+{{item:c-square}}
+
 {{item:ex-comm}}
 
 ### Larger matrices
@@ -447,6 +449,13 @@ Short reference versions: [[matrix-multiplication]], [[determinant-basics]], [[d
       solution: String.raw`The columns are $T(\mathbf e_1)$ and $T(\mathbf e_2)$, so write $\mathbf e_1$ and $\mathbf e_2$ with the given vectors: $\mathbf e_1=\frac12\big((1,1)+(1,-1)\big)$ and $\mathbf e_2=\frac12\big((1,1)-(1,-1)\big)$. By linearity,
 $$\begin{aligned}T(\mathbf e_1)&=\tfrac12\big((3,5)+(1,-1)\big)=(2,2),\\ T(\mathbf e_2)&=\tfrac12\big((3,5)-(1,-1)\big)=(1,3),\end{aligned}$$
 and the matrix is $\begin{pmatrix}2&1\\2&3\end{pmatrix}$. Check: it sends $(1,1)$ to $(3,5)$ and $(1,-1)$ to $(1,-1)$. Any two vectors that are not parallel would do, because $\mathbf e_1$ and $\mathbf e_2$ are combinations of them (A2.21.3 finds the combinations in general).`
+    },
+    "c-square": {
+      kind: "checkpoint",
+      q: String.raw`Which statement holds for every pair of $2\times2$ matrices $A$ and $B$?`,
+      choices: [String.raw`$(A+B)^2=A^2+2AB+B^2$`, String.raw`$(AB)^2=A^2B^2$`, String.raw`$(A+B)^2=A^2+AB+BA+B^2$`, String.raw`If $AB=O$, the zero matrix, then $A=O$ or $B=O$`],
+      answer: "C",
+      solution: String.raw`Expand with the distributive laws of {{ref:thm-rules}}, keeping the order of every product: $(A+B)(A+B)=A^2+AB+BA+B^2$. Choice (A) is the tempting one: it is (C) with $BA$ replaced by $AB$, which ordinary algebra allows and matrices do not. For the shear $S$ and the quarter turn $R$ in the proof of {{ref:thm-rules}}, $(S+R)^2$ and $S^2+2SR+R^2$ differ by $RS-SR=\begin{pmatrix}-1&0\\0&1\end{pmatrix}$. Choice (B) makes the same mistake, since $(AB)^2=ABAB$; it fails for $S$ and $R$ too. Choice (D) carries over a fact about numbers: $N=\begin{pmatrix}0&1\\0&0\end{pmatrix}$ is not $O$, but $NN=O$.`
     },
     "ex-comm": {
       kind: "example",

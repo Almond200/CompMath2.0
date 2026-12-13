@@ -323,4 +323,22 @@ for nn in range(2, 12):
 V["ch-chmmc12"] = sum(1 for nn in range(2, 2014) if nn % 2 == 0 or math.isqrt(nn) ** 2 == nn); assert V["ch-chmmc12"] == 1027
 assert key("2012-chmmc-fall-individual-6") == "1027"
 
+# c-pairs: x - (1+i) has root 1+i but not 1-i; (x-1)(x^2-2x+2) has roots 1, 1+i, 1-i; P(-1-i) != 0 there
+_x = sp.symbols("x")
+assert sp.expand((1 - I) - (1 + I)) == -2 * I
+_P = sp.expand((_x - 1) * (_x ** 2 - 2 * _x + 2))
+assert sp.expand(_P.subs(_x, 1 + I)) == 0 and sp.expand(_P.subs(_x, 1 - I)) == 0 and sp.expand(_P.subs(_x, -1 - I)) != 0
+assert sp.expand((_x - (1 + I)) * (_x - (1 - I))) == _x ** 2 - 2 * _x + 2
+V["c-pairs"] = "B"
+# A2.20.5 prose: a real recurrence with conjugate roots has real C, D, with C = a0 and D = (a1/rho - a0 cos t)/sin t
+_p, _q, _a0, _a1 = 2, -4, 1, 3            # r^2 - 2r + 4 = 0, roots 2 e^{+-i pi/3}
+_rho, _t = 2, pi / 3
+assert sp.simplify(sp.expand((_rho * sp.exp(I * _t)) ** 2 - _p * _rho * sp.exp(I * _t) - _q).rewrite(sp.cos)) == 0
+_C, _D = _a0, (sp.Rational(_a1, _rho) - _a0 * sp.cos(_t)) / sp.sin(_t)
+_seq = [_a0, _a1]
+for _ in range(10): _seq.append(_p * _seq[-1] + _q * _seq[-2])
+assert all(sp.simplify(_rho ** n * (_C * sp.cos(n * _t) + _D * sp.sin(n * _t)) - _seq[n]) == 0 for n in range(12))
+_A = (_C - I * _D) / 2; _B = (_C + I * _D) / 2   # C = A + B, D = i(A - B)
+assert sp.simplify(_B - sp.conjugate(_A)) == 0 and sp.simplify(_A + _B - _C) == 0 and sp.simplify(I * (_A - _B) - _D) == 0
+
 finish("algebra-2/A2.20", V, LETTER)

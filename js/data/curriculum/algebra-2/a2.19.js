@@ -228,6 +228,8 @@ __Vectors.__ The direction of a nonzero vector $(x,y)$ is the angle $\theta$ wit
 
 __Triangles.__ The law of cosines gives an angle of a triangle as an arccosine, always correctly, since the angles of a triangle lie in $(0,\pi)$. The law of sines gives only $\sin C$, and both $\arcsin(\sin C)$ and $\pi-\arcsin(\sin C)$ are candidates: the ambiguous case (G2.7.6). Each candidate is checked against the other angles.
 
+{{item:c-sinC}}
+
 __Models.__ In a periodic model, {{ref:thm-solve}} lists every time at which a level is reached, special angle or not.
 
 {{item:ex-vector}}
@@ -524,6 +526,13 @@ If $s=c$, then $\tan\theta=1$ ($\theta=\frac\pi4$ works) and $\tan^2\theta=1$. I
       q: String.raw`Find the acute angle, in degrees, between the lines $y=3x$ and $y=-2x$.`,
       answer: "45",
       solution: String.raw`By {{ref:thm-lines}}, $\tan\theta=\left|\frac{-2-3}{1+3(-2)}\right|=1$, so $\theta=45^\circ$.`
+    },
+    "c-sinC": {
+      kind: "checkpoint",
+      q: String.raw`In a triangle, $\sin C=\frac12$, and nothing else is known. What can $C$ be?`,
+      choices: [String.raw`Only $30^\circ$, since $\arcsin\frac12=30^\circ$`, String.raw`$30^\circ$ or $150^\circ$`, String.raw`$30^\circ$ or $-30^\circ$`, String.raw`Every angle $30^\circ+360^\circ k$ or $150^\circ+360^\circ k$`],
+      answer: "B",
+      solution: String.raw`By {{ref:thm-solve}} the angles with sine $\frac12$ are $30^\circ+360^\circ k$ and $150^\circ+360^\circ k$, and an angle of a triangle lies strictly between $0^\circ$ and $180^\circ$, which leaves $30^\circ$ and $150^\circ$. Both occur: the triangles with angles $30^\circ,60^\circ,90^\circ$ and $150^\circ,15^\circ,15^\circ$. Choice (A) is the tempting one: it takes the principal value for the only answer, but $\arcsin\frac12$ is the one angle in $\left[-90^\circ,90^\circ\right]$ with that sine, and the obtuse angle $150^\circ$ has the same sine. Choice (C) uses the $\pm$ that belongs to the cosine, and choice (D) forgets that $C$ is an angle of a triangle.`
     },
     "ex-vector": {
       kind: "example",

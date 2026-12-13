@@ -60,6 +60,8 @@ The method has three steps. First, write the count as a sum over the __places__ 
 
 {{item:c-pairs}}
 
+{{item:c-indep}}
+
 {{item:ex-ahsme89}}
 
 {{item:ex-amc21}}
@@ -92,11 +94,11 @@ So to show that a coloring, an arrangement or a choice with few bad features exi
 
 ### Practice
 
+{{item:p-duke10}}
+
 {{item:p-hmmt09}}
 
 {{item:p-pumac21}}
-
-{{item:p-duke10}}
 
 {{item:p-amc26}}
 
@@ -210,13 +212,13 @@ so it is the solution. $\square$
 
 {{item:c-dur}}
 
-When the probabilities change from state to state there is no formula, but the equations are as easy to write.
-
-{{item:ex-amc14}}
+When the walk is not fair, or its probabilities change from state to state, there is no formula, but the equations are as easy to write.
 
 {{item:ex-hmmt03}}
 
 {{item:ex-smt12}}
+
+{{item:ex-amc14}}
 
 ### Practice
 
@@ -433,6 +435,13 @@ Short reference versions: [[expected-value]], [[indicator-variables]], [[expecte
       answer: "14",
       solution: String.raw`Each die has expected value $\frac{1+2+\dots+6}6=\frac72$, so by {{ref:thm-linear}} the sum has expected value $4\cdot\frac72=14$.`
     },
+    "c-indep": {
+      kind: "checkpoint",
+      q: String.raw`In the last checkpoint, the events "tosses $1$ and $2$ are both heads" and "tosses $2$ and $3$ are both heads" are not independent: the first makes the second more likely. Does that spoil the answer $\frac94$?`,
+      choices: [String.raw`Yes: expected values of indicators add only when the indicators are independent.`, String.raw`Yes: the overlapping places must be corrected by inclusion–exclusion.`, String.raw`No: linearity of expectation holds for any random variables, independent or not.`, String.raw`No, but only because the dependence between neighboring places cancels out.`],
+      answer: "C",
+      solution: String.raw`{{ref:thm-linear}} adds values outcome by outcome and never multiplies probabilities, so $\frac94$ is exact. The tempting first choice mixes linearity up with the product rule $P(A\cap B)=P(A)\,P(B)$, which does need independence; so does $E[XY]=E[X]\,E[Y]$. Inclusion–exclusion corrects for overlap when the question is whether __at least one__ event happens; an expected count counts every place that occurs, so a toss sequence with two overlapping pairs of heads should count $2$. Dependence does matter for other questions about the count, such as its variance (C2.10.4).`
+    },
     "c-pairs": {
       kind: "checkpoint",
       q: String.raw`A fair coin is tossed $10$ times. What is the expected number of places where two consecutive tosses are both heads? (In $HHHT\dots$ the first three tosses give two such places.)`,
@@ -597,10 +606,12 @@ __Solve.__ Substituting, $a_0=0.36+0.24a_0+0.24a_0$, so $0.52\,a_0=0.36$ and $a_
     "ex-smt12": {
       kind: "example", slug: "2012-smt-general-18",
       title: "Walking to the center",
-      solution: String.raw`__Merge by symmetry.__ The symmetries of the square permute the corners and permute the edge squares, so only three states matter: a corner $C$, an edge square $E$, and the center, which is terminal. From any square the center is at most $2$ moves away and each move has probability at least $\frac14$, so {{ref:lem-finite}} applies.
+      solution: String.raw`__Merge by symmetry.__ The symmetries of the square permute the corners and permute the edge squares, so only three states matter: a corner $C$, an edge square $E$, and the center $O$, which is terminal ({{ref:fig:grid-states}}). From any square the center is at most $2$ moves away and each move has probability at least $\frac14$, so {{ref:lem-finite}} applies.
 
 __Equations.__ Both neighbors of a corner are edge squares; an edge square has three neighbors, two corners and the center. So
 $$m_C=1+m_E,\qquad m_E=1+\frac23m_C.$$
+
+{{fig:grid-states}}
 
 __Solve.__ $m_C=2+\frac23m_C$, so $m_C=6$ minutes.`
     },

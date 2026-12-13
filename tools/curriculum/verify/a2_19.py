@@ -311,4 +311,11 @@ assert near(mp.fsum(term(k) for k in range(1, 21)), mp.pi / 2 - mp.atan(1 / (mp.
 S20 = mp.fsum(term(k) for k in range(1, 90))
 assert near(S20, mp.pi / 2, mp.mpf(10) ** -12) and int(mp.floor(100 * S20)) == 157; V["ch-bmt20"] = 157
 
+# c-sinC: the angles in (0, 180) degrees with sine 1/2 are exactly 30 and 150; both occur in triangles
+dg = lambda x: mp.mpf(x) * mp.pi / 180
+assert [a for a in range(1, 180) if near(mp.sin(dg(a)), mp.mpf(1) / 2, 1e-20)] == [30, 150]
+assert 30 + 60 + 90 == 180 == 150 + 15 + 15 and not near(mp.sin(dg(-30)), mp.mpf(1) / 2, 1e-6)
+assert near(mp.asin(mp.mpf(1) / 2), dg(30))
+V["c-sinC"] = "B"
+
 finish("algebra-2/A2.19", V, LETTER)
