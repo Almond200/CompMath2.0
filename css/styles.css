@@ -2032,10 +2032,10 @@ select.tool-in { cursor: pointer; }
 .adv-apply:disabled { opacity: var(--btn-disabled); cursor: not-allowed; filter: none; }
 .adv-link {
   font: inherit; font-size: 12px; color: var(--accent); background: none;
-  border: none; cursor: pointer; padding: 0; text-decoration: underline;
+  border: none; cursor: pointer; padding: 0; text-decoration: none;
 }
 .strategy-reset { margin-top: 6px; padding: 0; border: 0; background: none; font: inherit; color: var(--accent); cursor: pointer; }
-.adv-link:hover { color: var(--text); }
+.adv-link:hover { text-decoration: underline; text-underline-offset: 2px; }
 .results-hint { font-size: 12.5px; color: var(--text-faint); margin: -8px 0 14px; }
 
 /* ---------- Tag-picker search + selected chips ---------- */
@@ -2126,10 +2126,11 @@ select.tool-in { cursor: pointer; }
 }
 .command-input:focus { outline: none; border-color: var(--accent); }
 .command-run {
-  font: inherit; font-size: 13px; font-weight: 600; padding: 0 16px; cursor: pointer;
-  color: var(--accent); background: var(--accent-soft);
-  border: 1px solid var(--accent); border-radius: 9px;
+  font: inherit; font-size: var(--btn-font); font-weight: var(--btn-weight-strong); padding: 0 16px; cursor: pointer;
+  color: var(--btn-on); background: var(--btn-hi);
+  border: 1px solid transparent; border-radius: var(--btn-radius);
 }
+.command-run:hover { filter: var(--btn-hover); }
 .command-list { list-style: none; margin: 14px 0 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
 .command-list li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
 .command-chip {
@@ -2529,25 +2530,6 @@ body.is-landing .nav-toggle { display: none; }
 body.is-landing .layout { max-width: none; }
 body.is-landing .content { padding: 0 0 70px; }
 .hub { max-width: 1160px; margin: 0 auto; padding: 30px 24px 0; }
-.home-search { margin: 16px 0 0; display: flex; gap: 8px; }
-.home-search input {
-  flex: 1; min-width: 0; font: inherit; font-size: 16px; padding: 13px 18px; border-radius: 12px;
-  border: 1px solid var(--border-light); background: var(--bg-card); color: var(--text);
-}
-.home-search input:focus { outline: none; border-color: var(--accent); box-shadow: none; }
-.home-search button {
-  font: inherit; font-size: 15px; font-weight: 700; padding: 0 20px; border-radius: 12px; border: none;
-  background: var(--accent); color: var(--btn-on); cursor: pointer;
-}
-.home-search button:hover { filter: var(--btn-hover); }
-.hs-tile {
-  display: flex; flex-direction: column; gap: 1px; padding: 12px 15px; border-radius: 12px; text-decoration: none;
-  background: var(--bg-card); border: 1px solid var(--border); border-top: 3px solid var(--tint); color: var(--text);
-  transition: border-color 0.12s, background 0.12s;
-}
-.hs-tile:hover { background: var(--bg-card-hover); border-color: var(--tint); }
-.hs-tile b { font-size: 17px; font-weight: 780; color: var(--tint); }
-.hs-ask { font-size: 13px; font-weight: 650; color: var(--text); }
 .hs-n { font-size: 12px; color: var(--text-faint); }
 
 /* ---------- Space pages: how the space fits, then a way into everything in it ---------- */
@@ -2888,6 +2870,7 @@ details[open] > summary.set-panel-title::after { transform: rotate(90deg); }
 @keyframes set-uline { 0% { transform: scaleX(0); opacity: 1; } 22% { transform: scaleX(1); opacity: 1; } 70% { opacity: 1; } 100% { transform: scaleX(1); opacity: 0; } }
 .set-row { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 12px 0; border-top: 1px solid var(--border); }
 .set-panel-title + .set-row { border-top: none; }
+.set-btns { flex: none; }
 .set-text { min-width: 0; }
 .set-name { font-size: 14.5px; font-weight: 700; color: var(--text); }
 .set-desc { margin-top: 2px; font-size: 13px; line-height: 1.45; color: var(--text-dim); max-width: 520px; }
@@ -2935,9 +2918,6 @@ details[open] > summary.set-panel-title::after { transform: rotate(90deg); }
 .ct-planned .ct-name { color: var(--text-dim); }
 .ct-planned .ct-name:hover { color: var(--text-dim); }
 .route-note { margin: 8px 2px 4px; font-size: 12.5px; line-height: 1.5; color: var(--text-faint); }
-.ct-toggle { margin: 10px 0 2px; padding: 6px 12px; font: inherit; font-size: 12.5px; font-weight: 600; color: var(--text-dim);
-  background: var(--bg-card); border: 1px dashed var(--border); border-radius: 8px; cursor: pointer; }
-.ct-toggle:hover { color: var(--text); border-color: var(--text-faint); }
 .ct-planned-box[hidden] { display: none; }
 .ct-note { font-size: 12.5px; line-height: 1.5; color: var(--text-faint); }
 .ct-years a {
@@ -3132,6 +3112,8 @@ html[data-cols="spacious"] .content .cards { grid-template-columns: repeat(auto-
 /* A list's page tools, under its sections: plain text buttons, set off by a hairline. */
 .toc-tools-head { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border); }
 /* Blue text links, as in a card's page tools (owner, 2026-10-31). */
+/* Page tools on card pages (.pt-act and its links) and list pages (.toc-tool): one list of text
+   buttons, blue, underlined on hover, Hide page tools included (owner, 2026-12-13). */
 .toc-tool { display: block; width: 100%; padding: 3px 0; border: none; background: none; color: var(--accent); font: inherit; font-size: 13px; text-align: left; cursor: pointer; }
 /* Text buttons (owner, 2026-12-13): accent text, no outline, underlined on hover. */
 :is(.toc-tool, .pt-act, .strategy-reset, .practice-answer-clear, .review-mistake-clear):is(:hover, :focus-visible):not(:disabled) { text-decoration: underline; text-underline-offset: 2px; }
@@ -3584,7 +3566,7 @@ html[data-text="larger"] .try-block .try-sub, html[data-text="larger"] .detail-b
   .tp-imp,                                     /* the HIGH / MED / LOW half of the tag */
   .lead-title,                                 /* Overview */
   .nav-section-btn,                            /* sidebar */
-  .card-name, .grp-title, .hs-ask, .sh-ask, .sh-intro a, .info-ask, .st-head,
+  .card-name, .grp-title, .sh-ask, .sh-intro a, .info-ask, .st-head,
   .detail h4, .detail-body h4, .prob-chain h4, .prob-think h4,
   .interactive h4, .detail h3, h1, h2, h3, .ts-name,   /* headers */
   .pf-row .pf-k,        /* contest profile labels */
@@ -3601,10 +3583,9 @@ html[data-text="larger"] .try-block .try-sub, html[data-text="larger"] .detail-b
 :root[data-theme="dark"] :is(.hp-btn-soft, .rand-btns button[aria-checked="true"], .concept-modes button[aria-selected="true"]) { color: #d3dae9; }
 :root[data-theme="dark"] .formula-display, :root[data-theme="dark"] .formula-display .katex { color: #cdd5e8; }
 
-/* Front page "How the four fit together" and "Jump to": the same softer shade. Dark only. */
-:root[data-theme="dark"] :is( .hs-ask) { color: #b3bcd5; }
+/* Front page buttons: the same softer shade. Dark only. */
 :root[data-theme="dark"] .hub :is(button, .hp-btn) { color: #d3dae9; }
-:root[data-theme] .hub :is(.hp-btn:not(.hp-btn-soft), .home-search button) { color: var(--btn-on); }
+:root[data-theme] .hub .hp-btn:not(.hp-btn-soft) { color: var(--btn-on); }
 
 /* Dark mode, popups, tabs and problem text (from screenshots of the Filters and Browse by Tag
    windows, the year tabs, and a problem statement). Dark only. */
@@ -3638,14 +3619,22 @@ html[data-text="larger"] .try-block .try-sub, html[data-text="larger"] .detail-b
    The column has no bottom padding (the negative bottom margin alone carries the divider to the
    foot of the page), so the panel is not pushed up at the end of a page. */
 .page-tools { border-left: 1px solid var(--border); padding-left: 16px; margin: -24px 0 -120px; padding-top: 24px; font-size: 13px; }
-.pt-inner { position: sticky; top: calc(var(--topbar-h, 61px) + 20px); margin-top: 40px; max-height: calc(100vh - var(--topbar-h, 61px) - 40px); overflow-y: auto; overscroll-behavior: contain; display: flex; flex-direction: column; gap: 18px; }
+/* The panel's scrolling box runs from the top bar's lower edge to the bottom of the window, and
+   the 20px gaps are padding inside it. Before, the box itself started 20px below the bar and had
+   no padding, so while you scrolled inside it, items vanished in mid-air at its top edge and the
+   pills' focus rings and highlights were cut into slivers at its edges (owner, 2026-12-13). The
+   side padding (with matching negative margins, so nothing moves) leaves room for focus rings. */
+.pt-inner { position: sticky; top: var(--topbar-h, 61px); margin: 20px -8px 0 -8px; padding: 20px 8px 20px 8px; max-height: calc(100vh - var(--topbar-h, 61px)); box-sizing: border-box;
+  overflow-y: auto; overscroll-behavior: contain; scroll-padding-block: 20px; display: flex; flex-direction: column; gap: 18px; }
+.pt-inner :is(a, button):focus-visible { outline: 2px solid var(--btn-hi); outline-offset: 2px; border-radius: 6px; }
+.pt-seg button:focus-visible { border-radius: var(--btn-pill); }
 html[data-density="compact"] .page-tools { margin: -16px 0 -90px; padding-top: 16px; }
 html[data-density="spacious"] .page-tools { margin: -24px 0 -140px; padding-top: 24px; }
 .pt-block { display: flex; flex-direction: column; gap: 4px; }
 .pt-head { font-size: 11px; font-weight: 750; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-faint); padding-bottom: 5px; margin-bottom: 3px; border-bottom: 1px solid var(--border); }
-.pt-block a, .pt-act { color: var(--accent); text-decoration: none; background: none; border: 0; padding: 2px 0; font: inherit; text-align: left; cursor: pointer; }
-.pt-block a:hover { text-decoration: underline; }
-.pt-hide { color: var(--text-faint); }
+.pt-block a, .pt-act { color: var(--accent); text-decoration: none; background: none; border: 0; padding: 3px 0; font: inherit; text-align: left; cursor: pointer; }
+.pt-block a:hover { text-decoration: underline; text-underline-offset: 2px; }
+.pt-hide { margin-top: 4px; }
 .pt-n { color: var(--text-faint); font-size: 12px; margin-left: 4px; }
 .pt-info { display: flex; justify-content: space-between; gap: 10px; color: var(--text-dim); }
 .pt-info span { white-space: nowrap; }
@@ -3653,12 +3642,15 @@ html[data-density="spacious"] .page-tools { margin: -24px 0 -140px; padding-top:
 .pt-info code { font-size: 11.5px; }
 .pt-label { color: var(--text-dim); margin-top: 4px; }
 .pt-seg { display: flex; flex-wrap: wrap; gap: 4px; }
-.pt-seg button { font: inherit; font-size: 12px; padding: 3px 8px; border-radius: 999px; border: 1px solid var(--border); background: var(--bg-card); color: var(--text-dim); cursor: pointer; }
-.pt-seg button[aria-checked="true"] { border-color: var(--accent); color: var(--accent); font-weight: 650; }
+/* Text size and Theme in the page tools: chips; the chosen one is tinted. */
+.pt-seg button { display: inline-flex; align-items: center; height: var(--btn-h-sm); box-sizing: border-box; font: inherit; font-size: var(--btn-font-sm); font-weight: var(--btn-weight); padding: 0 11px;
+  border-radius: var(--btn-pill); border: 1px solid var(--border); background: var(--bg-card); color: var(--text); cursor: pointer; }
+.pt-seg button:hover { border-color: var(--btn-hi); color: var(--btn-hi); }
+.pt-seg button[aria-checked="true"] { border-color: var(--btn-hi); background: var(--btn-hi-soft); color: var(--btn-hi); }
 @media (max-width: 1100px) {
   .detail-with-tools { grid-template-columns: 1fr; }
   .page-tools { margin: 0; padding: 16px 0 0; border-left: 0; border-top: 1px solid var(--border); }
-  .pt-inner { position: static; margin-top: 0; max-height: none; overflow: visible; }
+  .pt-inner { position: static; margin: 0; padding: 0; max-height: none; overflow: visible; }
 }
 /* Printing a card (owner, 2026-10-17): no navigation, buttons or outside links, every example's
    solution and every practice problem shown; the screen keeps all of them. */
@@ -3693,7 +3685,7 @@ html[data-density="spacious"] .page-tools { margin: -24px 0 -140px; padding-top:
 .ac-key { display: block; font-size: 12px; color: var(--text-faint); }
 .tool-intro { font-size: 13.5px; color: var(--text-dim); line-height: 1.55; margin: 2px 0 10px; }
 .ac-levels { display: inline-flex; gap: 4px; margin-right: 8px; }
-.ac-levels .ac-btn[aria-checked="true"] { border-color: var(--accent); color: var(--accent); font-weight: 650; }
+.ac-levels .ac-btn[aria-checked="true"] { border-color: var(--btn-hi); background: var(--btn-hi-soft); color: var(--btn-hi); font-weight: 650; }
 .ac-w.ac-ring { fill: rgba(128, 128, 128, 0.16); }
 .ac-bar.ac-top { margin: 0 0 10px; justify-content: center; }
 
@@ -4339,7 +4331,8 @@ body[data-space="practice"] .sh-recent .hp-label { display: block; margin: 0 0 1
   border: none; border-radius: 999px; padding: 5px 12px; cursor: pointer; }
 .ge-pill-new, .ge-pill-soft { color: var(--btn-hi); background: var(--btn-hi-soft); }
 .ge-pill:hover:not(:disabled) { filter: var(--btn-hover); }
-.ge-link { font: inherit; font-size: 12.5px; color: var(--text-dim); background: none; border: none; padding: 4px; cursor: pointer; text-decoration: underline; }
+.ge-link { font: inherit; font-size: 12.5px; color: var(--accent); background: none; border: none; padding: 4px; cursor: pointer; text-decoration: none; }
+.ge-link:hover { text-decoration: underline; text-underline-offset: 2px; }
 .ge-sec { margin: 0 0 22px; }
 .ge-sec-h { display: flex; align-items: baseline; gap: 8px; margin: 0 0 6px; padding-bottom: 6px; border-bottom: 1px solid var(--border);
   font-size: calc(17px * var(--tx)); }
@@ -4366,7 +4359,7 @@ body.ge-dragging, body.ge-dragging * { cursor: grabbing !important; user-select:
   .ge-side { position: static; max-height: none; order: 2; }
 }
 .ge-inline { font: inherit; color: var(--accent); background: none; border: none; padding: 0; cursor: pointer; text-decoration: none; }
-.ge-inline:hover { text-decoration: underline; }
+.ge-inline:hover { text-decoration: underline; text-underline-offset: 2px; }
 .ge-note { font-size: 13px; line-height: 1.55; }
 /* Undo and Redo side by side, and the editor's keyboard shortcuts (owner, 2026-11-08). */
 .ge-undo-row { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
