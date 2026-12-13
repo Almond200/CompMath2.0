@@ -1,6 +1,7 @@
 // CHROME=/usr/bin/chromium COMPMATH_URL=http://localhost:8765 node tools/check-ui-buttons.cjs
 // Checks the button and layout changes of PRs 560 and 561 (owner, 2026-12-13) in a real browser:
-// - a textbook's text is centered on the page whether the chapter rail is shown or hidden, in the
+// - a textbook's text is centered on the page (the middle of the app's layout, which leaves out the
+//   page's scrollbar gutter) whether the chapter rail is shown or hidden, in the
 //   live books and the preview books, and the rail sits to its left;
 // - the rail follows its own Learn setting (Textbook chapter sidebar, hidden by default), and Study
 //   sidebars only hides the section navigation of the Learn, Practice and Arena pages;
@@ -37,7 +38,8 @@ for(const theme of ['light','dark']){
     const where=`${url} ${width}px ${theme}, study sidebars ${sidebars}, rail ${rail}`;
     eq(await page.locator('.bk-view > .bk-rail').isVisible(),rail==='show',`the chapter rail follows its own setting (${where})`);
     const box=await page.evaluate(()=>{const r=e=>e.getBoundingClientRect(),b=r(document.querySelector('.bk-body .lp-grid')||document.querySelector('.bk-body')),k=document.querySelector('.bk-view > .bk-rail');
-      return{page:document.documentElement.clientWidth/2,text:(b.left+b.right)/2,left:b.left,width:b.width,rail:k&&k.offsetParent?r(k).right:null,tab:k&&k.offsetParent?r(k.querySelector('.bk-tab')).height:null};});
+      const l=r(document.querySelector('.layout'));
+      return{page:(l.left+l.right)/2,text:(b.left+b.right)/2,left:b.left,width:b.width,rail:k&&k.offsetParent?r(k).right:null,tab:k&&k.offsetParent?r(k.querySelector('.bk-tab')).height:null};});
     ok(Math.abs(box.page-box.text)<=2,`the text is centered on the page (${where}): ${JSON.stringify(box)}`);
     if(rail==='show'){ok(box.rail<=box.left,`the rail sits left of the text (${where})`);eq(Math.round(box.tab),24,`compact rail tabs (${where})`);}
     ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),`no horizontal overflow (${where})`);
