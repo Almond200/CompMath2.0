@@ -80,7 +80,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  if (!await group.evaluate(el=>el.open)) await group.locator('summary').click();
  const years=group.locator('.ct-years-more').first(),row=years.locator('..');
  const label=await years.innerText(),hidden=+label.match(/^Show (\d+) more years?$/)[1],shown=await row.locator('a').count();
- await years.click();assert.equal(await row.locator('a').count(),shown+hidden);assert.equal(await years.innerText(),'Fewer years');
+ await years.click();assert.equal(await row.locator('a').count(),shown+hidden);assert.equal(await years.innerText(),'Show fewer');
  await years.click();assert.equal(await row.locator('a').count(),shown);assert.equal(await years.innerText(),label);
  assert.equal(await page.locator('.katex-error').count(),0);assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));assert.deepEqual(errors,[]);
  console.log(theme,width,'tree-only choices, ancestor pools, counts/difficulty, rare topics, keyboard/scroll, saved/legacy sets and exact-value topic grading: passed');await page.close();
