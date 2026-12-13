@@ -4771,11 +4771,11 @@
           <h3 class="set-panel-title">Your progress</h3>
           <div class="set-row">
             <div class="set-text"><div class="set-name">Export progress</div><div class="set-desc">Back up your settings, lists, study activity, Practice sets and Arena ratings as one file, or move them to another browser.</div></div>
-            <div class="seg"><button type="button" class="progress-export">Export</button></div>
+            <div class="set-btns"><button type="button" class="hp-btn hp-btn-soft progress-export">Export</button></div>
           </div>
           <div class="set-row">
             <div class="set-text"><div class="set-name">Import progress</div><div class="set-desc">Load a file made by Export. The app combines lists, Practice sets, Arena results and study activity with your saved progress. It restores settings, theme and flashcard progress from the file.</div></div>
-            <div class="seg"><button type="button" class="progress-import">Import</button><input type="file" class="progress-file" accept="application/json,.json" hidden></div>
+            <div class="set-btns"><button type="button" class="hp-btn hp-btn-soft progress-import">Import</button><input type="file" class="progress-file" accept="application/json,.json" hidden></div>
           </div>
           <p class="settings-hint progress-msg" hidden></p>
         </section>
@@ -9116,6 +9116,13 @@ The book remembers the last lesson you opened, in this browser, and the contents
       (entry.groupTags || []).indexOf(L) !== -1;
   }
   const tagHash = labels => "#/tag/" + labels.map(encodeURIComponent).join("+");
+  // Moving from one tag page to another (Edit tags, or a tag on a card) replaces the page in the
+  // history rather than adding one, so Back on a tag page returns to the page you were on before
+  // the first tag page, however many times the tags were changed (owner, 2026-12-13).
+  const goToTags = labels => {
+    const hash = tagHash(labels);
+    if (location.hash.startsWith("#/tag/")) location.replace(hash); else location.hash = hash;
+  };
 
   // Entries carrying at least one of the given tag labels, ranked by hit count
   // (cards matching more of the chosen tags come first), then importance, then name.
@@ -9282,7 +9289,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
       state.adv = null;
       state.query = ""; $search.value = "";
       closeAdvanced(false);   // a new page opens: the focus is not sent back to the button
-      location.hash = tagHash(labels);
+      goToTags(labels);
       window.scrollTo({ top: 0 });
     }
   }
@@ -11352,7 +11359,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
       }
       $content.innerHTML = `<div class="detail browse-page">${browseBackHtml()}<div class="book-eyebrow prob-eyebrow">Practice</div>
         <div class="browse-topics${node ? "" : " is-index"}">
-          <button type="button" class="ct-toggle tt-mobile-btn" aria-expanded="false">All topics</button>
+          <button type="button" class="hp-btn hp-btn-soft tt-mobile-btn" aria-expanded="false">All topics</button>
           <nav class="tt" aria-label="Topics" data-sel="${node ? node.id : ""}"><div class="tt-h">Topics</div><div class="tt-body">${topicRailHtml(node && node.id)}</div></nav>
           <div class="browse-main">${main}</div>
         </div></div>`;
@@ -13484,7 +13491,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
       return;
     }
     const topicChip = e.target.closest(".topic-chip");
-    if (topicChip) { location.hash = tagHash([TOPICS_BY_ID[topicChip.dataset.topic].label]); window.scrollTo({ top: 0 }); return; }
+    if (topicChip) { goToTags([TOPICS_BY_ID[topicChip.dataset.topic].label]); window.scrollTo({ top: 0 }); return; }
     const grp = e.target.closest("[data-list-group]");
     if (grp) {
       const list = getList(grp.dataset.listGroup);
