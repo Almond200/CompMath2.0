@@ -23,6 +23,18 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
   if(sidebars==='hide')assert.equal(await page.locator('.layout').evaluate(el=>el.classList.contains('no-sidebar')),true,'Learn follows Study sidebars');
   assert.deepEqual(errors,[]);await page.close();
  }
+ // A textbook's chapter rail follows its own Learn setting, not Study sidebars, and the page's text
+ // is centered on its own with the rail to its left (owner, 2026-12-13).
+ if(width===1280)for(const [sidebars,rail] of [['hide','hide'],['hide','show'],['show','hide'],['show','show']]){
+  const page=await browser.newPage({viewport:{width,height:900}}),errors=[];page.on('pageerror',e=>errors.push(e.message));page.setDefaultTimeout(15000);
+  await page.addInitScript(([t,sb,br])=>{localStorage.setItem('theme',t);const s=JSON.parse(localStorage.getItem('mq-settings')||'{}');s.prefs=Object.assign(s.prefs||{},{studySidebars:sb,bookRail:br});localStorage.setItem('mq-settings',JSON.stringify(s));},[theme,sidebars,rail]);
+  await page.goto(base+'/#/learn/amc-geometry/s5/5');await page.locator('.bk-body').waitFor();
+  assert.equal(await page.locator('.bk-rail').isVisible(),rail==='show',`the chapter rail follows its own setting (${rail}, study sidebars ${sidebars})`);
+  const box=await page.evaluate(()=>{const r=e=>e.getBoundingClientRect(),v=r(document.querySelector('.bk-view')),b=r(document.querySelector('.bk-body')),k=document.querySelector('.bk-rail');return{view:(v.left+v.right)/2,body:(b.left+b.right)/2,left:b.left,rail:k&&k.offsetParent?r(k).right:null};});
+  assert(Math.abs(box.view-box.body)<=1,`the text is centered on the page: ${JSON.stringify(box)}`);
+  if(rail==='show')assert(box.rail<=box.left,'the rail sits to the left of the text');
+  assert.deepEqual(errors,[]);await page.close();
+ }
  const page=await browser.newPage({viewport:{width,height:900}});
  await page.addInitScript(t=>localStorage.setItem('theme',t),theme);
  // The old address still opens the page; typing the command in search goes to its new address.
@@ -37,5 +49,5 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  const top=await page.locator('#special-C').evaluate(el=>el.getBoundingClientRect().top);assert(top>=0&&top<200,'a letter jumps to its heading: '+top);
  await page.close();
 }
-console.log('list sidebars and the All cards letter row (Special:AllCards): passed');
+console.log('list sidebars, the textbook chapter rail and the All cards letter row (Special:AllCards): passed');
 }finally{await browser.close();}})().catch(e=>{console.error(e);process.exit(1);});

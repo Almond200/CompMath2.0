@@ -249,6 +249,9 @@
   // the lesson is the option.
   const LESSON_LINK_MODES = ["card", "drawer"];
   const STUDY_SIDEBAR_MODES = ["hide", "show"];
+  // The chapter rail beside a textbook's pages has its own setting under Learn, hidden by default
+  // (owner, 2026-12-13); Study sidebars no longer touches it.
+  const BOOK_RAIL_MODES = ["hide", "show"];
   const SECTION_IDS = SECTIONS.map(s => s.id);
 
   // Every write to localStorage can fail -- Safari private browsing refuses outright, and
@@ -318,6 +321,7 @@
       // its cards and strategy too, which can give the method away (owner, 2026-12-04).
       searchSpoilers: P.searchSpoilers === "on" ? "on" : "off",
       studySidebars: pick(P.studySidebars, STUDY_SIDEBAR_MODES),
+      bookRail: pick(P.bookRail, BOOK_RAIL_MODES),
       cols: pick(P.cols, ["regular", "spacious"]),
       scroll: pick(P.scroll, SCROLL_SPEEDS),
       tags: P.tags === false ? false : true,
@@ -333,7 +337,7 @@
           density: state.density, notation: state.notation, angles: state.angles,
           text: state.text, lines: state.lines, tags: state.tags, autoGroup: state.autoGroup,
           order: state.order, captions: state.captions, cols: state.cols, scroll: state.scroll,
-          tools: state.tools, contestLists: state.contestLists, strategy: state.strategy, strategyChosen: !!state.strategyChosen, lessonLinks: state.lessonLinks, lessonLinksChosen: !!state.lessonLinksChosen, studySidebars: state.studySidebars, arenaProblems: state.arenaProblems,
+          tools: state.tools, contestLists: state.contestLists, strategy: state.strategy, strategyChosen: !!state.strategyChosen, lessonLinks: state.lessonLinks, lessonLinksChosen: !!state.lessonLinksChosen, studySidebars: state.studySidebars, bookRail: state.bookRail, arenaProblems: state.arenaProblems,
           mockStudy: state.mockStudy, setStudy: state.setStudy, searchSpoilers: state.searchSpoilers
         }
       };
@@ -367,6 +371,7 @@
     tools: _loaded.tools,        // "off" | "on" — the page tools column on card pages
     lessonLinks: _loaded.lessonLinks, // "drawer" | "card" — a lesson's card links open beside it or go to the card
     studySidebars: _loaded.studySidebars,
+    bookRail: _loaded.bookRail, // "hide" | "show" — the chapter rail beside a textbook's pages
     arenaProblems: _loaded.arenaProblems,
     mockStudy: _loaded.mockStudy,      // "off" | "on" — mock contests feed Arena's study recommendations
     setStudy: _loaded.setStudy,        // "off" | "on" — card and topic Practice sets do too
@@ -4680,7 +4685,7 @@
   // Every setting lists its default option first (owner, 2026-10-31); the defaults are the first
   // allowed value the settings loader falls back to.
   const SETTING_DEFAULTS = {
-    theme: "light", studySidebars: STUDY_SIDEBAR_MODES[0], arenaProblems: "automatic", mockStudy: "off", setStudy: "off", searchSpoilers: "off", density: DENSITIES[0], cols: "regular", text: TEXT_SIZES[0], lines: FORMULA_LINES[0], tags: "on",
+    theme: "light", studySidebars: STUDY_SIDEBAR_MODES[0], bookRail: BOOK_RAIL_MODES[0], arenaProblems: "automatic", mockStudy: "off", setStudy: "off", searchSpoilers: "off", density: DENSITIES[0], cols: "regular", text: TEXT_SIZES[0], lines: FORMULA_LINES[0], tags: "on",
     notation: NOTATIONS[0], angles: ANGLE_MODES[0], diagrams: DIAGRAM_MODES[0], tools: TOOLS_MODES[0], scroll: SCROLL_SPEEDS[0], layout: LAYOUTS[0],
     order: ORDERS[0], lessonLinks: LESSON_LINK_MODES[0], strategy: STRATEGY_MODES[0], contestLists: CONTEST_LIST_MODES[0]
   };
@@ -4715,7 +4720,7 @@
           <h3 class="set-panel-title">Appearance</h3>
           ${settingRow("Theme", "Light or dark. Dark is easier at night.", "theme", theme, [["light", "Light"], ["dark", "Dark"]])}
           ${settingRow("Density", "How tightly the whole app is spaced: page margins, the gaps between cards and sections, and the padding inside panels. Spacious gives everything more room; Compact fits more on each screen. Neither changes text size or card size.", "density", state.density, [["comfortable", "Comfortable"], ["spacious", "Spacious"], ["compact", "Compact"]])}
-          ${settingRow("Study sidebars", "Show section navigation beside Learn, Practice, and Arena, including textbook chapters.", "studySidebars", state.studySidebars, [["show", "Show"], ["hide", "Hide"]])}
+          ${settingRow("Study sidebars", "Show section navigation beside Learn, Practice, and Arena.", "studySidebars", state.studySidebars, [["show", "Show"], ["hide", "Hide"]])}
           ${settingRow("Card size", "How big each card is while browsing. Large cards are wider, so fewer fit across.", "cols", state.cols, [["regular", "Regular"], ["spacious", "Large"]], "browse")}
           ${settingRow("Text size", "Adjusts the size of reading text, headings, and math.", "text", state.text, [["normal", "Normal"], ["large", "Large"], ["larger", "Larger"]], "browse page subject problem")}
         </section>
@@ -4738,6 +4743,7 @@
         <section class="set-panel">
           <h3 class="set-panel-title">Learn</h3>
           ${settingRow("Card links in lessons", "What pressing a card's name in a lesson does.", "lessonLinks", state.lessonLinks, [["drawer", "Opens in the lesson"], ["card", "Opens its page"]], "lesson")}
+          ${settingRow("Textbook chapter sidebar", "Show the row of chapter tabs beside a textbook's pages.", "bookRail", state.bookRail, [["show", "Show"], ["hide", "Hide"]], "lesson")}
         </section>
         <section class="set-panel">
           <h3 class="set-panel-title">Practice</h3>
@@ -4913,7 +4919,8 @@
         arenaProblems: "arena problem pool, external statements, auto grading, all problems",
         mockStudy: "mock contests, mocks, recommendations, what to study, arena recommendations, mistakes, mark your mistake, practice affects arena, isolated, separate",
         setStudy: "practice sets, topic sets, card sets, recommendations, what to study, arena recommendations, mistakes, mark your mistake, practice affects arena, isolated, separate",
-        studySidebars: "sidebar, side bar, navigation, drawer, rail, hide menu, learn, practice, arena, more space",
+        studySidebars: "sidebar, side bar, navigation, drawer, hide menu, learn, practice, arena, more space",
+        bookRail: "textbook, book, chapter, chapters, sidebar, side bar, rail, tabs, table of contents, navigation",
         contestLists: "contest sections, contest lists, show more, show all, expanded, collapsed, folded, unfolded, contests, statistics, stats, practice problems, years",
         strategy: "spoilers, spoiler, solution, solutions, reveal, answers, answer, hide the strategy, show the strategy, how this problem works, hints",
         searchSpoilers: "spoilers, spoiler, search results, search, results, hide tags, hide formulas, solution preview, trick, give away, method, cards in search",
@@ -13070,6 +13077,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
     r.setAttribute("data-captions", state.captions);
     r.setAttribute("data-cols", state.cols);
     r.dataset.studySidebars = state.studySidebars;
+    r.dataset.bookRail = state.bookRail;
   }
 
   // The latex a card shows. A card may carry latexPlain, the same statement written out

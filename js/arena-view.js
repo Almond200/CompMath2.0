@@ -361,7 +361,7 @@
       const initialRows = studyRowsHtml(ctx,allStudy);
       const dialog = ctx.openDialog(`<header class="arena-study-dialog-head">
         <div><h2 id="arena-study-modal-title">Study recommendations</h2>
-        <button type="button" class="hp-btn hp-btn-soft" autofocus>Close</button></div>
+        <button type="button" class="modal-close" aria-label="Close" autofocus>${ctx.icon('close')}</button></div>
         <div class="study-filters"><select class="study-filter" data-study-subject aria-label="Study recommendation subject"><option value="all">All subjects</option>
           ${[...opts].map(([id,label]) => `<option value="${id}">${label}</option>`).join('')}</select>${ctx.studyTypeFilterHtml()}</div></header>
         <div class="arena-study-dialog-body" aria-live="polite">${initialRows}</div>`, d => {
