@@ -50,12 +50,13 @@ jobs:
           curl --retry 10 --retry-connrefused --retry-delay 1 --fail --silent http://127.0.0.1:8765/ >/dev/null
           NODE_PATH="$RUNNER_TEMP/arena-browser/node_modules" node tools/check-arena-storage.cjs
       # List sidebars, and the textbook chapter rail with its own setting and the text centered (owner, 2026-12-13).
-      - name: Check list sidebars and the textbook chapter rail
+      - name: Check list sidebars, the textbook chapter rail and the button colors
         run: |
           python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/sidebar-http.log 2>&1 &
           trap 'kill "$!"' EXIT
           curl --retry 10 --retry-connrefused --retry-delay 1 --fail --silent http://127.0.0.1:8765/ >/dev/null
           COMPMATH_URL=http://127.0.0.1:8765 NODE_PATH="$RUNNER_TEMP/arena-browser/node_modules" node tools/check-list-sidebar.cjs
+          COMPMATH_URL=http://127.0.0.1:8765 NODE_PATH="$RUNNER_TEMP/arena-browser/node_modules" node tools/check-ui-buttons.cjs
       # Phone-width and desktop rendering of the Algebra II chapters changed by the teaching read, and of the
       # book's contents, front and back pages, where the search box now sits in the header bars (owner, 2026-12-12).
       - name: Check the preview pages of the Algebra II teaching-read chapters
