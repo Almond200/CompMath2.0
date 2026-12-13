@@ -292,10 +292,14 @@ async function check(browser) {
   await page.getByRole('link',{name:/^Problem 1,/}).click();
   const retryTile = page.getByRole('link',{name:/^Problem 2, Incorrect/});
   await retryTile.waitFor();
-  const unhovered = await retryTile.evaluate(el => getComputedStyle(el).color);
+  // A problem with a try left keeps its number in the area's color; hovering changes only the
+  // border, never the number's color (owner, 2026-12-13).
+  const look = () => retryTile.evaluate(el => { const s = getComputedStyle(el); return { color: s.color, border: s.borderTopColor }; });
+  const unhovered = await look();
   await retryTile.hover();
-  const hovered = await retryTile.evaluate(el => getComputedStyle(el).color);
-  assert.notEqual(unhovered,hovered);
+  const hovered = await look();
+  assert.equal(unhovered.color,hovered.color);
+  assert.notEqual(unhovered.border,hovered.border);
   await retryTile.click();
   await page.getByText('First try was incorrect. You have one try left.').waitFor();
   await page.locator('[data-clear]').click();
