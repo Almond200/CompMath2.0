@@ -9,7 +9,7 @@ The fourth batch of Number Theory II, after Batch 21 (N2.5–N2.6). Batch 21 use
 | Chapter | Its question | What it adds | How it ends |
 |---|---|---|---|
 | **N2.7** Sums of Squares and Integer Quadratic Forms | Which numbers are differences or sums of two squares, and in how many ways? | Differences of squares by factor pairs; the product identity; primes $3\pmod4$ in $a^2+b^2$; Fermat's two-squares theorem (optional proof) and the criterion; the count $4\prod(e_i+1)$; rational points on the circle and primitive triples; bounding positive quadratic forms. | Indefinite forms are unbounded: Pell's equation comes in N2.8.3. |
-| **N2.8** Advanced Diophantine Equations and Bounds | How do factoring, size bounds and descent combine on equations with no formula? | As specified in the chapter file. | Continued fractions and finding Pell's fundamental solution (N2.9). |
+| **N2.8** Advanced Diophantine Equations and Bounds | How do factoring, size bounds and descent combine on equations with no formula? | Reciprocal equations and their counts; the two-coin theorem and remainder classes for more coins; Pell generation by norms, descent for $D=2$, negative Pell by congruence; order, bound and cover; Simon's trick as a reversible transformation; $\frac ax+\frac by=c$ (extension); exponential equations by congruences, factoring and size. | Continued fractions and finding Pell's fundamental solution (N2.9). |
 
 ## 2. Dividing overlapping material
 
@@ -41,4 +41,4 @@ Problems with a visual element get a figure (the owner's rule of 2026-12-12): la
 | Chapter | Stage | Notes |
 |---|---|---|
 | N2.7 | S4 | Written and verified 2026-12-13 ([packet](../packets/N2.7.md)): 11 Examples, 6 Checkpoints, 18 Practice, 10 Review, 7 Challenge, 6 figures, 41 values verified. |
-| N2.8 | S0 | Next. |
+| N2.8 | S4 | Written and verified 2026-12-13 ([packet](../packets/N2.8.md)); 25 Practice, one above the planned range, because N2.8.5 and N2.8.7 each needed five to cover their checks. |
