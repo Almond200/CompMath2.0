@@ -126,7 +126,7 @@ The prime matters: $x^2-1$ has four roots modulo $8$ ({{ref:thm-sq1}}).
 
 :::theorem thm-euler | Euler's criterion | Euler's criterion
 Let $p$ be an odd prime and $p\nmid a$. Then
-$$a^{\frac{p-1}2}\equiv\begin{cases}1&\text{if }a\text{ is a quadratic residue modulo }p,\\-1&\text{if }a\text{ is a non-residue.}\end{cases}$$
+$$a^{\frac{p-1}2}\equiv\begin{cases}1&\text{if }a\text{ is a quadratic}\\&\text{residue modulo }p,\\-1&\text{if }a\text{ is a non-residue.}\end{cases}$$
 :::
 
 __Proof.__ Let $h=\frac{p-1}2$. If $a\equiv x^2$, then $a^h\equiv x^{p-1}\equiv1$ by Fermat. So the $h$ residues are roots of $x^h-1$, which by {{ref:thm-lagrange}} has at most $h$ roots: they are all of them, and a non-residue $a$ has $a^h\not\equiv1$. But $\left(a^h\right)^2=a^{p-1}\equiv1$, and the only square roots of $1$ are $\pm1$ ({{ref:thm-sq1}}). So $a^h\equiv-1$.
@@ -232,7 +232,7 @@ Squares take only a few values modulo small numbers ({{ref:thm-tables}}), and ex
 
 ### Where this goes next
 
-N2.7 decides exactly which numbers are sums of two squares, and goes on to Pell's equation. Quadratic reciprocity, which predicts residues modulo different primes from each other, is not needed in this volume.
+N2.7 decides exactly which numbers are sums of two squares and counts the ways; Pell's equation comes in N2.8 and N2.9. Quadratic reciprocity, which predicts residues modulo different primes from each other, is not needed in this volume.
 
 ### Reference cards
 
@@ -653,7 +653,7 @@ The roots are $t=0$ and the roots of $t^2\equiv3$ and $t^2\equiv12$. Since $12^2
       solution: String.raw`Let $p=2017\equiv1\pmod4$, and $i^2\equiv-1$ ({{ref:cor-minus1}}). The map $(b,c)\mapsto(u,v)=(b+ic,b-ic)$ is a bijection of pairs modulo $p$ (it can be inverted since $2$ and $2i$ are units), and $b^2+c^2\equiv uv$. So the number of pairs with $b^2+c^2\equiv k$ is the number with $uv\equiv k$: $p-1$ if $k\not\equiv0$, and $2p-1$ if $k\equiv0$.
 
 Counting all triples modulo $p$ (zeros allowed) with $a^2+b^2+c^2\equiv0$: $a=0$ gives $2p-1$, and each of the $p-1$ other $a$ gives $p-1$, for $p^2$ in all. Now remove triples with a zero coordinate. A coordinate is $0$ in $2p-1$ triples (the other two satisfy $b^2+c^2\equiv0$); two coordinates are $0$ only in $(0,0,0)$. By inclusion and exclusion, $3(2p-1)-3+1=6p-5$ triples have a zero. So
-$$N=p^2-6p+5=(p-1)(p-5)=2016\cdot2012=4056192,$$
+$$\begin{aligned}N&=p^2-6p+5=(p-1)(p-5)\\&=2016\cdot2012=4056192,\end{aligned}$$
 and the last three digits are $192$.`
     },
     "ch-pumac12": {

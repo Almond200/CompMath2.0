@@ -147,7 +147,7 @@ Let $p$ be an odd prime and $a,b$ integers with $p\mid a-b$ and $p\nmid ab$.
 __Proof.__ Let $S=a^{n-1}+a^{n-2}b+\dots+b^{n-1}$, so $a^n-b^n=(a-b)S$. Since $a\equiv b\pmod p$, each of the $n$ terms is $\equiv b^{n-1}$, so $S\equiv nb^{n-1}\pmod p$. In (1) this is nonzero, so $v_p(S)=0$.
 
 In (2), write $a=b+t$ with $p\mid t$. Modulo $p^2$, $a^j\equiv b^j+jtb^{j-1}$ (the other terms of the binomial expansion contain $t^2$). So
-$$S=\sum_{j=0}^{p-1}a^jb^{p-1-j}\equiv pb^{p-1}+tb^{p-2}\left(0+1+\dots+(p-1)\right)=pb^{p-1}+tb^{p-2}\cdot\frac{p(p-1)}2\pmod{p^2}.$$
+$$\begin{aligned}S&=\sum_{j=0}^{p-1}a^jb^{p-1-j}\\&\equiv pb^{p-1}+tb^{p-2}\left(0+1+\dots+(p-1)\right)\\&=pb^{p-1}+tb^{p-2}\cdot\frac{p(p-1)}2\pmod{p^2}.\end{aligned}$$
 Since $p$ is odd, $\frac{p-1}2$ is an integer, so the last term is a multiple of $tp$, hence of $p^2$. So $S\equiv pb^{p-1}\pmod{p^2}$, and $v_p(S)=1$.
 
 :::theorem thm-lte | Lifting the exponent for odd primes | lifting the exponent
@@ -164,7 +164,7 @@ $$v_2\left(a^n-b^n\right)=v_2(a-b)+v_2(a+b)+v_2(n)-1.$$
 :::
 
 __Proof.__ For odd $n$, $S$ is a sum of $n$ odd terms, so it is odd. For even $n=2^km$ with $m$ odd and $k\ge1$,
-$$a^{2^k}-b^{2^k}=(a-b)(a+b)\left(a^2+b^2\right)\left(a^4+b^4\right)\cdots\left(a^{2^{k-1}}+b^{2^{k-1}}\right).$$
+$$\begin{aligned}&a^{2^k}-b^{2^k}=(a-b)(a+b)\\&\qquad\cdot\left(a^2+b^2\right)\left(a^4+b^4\right)\cdots\left(a^{2^{k-1}}+b^{2^{k-1}}\right).\end{aligned}$$
 An odd square is $\equiv1\pmod 8$, so every factor $a^{2^j}+b^{2^j}$ with $j\ge1$ is $\equiv2\pmod4$ and contributes exactly one $2$: that is $k-1$ more. The odd exponent $m$ then changes nothing.
 
 {{item:ex-amc16}}
@@ -284,7 +284,7 @@ Short reference versions: [[p-adic-valuation]], [[legendres-formula]], [[trailin
       kind: "example", slug: "2017-amc-8-19",
       title: "Factor out the smallest factorial",
       solution: String.raw`The three terms have the same $v_5$, so the sum rule gives only a lower bound. Factor out $98!$:
-$$98!+99!+100!=98!\,(1+99+99\cdot100)=98!\cdot10000=98!\cdot2^4\cdot5^4.$$
+$$\begin{aligned}98!+99!+100!&=98!\,(1+99+99\cdot100)\\&=98!\cdot10000=98!\cdot2^4\cdot5^4.\end{aligned}$$
 $98!$ contains $19$ multiples of $5$ and $3$ multiples of $25$, so $v_5(98!)=22$, and the total is $22+4=26$. Choice (D).`
     },
     "ex-amc09": {
@@ -570,7 +570,7 @@ The bound is reached when $a$ and $b$ lose as much as possible in every place: $
       answer: "B", prompt: "Enter the letter of your choice.",
       hints: [String.raw`$v_5\big((2n)!\big)$ is close to $2v_5(n!)$. How can it be close to $3v_5(n!)$?`],
       solution: String.raw`By {{ref:cor-digits}}, $v_5(n!)=\frac{n-s_5(n)}4$ and $v_5\big((2n)!\big)=\frac{2n-s_5(2n)}4$. The condition $3k$ becomes
-$$2n-s_5(2n)=3n-3s_5(n),\qquad n=3s_5(n)-s_5(2n).$$
+$$\begin{gathered}2n-s_5(2n)=3n-3s_5(n),\\n=3s_5(n)-s_5(2n).\end{gathered}$$
 So $n\le3s_5(n)$. A number below $125$ has at most three base-$5$ digits, so $s_5(n)\le12$ and $n\le36$; a larger $n$ is too big for its digit sum. Checking $n=5$ to $36$ directly, the condition holds only for $n=8,9,13,14$: $8!$ and $9!$ end in $1$ zero while $16!$ and $18!$ end in $3$, and $13!$ and $14!$ end in $2$ while $26!$ and $28!$ end in $6$. Their sum is $44$, with digit sum $8$. Choice (B).`
     },
     "r-aime06": {
@@ -618,7 +618,7 @@ and by {{ref:thm-lte}} with $a=2012$, $b=1$: $v_{2011}(p_n-p_{n-1})=1+v_{2011}(p
       answer: "2009", prompt: "Enter $n$.",
       hints: [String.raw`The bases are one less and one more than the number that appears in both exponents, and the exponents are odd. How close is each term to $1$ or $-1$, prime by prime in that number?`],
       solution: String.raw`$2009=7^2\cdot41$. With $x=2009$, $E=2009^{2008}$ and $F=2009^{2010}$ (both odd),
-$$2008^F+2010^E=(1+x)^E-(1-x)^F=\left[(1+x)^E-1\right]-\left[(1-x)^F-1\right].$$
+$$\begin{aligned}2008^F+2010^E&=(1+x)^E-(1-x)^F\\&=\left[(1+x)^E-1\right]\\&\qquad-\left[(1-x)^F-1\right].\end{aligned}$$
 For $p=41$: by {{ref:thm-lte}}, the first bracket has $v_{41}=v_{41}(x)+v_{41}(E)=1+2008$ and the second $1+2010$. They differ, so the sum has $v_{41}=2009$ ({{ref:thm-valrules}}).
 
 For $p=7$: $v_7(x)=2$, so the brackets have $v_7=2+2\cdot2008=4018$ and $2+2\cdot2010=4022$, and the sum has $v_7=4018=2\cdot2009$.

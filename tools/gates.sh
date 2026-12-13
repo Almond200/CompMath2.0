@@ -28,6 +28,7 @@ python3 tools/curriculum/build-curriculum.py --check --allow-edits > /tmp/gate-c
 python3 tools/curriculum/build-shelf.py --check || exit 1
 for f in tools/curriculum/figures/[a-z][0-9]_*.py; do python3 "$f" --check > /tmp/gate-cfig.txt || { echo "$f"; cat /tmp/gate-cfig.txt; exit 1; }; done
 node tools/curriculum/check-chapters.cjs > /tmp/gate-chapters.txt || { cat /tmp/gate-chapters.txt; exit 1; }
+node tools/curriculum/check-display-width.cjs > /tmp/gate-cwidth.txt || { grep -v "^near" /tmp/gate-cwidth.txt; exit 1; }   # display math that fits a 375 px phone
 node tools/curriculum/check-matter.cjs > /tmp/gate-matter.txt || { cat /tmp/gate-matter.txt; exit 1; }
 for f in tools/curriculum/verify/[a-z][0-9]_*.py; do python3 "$f" > /tmp/gate-cverify.txt 2>&1 || { echo "$f"; tail -15 /tmp/gate-cverify.txt; exit 1; }; done
 tail -1 /tmp/gate-chapters.txt

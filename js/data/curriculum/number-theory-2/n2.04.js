@@ -33,7 +33,7 @@ In particular $\varphi\left(p^e\right)=p^{e-1}(p-1)$.
 :::
 
 __Proof.__ Let $A_i$ be the multiples of $p_i$ among $1,\dots,n$. Then $k$ fails to be coprime to $n$ exactly when it lies in some $A_i$. A set of the primes, say $p_{i_1},\dots,p_{i_s}$, has product $q$ dividing $n$, and the numbers in all the corresponding $A_i$ are the multiples of $q$, of which there are $\frac nq$. By inclusion and exclusion,
-$$\varphi(n)=n-\sum_i\frac n{p_i}+\sum_{i<j}\frac n{p_ip_j}-\cdots=n\prod_{i=1}^r\left(1-\frac1{p_i}\right),$$
+$$\begin{aligned}\varphi(n)&=n-\sum_i\frac n{p_i}+\sum_{i<j}\frac n{p_ip_j}-\cdots\\&=n\prod_{i=1}^r\left(1-\frac1{p_i}\right),\end{aligned}$$
 since expanding the product gives exactly these terms with these signs.
 
 The formula reads as a probability: a random $k$ avoids each prime independently, with chance $1-\frac1p$ for $p$. The exponents of $n$ do not appear except through the factor $n$ in front.
@@ -215,7 +215,7 @@ To find all $n$ with a given $\varphi(n)$, run the formula backward. If $p^e\,\|
       body: String.raw`One modulus, $60=2^2\cdot3\cdot5$, shows the two sides of the totient together.
 
 __As a count.__ Among $1,\dots,60$, let $A_2$, $A_3$, $A_5$ be the multiples of $2$, $3$ and $5$, with $30$, $20$ and $12$ elements. The pairwise intersections are the multiples of $6$, $10$ and $15$, with $10$, $6$ and $4$ elements, and all three meet in the $2$ multiples of $30$. So
-$$\varphi(60)=60-(30+20+12)+(10+6+4)-2=16=60\cdot\tfrac12\cdot\tfrac23\cdot\tfrac45.$$
+$$\begin{aligned}\varphi(60)&=60-(30+20+12)+(10+6+4)-2\\&=16=60\cdot\tfrac12\cdot\tfrac23\cdot\tfrac45.\end{aligned}$$
 The units are $1,7,11,13,17,19,23,29$ and their partners $60-k$.
 
 __As fractions.__ The fractions $\frac k{60}$ with $0<k<60$ that are already in lowest terms are exactly the $16$ with $k$ a unit; by {{ref:thm-unitsum}} they add up to $\frac1{60}\cdot\frac{60\cdot16}2=8$. All the others reduce to a smaller denominator $d\mid60$, which is {{ref:thm-gauss}} again.
@@ -274,7 +274,7 @@ Short reference versions: [[eulers-totient]], [[eulers-theorem]], [[multiplicati
       kind: "example", slug: "2021-smt-general-6",
       title: "A totient of two primes",
       solution: String.raw`$2021=43\cdot47$. The number $2021$ itself is not coprime to $2021$, so the count below $2021$ is $\varphi(2021)$. By {{ref:thm-phiformula}},
-$$\varphi(2021)=2021\left(1-\frac1{43}\right)\left(1-\frac1{47}\right)=42\cdot46=1932.$$
+$$\begin{aligned}\varphi(2021)&=2021\left(1-\frac1{43}\right)\left(1-\frac1{47}\right)\\&=42\cdot46=1932.\end{aligned}$$
 Directly: up to $2021$ there are $47$ multiples of $43$ and $43$ multiples of $47$, and they overlap only in $2021$, so $2021-47-43+1=1932$ numbers are coprime to $2021$.`
     },
     "ex-pumac14": {
@@ -325,7 +325,7 @@ The symmetry $k\leftrightarrow n-k$ will return in N2.4.4 as the sum of the unit
       kind: "example", slug: "2011-pumac-division-a-number-theory-1",
       title: "Reading a number off its divisor sum",
       solution: String.raw`Write $n=2^a3^b$. By {{ref:thm-multfn}},
-$$\sigma(n)=\left(2^{a+1}-1\right)\cdot\frac{3^{b+1}-1}2=1815,\qquad\text{so}\qquad\left(2^{a+1}-1\right)\left(3^{b+1}-1\right)=3630=2\cdot3\cdot5\cdot11^2.$$
+$$\begin{gathered}\sigma(n)=\left(2^{a+1}-1\right)\cdot\frac{3^{b+1}-1}2=1815,\quad\text{so}\\\left(2^{a+1}-1\right)\left(3^{b+1}-1\right)=3630=2\cdot3\cdot5\cdot11^2.\end{gathered}$$
 The second factor is one of $2,8,26,80,242,728,\dots$, and must divide $3630$: only $2$ (with $b=0$) and $242=2\cdot11^2$ (with $b=4$) do. With $2$, the first factor would be $1815$, but $1816$ is not a power of $2$. With $242$, the first factor is $15=2^4-1$, so $a=3$.
 
 So $n=2^3\cdot3^4=648$. Splitting $\sigma$ prime by prime turned one equation into a factorization with very few options.`
@@ -343,7 +343,7 @@ The double sum counts the squares up to $2019$. Since $44^2=1936$ and $45^2=2025
       kind: "practice", slug: "2021-fall-amc-12b-12",
       answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`$f(n)=\frac{\sigma(n)}n$ is multiplicative, being a quotient of two multiplicative functions. With $768=2^8\cdot3$ and $384=2^7\cdot3$, the factor for $3$ is $\frac43$ in both, and
-$$f(768)-f(384)=\frac43\left(\frac{2^9-1}{2^8}-\frac{2^8-1}{2^7}\right)=\frac43\cdot\frac{511-510}{256}=\frac1{192}.$$
+$$\begin{aligned}f(768)-f(384)&=\frac43\left(\frac{2^9-1}{2^8}-\frac{2^8-1}{2^7}\right)\\&=\frac43\cdot\frac{511-510}{256}=\frac1{192}.\end{aligned}$$
 Choice (B).`
     },
     "p-hmmt02": {
@@ -362,7 +362,7 @@ The divisors of $28$ that are at least $3$ are $4,7,14,28$. Now $28$ is not a va
       kind: "practice", slug: "2021-smt-number-theory-4",
       answer: "91", prompt: "Enter the sum.",
       solution: String.raw`With $4$ divisors, $n=p^3$ or $n=pq$. If $n=p^3$, then $p^2\mid\varphi(n)=1932=2^2\cdot3\cdot7\cdot23$ forces $p=2$, but $\varphi(8)=4$. So $n=pq$, and
-$$\sigma(n)=(p+1)(q+1)=pq+p+q+1=2112,\qquad\varphi(n)=(p-1)(q-1)=pq-p-q+1=1932.$$
+$$\begin{gathered}\sigma(n)=(p+1)(q+1)=pq+p+q+1=2112,\\\varphi(n)=(p-1)(q-1)=pq-p-q+1=1932.\end{gathered}$$
 Subtracting, $p+q=90$, and then $pq=2021=43\cdot47$. The proper divisors sum to $1+43+47=91$.`
     },
     "p-pumac22": {
@@ -470,7 +470,7 @@ So $n=2^a$ or $n=2^a3^b$ with $a,b\ge1$, and these all work ($\frac n{\varphi(n)
       solution: String.raw`Sort $i=1,\dots,n$ by $g=\gcd(i,n)$: as in the proof of {{ref:thm-gauss}}, $g$ occurs $\varphi\left(\frac ng\right)$ times, so $f(n)=\sum_{g\mid n}g\,\varphi\left(\frac ng\right)$. This is multiplicative (split $g$ over coprime factors as in {{ref:thm-multfn}}), and $f(p)=p+(p-1)=2p-1$.
 
 For $k=2\cdot3\cdot5\cdot7\cdot11\cdot13\cdot17\cdot19$,
-$$f(k)=3\cdot5\cdot9\cdot13\cdot21\cdot25\cdot33\cdot37=3^5\cdot5^3\cdot7\cdot11\cdot13\cdot37,$$
+$$\begin{aligned}f(k)&=3\cdot5\cdot9\cdot13\cdot21\cdot25\cdot33\cdot37\\&=3^5\cdot5^3\cdot7\cdot11\cdot13\cdot37,\end{aligned}$$
 which has $6\cdot4\cdot2\cdot2\cdot2\cdot2=384$ divisors.`
     },
     "p-columbus22": {
@@ -495,7 +495,7 @@ which has $6\cdot4\cdot2\cdot2\cdot2\cdot2=384$ divisors.`
       kind: "example", slug: "2011-smt-general-5",
       title: "Coprime pairs in a square",
       solution: String.raw`Count the ordered pairs $(a,b)$ with $1\le a,b\le10$ and $\gcd(a,b)=1$ by the larger entry. The only pair with $a=b$ is $(1,1)$, since $\gcd(a,a)=a$. For a larger entry $n$ from $2$ to $10$, the smaller entry is a number below $n$ coprime to $n$: $\varphi(n)$ choices, and the larger entry can be first or second. So the count is
-$$1+2\big(\varphi(2)+\dots+\varphi(10)\big)=1+2(1+2+2+4+2+6+4+6+4)=1+2\cdot31=63.$$
+$$\begin{aligned}&1+2\big(\varphi(2)+\dots+\varphi(10)\big)\\&\qquad=1+2(1+2+2+4+2+6+4+6+4)\\&\qquad=1+2\cdot31=63.\end{aligned}$$
 Each totient counts a row of fractions $\frac an$ in lowest terms, so this is the totient as a count of fractions again, summed over the denominators.`
     },
     "p-columbus21": {
@@ -562,8 +562,8 @@ The largest is $90$, with $\varphi(90)=1\cdot6\cdot4=24$.`
       answer: "3480", prompt: "Enter the sum.",
       hints: [String.raw`Both $a$ and $b$ are products of one factor per prime of $d$. What does that make their sums over all divisors?`],
       solution: String.raw`$8!=2^7\cdot3^2\cdot5\cdot7$. For $d=\prod p^{e_p}$, $a=\prod p^{\lfloor e_p/2\rfloor}$ and $b=\prod p^{e_p\bmod2}$. As $d$ runs over the divisors, the exponents run independently, so each sum over $d$ is a product over primes:
-$$\sum a=(1+1+2+2+4+4+8+8)(1+1+3)(1+1)(1+1)=30\cdot5\cdot2\cdot2=600,$$
-$$\sum b=(4\cdot1+4\cdot2)(1+3+1)(1+5)(1+7)=12\cdot5\cdot6\cdot8=2880.$$
+$$\begin{aligned}\sum a&=(1+1+2+2+4+4+8+8)\\&\qquad\cdot(1+1+3)(1+1)(1+1)\\&=30\cdot5\cdot2\cdot2=600,\end{aligned}$$
+$$\begin{aligned}\sum b&=(4\cdot1+4\cdot2)(1+3+1)(1+5)(1+7)\\&=12\cdot5\cdot6\cdot8=2880.\end{aligned}$$
 The total is $600+2880=3480$.`
     },
     "r-hmmt21": {
@@ -584,7 +584,7 @@ and $\frac Sn=1024$.`
       answer: "B", prompt: "Enter the letter of your choice.",
       hints: [String.raw`What does the equation give at $n=p$ and $n=p^2$? Could $f$ be multiplicative?`],
       solution: String.raw`On prime powers: $n=1$ gives $f(1)=1$; $n=p$ gives $f(p)+p=1$, $f(p)=1-p$; and for $n=p^k$, if $f\left(p^j\right)=1-p$ for $1\le j<k$, then
-$$f\left(p^k\right)+\sum_{j=1}^{k-1}p^j(1-p)+p^k=1,\quad\text{so}\quad f\left(p^k\right)=1-p^k-\left(p-p^k\right)=1-p.$$
+$$\begin{gathered}f\left(p^k\right)+\sum_{j=1}^{k-1}p^j(1-p)+p^k=1,\quad\text{so}\\f\left(p^k\right)=1-p^k-\left(p-p^k\right)=1-p.\end{gathered}$$
 Let $g$ be the multiplicative function with $g\left(p^k\right)=1-p$. The sum $\sum_{d\mid n}d\,g(n/d)$ is multiplicative in $n$ (split $d$ and $n/d$ over coprime parts, as in {{ref:thm-multfn}}) and equals $1$ on prime powers by the computation above, so it is $1$ for all $n$. The equation determines $f$ one $n$ at a time, so $f=g$.
 
 $2023=7\cdot17^2$, so $f(2023)=(1-7)(1-17)=96$. Choice (B).`
