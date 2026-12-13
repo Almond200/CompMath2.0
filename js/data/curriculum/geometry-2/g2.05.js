@@ -432,7 +432,7 @@ __The number.__ This is the golden ratio $\varphi\approx1.618$. The same quadril
       hints: [
         String.raw`What are the three chord lengths from $A_1$? Which quadrilateral of the polygon involves all three?`
       ], slug: "2018-lehigh-math-contest-37",
-      answer: "7", prompt: "Enter n.",
+      answer: "7", prompt: "Enter $n$.",
       solution: String.raw`Write $a=A_1A_2$, $b=A_1A_3$, $c=A_1A_4$; every chord spanning one, two or three sides has length $a$, $b$ or $c$. Apply the {{ref:thm-ptolemy}} to the cyclic quadrilateral $A_1A_3A_4A_5$ (this needs $n\ge5$): its sides are $A_1A_3=b$, $A_3A_4=a$, $A_4A_5=a$, $A_5A_1$, and its diagonals $A_1A_4=c$, $A_3A_5=b$. So
 $$bc=ab+a\cdot A_1A_5.$$
 The given condition, multiplied by $abc$, is $bc=ac+ab$. Comparing, it holds exactly when $A_1A_5=c=A_1A_4$, that is, when $A_4$ and $A_5$ are mirror images in the diameter through $A_1$: three steps one way equal four steps the other, so $n=3+4=7$. ($n=4$ fails, since then $c=a$ and the condition would make $\tfrac1b=0$.)`
@@ -667,7 +667,7 @@ The perimeters $2x+30$ are $220$, $96$, $64$, with sum $380$.`
       hints: [
         String.raw`Look at four points of the circle, each the same number of degrees further on than the last. What relation holds among their chords?`
       ], slug: "2001-aime-i-13",
-      answer: "174", prompt: "Enter m + n.",
+      answer: "174", prompt: "Enter $m+n$.",
       solution: String.raw`__Four points.__ Mark four points $P_0$, $P_1$, $P_2$, $P_3$ on the circle, each $d$ degrees further on than the one before (possible since $3d<360$). Then $P_0P_1=P_1P_2=P_2P_3=22$, the diagonals $P_0P_2$ and $P_1P_3$ are chords of $2d$-degree arcs, of length $y$, and $P_0P_3$ is the chord of a $3d$-degree arc, of length $z$.
 
 __Ptolemy.__ The {{ref:thm-ptolemy}} for $P_0P_1P_2P_3$ gives $y^2=22\cdot22+22z$, and we are told $y=z+20$. So $(z+20)^2=484+22z$, that is, $z^2+18z-84=0$, and the positive root is $z=-9+\sqrt{165}$.

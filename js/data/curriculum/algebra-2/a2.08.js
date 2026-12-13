@@ -296,7 +296,7 @@ __The whole function, if needed.__ With $u=3x-1$, $x=\tfrac{u+1}3$ and $f(u)=\tf
     },
     "p-hmmt12": {
       kind: "practice", slug: "2012-hmmt-november-general-2",
-      answer: "2", prompt: "Enter P(2).",
+      answer: "2", prompt: "Enter $P(2)$.",
       solution: String.raw`$Q(x)=2$ when $x^2+2x+1=0$, that is, $x=-1$. So $P(2)=P\bigl(Q(-1)\bigr)$, the right side at $x=-1$: $1-6+18-32+35-22+8=2$. No formula for $P$ is needed.`
     },
     "c-commute": {
@@ -335,7 +335,7 @@ The values reached from $2$ are $2,-1,\tfrac12$, never $0$ or $1$, so the cycle 
     "p-utah10": {
       kind: "practice", slug: "2010-utah-state-math-contest-senior-18",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`By the {{ref:thm-oneone}}, $F\circ G$ is one-to-one: choice (D). The others can fail: with $F(x)=G(x)=x$, $F-G=0$; with $F(x)=x$, $G(x)=-x$, $F+G=0$ and $F\cdot G=-x^2$ is not one-to-one; with $F(x)=G(x)=x$ on the nonzero numbers, $F/G=1$.`
+      solution: String.raw`By the {{ref:thm-oneone}}, $F\circ G$ is one-to-one: choice (d). The others can fail: with $F(x)=G(x)=x$, $F-G=0$; with $F(x)=x$, $G(x)=-x$, $F+G=0$ and $F\cdot G=-x^2$ is not one-to-one; with $F(x)=G(x)=x$ on the nonzero numbers, $F/G=1$.`
     },
     "p-bmt21": {
       kind: "practice", slug: "2021-bmt-algebra-2",
@@ -389,7 +389,7 @@ __The count.__ $24\cdot24=576$ pairs. (On an infinite set the second step fails:
       title: "Inverting a fraction",
       solution: String.raw`__Solve for $x$.__ From $y=\dfrac{2x-1}{x+3}$: $xy+3y=2x-1$, so $x(y-2)=-3y-1$ and $x=\dfrac{3y+1}{2-y}$.
 
-__Rename.__ $f^{-1}(x)=\dfrac{3x+1}{2-x}$, choice (B).
+__Rename.__ $f^{-1}(x)=\dfrac{3x+1}{2-x}$, choice (b).
 
 __Domains.__ $f$ never takes the value $2$ (that would need $-1=6$), so $2$ is outside the range of $f$, which matches the excluded value $x=2$ for $f^{-1}$. In the other direction, $f^{-1}$ never takes the value $-3$, the number excluded from the domain of $f$. Check: $f^{-1}(f(0))=f^{-1}\left(-\tfrac13\right)=\dfrac{0}{7/3}=0$.`
     },
@@ -412,7 +412,7 @@ So $f^{-1}(x)=2+\sqrt{x+3}$, with domain $x\ge-3$, the range of $f$. Taking $x\l
     "p-utah12": {
       kind: "practice", slug: "2012-utah-state-math-contest-junior-30",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`From $y=\dfrac x{x-1}$: $xy-y=x$, so $x=\dfrac y{y-1}$. The inverse is the same function, choice (C): $f$ is its own inverse.`
+      solution: String.raw`From $y=\dfrac x{x-1}$: $xy-y=x$, so $x=\dfrac y{y-1}$. The inverse is the same function, choice (c): $f$ is its own inverse.`
     },
     "p-amc04": {
       kind: "practice", slug: "2004-amc-12b-13",
@@ -432,7 +432,7 @@ __The idea.__ Solving $f\circ g=g^{-1}$ for $f$ is the same algebra as solving $
     },
     "p-smt20": {
       kind: "practice", slug: "2020-smt-algebra-2",
-      answer: "202020", prompt: "Enter a + b.",
+      answer: "202020", prompt: "Enter $a+b$.",
       solution: String.raw`The two equations are mirror images, because $x\mapsto2020^x$ and $x\mapsto\log_{2020}x$ are inverse functions. If $b$ satisfies $2020^b=202020-b$, put $a=2020^b$; then $\log_{2020}a=b=202020-a$, so this $a$ satisfies the first equation, and it is the only one, since $a+\log_{2020}a$ is increasing. Hence $a=2020^b$ and $a+b=2020^b+b=202020$.`
     },
     "p-smt22": {
@@ -445,17 +445,17 @@ Then $x=\sqrt{2022+x}$ means $x\ge0$ and $x^2-x-2022=0$, so $x=\dfrac{1+\sqrt{80
     },
     "p-smt13": {
       kind: "practice", slug: "2013-smt-algebra-7",
-      answer: "546/5", prompt: "Enter x.",
+      answer: "546/5", prompt: "Enter $x$.",
       solution: String.raw`For a fixed $x$, let $h(t)=\sqrt[3]{20x+t}$, which is increasing in $t$. The equation says $h(h(13))=13$, and as in {{ref:p-smt22}} this forces $h(13)=13$: $20x+13=13^3=2197$, so $x=\tfrac{546}5$. (No squaring was needed, so no extraneous root can appear: cube roots are defined for every real number.)`
     },
     "p-columbus02": {
       kind: "practice", slug: "2002-columbus-state-tournament-27",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The equation says $f$ undoes $u(x)=\dfrac{2x+1}{3x+2}$, so $f=u^{-1}$. From $y=\dfrac{2x+1}{3x+2}$: $3xy+2y=2x+1$, so $x=\dfrac{1-2y}{3y-2}=\dfrac{2y-1}{2-3y}$. Choice (B).`
+      solution: String.raw`The equation says $f$ undoes $u(x)=\dfrac{2x+1}{3x+2}$, so $f=u^{-1}$. From $y=\dfrac{2x+1}{3x+2}$: $3xy+2y=2x+1$, so $x=\dfrac{1-2y}{3y-2}=\dfrac{2y-1}{2-3y}$. Choice (b).`
     },
     "p-smt21": {
       kind: "practice", slug: "2021-smt-general-11", variable: "x",
-      answer: "(3x+1)/(4x+1)", prompt: "Enter f(x) as an expression in x.",
+      answer: "(3x+1)/(4x+1)", prompt: "Enter $f(x)$ as an expression in $x$.",
       solution: String.raw`Name the inside: $u=\dfrac1{x-3}$, so $x=3+\dfrac1u$. Then $f(u)=\dfrac{3+1/u}{4+1/u}=\dfrac{3u+1}{4u+1}$. (For $x>3$, $u$ runs over the positive numbers, which is where this formula is established.)`
     },
     "p-exp": {
@@ -549,7 +549,7 @@ __Pairing.__ The terms for $k$ and $100-k$ add to $1$, for $k=1,\dots,49$, and t
     },
     "r-lehigh05": {
       kind: "practice", slug: "2005-lehigh-math-contest-20", variable: "x",
-      answer: "27/(3+x)", prompt: "Enter 3f(x) as an expression in x.",
+      answer: "27/(3+x)", prompt: "Enter $3f(x)$ as an expression in $x$.",
       solution: String.raw`With $u=3x$: $f(u)=\dfrac3{1+u/3}=\dfrac9{3+u}$. So $3f(x)=\dfrac{27}{3+x}$.`
     },
     "r-ahsme52": {
@@ -608,7 +608,7 @@ __Pairing.__ The terms for $k$ and $100-k$ add to $1$, for $k=1,\dots,49$, and t
     "ch-hmmt14": {
       kind: "practice", slug: "2014-hmmt-february-algebra-4",
       hints: [String.raw`What are the two numbers $P(1)$ and $P(2)$ to the quadratic $P$?`],
-      answer: "-3/2", prompt: "Enter P(0).",
+      answer: "-3/2", prompt: "Enter $P(0)$.",
       solution: String.raw`__The roots.__ $P(P(1))=0$ says $P(1)$ is a root of $P$, and so is $P(2)$; they are different, so they are both roots: $P(1)+P(2)=-b$ and $P(1)P(2)=c$.
 
 __Equations.__ $P(1)=1+b+c$ and $P(2)=4+2b+c$. The sum gives $5+3b+2c=-b$, so $c=-\tfrac{5+4b}2$. The product gives $(1+b+c)(4+2b+c)=c$; substituting $c$, $1+b+c=-\tfrac{3+2b}2$ and $4+2b+c=\tfrac32$, so $-\tfrac{3(3+2b)}4=-\tfrac{5+4b}2$, that is, $9+6b=10+8b$, $b=-\tfrac12$ and $c=-\tfrac32$.
@@ -638,7 +638,7 @@ __The missing value.__ $f$ is one-to-one on its domain $x\ne\tfrac ac$, and $f$ 
     "ch-lehigh24": {
       kind: "practice", slug: "2024-lehigh-math-contest-26",
       hints: [String.raw`Since $g=f^{-1}$, what does $G\bigl(F(x)\bigr)=x$ say about $f(x)$ and $f(x+1)$?`],
-      answer: "3+1/2^99", prompt: "Enter f(100).",
+      answer: "3+1/2^99", prompt: "Enter $f(100)$.",
       solution: String.raw`__The condition.__ $G(F(x))=g\bigl(2f(x+1)-3\bigr)=x$. Since $g=f^{-1}$, this says $2f(x+1)-3=f(x)$, that is, $f(x+1)=\dfrac{f(x)+3}2$.
 
 __Iterate.__ $f(x+1)-3=\tfrac12\bigl(f(x)-3\bigr)$, so the distance from $3$ halves at each step: $f(n)-3=\dfrac{f(1)-3}{2^{n-1}}=\dfrac1{2^{n-1}}$.
@@ -648,7 +648,7 @@ So $f(100)=3+\dfrac1{2^{99}}$.`
     "ch-pumac11": {
       kind: "practice", slug: "2011-pumac-division-a-algebra-5",
       hints: [String.raw`How many different functions can be built from $\frac1x$ and $1-x$?`],
-      answer: "2", prompt: "Enter N.",
+      answer: "2", prompt: "Enter $N$.",
       solution: String.raw`__Only six functions.__ Composing $\tfrac1x$ and $1-x$ in every way gives just six functions: $x$, $\tfrac1x$, $1-x$, $\tfrac1{1-x}$, $\tfrac{x-1}x$, $\tfrac x{x-1}$. (Composing any of the six with $\tfrac1x$ or with $1-x$ gives one of the six again, as a short table confirms, so no new function ever appears.)
 
 __Each returns to $x$ quickly.__ $\tfrac1x$, $1-x$ and $\tfrac x{x-1}$ are their own inverses, so $h^{(2)}$ is the identity for them on their domains. (Every number reached from $\pi$ is irrational, so none of these functions is ever applied at an excluded point $0$ or $1$.) For $\tfrac1{1-x}$ and $\tfrac{x-1}x$, $h^{(3)}$ is the identity ({{ref:ex-iterate}}). So for every $h$, $h^{(3)}(\pi)=\pi$ or $h^{(2)}(\pi)=\pi$ (or $h$ is the identity), and $N\le2$.

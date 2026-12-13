@@ -134,7 +134,7 @@ The theorem is most useful when a figure is built by extending the sides of a tr
 
 {{item:ex-ahsme62}}
 
-The second picture starts from a regular hexagon of side $s$ with a square of side $s$ drawn outward on each of its sides. At each vertex of the hexagon, two neighbouring squares leave a gap.
+The second picture starts from a regular hexagon of side $s$ with a square of side $s$ drawn outward on each of its sides. At each vertex of the hexagon, two neighboring squares leave a gap.
 
 {{item:c-dodec}}
 
@@ -454,7 +454,7 @@ __Why it is worth remembering.__ The dodecagon fills $\frac3\pi\approx95\%$ of i
     },
     "p-pumac15": {
       kind: "practice", slug: "2015-pumac-division-a-geometry-1",
-      answer: "64", prompt: "Enter a + b.",
+      answer: "64", prompt: "Enter $a+b$.",
       solution: String.raw`The largest regular dodecagon cut from a circle of radius $4$ is inscribed in it, with area $3\cdot16=48$ ({{ref:thm-dodec}}). The trimmed area is $16\pi-48$, so $a+b=16+48=64$.`
     },
     "p-smt23g": {
@@ -585,7 +585,7 @@ __(b) Regions.__ Add the three concurrent lines first: $1+1+2+2=6$ regions (the 
     "p-lehigh05": {
       kind: "practice", slug: "2005-lehigh-math-contest-18",
       answer: "46", prompt: "Enter the number of pieces.",
-      solution: String.raw`Lines in general position whose crossings all lie inside the pizza give the most pieces: $1+9+\binom92=1+9+36=46$ ({{ref:thm-regions}}). Within the disc, the insertion rule still applies, and each new cut can meet every earlier one inside it.`
+      solution: String.raw`Lines in general position whose crossings all lie inside the pizza give the most pieces: $1+9+\binom92=1+9+36=46$ ({{ref:thm-regions}}). Within the disk, the insertion rule still applies, and each new cut can meet every earlier one inside it.`
     },
     "p-amc02b": {
       kind: "practice", slug: "2002-amc-10b-18",
@@ -594,7 +594,7 @@ __(b) Regions.__ Add the three concurrent lines first: $1+1+2+2=6$ regions (the 
     },
     "p-hmmt16": {
       kind: "practice", slug: "2016-hmmt-february-combinatorics-1",
-      answer: "4", prompt: "Enter the minimum i.",
+      answer: "4", prompt: "Enter the minimum $i$.",
       solution: String.raw`With no three concurrent, the only freedom is which lines are parallel. Split the lines into parallel classes of sizes $k_1,k_2,\dots$; the number of crossing points is $\sum_{i<j}k_ik_j$ and, by {{ref:thm-regions}}, there are $1+n+\sum_{i<j}k_ik_j$ regions. For $n=3$ the classes $3$; $2+1$; $1+1+1$ give $4,6,7$: three values. For $n=4$: $4$; $3+1$; $2+2$; $2+1+1$; $1+1+1+1$ give $5,8,9,10,11$: five values. So $i=4$.`
     },
     "p-pumac14": {
@@ -751,7 +751,7 @@ __The ratio.__ The three pentagons total $18\sqrt3$ in the ratio $5:6:7$, so the
     },
     "ch-pumac21": {
       kind: "practice", slug: "2021-pumac-division-a-combinatorics-1",
-      answer: "26", prompt: "Enter a + b.",
+      answer: "26", prompt: "Enter $a+b$.",
       solution: String.raw`__Count crossings by quadruples.__ Two diagonals cross strictly inside a convex polygon exactly when their four endpoints are distinct and alternate around it. Every set of $4$ vertices gives exactly one crossing pair (its two diagonals), so there are $\binom84=70$ crossing pairs.
 
 __The probability.__ An octagon has $\binom82-8=20$ diagonals and $\binom{20}2=190$ pairs: $\frac{70}{190}=\frac7{19}$, so $a+b=26$. Counting quadruples instead of drawing cases is the habit of Section G2.1.8: count the structure, not the picture.`

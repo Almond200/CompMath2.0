@@ -375,7 +375,7 @@ $$\begin{aligned}\arctan x+\arctan\frac1{2x}&=\arctan\frac{x+\frac1{2x}}{1-\frac
     "p-chmmc20": {
       kind: "practice", slug: "2020-chmmc-individual-8",
       hints: [String.raw`Each $j^2-j+1$ is positive. Write $\tan^{-1}\left(j^2-j+1\right)$ with $\tan^{-1}\dfrac1{j^2-j+1}$, and note that $j^2-j+1=1+j(j-1)$.`],
-      answer: "4045", prompt: "Enter m + n.",
+      answer: "4045", prompt: "Enter $m+n$.",
       solution: String.raw`Since $j^2-j+1=\left(j-\frac12\right)^2+\frac34>0$, {{ref:thm-sym}} and the difference formula (with $a=j$, $b=j-1$, $ab=j(j-1)\ge0$) give
 $$\begin{aligned}&\tan^{-1}\left(j^2-j+1\right)\\ &\quad=\frac\pi2-\tan^{-1}\frac1{1+j(j-1)}\\ &\quad=\frac\pi2-\left(\tan^{-1}j-\tan^{-1}(j-1)\right).\end{aligned}$$
 Summing over $j=0,1,\dots,2020$, the differences collapse to $\tan^{-1}2020-\tan^{-1}(-1)=\tan^{-1}2020+\frac\pi4$. So
@@ -672,7 +672,7 @@ For $x=-\frac12$ the left side is $2\left(-\frac\pi6\right)=-\frac\pi3$, which i
     "ch-aime03": {
       kind: "practice", slug: "2003-aime-i-11",
       hints: [String.raw`Which of the three numbers can be too long to be a side? Write the failing inequality with $2x$.`, String.raw`For $x<45^\circ$, compare $\cos2x$ with $\frac12\sin2x$.`],
-      answer: "92", prompt: "Enter m + n.",
+      answer: "92", prompt: "Enter $m+n$.",
       solution: String.raw`Since $\sin^2x+\cos^2x=1>\frac12\ge\sin x\cos x$, the triangle fails only if $\cos^2x\ge\sin^2x+\sin x\cos x$ or $\sin^2x\ge\cos^2x+\sin x\cos x$. The first says $\cos2x\ge\frac12\sin2x$. For $45^\circ\le x<90^\circ$ it is false, since $\cos2x\le0<\sin2x$; for $0^\circ<x<45^\circ$, $\cos2x>0$ and it says $\tan2x\le2$, that is $x\le\frac12\arctan2$. The second is the first with $x$ replaced by $90^\circ-x$, which swaps the sine and the cosine, so it holds exactly for $x\ge90^\circ-\frac12\arctan2$. The two ranges do not overlap and have total length $\arctan2$ degrees, so $p=\frac d{90}$ with $d$ the number of degrees in $\arctan2$. Then $m=2$, $n=90$ and $m+n=92$.`
     },
     "ch-arml09": {

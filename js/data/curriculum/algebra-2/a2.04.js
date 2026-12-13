@@ -610,7 +610,7 @@ The sum is $0+2+24+5991=6017$.`
     },
     "r-aime94": {
       kind: "practice", slug: "1994-aime-4",
-      answer: "312", prompt: "Enter n.",
+      answer: "312", prompt: "Enter $n$.",
       solution: String.raw`$\lfloor\log_2k\rfloor=j$ for the $2^j$ integers $2^j\le k<2^{j+1}$, which contribute $j\cdot2^j$. The blocks $j=0,1,\dots,7$ contribute $0,2,8,24,64,160,384,896$, with running totals $0,2,10,34,98,258,642,1538$; so the sum up to $k=255$ is $1538$. Each further term, up to $k=511$, adds $8$, and $1994-1538=456=8\cdot57$. So $n=255+57=312$.`
     },
     "r-amc07a": {

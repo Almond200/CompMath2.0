@@ -155,7 +155,7 @@ With the signed product of Section G2.2.5, the inside and outside cases become o
 
 {{item:c-which}}
 
-In that example the circle $\omega_2$ supplied a power (a length relation) and the circle $\omega_1$ supplied a tangent–chord angle (an angle relation); neither alone was enough. That division of labour is typical.
+In that example the circle $\omega_2$ supplied a power (a length relation) and the circle $\omega_1$ supplied a tangent–chord angle (an angle relation); neither alone was enough. That division of labor is typical.
 
 ### Practice
 
@@ -343,7 +343,7 @@ __A check with the other pair.__ $BC^2=4^2+8^2=80$ and $DA^2=4^2+2^2=20$ also ad
 
 __The angle.__ By the {{ref:thm-tc}}, the angle between the tangent $BA$ and the chord $BD$ equals the inscribed angle on $BD$ from the other side, $\angle BCD$: so $\angle ABD=\angle ACB$.
 
-__Why it matters.__ The equation $AB^2=AD\cdot AC$ is the same as similar triangles $ABD\sim ACB$, and the tangent is the geometric picture of that similarity. Recognising $x^2=yz$ along a line as a tangent is a standard move.`
+__Why it matters.__ The equation $AB^2=AD\cdot AC$ is the same as similar triangles $ABD\sim ACB$, and the tangent is the geometric picture of that similarity. Recognizing $x^2=yz$ along a line as a tangent is a standard move.`
     },
     "c-tangent-len": {
       kind: "checkpoint",
@@ -373,7 +373,7 @@ __Why it matters.__ The equation $AB^2=AD\cdot AC$ is the same as similar triang
     "pp-tangent-test": {
       kind: "practice", proof: true,
       problem: String.raw`Triangle $ABC$ has $AB=6$ and $AC=9$, and $D$ is the point of side $AC$ with $AD=4$. Prove that $\angle ABD=\angle ACB$.`,
-      solution: String.raw`$AB^2=36=4\cdot9=AD\cdot AC$, with $D$ between $A$ and $C$. By the {{ref:thm-tangent-test}}, $AB$ is tangent at $B$ to the circle through $B$, $C$, $D$, and by the {{ref:thm-tc}} the angle between the tangent $BA$ and the chord $BD$ equals the inscribed angle $\angle BCD$: $\angle ABD=\angle ACB$. (This is {{ref:ex-tangent-test}} with numbers; recognising the pattern $36=4\cdot9$ is the step.)`
+      solution: String.raw`$AB^2=36=4\cdot9=AD\cdot AC$, with $D$ between $A$ and $C$. By the {{ref:thm-tangent-test}}, $AB$ is tangent at $B$ to the circle through $B$, $C$, $D$, and by the {{ref:thm-tc}} the angle between the tangent $BA$ and the chord $BD$ equals the inscribed angle $\angle BCD$: $\angle ABD=\angle ACB$. (This is {{ref:ex-tangent-test}} with numbers; recognizing the pattern $36=4\cdot9$ is the step.)`
     },
     "ex-hmmt12": {
       kind: "example", slug: "2012-hmmt-february-geometry-4",

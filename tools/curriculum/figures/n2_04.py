@@ -22,7 +22,7 @@ row = {k: divs.index(n // math.gcd(k, n)) for k in range(1, n + 1)}
 phi = lambda d: sum(1 for j in range(1, d + 1) if math.gcd(j, d) == 1)
 counts = [sum(1 for k in row if row[k] == i) for i in range(len(divs))]
 assert divs == [12, 6, 4, 3, 2, 1] and counts == [phi(d) for d in divs] == [4, 2, 2, 2, 1, 1] and sum(counts) == n
-f = Fig("gcdsplit", "A grid with the numbers 1 to 12 across the top and six rows labelled with the denominators 12, 6, 4, 3, 2 and 1. Each number has one dot, in the row of the denominator of k over 12 in lowest terms: 1, 5, 7, 11 in row 12; 2, 10 in row 6; 3, 9 in row 4; 4, 8 in row 3; 6 in row 2; 12 in row 1. The row counts 4, 2, 2, 2, 1, 1 add up to 12",
+f = Fig("gcdsplit", "A grid with the numbers 1 to 12 across the top and six rows labeled with the denominators 12, 6, 4, 3, 2 and 1. Each number has one dot, in the row of the denominator of k over 12 in lowest terms: 1, 5, 7, 11 in row 12; 2, 10 in row 6; 3, 9 in row 4; 4, 8 in row 3; 6 in row 2; 12 in row 1. The row counts 4, 2, 2, 2, 1, 1 add up to 12",
         "The numbers $k=1,\\dots,12$ sorted by the denominator $d$ of $\\frac k{12}$ in lowest terms. Row $d$ holds $\\varphi(d)$ numbers, so $\\sum_{d\\mid12}\\varphi(d)=12$.",
         (-2.4, 14.6, -6.0, 1.0), width=420)
 for i, d in enumerate(divs):

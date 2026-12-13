@@ -407,7 +407,7 @@ The bound is deliberately generous: when one number is far larger than another, 
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`All three are positive, so raising them to the sixth power preserves their order:
 $$\begin{aligned}x^6&=(1+2\epsilon)^3=1+6\epsilon+12\epsilon^2+8\epsilon^3,\\ y^6&=(1+3\epsilon)^2=1+6\epsilon+9\epsilon^2,\\ z^6&=(1+\epsilon)^6=1+6\epsilon+15\epsilon^2+\dots,\end{aligned}$$
-where the omitted terms of $z^6$ are positive. The terms $1+6\epsilon$ agree, and the differences are $x^6-y^6=3\epsilon^2+8\epsilon^3>0$ and $z^6-x^6=3\epsilon^2+12\epsilon^3+15\epsilon^4+6\epsilon^5+\epsilon^6>0$. So $y<x<z$: choice (D).`
+where the omitted terms of $z^6$ are positive. The terms $1+6\epsilon$ agree, and the differences are $x^6-y^6=3\epsilon^2+8\epsilon^3>0$ and $z^6-x^6=3\epsilon^2+12\epsilon^3+15\epsilon^4+6\epsilon^5+\epsilon^6>0$. So $y<x<z$: choice (d).`
     },
     "p-amc05": {
       kind: "practice", slug: "2005-amc-10a-13",
@@ -456,7 +456,7 @@ They agree, so $y^x=x^y$: choice (C). The pairs $(x,y)$ for $t=2$ and $t=3$ are 
     "p-amc07": {
       kind: "practice", slug: "2007-amc-10a-9",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$81^{b+2}=3^{4b+8}$ and $125^b=5^{3b}$, so by {{ref:thm-exp}} $a=4b+8$ and $3b=a-3$. Then $3b=4b+5$, so $b=-5$ and $a=-12$, and $ab=60$: choice (E).`
+      solution: String.raw`$81^{b+2}=3^{4b+8}$ and $125^b=5^{3b}$, and equal powers of one base have equal exponents (Section A2.2.6 proves it), so $a=4b+8$ and $3b=a-3$. Then $3b=4b+5$, so $b=-5$ and $a=-12$, and $ab=60$: choice (E).`
     },
     "p-ahsme94": {
       kind: "practice", slug: "1994-ahsme-3",
@@ -495,7 +495,7 @@ Since $2^{10}=1024$, we have $2^{20}=1048576>10^6$ and $2^{19}=524288<10^6$. The
 
 {{fig:decay}}
 
-The time is a little less than $3\tfrac13$ half-lives, since $2^{10/3}$ is just over $10$. Section A2.3 gives the exact time, $6\log_2 10$ hours.`
+The time is a little less than $3\tfrac13$ half-lives, since $2^{10/3}$ is just over $10$. Chapter A2.3 gives the exact time, $6\log_2 10$ hours.`
     },
     "c-compound": {
       kind: "checkpoint",

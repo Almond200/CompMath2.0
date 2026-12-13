@@ -405,12 +405,12 @@ __The angle.__ Two vectors of equal length add to a vector along the bisector of
 
 {{fig:unit-sum}}
 
-__What signalled vectors.__ $M$ and $N$ are midpoints, so $N-M$ has coefficients adding to $0$: it is a displacement and can be regrouped. The regrouping pairs each unknown point with a known neighbour, $U$ with $P$ and $G$ with $A$, and those pairs have known lengths and directions. Coordinates reach the same $80^\circ$ only after computing $T$. The length $PA=10$ never mattered, and noticing such irrelevant data is often the first sign that a problem has a short route.`
+__What signaled vectors.__ $M$ and $N$ are midpoints, so $N-M$ has coefficients adding to $0$: it is a displacement and can be regrouped. The regrouping pairs each unknown point with a known neighbor, $U$ with $P$ and $G$ with $A$, and those pairs have known lengths and directions. Coordinates reach the same $80^\circ$ only after computing $T$. The length $PA=10$ never mattered, and noticing such irrelevant data is often the first sign that a problem has a short route.`
     },
     "c-external": {
       kind: "checkpoint",
       q: String.raw`Let $A=(1,2)$ and $B=(4,8)$. The point $P$ of line $AB$ outside the segment $AB$ with $PA=2\,PB$ is $(x,y)$. Find $x$.`,
-      answer: "7", prompt: "Enter x.",
+      answer: "7", prompt: "Enter $x$.",
       solution: String.raw`Write $P=A+t(B-A)$. Then $PA:PB=|t|:|1-t|$, and $|t|=2|1-t|$ gives $t=\frac23$ or $t=2$. The value $\frac23$ is inside the segment, so $t=2$ and $P=(1,2)+2(3,6)=(7,14)$.`
     },
     "ex-aime09": {
@@ -434,7 +434,7 @@ The same computation with $AM=\alpha\cdot AB$ and $AN=\beta\cdot AD$ gives $\fra
     "p-ray": {
       kind: "practice",
       problem: String.raw`Let $A=(2,-1)$ and $B=(5,3)$. The point of the ray from $A$ through $B$ at distance $10$ from $A$ is $(x,y)$. Find $x+y$.`,
-      answer: "15", prompt: "Enter x + y.",
+      answer: "15", prompt: "Enter $x+y$.",
       solution: String.raw`$\overrightarrow{AB}=(3,4)$ has length $5$, so the point is $A+2\overrightarrow{AB}=(2,-1)+(6,8)=(8,7)$ (the parameter $t=2$ is positive, so the point is on the ray). Then $x+y=15$.`
     },
     "p-ahsme64": {
@@ -534,7 +534,7 @@ so the angle $\gamma$ between $\mathbf a$ and $\mathbf b$ has $\cos\gamma=\mathb
     "c-proj": {
       kind: "checkpoint",
       q: String.raw`The projection of $\mathbf u=(3,4)$ on $\mathbf v=(1,1)$ is $(p,q)$. Find $p$.`,
-      answer: "7/2", prompt: "Enter p.",
+      answer: "7/2", prompt: "Enter $p$.",
       solution: String.raw`$\frac{\mathbf u\cdot\mathbf v}{\mathbf v\cdot\mathbf v}=\frac72$, so the projection is $\frac72(1,1)=\left(\frac72,\frac72\right)$. Check: the rest, $\left(-\frac12,\frac12\right)$, is perpendicular to $(1,1)$.`
     },
     "ex-amc07": {
@@ -576,13 +576,13 @@ __Why this worked.__ The unknowns $s$ and $\varphi$ enter only as $s\sin\varphi$
     "p-reflect": {
       kind: "practice",
       problem: String.raw`Reflect the point $(7,1)$ in the line through the origin with direction $(2,1)$. The image is $(a,b)$. Find $a+b$.`,
-      answer: "10", prompt: "Enter a + b.",
+      answer: "10", prompt: "Enter $a+b$.",
       solution: String.raw`The projection coefficient is $\frac{(7,1)\cdot(2,1)}{(2,1)\cdot(2,1)}=\frac{15}5=3$, so the foot is $F=(6,3)$ and the image is $2F-P=(5,5)$. Check: $(5,5)$ is at distance $\sqrt{50}$ from the origin, as $(7,1)$ is, which a reflection in a line through the origin requires. So $a+b=10$.`
     },
     "p-chord": {
       kind: "practice",
       problem: String.raw`The line $3x+4y=20$ cuts the circle $x^2+y^2=25$ in a chord with midpoint $(a,b)$. Find $a+b$ without finding the endpoints of the chord.`,
-      answer: "28/5", prompt: "Enter a + b.",
+      answer: "28/5", prompt: "Enter $a+b$.",
       solution: String.raw`The perpendicular from the center bisects a chord, so the midpoint is the foot of the perpendicular from the origin. That foot is a multiple $t(3,4)$ of the normal, and it lies on the line: $9t+16t=20$, so $t=\frac45$ and the midpoint is $\left(\frac{12}5,\frac{16}5\right)$. So $a+b=\frac{28}5$. (The center is $4$ from the line, so the chord has half-length $\sqrt{25-16}=3$.)`
     },
     "p-ahsme84": {
@@ -681,7 +681,7 @@ Both points lie on the hyperbola $xy=120$ ({{ref:fig:arml10}}). The determinant 
       hints: [
         String.raw`The median from $A$ goes through the midpoint $M$ of $BC$. Where can $A$ be on it, and what is the area of triangle $AMC$?`
       ],
-      answer: "47", prompt: "Enter the largest value of p + q.",
+      answer: "47", prompt: "Enter the largest value of $p+q$.",
       solution: String.raw`The median from $A$ goes to the midpoint $M=\left(\frac{35}2,\frac{39}2\right)$ of $BC$ with slope $-5$, so $A=M+t(1,-5)$. Triangle $AMC$ is half of triangle $ABC$, so $\frac12|\det(A-M,\,C-M)|=35$. With $C-M=\left(\frac{11}2,\frac12\right)$,
 $$\det\left(t(1,-5),\left(\tfrac{11}2,\tfrac12\right)\right)=t\left(\tfrac12+\tfrac{55}2\right)=28t,$$
 so $|28t|=70$ and $t=\pm\frac52$. Then $p+q=\frac{35}2+\frac{39}2+t(1-5)=37-4t$, which is largest at $t=-\frac52$: $p+q=47$.`
@@ -699,7 +699,7 @@ Since $\frac{(n+1)(n+2)}{n(n+3)}=1+\frac2{n^2+3n}$, setting it equal to $\frac{9
     "c-circ": {
       kind: "checkpoint",
       q: String.raw`Triangle $ABC$ has circumradius $5$ and $AB=6$. With the circumcenter as origin, find $A\cdot B$.`,
-      answer: "7", prompt: "Enter A · B.",
+      answer: "7", prompt: "Enter $A\\cdot B$.",
       solution: String.raw`$36=|A-B|^2=|A|^2+|B|^2-2A\cdot B=50-2A\cdot B$, so $A\cdot B=7$. Equivalently, $A\cdot B=25\cos\angle AOB$ with $\cos\angle AOB=\frac7{25}$.`
     },
     "ex-ahsme61": {
@@ -748,7 +748,7 @@ The lengths $AP=12$ and $BP=26$ only place $P$ inside the square; the area does 
     },
     "p-smt20": {
       kind: "practice", slug: "2020-smt-geometry-9",
-      answer: "234", prompt: "Enter AC^2.",
+      answer: "234", prompt: "Enter $AC^2$.",
       solution: String.raw`By the {{ref:thm-leibniz}}, $AG^2+BG^2+CG^2=\frac13(AB^2+BC^2+CA^2)$. The right angle is at $B$, so $AB^2+BC^2=AC^2$ and the sum of the three squares is $2AC^2$. Then $\frac23AC^2=156$ and $AC^2=234$.`
     },
     "p-ahsme76": {
@@ -793,7 +793,7 @@ and $m+n+p=5+26+13=44$, choice (A).`
       hints: [
         String.raw`Which points are closer to $B$ than to $A$? What region of the triangle do the two conditions cut out?`
       ],
-      answer: "409", prompt: "Enter p + q.",
+      answer: "409", prompt: "Enter $p+q$.",
       solution: String.raw`Closer to $B$ than to $A$ is the side of the perpendicular bisector $x=6$ containing $B$. Closer to $B$ than to $C$: with $\overrightarrow{BC}=(-4,10)$ and midpoint $(10,5)$, the bisector is $-4(x-10)+10(y-5)=0$, that is, $-2x+5y=5$, and $B$'s side is $-2x+5y<5$. The region is the quadrilateral with vertices $(6,0)$, $(12,0)$, $(10,5)$ and $\left(6,\frac{17}5\right)$. Its shoelace sum is $0+60+\left(34-30\right)-\frac{102}5=\frac{218}5$, so its area is $\frac{109}5$. The triangle has area $\frac12\cdot12\cdot10=60$, so the probability is $\frac{109}{300}$ and $p+q=409$.`
     },
     "r-amc13b": {
@@ -873,7 +873,7 @@ so $[OPQ]=\frac{2009}2|p-q|$. This is a positive integer exactly when $p-q$ is e
       hints: [
         String.raw`Look for a rotation about $B$ that carries one segment's endpoints to the other's.`
       ],
-      answer: "507", prompt: "Enter x^2.",
+      answer: "507", prompt: "Enter $x^2$.",
       solution: String.raw`Put $B$ at the origin, $A=(-16,0)$ and $C=(4,0)$, so $D=(-8,8\sqrt3)$ and $E=(2,2\sqrt3)$. Then $M=\frac12(A+E)=(-7,\sqrt3)$ and $N=\frac12(C+D)=(-2,4\sqrt3)$, and
 $$\begin{aligned}[BMN]&=\tfrac12|\det(M,N)|\\&=\tfrac12\left|-28\sqrt3+2\sqrt3\right|=13\sqrt3,\end{aligned}$$
 so $x^2=507$. The answer has a reason: the rotation about $B$ through $60^\circ$ that sends $A$ to $D$ also sends $E$ to $C$ (Chapter G2.12), so it sends the midpoint $M$ of $AE$ to the midpoint $N$ of $DC$. So $BMN$ is equilateral with $BM^2=49+3=52$, and its area is $\frac{\sqrt3}4\cdot52=13\sqrt3$.`
@@ -920,7 +920,7 @@ With $ABC$ counterclockwise, the first term is $2\cdot4\sqrt3=8\sqrt3$. The seco
         String.raw`Walk around the pentagon: its sides are vectors in five directions, each turned $72^\circ$ from the last, adding to $\mathbf 0$.`,
         String.raw`How do the sum of the squared diagonals and the squared length of the closing sum depend on $\sum s_ks_{k+1}$ and $\sum s_ks_{k+2}$?`
       ],
-      answer: "681", prompt: "Enter m + n.",
+      answer: "681", prompt: "Enter $m+n$.",
       solution: String.raw`Walk around the pentagon: the sides are $s_k\mathbf u_k$, where the unit vectors $\mathbf u_k$ turn by the exterior angle $72^\circ$ each time, and they add to $\mathbf 0$. Adjacent unit vectors have $\mathbf u_k\cdot\mathbf u_{k+1}=\cos72^\circ$, and those two apart have $\mathbf u_k\cdot\mathbf u_{k+2}=\cos144^\circ=-\cos36^\circ$. Let $X=\sum s_ks_{k+1}$ and $Y=\sum s_ks_{k+2}$ (indices mod $5$).
 
 __The diagonals.__ Each diagonal spans two consecutive sides: $|s_k\mathbf u_k+s_{k+1}\mathbf u_{k+1}|^2=s_k^2+s_{k+1}^2+2s_ks_{k+1}\cos72^\circ$. Summing, $800=2\cdot308+2X\cos72^\circ$, so $X\cos72^\circ=92$.

@@ -325,7 +325,7 @@ The nearest integer is $14$: choice (D). By {{ref:thm-amgm2}} the ratio of the m
     },
     "p-lehigh07": {
       kind: "practice", slug: "2007-lehigh-math-contest-8",
-      answer: "12", prompt: "Enter x.",
+      answer: "12", prompt: "Enter $x$.",
       solution: String.raw`$\frac{2\cdot4x}{4+x}=6$ gives $8x=24+6x$, so $x=12$. Check: the reciprocals $\frac14$ and $\frac1{12}$ average $\frac16$.`
     },
     "p-ahsme64": {
@@ -636,7 +636,7 @@ __Split.__ $t^2+\frac1t+\frac1t\ge3\sqrt[3]1=3$, with equality at $t=1$. So the 
     "ch-aime11": {
       kind: "practice", slug: "2011-aime-ii-9",
       hints: [String.raw`Expand $(x_1+x_4)(x_2+x_5)(x_3+x_6)$. Which of its eight terms appear in the target, and which in the condition?`, String.raw`The three factors add up to $1$. What does that cap?`],
-      answer: "559", prompt: "Enter p + q.",
+      answer: "559", prompt: "Enter $p+q$.",
       solution: String.raw`__The key product.__ Expanding, $(x_1+x_4)(x_2+x_5)(x_3+x_6)$ has eight terms: the six of the target $T$ and the two of $A=x_1x_3x_5+x_2x_4x_6$. So $T+A$ is that product.
 
 __The bound.__ The three factors add up to $1$, so their product is at most $\frac1{27}$, and $T\le\frac1{27}-A\le\frac1{27}-\frac1{540}=\frac{19}{540}$.

@@ -156,4 +156,9 @@ Questions for the owner:
 - Algebra II is now in American English (#552), apart from "disc" (13 times, the Tower of Hanoi), which would be "disk". Geometry II still has about 25 British forms ("neighbour" and its forms 12 times, "recognise" and "recognising" 7, "disc" 3, "colour", "centred", "favours") and Algebra III two ("labelled", "recognising"). Convert them as C2 was converted?
 - Should Algebra II get the same full reading (every page and solution) that C2 has had?
 
+The owner's answers (2026-12-12):
+- **Same numbers:** keep both. They are different problems from different competitions (MMATHS and HMMT).
+- **British spellings:** convert them. Done: 79 replacements in the chapter files and figures of Geometry II, Algebra II ("disc" is now "disk"), Algebra III and the Number Theory II chapters, with their figure scripts. Two forms missed in C2 were also fixed (C2.3 "Totaling", C2.12 "Characterize").
+- **Algebra II:** yes, read in full, but only the chapters the teaching read of 2026-12-12 did not cover (that read did A2.3, A2.9, A2.10, A2.11, A2.13, A2.16 and A2.20). The reading is recorded in B13 §7.
+
 On approval the 12 chapters move to S5 (owner-approved), as Geometry II's and Algebra II's did.

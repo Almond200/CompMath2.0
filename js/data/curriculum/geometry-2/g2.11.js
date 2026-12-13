@@ -324,7 +324,7 @@ Short reference versions: [[polar-coordinates]], [[conic-sections]], [[law-of-co
   items: {
     "c-open": {
       kind: "checkpoint",
-      q: String.raw`The ship is $5$ km from the station in the direction $30^\circ$ counterclockwise from east. How many kilometres north of the station is it?`,
+      q: String.raw`The ship is $5$ km from the station in the direction $30^\circ$ counterclockwise from east. How many kilometers north of the station is it?`,
       answer: "5/2",
       solution: String.raw`North of the station means the $y$-coordinate: $5\sin30^\circ=\frac52$. (The eastward distance is $5\cos30^\circ=\frac{5\sqrt3}2\approx4.3$, the figure in the first report.)`
     },
@@ -353,7 +353,7 @@ The Cartesian route works too ($P$ and $Q$ involve $\cos\frac{5\pi}{12}=\frac{\s
     "p-conv1": {
       kind: "practice",
       problem: String.raw`Find the $x$-coordinate of the point with polar coordinates $\left(-4,\frac{5\pi}6\right)$.`,
-      answer: "2sqrt(3)", prompt: "Enter x.",
+      answer: "2sqrt(3)", prompt: "Enter $x$.",
       solution: String.raw`$x=r\cos\theta=-4\cos\frac{5\pi}6=-4\cdot\left(-\frac{\sqrt3}2\right)=2\sqrt3$. The negative radius sends the point in the direction $\frac{5\pi}6+\pi=\frac{11\pi}6$, into the fourth quadrant.`
     },
     "p-ferris": {
@@ -396,7 +396,7 @@ __By the picture.__ $\sin\left(\theta+\frac\pi3\right)=\cos\left(\theta-\frac\pi
     "p-center": {
       kind: "practice",
       problem: String.raw`Find the largest $y$-coordinate of a point on the curve $r=4\cos\theta+4\sqrt3\sin\theta$.`,
-      answer: "2sqrt(3)+4", prompt: "Enter the largest y.",
+      answer: "2sqrt(3)+4", prompt: "Enter the largest $y$.",
       solution: String.raw`This is $r=2a\cos\theta+2b\sin\theta$ with $a=2$, $b=2\sqrt3$: the circle with center $\left(2,2\sqrt3\right)$ and radius $\sqrt{4+12}=4$. Its highest point has $y=2\sqrt3+4$.`
     },
     "ex-cos2": {
@@ -444,13 +444,13 @@ The same care is needed for spirals. The spiral $r=\theta$, for all real $\theta
     "p-cardx": {
       kind: "practice",
       problem: String.raw`Find the smallest $x$-coordinate of a point on the cardioid $r=1+\cos\theta$.`,
-      answer: "-1/4", prompt: "Enter the smallest x.",
+      answer: "-1/4", prompt: "Enter the smallest $x$.",
       solution: String.raw`$x=(1+\cos\theta)\cos\theta=c+c^2$ with $c=\cos\theta\in[-1,1]$. This quadratic in $c$ is smallest at $c=-\frac12$, where $x=-\frac14$. The leftmost points are not at $\theta=\pi$ (that is the cusp, at $x=0$) but at $\theta=\pm\frac{2\pi}3$.`
     },
     "p-once": {
       kind: "practice",
       problem: String.raw`What is the smallest $T>0$ such that $r=\cos3\theta$, $0\le\theta\le T$, traces the whole rose?`,
-      answer: "pi", prompt: "Enter T.",
+      answer: "pi", prompt: "Enter $T$.",
       solution: String.raw`$3$ is odd, so $\theta$ and $\theta+\pi$ give the same point, and $[0,\pi]$ traces all three petals. A shorter interval misses part of the last petal: the petals are traced one after another, each over an interval of length $\frac\pi3$.`
     },
     "p-roll": {
@@ -734,7 +734,7 @@ $$\begin{aligned}[PQS]&=[OPQ]+[OQS]-[OPS]\\&=\tfrac12\cdot2\cdot4\sin\tfrac\pi3+
     },
     "r-aime03": {
       kind: "practice", slug: "2003-aime-i-2",
-      answer: "301", prompt: "Enter m + n.",
+      answer: "301", prompt: "Enter $m+n$.",
       solution: String.raw`The regions alternate, starting red, so the green ones are the rings between radii $k-1$ and $k$ for even $k$, of area $\pi\left(k^2-(k-1)^2\right)=\pi(2k-1)$. Their total is $\pi(3+7+\dots+199)=\pi\cdot50\cdot101=5050\pi$, and the ratio to $10000\pi$ is $\frac{101}{200}$. So $m+n=301$.`
     },
     "r-chmmc15": {

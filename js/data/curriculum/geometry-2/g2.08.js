@@ -739,7 +739,7 @@ The data $7$, $30$, $40$ enter only through their sum. Any three points on the s
     },
     "p-pumac13v": {
       kind: "practice", slug: "2013-pumac-division-a-geometry-2",
-      answer: "34", prompt: "Enter a + b + c.",
+      answer: "34", prompt: "Enter $a+b+c$.",
       solution: String.raw`Let $r$ be the inradius. A point on the incircle is at distance $r$ from the center, so by the direction fact of this section its distances are $r(1-\cos\phi_i)$ with the $\phi_i$ $120^\circ$ apart. Hence they add to $3r$, and their deviations from $r$ satisfy $\sum(d_i-r)^2=\frac32r^2$.
 
 With distances $1$, $4$ and $3r-5$: $(1-r)^2+(4-r)^2+(2r-5)^2=\frac32r^2$, which simplifies to $3r^2-20r+28=0$, so $r=\frac{14}3$ or $r=2$. For $r=2$ the third distance is $1$, and the two smallest distances would be $1$ and $1$, not $1$ and $4$. So $r=\frac{14}3$, the third distance is $9$, and the side is $2\sqrt3\,r=\frac{28\sqrt3}3$: $a+b+c=28+3+3=34$.`
@@ -836,7 +836,7 @@ __The distance.__ $A'O^2=\frac{189}4+\left(\frac{5\sqrt3}2+2\sqrt3\right)^2=\fra
     },
     "r-cmimc16": {
       kind: "practice", slug: "2016-cmimc-geometry-3",
-      answer: "13", prompt: "Enter m + n.",
+      answer: "13", prompt: "Enter $m+n$.",
       solution: String.raw`$[ABP]=\frac{AP}{AC}[ABC]$, so $\frac{AP}{AC}=\frac{27}{72}=\frac38$ and $AP:PC=3:5=AB:BC$. Likewise $\frac{AQ}{AB}=\frac{32}{72}=\frac49$ and $AQ:QB=4:5=AC:BC$. So $AB:AC:BC=3:4:5$: a right triangle with the right angle at $A$. With $AB=3t$, $AC=4t$, the area is $6t^2=72$, so $t=2\sqrt3$ and $BC=10\sqrt3$: $m+n=13$.`
     },
     "r-bmt16": {
@@ -846,7 +846,7 @@ __The distance.__ $A'O^2=\frac{189}4+\left(\frac{5\sqrt3}2+2\sqrt3\right)^2=\fra
     },
     "r-pumac18": {
       kind: "practice", slug: "2018-pumac-division-a-geometry-3",
-      answer: "22", prompt: "Enter a + b.",
+      answer: "22", prompt: "Enter $a+b$.",
       solution: String.raw`The internal and external bisectors at $B$ are perpendicular, so $\angle IBE=90^\circ$ and $B$ is on the circle with diameter $IE$; so is $C$. That circle is symmetric in the line $AIE$, and reflection in $AI$ takes line $AC$ to line $AB$. So it meets line $AB$ at $B$ and at the reflection of $C$, the point $D$ with $AD=AC=\frac{70}3$. Since $\frac{70}3>17$, $D$ is beyond $B$, and $BD=\frac{70}3-17=\frac{19}3$: $a+b=22$.`
     },
     "r-umd22": {
@@ -870,7 +870,7 @@ __The distance.__ $A'O^2=\frac{189}4+\left(\frac{5\sqrt3}2+2\sqrt3\right)^2=\fra
         String.raw`$D$ is the midpoint of arc $AB$. Which three segments from $D$ are equal?`,
         String.raw`Which two similar triangles with a vertex at $D$ involve $DL$ and $DC$?`
       ],
-      answer: "13", prompt: "Enter p + q.",
+      answer: "13", prompt: "Enter $p+q$.",
       solution: String.raw`__The arc midpoint.__ $D$ is where the bisector from $C$ meets the circle again: the midpoint of arc $AB$ ({{ref:fig:aime16}}). As in {{ref:r-ahsme66}}, $DA=DB=DI$: $\angle DAI=\angle DAB+\angle BAI=\frac C2+\frac A2=\angle DIA$.
 
 {{fig:aime16}}
@@ -885,7 +885,7 @@ __The numbers.__ On the line, $C$, $I$, $L$, $D$ come in this order, with $DI=DL
         String.raw`Triangle $ADE$ is similar to $ABC$, and $DE$ is at distance $r$ from $BC$. Compare the heights from $A$.`,
         String.raw`How can $\frac r{h_a}$ be expressed through the area of the triangle?`
       ],
-      answer: "923", prompt: "Enter m + n.",
+      answer: "923", prompt: "Enter $m+n$.",
       solution: String.raw`Triangle $ADE$ is similar to $ABC$, and its height from $A$ is $h_a-r$, where $h_a$ is the height to $BC$. So $\frac{DE}{BC}=1-\frac r{h_a}$. With $K=rs$ and $K=\frac12ah_a$, $\frac r{h_a}=\frac a{2s}=\frac{20}{63}$. So $DE=20\cdot\frac{43}{63}=\frac{860}{63}$, and $m+n=923$.`
     },
     "ch-pumac11": {
@@ -893,7 +893,7 @@ __The numbers.__ On the line, $C$, $I$, $L$, $D$ come in this order, with $DI=DL
       hints: [
         String.raw`What is the mirror image of $C$ in the external bisector at $B$, and how is $M$ related to $C$ and that image?`
       ],
-      answer: "87", prompt: "Enter a + b.",
+      answer: "87", prompt: "Enter $a+b$.",
       solution: String.raw`__Reflections.__ Reflecting in the external bisector at $B$ takes line $BC$ to line $AB$, beyond $B$: $C$ goes to $C'$ on ray $AB$ with $BC'=5$, so $AC'=7$, and $M$ is the midpoint of $CC'$. Likewise $N$ is the midpoint of $BB''$, where $B''$ is on ray $AC$ with $AB''=9$.
 
 __Coordinates along the sides.__ Write each point as $A+x(B-A)+y(C-A)$ and record it as $(x,y)$: $B=(1,0)$, $C=(0,1)$, $C'=\left(\frac72,0\right)$, $B''=\left(0,\frac94\right)$, so $M=\left(\frac74,\frac12\right)$ and $N=\left(\frac12,\frac98\right)$. In these coordinates every area is a fixed multiple of the shoelace value, the multiple being $2[ABC]$ (the triangle $A,B,C$ has shoelace value $\frac12$).
@@ -906,7 +906,7 @@ __The area.__ The shoelace sum for $B$, $C$, $N$, $M$ is $1-\frac12-\frac{55}{32
         String.raw`Where does each incircle touch $CH$? How far is that point from $C$?`,
         String.raw`Only $AH-BH$ is needed. Is $AH^2-BH^2$ easier to find?`
       ],
-      answer: "997", prompt: "Enter m + n.",
+      answer: "997", prompt: "Enter $m+n$.",
       solution: String.raw`In the right triangle $ACH$, the incircle touches $CH$ at distance $\frac{CH+AC-AH}2$ from $C$ ({{ref:thm-tangent}}); in $BCH$ the distance is $\frac{CH+BC-BH}2$. So $RS=\frac12\left|(AC-BC)-(AH-BH)\right|$. Since $AH^2-BH^2=AC^2-BC^2$ (both are the hypotenuse squared minus $CH^2$), $AH-BH=\frac{AC^2-BC^2}{AB}=\frac{3987}{1995}$. With $AC-BC=1$, $RS=\frac12\cdot\frac{1992}{1995}=\frac{332}{665}$, and $m+n=997$.`
     },
     "ch-bmt19": {

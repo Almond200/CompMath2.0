@@ -476,7 +476,7 @@ and the signs disappear in the squares, so $\cos^220^\circ+\cos^240^\circ+\cos^2
     "ex-amc16": {
       kind: "example", slug: "2016-amc-10a-24",
       title: "Three equal chords",
-      solution: String.raw`Let $R=200\sqrt2$. A chord of length $200$ cuts off an arc of $2\varphi$ with $2R\sin\varphi=200$, so $\sin\varphi=\frac1{2\sqrt2}$, as in the Example on chords in A2.17.2. The three equal sides cut off $6\varphi$ of the circle, so the fourth side cuts off $360^\circ-6\varphi$ and has length
+      solution: String.raw`Let $R=200\sqrt2$. A chord of length $200$ cuts off an arc of $2\varphi$ with $2R\sin\varphi=200$, so $\sin\varphi=\frac1{2\sqrt2}$, as in {{ref:ex-amc14}}. The three equal sides cut off $6\varphi$ of the circle, so the fourth side cuts off $360^\circ-6\varphi$ and has length
 $$2R\sin\left(180^\circ-3\varphi\right)=2R\sin3\varphi.$$
 By {{ref:thm-tri}}, $\sin3\varphi=\frac3{2\sqrt2}-\frac4{16\sqrt2}=\frac5{4\sqrt2}$, so the fourth side is $400\sqrt2\cdot\frac5{4\sqrt2}=500$: choice (E).`
     },
@@ -831,7 +831,7 @@ So $a_n<0$ exactly when $\cos\left(n+\frac12\right)>\cos\frac12$, that is, when 
       answer: "216", prompt: "Enter $a+b+n$.",
       solution: String.raw`$p\left(\frac14\right)=\prod\left(\frac14-\sin^2x\right)$ over $x=1^\circ,3^\circ,9^\circ$. By {{ref:thm-ps}},
 $$\begin{aligned}\frac14-\sin^2x&=\sin\left(30^\circ+x\right)\sin\left(30^\circ-x\right)\\&=\cos\left(60^\circ-x\right)\cos\left(60^\circ+x\right),\end{aligned}$$
-which by the cosine form of the Example in A2.17.5 is $\frac{\cos3x}{4\cos x}$. The product telescopes:
+which by the cosine form of {{ref:ex-three}} is $\frac{\cos3x}{4\cos x}$. The product telescopes:
 $$p\left(\tfrac14\right)=\frac{\cos3^\circ}{4\cos1^\circ}\cdot\frac{\cos9^\circ}{4\cos3^\circ}\cdot\frac{\cos27^\circ}{4\cos9^\circ}=\frac{\sin63^\circ}{64\sin89^\circ}.$$
 So $a=63$, $b=89$, $n=64$ and $a+b+n=216$.`
     },

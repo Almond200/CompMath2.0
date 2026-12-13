@@ -24,7 +24,7 @@ def cross3(u, v): return (u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], 
 def norm3(a): return math.sqrt(dot3(a, a))
 def lerp3(a, b, t): return add3(a, mul3(v3(a, b), t))
 DX, DY = 0.5 * math.cos(math.radians(35)), 0.5 * math.sin(math.radians(35))
-VD = (1.0, -1.0, 1.0)      # the corner minimising this is the back-left-bottom one, hidden in this view
+VD = (1.0, -1.0, 1.0)      # the corner minimizing this is the back-left-bottom one, hidden in this view
 def P(p):
     """Oblique projection: x to the right, z up, y receding up and to the right at half scale."""
     return (p[0] + DX * p[1], p[2] + DY * p[1])
@@ -116,7 +116,7 @@ keep(f)
 
 # ---- 2002 AIME II 2: three face diagonals cut off a corner ----
 V, E = box_edges((0, 0, 0), (2, 2, 2))
-T3 = [(0, 0, 2), (2, 2, 2), (2, 0, 0)]                 # the three neighbours of the corner (2, 0, 2)
+T3 = [(0, 0, 2), (2, 2, 2), (2, 0, 0)]                 # the three neighbors of the corner (2, 0, 2)
 assert close(norm3(v3(T3[0], T3[1])), norm3(v3(T3[1], T3[2]))) and close(norm3(v3(T3[0], T3[2])), norm3(v3(T3[0], T3[1])))
 f = Fig("cube-triangle", "A cube with three face diagonals forming an equilateral triangle that cuts off one corner",
         "Three vertices of a cube pairwise joined by face diagonals form an equilateral triangle cutting off a corner. Edges or space diagonals cannot form such a triangle.",
@@ -160,7 +160,7 @@ for m in range(8):
     raw = add3((0.0, 0.0, h * s10), add3(add3(mul3(fs[0], 10 * s10 * eps[0]), mul3(fs[1], 10 * s10 * eps[1])), mul3(fs[2], 10 * s10 * eps[2])))
     verts[m] = lift(raw)
 for i in range(3): assert close(verts[1 << i][2] / s10, (10, 11, 12)[i])
-f = Fig("cube-heights", "A tilted cube hanging above a floor with its lowest vertex A at height h and its three neighbours at heights 10, 11 and 12",
+f = Fig("cube-heights", "A tilted cube hanging above a floor with its lowest vertex A at height h and its three neighbors at heights 10, 11 and 12",
         "The three edges from $A$ (heavy) are perpendicular, so the components of the upward unit vector along them, $\\frac{10-h}{10}$, $\\frac{11-h}{10}$, $\\frac{12-h}{10}$, have squares adding to $1$.",
         (-4.91, 4.40, -2.15, 5.92), width=340)
 xs_ = [v[0] for v in verts.values()]; ys_ = [v[1] for v in verts.values()]

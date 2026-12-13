@@ -402,7 +402,7 @@ __The product.__ Each factor leaves out one root: $a+b=e_1-c=-c$, and so on. So 
     },
     "p-lehigh11": {
       kind: "practice", slug: "2011-lehigh-math-contest-22",
-      answer: "6", prompt: "Enter α.",
+      answer: "6", prompt: "Enter $\\alpha$.",
       solution: String.raw`Let the third root be $s$. Vieta: $r+(-r)+s=-\frac\alpha3$, $r(-r)+rs+(-r)s=-r^2=-\frac53$, and $r(-r)s=\frac{10}3$. So $r^2=\frac53$, then $s=-\frac{10}{3r^2}=-2$, and $\alpha=-3s=6$.`
     },
     "p-umd07": {
@@ -546,7 +546,7 @@ By {{ref:thm-rrt}} an integer root of $t^3-30t-700$ divides $700$, and $t=10$ wo
     },
     "p-mmaths15": {
       kind: "practice", slug: "2015-mmaths-individual-3",
-      answer: "-3", prompt: "Enter c.",
+      answer: "-3", prompt: "Enter $c$.",
       solution: String.raw`The integer roots have sum $0$ and product $2$. Their absolute values multiply to $2$: $1$, $1$, $2$. Sum $0$ forces $\{-1,-1,2\}$ (or $\{1,1,-2\}$, whose product is $-2$). So $c=e_2=1-2-2=-3$.`
     },
     "p-pumac12": {
@@ -585,7 +585,7 @@ __The product.__ So the sum is $-\frac{(x-y)(y-z)(z-x)}{xyz}$, which is minus th
     },
     "p-aime86": {
       kind: "practice", slug: "1986-aime-5",
-      answer: "890", prompt: "Enter n.",
+      answer: "890", prompt: "Enter $n$.",
       solution: String.raw`By {{ref:thm-diff}} with $a=n$ and $b=-10$, $n+10\mid\left(n^3+100\right)-\left((-10)^3+100\right)$, so $n^3+100\equiv-900\pmod{n+10}$. Hence $n+10\mid n^3+100$ exactly when $n+10\mid900$, and the largest $n$ is $900-10=890$.`
     },
     "p-aime25": {
@@ -595,7 +595,7 @@ __The product.__ So the sum is $-\frac{(x-y)(y-z)(z-x)}{xyz}$, which is minus th
     },
     "p-lehigh00": {
       kind: "practice", slug: "2000-lehigh-math-contest-24",
-      answer: "15", prompt: "Enter the value of x.",
+      answer: "15", prompt: "Enter the value of $x$.",
       solution: String.raw`Let $r$ be an integer root. By {{ref:thm-diff}}, $r-2\mid P(r)-P(2)=-13$ and $r-10\mid-5$. So $r\in\{1,3,-11,15\}$ and $r\in\{5,9,11,15\}$: $r=15$.`
     },
     "p-utah18": {
@@ -705,7 +705,7 @@ The smaller factor is $2^{k+1}\left(2^k-1\right)+1\ge2\cdot2\cdot1+1=5$ for $k\g
     },
     "r-pumac14": {
       kind: "practice", slug: "2014-pumac-division-a-number-theory-1",
-      answer: "1440", prompt: "Enter c.",
+      answer: "1440", prompt: "Enter $c$.",
       solution: String.raw`With roots $-u$, $-v$, $-w$ for distinct positive integers, $f(1)=1+a+b+c=2015$ and $f(1)=(1+u)(1+v)(1+w)$. Now $2015=5\cdot13\cdot31$, and three distinct factors greater than $1$ must be these primes. So $u,v,w=4,12,30$ and $c=f(0)=uvw=1440$.`
     },
     "r-mbmt24": {

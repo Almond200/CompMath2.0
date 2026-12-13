@@ -558,13 +558,13 @@ __The answer.__ $\frac{91}{136}$, in lowest terms since $91=7\cdot13$ and $136=8
     },
     "p-pumac18": {
       kind: "practice", slug: "2018-pumac-division-b-algebra-2",
-      answer: "74", prompt: "Enter n.",
+      answer: "74", prompt: "Enter $n$.",
       solution: String.raw`The denominators are $m(m+3)$ with $m=2,5,8,\dots,n$, and $\frac1{m(m+3)}=\frac13\left(\frac1m-\frac1{m+3}\right)$; consecutive terms share $\frac1{m+3}$. So the sum is $\frac13\left(\frac12-\frac1{n+3}\right)$. Setting it equal to $\frac{25}{154}$: $\frac1{n+3}=\frac12-\frac{75}{154}=\frac2{154}=\frac1{77}$, so $n=74$ (which is $2$ more than a multiple of $3$, as it must be).`
     },
     "p-amc25": {
       kind: "practice", slug: "2025-amc-10b-15",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$k^3+6k^2+8k=k(k+2)(k+4)$. As in the Example, $\frac1{k(k+2)}-\frac1{(k+2)(k+4)}=\frac4{k(k+2)(k+4)}$, so with $g(k)=\frac1{k(k+2)}$ the term is $\frac14\left(g(k)-g(k+2)\right)$: a gap of two. The sum is $\frac14\left(g(1)+g(2)\right)=\frac14\left(\frac13+\frac18\right)=\frac{11}{96}$, and $a+b=107$: choice (D).`
+      solution: String.raw`$k^3+6k^2+8k=k(k+2)(k+4)$. As in {{ref:ex-lehigh21}}, $\frac1{k(k+2)}-\frac1{(k+2)(k+4)}=\frac4{k(k+2)(k+4)}$, so with $g(k)=\frac1{k(k+2)}$ the term is $\frac14\left(g(k)-g(k+2)\right)$: a gap of two. The sum is $\frac14\left(g(1)+g(2)\right)=\frac14\left(\frac13+\frac18\right)=\frac{11}{96}$, and $a+b=107$: choice (D).`
     },
     "pp-ind": {
       kind: "practice", proof: true,
@@ -572,7 +572,7 @@ __The answer.__ $\frac{91}{136}$, in lowest terms since $91=7\cdot13$ and $136=8
 $$\sum_{k=1}^{n}\frac1{k(k+1)(k+2)}=\frac{n(n+3)}{4(n+1)(n+2)}.$$`,
       solution: String.raw`For $n=1$ both sides are $\frac16$. Suppose the formula holds for $n$. Adding the next term,
 $$\begin{aligned}&\frac{n(n+3)}{4(n+1)(n+2)}+\frac1{(n+1)(n+2)(n+3)}\\&\quad=\frac{n(n+3)^2+4}{4(n+1)(n+2)(n+3)}.\end{aligned}$$
-Now $n(n+3)^2+4=n^3+6n^2+9n+4=(n+1)^2(n+4)$, so the sum is $\dfrac{(n+1)(n+4)}{4(n+2)(n+3)}$, the formula for $n+1$. (The telescoping of the Example gives the same closed form: $\frac12\left(\frac12-\frac1{(n+1)(n+2)}\right)$.)`
+Now $n(n+3)^2+4=n^3+6n^2+9n+4=(n+1)^2(n+4)$, so the sum is $\dfrac{(n+1)(n+4)}{4(n+2)(n+3)}$, the formula for $n+1$. (The telescoping of {{ref:ex-lehigh21}} gives the same closed form: $\frac12\left(\frac12-\frac1{(n+1)(n+2)}\right)$.)`
     },
     "r-smt21": {
       kind: "practice", slug: "2021-smt-general-16",
@@ -598,7 +598,7 @@ __Sum.__ $-9-4-2-1+0+1+4=-11$.`
     },
     "r-aime02a": {
       kind: "practice", slug: "2002-aime-i-4",
-      answer: "840", prompt: "Enter m + n.",
+      answer: "840", prompt: "Enter $m+n$.",
       solution: String.raw`$a_k=\frac1k-\frac1{k+1}$, so the sum is $\frac1m-\frac1n=\frac1{29}$, that is, $29(n-m)=mn$, or $(m-29)(n+29)=-841=-29^2$. Since $n+29>29$ is a positive divisor of $29^2$, it is $841$, so $m-29=-1$: $m=28$, $n=812$, and $m+n=840$.`
     },
     "r-aime02b": {
@@ -618,7 +618,7 @@ $$\begin{aligned}&\frac12\left(g(1)+g(2)-g(49)-g(50)\right)\\&\quad=\frac12\left
     "r-bmt20": {
       kind: "practice", slug: "2020-bmt-algebra-6",
       hints: [String.raw`Pascal's rule: how is $\binom{n}{2}$ related to $\binom{n+1}{3}$ and $\binom n3$?`],
-      answer: "329", prompt: "Enter m + n.",
+      answer: "329", prompt: "Enter $m+n$.",
       solution: String.raw`By Pascal's rule $\binom{n+1}3-\binom n3=\binom n2$, so the term is $\frac1{\binom n3}-\frac1{\binom{n+1}3}$. The sum for $n=3,\dots,10$ is $\frac1{\binom33}-\frac1{\binom{11}3}=1-\frac1{165}=\frac{164}{165}$, and $m+n=329$.`
     },
     "r-hmmt03": {
@@ -638,8 +638,8 @@ $$\begin{aligned}&\frac12\left(g(1)+g(2)-g(49)-g(50)\right)\\&\quad=\frac12\left
     },
     "r-duke19": {
       kind: "practice", slug: "2019-duke-math-meet-individual-6",
-      answer: "6667", prompt: "Enter m + n.",
-      solution: String.raw`$\frac{k+3}{k(k+1)(k+2)}=\frac1{(k+1)(k+2)}+\frac3{k(k+1)(k+2)}$. For $k=1,\dots,98$ the first part sums to $\frac12-\frac1{100}$ and the second, as in the Example, to $\frac32\left(\frac12-\frac1{9900}\right)$. So $S=\frac54-\frac1{100}-\frac1{6600}$ and $T=\frac{66+1}{6600}=\frac{67}{6600}$, in lowest terms since $67$ is prime and does not divide $6600$. So $m+n=6667$.`
+      answer: "6667", prompt: "Enter $m+n$.",
+      solution: String.raw`$\frac{k+3}{k(k+1)(k+2)}=\frac1{(k+1)(k+2)}+\frac3{k(k+1)(k+2)}$. For $k=1,\dots,98$ the first part sums to $\frac12-\frac1{100}$ and the second, as in {{ref:ex-lehigh21}}, to $\frac32\left(\frac12-\frac1{9900}\right)$. So $S=\frac54-\frac1{100}-\frac1{6600}$ and $T=\frac{66+1}{6600}=\frac{67}{6600}$, in lowest terms since $67$ is prime and does not divide $6600$. So $m+n=6667$.`
     },
     "r-ahsme86": {
       kind: "practice", slug: "1986-ahsme-9",
@@ -706,7 +706,7 @@ __The tail vanishes.__ All $y_n>0$, and $y_n^2+y_{n+1}^2\le\max\left(y_n,y_{n+1}
     "ch-pumac17": {
       kind: "practice", slug: "2017-pumac-division-a-algebra-7",
       hints: [String.raw`Write $X=5^{2^k}$, so that the next term involves $X^2$. Compare $\frac1{X+1}$ with $\frac1{X-1}$ and $\frac1{X^2-1}$.`],
-      answer: "5", prompt: "Enter p + q.",
+      answer: "5", prompt: "Enter $p+q$.",
       solution: String.raw`__A difference.__ For $X\ne\pm1$, $\frac1{X-1}-\frac1{X+1}=\frac2{X^2-1}$, so $\frac1{X+1}=\frac1{X-1}-\frac2{X^2-1}$. With $X=5^{2^k}$ we have $X^2=5^{2^{k+1}}$, so with $g(k)=\frac{2^k}{5^{2^k}-1}$,
 $$\frac{2^k}{5^{2^k}+1}=g(k)-g(k+1).$$
 

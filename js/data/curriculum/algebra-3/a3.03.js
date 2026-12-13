@@ -12,7 +12,7 @@ The three roots of $x^3-x+1$ are not nice numbers: one is real, about $-1.32$, a
 $$\frac1{a+1}+\frac1{b+1}+\frac1{c+1}=\;?$$
 has an exact answer, $-2$, which a contest expects in a few lines. The roots are never found. What is used instead is the polynomial's __structure__: its coefficients, the values it takes at chosen points, its degree, and the polynomials it divides.
 
-This chapter is about extracting information that way, and about choosing which structure to use. In Volume II each section taught one tool and its problems used that tool. Here the sections still introduce tools, but the problems are not labelled: the first step of every solution is to decide what kind of question it is. Is the requested quantity symmetric in the roots? Is the polynomial pinned down by its values? Is the question really about a remainder? Is a degree count enough?
+This chapter is about extracting information that way, and about choosing which structure to use. In Volume II each section taught one tool and its problems used that tool. Here the sections still introduce tools, but the problems are not labeled: the first step of every solution is to decide what kind of question it is. Is the requested quantity symmetric in the roots? Is the polynomial pinned down by its values? Is the question really about a remainder? Is a degree count enough?
 
 ### What you need
 
@@ -240,7 +240,7 @@ Let $p$ and $q$ be different primes. If $u+v\sqrt p+w\sqrt q+t\sqrt{pq}=0$ with 
 
 __First, $\sqrt q$ is not of the form $c+e\sqrt p$ with $c,e$ rational.__ Squaring $\sqrt q=c+e\sqrt p$ gives $q=c^2+pe^2+2ce\sqrt p$. Since $\sqrt p$ is irrational, $ce=0$. Then either $q=c^2$ or $q=pe^2$, and neither is possible: $q$ is not a rational square, and neither is $pq=(pe)^2$.
 
-__Now the lemma.__ Rewrite the relation as $u+v\sqrt p=-\sqrt q\,(w+t\sqrt p)$. If $w+t\sqrt p\ne0$, dividing would write $\sqrt q$ in the form $c+e\sqrt p$ (rationalise the denominator), which was just ruled out. So $w+t\sqrt p=0$, which gives $w=t=0$ because $\sqrt p$ is irrational. Then $u+v\sqrt p=0$ gives $u=v=0$.
+__Now the lemma.__ Rewrite the relation as $u+v\sqrt p=-\sqrt q\,(w+t\sqrt p)$. If $w+t\sqrt p\ne0$, dividing would write $\sqrt q$ in the form $c+e\sqrt p$ (rationalize the denominator), which was just ruled out. So $w+t\sqrt p=0$, which gives $w=t=0$ because $\sqrt p$ is irrational. Then $u+v\sqrt p=0$ gives $u=v=0$.
 
 __How it is used.__ Write the powers $1,\alpha,\alpha^2,\alpha^3$ in terms of $1,\sqrt p,\sqrt q,\sqrt{pq}$. A rational polynomial of degree at most $3$ that vanishes at $\alpha$ then gives a relation, and the lemma forces all its coefficients to be $0$. So $\alpha$ is a root of no nonzero rational polynomial of degree below $4$. Two consequences follow:
 - the quartic found by squaring is the monic polynomial of least degree with root $\alpha$, and it is the only one, since two of them would differ by a polynomial of degree at most $3$ vanishing at $\alpha$;
@@ -347,7 +347,7 @@ __The constant term.__ For a monic cubic, $t=-(\text{product of the roots})$, so
 $$t=-\prod(-3-r)=-P(-3),$$
 where $P(x)=x^3+3x^2+4x-11=\prod(x-r)$. Since $P(-3)=-27+27-12-11=-23$, we get $t=23$.
 
-The step that makes this short is recognising that the three expressions are one expression, $-3-r$, applied to each root.`
+The step that makes this short is recognizing that the three expressions are one expression, $-3-r$, applied to each root.`
     },
     "c-contrast": {
       kind: "checkpoint",
@@ -453,7 +453,7 @@ Seven unknowns and three equations look underdetermined; the polynomial structur
     },
     "p-lehigh08": {
       kind: "practice", slug: "2008-lehigh-math-contest-31",
-      answer: "5/2", prompt: "Enter p(0).",
+      answer: "5/2", prompt: "Enter $p(0)$.",
       solution: String.raw`$p(x)-1$ vanishes at $2,-2,-3$, so $p(x)-1=(x^2-4)(x+3)(ax+b)$. From $p(1)=2$: $-12(a+b)=1$. From $p(-1)=2$: $-6(b-a)=1$. So $a+b=-\tfrac1{12}$, $b-a=-\tfrac16$, $b=-\tfrac18$, $a=\tfrac1{24}$. Then $p(0)=1+(-4)(3)\left(-\tfrac18\right)=\tfrac52$.`
     },
     "p-bmt18": {
@@ -569,12 +569,12 @@ This is a common shape for such arguments: the symmetric computation shows what 
     },
     "p-hmmt08": {
       kind: "practice", slug: "2008-hmmt-february-algebra-5",
-      answer: "899", prompt: "Enter g(9).",
+      answer: "899", prompt: "Enter $g(9)$.",
       solution: String.raw`By {{ref:thm-transform}}, $-f(\sqrt x)f(-\sqrt x)$ is a monic cubic with roots $r^2$; its value at $0$ is $-f(0)^2=-1$, matching $g(0)$, so it is $g$. Then $g(9)=-f(3)f(-3)=-(31)(-29)=899$.`
     },
     "p-duke17": {
       kind: "practice", slug: "2017-duke-math-meet-individual-9",
-      answer: "6036", prompt: "Enter f(10).",
+      answer: "6036", prompt: "Enter $f(10)$.",
       solution: String.raw`__A quartic.__ $\alpha=\sqrt7+\sqrt{13}$ gives $\alpha^2=20+2\sqrt{91}$, so $(\alpha^2-20)^2=364$ and $\alpha^4-40\alpha^2+36=0$.
 
 __Nothing of lower degree.__ $\alpha^3=\alpha\cdot\alpha^2=46\sqrt7+34\sqrt{13}$. A rational relation $d_0+d_1\alpha+d_2\alpha^2+d_3\alpha^3=0$ reads
@@ -590,7 +590,7 @@ A monic integer quartic $f$ with $f(\alpha)=0$ differs from $x^4-40x^2+36$ by a 
     },
     "p-aime05": {
       kind: "practice", slug: "2005-aime-i-6",
-      answer: "45", prompt: "Enter the floor of P.",
+      answer: "45", prompt: "Enter the floor of $P$.",
       solution: String.raw`Add $1$: $(x-1)^4=2006$. So $x-1=\pm\sqrt[4]{2006}$ or $\pm i\sqrt[4]{2006}$. The nonreal roots are $1\pm i\sqrt[4]{2006}$, with product $1+\sqrt{2006}$. Since $44^2=1936<2006<2025=45^2$, $\lfloor P\rfloor=45$.`
     },
     "c-lines": {
@@ -633,7 +633,7 @@ So the answer is (B).`
     },
     "r-aime92": {
       kind: "practice", slug: "1992-aime-8",
-      answer: "819", prompt: "Enter a_1.",
+      answer: "819", prompt: "Enter $a_1$.",
       solution: String.raw`Constant second differences $1$ make $a_n$ a quadratic in $n$ with leading coefficient $\tfrac12$ ({{ref:thm-diff}}). It vanishes at $19$ and $92$, so $a_n=\tfrac12(n-19)(n-92)$ and $a_1=\tfrac12\cdot18\cdot91=819$.`
     },
     "r-ahsme75": {
@@ -665,7 +665,7 @@ So the answer is (B).`
     },
     "r-lehigh01": {
       kind: "practice", slug: "2001-lehigh-math-contest-9",
-      answer: "5", prompt: "Enter h(1).",
+      answer: "5", prompt: "Enter $h(1)$.",
       solution: String.raw`Factor before dividing: $x^5-1=(x-1)(x^4+x^3+x^2+x+1)$ and $x^3+1=(x+1)(x^2-x+1)$, while $g=(x-1)(x+1)(x^2-x+1)$. So $h(x)=x^4+x^3+x^2+x+1$ and $h(1)=5$. Evaluating $f(1)/g(1)$ directly gives $0/0$, which is why the factors must cancel first.`
     },
     "r-ahsme76": {
@@ -699,7 +699,7 @@ __Use only what is needed.__ $A+B+C=8$ and $A^2+B^2+C^2=25$, so $AB+BC+CA=\tfrac
     },
     "ch-hmmt24": {
       kind: "practice", slug: "2024-hmmt-february-algebra-and-number-theory-4",
-      answer: "24/17", prompt: "Enter f(0).",
+      answer: "24/17", prompt: "Enter $f(0)$.",
       solution: String.raw`__Clear the denominator.__ Write $f=\tfrac pq$ with $p,q$ of degree at most $2$. Then $x^3q(x)-p(x)$ has degree at most $5$ and vanishes at $1,\dots,5$: $x^3q(x)-p(x)=c(x-1)(x-2)\cdots(x-5)$ with $c\ne0$.
 
 __Read off $q$.__ The terms $x^5,x^4,x^3$ come only from $x^3q$. Matching them, $q(x)=c\,(x^2-15x+85)$, since $\prod(x-k)=x^5-15x^4+85x^3-\dots$.
@@ -717,7 +717,7 @@ __The values.__ $P(0)=c\cdot1\cdot2\cdot5\cdot10\cdot17=1700c$. Between $1$ and 
     },
     "ch-hmmt11": {
       kind: "practice", slug: "2011-hmmt-november-general-10",
-      answer: "117649", prompt: "Enter K^2.",
+      answer: "117649", prompt: "Enter $K^2$.",
       solution: String.raw`__Square the product over pairs.__ $K^2=\prod_{i\ne j}(r_i+r_j)$, the product over ordered pairs. For fixed $i$, $\prod_{j}(r_i+r_j)=-P(-r_i)=-(-r_i^7-7)=14$, including the term $j=i$, which is $2r_i$. So $\prod_{j\ne i}(r_i+r_j)=\tfrac{14}{2r_i}=\tfrac7{r_i}$.
 
 __Multiply over $i$.__ $K^2=\prod_i\tfrac7{r_i}=\tfrac{7^7}{r_1\cdots r_7}=\tfrac{7^7}7=7^6=117649$.`

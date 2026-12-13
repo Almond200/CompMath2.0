@@ -149,3 +149,22 @@ Decisions taken without asking, each reversible:
 - the index omits a term when its pattern would match ordinary words (for example "substitution").
 
 On approval the 21 chapters move to S5 (owner-approved), as Geometry II's did.
+
+## 7. Full reading (2026-12-12/13)
+
+At the owner's word (B19 §5), the 14 chapters the teaching read did not cover (A2.1, 2, 4, 5, 6, 7, 8, 12, 14, 15, 17, 18, 19, 21) were read in full: every page, Example, solution, hint and close, for flow, forward references, pointers and the numbers. Every archive key and every number in a solution was recomputed, and the archive statement was reread wherever a hypothesis mattered (positivity, the interval, the printed choices). No key or stored answer was wrong. What was fixed:
+
+- **Forward references.** A2.2's p-amc07 (2007 AMC 10A 9), in A2.2.4, used the equal-exponents fact proved in A2.2.6; it now says so ("Section A2.2.6 proves it"). A2.2's ex-half called Chapter A2.3 a section.
+- **Pointers that did not say which.** "As in the Example" where a section has two Examples, and "the Review Problem" where there are several, now link the item: A2.14 (three, to ex-lehigh21), A2.15 ch-75 (to rp-half), A2.17 ex-amc16 and ch-mmaths20 (to ex-amc14 and ex-three).
+- **A raw id in prose.** A2.18's counting method printed "lem-mono" twice; it is now a link. A scan of every curriculum chapter found no other bare theorem or lemma id in prose.
+- **An unexplained choice.** A2.12's ex-hmmt13 found the equality point by trying $a=1$, $b=2$; it now minimizes $2a^2-2ab+2b^2$ over $a$ (at $a=\frac b2$) and gets $\lambda=\frac32$ from that.
+- **A gap in an extension.** A2.21.6 said that A2.21.7 "shows" the $3\times3$ uniqueness fact, which A2.21.7 states without proof, and neither section gave the converse that the homogeneous-system problem uses. A2.21.7 now states both directions (none or infinitely many solutions when the determinant is $0$, as the theorem on two linear equations (A2.21.3) proves for two unknowns), A2.21.6 says "states", and the problem says why a nonzero solution exists exactly when the solution is not unique.
+- **A proof mark.** A2.7's r-proof ended with $\blacksquare$, the only proof in the curriculum that did; it now ends like the others.
+
+Consistency across all the new books, done with this reading:
+
+- **Choice letters as printed.** Utah and Columbus State print their choices (a) to (e); 23 solutions that named them (D) now name them (d) (A2.1, A2.2, A2.3, A2.8, A2.9, A2.10, the A2 review, G2.6, N2.1 to N2.3).
+- **Prompts write math as math**, as C2's do: 176 prompts such as "Enter m + n." are now "Enter $m+n$.", and 23 mixed ones such as "Enter the smallest value of $a$."
+- **American spelling** (the owner, B19 §5): 79 replacements in Geometry II, Algebra II ("disc" is now "disk"), Algebra III and Number Theory II, and 14 in the figure scripts, with the four affected figures regenerated.
+
+No chapter needed a second pass. Together with the teaching read, every chapter of Algebra II has now been read in full.

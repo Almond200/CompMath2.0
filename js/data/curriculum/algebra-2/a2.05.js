@@ -515,7 +515,7 @@ These are the even and odd parts of $\dfrac1{x-1}$ given by {{ref:thm-decomp}}, 
     },
     "p-lehigh10": {
       kind: "practice", slug: "2010-lehigh-math-contest-13", variable: "x",
-      answer: "2x+1", prompt: "Enter the remainder as an expression in x.",
+      answer: "2x+1", prompt: "Enter the remainder as an expression in $x$.",
       solution: String.raw`The remainder has degree at most $2$: call it $r(x)=ax^2+bx+c$. Since $x^3-x=x(x-1)(x+1)$, the polynomial $P(x)=x^{135}+x^{125}-x^{115}+x^5+1$ and $r$ agree at $0$, $1$ and $-1$ (A1.10). Now $P(x)-1$ has only odd powers, so it is odd: $P(1)=3$, $P(-1)=-1$, $P(0)=1$. Then $c=1$; the even part of $r$ at $1$ is $a+c=\frac{3+(-1)}2=1$, so $a=0$; and the odd part is $b=\frac{3-(-1)}2=2$. The remainder is $2x+1$.`
     },
     "p-amc07": {
@@ -585,7 +585,7 @@ So each of the $2018$ pairs $f_n(a)+f_n(1-a)$ equals $1$, and the expression equ
     "p-abs-own": {
       kind: "practice",
       problem: String.raw`For which real number $a$ is the graph of $y=|x-1|+|x-a|$ symmetric in the line $x=3$?`,
-      answer: "5", prompt: "Enter a.",
+      answer: "5", prompt: "Enter $a$.",
       solution: String.raw`Reflection in $x=\frac{1+a}2$ sends $x$ to $1+a-x$, and $|(1+a-x)-1|+|(1+a-x)-a|=|a-x|+|1-x|$, so the graph is symmetric in $x=\frac{1+a}2$. Conversely, the axis must be this line. For $a\ne1$, the function takes its smallest value, $|a-1|$, exactly on the segment between $1$ and $a$ (A1.8.5), and a symmetry in $x=3$ maps that set to itself, so its midpoint $\frac{1+a}2$ is $3$. For $a=1$ the minimum is at $x=1$ only, which would have to lie on the axis. So $a=5$.`
     },
     "c-mult": {
@@ -805,7 +805,7 @@ Any $f(x)=x+g(x)$ with $g$ of period $1$ and $g(1)=0$ satisfies the hypotheses, 
     "ch-aime20": {
       kind: "practice", slug: "2020-aime-ii-6",
       hints: [String.raw`Would the answer change if $t_1$ and $t_2$ were other positive numbers?`],
-      answer: "626", prompt: "Enter p + q.",
+      answer: "626", prompt: "Enter $p+q$.",
       solution: String.raw`With $t_1=a$ and $t_2=b$:
 $$\begin{gathered}t_3=\frac{5b+1}{25a},\qquad t_4=\frac{5a+5b+1}{125ab},\\t_5=\frac{5a+1}{25b}.\end{gathered}$$
 For $t_4$: $5t_3+1=\dfrac{5a+5b+1}{5a}$, divided by $25b$. For $t_5$: $5t_4+1=\dfrac{(5a+1)(5b+1)}{25ab}$, divided by $25t_3=\dfrac{5b+1}a$. Continuing the same way, $5t_5+1=\dfrac{5a+5b+1}{5b}$ and $25t_4=\dfrac{5a+5b+1}{5ab}$, so $t_6=a$; and $5t_6+1=5a+1$, $25t_5=\dfrac{5a+1}b$, so $t_7=b$. Two consecutive terms repeat, so the sequence has period $5$ whatever $a$ and $b$ are (provided no denominator vanishes, as here, where every term is positive). Since $2020=5\cdot404$, $t_{2020}=t_5=\dfrac{101}{525}$, in lowest terms because $101$ is prime and does not divide $525$. So $p+q=626$.`

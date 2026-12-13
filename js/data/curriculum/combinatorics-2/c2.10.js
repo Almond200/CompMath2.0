@@ -425,7 +425,7 @@ Short reference versions: [[expected-value]], [[indicator-variables]], [[expecte
       kind: "checkpoint",
       q: String.raw`Ten people check their hats, and the hats are handed back in a uniformly random order, one to each person. What is the expected number of people who get their own hat back?`,
       answer: "1",
-      solution: String.raw`Let $X_i$ be $1$ if person $i$ gets their own hat. Person $i$'s returned hat is equally likely to be any of the ten, so $E[X_i]=\frac1{10}$, and the expected number of matches is $10\cdot\frac1{10}=1$ ({{ref:thm-fixed}}).`
+      solution: String.raw`Let $X_i$ be $1$ if person $i$ gets their own hat. Person $i$'s returned hat is equally likely to be any of the ten, so $E[X_i]=\frac1{10}$, and the expected number of matches is $10\cdot\frac1{10}=1$. Section C2.10.1 proves the general fact ({{ref:thm-fixed}}).`
     },
     "c-dice": {
       kind: "checkpoint",

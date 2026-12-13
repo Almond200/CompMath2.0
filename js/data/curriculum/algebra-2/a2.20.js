@@ -453,7 +453,7 @@ and $\left|\cos\frac{\alpha-\beta}2\right|=\cos30^\circ=\frac{\sqrt3}2$, so $\op
     },
     "p-aime99": {
       kind: "practice", slug: "1999-aime-9",
-      answer: "259", prompt: "Enter m + n.",
+      answer: "259", prompt: "Enter $m+n$.",
       solution: String.raw`Let $c=a+bi$. The condition $|cz-z|=|cz|$ says $|c-1|\,|z|=|c|\,|z|$ for every $z$, so $|c-1|=|c|$: $c$ is as far from $1$ as from $0$, so $\operatorname{Re}c=a=\frac12$. Then $b^2=64-\frac14=\frac{255}4$, and $m+n=259$.`
     },
     "c-dm": {
@@ -500,7 +500,7 @@ Then $p+q+r+s=6+2+2+10=20$: (A).`
     },
     "p-pumac17": {
       kind: "practice", slug: "2017-pumac-division-a-algebra-2",
-      answer: "3", prompt: "Enter p + q.",
+      answer: "3", prompt: "Enter $p+q$.",
       solution: String.raw`$2+2i=2\sqrt2\left(\cos45^\circ+i\sin45^\circ\right)$, so by {{ref:thm-roots}} the cube roots have modulus $\sqrt2$ and arguments $15^\circ$, $135^\circ$, $255^\circ$. With $\cos135^\circ=-\frac{\sqrt2}2$ and $\cos255^\circ=-\sin15^\circ$, the product of the real parts is
 $$\begin{aligned}&2\sqrt2\cos15^\circ\cdot\frac{\sqrt2}2\sin15^\circ\\&=2\sin15^\circ\cos15^\circ=\sin30^\circ=\frac12,\end{aligned}$$
 so $p+q=3$.`

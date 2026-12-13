@@ -17,7 +17,7 @@ A contest geometry problem is rarely hard because a fact is unknown. It is hard 
 
 - __Seeing structure.__ Four points that lie on one circle although no circle is drawn; two triangles that are similar because they share an angle and stand on the same arc; a right angle that comes from a diameter. Most of the book's first half is about finding such structure and knowing what it gives.
 - __Computing exactly.__ Answers are exact numbers: $4+2\sqrt2$, not $6.83$. A method is good when it leads to a short exact computation, and a computation that grows long is usually a sign that a better method exists.
-- __Choosing a method.__ The same problem can often be done by angle chasing, by trigonometry, in coordinates, with vectors or by a transformation. Knowing several, and recognising early which one the problem favours, is the skill the later chapters build.
+- __Choosing a method.__ The same problem can often be done by angle chasing, by trigonometry, in coordinates, with vectors or by a transformation. Knowing several, and recognizing early which one the problem favors, is the skill the later chapters build.
 
 ### The idea of the book
 
@@ -50,9 +50,9 @@ Every chapter has the same parts, each on its own page.
 | Item | What it is | How to use it |
 |---|---|---|
 | Checkpoint | A short question in the running text, on the idea just explained | Answer it before reading on. If your answer is wrong, reread the paragraph above it. |
-| Example | A problem with a full solution | Try it for a few minutes first, then read the solution and notice what signalled the method. |
+| Example | A problem with a full solution | Try it for a few minutes first, then read the solution and notice what signaled the method. |
 | Practice Problem | Problems at the end of a section, in rising difficulty | Work them alone, without first looking back at the Examples. |
-| Review Problem | Problems from the whole chapter, in mixed order | Nothing says which section a problem needs: recognising the tool is the exercise. |
+| Review Problem | Problems from the whole chapter, in mixed order | Nothing says which section a problem needs: recognizing the tool is the exercise. |
 | Challenge Problem | Harder problems that combine the chapter's ideas, in rising difficulty | Expect to spend real time on each. A first reading can leave the last few for later. |
 
 Items are numbered through the chapter by kind: "Example 7.4" is the fourth Example of Chapter G2.7. Theorems, Corollaries and Definitions share one count ("Theorem 2.1", "Definition 2.4"), and figures have their own ("Figure 2.3"). A result recalled from an earlier chapter appears in a box headed Recall and is not numbered again.

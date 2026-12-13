@@ -38,11 +38,11 @@ If $ab\equiv1\pmod m$, then $ab-1=km$ for some integer $k$, so every common divi
 
 {{item:c-inv7}}
 
-:::corollary cor-cancel | Cancelling a unit | cancellation
+:::corollary cor-cancel | Canceling a unit | cancellation
 If $\gcd(c,m)=1$ and $ca\equiv cb\pmod m$, then $a\equiv b\pmod m$.
 :::
 
-Multiply both sides by $c^{-1}$. The hypothesis matters: $2\cdot1\equiv2\cdot4\pmod6$, yet $1\not\equiv4\pmod6$. A factor that shares a prime with the modulus cannot be cancelled.
+Multiply both sides by $c^{-1}$. The hypothesis matters: $2\cdot1\equiv2\cdot4\pmod6$, yet $1\not\equiv4\pmod6$. A factor that shares a prime with the modulus cannot be canceled.
 
 ### Computing an inverse
 
@@ -211,7 +211,7 @@ Modulo a prime power $p^e$: $p^e\mid x(x-1)$, and $x$ and $x-1$ are coprime, so 
   close: {
     body: String.raw`### What this chapter established
 
-An integer has an inverse modulo $m$ exactly when it is coprime to $m$, and the Euclidean algorithm finds it ({{ref:thm-unit}}); only units can be cancelled ({{ref:cor-cancel}}). The congruence $ax\equiv b\pmod m$ is solvable exactly when $\gcd(a,m)\mid b$, with $\gcd(a,m)$ solutions ({{ref:thm-linear}}). Conditions with pairwise coprime moduli have one solution modulo the product ({{ref:thm-crt}}); conditions whose moduli share a factor must agree modulo the gcd, and then have one solution modulo the lcm ({{ref:thm-compat}}). Solution counts multiply over coprime factors ({{ref:thm-mult}}), and $x^2\equiv x$ has $2^k$ solutions ({{ref:thm-idem}}).
+An integer has an inverse modulo $m$ exactly when it is coprime to $m$, and the Euclidean algorithm finds it ({{ref:thm-unit}}); only units can be canceled ({{ref:cor-cancel}}). The congruence $ax\equiv b\pmod m$ is solvable exactly when $\gcd(a,m)\mid b$, with $\gcd(a,m)$ solutions ({{ref:thm-linear}}). Conditions with pairwise coprime moduli have one solution modulo the product ({{ref:thm-crt}}); conditions whose moduli share a factor must agree modulo the gcd, and then have one solution modulo the lcm ({{ref:thm-compat}}). Solution counts multiply over coprime factors ({{ref:thm-mult}}), and $x^2\equiv x$ has $2^k$ solutions ({{ref:thm-idem}}).
 
 ### Signals to look for
 
@@ -279,7 +279,7 @@ Without the inverse one would try $x=1,2,\dots$; with it, the right $x$ is found
     },
     "p-lehigh10": {
       kind: "practice", slug: "2010-lehigh-math-contest-25",
-      answer: "7990", prompt: "Enter n.",
+      answer: "7990", prompt: "Enter $n$.",
       solution: String.raw`The last four digits are the residue modulo $10^4$. Since $19999=2\cdot10^4-1\equiv-1$, the condition is $-n\equiv2010\pmod{10^4}$, so $n\equiv-2010\equiv7990$. The inverse of $19999$ is $-1$ itself, which is why no Euclid is needed.`
     },
     "p-utah14": {
@@ -441,7 +441,7 @@ __The range.__ The bag holds more than $500$: $47+462=509$.`
     },
     "p-pumac13": {
       kind: "practice", slug: "2013-pumac-division-b-number-theory-3",
-      answer: "12703", prompt: "Enter x.",
+      answer: "12703", prompt: "Enter $x$.",
       solution: String.raw`__Spot the shortcut.__ The first four conditions all say $x\equiv-2$: modulo $3$, $5$, $7$ and $11$. So $x\equiv-2\pmod{1155}$, that is $x=1153+1155k$.
 
 __The last condition.__ $1153\equiv9$ and $1155\equiv11\pmod{13}$, so $9+11k\equiv2$, $11k\equiv6$, $-2k\equiv6$, $k\equiv-3\equiv10$. So $x=1153+11550=12703$.`
@@ -527,7 +527,7 @@ __Combine.__ $n\equiv67\pmod{125}$ and $n$ even: $n\equiv192\pmod{250}$. Check: 
     },
     "r-lehigh21": {
       kind: "practice", slug: "2021-lehigh-math-contest-7",
-      answer: "40", prompt: "Enter P.",
+      answer: "40", prompt: "Enter $P$.",
       solution: String.raw`$19P\equiv4\pmod7$ is $5P\equiv4$; multiply by $5^{-1}\equiv3$: $P\equiv12\equiv5$. $19P\equiv1\pmod{11}$ is $8P\equiv1$, so $P\equiv8^{-1}\equiv7$. Then $P\equiv7\pmod{11}$ with $P\equiv5\pmod7$: $7,18,29,40$; the first that works is $40$.`
     },
     "r-ahsme99": {
@@ -538,7 +538,7 @@ __Combine.__ $n\equiv67\pmod{125}$ and $n$ even: $n\equiv192\pmod{250}$. Check: 
     "r-utah17s": {
       kind: "practice", slug: "2017-utah-state-math-contest-senior-22",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Four-digit integers $\equiv2\pmod7$ run from $1003$ to $9998$: $1286$ of them. Those $\equiv4\pmod5$ run from $1004$ to $9999$: $1800$. Both conditions together are $x\equiv9\pmod{35}$, from $1024$ to $9984$: $257$. "One but not both" is $1286+1800-2\cdot257=2572$, choice (B).`
+      solution: String.raw`Four-digit integers $\equiv2\pmod7$ run from $1003$ to $9998$: $1286$ of them. Those $\equiv4\pmod5$ run from $1004$ to $9999$: $1800$. Both conditions together are $x\equiv9\pmod{35}$, from $1024$ to $9984$: $257$. "One but not both" is $1286+1800-2\cdot257=2572$, choice (b).`
     },
     "r-utah17j": {
       kind: "practice", slug: "2017-utah-state-math-contest-junior-13",
@@ -557,14 +557,14 @@ __Combine.__ $n\equiv67\pmod{125}$ and $n$ even: $n\equiv192\pmod{250}$. Check: 
     },
     "r-mmaths18": {
       kind: "practice", slug: "2018-mmaths-individual-4",
-      answer: "103", prompt: "Enter n.",
+      answer: "103", prompt: "Enter $n$.",
       solution: String.raw`__Translate.__ $n^2\equiv1\pmod{12}$ exactly when $n$ is odd and not a multiple of $3$. $n^3\equiv7\pmod{10}$ needs $n$ odd and $n^3\equiv2\pmod5$, that is $n\equiv3\pmod5$ ($3^3=27$).
 
 __Combine.__ $n\equiv5\pmod{14}$ and $n\equiv3\pmod5$: $n=5+14t$, $4t\equiv3$, $t\equiv2$, so $n\equiv33\pmod{70}$. $33$ is a multiple of $3$; the next, $103$, is not. So $n=103$.`
     },
     "r-mbmt18": {
       kind: "practice", slug: "2018-mbmt-upper-number-theory-7",
-      answer: "8508", prompt: "Enter n.",
+      answer: "8508", prompt: "Enter $n$.",
       solution: String.raw`Double each condition: $2n\equiv6\equiv-1\pmod7$, $2n\equiv10\equiv-1\pmod{11}$, $2n\equiv12\equiv-1\pmod{13}$, $2n\equiv16\equiv-1\pmod{17}$. So $2n+1$ is a multiple of $7\cdot11\cdot13\cdot17=17017$. The least is $2n+1=17017$, so $n=8508$.`
     },
     "r-pumac22": {
@@ -597,7 +597,7 @@ __Combine.__ $n\equiv5\pmod{14}$ and $n\equiv3\pmod5$: $n=5+14t$, $4t\equiv3$, $
     },
     "ch-hmmt15": {
       kind: "practice", slug: "2015-hmmt-february-algebra-2",
-      answer: "14", prompt: "Enter a + b.",
+      answer: "14", prompt: "Enter $a+b$.",
       solution: String.raw`__Clear denominators.__ Multiply by $2015=5\cdot13\cdot31$: $1=403a+155b+65c$.
 
 __Reduce modulo each prime.__ Modulo $5$: $403\equiv3$, so $3a\equiv1$ and $a\equiv2$. Modulo $13$: $155\equiv12\equiv-1$, so $-b\equiv1$ and $b\equiv12$. With $0\le a<5$ and $0\le b<13$: $a=2$, $b=12$. (Then $65c=1-806-1860=-2665$ and $c=-41$, an integer, as it must be.)
@@ -622,7 +622,7 @@ Then $a\equiv9\pmod{13}$ with $1\le a\le26$: $a=9,22$, sum $31$.`
     },
     "ch-hmmt21": {
       kind: "practice", slug: "2021-hmmt-february-algebra-and-number-theory-3",
-      answer: "25", prompt: "Enter the smallest value of |P(0)|.",
+      answer: "25", prompt: "Enter the smallest value of $|P(0)|$.",
       solution: String.raw`__Necessary conditions.__ For an integer polynomial, $u-v$ divides $P(u)-P(v)$. So $10\mid P(0)-145$ and $9\mid P(0)-164$: $P(0)\equiv5\pmod{10}$ and $P(0)\equiv2\pmod9$, that is $P(0)\equiv65\pmod{90}$. The smallest possible $|P(0)|$ is then $25$ (from $-25$), unless $-25$ cannot be achieved.
 
 __Achieving $-25$.__ Look for $P(x)=-25+px+qx(x+10)$: $P(-10)=-25-10p=145$ gives $p=-17$; $P(9)=-25-153+171q=164$ gives $q=2$. So $P(x)=2x^2+3x-25$ works: $P(-10)=145$, $P(9)=164$, $P(0)=-25$. The answer is $25$.`
@@ -634,7 +634,7 @@ __Achieving $-25$.__ Look for $P(x)=-25+px+qx(x+10)$: $P(-10)=-25-10p=145$ gives
     },
     "ch-pumac13": {
       kind: "practice", slug: "2013-pumac-division-a-number-theory-7",
-      answer: "50", prompt: "Enter n.",
+      answer: "50", prompt: "Enter $n$.",
       solution: String.raw`__Count by primes.__ $2013=3\cdot11\cdot61$. By {{ref:thm-mult}}, the number of $r$ modulo $2013$ with $P(r)\equiv0$ is $N_3N_{11}N_{61}$, the root counts modulo each prime, so $N_3N_{11}N_{61}=1000$ with $N_3\le3$, $N_{11}\le11$, $N_{61}\le61$.
 
 __Which factorization?__ $N_3$ must divide $1000$, so $N_3\in\{1,2\}$. If $N_3=1$, then $N_{11}N_{61}=1000$ needs $N_{61}\ge1000/11>61$: impossible. So $N_3=2$ and $N_{11}N_{61}=500$, which with $N_{11}\le11$ and $N_{61}\le61$ forces $N_{11}=10$, $N_{61}=50$.

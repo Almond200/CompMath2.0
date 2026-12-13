@@ -138,7 +138,7 @@ def cross_pt(p1, p2, p3, p4):
     t = ((p3[0] - p1[0]) * d2[1] - (p3[1] - p1[1]) * d2[0]) / (d1[0] * d2[1] - d1[1] * d2[0])
     return pt(p1, d1, t)
 def cyclic_from_sides(sides, R, start):
-    # vertices in order, clockwise, on the circle of radius R centred at the origin
+    # vertices in order, clockwise, on the circle of radius R centered at the origin
     pts, a = [], start
     for s_ in sides:
         pts.append(on_circ((0, 0), R, a)); a -= 2 * math.degrees(math.asin(s_ / (2 * R)))

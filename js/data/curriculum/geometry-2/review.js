@@ -6,7 +6,7 @@
 window.MATH_CURRICULUM_REVIEW = window.MATH_CURRICULUM_REVIEW || {};
 window.MATH_CURRICULUM_REVIEW["geometry-2"] = {
   title: "Geometry II Review",
-  intro: String.raw`These problems review the whole book. Each needs ideas from at least two chapters, and nothing says which: deciding what a problem calls for is part of the work, as in a contest. They come in mixed order, roughly easier first. Every solution says what signalled its method, and many compare a second route. Only the hardest problems have a hint.`,
+  intro: String.raw`These problems review the whole book. Each needs ideas from at least two chapters, and nothing says which: deciding what a problem calls for is part of the work, as in a contest. They come in mixed order, roughly easier first. Every solution says what signaled its method, and many compare a second route. Only the hardest problems have a hint.`,
   order: [
     "rv-ships", "rv-hmmt07", "rv-amc09", "rv-pumac08", "rv-chmmc12", "rv-amc21sp", "rv-polar-tri",
     "rv-lehigh26", "rv-hmmt14", "rv-chmmc22", "rv-amc26", "rv-focal", "rv-amc06", "rv-aime96",
@@ -16,7 +16,7 @@ window.MATH_CURRICULUM_REVIEW["geometry-2"] = {
   items: {
     "rv-ships": {
       kind: "review", uses: ["G2.10", "G2.6"],
-      problem: String.raw`At noon ship $A$ is at $(0,0)$ and ship $B$ is at $(20,0)$, in kilometres. Ship $A$ sails with velocity $(3,4)$ and ship $B$ with velocity $(-1,2)$, in kilometres per hour. Find the smallest distance between the ships.`,
+      problem: String.raw`At noon ship $A$ is at $(0,0)$ and ship $B$ is at $(20,0)$, in kilometers. Ship $A$ sails with velocity $(3,4)$ and ship $B$ with velocity $(-1,2)$, in kilometers per hour. Find the smallest distance between the ships.`,
       answer: "4sqrt(5)", prompt: "Enter the distance.",
       solution: String.raw`Two moving points on one clock: parametrize both with the same $t$ (Section G2.10.5) and study the vector from one to the other.
 
@@ -48,7 +48,7 @@ __The cross-section.__ Two opposite faces of a regular octahedron are parallel, 
 
 __The area.__ A regular hexagon of side $s$ has area $\frac{3\sqrt3}2s^2$ ({{go:G2.1:thm-hex|the regular hexagon}}), so the area is $\frac{3\sqrt3}2\cdot\frac14=\frac{3\sqrt3}8$, and $a+b+c=3+3+8=14$, choice (E).
 
-__A check in coordinates.__ Place the vertices at $(\pm1,0,0)$, $(0,\pm1,0)$, $(0,0,\pm1)$ (edge $\sqrt2$). The faces $x+y+z=\pm1$ are opposite, and the plane $x+y+z=0$ meets the edges at points such as $\left(\frac12,-\frac12,0\right)$, six of them, at distance $\frac{\sqrt2}2$ from each neighbour: half an edge, as claimed.`
+__A check in coordinates.__ Place the vertices at $(\pm1,0,0)$, $(0,\pm1,0)$, $(0,0,\pm1)$ (edge $\sqrt2$). The faces $x+y+z=\pm1$ are opposite, and the plane $x+y+z=0$ meets the edges at points such as $\left(\frac12,-\frac12,0\right)$, six of them, at distance $\frac{\sqrt2}2$ from each neighbor: half an edge, as claimed.`
     },
     "rv-pumac08": {
       kind: "review", slug: "2008-pumac-division-a-geometry-4", uses: ["G2.6", "G2.9"],
@@ -61,16 +61,16 @@ so $S^2=500+2\sqrt{250^2-4k^2}$. As $P$ goes around the circle, $k=100\cos\varph
 
 __Counting.__ On each of the four quarter-arcs between those extreme points, $|k|$ moves steadily between $0$ and $100$, so $S$ moves steadily between its extremes and takes each value strictly between them exactly once. The whole numbers in the range are $29$, $30$ and $31$, all strictly inside. Each is taken at $4$ points, so there are $3\cdot4=12$ ordered pairs.
 
-__Another view.__ The ellipse with foci $F_1$, $F_2$ and sum $S$ is centred at $O$ and symmetric in both axes of the configuration, like the circle; when $20\sqrt2<S<10\sqrt{10}$, its vertices on the line of the foci are outside the circle (at distance $\frac S2>10\sqrt2$ from $O$) and its co-vertices inside (at distance $\sqrt{\frac{S^2}4-50}<10\sqrt2$), so it crosses the circle once in each quarter: $4$ points again.`
+__Another view.__ The ellipse with foci $F_1$, $F_2$ and sum $S$ is centered at $O$ and symmetric in both axes of the configuration, like the circle; when $20\sqrt2<S<10\sqrt{10}$, its vertices on the line of the foci are outside the circle (at distance $\frac S2>10\sqrt2$ from $O$) and its co-vertices inside (at distance $\sqrt{\frac{S^2}4-50}<10\sqrt2$), so it crosses the circle once in each quarter: $4$ points again.`
     },
     "rv-chmmc12": {
       kind: "review", slug: "2012-chmmc-spring-individual-7", uses: ["G2.12", "G2.14"],
       answer: "48pi/7", prompt: "Enter the volume.",
-      solution: String.raw`Two cones on one axis: every cross-section perpendicular to the axis is a pair of concentric discs, and each radius changes in proportion to the distance from its apex (each cone is a union of dilations of its base about its apex).
+      solution: String.raw`Two cones on one axis: every cross-section perpendicular to the axis is a pair of concentric disks, and each radius changes in proportion to the distance from its apex (each cone is a union of dilations of its base about its apex).
 
-__Where the cones cross.__ At distance $x$ from $A$ along $AB$ (with $0\le x\le7$), the first cone has radius $\frac47x$ and the second, whose apex is $B$, has radius $\frac37(7-x)$. The common region's cross-section is the smaller disc. The radii are equal when $4x=21-3x$, that is, $x=3$, where the radius is $\frac{12}7$.
+__Where the cones cross.__ At distance $x$ from $A$ along $AB$ (with $0\le x\le7$), the first cone has radius $\frac47x$ and the second, whose apex is $B$, has radius $\frac37(7-x)$. The common region's cross-section is the smaller disk. The radii are equal when $4x=21-3x$, that is, $x=3$, where the radius is $\frac{12}7$.
 
-__The volume.__ For $x\le3$ the smaller disc is the first cone's, and for $x\ge3$ the second's. So the common region is two cones on one base of radius $\frac{12}7$, with apexes $A$ and $B$ and heights $3$ and $4$. Its volume is
+__The volume.__ For $x\le3$ the smaller disk is the first cone's, and for $x\ge3$ the second's. So the common region is two cones on one base of radius $\frac{12}7$, with apexes $A$ and $B$ and heights $3$ and $4$. Its volume is
 $$\tfrac13\pi\left(\tfrac{12}7\right)^2(3+4)=\tfrac13\pi\cdot\tfrac{144}{49}\cdot7=\tfrac{48\pi}7.$$`
     },
     "rv-amc21sp": {
@@ -174,7 +174,7 @@ __With the distance formula.__ Write the tangent as $mx-y+b=0$. Its distances to
     },
     "rv-aime96": {
       kind: "review", slug: "1996-aime-13", uses: ["G2.5", "G2.7"],
-      answer: "65", prompt: "Enter m+n.",
+      answer: "65", prompt: "Enter $m+n$.",
       solution: String.raw`"$AD$ bisects $BC$" puts $D$ on the median from $A$, and a right angle at $D$ makes $D$ the foot of the perpendicular from $B$ to that median. Areas along one line are ratios of lengths.
 
 __The median.__ Let $M$ be the midpoint of $BC$. By the {{go:G2.5:cor-median|median length}}, $AM^2=\frac{2\cdot30+2\cdot6-15}4=\frac{57}4$.
@@ -217,7 +217,7 @@ __With Ptolemy.__ {{go:G2.5:thm-ptolemy|Ptolemy's theorem}} in $XOYZ$ gives $11\
     },
     "rv-pumac12": {
       kind: "review", slug: "2012-pumac-division-a-geometry-7", uses: ["G2.4", "G2.5", "G2.13", "G2.14"],
-      answer: "541", prompt: "Enter a+b.",
+      answer: "541", prompt: "Enter $a+b$.",
       solution: String.raw`The octahedron is two pyramids on the cyclic quadrilateral, with their apexes on the perpendicular through its circumcenter. So everything comes from the quadrilateral's circumradius and area, and the sides hide a coincidence: $7^2+24^2=625=15^2+20^2$, with $7$ and $24$ opposite, as are $15$ and $20$.
 
 __The diagonals are perpendicular.__ Call the quadrilateral $ABCD$, with $AB=7$, $BC=15$, $CD=24$, $DA=20$. For any four points, expanding each square as a {{go:G2.13:def-dot|dot product}} makes the squares of $A$, $B$, $C$, $D$ cancel, and
@@ -276,7 +276,7 @@ __Finding the circle instead.__ Without the reflection, let the center be $(3,k)
     },
     "rv-aime10": {
       kind: "review", slug: "2010-aime-ii-9", uses: ["G2.1", "G2.6", "G2.7"],
-      answer: "11", prompt: "Enter m+n.",
+      answer: "11", prompt: "Enter $m+n$.",
       solution: String.raw`The rotation through $60^\circ$ about the center $O$ carries each of the six segments to the next, so the small hexagon is regular with center $O$. Its size is fixed by one number, the distance from $O$ to one of the lines, which is its apothem.
 
 __The distance.__ Take side $2$, $O$ at the origin, $A=(2,0)$, $B=(1,\sqrt3)$, $C=(-1,\sqrt3)$. Then $H$, the midpoint of $BC$, is $(0,\sqrt3)$, and line $AH$ is $\sqrt3x+2y=2\sqrt3$. Its distance from $O$ is $\frac{2\sqrt3}{\sqrt7}$ ({{go:G2.6:thm-point-line|distance from a point to a line}}).
@@ -289,7 +289,7 @@ __Without coordinates.__ In triangle $ABH$, $AB=2$, $BH=1$ and $\angle B=120^\ci
     },
     "rv-bmt25": {
       kind: "review", slug: "2025-bmt-geometry-8", uses: ["G2.2", "G2.3", "G2.4"],
-      answer: "8sqrt(13)+2sqrt(73)", prompt: "Enter AB+AC.",
+      answer: "8sqrt(13)+2sqrt(73)", prompt: "Enter $AB+AC$.",
       solution: String.raw`"The point of a line from which a segment looks largest" is the point where a circle through the segment's ends touches the line. Tangency then becomes a power: the tangent length from the line's crossing with $AH$.
 
 __Why tangency.__ Let $D$ be the foot of the altitude from $A$, so $A$, $H$, $D$ are collinear and $D$ is on $BC$. Let the circle through $A$ and $H$ touch line $BC$ at $X$ (on the side of $D$ where the maximum lies). Every other point $X'$ of the line, on the same side of $AH$, is outside this circle, and from a point outside a circle a chord is seen at a smaller angle than the inscribed angle on that side (the points that see it at exactly that angle form the arc, {{go:G2.3:thm-equal|equal-angle test}}). So $\angle AX'H<\angle AXH$. By the {{go:G2.4:thm-tangent-test|tangent-length test}}, tangency at $X$ means $DX^2=DH\cdot DA$.
@@ -302,7 +302,7 @@ $$\begin{aligned}AB+AC&=\sqrt{16^2+24^2}+\sqrt{16^2+6^2}\\&=8\sqrt{13}+2\sqrt{73
     },
     "rv-aime95d": {
       kind: "review", slug: "1995-aime-12", uses: ["G2.7", "G2.14"],
-      answer: "5", prompt: "Enter m+n.",
+      answer: "5", prompt: "Enter $m+n$.",
       solution: String.raw`A dihedral angle along an edge is the angle between two perpendiculars to the edge, one in each face, drawn from one point of the edge. Here symmetry supplies that point.
 
 __The perpendiculars.__ Take $OA=OB=OC=1$. Faces $OAB$ and $OCB$ are congruent, so the perpendiculars from $A$ and from $C$ to $OB$ have the same foot $P$, with $AP=CP=\sin45^\circ=\frac{\sqrt2}2$. The dihedral angle is $\theta=\angle APC$.
@@ -333,7 +333,7 @@ $$\frac16\cdot\frac{729}{\sqrt{900}}=\frac{729}{180}=\frac{81}{20}.$$`
       hints: [
         String.raw`The two chords cross. What does the power of the crossing point say about the pieces of each chord?`
       ],
-      answer: "378", prompt: "Enter m+n+d.",
+      answer: "378", prompt: "Enter $m+n+d$.",
       solution: String.raw`A point inside a circle at a known distance from the center, on chords of known length: the power of the point ({{go:G2.2:cor-inside|chord products from the center}}) gives the pieces.
 
 __The pieces.__ Let the chords cross at $P$. The pieces of each chord have product $42^2-18^2=1440$ and sum $78$, so they are the roots of $x^2-78x+1440=0$: $48$ and $30$.
@@ -350,7 +350,7 @@ and $m+n+d=294+81+3=378$.`
         String.raw`Let $P$ be the point where the diagonals cross. How do the lengths $PA_1$ and $PB_1$ compare with $PA$ and $PB$?`,
         String.raw`The answer depends only on the angle between the diagonals. Which facts tie a quadrilateral's four sides to its two diagonals?`
       ],
-      answer: "301", prompt: "Enter m+n.",
+      answer: "301", prompt: "Enter $m+n$.",
       solution: String.raw`Feet of perpendiculars on the diagonals are projections, and projecting onto a line through the crossing point $P$ multiplies distances from $P$ by the cosine of the angle between the lines. So the small quadrilateral should be the large one shrunk by that cosine, and the work is to find the angle between the diagonals from the sides.
 
 __Each side shrinks by the same factor.__ Let $\varphi=\angle APB$. The right triangles $AA_1P$ and $BB_1P$ give $PA_1=PA\,|\cos\varphi|$ and $PB_1=PB\,|\cos\varphi|$. The angle $A_1PB_1$ equals $\varphi$: if $\varphi<90^\circ$ the feet lie on the rays $PB$ and $PA$, and if $\varphi>90^\circ$ both lie on the opposite rays, which form the vertical angle. So triangles $PA_1B_1$ and $PAB$ are similar, and $A_1B_1=AB\,|\cos\varphi|$. The other three sides work the same way (the angle $BPC$ is $180^\circ-\varphi$, with the same $|\cos|$), so the perimeter is $(4+5+6+7)\,|\cos\varphi|=22\,|\cos\varphi|$.
