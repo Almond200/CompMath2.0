@@ -4265,6 +4265,7 @@ window.MATH_CURRICULUM_SHELF = {
   "number-theory-2/N2.8",
   "number-theory-2/N2.9",
   "number-theory-2/N2.10",
+  "number-theory-2/N2.11",
   "combinatorics-2/C2.1",
   "combinatorics-2/C2.2",
   "combinatorics-2/C2.3",
