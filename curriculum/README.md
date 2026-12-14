@@ -6,9 +6,13 @@
 - **Volume II** builds comprehensive intermediate mathematics and technical depth. It is anchored by the 22 supplied Think Academy Year 2 lessons.
 - **Volume III** builds advanced competition problem solving: difficult AIME-level problems and synthesis, not formal olympiad proof training.
 
+For Geometry III, [the G2 to G3 authoring standard](AUTHORING-STANDARD.md#121-from-geometry-ii-to-geometry-iii-owner-2026-12-14) explains how to increase mathematical depth and the student's independence in choosing a method.
+
 The aim is genuine teaching resources, not explanatory encyclopedias (spec/overview.md, spec/authoring-standards.md).
 
-## Current state (updated 2026-12-12)
+## Current state (updated 2026-12-14)
+
+- **Geometry III awaits architecture review.** The [boundary audit](G3-AUDIT.md), [ten-chapter plan and acceptance tests](G3-ARCHITECTURE.md) and [competition checks](G3-STRESS-TESTS.md) form CR-11. G3.1 is in preview. Further drafting is paused.
 
 - **Geometry II is complete and approved (owner, 2026-12-05).** All fourteen chapters are at S5, with front matter (Preface, How to Use This Book, Prerequisites with a self-check, Notation), detailed contents, and back matter (the Geometry II Review, Glossary, theorem and formula index, subject index, references and sources). It was finished in Batch 6 ([plan](batches/B6-geometry-ii-review.md)). It is the model volume: [AUTHORING-STANDARD §15](AUTHORING-STANDARD.md) records what a finished volume contains and how it is finished.
 - **Algebra II is complete and awaits the owner's review (2026-12-12).** Its 21 core chapters were written in Batches 7–12 ([B7](batches/B7-functions-i.md) A2.1–A2.4, [B8](batches/B8-functions-ii.md) A2.5–A2.7 and A2.9 with A2.8's chapter pass, [B9](batches/B9-sequences-and-inequalities.md) A2.10–A2.12, [B10](batches/B10-polynomials-and-rational-functions.md) A2.13–A2.14, [B11](batches/B11-trigonometry-i.md) A2.15–A2.17, [B12](batches/B12-trigonometry-ii-complex-matrices.md) A2.18–A2.21; A2.22 is deferred, D8). [Batch 13](batches/B13-algebra-ii-review.md) finished the volume by §15: the second chapter pass, the volume pass, the technical review, the front and back matter and the Algebra II Review ([packet](packets/A2-review.md)). Its review note for the owner is B13 §6; on approval the chapters move from S4 to S5.

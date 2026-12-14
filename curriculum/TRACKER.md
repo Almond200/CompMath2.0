@@ -126,16 +126,16 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
-| [G3.1](books/geometry-3/G3.01-auxiliary-constructions-and-strategic-angle-chasing.md) | Auxiliary Constructions and Strategic Angle Chasing | Proposed | 6 | S4 | [Batch 24](batches/B24-geometry-iii-constructions.md) · [packet](packets/G3.1.md) · written and verified, optional minimum in §6 |
-| [G3.2](books/geometry-3/G3.02-advanced-triangle-configurations-and-metric-relations.md) | Advanced Triangle Configurations and Metric Relations | Proposed | 6 | S0 |  |
-| [G3.3](books/geometry-3/G3.03-advanced-circle-configurations-and-radical-axes.md) | Advanced Circle Configurations and Radical Axes | Proposed | 6 | S0 | Has a teaching sequence |
-| [G3.4](books/geometry-3/G3.04-spiral-similarity-rotations-and-homothety.md) | Spiral Similarity, Rotations and Homothety | Proposed | 5 | S0 | Audit refinement 4 |
-| [G3.5](books/geometry-3/G3.05-advanced-trigonometric-geometry.md) | Advanced Trigonometric Geometry | Proposed | 5 | S0 |  |
-| [G3.6](books/geometry-3/G3.06-advanced-coordinate-geometry-loci-and-conics.md) | Advanced Coordinate Geometry, Loci and Conics | Proposed | 6 | S0 | 1 second-pass extension; Audit refinement 3 |
-| [G3.7](books/geometry-3/G3.07-vector-barycentric-and-complex-geometry.md) | Vector, Barycentric and Complex Geometry | Proposed | 5 | S0 |  |
-| [G3.8](books/geometry-3/G3.08-inversion-and-selected-advanced-circle-transformations.md) | Inversion and Selected Advanced Circle Transformations | Proposed | 5 | S0 |  |
-| [G3.9](books/geometry-3/G3.09-advanced-solid-geometry-and-spatial-reasoning.md) | Advanced Solid Geometry and Spatial Reasoning | Proposed | 7 | S0 | 1 second-pass extension; Audit refinement 5 |
-| [G3.10](books/geometry-3/G3.10-geometric-synthesis-late-aime-and-beyond.md) | Geometric Synthesis: Late AIME and Beyond | Proposed | 4 | S0 |  |
+| [G3.1](books/geometry-3/G3.01-auxiliary-constructions-and-strategic-angle-chasing.md) | Auxiliary Constructions and Strategic Angle Chasing | Proposed | 6 | S4 | [packet](packets/G3.1.md) · §12.1 refinement under review · [CR-11 review](G3-ARCHITECTURE.md) |
+| [G3.2](books/geometry-3/G3.02-advanced-triangle-configurations-and-metric-relations.md) | Advanced Triangle Configurations and Metric Relations | Proposed | 6 | S0 | Earlier branch draft held for revision · [CR-11 review](G3-ARCHITECTURE.md) |
+| [G3.3](books/geometry-3/G3.03-advanced-circle-configurations-and-radical-axes.md) | Advanced Circle Configurations and Radical Axes | Proposed | 6 | S0 | Provisional notes only · [CR-11 review](G3-ARCHITECTURE.md) |
+| [G3.4](books/geometry-3/G3.04-spiral-similarity-rotations-and-homothety.md) | Spiral Similarity and Advanced Transformation Geometry | Proposed | 5 | S0 | Spiral centers and composition · [CR-11 review](G3-ARCHITECTURE.md) |
+| [G3.5](books/geometry-3/G3.05-advanced-trigonometric-geometry.md) | Advanced Trigonometric Geometry | Proposed | 5 | S0 | Signed trigonometric networks · [CR-11 review](G3-ARCHITECTURE.md) |
+| [G3.6](books/geometry-3/G3.06-advanced-coordinate-geometry-loci-and-conics.md) | Advanced Coordinate Geometry, Loci and Conics | Proposed | 6 | S0 | Transformed intersections and restricted families · [CR-11 review](G3-ARCHITECTURE.md) |
+| [G3.7](books/geometry-3/G3.07-vector-barycentric-and-complex-geometry.md) | Vector, Barycentric and Complex Geometry | Proposed | 5 | S0 | Affine and complex models · [CR-11 review](G3-ARCHITECTURE.md) |
+| [G3.8](books/geometry-3/G3.08-inversion-and-selected-advanced-circle-transformations.md) | Inversion and Selected Advanced Circle Transformations | Proposed | 5 | S0 | Inversion with reconstruction · [CR-11 review](G3-ARCHITECTURE.md) |
+| [G3.9](books/geometry-3/G3.09-advanced-solid-geometry-and-spatial-reasoning.md) | Advanced Solid Geometry and Spatial Reasoning | Proposed | 7 | S0 | Gram feasibility and volume comparison · [CR-11 review](G3-ARCHITECTURE.md) |
+| [G3.10](books/geometry-3/G3.10-geometric-synthesis-late-aime-and-beyond.md) | Geometric Synthesis: Late AIME and Beyond | Proposed | 4 | S0 | Unlabeled cross-chapter synthesis · [CR-11 review](G3-ARCHITECTURE.md) |
 
 ## Number Theory I — Integers, Divisibility and Remainders
 

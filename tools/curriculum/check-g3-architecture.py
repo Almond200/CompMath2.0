@@ -1,0 +1,323 @@
+"""Author-side stress tests for the G3 design. No exercise placements or key edits."""
+from collections import Counter
+from fractions import Fraction
+from itertools import combinations, product
+from math import comb
+from pathlib import Path
+import json
+import re
+
+from sympy import I, Matrix, Rational as F, cos, sin, pi, sqrt, simplify, symbols, factor, solve, floor
+from verify.common import live_keys
+
+ROOT = Path(__file__).resolve().parents[2]
+CUR = ROOT / "curriculum"
+
+
+def dependencies():
+    """Check the section map, including ranges, independently of the preview shelf."""
+    course = (CUR / "G3-ARCHITECTURE.md").read_text()
+    books = json.loads((CUR / "data/index.json").read_text())["books"]
+    sections = {s["id"]: s["title"] for b in books for ch in b["chapters"] for s in ch["sections"]}
+    seen = set()
+    for file in sorted((CUR / "books/geometry-3").glob("G3.*.md")):
+        rows = re.findall(r"^### (G3\.\d+\.\d+) (.+)\n\n\*\*Builds on\*\* (.+)\.$", file.read_text(), re.M)
+        assert rows, file
+        for sid, title, req in rows:
+            assert sections[sid] == title
+            assert f"| [{sid}](books/geometry-3/{file.name}) | {title} | {req} |" in course, sid
+            for item in req.split(", "):
+                if item == "all earlier core sections":
+                    assert sid == "G3.10.4"
+                    continue
+                start, *end = item.split("–")
+                chapter, number = start.rsplit(".", 1)
+                last = int(end[0]) if end else int(number)
+                assert int(number) <= last
+                for k in range(int(number), last + 1):
+                    need = f"{chapter}.{k}"
+                    assert need in sections, (sid, need)
+                    if need.startswith("G3."):
+                        assert need in seen and need != "G3.1.6", (sid, need)
+            seen.add(sid)
+    assert len(seen) == 55 and seen == {s for s in sections if s.startswith("G3.")}
+    print("55 section prerequisites match, with no forward G3 edges or required G3.1.6")
+
+
+keys = live_keys()
+tested = set()
+
+
+def check(slug, answer):
+    key = keys[slug]
+    if isinstance(key, list):
+        key, = key
+    # Parse only the expected simple exact forms in these specific repository keys.
+    assert re.fullmatch(r"(?:sqrt|[0-9()+*/ -])+", key), (slug, key)
+    assert simplify(answer - simplify(re.sub(r"(?<=[0-9])sqrt", "*sqrt", key))) == 0, (slug, answer, key)
+    assert slug not in tested
+    tested.add(slug)
+    print(slug, "=", simplify(answer))
+
+
+def norm2(p):
+    return p.dot(p)
+
+
+def cross(a, b):
+    return a[0]*b[1] - a[1]*b[0]
+
+
+def project(p, a, b):
+    v = b-a
+    return a + v*(p-a).dot(v)/norm2(v)
+
+
+def planes():
+    # Quarter-turn equality. Normalize the two radius vectors and attain the bound.
+    b, c = Matrix([1, 0]), Matrix([-sqrt(2)/2, -sqrt(2)/2])
+    j = Matrix([[0, -1], [1, 0]])
+    a = b + j*(c-b)
+    assert norm2(c) == norm2(b) == 1 and (a-b).dot(c-b) == 0
+    assert simplify(norm2(a)-(1+sqrt(2))**2) == 0
+    check("2021-hmmt-february-geometry-7", floor(30/(1+sqrt(2))))
+
+    # With B=(0,0), C=(1,0), signed pedal area, for a general noncollinear A.
+    x, y, u, v = symbols("x y u v", real=True)
+    a, b, c, p = Matrix([u, v]), Matrix([0, 0]), Matrix([1, 0]), Matrix([x, y])
+    o = Matrix([F(1, 2), (u*u+v*v-u)/(2*v)])
+    d, e, f = project(p,b,c), project(p,c,a), project(p,a,b)
+    assert factor(4*norm2(o)*cross(e-d,f-d)-v*(norm2(o)-norm2(p-o))) == 0
+    # The same formula must reverse sign outside the circle.
+    assert factor(cross(e-d,f-d).subs({u:0,v:1,x:2,y:2})) < 0
+
+    # G3.10: triangles of different sizes. Weighted signed pedal areas differ
+    # linearly, but unsigned equality recovers an additional circle.
+    def weighted(a,b,c,center):
+        d,e,f = project(p,b,c),project(p,c,a),project(p,a,b)
+        return factor(4*norm2(center-a)*cross(e-d,f-d)/cross(b-a,c-a))
+    small = weighted(Matrix([0,1]),b,c,Matrix([F(1,2),F(1,2)]))
+    large = weighted(Matrix([1,2]),Matrix([1,0]),Matrix([3,0]),Matrix([2,1]))
+    assert factor(small-large-(3-3*x-y)) == 0
+    assert factor(small+large-(-2*x*x-2*y*y+5*x+3*y-3)) == 0
+    assert (small+large).subs({x:1,y:F(3,2)})==0 and (small-large).subs({x:1,y:F(3,2)})!=0
+
+    # Incenter lies on the common chord of the incircle and the BC diameter circle.
+    s = (177+x)/2
+    r2 = (s-x)*(s-80)*(s-97)/s
+    roots = solve(factor((x*x-17**2)/4-2*r2), x)
+    valid = [w for w in roots if 17 < w < 177 and r2.subs(x,w)>0]
+    side, = valid
+    check("2016-cmimc-geometry-7", side)
+
+    # A shared power axis through the internal contact C. Its distance to O is 9/7.
+    a,b = Matrix([-3,0]),Matrix([4,0])
+    o = Matrix([F(9,7),12*sqrt(6)/7])
+    assert simplify(norm2(o-a)) == 36 and simplify(norm2(o-b)) == 25
+    t = solve(norm2(o-Matrix([0,y]))-81-y**2,y)[0]
+    assert abs(t-o[1]) > 9
+    check("2021-cmimc-geometry-division-1-5", 2*sqrt(81-o[0]**2))
+
+    # With P on two crossing diagonals the four opposite angles have equal sines.
+    check("2017-hmmt-february-geometry-5", 31+12-24)
+    # Parallel cevians in the unit right triangle: D,E,F on BC, CA, AB.
+    d,e,f = Matrix([F(1,3), F(2,3)]),Matrix([0,-2]),Matrix([F(-1,2),0])
+    a,b,c = Matrix([0,0]), Matrix([1,0]), Matrix([0,1])
+    assert all(cross(w, Matrix([1,2])) == 0 for w in [d-a,e-b,f-c])
+    assert 2*F(-3,2)*F(-1,3) == 1 and cross(d-a,b-a) != 0
+
+    # Inverse-rotated point on the same parabola. Check the full quartic.
+    xp,yp = (x+sqrt(3)*y)/2,(y-sqrt(3)*x)/2
+    poly = (xp**2-4-yp).subs(y,x*x-4)
+    assert simplify(poly-(x*x+sqrt(3)*x-4)*(3*x*x-sqrt(3)*x-10)/4)==0
+    roots = solve(x*x+sqrt(3)*x-4,x)+solve(3*x*x-sqrt(3)*x-10,x)
+    height, = [simplify(t*t-4) for t in roots if t>0 and t*t<4]
+    assert simplify(height-(3-sqrt(57))/2)==0
+    check("2025-aime-i-9",3+57+2)
+    # One admissible member with no repeated root, y=2tx-t^2, t in [0,1].
+    assert solve(x*x-F(1,4),x)==[F(-1,2),F(1,2)]
+
+    # A real coordinate check of the complex midpoint argument.
+    a,b,c = Matrix([-2,12]),Matrix([-7,0]),Matrix([7,0])
+    p,q = -F(49,148)*a,x*a
+    # Equal ordinary angles on opposite orientations require this signed sine sum to vanish.
+    angle = cross(p-b,q-b)*(p-c).dot(q-c)+cross(p-c,q-c)*(p-b).dot(q-b)
+    k, = [w for w in solve(angle,x) if 0<=w<=1]
+    assert q.subs(x,k)==-p
+    assert simplify((1-k)*a.norm()-99/sqrt(148))==0
+    check("2023-aime-ii-12",99+148)
+
+
+def circle_count():
+    # 36 axes, 84 disjoint triples of pairs of axes. Certify sharpness with rational data.
+    circles = [(u,u*u,10**10+u) for u in (2**j for j in range(9))]
+    lines = []
+    for (x,y,r2),(u,v,s2) in combinations(circles,2):
+        d2 = (x-u)**2+(y-v)**2
+        assert r2!=s2 and (d2-r2-s2)**2 < 4*r2*s2
+        lines.append((2*(x-u),2*(y-v),x*x+y*y-r2-u*u-v*v+s2))
+    hits = Counter()
+    for (a,b,c),(d,e,f) in combinations(lines,2):
+        det = a*e-b*d
+        assert det
+        hits[Fraction(c*e-b*f,det), Fraction(a*f-c*d,det)] += 1
+    assert Counter(hits.values()) == {1:378,3:84}
+    assert len(hits) == comb(36,2)-2*comb(9,3)
+    check("2016-hmmt-february-geometry-5",len(hits))
+
+
+def orientations():
+    # PUMaC: the same side lengths allow either handedness at the second apex.
+    b,c = Matrix([14,0]),Matrix([32,24])
+    ct,st = cos(5*pi/12),sin(5*pi/12)
+    turn = sqrt(6)*Matrix([[ct,-st],[st,ct]])/2
+    bb = turn*b
+    def center(a,b,d):
+        # All calls use noncollinear triples.
+        m = Matrix.vstack((a-d).T, (b-d).T)
+        return ((m.inv()*Matrix([norm2(a)-norm2(d), norm2(b)-norm2(d)]))/2).applyfunc(simplify)
+    for sign in (1,-1):
+        cc = turn*Matrix([32,sign*24])
+        assert [simplify(norm2(w)) for w in [bb,cc,cc-bb]] == [294,2400,1350]
+        w = simplify(cross(c-b,cc-c)/cross(bb-b,cc-c))
+        d = (b+w*(bb-b)).applyfunc(simplify)
+        assert simplify(cross(d-c,cc-c))==0
+        length2 = simplify(norm2(center(b,c,d)-center(bb,cc,d)))
+        if sign==1:
+            assert simplify(length2-(25*(1+sqrt(3))/2)**2)==0
+            check("2023-pumac-division-a-geometry-6",25+25+3+2)
+        else:
+            assert 9**2 < length2 < 10**2
+            print("Reflected orientation also satisfies the metric data, OO' =",sqrt(length2).evalf(8))
+
+    # CHMMC: certify both reflected correspondences and all interior conditions.
+    b,c = I*sqrt(3)/2,1
+    d = (3+2*sqrt(3)*I)/7
+    p = (3+sqrt(3)*I)/12
+    q,r = (3+3*sqrt(3)*I)/12,(3+sqrt(3)*I)/6
+    assert simplify(q-d*(1-p.conjugate()))==0
+    assert simplify(r-d-(1-d)*p.conjugate())==0
+    assert simplify((p-q)/(r-q)-(1-I*sqrt(3))/2)==0
+    def orient(u,v,w):
+        return simplify(((v-u).conjugate()*(w-u)).expand(complex=True).as_real_imag()[1])
+    for z,tri in [(p,[0,b,c]),(q,[0,b,d]),(r,[0,c,d])]:
+        assert all(orient(u,v,z)*orient(*tri)>0 for u,v in zip(tri,tri[1:]+tri[:1]))
+    assert simplify((p-c)/(b-c)/p).is_positive
+    check("2025-chmmc-individual-11",abs(b))
+
+
+def inversion_and_space():
+    # Unit inversion, image strip 1/2 < x < 1. Check contacts after returning.
+    last = None
+    for n in range(101):
+        image = Matrix([F(3,4),F(n,2)])
+        den = norm2(image)-F(1,16)
+        o, r = image/den, F(1,4)/den
+        assert norm2(o-Matrix([1,0]))==(1-r)**2
+        assert norm2(o-Matrix([F(1,2),0]))==(F(1,2)+r)**2
+        if last:
+            assert norm2(o-last[0])==(r+last[1])**2
+        last = o,r
+    check("2018-mmaths-individual-12",r)
+    # Pairwise legal faces can fail to enclose a tetrahedron.
+    base = Matrix([[4,2,2],[2,4,2],[2,2,F(121,100)]])
+    assert base.det()/12 == F(-37,300)
+    # Distinct contacts at three faces each force the four vertices of the offset tetrahedron.
+    r = 1/(2+2*sqrt(6))
+    assert simplify(1-2*sqrt(6)*r-2*r)==0
+    check("2006-hmmt-february-geometry-9",r)
+    # Orthogonal midpoint axes, with even sign changes. Equal distances and zero sum.
+    u,v,w = sqrt(2),sqrt(194),sqrt(482)
+    a,b,c,d = [Matrix(point) for point in [(u,v,w),(u,-v,-w),(-u,v,-w),(-u,-v,w)]]
+    assert a+b+c+d==Matrix.zeros(3,1)
+    assert [norm2(p-q) for p,q in combinations([a,b,c,d],2)] == [52**2,44**2,28**2,28**2,44**2,52**2]
+    m = Matrix.hstack(b-a,c-a,d-a)
+    assert (m.T*m).det()==m.det()**2>0 and norm2(a)==678
+    check("2017-aime-ii-15",4+678)
+
+
+def second_pass():
+    # Distinct centers, shared axis x=0, no common point on that axis.
+    x,y = symbols("x y",real=True)
+    powers = [(x-t)**2+y*y-(t*t-1) for t in (2,3,5)]
+    assert all(simplify(p.subs(x,0)-(y*y+1)) == 0 for p in powers)
+    assert all(factor(p-q).subs(x,1)!=0 for p,q in combinations(powers,2))
+
+    # Generic direct map with center S. The same S supports a second correspondence.
+    a,b,s,k = 1+2*I, 3-I, 2+4*I, 2+I
+    c,d = s+k*(a-s),s+k*(b-s)
+    h = simplify((b-s)/(a-s))
+    assert simplify((d-s)/(c-s)-h)==0 and h!=k
+    assert simplify((c-k*a)/(1-k)-s)==0
+    # Recover a real fixed-point system from each pair of images. Check both ranks.
+    for image_a,image_b,ranks in [(a,b,(0,0)), (a+1+I,b+1+I,(0,1)), (c,d,(2,2))]:
+        mult = simplify((image_b-image_a)/(b-a))
+        re,im = mult.as_real_imag()
+        lhs = Matrix([[1-re,im],[-im,1-re]])
+        rhs = Matrix(simplify(image_a-mult*a).as_real_imag())
+        assert (lhs.rank(),lhs.row_join(rhs).rank())==ranks
+    # Reflection in a chord. The formula is an involution fixing both endpoints.
+    u,v,z = 1, I, 2+3*I
+    def reflect(p):
+        return simplify(u+v-u*v*p.conjugate())
+    assert all(reflect(p)==p for p in [u,v]) and reflect(reflect(z))==z
+    assert simplify((z-reflect(z))/(v-u)).as_real_imag()[0]==0
+
+    # Inverse contact: on y=x^2, the tangents at -1 and 3 intersect at (1,-3).
+    assert solve(x*x-2*x-3,x)==[-1,3]
+    assert all(t*t == 2*t+3 for t in [-1,3])
+
+    # SMT 2014. Build a witness using B,D,C right at D and the two circles.
+    bd,cd = 5*(sqrt(7)+1),5*(sqrt(7)-1)
+    assert simplify(bd-cd)==10 and simplify(bd**2+cd**2)==400
+    # D=(0,0), B=(bd,0), C=(0,cd), A in the opposite quadrant.
+    B,C,D = Matrix([bd,0]),Matrix([0,cd]),Matrix([0,0])
+    coords = solve([sqrt(3)*y+bd-x,sqrt(3)*x+cd-y],[x,y])
+    A = Matrix([coords[x],coords[y]])
+    assert max(A)<0 and (B-A).dot(C-A)>0
+    assert simplify((B-A).dot(C-A)**2-3*norm2(B-A)*norm2(C-A)/4)==0
+    def second_chord(p,q):
+        # Circle through D, A, p. Parameter on line A + t(q-A).
+        w = Matrix.vstack(A.T,p.T).inv()*Matrix([norm2(A),norm2(p)])
+        return simplify(((w-2*A).dot(q-A))**2/norm2(q-A))
+    assert simplify(second_chord(B,C)-bd**2)==simplify(second_chord(C,B)-cd**2)==0
+    check("2014-smt-geometry-5",bd*cd)
+
+    # G3.9.7: all eight possible signings. Test realizability before comparing volumes.
+    counts = Counter()
+    for u,v,w in product([-F(5,2),F(5,2)],repeat=3):
+        gram = Matrix([[13,u,v],[u,13,w],[v,w,13]])
+        assert gram[:2,:2].det()>0 and gram.det()>0
+        for dot in (u,v,w):
+            assert {26-2*dot,26+2*dot}=={21,31}
+        counts[gram.det()] += 1
+    assert counts == {F(3969,2):4,1922:4}
+    m,n = sqrt(max(counts)/min(counts)).as_numer_denom()
+    check("2023-aime-i-13",m+n)
+
+    # SMT 2013. Midpoints of AB and CD lie on the vertical axis.
+    height=sqrt(25-2**2-F(7,2)**2)
+    a,b=Matrix([-2,0,0]),Matrix([2,0,0])
+    c,d=Matrix([0,F(-7,2),height]),Matrix([0,F(7,2),height])
+    assert all(norm2(p-q)==25 for p in (a,b) for q in (c,d))
+    ia,ic = (7*b+5*c+5*d)/17,(4*d+5*a+5*b)/14
+    def axis_intersection(p,q,dim):
+        t=-p[dim]/(q-p)[dim]
+        assert 0<t<1
+        point=p+t*(q-p)
+        assert point[0]==point[1]==0
+        return point[2]
+    check("2013-smt-geometry-9",axis_intersection(c,ic,1)-axis_intersection(a,ia,0))
+
+
+if __name__ == "__main__":
+    if not __debug__:
+        raise RuntimeError("Run with assertions enabled")
+    dependencies()
+    planes()
+    circle_count()
+    orientations()
+    inversion_and_space()
+    second_pass()
+    assert len(tested)==15
+    print(len(tested),"archived keys checked, including the conditional PUMaC result")

@@ -17,6 +17,9 @@ for sign in [1,-1]:
     if sign==1:
         draw("feet","Two altitudes and the line joining their feet",
              "The same five points serve both questions.",pts,"ABCA BE CD","DE",right="CDB BEC")
+        draw("retry","The original two projections",
+             "Trace the two angles in the original triangle before adding your construction.",
+             pts,"ABCA BE CD DE",right="CDB BEC")
     draw("feet-circle" if sign==1 else "obtuse","The feet lie on the circle with diameter BC",
          r"The feet lie between the vertices." if sign==1 else r"Both feet now lie beyond $A$.",
          pts, "ABCA BE CD", "DE", "BC", "" if sign==1 else "DA AE",
@@ -67,6 +70,15 @@ draw("mirror","A reflected side creates two midpoints","The dashed extension end
      dict(A=A,B=B,C=C,T=T,N=N,M=M),"ABCA AN BN","MN","TC","NT",
      right="BNA",ticks="BN,NT BM,MC")
 
+# Both senses of rotation preserve the first length.
+A,B,C,P=(0,0),(8,0),mul(deg(60),8),(3.2,2.6)
+Q,R=rotate(P,A,-60),rotate(P,A,60)
+assert close(dist(C,P),dist(B,Q)) and close(dist(B,P),dist(C,R))
+draw("fork","The two equilateral triangles on AP",
+     "Each candidate is a possible third vertex. The length to be copied is $PC$.",
+     dict(A=A,B=B,C=C,P=P,Q=Q,R=R),"ABCA AP","PB","PC","AQP ARP",
+     ticks="AP,PQ,AQ,AR,PR")
+
 # Three distances, rotated about A.
 s=sqrt(25+12*sqrt(3))
 A,B,C=(0,0),(s,0),mul(deg(60),s)
@@ -98,6 +110,46 @@ draw("gap","Altitude and bisector","The two feet are close but distinct.",
      dict(A=A,B=B,C=C,H=H,T=T),"ABCA","AH","AT",right="AHB",
      lengths=[("AB","13",-1),("CA","15",-1)],prefs={"H":240,"T":300})
 
+# The unsolved diagrams contain only the givens.
+D=(10,0)
+E,F=foot(D,A,B),foot(D,A,C)
+O=lerp(A,D,.5)
+assert all(on_circle(O,dist(A,O),u) for u in (E,F))
+assert close(dist(E,F),dist(A,D)*56/65)
+draw("slide","Feet on the two sides","One possible position of $D$.",
+     dict(A=A,B=B,C=C,D=D,E=E,F=F),"ABCA ED DF","EF",right="DEB DFC")
+draw("slide-circle","One diameter changes with the base point",
+     "The chord is a fixed fraction of the moving diameter.",
+     dict(A=A,B=B,C=C,D=D,E=E,F=F,H=H),"ABCA ED DF","EF","AD","AH",
+     [(O,dist(A,O),"aux")],right="DEB DFC AHB")
+A,B,C=(0,0),(7,0),(-9,12)
+D=rotate(B,A,-90)
+E=add(D,B)
+F=rotate(C,A,90)
+G=add(F,C)
+X,Y=lerp(A,E,.5),lerp(A,G,.5)
+assert close(dist(B,C),20) and close(dist(X,Y)**2,221)
+assert close(dist(mul(rotate(Y,A,45),sqrt(2)),F),0)
+assert close(dist(mul(rotate(X,A,45),sqrt(2)),B),0)
+draw("squares","Two exterior squares","The dots mark the square centers.",
+     dict(A=A,B=B,C=C,D=D,E=E,F=F,G=G,X=X,Y=Y),"ABCA BEDA AFGC","XY")
+draw("quarter","Two rays turned together",
+     "The same turn and stretch sends $X$ to $B$ and $Y$ to $F$.",
+     dict(A=A,B=B,C=C,X=X,Y=Y,F=F),"ABCA","XY","BF","XA YA AF",
+     right="CAF",angles=[("XAB","",35),("YAF","",38)])
+A,B,H,K=(0,5),(13,7),(0,0),(13,0)
+draw("tracks","Two heights on one side of a line",
+     "The two moving points have yet to be placed.",
+     dict(A=A,B=B,H=H,K=K,L=(-2,0),M=(15,0)),"AH BK LM",
+     right="AHK BKH",lengths=[("AH","5",-1),("KB","7",-1),("HK","13",1)])
+T=(9,-7)
+P=meet(A,T,H,K)
+Q=add(P,(4,0))
+assert close(dist(B,Q),dist(P,T)) and close(dist(A,P)*dist(B,Q),875/16)
+draw("joined","A single path of length fifteen",
+     "Translation and reflection carry the segment $QB$ to $PT$.",
+     dict(A=A,B=B,H=H,K=K,P=P,Q=Q,T=T,U=(9,0)),"AH HK KB","APT","QB","TU",
+     right="AHK BKH TUK",ticks="PQ,UK")
 A,B,T,P,U=(0,3),(8,1),(8,-1),(2,0),(4,0)
 assert close(meet(A,T,P,U)[0],6)
 draw("wall","A straight path missing the allowed interval",
@@ -113,9 +165,19 @@ draw("path","The straightened three-distance path",
      dict(A=A,B=B,C=C,K=K,P=P,Q=Q),"ABCA PA PB","CPQ","QK","AK KB AQ",ticks="AP,PQ,AQ")
 O=circum(A,B,K)
 assert on_circle(O,dist(O,A),P) and dist(C,O)>dist(A,O)
+T=meet(A,B,K,C)
+assert close(dist(A,T)+dist(B,T),dist(A,B))
+assert close(dist(K,T)+dist(T,P)+dist(P,C),dist(K,C))
 draw("locus","Recover the minimizing point by a circle and a line",
-     "The arc inside the triangle and the segment $CK$ select the same point.",
-     dict(A=A,B=B,C=C,P=P,K=K),"ABCA AKB","CK","APB",circles=[(O,dist(O,A),"aux")])
+     "The ray from $K$ crosses $AB$ at $T$ before it leaves the disk at $P$.",
+     dict(A=A,B=B,C=C,P=P,K=K,T=T),"ABCA AKB","CK","APB",circles=[(O,dist(O,A),"aux")])
+# Enlarge triangle ABP for the hypothetical order, keeping the orientation.
+C=lerp(T,P,.5)
+assert close(dot(unit(sub(A,P)),unit(sub(B,P))),-.5)
+draw("order","Testing the excluded order T, C, P",
+     "Hypothetical position only. The two angles at the base would both shrink.",
+     dict(A=A,B=B,C=C,T=T,P=P),"AB APB","ACB","","PT",
+     angles=[("APB","",25)],prefs={"C":10})
 A,B,C=(0,0),(4,0),(0,3)
 K=rotate(B,A,-60)
 assert close(dist(K,C)**2,25+12*sqrt(3))
