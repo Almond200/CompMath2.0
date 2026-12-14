@@ -343,7 +343,11 @@ Substituting first also works, but the squares of $2\pm\sqrt3$ make the arithmet
     "p-umd19": {
       kind: "practice", slug: "2019-umd-hsmc-part-i-16",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The right triangles $ABE$ and $ADF$ have $AB=AD$ and hypotenuses $AE=AF$, so they are congruent (G1.2.2) and $\angle BAE=\angle DAF$. These two angles and the $60^\circ$ angle $EAF$ fill the right angle at $A$, so each is $15^\circ$. Then $BE=AB\tan15^\circ=2-\sqrt3$ and
+      solution: String.raw`The right triangles $ABE$ and $ADF$ have $AB=AD$ and hypotenuses $AE=AF$, so they are congruent (G1.2.2) and $\angle BAE=\angle DAF$. These two angles and the $60^\circ$ angle $EAF$ fill the right angle at $A$, so each is $15^\circ$ ({{ref:fig:square-equi}}).
+
+{{fig:square-equi}}
+
+Then $BE=AB\tan15^\circ=2-\sqrt3$ and
 $$AE^2=1+\left(2-\sqrt3\right)^2=8-4\sqrt3.$$
 The area of the equilateral triangle is $\frac{\sqrt3}4AE^2=2\sqrt3-3$: choice (A).`
     },
@@ -675,7 +679,11 @@ using {{ref:thm-pyth}}. Finally $\frac{1-\cos\theta}{\sin\theta}=\frac1{\sin\the
       answer: "12", prompt: "Enter the integer.",
       solution: String.raw`__The angle.__ The right triangles $ABE$ and $ADF$ have $AB=AD$ and $AE=AF$, so they are congruent and $\angle BAE=\angle DAF=\frac{90^\circ-60^\circ}2=15^\circ$.
 
-__The small square.__ Its vertex on $\overline{AE}$ is the one opposite $B$. Put $B$ at the origin with $A=(0,1)$ and $C=(1,0)$; that vertex is $P=(s,s)$. The horizontal distance from $A$ to $P$ is $s$ and the vertical drop is $1-s$, so in the right triangle with hypotenuse $AP$,
+__The small square.__ Its vertex on $\overline{AE}$ is the one opposite $B$. Put $B$ at the origin with $A=(0,1)$ and $C=(1,0)$; that vertex is $P=(s,s)$ ({{ref:fig:square-small}}).
+
+{{fig:square-small}}
+
+The horizontal distance from $A$ to $P$ is $s$ and the vertical drop is $1-s$, so in the right triangle with hypotenuse $AP$,
 $$\frac s{1-s}=\tan15^\circ=2-\sqrt3.$$
 So $s\left(3-\sqrt3\right)=2-\sqrt3$ and
 $$s=\frac{2-\sqrt3}{3-\sqrt3}=\frac{\left(2-\sqrt3\right)\left(3+\sqrt3\right)}6=\frac{3-\sqrt3}6.$$

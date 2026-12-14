@@ -330,8 +330,10 @@ The sixty-one nested sums were never evaluated. The first step was to say what o
     "ex-aime89": {
       kind: "example", slug: "1989-aime-2",
       title: "Polygons as subsets",
-      solution: String.raw`Points on a circle are in convex position, so any $3$ or more of them, joined in order around the circle, form a convex polygon with exactly those vertices. Different sets of points give polygons with different vertex sets. So the polygons correspond to the subsets of size at least $3$:
-$$\begin{aligned}2^{10}-\binom{10}0-\binom{10}1-\binom{10}2&=1024-1-10-45\\&=968.\end{aligned}$$`
+      solution: String.raw`Points on a circle are in convex position, so any $3$ or more of them, joined in order around the circle, form a convex polygon with exactly those vertices ({{ref:fig:circle-polygon}}). Different sets of points give polygons with different vertex sets. So the polygons correspond to the subsets of size at least $3$:
+$$\begin{aligned}2^{10}-\binom{10}0-\binom{10}1-\binom{10}2&=1024-1-10-45\\&=968.\end{aligned}$$
+
+{{fig:circle-polygon}}`
     },
     "ex-amc10": {
       kind: "example", slug: "2010-amc-10a-22",
@@ -405,7 +407,9 @@ so $x=780-173=607$.`
     "p-amc23": {
       kind: "practice", slug: "2023-amc-10a-6",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Count how often each vertex value enters the value of the cube. A vertex lies on $3$ faces, and on each of them it is an endpoint of $2$ of the face's $4$ edges. So it is counted $3\cdot2=6$ times, and the value of the cube is $6\cdot21=126$, (D).`
+      solution: String.raw`Count how often each vertex value enters the value of the cube. A vertex lies on $3$ faces, and on each of them it is an endpoint of $2$ of the face's $4$ edges ({{ref:fig:cube-vertex}}). So it is counted $3\cdot2=6$ times, and the value of the cube is $6\cdot21=126$, (D).
+
+{{fig:cube-vertex}}`
     },
     "p-umd12": {
       kind: "practice", slug: "2012-umd-hsmc-part-i-14",
@@ -473,9 +477,11 @@ since the lower indices add to $29$. So the numerator is $\binom{60}{29}-20\bino
     "p-amc03": {
       kind: "practice", slug: "2003-amc-12a-22",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Each step raises $x+y$ for $A$ by $1$ and lowers it for $B$ by $1$; they start at $0$ and $12$, so they can meet only after $6$ steps each. Then $A$ is at $(k,6-k)$ and $B$, after $j$ steps left, at $(5-j,1+j)$; they meet when $j=5-k$, for $k=0,\dots,5$. So the probability is
+      solution: String.raw`Each step raises $x+y$ for $A$ by $1$ and lowers it for $B$ by $1$; they start at $0$ and $12$, so they can meet only after $6$ steps each ({{ref:fig:meet-paths}}). Then $A$ is at $(k,6-k)$ and $B$, after $j$ steps left, at $(5-j,1+j)$; they meet when $j=5-k$, for $k=0,\dots,5$. So the probability is
 $$\sum_{k=0}^{5}\frac{\binom6k}{2^6}\cdot\frac{\binom6{5-k}}{2^6}=\frac{\binom{12}5}{4096}=\frac{792}{4096}\approx0.193.$$
-The closest choice is $0.20$, (C).`
+The closest choice is $0.20$, (C).
+
+{{fig:meet-paths}}`
     },
     "p-amc21": {
       kind: "practice", slug: "2021-spring-amc-12a-15",
@@ -488,8 +494,10 @@ Without the empty group there are $4095$, with remainder $95$, (D).`
       kind: "practice", slug: "2007-hmmt-february-combinatorics-5",
       hints: [String.raw`Once the rows and the columns used are known, how many choices are left?`],
       answer: "12869", prompt: "Enter the integer answer.",
-      solution: String.raw`Suppose $k$ squares are chosen, in different rows and columns. If one is below another, it may not be to its left, so it is to its right. So going up the rows, the columns move left. Hence the chosen rows and columns determine the squares: the lowest row gets the rightmost column, and so on. Conversely, any $k$ rows and $k$ columns, matched this way, give an allowed choice. So the answer is
-$$\sum_{k=1}^{8}\binom8k^2=\binom{16}8-1=12869.$$`
+      solution: String.raw`Suppose $k$ squares are chosen, in different rows and columns. If one is below another, it may not be to its left, so it is to its right. So going up the rows, the columns move left. Hence the chosen rows and columns determine the squares: the lowest row gets the rightmost column, and so on ({{ref:fig:staircase}}). Conversely, any $k$ rows and $k$ columns, matched this way, give an allowed choice. So the answer is
+$$\sum_{k=1}^{8}\binom8k^2=\binom{16}8-1=12869.$$
+
+{{fig:staircase}}`
     },
     "c-square": {
       kind: "checkpoint",
@@ -511,7 +519,9 @@ $$\sum_{k=1}^{8}\binom8k^2=\binom{16}8-1=12869.$$`
 
 - $j=0$ or $6$: one pattern each. $j=1$ or $5$: one pattern each.
 - $j=2$: the black edges are $1$, $2$ or $3$ places apart: $3$ patterns. $j=4$ is the same with the colors swapped: $3$.
-- $j=3$: there are $\binom63=20$ colorings. Three black edges in a row, the pattern BBOBOO and its mirror image BBOOBO each have $6$ rotations, all different. That accounts for $18$. The alternating BOBOBO is fixed by a turn of two places and has only $2$ rotations, for $20$ in all. So there are $4$ patterns.
+- $j=3$: there are $\binom63=20$ colorings. Three black edges in a row, the pattern BBOBOO and its mirror image BBOOBO each have $6$ rotations, all different. That accounts for $18$. The alternating BOBOBO is fixed by a turn of two places and has only $2$ rotations, for $20$ in all. So there are $4$ patterns ({{ref:fig:hex-colorings}}).
+
+{{fig:hex-colorings}}
 
 The total is $1+1+3+4+3+1+1=14$. The mirror-image patterns count separately because flips are not allowed.`
     },
@@ -520,36 +530,44 @@ The total is $1+1+3+4+3+1+1=14$. The mirror-image patterns count separately beca
       title: "Separating the symmetric configurations",
       solution: String.raw`There are $\binom{49}2=1176$ schemes and $4$ rotations. Find the schemes that some rotation other than the identity fixes.
 
-A quarter turn moves every square except the center around a cycle of $4$ squares. A set of $2$ squares that it fixes would be made of such cycles and the center, which is impossible. A half turn fixes a scheme exactly when the two yellow squares are symmetric about the center. The $48$ other squares form $24$ such pairs, so $24$ schemes. A half turn fixes each of them, so the four rotations give only $2$ schemes, and they form $12$ classes of $2$.
+A quarter turn moves every square except the center around a cycle of $4$ squares ({{ref:fig:board7}}). A set of $2$ squares that it fixes would be made of such cycles and the center, which is impossible. A half turn fixes a scheme exactly when the two yellow squares are symmetric about the center. The $48$ other squares form $24$ such pairs, so $24$ schemes. A half turn fixes each of them, so the four rotations give only $2$ schemes, and they form $12$ classes of $2$.
+
+{{fig:board7}}
 
 No rotation other than the identity fixes the other $1176-24=1152$ schemes. They form classes of $4$, by {{ref:thm-classes}} applied to them alone: $288$ classes. The answer is $12+288=300$.`
     },
     "ex-ajhsme90": {
       kind: "example", slug: "1990-ajhsme-25",
       title: "Casework by shape",
-      solution: String.raw`The $3\times3$ grid has $8$ motions, $4$ turns and $4$ flips, and $\binom92=36$ ways to shade two squares; $36/8$ is not a whole number. Sort the squares into the center, the $4$ corners and the $4$ edge squares, and the pairs by kind.
+      solution: String.raw`The $3\times3$ grid has $8$ motions, $4$ turns and $4$ flips, and $\binom92=36$ ways to shade two squares; $36/8$ is not a whole number. Sort the squares into the center, the $4$ corners and the $4$ edge squares, and the pairs by kind ({{ref:fig:grid-pairs}} shows one shading of each class).
 
 - Center and corner: $4$ pairs, $1$ pattern. Center and edge: $4$ pairs, $1$ pattern.
 - Two corners: on a common side ($4$ pairs) or opposite ($2$ pairs): $2$ patterns.
 - Two edges: opposite ($2$) or at a right angle ($4$): $2$ patterns.
 - Corner and edge: the edge square next to the corner ($8$ pairs) or not ($8$ pairs). The flip in the diagonal through the corner swaps the two edge squares of each kind, so $2$ patterns.
 
+{{fig:grid-pairs}}
+
 That is $1+1+2+2+2=8$ patterns, (C), and the pairs add up to $4+4+6+6+16=36$, so none was missed.`
     },
     "p-hmmt00": {
       kind: "practice", slug: "2000-hmmt-february-advanced-topics-1",
       answer: "2", prompt: "Enter the integer answer.",
-      solution: String.raw`There are $4!=24$ colorings and $12$ rotations: any face can be turned to the bottom, and then turned in $3$ ways. A rotation other than the identity moves some face to another, and with four different colors that changes the coloring. So no coloring is fixed, and by {{ref:thm-classes}} there are $24/12=2$ classes.`
+      solution: String.raw`There are $4!=24$ colorings and $12$ rotations: any face can be turned to the bottom, and then turned in $3$ ways ({{ref:fig:tetra-turn}}). A rotation other than the identity moves some face to another, and with four different colors that changes the coloring. So no coloring is fixed, and by {{ref:thm-classes}} there are $24/12=2$ classes.
+
+{{fig:tetra-turn}}`
     },
     "p-amc18": {
       kind: "practice", slug: "2018-amc-10a-20",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A symmetric code gives the same color to any two squares that one of the $8$ motions carries one to the other. So it is a choice of color for each class of squares. Measured from the center, a square has coordinates $(x,y)$ with $|x|,|y|\le3$. Each class contains exactly one square with $0\le y\le x\le3$, and there are $10$ of these. Every choice of colors on the $10$ classes is symmetric, so there are $2^{10}$ symmetric colorings. Removing the all-black and all-white ones leaves $1022$, (B).`
+      solution: String.raw`A symmetric code gives the same color to any two squares that one of the $8$ motions carries one to the other. So it is a choice of color for each class of squares. Measured from the center, a square has coordinates $(x,y)$ with $|x|,|y|\le3$. Each class contains exactly one square with $0\le y\le x\le3$, and there are $10$ of these ({{ref:fig:scan-classes}}). Every choice of colors on the $10$ classes is symmetric, so there are $2^{10}$ symmetric colorings. Removing the all-black and all-white ones leaves $1022$, (B).
+
+{{fig:scan-classes}}`
     },
     "p-amc07b": {
       kind: "practice", slug: "2007-amc-12b-16",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Sort by the colors used on the four faces. Any two faces of a tetrahedron share an edge, and a rotation can carry any face to any other face.
+      solution: String.raw`Sort by the colors used on the four faces. Any two faces of a tetrahedron share an edge, and a rotation can carry any face to any other face ({{ref:fig:tetra-turn}}).
 - One color on all four faces: $3$ patterns.
 - One color on three faces and another on one: the odd face can be turned to the bottom, so the pattern depends only on the two colors, $3\cdot2=6$ patterns.
 - Two colors on two faces each: one pattern for each pair of colors, $3$.
@@ -658,7 +676,7 @@ $$\begin{aligned}&\frac{7!}6+\frac{7!}{3\cdot2\cdot2!}+\frac{7!}{3\cdot2^2\cdot2
     "r-amc07": {
       kind: "practice", slug: "2007-amc-10a-11",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Add the six face sums. Each vertex lies on $3$ faces, so the total is $3(1+2+\cdots+8)=108$, and each face sum is $108/6=18$, (C).`
+      solution: String.raw`Add the six face sums. Each vertex lies on $3$ faces ({{ref:fig:cube-vertex}}), so the total is $3(1+2+\cdots+8)=108$, and each face sum is $108/6=18$, (C).`
     },
     "r-amc09": {
       kind: "practice", slug: "2009-amc-8-21",
@@ -683,7 +701,9 @@ $$\begin{aligned}&\frac{7!}6+\frac{7!}{3\cdot2\cdot2!}+\frac{7!}{3\cdot2^2\cdot2
     "r-amc16": {
       kind: "practice", slug: "2016-amc-10a-18",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Each face sums to $18$. Let $x,y,z$ be the neighbors of the vertex labeled $8$, let $p,q,r$ be the three vertices two edges away, and let $w$ be the opposite vertex. Name them so that the faces at $8$ are $\{8,x,y,r\}$, $\{8,y,z,p\}$ and $\{8,z,x,q\}$. Adding these three face equations gives $2(x+y+z)+(p+q+r)=30$. With $x+y+z+p+q+r+w=28$, this gives $x+y+z=w+2$.
+      solution: String.raw`Each face sums to $18$. Let $x,y,z$ be the neighbors of the vertex labeled $8$, let $p,q,r$ be the three vertices two edges away, and let $w$ be the opposite vertex. Name them so that the faces at $8$ are $\{8,x,y,r\}$, $\{8,y,z,p\}$ and $\{8,z,x,q\}$ ({{ref:fig:cube-labels}}). Adding these three face equations gives $2(x+y+z)+(p+q+r)=30$. With $x+y+z+p+q+r+w=28$, this gives $x+y+z=w+2$.
+
+{{fig:cube-labels}}
 
 If $w=1$, then $x+y+z=3$, which is impossible. If $1$ is one of $p,q,r$, say $r=1$, then $x+y=9$ and $z=w-7$, which is impossible. So $1$ is next to $8$, say $x=1$. Then $y+r=9$ and $z+q=9$, and the remaining pair also has $p+w=9$. So $\{y,r\}$, $\{z,q\}$ and $\{p,w\}$ are the pairs $\{2,7\}$, $\{3,6\}$ and $\{4,5\}$ in some order. The face $\{8,y,z,p\}$ needs $y+z+p=10$, using one number from each pair, and only $2+3+5$ works. So $y,z,p$ are $2,3,5$ in any of $3!=6$ orders, and the rest follow.
 

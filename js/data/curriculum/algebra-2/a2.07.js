@@ -377,7 +377,9 @@ The left arm of the upside-down V has slope $1$ and passes through $(2,5)$; its 
 $$b=5+(a-2)=3+(8-a),$$
 so $a=4$ and $b=7$. On the V the slopes are $-1$ and $1$: $d=5-(c-2)=3-(8-c)$, so $c=6$ and $d=1$. Then $a+c=10$: choice (C).
 
-The four arms between the two points form a rectangle with sides of slopes $\pm1$, whose opposite corners are $(2,5)$ and $(8,3)$, and $(a,b)$ and $(c,d)$. The diagonals of a rectangle bisect each other, so $a+c=2+8$ directly.`
+The four arms between the two points form a rectangle with sides of slopes $\pm1$, whose opposite corners are $(2,5)$ and $(8,3)$, and $(a,b)$ and $(c,d)$. The diagonals of a rectangle bisect each other, so $a+c=2+8$ directly ({{ref:fig:two-vees}}).
+
+{{fig:two-vees}}`
     },
     "c-median": {
       kind: "checkpoint",
@@ -397,7 +399,9 @@ The least value is $49$: choice (A).`
     "p-hmmt18": {
       kind: "practice", slug: "2018-hmmt-february-algebra-and-number-theory-1",
       answer: "18", prompt: "Enter the value.",
-      solution: String.raw`The function $S(x)=|x-20|+|x+18|$ has slope $-2$ for $x<-18$, is constant $38$ on $[-18,20]$, and has slope $2$ for $x>20$. Then $D(x)=S(x)-(x+c)$ has slopes $-3$, $-1$ and $1$ on the three pieces, so it decreases up to $x=20$ and increases after. It has exactly one zero when its least value $D(20)=38-20-c$ is $0$, and none or two otherwise. So $c=18$: the line $y=x+18$ passes through the corner $(20,38)$.`
+      solution: String.raw`The function $S(x)=|x-20|+|x+18|$ has slope $-2$ for $x<-18$, is constant $38$ on $[-18,20]$, and has slope $2$ for $x>20$. Then $D(x)=S(x)-(x+c)$ has slopes $-3$, $-1$ and $1$ on the three pieces, so it decreases up to $x=20$ and increases after. It has exactly one zero when its least value $D(20)=38-20-c$ is $0$, and none or two otherwise. So $c=18$: the line $y=x+18$ passes through the corner $(20,38)$ ({{ref:fig:corner-line}}).
+
+{{fig:corner-line}}`
     },
     "p-aime83": {
       kind: "practice", slug: "1983-aime-2",
@@ -412,12 +416,16 @@ The least value is $49$: choice (A).`
 - If $y>1$, then $x<0$ and $|x|-|y|=(3y-3)-y=2y-3=\pm1$, so $y=2$ (the value $y=1$ is excluded): the point $(-3,2)$.
 - If $y<0$, then $x>3$ and $|x|-|y|=3-2y>3$, never $\pm1$.
 
-Three pairs: choice (C).`
+Three pairs: choice (C). {{ref:fig:eight-rays}} shows the three points on the graph of the second equation.
+
+{{fig:eight-rays}}`
     },
     "p-amc23": {
       kind: "practice", slug: "2023-amc-10b-13",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Replacing $x$ by $-x$, or $y$ by $-y$, does not change the inequality, so the region is symmetric in both axes, and its area is four times the area of its part in the first quadrant ({{ref:thm-absgraph}}, part 2). There the inequality is $|x-1|+|y-1|\le1$: the points within taxicab distance $1$ of $(1,1)$. That is the square with vertices $(0,1)$, $(1,0)$, $(2,1)$, $(1,2)$, whose diagonals have length $2$, so its area is $\frac{2\cdot2}2=2$; it lies in the first quadrant. The total area is $8$: choice (B).`
+      solution: String.raw`Replacing $x$ by $-x$, or $y$ by $-y$, does not change the inequality, so the region is symmetric in both axes, and its area is four times the area of its part in the first quadrant ({{ref:thm-absgraph}}, part 2). There the inequality is $|x-1|+|y-1|\le1$: the points within taxicab distance $1$ of $(1,1)$. That is the square with vertices $(0,1)$, $(1,0)$, $(2,1)$, $(1,2)$, whose diagonals have length $2$, so its area is $\frac{2\cdot2}2=2$; it lies in the first quadrant. The total area is $8$: choice (B). The region is drawn in {{ref:fig:four-squares}}.
+
+{{fig:four-squares}}`
     },
     "c-evalfl": {
       kind: "checkpoint",
@@ -660,7 +668,9 @@ choice (E).`
 - $|x|+|y|=3$: the parabola passes through the three vertices $(0,3)$ and $(\pm3,0)$. On the upper sides, $3-|x|=3-\frac{x^2}3$ gives $|x|=0$ or $3$; on the lower sides, $|x|-3=3-\frac{x^2}3$ gives $x^2+3|x|-18=0$, $|x|=3$. Three points.
 - $|x|+|y|=5$: on the upper sides $5-|x|=3-\frac{x^2}3$ gives $x^2-3|x|+6=0$, with no real root; on the lower sides $|x|-5=3-\frac{x^2}3$ gives $x^2+3|x|-24=0$, $|x|=\frac{-3+\sqrt{105}}2$, and there $y=|x|-5<0$, as needed. Two points.
 
-Five in all: choice (D).`
+Five in all: choice (D), as {{ref:fig:parabola-squares}} shows.
+
+{{fig:parabola-squares}}`
     },
     "r-amc03": {
       kind: "practice", slug: "2003-amc-12b-24",
@@ -722,7 +732,9 @@ If $0\le f<\frac12$, then $0\le2f<1$ and $\frac12\le f+\frac12<1$, so both floor
       answer: "57", prompt: "Enter the integer answer.",
       solution: String.raw`Let $g(x)=\big|20|x|-x^2\big|$, an even function. For $x\ge0$ it is $|x(20-x)|$: a hump rising from $0$ to $100$ at $x=10$ and back to $0$ at $x=20$, then rising without bound ({{ref:thm-absgraph}}). So $g(x)=v$ has no solution for $v<0$, $3$ for $v=0$, $6$ for $0<v<100$, $4$ for $v=100$, and $2$ for $v>100$.
 
-The equation says $g(x)=c+21$ or $g(x)=c-21$, two different values. Each gives at most $6$ solutions, so $12$ solutions need $6$ from each: $0<c-21$ and $c+21<100$, that is, $21<c<79$. That is $57$ integers.`
+The equation says $g(x)=c+21$ or $g(x)=c-21$, two different values. Each gives at most $6$ solutions, so $12$ solutions need $6$ from each: $0<c-21$ and $c+21<100$, that is, $21<c<79$. That is $57$ integers. {{ref:fig:hump}} shows the two levels for $c=50$.
+
+{{fig:hump}}`
     },
     "ch-amc14": {
       kind: "practice", slug: "2014-amc-12a-24",

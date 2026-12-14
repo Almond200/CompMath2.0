@@ -633,7 +633,9 @@ __The product.__ So the sum is $-\frac{(x-y)(y-z)(z-x)}{xyz}$, which is minus th
       title: "A sign chart with many multiplicities",
       solution: String.raw`On $(10,\infty)$, $P$ is positive. Moving left across $k$, the sign changes exactly when the multiplicity $k$ is odd ({{ref:thm-mult}}). So the signs on $(10,\infty)$, $(9,10)$, $(8,9)$, $\dots$, $(1,2)$, $(-\infty,1)$ are
 $$+,\ +,\ -,\ -,\ +,\ +,\ -,\ -,\ +,\ +,\ -.$$
-Six intervals are positive: choice (C).`
+Six intervals are positive: choice (C). {{ref:fig:signs}} shows the signs on the number line.
+
+{{fig:signs}}`
     },
     "ex-amc12a10": {
       kind: "example", slug: "2010-amc-12a-21",
@@ -642,7 +644,9 @@ Six intervals are positive: choice (C).`
 
 __Compare coefficients.__ $\left(x^3+Ax^2+Bx+C\right)^2=x^6+2Ax^5+\left(A^2+2B\right)x^4+(2C+2AB)x^3+\dots$. So $A=-5$, $25+2B=29$ gives $B=2$, and $2C-20=-4$ gives $C=8$.
 
-__The roots.__ $x^3-5x^2+2x+8=(x+1)(x-2)(x-4)$. The largest is $4$: choice (A).`
+__The roots.__ $x^3-5x^2+2x+8=(x+1)(x-2)(x-4)$. The largest is $4$: choice (A). Expanding the square gives $a=-76$, $b=-32$, $c=-64$; {{ref:fig:touch-line}} shows the graph resting on the line at the three double roots.
+
+{{fig:touch-line}}`
     },
     "p-lehigh04b": {
       kind: "practice", slug: "2004-lehigh-math-contest-21",
@@ -861,7 +865,9 @@ __Check the branch.__ Squaring can add solutions, so check: at $x=\frac{1+\sqrt5
 
 __The third intersections.__ Line $AB$ is $y=5x-6$, and $x^2-5x+6=(x-2)(x-3)$. So
 $$\begin{aligned}&f(x)-(5x-6)\\&\quad=(x-2)(x-3)\left(1+c(x-4)\right),\end{aligned}$$
-and $D$ has $x=4-\frac1c$. Likewise line $AC$ ($y=6x-8$) gives $E$ at $x=3-\frac1c$, and line $BC$ ($y=7x-12$) gives $F$ at $x=2-\frac1c$.
+and $D$ has $x=4-\frac1c$. Likewise line $AC$ ($y=6x-8$) gives $E$ at $x=3-\frac1c$, and line $BC$ ($y=7x-12$) gives $F$ at $x=2-\frac1c$ ({{ref:fig:chords}} shows the case found below).
+
+{{fig:chords}}
 
 __Solve.__ $9-\frac3c=24$ gives $c=-\frac15$, and $f(0)=c(-2)(-3)(-4)=-24c=\frac{24}5$: choice (D).`
     }
