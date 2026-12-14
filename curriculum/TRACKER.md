@@ -2,7 +2,7 @@
 
 # Chapter tracker
 
-One row per chapter of the new curriculum (137). Update a row whenever a chapter changes stage, in the same commit as the work. `python3 tools/curriculum/build-curriculum.py --check` fails if a chapter has no row.
+One row per chapter of the new curriculum (139). Update a row whenever a chapter changes stage, in the same commit as the work. `python3 tools/curriculum/build-curriculum.py --check` fails if a chapter has no row.
 
 ## Stages
 
@@ -122,20 +122,22 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Geometry III — Advanced Geometric Problem Solving
 
-[Volume file](books/geometry-3/README.md) · 10 chapters · 55 concept sections
+[Volume file](books/geometry-3/README.md) · 12 chapters · 81 concept sections
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
-| [G3.1](books/geometry-3/G3.01-auxiliary-constructions-and-strategic-angle-chasing.md) | Auxiliary Constructions and Strategic Angle Chasing | Proposed | 6 | S0 | 1 second-pass extension |
-| [G3.2](books/geometry-3/G3.02-advanced-triangle-configurations-and-metric-relations.md) | Advanced Triangle Configurations and Metric Relations | Proposed | 6 | S0 |  |
-| [G3.3](books/geometry-3/G3.03-advanced-circle-configurations-and-radical-axes.md) | Advanced Circle Configurations and Radical Axes | Proposed | 6 | S0 | Has a teaching sequence |
-| [G3.4](books/geometry-3/G3.04-spiral-similarity-rotations-and-homothety.md) | Spiral Similarity, Rotations and Homothety | Proposed | 5 | S0 | Audit refinement 4 |
-| [G3.5](books/geometry-3/G3.05-advanced-trigonometric-geometry.md) | Advanced Trigonometric Geometry | Proposed | 5 | S0 |  |
-| [G3.6](books/geometry-3/G3.06-advanced-coordinate-geometry-loci-and-conics.md) | Advanced Coordinate Geometry, Loci and Conics | Proposed | 6 | S0 | 1 second-pass extension; Audit refinement 3 |
-| [G3.7](books/geometry-3/G3.07-vector-barycentric-and-complex-geometry.md) | Vector, Barycentric and Complex Geometry | Proposed | 5 | S0 |  |
-| [G3.8](books/geometry-3/G3.08-inversion-and-selected-advanced-circle-transformations.md) | Inversion and Selected Advanced Circle Transformations | Proposed | 5 | S0 |  |
-| [G3.9](books/geometry-3/G3.09-advanced-solid-geometry-and-spatial-reasoning.md) | Advanced Solid Geometry and Spatial Reasoning | Proposed | 7 | S0 | 1 second-pass extension; Audit refinement 5 |
-| [G3.10](books/geometry-3/G3.10-geometric-synthesis-late-aime-and-beyond.md) | Geometric Synthesis: Late AIME and Beyond | Proposed | 4 | S0 |  |
+| [G3.1](books/geometry-3/G3.01-auxiliary-constructions-and-strategic-angle-chasing.md) | Auxiliary Constructions and Strategic Angle Chasing | Proposed | 6 | S4 | [packet](packets/G3.1.md) · changed-bound Practice and delayed Review in preview · [CR-11 review](G3-ARCHITECTURE.md) |
+| [G3.2](books/geometry-3/G3.02-advanced-triangle-configurations-and-metric-relations.md) | Advanced Triangle Configurations and Metric Relations | Proposed | 7 | S0 | Earlier branch draft held for revision · [CR-11 review](G3-ARCHITECTURE.md) |
+| [G3.3](books/geometry-3/G3.03-advanced-circle-configurations-and-radical-axes.md) | Advanced Circle Configurations and Radical Axes | Proposed | 9 | S0 | Provisional notes only · [CR-11 review](G3-ARCHITECTURE.md) |
+| [G3.4](books/geometry-3/G3.04-spiral-similarity-rotations-and-homothety.md) | Spiral Similarity and Advanced Transformation Geometry | Proposed | 6 | S0 | Direct and indirect similarities · [CR-11 review](G3-ARCHITECTURE.md) |
+| [G3.5](books/geometry-3/G3.05-advanced-trigonometric-geometry.md) | Advanced Trigonometric Geometry | Proposed | 6 | S0 | Trigonometric networks · [CR-11 review](G3-ARCHITECTURE.md) |
+| [G3.6](books/geometry-3/G3.06-advanced-coordinate-geometry-loci-and-conics.md) | Advanced Coordinate Geometry, Loci and Conics | Proposed | 8 | S0 | Contact, projection and restricted families · [CR-11 review](G3-ARCHITECTURE.md) |
+| [G3.7](books/geometry-3/G3.07-affine-vector-and-barycentric-geometry.md) | Affine, Vector and Barycentric Geometry | Proposed | 6 | S0 | Affine incidence and metric · [CR-11 review](G3-ARCHITECTURE.md) |
+| [G3.8](books/geometry-3/G3.08-complex-geometry.md) | Complex Geometry | Proposed | 6 | S0 | Complex geometry and normalization · [CR-11 review](G3-ARCHITECTURE.md) |
+| [G3.9](books/geometry-3/G3.09-inversion-and-selected-advanced-circle-transformations.md) | Inversion and Selected Advanced Circle Transformations | Proposed | 6 | S0 | Inversion with reconstruction · [CR-11 review](G3-ARCHITECTURE.md) |
+| [G3.10](books/geometry-3/G3.10-geometric-optimization-and-inequalities.md) | Geometric Optimization and Inequalities | Proposed | 9 | S0 | Support, contacts and attainability · [CR-11 review](G3-ARCHITECTURE.md) |
+| [G3.11](books/geometry-3/G3.11-advanced-solid-geometry-and-spatial-reasoning.md) | Advanced Solid Geometry and Spatial Reasoning | Proposed | 8 | S0 | Gram feasibility and prismatoid volume · [CR-11 review](G3-ARCHITECTURE.md) |
+| [G3.12](books/geometry-3/G3.12-geometric-synthesis.md) | Geometric Synthesis | Proposed | 4 | S0 | Unlabeled cross-chapter synthesis · [CR-11 review](G3-ARCHITECTURE.md) |
 
 ## Number Theory I — Integers, Divisibility and Remainders
 

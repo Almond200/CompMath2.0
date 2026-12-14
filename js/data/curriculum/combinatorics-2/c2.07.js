@@ -473,7 +473,9 @@ __A path.__ The boundary of a staircase, from the top-left corner of the board t
       kind: "example",
       title: "Triangulations of a hexagon",
       problem: String.raw`A __triangulation__ of a convex polygon divides it into triangles by diagonals that do not cross. In how many ways can a convex hexagon be triangulated?`,
-      solution: String.raw`__A first piece.__ Number the vertices $1,2,\dots,m$ of a convex $m$-gon. In a triangulation, the side from $m$ to $1$ lies in exactly one triangle; let its third vertex be $k$, with $2\le k\le m-1$. That triangle cuts off the polygon $1,2,\dots,k$ on one side and the polygon $k,k+1,\dots,m$ on the other, and the rest of the triangulation is a triangulation of each. Here a "polygon" with two vertices is just a side, with one (empty) triangulation.
+      solution: String.raw`__A first piece.__ Number the vertices $1,2,\dots,m$ of a convex $m$-gon. In a triangulation, the side from $m$ to $1$ lies in exactly one triangle; let its third vertex be $k$, with $2\le k\le m-1$. That triangle cuts off the polygon $1,2,\dots,k$ on one side and the polygon $k,k+1,\dots,m$ on the other, and the rest of the triangulation is a triangulation of each ({{ref:fig:triang}}). Here a "polygon" with two vertices is just a side, with one (empty) triangulation.
+
+{{fig:triang}}
 
 __The recurrence.__ With $T_m$ the number of triangulations of an $m$-gon and $T_2=1$, the first piece gives $T_m=\sum_{k=2}^{m-1}T_k\,T_{m+1-k}$. Write $t_n=T_{n+2}$. Then $t_0=1$ and, putting $k=i+2$,
 $$t_{n+1}=T_{n+3}=\sum_{i=0}^{n}T_{i+2}T_{n+2-i}=\sum_{i=0}^{n}t_i\,t_{n-i}.$$
@@ -484,8 +486,11 @@ The triangle on a fixed side plays the part of the first return: it splits the o
     "ex-pumac22": {
       kind: "example", slug: "2022-pumac-division-a-combinatorics-6",
       title: "Paths with level steps",
-      solution: String.raw`__All paths.__ A path of the elevator is a sequence of $8$ moves up, down or level that never goes below the lowest floor and ends there. Delete the level moves: what is left is a mountain range of up and down moves, a Dyck path in the mountain picture. So choose which $2k$ of the $8$ seconds are moves, in $\binom8{2k}$ ways, and a Dyck path of semilength $k$ for them, in $C_k$ ways:
+      solution: String.raw`__All paths.__ A path of the elevator is a sequence of $8$ moves up, down or level that never goes below the lowest floor and ends there. Delete the level moves: what is left is a mountain range of up and down moves, a Dyck path in the mountain picture ({{ref:fig:motzkin}}). So choose which $2k$ of the $8$ seconds are moves, in $\binom8{2k}$ ways, and a Dyck path of semilength $k$ for them, in $C_k$ ways:
 $$\begin{aligned}\sum_{k=0}^{4}\binom{8}{2k}C_k&=1+28\cdot1+70\cdot2+28\cdot5+1\cdot14\\&=323.\end{aligned}$$
+
+{{fig:motzkin}}
+
 (These are the __Motzkin numbers__; they begin $1,1,2,4,9$, and are not the Catalan numbers.)
 
 __No stops.__ A path with no level move is a Dyck path of semilength $4$: $C_4=14$. Every path is equally likely, so the probability is $\frac{14}{323}$, already in lowest terms ($323=17\cdot19$). The answer is $14+323=337$.`
@@ -522,7 +527,9 @@ __No stops.__ A path with no level move is a Dyck path of semilength $4$: $C_4=1
     "ex-aime90": {
       kind: "example", slug: "1990-aime-8",
       title: "A hidden multiset",
-      solution: String.raw`__The orders as words.__ Call the columns $A$, $B$ (three targets each) and $C$ (two). The rules say that once a column is chosen, which target in it is broken is forced (the lowest remaining one). So an order of breaking is determined by the sequence of columns chosen, a word with three $A$'s, three $B$'s and two $C$'s, and every such word is allowed.
+      solution: String.raw`__The orders as words.__ Call the columns $A$, $B$ (three targets each) and $C$ (two) ({{ref:fig:targets}}). The rules say that once a column is chosen, which target in it is broken is forced (the lowest remaining one). So an order of breaking is determined by the sequence of columns chosen, a word with three $A$'s, three $B$'s and two $C$'s, and every such word is allowed.
+
+{{fig:targets}}
 
 __Count.__ By {{ref:thm-multi}}, $\frac{8!}{3!\,3!\,2!}=560$.`
     },
@@ -572,7 +579,9 @@ The remainder is $16$.`
       kind: "example",
       title: "Moving the boundary",
       problem: String.raw`How many lattice paths from $(0,0)$ to $(6,6)$ never go more than $2$ units above the diagonal, that is, never above the line $y=x+2$?`,
-      solution: String.raw`__The line.__ A bad path touches $y=x+3$. The reflection of $(0,0)$ in that line is $(-3,3)$; the end $(6,6)$ is below the line and $(-3,3)$ above it.
+      solution: String.raw`__The line.__ A bad path touches $y=x+3$. The reflection of $(0,0)$ in that line is $(-3,3)$; the end $(6,6)$ is below the line and $(-3,3)$ above it ({{ref:fig:shift}}).
+
+{{fig:shift}}
 
 __Count.__ By {{ref:cor-shift}} with $s=2$: the bad paths run from $(-3,3)$ to $(6,6)$, with $9$ steps $R$ and $3$ steps $U$, so there are $\binom{12}3=220$ of them. The answer is $\binom{12}6-\binom{12}3=924-220=704$.
 
@@ -723,7 +732,9 @@ and $\frac{5130}{3^{10}}=\frac{190}{2187}$. So $m=190$.`
     "r-pumac18": {
       kind: "practice", slug: "2018-pumac-division-a-combinatorics-2",
       answer: "486", prompt: "Enter the number of orders.",
-      solution: String.raw`The lead $A-B$ is a walk of $\pm1$ steps that stays in $\{-2,\dots,2\}$ and returns to $0$ after $12$ votes: a walk in a strip, counted by its position (C2.6.5). Look at every second vote, when the lead is $-2$, $0$ or $2$. In two votes, $0$ goes to $\pm2$ in one way each and back to $0$ in two ways; $\pm2$ goes to itself in one way and to $0$ in one way. By symmetry write $(p,q,p)$ for the counts at $(-2,0,2)$; then $(p,q)\mapsto(p+q,\ 2p+2q)$, from $(0,1)$. So $q$ goes $1,2,6,18,54,162,486$, and after $12$ votes there are $486$ orders.`
+      solution: String.raw`The lead $A-B$ is a walk of $\pm1$ steps that stays in $\{-2,\dots,2\}$ and returns to $0$ after $12$ votes: a walk in a strip ({{ref:fig:strip}}), counted by its position (C2.6.5). Look at every second vote, when the lead is $-2$, $0$ or $2$. In two votes, $0$ goes to $\pm2$ in one way each and back to $0$ in two ways; $\pm2$ goes to itself in one way and to $0$ in one way. By symmetry write $(p,q,p)$ for the counts at $(-2,0,2)$; then $(p,q)\mapsto(p+q,\ 2p+2q)$, from $(0,1)$. So $q$ goes $1,2,6,18,54,162,486$, and after $12$ votes there are $486$ orders.
+
+{{fig:strip}}`
     },
     "r-dice": {
       kind: "practice",
@@ -773,9 +784,11 @@ so $m+n=247$.`
     "ch-aime13": {
       kind: "practice", slug: "2013-aime-ii-9",
       answer: "106", prompt: "Enter the remainder.",
-      solution: String.raw`A tiling with $k$ tiles is a composition of $7$ into $k$ parts, $\binom6{k-1}$ ways, and its coloring with all three colors used is an onto function from the $k$ tiles to the colors, $3^k-3\cdot2^k+3$ ways. So
+      solution: String.raw`A tiling with $k$ tiles is a composition of $7$ into $k$ parts, $\binom6{k-1}$ ways (cuts at $k-1$ of the $6$ gaps, {{ref:fig:cuts}}), and its coloring with all three colors used is an onto function from the $k$ tiles to the colors, $3^k-3\cdot2^k+3$ ways. So
 $$\begin{aligned}N&=\sum_{k=3}^{7}\binom6{k-1}(3^k-3\cdot2^k+3)\\&=15\cdot6+20\cdot36+15\cdot150\\&\qquad+6\cdot540+1\cdot1806=8106,\end{aligned}$$
-and the remainder is $106$.`
+and the remainder is $106$.
+
+{{fig:cuts}}`
     },
     "ch-hmmt08": {
       kind: "practice", slug: "2008-hmmt-february-combinatorics-10",

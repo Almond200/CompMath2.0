@@ -179,6 +179,29 @@ The twelve books are competition mathematics textbooks. Comprehensive coverage s
 In practice: each section's Examples are mostly contest problems or competition-style own problems; each Example says what in the problem signalled the method and, where it teaches something, compares a slow route with the efficient one. Competition orientation does not mean that every example is nonroutine: a straightforward introductory example that builds fluency with a new idea comes first wherever the idea needs it (§13). What is excluded is drill for its own sake, not a first easy example.
 
 
+### 12.1 From Geometry II to Geometry III (owner, 2026-12-14)
+
+Use the [G2 boundary map](G3-AUDIT.md) to check what readers already know. The [proposed G3 architecture](G3-ARCHITECTURE.md) gives the individual prerequisites and the evidence to collect for chapter review.
+
+Geometry II builds a toolkit and shows what each tool can do. Geometry III develops **mathematical depth** and **independent problem solving** together. Plan for both in every chapter. A high difficulty rating alone establishes neither. The aim is to solve unfamiliar, difficult problems with exact answers. Contest names indicate a rough level of difficulty. Choose freely across the archive and write original problems where they teach the idea better.
+
+**Mathematical depth.** Identify what the reader can now derive, prove or construct beyond G2. Develop a new relationship or a stronger use of a familiar one, starting with a reason to look for it. Give the argument in full where existence, order, signs, a limiting case or attainability matters. For instance, rotating a three-leg path gives a lower bound. Constructing an interior point that attains it, proving the images occur in the necessary order, and finding when a vertex takes over are the mathematical advance in G3.1.6. Proof gives the student confidence to adapt the technique when the hypotheses change. The course remains centered on problem solving.
+
+**Independent problem solving.** Identify what the reader must decide without a cue. Work backward from the target to an intermediate result worth creating. Give students room to propose a construction before revealing it in a heading, diagram or set of choices. Compare plausible routes on the same data. Show which unknowns each introduces, which conditions it uses and what change to the givens could make the other route preferable. After initial direct practice, remove the cues. Keep later problems mixed and unlabeled, with solution-only constructions in the solution.
+
+**Transfer.** Begin with an obstruction, ask for a prediction and derive the new relationship. After a direct application change a hypothesis, then remove the method cue and revisit the decision later with a different target. Record whether G2 already suffices, a new result is needed or distinct G3 methods compete. Use the [G3 assessment roles](G3-ARCHITECTURE.md#chapter-acceptance--both-tests-must-pass) to track Mixed items in the packet without revealing a technique to the reader.
+
+**Evidence in the packet.** For a direct task and a later unlabeled one, record the earliest sufficient tools and any cue that disclosed the key step. Use the [G3 reasoning rubric](G3-PILOTS.md#reading-the-work) to distinguish selection, derivation, validity and transfer. Give full credit for a sound short solution from G2. If it bypasses the new claim, use another task to assess that claim. Keep student observations separate from author predictions and automated answer checks.
+
+**Example of the progression.** G2.12 explains how a rotation joins separated lengths. In G3.1.4, decide which length to keep fixed and which two endpoints must coincide. Both senses of a turn can produce an equilateral triangle. Only one produces the chosen correspondence. Then check whether cyclicity supplies an even shorter route. In G3.1.5, the problem gives no instruction to rotate and a different representation may win.
+
+**Chapter review.** Record two answers in the authoring packet, with a specific example or problem for each.
+
+1. What can the reader now establish that G2 left out? Where is the delicate step justified?
+2. With the method hidden, what must the reader invent or choose? Where does the solution explain why that choice works well here?
+
+A chapter that only raises the difficulty of familiar exercises still needs mathematical development. A chapter that thoroughly derives new results but always announces the method still needs independent problems. Apply the same two questions to the mixed volume review.
+
 ## 13. Instructional development (owner, 2026-11-29)
 
 The books teach unfamiliar mathematics to students who will then use it alone. A chapter is not a collection of theorems, proofs and attached contest problems; it develops each important idea far enough that a student can discover it, understand why it works, and recognize it in a problem that does not name it. Concise writing is a virtue; compressed instruction is not. The aim is not length but development wherever the mathematics warrants it, and material that already teaches well is not lengthened.
@@ -287,6 +310,8 @@ Each chapter is read as a student who has read only the earlier chapters and the
 11. **Review sets that are all hard archive problems.** A Review set opens with a few problems a student who read the chapter can do, rising to the hard ones (C2.6, 7, 9, 10, 12; A2.17, 20).
 12. **Vague prerequisites.** Name the section ("A2.10.3"), not the book ("A1, A2").
 13. **Lost backslashes.** A title or caption with TeX goes in `String.raw` (JavaScript) or `r"..."` (Python figure scripts); a plain string turns `\circ` or `\to` into a control character.
+
+**Geometry III.** Check both parts of [§12.1](#121-from-geometry-ii-to-geometry-iii-owner-2026-12-14) in the packet. Read the later problems without their solutions and check that the text, diagram and hints leave the first substantial decision to the student.
 
 **Records.** The packet (changes and counts), TRACKER, `verify/` and `figures/` are updated, and every gate and `check-preview.cjs` passes.
 

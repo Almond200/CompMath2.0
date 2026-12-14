@@ -125,6 +125,8 @@ Cross-volume repeats are intended where the objective changes; G1.6/G2.8.1 and C
 
 ## 3. Decisions (owner, 2026-11-27)
 
+**Update to D2 (2026-12-14).** The owner assigned Geometry III to Codex, including the supporting files, verification and volume review. The earlier single-author notes describe the arrangement before this assignment.
+
 All twelve decisions are made. Each now governs the work; AUTHORING-STANDARD.md and TECHNICAL-CHANGES.md apply them.
 
 | # | Decision |
@@ -173,3 +175,9 @@ All twelve decisions are made. Each now governs the work; AUTHORING-STANDARD.md 
   - C2.7.2 cites the state table instead of teaching it.
   - Totals: 137 chapters and 797 sections. `check-spec.py` expects them; `build-curriculum.py --check` maps the import's file names to the renamed files.
 - **2026-12-13, faults list.** At the owner's request, AUTHORING-STANDARD.md §15.3 gains "Faults found before": the thirteen faults the A2/C2 content review found in several chapters, to avoid when writing and to look for when reviewing; §6 points to it. No curriculum text changed.
+
+- **2026-12-14, CR-11 · Geometry III architecture proposed, pending owner review.** The [audit](G3-AUDIT.md) found substantial overlap with the approved G2. The first proposal at 003e69b2 kept all ten chapter and 55 section IDs. It moved the first signed area coordinates to G3.2, centered G3.4 on spiral similarity, rebuilt G3.6 around inverse and restricted problems, and made spatial feasibility central in the original G3.9. The original G3.7 kept two linked parts. G3.10 tested new intermediate claims before timing. Each chapter must demonstrate both a mathematical and a strategic advance under §12.1. [Competition checks](G3-STRESS-TESTS.md) inform the proposal. G3.1 has targeted refinements in preview. Further drafting awaits review. No changes to G2, the frozen import or the volume counts.
+
+- **CR-11 revised after independent review · pending owner approval.** The [revised sequence and crosswalk](G3-ARCHITECTURE.md) supersede the ten-chapter allocation. The affine part stays in G3.7 and complex geometry moves to G3.8. Inversion moves to G3.9, geometric optimization occupies G3.10, spatial reasoning moves to G3.11 and synthesis to G3.12. At bfa23413 the proposal had 12 G3 chapters with 75 sections and 139 chapters with 817 sections across the shelf. Counts describe this revision and can change under review. The [expanded checks](G3-STRESS-TESTS.md#testing-the-expanded-plan) do not place problems. Preserve the frozen source, approved G2 and written G3.1. Further drafting awaits review.
+
+- **CR-11 second review · pending owner approval.** The [current proposal](G3-ARCHITECTURE.md) keeps 12 chapters and allocates 81 G3 sections, giving 139 chapters and 823 sections on this branch. G3.1 retains its section IDs and adds two original tasks. The [lesson plans](G3-PILOTS.md) are design checks only. No additional chapter has been drafted or approved.

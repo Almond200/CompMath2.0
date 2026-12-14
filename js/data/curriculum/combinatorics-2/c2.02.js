@@ -584,7 +584,9 @@ The odd part of $\varphi(n)=20=4\cdot5$ is $5$. A factor $5$ comes from $25\mid 
     "ex-chmmc14": {
       kind: "example", slug: "2014-chmmc-individual-12",
       title: "A derangement on a board",
-      solution: String.raw`Five pieces with no two in a row or column take one square in each row and each column: in row $i$, column $\sigma(i)$, for a permutation $\sigma$. The missing diagonal consists of the squares $(i,i)$, so the condition is $\sigma(i)\ne i$ for all $i$. The answer is $D_5=44$.
+      solution: String.raw`Five pieces with no two in a row or column take one square in each row and each column: in row $i$, column $\sigma(i)$, for a permutation $\sigma$. The missing diagonal consists of the squares $(i,i)$, so the condition is $\sigma(i)\ne i$ for all $i$ ({{ref:fig:board-diagonal}} shows one placement). The answer is $D_5=44$.
+
+{{fig:board-diagonal}}
 
 Nothing in the statement mentions letters or envelopes. The signal was "one per row and column": that is a permutation, and forbidden squares are forbidden values.`
     },
@@ -726,7 +728,11 @@ For $k=0,1,2$: $1\cdot3\cdot1=3$, $2\cdot3\cdot3=18$, $1\cdot1\cdot3=3$, so $24$
       answer: "80",
       solution: String.raw`A seating is a permutation $\sigma$ (person $i$ takes seat $\sigma(i)$) avoiding the twelve squares $(i,i)$ and $(i,i+1)$ of the board, with $6+1$ read as $1$. For inclusion–exclusion we need, for each $j$, the number of ways to choose $j$ forbidden squares that can be occupied together, that is, no two in one row or column. Then the other $6-j$ people sit freely: $(6-j)!$ ways.
 
-List the forbidden squares around a ring, $(1,1),(1,2),(2,2),(2,3),\dots,(6,6),(6,1)$. Two of them share a row or a column exactly when they are neighbors in the ring: $(i,i)$ and $(i,i+1)$ share row $i$, and $(i,i+1)$ and $(i+1,i+1)$ share column $i+1$. So we choose $j$ pairwise non-neighboring places on a ring of $12$. In a row of $m$ places, $k$ pairwise non-neighboring places can be chosen in $\binom{m-k+1}k$ ways: remove one unchosen place after each chosen place but the last, and any $k$ of the remaining $m-k+1$ places can be chosen freely. If the place $(1,1)$ is not used, we choose $j$ places in a row of $11$, $\binom{12-j}j$ ways. If it is used, its two neighbors are not, which leaves $j-1$ places in a row of $9$, $\binom{11-j}{j-1}$ ways. For $j=0,\dots,6$ the counts are $1,12,54,112,105,36,2$. So
+List the forbidden squares around a ring, $(1,1),(1,2),(2,2),(2,3),\dots,(6,6),(6,1)$. Two of them share a row or a column exactly when they are neighbors in the ring ({{ref:fig:menage-board}}): $(i,i)$ and $(i,i+1)$ share row $i$, and $(i,i+1)$ and $(i+1,i+1)$ share column $i+1$. So we choose $j$ pairwise non-neighboring places on a ring of $12$.
+
+{{fig:menage-board}}
+
+In a row of $m$ places, $k$ pairwise non-neighboring places can be chosen in $\binom{m-k+1}k$ ways: remove one unchosen place after each chosen place but the last, and any $k$ of the remaining $m-k+1$ places can be chosen freely. If the place $(1,1)$ is not used, we choose $j$ places in a row of $11$, $\binom{12-j}j$ ways. If it is used, its two neighbors are not, which leaves $j-1$ places in a row of $9$, $\binom{11-j}{j-1}$ ways. For $j=0,\dots,6$ the counts are $1,12,54,112,105,36,2$. So
 $$\begin{aligned}&720-12\cdot120+54\cdot24-112\cdot6\\&\quad+105\cdot2-36\cdot1+2\cdot1\\&\qquad=720-1440+1296-672\\&\qquad\quad+210-36+2=80.\end{aligned}$$`
     }
   },

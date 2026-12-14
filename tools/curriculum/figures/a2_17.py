@@ -71,6 +71,80 @@ f.length(O, Q, "R", side=1, italic=True); f.length(O, K, "a", side=-1, italic=Tr
 for X_, n, at in ((O, "O", 225), (Q, "(a, b)", 45)): f.point(X_, n, at=at)
 keep(f)
 
+# --- Added for visual problems (diagram rule, owner 2026-12-12) ---
+
+# 4. ex-amc14 (2014 AMC 12A #12): two circles meet at A and B; the minor arc AB is 30 degrees on the larger
+#    circle and 60 degrees on the smaller. Each chord is 2 r sin(theta/2), split by the perpendicular from the center.
+r = 1.0; R = r * math.sin(math.radians(30)) / math.sin(math.radians(15))
+A, B = (0.0, 0.5), (0.0, -0.5)
+c1 = (-r * math.cos(math.radians(30)), 0.0); c2 = (R * math.cos(math.radians(15)), 0.0)
+assert close(dist(c1, A), r) and close(dist(c2, A), R) and close(angle_at(c1, A, B), 60) and close(angle_at(c2, A, B), 30)
+assert close(R * R / (r * r), 2 + math.sqrt(3))
+M = (0.0, 0.0)
+f = Fig("two-circles", "Two intersecting circles, a small one on the left with center O1 and a large one on the right with center O2, crossing at A above and B below. Radii from each center to A and B make the angle 60 degrees at O1 and 30 degrees at O2. The common chord AB meets the line of centers at a right angle",
+        "The chord $AB$ seen from both centers: $60^\\circ$ at the small circle's center and $30^\\circ$ at the large one's. Each half of the isosceles triangle is a right triangle, so $AB=2r\\sin30^\\circ=2R\\sin15^\\circ$.",
+        (-2.0, 3.95, -1.25, 1.25), width=440, crop=True)
+f.circle(c1, r); f.curve(arc(c2, R, 150, 210), "given")
+f.seg(A, B, "key"); f.seg(c1, A, "aux"); f.seg(c1, B, "aux"); f.seg(c2, A, "aux"); f.seg(c2, B, "aux"); f.seg(c1, c2, "aux")
+f.right(M, c2, A, 7)
+f.angle(c1, A, B, 1, 22); f.angle_label(c1, A, B, "60°", 22)
+f.angle(c2, A, B, 1, 60, role="key2"); f.angle_label(c2, A, B, "30°", 60)
+for X_, n, at in ((A, "A", 100), (B, "B", -100), (c1, "O₁", 180), (c2, "O₂", 0)): f.point(X_, n, at=at)
+keep(f)
+
+# 5. ex-arml17 (2017 ARML Individual #4): right angle at A, AB = 5, AC = 1, so tan(angle CBA) = 1/5; D on ray AC
+#    beyond C with angle DBC = 2 theta, so angle DBA = 3 theta and AD = 5 tan 3 theta.
+th = math.atan(1 / 5)
+A, B, C = (0.0, 0.0), (5.0, 0.0), (0.0, 1.0)
+D = (0.0, 5 * math.tan(3 * th))
+assert close(D[1], 37 / 11) and close(angle_at(B, C, D), 2 * math.degrees(th)) and close(angle_at(B, A, D), 3 * math.degrees(th))
+f = Fig("triple", "A right triangle with the right angle at A, A at the lower left, B to the right with AB of length 5, and C above A with AC of length 1. The point D lies higher on the line AC, beyond C. At B, the angle CBA is theta and the angle DBC is 2 theta",
+        "$\\tan\\theta=\\frac15$ in the triangle $ABC$. The ray $BD$ turns a further $2\\theta$, so $\\angle DBA=3\\theta$ and $AD=AB\\tan3\\theta$.",
+        (-1.0, 5.8, -0.8, 3.9), width=420)
+f.seg(A, B); f.seg(A, D); f.seg(B, C); f.seg(B, D, "key"); f.right(A, B, D, 9)
+f.angle(B, A, C, 1, 120); f.angle_label(B, A, C, "θ", 120)
+f.angle(B, C, D, 2, 82, role="key2"); f.angle_label(B, C, D, "2θ", 82, n=2)
+f.length(A, B, "5", side=-1); f.length(A, C, "1", side=1)
+for X_, n, at in ((A, "A", 225), (B, "B", -30), (C, "C", 180), (D, "D", 135)): f.point(X_, n, at=at)
+keep(f)
+
+# 6. ex-amc16 (2016 AMC 10A #24): a quadrilateral in a circle of radius 200 sqrt 2 with three sides of 200. Each
+#    side of 200 cuts off an arc 2 phi with sin phi = 1/(2 sqrt 2); the fourth side cuts off 360 - 6 phi.
+Rr = 200 * math.sqrt(2); ph = math.degrees(math.asin(1 / (2 * math.sqrt(2))))
+s0 = 270 - 3 * ph
+Q = [mul(deg(s0 + 2 * ph * i), Rr / 100) for i in range(4)]
+O = (0.0, 0.0)
+for i in range(3): assert close(dist(Q[i], Q[i + 1]) * 100, 200, 1e-7)
+assert close(dist(Q[3], Q[0]) * 100, 500, 1e-7)
+f = Fig("three-chords", "A circle with center O and an inscribed quadrilateral. Three consecutive sides, each of length 200, cut off equal arcs at the bottom of the circle; each subtends the angle 2 phi at O. The fourth side closes the quadrilateral across the top",
+        "Each side of $200$ subtends $2\\varphi$ at the center $O$, with $\\sin\\varphi=\\frac{200}{2R}$. The three equal sides take $6\\varphi$ of the circle, and the fourth side has the rest.",
+        (-3.1, 3.1, -3.1, 3.1), width=340)
+f.circle(O, Rr / 100)
+for i in range(3): f.seg(Q[i], Q[i + 1], "key"); f.length(Q[i], Q[i + 1], "200", side=-1)
+f.seg(Q[3], Q[0], "given")
+for q in Q: f.seg(O, q, "aux")
+f.angle(O, Q[1], Q[2], 1, 30, role="key2"); f.angle_label(O, Q[1], Q[2], "2φ", 30)
+f.point(O, "O", at=90)
+for q in Q: f.dot(q)
+keep(f)
+
+# 7. ch-aime15i (2015 AIME I #11): AB = AC, the bisectors of B and C meet at I with BI = 8, and M is the midpoint of
+#    BC. The right triangles BMI and BMA share the leg BM = a/2. Drawn as a generic isosceles triangle (not to
+#    scale: the answer's triangle is very tall); I is its true incenter, so the two angles at B are equal.
+B, C, A, M = (-6.0, 0.0), (6.0, 0.0), (0.0, 13.0), (0.0, 0.0)
+I = (0.0, 6.0 * math.tan(math.atan2(13.0, 6.0) / 2))
+assert close(angle_at(B, M, I), angle_at(B, I, A))
+a, b = 12.0, 48.0; assert close(b, 64 * a / (a * a - 128)) and close(math.cos(math.atan2(math.sqrt(b * b - 36), 6) / 2), a / 16)
+f = Fig("bisect", "An isosceles triangle ABC with apex A at the top and base BC at the bottom. M is the midpoint of BC, and A, I and M lie on the altitude AM. The segment BI, of length 8, bisects the angle at B, so the angles IBM and IBA are both theta. BM is a over 2",
+        "Not to scale. The bisector $BI$ splits the angle at $B$ into two angles $\\theta$. The right triangles $BMI$ and $BMA$ share the leg $BM=\\frac a2$: $\\cos\\theta=\\frac{a/2}{8}$ and $\\cos B=\\frac{a/2}{b}$.",
+        (-7.6, 7.6, -1.6, 14.0), width=320)
+f.seg(A, B); f.seg(A, C); f.seg(B, C); f.seg(A, M, "aux"); f.seg(B, I, "key"); f.seg(C, I, "aux")
+f.right(M, C, A, 8)
+f.angle(B, C, I, 1, 44); f.angle_label(B, C, I, "θ", 44); f.angle(B, I, A, 1, 44); f.angle_label(B, I, A, "θ", 44)
+f.length(B, I, "8", side=1); f.length(B, M, "a/2", side=-1, italic=True); f.length(B, A, "b", side=1, italic=True)
+for X_, n, at in ((A, "A", 90), (B, "B", 200), (C, "C", -20), (I, "I", 0), (M, "M", -90)): f.point(X_, n, at=at)
+keep(f)
+
 js = ("// Generated by tools/curriculum/figures/a2_17.py from exact coordinates; do not edit by hand.\n"
       "window.MATH_CURRICULUM_FIGURES = window.MATH_CURRICULUM_FIGURES || {};\n"
       f"window.MATH_CURRICULUM_FIGURES[\"{KEY}\"] = {json.dumps(FIGS, ensure_ascii=False, indent=1)};\n")

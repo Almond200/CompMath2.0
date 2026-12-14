@@ -139,6 +139,144 @@ f.dot(E(2, 4)); f.dot(E(10 / 3, 8 / 3)); f.dot(E(6 / 5, 8 / 5))
 f.tag(E(2, 4), "P", at=270); f.tag(E(10 / 3, 8 / 3), "Q", at=270)
 keep(f)
 
+# ---- Added in the diagram pass (2026-12-13): pictures for the visual problems ----
+def tx(f, p, text, size=LENGTH_SIZE, italic=False):
+    """Fixed text centered at the figure point p."""
+    x, y = f.X(p); f.free(x, y + size * 0.3, text, size, italic=italic)
+def smp(a, b, n=400): return [a + (b - a) * i / n for i in range(n + 1)]
+def neg(v): return (f"{v:g}").replace("-", "−")
+def gaxes(f, x0, x1, y0, y1, xt=(), yt=(), S=lambda x, y: (x, y), xabove=(), yright=()):
+    """Coordinate axes as arrows, with small ticks and upright tick labels: below the x-axis and left of the
+    y-axis, or above (the values in xabove) and right (values in yright)."""
+    f.arrow(S(x0, 0), S(x1, 0)); f.arrow(S(0, y0), S(0, y1))
+    for v in xt:
+        p = S(v, 0); px, py = f.X(p); q = 4 / f.s
+        f.seg((p[0], p[1] - q), (p[0], p[1] + q))
+        f.free(px, py - 8 if v in xabove else py + 20, neg(v), 16)
+    for v in yt:
+        p = S(0, v); px, py = f.X(p); q = 4 / f.s
+        f.seg((p[0] - q, p[1]), (p[0] + q, p[1]))
+        f.free(px + (14 if v in yright else -14), py + 5.5, neg(v), 16)
+
+# two-vees (1999 AHSME 22): y = -|x - 4| + 7 and y = |x - 6| + 1 meet at (2, 5) and (8, 3); the four arms form a rectangle.
+u1 = lambda x: -abs(x - 4) + 7; v1 = lambda x: abs(x - 6) + 1
+assert all(close(u1(x), v1(x)) for x in (2, 8)) and close(u1(2), 5) and close(u1(8), 3)
+C4 = [(2, 5), (4, 7), (8, 3), (6, 1)]                    # (2,5) -> (a,b) -> (8,3) -> (c,d)
+for i in range(4):
+    p, q, r = C4[i - 1], C4[i], C4[(i + 1) % 4]
+    assert close(dot(sub(p, q), sub(r, q)), 0)          # a right angle at each corner
+assert close((2 + 8) / 2, (4 + 6) / 2) and close((5 + 3) / 2, (7 + 1) / 2)
+f = Fig("two-vees", "An upside-down V with vertex (a, b) = (4, 7) and a V with vertex (c, d) = (6, 1). They cross at (2, 5) and (8, 3). The four arms between the crossing points form a rectangle; its diagonals, dashed, join (2, 5) to (8, 3) and (a, b) to (c, d) and cross at their common midpoint",
+        "The graphs of $y=-|x-a|+b$ and $y=|x-c|+d$. Between the two crossing points their arms, of slopes $\\pm1$, form a rectangle with corners $(2,5)$, $(a,b)$, $(8,3)$, $(c,d)$. Its diagonals (dashed) share a midpoint.",
+        (-0.8, 10.6, -0.9, 8.6), width=400)
+gaxes(f, -0.4, 10.4, -0.4, 8.4, xt=(2, 4, 6, 8))
+f.curve([(x, u1(x)) for x in (0.5, 4, 9.6)], "key")
+f.curve([(x, v1(x)) for x in (0.5, 6, 10.2)], "key2")
+f.seg((2, 5), (8, 3), "aux"); f.seg((4, 7), (6, 1), "aux")
+for p in C4: f.dot(p)
+tx(f, (2, 3.45), "(2, 5)"); tx(f, (8, 4.55), "(8, 3)")
+f.tag((4, 7), "(a, b)", at=90); f.tag((6, 1), "(c, d)", at=270)
+keep(f)
+
+# corner-line (2018 HMMT February Algebra and Number Theory 1): the line y = x + 18 through the corner (20, 38).
+S7 = lambda x: abs(x - 20) + abs(x + 18)
+assert close(S7(20), 38) and close(S7(20), 20 + 18)
+assert [x for x in range(-60, 61) if S7(x) == x + 18] == [20]
+assert all(S7(x) > x + 18 for x in smp(-60, 60, 1200) if abs(x - 20) > 1e-9)
+T = lambda x, y: (x / 10, y / 10)
+f = Fig("corner-line", "The graph of y = |x - 20| + |x + 18|: a line of slope -2 coming down to the corner (-18, 38), a horizontal segment at height 38 to the corner (20, 38), and a line of slope 2 rising after it. The line y = x + 18, drawn in the second color, passes through the corner (20, 38) and lies below the graph everywhere else",
+        "The graph of $y=|x-20|+|x+18|$ (heavier) has slopes $-2$, $0$ and $2$. A line of slope $1$ meets it once only when it passes through the corner $(20,38)$; there it is $y=x+18$.",
+        (-4.6, 4.8, -2.6, 9.0), width=420)
+gaxes(f, -44, 46, -24, 88, xt=(-18, 20), S=T)
+f.curve([T(x, S7(x)) for x in (-41, -18, 20, 42)], "key")
+f.curve([T(x, x + 18) for x in (-40, 44)], "key2")
+f.dot(T(20, 38)); f.dot(T(-18, 38))
+f.tag(T(20, 38), "(20, 38)", at=150); f.tag(T(-18, 38), "(−18, 38)", at=60)
+tx(f, T(-22, -19), "y = x + 18")
+keep(f)
+
+# eight-rays (2018 AMC 10A 12): ||x| - |y|| = 1 and the line x + 3y = 3.
+def on_set(p): return close(abs(abs(p[0]) - abs(p[1])), 1)
+sols = [(1.5, 0.5), (0, 1), (-3, 2)]
+assert all(on_set(p) and close(p[0] + 3 * p[1], 3) for p in sols)
+from fractions import Fraction as Fq
+gl = lambda y: abs(3 - 3 * y) - abs(y)                   # |x| - |y| along the line x = 3 - 3y
+cuts = [Fq(-10), Fq(0), Fq(3, 4), Fq(1), Fq(3, 2), Fq(10)]   # gl is linear between these
+found = set()
+for lo, hi in zip(cuts, cuts[1:]):
+    s = (gl(hi) - gl(lo)) / (hi - lo)
+    for target in (1, -1):
+        if s != 0:
+            y = lo + (target - gl(lo)) / s
+            if lo <= y <= hi: found.add(y)
+assert sorted(found) == [Fq(1, 2), Fq(1), Fq(2)]
+f = Fig("eight-rays", "The set where the absolute value of |x| minus |y| is 1: two V shapes opening left and right with tips at (1, 0) and (-1, 0), and two opening up and down with tips at (0, 1) and (0, -1), eight rays in all, drawn heavier. The line x + 3y = 3, in the second color, falls gently from upper left to lower right and meets the set at (-3, 2), (0, 1) and (3/2, 1/2)",
+        "The graph of $\\big||x|-|y|\\big|=1$ (heavier): the lines $|x|-|y|=\\pm1$, cut into eight rays. The line $x+3y=3$ meets it at the three marked points: $(-3,2)$, the tip $(0,1)$ and $\\left(\\frac32,\\frac12\\right)$.",
+        (-5.4, 5.6, -4.4, 4.4), width=420)
+gaxes(f, -5.2, 5.4, -4.2, 4.2, xt=(-3, 3), yt=(2, -2))
+R7 = 4.6
+for sx in (1, -1):
+    for sy in (1, -1):
+        f.seg((sx * 1, 0), (sx * min(R7, 5.1), sy * (min(R7, 5.1) - 1)), "key")   # |x| - |y| = 1
+        f.seg((0, sy * 1), (sx * (3.6 - 1), sy * 3.6), "key")                       # |y| - |x| = 1
+f.curve([(x, (3 - x) / 3) for x in (-5.0, 5.2)], "key2")
+for p in sols: f.dot(p)
+tx(f, (-3.6, 1.25), "(−3, 2)"); tx(f, (3.75, 0.8), "(3/2, 1/2)")
+keep(f)
+
+# four-squares (2023 AMC 10B 13): ||x| - 1| + ||y| - 1| <= 1 is four squares about (±1, ±1).
+inside = lambda x, y: abs(abs(x) - 1) + abs(abs(y) - 1) <= 1
+N = 400; h = 6 / N
+area = sum(1 for i in range(N) for j in range(N) if inside(-3 + (i + 0.5) * h, -3 + (j + 0.5) * h)) * h * h
+assert abs(area - 8) < 0.05
+f = Fig("four-squares", "Four shaded squares, each standing on a corner, centered at (1, 1), (-1, 1), (-1, -1) and (1, -1); each has its corners one unit from its center, along the grid lines. The square in the first quadrant has corners (0, 1), (1, 0), (2, 1) and (1, 2)",
+        "The region $\\big||x|-1\\big|+\\big||y|-1\\big|\\le1$: in the first quadrant the square $|x-1|+|y-1|\\le1$ (heavier), and its mirror images in the two axes.",
+        (-2.8, 2.9, -2.8, 2.8), width=360)
+for sx in (1, -1):
+    for sy in (1, -1):
+        sq = [(sx * 0, sy * 1), (sx * 1, sy * 0), (sx * 2, sy * 1), (sx * 1, sy * 2)]
+        f.poly(sq, "ff")
+        for i in range(4): f.seg(sq[i - 1], sq[i], "key" if sx == sy == 1 else "given")
+gaxes(f, -2.6, 2.7, -2.6, 2.6, xt=(-2, -1, 1, 2), yt=(-2, 2))
+f.dot((1, 1))
+keep(f)
+
+# parabola-squares (2021 Fall AMC 10A 14): y = 3 - x^2/3 against |x| + |y| = 3 and |x| + |y| = 5.
+pa = lambda x: 3 - x * x / 3
+x5 = (-3 + math.sqrt(105)) / 2
+pts = [(0, 3), (3, 0), (-3, 0), (x5, x5 - 5), (-x5, x5 - 5)]
+for x, y in pts: assert close(pa(x), y)
+assert all(close(abs(x) + abs(y), 3) for x, y in pts[:3]) and all(close(abs(x) + abs(y), 5) for x, y in pts[3:])
+f = Fig("parabola-squares", "Two squares standing on corners, centered at the origin: the smaller with corners on the axes at distance 3, the larger at distance 5. The downward parabola y = 3 - x squared over 3, drawn heavier, passes through the three corners (0, 3), (3, 0) and (-3, 0) of the smaller square and crosses the two lower sides of the larger square once each",
+        "The squares $|x|+|y|=3$ and $|x|+|y|=5$ and the parabola $y=3-\\frac{x^2}3$ (heavier). The marked points are the common points: three on the smaller square, two on the larger.",
+        (-6.0, 6.0, -6.6, 5.8), width=380)
+gaxes(f, -5.8, 5.8, -6.0, 5.6, xt=(-5, 5), yt=(5, -5), xabove=(), yright=(5, -5))
+for r in (3, 5):
+    sq = [(r, 0), (0, r), (-r, 0), (0, -r)]
+    for i in range(4): f.seg(sq[i - 1], sq[i])
+f.curve([(x, pa(x)) for x in smp(-5.4, 5.4)], "key")
+for p in pts: f.dot(p)
+keep(f)
+
+# hump (2021 AIME I 8): g(x) = |20|x| - x^2| and two levels c - 21, c + 21, here for c = 50.
+g8 = lambda x: abs(20 * abs(x) - x * x)
+def meets(v):
+    return sum(1 for i in range(1, 20001) if (lambda a, b: a == 0 or a * b < 0)(g8(-26 + 52 * (i - 1) / 20000) - v, g8(-26 + 52 * i / 20000) - v))
+assert meets(29) == 6 and meets(71) == 6 and meets(130) == 2 and close(g8(10), 100)
+H = lambda x, y: (x / 2.6, y / 14)
+f = Fig("hump", "The graph of y = |20|x| - x squared|, symmetric in the y-axis: from the origin it rises in a hump to height 100 at x = 10, falls to 0 at x = 20, then rises steeply; the mirror image is on the left. Two dashed horizontal lines, at heights 29 and 71, each meet the graph at six points, which are marked",
+        "The graph of $y=\\big|20|x|-x^2\\big|$, with humps of height $100$ at $x=\\pm10$. A horizontal line strictly between $0$ and $100$ meets it $6$ times; here $y=c-21$ and $y=c+21$ for $c=50$, $12$ points in all.",
+        (-10.6, 10.6, -1.2, 10.4), width=440)
+gaxes(f, -27, 27, -8, 143, xt=(-20, -10, 10, 20), S=H)
+f.curve([H(x, g8(x)) for x in smp(-25.6, 25.6, 800)], "key")
+f.seg(H(-26, 100), H(26, 100), "aux"); tx(f, H(-4.2, 108), "100")
+for v in (29, 71):
+    f.seg(H(-26.5, v), H(26.5, v), "aux")
+    for x0 in (10 - math.sqrt(100 - v), 10 + math.sqrt(100 - v), 10 + math.sqrt(100 + v)):
+        assert close(g8(x0), v)
+        f.dot(H(x0, v)); f.dot(H(-x0, v))
+keep(f)
+
 js = ("// Generated by tools/curriculum/figures/a2_07.py from exact formulas; do not edit by hand.\n"
       "window.MATH_CURRICULUM_FIGURES = window.MATH_CURRICULUM_FIGURES || {};\n"
       f"window.MATH_CURRICULUM_FIGURES[\"{KEY}\"] = {json.dumps(FIGS, ensure_ascii=False, indent=1)};\n")

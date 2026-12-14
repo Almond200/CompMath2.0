@@ -830,7 +830,11 @@ __The inequality.__ $R-y>7$ means $\sqrt{1+4a}>13+2y$. For $a=42$, $\sqrt{169}=1
       kind: "practice", slug: "2003-aime-ii-13",
       hints: [String.raw`If the bug is at its starting vertex after $n$ moves, can it be there after $n+1$? How does the probability after $n+1$ moves depend on the one after $n$?`],
       answer: "683", prompt: "Enter $m+n$.",
-      solution: String.raw`Let $P_n$ be the probability that the bug is at its starting vertex after $n$ moves. It is there after $n+1$ moves exactly when it was elsewhere after $n$ moves (probability $1-P_n$) and chose the starting vertex (probability $\frac12$). So $P_{n+1}=\frac12(1-P_n)$, with $P_0=1$. The fixed point is $\frac13$, and $P_n-\frac13=\left(-\frac12\right)^n\cdot\frac23$. Then
+      solution: String.raw`Let $P_n$ be the probability that the bug is at its starting vertex after $n$ moves. It is there after $n+1$ moves exactly when it was elsewhere after $n$ moves (probability $1-P_n$) and chose the starting vertex (probability $\frac12$). So $P_{n+1}=\frac12(1-P_n)$, with $P_0=1$ ({{ref:fig:bug-states}}).
+
+{{fig:bug-states}}
+
+The fixed point is $\frac13$, and $P_n-\frac13=\left(-\frac12\right)^n\cdot\frac23$. Then
 $$P_{10}=\frac13+\frac23\cdot\frac1{1024}=\frac{1026}{3072}=\frac{171}{512},$$
 and $m+n=683$.`
     },

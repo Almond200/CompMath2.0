@@ -167,6 +167,261 @@ for (i, j), v in F.items():
     num(f, (i, j), str(v), 15 if v < 100 else 19, -7)
 keep(f)
 
+# ---- Added in the diagram pass (2026-12-13): the remaining visual problems of C2.5 ----
+from fractions import Fraction as Fr
+def cell_text(f, p, text, size=18, italic=False):
+    """Text centred on the point p (a cell's centre)."""
+    x, y = f.X(p); f.free(x, y + size * 0.32, text, size=size, italic=italic)
+def cross(f, p, h=0.11, role="key2"):
+    f.seg((p[0] - h, p[1] - h), (p[0] + h, p[1] + h), role); f.seg((p[0] - h, p[1] + h), (p[0] + h, p[1] - h), role)
+def grid(f, x0, x1, y0, y1, role="aux"):
+    for i in range(x0, x1 + 1): f.seg((i, y0), (i, y1), role)
+    for j in range(y0, y1 + 1): f.seg((x0, j), (x1, j), role)
+def paths(steps, ok, end, start=(0, 0)):
+    """Lattice paths from start to end with the given steps, through points where ok(p) holds."""
+    memo = {}
+    def go(p):
+        if p == end: return 1
+        if p in memo: return memo[p]
+        t = 0
+        for dx, dy in steps:
+            q = (p[0] + dx, p[1] + dy)
+            if q[0] <= end[0] and q[1] <= end[1] and ok(q): t += go(q)
+        memo[p] = t; return t
+    return go(start)
+
+# rows (2014 PUMaC B Combinatorics 5): tiles cannot rotate, so each row is tiled on its own.
+def strip(n): return 1 if n < 2 else strip(n - 1) + strip(n - 2)
+assert strip(10) == 89 and strip(10) ** 2 == 7921
+top, bot = [1, 2, 2, 1, 1, 2, 1], [2, 1, 2, 2, 1, 1, 1]
+assert sum(top) == sum(bot) == 10
+f = Fig("rows", "A 2 by 10 grid tiled by 1 by 1 squares and horizontal 1 by 2 tiles. The top row, from the left, is a square, two long tiles, two squares, a long tile and a square; the bottom row is a long tile, a square, two long tiles and three squares. No tile crosses from one row to the other",
+        "One tiling of the $2\\times10$ grid. The $1\\times2$ tiles lie flat, so no tile joins the two rows: each row is a $1\\times10$ strip tiled on its own.",
+        (-0.3, 10.3, -0.3, 2.3), width=440)
+for row, y in ((top, 1), (bot, 0)):
+    x = 0
+    for t in row:
+        rect(f, x, y, x + t, y + 1, "key" if t == 2 else "given", "ff" if t == 2 else None); x += t
+f.seg((0, 1), (10, 1), "key2")
+keep(f)
+
+# columns (2019 UMD Part I 19): a column R over G and the three columns that may follow it.
+C3 = "RGB"
+def nexts(a, b): return [(c, d) for c in C3 for d in C3 if c != a and d != b and c != d]
+assert all(len(nexts(a, b)) == 3 for a in C3 for b in C3 if a != b)
+nx = sorted(nexts("R", "G")); assert nx == [("B", "R"), ("G", "B"), ("G", "R")]
+f = Fig("columns", "Three 2 by 2 blocks. In each, the left column is R over G. The right column is B over R in the first block, G over B in the second and G over R in the third",
+        "A column colored $R$ over $G$ and the three columns that may follow it: each new square differs from its left neighbor and from the square above or below it.",
+        (-0.3, 8.3, -0.3, 2.3), width=360)
+for k, (c, d) in enumerate(nx):
+    ox = 3 * k
+    for i in range(2):
+        for j in range(2): rect(f, ox + i, j, ox + i + 1, j + 1, "given", "ff2" if i == 0 else None)
+    cell_text(f, (ox + 0.5, 1.5), "R", italic=True); cell_text(f, (ox + 0.5, 0.5), "G", italic=True)
+    cell_text(f, (ox + 1.5, 1.5), c, italic=True); cell_text(f, (ox + 1.5, 0.5), d, italic=True)
+keep(f)
+
+# ring: a row of five squares bent into a ring; the ring adds the neighbors 5 and 1.
+n5 = 5
+row_pairs = {(i, i + 1) for i in range(1, n5)}
+ring_pairs = {(i, i % n5 + 1) for i in range(1, n5 + 1)}
+assert ring_pairs - row_pairs == {(5, 1)}
+f = Fig("ring", "On the left, a row of five squares numbered 1 to 5. On the right, a circle divided into five sectors numbered 1 to 5 in order; the boundary between sectors 5 and 1 is drawn heavy",
+        "A row of $5$ squares and a ring of $5$ sectors. In the ring, sector $5$ also touches sector $1$ (heavy line): the one pair of neighbors the row does not have.",
+        (-0.4, 9.6, -1.9, 1.9), width=440)
+for i in range(n5):
+    rect(f, i, -0.5, i + 1, 0.5); cell_text(f, (i + 0.5, 0), str(i + 1))
+c0, rr = (7.6, 0.0), 1.6
+f.circle(c0, rr)
+ang = lambda k: 90 - 72 * k       # boundary k sits between sector k and sector k + 1
+for k in range(n5):
+    f.seg(c0, add(c0, mul(deg(ang(k)), rr)), "key" if k == 0 else "given")
+for k in range(1, n5 + 1):
+    cell_text(f, add(c0, mul(deg(ang(k - 1) - 36), 1.0)), str(k))
+keep(f)
+
+# king (2015 Lehigh 32): a six-move path with two moves of each kind.
+moves = {"R": (1, 0), "D": (0, -1), "X": (1, -1)}
+def king(x, y, k):
+    if (x, y) == (4, -4): return 1 if k == 0 else 0
+    if k == 0 or x > 4 or y < -4: return 0
+    return sum(king(x + dx, y + dy, k - 1) for dx, dy in moves.values())
+assert king(0, 0, 6) == 90
+word = "DXRXRD"
+pts = [(0, 0)]
+for c in word: pts.append(add(pts[-1], moves[c]))
+assert pts[-1] == (4, -4) and sorted(word) == sorted("RRDDXX")
+f = Fig("king", "A 5 by 5 board. A path of six king moves runs from the top left square to the bottom right square: down, diagonally down and right, right, diagonally, right, down",
+        "One of the paths: two diagonal moves, two moves right and two down, in some order.",
+        (-0.3, 5.3, -0.3, 5.3), width=300)
+for i in range(6): f.seg((i, 0), (i, 5)); f.seg((0, i), (5, i))
+ctr = lambda p: (p[0] + 0.5, p[1] + 4.5)
+rect(f, 0, 4, 1, 5, "given", "ff2"); rect(f, 4, 0, 5, 1, "given", "ff2")
+for a, b in zip(pts, pts[1:]):
+    u = unit(sub(b, a)); f.arrow(add(ctr(a), mul(u, 0.12)), sub(ctr(b), mul(u, 0.12)), "key", head=9)
+for p in pts: f.dot(ctr(p))
+keep(f)
+
+# diag-steps (2026 Lehigh 20): forbidden points m + n = 3k, and two paths that obey the forced alternation.
+bad3 = lambda p: (p[0] + p[1]) % 3 == 0 and p != (0, 0)
+assert paths(((1, 0), (0, 1), (1, 1)), lambda p: not bad3(p), (14, 14)) == 322
+pa = [(0, 0), (1, 0), (2, 0), (3, 1), (3, 2), (4, 3), (4, 4), (5, 5)]
+pb = [(0, 0), (1, 1), (2, 2), (2, 3), (3, 4), (4, 4), (5, 5)]
+for pp, first in ((pa, 1), (pb, 2)):
+    sums = [x + y for x, y in pp]
+    assert all(not bad3(p) for p in pp) and sums[1] == first
+    assert all(b - a == (1 if a % 3 == 1 else 2) for a, b in zip(sums[1:], sums[2:]))
+f = Fig("diag-steps", "The lattice points from (0, 0) to (5, 5). The points whose coordinates add to 3, 6 or 9 are crossed out. Two paths run from the origin to (5, 5): one starts with a step right, the other with a diagonal step; after the first step each path alternates a single step and a diagonal step",
+        "Part of the grid, with the points whose coordinate sum is a multiple of $3$ crossed out. Two paths: one starts with a single step, one with a diagonal step; after the first step, single and diagonal steps alternate.",
+        (-0.6, 5.6, -0.6, 5.6), width=340)
+grid(f, 0, 5, 0, 5)
+for i in range(6):
+    for j in range(6):
+        if bad3((i, j)): cross(f, (i, j))
+        else: f.dot((i, j), r=2.6)
+f.curve(pa, "key"); f.curve(pb, "key2")
+f.dot((0, 0), r=4.5); f.dot((5, 5), r=4.5)
+keep(f)
+
+# tiles2 (review): the three ways a tiling by dominoes and 2 x 2 squares can start.
+def t2(n): return 1 if n < 2 else t2(n - 1) + 2 * t2(n - 2)
+assert [t2(n) for n in range(9)] == [1, 1, 3, 5, 11, 21, 43, 85, 171]
+n6 = 6
+f = Fig("tiles2", "Three 2 by 6 boards. In the first a vertical domino fills the left column and a 2 by 5 board remains. In the second two horizontal dominoes fill the first two columns, and in the third a 2 by 2 square fills them; in both a 2 by 4 board remains",
+        "How a tiling of a $2\\times n$ board by dominoes and $2\\times2$ squares can start (here $n=6$): one vertical domino, leaving $2\\times(n-1)$, or two horizontal dominoes or one square, each leaving $2\\times(n-2)$.",
+        (-0.5, 20.5, -1.4, 2.5), width=460)
+for ox, first in ((0, "v"), (7, "h"), (14, "s")):
+    for c in range(n6 + 1): f.seg((ox + c, 0), (ox + c, 2), "aux")
+    f.seg((ox, 1), (ox + n6, 1), "aux")
+    rect(f, ox, 0, ox + n6, 2)
+    if first == "v": rect(f, ox, 0, ox + 1, 2, "key", "ff"); rest = 1
+    elif first == "h": rect(f, ox, 1, ox + 2, 2, "key2", "ff2"); rect(f, ox, 0, ox + 2, 1, "key2", "ff2"); rest = 2
+    else: rect(f, ox, 0, ox + 2, 2, "key2", "ff2"); rest = 2
+    rect(f, ox + rest, 0, ox + n6, 2, "key")
+    sx = f.X((ox + (rest + n6) / 2, -0.85)); f.free(sx[0], sx[1], f"2 × (n − {rest})", size=17)
+keep(f)
+
+# frog-square (2020 AMC 10A 13): the interior points labeled by symmetry.
+a_, b_, c_ = Fr(1, 2), Fr(5, 8), Fr(3, 8)
+lab = {}
+for i in (1, 2, 3):
+    for j in (1, 2, 3):
+        lab[i, j] = "1/2" if (i, j) == (2, 2) else ("a" if i != 2 and j != 2 else ("b" if i != 2 else "c"))
+for (i, j), s_ in lab.items():
+    val = {"a": a_, "b": b_, "c": c_, "1/2": Fr(1, 2)}[s_]
+    nb = [(i + 1, j), (i - 1, j), (i, j + 1), (i, j - 1)]
+    assert val == sum(({"a": a_, "b": b_, "c": c_, "1/2": Fr(1, 2)}[lab[q]] if q in lab else (Fr(1) if q[0] in (0, 4) else Fr(0))) for q in nb) / 4
+f = Fig("frog-square", "The square with corners (0, 0) and (4, 4), its vertical sides heavy in the book's color and its horizontal sides in the second color. The nine interior lattice points are labeled by symmetry: a at the four points (1, 1), (1, 3), (3, 1), (3, 3); b at (1, 2) and (3, 2); c at (2, 1) and (2, 3); and one half at the center. The start (1, 2) is a larger dot",
+        "The interior points, labeled by symmetry. A vertical side (blue) counts $1$ and a horizontal side (orange) $0$; the center is $\\tfrac12$ by symmetry. The frog starts at the larger dot.",
+        (-0.6, 4.6, -0.6, 4.6), width=300)
+grid(f, 0, 4, 0, 4)
+f.seg((0, 0), (0, 4), "key"); f.seg((4, 0), (4, 4), "key"); f.seg((0, 0), (4, 0), "key2"); f.seg((0, 4), (4, 4), "key2")
+for (i, j), s_ in lab.items():
+    f.dot((i, j), r=5.5 if (i, j) == (1, 2) else 3.4)
+    x, y = f.X((i, j)); f.free(x + 13, y - 7, s_ if s_ == "1/2" else s_, size=16, italic=s_ != "1/2")
+keep(f)
+
+# octahedron (2021 Lehigh 24): the start, its four neighbors, the opposite vertex.
+O3 = {"A": (0, 0, 1), "Z": (0, 0, -1), "m1": (1, 0, 0), "m2": (0, 1, 0), "m3": (-1, 0, 0), "m4": (0, -1, 0)}
+adj3 = {u: [v for v in O3 if v != u and sum(a * b for a, b in zip(O3[u], O3[v])) == 0] for u in O3}
+mids = ["m1", "m2", "m3", "m4"]
+assert sorted(adj3["A"]) == mids and sorted(adj3["Z"]) == mids
+assert all(adj3[m].count("A") == 1 and adj3[m].count("Z") == 1 and len([w for w in adj3[m] if w in mids]) == 2 for m in mids)
+prob = Fr(0)
+for _ in range(9): prob = (1 - 2 * prob) / 4
+assert prob == Fr(171, 1024)
+proj = lambda v: (O3[v][0] * 1.7 + O3[v][1] * 0.75, O3[v][2] * 1.9 + O3[v][1] * 0.35)
+f = Fig("octahedron", "A regular octahedron with the start A at the top and the opposite vertex at the bottom. The four middle vertices form a square, drawn heavy; the two edges from the hidden middle vertex to the top and bottom are dashed",
+        "The start $A$, the opposite vertex and the four middle vertices (heavy square). Each middle vertex has one edge to $A$, one to the opposite vertex and two to other middle vertices.",
+        (-2.4, 2.4, -2.6, 2.6), width=260)
+hidden = {"m2"}
+for u in O3:
+    for v in adj3[u]:
+        if u < v:
+            both_mid = u in mids and v in mids
+            role = "key" if both_mid else ("aux" if (u in hidden or v in hidden) else "given")
+            f.seg(proj(u), proj(v), role)
+for v in O3: f.dot(proj(v))
+f.tag(proj("A"), "A", at=90)
+keep(f)
+
+# avoid-square (2010 AMC 12A 18): the nine forbidden points and the crossing points on x + y = 0.
+inside = lambda p: -2 < p[0] < 2 and -2 < p[1] < 2
+assert paths(((1, 0), (0, 1)), lambda p: not inside(p), (4, 4), (-4, -4)) == 1698
+cross_ok = [(x, -x) for x in range(-4, 5) if not inside((x, -x))]
+assert cross_ok == [(-4, 4), (-3, 3), (-2, 2), (2, -2), (3, -3), (4, -4)]
+f = Fig("avoid-square", "The lattice points from (-4, -4) to (4, 4), with the square from (-2, -2) to (2, 2) shaded. Its nine interior lattice points are crossed out. The line x + y = 0 is dashed, and the six points of it that a path may use, (-4, 4), (-3, 3), (-2, 2) and their mirror images, are large dots",
+        "The square, with its nine forbidden interior points crossed out. After $8$ steps a path is on the dashed line $x+y=0$, at one of the six large dots.",
+        (-4.6, 4.6, -4.6, 4.6), width=360)
+f.poly([(-2, -2), (2, -2), (2, 2), (-2, 2)], "ff")
+grid(f, -4, 4, -4, 4)
+for a, b in (((-2, -2), (2, -2)), ((2, -2), (2, 2)), ((2, 2), (-2, 2)), ((-2, 2), (-2, -2))): f.seg(a, b, "key")
+f.seg((-4.4, 4.4), (4.4, -4.4), "given")
+for i in range(-4, 5):
+    for j in range(-4, 5):
+        if inside((i, j)): cross(f, (i, j))
+for p in cross_ok: f.dot(p, r=5.5)
+f.dot((-4, -4)); f.dot((4, 4))
+keep(f)
+
+# score (our Example): the score as a path; points with the away team ahead are blocked.
+blocked = lambda p: p[1] > p[0]
+assert paths(((1, 0), (0, 1)), lambda p: not blocked(p), (4, 3)) == 14
+game = "HAHHAAH"
+gp = [(0, 0)]
+for g in game: gp.append(add(gp[-1], (1, 0) if g == "H" else (0, 1)))
+assert gp[-1] == (4, 3) and not any(blocked(p) for p in gp)
+f = Fig("score", "A grid of lattice points from (0, 0) to (4, 3), with h across and a up. The points above the diagonal a = h are crossed out. A heavy path follows the goals home, away, home, home, away, away, home",
+        "The score $(h,a)$ as a path from $(0,0)$ to $(4,3)$. The points above the diagonal, where the away team leads, are crossed out. Heavy: one allowed order of the goals.",
+        (-0.9, 5.1, -0.9, 3.8), width=320)
+grid(f, 0, 4, 0, 3)
+f.seg((0, 0), (3.5, 3.5), "given")
+for i in range(5):
+    for j in range(4):
+        if blocked((i, j)): cross(f, (i, j))
+        else: f.dot((i, j), r=2.6)
+f.curve(gp, "key")
+x, y = f.X((4.7, 0)); f.free(x, y + 6, "h", size=20, italic=True)
+x, y = f.X((0, 3.55)); f.free(x - 14, y + 4, "a", size=20, italic=True)
+keep(f)
+
+# odd-odd (2012 HMMT February Combinatorics 4): points with both coordinates odd are blocked.
+oo = lambda p: p[0] % 2 == 1 and p[1] % 2 == 1
+assert paths(((1, 0), (0, 1)), lambda p: not oo(p), (8, 14)) == 330
+from math import comb
+assert comb(11, 4) == 330
+hop = [(0, 0), (2, 0), (2, 2), (2, 4), (4, 4), (6, 4), (6, 6)]
+f = Fig("odd-odd", "The lattice points from (0, 0) to (6, 6). The points with both coordinates odd are crossed out; the points with both coordinates even are larger dots. A heavy path moves from even point to even point by two steps in a straight line",
+        "Part of the grid. The crossed points have both coordinates odd. Between two points with both coordinates even (large dots) a path can only go straight, two steps at a time.",
+        (-0.6, 6.6, -0.6, 6.6), width=320)
+grid(f, 0, 6, 0, 6)
+for i in range(7):
+    for j in range(7):
+        if oo((i, j)): cross(f, (i, j), h=0.1)
+        else: f.dot((i, j), r=5 if i % 2 == 0 and j % 2 == 0 else 2.6)
+f.curve(hop, "key")
+keep(f)
+
+# boxes (2013 PUMaC A Combinatorics 5): one arrangement on five green boxes.
+arr = {1: [(0, "R"), (1, "B"), (3, "B")], 2: [(0, "R")]}     # level -> (left position, color); level 0 is the base
+def valid(arr, base=5):
+    occ = {0: set(range(base))}
+    for lv in sorted(arr):
+        occ[lv] = {p for p, _ in arr[lv]}
+        if not all(p in occ[lv - 1] and p + 1 in occ[lv - 1] for p in occ[lv]): return False
+    return True
+assert valid(arr)
+f = Fig("boxes", "Five boxes labeled G in a row on the ground. Above them, a red box R straddles the first and second, a blue box B straddles the second and third, and another blue box B straddles the fourth and fifth. On the top level a red box R straddles the first red box and the first blue box",
+        "One arrangement on Coloon's five green boxes ($G$). Every red ($R$) or blue ($B$) box straddles two boxes of the level below.",
+        (-0.3, 5.3, -0.3, 3.3), width=280)
+for i in range(5): rect(f, i, 0, i + 1, 1); cell_text(f, (i + 0.5, 0.5), "G", italic=True)
+for lv, boxes in arr.items():
+    for p, col in boxes:
+        x0 = p + 0.5 * lv
+        rect(f, x0, lv, x0 + 1, lv + 1, "key2" if col == "R" else "key", "ff2" if col == "R" else "ff")
+        cell_text(f, (x0 + 0.5, lv + 0.5), col, italic=True)
+keep(f)
+
 js = ("// Generated by tools/curriculum/figures/c2_05.py; do not edit by hand.\n"
       "window.MATH_CURRICULUM_FIGURES = window.MATH_CURRICULUM_FIGURES || {};\n"
       f"window.MATH_CURRICULUM_FIGURES[\"{KEY}\"] = {json.dumps(FIGS, ensure_ascii=False, indent=1)};\n")

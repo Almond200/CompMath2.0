@@ -2085,27 +2085,31 @@ window.MATH_CURRICULUM_SHELF = {
      "sections": [
       {
        "id": "G3.2.1",
-       "title": "Cevian networks and signed ratios"
+       "title": "Signed division and area coordinates"
       },
       {
        "id": "G3.2.2",
-       "title": "Incenter, circumcenter and excenter geometry"
+       "title": "Triangle centers through weighted squared distances"
       },
       {
        "id": "G3.2.3",
-       "title": "Orthocenter, nine-point circle and pedal figures"
+       "title": "Pedal area, reflections and the orthocenter"
       },
       {
        "id": "G3.2.4",
-       "title": "Apollonius circles and ratio constraints"
+       "title": "Apollonius circles and simultaneous constraints"
       },
       {
        "id": "G3.2.5",
-       "title": "Special metric identities and extremal configurations"
+       "title": "Inverse metric problems and attainable extrema"
       },
       {
        "id": "G3.2.6",
-       "title": "Choosing a directional or cevian representation"
+       "title": "Orthic lengths and perimeter from projections"
+      },
+      {
+       "id": "G3.2.7",
+       "title": "Cevian products and reconstruction"
       }
      ]
     },
@@ -2116,54 +2120,70 @@ window.MATH_CURRICULUM_SHELF = {
      "sections": [
       {
        "id": "G3.3.1",
-       "title": "Common chords and radical axes"
+       "title": "From two powers to a line"
       },
       {
        "id": "G3.3.2",
-       "title": "Radical center and coaxial systems"
+       "title": "Radical centers and exceptional configurations"
       },
       {
        "id": "G3.3.3",
-       "title": "Tangent circles and common tangents"
+       "title": "Tangencies as equal-power constraints"
       },
       {
        "id": "G3.3.4",
-       "title": "Advanced power and Ptolemy combinations"
+       "title": "Hidden circles, power and Ptolemy"
       },
       {
        "id": "G3.3.5",
-       "title": "Tangency and circle packing extensions"
+       "title": "Chains and contact constraints"
       },
       {
        "id": "G3.3.6",
-       "title": "Finding a common-tangent construction"
+       "title": "A common point of three linked circles"
+      },
+      {
+       "id": "G3.3.7",
+       "title": "Coaxial families and prescribed constraints"
+      },
+      {
+       "id": "G3.3.8",
+       "title": "Reconstructing a circle from contacts"
+      },
+      {
+       "id": "G3.3.9",
+       "title": "Choosing the circles"
       }
      ]
     },
     {
      "id": "G3.4",
-     "title": "Spiral Similarity, Rotations and Homothety",
+     "title": "Spiral Similarity and Advanced Transformation Geometry",
      "status": "core",
      "sections": [
       {
        "id": "G3.4.1",
-       "title": "Rotations and equal-length constructions"
+       "title": "Ordered segments and direct similarities"
       },
       {
        "id": "G3.4.2",
-       "title": "Homothety and tangent circles"
+       "title": "Locating a spiral center"
       },
       {
        "id": "G3.4.3",
-       "title": "Spiral similarity centers"
+       "title": "Existence and the second correspondence"
       },
       {
        "id": "G3.4.4",
-       "title": "Composition of transformations"
+       "title": "Composition about different centers"
       },
       {
        "id": "G3.4.5",
-       "title": "Mixed geometry applications"
+       "title": "Indirect similarity and iterated maps"
+      },
+      {
+       "id": "G3.4.6",
+       "title": "Selecting a correspondence"
       }
      ]
     },
@@ -2174,23 +2194,27 @@ window.MATH_CURRICULUM_SHELF = {
      "sections": [
       {
        "id": "G3.5.1",
-       "title": "Sine-law networks and common scale factors"
+       "title": "Eliminating scales across circumcircles"
       },
       {
        "id": "G3.5.2",
-       "title": "Cosine-law elimination and cevian problems"
+       "title": "Selecting a metric elimination"
       },
       {
        "id": "G3.5.3",
-       "title": "Trigonometric Ceva and Menelaus"
+       "title": "Directed trigonometric Ceva and Menelaus"
       },
       {
        "id": "G3.5.4",
-       "title": "Triangle area, radius and constrained optimization"
+       "title": "Optimizing over feasible triangles"
       },
       {
        "id": "G3.5.5",
-       "title": "Trigonometric polygon geometry"
+       "title": "Scale and angle closure in linked triangles"
+      },
+      {
+       "id": "G3.5.6",
+       "title": "Nonregular polygons from prescribed directions"
       }
      ]
     },
@@ -2201,138 +2225,232 @@ window.MATH_CURRICULUM_SHELF = {
      "sections": [
       {
        "id": "G3.6.1",
-       "title": "Strategic coordinate placement"
+       "title": "Choosing coordinates that eliminate a constraint"
       },
       {
        "id": "G3.6.2",
-       "title": "Intersections and tangency as discriminants"
+       "title": "Contact equations and inverse tangency"
       },
       {
        "id": "G3.6.3",
-       "title": "Loci, envelopes and inverse constraints"
+       "title": "Polars and reciprocal incidence"
       },
       {
        "id": "G3.6.4",
-       "title": "Conics and focus-based optimization"
+       "title": "Projection and a ratio that survives"
       },
       {
        "id": "G3.6.5",
-       "title": "Polar and parametric problem solving"
+       "title": "Counting members of a restricted family"
       },
       {
        "id": "G3.6.6",
-       "title": "Intersections of transformed curves and uniqueness of family members"
+       "title": "Transformed curves and competing eliminations"
+      },
+      {
+       "id": "G3.6.7",
+       "title": "Loci with hidden exclusions"
+      },
+      {
+       "id": "G3.6.8",
+       "title": "Uniqueness and geometric feasibility"
       }
      ]
     },
     {
      "id": "G3.7",
-     "title": "Vector, Barycentric and Complex Geometry",
+     "title": "Affine, Vector and Barycentric Geometry",
      "status": "core",
      "sections": [
       {
        "id": "G3.7.1",
-       "title": "Dot products and vector constraints"
+       "title": "Affine combinations and metric constraints"
       },
       {
        "id": "G3.7.2",
-       "title": "Affine and barycentric coordinates"
+       "title": "Incidence and area in barycentric coordinates"
       },
       {
        "id": "G3.7.3",
-       "title": "Complex representation of circles and lines"
+       "title": "Equations for circles and perpendiculars in weights"
       },
       {
        "id": "G3.7.4",
-       "title": "Complex rotations and geometric sums"
+       "title": "Isotomic and isogonal conjugation"
       },
       {
        "id": "G3.7.5",
-       "title": "Selecting the representation and verifying results"
+       "title": "Inverse constraints and affine changes"
+      },
+      {
+       "id": "G3.7.6",
+       "title": "Choosing what to preserve"
       }
      ]
     },
     {
      "id": "G3.8",
-     "title": "Inversion and Selected Advanced Circle Transformations",
+     "title": "Complex Geometry",
      "status": "core",
      "sections": [
       {
        "id": "G3.8.1",
-       "title": "Definition, reciprocal distances and angle behavior"
+       "title": "Angles and the choice of origin"
       },
       {
        "id": "G3.8.2",
-       "title": "Images of lines and circles"
+       "title": "Unit circles, lines and intersections"
       },
       {
        "id": "G3.8.3",
-       "title": "Transforming tangent configurations"
+       "title": "Reflection and centers"
       },
       {
        "id": "G3.8.4",
-       "title": "Combining inversion with power and homothety"
+       "title": "Complex similarities and orientation"
       },
       {
        "id": "G3.8.5",
-       "title": "Transfer and limits"
+       "title": "Regular polygons and cancellation"
+      },
+      {
+       "id": "G3.8.6",
+       "title": "When to leave the circle off center"
       }
      ]
     },
     {
      "id": "G3.9",
-     "title": "Advanced Solid Geometry and Spatial Reasoning",
+     "title": "Inversion and Selected Advanced Circle Transformations",
      "status": "core",
      "sections": [
       {
        "id": "G3.9.1",
-       "title": "Cross-sections and projected configurations"
+       "title": "A reciprocal map motivated by tangency"
       },
       {
        "id": "G3.9.2",
-       "title": "Spatial angles and shortest distances"
+       "title": "Deriving the images of lines and circles"
       },
       {
        "id": "G3.9.3",
-       "title": "Inscribed and circumscribed solids"
+       "title": "Contacts and chains"
       },
       {
        "id": "G3.9.4",
-       "title": "Tetrahedral volumes and determinant methods"
+       "title": "Choosing a pole and scale"
       },
       {
        "id": "G3.9.5",
-       "title": "Surface paths, unfoldings and optimization"
+       "title": "Orthogonal circles and a pole at an intersection"
       },
       {
        "id": "G3.9.6",
-       "title": "Volume by slicing, packing and spatial feasibility"
-      },
-      {
-       "id": "G3.9.7",
-       "title": "Spatial volume from pairwise metrics and Gram determinants"
+       "title": "Return to the original figure"
       }
      ]
     },
     {
      "id": "G3.10",
-     "title": "Geometric Synthesis: Late AIME and Beyond",
+     "title": "Geometric Optimization and Inequalities",
      "status": "core",
      "sections": [
       {
        "id": "G3.10.1",
-       "title": "Reading the diagram and planning backward"
+       "title": "Weighted centers and nearest feasible points"
       },
       {
        "id": "G3.10.2",
-       "title": "Multi-stage metric problems"
+       "title": "Balancing directions for sums of distances"
       },
       {
        "id": "G3.10.3",
-       "title": "Competing representations and method recovery"
+       "title": "Existence of a smallest enclosing disk"
       },
       {
        "id": "G3.10.4",
+       "title": "Determining contacts and proving minimality"
+      },
+      {
+       "id": "G3.10.5",
+       "title": "Inscribed figures and active constraints"
+      },
+      {
+       "id": "G3.10.6",
+       "title": "Directional width and rotating enclosures"
+      },
+      {
+       "id": "G3.10.7",
+       "title": "Area bounds with moving vertices"
+      },
+      {
+       "id": "G3.10.8",
+       "title": "Symmetric constraints and repeated roots"
+      },
+      {
+       "id": "G3.10.9",
+       "title": "Competing extrema and missing endpoints"
+      }
+     ]
+    },
+    {
+     "id": "G3.11",
+     "title": "Advanced Solid Geometry and Spatial Reasoning",
+     "status": "core",
+     "sections": [
+      {
+       "id": "G3.11.1",
+       "title": "Reconstruction from pairwise distances"
+      },
+      {
+       "id": "G3.11.2",
+       "title": "Gram determinants and feasibility"
+      },
+      {
+       "id": "G3.11.3",
+       "title": "Opposite edges, heights and sphere centers"
+      },
+      {
+       "id": "G3.11.4",
+       "title": "Face areas, dihedral angles and volume"
+      },
+      {
+       "id": "G3.11.5",
+       "title": "Volume by comparison of sections"
+      },
+      {
+       "id": "G3.11.6",
+       "title": "Prismatoids and the middle section"
+      },
+      {
+       "id": "G3.11.7",
+       "title": "Feasible packings and sharp bounds"
+      },
+      {
+       "id": "G3.11.8",
+       "title": "Ambiguous metric reconstruction"
+      }
+     ]
+    },
+    {
+     "id": "G3.12",
+     "title": "Geometric Synthesis",
+     "status": "core",
+     "sections": [
+      {
+       "id": "G3.12.1",
+       "title": "Recovering a hidden constraint"
+      },
+      {
+       "id": "G3.12.2",
+       "title": "Combining models"
+      },
+      {
+       "id": "G3.12.3",
+       "title": "Recovering from a stalled approach"
+      },
+      {
+       "id": "G3.12.4",
        "title": "Timed mixed practice and validation"
       }
      ]
@@ -4255,6 +4373,7 @@ window.MATH_CURRICULUM_SHELF = {
   "geometry-2/G2.12",
   "geometry-2/G2.13",
   "geometry-2/G2.14",
+  "geometry-3/G3.1",
   "number-theory-2/N2.1",
   "number-theory-2/N2.2",
   "number-theory-2/N2.3",

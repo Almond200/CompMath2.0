@@ -334,7 +334,9 @@ Built forward from Sunday instead, the tree branches unevenly. Sunday has $4$ ch
     "ex-amc19": {
       kind: "example", slug: "2019-amc-12a-13",
       title: "Choose the most connected numbers first",
-      solution: String.raw`The conditions link $2,4,8$ (each divides the next), link $2,3$ to $6$, link $3$ to $9$, and leave $5$ and $7$ free. Choose in the order $2,4,8$ first: $3$, $2$ and $1$ ways, so $2,4,8$ get three different colors.
+      solution: String.raw`The conditions link $2,4,8$ (each divides the next), link $2,3$ to $6$, link $3$ to $9$, and leave $5$ and $7$ free ({{ref:fig:divisor-graph}}). Choose in the order $2,4,8$ first: $3$, $2$ and $1$ ways, so $2,4,8$ get three different colors.
+
+{{fig:divisor-graph}}
 
 Next $3$. Its choice affects $6$, which must differ from both $2$ and $3$. If $3$ gets the color of $2$ ($1$ way), then $6$ has $2$ choices; if not ($2$ ways), then $6$ has $1$. That is $1\cdot2+2\cdot1=4$ ways for $3$ and $6$. Then $9$ differs from $3$: $2$ ways. Finally $5$ and $7$: $3$ each.
 
@@ -409,22 +411,30 @@ The signal was the one-way rule. Without it, a path could return to the upper pe
     "p-amc19l": {
       kind: "practice", slug: "2019-amc-10a-14",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Sort by the directions of the lines. All four parallel: $0$ points. Three parallel and one more: $3$. Two pairs of parallels: $4$. One parallel pair and two lines of other directions: those two meet each of the pair ($4$ points) and each other, $5$ points, or $4$ if they meet on one of the pair. All four directions different: $6$ pairs of lines, and points can coincide only when three or more lines pass through one point; one triple point gives $1+3=4$, all four through one point gives $1$, and two triple points would share two lines, which is impossible. So $N\in\{0,1,3,4,5,6\}$ and never $2$, and the sum is $19$: (D).`
+      solution: String.raw`Sort by the directions of the lines ({{ref:fig:four-lines}} shows one configuration for each count). All four parallel: $0$ points. Three parallel and one more: $3$. Two pairs of parallels: $4$. One parallel pair and two lines of other directions: those two meet each of the pair ($4$ points) and each other, $5$ points, or $4$ if they meet on one of the pair. All four directions different: $6$ pairs of lines, and points can coincide only when three or more lines pass through one point; one triple point gives $1+3=4$, all four through one point gives $1$, and two triple points would share two lines, which is impossible. So $N\in\{0,1,3,4,5,6\}$ and never $2$, and the sum is $19$: (D).
+
+{{fig:four-lines}}`
     },
     "p-hmmt06": {
       kind: "practice", slug: "2006-hmmt-february-combinatorics-4",
       answer: "357", prompt: "Enter the integer answer.",
-      solution: String.raw`There are $3+2+3+7=15$ dots and $\binom{15}3=455$ triples. A triple fails exactly when all three dots lie on one side: $AB$ holds $4$ dots, $BC$ holds $5$ and $CA$ holds $9$, so $\binom43+\binom53+\binom93=4+10+84=98$ triples fail. The answer is $455-98=357$.`
+      solution: String.raw`There are $3+2+3+7=15$ dots and $\binom{15}3=455$ triples. A triple fails exactly when all three dots lie on one side: $AB$ holds $4$ dots, $BC$ holds $5$ and $CA$ holds $9$ ({{ref:fig:dots-triangle}}), so $\binom43+\binom53+\binom93=4+10+84=98$ triples fail. The answer is $455-98=357$.
+
+{{fig:dots-triangle}}`
     },
     "p-amc16": {
       kind: "practice", slug: "2016-amc-10b-14",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A square with lower left corner $(x,y)$ and side $k$ lies in the region when $x\ge1$ (at $x=0$ the line allows no height), $x+k\le5$, $y\ge0$, and its upper left corner is under the line: $y+k\le\pi x$. Count by size. Side $1$: for $x=1,2,3,4$ the values of $y$ number $3,6,9,12$, so $30$. Side $2$: for $x=1,2,3$, $2+5+8=15$. Side $3$: for $x=1,2$, $1+4=5$. Side $4$: $x=1$ allows none. The total is $50$: (D).`
+      solution: String.raw`A square with lower left corner $(x,y)$ and side $k$ lies in the region when $x\ge1$ (at $x=0$ the line allows no height), $x+k\le5$, $y\ge0$, and its upper left corner is under the line: $y+k\le\pi x$. Count by size. Side $1$: for $x=1,2,3,4$ the values of $y$ number $3,6,9,12$ ({{ref:fig:pi-squares}}), so $30$. Side $2$: for $x=1,2,3$, $2+5+8=15$. Side $3$: for $x=1,2$, $1+4=5$. Side $4$: $x=1$ allows none. The total is $50$: (D).
+
+{{fig:pi-squares}}`
     },
     "p-amc01": {
       kind: "practice", slug: "2001-amc-12-14",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Each of the $\binom92=36$ pairs of vertices is a side of exactly $2$ equilateral triangles, one on each side of it: $72$ in all. A triangle is counted once for each of its sides that joins two vertices of the nonagon. Only $A_1A_4A_7$, $A_2A_5A_8$ and $A_3A_6A_9$ have all three vertices on the nonagon, and each was counted three times instead of once. So the answer is $72-2\cdot3=66$: (D).`
+      solution: String.raw`Each of the $\binom92=36$ pairs of vertices is a side of exactly $2$ equilateral triangles, one on each side of it ({{ref:fig:nonagon}} shows the two on $A_1A_4$): $72$ in all. A triangle is counted once for each of its sides that joins two vertices of the nonagon. Only $A_1A_4A_7$, $A_2A_5A_8$ and $A_3A_6A_9$ have all three vertices on the nonagon, and each was counted three times instead of once. So the answer is $72-2\cdot3=66$: (D).
+
+{{fig:nonagon}}`
     },
     "p-umd08": {
       kind: "practice", slug: "2008-umd-hsmc-part-i-24",
@@ -436,7 +446,9 @@ From $110$ the bug goes to $010$ or $111$; prune each branch as soon as it is st
 - To $010$: next is $011$, the only new neighbor. From $011$, going to $001$ leaves $101$ and $111$, visited as $101,111$, and $111$ is not next to $H$: dead. Going to $111$ gives $101$, then $001$, then home: $1$ tour.
 - To $111$: from there $011$ or $101$. From $011$, the corners $010$, $001$ and $101$ remain; going to $010$ is stuck at once, and going to $001$ leads to $101$, which is stuck with $010$ unvisited: dead. From $101$ the bug is forced through $001$, $011$, $010$ and home: $1$ tour.
 
-So each start gives $2$ tours, and the answer is $6\cdot2=12$: (C).`
+{{fig:cube-tours}}
+
+So each start gives $2$ tours ({{ref:fig:cube-tours}}), and the answer is $6\cdot2=12$: (C).`
     },
     "c-odd": {
       kind: "checkpoint",
@@ -597,7 +609,9 @@ Across a boundary, $n$ ends in $0$ or in $01$, so $n+1$ differs from $n$ only in
     "r-aime97": {
       kind: "practice", slug: "1997-aime-2",
       answer: "125", prompt: "Enter the integer answer.",
-      solution: String.raw`A rectangle is chosen by two of the $9$ vertical lines and two of the $9$ horizontal ones: $r=\binom92^2=1296$. A $k\times k$ square fits in $(9-k)^2$ positions: $s=1^2+2^2+\cdots+8^2=204$. So $\frac sr=\frac{204}{1296}=\frac{17}{108}$, and $m+n=125$.`
+      solution: String.raw`A rectangle is chosen by two of the $9$ vertical lines and two of the $9$ horizontal ones ({{ref:fig:checker-rect}}): $r=\binom92^2=1296$. A $k\times k$ square fits in $(9-k)^2$ positions: $s=1^2+2^2+\cdots+8^2=204$. So $\frac sr=\frac{204}{1296}=\frac{17}{108}$, and $m+n=125$.
+
+{{fig:checker-rect}}`
     },
     "r-dig7": {
       kind: "practice",
@@ -614,7 +628,9 @@ Across a boundary, $n$ ends in $0$ or in $01$, so $n+1$ differs from $n$ only in
     "r-umd15": {
       kind: "practice", slug: "2015-umd-hsmc-part-i-17",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Read forward, the number has no known start. Read backward, every digit is forced. The two-digit multiples of $17$ or $23$ are $17,23,34,46,51,68,69,85,92$, and no two of them end in the same digit, so each digit has at most one possible predecessor. From the last digit $1$, reading backward: $1,5,8,6,4,3,2,9,6,4,3,2,9,\dots$ After the first three digits from the end, the digits $6,4,3,2,9$ repeat with period $5$. The first digit of $n$ is the $2015$th from the end, that is the $2012$th of the repeating part, and $2012=5\cdot402+2$, so it is the second of $6,4,3,2,9$: the digit $4$, (C).`
+      solution: String.raw`Read forward, the number has no known start. Read backward, every digit is forced. The two-digit multiples of $17$ or $23$ are $17,23,34,46,51,68,69,85,92$, and no two of them end in the same digit, so each digit has at most one possible predecessor ({{ref:fig:digit-chain}}). From the last digit $1$, reading backward: $1,5,8,6,4,3,2,9,6,4,3,2,9,\dots$ After the first three digits from the end, the digits $6,4,3,2,9$ repeat with period $5$. The first digit of $n$ is the $2015$th from the end, that is the $2012$th of the repeating part, and $2012=5\cdot402+2$, so it is the second of $6,4,3,2,9$: the digit $4$, (C).
+
+{{fig:digit-chain}}`
     },
     "rp-lex": {
       kind: "practice", proof: true,

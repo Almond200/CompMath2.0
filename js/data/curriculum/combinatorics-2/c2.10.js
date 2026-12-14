@@ -587,7 +587,9 @@ $$\begin{aligned}E&=1+\frac1{17}\cdot\frac{17}{16}+\frac{16}{17}\cdot17\\&=1+\fr
       solution: String.raw`__States.__ Let $a_n$ be the probability of escaping from pad $n$; $a_0=0$, $a_{10}=1$. From any pad, ten jumps to the right end the process, so {{ref:lem-finite}} applies and the equations of {{ref:thm-absorb}} have one solution:
 $$\begin{gathered}a_n=\frac n{10}\,a_{n-1}+\Bigl(1-\frac n{10}\Bigr)a_{n+1},\\(1\le n\le9).\end{gathered}$$
 
-__Symmetry.__ Reflect the pads, $n\mapsto10-n$. From pad $10-n$ the frog moves left with probability $\frac{10-n}{10}$, which is its probability of moving right from $n$. So the reflected process is the same process, and escaping from $10-n$ corresponds to being eaten from $n$: $a_{10-n}=1-a_n$. In particular $a_5=\frac12$.
+{{fig:lily-pads}}
+
+__Symmetry.__ Reflect the pads, $n\mapsto10-n$ ({{ref:fig:lily-pads}}). From pad $10-n$ the frog moves left with probability $\frac{10-n}{10}$, which is its probability of moving right from $n$. So the reflected process is the same process, and escaping from $10-n$ corresponds to being eaten from $n$: $a_{10-n}=1-a_n$. In particular $a_5=\frac12$.
 
 __Solve upward.__ Write each $a_n$ as a multiple of $a_1$. The equation at $1$ gives $a_1=\frac9{10}a_2$, so $a_2=\frac{10}9a_1$. Solving the equation at $n$ for $a_{n+1}$ in turn,
 $$\begin{gathered}a_3=\frac{41}{36}a_1,\\a_4=\frac{145}{126}a_1,\\a_5=\frac{73}{63}a_1.\end{gathered}$$
@@ -596,10 +598,12 @@ Then $a_5=\frac12$ gives $a_1=\frac{63}{146}$: (C).`
     "ex-hmmt03": {
       kind: "example", slug: "2003-hmmt-february-combinatorics-3",
       title: "Win by two",
-      solution: String.raw`__States.__ The state is Daniel's lead $d\in\{-1,0,1\}$; the game ends at $d=\pm2$. Two points in a row by either player end it from any state, so {{ref:lem-finite}} applies with $L=2$, $c\ge0.4^2$.
+      solution: String.raw`__States.__ The state is Daniel's lead $d\in\{-1,0,1\}$; the game ends at $d=\pm2$ ({{ref:fig:win-by-two}}). Two points in a row by either player end it from any state, so {{ref:lem-finite}} applies with $L=2$, $c\ge0.4^2$.
 
 __Equations.__ With $a_d$ the probability that Daniel wins,
 $$\begin{gathered}a_1=0.6+0.4\,a_0,\\a_{-1}=0.6\,a_0,\\a_0=0.6\,a_1+0.4\,a_{-1}.\end{gathered}$$
+
+{{fig:win-by-two}}
 
 __Solve.__ Substituting, $a_0=0.36+0.24a_0+0.24a_0$, so $0.52\,a_0=0.36$ and $a_0=\frac9{13}$. A $60\%$ chance per point becomes about $69\%$ per game: winning by two amplifies an edge.`
     },
@@ -637,7 +641,9 @@ In terms of $a_1$: the equation at $1$ gives $4a_1=\frac12a_1+a_2$, so $a_2=\fra
     "p-amc17": {
       kind: "practice", slug: "2017-amc-12a-22",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The particle lives on the $9$ points with $|x|,|y|\le1$ until it steps onto the square. By symmetry there are three states: the origin $O$, an edge point $E$ such as $(1,0)$, and a corner point $K$ such as $(1,1)$. From any of them, two steps outward reach the square, so {{ref:lem-finite}} applies.
+      solution: String.raw`The particle lives on the $9$ points with $|x|,|y|\le1$ until it steps onto the square. By symmetry there are three states: the origin $O$, an edge point $E$ such as $(1,0)$, and a corner point $K$ such as $(1,1)$ ({{ref:fig:particle}}). From any of them, two steps outward reach the square, so {{ref:lem-finite}} applies.
+
+{{fig:particle}}
 
 From $K=(1,1)$ the eight neighbors are the corner $(2,2)$, four side points, two edge points and $O$; from $E=(1,0)$ they are three side points, two corner points $K$, two edge points and $O$; from $O$ they are four $E$ and four $K$. With $o,e,k$ the probabilities of reaching a corner,
 $$\begin{gathered}o=\tfrac{e+k}2,\\k=\tfrac18+\tfrac28e+\tfrac18o,\\e=\tfrac28k+\tfrac28e+\tfrac18o.\end{gathered}$$
@@ -951,7 +957,9 @@ So $100m+n=754$.`
     "ch-aime16": {
       kind: "practice", slug: "2016-aime-i-13",
       answer: "273", prompt: "Enter the expected number of jumps.",
-      solution: String.raw`__One coordinate.__ Only the height $y$ matters. For $y\ge1$, a jump goes up or down with probability $\frac14$ each and sideways with probability $\frac12$; at $y=0$ it goes up with probability $\frac13$ and sideways with probability $\frac23$. From any height, $24$ upward jumps in a row reach the river, so {{ref:lem-finite}} applies.
+      solution: String.raw`__One coordinate.__ Only the height $y$ matters ({{ref:fig:river}}). For $y\ge1$, a jump goes up or down with probability $\frac14$ each and sideways with probability $\frac12$; at $y=0$ it goes up with probability $\frac13$ and sideways with probability $\frac23$. From any height, $24$ upward jumps in a row reach the river, so {{ref:lem-finite}} applies.
+
+{{fig:river}}
 
 __Differences.__ Let $e_y$ be the expected number of jumps from height $y$, $e_{24}=0$, and $d_y=e_y-e_{y+1}$. At $0$, $e_0=1+\frac13e_1+\frac23e_0$ gives $d_0=3$. For $y\ge1$, $e_y=1+\frac14e_{y+1}+\frac14e_{y-1}+\frac12e_y$ gives $2e_y=4+e_{y+1}+e_{y-1}$, that is, $d_y=d_{y-1}+4$. So $d_y=4y+3$.
 
@@ -960,7 +968,9 @@ So $e_{21}=d_{21}+d_{22}+d_{23}=87+91+95=273$.`
     "ch-aime21": {
       kind: "practice", slug: "2021-aime-i-12",
       answer: "19", prompt: "Enter $m+n$.",
-      solution: String.raw`__States.__ Record the three gaps between consecutive frogs around the $12$-gon; they are even, sum to $12$, and start as $(4,4,4)$. The frogs stop when a gap is $0$. Up to rotation and reflection the states are $(4,4,4)$, $(2,4,6)$ and $(2,2,8)$.
+      solution: String.raw`__States.__ Record the three gaps between consecutive frogs around the $12$-gon; they are even, sum to $12$, and start as $(4,4,4)$ ({{ref:fig:frogs12}}). The frogs stop when a gap is $0$. Up to rotation and reflection the states are $(4,4,4)$, $(2,4,6)$ and $(2,2,8)$.
+
+{{fig:frogs12}}
 
 __Transitions.__ Each gap changes by $-2$, $0$ or $+2$ according to the two frogs at its ends. Listing the $8$ equally likely moves: from $(4,4,4)$, all frogs moving the same way ($2$ moves) keep $(4,4,4)$ and the other $6$ give $(2,4,6)$. From $(2,4,6)$, $2$ moves close the gap of $2$, $1$ gives $(4,4,4)$, $1$ gives $(2,2,8)$ and $4$ keep $(2,4,6)$. From $(2,2,8)$, $4$ moves stop, $2$ give $(2,4,6)$ and $2$ keep $(2,2,8)$. From every state the process stops within two minutes with probability at least $\frac1{32}$, so {{ref:lem-finite}} applies.
 
@@ -988,7 +998,9 @@ __Solve.__ The first gives $o_1=6-11o_\varnothing$. Subtracting the third from t
       solution: String.raw`__Counting regions.__ With probability $1$ no three segments meet at a point and no endpoints coincide. A new segment crossing $k$ earlier segments at $k$ points is cut into $k+1$ pieces, and each piece splits one region into two. The two diameters give $4$ regions, so
 $$\begin{aligned}\text{regions}=4+25&+(\text{chord–diameter crossings})\\&+(\text{chord–chord crossings}).\end{aligned}$$
 
-__Chords and diameters.__ A chord joins two of the four quadrants, each of the $6$ pairs being equally likely. Adjacent quadrants ($4$ pairs) give one crossing with a diameter, opposite ones ($2$ pairs) give two: on average $\frac{4+4}6=\frac43$ per chord.
+__Chords and diameters.__ A chord joins two of the four quadrants, each of the $6$ pairs being equally likely. Adjacent quadrants ($4$ pairs) give one crossing with a diameter, opposite ones ($2$ pairs) give two ({{ref:fig:disk-chords}}): on average $\frac{4+4}6=\frac43$ per chord.
+
+{{fig:disk-chords}}
 
 __Two chords.__ If the two chords use a common quadrant, the order of their two endpoints in it is equally likely either way, and exchanging it turns a crossing into a non-crossing, so they cross with probability $\frac12$. If they use four different quadrants, they cross for certain when both join opposite quadrants ($2$ of the $36$ ordered type pairs) and never when they join the two halves on either side of a diameter ($4$ type pairs). So the probability is $\dfrac{30\cdot\frac12+2}{36}=\dfrac{17}{36}$.
 
@@ -1001,7 +1013,9 @@ $$\begin{aligned}4+25+25\cdot\frac43+\binom{25}2\cdot\frac{17}{36}&=29+\frac{100
       hints: [String.raw`For which arrangements is the score at least $s$, and how many are there?`],
       solution: String.raw`__Tails.__ An arrangement is a permutation $\sigma$, the rook in row $i$ standing in column $\sigma(i)$. The score is at least $s$ when $i+\sigma(i)\ge s$ for every $i$. Row $i$ then allows the columns from $\max(1,s-i)$ to $6$, and these sets are nested. Choosing columns for the most restricted rows first, row $i$ (taken in increasing order) has $\min(6,7-s+i)-(i-1)$ free columns. For $s=3,4,5,6,7$ this gives
 $$\begin{gathered}5\cdot5!=600,\\4^3\cdot3!=384,\\3^4\cdot2=162,\\2^5=32,\\1,\end{gathered}$$
-and $0$ for $s\ge8$.
+and $0$ for $s\ge8$. {{ref:fig:rooks6}} shows the case $s=4$.
+
+{{fig:rooks6}}
 
 The score is always at least $2$, so $P(\text{score}\ge1)=P(\text{score}\ge2)=1$, and by {{ref:thm-tail}}
 $$\begin{aligned}E&=2+\frac{600+384+162+32+1}{720}\\&=2+\frac{1179}{720}=\frac{291}{80},\end{aligned}$$
@@ -1012,7 +1026,9 @@ so $p+q=371$.`
       answer: "7420", prompt: "Enter the sum of the absolute values.",
       solution: String.raw`__Indicators.__ $X$ is the sum of the indicators $Y_S$ of the $\binom84=70$ four-sets, each with $E[Y_S]=p^6$. By {{ref:thm-varsum}}, $\operatorname{Var}(X)=\sum_{S,T}\operatorname{Cov}(Y_S,Y_T)$ over ordered pairs.
 
-__Covariances by overlap.__ If $|S\cap T|\le1$, the two sets share no edge, the indicators are independent, and the covariance is $0$. If $|S\cap T|=2$ they share one edge, need $11$ edges, and $\operatorname{Cov}=p^{11}-p^{12}$; there are $70\cdot\binom42\binom42=2520$ such ordered pairs. If $|S\cap T|=3$ they share three edges: $p^9-p^{12}$, for $70\cdot4\cdot4=1120$ pairs. If $S=T$: $p^6-p^{12}$, for $70$ pairs.
+__Covariances by overlap.__ If $|S\cap T|\le1$, the two sets share no edge, the indicators are independent, and the covariance is $0$. If $|S\cap T|=2$ they share one edge, need $11$ edges, and $\operatorname{Cov}=p^{11}-p^{12}$; there are $70\cdot\binom42\binom42=2520$ such ordered pairs. If $|S\cap T|=3$ they share three edges ({{ref:fig:overlap}}): $p^9-p^{12}$, for $70\cdot4\cdot4=1120$ pairs. If $S=T$: $p^6-p^{12}$, for $70$ pairs.
+
+{{fig:overlap}}
 
 __Total.__ $f(p)=70p^6+1120p^9+2520p^{11}-3710p^{12}$, and the sum of the absolute values of the coefficients is $70+1120+2520+3710=7420$.`
     }

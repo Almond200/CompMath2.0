@@ -70,6 +70,101 @@ f.tag((1, 0), "R", at=135); f.tag((5, 0), "S", at=45); f.tag((m, 0), "m", at=90)
 f.tag((m, fb(m)), "f(m)", at=270)
 keep(f)
 
+# ---- Added in the diagram pass (2026-12-13): pictures for the visual problems ----
+def tx(f, p, text, size=LENGTH_SIZE, italic=False):
+    """Fixed text centered at the figure point p."""
+    x, y = f.X(p); f.free(x, y + size * 0.3, text, size, italic=italic)
+def smp(a, b, n=400): return [a + (b - a) * i / n for i in range(n + 1)]
+def neg(v): return (f"{v:g}").replace("-", "−")
+def gaxes(f, x0, x1, y0, y1, xt=(), yt=(), S=lambda x, y: (x, y), xabove=(), yright=()):
+    """Coordinate axes as arrows, with small ticks and upright tick labels: below the x-axis and left of the
+    y-axis, or above (the values in xabove) and right (values in yright)."""
+    f.arrow(S(x0, 0), S(x1, 0)); f.arrow(S(0, y0), S(0, y1))
+    for v in xt:
+        p = S(v, 0); px, py = f.X(p); q = 4 / f.s
+        f.seg((p[0], p[1] - q), (p[0], p[1] + q))
+        f.free(px, py - 8 if v in xabove else py + 20, neg(v), 16)
+    for v in yt:
+        p = S(0, v); px, py = f.X(p); q = 4 / f.s
+        f.seg((p[0] - q, p[1]), (p[0] + q, p[1]))
+        f.free(px + (14 if v in yright else -14), py + 5.5, neg(v), 16)
+def window(fn, a, b, lo, hi, n=600):
+    """Sample y = fn(x) on [a, b], keeping the points with lo <= y <= hi (one run for a parabola)."""
+    return [(x, fn(x)) for x in smp(a, b, n) if lo <= fn(x) <= hi]
+
+# abs-levels (2020 SMT Algebra 5): f = (x-h)^2 + k with k = -2525 meets y = 2020 and y = -2020 in an arithmetic progression.
+k0 = -2525; u0, v0 = math.sqrt(-2020 - k0), math.sqrt(2020 - k0)
+assert close(v0, 3 * u0) and close(u0 * u0, 505)
+xs = [-v0, -u0, u0, v0]
+assert all(close(b - a, 2 * u0) for a, b in zip(xs, xs[1:]))
+L = lambda x, y: (x / 10, y / 1000)
+f = Fig("abs-levels", "An upward parabola with its axis x = h dashed and its vertex below the line y = -2020. The horizontal lines y = 2020 and y = -2020 are dashed. The parabola crosses the upper line at h - v and h + v and the lower line at h - u and h + u; the four crossing points are equally spaced from left to right",
+        "The graph of $f(x)=(x-h)^2+k$ and the lines $y=\\pm2020$ (dashed). The lower line is crossed at $h\\pm u$ and the upper one at $h\\pm v$, so in order the four solutions are $h-v$, $h-u$, $h+u$, $h+v$.",
+        (-9.2, 10.9, -3.6, 4.0), width=440)
+f.arrow(L(-88, 0), L(88, 0))
+f.seg(L(0, -3000), L(0, 3600), "aux")
+for c in (2020, -2020): f.seg(L(-86, c), L(86, c), "aux")
+f.curve([L(x, y) for x, y in window(lambda x: x * x + k0, -78, 78, -2600, 3500)], "key")
+for x, nm in zip(xs, ("h − v", "h − u", "h + u", "h + v")):
+    y = x * x + k0; assert close(abs(y), 2020)
+    f.dot(L(x, y)); f.tag(L(x, y), nm, at=(160 if x < 0 else 20) if y > 0 else (200 if x < 0 else -20))
+tx(f, L(0, 3850), "x = h", italic=False)
+tx(f, L(100, 2020), "2020"); tx(f, L(102.5, -2020), "−2020")
+keep(f)
+
+# vertex-path (1984 AHSME 22): the vertices of y = x^2 + t x + 1 (a = c = 1) lie on y = 1 - x^2.
+ts = (-3, -1.5, 0, 1.5, 3)
+for t in ts:
+    vx, vy = -t / 2, 1 - t * t / 4
+    assert close(vy, 1 - vx * vx) and close(vx * vx + t * vx + 1, vy)
+f = Fig("vertex-path", "Five upward parabolas y = x squared + t x + 1 for t = -3, -1.5, 0, 1.5 and 3, all through the point (0, 1). Their vertices are marked, and the downward parabola y = 1 - x squared, drawn heavier, passes through all five vertices",
+        "The parabolas $y=x^2+tx+1$ for $t=-3,-1.5,0,1.5,3$ (here $a=c=1$). Their vertices lie on the parabola $y=1-x^2$ (heavier), and every point of it is the vertex for one $t$.",
+        (-3.4, 3.4, -2.0, 3.4), width=420)
+gaxes(f, -3.2, 3.2, -1.8, 3.1, xt=(-2, -1, 1, 2), yt=())
+for t in ts:
+    f.curve(window(lambda x: x * x + t * x + 1, -3.2, 3.2, -1.8, 3.0))
+f.curve(window(lambda x: 1 - x * x, -3.2, 3.2, -1.8, 3.0), "key")
+for t in ts: f.dot((-t / 2, 1 - t * t / 4))
+tx(f, (2.55, -1.55), "y = 1 − x²")
+keep(f)
+
+# band (2008 HMMT February Algebra 3): |q(x)| <= 2 for q = x^2 + 2ax + 3a; a = 1 touches the band once.
+q1 = lambda x: x * x + 2 * x + 3; q0 = lambda x: x * x
+assert close(q1(-1), 2) and min(q1(x) for x in smp(-4, 2, 600)) >= 2 - 1e-12
+assert [round(x, 6) for x in smp(-3, 3, 600) if abs(q1(x)) <= 2] == [-1.0]
+f = Fig("band", "The horizontal band between the dashed lines y = -2 and y = 2 is shaded. The parabola y = x squared + 2x + 3, drawn heavier, has its vertex (-1, 2) on the upper edge of the band and otherwise stays above it. The parabola y = x squared dips into the band, staying inside it for a whole interval of x",
+        "The band $|y|\\le2$ (shaded). For $a=1$ the graph of $q(x)=x^2+2x+3$ (heavier) touches the band only at its vertex $(-1,2)$: one solution. For $a=0$ the graph of $q(x)=x^2$ runs inside the band over a whole interval.",
+        (-4.2, 4.4, -2.9, 5.0), width=420)
+f.poly([(-3.9, -2), (2.9, -2), (2.9, 2), (-3.9, 2)], "ff")
+gaxes(f, -4.0, 3.2, -2.7, 4.9, xt=(-1,))
+for c in (2, -2): f.seg((-3.9, c), (2.9, c), "aux")
+f.curve(window(q1, -4, 2.2, -3, 4.6), "key")
+f.curve(window(q0, -3, 3, -3, 4.6), "key2")
+f.dot((-1, 2))
+tx(f, (3.62, 2.3), "y = 2"); tx(f, (3.55, -1.7), "y = −2")
+tx(f, (-3.3, 3.9), "a = 1"); tx(f, (1.45, 4.3), "a = 0")
+keep(f)
+
+# two-parabolas (2009 AMC 12A 23): g(x) = -f(100 - x); g passes through the vertex of f. Drawn with the
+# distance between the axes as the unit and the axis of f at 0: f = 1/2 - x^2, g = (x - 1)^2 - 1/2.
+F2 = lambda x: 0.5 - x * x; G2 = lambda x: (x - 1) ** 2 - 0.5
+assert close(G2(0), F2(0))                                      # the vertex of f is on g
+for x in smp(-2, 3, 50): assert close(G2(x), -F2(1 - x))        # g is f turned about (1/2, 0)
+w = 1 / math.sqrt(2); X4 = [-w, 1 - w, w, 1 + w]
+assert all(close(F2(x), 0) or close(G2(x), 0) for x in X4) and X4 == sorted(X4)
+assert close((X4[3] - X4[0]) / (X4[2] - X4[1]), (math.sqrt(2) + 1) / (math.sqrt(2) - 1))
+S2 = lambda x, y: (2.2 * x, 2.2 * y)
+f = Fig("two-parabolas", "A downward parabola with vertex V above the x-axis and an upward parabola with vertex W below it, the second the first turned upside down about a point of the x-axis halfway between their axes. The upward parabola passes through V. The four x-intercepts are marked x1, x2, x3, x4 from left to right: x1 and x3 belong to the downward parabola, x2 and x4 to the upward one",
+        "The graphs of $f$ (heavier, vertex $V$) and $g$ (vertex $W$). The graph of $g$ passes through $V$; the intercepts alternate between the two graphs, so $x_3-x_2$ is the overlap of the two intervals between roots.",
+        (-2.3, 4.6, -1.7, 1.8), width=420)
+f.arrow(S2(-1.0, 0), S2(2.05, 0))
+f.curve([S2(x, y) for x, y in window(F2, -1.0, 2.0, -0.75, 0.75)], "key")
+f.curve([S2(x, y) for x, y in window(G2, -1.0, 2.0, -0.75, 0.75)], "key2")
+f.point(S2(0, 0.5), "V", at=90); f.point(S2(1, -0.5), "W", at=270)
+for x, nm, a in zip(X4, ("x₁", "x₂", "x₃", "x₄"), (225, 135, 45, 315)):
+    f.dot(S2(x, 0)); f.tag(S2(x, 0), nm, at=a)
+keep(f)
+
 js = ("// Generated by tools/curriculum/figures/a2_06.py from exact formulas; do not edit by hand.\n"
       "window.MATH_CURRICULUM_FIGURES = window.MATH_CURRICULUM_FIGURES || {};\n"
       f"window.MATH_CURRICULUM_FIGURES[\"{KEY}\"] = {json.dumps(FIGS, ensure_ascii=False, indent=1)};\n")

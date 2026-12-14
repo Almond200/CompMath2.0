@@ -616,7 +616,9 @@ So each of the $2018$ pairs $f_n(a)+f_n(1-a)$ equals $1$, and the expression equ
 
 __A point beyond the given piece.__ $-9.25=-12+2.75$, so $f(-9.25)=f(2.75)$. The formula covers only $[0,2]$, but $f(2.75)=f(2.75-4)=f(-1.25)=f(1.25)=1.5625$.
 
-In both cases periodicity moved the input near $0$ and evenness moved it into $[0,2]$. Together they say more: $f(4-x)=f(-x)=f(x)$, so the graph is also symmetric in the line $x=2$. On $[2,4]$ it is the mirror image of the piece on $[0,2]$, and $f(x)=(4-x)^2$ there; for instance $f(2.75)=1.25^2$, as found.`
+In both cases periodicity moved the input near $0$ and evenness moved it into $[0,2]$. Together they say more: $f(4-x)=f(-x)=f(x)$, so the graph is also symmetric in the line $x=2$. On $[2,4]$ it is the mirror image of the piece on $[0,2]$, and $f(x)=(4-x)^2$ there; for instance $f(2.75)=1.25^2$, as found. {{ref:fig:even-periodic}} shows both symmetries.
+
+{{fig:even-periodic}}`
     },
     "p-columbus09": {
       kind: "practice", slug: "2009-columbus-state-tournament-45",
@@ -686,7 +688,9 @@ So $t_{n+2}=-\dfrac1{t_n}$, and $t_{n+4}=t_n$. The terms are $2$, $\frac13$, $-\
       kind: "practice",
       problem: String.raw`A function $f$ on $\mathbb R$ has a graph symmetric in the line $x=1$ and about the point $(3,0)$, and $f(x)=3-x$ for $1\le x\le3$. Find $f(2029.5)$.`,
       answer: "-3/2",
-      solution: String.raw`By {{ref:thm-rel}}, part 4, $4(3-1)=8$ is a period. Since $2029.5=8\cdot253+5.5$, $f(2029.5)=f(5.5)$. The center gives $f(5.5)=-f(6-5.5)=-f(0.5)$, and the axis gives $f(0.5)=f(1.5)=1.5$. So $f(2029.5)=-\frac32$.`
+      solution: String.raw`By {{ref:thm-rel}}, part 4, $4(3-1)=8$ is a period. Since $2029.5=8\cdot253+5.5$, $f(2029.5)=f(5.5)$. The center gives $f(5.5)=-f(6-5.5)=-f(0.5)$, and the axis gives $f(0.5)=f(1.5)=1.5$. So $f(2029.5)=-\frac32$. The three points are marked in {{ref:fig:axis-center}}.
+
+{{fig:axis-center}}`
     },
     "p-aime01": {
       kind: "practice", slug: "2001-aime-ii-3",

@@ -288,7 +288,9 @@ The three states never had to be told apart: each sends two arrows, so they coul
     "ex-cmimc18": {
       kind: "example", slug: "2018-cmimc-combinatorics-3",
       title: "A state with two layers",
-      solution: String.raw`__What do you need to know?__ The point is not enough: whether stepping onto $(2,2)$ moves Michelle elsewhere depends on whether the devices have been used. So the state is the point together with a flag, used or unused. Picture two copies of the grid: Michelle starts in the unused copy, and her first arrival at $(2,2)$ or $(3,3)$ moves her to the other device's point in the used copy, where the grid is ordinary.
+      solution: String.raw`__What do you need to know?__ The point is not enough: whether stepping onto $(2,2)$ moves Michelle elsewhere depends on whether the devices have been used. So the state is the point together with a flag, used or unused. Picture two copies of the grid ({{ref:fig:teleport}}): Michelle starts in the unused copy, and her first arrival at $(2,2)$ or $(3,3)$ moves her to the other device's point in the used copy, where the grid is ordinary.
+
+{{fig:teleport}}
 
 __The unused copy.__ Paths in it never land on $(2,2)$ or $(3,3)$. Paths from $(0,0)$ to $(5,5)$ avoiding both points, by subtracting those through either point:
 $$\begin{aligned}&\binom{10}5-\Bigl[\binom42\binom63+\binom63\binom42-\binom42\binom21\binom42\Bigr]\\&\quad=252-(120+120-72)=84.\end{aligned}$$
@@ -378,7 +380,9 @@ There are $114+96+62=272$ schedules. Nine states became three, and the arithmeti
     "ex-cmimc17": {
       kind: "example", slug: "2017-cmimc-combinatorics-3",
       title: "Merging by distance",
-      solution: String.raw`__What do you need to know?__ Where Annie is: six states. But the question only asks about the start, and the hexagon looks the same from the start in both directions, so group the vertices by their distance from the start: $0$, $1$ (two vertices), $2$ (two vertices) and $3$ (the opposite vertex).
+      solution: String.raw`__What do you need to know?__ Where Annie is: six states. But the question only asks about the start, and the hexagon looks the same from the start in both directions, so group the vertices by their distance from the start: $0$, $1$ (two vertices), $2$ (two vertices) and $3$ (the opposite vertex) ({{ref:fig:hexagon}}).
+
+{{fig:hexagon}}
 
 __Check the merge.__ The start has $2$ arrows into distance $1$. Each vertex at distance $1$ has $1$ arrow to the start and $1$ to distance $2$; each vertex at distance $2$ has $1$ arrow to distance $1$ and $1$ to distance $3$; the opposite vertex has $2$ arrows into distance $2$. Vertices in the same group send the same numbers of arrows into each group, so {{ref:thm-merge}} gives, for the counts $d_0,d_1,d_2,d_3$ of walks,
 $$\begin{gathered}d_0'=d_1,\qquad d_1'=2d_0+d_2,\\ d_2'=d_1+2d_3,\qquad d_3'=d_2.\end{gathered}$$
@@ -537,8 +541,10 @@ The answer is $70\cdot9=630$.`
       problem: String.raw`In how many ways can a $2\times4$ board be tiled by $1\times1$ squares and $1\times2$ dominoes (in either direction)?`,
       solution: String.raw`__Why the first column does not split cleanly.__ A $2\times n$ board with dominoes only splits on its first column (C2.5.1). With squares too, the top cell can start a horizontal domino while the bottom cell is a square, and then the region left is not a board.
 
-__Profiles.__ After the first $j$ columns are full, the profile of column $j+1$ is empty ($e$), one cell covered ($o$, merging top and bottom by turning the board over), or both covered ($f$). From an empty profile the column is filled by a vertical domino or two squares (next profile empty, $2$ ways), by a square and a horizontal domino in either order (one cell sticking out, $2$ ways), or by two horizontal dominoes (both sticking out). From one covered cell, the other cell is a square (empty) or starts a horizontal domino (one cell sticking out). From a full profile the next column is already covered. So
+__Profiles.__ After the first $j$ columns are full, the profile of column $j+1$ is empty ($e$), one cell covered ($o$, merging top and bottom by turning the board over), or both covered ($f$). From an empty profile the column is filled by a vertical domino or two squares (next profile empty, $2$ ways), by a square and a horizontal domino in either order (one cell sticking out, $2$ ways), or by two horizontal dominoes (both sticking out); {{ref:fig:profiles}} shows the five. From one covered cell, the other cell is a square (empty) or starts a horizontal domino (one cell sticking out). From a full profile the next column is already covered. So
 $$e'=2e+o+f,\qquad o'=2e+o,\qquad f'=e.$$
+
+{{fig:profiles}}
 
 __The table__, from $(e,o,f)=(1,0,0)$ before the first column; the board is finished when the profile after column $4$ is empty:
 
@@ -572,7 +578,9 @@ There are $153$ tilings. The zeros are no accident: a board with an odd number o
       answer: "53", prompt: "Enter the number of tilings.",
       solution: String.raw`Let $a_n$ count tilings of the $2\times n$ board and $c_n$ tilings of the $2\times n$ board with one corner cell of the first column removed.
 
-__The full board.__ The first column is covered by a vertical domino ($a_{n-1}$), by two horizontal dominoes ($a_{n-2}$), or by an L-tromino that also covers one cell of column $2$, top or bottom ($2c_{n-1}$). (An L-tromino covering one cell of column $1$ and both of column $2$ would leave the other cell of column $1$ with no tile.) So $a_n=a_{n-1}+a_{n-2}+2c_{n-1}$.
+__The full board.__ The first column is covered by a vertical domino ($a_{n-1}$), by two horizontal dominoes ($a_{n-2}$), or by an L-tromino that also covers one cell of column $2$, top or bottom ($2c_{n-1}$); see {{ref:fig:ltri}}. (An L-tromino covering one cell of column $1$ and both of column $2$ would leave the other cell of column $1$ with no tile.) So $a_n=a_{n-1}+a_{n-2}+2c_{n-1}$.
+
+{{fig:ltri}}
 
 __The board with a corner missing.__ The single cell of the first column is covered by a horizontal domino, leaving a $2\times(n-1)$ board with a corner missing ($c_{n-1}$), or by the L-tromino filling the rest of the first $2\times2$ square ($a_{n-2}$). So $c_n=c_{n-1}+a_{n-2}$.
 
@@ -582,7 +590,9 @@ With $a_0=a_1=1$, $c_1=0$: $c_2=1$, $a_2=2$; $a_3=5$, $c_3=2$; $a_4=11$, $c_4=4$
       kind: "practice",
       problem: String.raw`A $3\times5$ board has the middle cell of its second column removed. In how many ways can the remaining $14$ cells be tiled by $1\times2$ dominoes?`,
       answer: "8", prompt: "Enter the number of tilings.",
-      solution: String.raw`Tile from the left. The middle cell of column $1$ can no longer be covered horizontally, so it is covered by a vertical domino with the top or the bottom cell; say the top (the other case is its mirror image). The bottom cell of column $1$ then needs a horizontal domino into column $2$. Column $2$ now has its middle removed and its bottom covered, so its top cell needs a horizontal domino into column $3$. What remains is columns $3$ to $5$ with the top cell of column $3$ covered: a $3\times3$ board with a corner missing, which has $g_3=4$ tilings by the table of {{ref:ex-hmmt99}}. With the mirror case, the answer is $2\cdot4=8$.`
+      solution: String.raw`Tile from the left. The middle cell of column $1$ can no longer be covered horizontally, so it is covered by a vertical domino with the top or the bottom cell; say the top (the other case is its mirror image). The bottom cell of column $1$ then needs a horizontal domino into column $2$. Column $2$ now has its middle removed and its bottom covered, so its top cell needs a horizontal domino into column $3$. What remains is columns $3$ to $5$ with the top cell of column $3$ covered ({{ref:fig:hole}}): a $3\times3$ board with a corner missing, which has $g_3=4$ tilings by the table of {{ref:ex-hmmt99}}. With the mirror case, the answer is $2\cdot4=8$.
+
+{{fig:hole}}`
     },
     "c-diag": {
       kind: "checkpoint",
@@ -625,7 +635,11 @@ The same reasoning works in any strip: the state graph is fixed, so a long walk 
     "p-amc21": {
       kind: "practice", slug: "2021-fall-amc-12b-17",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The points within $1$ of the start are the start $O$ and its six neighbors, which form a regular hexagon of side $1$. By symmetry the six neighbors merge into one state $N$. From $O$ all $6$ moves lead to $N$. From a neighbor, $1$ move returns to $O$, $2$ moves go to the adjacent neighbors on the hexagon, and $3$ leave the region. So, counting move sequences, $o'=n$ and $n'=6o+2n$. From $(o,n)=(1,0)$: $(0,6)$, $(6,12)$, $(12,60)$, $(60,192)$, $(192,744)$. After $5$ moves $192+744=936$ of the $6^5=7776$ sequences stay in the region, and $\dfrac{936}{7776}=\dfrac{13}{108}$, choice (A).`
+      solution: String.raw`The points within $1$ of the start are the start $O$ and its six neighbors, which form a regular hexagon of side $1$. By symmetry the six neighbors merge into one state $N$. From $O$ all $6$ moves lead to $N$. From a neighbor, $1$ move returns to $O$, $2$ moves go to the adjacent neighbors on the hexagon, and $3$ leave the region ({{ref:fig:tri-grid}}).
+
+{{fig:tri-grid}}
+
+So, counting move sequences, $o'=n$ and $n'=6o+2n$. From $(o,n)=(1,0)$: $(0,6)$, $(6,12)$, $(12,60)$, $(60,192)$, $(192,744)$. After $5$ moves $192+744=936$ of the $6^5=7776$ sequences stay in the region, and $\dfrac{936}{7776}=\dfrac{13}{108}$, choice (A).`
     },
     "c-mod3": {
       kind: "checkpoint",
@@ -709,7 +723,9 @@ The answer is $208$; as a check, the row sums are powers of $2$.`
       answer: "367", prompt: "Enter the number of ways.",
       solution: String.raw`__As a trace.__ Let the state of a bulb be the number of consecutive off bulbs ending at it, going around the ring ($0$ if it is on; at most $3$). From state $j$, turning the next bulb on leads to $0$ and leaving it off leads to $j+1$ if $j<3$. A valid ring (it has an on bulb, since nine bulbs cannot all be off) gives a closed walk of $9$ arrows, and each closed walk gives a valid ring, so the count is $\operatorname{tr}T^9$ ({{ref:thm-matrix}}). Its diagonal entries are $208,100,44,15$, and the trace is $367$.
 
-__By hand: cut the ring.__ Let $s$ be the total number of off bulbs at the two ends of the row $1,\dots,9$, at most $3$ since they are consecutive around the ring; for each $s$ there are $s+1$ ways to split them between the ends. The middle part, of length $9-s$, starts and ends with an on bulb and has no four consecutive offs, so it is an on bulb, a string of length $7-s$ with no four consecutive offs, and an on bulb. Such strings of length $k$ number $1,2,4,8,15,29,56,108$ for $k=0,\dots,7$ (each is the sum of the four before). So the count is $108+2\cdot56+3\cdot29+4\cdot15=367$.`
+__By hand: cut the ring.__ Let $s$ be the total number of off bulbs at the two ends of the row $1,\dots,9$, at most $3$ since they are consecutive around the ring ({{ref:fig:bulbs}}); for each $s$ there are $s+1$ ways to split them between the ends. The middle part, of length $9-s$, starts and ends with an on bulb and has no four consecutive offs, so it is an on bulb, a string of length $7-s$ with no four consecutive offs, and an on bulb. Such strings of length $k$ number $1,2,4,8,15,29,56,108$ for $k=0,\dots,7$ (each is the sum of the four before). So the count is $108+2\cdot56+3\cdot29+4\cdot15=367$.
+
+{{fig:bulbs}}`
     },
     "r-pumac09": {
       kind: "practice", slug: "2009-pumac-division-a-combinatorics-3",
@@ -764,7 +780,7 @@ and the accepting states are $z$ and $w$. From $(1,0,0)$ for the empty string th
     "r-aime14": {
       kind: "practice", slug: "2014-aime-ii-9",
       answer: "581", prompt: "Enter the integer answer.",
-      solution: String.raw`Count the complement: subsets with no three adjacent chosen chairs. Cut the ring as in {{ref:p-cmimc18}}. Such a subset has an unchosen chair; let $s\le2$ be the number of chosen chairs at the two ends of the row $1,\dots,10$, split between the ends in $s+1$ ways. The middle part is an unchosen chair, a string of length $8-s$ with no three consecutive chosen, and an unchosen chair. Those strings of length $k$ number $1,2,4,7,13,24,44,81,149$ for $k=0,\dots,8$ (each is the sum of the three before). So the complement has $149+2\cdot81+3\cdot44=443$ subsets (the trace of $T^{10}$ for the three run-length states, $274+125+44$), and the answer is $1024-443=581$.`
+      solution: String.raw`Count the complement: subsets with no three adjacent chosen chairs. Cut the ring as in {{ref:p-cmimc18}} ({{ref:fig:bulbs}}). Such a subset has an unchosen chair; let $s\le2$ be the number of chosen chairs at the two ends of the row $1,\dots,10$, split between the ends in $s+1$ ways. The middle part is an unchosen chair, a string of length $8-s$ with no three consecutive chosen, and an unchosen chair. Those strings of length $k$ number $1,2,4,7,13,24,44,81,149$ for $k=0,\dots,8$ (each is the sum of the three before). So the complement has $149+2\cdot81+3\cdot44=443$ subsets (the trace of $T^{10}$ for the three run-length states, $274+125+44$), and the answer is $1024-443=581$.`
     },
     "r-elim": {
       kind: "practice", proof: true,
@@ -849,7 +865,9 @@ so $m=683$.`
       kind: "practice", slug: "2018-aime-i-14",
       hints: [String.raw`What graph do the vertices other than $E$ form, and from where can a jump into $E$ come?`],
       answer: "351", prompt: "Enter the number of sequences.",
-      solution: String.raw`__The graph.__ Without $E$, the heptagon is the path $P_4,P_5,S,P_1,P_2,P_3$; number its vertices $1$ to $6$, so the frog starts at $3$, and a jump into $E$ is possible from vertex $1$ ($P_4$) and from vertex $6$ ($P_3$). A sequence of $k$ jumps ending at $E$ is a walk of $k-1$ jumps on the path from $3$ to vertex $1$ or $6$, followed by the jump into $E$.
+      solution: String.raw`__The graph.__ Without $E$, the heptagon is the path $P_4,P_5,S,P_1,P_2,P_3$; number its vertices $1$ to $6$, so the frog starts at $3$, and a jump into $E$ is possible from vertex $1$ ($P_4$) and from vertex $6$ ($P_3$). A sequence of $k$ jumps ending at $E$ is a walk of $k-1$ jumps on the path from $3$ to vertex $1$ or $6$, followed by the jump into $E$ ({{ref:fig:heptagon}}).
+
+{{fig:heptagon}}
 
 __The table__ of walks on the path, with the number of sequences that reach $E$ at jump $k$ (the counts at $1$ and $6$ after $k-1$ jumps):
 
