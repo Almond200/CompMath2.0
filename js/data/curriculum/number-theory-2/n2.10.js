@@ -62,6 +62,8 @@ __Using it.__ Remove the factors $2$ and $5$ first. The delay is the larger of t
 
 {{item:c-pre}}
 
+{{item:c-term}}
+
 {{item:ex-amc13}}
 
 {{item:ex-amc16}}
@@ -270,6 +272,13 @@ Short reference versions: [[repeating-decimals]], [[terminating-decimals]], [[ba
       q: String.raw`How many digits come before the repeating block in the decimal of $\frac1{96}$?`,
       answer: "5", prompt: "Enter the number.",
       solution: String.raw`$96=2^5\cdot3$, so by {{ref:thm-preperiod}} the delay is $\max(5,0)=5$ and the block has $\operatorname{ord}_3(10)=1$ digit: $\frac1{96}=0.01041\overline6$.`
+    },
+    "c-term": {
+      kind: "checkpoint",
+      q: String.raw`Exactly one of these fractions has a terminating decimal. Which?`,
+      choices: [String.raw`$\frac7{30}$`, String.raw`$\frac{21}{150}$`, String.raw`$\frac1{24}$`, String.raw`$\frac5{12}$`],
+      answer: "B",
+      solution: String.raw`{{ref:thm-preperiod}} is about a fraction in lowest terms: its decimal terminates exactly when the denominator has no prime but $2$ and $5$, so that the repeating block is the single digit $0$. In lowest terms the four are $\frac7{30}$, $\frac7{50}$, $\frac1{24}$ and $\frac5{12}$. Only $50=2\cdot5^2$ has no other prime, and $\frac{21}{150}=\frac7{50}=0.14$. The tempting mistake is to judge $\frac{21}{150}$ by its denominator before reducing: $150=2\cdot3\cdot5^2$ has a factor $3$, but that $3$ cancels with the numerator.`
     },
     "ex-amc13": {
       kind: "example", slug: "2013-amc-12a-10",
@@ -635,7 +644,7 @@ which is within $1$ of $5394$ by far. The answer is $5394$.`
     "ch-chmmc26": {
       kind: "practice", slug: "2026-chmmc-individual-4",
       answer: "127", prompt: "Enter the number.",
-      hints: [String.raw`Read the binary digits of $a$ and $b$ in base $3$ and add them column by column. Where does $f(a+b)$ differ?`],
+      hints: [String.raw`If the binary digits of $a$ and $b$ are read in base $3$, what happens when the two are added column by column? Where can $f(a+b)$ differ from $f(a)+f(b)$?`],
       solution: String.raw`__One carry at a time.__ Write $a_i,b_i$ for the binary digits and $c_i\in\{0,1\}$ for the carry into column $i$ when $a+b$ is added in base $2$, with $c_0=0$. The digit of $a+b$ in column $i$ is $a_i+b_i+c_i-2c_{i+1}$. The function $f$ reads digits in base $3$ and is additive in the digits, so
 $$\begin{aligned}f(a+b)-f(a)-f(b)&=\sum_i\left(c_i-2c_{i+1}\right)3^i\\&=\sum_{j\ge1}c_j\left(3^j-2\cdot3^{j-1}\right)\\&=\sum_{j\ge1}c_j3^{j-1}.\end{aligned}$$
 So each value is a number whose base-$3$ digits are $0$s and $1$s, one digit for each carry.

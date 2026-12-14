@@ -205,9 +205,9 @@ To find all $n$ with a given $\varphi(n)$, run the formula backward. If $p^e\,\|
 
 {{item:p-bmmt22}}
 
-{{item:p-mbmt26}}
-
 {{item:p-columbus22}}
+
+{{item:p-mbmt26}}
 
 {{item:p-inv12}}`
     },
@@ -592,7 +592,7 @@ $2023=7\cdot17^2$, so $f(2023)=(1-7)(1-17)=96$. Choice (B).`
     "ch-pumac10": {
       kind: "practice", slug: "2010-pumac-division-a-number-theory-4",
       answer: "1", prompt: "Enter $n$.",
-      hints: [String.raw`Look at the exponent of the largest prime of $n$ in $n\varphi(n)$.`],
+      hints: [String.raw`Which prime of $n$ appears in $n\varphi(n)$ with the most factors, and how many does it bring?`],
       solution: String.raw`Let $n>1$ and let $p$ be its largest prime, $p^e\,\|\,n$. In $\varphi(n)=\prod q^{f-1}(q-1)$, the factor $p^{e-1}$ is the only source of $p$: for the other primes $q<p$ of $n$, $q-1<p$. So $p$ appears in $n\varphi(n)$ with exponent $e+(e-1)=2e-1$, which is odd, and $n\varphi(n)$ is not a square.
 
 For $n=1$, $n\varphi(n)=1$ is a square. So $n=1$ is the only, and largest, such integer.`
@@ -654,5 +654,5 @@ __Counting.__ For fixed $b$, $\left(2^t\right)^b\equiv1$ exactly when $100\mid t
     }
   },
   review: { title: "Review Problems", items: ["r-phi1000", "r-sigma360", "r-80", "r-ord10", "r-sumunits100", "r-inv24", "r-half", "r-hmmt23", "r-hmmt21", "r-lehigh21", "r-amc23"] },
-  challenge: { title: "Challenge Problems", items: ["ch-pumac10", "ch-pumac25", "ch-hmmt17", "ch-chmmc21", "ch-pumac16", "ch-chmmc12s"] }
+  challenge: { title: "Challenge Problems", items: ["ch-pumac10", "ch-pumac25", "ch-chmmc12s", "ch-chmmc21", "ch-pumac16", "ch-hmmt17"] }
 };

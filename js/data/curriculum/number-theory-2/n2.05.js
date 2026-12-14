@@ -43,11 +43,11 @@ When the valuations are equal the rule gives only a lower bound: $v_2(2+6)=3$, w
 
 ### Practice
 
+{{item:p-amc19}}
+
 {{item:p-ajhsme91}}
 
 {{item:p-lehigh05}}
-
-{{item:p-amc19}}
 
 {{item:p-equal}}`
     },
@@ -88,17 +88,17 @@ To divide $n!$ by $m^k$, split $m$ into prime powers: $\left(p^a\right)^k\mid n!
 
 ### Practice
 
-{{item:p-lehigh26}}
-
 {{item:p-lehigh11}}
 
 {{item:p-smt21}}
 
+{{item:p-pumac14}}
+
+{{item:p-lehigh26}}
+
 {{item:p-hmmt01}}
 
 {{item:p-amc26}}
-
-{{item:p-pumac14}}
 
 {{item:p-aime06}}`
     },
@@ -173,15 +173,15 @@ An odd square is $\equiv1\pmod 8$, so every factor $a^{2^j}+b^{2^j}$ with $j\ge1
 
 ### Practice
 
-{{item:p-amc14}}
-
 {{item:p-chmmc18}}
+
+{{item:p-amc14}}
 
 {{item:p-v7}}
 
-{{item:p-mmaths14}}
+{{item:p-bmt20}}
 
-{{item:p-bmt20}}`
+{{item:p-mmaths14}}`
     },
     "N2.5.5": {
       body: String.raw`The tools of N2.5.2 and N2.5.3 answer every question about the exponent of a prime in a ratio of factorials. One computation shows the whole method.
@@ -649,5 +649,5 @@ $f(7975)=1595+319+63+12+2=1991$ and $f(7980)>1991$, so the values from $1$ to $1
     }
   },
   review: { title: "Review Problems", items: ["r-v5", "r-base12", "r-c100", "r-lte3", "r-odd16", "r-amc06", "r-amc15", "r-aime06", "r-lehigh15", "r-pumac13"] },
-  challenge: { title: "Challenge Problems", items: ["ch-aime20", "ch-pumac12", "ch-pumac08", "ch-hmmt03", "ch-smt25", "ch-aime92"] }
+  challenge: { title: "Challenge Problems", items: ["ch-pumac12", "ch-pumac08", "ch-smt25", "ch-aime92", "ch-aime20", "ch-hmmt03"] }
 };

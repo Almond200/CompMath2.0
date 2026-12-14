@@ -76,13 +76,13 @@ The same reasoning shows that $p\mid n^k-n$ for all $n$ exactly when $(p-1)\mid(
 
 ### Practice
 
-{{item:p-ahsme57}}
+{{item:p-fermat15}}
 
 {{item:p-utah19}}
 
 {{item:p-amc17}}
 
-{{item:p-fermat15}}`
+{{item:p-ahsme57}}`
     },
     "N2.2.3": {
       body: String.raw`Fermat says $a^{p-1}\equiv1$, but $1$ often comes back sooner. Modulo $7$ the powers of $2$ are $2,4,1,2,4,1,\dots$: the cycle has length $3$, a divisor of $6$. Modulo $101$ the powers of $10$ are $10,\ 100\equiv-1,\ -10,\ 1$: length $4$, a divisor of $100$.
@@ -150,9 +150,9 @@ For a base that is not a unit, split the modulus. Write $m=uv$ with $\gcd(u,v)=1
 
 {{item:p-lehigh11}}
 
-{{item:p-lehigh09}}
-
 {{item:p-pumac21}}
+
+{{item:p-lehigh09}}
 
 {{item:p-cmimc16}}`
     },
@@ -185,9 +185,9 @@ An exponent reduction is only as good as the period behind it: $a^n\equiv a^{n\b
 
 ### Practice
 
-{{item:p-amc24}}
-
 {{item:p-pumac15}}
+
+{{item:p-amc24}}
 
 {{item:p-common}}
 
@@ -458,7 +458,7 @@ So the order is $100$, and the smallest $n$ is $100$. A period from Euler or a s
     "p-pumac15": {
       kind: "practice", slug: "2015-pumac-division-a-number-theory-4",
       answer: "20", prompt: "Enter $n$.",
-      hints: [String.raw`Modulo $29$, exponents only matter modulo $28$. Can the power $15$ be undone?`],
+      hints: [String.raw`Modulo $29$, which exponents give the same power? Can the power $15$ be undone?`],
       solution: String.raw`Since $\gcd(15,28)=1$ and $15\cdot15=225=8\cdot28+1$, raising $n^{15}\equiv20$ to the $15$th power gives $n^{225}=n\cdot\left(n^{28}\right)^8\equiv n$, so $n\equiv20^{15}\pmod{29}$. Conversely, that $n$ works, because the map $x\mapsto x^{15}$ is undone by $x\mapsto x^{15}$.
 
 Compute $20^{15}$: $20\equiv-9$, $(-9)^2=81\equiv23\equiv-6$, $(-9)^4\equiv36\equiv7$, $(-9)^8\equiv49\equiv20$, and $(-9)^{15}=(-9)^8(-9)^4(-9)^2(-9)\equiv20\cdot7\cdot(-6)\cdot(-9)=7560\equiv20$. So $n\equiv20$, and the smallest positive $n$ is $20$.`
@@ -546,7 +546,11 @@ The value $\ell=5$ occurs: $n_0=3$ gives $3,7,15,31,63,3$. Choice (D).`
       kind: "practice", slug: "2014-chmmc-individual-7",
       answer: "6", prompt: "Enter the number of shuffles.",
       hints: [String.raw`With the positions numbered $0$ to $8$ from the bottom, where does the card in position $i$ go?`],
-      solution: String.raw`Number positions $0$ (bottom) to $8$. The bottom pile holds positions $0$–$4$, which go to $0,2,4,6,8$; the top pile holds $5$–$8$, which go to $1,3,5,7$. In both cases position $i$ goes to $2i\bmod9$ ($2\cdot5=10\equiv1$, and so on). After $k$ shuffles the card at $i$ is at $2^ki\bmod9$, so the deck is restored exactly when $2^k\equiv1\pmod9$, that is $6\mid k$ since $\operatorname{ord}_9(2)=6$. The answer is $6$.`
+      solution: String.raw`Number positions $0$ (bottom) to $8$. The bottom pile holds positions $0$–$4$, which go to $0,2,4,6,8$; the top pile holds $5$–$8$, which go to $1,3,5,7$ ({{ref:fig:shuffle}}).
+
+{{fig:shuffle}}
+
+In both cases position $i$ goes to $2i\bmod9$ ($2\cdot5=10\equiv1$, and so on). After $k$ shuffles the card at $i$ is at $2^ki\bmod9$, so the deck is restored exactly when $2^k\equiv1\pmod9$, that is $6\mid k$ since $\operatorname{ord}_9(2)=6$. The answer is $6$.`
     },
     "r-pumac22": {
       kind: "practice", slug: "2022-pumac-division-a-number-theory-1",
@@ -621,6 +625,6 @@ If $16\mid n$, every unit has $a_j^n\equiv1$, and the sum is $\equiv527=31\cdot1
 The same argument modulo $31$, where $527\equiv0$ again and $3$ has order $30$ ($3^{15}\equiv-1$), forces $30\mid n$. Conversely $n=\operatorname{lcm}(16,30)=240$ works modulo both primes. The answer is $240$.`
     }
   },
-  review: { title: "Review Problems", items: ["r-columbus11", "r-lehigh18", "r-14", "r-77", "r-ord7", "r-pumacb15", "r-pumac09", "r-duke13", "r-umd18", "r-bmt16", "r-bmt13", "r-chmmc14", "r-pumac22"] },
-  challenge: { title: "Challenge Problems", items: ["ch-lehigh25", "ch-aime18", "ch-chmmc22", "ch-hmmt16", "ch-smt22d", "ch-chmmc15"] }
+  review: { title: "Review Problems", items: ["r-columbus11", "r-14", "r-77", "r-ord7", "r-lehigh18", "r-pumacb15", "r-pumac09", "r-duke13", "r-umd18", "r-bmt16", "r-bmt13", "r-chmmc14", "r-pumac22"] },
+  challenge: { title: "Challenge Problems", items: ["ch-chmmc22", "ch-hmmt16", "ch-smt22d", "ch-chmmc15", "ch-lehigh25", "ch-aime18"] }
 };

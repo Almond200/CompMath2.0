@@ -103,7 +103,8 @@ assert next(x for x in range(2, 100) if len(sp.factorint(x)) > 1 and len(sp.fact
 V["p-pumac10a"] = b10
 
 # ---- N2.11.3
-V["c-lte"] = v(2, 3 ** 20 - 1)
+V["c-lte"] = "ABCD"[[2, 3, 4, 5].index(v(2, 3 ** 20 - 1))]
+assert v(2, 3 - 1) + v(2, 20) == 3 and v(2, 3 ** 2 - 1) + v(2, 20) == 5   # the two tempting wrong choices
 f90 = math.factorial(90); z = v(10, f90); assert z == 21 and leg(2, 90) == 86
 def U(k): return math.prod(j for j in range(1, k + 1) if j % 5) % 25
 assert (U(90), U(18), U(15), pow(2, 21, 25)) == (1, 4, 24, 2)

@@ -139,9 +139,9 @@ To count positive or ordered positive pairs, remove the points on the axes (ther
 
 {{item:p-which}}
 
-{{item:p-lehigh12b}}
+{{item:p-bmt19}}
 
-{{item:p-bmt19}}`
+{{item:p-lehigh12b}}`
     },
     "N2.7.4": {
       body: String.raw`A right triangle with integer sides is a solution of $a^2+b^2=c^2$. Dividing by $c^2$ turns it into a point $\left(\frac ac,\frac bc\right)$ with rational coordinates on the unit circle $x^2+y^2=1$, and rational points are easy to find with one known point and lines.
@@ -172,11 +172,11 @@ Two consequences connect back to the earlier sections. A leg $a$ with $a^2=c^2-b
 
 ### Practice
 
-{{item:p-lehigh01}}
-
 {{item:p-utah14}}
 
-{{item:p-cayley05}}`
+{{item:p-cayley05}}
+
+{{item:p-lehigh01}}`
     },
     "N2.7.5": {
       body: String.raw`An equation $ax^2+bxy+cy^2+dx+ey=f$ whose quadratic part is positive for every $(x,y)\ne(0,0)$ has only finitely many integer solutions. The method is to complete squares until the left side is a sum of squares with positive coefficients; then each square is at most the right side, every variable is bounded, and a short list of cases remains. For example,
@@ -558,6 +558,6 @@ So $n\in\{1,4\}$, and the sum is $5$.`
 In {{ref:fig:rect30}}, triangle $ABP$ is right with legs $30$ and $BP$, and $30^2=(AP-BP)(AP+BP)=900$ with both factors even ({{ref:thm-diff}}): the pairs $2\cdot450$, $6\cdot150$, $10\cdot90$, $18\cdot50$ give $BP=224,72,40,16$. Only $BP=16<28$ fits, with $AP=34$. Likewise triangle $QDA$ has legs $28$ and $DQ<30$, and $28^2=784$ gives $2\cdot392$, $4\cdot196$, $8\cdot98$, $14\cdot56$, that is, $DQ=195,96,45,21$; so $DQ=21$, $AQ=35$. Then $PC=12$, $CQ=9$, and $PQ=15$, an integer as required. The perimeter of $APQ$ is $34+15+35=84$, choice (A).`
     }
   },
-  review: { title: "Review Problems", items: ["r-amc11", "r-aime00", "r-arml12", "r-ahsme62", "r-mbmt15", "r-pumac14", "r-lehigh09", "r-cmimc18", "r-1105", "r-lat"] },
-  challenge: { title: "Challenge Problems", items: ["ch-aime94", "ch-bmt22", "ch-aime23", "ch-lehigh26", "ch-bmt19", "ch-cmimc16", "ch-amc23"] }
+  review: { title: "Review Problems", items: ["r-mbmt15", "r-pumac14", "r-amc11", "r-aime00", "r-arml12", "r-ahsme62", "r-lehigh09", "r-cmimc18", "r-1105", "r-lat"] },
+  challenge: { title: "Challenge Problems", items: ["ch-amc23", "ch-lehigh26", "ch-cmimc16", "ch-aime94", "ch-bmt19", "ch-bmt22", "ch-aime23"] }
 };
