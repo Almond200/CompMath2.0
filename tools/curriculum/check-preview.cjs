@@ -55,7 +55,15 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
       await pg.evaluate(() => window.renderMathInElement && document.querySelectorAll(".cp-sol").forEach(e => window.renderMathInElement(e, { delimiters: [{ left: "$$", right: "$$", display: true }, { left: "$", right: "$", display: false }], throwOnError: false })));
       const r = await pg.evaluate(() => ({
         katex: document.querySelectorAll(".cp-root .katex-error").length,
-        raw: [...document.querySelectorAll(".cp-root .lp-body p, .cp-root .lp-body li, .cp-root h1, .cp-root figcaption, .cp-root .cp-table td")].filter(e => /\$|\{\{|\[\[|__/.test(e.textContent)).map(e => e.textContent.slice(0, 50)),
+        raw: [...document.querySelectorAll(".cp-root .lp-body p, .cp-root .lp-body li, .cp-root h1, .cp-root figcaption, .cp-root .cp-table td")].filter(e => {
+          // KaTeX stores the original TeX in a MathML annotation. Its nested braces
+          // (e.g. N2.2.4) are not unexpanded chapter macros. Keep checking the rest.
+          const raw = /\$|\{\{|\[\[|__/;
+          if (!raw.test(e.textContent)) return false;
+          const copy = e.cloneNode(true);
+          copy.querySelectorAll('.katex annotation[encoding="application/x-tex"]').forEach(a => a.remove());
+          return raw.test(copy.textContent);
+        }).map(e => e.textContent.slice(0, 50)),
         overflow: document.documentElement.scrollWidth > window.innerWidth + 1,
         // A link with no text is usually one link written inside another (the browser splits the two).
         empty: [...document.querySelectorAll(".cp-root a[href]")].filter(a => !a.textContent.trim() && !a.querySelector("img, svg, .bk-cover")).map(a => a.getAttribute("href")),
