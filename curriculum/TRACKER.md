@@ -126,7 +126,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
-| [G3.1](books/geometry-3/G3.01-auxiliary-constructions-and-strategic-angle-chasing.md) | Auxiliary Constructions and Strategic Angle Chasing | Proposed | 6 | S0 | 1 second-pass extension |
+| [G3.1](books/geometry-3/G3.01-auxiliary-constructions-and-strategic-angle-chasing.md) | Auxiliary Constructions and Strategic Angle Chasing | Proposed | 6 | S4 | [Batch 24](batches/B24-geometry-iii-constructions.md) · [packet](packets/G3.1.md) · written and verified, optional minimum in §6 |
 | [G3.2](books/geometry-3/G3.02-advanced-triangle-configurations-and-metric-relations.md) | Advanced Triangle Configurations and Metric Relations | Proposed | 6 | S0 |  |
 | [G3.3](books/geometry-3/G3.03-advanced-circle-configurations-and-radical-axes.md) | Advanced Circle Configurations and Radical Axes | Proposed | 6 | S0 | Has a teaching sequence |
 | [G3.4](books/geometry-3/G3.04-spiral-similarity-rotations-and-homothety.md) | Spiral Similarity, Rotations and Homothety | Proposed | 5 | S0 | Audit refinement 4 |

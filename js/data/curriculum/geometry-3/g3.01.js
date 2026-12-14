@@ -1,0 +1,623 @@
+// Geometry III · see curriculum/packets/G3.1.md and tools/curriculum/verify/g3_01.py.
+window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
+window.MATH_CURRICULUM["geometry-3/G3.1"] = {
+  title: "Auxiliary Constructions and Strategic Angle Chasing",
+  opening: {
+    body: String.raw`Two perpendiculars have been drawn in an acute triangle. The foot of the perpendicular from $C$ to $AB$ is $D$, and the foot from $B$ to $AC$ is $E$. You have a pencil and permission to add just one curve to {{ref:fig:feet}}.
+
+{{fig:feet}}
+
+One reader wants to find $\angle BDE$ given $\angle BCE$. Another wants $AE$ given $AB$, $AC$ and $AD$. Can the same pencil stroke help both readers?
+
+{{item:open}}
+
+Keep the two questions in mind. The first asks you to move an angle to a different vertex. The second asks for a length on one line in terms of lengths on two lines. In Section G3.1.3 we will get both answers and see what changes if one of the feet falls outside its side.
+
+A construction earns its place by doing a particular job. Before adding anything to a crowded diagram, try completing the sentence “I could finish if I had …” with a pair of similar triangles, a product of lengths or a path that could be straightened. Sometimes the best choice is to turn the diagram and put a different line on the horizontal axis.
+
+### What you need
+
+- Similarity and area ratios (G1.3.1, G1.3.3), right triangles (G1.4.1, G1.4.3) and bisectors (G1.3.4).
+- Inscribed angles and tests for cyclicity (G2.2.1, G2.3.3), secants and tangents (G2.2.3, G2.2.4).
+- The sine and cosine laws (G2.7.3, G2.7.5), angle identities (A2.17.1, A2.17.3, A2.17.5), rotations and reflections (G2.12.2, G2.12.3).
+- The dot product and area by determinants (G2.13.2, G2.13.4).`
+  },
+  sections: {
+    "G3.1.1": {
+      body: String.raw`A chord $AB$ cuts off a minor arc of $120^\circ$. In {{ref:fig:turn}} the vertex $X$ sees the short arc and $Y$ sees the long one. Move your pencil along $XA$ toward $A$, then turn it to point in the direction from $X$ to $B$. Repeat with $Y$.
+
+{{fig:turn}}
+
+{{item:c-turn}}
+
+At $X$ the turn is $60^\circ$ counterclockwise. At $Y$ it is $120^\circ$ clockwise. The answers differ by half a turn. That is exactly what we can afford to forget when all we need is the direction of a line.
+
+:::definition turn | Directed angle between lines | directed angle convention
+Write $\measuredangle(l,m)$ for the counterclockwise turn from line $l$ to line $m$, measured modulo $180^\circ$. Thus two values represent the same turn if their difference is an integer multiple of $180^\circ$. Write $\measuredangle AXB$ for $\measuredangle(XA,XB)$, using the lines through the indicated points.
+:::
+
+Replacing a ray by its opposite adds or subtracts $180^\circ$, so the definition is independent of which ray on each line we use. Swapping the two lines reverses the sign. A zero turn means parallel or coincident lines. Lengths such as $XA$ are still ordinary nonnegative distances.
+
+{{item:ex-turn}}
+
+### Cancel the middle direction
+
+If $l,m,n$ make angles $u,v,w$ with a fixed axis, the two turns $v-u$ and $w-v$ add to $w-u$. Hence, modulo $180^\circ$,
+
+$$\begin{aligned}
+\measuredangle(l,m)+\measuredangle(m,n)\\
+=\measuredangle(l,n).
+\end{aligned}$$
+
+This lets us replace a troublesome line by a better one in the middle of a chase. In particular, turning both lines by $90^\circ$ leaves their difference unchanged.
+
+:::lemma chord | One chord, two vertices | directed chord test
+For four distinct points $A,B,X,Y$ with neither $X$ nor $Y$ on line $AB$, the four points are concyclic exactly when $\measuredangle AXB=\measuredangle AYB$ modulo $180^\circ$.
+:::
+
+On the same side of $AB$ the turns from the first ray to the second have the same sign, so equality means the ordinary angles are equal. On opposite sides their signs differ and the two ordinary angles must add to $180^\circ$, as in {{ref:fig:turn}}. These are precisely the two cases of the inscribed angle criterion and its converse (G2.3.3). The exclusion of points on $AB$ matters: four collinear points can give two zero turns.
+
+{{item:ex-exterior}}
+
+### Practice
+
+{{item:p-rotate-lines}}
+
+{{item:p-circle}}`
+    },
+    "G3.1.2": {
+      body: String.raw`Suppose the target is a ratio along a side. A line through an interior point might create several similar triangles. Which pair would have the two parts of the requested side as their edges?
+
+In {{ref:fig:cevian}}, $D$ divides $BC$ in the ratio $BD:DC=2:3$, $E$ is the midpoint of $AD$, and $BE$ meets $AC$ at $F$. Find $AF:FC$. The segment $AD$ from a vertex to the opposite side is a __cevian__.
+
+{{fig:cevian}}
+
+The midpoint gives a half, but on the wrong segment. We would like $F$ to be the midpoint of something on $AC$.
+
+{{item:c-parallel}}
+
+{{item:ex-ratio}}
+
+A useful test for a construction is to replace the numbers by variables. If $BD/BC=t$ and $AE/AD=u$, the same two similarities give $AF/FC=ut/(1-u)$ for $0<t,u<1$. In particular $F$ approaches $A$ if either fraction approaches zero, which agrees with the picture. The fraction of the whole side is $AF/AC=ut/(1-u+ut)$.
+
+{{item:ex-median}}
+
+The parallel in {{ref:ex-ratio}} transfers a fraction. The half-turn in {{ref:ex-median}} transfers an entire side. In each case the target tells us what must survive the move.
+
+### Practice
+
+{{item:p-reverse}}
+
+{{item:p-reflect}}
+
+{{item:p-scale}}
+
+{{item:p-extend}}`
+    },
+    "G3.1.3": {
+      body: String.raw`Return to {{ref:fig:feet}}. Both $D$ and $E$ see $BC$ at a right angle. The converse of the semicircle theorem therefore puts them on the circle with diameter $BC$. It can be easy to miss this circle when the perpendiculars themselves are the most conspicuous lines.
+
+{{item:ex-feet}}
+
+### A change in the order of the points
+
+{{item:ex-obtuse}}
+
+In both pictures the directed statements and the product survive. To report an ordinary angle, recover the side of the chord. To apply a product, measure from the intersection to each endpoint, including the nearer one.
+
+{{item:c-wrong}}
+
+### Practice
+
+{{item:p-foot}}
+
+{{item:p-diameter}}
+
+{{item:p-bisect}}`
+    },
+    "G3.1.4": {
+      body: String.raw`Suppose you know $PA$, $PB$ and $PC$ for a point in an equilateral triangle $ABC$. It would be convenient to make a triangle with precisely those three side lengths. Start by keeping $PB$ where it is. Which segment should move, and where should it land?
+
+A rotation around $A$ preserves $PA$. If it sends $P$ to $Q$, it also carries $PC$ to a segment beginning at $Q$. We get two useful effects from a single choice of angle.
+
+{{item:c-rotate}}
+
+{{item:ex-pompeiu}}
+
+### Using the other orientation
+
+{{item:ex-sum}}
+
+One construction produced a new triangle and the other a straight line. Predict the destination of an endpoint first. A beautifully drawn equilateral triangle on the wrong side of a segment can leave the original distances just as far apart.
+
+### Practice
+
+{{item:p-inner}}
+
+{{item:p-diagonal}}
+
+{{item:p-fold}}`
+    },
+    "G3.1.5": {
+      body: String.raw`A solution can be correct and still be a poor choice under time pressure. Before committing to a calculation, count the quantities you would have to introduce. A line that carries several known distances is an attractive axis. Equal angles might instead let you avoid coordinates entirely.
+
+{{item:ex-axis}}
+
+{{item:ex-compete}}
+
+### Practice
+
+Choose a first step before calculating. If that step introduces two more unknowns, look for a different way to express the same target.
+
+{{item:p-altitude}}
+
+{{item:p-exterior}}`
+    },
+    "G3.1.6": {
+      body: String.raw`### Second-pass extension
+
+The straight path in {{ref:ex-sum}} suggests a way to minimize a sum of distances. But a lower bound is only half a solution. The point where equality would hold might be forbidden.
+
+{{item:ex-wall}}
+
+### Three destinations
+
+Choose a point $P$ in or on triangle $ABC$ to minimize $PA+PB+PC$. If you could make the three distances successive legs of a journey, the distance between its endpoints would be a lower bound.
+
+Draw the equilateral triangle $ABK$ outside $ABC$ and rotate about $A$ taking $B$ to $K$ and $P$ to $Q$. In {{ref:fig:path}}, $PQ=PA$ and $QK=PB$. Thus
+
+$$PC+PA+PB=CP+PQ+QK\ge CK.$$
+
+{{fig:path}}
+
+The endpoints are fixed. Equality requires $C,P,Q,K$ in that order, allowing coincidence. For an interior point, the $60^\circ$ angle of $APQ$ would then give $\angle CPA=120^\circ$. Undoing the rotation at $Q$ gives $\angle APB=120^\circ$ as well. Can we be sure such a point exists?
+
+{{item:c-boundary}}
+
+:::theorem fermat | Three-distance minimum | three-distance minimum
+For a nondegenerate triangle with every angle below $120^\circ$, the minimizing point is interior and its three angles between successive rays to the vertices are $120^\circ$. This is the __Fermat point__ in the interior case. The minimum equals $CK$ with $K$ constructed outside as in {{ref:fig:path}}. If an angle is at least $120^\circ$, its vertex minimizes the sum.
+:::
+
+### Find the point before optimizing
+
+The straight path tells us where to look. If equality holds, $P$ must be on $CK$ and $\angle APB$ must be $120^\circ$. Where have we seen a fixed angle on a fixed chord?
+
+{{item:c-locus}}
+
+Draw the circumcircle of $ABK$ as in {{ref:fig:locus}}. On the arc $AB$ opposite $K$, every point sees $AB$ under $180^\circ-60^\circ=120^\circ$. We need the intersection of that arc with $KC$.
+
+{{fig:locus}}
+
+First check that the line goes through the right part of the circle. Since $\angle CAB$ and $\angle CBA$ are both below $120^\circ$, attaching the equilateral triangle adds $60^\circ$ to each and leaves the quadrilateral $ACBK$ convex. Its diagonals $CK$ and $AB$ cross inside both segments. The crossing lies inside the disk.
+
+Next, $C$ is outside the disk. Otherwise the second intersection $Z$ of ray $KC$ with the circle would be at $C$ or beyond it. At $Z$ the angle is $120^\circ$. Moving from $Z$ toward the interior point of $AB$ can only increase that angle since both base angles of $ABZ$ decrease. This would give $\angle ACB\ge120^\circ$, a contradiction.
+
+So the arc meets $KC$ at a point $P$ strictly inside $ABC$. The angles $\angle APK$ and $\angle BPK$ are both $60^\circ$, since the equal chords $AK$ and $BK$ cut off arcs of $120^\circ$ away from $P$. In particular $PA<PK$: in triangle $APK$ the angle at $K$ is strictly less than $60^\circ$, so the angle at $A$ exceeds $60^\circ$. Mark $Q$ on $PK$ with $PQ=PA$. Triangle $APQ$ is equilateral, and its orientation sends $P$ to $Q$ under the very turn sending $B$ to $K$. This constructs the required straight path, with all points in order. The other two gaps at $P$ are supplements of the two $60^\circ$ angles. Any interior equality point must be this same intersection.
+
+Finally, suppose $\angle A\ge120^\circ$. Let $u,v$ be unit vectors from $A$ toward $B,C$. The projection of a vector onto a unit direction never exceeds its length. Writing $p$ for the vector from $A$ to $P$ gives
+
+$$\begin{aligned}
+PB+PC &\ge AB+AC-p\cdot(u+v),\\
+\lVert u+v\rVert^2 &=2+2\cos A\le1.
+\end{aligned}$$
+
+So the saving in $PB+PC$ cannot exceed $PA$. At $A$ equality holds. This argument even covers points outside the triangle. At exactly $120^\circ$ the construction also explains the change: one of the two angles of the enlarged quadrilateral reaches $180^\circ$, so the straight line passes through a vertex.
+
+{{item:ex-min}}
+
+### Practice
+
+{{item:p-min}}`
+    }
+  },
+  close: {
+    body: String.raw`### What this chapter established
+
+A directed angle lets a chord carry information past a change in point order. A parallel copies a ratio onto a different segment. A reflection can turn a foot into a midpoint, and a rotation can put three separate lengths into one triangle. In every case the requested quantity helps decide what to construct.
+
+### Signals to look for
+
+- Two right angles with the same opposite endpoints suggest a diameter. Decide whether you want an angle on a chord or a product on a secant.
+- A midpoint and an unrelated ratio suggest transferring one fraction to the line of the other.
+- A sum of lengths invites a path. For a minimum, check the order of the points where equality would occur.
+- Several feet on one line favor that line as an axis. Two independent angle bisectors may instead yield two ratios immediately.
+
+### Where this goes next
+
+What if you know the right triangles to compare but there are too many ratios to keep track of? Chapter G3.2 organizes those ratios around cevians and triangle centers.
+
+### Reference cards
+
+- [[angle-chasing]] recalls how to move an angle between lines.
+- [[power-of-a-point]] summarizes the products to use once the hidden circle is found.
+- [[rotation-trick]] recalls how a turn can join separated lengths.
+- [[reflect-across-the-line]] collects the path and midpoint consequences of a reflection.`
+  },
+  items: {
+    "open": {
+      kind: "checkpoint",
+      q: String.raw`Which segment is a diameter of a circle guaranteed to go through both feet?`,
+      choices: ["$AB$", "$AC$", "$BC$", "$DE$"], answer: "C",
+      solution: String.raw`Both right angles have $B$ and $C$ as the other two vertices. Choosing $DE$ because it joins the feet confuses the vertices of the right angles with the endpoints of the diameter.`
+    },
+    "c-turn": {
+      kind: "checkpoint", q: String.raw`What is the ordinary angle $\angle AYB$ in degrees?`, answer: "120",
+      solution: String.raw`It intercepts the $240^\circ$ arc, so its measure is $120^\circ$. The sign of the turn is a separate question.`
+    },
+    "ex-turn": {
+      kind: "example", title: "The ray that points backward",
+      problem: String.raw`The directions of two lines from the positive horizontal are $147^\circ$ and $22^\circ$, in that order. What is their directed angle in $[0^\circ,180^\circ)$? What is their acute angle? The two colored rays in {{ref:fig:rays}} show the specified directions.
+
+{{fig:rays}}`,
+      solution: String.raw`Subtract in the order “destination minus start.” The turn is $22^\circ-147^\circ=-125^\circ$, represented by $55^\circ$. The acute angle is also $55^\circ$. On reversing the order, the directed answer becomes $125^\circ$ but the acute angle stays $55^\circ$. Taking the absolute difference too early loses precisely that distinction.`
+    },
+    "ex-exterior": {
+      kind: "example", title: "A crossing beyond the circle",
+      problem: String.raw`The vertices $A,B,C,D$ occur in order around a circle. The lines $AB$ and $DC$ meet at $P$, with $P,B,A$ and $P,C,D$ in that order. Given $\angle BAD=35^\circ$ and $\angle ADC=72^\circ$, find $\angle BPC$.
+
+{{fig:outside}}`,
+      solution: String.raw`First look at the target rays in {{ref:fig:outside}}. Both already belong to the large triangle $PAD$. Its angles at $A$ and $D$ are $35^\circ$ and $72^\circ$, so the answer is $73^\circ$.
+
+Why can a short chase inside the circle give the wrong answer? The {{ref:chord}} gives $\measuredangle ABC=\measuredangle ADC$. The ordinary angles are supplementary because $B,D$ are on opposite sides of $AC$. Thus $\angle ABC=108^\circ$ and $\angle PBC=72^\circ$. Similarly $\angle PCB=35^\circ$. The small triangle agrees. The circle was useful for checking the ray directions, but the large triangle alone was enough.`
+    },
+    "p-rotate-lines": {
+      kind: "practice", problem: String.raw`Lines $l,m,n$ satisfy $\measuredangle(l,m)=133^\circ$ and $\measuredangle(n,m)=48^\circ$. A line $k$ is perpendicular to $n$. Find the representative of $\measuredangle(k,l)$ from $0$ through $179$ degrees. The lines have been moved through one point in {{ref:fig:lines}}.
+
+{{fig:lines}}`,
+      answer: "5", solution: String.raw`Take $l$ as direction zero. Then $m$ has direction $133^\circ$, so $n$ has direction $85^\circ$, and $k$ has direction $175^\circ$. Turning back to $l$ takes $5^\circ$ modulo a half-turn.`
+    },
+    "p-circle": {
+      kind: "practice", slug: "2011-amc-10b-17", prompt: "Enter the letter of your choice.", answer: "C",
+      solution: String.raw`The diameter makes $\angle EAB=90^\circ$, so the two given angles are $40^\circ$ and $50^\circ$. Parallel lines $ED$ and $AB$ make $\angle BED=50^\circ$ (the rays are reversed together). Now $E$ and $C$ see chord $BD$ from opposite sides, giving $\angle BCD=180^\circ-50^\circ=130^\circ$, choice C.`
+    },
+    "c-parallel": {
+      kind: "checkpoint", q: String.raw`Which line through $D$ would let the midpoint theorem make $F$ a midpoint on $AC$?`,
+      choices: ["Parallel to $AC$", "Parallel to $BE$", "Perpendicular to $AD$"], answer: "B",
+      solution: String.raw`The segment joining midpoints would be $EF$. The opposite side must be parallel to that very segment. A parallel to $AC$ cannot even meet $AC$.`
+    },
+    "ex-ratio": {
+      kind: "example", title: "Copy a midpoint onto a side", problem: String.raw`Find $AF:FC$ in {{ref:fig:cevian}}.`,
+      solution: String.raw`Let the parallel through $D$ to $BE$ meet $AC$ at $X$ ({{ref:fig:ratio}}). In triangle $ADX$, the line through the midpoint $E$ parallel to $DX$ makes $AF=FX$. In triangle $CBF$, similarity of $CDX$ and $CBF$ gives $CX/CF=CD/CB=3/5$. Thus $FX/FC=2/5$, so $AF:FC=2:5$.
+
+{{fig:ratio}}
+
+As a check, divide $AC$ into seven equal parts. Then $F$ is at the second division, $X$ at the fourth, and the last three parts form $CX$. All the required ratios hold.`
+    },
+    "ex-median": {
+      kind: "example", title: "Complete a parallelogram",
+      problem: String.raw`In triangle $ABC$, $AB=7$, $AC=9$ and the median $AM$ has length $5$. Find the cosine of the angle between the rays $AB$ and $AM$.`,
+      solution: String.raw`The angle is in triangle $ABM$, where $BM$ is unknown. We could find $BC$ from the median formula, but we would then have to halve it. Instead double the median. Rotate $A$ halfway around $M$ to $T$. Since the same half-turn exchanges $B$ and $C$, $BT=AC=9$ in {{ref:fig:median}}.
+
+{{fig:median}}
+
+Now all three sides of $ABT$ are known. The triangle inequalities hold and the cosine law gives
+
+$$\cos\angle BAM=\frac{49+100-81}{2\cdot7\cdot10}=\frac{17}{35}.$$
+
+The positive sign fits: the opposite side $9$ is shorter than $10$, so the requested angle cannot be obtuse.`
+    },
+    "p-reverse": {
+      kind: "practice", problem: String.raw`Keep the arrangement in {{ref:fig:ratio}}, but move $E$ along $AD$. If $BD:DC=2:3$ and $AF:FC=3:5$, find $AE/AD$.`, answer: "3/5",
+      solution: String.raw`The parallel still gives $FX/FC=2/5$. Thus $AF:FX=3:2$, and similarity of $AEF$ and $ADX$ gives $AE/AD=AF/AX=3/5$. This lies strictly between zero and one.`
+    },
+    "p-reflect": {
+      kind: "practice", slug: "1981-ahsme-19", prompt: "Enter the letter of your choice.", answer: "B",
+      solution: String.raw`The midpoint $M$ suggests finding a second midpoint. Reflect $B$ across $AN$ to $T$ on ray $AC$. Since $BN$ is perpendicular to the mirror, $N$ bisects $BT$. Also $AT=14<19$, so $T$ lies on the side and $TC=5$. In triangle $BTC$ the midsegment $MN$ has length $5/2$, choice B ({{ref:fig:mirror}}).
+
+{{fig:mirror}}`
+    },
+    "p-scale": {
+      kind: "practice", slug: "2019-amc-8-24", prompt: "Enter the letter of your choice.", answer: "B",
+      solution: String.raw`Exchange the roles of $A,B$ in {{ref:ex-ratio}}. Here the midpoint is on $BD$, and $AD/AC=1/3$. Thus $BF:FC=1:3$. Point $D$ has two thirds the altitude of $A$ above $BC$, so $E$ has one third. The area is $360\cdot(1/4)\cdot(1/3)=30$, choice B.`
+    },
+    "p-extend": {
+      kind: "practice", slug: "1974-ahsme-25", prompt: "Enter the letter of your choice.", answer: "C",
+      solution: String.raw`Half-turns around $N$ and $M$ send $D$ to $P$ and $C$ to $Q$, respectively. Hence $BP=AQ=AB$ and $QP=3AB$. The parallel bases $DC$ and $QP$ give similar triangles $ODC$ and $OPQ$ with scale $1:3$. Their heights sum to the parallelogram height, so the larger takes $3/4$ of it. Thus $[QPO]=\frac12\cdot3\cdot\frac34 k=9k/8$, choice C. Here and below brackets denote area.`
+    },
+    "ex-feet": {
+      kind: "example", title: "One circle, two readings",
+      problem: String.raw`In the opening diagram let $\angle BCE=\gamma$, $AB=12$, $AC=10$ and $AD=5$. Find $\angle BDE$ in terms of $\gamma$, and find $AE$.`,
+      solution: String.raw`The order around the circle is $B,C,E,D$ in {{ref:fig:feet-circle}}. The chord $BE$ puts $C$ and $D$ on opposite sides, so $\angle BDE=180^\circ-\gamma$.
+
+{{fig:feet-circle}}
+
+The second target is a length on a line through $A$. The two secants from $A$ give
+
+$$AD\cdot AB=AE\cdot AC.$$
+
+Thus $AE=5\cdot12/10=6$. For an independent check, $AD/AC$ and $AE/AB$ both equal $\cos A=1/2$.`
+    },
+    "ex-obtuse": {
+      kind: "example", title: "Reversing both rays",
+      problem: String.raw`Keep $AB=12$, $AC=10$ but take $\angle BAC=120^\circ$. With the feet on the full lines, which answers in {{ref:ex-feet}} change?`,
+      solution: String.raw`Both feet move past $A$, as in {{ref:fig:obtuse}}. Now $C$ and $D$ are on the same side of $BE$, so $\angle BDE=\gamma$ for the new $\gamma=\angle BCE$. The directed equality never changed.
+
+{{fig:obtuse}}
+
+The right triangle at $D$ has a $60^\circ$ angle at $A$, so $AD=5$ again. Now the chords meet inside the circle. Their unsigned products still give $5\cdot12=10\cdot AE$, so $AE=6$. Putting a minus sign on just one segment would spoil the equality.`
+    },
+    "c-wrong": {
+      kind: "checkpoint", q: String.raw`If $\angle BAC=90^\circ$, what fails in the four-point argument?`,
+      choices: ["The two feet coincide.", "There is no circle with diameter $BC$.", "The legs have different lengths."], answer: "A",
+      solution: String.raw`Both feet equal $A$. The circle exists and passes through $A$, but there is no line $DE$ to define the requested angle. Equal legs would not fix this.`
+    },
+    "p-foot": {
+      kind: "practice", problem: String.raw`In the acute configuration of {{ref:fig:feet}}, $AB=13$, $AC=14$, $BC=15$. Find $DE$.`, answer: "75/13",
+      solution: String.raw`The two projections give $AD/AC=AE/AB=\cos A$. With the included angle at $A$ common, triangles $ADE$ and $ACB$ are similar in that order. The cosine law gives $(169+196-225)/(2\cdot13\cdot14)=5/13$, hence $DE=15(5/13)=75/13$. All angles are acute since $225<169+196$.`
+    },
+    "p-diameter": {
+      kind: "practice", slug: "1963-ahsme-18", prompt: "Enter the letter of your choice.", answer: "A",
+      solution: String.raw`The perpendicular bisector of a chord passes through the center, so $EF$ is a diameter. Hence $\angle EAF=\angle EMU=90^\circ$. At $E$ the two triangles use the same rays, so $EUM$ corresponds to $EFA$, choice A. The choice survives every permitted move of $U$.`
+    },
+    "p-bisect": {
+      kind: "practice", slug: "1965-ahsme-30", prompt: "Enter the letter of your choice.", answer: "B",
+      solution: String.raw`Since $CD\perp AB$, triangle $ACD$ is right at $D$. The two tangents from $F$ give $FC=FD$, so $\angle FDC=\angle DCA=90^\circ-\angle A$. Consequently $\angle FDA=\angle A$, whence $FA=FD$ and $F$ bisects $AC$. Also $\angle CFD=2\angle A$, and $\angle BCD=\angle A$ by complementary angles. But $\angle FDC$ and $\angle FDA$ are equal only for $\angle A=45^\circ$. A $30^\circ$ angle at $A$ already disproves the general bisector claim B.`
+    },
+    "c-rotate": {
+      kind: "checkpoint", q: String.raw`Rotate $C$ onto $B$ about $A$ using the smaller turn. What is $PQ/PA$?`, answer: "1",
+      solution: String.raw`The turn is $60^\circ$ and $AP=AQ$, so $APQ$ is equilateral. Also $BQ=CP$, giving the third side needed.`
+    },
+    "ex-pompeiu": {
+      kind: "example", title: "Three lengths that never met",
+      problem: String.raw`An interior point $P$ of an equilateral triangle has $PA=3$, $PB=4$, $PC=5$. Find $AB^2$.`,
+      solution: String.raw`The lengths suggest a $3,4,5$ triangle. Rotate as in {{ref:c-rotate}}. In {{ref:fig:three}}, $PQ=3$, $PB=4$ and $BQ=5$, so $PQ$ is perpendicular to $PB$.
+
+{{fig:three}}
+
+The ray $PQ$ makes $60^\circ$ with $PA$. Does that make $\angle APB$ equal to $30^\circ$ or $150^\circ$? An interior point sees side $AB$ under more than $60^\circ$: the angles at $A,B$ of $APB$ are each less than $60^\circ$. Thus only $150^\circ$ works. The cosine law now gives
+
+$$AB^2=9+16-24\cos150^\circ
+=25+12\sqrt3.$$
+
+Conversely build $APB$ with the stated lengths and included angle. Its other two angles sum to $30^\circ$, so the equilateral apex on the side of $P$ encloses it. The same turn then recovers $PC=5$. A coordinate approach would have required eliminating both coordinates of $P$ as well as finding the side.`
+    },
+    "ex-sum": {
+      kind: "example", title: "A triangle flattens",
+      problem: String.raw`On the circumcircle of equilateral $ABC$, $P$ lies inside the arc $BC$ avoiding $A$. If $PB=4$ and $PC=7$, find $PA$.`,
+      solution: String.raw`To bring $PC$ up to $A$, rotate around $B$ taking $C$ to $A$ through $60^\circ$. Its image $QA$ has length $7$, and $PQ=PB=4$. In {{ref:fig:arc}}, ray $PQ$ makes $60^\circ$ with $PB$ on the side of $A$. So does $PA$, by the inscribed angle on chord $BA$. Thus $Q$ is on ray $PA$ and cannot be beyond $A$ since $QA>PQ$. Hence $PA=11$.
+
+{{fig:arc}}
+
+There is also a one-line check. Ptolemy's theorem (G2.5.1) for $ABPC$ gives $AP\cdot BC=AB\cdot PC+AC\cdot PB$. Cancel the common side. This route works immediately because the four points are cyclic. The rotation still produced a useful triangle in {{ref:ex-pompeiu}}, where that shortcut was unavailable.`
+    },
+    "p-inner": {
+      kind: "practice", slug: "1995-ahsme-19", prompt: "Enter the letter of your choice.", answer: "C",
+      solution: String.raw`Write $DE=x$. The right triangle $CDE$ gives $DC=x/\sqrt3$. Since $\angle FDE=60^\circ$, we have $\angle BDF=30^\circ$, and $\angle DBF=60^\circ$. Hence $BD=2x/\sqrt3$ from $DF=x$. The outer side is $\sqrt3 x$, making the area ratio $1/3$, choice C.`
+    },
+    "p-diagonal": {
+      kind: "practice", slug: "1978-ahsme-23", prompt: "Enter the letter of your choice.", answer: "C",
+      solution: String.raw`Put $A=(0,0)$, $B=(s,0)$ and $D=(0,s)$. The square and equilateral triangle give $x+y=s$ and $y=\sqrt3 x$ at $F$. Thus the height is $s\sqrt3/(1+\sqrt3)$, and the area is $s^2\sqrt3/[2(1+\sqrt3)]=\sqrt3/2$, choice C.`
+    },
+    "p-fold": {
+      kind: "practice", slug: "1991-ahsme-29", prompt: "Enter the letter of your choice.", answer: "B",
+      hints: [String.raw`Which distances from a point on the crease stay the same after the fold?`],
+      solution: String.raw`Put $BP=x$ and $CQ=y$. Since $PA'=PA$, the cosine law at $B$ gives $x^2+1-x=(3-x)^2$, so $x=8/5$. At $C$ it gives $y^2+4-2y=(3-y)^2$, so $y=5/4$. Both points are on the sides. Now $AP=7/5$ and $AQ=7/4$ enclose $60^\circ$, so
+
+$$PQ^2=49(1/25+1/16-1/20)=1029/400.$$
+
+The positive root is $7\sqrt{21}/20$, choice B.`
+    },
+    "ex-axis": {
+      kind: "example", title: "Do the axes need to be the sides?",
+      problem: String.raw`In cyclic quadrilateral $ABCD$, diagonals meet at right angles at $T$. Given $AT=3$, $TC=5$ and $BT=4$, find the area.`,
+      solution: String.raw`The known segments lie along two perpendicular lines. Set $T$ at the origin and take $A=(-3,0)$, $C=(5,0)$, $B=(0,4)$ in {{ref:fig:axis}}. A circle has equation $x^2+y^2+ux+vy+w=0$. The horizontal intercepts give $(x+3)(x-5)$, so $w=-15$. On the vertical axis the two roots also multiply to $-15$. One is $4$, so the other is $-15/4$, on the required side.
+
+{{fig:axis}}
+
+The area is half the product of the diagonals, by adding the areas of the four right triangles. It equals $8(4+15/4)/2=31$. Looking back, the only feature of the equation we used was the common product. Intersecting chords gives $4\cdot TD=3\cdot5$ at once, saving the entire equation.`
+    },
+    "ex-compete": {
+      kind: "example", title: "Two ways to measure a small gap",
+      problem: String.raw`Let $AB=13$, $BC=14$, $AC=15$. The altitude and internal angle bisector from $A$ end at $H$ and $T$ on $BC$. Find $HT$.`,
+      solution: String.raw`In {{ref:fig:gap}} both unknown positions are on $BC$. Subtracting the two Pythagorean equations eliminates the height:
+
+$$BH^2-(14-BH)^2=13^2-15^2.$$
+
+Hence $BH=5$. The bisector theorem puts $BT=14(13/28)=13/2$, so $HT=3/2$. A check gives $AH=12$ from either right triangle.
+
+{{fig:gap}}
+
+A second route uses the difference of the base angles. The horizontal component of the vector from $T$ to $A$ is the signed displacement from $T$ to $H$. To see how large its magnitude is, use $HT=AH|\tan((B-C)/2)|$: the two angles at $A$ split by the altitude are $90^\circ-B$ and $90^\circ-C$, whose difference is $C-B$. The sines of $B,C$ are $12/13,12/15$ and the cosines are $5/13,9/15$. Then
+
+$$\begin{aligned}
+\tan((B-C)/2)
+&=\frac{\sin B-\sin C}{\cos B+\cos C}\\
+&=\frac{1}{8}.
+\end{aligned}$$
+
+This agrees. If $B$ and $C$ had been given as angles, the second route would have started closer to the answer. Here finding the trig values already did most of the first calculation.`
+    },
+    "p-altitude": {
+      kind: "practice", slug: "2016-amc-12b-17", prompt: "Enter the letter of your choice.", answer: "D",
+      solution: String.raw`Subtracting squares gives $BH=2$, $CH=6$, $AH=3\sqrt5$. The two angle bisectors split the same altitude. In $ABH$ we have $AQ:QH=7:2$, while in $ACH$ we have $AP:PH=9:6$. Thus $P$ lies above $Q$ and
+
+$$PQ=3\sqrt5(7/9-3/5)=8\sqrt5/15,$$
+
+choice D. Neither bisector's full length was needed.`
+    },
+    "p-exterior": {
+      kind: "practice", slug: "2007-aime-ii-3", answer: "578",
+      solution: String.raw`The half-turn exchanging $A,C$ and $B,D$ must exchange $E,F$ since the exterior position fixes the choice of intersection. Take $A=(0,0)$, $B=(13,0)$, $D=(0,-13)$. The $5,12,13$ triangle has its right angle at $E$. Projection onto $AB$ gives $E=(144/13,60/13)$, using area for the height. Thus $F=(25/13,-229/13)$, and
+
+$$EF^2=\frac{119^2+289^2}{169}=578.$$
+
+The positive height at $E$ and the height below $-13$ at $F$ check the exterior choices.`
+    },
+    "ex-wall": {
+      kind: "example", title: "A mirror of finite length",
+      problem: String.raw`For $A=(0,3)$, $B=(8,1)$ and $P=(x,0)$ with $0\le x\le4$, minimize $AP+PB$.`,
+      solution: String.raw`Reflect $B$ to $T=(8,-1)$. The segment $AT$ crosses the axis at $x=6$ in {{ref:fig:wall}}, so the straight path is forbidden.
+
+{{fig:wall}}
+
+Put $U=(4,0)$. Project $AP$ onto the direction $AU$ and $TP$ onto $TU$. Since the unit vectors are $(4,-3)/5$ and $(-4,1)/\sqrt{17}$, the sum is at least
+
+$$5+\sqrt{17}+(x-4)(4/5-4/\sqrt{17}).$$
+
+Both factors in the last product are nonpositive. The minimum is $5+\sqrt{17}$, attained at $U$. An algebraic approach that squares the original sum must still impose $x\le4$ and check the endpoints.`
+    },
+    "c-locus": {
+      kind: "checkpoint", q: String.raw`Which familiar circle contains points on the $C$ side of $AB$ that see $AB$ under $120^\circ$?`,
+      choices: ["The circle with diameter $AB$", "The circumcircle of $ABK$", "The circle centered at $A$ through $K$"], answer: "B",
+      solution: String.raw`The opposite vertex $K$ already sees $AB$ under $60^\circ$. Its circumcircle gives the supplementary angle on the other arc. A diameter would give a right angle.`
+    },
+    "c-boundary": {
+      kind: "checkpoint", q: String.raw`If $\angle A=130^\circ$, why is an interior point with three $120^\circ$ gaps impossible?`,
+      choices: [String.raw`$\angle BPC$ must exceed $130^\circ$.`, String.raw`Rotations no longer preserve distances.`, String.raw`The sum of the three gaps is below $360^\circ$.`],
+      answer: "A", solution: String.raw`The two other angles in $BPC$ are strictly smaller than $B$ and $C$, so $\angle BPC>A$. Moving $P$ does not change the full turn around it.`
+    },
+    "ex-min": {
+      kind: "example", title: "The shortest network in a right triangle",
+      problem: String.raw`For $A=(0,0)$, $B=(4,0)$ and $C=(0,3)$ find the square of the minimum distance sum.`,
+      solution: String.raw`The largest angle is $90^\circ$, so the straightened length really is attainable. The external apex is $K=(2,-2\sqrt3)$ ({{ref:fig:right-min}}). Hence $CK^2=4+(3+2\sqrt3)^2=25+12\sqrt3$.
+
+{{fig:right-min}}
+
+As a check, a cosine-law computation uses sides $3,4$ and included angle $150^\circ$. Minimizing three coordinate radicals directly would have hidden that fixed angle.`
+    },
+    "p-min": {
+      kind: "practice", problem: String.raw`In the $13,14,15$ triangle of {{ref:ex-compete}}, the minimum of $PA+PB+PC$ is $m$ for $P$ in the closed triangle. Find $m^2$.`,
+      answer: "295+168sqrt(3)", hints: [String.raw`Which side already has a known altitude and a known midpoint?`],
+      solution: String.raw`Since $15^2<13^2+14^2$ the triangle is acute. On $BC$ place the exterior equilateral apex $K$ ({{ref:fig:base-min}}). Its horizontal offset from $A$ is $7-5=2$ and the vertical separation is $12+7\sqrt3$. Thus $m^2=4+(12+7\sqrt3)^2=295+168\sqrt3$.
+
+{{fig:base-min}}`
+    },
+    "r-perimeter": {
+      kind: "practice", slug: "1982-ahsme-10", prompt: "Enter the letter of your choice.", answer: "A",
+      solution: String.raw`The broken side $MN$ would be useful if its two pieces filled in $MB$ and $NC$. Indeed $\angle MBO=\angle OBC=\angle MOB$ by the bisector and the parallel. Thus $MB=MO$ and likewise $NC=NO$. The perimeter is $AB+AC=30$, choice A.`
+    },
+    "r-square": {
+      kind: "practice", slug: "1997-ahsme-9", prompt: "Enter the letter of your choice.", answer: "C",
+      solution: String.raw`The two pieces to remove from the square are right triangles. Triangle $ABE$ has area $1$ and hypotenuse $\sqrt5$. The angle at $B$ in $BCF$ is complementary to $\angle ABE$, so $BCF$ is similar to $EBA$ with scale $2/\sqrt5$ (hypotenuse $BC$ corresponds to $EB$). Its area is $4/5$. This leaves $4-1-4/5=11/5$, choice C.`
+    },
+    "r-corner": {
+      kind: "practice", slug: "2004-amc-10a-20", prompt: "Enter the letter of your choice.", answer: "D",
+      solution: String.raw`Use a unit square. Equal hypotenuses $BE=BF$ and equal legs $AB=BC$ force $AE=CF=t$. Then $EF^2=2(1-t)^2$ and $BE^2=1+t^2$. Equating them gives $t^2-4t+1=0$, so $t=2-\sqrt3$ (the other root exceeds one). The area ratio is $(1-t)^2/t=t+1/t-2=2$, choice D.`
+    },
+    "r-extend": {
+      kind: "practice", slug: "2004-hmmt-february-geometry-6", answer: "90",
+      solution: String.raw`The extension makes $EBC$ a copy of $EAD$ at scale $7/17$. The legs of the trapezoid are therefore $10/17$ of the two corresponding long sides. Multiply all sides of $EAD$ by $10/17$ to get $6,8,10$. The side corresponding to $AD$ is the hypotenuse, so $\angle E=90^\circ$.`
+    },
+    "r-project": {
+      kind: "practice", slug: "1991-ahsme-19", prompt: "Enter the letter of your choice.", answer: "B",
+      solution: String.raw`The parallel makes $DE$ a vertical difference if $CB$ is horizontal. Set $C=(0,0)$, $A=(0,3)$, $B=(4,0)$. The vector $(4,-3)$ turns to $(3,4)$, so the required side of $AB$ gives
+
+$$D=A+\frac{12}{5}(3,4)=(36/5,63/5).$$
+
+Thus $E=(36/5,0)$ lies beyond $B$. Since $DB=13$, the reduced ratio is $63/65$. Its numerator and denominator sum to $128$, choice B.`
+    },
+    "r-medians": {
+      kind: "practice", slug: "1982-ahsme-21", prompt: "Enter the letter of your choice.", answer: "E",
+      solution: String.raw`Use $BC$ as unit. Put $C=(0,0)$, $B=(1,0)$ and $A=(0,t)$ with $t>0$. Directions of the medians are $(1,t)$ and $(-1,t/2)$. Their dot product gives $t^2=2$. Consequently $BN^2=1+2/4=3/2$ in these units. Restoring scale gives $s\sqrt6/2$, choice E.`
+    },
+    "r-cross": {
+      kind: "practice", slug: "1963-ahsme-38", prompt: "Enter the letter of your choice.", answer: "E",
+      hints: [String.raw`In how many triangles does $AF$ correspond to a side of the parallelogram?`],
+      solution: String.raw`Let $BE=x$. Parallel sides give two comparisons. Triangles $FEA$ and $BEC$ give $AF/BC=32/x$. Triangles $FGD$ and $FBA$ give $FD/FA=24/(32+x)$. Thus $AD/AF=(8+x)/(32+x)$. Since $AD=BC$,
+
+$$\frac{x}{32}=\frac{8+x}{32+x}.$$
+
+The linear terms cancel, giving $x^2=256$ and $x=16$, choice E. Then $FD/FA=1/2$ as the first ratio also implies.`
+    },
+    "r-trapezoid": {
+      kind: "practice", slug: "2021-fall-amc-12a-21", prompt: "Enter the letter of your choice.", answer: "C",
+      solution: String.raw`Orient the diagonal horizontally with $C=(0,0)$ and $A=(6,0)$. Then $B=(2,b)$ and $D=(3,-d)$ for positive $b,d$. Parallel bases give $b/2=d/3$. The equal legs give $16+b^2=9+d^2$. Hence $d^2-b^2=7$ and $(b+d)^2=35$. Adding the two triangles on $AC$ gives area $3\sqrt{35}$, choice C.`
+    },
+    "r-three": {
+      kind: "practice", slug: "1984-aime-3", answer: "144",
+      solution: String.raw`Each small triangle is similar to the whole. Its height from $P$ to a side, divided by the corresponding full altitude, equals its length scale. That same fraction is the share of the total area taken by the triangle with apex $P$ and the entire side as base. Those three shares add to one. If the total area is $K$, then
+
+$$\frac{2+3+7}{\sqrt K}=1,$$
+
+so $K=144$. Adding $4,9,49$ directly would miss the parallelograms.`
+    },
+    "r-units": {
+      kind: "practice", slug: "1984-ahsme-27", prompt: "Enter the letter of your choice.", answer: "C",
+      solution: String.raw`For $x=AC>1$, projection in the right triangle gives $BC=x^2$ since $FC=1$. Meanwhile $AD=x-1$, so $AB^2=1-(x-1)^2$. A second expression is $AB^2=x^4-x^2$. Thus $x^4=2x$, forcing $x=\sqrt[3]2$, choice C. It lies between $1$ and $2$, as needed for $0<AD<BD$.`
+    },
+    "r-oblique": {
+      kind: "practice", slug: "2025-aime-i-2", answer: "588",
+      hints: [String.raw`How do the two lists of distances compare when each is measured in its own first step?`],
+      solution: String.raw`Take $A$ as origin and use vectors $AD,AF$ as the two unit steps. In these oblique coordinates $D,E,B$ have first coordinates $1,5,7$ and $F,G,C$ have second coordinates $1,5,7$. All determinant areas acquire the same scale factor. The area of $DEGF$ in these units is $(25-1)/2=12$, so one unit of area is $24$.
+
+Point reflections give $M=(-1,2)$ and $N=(10,-5)$. The successive nonzero determinants for $AFNBCEM$ are $-10,35,49,-35,10$. Their sum is $49$, so the area is $24\cdot49/2=588$. The negative terms subtract the indentations in the boundary.`
+    },
+    "r-altitudes": {
+      kind: "practice", slug: "1999-hmmt-february-geometry-5", answer: "105/4",
+      solution: String.raw`Use $NE$ as the horizontal base. Put $N=(0,0)$, $A=(7,0)$, $E=(10,0)$, $X=(7,4)$ and $B=(7,b)$. Now $EX\perp NB$, so $(-3,4)\cdot(7,b)=0$ gives $b=21/4$. The area is $10b/2=105/4$. The unused length checks the model: $NB=35/4$, so the projection of $NE$ onto $NB$ is $70/(35/4)=8$, exactly $NS$.`
+    },
+    "h-products": {
+      kind: "practice", slug: "1982-ahsme-24", prompt: "Enter the letter of your choice.", answer: "A",
+      hints: [String.raw`Which products can each of the three vertices see?`],
+      solution: String.raw`Each side has length $16$. At $A$, power gives $AH(AH+7)=2\cdot15$, so $AH=3$ since $-10$ is inadmissible. Thus $BJ=6$ and $BH=13$. Put $BD=x$, $BE=y$. Power at $B$ and $C$ gives
+
+$$xy=78,\qquad (16-x)(16-y)=14.$$
+
+Thus $x+y=20$, and $DE^2=(x+y)^2-4xy=88$. Both roots $10\pm\sqrt{22}$ lie on the side. The distance is $2\sqrt{22}$, choice A.`
+    },
+    "h-second": {
+      kind: "practice", slug: "2025-hmmt-february-geometry-5", answer: "sqrt(23)-2sqrt(3)",
+      hints: [String.raw`What locus does $P$ trace when only the angle at $P$ is fixed?`, String.raw`Where does the midpoint of $AX$ go when distances from $A$ double?`],
+      solution: String.raw`The angle at $P$ suggests a circle, but $A$ and $P$ are on the same side of $BC$, so the original circumcircle cannot do the job. Reflect $A$ and the circumcenter $O$ across $BC$. The reflected vertex sees $BC$ at $60^\circ$ from the other side. Thus $P$ is on the reflected circle with center $T$ by supplementary angles ({{ref:fig:second}}).
+
+{{fig:second}}
+
+The circumradius is $R=6/\sqrt3=2\sqrt3$. The altitude is $3R/2$, so $O$ is the midpoint of $AT$. The perpendicular from $O$ to $AX$ bisects the chord. Doubling about $A$ sends that perpendicular to the line through $T$ perpendicular to $AX$ at $X$. But $\angle AXP=90^\circ$ too. This puts $T,P,X$ on one line.
+
+Now $TX=\sqrt{(2R)^2-25}=\sqrt{23}>R$. Moving from $T$ toward $X$ is the only direction that approaches the interior of $ABC$, since $T$ is below the base and $X$ is on the other side of the horizontal through $T$. The first intersection with the reflected circle has $TP=R$, so $XP=\sqrt{23}-2\sqrt3$.
+
+Check that the resulting point is inside. With the base horizontal, take $A=(0,3\sqrt3)$, $T=(0,-\sqrt3)$. The projection of the unit direction $TX$ onto $TA$ is $\sqrt{23}/(4\sqrt3)$, so $P$ has height $\sqrt{23}/2-\sqrt3>0$ and horizontal distance $5/2$ from the axis. At that distance the side has height $\sqrt3/2$, greater than the height of $P$ because $23<27$.`
+    },
+    "h-squares": {
+      kind: "practice", slug: "1987-aime-15", answer: "462",
+      hints: [String.raw`Which smaller triangle has a side on the top edge of the tilted square?`, String.raw`What stays the same when the base of the large right triangle changes?`],
+      solution: String.raw`Write $a,b$ for the legs, $c$ for the hypotenuse and $s=a+b$. In the first picture the square has side $21$. The hypotenuse meets the axes at distances $a,b$ from the right angle, so its point $(21,21)$ gives $21/a+21/b=1$. Hence $ab=21s$ and $c^2=s^2-42s$.
+
+In the second picture take $c$ as the base. The altitude is $h=ab/c$. At height $x$ the parallel section has length $c(1-x/h)$ by similarity. For the square this equals $x$, so
+
+$$x=\frac{ch}{c+h}=\frac{21c}{s-21}.$$
+
+Now $x^2=440$, while $c^2=(s-21)^2-441$. Substitution leaves
+
+$$440=441-\frac{441^2}{(s-21)^2}.$$
+
+Both legs exceed $21$, so $s=21+441=462$. The sum and product give distinct positive legs since $s^2-84s>0$ and $21s>0$.`
+    },
+    "h-isosceles": {
+      kind: "practice", slug: "2014-arml-individual-8", answer: "sqrt(6)/4",
+      hints: [String.raw`Which two angles add up to the exterior angle at $D$?`],
+      solution: String.raw`Write $\angle A=t$. The exterior angle at $D$ gives $2t=t+\angle ABD$, so $BD=AD=1$. Since $BC=DC=2$, the cosine law in $BDC$ gives $\cos(2t)=(1+4-4)/4=1/4$. Then $\sin^2 t=3/8$ by the double-angle identity (A2.17.1). The positive answer is $\sqrt6/4$. The triangle with sides $1,2,2$ exists, and extending $CD$ by $1$ gives the required equal base angles.`
+    },
+    "h-third": {
+      kind: "practice", slug: "2006-hmmt-february-geometry-8", answer: "3/8",
+      hints: [String.raw`How are the angles at $A$ and $D$ of triangle $ADC$ related?`],
+      solution: String.raw`Let $\angle BAD=t$, where $0<t<30^\circ$. In {{ref:fig:third}}, $\angle DAC=2t$ and the exterior angle $\angle ADC=90^\circ+t$. The sine law uses the two given lengths directly:
+
+$$\frac{1}{\sin 2t}=\frac{2}{\cos t}.$$
+
+{{fig:third}}
+
+Since $\cos t>0$, this gives $\sin t=1/4$. One could now expand $\sin 3t$ to get $BC$. A shorter calculation uses $AD$: the same sine law gives $AD=2\cos(3t)/\cos t$. From $\cos(3t)=\cos t(1-4\sin^2 t)$ (A2.17.3), $AD=3/2$. Thus $BD=AD\sin t=3/8$. The value fixes a unique acute $t$ in range. Indeed $2\sin 3t=11/8=BD+1$.`
+    },
+    "h-chords": {
+      kind: "practice", slug: "1983-aime-14", answer: "130",
+      hints: [String.raw`What special role does $P$ play on $QR$?`, String.raw`What happens to a circle when every point on it takes the same half-turn?`],
+      solution: String.raw`Call the centers $U,V$ with $UP=6$ and $VP=8$. A half-turn about $P$ sends $R$ to $Q$ and $V$ to $W$. So $PQ$ is the common chord of the circles centered at $U$ and $W$ ({{ref:fig:half}}).
+
+{{fig:half}}
+
+In triangle $UVW$, $UP$ is a median. The median identity (G2.5.5) gives
+
+$$UW^2=2(6^2+8^2)-12^2=56.$$
+
+Along the line of centers, the perpendicular bisector of $PQ$ meets $UW$ at $H$. Subtracting the two right-triangle equations gives
+
+$$UH=\frac{56+36-64}{2\sqrt{56}}
+=\frac{14}{\sqrt{56}}.$$
+
+This lies between $0$ and $UW$. Therefore $PQ^2=4(36-UH^2)=130$. Since $2<\sqrt{56}<14$, the transformed circles meet twice. The other intersection really does give a distinct $Q$, and the half-turn recovers $R$ on the original circle.`
+    }
+  },
+  review: { title: "Review Problems", items: ["r-perimeter","r-square","r-corner","r-extend","r-project","r-medians","r-cross","r-trapezoid","r-three","r-units","r-oblique","r-altitudes"] },
+  challenge: { title: "Challenge Problems", items: ["h-products","h-second","h-squares","h-isosceles","h-third","h-chords"] }
+};
