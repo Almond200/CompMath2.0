@@ -4718,8 +4718,8 @@
       <div class="settings-page">
         <section class="set-panel">
           <h3 class="set-panel-title">Appearance</h3>
-          ${settingRow("Theme", "Light or dark. Dark is easier at night.", "theme", theme, [["light", "Light"], ["dark", "Dark"]])}
-          ${settingRow("Density", "How tightly the whole app is spaced: page margins, the gaps between cards and sections, and the padding inside panels. Spacious gives everything more room; Compact fits more on each screen. Neither changes text size or card size.", "density", state.density, [["comfortable", "Comfortable"], ["spacious", "Spacious"], ["compact", "Compact"]])}
+          ${settingRow("Theme", "Light or dark. Dark is easier at night.", "theme", theme, [["light", "Light"], ["dark", "Dark"]], "browse page subject problem")}
+          ${settingRow("Density", "How tightly the whole app is spaced: page margins, the gaps between cards and sections, and the padding inside panels. Spacious gives everything more room; Compact fits more on each screen. Neither changes text size or card size.", "density", state.density, [["comfortable", "Comfortable"], ["spacious", "Spacious"], ["compact", "Compact"]], "browse page subject problem")}
           ${settingRow("Study sidebars", "Show section navigation beside Learn, Practice, and Arena.", "studySidebars", state.studySidebars, [["show", "Show"], ["hide", "Hide"]])}
           ${settingRow("Card size", "How big each card is while browsing. Large cards are wider, so fewer fit across.", "cols", state.cols, [["regular", "Regular"], ["spacious", "Large"]], "browse")}
           ${settingRow("Text size", "Adjusts the size of reading text, headings, and math.", "text", state.text, [["normal", "Normal"], ["large", "Large"], ["larger", "Larger"]], "browse page subject problem")}
@@ -5197,20 +5197,26 @@
     const cards = PV_CARDS.map(id => BY_ID[id]).filter(Boolean);
     return `<div class="cards">${cards.map(e => cardHtml(e, true, null)).join("")}</div>`;
   }
+  // The card page as the page itself draws it (owner, 2026-12-14: previews match the real
+  // screens): its back link, title row with the star, add-to-list and Copy buttons, the formula,
+  // the lead box, the summary, the figures and the explanation. The tags sit along the frame's
+  // foot, so Keyword tags shows however long the page is.
   function pvPageHtml() {
     const entry = BY_ID[PV_PAGE];
     if (!entry) return "";
-    const f = entry.formula, split = splitKeyForms(notate((window.MATH_DETAILS || {})[f.id]));
-    const rest = pullSection(split.rest, "Contest profile").rest;
-    const page = `<div class="detail">
+    const f = entry.formula, panels = (window.MATH_DIAGRAMS || {})[f.id] || [];
+    const page = `<div class="detail" data-angles>
+        <div class="back-row"><a class="back-link">${uiIcon("arrow-left")} Back to ${entry.section.title}</a></div>
         <p class="detail-crumb">${entry.section.title} ${uiIcon("chevron-right")} ${entry.subsection.title}</p>
-        <div class="detail-head"><h2 class="card-name">${f.name}</h2><div class="card-meta detail-meta">${kindBadgeHtml(f)}${impBadgeHtml(f)}</div></div>
+        <div class="detail-head"><h1 class="card-name">${f.name}</h1><div class="card-meta detail-meta">${kindBadgeHtml(f)}${impBadgeHtml(f)}</div>
+          <span class="detail-actions">${starBtnHtml(f.id)}${addListBtnHtml(f.id)}${f.latex ? `<button class="copy-btn">Copy LaTeX</button>` : ""}</span></div>
         ${f.latex ? `<div class="formula-display detail-formula" data-latex="${escapeAttr(latexFor(f))}"></div>` : ""}
-        <p class="card-desc detail-summary">${f.description}</p>
-        ${split.formsHtml("Key forms")}
-        ${rest && rest.trim() ? `<div class="detail-body">${detailBodyHtml(rest, f.id)}</div>` : ""}
+        ${leadBoxHtml(f)}
+        <p class="card-desc detail-summary">${linkifyCards(f.descriptionLinked || f.description)}</p>
+        ${panels.length ? `<div class="detail-diagrams dd-${Math.min(panels.length, 3)}">${panels.map(d => `<div class="diagram detail-diagram">${d}</div>`).join("")}</div>` : ""}
+        ${cardExplanationHtml(entry, cardSections(entry))}
       </div>
-      ${state.tags ? `<div class="pv-foot detail"><div class="detail-body"><h4>Tags</h4></div>${tagRowHtml(f, null, [])}</div>` : ""}`;
+      ${state.tags ? `<div class="pv-foot detail"><div class="detail-body"><h4>Tags</h4></div>${tagRowHtml(f, null, entry.topics)}</div>` : ""}`;
     return state.tools === "on" ? `<div class="detail-with-tools"><div>${page}</div>${pageToolsHtml(entry)}</div>` : page;
   }
   // A problem page's "How this problem works" box, as the Practice setting shows it.
@@ -5243,10 +5249,10 @@
     const rows = SECTIONS.filter(sc => bookOf(sc) === "formulas").map(sc => `
       <div class="nav-section${sc.id === active ? " open" : ""}">
         <button class="nav-section-btn${sc.id === active ? " active" : ""}"><span>${sc.title}</span><span class="nav-count">${sectionCount(sc)}</span></button>
-        <div class="nav-subs"><div class="nav-subs-inner">${sc.subsections.map((sub, i) => `<span class="nav-sub-link${sc.id === active && i === 0 ? " active" : ""}">${sub.title}</span>`).join("")}</div></div>
+        <div class="nav-subs"><div class="nav-subs-inner">${sc.subsections.map((sub, i) => `<a class="nav-sub-link${sc.id === active && i === 0 ? " active" : ""}">${sub.title}</a>`).join("")}</div></div>
       </div>`).join("");
     return `<div class="sidebar pv-side"><div class="nav-group open" data-group="formulas">
-        <div class="nav-space-head"><span class="nsh-label">${SPACES.formulas.label}</span><span class="nsh-info">i</span><span class="nsh-ask">${SPACES.formulas.ask}</span></div>
+        <div class="nav-space-head"><span class="nsh-label">${SPACES.formulas.label}</span><button type="button" class="nsh-info" tabindex="-1">${uiIcon("info")}</button><span class="nsh-ask">${SPACES.formulas.ask}</span></div>
         <div class="nav-group-body"><div class="nav-group-inner">${rows}</div></div>
       </div></div>`;
   }
@@ -5256,16 +5262,19 @@
   function pvSubjectBody() {
     const section = SECTIONS.find(sc => sc.id === PV_SUBJECT);
     if (!section) return "";
-    const head = `<div class="section-header"><h2>${section.title}</h2><p>${section.blurb || ""}</p></div>`;
+    // The page's own header, and in the index layout its row of letters, as the page draws them.
+    const head = sectionHeaderHtml(section, bySubject(section) ? 0 : null);
     if (state.layout === "wiki") {
       const names = [];
       section.subsections.forEach(sub => sub.formulas.forEach(f => names.push(f)));
       names.sort((a, b) => a.name.localeCompare(b.name));
       const buckets = new Map();
-      names.slice(0, 40).forEach(f => { const k = alphaKey(f.name); if (!buckets.has(k)) buckets.set(k, []); buckets.get(k).push(f); });
-      return head + [...buckets].map(([k, fs]) => `<section class="wiki-letter"><h3>${k}</h3><ul class="wiki-list">${fs.map(f => `<li><a>${f.name}</a></li>`).join("")}</ul></section>`).join("");
+      names.forEach(f => { const k = alphaKey(f.name); if (!buckets.has(k)) buckets.set(k, []); buckets.get(k).push(f); });
+      const keys = [...buckets.keys()].sort((a, b) => a === "#" ? -1 : b === "#" ? 1 : a.localeCompare(b));
+      return head + `<nav class="letter-jump wiki-jump">${keys.map(k => `<button type="button">${k}</button>`).join("")}</nav>` +
+        keys.slice(0, 6).map(k => `<section class="wiki-letter"><h3>${k}</h3><ul class="wiki-list">${buckets.get(k).map(f => `<li><a>${f.name}</a></li>`).join("")}</ul></section>`).join("");
     }
-    return head + subjectGroups(section, null).slice(0, 2).map(g => `
+    return head + subjectGroups(section, bySubject(section) ? 0 : null).slice(0, 2).map(g => `
       <section class="subsection grp"><h3 class="grp-title">${g.title}<span class="grp-n">${g.entries.length}</span></h3>
         ${g.blurb ? `<p class="grp-blurb">${g.blurb}</p>` : ""}
         <div class="cards">${g.entries.slice(0, 4).map(e => cardHtml(e, false, null)).join("")}</div></section>`).join("");
