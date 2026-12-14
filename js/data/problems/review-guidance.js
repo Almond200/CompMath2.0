@@ -13907,6 +13907,50 @@ window.MATH_REVIEW_GUIDANCE = {
       }
     }
   },
+  "2016-cmimc-number-theory-6": {
+    "practiceCard": "crt",
+    "insight": "Split 2016 = 2⁵·3²·7 by the Chinese remainder theorem. Modulo each prime power, a^m ≡ a for some m > 1 exactly when a is 0 or a unit there, so count those residues and multiply.",
+    "check": "That count, 17·7·7 = 833, includes a = 0 and a = 1, which the problem excludes: 831.",
+    "diagnostic": {
+      "question": "Which step in counting the tasty residues needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Splitting a modulus into prime powers",
+          "task": "Use the Chinese remainder theorem to explain why a residue modulo 72 is the same as a pair of residues modulo 8 and modulo 9.",
+          "card": "crt"
+        },
+        "starting": {
+          "label": "Seeing which residues modulo a prime power work",
+          "task": "Modulo 8, list the a with a^m ≡ a for some m > 1. Explain why a = 2, 4 and 6 fail.",
+          "card": "eulers-totient"
+        },
+        "recognition": {
+          "label": "Counting the units modulo each prime power",
+          "task": "Find φ(32), φ(9) and φ(7), and say why each unit works with m = 1 + φ.",
+          "card": "eulers-totient"
+        },
+        "carelessness": {
+          "label": "Keeping a = 0 and a = 1 in the count",
+          "task": "Reread the range 1 < a < n and say which of the counted residues it leaves out."
+        },
+        "timing": {
+          "label": "Checking residues one at a time",
+          "task": "Do the count for n = 12 by the prime-power rule, then check it by listing all a from 2 to 11."
+        },
+        "connect": {
+          "label": "I understood the steps but could not connect them.",
+          "task": "Write the condition modulo 32, 9 and 7 separately, count the good residues for each, then multiply and remove a = 0 and a = 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you tested a directly, compare your count with (1 + φ(32))(1 + φ(9))(1 + φ(7)) and find which two residues differ."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2021-chmmc-individual-14": {
     "practiceCard": "eulers-criterion",
     "insight": "Double and complete the square: 2(2g(m) + 2021) = (2m + 1)² + 2021². So an odd n works exactly when x² ≡ −2021² (mod n) has a solution, and modulo a prime p not dividing 2021 that needs −1 to be a square, that is p ≡ 1 (mod 4).",
