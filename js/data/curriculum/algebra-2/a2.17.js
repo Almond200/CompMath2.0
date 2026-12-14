@@ -438,9 +438,11 @@ With $x=10$ the answer is $\csc10$: choice (B). The identity holds whatever the 
     "ex-amc14": {
       kind: "example", slug: "2014-amc-12a-12",
       title: "Chords and half angles",
-      solution: String.raw`A chord of a circle of radius $r$ that cuts off an arc of $\theta$ has length $2r\sin\frac\theta2$: the radii to its ends and the perpendicular from the center split the isosceles triangle into two right triangles with angle $\frac\theta2$ at the center. The common chord $AB$ cuts off $30^\circ$ on the larger circle (radius $R$) and $60^\circ$ on the smaller (radius $r$), so
+      solution: String.raw`A chord of a circle of radius $r$ that cuts off an arc of $\theta$ has length $2r\sin\frac\theta2$: the radii to its ends and the perpendicular from the center split the isosceles triangle into two right triangles with angle $\frac\theta2$ at the center. The common chord $AB$ cuts off $30^\circ$ on the larger circle (radius $R$) and $60^\circ$ on the smaller (radius $r$) ({{ref:fig:two-circles}}), so
 $$\begin{gathered}2R\sin15^\circ=2r\sin30^\circ,\\\frac{R^2}{r^2}=\frac{\sin^230^\circ}{\sin^215^\circ}=\frac{\frac14}{\frac{1-\cos30^\circ}2}=\frac1{2-\sqrt3}=2+\sqrt3.\end{gathered}$$
-Choice (D).`
+Choice (D).
+
+{{fig:two-circles}}`
     },
     "p-ahsme73": {
       kind: "practice", slug: "1973-ahsme-17",
@@ -485,16 +487,20 @@ and the signs disappear in the squares, so $\cos^220^\circ+\cos^240^\circ+\cos^2
     "ex-amc16": {
       kind: "example", slug: "2016-amc-10a-24",
       title: "Three equal chords",
-      solution: String.raw`Let $R=200\sqrt2$. A chord of length $200$ cuts off an arc of $2\varphi$ with $2R\sin\varphi=200$, so $\sin\varphi=\frac1{2\sqrt2}$, as in {{ref:ex-amc14}}. The three equal sides cut off $6\varphi$ of the circle, so the fourth side cuts off $360^\circ-6\varphi$ and has length
+      solution: String.raw`Let $R=200\sqrt2$. A chord of length $200$ cuts off an arc of $2\varphi$ with $2R\sin\varphi=200$, so $\sin\varphi=\frac1{2\sqrt2}$, as in {{ref:ex-amc14}}. The three equal sides cut off $6\varphi$ of the circle, so the fourth side cuts off $360^\circ-6\varphi$ ({{ref:fig:three-chords}}) and has length
 $$2R\sin\left(180^\circ-3\varphi\right)=2R\sin3\varphi.$$
-By {{ref:thm-tri}}, $\sin3\varphi=\frac3{2\sqrt2}-\frac4{16\sqrt2}=\frac5{4\sqrt2}$, so the fourth side is $400\sqrt2\cdot\frac5{4\sqrt2}=500$: choice (E).`
+By {{ref:thm-tri}}, $\sin3\varphi=\frac3{2\sqrt2}-\frac4{16\sqrt2}=\frac5{4\sqrt2}$, so the fourth side is $400\sqrt2\cdot\frac5{4\sqrt2}=500$: choice (E).
+
+{{fig:three-chords}}`
     },
     "ex-arml17": {
       kind: "example", slug: "2017-arml-individual-4",
       title: "A tripled angle in a right triangle",
-      solution: String.raw`Let $\theta=\angle CBA$, so $\tan\theta=\frac{AC}{AB}=\frac15$. Since $\angle DBC=2\theta$, the point $D$ lies beyond $C$ and $\angle DBA=3\theta$. In the right triangle $ABD$, $AD=AB\tan3\theta$, and by {{ref:thm-tri}}
+      solution: String.raw`Let $\theta=\angle CBA$, so $\tan\theta=\frac{AC}{AB}=\frac15$. Since $\angle DBC=2\theta$, the point $D$ lies beyond $C$ and $\angle DBA=3\theta$ ({{ref:fig:triple}}). In the right triangle $ABD$, $AD=AB\tan3\theta$, and by {{ref:thm-tri}}
 $$\tan3\theta=\frac{\frac35-\frac1{125}}{1-\frac3{25}}=\frac{74/125}{22/25}=\frac{37}{55}.$$
-So $AD=5\cdot\frac{37}{55}=\frac{37}{11}$. ($3\theta$ is acute because $\tan\theta<\frac1{\sqrt3}$, so $\tan3\theta>0$ is the right value.)`
+So $AD=5\cdot\frac{37}{55}=\frac{37}{11}$. ($3\theta$ is acute because $\tan\theta<\frac1{\sqrt3}$, so $\tan3\theta>0$ is the right value.)
+
+{{fig:triple}}`
     },
     "p-utah17": {
       kind: "practice", slug: "2017-utah-state-math-contest-senior-40",
@@ -856,9 +862,11 @@ For $n\ge1$, $y\le15^\circ$, and as $n$ grows $y$ decreases to $0$, so $a_nb_n$ 
       kind: "practice", slug: "2015-aime-i-11",
       hints: [String.raw`Where is $I$ relative to the altitude from $A$? Which right triangle contains $\frac B2$ and the segment $BI$?`, String.raw`How are $\cos B$ and $\cos\frac B2$ related, and what does that say about $AB$ in terms of $BC$?`],
       answer: "108", prompt: "Enter the perimeter.",
-      solution: String.raw`Let $BC=a$, $AB=AC=b$, $\theta=\frac B2$, and $M$ the midpoint of $BC$; $I$ lies on $AM$. In the right triangle $BMI$, $\cos\theta=\frac{a/2}8=\frac a{16}$. In the right triangle $BMA$, $\cos B=\frac a{2b}$, and $\cos B=2\cos^2\theta-1=\frac{a^2}{128}-1$, so
+      solution: String.raw`Let $BC=a$, $AB=AC=b$, $\theta=\frac B2$, and $M$ the midpoint of $BC$; $I$ lies on $AM$ ({{ref:fig:bisect}}). In the right triangle $BMI$, $\cos\theta=\frac{a/2}8=\frac a{16}$. In the right triangle $BMA$, $\cos B=\frac a{2b}$, and $\cos B=2\cos^2\theta-1=\frac{a^2}{128}-1$, so
 $$b=\frac{64a}{a^2-128}.$$
-The angle $B$ is acute, so $\cos B>0$, $a^2>128$ and $a\ge12$; and $\cos\theta<1$ gives $a<16$. Of $a=12,13,14,15$, only $a=12$ makes $b$ an integer: $b=\frac{768}{16}=48$. The only triangle has perimeter $12+2\cdot48=108$.`
+The angle $B$ is acute, so $\cos B>0$, $a^2>128$ and $a\ge12$; and $\cos\theta<1$ gives $a<16$. Of $a=12,13,14,15$, only $a=12$ makes $b$ an integer: $b=\frac{768}{16}=48$. The only triangle has perimeter $12+2\cdot48=108$.
+
+{{fig:bisect}}`
     },
     "chp-dbl": {
       kind: "practice", proof: true,
