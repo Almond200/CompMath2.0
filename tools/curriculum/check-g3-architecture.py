@@ -19,6 +19,10 @@ def dependencies():
     course = (CUR / "G3-ARCHITECTURE.md").read_text()
     books = json.loads((CUR / "data/index.json").read_text())["books"]
     sections = {s["id"]: s["title"] for b in books for ch in b["chapters"] for s in ch["sections"]}
+    g3 = next(book for book in books if book["prefix"] == "G3")
+    assert [ch["id"] for ch in g3["chapters"]] == [f"G3.{i}" for i in range(1,13)]
+    mapped = re.findall(r"^\| \[(G3\.\d+\.\d+)\]", course, re.M)
+    assert mapped == [s["id"] for ch in g3["chapters"] for s in ch["sections"]]
     seen = set()
     for file in sorted((CUR / "books/geometry-3").glob("G3.*.md")):
         rows = re.findall(r"^### (G3\.\d+\.\d+) (.+)\n\n\*\*Builds on\*\* (.+)\.$", file.read_text(), re.M)
@@ -28,7 +32,7 @@ def dependencies():
             assert f"| [{sid}](books/geometry-3/{file.name}) | {title} | {req} |" in course, sid
             for item in req.split(", "):
                 if item == "all earlier core sections":
-                    assert sid == "G3.10.4"
+                    assert sid == "G3.12.4"
                     continue
                 start, *end = item.split("–")
                 chapter, number = start.rsplit(".", 1)
@@ -37,11 +41,12 @@ def dependencies():
                 for k in range(int(number), last + 1):
                     need = f"{chapter}.{k}"
                     assert need in sections, (sid, need)
+                    assert need not in {"G2.9.6", "G2.14.6"}, (sid, need)
                     if need.startswith("G3."):
                         assert need in seen and need != "G3.1.6", (sid, need)
             seen.add(sid)
-    assert len(seen) == 55 and seen == {s for s in sections if s.startswith("G3.")}
-    print("55 section prerequisites match, with no forward G3 edges or required G3.1.6")
+    assert seen == set(mapped) and len(mapped) == len(seen)
+    print(len(seen), "section prerequisites match, with no forward G3 edges or required G3.1.6")
 
 
 keys = live_keys()
@@ -91,7 +96,7 @@ def planes():
     # The same formula must reverse sign outside the circle.
     assert factor(cross(e-d,f-d).subs({u:0,v:1,x:2,y:2})) < 0
 
-    # G3.10: triangles of different sizes. Weighted signed pedal areas differ
+    # G3.12: triangles of different sizes. Weighted signed pedal areas differ
     # linearly, but unsigned equality recovers an additional circle.
     def weighted(a,b,c,center):
         d,e,f = project(p,b,c),project(p,c,a),project(p,a,b)
@@ -322,6 +327,103 @@ def second_pass():
     check("2013-smt-geometry-9",axis_intersection(c,ic,1)-axis_intersection(a,ia,0))
 
 
+def expanded_plan():
+    # 2024 HMMT: build an acute triangle and recover its orthic perimeter by projection.
+    x = symbols("x", real=True)
+    a,b,c = Matrix([x,24]), Matrix([0,0]), Matrix([15,0])
+    u,v = b-a,c-a
+    d,e,f = project(a,b,c),project(b,c,a),project(c,a,b)
+    # Keep the support variable until denominators cancel. These three scaled
+    # side lengths are positive for 0 < x < 15.
+    scale2 = norm2(u)*norm2(v)
+    numerators = [x*norm2(v), (15-x)*norm2(u), 15*u.dot(v)]
+    for (i,j),num in zip([(d,f),(d,e),(e,f)], numerators):
+        assert factor(norm2(i-j)*scale2-num**2)==0
+    assert factor(cross(a-e,f-e)**2*scale2-24**2*u.dot(v)**2*norm2(f-e))==0
+    dot = 360*5/sqrt(11)  # cross = 360, cos A = 20/24
+    assert 0 < 576-dot < F(225,4)  # two interior roots of x(15-x) = 576-dot
+    assert factor(scale2-u.dot(v)**2)==360**2
+    perimeter = factor(sum(numerators))/sqrt(dot**2+360**2)
+    check("2024-hmmt-february-geometry-7",simplify(perimeter))
+
+    # 2017 PUMaC: division ratios, including the order of the second projections.
+    length, = [v for v in solve(12*(35+6*x)-35*(x-3)*(x-4),x) if v>7]
+    def first(y):
+        odds = 35*y/((35+6*length)*(length-y))
+        return length*odds/(1+odds)
+    assert first(length-4)==3 and first(length-6)<3<first(length-2)<length
+    p,q = (first(length-2)-3).as_numer_denom()
+    check("2017-pumac-division-a-geometry-7",p+q)
+
+    # 2017 HMMT: the extrema are witnessed by an equilateral triple and a diameter.
+    sites = [Matrix([cos(2*pi*k/3),sin(2*pi*k/3)]) for k in range(3)]
+    assert sum(sites,Matrix.zeros(2,1))==Matrix.zeros(2,1)
+    assert all(norm2(p)==1 for p in sites)
+    low = max((p-q).norm() for p,q in combinations(sites,2))
+    high = (sites[0]-(-sites[0])).norm()
+    slug = "2017-hmmt-february-geometry-3"
+    assert keys[slug]==[f"({low}, {high})"] and slug not in tested
+    tested.add(slug)
+    print(slug, "=", (low, high))
+
+    # 2024 SMT: use actual edge midpoints of the unit-circumradius antiprism.
+    ring = [Matrix([cos(pi*k/6),sin(pi*k/6)]) for k in range(12)]
+    def area(vertices):
+        return sum(cross(u,v) for u,v in zip(vertices,vertices[1:]+vertices[:1]))/2
+    base = area(ring[::2])
+    mid = area([(u+v)/2 for u,v in zip(ring,ring[1:]+ring[:1])])
+    ratio = simplify((2*base+4*mid)/(6*base))
+    # Independent sum of tetrahedra from the center at half-height.
+    side_dets = [Matrix([[*ring[(i+j)%12],(-1)**(i+j)*F(1,2)] for j in range(3)]).det()
+                 for i in range(12)]
+    assert simplify((base/3+sum(map(abs,side_dets))/6)/base-ratio)==0
+    check("2024-smt-geometry-9",ratio)
+
+    # 2013 PUMaC: axis chords through the origin and a feasible center.
+    powers = [F(k*k,4) for k in (5,6,7)]
+    t = min(powers)
+    off = [v-t for v in powers]
+    r2 = t+sum(off)
+    assert all(4*(r2-sum(off)+off[i])==k*k for i,k in enumerate((5,6,7)))
+    assert min(off)==0 and sum(off)<r2
+    check("2013-pumac-division-a-geometry-8",r2)
+
+    # Projection from the origin between x=1 and x+y=1 sends y to y/(1+y).
+    # A simple ratio changes but a ratio of ratios does not.
+    values = [F(i) for i in (0,1,2,4)]
+    images = [y/(1+y) for y in values]
+    def cr(a,b,c,d):
+        return (a-c)*(b-d)/((a-d)*(b-c))
+    assert cr(*values)==cr(*images) and images[1]/images[2]!=values[1]/values[2]
+    # Miquel incidence in a deliberately asymmetric example, with one side extended.
+    def circle_eq(u,v,w):
+        return Matrix([[*z,1] for z in (u,v,w)]).inv()*Matrix([norm2(z) for z in (u,v,w)])
+    a,b,c = Matrix([0,0]),Matrix([7,0]),Matrix([0,5])
+    d,e,f = (b+2*c)/3, Matrix([0,3]),Matrix([9,0])
+    eqs = [circle_eq(*tri) for tri in [(a,e,f),(b,f,d),(c,d,e)]]
+    diff = eqs[0]-eqs[1]
+    direction = Matrix([-diff[1],diff[0]])
+    other = f+x*direction
+    t, = [root for root in solve(norm2(other)-eqs[0].dot(Matrix([*other,1])),x) if root!=0]
+    m = other.subs(x,t)
+    assert m not in [a,b,c,d,e,f]
+    assert all(norm2(m)==eq.dot(Matrix([*m,1])) for eq in eqs)
+    # Changing a hypothesis. A finite unit-square vertex has no finite isogonal
+    # conjugate in the right triangle with vertices (0,0), (1,0), (0,1).
+    w = Matrix([-1,1,1])
+    assert sum(w)==1 and sum(F(a,b) for a,b in zip([2,1,1],w))==0
+    # Unit inversion fixes the circle of center (5/4,0), radius 3/4 as a set.
+    o = Matrix([F(5,4),0])
+    p = Matrix([2,0])
+    assert norm2(p-o)==norm2(p/norm2(p)-o)==F(9,16) and p!=p/norm2(p)
+    # Clip [0,6] x [0,4] by x+y >= b. The radius-2 segment shrinks to (4,2).
+    cutoff = 6-2*sqrt(2)
+    assert simplify(cutoff+2*sqrt(2)-2)==4
+    b = cutoff+1
+    radius = simplify((10-b)/(2+sqrt(2)))
+    assert 0<radius<2 and simplify((6-radius)+(4-radius)-b-radius*sqrt(2))==0
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
@@ -331,5 +433,6 @@ if __name__ == "__main__":
     orientations()
     inversion_and_space()
     second_pass()
-    assert len(tested)==15
+    expanded_plan()
+    assert len(tested)==20
     print(len(tested),"archive problems checked, including all four PUMaC placements and both division keys")

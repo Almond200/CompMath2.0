@@ -189,6 +189,8 @@ Geometry II builds a toolkit and shows what each tool can do. Geometry III devel
 
 **Independent problem solving.** Identify what the reader must decide without a cue. Work backward from the target to an intermediate result worth creating. Give students room to propose a construction before revealing it in a heading, diagram or set of choices. Compare plausible routes on the same data. Show which unknowns each introduces, which conditions it uses and what change to the givens could make the other route preferable. After initial direct practice, remove the cues. Keep later problems mixed and unlabeled, with solution-only constructions in the solution.
 
+**Transfer.** Begin with an obstruction, ask for a prediction and derive the new relationship. After a direct application change a hypothesis, then remove the method cue and revisit the decision later with a different target. Record whether G2 already suffices, a new result is needed or distinct G3 methods compete. Use the [G3 assessment roles](G3-ARCHITECTURE.md#chapter-acceptance--both-tests-must-pass) to track Mixed items in the packet without revealing a technique to the reader.
+
 **Example of the progression.** G2.12 explains how a rotation joins separated lengths. In G3.1.4, decide which length to keep fixed and which two endpoints must coincide. Both senses of a turn can produce an equilateral triangle. Only one produces the chosen correspondence. Then check whether cyclicity supplies an even shorter route. In G3.1.5, the problem gives no instruction to rotate and a different representation may win.
 
 **Chapter review.** Record two answers in the authoring packet, with a specific example or problem for each.

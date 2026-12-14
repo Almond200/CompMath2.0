@@ -2105,6 +2105,10 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "G3.2.6",
+       "title": "Orthic lengths and perimeter from projections"
+      },
+      {
+       "id": "G3.2.7",
        "title": "Choosing a directional or cevian representation"
       }
      ]
@@ -2136,6 +2140,10 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "G3.3.6",
+       "title": "A common point of three linked circles"
+      },
+      {
+       "id": "G3.3.7",
        "title": "Choosing the circles"
       }
      ]
@@ -2163,6 +2171,10 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "G3.4.5",
+       "title": "Indirect similarity and iterated maps"
+      },
+      {
+       "id": "G3.4.6",
        "title": "Selecting a correspondence"
       }
      ]
@@ -2209,25 +2221,33 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "G3.6.3",
-       "title": "Counting members of a restricted family"
+       "title": "Polars and reciprocal incidence"
       },
       {
        "id": "G3.6.4",
-       "title": "Transformed curves and competing eliminations"
+       "title": "Projection and a ratio that survives"
       },
       {
        "id": "G3.6.5",
-       "title": "Loci with hidden exclusions"
+       "title": "Counting members of a restricted family"
       },
       {
        "id": "G3.6.6",
+       "title": "Transformed curves and competing eliminations"
+      },
+      {
+       "id": "G3.6.7",
+       "title": "Loci with hidden exclusions"
+      },
+      {
+       "id": "G3.6.8",
        "title": "Uniqueness and geometric feasibility"
       }
      ]
     },
     {
      "id": "G3.7",
-     "title": "Vector, Barycentric and Complex Geometry",
+     "title": "Affine, Vector and Barycentric Geometry",
      "status": "core",
      "sections": [
       {
@@ -2240,99 +2260,173 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "G3.7.3",
-       "title": "Complex lines, circles and reflection"
+       "title": "Equations for circles and perpendiculars in weights"
       },
       {
        "id": "G3.7.4",
-       "title": "Intersections, rotations and finite sums"
+       "title": "Isotomic and isogonal conjugation"
       },
       {
        "id": "G3.7.5",
-       "title": "Choosing and changing representation"
+       "title": "Inverse constraints and affine changes"
+      },
+      {
+       "id": "G3.7.6",
+       "title": "Choosing what to preserve"
       }
      ]
     },
     {
      "id": "G3.8",
-     "title": "Inversion and Selected Advanced Circle Transformations",
+     "title": "Complex Geometry",
      "status": "core",
      "sections": [
       {
        "id": "G3.8.1",
-       "title": "A reciprocal map motivated by tangency"
+       "title": "Angles and the choice of origin"
       },
       {
        "id": "G3.8.2",
-       "title": "Deriving the images of lines and circles"
+       "title": "Unit circles, lines and intersections"
       },
       {
        "id": "G3.8.3",
-       "title": "Contacts and chains"
+       "title": "Reflection and centers"
       },
       {
        "id": "G3.8.4",
-       "title": "Choosing a pole and scale"
+       "title": "Complex similarities and orientation"
       },
       {
        "id": "G3.8.5",
-       "title": "Return to the original figure"
+       "title": "Regular polygons and cancellation"
+      },
+      {
+       "id": "G3.8.6",
+       "title": "When to leave the circle off center"
       }
      ]
     },
     {
      "id": "G3.9",
-     "title": "Advanced Solid Geometry and Spatial Reasoning",
+     "title": "Inversion and Selected Advanced Circle Transformations",
      "status": "core",
      "sections": [
       {
        "id": "G3.9.1",
-       "title": "Reconstruction from pairwise distances"
+       "title": "A reciprocal map motivated by tangency"
       },
       {
        "id": "G3.9.2",
-       "title": "Gram determinants and feasibility"
+       "title": "Deriving the images of lines and circles"
       },
       {
        "id": "G3.9.3",
-       "title": "Opposite edges, heights and sphere centers"
+       "title": "Contacts and chains"
       },
       {
        "id": "G3.9.4",
-       "title": "Face areas, dihedral angles and volume"
+       "title": "Choosing a pole and scale"
       },
       {
        "id": "G3.9.5",
-       "title": "Volume by comparison of sections"
+       "title": "Orthogonal circles and a pole at an intersection"
       },
       {
        "id": "G3.9.6",
-       "title": "Feasible packings and sharp bounds"
-      },
-      {
-       "id": "G3.9.7",
-       "title": "Ambiguous metric reconstruction"
+       "title": "Return to the original figure"
       }
      ]
     },
     {
      "id": "G3.10",
-     "title": "Geometric Synthesis: Late AIME and Beyond",
+     "title": "Geometric Optimization and Inequalities",
      "status": "core",
      "sections": [
       {
        "id": "G3.10.1",
-       "title": "Recovering a hidden constraint"
+       "title": "Weighted centers and nearest feasible points"
       },
       {
        "id": "G3.10.2",
-       "title": "Combining models"
+       "title": "Balancing directions for sums of distances"
       },
       {
        "id": "G3.10.3",
-       "title": "Recovering from a stalled approach"
+       "title": "Supporting lines and an enclosing circle"
       },
       {
        "id": "G3.10.4",
+       "title": "Inscribed figures and active constraints"
+      },
+      {
+       "id": "G3.10.5",
+       "title": "Area bounds with a moving direction"
+      },
+      {
+       "id": "G3.10.6",
+       "title": "Competing extrema and missing endpoints"
+      }
+     ]
+    },
+    {
+     "id": "G3.11",
+     "title": "Advanced Solid Geometry and Spatial Reasoning",
+     "status": "core",
+     "sections": [
+      {
+       "id": "G3.11.1",
+       "title": "Reconstruction from pairwise distances"
+      },
+      {
+       "id": "G3.11.2",
+       "title": "Gram determinants and feasibility"
+      },
+      {
+       "id": "G3.11.3",
+       "title": "Opposite edges, heights and sphere centers"
+      },
+      {
+       "id": "G3.11.4",
+       "title": "Face areas, dihedral angles and volume"
+      },
+      {
+       "id": "G3.11.5",
+       "title": "Volume by comparison of sections"
+      },
+      {
+       "id": "G3.11.6",
+       "title": "Prismatoids and the middle section"
+      },
+      {
+       "id": "G3.11.7",
+       "title": "Feasible packings and sharp bounds"
+      },
+      {
+       "id": "G3.11.8",
+       "title": "Ambiguous metric reconstruction"
+      }
+     ]
+    },
+    {
+     "id": "G3.12",
+     "title": "Geometric Synthesis",
+     "status": "core",
+     "sections": [
+      {
+       "id": "G3.12.1",
+       "title": "Recovering a hidden constraint"
+      },
+      {
+       "id": "G3.12.2",
+       "title": "Combining models"
+      },
+      {
+       "id": "G3.12.3",
+       "title": "Recovering from a stalled approach"
+      },
+      {
+       "id": "G3.12.4",
        "title": "Timed mixed practice and validation"
       }
      ]

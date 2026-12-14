@@ -2,9 +2,11 @@
 
 **For review · 14 December 2026.** [Proposed architecture and dependencies](G3-ARCHITECTURE.md) · [Review standard](AUTHORING-STANDARD.md#121-from-geometry-ii-to-geometry-iii-owner-2026-12-14)
 
-**Finding.** G3.1 is a strong transition after focused revision. The existing G3.2 manuscript has a real mathematical core but spends too long rediscovering G2. The sharpest curricular risks are G3.6, G3.9 and G3.4. Their original outlines devote central sections to methods already derived in G2. Move their strongest new mathematics to the center of the course. Preserve ten chapters and hold further drafting for the owner's review.
+**Finding.** G3.1 is a strong transition after focused revision. The existing G3.2 manuscript has a real mathematical core but spends too long rediscovering G2. The sharpest risks in the original numbering were G3.6, G3.9 and G3.4. Their original outlines devote central sections to methods already derived in G2. Move their strongest new mathematics to the center of the course. The [current revision and crosswalk](G3-ARCHITECTURE.md) expand that original ten-chapter design to twelve. Further drafting awaits review.
 
 ## Evidence and limits
+
+The evidence table and §2 retain the original chapter numbers so the source comparison can be reproduced. The topic map and §3 use the revised numbering.
 
 The baseline is the [approved G2 teaching files](../js/data/curriculum/geometry-2/) on main at `4364f9dc`, including problems and worked solutions. An inventory across 14 chapters found 97 sections, 165 Examples, 149 Checkpoints, 307 Practice, 176 Review and 82 Challenge items. The comparison below uses the actual derivations and selected exercises, including material beyond the section titles. This is a curriculum audit, not an independent regrading of G2.
 
@@ -34,11 +36,16 @@ The second column is for a brief recall or a reference when needed. The last two
 | Angular sums and extrema | [G2.1](../js/data/curriculum/geometry-2/g2.01.js) polygons, G2.7.2–10 radii, SSA and optimization. A2.16–19 identities and branches | G3.5 derives a scale-free relation across multiple circumcircles and a sharp bound on a restricted angular family. | Parameterize the actual feasible set and distinguish an attained extremum from a limiting value. |
 | Conics and transformed intersections | G2.6 axes, [G2.9.5–7](../js/data/curriculum/geometry-2/g2.09.js) discriminants, degree loss, tangency and rotation. Even `ch-cmimc17` uses a family through four intersections. | G3.6 derives a contact chord and a reversible reduction of two transformed equations. | Choose the relation to eliminate, restore cancelled branches, verify all intersections in both original curves. |
 | Families and tracing | [G2.10.6](../js/data/curriculum/geometry-2/g2.10.js) counts members and finds the sliding-ladder envelope. [G2.11](../js/data/curriculum/geometry-2/g2.11.js) equivalent polar descriptions and intersections | G3.6 classifies changes in **admissible** member count under a clipped or non-injective parameter. | Distinguish root, member and point. Recover witnesses for a locus and test excluded parameters and endpoints. |
-| Complex geometry | G2.13 vectors, projections and area. [A2.20](../js/data/curriculum/algebra-2/a2.20.js) conjugates, rotations, unity sums | G3.7 derives chord, reflection and intersection formulas on a normalized circle and a geometric distance sum. | Decide what to normalize, when the metric survives, and when a homogeneous or real vector calculation is shorter. |
-| Inversion | G2.2 power, G2.12 similarity, G3.3 circle systems | G3.8 proves reciprocal distance, image laws and preservation of angle magnitude away from the center. | Choose the pole and radius, recognize a bad inversion, reconstruct the original contact and length. |
-| Spatial metrics | [G2.14.1–5,7](../js/data/curriculum/geometry-2/g2.14.js) normals, skew distances, triple product, sections, spheres and $3V=rS$ for tangential polyhedra | G3.9 reconstructs an edge Gram matrix, proves the determinant volume formula and gives a constructive feasibility test. | Distinguish a valid tetrahedron from individually plausible triangles. Check signs and degeneracy before extracting a volume. |
-| Spatial comparison | G2.14 nets, frustums, sections and distances | G3.9 derives a section-area law and a volume comparison, then establishes a contact bound with an actual packing. | Choose a slicing direction or metric representation, identify every active constraint, exhibit a witness. |
-| Synthesis | G2 already mixes techniques and compares solutions. | G3.10 requires new intermediate deductions linking results from different G3 chapters, with converses or sharp equality conditions. | Diagnose a stalled route, switch models, and defend completeness before timed work. |
+| Complex geometry | G2.13 vectors, projections and area. [A2.20](../js/data/curriculum/algebra-2/a2.20.js) conjugates, rotations, unity sums | G3.8 derives chord, reflection and intersection formulas on a normalized circle and a geometric distance sum. | Decide what to normalize, when the metric survives, and when a homogeneous or real vector calculation is shorter. |
+| Inversion | G2.2 power, G2.12 similarity, G3.3 circle systems | G3.9 proves reciprocal distance, image laws and preservation of angle magnitude away from the center. | Choose the pole and radius, recognize a bad inversion, reconstruct the original contact and length. |
+| Spatial metrics | [G2.14.1–5,7](../js/data/curriculum/geometry-2/g2.14.js) normals, skew distances, triple product, sections, spheres and $3V=rS$ for tangential polyhedra | G3.11 reconstructs an edge Gram matrix, proves the determinant volume formula and gives a constructive feasibility test. | Distinguish a valid tetrahedron from individually plausible triangles. Check signs and degeneracy before extracting a volume. |
+| Spatial comparison | G2.14 nets, frustums, sections and distances | G3.11 derives a section-area law and a volume comparison, then establishes a contact bound with an actual packing. | Choose a slicing direction or metric representation, identify every active constraint, exhibit a witness. |
+| Synthesis | G2 already mixes techniques and compares solutions. | G3.12 requires new intermediate deductions linking results from different G3 chapters, with converses or sharp equality conditions. | Diagnose a stalled route, switch models, and defend completeness before timed work. |
+| Orthic triangles and linked circles | G2.5 Simson and G2.8 nine points | G3.2.6 derives orthic perimeter and G3.3.6 proves a three-circle incidence. | Choose a projection or a circle and test altered point order. |
+| Contact and projection | G2.6 and G2.9 tangents, G2.11 polar coordinates | G3.6.3–4 derive reciprocal incidence and fractional-linear projection. A polar line is distinct from polar coordinates. | Recover a missing contact or ratio and detect an excluded image. |
+| Conjugation | G2.8 conjugate directions and G3.2 signed weights | G3.7.3–5 turn three cevian relations into a point map and derives its exceptional set. | Decide whether an apparent image is finite and recover an inverse locus. |
+| Optimization | G2.12 reflection, G2.13 dot products, G3.5 feasible angles | G3.10 develops weighted balance, supporting lines, minimal enclosing disks and determinant extrema. | Construct a sharp bound from active constraints and reject a non-attainable candidate. |
+| Polyhedra | G2.14 sections and frustums | G3.11.6 derives a three-section volume formula for prismatoids. | Choose the levels where the law must be split. |
 
 ## 2. Chapter audit · before changing the specifications
 
@@ -73,9 +80,9 @@ The old §3 promises both theorems but develops mostly interior concurrency. G2.
 
 The outline makes transformed intersections and uniqueness an extension, while axis choice, the elementary discriminant, focus-distance paths, polar intersections and a familiar envelope occupy the core. G2.9 even handles the failure of a quadratic coefficient and G2.10 already treats a sliding segment. Bring the inverse problem into the core. Derive the chord of contact of two tangents, then analyze restricted families where a root count alone gives the wrong answer. Require a transformed intersection solved by both direct elimination and a structural reduction. Record the exact rejected branch. Retain polar or parametric notation only if it simplifies a real restriction.
 
-### G3.7 · Keep one chapter with two connected parts
+### G3.7 · Original recommendation to keep two parts together (superseded)
 
-The first two outline sections repeat G2 vector operations and the new G3.2 definition. The complex half risks compressing several new proofs into a formula list. Use the saved space for incidence versus metric in affine coordinates, then unit-circle lines, intersections and reflection. The hinge is what survives a change of representation. Preserve the final comparison section. If a reader cannot derive the chord and reflection laws and solve one transfer task for each, drop an enrichment sum before compressing those proofs. A split is unnecessary unless this still fails the teaching pass.
+The first two outline sections repeat G2 vector operations and the new G3.2 definition. The complex half risks compressing several new proofs into a formula list. Use the saved space for incidence versus metric in affine coordinates, then unit-circle lines, intersections and reflection. The hinge is what survives a change of representation. Preserve the final comparison section. If a reader cannot derive the chord and reflection laws and solve one transfer task for each, drop an enrichment sum before compressing those proofs. The first review deferred a split. The expanded scope now calls for separate chapters as explained in §3.
 
 ### G3.8 · Keep, with an explicit return journey
 
@@ -89,9 +96,10 @@ The old first five sections repeat much of G2.14, including a proof of skew dist
 
 Backward planning, recovery and delayed timing are worth keeping. The old specification could be satisfied by difficult G2 problems alone. Require a derivation bridging at least two G3 results, such as a pedal-area restriction becoming a power system, and a proof that candidates lift back to the original geometry. Assess a stalled approach by the missing condition the replacement resolves. Use fresh problems for timed work and reserve a separate cumulative review. No speed result can compensate for a missing converse.
 
-## 3. Decisions for the review
+## 3. Decisions after independent review
 
-1. Protect the G3.1 revision. Reuse the verified parts of the held G3.2 draft after review, with the pedal and feasibility work first.
-2. Give the largest redesigns to G3.6, G3.9 and G3.4. Reallocate existing sections instead of lengthening the book. Move the mathematical center of G3.3 and G3.5 beyond the results proved in G2.
-3. Keep G3.7 together, require a real switch of representation, and preserve independent inverse checks in G3.8. Require a cross-chapter result in G3.10.
-4. Ask for owner review of [the plan](G3-ARCHITECTURE.md) before writing any further lessons. No new problem placements, difficulty claims about unfinished sets, or releases are implied by this audit.
+1. Keep G3.1 and the core requirement to establish attainment. The suggested new vertex and reverse checks are specifications for a future pass. Preserve the optional long proof.
+2. Add orthic metrics, a three-circle incidence proof and indirect similarities in G3.2–4. Limit G3.5–6 additions to elimination, concrete contact duality and projection ratios with useful inverse problems.
+3. Split the two representations. Proving the exceptional cases of the conjugation maps in G3.7 and deriving reflection and center equations in G3.8 each need practice and independent transfer. Keep a shared comparison at the end of G3.8.
+4. Expand G3.9 beyond chains. Give G3.10 its own mathematical core through extremal contact arguments. Require the distinction between a supporting bound and an actual placement in G3.11. Keep G3.12 and the cumulative review separate.
+5. The [current section map](G3-ARCHITECTURE.md) supersedes the first allocation. [Stress tests](G3-STRESS-TESTS.md) support the design but do not certify any unwritten lesson.

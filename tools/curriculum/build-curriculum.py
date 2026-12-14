@@ -50,6 +50,14 @@ RENAMED = {f"books/combinatorics-2/C2.{n:02d}-{slug}.md": f"books/combinatorics-
     (8, "conditional-probability-and-probability-distributions"), (9, "expectations-indicators-and-random-processes"),
     (10, "graph-theory-and-discrete-networks"), (11, "combinatorial-reasoning-and-synthesis"))}
 
+# CR-11: the affine half keeps the original representation chapter’s place.
+RENAMED.update({
+    "books/geometry-3/G3.07-vector-barycentric-and-complex-geometry.md": "books/geometry-3/G3.07-affine-vector-and-barycentric-geometry.md",
+    "books/geometry-3/G3.08-inversion-and-selected-advanced-circle-transformations.md": "books/geometry-3/G3.09-inversion-and-selected-advanced-circle-transformations.md",
+    "books/geometry-3/G3.09-advanced-solid-geometry-and-spatial-reasoning.md": "books/geometry-3/G3.11-advanced-solid-geometry-and-spatial-reasoning.md",
+    "books/geometry-3/G3.10-geometric-synthesis-late-aime-and-beyond.md": "books/geometry-3/G3.12-geometric-synthesis.md",
+})
+
 # Supporting files: (file, title, list of (first heading text, inclusive) ... ) resolved below by
 # the heading lines that open each block in the import.
 SPEC_BLOCKS = [

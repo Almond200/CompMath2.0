@@ -101,13 +101,13 @@ The counts below are actual archive pools including descendants. A problem may a
 | Sets and coefficient counts                       | 281                             | 4/9                                     | C1.4, C2.2–3, C2.8, C3.6, N2.5   |
 | Probability and expectation                       | 1,277                           | 11/18                                   | C1.5–7, C2.9–10, C3.9–10          |
 | Logic, games and bounds                           | 509                             | 3/10                                    | C1.10, C2.4, C3.10               |
-| Angles, similarity and transformations            | 512                             | 5/7                                     | G1.1–3, G1.8, G2.12              |
+| Angles, similarity and transformations            | 512                             | 5/7                                     | G1.1–3, G1.8, G2.12, G3.1, G3.4  |
 | Triangles                                         | 1,456                           | 19/24                                   | G1.2–6, G2.5, G2.7–8, G3.2       |
-| Polygons                                          | 1,385                           | 5/12                                    | G1.5, G1.7, G2.1                 |
-| Circles                                           | 1,059                           | 7/14                                    | G1.7, G2.2–6, G3.3, G3.8         |
-| Coordinate geometry                               | 652                             | 6/11                                    | G1.8, G2.6, G2.9–13, G3.6–7      |
-| Solid geometry                                    | 719                             | 6/13                                    | G1.9, G2.14, G3.9                |
-| Geometric optimization and combinatorial geometry | 332                             | 6/6                                     | G2.1, G2.12, G3.10, C2.1         |
+| Polygons                                          | 1,385                           | 5/12                                    | G1.5, G1.7, G2.1, G3.5, G3.8     |
+| Circles                                           | 1,059                           | 7/14                                    | G1.7, G2.2–6, G3.3, G3.9         |
+| Coordinate geometry                               | 652                             | 6/11                                    | G1.8, G2.6, G2.9–13, G3.6–8      |
+| Solid geometry                                    | 719                             | 6/13                                    | G1.9, G2.14, G3.11                |
+| Geometric optimization and combinatorial geometry | 332                             | 6/6                                     | G2.1, G2.12, G3.10, G3.12, C2.1         |
 | Divisibility, primes and divisors                 | 1,423                           | 15/20                                   | N1.1–4, N2.4–5, N3.3–4           |
 | Modular arithmetic                                | 571                             | 9/9                                     | N1.7, N2.1–3, N2.6, N3.1–2, N3.5 |
 | Diophantine equations                             | 567                             | 5/9                                     | N1.8, N2.7–9, N3.6–7             |

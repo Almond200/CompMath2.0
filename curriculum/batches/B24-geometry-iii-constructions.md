@@ -14,13 +14,13 @@ Use [AUTHORING-STANDARD §12.1](../AUTHORING-STANDARD.md#121-from-geometry-ii-to
 
 | Chapter | Decision | Prior work | Later test |
 |---|---|---|---|
-| G3.1 | What relation would finish the calculation, and how can I create it? | Similarity, cyclicity, transformations | Recognize a circle among altitude feet in G3.2 |
+| G3.1 | What relation would finish the calculation, and how can I create it? | Similarity, cyclicity, transformations | Recover an orthic perimeter from altitude data in G3.2 |
 | G3.2 | Which ratio, center or locus reduces the number of unknowns? | Cevians, area, vectors | Locate common points of circles in G3.3 |
 | G3.3 | Which point has equal powers and what is gained by using it? | G2.2, G2.6 and the new loci | Replace several angle equalities by a transformation in G3.4 |
 
 ## What follows
 
-G3.4–6 compare transformations, trigonometry and coordinates. G3.7–10 move between representations, inversion, spatial sections and timed synthesis. Reserve fresh multi-chapter problems for the volume review. Follow the chapter, volume, visual and supporting-material passes of AUTHORING-STANDARD §15. The signed lengths of G3.2 and the directed angles of G3.1 have separate conventions.
+G3.4–6 compare transformations, trigonometry and coordinates. G3.7–9 develop affine models, complex geometry and inversion. G3.10–12 connect sharp bounds, spatial reconstruction and untimed synthesis before timed work. Reserve fresh multi-chapter problems for the volume review. Follow the chapter, volume, visual and supporting-material passes of AUTHORING-STANDARD §15. The signed lengths of G3.2 and the directed angles of G3.1 have separate conventions.
 
 ## Status
 
