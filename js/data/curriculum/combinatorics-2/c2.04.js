@@ -506,7 +506,9 @@ By {{ref:thm-mono}} the moves stop. They stop only when no member has $2$ or mor
     "p-frog": {
       kind: "practice", slug: "2011-amc-12b-11",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The jumps of length $5$ between lattice points are $(\pm5,0)$, $(0,\pm5)$, $(\pm3,\pm4)$ and $(\pm4,\pm3)$. Each changes $x+y$ by an odd amount, so after an even number of jumps $x+y$ is even. The target has $x+y=1$, so the number of jumps is odd. One jump does not reach $(1,0)$, so at least $3$ are needed. Three suffice: $(3,4)+(3,-4)+(-5,0)=(1,0)$. The answer is $3$, (B).`
+      solution: String.raw`The jumps of length $5$ between lattice points are $(\pm5,0)$, $(0,\pm5)$, $(\pm3,\pm4)$ and $(\pm4,\pm3)$. Each changes $x+y$ by an odd amount, so after an even number of jumps $x+y$ is even. The target has $x+y=1$, so the number of jumps is odd. One jump does not reach $(1,0)$, so at least $3$ are needed. Three suffice: $(3,4)+(3,-4)+(-5,0)=(1,0)$ ({{ref:fig:frog-jumps5}}). The answer is $3$, (B).
+
+{{fig:frog-jumps5}}`
     },
     "p-jerry": {
       kind: "practice", slug: "2024-amc-10b-16",
@@ -541,7 +543,9 @@ Two white marbles can be reached. Use the third move $100$ times: each removes o
       title: "What one person can block",
       solution: String.raw`The condition says that every empty chair is next to an occupied one. Each person makes at most three chairs unavailable for a lonely seat: his or her own and the two beside it. Every chair must be one of these, so $3N\ge60$ and $N\ge20$.
 
-Twenty is enough: seat people in chairs $2,5,8,\dots,59$. Every chair is one of these or next to one. The answer is $20$, (B).`
+Twenty is enough: seat people in chairs $2,5,8,\dots,59$ ({{ref:fig:chairs60}}). Every chair is one of these or next to one. The answer is $20$, (B).
+
+{{fig:chairs60}}`
     },
     "ex-balance": {
       kind: "example", slug: "2009-pumac-division-a-combinatorics-2",
@@ -573,16 +577,20 @@ Seven is the most that is certain: with $1$, $15$ and $1$ people of reputations 
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`Three turns are not enough. The four rectangles
 $$\begin{aligned}&\{(1,1),(1,2)\},\quad \{(1,3),(2,3)\},\\&\{(3,3),(3,2)\},\quad \{(3,1),(2,1)\},\end{aligned}$$
-written as (row, column), have no square in common. If every answer is "no", three guesses meet at most three of them, and the hidden rectangle may be the fourth.
+written as (row, column), have no square in common ({{ref:fig:hidden-rect}}, left). If every answer is "no", three guesses meet at most three of them, and the hidden rectangle may be the fourth.
 
-Four turns are enough: guess the middle square of each side. Color the grid like a chessboard with the corners dark. The four side middles are exactly the light squares, and every $2\times1$ rectangle covers one light and one dark square. So one of the guesses is covered. The answer is $4$, (C).`
+{{fig:hidden-rect}}
+
+Four turns are enough: guess the middle square of each side ({{ref:fig:hidden-rect}}, right). Color the grid like a chessboard with the corners dark. The four side middles are exactly the light squares, and every $2\times1$ rectangle covers one light and one dark square. So one of the guesses is covered. The answer is $4$, (C).`
     },
     "p-amc8": {
       kind: "practice", slug: "2024-amc-8-16",
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`A row or column has a product divisible by $3$ exactly when it contains one of the $27$ multiples of $3$ from $1$ to $81$. If those numbers lie in $r$ rows and $c$ columns, they fit in the $rc$ cells where those rows and columns cross, so $rc\ge27$. If $r+c\le10$, then $rc\le\left(\frac{r+c}2\right)^2\le25$. So $r+c\ge11$.
 
-Eleven is reached: put the $27$ multiples of $3$ in a block of $5$ rows and $6$ columns. At most $11$ rows and columns then have a product divisible by $3$, and by the bound exactly $11$. The answer is (D).`
+Eleven is reached: put the $27$ multiples of $3$ in a block of $5$ rows and $6$ columns ({{ref:fig:block-5x6}}). At most $11$ rows and columns then have a product divisible by $3$, and by the bound exactly $11$. The answer is (D).
+
+{{fig:block-5x6}}`
     },
     "p-duke17": {
       kind: "practice", slug: "2017-duke-math-meet-individual-5",
@@ -590,7 +598,9 @@ Eleven is reached: put the $27$ multiples of $3$ in a block of $5$ rows and $6$ 
       answer: "8", prompt: "Enter the integer answer.",
       solution: String.raw`Join two colored squares when they share a row or a column, and split the colored squares into connected groups. A group of $j$ squares meets at most $j+1$ rows and columns in all: start from one square, which meets one row and one column, and add the others one at a time, each joined to a square already added, so each adds at most one new row or column. By the second condition every group has $j\ge2$ squares, so $j+1\le\frac32j$. All $12$ rows and columns must be met, so the number $s$ of colored squares satisfies $\frac32s\ge12$, and $s\ge8$.
 
-Eight are enough. Color the squares $(1,1),(2,1)$, then $(3,2),(4,2)$, then $(5,3),(5,4)$, then $(6,5),(6,6)$, written as (row, column). Each square shares a row or a column with its partner, and every row and every column is met. The answer is $8$.`
+Eight are enough. Color the squares $(1,1),(2,1)$, then $(3,2),(4,2)$, then $(5,3),(5,4)$, then $(6,5),(6,6)$, written as (row, column) ({{ref:fig:duke-pairs}}). Each square shares a row or a column with its partner, and every row and every column is met. The answer is $8$.
+
+{{fig:duke-pairs}}`
     },
     "c-pair": {
       kind: "checkpoint",
@@ -685,7 +695,9 @@ The total is $3+2+12+14+45=76$, (D).`
     "r-amc16": {
       kind: "practice", slug: "2016-amc-10b-15",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Color the grid like a chessboard, with the corners and the center one color (five squares) and the edge-middle squares the other (four). Consecutive numbers are in adjacent squares, which have different colors, so the numbers alternate colors. Nine numbers alternate starting and ending on the five-square color, so the odd numbers $1,3,5,7,9$ fill the corners and the center. The corners add up to $18$, so the center is $1+3+5+7+9-18=7$, (C).`
+      solution: String.raw`Color the grid like a chessboard, with the corners and the center one color (five squares) and the edge-middle squares the other (four). Consecutive numbers are in adjacent squares, which have different colors, so the numbers alternate colors. Nine numbers alternate starting and ending on the five-square color, so the odd numbers $1,3,5,7,9$ fill the corners and the center ({{ref:fig:array-colors}} shows one arrangement). The corners add up to $18$, so the center is $1+3+5+7+9-18=7$, (C).
+
+{{fig:array-colors}}`
     },
     "r-amc8-25": {
       kind: "practice", slug: "2025-amc-8-16",
@@ -707,14 +719,18 @@ At the end two species have count $0$, so their difference is $0$, which is even
     "r-amc06b": {
       kind: "practice", slug: "2006-amc-12b-18",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Each step changes $x+y$ by $1$, so after $10$ steps $x+y$ is even, and $|x|+|y|\le10$. Every point with $|x|+|y|\le10$ and $x+y$ even is reached: walk to it in $|x|+|y|$ steps and use the remaining even number of steps going back and forth. Count those points by $s=|x|+|y|$: there is $1$ point with $s=0$ and $4s$ points with each $s\ge1$, so the count is $1+4(2+4+6+8+10)=121$, (B).`
+      solution: String.raw`Each step changes $x+y$ by $1$, so after $10$ steps $x+y$ is even, and $|x|+|y|\le10$. Every point with $|x|+|y|\le10$ and $x+y$ even is reached ({{ref:fig:diamond}}): walk to it in $|x|+|y|$ steps and use the remaining even number of steps going back and forth. Count those points by $s=|x|+|y|$: there is $1$ point with $s=0$ and $4s$ points with each $s\ge1$, so the count is $1+4(2+4+6+8+10)=121$, (B).
+
+{{fig:diamond}}`
     },
     "r-hmmt15": {
       kind: "practice", slug: "2015-hmmt-november-theme-5",
       answer: "12", prompt: "Enter the integer answer.",
       solution: String.raw`A rectangle appears exactly when two rows share red squares in two columns. If row $i$ has $r_i$ red squares, it contains $\binom{r_i}2$ pairs of columns, and no pair of columns may appear in two rows. There are $\binom52=10$ pairs of columns, so $\sum\binom{r_i}2\le10$. With $\sum r_i=13$ the sum $\sum\binom{r_i}2$ is smallest when the $r_i$ are as equal as possible, $3,3,3,2,2$, giving $3+3+3+1+1=11>10$. So at most $12$.
 
-Twelve is reached, for example with rows $\{1,2,3\},\{1,4,5\},\{2,4\},\{3,5\},\{2,5\}$: no two rows share two columns. The answer is $12$.`
+Twelve is reached, for example with rows $\{1,2,3\},\{1,4,5\},\{2,4\},\{3,5\},\{2,5\}$: no two rows share two columns ({{ref:fig:no-rect}}). The answer is $12$.
+
+{{fig:no-rect}}`
     },
     "r-circle": {
       kind: "practice",
@@ -723,7 +739,9 @@ Twelve is reached, for example with rows $\{1,2,3\},\{1,4,5\},\{2,4\},\{3,5\},\{
       answer: "18", prompt: "Enter the integer answer.",
       solution: String.raw`Remove the $1$ from the circle. The other nine places, read around the circle from the place after $1$, form three blocks of three neighboring places with total $2+3+\dots+10=54$. By {{ref:cor-avg}} one block has sum at least $18$. So $k\ge18$.
 
-The placement $10,1,4,9,5,3,7,8,2,6$ has neighboring sums $15,14,18,17,15,18,17,16,18,17$ going around, never more than $18$. So $k=18$.
+The placement $10,1,4,9,5,3,7,8,2,6$ has neighboring sums $15,14,18,17,15,18,17,16,18,17$ going around, never more than $18$ ({{ref:fig:circle-blocks}}). So $k=18$.
+
+{{fig:circle-blocks}}
 
 Averaging over all ten triples only gives $\frac{3\cdot55}{10}=16.5$, so some triple has sum at least $17$; that bound is true but not sharp. Choosing the blocks well gives the right answer.`
     },
@@ -748,7 +766,9 @@ Fifteen are not always enough. Let $62$ of the cows be all enemies of each other
 
 Thirty-nine is impossible. It would need every diagonal in __both__ directions to be full. Number rows and columns $1$ to $8$. The full diagonals of length $3$ in the direction of $(1,6),(2,7),(3,8)$ and of $(6,1),(7,2),(8,3)$ put bishops on $(2,7)$ and $(7,2)$. The full corner diagonals of length $1$ put bishops on $(1,8)$ and $(8,1)$. These four squares all lie on the long diagonal from $(1,8)$ to $(8,1)$, which would then hold $4$ bishops.
 
-Thirty-eight is possible. Put bishops on all $28$ squares of the border. A diagonal meets the border only at its two ends, so each diagonal so far has at most $2$. Then add $10$ bishops on the inner $6\times6$ board, no two on a diagonal: all six squares of row $2$ from column $2$ to $7$, and the squares of row $7$ from column $3$ to $6$. Every diagonal now has at most $3$ bishops, and there are $28+10=38$.`
+Thirty-eight is possible. Put bishops on all $28$ squares of the border. A diagonal meets the border only at its two ends, so each diagonal so far has at most $2$. Then add $10$ bishops on the inner $6\times6$ board, no two on a diagonal: all six squares of row $2$ from column $2$ to $7$, and the squares of row $7$ from column $3$ to $6$. Every diagonal now has at most $3$ bishops, and there are $28+10=38$ ({{ref:fig:bishops38}}).
+
+{{fig:bishops38}}`
     },
     "ch-aime89": {
       kind: "practice", slug: "1989-aime-13",

@@ -517,7 +517,9 @@ __A second route.__ Apply {{ref:ex-sq}} twice: first to $a^2,b^2,c^2$, which giv
     "r-amc16b": {
       kind: "practice", slug: "2016-amc-10b-17",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let the opposite faces carry $a,b$; $c,d$; $e,f$. Each vertex lies on one face of each opposite pair, so the eight products are the terms of $(a+b)(c+d)(e+f)$. The three factors add up to $2+3+\dots+7=27$, so the sum is at most $9^3=729$, attained by the pairs $(2,7)$, $(3,6)$, $(4,5)$. Choice (D).`
+      solution: String.raw`Let the opposite faces carry $a,b$; $c,d$; $e,f$. Each vertex lies on one face of each opposite pair ({{ref:fig:cube-faces}}), so the eight products are the terms of $(a+b)(c+d)(e+f)$. The three factors add up to $2+3+\dots+7=27$, so the sum is at most $9^3=729$, attained by the pairs $(2,7)$, $(3,6)$, $(4,5)$. Choice (D).
+
+{{fig:cube-faces}}`
     },
     "r-lehigh08": {
       kind: "practice", slug: "2008-lehigh-math-contest-18",

@@ -289,7 +289,9 @@ __Both ends occur.__ Equality needs $a=b$. At $c=-2$, $a=b=2$: $4+4+4=12$. At $c
     "p-ahsme61": {
       kind: "practice", slug: "1961-ahsme-38",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The angle at $C$ is right, so $AC^2+BC^2=AB^2=4r^2$. By the quadratic-mean form, $s^2=(AC+BC)^2\le2\left(AC^2+BC^2\right)=8r^2$, with equality only when $AC=BC$. So $s^2\le8r^2$ always: choice (A). (B) fails away from the top of the semicircle, and (C), (D), (E) fail somewhere too.`
+      solution: String.raw`The angle at $C$ is right, so $AC^2+BC^2=AB^2=4r^2$ ({{ref:fig:semicircle}}). By the quadratic-mean form, $s^2=(AC+BC)^2\le2\left(AC^2+BC^2\right)=8r^2$, with equality only when $AC=BC$. So $s^2\le8r^2$ always: choice (A). (B) fails away from the top of the semicircle, and (C), (D), (E) fail somewhere too.
+
+{{fig:semicircle}}`
     },
     "p-bmt13": {
       kind: "practice", slug: "2013-bmt-analysis-2",
@@ -385,7 +387,11 @@ Equality needs the other $99$ numbers equal. Take $x$ with $x+\frac1x=\frac{401}
     "p-duke16": {
       kind: "practice", slug: "2016-duke-math-meet-individual-8",
       answer: "72/25", prompt: "Enter a fraction.",
-      solution: String.raw`Let $d=OD$, $e=OE$, $f=OF$. The three triangles $OBC$, $OCA$, $OAB$ fill $ABC$, whose area is $6$ (it is right-angled at $C$): $3d+4e+5f=12$. By {{ref:thm-engel}},
+      solution: String.raw`Let $d=OD$, $e=OE$, $f=OF$. The three triangles $OBC$, $OCA$, $OAB$ fill $ABC$ ({{ref:fig:perps}}), whose area is $6$ (it is right-angled at $C$): $3d+4e+5f=12$.
+
+{{fig:perps}}
+
+By {{ref:thm-engel}},
 $$\begin{aligned}d^2+e^2+f^2&=\frac{(3d)^2}9+\frac{(4e)^2}{16}+\frac{(5f)^2}{25}\\&\ge\frac{12^2}{50}=\frac{72}{25}.\end{aligned}$$
 Equality needs $d:e:f=3:4:5$, that is, $d=\frac{18}{25}$, $e=\frac{24}{25}$, $f=\frac{30}{25}$. Positive distances that satisfy $3d+4e+5f=12$ come from exactly one point inside the triangle, so the minimum $\frac{72}{25}$ is attained.`
     },
@@ -563,7 +569,7 @@ So $u=1$, $v=2$, $w=3$: $x=2$, $y=6$, $z=12$, the only solution, and $x+2y+3z=50
     "r-ahsme51": {
       kind: "practice", slug: "1951-ahsme-32",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The angle at $C$ is right, so $AC^2+BC^2=AB^2$, and $(AC+BC)^2\le2\left(AC^2+BC^2\right)=2AB^2$. So $AC+BC\le AB\sqrt2$: choice (D).`
+      solution: String.raw`The angle at $C$ is right, so $AC^2+BC^2=AB^2$ (the configuration of {{ref:fig:semicircle}}), and $(AC+BC)^2\le2\left(AC^2+BC^2\right)=2AB^2$. So $AC+BC\le AB\sqrt2$: choice (D).`
     },
     "r-lin": {
       kind: "practice",
