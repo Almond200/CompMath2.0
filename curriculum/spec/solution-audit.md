@@ -130,11 +130,11 @@ Answer values are checked solution results; R/E/N are defined in the validation-
 
 ### AIME I \#12 \| 161 · R
 
-**Prerequisites** G2.6.3, G2.8.1; G2.14.1, G3.9.3.
+**Prerequisites** G2.6.3, G2.8.1; G2.14.1, G3.11.3.
 
 **Route check** Centers of spheres tangent to both planes on prescribed sides belong to a plane of equal signed distances. A=(0,0), B=(6,0), C=(0,4), reflected centroid D=(42/13,124/39). Height plane z=1+x/6+y/2; r=122/39.
 
-**Teaching placement** G3.9: derive affine height interpolation; explain same-side condition and why centers are coplanar.
+**Teaching placement** G3.11: derive affine height interpolation; explain same-side condition and why centers are coplanar.
 
 ### AIME I \#13 \| 39 · R
 
@@ -262,11 +262,11 @@ Answer values are checked solution results; R/E/N are defined in the validation-
 
 ### AIME II \#12 \| 223 · R
 
-**Prerequisites** G2.14.1–3, G3.9.3.
+**Prerequisites** G2.14.1–3, G3.11.3.
 
 **Route check** Vertices (±5,0,0),(0,±9,12). Symmetry puts both centers on z-axis. Circumcenter z=25/3. Incenter equal face distances 3t/5=(60−5t)/13 gives t=75/16. Difference 175/48.
 
-**Teaching placement** G3.9: coordinate placement using opposite edges; justify symmetry and choose interior distances.
+**Teaching placement** G3.11: coordinate placement using opposite edges; justify symmetry and choose interior distances.
 
 ### AIME II \#13 \| 107 · R
 
@@ -323,7 +323,7 @@ The eight refinements below are integrated into their existing concept homes in 
 | A2.13.1–2; A3.3.6      | Requested symmetric quantity; transformed roots; count signed outputs and prove collisions/existence.                     | I \#6, II \#11: do not compute roots when a symmetric expression suffices.           |
 | G2.9.5; G3.6.2         | Algebraic tangent lines to parabolas, normal vectors and tangency at symmetric points.                                    | II \#6: derive tangent slope via discriminant, not calculus.                         |
 | G2.12.4; G3.4.4        | Composition of rotations about different centers; translation and vector closure.                                         | I \#5, \#10: recover angle/translation and choose valid orientation.                 |
-| G2.14.1–3; G3.9.3      | Signed distances, angle-bisector planes, affine interpolation of heights; opposite-edge symmetry.                         | I \#12, II \#12: construct 3D coordinates and verify equal face distances.           |
+| G2.14.1–3; G3.11.3      | Signed distances, angle-bisector planes, affine interpolation of heights; opposite-edge symmetry.                         | I \#12, II \#12: construct 3D coordinates and verify equal face distances.           |
 | N2.1.3; N3.1.1; N3.4.1 | Prime-exponent state constraints; CRT and parity coupling; contrast nonunit residue cases.                                | I \#8: count rather than list divisors.                                              |
 | C3.6.4; N2.5.6         | Cyclic polynomial reduction modulo xᵐ−1, coefficient arithmetic mod p, no invalid cancellation.                           | I \#13: derive the reduction for a small modulus, then use it with a large exponent. |
 | C3.5.1–5; C3.8.5       | Prove completeness of decomposition; threshold cuts; reverse-time state models; exact enumeration as a verification tool. | I \#9, \#11, \#15; II \#14–15: justify state or cut choice, not just arithmetic.     |
