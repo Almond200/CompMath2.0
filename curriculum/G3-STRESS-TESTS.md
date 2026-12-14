@@ -2,9 +2,9 @@
 
 [Audit](G3-AUDIT.md) · [Proposed architecture](G3-ARCHITECTURE.md) · [Reproducible checks](../tools/curriculum/check-g3-architecture.py)
 
-**What was tested.** Fifteen archive questions across seven competition series, plus constructed failure cases. The first pass used twelve problems. The second added two transfer tests and checked the revised dependencies. A final pass checked the spatial benchmark against the stored solution. The sample deliberately includes questions that collapse to G2, a question with a missing orientation condition, and a maximum that needs a construction. These are author-side diagnostics, with no new placements or edits to contest keys. The results concern the sufficiency of planned solution routes. They cannot establish how a student will perform after reading unwritten lessons.
+**What was tested.** Fifteen archive questions across seven competition series, plus constructed failure cases. The first pass used twelve problems. The second added two transfer tests and checked the revised dependencies. A final pass checked the spatial benchmark against the stored solution. The sample deliberately includes questions that collapse to G2, a question where the prescribed answer form determines orientation, and a maximum that needs a construction. These are author-side diagnostics, with no new placements or edits to contest keys. The results concern the sufficiency of planned solution routes. They cannot establish how a student will perform after reading unwritten lessons.
 
-**Result.** Fourteen results agree with the stored keys on the stated configurations. The remaining problem, PUMaC 2023, matches for a direct similarity only. The original paper leaves orientation unstated. Hold the item for editorial review. Contest labels below identify sources. They do not define the syllabus.
+**Result.** All fifteen results agree with the stored keys. For PUMaC 2023 the side lengths permit reflections, but the required form of the distance excludes both reflected cases. Contest labels below identify sources. They do not define the syllabus.
 
 ## First pass · can the proposed methods actually finish the problem?
 
@@ -26,11 +26,19 @@
 
 **Second pass · a proof without enumeration.** The nine centers above give distinct connecting slopes $2^i+2^j$ by binary expansion, so no two axes are parallel. Start with equal radii $10^5$ and allow each radius to vary strictly between $10^5$ and $10^5+1$. All center distances are greater than 1 and less than $2\cdot 10^5$, so every pair still cuts twice. Choose distinct radii in this interval. Any three axes whose index pairs do not form a triangle have an index appearing exactly once. Otherwise six index occurrences would cover at most three indices, forcing a triangle. Vary just that one radius. The other two axes stay fixed while the third moves parallel to itself, so at most one value produces concurrence. Avoid it by a sufficiently small change that keeps all radii distinct and preserves every nonconcurrence secured earlier. This is possible because each previous intersection has a strictly positive distance from its third line and the intersections move continuously. Repeat for the finite list. Only forced triples remain, so the bound is attained. **Revise.** Include the reason small changes preserve earlier exclusions. The exact enumeration checks this proof independently.
 
-### 5. Does the source determine a direct map?
+### 5. Which condition determines the orientation?
 
-**2023 PUMaC Division A Geometry 6 · G3.4 · hold.** Take $A=0$, $B=(14,0)$ and $C=(32,24)$. Let $L$ rotate by $75^\circ$ and multiply lengths by $\sqrt6/2$. When $B'=LB,C'=LC$, the directions of $BB',CC'$ come from applying the same direct similarity $L-I$ to $B,C$. The directed chord criterion puts $A$ on both circumcircles through the line crossing $D$. Their centers are $O$ and $LO$, with $AO=25$. Thus $OO'=25(1+\sqrt3)/2$, giving the stored **55**.
+**2023 PUMaC [Geometry A6](https://pumac.princeton.edu/s/Geometry_A_2023.pdf) and [B8](https://pumac.princeton.edu/s/Geometry_B_2023.pdf) · G3.4 with an algebraic check.** Reflect the entire picture if needed to put $B'$ at a positive turn of $75^\circ$ from $B$. Take $A=0$, $B=(14,0)$ and let $L$ turn by $75^\circ$ and scale by $\sqrt6/2$. The four possibilities are $C=(32,\pm24)$ and $C'=L(32,\pm24)$ with independent signs and $B'=LB$.
 
-Now retain $B'$ and take $C'=L(32,-24)$. The same three side lengths and given angle still hold in the archived text. Solving for $D$ and both circumcenters gives $9<OO'<10$ (about $9.839716$). The first value exceeds $34$. **Revise.** The [original paper, page 1](https://pumac.princeton.edu/s/Geometry_A_2023.pdf) has no diagram or orientation condition. The promised answer format may suggest the intended branch but does not justify assuming a direct map from the geometric givens. Use an explicitly oriented adaptation or invite analysis of the ambiguity. Do not infer an ordered rotation from unsigned lengths. The stored key was left unchanged.
+For matching signs, $BB'$ and $CC'$ have the directions of $(L-I)B$ and $(L-I)C$. Thus the directed angle at their intersection $D$ equals the angle between $AB$ and $AC$ modulo a half turn. This puts $A$ on both circumcircles. Their centers are $O$ and $LO$. Heron's formula gives area $168$ and hence $AO=25$. Therefore $OO'=25(1+\sqrt3)/2$, giving **55**.
+
+For opposite signs, intersect the lines to get $D$, then solve the two perpendicular-bisector equations for each center. The two values of $OO'^2$ are
+
+$$574-\frac{551\sqrt3}{2},\qquad 54574+\frac{59449\sqrt3}{2}.$$
+
+Both satisfy the geometric data. But the problem also requires $OO'=(a+b\sqrt c)/d$ with positive integers and squarefree $c$. Squaring and comparing the irrational parts forces $c=3$. Multiplying the square by its conjugate must therefore give $((a^2-3b^2)/d^2)^2$, a rational square. The two products are $407101/4$ and $1310735101/4$. Neither numerator is a square. This eliminates both reflections.
+
+**Audit correction.** The first check stopped at a second geometric distance. The [existing diagnostic review](../tools/data/diagnostic-reviews.json) and [worked solutions](../js/data/problems/solutions/2020.js) already cover the answer restriction in both divisions. The independent checker now verifies all four placements and both keys. Keep the original wording and grading. If used as a transfer task, require the radical argument or establish the algebra first. A direct similarity cannot be assumed from the lengths alone.
 
 ### 6. Can a hard problem still be a prerequisite problem?
 
@@ -92,6 +100,6 @@ Now $|q|=\sin\beta\,|1-p|=\sin\theta=1/2$ and $|q|=\sqrt3|p|$. The sine law give
 
 **Synthesis check for G3.10.** Take the ordered triangles $((0,1),(0,0),(1,0))$ and $((1,2),(1,0),(3,0))$. For each triangle multiply the signed pedal-area ratio by $4R^2$. Direct projection and determinants give $S_1=x+y-x^2-y^2$ and $S_2=4x+2y-x^2-y^2-3$. Signed equality gives the radical axis $3x+y=3$. Unsigned equality also admits $S_1+S_2=0$, a circle. The point $(1,3/2)$ is on that circle and off the axis. A solution that finds only the line fails the changed problem even with the correct signed identity.
 
-**Stopping criterion.** The identified route gaps now have explicit homes and corresponding failure checks. A review can proceed on the structure. The evidence does not establish practice quality in chapters with no exercises yet. Check unseen transfer again after each chapter is written. Hold the orientation problem for editorial review. Review the finite perturbation proof for accessibility before placing the maximum problem. Keep the computational certificate in the author checks.
+**Stopping criterion.** The identified route gaps now have explicit homes and corresponding failure checks. A review can proceed on the structure. The evidence does not establish practice quality in chapters with no exercises yet. Check unseen transfer again after each chapter is written. Review the finite perturbation proof for accessibility before placing the maximum problem. Keep the computational certificate in the author checks.
 
 Run `python3 tools/curriculum/check-g3-architecture.py` from the repository root. It checks all 55 section rows and dependency order, verifies the exact calculations or witnesses indicated above, and compares the 15 results with repository keys. It does not read official papers, prove every step of a human argument, or measure student independence.

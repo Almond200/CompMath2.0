@@ -168,7 +168,7 @@ def circle_count():
 
 def orientations():
     # PUMaC: the same side lengths allow either handedness at the second apex.
-    b,c = Matrix([14,0]),Matrix([32,24])
+    b = Matrix([14,0])
     ct,st = cos(5*pi/12),sin(5*pi/12)
     turn = sqrt(6)*Matrix([[ct,-st],[st,ct]])/2
     bb = turn*b
@@ -176,19 +176,31 @@ def orientations():
         # All calls use noncollinear triples.
         m = Matrix.vstack((a-d).T, (b-d).T)
         return ((m.inv()*Matrix([norm2(a)-norm2(d), norm2(b)-norm2(d)]))/2).applyfunc(simplify)
-    for sign in (1,-1):
-        cc = turn*Matrix([32,sign*24])
+    # Fix the positive turn by reflecting the whole picture if necessary.
+    # The original and image triangles still have independent choices of side.
+    for source, target in product((1,-1), repeat=2):
+        c = Matrix([32,source*24])
+        cc = turn*Matrix([32,target*24])
+        assert norm2(c)==1600 and norm2(c-b)==900
         assert [simplify(norm2(w)) for w in [bb,cc,cc-bb]] == [294,2400,1350]
         w = simplify(cross(c-b,cc-c)/cross(bb-b,cc-c))
         d = (b+w*(bb-b)).applyfunc(simplify)
         assert simplify(cross(d-c,cc-c))==0
         length2 = simplify(norm2(center(b,c,d)-center(bb,cc,d)))
-        if sign==1:
+        if source==target:
             assert simplify(length2-(25*(1+sqrt(3))/2)**2)==0
-            check("2023-pumac-division-a-geometry-6",25+25+3+2)
         else:
-            assert 9**2 < length2 < 10**2
-            print("Reflected orientation also satisfies the metric data, OO' =",sqrt(length2).evalf(8))
+            # If the distance is (a+b sqrt(c))/d, the nonzero sqrt(3)
+            # coefficient in its square forces c=3. The product of that
+            # square and its conjugate must then be a rational square.
+            expected = 574-551*sqrt(3)/2 if source==1 else 54574+59449*sqrt(3)/2
+            assert simplify(length2-expected)==0
+            norm = simplify(length2*length2.subs(sqrt(3),-sqrt(3)))
+            assert norm == F(407101 if source==1 else 1310735101,4)
+            assert sqrt(norm).is_rational is False
+    slug = "2023-pumac-division-a-geometry-6"
+    assert keys[slug] == keys["2023-pumac-division-b-geometry-8"]
+    check(slug,25+25+3+2)
 
     # CHMMC: certify both reflected correspondences and all interior conditions.
     b,c = I*sqrt(3)/2,1
@@ -320,4 +332,4 @@ if __name__ == "__main__":
     inversion_and_space()
     second_pass()
     assert len(tested)==15
-    print(len(tested),"archived keys checked, including the conditional PUMaC result")
+    print(len(tested),"archive problems checked, including all four PUMaC placements and both division keys")
