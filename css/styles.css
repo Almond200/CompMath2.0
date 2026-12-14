@@ -839,19 +839,17 @@ html[data-text="large"] .card-crumb { font-size: 13px; }
   flex-shrink: 0;
   font-size: 11px;
   line-height: 1.4;
-  color: var(--text-faint);
+  color: var(--text-dim);
   background: transparent;
   border: 1px solid var(--border);
-  border-radius: 6px;
+  border-radius: var(--btn-radius);
   padding: 2px 9px;
   cursor: pointer;
-  opacity: 0.55;
   transition: opacity 0.12s, color 0.12s, border-color 0.12s;
   font-family: inherit;
   align-self: center;
 }
 
-.card:hover .copy-btn { opacity: 1; }
 .copy-btn:hover { color: var(--accent); border-color: var(--accent); }
 .copy-btn.copied { color: var(--level-mc); border-color: var(--level-mc); opacity: 1; }
 
@@ -1282,8 +1280,6 @@ a.ptype-chip:hover { border-color: var(--accent); color: var(--accent); }
 
 .trick-prose { margin: 0 0 10px; font-size: 14px; color: var(--text); line-height: 1.6; }
 .prob-note { font-size: 12.5px; color: var(--text-faint); margin: 14px 0 12px; }
-.aops-btn { display: inline-block; font-size: var(--btn-font); font-weight: var(--btn-weight-strong); line-height: 18px; color: var(--btn-on); background: var(--btn-hi); border: 1px solid transparent; border-radius: var(--btn-radius); padding: 7px 16px; text-decoration: none; }
-.aops-btn:hover { filter: var(--btn-hover); }
 /* An AMC or AIME statement, with its credit line directly beneath, small and muted. */
 .prob-st { margin: 14px 0 6px; }
 /* A statement is always shown whole: it never scrolls (overflow-x: auto here once turned on a
@@ -1390,17 +1386,15 @@ html[data-text="larger"] .prob-statement { font-size: 21px; }
   font-size: 14px;
   line-height: 1;
   font-family: inherit;
-  color: var(--text-faint);
+  color: var(--text-dim);
   background: transparent;
   border: 1px solid var(--border);
-  border-radius: 6px;
+  border-radius: var(--btn-radius);
   width: 24px; height: 24px; padding: 0;
   cursor: pointer;
-  opacity: 0.6;
   transition: color 0.12s, border-color 0.12s, opacity 0.12s;
 }
-.card:hover .addlist-btn { opacity: 1; }
-.addlist-btn:hover { color: var(--accent); border-color: var(--accent); opacity: 1; }
+.addlist-btn:hover { color: var(--accent); border-color: var(--accent); }
 
 /* ---------- Topic chips ---------- */
 /* The same pill as a keyword tag, outlined in a light tint of the accent, so a topic reads as
@@ -1544,11 +1538,6 @@ html[data-text="larger"] .prob-statement { font-size: 21px; }
   gap: 14px;
   margin-bottom: 30px;
 }
-/* Tiles past the preview cap stay in this grid and are hidden by class, so revealing them
-   continues the existing rows instead of starting a detached second grid below a ragged one.
-   An explicit rule, not [hidden]: an author `display` beats the UA sheet's
-   [hidden] { display: none }, so the attribute alone would not hide a grid child either. */
-.list-grid.is-collapsed .list-extra { display: none; }
 .list-card {
   display: block;
   background: var(--bg-card);
@@ -1586,7 +1575,8 @@ html[data-text="larger"] .prob-statement { font-size: 21px; }
   cursor: pointer;
   transition: color 0.12s, border-color 0.12s;
 }
-.list-tool:hover { color: var(--btn-hi); border-color: var(--btn-hi); }
+/* The list toolbar's outline buttons stay neutral on hover (CONVENTIONS): brighter text and border. */
+.list-tool:hover { color: var(--text); border-color: var(--text-faint); }
 
 /* List SVG symbols keep the existing gold star and accent diamond. */
 .list-star { color: var(--gold); }
@@ -1598,10 +1588,6 @@ html[data-text="larger"] .prob-statement { font-size: 21px; }
 .lists-section { margin: 34px 0; }
 .lists-subhead { margin-bottom: 6px; }
 .lists-subnote { font-size: 13px; color: var(--text-dim); margin: 0 0 14px; }
-/* The grid's 30px bottom margin separates it from the NEXT section, but when a Show-more
-   button follows it that margin is just a gap inside one block. Collapse it there. */
-.list-grid:has(+ .list-more) { margin-bottom: 10px; }
-.list-more { margin-top: 4px; }
 
 /* Every button that shows more of a list (or folds it back) has this one look (owner, 2026-12-12):
    small, outlined, never dashed; gray text at rest and the area's color on hover. The label says
@@ -1803,14 +1789,9 @@ input[type="number"] { -moz-appearance: textfield; appearance: textfield; }
 .rs-f { width: 190px; max-width: 60vw; }
 .rs-n0 { width: 26px; text-align: center; padding: 1px 3px; font-size: 12px; }
 .rs-a0 { width: 54px; text-align: center; }
-/* The math tools' Go and Solve: a primary button, a little shorter to sit beside a small field. */
+/* The math tools' Go and Solve are primary buttons (.hp-btn); below, they are a little shorter to
+   sit beside the tools' small fields. */
 .rs-go { margin-left: 10px; }
-.rs-go, .tool-btn2 {
-  font: inherit; font-size: var(--btn-font); font-weight: var(--btn-weight-strong); line-height: 18px; color: var(--btn-on);
-  background: var(--btn-hi); border: 1px solid transparent; border-radius: var(--btn-radius);
-  padding: 5px 16px; cursor: pointer;
-}
-.rs-go:hover, .tool-btn2:hover { filter: var(--btn-hover); }
 .rs-out { margin-top: 6px; }
 .rs-answer { margin: 10px 0 6px; }
 .rs-answer-label {
@@ -2522,6 +2503,8 @@ body[data-space="patterns"] .space-ref-menu [data-space-go="patterns"] { backgro
 .hp-btn:where(button) { font-family: inherit; cursor: pointer; }
 .hp-btn:where(:disabled, [aria-disabled="true"]) { opacity: var(--btn-disabled); cursor: not-allowed; filter: none; }
 @media (pointer: coarse) { .hp-btn { padding-top: 10px; padding-bottom: 10px; } }
+/* The math tools' Go and Solve, beside a 28px field: the primary button, 30px tall. */
+.hp-btn:is(.rs-go, .tool-btn2) { padding-top: 5px; padding-bottom: 5px; }
 /* Secondary: panel fill, normal text, an outline that turns the area's color on hover. */
 .hp-btn-soft { background: var(--bg-panel); color: var(--text); border: 1px solid var(--border); font-weight: var(--btn-weight); }
 body .hp-btn.hp-btn-soft:not(:disabled):hover,
@@ -2648,9 +2631,8 @@ body.is-landing .content { padding: 0 0 70px; }
 .mk-input { flex: 1 1 auto; min-width: 0; font: inherit; font-size: 17px; padding: 7px 10px; border-radius: 8px;
   border: 1px solid var(--border); background: var(--bg); color: var(--text); }
 .mk-input:focus { outline: none; border-color: var(--c-learn); }
-.mk-submit { flex: 0 0 auto; font: inherit; font-weight: var(--btn-weight-strong); font-size: 14px; padding: 7px 14px; border-radius: var(--btn-radius); border: none;
-  background: var(--c-learn); color: var(--btn-on); cursor: pointer; }
-.mk-submit:hover { filter: var(--btn-hover); }
+/* The lesson's Check is a primary button (.hp-btn) in Learn's green. */
+.mk-submit { flex: 0 0 auto; background: var(--c-learn); }
 .mk-top { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
 .mk-preview { flex: 1 1 auto; min-width: 0; min-height: 1.9em; display: flex; align-items: center; padding: 2px 4px; font-size: 18px; overflow-x: auto; }
 .mk-preview.mk-note { font-size: 12.5px; line-height: 1.4; color: var(--text-dim); }
@@ -2939,9 +2921,9 @@ details[open] > summary.set-panel-title::after { transform: rotate(90deg); }
   background: var(--space-soft); color: var(--space);
 }
 .ct-years a:hover { filter: brightness(1.15); }
-/* In a row of year links the show-more button sits in line, as tall as the years beside it. */
-.ct-years .ct-years-more { margin: 0; padding: 3px 10px; font-size: 12.5px; border-radius: 7px; }
-@media (pointer: coarse) { .ct-years .ct-years-more { min-height: 0; } }
+/* In a row of year links the show-more button sits in line, with the same look as every other
+   show-more button (owner, 2026-12-13). */
+.ct-years .ct-years-more { margin: 0; }
 @media (max-width: 640px) { .ct-row { grid-template-columns: 1fr; gap: 6px; } }
 .pl-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 6px; }
 .hp-panel .pl-list { grid-template-columns: 1fr; gap: 0; }
@@ -3073,7 +3055,7 @@ html[data-cols="spacious"] .content .cards.search-results { grid-template-column
 #topic-practice-form .rand-diff label, #card-practice-form .rand-diff label { min-width: 65px; }
 #topic-practice-form output, #card-practice-form output { color: var(--space); }
 #topic-practice-form button, #card-practice-form button { border: 0; font-family: inherit; line-height: inherit; cursor: pointer; }
-#topic-practice-form button:disabled, #card-practice-form button:disabled { opacity: .55; cursor: default; }
+#topic-practice-form button:disabled, #card-practice-form button:disabled { opacity: var(--btn-disabled); cursor: not-allowed; }
 #topic-practice-status, #card-practice-status { color: var(--text-dim); font-size: 13px; }
 .rand-diff[hidden] { display: none; }
 .rand-diff input { flex: 1; max-width: 260px; accent-color: var(--space); }
@@ -4097,7 +4079,7 @@ a.bk-bar-t:hover { color: var(--bk-ink); }
 .practice-session .hp-btn { font-family: inherit; cursor: pointer; margin-top: 0; }
 .practice-session button.hp-btn { border: 1px solid transparent; }
 .practice-session button.hp-btn-soft { border-color: var(--border); }
-.practice-session button:disabled { opacity: .45; cursor: default; }
+.practice-session button:disabled { opacity: var(--btn-disabled); cursor: not-allowed; }
 .practice-session button[aria-pressed="true"] { border-color: var(--space); color: var(--space); }
 .practice-question .prob-statement { padding: 12px 0; border: 0; border-radius: 0; background: none; }
 .practice-answer { border-top: 1px solid var(--border); padding-top: 16px; margin-top: 20px; }
@@ -4342,7 +4324,7 @@ body[data-space="practice"] .sh-recent .hp-label { display: block; margin: 0 0 1
 .ge-ico { width: 24px; height: 24px; border: none; border-radius: 6px; background: transparent; color: var(--text-faint);
   font: inherit; font-size: 14px; line-height: 1; cursor: pointer; }
 .ge-ico:hover:not([disabled]) { background: var(--bg-panel); color: var(--text); }
-.ge-ico[disabled] { opacity: 0.35; cursor: default; }
+.ge-ico[disabled] { opacity: var(--btn-disabled); cursor: not-allowed; }
 .ge-del:hover:not([disabled]) { color: var(--level-oly); }
 .ge-rename, .ge-note-input { width: 100%; box-sizing: border-box; font: inherit; font-size: 14px; color: var(--text);
   background: var(--bg-panel); border: 1px solid var(--space, var(--accent)); border-radius: 7px; padding: 5px 8px; outline: none; }
@@ -4364,7 +4346,7 @@ body[data-space="practice"] .sh-recent .hp-label { display: block; margin: 0 0 1
 .ge-move-n { font-size: 13px; font-weight: 700; color: var(--text); }
 .ge-move-k { font-size: 12px; color: var(--text-dim); margin-right: 2px; }
 .ge-pill { font: inherit; font-size: 12.5px; font-weight: 650; color: var(--btn-on); background: var(--btn-hi);
-  border: none; border-radius: 999px; padding: 5px 12px; cursor: pointer; }
+  border: none; border-radius: var(--btn-radius); padding: 5px 12px; cursor: pointer; }
 .ge-pill-new, .ge-pill-soft { color: var(--btn-hi); background: var(--btn-hi-soft); }
 .ge-pill:hover:not(:disabled) { filter: var(--btn-hover); }
 .ge-link { font: inherit; font-size: 12.5px; color: var(--accent); background: none; border: none; padding: 4px; cursor: pointer; text-decoration: none; }
@@ -4515,7 +4497,7 @@ dialog.app-confirm { inset-block: 0 12vh; }
 .mock-paper-field[hidden], .mock-generation-info[hidden] { display: none; }
 .mock-generation-info { font-size: 13px; color: var(--text-dim); line-height: 1.5; margin-bottom: 0; }
 #mock-contest-status { color: var(--text-dim); font-size: 13px; }
-#mock-contest-form button:disabled { opacity: .45; cursor: default; }
+#mock-contest-form button:disabled { opacity: var(--btn-disabled); cursor: not-allowed; }
 .mock-clock { margin-left: auto; text-align: right; font-variant-numeric: tabular-nums; color: var(--space); flex: none; }
 .mock-clock > span { display: block; font-size: 12px; color: var(--text-dim); }
 .mock-clock-value { font-size: 24px; }
@@ -4659,7 +4641,6 @@ dialog.app-confirm { inset-block: 0 12vh; }
 .fam-chip[aria-pressed="false"] .fam-dot { background: var(--border) !important; }
 .fam-dot { width: 9px; height: 9px; border-radius: 3px; flex: none; }
 .elo-box .fam-chips { margin-top: 8px; }
-.elo-box .fam-chip { height: 26px; padding: 0 10px; font-size: 12px; }
 .elo-box .fam-chip[aria-pressed="true"] { border-color: var(--btn-hi); background: var(--btn-hi-soft); color: var(--btn-hi); }
 
 /* Contests: Browse by topic and Browse by difficulty, two quiet outlined pills over the papers. */
