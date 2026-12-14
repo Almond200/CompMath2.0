@@ -435,14 +435,16 @@ Inclusion–exclusion over three divisibility conditions would also work, but th
       kind: "example",
       title: "A closed form by partial fractions",
       problem: String.raw`A $1\times n$ board is tiled by squares, each red or blue, and dominoes, each in one of three colors. Find the number $t_n$ of tilings in closed form.`,
-      solution: String.raw`__The recurrence.__ The last tile is a square ($2$ colors) or a domino ($3$ colors), so $t_n=2t_{n-1}+3t_{n-2}$ for $n\ge2$, with $t_0=1$, $t_1=2$.
+      solution: String.raw`__The recurrence.__ The last tile is a square ($2$ colors) or a domino ($3$ colors) ({{ref:fig:last-tile}}), so $t_n=2t_{n-1}+3t_{n-2}$ for $n\ge2$, with $t_0=1$, $t_1=2$.
 
 __The generating function.__ By {{ref:thm-rational}}, $(1-2x-3x^2)T(x)=t_0+(t_1-2t_0)x=1$, so
 $$T(x)=\frac1{1-2x-3x^2}=\frac{1}{(1-3x)(1+x)}.$$
 
 __Partial fractions.__ $\frac1{(1-3x)(1+x)}=\frac{3/4}{1-3x}+\frac{1/4}{1+x}$ (check at $x=0$: $\frac34+\frac14=1$). Each term is a geometric series, so
 $$t_n=\frac34\cdot3^n+\frac14(-1)^n=\frac{3^{n+1}+(-1)^n}{4}.$$
-Check: $t_0=1$, $t_1=2$, $t_2=7$ ($4$ square pairs and $3$ dominoes). The roots $3$ and $-1$ are the roots of the characteristic equation $t^2=2t+3$ of A2.10.`
+Check: $t_0=1$, $t_1=2$, $t_2=7$ ($4$ square pairs and $3$ dominoes). The roots $3$ and $-1$ are the roots of the characteristic equation $t^2=2t+3$ of A2.10.
+
+{{fig:last-tile}}`
     },
     "ex-hh": {
       kind: "example",

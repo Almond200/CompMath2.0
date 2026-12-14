@@ -702,9 +702,11 @@ So $k$ is $y-20=4(x-20)$, which meets the $x$-axis at $x=15$: choice (B).`
     "p-duke18": {
       kind: "practice", slug: "2018-duke-math-meet-individual-6",
       answer: "2", prompt: "Enter the length.",
-      solution: String.raw`$D$ lies on $AB$ with $DB=1$ and $AD=3$. Let $BC=a$. In the right triangles $ABC$ and $DBC$, $\tan\angle ACB=\frac4a$ and $\tan\angle DCB=\frac1a$, and $\angle ACD=\angle ACB-\angle DCB$. This angle is acute with sine $\frac35$, so its tangent is $\frac34$. By {{ref:thm-tan}},
+      solution: String.raw`$D$ lies on $AB$ with $DB=1$ and $AD=3$. Let $BC=a$. In the right triangles $ABC$ and $DBC$, $\tan\angle ACB=\frac4a$ and $\tan\angle DCB=\frac1a$, and $\angle ACD=\angle ACB-\angle DCB$ ({{ref:fig:difference}}). This angle is acute with sine $\frac35$, so its tangent is $\frac34$. By {{ref:thm-tan}},
 $$\frac34=\frac{\frac4a-\frac1a}{1+\frac4{a^2}}=\frac{3a}{a^2+4},$$
-so $a^2-4a+4=0$ and $a=2$.`
+so $a^2-4a+4=0$ and $a=2$.
+
+{{fig:difference}}`
     },
     "p-umd24": {
       kind: "practice", slug: "2026-umd-hsmc-part-i-24",
@@ -907,7 +909,9 @@ The third angle is $\gamma=90^\circ-(\alpha+\beta)$, so $\tan\gamma=\cot(\alpha+
     "r-smt21": {
       kind: "practice", slug: "2021-smt-geometry-5",
       answer: "1", prompt: "Enter the area.",
-      solution: String.raw`In the right triangle $CBE$, with the right angle at $B$, $BE=BC\tan20^\circ=\tan20^\circ$; likewise $DF=\tan25^\circ$. The triangle $EAF$ has a right angle at $A$ and legs $AE=1+\tan20^\circ$ and $AF=1+\tan25^\circ$. Since $20^\circ+25^\circ=45^\circ$, its area is $\frac12\left(1+\tan20^\circ\right)\left(1+\tan25^\circ\right)=\frac12\cdot2=1$ (A2.16.6).`
+      solution: String.raw`In the right triangle $CBE$, with the right angle at $B$, $BE=BC\tan20^\circ=\tan20^\circ$; likewise $DF=\tan25^\circ$. The triangle $EAF$ has a right angle at $A$ and legs $AE=1+\tan20^\circ$ and $AF=1+\tan25^\circ$ ({{ref:fig:tan-square}}). Since $20^\circ+25^\circ=45^\circ$, its area is $\frac12\left(1+\tan20^\circ\right)\left(1+\tan25^\circ\right)=\frac12\cdot2=1$ (A2.16.6).
+
+{{fig:tan-square}}`
     },
     "r-pumac14": {
       kind: "practice", slug: "2014-pumac-division-a-algebra-3",

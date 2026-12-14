@@ -502,7 +502,9 @@ __Condition.__ Both conditions say that neither Zack nor Andrew is on Mihir's te
     "p-aime23": {
       kind: "practice", slug: "2023-aime-i-1",
       answer: "191", prompt: "Enter $m+n$.",
-      solution: String.raw`The sets of five places taken by the men are equally likely, $\binom{14}5=2002$ of them. The $14$ places form $7$ diametrically opposite pairs, and every man is opposite a woman exactly when no pair holds two men: choose $5$ of the $7$ pairs and one place in each, $\binom75\cdot2^5=672$ ways. The probability is $\frac{672}{2002}=\frac{48}{143}$, and $m+n=191$.`
+      solution: String.raw`The sets of five places taken by the men are equally likely, $\binom{14}5=2002$ of them. The $14$ places form $7$ diametrically opposite pairs, and every man is opposite a woman exactly when no pair holds two men ({{ref:fig:opposite}}): choose $5$ of the $7$ pairs and one place in each, $\binom75\cdot2^5=672$ ways. The probability is $\frac{672}{2002}=\frac{48}{143}$, and $m+n=191$.
+
+{{fig:opposite}}`
     },
     "p-socks": {
       kind: "practice", slug: "2026-amc-10a-12",
@@ -539,6 +541,10 @@ taking the positive root as $m<60$. So $m=60-12\sqrt{15}$ and $a+b+c=60+12+15=87
       problem: String.raw`A chord of a circle of radius $1$ is chosen at random. What is the probability that it is longer than $\sqrt3$, the side of an inscribed equilateral triangle? Answer for three ways of choosing the chord: (a) its two endpoints are independent uniform points of the circle; (b) a radius is chosen, then a point uniform along it, and the chord is the one with that point as its midpoint; (c) its midpoint is a uniform point of the disk.`,
       solution: String.raw`__The condition.__ A chord at distance $d$ from the center has length $2\sqrt{1-d^2}$, which exceeds $\sqrt3$ exactly when $d<\frac12$. In terms of the central angle $\theta$ it cuts off, its length is $2\sin\frac\theta2$, which exceeds $\sqrt3$ exactly when $\theta>120^\circ$ (taking $\theta\le180^\circ$).
 
+{{ref:fig:chords}} shows the long chords in each model.
+
+{{fig:chords}}
+
 __(a)__ By rotating, fix the first endpoint. The second is uniform on the circle, and the chord is long when the second endpoint lies on the third of the circle opposite the first: probability $\frac13$.
 
 __(b)__ The distance $d$ is uniform on $[0,1]$, so $P(d<\frac12)=\frac12$.
@@ -563,29 +569,43 @@ The same question, with $x,y$ in place of $a,b$, is 2018 AMC 10B Problem 22, whe
     "p-amc17a": {
       kind: "practice", slug: "2017-amc-10a-15",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The point (Chloé, Laurent) is uniform in a $2017\times4034$ rectangle, of area $2\cdot2017^2$. Laurent's number is at most Chloé's in the triangle under the diagonal from $(0,0)$ to $(2017,2017)$, of area $\frac{2017^2}2$, which is a quarter of the rectangle. So the probability is $\frac34$, (C).`
+      solution: String.raw`The point (Chloé, Laurent) is uniform in a $2017\times4034$ rectangle, of area $2\cdot2017^2$. Laurent's number is at most Chloé's in the triangle under the diagonal from $(0,0)$ to $(2017,2017)$, of area $\frac{2017^2}2$, which is a quarter of the rectangle ({{ref:fig:laurent}}). So the probability is $\frac34$, (C).
+
+{{fig:laurent}}`
     },
     "p-aime10": {
       kind: "practice", slug: "2010-aime-ii-2",
       answer: "281", prompt: "Enter $m+n$.",
-      solution: String.raw`$d(P)\ge t$ exactly when $P$ lies in the square of side $1-2t$ with the same center. So $P\bigl(\frac15\le d(P)\le\frac13\bigr)=\bigl(\frac35\bigr)^2-\bigl(\frac13\bigr)^2=\frac{56}{225}$, and $m+n=281$.`
+      solution: String.raw`$d(P)\ge t$ exactly when $P$ lies in the square of side $1-2t$ with the same center ({{ref:fig:inner-squares}}).
+
+{{fig:inner-squares}}
+
+So $P\bigl(\frac15\le d(P)\le\frac13\bigr)=\bigl(\frac35\bigr)^2-\bigl(\frac13\bigr)^2=\frac{56}{225}$, and $m+n=281$.`
     },
     "p-aime20": {
       kind: "practice", slug: "2020-aime-ii-2",
       answer: "171", prompt: "Enter $m+n$.",
-      solution: String.raw`The line of slope $\frac12$ through $\bigl(\frac58,\frac38\bigr)$ is $y=\frac x2+\frac1{16}$. The slope from that point to $P$ is at least $\frac12$ when $P$ is on or above this line to the right of $x=\frac58$, or on or below it to the left. Both regions are trapezoids, with area width times average height. On the right the height above the line is $\frac{15}{16}-\frac x2$, from $\frac{10}{16}$ at $x=\frac58$ to $\frac7{16}$ at $x=1$; on the left the height below it is $\frac x2+\frac1{16}$, from $\frac1{16}$ at $x=0$ to $\frac6{16}$ at $x=\frac58$. So the areas are
+      solution: String.raw`The line of slope $\frac12$ through $\bigl(\frac58,\frac38\bigr)$ is $y=\frac x2+\frac1{16}$. The slope from that point to $P$ is at least $\frac12$ when $P$ is on or above this line to the right of $x=\frac58$, or on or below it to the left ({{ref:fig:slope}}).
+
+{{fig:slope}}
+
+Both regions are trapezoids, with area width times average height. On the right the height above the line is $\frac{15}{16}-\frac x2$, from $\frac{10}{16}$ at $x=\frac58$ to $\frac7{16}$ at $x=1$; on the left the height below it is $\frac x2+\frac1{16}$, from $\frac1{16}$ at $x=0$ to $\frac6{16}$ at $x=\frac58$. So the areas are
 $$\begin{gathered}\frac38\cdot\frac{17}{32}=\frac{51}{256},\\ \frac58\cdot\frac{7}{32}=\frac{35}{256}.\end{gathered}$$
 The probability is $\frac{86}{256}=\frac{43}{128}$, and $m+n=171$.`
     },
     "p-amc03": {
       kind: "practice", slug: "2003-amc-12b-25",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A chord is shorter than the radius exactly when its central angle is less than $60^\circ$. Fix the first point at angle $0$; the angles $u,v\in(-180^\circ,180^\circ]$ of the other two are independent and uniform. All three distances are short when $|u|<60^\circ$, $|v|<60^\circ$ and $|u-v|<60^\circ$: a $120^\circ\times120^\circ$ square without two corner triangles with legs $60^\circ$, of area $14400-3600=10800$ out of $360^2=129600$. The probability is $\frac1{12}$, (D).`
+      solution: String.raw`A chord is shorter than the radius exactly when its central angle is less than $60^\circ$. Fix the first point at angle $0$; the angles $u,v\in(-180^\circ,180^\circ]$ of the other two are independent and uniform. All three distances are short when $|u|<60^\circ$, $|v|<60^\circ$ and $|u-v|<60^\circ$: a $120^\circ\times120^\circ$ square without two corner triangles with legs $60^\circ$ ({{ref:fig:three-points}}), of area $14400-3600=10800$ out of $360^2=129600$. The probability is $\frac1{12}$, (D).
+
+{{fig:three-points}}`
     },
     "p-amc26b": {
       kind: "practice", slug: "2026-amc-10b-13",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Fix $P$; the central angle $\theta\in[0^\circ,180^\circ]$ of the shorter arc $PQ$ is uniform. The point of $\overline{PQ}$ nearest the origin is its midpoint, at distance $2\cos\frac\theta2$. This is at least $1$ exactly when $\theta\le120^\circ$, with probability $\frac{120}{180}=\frac23$, (E).`
+      solution: String.raw`Fix $P$; the central angle $\theta\in[0^\circ,180^\circ]$ of the shorter arc $PQ$ is uniform. The point of $\overline{PQ}$ nearest the origin is its midpoint, at distance $2\cos\frac\theta2$. This is at least $1$ exactly when $\theta\le120^\circ$ ({{ref:fig:far-chord}}), with probability $\frac{120}{180}=\frac23$, (E).
+
+{{fig:far-chord}}`
     },
     "c-post": {
       kind: "checkpoint",
@@ -827,14 +847,20 @@ __Average.__ Pair each value $r$ with $55-r$: $\frac{50-r}{65}$ and $\frac{50-(5
       answer: "817", prompt: "Enter $m+n$.",
       solution: String.raw`__The center.__ The circle lies in the rectangle exactly when its center lies in the inner $34\times13$ rectangle, at distance at least $1$ from every side, and the center is uniform there. Put $A=(0,0)$ and $C=(36,15)$; then $AC=39$ and the distance from $(x,y)$ to line $AC$ is $\frac{|15x-36y|}{39}$.
 
-__The good region.__ Below the diagonal, the circle misses $AC$ when $15x-36y>39$. Inside $[1,35]\times[1,14]$ this is the right triangle with vertices $(5,1)$, $(35,1)$ and $\bigl(35,\frac{27}2\bigr)$, with legs $30$ and $\frac{25}2$ and area $\frac{375}2$ (it is similar to triangle $ABC$). The region above the diagonal is its image under the half-turn about the center of the rectangle, with the same area.
+__The good region.__ Below the diagonal, the circle misses $AC$ when $15x-36y>39$. Inside $[1,35]\times[1,14]$ this is the right triangle with vertices $(5,1)$, $(35,1)$ and $\bigl(35,\frac{27}2\bigr)$, with legs $30$ and $\frac{25}2$ and area $\frac{375}2$ (it is similar to triangle $ABC$). The region above the diagonal is its image under the half-turn about the center of the rectangle, with the same area ({{ref:fig:coin-rectangle}}).
+
+{{fig:coin-rectangle}}
 
 __Answer.__ $\frac{375}{34\cdot13}=\frac{375}{442}$, and $m+n=817$.`
     },
     "ch-aime17": {
       kind: "practice", slug: "2017-aime-i-8",
       answer: "41", prompt: "Enter $m+n$.",
-      solution: String.raw`Since $\angle OQP=\angle ORP=90^\circ$, both $Q$ and $R$ lie on the circle with diameter $OP=200$. The chord $QR$ subtends the angle $\angle QOR=|a-b|$ at the point $O$ of that circle, so $QR=200\sin|a-b|$ (extended law of sines). With $|a-b|<75^\circ$, $QR\le100$ exactly when $|a-b|\le30^\circ$. In the $75\times75$ square of $(a,b)$, the complement is two triangles with legs $45$, so the probability is $1-\frac{45^2}{75^2}=\frac{16}{25}$, and $m+n=41$.`
+      solution: String.raw`Since $\angle OQP=\angle ORP=90^\circ$, both $Q$ and $R$ lie on the circle with diameter $OP=200$ ({{ref:fig:right-angles}}).
+
+{{fig:right-angles}}
+
+The chord $QR$ subtends the angle $\angle QOR=|a-b|$ at the point $O$ of that circle, so $QR=200\sin|a-b|$ (extended law of sines). With $|a-b|<75^\circ$, $QR\le100$ exactly when $|a-b|\le30^\circ$. In the $75\times75$ square of $(a,b)$, the complement is two triangles with legs $45$, so the probability is $1-\frac{45^2}{75^2}=\frac{16}{25}$, and $m+n=41$.`
     },
     "ch-aime10": {
       kind: "practice", slug: "2010-aime-ii-13",

@@ -37,6 +37,21 @@
   }
   // An import (Settings) replaces the stored value; read it afresh on the next render.
   function reload() { prog = null; progOk = true; }
+  // Reset textbook (owner, 2026-12-13): after the app's own confirmation, forget every answer,
+  // hint and page read in one book, so its Continue button starts again from the beginning.
+  // The contents page's "Show sections and examples" choice is a display setting and stays.
+  function resetBook(b) {
+    kit.confirm({ title: `Reset ${b.title}?`, text: "This removes all your answers, opened hints and reading progress in this textbook, and Continue goes back to the beginning. It can't be undone.", ok: "Reset", danger: true }).then(yes => {
+      if (!yes) return;
+      reload();
+      const p = progress();
+      if (!progOk) { kit.toast("Your progress couldn't be read, so nothing was reset."); return; }
+      ["read", "checks"].forEach(k => Object.keys(p[k]).forEach(key => { if (key.startsWith(b.id + "/") || key.startsWith(b.id + "#")) delete p[k][key]; }));
+      save();
+      if (shown && location.hash === shown.hash) render(shown.$content, shown.hash, kit);
+      kit.toast(`${esc(b.title)} is reset.`);
+    });
+  }
 
   // ---------- the chapter's pages, from the specification ----------
   // The opening, one page per specified section, the close, then the two problem sets.
@@ -548,6 +563,7 @@
         <h1 class="learn-h">${esc(b.title)}</h1>
         <p class="learn-note">${esc(b.subtitle || "")}</p>
         <p class="bk-stats">${b.chapters.length} chapters &middot; ${nSec} sections</p>
+        <button type="button" class="bk-reset" data-cp-reset>Reset textbook</button>
         <a class="hp-btn bk-start" href="${start.href}">${esc(start.label)} ${kit.icon("arrow-right")}</a>
       </div></div>
       <div class="cp-toc-top"><h3 class="bk-toc-h">Contents</h3>
@@ -732,8 +748,9 @@
     document.head.appendChild(link);
   }
   let pendingAnchor = null;
+  let shown = null;   // the last render's place and hash, so a reset can draw the page again
   function render($content, hash, appKit) {
-    kit = appKit;
+    kit = appKit; shown = { $content, hash };
     ensureStyles();
     if (!bound) bind();
     reload();
@@ -1024,6 +1041,7 @@
       const art = e.target.closest && e.target.closest(".cp-root"); if (!art) return;
       const opt = e.target.closest(".cp-search .book-search-option");
       if (opt) { const box = opt.closest(".cp-search"), st = searchState.get(box); searchGo(box, st && st.results[+opt.dataset.i]); return; }
+      if (e.target.closest("[data-cp-reset]")) { if (book) resetBook(book); return; }
       const det = e.target.closest("[data-cp-detail]");
       if (det) {
         const on = !progress().tocDetail; progress().tocDetail = on; save();

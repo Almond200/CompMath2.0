@@ -370,16 +370,20 @@ The answer is $\frac9{100}$, (A).`
       title: "A probability that is zero because the event is impossible",
       solution: String.raw`We show that eight knights can never attack all $64$ squares, so the probability is $0$.
 
-A knight attacks at most $8$ squares. A corner square, say $a1$, is attacked only from $b3$ and $c2$, and a knight on either of those squares attacks only $6$ squares. The four corners have eight such squares between them, all different. So if every corner is attacked, four of the eight knights (one for each corner, all on different squares) attack at most $6$ squares each, and the eight knights attack at most $4\cdot6+4\cdot8=56<64$ squares. Some square is not attacked, whatever the placement.
+A knight attacks at most $8$ squares. A corner square, say $a1$, is attacked only from $b3$ and $c2$, and a knight on either of those squares attacks only $6$ squares. The four corners have eight such squares between them, all different. {{ref:fig:knights}} shows them. So if every corner is attacked, four of the eight knights (one for each corner, all on different squares) attack at most $6$ squares each, and the eight knights attack at most $4\cdot6+4\cdot8=56<64$ squares. Some square is not attacked, whatever the placement.
+
+{{fig:knights}}
 
 The probability is $0$.`
     },
     "p-bugs": {
       kind: "practice", slug: "2019-utah-state-math-contest-junior-20",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Cut the square into nine squares of side $\frac13$. Ten bugs in nine squares put two in one small square, and two points of a square of side $\frac13$ are at most its diagonal $\frac{\sqrt2}3\approx0.471$ apart. So two bugs are always less than $\frac12$ foot apart.
+      solution: String.raw`Cut the square into nine squares of side $\frac13$. Ten bugs in nine squares put two in one small square, and two points of a square of side $\frac13$ are at most its diagonal $\frac{\sqrt2}3\approx0.471$ apart. So two bugs are always less than $\frac12$ foot apart. {{ref:fig:bugs}} shows both halves of the argument.
 
-None of the smaller distances is guaranteed: ten of the twelve points $\left(\frac i3,\frac j2\right)$ with $0\le i\le3$, $0\le j\le2$ are pairwise at least $\frac13$ apart, so "less than $\frac13$" can fail, and so can every smaller bound. The answer is __(A)__.`
+None of the smaller distances is guaranteed: ten of the twelve points $\left(\frac i3,\frac j2\right)$ with $0\le i\le3$, $0\le j\le2$ are pairwise at least $\frac13$ apart, so "less than $\frac13$" can fail, and so can every smaller bound. The answer is __(A)__.
+
+{{fig:bugs}}`
     },
     "p-langs": {
       kind: "practice", slug: "2024-amc-10b-12",
@@ -454,7 +458,9 @@ __The count.__ The number of solutions of $g_1+\dots+g_5=4$ is $\binom{8}{4}=70$
       title: "The grids that can be cleared",
       solution: String.raw`Write $g_{ij}$ for the entry in row $i$ and column $j$, rows and columns numbered $1$ to $5$.
 
-__The invariant.__ For each $i,j\ge2$ consider the product $g_{ij}\,g_{i1}\,g_{1j}\,g_{11}$ of the four corners of a rectangle. Changing the signs of a row or a column changes two of these four entries or none, so the product never changes. In the all-$1$ grid every product is $1$, so a grid that can be cleared has all $16$ products equal to $1$.
+__The invariant.__ For each $i,j\ge2$ consider the product $g_{ij}\,g_{i1}\,g_{1j}\,g_{11}$ of the four corners of a rectangle ({{ref:fig:sign-grid}}). Changing the signs of a row or a column changes two of these four entries or none, so the product never changes. In the all-$1$ grid every product is $1$, so a grid that can be cleared has all $16$ products equal to $1$.
+
+{{fig:sign-grid}}
 
 __The converse.__ Suppose all $16$ products are $1$. Change the sign of each row $i$ with $g_{i1}=-1$; now the first column is all $1$. Then change the sign of each column $j$ with $g_{1j}=-1$; now the first row is all $1$ too, and the first column is unchanged except $g_{11}$, which was already $1$. The products are still $1$, so every $g_{ij}=g_{ij}g_{i1}g_{1j}g_{11}=1$.
 
@@ -478,7 +484,9 @@ So $M-m=2017-3=2014$.`
     "p-leo": {
       kind: "practice", slug: "2021-hmmt-february-combinatorics-1",
       answer: "169", prompt: "Enter the sum.",
-      solution: String.raw`Consecutive numbers are in adjacent squares, which have different colors, so the colors alternate along $1,2,\dots,25$: the odd numbers are on one color and the even numbers on the other. There are $13$ odd numbers and $12$ even ones, and the center's color has $13$ squares, the other $12$. So the odd numbers are exactly on the center's color, and the sum is $1+3+\dots+25=13^2=169$, whatever the path. (A path exists: snake along the rows.)`
+      solution: String.raw`Consecutive numbers are in adjacent squares, which have different colors ({{ref:fig:checker5}}), so the colors alternate along $1,2,\dots,25$: the odd numbers are on one color and the even numbers on the other. There are $13$ odd numbers and $12$ even ones, and the center's color has $13$ squares, the other $12$. So the odd numbers are exactly on the center's color, and the sum is $1+3+\dots+25=13^2=169$, whatever the path. (A path exists: snake along the rows.)
+
+{{fig:checker5}}`
     },
     "p-penny": {
       kind: "practice", slug: "2021-smt-general-5",
@@ -503,12 +511,14 @@ $95$ days suffice. Each day Chris leaves out $2$ of the $20$ rooms, and room $i$
       answer: "43", prompt: "Enter the maximum number of cells.",
       solution: String.raw`A lame king never stays in its column and moves at most one column sideways, so every move goes to a neighboring column. Number the columns $1$ to $7$ and the rows $1$ to $7$ from the top. The king starts in column $1$, and the columns it visits alternate between odd and even. The even columns $2,4,6$ have $21$ cells, so the path visits at most $21$ cells in even columns and at most $22$ in odd columns (one more, since it starts in an odd column). So at most $43$ cells are visited.
 
-$43$ cells can be visited. Sweep columns $1$ and $2$ downward, row by row: $(1,1),(1,2),(2,1),(2,2),\dots,(7,1),(7,2)$, where each step is sideways or diagonally down. Step to $(7,3)$ and sweep columns $3$ and $4$ upward in the same way, ending at $(1,4)$; step to $(1,5)$ and sweep columns $5$ and $6$ downward, ending at $(7,6)$; then step to $(7,7)$. That is $14+14+14+1=43$ cells, so the answer is $43$.`
+$43$ cells can be visited. Sweep columns $1$ and $2$ downward, row by row: $(1,1),(1,2),(2,1),(2,2),\dots,(7,1),(7,2)$, where each step is sideways or diagonally down. Step to $(7,3)$ and sweep columns $3$ and $4$ upward in the same way, ending at $(1,4)$; step to $(1,5)$ and sweep columns $5$ and $6$ downward, ending at $(7,6)$; then step to $(7,7)$. That is $14+14+14+1=43$ cells ({{ref:fig:lame}}), so the answer is $43$.
+
+{{fig:lame}}`
     },
     "p-beetles": {
       kind: "practice", proof: true,
       problem: String.raw`A beetle sits on each square of a $5\times5$ board. At a signal every beetle crawls to a square that shares a side with its own. Prove that afterwards some square is empty.`,
-      solution: String.raw`Color the board like a chessboard, with $13$ black squares (the corners' color) and $12$ white. A beetle moving to a neighboring square changes color. So the $12$ beetles on white squares move to black squares, and they occupy at most $12$ of the $13$ black squares. The other black squares receive no beetle from a white square, and none from a black square either, since beetles on black squares move to white. So at least one black square is empty. $\square$`
+      solution: String.raw`Color the board like a chessboard, with $13$ black squares (the corners' color) and $12$ white ({{ref:fig:checker5}}). A beetle moving to a neighboring square changes color. So the $12$ beetles on white squares move to black squares, and they occupy at most $12$ of the $13$ black squares. The other black squares receive no beetle from a white square, and none from a black square either, since beetles on black squares move to white. So at least one black square is empty. $\square$`
     },
     "c-pie": {
       kind: "checkpoint",
@@ -534,7 +544,9 @@ $$3375+3375-450=6300.$$`
       title: "A complement, symmetry and a volume",
       solution: String.raw`Three lengths form a triangle of positive area exactly when the largest is less than the sum of the other two. So the complement is the union of the three events $z\ge x+y$, $y\ge x+z$, $x\ge y+z$.
 
-These events overlap only where two of the numbers sum to the third and the remaining one is $0$, which has probability $0$. By symmetry they have the same probability, the volume of $\{z\ge x+y\}$ in the unit cube. That region of the cube is the tetrahedron with vertices $(0,0,0)$, $(0,0,1)$, $(1,0,1)$ and $(0,1,1)$: a pyramid whose base is a right triangle of area $\frac12$ in the top face $z=1$ and whose apex is the origin, at height $1$ below it. Its volume is $\frac13\cdot\frac12\cdot1=\frac16$.
+These events overlap only where two of the numbers sum to the third and the remaining one is $0$, which has probability $0$. By symmetry they have the same probability, the volume of $\{z\ge x+y\}$ in the unit cube. That region of the cube is the tetrahedron with vertices $(0,0,0)$, $(0,0,1)$, $(1,0,1)$ and $(0,1,1)$ ({{ref:fig:tetra}}): a pyramid whose base is a right triangle of area $\frac12$ in the top face $z=1$ and whose apex is the origin, at height $1$ below it. Its volume is $\frac13\cdot\frac12\cdot1=\frac16$.
+
+{{fig:tetra}}
 
 The probability is $1-3\cdot\frac16=\frac12$, (C). The direct route, the volume of the region where all three triangle inequalities hold, has the same three pieces cut away; the complement makes them disjoint and equal.`
     },
@@ -624,7 +636,9 @@ The probability is $\frac{174}{512}=\frac{87}{256}$, and $100a+b=8956$.`
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Count the colorings of the $10$ segments with __no__ triangle of one color. At each vertex, the four segments must split $2$ and $2$: if three had the same color, say red, to $u,v,w$, then $uv$, $vw$, $uw$ would all be blue, or one of them red would complete a red triangle. So each color class is a graph on $5$ vertices in which every vertex has degree $2$ with no triangle, which means a single $5$-cycle (C2.11).
 
-The red segments form a $5$-cycle, and then the blue ones form the complementary $5$-cycle, which also has no triangle. There are $\frac{4!}2=12$ cycles through five labeled points, so $12$ colorings have no one-color triangle. The probability is $1-\frac{12}{1024}=\frac{253}{256}$, (D).`
+The red segments form a $5$-cycle, and then the blue ones form the complementary $5$-cycle, which also has no triangle ({{ref:fig:penta-cycles}}). There are $\frac{4!}2=12$ cycles through five labeled points, so $12$ colorings have no one-color triangle. The probability is $1-\frac{12}{1024}=\frac{253}{256}$, (D).
+
+{{fig:penta-cycles}}`
     },
     "c-regions": {
       kind: "checkpoint",
@@ -692,7 +706,9 @@ The values of $a+b$ are all different, since the values of $a$ are less than $6$
       answer: "14", prompt: "Enter the maximum $k$.",
       solution: String.raw`__The bound.__ Along a row, rooks that see each other must have different colors, so the colors alternate. A row with $b$ black rooks therefore holds at most $b+1$ white ones. Summing over the $8$ rows, $k\le6+8=14$.
 
-__The construction.__ Put the black rooks on the diagonal at $(i,i)$ for $i=2,\dots,7$ (row, column). In each of rows $2$ to $7$ put a white rook on each side of the black one, at $(i,i-1)$ and $(i,i+1)$, and add white rooks at $(1,2)$ and $(8,7)$. Rows $2$ to $7$ read white, black, white, and rows $1$ and $8$ hold one rook. Column $j$ for $2\le j\le7$ holds a white rook in row $j-1$, the black one in row $j$ and a white rook in row $j+1$; columns $1$ and $8$ hold one white rook each. So every rook sees only rooks of the other color, and there are $12+2=14$ white rooks, so the maximum is $14$.`
+__The construction.__ Put the black rooks on the diagonal at $(i,i)$ for $i=2,\dots,7$ (row, column). In each of rows $2$ to $7$ put a white rook on each side of the black one, at $(i,i-1)$ and $(i,i+1)$, and add white rooks at $(1,2)$ and $(8,7)$. Rows $2$ to $7$ read white, black, white, and rows $1$ and $8$ hold one rook. Column $j$ for $2\le j\le7$ holds a white rook in row $j-1$, the black one in row $j$ and a white rook in row $j+1$; columns $1$ and $8$ hold one white rook each. So every rook sees only rooks of the other color, and there are $12+2=14$ white rooks, so the maximum is $14$. {{ref:fig:rooks8}} shows the arrangement.
+
+{{fig:rooks8}}`
     },
     "p-regbound": {
       kind: "practice", proof: true,
@@ -753,7 +769,9 @@ __Sliding a block.__ In rows $1$–$3$, the blocks in columns $j$ to $j+2$ and $
 
 __Where a number goes.__ Let $v$ be the number in row $1$, column $1$. It lies in $T$, so it appears in rows $1$–$3$ of column $4$ and of column $7$, once each, and only once in each row. So $v$ is in row $1$ at column $1$, and in rows $2$ and $3$ at columns $4$ and $7$ in some order. In the same way, sliding blocks down columns $1$–$3$, $v$ is in column $1$ at row $1$, and in columns $2$ and $3$ at rows $4$ and $7$ in some order.
 
-__The contradiction.__ The block of rows $2$–$4$ and columns $2$–$4$ then contains $v$ twice: once in column $4$ (in row $2$ or $3$) and once in row $4$ (in column $2$ or $3$). So no grid exists, and the answer is $0$.
+__The contradiction.__ The block of rows $2$–$4$ and columns $2$–$4$ then contains $v$ twice: once in column $4$ (in row $2$ or $3$) and once in row $4$ (in column $2$ or $3$) ({{ref:fig:sudoku}}). So no grid exists, and the answer is $0$.
+
+{{fig:sudoku}}
 
 __Comparison.__ A count of grids would have been hopeless; the answer came from one number and the cells it is forced into, all inside the $4\times4$ corner and the rows and columns through it.`
     },
@@ -873,7 +891,9 @@ In all $1+1+1+2+7+32=44$.`
     "r-tiles": {
       kind: "practice", proof: true,
       problem: String.raw`Prove that a $10\times10$ board cannot be covered by $25$ tiles of size $1\times4$.`,
-      solution: String.raw`Number the rows and columns $0$ to $9$ and give the square $(i,j)$ the color $(i+j)\bmod 4$. Four squares in a row or a column have four consecutive values of $i+j$, so every tile covers one square of each color, and a covering would use $25$ squares of each color.
+      solution: String.raw`Number the rows and columns $0$ to $9$ and give the square $(i,j)$ the color $(i+j)\bmod 4$ ({{ref:fig:tiles4}}). Four squares in a row or a column have four consecutive values of $i+j$, so every tile covers one square of each color, and a covering would use $25$ squares of each color.
+
+{{fig:tiles4}}
 
 Count color $1$. Among $0,\dots,9$ there are $3$ numbers $\equiv0$, $3$ numbers $\equiv1$, $2$ numbers $\equiv2$ and $2$ numbers $\equiv3$. The squares with $i+j\equiv1$ number $3\cdot3+3\cdot3+2\cdot2+2\cdot2=26\ne25$. So no covering exists. $\square$`
     },
@@ -903,7 +923,9 @@ __The sum.__ The balanced strings have $k$ ones in the $4$ odd places and $k$ in
       kind: "practice", slug: "2015-mmaths-individual-11",
       answer: "11", prompt: "Enter $n$.",
       hints: [String.raw`Is there a coloring of the coins with three colors in which every move turns one coin of each color? What does a move then do to the numbers of heads of each color?`, String.raw`For the converse, which small triangles can be turned over completely? How is a triangle with $n+3$ coins on a side related to one with $n$?`],
-      solution: String.raw`__Necessity.__ Color the coin in row $r$ and place $c$ with color $(c-2r)\bmod3$; three mutually adjacent coins get three different colors. A move turns one coin of each color, so it changes each color's number of heads by $\pm1$, and the parities of the differences between these numbers never change. At the start the heads are the color classes; at the end there are none. So the three classes must have sizes of the same parity. For $n\equiv1\pmod3$ the sizes are $t+1,t,t$, and the goal is impossible. For $n\equiv0,2\pmod3$ the three sizes are equal.
+      solution: String.raw`__Necessity.__ Color the coin in row $r$ and place $c$ with color $(c-2r)\bmod3$; three mutually adjacent coins get three different colors ({{ref:fig:coins-tri}}). A move turns one coin of each color, so it changes each color's number of heads by $\pm1$, and the parities of the differences between these numbers never change. At the start the heads are the color classes; at the end there are none. So the three classes must have sizes of the same parity. For $n\equiv1\pmod3$ the sizes are $t+1,t,t$, and the goal is impossible. For $n\equiv0,2\pmod3$ the three sizes are equal.
+
+{{fig:coins-tri}}
 
 __Sufficiency for $n\equiv0,2$.__ Turning the coins of a triangle with $2$ on a side takes one move; a triangle with $3$ on a side takes four moves (its four small triangles), which turn the corners once and the middles three times. Now a triangle with $n+3$ on a side is one with $n$ on a side above three more rows, of $n+1$, $n+2$ and $n+3$ coins. Cut a triangle with $3$ on a side from the left end of the three rows. What remains is a band three rows deep and $n$ coins long, each row starting one place further right than the row above; call the three coins that lie directly under one another, each one place to the right of the one above it, a column. Two neighboring columns split into two triangles of $3$ coins (the top two coins of the left column with the top coin of the right one, and the rest), and three neighboring columns split into a triangle with $3$ on a side and a triangle of $3$ coins. Since $n\ge2$ is a sum of $2$'s and $3$'s, the band, and so the three new rows, can be turned. By induction from $n=2$ and $n=3$, every $n\equiv0,2\pmod3$ works.
 

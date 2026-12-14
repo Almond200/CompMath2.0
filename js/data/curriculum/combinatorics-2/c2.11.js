@@ -657,7 +657,9 @@ __Total.__ $2(15+70)=170$: (B).`
     "ex-amc23": {
       kind: "example", slug: "2023-amc-10a-25",
       title: "Distances on an icosahedron",
-      solution: String.raw`__Layers.__ Fix a vertex $R$ of the icosahedron. Its $5$ neighbors are at distance $1$. The opposite vertex is joined to the other $5$, and these are at distance $2$, each being a neighbor of a neighbor of $R$. The opposite vertex is at distance $3$. So, besides $R$, there are $5$, $5$ and $1$ vertices at distances $1$, $2$, $3$.
+      solution: String.raw`__Layers.__ Fix a vertex $R$ of the icosahedron. Its $5$ neighbors are at distance $1$. The opposite vertex is joined to the other $5$, and these are at distance $2$, each being a neighbor of a neighbor of $R$. The opposite vertex is at distance $3$. So, besides $R$, there are $5$, $5$ and $1$ vertices at distances $1$, $2$, $3$ ({{ref:fig:icosa}}).
+
+{{fig:icosa}}
 
 __Symmetry.__ Exchanging $Q$ and $S$ does not change the probabilities, so $P(d(Q,R)>d(R,S))=P(d(Q,R)<d(R,S))$, and each is $\frac{1-p}2$, where $p$ is the probability of a tie.
 
@@ -712,7 +714,9 @@ The total is $1+256=257$.`
       title: "Roads with given degrees",
       solution: String.raw`__It is a tree.__ The degrees are $3,3,3$ for the cities and $1$ five times for the villages, so there are $\frac{9+5}2=7$ roads on $8$ settlements, and the network is connected. By {{ref:cor-treechar}} it is a tree.
 
-__The cities.__ Delete the villages, which are leaves. What remains is a tree on the three cities, so a path: one city is in the middle, joined to the other two. (A triangle of cities would be a cycle.)
+__The cities.__ Delete the villages, which are leaves. What remains is a tree on the three cities, so a path: one city is in the middle, joined to the other two ({{ref:fig:roads}}). (A triangle of cities would be a cycle.)
+
+{{fig:roads}}
 
 __Count.__ Choose the middle city: $3$ ways. It has degree $3$, with two roads to cities, so it has one village: $5$ ways. Each end city has one road to a city and needs two villages, so split the remaining $4$ villages into a pair for each end city: $\binom42=6$ ways. The total is $3\cdot5\cdot6=90$.`
     },
@@ -785,9 +789,11 @@ __The obstruction.__ A move to an adjacent chair changes the color ({{ref:def-bi
     "p-amc11": {
       kind: "practice", slug: "2011-amc-10a-22",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The diagonals of the pentagon are $AC$, $CE$, $EB$, $BD$, $DA$, which form a cycle $A,C,E,B,D$ of length $5$. So we count proper colorings of a ring of $5$ positions with $6$ colors, and by C2.5.2 this is
+      solution: String.raw`The diagonals of the pentagon are $AC$, $CE$, $EB$, $BD$, $DA$, which form a cycle $A,C,E,B,D$ of length $5$ ({{ref:fig:pentagon}}). So we count proper colorings of a ring of $5$ positions with $6$ colors, and by C2.5.2 this is
 $$(6-1)^5+(-1)^5(6-1)=3125-5=3120,$$
-which is (C).`
+which is (C).
+
+{{fig:pentagon}}`
     },
     "p-hmmt20": {
       kind: "practice", slug: "2020-hmmt-february-combinatorics-1",
@@ -809,7 +815,9 @@ That gives $3\cdot2=6$ colorings, and with the $2$ one-color colorings, $8$.`
 
 __Vertices.__ Euler's formula gives $V=2+E-F=2+24-12=14$.
 
-__Degrees.__ If $a$ vertices have degree $3$ and $b$ have degree $4$, then $a+b=14$, and by {{ref:thm-handshake}} $3a+4b=2\cdot24=48$. So $b=6$ and $a=8$: (D).`
+__Degrees.__ If $a$ vertices have degree $3$ and $b$ have degree $4$, then $a+b=14$, and by {{ref:thm-handshake}} $3a+4b=2\cdot24=48$. So $b=6$ and $a=8$: (D). {{ref:fig:rhombic}} shows the eight vertices of degree $3$ and the six of degree $4$.
+
+{{fig:rhombic}}`
     },
     "ex-aime93": {
       kind: "example", slug: "1993-aime-10",
@@ -871,7 +879,9 @@ Some vertex has degree at most the average, which is less than $6$, so at most $
     "ex-smt11": {
       kind: "example", slug: "2011-smt-general-9",
       title: "Two ants back home",
-      solution: String.raw`__One ant.__ Merge the vertices of the cube by their distance from the start (C2.6.2). From distance $0$ there are $3$ edges to distance $1$; from distance $1$, $1$ back and $2$ on; from distance $2$, $2$ back and $1$ on; from distance $3$, $3$ back. The numbers of walks of each length ending at each distance are
+      solution: String.raw`__One ant.__ Merge the vertices of the cube by their distance from the start (C2.6.2). From distance $0$ there are $3$ edges to distance $1$; from distance $1$, $1$ back and $2$ on; from distance $2$, $2$ back and $1$ on; from distance $3$, $3$ back. {{ref:fig:cube-layers}} shows the layers. The numbers of walks of each length ending at each distance are
+
+{{fig:cube-layers}}
 
 | steps | $0$ | $1$ | $2$ | $3$ |
 |---|---|---|---|---|
@@ -892,7 +902,7 @@ __Two ants.__ The ants move independently and each is in the same position relat
 
 __Three steps.__ The shortest walks change the three coordinates in some order: $3!=6$.
 
-__Five steps.__ Count walks that avoid $B$ for $4$ steps and then step into it. Merge by distance as in {{ref:ex-smt11}}, but drop the walks that enter distance $3$: the counts at distances $0,1,2$ go $(1,0,0)$, $(0,3,0)$, $(3,0,6)$, $(0,21,0)$, $(21,0,42)$. Each of the $42$ walks of $4$ steps ending at distance $2$ has one step into $B$.
+__Five steps.__ Count walks that avoid $B$ for $4$ steps and then step into it. Merge by distance as in {{ref:ex-smt11}} ({{ref:fig:cube-layers}}), but drop the walks that enter distance $3$: the counts at distances $0,1,2$ go $(1,0,0)$, $(0,3,0)$, $(3,0,6)$, $(0,21,0)$, $(21,0,42)$. Each of the $42$ walks of $4$ steps ending at distance $2$ has one step into $B$.
 
 The total is $6+42=48$.`
     },
@@ -937,13 +947,17 @@ __A trail of that length.__ Delete a matching of $19$ edges that pairs off $38$ 
       title: "A Hamilton path on the cube",
       solution: String.raw`__Where it ends.__ Label the corners by three bits, Erin starting at $000$. The cube is bipartite by the parity of the number of $1$s, with $4$ vertices on each side, so by {{ref:lem-hamimb}} a Hamilton path from $000$ ends on the odd side: at a neighbor of $000$ or at $111$. It must not end next to the start, so it ends at $111$.
 
-__Count.__ The first step goes to one of $3$ neighbors, say $100$, and the next to $110$ or $101$, say $110$. From $110$ the path cannot yet go to $111$, so it goes to $010$, and then is forced: $011$ (as $111$ must wait), $001$, $101$, $111$. So each of the $3\cdot2$ first two steps gives exactly one path, $6$ in all: (A).`
+__Count.__ The first step goes to one of $3$ neighbors, say $100$, and the next to $110$ or $101$, say $110$. From $110$ the path cannot yet go to $111$, so it goes to $010$, and then is forced: $011$ (as $111$ must wait), $001$, $101$, $111$. So each of the $3\cdot2$ first two steps gives exactly one path, $6$ in all: (A). {{ref:fig:cube-path}} shows the path through $100$ and $110$.
+
+{{fig:cube-path}}`
     },
     "p-strokes": {
       kind: "practice",
       problem: String.raw`A square grid of $4\times4$ dots has the $24$ unit segments joining neighboring dots drawn. What is the least number of strokes needed to draw it, if no segment may be drawn twice and each stroke is drawn without lifting the pencil?`,
       answer: "4", prompt: "Enter the number of strokes.",
-      solution: String.raw`The corners have degree $2$, the interior dots degree $4$, and the $8$ other dots on the boundary degree $3$. The graph is connected with $8$ odd vertices, so by {{ref:cor-strokes}} its edges split into $4$ trails and no fewer.`
+      solution: String.raw`The corners have degree $2$, the interior dots degree $4$, and the $8$ other dots on the boundary degree $3$ ({{ref:fig:strokes}}). The graph is connected with $8$ odd vertices, so by {{ref:cor-strokes}} its edges split into $4$ trails and no fewer.
+
+{{fig:strokes}}`
     },
     "p-pumac12": {
       kind: "practice", slug: "2012-pumac-division-a-combinatorics-2",
@@ -1055,12 +1069,16 @@ and the remainder is $16$.`
 
 The eight other cities form a ring around the center. Mordor does not contain the center, so Mordor's cities are connected through the ring alone: they form an arc of the ring containing Mordor's capital and not Gondor's. Gondor's cities on the ring form the complementary arc, which contains Gondor's capital, a corner. A corner is not adjacent to the center, so Gondor's arc must also contain a middle city of a side, that is, it must not be the capital alone; and then Gondor is connected through the center.
 
-Number the ring $0$ to $7$ starting from Gondor's capital, so that Mordor's capital is $4$. Mordor's arc runs from some $a$ to some $b$ with $1\le a\le4\le b\le7$: $16$ arcs. The one with $a=1$, $b=7$ leaves Gondor only its capital. So there are $15$ divisions, and $30$ in all.`
+Number the ring $0$ to $7$ starting from Gondor's capital, so that Mordor's capital is $4$ ({{ref:fig:ring3}}). Mordor's arc runs from some $a$ to some $b$ with $1\le a\le4\le b\le7$: $16$ arcs. The one with $a=1$, $b=7$ leaves Gondor only its capital. So there are $15$ divisions, and $30$ in all.
+
+{{fig:ring3}}`
     },
     "r-hmmtnov16": {
       kind: "practice", slug: "2016-hmmt-november-theme-9",
       answer: "54", prompt: "Enter $mn$.",
-      solution: String.raw`Number the vertices $0$ to $8$. The equilateral triangles are $T_0=\{0,3,6\}$, $T_1=\{1,4,7\}$, $T_2=\{2,5,8\}$; each needs $3$ colors, so $m\ge3$, and we count colorings with $3$ colors, which give each triangle all three.
+      solution: String.raw`Number the vertices $0$ to $8$. The equilateral triangles are $T_0=\{0,3,6\}$, $T_1=\{1,4,7\}$, $T_2=\{2,5,8\}$ ({{ref:fig:nonagon}}); each needs $3$ colors, so $m\ge3$, and we count colorings with $3$ colors, which give each triangle all three.
+
+{{fig:nonagon}}
 
 Color $T_0$ with $a,b,c$ at $0,3,6$: $3!=6$ ways. Vertices $1,4,7$ must differ from their neighbors $0,3,6$ and use all three colors, so they are $b,c,a$ or $c,a,b$. In the first case vertex $2$ avoids $c(1)=c(3)=b$, vertex $5$ avoids $c(4)=c(6)=c$, and vertex $8$ avoids $c(7)=c(0)=a$, with all three different: $(a,b,c)$ or $(c,a,b)$, $2$ ways. In the second case vertex $2$ avoids $c$ and $b$, vertex $5$ avoids $a$ and $c$, vertex $8$ avoids $b$ and $a$: $1$ way. So $m=3$ and $n=6\cdot3=18$, and $mn=54$.`
     },
@@ -1162,7 +1180,9 @@ and $\dfrac N{9!}=\dfrac{347760}{362880}=\dfrac{23}{24}$.`
 
 __A bound.__ Two odd cells are adjacent only if they lie next to each other on the same side. Fix a side, with its $9$ odd cells in a row, and let $s$ be the number of doors of $R$ joining two of them. By {{ref:cor-odd}}, applied to these $s$ doors, an even number of the $9$ cells meet an odd number of them; so an odd number $e\ge1$ of the cells meet an even number of them, and each of these needs another door of $R$ leading off the side, which touches no other odd cell. The other $9-e$ cells are covered by the $s$ doors, so $9-e\le2s$. The side accounts for at least $s+e\ge\frac{9-e}2+e\ge5$ doors of $R$, different for different sides. So $|R|\ge20$, and the path uses at most $200$ doors.
 
-__A path.__ Go around the boundary. On the top side, leave out the doors between odd cells $1$ and $2$, $3$ and $4$, $5$ and $6$, $7$ and $8$, and the two doors joining cell $9$ through the corner to the first odd cell of the right side; on the right side, leave out the doors between its odd cells $2$ and $3$, $\dots$, $8$ and $9$; treat the bottom and left sides in the same way. That is $20$ doors. Every cell now has even degree, the two corners whose doors were removed have none, and the other cells are connected through the interior. By {{ref:thm-euler}} there is a closed path through the remaining $200$ doors.`
+__A path.__ Go around the boundary. On the top side, leave out the doors between odd cells $1$ and $2$, $3$ and $4$, $5$ and $6$, $7$ and $8$, and the two doors joining cell $9$ through the corner to the first odd cell of the right side; on the right side, leave out the doors between its odd cells $2$ and $3$, $\dots$, $8$ and $9$; treat the bottom and left sides in the same way. That is $20$ doors. {{ref:fig:doors}} shows them. Every cell now has even degree, the two corners whose doors were removed have none, and the other cells are connected through the interior. By {{ref:thm-euler}} there is a closed path through the remaining $200$ doors.
+
+{{fig:doors}}`
     },
     "ch-aime17": {
       kind: "practice", slug: "2017-aime-ii-11",

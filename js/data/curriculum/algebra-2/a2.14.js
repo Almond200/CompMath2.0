@@ -584,7 +584,9 @@ __Case $x>1$.__ Then $\left|\frac1{x-1}\right|=\frac1{x-1}$, and $\frac1x-\frac1
 
 __Case $x<1$.__ Then $\left|\frac1{x-1}\right|=-\frac1{x-1}$, and the inequality is $\frac1x+\frac1{x-1}-\frac1{x-2}>0$, that is, $\dfrac{x^2-4x+2}{x(x-1)(x-2)}>0$. The numerator's roots are $2\pm\sqrt2$. For $x<0$ the denominator is negative and the numerator positive: no. For $0<x<1$ the denominator is positive, so we need $x<2-\sqrt2$.
 
-The solution set is $\left(0,2-\sqrt2\right)\cup\left(\sqrt2,2\right)$, of total length $\left(2-\sqrt2\right)+\left(2-\sqrt2\right)=4-2\sqrt2$.`
+The solution set is $\left(0,2-\sqrt2\right)\cup\left(\sqrt2,2\right)$ ({{ref:fig:solution-set}}), of total length $\left(2-\sqrt2\right)+\left(2-\sqrt2\right)=4-2\sqrt2$.
+
+{{fig:solution-set}}`
     },
     "r-duke11": {
       kind: "practice", slug: "2011-duke-math-meet-individual-8",

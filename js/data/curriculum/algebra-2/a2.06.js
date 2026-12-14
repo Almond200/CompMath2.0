@@ -320,11 +320,13 @@ whatever $p$ is: choice (D). As a check, $p=1$ gives $y=-2(x-1)^2+1=-2x^2+4x-1$,
       title: "Four equal absolute values",
       solution: String.raw`Write $f(x)=(x-h)^2+k$. The condition $|f(x)|=2020$ means $f(x)=2020$ or $f(x)=-2020$, and each of these equations has at most two solutions, symmetric about $h$. Four distinct solutions require two of each, so $k<-2020$, and then
 $$\begin{aligned}f(x)=-2020&\iff x=h\pm u,\\f(x)=2020&\iff x=h\pm v,\end{aligned}$$
-with $u=\sqrt{-2020-k}$ and $v=\sqrt{2020-k}$, so $0<u<v$. In increasing order the four solutions are $h-v$, $h-u$, $h+u$, $h+v$. The gaps are $v-u$, $2u$, $v-u$, so the progression needs $v-u=2u$, that is, $v=3u$:
+with $u=\sqrt{-2020-k}$ and $v=\sqrt{2020-k}$, so $0<u<v$. In increasing order the four solutions are $h-v$, $h-u$, $h+u$, $h+v$ ({{ref:fig:abs-levels}}). The gaps are $v-u$, $2u$, $v-u$, so the progression needs $v-u=2u$, that is, $v=3u$:
 $$\begin{gathered}2020-k=9(-2020-k),\\8k=-20200,\qquad k=-2525.\end{gathered}$$
 The roots of $f$ are $h\pm\sqrt{2525}$, and their difference is $2\sqrt{2525}=10\sqrt{101}$. As a check, $u^2=505$ and $v^2=4545=9\cdot505$.
 
-The vertex form made the symmetry visible; the rest was one equation in $k$.`
+The vertex form made the symmetry visible; the rest was one equation in $k$.
+
+{{fig:abs-levels}}`
     },
     "p-ahsme86": {
       kind: "practice", slug: "1986-ahsme-13",
@@ -381,7 +383,9 @@ For $g(t)=2$: the first case never gives $2$. In the second, $3-t^2=2$ gives $t=
       title: "Where the vertex goes",
       solution: String.raw`The vertex of $y=ax^2+tx+c$ is at
 $$x_t=-\frac t{2a},\qquad y_t=c-\frac{t^2}{4a}.$$
-Eliminate $t$: from the first, $t=-2a\,x_t$, and then $y_t=c-\frac{4a^2x_t^2}{4a}=c-a\,x_t^2$. So every vertex lies on the parabola $y=c-ax^2$. As $t$ runs through all real numbers, $x_t=-\frac t{2a}$ does too, so every point of that parabola is a vertex. The set is a whole parabola: choice (B), not (C).`
+Eliminate $t$: from the first, $t=-2a\,x_t$, and then $y_t=c-\frac{4a^2x_t^2}{4a}=c-a\,x_t^2$. So every vertex lies on the parabola $y=c-ax^2$. As $t$ runs through all real numbers, $x_t=-\frac t{2a}$ does too, so every point of that parabola is a vertex. The set is a whole parabola: choice (B), not (C). {{ref:fig:vertex-path}} shows five of the parabolas and the path of their vertices.
+
+{{fig:vertex-path}}`
     },
     "ex-amc20": {
       kind: "example", slug: "2020-amc-12b-22",
@@ -439,7 +443,9 @@ __(III).__ $g(1)=\dfrac{6m-2}{m+1}$ can be positive. For $m=1$ the equation is $
     "p-hmmt08": {
       kind: "practice", slug: "2008-hmmt-february-algebra-3",
       answer: "1, 2", prompt: "Enter all values, separated by commas.",
-      solution: String.raw`Let $q(x)=x^2+2ax+3a$, which opens upward with least value $k=q(-a)=3a-a^2$. If $k>2$, no $x$ satisfies $|q(x)|\le2$. If $k<2$, the equation $q(x)=2$ has two solutions ({{ref:thm-loc}}, part 1, applied to $q-2$), and both satisfy the inequality, so there are at least two. If $k=2$, then $q(x)\ge2$ with equality only at $x=-a$, so there is exactly one solution. So $3a-a^2=2$, that is, $(a-1)(a-2)=0$: $a=1$ or $a=2$.`
+      solution: String.raw`Let $q(x)=x^2+2ax+3a$, which opens upward with least value $k=q(-a)=3a-a^2$. If $k>2$, no $x$ satisfies $|q(x)|\le2$. If $k<2$, the equation $q(x)=2$ has two solutions ({{ref:thm-loc}}, part 1, applied to $q-2$), and both satisfy the inequality, so there are at least two. If $k=2$, then $q(x)\ge2$ with equality only at $x=-a$, so there is exactly one solution: the graph meets the band $|y|\le2$ only at its vertex ({{ref:fig:band}}). So $3a-a^2=2$, that is, $(a-1)(a-2)=0$: $a=1$ or $a=2$.
+
+{{fig:band}}`
     },
     "p-aime11": {
       kind: "practice", slug: "2011-aime-i-6",
@@ -688,7 +694,9 @@ a contradiction. The bound $\frac12$ cannot be improved: $f(x)=(x-2)^2-\frac12$ 
 $$g(x)=-f(100-x)=-a\big(x-(100-h)\big)^2-k,$$
 the same parabola turned upside down, with vertex $(100-h,-k)$. The graph of $g$ passes through $(h,k)$: $-a(100-2h)^2-k=k$, so $-\frac ka=\frac{D^2}2$ with $D=|100-2h|$, the distance between the two axes. ($D>0$, since $D=0$ would give $k=0$ and only two intercepts.) So the roots of $f$ are $h\pm w$ and those of $g$ are $100-h\pm w$, with $w=\frac D{\sqrt2}$.
 
-Take $h<50$; the case $h>50$ is the mirror image in $x=50$ and has the same gaps. The roots are $h-w$, $h+w$, $h+D-w$, $h+D+w$, and since $D<2w$ (as $\sqrt2<2$), the order is
+{{fig:two-parabolas}}
+
+Take $h<50$ ({{ref:fig:two-parabolas}}); the case $h>50$ is the mirror image in $x=50$ and has the same gaps. The roots are $h-w$, $h+w$, $h+D-w$, $h+D+w$, and since $D<2w$ (as $\sqrt2<2$), the order is
 $$\begin{gathered}x_1=h-w,\qquad x_2=h+D-w,\\x_3=h+w,\qquad x_4=h+D+w.\end{gathered}$$
 So $x_3-x_2=2w-D=D(\sqrt2-1)=150$ and
 $$\begin{aligned}x_4-x_1&=D(\sqrt2+1)=\frac{150(\sqrt2+1)}{\sqrt2-1}\\&=150\left(\sqrt2+1\right)^2=450+300\sqrt2.\end{aligned}$$

@@ -54,7 +54,9 @@ These are the Fibonacci numbers, shifted by one place. The same recurrence count
     "C2.5.2": {
       body: String.raw`Color a row of $n$ squares with $k$ colors so that neighbors differ. The first square has $k$ choices and each later one $k-1$, so there are $k(k-1)^{n-1}$ colorings: one number, the length, is enough to continue.
 
-Now bend the row into a ring of $n$ sectors, so that the last sector also touches the first.
+Now bend the row into a ring of $n$ sectors, so that the last sector also touches the first ({{ref:fig:ring}}).
+
+{{fig:ring}}
 
 {{item:c-overcount}}
 
@@ -307,7 +309,9 @@ Short reference versions: [[recursive-counting]], [[tiling-a-board]], [[walk-cou
     "ex-pumac14": {
       kind: "example", slug: "2014-pumac-division-b-combinatorics-5",
       title: "Look for independence first",
-      solution: String.raw`__The rows do not interact.__ The $1\times2$ tiles cannot be rotated, so each tile lies in one row. A tiling of the $2\times10$ grid is a tiling of the top row and an independent tiling of the bottom row.
+      solution: String.raw`__The rows do not interact.__ The $1\times2$ tiles cannot be rotated, so each tile lies in one row. A tiling of the $2\times10$ grid is a tiling of the top row and an independent tiling of the bottom row ({{ref:fig:rows}}).
+
+{{fig:rows}}
 
 __One row.__ A $1\times10$ strip tiled by $1\times1$ and $1\times2$ tiles: the last tile has length $1$ or $2$, so the counts satisfy the domino recurrence, $1,1,2,3,5,\dots$, and the strip of length $10$ has $89$ tilings.
 
@@ -338,7 +342,7 @@ So the count is $89^2=7921$. A recurrence for the whole $2\times n$ grid would a
     "ex-ring": {
       kind: "example",
       title: "Five sectors, three colors",
-      problem: String.raw`A circle is divided into $5$ sectors, labeled in order. In how many ways can they be colored red, green or blue so that neighboring sectors have different colors?`,
+      problem: String.raw`A circle is divided into $5$ sectors, labeled in order, as in {{ref:fig:ring}}. In how many ways can they be colored red, green or blue so that neighboring sectors have different colors?`,
       solution: String.raw`__By the recurrence.__ With $k=3$: $a_n=3\cdot2^{n-1}-a_{n-1}$, $a_2=6$. Then $a_3=12-6=6$, $a_4=24-6=18$, $a_5=48-18=30$.
 
 __By the formula.__ $a_5=2^5+(-1)^5\cdot2=30$ ({{ref:thm-ring}}).
@@ -353,11 +357,15 @@ __A check on $a_3$.__ Three sectors in a ring are all mutually adjacent, so they
     "p-umd19": {
       kind: "practice", slug: "2019-umd-hsmc-part-i-19",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Color column by column; the state is the column's pair of colors. A column has $3\cdot2=6$ colorings. Given a column $(a,b)$, the next column $(c,d)$ needs $c\ne a$, $d\ne b$, $c\ne d$: $c$ is one of the two colors other than $a$; if $c=b$, $d$ may be either color other than $b$ ($2$ ways), and if $c$ is the third color, $d$ must be $a$ ($1$ way). So each column allows $3$ next columns, and the total is $6\cdot3^{99}=2\cdot3^{100}$, choice (C).`
+      solution: String.raw`Color column by column; the state is the column's pair of colors. A column has $3\cdot2=6$ colorings. Given a column $(a,b)$, the next column $(c,d)$ needs $c\ne a$, $d\ne b$, $c\ne d$: $c$ is one of the two colors other than $a$; if $c=b$, $d$ may be either color other than $b$ ($2$ ways), and if $c$ is the third color, $d$ must be $a$ ($1$ way); {{ref:fig:columns}} shows the three for the column $R$ over $G$.
+
+{{fig:columns}}
+
+So each column allows $3$ next columns, and the total is $6\cdot3^{99}=2\cdot3^{100}$, choice (C).`
     },
     "p-ring": {
       kind: "practice",
-      problem: String.raw`A wheel has $6$ sectors, labeled in order, to be colored with $4$ colors so that neighboring sectors differ. How many colorings are there?`,
+      problem: String.raw`A wheel has $6$ sectors, labeled in order (a ring like the one in {{ref:fig:ring}}, with one more sector), to be colored with $4$ colors so that neighboring sectors differ. How many colorings are there?`,
       answer: "732",
       solution: String.raw`By {{ref:thm-ring}} with $n=6$, $k=4$: $3^6+3=732$. (By the recurrence: $a_2=12$, $a_3=36-12=24$, $a_4=108-24=84$, $a_5=324-84=240$, $a_6=972-240=732$.)`
     },
@@ -411,7 +419,9 @@ __Counting.__ The lengths are $4j+5$ and $4j+6$, at most $100$: $j=0,\dots,23$ i
     "p-lehigh15": {
       kind: "practice", slug: "2015-lehigh-math-contest-32",
       answer: "90", prompt: "Enter the number of paths.",
-      solution: String.raw`Going from the top-left to the bottom-right corner needs $4$ steps right and $4$ down. A diagonal step does one of each, so a $6$-move path has $2$ diagonal, $2$ right and $2$ down moves, in any order: $\dfrac{6!}{2!\,2!\,2!}=90$. (The table of {{ref:thm-grid}}, kept separately by number of moves, gives the same.)`
+      solution: String.raw`Going from the top-left to the bottom-right corner needs $4$ steps right and $4$ down. A diagonal step does one of each, so a $6$-move path has $2$ diagonal, $2$ right and $2$ down moves ({{ref:fig:king}}), in any order: $\dfrac{6!}{2!\,2!\,2!}=90$. (The table of {{ref:thm-grid}}, kept separately by number of moves, gives the same.)
+
+{{fig:king}}`
     },
     "p-lehigh03": {
       kind: "practice", slug: "2003-lehigh-math-contest-29",
@@ -471,7 +481,9 @@ The answer is $208$. (Subtraction would need inclusion–exclusion over eight po
       kind: "practice", slug: "2026-lehigh-math-contest-20",
       hints: [String.raw`After the start, which points with $m+n\equiv1$ or $2\pmod3$ can lead to which?`],
       answer: "322", prompt: "Enter the integer answer.",
-      solution: String.raw`The table of {{ref:thm-grid}} works, with $F(m,n)=F(m-1,n)+F(m,n-1)+F(m-1,n-1)$ and $0$ at the forbidden points, but the forbidden points also make the path rigid. Follow the sum $m+n$: a single step raises it by $1$ and a diagonal step by $2$. From a sum $\equiv1\pmod3$ a diagonal step would land on a multiple of $3$, so the step is single. From a sum $\equiv2$ a single step would, so the step is diagonal. Only the first step, from the origin, has a choice.
+      solution: String.raw`The table of {{ref:thm-grid}} works, with $F(m,n)=F(m-1,n)+F(m,n-1)+F(m-1,n-1)$ and $0$ at the forbidden points, but the forbidden points also make the path rigid. Follow the sum $m+n$: a single step raises it by $1$ and a diagonal step by $2$. From a sum $\equiv1\pmod3$ a diagonal step would land on a multiple of $3$, so the step is single. From a sum $\equiv2$ a single step would, so the step is diagonal. Only the first step, from the origin, has a choice ({{ref:fig:diag-steps}}).
+
+{{fig:diag-steps}}
 
 __First step single.__ The sums are $0,1,2,4,5,7,\dots,26,28$: one single step, then $9$ pairs (single, diagonal). The $9$ diagonals reach $(9,9)$, so the $10$ single steps make up $(5,5)$: choose which $5$ go right, $\binom{10}5=252$ ways.
 
@@ -518,7 +530,9 @@ __The probability.__ $10$ of the $2^5=32$ equally likely sequences of the last f
       kind: "example",
       title: "A score that is never behind",
       problem: String.raw`A hockey game ends $4$ to $3$ for the home team. In how many orders can the seven goals have been scored if the home team was never behind?`,
-      solution: String.raw`__The drawing.__ Record the score as a point $(h,a)$: $h$ home goals and $a$ away goals. A goal is a step right (home) or up (away), and the game is a right/up path from $(0,0)$ to $(4,3)$. "Never behind" means the path never visits a point with $a>h$, so those points are blocked.
+      solution: String.raw`__The drawing.__ Record the score as a point $(h,a)$: $h$ home goals and $a$ away goals. A goal is a step right (home) or up (away), and the game is a right/up path from $(0,0)$ to $(4,3)$. "Never behind" means the path never visits a point with $a>h$, so those points are blocked ({{ref:fig:score}}).
+
+{{fig:score}}
 
 __The table.__ By {{ref:thm-grid}}, with $0$ above the diagonal:
 
@@ -534,18 +548,20 @@ There are $14$ orders. Every goal sequence with a forbidden beginning has been l
       kind: "practice",
       problem: String.raw`In an election, candidate $A$ receives $5$ votes and candidate $B$ receives $3$. The votes are counted one at a time. In how many orders of counting is $A$ strictly ahead of $B$ after every vote?`,
       answer: "14", prompt: "Enter the integer answer.",
-      solution: String.raw`Draw the count as a right/up path from $(0,0)$ to $(5,3)$, with $A$'s votes as steps right. "Strictly ahead after every vote" blocks every point $(a,b)$ with $a\le b$ other than the start. So the first vote goes to $A$, and the table of {{ref:thm-grid}} with those points set to $0$ gives, row by row from $b=0$: $1,1,1,1,1$ for $a=1,\dots,5$; then $0,1,2,3,4$ for $a=1,\dots,5$ at $b=1$ (with $(1,1)$ blocked); then $0,0,2,5,9$ at $b=2$; and $0,0,0,5,14$ at $b=3$. The answer is $14$.`
+      solution: String.raw`Draw the count as a right/up path from $(0,0)$ to $(5,3)$, with $A$'s votes as steps right, as for the hockey score of {{ref:fig:score}}. "Strictly ahead after every vote" blocks every point $(a,b)$ with $a\le b$ other than the start. So the first vote goes to $A$, and the table of {{ref:thm-grid}} with those points set to $0$ gives, row by row from $b=0$: $1,1,1,1,1$ for $a=1,\dots,5$; then $0,1,2,3,4$ for $a=1,\dots,5$ at $b=1$ (with $(1,1)$ blocked); then $0,0,2,5,9$ at $b=2$; and $0,0,0,5,14$ at $b=3$. The answer is $14$.`
     },
     "p-hmmt12": {
       kind: "practice", slug: "2012-hmmt-february-combinatorics-4",
       answer: "330", prompt: "Enter the number of ways.",
-      solution: String.raw`The table of {{ref:thm-grid}} with $0$ at every point with both coordinates odd gives $330$ at $(8,14)$. A shortcut confirms it: a path can pass between points with even coordinates only through points with one odd coordinate, so it moves from even point to even point by two steps in a straight line; that is a lattice path from $(0,0)$ to $(4,7)$ in a grid of double steps: $\binom{11}4=330$.`
+      solution: String.raw`The table of {{ref:thm-grid}} with $0$ at every point with both coordinates odd gives $330$ at $(8,14)$. A shortcut confirms it: a path can pass between points with even coordinates only through points with one odd coordinate, so it moves from even point to even point by two steps in a straight line ({{ref:fig:odd-odd}}); that is a lattice path from $(0,0)$ to $(4,7)$ in a grid of double steps: $\binom{11}4=330$.
+
+{{fig:odd-odd}}`
     },
     "p-avoid": {
       kind: "practice",
       problem: String.raw`How many paths with unit steps right and up go from $(0,0)$ to $(5,5)$ avoiding both $(2,2)$ and $(3,3)$?`,
       answer: "84",
-      solution: String.raw`Fill the table of {{ref:thm-grid}} with $0$ at $(2,2)$ and $(3,3)$: the corner gets $84$. By inclusion–exclusion: $252$ paths, $\binom42\binom63=120$ through $(2,2)$, $120$ through $(3,3)$, and $\binom42\binom21\binom42=72$ through both: $252-240+72=84$.`
+      solution: String.raw`Fill the table of {{ref:thm-grid}} with $0$ at $(2,2)$ and $(3,3)$, as in {{ref:fig:lattice}}: the corner gets $84$. By inclusion–exclusion: $252$ paths, $\binom42\binom63=120$ through $(2,2)$, $120$ through $(3,3)$, and $\binom42\binom21\binom42=72$ through both: $252-240+72=84$.`
     },
     "p-gmy19": {
       kind: "practice", slug: "2019-girls-in-math-at-yale-individual-2",
@@ -700,7 +716,7 @@ with period $13$. Now $2015=4\cdot503+3$ and $2015=13\cdot155$, so $c_{2015}\equ
     "r-umd17": {
       kind: "practice", slug: "2017-umd-hsmc-part-i-14",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$T_{10}=89$ by {{ref:thm-domino}}, choice (E).`
+      solution: String.raw`$T_{10}=89$ by {{ref:thm-domino}}, choice (E): split on the first column as in {{ref:fig:domino-split}}.`
     },
     "r-umd16": {
       kind: "practice", slug: "2016-umd-hsmc-part-i-12",
@@ -744,13 +760,21 @@ __The table.__ $S(1)=2$ (start at $0$ or $2$) and $S(2)=3$ ($0,-1$; $0,1$; $2,1$
     "r-amc20": {
       kind: "practice", slug: "2020-amc-10a-13",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let $p(x,y)$ be the probability of ending on a vertical side. By symmetry $p(1,1)=p(1,3)=p(3,1)=p(3,3)$, $p(1,2)=p(3,2)$, $p(2,1)=p(2,3)$, and $p(2,2)=\tfrac12$. Each interior point averages its four neighbors (a vertical side counts $1$, a horizontal side $0$). With $a=p(1,1)$, $b=p(1,2)$, $c=p(2,1)$: $a=\tfrac14(1+0+b+c)$, $b=\tfrac14(1+2a+\tfrac12)$, $c=\tfrac14(0+2a+\tfrac12)$. Then $b+c=a+\tfrac12$, so $4a=\tfrac32+a$, $a=\tfrac12$, and $b=\tfrac58$, choice (B).`
+      solution: String.raw`Let $p(x,y)$ be the probability of ending on a vertical side. By symmetry $p(1,1)=p(1,3)=p(3,1)=p(3,3)$, $p(1,2)=p(3,2)$, $p(2,1)=p(2,3)$, and $p(2,2)=\tfrac12$ ({{ref:fig:frog-square}}).
+
+{{fig:frog-square}}
+
+Each interior point averages its four neighbors (a vertical side counts $1$, a horizontal side $0$). With $a=p(1,1)$, $b=p(1,2)$, $c=p(2,1)$: $a=\tfrac14(1+0+b+c)$, $b=\tfrac14(1+2a+\tfrac12)$, $c=\tfrac14(0+2a+\tfrac12)$. Then $b+c=a+\tfrac12$, so $4a=\tfrac32+a$, $a=\tfrac12$, and $b=\tfrac58$, choice (B).`
     },
     "r-tiles": {
       kind: "practice",
       problem: String.raw`A $2\times8$ board is to be tiled by $1\times2$ dominoes and $2\times2$ squares. In how many ways can this be done?`,
       answer: "171",
-      solution: String.raw`Split on the left end: a vertical domino leaves $2\times(n-1)$; two horizontal dominoes or one square leave $2\times(n-2)$. So $t_n=t_{n-1}+2t_{n-2}$ with $t_0=t_1=1$: $1,1,3,5,11,21,43,85,171$.`
+      solution: String.raw`Split on the left end ({{ref:fig:tiles2}}): a vertical domino leaves $2\times(n-1)$; two horizontal dominoes or one square leave $2\times(n-2)$.
+
+{{fig:tiles2}}
+
+So $t_n=t_{n-1}+2t_{n-2}$ with $t_0=t_1=1$: $1,1,3,5,11,21,43,85,171$.`
     },
     "r-runs": {
       kind: "practice",
@@ -787,7 +811,9 @@ __A check by runs.__ With $k$ blocks, of total length $18-k$, each $1$ or $2$: $
     "ch-lehigh21": {
       kind: "practice", slug: "2021-lehigh-math-contest-24",
       answer: "171/1024", prompt: "Enter the probability.",
-      solution: String.raw`__Three states.__ Group the octahedron's six vertices as the start $A$, its four neighbors (the middle), and the opposite vertex. From $A$ or the opposite vertex all four moves go to the middle; from a middle vertex one move goes to $A$, one to the opposite vertex and two stay in the middle.
+      solution: String.raw`__Three states.__ Group the octahedron's six vertices as the start $A$, its four neighbors (the middle), and the opposite vertex. From $A$ or the opposite vertex all four moves go to the middle; from a middle vertex one move goes to $A$, one to the opposite vertex and two stay in the middle ({{ref:fig:octahedron}}).
+
+{{fig:octahedron}}
 
 __The recurrence.__ Let $a_n$ and $c_n$ be the probabilities of being at $A$ and at the opposite vertex after $n$ moves; the ant is in the middle with probability $1-a_n-c_n$. Then $a_{n+1}=c_{n+1}=\tfrac14(1-a_n-c_n)$. From the first move on, $a_n=c_n$, so $a_{n+1}=\tfrac14(1-2a_n)$ with $a_1=0$.
 
@@ -807,7 +833,9 @@ The lesson: the operations look like a process to simulate, but only the set of 
     "ch-pumac13": {
       kind: "practice", slug: "2013-pumac-division-a-combinatorics-5",
       answer: "3113", prompt: "Enter the number of arrangements.",
-      solution: String.raw`__Two kinds of state.__ Let $W(n)$ count the colored arrangements on a base row of $n$ boxes (the base itself is not colored). The row above the base has $n-1$ positions. Its boxes form __blocks__ of consecutive positions, and the boxes above a block of $j$ form an arrangement on a base of $j$ (a box straddling two boxes of the row below never reaches across a gap). So a block of $j$ boxes, with everything above it, can be made in $A(j)=2^jW(j)$ ways: $2^j$ colorings of the block itself.
+      solution: String.raw`__Two kinds of state.__ Let $W(n)$ count the colored arrangements on a base row of $n$ boxes (the base itself is not colored). The row above the base has $n-1$ positions. Its boxes form __blocks__ of consecutive positions, and the boxes above a block of $j$ form an arrangement on a base of $j$ (a box straddling two boxes of the row below never reaches across a gap). So a block of $j$ boxes, with everything above it, can be made in $A(j)=2^jW(j)$ ways: $2^j$ colorings of the block itself. In {{ref:fig:boxes}} the row above the base has blocks of $2$ and $1$.
+
+{{fig:boxes}}
 
 __A recurrence for a row of positions.__ Let $G(m)$ count the ways to fill a row of $m$ positions with blocks, and the arrangements above them, with $G(0)=1$. Either the first position is empty, leaving $G(m-1)$; or the first block has length $j$, followed by an empty position (or the end of the row), leaving $G(m-j-1)$, where $G(-1)=1$ stands for "the block reaches the end". So $G(m)=G(m-1)+\sum_{j=1}^mA(j)\,G(m-j-1)$, and $W(n)=G(n-1)$.
 
@@ -817,9 +845,11 @@ $$\begin{aligned}W(5)&=G(4)\\&=171+2\cdot17+12\cdot3+136\cdot1+2736\\&=3113.\end
     "ch-amc10": {
       kind: "practice", slug: "2010-amc-12a-18",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`__The forbidden points.__ The path may touch the boundary of the square but not its inside, so the nine lattice points with $-2<x<2$ and $-2<y<2$ are forbidden.
+      solution: String.raw`__The forbidden points.__ The path may touch the boundary of the square but not its inside, so the nine lattice points with $-2<x<2$ and $-2<y<2$ are forbidden ({{ref:fig:avoid-square}}).
 
 __Split on a crossing.__ After $8$ steps every path is on the line $x+y=0$, at exactly one point. The points $(-1,1)$, $(0,0)$, $(1,-1)$ are forbidden, so the path is at $(-4,4)$, $(-3,3)$, $(-2,2)$ or one of their mirror images $(2,-2)$, $(3,-3)$, $(4,-4)$.
+
+{{fig:avoid-square}}
 
 __Each case is unrestricted.__ A path to $(-2,2)$ has $x\le-2$ throughout, and from $(-2,2)$ on it has $y\ge2$, so it never meets the inside of the square: $\binom82^2=784$ paths. Likewise $\binom81^2=64$ through $(-3,3)$ and $1$ through $(-4,4)$. Doubling for the mirror images: $2(784+64+1)=1698$, choice (D).
 

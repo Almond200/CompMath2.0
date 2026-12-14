@@ -415,7 +415,9 @@ $$\begin{aligned}b&=uv+\bar u\bar v+(u+v)(\bar u+\bar v)\\&=(13+i)+(13-i)+(3-4i)
       title: "Distances find the opposite corners",
       solution: String.raw`The distances between the given points are
 $$\begin{gathered}|(1+2i)-(-2+i)|=|3+i|=\sqrt{10},\\ |(-2+i)-(-1-2i)|=|-1+3i|=\sqrt{10},\\ |(1+2i)-(-1-2i)|=|2+4i|=\sqrt{20}.\end{gathered}$$
-The longest is $\sqrt2$ times the others, so it is a diagonal: $1+2i$ and $-1-2i$ are opposite corners, with $-2+i$ between them. The diagonals of a square bisect each other, so the fourth corner $d$ satisfies $d+(-2+i)=(1+2i)+(-1-2i)=0$, and $d=2-i$: (B).`
+The longest is $\sqrt2$ times the others, so it is a diagonal: $1+2i$ and $-1-2i$ are opposite corners, with $-2+i$ between them ({{ref:fig:square-corners}}). The diagonals of a square bisect each other, so the fourth corner $d$ satisfies $d+(-2+i)=(1+2i)+(-1-2i)=0$, and $d=2-i$: (B).
+
+{{fig:square-corners}}`
     },
     "ex-hmmt16": {
       kind: "example", slug: "2016-hmmt-february-algebra-1",
