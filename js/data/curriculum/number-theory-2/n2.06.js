@@ -14,7 +14,7 @@ Can $2027$ be written as a sum of two squares? Trying all $x$ up to $45$ would s
 
 - Congruences and the Chinese remainder theorem (N1.7, N2.1.3–N2.1.6).
 - Fermat's little theorem and Euler's theorem (N2.2.2, N2.2.5), and orders (N2.2.3).
-- Primitive roots, used once, in N2.6.3 (N2.3.3).`
+- Primitive roots, used once, in N2.6.5 (N2.3.3).`
   },
   sections: {
     "N2.6.1": {
