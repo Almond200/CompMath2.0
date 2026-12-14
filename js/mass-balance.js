@@ -111,7 +111,7 @@
         '<label>B <input class="tool-in mb-in" data-v="1" type="text" inputmode="text" autocomplete="off" placeholder="?"></label>' +
         '<label>C <input class="tool-in mb-in" data-v="2" type="text" inputmode="text" autocomplete="off" placeholder="?"></label>' +
         '<span class="tool-lim">positive masses up to 999: whole numbers, fractions like 3/2, or decimals</span>' +
-        '<button type="button" class="tool-btn2 mb-test">Test</button>' +
+        '<button type="button" class="hp-btn tool-btn2 mb-test">Test</button>' +
         '<button type="button" class="tool-btn mb-new">New problem</button>' +
         '<button type="button" class="tool-btn mb-view">3D view</button>' +
       '</div>' +
@@ -385,14 +385,14 @@
       if (ok) {
         out.innerHTML = "Balanced. B and C balance at D, which carries " + fstr(b) + " + " + fstr(c) + " = " + fstr(fadd(b, c)) + ", and A and C balance at E, which carries " +
           fstr(a) + " + " + fstr(c) + " = " + fstr(fadd(a, c)) + ". So AP : PD = " + ratio(fadd(b, c), a) + " and BP : PE = " + ratio(fadd(a, c), b) + "." +
-          ' <button type="button" class="tool-btn2 mb-next">Next problem</button>';
+          ' <button type="button" class="hp-btn tool-btn2 mb-next">Next problem</button>';
         return;
       }
       var msgs = [];
       if (b.n * c.d * pr.p !== c.n * b.d * pr.q) msgs.push("B and C do not balance at D: with BD : DC = " + pr.p + " : " + pr.q + ", the weights need B : C = " + pr.q + " : " + pr.p + ", the heavier weight at the nearer end.");
       if (c.n * a.d * pr.r !== a.n * c.d * pr.s) msgs.push("A and C do not balance at E: with CE : EA = " + pr.r + " : " + pr.s + ", the weights need C : A = " + pr.s + " : " + pr.r + ".");
       out.innerHTML = "It tips toward the heavy side and breaks. " + msgs.join(" ") +
-        ' <button type="button" class="tool-btn2 mb-retry">Reset and try again</button>';
+        ' <button type="button" class="hp-btn tool-btn2 mb-retry">Reset and try again</button>';
     }
 
     // ---- controls ----

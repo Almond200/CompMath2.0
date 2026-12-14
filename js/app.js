@@ -6556,8 +6556,8 @@
   }
   // Open in app and Open in AoPS under a solution's three columns (practice review, textbooks).
   function solutionLinksHtml(p, showSource = true) {
-    const ext = showSource && p.url ? `<a class="aops-btn" href="${escapeAttr(p.url)}" target="_blank" rel="noopener noreferrer">${p.urlLabel === "archive" ? "Open in archive" : "Open in AoPS"} ${uiIcon("arrow-up-right")}</a>` : "";
-    return `<div class="practice-solution-links"><a class="aops-btn" href="#/problem/${p.slug}">Open in app</a>${ext}</div>`;
+    const ext = showSource && p.url ? `<a class="hp-btn aops-btn" href="${escapeAttr(p.url)}" target="_blank" rel="noopener noreferrer">${p.urlLabel === "archive" ? "Open in archive" : "Open in AoPS"} ${uiIcon("arrow-up-right")}</a>` : "";
+    return `<div class="practice-solution-links"><a class="hp-btn aops-btn" href="#/problem/${p.slug}">Open in app</a>${ext}</div>`;
   }
   function practiceExactLabel(exact) {
     const alternativeLabel = exact?.alternatives ? (exact.format === 'sequence'
@@ -6857,8 +6857,8 @@
       </section>
       <section class="sh-section practice-question"><h3>Problem ${practiceProblemNumber(set, set.current)}${p && (!mock || finished) ? ' · ' + (finished ? `<a class="practice-prob-link" href="#/problem/${p.slug}">${escapeAttr(refShort(p.ref))}</a>` : escapeAttr(refShort(p.ref))) : ''}</h3>
         ${paper ? `${inlinePaper ? `<div class="practice-set-st" data-slug="${p.slug}" hidden><div class="prob-statement"></div></div>` : ''}
-          <div class="practice-paper"><p data-statement-fallback>${finished ? `This is Problem ${paperNum}${paperWhere === "AoPS" ? "" : ` of ${escapeAttr(p.cname)}`}, read in ${paperWhere}. ${p.solUrl ? 'Compare your answer with the official solution and mark it below.' : 'Check your answer and mark it below.'}` : `This problem is read in ${paperWhere}: open it, find Problem ${paperNum}${paperWhere === "AoPS" ? "" : ` of ${escapeAttr(p.cname)}`}, and enter your answer below. ${p.solUrl ? 'When you review, you check it against the official solution.' : 'You can check your answer during review.'}`}</p><a class="aops-btn" href="${escapeAttr(p.url)}" target="_blank" rel="noopener noreferrer">${problemSourceLabel(p)} ${uiIcon("arrow-up-right")}</a></div>`
-          : external ? `<div class="practice-paper"><p>Read Problem ${p.num} in the original paper.</p><a class="aops-btn" href="${escapeAttr(p.url)}" target="_blank" rel="noopener noreferrer">${problemSourceLabel(p)} ${uiIcon("arrow-up-right")}</a></div>`
+          <div class="practice-paper"><p data-statement-fallback>${finished ? `This is Problem ${paperNum}${paperWhere === "AoPS" ? "" : ` of ${escapeAttr(p.cname)}`}, read in ${paperWhere}. ${p.solUrl ? 'Compare your answer with the official solution and mark it below.' : 'Check your answer and mark it below.'}` : `This problem is read in ${paperWhere}: open it, find Problem ${paperNum}${paperWhere === "AoPS" ? "" : ` of ${escapeAttr(p.cname)}`}, and enter your answer below. ${p.solUrl ? 'When you review, you check it against the official solution.' : 'You can check your answer during review.'}`}</p><a class="hp-btn aops-btn" href="${escapeAttr(p.url)}" target="_blank" rel="noopener noreferrer">${problemSourceLabel(p)} ${uiIcon("arrow-up-right")}</a></div>`
+          : external ? `<div class="practice-paper"><p>Read Problem ${p.num} in the original paper.</p><a class="hp-btn aops-btn" href="${escapeAttr(p.url)}" target="_blank" rel="noopener noreferrer">${problemSourceLabel(p)} ${uiIcon("arrow-up-right")}</a></div>`
           : p ? `<div class="practice-set-st" data-slug="${p.slug}"><div class="prob-statement">Loading statement…</div></div>` : '<p>This problem is no longer available in the current database.</p>'}
         ${finished ? `</section><section class="sh-section practice-review detail"><h3>${voidNote ? "Voided" : "Your answer"}</h3>
           ${voidNote ? '' : typedAnswer ? (set.answers[slug] ? `<p class="practice-submitted">${paper ? escapeAttr(set.answers[slug]) : exactAnswerHtml(set.answers[slug], exact)}</p>` : '') : practiceAnswerChoices(set, slug, true)}
@@ -7400,7 +7400,7 @@
         return window.MATH_STATEMENTS?.[p.slug] ? "ready" : paper;
       },
       paperPrompt: p => `<div class="practice-paper"><p>Read ${p.num ? "Problem " + p.num : "the problem"} in the original source.</p>
-        <a class="aops-btn" href="${escapeAttr(p.url)}" target="_blank" rel="noopener noreferrer">${problemSourceLabel(p)} ${uiIcon("arrow-up-right")}</a></div>`,
+        <a class="hp-btn aops-btn" href="${escapeAttr(p.url)}" target="_blank" rel="noopener noreferrer">${problemSourceLabel(p)} ${uiIcon("arrow-up-right")}</a></div>`,
       reviewResults: practiceResultsHtml, reviewRow: practiceResultRow, reviewActions: practiceReviewActionsHtml,
       answerBreakdown,
       reviewInsights: (outcomes, counts, href, breakdown) => practiceInsightsHtml({marks:{}},outcomes,counts,href,breakdown),
@@ -8220,7 +8220,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
     return `<div class="mk">
         <div class="mk-row">
           <input class="mk-input" type="text" inputmode="none" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" aria-label="Your answer" placeholder="Your answer" maxlength="120" value="${escapeAttr(mkShow(value || ""))}">
-          <button type="button" class="mk-submit">Check</button>
+          <button type="button" class="hp-btn mk-submit">Check</button>
         </div>
         <div class="mk-pop">
           <div class="mk-top"><div class="mk-preview" aria-live="polite"></div><button type="button" class="mk-key mk-clear" data-mk="clear">Clear</button></div>
@@ -11484,7 +11484,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
       /^ARML/.test(p.fam) ? `The contest's official booklet, open at the Individual round's solutions${p.num ? `; this is problem I-${p.num}` : ""}.` :
       officialSolutionNote(p);
     return `<p class="chain-strategy chain-official">
-      <a class="aops-btn" href="${escapeAttr(p.solUrl)}" target="_blank" rel="noopener noreferrer"${noteId ? ` aria-describedby="${noteId}"` : ""}>${label} <span aria-hidden="true">${uiIcon("arrow-up-right")}</span></a>
+      <a class="hp-btn aops-btn" href="${escapeAttr(p.solUrl)}" target="_blank" rel="noopener noreferrer"${noteId ? ` aria-describedby="${noteId}"` : ""}>${label} <span aria-hidden="true">${uiIcon("arrow-up-right")}</span></a>
       <span class="chain-official-note"${noteId ? ` id="${noteId}"` : ""}>${note}</span></p>`;
   }
   function chainInnerHtml(p, afterChain = "", {includeStudy = true, includeOfficial = false, gradingNote = ""} = {}) {
@@ -11625,7 +11625,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
 
         </section>` : ""}
         <p class="prob-note" data-statement-fallback>${p.sourceMirror ? `The round's original paper is hosted by an external archive${p.num ? `; this is problem ${p.num}` : ""}.` : p.urlLabel === "archive" ? (/^ARML/.test(p.fam) ? `The statement is in the contest's official booklet, open at the Individual round${p.num ? `; this is problem I-${p.num}` : ""}.` : `The statement is in the round's official paper, as one PDF${p.num ? `; this is problem ${p.num}` : ""}.`) : "&copy; Mathematical Association of America"}</p>
-        ${p.url ? `<a class="aops-btn" href="${escapeAttr(p.url)}" target="_blank" rel="noopener noreferrer">${problemSourceLabel(p)} <span aria-hidden="true">${uiIcon("arrow-up-right")}</span></a>` : ""}
+        ${p.url ? `<a class="hp-btn aops-btn" href="${escapeAttr(p.url)}" target="_blank" rel="noopener noreferrer">${problemSourceLabel(p)} <span aria-hidden="true">${uiIcon("arrow-up-right")}</span></a>` : ""}
         ${chainHtml}
         ${SOLUTION_YEARS.has(String(p.year)) ? `<section class="prob-chain prob-solution${pv ? " pv-sol" : ""}"${pv ? "" : ` id="prob-sol"`} data-slug="${p.slug}" hidden>
           <h4>Solution</h4>
@@ -13482,14 +13482,6 @@ The book remembers the last lesson you opened, in this browser, and the contents
       panel.hidden = !panel.hidden;
       rememberSolution(sol.dataset.target, !panel.hidden);
       sol.textContent = panel.hidden ? "Show solution" : "Hide solution";
-      return;
-    }
-    const lmore = e.target.closest(".list-more");
-    if (lmore) {
-      const grid = document.getElementById(lmore.dataset.target);
-      const collapsed = grid.classList.toggle("is-collapsed");
-      lmore.textContent = collapsed ? lmore.dataset.more : lmore.dataset.less;
-      lmore.setAttribute("aria-expanded", collapsed ? "false" : "true");
       return;
     }
     const tag = e.target.closest(".tag");
