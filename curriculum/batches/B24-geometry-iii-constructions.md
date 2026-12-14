@@ -21,3 +21,4 @@ G3.4–6 compare transformations, trigonometry and coordinates. G3.7–10 move b
 ## Status
 
 - G3.1 written and verified in preview. See [packet](../packets/G3.1.md).
+- G3.2 written and verified in preview. See [packet](../packets/G3.2.md).
