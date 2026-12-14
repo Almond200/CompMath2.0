@@ -18,15 +18,16 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
 | Codex | Geometry III from G3.2 onward, including figures, verification and the volume review | `codex/geometry-iii` (held draft) | 2026-12-14 | Waiting for owner review of the [revised plan](curriculum/G3-ARCHITECTURE.md). Drafting is paused. After approval, compare the [G3.2 draft](https://github.com/Almond200/CompMath2.0/blob/bc0c4be9/js/data/curriculum/geometry-3/g3.02.js) with the new specification on a fresh branch from `main`. |
-| Claude | Number Theory II: N2.10 and N2.11, then a review and finish of the whole volume | `claude/n2-chapters-10-11` | 2026-12-13 | In progress. N2.1 to N2.9 are on `main`. |
+| Claude | Number Theory II: a light finish of the whole volume (checks, wrong keys, hints, formatting), then its front and back matter and review if the owner wants them | `claude/channel-1` | 2026-12-13 | N2.10 is on `main`; N2.11 is written, pull request open, waiting on the owner. The finish has not started. |
 | Claude | App interface requests from the owner: buttons, the textbook chapter sidebar, Reset textbook | `claude/channel-1` | 2026-12-12 | In progress as the owner asks. The latest work merged in PR #567. |
-| Claude | This file, and pointers to it from the rule files | `claude/channel-1` | 2026-12-14 | Pull request open, waiting on the owner. |
+| Claude | Catch `main` up with `codex/geometry-iii`: carry over its N2.2.3 phone fix. Its Dec 13 G3.2 draft is not merged, because the owner keeps only the newest G3 plan (owner, 2026-12-14) | `claude/g3-catch-up` | 2026-12-14 | Pull request open, waiting on the owner. |
 
 ## Finished
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
 | Codex | Geometry III [G3.1 preview](curriculum/packets/G3.1.md), G2 boundary audit, 12-chapter plan with 81 sections, [pilot plans](curriculum/G3-PILOTS.md) and [24 competition checks](curriculum/G3-STRESS-TESTS.md) | [#565](https://github.com/Almond200/CompMath2.0/pull/565), [#566](https://github.com/Almond200/CompMath2.0/pull/566) | 2026-12-14 |
+| Claude | This file, and pointers to it from the rule files | #568 | 2026-12-14 |
 | Claude | Content review of Algebra II and Combinatorics II, repeated issues fixed in every book, hints checked, a diagram for every visual problem (125) | #560, #562, #563, #567 | 2026-12-14 |
 | Claude | Number Theory II, N2.1 to N2.9 | #543, #544, #559 | 2026-12-13 |
 | Claude | Geometry II, Algebra II, Combinatorics & Probability II | earlier PRs (CHANGELOG) | 2026-12-12 |

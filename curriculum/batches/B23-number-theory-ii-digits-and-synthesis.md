@@ -42,4 +42,4 @@ Problems with a visual element get a figure (the owner's rule of 2026-12-12): in
 | Chapter | Stage | Notes |
 |---|---|---|
 | N2.10 | S4 | Written and verified 2026-12-13 ([packet](../packets/N2.10.md)): 15 Examples, 7 Checkpoints, 22 Practice, 10 Review, 6 Challenge, 3 figures, 47 values verified. No answer key was wrong. |
-| N2.11 | S0 | Next. |
+| N2.11 | S4 | Written and verified 2026-12-14 ([packet](../packets/N2.11.md)): 15 Examples, 6 Checkpoints, 20 Practice, 10 Review, 6 Challenge, 1 figure, 50 values verified. No answer key was wrong. One problem was left out because its stored statement does not match its key (2026 HMMT February Algebra and Number Theory 5; see the packet). |
