@@ -357,7 +357,12 @@ A question about which exponents work becomes a question about one residue class
       kind: "practice", slug: "2019-mbmt-upper-number-theory-7",
       answer: "17", prompt: "Enter the number.",
       solution: String.raw`Modulo $31$: $6^2=36\equiv5$ and $6^3\equiv30\equiv-1$, so $\operatorname{ord}(6)=6$; $5^3=125\equiv1$, so $\operatorname{ord}(5)=3$. The expression depends only on $k\bmod6$. For $k=1,\dots,6$:
-$$6^k\equiv6,5,-1,-6,-5,1,\qquad 5^k\equiv5,25,1,5,25,1,$$
+
+$$\begin{aligned}
+6^k&\equiv6,5,-1,-6,-5,1,\\
+5^k&\equiv5,25,1,5,25,1,
+\end{aligned}$$
+
 so $6^k+2\cdot5^k-1\equiv15,\ 54\equiv23,\ 0,\ 3,\ 44\equiv13,\ 2$. Only $k\equiv3\pmod6$ works. In $1\le k\le100$: $k=3,9,\dots,99$, that is $17$ values.`
     },
     "p-pumac18": {
