@@ -125,6 +125,8 @@ Cross-volume repeats are intended where the objective changes; G1.6/G2.8.1 and C
 
 ## 3. Decisions (owner, 2026-11-27)
 
+**Update to D2 (2026-12-14).** The owner assigned Geometry III to Codex, including the supporting files, verification and volume review. The earlier single-author notes describe the arrangement before this assignment.
+
 All twelve decisions are made. Each now governs the work; AUTHORING-STANDARD.md and TECHNICAL-CHANGES.md apply them.
 
 | # | Decision |
