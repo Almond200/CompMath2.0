@@ -1,5 +1,7 @@
 # Changelog
 
+**Geometry III second review.** The [81-section proposal](curriculum/G3-ARCHITECTURE.md) adds contact reconstruction, nonregular polygons, rotating enclosures and symmetric constraints. [Lesson pilots](curriculum/G3-PILOTS.md) separate mathematical depth from independent choice. G3.1 adds two problems and four diagrams and clarifies equality in the Fermat construction. Later chapters remain plans.
+
 **Geometry III plan expanded after independent review.** The [updated architecture](curriculum/G3-ARCHITECTURE.md) separates affine and complex geometry and introduces geometric optimization before spatial reconstruction. Updated the shelf, tracker and dependency checks for 12 chapters and 75 sections. Five more [competition checks](curriculum/G3-STRESS-TESTS.md#testing-the-expanded-plan) test the proposed changes. Chapter drafting remains paused.
 
 **Geometry III architecture proposed for review (2026-12-14).** [CR-11](curriculum/G3-ARCHITECTURE.md) revises ten specifications against the completed G2, maps 55 section dependencies and records 15 competition checks. G3.1 delays the opening choices, compares constructions, adds three independent Practice problems and expands the proof of attainment. All 43 graded items and 32 figures passed the chapter checks. No additional chapter is included.

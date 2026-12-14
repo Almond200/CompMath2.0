@@ -150,6 +150,18 @@ draw("joined","A single path of length fifteen",
      "Translation and reflection carry the segment $QB$ to $PT$.",
      dict(A=A,B=B,H=H,K=K,P=P,Q=Q,T=T,U=(9,0)),"AH HK KB","APT","QB","TU",
      right="AHK BKH TUK",ticks="PQ,UK")
+X=(3,0)
+assert close(P[0],15/4) and P[0]>X[0]
+draw("limit","A restricted part of the line","Only the heavy segment is available to $P$.",
+     dict(A=A,B=B,H=H,K=K,X=X),"AH HK KB","HX",right="AHK BKH",
+     lengths=[("AH","5",-1),("KB","7",-1),("HX","3",1)])
+P=(.5,0)
+Y=meet(T,X,A,P)
+assert 0<Y[1]<5 and 0<Y[0]<P[0] and close(dist(T,Y),dist(T,X)+dist(X,Y))
+assert dist(A,X)+dist(X,T)<dist(A,P)+dist(P,T)
+draw("shorter","Comparing two paths through the line",
+     "Extend $TX$ to $Y$ on the longer path.",dict(A=A,P=P,T=T,X=X,Y=Y),
+     "APT","AXT","","XY PX",width=420)
 A,B,T,P,U=(0,3),(8,1),(8,-1),(2,0),(4,0)
 assert close(meet(A,T,P,U)[0],6)
 draw("wall","A straight path missing the allowed interval",
@@ -222,4 +234,20 @@ draw("rays","Two rays and the opposite of the first ray",
 draw("lines","Four lines through a common point",
      r"The horizontal line is $l$. The lines $m$ and $n$ have points $M$ and $N$. The line $k$ has point $K$.",
      dict(O=O,M=deg(133),N=deg(85),K=deg(175),L=(1,0)),"OL OM","ON","OK",right="NOK")
+# A mixed review problem. No auxiliary circle or radii in the question.
+A,B,C=(0,0),(20,0),(14.4,19.2)
+D,E=foot(C,A,B),foot(B,A,C)
+F,G=lerp(A,D,.5),lerp(A,E,.5)
+N=lerp(D,E,.5)
+X=meet(B,C,N,add(N,rotate(sub(E,D),A,90)))
+assert close(dist(F,G),6) and close(dist(B,C),20) and close(dist(X,N),8)
+assert all(on_circle(X,10,p) for p in (B,C,D,E))
+draw("pair","Two midpoints and an intersection",
+     "The marked pairs of segments have equal lengths.",
+     dict(A=A,B=B,C=C,D=D,E=E,F=F,G=G,X=X,N=N),"ABCA CD BE DE FG XN",
+     right="CDA BEA XND",ticks="AF,FD AG,GE")
+draw("pair-circle","The center lies on two known lines",
+     r"The perpendicular from $X$ to the chord meets it at $N$.",
+     dict(B=B,C=C,D=D,E=E,N=N,X=X),"BC CD DB BE EC","DXE","DE","XN",
+     circles=[(X,10,"aux")],right="CDB BEC XND")
 book.write()

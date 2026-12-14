@@ -23,6 +23,13 @@ def dependencies():
     assert [ch["id"] for ch in g3["chapters"]] == [f"G3.{i}" for i in range(1,13)]
     mapped = re.findall(r"^\| \[(G3\.\d+\.\d+)\]", course, re.M)
     assert mapped == [s["id"] for ch in g3["chapters"] for s in ch["sections"]]
+    # These sections are extensions or second-pass material in the prerequisite books.
+    extensions = {
+        "A2.10.7", "A2.10.8", "A2.13.6", "A2.21.6", "A2.21.7",
+        "G2.5.6", "G2.8.6", "G2.9.6", "G2.9.7", "G2.10.6", "G2.11.7",
+        "G2.11.8", "G2.12.6", "G2.14.6", "G2.14.7", "G3.1.6",
+    }
+    assert extensions <= sections.keys()
     seen = set()
     for file in sorted((CUR / "books/geometry-3").glob("G3.*.md")):
         rows = re.findall(r"^### (G3\.\d+\.\d+) (.+)\n\n\*\*Builds on\*\* (.+)\.$", file.read_text(), re.M)
@@ -41,12 +48,12 @@ def dependencies():
                 for k in range(int(number), last + 1):
                     need = f"{chapter}.{k}"
                     assert need in sections, (sid, need)
-                    assert need not in {"G2.9.6", "G2.14.6"}, (sid, need)
+                    assert need not in extensions, (sid, need)
                     if need.startswith("G3."):
-                        assert need in seen and need != "G3.1.6", (sid, need)
+                        assert need in seen, (sid, need)
             seen.add(sid)
     assert seen == set(mapped) and len(mapped) == len(seen)
-    print(len(seen), "section prerequisites match, with no forward G3 edges or required G3.1.6")
+    print(len(seen), "section prerequisites match, with no forward G3 edges or required second-pass sections")
 
 
 keys = live_keys()
@@ -424,6 +431,123 @@ def expanded_plan():
     assert 0<radius<2 and simplify((6-radius)+(4-radius)-b-radius*sqrt(2))==0
 
 
+
+
+def pilot_cases():
+    # The same divided chord and cevian length with and without a bisector.
+    b,c,d = Matrix([0,0]), Matrix([9,0]), Matrix([4,0])
+    m = Matrix([F(9,2),-3*sqrt(7)/2])
+    for point,answer in [(m,36),(Matrix([4,-4]),32)]:
+        a = d + F(5,4)*(d-point)
+        assert norm2(a-d)==25 and norm2(d-point)==16
+        assert norm2(point-b)==answer
+        assert (25*norm2(a-b)==16*norm2(a-c)) == (point==m)
+        assert Matrix([[*p,norm2(p),1] for p in (a,b,c,point)]).det()==0
+
+    # Ordered pedal locus, linked circles and two different rotation-scales.
+    r2 = symbols("r2", nonnegative=True)
+    assert set(solve((16-r2)**2-(64*F(1,8))**2, r2))=={8,24}
+    a,b,c = Matrix([0,0]),Matrix([6,0]),Matrix([0,8])
+    d,e,f = Matrix([3,4]),Matrix([0,4]),Matrix([2,0])
+    m = Matrix([F(32,13),F(48,13)])
+    for u,v,w in ((a,e,f),(b,f,d),(c,d,e)):
+        assert cross(v-u,w-u)!=0
+        assert Matrix([[*p,norm2(p),1] for p in (u,v,w,m)]).det()==0
+    a,b,c,d = 1,2*I,3*I,-6
+    assert (3*I*a,3*I*b)==(c,d) and (2*I*a,2*I*c)==(b,d)
+    z,u,v = symbols("z u v")
+    def half_turn(center, point):
+        return 2*center-point
+    assert half_turn(v,half_turn(u,z))-z == 2*(v-u)
+
+    # Secant polar, reflection of an interior intersection, transverse inversion.
+    p,q = F(10),F(5,2)
+    assert p*q==25 and (p+5)*(q-5)/((p-5)*(q+5))==-1
+    z = F(1,2)
+    reflected = 1+I-I*z.conjugate()
+    assert reflected==1+I/2 and reflected!=1+I-I/z
+    image = Matrix([F(1,2), F(1,4)])
+    point = image/norm2(image)
+    assert norm2(point)==2*point[0]==4*point[1]==F(16,5)
+
+    # Contact switch. The circumcenter is feasible inside the triangle for t>2.
+    t = symbols("t", positive=True)
+    h = (t**2-4)/(2*t)
+    assert factor((t-h)**2-4-h**2)==0
+    assert factor(1-h/t-(t**2+4)/(2*t**2))==0
+    assert factor(h.subs(t,t+2)).is_positive
+    # Face-valid but impossible. A 2-2 split with two skew edges.
+    gram = Matrix(3,3,lambda i,j: 1 if i==j else -F(3,4))
+    assert gram.det()==-F(49,32) and sum(gram)==-F(3,2)
+    u,v,w = Matrix([4,0,0]), Matrix([3*sqrt(3),3,0]), Matrix([0,0,3])
+    assert norm2(v)==36 and (u/2).cross(v/2).norm()==3
+    assert Matrix.hstack(u,v,w).det()/6==6
+    assert 5/sqrt(2)<F(18,5)<1+2*sqrt(2)<4
+
+
+def revision_checks():
+    # G3.3.8. Unknown disk in the first quadrant, both external branches.
+    t = symbols("t", positive=True)
+    radii = solve(2*(t-4)**2-(t+1)**2, t)
+    assert len(radii) == 2 and all(simplify(sqrt(2)*abs(r-4)-r-1) == 0 for r in radii)
+    assert [r for r in radii if 2*r <= 10] == [9-5*sqrt(2)]
+
+    # G3.5.6. Closed, simple paths with the same edges but different areas.
+    e = [Matrix(p) for p in [(4,0), (0,3), (-2,-1), (-2,1), (0,-3)]]
+    assert sum(e, Matrix([0,0])) == Matrix([0,0])
+    def double_area(edges):
+        return sum(cross(a,b) for a,b in combinations(edges,2))
+    assert double_area(e) == 20
+    e[2],e[3] = e[3],e[2]
+    assert double_area(e) == 28
+
+    # G3.10.6. With t=tan(theta) in [0,1], the long projection controls.
+    for a,b,minimum in [(4,1,F(25,2)),(3,2,9)]:
+        gap = ((a+b*t)**2-minimum*(1+t*t)).expand()
+        assert gap.coeff(t,2)<0
+        assert min(gap.subs(t,0),gap.subs(t,1)) == 0
+
+    # 2024 AIME I 9. Both perpendicular rays must hit the hyperbola.
+    bd2 = 4/(F(1,20)-t/24)*(1+t)
+    assert factor(bd2-480-480*(6*t-5)/(6-5*t)) == 0
+    assert (F(1,20)-1/(24*t)).subs(t,F(5,6)) == 0
+    check("2024-aime-i-9", bd2.subs(t,F(5,6)))
+
+    # 10. Solve for the tangents and the other intersection independently.
+    a,b,c = Matrix([0,0]),Matrix([5,0]),Matrix([F(22,5),12*sqrt(14)/5])
+    assert norm2(c)==100 and norm2(b-c)==81
+    rows = Matrix.hstack(b,c).T
+    o = rows.inv()*Matrix([norm2(b),norm2(c)])/2
+    d = Matrix.hstack(b-o,c-o).T.inv()*Matrix([b.dot(b-o),c.dot(c-o)])
+    lam = simplify(2*d.dot(o)/norm2(d))
+    assert 0<lam<1
+    p = lam*d
+    assert norm2(p-o)==norm2(o) and norm2(p-c)==4*norm2(p-b)
+    check("2024-aime-i-10", sum(sqrt(norm2(p)).as_numer_denom()))
+
+    # 14. Equal opposite pairs. Check all four congruent faces and distances.
+    a,b,c,d = [Matrix([4*i,F(5,2)*j,2*i*j]) for i,j in product([1,-1], repeat=2)]
+    volume = abs(Matrix.hstack(b-a,c-a,d-a).det())/6
+    assert volume == F(160,3) and a+b+c+d==Matrix.zeros(3,1)
+    for x,y,z in combinations([a,b,c,d],3):
+        assert sorted([norm2(x-y),norm2(y-z),norm2(z-x)])==[41,80,89]
+        n = (x-y).cross(z-y)
+        r = simplify(abs(n.dot(y))/sqrt(norm2(n)))
+        assert r==20*sqrt(21)/63 and norm2(n)==4*36*21
+    m,q = (r/sqrt(21)).as_numer_denom()
+    check("2024-aime-i-14", m+21+q)
+
+    # 15. Factor at the certified endpoint. All three roots must be positive.
+    s = symbols("s")
+    f = t**3-s*t**2+27*t-23
+    top = F(39,4)
+    assert factor(f-(t-2)**2*(t-F(23,4))+(s-top)*t**2)==0
+    assert F(23,4)**3>23
+    radius2 = (top**2-54)/4
+    assert radius2 == (2**2+2**2+F(23,4)**2)/4
+    check("2024-aime-i-15", sum(radius2.as_numer_denom()))
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
@@ -434,5 +558,7 @@ if __name__ == "__main__":
     inversion_and_space()
     second_pass()
     expanded_plan()
-    assert len(tested)==20
+    pilot_cases()
+    revision_checks()
+    assert len(tested)==24
     print(len(tested),"archive problems checked, including all four PUMaC placements and both division keys")

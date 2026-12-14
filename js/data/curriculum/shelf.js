@@ -2109,7 +2109,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "G3.2.7",
-       "title": "Choosing a directional or cevian representation"
+       "title": "Cevian products and reconstruction"
       }
      ]
     },
@@ -2124,7 +2124,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "G3.3.2",
-       "title": "Radical centers and coaxial families"
+       "title": "Radical centers and exceptional configurations"
       },
       {
        "id": "G3.3.3",
@@ -2144,6 +2144,14 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "G3.3.7",
+       "title": "Coaxial families and prescribed constraints"
+      },
+      {
+       "id": "G3.3.8",
+       "title": "Reconstructing a circle from contacts"
+      },
+      {
+       "id": "G3.3.9",
        "title": "Choosing the circles"
       }
      ]
@@ -2202,7 +2210,11 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "G3.5.5",
-       "title": "Closure and polygon constraints"
+       "title": "Scale and angle closure in linked triangles"
+      },
+      {
+       "id": "G3.5.6",
+       "title": "Nonregular polygons from prescribed directions"
       }
      ]
     },
@@ -2353,18 +2365,30 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "G3.10.3",
-       "title": "Supporting lines and an enclosing circle"
+       "title": "Existence of a smallest enclosing disk"
       },
       {
        "id": "G3.10.4",
-       "title": "Inscribed figures and active constraints"
+       "title": "Determining contacts and proving minimality"
       },
       {
        "id": "G3.10.5",
-       "title": "Area bounds with a moving direction"
+       "title": "Inscribed figures and active constraints"
       },
       {
        "id": "G3.10.6",
+       "title": "Directional width and rotating enclosures"
+      },
+      {
+       "id": "G3.10.7",
+       "title": "Area bounds with moving vertices"
+      },
+      {
+       "id": "G3.10.8",
+       "title": "Symmetric constraints and repeated roots"
+      },
+      {
+       "id": "G3.10.9",
        "title": "Competing extrema and missing endpoints"
       }
      ]

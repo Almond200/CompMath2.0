@@ -191,6 +191,8 @@ Geometry II builds a toolkit and shows what each tool can do. Geometry III devel
 
 **Transfer.** Begin with an obstruction, ask for a prediction and derive the new relationship. After a direct application change a hypothesis, then remove the method cue and revisit the decision later with a different target. Record whether G2 already suffices, a new result is needed or distinct G3 methods compete. Use the [G3 assessment roles](G3-ARCHITECTURE.md#chapter-acceptance--both-tests-must-pass) to track Mixed items in the packet without revealing a technique to the reader.
 
+**Evidence in the packet.** For a direct task and a later unlabeled one, record the earliest sufficient tools and any cue that disclosed the key step. Use the [G3 reasoning rubric](G3-PILOTS.md#reading-the-work) to distinguish selection, derivation, validity and transfer. Give full credit for a sound short solution from G2. If it bypasses the new claim, use another task to assess that claim. Keep student observations separate from author predictions and automated answer checks.
+
 **Example of the progression.** G2.12 explains how a rotation joins separated lengths. In G3.1.4, decide which length to keep fixed and which two endpoints must coincide. Both senses of a turn can produce an equilateral triangle. Only one produces the chosen correspondence. Then check whether cyclicity supplies an even shorter route. In G3.1.5, the problem gives no instruction to rotate and a different representation may win.
 
 **Chapter review.** Record two answers in the authoring packet, with a specific example or problem for each.

@@ -169,7 +169,7 @@ One construction produced a new triangle and the other a straight line. Predict 
 
 ### Practice
 
-For each problem, write down two possible first moves and predict the next equation each would give you. Choose one, then solve. When you read the solution, check whether the other route really would have been longer.
+For the first two problems, write down two possible first moves and predict the next equation each would give you. Choose one, then solve. When you read the solution, check whether the other route really would have been longer.
 
 {{item:p-slide}}
 
@@ -179,7 +179,11 @@ For each problem, write down two possible first moves and predict the next equat
 
 {{item:p-exterior}}
 
-{{item:p-tracks}}`
+{{item:p-tracks}}
+
+{{item:p-limit}}
+
+Before moving on, compare the last two problems. In each, mark the point where the straight path would touch the line. What did you have to prove after finding that point?`
     },
     "G3.1.6": {
       body: String.raw`### Second-pass extension
@@ -255,7 +259,9 @@ Consequently $QK=PB$ and the order is $C,P,Q,K$. Now we have equality:
 
 $$PA+PB+PC=PQ+QK+CP=CK.$$
 
-The rays $PA,PB$ make a $120^\circ$ angle. Each makes $60^\circ$ with $PK$ by the inscribed angle theorem, hence $120^\circ$ with its opposite ray $PC$. Conversely any equality point must lie on $CK$. It cannot be $A$ or $B$ since the line crosses $AB$ at $T$. Therefore $PQ$ and $QK$ are both nonzero. Undoing the turn at $Q$ gives $\angle APB=120^\circ$, so the point must be on the same arc, at this unique second intersection.
+The rays $PA,PB$ make a $120^\circ$ angle. Each makes $60^\circ$ with $PK$ by the inscribed angle theorem, hence $120^\circ$ with its opposite ray $PC$.
+
+Could another point give equality? It would have to lie on $CK$, and inside or on the triangle, hence on $CT$. It cannot be $A$ or $B$ because $CK$ crosses $AB$ at the interior point $T$. Thus $PQ$ and $QK$ are nonzero. Undoing the turn at $Q$ gives $\angle APB=120^\circ$. This argument uses only $P,Q,K$ in order and still works if $P=C$. That case would give $\angle ACB=120^\circ$, excluded here since all three angles are strictly smaller. Nor can $P=T$, where $A,T,B$ are collinear. Our point must therefore lie on the same arc, at the unique second intersection.
 
 ### When a vertex wins
 
@@ -266,7 +272,9 @@ PB+PC &\ge AB+AC-p\cdot(u+v),\\
 \lVert u+v\rVert^2 &=2+2\cos A\le1.
 \end{aligned}$$
 
-So the saving in $PB+PC$ cannot exceed $PA$. At $A$ equality holds. This argument even covers points outside the triangle. At $A=120^\circ$ the enlarged angle at $A$ reaches $180^\circ$. The line $CK$ now passes through $A$ itself. If it is $C$ that reaches $120^\circ$, the second intersection is $C$. These are the two ways our interior construction can reach the boundary.
+So the saving in $PB+PC$ cannot exceed $PA$. At $A$ equality holds. Could it hold elsewhere, even when $\angle A=120^\circ$? Both projections would have to be exact. That puts $P$ on both lines $AB$ and $AC$, whose only common point is $A$. This argument even covers points outside the triangle.
+
+At $A=120^\circ$ the enlarged angle at $A$ reaches $180^\circ$. The line $CK$ now passes through $A$ itself. By symmetry it passes through $B$ when $\angle B=120^\circ$. If it is $C$ that reaches $120^\circ$, the second intersection is $C$. These are the two ways our interior construction can reach the boundary.
 
 {{item:ex-min}}
 
@@ -549,6 +557,27 @@ Now the given sum says $AP+PT=AT$. Equality forces $P$ to be the crossing of $AT
 
 There is a short algebraic check. Let $s=AP$ and let $x$ be the signed coordinate of $P$ from $H$. Subtract $s^2=x^2+25$ and $(15-s)^2=(9-x)^2+49$ to get $3x=5s-20$. Substitution gives $(4s-25)^2=0$. The repeated root gives the same unique length. The geometric route explains why there is only one solution as soon as we see that $AT=15$.`
     },
+    "p-limit": {
+      kind: "practice", answer: "sqrt(34)+sqrt(85)",
+      problem: String.raw`The feet $H,K$ of $A,B$ on a line are $13$ apart. The points $A,B$ are on the same side, with $AH=5$ and $BK=7$. This time $P$ must lie on the segment from $H$ to $X$, where $X$ is on $HK$ and $HX=3$. Point $Q$ is anywhere on the line with $PQ=4$. What is the least possible value of $AP+BQ$? Justify where it occurs.
+
+{{fig:limit}}`,
+      solution: String.raw`Would $15$ still work in {{ref:fig:limit}}? Measure from $H$ toward $K$. If $Q$ is behind $P$, the two horizontal distances alone total $17$. If $Q$ is ahead, slide $B$ back by $4$ and reflect it to $T$, as in {{ref:fig:joined}}. Then $BQ=PT$. The segment $AT$ crosses the line at distance $9\cdot5/12=15/4$ from $H$, beyond $X$. The lower bound $15$ survives, but equality is impossible.
+
+We still need to prove that the best choice is $X$. For any $P$ before $X$, the segment from $P$ to the crossing of $AT$ passes through $X$. So $X$ lies inside triangle $APT$. Extend $TX$ through $X$ to meet $AP$ at $Y$ as in {{ref:fig:shorter}}.
+
+{{fig:shorter}}
+
+Two triangle inequalities give
+
+$$\begin{aligned}
+AX+XT&<AY+YX+XT\\
+&=AY+YT\\
+&<AY+YP+PT=AP+PT.
+\end{aligned}$$
+
+Thus take $P=X$ and $Q$ four units ahead of $X$. The lengths are $\sqrt{3^2+5^2}$ and $\sqrt{6^2+7^2}$. Their sum $\sqrt{34}+\sqrt{85}$ is below $17$, so this placement beats every choice in the other direction too.`
+    },
     "p-altitude": {
       kind: "practice", slug: "2016-amc-12b-17", prompt: "Enter the letter of your choice.", answer: "D",
       solution: String.raw`Subtracting squares gives $BH=2$, $CH=6$, $AH=3\sqrt5$. The two angle bisectors split the same altitude. In $ABH$ we have $AQ:QH=7:2$, while in $ACH$ we have $AP:PH=9:6$. Thus $P$ lies above $Q$ and
@@ -627,6 +656,19 @@ As a check, a cosine-law computation uses sides $3,4$ and included angle $150^\c
 $$D=A+\frac{12}{5}(3,4)=(36/5,63/5).$$
 
 Thus $E=(36/5,0)$ lies beyond $B$. Since $DB=13$, the reduced ratio is $63/65$. Its numerator and denominator sum to $128$, choice B.`
+    },
+    "r-pair": {
+      kind: "practice", answer: "48",
+      problem: String.raw`In acute triangle $ABC$, the perpendiculars from $C$ to $AB$ and from $B$ to $AC$ have feet $D$ and $E$, respectively. Let $F,G$ be the midpoints of $AD,AE$, and let $N$ be the midpoint of $DE$. The perpendicular bisector of $DE$ meets $BC$ at a single point $X$. Given $FG=6$ and $BC=20$, find the area of triangle $DXE$.
+
+{{fig:pair}}`,
+      solution: String.raw`In {{ref:fig:pair}} the midpoints give $FG\parallel DE$ and $DE=2FG=12$. That gives the base. Extending the parallel tells us little about the height. Why was the full length $BC$ supplied?
+
+The right angles at $D$ and $E$ put them on the circle with diameter $BC$. Its center lies on both $BC$ and the perpendicular bisector of its chord $DE$. The problem has already located that center for us. It is $X$.
+
+{{fig:pair-circle}}
+
+In {{ref:fig:pair-circle}}, $XD=XE=10$. The foot $N$ from $X$ bisects the chord, so $XN=\sqrt{10^2-6^2}=8$. The area is $12\cdot8/2=48$. Had we started with the circle we would still have needed the midpoints to find the chord length.`
     },
     "r-medians": {
       kind: "practice", slug: "1982-ahsme-21", prompt: "Enter the letter of your choice.", answer: "E",
@@ -740,6 +782,6 @@ $$UH=\frac{56+36-64}{2\sqrt{56}}
 This lies between $0$ and $UW$. Therefore $PQ^2=4(36-UH^2)=130$. Since $2<\sqrt{56}<14$, the transformed circles meet twice. The other intersection really does give a distinct $Q$, and the half-turn recovers $R$ on the original circle.`
     }
   },
-  review: { title: "Review Problems", items: ["r-perimeter","r-square","r-corner","r-extend","r-project","r-medians","r-cross","r-trapezoid","r-three","r-units","r-oblique","r-altitudes"] },
+  review: { title: "Review Problems", items: ["r-perimeter","r-square","r-corner","r-extend","r-project","r-medians","r-cross","r-trapezoid","r-pair","r-three","r-units","r-oblique","r-altitudes"] },
   challenge: { title: "Challenge Problems", items: ["h-products","h-second","h-squares","h-isosceles","h-third","h-chords"] }
 };

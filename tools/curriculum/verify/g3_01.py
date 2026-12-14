@@ -121,6 +121,11 @@ for step in (-4,4):
             paths.add((pos,pos+step,u))
 assert paths=={(F(15,4),F(31,4),F(25,4))}
 V["p-tracks"]=sum(u*(15-u) for _,_,u in paths)
+# Over 0 <= HP <= 3, the derivative of the forward sum is strictly negative
+# using that t/sqrt(t^2+h^2) increases for t >= 0. Reverse order is >= 17.
+assert 3/sqrt(34) < 6/sqrt(85)
+V["p-limit"]=Matrix([3,5]).norm()+Matrix([13-3-4,7]).norm()
+assert 15<V["p-limit"]<17
 # Intersect AH with lines from B, C in directions given by sums of unit vectors.
 h=sqrt(49-4)
 V["p-altitude"]=simplify(6*(h/9)/(1+F(6,9))-2*(h/7)/(1+F(2,7)))
@@ -172,6 +177,15 @@ L["1991-ahsme-19"]=("B",128)
 t=unique((4+x*x)/9+(1+x*x)/9-1)
 V["r-medians"]=sqrt(1+t*t/4)
 L["1982-ahsme-21"]=("E",sqrt(6)/2)
+# In the coordinates of the two projections, solve for X on BC directly.
+a,b,c=Matrix([0,0]), Matrix([20,0]), Matrix([F(72,5),F(96,5)])
+d,e=b*c.dot(b)/length2(b),c*b.dot(c)/length2(c)
+assert (d/2-e/2).norm()==6 and (b-c).norm()==20
+k=symbols("k",real=True)
+w=b+k*(c-b)
+root,=solve(length2(w-d)-length2(w-e),k)
+assert 0<root<1
+V["r-pair"]=area([d,w.subs(k,root),e])
 # F=(0,y), B=(1,0) as an affine frame. Fractions of FB at G and E.
 t=unique((x/(1+x))/( (1+x)/(2+x) )-F(24,32))
 V["r-cross"]=32/(1+t)
