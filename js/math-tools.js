@@ -64,7 +64,7 @@
   W["vietas-general"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Polynomial roots &amp; Vieta&rsquo;s relations</div>' +
-      '<div class="tool-row">coefficients (high→low): <input class="tool-in vt-c" type="text" value="1 -6 11 -6" style="width:200px"><span class="tool-lim">2–9 numbers, degree 1–8</span> <button class="tool-btn2 vt-go">Solve</button></div>' +
+      '<div class="tool-row">coefficients (high→low): <input class="tool-in vt-c" type="text" value="1 -6 11 -6" style="width:200px"><span class="tool-lim">2–9 numbers, degree 1–8</span> <button class="hp-btn tool-btn2 vt-go">Solve</button></div>' +
       '<div class="tool-out vt-out"></div></div>';
     var out = host.querySelector(".vt-out");
     function run() {
@@ -137,7 +137,7 @@
   W["multiplicative-order"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Powers of a modulo m</div>' +
-      '<div class="tool-row">a = <input class="tool-in mp-a" type="number" value="3" style="width:60px"> mod <input class="tool-in mp-m" type="number" value="7" min="2" max="1000000" style="width:80px"><span class="tool-lim">a any integer, m 2–10⁶</span> <button class="tool-btn2 mp-go">Go</button></div>' +
+      '<div class="tool-row">a = <input class="tool-in mp-a" type="number" value="3" style="width:60px"> mod <input class="tool-in mp-m" type="number" value="7" min="2" max="1000000" style="width:80px"><span class="tool-lim">a any integer, m 2–10⁶</span> <button class="hp-btn tool-btn2 mp-go">Go</button></div>' +
       '<div class="tool-out mp-out"></div></div>';
     var out = host.querySelector(".mp-out");
     function run() {
@@ -164,7 +164,7 @@
   W["euclidean-algorithm"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Euclidean algorithm with Bézout coefficients</div>' +
-      '<div class="tool-row">a = <input class="tool-in eu-a" type="number" value="240" style="width:80px"> b = <input class="tool-in eu-b" type="number" value="46" style="width:80px"><span class="tool-lim">integers up to 10¹⁵, not both 0</span> <button class="tool-btn2 eu-go">Run</button></div>' +
+      '<div class="tool-row">a = <input class="tool-in eu-a" type="number" value="240" style="width:80px"> b = <input class="tool-in eu-b" type="number" value="46" style="width:80px"><span class="tool-lim">integers up to 10¹⁵, not both 0</span> <button class="hp-btn tool-btn2 eu-go">Run</button></div>' +
       '<div class="tool-out eu-out"></div></div>';
     var out = host.querySelector(".eu-out");
     function run() {
@@ -188,7 +188,7 @@
   W["chicken-mcnugget"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Which totals are reachable?</div>' +
-      '<div class="tool-row">a = <input class="tool-in cm-a" type="number" value="5" style="width:60px"> b = <input class="tool-in cm-b" type="number" value="8" min="1" max="1000000" style="width:60px"><span class="tool-lim">positive integers up to 10⁶</span> <button class="tool-btn2 cm-go">Show</button></div>' +
+      '<div class="tool-row">a = <input class="tool-in cm-a" type="number" value="5" style="width:60px"> b = <input class="tool-in cm-b" type="number" value="8" min="1" max="1000000" style="width:60px"><span class="tool-lim">positive integers up to 10⁶</span> <button class="hp-btn tool-btn2 cm-go">Show</button></div>' +
       '<div class="tool-out cm-out"></div></div>';
     var out = host.querySelector(".cm-out");
     function run() {
@@ -261,7 +261,7 @@
   W["vertex-form"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Function grapher</div>' +
-      '<div class="tool-row">f(x) = <input class="tool-in fg-f" type="text" value="(x-2)^2 - 3" style="width:180px"> x ∈ [<input class="tool-in fg-lo" type="number" value="-6" style="width:52px">, <input class="tool-in fg-hi" type="number" value="6" style="width:52px">]<span class="tool-lim">x, + − * / ^, sin cos tan sqrt abs ln log exp</span> <button class="tool-btn2 fg-go">Plot</button></div>' +
+      '<div class="tool-row">f(x) = <input class="tool-in fg-f" type="text" value="(x-2)^2 - 3" style="width:180px"> x ∈ [<input class="tool-in fg-lo" type="number" value="-6" style="width:52px">, <input class="tool-in fg-hi" type="number" value="6" style="width:52px">]<span class="tool-lim">x, + − * / ^, sin cos tan sqrt abs ln log exp</span> <button class="hp-btn tool-btn2 fg-go">Plot</button></div>' +
       '<svg viewBox="0 0 460 300" class="tool-svg fg-svg"></svg><div class="tool-cap fg-cap"></div></div>';
     var svg = host.querySelector(".fg-svg"), cap = host.querySelector(".fg-cap");
     function run() {
@@ -302,7 +302,7 @@
   W["base-conversion"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Base converter</div>' +
-      '<div class="tool-row"><input class="tool-in bc-v" type="text" value="2024" style="width:120px"> from base <input class="tool-in bc-from" type="number" value="10" min="2" max="36" style="width:56px"> → base <input class="tool-in bc-to" type="number" value="2" min="2" max="36" style="width:56px"><span class="tool-lim">bases 2–36, digits 0–9 then A–Z</span> <button class="tool-btn2 bc-go">Convert</button></div>' +
+      '<div class="tool-row"><input class="tool-in bc-v" type="text" value="2024" style="width:120px"> from base <input class="tool-in bc-from" type="number" value="10" min="2" max="36" style="width:56px"> → base <input class="tool-in bc-to" type="number" value="2" min="2" max="36" style="width:56px"><span class="tool-lim">bases 2–36, digits 0–9 then A–Z</span> <button class="hp-btn tool-btn2 bc-go">Convert</button></div>' +
       '<div class="tool-out bc-out"></div></div>';
     var out = host.querySelector(".bc-out");
     function run() {
@@ -341,7 +341,7 @@
   W["quadratic-formula"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Roots, vertex &amp; discriminant</div>' +
-      '<div class="tool-row">y = <input class="tool-in q-a" type="number" value="1" style="width:56px">x² + <input class="tool-in q-b" type="number" value="-3" style="width:56px">x + <input class="tool-in q-c" type="number" value="-4" style="width:56px"><span class="tool-lim">a ≠ 0</span> <button class="tool-btn2 q-go">Plot</button></div>' +
+      '<div class="tool-row">y = <input class="tool-in q-a" type="number" value="1" style="width:56px">x² + <input class="tool-in q-b" type="number" value="-3" style="width:56px">x + <input class="tool-in q-c" type="number" value="-4" style="width:56px"><span class="tool-lim">a ≠ 0</span> <button class="hp-btn tool-btn2 q-go">Plot</button></div>' +
       '<svg viewBox="0 0 440 300" class="tool-svg q-svg"></svg><div class="tool-out q-out"></div></div>';
     var svg = host.querySelector(".q-svg"), out = host.querySelector(".q-out");
     function run() {
@@ -373,7 +373,7 @@
   W["am-gm"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">The semicircle picture</div>' +
-      '<div class="tool-row">a = <input class="tool-in ag-a" type="number" value="2" style="width:64px"> b = <input class="tool-in ag-b" type="number" value="8" style="width:64px"><span class="tool-lim">a, b > 0</span> <button class="tool-btn2 ag-go">Show</button></div>' +
+      '<div class="tool-row">a = <input class="tool-in ag-a" type="number" value="2" style="width:64px"> b = <input class="tool-in ag-b" type="number" value="8" style="width:64px"><span class="tool-lim">a, b > 0</span> <button class="hp-btn tool-btn2 ag-go">Show</button></div>' +
       '<svg viewBox="0 0 420 230" class="tool-svg ag-svg"></svg><div class="tool-cap ag-cap"></div></div>';
     var svg = host.querySelector(".ag-svg"), cap = host.querySelector(".ag-cap");
     function run() {
@@ -403,7 +403,7 @@
   W["geometric-series"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Partial &amp; infinite sums</div>' +
-      '<div class="tool-row">a = <input class="tool-in gs-a" type="number" value="1" style="width:60px"> r = <input class="tool-in gs-r" type="number" value="0.5" step="0.1" style="width:60px"> n = <input class="tool-in gs-n" type="number" min="1" max="40" value="8" style="width:56px"><span class="tool-lim">n 1–40; the infinite sum needs |r| &lt; 1</span> <button class="tool-btn2 gs-go">Show</button></div>' +
+      '<div class="tool-row">a = <input class="tool-in gs-a" type="number" value="1" style="width:60px"> r = <input class="tool-in gs-r" type="number" value="0.5" step="0.1" style="width:60px"> n = <input class="tool-in gs-n" type="number" min="1" max="40" value="8" style="width:56px"><span class="tool-lim">n 1–40; the infinite sum needs |r| &lt; 1</span> <button class="hp-btn tool-btn2 gs-go">Show</button></div>' +
       '<svg viewBox="0 0 440 160" class="tool-svg gs-svg"></svg><div class="tool-cap gs-cap"></div></div>';
     var svg = host.querySelector(".gs-svg"), cap = host.querySelector(".gs-cap");
     function run() {
@@ -423,7 +423,7 @@
   W["binomial-theorem"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Expand (x + y)ⁿ</div>' +
-      '<div class="tool-row">n = <input class="tool-in bt-n" type="number" value="5" min="0" max="12" style="width:60px"><span class="tool-lim">0–12</span> <button class="tool-btn2 bt-go">Expand</button></div>' +
+      '<div class="tool-row">n = <input class="tool-in bt-n" type="number" value="5" min="0" max="12" style="width:60px"><span class="tool-lim">0–12</span> <button class="hp-btn tool-btn2 bt-go">Expand</button></div>' +
       '<div class="tool-out bt-out"></div></div>';
     var out = host.querySelector(".bt-out");
     function run() {
@@ -440,7 +440,7 @@
   W["de-moivre"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Powers of z</div>' +
-      '<div class="tool-row">z = <input class="tool-in dm-a" type="number" value="1.1" step="0.1" style="width:60px"> + <input class="tool-in dm-b" type="number" value="0.5" step="0.1" style="width:60px">i, &nbsp; up to z^<input class="tool-in dm-n" type="number" min="1" max="24" value="7" style="width:48px"><span class="tool-lim">any z; powers 1–24</span> <button class="tool-btn2 dm-go">Plot</button></div>' +
+      '<div class="tool-row">z = <input class="tool-in dm-a" type="number" value="1.1" step="0.1" style="width:60px"> + <input class="tool-in dm-b" type="number" value="0.5" step="0.1" style="width:60px">i, &nbsp; up to z^<input class="tool-in dm-n" type="number" min="1" max="24" value="7" style="width:48px"><span class="tool-lim">any z; powers 1–24</span> <button class="hp-btn tool-btn2 dm-go">Plot</button></div>' +
       '<svg viewBox="0 0 320 300" class="tool-svg dm-svg"></svg><div class="tool-cap dm-cap"></div></div>';
     var svg = host.querySelector(".dm-svg"), cap = host.querySelector(".dm-cap");
     function run() {
@@ -464,7 +464,7 @@
   W["finite-differences"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Finite differences</div>' +
-      '<div class="tool-row">sequence: <input class="tool-in fd-s" type="text" value="2 5 12 23 38 57" style="width:220px"><span class="tool-lim">2–20 numbers</span> <button class="tool-btn2 fd-go">Build</button></div>' +
+      '<div class="tool-row">sequence: <input class="tool-in fd-s" type="text" value="2 5 12 23 38 57" style="width:220px"><span class="tool-lim">2–20 numbers</span> <button class="hp-btn tool-btn2 fd-go">Build</button></div>' +
       '<div class="tool-out fd-out"></div></div>';
     var out = host.querySelector(".fd-out");
     function run() {
@@ -485,7 +485,7 @@
   W["grid-paths"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Lattice paths, moves right &amp; up only</div>' +
-      '<div class="tool-row">width <input class="tool-in gp-w" type="number" value="5" min="1" max="12" style="width:52px"><span class="tool-lim">1–12</span> × height <input class="tool-in gp-h" type="number" value="3" min="1" max="12" style="width:52px"><span class="tool-lim">1–12</span> <button class="tool-btn2 gp-go">Count</button> <button class="tool-btn2 gp-path" style="background:var(--bg-card);color:var(--accent);border-color:var(--border)">New path</button></div>' +
+      '<div class="tool-row">width <input class="tool-in gp-w" type="number" value="5" min="1" max="12" style="width:52px"><span class="tool-lim">1–12</span> × height <input class="tool-in gp-h" type="number" value="3" min="1" max="12" style="width:52px"><span class="tool-lim">1–12</span> <button class="hp-btn tool-btn2 gp-go">Count</button> <button class="hp-btn tool-btn2 gp-path" style="background:var(--bg-card);color:var(--accent);border-color:var(--border)">New path</button></div>' +
       '<svg viewBox="0 0 380 260" class="tool-svg gp-svg"></svg><div class="tool-cap gp-cap"></div></div>';
     var svg = host.querySelector(".gp-svg"), cap = host.querySelector(".gp-cap");
     function draw(rand) {
@@ -621,18 +621,18 @@
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Type an absolute-value expression and step through how it is built</div>' +
       '<div class="tool-row">y = <input class="tool-in av-eq" type="text" value="2||x-5|-5|" style="width:230px" ' +
-      'placeholder="e.g. |x^2-4|  or  3|x+1|-2"><span class="tool-lim">x, numbers, + − * ^, and |…|</span> <button class="tool-btn2 av-go">Graph</button></div>' +
+      'placeholder="e.g. |x^2-4|  or  3|x+1|-2"><span class="tool-lim">x, numbers, + − * ^, and |…|</span> <button class="hp-btn tool-btn2 av-go">Graph</button></div>' +
       '<div class="tool-row av-eg" style="flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 10px"></div>' +
-      '<div class="tool-row"><button class="tool-btn2 av-prev">&larr;</button>' +
+      '<div class="tool-row"><button class="hp-btn tool-btn2 av-prev">&larr;</button>' +
       ' <span class="av-step" style="margin:0 10px"></span>' +
-      ' <button class="tool-btn2 av-next">&rarr;</button></div>' +
+      ' <button class="hp-btn tool-btn2 av-next">&rarr;</button></div>' +
       '<div class="tool-sub av-tex" style="margin:6px 0"></div>' +
       '<svg viewBox="0 0 400 250" class="tool-svg av-svg"></svg>' +
       '<div class="tool-cap av-cap"></div></div>';
     host.querySelector(".av-eg").innerHTML =
       '<span class="tool-cap" style="margin:0 4px 0 0;line-height:1;font-size:12.5px">Examples:</span>' +
       ["2||x-5|-5|", "|x^2-4|", "||x|-3|", "3|x+1|-2", "|sqrt(x)-2|"]
-      .map(function (e) { return '<button class="tool-btn2 av-pick" data-eq="' + e + '" style="background:var(--bg-card);color:var(--accent);border-color:var(--border);font-size:11.5px;padding:4px 10px">' + e + "</button>"; }).join("");
+      .map(function (e) { return '<button class="hp-btn tool-btn2 av-pick" data-eq="' + e + '" style="background:var(--bg-card);color:var(--accent);border-color:var(--border);font-size:11.5px;padding:4px 10px">' + e + "</button>"; }).join("");
 
     var stages = [], i = 0;
     function build() {
@@ -701,8 +701,8 @@
       '<div class="tool-row">to (<input class="tool-in rp-w" type="number" value="6" min="1" max="10" style="width:48px"><span class="tool-lim">1–10</span>, ' +
       '<input class="tool-in rp-h" type="number" value="4" min="0" max="10" style="width:48px"><span class="tool-lim">0–10</span>) ' +
       'barrier y = x + <input class="tool-in rp-b" type="number" value="1" min="1" max="6" style="width:44px"><span class="tool-lim">1–6</span> ' +
-      '<button class="tool-btn2 rp-go">Count</button> ' +
-      '<button class="tool-btn2 rp-path" style="background:var(--bg-card);color:var(--accent);border-color:var(--border)">New bad path</button></div>' +
+      '<button class="hp-btn tool-btn2 rp-go">Count</button> ' +
+      '<button class="hp-btn tool-btn2 rp-path" style="background:var(--bg-card);color:var(--accent);border-color:var(--border)">New bad path</button></div>' +
       '<svg viewBox="0 0 380 270" class="tool-svg rp-svg"></svg><div class="tool-cap rp-cap"></div></div>';
     var svg = host.querySelector(".rp-svg"), cap = host.querySelector(".rp-cap");
 
@@ -791,7 +791,7 @@
   W["permutations-combinations"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Permutations &amp; combinations</div>' +
-      '<div class="tool-row">n = <input class="tool-in pc-n" type="number" value="10" style="width:60px"> choose k = <input class="tool-in pc-k" type="number" value="3" style="width:60px"><span class="tool-lim">0 ≤ k ≤ n ≤ 1000</span> <button class="tool-btn2 pc-go">Compute</button></div>' +
+      '<div class="tool-row">n = <input class="tool-in pc-n" type="number" value="10" style="width:60px"> choose k = <input class="tool-in pc-k" type="number" value="3" style="width:60px"><span class="tool-lim">0 ≤ k ≤ n ≤ 1000</span> <button class="hp-btn tool-btn2 pc-go">Compute</button></div>' +
       '<div class="tool-out pc-out"></div></div>';
     var out = host.querySelector(".pc-out");
     function run() {
@@ -809,7 +809,7 @@
   W["stars-and-bars"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Stars and bars</div>' +
-      '<div class="tool-row"><input class="tool-in sb-n" type="number" value="7" style="width:56px"> identical items into <input class="tool-in sb-k" type="number" value="3" style="width:56px"> bins<span class="tool-lim">items 0–60, bins 1–20</span> <button class="tool-btn2 sb-go">Show</button></div>' +
+      '<div class="tool-row"><input class="tool-in sb-n" type="number" value="7" style="width:56px"> identical items into <input class="tool-in sb-k" type="number" value="3" style="width:56px"> bins<span class="tool-lim">items 0–60, bins 1–20</span> <button class="hp-btn tool-btn2 sb-go">Show</button></div>' +
       '<div class="tool-out sb-out"></div></div>';
     var out = host.querySelector(".sb-out");
     function run() {
@@ -830,7 +830,7 @@
   W["catalan-numbers"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Catalan numbers</div>' +
-      '<div class="tool-row">n = <input class="tool-in ct-n" type="number" value="5" min="0" max="18" style="width:60px"><span class="tool-lim">0–18</span> <button class="tool-btn2 ct-go">Show</button></div>' +
+      '<div class="tool-row">n = <input class="tool-in ct-n" type="number" value="5" min="0" max="18" style="width:60px"><span class="tool-lim">0–18</span> <button class="hp-btn tool-btn2 ct-go">Show</button></div>' +
       '<div class="tool-out ct-out"></div></div>';
     var out = host.querySelector(".ct-out");
     function run() {
@@ -847,7 +847,7 @@
   W["binomial-probability"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Binomial distribution</div>' +
-      '<div class="tool-row">n = <input class="tool-in bp-n" type="number" value="12" min="1" max="40" style="width:56px"><span class="tool-lim">1–40</span> p = <input class="tool-in bp-p" type="number" value="0.5" step="0.05" min="0" max="1" style="width:60px"> <button class="tool-btn2 bp-go">Plot</button></div>' +
+      '<div class="tool-row">n = <input class="tool-in bp-n" type="number" value="12" min="1" max="40" style="width:56px"><span class="tool-lim">1–40</span> p = <input class="tool-in bp-p" type="number" value="0.5" step="0.05" min="0" max="1" style="width:60px"> <button class="hp-btn tool-btn2 bp-go">Plot</button></div>' +
       '<svg viewBox="0 0 440 220" class="tool-svg bp-svg"></svg><div class="tool-cap bp-cap"></div></div>';
     var svg = host.querySelector(".bp-svg"), cap = host.querySelector(".bp-cap");
     function run() {
@@ -866,7 +866,7 @@
   W["handshakes-diagonals"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Handshakes &amp; diagonals in an n-gon</div>' +
-      '<div class="tool-row">n = <input class="tool-in hd-n" type="number" value="7" min="2" max="16" style="width:60px"><span class="tool-lim">2–16</span> <button class="tool-btn2 hd-go">Draw</button></div>' +
+      '<div class="tool-row">n = <input class="tool-in hd-n" type="number" value="7" min="2" max="16" style="width:60px"><span class="tool-lim">2–16</span> <button class="hp-btn tool-btn2 hd-go">Draw</button></div>' +
       '<svg viewBox="0 0 300 260" class="tool-svg hd-svg"></svg><div class="tool-cap hd-cap"></div></div>';
     var svg = host.querySelector(".hd-svg"), cap = host.querySelector(".hd-cap");
     function run() {
@@ -886,7 +886,7 @@
   W["number-of-divisors"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Divisor functions τ(n) and σ(n)</div>' +
-      '<div class="tool-row">n = <input class="tool-in nd-n" type="number" value="360" min="1" style="width:100px"><span class="tool-lim">1 to 10¹²</span> <button class="tool-btn2 nd-go">Factor</button></div>' +
+      '<div class="tool-row">n = <input class="tool-in nd-n" type="number" value="360" min="1" style="width:100px"><span class="tool-lim">1 to 10¹²</span> <button class="hp-btn tool-btn2 nd-go">Factor</button></div>' +
       '<div class="tool-out nd-out"></div></div>';
     var out = host.querySelector(".nd-out");
     function run() {
@@ -905,7 +905,7 @@
   W["eulers-totient"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Euler&rsquo;s totient φ(n)</div>' +
-      '<div class="tool-row">n = <input class="tool-in et-n" type="number" value="36" min="1" style="width:100px"><span class="tool-lim">1 to 10¹²</span> <button class="tool-btn2 et-go">Compute</button></div>' +
+      '<div class="tool-row">n = <input class="tool-in et-n" type="number" value="36" min="1" style="width:100px"><span class="tool-lim">1 to 10¹²</span> <button class="hp-btn tool-btn2 et-go">Compute</button></div>' +
       '<div class="tool-out et-out"></div></div>';
     var out = host.querySelector(".et-out");
     function run() {
@@ -923,7 +923,7 @@
   W["pythagorean-triples"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Pythagorean triples from Euclid&rsquo;s formula</div>' +
-      '<div class="tool-row">m = <input class="tool-in py-m" type="number" value="2" style="width:56px"> n = <input class="tool-in py-n" type="number" value="1" style="width:56px"> <span class="tool-lim">m &gt; n &gt; 0, m ≤ 10⁴</span> <button class="tool-btn2 py-go">Generate</button></div>' +
+      '<div class="tool-row">m = <input class="tool-in py-m" type="number" value="2" style="width:56px"> n = <input class="tool-in py-n" type="number" value="1" style="width:56px"> <span class="tool-lim">m &gt; n &gt; 0, m ≤ 10⁴</span> <button class="hp-btn tool-btn2 py-go">Generate</button></div>' +
       '<div class="tool-out py-out"></div></div>';
     var out = host.querySelector(".py-out");
     function run() {
@@ -942,7 +942,7 @@
   W["fermats-little-theorem"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Fermat&rsquo;s little theorem</div>' +
-      '<div class="tool-row">a = <input class="tool-in fl-a" type="number" value="3" style="width:60px"> p = <input class="tool-in fl-p" type="number" value="7" style="width:80px"><span class="tool-lim">a any integer, p prime up to 10⁹</span> <button class="tool-btn2 fl-go">Check</button></div>' +
+      '<div class="tool-row">a = <input class="tool-in fl-a" type="number" value="3" style="width:60px"> p = <input class="tool-in fl-p" type="number" value="7" style="width:80px"><span class="tool-lim">a any integer, p prime up to 10⁹</span> <button class="hp-btn tool-btn2 fl-go">Check</button></div>' +
       '<div class="tool-out fl-out"></div></div>';
     var out = host.querySelector(".fl-out");
     function run() {
@@ -961,7 +961,7 @@
   W["legendres-formula"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Power of p in n!</div>' +
-      '<div class="tool-row">n = <input class="tool-in lg-n" type="number" value="100" style="width:80px"> p = <input class="tool-in lg-p" type="number" value="5" style="width:56px"><span class="tool-lim">n 0 to 10¹⁵, p prime</span> <button class="tool-btn2 lg-go">Compute</button></div>' +
+      '<div class="tool-row">n = <input class="tool-in lg-n" type="number" value="100" style="width:80px"> p = <input class="tool-in lg-p" type="number" value="5" style="width:56px"><span class="tool-lim">n 0 to 10¹⁵, p prime</span> <button class="hp-btn tool-btn2 lg-go">Compute</button></div>' +
       '<div class="tool-out lg-out"></div></div>';
     var out = host.querySelector(".lg-out");
     function run() {
@@ -981,7 +981,7 @@
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Solve two congruences</div>' +
       '<div class="tool-row">x ≡ <input class="tool-in cr-a1" type="number" value="2" style="width:52px"> (mod <input class="tool-in cr-m1" type="number" value="3" style="width:52px">)</div>' +
-      '<div class="tool-row">x ≡ <input class="tool-in cr-a2" type="number" value="3" style="width:52px"> (mod <input class="tool-in cr-m2" type="number" value="5" style="width:52px">)<span class="tool-lim">moduli 1–10⁶</span> <button class="tool-btn2 cr-go">Solve</button></div>' +
+      '<div class="tool-row">x ≡ <input class="tool-in cr-a2" type="number" value="3" style="width:52px"> (mod <input class="tool-in cr-m2" type="number" value="5" style="width:52px">)<span class="tool-lim">moduli 1–10⁶</span> <button class="hp-btn tool-btn2 cr-go">Solve</button></div>' +
       '<div class="tool-out cr-out"></div></div>';
     var out = host.querySelector(".cr-out");
     function run() {
@@ -1004,7 +1004,7 @@
   W["regular-polygon-area"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Regular polygon area &amp; apothem</div>' +
-      '<div class="tool-row">sides n = <input class="tool-in rp-n" type="number" value="6" min="3" max="24" style="width:60px"><span class="tool-lim">3–24</span> &nbsp; side length s = <input class="tool-in rp-s" type="number" value="1" step="0.5" style="width:60px"> <button class="tool-btn2 rp-go">Show</button></div>' +
+      '<div class="tool-row">sides n = <input class="tool-in rp-n" type="number" value="6" min="3" max="24" style="width:60px"><span class="tool-lim">3–24</span> &nbsp; side length s = <input class="tool-in rp-s" type="number" value="1" step="0.5" style="width:60px"> <button class="hp-btn tool-btn2 rp-go">Show</button></div>' +
       '<svg viewBox="0 0 300 240" class="tool-svg rp-svg"></svg><div class="tool-cap rp-cap"></div></div>';
     var svg = host.querySelector(".rp-svg"), cap = host.querySelector(".rp-cap");
     function run() {
@@ -1027,7 +1027,7 @@
   W["polygon-angle-sums"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Polygon angle sums</div>' +
-      '<div class="tool-row">sides n = <input class="tool-in pa-n" type="number" value="5" min="3" max="24" style="width:60px"><span class="tool-lim">3–24</span> <button class="tool-btn2 pa-go">Show</button></div>' +
+      '<div class="tool-row">sides n = <input class="tool-in pa-n" type="number" value="5" min="3" max="24" style="width:60px"><span class="tool-lim">3–24</span> <button class="hp-btn tool-btn2 pa-go">Show</button></div>' +
       '<svg viewBox="0 0 300 230" class="tool-svg pa-svg"></svg><div class="tool-cap pa-cap"></div></div>';
     var svg = host.querySelector(".pa-svg"), cap = host.querySelector(".pa-cap");
     function run() {
@@ -1047,7 +1047,7 @@
   W["clock-angle"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Clock angle</div>' +
-      '<div class="tool-row">time <input class="tool-in ck-h" type="number" value="3" min="0" max="23" style="width:52px"> : <input class="tool-in ck-m" type="number" value="30" min="0" max="59" style="width:52px"><span class="tool-lim">hours 0–23, minutes 0–59</span> <button class="tool-btn2 ck-go">Show</button></div>' +
+      '<div class="tool-row">time <input class="tool-in ck-h" type="number" value="3" min="0" max="23" style="width:52px"> : <input class="tool-in ck-m" type="number" value="30" min="0" max="59" style="width:52px"><span class="tool-lim">hours 0–23, minutes 0–59</span> <button class="hp-btn tool-btn2 ck-go">Show</button></div>' +
       '<svg viewBox="0 0 240 240" class="tool-svg ck-svg" style="max-width:260px"></svg><div class="tool-cap ck-cap"></div></div>';
     var svg = host.querySelector(".ck-svg"), cap = host.querySelector(".ck-cap");
     function run() {
@@ -1069,7 +1069,7 @@
   W["repeating-decimals"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Fraction to decimal</div>' +
-      '<div class="tool-row"><input class="tool-in rd-p" type="number" value="4" style="width:64px"> / <input class="tool-in rd-q" type="number" value="7" style="width:64px"><span class="tool-lim">denominator 1–4000</span> <button class="tool-btn2 rd-go">Expand</button></div>' +
+      '<div class="tool-row"><input class="tool-in rd-p" type="number" value="4" style="width:64px"> / <input class="tool-in rd-q" type="number" value="7" style="width:64px"><span class="tool-lim">denominator 1–4000</span> <button class="hp-btn tool-btn2 rd-go">Expand</button></div>' +
       '<div class="tool-out rd-out"></div></div>';
     var out = host.querySelector(".rd-out");
     function run() {
@@ -1113,7 +1113,7 @@
   W["divisibility-rules"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Every divisibility rule at once</div>' +
-      '<div class="tool-row">n = <input class="tool-in dv-n" type="text" value="123456" style="width:150px"><span class="tool-lim">whole number, up to 18 digits</span> <button class="tool-btn2 dv-go">Test</button></div>' +
+      '<div class="tool-row">n = <input class="tool-in dv-n" type="text" value="123456" style="width:150px"><span class="tool-lim">whole number, up to 18 digits</span> <button class="hp-btn tool-btn2 dv-go">Test</button></div>' +
       '<div class="tool-out dv-out"></div></div>';
     var out = host.querySelector(".dv-out");
     function run() {
@@ -1151,7 +1151,7 @@
   W["sum-of-divisors"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">σ(n), d(n) and the product of divisors</div>' +
-      '<div class="tool-row">n = <input class="tool-in sd-n" type="number" value="360" min="1" max="20000000" style="width:110px"><span class="tool-lim">1 to 20,000,000</span> <button class="tool-btn2 sd-go">Compute</button></div>' +
+      '<div class="tool-row">n = <input class="tool-in sd-n" type="number" value="360" min="1" max="20000000" style="width:110px"><span class="tool-lim">1 to 20,000,000</span> <button class="hp-btn tool-btn2 sd-go">Compute</button></div>' +
       '<div class="tool-out sd-out"></div></div>';
     var out = host.querySelector(".sd-out");
     function run() {
@@ -1183,7 +1183,7 @@
   W["average-speed"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Average speed over two legs</div>' +
-      '<div class="tool-row">out at <input class="tool-in as-a" type="number" value="30" style="width:70px"> and back at <input class="tool-in as-b" type="number" value="60" style="width:70px"> (same distance each way)<span class="tool-lim">speeds > 0</span> <button class="tool-btn2 as-go">Go</button></div>' +
+      '<div class="tool-row">out at <input class="tool-in as-a" type="number" value="30" style="width:70px"> and back at <input class="tool-in as-b" type="number" value="60" style="width:70px"> (same distance each way)<span class="tool-lim">speeds > 0</span> <button class="hp-btn tool-btn2 as-go">Go</button></div>' +
       '<div class="tool-out as-out"></div></div>';
     var out = host.querySelector(".as-out");
     function run() {
@@ -1203,7 +1203,7 @@
   W["power-sums"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Sums of n, n² and n³</div>' +
-      '<div class="tool-row">n = <input class="tool-in ps-n" type="number" value="10" min="1" max="100000" style="width:90px"><span class="tool-lim">1 to 100,000</span> <button class="tool-btn2 ps-go">Sum</button></div>' +
+      '<div class="tool-row">n = <input class="tool-in ps-n" type="number" value="10" min="1" max="100000" style="width:90px"><span class="tool-lim">1 to 100,000</span> <button class="hp-btn tool-btn2 ps-go">Sum</button></div>' +
       '<div class="tool-out ps-out"></div></div>';
     var out = host.querySelector(".ps-out");
     function run() {
@@ -1224,7 +1224,7 @@
   W["bayes-theorem"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Bayes with a base rate</div>' +
-      '<div class="tool-row">P(disease) = <input class="tool-in by-pr" type="number" value="1" step="0.1" style="width:66px">% &nbsp; sensitivity P(+|D) = <input class="tool-in by-se" type="number" value="99" step="1" style="width:66px">% &nbsp; specificity P(−|¬D) = <input class="tool-in by-sp" type="number" value="95" step="1" style="width:66px">%<span class="tool-lim">each 0–100%</span> <button class="tool-btn2 by-go">Update</button></div>' +
+      '<div class="tool-row">P(disease) = <input class="tool-in by-pr" type="number" value="1" step="0.1" style="width:66px">% &nbsp; sensitivity P(+|D) = <input class="tool-in by-se" type="number" value="99" step="1" style="width:66px">% &nbsp; specificity P(−|¬D) = <input class="tool-in by-sp" type="number" value="95" step="1" style="width:66px">%<span class="tool-lim">each 0–100%</span> <button class="hp-btn tool-btn2 by-go">Update</button></div>' +
       '<div class="tool-out by-out"></div></div>';
     var out = host.querySelector(".by-out");
     function run() {
@@ -1246,7 +1246,7 @@
   W["modular-inverse"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Modular inverse</div>' +
-      '<div class="tool-row">a = <input class="tool-in mi-a" type="number" value="17" style="width:80px"> mod m = <input class="tool-in mi-m" type="number" value="43" style="width:80px"><span class="tool-lim">a any integer, m 2 to 10¹⁵</span> <button class="tool-btn2 mi-go">Invert</button></div>' +
+      '<div class="tool-row">a = <input class="tool-in mi-a" type="number" value="17" style="width:80px"> mod m = <input class="tool-in mi-m" type="number" value="43" style="width:80px"><span class="tool-lim">a any integer, m 2 to 10¹⁵</span> <button class="hp-btn tool-btn2 mi-go">Invert</button></div>' +
       '<div class="tool-out mi-out"></div></div>';
     var out = host.querySelector(".mi-out");
     function run() {

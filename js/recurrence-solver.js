@@ -327,7 +327,7 @@
       '<input class="rs-in rs-f" type="text" value="3^n + 7n" aria-label="forcing term f(n)" spellcheck="false"></p>' +
       '<p class="rsolver-eq">with a<sub><input class="rs-in rs-n0" type="text" value="0" aria-label="start index"></sub> = ' +
       '<input class="rs-in rs-a0" type="text" value="2" aria-label="initial value" spellcheck="false">' +
-      '<button class="rs-go">Solve</button></p>' +
+      '<button class="hp-btn rs-go">Solve</button></p>' +
       '<div class="rs-out"></div>' +
       '<p class="rs-hint">Forcing supports sums of powers of <em>n</em> and exponentials: <code>3^n</code>, <code>7n</code>, <code>n^2</code>, <code>n*2^n</code>, <code>(-1)^n</code>&hellip;</p>' +
       '</div>';

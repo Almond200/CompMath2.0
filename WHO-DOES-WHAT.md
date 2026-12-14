@@ -1,0 +1,47 @@
+# Who does what: Claude and Codex
+
+This is the one place that records which agent is doing which work (owner, 2026-12-14). Every other file points here. Don't describe the split anywhere else; if another file disagrees with this one, this file is right and the other file needs fixing.
+
+## The rule for every agent
+
+Every agent, Claude or Codex, keeps this file current:
+
+1. **Before you start** a piece of work, read this file. Don't take work that another agent has In progress unless the owner hands it to you. Then add a row under "Current work" with the agent, the work, the branch, the start date and the status In progress.
+2. **While you work**, change the row when the status changes: a pull request opened, waiting on the owner, or stopped.
+3. **When you finish or stop**, set the row to Done or Stopped with the date and the pull request, and move it under "Finished" once the pull request is merged.
+4. **Before you push**, fetch `main` and check for the other agent's newest changes so there are no conflicts (CONTRIBUTING, "Shared files and merges").
+
+Edit this file on your own branch, in the same commit as the work it describes, so the row reaches `main` with the work. Keep each row to one line.
+
+## Current work
+
+| Agent | Work | Branch | Started | Status |
+|---|---|---|---|---|
+| Codex | Geometry III from G3.2 onward, including figures, verification and the volume review | `codex/geometry-iii` (held draft) | 2026-12-14 | Waiting for owner review of the [revised plan](curriculum/G3-ARCHITECTURE.md). Drafting is paused. After approval, compare the [G3.2 draft](https://github.com/Almond200/CompMath2.0/blob/bc0c4be9/js/data/curriculum/geometry-3/g3.02.js) with the new specification on a fresh branch from `main`. |
+| Claude | Number Theory II: a light finish of the whole volume (checks, wrong keys, hints, formatting), then its front and back matter and review if the owner wants them | `claude/channel-1` | 2026-12-13 | N2.10 is on `main`; N2.11 is written, pull request open, waiting on the owner. The finish has not started. |
+| Claude | App interface requests from the owner: buttons, the textbook chapter sidebar, Reset textbook | `claude/channel-1` | 2026-12-12 | In progress as the owner asks. The latest work merged in PR #567. |
+| Claude | This file, and pointers to it from the rule files | `claude/channel-1` | 2026-12-14 | Pull request open, waiting on the owner. |
+
+## Finished
+
+| Agent | Work | Pull requests | Finished |
+|---|---|---|---|
+| Codex | Geometry III [G3.1 preview](curriculum/packets/G3.1.md), G2 boundary audit, 12-chapter plan with 81 sections, [pilot plans](curriculum/G3-PILOTS.md) and [24 competition checks](curriculum/G3-STRESS-TESTS.md) | [#565](https://github.com/Almond200/CompMath2.0/pull/565), [#566](https://github.com/Almond200/CompMath2.0/pull/566) | 2026-12-14 |
+| Claude | Content review of Algebra II and Combinatorics II, repeated issues fixed in every book, hints checked, a diagram for every visual problem (125) | #560, #562, #563, #567 | 2026-12-14 |
+| Claude | Number Theory II, N2.1 to N2.9 | #543, #544, #559 | 2026-12-13 |
+| Claude | Geometry II, Algebra II, Combinatorics & Probability II | earlier PRs (CHANGELOG) | 2026-12-12 |
+
+## Standing arrangements
+
+- **Branches and merges.** Claude works on `claude/` branches and Codex on `codex/` branches. Only the owner merges into `main`. Each push goes with a pull request that has a description.
+- **Shared files.** Any agent may edit `PLAN.md`, `CHANGELOG.md`, `curriculum/TRACKER.md`, `QUESTIONS.md` and the `?v=` numbers in `index.html`. When branches meet, keep both sides' changes (CONTRIBUTING, "Shared files and merges").
+- **Problems found in the database.** The agent that finds a wrong answer key, statement, tag or figure fixes it and marks it; a changed key always gets a grading note (curriculum/AUTHORING-STANDARD.md §11; CLAUDE.md, item 5).
+- **The 13 live books** (`js/data/learn/**`) stay as they are.
+
+## Earlier arrangements (history only)
+
+- **Until 2026-11-27:** both agents worked on the repository. Codex did problem-database audits (BMT, PUMaC and others) and the revision of the live books; Claude did cards, the topic tree and the app.
+- **2026-11-27 (D2):** Claude became the sole author of the new twelve-book curriculum (curriculum/REVIEW-NOTES.md §3).
+- **2026-12-06:** Codex stopped, and Claude took over its open database questions.
+- **2026-12-13:** Claude was the only worker.
+- **2026-12-14:** Codex is working again, assigned Geometry III. This file was made the one record of the split.
