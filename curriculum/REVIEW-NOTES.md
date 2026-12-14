@@ -125,14 +125,14 @@ Cross-volume repeats are intended where the objective changes; G1.6/G2.8.1 and C
 
 ## 3. Decisions (owner, 2026-11-27)
 
-**Update to D2 (2026-12-14).** The owner assigned Geometry III to Codex, including the supporting files, verification and volume review. The earlier single-author notes describe the arrangement before this assignment.
+**Update to D2 (2026-12-14).** The owner assigned Geometry III to Codex, including the supporting files, verification and volume review. The earlier single-author notes describe the arrangement before this assignment. The current split is recorded only in [WHO-DOES-WHAT.md](../WHO-DOES-WHAT.md).
 
 All twelve decisions are made. Each now governs the work; AUTHORING-STANDARD.md and TECHNICAL-CHANGES.md apply them.
 
 | # | Decision |
 |---|---|
 | D1 | **Identifiers.** Keep the curriculum's IDs and qualify them by book wherever needed (`geometry-2/G2.7.4`). Legacy identifiers do not change. |
-| D2 | **Ownership.** Claude plans, authors and implements the new textbooks under `js/data/curriculum/`. Claude also keeps the problem database, tags and ratings, as the only worker (owner, 2026-12-13). |
+| D2 | **Ownership.** Claude plans, authors and implements the new textbooks under `js/data/curriculum/`. Claude also keeps the problem database, tags and ratings (owner, 2026-12-13). Since 2026-12-14 Codex writes Geometry III; the current split is in WHO-DOES-WHAT.md. |
 | D3 | **Preview.** A separate preview route, kept out of normal Learn navigation, search and recommendations until a release is approved. The existing Learn experience is preserved. (PREVIEW-PLAN.md) |
 | D4 | **Teaching standard.** The new standard applies to the new books only. Explorations and explanation come before reference cards. Meaningful subheadings are allowed, without a uniform template. The no-hints rule stays: use partly worked examples, staged questions and independent checkpoints. Chapter introductions and summaries are unnumbered. The priority is genuine, coherent teaching that explains how approaches are discovered. (AUTHORING-STANDARD.md) |
 | D5 | **Levels.** No Core or Core II; volumes carry the progression. Optional and enrichment distinctions stay. |

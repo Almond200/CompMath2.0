@@ -30,7 +30,7 @@ Do not include another task's staged changes accidentally. Deployment depends on
 
 ## Shared files and merges
 
-Claude is the only worker on the repository (owner, 2026-12-13). When a branch is brought up to date with `main`:
+Claude and Codex both work on the repository. Who is doing what is recorded only in [WHO-DOES-WHAT.md](WHO-DOES-WHAT.md); each agent adds its row there when it starts a piece of work and updates it when it finishes or stops. Before pushing, fetch `main` and check for the other agent's newest changes. When a branch is brought up to date with `main`:
 
 - **Keep both sides' source changes.** Never resolve a conflict by taking one side of a whole file.
 - **`index.html` asset versions:** keep both sides' bumps, then run `python3 tools/bump-versions.py --changed` on the result and `python3 tools/sync-lab-versions.py`, so every changed asset has a new `?v=` and the lab pages agree.
