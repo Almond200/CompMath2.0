@@ -65,7 +65,12 @@ V["p-foot"]=simplify((E-D).norm())
 V["p-diameter"]="A"
 V["p-bisect"]="B"
 assert 90-30!=30
-V["c-rotate"]=sqrt(2-2*cos(pi/3))
+# Both turns copy AP. Only the clockwise one sends C to B.
+clockwise=Matrix([[1,sqrt(3)],[-sqrt(3),1]])/2
+assert clockwise*Matrix([1,sqrt(3)])==Matrix([2,0])
+assert clockwise.T*Matrix([1,sqrt(3)])!=Matrix([2,0])
+assert sqrt(2-2*cos(pi/3))==1
+V["c-image"]="A"
 # Equilateral base s. Reconstruct P from distances to A and B, then test PC.
 s=sqrt(25+12*sqrt(3))
 px=(s*s-7)/(2*s)
@@ -93,6 +98,34 @@ V["p-fold"]=simplify((crease(0)-crease(3)).norm())
 L["1991-ahsme-29"]=("B",7*sqrt(21)/20)
 
 assert F(3+5,2)*(4+F(15,4))==31 and F(14*13,28)-5==F(3,2)
+# Independent route. Project a moving base point onto both sides.
+A,B,C,D=Matrix([5,12]),Matrix([0,0]),Matrix([14,0]),Matrix([x,0])
+def projection(b):
+    return A+(b-A)*(D-A).dot(b-A)/length2(b-A)
+gap=length2(projection(B)-projection(C))
+assert simplify(gap-F(56,65)**2*((x-5)**2+144))==0 and 0<5<14
+V["p-slide"]=sqrt(gap.subs(x,5))
+# Direct center coordinates of the exterior squares, with B on the positive x axis.
+cx=F(7**2+15**2-20**2,14)
+cy=sqrt(15**2-cx**2)
+X=Matrix([7,-7])/2
+Y=Matrix([cx-cy,cy+cx])/2
+assert (cx,cy)==(-9,12)
+V["p-square-centers"]=length2(X-Y)
+assert 2*V["p-square-centers"]==(7+cy)**2+cx**2
+# Both possible orders of the points. The lengths have to be positive.
+paths=set()
+for step in (-4,4):
+    for pos,u in solve([y**2-x**2-25,(15-y)**2-(13-x-step)**2-49],(x,y)):
+        if u.is_real and 0<u<15:
+            paths.add((pos,pos+step,u))
+assert paths=={(F(15,4),F(31,4),F(25,4))}
+V["p-tracks"]=sum(u*(15-u) for _,_,u in paths)
+# Over 0 <= HP <= 3, the derivative of the forward sum is strictly negative
+# using that t/sqrt(t^2+h^2) increases for t >= 0. Reverse order is >= 17.
+assert 3/sqrt(34) < 6/sqrt(85)
+V["p-limit"]=Matrix([3,5]).norm()+Matrix([13-3-4,7]).norm()
+assert 15<V["p-limit"]<17
 # Intersect AH with lines from B, C in directions given by sums of unit vectors.
 h=sqrt(49-4)
 V["p-altitude"]=simplify(6*(h/9)/(1+F(6,9))-2*(h/7)/(1+F(2,7)))
@@ -103,6 +136,23 @@ V["p-exterior"]=(2*a-13)**2+(2*b+13)**2
 assert sqrt(17)>4 and simplify(25+12*sqrt(3)-4-(3+2*sqrt(3))**2)==0
 V["c-locus"]="B"  # inscribed angles on opposite arcs sum to 180
 V["c-boundary"]="A"
+# Test the constructed intersection, its location and the orientation of the turn.
+# AB horizontal, K below. The circle has radius 2 sqrt(3) and center (0,-sqrt(3)).
+A,B,K=Matrix([-3,0]),Matrix([3,0]),Matrix([0,-3*sqrt(3)])
+O=Matrix([0,-sqrt(3)])
+for C in [Matrix([2,5]),Matrix([-4,3]),Matrix([0,2])]:
+    ray=C-K
+    t=-K[1]/ray[1]
+    w=simplify(2*(O-K).dot(ray)/length2(ray))
+    assert 0<t<w<1 and abs((K+t*ray)[0])<3
+    P=K+w*ray
+    Q=A+clockwise*(P-A)
+    assert simplify(length2(P-O))==12
+    assert simplify(det(ray,Q-K))==0 and 0<simplify((Q-K).dot(ray)/length2(ray))<w
+    assert simplify(length2(P-A)-length2(Q-P))==0
+    assert simplify(length2(P-B)-length2(Q-K))==0
+# At C=120 degrees the second intersection is C itself.
+assert length2(Matrix([0,sqrt(3)])-O)==12
 # Build external equilateral on AB rather than BC. In a horizontal AB frame,
 # C has projection (225+169-196)/26 and perpendicular height 168/13.
 V["p-min"]=simplify((F(198,26)-F(13,2))**2+(F(168,13)+13*sqrt(3)/2)**2)
@@ -127,6 +177,15 @@ L["1991-ahsme-19"]=("B",128)
 t=unique((4+x*x)/9+(1+x*x)/9-1)
 V["r-medians"]=sqrt(1+t*t/4)
 L["1982-ahsme-21"]=("E",sqrt(6)/2)
+# In the coordinates of the two projections, solve for X on BC directly.
+a,b,c=Matrix([0,0]), Matrix([20,0]), Matrix([F(72,5),F(96,5)])
+d,e=b*c.dot(b)/length2(b),c*b.dot(c)/length2(c)
+assert (d/2-e/2).norm()==6 and (b-c).norm()==20
+k=symbols("k",real=True)
+w=b+k*(c-b)
+root,=solve(length2(w-d)-length2(w-e),k)
+assert 0<root<1
+V["r-pair"]=area([d,w.subs(k,root),e])
 # F=(0,y), B=(1,0) as an affine frame. Fractions of FB at G and E.
 t=unique((x/(1+x))/( (1+x)/(2+x) )-F(24,32))
 V["r-cross"]=32/(1+t)

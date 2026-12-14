@@ -8,16 +8,22 @@ Choose difficult problems by the insight they teach. A good trick is one a stude
 
 Geometry II already taught individual moves. In this volume remove the cue that tells the reader which move to use. Start a substantial idea with an approachable case, change a condition, then ask for the first useful step in a different-looking problem. Mix independent problems across techniques on the existing Review page. Difficulty checks compare the work required and the archive ratings by role with the corresponding Geometry II sets. Retain a few direct applications for fluency.
 
+### Two questions for every G3 chapter
+
+Use [AUTHORING-STANDARD §12.1](../AUTHORING-STANDARD.md#121-from-geometry-ii-to-geometry-iii-owner-2026-12-14) throughout this volume. In each packet, identify a mathematical advance beyond G2 and a problem where the student has to invent or choose an intermediate step. Check the two separately. In this batch, look for the existence argument behind the three-distance minimum, the derivation of the incenter relation from signed area weights, and the conditions under which three equal-power lines determine a unique point. Then check that the later problems leave the choice of method open.
+
 | Chapter | Decision | Prior work | Later test |
 |---|---|---|---|
-| G3.1 | What relation would finish the calculation, and how can I create it? | Similarity, cyclicity, transformations | Recognize a circle among altitude feet in G3.2 |
+| G3.1 | What relation would finish the calculation, and how can I create it? | Similarity, cyclicity, transformations | Recover an orthic perimeter from altitude data in G3.2 |
 | G3.2 | Which ratio, center or locus reduces the number of unknowns? | Cevians, area, vectors | Locate common points of circles in G3.3 |
 | G3.3 | Which point has equal powers and what is gained by using it? | G2.2, G2.6 and the new loci | Replace several angle equalities by a transformation in G3.4 |
 
 ## What follows
 
-G3.4–6 compare transformations, trigonometry and coordinates. G3.7–10 move between representations, inversion, spatial sections and timed synthesis. Reserve fresh multi-chapter problems for the volume review. Follow the chapter, volume, visual and supporting-material passes of AUTHORING-STANDARD §15. The signed lengths of G3.2 and the directed angles of G3.1 have separate conventions.
+G3.4–6 compare transformations, trigonometry and coordinates. G3.7–9 develop affine models, complex geometry and inversion. G3.10–12 connect sharp bounds, spatial reconstruction and untimed synthesis before timed work. Reserve fresh multi-chapter problems for the volume review. Follow the chapter, volume, visual and supporting-material passes of AUTHORING-STANDARD §15. The signed lengths of G3.2 and the directed angles of G3.1 have separate conventions.
 
 ## Status
 
 - G3.1 written and verified in preview. See [packet](../packets/G3.1.md).
+- G3.2 has a separate draft from before the pause. G3.3 has provisional selections only. See the [evidence and audit](../G3-AUDIT.md).
+- Further drafting is paused pending owner review of [CR-11](../G3-ARCHITECTURE.md). Apply the two acceptance tests before advancing any chapter.
