@@ -163,7 +163,10 @@ for(const theme of ['light','dark']){
   {
     const page=await open(browser,{theme});
     await page.goto(base+'/#/formulas/geometry');await page.locator('.addlist-btn').first().waitFor();
-    for(const q of ['.addlist-btn','.copy-btn'])eq(await style(page.locator(q).first(),'borderTopLeftRadius'),'9px',`${q} has 9px corners (${theme})`);
+    eq(await style(page.locator('.addlist-btn').first(),'borderTopLeftRadius'),'9px',`add-to-list has 9px corners (${theme})`);
+    // Copy LaTeX lives on a card's own page.
+    await page.goto(base+'/#/f/pythagorean-theorem');const copy=page.locator('.detail-head .copy-btn').first();await copy.waitFor();
+    eq(await style(copy,'borderTopLeftRadius'),'9px',`Copy has 9px corners (${theme})`);
     await page.goto(base+'/#/list/route-amc-geometry');await page.locator('#content h1, #content h2').first().waitFor();await page.waitForTimeout(300);
     const tool=page.locator('.list-tool:not(.on)').first();
     if(await tool.count()){await tool.hover();await page.waitForTimeout(250);
