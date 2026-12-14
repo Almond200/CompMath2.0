@@ -20,7 +20,7 @@ The aim is genuine teaching resources, not explanatory encyclopedias (spec/overv
 - **Next (owner, 2026-12-11):** an in-depth accuracy scan of this documentation, then Combinatorics & Probability II, then Number Theory II ([DEVELOPMENT-PLAN.md](DEVELOPMENT-PLAN.md), Phase 4).
 - **How to read the new books:** `#/preview` on a deployment or a local server (`python3 -m http.server 8765`, then `http://localhost:8765/#/preview`); no page of the live app links to it (the browser check asserts this). Inside the preview, "All new books" in the page menu returns to the shelf. The books stay out of the live Learn, search and recommendations until a release decision (S7).
 - **Checks:** `tools/gates.sh` runs the curriculum checks: the specification (`check-spec.py`, `build-curriculum.py`), the shelf (`build-shelf.py --check`), the figure scripts, the chapter data (`check-chapters.cjs`), the front and back matter (`check-matter.cjs`) and every verification script (`tools/curriculum/verify/`). The browser check is `tools/curriculum/check-preview.cjs`; its header comment gives the usage, and `CHAPTERS=A2.1,A2.2` limits it to some chapters.
-- **Branches:** the work is done on a `claude/` branch and reaches `main` through pull requests the owner merges; each push updates the branch's open PR, or opens a new one once the last has merged.
+- **Branches:** Claude works on a `claude/` branch and Codex on a `codex/` branch; the work reaches `main` through pull requests the owner merges; each push updates the branch's open PR, or opens a new one once the last has merged.
 
 ## Layout
 
@@ -61,4 +61,4 @@ The book IDs are `algebra-1`…`algebra-3`, `geometry-1`…`geometry-3`, `number
 
 ## Ownership
 
-Claude keeps this directory's planning files, the same way it keeps the shared Markdown (CLAUDE.md, item 5). Claude is the sole author and implementer of the new books (D2, owner 2026-11-27), in `js/data/curriculum/`. Claude is the only worker (owner, 2026-12-13): every issue Claude finds, in a chapter or in the problem database, Claude fixes and marks (a changed answer key gets a grading note, AUTHORING-STANDARD §11), by the established revision procedure (CLAUDE.md, item 5).
+Who writes which book is recorded only in [WHO-DOES-WHAT.md](../WHO-DOES-WHAT.md) (owner, 2026-12-14): Claude has written the books so far (D2, owner 2026-11-27), and Codex is writing Geometry III. Every agent records its work there when it starts and finishes. Every issue an agent finds, in a chapter or in the problem database, that agent fixes and marks (a changed answer key gets a grading note, AUTHORING-STANDARD §11), by the established revision procedure (CLAUDE.md, item 5).

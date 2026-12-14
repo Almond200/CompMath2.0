@@ -130,7 +130,7 @@ for(const theme of ['light','dark']){
     const page=await open(browser,{theme});
     const stored=k=>page.evaluate(key=>JSON.parse(localStorage.getItem(key)||'null'),k);
     await page.goto(base+'/#/preview/algebra-2');await page.locator('.bk-reset').waitFor();
-    await page.evaluate(()=>localStorage.setItem('mq-learn2',JSON.stringify({v:1,tocDetail:true,read:{'algebra-2/a2.1/1':Date.now(),'other-book/x1.1/1':1},checks:{'algebra-2/a2.1#e1':{a:'3',ok:true},'algebra-2#f1':{a:'x'},'other-book/x1.1#e1':{a:'1'}}})));
+    await page.evaluate(()=>localStorage.setItem('mq-learn2',JSON.stringify({v:1,tocDetail:true,read:{'algebra-2/A2.1/1':Date.now(),'other-book/x1.1/1':1},checks:{'algebra-2/A2.1#e1':{a:'3',ok:true},'algebra-2#f1':{a:'x'},'other-book/x1.1#e1':{a:'1'}}})));
     await page.reload();const reset=page.locator('.bk-reset');await reset.waitFor();
     ok(/^Continue with/.test(await page.locator('.bk-start').innerText()),`the seeded book offers Continue (${theme})`);
     eq(await style(reset,'color'),await varColor(page,'--accent'),`Reset textbook is blue (${theme})`);
@@ -156,6 +156,19 @@ for(const theme of ['light','dark']){
     const live=await stored('mq-learn');
     assert.deepEqual(Object.keys(live.checks),['ZZ9.9#1'],'Reset forgets only this book\'s lesson checks');checks++;
     ok(!live.last&&live.problems['2018-amc-10a-1'].notes==='kept',`Reset clears the last lesson and keeps contest problem work (${theme})`);
+    assert.deepEqual(page.errors,[]);await page.close();
+  }
+  // 9. Button leftovers (owner, 2026-12-13): Copy and add-to-list have the usual 9px corners;
+  // the list toolbar's outline buttons stay neutral on hover.
+  {
+    const page=await open(browser,{theme});
+    await page.goto(base+'/#/formulas/geometry');await page.locator('.addlist-btn').first().waitFor();
+    for(const q of ['.addlist-btn','.copy-btn'])eq(await style(page.locator(q).first(),'borderTopLeftRadius'),'9px',`${q} has 9px corners (${theme})`);
+    await page.goto(base+'/#/list/route-amc-geometry');await page.locator('#content h1, #content h2').first().waitFor();await page.waitForTimeout(300);
+    const tool=page.locator('.list-tool:not(.on)').first();
+    if(await tool.count()){await tool.hover();await page.waitForTimeout(250);
+      const c=await style(tool,'color');
+      ok(c!==await varColor(page,'--space')&&c!==await varColor(page,'--accent'),`the list toolbar stays neutral on hover (${theme}): ${c}`);}
     assert.deepEqual(page.errors,[]);await page.close();
   }
 }
