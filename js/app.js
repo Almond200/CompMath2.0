@@ -8116,6 +8116,7 @@
             <p class="learn-note">${escapeAttr(b.role.charAt(0).toUpperCase() + b.role.slice(1))}.</p>
             ${bookSearchHtml("contents")}
             <p class="bk-stats">${b.chapters.length} chapters &middot; ${learnLessonsIn(b)} lessons</p>
+            <button type="button" class="bk-reset" data-learn-reset>Reset textbook</button>
             ${start ? `<a class="hp-btn bk-start" href="${learnHash(b, start.c, lessonNum(start.l))}">${start.again ? "Continue" : "Start"} with ${start.l.code} ${uiIcon("arrow-right")}</a>` : `<p class="learn-note">No lesson in this book is written yet.</p>`}
           </div>
         </div>
@@ -8136,7 +8137,26 @@
         </ol>
       </div>`;
     wireBookSearch($content, b);
+    $content.querySelector("[data-learn-reset]").addEventListener("click", () => resetLearnBook(b));
     renderMath($content);
+  }
+  // Reset textbook (owner, 2026-12-13): after the app's own confirmation, forget the answers to
+  // the book's lesson checks and the lesson it was last opened at. Work on contest problems is
+  // kept, because Practice and Arena read the same record.
+  function resetLearnBook(b) {
+    const codes = new Set();
+    b.chapters.forEach(c => { codes.add(c.code); c.lessons.forEach(l => codes.add(l.code)); });
+    appConfirm({ title: `Reset ${b.title}?`, text: "This removes all your answers to the lesson checks in this textbook, and Continue goes back to the beginning. Your work on contest problems stays, since Practice and Arena use it too. It can't be undone.", ok: "Reset", danger: true }).then(yes => {
+      if (!yes) return;
+      learnProg = null; learnProgOk = true;
+      const p = learnProgress();
+      if (!learnProgOk) { toast("Your progress couldn't be read, so nothing was reset."); return; }
+      Object.keys(p.checks).forEach(k => { if (codes.has(k.split("#")[0])) delete p.checks[k]; });
+      if (p.last && codes.has(p.last)) delete p.last;
+      saveLearn();
+      if (location.hash === learnHash(b)) renderLearnBook(b);
+      toast(`${escapeAttr(b.title)} is reset.`);
+    });
   }
 
   // How to Use This Book (owner, 2026-10-31): the book's approach and how its parts work, linked
@@ -12299,6 +12319,9 @@ The book remembers the last lesson you opened, in this browser, and the contents
     fillStatement: (slug, el) => { const p = PROBLEM_BY_SLUG[slug]; if (p && hasProblemStatement(p)) showStatement(p, el, false, false); },
     cardName: id => BY_ID[id] ? BY_ID[id].formula.name : null,
     storageFailed: () => storageFailed(),
+    // The app's own confirmation and toast, for Reset textbook.
+    confirm: o => appConfirm(o),
+    toast: msg => toast(msg),
     // The live book view's own pieces, so a preview page looks and moves like a textbook page.
     icon: name => uiIcon(name),
     chevron: dir => stepChevron(dir),

@@ -124,6 +124,40 @@ for(const theme of ['light','dark']){
     eq(await style(here,'backgroundColor'),await varColor(page,'--c-practice'),`the current contest problem is filled purple (${theme})`);
     assert.deepEqual(page.errors,[]);await page.close();
   }
+  // 8. Reset textbook: a blue text button between the counts and Continue; the app's confirm
+  // popup; Cancel keeps everything, Reset forgets only this book's answers and reading.
+  {
+    const page=await open(browser,{theme});
+    const stored=k=>page.evaluate(key=>JSON.parse(localStorage.getItem(key)||'null'),k);
+    await page.goto(base+'/#/preview/algebra-2');await page.locator('.bk-reset').waitFor();
+    await page.evaluate(()=>localStorage.setItem('mq-learn2',JSON.stringify({v:1,tocDetail:true,read:{'algebra-2/a2.1/1':Date.now(),'other-book/x1.1/1':1},checks:{'algebra-2/a2.1#e1':{a:'3',ok:true},'algebra-2#f1':{a:'x'},'other-book/x1.1#e1':{a:'1'}}})));
+    await page.reload();const reset=page.locator('.bk-reset');await reset.waitFor();
+    ok(/^Continue with/.test(await page.locator('.bk-start').innerText()),`the seeded book offers Continue (${theme})`);
+    eq(await style(reset,'color'),await varColor(page,'--accent'),`Reset textbook is blue (${theme})`);
+    const ys=await page.evaluate(()=>['.bk-stats','.bk-reset','.bk-start'].map(q=>document.querySelector('.cp-root '+q).getBoundingClientRect().top));
+    ok(ys[0]<ys[1]&&ys[1]<ys[2],`Reset textbook sits between the counts and Continue (${theme}): ${ys}`);
+    await reset.click();let dlg=page.locator('dialog.app-confirm');await dlg.waitFor();
+    eq((await dlg.locator('button[value="ok"]').innerText()).trim(),'Reset',`the popup's action is Reset (${theme})`);
+    await dlg.locator('button[value="cancel"]').click();await dlg.waitFor({state:'detached'});
+    eq(Object.keys((await stored('mq-learn2')).checks).length,3,`Cancel keeps the answers (${theme})`);
+    await reset.click();dlg=page.locator('dialog.app-confirm');await dlg.waitFor();
+    await dlg.locator('button[value="ok"]').click();await dlg.waitFor({state:'detached'});await page.waitForTimeout(200);
+    const after=await stored('mq-learn2');
+    assert.deepEqual(Object.keys(after.read),['other-book/x1.1/1'],'Reset forgets only this book\'s reading');checks++;
+    assert.deepEqual(Object.keys(after.checks),['other-book/x1.1#e1'],'Reset forgets only this book\'s answers');checks++;
+    eq(after.tocDetail,true,`Reset keeps the contents display choice (${theme})`);
+    ok(/^Start with/.test(await page.locator('.bk-start').innerText()),`after Reset the book starts from the beginning (${theme})`);
+    // A book of the first Learn shelf: its lesson checks go, contest problem work stays.
+    await page.goto(base+'/#/learn/amc-geometry');await page.locator('.bk-reset').waitFor();
+    const code=(await page.locator('.bk-toc .lb-lesson a .lb-code').first().innerText()).trim();
+    await page.evaluate(c=>localStorage.setItem('mq-learn',JSON.stringify({v:1,last:c,read:{},checks:{[c+'#1']:{a:'2',ok:true},'ZZ9.9#1':{a:'1'}},problems:{'2018-amc-10a-1':{notes:'kept'}}})),code);
+    await page.reload();await page.locator('.bk-reset').click();dlg=page.locator('dialog.app-confirm');await dlg.waitFor();
+    await dlg.locator('button[value="ok"]').click();await dlg.waitFor({state:'detached'});await page.waitForTimeout(200);
+    const live=await stored('mq-learn');
+    assert.deepEqual(Object.keys(live.checks),['ZZ9.9#1'],'Reset forgets only this book\'s lesson checks');checks++;
+    ok(!live.last&&live.problems['2018-amc-10a-1'].notes==='kept',`Reset clears the last lesson and keeps contest problem work (${theme})`);
+    assert.deepEqual(page.errors,[]);await page.close();
+  }
 }
-console.log(`textbook centering and rail, Study sidebars, app-wide blue controls, answer choices, filter chips, page tools and the contest box: ${checks} checks passed`);
+console.log(`textbook centering and rail, Study sidebars, app-wide blue controls, answer choices, filter chips, page tools, the contest box and Reset textbook: ${checks} checks passed`);
 }finally{await browser.close();}})().catch(e=>{console.error(e);process.exit(1);});

@@ -2729,6 +2729,9 @@ body.is-landing .content { padding: 0 0 70px; }
 .bk-hero .bk-cover { flex: 0 0 180px; width: 180px; }
 .bk-hero-text { min-width: 0; }
 .bk-stats { margin: 0 0 14px; font-size: 13.5px; color: var(--text-faint); }
+/* Reset textbook (owner, 2026-12-13): a blue text button like Settings' "Reset opened strategies",
+   between the book's counts and its Continue button. */
+.bk-reset { display: block; margin: -6px 0 14px; padding: 0; border: 0; background: none; font: inherit; font-size: 13.5px; color: var(--accent); cursor: pointer; }
 .lp-main a.bk-start, .lp-main a.bk-start:visited, .bk-contents a.bk-start { background: var(--c-learn); color: #0d1a07; }
 :root[data-theme="light"] :is(.lp-main, .bk-contents) a.bk-start { color: #fff; }
 /* Dark text on the light green buttons in the dark theme (the theme's general button rule would make it pale). */
@@ -3127,7 +3130,7 @@ html[data-cols="spacious"] .content .cards { grid-template-columns: repeat(auto-
    buttons, blue, underlined on hover, Hide page tools included (owner, 2026-12-13). */
 .toc-tool { display: block; width: 100%; padding: 3px 0; border: none; background: none; color: var(--accent); font: inherit; font-size: 13px; text-align: left; cursor: pointer; }
 /* Text buttons (owner, 2026-12-13): accent text, no outline, underlined on hover. */
-:is(.toc-tool, .pt-act, .strategy-reset, .practice-answer-clear, .review-mistake-clear):is(:hover, :focus-visible):not(:disabled) { text-decoration: underline; text-underline-offset: 2px; }
+:is(.toc-tool, .pt-act, .strategy-reset, .bk-reset, .practice-answer-clear, .review-mistake-clear):is(:hover, :focus-visible):not(:disabled) { text-decoration: underline; text-underline-offset: 2px; }
 .toc-link {
   display: block; padding: 4px 10px; border-left: 2px solid var(--border); font-size: 13px; line-height: 1.35;
   color: var(--text-dim); text-decoration: none;
