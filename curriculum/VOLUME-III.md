@@ -1,6 +1,8 @@
 # Volume III · design review before drafting
 
-**Decision requested.** Review the four volumes together before writing another chapter. CR-12 revises the Algebra, Number Theory and Combinatorics & Probability specifications. It leaves the [Geometry III proposal](G3-ARCHITECTURE.md) unchanged. The question for each chapter is what a reader can now establish and what they can choose without being told how to start.
+[Read the I → II → III progression review](PROGRESSION.md) for the follow-up across all four subjects, worked examples and optional Tier II notes. The follow-up refines section plans, including Geometry III, within the existing chapter structure.
+
+**Original design decision.** Review the four volumes together before writing another chapter. CR-12 revises the Algebra, Number Theory and Combinatorics & Probability specifications. It leaves the [Geometry III proposal](G3-ARCHITECTURE.md) unchanged. The question for each chapter is what a reader can now establish and what they can choose without being told how to start.
 
 | Book | Chapters · sections | Teaching material on this branch | Author checks |
 |---|---:|---|---|
