@@ -21,7 +21,7 @@ const controlStyle = el => {
       const preview = page.locator('[data-pv="problem"] .chain-toggle');
       await preview.waitFor({ state: 'attached' });
       assert.deepEqual(await preview.evaluate(controlStyle), actual, 'preview matches Practice control');
-      for (const [key, space] of [['browse', 'formulas'], ['page', 'formulas'], ['subject', 'formulas'], ['problem', 'practice'], ['lesson', 'learn']]) {
+      for (const [key, space] of [['browse', 'formulas'], ['page', 'formulas'], ['subject', 'formulas'], ['problem', 'practice'], ['search', 'practice'], ['space', 'practice'], ['contests', 'formulas'], ['lesson', 'learn']]) {
         assert.equal(await page.locator(`[data-pv="${key}"] .pv-inner`).getAttribute('data-space'), space);
       }
       await page.goto(`${url}/#/learn/amc-geometry/s5/6`);

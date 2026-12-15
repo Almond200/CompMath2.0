@@ -211,6 +211,23 @@ for(const theme of ['light','dark']){
     for(const [pv,c] of [['lesson','--c-learn'],['page','--c-formulas']])
       eq(await page.locator(`.pv-screen[data-pv="${pv}"] .pv-inner`).evaluate(el=>{const d=document.createElement('span');d.style.color='var(--btn-hi)';el.appendChild(d);const v=getComputedStyle(d).color;d.remove();return v;}),await varColor(page,c),`the ${pv} preview's buttons take its area color (${theme})`);
     assert.deepEqual(page.errors,[]);await page.close();
+    // Part 2: Study sidebars and Problem results in search have screens of their own, and
+    // pointing at a setting brings its screen into view.
+    for(const [sidebars,spoilers] of [['show','off'],['hide','on']]){
+      const p2=await open(browser,{theme,width:1700,prefs:{studySidebars:sidebars,searchSpoilers:spoilers}});
+      await p2.goto(base+'/#/settings');await p2.locator('.pv-screen[data-pv="search"] .card-problem-result').first().waitFor({state:'attached'});
+      eq(await p2.locator('.pv-screen[data-pv="search"] .card-problem-result').count(),3,`the search screen lists three problems (${theme})`);
+      eq(await p2.locator('.pv-screen[data-pv="search"] .card-problem-result .rs-box').count(),spoilers==='on'?3:0,`the search screen follows Problem results in search: ${spoilers} (${theme})`);
+      eq(await p2.locator('.pv-screen[data-pv="space"] .pv-side').count(),sidebars==='show'?1:0,`the Practice screen follows Study sidebars: ${sidebars} (${theme})`);
+      for(const key of ['studySidebars','searchSpoilers']){
+        const row=p2.locator(`.set-row:has([data-set="${key}"])`);await row.hover();await p2.waitForTimeout(300);
+        const pv=await row.getAttribute('data-pv');const scr=p2.locator(`.pv-screen[data-pv="${pv}"]`);
+        ok(await scr.isVisible()&&await style(scr,'opacity')==='1',`pointing at ${key} shows its screen (${theme})`);
+      }
+      const row=p2.locator('.set-row:has([data-set="contestLists"])');await row.hover();await p2.waitForTimeout(300);
+      eq(await style(p2.locator('.pv-screen[data-pv="contests"]'),'opacity'),'1',`pointing at Contest sections lights its screen (${theme})`);
+      assert.deepEqual(p2.errors,[]);await p2.close();
+    }
   }
 }
 console.log(`textbook centering and rail, Study sidebars, app-wide blue controls, answer choices, filter chips, page tools, the contest box, Reset textbook, hover labels, checkboxes, popups, focus rings and the settings previews' area colors: ${checks} checks passed`);

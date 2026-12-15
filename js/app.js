@@ -4764,11 +4764,11 @@
       <div class="settings-page">
         <section class="set-panel">
           <h3 class="set-panel-title">Appearance</h3>
-          ${settingRow("Theme", "Light or dark. Dark is easier at night.", "theme", theme, [["light", "Light"], ["dark", "Dark"]], "browse page subject problem")}
-          ${settingRow("Density", "How tightly the whole app is spaced: page margins, the gaps between cards and sections, and the padding inside panels. Spacious gives everything more room; Compact fits more on each screen. Neither changes text size or card size.", "density", state.density, [["comfortable", "Comfortable"], ["spacious", "Spacious"], ["compact", "Compact"]], "browse page subject problem")}
-          ${settingRow("Study sidebars", "Show section navigation beside Learn, Practice, and Arena.", "studySidebars", state.studySidebars, [["show", "Show"], ["hide", "Hide"]])}
+          ${settingRow("Theme", "Light or dark. Dark is easier at night.", "theme", theme, [["light", "Light"], ["dark", "Dark"]], "browse page subject space problem search")}
+          ${settingRow("Density", "How tightly the whole app is spaced: page margins, the gaps between cards and sections, and the padding inside panels. Spacious gives everything more room; Compact fits more on each screen. Neither changes text size or card size.", "density", state.density, [["comfortable", "Comfortable"], ["spacious", "Spacious"], ["compact", "Compact"]], "browse page subject space problem search")}
+          ${settingRow("Study sidebars", "Show section navigation beside Learn, Practice, and Arena.", "studySidebars", state.studySidebars, [["show", "Show"], ["hide", "Hide"]], "space")}
           ${settingRow("Card size", "How big each card is while browsing. Large cards are wider, so fewer fit across.", "cols", state.cols, [["regular", "Regular"], ["spacious", "Large"]], "browse")}
-          ${settingRow("Text size", "Adjusts the size of reading text, headings, and math.", "text", state.text, [["normal", "Normal"], ["large", "Large"], ["larger", "Larger"]], "browse page subject problem")}
+          ${settingRow("Text size", "Adjusts the size of reading text, headings, and math.", "text", state.text, [["normal", "Normal"], ["large", "Large"], ["larger", "Larger"]], "browse page subject space problem search")}
         </section>
         <section class="set-panel">
           <h3 class="set-panel-title">Reading the math</h3>
@@ -4800,7 +4800,7 @@
             ? "Arena uses your finished card and topic Practice sets, mistake reasons and follow-up answers to recommend skills to study."
             : "Your card and topic Practice set results and review answers stay in Practice.", "setStudy", state.setStudy, [["off", "Off"], ["on", "On"]])}
           ${settingRow("Strategy", "On a problem's page, the strategy and the cards it uses. Click to show keeps them closed until you press Show, so you can try the problem first; Shown opens them at once. Either way, Show and Hide beside the heading open and close them.<br><button type='button' class='strategy-reset' data-reset-strategies>Reset opened strategies</button> Closes strategies you previously opened on problem pages.", "strategy", state.strategy, [["show", "Shown"], ["click", "Click to show"]], "problem")}
-          ${settingRow("Problem results in search", "What a problem shows in search results. Name only gives the problem, its contest and year, so a result never hints at the method; With cards and strategy also lists the cards it uses and the start of its strategy.", "searchSpoilers", state.searchSpoilers, [["off", "Name only"], ["on", "With cards and strategy"]])}
+          ${settingRow("Problem results in search", "What a problem shows in search results. Name only gives the problem, its contest and year, so a result never hints at the method; With cards and strategy also lists the cards it uses and the start of its strategy.", "searchSpoilers", state.searchSpoilers, [["off", "Name only"], ["on", "With cards and strategy"]], "search")}
         </section>
         <section class="set-panel">
           <h3 class="set-panel-title">Arena</h3>
@@ -5236,7 +5236,7 @@
   // A screen may be laid out wider than the others (the subject page carries the sidebar too),
   // keeping the same proportions, so all three frames are the same size.
   function pvScreen(key, label, inner, w) {
-    const space = key === "problem" ? "practice" : key === "lesson" ? "learn" : "formulas";
+    const space = { problem: "practice", search: "practice", space: "practice", lesson: "learn" }[key] || "formulas";
     return `<figure class="pv-screen" data-pv="${key}"><div class="pv-frame"><div class="pv-inner" data-space="${space}" style="--space:var(--c-${space});--space-soft:var(--cs-${space})"${w ? ` data-w="${w}"` : ""}>${inner}</div></div><figcaption class="pv-label">${label}</figcaption></figure>`;
   }
   function pvBrowseHtml() {
@@ -5284,6 +5284,28 @@
     return e ? `<div class="detail"><div class="detail-head"><h2 class="card-name">${e.formula.name}</h2></div><div class="detail-body">${contestHtml(e.formula)}</div></div>` : "";
   }
 
+  // Search results, for "Problem results in search": three problems of one paper as search
+  // lists them, with or without their cards and strategy.
+  const PV_SEARCH = "2026 AMC 10A";
+  function pvSearchHtml() {
+    const ps = PROBLEM_DB.filter(p => p.cname === PV_SEARCH.slice(5) && p.year === +PV_SEARCH.slice(0, 4) && p.strategy && p.cards.length).slice(0, 3);
+    return ps.length ? `<h1 class="results-meta"><strong>${ps.length}</strong> results for &ldquo;<strong>${PV_SEARCH}</strong>&rdquo; <span class="rm-kinds">${ps.length} problems</span></h1>
+      <div class="cards search-results">${ps.map(problemResultHtml).join("")}</div>` : "";
+  }
+  // Practice's own page, for "Study sidebars": its section navigation beside it, drawn with the
+  // sidebar's markup, or the page alone at full width.
+  function pvSpaceHtml() {
+    const page = spaceHeadHtml("practice") + SPACE_SECTIONS.practice.slice(0, 3).map(([, title], i) => `<section class="sh-section"><h3>${title}</h3>${i ? "" : `<p class="practice-panel-intro">Choose a topic to build an untimed set. Broader topics include all their subtopics.</p>`}</section>`).join("");
+    if (state.studySidebars === "hide") return page;
+    const side = `<div class="sidebar pv-side"><div class="nav-group open" data-group="practice">
+        <div class="nav-space-head"><span class="nsh-label">${SPACES.practice.label}</span><button type="button" class="nsh-info" tabindex="-1">${uiIcon("info")}</button><span class="nsh-ask">${SPACES.practice.ask}</span></div>
+        <div class="nav-group-body"><div class="nav-group-inner"><div class="nav-section nav-home-section open">
+          <button type="button" class="nav-section-btn nav-space-toggle active"><span>${SPACES.practice.label}</span>${uiIcon("chevron-right")}</button>
+          <div class="nav-subs"><div class="nav-subs-inner">${SPACE_SECTIONS.practice.map(([, title]) => `<a class="nav-sub-link nav-space-link">${title}</a>`).join("")}</div></div>
+        </div></div></div>
+      </div></div>`;
+    return `<div class="pv-shell">${side}<div class="pv-main">${page}</div></div>`;
+  }
   function pvProblemHtml() {
     const p = PROBLEM_DB.find(x => x.ref === PV_PROBLEM);
     return p ? problemDetailHtml(p, true) : "";
@@ -5336,9 +5358,11 @@
       pvScreen("browse", "Cards while browsing", pvBrowseHtml()) +
       pvScreen("page", "A card&rsquo;s page", pvPageHtml()) +
       pvScreen("subject", "A subject page", pvSubjectHtml(), PV_W + 260) +
-      pvScreen("problem", "A problem page", pvProblemHtml()) +
+      pvScreen("space", "Practice&rsquo;s page", pvSpaceHtml(), state.studySidebars === "hide" ? 0 : PV_W + 260) +
       pvScreen("contests", "A card&rsquo;s practice problems", pvContestsHtml()) +
       pvScreen("lesson", "A lesson", pvLessonHtml(), PV_W + 260) +
+      pvScreen("problem", "A problem page", pvProblemHtml()) +
+      pvScreen("search", "Problems in search results", pvSearchHtml()) +
       `</div>
       <button type="button" class="pv-nav pv-next" aria-label="More previews">${uiIcon("chevron-right")}</button>`;
     const SHOW = 3, screens = [...aside.querySelectorAll(".pv-screen")];
@@ -8994,6 +9018,20 @@ The book remembers the last lesson you opened, in this browser, and the contents
   // The first paragraph of a lesson, for its result card (the card clamps it).
   const lessonLead = x => learnLessonSummary(x.c, x.l || x.c.lessons[0])?.lead || "";
 
+  // A problem as search lists it: its name, contest and year, and with "Problem results in
+  // search" set to show them, the cards it uses and its strategy.
+  function problemResultHtml(p) {
+    return `<a class="card card-result card-problem-result" href="#/problem/${p.slug}">
+        <div class="card-head"><h4 class="card-name">${refShort(p.ref)}</h4><span class="card-tags"><span class="badge badge-problem">PROBLEM</span></span></div>
+        <div class="card-meta"><span class="level-range">${escapeAttr(p.fam)} &middot; ${p.year}</span></div>
+        ${state.searchSpoilers === "on" ? `<div class="rs-box">${[["pattern", "Pattern"], ["method", "Method"], ["formula", "Formulas"]].map(([k, label]) => {
+          const ids = p.cards.filter(id => BY_ID[id] && BY_ID[id].kind === k).slice(0, 3);
+          return ids.length ? `<div class="rs-line"><span class="rs-k">${label}</span><span class="rs-v">${ids.map(id => BY_ID[id].formula.name).join(", ")}</span></div>` : "";
+        }).join("")}</div>
+        ${p.strategy ? `<p class="card-desc">${p.strategy}</p>` : ""}` : ""}
+        <div class="more-hint">Open ${uiIcon("chevron-right")}</div>
+      </a>`;
+  }
   function renderSearchResults() {
     // "lesson" and "chapter" only steer lessons to the front; the rest of the search runs
     // without them, so "power of a point lesson" lists the same cards as "power of a point".
@@ -9127,19 +9165,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
             <div class="more-hint">Open ${uiIcon("chevron-right")}</div>
           </a>`;
       }
-      if (it.problem) {
-        const p = it.problem;
-        return `<a class="card card-result card-problem-result" href="#/problem/${p.slug}">
-            <div class="card-head"><h4 class="card-name">${refShort(p.ref)}</h4><span class="card-tags"><span class="badge badge-problem">PROBLEM</span></span></div>
-            <div class="card-meta"><span class="level-range">${escapeAttr(p.fam)} &middot; ${p.year}</span></div>
-            ${state.searchSpoilers === "on" ? `<div class="rs-box">${[["pattern", "Pattern"], ["method", "Method"], ["formula", "Formulas"]].map(([k, label]) => {
-              const ids = p.cards.filter(id => BY_ID[id] && BY_ID[id].kind === k).slice(0, 3);
-              return ids.length ? `<div class="rs-line"><span class="rs-k">${label}</span><span class="rs-v">${ids.map(id => BY_ID[id].formula.name).join(", ")}</span></div>` : "";
-            }).join("")}</div>
-            ${p.strategy ? `<p class="card-desc">${p.strategy}</p>` : ""}` : ""}
-            <div class="more-hint">Open ${uiIcon("chevron-right")}</div>
-          </a>`;
-      }
+      if (it.problem) return problemResultHtml(it.problem);
       const l = it.list;
       return `<a class="card card-result card-list-result" href="#/list/${l.id}">
           <div class="card-head"><h4 class="card-name">${escapeAttr(l.name)}</h4><span class="card-tags"><span class="badge badge-list">LIST</span></span></div>
