@@ -1991,8 +1991,13 @@ select.tool-in { cursor: pointer; }
   flex: 0 0 auto; font-size: 11px; font-weight: 700; letter-spacing: 0.05em;
   text-transform: uppercase; color: var(--text-faint); margin: 0 0 8px;
 }
-.adv-selected-wrap { flex: 0 0 auto; margin: 2px 0 14px; }
+/* Selected tags take at most half of the space under the search box and then scroll on their
+   own, so Popular tags (or Matching tags) always keeps at least half to scroll in (owner,
+   2026-12-15). */
+.adv-lists { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; }
+.adv-selected-wrap { flex: 0 1 auto; min-height: 0; max-height: 50%; display: flex; flex-direction: column; margin: 2px 0 14px; }
 .adv-selected-wrap[hidden] { display: none; }
+.adv-grid-wrap { flex: 1 1 0; min-height: 0; display: flex; flex-direction: column; }
 .adv-tag-grid {
   flex: 1 1 auto; min-height: 0; overflow-y: auto;
   display: flex; flex-wrap: wrap; gap: 7px; align-content: flex-start;
@@ -2031,7 +2036,7 @@ select.tool-in { cursor: pointer; }
 }
 .adv-tag-search:focus { outline: none; border-color: var(--accent); }
 .adv-tag-empty { padding: 8px 2px; color: var(--text-faint); font-size: 12.5px; }
-.adv-tag-selected { display: flex; flex-wrap: wrap; gap: 7px; }
+.adv-tag-selected { display: flex; flex-wrap: wrap; gap: 7px; align-content: flex-start; min-height: 0; overflow-y: auto; padding: 2px; margin: 0 -2px; }
 .adv-tag-sel { cursor: pointer; }
 .adv-tag-x { opacity: 0.85; margin-left: 1px; }
 
@@ -2375,6 +2380,11 @@ body[data-space="none"] { --space: var(--text-dim); --space-soft: var(--bg-panel
    so a block with its own area color (the book preview, the home progress) carries it too. */
 body, .pv-shell, .pv-inner, .hm-progress { --btn-hi: var(--space); --btn-hi-soft: var(--space-soft); }
 body[data-space="none"] { --btn-hi: var(--accent); --btn-hi-soft: var(--accent-soft); }
+/* App-wide controls are blue in every area (owner, 2026-12-15). Browse by Tag and Filters open from
+   the top bar on any page, and the add-to-list menu and the search suggestions belong to no area,
+   so everything inside them (the apply button, Clear, the chips' highlight) takes the accent, not
+   the area colour of the page behind them. */
+.app-wide, .listmenu, .cmd-suggest { --btn-hi: var(--accent); --btn-hi-soft: var(--accent-soft); --space: var(--accent); --space-soft: var(--accent-soft); }
 [data-tint="formulas"] { --tint: var(--c-formulas); --tint-soft: var(--cs-formulas); }
 [data-tint="methods"] { --tint: var(--c-methods); --tint-soft: var(--cs-methods); }
 [data-tint="patterns"] { --tint: var(--c-patterns); --tint-soft: var(--cs-patterns); }
@@ -4272,11 +4282,13 @@ body[data-space="practice"] .sh-recent .hp-label { display: block; margin: 0 0 1
 .book-search-option .bks-snip { color: var(--text-dim); font-size: 0.82em; line-height: 1.35; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
 /* The found reference entry: a soft band reaching about 12px past the text on every side (a layer
    behind the paragraph, so nothing moves), held for a moment and then faded out slowly (owner,
-   2026-11-07). Its corners are 8px: a shadow spread from a rounded box rounded them to 22px. */
+   2026-11-07). Its corners are 7px: a shadow spread from a rounded box rounded them to 22px. It
+   reaches 4px above and below and 8px to each side (owner, 2026-12-15: a little tighter, so it
+   stays clear of the controls beside a paragraph), and the new books use the same band. */
 .bks-found { position: relative; isolation: isolate; }
 .bks-target:focus { outline: none; } /* The temporary band marks the reference jump; this paragraph is not a control. */
 .bks-found::before {
-  content: ""; position: absolute; inset: -6px -12px; z-index: -1; border-radius: 8px; pointer-events: none;
+  content: ""; position: absolute; inset: -4px -8px; z-index: -1; border-radius: 7px; pointer-events: none;
   animation: bks-glow 4.6s ease-in forwards;
 }
 @keyframes bks-glow {
@@ -4393,6 +4405,10 @@ dialog::backdrop { background: var(--backdrop); }
 .app-confirm h3 { margin: 0 0 6px; font-size: calc(17px * var(--tx)); }
 .app-confirm p { margin: 0; font-size: calc(14px * var(--tx)); line-height: 1.55; color: var(--text-dim); }
 .app-confirm-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 18px; }
+.app-confirm-actions[hidden] { display: none; }
+/* Import a list's Back (owner, 2026-12-15) goes back a step, so it sits at the left. */
+.app-confirm-actions:has(> [data-dlg="back"]) { justify-content: flex-start; }
+.app-confirm-actions [data-dlg="back"] { display: inline-flex; align-items: center; gap: 6px; }
 .app-confirm .hp-btn.app-confirm-danger { background: var(--level-oly); border-color: var(--level-oly); color: #fff; }
 .ge-handle { display: inline-flex; align-items: center; justify-content: center; cursor: grab; touch-action: none; color: var(--text-faint); }
 .ge-handle svg { fill: currentColor; }
