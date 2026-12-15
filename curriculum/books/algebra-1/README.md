@@ -12,6 +12,8 @@
 
 **Instructional approach.** Use short proof and explanation prompts alongside numerical exercises; algebraic accuracy and representation choices matter more than speed.
 
+**Progression into Volume II.** See the [curriculum audit](../../TIER-I.md) and [exit assessments](../../TIER-I-ASSESSMENTS.md). Each chapter ends with an independent check for later mixed practice. All checks and lessons here are proposed.
+
 ## Chapter contents
 
 | **Chapter**     | **Focus**                                       | **Basis** |

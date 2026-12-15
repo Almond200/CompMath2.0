@@ -97,14 +97,6 @@ window.MATH_CURRICULUM_SHELF = {
       {
        "id": "A1.3.6",
        "title": "Rate models: stages, currents and moving reference frames"
-      },
-      {
-       "id": "A1.3.7",
-       "title": "Money, allocation and everyday quantitative constraints"
-      },
-      {
-       "id": "A1.3.8",
-       "title": "Rounding, clock angles and elapsed time"
       }
      ]
     },
@@ -1468,10 +1460,6 @@ window.MATH_CURRICULUM_SHELF = {
       {
        "id": "G1.7.6",
        "title": "Tangential quadrilaterals and equal tangent lengths"
-      },
-      {
-       "id": "G1.7.7",
-       "title": "Rolling circles, belts and tangent arcs"
       }
      ]
     },
@@ -1537,7 +1525,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "G1.9.6",
-       "title": "Regular polyhedra, nets and surface shortest paths"
+       "title": "Nets and surface paths"
       },
       {
        "id": "G1.9.7",
@@ -2606,7 +2594,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "N1.5.6",
-       "title": "Digital roots, alternating sums and arithmetic calendars"
+       "title": "Digit sums and alternating sums across bases"
       }
      ]
     },
@@ -2711,14 +2699,6 @@ window.MATH_CURRICULUM_SHELF = {
       {
        "id": "N1.9.5",
        "title": "Mixed integer investigation"
-      },
-      {
-       "id": "N1.9.6",
-       "title": "Figurate numbers and exact integer bounds"
-      },
-      {
-       "id": "N1.9.7",
-       "title": "Squares and powers between exact bounds"
       }
      ]
     }
@@ -3489,10 +3469,6 @@ window.MATH_CURRICULUM_SHELF = {
       {
        "id": "C1.6.4",
        "title": "Independent continuous choices and regions"
-      },
-      {
-       "id": "C1.6.5",
-       "title": "Reading data displays and reconstructing statistics"
       }
      ]
     },

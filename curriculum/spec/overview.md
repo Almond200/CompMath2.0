@@ -8,7 +8,7 @@ Consolidated development edition · November 2026 \| CompMath2.0 Learn redesign
 
 ## Executive summary
 
-**Volume I builds fluency; Volume II builds mathematical depth; Volume III builds strategic problem-solving mastery.** The supplied Think Academy Olympiad Year 2 Term A lessons anchor the intermediate level. The advanced level is now explicitly directed toward difficult AIME and other demanding exact-answer competitions, with selective proof-based extensions when they serve the mathematics. It is not a transition into a separate introductory olympiad-proof course.
+**Volume I builds fluency and independent elementary problem solving. Volume II builds mathematical depth. Volume III builds strategic problem-solving mastery.** The supplied Think Academy Olympiad Year 2 Term A lessons anchor the intermediate level. The advanced level is now explicitly directed toward difficult AIME and other demanding exact-answer competitions, with selective proof-based extensions when they serve the mathematics. It is not a transition into a separate introductory olympiad-proof course.
 
 The twelve books are four independently paced subject ladders. Students can advance in one subject while strengthening another; the cross-subject bridge table identifies the few specific concepts needed from a different book. Competition labels are approximate learning benchmarks, not strict gates or guaranteed scores.
 
