@@ -127,7 +127,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
 | [G3.1](books/geometry-3/G3.01-auxiliary-constructions-and-strategic-angle-chasing.md) | Auxiliary Constructions and Strategic Angle Chasing | Proposed | 6 | S4 | [packet](packets/G3.1.md) · changed-bound Practice and delayed Review in preview · [CR-11 review](G3-ARCHITECTURE.md) |
-| [G3.2](books/geometry-3/G3.02-advanced-triangle-configurations-and-metric-relations.md) | Advanced Triangle Configurations and Metric Relations | Proposed | 7 | S0 | Earlier branch draft held for revision · [CR-11 review](G3-ARCHITECTURE.md) |
+| [G3.2](books/geometry-3/G3.02-advanced-triangle-configurations-and-metric-relations.md) | Advanced Triangle Configurations and Metric Relations | Proposed | 7 | S0 | [Earlier six-section draft](https://github.com/Almond200/CompMath2.0/blob/archive/g3-2-pre-revision/js/data/curriculum/geometry-3/g3.02.js) archived for reference · [CR-11 review](G3-ARCHITECTURE.md) |
 | [G3.3](books/geometry-3/G3.03-advanced-circle-configurations-and-radical-axes.md) | Advanced Circle Configurations and Radical Axes | Proposed | 9 | S0 | Provisional notes only · [CR-11 review](G3-ARCHITECTURE.md) |
 | [G3.4](books/geometry-3/G3.04-spiral-similarity-rotations-and-homothety.md) | Spiral Similarity and Advanced Transformation Geometry | Proposed | 6 | S0 | Direct and indirect similarities · [CR-11 review](G3-ARCHITECTURE.md) |
 | [G3.5](books/geometry-3/G3.05-advanced-trigonometric-geometry.md) | Advanced Trigonometric Geometry | Proposed | 6 | S0 | Trigonometric networks · [CR-11 review](G3-ARCHITECTURE.md) |
