@@ -138,7 +138,10 @@ for(const theme of ['light','dark']){
     ok(ys[0]<ys[1]&&ys[1]<ys[2],`Reset textbook sits between the counts and Continue (${theme}): ${ys}`);
     await reset.click();let dlg=page.locator('dialog.app-confirm');await dlg.waitFor();
     eq((await dlg.locator('button[value="ok"]').innerText()).trim(),'Reset',`the popup's action is Reset (${theme})`);
-    await dlg.locator('button[value="cancel"]').click();await dlg.waitFor({state:'detached'});
+    await dlg.locator('.app-confirm-cancel').click();await dlg.waitFor({state:'detached'});
+    eq(Object.keys((await stored('mq-learn2')).checks).length,3,`Cancel keeps the answers (${theme})`);
+    await reset.click();dlg=page.locator('dialog.app-confirm');await dlg.waitFor();
+    await dlg.locator('.app-dialog-x').click();await dlg.waitFor({state:'detached'});
     eq(Object.keys((await stored('mq-learn2')).checks).length,3,`the X keeps the answers (${theme})`);
     await reset.click();dlg=page.locator('dialog.app-confirm');await dlg.waitFor();
     await dlg.locator('button[value="ok"]').click();await dlg.waitFor({state:'detached'});await page.waitForTimeout(200);
@@ -193,8 +196,10 @@ for(const theme of ['light','dark']){
     const x=dlg.locator('.app-dialog-x');ok(await x.isVisible(),`a confirmation has an X (${theme})`);
     eq(await x.getAttribute('aria-label'),'Close',`the X is named Close (${theme})`);
     eq(await dlg.evaluate(d=>getComputedStyle(d,'::backdrop').backgroundColor),await varColor(page,'--backdrop'),`popups share one backdrop (${theme})`);
-    eq(await page.evaluate(()=>document.activeElement.getAttribute('aria-label')),'Close',`the confirmation opens on its X, so a stray Enter does nothing (${theme})`);
-    eq(await dlg.locator('button',{hasText:'Cancel'}).count(),0,`a popup with an X has no Cancel button (${theme})`);
+    // A red confirmation keeps Cancel beside its action (owner, 2026-12-15) and opens on it.
+    eq((await page.evaluate(()=>document.activeElement.textContent)).trim(),'Cancel',`a red confirmation opens on Cancel, so a stray Enter does nothing (${theme})`);
+    const acts=await dlg.locator('.app-confirm-actions button').evaluateAll(b=>b.map(x=>x.textContent.trim()));
+    assert.deepEqual(acts,['Cancel','Reset'],`a red confirmation has Cancel, then its action (${theme})`);checks++;
     await x.click();await dlg.waitFor({state:'detached'});
     assert.deepEqual(page.errors,[]);await page.close();
   }
@@ -284,22 +289,108 @@ for(const theme of ['light','dark']){
     await back.click();
     eq((await nl.locator('h3').innerText()).trim(),'New list',`Back returns to New list (${theme})`);
     ok(await nl.locator('[data-dlg="blank"]').isVisible()&&!(await nl.locator('.nl-drop').isVisible())&&!(await back.isVisible()),`Back shows the two choices again (${theme})`);
+    eq(await nl.evaluate(d=>document.getElementById(d.getAttribute('aria-labelledby'))?.textContent.trim()),'New list',`the popup is named by its heading (${theme})`);
     await nl.locator('.app-dialog-x').click();await nl.waitFor({state:'detached'});
     // The new books' search marks a glossary or index entry with the live books' fading blue band.
     for(const [q,group,sel] of [['Union and intersection','Glossary','.cp-gl-e'],['absolute value','Index','.cp-ix li']]){
       await page.goto(base+'/#/preview/algebra-2');const inp=page.locator('.cp-search input:visible').first();await inp.waitFor();
-      await inp.fill(q);await page.locator('.cp-search .book-search-option:visible',{hasText:group}).first().click();
+      await inp.fill(q);await page.locator('.cp-search .book-search-option:visible',{has:page.locator('.set-find-group',{hasText:new RegExp('^'+group+'$')})}).first().click();
       const found=page.locator(sel+'.bks-found');await found.waitFor();
       ok((await found.innerText()).toLowerCase().includes(q.toLowerCase()),`the ${group.toLowerCase()} result is marked (${theme})`);
       const band=await found.evaluate(el=>{const b=getComputedStyle(el,'::before');return {bg:b.backgroundColor,anim:b.animationName,top:b.top,left:b.left};});
       ok(band.anim==='bks-glow'&&/91, 140, 255/.test(band.bg),`the ${group.toLowerCase()} band is the live books' blue (${theme}): ${JSON.stringify(band)}`);
       ok(band.top==='-4px'&&band.left==='-8px',`the band stays close to its entry (${theme}): ${JSON.stringify(band)}`);
-      const y=await found.evaluate(el=>{const r=el.getBoundingClientRect();return r.top>80&&r.bottom<innerHeight;});
-      ok(y,`the marked entry is in view below the header bars (${theme})`);
-      if(theme==='light'){await page.waitForTimeout(5200);eq(await page.locator(sel+'.bks-found').count(),0,`the band fades away (${group})`);}
+      await page.waitForTimeout(1800);
+      const y=await found.evaluate(el=>{const r=el.getBoundingClientRect();return {top:Math.round(r.top),bottom:Math.round(r.bottom),h:innerHeight,scroll:Math.round(scrollY)};});
+      ok(y.top>80&&y.bottom<y.h,`the marked entry is in view below the header bars (${theme}): ${JSON.stringify(y)}`);
+      if(theme==='light'){await page.waitForTimeout(3400);eq(await page.locator(sel+'.bks-found').count(),0,`the band fades away (${group})`);}
     }
     assert.deepEqual(page.errors,[]);await page.close();
   }
 }
-console.log(`textbook centering and rail, Study sidebars, app-wide blue controls, answer choices, filter chips, page tools, the contest box, Reset textbook, hover labels, checkboxes, popups, focus rings, the settings previews' area colors, link math, Browse by Tag, New list and the new books' search band: ${checks} checks passed`);
+// 13. Contrast (audit, 2026-12-15): words on fills and tints reach 4.5:1 in both themes.
+// The ratio of an element's text color to the background it sits on, with see-through
+// backgrounds laid over their parents'.
+const contrast=loc=>loc.evaluate(el=>{
+  // Chrome reports a color-mix() as color(srgb r g b / a) with 0-1 channels.
+  const rgba=c=>{const srgb=/^color\(srgb/.test(c),m=c.replace(/^color\(srgb/,'').match(/[\d.]+/g).map(Number);const v=m.length===3?[...m,1]:m;return srgb?[v[0]*255,v[1]*255,v[2]*255,v[3]]:v;};
+  const over=(top,bot)=>{const a=top[3];return [0,1,2].map(i=>top[i]*a+bot[i]*(1-a)).concat(1);};
+  let layers=[],n=el;while(n&&n.nodeType===1){const b=rgba(getComputedStyle(n).backgroundColor);if(b[3]>0)layers.push(b);if(b[3]===1)break;n=n.parentElement;}
+  let bg=[255,255,255,1];for(const l of layers.reverse())bg=over(l,bg);
+  const fg=over(rgba(getComputedStyle(el).color),bg);
+  const lum=c=>{const f=v=>{v/=255;return v<=0.03928?v/12.92:((v+0.055)/1.055)**2.4;};return 0.2126*f(c[0])+0.7152*f(c[1])+0.0722*f(c[2]);};
+  const [a,b]=[lum(fg),lum(bg)].sort((x,y)=>y-x);return Math.round((a+0.05)/(b+0.05)*100)/100;
+});
+for(const theme of ['light','dark']){
+  const page=await open(browser,{theme});
+  // Practice's Topics/Cards tabs.
+  await page.goto(base+'/#/practice');const tab=page.locator('.concept-modes button[aria-selected="true"]');await tab.waitFor();
+  const tc=await contrast(tab);ok(tc>=4.5,`the chosen concept tab reads at 4.5:1 (${theme}): ${tc}`);
+  // Labels, badges and feedback, drawn on a card.
+  await page.evaluate(()=>{const d=document.createElement('div');d.id='cx';d.className='card';d.innerHTML=
+    ['amc','aime-early','aime-late','olympiad'].map(t=>`<span class="tagpill tagpill-${t}"><span class="tp-tier">${t}</span><span class="tp-imp tp-imp-lowest">LOWEST</span></span>`).join('')+
+    ['MATHCOUNTS','AMC10','AMC12','AIME','Olympiad'].map(b=>`<span class="badge badge-${b}">${b}</span>`).join('')+
+    '<span class="tp-imp tp-imp-lower">LOWER</span><span class="rs-verify ok">ok</span><span class="rs-verify bad">bad</span><span class="nl-error">error</span>'+
+    '<p class="card-example">x</p><span class="pt-cell hl">10</span>';document.querySelector('.content').prepend(d);});
+  for(const q of ['.tp-tier','.tp-imp','.badge','.rs-verify','.nl-error','.pt-cell.hl']){
+    const all=page.locator('#cx '+q),n=await all.count();
+    for(let i=0;i<n;i++){const c=await contrast(all.nth(i)),t=(await all.nth(i).innerText()).trim();ok(c>=4.5,`${q} "${t}" reads at 4.5:1 (${theme}): ${c}`);}
+  }
+  const ex=await page.locator('#cx .card-example').evaluate(el=>getComputedStyle(el,'::before').color);
+  eq(ex,await varColor(page,'--gold-ink'),`the Example label uses the gold for words (${theme})`);
+  eq(await style(page.locator('#cx .tp-imp-lowest').first(),'opacity'),'1',`importance labels are not faded (${theme})`);
+  // Filled buttons in each area's color: white (light) or dark (dark) words.
+  for(const a of ['methods','patterns','arena','practice','learn','formulas']){
+    const c=await page.evaluate(a=>{const s=document.createElement('button');s.className='hp-btn';s.style.cssText=`background:var(--c-${a});color:var(--btn-on);border:0`;s.textContent='Go';document.querySelector('#cx').appendChild(s);return s.outerHTML;},a);
+    const r=await contrast(page.locator('#cx button.hp-btn').last());ok(r>=4.5,`a filled ${a} button reads at 4.5:1 (${theme}): ${r}`);
+  }
+  // The red action of a confirmation (Reset textbook).
+  await page.goto(base+'/#/preview/algebra-2');await page.locator('.bk-reset').click();
+  const del=page.locator('dialog.app-confirm .app-confirm-danger');await del.waitFor();
+  const dc=await contrast(del);ok(dc>=4.5,`a confirmation's red action reads at 4.5:1 (${theme}): ${dc}`);
+  eq(await style(del,'backgroundColor'),await page.evaluate(()=>{const d=document.createElement('span');d.style.color='var(--danger)';document.body.appendChild(d);const c=getComputedStyle(d).color;d.remove();return c;}),`the red action uses the danger color (${theme})`);
+  // A toast is a polite live region, so screen readers say it.
+  await page.keyboard.press('Escape');await del.waitFor({state:'detached'});
+  await page.goto(base+'/#/f/pythagorean-theorem');await page.locator('.detail-head .copy-btn').first().click();
+  const toastEl=page.locator('#mq-toast');await toastEl.waitFor({state:'attached'});
+  ok(await toastEl.getAttribute('role')==='status'&&await toastEl.getAttribute('aria-live')==='polite',`a toast is announced politely (${theme})`);
+  assert.deepEqual(page.errors,[]);await page.close();
+}
+// 14. Screen readers and robustness (audit, 2026-12-15).
+{
+  const page=await open(browser);
+  // The command suggestions: the search box is their combobox and follows the arrow keys.
+  await page.goto(base+'/#/');const box=page.locator('#search-input');await box.fill('Special:');
+  await page.locator('.cmd-suggest .cs-item').first().waitFor();
+  eq(await box.getAttribute('role'),'combobox','the search box is the suggestions\' combobox');
+  eq(await box.getAttribute('aria-expanded'),'true','the box says the suggestions are open');
+  const active=()=>page.evaluate(()=>{const id=document.getElementById('search-input').getAttribute('aria-activedescendant'),o=id&&document.getElementById(id);return o?{id,sel:o.getAttribute('aria-selected'),on:o.classList.contains('is-active')}:null;});
+  const a0=await active();ok(a0&&a0.sel==='true'&&a0.on,`the first suggestion is the active one: ${JSON.stringify(a0)}`);
+  await box.press('ArrowDown');const a1=await active();
+  ok(a1&&a1.id!==a0.id&&a1.sel==='true'&&a1.on,`the arrow key moves the active suggestion: ${JSON.stringify(a1)}`);
+  eq(await page.locator('.cmd-suggest [aria-selected="true"]').count(),1,'one suggestion is selected');
+  await box.press('Escape');await page.mouse.click(5,600);
+  eq(await box.getAttribute('aria-expanded'),'false','the box says the suggestions are closed');
+  // A stray % in a Special address no longer breaks the page.
+  await page.goto(base+'/#/special/whatlinkshere/%');await page.waitForTimeout(800);
+  ok(await page.locator('.content').count()>0,'a Special address with a stray % still opens a page');
+  // Statistics: each row's label is a row heading, and each table is named by its heading.
+  await page.goto(base+'/#/special/statistics');await page.locator('.special-table').first().waitFor();
+  ok(await page.locator('.special-table th[scope="row"]').count()>10,'Statistics labels are row headings');
+  ok(await page.locator('.special-table').first().evaluate(t=>!!document.getElementById(t.getAttribute('aria-labelledby'))),'each Statistics table is named by its heading');
+  // A hover label stays while the pointer moves onto it.
+  await page.locator('#settings-btn').hover();const tip=page.locator('.app-tip');await tip.waitFor({state:'visible'});
+  const tb=await tip.boundingBox();await page.mouse.move(tb.x+tb.width/2,tb.y+tb.height/2,{steps:4});await page.waitForTimeout(400);
+  ok(await tip.isVisible(),'the hover label can be pointed at');
+  await page.keyboard.press('Escape');ok(!(await tip.isVisible()),'Escape closes the hover label');
+  // A textbook check with an empty box says what to do.
+  const chk=page.locator('[data-cp-check]').first();
+  for(let n=1;n<=8;n++){await page.goto(base+'/#/preview/algebra-2/a2.1/'+n);await page.locator('.cp-root').first().waitFor();await page.waitForTimeout(300);if(await chk.count())break;}
+  await chk.waitFor();
+  const id=await chk.getAttribute('data-cp-check');await page.locator(`[data-cp-input="${id}"]`).fill('');await chk.click();
+  const res=page.locator(`[data-cp-result="${id}"]`);
+  ok(await res.isVisible()&&/Type an answer first/.test(await res.innerText()),'Check on an empty box asks for an answer');
+  assert.deepEqual(page.errors,[]);await page.close();
+}
+console.log(`textbook centering and rail, Study sidebars, app-wide blue controls, answer choices, filter chips, page tools, the contest box, Reset textbook, hover labels, checkboxes, popups, focus rings, the settings previews' area colors, link math, Browse by Tag, New list, the new books' search band, text contrast, toasts, popup names, the command suggestions, Statistics, hover labels and empty answers: ${checks} checks passed`);
 }finally{await browser.close();}})().catch(e=>{console.error(e);process.exit(1);});
