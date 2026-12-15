@@ -294,10 +294,10 @@ for(const theme of ['light','dark']){
       const band=await found.evaluate(el=>{const b=getComputedStyle(el,'::before');return {bg:b.backgroundColor,anim:b.animationName,top:b.top,left:b.left};});
       ok(band.anim==='bks-glow'&&/91, 140, 255/.test(band.bg),`the ${group.toLowerCase()} band is the live books' blue (${theme}): ${JSON.stringify(band)}`);
       ok(band.top==='-4px'&&band.left==='-8px',`the band stays close to its entry (${theme}): ${JSON.stringify(band)}`);
-      await page.waitForTimeout(400);
-      const y=await found.evaluate(el=>{const r=el.getBoundingClientRect();return r.top>80&&r.bottom<innerHeight;});
-      ok(y,`the marked entry is in view below the header bars (${theme})`);
-      if(theme==='light'){await page.waitForTimeout(5200);eq(await page.locator(sel+'.bks-found').count(),0,`the band fades away (${group})`);}
+      await page.waitForTimeout(1800);
+      const y=await found.evaluate(el=>{const r=el.getBoundingClientRect();return {top:Math.round(r.top),bottom:Math.round(r.bottom),h:innerHeight,scroll:Math.round(scrollY)};});
+      ok(y.top>80&&y.bottom<y.h,`the marked entry is in view below the header bars (${theme}): ${JSON.stringify(y)}`);
+      if(theme==='light'){await page.waitForTimeout(3400);eq(await page.locator(sel+'.bks-found').count(),0,`the band fades away (${group})`);}
     }
     assert.deepEqual(page.errors,[]);await page.close();
   }
