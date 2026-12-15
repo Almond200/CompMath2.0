@@ -2158,8 +2158,8 @@ select.tool-in { cursor: pointer; }
 .special-page { margin-top: 22px; }
 .special-note { font-size: var(--fs-md); color: var(--text-dim); margin: 0 0 16px; }
 .special-table { border-collapse: collapse; font-size: var(--fs-md); }
-.special-table td { padding: 5px 18px 5px 0; border-bottom: 1px solid var(--border); color: var(--text); }
-.special-table td + td { text-align: right; font-variant-numeric: tabular-nums; color: var(--text-dim); }
+.special-table :is(th, td) { text-align: left; font-weight: inherit; padding: 5px 18px 5px 0; border-bottom: 1px solid var(--border); color: var(--text); }
+.special-table :is(th, td) + td { text-align: right; font-variant-numeric: tabular-nums; color: var(--text-dim); }
 
 /* Settings > Figure captions on cards > Hide: the picture only, on the browsing grid. The card's
    own page (.detail) keeps its captions, where they are part of the explanation. */
@@ -3604,8 +3604,8 @@ html[data-text="larger"] .try-block .try-sub, html[data-text="larger"] .detail-b
   .prob-row .prob-open, .rc-name,              /* practice problems */
   .pl-item, .pl-item span, .ct-name, .daily-title   /* lists and contests */
 ) { color: var(--text-head); }
-:root[data-theme="dark"] :is(.detail-table td, .special-table td, table:not(.detail-table) th) { color: var(--text-table); }
-:root[data-theme="dark"] .detail-table td:first-child, :root[data-theme="dark"] .special-table td + td { color: var(--text-dim); }
+:root[data-theme="dark"] :is(.detail-table td, .special-table td, .special-table th, table:not(.detail-table) th) { color: var(--text-table); }
+:root[data-theme="dark"] .detail-table td:first-child, :root[data-theme="dark"] .special-table :is(th, td) + td { color: var(--text-dim); }
 
 /* Dark mode, second pass: Related chips, the random-problem
    buttons, and the math in formula boxes drop one step from white. Dark only. */
@@ -5125,7 +5125,7 @@ input:is([type="checkbox"], [type="radio"], [type="range"]) { accent-color: var(
 .card-preview { border-radius: var(--menu-radius); }
 /* App hover labels: a control's title shows in the app's own label (the textbook rail's look). */
 .app-tip { position: fixed; z-index: 1000; max-width: 320px; padding: 6px 11px; border: 1px solid var(--border-light); border-radius: 8px;
-  background: var(--bg-card); color: var(--text); font-size: var(--fs-ui); font-weight: 600; line-height: 1.35; box-shadow: var(--ui-shadow); pointer-events: none; }
+  background: var(--bg-card); color: var(--text); font-size: var(--fs-ui); font-weight: 600; line-height: 1.35; box-shadow: var(--ui-shadow); }
 .app-tip[hidden] { display: none; }
 /* A mouse or touch press never leaves a focus ring; the keyboard always shows one. */
 :root[data-pointer] :focus-visible:not(input:not([type="checkbox"], [type="radio"], [type="range"]), textarea, select) { outline: none !important; }

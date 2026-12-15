@@ -1445,7 +1445,11 @@
     const lr = learnRoute(location.hash);
     if (lr) return lr;
     m = location.hash.match(/^#\/special\/([^/]+)(?:\/(.*))?$/);
-    if (m) return { type: "special", name: m[1].toLowerCase(), arg: decodeURIComponent(m[2] || "") };
+    if (m) {
+      // A stray % in a typed or pasted address would make decodeURIComponent throw; keep the raw text.
+      let arg = m[2] || ""; try { arg = decodeURIComponent(arg); } catch (e) {}
+      return { type: "special", name: m[1].toLowerCase(), arg };
+    }
     return { type: "home" };
   }
 
@@ -1715,14 +1719,21 @@
   // Hover labels (owner, 2026-12-14): a control's title shows in the app's own label, the look of
   // the textbook rail's chapter labels, rather than the browser's plain one. The title moves to
   // data-hint the first time the pointer or keyboard reaches it, so the browser's label never
-  // shows; a control with no words of its own keeps them as its accessible name.
+  // shows; a control with no words of its own keeps them as its accessible name, and one with
+  // words keeps the title as its description. The label can be pointed at (it stays while the
+  // pointer moves onto it), Escape closes it, and inside an open popup it is drawn in the popup,
+  // above the page's top layer. Math in a label is typeset.
   (() => {
-    let tip = null, timer = 0, owner = null, quiet = null;   // quiet: just pressed, so no label until the pointer leaves it
-    const hide = () => { clearTimeout(timer); owner = null; if (tip) tip.hidden = true; };
+    let tip = null, timer = 0, leave = 0, owner = null, quiet = null;   // quiet: just pressed, so no label until the pointer leaves it
+    const hide = () => { clearTimeout(timer); clearTimeout(leave); owner = null; if (tip) tip.hidden = true; };
     const show = t => {
       if (!t.isConnected || !t.dataset.hint) return;
-      if (!tip) { tip = document.createElement("div"); tip.className = "app-tip"; tip.setAttribute("role", "tooltip"); document.body.appendChild(tip); }
+      if (!tip) { tip = document.createElement("div"); tip.className = "app-tip"; tip.id = "app-tip"; tip.setAttribute("role", "tooltip"); }
+      const host = t.closest("dialog[open]") || document.body;
+      if (tip.parentNode !== host) host.appendChild(tip);
       tip.textContent = t.dataset.hint; tip.hidden = false;
+      if (/\$[^$]+\$/.test(t.dataset.hint) && window.renderMathInElement)
+        renderMathInElement(tip, { delimiters: [{ left: "$", right: "$", display: false }], throwOnError: false });
       const r = t.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight;
       const top = r.bottom + 8 + h > innerHeight - 8 ? r.top - h - 8 : r.bottom + 8;
       tip.style.top = Math.max(8, top) + "px";
@@ -1735,11 +1746,15 @@
       if (title) {
         t.dataset.hint = title; t.removeAttribute("title");
         if (!t.hasAttribute("aria-label") && !t.textContent.trim()) t.setAttribute("aria-label", title);
+        else if (!t.hasAttribute("aria-description") && title !== (t.getAttribute("aria-label") || t.textContent.trim())) t.setAttribute("aria-description", title);
       }
       return t.dataset.hint ? t : null;
     };
     document.addEventListener("mouseover", e => {
-      const t = from(e.target); if (t === owner) return;
+      if (tip && !tip.hidden && tip.contains(e.target)) { clearTimeout(leave); return; }
+      const t = from(e.target); if (t === owner) { clearTimeout(leave); return; }
+      // Leaving for plain page: a short pause, so the pointer can cross onto the label.
+      if (!t && owner && tip && !tip.hidden) { clearTimeout(leave); leave = setTimeout(hide, 150); quiet = null; return; }
       hide(); if (t === quiet) return;
       quiet = null; if (!t) return;
       owner = t; timer = setTimeout(() => show(t), 450);
@@ -12029,11 +12044,12 @@ The book remembers the last lesson you opened, in this browser, and the contents
       desc: "Counts of cards, problems, contests, topics, textbooks, connections, figures and your own use.",
       page: () => {
         const fmt = n => typeof n === "number" ? n.toLocaleString() : n;
-        const row = (k, v) => `<tr><td>${k}</td><td>${fmt(v)}</td></tr>`;
+        const row = (k, v) => `<tr><th scope="row">${k}</th><td>${fmt(v)}</td></tr>`;
         const sub = (k, v) => row("&nbsp;&nbsp;&nbsp;" + k, v);
         const pct = (n, d) => d ? ` <span class="st-pct">(${Math.round(100 * n / d)}%)</span>` : "";
         const of = (n, d) => fmt(n) + pct(n, d);
-        const table = (title, rows, note) => `<h3 class="st-head">${title}</h3>${note ? `<p class="special-note">${note}</p>` : ""}<table class="special-table">${rows}</table>`;
+        let tableN = 0;
+        const table = (title, rows, note) => { const id = `st-head-${++tableN}`; return `<h3 class="st-head" id="${id}">${title}</h3>${note ? `<p class="special-note">${note}</p>` : ""}<table class="special-table" aria-labelledby="${id}">${rows}</table>`; };
         const byKind = k => ALL.filter(e => e.kind === k);
         const fs = byKind("formula"), ms = byKind("method"), ps = byKind("pattern");
         // The library: the four kinds by subject, and the newest batch.
@@ -12351,22 +12367,35 @@ The book remembers the last lesson you opened, in this browser, and the contents
   $suggest.className = "cmd-suggest";
   $suggest.hidden = true;
   $suggest.setAttribute("role", "listbox");
+  $suggest.id = "cmd-suggest";
+  $suggest.setAttribute("aria-label", "Command suggestions");
   $search.parentElement.appendChild($suggest);
+  // The search box is the list's combobox: it says whether the list is open and which row the
+  // arrow keys have reached, so a screen reader follows the rows while focus stays in the box.
+  $search.setAttribute("role", "combobox");
+  $search.setAttribute("aria-autocomplete", "list");
+  $search.setAttribute("aria-controls", "cmd-suggest");
+  $search.setAttribute("aria-expanded", "false");
+  function markActive(row) {
+    $suggest.querySelectorAll(".cs-item").forEach(r => { const on = r === row; r.classList.toggle("is-active", on); r.setAttribute("aria-selected", on); });
+    if (row) $search.setAttribute("aria-activedescendant", row.id); else $search.removeAttribute("aria-activedescendant");
+  }
   function showSuggest(items) {
-    $suggest.innerHTML = items.map((it, i) => `<button type="button" role="option" class="cs-item${i === 0 ? " is-active" : ""}" ${
+    $suggest.innerHTML = items.map((it, i) => `<button type="button" role="option" id="cs-opt-${i}" tabindex="-1" aria-selected="${i === 0}" class="cs-item${i === 0 ? " is-active" : ""}" ${
       it.text.startsWith("#/") ? `data-href="${escapeAttr(it.text)}"` : `data-command="${escapeAttr(it.text)}"`}>
       <span class="cs-title">${it.label || escapeAttr(it.text)}</span><span class="cs-desc">${it.note || ""}</span></button>`).join("");
     $suggest.hidden = !items.length;
+    $search.setAttribute("aria-expanded", String(!!items.length));
+    markActive(items.length ? $suggest.querySelector(".cs-item") : null);
     if (window.renderMathInElement) renderMathInElement($suggest, { delimiters: [{ left: "$", right: "$", display: false }], throwOnError: false });
   }
-  function hideSuggest() { $suggest.hidden = true; }
+  function hideSuggest() { $suggest.hidden = true; $search.setAttribute("aria-expanded", "false"); $search.removeAttribute("aria-activedescendant"); }
   function moveSuggestion(step) {
     const rows = [...$suggest.querySelectorAll(".cs-item")];
     if (!rows.length || $suggest.hidden) return;
     let i = rows.findIndex(r => r.classList.contains("is-active"));
-    rows.forEach(r => r.classList.remove("is-active"));
     i = (i + step + rows.length) % rows.length;
-    rows[i].classList.add("is-active");
+    markActive(rows[i]);
     rows[i].scrollIntoView({ block: "nearest" });
   }
   function activeSuggestion() { return $suggest.hidden ? null : $suggest.querySelector(".cs-item.is-active"); }
@@ -12422,7 +12451,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
     storageFailed: () => storageFailed(),
     // The app's own confirmation and toast, for Reset textbook.
     confirm: o => appConfirm(o),
-    toast: msg => toast(msg),
+    toast: (msg, ms) => toast(msg, ms),
     // The live book view's own pieces, so a preview page looks and moves like a textbook page.
     icon: name => uiIcon(name),
     chevron: dir => stepChevron(dir),
@@ -12618,6 +12647,21 @@ The book remembers the last lesson you opened, in this browser, and the contents
     return true;
   }
 
+  // Math in a name, written for plain text (the browser tab): $\frac{a}{b}$ reads a/b, $\sqrt{x}$
+  // reads √x, $\le$ reads ≤, rather than "fracab".
+  const TEX_SYMBOLS = { le: "≤", leq: "≤", ge: "≥", geq: "≥", ne: "≠", neq: "≠", pm: "±", cdot: "·", times: "×", div: "÷",
+    infty: "∞", pi: "π", theta: "θ", alpha: "α", beta: "β", gamma: "γ", delta: "δ", phi: "φ", omega: "ω", sum: "∑", prod: "∏",
+    angle: "∠", triangle: "△", circ: "°", equiv: "≡", approx: "≈", to: "→", in: "∈", ldots: "…", cdots: "⋯", dots: "…" };
+  function texToPlain(str) {
+    let t = String(str).replace(/\$([^$]*)\$/g, (m, tex) => {
+      let x = tex.replace(/\\left|\\right|\\,|\;|\\!|\\displaystyle/g, "").replace(/\\(?:text|mathrm|operatorname|mathbf|mathit)\{([^{}]*)\}/g, "$1");
+      for (let i = 0; i < 4; i++) x = x.replace(/\\[dt]?frac\{([^{}]*)\}\{([^{}]*)\}/g, (m2, a, b) => (a.length > 1 ? `(${a})` : a) + "/" + (b.length > 1 ? `(${b})` : b))
+        .replace(/\\sqrt\{([^{}]*)\}/g, (m2, a) => "√" + (a.length > 1 ? `(${a})` : a));
+      x = x.replace(/\\([a-zA-Z]+)/g, (m2, w) => TEX_SYMBOLS[w] || w).replace(/\\/g, "");
+      return x.replace(/[{}]/g, "");
+    });
+    return t.replace(/\$/g, "").replace(/\s+/g, " ").trim();
+  }
   function updatePageTitle(route, paper) {
     const brand = "Competition Math Reference";
     let label;
@@ -12631,7 +12675,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
     } else if (route.type === "learn") label = [route.howto ? "How to Use This Book" : route.review ? "Review Problems" : route.challenge ? "Challenge Problems" : route.lesson ? route.lesson.code + " " + route.lesson.title : route.chapter?.title, route.book.title].filter(Boolean).join(" · ");
     else if (route.practiceSet && topicPracticeSet) label = [topicPracticeSet.status === 'finished' ? route.practiceReview ? 'Review' : 'Results' : null, isMock(topicPracticeSet) ? 'Mock set' : 'Practice set', practiceSetLabel(topicPracticeSet)].filter(Boolean).join(' · ');
     else label = $content.querySelector("h1, h2")?.textContent || SPACES[state.space]?.label;
-    label = String(label || "").replace(/<[^>]*>/g, "").replace(/\$/g, "").replace(/\\([a-z]+)/gi, "$1").replace(/[{}]/g, "").replace(/\s+/g, " ").trim();
+    label = texToPlain(String(label || "").replace(/<[^>]*>/g, ""));
     document.title = label && label !== brand ? label + " — " + brand : brand;
   }
 

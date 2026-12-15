@@ -22,7 +22,7 @@
   let kit = null, chapter = null, chapterKey = null, bound = false, labels = {}, pageOfRef = {}, names = {}, book = null, chap = null;
 
   // ---------- storage: one key, never overwritten if it cannot be read ----------
-  let prog = null, progOk = true;
+  let prog = null, progOk = true, progWarned = false;
   function progress() {
     if (prog) return prog;
     let v = null;
@@ -32,7 +32,9 @@
     return prog;
   }
   function save() {
-    if (!progOk) return;
+    // The stored record could not be read: it is kept as it is for recovery, and nothing new is
+    // written over it. Say so once, so a reader does not think new answers are being kept.
+    if (!progOk) { if (!progWarned && kit) { progWarned = true; kit.toast("Your saved textbook progress couldn't be read, so new answers in the textbooks aren't being saved. The old record is kept.", 8000); } return; }
     try { localStorage.setItem(STORE, JSON.stringify(prog)); } catch (e) { if (kit) kit.storageFailed(); }
   }
   // An import (Settings) replaces the stored value; read it afresh on the next render.
@@ -344,7 +346,9 @@
   // the word returns to plain text. Each line toggles on its own, and which are open is kept with the problem.
   function hintOpen(id) { const h = (progress().checks[answerKey(id)] || {}).hintsOpen; return Array.isArray(h) ? h : []; }
   function hintLine(id, it, k, open) {
-    return `<p class="cp-hint${open ? " is-open" : ""}"><button type="button" class="cp-hint-btn" data-cp-hint="${id}" data-k="${k}" aria-expanded="${open}">Hint</button>`
+    // Several hints are told apart by number for screen readers; the line itself still reads Hint.
+    const n = (it.hints || []).length > 1 ? ` aria-label="Hint ${k + 1} of ${it.hints.length}"` : "";
+    return `<p class="cp-hint${open ? " is-open" : ""}"><button type="button" class="cp-hint-btn" data-cp-hint="${id}" data-k="${k}" aria-expanded="${open}"${n}>Hint</button>`
       + `<span class="cp-hint-t"${open ? "" : " hidden"}>: ${inline(it.hints[k])}</span></p>`;
   }
   function hintHtml(id, it) {
@@ -888,7 +892,12 @@
   }
   function check(id, art) {
     const input = art.querySelector(`[data-cp-input="${id}"]`);
-    const a = input.value.trim(); if (!a) { input.focus(); return; }
+    const a = input.value.trim();
+    if (!a) {   // nothing typed: say so under the box (a status line, so it is read out) and stay in the box
+      const res = art.querySelector(`[data-cp-result="${id}"]`);
+      if (res) { res.hidden = false; res.className = "lc-result lc-unread"; res.textContent = "Type an answer first, then press Check."; }
+      input.focus(); return;
+    }
     record(id, a, art);
   }
   // Opens or closes a solution; the choice is remembered with the answer.
@@ -1031,7 +1040,7 @@
     if (r.anchor) { pendingAnchor = r.anchor; pendingFlash = true; }
     if (location.hash === r.href) {
       const el = r.anchor && document.getElementById(r.anchor); pendingAnchor = null; pendingFlash = false;
-      if (el) { flash(el); el.scrollIntoView({ block: "center", behavior: "smooth" }); }
+      if (el) { flash(el); el.scrollIntoView({ block: "center", behavior: (window.AppAccessibility?.reducedMotion?.() ? "auto" : "smooth") }); }
     } else location.hash = r.href;
   }
 
@@ -1089,7 +1098,7 @@
         if (el && ref.getAttribute("href") === location.hash) {
           e.preventDefault();
           if (see) flash(el);
-          el.scrollIntoView({ block: see ? "center" : "start", behavior: "smooth" });
+          el.scrollIntoView({ block: see ? "center" : "start", behavior: (window.AppAccessibility?.reducedMotion?.() ? "auto" : "smooth") });
         }
         else { pendingAnchor = ref.dataset.cpAnchor; pendingFlash = see; }
       }

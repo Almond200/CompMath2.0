@@ -350,5 +350,41 @@ for(const theme of ['light','dark']){
   ok(await toastEl.getAttribute('role')==='status'&&await toastEl.getAttribute('aria-live')==='polite',`a toast is announced politely (${theme})`);
   assert.deepEqual(page.errors,[]);await page.close();
 }
-console.log(`textbook centering and rail, Study sidebars, app-wide blue controls, answer choices, filter chips, page tools, the contest box, Reset textbook, hover labels, checkboxes, popups, focus rings, the settings previews' area colors, link math, Browse by Tag, New list, the new books' search band, text contrast, toasts and popup names: ${checks} checks passed`);
+// 14. Screen readers and robustness (audit, 2026-12-15).
+{
+  const page=await open(browser);
+  // The command suggestions: the search box is their combobox and follows the arrow keys.
+  await page.goto(base+'/#/');const box=page.locator('#search-input');await box.fill('Special:');
+  await page.locator('.cmd-suggest .cs-item').first().waitFor();
+  eq(await box.getAttribute('role'),'combobox','the search box is the suggestions\' combobox');
+  eq(await box.getAttribute('aria-expanded'),'true','the box says the suggestions are open');
+  const active=()=>page.evaluate(()=>{const id=document.getElementById('search-input').getAttribute('aria-activedescendant'),o=id&&document.getElementById(id);return o?{id,sel:o.getAttribute('aria-selected'),on:o.classList.contains('is-active')}:null;});
+  const a0=await active();ok(a0&&a0.sel==='true'&&a0.on,`the first suggestion is the active one: ${JSON.stringify(a0)}`);
+  await box.press('ArrowDown');const a1=await active();
+  ok(a1&&a1.id!==a0.id&&a1.sel==='true'&&a1.on,`the arrow key moves the active suggestion: ${JSON.stringify(a1)}`);
+  eq(await page.locator('.cmd-suggest [aria-selected="true"]').count(),1,'one suggestion is selected');
+  await box.press('Escape');await page.mouse.click(5,600);
+  eq(await box.getAttribute('aria-expanded'),'false','the box says the suggestions are closed');
+  // A stray % in a Special address no longer breaks the page.
+  await page.goto(base+'/#/special/whatlinkshere/%');await page.waitForTimeout(800);
+  ok(await page.locator('.content').count()>0,'a Special address with a stray % still opens a page');
+  // Statistics: each row's label is a row heading, and each table is named by its heading.
+  await page.goto(base+'/#/special/statistics');await page.locator('.special-table').first().waitFor();
+  ok(await page.locator('.special-table th[scope="row"]').count()>10,'Statistics labels are row headings');
+  ok(await page.locator('.special-table').first().evaluate(t=>!!document.getElementById(t.getAttribute('aria-labelledby'))),'each Statistics table is named by its heading');
+  // A hover label stays while the pointer moves onto it.
+  await page.locator('#settings-btn').hover();const tip=page.locator('.app-tip');await tip.waitFor({state:'visible'});
+  const tb=await tip.boundingBox();await page.mouse.move(tb.x+tb.width/2,tb.y+tb.height/2,{steps:4});await page.waitForTimeout(400);
+  ok(await tip.isVisible(),'the hover label can be pointed at');
+  await page.keyboard.press('Escape');ok(!(await tip.isVisible()),'Escape closes the hover label');
+  // A textbook check with an empty box says what to do.
+  const chk=page.locator('[data-cp-check]').first();
+  for(let n=1;n<=8;n++){await page.goto(base+'/#/preview/algebra-2/a2.1/'+n);await page.locator('.cp-root').first().waitFor();await page.waitForTimeout(300);if(await chk.count())break;}
+  await chk.waitFor();
+  const id=await chk.getAttribute('data-cp-check');await page.locator(`[data-cp-input="${id}"]`).fill('');await chk.click();
+  const res=page.locator(`[data-cp-result="${id}"]`);
+  ok(await res.isVisible()&&/Type an answer first/.test(await res.innerText()),'Check on an empty box asks for an answer');
+  assert.deepEqual(page.errors,[]);await page.close();
+}
+console.log(`textbook centering and rail, Study sidebars, app-wide blue controls, answer choices, filter chips, page tools, the contest box, Reset textbook, hover labels, checkboxes, popups, focus rings, the settings previews' area colors, link math, Browse by Tag, New list, the new books' search band, text contrast, toasts, popup names, the command suggestions, Statistics, hover labels and empty answers: ${checks} checks passed`);
 }finally{await browser.close();}})().catch(e=>{console.error(e);process.exit(1);});
