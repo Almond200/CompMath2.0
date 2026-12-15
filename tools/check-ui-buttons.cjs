@@ -392,5 +392,34 @@ for(const theme of ['light','dark']){
   ok(await res.isVisible()&&/Type an answer first/.test(await res.innerText()),'Check on an empty box asks for an answer');
   assert.deepEqual(page.errors,[]);await page.close();
 }
-console.log(`textbook centering and rail, Study sidebars, app-wide blue controls, answer choices, filter chips, page tools, the contest box, Reset textbook, hover labels, checkboxes, popups, focus rings, the settings previews' area colors, link math, Browse by Tag, New list, the new books' search band, text contrast, toasts, popup names, the command suggestions, Statistics, hover labels and empty answers: ${checks} checks passed`);
+// 15. The math tools (audit, 2026-12-15): whole numbers are read strictly, edge cases are
+// explained, blank fields are not zeros, and every field has a name.
+{
+  const page=await open(browser);
+  const tool=async(id,sel)=>{await page.goto(base+'/#/f/'+id);await page.locator(sel).first().waitFor();};
+  const go=async(btn)=>{await page.locator(btn).click();await page.waitForTimeout(120);};
+  await tool('multiplicative-order','.mp-a');await page.locator('.mp-a').fill('3.9');await go('.mp-go');
+  ok(await page.locator('.mp-out .tool-err').isVisible(),'3.9 is not read as 3 in the powers tool');
+  await tool('euclidean-algorithm','.eu-a');await page.locator('.eu-a').fill('-240');await go('.eu-go');
+  ok(/gcd\(-240, 46\)/.test(await page.locator('.eu-out .tool-cap').innerText()),'Bézout keeps the sign of a negative a');
+  await tool('vertex-form','.fg-f');await page.locator('.fg-f').fill('1/x');await page.locator('.fg-lo').fill('-2.03');await page.locator('.fg-hi').fill('2');await go('.fg-go');
+  const dpath=await page.locator('.fg-svg .fg-curve').getAttribute('d');
+  ok((dpath.match(/M/g)||[]).length>=2,'the graph of 1/x is not joined across x = 0');
+  await page.locator('.fg-lo').fill('5');await go('.fg-go');
+  eq(await page.locator('.fg-svg').evaluate(s=>s.childElementCount),0,'a bad x-range clears the old curve');
+  await tool('chicken-mcnugget','.cm-a');await page.locator('.cm-a').fill('1');await go('.cm-go');
+  ok(/no<\/b> total is impossible|no total is impossible/i.test(await page.locator('.cm-out').innerText()),'a coin of 1 makes every total reachable');
+  await tool('quadratic-formula','.q-b');await page.locator('.q-b').fill('');await go('.q-go');
+  ok(/Fill in a, b and c/.test(await page.locator('.q-out').innerText()),'a blank coefficient is not read as 0');
+  eq(await page.locator('.q-b').getAttribute('aria-label'),'b, the coefficient of x','the quadratic tool\'s fields are named');
+  await tool('geometric-series','.gs-r');await page.locator('.gs-r').fill('-0.5');await go('.gs-go');
+  ok(await page.locator('.gs-svg rect[y="80"]').count()>0,'negative terms hang below the axis');
+  ok(/alternate in sign/.test(await page.locator('.gs-cap').innerText()),'the caption says the terms alternate');
+  await page.locator('.gs-a').fill('0');await go('.gs-go');
+  ok(/every term is 0/.test(await page.locator('.gs-cap').innerText()),'a = 0 is explained');
+  await tool('vietas-general','.vt-c');
+  ok(/coefficients/.test(await page.locator('.vt-c').getAttribute('aria-label')||''),'a field is named by the words before it');
+  assert.deepEqual(page.errors,[]);await page.close();
+}
+console.log(`textbook centering and rail, Study sidebars, app-wide blue controls, answer choices, filter chips, page tools, the contest box, Reset textbook, hover labels, checkboxes, popups, focus rings, the settings previews' area colors, link math, Browse by Tag, New list, the new books' search band, text contrast, toasts, popup names, the command suggestions, Statistics, hover labels, empty answers and the math tools: ${checks} checks passed`);
 }finally{await browser.close();}})().catch(e=>{console.error(e);process.exit(1);});

@@ -6,6 +6,11 @@
   function K(tex, disp) { try { return window.katex ? katex.renderToString(tex, { throwOnError: false, displayMode: !!disp }) : tex; } catch (e) { return tex; } }
   function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
   function r2(x) { return Math.round(x * 100) / 100; }
+  // A field read as a whole integer: "3.9", "1e2" or a number past 2^53 is not one, so it reads as
+  // NaN (like an empty field) and the widget says what it needs instead of answering for 3 or 1.
+  function intIn(host, sel) { var v = host.querySelector(sel).value.trim(); if (!/^[+-]?\d+$/.test(v)) return NaN; var n = Number(v); return Number.isSafeInteger(n) ? n : NaN; }
+  // A field read as a number: an empty field is NaN, not 0.
+  function numIn(host, sel) { var v = host.querySelector(sel).value.trim(); return v === "" ? NaN : Number(v); }
 
   // ---------- roots of unity ----------
   W["roots-of-unity"] = { mount: function (host) {
@@ -104,7 +109,7 @@
     var grid = host.querySelector(".pt-grid"), cap = host.querySelector(".pt-cap");
     var C = []; for (var n = 0; n <= N; n++) { C[n] = []; for (var k = 0; k <= n; k++) C[n][k] = (k === 0 || k === n) ? 1 : C[n - 1][k - 1] + C[n - 1][k]; }
     function build() {
-      var mode = parseInt(host.querySelector(".pt-mode").value, 10);
+      var mode = intIn(host, ".pt-mode");
       var html = "";
       for (var n = 0; n <= N; n++) {
         html += '<div class="pt-row">';
@@ -141,7 +146,7 @@
       '<div class="tool-out mp-out"></div></div>';
     var out = host.querySelector(".mp-out");
     function run() {
-      var a = parseInt(host.querySelector(".mp-a").value, 10), m = parseInt(host.querySelector(".mp-m").value, 10);
+      var a = intIn(host, ".mp-a"), m = intIn(host, ".mp-m");
       if (!(m > 1 && m <= 1e6) || !isFinite(a)) { out.innerHTML = '<div class="tool-err">Need an integer a and a modulus m from 2 to 1,000,000.</div>'; return; }
       a = ((a % m) + m) % m;
       var seq = [1 % m], seen = { "1": 0 }, cur = 1 % m, cycleStart = -1;
@@ -168,15 +173,16 @@
       '<div class="tool-out eu-out"></div></div>';
     var out = host.querySelector(".eu-out");
     function run() {
-      var a0 = Math.abs(parseInt(host.querySelector(".eu-a").value, 10)), b0 = Math.abs(parseInt(host.querySelector(".eu-b").value, 10));
+      var sa = intIn(host, ".eu-a"), sb = intIn(host, ".eu-b"), a0 = Math.abs(sa), b0 = Math.abs(sb);
       if (!isFinite(a0) || !isFinite(b0) || (!a0 && !b0) || a0 > 1e15 || b0 > 1e15) { out.innerHTML = '<div class="tool-err">Enter two integers up to 10¹⁵, not both 0.</div>'; return; }
       var rows = [], a = a0, b = b0;
       while (b) { var q = Math.floor(a / b), r = a - q * b; rows.push([a, q, b, r]); a = b; b = r; }
-      var e = egcd(a0, b0), g = e[0], x = e[1], y = e[2];
+      // The steps run on |a| and |b|; the identity is written for the integers as entered.
+      var e = egcd(a0, b0), g = e[0], x = sa < 0 ? -e[1] : e[1], y = sb < 0 ? -e[2] : e[2];
       out.innerHTML =
         '<table class="tool-tbl"><tr><th>a</th><th>=</th><th>q</th><th>· b</th><th>+ r</th></tr>' +
         rows.map(function (rw) { return "<tr><td>" + rw[0] + "</td><td>=</td><td>" + rw[1] + "</td><td>· " + rw[2] + "</td><td>+ " + rw[3] + "</td></tr>"; }).join("") + "</table>" +
-        '<div class="tool-cap">gcd(' + a0 + ", " + b0 + ") = <b>" + g + "</b>, and Bézout: " + K(a0 + "\\cdot(" + x + ")+" + b0 + "\\cdot(" + y + ")=" + g) + ".</div>";
+        '<div class="tool-cap">gcd(' + sa + ", " + sb + ") = <b>" + g + "</b>, and Bézout: " + K("(" + sa + ")\\cdot(" + x + ")+(" + sb + ")\\cdot(" + y + ")=" + g) + "." + (sa < 0 || sb < 0 ? " The steps use the sizes |a| and |b|; the signs return in the identity." : "") + "</div>";
     }
     host.querySelector(".eu-go").addEventListener("click", run);
     host.querySelectorAll(".eu-a,.eu-b").forEach(function (i) { i.addEventListener("keydown", function (e) { if (e.key === "Enter") run(); }); });
@@ -192,9 +198,10 @@
       '<div class="tool-out cm-out"></div></div>';
     var out = host.querySelector(".cm-out");
     function run() {
-      var a = parseInt(host.querySelector(".cm-a").value, 10), b = parseInt(host.querySelector(".cm-b").value, 10);
+      var a = intIn(host, ".cm-a"), b = intIn(host, ".cm-b");
       if (!(a > 0) || !(b > 0) || a > 1e6 || b > 1e6) { out.innerHTML = '<div class="tool-err">Enter positive integers up to 1,000,000.</div>'; return; }
       if (gcd2(a, b) !== 1) { out.innerHTML = '<div class="tool-cap">gcd(' + a + ", " + b + ") = " + gcd2(a, b) + " ≠ 1 — only multiples of the gcd are reachable, so infinitely many totals are impossible. Try coprime a, b.</div>"; return; }
+      if (a === 1 || b === 1) { out.innerHTML = '<div class="tool-cap">With a coin of 1, every total 0, 1, 2, … is reachable, so <b>no</b> total is impossible. (The formula ab − a − b gives −1 here: there is no largest impossible total.)</div>'; return; }
       var frob = a * b - a - b;
       var impossibleCount = (a - 1) * (b - 1) / 2;
       if (frob > 20000) {
@@ -261,12 +268,12 @@
   W["vertex-form"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Function grapher</div>' +
-      '<div class="tool-row">f(x) = <input class="tool-in fg-f" type="text" value="(x-2)^2 - 3" style="width:180px"> x ∈ [<input class="tool-in fg-lo" type="number" value="-6" style="width:52px">, <input class="tool-in fg-hi" type="number" value="6" style="width:52px">]<span class="tool-lim">x, + − * / ^, sin cos tan sqrt abs ln log exp</span> <button class="hp-btn tool-btn2 fg-go">Plot</button></div>' +
+      '<div class="tool-row">f(x) = <input class="tool-in fg-f" aria-label="f(x)" type="text" value="(x-2)^2 - 3" style="width:180px"> x ∈ [<input class="tool-in fg-lo" aria-label="x-min" type="number" value="-6" style="width:52px">, <input class="tool-in fg-hi" aria-label="x-max" type="number" value="6" style="width:52px">]<span class="tool-lim">x, + − * / ^, sin cos tan sqrt abs ln log exp</span> <button class="hp-btn tool-btn2 fg-go">Plot</button></div>' +
       '<svg viewBox="0 0 460 300" class="tool-svg fg-svg"></svg><div class="tool-cap fg-cap"></div></div>';
     var svg = host.querySelector(".fg-svg"), cap = host.querySelector(".fg-cap");
     function run() {
       var lo = parseFloat(host.querySelector(".fg-lo").value), hi = parseFloat(host.querySelector(".fg-hi").value);
-      if (!(hi > lo)) { cap.innerHTML = '<span class="tool-err">Need x-min &lt; x-max.</span>'; return; }
+      if (!(hi > lo)) { cap.innerHTML = '<span class="tool-err">Need x-min &lt; x-max.</span>'; svg.innerHTML = ""; return; }
       var f; try { f = makeEval(host.querySelector(".fg-f").value); f(0); } catch (e) { cap.innerHTML = '<span class="tool-err">Can’t parse f(x): ' + esc(e.message) + "</span>"; svg.innerHTML = ""; return; }
       var Wd = 460, Ht = 300, xs = [], ys = [];
       for (var k = 0; k <= 400; k++) { var x = lo + (hi - lo) * k / 400; var y = f(x); xs.push(x); ys.push(y); }
@@ -286,12 +293,18 @@
       for (var k2 = 0; k2 < xs.length; k2++) {
         var yy = ys[k2];
         if (!isFinite(yy) || yy < ymin - 100 * (ymax - ymin) || yy > ymax + 100 * (ymax - ymin)) { pen = false; continue; }
+        // A jump taller than the window may be a pole between two samples: if the value halfway
+        // is undefined or outside both ends, lift the pen instead of drawing across it.
+        if (pen && Math.abs(yy - ys[k2 - 1]) > ymax - ymin) {
+          var ym; try { ym = f((xs[k2 - 1] + xs[k2]) / 2); } catch (e) { ym = NaN; }
+          if (!isFinite(ym) || ym > Math.max(yy, ys[k2 - 1]) || ym < Math.min(yy, ys[k2 - 1])) pen = false;
+        }
         d += (pen ? "L" : "M") + r2(X(xs[k2])) + " " + r2(Y(yy)) + " "; pen = true;
       }
       s += '<path d="' + d + '" class="fg-curve"/>';
       s += '<text x="' + (Wd - 14) + '" y="' + ((y0 !== null ? y0 : Ht - 25) - 4) + '" class="gt">x</text>';
       svg.innerHTML = s;
-      cap.innerHTML = "y ranges about [" + r2(ymin) + ", " + r2(ymax) + "] on this window.";
+      cap.innerHTML = "The y-axis shows about [" + r2(ymin) + ", " + r2(ymax) + "]; the curve is drawn from samples, so a spike or gap narrower than a sample can be missed.";
     }
     host.querySelector(".fg-go").addEventListener("click", run);
     host.querySelectorAll(".fg-f,.fg-lo,.fg-hi").forEach(function (i) { i.addEventListener("keydown", function (e) { if (e.key === "Enter") run(); }); });
@@ -302,12 +315,12 @@
   W["base-conversion"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Base converter</div>' +
-      '<div class="tool-row"><input class="tool-in bc-v" type="text" value="2024" style="width:120px"> from base <input class="tool-in bc-from" type="number" value="10" min="2" max="36" style="width:56px"> → base <input class="tool-in bc-to" type="number" value="2" min="2" max="36" style="width:56px"><span class="tool-lim">bases 2–36, digits 0–9 then A–Z</span> <button class="hp-btn tool-btn2 bc-go">Convert</button></div>' +
+      '<div class="tool-row"><input class="tool-in bc-v" aria-label="number to convert" type="text" value="2024" style="width:120px"> from base <input class="tool-in bc-from" type="number" value="10" min="2" max="36" style="width:56px"> → base <input class="tool-in bc-to" type="number" value="2" min="2" max="36" style="width:56px"><span class="tool-lim">bases 2–36, digits 0–9 then A–Z</span> <button class="hp-btn tool-btn2 bc-go">Convert</button></div>' +
       '<div class="tool-out bc-out"></div></div>';
     var out = host.querySelector(".bc-out");
     function run() {
       var v = host.querySelector(".bc-v").value.trim().toLowerCase();
-      var fb = parseInt(host.querySelector(".bc-from").value, 10), tb = parseInt(host.querySelector(".bc-to").value, 10);
+      var fb = intIn(host, ".bc-from"), tb = intIn(host, ".bc-to");
       if (!(fb >= 2 && fb <= 36 && tb >= 2 && tb <= 36)) { out.innerHTML = '<div class="tool-err">Bases must be 2–36.</div>'; return; }
       var neg = v[0] === "-"; if (neg) v = v.slice(1);
       // BigInt, so long inputs convert exactly instead of rounding past 2^53.
@@ -341,11 +354,12 @@
   W["quadratic-formula"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Roots, vertex &amp; discriminant</div>' +
-      '<div class="tool-row">y = <input class="tool-in q-a" type="number" value="1" style="width:56px">x² + <input class="tool-in q-b" type="number" value="-3" style="width:56px">x + <input class="tool-in q-c" type="number" value="-4" style="width:56px"><span class="tool-lim">a ≠ 0</span> <button class="hp-btn tool-btn2 q-go">Plot</button></div>' +
+      '<div class="tool-row">y = <input class="tool-in q-a" aria-label="a, the coefficient of x²" type="number" value="1" style="width:56px">x² + <input class="tool-in q-b" aria-label="b, the coefficient of x" type="number" value="-3" style="width:56px">x + <input class="tool-in q-c" aria-label="c, the constant term" type="number" value="-4" style="width:56px"><span class="tool-lim">a ≠ 0</span> <button class="hp-btn tool-btn2 q-go">Plot</button></div>' +
       '<svg viewBox="0 0 440 300" class="tool-svg q-svg"></svg><div class="tool-out q-out"></div></div>';
     var svg = host.querySelector(".q-svg"), out = host.querySelector(".q-out");
     function run() {
-      var a = +host.querySelector(".q-a").value, b = +host.querySelector(".q-b").value, c = +host.querySelector(".q-c").value;
+      var a = numIn(host, ".q-a"), b = numIn(host, ".q-b"), c = numIn(host, ".q-c");
+      if (!isFinite(a) || !isFinite(b) || !isFinite(c)) { out.innerHTML = '<div class="tool-err">Fill in a, b and c (use 0 for a missing term).</div>'; svg.innerHTML = ""; return; }
       if (!a) { out.innerHTML = '<div class="tool-err">a can’t be 0 (that’s a line, not a parabola).</div>'; svg.innerHTML = ""; return; }
       var disc = b * b - 4 * a * c, vx = -b / (2 * a), vy = c - b * b / (4 * a);
       var f = function (x) { return a * x * x + b * x + c; };
@@ -407,14 +421,20 @@
       '<svg viewBox="0 0 440 160" class="tool-svg gs-svg"></svg><div class="tool-cap gs-cap"></div></div>';
     var svg = host.querySelector(".gs-svg"), cap = host.querySelector(".gs-cap");
     function run() {
-      var a = +host.querySelector(".gs-a").value, r = +host.querySelector(".gs-r").value, n = Math.max(1, Math.min(40, parseInt(host.querySelector(".gs-n").value, 10) || 1));
+      var a = numIn(host, ".gs-a"), r = numIn(host, ".gs-r"), n = Math.max(1, Math.min(40, parseInt(host.querySelector(".gs-n").value, 10) || 1));
+      if (!isFinite(a) || !isFinite(r)) { cap.innerHTML = '<span class="tool-err">Fill in a and r.</span>'; svg.innerHTML = ""; return; }
       var terms = [], mx = 0; for (var k = 0; k < n; k++) { var t = a * Math.pow(r, k); terms.push(t); mx = Math.max(mx, Math.abs(t)); }
       var Sn = r === 1 ? a * n : a * (1 - Math.pow(r, n)) / (1 - r);
-      var bw = (440 - 20) / n, s = '<line x1="10" y1="140" x2="430" y2="140" class="gl-ax"/>';
-      terms.forEach(function (t, i) { var h = mx ? Math.abs(t) / mx * 120 : 0; s += '<rect x="' + r2(12 + i * bw) + '" y="' + r2(140 - h) + '" width="' + r2(bw - 4) + '" height="' + r2(h) + '" class="tool-bar"/>'; });
+      // Negative terms hang below the axis, so the bars keep each term's sign.
+      var neg = terms.some(function (t) { return t < 0; }), base = neg ? 80 : 140, room = neg ? 64 : 120;
+      var bw = (440 - 20) / n, s = '<line x1="10" y1="' + base + '" x2="430" y2="' + base + '" class="gl-ax"/>';
+      terms.forEach(function (t, i) { var h = mx ? Math.abs(t) / mx * room : 0; s += '<rect x="' + r2(12 + i * bw) + '" y="' + r2(t < 0 ? base : base - h) + '" width="' + r2(bw - 4) + '" height="' + r2(h) + '" class="tool-bar"/>'; });
       svg.innerHTML = s;
-      var inf = Math.abs(r) < 1 ? " Since |r| < 1, the infinite sum converges: a/(1−r) = <b>" + r2(a / (1 - r)) + "</b>." : " Since |r| ≥ 1, the infinite series diverges.";
-      cap.innerHTML = "Sₙ = a(1−rⁿ)/(1−r) = <b>" + r2(Sn) + "</b> for the first " + n + " terms (bars shrink by ×r each step)." + inf;
+      if (a === 0) { cap.innerHTML = "With a = 0 every term is 0, so every sum, finite or infinite, is <b>0</b>."; return; }
+      var step = r === 1 ? "every bar is the same" : r === -1 ? "the bars alternate in sign, the same size" : Math.abs(r) < 1 ? "bars shrink by a factor of |r| each step" + (r < 0 ? " and alternate in sign" : "") : "bars grow by a factor of |r| each step" + (r < 0 ? " and alternate in sign" : "");
+      var formula = r === 1 ? "Sₙ = na = <b>" + r2(Sn) + "</b>" : "Sₙ = a(1−rⁿ)/(1−r) = <b>" + r2(Sn) + "</b>";
+      var inf = Math.abs(r) < 1 ? " Since |r| < 1, the infinite sum converges: a/(1−r) = <b>" + r2(a / (1 - r)) + "</b>." : " Since |r| ≥ 1 and a ≠ 0, the infinite series diverges.";
+      cap.innerHTML = formula + " for the first " + n + " terms (" + step + ")." + inf;
     }
     host.querySelector(".gs-go").addEventListener("click", run); wireEnter(host, ".gs-a,.gs-r,.gs-n", run); run();
   } };
@@ -795,7 +815,7 @@
       '<div class="tool-out pc-out"></div></div>';
     var out = host.querySelector(".pc-out");
     function run() {
-      var n = parseInt(host.querySelector(".pc-n").value, 10), k = parseInt(host.querySelector(".pc-k").value, 10);
+      var n = intIn(host, ".pc-n"), k = intIn(host, ".pc-k");
       if (!(n >= 0) || !(k >= 0) || k > n || n > 1000) { out.innerHTML = '<div class="tool-err">Need 0 ≤ k ≤ n ≤ 1000.</div>'; return; }
       out.innerHTML =
         '<div class="tool-sub">' + K("P(" + n + "," + k + ")=\\frac{" + n + "!}{" + (n - k) + "!}=" + nPrBig(n, k)) + "</div>" +
@@ -813,7 +833,7 @@
       '<div class="tool-out sb-out"></div></div>';
     var out = host.querySelector(".sb-out");
     function run() {
-      var n = parseInt(host.querySelector(".sb-n").value, 10), k = parseInt(host.querySelector(".sb-k").value, 10);
+      var n = intIn(host, ".sb-n"), k = intIn(host, ".sb-k");
       if (!(n >= 0 && n <= 60) || !(k >= 1 && k <= 20)) { out.innerHTML = '<div class="tool-err">Use 0 to 60 items and 1 to 20 bins.</div>'; return; }
       // sample arrangement
       var counts = [], left = n; for (var i = 0; i < k; i++) { var c = i === k - 1 ? left : Math.floor(Math.random() * (left + 1)); counts.push(c); left -= c; }
@@ -890,7 +910,7 @@
       '<div class="tool-out nd-out"></div></div>';
     var out = host.querySelector(".nd-out");
     function run() {
-      var n = parseInt(host.querySelector(".nd-n").value, 10);
+      var n = intIn(host, ".nd-n");
       if (!(n >= 1) || n > 1e12) { out.innerHTML = '<div class="tool-err">Enter an integer from 1 to 10¹².</div>'; return; }
       var f = factorize(n), tau = 1, sig = 1;
       f.forEach(function (pe) { tau *= (pe[1] + 1); sig *= (Math.pow(pe[0], pe[1] + 1) - 1) / (pe[0] - 1); });
@@ -909,7 +929,7 @@
       '<div class="tool-out et-out"></div></div>';
     var out = host.querySelector(".et-out");
     function run() {
-      var n = parseInt(host.querySelector(".et-n").value, 10);
+      var n = intIn(host, ".et-n");
       if (!(n >= 1) || n > 1e12) { out.innerHTML = '<div class="tool-err">Enter an integer from 1 to 10¹².</div>'; return; }
       var f = factorize(n), phi = n; f.forEach(function (pe) { phi = phi / pe[0] * (pe[0] - 1); });
       out.innerHTML =
@@ -927,7 +947,7 @@
       '<div class="tool-out py-out"></div></div>';
     var out = host.querySelector(".py-out");
     function run() {
-      var m = parseInt(host.querySelector(".py-m").value, 10), n = parseInt(host.querySelector(".py-n").value, 10);
+      var m = intIn(host, ".py-m"), n = intIn(host, ".py-n");
       if (!(m > n && n > 0) || m > 1e4) { out.innerHTML = '<div class="tool-err">Need m &gt; n &gt; 0 with m up to 10,000.</div>'; return; }
       var a = m * m - n * n, b = 2 * m * n, c = m * m + n * n;
       var prim = gcd2(m, n) === 1 && (m % 2 !== n % 2);
@@ -946,7 +966,7 @@
       '<div class="tool-out fl-out"></div></div>';
     var out = host.querySelector(".fl-out");
     function run() {
-      var a = parseInt(host.querySelector(".fl-a").value, 10), p = parseInt(host.querySelector(".fl-p").value, 10);
+      var a = intIn(host, ".fl-a"), p = intIn(host, ".fl-p");
       if (!(p >= 2 && p <= 1e9) || !isFinite(a)) { out.innerHTML = '<div class="tool-err">Enter an integer a and p from 2 to 10⁹.</div>'; return; }
       if (!isPrime(p)) { out.innerHTML = '<div class="tool-cap"><b>' + p + "</b> is not prime, so Fermat&rsquo;s little theorem need not hold. (Powers can still be explored with the “powers mod m” tool.)</div>"; return; }
       var r = modpow(a, p - 1, p), ra = modpow(a, p, p);
@@ -965,7 +985,7 @@
       '<div class="tool-out lg-out"></div></div>';
     var out = host.querySelector(".lg-out");
     function run() {
-      var n = parseInt(host.querySelector(".lg-n").value, 10), p = parseInt(host.querySelector(".lg-p").value, 10);
+      var n = intIn(host, ".lg-n"), p = intIn(host, ".lg-p");
       if (!(n >= 0 && n <= 1e15) || !(p >= 2 && p <= 1e7)) { out.innerHTML = '<div class="tool-err">Need n from 0 to 10¹⁵ and a prime p up to 10⁷.</div>'; return; }
       if (!isPrime(p)) { out.innerHTML = '<div class="tool-err">p should be prime for Legendre&rsquo;s formula.</div>'; return; }
       var terms = [], sum = 0, pk = p; while (pk <= n) { var t = Math.floor(n / pk); terms.push("\\lfloor " + n + "/" + pk + "\\rfloor"); sum += t; pk *= p; }
@@ -985,8 +1005,8 @@
       '<div class="tool-out cr-out"></div></div>';
     var out = host.querySelector(".cr-out");
     function run() {
-      var a1 = parseInt(host.querySelector(".cr-a1").value, 10), m1 = parseInt(host.querySelector(".cr-m1").value, 10);
-      var a2 = parseInt(host.querySelector(".cr-a2").value, 10), m2 = parseInt(host.querySelector(".cr-m2").value, 10);
+      var a1 = intIn(host, ".cr-a1"), m1 = intIn(host, ".cr-m1");
+      var a2 = intIn(host, ".cr-a2"), m2 = intIn(host, ".cr-m2");
       if (!(m1 >= 1 && m1 <= 1e6) || !(m2 >= 1 && m2 <= 1e6) || !isFinite(a1) || !isFinite(a2)) { out.innerHTML = '<div class="tool-err">Enter integer remainders and moduli from 1 to 1,000,000.</div>'; return; }
       var g = egcd(m1, m2), G = g[0], diff = ((a2 - a1) % m2 + m2) % m2;
       if (diff % G !== 0) { out.innerHTML = '<div class="tool-cap">gcd(' + m1 + ", " + m2 + ") = " + G + " does not divide (a₂ − a₁) = " + (a2 - a1) + ", so <b>no solution</b> exists.</div>"; return; }
@@ -1051,7 +1071,7 @@
       '<svg viewBox="0 0 240 240" class="tool-svg ck-svg" style="max-width:260px"></svg><div class="tool-cap ck-cap"></div></div>';
     var svg = host.querySelector(".ck-svg"), cap = host.querySelector(".ck-cap");
     function run() {
-      var h = parseInt(host.querySelector(".ck-h").value, 10) % 12, m = parseInt(host.querySelector(".ck-m").value, 10);
+      var h = intIn(host, ".ck-h") % 12, m = intIn(host, ".ck-m");
       if (!(h >= 0 && h <= 23) || !(m >= 0 && m < 60)) { cap.innerHTML = '<span class="tool-err">Enter a valid time.</span>'; return; }
       var minAng = m * 6, hrAng = (h % 12) * 30 + m * 0.5;
       var diff = Math.abs(hrAng - minAng); if (diff > 180) diff = 360 - diff;
@@ -1073,7 +1093,7 @@
       '<div class="tool-out rd-out"></div></div>';
     var out = host.querySelector(".rd-out");
     function run() {
-      var p = parseInt(host.querySelector(".rd-p").value, 10), q = parseInt(host.querySelector(".rd-q").value, 10);
+      var p = intIn(host, ".rd-p"), q = intIn(host, ".rd-q");
       if (!isFinite(p) || Math.abs(p) > 1e12 || !(q > 0 && q <= 4000)) { out.innerHTML = '<div class="tool-err">Enter an integer numerator and a denominator from 1 to 4000.</div>'; return; }
       var neg = p < 0; p = Math.abs(p);
       var g = gcd2(p, q) || 1, pr = p / g, qr = q / g;
@@ -1155,7 +1175,7 @@
       '<div class="tool-out sd-out"></div></div>';
     var out = host.querySelector(".sd-out");
     function run() {
-      var n = parseInt(host.querySelector(".sd-n").value, 10);
+      var n = intIn(host, ".sd-n");
       if (!(n >= 1 && n <= 20000000)) { out.innerHTML = '<div class="tool-err">Enter an integer from 1 to 20,000,000.</div>'; return; }
       var f = factorize(n), d = 1, sig = 1, parts = [];
       f.forEach(function (pe) {
@@ -1207,7 +1227,7 @@
       '<div class="tool-out ps-out"></div></div>';
     var out = host.querySelector(".ps-out");
     function run() {
-      var n = parseInt(host.querySelector(".ps-n").value, 10);
+      var n = intIn(host, ".ps-n");
       if (!(n >= 1 && n <= 100000)) { out.innerHTML = '<div class="tool-err">Enter n from 1 to 100000.</div>'; return; }
       var s1 = n * (n + 1) / 2, s2 = n * (n + 1) * (2 * n + 1) / 6, s3 = s1 * s1;
       var odd = n * n;
@@ -1250,7 +1270,7 @@
       '<div class="tool-out mi-out"></div></div>';
     var out = host.querySelector(".mi-out");
     function run() {
-      var a = parseInt(host.querySelector(".mi-a").value, 10), m = parseInt(host.querySelector(".mi-m").value, 10);
+      var a = intIn(host, ".mi-a"), m = intIn(host, ".mi-m");
       if (!isFinite(a) || !(m > 1 && m <= 1e15)) { out.innerHTML = '<div class="tool-err">Enter an integer a and a modulus m from 2 to 10¹⁵.</div>'; return; }
       var ar = ((a % m) + m) % m, g = gcd2(ar, m);
       if (g !== 1) {

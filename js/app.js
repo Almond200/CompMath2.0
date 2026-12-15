@@ -4280,6 +4280,7 @@
       try {
         tool.mount(host);
         addWidgetIntro(host, f.id);
+        nameToolFields(host);
         decorateNumberInputs(host);
       } catch (error) { console.warn("Could not mount widget", f.id, error); }
     };
@@ -4575,6 +4576,25 @@
 
   // Replace the browser's default (light) number-input spinner with themed ▲▼ arrows
   // that sit inside the field, so they match the dark UI instead of standing out.
+  // A tool's fields sit in prose ("a = [ ] mod [ ]"): a field with no label of its own is named
+  // by the words just before it, so a screen reader says "a" or "mod" rather than "edit text".
+  // The tool's title is added when those words are a single symbol, to give it context.
+  function nameToolFields(root) {
+    root.querySelectorAll("input:not([type=checkbox]):not([type=radio]):not([type=hidden]), select").forEach(el => {
+      if (el.hasAttribute("aria-label") || el.hasAttribute("aria-labelledby") || el.closest("label") || (el.id && root.querySelector(`label[for="${CSS.escape(el.id)}"]`))) return;
+      let words = "", n = el.previousSibling;
+      while (n && !words) {
+        if (n.nodeType === 3) words = n.textContent;
+        else if (n.nodeType === 1 && !n.matches("input, select, button")) words = n.textContent;
+        else break;
+        words = words.replace(/[=∈\[\](),:+·×]/g, " ").replace(/\s+/g, " ").trim();
+        n = n.previousSibling;
+      }
+      if (!words) return;
+      const title = el.closest(".tool")?.querySelector(".tool-title")?.textContent.trim();
+      el.setAttribute("aria-label", words.length <= 3 && title ? `${words} (${title})` : words);
+    });
+  }
   function decorateNumberInputs(root) {
     if (!root) return;
     var inputs = root.querySelectorAll('input[type="number"]:not([data-stepped])');

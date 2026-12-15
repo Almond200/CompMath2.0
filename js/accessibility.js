@@ -56,8 +56,10 @@
       main.focus({ preventScroll:true });
       main.scrollIntoView({ block:'start', behavior:'instant' });
     });
-    new MutationObserver(syncChoices).observe(document.body, {
-      childList:true, subtree:true, attributes:true, attributeFilter:['aria-checked', 'aria-selected', 'aria-disabled', 'disabled']
+    // Changes come in bursts (a page render, a folded group): sync once per frame.
+    let queued = false;
+    new MutationObserver(() => { if (queued) return; queued = true; requestAnimationFrame(() => { queued = false; syncChoices(); }); }).observe(document.body, {
+      childList:true, subtree:true, attributes:true, attributeFilter:['aria-checked', 'aria-selected', 'aria-disabled', 'disabled', 'hidden']
     });
   }
   root.AppAccessibility = {
