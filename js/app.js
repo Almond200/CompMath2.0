@@ -1491,8 +1491,15 @@
   // installs kept a bare "mq-stars" array — migrate it into the Starred list.
   let lists;
   function loadLists() {
-    try { lists = JSON.parse(localStorage.getItem("mq-lists") || "null"); } catch (e) { lists = null; }
+    let raw = null;
+    try { raw = localStorage.getItem("mq-lists"); lists = JSON.parse(raw || "null"); } catch (e) { lists = null; }
     if (!lists || !Array.isArray(lists.items)) {
+      // Saved lists that can't be read are copied aside once before a fresh record replaces them,
+      // and a note says so (audit item 107); missing lists are simply started.
+      if (raw) {
+        try { if (localStorage.getItem("mq-lists-unreadable") == null) localStorage.setItem("mq-lists-unreadable", raw); } catch (e) {}
+        setTimeout(() => toast("Your saved lists couldn't be read, so they start fresh. The old record is kept in this browser under mq-lists-unreadable.", 8000), 600);
+      }
       let migrated = [];
       try { migrated = JSON.parse(localStorage.getItem("mq-stars") || "[]"); } catch (e) { migrated = []; }
       lists = { items: [{ id: "starred", name: "Starred", ids: migrated, builtin: true }] };
@@ -4152,7 +4159,8 @@
       else if (act.dataset.pt === "permalink") {
         const url = location.href.split("#")[0] + "#/f/" + entry.formula.id;
         const done = () => toast("Link copied.");
-        try { navigator.clipboard.writeText(url).then(done, () => toast(url)); } catch (err) { toast(url); }
+        // The shared copy (with its fallback for plain-http servers); the address itself is shown if both fail.
+        copyText(url).then(done, () => toast(url, 8000));
       }
     });
   }
@@ -4423,8 +4431,7 @@
     else if (what === "link") {
       const url = location.href;
       const done = () => toast("Link copied");
-      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, () => toast("Copy failed", 6000));
-      else toast("Copy failed", 6000);
+      copyText(url).then(done, () => toast(url, 8000));
     }
   });
   document.addEventListener("click", e => {
@@ -5194,7 +5201,7 @@
         // (owner, 2026-11-08), so restoring a backup onto a device with the list loses nothing.
         const sections = key => Array.isArray(l[key]) ? l[key].filter(sec => sec && Array.isArray(sec.ids)).map(sec => ({
           title: String(sec.title || "").slice(0, 80), note: String(sec.note || "").slice(0, 300),
-          ids: sec.ids.filter(id => typeof id === "string" && ids.includes(id)) })) : null;
+          ids: [...new Set(sec.ids.filter(id => typeof id === "string" && ids.includes(id)))] })) : null;
         const takeGrouping = item => {
           const has = key => Array.isArray(item[key]) && item[key].length;
           if (!has("customSections") && !has("customOff")) {
@@ -7708,7 +7715,7 @@
   // Progress lives in one localStorage key, "mq-learn", which Export and Import carry
   // (PROGRESS_KEYS). Reading a lesson, answering a check and working a problem are kept apart,
   // and a solution that was shown never counts as solved.
-  let learnProg = null, learnProgOk = true;
+  let learnProg = null, learnProgOk = true, learnProgWarned = false;
   function learnProgress() {
     if (learnProg) return learnProg;
     let v = null;
@@ -7720,7 +7727,8 @@
   // A value that could not be read is never overwritten, so a stored file this version does not
   // understand survives until the reader exports it.
   function saveLearn() {
-    if (!learnProgOk) return;
+    // Said once, so answers and notes don't look saved when they aren't (audit item 125).
+    if (!learnProgOk) { if (!learnProgWarned) { learnProgWarned = true; toast("Your saved progress in the live textbooks couldn't be read, so new answers and notes there aren't being saved. The old record is kept.", 8000); } return; }
     try { localStorage.setItem("mq-learn", JSON.stringify(learnProg)); } catch (e) { storageFailed(); }
   }
 
@@ -8227,6 +8235,10 @@
   function renderLearnBook(b) {
     noteRecent("b:" + b.id);
     const start = (() => {
+      // Each book keeps its own place (lastBy), so opening another book doesn't move this one's
+      // Continue back to the start; the newest lesson overall still serves the front page.
+      const own = learnProgress().lastBy?.[b.id], mine = own && learnLessonByCode(own);
+      if (mine && mine.b === b && learnLessonSummary(mine.c, mine.l)) return Object.assign({ again: true }, mine);
       const k = learnContinue();
       return k && k.b === b ? k : (() => { for (const c of b.chapters) for (const l of c.lessons) if (learnLessonSummary(c, l)) return { b, c, l }; return null; })();
     })();
@@ -8278,6 +8290,7 @@
       if (!learnProgOk) { toast("Your progress couldn't be read, so nothing was reset.", 6000); return; }
       Object.keys(p.checks).forEach(k => { if (codes.has(k.split("#")[0])) delete p.checks[k]; });
       if (p.last && codes.has(p.last)) delete p.last;
+      if (p.lastBy) delete p.lastBy[b.id];
       saveLearn();
       if (location.hash === learnHash(b)) renderLearnBook(b);
       toast(`${escapeAttr(b.title)} is reset.`);
@@ -8449,7 +8462,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
   }
   async function showLearnSolution(li) {
     const p = PROBLEM_BY_SLUG[li.dataset.slug], sol = li.querySelector(".lp-sol");
-    if (!p || !sol) return;
+    if (!p || !sol) return false;
     const pending = solutionRequirements([p.year]);
     if (pending.length) {
       const button = li.querySelector(".lp-show");
@@ -8460,9 +8473,9 @@ The book remembers the last lesson you opened, in this browser, and the contents
           sol.hidden = false;
           sol.textContent = "The solution could not load. Try Show Solution again.";
         }
-        return;
+        return false;
       } finally { if (button) button.disabled = false; }
-      if (!li.isConnected) return;
+      if (!li.isConnected) return false;
     }
     const n = (li.querySelector(".lp-prob-n")?.textContent || "").trim().replace(/\.$/, "");
     sol.innerHTML = learnSolutionHtml(p, /^\d+$/.test(n) ? "Problem " + n : n || refShort(p.ref));
@@ -8470,6 +8483,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
     const btn = li.querySelector(".lp-show");
     if (btn) { btn.textContent = "Hide Solution"; btn.classList.add("is-open"); }
     renderMath(li);
+    return true;
   }
 
   // The lesson: its explanation all in one piece (the write-up format, §2), then its own problems,
@@ -8664,7 +8678,9 @@ The book remembers the last lesson you opened, in this browser, and the contents
     }
     learnBookShell(b, c, isReview ? (end || "review") : l, main);
     if (l && d && c.kind !== "reference") { noteRecent("l:" + l.code); const prog = learnProgress(); if (prog.last !== l.code) {
-      prog.last = l.code; saveLearn();
+      prog.last = l.code;
+      if (!prog.lastBy || typeof prog.lastBy !== "object") prog.lastBy = {};
+      prog.lastBy[b.id] = l.code; saveLearn();
       activity.record("learn", "exposure", l.code, "opened", "lesson");
     } }
     $content.querySelectorAll(".lp-prob").forEach(li => {
@@ -8705,10 +8721,14 @@ The book remembers the last lesson you opened, in this browser, and the contents
         return;
       }
       if (!notes.trim()) return;
-      prog.problems[li.dataset.slug] = { notes, shown: true };
-      activity.record("learn", "exposure", li.dataset.slug, "solution-shown", "problem");
-      saveLearn();
-      showLearnSolution(li);
+      // The solution counts as seen only once it is on the screen; a failed load records nothing.
+      showLearnSolution(li).then(shown => {
+        if (!shown) return;
+        const now = learnProgress(), text = li.querySelector(".lp-notes")?.value ?? notes;
+        now.problems[li.dataset.slug] = { notes: text, shown: true };
+        activity.record("learn", "exposure", li.dataset.slug, "solution-shown", "problem");
+        saveLearn();
+      });
       return;
     }
     if (e.target.closest(".lp-drawer-close")) { closeLearnDrawer(); return; }
@@ -8768,14 +8788,18 @@ The book remembers the last lesson you opened, in this browser, and the contents
     const li = notes.closest(".lp-prob");
     const btn = li.querySelector(".lp-show");
     btn.disabled = !notes.value.trim() && !btn.classList.contains("is-open");
+    // The note goes into the record at once and only the write waits, so typing in a second
+    // problem can't drop the first one's note, and leaving the page writes what's pending.
+    const prog = learnProgress(), cur = prog.problems[li.dataset.slug] || {};
+    if (!notes.value.trim() && !cur.shown) delete prog.problems[li.dataset.slug];
+    else prog.problems[li.dataset.slug] = Object.assign(cur, { notes: notes.value });
     clearTimeout(learnNotesTimer);
-    learnNotesTimer = setTimeout(() => {
-      const prog = learnProgress(), cur = prog.problems[li.dataset.slug] || {};
-      if (!notes.value.trim() && !cur.shown) delete prog.problems[li.dataset.slug];
-      else prog.problems[li.dataset.slug] = Object.assign(cur, { notes: notes.value });
-      saveLearn();
-    }, 400);
+    learnNotesTimer = setTimeout(flushLearnNotes, 400);
   });
+  function flushLearnNotes() { if (!learnNotesTimer) return; clearTimeout(learnNotesTimer); learnNotesTimer = 0; saveLearn(); }
+  addEventListener("pagehide", flushLearnNotes);
+  addEventListener("hashchange", flushLearnNotes);
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") flushLearnNotes(); });
   $content.addEventListener("keydown", e => {
     const input = e.target.closest(".lesson-page .mk-input");
     if (input && e.key === "Enter") { e.preventDefault(); learnSubmitCheck(input.closest(".lc-check")); }
@@ -12521,9 +12545,13 @@ The book remembers the last lesson you opened, in this browser, and the contents
       if (!problemsReady) requirements.push(loadProblems());
     }
     if (route.type === "settings") {
+      // The previews' solution and lesson are only pictures of other pages: if one can't load,
+      // Settings still opens and that screen is left out (audit item 120).
+      const optional = requirements.length;
       requirements.push(...solutionRequirements([+PV_PROBLEM.slice(0, 4)]));
       const book = LEARN_SHELF.find(book => book.id === "aime-counting");
       if (book) requireChapter(book, book.chapters.find(chapter => chapter.code === "C5"));
+      for (let i = optional; i < requirements.length; i++) requirements[i] = Promise.resolve(requirements[i]).catch(() => null);
     }
     const token = {};
     pendingRender = token;
@@ -13799,10 +13827,12 @@ The book remembers the last lesson you opened, in this browser, and the contents
     try { d = JSON.parse(text); } catch (e) { throw new Error("That file is not a list file."); }
     const src = d && d.format === LIST_FILE_FORMAT && d.list ? d.list : null;
     if (!src || !Array.isArray(src.ids)) throw new Error("That file is not a list file. Export a list from its page to make one.");
+    // Version 1 is the only one written so far; a later file may mean something this app can't read.
+    if (d.version != null && d.version !== 1) throw new Error("That list file comes from a newer version of the app, so it can't be imported here.");
     const ids = [...new Set(src.ids.filter(x => typeof x === "string"))];
     const sections = v => Array.isArray(v) ? v.filter(sec => sec && Array.isArray(sec.ids)).map(sec => ({
       title: String(sec.title || "").slice(0, 80), note: String(sec.note || "").slice(0, 2000),
-      ids: sec.ids.filter(id => typeof id === "string" && ids.includes(id)) })) : null;
+      ids: [...new Set(sec.ids.filter(id => typeof id === "string" && ids.includes(id)))] })) : null;
     const item = { id: "l_" + Math.random().toString(36).slice(2, 8), name: String(src.name || "Imported list").slice(0, 60).trim() || "Imported list", ids };
     if (typeof src.blurb === "string" && src.blurb.trim()) item.blurb = src.blurb.slice(0, 4000);
     for (const key of ["customSections", "customOff"]) { const v = sections(src[key]); if (v && v.length) item[key] = v; }

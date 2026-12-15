@@ -1361,6 +1361,10 @@
     svg.addEventListener("pointerdown", function (e) { down = true; try { svg.setPointerCapture(e.pointerId); } catch (_) {} setFrom(e); e.preventDefault(); });
     svg.addEventListener("pointermove", function (e) { if (down) setFrom(e); });
     svg.addEventListener("pointerup", function (e) { down = false; try { svg.releasePointerCapture(e.pointerId); } catch (_) {} });
+    // A drag the system interrupts (a touch gesture, a lost capture) ends here too, so a later
+    // pointer doesn't keep moving z without a new press.
+    svg.addEventListener("pointercancel", function () { down = false; });
+    svg.addEventListener("lostpointercapture", function () { down = false; });
     draw();
   } };
 

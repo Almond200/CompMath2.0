@@ -1156,7 +1156,7 @@
       if (sides.length === 1 && parameters) sides.unshift(first);
       if (sides.length !== 2) throw Error('Expected an equation');
       if (parameters) variables.unshift(first);
-      return symbolicQuotient({ op: '-', a: parse(sides[0]), b: parse(sides[1]) }, variables)[0];
+      return symbolicQuotient({ op: '-', a: parse(sides[0]), b: parse(sides[1]) }, variables);
     }
     if (sides.length === 2) {
       if (parameters && sides[1] === first) sides.reverse();
@@ -1174,7 +1174,54 @@
     }
     return [terms.map(term => evaluatedValue(polynomialOperation('/', term, leading), 0))];
   }
-  function sameSymbolicEquation(actual, expected) {
+  // An equation is kept as numerator over denominator of (left − right). Matching numerators is
+  // not enough: (y+2x−6)/(y+2x−6) = 0 has the numerator of y = −2x + 6 but no solutions at all,
+  // because its denominator is zero wherever its numerator is. So an answer whose denominator
+  // shares a factor with its numerator is not equivalent. The factor is found by restricting both
+  // to fixed lines through the variables' space, where they become polynomials in one variable t
+  // with exact rational coefficients, and taking their gcd; a factor common to both survives on
+  // every line, while a chance common root on one line does not recur on the other.
+  const LINE_DEGREE_LIMIT = 64;
+  function sharesFactorWithNumerator([numerator, denominator]) {
+    const terms = map => [...map.values()];
+    const degree = map => Math.max(0, ...terms(map).map(({ powers }) => powers.reduce((a, b) => a + b, 0)));
+    if (degree(denominator) === 0 || degree(numerator) === 0) return false;
+    if (degree(denominator) > LINE_DEGREE_LIMIT || degree(numerator) > LINE_DEGREE_LIMIT) return false;
+    const gcd = (a, b) => { a = a < 0n ? -a : a; b = b < 0n ? -b : b; while (b) [a, b] = [b, a % b]; return a; };
+    const fr = (n, d) => { if (d < 0n) { n = -n; d = -d; } const g = gcd(n, d) || 1n; return [n / g, d / g]; };
+    const add = (a, b) => fr(a[0] * b[1] + b[0] * a[1], a[1] * b[1]), mul = (a, b) => fr(a[0] * b[0], a[1] * b[1]);
+    const trim = poly => { while (poly.length && !poly.at(-1)[0]) poly.pop(); return poly; };
+    const padd = (a, b) => trim(Array.from({ length: Math.max(a.length, b.length) }, (_, i) => add(a[i] || [0n, 1n], b[i] || [0n, 1n])));
+    const pmul = (a, b) => {
+      const out = Array.from({ length: a.length + b.length - 1 }, () => [0n, 1n]);
+      a.forEach((x, i) => b.forEach((y, j) => { out[i + j] = add(out[i + j], mul(x, y)); }));
+      return trim(out);
+    };
+    const prem = (a, b) => {
+      a = a.slice();
+      while (a.length >= b.length && a.length) {
+        const factor = fr(a.at(-1)[0] * b.at(-1)[1], a.at(-1)[1] * b.at(-1)[0]), shift = a.length - b.length;
+        b.forEach((y, j) => { const z = mul(factor, y); a[j + shift] = add(a[j + shift], [-z[0], z[1]]); });
+        trim(a);
+      }
+      return a;
+    };
+    const onLine = (map, start, step) => terms(map).reduce((sum, { powers, coefficient }) => {
+      let term = [fr(coefficient[0], coefficient[1])];
+      powers.forEach((power, i) => { for (let k = 0; k < power; k++) term = pmul(term, [[BigInt(start[i % 6] + i), 1n], [BigInt(step[i % 6] - i), 1n]]); });
+      return padd(sum, term);
+    }, []);
+    const lines = [[[3, -5, 7, 2, -11, 13], [2, 9, -4, 17, 5, -3]], [[-6, 8, 1, -9, 4, 10], [5, -3, 11, 2, -7, 6]]];
+    return lines.every(([start, step]) => {
+      let a = onLine(numerator, start, step), b = onLine(denominator, start, step);
+      if (!a.length || !b.length) return false;
+      while (b.length) [a, b] = [b, prem(a, b)];
+      return a.length > 1;
+    });
+  }
+  function sameSymbolicEquation(quotient, expectedQuotient) {
+    if (sharesFactorWithNumerator(quotient)) return false;
+    const actual = quotient[0], expected = expectedQuotient[0];
     if (actual.size !== expected.size) return false;
     if (!actual.size) return true;
     const [pivot, term] = expected.entries().next().value, lead = actual.get(pivot);

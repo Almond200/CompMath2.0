@@ -64,6 +64,7 @@
   .stem .diagram-cap { display: none; }
   .stem.revealed .diagram-cap { display: block; }
   .ask { margin: 18px 0 11px; font-size: 13.5px; color: var(--text-dim); }
+  .ask:focus { outline: none; }
 
   .opts { display: grid; gap: 9px; }
   .opt { text-align: left; padding: 12px 15px; line-height: 1.45; }
@@ -195,8 +196,13 @@
 
   // ---- sources ---------------------------------------------------------------------------
   var sources = [{ id: "__all", name: "Everything askable", ids: pool.map(function (c) { return c.id; }) }];
-  var missIds = Object.keys(loadMisses()).filter(function (id) { return poolIds[id]; });
-  if (missIds.length >= 4) sources.unshift({ id: "__misses", name: "Your misses", ids: missIds });
+  // Your misses change as you answer, so the list is rebuilt each time the setup screen opens.
+  function refreshMisses() {
+    if (sources[0].id === "__misses") sources.shift();
+    var missIds = Object.keys(loadMisses()).filter(function (id) { return poolIds[id]; });
+    if (missIds.length >= 4) sources.unshift({ id: "__misses", name: "Your misses", ids: missIds });
+  }
+  refreshMisses();
   var bySec = {};
   pool.forEach(function (c) { (bySec[c.sectionTitle] || (bySec[c.sectionTitle] = [])).push(c.id); });
   Object.keys(bySec).forEach(function (t) {
@@ -208,8 +214,9 @@
   });
 
   // ---- setup screen ----------------------------------------------------------------------
-  function setup(msg) {
+  function setup(msg, keep) {
     Q = null;
+    refreshMisses();
     app.innerHTML =
       '<label class="f" for="src">List</label>' +
       '<select id="src">' + sources.map(function (s, i) {
@@ -235,6 +242,14 @@
       '<p class="note">Only cards whose statement is a real formula are asked — ' + pool.length +
       " of " + cards.length + ". Methods and the prose-y cards sit this out, since " +
       "&ldquo;name this&rdquo; needs something to show.</p>";
+    // Coming back from a round keeps its list and settings chosen.
+    if (keep) {
+      var at = sources.findIndex(function (s) { return s.id === keep.src.id; });
+      if (at >= 0) document.getElementById("src").value = at;
+      document.getElementById("n").value = keep.n;
+      document.getElementById("dir").value = keep.opts.dir;
+      document.getElementById("fig").value = keep.opts.fig;
+    }
     document.getElementById("go").addEventListener("click", function () {
       var src = sources[+document.getElementById("src").value];
       var n = Math.max(4, Math.min(40, +document.getElementById("n").value || 10));
@@ -286,12 +301,16 @@
       pool.filter(function (o) { return o.id !== id && o.sectionId === c.sectionId && o.subKey !== c.subKey; }),
       pool.filter(function (o) { return o.id !== id && o.sectionId !== c.sectionId; })
     ];
-    var picked = [], used = {};
+    // Two choices that look the same can't both be fair, so a distractor is skipped when the
+    // name (or, run backwards, the formula with spacing removed) matches one already on screen.
+    var shown = function (o) { return dir === "formula" ? String(o.latex).replace(/\s+|\\[,;:! ]/g, "") : String(o.name).trim().toLowerCase(); };
+    var picked = [], used = {}, seen = {};
+    seen[shown(c)] = 1;
     for (var t = 0; t < tiers.length && picked.length < 3; t++) {
       var bag = shuffle(tiers[t].slice());
       for (var i = 0; i < bag.length && picked.length < 3; i++) {
-        if (used[bag[i].id] || bag[i].name === c.name) continue;
-        used[bag[i].id] = 1; picked.push(bag[i]);
+        if (used[bag[i].id] || bag[i].name === c.name || seen[shown(bag[i])]) continue;
+        used[bag[i].id] = 1; seen[shown(bag[i])] = 1; picked.push(bag[i]);
       }
     }
     return { card: c, options: shuffle(picked.concat([c])), answered: null, dir: dir };
@@ -317,7 +336,7 @@
                    (figMode === "hint" ? '<button class="fig-btn" id="figbtn">show the figure</button>' : "")
                  : "") +
       "</div>" +
-      '<p class="ask">' + (forward ? "Which formula is this?" : "Which statement is it?") + "</p>" +
+      '<p class="ask" tabindex="-1">' + (forward ? "Which formula is this?" : "Which statement is it?") + "</p>" +
       '<div class="opts' + (forward ? "" : " opts-fx") + '" id="opts">' +
         q.options.map(function (o, k) {
           return '<button class="opt" data-k="' + k + '"><span class="mark"></span>' +
@@ -328,7 +347,7 @@
         }).join("") +
       "</div>" +
       '<p class="kbd"><b>1</b>&ndash;<b>4</b> to answer &middot; <b>enter</b> for the next one</p>' +
-      '<div id="after"></div>';
+      '<div id="after" aria-live="polite"></div>';
 
     if (forward) {
       try {
@@ -345,6 +364,8 @@
     // name gets the same auto-render treatment the app gives card titles.
     renderMathIn(document.getElementById("opts"));
     if (!forward) renderMathIn(document.getElementById("fx"));
+    // After Next, the new question takes focus, so the keyboard carries on from the question.
+    if (Q.i > 0) document.querySelector(".ask").focus({ preventScroll: true });
 
     var fb = document.getElementById("figbtn");
     if (fb) fb.addEventListener("click", function () {
@@ -382,11 +403,14 @@
     });
     var last = Q.i === Q.qs.length - 1;
     document.getElementById("after").innerHTML =
-      '<div class="after"><b>' + esc(q.card.name) + "</b> — " + esc(q.card.sectionTitle) +
+      '<div class="after"><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">' + (right ? "Correct: " : "Not this one. The answer is ") + "</span><b>" + esc(q.card.name) + "</b> — " + esc(q.card.sectionTitle) +
       " " + window.AppIcons.svg("chevron-right") + " " + esc(q.card.subsection) +
       ' &middot; <a href="../index.html#/f/' + q.card.id + '" target="_blank">open the card</a></div>' +
       '<div class="row"><button class="primary" id="next">' + (last ? "See score" : "Next") + "</button></div>";
     renderMathIn(document.getElementById("after"));
+    // The answer buttons are now disabled, so focus moves to Next instead of falling to the page,
+    // and the live region above reads the result (the card's name) out.
+    document.getElementById("next").focus();
     document.getElementById("next").addEventListener("click", function () {
       if (last) finish(); else { Q.i++; render(); }
     });
@@ -407,9 +431,10 @@
       '<div class="row"><button class="primary" id="again">Another round</button>' +
       '<button id="back">Change list</button></div>';
     renderMathIn(app);
-    var src = Q.src, n = Q.qs.length;
-    document.getElementById("again").addEventListener("click", function () { start(src, n); });
-    document.getElementById("back").addEventListener("click", function () { setup(); });
+    var src = Q.src, n = Q.qs.length, opts = { dir: Q.opts.dir, fig: Q.opts.fig };
+    document.getElementById("again").addEventListener("click", function () { start(src, n, opts); });
+    document.getElementById("back").addEventListener("click", function () { setup("", { src: src, n: n, opts: opts }); });
+    document.getElementById("again").focus();
   }
 
   // ---- keyboard --------------------------------------------------------------------------

@@ -66,11 +66,12 @@
   function fstr(a) { return a.d === 1 ? String(a.n) : a.n + "/" + a.d; }
   function fval(a) { return a.n / a.d; }
   // A whole number, a fraction like 7/2, or a decimal like 3.5; anything else, zero or negative is null.
+  // Numbers are kept to 6 digits, so every product in the balance check stays an exact whole number.
   function parseQ(str) {
     var t = String(str).trim(), m;
-    if ((m = t.match(/^(\d+)$/))) return +m[1] > 0 ? frac(+m[1], 1) : null;
-    if ((m = t.match(/^(\d+)\s*\/\s*(\d+)$/))) return +m[1] > 0 && +m[2] > 0 ? frac(+m[1], +m[2]) : null;
-    if ((m = t.match(/^(\d*)\.(\d{1,4})$/))) { var d = Math.pow(10, m[2].length), n = (+(m[1] || 0)) * d + +m[2]; return n > 0 ? frac(n, d) : null; }
+    if ((m = t.match(/^(\d{1,6})$/))) return +m[1] > 0 ? frac(+m[1], 1) : null;
+    if ((m = t.match(/^(\d{1,6})\s*\/\s*(\d{1,6})$/))) return +m[1] > 0 && +m[2] > 0 ? frac(+m[1], +m[2]) : null;
+    if ((m = t.match(/^(\d{0,4})\.(\d{1,4})$/))) { var d = Math.pow(10, m[2].length), n = (+(m[1] || 0)) * d + +m[2]; return n > 0 ? frac(n, d) : null; }
     return null;
   }
 

@@ -133,19 +133,37 @@
   var KEY = "mq-flashcards";
   var DAY = 86400000;
   function today() { return Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / DAY); }
-  function load() { try { return JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { return {}; } }
+  // Saved reviews that can't be read are copied aside once (under KEY + "-unreadable") before
+  // anything new is written, and a note says so, instead of being replaced silently.
+  function load() {
+    var raw = null;
+    try { raw = localStorage.getItem(KEY); } catch (e) { return store || {}; }
+    try { var v = JSON.parse(raw || "{}"); if (v && typeof v === "object" && !Array.isArray(v)) return v; } catch (e) {}
+    try { if (raw != null && localStorage.getItem(KEY + "-unreadable") == null) localStorage.setItem(KEY + "-unreadable", raw); } catch (e) {}
+    if (raw != null && !load.noted) load.noted = notice("Your saved reviews couldn't be read, so they start fresh here. The old record is kept in this browser under " + KEY + "-unreadable.");
+    return {};
+  }
   function save(s) { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) { storageNotice(); } }
+  // Each change reads the latest record first and writes back only its own cards, so two open
+  // tabs don't overwrite each other's reviews.
+  // Once saving has failed, the reviews live only on this page, so they stay in memory.
+  function update(change) { var latest = noticeShown ? store : load(); change(latest); store = latest; save(latest); }
+  window.addEventListener("storage", function (e) { if (e.key === KEY) { store = load(); if (typeof refreshCounts === "function" && !cur) refreshCounts(); } });
   // When the browser will not save, say so once, instead of the reviews vanishing silently on the
   // next reload (a report, 2026-10-31).
   var noticeShown = false;
   function storageNotice() {
     if (noticeShown) return;
     noticeShown = true;
+    notice("This browser is not saving your reviews, so they last only until this page is closed.");
+  }
+  function notice(text) {
     var n = document.createElement("div");
     n.setAttribute("role", "status");
-    n.textContent = "This browser is not saving your reviews, so they last only until this page is closed.";
+    n.textContent = text;
     n.style.cssText = "position:fixed;left:50%;bottom:26px;transform:translateX(-50%);max-width:min(560px,calc(100vw - 32px));padding:10px 18px;border-radius:10px;border:1px solid var(--border-light,var(--border,#ccc));background:var(--bg-card,#fff);color:var(--text,#222);font-size:13.5px;box-shadow:0 4px 14px rgba(0,0,0,.1);z-index:100";
     document.body.appendChild(n);
+    return true;
   }
   var store = load();
   function stateOf(k) { return store[k] || null; }
@@ -244,9 +262,10 @@
     // selected (a report: the other direction's schedule used to survive).
     document.getElementById("reset").onclick = function () {
       var deck = deckById(prefs.deck);
-      if (!confirm("Forget your progress on every card in this deck, in both directions?")) return;
-      deck.ids.forEach(function (id) { delete store[id + ":name"]; delete store[id + ":fx"]; });
-      save(store); refreshCounts();
+      // Progress belongs to the card, not the deck, so the question says the other decks lose it too.
+      if (!confirm("Forget your progress on all " + deck.ids.length + " cards in this deck, in both directions? Other decks that hold these cards lose their progress on them too.")) return;
+      update(function (st) { deck.ids.forEach(function (id) { delete st[id + ":name"]; delete st[id + ":fx"]; }); });
+      refreshCounts();
     };
   }
 
@@ -303,8 +322,8 @@
   function rate(g) {
     if (!flipped || !cur) return;
     var k = keyOf(cur);
-    store[k] = next(stateOf(k), g);
-    save(store);
+    var rated = next(stateOf(k), g);
+    update(function (st) { st[k] = rated; });
     window.LearningActivity.record("flashcards", "attempt", cur.c.id, ["again", "hard", "good", "easy"][g], "card");
     if (g === 0) { again++; queue.splice(Math.min(3, queue.length), 0, cur); } else shown++;
     if (queue.length) show(); else finish(false);
@@ -327,6 +346,8 @@
   }
   document.addEventListener("keydown", function (e) {
     if (!cur || /^(INPUT|SELECT|TEXTAREA)$/.test(document.activeElement.tagName)) return;
+    // Shortcuts are plain keys only: Ctrl+2, a held key or an input method's keystrokes don't rate a card.
+    if (e.ctrlKey || e.metaKey || e.altKey || e.repeat || e.isComposing) return;
     // A focused button or link (a rating, "Open the full card") handles its own Enter and Space
     // (a report, 2026-10-31: they were swallowed by the flip shortcut).
     if ((e.key === " " || e.key === "Enter") && e.target.closest && e.target.closest("a[href], button")) return;

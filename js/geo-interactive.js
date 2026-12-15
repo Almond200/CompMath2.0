@@ -32,7 +32,9 @@
     var s = Math.sqrt(disc);
     return [add(p, mul(d, (-b - s) / (2 * a))), add(p, mul(d, (-b + s) / (2 * a)))];
   }
-  function projectToCircle(p, cen, r) { return add(cen, mul(norm(sub(p, cen)), r)); }
+  // A point dragged onto the center has no direction to the circle, so it goes to the top of the
+  // circle instead of collapsing onto the center.
+  function projectToCircle(p, cen, r) { var d = sub(p, cen), L = len(d); if (!(L > 1e-9)) { d = [0, -1]; L = 1; } return add(cen, mul(d, r / L)); }
   // How far a point can travel from A along the unit direction d before it reaches the
   // drag margin of a w by h frame, so ray handles run to the edge of the box.
   function rayMax(A, d, w, h, pad) { if (pad == null) pad = 10; var t = 1e9;
@@ -99,6 +101,16 @@
     var svg = wrap.querySelector("svg"), cap = wrap.querySelector(".geo-cap");
     var pts = {};
     Object.keys(cfg.init).forEach(function (k) { pts[k] = cfg.init[k].slice(); });
+    // A triangle whose vertices move freely is kept from collapsing: a drag that would put A, B
+    // and C (nearly) in a line, or two of them on top of each other, stops at the last real
+    // triangle, since circumcenters, sine ratios and the like don't exist for a flat one.
+    // A widget about the collapse itself (the triangle inequality) sets triangle: null.
+    var free = function (k) { return cfg.drag && cfg.drag[k] && !cfg.drag[k].constrain; };
+    var tri = cfg.triangle !== undefined ? cfg.triangle : (free("A") && free("B") && free("C") && !free("D") ? ["A", "B", "C"] : null);
+    function flat(P) {
+      var A = P[tri[0]], B = P[tri[1]], C = P[tri[2]], ab = dist(A, B), bc = dist(B, C), ca = dist(C, A), m = Math.max(ab, bc, ca);
+      return Math.min(ab, bc, ca) < 14 || Math.abs((B[0] - A[0]) * (C[1] - A[1]) - (B[1] - A[1]) * (C[0] - A[0])) < 0.05 * m * m;
+    }
 
     function redraw() {
       var res = cfg.render(pts);
@@ -129,11 +141,13 @@
       xy = [Math.max(vx + 10, Math.min(vx + cfg.w - 10, xy[0])),
             Math.max(vy + 10, Math.min(vy + cfg.h - 10, xy[1]))];
       if (d && d.constrain) xy = d.constrain(xy, pts);
+      if (tri && tri.indexOf(dragging) >= 0) { var next = {}; tri.forEach(function (k) { next[k] = pts[k]; }); next[dragging] = xy; if (flat(next)) return; }
       pts[dragging] = xy; redraw();
     });
     function end(e) { if (dragging) { try { svg.releasePointerCapture(e.pointerId); } catch (_) {} dragging = null; } }
     svg.addEventListener("pointerup", end);
     svg.addEventListener("pointercancel", end);
+    svg.addEventListener("lostpointercapture", end);
   }
 
   // ---------- Simson line ----------
@@ -344,12 +358,20 @@
       render: function (p) {
         p.A = projectToCircle(p.A, cen, r); p.B = projectToCircle(p.B, cen, r); p.P = projectToCircle(p.P, cen, r);
         var insc = angAt(p.P, p.A, p.B), centr = angAt(cen, p.A, p.B);
+        // P sees the arc AB that doesn't contain it. When P and O are on opposite sides of chord AB,
+        // that is the major arc, whose central angle is the reflex one, 360° − ∠AOB.
+        var side = function (X) { return (p.B[0] - p.A[0]) * (X[1] - p.A[1]) - (p.B[1] - p.A[1]) * (X[0] - p.A[0]); };
+        var major = side(p.P) * side(cen) < 0, arc = major ? 360 - centr : centr;
+        var degenerate = dist(p.A, p.B) < 12 || dist(p.P, p.A) < 12 || dist(p.P, p.B) < 12;
         var body = circ(cen, r, "gc") +
           seg(p.P, p.A, "gl-acc") + seg(p.P, p.B, "gl-acc") +
           seg(cen, p.A, "gl-dash") + seg(cen, p.B, "gl-dash") + seg(p.A, p.B, "gl") +
           dotS(cen, "gd", 2.5) + dotS(p.A, "gd-gold", 4) + dotS(p.B, "gd-gold", 4) + dotS(p.P, "gd-acc", 5) +
           lbl(p.A, cen, "A") + lbl(p.B, cen, "B") + lbl(p.P, cen, "P", "gt-acc") + txt(add(cen, [8, 4]), "O");
-        return { body: body, caption: "∠APB = <b>" + fmt(insc) + "°</b> = ½ ∠AOB = ½ · " + fmt(centr) + "°. Move P along the arc — the inscribed angle stays put." };
+        var caption = degenerate ? "P, A and B need to be three different points on the circle for ∠APB to be an inscribed angle. Drag them apart."
+          : "∠APB = <b>" + fmt(insc) + "°</b> = ½ · " + (major ? "(360° − ∠AOB) = ½ · (360° − " + fmt(centr) + "°) = ½ · " + fmt(arc) + "°, half the arc AB on the far side from P." : "∠AOB = ½ · " + fmt(centr) + "°.") +
+            " Move P along its arc and the inscribed angle stays put; cross A or B and it becomes " + fmt(180 - insc) + "°.";
+        return { body: body, caption: caption };
       }
     });
   } };
@@ -367,7 +389,15 @@
       render: function (p) {
         var v = ["P0", "P1", "P2", "P3", "P4"].map(function (k) { return p[k]; });
         var body = polyS(v, "gtri-fill") + v.map(function (q) { return dotS(q, "gd-acc", 4.5); }).join("");
-        return { body: body, caption: "Area = ½ |Σ (xᵢyᵢ₊₁ − xᵢ₊₁yᵢ)| = <b>" + fmt(area(v) / 1) + "</b> px² (drag to reshape)." };
+        // The formula gives the area only for a simple polygon. Once two edges cross, lobes traced in
+        // opposite directions cancel, so the caption says what the number then is.
+        var cross = function (a, b, c) { return (b[0] - a[0]) * (c[1] - a[1]) - (b[1] - a[1]) * (c[0] - a[0]); };
+        var meets = function (a, b, c, d) { return cross(a, b, c) * cross(a, b, d) < 0 && cross(c, d, a) * cross(c, d, b) < 0; };
+        var crossed = false;
+        for (var i = 0; i < 5; i++) for (var j = i + 2; j < 5; j++) if (!(i === 0 && j === 4) && meets(v[i], v[(i + 1) % 5], v[j], v[(j + 1) % 5])) crossed = true;
+        return { body: body, caption: crossed
+          ? "Two edges cross, so this is not a simple polygon. ½ |Σ (xᵢyᵢ₊₁ − xᵢ₊₁yᵢ)| = <b>" + fmt(area(v)) + "</b> px² is now a signed total: lobes traced in opposite directions subtract, so it is not the shaded area. Drag a vertex back to uncross the edges."
+          : "Area = ½ |Σ (xᵢyᵢ₊₁ − xᵢ₊₁yᵢ)| = <b>" + fmt(area(v) / 1) + "</b> px² (drag to reshape)." };
       }
     });
   } };
@@ -421,7 +451,7 @@
       hint: "Flatten it and watch.",
       w: 420, h: 320,
       init: { A: [210, 60], B: [80, 250], C: [340, 250] },
-      drag: { A: {}, B: {}, C: {} },
+      drag: { A: {}, B: {}, C: {} }, triangle: null,
       render: function (p) {
         var a = dist(p.B, p.C), b = dist(p.C, p.A), c = dist(p.A, p.B);
         var sides = [["a", a], ["b", b], ["c", c]].sort(function (x, y) { return y[1] - x[1]; });

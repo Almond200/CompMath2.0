@@ -455,5 +455,37 @@ for(const theme of ['light','dark']){
   ok(/degree-1/.test(await txt('.fd-out')),'decimal rounding does not hide a linear sequence');
   assert.deepEqual(page.errors,[]);await page.close();
 }
-console.log(`textbook centering and rail, Study sidebars, app-wide blue controls, answer choices, filter chips, page tools, the contest box, Reset textbook, hover labels, checkboxes, popups, focus rings, the settings previews' area colors, link math, Browse by Tag, New list, the new books' search band, text contrast, toasts, popup names, the command suggestions, Statistics, hover labels, empty answers, the math tools and their edge cases: ${checks} checks passed`);
+// 17. Geometry widgets (audit, 2026-12-15): the inscribed angle on the minor arc, a handle
+// dropped on the center, a collapsing triangle and a crossed polygon.
+{
+  const page=await open(browser);
+  // Drags a widget's handle to (x, y) in the widget's own coordinates.
+  const dragTo=async(name,x,y)=>{
+    const svg=page.locator('.geo-svg').first(),box=await svg.boundingBox();
+    const vb=(await svg.getAttribute('viewBox')).split(' ').map(Number);
+    const at=(u,v)=>[box.x+(u-vb[0])*box.width/vb[2],box.y+(v-vb[1])*box.height/vb[3]];
+    const h=page.locator(`.geo-svg .geo-handle[data-pt="${name}"]`).first(),hb=await h.boundingBox();
+    await page.mouse.move(hb.x+hb.width/2,hb.y+hb.height/2);await page.mouse.down();
+    const [tx,ty]=at(x,y);await page.mouse.move(tx,ty,{steps:8});await page.mouse.up();
+  };
+  const cap=async()=>(await page.locator('.geo-cap').first().textContent())||'';
+  await page.goto(base+'/#/f/inscribed-angle-theorem');await page.locator('.geo-svg').first().waitFor();
+  await dragTo('P',215,330);
+  ok(/360° − /.test(await cap()),'P on the minor arc is half the reflex central angle');
+  await dragTo('P',215,185);
+  const P=page.locator('.geo-svg .geo-handle[data-pt="P"]').first();
+  const dy=Math.abs(Number(await P.getAttribute('cy'))-185),dx=Math.abs(Number(await P.getAttribute('cx'))-215);
+  ok(Math.hypot(dx,dy)>120,'a handle dropped on the center stays on the circle');
+  await page.goto(base+'/#/f/law-of-sines');await page.locator('.geo-svg').first().waitFor();
+  await dragTo('C',165,175);   // the midpoint of AB: A, B and C in a line
+  ok(!/Infinity|NaN/.test(await cap()),'a flattened triangle never shows Infinity or NaN');
+  const pt=async k=>{const h=page.locator(`.geo-svg .geo-handle[data-pt="${k}"]`).first();return [Number(await h.getAttribute('cx')),Number(await h.getAttribute('cy'))];};
+  const [A,B,C]=[await pt('A'),await pt('B'),await pt('C')];
+  ok(Math.abs((B[0]-A[0])*(C[1]-A[1])-(B[1]-A[1])*(C[0]-A[0]))/Math.hypot(B[0]-A[0],B[1]-A[1])>5,'the triangle stops short of collapsing');
+  await page.goto(base+'/#/f/shoelace-formula');await page.locator('.geo-svg').first().waitFor();
+  await dragTo('P0',300,300);
+  ok(/not a simple polygon/.test(await cap()),'a crossed polygon is not called its area');
+  assert.deepEqual(page.errors,[]);await page.close();
+}
+console.log(`textbook centering and rail, Study sidebars, app-wide blue controls, answer choices, filter chips, page tools, the contest box, Reset textbook, hover labels, checkboxes, popups, focus rings, the settings previews' area colors, link math, Browse by Tag, New list, the new books' search band, text contrast, toasts, popup names, the command suggestions, Statistics, hover labels, empty answers, the math tools and their edge cases, the geometry widgets: ${checks} checks passed`);
 }finally{await browser.close();}})().catch(e=>{console.error(e);process.exit(1);});
