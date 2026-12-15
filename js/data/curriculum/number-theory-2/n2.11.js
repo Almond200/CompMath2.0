@@ -504,7 +504,7 @@ and $N\equiv-t$ gives $4t\equiv2$, so $t\equiv4$. That makes $a\equiv5$, $b\equi
       title: "A power, split by the CRT",
       solution: String.raw`__Split.__ $1000=8\cdot125$. Modulo $8$, $2^{2026}\equiv0$, a valuation fact. Modulo $125$, $2$ is a unit and $\varphi(125)=100$, so $2^{2026}\equiv2^{26}$. With $2^7=128\equiv3$, $2^{26}=\left(2^7\right)^3\cdot2^5\equiv27\cdot32=864\equiv114\pmod{125}$.
 
-__Combine.__ The numbers $\equiv114\pmod{125}$ below $1000$ are $114,239,364,489,614,739,864$, and only $864$ is a multiple of $8$. The CRT says there is exactly one such residue modulo $1000$, so the list is complete: the last three digits are $864$.
+__Combine.__ The numbers $\equiv114\pmod{125}$ below $1000$ are $114,239,364,489,614,739,864,989$, and only $864$ is a multiple of $8$. The CRT says there is exactly one such residue modulo $1000$, so the list is complete: the last three digits are $864$.
 
 __Second check.__ $2^{2026}-2^{26}=2^{26}\left(2^{2000}-1\right)$ is a multiple of $8$ (first factor) and of $125$ (second factor, since $100\mid2000$). So $2^{2026}$ has the same last three digits as $2^{26}=67108864$.`
     },

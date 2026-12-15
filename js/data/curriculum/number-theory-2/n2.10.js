@@ -426,7 +426,7 @@ since $700=1010111100_2$ has six $1$s. Choice (D).`
     "p-umd19": {
       kind: "practice", slug: "2019-umd-hsmc-part-i-17",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$100a+10b+c=196c+14b+a$ gives $99a-195c=4b$, a number from $0$ to $36$. For $c=1,2,3,4,5$, the multiples $195c=195,390,585,780,975$ lie just below $99a=198,396,594,792,990$, by $3,6,9,12,15$; for $c\ge6$, $195c>891=99\cdot9$. Only $12$ is a multiple of $4$, so $c=4$, $a=8$ and $4b=12$, $b=3$. Check: $834=4\cdot196+3\cdot14+8$. Choice (B).`
+      solution: String.raw`$100a+10b+c=196c+14b+a$ gives $99a-195c=4b$, a number from $0$ to $36$. For $c=0$ it would need $99a\le36$, impossible with $a\ge1$. For $c=1,2,3,4,5$, the multiples $195c=195,390,585,780,975$ lie just below $99a=198,396,594,792,990$, by $3,6,9,12,15$; for $c\ge6$, $195c>891=99\cdot9$. Only $12$ is a multiple of $4$, so $c=4$, $a=8$ and $4b=12$, $b=3$. Check: $834=4\cdot196+3\cdot14+8$. Choice (B).`
     },
     "p-amc17": {
       kind: "practice", slug: "2017-amc-10a-20",
@@ -639,7 +639,7 @@ __The least base.__ So $b_n$ is the least $b\ge2$ with $\operatorname{lcm}(1,\do
 
 __The ratio.__ From $25$ to $36$, the lcm gains the primes $29$ and $31$, one more $3$ (from $27$, as $L_{25}$ has $3^2$) and one more $2$ (from $32$, as $L_{25}$ has $2^4$). So $L_{36}=5394L_{25}$, and
 $$\frac{b_{36}}{b_{25}}=\frac{5394L_{25}+1}{L_{25}+1}=5394-\frac{5393}{L_{25}+1},$$
-which is within $1$ of $5394$ by far. The answer is $5394$.`
+and since $L_{25}+1$ is far larger than $5393$, the nearest integer is $5394$.`
     },
     "ch-chmmc26": {
       kind: "practice", slug: "2026-chmmc-individual-4",
@@ -669,7 +669,7 @@ The total is $648+12=660$.`
       kind: "practice", slug: "2014-amc-12a-23",
       answer: "B", prompt: "Enter the letter of your choice.",
       hints: [String.raw`With $x=100$, what are the coefficients of $\frac1{(x-1)^2}$ in powers of $\frac1x$, and where do they stop fitting in two digits?`],
-      solution: String.raw`__The period.__ $99^2=3^4\cdot11^2$. By lifting the exponent (N2.5.4), $v_3\left(10^k-1\right)=2+v_3(k)$, since $9\mid10-1$,, which reaches $4$ exactly when $9\mid k$: $\operatorname{ord}_{81}(10)=9$. Modulo $121$, $\operatorname{ord}_{11}(10)=2$ and $v_{11}\left(100^j-1\right)=1+v_{11}(j)$, so $\operatorname{ord}_{121}(10)=22$. By {{ref:thm-perprod}}, $n=\operatorname{lcm}(9,22)=198$.
+      solution: String.raw`__The period.__ $99^2=3^4\cdot11^2$. By lifting the exponent (N2.5.4), $v_3\left(10^k-1\right)=2+v_3(k)$, since $9\mid10-1$, which reaches $4$ exactly when $9\mid k$: $\operatorname{ord}_{81}(10)=9$. Modulo $121$, $\operatorname{ord}_{11}(10)=2$ and $v_{11}\left(100^j-1\right)=1+v_{11}(j)$, so $\operatorname{ord}_{121}(10)=22$. By {{ref:thm-perprod}}, $n=\operatorname{lcm}(9,22)=198$.
 
 __The block.__ Let $S=\sum_{k=0}^{98}k\cdot100^{98-k}$, the two-digit groups $00,01,\dots,98$ written in a row. The identity $(x-1)^2\sum_{k=0}^{m-1}kx^{m-1-k}=x^m-mx+m-1$, with $x=100$ and $m=99$, gives $9801S=100^{99}-9802$, so
 $$\frac1{9801}=\frac{S+1}{10^{198}-1}.$$
