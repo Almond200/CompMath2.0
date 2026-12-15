@@ -19,7 +19,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 |---|---|---|---|---|
 | Codex | Algebra III, Number Theory III and Combinatorics & Probability III curriculum redesign | `codex/volume-iii-design` | 2026-12-14 | Design complete 2026-12-14. Waiting for owner review of the [four-book plan](curriculum/VOLUME-III.md). All Volume III drafting is paused. |
 | Codex | Geometry III from G3.2 onward, including figures, verification and the volume review | No active drafting branch | 2026-12-14 | Waiting for owner review of the [revised plan](curriculum/G3-ARCHITECTURE.md). After approval, start from current `main` and compare the [archived six-section draft](https://github.com/Almond200/CompMath2.0/blob/archive/g3-2-pre-revision/js/data/curriculum/geometry-3/g3.02.js) with the seven-section specification. |
-| Codex | Tier I audit and redesign for entry into Tier II across four subjects | `codex/tier-i-bridge` | 2026-12-14 | Done 2026-12-14. [PR #576](https://github.com/Almond200/CompMath2.0/pull/576) open for owner review of the [audit](curriculum/TIER-I.md) and [exit forms](curriculum/TIER-I-ASSESSMENTS.md). |
+| Codex | Tier I planning across four subjects | `codex/tier-i-progression` | 2026-12-15 | Done 2026-12-15. [Planning review](curriculum/TIER-I.md) and [pull request](https://github.com/Almond200/CompMath2.0/pulls?q=is%3Apr+head%3Acodex%2Ftier-i-progression). Drafting paused. |
 | Claude | Number Theory II: a light finish of the whole volume (checks, wrong keys, hints, formatting), then its front and back matter and review if the owner wants them | `claude/channel-1` | 2026-12-13 | N2.10 is on `main`; N2.11 is written, pull request open, waiting on the owner. The finish has not started. |
 | Claude | App interface requests from the owner: buttons, the textbook chapter sidebar, Reset textbook | `claude/channel-1` | 2026-12-12 | In progress as the owner asks. The latest work merged in PR #567. |
 | Claude | Faster checks: re-check textbook answers only for the chapters a change touches, in parallel; full run on every push to `main` | `claude/faster-checks` | 2026-12-14 | Pull request open, waiting on the owner. |
@@ -30,6 +30,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
 | Codex | Geometry III [G3.1 preview](curriculum/packets/G3.1.md), G2 boundary audit, 12-chapter plan with 81 sections, [pilot plans](curriculum/G3-PILOTS.md) and [24 competition checks](curriculum/G3-STRESS-TESTS.md) | [#565](https://github.com/Almond200/CompMath2.0/pull/565), [#566](https://github.com/Almond200/CompMath2.0/pull/566) | 2026-12-14 |
+| Codex | Tier I redesign and exit forms | [#576](https://github.com/Almond200/CompMath2.0/pull/576) | 2026-12-15 |
 | Claude | This file, and pointers to it from the rule files | #568 | 2026-12-14 |
 | Claude | Content review of Algebra II and Combinatorics II, repeated issues fixed in every book, hints checked, a diagram for every visual problem (125) | #560, #562, #563, #567 | 2026-12-14 |
 | Claude | Number Theory II, N2.1 to N2.9 | #543, #544, #559 | 2026-12-13 |

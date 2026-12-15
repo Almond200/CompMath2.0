@@ -78,6 +78,19 @@ A destination below describes a later use, not a requirement to teach the destin
 
 **Previously hidden dependencies.** Introduce elementary set operations, implications, one pigeonhole argument and parity in C1.1. Teach multinomial choice in C1.4.6 before C2.7. The fixed-trial and waiting-time preview needs only short histories. Keep the full formulas separate. Give a rectangle-area reminder for probability and a local place-value expansion for cross-subject counting. C1.9 is an interim laboratory. The cumulative form comes after C1.10.
 
+## Checking the transition to the written second books
+
+Use these as replacements for routine practice or as follow-ups to a missed [exit problem](TIER-I-ASSESSMENTS.md). Keep the prompts apart in time. The right column is an author key. A student who supplies the answer after a diagram, table or equation was suggested still needs an independent attempt on a changed example.
+
+| Subject and handoff | What to look for before moving on | If the argument breaks down |
+|---|---|---|
+| Algebra · A1.6–8 → A2.1.4–6, A2.8, A2.14 | Removing one input can leave its output available. The A1.6.4 square table first loses a route to 1, then loses 1 itself. A1.8.5 gives $[1,2]$ for both conditions and $(-2,4)$ for either or both. | Ask for a surviving input for each claimed output, then reverse the question. Retry on the restricted machine in exit 2. Keep formal image and inverse notation in II. |
+| Geometry · G1.5–7 → G2.1–3, G2.8 | Given only the lengths in G1.5.5, there are two orders. With $D$ outside, $[ABD]/[ABC]=4/3$. Inside it is $2/3$. For a minor arc of $110^\circ$, the angles from the two open arcs are $55^\circ$ and $125^\circ$. | Redraw before calculating. Ask which part must be removed and which arc the vertex avoids. Try the chord problem in exit 3 without supplying the position of the center. Reserve signed coordinates for III. |
+| Number theory · N1.3, N1.7–9 → N2.1.1–5 | In N1.7.3 the solution is 3 modulo 12, then none. In N1.9.3 the press counts are $2,5,8,11,14,17,20$. The step repeats after three presses. Target 7 is impossible because the counter stays 2 modulo 4. | If only the first hit is given, ask what repeats and why. If only a divisibility test is given, ask for an actual hit. Retry with both schedules in exit 4. General modular division and CRT belong to II. |
+| Counting · C1.1–2, C1.5, C1.8 → C2.1, C2.6, C2.9 | The AABC experiment gives $6/9=2/3$ for a uniform word and $1/2$ for a uniform first letter after excluding C. In the bead problem RBR fails at the join, BBR succeeds. | Ask which choices are uniform or find two histories with different futures. Return to the bags or robot in exits 2 and 4. Keep general state recursions in II. |
+
+**When subjects are studied separately.** For A2.1 have C1.1 and the subset choices in C1.2 and C1.4 available. C1.4.3 already proves the subset count that C2.1 cites from A2.1.3. A student starting with counting can use that proof directly. For G2.1 check unordered pairs from C1.2 alongside G1.3–5 and G1.7. For C2.9 revisit A1.9 geometric sums when an experiment can continue indefinitely. N2.1 can start entirely from N1. These are specific lessons to revisit on demand. They impose no order on the four whole books.
+
 ## Decision rule for future chapters
 
 1. **Start low.** Give a simple situation and one direct check. Repair the specific missing skill. A learner with exact arithmetic can move straight to constructing a model.
