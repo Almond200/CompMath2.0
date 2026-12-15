@@ -1432,6 +1432,11 @@
       return { type: "space", name: "practice", practiceMode: m[1], practiceId: m[2], similarTo: m[1] === "topic" ? m[3] : undefined };
     }
     if (location.hash === "#/practice/contests") return { type: "space", name: "practice", practiceAnchor: "pr-contests" };
+    // A contest page's Mock this paper link names its paper in the address (audit item 178), so a
+    // new tab, a copied link or Back opens the mock form with that paper chosen.
+    m = location.hash.match(/^#\/practice\/mock\/([^/]+)$/);
+    if (m) { let label = null; try { label = decodeURIComponent(m[1]); } catch (e) {}
+      return { type: "space", name: "practice", practiceAnchor: "pr-mock", mockPreset: label }; }
     if (location.hash === "#/arena") return { type: "space", name: "arena" };
     const arenaSession = /^#\/arena\/session(?:\/([1-9]\d*))?$/.exec(location.hash);
     if (arenaSession) return { type: "space", name: "arena", playing: true, index: Number(arenaSession[1] || 1) - 1 };
@@ -5202,7 +5207,7 @@
         // automatic grouping. A list already here keeps its own; one with none takes the file's
         // (owner, 2026-11-08), so restoring a backup onto a device with the list loses nothing.
         const sections = key => Array.isArray(l[key]) ? l[key].filter(sec => sec && Array.isArray(sec.ids)).map(sec => ({
-          title: String(sec.title || "").slice(0, 80), note: String(sec.note || "").slice(0, 300),
+          title: String(sec.title || "").slice(0, 80), note: String(sec.note || "").slice(0, 2000),
           ids: [...new Set(sec.ids.filter(id => typeof id === "string" && ids.includes(id)))] })) : null;
         const takeGrouping = item => {
           const has = key => Array.isArray(item[key]) && item[key].length;
@@ -6269,7 +6274,7 @@
       submit.textContent=mode==='paper'?(paper?.minutes?'Start mock':'Start paper'):'Generate mock';submit.disabled=busy||(mode==='paper'?!paper:pool.length<f.count);
       if(!busy&&clearStatus){
         status.textContent=mode==='generated'?`${pool.length.toLocaleString()} eligible questions in the selected contests.${pool.length<f.count?` Choose more contests to reach ${f.count} questions.`:''}`:'';
-        if(model&&pool.length>=f.count&&model.targets.some(t=>!pool.some(p=>Math.abs(p.elo-t)<=350)))status.textContent+=' The selected sources do not cover the full target difficulty; the closest available questions will be used.';
+        if(model&&pool.length>=f.count&&model.targets.some(t=>!pool.some(p=>Math.abs(p.elo-t-(Number(adv.difficulty)||0))<=350)))status.textContent+=' The selected sources do not cover the full target difficulty; the closest available questions will be used.';
       }
     }
     advBox.addEventListener('click',e=>{
@@ -6312,19 +6317,14 @@
         topicPracticeSet=practiceSessions.createMock(label,plan.problems.map(p=>p.slug),mock);markPaperProblems(topicPracticeSet,plan.problems);savePractice();location.hash='#/practice/set/'+topicPracticeSet.id;
       }catch(err){status.textContent=err.message;}finally{busy=false;form.querySelector('fieldset').disabled=false;update(false);}
     });
-    const preset = mockPreset && papersByLabel.get(mockPreset.toLowerCase());
+    const wanted = getRoute().mockPreset;
+    const preset = wanted && papersByLabel.get(wanted.toLowerCase());
     if (preset) {
       if (window.MockContests.formats[preset.family]) setFamily(preset.family);
       input.value = preset.label; update();
       setTimeout(() => { if (submit.isConnected) submit.focus({ preventScroll: true }); }, 0);
     } else setFamily(family);
-    mockPreset = null;
   }
-  let mockPreset = null;
-  document.addEventListener("click", e => {
-    const a = e.target.closest("a[data-mock-preset]");
-    if (a) mockPreset = a.dataset.mockPreset;
-  }, true);
   let topicPracticeSet = null, practiceSaveTimer = 0, practiceSaveFailed = false;
   function schedulePracticeSave() { clearTimeout(practiceSaveTimer); practiceSaveTimer = setTimeout(savePractice, 120); }
   function savePractice() {
@@ -7521,7 +7521,10 @@
         ...answeredPracticeSlugs()],
       history: arenaState => activity.history({arenaState, kind:"problem", practiceMistakes: state.mockStudy === "on" || state.setStudy === "on"}), practiceLink: topicPracticeLink,
       includeStudyEvent: event => event.source === "practice" && studyEventIncluded(event), reviewHash: studyReviewHash,
-      didRender: () => { markSpaceSection(); updatePageTitle(getRoute()); },
+      // Arena draws after its saved history loads, so the heading focused on arrival may be gone;
+      // focus moves to the new page's heading only when it was lost (audit item 179).
+      didRender: () => { markSpaceSection(); updatePageTitle(getRoute());
+        if (!document.activeElement || document.activeElement === document.body) window.AppAccessibility.focusMain(); },
       studyLink: (id, missedSlug) => {
         const codes = window.MATH_LESSON_LINKS.topic[id] || [];
         const focused = codes.find(code => !/^(Introduction|Summary)$/i.test(lessonLocations.get(code)?.l.title));
@@ -10287,9 +10290,13 @@ The book remembers the last lesson you opened, in this browser, and the contents
     const from = +grip.dataset.geHandle, row = rows[from];
     const step = rows.length > 1 ? rows[1].offsetTop - rows[0].offsetTop : row.offsetHeight;
     const centers = rows.map(r => r.offsetTop + r.offsetHeight / 2);
-    const startY = e.clientY;
+    const startY = e.clientY, pointer = e.pointerId;
+    // The reorder is bound to this editor and this section (audit item 176): if the editor closes
+    // or another list opens before the row settles, nothing is changed.
+    const editor = groupEdit, list = geList(), moving = list && list.customSections && list.customSections[from];
     let moved = false, to = from;
     const move = ev => {
+      if (ev.pointerId !== pointer) return;
       const dy = ev.clientY - startY;
       if (!moved && Math.abs(dy) < 3) return;
       if (!moved) {
@@ -10312,17 +10319,21 @@ The book remembers the last lesson you opened, in this browser, and the contents
         if (r !== row) r.style.transform = shift ? `translateY(${shift}px)` : "";
       });
     };
-    const up = () => {
+    const up = ev => {
+      if (ev.pointerId !== pointer) return;
       document.removeEventListener("pointermove", move);
       document.removeEventListener("pointerup", up);
       document.removeEventListener("pointercancel", up);
       document.body.classList.remove("ge-dragging");
       geEndGesture();
       if (!moved) { grip.focus(); return; }
+      // A drag the browser or system cancels changes nothing (audit item 175): the rows go back.
+      if (ev.type === "pointercancel") { geRefresh(); return; }
       // Settle into the slot, then save the new order.
       row.style.transition = "transform 120ms ease";
       row.style.transform = `translateY(${(to - from) * step}px)`;
       setTimeout(() => {
+        if (groupEdit !== editor || geList() !== list || !list.customSections || list.customSections[from] !== moving) return;
         if (to !== from) geChange(l => { const [sec] = l.customSections.splice(from, 1); l.customSections.splice(to, 0, sec); });
         else geRefresh();
       }, 125);
@@ -10341,7 +10352,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
     if (!chip || !chip.closest(".ge")) return;
     const id = chip.dataset.geChip;
     const moving = groupEdit.selected.has(id) ? [...groupEdit.selected] : [id];
-    const sx = e.clientX, sy = e.clientY, scroll = geScroller();
+    const sx = e.clientX, sy = e.clientY, scroll = geScroller(), pointer = e.pointerId;
     // Where on the card it was grabbed: the floating copy keeps that point under the pointer.
     const grab = chip.getBoundingClientRect(), ox = sx - grab.left, oy = sy - grab.top;
     let ghost = null, holder = null, target = null;
@@ -10384,6 +10395,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
       });
     };
     const move = ev => {
+      if (ev.pointerId !== pointer) return;
       scroll.y = ev.clientY;
       if (!geDrag.on) {
         if (Math.hypot(ev.clientX - sx, ev.clientY - sy) < 6) return;
@@ -10410,7 +10422,8 @@ The book remembers the last lesson you opened, in this browser, and the contents
       target = findTarget(ev.clientX, ev.clientY);
       place(target);
     };
-    const up = () => {
+    const up = ev => {
+      if (ev.pointerId !== pointer) return;
       document.removeEventListener("pointermove", move);
       document.removeEventListener("pointerup", up);
       document.removeEventListener("pointercancel", up);
@@ -10420,7 +10433,8 @@ The book remembers the last lesson you opened, in this browser, and the contents
       scroll.stop();
       document.body.classList.remove("ge-dragging");
       if (ghost) ghost.remove();
-      if (target) {
+      // A cancelled drag puts the cards back and saves nothing (audit item 175).
+      if (target && ev.type !== "pointercancel") {
         const before = target.zone && holder.isConnected ? holder.nextElementSibling : null;
         const beforeId = before && before.dataset ? before.dataset.geChip : null;
         holder.remove();
@@ -10475,7 +10489,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
       }
       update();
     };
-    const up = () => {
+    const up = ev => {
       document.removeEventListener("pointermove", move);
       document.removeEventListener("pointerup", up);
       document.removeEventListener("pointercancel", up);
@@ -10485,7 +10499,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
       band.remove();
       document.body.classList.remove("ge-selecting");
       geEndGesture();
-      groupEdit.selected = new Set(chips.filter(c => c.classList.contains("is-sel")).map(c => c.dataset.geChip));
+      if (ev.type !== "pointercancel") groupEdit.selected = new Set(chips.filter(c => c.classList.contains("is-sel")).map(c => c.dataset.geChip));
       geRefresh();
     };
     document.addEventListener("pointermove", move);
@@ -10809,7 +10823,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
     const rated = ps.filter(p => Number.isFinite(p.elo));
     const sec = (title, body, action = "") => `<section class="pp-sec">${action ? `<div class="pp-head"><h3 class="pp-h">${title}</h3>${action}</div>` : `<h3 class="pp-h">${title}</h3>`}${body}</section>`;
     const mockable = pastPapers().find(g => g.label === paperKey(ps[0]));
-    const mock = mockable ? `<a class="hp-btn hp-btn-soft pp-mock" href="#/practice" data-goto="pr-mock" data-mock-preset="${escapeAttr(mockable.label)}">${mockable.minutes ? "Mock this paper" : "Practice this paper"}</a>` : "";
+    const mock = mockable ? `<a class="hp-btn hp-btn-soft pp-mock" href="#/practice/mock/${escapeAttr(encodeURIComponent(mockable.label))}" data-goto="pr-mock">${mockable.minutes ? "Mock this paper" : "Practice this paper"}</a>` : "";
     const tiles = `<div class="br-list pp-tiles">${ps.map(p => `<a class="br-row" href="#/problem/${p.slug}"><span class="br-ref">Problem ${p.num}</span>${Number.isFinite(p.elo) ? `<span class="br-elo">${p.elo}</span>` : ""}</a>`).join("")}</div>`;
     if (!rated.length) return sec("Problems", tiles, mock);
     const round = roundOf(ps[0]), series = round ? `${fam} ${round}` : fam;

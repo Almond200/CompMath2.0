@@ -63,6 +63,11 @@ for (const n of nodes.values()) {
   assert(real.search(real.nodes.get(n.id).label).some(hit => hit.id === n.id), 'every node is reachable: '+n.id);
 }
 assert.equal(real.nodes.get('geo').problems.filter(p => /HMMT/.test(p.ref)).length, 10);
+// A query of math symbols searches by what they mean, and one that means nothing finds nothing
+// instead of acting as an empty search (audit item 180).
+assert(real.search('≥').some(hit => /inequalit/i.test(hit.label)), 'a search for ≥ finds inequalities');
+assert(real.search('≡').some(hit => /modular/i.test(hit.label)), 'a search for ≡ finds modular arithmetic');
+assert.deepEqual(real.search('@@'), []);
 const P = require('../js/practice-sessions');let data='[]';
 const storage={getItem:()=>data,setItem:(_,s)=>{data=s}};
 const set = P.create('Similar triangles','Any',['example']);set.topicId='geo.old.sim';P.save(storage,set);

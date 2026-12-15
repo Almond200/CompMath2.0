@@ -366,10 +366,54 @@
         .replace(/\ba([₀-₉]+)/gi, (_, digits) => `((10^${subscriptDigits(digits)}-1)/9)`);
     }
     if (format === 'percent') text = text.replace(/(?:\\?%)\s*(?=\$?$)/, '');
-    text = text.replace(/\b(sin|cos|tan)\s*\(([^()]+?)(?:\^\{\\circ\}|[°∘◦]|\s+deg)\s*\)/gi, '$1(($2)*pi/180)');
+    text = trigDegrees(text);
     text = text.replace(/(?:\^\{\\circ\}|[°∘◦])/g, '');
     return ['set', 'tuple-set', 'complex-set'].includes(format)
       ? text.replace(/^\\?\{(.*?)\\?\}$/s, '$1').trim() : text;
+  }
+  // Degrees inside sin, cos and tan become radians, found by matching brackets rather than one
+  // shallow pattern (audit item 165): sin(30°) and sin((30)°) are both sin(30·π/180). An argument
+  // whose only degree mark is at its end is read as degrees as a whole, as before (sin(30+15°) is
+  // sin(45°)); otherwise each mark converts the number, name or bracketed group just before it.
+  const DEGREE_MARK = /^(?:\s*\^\s*\{\s*\\circ\s*\}|\s*\^\s*\\circ|\s*[°∘◦]|\s+deg(?:rees?)?\b)/i;
+  function degreeAtoms(arg) {
+    let out = '';
+    for (let i = 0; i < arg.length;) {
+      const mark = DEGREE_MARK.exec(arg.slice(i));
+      if (!mark) { out += arg[i++]; continue; }
+      i += mark[0].length;
+      let start = out.length;
+      if (/\)\s*$/.test(out)) {
+        let depth = 0, j = out.search(/\s*$/) - 1;
+        for (; j >= 0; j--) { if (out[j] === ')') depth++; else if (out[j] === '(' && --depth === 0) break; }
+        start = Math.max(0, j);
+        const name = /[A-Za-z]+\s*$/.exec(out.slice(0, start));
+        if (name) start -= name[0].length;
+      } else {
+        const atom = /[A-Za-z0-9_.]+\s*$/.exec(out);
+        if (atom) start = out.length - atom[0].length;
+      }
+      out = out.slice(0, start) + '((' + out.slice(start).trim() + ')*pi/180)';
+    }
+    return out;
+  }
+  function trigDegrees(text) {
+    const call = /\b(sin|cos|tan)\s*\(/gi;
+    let out = '', last = 0, match;
+    while ((match = call.exec(text))) {
+      const open = match.index + match[0].length;
+      let depth = 1, close = open;
+      for (; close < text.length && depth; close++) { if (text[close] === '(') depth++; else if (text[close] === ')') depth--; }
+      if (depth) break;
+      let arg = trigDegrees(text.slice(open, close - 1));
+      const whole = DEGREE_MARK.source.replace(/^\^/, '');
+      const tail = new RegExp('^(.*?)(?:' + whole + ')\\s*$', 'is').exec(arg);
+      arg = tail && !new RegExp(whole, 'i').test(tail[1]) && tail[1].trim()
+        ? '(' + tail[1].trim() + ')*pi/180' : degreeAtoms(arg);
+      out += text.slice(last, match.index) + match[1] + '(' + arg + ')';
+      last = close; call.lastIndex = close;
+    }
+    return out + text.slice(last);
   }
   function intervalParts(text) {
     text = text.replace(/\$|\\(?:left|right)\b/g, '').trim();
@@ -1318,6 +1362,8 @@
   }
   function exactValues(text, format, notation) {
     if (text.length > 120) throw Error('Answer is too long');
+    // A math sign between two digits would be dropped and join them (6$0 read as 60; audit item 167).
+    if (/\d\s*\$+\s*\d/.test(text)) throw Error('A $ stands between two digits');
     text = cleanExact(text, format, notation);
     const base = /^base-(\d+|phi)$/.exec(notation)?.[1];
     if (base && format === 'numeral') return [[canonicalNumeral(readNumeral(text, base))]];

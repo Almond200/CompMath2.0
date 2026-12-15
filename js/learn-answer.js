@@ -11,6 +11,8 @@
   // between the items of a list.
   const SUP = { "⁰": "0", "¹": "1", "²": "2", "³": "3", "⁴": "4", "⁵": "5", "⁶": "6", "⁷": "7", "⁸": "8", "⁹": "9", "⁻": "-" };
   function normalize(src, symbolic) {
+    // A $ between two digits would join them (6$0 read as 60; audit item 167), so it is refused.
+    if (/\d\s*\$+\s*\d/.test(String(src))) throw new Error("A $ stands between two digits: remove it.");
     let s = String(src).trim().replace(/\$/g, "");
     s = s.replace(/^[a-z]\s*=\s*/i, "").replace(/=\s*$/, "");
     s = s.replace(/\\left|\\right|\\[,;!:]|\\displaystyle/g, "");

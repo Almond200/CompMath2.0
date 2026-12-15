@@ -103,7 +103,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  if(width===1280){await shown().locator('.pp-mock').hover();const blue=await page.evaluate(()=>{const d=document.createElement('i');d.style.color='var(--accent)';document.body.append(d);const c=getComputedStyle(d).color;d.remove();return c;});
   assert.deepEqual(await shown().locator('.pp-mock').evaluate(el=>[getComputedStyle(el).color,getComputedStyle(el).borderTopColor]),[blue,blue],'the mock button hovers blue, like the other secondary buttons');}
  await shown().locator('.pp-mock').click();await page.locator('#mock-contest-form').waitFor();
- assert.match(page.url(),/#\/practice$/);assert.equal(await page.locator('#mock-paper-name').inputValue(),'2025 AMC 10B');
+ assert.match(page.url(),/#\/practice\/mock\/2025%20AMC%2010B$/);assert.equal(await page.locator('#mock-paper-name').inputValue(),'2025 AMC 10B');
  assert.equal(await page.locator('[data-mock-family][aria-checked="true"]').innerText(),'AMC 10');assert.equal(await page.locator('[data-mock-mode][aria-checked="true"]').innerText(),'Past contest');
  assert.equal(await page.locator('#mock-contest-form [type="submit"]').isEnabled(),true);assert.equal(await page.locator('#mock-contest-info').innerText(),'25 problems · 75 minutes');
  await page.waitForFunction(()=>document.activeElement?.textContent==='Start mock');await page.waitForFunction(()=>{const r=document.getElementById('pr-mock').getBoundingClientRect();return r.top<innerHeight&&r.bottom>0;});
@@ -147,7 +147,10 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  // with itself, so the 2011 two-subject papers are outside the series.
  const hmmtYears=[...new Set(db.filter(p=>/ HMMT February Algebra(?: and Number Theory)?$/.test(p.paper)).map(p=>+p.paper.slice(0,4)))],earlier=hmmtYears.filter(y=>y<2019).length;
  assert.equal(await shown().locator('.pp-mock').innerText(),'Mock this paper');
- assert.equal(await shown().locator('.pp-mock').getAttribute('data-mock-preset'),'2019 HMMT February Algebra and Number Theory');
+ assert.equal(await shown().locator('.pp-mock').getAttribute('href'),'#/practice/mock/2019%20HMMT%20February%20Algebra%20and%20Number%20Theory');
+ // The paper is in the address (audit item 178), so the link opened fresh keeps it.
+ {const fresh=await page.context().newPage();await fresh.goto(base+'/#/practice/mock/2019%20HMMT%20February%20Algebra%20and%20Number%20Theory');await fresh.locator('#mock-contest-form').waitFor();
+  await fresh.waitForFunction(()=>document.getElementById('mock-paper-name').value==='2019 HMMT February Algebra and Number Theory');await fresh.close();}
  const hmmtBases=['all',...(earlier>1?['recent']:[]),...(earlier?['prev']:[])];
  assert.deepEqual(await shown().locator('[data-pp-base]').evaluateAll(xs=>xs.map(x=>x.dataset.ppBase)),hmmtBases.length>1?hmmtBases:[]);
  assert.equal(await shown().locator('.py-bar').count(),hmmtYears.length>=3?hmmtYears.length:0,'history uses the available HMMT years');

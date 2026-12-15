@@ -938,8 +938,11 @@
             if (!current()) return;
             if (status !== 'ready' && status !== 'external') {
               const note = box.querySelector('.arena-status');
-              note.textContent = status === 'offline' ? 'The next problem could not load. Try again.' : 'No fresh problems remain. Use Save and exit to keep your progress.';
-              nextButton.disabled = status !== 'offline';
+              // Next stays available either way (audit item 150): after a wider pool is chosen in
+              // Settings, the same press draws from it, so placement never gets stuck.
+              note.textContent = status === 'offline' ? 'The next problem could not load. Try again.'
+                : 'No fresh problems remain in your Arena problem pool. In Settings, Arena problem pool can include external statements; then choose Next problem again. Save and exit keeps your progress.';
+              nextButton.disabled = false;
               return;
             }
             candidate = {slug:next.slug, identity:next.identity, elo:next.elo, subjects:subjectIds(ctx,next), external:status === 'external'};
