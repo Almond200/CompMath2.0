@@ -174,6 +174,44 @@ for(const theme of ['light','dark']){
       ok(c!==await varColor(page,'--space')&&c!==await varColor(page,'--accent'),`the list toolbar stays neutral on hover (${theme}): ${c}`);}
     assert.deepEqual(page.errors,[]);await page.close();
   }
+  // 10. One look per kind of control (owner, 2026-12-14): a hover label is the app's own, not the
+  // browser's; add-to-list's checkboxes are blue; a confirmation has an X and the shared backdrop;
+  // a mouse press leaves no focus ring, a key brings it back.
+  {
+    const page=await open(browser,{theme});
+    await page.goto(base+'/#/formulas/geometry');await page.locator('.addlist-btn').first().waitFor();
+    await page.locator('#settings-btn').hover();const tip=page.locator('.app-tip');await tip.waitFor({state:'visible'});
+    eq((await tip.innerText()).trim(),'Settings',`the Settings button's hover label is the app's own (${theme})`);
+    eq(await page.locator('#settings-btn').getAttribute('title'),null,`no browser label is left to show (${theme})`);
+    await settle(page);ok(!(await tip.isVisible()),`the hover label goes when the pointer leaves (${theme})`);
+    await page.locator('.addlist-btn').first().click();const box=page.locator('.lm-row input[type="checkbox"]').first();await box.waitFor();
+    eq(await style(box,'accentColor'),await varColor(page,'--accent'),`add-to-list's checkboxes are blue (${theme})`);
+    eq(await page.evaluate(()=>getComputedStyle(document.activeElement).outlineStyle),'none',`a mouse press leaves no focus ring (${theme})`);
+    await page.keyboard.press('Escape');await page.keyboard.press('Tab');await page.waitForTimeout(100);
+    ok(await page.evaluate(()=>document.activeElement!==document.body&&getComputedStyle(document.activeElement).outlineStyle!=='none'),`the keyboard brings the focus ring back (${theme})`);
+    await page.goto(base+'/#/preview/algebra-2');await page.locator('.bk-reset').click();const dlg=page.locator('dialog.app-confirm');await dlg.waitFor();
+    const x=dlg.locator('.app-dialog-x');ok(await x.isVisible(),`a confirmation has an X (${theme})`);
+    eq(await x.getAttribute('aria-label'),'Close',`the X is named Close (${theme})`);
+    eq(await dlg.evaluate(d=>getComputedStyle(d,'::backdrop').backgroundColor),await varColor(page,'--backdrop'),`popups share one backdrop (${theme})`);
+    eq(await page.evaluate(()=>document.activeElement.textContent.trim()),'Cancel',`the confirmation still opens on Cancel (${theme})`);
+    await x.click();await dlg.waitFor({state:'detached'});
+    assert.deepEqual(page.errors,[]);await page.close();
+  }
+  // 11. The settings previews take each screen's area color, as the real pages do (owner,
+  // 2026-12-14): the problem page's contest box and Open on AoPS are Practice's purple, the
+  // lesson's buttons Learn's green, the card screens Formulas' color.
+  {
+    const page=await open(browser,{theme,width:1700});
+    await page.goto(base+'/#/settings');await page.locator('.pv-screen[data-pv="problem"] .cn-here').waitFor({state:'attached'});
+    const bg=(q,p='backgroundColor')=>page.locator(q).first().evaluate((el,p)=>getComputedStyle(el)[p],p);
+    const purple=await varColor(page,'--c-practice');
+    eq(await bg('.pv-screen[data-pv="problem"] .cn-here'),purple,`the problem preview's current problem is purple (${theme})`);
+    eq(await bg('.pv-screen[data-pv="problem"] a.cn-side','color'),purple,`the problem preview's Preceded/Followed links are purple (${theme})`);
+    eq(await bg('.pv-screen[data-pv="problem"] .hp-btn'),purple,`the problem preview's Open on AoPS is purple (${theme})`);
+    for(const [pv,c] of [['lesson','--c-learn'],['page','--c-formulas']])
+      eq(await page.locator(`.pv-screen[data-pv="${pv}"] .pv-inner`).evaluate(el=>{const d=document.createElement('span');d.style.color='var(--btn-hi)';el.appendChild(d);const v=getComputedStyle(d).color;d.remove();return v;}),await varColor(page,c),`the ${pv} preview's buttons take its area color (${theme})`);
+    assert.deepEqual(page.errors,[]);await page.close();
+  }
 }
-console.log(`textbook centering and rail, Study sidebars, app-wide blue controls, answer choices, filter chips, page tools, the contest box and Reset textbook: ${checks} checks passed`);
+console.log(`textbook centering and rail, Study sidebars, app-wide blue controls, answer choices, filter chips, page tools, the contest box, Reset textbook, hover labels, checkboxes, popups, focus rings and the settings previews' area colors: ${checks} checks passed`);
 }finally{await browser.close();}})().catch(e=>{console.error(e);process.exit(1);});

@@ -1707,6 +1707,52 @@
   }
 
   let toastTimer = null;
+  // A mouse or touch press never leaves a focus ring; any key brings keyboard focus rings back
+  // (owner, 2026-12-14). The CSS hides :focus-visible while the root carries data-pointer.
+  document.addEventListener("pointerdown", () => { document.documentElement.dataset.pointer = ""; }, true);
+  document.addEventListener("keydown", e => { if (!e.metaKey && !e.ctrlKey && !e.altKey) delete document.documentElement.dataset.pointer; }, true);
+
+  // Hover labels (owner, 2026-12-14): a control's title shows in the app's own label, the look of
+  // the textbook rail's chapter labels, rather than the browser's plain one. The title moves to
+  // data-hint the first time the pointer or keyboard reaches it, so the browser's label never
+  // shows; a control with no words of its own keeps them as its accessible name.
+  (() => {
+    let tip = null, timer = 0, owner = null, quiet = null;   // quiet: just pressed, so no label until the pointer leaves it
+    const hide = () => { clearTimeout(timer); owner = null; if (tip) tip.hidden = true; };
+    const show = t => {
+      if (!t.isConnected || !t.dataset.hint) return;
+      if (!tip) { tip = document.createElement("div"); tip.className = "app-tip"; tip.setAttribute("role", "tooltip"); document.body.appendChild(tip); }
+      tip.textContent = t.dataset.hint; tip.hidden = false;
+      const r = t.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight;
+      const top = r.bottom + 8 + h > innerHeight - 8 ? r.top - h - 8 : r.bottom + 8;
+      tip.style.top = Math.max(8, top) + "px";
+      tip.style.left = Math.max(8, Math.min(innerWidth - w - 8, r.left + r.width / 2 - w / 2)) + "px";
+    };
+    const from = node => {
+      const t = node && node.closest && node.closest("[title], [data-hint]");
+      if (!t || t.hasAttribute("data-tip") || t.closest("svg, .pv-track")) return null;
+      const title = t.getAttribute("title");
+      if (title) {
+        t.dataset.hint = title; t.removeAttribute("title");
+        if (!t.hasAttribute("aria-label") && !t.textContent.trim()) t.setAttribute("aria-label", title);
+      }
+      return t.dataset.hint ? t : null;
+    };
+    document.addEventListener("mouseover", e => {
+      const t = from(e.target); if (t === owner) return;
+      hide(); if (t === quiet) return;
+      quiet = null; if (!t) return;
+      owner = t; timer = setTimeout(() => show(t), 450);
+    });
+    document.addEventListener("focusin", e => {
+      const t = from(e.target); hide();
+      if (t && t.matches(":focus-visible")) { owner = t; show(t); }
+    });
+    window.addEventListener("pointerdown", e => { quiet = owner || from(e.target); hide(); }, true);
+    ["focusout", "scroll", "hashchange"].forEach(ev => window.addEventListener(ev, hide, true));
+    document.addEventListener("keydown", e => { if (e.key === "Escape") hide(); }, true);
+  })();
+
   function toast(msg) {
     let t = document.getElementById("mq-toast");
     if (!t) { t = document.createElement("div"); t.id = "mq-toast"; t.className = "toast"; document.body.appendChild(t); }
@@ -9577,7 +9623,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
           <div class="app-confirm-actions">
             <button type="submit" value="cancel" class="hp-btn hp-btn-soft">Cancel</button>
             <button type="submit" value="ok" class="hp-btn${danger ? " app-confirm-danger" : ""}">${escapeAttr(ok)}</button>
-          </div></form>`;
+          </div><button type="submit" value="close" class="modal-close app-dialog-x" aria-label="Close">${uiIcon("close")}</button></form>`;
       document.body.appendChild(d);
       const abort = () => { if (d.open) d.close("cancel"); };
       signal?.addEventListener("abort", abort, { once:true });
@@ -13656,10 +13702,12 @@ The book remembers the last lesson you opened, in this browser, and the contents
   function appDialog(html, wire) {
     const d = document.createElement("dialog");
     d.className = "app-confirm app-dialog";
-    d.innerHTML = html;
+    // An X at the top right, as on every other popup, unless the dialog draws its own.
+    // It comes last in the markup so the dialog still opens on its own first control.
+    d.innerHTML = html + (/modal-close/.test(html) ? "" : `<button type="button" class="modal-close app-dialog-x" aria-label="Close" data-dlg-x>${uiIcon("close")}</button>`);
     document.body.appendChild(d);
     d.addEventListener("close", () => { hideCardPreview(); d.remove(); }, { once: true });
-    d.addEventListener("click", e => { if (e.target === d) d.close(); });
+    d.addEventListener("click", e => { if (e.target === d || e.target.closest("[data-dlg-x]")) d.close(); });
     d.addEventListener("scroll", e => {
       if (!cpEl?.contains(e.target)) hideCardPreview();
     }, { capture: true, passive: true });

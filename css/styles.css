@@ -1618,7 +1618,7 @@ html[data-text="larger"] .prob-statement { font-size: 21px; }
   position: fixed;
   inset: 0;
   z-index: 400;
-  background: rgba(0, 0, 0, 0.5);
+  background: var(--backdrop);
   display: flex;
   align-items: flex-start;
   justify-content: center;
@@ -2360,6 +2360,7 @@ html[data-captions="hide"] .card-glance .diagram-cap { display: none; }
   --btn-font: 13px; --btn-font-sm: 12.5px;
   --btn-weight: 650; --btn-weight-strong: 700;
   --btn-disabled: 0.45; --btn-hover: brightness(1.08);
+  --backdrop: rgba(10, 14, 24, .45); --field-radius: 8px; --menu-radius: 10px;
   --btn-on: #0f1420;
 }
 :root[data-theme="light"] { --btn-on: #fff; }
@@ -2372,7 +2373,7 @@ body[data-space="learn"] { --space: var(--c-learn); --space-soft: var(--cs-learn
 body[data-space="none"] { --space: var(--text-dim); --space-soft: var(--bg-panel); }
 /* The button color follows the area; pages with no area use the accent. Set where --space is set,
    so a block with its own area color (the book preview, the home progress) carries it too. */
-body, .pv-shell, .hm-progress { --btn-hi: var(--space); --btn-hi-soft: var(--space-soft); }
+body, .pv-shell, .pv-inner, .hm-progress { --btn-hi: var(--space); --btn-hi-soft: var(--space-soft); }
 body[data-space="none"] { --btn-hi: var(--accent); --btn-hi-soft: var(--accent-soft); }
 [data-tint="formulas"] { --tint: var(--c-formulas); --tint-soft: var(--cs-formulas); }
 [data-tint="methods"] { --tint: var(--c-methods); --tint-soft: var(--cs-methods); }
@@ -4384,7 +4385,8 @@ body.ge-dragging, body.ge-dragging * { cursor: grabbing !important; user-select:
 /* App-styled confirmation (in place of the browser's confirm popup). */
 .app-confirm { width: min(420px, calc(100vw - 32px)); box-sizing: border-box; padding: 20px 20px 16px; border: 1px solid var(--border);
   border-radius: 14px; background: var(--bg-card); color: var(--text); box-shadow: var(--ui-shadow); }
-.app-confirm::backdrop { background: rgba(10, 14, 24, .38); }
+/* Every popup dims the page the same way (owner, 2026-12-14), the full-screen overlays included. */
+dialog::backdrop { background: var(--backdrop); }
 .app-confirm h3 { margin: 0 0 6px; font-size: calc(17px * var(--tx)); }
 .app-confirm p { margin: 0; font-size: calc(14px * var(--tx)); line-height: 1.55; color: var(--text-dim); }
 .app-confirm-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 18px; }
@@ -5059,3 +5061,28 @@ dialog.arena-study-dialog[open] { display: grid; grid-template-rows: auto minmax
 .arena-resume { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px; }
 .arena-resume-time { color: var(--text-dim); font-size: calc(14px * var(--tx)); }
 .arena-resume-time .arena-clock { display: inline-block; }
+
+/* ---------- One look per kind of control (owner, 2026-12-14) ---------- */
+/* Checkboxes, radio buttons and sliders take the area's color (blue where a page has none); the
+   add-to-list popup works the same everywhere, so its checkboxes are blue like its Create button. */
+input:is([type="checkbox"], [type="radio"], [type="range"]) { accent-color: var(--btn-hi); }
+.lm-row input[type="checkbox"] { accent-color: var(--accent); }
+/* Popups: an X at the top right, as on Browse by tag and the About boxes. */
+.app-confirm .app-dialog-x { position: absolute; top: 12px; right: 12px; }
+.app-confirm:has(.app-dialog-x) h3 { padding-right: 28px; }
+/* Text fields: one corner size and one fill. Their text size follows their role (the search bar
+   and answer boxes are larger on purpose), and the focus border follows the area as every hover does. */
+:is(#search-input, #sort-select, .list-add-input, .rs-in, .tool-in, .mb-in, .command-input, .mk-input, .set-find-input,
+  .ct-yb-select, .ge-rename, .ge-note-input, .ge-find-input, .lm-new input, .lists-new input, .study-filter, .cp-input,
+  #practice-answer, .adv-tag-search) { border-radius: var(--field-radius); }
+:is(#sort-select, .list-add-input, .rs-in, .tool-in, .mb-in, .command-input, .mk-input, .set-find-input, .ct-yb-select,
+  .ge-find-input, .lm-new input, .lists-new input, .study-filter, #practice-answer, .adv-tag-search) { background: var(--bg-card); }
+/* Small menus and popovers under a box or button: one border, corner and inner spacing. */
+:is(.listmenu, .cmd-suggest, .space-ref-menu, .set-find-list, .mk-pop) { border: 1px solid var(--border); border-radius: var(--menu-radius); padding: 6px; }
+.card-preview { border-radius: var(--menu-radius); }
+/* App hover labels: a control's title shows in the app's own label (the textbook rail's look). */
+.app-tip { position: fixed; z-index: 1000; max-width: 320px; padding: 6px 11px; border: 1px solid var(--border-light); border-radius: 8px;
+  background: var(--bg-card); color: var(--text); font-size: 13px; font-weight: 600; line-height: 1.35; box-shadow: var(--ui-shadow); pointer-events: none; }
+.app-tip[hidden] { display: none; }
+/* A mouse or touch press never leaves a focus ring; the keyboard always shows one. */
+:root[data-pointer] :focus-visible:not(input:not([type="checkbox"], [type="radio"], [type="range"]), textarea, select) { outline: none !important; }
