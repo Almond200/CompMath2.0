@@ -12,6 +12,8 @@
 
 **Instructional approach.** Require labeled diagrams and short reasons for each new relation. Introduce numerical and proof exercises together, including figures not drawn to scale.
 
+**Progression into Volume II.** See the [curriculum audit](../../TIER-I.md) and [exit assessments](../../TIER-I-ASSESSMENTS.md). Each chapter ends with an independent check for later mixed practice. All checks and lessons here are proposed.
+
 ## Chapter contents
 
 | **Chapter**   | **Focus**                                     | **Basis** |
