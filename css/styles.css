@@ -2009,8 +2009,9 @@ select.tool-in { cursor: pointer; }
   background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--btn-pill);
   padding: 0 13px; cursor: pointer; transition: all 0.12s;
 }
-.adv-tag-chip:hover { border-color: var(--btn-hi); color: var(--btn-hi); }
 .adv-tag-chip.adv-tag-topic { font-weight: 650; color: var(--text); }
+/* After the topic rule, so a topic tag's text turns blue on hover too (it kept its dark text). */
+.adv-tag-chip:hover { border-color: var(--btn-hi); color: var(--btn-hi); }
 .adv-modal-actions { flex: 0 0 auto; padding: 14px 18px; border-top: 1px solid var(--border); justify-content: space-between; align-items: center; }
 .adv-apply {
   font: inherit; font-size: var(--btn-font); font-weight: var(--btn-weight-strong); line-height: 18px; color: var(--btn-on);

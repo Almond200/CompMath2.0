@@ -288,12 +288,13 @@ for(const theme of ['light','dark']){
     // The new books' search marks a glossary or index entry with the live books' fading blue band.
     for(const [q,group,sel] of [['Union and intersection','Glossary','.cp-gl-e'],['absolute value','Index','.cp-ix li']]){
       await page.goto(base+'/#/preview/algebra-2');const inp=page.locator('.cp-search input:visible').first();await inp.waitFor();
-      await inp.fill(q);await page.locator('.cp-search .book-search-option:visible',{hasText:group}).first().click();
+      await inp.fill(q);await page.locator('.cp-search .book-search-option:visible',{has:page.locator('.set-find-group',{hasText:new RegExp('^'+group+'$')})}).first().click();
       const found=page.locator(sel+'.bks-found');await found.waitFor();
       ok((await found.innerText()).toLowerCase().includes(q.toLowerCase()),`the ${group.toLowerCase()} result is marked (${theme})`);
       const band=await found.evaluate(el=>{const b=getComputedStyle(el,'::before');return {bg:b.backgroundColor,anim:b.animationName,top:b.top,left:b.left};});
       ok(band.anim==='bks-glow'&&/91, 140, 255/.test(band.bg),`the ${group.toLowerCase()} band is the live books' blue (${theme}): ${JSON.stringify(band)}`);
       ok(band.top==='-4px'&&band.left==='-8px',`the band stays close to its entry (${theme}): ${JSON.stringify(band)}`);
+      await page.waitForTimeout(400);
       const y=await found.evaluate(el=>{const r=el.getBoundingClientRect();return r.top>80&&r.bottom<innerHeight;});
       ok(y,`the marked entry is in view below the header bars (${theme})`);
       if(theme==='light'){await page.waitForTimeout(5200);eq(await page.locator(sel+'.bks-found').count(),0,`the band fades away (${group})`);}
