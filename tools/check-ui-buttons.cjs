@@ -350,8 +350,7 @@ for(const theme of ['light','dark']){
   const dc=await contrast(del);ok(dc>=4.5,`a confirmation's red action reads at 4.5:1 (${theme}): ${dc}`);
   eq(await style(del,'backgroundColor'),await page.evaluate(()=>{const d=document.createElement('span');d.style.color='var(--danger)';document.body.appendChild(d);const c=getComputedStyle(d).color;d.remove();return c;}),`the red action uses the danger color (${theme})`);
   // A toast is a polite live region, so screen readers say it.
-  await page.keyboard.press('Escape');await del.waitFor({state:'detached'});
-  await page.goto(base+'/#/f/pythagorean-theorem');await page.locator('.detail-head .copy-btn').first().click();
+  await del.click();await del.waitFor({state:'detached'});   // Reset shows a toast ("… is reset")
   const toastEl=page.locator('#mq-toast');await toastEl.waitFor({state:'attached'});
   ok(await toastEl.getAttribute('role')==='status'&&await toastEl.getAttribute('aria-live')==='polite',`a toast is announced politely (${theme})`);
   assert.deepEqual(page.errors,[]);await page.close();
