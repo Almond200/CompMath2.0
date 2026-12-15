@@ -99,6 +99,43 @@ These suggestions concern existing examples only. All four progressions work wit
 | N2.11 `ch-aime24` | Ask which coefficient made the next digit unique. | The learner can identify exactly what must be reconsidered in N3.5. |
 | C2.6 `p-bmt24` | Ask how many starting states represent one valid seating with a fixed seat marked. | Checks why the trace counts each labeled seating once before C3.5 changes the encoding. |
 
+## Second review of the required lessons
+
+**Scope.** I compared the prerequisite lines in the 253 third-book sections with the written second-book sections and checked whether the first-book assessments could reward a shortcut that bypasses the intended reasoning. The examples below are author checks. Use the small case for discovery, then change the condition in a later mixed set. Replacing a routine exercise keeps the chapter lengths stable.
+
+### Algebra · how much evidence is enough?
+
+A2.10 teaches how to continue a known recurrence. A3.6 now asks when two *different* rules must give the same sequence. Five matching outputs do not suffice. Start both sequences at $0,0,1$ and use $u_{n+3}=u_n$ and $v_{n+3}=2v_n$. Their sixth terms are 1 and 2. Six matching outputs do suffice if each fixed homogeneous recurrence has order at most three and holds from the initial block. With forward shift $S$ and monic recurrence polynomials $P,Q$, the product $P(S)Q(S)$ annihilates the difference. Its degree is at most six, so the matching initial block forces zero forever. A known shared recurrence needs only its own order. Without a bound on when the recurrence starts, even a long run of zeros can hide a later isolated nonzero term.
+
+The same distinction matters for A3.4.4. Finding repeated roots gives possible endpoints. Use A2.13.6 and A2.20.1 to test the entire intervening interval. For nonnegative sum, pair sum and product, the monic cubic $x^3-sx^2+qx-r$ is strictly negative at negative inputs. Once the discriminant test gives three real roots, none can be negative. A zero product permits a zero length in the algebraic problem. Recheck strict positivity in a geometric application.
+
+### Geometry · what counts as one object?
+
+At $x=1/2$ in G3.6.5 put $u=t^2$. A line of slope $2u$ reaches height $u(1-u)$. Distinct $u$ give distinct lines, while every positive $u$ in the allowed range has two parameter values. Compare the two counts before suggesting the substitution.
+
+| Height | Below 0 | 0 | Between 0 and 1/4 | 1/4 | Above 1/4 |
+|---|---:|---:|---:|---:|---:|
+| Distinct lines | 0 | 2 | 2 | 1 | 0 |
+| Parameters in $[-1,1]$ | 0 | 3 | 4 | 2 | 0 |
+
+Requiring $t\ge0$ changes only the second count. In G3.11.2, ask the reverse question. Can all the separate triangles arise from the same four points? For consecutive distances 1 around $ABCD$ and diagonals 2, both $B$ and $D$ must be the midpoint of $AC$. This contradicts $BD=2$. An example with all four points actually on one line separates impossibility from a flat realization. Reordering the base cannot repair a lack of any positive-area face.
+
+### Number theory · counting without a list
+
+**Prerequisite repaired.** N2.8.6 explicitly allows readers to skip it. N3.6.2 previously required it and repeated its divisor filtering. Start instead at N2.8.1 and reconstruct the restriction, then use the residue counts from N3.4.1.
+
+For $1/x+1/y=m/n$ in lowest terms let $d=mx-n$. Then $d>0$ and $d(my-n)=n^2$. For $m>1$, $d\equiv-n\pmod m$ implies $d$ is a unit and its paired divisor is also $-n$ modulo $m$. Hence each accepted divisor gives exactly one ordered pair. A diagonal occurs exactly when $m$ divides 2, since $x=y=2n/m$. Add the diagonal count before halving the ordered count.
+
+For $m=3$ and $n=2^a5^b$, write $d=2^i5^j$. The condition is $i+j\equiv a+b+1\pmod2$. In the exponent rectangle there is one more even sum than odd sum, by alternating signs in each direction. There is no diagonal. The unordered count is
+$$\frac{(2a+1)(2b+1)+(-1)^{a+b+1}}4.$$
+For $(a,b)=(1,1)$ the two pairs are $(4,20)$ and $(5,10)$. For $(10,7)$ there are 79. Replacing 5 by 7 changes the parity test to $i\equiv a+1\pmod2$. All $2b+1$ choices of $j$ now qualify for each accepted $i$. This change detects a memorized formula.
+
+### Probability · can the process fail to finish?
+
+C2.10.2 supplies the tail sum. C3.10.3 must first justify that the required terminal set will be reached. In a finite time-homogeneous chain the uniform block argument needs every reachable nonterminal state, including any closed class. To see why, start at a state that each turn chooses equally among winning, restarting and entering a trap that loops forever. The only transient state has a one-step chance of winning. Yet a trap is reached with probability $1/2$, so the mean time to a win over all runs is infinite.
+
+For C3.10.4 let $p$ be the win probability and let $h$ be the mean of a payoff equal to elapsed time on a win and zero otherwise. Then $p=(1+p)/3=1/2$ and $h=p+h/3=3/4$. The mean duration given a win is $h/p=3/2$. Change the trap into an immediate terminal loss. The conditional mean stays the same, while the time to a decision now has finite mean $3/2$. Ask which stopping time the student's equation actually computes.
+
 ## Before treating a transition as secure
 
 For each row, try an untitled problem with only the preceding book's tools. If those tools already settle it, credit that route and change the condition being assessed. A week later, change one feature and record the first move, the justification, the answer check and any prompt separately. A missed prerequisite calls for a short return to its home lesson. A correct calculation after the method was supplied calls for another independent choice. Only repeated difficulties in that comparison would justify lengthening the course.
