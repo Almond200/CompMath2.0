@@ -17,6 +17,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
+| Codex | Algebra III, Number Theory III and Combinatorics & Probability III curriculum redesign | `codex/volume-iii-design` | 2026-12-14 | Design complete 2026-12-14. Waiting for owner review of the [four-book plan](curriculum/VOLUME-III.md). All Volume III drafting is paused. |
 | Codex | Geometry III from G3.2 onward, including figures, verification and the volume review | No active drafting branch | 2026-12-14 | Waiting for owner review of the [revised plan](curriculum/G3-ARCHITECTURE.md). After approval, start from current `main` and compare the [archived six-section draft](https://github.com/Almond200/CompMath2.0/blob/archive/g3-2-pre-revision/js/data/curriculum/geometry-3/g3.02.js) with the seven-section specification. |
 | Claude | Number Theory II: a light finish of the whole volume (checks, wrong keys, hints, formatting), then its front and back matter and review if the owner wants them | `claude/channel-1` | 2026-12-13 | N2.10 is on `main`; N2.11 is written, pull request open, waiting on the owner. The finish has not started. |
 | Claude | App interface requests from the owner: buttons, the textbook chapter sidebar, Reset textbook | `claude/channel-1` | 2026-12-12 | In progress as the owner asks. The latest work merged in PR #567. |

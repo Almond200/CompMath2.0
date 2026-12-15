@@ -12,6 +12,8 @@ The aim is genuine teaching resources, not explanatory encyclopedias (spec/overv
 
 ## Current state (updated 2026-12-14)
 
+- **All Volume III drafting is paused for architecture review.** The [series audit and chapter map](VOLUME-III.md) connects the Geometry III proposal to [Algebra III](A3-STRESS-TESTS.md), [Number Theory III](N3-STRESS-TESTS.md) and [Combinatorics & Probability III](C3-STRESS-TESTS.md). CR-12 changes the latter three specifications. Only A3.3 and G3.1 have teaching pages in this tier. Run `python3 tools/curriculum/check-volume-iii.py` for the new design checks.
+
 - **Geometry III awaits architecture review.** The [boundary audit](G3-AUDIT.md), [twelve-chapter plan and acceptance tests](G3-ARCHITECTURE.md) and [competition checks](G3-STRESS-TESTS.md) form CR-11. G3.1 is in preview. Further drafting is paused.
 
 - **Geometry II is complete and approved (owner, 2026-12-05).** All fourteen chapters are at S5, with front matter (Preface, How to Use This Book, Prerequisites with a self-check, Notation), detailed contents, and back matter (the Geometry II Review, Glossary, theorem and formula index, subject index, references and sources). It was finished in Batch 6 ([plan](batches/B6-geometry-ii-review.md)). It is the model volume: [AUTHORING-STANDARD §15](AUTHORING-STANDARD.md) records what a finished volume contains and how it is finished.

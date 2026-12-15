@@ -202,6 +202,12 @@ Geometry II builds a toolkit and shows what each tool can do. Geometry III devel
 
 A chapter that only raises the difficulty of familiar exercises still needs mathematical development. A chapter that thoroughly derives new results but always announces the method still needs independent problems. Apply the same two questions to the mixed volume review.
 
+### 12.2 Applying the standard across Volume III
+
+Before writing, use the [four-book plan](VOLUME-III.md) to check the strongest earlier lesson, including its Review and Challenge problems. Give each proposed result a reason to exist and a derivation. State the independent decision students will have to make when the cue disappears. In Algebra, an elimination test must recover admissible inputs. In Number Theory, a modular restriction must lead to a complete list or a valid obstruction. In Combinatorics & Probability, a state must preserve the correct counts or weights. For Geometry see §12.1.
+
+Stress-test each chapter on an actual competition problem and on a changed case designed to defeat an unjustified shortcut. Compare plausible routes, record a shorter Volume II solution if it works, and reserve an unfamiliar problem for delayed transfer. Collect separate evidence of mathematical advancement and independent choice. An answer check establishes neither on its own. Keep author diagnostics out of student-facing headings and exercise labels.
+
 ## 13. Instructional development (owner, 2026-11-29)
 
 The books teach unfamiliar mathematics to students who will then use it alone. A chapter is not a collection of theorems, proofs and attached contest problems; it develops each important idea far enough that a student can discover it, understand why it works, and recognize it in a problem that does not name it. Concise writing is a virtue; compressed instruction is not. The aim is not length but development wherever the mathematics warrants it, and material that already teaches well is not lengthened.

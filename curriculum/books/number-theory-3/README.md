@@ -12,6 +12,8 @@
 
 **Instructional approach.** Begin with small residues or factor patterns, motivate a general tool, then use it in progressively less transparent exact-answer problems. Specialized results are optional unless they have a clear computational purpose.
 
+**Architecture under review.** [Series plan and acceptance criteria](../../VOLUME-III.md) · [Worked diagnostics and competition checks](../../N3-STRESS-TESTS.md). Each chapter opens with its prerequisite audit. Each section lists dependencies and the argument or decision to develop. All chapters are plans.
+
 ## Chapter contents
 
 | **Chapter**   | **Focus**                                                       | **Basis** |
