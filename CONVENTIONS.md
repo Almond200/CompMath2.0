@@ -919,7 +919,7 @@ See `MIGRATION-NOTES.md` for the full answers.
 
 
 **Interface rules from the seventeenth chat (owner, 2026-10-31):**
-- **The Settings preview is drawn by the pages' own code** (`problemDetailHtml`, `learnBookShellHtml`, `learnLessonMainHtml`, `learnDrawerInnerHtml`), so it can never drift from the pages. No screen repeats another's content.
+- **The Settings preview is drawn by the pages' own code** (`problemDetailHtml`, `problemResultHtml`, `spaceHeadHtml`, `learnBookShellHtml`, `learnLessonMainHtml`, `learnDrawerInnerHtml`), so it can never drift from the pages. No screen repeats another's content. Each screen carries its area (`.pv-inner[data-space]`), and its colors come from that area, never from the Settings page (owner, 2026-12-14). Every setting that changes something you can see names its screens in `settingRow`'s last argument; the settings left without one (Scroll speed, the two Arena recommendation settings, Arena problem pool) change behavior or depend on your own history, not the look of a page.
 - **Every setting lists its default option first.** `SETTING_DEFAULTS` holds the defaults, and they are the loader's fallbacks.
 - **The settings search** finds a setting from its name, its everyday words (the `ALSO` map), its options and its description. A new setting gets its everyday words there.
 - **Printing** typesets every card first (`prepareMathForPrint`). Anything that floats or only works on screen is hidden in `@media print`: toasts, menus, drawers, card buttons. A new floating control joins that list.

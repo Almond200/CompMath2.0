@@ -44,7 +44,7 @@ A new-idea section usually moves through these stages. They are a progression, n
 
 ## 4. Volumes
 
-- **Volume I.** Build the model before any formula; explain quantities in words; fluency with exact arithmetic.
+- **Volume I.** [Start from the basics and finish with independent use](TIER-I.md). Build the model in words before giving a formula. Derive the rule, practice it directly, change a condition and remove the method cue. Include an unfamiliar mixed task that needs only elementary mathematics. Require a reason for the first choice and a check on the answer. Revisit the skill in a different setting on the [volume assessment](TIER-I-ASSESSMENTS.md).
 - **Volume II.** Derive the tools, establish their conditions, compare representations, use them in non-routine problems from a recognisable family.
 - **Volume III.** Remove method labels gradually; compare at least two strategies when it teaches something; ask for the first useful step; require verification of the exact answer.
 
@@ -174,7 +174,7 @@ These are flexible ranges, not quotas. Scale them to the chapter's scope and dif
 The twelve books are competition mathematics textbooks. Comprehensive coverage serves that purpose; it does not replace it. Even when a chapter teaches a conventional topic (regular polygons, the laws of sines and cosines, conics, vectors), it:
 - emphasizes the reasoning competitions reward: clever transformations, exact computation, hidden structure (a circle, a symmetry, an invariant), efficient strategies, nonroutine applications and connections between techniques;
 - builds depth and conceptual understanding, but never drifts into generic school or precalculus exposition (no drill of routine evaluations, no sections whose only purpose is a textbook definition list);
-- chooses problems, worked examples and emphasis that prepare students for the competitions appropriate to the volume's level (Volume I: AMC 8 to AMC 10; Volume II: AMC 10/12 to AIME; Volume III: AIME to olympiad entry).
+- chooses problems, worked examples and emphasis that prepare students for the competitions appropriate to the volume's level as described in the [level guide](spec/shelf-and-levels.md). Volume I can start with AMC 8 material. Its exit includes substantial mixed AMC 10 and accessible AMC 12 applications, with selected AIME problems when a complete elementary route exists. Judge readiness by the work shown.
 
 In practice: each section's Examples are mostly contest problems or competition-style own problems; each Example says what in the problem signalled the method and, where it teaches something, compares a slow route with the efficient one. Competition orientation does not mean that every example is nonroutine: a straightforward introductory example that builds fluency with a new idea comes first wherever the idea needs it (§13). What is excluded is drill for its own sake, not a first easy example.
 
@@ -201,6 +201,12 @@ Geometry II builds a toolkit and shows what each tool can do. Geometry III devel
 2. With the method hidden, what must the reader invent or choose? Where does the solution explain why that choice works well here?
 
 A chapter that only raises the difficulty of familiar exercises still needs mathematical development. A chapter that thoroughly derives new results but always announces the method still needs independent problems. Apply the same two questions to the mixed volume review.
+
+### 12.2 Applying the standard across Volume III
+
+Before writing, use the [four-book plan](VOLUME-III.md) to check the strongest earlier lesson, including its Review and Challenge problems. Give each proposed result a reason to exist and a derivation. State the independent decision students will have to make when the cue disappears. In Algebra, an elimination test must recover admissible inputs. In Number Theory, a modular restriction must lead to a complete list or a valid obstruction. In Combinatorics & Probability, a state must preserve the correct counts or weights. For Geometry see §12.1.
+
+Stress-test each chapter on an actual competition problem and on a changed case designed to defeat an unjustified shortcut. Compare plausible routes, record a shorter Volume II solution if it works, and reserve an unfamiliar problem for delayed transfer. Collect separate evidence of mathematical advancement and independent choice. An answer check establishes neither on its own. Keep author diagnostics out of student-facing headings and exercise labels.
 
 ## 13. Instructional development (owner, 2026-11-29)
 

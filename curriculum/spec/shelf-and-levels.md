@@ -5,21 +5,21 @@
 | **Subject**                 | **I — Foundations**                                   | **II — Intermediate**                                               | **III — Advanced problem solving**                   |
 |-----------------------------|-------------------------------------------------------|---------------------------------------------------------------------|------------------------------------------------------|
 | Algebra                     | [Algebraic Foundations and Problem Solving](../books/algebra-1/README.md) (10) | [Advanced Algebra and Precalculus](../books/algebra-2/README.md) (22)                        | [Advanced Algebraic Problem Solving](../books/algebra-3/README.md) (10)       |
-| Geometry                    | [Euclidean Foundations and Visual Reasoning](../books/geometry-1/README.md) (9) | [Circle Geometry, Triangle Methods and Analytic Geometry](../books/geometry-2/README.md) (14) | [Advanced Geometric Problem Solving](../books/geometry-3/README.md) (10)       |
+| Geometry                    | [Euclidean Foundations and Visual Reasoning](../books/geometry-1/README.md) (9) | [Circle Geometry, Triangle Methods and Analytic Geometry](../books/geometry-2/README.md) (14) | [Advanced Geometric Problem Solving](../books/geometry-3/README.md) (12)       |
 | Number Theory               | [Integers, Divisibility and Remainders](../books/number-theory-1/README.md) (9)      | [Congruences, Arithmetic Functions and Integer Equations](../books/number-theory-2/README.md) (11) | [Advanced Number-Theoretic Problem Solving](../books/number-theory-3/README.md) (9) |
-| Combinatorics & Probability | [Counting Models and Finite Probability](../books/combinatorics-1/README.md) (10)    | [Enumeration, Recurrences and Advanced Probability](../books/combinatorics-2/README.md) (11)       | [Advanced Combinatorial Problem Solving](../books/combinatorics-3/README.md) (11)   |
+| Combinatorics & Probability | [Counting Models and Finite Probability](../books/combinatorics-1/README.md) (10)    | [Enumeration, Recurrences and Advanced Probability](../books/combinatorics-2/README.md) (12)       | [Advanced Combinatorial Problem Solving](../books/combinatorics-3/README.md) (11)   |
 
 ## What changes between levels
 
 | **Dimension** | **Volume I**                      | **Volume II**                                           | **Volume III**                                                                |
 |---------------|-----------------------------------|---------------------------------------------------------|-------------------------------------------------------------------------------|
-| Goal          | Fluency and elementary models     | Broad, deep mathematical toolkit                        | Independent method selection and synthesis                                    |
-| Problems      | Direct, then mixed foundations    | Nonroutine concept-based applications                   | Difficult unlabeled multistep problems                                        |
-| Proof         | Explain and justify basic results | Derive results and establish conditions                 | Establish necessary intermediate claims, verify completeness                  |
-| Contest guide | AMC 8, AMC 10, accessible AMC 12  | Hard AMC 10/12 and approximately AIME 1–7, with overlap | Middle-to-late AIME and difficult invitational contests; selective extensions |
-| Assessment    | Identify and apply a concept      | Construct a method in a recognizable family             | Discover hidden structure and produce a checked exact answer                  |
+| Goal          | Fluency and independent elementary modeling     | Broad, deep mathematical toolkit                        | Independent method selection and synthesis                                    |
+| Problems      | Direct practice, changed conditions, then unfamiliar mixed problems    | Nonroutine concept-based applications                   | Difficult unlabeled multistep problems                                        |
+| Proof         | Justify the model, check restrictions and account for all cases | Derive results and establish conditions                 | Establish necessary intermediate claims, verify completeness                  |
+| Contest guide | AMC 8 entry, substantial AMC 10 and accessible AMC 12 at exit, selected elementary AIME stretch  | Hard AMC 10/12 and approximately AIME 1–7, with overlap | Middle-to-late AIME and difficult invitational contests; selective extensions |
+| Assessment    | Choose an elementary route without a cue, explain and verify it      | Construct a method in a recognizable family             | Discover hidden structure and produce a checked exact answer                  |
 
-AIME position is not a reliable topic or difficulty label. A late problem may require a simple observation and an early problem may use a sophisticated formula. Curate by solution demand, prerequisite knowledge and actual difficulty ratings; retain overlap between the tiers.
+See the [Tier I assessment forms](../TIER-I-ASSESSMENTS.md) for concrete tasks and delayed checks. AIME position is not a reliable topic or difficulty label. A late problem may require a simple observation and an early problem may use a sophisticated formula. Curate by solution demand, prerequisite knowledge and actual difficulty ratings; retain overlap between the tiers.
 
 ## Year 2 integration map
 

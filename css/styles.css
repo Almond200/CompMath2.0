@@ -3306,7 +3306,10 @@ html[data-density="compact"] .set-row { padding: 8px 0; }
 .set-preview[data-focus~="page"] .pv-screen[data-pv="page"],
 .set-preview[data-focus~="subject"] .pv-screen[data-pv="subject"],
 .set-preview[data-focus~="problem"] .pv-screen[data-pv="problem"],
-.set-preview[data-focus~="lesson"] .pv-screen[data-pv="lesson"] { opacity: 1; }
+.set-preview[data-focus~="lesson"] .pv-screen[data-pv="lesson"],
+.set-preview[data-focus~="contests"] .pv-screen[data-pv="contests"],
+.set-preview[data-focus~="space"] .pv-screen[data-pv="space"],
+.set-preview[data-focus~="search"] .pv-screen[data-pv="search"] { opacity: 1; }
 /* In the lesson preview the drawer sits in the grid beside the text, never floating, and nothing
    sticks: the screen is a still picture. */
 .pv-inner .lp-drawer { position: static; max-height: none; box-shadow: none; }
@@ -3405,7 +3408,7 @@ html[data-density="spacious"] .set-row { padding: 16px 0; }
 html[data-density="spacious"] .pv-inner { padding: 24px 34px; }
 
 /* The preview's subject page carries the sidebar, drawn with the sidebar's own classes. */
-.pv-shell { display: grid; grid-template-columns: 260px 1fr; align-items: start; --space: var(--c-formulas); --space-soft: var(--cs-formulas); margin: -24px -22px; }
+.pv-shell { display: grid; grid-template-columns: 260px 1fr; align-items: start; margin: -24px -22px; }
 html[data-density="compact"] .pv-shell { margin: -16px; }
 html[data-density="spacious"] .pv-shell { margin: -24px -34px; }
 .pv-side { position: static; max-height: none; overflow: hidden; }
@@ -4118,8 +4121,8 @@ a.bk-bar-t:hover { color: var(--bk-ink); }
 }
 
 /* Match Practice typography to the reference panels and Settings search. */
-body[data-space="practice"] .sh-section > h3 { font-family: inherit; font-size: calc(16px * var(--tx)); font-weight: 700; }
-body[data-space="practice"] .practice-panel-intro { margin: 6px 0 12px; font-size: 14px; color: var(--text-dim); }
+body[data-space="practice"] .sh-section > h3, .pv-inner[data-space="practice"] .sh-section > h3 { font-family: inherit; font-size: calc(16px * var(--tx)); font-weight: 700; }
+body[data-space="practice"] .practice-panel-intro, .pv-inner[data-space="practice"] .practice-panel-intro { margin: 6px 0 12px; font-size: 14px; color: var(--text-dim); }
 .concept-modes { margin: 12px 0 16px; }
 
 #past-practice-sets > h3 + p { font-size: 14px; color: var(--text-dim); }

@@ -1,8 +1,8 @@
 # CompMath curriculum redesign
 
-**The canonical specification for the new Learn shelf.** On 2026-11-27 the owner adopted the *Master Curriculum and Development Roadmap* as the canonical specification for a complete redesign of the CompMath textbooks. This directory holds it in Markdown, with the plan to build it. It covers twelve textbooks in four subjects, each in three volumes: 136 teaching chapters (one optional) and 791 numbered concept sections. Change request CR-10 (2026-12-12) added C2.6, States and Transitions: 137 chapters and 797 sections (REVIEW-NOTES §4). The CR-11 review branch has 139 chapters and 823 sections with the proposed G3 changes.
+**The canonical specification for the new Learn shelf.** On 2026-11-27 the owner adopted the *Master Curriculum and Development Roadmap* as the canonical specification for a complete redesign of the CompMath textbooks. This directory holds it in Markdown, with the plan to build it. It covers twelve textbooks in four subjects, each in three volumes: 136 teaching chapters (one optional) and 791 numbered concept sections. Change request CR-10 (2026-12-12) added C2.6, States and Transitions: 137 chapters and 797 sections (REVIEW-NOTES §4). CR-11 brought the shelf to 139 chapters and 823 sections. The proposed Tier I consolidation (CR-13) leaves 139 chapters and 817 sections.
 
-- **Volume I** builds foundational mathematical fluency.
+- **Volume I** builds from basic fluency to independent elementary problem solving. See the [Tier I audit and revised sequence](TIER-I.md) and [exit assessments](TIER-I-ASSESSMENTS.md).
 - **Volume II** builds comprehensive intermediate mathematics and technical depth. It is anchored by the 22 supplied Think Academy Year 2 lessons.
 - **Volume III** builds advanced competition problem solving: difficult AIME-level problems and synthesis, not formal olympiad proof training.
 
@@ -11,6 +11,8 @@ For Geometry III, [the G2 to G3 authoring standard](AUTHORING-STANDARD.md#121-fr
 The aim is genuine teaching resources, not explanatory encyclopedias (spec/overview.md, spec/authoring-standards.md).
 
 ## Current state (updated 2026-12-14)
+
+- **All Volume III drafting is paused for architecture review.** The [series audit and chapter map](VOLUME-III.md) connects the Geometry III proposal to [Algebra III](A3-STRESS-TESTS.md), [Number Theory III](N3-STRESS-TESTS.md) and [Combinatorics & Probability III](C3-STRESS-TESTS.md). CR-12 changes the latter three specifications. Only A3.3 and G3.1 have teaching pages in this tier. Run `python3 tools/curriculum/check-volume-iii.py` for the new design checks.
 
 - **Geometry III awaits architecture review.** The [boundary audit](G3-AUDIT.md), [twelve-chapter plan and acceptance tests](G3-ARCHITECTURE.md) and [competition checks](G3-STRESS-TESTS.md) form CR-11. G3.1 is in preview. Further drafting is paused.
 

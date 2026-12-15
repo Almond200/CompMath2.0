@@ -1,4 +1,11 @@
 {
+  "2011-aime-ii-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Equal absolute vertical changes give |s−2t|=t. The distinct-point configuration has s=3t and area 810. Coincident endpoints would retrace the diagonal and give 450. The solution now explains the convention. Retain the official key, Pythagorean card, rectangle tag and LIVE rating. Use as an editorial boundary check only in Tier I."
+  },
   "2018-amc-10b-17": {
     "subject": "geometry",
     "mathVerified": true,

@@ -4,13 +4,15 @@
 
 **TEXTBOOK A3 · 10 teaching chapters**
 
-**Volume direction.** Move from knowing techniques to recognizing hidden algebraic structure in unfamiliar exact-answer problems. The focus is difficult AIME and invitational problems, not a survey of proof-olympiad theory.
+**Volume direction.** Move from knowing techniques to recognizing hidden algebraic structure in unfamiliar exact-answer problems. Use exact-answer problems from varied settings to motivate new mathematics and test strategic choice.
 
 **Entry prerequisites.** Algebra II including polynomials, inequalities, functions, recurrences, trigonometry and complex numbers. Matrix and partial-fraction familiarity is useful in later chapters.
 
 **Expected mastery.** Choose useful variables, derive constraints, eliminate with minimal expansion, establish sharp bounds, and combine methods independently; communicate a verified exact answer.
 
 **Instructional approach.** Start each chapter with a deceptively approachable exploration; move from guided structural examples to unlabeled mixed problems. Proofs justify transformations and completeness, rather than being the sole objective.
+
+**Architecture under review.** [Series plan and acceptance criteria](../../VOLUME-III.md) · [Worked diagnostics and competition checks](../../A3-STRESS-TESTS.md). Each chapter opens with its prerequisite audit. Each section lists dependencies and the argument or decision to develop. A3.3 is a [written pilot](../../packets/A3.3.md). All other chapters are plans.
 
 ## Chapter contents
 

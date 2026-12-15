@@ -1,5 +1,47 @@
 // Post-attempt guidance. The practice card targets the first useful move on this problem.
 window.MATH_REVIEW_GUIDANCE = {
+  "2011-aime-ii-2": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Each segment crosses the full width. Equal lengths determine the magnitudes of the vertical changes, so check their directions before adding them.",
+    "check": "With three distinct crossings the points rise by one third of the side each time. A downward middle step would retrace a diagonal.",
+    "diagnostic": {
+      "question": "Which step in finding the area of the square needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Matching right triangles",
+          "task": "Draw the horizontal and vertical parts of each segment. Which leg and hypotenuse stay fixed?",
+          "card": "pythagorean-theorem"
+        },
+        "starting": {
+          "label": "Placing the two side points",
+          "task": "Put AB at the bottom. Mark the height of E above A and the drop of F below C."
+        },
+        "recognition": {
+          "label": "Finding the middle change",
+          "task": "Express both point heights above AB using the side and one end rise. Subtract the two heights."
+        },
+        "carelessness": {
+          "label": "Checking the sign",
+          "task": "Solve both branches of the absolute value equation and draw the resulting positions of E and F."
+        },
+        "timing": {
+          "label": "Using the scale",
+          "task": "Once the changes are known, write the area directly from one right triangle without extracting a square root."
+        },
+        "connect": {
+          "label": "Checking a different length",
+          "task": "Replace 30 by 10. Determine how the area scales and check both vertical directions."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use your placement to verify all three lengths and check whether either point coincides with a vertex."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2023-smt-discrete-7": {
     "practiceCard": "permutations-combinations",
     "insight": "Compare two congruent inputs against an input whose image has residue opposite to one of their images. This exposes the induced permutation of residues.",
