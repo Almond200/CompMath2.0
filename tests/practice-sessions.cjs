@@ -57,4 +57,13 @@ assert.equal(P.exactTex('4, sqrt(6,321,363,049)', 'sequence'), '4,\\ \\sqrt{6{,}
 assert.equal(P.exactTex('choose(12,345)+1,000'), '\\binom{12}{345}+1{,}000');
 assert(P.answer(typed, 'numbers', '234,1', false));
 assert.equal(P.result(typed, 'numbers'), 'Correct');
-console.log('Practice sessions: automatic grades, leading zeros, rapid edits, persistence, legacy migration and storage failures passed.');
+{ // A stored record this version can't read survives the next save (audit 154).
+  let held = JSON.stringify([{ id: 'broken', label: 'x', slugs: [] }]);
+  const box = { getItem: () => held, setItem: (_, v) => { held = v; } };
+  P.save(box, P.create('Kept', 'Any', ['2020-amc-10a-1']));
+  const after = JSON.parse(held);
+  assert.equal(after.length, 2);
+  assert(after.some(r => r.id === 'broken'));
+  assert.equal(P.read(box).length, 1);
+}
+console.log('Practice sessions: automatic grades, leading zeros, rapid edits, persistence, legacy migration, storage failures and unreadable records kept passed.');

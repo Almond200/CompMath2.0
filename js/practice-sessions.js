@@ -36,7 +36,11 @@
     const records = read(storage), i = records.findIndex(s => s.id === set.id);
     const snapshot = { ...set };
     if (i < 0) records.unshift(snapshot); else records[i] = snapshot;
-    storage.setItem(KEY, JSON.stringify(records));
+    // A stored record this version can't read is carried along as it was, so saving one set
+    // never erases another (audit item 154); it stays out of the history until it can be read.
+    const readable = new Set(records.map(r => r.id)), raw = JSON.parse(storage.getItem(KEY) || '[]');
+    const unreadable = raw.filter(s => !(s && typeof s.id === 'string' && readable.has(s.id)));
+    storage.setItem(KEY, JSON.stringify(records.concat(unreadable)));
   }
   function create(label, difficulty, slugs, now = Date.now()) {
     return { id: now.toString(36) + '-' + Math.random().toString(36).slice(2, 9), label, difficulty,
@@ -1411,9 +1415,12 @@
         const right = multiplyPolynomials(remaining[0], actual[1]);
         return left.length === right.length && left.every(([a, b], i) => a * right[i][1] === b * right[i][0]);
       }
-      if (actual.length !== remaining.length) return false;
+      // In a set a repeated member changes nothing, so {1/4, 1/2, 1/2} is the set {1/4, 1/2}.
+      const same = (t, u) => t.length === u.length && t.every((value, j) => sameExactValue(value, u[j]));
+      const entries = format === 'set' ? actual.filter((tuple, i) => !actual.slice(0, i).some(earlier => same(tuple, earlier))) : actual;
+      if (entries.length !== remaining.length) return false;
       if (format === 'interval') return actual.every((part, i) => sameInterval(part, remaining[i]));
-      return actual.every(tuple => {
+      return entries.every(tuple => {
         const i = remaining.findIndex(key => key.length === tuple.length &&
           key.every((value, j) => sameExactValue(tuple[j], value)));
         if (i < 0) return false;

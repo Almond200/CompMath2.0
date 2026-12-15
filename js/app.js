@@ -5142,7 +5142,9 @@
   // ---------- Export and import progress (Settings -> Your progress) ----------
   // Version 1 uses the same portable keys for both browser storage systems.
   const PROGRESS_FORMAT = "competition-math-reference/progress", PROGRESS_VERSION = 1;
-  const PROGRESS_KEYS = ["mq-settings", "mq-lists", "mq-recent", "theme", "mq-flashcards", "mq-flashcards-prefs", "mq-quiz-misses", "mq-learn", "mq-learn2", "mq-practice-sets", activity.KEY, window.Arena.KEY];
+  const PROGRESS_KEYS = ["mq-settings", "mq-lists", "mq-recent", "theme", "mq-flashcards", "mq-flashcards-prefs", "mq-quiz-misses", "mq-learn", "mq-learn2", "mq-practice-sets",
+    // Practice's contest choices and mock options travel with a backup too (audit item 141).
+    "mq-practice-off", "mq-mock-sources-off", "mq-mock-same-format", "mq-mock-options", activity.KEY, window.Arena.KEY];
   const studyStore = window.StudyStorage;
   const studyKeys = new Set([activity.KEY, window.Arena.KEY]);
   async function exportProgress() {
@@ -6903,7 +6905,7 @@
     const mock = isMock(set), score = mockScore(set);
     const gradedTotal = practiceAnswerableSlugs(set).length;
     const stats = [[practiceCorrectFraction(counts.Correct, gradedTotal), 'Correct'], [counts.Incorrect, 'Incorrect'], [counts.Unanswered, 'Unanswered']];
-    if (score) stats.unshift([score.points+'/'+score.max,counts['Check yourself']?'Score so far':'Mock score']);
+    if (score) stats.unshift([score.points+'/'+score.max,counts['Check yourself']||counts['Answer unavailable']?'Score so far':'Mock score']);
     else if (!mock && gradedTotal) stats.splice(1, 0, [Math.round(100 * counts.Correct / gradedTotal) + '%', 'Score']);
     const rows = outcomes.map(([slug, result], i) => {
         const p = PROBLEM_BY_SLUG[slug];
@@ -6947,6 +6949,12 @@
     const finished = set.status === 'finished';
     if (finished && !practiceReview) { renderPracticeResults(set); return; }
     if (finished && practiceReviewIndex != null && set.slugs[practiceReviewIndex]) set.current = practiceReviewIndex;
+    // A review number past the set (or 0) shows the problem it was on, and the address names that
+    // problem instead of the missing one (audit item 132).
+    else if (finished && practiceReviewIndex != null) {
+      if (!set.slugs[set.current]) set.current = 0;
+      history.replaceState(history.state, "", `#/practice/set/${id}/review/${set.current + 1}`);
+    }
     const pair = practiceSessions.pairWindow(set);
     const canNavigate = index => index >= (pair?.start ?? 0) && index < (pair?.end ?? set.slugs.length);
     if (pair && !canNavigate(set.current)) set.current = pair.start;
@@ -7156,9 +7164,12 @@
     const paper = problems.filter(paperProblem);
     if (paper.length) set.selfCheck = Object.fromEntries(paper.map(p => [p.slug, true]));
   }
+  // A damaged Practice record leaves Arena's "seen before" list without it rather than stopping Arena.
   function answeredPracticeSlugs() {
-    return practiceSessions.read(localStorage).flatMap(set =>
-      Object.keys(set.answers).filter(slug => set.answers[slug]));
+    try {
+      return practiceSessions.read(localStorage).flatMap(set =>
+        Object.keys(set.answers).filter(slug => set.answers[slug]));
+    } catch (error) { return []; }
   }
 
   async function drawPracticeProblems(pool, requested, form) {
@@ -7470,6 +7481,10 @@
   }
   // Cross-tab updates to a draft alone can leave the active text input mounted.
   window.addEventListener("storage", event => {
+    // Another tab saved textbook progress: read it afresh before this tab next saves, so the two
+    // don't write over each other's answers (audit item 126). While this tab has a note still
+    // waiting to be written, its own copy is kept so the note isn't lost.
+    if (event.key === "mq-learn" && !learnNotesTimer) { learnProg = null; learnProgOk = true; }
     if (event.key === practiceSessions.KEY || event.key === activity.KEY || event.key === window.Arena.KEY) notifyStudyUpdate();
     if (event.key !== window.Arena.KEY || !/^#\/arena(?:\/session(?:\/\d+)?)?$/.test(location.hash)) return;
     try {
@@ -8354,11 +8369,12 @@ The book remembers the last lesson you opened, in this browser, and the contents
   // by habit (anything with a backslash) is left as it is; the grammar reads it.
   const mkShow = s => /\\/.test(s) ? s : s.replace(/\*\*/g, "^").replace(/sqrt/gi, "√").replace(/cbrt/gi, "∛").replace(/pi/gi, "π")
     .replace(/[*·]/g, "×").replace(/\//g, "÷").replace(/[-–]/g, "−");
-  function mathKeyboardHtml(value) {
+  // `name` tells one box from another for a screen reader ("Check 3"), since every box looks alike.
+  function mathKeyboardHtml(value, name) {
     return `<div class="mk">
         <div class="mk-row">
-          <input class="mk-input" type="text" inputmode="none" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" aria-label="Your answer" placeholder="Your answer" maxlength="120" value="${escapeAttr(mkShow(value || ""))}">
-          <button type="button" class="hp-btn mk-submit">Check</button>
+          <input class="mk-input" type="text" inputmode="none" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" aria-label="${name ? `Your answer to ${name}` : "Your answer"}" placeholder="Your answer" maxlength="120" value="${escapeAttr(mkShow(value || ""))}">
+          <button type="button" class="hp-btn mk-submit"${name ? ` aria-label="Check your answer to ${name}"` : ""}>Check</button>
         </div>
         <div class="mk-pop">
           <div class="mk-top"><div class="mk-preview" aria-live="polite"></div><button type="button" class="mk-key mk-clear" data-mk="clear">Clear</button></div>
@@ -8375,9 +8391,12 @@ The book remembers the last lesson you opened, in this browser, and the contents
     out.classList.remove("mk-note");
     if (!plain) { out.textContent = ""; return; }
     try {
-      const tex = window.LearnAnswer.toTex(window.LearnAnswer.closeOpen(plain));
+      const closed = window.LearnAnswer.closeOpen(plain), tex = window.LearnAnswer.toTex(closed);
       if (window.katex) window.katex.render(tex, out, { throwOnError: false, displayMode: false });
       else out.textContent = tex;
+      // The preview closes an open bracket so it can be drawn while typing, but Check reads only
+      // what was typed, so the preview says the bracket still needs closing (audit item 129).
+      if (closed !== plain) out.insertAdjacentHTML("beforeend", ' <span class="mk-open-note">(close the bracket before Check)</span>');
     } catch (e) {
       out.classList.add("mk-note");
       out.textContent = /^Something is missing after|stops too soon|needs a number after/.test(e.message) ? "…" : e.message;
@@ -8416,8 +8435,8 @@ The book remembers the last lesson you opened, in this browser, and the contents
     const key = l.code + "#" + n, saved = learnProgress().checks[key];
     return `<div class="lc-check" data-check="${escapeAttr(key)}" id="check-${n}">
         <div class="lc-q"><span class="lc-n">Check ${n}</span> ${ch.q}</div>
-        ${mathKeyboardHtml(saved ? saved.a : "")}
-        <div class="lc-result" hidden></div>
+        ${mathKeyboardHtml(saved ? saved.a : "", "Check " + n)}
+        <div class="lc-result" aria-live="polite" hidden></div>
       </div>`;
   }
   function learnCheckResult(el, ch, ok) {
@@ -8844,7 +8863,8 @@ The book remembers the last lesson you opened, in this browser, and the contents
     return archiveSearch ||= window.ProblemSearch.build(PROBLEM_DB, id => BY_ID[id].formula.name);
   }
   function problemMatches(query) {
-    const tokens = wordsOf(query.toLowerCase()).filter(t => t.length >= 2 && !/^(the|of|and|a|an|in|on|to|for)$/.test(t));
+    // Each word counts once, so repeating a word doesn't change the ranking or how many must match.
+    const tokens = [...new Set(wordsOf(query.toLowerCase()).filter(t => t.length >= 2 && !/^(the|of|and|a|an|in|on|to|for)$/.test(t)))];
     return problemSearch().matches(tokens);
   }
 
@@ -10909,6 +10929,12 @@ The book remembers the last lesson you opened, in this browser, and the contents
     const fam = route && route.fam && FAM_BY_SLUG[route.fam] ? FAM_BY_SLUG[route.fam] : null;
     if (!fam || !DB_TREE[fam]) { history.replaceState(null, "", "#/practice"); render(); return; }
     const years = Object.keys(DB_TREE[fam]).map(Number).sort((a, b) => b - a);
+    // A year the archive doesn't have shows the latest year, and the address and tab title say
+    // so instead of naming the missing year (audit item 131).
+    if (route.year && !DB_TREE[fam][route.year]) {
+      history.replaceState(null, "", `#/problems/${route.fam}/${years[0]}`);
+      route = getRoute();
+    }
     const year = route.year && DB_TREE[fam][route.year] ? route.year : years[0];
     const groups = {};
     DB_TREE[fam][year].forEach(p => { (groups[p.cname] = groups[p.cname] || []).push(p); });
@@ -12943,7 +12969,13 @@ The book remembers the last lesson you opened, in this browser, and the contents
       history.replaceState(null, "", location.pathname + location.search + back.hash);
       render();
       // The page lays out its math lazily, so restore the position once it has rendered.
-      const restore = () => window.scrollTo({ top: back.y, behavior: "instant" });
+      // A later pass is skipped once the page, the search box or the reader's own scroll has moved on.
+      const hash = location.hash, query = state.query;
+      let wanted = null;
+      const restore = () => {
+        if (location.hash !== hash || state.query !== query || (wanted !== null && Math.abs(window.scrollY - wanted) > 2)) return;
+        window.scrollTo({ top: back.y, behavior: "instant" }); wanted = window.scrollY;
+      };
       restore(); setTimeout(restore, 0); setTimeout(restore, 150);
       return;
     }

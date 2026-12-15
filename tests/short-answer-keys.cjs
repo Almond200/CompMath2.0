@@ -227,6 +227,8 @@ check('2000-lehigh-math-contest-7', '2x+y=6', 'Correct');
 check('2000-lehigh-math-contest-7', '(y+2x-6)/(y+2x-6)=0', 'Incorrect');
 check('2000-lehigh-math-contest-7', '(y+2x-6)^2/(y+2x-6)=0', 'Incorrect');
 check('1999-lehigh-math-contest-35', '(x_1*x_2-1)/(x_1*x_2-1)=0', 'Incorrect');
+// A repeated member doesn't change a set (audit 157).
+check('1999-hmmt-february-algebra-4', '{1/4,1/2,1/2}', 'Correct');
 check('2000-lehigh-math-contest-31', '166500', 'Correct');
 check('2000-lehigh-math-contest-31', '1499500', 'Correct');
 check('2001-lehigh-math-contest-20', 'A+B', 'Correct');

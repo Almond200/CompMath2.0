@@ -856,6 +856,16 @@
   // ---------- events: delegated listeners, acting only inside .cp-root ----------
   function record(id, a, art) {
     const it = chapter && chapter.items[id]; if (!it) return;
+    // A typed answer the reader cannot parse is reported as unreadable, as on the live Learn pages,
+    // and is not recorded as a wrong attempt.
+    if (!it.choices && !/^[A-E]$/.test(it.answer) && root.LearnAnswer) {
+      try { root.LearnAnswer.parse(a, !!it.variable, false, it.variable); }
+      catch (err) {
+        const res = art.querySelector(`[data-cp-result="${id}"]`);
+        if (res) { res.hidden = false; res.className = "lc-result lc-unread"; res.textContent = "This answer cannot be read yet. " + err.message; }
+        return;
+      }
+    }
     // A contest multiple-choice answer given as a letter is compared as a letter; an answer that is an
     // expression in a variable (the item names it) by sampling; any other answer through the shared exact comparison.
     const ok = it.choices ? a === it.answer
