@@ -16,7 +16,7 @@
 
 /* No cover in the header bars: the new books have none yet. */
 .cp-root .cp-bars { grid-template-columns: minmax(0, 1fr); }
-.cp-note { margin: 0 0 14px; font-size: 13px; line-height: 1.5; color: var(--text-faint); }
+.cp-note { margin: 0 0 14px; font-size: var(--fs-ui); line-height: 1.5; color: var(--text-faint); }
 .cp-note a, .cp-root .cp-ref { color: var(--accent); text-decoration: none; font-weight: 600; }
 .cp-note a:hover, .cp-root .cp-ref:hover { text-decoration: underline; text-underline-offset: 3px; }
 
@@ -52,7 +52,7 @@
 .cp-ex { margin: 10px 0 22px; }
 .cp-root .lp-body .cp-ex-h { margin-top: 28px; }
 .cp-ex-h .cp-k { margin-right: 4px; }
-.cp-root .lp-body .cp-from { margin: -2px 0 8px; font-size: 13.5px; }
+.cp-root .lp-body .cp-from { margin: -2px 0 8px; font-size: var(--fs-ui); }
 .cp-given { margin: 6px 0 12px; padding: 10px 14px 1px; border-radius: 10px; background: var(--bg-panel); }
 .cp-given:empty { display: none; }
 .cp-given .prob-st { margin: 0 0 10px; }
@@ -61,7 +61,7 @@
 
 /* A problem box: its label at the left, the contest source apart from it at the right. */
 .cp-prob-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; }
-.cp-src { font-size: 13.5px; font-weight: 500; color: var(--text-dim); }
+.cp-src { font-size: var(--fs-ui); font-weight: 500; color: var(--text-dim); }
 .cp-prob-head .cp-src { margin-left: auto; }
 .cp-root .lp-prob-head .cp-src a { color: var(--text-dim); }
 .cp-root .lp-prob-head .cp-src a:hover { color: var(--bk-ink); }
@@ -73,14 +73,14 @@
 /* Answering: one row for a typed answer, a list for choices; the same feedback and the same
    Show Solution / Hide Solution everywhere. */
 .cp-work { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin: 10px 0 4px; }
-.cp-input { flex: 0 1 240px; min-width: 0; box-sizing: border-box; font: inherit; font-size: 14.5px; line-height: 1.5; padding: 7px 10px;
+.cp-input { flex: 0 1 240px; min-width: 0; box-sizing: border-box; font: inherit; font-size: var(--fs-md); line-height: 1.5; padding: 7px 10px;
   border-radius: 8px; border: 1px solid var(--border); background: var(--bg); color: var(--text); }
 .cp-input:focus { outline: none; border-color: var(--bk-ink); }
 .cp-btns { display: inline-flex; gap: 8px; }
 :root[data-theme] .cp-root .cp-go { background: color-mix(in srgb, var(--bk-a) 72%, var(--bk-b)); color: #fff; }
 .cp-show:disabled { cursor: not-allowed; opacity: 0.45; }
 .cp-work-proof { align-items: flex-start; }
-.cp-proof { flex: 1 1 100%; min-width: 0; box-sizing: border-box; font: inherit; font-size: 14.5px; line-height: 1.5; padding: 8px 10px; resize: vertical;
+.cp-proof { flex: 1 1 100%; min-width: 0; box-sizing: border-box; font: inherit; font-size: var(--fs-md); line-height: 1.5; padding: 8px 10px; resize: vertical;
   border-radius: 8px; border: 1px solid var(--border); background: var(--bg); color: var(--text); }
 .cp-proof:focus { outline: none; border-color: var(--bk-ink); }
 .cp-work-proof .cp-btns { margin-left: auto; }
@@ -112,7 +112,7 @@
 .cp-fig { margin: 18px 0 20px; text-align: center; }
 /* Only the figure's own drawing: KaTeX draws radicals with nested SVGs in captions, which must keep their size. */
 .cp-fig > svg { width: 100%; max-width: 460px; height: auto; color: var(--text); }
-.cp-fig figcaption { font-size: 14px; line-height: 1.55; color: var(--text-dim); margin: 6px auto 0; max-width: 520px; text-align: left; }
+.cp-fig figcaption { font-size: var(--fs-md); line-height: 1.55; color: var(--text-dim); margin: 6px auto 0; max-width: 520px; text-align: left; }
 .cp-fig-n { font-weight: 700; color: var(--text); }
 .cp-fig > svg text { paint-order: stroke; stroke: var(--bg); stroke-width: 4px; stroke-linejoin: round; }
 .cp-root .cp-fig .fa { stroke: var(--bk-ink); }
@@ -125,7 +125,7 @@
 /* The shelf and the chapter lists */
 .cp-shelf .bk-toc-part h4 { color: var(--text); }
 .cp-unwritten .bk-toc-t { color: var(--text-dim); }
-.cp-root .lb-soon { font-size: 12.5px; color: var(--text-faint); }
+.cp-root .lb-soon { font-size: var(--fs-sm); color: var(--text-faint); }
 .cp-read { margin-left: auto; color: var(--bk-ink); }
 @media (max-width: 600px) {
   .cp-input { flex: 1 1 100%; }
@@ -156,7 +156,7 @@
 .cp-toc .cp-toc-s > a, .cp-toc .cp-toc-s > span { flex: 1 1 100%; display: flex; align-items: baseline; gap: 10px; min-width: 0; }
 .cp-toc-d { display: none; list-style: none; margin: 2px 0 6px; padding: 0 0 0 1.4em; }
 .cp-toc.is-detailed .cp-toc-d { display: block; }
-.cp-root .bk-toc .cp-toc-d li { display: grid; grid-template-columns: 7.6em minmax(0, 1fr); gap: 8px; padding: 1px 0; font-size: 13.5px; color: var(--text-dim); }
+.cp-root .bk-toc .cp-toc-d li { display: grid; grid-template-columns: 7.6em minmax(0, 1fr); gap: 8px; padding: 1px 0; font-size: var(--fs-ui); color: var(--text-dim); }
 .cp-toc-d .cp-ref { font-weight: 600; }
 .cp-toc-matter .lb-lessons { padding-left: calc(2.2em + 10px); }
 @media (max-width: 760px) { .cp-toc-d { padding-left: 1.2em; } .cp-toc-matter .lb-lessons { padding-left: 4px; } }
@@ -167,7 +167,7 @@
 .cp-gloss { margin: 0 0 12px; }
 .cp-gloss dt { margin: 12px 0 2px; font-weight: 700; color: var(--text); }
 .cp-gloss dd { margin: 0 0 0 0; font-size: calc(15px * var(--tx)); line-height: 1.7; color: var(--text); }
-.cp-at { font-size: 13.5px; color: var(--text-dim); }
+.cp-at { font-size: var(--fs-ui); color: var(--text-dim); }
 .cp-ix { list-style: none; margin: 0 0 12px; padding: 0; }
 .cp-ix li { padding: 3px 0; font-size: calc(15px * var(--tx)); line-height: 1.6; }
 .cp-ix .cp-ix-t { color: var(--text); }
@@ -175,7 +175,7 @@
 .cp-views .hp-btn[aria-pressed="true"] { background: var(--space-soft, var(--bg-panel)); color: var(--text); font-weight: 700; }
 .cp-src-list { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 14px; margin: 0 0 12px; }
 .cp-src-list dt { font-weight: 700; color: var(--text-dim); font-variant-numeric: tabular-nums; }
-.cp-src-list dd { margin: 0; display: flex; flex-wrap: wrap; gap: 2px 16px; font-size: 14px; }
+.cp-src-list dd { margin: 0; display: flex; flex-wrap: wrap; gap: 2px 16px; font-size: var(--fs-md); }
 .cp-src-row { white-space: nowrap; }
 .cp-missing { color: #c0392b; }
 

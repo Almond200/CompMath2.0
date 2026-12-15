@@ -284,6 +284,7 @@ for(const theme of ['light','dark']){
     await back.click();
     eq((await nl.locator('h3').innerText()).trim(),'New list',`Back returns to New list (${theme})`);
     ok(await nl.locator('[data-dlg="blank"]').isVisible()&&!(await nl.locator('.nl-drop').isVisible())&&!(await back.isVisible()),`Back shows the two choices again (${theme})`);
+    eq(await nl.evaluate(d=>document.getElementById(d.getAttribute('aria-labelledby'))?.textContent.trim()),'New list',`the popup is named by its heading (${theme})`);
     await nl.locator('.app-dialog-x').click();await nl.waitFor({state:'detached'});
     // The new books' search marks a glossary or index entry with the live books' fading blue band.
     for(const [q,group,sel] of [['Union and intersection','Glossary','.cp-gl-e'],['absolute value','Index','.cp-ix li']]){
@@ -302,5 +303,52 @@ for(const theme of ['light','dark']){
     assert.deepEqual(page.errors,[]);await page.close();
   }
 }
-console.log(`textbook centering and rail, Study sidebars, app-wide blue controls, answer choices, filter chips, page tools, the contest box, Reset textbook, hover labels, checkboxes, popups, focus rings, the settings previews' area colors, link math, Browse by Tag, New list and the new books' search band: ${checks} checks passed`);
+// 13. Contrast (audit, 2026-12-15): words on fills and tints reach 4.5:1 in both themes.
+// The ratio of an element's text color to the background it sits on, with see-through
+// backgrounds laid over their parents'.
+const contrast=loc=>loc.evaluate(el=>{
+  const rgba=c=>{const m=c.match(/[\d.]+/g).map(Number);return m.length===3?[...m,1]:m;};
+  const over=(top,bot)=>{const a=top[3];return [0,1,2].map(i=>top[i]*a+bot[i]*(1-a)).concat(1);};
+  let layers=[],n=el;while(n&&n.nodeType===1){const b=rgba(getComputedStyle(n).backgroundColor);if(b[3]>0)layers.push(b);if(b[3]===1)break;n=n.parentElement;}
+  let bg=[255,255,255,1];for(const l of layers.reverse())bg=over(l,bg);
+  const fg=over(rgba(getComputedStyle(el).color),bg);
+  const lum=c=>{const f=v=>{v/=255;return v<=0.03928?v/12.92:((v+0.055)/1.055)**2.4;};return 0.2126*f(c[0])+0.7152*f(c[1])+0.0722*f(c[2]);};
+  const [a,b]=[lum(fg),lum(bg)].sort((x,y)=>y-x);return Math.round((a+0.05)/(b+0.05)*100)/100;
+});
+for(const theme of ['light','dark']){
+  const page=await open(browser,{theme});
+  // Practice's Topics/Cards tabs.
+  await page.goto(base+'/#/practice');const tab=page.locator('.concept-modes button[aria-selected="true"]');await tab.waitFor();
+  const tc=await contrast(tab);ok(tc>=4.5,`the chosen concept tab reads at 4.5:1 (${theme}): ${tc}`);
+  // Labels, badges and feedback, drawn on a card.
+  await page.evaluate(()=>{const d=document.createElement('div');d.id='cx';d.className='card';d.innerHTML=
+    ['amc','aime-early','aime-late','olympiad'].map(t=>`<span class="tagpill tagpill-${t}"><span class="tp-tier">${t}</span><span class="tp-imp tp-imp-lowest">LOWEST</span></span>`).join('')+
+    ['MATHCOUNTS','AMC10','AMC12','AIME','Olympiad'].map(b=>`<span class="badge badge-${b}">${b}</span>`).join('')+
+    '<span class="tp-imp tp-imp-lower">LOWER</span><span class="rs-verify ok">ok</span><span class="rs-verify bad">bad</span><span class="nl-error">error</span>'+
+    '<p class="card-example">x</p><span class="pt-cell hl">10</span>';document.querySelector('.content').prepend(d);});
+  for(const q of ['.tp-tier','.tp-imp','.badge','.rs-verify','.nl-error','.pt-cell.hl']){
+    const all=page.locator('#cx '+q),n=await all.count();
+    for(let i=0;i<n;i++){const c=await contrast(all.nth(i)),t=(await all.nth(i).innerText()).trim();ok(c>=4.5,`${q} "${t}" reads at 4.5:1 (${theme}): ${c}`);}
+  }
+  const ex=await page.locator('#cx .card-example').evaluate(el=>getComputedStyle(el,'::before').color);
+  eq(ex,await varColor(page,'--gold-ink'),`the Example label uses the gold for words (${theme})`);
+  eq(await style(page.locator('#cx .tp-imp-lowest').first(),'opacity'),'1',`importance labels are not faded (${theme})`);
+  // Filled buttons in each area's color: white (light) or dark (dark) words.
+  for(const a of ['methods','patterns','arena','practice','learn','formulas']){
+    const c=await page.evaluate(a=>{const s=document.createElement('button');s.className='hp-btn';s.style.cssText=`background:var(--c-${a});color:var(--btn-on);border:0`;s.textContent='Go';document.querySelector('#cx').appendChild(s);return s.outerHTML;},a);
+    const r=await contrast(page.locator('#cx button.hp-btn').last());ok(r>=4.5,`a filled ${a} button reads at 4.5:1 (${theme}): ${r}`);
+  }
+  // The red action of a confirmation (Reset textbook).
+  await page.goto(base+'/#/preview/algebra-2');await page.locator('.bk-reset').click();
+  const del=page.locator('dialog.app-confirm .app-confirm-danger');await del.waitFor();
+  const dc=await contrast(del);ok(dc>=4.5,`a confirmation's red action reads at 4.5:1 (${theme}): ${dc}`);
+  eq(await style(del,'backgroundColor'),await page.evaluate(()=>{const d=document.createElement('span');d.style.color='var(--danger)';document.body.appendChild(d);const c=getComputedStyle(d).color;d.remove();return c;}),`the red action uses the danger color (${theme})`);
+  // A toast is a polite live region, so screen readers say it.
+  await page.keyboard.press('Escape');await del.waitFor({state:'detached'});
+  await page.goto(base+'/#/f/pythagorean-theorem');await page.locator('.detail-head .copy-btn').first().click();
+  const toastEl=page.locator('#mq-toast');await toastEl.waitFor({state:'attached'});
+  ok(await toastEl.getAttribute('role')==='status'&&await toastEl.getAttribute('aria-live')==='polite',`a toast is announced politely (${theme})`);
+  assert.deepEqual(page.errors,[]);await page.close();
+}
+console.log(`textbook centering and rail, Study sidebars, app-wide blue controls, answer choices, filter chips, page tools, the contest box, Reset textbook, hover labels, checkboxes, popups, focus rings, the settings previews' area colors, link math, Browse by Tag, New list, the new books' search band, text contrast, toasts and popup names: ${checks} checks passed`);
 }finally{await browser.close();}})().catch(e=>{console.error(e);process.exit(1);});

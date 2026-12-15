@@ -265,7 +265,7 @@
     if (!storageWarned) {
       storageWarned = true;
       try {
-        toast("This browser is blocking storage &mdash; lists and settings will not be saved.");
+        toast("This browser is blocking storage &mdash; lists and settings will not be saved.", 6000);
       } catch (e) { /* toast not ready yet; the return value still tells the caller */ }
     }
     return false;
@@ -1753,13 +1753,17 @@
     document.addEventListener("keydown", e => { if (e.key === "Escape") hide(); }, true);
   })();
 
-  function toast(msg) {
+  // A short note at the bottom of the screen. It is a polite live region, so screen readers say it
+  // without moving focus; a failure (ms given) stays longer than a quick confirmation.
+  function toast(msg, ms = 1900) {
     let t = document.getElementById("mq-toast");
-    if (!t) { t = document.createElement("div"); t.id = "mq-toast"; t.className = "toast"; document.body.appendChild(t); }
-    t.innerHTML = msg;
-    t.classList.add("show");
+    const fresh = !t;
+    if (fresh) { t = document.createElement("div"); t.id = "mq-toast"; t.className = "toast"; t.setAttribute("role", "status"); t.setAttribute("aria-live", "polite"); document.body.appendChild(t); }
+    const show = () => { t.innerHTML = msg; t.classList.add("show"); };
+    // A region that is new to the page is announced only when its text changes after it exists.
+    if (fresh) requestAnimationFrame(show); else show();
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => t.classList.remove("show"), 1900);
+    toastTimer = setTimeout(() => t.classList.remove("show"), ms);
   }
 
   function stripHash() {
@@ -4403,8 +4407,8 @@
     else if (what === "link") {
       const url = location.href;
       const done = () => toast("Link copied");
-      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, () => toast("Copy failed"));
-      else toast("Copy failed");
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, () => toast("Copy failed", 6000));
+      else toast("Copy failed", 6000);
     }
   });
   document.addEventListener("click", e => {
@@ -8236,7 +8240,7 @@
       if (!yes) return;
       learnProg = null; learnProgOk = true;
       const p = learnProgress();
-      if (!learnProgOk) { toast("Your progress couldn't be read, so nothing was reset."); return; }
+      if (!learnProgOk) { toast("Your progress couldn't be read, so nothing was reset.", 6000); return; }
       Object.keys(p.checks).forEach(k => { if (codes.has(k.split("#")[0])) delete p.checks[k]; });
       if (p.last && codes.has(p.last)) delete p.last;
       saveLearn();
@@ -13527,7 +13531,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
       btn.classList.add("copied");
       setTimeout(() => { btn.textContent = label; btn.classList.remove("copied"); }, 1200);
     }).catch(() => {
-      toast("Couldn't copy &mdash; this browser blocks clipboard access here.");
+      toast("Couldn't copy &mdash; this browser blocks clipboard access here.", 6000);
     });
   }
 
@@ -13747,6 +13751,9 @@ The book remembers the last lesson you opened, in this browser, and the contents
     // An X at the top right, as on every other popup, unless the dialog draws its own.
     // It comes last in the markup so the dialog still opens on its own first control.
     d.innerHTML = html + (/modal-close/.test(html) ? "" : `<button type="button" class="modal-close app-dialog-x" aria-label="Close" data-dlg-x>${uiIcon("close")}</button>`);
+    // The dialog is named by its heading.
+    const h = d.querySelector("h2, h3");
+    if (h) { if (!h.id) h.id = "app-dialog-title"; d.setAttribute("aria-labelledby", h.id); }
     document.body.appendChild(d);
     d.addEventListener("close", () => { hideCardPreview(); d.remove(); }, { once: true });
     d.addEventListener("click", e => { if (e.target === d || e.target.closest("[data-dlg-x]")) d.close(); });
