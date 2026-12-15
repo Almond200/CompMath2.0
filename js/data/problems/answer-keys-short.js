@@ -675,6 +675,7 @@ window.MATH_SHORT_ANSWER_KEYS = {
     "2022-cmimc-algebra-and-number-theory-division-1-6": "Organizer ruling. The organizers excluded the question from scoring after finding an error in the original answer.",
   },
   notes: {
+    "2016-cmimc-number-theory-6": "CMIMC's answer is 833, but the problem asks for 1 < a < 2016, and there are 831. Modulo each prime power of 2016 = 2⁵·3²·7, a^m ≡ a (m > 1) holds exactly when a is 0 or a unit there, so 17·7·7 = 833 residues from 0 to 2015 work. Two of them, 0 and 1, are not between 1 and 2016. A direct check of every a gives the same 831.",
     "2021-chmmc-individual-14": "CHMMC's answer list gives 18, but there are 17. Doubling gives 2(2g(m) + 2021) = (2m + 1)² + 2021², with 2021 = 43·47, so an odd n works exactly when each of its prime factors is 43, 47 or one more than a multiple of 4. Below 100 these n are 1, the eleven primes 5, 13, 17, 29, 37, 41, 53, 61, 73, 89, 97, then 25, 65, 85, 43 and 47. A direct check of every odd n below 100 gives the same 17.",
     "2012-chmmc-fall-individual-6": "CHMMC's answer 21 counts only the odd perfect squares. The product of all pairwise distances is n^(n/2), an integer for every even n, so the 1,006 even values from 2 to 2012 count as well, giving 1,027.",
     "2022-pumac-division-a-algebra-5": "Practice shows the restriction x, y, z ∈ [0, 1] that both official solutions use. The printed question asks only for nonnegative numbers, which allows an arbitrarily large √(xy): with x = y = t ≥ 2, as z goes from 1 to 2 the left side goes from 1 to √2 − 2√(t(t−1)), below −1/2.",
@@ -4016,7 +4017,7 @@ window.MATH_SHORT_ANSWER_KEYS = {
     "2016-cmimc-number-theory-3": {"answers": ["720"]},
     "2016-cmimc-number-theory-4": {"answers": ["54"]},
     "2016-cmimc-number-theory-5": {"answers": ["5"]},
-    "2016-cmimc-number-theory-6": {"answers": ["833"]},
+    "2016-cmimc-number-theory-6": {"answers": ["831"]},
     "2016-cmimc-number-theory-7": {"answers": ["269"]},
     "2016-cmimc-number-theory-8": {"answers": ["12"]},
     "2016-cmimc-number-theory-9": {"answers": ["18"]},

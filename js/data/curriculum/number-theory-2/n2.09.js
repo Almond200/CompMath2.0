@@ -54,6 +54,8 @@ __Using it.__ {{ref:thm-neighbors}} answers two kinds of question. The fraction 
 
 {{item:c-mediant}}
 
+{{item:c-medavg}}
+
 {{item:ex-aime87}}
 
 {{item:ex-lehigh22}}
@@ -304,6 +306,15 @@ Short reference versions: [[farey-sequences]], [[continued-fraction-convergents]
       q: String.raw`Which fraction has the smallest denominator among all fractions strictly between $\frac35$ and $\frac23$?`,
       answer: "5/8", prompt: "Enter a fraction.",
       solution: String.raw`$5\cdot2-3\cdot3=1$, so the two are neighbors, and by {{ref:thm-neighbors}} the answer is their mediant $\frac{3+2}{5+3}=\frac58$.`
+    },
+    "c-medavg": {
+      kind: "checkpoint",
+      q: String.raw`For positive fractions $\frac ab<\frac cd$, which statement about the mediant $\frac{a+c}{b+d}$ is always true?`,
+      choices: [String.raw`It is the average $\frac12\left(\frac ab+\frac cd\right)$.`, String.raw`It lies strictly between $\frac ab$ and $\frac cd$.`, String.raw`It is in lowest terms.`, String.raw`It equals $\frac ab+\frac cd$.`],
+      answer: "B",
+      solution: String.raw`Subtracting,
+$$\begin{gathered}\frac{a+c}{b+d}-\frac ab=\frac{bc-ad}{b(b+d)}>0,\\ \frac cd-\frac{a+c}{b+d}=\frac{bc-ad}{d(b+d)}>0,\end{gathered}$$
+since $bc-ad>0$ when $\frac ab<\frac cd$. So (b) always holds. The tempting (a) treats the mediant as the average: for $\frac13<\frac12$ the mediant is $\frac25$, but the average is $\frac5{12}$. The mediant is an average weighted by the denominators, $\frac{a+c}{b+d}=\frac b{b+d}\cdot\frac ab+\frac d{b+d}\cdot\frac cd$. (c) fails for $\frac13$ and $\frac35$, whose mediant is $\frac48$, and (d) is the sum, which for $\frac13$ and $\frac12$ is $\frac56$, larger than both.`
     },
     "ex-aime87": {
       kind: "example", slug: "1987-aime-8",
@@ -693,5 +704,5 @@ __More solutions.__ $3a^2-2b^2$ is the norm of $a\sqrt3+b\sqrt2$, and multiplyin
     }
   },
   review: { title: "Review Problems", items: ["r-col08", "r-utah14", "r-amc21", "r-umd10", "r-farey", "r-mbmt16", "r-ahsme56", "r-pell8", "r-legs", "r-bezout"] },
-  challenge: { title: "Challenge Problems", items: ["ch-hmmt15", "ch-ahsme82", "ch-pumac11", "ch-bmt18", "ch-mean", "ch-forty"] }
+  challenge: { title: "Challenge Problems", items: ["ch-hmmt15", "ch-pumac11", "ch-ahsme82", "ch-bmt18", "ch-mean", "ch-forty"] }
 };

@@ -137,6 +137,20 @@ def smallest_between(lo, hi):
         for p in range(0, 2 * q):
             if lo < Fr(p, q) < hi: return Fr(p, q)
 V["c-mediant"] = sp.Rational(*smallest_between(Fr(3, 5), Fr(2, 3)).as_integer_ratio())
+
+# c-medavg: the mediant lies strictly between; the average, lowest terms and the sum fail.
+def _med(x, y): return Fr(x.numerator + y.numerator, x.denominator + y.denominator)
+for a in range(0, 9):
+    for b in range(1, 10):
+        for c in range(1, 9):
+            for d in range(1, 10):
+                x, y = Fr(a, b), Fr(c, d)
+                if x < y and (a, b) == (x.numerator, x.denominator) and (c, d) == (y.numerator, y.denominator):
+                    assert x < _med(x, y) < y
+assert _med(Fr(1, 3), Fr(1, 2)) == Fr(2, 5) != (Fr(1, 3) + Fr(1, 2)) / 2 == Fr(5, 12)
+assert (1 + 3, 3 + 5) == (4, 8) and Fr(4, 8) == Fr(1, 2)          # 1/3, 3/5: mediant 4/8 is not reduced
+assert Fr(1, 3) + Fr(1, 2) == Fr(5, 6) > Fr(1, 2)
+V["c-medavg"] = "B"
 ks = lambda n: [k for k in range(-2 * n, 2 * n) if n + k != 0 and Fr(8, 15) < Fr(n, n + k) < Fr(7, 13)]
 V["ex-aime87"] = max(n for n in range(1, 2000) if len(ks(n)) == 1)
 assert min(n for n in range(1, 50) if ks(n)) == 15

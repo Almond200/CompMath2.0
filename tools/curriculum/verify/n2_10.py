@@ -86,6 +86,16 @@ assert sorted(int(str(142857 * k)) for k in range(1, 7)) == sorted(int("142857"[
 V["open-period"] = expand(1, 27)[2]
 V["c-long13"] = expand(1, 13)[2]
 V["c-pre"] = expand(1, 96)[1]
+
+# c-term: in lowest terms, which denominator has no prime but 2 and 5?
+def _terminates(fr):
+    q = fr.denominator
+    for pr in (2, 5):
+        while q % pr == 0: q //= pr
+    return q == 1
+_term = [_terminates(Fr(*t)) for t in ((7, 30), (21, 150), (1, 24), (5, 12))]
+assert _term.count(True) == 1 and Fr(21, 150) == Fr(7, 50)
+V["c-term"] = "ABCD"[_term.index(True)]
 S = [n for n in range(2, 1000) if (99 * Fr(1, n)).denominator == 1 and (lambda B: B[0] != B[1])(str(99 // n).zfill(2))]
 assert S == [11, 33, 99]
 LETTER["2013-amc-12a-10"] = (letter(sum(S), [11, 44, 110, 143, 155]), sum(S))
