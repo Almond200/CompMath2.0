@@ -10,6 +10,9 @@
     if (d === undefined) d = 1;
     if (d === 0) throw new Error("division by zero");
     if (d < 0) { n = -n; d = -d; }
+    // Fractions are kept exact only while both parts are exact whole numbers; past 2^53 they
+    // would round silently, so the solver stops instead (audit item 92).
+    if (!Number.isSafeInteger(n) || !Number.isSafeInteger(d)) throw new Error("a number grew too large to keep exact; try smaller numbers or a nearer start index");
     var g = gcd(n, d); return { n: n / g, d: d / g };
   }
   var F0 = F(0, 1), F1 = F(1, 1);
@@ -21,7 +24,15 @@
   function fZero(a) { return a.n === 0; }
   function fEq(a, b) { return a.n === b.n && a.d === b.d; }
   function fInt(a) { return a.d === 1; }
-  function ipow(x, k) { var r = 1; for (var i = 0; i < k; i++) r *= x; return r; }
+  // Whole-number powers: 0, 1 and −1 to any power at once; anything larger passes 2^53 by the
+  // 54th power, so the loop never runs long before F refuses the result.
+  function ipow(x, k) {
+    if (x === 1 || k === 0) return 1;
+    if (x === 0) return 0;
+    if (x === -1) return k % 2 ? -1 : 1;
+    if (k > 64) throw new Error("a power is too large to keep exact");
+    var r = 1; for (var i = 0; i < k; i++) r *= x; return r;
+  }
   function fpowInt(a, k) {
     if (k >= 0) return F(ipow(a.n, k), ipow(a.d, k));
     if (a.n === 0) throw new Error("0 raised to a negative power");
@@ -104,7 +115,13 @@
     function atom() {
       var tk = peek();
       if (!tk) throw new Error("unexpected end of expression");
-      if (tk.t === "num") { next(); var v = parseFloat(tk.v); if (!isFinite(v)) throw new Error("bad number"); return { type: "num", val: decToFrac(tk.v) }; }
+      if (tk.t === "num") {
+        next();
+        // One decimal point at most (1.2.3 is not a number), and few enough digits to stay exact.
+        if (!/^(\d+\.?\d*|\.\d+)$/.test(tk.v)) throw new Error("“" + tk.v + "” is not a number");
+        if (tk.v.replace(".", "").length > 15) throw new Error("“" + tk.v + "” has too many digits to keep exact");
+        return { type: "num", val: decToFrac(tk.v) };
+      }
       if (tk.t === "n") { next(); return { type: "n" }; }
       if (tk.t === "(") { next(); var e = expr(); if (!peek() || peek().t !== ")") throw new Error("missing ')'"); next(); return e; }
       throw new Error("unexpected “" + tk.t + "”");
@@ -145,6 +162,7 @@
       var k = kc.n;
       if (k < 0) { var ac0 = peConstFrac(evalPE(aNode)); if (ac0 === null) throw new Error("negative power of a non-constant"); return peConst(fpowInt(ac0, k)); }
       var A = evalPE(aNode), res = peConst(F1);
+      if (k > 64) throw new Error("a power above 64 is too large to keep exact");
       for (var i = 0; i < k; i++) res = peMul(res, A);
       return res;
     }
@@ -254,7 +272,9 @@
   function solve(opts) {
     try {
       var r = parseConst(String(opts.r));
-      var n0 = parseInt(opts.n0, 10); if (!isFinite(n0)) throw new Error("start index must be an integer");
+      var n0s = String(opts.n0).trim();
+      if (!/^[+-]?\d+$/.test(n0s) || Math.abs(+n0s) > 1000) throw new Error("the start index must be a whole number from −1000 to 1000");
+      var n0 = +n0s;
       var a0 = parseConst(String(opts.a0));
       var forcing = peClean(evalPE(parse(opts.forcing && opts.forcing.trim() ? opts.forcing : "0")));
 

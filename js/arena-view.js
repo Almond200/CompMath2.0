@@ -650,12 +650,12 @@
       <p class="arena-note" role="status">${locked ? (retry ? 'Try 2 of 2' : 'Try 1 of 2') :
         retry ? 'First try was incorrect. You have one try left.' : 'Try 1 of 2'}</p>
       ${exact || numeric ? `<label for="practice-answer">${ctx.escape(ctx.exactLabel(exact))}</label>
-        <input id="practice-answer" type="text" maxlength="120" autocomplete="off" value="${ctx.escape(visibleAnswer)}" aria-describedby="practice-answer-error" ${locked ? 'readonly' : ''}>${ctx.keypad()}` :
+        <input id="practice-answer" type="text" maxlength="120" autocomplete="off" value="${ctx.escape(visibleAnswer)}" aria-describedby="arena-answer-status" ${locked ? 'readonly' : ''}>${ctx.keypad()}` :
         ctx.choices({answers:{[p.slug]:visibleAnswer}},p.slug,locked)}
       <button type="button" class="practice-answer-clear" data-clear ${locked || !slot.draft ? 'disabled' : ''}>Clear answer</button>
       <div class="arena-actions"><button type="submit" class="hp-btn arena-primary" ${locked || !slot.draft.trim() ? 'disabled' : ''}>Submit answer</button>
         ${isPlacement ? '<button type="button" class="hp-btn hp-btn-soft" data-giveup>Give up</button>' : ''}</div>
-      <p class="arena-status arena-result-status" data-result="${locked ? slot.outcome : retry ? 'incorrect' : ''}" role="status">${locked ? statusLabel(slot.outcome) : ''}</p></form>`;
+      <p id="arena-answer-status" class="arena-status arena-result-status" data-result="${locked ? slot.outcome : retry ? 'incorrect' : ''}" role="status">${locked ? statusLabel(slot.outcome) : ''}</p></form>`;
     if (locked) {
       const form = response.querySelector('form'), input = form.querySelector('#practice-answer');
       form.querySelectorAll('button').forEach(button => button.disabled = true);
@@ -938,8 +938,11 @@
             if (!current()) return;
             if (status !== 'ready' && status !== 'external') {
               const note = box.querySelector('.arena-status');
-              note.textContent = status === 'offline' ? 'The next problem could not load. Try again.' : 'No fresh problems remain. Use Save and exit to keep your progress.';
-              nextButton.disabled = status !== 'offline';
+              // Next stays available either way (audit item 150): after a wider pool is chosen in
+              // Settings, the same press draws from it, so placement never gets stuck.
+              note.textContent = status === 'offline' ? 'The next problem could not load. Try again.'
+                : 'No fresh problems remain in your Arena problem pool. In Settings, Arena problem pool can include external statements; then choose Next problem again. Save and exit keeps your progress.';
+              nextButton.disabled = false;
               return;
             }
             candidate = {slug:next.slug, identity:next.identity, elo:next.elo, subjects:subjectIds(ctx,next), external:status === 'external'};

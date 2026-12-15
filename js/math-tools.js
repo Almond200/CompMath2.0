@@ -6,6 +6,14 @@
   function K(tex, disp) { try { return window.katex ? katex.renderToString(tex, { throwOnError: false, displayMode: !!disp }) : tex; } catch (e) { return tex; } }
   function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
   function r2(x) { return Math.round(x * 100) / 100; }
+  // A field read as a whole integer: "3.9", "1e2" or a number past 2^53 is not one, so it reads as
+  // NaN (like an empty field) and the widget says what it needs instead of answering for 3 or 1.
+  function intIn(host, sel) { var v = host.querySelector(sel).value.trim(); if (!/^[+-]?\d+$/.test(v)) return NaN; var n = Number(v); return Number.isSafeInteger(n) ? n : NaN; }
+  // A number for display: two decimals for ordinary sizes, significant digits for tiny or huge
+  // ones, so a small nonzero value never shows as 0.
+  function sig(x) { if (x === 0 || !isFinite(x)) return "" + x; var ax = Math.abs(x); return ax >= 0.01 && ax < 1e7 ? "" + r2(x) : x.toPrecision(3).replace(/\.?0+e/, "e"); }
+  // A field read as a number: an empty field is NaN, not 0.
+  function numIn(host, sel) { var v = host.querySelector(sel).value.trim(); return v === "" ? NaN : Number(v); }
 
   // ---------- roots of unity ----------
   W["roots-of-unity"] = { mount: function (host) {
@@ -104,7 +112,7 @@
     var grid = host.querySelector(".pt-grid"), cap = host.querySelector(".pt-cap");
     var C = []; for (var n = 0; n <= N; n++) { C[n] = []; for (var k = 0; k <= n; k++) C[n][k] = (k === 0 || k === n) ? 1 : C[n - 1][k - 1] + C[n - 1][k]; }
     function build() {
-      var mode = parseInt(host.querySelector(".pt-mode").value, 10);
+      var mode = intIn(host, ".pt-mode");
       var html = "";
       for (var n = 0; n <= N; n++) {
         html += '<div class="pt-row">';
@@ -141,7 +149,7 @@
       '<div class="tool-out mp-out"></div></div>';
     var out = host.querySelector(".mp-out");
     function run() {
-      var a = parseInt(host.querySelector(".mp-a").value, 10), m = parseInt(host.querySelector(".mp-m").value, 10);
+      var a = intIn(host, ".mp-a"), m = intIn(host, ".mp-m");
       if (!(m > 1 && m <= 1e6) || !isFinite(a)) { out.innerHTML = '<div class="tool-err">Need an integer a and a modulus m from 2 to 1,000,000.</div>'; return; }
       a = ((a % m) + m) % m;
       var seq = [1 % m], seen = { "1": 0 }, cur = 1 % m, cycleStart = -1;
@@ -168,15 +176,16 @@
       '<div class="tool-out eu-out"></div></div>';
     var out = host.querySelector(".eu-out");
     function run() {
-      var a0 = Math.abs(parseInt(host.querySelector(".eu-a").value, 10)), b0 = Math.abs(parseInt(host.querySelector(".eu-b").value, 10));
+      var sa = intIn(host, ".eu-a"), sb = intIn(host, ".eu-b"), a0 = Math.abs(sa), b0 = Math.abs(sb);
       if (!isFinite(a0) || !isFinite(b0) || (!a0 && !b0) || a0 > 1e15 || b0 > 1e15) { out.innerHTML = '<div class="tool-err">Enter two integers up to 10¹⁵, not both 0.</div>'; return; }
       var rows = [], a = a0, b = b0;
       while (b) { var q = Math.floor(a / b), r = a - q * b; rows.push([a, q, b, r]); a = b; b = r; }
-      var e = egcd(a0, b0), g = e[0], x = e[1], y = e[2];
+      // The steps run on |a| and |b|; the identity is written for the integers as entered.
+      var e = egcd(a0, b0), g = e[0], x = sa < 0 ? -e[1] : e[1], y = sb < 0 ? -e[2] : e[2];
       out.innerHTML =
         '<table class="tool-tbl"><tr><th>a</th><th>=</th><th>q</th><th>· b</th><th>+ r</th></tr>' +
         rows.map(function (rw) { return "<tr><td>" + rw[0] + "</td><td>=</td><td>" + rw[1] + "</td><td>· " + rw[2] + "</td><td>+ " + rw[3] + "</td></tr>"; }).join("") + "</table>" +
-        '<div class="tool-cap">gcd(' + a0 + ", " + b0 + ") = <b>" + g + "</b>, and Bézout: " + K(a0 + "\\cdot(" + x + ")+" + b0 + "\\cdot(" + y + ")=" + g) + ".</div>";
+        '<div class="tool-cap">gcd(' + sa + ", " + sb + ") = <b>" + g + "</b>, and Bézout: " + K("(" + sa + ")\\cdot(" + x + ")+(" + sb + ")\\cdot(" + y + ")=" + g) + "." + (sa < 0 || sb < 0 ? " The steps use the sizes |a| and |b|; the signs return in the identity." : "") + "</div>";
     }
     host.querySelector(".eu-go").addEventListener("click", run);
     host.querySelectorAll(".eu-a,.eu-b").forEach(function (i) { i.addEventListener("keydown", function (e) { if (e.key === "Enter") run(); }); });
@@ -192,9 +201,10 @@
       '<div class="tool-out cm-out"></div></div>';
     var out = host.querySelector(".cm-out");
     function run() {
-      var a = parseInt(host.querySelector(".cm-a").value, 10), b = parseInt(host.querySelector(".cm-b").value, 10);
+      var a = intIn(host, ".cm-a"), b = intIn(host, ".cm-b");
       if (!(a > 0) || !(b > 0) || a > 1e6 || b > 1e6) { out.innerHTML = '<div class="tool-err">Enter positive integers up to 1,000,000.</div>'; return; }
       if (gcd2(a, b) !== 1) { out.innerHTML = '<div class="tool-cap">gcd(' + a + ", " + b + ") = " + gcd2(a, b) + " ≠ 1 — only multiples of the gcd are reachable, so infinitely many totals are impossible. Try coprime a, b.</div>"; return; }
+      if (a === 1 || b === 1) { out.innerHTML = '<div class="tool-cap">With a coin of 1, every total 0, 1, 2, … is reachable, so <b>no</b> total is impossible. (The formula ab − a − b gives −1 here: there is no largest impossible total.)</div>'; return; }
       var frob = a * b - a - b;
       var impossibleCount = (a - 1) * (b - 1) / 2;
       if (frob > 20000) {
@@ -261,12 +271,12 @@
   W["vertex-form"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Function grapher</div>' +
-      '<div class="tool-row">f(x) = <input class="tool-in fg-f" type="text" value="(x-2)^2 - 3" style="width:180px"> x ∈ [<input class="tool-in fg-lo" type="number" value="-6" style="width:52px">, <input class="tool-in fg-hi" type="number" value="6" style="width:52px">]<span class="tool-lim">x, + − * / ^, sin cos tan sqrt abs ln log exp</span> <button class="hp-btn tool-btn2 fg-go">Plot</button></div>' +
+      '<div class="tool-row">f(x) = <input class="tool-in fg-f" aria-label="f(x)" type="text" value="(x-2)^2 - 3" style="width:180px"> x ∈ [<input class="tool-in fg-lo" aria-label="x-min" type="number" value="-6" style="width:52px">, <input class="tool-in fg-hi" aria-label="x-max" type="number" value="6" style="width:52px">]<span class="tool-lim">x, + − * / ^, sin cos tan sqrt abs ln log exp</span> <button class="hp-btn tool-btn2 fg-go">Plot</button></div>' +
       '<svg viewBox="0 0 460 300" class="tool-svg fg-svg"></svg><div class="tool-cap fg-cap"></div></div>';
     var svg = host.querySelector(".fg-svg"), cap = host.querySelector(".fg-cap");
     function run() {
       var lo = parseFloat(host.querySelector(".fg-lo").value), hi = parseFloat(host.querySelector(".fg-hi").value);
-      if (!(hi > lo)) { cap.innerHTML = '<span class="tool-err">Need x-min &lt; x-max.</span>'; return; }
+      if (!(hi > lo)) { cap.innerHTML = '<span class="tool-err">Need x-min &lt; x-max.</span>'; svg.innerHTML = ""; return; }
       var f; try { f = makeEval(host.querySelector(".fg-f").value); f(0); } catch (e) { cap.innerHTML = '<span class="tool-err">Can’t parse f(x): ' + esc(e.message) + "</span>"; svg.innerHTML = ""; return; }
       var Wd = 460, Ht = 300, xs = [], ys = [];
       for (var k = 0; k <= 400; k++) { var x = lo + (hi - lo) * k / 400; var y = f(x); xs.push(x); ys.push(y); }
@@ -286,12 +296,18 @@
       for (var k2 = 0; k2 < xs.length; k2++) {
         var yy = ys[k2];
         if (!isFinite(yy) || yy < ymin - 100 * (ymax - ymin) || yy > ymax + 100 * (ymax - ymin)) { pen = false; continue; }
+        // A jump taller than the window may be a pole between two samples: if the value halfway
+        // is undefined or outside both ends, lift the pen instead of drawing across it.
+        if (pen && Math.abs(yy - ys[k2 - 1]) > ymax - ymin) {
+          var ym; try { ym = f((xs[k2 - 1] + xs[k2]) / 2); } catch (e) { ym = NaN; }
+          if (!isFinite(ym) || ym > Math.max(yy, ys[k2 - 1]) || ym < Math.min(yy, ys[k2 - 1])) pen = false;
+        }
         d += (pen ? "L" : "M") + r2(X(xs[k2])) + " " + r2(Y(yy)) + " "; pen = true;
       }
       s += '<path d="' + d + '" class="fg-curve"/>';
       s += '<text x="' + (Wd - 14) + '" y="' + ((y0 !== null ? y0 : Ht - 25) - 4) + '" class="gt">x</text>';
       svg.innerHTML = s;
-      cap.innerHTML = "y ranges about [" + r2(ymin) + ", " + r2(ymax) + "] on this window.";
+      cap.innerHTML = "The y-axis shows about [" + r2(ymin) + ", " + r2(ymax) + "]; the curve is drawn from samples, so a spike or gap narrower than a sample can be missed.";
     }
     host.querySelector(".fg-go").addEventListener("click", run);
     host.querySelectorAll(".fg-f,.fg-lo,.fg-hi").forEach(function (i) { i.addEventListener("keydown", function (e) { if (e.key === "Enter") run(); }); });
@@ -302,12 +318,12 @@
   W["base-conversion"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Base converter</div>' +
-      '<div class="tool-row"><input class="tool-in bc-v" type="text" value="2024" style="width:120px"> from base <input class="tool-in bc-from" type="number" value="10" min="2" max="36" style="width:56px"> → base <input class="tool-in bc-to" type="number" value="2" min="2" max="36" style="width:56px"><span class="tool-lim">bases 2–36, digits 0–9 then A–Z</span> <button class="hp-btn tool-btn2 bc-go">Convert</button></div>' +
+      '<div class="tool-row"><input class="tool-in bc-v" aria-label="number to convert" type="text" value="2024" style="width:120px"> from base <input class="tool-in bc-from" type="number" value="10" min="2" max="36" style="width:56px"> → base <input class="tool-in bc-to" type="number" value="2" min="2" max="36" style="width:56px"><span class="tool-lim">bases 2–36, digits 0–9 then A–Z</span> <button class="hp-btn tool-btn2 bc-go">Convert</button></div>' +
       '<div class="tool-out bc-out"></div></div>';
     var out = host.querySelector(".bc-out");
     function run() {
       var v = host.querySelector(".bc-v").value.trim().toLowerCase();
-      var fb = parseInt(host.querySelector(".bc-from").value, 10), tb = parseInt(host.querySelector(".bc-to").value, 10);
+      var fb = intIn(host, ".bc-from"), tb = intIn(host, ".bc-to");
       if (!(fb >= 2 && fb <= 36 && tb >= 2 && tb <= 36)) { out.innerHTML = '<div class="tool-err">Bases must be 2–36.</div>'; return; }
       var neg = v[0] === "-"; if (neg) v = v.slice(1);
       // BigInt, so long inputs convert exactly instead of rounding past 2^53.
@@ -341,11 +357,12 @@
   W["quadratic-formula"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Roots, vertex &amp; discriminant</div>' +
-      '<div class="tool-row">y = <input class="tool-in q-a" type="number" value="1" style="width:56px">x² + <input class="tool-in q-b" type="number" value="-3" style="width:56px">x + <input class="tool-in q-c" type="number" value="-4" style="width:56px"><span class="tool-lim">a ≠ 0</span> <button class="hp-btn tool-btn2 q-go">Plot</button></div>' +
+      '<div class="tool-row">y = <input class="tool-in q-a" aria-label="a, the coefficient of x²" type="number" value="1" style="width:56px">x² + <input class="tool-in q-b" aria-label="b, the coefficient of x" type="number" value="-3" style="width:56px">x + <input class="tool-in q-c" aria-label="c, the constant term" type="number" value="-4" style="width:56px"><span class="tool-lim">a ≠ 0</span> <button class="hp-btn tool-btn2 q-go">Plot</button></div>' +
       '<svg viewBox="0 0 440 300" class="tool-svg q-svg"></svg><div class="tool-out q-out"></div></div>';
     var svg = host.querySelector(".q-svg"), out = host.querySelector(".q-out");
     function run() {
-      var a = +host.querySelector(".q-a").value, b = +host.querySelector(".q-b").value, c = +host.querySelector(".q-c").value;
+      var a = numIn(host, ".q-a"), b = numIn(host, ".q-b"), c = numIn(host, ".q-c");
+      if (!isFinite(a) || !isFinite(b) || !isFinite(c)) { out.innerHTML = '<div class="tool-err">Fill in a, b and c (use 0 for a missing term).</div>'; svg.innerHTML = ""; return; }
       if (!a) { out.innerHTML = '<div class="tool-err">a can’t be 0 (that’s a line, not a parabola).</div>'; svg.innerHTML = ""; return; }
       var disc = b * b - 4 * a * c, vx = -b / (2 * a), vy = c - b * b / (4 * a);
       var f = function (x) { return a * x * x + b * x + c; };
@@ -359,11 +376,15 @@
       var d = ""; for (var k2 = 0; k2 < xs.length; k2++) d += (k2 ? "L" : "M") + r2(X(xs[k2])) + " " + r2(Y(ys[k2])) + " ";
       s += '<path d="' + d + '" class="fg-curve"/>';
       s += '<circle cx="' + r2(X(vx)) + '" cy="' + r2(Y(vy)) + '" r="4.5" class="gd-gold"/>';
-      if (disc >= 0) { var r1r = (-b + Math.sqrt(disc)) / (2 * a), r2r = (-b - Math.sqrt(disc)) / (2 * a); s += '<circle cx="' + r2(X(r1r)) + '" cy="' + r2(Y(0)) + '" r="4.5" class="gd-acc"/><circle cx="' + r2(X(r2r)) + '" cy="' + r2(Y(0)) + '" r="4.5" class="gd-acc"/>'; }
+      // Stable roots: take the root that adds like signs, then the other from the product c/a, so a
+      // tiny root next to a large one isn't lost to cancellation.
+      var qq = disc >= 0 ? -(b + (b < 0 ? -1 : 1) * Math.sqrt(disc)) / 2 : 0;
+      var rA = disc >= 0 ? qq / a : 0, rB = disc >= 0 ? (qq !== 0 ? c / qq : -b / (2 * a)) : 0;
+      if (disc >= 0) { var r1r = rA, r2r = rB; s += '<circle cx="' + r2(X(r1r)) + '" cy="' + r2(Y(0)) + '" r="4.5" class="gd-acc"/><circle cx="' + r2(X(r2r)) + '" cy="' + r2(Y(0)) + '" r="4.5" class="gd-acc"/>'; }
       svg.innerHTML = s;
-      var roots = disc > 0 ? "two real roots: <b>" + r2((-b + Math.sqrt(disc)) / (2 * a)) + "</b>, <b>" + r2((-b - Math.sqrt(disc)) / (2 * a)) + "</b>"
-        : disc === 0 ? "one (double) root: <b>" + r2(vx) + "</b>"
-        : "no real roots (complex: " + r2(vx) + " ± " + r2(Math.sqrt(-disc) / (2 * a)) + "i)";
+      var roots = disc > 0 ? "two real roots: <b>" + sig(Math.max(rA, rB)) + "</b>, <b>" + sig(Math.min(rA, rB)) + "</b>"
+        : disc === 0 ? "one (double) root: <b>" + sig(vx) + "</b>"
+        : "no real roots (complex: " + sig(vx) + " ± " + sig(Math.abs(Math.sqrt(-disc) / (2 * a))) + "i)";
       out.innerHTML = '<div class="tool-cap">Discriminant b² − 4ac = <b>' + disc + '</b> → ' + roots + '. Vertex (gold) at (' + r2(vx) + ", " + r2(vy) + ").</div>";
     }
     host.querySelector(".q-go").addEventListener("click", run); wireEnter(host, ".q-a,.q-b,.q-c", run); run();
@@ -407,14 +428,20 @@
       '<svg viewBox="0 0 440 160" class="tool-svg gs-svg"></svg><div class="tool-cap gs-cap"></div></div>';
     var svg = host.querySelector(".gs-svg"), cap = host.querySelector(".gs-cap");
     function run() {
-      var a = +host.querySelector(".gs-a").value, r = +host.querySelector(".gs-r").value, n = Math.max(1, Math.min(40, parseInt(host.querySelector(".gs-n").value, 10) || 1));
+      var a = numIn(host, ".gs-a"), r = numIn(host, ".gs-r"), n = Math.max(1, Math.min(40, parseInt(host.querySelector(".gs-n").value, 10) || 1));
+      if (!isFinite(a) || !isFinite(r)) { cap.innerHTML = '<span class="tool-err">Fill in a and r.</span>'; svg.innerHTML = ""; return; }
       var terms = [], mx = 0; for (var k = 0; k < n; k++) { var t = a * Math.pow(r, k); terms.push(t); mx = Math.max(mx, Math.abs(t)); }
       var Sn = r === 1 ? a * n : a * (1 - Math.pow(r, n)) / (1 - r);
-      var bw = (440 - 20) / n, s = '<line x1="10" y1="140" x2="430" y2="140" class="gl-ax"/>';
-      terms.forEach(function (t, i) { var h = mx ? Math.abs(t) / mx * 120 : 0; s += '<rect x="' + r2(12 + i * bw) + '" y="' + r2(140 - h) + '" width="' + r2(bw - 4) + '" height="' + r2(h) + '" class="tool-bar"/>'; });
+      // Negative terms hang below the axis, so the bars keep each term's sign.
+      var neg = terms.some(function (t) { return t < 0; }), base = neg ? 80 : 140, room = neg ? 64 : 120;
+      var bw = (440 - 20) / n, s = '<line x1="10" y1="' + base + '" x2="430" y2="' + base + '" class="gl-ax"/>';
+      terms.forEach(function (t, i) { var h = mx ? Math.abs(t) / mx * room : 0; s += '<rect x="' + r2(12 + i * bw) + '" y="' + r2(t < 0 ? base : base - h) + '" width="' + r2(bw - 4) + '" height="' + r2(h) + '" class="tool-bar"/>'; });
       svg.innerHTML = s;
-      var inf = Math.abs(r) < 1 ? " Since |r| < 1, the infinite sum converges: a/(1−r) = <b>" + r2(a / (1 - r)) + "</b>." : " Since |r| ≥ 1, the infinite series diverges.";
-      cap.innerHTML = "Sₙ = a(1−rⁿ)/(1−r) = <b>" + r2(Sn) + "</b> for the first " + n + " terms (bars shrink by ×r each step)." + inf;
+      if (a === 0) { cap.innerHTML = "With a = 0 every term is 0, so every sum, finite or infinite, is <b>0</b>."; return; }
+      var step = r === 1 ? "every bar is the same" : r === -1 ? "the bars alternate in sign, the same size" : Math.abs(r) < 1 ? "bars shrink by a factor of |r| each step" + (r < 0 ? " and alternate in sign" : "") : "bars grow by a factor of |r| each step" + (r < 0 ? " and alternate in sign" : "");
+      var formula = r === 1 ? "Sₙ = na = <b>" + r2(Sn) + "</b>" : "Sₙ = a(1−rⁿ)/(1−r) = <b>" + r2(Sn) + "</b>";
+      var inf = Math.abs(r) < 1 ? " Since |r| < 1, the infinite sum converges: a/(1−r) = <b>" + r2(a / (1 - r)) + "</b>." : " Since |r| ≥ 1 and a ≠ 0, the infinite series diverges.";
+      cap.innerHTML = formula + " for the first " + n + " terms (" + step + ")." + inf;
     }
     host.querySelector(".gs-go").addEventListener("click", run); wireEnter(host, ".gs-a,.gs-r,.gs-n", run); run();
   } };
@@ -429,7 +456,7 @@
     function run() {
       var n = Math.max(0, Math.min(12, parseInt(host.querySelector(".bt-n").value, 10) || 0));
       var terms = [];
-      for (var k = 0; k <= n; k++) { var co = nCr(n, k); terms.push((co === 1 ? "" : co) + (n - k > 0 ? "x^{" + (n - k) + "}" : "") + (k > 0 ? "y^{" + k + "}" : "")); }
+      for (var k = 0; k <= n; k++) { var co = nCr(n, k); terms.push((co === 1 && n > 0 ? "" : co) + (n - k > 0 ? "x^{" + (n - k) + "}" : "") + (k > 0 ? "y^{" + k + "}" : "")); }
       out.innerHTML = '<div class="tool-sub">' + K("(x+y)^{" + n + "} = " + terms.join(" + "), true) + "</div>" +
         '<div class="tool-cap">The coefficients are row ' + n + " of Pascal&rsquo;s triangle: " + Array.apply(null, { length: n + 1 }).map(function (_, k) { return nCr(n, k); }).join(", ") + ". They sum to 2ⁿ = " + Math.pow(2, n) + ".</div>";
     }
@@ -444,9 +471,11 @@
       '<svg viewBox="0 0 320 300" class="tool-svg dm-svg"></svg><div class="tool-cap dm-cap"></div></div>';
     var svg = host.querySelector(".dm-svg"), cap = host.querySelector(".dm-cap");
     function run() {
-      var a = +host.querySelector(".dm-a").value, b = +host.querySelector(".dm-b").value, n = Math.max(1, Math.min(24, parseInt(host.querySelector(".dm-n").value, 10) || 1));
+      var a = numIn(host, ".dm-a"), b = numIn(host, ".dm-b"), n = Math.max(1, Math.min(24, parseInt(host.querySelector(".dm-n").value, 10) || 1));
+      if (!isFinite(a) || !isFinite(b)) { cap.innerHTML = '<span class="tool-err">Fill in both parts of z.</span>'; svg.innerHTML = ""; return; }
       var pts = [{ re: 1, im: 0 }], z = { re: a, im: b }, cur = { re: 1, im: 0 };
       for (var k = 1; k <= n; k++) { cur = cmul(cur, z); pts.push(cur); }
+      if (!pts.every(function (p) { return isFinite(p.re) && isFinite(p.im); })) { cap.innerHTML = '<span class="tool-err">z<sup>' + n + '</sup> is too large to draw. Try a smaller z or a lower power.</span>'; svg.innerHTML = ""; return; }
       var mx = 1; pts.forEach(function (p) { mx = Math.max(mx, Math.abs(p.re), Math.abs(p.im)); }); mx *= 1.15;
       var cx = 160, cy = 150, sc = 130 / mx;
       var s = plotAxes(320, 300, cx, cy) + '<text x="310" y="145" class="gt">Re</text><text x="166" y="20" class="gt">Im</text>';
@@ -455,6 +484,7 @@
       pts.forEach(function (p, i) { s += '<circle cx="' + r2(cx + p.re * sc) + '" cy="' + r2(cy - p.im * sc) + '" r="' + (i === n ? 5 : 3.5) + '" class="' + (i === n ? "gd-gold" : "gd-acc") + '"/>'; });
       svg.innerHTML = s;
       var r = Math.hypot(a, b), th = Math.atan2(b, a) * 180 / Math.PI;
+      if (!r) { cap.innerHTML = "z = 0, so every power is 0 (and z has no argument)."; return; }
       cap.innerHTML = "z = r·(cos θ + i sin θ) with r = <b>" + r2(r) + "</b>, θ = <b>" + r2(th) + "°</b>. Then zⁿ = rⁿ(cos nθ + i sin nθ): magnitude " + (r > 1 ? "grows" : r < 1 ? "shrinks" : "stays fixed") + " and the angle steps by θ each power (gold = z<sup>" + n + "</sup>).";
     }
     host.querySelector(".dm-go").addEventListener("click", run); wireEnter(host, ".dm-a,.dm-b,.dm-n", run); run();
@@ -470,12 +500,19 @@
     function run() {
       var raw = host.querySelector(".fd-s").value.trim().split(/[\s,]+/).map(Number);
       if (raw.length < 2 || raw.length > 20 || raw.some(function (x) { return !isFinite(x); })) { out.innerHTML = '<div class="tool-err">Enter 2 to 20 numbers, e.g. <code>2 5 12 23</code>.</div>'; return; }
-      var rows = [raw], deg = -1;
-      while (rows[rows.length - 1].length > 1) { var prev = rows[rows.length - 1], nx = []; for (var i = 0; i + 1 < prev.length; i++) nx.push(prev[i + 1] - prev[i]); rows.push(nx); if (nx.every(function (v) { return v === nx[0]; }) && nx.length) { deg = rows.length - 1; break; } }
+      // Decimals carry binary rounding, so "constant" allows a difference far below the table's 3 decimals.
+      var same = function (u, v) { return Math.abs(u - v) <= 1e-9 * Math.max(1, Math.abs(u), Math.abs(v)); };
+      var flat = function (row) { return row.length >= 2 && row.every(function (v) { return same(v, row[0]); }); };
+      var rows = [raw], deg = flat(raw) ? 0 : -1;
+      while (deg < 0 && rows[rows.length - 1].length > 1) { var prev = rows[rows.length - 1], nx = []; for (var i = 0; i + 1 < prev.length; i++) nx.push(prev[i + 1] - prev[i]); rows.push(nx); if (flat(nx)) deg = rows.length - 1; }
       var html = '<div style="overflow-x:auto"><table class="tool-tbl" style="margin:0 auto">';
       rows.forEach(function (row, ri) { html += "<tr><td>" + (ri === 0 ? "seq" : "Δ" + (ri > 1 ? ri : "")) + "</td>" + row.map(function (v) { return "<td>" + (Math.round(v * 1000) / 1000) + "</td>"; }).join("") + "</tr>"; });
       html += "</table></div>";
-      var msg = deg >= 0 ? "Row Δ" + (deg > 1 ? deg : "") + " is constant → the sequence is a degree-<b>" + deg + "</b> polynomial in n." : "No constant row yet — add more terms, or it may not be polynomial.";
+      var lastRow = rows[rows.length - 1];
+      var msg = deg === 0 ? "The terms are all equal: a constant, degree-<b>0</b> polynomial."
+        : deg > 0 ? "Row Δ" + (deg > 1 ? deg : "") + " is constant across " + rows[deg].length + " entries, so these terms fit a degree-<b>" + deg + "</b> polynomial in n. That is a pattern in the terms given; it doesn&rsquo;t prove later terms follow it."
+        : lastRow.length === 1 ? "No row is constant before only one entry is left, which shows nothing: any " + raw.length + " numbers fit some polynomial of degree at most " + (raw.length - 1) + ". Add more terms, or the sequence may not be polynomial."
+        : "No constant row yet. Add more terms, or the sequence may not be polynomial.";
       out.innerHTML = html + '<div class="tool-cap">' + msg + "</div>";
     }
     host.querySelector(".fd-go").addEventListener("click", run); wireEnter(host, ".fd-s", run); run();
@@ -795,7 +832,7 @@
       '<div class="tool-out pc-out"></div></div>';
     var out = host.querySelector(".pc-out");
     function run() {
-      var n = parseInt(host.querySelector(".pc-n").value, 10), k = parseInt(host.querySelector(".pc-k").value, 10);
+      var n = intIn(host, ".pc-n"), k = intIn(host, ".pc-k");
       if (!(n >= 0) || !(k >= 0) || k > n || n > 1000) { out.innerHTML = '<div class="tool-err">Need 0 ≤ k ≤ n ≤ 1000.</div>'; return; }
       out.innerHTML =
         '<div class="tool-sub">' + K("P(" + n + "," + k + ")=\\frac{" + n + "!}{" + (n - k) + "!}=" + nPrBig(n, k)) + "</div>" +
@@ -813,7 +850,7 @@
       '<div class="tool-out sb-out"></div></div>';
     var out = host.querySelector(".sb-out");
     function run() {
-      var n = parseInt(host.querySelector(".sb-n").value, 10), k = parseInt(host.querySelector(".sb-k").value, 10);
+      var n = intIn(host, ".sb-n"), k = intIn(host, ".sb-k");
       if (!(n >= 0 && n <= 60) || !(k >= 1 && k <= 20)) { out.innerHTML = '<div class="tool-err">Use 0 to 60 items and 1 to 20 bins.</div>'; return; }
       // sample arrangement
       var counts = [], left = n; for (var i = 0; i < k; i++) { var c = i === k - 1 ? left : Math.floor(Math.random() * (left + 1)); counts.push(c); left -= c; }
@@ -877,6 +914,7 @@
       for (var i = 0; i < n; i++) for (var j = i + 1; j < n; j++) { var isEdge = (j === i + 1) || (i === 0 && j === n - 1); s += '<line x1="' + r2(P[i][0]) + '" y1="' + r2(P[i][1]) + '" x2="' + r2(P[j][0]) + '" y2="' + r2(P[j][1]) + '" class="' + (isEdge ? "gl-acc" : "gl-dash") + '"/>'; }
       P.forEach(function (p) { s += '<circle cx="' + r2(p[0]) + '" cy="' + r2(p[1]) + '" r="4" class="gd-acc"/>'; });
       svg.innerHTML = s;
+      if (n === 2) { cap.innerHTML = "Two people make <b>1</b> handshake, C(2,2) = 1. A polygon needs at least 3 vertices, so there are no sides or diagonals to count yet."; return; }
       cap.innerHTML = "All pairs (handshakes) = C(n,2) = <b>" + nCr(n, 2) + "</b>. Of these, n = " + n + " are sides (solid) and the rest are diagonals: n(n−3)/2 = <b>" + (n * (n - 3) / 2) + "</b> (dashed).";
     }
     host.querySelector(".hd-go").addEventListener("click", run); wireEnter(host, ".hd-n", run); run();
@@ -890,7 +928,7 @@
       '<div class="tool-out nd-out"></div></div>';
     var out = host.querySelector(".nd-out");
     function run() {
-      var n = parseInt(host.querySelector(".nd-n").value, 10);
+      var n = intIn(host, ".nd-n");
       if (!(n >= 1) || n > 1e12) { out.innerHTML = '<div class="tool-err">Enter an integer from 1 to 10¹².</div>'; return; }
       var f = factorize(n), tau = 1, sig = 1;
       f.forEach(function (pe) { tau *= (pe[1] + 1); sig *= (Math.pow(pe[0], pe[1] + 1) - 1) / (pe[0] - 1); });
@@ -909,7 +947,7 @@
       '<div class="tool-out et-out"></div></div>';
     var out = host.querySelector(".et-out");
     function run() {
-      var n = parseInt(host.querySelector(".et-n").value, 10);
+      var n = intIn(host, ".et-n");
       if (!(n >= 1) || n > 1e12) { out.innerHTML = '<div class="tool-err">Enter an integer from 1 to 10¹².</div>'; return; }
       var f = factorize(n), phi = n; f.forEach(function (pe) { phi = phi / pe[0] * (pe[0] - 1); });
       out.innerHTML =
@@ -927,13 +965,13 @@
       '<div class="tool-out py-out"></div></div>';
     var out = host.querySelector(".py-out");
     function run() {
-      var m = parseInt(host.querySelector(".py-m").value, 10), n = parseInt(host.querySelector(".py-n").value, 10);
+      var m = intIn(host, ".py-m"), n = intIn(host, ".py-n");
       if (!(m > n && n > 0) || m > 1e4) { out.innerHTML = '<div class="tool-err">Need m &gt; n &gt; 0 with m up to 10,000.</div>'; return; }
       var a = m * m - n * n, b = 2 * m * n, c = m * m + n * n;
       var prim = gcd2(m, n) === 1 && (m % 2 !== n % 2);
       out.innerHTML =
         '<div class="tool-sub">' + K("(m^2-n^2,\\ 2mn,\\ m^2+n^2) = (" + a + ",\\ " + b + ",\\ " + c + ")") + "</div>" +
-        '<div class="tool-cap">Check: ' + a + "² + " + b + "² = " + (a * a + b * b) + " = " + c + "² ✓. This triple is <b>" + (prim ? "primitive" : "not primitive") + "</b> (primitive ⟺ gcd(m,n)=1 and m, n have opposite parity).</div>";
+        '<div class="tool-cap">Check: ' + a + "² + " + b + "² = " + (BigInt(a) * BigInt(a) + BigInt(b) * BigInt(b)) + " = " + c + "²" + (BigInt(a) * BigInt(a) + BigInt(b) * BigInt(b) === BigInt(c) * BigInt(c) ? " ✓" : "") + ". This triple is <b>" + (prim ? "primitive" : "not primitive") + "</b> (primitive ⟺ gcd(m,n)=1 and m, n have opposite parity).</div>";
     }
     host.querySelector(".py-go").addEventListener("click", run); wireEnter(host, ".py-m,.py-n", run); run();
   } };
@@ -946,7 +984,7 @@
       '<div class="tool-out fl-out"></div></div>';
     var out = host.querySelector(".fl-out");
     function run() {
-      var a = parseInt(host.querySelector(".fl-a").value, 10), p = parseInt(host.querySelector(".fl-p").value, 10);
+      var a = intIn(host, ".fl-a"), p = intIn(host, ".fl-p");
       if (!(p >= 2 && p <= 1e9) || !isFinite(a)) { out.innerHTML = '<div class="tool-err">Enter an integer a and p from 2 to 10⁹.</div>'; return; }
       if (!isPrime(p)) { out.innerHTML = '<div class="tool-cap"><b>' + p + "</b> is not prime, so Fermat&rsquo;s little theorem need not hold. (Powers can still be explored with the “powers mod m” tool.)</div>"; return; }
       var r = modpow(a, p - 1, p), ra = modpow(a, p, p);
@@ -965,7 +1003,7 @@
       '<div class="tool-out lg-out"></div></div>';
     var out = host.querySelector(".lg-out");
     function run() {
-      var n = parseInt(host.querySelector(".lg-n").value, 10), p = parseInt(host.querySelector(".lg-p").value, 10);
+      var n = intIn(host, ".lg-n"), p = intIn(host, ".lg-p");
       if (!(n >= 0 && n <= 1e15) || !(p >= 2 && p <= 1e7)) { out.innerHTML = '<div class="tool-err">Need n from 0 to 10¹⁵ and a prime p up to 10⁷.</div>'; return; }
       if (!isPrime(p)) { out.innerHTML = '<div class="tool-err">p should be prime for Legendre&rsquo;s formula.</div>'; return; }
       var terms = [], sum = 0, pk = p; while (pk <= n) { var t = Math.floor(n / pk); terms.push("\\lfloor " + n + "/" + pk + "\\rfloor"); sum += t; pk *= p; }
@@ -985,14 +1023,18 @@
       '<div class="tool-out cr-out"></div></div>';
     var out = host.querySelector(".cr-out");
     function run() {
-      var a1 = parseInt(host.querySelector(".cr-a1").value, 10), m1 = parseInt(host.querySelector(".cr-m1").value, 10);
-      var a2 = parseInt(host.querySelector(".cr-a2").value, 10), m2 = parseInt(host.querySelector(".cr-m2").value, 10);
+      var a1 = intIn(host, ".cr-a1"), m1 = intIn(host, ".cr-m1");
+      var a2 = intIn(host, ".cr-a2"), m2 = intIn(host, ".cr-m2");
       if (!(m1 >= 1 && m1 <= 1e6) || !(m2 >= 1 && m2 <= 1e6) || !isFinite(a1) || !isFinite(a2)) { out.innerHTML = '<div class="tool-err">Enter integer remainders and moduli from 1 to 1,000,000.</div>'; return; }
       var g = egcd(m1, m2), G = g[0], diff = ((a2 - a1) % m2 + m2) % m2;
       if (diff % G !== 0) { out.innerHTML = '<div class="tool-cap">gcd(' + m1 + ", " + m2 + ") = " + G + " does not divide (a₂ − a₁) = " + (a2 - a1) + ", so <b>no solution</b> exists.</div>"; return; }
-      var lcm = m1 / G * m2, mm2 = m2 / G;
-      var t = ((g[1] % mm2) * ((diff / G) % mm2)) % mm2; t = (t + mm2) % mm2;
-      var x = (((a1 + m1 * t) % lcm) + lcm) % lcm;
+      // Exact arithmetic (BigInt): the products can pass 2^53 even when every input is small.
+      var B1 = BigInt(m1), B2 = BigInt(m2), BG = BigInt(G), L = B1 / BG * B2, M2 = B2 / BG;
+      var A1 = ((BigInt(a1) % B1) + B1) % B1, A2 = ((BigInt(a2) % B2) + B2) % B2;
+      var T = ((BigInt(g[1]) % M2) * ((BigInt(diff) / BG) % M2)) % M2; T = (T + M2) % M2;
+      var X = ((A1 + B1 * T) % L + L) % L;
+      if (X % B1 !== A1 || X % B2 !== A2) { out.innerHTML = '<div class="tool-err">Something went wrong solving these; the result didn&rsquo;t check.</div>'; return; }
+      var lcm = L.toString(), x = X.toString();
       out.innerHTML =
         '<div class="tool-sub">' + K("x \\equiv " + x + " \\pmod{" + lcm + "}") + "</div>" +
         '<div class="tool-cap">' + (G === 1 ? "The moduli are coprime, so there&rsquo;s a unique solution mod m₁m₂ = " + lcm + "." : "gcd = " + G + " divides the difference, so solutions exist mod lcm = " + lcm + ".") + " Smallest non-negative: <b>" + x + "</b>.</div>";
@@ -1009,7 +1051,7 @@
     var svg = host.querySelector(".rp-svg"), cap = host.querySelector(".rp-cap");
     function run() {
       var n = Math.max(3, Math.min(24, parseInt(host.querySelector(".rp-n").value, 10) || 3)), s = +host.querySelector(".rp-s").value;
-      if (!(s > 0)) { cap.innerHTML = '<span class="tool-err">Side length must be positive.</span>'; return; }
+      if (!(s > 0)) { cap.innerHTML = '<span class="tool-err">Side length must be positive.</span>'; svg.innerHTML = ""; return; }
       var apothem = s / (2 * Math.tan(Math.PI / n)), Rc = s / (2 * Math.sin(Math.PI / n));
       var area = n * s * apothem / 2, interior = (n - 2) * 180 / n;
       var cx = 150, cy = 120, Rp = 95, pts = [];
@@ -1051,16 +1093,16 @@
       '<svg viewBox="0 0 240 240" class="tool-svg ck-svg" style="max-width:260px"></svg><div class="tool-cap ck-cap"></div></div>';
     var svg = host.querySelector(".ck-svg"), cap = host.querySelector(".ck-cap");
     function run() {
-      var h = parseInt(host.querySelector(".ck-h").value, 10) % 12, m = parseInt(host.querySelector(".ck-m").value, 10);
-      if (!(h >= 0 && h <= 23) || !(m >= 0 && m < 60)) { cap.innerHTML = '<span class="tool-err">Enter a valid time.</span>'; return; }
-      var minAng = m * 6, hrAng = (h % 12) * 30 + m * 0.5;
-      var diff = Math.abs(hrAng - minAng); if (diff > 180) diff = 360 - diff;
+      var h = intIn(host, ".ck-h"), m = intIn(host, ".ck-m");
+      if (!(h >= 0 && h <= 23) || !(m >= 0 && m < 60)) { cap.innerHTML = '<span class="tool-err">Enter a time from 0:00 to 23:59.</span>'; svg.innerHTML = ""; return; }
+      var H = h % 12, minAng = m * 6, hrAng = H * 30 + m * 0.5;
+      var raw = Math.abs(hrAng - minAng), diff = raw > 180 ? 360 - raw : raw;
       var cx = 120, cy = 120, R = 100;
       function hand(angDeg, len, cls) { var a = (angDeg - 90) * Math.PI / 180; return '<line x1="' + cx + '" y1="' + cy + '" x2="' + r2(cx + len * Math.cos(a)) + '" y2="' + r2(cy + len * Math.sin(a)) + '" class="' + cls + '"/>'; }
       var ticks = ""; for (var t = 0; t < 12; t++) { var a = (t * 30 - 90) * Math.PI / 180; ticks += '<circle cx="' + r2(cx + 88 * Math.cos(a)) + '" cy="' + r2(cy + 88 * Math.sin(a)) + '" r="2.5" class="gd"/>'; }
       svg.innerHTML = '<circle cx="120" cy="120" r="100" class="gc"/>' + ticks +
         hand(hrAng, 55, "gl-acc") + hand(minAng, 82, "gl-gold") + '<circle cx="120" cy="120" r="3.5" class="gd-acc"/>';
-      cap.innerHTML = "Minute hand at 6°/min = " + r2(minAng) + "°; hour hand at 30°/hr + 0.5°/min = " + r2(hrAng) + "°. Angle between them = |30H − 5.5M| = <b>" + r2(diff) + "°</b> (hour hand in blue, minute in gold).";
+      cap.innerHTML = "Minute hand at 6°/min = " + r2(minAng) + "°; hour hand at 30°/hr + 0.5°/min = " + r2(hrAng) + "°. With H = " + H + " and M = " + m + ", |30H − 5.5M| = " + r2(raw) + "°" + (raw > 180 ? ", and the smaller angle is 360° − " + r2(raw) + "° = <b>" + r2(diff) + "°</b>" : " = <b>" + r2(diff) + "°</b>, the smaller angle") + " (hour hand in blue, minute in gold).";
     }
     host.querySelector(".ck-go").addEventListener("click", run); wireEnter(host, ".ck-h,.ck-m", run); run();
   } };
@@ -1073,7 +1115,7 @@
       '<div class="tool-out rd-out"></div></div>';
     var out = host.querySelector(".rd-out");
     function run() {
-      var p = parseInt(host.querySelector(".rd-p").value, 10), q = parseInt(host.querySelector(".rd-q").value, 10);
+      var p = intIn(host, ".rd-p"), q = intIn(host, ".rd-q");
       if (!isFinite(p) || Math.abs(p) > 1e12 || !(q > 0 && q <= 4000)) { out.innerHTML = '<div class="tool-err">Enter an integer numerator and a denominator from 1 to 4000.</div>'; return; }
       var neg = p < 0; p = Math.abs(p);
       var g = gcd2(p, q) || 1, pr = p / g, qr = q / g;
@@ -1089,12 +1131,14 @@
       var digits = "", r2v = rem, want = pre + (period || 0) + 2;
       for (var i = 0; i < Math.min(want, 400); i++) { r2v *= 10; digits += Math.floor(r2v / qr); r2v %= qr; }
       var head = digits.slice(0, pre), rep = period ? digits.slice(pre, pre + period) : "";
+      // A block longer than the 400 digits worked out is shown in part, without the bar.
+      var cut = period && pre + period > 400;
       var shown = (neg ? "−" : "") + whole + (head || rep ? "." : "") + head +
-        (rep ? '<span class="rd-bar">' + rep + "</span>" : "");
+        (rep ? (cut ? rep + "…" : '<span class="rd-bar">' + rep + "</span>") : "");
       var tex;
       if (!period) {
-        tex = "\\frac{" + pr + "}{" + qr + "} = " + (neg ? "-" : "") + (whole + (head ? "." + head : ""));
-      } else if (!pre) {
+        tex = (neg ? "-" : "") + "\\frac{" + pr + "}{" + qr + "} = " + (neg ? "-" : "") + (whole + (head ? "." + head : ""));
+      } else if (!pre && !cut) {
         tex = "0.\\overline{" + rep + "} = \\frac{" + rep + "}{" + new Array(period + 1).join("9") + "}";
       } else {
         tex = "\\text{pre-period } " + pre + ",\\ \\text{period } " + period;
@@ -1103,7 +1147,7 @@
         '<div class="tool-sub">' + (neg ? "-" : "") + p + "/" + q + (g > 1 ? " = " + (neg ? "-" : "") + pr + "/" + qr : "") + " = <b>" + shown + "</b></div>" +
         '<div class="tool-fact">' + K(tex) + "</div>" +
         '<div class="tool-cap">' + (period
-          ? "Denominator " + qr + " = 2<sup>" + a + "</sup>·5<sup>" + b + "</sup>·" + co + ". The 2s and 5s give <b>" + pre + "</b> non-repeating digit" + (pre === 1 ? "" : "s") + "; the coprime part " + co + " gives period <b>" + period + "</b> — the multiplicative order of 10 mod " + co + ", which always divides φ(" + co + ")."
+          ? (cut ? "The repeating block has " + period + " digits; the first " + (400 - pre) + " are shown. " : "") + "Denominator " + qr + " = 2<sup>" + a + "</sup>·5<sup>" + b + "</sup>·" + co + ". The 2s and 5s give <b>" + pre + "</b> non-repeating digit" + (pre === 1 ? "" : "s") + "; the coprime part " + co + " gives period <b>" + period + "</b> — the multiplicative order of 10 mod " + co + ", which always divides φ(" + co + ")."
           : "Denominator " + qr + " = 2<sup>" + a + "</sup>·5<sup>" + b + "</sup> has no prime other than 2 and 5, so the decimal <b>terminates</b> after max(" + a + ", " + b + ") = " + pre + " digits.") + "</div>";
     }
     host.querySelector(".rd-go").addEventListener("click", run); wireEnter(host, ".rd-p,.rd-q", run); run();
@@ -1155,7 +1199,7 @@
       '<div class="tool-out sd-out"></div></div>';
     var out = host.querySelector(".sd-out");
     function run() {
-      var n = parseInt(host.querySelector(".sd-n").value, 10);
+      var n = intIn(host, ".sd-n");
       if (!(n >= 1 && n <= 20000000)) { out.innerHTML = '<div class="tool-err">Enter an integer from 1 to 20,000,000.</div>'; return; }
       var f = factorize(n), d = 1, sig = 1, parts = [];
       f.forEach(function (pe) {
@@ -1193,8 +1237,8 @@
       var d = 120, t1 = d / a, t2 = d / b;
       out.innerHTML =
         '<div class="tool-fact">' + K("\\bar v = \\frac{2ab}{a+b} = \\frac{2\\cdot" + r2(a) + "\\cdot" + r2(b) + "}{" + r2(a + b) + "} = " + r2(harm)) + "</div>" +
-        '<div class="tool-sub">Average speed = <b>' + r2(harm) + "</b>, <i>not</i> " + r2(arith) + ".</div>" +
-        '<div class="tool-cap">Check with a ' + d + '-unit leg each way: total distance ' + (2 * d) + ", total time " + r2(t1) + " + " + r2(t2) + " = " + r2(t1 + t2) + ", so " + (2 * d) + "/" + r2(t1 + t2) + " = <b>" + r2(2 * d / (t1 + t2)) + "</b>. The slow leg takes longer, so it gets more weight — this is the <b>harmonic mean</b>, always ≤ the arithmetic mean " + r2(arith) + " (equal only when the speeds match). Equal <i>times</i> instead of equal distances would give the plain average.</div>";
+        (a === b ? '<div class="tool-sub">Average speed = <b>' + r2(harm) + "</b>: with equal speeds both averages are the same.</div>" : '<div class="tool-sub">Average speed = <b>' + r2(harm) + "</b>, <i>not</i> " + r2(arith) + ".</div>") +
+        '<div class="tool-cap">Check with a ' + d + '-unit leg each way: total distance ' + (2 * d) + ", total time " + r2(t1) + " + " + r2(t2) + " = " + r2(t1 + t2) + ", so " + (2 * d) + "/" + r2(t1 + t2) + " = <b>" + r2(2 * d / (t1 + t2)) + "</b>." + (a === b ? " Try two different speeds to see the averages split." : "") + " " + (a === b ? "In general the slower leg takes longer," : "The slow leg takes longer,") + " so it gets more weight — this is the <b>harmonic mean</b>, always ≤ the arithmetic mean " + r2(arith) + " (equal only when the speeds match). Equal <i>times</i> instead of equal distances would give the plain average.</div>";
     }
     host.querySelector(".as-go").addEventListener("click", run); wireEnter(host, ".as-a,.as-b", run); run();
   } };
@@ -1207,15 +1251,16 @@
       '<div class="tool-out ps-out"></div></div>';
     var out = host.querySelector(".ps-out");
     function run() {
-      var n = parseInt(host.querySelector(".ps-n").value, 10);
+      var n = intIn(host, ".ps-n");
       if (!(n >= 1 && n <= 100000)) { out.innerHTML = '<div class="tool-err">Enter n from 1 to 100000.</div>'; return; }
-      var s1 = n * (n + 1) / 2, s2 = n * (n + 1) * (2 * n + 1) / 6, s3 = s1 * s1;
-      var odd = n * n;
+      // Exact (BigInt): the cube sum passes 2^53 for n near 10^5.
+      var N = BigInt(n), s1 = N * (N + 1n) / 2n, s2 = N * (N + 1n) * (2n * N + 1n) / 6n, s3 = s1 * s1;
+      var odd = N * N;
       out.innerHTML =
         '<div class="tool-fact">' + K("\\sum_{k=1}^{" + n + "} k = \\frac{" + n + "\\cdot" + (n + 1) + "}{2} = " + s1) + "</div>" +
         '<div class="tool-fact">' + K("\\sum k^2 = \\frac{" + n + "\\cdot" + (n + 1) + "\\cdot" + (2 * n + 1) + "}{6} = " + s2) + "</div>" +
         '<div class="tool-fact">' + K("\\sum k^3 = \\left(\\frac{" + n + "\\cdot" + (n + 1) + "}{2}\\right)^{2} = " + s3) + "</div>" +
-        '<div class="tool-cap">The cube sum is the <b>square of the linear sum</b>: ' + s1 + "² = " + s3 + ". Also 1 + 3 + 5 + … + " + (2 * n - 1) + " = n² = <b>" + odd + "</b>, and the sum of the first " + n + " even numbers is n(n+1) = <b>" + n * (n + 1) + "</b>. Every one of these is a polynomial in n of degree one higher than the power — the reason finite differences pin them down.</div>";
+        '<div class="tool-cap">The cube sum is the <b>square of the linear sum</b>: ' + s1 + "² = " + s3 + ". Also 1 + 3 + 5 + … + " + (2 * n - 1) + " = n² = <b>" + odd + "</b>, and the sum of the first " + n + " even numbers is n(n+1) = <b>" + (N * (N + 1n)) + "</b>. Every one of these is a polynomial in n of degree one higher than the power — the reason finite differences pin them down.</div>";
     }
     host.querySelector(".ps-go").addEventListener("click", run); wireEnter(host, ".ps-n", run); run();
   } };
@@ -1232,12 +1277,15 @@
           se = parseFloat(host.querySelector(".by-se").value) / 100,
           sp = parseFloat(host.querySelector(".by-sp").value) / 100;
       if (!(pr >= 0 && pr <= 1 && se >= 0 && se <= 1 && sp >= 0 && sp <= 1)) { out.innerHTML = '<div class="tool-err">All three must be between 0 and 100%.</div>'; return; }
-      var tp = pr * se, fp = (1 - pr) * (1 - sp), post = tp / (tp + fp || 1);
+      var tp = pr * se, fp = (1 - pr) * (1 - sp);
+      if (tp + fp === 0) { out.innerHTML = '<div class="tool-sub">P(D | +) is <b>undefined</b>: with these numbers a positive test can never happen.</div>'; return; }
+      var post = tp / (tp + fp);
       var N = 100000, a = Math.round(N * tp), b = Math.round(N * fp);
+      var fr = function (x) { return x === 0 ? "0" : Math.abs(x) >= 0.001 ? "" + Math.round(x * 10000) / 10000 : x.toPrecision(3); };
       out.innerHTML =
-        '<div class="tool-fact">' + K("P(D\\mid +) = \\frac{P(+\\mid D)P(D)}{P(+\\mid D)P(D) + P(+\\mid \\neg D)P(\\neg D)} = \\frac{" + r2(tp * 1000) / 1000 + "}{" + Math.round((tp + fp) * 10000) / 10000 + "} = " + Math.round(post * 1000) / 10 + "\\%") + "</div>" +
+        '<div class="tool-fact">' + K("P(D\\mid +) = \\frac{P(+\\mid D)P(D)}{P(+\\mid D)P(D) + P(+\\mid \\neg D)P(\\neg D)} \\approx \\frac{" + fr(tp) + "}{" + fr(tp + fp) + "} \\approx " + Math.round(post * 1000) / 10 + "\\%") + "</div>" +
         '<div class="tool-sub">A positive test means only a <b>' + (Math.round(post * 1000) / 10) + "%</b> chance of actually having it.</div>" +
-        '<div class="tool-cap">Out of ' + N.toLocaleString() + " people: <b>" + a.toLocaleString() + "</b> true positives and <b>" + b.toLocaleString() + "</b> false positives, so " + a.toLocaleString() + " / " + (a + b).toLocaleString() + " = " + (Math.round(post * 1000) / 10) + "%. Counting whole people like this is usually faster on contests than the formula. Drag the base rate up and watch the answer swing — a rare condition drowns even a very accurate test in false positives.</div>";
+        (a + b === 0 ? '<div class="tool-cap">Positive tests are rarer than 1 in ' + N.toLocaleString() + ' here, so counting whole people doesn&rsquo;t help; the formula above gives the answer.</div>' : '<div class="tool-cap">Out of ' + N.toLocaleString() + " people: <b>" + a.toLocaleString() + "</b> true positives and <b>" + b.toLocaleString() + "</b> false positives, so " + a.toLocaleString() + " / " + (a + b).toLocaleString() + " = " + (Math.round(post * 1000) / 10) + "%. Counting whole people like this is usually faster on contests than the formula. Drag the base rate up and watch the answer swing — a rare condition drowns even a very accurate test in false positives.</div>");
     }
     host.querySelector(".by-go").addEventListener("click", run); wireEnter(host, ".by-pr,.by-se,.by-sp", run); run();
   } };
@@ -1250,7 +1298,7 @@
       '<div class="tool-out mi-out"></div></div>';
     var out = host.querySelector(".mi-out");
     function run() {
-      var a = parseInt(host.querySelector(".mi-a").value, 10), m = parseInt(host.querySelector(".mi-m").value, 10);
+      var a = intIn(host, ".mi-a"), m = intIn(host, ".mi-m");
       if (!isFinite(a) || !(m > 1 && m <= 1e15)) { out.innerHTML = '<div class="tool-err">Enter an integer a and a modulus m from 2 to 10¹⁵.</div>'; return; }
       var ar = ((a % m) + m) % m, g = gcd2(ar, m);
       if (g !== 1) {
@@ -1260,10 +1308,13 @@
       }
       var e = egcd(ar, m), inv = ((e[1] % m) + m) % m;
       var steps = [], x = ar, y = m;
-      while (y) { steps.push(x + " = " + Math.floor(x / y) + "·" + y + " + " + (x % y)); var t = x % y; x = y; y = t; if (steps.length > 12) break; }
+      while (y) { steps.push(x + " = " + Math.floor(x / y) + "·" + y + " + " + (x % y)); var t = x % y; x = y; y = t; }
+      // A long chain shows its first steps and its last one, with the count left out in between.
+      if (steps.length > 13) steps = steps.slice(0, 11).concat(["… " + (steps.length - 12) + " more steps …", steps[steps.length - 1]]);
+      var prod = BigInt(ar) * BigInt(inv), quo = prod / BigInt(m);
       out.innerHTML =
         '<div class="tool-sub">' + a + "<sup>−1</sup> ≡ <b>" + inv + "</b> (mod " + m + ")</div>" +
-        '<div class="tool-fact">' + K(ar + " \\cdot " + inv + " = " + (ar * inv) + " = " + Math.floor(ar * inv / m) + " \\cdot " + m + " + 1 \\equiv 1 \\pmod{" + m + "}") + "</div>" +
+        '<div class="tool-fact">' + K(ar + " \\cdot " + inv + " = " + prod + " = " + quo + " \\cdot " + m + " + 1 \\equiv 1 \\pmod{" + m + "}") + "</div>" +
         '<div class="tool-cap">Euclid downward: ' + steps.join(" &nbsp;·&nbsp; ") + '. Back-substituting gives Bézout ' + ar + "·(" + e[1] + ") + " + m + "·(" + e[2] + ") = 1; reducing the coefficient of a mod " + m + " gives <b>" + inv + "</b>." +
         (isPrime(m) ? " Since m = " + m + " is prime, Fermat also gives a<sup>−1</sup> ≡ a<sup>m−2</sup> = " + ar + "<sup>" + (m - 2) + "</sup> ≡ " + modpow(ar, m - 2, m) + "." : "") + "</div>";
     }
@@ -1297,8 +1348,8 @@
         '<text x="' + r2(p[0] + 10) + '" y="' + r2(p[1] - 8) + '" class="gt-acc">z</text>' +
         '<text x="' + r2(pc[0] + 10) + '" y="' + r2(pc[1] + 14) + '" class="gt-gold">z̄</text>' +
         '<text x="296" y="152" class="gt">Re</text><text x="166" y="24" class="gt">Im</text>';
-      var th = Math.atan2(z.im, z.re) * 180 / Math.PI;
-      cap.innerHTML = "z = <b>" + r2(z.re) + (z.im < 0 ? " − " : " + ") + Math.abs(r2(z.im)) + "i</b>, conjugate z̄ = " + r2(z.re) + (z.im < 0 ? " + " : " − ") + Math.abs(r2(z.im)) + "i (the mirror across the real axis). |z| = √(" + r2(z.re) + "² + " + r2(z.im) + "²) = <b>" + r2(r) + "</b>, and z·z̄ = |z|² = <b>" + r2(r * r) + "</b> — always a real number, which is why you multiply by the conjugate to clear a complex denominator. Argument ≈ " + r2(th) + "°; multiplying by i rotates z a quarter turn counterclockwise, so i⁴ = 1 and the powers of i cycle 1, i, −1, −i.";
+      var th = Math.atan2(z.im, z.re) * 180 / Math.PI, argText = r ? "Argument ≈ " + r2(th) + "°" : "z = 0 has no argument";
+      cap.innerHTML = "z = <b>" + r2(z.re) + (z.im < 0 ? " − " : " + ") + Math.abs(r2(z.im)) + "i</b>, conjugate z̄ = " + r2(z.re) + (z.im < 0 ? " + " : " − ") + Math.abs(r2(z.im)) + "i (the mirror across the real axis). |z| = √(" + r2(z.re) + "² + " + r2(z.im) + "²) = <b>" + r2(r) + "</b>, and z·z̄ = |z|² = <b>" + r2(r * r) + "</b> — always a real number, which is why you multiply by the conjugate to clear a complex denominator. " + argText + "; multiplying by i rotates z a quarter turn counterclockwise, so i⁴ = 1 and the powers of i cycle 1, i, −1, −i.";
     }
     function setFrom(e) {
       var b = svg.getBoundingClientRect(), t = (e.touches && e.touches[0]) || e;
@@ -1310,6 +1361,10 @@
     svg.addEventListener("pointerdown", function (e) { down = true; try { svg.setPointerCapture(e.pointerId); } catch (_) {} setFrom(e); e.preventDefault(); });
     svg.addEventListener("pointermove", function (e) { if (down) setFrom(e); });
     svg.addEventListener("pointerup", function (e) { down = false; try { svg.releasePointerCapture(e.pointerId); } catch (_) {} });
+    // A drag the system interrupts (a touch gesture, a lost capture) ends here too, so a later
+    // pointer doesn't keep moving z without a new press.
+    svg.addEventListener("pointercancel", function () { down = false; });
+    svg.addEventListener("lostpointercapture", function () { down = false; });
     draw();
   } };
 

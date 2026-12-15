@@ -1432,6 +1432,11 @@
       return { type: "space", name: "practice", practiceMode: m[1], practiceId: m[2], similarTo: m[1] === "topic" ? m[3] : undefined };
     }
     if (location.hash === "#/practice/contests") return { type: "space", name: "practice", practiceAnchor: "pr-contests" };
+    // A contest page's Mock this paper link names its paper in the address (audit item 178), so a
+    // new tab, a copied link or Back opens the mock form with that paper chosen.
+    m = location.hash.match(/^#\/practice\/mock\/([^/]+)$/);
+    if (m) { let label = null; try { label = decodeURIComponent(m[1]); } catch (e) {}
+      return { type: "space", name: "practice", practiceAnchor: "pr-mock", mockPreset: label }; }
     if (location.hash === "#/arena") return { type: "space", name: "arena" };
     const arenaSession = /^#\/arena\/session(?:\/([1-9]\d*))?$/.exec(location.hash);
     if (arenaSession) return { type: "space", name: "arena", playing: true, index: Number(arenaSession[1] || 1) - 1 };
@@ -1491,8 +1496,15 @@
   // installs kept a bare "mq-stars" array — migrate it into the Starred list.
   let lists;
   function loadLists() {
-    try { lists = JSON.parse(localStorage.getItem("mq-lists") || "null"); } catch (e) { lists = null; }
+    let raw = null;
+    try { raw = localStorage.getItem("mq-lists"); lists = JSON.parse(raw || "null"); } catch (e) { lists = null; }
     if (!lists || !Array.isArray(lists.items)) {
+      // Saved lists that can't be read are copied aside once before a fresh record replaces them,
+      // and a note says so (audit item 107); missing lists are simply started.
+      if (raw) {
+        try { if (localStorage.getItem("mq-lists-unreadable") == null) localStorage.setItem("mq-lists-unreadable", raw); } catch (e) {}
+        setTimeout(() => toast("Your saved lists couldn't be read, so they start fresh. The old record is kept in this browser under mq-lists-unreadable.", 8000), 600);
+      }
       let migrated = [];
       try { migrated = JSON.parse(localStorage.getItem("mq-stars") || "[]"); } catch (e) { migrated = []; }
       lists = { items: [{ id: "starred", name: "Starred", ids: migrated, builtin: true }] };
@@ -4152,7 +4164,8 @@
       else if (act.dataset.pt === "permalink") {
         const url = location.href.split("#")[0] + "#/f/" + entry.formula.id;
         const done = () => toast("Link copied.");
-        try { navigator.clipboard.writeText(url).then(done, () => toast(url)); } catch (err) { toast(url); }
+        // The shared copy (with its fallback for plain-http servers); the address itself is shown if both fail.
+        copyText(url).then(done, () => toast(url, 8000));
       }
     });
   }
@@ -4280,6 +4293,7 @@
       try {
         tool.mount(host);
         addWidgetIntro(host, f.id);
+        nameToolFields(host);
         decorateNumberInputs(host);
       } catch (error) { console.warn("Could not mount widget", f.id, error); }
     };
@@ -4422,8 +4436,7 @@
     else if (what === "link") {
       const url = location.href;
       const done = () => toast("Link copied");
-      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, () => toast("Copy failed", 6000));
-      else toast("Copy failed", 6000);
+      copyText(url).then(done, () => toast(url, 8000));
     }
   });
   document.addEventListener("click", e => {
@@ -4575,6 +4588,25 @@
 
   // Replace the browser's default (light) number-input spinner with themed ▲▼ arrows
   // that sit inside the field, so they match the dark UI instead of standing out.
+  // A tool's fields sit in prose ("a = [ ] mod [ ]"): a field with no label of its own is named
+  // by the words just before it, so a screen reader says "a" or "mod" rather than "edit text".
+  // The tool's title is added when those words are a single symbol, to give it context.
+  function nameToolFields(root) {
+    root.querySelectorAll("input:not([type=checkbox]):not([type=radio]):not([type=hidden]), select").forEach(el => {
+      if (el.hasAttribute("aria-label") || el.hasAttribute("aria-labelledby") || el.closest("label") || (el.id && root.querySelector(`label[for="${CSS.escape(el.id)}"]`))) return;
+      let words = "", n = el.previousSibling;
+      while (n && !words) {
+        if (n.nodeType === 3) words = n.textContent;
+        else if (n.nodeType === 1 && !n.matches("input, select, button")) words = n.textContent;
+        else break;
+        words = words.replace(/[=∈\[\](),:+·×]/g, " ").replace(/\s+/g, " ").trim();
+        n = n.previousSibling;
+      }
+      if (!words) return;
+      const title = el.closest(".tool")?.querySelector(".tool-title")?.textContent.trim();
+      el.setAttribute("aria-label", words.length <= 3 && title ? `${words} (${title})` : words);
+    });
+  }
   function decorateNumberInputs(root) {
     if (!root) return;
     var inputs = root.querySelectorAll('input[type="number"]:not([data-stepped])');
@@ -5115,7 +5147,9 @@
   // ---------- Export and import progress (Settings -> Your progress) ----------
   // Version 1 uses the same portable keys for both browser storage systems.
   const PROGRESS_FORMAT = "competition-math-reference/progress", PROGRESS_VERSION = 1;
-  const PROGRESS_KEYS = ["mq-settings", "mq-lists", "mq-recent", "theme", "mq-flashcards", "mq-flashcards-prefs", "mq-quiz-misses", "mq-learn", "mq-learn2", "mq-practice-sets", activity.KEY, window.Arena.KEY];
+  const PROGRESS_KEYS = ["mq-settings", "mq-lists", "mq-recent", "theme", "mq-flashcards", "mq-flashcards-prefs", "mq-quiz-misses", "mq-learn", "mq-learn2", "mq-practice-sets",
+    // Practice's contest choices and mock options travel with a backup too (audit item 141).
+    "mq-practice-off", "mq-mock-sources-off", "mq-mock-same-format", "mq-mock-options", activity.KEY, window.Arena.KEY];
   const studyStore = window.StudyStorage;
   const studyKeys = new Set([activity.KEY, window.Arena.KEY]);
   async function exportProgress() {
@@ -5173,8 +5207,8 @@
         // automatic grouping. A list already here keeps its own; one with none takes the file's
         // (owner, 2026-11-08), so restoring a backup onto a device with the list loses nothing.
         const sections = key => Array.isArray(l[key]) ? l[key].filter(sec => sec && Array.isArray(sec.ids)).map(sec => ({
-          title: String(sec.title || "").slice(0, 80), note: String(sec.note || "").slice(0, 300),
-          ids: sec.ids.filter(id => typeof id === "string" && ids.includes(id)) })) : null;
+          title: String(sec.title || "").slice(0, 80), note: String(sec.note || "").slice(0, 2000),
+          ids: [...new Set(sec.ids.filter(id => typeof id === "string" && ids.includes(id)))] })) : null;
         const takeGrouping = item => {
           const has = key => Array.isArray(item[key]) && item[key].length;
           if (!has("customSections") && !has("customOff")) {
@@ -6240,7 +6274,7 @@
       submit.textContent=mode==='paper'?(paper?.minutes?'Start mock':'Start paper'):'Generate mock';submit.disabled=busy||(mode==='paper'?!paper:pool.length<f.count);
       if(!busy&&clearStatus){
         status.textContent=mode==='generated'?`${pool.length.toLocaleString()} eligible questions in the selected contests.${pool.length<f.count?` Choose more contests to reach ${f.count} questions.`:''}`:'';
-        if(model&&pool.length>=f.count&&model.targets.some(t=>!pool.some(p=>Math.abs(p.elo-t)<=350)))status.textContent+=' The selected sources do not cover the full target difficulty; the closest available questions will be used.';
+        if(model&&pool.length>=f.count&&model.targets.some(t=>!pool.some(p=>Math.abs(p.elo-t-(Number(adv.difficulty)||0))<=350)))status.textContent+=' The selected sources do not cover the full target difficulty; the closest available questions will be used.';
       }
     }
     advBox.addEventListener('click',e=>{
@@ -6283,19 +6317,14 @@
         topicPracticeSet=practiceSessions.createMock(label,plan.problems.map(p=>p.slug),mock);markPaperProblems(topicPracticeSet,plan.problems);savePractice();location.hash='#/practice/set/'+topicPracticeSet.id;
       }catch(err){status.textContent=err.message;}finally{busy=false;form.querySelector('fieldset').disabled=false;update(false);}
     });
-    const preset = mockPreset && papersByLabel.get(mockPreset.toLowerCase());
+    const wanted = getRoute().mockPreset;
+    const preset = wanted && papersByLabel.get(wanted.toLowerCase());
     if (preset) {
       if (window.MockContests.formats[preset.family]) setFamily(preset.family);
       input.value = preset.label; update();
       setTimeout(() => { if (submit.isConnected) submit.focus({ preventScroll: true }); }, 0);
     } else setFamily(family);
-    mockPreset = null;
   }
-  let mockPreset = null;
-  document.addEventListener("click", e => {
-    const a = e.target.closest("a[data-mock-preset]");
-    if (a) mockPreset = a.dataset.mockPreset;
-  }, true);
   let topicPracticeSet = null, practiceSaveTimer = 0, practiceSaveFailed = false;
   function schedulePracticeSave() { clearTimeout(practiceSaveTimer); practiceSaveTimer = setTimeout(savePractice, 120); }
   function savePractice() {
@@ -6876,7 +6905,7 @@
     const mock = isMock(set), score = mockScore(set);
     const gradedTotal = practiceAnswerableSlugs(set).length;
     const stats = [[practiceCorrectFraction(counts.Correct, gradedTotal), 'Correct'], [counts.Incorrect, 'Incorrect'], [counts.Unanswered, 'Unanswered']];
-    if (score) stats.unshift([score.points+'/'+score.max,counts['Check yourself']?'Score so far':'Mock score']);
+    if (score) stats.unshift([score.points+'/'+score.max,counts['Check yourself']||counts['Answer unavailable']?'Score so far':'Mock score']);
     else if (!mock && gradedTotal) stats.splice(1, 0, [Math.round(100 * counts.Correct / gradedTotal) + '%', 'Score']);
     const rows = outcomes.map(([slug, result], i) => {
         const p = PROBLEM_BY_SLUG[slug];
@@ -6920,6 +6949,12 @@
     const finished = set.status === 'finished';
     if (finished && !practiceReview) { renderPracticeResults(set); return; }
     if (finished && practiceReviewIndex != null && set.slugs[practiceReviewIndex]) set.current = practiceReviewIndex;
+    // A review number past the set (or 0) shows the problem it was on, and the address names that
+    // problem instead of the missing one (audit item 132).
+    else if (finished && practiceReviewIndex != null) {
+      if (!set.slugs[set.current]) set.current = 0;
+      history.replaceState(history.state, "", `#/practice/set/${id}/review/${set.current + 1}`);
+    }
     const pair = practiceSessions.pairWindow(set);
     const canNavigate = index => index >= (pair?.start ?? 0) && index < (pair?.end ?? set.slugs.length);
     if (pair && !canNavigate(set.current)) set.current = pair.start;
@@ -7129,9 +7164,12 @@
     const paper = problems.filter(paperProblem);
     if (paper.length) set.selfCheck = Object.fromEntries(paper.map(p => [p.slug, true]));
   }
+  // A damaged Practice record leaves Arena's "seen before" list without it rather than stopping Arena.
   function answeredPracticeSlugs() {
-    return practiceSessions.read(localStorage).flatMap(set =>
-      Object.keys(set.answers).filter(slug => set.answers[slug]));
+    try {
+      return practiceSessions.read(localStorage).flatMap(set =>
+        Object.keys(set.answers).filter(slug => set.answers[slug]));
+    } catch (error) { return []; }
   }
 
   async function drawPracticeProblems(pool, requested, form) {
@@ -7443,6 +7481,10 @@
   }
   // Cross-tab updates to a draft alone can leave the active text input mounted.
   window.addEventListener("storage", event => {
+    // Another tab saved textbook progress: read it afresh before this tab next saves, so the two
+    // don't write over each other's answers (audit item 126). While this tab has a note still
+    // waiting to be written, its own copy is kept so the note isn't lost.
+    if (event.key === "mq-learn" && !learnNotesTimer) { learnProg = null; learnProgOk = true; }
     if (event.key === practiceSessions.KEY || event.key === activity.KEY || event.key === window.Arena.KEY) notifyStudyUpdate();
     if (event.key !== window.Arena.KEY || !/^#\/arena(?:\/session(?:\/\d+)?)?$/.test(location.hash)) return;
     try {
@@ -7479,7 +7521,10 @@
         ...answeredPracticeSlugs()],
       history: arenaState => activity.history({arenaState, kind:"problem", practiceMistakes: state.mockStudy === "on" || state.setStudy === "on"}), practiceLink: topicPracticeLink,
       includeStudyEvent: event => event.source === "practice" && studyEventIncluded(event), reviewHash: studyReviewHash,
-      didRender: () => { markSpaceSection(); updatePageTitle(getRoute()); },
+      // Arena draws after its saved history loads, so the heading focused on arrival may be gone;
+      // focus moves to the new page's heading only when it was lost (audit item 179).
+      didRender: () => { markSpaceSection(); updatePageTitle(getRoute());
+        if (!document.activeElement || document.activeElement === document.body) window.AppAccessibility.focusMain(); },
       studyLink: (id, missedSlug) => {
         const codes = window.MATH_LESSON_LINKS.topic[id] || [];
         const focused = codes.find(code => !/^(Introduction|Summary)$/i.test(lessonLocations.get(code)?.l.title));
@@ -7688,7 +7733,7 @@
   // Progress lives in one localStorage key, "mq-learn", which Export and Import carry
   // (PROGRESS_KEYS). Reading a lesson, answering a check and working a problem are kept apart,
   // and a solution that was shown never counts as solved.
-  let learnProg = null, learnProgOk = true;
+  let learnProg = null, learnProgOk = true, learnProgWarned = false;
   function learnProgress() {
     if (learnProg) return learnProg;
     let v = null;
@@ -7700,7 +7745,8 @@
   // A value that could not be read is never overwritten, so a stored file this version does not
   // understand survives until the reader exports it.
   function saveLearn() {
-    if (!learnProgOk) return;
+    // Said once, so answers and notes don't look saved when they aren't (audit item 125).
+    if (!learnProgOk) { if (!learnProgWarned) { learnProgWarned = true; toast("Your saved progress in the live textbooks couldn't be read, so new answers and notes there aren't being saved. The old record is kept.", 8000); } return; }
     try { localStorage.setItem("mq-learn", JSON.stringify(learnProg)); } catch (e) { storageFailed(); }
   }
 
@@ -8207,6 +8253,10 @@
   function renderLearnBook(b) {
     noteRecent("b:" + b.id);
     const start = (() => {
+      // Each book keeps its own place (lastBy), so opening another book doesn't move this one's
+      // Continue back to the start; the newest lesson overall still serves the front page.
+      const own = learnProgress().lastBy?.[b.id], mine = own && learnLessonByCode(own);
+      if (mine && mine.b === b && learnLessonSummary(mine.c, mine.l)) return Object.assign({ again: true }, mine);
       const k = learnContinue();
       return k && k.b === b ? k : (() => { for (const c of b.chapters) for (const l of c.lessons) if (learnLessonSummary(c, l)) return { b, c, l }; return null; })();
     })();
@@ -8258,6 +8308,7 @@
       if (!learnProgOk) { toast("Your progress couldn't be read, so nothing was reset.", 6000); return; }
       Object.keys(p.checks).forEach(k => { if (codes.has(k.split("#")[0])) delete p.checks[k]; });
       if (p.last && codes.has(p.last)) delete p.last;
+      if (p.lastBy) delete p.lastBy[b.id];
       saveLearn();
       if (location.hash === learnHash(b)) renderLearnBook(b);
       toast(`${escapeAttr(b.title)} is reset.`);
@@ -8321,11 +8372,12 @@ The book remembers the last lesson you opened, in this browser, and the contents
   // by habit (anything with a backslash) is left as it is; the grammar reads it.
   const mkShow = s => /\\/.test(s) ? s : s.replace(/\*\*/g, "^").replace(/sqrt/gi, "√").replace(/cbrt/gi, "∛").replace(/pi/gi, "π")
     .replace(/[*·]/g, "×").replace(/\//g, "÷").replace(/[-–]/g, "−");
-  function mathKeyboardHtml(value) {
+  // `name` tells one box from another for a screen reader ("Check 3"), since every box looks alike.
+  function mathKeyboardHtml(value, name) {
     return `<div class="mk">
         <div class="mk-row">
-          <input class="mk-input" type="text" inputmode="none" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" aria-label="Your answer" placeholder="Your answer" maxlength="120" value="${escapeAttr(mkShow(value || ""))}">
-          <button type="button" class="hp-btn mk-submit">Check</button>
+          <input class="mk-input" type="text" inputmode="none" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" aria-label="${name ? `Your answer to ${name}` : "Your answer"}" placeholder="Your answer" maxlength="120" value="${escapeAttr(mkShow(value || ""))}">
+          <button type="button" class="hp-btn mk-submit"${name ? ` aria-label="Check your answer to ${name}"` : ""}>Check</button>
         </div>
         <div class="mk-pop">
           <div class="mk-top"><div class="mk-preview" aria-live="polite"></div><button type="button" class="mk-key mk-clear" data-mk="clear">Clear</button></div>
@@ -8342,9 +8394,12 @@ The book remembers the last lesson you opened, in this browser, and the contents
     out.classList.remove("mk-note");
     if (!plain) { out.textContent = ""; return; }
     try {
-      const tex = window.LearnAnswer.toTex(window.LearnAnswer.closeOpen(plain));
+      const closed = window.LearnAnswer.closeOpen(plain), tex = window.LearnAnswer.toTex(closed);
       if (window.katex) window.katex.render(tex, out, { throwOnError: false, displayMode: false });
       else out.textContent = tex;
+      // The preview closes an open bracket so it can be drawn while typing, but Check reads only
+      // what was typed, so the preview says the bracket still needs closing (audit item 129).
+      if (closed !== plain) out.insertAdjacentHTML("beforeend", ' <span class="mk-open-note">(close the bracket before Check)</span>');
     } catch (e) {
       out.classList.add("mk-note");
       out.textContent = /^Something is missing after|stops too soon|needs a number after/.test(e.message) ? "…" : e.message;
@@ -8383,8 +8438,8 @@ The book remembers the last lesson you opened, in this browser, and the contents
     const key = l.code + "#" + n, saved = learnProgress().checks[key];
     return `<div class="lc-check" data-check="${escapeAttr(key)}" id="check-${n}">
         <div class="lc-q"><span class="lc-n">Check ${n}</span> ${ch.q}</div>
-        ${mathKeyboardHtml(saved ? saved.a : "")}
-        <div class="lc-result" hidden></div>
+        ${mathKeyboardHtml(saved ? saved.a : "", "Check " + n)}
+        <div class="lc-result" aria-live="polite" hidden></div>
       </div>`;
   }
   function learnCheckResult(el, ch, ok) {
@@ -8429,7 +8484,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
   }
   async function showLearnSolution(li) {
     const p = PROBLEM_BY_SLUG[li.dataset.slug], sol = li.querySelector(".lp-sol");
-    if (!p || !sol) return;
+    if (!p || !sol) return false;
     const pending = solutionRequirements([p.year]);
     if (pending.length) {
       const button = li.querySelector(".lp-show");
@@ -8440,9 +8495,9 @@ The book remembers the last lesson you opened, in this browser, and the contents
           sol.hidden = false;
           sol.textContent = "The solution could not load. Try Show Solution again.";
         }
-        return;
+        return false;
       } finally { if (button) button.disabled = false; }
-      if (!li.isConnected) return;
+      if (!li.isConnected) return false;
     }
     const n = (li.querySelector(".lp-prob-n")?.textContent || "").trim().replace(/\.$/, "");
     sol.innerHTML = learnSolutionHtml(p, /^\d+$/.test(n) ? "Problem " + n : n || refShort(p.ref));
@@ -8450,6 +8505,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
     const btn = li.querySelector(".lp-show");
     if (btn) { btn.textContent = "Hide Solution"; btn.classList.add("is-open"); }
     renderMath(li);
+    return true;
   }
 
   // The lesson: its explanation all in one piece (the write-up format, §2), then its own problems,
@@ -8644,7 +8700,9 @@ The book remembers the last lesson you opened, in this browser, and the contents
     }
     learnBookShell(b, c, isReview ? (end || "review") : l, main);
     if (l && d && c.kind !== "reference") { noteRecent("l:" + l.code); const prog = learnProgress(); if (prog.last !== l.code) {
-      prog.last = l.code; saveLearn();
+      prog.last = l.code;
+      if (!prog.lastBy || typeof prog.lastBy !== "object") prog.lastBy = {};
+      prog.lastBy[b.id] = l.code; saveLearn();
       activity.record("learn", "exposure", l.code, "opened", "lesson");
     } }
     $content.querySelectorAll(".lp-prob").forEach(li => {
@@ -8685,10 +8743,14 @@ The book remembers the last lesson you opened, in this browser, and the contents
         return;
       }
       if (!notes.trim()) return;
-      prog.problems[li.dataset.slug] = { notes, shown: true };
-      activity.record("learn", "exposure", li.dataset.slug, "solution-shown", "problem");
-      saveLearn();
-      showLearnSolution(li);
+      // The solution counts as seen only once it is on the screen; a failed load records nothing.
+      showLearnSolution(li).then(shown => {
+        if (!shown) return;
+        const now = learnProgress(), text = li.querySelector(".lp-notes")?.value ?? notes;
+        now.problems[li.dataset.slug] = { notes: text, shown: true };
+        activity.record("learn", "exposure", li.dataset.slug, "solution-shown", "problem");
+        saveLearn();
+      });
       return;
     }
     if (e.target.closest(".lp-drawer-close")) { closeLearnDrawer(); return; }
@@ -8748,14 +8810,18 @@ The book remembers the last lesson you opened, in this browser, and the contents
     const li = notes.closest(".lp-prob");
     const btn = li.querySelector(".lp-show");
     btn.disabled = !notes.value.trim() && !btn.classList.contains("is-open");
+    // The note goes into the record at once and only the write waits, so typing in a second
+    // problem can't drop the first one's note, and leaving the page writes what's pending.
+    const prog = learnProgress(), cur = prog.problems[li.dataset.slug] || {};
+    if (!notes.value.trim() && !cur.shown) delete prog.problems[li.dataset.slug];
+    else prog.problems[li.dataset.slug] = Object.assign(cur, { notes: notes.value });
     clearTimeout(learnNotesTimer);
-    learnNotesTimer = setTimeout(() => {
-      const prog = learnProgress(), cur = prog.problems[li.dataset.slug] || {};
-      if (!notes.value.trim() && !cur.shown) delete prog.problems[li.dataset.slug];
-      else prog.problems[li.dataset.slug] = Object.assign(cur, { notes: notes.value });
-      saveLearn();
-    }, 400);
+    learnNotesTimer = setTimeout(flushLearnNotes, 400);
   });
+  function flushLearnNotes() { if (!learnNotesTimer) return; clearTimeout(learnNotesTimer); learnNotesTimer = 0; saveLearn(); }
+  addEventListener("pagehide", flushLearnNotes);
+  addEventListener("hashchange", flushLearnNotes);
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") flushLearnNotes(); });
   $content.addEventListener("keydown", e => {
     const input = e.target.closest(".lesson-page .mk-input");
     if (input && e.key === "Enter") { e.preventDefault(); learnSubmitCheck(input.closest(".lc-check")); }
@@ -8800,7 +8866,8 @@ The book remembers the last lesson you opened, in this browser, and the contents
     return archiveSearch ||= window.ProblemSearch.build(PROBLEM_DB, id => BY_ID[id].formula.name);
   }
   function problemMatches(query) {
-    const tokens = wordsOf(query.toLowerCase()).filter(t => t.length >= 2 && !/^(the|of|and|a|an|in|on|to|for)$/.test(t));
+    // Each word counts once, so repeating a word doesn't change the ranking or how many must match.
+    const tokens = [...new Set(wordsOf(query.toLowerCase()).filter(t => t.length >= 2 && !/^(the|of|and|a|an|in|on|to|for)$/.test(t)))];
     return problemSearch().matches(tokens);
   }
 
@@ -10223,9 +10290,13 @@ The book remembers the last lesson you opened, in this browser, and the contents
     const from = +grip.dataset.geHandle, row = rows[from];
     const step = rows.length > 1 ? rows[1].offsetTop - rows[0].offsetTop : row.offsetHeight;
     const centers = rows.map(r => r.offsetTop + r.offsetHeight / 2);
-    const startY = e.clientY;
+    const startY = e.clientY, pointer = e.pointerId;
+    // The reorder is bound to this editor and this section (audit item 176): if the editor closes
+    // or another list opens before the row settles, nothing is changed.
+    const editor = groupEdit, list = geList(), moving = list && list.customSections && list.customSections[from];
     let moved = false, to = from;
     const move = ev => {
+      if (ev.pointerId !== pointer) return;
       const dy = ev.clientY - startY;
       if (!moved && Math.abs(dy) < 3) return;
       if (!moved) {
@@ -10248,17 +10319,21 @@ The book remembers the last lesson you opened, in this browser, and the contents
         if (r !== row) r.style.transform = shift ? `translateY(${shift}px)` : "";
       });
     };
-    const up = () => {
+    const up = ev => {
+      if (ev.pointerId !== pointer) return;
       document.removeEventListener("pointermove", move);
       document.removeEventListener("pointerup", up);
       document.removeEventListener("pointercancel", up);
       document.body.classList.remove("ge-dragging");
       geEndGesture();
       if (!moved) { grip.focus(); return; }
+      // A drag the browser or system cancels changes nothing (audit item 175): the rows go back.
+      if (ev.type === "pointercancel") { geRefresh(); return; }
       // Settle into the slot, then save the new order.
       row.style.transition = "transform 120ms ease";
       row.style.transform = `translateY(${(to - from) * step}px)`;
       setTimeout(() => {
+        if (groupEdit !== editor || geList() !== list || !list.customSections || list.customSections[from] !== moving) return;
         if (to !== from) geChange(l => { const [sec] = l.customSections.splice(from, 1); l.customSections.splice(to, 0, sec); });
         else geRefresh();
       }, 125);
@@ -10277,7 +10352,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
     if (!chip || !chip.closest(".ge")) return;
     const id = chip.dataset.geChip;
     const moving = groupEdit.selected.has(id) ? [...groupEdit.selected] : [id];
-    const sx = e.clientX, sy = e.clientY, scroll = geScroller();
+    const sx = e.clientX, sy = e.clientY, scroll = geScroller(), pointer = e.pointerId;
     // Where on the card it was grabbed: the floating copy keeps that point under the pointer.
     const grab = chip.getBoundingClientRect(), ox = sx - grab.left, oy = sy - grab.top;
     let ghost = null, holder = null, target = null;
@@ -10320,6 +10395,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
       });
     };
     const move = ev => {
+      if (ev.pointerId !== pointer) return;
       scroll.y = ev.clientY;
       if (!geDrag.on) {
         if (Math.hypot(ev.clientX - sx, ev.clientY - sy) < 6) return;
@@ -10346,7 +10422,8 @@ The book remembers the last lesson you opened, in this browser, and the contents
       target = findTarget(ev.clientX, ev.clientY);
       place(target);
     };
-    const up = () => {
+    const up = ev => {
+      if (ev.pointerId !== pointer) return;
       document.removeEventListener("pointermove", move);
       document.removeEventListener("pointerup", up);
       document.removeEventListener("pointercancel", up);
@@ -10356,7 +10433,8 @@ The book remembers the last lesson you opened, in this browser, and the contents
       scroll.stop();
       document.body.classList.remove("ge-dragging");
       if (ghost) ghost.remove();
-      if (target) {
+      // A cancelled drag puts the cards back and saves nothing (audit item 175).
+      if (target && ev.type !== "pointercancel") {
         const before = target.zone && holder.isConnected ? holder.nextElementSibling : null;
         const beforeId = before && before.dataset ? before.dataset.geChip : null;
         holder.remove();
@@ -10411,7 +10489,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
       }
       update();
     };
-    const up = () => {
+    const up = ev => {
       document.removeEventListener("pointermove", move);
       document.removeEventListener("pointerup", up);
       document.removeEventListener("pointercancel", up);
@@ -10421,7 +10499,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
       band.remove();
       document.body.classList.remove("ge-selecting");
       geEndGesture();
-      groupEdit.selected = new Set(chips.filter(c => c.classList.contains("is-sel")).map(c => c.dataset.geChip));
+      if (ev.type !== "pointercancel") groupEdit.selected = new Set(chips.filter(c => c.classList.contains("is-sel")).map(c => c.dataset.geChip));
       geRefresh();
     };
     document.addEventListener("pointermove", move);
@@ -10745,7 +10823,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
     const rated = ps.filter(p => Number.isFinite(p.elo));
     const sec = (title, body, action = "") => `<section class="pp-sec">${action ? `<div class="pp-head"><h3 class="pp-h">${title}</h3>${action}</div>` : `<h3 class="pp-h">${title}</h3>`}${body}</section>`;
     const mockable = pastPapers().find(g => g.label === paperKey(ps[0]));
-    const mock = mockable ? `<a class="hp-btn hp-btn-soft pp-mock" href="#/practice" data-goto="pr-mock" data-mock-preset="${escapeAttr(mockable.label)}">${mockable.minutes ? "Mock this paper" : "Practice this paper"}</a>` : "";
+    const mock = mockable ? `<a class="hp-btn hp-btn-soft pp-mock" href="#/practice/mock/${escapeAttr(encodeURIComponent(mockable.label))}" data-goto="pr-mock">${mockable.minutes ? "Mock this paper" : "Practice this paper"}</a>` : "";
     const tiles = `<div class="br-list pp-tiles">${ps.map(p => `<a class="br-row" href="#/problem/${p.slug}"><span class="br-ref">Problem ${p.num}</span>${Number.isFinite(p.elo) ? `<span class="br-elo">${p.elo}</span>` : ""}</a>`).join("")}</div>`;
     if (!rated.length) return sec("Problems", tiles, mock);
     const round = roundOf(ps[0]), series = round ? `${fam} ${round}` : fam;
@@ -10865,6 +10943,12 @@ The book remembers the last lesson you opened, in this browser, and the contents
     const fam = route && route.fam && FAM_BY_SLUG[route.fam] ? FAM_BY_SLUG[route.fam] : null;
     if (!fam || !DB_TREE[fam]) { history.replaceState(null, "", "#/practice"); render(); return; }
     const years = Object.keys(DB_TREE[fam]).map(Number).sort((a, b) => b - a);
+    // A year the archive doesn't have shows the latest year, and the address and tab title say
+    // so instead of naming the missing year (audit item 131).
+    if (route.year && !DB_TREE[fam][route.year]) {
+      history.replaceState(null, "", `#/problems/${route.fam}/${years[0]}`);
+      route = getRoute();
+    }
     const year = route.year && DB_TREE[fam][route.year] ? route.year : years[0];
     const groups = {};
     DB_TREE[fam][year].forEach(p => { (groups[p.cname] = groups[p.cname] || []).push(p); });
@@ -12501,9 +12585,13 @@ The book remembers the last lesson you opened, in this browser, and the contents
       if (!problemsReady) requirements.push(loadProblems());
     }
     if (route.type === "settings") {
+      // The previews' solution and lesson are only pictures of other pages: if one can't load,
+      // Settings still opens and that screen is left out (audit item 120).
+      const optional = requirements.length;
       requirements.push(...solutionRequirements([+PV_PROBLEM.slice(0, 4)]));
       const book = LEARN_SHELF.find(book => book.id === "aime-counting");
       if (book) requireChapter(book, book.chapters.find(chapter => chapter.code === "C5"));
+      for (let i = optional; i < requirements.length; i++) requirements[i] = Promise.resolve(requirements[i]).catch(() => null);
     }
     const token = {};
     pendingRender = token;
@@ -12895,7 +12983,13 @@ The book remembers the last lesson you opened, in this browser, and the contents
       history.replaceState(null, "", location.pathname + location.search + back.hash);
       render();
       // The page lays out its math lazily, so restore the position once it has rendered.
-      const restore = () => window.scrollTo({ top: back.y, behavior: "instant" });
+      // A later pass is skipped once the page, the search box or the reader's own scroll has moved on.
+      const hash = location.hash, query = state.query;
+      let wanted = null;
+      const restore = () => {
+        if (location.hash !== hash || state.query !== query || (wanted !== null && Math.abs(window.scrollY - wanted) > 2)) return;
+        window.scrollTo({ top: back.y, behavior: "instant" }); wanted = window.scrollY;
+      };
       restore(); setTimeout(restore, 0); setTimeout(restore, 150);
       return;
     }
@@ -13779,10 +13873,12 @@ The book remembers the last lesson you opened, in this browser, and the contents
     try { d = JSON.parse(text); } catch (e) { throw new Error("That file is not a list file."); }
     const src = d && d.format === LIST_FILE_FORMAT && d.list ? d.list : null;
     if (!src || !Array.isArray(src.ids)) throw new Error("That file is not a list file. Export a list from its page to make one.");
+    // Version 1 is the only one written so far; a later file may mean something this app can't read.
+    if (d.version != null && d.version !== 1) throw new Error("That list file comes from a newer version of the app, so it can't be imported here.");
     const ids = [...new Set(src.ids.filter(x => typeof x === "string"))];
     const sections = v => Array.isArray(v) ? v.filter(sec => sec && Array.isArray(sec.ids)).map(sec => ({
       title: String(sec.title || "").slice(0, 80), note: String(sec.note || "").slice(0, 2000),
-      ids: sec.ids.filter(id => typeof id === "string" && ids.includes(id)) })) : null;
+      ids: [...new Set(sec.ids.filter(id => typeof id === "string" && ids.includes(id)))] })) : null;
     const item = { id: "l_" + Math.random().toString(36).slice(2, 8), name: String(src.name || "Imported list").slice(0, 60).trim() || "Imported list", ids };
     if (typeof src.blurb === "string" && src.blurb.trim()) item.blurb = src.blurb.slice(0, 4000);
     for (const key of ["customSections", "customOff"]) { const v = sections(src[key]); if (v && v.length) item[key] = v; }

@@ -36,7 +36,11 @@
     const records = read(storage), i = records.findIndex(s => s.id === set.id);
     const snapshot = { ...set };
     if (i < 0) records.unshift(snapshot); else records[i] = snapshot;
-    storage.setItem(KEY, JSON.stringify(records));
+    // A stored record this version can't read is carried along as it was, so saving one set
+    // never erases another (audit item 154); it stays out of the history until it can be read.
+    const readable = new Set(records.map(r => r.id)), raw = JSON.parse(storage.getItem(KEY) || '[]');
+    const unreadable = raw.filter(s => !(s && typeof s.id === 'string' && readable.has(s.id)));
+    storage.setItem(KEY, JSON.stringify(records.concat(unreadable)));
   }
   function create(label, difficulty, slugs, now = Date.now()) {
     return { id: now.toString(36) + '-' + Math.random().toString(36).slice(2, 9), label, difficulty,
@@ -362,10 +366,54 @@
         .replace(/\ba([₀-₉]+)/gi, (_, digits) => `((10^${subscriptDigits(digits)}-1)/9)`);
     }
     if (format === 'percent') text = text.replace(/(?:\\?%)\s*(?=\$?$)/, '');
-    text = text.replace(/\b(sin|cos|tan)\s*\(([^()]+?)(?:\^\{\\circ\}|[°∘◦]|\s+deg)\s*\)/gi, '$1(($2)*pi/180)');
+    text = trigDegrees(text);
     text = text.replace(/(?:\^\{\\circ\}|[°∘◦])/g, '');
     return ['set', 'tuple-set', 'complex-set'].includes(format)
       ? text.replace(/^\\?\{(.*?)\\?\}$/s, '$1').trim() : text;
+  }
+  // Degrees inside sin, cos and tan become radians, found by matching brackets rather than one
+  // shallow pattern (audit item 165): sin(30°) and sin((30)°) are both sin(30·π/180). An argument
+  // whose only degree mark is at its end is read as degrees as a whole, as before (sin(30+15°) is
+  // sin(45°)); otherwise each mark converts the number, name or bracketed group just before it.
+  const DEGREE_MARK = /^(?:\s*\^\s*\{\s*\\circ\s*\}|\s*\^\s*\\circ|\s*[°∘◦]|\s+deg(?:rees?)?\b)/i;
+  function degreeAtoms(arg) {
+    let out = '';
+    for (let i = 0; i < arg.length;) {
+      const mark = DEGREE_MARK.exec(arg.slice(i));
+      if (!mark) { out += arg[i++]; continue; }
+      i += mark[0].length;
+      let start = out.length;
+      if (/\)\s*$/.test(out)) {
+        let depth = 0, j = out.search(/\s*$/) - 1;
+        for (; j >= 0; j--) { if (out[j] === ')') depth++; else if (out[j] === '(' && --depth === 0) break; }
+        start = Math.max(0, j);
+        const name = /[A-Za-z]+\s*$/.exec(out.slice(0, start));
+        if (name) start -= name[0].length;
+      } else {
+        const atom = /[A-Za-z0-9_.]+\s*$/.exec(out);
+        if (atom) start = out.length - atom[0].length;
+      }
+      out = out.slice(0, start) + '((' + out.slice(start).trim() + ')*pi/180)';
+    }
+    return out;
+  }
+  function trigDegrees(text) {
+    const call = /\b(sin|cos|tan)\s*\(/gi;
+    let out = '', last = 0, match;
+    while ((match = call.exec(text))) {
+      const open = match.index + match[0].length;
+      let depth = 1, close = open;
+      for (; close < text.length && depth; close++) { if (text[close] === '(') depth++; else if (text[close] === ')') depth--; }
+      if (depth) break;
+      let arg = trigDegrees(text.slice(open, close - 1));
+      const whole = DEGREE_MARK.source.replace(/^\^/, '');
+      const tail = new RegExp('^(.*?)(?:' + whole + ')\\s*$', 'is').exec(arg);
+      arg = tail && !new RegExp(whole, 'i').test(tail[1]) && tail[1].trim()
+        ? '(' + tail[1].trim() + ')*pi/180' : degreeAtoms(arg);
+      out += text.slice(last, match.index) + match[1] + '(' + arg + ')';
+      last = close; call.lastIndex = close;
+    }
+    return out + text.slice(last);
   }
   function intervalParts(text) {
     text = text.replace(/\$|\\(?:left|right)\b/g, '').trim();
@@ -1156,7 +1204,7 @@
       if (sides.length === 1 && parameters) sides.unshift(first);
       if (sides.length !== 2) throw Error('Expected an equation');
       if (parameters) variables.unshift(first);
-      return symbolicQuotient({ op: '-', a: parse(sides[0]), b: parse(sides[1]) }, variables)[0];
+      return symbolicQuotient({ op: '-', a: parse(sides[0]), b: parse(sides[1]) }, variables);
     }
     if (sides.length === 2) {
       if (parameters && sides[1] === first) sides.reverse();
@@ -1174,7 +1222,54 @@
     }
     return [terms.map(term => evaluatedValue(polynomialOperation('/', term, leading), 0))];
   }
-  function sameSymbolicEquation(actual, expected) {
+  // An equation is kept as numerator over denominator of (left − right). Matching numerators is
+  // not enough: (y+2x−6)/(y+2x−6) = 0 has the numerator of y = −2x + 6 but no solutions at all,
+  // because its denominator is zero wherever its numerator is. So an answer whose denominator
+  // shares a factor with its numerator is not equivalent. The factor is found by restricting both
+  // to fixed lines through the variables' space, where they become polynomials in one variable t
+  // with exact rational coefficients, and taking their gcd; a factor common to both survives on
+  // every line, while a chance common root on one line does not recur on the other.
+  const LINE_DEGREE_LIMIT = 64;
+  function sharesFactorWithNumerator([numerator, denominator]) {
+    const terms = map => [...map.values()];
+    const degree = map => Math.max(0, ...terms(map).map(({ powers }) => powers.reduce((a, b) => a + b, 0)));
+    if (degree(denominator) === 0 || degree(numerator) === 0) return false;
+    if (degree(denominator) > LINE_DEGREE_LIMIT || degree(numerator) > LINE_DEGREE_LIMIT) return false;
+    const gcd = (a, b) => { a = a < 0n ? -a : a; b = b < 0n ? -b : b; while (b) [a, b] = [b, a % b]; return a; };
+    const fr = (n, d) => { if (d < 0n) { n = -n; d = -d; } const g = gcd(n, d) || 1n; return [n / g, d / g]; };
+    const add = (a, b) => fr(a[0] * b[1] + b[0] * a[1], a[1] * b[1]), mul = (a, b) => fr(a[0] * b[0], a[1] * b[1]);
+    const trim = poly => { while (poly.length && !poly.at(-1)[0]) poly.pop(); return poly; };
+    const padd = (a, b) => trim(Array.from({ length: Math.max(a.length, b.length) }, (_, i) => add(a[i] || [0n, 1n], b[i] || [0n, 1n])));
+    const pmul = (a, b) => {
+      const out = Array.from({ length: a.length + b.length - 1 }, () => [0n, 1n]);
+      a.forEach((x, i) => b.forEach((y, j) => { out[i + j] = add(out[i + j], mul(x, y)); }));
+      return trim(out);
+    };
+    const prem = (a, b) => {
+      a = a.slice();
+      while (a.length >= b.length && a.length) {
+        const factor = fr(a.at(-1)[0] * b.at(-1)[1], a.at(-1)[1] * b.at(-1)[0]), shift = a.length - b.length;
+        b.forEach((y, j) => { const z = mul(factor, y); a[j + shift] = add(a[j + shift], [-z[0], z[1]]); });
+        trim(a);
+      }
+      return a;
+    };
+    const onLine = (map, start, step) => terms(map).reduce((sum, { powers, coefficient }) => {
+      let term = [fr(coefficient[0], coefficient[1])];
+      powers.forEach((power, i) => { for (let k = 0; k < power; k++) term = pmul(term, [[BigInt(start[i % 6] + i), 1n], [BigInt(step[i % 6] - i), 1n]]); });
+      return padd(sum, term);
+    }, []);
+    const lines = [[[3, -5, 7, 2, -11, 13], [2, 9, -4, 17, 5, -3]], [[-6, 8, 1, -9, 4, 10], [5, -3, 11, 2, -7, 6]]];
+    return lines.every(([start, step]) => {
+      let a = onLine(numerator, start, step), b = onLine(denominator, start, step);
+      if (!a.length || !b.length) return false;
+      while (b.length) [a, b] = [b, prem(a, b)];
+      return a.length > 1;
+    });
+  }
+  function sameSymbolicEquation(quotient, expectedQuotient) {
+    if (sharesFactorWithNumerator(quotient)) return false;
+    const actual = quotient[0], expected = expectedQuotient[0];
     if (actual.size !== expected.size) return false;
     if (!actual.size) return true;
     const [pivot, term] = expected.entries().next().value, lead = actual.get(pivot);
@@ -1267,6 +1362,8 @@
   }
   function exactValues(text, format, notation) {
     if (text.length > 120) throw Error('Answer is too long');
+    // A math sign between two digits would be dropped and join them (6$0 read as 60; audit item 167).
+    if (/\d\s*\$+\s*\d/.test(text)) throw Error('A $ stands between two digits');
     text = cleanExact(text, format, notation);
     const base = /^base-(\d+|phi)$/.exec(notation)?.[1];
     if (base && format === 'numeral') return [[canonicalNumeral(readNumeral(text, base))]];
@@ -1364,9 +1461,12 @@
         const right = multiplyPolynomials(remaining[0], actual[1]);
         return left.length === right.length && left.every(([a, b], i) => a * right[i][1] === b * right[i][0]);
       }
-      if (actual.length !== remaining.length) return false;
+      // In a set a repeated member changes nothing, so {1/4, 1/2, 1/2} is the set {1/4, 1/2}.
+      const same = (t, u) => t.length === u.length && t.every((value, j) => sameExactValue(value, u[j]));
+      const entries = format === 'set' ? actual.filter((tuple, i) => !actual.slice(0, i).some(earlier => same(tuple, earlier))) : actual;
+      if (entries.length !== remaining.length) return false;
       if (format === 'interval') return actual.every((part, i) => sameInterval(part, remaining[i]));
-      return actual.every(tuple => {
+      return entries.every(tuple => {
         const i = remaining.findIndex(key => key.length === tuple.length &&
           key.every((value, j) => sameExactValue(tuple[j], value)));
         if (i < 0) return false;

@@ -2667,6 +2667,7 @@ body.is-landing .content { padding: 0 0 70px; }
 .mk-top { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
 .mk-preview { flex: 1 1 auto; min-width: 0; min-height: 1.9em; display: flex; align-items: center; padding: 2px 4px; font-size: var(--fs-2xl); overflow-x: auto; }
 .mk-preview.mk-note { font-size: var(--fs-sm); line-height: 1.4; color: var(--text-dim); }
+.mk-open-note { margin-left: 6px; font-size: var(--fs-sm); color: var(--text-dim); white-space: nowrap; }
 .mk-key.mk-clear { flex: 0 0 auto; min-height: 30px; padding: 0 10px; font-size: var(--fs-sm); color: var(--text-dim); }
 .mk-hint { margin: 8px 2px 0; font-size: var(--fs-xs); line-height: 1.4; color: var(--text-faint); }
 @media (hover: none) { .mk-hint { display: none; } }

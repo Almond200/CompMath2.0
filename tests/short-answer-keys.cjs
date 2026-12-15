@@ -223,6 +223,12 @@ for (const slug of ['2025-mbmt-lower-geometry-7', '2025-mbmt-upper-geometry-5'])
 assert.match(practice.exactTex('55 degrees', undefined, 'degrees'), /\\circ/);
 check('1999-lehigh-math-contest-35', 'x_1=1/x_2', 'Correct');
 check('2000-lehigh-math-contest-7', '2x+y=6', 'Correct');
+// An answer whose denominator vanishes wherever its numerator does has no solutions (audit 164).
+check('2000-lehigh-math-contest-7', '(y+2x-6)/(y+2x-6)=0', 'Incorrect');
+check('2000-lehigh-math-contest-7', '(y+2x-6)^2/(y+2x-6)=0', 'Incorrect');
+check('1999-lehigh-math-contest-35', '(x_1*x_2-1)/(x_1*x_2-1)=0', 'Incorrect');
+// A repeated member doesn't change a set (audit 157).
+check('1999-hmmt-february-algebra-4', '{1/4,1/2,1/2}', 'Correct');
 check('2000-lehigh-math-contest-31', '166500', 'Correct');
 check('2000-lehigh-math-contest-31', '1499500', 'Correct');
 check('2001-lehigh-math-contest-20', 'A+B', 'Correct');
@@ -635,9 +641,15 @@ check('exact-one', '(3*(4096!)^4)/((4096!)^4*3)', 'Correct');
 check('exact-one', 'pi*(1/pi)', 'Correct');
 check('exact-one', 'sqrt(2)^2/2', 'Correct');
 check('exact-one', 'sin(30°)+cos(pi/3)', 'Correct');
+// Degrees inside a trig call are found by matching brackets (audit item 165).
+check('exact-one', 'sin((30)°)+cos(pi/3)', 'Correct');
+check('exact-one', 'sin(30^{\\circ})+sin((15+15)°)', 'Correct');
+check('exact-one', 'sin(20°+10°)+cos(60 deg)', 'Correct');
+check('exact-one', '2*sin(2*15°)', 'Correct');
+check('exact-one', 'sin(30)+cos(pi/3)', 'Incorrect');
 check('exact-one', 'pi-pi+1.000000000000000001', 'Incorrect');
 const invalidSet = practice.create('Undefined expressions', 'Any', ['exact-one']);
-for (const input of ['(pi-pi)/(pi-pi)', '(1/0)/(1/0)', '1/(1/0)', 'sqrt(-1)/sqrt(-1)', '0^0/0^0', 'tan(pi/2)/tan(pi/2)']) {
+for (const input of ['0$1', '(pi-pi)/(pi-pi)', '(1/0)/(1/0)', '1/(1/0)', 'sqrt(-1)/sqrt(-1)', '0^0/0^0', 'tan(pi/2)/tan(pi/2)']) {
   assert(!practice.answer(invalidSet, 'exact-one', input, false), input);
 }
 answers['factored-power'] = { answers: ['2'] };

@@ -9,7 +9,11 @@
       .replace(/\\mid\b/g, '|').replace(/\\equiv\b/g, '≡').replace(/\\pm\b/g, '±');
   }
   const mixedLabel = "Mixed subjects";
-  const normalize = text => String(text).normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
+  // Math symbols become words the topic names use, so a search for ≡ or ≥ finds congruences or
+  // inequalities instead of acting as an empty search (audit item 180).
+  const SYMBOL_WORDS = [[/[≥≤≠<>]|\\(?:geq?|leq?|neq)\b/g, ' inequalit '], [/≡/g, ' modular '], [/[∑Σ]/g, ' sum '],
+    [/[√∛]/g, ' root '], [/!/g, ' factorial '], [/[π]/g, ' pi '], [/[∠]/g, ' angle '], [/[△]/g, ' triangle ']];
+  const normalize = text => SYMBOL_WORDS.reduce((t, [re, word]) => t.replace(re, word), String(text)).normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
     .toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, ' ').trim().replace(/\s+/g, ' ');
   function build(tree, problems, eligible = () => true, forTopic) {
     const nodes = new Map(tree.map(([id, name, parent]) => [id,
@@ -57,7 +61,7 @@
     const roots = [mixed, ...[...nodes.values()].filter(n => !n.parent && !n.mixed)];
     function search(query, limit = 7) {
       const key = normalize(query);
-      if (!key) return roots.slice(0, limit);
+      if (!key) return String(query).trim() ? [] : roots.slice(0, limit);
       const words = key.split(' ');
       return [...nodes.values()].map((n, order) => {
         const title = normalize(n.label), raw = normalize(n.name), path = normalize(n.breadcrumb + ' ' + n.name);

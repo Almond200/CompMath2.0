@@ -350,8 +350,7 @@ for(const theme of ['light','dark']){
   const dc=await contrast(del);ok(dc>=4.5,`a confirmation's red action reads at 4.5:1 (${theme}): ${dc}`);
   eq(await style(del,'backgroundColor'),await page.evaluate(()=>{const d=document.createElement('span');d.style.color='var(--danger)';document.body.appendChild(d);const c=getComputedStyle(d).color;d.remove();return c;}),`the red action uses the danger color (${theme})`);
   // A toast is a polite live region, so screen readers say it.
-  await page.keyboard.press('Escape');await del.waitFor({state:'detached'});
-  await page.goto(base+'/#/f/pythagorean-theorem');await page.locator('.detail-head .copy-btn').first().click();
+  await del.click();await del.waitFor({state:'detached'});   // Reset shows a toast ("… is reset")
   const toastEl=page.locator('#mq-toast');await toastEl.waitFor({state:'attached'});
   ok(await toastEl.getAttribute('role')==='status'&&await toastEl.getAttribute('aria-live')==='polite',`a toast is announced politely (${theme})`);
   assert.deepEqual(page.errors,[]);await page.close();
@@ -392,5 +391,105 @@ for(const theme of ['light','dark']){
   ok(await res.isVisible()&&/Type an answer first/.test(await res.innerText()),'Check on an empty box asks for an answer');
   assert.deepEqual(page.errors,[]);await page.close();
 }
-console.log(`textbook centering and rail, Study sidebars, app-wide blue controls, answer choices, filter chips, page tools, the contest box, Reset textbook, hover labels, checkboxes, popups, focus rings, the settings previews' area colors, link math, Browse by Tag, New list, the new books' search band, text contrast, toasts, popup names, the command suggestions, Statistics, hover labels and empty answers: ${checks} checks passed`);
+// 15. The math tools (audit, 2026-12-15): whole numbers are read strictly, edge cases are
+// explained, blank fields are not zeros, and every field has a name.
+{
+  const page=await open(browser);
+  const tool=async(id,sel)=>{await page.goto(base+'/#/f/'+id);await page.locator(sel).first().waitFor();};
+  const go=async(btn)=>{await page.locator(btn).click();await page.waitForTimeout(120);};
+  await tool('multiplicative-order','.mp-a');await page.locator('.mp-a').fill('3.9');await go('.mp-go');
+  ok(await page.locator('.mp-out .tool-err').isVisible(),'3.9 is not read as 3 in the powers tool');
+  await tool('euclidean-algorithm','.eu-a');await page.locator('.eu-a').fill('-240');await go('.eu-go');
+  ok(/gcd\(-240, 46\)/.test(await page.locator('.eu-out .tool-cap').innerText()),'Bézout keeps the sign of a negative a');
+  await tool('vertex-form','.fg-f');await page.locator('.fg-f').fill('1/x');await page.locator('.fg-lo').fill('-2.03');await page.locator('.fg-hi').fill('2');await go('.fg-go');
+  const dpath=await page.locator('.fg-svg .fg-curve').getAttribute('d');
+  ok((dpath.match(/M/g)||[]).length>=2,'the graph of 1/x is not joined across x = 0');
+  await page.locator('.fg-lo').fill('5');await go('.fg-go');
+  eq(await page.locator('.fg-svg').evaluate(s=>s.childElementCount),0,'a bad x-range clears the old curve');
+  await tool('chicken-mcnugget','.cm-a');await page.locator('.cm-a').fill('1');await go('.cm-go');
+  ok(/no<\/b> total is impossible|no total is impossible/i.test(await page.locator('.cm-out').innerText()),'a coin of 1 makes every total reachable');
+  await tool('quadratic-formula','.q-b');await page.locator('.q-b').fill('');await go('.q-go');
+  ok(/Fill in a, b and c/.test(await page.locator('.q-out').innerText()),'a blank coefficient is not read as 0');
+  eq(await page.locator('.q-b').getAttribute('aria-label'),'b, the coefficient of x','the quadratic tool\'s fields are named');
+  await tool('geometric-series','.gs-r');await page.locator('.gs-r').fill('-0.5');await go('.gs-go');
+  ok(await page.locator('.gs-svg rect[y="80"]').count()>0,'negative terms hang below the axis');
+  ok(/alternate in sign/.test(await page.locator('.gs-cap').innerText()),'the caption says the terms alternate');
+  await page.locator('.gs-a').fill('0');await go('.gs-go');
+  ok(/every term is 0/.test(await page.locator('.gs-cap').innerText()),'a = 0 is explained');
+  await tool('vietas-general','.vt-c');
+  ok(/coefficients/.test(await page.locator('.vt-c').getAttribute('aria-label')||''),'a field is named by the words before it');
+  assert.deepEqual(page.errors,[]);await page.close();
+}
+// 16. More math tools (audit, 2026-12-15): exact big numbers, honest edge cases and captions
+// that show the working.
+{
+  const page=await open(browser);
+  const tool=async(id,sel)=>{await page.goto(base+'/#/f/'+id);await page.locator(sel).first().waitFor();};
+  const go=async(btn)=>{await page.locator(btn).click();await page.waitForTimeout(120);};
+  const txt=async(sel)=>(await page.locator(sel).first().textContent())||'';
+  await tool('clock-angle','.ck-h');await page.locator('.ck-h').fill('25');await page.locator('.ck-m').fill('0');await go('.ck-go');
+  ok(await page.locator('.ck-cap .tool-err').isVisible(),'the clock refuses hour 25 instead of reading it as 1');
+  await page.locator('.ck-h').fill('9');await go('.ck-go');
+  ok(/360° − 270° = 90°/.test(await txt('.ck-cap')),'the clock caption shows the step to the smaller angle');
+  await tool('bayes-theorem','.by-pr');await page.locator('.by-pr').fill('0');await page.locator('.by-sp').fill('100');await go('.by-go');
+  ok(/undefined/.test(await txt('.by-out')),'Bayes says P(D | +) is undefined when no positive can happen');
+  await tool('crt','.cr-m1');
+  for(const [s,v] of [['.cr-a1','1'],['.cr-m1','999983'],['.cr-a2','2'],['.cr-m2','999979']])await page.locator(s).fill(v);
+  await go('.cr-go');
+  ok((await txt('.cr-out')).includes('249990750086'),'CRT is exact with moduli near a million');
+  await tool('power-sums','.ps-n');await page.locator('.ps-n').fill('100000');await go('.ps-go');
+  ok((await txt('.ps-out')).includes('25000500002500000000'),'the cube sum is exact for n = 100000');
+  await tool('modular-inverse','.mi-a');await page.locator('.mi-a').fill('999999999999987');await page.locator('.mi-m').fill('999999999999989');await go('.mi-go');
+  ok((await txt('.mi-out')).includes('499999999999987500000000000078'),'the inverse check multiplies exactly');
+  await page.locator('.mi-a').fill('12586269025');await page.locator('.mi-m').fill('20365011074');await go('.mi-go');
+  ok(/more steps/.test(await txt('.mi-out')),'a long Euclid chain says how many steps it leaves out');
+  await tool('handshakes-diagonals','.hd-n');await page.locator('.hd-n').fill('2');await go('.hd-go');
+  ok(/at least 3 vertices/.test(await txt('.hd-cap')),'two people make one handshake and no polygon');
+  await tool('quadratic-formula','.q-a');
+  for(const [s,v] of [['.q-a','1'],['.q-b','100000000'],['.q-c','1']])await page.locator(s).fill(v);
+  await go('.q-go');
+  ok(/-1e-8|−1e-8/.test(await txt('.q-out')),'the tiny root of x² + 10⁸x + 1 is not lost to rounding');
+  await tool('finite-differences','.fd-s');await page.locator('.fd-s').fill('5 5 5');await go('.fd-go');
+  ok(/degree-0/.test(await txt('.fd-out')),'a constant sequence is degree 0');
+  await page.locator('.fd-s').fill('0.1 0.2 0.3 0.4');await go('.fd-go');
+  ok(/degree-1/.test(await txt('.fd-out')),'decimal rounding does not hide a linear sequence');
+  assert.deepEqual(page.errors,[]);await page.close();
+}
+// 17. Geometry widgets (audit, 2026-12-15): the inscribed angle on the minor arc, a handle
+// dropped on the center, a collapsing triangle and a crossed polygon.
+{
+  const page=await open(browser);
+  // Drags a widget's handle to (x, y) in the widget's own coordinates.
+  // The point is mapped through the handle's own drawing, so another figure on the page can't
+  // shift it, and the caption is read from the same widget.
+  let widget=null;
+  const dragTo=async(name,x,y)=>{
+    const h=page.locator(`.geo-widget .geo-handle[data-pt="${name}"]`).first();
+    await h.scrollIntoViewIfNeeded();
+    widget=h.locator('xpath=ancestor::*[contains(concat(" ",normalize-space(@class)," ")," geo-widget ")][1]');
+    const hb=await h.boundingBox();
+    const [tx,ty]=await h.evaluate((el,[u,v])=>{const svg=el.ownerSVGElement,q=svg.createSVGPoint();q.x=u;q.y=v;const m=q.matrixTransform(svg.getScreenCTM());return [m.x,m.y];},[x,y]);
+    await page.mouse.move(hb.x+hb.width/2,hb.y+hb.height/2);await page.mouse.down();
+    await page.mouse.move(tx,ty,{steps:8});await page.mouse.up();
+  };
+  const cap=async()=>(await (widget||page.locator('.geo-widget').first()).locator('.geo-cap').first().textContent())||'';
+  await page.goto(base+'/#/f/inscribed-angle-theorem');await page.locator('.geo-svg').first().waitFor();
+  await dragTo('P',215,330);
+  {const c=await cap();ok(/360° − /.test(c),'P on the minor arc is half the reflex central angle: '+c);}
+  await dragTo('P',215,185);
+  const P=page.locator('.geo-widget .geo-handle[data-pt="P"]').first();
+  const dy=Math.abs(Number(await P.getAttribute('cy'))-185),dx=Math.abs(Number(await P.getAttribute('cx'))-215);
+  ok(Math.hypot(dx,dy)>120,'a handle dropped on the center stays on the circle');
+  await page.goto(base+'/#/f/law-of-sines');await page.locator('.geo-svg').first().waitFor();
+  await dragTo('C',165,175);   // the midpoint of AB: A, B and C in a line
+  ok(!/Infinity|NaN/.test(await cap()),'a flattened triangle never shows Infinity or NaN');
+  const pt=async k=>{const h=page.locator(`.geo-widget .geo-handle[data-pt="${k}"]`).first();return [Number(await h.getAttribute('cx')),Number(await h.getAttribute('cy'))];};
+  const [A,B,C]=[await pt('A'),await pt('B'),await pt('C')];
+  ok(Math.abs((B[0]-A[0])*(C[1]-A[1])-(B[1]-A[1])*(C[0]-A[0]))/Math.hypot(B[0]-A[0],B[1]-A[1])>5,'the triangle stops short of collapsing');
+  await page.goto(base+'/#/f/shoelace-formula');await page.locator('.geo-svg').first().waitFor();
+  await dragTo('P0',300,300);
+  ok(/not a simple polygon/.test(await cap()),'a crossed polygon is not called its area');
+  assert.deepEqual(page.errors,[]);await page.close();
+}
+console.log(`textbook centering and rail, Study sidebars, app-wide blue controls, answer choices, filter chips, page tools, the contest box, Reset textbook, hover labels, checkboxes, popups, focus rings, the settings previews' area colors, link math, Browse by Tag, New list, the new books' search band, text contrast, toasts, popup names, the command suggestions, Statistics, hover labels, empty answers, the math tools and their edge cases, the geometry widgets: ${checks} checks passed`);
 }finally{await browser.close();}})().catch(e=>{console.error(e);process.exit(1);});
