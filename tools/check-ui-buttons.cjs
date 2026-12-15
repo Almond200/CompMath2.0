@@ -420,5 +420,40 @@ for(const theme of ['light','dark']){
   ok(/coefficients/.test(await page.locator('.vt-c').getAttribute('aria-label')||''),'a field is named by the words before it');
   assert.deepEqual(page.errors,[]);await page.close();
 }
-console.log(`textbook centering and rail, Study sidebars, app-wide blue controls, answer choices, filter chips, page tools, the contest box, Reset textbook, hover labels, checkboxes, popups, focus rings, the settings previews' area colors, link math, Browse by Tag, New list, the new books' search band, text contrast, toasts, popup names, the command suggestions, Statistics, hover labels, empty answers and the math tools: ${checks} checks passed`);
+// 16. More math tools (audit, 2026-12-15): exact big numbers, honest edge cases and captions
+// that show the working.
+{
+  const page=await open(browser);
+  const tool=async(id,sel)=>{await page.goto(base+'/#/f/'+id);await page.locator(sel).first().waitFor();};
+  const go=async(btn)=>{await page.locator(btn).click();await page.waitForTimeout(120);};
+  const txt=async(sel)=>(await page.locator(sel).first().textContent())||'';
+  await tool('clock-angle','.ck-h');await page.locator('.ck-h').fill('25');await page.locator('.ck-m').fill('0');await go('.ck-go');
+  ok(await page.locator('.ck-cap .tool-err').isVisible(),'the clock refuses hour 25 instead of reading it as 1');
+  await page.locator('.ck-h').fill('9');await go('.ck-go');
+  ok(/360° − 270° = 90°/.test(await txt('.ck-cap')),'the clock caption shows the step to the smaller angle');
+  await tool('bayes-theorem','.by-pr');await page.locator('.by-pr').fill('0');await page.locator('.by-sp').fill('100');await go('.by-go');
+  ok(/undefined/.test(await txt('.by-out')),'Bayes says P(D | +) is undefined when no positive can happen');
+  await tool('crt','.cr-m1');
+  for(const [s,v] of [['.cr-a1','1'],['.cr-m1','999983'],['.cr-a2','2'],['.cr-m2','999979']])await page.locator(s).fill(v);
+  await go('.cr-go');
+  ok((await txt('.cr-out')).includes('249990750086'),'CRT is exact with moduli near a million');
+  await tool('power-sums','.ps-n');await page.locator('.ps-n').fill('100000');await go('.ps-go');
+  ok((await txt('.ps-out')).includes('25000500002500000000'),'the cube sum is exact for n = 100000');
+  await tool('modular-inverse','.mi-a');await page.locator('.mi-a').fill('999999999999987');await page.locator('.mi-m').fill('999999999999989');await go('.mi-go');
+  ok((await txt('.mi-out')).includes('499999999999987500000000000078'),'the inverse check multiplies exactly');
+  await page.locator('.mi-a').fill('12586269025');await page.locator('.mi-m').fill('20365011074');await go('.mi-go');
+  ok(/more steps/.test(await txt('.mi-out')),'a long Euclid chain says how many steps it leaves out');
+  await tool('handshakes-diagonals','.hd-n');await page.locator('.hd-n').fill('2');await go('.hd-go');
+  ok(/at least 3 vertices/.test(await txt('.hd-cap')),'two people make one handshake and no polygon');
+  await tool('quadratic-formula','.q-a');
+  for(const [s,v] of [['.q-a','1'],['.q-b','100000000'],['.q-c','1']])await page.locator(s).fill(v);
+  await go('.q-go');
+  ok(/-1e-8|−1e-8/.test(await txt('.q-out')),'the tiny root of x² + 10⁸x + 1 is not lost to rounding');
+  await tool('finite-differences','.fd-s');await page.locator('.fd-s').fill('5 5 5');await go('.fd-go');
+  ok(/degree-0/.test(await txt('.fd-out')),'a constant sequence is degree 0');
+  await page.locator('.fd-s').fill('0.1 0.2 0.3 0.4');await go('.fd-go');
+  ok(/degree-1/.test(await txt('.fd-out')),'decimal rounding does not hide a linear sequence');
+  assert.deepEqual(page.errors,[]);await page.close();
+}
+console.log(`textbook centering and rail, Study sidebars, app-wide blue controls, answer choices, filter chips, page tools, the contest box, Reset textbook, hover labels, checkboxes, popups, focus rings, the settings previews' area colors, link math, Browse by Tag, New list, the new books' search band, text contrast, toasts, popup names, the command suggestions, Statistics, hover labels, empty answers, the math tools and their edge cases: ${checks} checks passed`);
 }finally{await browser.close();}})().catch(e=>{console.error(e);process.exit(1);});
