@@ -157,7 +157,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Number Theory II — Congruences, Arithmetic Functions and Integer Equations
 
-[Volume file](books/number-theory-2/README.md) · 11 chapters · 59 concept sections
+[Volume file](books/number-theory-2/README.md) · 11 chapters · 59 concept sections · **All 11 chapters written (2026-12-14), with a light finish, front and back matter and the Number Theory II Review ([packet](packets/N2-review.md), 26 problems). Batch 25 ([plan](batches/B25-number-theory-ii-review.md)); no full content review (owner, 2026-12-13); awaiting the owner's review. Preview only.**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|

@@ -47,11 +47,11 @@ __Proof.__ For positive solutions, $\frac1x<\frac1n$, so $x>n$, and likewise $y>
 
 ### Practice
 
+{{item:p-bmt19}}
+
 {{item:p-lehigh15}}
 
-{{item:p-smt18}}
-
-{{item:p-bmt19}}`
+{{item:p-smt18}}`
     },
     "N2.8.2": {
       body: String.raw`The equation $ax+by=n$ with $\gcd(a,b)=1$ was solved in N1.8: from one solution $(x_0,y_0)$, all solutions are $x=x_0+bt$, $y=y_0-at$. With coins, stamps or packages, the unknowns cannot be negative, and the question changes from "which solutions?" to "which totals are possible at all?"
@@ -195,15 +195,15 @@ The same idea works for equations that are not linear in $x$ and $y$ separately,
 
 ### Practice
 
-{{item:p-ahsme77}}
-
 {{item:p-umd14}}
-
-{{item:p-aime97}}
 
 {{item:p-amc08}}
 
-{{item:p-umd23}}`
+{{item:p-ahsme77}}
+
+{{item:p-umd23}}
+
+{{item:p-aime97}}`
     },
     "N2.8.6": {
       body: String.raw`__Second-pass extension.__ Nothing later depends on this section. It reuses the shift of N2.8.1 for unequal numerators and for counting questions.
@@ -248,13 +248,13 @@ Keep the necessary conditions apart from the solution. "$m$ must be even" is a n
 
 {{item:p-lehigh03}}
 
-{{item:p-ahsme62}}
-
 {{item:p-umd10}}
 
-{{item:p-hmmt01}}
+{{item:p-ahsme62}}
 
-{{item:p-umd25}}`
+{{item:p-umd25}}
+
+{{item:p-hmmt01}}`
     }
   },
   close: {
@@ -737,6 +737,6 @@ Conversely, suppose $2010=(m-1)q$. Start from $m^q$ and split one term $m^j$ wit
 So there are exactly $2011$ solutions when $k=2010$ and $r\ne1$, that is, $n=12060,12062,12063,12064,12065$, or when $k=2011$ and $r=1$, that is, $n=12067$. The sum is $5\cdot12060+14+12067=72381$.`
     }
   },
-  review: { title: "Review Problems", items: ["r-lehigh06", "r-ahsme63", "r-ahsme68", "r-ahsme58", "r-amc24", "r-duke15", "r-pumac20", "r-aime26", "r-bmt20", "r-aime84", "r-ahsme89"] },
-  challenge: { title: "Challenge Problems", items: ["ch-aime94", "ch-aime19", "ch-mmaths15", "ch-pumac08", "ch-aime11", "ch-smt11"] }
+  review: { title: "Review Problems", items: ["r-ahsme58", "r-lehigh06", "r-ahsme63", "r-ahsme68", "r-amc24", "r-duke15", "r-pumac20", "r-aime26", "r-bmt20", "r-aime84", "r-ahsme89"] },
+  challenge: { title: "Challenge Problems", items: ["ch-pumac08", "ch-aime94", "ch-mmaths15", "ch-smt11", "ch-aime11", "ch-aime19"] }
 };

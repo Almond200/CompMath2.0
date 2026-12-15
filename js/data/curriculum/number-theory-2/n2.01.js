@@ -166,13 +166,13 @@ Some systems hide a shortcut: when $x\equiv-2$ modulo several of the moduli, or 
 
 ### Practice
 
-{{item:p-smt21}}
-
 {{item:p-pumac13}}
 
-{{item:p-duke20}}
+{{item:p-bmt21}}
 
-{{item:p-bmt21}}`
+{{item:p-smt21}}
+
+{{item:p-duke20}}`
     },
     "N2.1.6": {
       body: String.raw`The Chinese remainder theorem also counts. Because a residue modulo $m=m_1m_2$ (coprime) is the same thing as a pair of residues, a condition on $x$ that can be checked modulo $m_1$ and modulo $m_2$ separately has as many solutions modulo $m$ as the product of the two counts.
@@ -199,11 +199,11 @@ Modulo a prime power $p^e$: $p^e\mid x(x-1)$, and $x$ and $x-1$ are coprime, so 
 
 ### Practice
 
+{{item:p-pascal17}}
+
 {{item:p-lehigh11}}
 
 {{item:p-hmmt17}}
-
-{{item:p-pascal17}}
 
 {{item:p-aime88}}`
     }
@@ -503,6 +503,7 @@ This gives $4\cdot2\cdot2=16$ residues modulo $720$. The range $0\le n\le720$ ad
     "p-hmmt17": {
       kind: "practice", slug: "2017-hmmt-november-general-3",
       answer: "99", prompt: "Enter the count.",
+      hints: [String.raw`For which residues modulo $7$, modulo $11$ and modulo $13$ is the product a multiple of that prime?`],
       solution: String.raw`__Count modulo $1001=7\cdot11\cdot13$.__ The product vanishes modulo a prime $p$ exactly when $n\equiv0,1,2$ or $7\pmod p$. Modulo $7$ that is $3$ residues ($7\equiv0$); modulo $11$ and $13$, $4$ each. So $3\cdot4\cdot4=48$ residues modulo $1001$.
 
 __Count in the range.__ $2017=2\cdot1001+15$. The first $2002$ integers contain each residue twice: $96$. The last $15$, $2003$ to $2017$, have residues $1$ to $15$; among these the residue must be $0,1,2$ modulo $7$, one of $0,1,2,7$ modulo $11$ and modulo $13$, which leaves $1$, $2$ and $7$. Total $96+3=99$.`
@@ -519,6 +520,7 @@ __The sum.__ $6+76+376+9376=9834$, with digit sum $24$, choice (E).`
     "p-aime88": {
       kind: "practice", slug: "1988-aime-9",
       answer: "192", prompt: "Enter the integer.",
+      hints: [String.raw`What must $n$ be modulo $8$, and modulo $5$? How can a solution modulo $5$ be carried to $25$ and then to $125$?`],
       solution: String.raw`__Split $1000=8\cdot125$.__ Modulo $8$: $n^3\equiv0$, so $n$ is even. Modulo $125$: $n^3\equiv888\equiv13$.
 
 __Climb $5$, $25$, $125$.__ Modulo $5$: $n^3\equiv3$ gives $n\equiv2$. Write $n=2+5t$: $n^3\equiv8+60t\equiv8+10t\pmod{25}$, which must be $13$, so $10t\equiv5$, $2t\equiv1\pmod5$, $t\equiv3$: $n\equiv17\pmod{25}$. Write $n=17+25s$: $n^3\equiv17^3+3\cdot17^2\cdot25s\equiv38+50s\pmod{125}$, which must be $13$: $50s\equiv100$, $s\equiv2$. So $n\equiv67\pmod{125}$.
@@ -548,6 +550,7 @@ __Combine.__ $n\equiv67\pmod{125}$ and $n$ even: $n\equiv192\pmod{250}$. Check: 
     "r-aime93": {
       kind: "practice", slug: "1993-aime-6",
       answer: "495", prompt: "Enter the integer.",
+      hints: [String.raw`What is the sum of nine consecutive integers that start at $a$? What does that say about $n$ modulo $9$?`],
       solution: String.raw`Nine consecutive integers from $a$ sum to $9a+36$, ten to $10a+45$, eleven to $11a+55$. So $n\equiv0\pmod9$, $n\equiv5\pmod{10}$, $n\equiv0\pmod{11}$. The first and last give $n=99k$; then $99k\equiv-k\equiv5\pmod{10}$, so $k\equiv5$ and $n=495$. (It is $51+\dots+59$, $45+\dots+54$ and $40+\dots+50$.)`
     },
     "r-smt23": {
@@ -598,6 +601,7 @@ __Combine.__ $n\equiv5\pmod{14}$ and $n\equiv3\pmod5$: $n=5+14t$, $4t\equiv3$, $
     "ch-hmmt15": {
       kind: "practice", slug: "2015-hmmt-february-algebra-2",
       answer: "14", prompt: "Enter $a+b$.",
+      hints: [String.raw`What equation in $a$, $b$ and $c$ remains once the denominators are cleared? Which terms vanish modulo $5$, and which modulo $13$?`],
       solution: String.raw`__Clear denominators.__ Multiply by $2015=5\cdot13\cdot31$: $1=403a+155b+65c$.
 
 __Reduce modulo each prime.__ Modulo $5$: $403\equiv3$, so $3a\equiv1$ and $a\equiv2$. Modulo $13$: $155\equiv12\equiv-1$, so $-b\equiv1$ and $b\equiv12$. With $0\le a<5$ and $0\le b<13$: $a=2$, $b=12$. (Then $65c=1-806-1860=-2665$ and $c=-41$, an integer, as it must be.)
@@ -607,11 +611,13 @@ So $a+b=14$. The decomposition is the CRT in disguise: $\frac a5+\frac b{13}+\fr
     "ch-hmmt20f": {
       kind: "practice", slug: "2020-hmmt-february-combinatorics-2",
       answer: "250", prompt: "Enter the count.",
+      hints: [String.raw`As $n$ runs over $210$ consecutive integers, how often does each triple of remainders modulo $5$, $6$ and $7$ occur?`],
       solution: String.raw`By {{ref:thm-crt}}, as $n$ runs over $210$ consecutive integers, the triple $(n\bmod5,n\bmod6,n\bmod7)$ takes every value in $\{0,\dots,4\}\times\{0,\dots,5\}\times\{0,\dots,6\}$ exactly once. Count the triples with three different entries: $5$ choices for the first, $5$ for the second (avoid the first), $5$ for the third (avoid both): $125$. The range $1,\dots,420$ is two full blocks: $250$.`
     },
     "ch-hmmt20n": {
       kind: "practice", slug: "2020-hmmt-november-general-5",
       answer: "31", prompt: "Enter the sum.",
+      hints: [String.raw`What does each condition say modulo $2$, and what modulo $13$? Which of them puts a restriction on $a$?`],
       solution: String.raw`__Split $26=2\cdot13$.__ The two conditions must hold modulo $2$ and modulo $13$, and by the CRT any solutions $(b,c)$ modulo $2$ and modulo $13$ combine.
 
 __Modulo $2$:__ $a+b+c\equiv0$ and $b\equiv0$, which some $b,c$ satisfy for every $a$ (take $b=0$, $c\equiv a$).
@@ -623,6 +629,7 @@ Then $a\equiv9\pmod{13}$ with $1\le a\le26$: $a=9,22$, sum $31$.`
     "ch-hmmt21": {
       kind: "practice", slug: "2021-hmmt-february-algebra-and-number-theory-3",
       answer: "25", prompt: "Enter the smallest value of $|P(0)|$.",
+      hints: [String.raw`For a polynomial with integer coefficients and integers $u\ne v$, what does $u-v$ always divide? What does that say about $P(0)$?`],
       solution: String.raw`__Necessary conditions.__ For an integer polynomial, $u-v$ divides $P(u)-P(v)$. So $10\mid P(0)-145$ and $9\mid P(0)-164$: $P(0)\equiv5\pmod{10}$ and $P(0)\equiv2\pmod9$, that is $P(0)\equiv65\pmod{90}$. The smallest possible $|P(0)|$ is then $25$ (from $-25$), unless $-25$ cannot be achieved.
 
 __Achieving $-25$.__ Look for $P(x)=-25+px+qx(x+10)$: $P(-10)=-25-10p=145$ gives $p=-17$; $P(9)=-25-153+171q=164$ gives $q=2$. So $P(x)=2x^2+3x-25$ works: $P(-10)=145$, $P(9)=164$, $P(0)=-25$. The answer is $25$.`
@@ -630,11 +637,13 @@ __Achieving $-25$.__ Look for $P(x)=-25+px+qx(x+10)$: $P(-10)=-25-10p=145$ gives
     "ch-pumac16": {
       kind: "practice", slug: "2016-pumac-division-a-number-theory-4",
       answer: "540", prompt: "Enter the sum.",
+      hints: [String.raw`What congruence does the condition on the last digit in base $b$ describe? How does the number of its solutions depend on the primes of $b$?`],
       solution: String.raw`"$n^2$ and $n$ end in the same digit in base $b$" means $n^2\equiv n\pmod b$. By {{ref:thm-idem}} there are $2^k$ such $n$ with $0\le n<b$, where $k$ is the number of primes dividing $b$. At least ten needs $k\ge4$. The smallest $b$ with four distinct prime factors are $2\cdot3\cdot5\cdot7=210$ and $2\cdot3\cdot5\cdot11=330$ (the next candidates, such as $2^2\cdot3\cdot5\cdot7=420$, are larger). The sum is $540$.`
     },
     "ch-pumac13": {
       kind: "practice", slug: "2013-pumac-division-a-number-theory-7",
       answer: "50", prompt: "Enter $n$.",
+      hints: [String.raw`How is the number of roots modulo $2013$ related to the numbers of roots modulo $3$, $11$ and $61$?`, String.raw`How many roots can a monic polynomial of degree $n$ have modulo a prime?`],
       solution: String.raw`__Count by primes.__ $2013=3\cdot11\cdot61$. By {{ref:thm-mult}}, the number of $r$ modulo $2013$ with $P(r)\equiv0$ is $N_3N_{11}N_{61}$, the root counts modulo each prime, so $N_3N_{11}N_{61}=1000$ with $N_3\le3$, $N_{11}\le11$, $N_{61}\le61$.
 
 __Which factorization?__ $N_3$ must divide $1000$, so $N_3\in\{1,2\}$. If $N_3=1$, then $N_{11}N_{61}=1000$ needs $N_{61}\ge1000/11>61$: impossible. So $N_3=2$ and $N_{11}N_{61}=500$, which with $N_{11}\le11$ and $N_{61}\le61$ forces $N_{11}=10$, $N_{61}=50$.
@@ -645,5 +654,5 @@ __The degree.__ By the bridge, $N_{61}=50$ needs $n\ge50$. Degree $50$ is enough
     }
   },
   review: { title: "Review Problems", items: ["r-units100", "r-lin7", "r-lehigh21", "r-ahsme99", "r-utah17j", "r-aime93", "r-mbmt18", "r-smt23", "r-mmaths18", "r-utah17s", "r-pumac22", "r-sq105", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-hmmt15", "ch-hmmt20f", "ch-hmmt20n", "ch-hmmt21", "ch-pumac16", "ch-pumac13"] }
+  challenge: { title: "Challenge Problems", items: ["ch-pumac16", "ch-hmmt15", "ch-hmmt20n", "ch-hmmt21", "ch-pumac13", "ch-hmmt20f"] }
 };

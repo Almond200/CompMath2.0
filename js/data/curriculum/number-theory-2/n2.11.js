@@ -125,11 +125,11 @@ __Choosing.__ Ask what the question is about. "How many factors of $p$", "is it 
 
 {{item:p-amc20}}
 
+{{item:p-amc22}}
+
 {{item:p-aime23}}
 
-{{item:p-aime02}}
-
-{{item:p-amc22}}`
+{{item:p-aime02}}`
     },
     "N2.11.4": {
       body: String.raw`An exact answer is only as good as the argument behind it. This section compares two solutions of the same problem, says which hypotheses each one uses, and repairs arguments that dropped one.
@@ -272,7 +272,7 @@ Modulo $14$: $9r\equiv-5\equiv9$, and $\gcd(9,14)=1$, so $r\equiv1\pmod{14}$. Wr
     "p-pumac10": {
       kind: "practice", slug: "2010-pumac-division-b-number-theory-8",
       answer: "503", prompt: "Enter the number.",
-      hints: [String.raw`A number ending in $2$ is even, not a multiple of $5$, and $\equiv2\pmod5$. Write $3$ and $67$ modulo $5$ as powers of $2$.`],
+      hints: [String.raw`What does ending in $2$ say about the number modulo $2$ and modulo $5$? Modulo $5$, can $3$ and $67$ be written in terms of one base?`],
       solution: String.raw`$2010=2\cdot3\cdot5\cdot67$, so a divisor is $2^a3^b5^c67^d$ with exponents from $0$ to $2010$. It ends in $2$ when it is even ($a\ge1$), not a multiple of $5$ ($c=0$) and $\equiv2\pmod5$. Modulo $5$, $3\equiv2^3$ and $67\equiv2$, and $2$ has order $4$, so the last condition is
 $$a+3b+d\equiv1\pmod4.$$
 Among $0,\dots,2010$ the residues $0,1,2,3$ modulo $4$ occur $503,503,503,502$ times. For each pair $(a,b)$, the number of good $d$ is $503$, or $502$ when the needed residue of $d$ is $3$, which happens when $a+3b\equiv2$. With $a$ from $1$ to $2010$ (residues $502,503,503,502$) and $3b$ (residues $503,502,503,503$), the pairs with $a+3b\equiv2$ number $3\cdot502\cdot503+503^2=503\cdot2009$. So
@@ -345,11 +345,12 @@ __The least $y$.__ $y(y+1)\ge x(x+1)$ and $y\ne x$, so $y>x$. For $x\ge20$, $x^2
     },
     "c-lte": {
       kind: "checkpoint",
-      q: String.raw`How many factors of $2$ does $3^{20}-1$ have? That is, find $v_2\!\left(3^{20}-1\right)$.`,
-      answer: "4", prompt: "Enter the number.",
+      q: String.raw`What is $v_2\!\left(3^{20}-1\right)$, the number of factors of $2$ in $3^{20}-1$?`,
+      choices: [String.raw`$2$`, String.raw`$3$`, String.raw`$4$`, String.raw`$5$`],
+      answer: "C",
       solution: String.raw`By lifting the exponent for $p=2$ and even $n$ (N2.5),
 $$\begin{aligned}v_2\!\left(3^{20}-1\right)&=v_2(3-1)+v_2(3+1)+v_2(20)-1\\&=1+2+2-1=4.\end{aligned}$$
-Directly: $3^{20}-1=(3^5-1)(3^5+1)(3^{10}+1)=242\cdot244\cdot59050$, with $1+2+1=4$ factors of $2$.`
+Directly: $3^{20}-1=(3^5-1)(3^5+1)(3^{10}+1)=242\cdot244\cdot59050$, with $1+2+1=4$ factors of $2$. So the answer is (c). The tempting $3$ uses the form for odd primes, $v_2(3-1)+v_2(20)=1+2$, which does not hold for $p=2$ and an even exponent: the factor $3+1$ brings two more $2$s. The $5$ comes from $v_2\left(3^2-1\right)+v_2(20)$, which counts the squaring twice; the correct version of that route is $v_2\left(3^2-1\right)+v_2(10)=3+1$.`
     },
     "ex-amc10": {
       kind: "example", slug: "2010-amc-10a-24",
@@ -503,7 +504,7 @@ and $N\equiv-t$ gives $4t\equiv2$, so $t\equiv4$. That makes $a\equiv5$, $b\equi
       title: "A power, split by the CRT",
       solution: String.raw`__Split.__ $1000=8\cdot125$. Modulo $8$, $2^{2026}\equiv0$, a valuation fact. Modulo $125$, $2$ is a unit and $\varphi(125)=100$, so $2^{2026}\equiv2^{26}$. With $2^7=128\equiv3$, $2^{26}=\left(2^7\right)^3\cdot2^5\equiv27\cdot32=864\equiv114\pmod{125}$.
 
-__Combine.__ The numbers $\equiv114\pmod{125}$ below $1000$ are $114,239,364,489,614,739,864$, and only $864$ is a multiple of $8$. The CRT says there is exactly one such residue modulo $1000$, so the list is complete: the last three digits are $864$.
+__Combine.__ The numbers $\equiv114\pmod{125}$ below $1000$ are $114,239,364,489,614,739,864,989$, and only $864$ is a multiple of $8$. The CRT says there is exactly one such residue modulo $1000$, so the list is complete: the last three digits are $864$.
 
 __Second check.__ $2^{2026}-2^{26}=2^{26}\left(2^{2000}-1\right)$ is a multiple of $8$ (first factor) and of $125$ (second factor, since $100\mid2000$). So $2^{2026}$ has the same last three digits as $2^{26}=67108864$.`
     },
@@ -616,7 +617,7 @@ So the answer is $\min(1009,1010)=1009$. Here the $2$s, not the $3$s, run out fi
     "ch-aime93": {
       kind: "practice", slug: "1993-aime-9",
       answer: "118", prompt: "Enter the number.",
-      hints: [String.raw`Label $k$ sits $\frac{k(k+1)}2-1$ steps from label $1$. Factor the difference of two such numbers.`],
+      hints: [String.raw`Label $k$ sits $\frac{k(k+1)}2-1$ steps from label $1$. When do two labels land on the same point, and what does the difference of their positions factor into?`],
       solution: String.raw`Label $k$ is at position $\frac{k(k+1)}2-1$ modulo $2000$. Labels $k$ and $1993$ coincide when $2000\mid\frac{1993\cdot1994-k(k+1)}2$, that is,
 $$4000=2^5\cdot5^3\mid(1993-k)(1994+k).$$
 The two factors add up to $3987$, which is odd and not a multiple of $5$, so one factor is odd and $5$ divides at most one of them. So $2^5$ divides one factor and $5^3$ one factor. For $1\le k\le1992$ neither factor is $0$ or $4000$, so they are split:
@@ -629,7 +630,7 @@ So the answer is $118$. Check: $\frac{1993\cdot1994}2-\frac{118\cdot119}2=198702
     "ch-aime26": {
       kind: "practice", slug: "2026-aime-i-8",
       answer: "244", prompt: "Enter the number.",
-      hints: [String.raw`Modulo $12$, every unit squares to $1$. So only the parity of each exponent matters.`],
+      hints: [String.raw`Modulo $12$, what is the square of each unit? What does that leave of each exponent?`],
       solution: String.raw`$17017=7\cdot11\cdot13\cdot17$, so a divisor is $7^a11^b13^c17^d$ with exponents from $0$ to $17$. Modulo $12$: $13\equiv1$, $17\equiv5$, $11\equiv7\cdot5$, and $5^2\equiv7^2\equiv1$. So the divisor is $\equiv7^{a+b}5^{b+d}$, and it is $\equiv5$ exactly when $a+b$ is even and $b+d$ is odd. Each exponent has $9$ even and $9$ odd values. Choose $b$ freely ($18$), then $a$ and $d$ from the right parity ($9$ each), and $c$ freely ($18$):
 $$N=18\cdot9\cdot9\cdot18=26244.$$
 The remainder is $244$.`
@@ -637,7 +638,7 @@ The remainder is $244$.`
     "ch-aime24": {
       kind: "practice", slug: "2024-aime-i-13",
       answer: "110", prompt: "Enter the number.",
-      hints: [String.raw`If $p\mid n^4+1$, what is the order of $n$ modulo $p$? Then lift each solution from $p$ to $p^2$.`],
+      hints: [String.raw`If $p\mid n^4+1$, what is the order of $n$ modulo $p$, and which primes allow that order? How does a root modulo $p$ lead to roots modulo $p^2$?`],
       solution: String.raw`__Find $p$.__ $n^4+1$ is never a multiple of $4$, so $p$ is odd. Then $n^4\equiv-1$ and $n^8\equiv1$, so $\operatorname{ord}_p(n)=8$ and $8\mid p-1$ (N2.3). The least prime $\equiv1\pmod8$ is $17$, and $17^2$ does divide some $n^4+1$, as the lifting shows.
 
 __Lift.__ Modulo $17$, the solutions of $n^4\equiv-1$ are the elements of order $8$: $2$, $8$, $9$ and $15$. Each lifts to exactly one solution modulo $289$, because the derivative $4n^3$ is not $\equiv0\pmod{17}$ (N2.5). For $n=8+17t$: $8^4+1=4097=14\cdot289+51$ and $4\cdot8^3=2048\equiv8\pmod{17}$, so
@@ -647,7 +648,7 @@ which needs $8t\equiv-3\pmod{17}$, so $t\equiv6$ and $n=110$. The other three li
     "ch-pumac19": {
       kind: "practice", slug: "2019-pumac-division-a-number-theory-6",
       answer: "24", prompt: "Enter the number.",
-      hints: [String.raw`For odd $p$, write $\frac{q^p-1}p=(q-1)\cdot\frac{1+q+\dots+q^{p-1}}p$. Are the two factors coprime?`],
+      hints: [String.raw`For odd $p$, how does $\frac{q^p-1}p$ split into $q-1$ and a second factor? Can the two parts share a prime?`],
       solution: String.raw`$p\mid q^p-1$ and $q^p\equiv q\pmod p$, so $q\equiv1\pmod p$.
 
 __$p=2$.__ $\frac{q^2-1}2=s^2$ is the Pell equation $q^2-2s^2=1$ (N2.9), with $q=3,17,99,577,\dots$. The primes up to $200$ are $3$ and $17$.
@@ -662,7 +663,7 @@ So the pairs are $(2,3)$ and $(2,17)$, and the sum is $5+19=24$.`
     "ch-pumac09": {
       kind: "practice", slug: "2009-pumac-division-a-number-theory-8",
       answer: "31", prompt: "Enter the number.",
-      hints: [String.raw`Which odd $M$ have $\varphi(M)$ a power of $2$? Then multiply such primes out in binary.`],
+      hints: [String.raw`Which odd $M$ have $\varphi(M)$ a power of $2$? What do products of such primes look like in binary?`],
       solution: String.raw`$M=\sigma(2^k)=2^{k+1}-1$ is odd. If $\varphi(M)$ is a power of $2$, every prime of $M$ appears once and is $1$ more than a power of $2$, so it is a Fermat prime $F_i=2^{2^i}+1$ (N2.4). So $M=\prod_{i\in I}F_i$ and $k=\sum_{i\in I}2^i$.
 
 Multiplying out, $\prod_{i\in I}\left(2^{2^i}+1\right)$ is a sum of distinct powers of $2$, one for each subset of $I$, so in binary it has $2^{|I|}$ ones, at the subset sums of $\{2^i\}$. For this to be $2^{k+1}-1$, all ones from place $0$ to $k$, the subset sums must fill $0,1,\dots,k$, which forces $I=\{0,1,\dots,r\}$ and $k=2^{r+1}-1$. Since $641\mid F_5$, $F_5$ is not prime, so $r\le4$ and $k\le31$. And $k=31$ works: $2^{32}-1=3\cdot5\cdot17\cdot257\cdot65537$, with $\varphi=2^{1+2+4+8+16}=2^{31}$.`
@@ -677,5 +678,5 @@ For $n=30$: take $1$, $2002$ and any $28$ more of the numbers $1+29j$. Every ele
     }
   },
   review: { title: "Review Problems", items: ["r-bmt16", "r-ahsme66", "r-mbmt25", "r-amc23", "r-aime12", "r-aime01", "r-amc07", "r-smt24", "r-crt", "r-val"] },
-  challenge: { title: "Challenge Problems", items: ["ch-aime93", "ch-aime26", "ch-aime24", "ch-pumac19", "ch-pumac09", "ch-aime02"] }
+  challenge: { title: "Challenge Problems", items: ["ch-aime93", "ch-aime26", "ch-pumac09", "ch-pumac19", "ch-aime02", "ch-aime24"] }
 };

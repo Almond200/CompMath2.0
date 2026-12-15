@@ -87,7 +87,7 @@ No book assumes a reader has completed another Volume III book. Each required re
 | Symmetric extremes | A3.4 derives the cubic criterion and when an interior target defeats it. | G3.10 checks geometric realizability. Neither book assumes the other has already proved the reduction. |
 | Proof of feasibility | N3.6 needs a reversible descent, C3.8 needs an assignment, A3.2 needs a lifted solution. | G3.1 requires a point in the permitted region realizing equality. In every book a bound or a necessary test is only the first step. |
 
-**Access to prerequisite extensions.** A3.5.3 supplies the fixed-point calculation, N3.1.1 the residue lists, N3.2.4 the generator test and C3.10.2 the variance definitions. A3.3 restates the factor meaning of multiplicity. Supply polynomial continuity where used and geometric decay where needed. Section lines marked **Builds on** list required inputs. A second-pass section may depend on core work. Core work may not depend on it.
+**Access to prerequisite extensions.** A3.5.3 supplies the fixed-point calculation, N3.1.1 the residue lists, N3.2.4 the generator test, N3.6.2 the divisor restrictions from the unit-fraction case and C3.10.2 the variance definitions. A3.3 restates the factor meaning of multiplicity. Supply polynomial continuity where used and geometric decay where needed. Section lines marked **Builds on** list required inputs. A second-pass section may depend on core work. Core work may not depend on it.
 
 ## Acceptance before marking a chapter complete
 

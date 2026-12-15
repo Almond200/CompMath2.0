@@ -14,7 +14,7 @@ Can $2027$ be written as a sum of two squares? Trying all $x$ up to $45$ would s
 
 - Congruences and the Chinese remainder theorem (N1.7, N2.1.3–N2.1.6).
 - Fermat's little theorem and Euler's theorem (N2.2.2, N2.2.5), and orders (N2.2.3).
-- Primitive roots, used once, in N2.6.3 (N2.3.3).`
+- Primitive roots, used once, in N2.6.5 (N2.3.3).`
   },
   sections: {
     "N2.6.1": {
@@ -64,6 +64,8 @@ __Proof.__ Add the possible values $0,1,4$ modulo $8$: two of them give $0,1,2,4
 
 {{item:p-ajhsme90}}
 
+{{item:p-pumac09}}
+
 {{item:p-umd09}}
 
 {{item:p-smt14}}
@@ -73,8 +75,6 @@ __Proof.__ Add the possible values $0,1,4$ modulo $8$: two of them give $0,1,2,4
 {{item:p-mmaths16}}
 
 {{item:p-ahsme82}}
-
-{{item:p-pumac09}}
 
 {{item:p-mod16}}`
     },
@@ -666,5 +666,5 @@ Starting from $2^{2012}=4^{1006}$ and halving $1005$ times reaches $4=1^2+1^2+1^
     }
   },
   review: { title: "Review Problems", items: ["r-mod9", "r-sum3", "r-sq64", "r-sq1000", "r-cube37", "r-p101", "r-utah16", "r-lehigh02", "r-hmmt22", "r-smt23"] },
-  challenge: { title: "Challenge Problems", items: ["ch-hmmt14", "ch-cmimc19", "ch-pumac17", "ch-pumac25", "ch-cmimc17", "ch-pumac12"] }
+  challenge: { title: "Challenge Problems", items: ["ch-pumac12", "ch-pumac17", "ch-pumac25", "ch-hmmt14", "ch-cmimc19", "ch-cmimc17"] }
 };

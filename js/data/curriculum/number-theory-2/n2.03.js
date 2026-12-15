@@ -110,6 +110,8 @@ The same reasoning applies to any exponent: a prime $q$ with $\operatorname{ord}
     "N2.3.3": {
       body: String.raw`Modulo $7$ the powers of $3$ are $3,2,6,4,5,1$: every unit appears. Modulo $13$ the powers of $2$ above also reach all $12$ units. A residue whose powers reach every unit is the most useful residue there is, because every unit can then be written as a power of it.
 
+The course plan lists this section as an extension, but later chapters use it: N2.4.3 counts the residues of each order modulo a prime, N2.6.5 finds which primes divide $n^2+n+1$, and N2.10.4 explains the rotations of a repeating decimal block. Each of them needs only the definition and {{ref:thm-primroot}}.
+
 :::definition def-primroot | Primitive root | primitive root
 Let $p$ be prime. A __primitive root__ modulo $p$ is an integer $g$ with $\operatorname{ord}_p(g)=p-1$. Then $g^0,g^1,\dots,g^{p-2}$ are the $p-1$ units modulo $p$, each once.
 :::
@@ -608,5 +610,5 @@ So the remainder is $\equiv5\pmod6$ and $\equiv301\pmod{337}$. Among $301,638,97
     }
   },
   review: { title: "Review Problems", items: ["r-wil97", "r-n25", "r-bmt21", "r-pumac15", "r-ord97", "r-pr29", "r-x10", "r-ps", "r-prodpr", "r-prod45"] },
-  challenge: { title: "Challenge Problems", items: ["ch-hmmt20f7", "ch-smt21nt7", "ch-hmmt24f6", "ch-smt21nt10", "ch-pumac15a7", "ch-chmmc22"] }
+  challenge: { title: "Challenge Problems", items: ["ch-chmmc22", "ch-pumac15a7", "ch-smt21nt7", "ch-hmmt24f6", "ch-smt21nt10", "ch-hmmt20f7"] }
 };
