@@ -2229,7 +2229,7 @@
       // LaTeX ("Powers of $x + 1/x$", "Trailing Zeros of $n!$"), and a surface left off here
       // shows the raw dollar signs instead of typesetting them (the link rows, the recent rows
       // and the Did-you-know footer were, until 2026-10-30).
-      container.querySelectorAll(".book-search-option, .practice-answer-math, .practice-explanation, .practice-topic-option, .lar-name, .card-desc, .card-name, .card-example, .detail-body, .key-forms, .related-item, .problem-q, .problem-sol, .strat-name, .prob-strategy, .prob-strategy-box, .trick-prose, .cp-head, .cp-desc, .wiki-list a, .dym-link, .card-lead, .lead-box, .contest-profile, .supp-math, .prob-chain, .lp-sol, .prob-think, .sp-chain, .tt-title, .tt-sample, .tt-blurb, .topic-blurb, .topic-step, .ix-cards, .ix-topic, .rc-name, .rs-box, .hw-example, .back-link, .prob-statement, .dyk-fact, .dyk-foot, .card-link, .rc-meta, .lb-shelf, .learn-h, .lb-lessons, .lb-chapters, .bk-bar-t, .bk-foot-t, .bk-ch-title, .bk-toc, .home-cotd, .lc-q, .lc-result, .lx-q, .lx-s, .lp-related, .study-links, [data-resource-practice], .lp-strategies, .ge, .list-section-title").forEach(el => {
+      container.querySelectorAll(".book-search-option, .practice-answer-math, .practice-explanation, .practice-topic-option, .lar-name, .card-desc, .card-name, .card-example, .detail-body, .key-forms, .related-item, .problem-q, .problem-sol, .strat-name, .prob-strategy, .prob-strategy-box, .trick-prose, .cp-head, .cp-desc, .wiki-list a, .dym-link, .card-lead, .lead-box, .contest-profile, .supp-math, .prob-chain, .lp-sol, .prob-think, .sp-chain, .tt-title, .tt-sample, .tt-blurb, .topic-blurb, .topic-step, .ix-cards, .ix-topic, .rc-name, .rs-box, .hw-example, .back-link, .prob-statement, .dyk-fact, .dyk-foot, .card-link, .rc-meta, .lb-shelf, .learn-h, .lb-lessons, .lb-chapters, .bk-bar-t, .bk-foot-t, .bk-ch-title, .bk-toc, .home-cotd, .lc-q, .lc-result, .lx-q, .lx-s, .lp-related, .study-links, [data-resource-practice], .lp-strategies, .ge, .list-section-title, .lesson-practice, .topic-header h1, .special-page, .red-link").forEach(el => {
         if (skip(el) || el.hasAttribute("data-description-formatted")) return;
         renderMathInElement(el, {
           delimiters: [
@@ -2240,6 +2240,13 @@
         });
       });
     }
+    // Any link still showing a $...$ name (a surface left off the list above) is typeset too, so
+    // no link text in the app shows raw LaTeX (owner, 2026-12-15: a textbook's "Practice this
+    // more" list showed "Minimizing $\frac{y - a}{x - b}$ as a Slope").
+    if (window.renderMathInElement) container.querySelectorAll("a").forEach(a => {
+      if (!/\$[^$]+\$/.test(a.textContent) || skip(a)) return;
+      renderMathInElement(a, { delimiters: [{ left: "$", right: "$", display: false }], throwOnError: false });
+    });
     bindMathPunctuation(container);
     tidyDiagrams(container);
     requestAnimationFrame(() => fitInlineMath(container));
@@ -2735,7 +2742,7 @@
 
   function tagRowHtml(f, queryTokens, topics) {
     const tchips = (topics || []).map(t =>
-      `<span class="topic-chip" data-topic="${escapeAttr(t.id)}" title="Browse everything tagged &ldquo;${escapeAttr(t.label)}&rdquo;">${escapeAttr(t.label)}</span>`);
+      `<span class="topic-chip" data-topic="${escapeAttr(t.id)}" title="Browse every card tagged &ldquo;${escapeAttr(t.label)}&rdquo;">${escapeAttr(t.label)}</span>`);
     const tags = f.keywords.slice(0, 6).map(k => {
       const hit = queryTokens && queryTokens.some(tok =>
         wordsOf(k).some(w => w === tok || (tok.length >= 3 && w.startsWith(tok))));
@@ -9308,7 +9315,12 @@ The book remembers the last lesson you opened, in this browser, and the contents
     const selWrap = advEl.querySelector("#adv-selected-wrap");
     const label = advEl.querySelector("#adv-grid-label");
     const q = inp ? inp.value.trim() : "";
-    if (sel) sel.innerHTML = advDraft.tags.size ? [...advDraft.tags].map(advTagSelHtml).join("") : "";
+    if (sel) {
+      const grew = advDraft.tags.size > sel.children.length;
+      sel.innerHTML = advDraft.tags.size ? [...advDraft.tags].map(advTagSelHtml).join("") : "";
+      // Past half the dialog the selected tags scroll; a tag just added is brought into view.
+      if (grew) sel.scrollTop = sel.scrollHeight;
+    }
     if (selWrap) selWrap.hidden = advDraft.tags.size === 0;
     if (label) label.textContent = q ? "Matching tags" : "Popular tags";
     if (grid) {
@@ -9342,7 +9354,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
     const r = getRoute();
     advDraft = { tags: new Set(r.type === "topic" ? r.labels : []) };
     advEl = document.createElement("div");
-    advEl.className = "modal-overlay";
+    advEl.className = "modal-overlay app-wide";
     advEl.innerHTML = `
       <div class="modal adv-modal adv-tagmodal" role="dialog" aria-label="Browse formulas by tag">
         <div class="modal-head">
@@ -9351,12 +9363,16 @@ The book remembers the last lesson you opened, in this browser, and the contents
         </div>
         <div class="adv-tagpick">
           <input class="adv-tag-search" id="adv-tag-search" type="search" placeholder="Search tags&hellip; (e.g. &ldquo;circle&rdquo;, &ldquo;modular&rdquo;, &ldquo;recursion&rdquo;)" aria-label="Search tags" autocomplete="off">
-          <div class="adv-selected-wrap" id="adv-selected-wrap" hidden>
-            <div class="adv-pick-label">Selected</div>
-            <div class="adv-tag-selected" id="adv-tag-selected"></div>
+          <div class="adv-lists">
+            <div class="adv-selected-wrap" id="adv-selected-wrap" hidden>
+              <div class="adv-pick-label">Selected</div>
+              <div class="adv-tag-selected" id="adv-tag-selected"></div>
+            </div>
+            <div class="adv-grid-wrap">
+              <div class="adv-pick-label" id="adv-grid-label">Popular tags</div>
+              <div class="adv-tag-grid" id="adv-tag-grid"></div>
+            </div>
           </div>
-          <div class="adv-pick-label" id="adv-grid-label">Popular tags</div>
-          <div class="adv-tag-grid" id="adv-tag-grid"></div>
         </div>
         <div class="settings-actions adv-modal-actions">
           <button class="settings-reset" id="adv-reset">Clear</button>
@@ -9635,8 +9651,9 @@ The book remembers the last lesson you opened, in this browser, and the contents
   // them (a click or a tap) and pressing a section under "Move to". Every change is saved at
   // once and can be undone; Done closes the editor.
   // An app-styled confirmation in place of the browser's (owner's standing preference): a modal
-  // card with a title, a line, Cancel and the action. Escape, Cancel or a click outside
-  // declines; Cancel has the focus, so a stray Enter does nothing harmful. Resolves true or false.
+  // card with a title, a line, the action and an X. Escape, the X or a click outside declines;
+  // the X has the focus, so a stray Enter does nothing harmful. Resolves true or false. A popup
+  // with an X has no Cancel button beside it (owner, 2026-12-15).
   function appConfirm({ title, text, ok = "OK", danger = false, signal }) {
     return new Promise(resolve => {
       if (signal?.aborted) { resolve(false); return; }
@@ -9647,9 +9664,8 @@ The book remembers the last lesson you opened, in this browser, and the contents
           <h3 id="app-confirm-t">${escapeAttr(title)}</h3>
           ${text ? `<p>${escapeAttr(text)}</p>` : ""}
           <div class="app-confirm-actions">
-            <button type="submit" value="cancel" class="hp-btn hp-btn-soft">Cancel</button>
             <button type="submit" value="ok" class="hp-btn${danger ? " app-confirm-danger" : ""}">${escapeAttr(ok)}</button>
-          </div><button type="submit" value="close" class="modal-close app-dialog-x" aria-label="Close">${uiIcon("close")}</button></form>`;
+          </div><button type="submit" value="cancel" class="modal-close app-dialog-x" aria-label="Close">${uiIcon("close")}</button></form>`;
       document.body.appendChild(d);
       const abort = () => { if (d.open) d.close("cancel"); };
       signal?.addEventListener("abort", abort, { once:true });
@@ -11318,7 +11334,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
   const famsOpen = key => contestExpansions.get(key) ?? state.contestLists === "show";
   const famShown = (f, key = "browse-contests") => famsOpen(key) || CORE_FAMS.has(f);
   // n counts the contests hidden when the list is folded.
-  const famMoreLabel = (n, open) => open ? "Show fewer" : `Show ${n} more contest${n === 1 ? "" : "s"}`;
+  const famMoreLabel = (n, open) => open ? "Show fewer contests" : `Show ${n} more contest${n === 1 ? "" : "s"}`;
   const famMoreBtn = (n, cls = "show-more-btn", key = "browse-contests") => n > 0 ? `<button type="button" class="${cls} fam-more-btn" data-fam-list="${key}" data-fam-n="${n}" aria-expanded="${famsOpen(key)}">${famMoreLabel(n, famsOpen(key))}</button>` : "";
   // Every contest is rendered; a folded row carries the list's key and is hidden
   // while the list is folded, so the button only shows or hides it, without redrawing the page
@@ -13369,7 +13385,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
     const chips = (keys, names, set, attr, count) => keys.map(k =>
       `<button type="button" class="filter-chip${set.has(k) ? " active" : ""}" aria-pressed="${set.has(k)}" data-${attr}="${k}">${names[k]} <span class="fc-count">${count[k] || 0}</span></button>`).join("");
     settingsEl = document.createElement("div");
-    settingsEl.className = "modal-overlay";
+    settingsEl.className = "modal-overlay app-wide";
     settingsEl.innerHTML = `
       <div class="modal settings-modal" role="dialog" aria-label="Filters">
         <div class="modal-head">
@@ -13746,7 +13762,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
   function openListExport(l) {
     appDialog(`<h3>Export &ldquo;${escapeAttr(l.name)}&rdquo;</h3>
       <p>Save this list as a file. Importing it, from the + beside Your lists on any device, brings back the list exactly: its cards, description, sections and their descriptions, including sections set aside by Ungroup.</p>
-      <div class="app-confirm-actions"><button type="button" class="hp-btn hp-btn-soft" data-dlg="cancel">Cancel</button><button type="button" class="hp-btn" data-dlg="file">Download file</button></div>`, d => {
+      <div class="app-confirm-actions"><button type="button" class="hp-btn" data-dlg="file">Download file</button></div>`, d => {
       d.addEventListener("click", e => {
         const b = e.target.closest("[data-dlg]"); if (!b) return;
         if (b.dataset.dlg === "file") { downloadListFile(l); toast("List saved as a file"); }
@@ -13766,7 +13782,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
           <strong>Drop a list file here</strong><span>or click to choose one</span></label>
         <p class="nl-error" role="alert" hidden></p>
       </div>
-      <div class="app-confirm-actions"><button type="button" class="hp-btn hp-btn-soft" data-dlg="cancel">Cancel</button></div>`, d => {
+      <div class="app-confirm-actions" hidden><button type="button" class="hp-btn hp-btn-soft" data-dlg="back">${uiIcon("arrow-left")} Back</button></div>`, d => {
       const imp = d.querySelector(".nl-import"), drop = d.querySelector(".nl-drop"), input = drop.querySelector("input"), err = d.querySelector(".nl-error");
       const take = file => {
         if (!file) return;
@@ -13782,8 +13798,15 @@ The book remembers the last lesson you opened, in this browser, and the contents
       d.addEventListener("click", e => {
         const b = e.target.closest("[data-dlg]"); if (!b) return;
         if (b.dataset.dlg === "blank") { d.close(); makeBlankList(); }
-        else if (b.dataset.dlg === "import") { d.querySelector(".nl-choices").hidden = true; imp.hidden = false; d.querySelector("h3").textContent = "Import a list"; drop.focus(); }
-        else d.close();
+        // Import shows the drop area and a Back button, which returns to the two choices.
+        else if (b.dataset.dlg === "import" || b.dataset.dlg === "back") {
+          const importing = b.dataset.dlg === "import";
+          d.querySelector(".nl-choices").hidden = importing; imp.hidden = !importing;
+          d.querySelector(".app-confirm-actions").hidden = !importing;
+          d.querySelector("h3").textContent = importing ? "Import a list" : "New list";
+          if (!importing) err.hidden = true;
+          (importing ? drop : d.querySelector('[data-dlg="import"]')).focus();
+        }
       });
       drop.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); input.click(); } });
       input.addEventListener("change", () => take(input.files && input.files[0]));

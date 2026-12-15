@@ -591,7 +591,7 @@
     const es = (M.glossary || []).slice().map(g => ({ ...g, sort: g.term })).sort((a, c) => byName(a.term, c.term));
     const card = id => { const name = kit && kit.cardName(id); return name ? `<a class="card-link" href="#/f/${id}" data-card="${id}">${esc(name)}</a>` : ""; };
     return `<p class="learn-note">The book's terms, each in a sentence or two, with the section that introduces it. A term with a reference card links to the card as well.</p>`
-      + lettered(es, list => `<dl class="cp-gloss">${list.map(g => `<dt id="cp-gl-${slugify(g.term)}">${inline(g.term)}</dt><dd>${inline(g.def)} <span class="cp-at">${[].concat(g.at || []).map(l => locHtml(b, l)).join(", ")}${g.card ? `${g.at ? " &middot; " : ""}Card: ${[].concat(g.card).map(card).join(", ")}` : ""}</span></dd>`).join("")}</dl>`);
+      + lettered(es, list => `<dl class="cp-gloss">${list.map(g => `<div class="cp-gl-e" id="cp-gl-${slugify(g.term)}"><dt>${inline(g.term)}</dt><dd>${inline(g.def)} <span class="cp-at">${[].concat(g.at || []).map(l => locHtml(b, l)).join(", ")}${g.card ? `${g.at ? " &middot; " : ""}Card: ${[].concat(g.card).map(card).join(", ")}` : ""}</span></dd></div>`).join("")}</dl>`);
   }
   // The subject index's links are generated (B6 §5.2): each term carries a pattern ("find"), and its
   // links are the sections where it is taught or used most, with the Examples whose titles name it.
@@ -747,7 +747,7 @@
     link.rel = "stylesheet"; link.href = src.getAttribute("href"); link.dataset.previewCssLive = "";
     document.head.appendChild(link);
   }
-  let pendingAnchor = null;
+  let pendingAnchor = null, pendingFlash = false;
   let shown = null;   // the last render's place and hash, so a reset can draw the page again
   function render($content, hash, appKit) {
     kit = appKit; shown = { $content, hash };
@@ -768,7 +768,8 @@
       kit.wireRail(art); typeset(art);
       const target = pendingAnchor && document.getElementById(pendingAnchor);
       pendingAnchor = null;
-      if (target) landOn(target);
+      if (target) landOn(target, pendingFlash);
+      pendingFlash = false;
       return;
     }
     const units = matterUnits(book);
@@ -792,18 +793,33 @@
     if (data) { progress().read[chapterKey + "/" + (page || "intro")] = Date.now(); save(); }
     const target = pendingAnchor && document.getElementById(pendingAnchor);
     pendingAnchor = null;
-    if (target) landOn(target);
+    if (target) landOn(target, pendingFlash);
+    pendingFlash = false;
   }
   // A cross-reference opens its page at the target. Archive statements, figures and math above the
   // target finish loading after the first scroll and push it down, so the scroll is repeated while
   // the page settles, and stops as soon as the reader scrolls for themselves.
-  function landOn(el) {
+  // A search result (or an index's "see" reference) is also marked with the live books' band: a
+  // light blue field behind the entry, held for a moment and then faded (owner, 2026-12-15), and
+  // the entry is brought to the middle of the screen, clear of the header bars.
+  function landOn(el, mark) {
     const ac = new AbortController(); let moved = false;
     for (const t of ["wheel", "touchstart", "keydown", "mousedown"]) addEventListener(t, () => { moved = true; }, { once: true, passive: true, signal: ac.signal });
-    const go = () => { if (!moved && el.isConnected) el.scrollIntoView({ block: "start" }); };
+    if (mark) flash(el);
+    const go = () => { if (!moved && el.isConnected) el.scrollIntoView({ block: mark ? "center" : "start" }); };
     requestAnimationFrame(go);
     [250, 700, 1500].forEach(ms => setTimeout(go, ms));
     setTimeout(() => ac.abort(), 1600);
+  }
+  function flash(el) {
+    el.tabIndex = -1;
+    el.classList.add("bks-target");
+    el.focus({ preventScroll: true });
+    el.classList.remove("bks-found");
+    void el.offsetWidth;
+    el.classList.add("bks-found");
+    clearTimeout(el._bksTimer);
+    el._bksTimer = setTimeout(() => el.classList.remove("bks-found"), 4800);
   }
   function typeset(el) {
     if (root.renderMathInElement) root.renderMathInElement(el, {
@@ -1012,10 +1028,10 @@
   function searchGo(box, r) {
     searchClose(box);
     if (!r) return;
-    if (r.anchor) pendingAnchor = r.anchor;
+    if (r.anchor) { pendingAnchor = r.anchor; pendingFlash = true; }
     if (location.hash === r.href) {
-      const el = r.anchor && document.getElementById(r.anchor); pendingAnchor = null;
-      if (el) el.scrollIntoView({ block: "start", behavior: "smooth" });
+      const el = r.anchor && document.getElementById(r.anchor); pendingAnchor = null; pendingFlash = false;
+      if (el) { flash(el); el.scrollIntoView({ block: "center", behavior: "smooth" }); }
     } else location.hash = r.href;
   }
 
@@ -1069,9 +1085,13 @@
       else if (s && !s.disabled) setOpen(s.dataset.cpShow, art, !s.classList.contains("is-open"));
       else if (ref) {
         // A cross-reference on the same page scrolls to its target; on another page it opens there.
-        const el = document.getElementById(ref.dataset.cpAnchor);
-        if (el && ref.getAttribute("href") === location.hash) { e.preventDefault(); el.scrollIntoView({ block: "start", behavior: "smooth" }); }
-        else pendingAnchor = ref.dataset.cpAnchor;
+        const el = document.getElementById(ref.dataset.cpAnchor), see = /^cp-(ix|gl)-/.test(ref.dataset.cpAnchor);
+        if (el && ref.getAttribute("href") === location.hash) {
+          e.preventDefault();
+          if (see) flash(el);
+          el.scrollIntoView({ block: see ? "center" : "start", behavior: "smooth" });
+        }
+        else { pendingAnchor = ref.dataset.cpAnchor; pendingFlash = see; }
       }
     });
     document.addEventListener("keydown", e => {

@@ -125,7 +125,7 @@ for(const theme of ['light','dark']){
     assert.deepEqual(page.errors,[]);await page.close();
   }
   // 8. Reset textbook: a blue text button between the counts and Continue; the app's confirm
-  // popup; Cancel keeps everything, Reset forgets only this book's answers and reading.
+  // popup; its X keeps everything, Reset forgets only this book's answers and reading.
   {
     const page=await open(browser,{theme});
     const stored=k=>page.evaluate(key=>JSON.parse(localStorage.getItem(key)||'null'),k);
@@ -139,7 +139,7 @@ for(const theme of ['light','dark']){
     await reset.click();let dlg=page.locator('dialog.app-confirm');await dlg.waitFor();
     eq((await dlg.locator('button[value="ok"]').innerText()).trim(),'Reset',`the popup's action is Reset (${theme})`);
     await dlg.locator('button[value="cancel"]').click();await dlg.waitFor({state:'detached'});
-    eq(Object.keys((await stored('mq-learn2')).checks).length,3,`Cancel keeps the answers (${theme})`);
+    eq(Object.keys((await stored('mq-learn2')).checks).length,3,`the X keeps the answers (${theme})`);
     await reset.click();dlg=page.locator('dialog.app-confirm');await dlg.waitFor();
     await dlg.locator('button[value="ok"]').click();await dlg.waitFor({state:'detached'});await page.waitForTimeout(200);
     const after=await stored('mq-learn2');
@@ -193,7 +193,8 @@ for(const theme of ['light','dark']){
     const x=dlg.locator('.app-dialog-x');ok(await x.isVisible(),`a confirmation has an X (${theme})`);
     eq(await x.getAttribute('aria-label'),'Close',`the X is named Close (${theme})`);
     eq(await dlg.evaluate(d=>getComputedStyle(d,'::backdrop').backgroundColor),await varColor(page,'--backdrop'),`popups share one backdrop (${theme})`);
-    eq(await page.evaluate(()=>document.activeElement.textContent.trim()),'Cancel',`the confirmation still opens on Cancel (${theme})`);
+    eq(await page.evaluate(()=>document.activeElement.getAttribute('aria-label')),'Close',`the confirmation opens on its X, so a stray Enter does nothing (${theme})`);
+    eq(await dlg.locator('button',{hasText:'Cancel'}).count(),0,`a popup with an X has no Cancel button (${theme})`);
     await x.click();await dlg.waitFor({state:'detached'});
     assert.deepEqual(page.errors,[]);await page.close();
   }
@@ -229,6 +230,76 @@ for(const theme of ['light','dark']){
       assert.deepEqual(p2.errors,[]);await p2.close();
     }
   }
+  // 12. The owner's UI asks of 2026-12-15.
+  {
+    const page=await open(browser,{theme});
+    // No raw LaTeX in a textbook's links: M2.6's Practice this more names "Minimizing $\frac{y-a}{x-b}$ as a Slope".
+    const rawLinks=()=>page.evaluate(()=>[...document.querySelectorAll('#content a')].map(a=>a.textContent).filter(t=>/\$[^$]+\$/.test(t)));
+    for(const url of ['#/learn/amc-number-theory/m2/6','#/learn/aime-algebra/a5','#/preview/algebra-2/a2.1/1','#/preview/algebra-2/back/glossary']){
+      await page.goto(base+'/'+url);await page.locator('#content .lp-main, #content .bk-body').first().waitFor();await page.waitForTimeout(500);
+      assert.deepEqual(await rawLinks(),[],`no link on ${url} shows raw LaTeX (${theme})`);checks++;
+    }
+    // Special pages (the audit's items 1 to 3): a card name with math in the heading and the links.
+    for(const cmd of ['whatlinkshere','problemsusing']){
+      await page.goto(base+'/#/special/'+cmd+'/reciprocal-power-sums');await page.locator('.special-page').waitFor();await page.waitForTimeout(300);
+      ok(await page.locator('.topic-header h1 .katex').count()===1&&!/\$/.test(await page.locator('.topic-header h1').innerText()),`Special:${cmd}'s heading typesets the card's math (${theme})`);
+      assert.deepEqual(await rawLinks(),[],`no link on Special:${cmd} shows raw LaTeX (${theme})`);checks++;
+    }
+    await page.goto(base+'/#/learn/amc-number-theory/m2/6');await page.locator('.lesson-practice').waitFor();await page.waitForTimeout(300);
+    ok(await page.locator('.lesson-practice a .katex').count()>0,`the lesson's Practice this more links typeset their math (${theme})`);
+    // The button under a card's contest sections that folds the extra contests says so.
+    await page.goto(base+'/#/f/dirichlet-convolution');const more=page.locator('.contest-refs .fam-more-btn');await more.waitFor();
+    await more.click();eq((await more.innerText()).trim(),'Show fewer contests',`the contests' fold-up button says Show fewer contests (${theme})`);
+    // A topic chip's hover label reads "Browse every card tagged".
+    await page.goto(base+'/#/f/pythagorean-theorem');const chip=page.locator('.topic-chip').first();await chip.waitFor({state:'attached'});
+    ok(/^Browse every card tagged /.test(await chip.evaluate(el=>el.dataset.hint||el.title||'')),`a topic chip says Browse every card tagged (${theme})`);
+    // Browse by Tag is app-wide, so it is blue on Learn's green pages: the apply button, Clear,
+    // the chosen chips and a chip's hover. Selected tags take at most half the space and scroll.
+    await page.goto(base+'/#/learn');await page.locator('#lists-new').waitFor();
+    const blue=await varColor(page,'--accent');
+    ok(blue!==await varColor(page,'--space'),`Learn's area color differs from the app's blue (${theme})`);
+    await page.locator('#adv-btn').click();const modal=page.locator('.adv-tagmodal');await modal.waitFor();
+    const chips=modal.locator('#adv-tag-grid .adv-tag-chip');
+    await chips.first().hover();await page.waitForTimeout(200);
+    eq(await style(chips.first(),'color'),blue,`a tag's hover is blue (${theme})`);
+    for(let i=0;i<3;i++)await chips.first().click();
+    eq(await style(modal.locator('#adv-apply'),'backgroundColor'),blue,`Show N cards is blue (${theme})`);
+    eq(await style(modal.locator('.adv-tag-sel').first(),'color'),blue,`the selected tags are blue (${theme})`);
+    await modal.locator('#adv-reset').hover();await page.waitForTimeout(200);
+    eq(await style(modal.locator('#adv-reset'),'color'),blue,`Clear's hover is blue (${theme})`);
+    for(let i=0;i<70;i++)await chips.first().click();
+    const h=await modal.evaluate(m=>{const r=q=>m.querySelector(q).getBoundingClientRect().height,sel=m.querySelector('#adv-tag-selected');return {all:r('.adv-lists'),sel:r('#adv-selected-wrap'),grid:r('.adv-grid-wrap'),scrolls:sel.scrollHeight>sel.clientHeight+1,last:sel.lastElementChild.getBoundingClientRect().bottom<=sel.getBoundingClientRect().bottom+1};});
+    ok(h.sel<=h.all/2+1,`selected tags take at most half the space (${theme}): ${JSON.stringify(h)}`);
+    ok(h.grid>=h.all/2-16,`Popular tags keeps at least half (${theme}): ${JSON.stringify(h)}`);
+    ok(h.scrolls&&h.last,`the selected tags scroll, showing the newest (${theme})`);
+    await page.keyboard.press('Escape');
+    // New list: only the X, no Cancel; Import a list has Back, which returns to the two choices.
+    await page.locator('#lists-new').click();const nl=page.locator('dialog.app-dialog');await nl.waitFor();
+    eq(await nl.locator('button',{hasText:'Cancel'}).count(),0,`New list has no Cancel beside its X (${theme})`);
+    ok(await nl.locator('.app-dialog-x').isVisible(),`New list has an X (${theme})`);
+    ok(!(await nl.locator('[data-dlg="back"]').isVisible()),`the first step has no Back (${theme})`);
+    await nl.locator('[data-dlg="import"]').click();const back=nl.locator('[data-dlg="back"]');
+    ok(await back.isVisible()&&(await back.innerText()).trim()==='Back',`Import a list has Back (${theme})`);
+    eq((await nl.locator('h3').innerText()).trim(),'Import a list',`the import step is titled (${theme})`);
+    await back.click();
+    eq((await nl.locator('h3').innerText()).trim(),'New list',`Back returns to New list (${theme})`);
+    ok(await nl.locator('[data-dlg="blank"]').isVisible()&&!(await nl.locator('.nl-drop').isVisible())&&!(await back.isVisible()),`Back shows the two choices again (${theme})`);
+    await nl.locator('.app-dialog-x').click();await nl.waitFor({state:'detached'});
+    // The new books' search marks a glossary or index entry with the live books' fading blue band.
+    for(const [q,group,sel] of [['Union and intersection','Glossary','.cp-gl-e'],['absolute value','Index','.cp-ix li']]){
+      await page.goto(base+'/#/preview/algebra-2');const inp=page.locator('.cp-search input:visible').first();await inp.waitFor();
+      await inp.fill(q);await page.locator('.cp-search .book-search-option:visible',{hasText:group}).first().click();
+      const found=page.locator(sel+'.bks-found');await found.waitFor();
+      ok((await found.innerText()).toLowerCase().includes(q.toLowerCase()),`the ${group.toLowerCase()} result is marked (${theme})`);
+      const band=await found.evaluate(el=>{const b=getComputedStyle(el,'::before');return {bg:b.backgroundColor,anim:b.animationName,top:b.top,left:b.left};});
+      ok(band.anim==='bks-glow'&&/91, 140, 255/.test(band.bg),`the ${group.toLowerCase()} band is the live books' blue (${theme}): ${JSON.stringify(band)}`);
+      ok(band.top==='-4px'&&band.left==='-8px',`the band stays close to its entry (${theme}): ${JSON.stringify(band)}`);
+      const y=await found.evaluate(el=>{const r=el.getBoundingClientRect();return r.top>80&&r.bottom<innerHeight;});
+      ok(y,`the marked entry is in view below the header bars (${theme})`);
+      if(theme==='light'){await page.waitForTimeout(5200);eq(await page.locator(sel+'.bks-found').count(),0,`the band fades away (${group})`);}
+    }
+    assert.deepEqual(page.errors,[]);await page.close();
+  }
 }
-console.log(`textbook centering and rail, Study sidebars, app-wide blue controls, answer choices, filter chips, page tools, the contest box, Reset textbook, hover labels, checkboxes, popups, focus rings and the settings previews' area colors: ${checks} checks passed`);
+console.log(`textbook centering and rail, Study sidebars, app-wide blue controls, answer choices, filter chips, page tools, the contest box, Reset textbook, hover labels, checkboxes, popups, focus rings, the settings previews' area colors, link math, Browse by Tag, New list and the new books' search band: ${checks} checks passed`);
 }finally{await browser.close();}})().catch(e=>{console.error(e);process.exit(1);});
