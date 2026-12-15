@@ -9683,6 +9683,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
           <h3 id="app-confirm-t">${escapeAttr(title)}</h3>
           ${text ? `<p>${escapeAttr(text)}</p>` : ""}
           <div class="app-confirm-actions">
+            ${danger ? `<button type="submit" value="cancel" class="hp-btn hp-btn-soft app-confirm-cancel">Cancel</button>` : ""}
             <button type="submit" value="ok" class="hp-btn${danger ? " app-confirm-danger" : ""}">${escapeAttr(ok)}</button>
           </div><button type="submit" value="cancel" class="modal-close app-dialog-x" aria-label="Close">${uiIcon("close")}</button></form>`;
       document.body.appendChild(d);
@@ -9691,7 +9692,9 @@ The book remembers the last lesson you opened, in this browser, and the contents
       d.addEventListener("close", () => { signal?.removeEventListener("abort", abort); resolve(d.returnValue === "ok" && !signal?.aborted); d.remove(); }, { once: true });
       d.addEventListener("click", e => { if (e.target === d) d.close("cancel"); });
       d.showModal();
-      d.querySelector('button[value="cancel"]').focus();
+      // A red confirmation (Delete, Reset) keeps a Cancel button beside its action (owner,
+      // 2026-12-15); it opens on Cancel, others on their X, so a stray Enter does nothing.
+      (d.querySelector(".app-confirm-cancel") || d.querySelector('button[value="cancel"]')).focus();
     });
   }
   let groupEdit = null;   // { listId, undo: [snapshots], redo: [snapshots], selected: Set, renaming: index }

@@ -138,7 +138,10 @@ for(const theme of ['light','dark']){
     ok(ys[0]<ys[1]&&ys[1]<ys[2],`Reset textbook sits between the counts and Continue (${theme}): ${ys}`);
     await reset.click();let dlg=page.locator('dialog.app-confirm');await dlg.waitFor();
     eq((await dlg.locator('button[value="ok"]').innerText()).trim(),'Reset',`the popup's action is Reset (${theme})`);
-    await dlg.locator('button[value="cancel"]').click();await dlg.waitFor({state:'detached'});
+    await dlg.locator('.app-confirm-cancel').click();await dlg.waitFor({state:'detached'});
+    eq(Object.keys((await stored('mq-learn2')).checks).length,3,`Cancel keeps the answers (${theme})`);
+    await reset.click();dlg=page.locator('dialog.app-confirm');await dlg.waitFor();
+    await dlg.locator('.app-dialog-x').click();await dlg.waitFor({state:'detached'});
     eq(Object.keys((await stored('mq-learn2')).checks).length,3,`the X keeps the answers (${theme})`);
     await reset.click();dlg=page.locator('dialog.app-confirm');await dlg.waitFor();
     await dlg.locator('button[value="ok"]').click();await dlg.waitFor({state:'detached'});await page.waitForTimeout(200);
@@ -193,8 +196,10 @@ for(const theme of ['light','dark']){
     const x=dlg.locator('.app-dialog-x');ok(await x.isVisible(),`a confirmation has an X (${theme})`);
     eq(await x.getAttribute('aria-label'),'Close',`the X is named Close (${theme})`);
     eq(await dlg.evaluate(d=>getComputedStyle(d,'::backdrop').backgroundColor),await varColor(page,'--backdrop'),`popups share one backdrop (${theme})`);
-    eq(await page.evaluate(()=>document.activeElement.getAttribute('aria-label')),'Close',`the confirmation opens on its X, so a stray Enter does nothing (${theme})`);
-    eq(await dlg.locator('button',{hasText:'Cancel'}).count(),0,`a popup with an X has no Cancel button (${theme})`);
+    // A red confirmation keeps Cancel beside its action (owner, 2026-12-15) and opens on it.
+    eq((await page.evaluate(()=>document.activeElement.textContent)).trim(),'Cancel',`a red confirmation opens on Cancel, so a stray Enter does nothing (${theme})`);
+    const acts=await dlg.locator('.app-confirm-actions button').evaluateAll(b=>b.map(x=>x.textContent.trim()));
+    assert.deepEqual(acts,['Cancel','Reset'],`a red confirmation has Cancel, then its action (${theme})`);checks++;
     await x.click();await dlg.waitFor({state:'detached'});
     assert.deepEqual(page.errors,[]);await page.close();
   }
@@ -307,7 +312,8 @@ for(const theme of ['light','dark']){
 // The ratio of an element's text color to the background it sits on, with see-through
 // backgrounds laid over their parents'.
 const contrast=loc=>loc.evaluate(el=>{
-  const rgba=c=>{const m=c.match(/[\d.]+/g).map(Number);return m.length===3?[...m,1]:m;};
+  // Chrome reports a color-mix() as color(srgb r g b / a) with 0-1 channels.
+  const rgba=c=>{const srgb=/^color\(srgb/.test(c),m=c.replace(/^color\(srgb/,'').match(/[\d.]+/g).map(Number);const v=m.length===3?[...m,1]:m;return srgb?[v[0]*255,v[1]*255,v[2]*255,v[3]]:v;};
   const over=(top,bot)=>{const a=top[3];return [0,1,2].map(i=>top[i]*a+bot[i]*(1-a)).concat(1);};
   let layers=[],n=el;while(n&&n.nodeType===1){const b=rgba(getComputedStyle(n).backgroundColor);if(b[3]>0)layers.push(b);if(b[3]===1)break;n=n.parentElement;}
   let bg=[255,255,255,1];for(const l of layers.reverse())bg=over(l,bg);
