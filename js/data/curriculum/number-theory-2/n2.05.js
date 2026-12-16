@@ -13,8 +13,8 @@ Listing works for $30!$, but not for $1000!$, and not for $\binom{200}{100}$ or 
 ### What you need
 
 - Prime factorization and the divisibility of a product by a prime (N1.2, N1.3).
-- Trailing zeros of a factorial by counting fives (N1.4), and writing numbers in base $p$ (N1.6).
-- Fermat's little theorem and orders (N2.2.2, N2.2.3), and the binomial theorem (C1).`
+- The exponent of a prime in $n!$ by counting multiples of $p,p^2,\dots$ (N1.4.3), and writing numbers in base $p$ (N1.5.1).
+- Fermat's little theorem and orders (N2.2.2, N2.2.3), and the binomial theorem (C1.4.2).`
   },
   sections: {
     "N2.5.1": {
@@ -52,7 +52,7 @@ When the valuations are equal the rule gives only a lower bound: $v_2(2+6)=3$, w
 {{item:p-equal}}`
     },
     "N2.5.2": {
-      body: String.raw`To find $v_p(n!)$, add up $v_p(k)$ for $k=1,\dots,n$. A number $k$ with $v_p(k)=e$ should be counted $e$ times; count it once as a multiple of $p$, once more as a multiple of $p^2$, and so on up to $p^e$.
+      body: String.raw`Volume I counted the factors of $p$ in $n!$ by counting multiples of $p$, $p^2$ and so on (N1.4.3). In the language of valuations the argument takes two lines, and it leads to a closed form in base $p$. To find $v_p(n!)$, add up $v_p(k)$ for $k=1,\dots,n$. A number $k$ with $v_p(k)=e$ should be counted $e$ times; count it once as a multiple of $p$, once more as a multiple of $p^2$, and so on up to $p^e$.
 
 :::theorem thm-legendre | Legendre's formula | Legendre's formula
 For a prime $p$ and $n\ge1$,

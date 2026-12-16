@@ -276,7 +276,7 @@ A bound and a construction that meet are a complete answer. When they do not mee
 
 ### Where this goes next
 
-Chapter C2.5 builds objects step by step and counts them with recurrences, and Chapter C2.6 makes the step-by-step method general. Graph language, used informally here for tournaments and enemies, is developed in Chapter C2.11. Chapter C2.12 returns to pigeonhole, invariants and extremal arguments in mixed problems without labels, and Volume III extends them to Ramsey-type and algebraic invariants.
+Chapter C2.5 builds objects step by step and counts them with recurrences, and Chapter C2.6 makes the step-by-step method general. Graph language, used informally here for tournaments and enemies, is developed in Chapter C2.11. Chapter C2.12 returns to pigeonhole, invariants and extremal arguments in mixed problems without labels, and Volume III extends them to edge colorings that force a one-color triangle (C3.8.4) and to threshold invariants and games (C3.8.5).
 
 ### Reference cards
 

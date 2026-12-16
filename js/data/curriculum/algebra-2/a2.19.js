@@ -268,7 +268,7 @@ The inverse functions name the one angle that a calculator, a slope or a dot pro
 
 ### Where this goes next
 
-A2.20 writes the point at angle $\theta$ on the unit circle as the complex number $\cos\theta+i\sin\theta$. Adding angles becomes multiplying numbers, and the families of solutions reappear as the $n$th roots of a complex number. Volume III uses the inverse functions in harder substitutions and telescoping sums (A3.8).
+A2.20 writes the point at angle $\theta$ on the unit circle as the complex number $\cos\theta+i\sin\theta$. Adding angles becomes multiplying numbers, and the families of solutions reappear as the $n$th roots of a complex number. Volume III uses the inverse functions in harder telescoping sums (A3.7.1) and substitutions (A3.8).
 
 ### Reference cards
 

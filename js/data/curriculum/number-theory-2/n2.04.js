@@ -16,7 +16,7 @@ Chapter N2.2 showed that the number of units modulo $m$ is an exponent that send
 
 - The CRT and counting solutions factor by factor (N2.1.3, N2.1.6).
 - Euler's theorem, orders and their divisibility theorem (N2.2.3, N2.2.5); primitive roots and the order of a power (N2.3.2, N2.3.3).
-- The divisor count and divisor sum formulas (N1.4.1, N1.4.2), and inclusion and exclusion (C1).`
+- The divisor count and divisor sum formulas (N1.4.1, N1.4.2), and inclusion and exclusion for several sets (C2.2.3; Combinatorics I does two sets, C1.3.4).`
   },
   sections: {
     "N2.4.1": {
