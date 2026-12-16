@@ -36,7 +36,7 @@
 .cp-stmt { margin: 18px 0 20px; padding: 10px 16px 2px; border-left: 3px solid var(--bk-ink); border-radius: 0 10px 10px 0;
   background: color-mix(in srgb, var(--bk-a) 7%, transparent); }
 .cp-stmt-recall { border-left-color: var(--border); background: var(--bg-panel); }
-.cp-root .lp-body .cp-stmt-h { margin: 0 0 4px; }
+.cp-root .lp-body .cp-stmt-h { margin: 0 0 var(--sp-1); }
 .cp-stmt-k { color: var(--bk-ink); font-weight: 750; }
 .cp-stmt-recall .cp-stmt-k { color: var(--text-dim); }
 .cp-stmt-t { font-weight: 650; }
@@ -51,13 +51,13 @@
 /* An example: a subheading with its number, the problem on a soft tint, then the solution. */
 .cp-ex { margin: 10px 0 22px; }
 .cp-root .lp-body .cp-ex-h { margin-top: 28px; }
-.cp-ex-h .cp-k { margin-right: 4px; }
+.cp-ex-h .cp-k { margin-right: var(--sp-1); }
 .cp-root .lp-body .cp-from { margin: -2px 0 8px; font-size: var(--fs-ui); }
 .cp-given { margin: 6px 0 12px; padding: 10px 14px 1px; border-radius: 10px; background: var(--bg-panel); }
 .cp-given:empty { display: none; }
 .cp-given .prob-st { margin: 0 0 10px; }
 .cp-given .prob-statement { background: none; border: none; padding: 0; border-radius: 0; }
-.cp-ex .lp-sol-title { margin-top: 4px; }
+.cp-ex .lp-sol-title { margin-top: var(--sp-1); }
 
 /* A problem box: its label at the left, the contest source apart from it at the right. */
 .cp-prob-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; }
@@ -76,7 +76,7 @@
 .cp-input { flex: 0 1 240px; min-width: 0; box-sizing: border-box; font: inherit; font-size: var(--fs-md); line-height: 1.5; padding: 7px 10px;
   border-radius: 8px; border: 1px solid var(--border); background: var(--bg); color: var(--text); }
 .cp-input:focus { outline: none; border-color: var(--bk-ink); }
-.cp-btns { display: inline-flex; gap: 8px; }
+.cp-btns { display: inline-flex; gap: var(--sp-2); }
 :root[data-theme] .cp-root .cp-go { background: color-mix(in srgb, var(--bk-a) 72%, var(--bk-b)); color: #fff; }
 .cp-show:disabled { cursor: not-allowed; opacity: 0.45; }
 .cp-work-proof { align-items: flex-start; }
@@ -86,17 +86,17 @@
 .cp-work-proof .cp-btns { margin-left: auto; }
 .cp-choices { display: grid; gap: 6px; margin: 10px 0 4px; }
 .cp-choice { display: flex; align-items: baseline; gap: 10px; width: 100%; text-align: left; font: inherit; font-size: calc(15px * var(--tx));
-  line-height: 1.5; padding: 8px 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--bg-card); color: var(--text); cursor: pointer;
+  line-height: 1.5; padding: var(--sp-2) var(--sp-3); border: 1px solid var(--border); border-radius: 10px; background: var(--bg-card); color: var(--text); cursor: pointer;
   user-select: none; -webkit-user-select: none; touch-action: manipulation; }
 .cp-choice:hover { border-color: var(--bk-ink); background: var(--bk-soft); }
 .cp-choice-l { flex: none; font-weight: 750; color: var(--bk-ink); }
 .cp-choice.is-right { border-color: var(--bk-ink); background: var(--bk-soft); }
 .cp-choice.is-wrong { border-color: var(--c-patterns); background: var(--cs-patterns); }
 .cp-work-choice { margin-top: 6px; }
-.cp-root .lc-result { margin: 8px 0 0; }
+.cp-root .lc-result { margin: var(--sp-2) 0 0; }
 .cp-root .lc-right strong { color: var(--bk-ink); }
 .cp-root .lc-right { background: var(--bk-soft); }
-.cp-root .cp-sol { margin-top: 12px; }
+.cp-root .cp-sol { margin-top: var(--sp-3); }
 
 /* Tables */
 /* position: relative keeps KaTeX's absolutely positioned MathML copy inside the scroller (else wide tables widen the page). */
@@ -130,7 +130,7 @@
 @media (max-width: 600px) {
   .cp-input { flex: 1 1 100%; }
   .cp-btns { margin-left: auto; }
-  .cp-try { padding-left: 12px; }
+  .cp-try { padding-left: var(--sp-3); }
   .cp-stmt { padding: 8px 12px 1px; }
   .cp-given { padding: 8px 12px 1px; }
 }
@@ -138,7 +138,7 @@
 /* Hints (AUTHORING-STANDARD §14): each hint is a line reading "Hint" in the link colour; open, the word turns
    italic and the hint follows it on the same line (owner, 2026-11-29). */
 .cp-hints { margin: 6px 0 2px; }
-.cp-hint { margin: 4px 0; }
+.cp-hint { margin: var(--sp-1) 0; }
 .cp-hint-btn { background: none; border: 0; padding: 0; font: inherit; font-size: calc(15px * var(--tx)); color: var(--accent); cursor: pointer; }
 .cp-hint-btn:hover { text-decoration: underline; }
 .cp-hint-btn:focus-visible { outline: 1px solid var(--accent); outline-offset: 1px; border-radius: 3px; }
@@ -156,24 +156,24 @@
 .cp-toc .cp-toc-s > a, .cp-toc .cp-toc-s > span { flex: 1 1 100%; display: flex; align-items: baseline; gap: 10px; min-width: 0; }
 .cp-toc-d { display: none; list-style: none; margin: 2px 0 6px; padding: 0 0 0 1.4em; }
 .cp-toc.is-detailed .cp-toc-d { display: block; }
-.cp-root .bk-toc .cp-toc-d li { display: grid; grid-template-columns: 7.6em minmax(0, 1fr); gap: 8px; padding: 1px 0; font-size: var(--fs-ui); color: var(--text-dim); }
+.cp-root .bk-toc .cp-toc-d li { display: grid; grid-template-columns: 7.6em minmax(0, 1fr); gap: var(--sp-2); padding: 1px 0; font-size: var(--fs-ui); color: var(--text-dim); }
 .cp-toc-d .cp-ref { font-weight: 600; }
 .cp-toc-matter .lb-lessons { padding-left: calc(2.2em + 10px); }
-@media (max-width: 760px) { .cp-toc-d { padding-left: 1.2em; } .cp-toc-matter .lb-lessons { padding-left: 4px; } }
+@media (max-width: 760px) { .cp-toc-d { padding-left: 1.2em; } .cp-toc-matter .lb-lessons { padding-left: var(--sp-1); } }
 /* Glossary, indexes and sources: a letter bar, letter headings, and compact rows. */
 .cp-az { margin: 4px 0 6px; line-height: 2; }
 .cp-az .cp-ref { display: inline-block; min-width: 1.4em; text-align: center; }
 .cp-root .lp-body .cp-az-h { margin: 22px 0 6px; }
-.cp-gloss { margin: 0 0 12px; }
+.cp-gloss { margin: 0 0 var(--sp-3); }
 .cp-gloss dt { margin: 12px 0 2px; font-weight: 700; color: var(--text); }
 .cp-gloss dd { margin: 0 0 0 0; font-size: calc(15px * var(--tx)); line-height: 1.7; color: var(--text); }
 .cp-at { font-size: var(--fs-ui); color: var(--text-dim); }
-.cp-ix { list-style: none; margin: 0 0 12px; padding: 0; }
+.cp-ix { list-style: none; margin: 0 0 var(--sp-3); padding: 0; }
 .cp-ix li { padding: 3px 0; font-size: calc(15px * var(--tx)); line-height: 1.6; }
 .cp-ix .cp-ix-t { color: var(--text); }
-.cp-views { display: flex; gap: 8px; margin: 4px 0 8px; }
+.cp-views { display: flex; gap: var(--sp-2); margin: var(--sp-1) 0 var(--sp-2); }
 .cp-views .hp-btn[aria-pressed="true"] { background: var(--space-soft, var(--bg-panel)); color: var(--text); font-weight: 700; }
-.cp-src-list { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 14px; margin: 0 0 12px; }
+.cp-src-list { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 14px; margin: 0 0 var(--sp-3); }
 .cp-src-list dt { font-weight: 700; color: var(--text-dim); font-variant-numeric: tabular-nums; }
 .cp-src-list dd { margin: 0; display: flex; flex-wrap: wrap; gap: 2px 16px; font-size: var(--fs-md); }
 .cp-src-row { white-space: nowrap; }
