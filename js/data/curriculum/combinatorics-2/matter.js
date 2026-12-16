@@ -112,6 +112,7 @@ Section C2.10.4, on variance, is marked as an extension. Nothing later depends o
 - Geometric series, finite and infinite, and polynomial multiplication (A1); recurrences are solved by tables here, and in general in Chapter A2.10.
 - Matrix multiplication (A2.21), needed only for the transfer matrix in Section C2.6.6 and the adjacency matrix in Section C2.11.6.
 - Areas of polygons and the faces, edges and vertices of a polyhedron (Geometry I), for geometric probability in Section C2.9.4 and Euler's formula in Section C2.11.5.
+- The law of cosines and the extended law of sines (G2.7), in an example of Section C2.9.4 and a challenge problem of Chapter C2.9, and the Cauchy–Schwarz inequality (A2.12), in one review problem of Chapter C2.11.
 
 ### Self-check
 

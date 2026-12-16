@@ -11,7 +11,7 @@
 
 ## Current state (updated 2026-12-16)
 
-**Flow review (Claude, 2026-12-16).** An independent review of how each series flows from Volume I to II to III is in [curriculum/FLOW-REVIEW.md](curriculum/FLOW-REVIEW.md), with its edits (CR-14), waiting on the owner's review. It has one proposal for Geometry III, which Codex owns.
+**Flow review (Claude, 2026-12-16).** An independent review of how each series flows from Volume I to II to III is in [curriculum/FLOW-REVIEW.md](curriculum/FLOW-REVIEW.md), with its edits and a second, stress-tested pass (CR-14), waiting on the owner's review. It has four proposals for Geometry III, which Codex owns.
 
 **Faster checks (owner, 2026-12-14).** The textbook answer checks, about 16 of the 17.5 minutes of a CI run, now run only for the chapters a change touches, side by side (`tools/curriculum/run-verify.py`). A pull request's CI run checks its changed chapters; every push to `main` still checks them all. The change itself is in its pull request.
 

@@ -86,6 +86,45 @@ Combinatorics I to II is well wired: C1 leaves the general inclusion–exclusion
 - C3.10.6 is a mixed laboratory placed before C3.10.7 to C3.10.9. It uses only C3.10.1 to C3.10.5, so its place is consistent; moving it would renumber three sections and their stress tests for little gain.
 - Same-titled pairs that were read and do advance: C2.3.2/C3.3.2, C2.7.1/C3.4.1, C2.7.6/C3.3.4 (cycle lemma), C2.2.6/C3.2.3 (fixed points and two-cycles together), C2.11.6/C3.8.1, C2.11.8/C3.8.6 (Landau's condition by Hall), C2.9.2/C3.9.2, C2.9.4/C3.9.4. C3.8.3's Prüfer codes are new; C2.11 does not have them.
 
+## Second pass: stress tests
+
+Claude, later on 2026-12-16, at the owner's request ("check this once again, and do another audit and then another series of review and revision ... make it detailed, and stress test it"). This pass started from the curriculum after the first pass and ran five tests over all 817 sections, written text and specification together.
+
+**What was tested, and what it found**
+
+| Test | How | Result |
+|---|---|---|
+| 1. First-pass edits | Every changed sentence was checked again against the section it cites (N1.4.3 Legendre, N1.8.4 triples, N2.7.4's line through $(-1,0)$, the N3.2, N3.3.3 and N3.7 titles, A2.13.1 and A2.13.3, C3.3.2). | All hold. |
+| 2. Where each topic is first taught | 70 named tools (Legendre, CRT, orders, primitive roots, Pell, Vieta, Newton sums, AM–GM, Cauchy–Schwarz, power means, Schur, roots of unity, matrices, law of cosines, Ptolemy, Stewart, power of a point, homothety, inversion, barycentrics, Ceva, inclusion–exclusion, Catalan, Burnside, Hall, Ramsey, variance, Markov chains and more) were traced through every section in reading order. Every use before the teaching section was read in context. | No written chapter uses a tool before it is taught, within its own series: early mentions are all previews ("Chapter G2.7 gives…"), asides, or local proofs. Across series, three tools are used in a solution with no pointer and no mention in the front matter (below). |
+| 3. Volume I entry prerequisites | Each Volume I book states what it assumes (N1 and G1: A1 Chapters 1–3). Every citation and every use of quadratics, sequences, inequalities and absolute value in G1, N1 and C1 was checked. | All four books keep to what they assume; the four places that touch a later A1 or C1 chapter (G1.4.1, N1.2.6, N1.4.6, C1.6.4) already teach the step locally. |
+| 4. Volume III against Volumes I and II | For each of the 172 Algebra, Number Theory and Combinatorics III sections, the tools it names were compared with the text of the sections its "Builds on" line cites. | Five sections lean on a Volume II result that their line does not cite (below). Every tool a Volume III section uses is taught somewhere in Volumes I or II, or in Volume III itself (inversion in G3.9, barycentrics in G3.2 and G3.7). |
+| 5. Promises, both ways | The 20 Volume II sentences that promise a Volume III section, the 69 "What you need" lines that cite a Volume I section, and the 48 places where a Volume II chapter names a later chapter of its own book, were each read against their target. | Two promises were thin in Volume III (below). The "What you need" lines all match, and every forward mention inside a book is a preview or an aside, never a step that needs the later chapter. |
+
+**Changed**
+
+| Where | Problem | Change |
+|---|---|---|
+| A3.4.7 | A2.11.4 states Schur's inequality for $t=1$ and explains why AM–GM cannot prove it; A3.4.7 proved it as if new, and its "Builds on" line cited only A3. | Cites A2.11.4 and A2.12.5, and opens from A2.11.4's statement. |
+| A3.7.1 | A2.14 promises "factorial and trigonometric telescoping" in A3.7. A3.7.1 had the trigonometric case (added in the first pass) but no factorial one. | Adds factorial weights such as $\frac k{(k+1)!}=\frac1{k!}-\frac1{(k+1)!}$ and $k\cdot k!=(k+1)!-k!$. |
+| C3.6.4 | N2.5 promises that Lucas's theorem returns in C3.6.4 for reducing polynomials modulo a prime. C3.6.4 only said "reduce modulo a prime first". | Cites N2.5.6 and names the step $(1+x)^p\equiv1+x^p$ behind Lucas's theorem. |
+| C3.3.5 | Counts disjoint path pairs by a two-by-two determinant without citing determinants. | Cites A2.21.2. |
+| N3.2.5, N3.2.6 | Both count or combine by the Chinese remainder theorem without citing it; N3.2.6 also uses N3.2.5's count. | Cite N2.1.3 (and N3.2.5). |
+| A2.17 (a practice solution), A2 front matter | Uses the Chinese remainder theorem from Number Theory II with no pointer. | The solution cites N2.1.3, and the front matter names it next to the other Geometry and Number Theory II uses. |
+| C2 front matter | C2.9 (an example in C2.9.4 and a challenge problem) uses the law of cosines and the extended law of sines, and a C2.11 review problem uses Cauchy–Schwarz. Neither was listed. | Both are now listed, with where they are used. |
+| N2.8 (a practice solution) | Uses AM–GM with no pointer. | Cites A2.11. |
+
+**More proposals for Geometry III (Codex owns it, so nothing was edited)**
+
+- G3.11.1 and G3.11.4 build a Gram matrix and use its determinant for volume; their "Builds on" lines cite no matrix section. Add A2.21.1–2.
+- G3.4.3 solves a two-by-two linear system for the center of a spiral similarity and names its determinant; add A2.21.3.
+- G3.9.6 asks for "Ptolemy or the radical axis"; its line cites G2.5.1 (Ptolemy) but not the radical axis. Add G3.3.1 (or G2.6.7).
+
+**Left as they are**
+
+- Volume II solutions that use a tool from another series by name, where the front matter already lists that series (Vieta, AM–GM and Cauchy–Schwarz in Geometry II; inclusion–exclusion in Number Theory II). A pointer on each would add nothing the front matter does not say.
+- G1.8.6 counts lattice points on a segment by a gcd and cites N1.3, although Geometry I assumes only arithmetic. It is a second-pass extension section, and a gcd of two small numbers needs no more than arithmetic, so it stays.
+- A3.2.2 factors a cyclic difference as $(x-y)(y-z)(z-x)$, which a review problem of A2.21 calls a Vandermonde product. The factoring needs only Algebra I, so no citation was added.
+
 ## Checks
 
-`check-spec.py`, `build-curriculum.py --check --allow-edits`, `build-shelf.py --check`, `check-volume-iii.py`, `check-chapters.cjs`, `check-matter.cjs`, `check-display-width.cjs` and `tools/gates.sh` (answer checks for the 15 changed chapters) all pass.
+`check-spec.py`, `build-curriculum.py --check --allow-edits`, `build-shelf.py --check`, `check-volume-iii.py`, `check-chapters.cjs`, `check-matter.cjs`, `check-display-width.cjs` and `tools/gates.sh` all pass, after the first pass and again after the second.

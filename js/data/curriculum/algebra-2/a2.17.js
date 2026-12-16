@@ -716,7 +716,7 @@ So $\lfloor100x\rfloor=241$.`
       answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`By {{ref:thm-ps}}, $\sin k^\circ\sin\left(k^2\right)^\circ=\frac12\left[\cos\left(k^2-k\right)^\circ-\cos\left(k^2+k\right)^\circ\right]$, and $k^2+k=(k+1)^2-(k+1)$, so the sum telescopes:
 $$f(n)=\frac{1-\cos\left(n(n+1)\right)^\circ}2.$$
-Its values lie in $[0,1]$; $f(80)=0$ since $80\cdot81=18\cdot360$, and $f(35)=1$ since $35\cdot36=1260=3\cdot360+180$. So $m=0$, $M=1$, and $f(n)=\frac12$ exactly when $n(n+1)\equiv90\pmod{180}$. Since $180=4\cdot9\cdot5$ and $90$ leaves remainders $2$, $0$, $0$, this means: $n(n+1)\equiv2\pmod4$, that is, $n\equiv1,2\pmod4$; $9\mid n(n+1)$, that is, $n\equiv0,8\pmod9$ (two consecutive numbers cannot share a factor $3$); and $n\equiv0,4\pmod5$. By the Chinese remainder theorem that is $2\cdot2\cdot2=8$ residues modulo $180$, and $1\le n\le900$ covers $5$ full periods: $s=40$, choice (A).`
+Its values lie in $[0,1]$; $f(80)=0$ since $80\cdot81=18\cdot360$, and $f(35)=1$ since $35\cdot36=1260=3\cdot360+180$. So $m=0$, $M=1$, and $f(n)=\frac12$ exactly when $n(n+1)\equiv90\pmod{180}$. Since $180=4\cdot9\cdot5$ and $90$ leaves remainders $2$, $0$, $0$, this means: $n(n+1)\equiv2\pmod4$, that is, $n\equiv1,2\pmod4$; $9\mid n(n+1)$, that is, $n\equiv0,8\pmod9$ (two consecutive numbers cannot share a factor $3$); and $n\equiv0,4\pmod5$. By the Chinese remainder theorem (N2.1.3) that is $2\cdot2\cdot2=8$ residues modulo $180$, and $1\le n\le900$ covers $5$ full periods: $s=40$, choice (A).`
     },
     "p-mmaths21": {
       kind: "practice", slug: "2021-mmaths-individual-11",
