@@ -311,6 +311,8 @@ Vectors, the dot product and projections work in space exactly as in the plane. 
 
 ### Where this goes next
 
+Before going further into space, look back at a plane through a sphere's center. A chord $AB$ that is shorter than the diameter subtends angles at $P$ and $Q$ on the circle. Move $Q$ from the arc containing $P$ to the other arc. The angles were equal. Now they sum to $180^\circ$. Can a single statement cover both pictures? G3.1 uses directed angles to do just that.
+
 Geometry III returns to space for harder metric problems, where the tools are the same and the work is in choosing coordinates and in seeing a hidden plane, sphere or symmetry.
 
 ### Reference cards

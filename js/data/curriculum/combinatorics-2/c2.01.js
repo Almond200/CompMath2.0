@@ -14,6 +14,8 @@ A list made in no particular order is hard to check. The list in the solution is
 
 Section C2.1.1 orders lists like a dictionary and finds the position of an object without writing the list. Section C2.1.2 draws the choices as a tree when each choice depends on the earlier ones. Section C2.1.3 counts the pieces of a figure by sorting them by size, shape and position, or forgets the shape and keeps only the connections. Section C2.1.4 splits a problem into cases that do not overlap and decides which choice to make first. Section C2.1.5 counts how often a digit is written, one position at a time.
 
+In C1.1 you could check a short list by crossing out repeats. What makes a long list safe to count? For instance, a choice of two different numbers from $1$ through $10$ has a unique smaller member. Give each pair to that member and the rows have lengths $9,8,\ldots,1$. Every pair has a row, and none can occur in two rows. Look for the feature that plays the same role in the coin list.
+
 ### What you need
 
 - Lists, the addition and multiplication principles, and systematic enumeration (C1.1).

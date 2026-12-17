@@ -276,6 +276,8 @@ A bound and a construction that meet are a complete answer. When they do not mee
 
 ### Where this goes next
 
+How many squares can you mark in a row of $n$ squares if neighbors cannot both be marked? Pairing consecutive squares gives an upper bound of $\lceil n/2\rceil$, attained by marking alternate squares. Now ask how many legal markings there are, including the empty one. The last square is either blank, leaving $n-1$ free squares, or marked, forcing its neighbor blank and leaving $n-2$. If $a_n$ counts the markings, then $a_n=a_{n-1}+a_{n-2}$ for $n\ge2$, with $a_0=1$ and $a_1=2$. This split by the last choice is a method you will use in C2.5.
+
 Chapter C2.5 builds objects step by step and counts them with recurrences, and Chapter C2.6 makes the step-by-step method general. Graph language, used informally here for tournaments and enemies, is developed in Chapter C2.11. Chapter C2.12 returns to pigeonhole, invariants and extremal arguments in mixed problems without labels, and Volume III extends them to edge colorings that force a one-color triangle (C3.8.4) and to threshold invariants and games (C3.8.5).
 
 ### Reference cards

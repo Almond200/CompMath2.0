@@ -87,7 +87,7 @@ The table names direct prior tools for every section. A range in the final colum
 | [G3.3.9](books/geometry-3/G3.03-advanced-circle-configurations-and-radical-axes.md) | Choosing the circles | G3.3.1–8, G2.1.8, G2.13.3 |
 | [G3.4.1](books/geometry-3/G3.04-spiral-similarity-rotations-and-homothety.md) | Ordered segments and direct similarities | G2.12.1–2, G2.13.1–2, G3.1.1 |
 | [G3.4.2](books/geometry-3/G3.04-spiral-similarity-rotations-and-homothety.md) | Locating a spiral center | G3.4.1, G3.1.1, G3.2.4 |
-| [G3.4.3](books/geometry-3/G3.04-spiral-similarity-rotations-and-homothety.md) | Existence and the second correspondence | G3.4.1–2, G2.12.5, G2.13.1–2, A2.16.4–5 |
+| [G3.4.3](books/geometry-3/G3.04-spiral-similarity-rotations-and-homothety.md) | Existence and the second correspondence | G3.4.1–2, G2.12.5, G2.13.1–2, A2.16.4–5, A2.21.3 |
 | [G3.4.4](books/geometry-3/G3.04-spiral-similarity-rotations-and-homothety.md) | Composition about different centers | G3.4.3, G2.12.4 |
 | [G3.4.5](books/geometry-3/G3.04-spiral-similarity-rotations-and-homothety.md) | Indirect similarity and iterated maps | G3.4.1–4, G2.12.3–4, G2.13.4 |
 | [G3.4.6](books/geometry-3/G3.04-spiral-similarity-rotations-and-homothety.md) | Selecting a correspondence | G3.4.2–5, G3.3.4, G3.3.6, G2.5.1, G3.3.8 |
@@ -122,7 +122,7 @@ The table names direct prior tools for every section. A range in the final colum
 | [G3.9.3](books/geometry-3/G3.09-inversion-and-selected-advanced-circle-transformations.md) | Contacts and chains | G3.9.2, G3.3.3, G3.3.8 |
 | [G3.9.4](books/geometry-3/G3.09-inversion-and-selected-advanced-circle-transformations.md) | Choosing a pole and scale | G3.9.1–3, G2.2.5, G2.12.5, G3.3.2 |
 | [G3.9.5](books/geometry-3/G3.09-inversion-and-selected-advanced-circle-transformations.md) | Orthogonal circles and a pole at an intersection | G3.9.1–2, G3.9.4, G3.3.2, G3.3.4 |
-| [G3.9.6](books/geometry-3/G3.09-inversion-and-selected-advanced-circle-transformations.md) | Return to the original figure | G3.9.1–5, G3.3.4, G2.5.1 |
+| [G3.9.6](books/geometry-3/G3.09-inversion-and-selected-advanced-circle-transformations.md) | Return to the original figure | G3.9.1–5, G3.3.4, G2.5.1, G3.3.1 |
 | [G3.10.1](books/geometry-3/G3.10-geometric-optimization-and-inequalities.md) | Weighted centers and nearest feasible points | G3.2.2, G3.7.1, G2.13.3–5 |
 | [G3.10.2](books/geometry-3/G3.10-geometric-optimization-and-inequalities.md) | Balancing directions for sums of distances | G3.1.5, G2.13.2–3, G2.12.3 |
 | [G3.10.3](books/geometry-3/G3.10-geometric-optimization-and-inequalities.md) | Existence of a smallest enclosing disk | G3.10.1, G2.6.2–4, G2.13.2–3 |
@@ -132,10 +132,10 @@ The table names direct prior tools for every section. A range in the final colum
 | [G3.10.7](books/geometry-3/G3.10-geometric-optimization-and-inequalities.md) | Area bounds with moving vertices | G3.10.4–6, G3.7.2, G2.13.4, A2.11.3 |
 | [G3.10.8](books/geometry-3/G3.10-geometric-optimization-and-inequalities.md) | Symmetric constraints and repeated roots | G3.5.4, G3.6.8, A2.13.1, A2.13.4–5 |
 | [G3.10.9](books/geometry-3/G3.10-geometric-optimization-and-inequalities.md) | Competing extrema and missing endpoints | G3.10.1–8, G3.5.4, G3.6.5–8 |
-| [G3.11.1](books/geometry-3/G3.11-advanced-solid-geometry-and-spatial-reasoning.md) | Reconstruction from pairwise distances | G2.7.5, G2.13.2, G2.14.1–2 |
+| [G3.11.1](books/geometry-3/G3.11-advanced-solid-geometry-and-spatial-reasoning.md) | Reconstruction from pairwise distances | G2.7.5, G2.13.2, G2.14.1–2, A2.21.1–2 |
 | [G3.11.2](books/geometry-3/G3.11-advanced-solid-geometry-and-spatial-reasoning.md) | Gram determinants and feasibility | G3.11.1, G2.14.2, A2.21.1–2 |
 | [G3.11.3](books/geometry-3/G3.11-advanced-solid-geometry-and-spatial-reasoning.md) | Opposite edges, heights and sphere centers | G3.11.1–2, G2.14.1–5, G3.2.1 |
-| [G3.11.4](books/geometry-3/G3.11-advanced-solid-geometry-and-spatial-reasoning.md) | Face areas, dihedral angles and volume | G3.11.2–3, G2.14.2–3 |
+| [G3.11.4](books/geometry-3/G3.11-advanced-solid-geometry-and-spatial-reasoning.md) | Face areas, dihedral angles and volume | G3.11.2–3, G2.14.2–3, A2.21.1–2 |
 | [G3.11.5](books/geometry-3/G3.11-advanced-solid-geometry-and-spatial-reasoning.md) | Volume by comparison of sections | G3.11.3–4, G2.14.4–5 |
 | [G3.11.6](books/geometry-3/G3.11-advanced-solid-geometry-and-spatial-reasoning.md) | Prismatoids and the middle section | G3.11.4–5, G2.14.4–5, G2.13.4 |
 | [G3.11.7](books/geometry-3/G3.11-advanced-solid-geometry-and-spatial-reasoning.md) | Feasible packings and sharp bounds | G3.11.2–6, G3.10.3–5, G3.10.8, G2.14.3–5, A2.11.3 |

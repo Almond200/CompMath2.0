@@ -292,6 +292,8 @@ Any configuration can be asked three questions: how many, must one exist, and ca
 
 ### Where this goes next
 
+Suppose you split six people into two groups of three. Choosing the first group gives $20$ choices, and swapping the groups counts each split twice. Can you get the same answer without dividing? Name one person and choose that person's two partners in $\binom52=10$ ways. Each split now has exactly one description. C3.1 starts by asking how to find such a description when the number of repeats varies.
+
 This chapter ends Volume II. Volume III takes each thread further: Ramsey's theorem for triangles and Mantel's edge bound grow out of the pigeonhole principle, threshold invariants out of the parity and coloring arguments, and the counting methods of this volume meet orbit counting with Burnside's lemma, harder generating functions and absorbing Markov chains. The problems will again carry no labels.
 
 ### Reference cards
