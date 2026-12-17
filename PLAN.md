@@ -11,6 +11,8 @@
 
 ## Current state (updated 2026-12-17)
 
+**Algebra III · A3.1 (2026-12-17).** The first chapter follows reciprocal powers back to the original inputs and tests the changing threshold with two dials. Next up is A3.2.
+
 **Volume II approved (owner, 2026-12-17).** Algebra II, Combinatorics & Probability II and Number Theory II are approved as reviewed, with the decisions their review notes list; their 44 chapters are at S5 in `curriculum/TRACKER.md`, as Geometry II's are. The owner also approved the Volume I and Volume III plans the same day.
 
 **Final structure review (Claude, 2026-12-17; owner's request "make all final reviews to the structure until it is in a good point to move forward").** The twelve-book structure is consistent and ready to move forward: 139 chapters and 817 sections, every section citation resolves, every "Builds on" line points back, numbering is unbroken, and the book READMEs, the tracker and `curriculum/data/index.json` agree with the chapter files. Fixed: G3.2.3 now cites G2.8.6 (the last flow-review item, made at the owner's request though Geometry III is Codex's book); four tracker section counts left over from CR-13; out-of-date status lines here, in `curriculum/README.md` and in WHO-DOES-WHAT.md. What is left is the owner's approvals, listed in [QUESTIONS.md](QUESTIONS.md#decisions-that-let-the-curriculum-move-forward-2026-12-17-open). [Report](curriculum/FLOW-REVIEW.md#final-structure-review-2026-12-17)

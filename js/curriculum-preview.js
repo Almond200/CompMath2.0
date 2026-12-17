@@ -56,15 +56,15 @@
   }
 
   // ---------- the chapter's pages, from the specification ----------
-  // The opening, one page per specified section, the close, then the two problem sets.
+  // The opening, one page per specified section, the close, then the problem sets.
   // The front and back matter (B6 §5) are two more units of pages, at the rail's two ends.
-  const pagesOf = ch => ch.matter ? ch.pages.map(p => p.slug) : ["", ...ch.sections.map((s, i) => String(i + 1)), "close", "review", "challenge"];
+  const pagesOf = ch => ch.matter ? ch.pages.map(p => p.slug) : ["", ...ch.sections.map((s, i) => String(i + 1)), "close", "review", "challenge", "mixed"];
   const isSection = page => /^\d+$/.test(page);
   const chapterNum = ch => ch.matter ? ch.tab : ch.id.split(".")[1];
   const hashFor = (b, ch, page) => ch.matter ? `#/preview/${b.id}/${ch.id}/${page || ch.pages[0].slug}`
     : `#/preview/${b.id}/${ch.id.toLowerCase()}${page ? "/" + page : ""}`;
   // A chapter's "sections" as the contents pages count them (owner, 2026-12-05): every page of it, the
-  // introduction, the numbered sections, the summary and the two problem sets. An unwritten chapter
+  // introduction, the numbered sections, the summary and the problem sets. An unwritten chapter
   // will have the same parts.
   function pageCount(b, ch) {
     const data = chapterData(b, ch);
@@ -103,15 +103,15 @@
       const s = ch.sections[+page - 1];
       return s && data.sections[s.id] ? { code: s.id, title: s.title, body: data.sections[s.id].body } : null;
     }
-    // The close and the two problem sets follow the last section, numbered on from it (owner, 2026-11-28).
+    // The close and the problem sets follow the last section, numbered on from it (owner, 2026-11-28).
     const after = k => `${ch.id}.${ch.sections.length + k}`;
     if (page === "close") return { code: after(1), title: "Summary and next steps", body: data.close.body };
-    if (page === "review" || page === "challenge") return data[page] ? { code: after(page === "review" ? 2 : 3), title: data[page].title, items: data[page].items } : null;
+    if (["review", "challenge", "mixed"].includes(page)) return data[page] ? { code: after({ review: 2, challenge: 3, mixed: 4 }[page]), title: data[page].title, items: data[page].items } : null;
     return null;
   }
 
   // ---------- labels: every item, statement and figure numbered in reading order ----------
-  const KIND = { checkpoint: "Checkpoint", example: "Example", practice: "Practice Problem", review: "Review Problem", challenge: "Challenge Problem" };
+  const KIND = { checkpoint: "Checkpoint", example: "Example", practice: "Practice Problem", review: "Review Problem", challenge: "Challenge Problem", mixed: "Mixed Problem" };
   const STATEMENT = { theorem: "Theorem", corollary: "Corollary", definition: "Definition", lemma: "Lemma" };
   // Each chapter's labels are computed once: its own pages use them, and so do the contents page and
   // the generated back matter, which list every chapter's statements, Examples and sources.
@@ -412,7 +412,7 @@
   }
 
   // ---------- the book view, as the live books draw it ----------
-  const PAGE_KIND = { "": "Introduction", close: "Summary", review: "Problems", challenge: "Problems" };
+  const PAGE_KIND = { "": "Introduction", close: "Summary", review: "Problems", challenge: "Problems", mixed: "Problems" };
   // Every page of the book in reading order: the front matter, a written chapter's pages or an
   // unwritten chapter's one page, then the back matter.
   function bookPages(b) {
@@ -745,7 +745,7 @@
     }
     if (info.items) {
       // Review Problems are mixed: nothing says which section or method a problem needs (owner, 2026-11-28).
-      const lead = page === "review" ? "Problems from the whole chapter." : "Harder problems that combine the chapter's ideas, in rising order of difficulty.";
+      const lead = page === "mixed" ? "Choose your own approach to each problem." : page === "review" ? "Problems from the whole chapter." : "Harder problems that combine the chapter's ideas, in rising order of difficulty.";
       return `${note}<h1 class="learn-h">${esc(info.title)}</h1><p class="learn-note">${lead}</p>
         <div class="detail-body lp-body">${info.items.map(itemHtml).join("")}</div>`;
     }

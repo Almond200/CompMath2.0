@@ -1,5 +1,7 @@
 # Changelog
 
+**Algebra III · A3.1 (2026-12-17).** The first chapter follows reciprocal powers back to the original inputs and tests the changing threshold with two dials.
+
 **Volume II approved (owner, 2026-12-17).** Algebra II, Combinatorics & Probability II and Number Theory II are approved as reviewed, with the decisions in their review notes as taken. Their 44 chapters move from S4 to S5 in `curriculum/TRACKER.md`; QUESTIONS.md, PLAN.md and `curriculum/README.md` record it. PLAN.md also gains a later item at the owner's request: each book's Prerequisites should give the estimated rating (Elo) a student should have to attempt it.
 **Geometry III: plans approved, Claude takes over, G3.1 reviewed (Claude, 2026-12-17; owner's request).** The owner approved every open plan (Geometry III, Algebra III, Number Theory III, Combinatorics III and the Volume I plan); QUESTIONS.md records the approvals and WHO-DOES-WHAT.md shows Claude writing Geometry III. *G3.1 review:* §6 now opens with the Optional line (nothing later depends on it); new Practice p-threshold with a figure places the side-length variation from the specification (answer $\sqrt{37}$); the second route in ex-compete states the angle $(B-C)/2$ before using it. G3.1 now has 20 Practice, 37 figures and 46 verified values. [Packet](curriculum/packets/G3.1.md)
 
