@@ -28,7 +28,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 |---|---|---|---:|---|---|
 | [A1.1](books/algebra-1/A1.01-expressions-identities-and-factoring.md) | Expressions, Identities and Factoring | Proposed | 6 | S0 | Has a teaching sequence |
 | [A1.2](books/algebra-1/A1.02-linear-equations-and-mathematical-modeling.md) | Linear Equations and Mathematical Modeling | Proposed | 6 | S0 | 1 second-pass extension |
-| [A1.3](books/algebra-1/A1.03-proportionality-rates-and-quantitative-models.md) | Proportionality, Rates and Quantitative Models | Proposed | 8 | S2 (part) | 1 second-pass extension; Audit refinement 1; Pilot A (A1.3.2, A1.3.6) written |
+| [A1.3](books/algebra-1/A1.03-proportionality-rates-and-quantitative-models.md) | Proportionality, Rates and Quantitative Models | Proposed | 6 | S2 (part) | 1 second-pass extension; Audit refinement 1; Pilot A (A1.3.2, A1.3.6) written |
 | [A1.4](books/algebra-1/A1.04-exponents-roots-and-exact-arithmetic.md) | Exponents, Roots and Exact Arithmetic | Proposed | 5 | S0 |  |
 | [A1.5](books/algebra-1/A1.05-quadratic-equations.md) | Quadratic Equations | Proposed | 7 | S0 | 1 second-pass extension |
 | [A1.6](books/algebra-1/A1.06-functions-graphs-and-coordinate-interpretation.md) | Functions, Graphs and Coordinate Interpretation | Proposed | 6 | S0 | 1 second-pass extension |
@@ -95,7 +95,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 | [G1.4](books/geometry-1/G1.04-right-triangles-and-special-lengths.md) | Right Triangles and Special Lengths | Proposed | 5 | S0 |  |
 | [G1.5](books/geometry-1/G1.05-area-quadrilaterals-and-decomposition.md) | Area, Quadrilaterals and Decomposition | Proposed | 6 | S0 |  |
 | [G1.6](books/geometry-1/G1.06-triangle-centers-incircles-and-circumcircles.md) | Triangle Centers, Incircles and Circumcircles | Proposed | 5 | S0 |  |
-| [G1.7](books/geometry-1/G1.07-polygons-and-elementary-circle-geometry.md) | Polygons and Elementary Circle Geometry | Proposed | 7 | S0 | 1 second-pass extension |
+| [G1.7](books/geometry-1/G1.07-polygons-and-elementary-circle-geometry.md) | Polygons and Elementary Circle Geometry | Proposed | 6 | S0 | 1 second-pass extension |
 | [G1.8](books/geometry-1/G1.08-coordinate-geometry-and-rigid-transformations.md) | Coordinate Geometry and Rigid Transformations | Proposed | 7 | S0 | 1 second-pass extension |
 | [G1.9](books/geometry-1/G1.09-solid-geometry-and-integrated-foundations.md) | Solid Geometry and Integrated Foundations | Proposed | 7 | S0 | 1 second-pass extension |
 
@@ -153,7 +153,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 | [N1.6](books/number-theory-1/N1.06-integer-parts-rationality-and-exact-number-sense.md) | Integer Parts, Rationality and Exact Number Sense | Proposed | 4 | S0 |  |
 | [N1.7](books/number-theory-1/N1.07-modular-arithmetic-and-linear-congruences.md) | Modular Arithmetic and Linear Congruences | Proposed | 5 | S0 |  |
 | [N1.8](books/number-theory-1/N1.08-elementary-diophantine-equations.md) | Elementary Diophantine Equations | Proposed | 5 | S0 |  |
-| [N1.9](books/number-theory-1/N1.09-integrated-integer-problem-solving.md) | Integrated Integer Problem Solving | Proposed | 7 | S0 |  |
+| [N1.9](books/number-theory-1/N1.09-integrated-integer-problem-solving.md) | Integrated Integer Problem Solving | Proposed | 5 | S0 |  |
 
 ## Number Theory II — Congruences, Arithmetic Functions and Integer Equations
 
@@ -200,7 +200,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 | [C1.3](books/combinatorics-1/C1.03-restricted-arrangements-and-distributions.md) | Restricted Arrangements and Distributions | Proposed | 5 | S0 |  |
 | [C1.4](books/combinatorics-1/C1.04-binomial-coefficients-and-combinatorial-identities.md) | Binomial Coefficients and Combinatorial Identities | Proposed | 7 | S0 | 1 second-pass extension |
 | [C1.5](books/combinatorics-1/C1.05-finite-probability-and-conditional-events.md) | Finite Probability and Conditional Events | Proposed | 5 | S0 |  |
-| [C1.6](books/combinatorics-1/C1.06-statistics-weighted-averages-and-geometric-probability.md) | Statistics, Weighted Averages and Geometric Probability | Proposed | 5 | S0 |  |
+| [C1.6](books/combinatorics-1/C1.06-statistics-weighted-averages-and-geometric-probability.md) | Statistics, Weighted Averages and Geometric Probability | Proposed | 4 | S0 |  |
 | [C1.7](books/combinatorics-1/C1.07-expected-value-and-simple-distributions.md) | Expected Value and Simple Distributions | Proposed | 6 | S0 | 1 second-pass extension |
 | [C1.8](books/combinatorics-1/C1.08-paths-recursion-and-discrete-models.md) | Paths, Recursion and Discrete Models | Proposed | 5 | S0 |  |
 | [C1.9](books/combinatorics-1/C1.09-integrated-counting-and-probability.md) | Integrated Counting and Probability | Proposed | 5 | S0 |  |

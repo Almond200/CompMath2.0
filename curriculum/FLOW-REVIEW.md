@@ -201,7 +201,7 @@ Nothing in Volumes I and II or in Algebra, Number Theory and Combinatorics III n
 
 **A new proposal for Geometry III (Codex owns it, so nothing was edited)**
 
-- **G3.2.3** states that at the orthocenter of a nonright triangle the pedal feet lie on the nine-point circle of radius $R/2$, and G3.8.3 builds on that step. G3.2.3's "Builds on" line cites G2.8.1, but the nine-point circle is introduced in G2.8.6 ("Euler line, excenters and radius relations"). Add G2.8.6. G3.2.2 could cite G2.8.6 too, for the exradius area formula, though it derives that formula again in place, so it is optional.
+- **G3.2.3** states that at the orthocenter of a nonright triangle the pedal feet lie on the nine-point circle of radius $R/2$, and G3.8.3 builds on that step. G3.2.3's "Builds on" line cites G2.8.1, but the nine-point circle is introduced in G2.8.6 ("Euler line, excenters and radius relations"). Add G2.8.6. G3.2.2 could cite G2.8.6 too, for the exradius area formula, though it derives that formula again in place, so it is optional. *Made in the final structure review below.*
 
 **Where this leaves the curriculum**
 
@@ -210,3 +210,38 @@ Across three passes, every cross-volume citation, every Volume III "Builds on" l
 **Checks**
 
 `check-spec.py`, `build-curriculum.py --check --allow-edits`, `build-shelf.py --check`, `check-volume-iii.py`, `check-g3-architecture.py`, `check-chapters.cjs`, `check-matter.cjs`, `check-display-width.cjs` and `tools/gates.sh` pass on the third-pass state.
+
+## Final structure review (2026-12-17)
+
+Claude, at the owner's request ("can you make all final reviews to the structure until it is in a good point to move forward?"). Main was at the merge of PR #590; Codex had changed nothing since PR #589, and no other branch was ahead of `main`.
+
+**What was checked, over all twelve books**
+
+| Check | Result |
+|---|---|
+| Section citations (7,518, in the chapter plans and the written books) | All resolve to an existing section or chapter. |
+| "Builds on" lines in Volumes II and III (637 citations) | Every one cites an earlier section of the same book or an earlier volume. |
+| Numbering | Every chapter's sections run 1, 2, 3, … with no gap; the written books' openings are section 0, as before. |
+| Chapter sizes | 4 to 10 sections a chapter. The largest (G2.6, G2.7, both 10) are approved; nothing calls for a split or a merge. |
+| Book READMEs | Each chapter table lists every chapter file, and each heading's chapter count is right. |
+| Tracker | 139 rows for 139 chapters. Four section counts still showed the counts from before CR-13 and were fixed: A1.3 (8 to 6), G1.7 (7 to 6), N1.9 (7 to 5), C1.6 (5 to 4). |
+| `curriculum/data/index.json` | Matches the chapter files (`check-spec.py --write` leaves it unchanged). |
+| Geometry III plan against its chapter files | The plan's table and the twelve chapter files agree on all 81 section titles and "Builds on" lines. Codex can write from it once the owner approves it. |
+| Volume III plan (CR-12) against the A3, N3 and C3 files | The chapter and section counts agree (57, 50, 65). |
+| Front and back matter of the four Volume II books | `check-matter.cjs` passes. |
+| Promises between volumes | Unchanged since the third pass, which read every one; the books have not changed since. |
+
+**Changed**
+
+- **G3.2.3** now cites G2.8.6, the section that introduces the nine-point circle, in its chapter file and in the Geometry III plan. Geometry III is Codex's book; this one-line change was made because the owner asked for every final fix. G3.2.2 was left as it is, since it derives the exradius area formula in place.
+- **Four tracker counts**, above.
+- **Status lines that had fallen behind:** `curriculum/README.md` (its current state still described 2026-12-14), PLAN.md (the shelf count, Number Theory II as still being written, the faster checks' pull request), WHO-DOES-WHAT.md (four finished rows moved under Finished) and QUESTIONS.md, which now lists in one place the decisions that let the work move forward.
+
+**Left as they are, on purpose**
+
+- The shelf counts in `spec/overview.md`, `spec/roadmap.md` and the first table of REVIEW-NOTES.md (136 chapters, 791 sections) describe the owner's original specification at import; the change requests since are recorded after them.
+- Volume I has no "Builds on" lines; its plans name their prerequisites in prose, and the second pass checked them.
+
+**Where this leaves the curriculum**
+
+The structure is in a good state to move forward. Nothing structural is left to fix. What remains is the owner's word on the plans and volume reviews listed in [QUESTIONS.md](../QUESTIONS.md#decisions-that-let-the-curriculum-move-forward-2026-12-17-open).
