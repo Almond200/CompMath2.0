@@ -1,5 +1,7 @@
 # Changelog
 
+**Algebra III · A3.6 (2026-12-17).** Chapter 6 shows why six matching terms suffice for two rules of order at most three and why five can fail.
+
 **Algebra III · A3.5 (2026-12-17).** The chapter constructs square roots of permutations and checks exceptional inputs in fractional and piecewise iterates.
 
 **Algebra III · A3.4 (2026-12-17).** The seven sections establish power means, Schur’s inequality and the feasible product interval for a nonnegative triple.

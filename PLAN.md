@@ -11,7 +11,7 @@
 
 ## Current state (updated 2026-12-17)
 
-**Algebra III · A3.5 (2026-12-17).** The chapter constructs square roots of permutations and checks exceptional inputs in fractional and piecewise iterates. Next up is A3.6.
+**Algebra III · A3.6 (2026-12-17).** Chapter 6 shows why six matching terms suffice for two rules of order at most three and why five can fail. Next up is A3.7.
 
 **Volume II approved (owner, 2026-12-17).** Algebra II, Combinatorics & Probability II and Number Theory II are approved as reviewed, with the decisions their review notes list; their 44 chapters are at S5 in `curriculum/TRACKER.md`, as Geometry II's are. The owner also approved the Volume I and Volume III plans the same day.
 
