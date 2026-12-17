@@ -1,5 +1,19 @@
 # Changelog
 
+**Algebra III · A3.10 (2026-12-17).** The final chapter proves when samples determine a linear statistic and closes with timed selection, error recovery and delayed transfer.
+
+**Algebra III · A3.9 (2026-12-17).** Chapter 9 develops weighted extraction, reversed root products, fractional-linear images and cyclic updates.
+
+**Algebra III · A3.8 (2026-12-17).** The five sections distinguish angles from repeated polynomial roots and connect the half-angle substitution to N2.7.4.
+
+**Algebra III · A3.7 (2026-12-17).** The summation chapter proves binomial inversion, accounts for endpoint terms in factorial and inverse-tangent sums and finishes the SMT recurrence problem.
+
+**Algebra III · A3.6 (2026-12-17).** Chapter 6 shows why six matching terms suffice for two rules of order at most three and why five can fail.
+
+**Algebra III · A3.5 (2026-12-17).** The chapter constructs square roots of permutations and checks exceptional inputs in fractional and piecewise iterates.
+
+**Algebra III · A3.4 (2026-12-17).** The seven sections establish power means, Schur’s inequality and the feasible product interval for a nonnegative triple.
+
 **Algebra III · A3.3 (2026-12-17).** The pilot now proves coprime reconstruction and tests repeated nodes, incompatible samples, endpoint maxima and the freedom in a shift equation. The first two packets now distinguish introduction page 0 from concept IDs.
 
 **Algebra III · A3.2 (2026-12-17).** The five sections recover ordered triples and real solutions after elimination, including a disappearing leading term and a deleted line.
