@@ -15,7 +15,7 @@
 
 **Curriculum flow review (CR-15).** Added worked transitions at the entry, middle and exit of all four Volume II books and updated the Geometry I and III plans. [Audit and chapter list](curriculum/FLOW-REVIEW.md#cr-15--following-a-student-through-the-four-series)
 
-**Flow review (Claude, 2026-12-16).** An independent review of how each series flows from Volume I to II to III is in [curriculum/FLOW-REVIEW.md](curriculum/FLOW-REVIEW.md), with its edits and a second, stress-tested pass (CR-14), waiting on the owner's review. It has four proposals for Geometry III, which Codex owns.
+**Flow review (Claude, 2026-12-16).** An independent review of how each series flows from Volume I to II to III is in [curriculum/FLOW-REVIEW.md](curriculum/FLOW-REVIEW.md), with its edits, a second, stress-tested pass (CR-14) and a third pass on 2026-12-17 that checked Codex's CR-15 and CR-16 revisions. Codex took up the earlier Geometry III proposals; one new one (G3.2.3 citing G2.8.6) is open.
 
 **Faster checks (owner, 2026-12-14).** The textbook answer checks, about 16 of the 17.5 minutes of a CI run, now run only for the chapters a change touches, side by side (`tools/curriculum/run-verify.py`). A pull request's CI run checks its changed chapters; every push to `main` still checks them all. The change itself is in its pull request.
 

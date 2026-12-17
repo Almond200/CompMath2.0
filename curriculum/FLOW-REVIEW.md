@@ -61,6 +61,8 @@ Geometry I to II and II to III are the best wired of the four series. Every G2 c
 
 **Proposals for Geometry III (Codex owns it, so nothing was edited)**
 
+*Taken up by Codex in CR-15; see the third pass below.*
+
 - **G3.3.1 "From two powers to a line".** Its first task is to recover the radical axis by subtracting the two circle equations. G2.6.7 already does exactly that and names the radical axis ("Chapter G3.3 develops it"). Proposal: start G3.3.1 from G2.6.7's line and spend the section on what is new there, the disjoint, nested, tangent and concentric cases and the displacement read from two powers.
 
 **Left as they are**
@@ -115,6 +117,8 @@ Claude, later on 2026-12-16, at the owner's request ("check this once again, and
 
 **More proposals for Geometry III (Codex owns it, so nothing was edited)**
 
+*All three were taken up by Codex in CR-15; see the third pass below.*
+
 - G3.11.1 and G3.11.4 build a Gram matrix and use its determinant for volume; their "Builds on" lines cite no matrix section. Add A2.21.1–2.
 - G3.4.3 solves a two-by-two linear system for the center of a spiral similarity and names its determinant; add A2.21.3.
 - G3.9.6 asks for "Ptolemy or the radical axis"; its line cites G2.5.1 (Ptolemy) but not the radical axis. Add G3.3.1 (or G2.6.7).
@@ -164,3 +168,45 @@ Each explanation opens on request. The review link takes the reader to a written
 For another example, use a standalone paragraph of the form `{{refresh:A2.21.1|question|reasoning}}` within a numbered section. Use one line and reserve the two vertical bars for separators. Choose a short question whose answer reveals whether the detour would help. Keep such cues out of mixed assessment.
 
 **Evaluation still needed.** Give students a fresh problem without the cue after a delay. Compare the methods they choose and whether they can justify the critical step. Opening a solution or visiting a page supplies no such evidence. Placement, retention scheduling and mastery classification require a broader assessment design.
+
+## Third pass: Codex's revisions and a final check
+
+Claude, 2026-12-17, at the owner's request ("Can you run another in-depth check? Codex made some new revisions, and I want you to do another round of finalization"). This pass started from main after CR-15 and CR-16 (pull requests 588 and 589).
+
+**Codex's revisions, read against what they cite**
+
+| Change | What was checked | Result |
+|---|---|---|
+| The four Geometry III proposals from the first and second passes (G3.3.1, G3.4.3, G3.9.6, G3.11.1 and G3.11.4), and the matching rows in the Geometry III architecture file | Each new "Builds on" citation and G3.3.1's new opening against the cited section | All four are in, and each citation points to the section that teaches the step. |
+| G1.8.5 retitled "Area on lattices and under reflection" | The title against the section and against G1.8.4 | Settles the near-duplicate title that the first pass left as it was. |
+| Twelve new chapter openings and exits (A2.1, A2.12, A2.21, C2.1, C2.4, C2.12, G2.1, G2.6, G2.14, N2.1, N2.9, N2.11) | Every worked number, and every chapter or section each one points to | All correct. For example, the C2.4 markings follow $a_n=a_{n-1}+a_{n-2}$ with $a_0=1$, $a_1=2$; the C2.12 split of six people into two groups is $20/2=10=\binom52$; the N2.9 remainders of $1/7$ run $1,3,2,6,4,5,1$; and $x\equiv2\pmod 6$, $x\equiv5\pmod 9$ gives $x\equiv14\pmod{18}$, so $104$ is the one value in $(100,120)$. Each Volume III target it names (A3.1.1, C3.1.1, G3.1.1, N3.1.3, N3.1.5) is about what the exit says. |
+| The four optional prerequisite checks (A2.21.2, G2.7.6, N2.4.1, C2.6.6) | Each question and answer, its detour section, and whether that book's front matter already names the other series | All four answers are right ($6$ and $-6$; $30^\circ$ and $150^\circ$; $15+10+6-5-3-2+1=22$, so $8$ are coprime to $30$ up to $30$; $3\cdot2+2\cdot1=8$), each detour teaches the step, and each front matter already lists the book it sends the reader to. |
+
+**The stress tests, run again on the new state**
+
+| Test | Result |
+|---|---|
+| Where 70 named tools are first taught | Unchanged: no written chapter uses a tool from its own series before it is taught. The new transitions add no early use. |
+| Each Volume III section against its "Builds on" sources (Algebra, Number Theory, Combinatorics) | 28 matches to look at, down from 34 before the second pass. Each was read; all are steps taught in a section the line already cites through an earlier Volume III section, or words that match by accident. |
+| The same for Geometry III | 10, down from 13 (Codex's CR-15 fixed three). One is real (below). |
+| Volume II promises about Volume III | 24 promise sentences, including Codex's new exits. All are kept. |
+| "What you need" lines citing Volume I | 69, all match. |
+| A Volume II chapter naming a later chapter of its own book | 48, all previews or asides. |
+| Volume III "Mastery and onward direction" lines | 57 references to a later Volume III chapter; none points backward or to a chapter that does not exist, and each later chapter's title fits what the line says it does. |
+| Tools from another series used with no pointer | Nothing new; Codex's new text uses none. |
+
+**Changed**
+
+Nothing in Volumes I and II or in Algebra, Number Theory and Combinatorics III needed a change this time. This file and the change log entries were updated.
+
+**A new proposal for Geometry III (Codex owns it, so nothing was edited)**
+
+- **G3.2.3** states that at the orthocenter of a nonright triangle the pedal feet lie on the nine-point circle of radius $R/2$, and G3.8.3 builds on that step. G3.2.3's "Builds on" line cites G2.8.1, but the nine-point circle is introduced in G2.8.6 ("Euler line, excenters and radius relations"). Add G2.8.6. G3.2.2 could cite G2.8.6 too, for the exradius area formula, though it derives that formula again in place, so it is optional.
+
+**Where this leaves the curriculum**
+
+Across three passes, every cross-volume citation, every Volume III "Builds on" line, every promise in both directions and every new transition has been read against its source. The one open item is the G3.2.3 citation above, which is Codex's to make. The structure is ready to commit to. What these checks cannot show is how students actually move between the books; CR-15 and CR-16 already name the trials that would.
+
+**Checks**
+
+`check-spec.py`, `build-curriculum.py --check --allow-edits`, `build-shelf.py --check`, `check-volume-iii.py`, `check-g3-architecture.py`, `check-chapters.cjs`, `check-matter.cjs`, `check-display-width.cjs` and `tools/gates.sh` pass on the third-pass state.
