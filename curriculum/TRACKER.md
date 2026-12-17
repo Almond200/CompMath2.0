@@ -78,7 +78,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 | [A3.4](books/algebra-3/A3.04-advanced-inequalities-and-constrained-optimization.md) | Advanced Inequalities and Constrained Optimization | Proposed | 7 | S4 | [Packet](packets/A3.4.md) · Written and checked in preview. |
 | [A3.5](books/algebra-3/A3.05-functional-equations-iteration-and-hidden-symmetry.md) | Functional Equations, Iteration and Hidden Symmetry | Proposed | 5 | S4 | [Packet](packets/A3.5.md) · Written and checked in preview. |
 | [A3.6](books/algebra-3/A3.06-advanced-recurrences-and-discrete-dynamics.md) | Advanced Recurrences and Discrete Dynamics | Proposed | 6 | S4 | [Packet](packets/A3.6.md) · Written and checked in preview. |
-| [A3.7](books/algebra-3/A3.07-advanced-summation-products-and-series.md) | Advanced Summation, Products and Series | Proposed | 6 | S0 | 1 second-pass extension |
+| [A3.7](books/algebra-3/A3.07-advanced-summation-products-and-series.md) | Advanced Summation, Products and Series | Proposed | 6 | S4 | [Packet](packets/A3.7.md) · Written and checked in preview. |
 | [A3.8](books/algebra-3/A3.08-advanced-trigonometric-algebra.md) | Advanced Trigonometric Algebra | Proposed | 5 | S0 |  |
 | [A3.9](books/algebra-3/A3.09-advanced-complex-numbers-and-roots-of-unity.md) | Advanced Complex Numbers and Roots of Unity | Proposed | 5 | S0 |  |
 | [A3.10](books/algebra-3/A3.10-algebraic-synthesis-late-aime-and-beyond.md) | Algebraic Synthesis: Late AIME and Beyond | Proposed | 5 | S0 | 1 second-pass extension |

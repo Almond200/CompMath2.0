@@ -1,5 +1,7 @@
 # Changelog
 
+**Algebra III · A3.7 (2026-12-17).** The summation chapter proves binomial inversion, accounts for endpoint terms in factorial and inverse-tangent sums and finishes the SMT recurrence problem.
+
 **Algebra III · A3.6 (2026-12-17).** Chapter 6 shows why six matching terms suffice for two rules of order at most three and why five can fail.
 
 **Algebra III · A3.5 (2026-12-17).** The chapter constructs square roots of permutations and checks exceptional inputs in fractional and piecewise iterates.
