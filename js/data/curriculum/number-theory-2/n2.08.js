@@ -713,7 +713,7 @@ The two factors are consecutive, so coprime, and their product is $7$ times a sq
       kind: "practice", slug: "2008-pumac-division-a-number-theory-9",
       answer: "8", prompt: "Enter the number.",
       hints: [String.raw`Each factor is at least a constant times its variable. Which constant, and when is there equality?`],
-      solution: String.raw`Divide by $xyz$: $\left(x+\frac2x\right)\left(y+\frac3y\right)\left(z+\frac4z\right)=60$. By AM–GM the three factors are at least $2\sqrt2$, $2\sqrt3$ and $4$, which bounds each one from above:
+      solution: String.raw`Divide by $xyz$: $\left(x+\frac2x\right)\left(y+\frac3y\right)\left(z+\frac4z\right)=60$. By AM–GM (A2.11) the three factors are at least $2\sqrt2$, $2\sqrt3$ and $4$, which bounds each one from above:
 $$\begin{gathered}x+\tfrac2x\le\tfrac{60}{8\sqrt3}<4.4,\\y+\tfrac3y\le\tfrac{60}{8\sqrt2}<5.4,\\z+\tfrac4z\le\tfrac{60}{4\sqrt6}<6.2.\end{gathered}$$
 So $x\le3$, $y\le4$, $z\le5$. The possible values are $x+\frac2x\in\left\{3,\frac{11}3\right\}$, $y+\frac3y\in\left\{4,\frac72,\frac{19}4\right\}$ and $z+\frac4z\in\left\{5,4,\frac{13}3,\frac{29}5\right\}$. The factor $\frac{11}3$ would leave an $11$ in a denominator, so $x+\frac2x=3$ and the other two multiply to $20$; the only way is $4\cdot5$. So $x\in\{1,2\}$, $y\in\{1,3\}$, $z\in\{1,4\}$: $8$ solutions.`
     },

@@ -3104,7 +3104,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "N3.3.3",
-       "title": "Lifting the exponent (LTE)"
+       "title": "Orders modulo prime powers and exponent lifting"
       },
       {
        "id": "N3.3.4",

@@ -104,7 +104,7 @@ Sections A2.1.7, A2.10.5, A2.10.7, A2.16.9, A2.21.6 and A2.21.7 begin with the w
 - Similar triangles and the angle-bisector theorem (G1.3); right triangles, the Pythagorean theorem and the $30^\circ$–$60^\circ$–$90^\circ$ and $45^\circ$–$45^\circ$–$90^\circ$ triangles (G1.4); arcs and sectors (G1.7); coordinates and rotations about the origin (G1.8). Trigonometry starts in Chapter A2.15.
 - The greatest common divisor and Euclid's algorithm (N1.3), bases (N1.5) and the floor of a quotient (N1.6); binomial coefficients (C1.4).
 - Angles, parallel lines and isosceles triangles (G1.1, G1.2), used from Chapter A2.15 on; divisibility and prime factorization (N1.2) and the multiplication principle (C1.1).
-- Geometry II is needed in only a few places: the law of sines and its ambiguous case (G2.7) and the dot product (G2.13) in Section A2.19.5; vectors and the determinant as a signed area (G2.13.1, G2.13.4) in Chapter A2.21 and one solution of Chapter A2.20; the cross product (G2.14) in the Extension Section A2.21.7.
+- Geometry II is needed in only a few places: the law of sines and its ambiguous case (G2.7) and the dot product (G2.13) in Section A2.19.5; vectors and the determinant as a signed area (G2.13.1, G2.13.4) in Chapter A2.21 and one solution of Chapter A2.20; the cross product (G2.14) in the Extension Section A2.21.7. One practice solution in Chapter A2.17 uses the Chinese remainder theorem (N2.1.3).
 
 ### Self-check
 

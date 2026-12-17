@@ -248,7 +248,7 @@ __Recovering the denominator.__ {{ref:thm-baseperiod}} also runs backward. A pur
 
 ### Where this goes next
 
-N2.11 brings the whole volume together: counting, construction, valuations and congruences in problems that need several chapters at once. Number Theory III returns to orders modulo prime powers (N3.2) and to harder digit, base and carry problems (N3.8).
+N2.11 brings the whole volume together: counting, construction, valuations and congruences in problems that need several chapters at once. Number Theory III returns to orders and towers of powers (N3.2), to the growth of orders modulo prime powers (N3.3.3) and to harder digit, base and carry problems (N3.8).
 
 ### Reference cards
 

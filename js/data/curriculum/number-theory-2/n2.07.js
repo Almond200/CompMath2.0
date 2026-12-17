@@ -16,7 +16,7 @@ The last section turns to equations like $x^2+xy+y^2=28$. When the quadratic par
 
 - Prime factorization and the divisor count (N1.2.2, N1.4.1); factoring $xy=n$ type equations (N1.8).
 - Squares modulo $4$ and $8$ (N2.6.1) and the fact that $-1$ is a square modulo an odd prime $p$ exactly when $p\equiv1\pmod4$ (N2.6.3).
-- The Pythagorean theorem (G1.4).`
+- The Pythagorean theorem (G1.4), and the primitive Pythagorean triples found by factoring (N1.8.4), which Section N2.7.4 finds again by a second route.`
   },
   sections: {
     "N2.7.1": {
@@ -144,7 +144,7 @@ To count positive or ordered positive pairs, remove the points on the axes (ther
 {{item:p-lehigh12b}}`
     },
     "N2.7.4": {
-      body: String.raw`A right triangle with integer sides is a solution of $a^2+b^2=c^2$. Dividing by $c^2$ turns it into a point $\left(\frac ac,\frac bc\right)$ with rational coordinates on the unit circle $x^2+y^2=1$, and rational points are easy to find with one known point and lines.
+      body: String.raw`Number Theory I found the primitive triples by factoring $c^2-a^2$ (N1.8.4). This section finds them again by a route that also works for other curves. A right triangle with integer sides is a solution of $a^2+b^2=c^2$. Dividing by $c^2$ turns it into a point $\left(\frac ac,\frac bc\right)$ with rational coordinates on the unit circle $x^2+y^2=1$, and rational points are easy to find with one known point and lines.
 
 Take $A=(-1,0)$ and the line through $A$ with slope $t$: $y=t(x+1)$. Substituting, $x^2+t^2(x+1)^2=1$, which factors as $(x+1)\left((1+t^2)x-(1-t^2)\right)=0$. Besides $x=-1$ the line meets the circle at
 $$P=\left(\frac{1-t^2}{1+t^2},\ \frac{2t}{1+t^2}\right).$$

@@ -288,7 +288,7 @@ so this is an integer, and $\left(x+y\sqrt D\right)^n$ falls just short of it. F
 
 ### Where this goes next
 
-N2.10 returns to residues: periodic decimals and their lengths, which are orders modulo the denominator. Number Theory III proves Lagrange's theorem on periodic expansions, the best-approximation theorems and the completeness of Pell's equation for every $D$.
+N2.10 returns to residues: periodic decimals and their lengths, which are orders modulo the denominator. Number Theory III proves that powers of the fundamental solution give every solution of Pell's equation, solves $x^2-Dy^2=k$ for other values of $k$, and uses rational approximation as a tool for integer bounds (N3.7).
 
 ### Reference cards
 

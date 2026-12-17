@@ -569,7 +569,7 @@ A graph records which pairs are related, and the handshake lemma ({{ref:thm-hand
 
 ### Where this goes next
 
-Chapter C2.12 mixes these tools with the rest of the volume in problems that carry no label. Volume III proves Hall's theorem, the converse of {{ref:lem-match}}, and goes on to extremal graph theory (how many edges force a triangle, a clique or a cycle), Ramsey's theorem and coloring of planar graphs.
+Chapter C2.12 mixes these tools with the rest of the volume in problems that carry no label. Volume III proves Hall's theorem, the converse of {{ref:lem-match}} (C3.8.2), and goes on to Prüfer codes for trees (C3.8.3), the number of edges that forces a triangle, the Ramsey number $R(3,3)=6$ and coloring by deletion and contraction (C3.8.4).
 
 ### Reference cards
 

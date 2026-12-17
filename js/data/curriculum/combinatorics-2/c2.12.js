@@ -292,7 +292,7 @@ Any configuration can be asked three questions: how many, must one exist, and ca
 
 ### Where this goes next
 
-This chapter ends Volume II. Volume III takes each thread further: Ramsey theory and extremal combinatorics grow out of the pigeonhole principle, algebraic invariants out of the parity and coloring arguments, and the counting methods of this volume meet generating functions in several variables, the probabilistic method and Markov chains. The problems will again carry no labels.
+This chapter ends Volume II. Volume III takes each thread further: Ramsey's theorem for triangles and Mantel's edge bound grow out of the pigeonhole principle, threshold invariants out of the parity and coloring arguments, and the counting methods of this volume meet orbit counting with Burnside's lemma, harder generating functions and absorbing Markov chains. The problems will again carry no labels.
 
 ### Reference cards
 

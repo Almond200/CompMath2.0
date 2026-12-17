@@ -296,7 +296,7 @@ A generating function stores a sequence of counts as coefficients ({{ref:def-gf}
 
 ### Where this goes next
 
-Chapter C2.9 uses the same products for probability distributions: the generating function of a die is its distribution. Chapter C3 develops generating functions in several variables, exponential generating functions and the roots-of-unity filter.
+Chapter C2.9 uses the same products for probability distributions: the generating function of a die is its distribution. Chapter C3.6 takes generating functions further: product design for coefficient extraction, rational functions and partial fractions, partition identities, the roots-of-unity filter and the Catalan generating function.
 
 ### Reference cards
 

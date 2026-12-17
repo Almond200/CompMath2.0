@@ -333,7 +333,7 @@ A staged experiment is a tree whose path probabilities are products. The probabi
 
 ### Where this goes next
 
-Chapter C2.10 adds expectation: indicators and linearity give averages without distributions, and expected waiting times use the states of C2.6. Chapter C3 develops conditional expectation and Markov chains.
+Chapter C2.10 adds expectation: indicators and linearity give averages without distributions, and expected waiting times use the states of C2.6. Volume III returns to conditional samples and Bayesian reasoning (C3.9) and to absorbing Markov chains (C3.10).
 
 ### Reference cards
 

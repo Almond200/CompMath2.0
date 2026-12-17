@@ -41,7 +41,7 @@ __Restrictions.__ The theorem says exactly which roots survive, and the practica
 
 {{item:ex-hmmt09}}
 
-__Power sums obey a recurrence.__ Each root satisfies the polynomial equation, so its powers satisfy a linear recurrence; adding over the roots gives one for the power sums $p_k=\sum r_i^k$.
+__Power sums obey a recurrence.__ Section A2.13.1 proved Newton's identities; here they are again in the coefficient form this chapter uses, with a short proof. Each root satisfies the polynomial equation, so its powers satisfy a linear recurrence; adding over the roots gives one for the power sums $p_k=\sum r_i^k$.
 
 :::theorem thm-newton | Newton's identities | power-sum recurrence
 Let $P(x)=x^n+c_1x^{n-1}+\dots+c_n$ have roots $r_1,\dots,r_n$, and let $p_k=r_1^k+\dots+r_n^k$ (so $p_0=n$). Then for $k\ge n$,
@@ -129,7 +129,7 @@ $$P(x)=\sum_{i=0}^ny_i\prod_{j\ne i}\frac{x-x_j}{x_i-x_j}.$$
 
 Each product is $1$ at $x_i$ and $0$ at the other nodes, so the sum takes the right values. If $P$ and $\tilde P$ both work, $P-\tilde P$ has degree at most $n$ and $n+1$ roots, so it is the zero polynomial.
 
-In contests the formula is rarely evaluated. The useful move is the second half of the proof: __build a polynomial that vanishes at the nodes__. If $P(m)=y_m$ for many $m$ and the $y_m$ follow a pattern $g(m)$, look at $Q(x)=P(x)-g(x)$ or a variant that is a polynomial, write $Q$ as a constant times $\prod(x-m)$, and find the constant from one more fact.
+In contests the formula is rarely evaluated. The useful move is the second half of the proof, already met in A2.13.3: __build a polynomial that vanishes at the nodes__. If $P(m)=y_m$ for many $m$ and the $y_m$ follow a pattern $g(m)$, look at $Q(x)=P(x)-g(x)$ or a variant that is a polynomial, write $Q$ as a constant times $\prod(x-m)$, and find the constant from one more fact.
 
 {{item:ex-duke10}}
 

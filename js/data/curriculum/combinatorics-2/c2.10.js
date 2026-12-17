@@ -416,7 +416,7 @@ Expected values add, dependent or not ({{ref:thm-linear}}), so a count is comput
 
 ### Where this goes next
 
-Chapter C2.11 turns to graphs, where indicators count edges, triangles and crossings of random structures. Chapter C3 develops Markov chains, stationary distributions and the martingale arguments behind fair games.
+Chapter C2.11 turns to graphs, where indicators count edges, triangles and crossings of random structures. Chapter C3.10 proves that first-step equations have exactly one solution, and goes on to variance, gambler's ruin, optimal stopping and absorbing Markov chains.
 
 ### Reference cards
 

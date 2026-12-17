@@ -107,8 +107,8 @@ Two sections are extensions. Section N2.8.6, on unit fractions with other numera
 
 ### From the other first volumes
 
-- Factoring identities such as $a^n-b^n=(a-b)\left(a^{n-1}+\dots+b^{n-1}\right)$, and geometric series (Algebra I).
-- Binomial coefficients, the binomial theorem, Pascal's triangle and inclusion and exclusion (Combinatorics I).
+- Factoring identities such as $a^n-b^n=(a-b)\left(a^{n-1}+\dots+b^{n-1}\right)$, and geometric series (A1.1.2, A1.9.2).
+- Binomial coefficients, the binomial theorem and Pascal's triangle (C1.4). Inclusion and exclusion for two sets is in C1.3.4; for any number of sets it is in C2.2.3, which Chapters N2.4 and N2.11 use, so read C2.2 before them.
 - The Pythagorean theorem (Geometry I), for the triples and circle points of Section N2.7.4.
 
 ### Self-check
@@ -192,7 +192,7 @@ Ten short problems on the facts above. If you solve eight or more without help, 
     "pre-units": { kind: "checkpoint",
       q: String.raw`What is the units digit of $7^{2026}$?`,
       answer: "9",
-      solution: String.raw`The units digits of the powers of $7$ cycle $7,9,3,1$ with length $4$ (N1.7.5). Since $2026\equiv2\pmod4$, the units digit is the second in the cycle, $9$.` },
+      solution: String.raw`The units digits of the powers of $7$ cycle $7,9,3,1$ with length $4$ (N1.7.2). Since $2026\equiv2\pmod4$, the units digit is the second in the cycle, $9$.` },
     "pre-base": { kind: "checkpoint",
       q: String.raw`Write $2026$ in base $5$.`,
       answer: "31101", prompt: "Enter the base-5 digits.",

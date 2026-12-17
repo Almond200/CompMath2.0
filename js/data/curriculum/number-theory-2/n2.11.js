@@ -25,7 +25,7 @@ N2.11.1 counts integers that satisfy several conditions at once. N2.11.2 builds 
 ### What you need
 
 - The whole of this volume, N2.1 to N2.10, cited by section where it is used.
-- Inclusion and exclusion (C1) and the floor count of multiples (N1.4).`
+- Inclusion and exclusion (C2.2; Combinatorics I does two sets, C1.3.4) and the floor count of multiples (N1.1.4, N1.6.1).`
   },
   sections: {
     "N2.11.1": {
