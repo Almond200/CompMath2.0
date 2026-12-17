@@ -204,6 +204,8 @@ When a walk on the integers must stay in $\{0,1,\dots,m\}$, its state is its pos
 
 ### Transfer matrices
 
+{{refresh:A2.21.1|You have $3$ paths ending at $P$ and $2$ at $Q$. Each path at $P$ has two ways to reach $R$, and each at $Q$ has one. How many paths reach $R$ in the next step?|Each old count contributes once per available arrow. The new count is $3\cdot2+2\cdot1=8$. This is the product of the row $(3,2)$ and the column with entries $2,1$ in that order.}}
+
 Number the states $1,\dots,r$ and let $T$ be the $r\times r$ matrix whose entry $T_{st}$ is the number of arrows from $s$ to $t$: the __transfer matrix__. Write $N_k$ as the row vector $(N_k(1),\dots,N_k(r))$.
 
 :::theorem thm-matrix | The transfer matrix | transfer matrix; transfer-matrix method

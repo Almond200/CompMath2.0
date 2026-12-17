@@ -274,11 +274,23 @@
     const head = f.kind === "recall" ? `<strong class="cp-stmt-k">Recall</strong>` : `<strong class="cp-stmt-k">${esc(labels[f.id] || STATEMENT[f.kind])}</strong>`;
     return `<div class="cp-stmt cp-stmt-${f.kind}"${f.id ? ` id="cp-${f.id}"` : ""}><p class="cp-stmt-h">${head}${f.title ? ` <span class="cp-stmt-t">${f.kind === "recall" ? inline(f.title) : `(${inline(f.title)})`}</span>` : ""}</p>${inner}</div>`;
   }
+  // Optional self-checks have no saved attempt or score.
+  function refresherHtml(section, question, answer) {
+    const shelf = root.MATH_CURRICULUM_SHELF;
+    const chapterId = section.slice(0, section.lastIndexOf("."));
+    const target = shelf.books.find(b => shelf.written.includes(b.id + "/" + chapterId));
+    const link = target && resolveLoc(target, section);
+    const review = link ? '<a class="cp-ref" data-cp-review href="' + link.href + '">Review ' + section + ' · ' + esc(link.title) + '</a>' : "";
+    return '<aside class="cp-refresher" id="cp-review-' + section + '"><p><strong>Quick check</strong> ' + inline(question) + '</p>' +
+      '<details><summary>Check your reasoning</summary><p>' + inline(answer) + '</p></details>' + review + '</aside>';
+  }
+
   function text(src) {
     return blocks(src).map(({ text: t, fence }) => {
       if (fence) return statementHtml(fence, text(t));
       const b = t.trim();
       let m;
+      if ((m = b.match(/^\{\{refresh:([A-Z]\d\.\d+\.\d+)\|([^|\n]+)\|([^|\n]+)\}\}$/))) return refresherHtml(m[1], m[2], m[3]);
       if (b.startsWith("### ")) return `<h5 class="try-sub body-sub">${inline(b.slice(4))}</h5>`;
       if ((m = b.match(/^\{\{fig:([\w-]+)\}\}$/))) return figure(m[1]);
       if ((m = b.match(/^\{\{item:([\w-]+)\}\}$/))) return itemHtml(m[1]);
@@ -323,7 +335,8 @@
     // becomes available once something is written (as in the live books' problems).
     if (it.proof) {
       return `<div class="cp-work cp-work-proof">
-          <textarea class="cp-proof" rows="3" data-cp-proof="${id}" aria-label="Your proof for ${esc(labels[id] || "this problem")}" placeholder="Write your proof here.">${esc(saved.a || "")}</textarea>
+          <span class="learn-note" id="proof-help-${id}">Self-check only. Compare your proof with the solution and check that each step follows from the givens or an earlier result.</span>
+          <textarea aria-describedby="proof-help-${id}" class="cp-proof" rows="3" data-cp-proof="${id}" aria-label="Your proof for ${esc(labels[id] || "this problem")}" placeholder="Write your proof here.">${esc(saved.a || "")}</textarea>
           <span class="cp-btns">${show}</span>
         </div>
       <div class="lp-sol cp-sol" data-cp-sol="${id}"${open ? "" : " hidden"}><p class="lp-sol-title">Solution:</p>${text(it.solution)}</div>`;
@@ -752,8 +765,10 @@
     document.head.appendChild(link);
   }
   let pendingAnchor = null, pendingFlash = false;
+  let reviewTrip = null;
   let shown = null;   // the last render's place and hash, so a reset can draw the page again
   function render($content, hash, appKit) {
+    if (reviewTrip && hash !== reviewTrip.target) reviewTrip = null;
     kit = appKit; shown = { $content, hash };
     ensureStyles();
     if (!bound) bind();
@@ -790,6 +805,14 @@
     curPage = page; linkedHere = new Set();
     $content.innerHTML = shellHtml(book, chap, page, mainHtml(book, chap, page, info));
     const art = $content.querySelector(".cp-root");
+    if (reviewTrip) {
+      const back = document.createElement("a");
+      back.className = "cp-ref";
+      back.href = reviewTrip.source;
+      back.dataset.cpAnchor = reviewTrip.anchor;
+      back.textContent = "← Return to " + reviewTrip.label;
+      art.querySelector(".learn-h").before(back);
+    }
     kit.wireRail(art);
     watchStatements(art);
     art.querySelectorAll("[data-cp-statement]").forEach(el => kit.fillStatement(el.dataset.cpStatement, el));
@@ -1074,6 +1097,11 @@
     });
     document.addEventListener("click", e => {
       const art = e.target.closest && e.target.closest(".cp-root"); if (!art) return;
+      const review = e.target.closest("a[data-cp-review]");
+      if (review && !e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey) {
+        reviewTrip = { target: review.hash, source: hereHash(), label: chap.id + "." + curPage,
+          anchor: review.closest(".cp-refresher").id };
+      }
       const opt = e.target.closest(".cp-search .book-search-option");
       if (opt) { const box = opt.closest(".cp-search"), st = searchState.get(box); searchGo(box, st && st.results[+opt.dataset.i]); return; }
       if (e.target.closest("[data-cp-reset]")) { if (book) resetBook(book); return; }

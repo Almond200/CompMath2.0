@@ -11,6 +11,8 @@
 
 ## Current state (updated 2026-12-16)
 
+**Optional prerequisite checks (CR-16).** Four Volume II sections now offer a short self-check and a direct route to a prerequisite and back. Proof prompts explain how to review the argument. [Examples and audit](curriculum/FLOW-REVIEW.md#cr-16--optional-prerequisite-checks)
+
 **Curriculum flow review (CR-15).** Added worked transitions at the entry, middle and exit of all four Volume II books and updated the Geometry I and III plans. [Audit and chapter list](curriculum/FLOW-REVIEW.md#cr-15--following-a-student-through-the-four-series)
 
 **Flow review (Claude, 2026-12-16).** An independent review of how each series flows from Volume I to II to III is in [curriculum/FLOW-REVIEW.md](curriculum/FLOW-REVIEW.md), with its edits and a second, stress-tested pass (CR-14), waiting on the owner's review. It has four proposals for Geometry III, which Codex owns.

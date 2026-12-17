@@ -50,6 +50,12 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
       await pg.goto(BASE + "/" + p); await pg.waitForSelector(".cp-root", { timeout: 20000 });
       await pg.waitForFunction(() => [...document.querySelectorAll("[data-cp-statement]")].every(e => !e.hidden), null, { timeout: 15000 }).catch(() => {});
       await pg.waitForTimeout(150);
+      const refresher = pg.locator(".cp-refresher");
+      for (const box of await refresher.all()) {
+        await box.locator("summary").click();
+        if (!await box.locator("details p").isVisible()) fail(p + " hidden refresher explanation");
+        if (!await box.locator("a[data-cp-review]").count()) fail(p + " missing prerequisite link");
+      }
       // Open every solution so that the figures and math inside them are checked too.
       await pg.evaluate(() => document.querySelectorAll(".cp-sol").forEach(e => { e.hidden = false; }));
       await pg.evaluate(() => window.renderMathInElement && document.querySelectorAll(".cp-sol").forEach(e => window.renderMathInElement(e, { delimiters: [{ left: "$$", right: "$$", display: true }, { left: "$", right: "$", display: false }], throwOnError: false })));
@@ -212,9 +218,19 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
     await pg.click('[data-cp-hint="ch-aime16"][data-k="0"]');
     await go("#/preview/geometry-2/g2.2/2");
   }
+  // Exercise a cross-book detour, including the return to the block that sent us there.
+  if (RUN.some(ch => ch.chId === "C2.6")) {
+    await go("#/preview/combinatorics-2/c2.6/6");
+    await pg.locator("[data-cp-review]").click();
+    await pg.waitForURL("**/#/preview/algebra-2/a2.21/1");
+    await pg.locator('a[data-cp-anchor="cp-review-A2.21.1"]').click();
+    await pg.waitForURL("**/#/preview/combinatorics-2/c2.6/6");
+    await pg.locator(".cp-refresher").waitFor();
+  }
   // A proof problem: Show Solution waits for a written attempt, and the text survives a reload.
   if (SHELF.written.includes("geometry-2/G2.3")) {
     await go("#/preview/geometry-2/g2.3/3");
+    if (!await pg.locator("#proof-help-pp-trapezoid").isVisible()) fail("missing proof self-check guidance");
     const dis = await pg.evaluate(() => document.querySelector('[data-cp-show="pp-trapezoid"]').disabled);
     if (!dis) fail("a proof's solution is available before anything is written");
     await pg.fill('[data-cp-proof="pp-trapezoid"]', "The base angles are equal."); await pg.waitForTimeout(600);
