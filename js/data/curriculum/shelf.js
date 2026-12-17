@@ -4361,6 +4361,7 @@ window.MATH_CURRICULUM_SHELF = {
   "geometry-3/G3.1",
   "geometry-3/G3.2",
   "geometry-3/G3.3",
+  "geometry-3/G3.4",
   "number-theory-2/N2.1",
   "number-theory-2/N2.2",
   "number-theory-2/N2.3",
