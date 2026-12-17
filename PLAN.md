@@ -11,7 +11,7 @@
 
 ## Current state (updated 2026-12-17)
 
-**Algebra III · A3.9 (2026-12-17).** Chapter 9 develops weighted extraction, reversed root products, fractional-linear images and cyclic updates. Next up is A3.10.
+**Algebra III · A3.10 (2026-12-17).** The final chapter proves when samples determine a linear statistic and closes with timed selection, error recovery and delayed transfer. Front and back matter and the volume review follow.
 
 **Volume II approved (owner, 2026-12-17).** Algebra II, Combinatorics & Probability II and Number Theory II are approved as reviewed, with the decisions their review notes list; their 44 chapters are at S5 in `curriculum/TRACKER.md`, as Geometry II's are. The owner also approved the Volume I and Volume III plans the same day.
 

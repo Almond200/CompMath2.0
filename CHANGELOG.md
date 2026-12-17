@@ -1,5 +1,7 @@
 # Changelog
 
+**Algebra III · A3.10 (2026-12-17).** The final chapter proves when samples determine a linear statistic and closes with timed selection, error recovery and delayed transfer.
+
 **Algebra III · A3.9 (2026-12-17).** Chapter 9 develops weighted extraction, reversed root products, fractional-linear images and cyclic updates.
 
 **Algebra III · A3.8 (2026-12-17).** The five sections distinguish angles from repeated polynomial roots and connect the half-angle substitution to N2.7.4.

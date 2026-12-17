@@ -17,7 +17,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
-| Codex | Algebra III, A3.1–10 in order, front and back matter and volume review | `codex/algebra-iii-03` | 2026-12-17 | In progress, [A3.9 in review](https://github.com/Almond200/CompMath2.0/pulls?q=is%3Apr+head%3Acodex%2Falgebra-iii-03). |
+| Codex | Algebra III, A3.1–10 in order, front and back matter and volume review | `codex/algebra-iii-03` | 2026-12-17 | In progress, [A3.10 in review](https://github.com/Almond200/CompMath2.0/pulls?q=is%3Apr+head%3Acodex%2Falgebra-iii-03). |
 | Codex | Tier III prerequisite and assessment audit | `codex/tier-iii-core-audit` | 2026-12-15 | Done 2026-12-15. [Audit notes](curriculum/PROGRESSION.md#second-review-of-the-required-lessons) and [pull request](https://github.com/Almond200/CompMath2.0/pulls?q=is%3Apr+head%3Acodex%2Ftier-iii-core-audit). Drafting paused. |
 | Codex | Geometry III from G3.2 onward, including figures, verification and the volume review | No active drafting branch | 2026-12-14 | Stopped 2026-12-17: the owner handed Geometry III to Claude (row below). |
 | Claude | Geometry III, the whole book (owner, 2026-12-17, after approving the plan): review G3.1, write G3.2 to G3.12 in plan order, then front and back matter and the volume review. A pull request per chapter or two | `claude/channel-1` | 2026-12-17 | In progress: G3.1 reviewed, G3.2 written; G3.3 next. |
