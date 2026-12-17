@@ -1,6 +1,6 @@
 # Batch 24 · Geometry III, chapters 1–3
 
-On December 14 the owner assigned G3 to Codex. This supersedes the single-author arrangement for this volume. Keep new material on the preview shelf, with separate chapter commits and owner review before release.
+On December 14 the owner assigned G3 to Codex. On December 17 the owner approved the plan and handed the whole volume to Claude, since Codex stopped work on it. Keep new material on the preview shelf, with separate chapter commits and owner review before release.
 
 ## What the student is training for
 
@@ -24,6 +24,6 @@ G3.4–6 compare transformations, trigonometry and coordinates. G3.7–9 develop
 
 ## Status
 
-- G3.1 written and verified in preview. See [packet](../packets/G3.1.md).
-- G3.2 has a separate draft from before the pause. G3.3 has provisional selections only. See the [evidence and audit](../G3-AUDIT.md).
-- Further drafting is paused pending owner review of [CR-11](../G3-ARCHITECTURE.md). Apply the two acceptance tests before advancing any chapter.
+- The owner approved [CR-11](../G3-ARCHITECTURE.md) on 2026-12-17. Drafting resumes in plan order.
+- G3.1 written and verified in preview, reviewed by Claude on 2026-12-17. See [packet](../packets/G3.1.md).
+- G3.2 next, starting from the archived pre-revision draft compared with the seven-section specification. G3.3 has provisional selections only. See the [evidence and audit](../G3-AUDIT.md).

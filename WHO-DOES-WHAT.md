@@ -18,15 +18,16 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
 | Codex | Tier III prerequisite and assessment audit | `codex/tier-iii-core-audit` | 2026-12-15 | Done 2026-12-15. [Audit notes](curriculum/PROGRESSION.md#second-review-of-the-required-lessons) and [pull request](https://github.com/Almond200/CompMath2.0/pulls?q=is%3Apr+head%3Acodex%2Ftier-iii-core-audit). Drafting paused. |
-| Codex | Geometry III from G3.2 onward, including figures, verification and the volume review | No active drafting branch | 2026-12-14 | Waiting for owner review of the [revised plan](curriculum/G3-ARCHITECTURE.md). After approval, start from current `main` and compare the [archived six-section draft](https://github.com/Almond200/CompMath2.0/blob/archive/g3-2-pre-revision/js/data/curriculum/geometry-3/g3.02.js) with the seven-section specification. |
+| Codex | Geometry III from G3.2 onward, including figures, verification and the volume review | No active drafting branch | 2026-12-14 | Stopped 2026-12-17: the owner handed Geometry III to Claude (row below). |
+| Claude | Geometry III, the whole book (owner, 2026-12-17, after approving the plan): review G3.1, write G3.2 to G3.12 in plan order, then front and back matter and the volume review. A pull request per chapter or two | `claude/channel-1` | 2026-12-17 | In progress: G3.1 reviewed, G3.2 next. |
 | Codex | Tier I prerequisite and assessment audit | `codex/tier-i-core-audit` | 2026-12-15 | Done 2026-12-15. [Audit notes](curriculum/TIER-I-ASSESSMENTS.md#what-counts-as-independent-transfer) and [pull request](https://github.com/Almond200/CompMath2.0/pulls?q=is%3Apr+head%3Acodex%2Ftier-i-core-audit). Drafting paused. |
 | Claude | App interface requests from the owner: buttons, the textbook chapter sidebar, Reset textbook | `claude/channel-1` | 2026-12-12 | In progress as the owner asks. The latest work merged in PR #586. |
-| Claude | Final structure review of all twelve books (owner, 2026-12-17): fix what keeps the structure from moving forward. Includes the G3.2.3 citation in Codex's Geometry III, at the owner's request | `claude/channel-1` | 2026-12-17 | Pull request open, waiting on the owner. |
 
 ## Finished
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | Final structure review of all twelve books, including the G3.2.3 citation | [#591](https://github.com/Almond200/CompMath2.0/pull/591) | 2026-12-17 |
 | Claude | Flow review of Volume I to II to III in all four series: three passes ([report](curriculum/FLOW-REVIEW.md), CR-14) | [#587](https://github.com/Almond200/CompMath2.0/pull/587), [#590](https://github.com/Almond200/CompMath2.0/pull/590) | 2026-12-17 |
 | Claude | Number Theory II: light finish, front and back matter, the Number Theory II Review, in-depth review of N2.10 and N2.11 | [#582](https://github.com/Almond200/CompMath2.0/pull/582) | 2026-12-15 |
 | Claude | Faster checks: textbook answers re-checked only for the chapters a change touches | [#573](https://github.com/Almond200/CompMath2.0/pull/573) | 2026-12-14 |
@@ -56,3 +57,4 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 - **2026-12-06:** Codex stopped, and Claude took over its open database questions.
 - **2026-12-13:** Claude was the only worker.
 - **2026-12-14:** Codex is working again, assigned Geometry III. This file was made the one record of the split.
+- **2026-12-17:** Codex is no longer working on Geometry III; the owner gave the book to Claude after approving its plan.
