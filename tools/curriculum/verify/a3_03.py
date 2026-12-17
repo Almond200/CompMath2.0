@@ -271,6 +271,14 @@ assert sp.expand(alpha7 ** 3 - (46 * sp.sqrt(7) + 34 * sp.sqrt(13))) == 0
 assert sp.minimal_polynomial(alpha7, x) == x ** 4 - 40 * x ** 2 + 36
 assert sp.expand((sp.sqrt(2) + sp.sqrt(3)) ** 3 - (11 * sp.sqrt(2) + 9 * sp.sqrt(3))) == 0
 
+# Independent coefficient solve at the repeated node.
+a, b, c = sp.symbols("a b c")
+p = a*x**2+b*x+c
+eq = sp.rem(p-(2*x-1), (x-1)**2, x)
+V["m-repeat"] = sp.solve([p.subs(x,-1), eq.coeff(x), eq.subs(x,0)], (a,b,c))[c]
+assert sp.rem(x**2-1,x-1) == sp.rem(x**2-1,x+1) == 0
+assert sp.interpolate([(0,1),(1,2),(2,5)],x).subs(x,3) == 10
+
 V = {kk: (v if isinstance(v, str) else (v if isinstance(v, sp.Basic) else sp.Integer(v))) for kk, v in V.items()}
 LETTER = {kk: (l, sp.nsimplify(v)) for kk, (l, v) in LETTER.items()}
 finish("algebra-3/A3.3", V, LETTER)

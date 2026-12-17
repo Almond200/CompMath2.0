@@ -23,7 +23,9 @@ This chapter is about extracting information that way, and about choosing which 
   },
   sections: {
     "A3.3.1": {
-      body: String.raw`Two ideas turn questions about unknown roots into questions about known coefficients.
+      body: String.raw`__Builds on__ A2.13.1, A2.13.2.
+
+Two ideas turn questions about unknown roots into questions about known coefficients.
 
 __Transform the roots.__ If a quantity is a sum or product over the roots of the same expression $g(r)$, find the polynomial whose roots are the numbers $g(r)$; the quantity is then a coefficient.
 
@@ -66,6 +68,8 @@ In both cases the alternating sum telescopes: $\sum_j(-1)^j(A_j+A_{j-1})$ leaves
 
 {{item:ex-aime96}}
 
+Which power sum first needs the constant coefficient? For $k<n$ it never appears. At $k=n$ the multiplier of $c_n$ is $p_0=n$. At $k=n+1$ that multiplier is $p_1$, which can even vanish. For $x^3-1$, for instance, $p_3=3$ but $p_4=p_1=0$.
+
 ### When structure is not enough
 
 Vieta's formulas give the __symmetric__ functions of the roots: those unchanged by every permutation of them. Before using them, check that the requested quantity is one.
@@ -85,7 +89,9 @@ Vieta's formulas give the __symmetric__ functions of the roots: those unchanged 
 {{item:p-amc24}}`
     },
     "A3.3.2": {
-      body: String.raw`A root $r$ of $P$ has __multiplicity__ $m$ if $(x-r)^m$ divides $P$ but $(x-r)^{m+1}$ does not. Repeated roots are where the number of distinct roots changes as a parameter moves, and the parity of the multiplicity decides what the graph does at a real root.
+      body: String.raw`__Builds on__ A3.3.1, A2.13.4.
+
+A root $r$ of $P$ has __multiplicity__ $m$ if $(x-r)^m$ divides $P$ but $(x-r)^{m+1}$ does not. Repeated roots are where the number of distinct roots changes as a parameter moves, and the parity of the multiplicity decides what the graph does at a real root.
 
 :::theorem thm-parity | Crossing and touching | odd and even multiplicity
 Let $r$ be a real root of multiplicity $m$ of a polynomial $P$ with real coefficients. If $m$ is odd, $P$ changes sign at $r$: the graph crosses the axis. If $m$ is even, $P$ has the same sign on both sides of $r$, close to $r$: the graph touches the axis without crossing.
@@ -109,7 +115,9 @@ The equivalence is the factor theorem applied twice. In practice the cleanest ro
 
 ### Maxima of polynomials
 
-If a polynomial reaches its largest value $M$ at $x=a$, then $P(x)-M\le0$ near $a$ with equality at $a$, so $a$ is a root of $P-M$ of even multiplicity.
+If a nonconstant polynomial reaches its largest value $M$ at an interior point $x=a$, then $P(x)-M\le0$ near $a$ with equality at $a$, so $a$ is a root of $P-M$ of even multiplicity.
+
+At an endpoint the conclusion can fail. On $[0,1]$, $P(x)=x^2$ has maximum $1$, yet $P(x)-1=(x-1)(x+1)$ has a simple root there. The sign on the excluded side is irrelevant.
 
 {{item:ex-smt12}}
 
@@ -120,9 +128,11 @@ If a polynomial reaches its largest value $M$ at $x=a$, then $P(x)-M\le0$ near $
 {{item:p-own-k}}`
     },
     "A3.3.3": {
-      body: String.raw`A polynomial of degree at most $n$ is pinned down by its values at $n+1$ points. Two consequences carry most problems: an unknown polynomial can be rebuilt from values, and the difference of two candidates is a polynomial with many known roots.
+      body: String.raw`__Builds on__ A2.13.3, A2.9.2.
 
-:::theorem thm-interp | Interpolation | Lagrange interpolation
+A polynomial of degree at most $n$ is pinned down by its values at $n+1$ points. Two consequences carry most problems: an unknown polynomial can be rebuilt from values, and the difference of two candidates is a polynomial with many known roots.
+
+:::theorem thm-interp | Lagrange interpolation | Lagrange interpolation
 Given distinct $x_0,\dots,x_n$ and any $y_0,\dots,y_n$, there is exactly one polynomial $P$ of degree at most $n$ with $P(x_i)=y_i$ for every $i$, namely
 $$P(x)=\sum_{i=0}^ny_i\prod_{j\ne i}\frac{x-x_j}{x_i-x_j}.$$
 :::
@@ -130,6 +140,8 @@ $$P(x)=\sum_{i=0}^ny_i\prod_{j\ne i}\frac{x-x_j}{x_i-x_j}.$$
 Each product is $1$ at $x_i$ and $0$ at the other nodes, so the sum takes the right values. If $P$ and $\tilde P$ both work, $P-\tilde P$ has degree at most $n$ and $n+1$ roots, so it is the zero polynomial.
 
 In contests the formula is rarely evaluated. The useful move is the second half of the proof, already met in A2.13.3: __build a polynomial that vanishes at the nodes__. If $P(m)=y_m$ for many $m$ and the $y_m$ follow a pattern $g(m)$, look at $Q(x)=P(x)-g(x)$ or a variant that is a polynomial, write $Q$ as a constant times $\prod(x-m)$, and find the constant from one more fact.
+
+An extra value tests the data. A quadratic taking $1,2,5$ at $0,1,2$ must equal $x^2+1$. A report of $11$ at $3$ contradicts the degree bound. Adding a cubic term could fit the report but would change the question.
 
 {{item:ex-duke10}}
 
@@ -162,7 +174,9 @@ by Pascal's rule. Each $\binom{n-1}j$ is a polynomial in $n$ of degree $j$.
 {{item:p-bmt18}}`
     },
     "A3.3.4": {
-      body: String.raw`Polynomials can be reduced modulo a polynomial just as integers are reduced modulo an integer: $A\equiv B\pmod D$ means $D$ divides $A-B$. Every $A$ is congruent to exactly one remainder of degree less than $\deg D$.
+      body: String.raw`__Builds on__ A3.3.3, A2.14.2.
+
+Polynomials can be reduced modulo a polynomial just as integers are reduced modulo an integer: $A\equiv B\pmod D$ means $D$ divides $A-B$. Every $A$ is congruent to exactly one remainder of degree less than $\deg D$.
 
 :::theorem thm-rem | Remainders from roots | remainder theorem, general form
 Let $D$ have degree $k\ge1$ and $k$ __distinct__ roots $d_1,\dots,d_k$, complex roots included; that is, $D$ has no repeated root. Then the remainder of $A$ on division by $D$ is the unique polynomial $R$ of degree less than $k$ with $R(d_i)=A(d_i)$ for every $i$. In particular $D$ divides $A$ exactly when $A(d_i)=0$ for every $i$.
@@ -187,6 +201,10 @@ Two ways to compute remainders follow:
 
 Remainders modulo two coprime polynomials determine the remainder modulo their product, exactly as for integers (N2.1), and the solution is built the same way: by substitution.
 
+Why does substitution always succeed? Suppose we want remainders $A,B$ modulo $F,G$. Divide successively as for integers. Each remainder is a polynomial combination of $F,G$ by subtraction, and degrees decrease until the last nonzero remainder divides both by back substitution. For coprime factors this is a nonzero constant. Divide through to get $UF+VG=1$.
+
+Now $AVG+BUF$ has the desired remainders. Reduce modulo $FG$ to lower the degree. Any difference $H$ between two solutions is divisible by both factors. In $H=HUF+HVG$ each term is then divisible by $FG$, proving uniqueness below its degree.
+
 {{item:ex-amc22}}
 
 ### Practice
@@ -200,7 +218,9 @@ Remainders modulo two coprime polynomials determine the remainder modulo their p
 {{item:p-pumac08}}`
     },
     "A3.3.5": {
-      body: String.raw`An identity between polynomials, true for all $x$, can be used in three ways: plug in well-chosen values, compare degrees and leading coefficients, or compare all coefficients. Behind all three is one fact.
+      body: String.raw`__Builds on__ A3.3.3, A3.3.4.
+
+An identity between polynomials, true for all $x$, can be used in three ways: plug in well-chosen values, compare degrees and leading coefficients, or compare all coefficients. Behind all three is one fact.
 
 :::theorem thm-zero | Polynomials with too many roots | identity principle
 A polynomial of degree at most $n$ with more than $n$ roots is the zero polynomial. Hence two polynomials that agree at infinitely many points (or at more points than their degrees) are identical, coefficient by coefficient.
@@ -219,6 +239,10 @@ The usual order of attack on an identity such as $P(P(x))=\dots$:
 
 {{item:c-zero}}
 
+### The freedom in a shift
+
+For $P(x+1)-P(x)=2x+1$, the degree drop in A3.3.3 forces a quadratic. Subtract $x^2$ and the difference becomes zero. The residual polynomial is constant, since a positive degree would give a nonzero difference. Thus every $x^2+C$ works. For arbitrary real functions we can add any function of period one, such as $\cos(2\pi x)$. Conversely subtracting $x^2$ forces exactly that periodicity.
+
 ### Practice
 
 {{item:p-ahsme87}}
@@ -226,7 +250,9 @@ The usual order of attack on an identity such as $P(P(x))=\dots$:
 {{item:p-amc23}}`
     },
     "A3.3.6": {
-      body: String.raw`This section collects the transformations that are not shifts or reciprocals: polynomials whose roots are radicals, polynomials equal to their own reversal, and transformations such as $r\mapsto\pm\sqrt r$ that are not one-to-one.
+      body: String.raw`__Builds on__ A3.3.1, A3.3.2, A2.20.1.
+
+This section collects the transformations that are not shifts or reciprocals: polynomials whose roots are radicals, polynomials equal to their own reversal, and transformations such as $r\mapsto\pm\sqrt r$ that are not one-to-one.
 
 ### Minimal polynomials of radicals
 
@@ -258,6 +284,8 @@ If the coefficients read the same forward and backward, $x^nP(1/x)=P(x)$, and th
 
 If $\alpha^2,\beta^2,\gamma^2$ are given, each of $\alpha,\beta,\gamma$ is determined only up to sign, and a quantity like $\alpha+\beta+\gamma$ takes several values. Counting how many requires the symmetric functions of the square roots, and then an argument about when two of the values coincide: a symmetric computation tells you what is forced, and a separate check shows that the forced case really happens.
 
+For example, squaring the roots of $(x-1)(x+1)(x-2)$ produces $(y-1)^2(y-4)$ if each input contributes once. Recording distinct images gives $(y-1)(y-4)$. On positive inputs only, the distinct images stay the same, but $1$ loses a preimage.
+
 {{item:ex-aime26}}
 
 ### Practice
@@ -271,7 +299,9 @@ If $\alpha^2,\beta^2,\gamma^2$ are given, each of $\alpha,\beta,\gamma$ is deter
 {{item:p-aime05}}`
     },
     "A3.3.7": {
-      body: String.raw`Locating real roots without finding them uses three facts about polynomials with real coefficients.
+      body: String.raw`__Builds on__ A3.3.2, A3.3.6.
+
+A polynomial is continuous because sums and products preserve continuity. We use the intermediate value property here. On a closed interval a continuous real function takes every value between its endpoint values. Locating real roots without finding them uses three facts about polynomials with real coefficients.
 
 - __Sign changes.__ If $P(a)$ and $P(b)$ have opposite signs, $P$ has a root between $a$ and $b$ (a polynomial's graph is unbroken). It may have three, or five.
 - __Degree.__ A polynomial of degree $n$ has at most $n$ real roots, and odd degree forces at least one.
@@ -285,7 +315,7 @@ Combining the first two often gives an exact count: if a cubic changes sign thre
 
 ### Comparing roots of two polynomials
 
-To compare a root $r$ of $f$ with a root of $g$, evaluate $g$ at $r$: the sign of $g(r)$, together with what $g$ does on one side, says which side of $r$ the root of $g$ lies.
+First isolate a single root of $g$ in an interval with opposite endpoint signs. For a root $r$ of $f$ inside that interval, evaluate $g(r)$. Unless it vanishes, the endpoint with the opposite sign and $r$ now bracket the root of $g$.
 
 {{item:ex-amc18}}
 
@@ -313,13 +343,24 @@ A symmetric quantity of the roots is a function of the coefficients: transform t
 
 ### Where this goes next
 
-A3.4 bounds polynomial values by inequalities. A3.9 develops roots of unity as filters, and A3.10.5 returns to polynomial capstones (2024 AIME II 11, 2025 AIME I 12).
+A3.4 bounds polynomial values by inequalities. A3.9 develops roots of unity as filters, and A3.10 asks which measurements determine a polynomial statistic.
 
 ### Reference cards
 
 Short reference versions: [[newtons-sums]], [[root-transformations]], [[lagrange-interpolation]], [[finite-differences]], [[factor-remainder-theorem]] and [[palindromic-polynomials]].`
   },
   items: {
+    "m-repeat": {
+      kind: "practice",
+      problem: String.raw`A polynomial $P$ of degree at most two vanishes at $-1$ and leaves remainder $1+2(x-1)$ modulo $(x-1)^2$. Find $P(0)$.`,
+      answer: "-1/4",
+      solution: String.raw`Write $P=1+2(x-1)+c(x-1)^2$. At $-1$ this gives $-3+4c=0$, hence $P(0)=-1+3/4=-1/4$. The construction satisfies both conditions.`
+    },
+    "m-freedom": {
+      kind: "practice", proof: true,
+      problem: String.raw`If we know only $P(1)=1$, $P(-1)=0$ and $\deg P\le2$, can we still recover $P(0)$? Justify your answer.`,
+      solution: String.raw`No. Both $(x+1)/2$ and $(x+1)/2+x^2-1$ fit. Their constant terms differ by one. A value at a repeated node leaves the linear coefficient in its remainder free.`
+    },
     "c-open": {
       kind: "checkpoint",
       q: String.raw`Let $a,b,c$ be the roots of $x^3-x+1$. Find $ab+bc+ca$.`,
@@ -739,6 +780,7 @@ __The value at $2016$.__ $P(2016)=2017+1006\cdot2015\cdot2014+2015\cdot2014\cdot
 __Modulo $2016$.__ $2015\equiv-1$, $2014\equiv-2$, $2013\equiv-3$, so $M\equiv-6$, and the base is $\equiv1+1006\cdot2=2013$. The reduction subtracts a multiple of $M$: the base is $1006\cdot2015\cdot2014+2017$, and $1006<2013$, so the base is already less than $M$ and $N$ is the base itself. Hence $N\equiv2013\pmod{2016}$.`
     }
   },
+  mixed: { title: "Mixed Problems", items: ["m-repeat", "m-freedom"] },
   review: { title: "Review Problems", items: ["r-ahsme75", "r-smt19", "r-pumac10", "r-bmt22", "r-ahsme69", "r-ahsme88", "r-lehigh01", "r-rem2", "r-repeat", "r-ahsme76", "r-aime92", "r-duke21", "r-proof"] },
   challenge: { title: "Challenge Problems", items: ["ch-smt25", "ch-hmmt24", "ch-hmmt11", "ch-hmmt10", "ch-pumac23", "ch-pumac16"] }
 };

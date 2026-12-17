@@ -1,5 +1,7 @@
 # Changelog
 
+**Algebra III · A3.3 (2026-12-17).** The pilot now proves coprime reconstruction and tests repeated nodes, incompatible samples, endpoint maxima and the freedom in a shift equation.
+
 **Algebra III · A3.2 (2026-12-17).** The five sections recover ordered triples and real solutions after elimination, including a disappearing leading term and a deleted line.
 
 **Algebra III · A3.1 (2026-12-17).** The first chapter follows reciprocal powers back to the original inputs and tests the changing threshold with two dials.
