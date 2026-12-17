@@ -14,6 +14,8 @@ Sixteen pairs gave only eleven values. The pairs are a list, in which $(1,1)$ an
 
 Sections A2.1.1 and A2.1.2 say what a set is and how to write one down. Sections A2.1.3 and A2.1.4 compare sets and combine them; the one idea that runs through both is to decide, element by element, where each element goes. Sections A2.1.5 and A2.1.6 match the elements of one set with those of another, which is what a function is. The language is used by every later chapter of this book, starting with the next one.
 
+Think of the graph of $y=x^2$ from A1.6. A horizontal line at height $4$ meets it twice. If the inputs are $-2$ and $2$, how many outputs should you list? The answer depends on whether you are recording the two input-output pairs or just the set of values.
+
 ### What you need
 
 - Solving linear and quadratic equations and inequalities (A1.2, A1.5, A1.8).

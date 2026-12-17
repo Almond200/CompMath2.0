@@ -288,7 +288,9 @@ so this is an integer, and $\left(x+y\sqrt D\right)^n$ falls just short of it. F
 
 ### Where this goes next
 
-N2.10 returns to residues: periodic decimals and their lengths, which are orders modulo the denominator. Number Theory III proves that powers of the fundamental solution give every solution of Pell's equation, solves $x^2-Dy^2=k$ for other values of $k$, and uses rational approximation as a tool for integer bounds (N3.7).
+Compare two expansions of $1/7$. The Euclidean algorithm stops at once with the finite continued fraction $[0;7]$. Long division keeps going. Its successive nonzero remainders are $1,3,2,6,4,5,1$, starting with the numerator. Each step multiplies by $10$ and reduces modulo $7$, so the return time is the order of $10$ modulo $7$. N2.10 asks what happens when the denominator shares a factor with the base.
+
+Number Theory III proves that powers of the fundamental solution give every solution of Pell's equation, solves $x^2-Dy^2=k$ for other values of $k$, and uses rational approximation as a tool for integer bounds (N3.7).
 
 ### Reference cards
 

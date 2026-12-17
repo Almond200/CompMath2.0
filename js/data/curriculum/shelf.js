@@ -1486,7 +1486,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "G1.8.5",
-       "title": "Coordinates and area"
+       "title": "Area on lattices and under reflection"
       },
       {
        "id": "G1.8.6",

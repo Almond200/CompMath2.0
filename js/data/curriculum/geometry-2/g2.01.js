@@ -13,6 +13,8 @@ A regular dodecagon looks like a hard figure: twelve sides, twelve vertices, ang
 
 That is the theme of this chapter. A regular polygon has so much symmetry that almost every question about it reduces to a triangle you can compute exactly: an equilateral triangle, a $30^\circ$–$60^\circ$–$90^\circ$ triangle, an isosceles right triangle, or the golden triangle of the pentagon. The skill a contest rewards is seeing the decomposition: which segments to draw, which circle the vertices lie on, which pieces are congruent. The chapter ends with a different kind of polygon question, counting the points and regions that lines create, where the same habit of looking for structure replaces drawing every case.
 
+There is a second way to see familiar pieces here. Join the center to all twelve vertices. Each central angle is $30^\circ$, so each triangle with two sides of length $R$, the circumradius, has height $R/2$ when one radius is the base (G1.4). The area is therefore $12(R^2/4)=3R^2$. Which dissection would you choose if you knew the side length instead?
+
 ### What you need
 
 - Angle sums of polygons: the interior angles of an $n$-gon sum to $(n-2)\cdot180^\circ$, the exterior angles to $360^\circ$ (G1.7.1).

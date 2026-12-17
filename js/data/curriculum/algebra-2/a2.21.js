@@ -423,6 +423,8 @@ A linear rule of the plane is a matrix, and its columns are the images of $\math
 
 ### Where this goes next
 
+Try hiding a matrix calculation in an expression. For $x\ne0$, put $s=x+1/x$ and $u_n=x^n+x^{-n}$. Multiplication gives $su_n=u_{n+1}+u_{n-1}$, so the pair $(u_n,u_{n-1})$ advances to $(su_n-u_{n-1},u_n)$. Starting from $(s,2)$ gives $u_2=s^2-2$. In A3.1 the challenge comes one step earlier. Which combination of the given quantities should you call $s$?
+
 Volume III's A3.9.5 compares matrices with complex multiplication for repeated transformations, and C2.11.6 and Volume III's counting chapters count walks and states with matrices.
 
 ### Reference cards

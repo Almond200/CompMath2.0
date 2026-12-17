@@ -128,3 +128,20 @@ Claude, later on 2026-12-16, at the owner's request ("check this once again, and
 ## Checks
 
 `check-spec.py`, `build-curriculum.py --check --allow-edits`, `build-shelf.py --check`, `check-volume-iii.py`, `check-chapters.cjs`, `check-matter.cjs`, `check-display-width.cjs` and `tools/gates.sh` all pass, after the first pass and again after the second.
+
+## CR-15 · Following a student through the four series
+
+I read the “Where this goes next” passages across the 58 written Volume II chapters, then compared each opening and exit with the surrounding volume plans. I looked for places where the student has to change the question they ask about a familiar object. The edits below give students a calculation or decision at each of those points. Volume I and most of Volume III are still specifications, so the evidence there covers planned sequencing. The examples below are in the written Volume II chapters.
+
+| Series | From I into II | Within II | From II into III |
+|---|---|---|---|
+| Algebra | A2.1 uses two inputs with one square to separate ordered pairs from distinct outputs. | A2.12 skipped ahead to rational functions. The gap in Cauchy–Schwarz is now the discriminant of a quadratic, motivating A2.13 on symmetric expressions in roots. | A2.21 turns reciprocal powers into a two-term state. A3.1 asks the student to spot the substitution that made that state possible. |
+| Combinatorics | C2.1 assigns every pair to its smaller member, so a student can check completeness and uniqueness in the coin problem. | C2.4 asks for the maximum and then the number of legal markings on the same row. This explains why a sharp bound gives way to a recurrence in C2.5. | C2.12 compares dividing by two with fixing one member of a group. The latter route prepares for C3.1 when multiplicities vary. |
+| Geometry | G2.1 compares two dissections of a dodecagon. The known length determines which is convenient. | G2.6 derives the acute cosine rule from coordinates and leaves the sign of an obtuse projection for G2.7. | G2.14 takes a central section of a sphere and moves one vertex across a chord. G3.1's directed angles unify the two pictures. |
+| Number theory | N2.1 asks how the cost of testing remainders changes with the bus interval. | N2.9 follows the same fraction through two algorithms. A terminating continued fraction can have a repeating decimal. The order interpretation requires a reduced denominator coprime to the base. | N2.11 adds a narrow interval to a noncoprime congruence pair. N3.1 builds on choosing which restriction to use first. |
+
+### Geometry follow-through
+
+G1.8.5 now names the lattice and reflection applications that distinguish it from G1.8.4. G3.3.1 starts with the line from G2.6.7 and asks for signed displacement, including the failure at coincident centers. G3.4.3 now points to solving systems, G3.9.6 to the radical axis, and G3.11.1 and G3.11.4 to matrices and determinants. The architecture table and section specifications agree.
+
+A useful reading check for the next student trial is to hide the next heading and ask which part of the example changed the choice of method. The checks here establish mathematical and structural consistency. Student transfer still needs observation.

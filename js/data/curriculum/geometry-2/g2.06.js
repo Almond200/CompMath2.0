@@ -311,6 +311,8 @@ Lines are linear equations; they are parallel or perpendicular according to thei
 
 ### Where this goes next
 
+Put $A=(0,0)$ and $B=(c,0)$. If $AC=b$ and $\angle BAC=\theta$ is acute, choose $C=(b\cos\theta,b\sin\theta)$ above the axis. The distance formula gives $BC^2=(c-b\cos\theta)^2+b^2\sin^2\theta$. Expanding gives $BC^2=b^2+c^2-2bc\cos\theta$. What changes when the foot of the altitude moves past $A$? G2.7 explains how the sign of the projection takes care of that case.
+
 Chapter G2.7 extends trigonometric ratios to all triangles: the laws of sines and cosines. Chapter G3.3 uses common tangents and the radical axis strategically.
 
 ### Reference cards

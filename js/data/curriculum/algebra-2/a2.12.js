@@ -235,6 +235,8 @@ The Cauchy–Schwarz inequality $\left(\sum a_ib_i\right)^2\le\left(\sum a_i^2\r
 
 ### Where this goes next
 
+What does the gap in an inequality tell you about roots? For real $u,v$, Cauchy–Schwarz gives $(u+v)^2\le 2(u^2+v^2)$. The gap is $(u-v)^2=(u+v)^2-4uv$. If $u,v$ are the roots of a monic quadratic, that last expression is its discriminant. A2.13 asks how much more you can learn about roots from the coefficients alone.
+
 A2.14.5 uses AM–GM and the discriminant method to find the ranges of rational functions. A2.16 returns to the form $a\cos x+b\sin x\le\sqrt{a^2+b^2}$, which is Cauchy–Schwarz for the lists $(a,b)$ and $(\cos x,\sin x)$. A3.4 treats weighted bounds and tangent lines, Chebyshev and rearrangement in proofs, and the general power mean inequality.
 
 ### Reference cards

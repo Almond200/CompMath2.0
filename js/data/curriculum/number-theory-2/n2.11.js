@@ -202,6 +202,8 @@ In each Example the completeness step was a divisibility: the modulus split by t
 
 ### Where this goes next
 
+Suppose $x\equiv2\pmod6$ and $x\equiv5\pmod9$. Both give remainder $2$ modulo $3$. Substituting $x=2+6t$ gives $6t\equiv3\pmod9$, hence $2t\equiv1\pmod3$. Thus $x\equiv14\pmod{18}$. Changing $5$ to $4$ makes the two original conditions incompatible modulo $3$. Now suppose $100<x<120$. Only $14+5\cdot18=104$ fits. In N3.1 you will have to decide which conditions narrow the interval fastest, sometimes before you know the modulus.
+
 This chapter ends Number Theory II. Number Theory III returns to each of its threads at contest strength: strategic modular arithmetic and simultaneous constraints (N3.1), orders and towers of powers (N3.2), valuations and exponent lifting (N3.3), arithmetic functions (N3.4), quadratic residues (N3.5) and harder digit and base problems (N3.8).
 
 ### Reference cards

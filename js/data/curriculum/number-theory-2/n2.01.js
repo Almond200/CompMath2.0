@@ -12,7 +12,7 @@ The two buses meet at minute $31$, and after that every $35$ minutes: $31, 66, 1
 
 {{fig:meet}}
 
-Listing works when the steps are small. This chapter replaces listing by construction. Solving $3+7t\equiv1\pmod5$ for $t$ means dividing by $7$ modulo $5$, so the chapter starts with division: when it is possible, and how to do it. Then it builds the meeting point of any number of progressions whose steps share no factor (the Chinese remainder theorem), handles steps that do share a factor (where progressions may never meet), and ends by counting solutions of congruences such as $x^2\equiv x$ modulo a composite number.
+In N1.7 you could test the five possible remainders of $t$ in $x=3+7t$ to see which one also gives a departure of bus B. What if the second bus came every $1009$ minutes? For the original schedule, solving $3+7t\equiv1\pmod5$ for $t$ means dividing by $7$ modulo $5$, so the chapter starts with division: when it is possible, and how to do it. Then it builds the meeting point of any number of progressions whose steps share no factor (the Chinese remainder theorem), handles steps that do share a factor (where progressions may never meet), and ends by counting solutions of congruences such as $x^2\equiv x$ modulo a composite number.
 
 ### What you need
 
