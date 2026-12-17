@@ -1,5 +1,7 @@
 # Changelog
 
+**Algebra III · A3.4 (2026-12-17).** The seven sections establish power means, Schur’s inequality and the feasible product interval for a nonnegative triple.
+
 **Algebra III · A3.3 (2026-12-17).** The pilot now proves coprime reconstruction and tests repeated nodes, incompatible samples, endpoint maxima and the freedom in a shift equation. The first two packets now distinguish introduction page 0 from concept IDs.
 
 **Algebra III · A3.2 (2026-12-17).** The five sections recover ordered triples and real solutions after elimination, including a disappearing leading term and a deleted line.

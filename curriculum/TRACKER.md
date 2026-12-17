@@ -75,7 +75,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 | [A3.1](books/algebra-3/A3.01-strategic-substitutions-and-hidden-variables.md) | Strategic Substitutions and Hidden Variables | Proposed | 6 | S4 | [Packet](packets/A3.1.md) · Written and checked in preview. |
 | [A3.2](books/algebra-3/A3.02-advanced-systems-of-equations.md) | Advanced Systems of Equations | Proposed | 5 | S4 | [Packet](packets/A3.2.md) · Written and checked in preview. |
 | [A3.3](books/algebra-3/A3.03-advanced-polynomial-structure-and-root-problems.md) | Advanced Polynomial Structure and Root Problems | Proposed | 7 | S4 | [Packet](packets/A3.3.md) · Written and checked in preview. |
-| [A3.4](books/algebra-3/A3.04-advanced-inequalities-and-constrained-optimization.md) | Advanced Inequalities and Constrained Optimization | Proposed | 7 | S0 |  |
+| [A3.4](books/algebra-3/A3.04-advanced-inequalities-and-constrained-optimization.md) | Advanced Inequalities and Constrained Optimization | Proposed | 7 | S4 | [Packet](packets/A3.4.md) · Written and checked in preview. |
 | [A3.5](books/algebra-3/A3.05-functional-equations-iteration-and-hidden-symmetry.md) | Functional Equations, Iteration and Hidden Symmetry | Proposed | 5 | S0 |  |
 | [A3.6](books/algebra-3/A3.06-advanced-recurrences-and-discrete-dynamics.md) | Advanced Recurrences and Discrete Dynamics | Proposed | 6 | S0 |  |
 | [A3.7](books/algebra-3/A3.07-advanced-summation-products-and-series.md) | Advanced Summation, Products and Series | Proposed | 6 | S0 | 1 second-pass extension |
