@@ -10,20 +10,20 @@ P54–P69 and TQ6–TQ19 are settled (P64–P69 approved 2026-11-11 and written 
 
 ### Decisions that let the curriculum move forward (2026-12-17)
 
-The final structure review ([curriculum/FLOW-REVIEW.md](curriculum/FLOW-REVIEW.md#final-structure-review-2026-12-17)) found the twelve-book structure consistent and ready. On 2026-12-17 the owner approved all three plans ("I approve all the plans"). The fourth item is still open.
+The final structure review ([curriculum/FLOW-REVIEW.md](curriculum/FLOW-REVIEW.md#final-structure-review-2026-12-17)) found the twelve-book structure consistent and ready. On 2026-12-17 the owner approved all three plans ("I approve all the plans") and all three Volume II reviews ("Approve all three"). Nothing here is open.
 
 1. **Geometry III plan (CR-11): approved 2026-12-17.** [The twelve-chapter plan](curriculum/G3-ARCHITECTURE.md) and its [pilots](curriculum/G3-PILOTS.md). Codex is no longer working on Geometry III, so Claude writes it, starting with a review of Codex's G3.1 (WHO-DOES-WHAT.md).
 2. **Algebra, Number Theory and Combinatorics & Probability III plans (CR-12): approved 2026-12-17.** [Series audit and chapter map](curriculum/VOLUME-III.md). Drafting of these three books may start; who writes them is recorded in WHO-DOES-WHAT.md.
 3. **Volume I plan (CR-13): approved 2026-12-17.** [Tier I audit](curriculum/TIER-I.md) and [exit assessments](curriculum/TIER-I-ASSESSMENTS.md).
-4. **Volume II reviews (open).** Algebra II and Combinatorics & Probability II (the two entries below) and Number Theory II (finished in PR #582; [Batch 25](curriculum/batches/B25-number-theory-ii-review.md) records the finish). On approval each volume's chapters move from S4 to S5.
+4. **Volume II reviews: approved 2026-12-17.** Algebra II and Combinatorics & Probability II (the two entries below) and Number Theory II (finished in PR #582; [Batch 25](curriculum/batches/B25-number-theory-ii-review.md) records the finish). The owner approved all three; their 44 chapters are at S5.
 
-### Algebra II volume review (2026-12-12; open)
+### Algebra II volume review (2026-12-12; approved 2026-12-17)
 
-Algebra II is complete as a volume and waits for the owner's review: the review note is [curriculum/batches/B13-algebra-ii-review.md](curriculum/batches/B13-algebra-ii-review.md) §6 (what to look at first, and three decisions taken without asking, each reversible: the two A2.20 Checkpoints with complex answers now ask for a real quantity; five hints removed and 50 problem sets reordered by rating; index terms whose pattern would match ordinary words omitted). The 14 chapters the teaching read did not cover were then read in full (§7, 2026-12-13). On approval its 21 chapters move from S4 to S5, as Geometry II's did. Also still proposed (2026-12-05): an eye pass over Geometry II's 228 figures.
+Algebra II is complete as a volume and waits for the owner's review: the review note is [curriculum/batches/B13-algebra-ii-review.md](curriculum/batches/B13-algebra-ii-review.md) §6 (what to look at first, and three decisions taken without asking, each reversible: the two A2.20 Checkpoints with complex answers now ask for a real quantity; five hints removed and 50 problem sets reordered by rating; index terms whose pattern would match ordinary words omitted). The 14 chapters the teaching read did not cover were then read in full (§7, 2026-12-13). **Approved (owner, 2026-12-17)**, with the three decisions as taken: its 21 chapters are at S5, as Geometry II's are. Also still proposed (2026-12-05): an eye pass over Geometry II's 228 figures.
 
-### Combinatorics & Probability II volume review (2026-12-12; open)
+### Combinatorics & Probability II volume review (2026-12-12; approved 2026-12-17)
 
-Combinatorics & Probability II is complete as a volume and waits for the owner's review: the review note is [curriculum/batches/B19-combinatorics-ii-review.md](curriculum/batches/B19-combinatorics-ii-review.md) §5 (what to look at first, and four decisions taken without asking, each reversible: the review set uses only archive problems; 2024 HMMT February Combinatorics 6 left out of it; 2016 HMMT November Theme 8's "line" read as a segment, as the official answer does; index terms whose pattern would match ordinary words omitted). Its three questions were answered on 2026-12-12 (same section). On approval its 12 chapters move from S4 to S5, as Geometry II's did.
+Combinatorics & Probability II is complete as a volume and waits for the owner's review: the review note is [curriculum/batches/B19-combinatorics-ii-review.md](curriculum/batches/B19-combinatorics-ii-review.md) §5 (what to look at first, and four decisions taken without asking, each reversible: the review set uses only archive problems; 2024 HMMT February Combinatorics 6 left out of it; 2016 HMMT November Theme 8's "line" read as a segment, as the official answer does; index terms whose pattern would match ordinary words omitted). Its three questions were answered on 2026-12-12 (same section). **Approved (owner, 2026-12-17)**, with the four decisions as taken: its 12 chapters are at S5, as Geometry II's are.
 
 ### PUMaC radical domain
 
