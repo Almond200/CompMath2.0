@@ -98,6 +98,8 @@ A2.21.3 solves the square systems with two unknowns, and A2.21.6 the others.
     "A2.21.2": {
       body: String.raw`By {{ref:thm-columns}}, the matrix $A=\begin{pmatrix}a&b\\c&d\end{pmatrix}$ sends the unit square, with corners $\mathbf 0$, $\mathbf e_1$, $\mathbf e_1+\mathbf e_2$, $\mathbf e_2$, to the parallelogram with corners $\mathbf 0$, $(a,c)$, $(a+b,c+d)$, $(b,d)$. G2.13.4 computed the area of such a parallelogram.
 
+{{refresh:G2.13.4|The vectors $(3,0)$ and $(1,2)$ span a parallelogram. What changes if you list them in reverse order?|The base is $3$ and the height is $2$, so the area stays $6$. The signed area changes from $3\cdot2-0\cdot1=6$ to $1\cdot0-2\cdot3=-6$ because the orientation reverses.}}
+
 {{item:c-det}}
 
 :::definition def-det | The determinant of a matrix | determinant of a matrix

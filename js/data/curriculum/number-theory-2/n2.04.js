@@ -26,6 +26,8 @@ For a positive integer $n$, $\varphi(n)$ is the number of integers $k$ with $1\l
 
 For a prime, every $k$ from $1$ to $p-1$ counts, so $\varphi(p)=p-1$. For a prime power $p^e$, the numbers sharing a factor with $p^e$ are the multiples of $p$, and there are $p^{e-1}$ of them up to $p^e$, so $\varphi\left(p^e\right)=p^e-p^{e-1}$. For a general $n$ the multiples of different primes overlap, and inclusion and exclusion sorts out the overlaps.
 
+{{refresh:C2.2.3|Count the numbers from $1$ to $30$ divisible by $2$, $3$ or $5$. After subtracting the pairwise overlaps, how many times have you counted $30$?|Three counts and three subtractions leave zero copies of $30$. Add it back once. The union has $15+10+6-5-3-2+1=22$ members, leaving $8$ numbers coprime to $30$.}}
+
 :::theorem thm-phiformula | The totient formula | totient formula
 If the distinct primes dividing $n$ are $p_1,\dots,p_r$, then
 $$\varphi(n)=n\left(1-\frac1{p_1}\right)\left(1-\frac1{p_2}\right)\cdots\left(1-\frac1{p_r}\right).$$

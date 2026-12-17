@@ -187,6 +187,8 @@ Two angles are especially common in contests because their cosines are $\pm\frac
     "G2.7.6": {
       body: String.raw`Section G2.7.1 left one kind of data open: two sides and an angle that is not between them. Suppose the angle $A$, the side $b=AC$ and the side $a=BC$ opposite $A$ are given. Draw the angle $A$ and mark $C$ on one of its rays at distance $b$. Then $B$ must lie on the other ray, at distance $a$ from $C$: it is where the circle of radius $a$ about $C$ meets that ray ({{ref:fig:ssa}}).
 
+{{refresh:A2.19.1|Your calculator gives $\arcsin(1/2)=30^\circ$. Which angles between $0^\circ$ and $180^\circ$ have that sine?|The principal value gives $30^\circ$. Reflection across the vertical axis preserves the height on the unit circle, so $150^\circ$ also works. Each candidate still has to fit with the other angles of the triangle.}}
+
 {{fig:ssa}}
 
 A circle meets a ray in zero, one or two points, and the picture shows which. The distance from $C$ to the ray's line is $h=b\sin A$.

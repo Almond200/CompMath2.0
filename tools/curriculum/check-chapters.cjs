@@ -70,7 +70,20 @@ for (const key of MATH_CURRICULUM_SHELF.written) {
     }
     for (const m of String(t || "").matchAll(/\{\{fig:([\w-]+)\}\}/g)) { if (!figs[m[1]]) err(`${where}: figure ${m[1]} is not defined`); figsUsed.add(m[1]); }
     for (const [re, what] of BANNED) if (re.test(String(t || "").replace(/\$[^$]*\$/g, ""))) err(`${where}: ${what}`);
-    for (const e of markupErrors(t, /\.(choice\d+|hint\d)$/.test(where))) err(`${where}: ${e}`);
+    const seenReviews = new Set();
+    const checked = String(t || "").replace(/^\{\{refresh:([A-Z]\d\.\d+\.\d+)\|([^|\n]+)\|([^|\n]+)\}\}$/gm, (block, section, question, answer, offset, source) => {
+      const targetBook = MATH_CURRICULUM_SHELF.books.find(b => b.chapters.some(c => c.sections.some(s => s.id === section)));
+      const targetChapter = section.slice(0, section.lastIndexOf("."));
+      if (!targetBook || !MATH_CURRICULUM_SHELF.written.includes(targetBook.id + "/" + targetChapter))
+        err(where + ": unwritten refresher target " + section);
+      if (!have.includes(where) || section === where || seenReviews.has(section))
+        err(where + ": invalid or duplicate refresher " + section);
+      seenReviews.add(section);
+      if ((offset && !source.slice(0, offset).endsWith("\n\n")) || !/^(?:\n\n|$)/.test(source.slice(offset + block.length)))
+        err(where + ": put the refresher in its own paragraph");
+      return question + "\n\n" + answer;
+    });
+    for (const e of markupErrors(checked, /\.(choice\d+|hint\d)$/.test(where))) err(`${where}: ${e}`);
   }
   for (const [id, it] of Object.entries(data.items || {})) for (const f of ["prompt", "title"]) if (it[f]) for (const e of markupErrors(it[f], true)) err(`${id}.${f}: ${e}`);
   for (const f of Object.keys(figs)) if (!figsUsed.has(f)) err(`figure ${f} is defined but not used`);

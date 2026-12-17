@@ -145,3 +145,22 @@ I read the “Where this goes next” passages across the 58 written Volume II c
 G1.8.5 now names the lattice and reflection applications that distinguish it from G1.8.4. G3.3.1 starts with the line from G2.6.7 and asks for signed displacement, including the failure at coincident centers. G3.4.3 now points to solving systems, G3.9.6 to the radical axis, and G3.11.1 and G3.11.4 to matrices and determinants. The architecture table and section specifications agree.
 
 A useful reading check for the next student trial is to hide the next heading and ask which part of the example changed the choice of method. The checks here establish mathematical and structural consistency. Student transfer still needs observation.
+
+## CR-16 · Optional prerequisite checks
+
+The executive review recommended section-level detours and clearer evidence of independent work. The preview already has book-level self-checks and chapter prerequisite lists. A student in the middle of a section still had to decide which part of another book to read and how to get back. These four checks sit at the first use of the borrowed idea.
+
+| Section | What the reader can check | Short detour |
+|---|---|---|
+| A2.21.2 | Why swapping two columns reverses orientation while preserving area | G2.13.4, signed area |
+| G2.7.6 | Why the principal inverse sine can miss a second possible angle | A2.19.1, inverse sine |
+| N2.4.1 | Why subtracting pairwise intersections loses a triple intersection | C2.2.3, inclusion and exclusion |
+| C2.6.6 | How a row of state counts combines with one column of transition counts | A2.21.1, matrix multiplication |
+
+In C2.6 the matrix method is an extension. Students can complete the path tables before they need matrix multiplication. In G2.7 the detour goes straight to inverse sine at the ambiguous case. Reading all five trigonometry chapters would interrupt the triangle argument.
+
+Each explanation opens on request. The review link takes the reader to a written section, with a return link to the original check during that visit. These self-checks generate no scored attempts. The destination follows the existing page-read convention. Proof entries now ask the student to check the logic against the worked solution.
+
+For another example, use a standalone paragraph of the form `{{refresh:A2.21.1|question|reasoning}}` within a numbered section. Use one line and reserve the two vertical bars for separators. Choose a short question whose answer reveals whether the detour would help. Keep such cues out of mixed assessment.
+
+**Evaluation still needed.** Give students a fresh problem without the cue after a delay. Compare the methods they choose and whether they can justify the critical step. Opening a solution or visiting a page supplies no such evidence. Placement, retention scheduling and mastery classification require a broader assessment design.
