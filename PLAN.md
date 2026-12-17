@@ -11,7 +11,7 @@
 
 ## Current state (updated 2026-12-17)
 
-**Algebra III · A3.7 (2026-12-17).** The summation chapter proves binomial inversion, accounts for endpoint terms in factorial and inverse-tangent sums and finishes the SMT recurrence problem. Next up is A3.8.
+**Algebra III · A3.8 (2026-12-17).** The five sections distinguish angles from repeated polynomial roots and connect the half-angle substitution to N2.7.4. Next up is A3.9.
 
 **Volume II approved (owner, 2026-12-17).** Algebra II, Combinatorics & Probability II and Number Theory II are approved as reviewed, with the decisions their review notes list; their 44 chapters are at S5 in `curriculum/TRACKER.md`, as Geometry II's are. The owner also approved the Volume I and Volume III plans the same day.
 
