@@ -11,7 +11,7 @@
 
 ## Current state (updated 2026-12-17)
 
-**Algebra III · A3.1 (2026-12-17).** The first chapter follows reciprocal powers back to the original inputs and tests the changing threshold with two dials. Next up is A3.2.
+**Algebra III · A3.2 (2026-12-17).** The five sections recover ordered triples and real solutions after elimination, including a disappearing leading term and a deleted line. Next up is A3.3.
 
 **Volume II approved (owner, 2026-12-17).** Algebra II, Combinatorics & Probability II and Number Theory II are approved as reviewed, with the decisions their review notes list; their 44 chapters are at S5 in `curriculum/TRACKER.md`, as Geometry II's are. The owner also approved the Volume I and Volume III plans the same day.
 

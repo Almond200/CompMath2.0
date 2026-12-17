@@ -1,5 +1,7 @@
 # Changelog
 
+**Algebra III · A3.2 (2026-12-17).** The five sections recover ordered triples and real solutions after elimination, including a disappearing leading term and a deleted line.
+
 **Algebra III · A3.1 (2026-12-17).** The first chapter follows reciprocal powers back to the original inputs and tests the changing threshold with two dials.
 
 **Geometry III, chapter 2 (Claude, 2026-12-17).** G3.2 *Advanced Triangle Configurations and Metric Relations* is written in preview from the approved seven-section plan: signed division points and weights, Euler's distance formulas for the incenter and excenters, the signed pedal area theorem with Simson's line and the orthic triangle, Apollonius circles, linear and quadratic loci, the orthic perimeter, and isogonal lines with power of a point. It has 15 Examples, 10 Checkpoints, 20 Practice, 18 Review and 8 Challenge items, 61 figures and 58 values recomputed in `tools/curriculum/verify/g3_02.py`; all 32 archive keys agreed, so none needed a correction. The earlier six-section draft (on `archive/g3-2-pre-revision`) supplied the Apollonius section and most Review and Challenge items. §3 now builds the nine-point circle itself, so G2.8.6 (a second-pass section) is no longer in G3.2.3's Builds on line; this also makes `check-g3-architecture.py` pass again. [Packet](curriculum/packets/G3.2.md)
