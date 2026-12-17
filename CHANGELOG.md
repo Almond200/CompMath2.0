@@ -1,5 +1,7 @@
 # Changelog
 
+**Final structure review (Claude, 2026-12-17; owner's request).** Checked all twelve books for citations, "Builds on" order, numbering, chapter sizes, READMEs, the tracker, the index and the Volume III plans against their chapter files. The structure is ready to move forward. Fixed: G3.2.3 now cites G2.8.6 (Geometry III is Codex's book; made at the owner's request); four tracker section counts left from CR-13; out-of-date status in `curriculum/README.md`, PLAN.md and WHO-DOES-WHAT.md. QUESTIONS.md now lists the owner's decisions that let the work move forward. [Report](curriculum/FLOW-REVIEW.md#final-structure-review-2026-12-17)
+
 **Flow review, third pass (Claude, 2026-12-17; owner's request).** Checked Codex's CR-15 and CR-16 revisions against the sections they cite and ran the flow stress tests again on the new state. Codex's transitions, prerequisite checks and Geometry III changes are all correct, and no further edits were needed outside Geometry III. One new proposal for Codex: G3.2.3 should cite G2.8.6, where the nine-point circle is introduced. [Report](curriculum/FLOW-REVIEW.md#third-pass-codexs-revisions-and-a-final-check)
 
 **Optional prerequisite checks (CR-16).** Four Volume II sections now offer a short self-check and a direct route to a prerequisite and back. Proof prompts explain how to review the argument. [Examples and audit](curriculum/FLOW-REVIEW.md#cr-16--optional-prerequisite-checks)
