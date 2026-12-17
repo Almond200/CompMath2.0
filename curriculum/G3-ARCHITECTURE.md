@@ -71,7 +71,7 @@ The table names direct prior tools for every section. A range in the final colum
 | [G3.1.6](books/geometry-3/G3.01-auxiliary-constructions-and-strategic-angle-chasing.md) | Configuration repair and geometric inequalities | G3.1.1, G3.1.4, G2.5.2, G2.13.2–3 |
 | [G3.2.1](books/geometry-3/G3.02-advanced-triangle-configurations-and-metric-relations.md) | Signed division and area coordinates | G2.8.2–5, G2.13.1, G2.13.4, G3.1.2 |
 | [G3.2.2](books/geometry-3/G3.02-advanced-triangle-configurations-and-metric-relations.md) | Triangle centers through weighted squared distances | G3.2.1, G2.7.7, G2.8.1–2, G2.13.5 |
-| [G3.2.3](books/geometry-3/G3.02-advanced-triangle-configurations-and-metric-relations.md) | Pedal area, reflections and the orthocenter | G3.1.1, G3.2.2, G2.5.4, G2.7.4, G2.8.1, G2.8.6, G2.13.3–4 |
+| [G3.2.3](books/geometry-3/G3.02-advanced-triangle-configurations-and-metric-relations.md) | Pedal area, reflections and the orthocenter | G3.1.1, G3.2.2, G2.5.4, G2.7.4, G2.8.1, G2.13.3–4 |
 | [G3.2.4](books/geometry-3/G3.02-advanced-triangle-configurations-and-metric-relations.md) | Apollonius circles and simultaneous constraints | G3.2.1, G2.6.7–8, G2.8.2 |
 | [G3.2.5](books/geometry-3/G3.02-advanced-triangle-configurations-and-metric-relations.md) | Inverse metric problems and attainable extrema | G3.2.2–4, G2.5.5, G2.13.3–5 |
 | [G3.2.6](books/geometry-3/G3.02-advanced-triangle-configurations-and-metric-relations.md) | Orthic lengths and perimeter from projections | G3.2.3, G2.7.4–5, G2.8.1, A2.17.1, A2.17.5 |
