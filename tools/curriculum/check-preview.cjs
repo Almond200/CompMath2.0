@@ -17,9 +17,11 @@ const SHELF = window.MATH_CURRICULUM_SHELF;
 const CHAPTERS = SHELF.written.map(key => {
   const [bookId, chId] = key.split("/"), ch = SHELF.books.find(b => b.id === bookId).chapters.find(c => c.id === chId);
   const base = `#/preview/${bookId}/${chId.toLowerCase()}`, n = chId.split(".")[1];
-  return { chId, n, pages: ["", ...ch.sections.map((_, i) => "/" + (i + 1)), "/close", "/review", "/challenge"].map(x => base + x),
+  require(`../../js/data/curriculum/${bookId}/${chId.split(".")[0].toLowerCase()}.${n.padStart(2, "0")}.js`);
+  const mixed = window.MATH_CURRICULUM[key].mixed ? ["/mixed"] : [];
+  return { chId, n, pages: ["", ...ch.sections.map((_, i) => "/" + (i + 1)), "/close", "/review", "/challenge", ...mixed].map(x => base + x),
     // AUTHORING-STANDARD §7: the only instructional labels, numbered by chapter.
-    label: new RegExp(`^(?:(?:Example|Checkpoint|Practice Problem|Review Problem|Challenge Problem|Theorem|Corollary|Lemma|Definition|Figure) ${n}\\.\\d+\\.?|Recall)$`) };
+    label: new RegExp(`^(?:(?:Example|Checkpoint|Practice Problem|Review Problem|Challenge Problem|Mixed Problem|Theorem|Corollary|Lemma|Definition|Figure) ${n}\\.\\d+\\.?|Recall)$`) };
 });
 // A book's front and back matter (B6 §5): its contents page, the written front pages, the volume review set
 // and the generated back pages. Their only labels are "Checkpoint k" (the self-check) and "Review Problem k".
