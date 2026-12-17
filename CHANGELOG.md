@@ -1,5 +1,7 @@
 # Changelog
 
+**Geometry III, chapter 3 (Claude, 2026-12-17).** G3.3 *Advanced Circle Configurations and Radical Axes* is written in preview from the approved nine-section plan: power as a signed displacement, radical centers and their exceptions, tangencies as equal powers, hidden circles and Ptolemy, chains of touching circles (with Descartes' theorem as an optional extension; its general proof waits for inversion in G3.9), the triangle form of Miquel's theorem, coaxial families $F+tL=0$, circles rebuilt from three contacts, and a closing section that names no circles. It has 15 Examples, 12 Checkpoints, 20 Practice, 17 Review and 5 Challenge items, 59 figures and 53 values recomputed in `tools/curriculum/verify/g3_03.py`; all 29 archive keys agreed, so none needed a correction. The figure library now draws lowercase point names as unmarked line ends. [Packet](curriculum/packets/G3.3.md)
+
 **Algebra III · A3.10 (2026-12-17).** The final chapter proves when samples determine a linear statistic and closes with timed selection, error recovery and delayed transfer.
 
 **Algebra III · A3.9 (2026-12-17).** Chapter 9 develops weighted extraction, reversed root products, fractional-linear images and cyclic updates.
