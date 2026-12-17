@@ -186,7 +186,7 @@ For the first two problems, write down two possible first moves and predict the 
 Before moving on, compare the last two problems. In each, mark the point where the straight path would touch the line. What did you have to prove after finding that point?`
     },
     "G3.1.6": {
-      body: String.raw`### Second-pass extension
+      body: String.raw`__Optional.__ This section is a second pass. Nothing later in this book depends on it; Section G3.10.2 develops its own argument for weighted sums of distances.
 
 The final Challenge Problem of G2.5 used Ptolemy’s inequality to bound a sum of three distances. It identified where equality would have to occur. Here we will construct that point, prove it lies in the permitted region and find out what happens when it reaches a vertex.
 
@@ -280,7 +280,9 @@ At $A=120^\circ$ the enlarged angle at $A$ reaches $180^\circ$. The line $CK$ no
 
 ### Practice
 
-{{item:p-min}}`
+{{item:p-min}}
+
+{{item:p-threshold}}`
     }
   },
   close: {
@@ -490,7 +492,7 @@ Hence $BH=5$. The bisector theorem puts $BT=14(13/28)=13/2$, so $HT=3/2$. A chec
 
 {{fig:gap}}
 
-A second route uses the difference of the base angles. The horizontal component of the vector from $T$ to $A$ is the signed displacement from $T$ to $H$. To see how large its magnitude is, use $HT=AH|\tan((B-C)/2)|$: the two angles at $A$ split by the altitude are $90^\circ-B$ and $90^\circ-C$, whose difference is $C-B$. The sines of $B,C$ are $12/13,12/15$ and the cosines are $5/13,9/15$. Then
+A second route measures the small angle at $A$ between the two lines. The altitude makes $90^\circ-B$ with $AB$, and the bisector makes $A/2=90^\circ-(B+C)/2$. Since $AC>AB$ we have $B>C$, so the angle $HAT$ is $(B-C)/2$ and $HT=AH\tan\frac{B-C}{2}$. The sines of $B,C$ are $12/13,12/15$ and the cosines are $5/13,9/15$. Then
 
 $$\begin{aligned}
 \tan((B-C)/2)
@@ -632,6 +634,17 @@ As a check, a cosine-law computation uses sides $3,4$ and included angle $150^\c
       solution: String.raw`Since $15^2<13^2+14^2$ the triangle is acute. On $BC$ place the exterior equilateral apex $K$ ({{ref:fig:base-min}}). Its horizontal offset from $A$ is $7-5=2$ and the vertical separation is $12+7\sqrt3$. Thus $m^2=4+(12+7\sqrt3)^2=295+168\sqrt3$.
 
 {{fig:base-min}}`
+    },
+    "p-threshold": {
+      kind: "practice", answer: "sqrt(37)",
+      problem: String.raw`Triangle $ABC$ has $CA=3$ and $CB=4$, and the third side $AB=d$ can be any length with $1<d<7$, as in {{ref:fig:threshold}}. Find the least $d$ for which the vertex $C$ minimizes $PA+PB+PC$ over the closed triangle.
+
+{{fig:threshold}}`,
+      solution: String.raw`By the {{ref:fermat}}, a vertex wins exactly when its angle is at least $120^\circ$. When every angle is below $120^\circ$ the minimizing point is the interior point we constructed, and the uniqueness argument showed that no other point, $C$ included, reaches $CK$. So we need $\angle C\ge120^\circ$, which by the cosine law means
+$$d^2=9+16-24\cos C\ge9+16+12=37.$$
+The least value is $d=\sqrt{37}$, inside the allowed range since $37<49$. For $\sqrt{37}\le d<7$ the minimum is $PA+PB+PC=3+4=7$ at $C$, even though $C$ is the vertex opposite the longest side.
+
+The threshold is not symmetric in the data. At the other end, $A$ takes over when $\angle A\ge120^\circ$, that is $16\ge9+d^2+3d$, which happens for $d\le(\sqrt{37}-3)/2\approx1.54$. Between the two thresholds the minimizing point is interior.`
     },
     "r-perimeter": {
       kind: "practice", slug: "1982-ahsme-10", prompt: "Enter the letter of your choice.", answer: "A",

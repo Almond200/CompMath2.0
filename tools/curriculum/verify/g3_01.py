@@ -156,6 +156,9 @@ assert length2(Matrix([0,sqrt(3)])-O)==12
 # Build external equilateral on AB rather than BC. In a horizontal AB frame,
 # C has projection (225+169-196)/26 and perpendicular height 168/13.
 V["p-min"]=simplify((F(198,26)-F(13,2))**2+(F(168,13)+13*sqrt(3)/2)**2)
+# Vertex C wins iff cos C <= -1/2, i.e. d^2 >= 9+16+12; A wins iff 16 >= 9+d^2+3d.
+V["p-threshold"]=sqrt(9+16+12)
+assert sqrt(37)<7 and (sqrt(37)-3)/2>1
 
 # An incenter lies r/h = base/perimeter of the way up.
 V["r-perimeter"]=54*(1-F(24,54))

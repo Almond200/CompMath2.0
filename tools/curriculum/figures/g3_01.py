@@ -250,4 +250,13 @@ draw("pair-circle","The center lies on two known lines",
      r"The perpendicular from $X$ to the chord meets it at $N$.",
      dict(B=B,C=C,D=D,E=E,N=N,X=X),"BC CD DB BE EC","DXE","DE","XN",
      circles=[(X,10,"aux")],right="CDB BEC XND")
+# Changed data for the minimum: the third side d varies; drawn with d=5.5.
+from math import acos, degrees
+th=degrees(acos((9+16-5.5**2)/24))
+C,A=(0,0),(3,0)
+B=rotate((4,0),C,th)
+assert close(dist(A,B),5.5)
+draw("threshold","Two fixed sides and a third that can change",
+     "Only the side $AB$ changes. The angle at $C$ grows with it.",
+     dict(A=A,B=B,C=C),"BCA","AB","",lengths=[("CA","3",-1),("CB","4",1),("AB","d",1)])
 book.write()
