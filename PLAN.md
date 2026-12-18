@@ -11,7 +11,7 @@
 
 ## Current state (updated 2026-12-17)
 
-**Algebra III · A3.10 (2026-12-17).** The final chapter proves when samples determine a linear statistic and closes with timed selection, error recovery and delayed transfer. Front and back matter and the volume review follow.
+**Algebra III · A3.1 (2026-12-18).** A3.1 develops the return from a substitution, distinguishes both thresholds in the two-dial problem and tests the method on concealed quartics and a sextic. Next up is A3.2.
 
 **Volume II approved (owner, 2026-12-17).** Algebra II, Combinatorics & Probability II and Number Theory II are approved as reviewed, with the decisions their review notes list; their 44 chapters are at S5 in `curriculum/TRACKER.md`, as Geometry II's are. The owner also approved the Volume I and Volume III plans the same day.
 
