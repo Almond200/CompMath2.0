@@ -1,5 +1,7 @@
 # Changelog
 
+**Algebra III · A3.3 (2026-12-18).** A3.3 keeps the approved pilot and develops seven new comparisons, from lost roots to the difference between a value and a remainder.
+
 **Algebra III · A3.2 (2026-12-18).** A3.2 derives the cyclic difference and the quadratic resultant, then asks when a projected root has zero, one or two real partners.
 
 **Algebra III · A3.1 (2026-12-18).** A3.1 develops the return from a substitution, distinguishes both thresholds in the two-dial problem and tests the method on concealed quartics and a sextic.
