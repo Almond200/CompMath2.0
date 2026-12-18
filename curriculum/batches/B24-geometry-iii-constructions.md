@@ -29,4 +29,5 @@ G3.4–6 compare transformations, trigonometry and coordinates. G3.7–9 develop
 - G3.2 written and verified in preview by Claude on 2026-12-17 (seven sections, 15 Examples, 20 Practice, 18 Review, 8 Challenge). See [packet](../packets/G3.2.md).
 - G3.3 written and verified in preview by Claude on 2026-12-17 (nine sections, 15 Examples, 20 Practice, 17 Review, 5 Challenge). See [packet](../packets/G3.3.md).
 - G3.4 written and verified in preview by Claude on 2026-12-17 (six sections, 14 Examples, 19 Practice, 14 Review, 5 Challenge). See [packet](../packets/G3.4.md).
-- G3.5 next. It has provisional selections only. See the [evidence and audit](../G3-AUDIT.md).
+- G3.5 written and verified in preview by Claude on 2026-12-18 (six sections, 16 Examples, 22 Practice, 14 Review, 5 Challenge). See [packet](../packets/G3.5.md).
+- G3.6 next. It has provisional selections only. See the [evidence and audit](../G3-AUDIT.md).
