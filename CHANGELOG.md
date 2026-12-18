@@ -1,5 +1,7 @@
 # Changelog
 
+**Algebra III · A3.6 (2026-12-18).** All ten chapters now use Algebra II’s lesson openings and two problem sets. The extra mixed tasks join Review, and prerequisite lists stay in the plans.
+
 **Algebra III · A3.6 (2026-12-18).** A3.6 proves a sharp agreement test and asks for counterexamples when the starting index is unknown. A new branching problem replaces a twin used in Algebra II.
 
 **Algebra III · A3.5 (2026-12-18).** A3.5 distinguishes an input orbit from its value update and replaces a repeated C2.3 problem with a new constrained permutation count.

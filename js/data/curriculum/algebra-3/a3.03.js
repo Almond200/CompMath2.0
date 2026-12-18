@@ -24,9 +24,7 @@ Throughout the chapter we shall have to decide what a polynomial records. A list
 - Polynomial division and remainders (A2.14.2).
 - Recovering inputs and symmetric systems (A3.1.5, A3.2.1).` },
   sections: {
-    "A3.3.1": { body: String.raw`__Builds on__ A2.13.1, A2.13.2.
-
-Two ideas turn questions about unknown roots into questions about known coefficients.
+    "A3.3.1": { body: String.raw`Two ideas turn questions about unknown roots into questions about known coefficients.
 
 __Transform the roots.__ If a quantity is a sum or product over the roots of the same expression $g(r)$, find the polynomial whose roots are the numbers $g(r)$; the quantity is then a coefficient.
 
@@ -92,9 +90,7 @@ Vieta's formulas give the __symmetric__ functions of the roots: those unchanged 
 {{item:p-amc19}}
 
 {{item:p-amc24}}` },
-    "A3.3.2": { body: String.raw`__Builds on__ A3.3.1, A2.13.4.
-
-A root $r$ of $P$ has __multiplicity__ $m$ if $(x-r)^m$ divides $P$ but $(x-r)^{m+1}$ does not. Repeated roots are where the number of distinct roots changes as a parameter moves, and the parity of the multiplicity decides what the graph does at a real root.
+    "A3.3.2": { body: String.raw`A root $r$ of $P$ has __multiplicity__ $m$ if $(x-r)^m$ divides $P$ but $(x-r)^{m+1}$ does not. Repeated roots are where the number of distinct roots changes as a parameter moves, and the parity of the multiplicity decides what the graph does at a real root.
 
 :::theorem thm-parity | Crossing and touching | odd and even multiplicity
 Let $r$ be a real root of multiplicity $m$ of a polynomial $P$ with real coefficients. If $m$ is odd, $P$ changes sign at $r$: the graph crosses the axis. If $m$ is even, $P$ has the same sign on both sides of $r$, close to $r$: the graph touches the axis without crossing.
@@ -133,9 +129,7 @@ __When equality has two explanations.__ On $0\le x\le2$ the polynomial $x(x-1)^2
 {{item:p-ahsme80}}
 
 {{item:p-own-k}}` },
-    "A3.3.3": { body: String.raw`__Builds on__ A2.13.3, A2.9.2.
-
-A polynomial of degree at most $n$ is pinned down by its values at $n+1$ points. Two consequences carry most problems: an unknown polynomial can be rebuilt from values, and the difference of two candidates is a polynomial with many known roots.
+    "A3.3.3": { body: String.raw`A polynomial of degree at most $n$ is pinned down by its values at $n+1$ points. Two consequences carry most problems: an unknown polynomial can be rebuilt from values, and the difference of two candidates is a polynomial with many known roots.
 
 :::theorem thm-interp | Lagrange interpolation | Lagrange interpolation
 Given distinct $x_0,\dots,x_n$ and any $y_0,\dots,y_n$, there is exactly one polynomial $P$ of degree at most $n$ with $P(x_i)=y_i$ for every $i$, namely
@@ -181,9 +175,7 @@ __A spare measurement.__ Three values determine a polynomial of degree at most t
 {{item:p-lehigh08}}
 
 {{item:p-bmt18}}` },
-    "A3.3.4": { body: String.raw`__Builds on__ A3.3.3, A2.14.2.
-
-Polynomials can be reduced modulo a polynomial just as integers are reduced modulo an integer: $A\equiv B\pmod D$ means $D$ divides $A-B$. Every $A$ is congruent to exactly one remainder of degree less than $\deg D$.
+    "A3.3.4": { body: String.raw`Polynomials can be reduced modulo a polynomial just as integers are reduced modulo an integer: $A\equiv B\pmod D$ means $D$ divides $A-B$. Every $A$ is congruent to exactly one remainder of degree less than $\deg D$.
 
 :::theorem thm-rem | Remainders from roots | remainder theorem, general form
 Let $D$ have degree $k\ge1$ and $k$ __distinct__ roots $d_1,\dots,d_k$, complex roots included; that is, $D$ has no repeated root. Then the remainder of $A$ on division by $D$ is the unique polynomial $R$ of degree less than $k$ with $R(d_i)=A(d_i)$ for every $i$. In particular $D$ divides $A$ exactly when $A(d_i)=0$ for every $i$.
@@ -229,9 +221,7 @@ Subtract two proposed answers in the last example. The difference must have a do
 {{item:p-amc17}}
 
 {{item:p-pumac08}}` },
-    "A3.3.5": { body: String.raw`__Builds on__ A3.3.3, A3.3.4.
-
-An identity between polynomials, true for all $x$, can be used in three ways: plug in well-chosen values, compare degrees and leading coefficients, or compare all coefficients. Behind all three is one fact.
+    "A3.3.5": { body: String.raw`An identity between polynomials, true for all $x$, can be used in three ways: plug in well-chosen values, compare degrees and leading coefficients, or compare all coefficients. Behind all three is one fact.
 
 :::theorem thm-zero | Polynomials with too many roots | identity principle
 A polynomial of degree at most $n$ with more than $n$ roots is the zero polynomial. Hence two polynomials that agree at infinitely many points (or at more points than their degrees) are identical, coefficient by coefficient.
@@ -263,9 +253,7 @@ A useful way to see the freedom is to choose one value on each progression $t+\m
 {{item:p-ahsme87}}
 
 {{item:p-amc23}}` },
-    "A3.3.6": { body: String.raw`__Builds on__ A3.3.1, A3.3.2, A2.20.1.
-
-This section collects the transformations that are not shifts or reciprocals: polynomials whose roots are radicals, polynomials equal to their own reversal, and transformations such as $r\mapsto\pm\sqrt r$ that are not one-to-one.
+    "A3.3.6": { body: String.raw`This section collects the transformations that are not shifts or reciprocals: polynomials whose roots are radicals, polynomials equal to their own reversal, and transformations such as $r\mapsto\pm\sqrt r$ that are not one-to-one.
 
 ### Minimal polynomials of radicals
 
@@ -316,11 +304,7 @@ The contest question below permits complex square roots. The argument using an o
 {{item:p-umd97}}
 
 {{item:p-aime05}}` },
-    "A3.3.7": { body: String.raw`__Builds on__ A3.3.2, A3.3.6.
-
-### Second pass
-
-A polynomial is continuous because sums and products preserve continuity. We use the intermediate value property here. On a closed interval a continuous real function takes every value between its endpoint values. Locating real roots without finding them uses three facts about polynomials with real coefficients.
+    "A3.3.7": { body: String.raw`A polynomial is continuous because sums and products preserve continuity. We use the intermediate value property here. On a closed interval a continuous real function takes every value between its endpoint values. Locating real roots without finding them uses three facts about polynomials with real coefficients.
 
 - __Sign changes.__ If $P(a)$ and $P(b)$ have opposite signs, $P$ has a root between $a$ and $b$ (a polynomial's graph is unbroken). It may have three, or five.
 - __Degree.__ A polynomial of degree $n$ has at most $n$ real roots, and odd degree forces at least one.
@@ -930,13 +914,9 @@ With just the two values, one solution is $3-(x-2)/3$. Adding any multiple $k(x-
       solution: "After all six known factors are removed the quotient is linear with real coefficients. Its root is real and cannot coincide with one already listed because their multiplicities were specified exactly. There is one more distinct real root.",
     },
   },
-  mixed: {
-    title: "Mixed Problems",
-    items: ["m-repeat", "m-freedom"],
-  },
   review: {
     title: "Review Problems",
-    items: ["r-ahsme75", "r-smt19", "r-pumac10", "r-bmt22", "r-ahsme69", "r-ahsme88", "r-lehigh01", "r-rem2", "r-repeat", "r-ahsme76", "r-aime92", "r-duke21", "r-proof"],
+    items: ["r-ahsme75", "r-smt19", "r-pumac10", "r-bmt22", "r-ahsme69", "r-ahsme88", "r-lehigh01", "r-rem2", "r-repeat", "r-ahsme76", "r-aime92", "r-duke21", "r-proof", "m-repeat", "m-freedom"],
   },
   challenge: {
     title: "Challenge Problems",

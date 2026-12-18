@@ -10,9 +10,7 @@ window.MATH_CURRICULUM["algebra-3/A3.7"] = {
 
 Partial sums (A3.4.3), finite differences (A3.3.3), geometric decay (A3.6.6) and inverse tangent (A2.19.2).` },
   sections: {
-    "A3.7.1": { body: String.raw`__Builds on__ A3.4.3, A2.14.3, A2.19.2.
-
-For $a_k=S_k-S_{k-1}$, separate the two sums and shift the second by one. Collect equal subscripts as in A3.4.3 to obtain
+    "A3.7.1": { body: String.raw`For $a_k=S_k-S_{k-1}$, separate the two sums and shift the second by one. Collect equal subscripts as in A3.4.3 to obtain
 
 $$\begin{aligned}\sum_{k=m}^n w_ka_k&=w_nS_n-w_mS_{m-1}\\&+\sum_{k=m}^{n-1}(w_k-w_{k+1})S_k.\end{aligned}$$
 
@@ -27,9 +25,7 @@ For nonzero $b_j$, the product of $b_{k+1}/b_k$ from one to $n$ leaves $b_{n+1}/
 {{item:p1}}
 
 {{item:p2}}` },
-    "A3.7.2": { body: String.raw`__Builds on__ A3.3.3, A3.7.1.
-
-What polynomial has first difference $x$? Counting pairs gives $\binom{x+1}2-\binom x2=x$. Generally $\binom xj=x(x-1)\cdots(x-j+1)/j!$ with $\binom x0=1$. Pascal's identity for positive integer inputs extends by polynomial identity, so $\Delta\binom x{j+1}=\binom xj$. These polynomials span by subtracting leading terms in decreasing degree. Thus raising the lower index gives a polynomial __antidifference__, unique up to a constant by degree drop.
+    "A3.7.2": { body: String.raw`What polynomial has first difference $x$? Counting pairs gives $\binom{x+1}2-\binom x2=x$. Generally $\binom xj=x(x-1)\cdots(x-j+1)/j!$ with $\binom x0=1$. Pascal's identity for positive integer inputs extends by polynomial identity, so $\Delta\binom x{j+1}=\binom xj$. These polynomials span by subtracting leading terms in decreasing degree. Thus raising the lower index gives a polynomial __antidifference__, unique up to a constant by degree drop.
 
 {{item:e3}}
 
@@ -40,9 +36,7 @@ What polynomial has first difference $x$? Counting pairs gives $\binom{x+1}2-\bi
 {{item:p3}}
 
 {{item:p4}}` },
-    "A3.7.3": { body: String.raw`__Builds on__ A3.7.2.
-
-Suppose $a_n=\sum_{k=0}^n\binom nk b_k$. We could recover the $b_k$ successively since the final coefficient is one. Is there a direct formula? The first recoveries are $b_0=a_0$, $b_1=a_1-a_0$, $b_2=a_2-2a_1+a_0$.
+    "A3.7.3": { body: String.raw`Suppose $a_n=\sum_{k=0}^n\binom nk b_k$. We could recover the $b_k$ successively since the final coefficient is one. Is there a direct formula? The first recoveries are $b_0=a_0$, $b_1=a_1-a_0$, $b_2=a_2-2a_1+a_0$.
 
 :::theorem inversion | Binomial inversion | binomial inversion
 $$b_n=\sum_{k=0}^n(-1)^{n-k}\binom nk a_k.$$
@@ -61,9 +55,7 @@ __Proof.__ Substitute the definition of $a_k$. In {{ref:fig:triangle}} sum by co
 {{item:p5}}
 
 {{item:p6}}` },
-    "A3.7.4": { body: String.raw`__Builds on__ A3.6.2, A3.7.1.
-
-Why keep a finite upper bound even for an infinite sum? Put $S_n=\sum_{k=1}^n kq^k$. Subtracting $qS_n$ leaves $q+\cdots+q^n-nq^{n+1}$. Thus for $q\ne1$,
+    "A3.7.4": { body: String.raw`Why keep a finite upper bound even for an infinite sum? Put $S_n=\sum_{k=1}^n kq^k$. Subtracting $qS_n$ leaves $q+\cdots+q^n-nq^{n+1}$. Thus for $q\ne1$,
 
 $$(1-q)^2S_n=q-(n+1)q^{n+1}+nq^{n+2}.$$
 
@@ -78,9 +70,7 @@ For $0<|q|<1$, ratios of successive $n^d|q|^n$ equal $|q|(1+1/n)^d$. Expand by t
 {{item:p7}}
 
 {{item:p8}}` },
-    "A3.7.5": { body: String.raw`__Builds on__ A3.7.3, A2.20.4.
-
-Can we pick out every third coefficient as cheaply as every second one? For $P(x)=\sum a_kx^k$, the half sum and half difference of $P(1),P(-1)$ give even and odd totals. For $\omega^3=1$, $\omega\ne1$, average $P(\omega^j)\omega^{-rj}$ for $j=0,1,2$. The multiplier on $a_k$ averages to one for $k\equiv r\pmod3$, zero otherwise since $1+\omega+\omega^2=0$. A3.9 extends this to any order.
+    "A3.7.5": { body: String.raw`Can we pick out every third coefficient as cheaply as every second one? For $P(x)=\sum a_kx^k$, the half sum and half difference of $P(1),P(-1)$ give even and odd totals. For $\omega^3=1$, $\omega\ne1$, average $P(\omega^j)\omega^{-rj}$ for $j=0,1,2$. The multiplier on $a_k$ averages to one for $k\equiv r\pmod3$, zero otherwise since $1+\omega+\omega^2=0$. A3.9 extends this to any order.
 
 {{item:e9}}
 
@@ -93,11 +83,7 @@ Can we pick out every third coefficient as cheaply as every second one? For $P(x
 {{item:p9}}
 
 {{item:p10}}` },
-    "A3.7.6": { body: String.raw`__Builds on__ A3.7.4.
-
-### Second pass
-
-The reciprocals of $1/2,1/5,1/8$ form an arithmetic progression. This defines a __harmonic progression__ when no term is zero. For $H_n=\sum_{j=1}^n1/j$, the difference $H_{2n}-H_n$ has $n$ terms between $1/(2n)$ and $1/(n+1)$. Cancelling only the first few terms would miss a contribution of at least half.
+    "A3.7.6": { body: String.raw`The reciprocals of $1/2,1/5,1/8$ form an arithmetic progression. This defines a __harmonic progression__ when no term is zero. For $H_n=\sum_{j=1}^n1/j$, the difference $H_{2n}-H_n$ has $n$ terms between $1/(2n)$ and $1/(n+1)$. Cancelling only the first few terms would miss a contribution of at least half.
 
 {{item:e11}}
 
@@ -113,7 +99,7 @@ The reciprocals of $1/2,1/5,1/8$ form an arithmetic progression. This defines a 
 
 A telescoping expression retains endpoints. {{ref:inversion}} cancels all but a diagonal. A geometric estimate licenses discarding a tail.
 
-### Choosing a sum
+### Signals to look for
 
 Check for a short shift first. If a single changed datum affects many outputs, find its coefficient instead of recomputing every total.
 
@@ -403,7 +389,6 @@ Let $r=(5+\sqrt{21})/2$. Substitution and the two initial values give $a_n=(r^{n
       solution: String.raw`The summand is $1/(k+1)$. Summing from $2$ to $11$ gives $55991/27720$.`
     },
   },
-  review: { title: "Review Problems", items: ["r1", "r2", "r3", "r4", "r5", "r6", "r7", "r8", "r9", "r10", "r11", "r12"] },
+  review: { title: "Review Problems", items: ["r1", "r2", "r3", "r4", "r5", "r6", "r7", "r8", "r9", "r10", "r11", "r12", "m1", "m2"] },
   challenge: { title: "Challenge Problems", items: ["h1", "h2", "h3", "h4", "h5"] },
-  mixed: { title: "Mixed Problems", items: ["m1", "m2"] },
 };

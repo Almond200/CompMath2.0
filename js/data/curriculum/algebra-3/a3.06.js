@@ -16,9 +16,7 @@ In A2.10 the coefficients were usually given and the task was to find a formula.
 
 Review nonhomogeneous recurrences (A2.10.3), finite differences (A3.3.3) and fixed points (A3.5.3).` },
   sections: {
-    "A3.6.1": { body: String.raw`__Builds on__ A2.10.3, A2.9.2.
-
-In $a_{n+1}=(n+1)a_n+b_n$, expand the first few steps. The contribution of $a_0$ to $a_1,a_2,a_3$ is $a_0,2a_0,6a_0$. The term $b_0$ acquires exactly the same later multipliers. Dividing by $n!$ removes this growth from every earlier contribution at once.
+    "A3.6.1": { body: String.raw`In $a_{n+1}=(n+1)a_n+b_n$, expand the first few steps. The contribution of $a_0$ to $a_1,a_2,a_3$ is $a_0,2a_0,6a_0$. The term $b_0$ acquires exactly the same later multipliers. Dividing by $n!$ removes this growth from every earlier contribution at once.
 
 {{item:factor}}
 
@@ -41,9 +39,7 @@ __A broken product.__ When $c_j=0$, the recurrence itself still makes sense. It 
 {{item:p2}}
 
 {{item:restart}}` },
-    "A3.6.2": { body: String.raw`__Builds on__ A3.6.1, A3.3.3.
-
-The rule $a_{n+2}=3a_{n+1}-2a_n$ says that the differences $a_{n+1}-a_n$ double. Indeed subtract $a_{n+1}$ from both sides. Rewriting a long recurrence as two short ones will also help us combine different recurrences.
+    "A3.6.2": { body: String.raw`The rule $a_{n+2}=3a_{n+1}-2a_n$ says that the differences $a_{n+1}-a_n$ double. Indeed subtract $a_{n+1}$ from both sides. Rewriting a long recurrence as two short ones will also help us combine different recurrences.
 
 __The shift.__ Let $(Ea)_n=a_{n+1}$ and let a constant stand for multiplication of each term by that constant. Applying $E-1$ takes a first difference. Our example says $(E-2)(E-1)a=0$. Expanding gives $(E^2-3E+2)a=0$. Any two polynomials in $E$ commute because $E^iE^j=E^{i+j}$ and their coefficients are constant.
 
@@ -72,9 +68,7 @@ If the rules share factors we can improve the bound. Any common multiple annihil
 {{item:p4}}
 
 {{item:agree}}` },
-    "A3.6.3": { body: String.raw`__Builds on__ A3.5.3, A3.6.2.
-
-The rule $a_{n+1}=(5a_n+\sqrt{21a_n^2+4})/2$ seems to forget $a_{n-1}$. Start $a_0=1,a_1=5$. The consecutive pair $u,v$ satisfies $u^2+v^2-5uv=1$. Fixing $v$, the possible neighbors are roots of $X^2-5vX+v^2-1$. One is $u$. The other is $5v-u$.
+    "A3.6.3": { body: String.raw`The rule $a_{n+1}=(5a_n+\sqrt{21a_n^2+4})/2$ seems to forget $a_{n-1}$. Start $a_0=1,a_1=5$. The consecutive pair $u,v$ satisfies $u^2+v^2-5uv=1$. Fixing $v$, the possible neighbors are roots of $X^2-5vX+v^2-1$. One is $u$. The other is $5v-u$.
 
 __Finding the invariant.__ Isolate the radical in $2w-5v=\sqrt{21v^2+4}$. Squaring and dividing by four gives $w^2-5vw+v^2=1$. This is the same relation as for the previous pair, and it is symmetric in the two entries. The squaring lost the inequality $2w-5v\ge0$. Recovering that inequality is what tells the two neighbors apart.
 
@@ -95,9 +89,7 @@ __Another way to remove a denominator.__ When the new term contains the reciproc
 {{item:neighborcheck}}
 
 {{item:p6}}` },
-    "A3.6.4": { body: String.raw`__Builds on__ A3.5.2, A2.21.5.
-
-When does a repeated observation certify a period? A __state__ contains enough information to determine the next state. With $N$ states, among the first $N+1$ two coincide. All successors then agree in pairs. If the update is invertible, undo equal steps to get repetition from the start.
+    "A3.6.4": { body: String.raw`When does a repeated observation certify a period? A __state__ contains enough information to determine the next state. With $N$ states, among the first $N+1$ two coincide. All successors then agree in pairs. If the update is invertible, undo equal steps to get repetition from the start.
 
 {{ref:fig:states}} shows addition of one modulo four.
 
@@ -122,9 +114,7 @@ __Test an observation.__ Group the states by equal reports. For the report alone
 {{item:output}}
 
 {{item:p8}}` },
-    "A3.6.5": { body: String.raw`__Builds on__ A3.6.2, A3.6.4, A2.14.3.
-
-Observe just the sum of $2^n+n$ and $2^n-n$. Each needs a repeated root at one, but the sum merely doubles. How can cancellation be detected without a formula?
+    "A3.6.5": { body: String.raw`Observe just the sum of $2^n+n$ and $2^n-n$. Each needs a repeated root at one, but the sum merely doubles. How can cancellation be detected without a formula?
 
 Write $F=\sum_{n\ge0}a_n z^n$ as a __formal power series__. Equality means equal coefficients. The coefficient of $z^n$ in a product is the finite sum $\sum_{j=0}^n a_j b_{n-j}$. Thus if $Q(0)=1$, $QF=P$ determines $a_n$ by subtracting known earlier terms from the coefficient of $P$. This defines division without convergence.
 
@@ -157,9 +147,7 @@ __Return to the calculators.__ Here is the exact point where the argument in A3.
 {{item:cancel}}
 
 {{item:p10}}` },
-    "A3.6.6": { body: String.raw`__Builds on__ A3.6.3, A3.6.5.
-
-The rule $x\mapsto1-x$ fixes $1/2$. Starting anywhere else gives a two-cycle. A fixed point equation can suggest a limit but cannot prove one.
+    "A3.6.6": { body: String.raw`The rule $x\mapsto1-x$ fixes $1/2$. Starting anywhere else gives a two-cycle. A fixed point equation can suggest a limit but cannot prove one.
 
 For $0<q<1$ write $1/q=1+d$. Then $q^n\le1/(1+nd)$ by expanding the power, so geometric errors vanish.
 
@@ -600,14 +588,10 @@ Predecessors of different targets are disjoint. A predecessor of a point first r
   },
   review: {
     title: "Review Problems",
-    items: ["r2", "r5", "r6", "r7", "r8", "r9", "r11", "r12", "h2", "h3", "unknown", "m2"],
+    items: ["r2", "r5", "r6", "r7", "r8", "r9", "r11", "r12", "h2", "h3", "unknown", "m2", "m1", "r10"],
   },
   challenge: {
     title: "Challenge Problems",
     items: ["h4", "h1", "floor", "average", "h5"],
-  },
-  mixed: {
-    title: "Mixed Problems",
-    items: ["m1", "r10"],
   },
 };
