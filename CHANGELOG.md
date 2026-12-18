@@ -1,5 +1,15 @@
 # Changelog
 
+**Algebra III · A3.5 (2026-12-18).** A3.5 distinguishes an input orbit from its value update and replaces a repeated C2.3 problem with a new constrained permutation count.
+
+**Algebra III · A3.4 (2026-12-18).** A3.4 proves the power means and Schur with equality cases, derives the full product interval and shows why an endpoint search can fail.
+
+**Algebra III · A3.3 (2026-12-18).** A3.3 keeps the approved pilot and develops seven new comparisons, from lost roots to the difference between a value and a remainder.
+
+**Algebra III · A3.2 (2026-12-18).** A3.2 derives the cyclic difference and the quadratic resultant, then asks when a projected root has zero, one or two real partners.
+
+**Algebra III · A3.1 (2026-12-18).** A3.1 develops the return from a substitution, distinguishes both thresholds in the two-dial problem and tests the method on concealed quartics and a sextic.
+
 **Geometry III, chapter 8 (Claude, 2026-12-18).** G3.8 *Complex Geometry* is written in preview from the approved six-section plan: reading a length ratio and an angle from a quotient of displacements, circles and lines in $z$ and $\bar z$ with the chord, tangent and chord-intersection formulas on the unit circle, the reflection in a chord and the orthocenter $a+b+c$, every similarity of the plane as $uz+v$ or $u\bar z+v$ with its center as a fixed point, sums and products over the vertices of a regular polygon, and a closing section on choosing the normalization a target needs. 66 items (17 Examples, 12 Checkpoints, 22 Practice, 10 Review, 5 Challenge), 56 figures and 53 verified values; all 28 archive keys were recomputed and agree ([packet](curriculum/packets/G3.8.md)).
 
 **Geometry III, chapter 7 (Claude, 2026-12-18).** G3.7 *Affine, Vector and Barycentric Geometry* is written in preview from the approved six-section plan: affine combinations and the length of a zero-sum combination (with Stewart's theorem, cevian lengths and the circumcenter formula as cases), homogeneous barycentric weights with lines and area determinants, the perpendicularity test and the circumcircle equation, the isotomic and isogonal conjugates derived from signed ratios with the points where they fail, conditions pulled back through a conjugation and what an affine stretch keeps, and a closing section on choosing the encoding a problem needs. 68 items (17 Examples, 12 Checkpoints, 22 Practice, 12 Review, 5 Challenge), 60 figures and 56 verified values; all 25 archive keys were recomputed and agree ([packet](curriculum/packets/G3.7.md)).

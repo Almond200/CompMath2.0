@@ -281,4 +281,11 @@ assert sp.interpolate([(0,1),(1,2),(2,5)],x).subs(x,3) == 10
 
 V = {kk: (v if isinstance(v, str) else (v if isinstance(v, sp.Basic) else sp.Integer(v))) for kk, v in V.items()}
 LETTER = {kk: (l, sp.nsimplify(v)) for kk, (l, v) in LETTER.items()}
+V["lost"] = len({r+1/r for r in sp.solve(x*(x-2)*(2*x-1)*(x+1),x) if r!=0})
+V["contact"] = len(set(sp.solve(x*(x-1)**2*(x-3),x)))
+V["spare"] = sp.interpolate([(0,2),(1,1),(2,3)],x).subs(x,4)
+V["period"] = sum(sp.cos(2*sp.pi*j)==1 for j in [1,sp.Rational(1,2),-2])
+V["collide"] = len({i+j+2*k for i in [-1,1] for j in [-1,1] for k in [-1,1]})
+V["budget"] = sp.div(sp.prod(x-j for j in range(1,6))*(x+1)**2,sp.prod(x-j for j in range(1,5))*(x+1)**2,x)[0].as_poly(x).degree()
+assert sp.rem(3-2*(x-2)-sp.Rational(5,9)*(x-2)**2,(x-2)**2,x)==7-2*x
 finish("algebra-3/A3.3", V, LETTER)
