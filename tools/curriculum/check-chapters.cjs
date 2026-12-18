@@ -55,7 +55,7 @@ for (const key of MATH_CURRICULUM_SHELF.written) {
   const uses = {};
   const use = (id, where) => { (uses[id] ||= []).push(where); };
   for (const [where, t] of texts) for (const m of String(t || "").matchAll(/\{\{item:([\w-]+)\}\}/g)) use(m[1], where);
-  for (const set of ["review", "challenge", "mixed"]) for (const id of (data[set] || {}).items || []) use(id, set);
+  for (const set of ["review", "challenge"]) for (const id of (data[set] || {}).items || []) use(id, set);
   const items = data.items || {};
   for (const id of Object.keys(uses)) if (!items[id]) err(`item ${id} is used (${uses[id].join(", ")}) but not defined`);
   for (const id of Object.keys(items)) { const u = uses[id] || []; if (u.length !== 1) err(`item ${id} is used ${u.length} times${u.length ? " (" + u.join(", ") + ")" : ""}`); }
@@ -98,7 +98,7 @@ for (const key of MATH_CURRICULUM_SHELF.written) {
   const count = {};
   for (const [id, it] of Object.entries(items)) {
     if (!KINDS.has(it.kind)) { err(`${id}: unknown kind ${it.kind}`); continue; }
-    const set = (data.review?.items || []).includes(id) ? "review" : (data.challenge?.items || []).includes(id) ? "challenge" : (data.mixed?.items || []).includes(id) ? "mixed" : it.kind;
+    const set = (data.review?.items || []).includes(id) ? "review" : (data.challenge?.items || []).includes(id) ? "challenge" : it.kind;
     count[set] = (count[set] || 0) + 1;
     if (!it.solution) err(`${id}: no solution`);
     if (it.kind === "example") { if (!it.problem && !it.slug) err(`${id}: an example needs a problem or a contest slug`); }
@@ -135,7 +135,7 @@ for (const key of MATH_CURRICULUM_SHELF.written) {
       for (const t of twins) if (!packet.includes("`" + t + "`")) err(`${id}: twin ${t} of ${it.slug} is not named in packets/${chId}.md`);
     }
   }
-  summary.push(`${chId}: ${Object.keys(items).length} items — ${["example", "checkpoint", "practice", "review", "challenge", "mixed"].map(k => `${count[k] || 0} ${k}`).join(", ")}${count.proof ? `; ${count.proof} proofs` : ""}${count.hints ? `; ${count.hints} with hints` : ""}; ${Object.keys(figs).length} figures`);
+  summary.push(`${chId}: ${Object.keys(items).length} items — ${["example", "checkpoint", "practice", "review", "challenge"].map(k => `${count[k] || 0} ${k}`).join(", ")}${count.proof ? `; ${count.proof} proofs` : ""}${count.hints ? `; ${count.hints} with hints` : ""}; ${Object.keys(figs).length} figures`);
 }
 // The preview renderer (js/curriculum-preview.js, text() and inline()) recognizes a list, table, heading,
 // figure, item or display only when it fills a blank-line-separated block (prose followed by "- " or

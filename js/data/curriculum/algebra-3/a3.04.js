@@ -18,9 +18,7 @@ Keep a second problem in mind. If the product is $r$, what is the largest possib
 
 Equality in weighted means (A2.12.3), ordering (A2.12.4), multiplicity (A3.3.2) and real reconstruction (A3.2.1).` },
   sections: {
-    "A3.4.1": { body: String.raw`__Builds on__ A2.12.5, A3.3.2.
-
-For $x+y=10$, $x,y\ge0$, a guess of $25$ for the largest product leaves $25-x(10-x)=(x-5)^2$. Why a square? The gap is nonnegative on both sides of an interior zero. A3.3.2 forces even multiplicity unless the gap vanishes identically.
+    "A3.4.1": { body: String.raw`For $x+y=10$, $x,y\ge0$, a guess of $25$ for the largest product leaves $25-x(10-x)=(x-5)^2$. Why a square? The gap is nonnegative on both sides of an interior zero. A3.3.2 forces even multiplicity unless the gap vanishes identically.
 
 __Find the bound from the contact.__ Pretend we do not know the maximum $M$. At an interior maximum $a$, the quadratic $M-x(10-x)$ must have a double root. It is monic, so it must be $(x-a)^2$. Comparing coefficients forces $2a=10$ and $M=a^2=25$. Now read the identity in reverse. The square is nonnegative everywhere and vanishes at a permitted point. These checks turn the guess into a proof.
 
@@ -43,9 +41,7 @@ A choice of method begins with the equality conditions. When two estimates are t
 {{item:p2}}
 
 {{item:support}}` },
-    "A3.4.2": { body: String.raw`__Builds on__ A3.4.1, A2.12.3.
-
-Which line touches $x^3$ at $a>0$ and stays below it for nonnegative $x$? Write the difference as $(x-a)^2(x+b)$. The missing square term forces $b=2a$, giving
+    "A3.4.2": { body: String.raw`Which line touches $x^3$ at $a>0$ and stays below it for nonnegative $x$? Write the difference as $(x-a)^2(x+b)$. The missing square term forces $b=2a$, giving
 
 $$x^3-3a^2x+2a^3=(x-a)^2(x+2a).$$
 
@@ -80,9 +76,7 @@ __Read the last step explicitly.__ The weighted sum of $1+r(t_i-1)$ is $1+r(1-1)
 {{item:p3}}
 
 {{item:p4}}` },
-    "A3.4.3": { body: String.raw`__Builds on__ A2.12.4, A3.4.2.
-
-An interchange proves rearrangement by comparing two orders of the same list. But $(5,2,2)$ and $(4,3,2)$ have different entries. Which earns the larger total against weights $w_1\ge w_2\ge w_3$? Subtracting gives $w_1-w_2$. The first list moved one unit to a position of at least equal weight.
+    "A3.4.3": { body: String.raw`An interchange proves rearrangement by comparing two orders of the same list. But $(5,2,2)$ and $(4,3,2)$ have different entries. Which earns the larger total against weights $w_1\ge w_2\ge w_3$? Subtracting gives $w_1-w_2$. The first list moved one unit to a position of at least equal weight.
 
 {{item:prefix}}
 
@@ -112,9 +106,7 @@ Is the initial-sum condition necessary if we want to win against __every__ decre
 {{item:median}}
 
 {{item:order}}` },
-    "A3.4.4": { body: String.raw`__Builds on__ A3.3.2, A3.4.1, A2.13.6, A2.20.1.
-
-Return to the triple. Its cubic is $X^3-6X^2+11X-r$ with $r$ the product. Which $r$ give three real roots? First shift a general monic real cubic to remove its square term by subtracting the mean of its roots. Call the new polynomial $z^3+pz+q$.
+    "A3.4.4": { body: String.raw`Return to the triple. Its cubic is $X^3-6X^2+11X-r$ with $r$ the product. Which $r$ give three real roots? First shift a general monic real cubic to remove its square term by subtracting the mean of its roots. Call the new polynomial $z^3+pz+q$.
 
 :::theorem disc | Cubic discriminant | discriminant of a cubic
 For roots $a,b,c$, the squared product of their differences is $\Delta=-4p^3-27q^2$. All three are real exactly when $\Delta\ge0$.
@@ -142,9 +134,7 @@ To require nonnegative entries, first require $s,P\ge0$ and intersect this inter
 {{item:p7}}
 
 {{item:p8}}` },
-    "A3.4.5": { body: String.raw`__Builds on__ A3.4.4, A3.2.1.
-
-Does a feasible interval justify testing only its ends? The answer depends on what we maximize.
+    "A3.4.5": { body: String.raw`Does a feasible interval justify testing only its ends? The answer depends on what we maximize.
 
 For the opening constraints we have already proved that every product between $6-2/(3\sqrt3)$ and $6+2/(3\sqrt3)$ occurs. The endpoint argument needs one more ingredient. If $F(r_2)-F(r_1)$ always has the same sign for $r_2>r_1$ in this interval, we know which end to test. Factoring that difference often settles the matter.
 
@@ -167,9 +157,7 @@ The sign test there used the original cubic. After centering, a negative root me
 {{item:p10}}
 
 {{item:vary}}` },
-    "A3.4.6": { body: String.raw`__Builds on__ A3.4.2, A2.7.4.
-
-Two integer entries $2,6$ cost $40$ in squares. Moving one unit gives $3,5$ at cost $34$, and another gives $4,4$ at cost $32$. How can we tell when to stop if the cost is more complicated or some entries have caps?
+    "A3.4.6": { body: String.raw`Two integer entries $2,6$ cost $40$ in squares. Moving one unit gives $3,5$ at cost $34$, and another gives $4,4$ at cost $32$. How can we tell when to stop if the cost is more complicated or some entries have caps?
 
 {{item:unit}}
 
@@ -194,9 +182,7 @@ Why is the final allocation globally best? Compare it with any competitor. Every
 {{item:p12}}
 
 {{item:signs}}` },
-    "A3.4.7": { body: String.raw`__Builds on__ A3.4.5, A3.4.6, A2.11.4, A2.12.5.
-
-A2.11.4 left a puzzle. Equality can hold at $a=b>0,c=0$ as well as at three equal entries. Which comparison sees both?
+    "A3.4.7": { body: String.raw`A2.11.4 left a puzzle. Equality can hold at $a=b>0,c=0$ as well as at three equal entries. Which comparison sees both?
 
 The three cyclic terms look alike until the variables are ordered. With $a\ge b\ge c$, the middle term has one negative difference. To pay for it, compare it with the first term. Their common factor $a-b$ leaves two products whose factors are ordered in the same direction.
 
@@ -657,14 +643,10 @@ Write the repeated value as $u$ and the exceptional one as $v=\alpha/u-u$. If it
   },
   review: {
     title: "Review Problems",
-    items: ["r1", "r2", "r4", "odd", "r6", "r8", "h3", "r10", "r11", "h4", "r12", "r3"],
+    items: ["r1", "r2", "r4", "odd", "r6", "r8", "h3", "r10", "r11", "h4", "r12", "r3", "m1", "m2"],
   },
   challenge: {
     title: "Challenge Problems",
     items: ["binary", "h5", "h1", "h2", "weighted"],
-  },
-  mixed: {
-    title: "Mixed Problems",
-    items: ["m1", "m2"],
   },
 };

@@ -12,9 +12,7 @@ window.MATH_CURRICULUM["algebra-3/A3.8"] = {
 
 Addition formulas (A2.16.4), multiple angles (A2.17.1), counting preimages (A3.1.1) and multiplicity (A3.3.2).` },
   sections: {
-    "A3.8.1": { body: String.raw`__Builds on__ A2.17.1, A2.16.4, A3.1.1.
-
-Write $u=\cos x$. The double-angle expression is $2u^2-1$. What happens at the next frequency? Adding the formulas for $\cos((n+1)x)$ and $\cos((n-1)x)$ gives twice $\cos x\cos(nx)$.
+    "A3.8.1": { body: String.raw`Write $u=\cos x$. The double-angle expression is $2u^2-1$. What happens at the next frequency? Adding the formulas for $\cos((n+1)x)$ and $\cos((n-1)x)$ gives twice $\cos x\cos(nx)$.
 
 :::theorem cheb | Chebyshev polynomials | Chebyshev polynomial
 Define $T_0=1,T_1=u$ and $T_{n+1}=2uT_n-T_{n-1}$. Then $T_n(\cos x)=\cos(nx)$ and $T_m(T_n(u))=T_{mn}(u)$.
@@ -31,9 +29,7 @@ __Proof.__ Induction using the addition identity gives the first equality. Compo
 {{item:p1}}
 
 {{item:p2}}` },
-    "A3.8.2": { body: String.raw`__Builds on__ A3.8.1, A2.19.3.
-
-In $\cos5x=\cos3x$ subtraction gives $-2\sin4x\sin x=0$. All zeros of the second factor already occur in the first. On $[0,2\pi)$ count eight, on $[0,2\pi]$ nine.
+    "A3.8.2": { body: String.raw`In $\cos5x=\cos3x$ subtraction gives $-2\sin4x\sin x=0$. All zeros of the second factor already occur in the first. On $[0,2\pi)$ count eight, on $[0,2\pi]$ nine.
 
 {{item:e3}}
 
@@ -58,9 +54,7 @@ The cosine exceeds $1/2$ since its argument is less than $\pi/3$. The sine bound
 {{item:p3}}
 
 {{item:p4}}` },
-    "A3.8.3": { body: String.raw`__Builds on__ A3.1.2, A2.17.2, N2.7.4.
-
-In N2.7.4 a line through $B=(-1,0)$ gave the rational parameter on a circle. In {{ref:fig:slope}} its slope is $t=\sin\theta/(1+\cos\theta)=\tan(\theta/2)$ by A2.17.2.
+    "A3.8.3": { body: String.raw`In N2.7.4 a line through $B=(-1,0)$ gave the rational parameter on a circle. In {{ref:fig:slope}} its slope is $t=\sin\theta/(1+\cos\theta)=\tan(\theta/2)$ by A2.17.2.
 
 {{fig:slope}}
 
@@ -75,9 +69,7 @@ Substitute $y=t(1+x)$ into $x^2+y^2=1$ and divide out $x+1$. The remaining point
 {{item:p5}}
 
 {{item:p6}}` },
-    "A3.8.4": { body: String.raw`__Builds on__ A3.8.1, A2.17.5.
-
-If a cosine occurs twice among $n$ equally spaced samples, should its factor occur twice? Each interior sample is a local maximum of $T_n$ at height one on $[-1,1]$. Thus its multiplicity is at least two. Angles zero and, for even $n$, $\pi$ give singletons. This accounts for all $n$ degrees.
+    "A3.8.4": { body: String.raw`If a cosine occurs twice among $n$ equally spaced samples, should its factor occur twice? Each interior sample is a local maximum of $T_n$ at height one on $[-1,1]$. Thus its multiplicity is at least two. Angles zero and, for even $n$, $\pi$ give singletons. This accounts for all $n$ degrees.
 
 $$T_n(u)-1=2^{n-1}\prod_{j=0}^{n-1}\left(u-\cos\frac{2\pi j}n\right).$$
 
@@ -90,9 +82,7 @@ $$T_n(u)-1=2^{n-1}\prod_{j=0}^{n-1}\left(u-\cos\frac{2\pi j}n\right).$$
 {{item:p7}}
 
 {{item:p8}}` },
-    "A3.8.5": { body: String.raw`__Builds on__ A3.8.3, A3.4.2.
-
-Can the best bound survive a deleted angle? On $0\le\theta\le\pi/2$ the parameter in {{ref:fig:slope}} runs from zero to one. Look for a supporting line $3\cos\theta+4\sin\theta=M$. Clearing $1+t^2$ leaves $(M+3)t^2-8t+M-3$. Interior contact requires $64=4(M^2-9)$, hence the positive candidate is five.
+    "A3.8.5": { body: String.raw`Can the best bound survive a deleted angle? On $0\le\theta\le\pi/2$ the parameter in {{ref:fig:slope}} runs from zero to one. Look for a supporting line $3\cos\theta+4\sin\theta=M$. Clearing $1+t^2$ leaves $(M+3)t^2-8t+M-3$. Interior contact requires $64=4(M^2-9)$, hence the positive candidate is five.
 
 {{item:e9}}
 
@@ -110,7 +100,7 @@ Can the best bound survive a deleted angle? On $0\le\theta\le\pi/2$ the paramete
 
 {{ref:cheb}} encodes frequency by degree. A repeated cosine contributes twice to a product even if the corresponding equation asks for one distinct value.
 
-### Choosing an interval
+### Signals to look for
 
 Count common angles once, keep endpoint conventions and test the pole of a rational parameter separately.
 
@@ -375,7 +365,6 @@ Put $m=4h$. Below $\pi/2$ the larger denominator allows $j=0$ through $h$, the s
       solution: String.raw`The middle-root construction with $m=4$ gives four distinct solutions.`
     },
   },
-  review: { title: "Review Problems", items: ["r1", "r2", "r3", "r4", "r5", "r6", "r7", "r8", "r9", "r10", "r11", "r12"] },
+  review: { title: "Review Problems", items: ["r1", "r2", "r3", "r4", "r5", "r6", "r7", "r8", "r9", "r10", "r11", "r12", "m1", "m2"] },
   challenge: { title: "Challenge Problems", items: ["h1", "h2", "h3", "h4", "h5"] },
-  mixed: { title: "Mixed Problems", items: ["m1", "m2"] },
 };

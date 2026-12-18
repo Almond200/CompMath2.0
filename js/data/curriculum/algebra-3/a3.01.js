@@ -18,9 +18,7 @@ The trouble with a new variable is also the reason for introducing it. Several i
 
 Quadratic roots and ranges (A2.6.2), transformations of roots (A2.13.2) and restrictions on rational expressions (A2.14.1).` },
   sections: {
-    "A3.1.1": { body: String.raw`__Builds on__ A2.6.2, A2.13.2.
-
-Work backwards from $29/10$. A number and its reciprocal add to $29/10$ if they are the roots of
+    "A3.1.1": { body: String.raw`Work backwards from $29/10$. A number and its reciprocal add to $29/10$ if they are the roots of
 $$z^2-\frac{29}{10}z+1=0.$$
 The two possible readings of the hidden dial appear to be $5/2$ and $2/5$. The first occurred in the opening. Try to make the second occur. The equation $x^2-\frac25x+1=0$ has negative discriminant. One of the two perfectly good solutions of the last equation in the chain was impossible at the preceding step.
 
@@ -57,9 +55,7 @@ The following problem has no reciprocals. What plays the part of the gap?
 {{item:p2}}
 
 {{item:triple}}` },
-    "A3.1.2": { body: String.raw`__Builds on__ A3.1.1, A2.14.1.
-
-The equation $\sqrt{x+5}-\sqrt x=3$ looks routine. Move one radical across and square. This gives $5=6\sqrt x+9$, or $\sqrt x=-2/3$. Squaring again would supply $x=4/9$. Substitution gives $7/3-2/3=5/3$. Where did the $3$ go?
+    "A3.1.2": { body: String.raw`The equation $\sqrt{x+5}-\sqrt x=3$ looks routine. Move one radical across and square. This gives $5=6\sqrt x+9$, or $\sqrt x=-2/3$. Squaring again would supply $x=4/9$. Substitution gives $7/3-2/3=5/3$. Where did the $3$ go?
 
 The two radicals have a known difference of squares. If their difference were $3$, their sum would be $5/3$, smaller than their difference. That is already impossible for two nonnegative numbers.
 
@@ -94,9 +90,7 @@ __A different conjugate.__ When a radical accompanies a linear term, look for a 
 {{item:cube}}
 
 {{item:aime}}` },
-    "A3.1.3": { body: String.raw`__Builds on__ A3.1.1, A2.6.4.
-
-Suppose $x^2+y^2=5$. Knowing $y/x=2$ gives $5x^2=5$. The pairs $(1,2)$ and $(-1,-2)$ are still indistinguishable. Which kind of second equation could separate them?
+    "A3.1.3": { body: String.raw`Suppose $x^2+y^2=5$. Knowing $y/x=2$ gives $5x^2=5$. The pairs $(1,2)$ and $(-1,-2)$ are still indistinguishable. Which kind of second equation could separate them?
 
 A polynomial is __homogeneous of degree $m$__ if all its terms have total degree $m$. Thus $G(x,y)=x^3-3xy^2$ has degree three in this sense. Multiplying both coordinates by $k$ multiplies its value by $k^3$. This explains both the usefulness of a ratio and the information it discards.
 
@@ -131,9 +125,7 @@ For degrees two and four the analogous test is $U>0$, $V=U^2$. Both signs of $\s
 {{item:ratio}}
 
 {{item:fourth}}` },
-    "A3.1.4": { body: String.raw`__Builds on__ A3.1.2, A2.3.3.
-
-The equation $2^x+2^{-x}=5$ becomes the linear equation $u+v=5$ on setting $u=2^x$, $v=2^{-x}$. There seem to be infinitely many positive pairs. For instance $(1,4)$ satisfies this equation, but $2^x=1$ forces $x=0$, hence $v=1$.
+    "A3.1.4": { body: String.raw`The equation $2^x+2^{-x}=5$ becomes the linear equation $u+v=5$ on setting $u=2^x$, $v=2^{-x}$. There seem to be infinitely many positive pairs. For instance $(1,4)$ satisfies this equation, but $2^x=1$ forces $x=0$, hence $v=1$.
 
 What second equation did the notation hide? The exponents add to zero, so $uv=1$. Conversely if $u>0$ and $uv=1$, take $x=\log_2u$. Then $2^{-x}=1/u=v$. This proves that no further condition is needed.
 
@@ -160,9 +152,7 @@ For $1\le u<v\le2$ this is negative. For $2\le u<v\le4$ it is positive. The two 
 {{item:cut}}
 
 {{item:log}}` },
-    "A3.1.5": { body: String.raw`__Builds on__ A3.1.3, A3.1.4.
-
-A root of $x^2-5x+1=0$ is selected without telling us which. Can we calculate $x^2$? The two roots are positive and different, so their squares differ. Can we calculate $x^2+1/x^2$? It equals $5^2-2=23$ whichever root was chosen. Finally, can we sum $x^2$ over the two choices? The sum is also $23$, for a different reason. The other root is $1/x$.
+    "A3.1.5": { body: String.raw`A root of $x^2-5x+1=0$ is selected without telling us which. Can we calculate $x^2$? The two roots are positive and different, so their squares differ. Can we calculate $x^2+1/x^2$? It equals $5^2-2=23$ whichever root was chosen. Finally, can we sum $x^2$ over the two choices? The sum is also $23$, for a different reason. The other root is $1/x$.
 
 {{item:fixed}}
 
@@ -187,9 +177,7 @@ by multiplying each root equation by the appropriate power and adding. This form
 {{item:geom}}
 
 {{item:stat}}` },
-    "A3.1.6": { body: String.raw`__Builds on__ A3.1.5, A2.13.4.
-
-Multiply $(x+1)(x+2)$ and $(x+4)(x+5)$. The two quadratics have different linear terms. Try the outside factors together and the inside factors together. The products are now $x^2+6x+5$ and $x^2+6x+8$. A quartic has become a quadratic in a single expression. Was that luck?
+    "A3.1.6": { body: String.raw`Multiply $(x+1)(x+2)$ and $(x+4)(x+5)$. The two quadratics have different linear terms. Try the outside factors together and the inside factors together. The products are now $x^2+6x+5$ and $x^2+6x+8$. A quartic has become a quadratic in a single expression. Was that luck?
 
 {{item:pair}}
 
@@ -697,14 +685,10 @@ Excluding the three poles, multiply through to get $(u-17)(u-49)=(u-9)(u-25)$. T
   },
   review: {
     title: "Review Problems",
-    items: ["r3", "r6", "h2", "r9", "r10", "radcube", "h5", "r8", "r5", "r4", "r12", "h4"],
+    items: ["r3", "r6", "h2", "r9", "r10", "radcube", "h5", "r8", "r5", "r4", "r12", "h4", "m1", "m2"],
   },
   challenge: {
     title: "Challenge Problems",
     items: ["h1", "h3", "fractions", "six", "inverse"],
-  },
-  mixed: {
-    title: "Mixed Problems",
-    items: ["m1", "m2"],
   },
 };

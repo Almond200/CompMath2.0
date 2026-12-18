@@ -12,9 +12,7 @@ window.MATH_CURRICULUM["algebra-3/A3.9"] = {
 
 Recover products from roots (A3.2.4), use complex arguments (A2.20.2) and recall the three-class average (A3.7.5).` },
   sections: {
-    "A3.9.1": { body: String.raw`__Builds on__ A3.2.4, A2.20.3.
-
-If $F$ has many roots but $G$ has two, which would you rather evaluate? Let their degrees be $m,n$, their leading coefficients $a,b$, and roots $\alpha_i,\beta_j$ with multiplicities.
+    "A3.9.1": { body: String.raw`If $F$ has many roots but $G$ has two, which would you rather evaluate? Let their degrees be $m,n$, their leading coefficients $a,b$, and roots $\alpha_i,\beta_j$ with multiplicities.
 
 :::theorem reverse | Reversing a root product | product over roots
 $$a^n\prod_i G(\alpha_i)=(-1)^{mn}b^m\prod_j F(\beta_j).$$
@@ -31,9 +29,7 @@ __Proof.__ Both sides contain $a^nb^m$. Every remaining factor on the left is $\
 {{item:p1}}
 
 {{item:p2}}` },
-    "A3.9.2": { body: String.raw`__Builds on__ A3.9.1, A3.3.4.
-
-The product of $1-z$ over all $n$th roots vanishes. What if the root one is omitted? Divide $X^n-1$ by $X-1$ first. Evaluating the quotient at one gives $n$. Now move the evaluation to $1+h$.
+    "A3.9.2": { body: String.raw`The product of $1-z$ over all $n$th roots vanishes. What if the root one is omitted? Divide $X^n-1$ by $X-1$ first. Evaluating the quotient at one gives $n$. Now move the evaluation to $1+h$.
 
 $$\prod_{z\ne1}\left(1+\frac h{1-z}\right)=\frac{(1+h)^n-1}{nh}.$$
 
@@ -48,9 +44,7 @@ Here and throughout this calculation $z$ runs over $n$th roots. The quotient is 
 {{item:p3}}
 
 {{item:p4}}` },
-    "A3.9.3": { body: String.raw`__Builds on__ A3.7.5, A3.9.2.
-
-Four samples cannot distinguish $x$ and $x^5$ at fourth roots of unity. What do they measure exactly? Let $\omega$ be a primitive $n$th root, meaning its least positive power giving one is $n$. Put $P(x)=\sum a_kx^k$.
+    "A3.9.3": { body: String.raw`Four samples cannot distinguish $x$ and $x^5$ at fourth roots of unity. What do they measure exactly? Let $\omega$ be a primitive $n$th root, meaning its least positive power giving one is $n$. Put $P(x)=\sum a_kx^k$.
 
 :::theorem filter | Weighted extraction | roots-of-unity filter
 For nonzero complex $c$ define
@@ -71,9 +65,7 @@ __Proof.__ In the average each term has multiplier the mean of powers of $\omega
 {{item:p5}}
 
 {{item:p6}}` },
-    "A3.9.4": { body: String.raw`__Builds on__ A3.5.3, A2.20.2.
-
-Under $w=(az+b)/(cz+d)$ with $ad-bc\ne0$, where does a circle go? Write its real equation as $A|z|^2+2\Re(Bz)+C=0$. This also describes a line for $A=0$, $B\ne0$. Set $U=dw-b,V=a-cw$. Substitute $z=U/V$ and multiply by $|V|^2$.
+    "A3.9.4": { body: String.raw`Under $w=(az+b)/(cz+d)$ with $ad-bc\ne0$, where does a circle go? Write its real equation as $A|z|^2+2\Re(Bz)+C=0$. This also describes a line for $A=0$, $B\ne0$. Set $U=dw-b,V=a-cw$. Substitute $z=U/V$ and multiply by $|V|^2$.
 
 $$A|U|^2+2\Re(BU\bar V)+C|V|^2=0.$$
 
@@ -92,9 +84,7 @@ Only a squared modulus, linear terms and a constant remain. Complete the square 
 {{item:p7}}
 
 {{item:p8}}` },
-    "A3.9.5": { body: String.raw`__Builds on__ A3.6.5, A3.9.3, A2.21.5.
-
-Suppose position $j$ adds the old entry at position $j+1$ modulo $n$, as in {{ref:fig:ring}}. Which lists keep their shape?
+    "A3.9.5": { body: String.raw`Suppose position $j$ adds the old entry at position $j+1$ modulo $n$, as in {{ref:fig:ring}}. Which lists keep their shape?
 
 {{fig:ring}}
 
@@ -114,7 +104,7 @@ The list with entries $\omega^{rj}$ is multiplied by $1+\omega^r$. Every initial
 
 {{ref:reverse}} exchanges the two root lists. {{ref:filter}} recovers class totals and separates a cyclic update into independent lists.
 
-### Choosing a representation
+### Signals to look for
 
 For a product evaluate on the shorter list. For a sum ask which exponents must survive. For a locus check the inverse at every candidate.
 
@@ -381,7 +371,6 @@ By A3.8.4 the linear coefficient divided by the constant is the sum of $1/(-1-\c
       solution: String.raw`Subtract twice the first equation from the second. Then $30a_5=30$, giving one.`
     },
   },
-  review: { title: "Review Problems", items: ["r1", "r2", "r3", "r4", "r5", "r6", "r7", "r8", "r9", "r10", "r11", "r12"] },
+  review: { title: "Review Problems", items: ["r1", "r2", "r3", "r4", "r5", "r6", "r7", "r8", "r9", "r10", "r11", "r12", "m1", "m2"] },
   challenge: { title: "Challenge Problems", items: ["h1", "h2", "h3", "h4", "h5"] },
-  mixed: { title: "Mixed Problems", items: ["m1", "m2"] },
 };

@@ -18,9 +18,7 @@ A functional equation has a similar feature. A formula can tell us what to write
 
 Composition and inverses (A2.8.1, A2.8.4), special values (A2.9.4) and shifts (A3.3.5).` },
   sections: {
-    "A3.5.1": { body: String.raw`__Builds on__ A2.9.4, A2.8.1.
-
-Suppose $f(-x)=2f(x)+3$ for all real $x$. Start with $f(1)=v$. The equation at $1$ tells us $f(-1)=2v+3$. At $-1$ it tells us $v=2(2v+3)+3$. Thus $v=-3$. The same argument works for every pair $x,-x$, and at $0$ the equation $f(0)=2f(0)+3$ gives the same answer. The constant function $-3$ satisfies the original relation.
+    "A3.5.1": { body: String.raw`Suppose $f(-x)=2f(x)+3$ for all real $x$. Start with $f(1)=v$. The equation at $1$ tells us $f(-1)=2v+3$. At $-1$ it tells us $v=2(2v+3)+3$. Thus $v=-3$. The same argument works for every pair $x,-x$, and at $0$ the equation $f(0)=2f(0)+3$ gives the same answer. The constant function $-3$ satisfies the original relation.
 
 __Two rules are operating.__ One sends the input $x$ to $-x$. The other sends the value $v$ to $2v+3$. The successive inputs form an __orbit__. We have to follow the second rule only as long as it takes the first to return.
 
@@ -47,9 +45,7 @@ When a relation involves both $f(x)$ and $f(T(x))$, we can either solve for the 
 {{item:three}}
 
 {{item:additive}}` },
-    "A3.5.2": { body: String.raw`__Builds on__ A3.5.1, A2.8.4.
-
-If $g^2=g\circ g$ permutes a finite set, equal images under $g$ would give equal images under $g^2$, proving injectivity. Every output of $g^2$ is an output of $g$, proving surjectivity. Thus $g$ too is a permutation.
+    "A3.5.2": { body: String.raw`If $g^2=g\circ g$ permutes a finite set, equal images under $g$ would give equal images under $g^2$, proving injectivity. Every output of $g^2$ is an output of $g$, proving surjectivity. Thus $g$ too is a permutation.
 
 Consider the converse problem. We know the result of moving two places along each cycle of an unknown shuffle. On the four letters of the introduction, the two-step motion leaves two separate lists. How could we weave the two lists back into one? Their lengths must agree because successive positions alternate between them.
 
@@ -76,9 +72,7 @@ A square root $g$ of a permutation $P$ commutes with it, since $gP=g^3=Pg$. On a
 {{item:p3}}
 
 {{item:p4}}` },
-    "A3.5.3": { body: String.raw`__Builds on__ A3.5.2.
-
-What goes wrong if we iterate $T(x)=(ax+b)/(cx+d)$ as if it permuted the reals? Assume $ad-bc\ne0$, $c\ne0$. The pole $-d/c$ is absent. Fixed points solve $cx^2+(d-a)x-b=0$. For each root $p$, subtraction gives
+    "A3.5.3": { body: String.raw`What goes wrong if we iterate $T(x)=(ax+b)/(cx+d)$ as if it permuted the reals? Assume $ad-bc\ne0$, $c\ne0$. The pole $-d/c$ is absent. Fixed points solve $cx^2+(d-a)x-b=0$. For each root $p$, subtraction gives
 
 $$T(x)-p=\frac{(a-cp)(x-p)}{cx+d}.$$
 
@@ -105,9 +99,7 @@ __Working backwards through the domain.__ Let $D_n$ be the permitted starting in
 {{item:p5}}
 
 {{item:p6}}` },
-    "A3.5.4": { body: String.raw`__Builds on__ A3.5.1, A3.3.5.
-
-A3.3.5 solved $f(x+1)-f(x)=2x+1$ by subtracting $x^2$. The remaining function has period one. How much does the single extra condition $f(0)=5$ buy us?
+    "A3.5.4": { body: String.raw`A3.3.5 solved $f(x+1)-f(x)=2x+1$ by subtracting $x^2$. The remaining function has period one. How much does the single extra condition $f(0)=5$ buy us?
 
 {{item:seed}}
 
@@ -135,9 +127,7 @@ A shift is sometimes concealed by other operations. Simplify one complete step b
 {{item:p8}}
 
 {{item:periodic}}` },
-    "A3.5.5": { body: String.raw`__Builds on__ A3.5.3, A3.5.4.
-
-Suppose $g(g(x))=x$ for every $x$ in an interval. If $g(u)=g(v)$, apply $g$ to get $u=v$. Also every $x$ is the image of $g(x)$. Thus an __involution__ is bijective and is its own inverse. Each point is fixed or belongs to a pair.
+    "A3.5.5": { body: String.raw`Suppose $g(g(x))=x$ for every $x$ in an interval. If $g(u)=g(v)$, apply $g$ to get $u=v$. Also every $x$ is the image of $g(x)$. Thus an __involution__ is bijective and is its own inverse. Each point is fixed or belongs to a pair.
 
 {{item:increasing}}
 
@@ -544,14 +534,10 @@ Its digit sum at $2011$ is $8\cdot2010+9=16089$, choice (B). This is a case wher
   },
   review: {
     title: "Review Problems",
-    items: ["r1", "r3", "r4", "r6", "r7", "r8", "r10", "r11", "h3", "h4", "h5", "r12"],
+    items: ["r1", "r3", "r4", "r6", "r7", "r8", "r10", "r11", "h3", "h4", "h5", "r12", "m1", "m2"],
   },
   challenge: {
     title: "Challenge Problems",
     items: ["h2", "machine", "double", "iterate", "h1"],
-  },
-  mixed: {
-    title: "Mixed Problems",
-    items: ["m1", "m2"],
   },
 };

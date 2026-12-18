@@ -18,9 +18,7 @@ Systems of equations often contain more information than a question needs. Elimi
 
 Use A3.1.5 on information lost in substitution and A2.13.1 on symmetric functions.` },
   sections: {
-    "A3.2.1": { body: String.raw`__Builds on__ A3.1.5, A2.13.1.
-
-A2.13.1 read symmetric expressions from coefficients. Run that argument backwards. If we were handed the three entries, the polynomial with those roots would be
+    "A3.2.1": { body: String.raw`A2.13.1 read symmetric expressions from coefficients. Run that argument backwards. If we were handed the three entries, the polynomial with those roots would be
 $$(T-x)(T-y)(T-z)=T^3-sT^2+pT-r,$$
 where $s=x+y+z$, $p=xy+yz+zx$ and $r=xyz$. Each of these coefficients is already on the lock's record. What can change when we choose a different combination?
 
@@ -49,9 +47,7 @@ For real entries $s^2\ge3p$, and equality forces all three entries to equal $s/3
 {{item:reconstruct}}
 
 {{item:ages}}` },
-    "A3.2.2": { body: String.raw`__Builds on__ A3.2.1.
-
-Return to $C$. A rotation of $(x,y,z)$ merely changes the order of its three terms. A swap gives
+    "A3.2.2": { body: String.raw`Return to $C$. A rotation of $(x,y,z)$ merely changes the order of its three terms. A swap gives
 $$D=xy^2+yz^2+zx^2.$$
 These are all the possibilities, since the three rotations of a list and the three rotations of its reversal account for all six permutations.
 
@@ -86,9 +82,7 @@ The orientations coincide exactly when at least two entries agree. The converse 
 {{item:orient}}
 
 {{item:fractions}}` },
-    "A3.2.3": { body: String.raw`__Builds on__ A3.1.4, A3.2.1.
-
-The equations $2^x+2^y=6$ and $x+y=3$ have different appearances. One involves a sum of powers and the other tells us their product. This is a good reason to name both powers at once.
+    "A3.2.3": { body: String.raw`The equations $2^x+2^y=6$ and $x+y=3$ have different appearances. One involves a sum of powers and the other tells us their product. This is a good reason to name both powers at once.
 
 {{item:e5}}
 
@@ -117,9 +111,7 @@ A canceled equation may still exclude a point of every intermediate calculation.
 {{item:cycle}}
 
 {{item:base}}` },
-    "A3.2.4": { body: String.raw`__Builds on__ A3.2.3, A2.14.2.
-
-A substitution can lose solutions through division even when every original expression was a polynomial. Compare the two parts of the equation $(x-1)(y-1)=0$ in {{ref:fig:branch}}. If we keep only $y=1$, which point do we lose?
+    "A3.2.4": { body: String.raw`A substitution can lose solutions through division even when every original expression was a polynomial. Compare the two parts of the equation $(x-1)(y-1)=0$ in {{ref:fig:branch}}. If we keep only $y=1$, which point do we lose?
 
 {{fig:branch}}
 
@@ -155,9 +147,7 @@ One step came even earlier. Making the quadratic monic divides by its leading co
 {{item:shared}}
 
 {{item:param}}` },
-    "A3.2.5": { body: String.raw`__Builds on__ A3.2.2, A3.2.4.
-
-For $x^2+y^2=13$, $xy=6$ there are two sensible eliminations. Substitution $y=6/x$ is safe because the product is nonzero. It gives $x^4-13x^2+36=0$, and every permissible $x$ recovers its partner. But suppose the question asks only for the possible sums.
+    "A3.2.5": { body: String.raw`For $x^2+y^2=13$, $xy=6$ there are two sensible eliminations. Substitution $y=6/x$ is safe because the product is nonzero. It gives $x^4-13x^2+36=0$, and every permissible $x$ recovers its partner. But suppose the question asks only for the possible sums.
 
 {{item:e9}}
 
@@ -606,14 +596,10 @@ Simplifying gives $(r+7)(3r-14)=0$. For $r=-7$ and $14/3$ the squared difference
   },
   review: {
     title: "Review Problems",
-    items: ["r3", "r4", "r5", "r6", "r7", "r8", "r9", "r10", "r12", "h4", "h2", "h3"],
+    items: ["r3", "r4", "r5", "r6", "r7", "r8", "r9", "r10", "r12", "h4", "h2", "h3", "m1", "m2"],
   },
   challenge: {
     title: "Challenge Problems",
     items: ["h1", "positive", "h5", "reverse", "classify"],
-  },
-  mixed: {
-    title: "Mixed Problems",
-    items: ["m1", "m2"],
   },
 };

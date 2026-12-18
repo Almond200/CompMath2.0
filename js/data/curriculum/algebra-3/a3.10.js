@@ -12,9 +12,7 @@ window.MATH_CURRICULUM["algebra-3/A3.10"] = {
 
 Use the inverse average (A3.9.3), polynomial remainders (A3.3.4), feasible intervals (A3.4.5) and the middle-angle estimate (A3.8.2).` },
   sections: {
-    "A3.10.1": { body: String.raw`__Builds on__ A3.9.3, A3.3.4.
-
-Write $P=\sum_{k=0}^d a_k x^k$. A measurement of $P(1)$ alone gives $\sum a_k$. A measurement at $-1$ also gives the alternating sum. This suggests testing the weights of the requested expression.
+    "A3.10.1": { body: String.raw`Write $P=\sum_{k=0}^d a_k x^k$. A measurement of $P(1)$ alone gives $\sum a_k$. A measurement at $-1$ also gives the alternating sum. This suggests testing the weights of the requested expression.
 
 :::theorem criterion | Which linear statistics are determined? | linear statistic
 Samples at all $n$th roots of unity determine $\sum w_k a_k$ for every $P$ of degree at most $d$ exactly when the weights agree on indices congruent modulo $n$ within $0,\ldots,d$.
@@ -31,9 +29,7 @@ __Proof.__ Adding $x^{k+n}-x^k$ whenever $k+n\le d$ preserves the samples. Hence
 {{item:p1}}
 
 {{item:p2}}` },
-    "A3.10.2": { body: String.raw`__Builds on__ A3.10.1, A3.6.5.
-
-For the outer square of {{ref:fig:samples}} divide each class reading by $2^j$. Through degree seven the two equations in class $j$ now have left sides $a_j+a_{j+4}$ and $a_j+16a_{j+4}$. At general nonzero scale $c$ and order $n$ the determinant is $c^n-1$. A different radius works. A rotation by one vertex gives no new data.
+    "A3.10.2": { body: String.raw`For the outer square of {{ref:fig:samples}} divide each class reading by $2^j$. Through degree seven the two equations in class $j$ now have left sides $a_j+a_{j+4}$ and $a_j+16a_{j+4}$. At general nonzero scale $c$ and order $n$ the determinant is $c^n-1$. A different radius works. A rotation by one vertex gives no new data.
 
 {{item:e3}}
 
@@ -46,9 +42,7 @@ For the outer square of {{ref:fig:samples}} divide each class reading by $2^j$. 
 {{item:p3}}
 
 {{item:p4}}` },
-    "A3.10.3": { body: String.raw`__Builds on__ A3.4.5, A3.8.3, A3.2.4.
-
-A solver clears a denominator, counts a repeated root twice, and reports two solutions. The number matches the key. What would convince you the reasoning works?
+    "A3.10.3": { body: String.raw`A solver clears a denominator, counts a repeated root twice, and reports two solutions. The number matches the key. What would convince you the reasoning works?
 
 {{item:e5}}
 
@@ -59,9 +53,7 @@ A solver clears a denominator, counts a repeated root twice, and reports two sol
 {{item:p5}}
 
 {{item:p6}}` },
-    "A3.10.4": { body: String.raw`__Builds on__ A3.10.2, A3.10.3, A3.5.2.
-
-Try the next two questions without a clock. Before calculating, write two possible starts and identify which will settle existence sooner.
+    "A3.10.4": { body: String.raw`Try the next two questions without a clock. Before calculating, write two possible starts and identify which will settle existence sooner.
 
 {{item:e7}}
 
@@ -76,11 +68,7 @@ On a second reading, allow six minutes for the following three questions togethe
 {{item:p8}}
 
 {{item:p9}}` },
-    "A3.10.5": { body: String.raw`__Builds on__ A3.10.4.
-
-### Second pass
-
-After each solution write one sentence about what suggested your first step. Change positivity or integrality and test the same argument again.
+    "A3.10.5": { body: String.raw`After each solution write one sentence about what suggested your first step. Change positivity or integrality and test the same argument again.
 
 {{item:e9}}
 
@@ -98,13 +86,13 @@ After each solution write one sentence about what suggested your first step. Cha
 
 {{ref:criterion}} turns a uniqueness question into a comparison of weights. To disprove uniqueness, give two objects with exactly the same measurements and different targets.
 
-### Choosing a first step
+### Signals to look for
 
 Try a direct evaluation before reconstruction. When counting, compute the overlap and recover the partners of every projected value.
 
 ### Where this goes next
 
-Take the Mixed Problems without a clock. In the volume review decide anew whether to recover all the data, bound the target or construct a counterexample.
+Take the Review Problems without a clock. In the volume review decide anew whether to recover all the data, bound the target or construct a counterexample.
 
 ### Reference cards
 
@@ -376,7 +364,6 @@ In {{ref:fig:region}} the positive triangle has side $78\sqrt2$ by coordinate di
       solution: String.raw`Adding one turns each update into doubling. The outputs are $2^k-1$ for $1\le k\le5$, totaling $62-5=57$.`
     },
   },
-  review: { title: "Review Problems", items: ["r1", "r2", "r3", "r4", "r5", "r6", "r7", "r8", "r9", "r10", "r11", "r12"] },
+  review: { title: "Review Problems", items: ["r1", "r2", "r3", "r4", "r5", "r6", "r7", "r8", "r9", "r10", "r11", "r12", "m1", "m2"] },
   challenge: { title: "Challenge Problems", items: ["h1", "h2", "h3", "h4", "h5"] },
-  mixed: { title: "Mixed Problems", items: ["m1", "m2"] },
 };
