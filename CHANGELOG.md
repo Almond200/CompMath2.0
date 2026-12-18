@@ -1,5 +1,7 @@
 # Changelog
 
+**Algebra III · A3.6 (2026-12-18).** A3.6 proves a sharp agreement test and asks for counterexamples when the starting index is unknown. A new branching problem replaces a twin used in Algebra II.
+
 **Algebra III · A3.5 (2026-12-18).** A3.5 distinguishes an input orbit from its value update and replaces a repeated C2.3 problem with a new constrained permutation count.
 
 **Algebra III · A3.4 (2026-12-18).** A3.4 proves the power means and Schur with equality cases, derives the full product interval and shows why an endpoint search can fail.
