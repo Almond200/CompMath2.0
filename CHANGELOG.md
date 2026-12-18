@@ -1,5 +1,7 @@
 # Changelog
 
+**Algebra III · A3.5 (2026-12-18).** A3.5 distinguishes an input orbit from its value update and replaces a repeated C2.3 problem with a new constrained permutation count.
+
 **Algebra III · A3.4 (2026-12-18).** A3.4 proves the power means and Schur with equality cases, derives the full product interval and shows why an endpoint search can fail.
 
 **Algebra III · A3.3 (2026-12-18).** A3.3 keeps the approved pilot and develops seven new comparisons, from lost roots to the difference between a value and a remainder.
