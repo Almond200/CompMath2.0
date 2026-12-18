@@ -1,5 +1,7 @@
 # Changelog
 
+**Algebra III · A3.2 (2026-12-18).** A3.2 derives the cyclic difference and the quadratic resultant, then asks when a projected root has zero, one or two real partners.
+
 **Algebra III · A3.1 (2026-12-18).** A3.1 develops the return from a substitution, distinguishes both thresholds in the two-dial problem and tests the method on concealed quartics and a sextic.
 
 **Geometry III, chapter 8 (Claude, 2026-12-18).** G3.8 *Complex Geometry* is written in preview from the approved six-section plan: reading a length ratio and an angle from a quotient of displacements, circles and lines in $z$ and $\bar z$ with the chord, tangent and chord-intersection formulas on the unit circle, the reflection in a chord and the orthocenter $a+b+c$, every similarity of the plane as $uz+v$ or $u\bar z+v$ with its center as a fixed point, sums and products over the vertices of a regular polygon, and a closing section on choosing the normalization a target needs. 66 items (17 Examples, 12 Checkpoints, 22 Practice, 10 Review, 5 Challenge), 56 figures and 53 verified values; all 28 archive keys were recomputed and agree ([packet](curriculum/packets/G3.8.md)).
