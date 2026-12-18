@@ -11,7 +11,7 @@
 
 ## Current state (updated 2026-12-17)
 
-**Algebra III · A3.6 (2026-12-18).** All ten chapters now use Algebra II’s lesson openings and two problem sets. The extra mixed tasks join Review, and prerequisite lists stay in the plans. Next up is A3.7.
+**Algebra III · A3.7 (2026-12-18).** A3.7 follows both ends of finite sums, works through factorial and inverse tangent telescoping, and proves the tail estimates behind infinite sums. Next up is A3.8.
 
 **Volume II approved (owner, 2026-12-17).** Algebra II, Combinatorics & Probability II and Number Theory II are approved as reviewed, with the decisions their review notes list; their 44 chapters are at S5 in `curriculum/TRACKER.md`, as Geometry II's are. The owner also approved the Volume I and Volume III plans the same day.
 

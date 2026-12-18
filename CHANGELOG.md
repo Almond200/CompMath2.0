@@ -1,5 +1,7 @@
 # Changelog
 
+**Algebra III · A3.7 (2026-12-18).** A3.7 follows both ends of finite sums, works through factorial and inverse tangent telescoping, and proves the tail estimates behind infinite sums.
+
 **Algebra III · A3.6 (2026-12-18).** All ten chapters now use Algebra II’s lesson openings and two problem sets. The extra mixed tasks join Review, and prerequisite lists stay in the plans.
 
 **Algebra III · A3.6 (2026-12-18).** A3.6 proves a sharp agreement test and asks for counterexamples when the starting index is unknown. A new branching problem replaces a twin used in Algebra II.
