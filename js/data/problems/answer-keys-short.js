@@ -675,6 +675,7 @@ window.MATH_SHORT_ANSWER_KEYS = {
     "2022-cmimc-algebra-and-number-theory-division-1-6": "Organizer ruling. The organizers excluded the question from scoring after finding an error in the original answer.",
   },
   notes: {
+    "2011-smt-geometry-10": "The app's key was √243, a transcription error; SMT's official answer is 2√43. The largest triangle has each side perpendicular to the segment from the Fermat point X of ABC to the vertex on that side, so its side is (2/√3)(AX + BX + CX), and AX + BX + CX = √129 here. A direct search over all orientations of the circumscribed equilateral triangle gives the same √172 = 2√43.",
     "2016-cmimc-number-theory-6": "CMIMC's answer is 833, but the problem asks for 1 < a < 2016, and there are 831. Modulo each prime power of 2016 = 2⁵·3²·7, a^m ≡ a (m > 1) holds exactly when a is 0 or a unit there, so 17·7·7 = 833 residues from 0 to 2015 work. Two of them, 0 and 1, are not between 1 and 2016. A direct check of every a gives the same 831.",
     "2021-chmmc-individual-14": "CHMMC's answer list gives 18, but there are 17. Doubling gives 2(2g(m) + 2021) = (2m + 1)² + 2021², with 2021 = 43·47, so an odd n works exactly when each of its prime factors is 43, 47 or one more than a multiple of 4. Below 100 these n are 1, the eleven primes 5, 13, 17, 29, 37, 41, 53, 61, 73, 89, 97, then 25, 65, 85, 43 and 47. A direct check of every odd n below 100 gives the same 17.",
     "2012-chmmc-fall-individual-6": "CHMMC's answer 21 counts only the odd perfect squares. The product of all pairwise distances is n^(n/2), an integer for every even n, so the 1,006 even values from 2 to 2012 count as well, giving 1,027.",
@@ -2448,7 +2449,7 @@ window.MATH_SHORT_ANSWER_KEYS = {
     "2011-smt-general-8": {"answers": ["872"]},
     "2011-smt-general-9": {"answers": ["49/729"]},
     "2011-smt-geometry-1": {"answers": ["12/5"]},
-    "2011-smt-geometry-10": {"answers": ["sqrt(243)"]},
+    "2011-smt-geometry-10": {"answers": ["2sqrt(43)"]},
     "2011-smt-geometry-2": {"answers": ["33sqrt(3)/28"]},
     "2011-smt-geometry-3": {"answers": ["15"]},
     "2011-smt-geometry-4": {"answers": ["7"]},

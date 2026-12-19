@@ -4697,7 +4697,7 @@ window.MATH_PROBLEM_DB = [
   { ref: "2011 SMT Geometry, Problem 7", cards: ["rotation-trick", "triangle-inequality"], strategy: "", tree: ["geo.comb.extreme.path"] },
   { ref: "2011 SMT Geometry, Problem 8", cards: ["point-plane-distance", "sphere-formulas"], strategy: "", tree: ["geo.solid.round.sphere"] },
   { ref: "2011 SMT Geometry, Problem 9", cards: ["tangent-circles", "inscribed-angle-theorem"], strategy: "", tree: ["geo.circ.tangent.common"] },
-  { ref: "2011 SMT Geometry, Problem 10", cards: ["inscribed-angle-theorem", "law-of-cosines"], strategy: "", tree: ["geo.tri.special.equil", "geo.comb.extreme.maxmin"] },
+  { ref: "2011 SMT Geometry, Problem 10", cards: ["inscribed-angle-theorem", "law-of-cosines", "fermat-point"], strategy: "", tree: ["geo.tri.special.equil", "geo.comb.extreme.maxmin"] },
   // ---- 2011 SMT General. Topics, cards and rating only (Step H); the official PDFs are linked by the app. Problems shared with a subject test copy its filing.
   { ref: "2011 SMT General, Problem 1", cards: ["functional-substitution", "linear-elimination"], strategy: "", tree: ["alg.fn.feq"] },
   { ref: "2011 SMT General, Problem 2", cards: ["first-order-recurrence"], strategy: "", tree: ["alg.seq.rec.linear"] },
