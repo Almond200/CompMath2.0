@@ -14,4 +14,5 @@ The model is Geometry III's: the chapter file `js/data/curriculum/number-theory-
 
 - N3.1 *Strategic Modular Arithmetic and Simultaneous Constraints* written and verified in preview by Claude on 2026-12-19 (five sections, 14 Examples, 8 Checkpoints, 29 Practice, 9 Review, 5 Challenge; 38 archive keys recomputed, none changed). See [packet](../packets/N3.1.md).
 - N3.2 *Orders, Power Towers and Periodic Residues* written and verified in preview by Claude on 2026-12-19 (six sections, the sixth an extension; 15 Examples, 9 Checkpoints, 27 Practice, 7 Review, 7 Challenge; 34 archive keys recomputed, none changed; the stress-test note for 2021 SMT Number Theory 8 corrected). See [packet](../packets/N3.2.md).
-- Next: N3.3 *Prime Valuations, Factorials and Exponent Lifting*.
+- N3.3 *Prime Valuations, Factorials and Exponent Lifting* written and verified in preview by Claude on 2026-12-19 (six sections, the sixth an extension; 16 Examples, 10 Checkpoints, 30 Practice, 7 Review, 7 Challenge; 34 archive keys recomputed, none changed). See [packet](../packets/N3.3.md).
+- Next: N3.4 *Arithmetic Functions, Divisor Sums and Multiplicative Structure*.
