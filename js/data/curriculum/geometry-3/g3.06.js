@@ -463,9 +463,8 @@ In {{ref:fig:maxtri}} the vertex $C$ is at the top of the ellipse, and $A$ and $
       kind: "practice",
       answer: "-11/2",
       problem: String.raw`The triangle with vertices $A=(0,0)$, $B=(4,1)$ and $C=(1,3)$ is reflected in the line $y=2x$. The reflection fixes $A$ and sends $B$ to $E$ and $C$ to $F$. Find the signed area $\tfrac12\det(E,F)$ of triangle $AEF$.`,
-      hints: [String.raw`Use the reflection matrix $\tfrac15\begin{pmatrix}-3&4\\4&3\end{pmatrix}$.`],
       solution: String.raw`With the reflection matrix found for the hyperbola earlier in this lesson, $E=\bigl(-\tfrac85,\tfrac{19}5\bigr)$ and $F=\bigl(\tfrac95,\tfrac{13}5\bigr)$. Then
-$$\tfrac12\det(E,F)=\tfrac12\cdot\frac{-8\cdot13-19\cdot9}{25}=\tfrac12\cdot\frac{-275}{25}=-\frac{11}2.$$
+$$\begin{aligned}\tfrac12\det(E,F)&=\tfrac12\cdot\frac{-8\cdot13-19\cdot9}{25}\\&=\tfrac12\cdot\frac{-275}{25}=-\frac{11}2.\end{aligned}$$
 The original triangle has signed area $\tfrac12\det(B,C)=\tfrac12(12-1)=\tfrac{11}2$. A reflection has determinant $-1$, so it keeps the area and reverses the orientation ({{ref:fig:orient}}).
 
 {{fig:orient}}`
@@ -474,7 +473,6 @@ The original triangle has signed area $\tfrac12\det(B,C)=\tfrac12(12-1)=\tfrac{1
       kind: "practice",
       slug: "2024-smt-geometry-7",
       answer: "pi/2-3sqrt(3)/4",
-      hints: [String.raw`Find the height of the line first. The angle at $O$ is not kept by a stretch, so use it before stretching.`],
       solution: String.raw`By symmetry $A=(-x_0,k)$ and $B=(x_0,k)$, and $\angle AOB=120^\circ$ means each of $OA$, $OB$ makes $60^\circ$ with the $y$-axis, so $x_0=\sqrt3\,k$. On the ellipse, $\tfrac{3k^2}9+k^2=1$, so $k=\tfrac{\sqrt3}2$ and $x_0=\tfrac32$.
 
 Now divide $x$ by $3$. The ellipse becomes the unit circle, the line stays at height $\tfrac{\sqrt3}2$, and areas are divided by $3$ ({{ref:fig:smt24}}). Above that height the unit circle has a segment whose chord subtends $60^\circ$ at the center, of area
@@ -487,9 +485,8 @@ Multiplying by $3$, the area above the line is $\dfrac\pi2-\dfrac{3\sqrt3}4$.
       kind: "practice",
       slug: "2020-pumac-division-a-geometry-6",
       answer: "118",
-      hints: [String.raw`For an ellipse through $A$, $B$, $C$, stretch it into a circle. The ratio of the ellipse's area to the triangle's area does not change.`, String.raw`What is the largest share of a circle that an inscribed triangle can fill?`],
       solution: String.raw`Take any ellipse through $A$, $B$, $C$, and apply a stretch along its axes that turns it into a circle of radius $r$. The triangle becomes a triangle inscribed in that circle, and the ratio of the two areas is unchanged. As in the example on the largest triangle in an ellipse, an inscribed triangle has area at most $\tfrac{3\sqrt3}4r^2$, so
-$$\frac{\text{area of ellipse}}{\text{area of }ABC}=\frac{\pi r^2}{\text{area of the image}}\ge\frac{\pi}{3\sqrt3/4}=\frac{4\pi}{3\sqrt3},$$
+$$\begin{aligned}\frac{\text{area of ellipse}}{\text{area of }ABC}&=\frac{\pi r^2}{\text{area of the image}}\\&\ge\frac{\pi}{3\sqrt3/4}=\frac{4\pi}{3\sqrt3},\end{aligned}$$
 with equality when the image is equilateral. A stretch can make $ABC$ equilateral, and its circumcircle pulls back to an ellipse through $A$, $B$, $C$ centered at the centroid ({{ref:fig:pumac20}}). So the least area is
 $$84\cdot\frac{4\pi}{3\sqrt3}=\frac{112\sqrt3\,\pi}3,$$
 using Heron's formula for the area $84$. The answer is $112+3+3=118$.
@@ -501,7 +498,7 @@ using Heron's formula for the area $84$. The answer is $112+3+3=118$.
       title: String.raw`Tangents from a point below the parabola`,
       problem: String.raw`From $P=(1,-2)$ two tangents are drawn to $y=x^2$, touching at $S$ and $T$. Find the area of triangle $PST$ and the area between the chord $ST$ and the parabola.`,
       solution: String.raw`The equation of contact is $s^2-2s-2=0$, so the contacts are at $x=1\pm\sqrt3$, and by {{ref:contact}} the chord $ST$ is $y=2x+2$ ({{ref:fig:chord}}). With $S=(1-\sqrt3,\,4-2\sqrt3)$ and $T=(1+\sqrt3,\,4+2\sqrt3)$,
-$$\begin{aligned}\det(S-P,\,T-P)&=-\sqrt3\,(6+2\sqrt3)-\sqrt3\,(6-2\sqrt3)\\&=-12\sqrt3,\end{aligned}$$
+$$\begin{aligned}\det(S-P,\,T-P)&=-\sqrt3\,(6+2\sqrt3)\\&\quad-\sqrt3\,(6-2\sqrt3)\\&=-12\sqrt3,\end{aligned}$$
 so the triangle has area $6\sqrt3$.
 
 The region between the chord and the parabola is a parabolic segment whose ends differ by $d=2\sqrt3$ in $x$. Its area is $\tfrac{d^3}6=4\sqrt3$, two thirds of the triangle, as Archimedes found. In general the triangle from the tangents at $x=s$ and $x=t$ has area $\tfrac14|s-t|^3$ and the segment has area $\tfrac16|s-t|^3$.
@@ -541,7 +538,6 @@ $$\frac{\sqrt3}2-\Bigl(\frac\pi3-\frac{\sqrt3}4\Bigr)=\boxed{\frac{3\sqrt3}4-\fr
       kind: "practice",
       slug: "2004-umd-hsmc-part-i-22",
       answer: "C",
-      hints: [String.raw`Substitute $y^2=x^2$. How many points $(x,y)$ does one root $x$ give?`],
       solution: String.raw`Substituting $y^2=x^2$ gives $2x^2-2Ax+A^2-1=0$. A root $x\ne0$ gives the two points $(x,x)$ and $(x,-x)$, and the root $x=0$ gives only $(0,0)$. So there are exactly $3$ solutions when one root is $0$ and the other is not. The root $0$ needs $A^2=1$, and then the other root is $A\ne0$. So $A=\pm1$, two values ({{ref:fig:umd04}}), choice C.
 
 {{fig:umd04}}`
@@ -550,7 +546,6 @@ $$\frac{\sqrt3}2-\Bigl(\frac\pi3-\frac{\sqrt3}4\Bigr)=\boxed{\frac{3\sqrt3}4-\fr
       kind: "practice",
       answer: "sqrt(11)/2",
       problem: String.raw`A circle centered at $(0,3)$ touches the parabola $y=x^2$ at exactly two points. Find its radius.`,
-      hints: [String.raw`Substitute $x^2=y$ and ask for a double root in $y$.`],
       solution: String.raw`Substituting $x^2=y$ into $x^2+(y-3)^2=r^2$ gives $y^2-5y+9-r^2=0$. A double root needs $25=4(9-r^2)$, so $r^2=\tfrac{11}4$, and the root is $y=\tfrac52>0$, which gives the two contacts $\bigl(\pm\sqrt{5/2},\tfrac52\bigr)$ ({{ref:fig:normal}}). The radius is $\dfrac{\sqrt{11}}2$.
 
 The circle of radius $3$ through the vertex is not an answer: then $y^2-5y=0$ has the roots $0$ and $5$, so that circle touches at the vertex and crosses the parabola at two more points.
@@ -612,7 +607,6 @@ so $x=1$ or $x=-\tfrac15$. The contacts are $P_1=(1,-1)$ and $P_2=\bigl(-\tfrac1
       kind: "practice",
       answer: "8sqrt(10)/5",
       problem: String.raw`From $P=(3,4)$ two tangents are drawn to the ellipse $\tfrac{x^2}9+\tfrac{y^2}4=1$. Find the distance between their points of contact.`,
-      hints: [String.raw`By {{ref:ellpolar}} the contacts lie on one line. Which?`],
       solution: String.raw`By {{ref:ellpolar}}, the contacts lie on $\tfrac{3x}9+\tfrac{4y}4=1$, that is, $\tfrac x3+y=1$. Substituting $y=1-\tfrac x3$ gives $\tfrac{x^2}9+\tfrac{(3-x)^2}{36}=1$, which is $5x^2-6x-27=0$, so $x=3$ or $x=-\tfrac95$. The contacts are $(3,0)$ and $\bigl(-\tfrac95,\tfrac85\bigr)$ ({{ref:fig:p-ellpolar}}), and their distance is
 $$\sqrt{\Bigl(\frac{24}5\Bigr)^2+\Bigl(\frac85\Bigr)^2}=\frac{8\sqrt{10}}5.$$
 
@@ -695,7 +689,6 @@ By the law of sines, $\sin C=\tfrac{AB}{AC}\sin B=\tfrac2{\sqrt5}\sin B\le\tfrac
       kind: "practice",
       slug: "2017-pumac-division-a-geometry-7",
       answer: "153",
-      hints: [String.raw`By {{ref:quotient}}, $\tfrac{AX_1}{X_1B}\big/\tfrac{AX_2}{X_2B}$ is the same for $P$ and $Q$. Let $AB=L$ and use Ptolemy's theorem for $CB\cdot DA$.`, String.raw`The data for $P$ alone determine $L$.`],
       solution: String.raw`Let $L=AB$. By Ptolemy's theorem in $ACDB$, $CB\cdot DA=AC\cdot DB+CD\cdot AB=35+6L$. By {{ref:quotient}}, every point $X$ of the arc gives
 $$\frac{AX_1}{X_1B}\bigg/\frac{AX_2}{X_2B}=\frac{CA\cdot DB}{CB\cdot DA}=\frac{35}{35+6L}.$$
 For $P$, $AP_1=3$ and $AP_2=L-4$, so
@@ -741,14 +734,12 @@ The count of lines and the count of parameters differ, and a question has to say
       kind: "practice",
       answer: "1",
       problem: String.raw`How many distinct lines of the family $y=2t^2x-t^4$, $-1\le t\le1$, pass through the point $(\tfrac34,\tfrac14)$?`,
-      hints: [String.raw`Put $a=t^2$ and use {{ref:count}}.`],
       solution: String.raw`The equation is $a^2-\tfrac32a+\tfrac14=0$, so $a=\tfrac{3\pm\sqrt5}4$, about $0.19$ and $1.31$. Only the first is in $[0,1]$, so exactly $1$ line passes through the point. The point is below the arc but above the end member $y=2x-1$, which is why one root escapes.`
     },
     "p-area": {
       kind: "practice",
       answer: "1/12",
       problem: String.raw`Find the area of the set of points that lie on exactly two distinct lines of the family $y=2t^2x-t^4$, $-1\le t\le1$.`,
-      hints: [String.raw`{{ref:count}} describes the set. Its boundary is made of an arc of $y=x^2$ and two lines.`],
       solution: String.raw`By {{ref:count}}, the points are those with $0<X<1$, $Y<X^2$, $Y\ge0$ and $Y\ge2X-1$. This is the region under the arc $y=x^2$ from $x=0$ to $x=1$, minus the part under the line $y=2x-1$ ({{ref:fig:region}}). The region under the arc is the triangle with vertices $(0,0)$, $(1,0)$, $(1,1)$, of area $\tfrac12$, minus the parabolic segment cut off by $y=x$, of area $\tfrac16$ by the segment formula of G3.6.2. So it has area $\tfrac13$. The part removed is the triangle with vertices $(\tfrac12,0)$, $(1,0)$, $(1,1)$, of area $\tfrac14$. So the area is $\tfrac13-\tfrac14=\tfrac1{12}$.
 
 {{fig:region}}`
@@ -757,7 +748,6 @@ The count of lines and the count of parameters differ, and a question has to say
       kind: "practice",
       slug: "2008-pumac-division-b-geometry-7",
       answer: "12",
-      hints: [String.raw`The expression is $PF_1+PF_2$ with $F_1=(5,5)$ and $F_2=(-5,-5)$. Find its range on the circle.`, String.raw`Compute $PF_1^2+PF_2^2$ and $PF_1^2-PF_2^2$ in terms of $d=5(x+y)$.`],
       solution: String.raw`Let $P=(x,y)$, $F_1=(5,5)$, $F_2=(-5,-5)$, and $d=5x+5y$. On the circle,
 $$PF_1^2=250-2d,\qquad PF_2^2=250+2d,$$
 and $d$ runs over $[-100,100]$, since $|d|\le|OP|\cdot|OF_1|=100$. With $S=PF_1+PF_2$,
@@ -814,7 +804,6 @@ The other value works too: $5f-g=5(x-2)^2-(y+2)^2$ is a pair of lines through $(
       kind: "practice",
       answer: "3sqrt(5)",
       problem: String.raw`The parabolas $y=x^2-2$ and $x=y^2-2$ meet in four points. Find the area of the quadrilateral with these four points as vertices.`,
-      hints: [String.raw`Subtract the equations and factor.`, String.raw`The diagonals lie on the two lines you find.`],
       solution: String.raw`Subtracting $x=y^2-2$ from $y=x^2-2$ gives $y-x=x^2-y^2$, so
 $$(y-x)(1+x+y)=0.$$
 On $y=x$: $x^2-x-2=0$, so the points are $(2,2)$ and $(-1,-1)$. On $x+y=-1$: $x^2+x-1=0$, so the points are $\bigl(\tfrac{-1+\sqrt5}2,\tfrac{-1-\sqrt5}2\bigr)$ and the same point with coordinates swapped ({{ref:fig:swap}}).
@@ -827,7 +816,6 @@ The two pairs lie on perpendicular lines that cross at $(-\tfrac12,-\tfrac12)$, 
       kind: "practice",
       slug: "1956-ahsme-29",
       answer: "D",
-      hints: [String.raw`Add and subtract twice $xy=12$ from $x^2+y^2=25$.`],
       solution: String.raw`Adding and subtracting $2xy=24$ gives $(x+y)^2=49$ and $(x-y)^2=1$. So $x+y=\pm7$ and $x-y=\pm1$, and the four points are $(4,3)$, $(3,4)$, $(-4,-3)$, $(-3,-4)$ ({{ref:fig:ahsme56}}). Joined in this order, the sides have lengths $\sqrt2$, $7\sqrt2$, $\sqrt2$, $7\sqrt2$, and the diagonals are diameters of the circle, so they are equal and bisect each other. The figure is a rectangle that is not a square, $\textbf{(D)}$.
 
 {{fig:ahsme56}}`
@@ -876,7 +864,6 @@ $$\frac{150}{360}\cdot\pi\bigl(2^2-(\sqrt3)^2\bigr)=\boxed{\frac{5\pi}{12}}.$$
       kind: "practice",
       slug: "2025-bmt-geometry-6",
       answer: "9pi*sqrt(65)/4",
-      hints: [String.raw`If a circle of radius $r$ centered at $X$ is in $\mathcal C$, express $XO$ and $XI$ in terms of $r$.`],
       solution: String.raw`A circle of radius $r$ centered at $X$ is internally tangent to $O$ when $XO=8-r$ and externally tangent to $I$ when $XI=1+r$. So $XO+XI=9$, and $X$ is on the ellipse with foci $O$ and $I$, which are $4$ apart, and major axis $9$ ({{ref:fig:bmt25}}).
 
 Conversely, every point of that ellipse is a center. Set $r=XI-1$. On the ellipse $XI\ge\tfrac92-2=\tfrac52$, so $r>0$, and then $XO=9-XI=8-r$. So the curve is the whole ellipse, with $a=\tfrac92$, $c=2$ and $b=\sqrt{a^2-c^2}=\tfrac{\sqrt{65}}2$. The area is $\pi ab=\tfrac{9\sqrt{65}}4\pi$.
@@ -887,7 +874,6 @@ Conversely, every point of that ellipse is a center. Set $r=XI-1$. On the ellips
       kind: "practice",
       slug: "1992-aime-13",
       answer: "820",
-      hints: [String.raw`Put $A=(0,0)$ and $B=(9,0)$. The condition on $C$ is an Apollonius circle.`],
       solution: String.raw`Put $A=(0,0)$, $B=(9,0)$ and $C=(x,y)$. The condition $41\,BC=40\,AC$ becomes $1681\bigl((x-9)^2+y^2\bigr)=1600(x^2+y^2)$, or
 $$81x^2+81y^2-30258x+136161=0.$$
 This is a circle with center $(\tfrac{1681}9,0)$ on line $AB$ and radius $\tfrac{1640}9$ ({{ref:fig:aime92}}). The height of $C$ above $AB$ is at most the radius, and the top point $C_0$ of the circle is a genuine triangle vertex, since it is off line $AB$. So the largest area is $\tfrac12\cdot9\cdot\tfrac{1640}9=820$.
@@ -926,7 +912,6 @@ The geometric route gives the same count. By {{ref:contact}}, the two tangents o
       kind: "practice",
       answer: "1",
       problem: String.raw`For $0\le\theta\le\tfrac\pi2$, the line $x\cos\theta+y\sin\theta=1$ is tangent to the unit circle at a point of the quarter arc in the first quadrant. How many of these lines pass through $(2,1)$?`,
-      hints: [String.raw`Solve $2\cos\theta+\sin\theta=1$ with $c=\cos\theta$, or use the polar of $(2,1)$.`],
       solution: String.raw`The condition is $2\cos\theta+\sin\theta=1$. With $c=\cos\theta$, we need $\sin\theta=1-2c$ and $c^2+(1-2c)^2=1$, so $5c^2-4c=0$ and $c=0$ or $c=\tfrac45$. For $c=0$, $\sin\theta=1$ and $\theta=\tfrac\pi2$. For $c=\tfrac45$, $\sin\theta=-\tfrac35$, which is outside the range. So $1$ line passes through the point.
 
 Geometrically, by {{ref:polar}} the tangents through $(2,1)$ touch at the points of the polar $2x+y=1$, namely $(0,1)$ and $(\tfrac45,-\tfrac35)$, and only $(0,1)$ is on the quarter arc ({{ref:fig:quarter}}).
@@ -937,7 +922,6 @@ Geometrically, by {{ref:polar}} the tangents through $(2,1)$ touch at the points
       kind: "practice",
       answer: "2",
       problem: String.raw`Let $A=(-3,0)$ and $B=(3,0)$. How many points $P$ of the circle $x^2+y^2=25$ have $PA+PB=10$?`,
-      hints: [String.raw`The points with $PA+PB=10$ form an ellipse. Find its semi-axes.`, String.raw`For a second route, compute $PA^2+PB^2$ on the circle.`],
       solution: String.raw`The analytic route: the points with $PA+PB=10$ form the ellipse with $a=5$, $c=3$, $b=4$, which is $\tfrac{x^2}{25}+\tfrac{y^2}{16}=1$. Subtracting it from $\tfrac{x^2+y^2}{25}=1$ gives $y^2\bigl(\tfrac1{25}-\tfrac1{16}\bigr)=0$, so $y=0$ and $P=(\pm5,0)$ ({{ref:fig:twoway}}).
 
 The geometric route: on the circle, $PA^2+PB^2=2(x^2+y^2)+18=68$. If also $PA+PB=10$, then $PA\cdot PB=\tfrac{100-68}2=16$, so $\{PA,PB\}=\{2,8\}$. A point with $PA=2$ and $PB=8$ is on line $AB$, so it is $(-5,0)$, and $PA=8$, $PB=2$ gives $(5,0)$. Either way the answer is $2$.
@@ -986,7 +970,6 @@ The geometric route: on the circle, $PA^2+PB^2=2(x^2+y^2)+18=68$. If also $PA+PB
       kind: "practice",
       slug: "2014-hmmt-november-theme-6",
       answer: "12",
-      hints: [String.raw`Move one parabola to $y=x^2$ and substitute into the equation of the other.`],
       solution: String.raw`First, two distinct parabolas meet in at most $4$ points. Move the plane so that the first is $y=x^2$. The second has an equation $Ax^2+Bxy+Cy^2+Dx+Ey+F=0$, and substituting $y=x^2$ gives a polynomial in $x$ of degree at most $4$. Each common point gives a root, and different common points have different $x$. If the polynomial were identically zero, the whole first parabola would lie on the second, and the two would be equal. So there are at most $4$ common points, and three pairs give at most $12$ points.
 
 Twelve is reached. Take
@@ -1044,7 +1027,6 @@ The squared semi-axes are $\tfrac{361}{100}$ and $\tfrac{361}{120}$, so the ecce
       kind: "practice",
       slug: "2009-hmmt-february-geometry-5",
       answer: "168pi",
-      hints: [String.raw`Circle $A$ is the incircle of triangle $DXY$, which is inscribed in circle $B$.`],
       solution: String.raw`Let $O$ be the center of $B$. The tangents from $D$ touch $A$ at points inside $B$, so before they reach $X$ and $Y$. With $XY$ also tangent, $A$ touches the three sides of triangle $DXY$ themselves, so it is the incircle, and $B$ is the circumcircle. Euler's relation gives
 $$OC^2=R(R-2r)=6\sqrt7\cdot4\sqrt7=168.$$
 So $C$ is on the circle of radius $\sqrt{168}$ about $O$ ({{ref:fig:r-hmmt09}}).
@@ -1057,7 +1039,7 @@ Conversely, every point of that circle is in $L$. An isosceles triangle inscribe
       kind: "practice",
       slug: "2015-lehigh-math-contest-37",
       answer: "2pi*sqrt(3)/3",
-      hints: [String.raw`A stretch keeps ratios of areas and takes ellipses to ellipses. Take the inscribed ellipse to a circle.`],
+      hints: [String.raw`A stretch keeps ratios of areas and takes ellipses to ellipses. Which stretch takes the inscribed ellipse to a circle?`],
       solution: String.raw`An affine map, a combination of stretches and turns, multiplies all areas by the same factor and takes ellipses to ellipses and triangles to triangles. Take an ellipse inscribed in the triangle to a circle of radius $r$. The triangle goes to a triangle with that circle as its incircle, and its area is $rs=r^2\sum\cot\tfrac A2$. Since $\cot$ is convex on $(0,\tfrac\pi2)$, this sum is at least $3\cot30^\circ=3\sqrt3$, with equality for the equilateral triangle. So
 $$\frac{\text{ellipse}}{\text{triangle}}\le\frac{\pi r^2}{3\sqrt3r^2}=\frac{\pi}{3\sqrt3}.$$
 Equality holds for the ellipse that some affine map takes to the incircle of an equilateral triangle: it touches each side at its midpoint and is centered at the centroid $G$ ({{ref:fig:r-lehigh15}}). The triangle with sides $3$, $4$, $5$ has area $6$, so the largest area is $\tfrac{6\pi}{3\sqrt3}=\tfrac{2\sqrt3}3\pi$.
@@ -1068,7 +1050,7 @@ Equality holds for the ellipse that some affine map takes to the incircle of an 
       kind: "practice",
       slug: "2013-bmt-geometry-10",
       answer: "1/110",
-      hints: [String.raw`Let $S$ be the point where $EF$ meets $BC$. What is the polar of $S$ for the incircle?`, String.raw`Project line $EF$ onto line $BC$ from $T$, and use {{ref:crossratio}}.`],
+      hints: [String.raw`Let $S$ be the point where $EF$ meets $BC$. What is the polar of $S$ for the incircle?`, String.raw`Projection from $T$ takes line $EF$ to line $BC$. Which four points correspond, and what does {{ref:crossratio}} say about them?`],
       solution: String.raw`Here $s=26$, so $BD=s-b=10$, $DC=s-c=11$ and $AE=AF=5$. Let $S$ be the point where line $EF$ meets line $BC$.
 
 The polar of $A$ for the incircle is $EF$, and the polar of $D$ is $BC$. The point $S$ is on both, so its polar passes through $A$ and $D$: it is the line $AD$. The line $SEF$ is a secant through $S$, meeting the circle at $E$ and $F$ and the polar of $S$ at $P=EF\cap AD$. By {{ref:harmonic}}, $(E,F;P,S)=-1$.
@@ -1089,7 +1071,7 @@ $$\Bigl|\frac1{DE'}-\frac1{DF'}\Bigr|=\Bigl|\frac1e+\frac1f\Bigr|=\frac2{220}=\f
       kind: "practice",
       slug: "2022-aime-ii-12",
       answer: "23",
-      hints: [String.raw`Find the foci of both ellipses. A common point $P$ has $2a+2b$ equal to a sum of four focal distances.`],
+      hints: [String.raw`Where are the foci of the two ellipses? A common point $P$ has $2a+2b$ equal to a sum of four focal distances.`],
       solution: String.raw`The first ellipse has foci $F_1=(-4,0)$ and $F_2=(4,0)$ and major axis $2a$. The second has foci $G_1=(20,10)$ and $G_2=(20,12)$ and major axis $2b$. A common point $P$ gives
 $$\begin{aligned}2a+2b&=(PF_1+PG_1)+(PF_2+PG_2)\\&\ge F_1G_1+F_2G_2,\end{aligned}$$
 by the triangle inequality. Here $F_1G_1=26$ and $F_2G_2=20$, so $a+b\ge23$.
@@ -1102,11 +1084,11 @@ Equality needs $P$ on both segments $F_1G_1$ and $F_2G_2$, so at their crossing 
       kind: "practice",
       slug: "2007-aime-i-12",
       answer: "875",
-      hints: [String.raw`The turn is by $15^\circ$. The overlap is the wedge between the rays at $15^\circ$ and $75^\circ$, cut by $BC$ and $B'C'$.`, String.raw`Find the right angle where $AB'$ crosses $BC$.`],
+      hints: [String.raw`The turn is by $15^\circ$. The overlap is the wedge between the rays at $15^\circ$ and $75^\circ$, cut by $BC$ and $B'C'$.`, String.raw`At what angle does $AB'$ cross $BC$?`],
       solution: String.raw`The base angles are $75^\circ$, so $C$ is at $75^\circ$ from the $x$-axis and the turn is by $15^\circ$. The turned triangle $AB'C'$ has $AB'=20$ at angle $15^\circ$. The overlap lies in the wedge at $A$ between $AB'$ and $AC$, and it is bounded by $BC$ and $B'C'$ ({{ref:fig:aime07}}). Let $AB'$ meet $BC$ at $P$, let $BC$ and $B'C'$ meet at $X$, and let $B'C'$ meet $AC$ at $Q$. The overlap is triangle $AB'Q$ minus triangle $PB'X$.
 
 In triangle $AB'Q$ the angles are $60^\circ$ at $A$, $75^\circ$ at $B'$ and $45^\circ$ at $Q$. By the law of sines $AQ=20\sqrt2\sin75^\circ=10+10\sqrt3$, so
-$$[AB'Q]=\tfrac12\cdot20\cdot(10+10\sqrt3)\sin60^\circ=150+50\sqrt3.$$
+$$\begin{aligned}[AB'Q]&=\tfrac12\cdot20\cdot(10+10\sqrt3)\sin60^\circ\\&=150+50\sqrt3.\end{aligned}$$
 
 In triangle $ABP$ the angles at $A$ and $B$ are $15^\circ$ and $75^\circ$, so the angle at $P$ is right and $AP=20\cos15^\circ=5\sqrt6+5\sqrt2$. Triangle $PB'X$ has a right angle at $P$ and the angle $75^\circ$ at $B'$, with $PB'=20-5\sqrt6-5\sqrt2$. So
 $$[PB'X]=\tfrac12PB'^2\tan75^\circ=\tfrac{2+\sqrt3}2PB'^2.$$
@@ -1120,7 +1102,7 @@ The overlap is $500\sqrt2-350\sqrt3+300\sqrt6-600$. So $p=500$, $q=-350$, $r=300
       kind: "practice",
       slug: "2015-hmmt-february-geometry-8",
       answer: "2pi/3+sqrt(3)/4",
-      hints: [String.raw`For a center $(t,t^2-\tfrac34)$ only the largest allowed disc matters. Write the condition for $(X,Y)$ to be inside it, and minimize over $t$.`],
+      hints: [String.raw`For a center $(t,t^2-\tfrac34)$ only the largest allowed disc matters. What condition on $t$ puts $(X,Y)$ inside it, and when can some $t$ meet it?`],
       solution: String.raw`A disc centered at $(t,t^2-\tfrac34)$ lies below the $x$-axis when $t^2<\tfrac34$ and its radius is at most $\tfrac34-t^2$. Each such disc is inside the largest one, so the union is the union of the discs of radius $\tfrac34-t^2$ ({{ref:fig:hmmt15}}). A point $(X,Y)$ is in that disc when
 $$(X-t)^2+\bigl(Y+\tfrac34-t^2\bigr)^2<\bigl(\tfrac34-t^2\bigr)^2,$$
 which expands to

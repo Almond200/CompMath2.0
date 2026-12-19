@@ -465,7 +465,6 @@ There is also a one-line check. Ptolemy's theorem (G2.5.1) for $ABPC$ gives $AP\
     },
     "p-fold": {
       kind: "practice", slug: "1991-ahsme-29", prompt: "Enter the letter of your choice.", answer: "B",
-      hints: [String.raw`Which distances from a point on the crease stay the same after the fold?`],
       solution: String.raw`Put $BP=x$ and $CQ=y$. Since $PA'=PA$, the cosine law at $B$ gives $x^2+1-x=(3-x)^2$, so $x=8/5$. At $C$ it gives $y^2+4-2y=(3-y)^2$, so $y=5/4$. Both points are on the sides. Now $AP=7/5$ and $AQ=7/4$ enclose $60^\circ$, so
 
 $$PQ^2=49(1/25+1/16-1/20)=1029/400.$$
@@ -689,7 +688,6 @@ In {{ref:fig:pair-circle}}, $XD=XE=10$. The foot $N$ from $X$ bisects the chord,
     },
     "r-cross": {
       kind: "practice", slug: "1963-ahsme-38", prompt: "Enter the letter of your choice.", answer: "E",
-      hints: [String.raw`In how many triangles does $AF$ correspond to a side of the parallelogram?`],
       solution: String.raw`Let $BE=x$. Parallel sides give two comparisons. Triangles $FEA$ and $BEC$ give $AF/BC=32/x$. Triangles $FGD$ and $FBA$ give $FD/FA=24/(32+x)$. Thus $AD/AF=(8+x)/(32+x)$. Since $AD=BC$,
 
 $$\frac{x}{32}=\frac{8+x}{32+x}.$$
@@ -714,7 +712,6 @@ so $K=144$. Adding $4,9,49$ directly would miss the parallelograms.`
     },
     "r-oblique": {
       kind: "practice", slug: "2025-aime-i-2", answer: "588",
-      hints: [String.raw`How do the two lists of distances compare when each is measured in its own first step?`],
       solution: String.raw`Take $A$ as origin and use vectors $AD,AF$ as the two unit steps. In these oblique coordinates $D,E,B$ have first coordinates $1,5,7$ and $F,G,C$ have second coordinates $1,5,7$. All determinant areas acquire the same scale factor. The area of $DEGF$ in these units is $(25-1)/2=12$, so one unit of area is $24$.
 
 Point reflections give $M=(-1,2)$ and $N=(10,-5)$. The successive nonzero determinants for $AFNBCEM$ are $-10,35,49,-35,10$. Their sum is $49$, so the area is $24\cdot49/2=588$. The negative terms subtract the indentations in the boundary.`

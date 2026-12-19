@@ -35,4 +35,8 @@ G3.4–6 compare transformations, trigonometry and coordinates. G3.7–9 develop
 - G3.8 written and verified in preview by Claude on 2026-12-18 (six sections, 17 Examples, 22 Practice, 10 Review, 5 Challenge). See [packet](../packets/G3.8.md).
 - G3.9 written and verified in preview by Claude on 2026-12-19 (six sections, 11 Examples, 20 Practice, 8 Review, 5 Challenge; Descartes' relation proved). See [packet](../packets/G3.9.md).
 - G3.10 written and verified in preview by Claude on 2026-12-19 (nine sections, 17 Examples, 28 Practice, 14 Review, 7 Challenge; the 2011 SMT Geometry 10 key corrected). See [packet](../packets/G3.10.md).
-- G3.11 next, after the owner reviews G3.10. It has provisional selections only. See the [evidence and audit](../G3-AUDIT.md).
+- G3.11 written and verified in preview by Claude on 2026-12-19 (eight sections, 16 Examples, 27 Practice, 14 Review, 7 Challenge; 52 archive keys recomputed). See [packet](../packets/G3.11.md).
+- G3.12 written and verified in preview by Claude on 2026-12-19 (four sections, 12 Examples, 10 Checkpoints, 28 Practice, 14 Review, 7 Challenge; 55 archive keys recomputed, one corrected: `2025-hmmt-february-geometry-10`). See [packet](../packets/G3.12.md).
+- Front and back matter (`js/data/curriculum/geometry-3/matter.js`: Preface, How to Use This Book, Prerequisites with a verified 10-item self-check, Notation, 95-term glossary, 268-term index) and the Geometry III Review (24 problems using all twelve chapters; [packet](../packets/G3-review.md)) written and verified by Claude on 2026-12-19.
+- Accuracy review of G3.1 to G3.12 by Claude on 2026-12-19: statements, arithmetic and prompts checked with nothing wrong; hints cut back to AUTHORING-STANDARD §14 (149 hints on 108 items) and rewritten as questions or pointers; 32 displays reset for a 375 px phone; no key changed.
+- Next: N3 and C3.

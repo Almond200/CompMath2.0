@@ -929,7 +929,6 @@ The second span is always at least $3\sin\theta$, and it is at least $4\cos\thet
       kind: "practice",
       slug: "2023-pumac-division-b-geometry-2",
       answer: "21",
-      hints: [String.raw`What are the widths of the hexagon, and in which directions?`],
       solution: String.raw`The regular hexagon of side $1$ is the intersection of three strips of width $\sqrt3$, one for each pair of opposite sides, with normals $60^\circ$ apart. A square is symmetric about its center, so by {{ref:slabs}} a square of side $s$ fits exactly when its width in each of the three normal directions is at most $\sqrt3$.
 
 If a normal makes the angle $\psi$ with a side of the square, the width is $s(|\cos\psi|+|\sin\psi|)$, which grows as $\psi$ moves from a multiple of $90^\circ$ toward the nearest odd multiple of $45^\circ$. The three normals are $60^\circ$ apart, so modulo $90^\circ$ their angles are $\psi$, $\psi+30^\circ$, $\psi+60^\circ$, three points $30^\circ$ apart on a circle of $90^\circ$. One of them is at least $30^\circ$ from every multiple of $90^\circ$, and $\psi=0^\circ$ achieves exactly $30^\circ$ for the worst one. So the least possible largest width is $s(\cos30^\circ+\sin30^\circ)=s\cdot\tfrac{\sqrt3+1}2$, and

@@ -157,7 +157,7 @@ Three points in general position form a frame. A fourth point is an affine combi
 
 :::theorem four | Four points in a plane | four-point relation
 Any four points $P_1,\dots,P_4$ of the plane satisfy a relation
-$$\lambda_1P_1+\lambda_2P_2+\lambda_3P_3+\lambda_4P_4=0,\qquad\sum\lambda_i=0,$$
+$$\begin{gathered}\lambda_1P_1+\lambda_2P_2+\lambda_3P_3+\lambda_4P_4=0,\\\sum\lambda_i=0,\end{gathered}$$
 with the $\lambda_i$ not all zero. If $\lambda_1+\lambda_2\ne0$, the lines $P_1P_2$ and $P_3P_4$ meet at $\dfrac{\lambda_1P_1+\lambda_2P_2}{\lambda_1+\lambda_2}$. If $\lambda_1+\lambda_2=0$, they are parallel.
 :::
 
@@ -483,7 +483,6 @@ So $AD=\sqrt{31}$. Going the other way, through $F$ and $E$, gives the same answ
       kind: "practice",
       slug: "1997-ahsme-25",
       answer: "B",
-      hints: [String.raw`For a parallelogram, $A-B+C-D=0$. Apply the same weights to the heights.`],
       solution: String.raw`Since $ABCD$ is a parallelogram, $A+C=B+D$, so the midpoints of $AC$ and $BD$ are the same point, the center of $ABCD$. Each of $M$ and $N$ is that center moved along the common ray direction, by the average of the two heights:
 $$M:\ \tfrac{10+18}2=14,\qquad N:\ \tfrac{8+22}2=15.$$
 So $MN=15-14=1$, answer $\boxed{\text{B}}$ ({{ref:fig:ahsme97}}).
@@ -496,7 +495,6 @@ So $MN=15-14=1$, answer $\boxed{\text{B}}$ ({{ref:fig:ahsme97}}).
 
 {{fig:flag}}`,
       answer: "12",
-      hints: [String.raw`The weights $1,-1,1,-1$ add to $0$, and $A-B+C-D$ is the zero vector.`, String.raw`Once the value is known to be constant, choose $P$ to make it easy.`],
       solution: String.raw`The combination $A-B+C-D$ has total $0$ and is the zero vector, because $A+C=B+D$ in a parallelogram ({{ref:fig:flag}}). Moving $P$ to $P'$ changes $PA^2-PB^2+PC^2-PD^2$ by $-2(P-P')\cdot(A-B+C-D)=0$, so the value is constant.
 
 Take $P=A$. The value is $AC^2-AB^2-AD^2$. The parallelogram law $AC^2+BD^2=2(AB^2+AD^2)$, which is {{ref:zero-sum}} for the four vertices, gives $AB^2+AD^2=\tfrac{49+25}2=37$. So the value is $49-37=\boxed{12}$.`
@@ -507,7 +505,6 @@ Take $P=A$. The value is $AC^2-AB^2-AD^2$. The parallelogram law $AC^2+BD^2=2(AB
 
 {{fig:cevlen}}`,
       answer: "sqrt(11)/2",
-      hints: [String.raw`Use the second form of the zero-sum identity with $Q=A$. The term $\alpha\cdot QA^2$ is zero.`],
       solution: String.raw`With $(\alpha,\beta,\gamma)=(\tfrac12,\tfrac13,\tfrac16)$ and $Q=A$, {{ref:zero-sum}} gives
 $$\begin{aligned}AP^2&=\beta c^2+\gamma b^2-(\beta\gamma a^2+\gamma\alpha b^2+\alpha\beta c^2)\\&=\tfrac{16}3+\tfrac{25}6-\Bigl(2+\tfrac{25}{12}+\tfrac83\Bigr)=\tfrac{11}4.\end{aligned}$$
 So $AP=\boxed{\tfrac{\sqrt{11}}2}$ ({{ref:fig:cevlen}}).`
@@ -516,7 +513,6 @@ So $AP=\boxed{\tfrac{\sqrt{11}}2}$ ({{ref:fig:cevlen}}).`
       kind: "practice",
       problem: String.raw`An equiangular hexagon $ABCDEF$ has $AB=6$, $BC=2$, $CD=5$ and $DE=3$. Find the length of the diagonal $CF$.`,
       answer: "8",
-      hints: [String.raw`The six edge vectors, at angles $0^\circ,60^\circ,\dots,300^\circ$, add to zero. Opposite edges point in opposite directions.`, String.raw`Find $EF$ and $FA$ first. Then $F-C$ is the sum of three edges.`],
       solution: String.raw`Write the edges as $s_k\mathbf u_{60k}$ for $k=0,\dots,5$. Since $\mathbf u_{\theta+180}=-\mathbf u_\theta$, closure says
 $$(s_0-s_3)\mathbf u_0+(s_1-s_4)\mathbf u_{60}+(s_2-s_5)\mathbf u_{120}=0.$$
 Because $\mathbf u_{60}=\mathbf u_0+\mathbf u_{120}$, this forces $s_0-s_3=s_4-s_1=s_2-s_5$. Here $6-3=3$, so $EF=s_4=2+3=5$ and $FA=s_5=5-3=2$.
@@ -602,9 +598,8 @@ So $A$ is the midpoint of $FB$: the point $F$ is on line $AB$ beyond $A$, with $
       kind: "practice",
       slug: "1967-ahsme-34",
       answer: "A",
-      hints: [String.raw`Write $D$, $E$, $F$ as weights with denominator $n+1$ and use the area determinant.`],
       solution: String.raw`With denominators $n+1$,
-$$D=(n:1:0),\quad E=(0:n:1),\quad F=(1:0:n).$$
+$$D=(n:1:0),\ E=(0:n:1),\ F=(1:0:n).$$
 By {{ref:area-det}},
 $$\begin{aligned}\frac{[DEF]}{[ABC]}&=\frac1{(n+1)^3}\det\begin{pmatrix}n&1&0\\0&n&1\\1&0&n\end{pmatrix}\\&=\frac{n^3+1}{(n+1)^3}=\frac{n^2-n+1}{(n+1)^2},\end{aligned}$$
 answer $\boxed{\text{A}}$ ({{ref:fig:ahsme67}}).
@@ -615,7 +610,6 @@ answer $\boxed{\text{A}}$ ({{ref:fig:ahsme67}}).
       kind: "practice",
       slug: "2019-mmaths-individual-7",
       answer: "343/264",
-      hints: [String.raw`$A'$ is on line $AC$ beyond $C$, at distance $\tfrac1{12}$ of $AC$ from $C$. Write it as an affine combination of $A$ and $C$ with one negative weight.`],
       solution: String.raw`Each new point is an extension of a side by $1$:
 $$\begin{aligned}A'&=C+\tfrac1{12}(C-A),\\C'&=B+\tfrac1{11}(B-C),\\B'&=A+\tfrac1{10}(A-B).\end{aligned}$$
 In weights these are $A'=(-\tfrac1{12},0,\tfrac{13}{12})$, $B'=(\tfrac{11}{10},-\tfrac1{10},0)$ and $C'=(0,\tfrac{12}{11},-\tfrac1{11})$. By {{ref:area-det}},
@@ -628,7 +622,6 @@ The side lengths enter only through the three fractions $\tfrac1{10}$, $\tfrac1{
       kind: "practice",
       slug: "2014-lehigh-math-contest-39",
       answer: "6/7",
-      hints: [String.raw`$P=(2:1:0)$ and $N=(1:0:3)$. Find the equation of line $PN$ and put in a point $(t:1:1)$ of the median.`],
       solution: String.raw`In weights $P=(2:1:0)$, $N=(1:0:3)$ and $M=(0:1:1)$. By {{ref:line}}, line $PN$ is
 $$\det\begin{pmatrix}x&y&z\\2&1&0\\1&0&3\end{pmatrix}=3x-6y-z=0.$$
 A point of line $AM$ is $(t:1:1)$, and $3t-7=0$ gives $G=(7:3:3)=\tfrac7{13}A+\tfrac6{13}M$. So $AG:GM=6:7$, and the ratio is $\boxed{\tfrac67}$ ({{ref:fig:lehigh14}}).
@@ -639,7 +632,6 @@ A point of line $AM$ is $(t:1:1)$, and $3t-7=0$ gives $G=(7:3:3)=\tfrac7{13}A+\t
       kind: "practice",
       slug: "2010-umd-hsmc-part-i-24",
       answer: "C",
-      hints: [String.raw`If $M$ has area coordinates $(\alpha,\beta,\gamma)$, how long is the middle piece of side $BC$?`],
       solution: String.raw`Let $M=(\alpha,\beta,\gamma)$. The lines through $M$ parallel to $AB$ and $AC$ cut off, together with $BC$, a small triangle similar to $ABC$ whose apex is $M$. Its height over $BC$ is $\alpha$ times that of $ABC$, so its base, the middle piece of $BC$, is $\alpha a$. Likewise the middle pieces of $CA$ and $AB$ are $\beta b$ and $\gamma c$ ({{ref:fig:umd10}}).
 
 So $\alpha=\tfrac x3$, $\beta=\tfrac x4$, $\gamma=\tfrac x2$, and $\alpha+\beta+\gamma=1$ gives
@@ -665,7 +657,6 @@ Then $P=\tfrac6{11}C'+\tfrac5{11}C$, so $CP:PC'=6:5$ and the ratio is $\boxed{\t
 
 {{fig:four}}`,
       answer: "8/7",
-      hints: [String.raw`Write $D=\alpha A+\beta B+\gamma C$ with $\alpha+\beta+\gamma=1$. Then group $A$ with $D$ and $B$ with $C$.`],
       solution: String.raw`Solve $D=\alpha A+\beta B+\gamma C$ with $\alpha+\beta+\gamma=1$ ({{ref:fig:four}}). Since $A$ is the origin, $4\beta+\gamma=3$ and $3\gamma=2$, so $\gamma=\tfrac23$, $\beta=\tfrac7{12}$ and $\alpha=-\tfrac14$. The relation of {{ref:four}} is
 $$-\tfrac14A+\tfrac7{12}B+\tfrac23C-D=0.$$
 Grouping $B$ with $C$ and $A$ with $D$, lines $BC$ and $AD$ meet at
@@ -709,7 +700,6 @@ As a check, $AD\cdot DX=49=BD\cdot DC$, the power of $D$.`
       kind: "practice",
       slug: "2012-lehigh-math-contest-31",
       answer: "sqrt(17)",
-      hints: [String.raw`Put the origin at the centroid, so that $A+B+C=0$. The two medians lie along the vectors $A$ and $B$.`],
       solution: String.raw`Put the origin at the centroid $G$. Then $A+B+C=0$, and the medians from $A$ and $B$ lie along the vectors $A$ and $B$. They are perpendicular exactly when $A\cdot B=0$. In that case
 $$\begin{aligned}a^2&=|B-C|^2=|A+2B|^2=|A|^2+4|B|^2,\\b^2&=|C-A|^2=|2A+B|^2=4|A|^2+|B|^2,\\c^2&=|A-B|^2=|A|^2+|B|^2.\end{aligned}$$
 So $a^2+b^2=5c^2$. With $a=7$ and $b=6$, $c^2=\tfrac{85}5=17$ and $AB=\boxed{\sqrt{17}}$ ({{ref:fig:lehigh12}}).
@@ -722,9 +712,8 @@ So $a^2+b^2=5c^2$. With $a=7$ and $b=6$, $c^2=\tfrac{85}5=17$ and $AB=\boxed{\sq
 
 {{fig:power}}`,
       answer: "110/9",
-      hints: [String.raw`Use {{ref:circum}} with $(x:y:z)=(1:1:1)$.`],
       solution: String.raw`By {{ref:circum}} with $G=(1:1:1)$,
-$$R^2-OG^2=\frac{a^2+b^2+c^2}9=\frac{36+49+25}9=\boxed{\frac{110}9}.$$
+$$\begin{aligned}R^2-OG^2&=\frac{a^2+b^2+c^2}9\\&=\frac{36+49+25}9=\boxed{\frac{110}9}.\end{aligned}$$
 The answer is positive, as it must be, since $G$ is inside the triangle and so inside the circle ({{ref:fig:power}}).`
     },
     "p-second": {
@@ -733,9 +722,8 @@ The answer is positive, as it must be, since $G$ is inside the triangle and so i
 
 {{fig:second}}`,
       answer: "8sqrt(11)/11",
-      hints: [String.raw`$D=(0:2:1)$. Substitute $(1:2s:s)$ into the circle equation and divide out the root $s=0$.`, String.raw`Find $AD$ from the zero-sum identity, then compare first weights at $A$, $D$ and $X$.`],
       solution: String.raw`$D=(0:2:1)$, so $m=2$, $n=1$, and the second point has
-$$a^2mn\,s+(b^2n+c^2m)=72s+57=0,\qquad s=-\tfrac{19}{24}.$$
+$$\begin{gathered}a^2mn\,s+(b^2n+c^2m)=72s+57=0,\\s=-\tfrac{19}{24}.\end{gathered}$$
 So $X=(24:-38:-19)$, whose sum is $-33$ ({{ref:fig:second}}). Its first normalized weight is $-\tfrac{24}{33}=-\tfrac8{11}$, so $DX=\tfrac8{11}AD$.
 
 By {{ref:zero-sum}}, $AD^2=\tfrac23c^2+\tfrac13b^2-\tfrac29a^2=\tfrac{32}3+\tfrac{25}3-8=11$. Hence $DX=\tfrac8{11}\sqrt{11}=\boxed{\tfrac{8\sqrt{11}}{11}}$. As a check, $AD\cdot DX=8=BD\cdot DC$.`
@@ -746,7 +734,6 @@ By {{ref:zero-sum}}, $AD^2=\tfrac23c^2+\tfrac13b^2-\tfrac29a^2=\tfrac{32}3+\tfra
 
 {{fig:tangent}}`,
       answer: "16/25",
-      hints: [String.raw`The tangent at $A$ is $b^2z+c^2y=0$. Put $x=0$.`],
       solution: String.raw`The tangent at $A$ is $b^2z+c^2y=0$ ({{ref:fig:tangent}}). On $BC$, $x=0$, so $T=(0:b^2:-c^2)=(0:25:-16)$. The weights of $B$ and $C$ are proportional to $TC$ and $TB$, with a sign because $T$ is outside the segment. So
 $$\frac{TB}{TC}=\frac{c^2}{b^2}=\boxed{\frac{16}{25}}.$$`
     },
@@ -830,16 +817,14 @@ and $m+n=\boxed{113}$ ({{ref:fig:pumac18}}).
 
 {{fig:nagel}}`,
       answer: "3",
-      hints: [String.raw`The contact point on $BC$ is $s-b$ from $B$. Reflecting it in the midpoint of $BC$ reflects the cevian.`],
       solution: String.raw`The semiperimeter is $s=12$ ({{ref:fig:nagel}}). The incircle touches $BC$ at a point $s-b=4$ from $B$. The isotomic conjugate's cevian from $A$ goes to the reflection of that point in the midpoint of $BC$, which is $4$ from $C$. So $BD=7-4=\boxed{3}=s-c$.`
     },
     "p-HO": {
       kind: "practice",
       problem: String.raw`Triangle $ABC$ has $AB=13$, $BC=14$ and $CA=15$, and orthocenter $H$. Let $Q$ be the isogonal conjugate of $H$. Find $[QBC]/[ABC]$.`,
       answer: "11/32",
-      hints: [String.raw`The foot of the altitude from $A$ is $(0:S_C:S_B)$, where $S_A=\tfrac12(b^2+c^2-a^2)$ and so on. So $H=(\tfrac1{S_A}:\tfrac1{S_B}:\tfrac1{S_C})$.`],
       solution: String.raw`Write $S_A=\tfrac12(b^2+c^2-a^2)$, and similarly $S_B$, $S_C$. The foot of the altitude from $A$ is $(0:S_C:S_B)$, so the altitude from $A$ is the set of points with $y:z=\tfrac1{S_B}:\tfrac1{S_C}$. The same holds for the other altitudes, so
-$$H=\Bigl(\frac1{S_A}:\frac1{S_B}:\frac1{S_C}\Bigr),\qquad Q=(a^2S_A:b^2S_B:c^2S_C).$$
+$$\begin{gathered}H=\Bigl(\frac1{S_A}:\frac1{S_B}:\frac1{S_C}\Bigr),\\Q=(a^2S_A:b^2S_B:c^2S_C).\end{gathered}$$
 Here $a=14$, $b=15$, $c=13$, so $S_A=99$, $S_B=70$, $S_C=126$, and
 $$Q=(19404:15750:21294).$$
 The sum is $56448$, so $[QBC]/[ABC]=\tfrac{19404}{56448}=\boxed{\tfrac{11}{32}}$.
@@ -852,7 +837,6 @@ Since $S_A=bc\cos A$, dividing each weight of $Q$ by $abc$ gives $(a\cos A:b\cos
       kind: "practice",
       problem: String.raw`How many points $P$, not on any side line of triangle $ABC$, are their own isogonal conjugates?`,
       answer: "4",
-      hints: [String.raw`$(a^2/x:b^2/y:c^2/z)=(x:y:z)$ means $x^2:y^2:z^2=a^2:b^2:c^2$.`],
       solution: String.raw`The condition is $(\tfrac{a^2}x:\tfrac{b^2}y:\tfrac{c^2}z)=(x:y:z)$, that is, $x^2:y^2:z^2=a^2:b^2:c^2$. So $(x:y:z)=(\pm a:\pm b:\pm c)$. Changing all three signs gives the same point, so there are four triples:
 $$(a:b:c),\ (-a:b:c),\ (a:-b:c),\ (a:b:-c).$$
 None has a zero weight, and none has sum zero, by the triangle inequality. They are the incenter and the three excenters, and the answer is $\boxed{4}$. Each lies on a bisector at every vertex, so reflecting its cevians changes nothing ({{ref:fig:fixed}}).
@@ -923,7 +907,6 @@ The ratio $DE/EF$ compares lengths in two directions, and it changes. In an equi
       kind: "practice",
       problem: String.raw`Triangle $ABC$ has $AB=3$, $CA=7$ and $BC=8$. The points $P$, off the side lines, whose isogonal conjugates lie on the median from $A$ form part of a line through $A$. That line meets $BC$ at $D$. Find $BD/DC$.`,
       answer: "9/49",
-      hints: [String.raw`The median is $y=z$. Write the condition on $(a^2/x:b^2/y:c^2/z)$.`],
       solution: String.raw`The median from $A$ is $v=w$. With $(u:v:w)=(\tfrac{a^2}x:\tfrac{b^2}y:\tfrac{c^2}z)$, the condition is $\tfrac{b^2}y=\tfrac{c^2}z$, that is, $y:z=b^2:c^2$. This is the line through $A$ and $D=(0:b^2:c^2)$, the symmedian ({{ref:fig:locus2}}). The weight of $B$ is proportional to $DC$, so
 $$\frac{BD}{DC}=\frac{c^2}{b^2}=\boxed{\frac9{49}}.$$
 The points $A$ and $D$ themselves are excluded, since they have zero weights.
@@ -934,7 +917,6 @@ The points $A$ and $D$ themselves are excluded, since they have zero weights.
       kind: "practice",
       problem: String.raw`A triangle has its three vertices on the ellipse $\dfrac{x^2}9+\dfrac{y^2}4=1$ and its centroid at the center of the ellipse. Find its area.`,
       answer: "9sqrt(3)/2",
-      hints: [String.raw`Stretch the ellipse into a circle. Centroids go to centroids.`, String.raw`If the centroid of a triangle is the center of its circumcircle, what kind of triangle is it?`],
       solution: String.raw`The map $(x,y)\mapsto(x,\tfrac32y)$ sends the ellipse to the circle $x^2+y^2=9$. It is affine, so it sends the centroid to the centroid, and it multiplies areas by $\tfrac32$.
 
 The image triangle is inscribed in the circle and has its centroid at the center $O$. Then each median passes through $O$, which is equidistant from the endpoints of each side, so each median is perpendicular to its side. A triangle in which every median is an altitude is equilateral. Its area is $\tfrac{3\sqrt3}4\cdot9=\tfrac{27\sqrt3}4$.
@@ -984,7 +966,6 @@ Both give $AI=\sqrt{65}$. The weighted route gives the general formula at no ext
       kind: "practice",
       problem: String.raw`In triangle $ABC$, $AB=5$, $AC=7$ and $BC=8$. Each median is reflected in the bisector of the angle at its vertex, and the three new lines meet at $K$. Line $AK$ meets $BC$ at $D$. Find $BD$.`,
       answer: "100/37",
-      hints: [String.raw`Reflecting all three cevians of a point in the bisectors gives the cevians of its isogonal conjugate.`],
       solution: String.raw`The medians meet at the centroid $(1:1:1)$, so the reflected lines meet at its isogonal conjugate $K=(a^2:b^2:c^2)=(64:49:25)$. Then $D=(0:49:25)$, and the weight of $B$ is proportional to $DC$, so $BD:DC=25:49$ and
 $$BD=8\cdot\frac{25}{74}=\boxed{\frac{100}{37}}.$$
 ({{ref:fig:unlabeled}})
@@ -997,7 +978,6 @@ $$BD=8\cdot\frac{25}{74}=\boxed{\frac{100}{37}}.$$
 
 {{fig:mixed}}`,
       answer: "601/36",
-      hints: [String.raw`The weights of $P$ are its area shares.`, String.raw`A single length needs the original side lengths. Use the zero-sum identity with $Q=A$.`],
       solution: String.raw`The weights of $P$ are its area shares, $(\alpha,\beta,\gamma)=(\tfrac16,\tfrac13,\tfrac12)$ ({{ref:fig:mixed}}). By {{ref:zero-sum}} with $Q=A$,
 $$\begin{aligned}AP^2&=\beta c^2+\gamma b^2-(\beta\gamma a^2+\gamma\alpha b^2+\alpha\beta c^2)\\&=\tfrac{25}3+\tfrac{49}2-\Bigl(\tfrac{64}6+\tfrac{49}{12}+\tfrac{25}{18}\Bigr)\\&=\tfrac{197}6-\tfrac{581}{36}=\boxed{\tfrac{601}{36}}.\end{aligned}$$`
     },
@@ -1007,7 +987,6 @@ $$\begin{aligned}AP^2&=\beta c^2+\gamma b^2-(\beta\gamma a^2+\gamma\alpha b^2+\a
 
 {{fig:rzero}}`,
       answer: "10/3",
-      hints: [String.raw`Use the zero-sum identity with weights $\tfrac13$ and $Q=C$.`],
       solution: String.raw`By {{ref:zero-sum}} with $Q=C$,
 $$\begin{aligned}CG^2&=\tfrac13(CA^2+CB^2)-\tfrac19(a^2+b^2+c^2)\\&=\tfrac{100}3-\tfrac{200}9=\tfrac{100}9.\end{aligned}$$
 So $CG=\boxed{\tfrac{10}3}$ ({{ref:fig:rzero}}). This is two thirds of the median to the hypotenuse, which has length $5$.`
@@ -1018,9 +997,8 @@ So $CG=\boxed{\tfrac{10}3}$ ({{ref:fig:rzero}}). This is two thirds of the media
 
 {{fig:rdet}}`,
       answer: "5/24",
-      hints: [String.raw`$D=(0,\tfrac34,\tfrac14)$. Write $E$ and $F$ the same way and take a determinant.`],
       solution: String.raw`In weights, $D=(0,\tfrac34,\tfrac14)$, $E=(\tfrac12,0,\tfrac12)$ and $F=(\tfrac13,\tfrac23,0)$ ({{ref:fig:rdet}}). By {{ref:area-det}},
-$$\det\begin{pmatrix}0&\tfrac34&\tfrac14\\ \tfrac12&0&\tfrac12\\ \tfrac13&\tfrac23&0\end{pmatrix}=-\tfrac34\Bigl(0-\tfrac16\Bigr)+\tfrac14\cdot\tfrac13=\tfrac18+\tfrac1{12}=\boxed{\tfrac5{24}}.$$`
+$$\begin{aligned}\det\begin{pmatrix}0&\tfrac34&\tfrac14\\ \tfrac12&0&\tfrac12\\ \tfrac13&\tfrac23&0\end{pmatrix}&=-\tfrac34\Bigl(0-\tfrac16\Bigr)+\tfrac14\cdot\tfrac13\\&=\tfrac18+\tfrac1{12}=\boxed{\tfrac5{24}}.\end{aligned}$$`
     },
     "r-line": {
       kind: "practice",
@@ -1028,7 +1006,6 @@ $$\det\begin{pmatrix}0&\tfrac34&\tfrac14\\ \tfrac12&0&\tfrac12\\ \tfrac13&\tfrac
 
 {{fig:rline}}`,
       answer: "2",
-      hints: [String.raw`Find the equation of line $PQ$ with the determinant, then put $x=0$.`],
       solution: String.raw`By {{ref:line}}, line $PQ$ is
 $$\det\begin{pmatrix}x&y&z\\1&2&3\\3&2&1\end{pmatrix}=-4x+8y-4z=0,$$
 that is, $x-2y+z=0$ ({{ref:fig:rline}}). With $x=0$ this gives $z=2y$, so $X=(0:1:2)$. The weight of $B$ is proportional to $XC$, so $BX:XC=2:1$ and the answer is $\boxed{2}$.`
@@ -1039,7 +1016,6 @@ that is, $x-2y+z=0$ ({{ref:fig:rline}}). With $x=0$ this gives $z=2y$, so $X=(0:
 
 {{fig:rcircle}}`,
       answer: "18/23",
-      hints: [String.raw`$D=(0:b^2:c^2)=(0:25:16)$. Substitute $(1:25s:16s)$ into the circle equation.`],
       solution: String.raw`$D=(0:25:16)$, so $m=25$, $n=16$, and the second point has
 $$a^2mn\,s+(b^2n+c^2m)=14400s+800=0,$$
 so $s=-\tfrac1{18}$ ({{ref:fig:rcircle}}).
@@ -1052,7 +1028,6 @@ $$\frac{DX}{AD}=\boxed{\frac{18}{23}}.$$`
 
 {{fig:rconj}}`,
       answer: "6/11",
-      hints: [String.raw`Take reciprocals and clear fractions.`],
       solution: String.raw`By {{ref:isotomic}}, $Q=(1:\tfrac12:\tfrac13)=(6:3:2)$ ({{ref:fig:rconj}}). Its first normalized weight is $\tfrac6{11}$, and that is $[QBC]/[ABC]$. The answer is $\boxed{\tfrac6{11}}$.`
     },
     "r-affine": {
@@ -1061,7 +1036,6 @@ $$\frac{DX}{AD}=\boxed{\frac{18}{23}}.$$`
 
 {{fig:raffine}}`,
       answer: "3/8",
-      hints: [String.raw`An affine map sends the parallelogram to a unit square and keeps the fraction of the area.`],
       solution: String.raw`An affine map sends $ABCD$ to the unit square $A=(0,0)$, $B=(1,0)$, $C=(1,1)$, $D=(0,1)$, keeps midpoints, and keeps the ratio of the two areas ({{ref:fig:raffine}}). There $M=(1,\tfrac12)$ and $N=(\tfrac12,1)$, so
 $$[AMN]=\tfrac12\Bigl|1\cdot1-\tfrac12\cdot\tfrac12\Bigr|=\tfrac38.$$
 The square has area $1$, like the parallelogram, so $[AMN]=\boxed{\tfrac38}$.`
@@ -1070,7 +1044,6 @@ The square has area $1$, like the parallelogram, so $[AMN]=\boxed{\tfrac38}$.`
       kind: "practice",
       slug: "2016-umd-hsmc-part-i-19",
       answer: "C",
-      hints: [String.raw`Let $BM=t\cdot BC$. The two small triangles cut off at $B$ and $C$ are similar to $ABC$.`],
       solution: String.raw`Let $BM=t\cdot BC$. The lines through $M$ cut off two triangles similar to $ABC$, at $B$ with ratio $t$ and at $C$ with ratio $1-t$. The parallelogram is what remains:
 $$1-t^2-(1-t)^2=2t(1-t).$$
 So $2t(1-t)=\tfrac5{18}$, that is $36t^2-36t+5=0$, with roots $t=\tfrac16$ and $t=\tfrac56$. Since $BM<CM$, $t=\tfrac16$ and $BM/CM=\tfrac15$, answer $\boxed{\text{C}}$ ({{ref:fig:umd16}}).
@@ -1081,7 +1054,6 @@ So $2t(1-t)=\tfrac5{18}$, that is $36t^2-36t+5=0$, with roots $t=\tfrac16$ and $
       kind: "practice",
       slug: "2023-mmaths-individual-5",
       answer: "4046",
-      hints: [String.raw`Put $X$ at the origin and $Y$ on the positive $x$-axis. The foot of $G$ on line $XY$ has the same $x$-coordinate as $G$.`],
       solution: String.raw`Put $X=(0,0)$ and $Y=(2023,0)$. With $XZ=d$ and $\angle ZXY=120^\circ$, $Z=(-\tfrac d2,\tfrac{\sqrt3}2d)$. The foot of $G$ on $XY$ has $x$-coordinate
 $$\tfrac13\Bigl(0+2023-\tfrac d2\Bigr).$$
 It lies between $X$ and $Y$ when this is between $0$ and $2023$. The upper bound always holds, and the lower bound says $d\le2\cdot2023$. So the largest $XZ$ is $\boxed{4046}$ ({{ref:fig:mmaths23}}).
@@ -1092,7 +1064,6 @@ It lies between $X$ and $Y$ when this is between $0$ and $2023$. The upper bound
       kind: "practice",
       slug: "1971-ahsme-26",
       answer: "B",
-      hints: [String.raw`Write $F$ and then $G$ as weights.`],
       solution: String.raw`$F=(2:0:1)$, since $AF:FC=1:2$. The midpoint of $BF$ is
 $$G=\tfrac12B+\tfrac12\bigl(\tfrac23A+\tfrac13C\bigr)=(2:3:1).$$
 Line $AG$ meets $BC$ at $E=(0:3:1)$, so $BE:EC=1:3$, answer $\boxed{\text{B}}$.`
@@ -1101,7 +1072,6 @@ Line $AG$ meets $BC$ at $E=(0:3:1)$, so $BE:EC=1:3$, answer $\boxed{\text{B}}$.`
       kind: "practice",
       slug: "1965-ahsme-37",
       answer: "C",
-      hints: [String.raw`$E=(3:1:0)$ and $D=(0:1:2)$. The meeting point of $CE$ and $AD$ agrees with each.`],
       solution: String.raw`$E=(3:1:0)$ and $D=(0:1:2)$. A point of $CE$ has $x:y=3:1$, and a point of $AD$ has $y:z=1:2$, so $F=(3:1:2)$, with sum $6$.
 
 The weight of $C$ in $F$ is $\tfrac13$, so $F=\tfrac23E+\tfrac13C$ and $EF:FC=1:2$. The weight of $A$ is $\tfrac12$, so $F=\tfrac12A+\tfrac12D$ and $AF:FD=1$. The sum is $\tfrac12+1=\tfrac32$, answer $\boxed{\text{C}}$.`
@@ -1110,7 +1080,7 @@ The weight of $C$ in $F$ is $\tfrac13$, so $F=\tfrac23E+\tfrac13C$ and $EF:FC=1:
       kind: "practice",
       slug: "2006-hmmt-february-geometry-5",
       answer: "22/35",
-      hints: [String.raw`$BF+BC=CF$, so $F$ is on line $BC$. Write it with a negative weight.`, String.raw`$[CDEB]=[ABC]-[ADE]$.`],
+      hints: [String.raw`$BF+BC=CF$, so $F$ is on line $BC$. Can it be written with a negative weight?`, String.raw`$[CDEB]=[ABC]-[ADE]$.`],
       solution: String.raw`Since $BF+BC=2+1=3=CF$, the point $F$ is on line $BC$ beyond $B$, and $F=3B-2C=(0:3:-2)$. Also $D=(1:0:4)$, since $CD=1$ and $DA=4$. By {{ref:line}}, line $DF$ is
 $$\det\begin{pmatrix}x&y&z\\1&0&4\\0&3&-2\end{pmatrix}=-12x+2y+3z=0.$$
 On $AB$, $z=0$, so $y=6x$ and $E=(1:6:0)$, with $AE:EB=6:1$.
@@ -1125,7 +1095,7 @@ $$[CDEB]=2\Bigl(1-\tfrac{24}{35}\Bigr)=\boxed{\tfrac{22}{35}}$$
       kind: "practice",
       slug: "2002-aime-ii-13",
       answer: "901",
-      hints: [String.raw`Find the weights of $P$. Triangle $PQR$ is similar to triangle $CAB$.`],
+      hints: [String.raw`What are the weights of $P$? Triangle $PQR$ is similar to triangle $CAB$.`],
       solution: String.raw`$D=(0:2:5)$, since $BD:DC=5:2$, and $E=(1:0:3)$, since $AE:EC=3:1$. A point of $AD$ has $y:z=2:5$, and a point of $BE$ has $x:z=1:3$, so $P=(5:6:15)$, with sum $26$.
 
 The sides $PQ$, $PR$, $QR$ are parallel to $CA$, $CB$, $AB$, so $PQR$ is similar to $CAB$. The ratio of similarity is the ratio of the distances from $P$ and from $C$ to $AB$, which is the $C$-weight of $P$, $\tfrac{15}{26}$. So
@@ -1138,7 +1108,7 @@ and $m+n=\boxed{901}$ ({{ref:fig:aime02}}).
       kind: "practice",
       slug: "2025-hmmt-february-geometry-7",
       answer: "7/18",
-      hints: [String.raw`Let $BP$ meet $AC$ at $E$ and $CP$ meet $AB$ at $F$. The equal angles make $BFEC$ cyclic.`, String.raw`Two conditions on $P=(x:y:z)$: the power of $A$, and the similar triangles $PFB$ and $PEC$.`],
+      hints: [String.raw`Let $BP$ meet $AC$ at $E$ and $CP$ meet $AB$ at $F$. What do the equal angles say about $B$, $F$, $E$, $C$?`, String.raw`Two conditions on $P=(x:y:z)$: the power of $A$, and the similar triangles $PFB$ and $PEC$.`],
       solution: String.raw`Let $BP$ meet $AC$ at $E$ and $CP$ meet $AB$ at $F$. Since $\angle FBE=\angle FCE$, the quadrilateral $BFEC$ is cyclic. Let $P=(x,y,z)$ with $x+y+z=1$. Then $E=(x:0:z)$ and $F=(x:y:0)$, so
 $$AE=\frac z{x+z}\cdot8,\quad AF=\frac y{x+y}\cdot6,$$
 $$EC=\frac x{x+z}\cdot8,\quad FB=\frac x{x+y}\cdot6.$$
@@ -1173,7 +1143,7 @@ Finally $[APB]/[ABC]$ is the $C$-weight of $P$, which is $\tfrac14$. So $[ABC]=\
       kind: "practice",
       slug: "2015-hmmt-february-geometry-9",
       answer: "4/7",
-      hints: [String.raw`Use weights on the four vertices $A$, $B$, $C$, $D$.`, String.raw`The lines $YZ$ and $BC$ meet exactly when $Y$, $Z$, $B$, $C$ lie in one plane. Adding multiples of $B$ and $C$ does not change the $A$- and $D$-weights.`],
+      hints: [String.raw`Weights work on the four vertices of a tetrahedron too.`, String.raw`The lines $YZ$ and $BC$ meet exactly when $Y$, $Z$, $B$, $C$ lie in one plane. Adding multiples of $B$ and $C$ does not change the $A$- and $D$-weights.`],
       solution: String.raw`Weights work in space with four reference points. Since $[XCD]:[XBD]:[XBC]=1:2:4$, the point $X$ of face $BCD$ is $\tfrac17(B+2C+4D)$. Then
 $$Y=\tfrac23A+\tfrac13X=\tfrac1{21}(14A+B+2C+4D),$$
 and with $M=\tfrac12(B+D)$, a point of segment $AM$ is $Z=(1-t)A+\tfrac t2B+\tfrac t2D$.
@@ -1188,7 +1158,7 @@ and $AZ:ZM=t:(1-t)=\boxed{\tfrac47}$ ({{ref:fig:hmmt15}}).
       kind: "practice",
       slug: "2003-aime-i-15",
       answer: "289",
-      hints: [String.raw`Extend $FD$ to meet line $BA$ at $F'$. Since $BD$ bisects angle $B$ and $DF\perp BD$, triangle $BFF'$ is isosceles and $D$ is the midpoint of $FF'$.`, String.raw`Put the origin at $B$ and use the weights of $D$ on $AC$ to find $BF$.`],
+      hints: [String.raw`$BD$ bisects angle $B$ and $DF\perp BD$. If line $FD$ meets line $BA$ at $F'$, what kind of triangle is $BFF'$?`, String.raw`What do the weights of $D$ on $AC$ say about $BF$?`],
       solution: String.raw`Extend $FD$ to meet line $BA$ at $F'$. The line $BD$ bisects angle $B$ and is perpendicular to $FF'$, so $BF'=BF$ and $D$ is the midpoint of $FF'$. Let $f=BF$.
 
 Put the origin at $B$. Then $F'=\tfrac f{360}A$, $F=\tfrac f{507}C$, and
@@ -1205,7 +1175,7 @@ So $DE:EF=\bigl(\tfrac{507}{867}-\tfrac12\bigr):\bigl(1-\tfrac{507}{867}\bigr)=1
       kind: "practice",
       slug: "1999-hmmt-february-geometry-10",
       answer: "27/17",
-      hints: [String.raw`Stewart's theorem in triangle $ABD$ gives $BF$, and then $FE$.`, String.raw`Find $ED$ from triangle $FED$, then $DC$ from Stewart in triangle $FEC$. Finish with weights on triangle $BEC$.`],
+      hints: [String.raw`Stewart's theorem in triangle $ABD$ gives $BF$, and then $FE$.`, String.raw`Which lengths along $EC$ are still needed before weights on triangle $BEC$ can finish?`],
       solution: String.raw`In the figure, $A$, $F$, $D$ are collinear with $AD=27$, and $B$, $F$, $E$ are collinear. Stewart's theorem in triangle $ABD$ with the cevian $BF$:
 $$\begin{aligned}BF^2&=\tfrac{12}{27}\cdot15^2+\tfrac{15}{27}\cdot18^2-15\cdot12\\&=100+180-180=100.\end{aligned}$$
 So $BF=10$ and $FE=14$. In triangle $ABF$, $\cos\angle AFB=\tfrac{225+100-225}{2\cdot15\cdot10}=\tfrac13$, and $\angle EFD$ is the vertical angle, so
@@ -1215,7 +1185,7 @@ $$144=\frac{196x+289e}{e+x}-ex.$$
 Clearing the denominator and using $e^2=228$ gives $ex^2+176x-145e=0$. Its roots have product $-145$, so there is one positive root, and it is $x=\tfrac e2$: indeed $e\cdot\tfrac{e^2}4+88e-145e=e(57+88-145)=0$.
 
 Work with weights on triangle $BEC$. Then $F=\tfrac7{12}B+\tfrac5{12}E$ and $D=\tfrac13E+\tfrac23C$. Line $BD$ has $E$- and $C$-weights in the ratio $1:2$, and line $CF$ has $B$- and $E$-weights in the ratio $7:5$. So
-$$G=\tfrac1{22}(7B+5E+10C)=\tfrac7{22}B+\tfrac{15}{22}D=\tfrac{12}{22}F+\tfrac{10}{22}C.$$
+$$\begin{aligned}G&=\tfrac1{22}(7B+5E+10C)\\&=\tfrac7{22}B+\tfrac{15}{22}D=\tfrac{12}{22}F+\tfrac{10}{22}C.\end{aligned}$$
 Hence $BG=\tfrac{15}{22}BD=\tfrac{15}{22}\cdot18$ and $FG=\tfrac{10}{22}FC=\tfrac{10}{22}\cdot17$, and
 $$BG:FG=270:170=\boxed{27:17}.$$`
     }

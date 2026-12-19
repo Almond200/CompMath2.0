@@ -256,7 +256,7 @@ The denominator is zero exactly when $d-c=b-a$. Then $u=1$, the map is the trans
 ### Choosing by side
 
 To put a triangle $ABC$ on a given base $AB$ with the shape of a model triangle $PQR$, with $A$, $B$, $C$ matching $P$, $Q$, $R$ in that order, there are two answers:
-$$c_1=a+(b-a)\,\frac{r-p}{q-p},\qquad c_2=a+(b-a)\,\overline{\Bigl(\frac{r-p}{q-p}\Bigr)}.$$
+$$\begin{gathered}c_1=a+(b-a)\,\frac{r-p}{q-p},\\c_2=a+(b-a)\,\overline{\Bigl(\frac{r-p}{q-p}\Bigr)}.\end{gathered}$$
 The first uses the direct similarity and the second the indirect one. They are mirror images in line $AB$, so a problem that says on which side of $AB$ the triangle lies chooses between them. The sign of the imaginary part of $(c-a)/(b-a)$ tells the side: positive means $C$ is to the left of ray $AB$. After choosing, check one more length or angle of the triangle you built against the model.
 
 {{item:e-side}}
@@ -471,7 +471,6 @@ So $xy=\tfrac{25\sqrt3}{12}$ and $p+q+r=25+3+12=\boxed{40}$.
       kind: "practice",
       answer: "3sqrt(5)",
       problem: String.raw`Square $ABCD$ has its vertices in counterclockwise order, with $A=1+2i$ and $B=4+3i$. Find the distance from the origin to $C$.`,
-      hints: [String.raw`Turning the displacement $b-a$ counterclockwise through $90^\circ$ gives $c-b$.`],
       solution: String.raw`Counterclockwise order means that $BC$ is $AB$ turned through $+90^\circ$, so
 $$c=b+i(b-a)=4+3i+i(3+i)=3+6i.$$
 Then $|c|=\sqrt{9+36}=\boxed{3\sqrt5}$. Similarly $d=a+i(b-a)=5i$ ({{ref:fig:square}}).
@@ -482,7 +481,6 @@ Then $|c|=\sqrt{9+36}=\boxed{3\sqrt5}$. Similarly $d=a+i(b-a)=5i$ ({{ref:fig:squ
       kind: "practice",
       slug: "2016-cmimc-algebra-6",
       answer: "4032",
-      hints: [String.raw`Dividing every vertex by $\omega$ is a similarity about $0$, so $1$, $\omega$ and $\lambda$ also form an equilateral triangle.`, String.raw`Two vertices, $1$ and $\lambda$, are on the real axis. Where can the third be?`],
       solution: String.raw`Dividing by $\omega$ multiplies every displacement by $1/\omega$, so $1$, $\omega$, $\lambda$ form an equilateral triangle ({{ref:fig:cmimc16}}). Its side $1\lambda$ is on the real axis, so $\omega$ is the apex:
 $$\omega=\frac{1+\lambda}2\pm\frac{\sqrt3}2(\lambda-1)\,i.$$
 Now $|\omega|=2016$ gives
@@ -497,7 +495,6 @@ and $16257021$ is squarefree. So $a+b+c=16257024=4032^2$, and the answer is $\bo
       kind: "practice",
       answer: "4",
       problem: String.raw`The points $0$, $6$ and $2+4i$ lie on a circle. Find the real number $x\ne2$ for which $x+4i$ lies on the same circle.`,
-      hints: [String.raw`Use the concyclic test in {{ref:tests}} with $a=0$, $b=6$, $c=2+4i$, $d=x+4i$.`],
       solution: String.raw`By {{ref:tests}} the four points are concyclic exactly when
 $$\frac{c-a}{b-a}\cdot\frac{b-d}{c-d}=\frac{2+4i}6\cdot\frac{6-x-4i}{2-x}$$
 is real. The second denominator is real, so we need
@@ -510,7 +507,6 @@ to be real: $16-4x=0$, so $x=\boxed{4}$ ({{ref:fig:concyc}}). Check: the circle 
       kind: "practice",
       slug: "2014-aime-ii-10",
       answer: "147",
-      hints: [String.raw`Clear denominators. The condition becomes a quadratic in $w/z$.`],
       solution: String.raw`Multiplying $\frac1{z+w}=\frac1z+\frac1w$ by $zw(z+w)$ gives $zw=(z+w)^2$, that is,
 $$z^2+zw+w^2=0.$$
 So $w/z$ is a primitive cube root of unity, $w=z\omega$ or $w=z\omega^2$ with $\omega=e^{2\pi i/3}$. The polygon is the triangle $z$, $z\omega$, $z\omega^2$: each vertex is the previous one turned by $120^\circ$ about $0$, so it is equilateral with circumradius $2014$ ({{ref:fig:aime14ii}}). Its area is $\tfrac{3\sqrt3}4\cdot2014^2$, so
@@ -523,7 +519,6 @@ and the remainder is $\boxed{147}$.
       kind: "practice",
       slug: "2014-aime-i-7",
       answer: "100",
-      hints: [String.raw`Write $\frac{w-z}z=\frac wz-1$. Where can $\frac wz$ be?`, String.raw`The angle from the origin to a point on a small circle is largest along a tangent.`],
       solution: String.raw`Let $u=w/z$. Then $|u|=\tfrac1{10}$, and $\frac{w-z}z=u-1$ ranges over the circle of radius $\tfrac1{10}$ centered at $-1$ ({{ref:fig:aime14i}}). The angle $\theta$ is the angle of a point on this circle as seen from $0$, measured from the positive real axis. Its tangent is $0$ at the two points on the real axis and largest in absolute value where the ray from $0$ is tangent to the circle. There the right triangle has hypotenuse $1$ and opposite side $\tfrac1{10}$, so
 $$\tan^2\theta=\frac{1/100}{99/100}=\frac1{99},$$
 and $p+q=\boxed{100}$.
@@ -560,7 +555,7 @@ So $k=\tfrac{23}8$ or $k=\tfrac{123}8$, with sum $\tfrac{73}4$, and $m+n=\boxed{
       solution: String.raw`For $AC$ and $BD$, use {{ref:meet}} with the pairs $(a,c)$ and $(b,d)$. Here $ac=-1$, $a+c=0$, and
 $$bd=\tfrac45+\tfrac35i,\qquad b+d=\tfrac35+\tfrac15i.$$
 So
-$$z=\frac{ac(b+d)-bd(a+c)}{ac-bd}=\frac{-(b+d)}{-1-bd}=\frac{\tfrac35+\tfrac15i}{\tfrac95+\tfrac35i}=\frac13.$$
+$$\begin{aligned}z&=\frac{ac(b+d)-bd(a+c)}{ac-bd}=\frac{-(b+d)}{-1-bd}\\&=\frac{\tfrac35+\tfrac15i}{\tfrac95+\tfrac35i}=\frac13.\end{aligned}$$
 For $AB$ and $CD$, $ab=i$, $a+b=1+i$, $cd=-\tfrac35+\tfrac45i$ and $c+d=-\tfrac25-\tfrac45i$. Then
 $$ab(c+d)-cd(a+b)=\tfrac{11}5-\tfrac35i,$$
 $$ab-cd=\tfrac35+\tfrac15i,$$
@@ -591,7 +586,6 @@ The center is on the perpendicular bisector of $z_1z_2$, which is the line $y=61
       problem: String.raw`On the unit circle take $a=\tfrac35+\tfrac45i$, $b=-\tfrac35+\tfrac45i$, $c=1$ and $d=-\tfrac45-\tfrac35i$. Lines $AB$ and $CD$ meet at $P$. Find the real part of $p$.
 
 {{fig:meet}}`,
-      hints: [String.raw`Compute $ab$ first. It is a very simple number.`],
       solution: String.raw`Here $ab=-\tfrac{9+16}{25}=-1$ and $cd=-\tfrac45-\tfrac35i$. Also $a+b=\tfrac85i$ and $c+d=\tfrac15-\tfrac35i$. By {{ref:meet}},
 $$p=\frac{ab(c+d)-cd(a+b)}{ab-cd}=\frac{-\tfrac{29}{25}+\tfrac{47}{25}i}{-\tfrac15+\tfrac35i}.$$
 Multiplying top and bottom by $-1-3i$ gives $p=\tfrac{17}5+\tfrac45i$, so the real part is $\boxed{\tfrac{17}5}$. Check: $AB$ is the horizontal line $y=\tfrac45$, and $CD$ is the line $y=\tfrac13(x-1)$, which reaches height $\tfrac45$ at $x=\tfrac{17}5$ ({{ref:fig:meet}}).`
@@ -602,7 +596,6 @@ Multiplying top and bottom by $-1-3i$ gives $p=\tfrac{17}5+\tfrac45i$, so the re
       problem: String.raw`On the unit circle let $A=1$ and $B=\tfrac35+\tfrac45i$. The tangents at $A$ and $B$ meet at $T$. Find $AT$.
 
 {{fig:tan}}`,
-      hints: [String.raw`The tangents at $a$ and $b$ meet at $2ab/(a+b)$.`],
       solution: String.raw`By {{ref:meet}},
 $$t=\frac{2ab}{a+b}=\frac{\tfrac25(3+4i)}{\tfrac15(8+4i)}=\frac{3+4i}{4+2i}=1+\tfrac12i.$$
 So $AT=|t-1|=\boxed{\tfrac12}$. As a check, the arc $AB$ subtends $2\phi$ at the center with $\cos2\phi=\tfrac35$, so $\tan\phi=\tfrac12$, and the tangent segment from $T$ to $A$ is $\tan\phi$ in a unit circle ({{ref:fig:tan}}).`
@@ -611,7 +604,6 @@ So $AT=|t-1|=\boxed{\tfrac12}$. As a check, the arc $AB$ subtends $2\phi$ at the
       kind: "practice",
       slug: "2023-smt-algebra-6",
       answer: "5pi/36",
-      hints: [String.raw`Write $z=x+iy$ to identify the line.`, String.raw`Substitute $z=1/w$ and clear the denominator $w\bar w$.`],
       solution: String.raw`With $z=x+iy$ the equation becomes $2iy-4ix=6i$, the line $y=2x+3$, which misses the origin. Put $z=1/w$ and multiply by $w\bar w$:
 $$(1-2i)\,\bar w+(-1-2i)\,w=6i\,w\bar w.$$
 This has the shape of {{ref:circle-line}} with a $w\bar w$ term, so it is a circle, and $w=0$ satisfies it. The circle through $0$ has its diameter along the perpendicular from $0$ to the line, and its far end is the image of the foot of that perpendicular. The foot is at distance $\tfrac3{\sqrt5}$, so the diameter is $\tfrac{\sqrt5}3$ ({{ref:fig:smt23}}). The region bounded by the origin and the image set is this disk, with area
@@ -684,7 +676,6 @@ The tempting slip is to write $\bar p=1/p=3$, which gives $1-2i$, a point at the
       problem: String.raw`Triangle $ABC$ has vertices $A=(0,5)$, $B=(-5,0)$ and $C=(4,-3)$, and its circumcenter is the origin $O$. Find the distance from $O$ to the nine-point center of $ABC$.
 
 {{fig:nine}}`,
-      hints: [String.raw`All three vertices are $5$ from $O$. Scale by $\tfrac15$, or use $h=a+b+c$ directly at radius $5$.`],
       solution: String.raw`Each vertex is at distance $5$ from $O$, so $O$ is the circumcenter, and the formula $h=a+b+c$ of {{ref:orth}} holds at radius $5$ as well. So
 $$h=5i-5+4-3i=-1+2i,$$
 and the nine-point center is $\tfrac12h=-\tfrac12+i$. Its distance from $O$ is $\boxed{\tfrac{\sqrt5}2}$ ({{ref:fig:nine}}).`
@@ -695,7 +686,6 @@ and the nine-point center is $\tfrac12h=-\tfrac12+i$. Its distance from $O$ is $
       problem: String.raw`Triangle $ABC$ has vertices $A=(3,4)$, $B=(-5,0)$ and $C=(0,-5)$. The altitude from $A$ meets the circumcircle again at $D$. Find $AD$.
 
 {{fig:second}}`,
-      hints: [String.raw`Scale by $\tfrac15$ so the circumcircle is the unit circle. Then $D=-bc/a$.`],
       solution: String.raw`At scale $\tfrac15$, $a=\tfrac35+\tfrac45i$, $b=-1$ and $c=-i$. By {{ref:orth}},
 $$d=-\frac{bc}a=-\frac i{a}=-i\Bigl(\tfrac35-\tfrac45i\Bigr)=-\tfrac45-\tfrac35i.$$
 Back at scale $5$, $D=(-4,-3)$. Then $AD=|(7,7)|=\boxed{7\sqrt2}$. Check: $BC$ has slope $-1$ and $AD$ has slope $1$ ({{ref:fig:second}}).`
@@ -704,7 +694,6 @@ Back at scale $5$, $D=(-4,-3)$. Then $AD=|(7,7)|=\boxed{7\sqrt2}$. Check: $BC$ h
       kind: "practice",
       slug: "2021-chmmc-individual-15",
       answer: "46",
-      hints: [String.raw`A circle through $B$, $H$, $O$, $C$ forces $\angle BHC=\angle BOC$. Find angle $A$.`, String.raw`Turn the picture so that $BC$ is horizontal. Then $b+c$ is a simple number and $h=a+(b+c)$.`],
       solution: String.raw`The circle through $B$, $H$, $O$, $C$ gives $\angle BHC=\angle BOC$, that is, $180^\circ-A=2A$, so $A=60^\circ$. Use the unit circle and turn it so that
 $$b=e^{-i\cdot150^\circ},\qquad c=e^{-i\cdot30^\circ},\qquad b+c=-i.$$
 Then $BC$ is the line $y=-\tfrac12$. Let $a=e^{i\alpha}$, so $h=a-i$ ({{ref:fig:chmmc21}}). The point $T=sh$ of line $OH$ with imaginary part $-\tfrac12$ has $s=\tfrac1{2(1-\sin\alpha)}$, and since $|a-i|^2=2-2\sin\alpha$,
@@ -719,7 +708,6 @@ and $m+n+p=4+21+21=\boxed{46}$.
       kind: "practice",
       slug: "2015-pumac-division-a-geometry-6",
       answer: "11",
-      hints: [String.raw`With $R=1$, $AH=|b+c|=2\cos A$ and $AD=2\sin B\sin C$. Turn $AH=HD$ into a condition on $\tan B\tan C$.`, String.raw`The tangent segment from the meeting point of two tangents to the circle is $\tan$ of half the central angle. So the side of $XYZ$ through $A$ is $\tan B+\tan C$.`],
       solution: String.raw`With $R=1$ and $O=0$, $AH=|h-a|=|b+c|=2\cos A$ by {{ref:orth}}, and the altitude is $AD=2\sin B\sin C$. So
 $$HD=2\sin B\sin C-2\cos A=2\cos B\cos C.$$
 The condition $AH=HD$ becomes $\cos A=\cos B\cos C$. Since $\cos A=-\cos(B+C)$, this says $\tan B\tan C=2$.
@@ -758,7 +746,7 @@ Check both pairs: $s+u(a-s)=1+i+(-1+2i)(-1-i)=4$, and $s+u(b-s)=1+i+(-1+2i)(1-i)
 
 {{fig:side}}`,
       solution: String.raw`The model ratio is $\frac{r-p}{q-p}=\frac{1+i}2$. The direct similarity gives
-$$c_1=a+(b-a)\cdot\frac{1+i}2=1+(2+2i)\frac{1+i}2=1+2i,$$
+$$\begin{aligned}c_1&=a+(b-a)\cdot\frac{1+i}2\\&=1+(2+2i)\frac{1+i}2=1+2i,\end{aligned}$$
 and the indirect one gives
 $$c_2=a+(b-a)\cdot\frac{1-i}2=1+2=3.$$
 To choose, compute $\frac{c_1-a}{b-a}=\frac{2i}{2+2i}=\frac{1+i}2$, with positive imaginary part, and $\frac{c_2-a}{b-a}=\frac{1-i}2$, with negative imaginary part. So $C=1+2i$ ({{ref:fig:side}}). Check one more length: the model has $PR=\sqrt2=PQ/\sqrt2$, and $AC=2=AB/\sqrt2$.`
@@ -798,7 +786,6 @@ So $OO'=\tfrac{25+25\sqrt3}2$, and $a+b+c+d=25+25+3+2=\boxed{55}$.
       kind: "practice",
       answer: "sqrt(17)/2",
       problem: String.raw`Let $A=1$ and $B=1+2i$. Triangle $ABC$ is similar to the triangle with vertices $P=0$, $Q=4$, $R=4+3i$, in that order, and $C$ is to the left of ray $AB$. Find the distance from the origin to $C$.`,
-      hints: [String.raw`Compute both candidates $c=a+(b-a)\frac{r-p}{q-p}$ and its mirror image, and test the side with the sign of $\operatorname{Im}\frac{c-a}{b-a}$.`],
       solution: String.raw`The model ratio is $\frac{4+3i}4$. The direct candidate is
 $$c=1+2i\cdot\frac{4+3i}4=1+\frac{-6+8i}4=-\tfrac12+2i.$$
 Then $\frac{c-a}{b-a}=\frac{4+3i}4$ has positive imaginary part, so this $C$ is to the left of ray $AB$. (The indirect candidate, $\tfrac52+2i$, is its mirror image in $AB$.) The distance is $\sqrt{\tfrac14+4}=\boxed{\tfrac{\sqrt{17}}2}$ ({{ref:fig:pside}}).
@@ -809,7 +796,6 @@ Then $\frac{c-a}{b-a}=\frac{4+3i}4$ has positive imaginary part, so this $C$ is 
       kind: "practice",
       slug: "2007-lehigh-math-contest-40",
       answer: "2sqrt(25+12sqrt(3))",
-      hints: [String.raw`Turn the plane about $A$ by $60^\circ$ so that $B$ goes to $C$, and follow $P$.`, String.raw`The image $P'$ makes a $6$, $8$, $10$ triangle with $P$ and $C$.`],
       solution: String.raw`Label so that $c-a=\omega(b-a)$ with $\omega=e^{i\pi/3}$, and let $P'$ be the image of $P$ under the same turn about $A$: $p'-a=\omega(p-a)$. Then triangle $APP'$ is equilateral, so $PP'=6$, and
 $$|p'-c|=|\omega(p-b)|=8.$$
 Triangle $PP'C$ has sides $6$, $8$, $10$, so its angle at $P'$ is $90^\circ$ ({{ref:fig:lehigh07}}). Hence $\angle AP'C=60^\circ+90^\circ=150^\circ$, and the turn takes angle $APB$ to angle $AP'C$, so $\angle APB=150^\circ$. In triangle $APB$,
@@ -822,7 +808,6 @@ So the side is $\sqrt{100+48\sqrt3}=\boxed{2\sqrt{25+12\sqrt3}}$.
       kind: "practice",
       answer: "2sqrt(10)/5",
       problem: String.raw`Apply $z\mapsto(1+i)\bar z+2$ and then $z\mapsto(1-i)\bar z$. The composite is a direct similarity. Find the distance from $0$ to its center.`,
-      hints: [String.raw`Substitute the first map into the second. The two conjugations cancel.`],
       solution: String.raw`The composite is
 $$\begin{aligned}(1-i)\,\overline{(1+i)\bar z+2}&=(1-i)\bigl((1-i)z+2\bigr)\\&=-2i\,z+2-2i.\end{aligned}$$
 Its multiplier $-2i$ is not $1$, so by {{ref:similarity}} the center is
@@ -890,7 +875,6 @@ by {{ref:cancel}}. Only the constant survives: the ordered total is $49\cdot6=29
       problem: String.raw`A regular hexagon is inscribed in a circle of radius $1$, and $P$ is any point of the circle. Find the sum of the fourth powers of the distances from $P$ to the six vertices.
 
 {{fig:fourth}}`,
-      hints: [String.raw`For $|p|=|v|=1$, write $|p-v|^2=2-\bar pv-p\bar v$ and square it.`],
       solution: String.raw`With $|p|=|v_k|=1$ and $x_k=\bar pv_k$,
 $$\begin{aligned}|p-v_k|^4&=(2-x_k-\bar x_k)^2\\&=6+x_k^2+\bar x_k^{\,2}-4x_k-4\bar x_k.\end{aligned}$$
 Over the six vertices, $\sum v_k=\sum v_k^2=0$ by {{ref:cancel}}, so the four non-constant terms add to $0$ and the total is $6\cdot6=\boxed{36}$, wherever $P$ is on the circle ({{ref:fig:fourth}}).`
@@ -899,7 +883,6 @@ Over the six vertices, $\sum v_k=\sum v_k^2=0$ by {{ref:cancel}}, so the four no
       kind: "practice",
       slug: "2025-bmt-algebra-7",
       answer: "3125",
-      hints: [String.raw`Square each factor as $(\omega^i-\omega^j)(\omega^j-\omega^i)$ up to a sign, so the product runs over ordered pairs.`, String.raw`For fixed $i$, the product of $\omega^i-\omega^j$ over $j\ne i$ is the derivative of $z^5-1$ at $\omega^i$.`],
       solution: String.raw`The indices $1,\dots,5$ give the five fifth roots of unity. Each square is
 $$(\omega^i-\omega^j)^2=-(\omega^i-\omega^j)(\omega^j-\omega^i),$$
 and there are $10$ factors, so the product equals $(-1)^{10}\prod_{i\ne j}(\omega^i-\omega^j)$, over ordered pairs. By {{ref:product}}, $z^5-1=\prod_j(z-\omega^j)$, so for fixed $i$ the product over $j\ne i$ is the derivative $5z^4$ at $z=\omega^i$. Hence
@@ -909,7 +892,6 @@ $$\begin{aligned}\prod_{i\ne j}(\omega^i-\omega^j)&=\prod_i5\omega^{4i}=5^5\,\om
       kind: "practice",
       slug: "2011-amc-12b-24",
       answer: "B",
-      hints: [String.raw`Factor $P$ as a quadratic in $z^4$.`, String.raw`Find the distance from $1$ to the nearest root of the other factor. Note that $\sqrt{2+\sqrt3}=\tfrac{\sqrt6+\sqrt2}2$.`],
       solution: String.raw`As a quadratic in $z^4$,
 $$P(z)=(z^4-1)\bigl(z^4+(2+\sqrt3)^2\bigr).$$
 The first factor gives $\pm1,\pm i$. The second gives four points of modulus $r=\sqrt{2+\sqrt3}$ at $45^\circ$, $135^\circ$, $225^\circ$, $315^\circ$. The distance from $1$ to $re^{i\pi/4}$ satisfies
@@ -922,7 +904,6 @@ since $\sqrt2\,r=\sqrt2\cdot\tfrac{\sqrt6+\sqrt2}2=\sqrt3+1$. Every other pair o
       kind: "practice",
       slug: "2018-hmmt-november-theme-9",
       answer: "1048577",
-      hints: [String.raw`The square's vertices are the roots of $z^4=\alpha^4$ for some $|\alpha|=1$, and the pentagon's are the roots of $z^5=32\beta^5$ for some $|\beta|=1$.`, String.raw`Use {{ref:product}} twice: first over the pentagon for a fixed vertex of the square, then over the square.`],
       solution: String.raw`Put the common center at $0$. The square's vertices $s$ are the roots of $z^4=\alpha^4$ and the pentagon's vertices $q$ are the roots of $z^5=32\beta^5$, with $|\alpha|=|\beta|=1$. For a fixed $s$, by {{ref:product}},
 $$\prod_q|s-q|=|s^5-32\beta^5|.$$
 The four values $s=\alpha i^k$ have $s^5=\alpha^5i^k$, and $\prod_k(x-\alpha^5i^k)=x^4-\alpha^{20}$. With $x=32\beta^5$ the whole product is
@@ -964,7 +945,6 @@ The center origin would have left $p$ on a line not through $0$, with a linear t
       problem: String.raw`Chord $AB$ of a circle of radius $5$ has length $8$, and $P$ is on the circle. Find the largest value of $PA^2-PB^2$.
 
 {{fig:diff}}`,
-      hints: [String.raw`With the center at $0$, the constant terms cancel in the difference.`],
       solution: String.raw`With the center at $0$,
 $$\begin{aligned}PA^2-PB^2&=-2\operatorname{Re}(\bar pa)+2\operatorname{Re}(\bar pb)\\&=2\operatorname{Re}\bigl(\bar p(b-a)\bigr).\end{aligned}$$
 Here $|p|=5$ and $|b-a|=8$, so the value is at most $2\cdot5\cdot8=\boxed{80}$, attained when $p$ points along $b-a$, that is, at the end of the diameter parallel to $AB$ on the side of $B$ ({{ref:fig:diff}}).`
@@ -973,9 +953,9 @@ Here $|p|=5$ and $|b-a|=8$, so the value is at most $2\cdot5\cdot8=\boxed{80}$, 
       kind: "practice",
       slug: "2011-smt-geometry-7",
       answer: "sqrt(5)",
-      hints: [String.raw`Turn $P$ about $A$ through $90^\circ$ to $P'$. Then $PP'=\sqrt2\,AP$.`, String.raw`Turn $B$ with it, and compare the broken path $B'P'PC$ with the segment $B'C$.`],
+      hints: [String.raw`If a quarter turn about $A$ takes $P$ to $P'$, how long is $PP'$?`, String.raw`Where does the same turn take $B$, and how does the broken path $B'P'PC$ compare with the segment $B'C$?`],
       solution: String.raw`Take $A=0$, $B=1$, $C=1+i$, $D=i$, and turn the plane about $A$ through $-90^\circ$: $P'=-ip$ and $B'=-i$. Triangle $APP'$ is a right isosceles triangle, so $PP'=\sqrt2\,AP$, and the turn keeps lengths, so $B'P'=BP$. Hence
-$$\begin{aligned}\sqrt2\,AP+BP+CP&=B'P'+P'P+PC\ge B'C\\&=|1+i-(-i)|=|1+2i|=\sqrt5.\end{aligned}$$
+$$\begin{aligned}\sqrt2\,AP+BP+CP&=B'P'+P'P+PC\\&\ge B'C=|1+i-(-i)|\\&=|1+2i|=\sqrt5.\end{aligned}$$
 Equality needs $B'$, $P'$, $P$, $C$ in order on one line. The line through $B'=(0,-1)$ and $C=(1,1)$ has slope $2$, and $P=\tfrac35+\tfrac15i$ gives $P'=\tfrac15-\tfrac35i$; both lie on it, in order. That $P$ is inside the square, so the minimum is $\boxed{\sqrt5}$ ({{ref:fig:smt11}}).
 
 {{fig:smt11}}`
@@ -984,7 +964,6 @@ Equality needs $B'$, $P'$, $P$, $C$ in order on one line. The line through $B'=(
       kind: "practice",
       answer: "45",
       problem: String.raw`Let $A=1+i$, $B=4+2i$, $C=3+5i$. Find angle $BAC$ in degrees.`,
-      hints: [String.raw`Compute $\dfrac{c-a}{b-a}$.`],
       solution: String.raw`By {{ref:quotient}},
 $$\frac{c-a}{b-a}=\frac{2+4i}{3+i}=\frac{(2+4i)(3-i)}{10}=1+i,$$
 which has angle $45^\circ$. So $\angle BAC=\boxed{45}$, and also $AC=\sqrt2\,AB$ ({{ref:fig:rquot}}).
@@ -995,9 +974,8 @@ which has angle $45^\circ$. So $\angle BAC=\boxed{45}$, and also $AC=\sqrt2\,AB$
       kind: "practice",
       answer: "-5",
       problem: String.raw`Let $A=1$, $B=3+2i$, $C=0$, $D=t+5i$ with $t$ real. For which $t$ is $AB\perp CD$?`,
-      hints: [String.raw`The quotient $\dfrac{d-c}{b-a}$ must be purely imaginary.`],
       solution: String.raw`By {{ref:tests}} we need
-$$\frac{t+5i}{2+2i}=\frac{(t+5i)(2-2i)}8=\frac{(2t+10)+(10-2t)i}8$$
+$$\begin{aligned}\frac{t+5i}{2+2i}&=\frac{(t+5i)(2-2i)}8\\&=\frac{(2t+10)+(10-2t)i}8\end{aligned}$$
 to be purely imaginary, so $2t+10=0$ and $t=\boxed{-5}$. Check: $(-5+5i)\cdot\overline{(2+2i)}$ has real part $-10+10=0$ ({{ref:fig:rperp}}).
 
 {{fig:rperp}}`
@@ -1006,7 +984,6 @@ to be purely imaginary, so $2t+10=0$ and $t=\boxed{-5}$. Check: $(-5+5i)\cdot\ov
       kind: "practice",
       answer: "5/3",
       problem: String.raw`The points $a=\tfrac{3+4i}5$ and $b=\tfrac{3-4i}5$ lie on the unit circle. The tangents there meet at $T$. Find $OT$.`,
-      hints: [String.raw`Use the formula $\dfrac{2ab}{a+b}$ from {{ref:meet}}.`],
       solution: String.raw`Here $ab=1$ and $a+b=\tfrac65$, so by {{ref:meet}} the tangents meet at $\dfrac{2}{6/5}=\tfrac53$. So $OT=\boxed{\tfrac53}$ ({{ref:fig:rtan}}). As a check, $OT\cdot OM=\tfrac53\cdot\tfrac35=1$, where $M$ is the midpoint of the chord.
 
 {{fig:rtan}}`
@@ -1015,7 +992,6 @@ to be purely imaginary, so $2t+10=0$ and $t=\boxed{-5}$. Check: $(-5+5i)\cdot\ov
       kind: "practice",
       answer: "sqrt(2)",
       problem: String.raw`Reflect the point $2$ in the chord of the unit circle through $1$ and $i$. How far is the image from the origin?`,
-      hints: [String.raw`Use $z\mapsto a+b-ab\bar z$ from {{ref:reflect}}.`],
       solution: String.raw`By {{ref:reflect}} the image is
 $$1+i-i\cdot\bar2=1-i,$$
 at distance $\boxed{\sqrt2}$ from $0$. The midpoint $\tfrac{3-i}2$ of $2$ and $1-i$ lies on the chord $x+y=1$, as it should ({{ref:fig:rreflect}}).
@@ -1026,7 +1002,6 @@ at distance $\boxed{\sqrt2}$ from $0$. The midpoint $\tfrac{3-i}2$ of $2$ and $1
       kind: "practice",
       answer: "sqrt(5)/5",
       problem: String.raw`A triangle has vertices $1$, $i$ and $\tfrac{-4-3i}5$ on the unit circle. Find the distance from the center to the orthocenter.`,
-      hints: [String.raw`With the circumcenter at $0$, the orthocenter is $a+b+c$.`],
       solution: String.raw`By {{ref:orth}},
 $$h=1+i-\tfrac45-\tfrac35i=\tfrac15+\tfrac25i,$$
 so $OH=\sqrt{\tfrac1{25}+\tfrac4{25}}=\boxed{\tfrac{\sqrt5}5}$ ({{ref:fig:rorth}}).
@@ -1037,7 +1012,6 @@ so $OH=\sqrt{\tfrac1{25}+\tfrac4{25}}=\boxed{\tfrac{\sqrt5}5}$ ({{ref:fig:rorth}
       kind: "practice",
       answer: "sqrt(2)/2",
       problem: String.raw`A spiral similarity takes $0$ to $1$ and $1$ to $1+i$. Find the distance from $0$ to its center.`,
-      hints: [String.raw`Write the map as $uz+v$ and find $u$ and $v$ from the two conditions.`],
       solution: String.raw`From $v=1$ and $u+v=1+i$ we get $u=i$, a quarter turn. By {{ref:similarity}} the center is
 $$\frac v{1-u}=\frac1{1-i}=\frac{1+i}2,$$
 at distance $\boxed{\tfrac{\sqrt2}2}$ from $0$ ({{ref:fig:rspiral}}).
@@ -1048,7 +1022,6 @@ at distance $\boxed{\tfrac{\sqrt2}2}$ from $0$ ({{ref:fig:rspiral}}).
       kind: "practice",
       answer: "40",
       problem: String.raw`A regular octagon is inscribed in a circle of radius $1$ with center $O$, and $OP=2$. Find the sum of the squares of the distances from $P$ to the eight vertices.`,
-      hints: [String.raw`Equal weights give $S=0$ in {{ref:cancel}}.`],
       solution: String.raw`With equal weights, $S=0$, so by {{ref:cancel}} the sum is $8\bigl(|p|^2+1\bigr)=8\cdot5=\boxed{40}$, whatever the direction of $P$ ({{ref:fig:rpoly}}).
 
 {{fig:rpoly}}`
@@ -1057,7 +1030,6 @@ at distance $\boxed{\tfrac{\sqrt2}2}$ from $0$ ({{ref:fig:rspiral}}).
       kind: "practice",
       answer: "2sqrt(21)",
       problem: String.raw`Triangle $ABC$ has $AB=5$, $AC=7$, $BC=8$. Squares $ABDE$ and $ACFG$ are erected outward, so that $E$ and $G$ are the vertices next to $A$. Find $EG$.`,
-      hints: [String.raw`The opening of the chapter shows that $EG=2AM$, where $M$ is the midpoint of $BC$.`],
       solution: String.raw`With $A=0$, the opening shows $g-e=i(b+c)=2i\,m$, so $EG=2AM$. The median satisfies
 $$AM^2=\frac{2\cdot25+2\cdot49-64}4=21,$$
 so $EG=\boxed{2\sqrt{21}}$ ({{ref:fig:rflank}}).
@@ -1068,7 +1040,6 @@ so $EG=\boxed{2\sqrt{21}}$ ({{ref:fig:rflank}}).
       kind: "practice",
       slug: "2012-aime-ii-6",
       answer: "125",
-      hints: [String.raw`Factor the distance as $|z|^3\,|z^2-(1+2i)|$.`],
       solution: String.raw`The distance is
 $$\begin{aligned}|z^5-(1+2i)z^3|&=|z|^3\,\bigl|z^2-(1+2i)\bigr|\\&=125\,\bigl|z^2-(1+2i)\bigr|.\end{aligned}$$
 The point $z^2$ moves on the circle of radius $25$, and it is farthest from $1+2i$ at the opposite end of the diameter through that point:
@@ -1081,7 +1052,6 @@ Then $z^4=125(1+2i)^2=-375+500i$, so $c+d=\boxed{125}$. The condition $b>0$ pick
       kind: "practice",
       slug: "2019-amc-12b-24",
       answer: "C",
-      hints: [String.raw`The set is the sum of three unit segments in the directions $1$, $\omega$, $\omega^2$.`],
       solution: String.raw`The numbers $1$, $\omega$, $\omega^2$ are three unit vectors at $120^\circ$ to each other. Adding the segments from $0$ to $1$ and from $0$ to $\omega$ gives a rhombus with angle $120^\circ$; adding the third segment sweeps it into a regular hexagon of side $1$ ({{ref:fig:ramc19}}). Its area is $6\cdot\tfrac{\sqrt3}4=\tfrac32\sqrt3$, choice $\boxed{\text{(C)}}$.
 
 {{fig:ramc19}}`
@@ -1090,12 +1060,12 @@ Then $z^4=125(1+2i)^2=-375+500i$, so $c+d=\boxed{125}$. The condition $b>0$ pick
       kind: "practice",
       slug: "2022-cmimc-geometry-division-1-5",
       answer: "10",
-      hints: [String.raw`$AH=2R\cos A$ fixes angle $A$, and $AI=\dfrac r{\sin(A/2)}$ fixes $r$.`, String.raw`Section 3 gives $OH^2=9R^2-(a^2+b^2+c^2)$. Find $b+c$ and $bc$.`],
+      hints: [String.raw`$AH=2R\cos A$ fixes angle $A$, and $AI=\dfrac r{\sin(A/2)}$ fixes $r$.`, String.raw`Section 3 gives $OH^2=9R^2-(a^2+b^2+c^2)$. What are $b+c$ and $bc$?`],
       solution: String.raw`Since $AO=R=13$ and $AH=2R\cos A=13$, we get $\cos A=\tfrac12$ and $A=60^\circ$. Then $AI=\dfrac r{\sin30^\circ}=2r=11$, so $r=\tfrac{11}2$. The side $a=2R\sin A=13\sqrt3$. The tangent length from $A$ is $s-a=r\cot30^\circ=\tfrac{11\sqrt3}2$, so $s=\tfrac{37\sqrt3}2$ and $b+c=2s-a=24\sqrt3$. The law of cosines with $A=60^\circ$ gives
 $$a^2=(b+c)^2-3bc,$$
 $$507=1728-3bc,\qquad bc=407.$$
 So $b^2+c^2=1728-814=914$ and $a^2+b^2+c^2=1421$. With the circumcenter at $0$, $h=a+b+c$ as in {{ref:orth}}, and the computation of Section 3 gives
-$$OH^2=9R^2-(a^2+b^2+c^2)=1521-1421=100.$$
+$$\begin{aligned}OH^2&=9R^2-(a^2+b^2+c^2)\\&=1521-1421=100.\end{aligned}$$
 So $OH=\boxed{10}$ ({{ref:fig:hcmimc22}}).
 
 {{fig:hcmimc22}}`
@@ -1104,7 +1074,7 @@ So $OH=\boxed{10}$ ({{ref:fig:hcmimc22}}).
       kind: "practice",
       slug: "2009-aime-ii-13",
       answer: "672",
-      hints: [String.raw`Complete the semicircle to a circle. The points $A$, $C_1,\dots,C_6$, $B$ and their mirror images are the vertices of a regular $14$-gon.`, String.raw`Write each chord as $2|1-\zeta^k|$ with $\zeta=e^{i\pi/7}$.`],
+      hints: [String.raw`On the full circle, the points $A$, $C_1,\dots,C_6$, $B$ and their mirror images are the vertices of a regular $14$-gon.`, String.raw`Each chord is $2|1-\zeta^k|$ with $\zeta=e^{i\pi/7}$. Which product of factors $1-\zeta^k$ is known?`],
       solution: String.raw`Put the center at $0$ with $A=2$, $B=-2$ and $C_k=2\zeta^k$, where $\zeta=e^{i\pi/7}$ is a primitive $14$th root of unity. Then
 $$AC_k=2|1-\zeta^k|,$$
 $$BC_k=2|1+\zeta^k|=2|1-\zeta^{k+7}|.$$
@@ -1136,7 +1106,7 @@ after $bc\cos A=\tfrac{b^2+c^2-a^2}2$ and $bc\sin A=2K$. Here $a^2+b^2+c^2=50$ a
       kind: "practice",
       slug: "2022-hmmt-february-algebra-and-number-theory-7",
       answer: "1152",
-      hints: [String.raw`Write the vertices as $z_j=re^{i\theta}\zeta^j$ with $\zeta=e^{2\pi i/5}$, and expand $x_j^k$ and $y_j^k$ with $x=\tfrac{z+\bar z}2$, $y=\tfrac{z-\bar z}{2i}$.`, String.raw`By {{ref:cancel}} a term $z^m\bar z^{\,k-m}$ survives the sum over $j$ only when $5\mid 2m-k$.`],
+      hints: [String.raw`The vertices are $z_j=re^{i\theta}\zeta^j$ with $\zeta=e^{2\pi i/5}$, and $x=\tfrac{z+\bar z}2$, $y=\tfrac{z-\bar z}{2i}$. Which terms of $x_j^k$ and $y_j^k$ survive the sum over $j$?`, String.raw`By {{ref:cancel}} a term $z^m\bar z^{\,k-m}$ survives the sum over $j$ only when $5\mid 2m-k$.`],
       solution: String.raw`Write $z_j=re^{i\theta}\zeta^j$ with $\zeta=e^{2\pi i/5}$. Expanding,
 $$\sum_jx_j^k=2^{-k}\sum_m\binom km\sum_jz_j^m\bar z_j^{\,k-m},$$
 $$\begin{aligned}\sum_jy_j^k={}&(2i)^{-k}\sum_m\binom km(-1)^{k-m}\\&\cdot\sum_jz_j^m\bar z_j^{\,k-m}.\end{aligned}$$
@@ -1152,7 +1122,7 @@ The values are $k=1,2,3,4,6,8$, with product $\boxed{1152}$.`
       kind: "practice",
       slug: "2012-aime-ii-13",
       answer: "677",
-      hints: [String.raw`Put $A=0$. A triangle congruent to $ABC$ with vertex $A$ has its other vertices at $d$ and $d\omega^{\pm1}$, where $\omega=e^{i\pi/3}$.`, String.raw`The two points $D_1$, $D_2$ are mirror images in line $AB$.`],
+      hints: [String.raw`With $A=0$, a triangle congruent to $ABC$ with vertex $A$ has its other vertices at $d$ and $d\omega^{\pm1}$, where $\omega=e^{i\pi/3}$.`, String.raw`The two points $D_1$, $D_2$ are mirror images in line $AB$.`],
       solution: String.raw`Let $s^2=111$. Put $A=0$, $B=s$ and $C=s\omega$ with $\omega=e^{i\pi/3}$. A triangle $ADE$ congruent to $ABC$ is equilateral with $AD=s$, so $E=d\omega$ or $E=d\bar\omega$.
 
 For $E=d\omega$, $CE=|d\omega-s\omega|=|d-s|=BD=\sqrt{11}$, so $CE^2=11$.

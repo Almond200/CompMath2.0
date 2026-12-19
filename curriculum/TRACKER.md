@@ -122,7 +122,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Geometry III — Advanced Geometric Problem Solving
 
-[Volume file](books/geometry-3/README.md) · 12 chapters · 81 concept sections
+[Volume file](books/geometry-3/README.md) · 12 chapters · 81 concept sections · **All 12 chapters written (2026-12-19), with front and back matter and the Geometry III Review ([packet](packets/G3-review.md), 24 problems). Batch 24 ([plan](batches/B24-geometry-iii-constructions.md)); the accuracy review of every chapter is done (2026-12-19: hints cut back to §14, 32 phone displays reset, no key changed). Preview only.**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
@@ -136,8 +136,8 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 | [G3.8](books/geometry-3/G3.08-complex-geometry.md) | Complex Geometry | Proposed | 6 | S4 | [packet](packets/G3.8.md) · written by Claude 2026-12-18 from the six-section plan · 56 figures, 53 verified values · all 28 archive keys agree · [CR-11 review](G3-ARCHITECTURE.md) |
 | [G3.9](books/geometry-3/G3.09-inversion-and-selected-advanced-circle-transformations.md) | Inversion and Selected Advanced Circle Transformations | Proposed | 6 | S4 | [packet](packets/G3.9.md) · written by Claude 2026-12-19 from the six-section plan · 49 figures, 47 verified values · all archive keys agree · Descartes' relation proved · [CR-11 review](G3-ARCHITECTURE.md) |
 | [G3.10](books/geometry-3/G3.10-geometric-optimization-and-inequalities.md) | Geometric Optimization and Inequalities | Proposed | 9 | S4 | [packet](packets/G3.10.md) · written by Claude 2026-12-19 from the nine-section plan · 71 figures, 63 verified values · 2011 SMT Geometry 10 key corrected · support, contacts and attainability · [CR-11 review](G3-ARCHITECTURE.md) |
-| [G3.11](books/geometry-3/G3.11-advanced-solid-geometry-and-spatial-reasoning.md) | Advanced Solid Geometry and Spatial Reasoning | Proposed | 8 | S0 | Gram feasibility and prismatoid volume · [CR-11 review](G3-ARCHITECTURE.md) |
-| [G3.12](books/geometry-3/G3.12-geometric-synthesis.md) | Geometric Synthesis | Proposed | 4 | S0 | Unlabeled cross-chapter synthesis · [CR-11 review](G3-ARCHITECTURE.md) |
+| [G3.11](books/geometry-3/G3.11-advanced-solid-geometry-and-spatial-reasoning.md) | Advanced Solid Geometry and Spatial Reasoning | Proposed | 8 | S4 | [packet](packets/G3.11.md) · written by Claude 2026-12-19 from the eight-section plan · 65 figures, 62 verified values · Gram feasibility, the box, prismatoids and supporting planes · [CR-11 review](G3-ARCHITECTURE.md) |
+| [G3.12](books/geometry-3/G3.12-geometric-synthesis.md) | Geometric Synthesis | Proposed | 4 | S4 | [packet](packets/G3.12.md) · written by Claude 2026-12-19 from the four-section plan · 61 figures, 59 verified values · the two-pedal theorem, the balance in space, stalled routes and recovered cases, a logged timed set · one key corrected (`2025-hmmt-february-geometry-10`) · [CR-11 review](G3-ARCHITECTURE.md) |
 
 ## Number Theory I — Integers, Divisibility and Remainders
 
@@ -175,11 +175,11 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Number Theory III — Advanced Number-Theoretic Problem Solving
 
-[Volume file](books/number-theory-3/README.md) · 9 chapters · 50 concept sections
+[Volume file](books/number-theory-3/README.md) · 9 chapters · 50 concept sections · **Being written by Claude from 2026-12-19 (Batch 26, [plan](batches/B26-number-theory-iii.md)): N3.1 written. Preview only.**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
-| [N3.1](books/number-theory-3/N3.01-strategic-modular-arithmetic-and-simultaneous-constraints.md) | Strategic Modular Arithmetic and Simultaneous Constraints | Proposed | 5 | S2 (part) | Audit refinement 6; Pilot C (N3.1.1, N3.4.1) written |
+| [N3.1](books/number-theory-3/N3.01-strategic-modular-arithmetic-and-simultaneous-constraints.md) | Strategic Modular Arithmetic and Simultaneous Constraints | Proposed | 5 | S4 | [Packet](packets/N3.1.md) · Written and checked in preview (2026-12-19). |
 | [N3.2](books/number-theory-3/N3.02-orders-power-towers-and-periodic-residues.md) | Orders, Power Towers and Periodic Residues | Proposed | 6 | S0 | 1 second-pass extension |
 | [N3.3](books/number-theory-3/N3.03-prime-valuations-factorials-and-exponent-lifting.md) | Prime Valuations, Factorials and Exponent Lifting | Proposed | 6 | S0 | 1 second-pass extension |
 | [N3.4](books/number-theory-3/N3.04-arithmetic-functions-divisor-sums-and-multiplicative-structure.md) | Arithmetic Functions, Divisor Sums and Multiplicative Structure | Proposed | 5 | S2 (part) | Audit refinement 6; Pilot C (N3.1.1, N3.4.1) written |

@@ -447,14 +447,12 @@ So $AD/BC=\boxed{\tfrac89}$. The positions of the circles and the angle between 
       problem: String.raw`Inversion with pole at the origin and radius $5$ sends $P=(6,8)$ to $P'$. Find $PP'$.
 
 {{fig:ray}}`,
-      hints: [String.raw`$OP=10$, and $P'$ is on segment $OP$.`],
       solution: String.raw`$OP=10$, so $OP'=\tfrac{25}{10}=\tfrac52$ on the same ray, and $P'=\left(\tfrac32,2\right)$. Then $PP'=10-\tfrac52=\boxed{\tfrac{15}2}$ ({{ref:fig:ray}}).`
     },
     "p-ahsme83": {
       kind: "practice",
       slug: "1983-ahsme-17",
       answer: "C",
-      hints: [String.raw`Write $\dfrac1F=\dfrac{\bar F}{|F|^2}$ and use {{ref:c-recip}}.`],
       solution: String.raw`By {{ref:c-recip}}, $1/F$ is the inverse of $F$ in the unit circle, reflected in the real axis. The point $F$ is outside the unit circle in the first quadrant. Its inverse is inside the circle in the first quadrant, and the reflection puts it inside the circle in the fourth quadrant. The only marked point there is $C$, choice $\boxed{\text{(C)}}$.`
     },
     "p-tri": {
@@ -463,7 +461,6 @@ So $AD/BC=\boxed{\tfrac89}$. The positions of the circles and the angle between 
       problem: String.raw`Inversion with pole $O$ and radius $6$. Points $P$ and $Q$ have $OP=4$, $OQ=6$ and $\angle POQ=60^\circ$. Find $P'Q'$.
 
 {{fig:tri}}`,
-      hints: [String.raw`Find $PQ$ by the law of cosines, then use {{ref:distance}}.`],
       solution: String.raw`In {{ref:fig:tri}}, the law of cosines gives $PQ^2=16+36-24=28$, so $PQ=2\sqrt7$. By {{ref:distance}},
 $$P'Q'=\frac{36\cdot2\sqrt7}{4\cdot6}=\boxed{3\sqrt7}.$$
 Check: $OP'=9$ and $OQ'=6$ with the same $60^\circ$ angle, and $81+36-54=63=(3\sqrt7)^2$.`
@@ -474,7 +471,6 @@ Check: $OP'=9$ and $OQ'=6$ with the same $60^\circ$ angle, and $81+36-54=63=(3\s
       problem: String.raw`Inversion with pole $O$ and radius $6$. The pole lies on segment $PQ$ with $OP=2$ and $OQ=3$. Find $P'Q'$.
 
 {{fig:opp}}`,
-      hints: [String.raw`$P$ and $Q$ are on opposite rays, so their images are too.`],
       solution: String.raw`In {{ref:fig:opp}}, $OP'=18$ and $OQ'=12$ on opposite rays, so $P'Q'=\boxed{30}$. The formula of {{ref:distance}} agrees: $\dfrac{36\cdot5}{2\cdot3}=30$.`
     },
     "c-center": {
@@ -528,7 +524,6 @@ The point itself is $X=\tfrac{16}5\left(\tfrac12,\tfrac14\right)=\left(\tfrac85,
       problem: String.raw`Inversion with pole at the origin and radius $2$. Find the radius of the image of the circle with center $(3,4)$ and radius $1$.
 
 {{fig:circimg}}`,
-      hints: [String.raw`The power of the origin is $25-1$.`],
       solution: String.raw`In {{ref:fig:circimg}} the power is $d=24$, so by {{ref:images}} the image radius is $\dfrac{4\cdot1}{24}=\boxed{\tfrac16}$. Check along the line through the origin and $(3,4)$: the circle meets it at distances $4$ and $6$, whose images are at distances $1$ and $\tfrac23$, and half the difference is $\tfrac16$.`
     },
     "p-lineimg": {
@@ -537,7 +532,6 @@ The point itself is $X=\tfrac{16}5\left(\tfrac12,\tfrac14\right)=\left(\tfrac85,
       problem: String.raw`Inversion with pole at the origin and radius $2$. Find the area of the region bounded by the image of the line $x=4$.
 
 {{fig:lineimgp}}`,
-      hints: [String.raw`The image is a circle through the origin. What is its diameter?`],
       solution: String.raw`In {{ref:fig:lineimgp}} the line is at distance $4$ from the pole, so by {{ref:images}} its image is a circle through the origin with diameter $\tfrac44=1$. Its area is $\pi\left(\tfrac12\right)^2=\boxed{\tfrac\pi4}$.`
     },
     "p-inside": {
@@ -546,7 +540,6 @@ The point itself is $X=\tfrac{16}5\left(\tfrac12,\tfrac14\right)=\left(\tfrac85,
       problem: String.raw`Let $D$ be the closed disk $|z-1|\le3$ with the point $0$ removed. Inversion with pole $0$ and radius $4$ sends $D$ to a region $E$. Find the distance from $0$ to the nearest point of $E$.
 
 {{fig:inside}}`,
-      hints: [String.raw`The pole is inside the circle, so the power is negative.`, String.raw`Find the image circle, then decide which side of it $E$ is.`],
       solution: String.raw`The pole is inside the disk ({{ref:fig:inside}}), and its power is $1-9=-8$. By {{ref:images}} the image circle has center $\tfrac{16}{-8}=-2$ and radius $\tfrac{16\cdot3}8=6$. By {{ref:sides}} the inside of the original circle goes to the outside of the image, so $E$ is the set of points with $|w+2|\ge6$. The pole is inside that circle, and the nearest point of $E$ is $w=4$, at distance $\boxed{4}$.
 
 Check directly: $|w|=16/|z|$, and the largest $|z|$ on the disk is $4$, at $z=4$.`
@@ -557,7 +550,6 @@ Check directly: $|w|=16/|z|$, and the largest $|z|$ on the disk is $4$, at $z=4$
       problem: String.raw`The circles $x^2+y^2=6x$ and $x^2+y^2=8y$ meet at the origin $O$ and at a second point $X$. Find $OX$.
 
 {{fig:twocirc}}`,
-      hints: [String.raw`Invert in the unit circle centered at $O$, as in {{ref:e-pilot}}.`],
       solution: String.raw`In {{ref:fig:twocirc}}, inversion in the unit circle sends the circles to the lines $x=\tfrac16$ and $y=\tfrac18$, which meet at $X'=\left(\tfrac16,\tfrac18\right)$. Then
 $$OX'=\sqrt{\tfrac1{36}+\tfrac1{64}}=\tfrac{10}{48}=\tfrac5{24},$$
 so $OX=\boxed{\tfrac{24}5}$.`
@@ -621,7 +613,6 @@ so $k=9$ or $k=1$. The radii are $\tfrac19$, for the pipe in the gap, and $1$, f
       kind: "practice",
       slug: "2016-duke-math-meet-individual-4",
       answer: "31",
-      hints: [String.raw`Use the formula of {{ref:e-amc25}} with curvatures $\tfrac17$, $\tfrac17$, $\tfrac1{18}$.`, String.raw`Mutually externally tangent means the fourth curvature is positive.`],
       solution: String.raw`The curvatures are $\tfrac17$, $\tfrac17$, $\tfrac1{18}$, with sum $\tfrac{43}{126}$ and
 $$\tfrac1{49}+\tfrac2{126}=\tfrac{16}{441}.$$
 So $k=\tfrac{43}{126}\pm2\cdot\tfrac4{21}=\tfrac{43\pm48}{126}$. External tangency needs the positive root $\tfrac{91}{126}=\tfrac{13}{18}$, so $r=\tfrac{18}{13}$ and $m+n=\boxed{31}$ ({{ref:fig:duke}}). The negative root is the circle around all three.
@@ -632,7 +623,6 @@ So $k=\tfrac{43}{126}\pm2\cdot\tfrac4{21}=\tfrac{43\pm48}{126}$. External tangen
       kind: "practice",
       slug: "1999-lehigh-math-contest-40",
       answer: "12/13",
-      hints: [String.raw`The enclosing circle has curvature $-\tfrac14$.`],
       solution: String.raw`The curvatures are $-\tfrac14$, $1$, $\tfrac13$. Their sum is $\tfrac{13}{12}$, and
 $$-\tfrac14+\tfrac13-\tfrac1{12}=0,$$
 so the formula of {{ref:e-amc25}} has a double root $k=\tfrac{13}{12}$. The radius is $\boxed{\tfrac{12}{13}}$. The double root matches the picture: the circles of radii $1$ and $3$ fill a diameter, and the two circles in the gaps on either side are mirror images ({{ref:fig:lehigh99}}).
@@ -643,7 +633,6 @@ so the formula of {{ref:e-amc25}} has a double root $k=\tfrac{13}{12}$. The radi
       kind: "practice",
       slug: "2020-smt-geometry-10",
       answer: "6",
-      hints: [String.raw`Scale by $138$: the curvatures become $6$, $3$, $2$.`],
       solution: String.raw`Multiply all curvatures by $138$, which scales the figure by $\tfrac1{138}$. The curvatures $\tfrac1{23}$, $\tfrac1{46}$, $\tfrac1{69}$ become $6$, $3$, $2$, with sum $11$ and $18+6+12=36$. The circle in the gap has scaled curvature $11+2\cdot6=23$, so its curvature is $\tfrac{23}{138}=\tfrac16$ and its radius is $\boxed{6}$.`
     },
     "p-pappus": {
@@ -652,7 +641,6 @@ so the formula of {{ref:e-amc25}} has a double root $k=\tfrac{13}{12}$. The radi
       problem: String.raw`Circles $\Gamma$ and $\gamma$ of radii $3$ and $1$ touch internally at $T$. The circle $\omega_0$ lies inside $\Gamma$ and outside $\gamma$, touches both, and has its center on the line through their centers. Circles $\omega_1$ and $\omega_2$ continue the chain: each lies inside $\Gamma$ and outside $\gamma$, touches both and the previous circle, and the three circles are different. Find the radius of $\omega_2$.
 
 {{fig:pappus}}`,
-      hints: [String.raw`Invert at $T$ with radius $1$, as in {{ref:e-mmaths18}}.`, String.raw`The image strip is $\tfrac16<x<\tfrac12$.`],
       solution: String.raw`Put $T$ at the origin with the centers on the positive $x$-axis, as in {{ref:fig:pappus}}, and invert with radius $1$. Then $\Gamma$ becomes $x=\tfrac16$ and $\gamma$ becomes $x=\tfrac12$. Each image circle has radius $s=\tfrac16$ and center on $x=\tfrac13$. The circle $\omega_0$ meets the axis at $2$ and $6$, whose images $\tfrac12$ and $\tfrac16$ show that $\omega_0'$ has center $\left(\tfrac13,0\right)$. So $\omega_n'$ has center $\left(\tfrac13,\tfrac n3\right)$, the power of $T$ is
 $$\frac19+\frac{n^2}9-\frac1{36}=\frac{4n^2+3}{36},$$
 and the radius of $\omega_n$ is $\dfrac{1/6}{(4n^2+3)/36}=\dfrac6{4n^2+3}$. For $n=2$ it is $\boxed{\tfrac6{19}}$.`
@@ -691,7 +679,6 @@ Heron's formula with $s=42$ gives area $\sqrt{42\cdot8\cdot27\cdot7}=252$, so $A
       problem: String.raw`A point $A$ is at distance $10$ from the center of a circle $\omega$ of radius $8$. The inversion with pole $A$ that maps $\omega$ to itself is used. A line through $A$ meets $\omega$ at $B$ and $C$ with $AB=4$. Find $AC$.
 
 {{fig:swap}}`,
-      hints: [String.raw`The radius of that inversion is the square root of the power of $A$.`],
       solution: String.raw`In {{ref:fig:swap}} the power of $A$ is $100-64=36$, so by {{ref:selfmap}} the inversion has radius $6$ and swaps $B$ and $C$. So $AC=\tfrac{36}4=\boxed{9}$.`
     },
     "p-negpow": {
@@ -700,7 +687,6 @@ Heron's formula with $s=42$ gives area $\sqrt{42\cdot8\cdot27\cdot7}=252$, so $A
       problem: String.raw`A point $O$ is at distance $3$ from the center of a circle $\omega$ of radius $5$. A chord of $\omega$ through $O$ is split by $O$ into two pieces, one of length $2$. Use the inversion of negative power that maps $\omega$ to itself to find the length of the other piece.
 
 {{fig:negpow}}`,
-      hints: [String.raw`The power of $O$ is $9-25$.`],
       solution: String.raw`In {{ref:fig:negpow}} the power of $O$ is $9-25=-16$. By {{ref:selfmap}}, inversion of radius $4$ followed by the half-turn about $O$ maps $\omega$ to itself and swaps the two ends of each chord through $O$. So the other piece has length $\tfrac{16}2=\boxed{8}$.`
     },
     "p-angle": {
@@ -709,7 +695,6 @@ Heron's formula with $s=42$ gives area $\sqrt{42\cdot8\cdot27\cdot7}=252$, so $A
       problem: String.raw`Two circles each touch both sides of a right angle with vertex $A$. One touches the sides at distance $4$ from $A$, and the other at distance $9$. The circles meet at $X$ and $Y$. Find $AX$.
 
 {{fig:angle}}`,
-      hints: [String.raw`Which inversion with pole $A$ swaps the two circles?`, String.raw`$X$ and $Y$ are symmetric in the bisector of the angle.`],
       solution: String.raw`Invert with pole $A$ and radius $6$ ({{ref:fig:angle}}). The sides of the angle are lines through $A$, so they are kept, and the points at distance $4$ go to the points at distance $9$. The image of the first circle touches both sides at distance $9$ by {{ref:contact}}, so it is the second circle, and the inversion swaps the two circles.
 
 So it maps $\{X,Y\}$ to itself. Both circles have their centers on the bisector, so $X$ and $Y$ are mirror images in it and lie on different rays from $A$. So each is fixed, and $AX=\boxed{6}$.
@@ -765,7 +750,6 @@ and $BP=\boxed{\sqrt{21}}$.
       kind: "practice",
       slug: "2017-cmimc-geometry-5",
       answer: "8/17",
-      hints: [String.raw`Write $AB^2$, $AC^2$ and $BC^2$ in terms of the radii $r_B$ and $r_C$.`, String.raw`Compare $AB^2+AC^2-BC^2$ with the law of cosines.`],
       solution: String.raw`The tangent from $A$ gives $AB^2=49+r_B^2$ and $AC^2=121+r_C^2$. Orthogonality gives $BC^2=r_B^2+r_C^2$ by {{ref:orth}}. So
 $$2\,AB\cdot AC\cos A=AB^2+AC^2-BC^2=170.$$
 The area gives $AB\cdot AC\sin A=40$. Dividing, $\tan A=\tfrac{80}{170}=\boxed{\tfrac8{17}}$ ({{ref:fig:cmimc17}}).
@@ -776,7 +760,6 @@ The area gives $AB\cdot AC\sin A=40$. Dividing, $\tan A=\tfrac{80}{170}=\boxed{\
       kind: "practice",
       slug: "2022-pumac-division-a-geometry-1",
       answer: "1349",
-      hints: [String.raw`Write $a=2022$. If $\Omega$ has center $(h,0)$ and radius $\rho$, orthogonality says $h^2=3a^2+\rho^2$.`],
       solution: String.raw`Write $a=2022$, so $\Gamma$ has radius $a\sqrt3$ and $A=(3a,0)$. Let $\Omega$ have center $M=(h,0)$ and radius $\rho=|3a-h|$. By {{ref:orth}}, $h^2=3a^2+\rho^2=3a^2+(3a-h)^2$, so $h=2a$ and $\rho=a$.
 
 In triangle $OPM$ the angle at $P$ is right, $OM=2a$ and $PM=a$, so $\angle OMP=60^\circ$ and the arc from $P$ to $A$ on $\Omega$ subtends $120^\circ$ at $M$ ({{ref:fig:pumac22a1}}). Its length is $\tfrac{2\pi}3a=1348\pi$, so $m+n=\boxed{1349}$.
@@ -789,7 +772,6 @@ In triangle $OPM$ the angle at $P$ is right, $OM=2a$ and $PM=a$, so $\angle OMP=
       problem: String.raw`A regular heptagon $ABCDEFG$ has side $1$. Find $\dfrac{AC\cdot AD}{AC+AD}$.
 
 {{fig:heptagon}}`,
-      hints: [String.raw`Apply Ptolemy's theorem to the cyclic quadrilateral $ACDE$.`, String.raw`$AE=AD$ and $CE=AC$.`],
       solution: String.raw`Let $b=AC$ and $c=AD$ ({{ref:fig:heptagon}}). In the quadrilateral $ACDE$ the sides are $AC=b$, $CD=1$, $DE=1$ and $EA=c$, and the diagonals are $AD=c$ and $CE=b$. Ptolemy's theorem gives
 $$bc=b+c,$$
 so $\dfrac{bc}{b+c}=\boxed{1}$. Equivalently, $\dfrac1{AC}+\dfrac1{AD}=\dfrac1{AB}$.`
@@ -839,7 +821,6 @@ $$r=\frac{4R\rho(R-\rho)}{(R+\rho)^2}.$$
       problem: String.raw`Circles of radii $3$ and $1$ touch internally. Find the radius of a circle that touches the larger circle from inside, the smaller circle from outside, and the line through their centers.
 
 {{fig:ret1}}`,
-      hints: [String.raw`Follow {{ref:e-arb}}: the image lines are $x=\tfrac16$ and $x=\tfrac12$.`],
       solution: String.raw`With pole at the contact point of {{ref:fig:ret1}} and radius $1$, the image strip is $\tfrac16<x<\tfrac12$, so the image circle has radius $\tfrac16$ and center $\left(\tfrac13,\tfrac16\right)$. The power of the pole is $\tfrac19$, so the radius is $\dfrac{1/6}{1/9}=\boxed{\tfrac32}$. The formula of {{ref:e-arb}} gives $\tfrac{4\cdot3\cdot1\cdot2}{16}$, the same.`
     },
     "p-ret2": {
@@ -848,7 +829,6 @@ $$r=\frac{4R\rho(R-\rho)}{(R+\rho)^2}.$$
       problem: String.raw`Take $\Gamma$, $\gamma$ and $\omega$ as in {{ref:e-arb}}. A circle $\omega_2$, different from $\omega$ and on the same side of the line of centers, touches $\Gamma$ from inside, $\gamma$ from outside, and $\omega$ from outside. Find its radius.
 
 {{fig:ret2}}`,
-      hints: [String.raw`In the image, $\omega_2'$ sits on top of $\omega'$ in the same strip.`],
       solution: String.raw`In the image of {{ref:e-arb}}, the circle $\omega_2$ of {{ref:fig:ret2}} becomes a circle $\omega_2'$ of radius $\tfrac3{16}$ and touches $\omega'$, so its center is $\left(\tfrac5{16},\tfrac9{16}\right)$. The other position, $\left(\tfrac5{16},-\tfrac3{16}\right)$, is the mirror image of $\omega$ on the other side of the line. The power of $T$ is
 $$\frac{25}{256}+\frac{81}{256}-\frac9{256}=\frac{97}{256},$$
 so the radius of $\omega_2$ is $\dfrac{3/16}{97/256}=\boxed{\tfrac{48}{97}}$.`
@@ -859,7 +839,6 @@ so the radius of $\omega_2$ is $\dfrac{3/16}{97/256}=\boxed{\tfrac{48}{97}}$.`
       problem: String.raw`Inversion with pole $O$ and radius $15$. Points $P$ and $Q$ have $OP=3$, $OQ=5$ and $PQ=7$. Find $P'Q'$.
 
 {{fig:rdist}}`,
-      hints: [String.raw`Use {{ref:distance}}.`],
       solution: String.raw`For {{ref:fig:rdist}}, {{ref:distance}} gives $P'Q'=\dfrac{225\cdot7}{3\cdot5}=\boxed{105}$.`
     },
     "r-line": {
@@ -868,7 +847,6 @@ so the radius of $\omega_2$ is $\dfrac{3/16}{97/256}=\boxed{\tfrac{48}{97}}$.`
       problem: String.raw`Inversion with radius $6$. A line is at distance $3$ from the pole. Find the radius of its image.
 
 {{fig:rline}}`,
-      hints: [String.raw`The image is a circle through the pole.`],
       solution: String.raw`For {{ref:fig:rline}}, {{ref:images}} gives a circle through the pole with diameter $\tfrac{36}3=12$, so its radius is $\boxed{6}$.`
     },
     "r-circ": {
@@ -877,14 +855,12 @@ so the radius of $\omega_2$ is $\dfrac{3/16}{97/256}=\boxed{\tfrac{48}{97}}$.`
       problem: String.raw`Inversion with pole at the origin and radius $4$. Find the radius of the image of the circle with center $(0,6)$ and radius $2$.
 
 {{fig:rcirc}}`,
-      hints: [String.raw`The power of the origin is $36-4$.`],
       solution: String.raw`In {{ref:fig:rcirc}} the power is $32$, so the image radius is $\dfrac{16\cdot2}{32}=\boxed{1}$, with center $\tfrac{16}{32}(0,6)=(0,3)$. Check: the circle meets the $y$-axis at $4$ and $8$, whose images are $4$ and $2$.`
     },
     "r-outer": {
       kind: "practice",
       answer: "6",
       problem: String.raw`Circles of radii $1$, $2$ and $3$ touch each other externally. A fourth circle encloses all three and touches each of them. Find its radius.`,
-      hints: [String.raw`The enclosing circle has negative signed curvature.`],
       solution: String.raw`By {{ref:e-amc25}} the two roots are $\tfrac{23}6$ and $-\tfrac16$. The enclosing circle has the negative root, so its radius is $\boxed{6}$ ({{ref:fig:router}}).
 
 {{fig:router}}`
@@ -895,7 +871,6 @@ so the radius of $\omega_2$ is $\dfrac{3/16}{97/256}=\boxed{\tfrac{48}{97}}$.`
       problem: String.raw`Two orthogonal circles have radii $5$ and $12$. Find the length of their common chord.
 
 {{fig:rorth}}`,
-      hints: [String.raw`The radii to a crossing point are perpendicular.`],
       solution: String.raw`By {{ref:orth}} the radii to a crossing point $X$ are perpendicular, so the centers are $13$ apart ({{ref:fig:rorth}}). The common chord is perpendicular to the line of centers, and half of it is the altitude from $X$ in the right triangle with legs $5$ and $12$, which is $\tfrac{60}{13}$. The chord is $\boxed{\tfrac{120}{13}}$.`
     },
     "r-pent": {
@@ -904,7 +879,6 @@ so the radius of $\omega_2$ is $\dfrac{3/16}{97/256}=\boxed{\tfrac{48}{97}}$.`
       problem: String.raw`A regular pentagon has side $1$. Find the length of a diagonal.
 
 {{fig:rpent}}`,
-      hints: [String.raw`Apply Ptolemy's theorem to four of the vertices.`],
       solution: String.raw`Let $d$ be the diagonal ({{ref:fig:rpent}}). In the cyclic quadrilateral $ABCD$ the sides $AB$, $BC$, $CD$ are $1$, the side $AD$ is $d$, and both diagonals are $d$. Ptolemy's theorem gives $d^2=1+d$, so $d=\boxed{\tfrac{1+\sqrt5}2}$.`
     },
     "r-unit3": {
@@ -913,21 +887,19 @@ so the radius of $\omega_2$ is $\dfrac{3/16}{97/256}=\boxed{\tfrac{48}{97}}$.`
       problem: String.raw`Three circles of radius $1$ touch each other externally. Find the radius of the circle in the gap between them that touches all three.
 
 {{fig:runit3}}`,
-      hints: [String.raw`Use the formula of {{ref:e-amc25}}.`],
       solution: String.raw`For {{ref:fig:runit3}}, the curvature is $3+2\sqrt3$, so the radius is $\dfrac1{3+2\sqrt3}=\boxed{\dfrac{2\sqrt3-3}3}$. Check: the centers form an equilateral triangle of side $2$ whose center is $\tfrac2{\sqrt3}$ from each vertex, and $\tfrac2{\sqrt3}-1=\tfrac{2\sqrt3-3}3$.`
     },
     "r-ahsme65": {
       kind: "practice",
       slug: "1965-ahsme-39",
       answer: "B",
-      hints: [String.raw`The hole has curvature $-\tfrac23$, and the plugs have curvatures $1$ and $2$.`],
       solution: String.raw`The hole, of radius $\tfrac32$, encloses the others, so its curvature is $-\tfrac23$. The plugs have radii $1$ and $\tfrac12$, so curvatures $1$ and $2$. Then $-\tfrac23+2-\tfrac43=0$, so by the formula of {{ref:e-amc25}} the curvature of each gauge is $-\tfrac23+1+2=\tfrac73$. The two gauges are the double root, one on each side. The diameter is $\tfrac67\approx0.857$, choice $\boxed{\text{(B)}}$.`
     },
     "h-hmmt17": {
       kind: "practice",
       slug: "2017-hmmt-february-geometry-10",
       answer: "21/22",
-      hints: [String.raw`Invert in $\omega$. Where do the vertices go?`, String.raw`Triangle $IAC$ is similar to triangle $IC'A'$.`],
+      hints: [String.raw`Where does inversion in $\omega$ send the vertices?`, String.raw`Triangle $IAC$ is similar to triangle $IC'A'$.`],
       solution: String.raw`Let $\omega$ have radius $r$, and let it touch $AB$, $BC$, $CD$, $DA$ at $W$, $X$, $Y$, $Z$. Invert in $\omega$. The tangents from $A$ touch at $Z$ and $W$, and $IA$ is perpendicular to $ZW$ at its midpoint. In the right triangle $IAW$ that midpoint $A'$ satisfies $IA\cdot IA'=r^2$, so $A'$ is the image of $A$. In the same way the images $B'$, $C'$, $D'$ are the midpoints of $WX$, $XY$, $YZ$.
 
 These four midpoints form the Varignon parallelogram of $WXYZ$, so the diagonals $A'C'$ and $B'D'$ have a common midpoint $K$ ({{ref:fig:hmmt17}}).
@@ -960,7 +932,7 @@ The radius $341$ only guarantees that such a configuration exists.
       problem: String.raw`Circles $\Gamma$ and $\gamma$ touch internally at $T$, with $\gamma$ inside $\Gamma$. Circles $\omega_0$, $\omega_1$, $\omega_2$, $\omega_3$ lie inside $\Gamma$ and outside $\gamma$ and touch both. The center of $\omega_0$ is on the line of centers of $\Gamma$ and $\gamma$, each $\omega_{k+1}$ touches $\omega_k$, and the four circles are different. The circle $\omega_3$ has radius $r$, and its center is at distance $h$ from the line of centers. Find $h/r$.
 
 {{fig:hpappus}}`,
-      hints: [String.raw`Invert with pole $T$ and a radius chosen so that $\omega_3$ maps to itself.`, String.raw`The line of centers passes through $T$.`],
+      hints: [String.raw`Which inversion with pole $T$ maps $\omega_3$ to itself, and what do $\Gamma$ and $\gamma$ become?`, String.raw`The line of centers passes through $T$.`],
       solution: String.raw`The pole $T$ is outside $\omega_3$ ({{ref:fig:hpappus}}). By {{ref:selfmap}}, inversion with pole $T$ and radius the square root of the power of $T$ maps $\omega_3$ to itself. It sends $\Gamma$ and $\gamma$ to two parallel lines, both perpendicular to the line of centers, and $\omega_3$ touches both lines, so they are $2r$ apart.
 
 The chain becomes a chain of circles of radius $r$ between the lines, each touching the next, by {{ref:contact}}. The line of centers passes through $T$ and is kept, and $\omega_0$ is symmetric in it, so $\omega_0'$ has its center on that line. Each step moves the center by $2r$ along the strip, so the center of $\omega_3'=\omega_3$ is at distance $6r$ from the line. So $h/r=\boxed{6}$, whatever the two radii are. In general the $n$th circle of the chain has its center at height $2n$ times its radius.`
@@ -971,7 +943,7 @@ The chain becomes a chain of circles of radius $r$ between the lines, each touch
       problem: String.raw`A circle $\gamma$ of radius $1$ lies inside a circle $\Gamma$ of radius $9$. Six circles form a closed chain around $\gamma$: each touches $\Gamma$ from inside, $\gamma$ from outside, and its two neighbors in the chain, and the chain goes around once. Find the distance between the centers of $\Gamma$ and $\gamma$.
 
 {{fig:steiner}}`,
-      hints: [String.raw`For two circles define $\delta=\dfrac{d^2-R^2-r^2}{2Rr}$, where $d$ is the distance between the centers. Show that an inversion keeps $\delta$ when the pole has powers of the same sign with respect to both circles.`, String.raw`Invert at a limiting point of $\Gamma$ and $\gamma$ (G3.3.7) to make them concentric.`],
+      hints: [String.raw`For two circles define $\delta=\dfrac{d^2-R^2-r^2}{2Rr}$, where $d$ is the distance between the centers. An inversion keeps $\delta$ when the pole has powers of the same sign with respect to both circles.`, String.raw`Which inversion makes $\Gamma$ and $\gamma$ concentric (G3.3.7)?`],
       solution: String.raw`For circles with centers $c_1$, $c_2$, radii $r_1$, $r_2$ and powers $p_1$, $p_2$ of the pole $O=0$, the images have centers $k^2c_i/p_i$ and radii $k^2r_i/|p_i|$ by {{ref:images}}. Since $|c_i|^2=p_i+r_i^2$,
 $$\begin{aligned}\left|\frac{c_1}{p_1}-\frac{c_2}{p_2}\right|^2-\frac{r_1^2}{p_1^2}-\frac{r_2^2}{p_2^2}&=\frac1{p_1}+\frac1{p_2}-\frac{2\,c_1\cdot c_2}{p_1p_2}\\&=\frac{|c_1-c_2|^2-r_1^2-r_2^2}{p_1p_2}.\end{aligned}$$
 The factor $k^4$ cancels, and dividing by $2r_1r_2/|p_1p_2|$ shows that $\delta$ is kept when $p_1p_2>0$.
@@ -990,7 +962,7 @@ which gives $d^2=52$ and $d=\boxed{2\sqrt{13}}$. This is less than $9-1$, so $\g
       solution: String.raw`A circle tangent to both rays meets ray $AB$ only at its point of contact, so $\omega_1$ touches the rays at distance $10$ from $A$, and $\omega_2$ touches them at distance $14$. Inversion with pole $A$ and radius $\sqrt{140}$ keeps the two lines and sends the points at distance $10$ to the points at distance $14$, so by {{ref:contact}} it swaps $\omega_1$ and $\omega_2$. As in {{ref:e-pumac20}}, $X$ and $Y$ are on different rays from $A$, so both are fixed and $AX=AY=\sqrt{140}=2\sqrt{35}$ ({{ref:fig:pumac22}}).
 
 Now $\cos A=\dfrac{100+196-256}{280}=\dfrac17$, so $\cos\tfrac A2=\tfrac2{\sqrt7}$ and $\tan\tfrac A2=\tfrac{\sqrt3}2$. The center $O_1$ of $\omega_1$ is on the bisector with $AO_1=\tfrac{10}{\cos(A/2)}=5\sqrt7$, and its radius is $10\tan\tfrac A2=5\sqrt3$. The chord $XY$ is perpendicular to $AO_1$. If $\theta=\angle XAO_1$, the law of cosines in triangle $AXO_1$ gives
-$$140+175-2\sqrt{140}\cdot5\sqrt7\cos\theta=75,\qquad \cos\theta=\frac{12}{7\sqrt5}.$$
+$$\begin{gathered}140+175-2\sqrt{140}\cdot5\sqrt7\cos\theta=75,\\\cos\theta=\frac{12}{7\sqrt5}.\end{gathered}$$
 So $\sin^2\theta=\tfrac{101}{245}$ and $XY=2\sqrt{140}\sin\theta=4\sqrt{\tfrac{101}7}$. The perimeter is $4\sqrt{35}+4\sqrt{\tfrac{101}7}$, and its square is
 $$16\left(35+\frac{101}7+2\sqrt{505}\right)=\frac{5536+224\sqrt{505}}7.$$
 So $a+b+c+d=5536+224+505+7=\boxed{6272}$.

@@ -473,7 +473,7 @@ It is positive, so the point is outside all three circles and the tangents exist
       answer: "-8",
       q: String.raw`Circles centered at $(-1,1)$, $(5,1)$ and $(-1,4)$ have squared radii $16$, $4$ and $43$. The radical axis of the second and third circles is $y=2x+c$. Find $c$.`,
       solution: String.raw`The normalized powers are $p_1=x^2+y^2+2x-2y-14$, $p_2=x^2+y^2-10x-2y+22$ and $p_3=x^2+y^2+2x-8y-26$. Then $p_1-p_2=12x-36$ and $p_1-p_3=6y+12$, so
-$$p_2-p_3=(6y+12)-(12x-36)=6y-12x+48.$$
+$$\begin{aligned}p_2-p_3&=(6y+12)-(12x-36)\\&=6y-12x+48.\end{aligned}$$
 Setting it to zero gives $y=2x-8$. It passes through $(3,-2)$, where the other two axes $x=3$ and $y=-2$ meet.`
     },
     "e-hmmt24": {
@@ -670,7 +670,6 @@ So the axis crosses the line of centers strictly between the two circles, and th
       kind: "practice",
       answer: "1288",
       slug: "2019-pumac-division-a-geometry-4",
-      hints: [String.raw`For a point $Z$ on line $AX$, what can you say about $ZB^2-ZC^2$?`],
       solution: String.raw`The points $Z$ with a fixed value of $ZB^2-ZC^2$ form a line perpendicular to $BC$, by {{ref:axis}} with $B$ and $C$ as circles of radius zero. Line $AX$ is such a line ({{ref:fig:pumac4}}), so
 $$AB^2-AC^2=XB^2-XC^2=9-25=-16.$$
 The median formula gives $AB^2+AC^2=2AF^2+\tfrac12BC^2=494+18=512$. So $AB^2=248$ and $AC^2=264$, and $2c+3b=496+792=1288$.
@@ -716,7 +715,6 @@ The line through $Z$ and $I$ has slope $\tfrac72\big/\tfrac75=\tfrac52$. The alt
       kind: "practice",
       answer: "497",
       slug: "2020-pumac-division-a-geometry-5",
-      hints: [String.raw`Find $AF$ and $AE$, then compare the powers of $A$ with respect to the two circles.`],
       solution: String.raw`Mass points find the side divisions. From $BD=6$ and $DC=16$, the masses at $B$ and $C$ are in the ratio $8:3$, so $D$ has mass $11$. From $AK/KD=11/7$, $A$ has mass $7$. Then $AF/FB=8/7$ and $AE/EC=3/7$, so $AF=8$ and $AE=6$.
 
 The power of $A$ with respect to circle $BFK$ is $AF\cdot AB=120$, and with respect to circle $CEK$ it is $AE\cdot AC=120$. So $A$ lies on their radical axis $KL$, and $AK\cdot AL=120$ ({{ref:fig:pumac5}}).
@@ -746,7 +744,7 @@ Subtracting the first two gives $x=R/5$. Subtracting the third from the first gi
       kind: "practice",
       answer: "3sqrt(14)/2",
       slug: "2022-cmimc-geometry-division-1-6",
-      hints: [String.raw`$C$ lies on line $AB$. What does that say about $CP$ and $CQ$?`, String.raw`Show that $AB$ bisects angle $PAQ$, then use the center of $\Gamma_1$ to compare the angles of triangle $APQ$.`],
+      hints: [String.raw`$C$ lies on line $AB$. What does that say about $CP$ and $CQ$?`, String.raw`Why does $AB$ bisect angle $PAQ$? The center of $\Gamma_1$ lies on $\Gamma_2$: what does that say about the angles of triangle $APQ$?`],
       solution: String.raw`Line $AB$ is the radical axis, so $CP^2=CA\cdot CB=CQ^2$ and $CP=CQ$ ({{ref:fig:cmimc22}}). The tangent-chord angles give $\angle CPB=\angle PAB$ and $\angle CQB=\angle QAB$. Triangle $CPQ$ is isosceles, so these are equal and $AB$ bisects angle $PAQ$. The angle bisector theorem gives $AP:AQ=PB:BQ=3:2$.
 
 {{fig:cmimc22}}
@@ -759,7 +757,7 @@ The length of the bisector is given by $AB^2=AP\cdot AQ-PB\cdot BQ=\tfrac{75}{2}
       kind: "practice",
       answer: "18+2sqrt(21)",
       slug: "2018-cmimc-geometry-6",
-      hints: [String.raw`Compute the distance between the centers of $\omega_1$ and $\omega_2$ in two ways.`],
+      hints: [String.raw`The distance between the centers of $\omega_1$ and $\omega_2$ can be found in two ways.`],
       solution: String.raw`Let $\Gamma$ have center $O$ and radius $R$. In {{ref:fig:cmimc18}} the centers $K$ and $L$ of $\omega_1,\omega_2$ lie on the radii to $X$ and $Y$, with $OK=R-12$ and $OL=R-15$.
 
 {{fig:cmimc18}}
@@ -784,7 +782,6 @@ Setting this equal to $90$ gives $R^2=4(R-12)(R-15)$, that is, $R^2-36R+240=0$. 
       kind: "practice",
       answer: "5sqrt(11)",
       slug: "2014-smt-geometry-9",
-      hints: [String.raw`What does Ptolemy's theorem say about $BC+CD$?`],
       solution: String.raw`Let $AB=AD=3k$ and $BD=5k$. Ptolemy gives $6\cdot5k=3k(BC+CD)$, so $BC+CD=10$. Since $AB=AD$, the point $A$ is the midpoint of arc $BD$, and the diagonal $AC$ bisects angle $BCD$ ({{ref:fig:smt14}}). So
 $$[ABCD]=\tfrac12\cdot6\,(BC+CD)\sin\tfrac C2=30\sin\tfrac C2.$$
 The angle $C$ is supplementary to angle $BAD$, and the cosine law in triangle $ABD$ gives $\cos\angle BAD=-7/18$. So $\cos C=7/18$, $\sin^2\tfrac C2=\tfrac{11}{36}$, and the area is $5\sqrt{11}$. It does not depend on how $10$ is split between $BC$ and $CD$, so this is the maximum.
@@ -1004,7 +1001,7 @@ Subtracting, $c_1^2-c_2^2=8R$. Since $c_1^2-c_2^2=4\sqrt3\,(2c_1-4\sqrt3)$, this
       kind: "practice",
       answer: "32",
       slug: "2019-aime-i-13",
-      hints: [String.raw`Let line $CF$ meet line $AB$ at $G$. Compute the power of $G$ in three ways.`],
+      hints: [String.raw`Let line $CF$ meet line $AB$ at $G$. In how many ways can the power of $G$ be written?`],
       solution: String.raw`Let line $CF$ meet line $AB$ at $G$. Then $G$ is on the common chord, so $GA\cdot GD=GC\cdot GF=GB\cdot GE$ ({{ref:fig:aime19}}). These equal products give two pairs of similar triangles with vertex $G$: $GFD\sim GAC$ and $GFE\sim GBC$. So
 $$\frac{GF}{GA}=\frac{FD}{AC}=\frac13,\qquad\frac{GF}{GB}=\frac{FE}{BC}=\frac75,$$
 and $GA:GB=21:5$. The points are in the order $A,B,G$, so $GA-GB=4$, giving $GB=5/4$ and $GA=21/4$.
@@ -1017,7 +1014,7 @@ Stewart's theorem in triangle $AGC$ with $B$ on $AG$ gives $36\cdot\tfrac54+4\,G
       kind: "practice",
       answer: "169",
       slug: "2005-aime-ii-15",
-      hints: [String.raw`Add the two center distances. What curve do the centers lie on?`],
+      hints: [String.raw`What is the sum of the distances from such a center to the centers of $\omega_1$ and $\omega_2$? What curve do the centers lie on?`],
       solution: String.raw`The circles are $(x+5)^2+(y-12)^2=256$ and $(x-5)^2+(y-12)^2=16$, with radii $16$ and $4$. A circle of radius $\rho$ inside the first and outside the second has its center at distances $16-\rho$ and $4+\rho$ from the two centers. These add to $20$, so the center is on the ellipse with foci $(\pm5,12)$ and $a=10$, $b^2=75$ ({{ref:fig:aime05}}):
 $$\frac{x^2}{100}+\frac{(y-12)^2}{75}=1.$$
 
@@ -1029,7 +1026,7 @@ The origin is outside the ellipse, so the smallest positive slope of a line $y=a
       kind: "practice",
       answer: "D",
       slug: "2015-amc-12a-25",
-      hints: [String.raw`Write $s=1/\sqrt r$. How is the $s$ of a new circle related to its two neighbors?`],
+      hints: [String.raw`With $s=1/\sqrt r$, how is the $s$ of a new circle related to its two neighbors?`],
       solution: String.raw`Write $s(C)=1/\sqrt{r(C)}$. By the chain relation, a circle built between two consecutive circles has $s$ equal to the sum of their $s$ values. Let $T_k$ be the sum of $s$ over all circles in layers $L_0$ through $L_k$, and let $e=\tfrac1{70}+\tfrac1{73}$ be the sum for $L_0$.
 
 Every circle except the two ends of the row is counted in two of the new gaps, and the ends are counted once. So layer $L_k$ has sum $2T_{k-1}-e$, and $T_k=3T_{k-1}-e$. Starting from $T_0=e$, this gives $2e,5e,14e,41e,122e,365e$. So the answer is
