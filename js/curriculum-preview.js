@@ -22,34 +22,33 @@
   let kit = null, chapter = null, chapterKey = null, bound = false, labels = {}, pageOfRef = {}, names = {}, book = null, chap = null;
 
   // ---------- storage: one key, never overwritten if it cannot be read ----------
-  let prog = null, progOk = true, progWarned = false;
-  function progress() {
-    if (prog) return prog;
-    let v = null;
-    try { v = JSON.parse(localStorage.getItem(STORE) || "null"); } catch (e) { progOk = false; }
-    prog = v && typeof v === "object" ? v : { v: 1 };
-    ["read", "checks"].forEach(k => { if (!prog[k] || typeof prog[k] !== "object") prog[k] = {}; });
-    return prog;
+  // The matter index can also be loaded without a browser or its storage.
+  let store;
+  function records() {
+    return store || (store = root.TextbookProgress.open(STORE, (message, ms) => kit.toast(message, ms)));
   }
-  function save() {
-    // The stored record could not be read: it is kept as it is for recovery, and nothing new is
-    // written over it. Say so once, so a reader does not think new answers are being kept.
-    if (!progOk) { if (!progWarned && kit) { progWarned = true; kit.toast("Your saved textbook progress couldn't be read, so new answers in the textbooks aren't being saved. The old record is kept.", 8000); } return; }
-    try { localStorage.setItem(STORE, JSON.stringify(prog)); } catch (e) { if (kit) kit.storageFailed(); }
+  const progress = () => records().get();
+  const save = () => records().save();
+  let proofTimer;
+  function flushProofs() {
+    if (!proofTimer) return;
+    clearTimeout(proofTimer);
+    proofTimer = null;
+    save();
   }
-  // An import (Settings) replaces the stored value; read it afresh on the next render.
-  function reload() { prog = null; progOk = true; }
   // Reset textbook (owner, 2026-12-13): after the app's own confirmation, forget every answer,
   // hint and page read in one book, so its Continue button starts again from the beginning.
   // The contents page's "Show sections and examples" choice is a display setting and stays.
   function resetBook(b) {
     kit.confirm({ title: `Reset ${b.title}?`, text: "This removes all your answers, opened hints and reading progress in this textbook, and Continue goes back to the beginning. It can't be undone.", ok: "Reset", danger: true }).then(yes => {
       if (!yes) return;
-      reload();
-      const p = progress();
-      if (!progOk) { kit.toast("Your progress couldn't be read, so nothing was reset."); return; }
-      ["read", "checks"].forEach(k => Object.keys(p[k]).forEach(key => { if (key.startsWith(b.id + "/") || key.startsWith(b.id + "#")) delete p[k][key]; }));
-      save();
+      if (!records().save(p => {
+        for (const group of [p.read, p.checks]) {
+          for (const key of Object.keys(group)) {
+            if (key.startsWith(b.id + "/") || key.startsWith(b.id + "#")) delete group[key];
+          }
+        }
+      })) return;
       if (shown && location.hash === shown.hash) render(shown.$content, shown.hash, kit);
       kit.toast(`${esc(b.title)} is reset.`);
     });
@@ -772,7 +771,8 @@
     kit = appKit; shown = { $content, hash };
     ensureStyles();
     if (!bound) bind();
-    reload();
+    flushProofs();
+    records().refresh();
     const shelf = root.MATH_CURRICULUM_SHELF || { books: [] };
     // #/preview (the shelf), #/preview/<book> (its contents), #/preview/<book>/<chapter>[/<page>],
     // #/preview/<book>/front/<page> and #/preview/<book>/back/<page>.
@@ -1163,18 +1163,19 @@
       e.preventDefault(); check(inp.dataset.cpInput, art);
     });
     // A proof's text is kept as it is typed; Show Solution is available once it is not empty.
-    let proofTimer = 0;
+    root.addEventListener("pagehide", flushProofs);
+    root.addEventListener("hashchange", flushProofs);
+    document.addEventListener("visibilitychange", () => { if (document.hidden) flushProofs(); });
     document.addEventListener("input", e => {
       const box = e.target.closest && e.target.closest(".cp-root [data-cp-proof]"); if (!box) return;
       const id = box.dataset.cpProof, art = box.closest(".cp-root"), btn = art.querySelector(`[data-cp-show="${id}"]`);
       if (btn && !btn.classList.contains("is-open")) btn.disabled = !box.value.trim();
       box.style.height = "auto"; box.style.height = box.scrollHeight + "px";
+      const key = answerKey(id);
+      const checks = progress().checks;
+      checks[key] = { ...checks[key], a: box.value };
       clearTimeout(proofTimer);
-      proofTimer = setTimeout(() => {
-        const key = answerKey(id);
-        progress().checks[key] = Object.assign({}, progress().checks[key], { a: box.value });
-        save();
-      }, 300);
+      proofTimer = setTimeout(flushProofs, 300);
     });
     document.addEventListener("change", e => {
       const sel = e.target.closest && e.target.closest(".cp-root [data-cp-go]");
