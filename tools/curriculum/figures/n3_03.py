@@ -1,0 +1,97 @@
+#!/usr/bin/env python3
+"""Figures for number-theory-3/N3.3 (Prime Valuations, Factorials and Exponent Lifting): the subtraction
+121 - 022 in base 3 with its two borrows (row 16 of Pascal's triangle), and the tree of solutions of
+x^3 = 1 modulo 3, 9, 27 and 81. Each figure asserts what it shows.
+Output: js/data/curriculum/number-theory-3/n3.03-figures.js.
+
+usage: python3 tools/curriculum/figures/n3_03.py [--check]
+"""
+import json, math, sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from figlib import *  # noqa: F401,F403
+
+KEY = "number-theory-3/N3.3"
+OUT = Path(__file__).resolve().parents[3] / "js/data/curriculum/number-theory-3/n3.03-figures.js"
+FIGS = {}
+def keep(f): FIGS[f.name] = f.svg()
+
+def digits3(n, w=3):
+    return [n // 3 ** i % 3 for i in range(w)][::-1]
+
+# ---- borrow: 16 - 8 in base 3, two borrows, so v_3 C(16, 8) = 2 ----
+n, k = 16, 8
+N, K, D = digits3(n), digits3(k), digits3(n - k)
+assert N == [1, 2, 1] and K == [0, 2, 2] and D == [0, 2, 2]
+borrows, b = [], 0
+for j in range(3):                       # column j from the right
+    nj, kj = N[2 - j], K[2 - j]
+    out = 1 if kj + b > nj else 0
+    borrows.append(out); b = out
+assert borrows == [1, 1, 0] and b == 0                                   # borrows out of columns 0 and 1; none left
+v3 = 0; c = math.comb(n, k)
+while c % 3 == 0: c //= 3; v3 += 1
+assert v3 == sum(borrows) == 2
+f = Fig("borrow", "A subtraction in base 3 written in three columns: 1 2 1 minus 0 2 2 equals 0 2 2. Two arrows above the top row mark borrows: from the middle column into the right column, and from the left column into the middle column. A note says two borrows, so 9 divides 16 choose 8",
+        "Row $16$ in base $3$: $16-8$ is $121_3-022_3$. Column $0$ borrows, and so does column $1$, so $v_3\\binom{16}8=2$. Nothing is borrowed out of the top column, since $8\\le16$.",
+        (-0.6, 8.6, -0.4, 4.6), width=420)
+xs = [2.4, 3.9, 5.4]                      # left, middle, right column
+for x, d in zip(xs, N):
+    X, Y = f.X((x, 3.0)); f.free(X, Y + 7, str(d), size=22)
+for x, d in zip(xs, K):
+    X, Y = f.X((x, 2.0)); f.free(X, Y + 7, str(d), size=22)
+X, Y = f.X((1.3, 2.0)); f.free(X, Y + 7, "−", size=22)
+f.seg((1.1, 1.45), (6.1, 1.45), "given")
+for x, d in zip(xs, D):
+    X, Y = f.X((x, 0.8)); f.free(X, Y + 7, str(d), size=22)
+for j, out in enumerate(borrows):          # an arrow from the column that lends to the column that borrows
+    if out:
+        a, bb = xs[2 - j - 1], xs[2 - j]
+        f.arrow((a + 0.15, 3.75), (bb - 0.15, 3.75), "key")
+X, Y = f.X((4.65, 4.25)); f.free(X, Y + 5, "borrow", size=13)
+X, Y = f.X((3.15, 4.25)); f.free(X, Y + 5, "borrow", size=13)
+X, Y = f.X((7.3, 3.0)); f.free(X, Y + 5, "16", size=14)
+X, Y = f.X((7.3, 2.0)); f.free(X, Y + 5, "8", size=14)
+X, Y = f.X((7.3, 0.8)); f.free(X, Y + 5, "8", size=14)
+keep(f)
+
+# ---- tree: solutions of x^3 = 1 modulo 3, 9, 27, 81 ----
+levels = {3: [1], 9: [1, 4, 7], 27: [1, 10, 19], 81: [1, 28, 55]}
+for m, sols in levels.items():
+    assert [x for x in range(m) if pow(x, 3, m) == 1] == sols
+dead = {27: [4, 7], 81: [10, 19]}          # classes modulo m/3 whose lifts all fail modulo m
+for m, ds in dead.items():
+    for d in ds:
+        assert all(pow(d + t * (m // 3), 3, m) != 1 for t in range(3))
+        assert len({pow(d + t * (m // 3), 3, m) for t in range(3)}) == 1   # p | j: one cube for all three lifts
+f = Fig("tree", "A tree with four levels, labelled mod 3, mod 9, mod 27 and mod 81. The root 1 has three children 1, 4 and 7. Under mod 27, the child 1 has children 1, 10 and 19, while 4 and 7 have none and are crossed out. Under mod 81, the node 1 has children 1, 28 and 55, while 10 and 19 are crossed out",
+        "The solutions of $x^3\\equiv1$: one class at each level lifts to three, all of them solutions, and the other two classes die. Modulo $3^k$ there are always $3$ solutions for $k\\ge2$.",
+        (-0.4, 9.6, -0.6, 6.6), width=480)
+Y = {3: 6.0, 9: 4.2, 27: 2.4, 81: 0.6}
+pos = {(3, 1): (5.0, Y[3]), (9, 1): (3.2, Y[9]), (9, 4): (5.0, Y[9]), (9, 7): (6.8, Y[9]),
+       (27, 1): (1.7, Y[27]), (27, 10): (3.2, Y[27]), (27, 19): (4.7, Y[27]),
+       (81, 1): (0.5, Y[81]), (81, 28): (1.7, Y[81]), (81, 55): (2.9, Y[81])}
+edges = [((3, 1), (9, 1)), ((3, 1), (9, 4)), ((3, 1), (9, 7)),
+         ((9, 1), (27, 1)), ((9, 1), (27, 10)), ((9, 1), (27, 19)),
+         ((27, 1), (81, 1)), ((27, 1), (81, 28)), ((27, 1), (81, 55))]
+for (m1, a), (m2, c2) in edges:
+    assert c2 % m1 == a and m2 == 3 * m1
+    p, q = pos[(m1, a)], pos[(m2, c2)]
+    f.seg((p[0], p[1] - 0.3), (q[0], q[1] + 0.35), "key")
+for (m, x), p in pos.items():
+    X, Yp = f.X(p); f.free(X, Yp + 6, str(x), size=16)
+for m, ds in dead.items():
+    for d in ds:
+        p = pos[(m // 3, d)]
+        X, Yp = f.X((p[0], p[1] - 0.75)); f.free(X, Yp + 6, "×", size=18)
+for m, y in Y.items():
+    X, Yp = f.X((8.7, y)); f.free(X, Yp + 5, f"mod {m}", size=13)
+keep(f)
+
+js = ("// Generated by tools/curriculum/figures/n3_03.py; do not edit by hand.\n"
+      "window.MATH_CURRICULUM_FIGURES = window.MATH_CURRICULUM_FIGURES || {};\n"
+      f"window.MATH_CURRICULUM_FIGURES[\"{KEY}\"] = {json.dumps(FIGS, ensure_ascii=False, indent=1)};\n")
+if "--check" in sys.argv:
+    ok = OUT.exists() and OUT.read_text(encoding="utf-8") == js
+    print("figures", "up to date" if ok else "STALE"); sys.exit(0 if ok else 1)
+OUT.write_text(js, encoding="utf-8"); print(len(FIGS), "figures written")
