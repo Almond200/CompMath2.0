@@ -17,6 +17,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
+| Codex | Problem diagnostics and mistake follow-ups for all four 2018 SMT papers | `codex/problem-diagnostics-01` | 2026-12-19 | Done 2026-12-19. [Pull request for owner review](https://github.com/Almond200/CompMath2.0/pulls?q=is%3Apr+head%3Acodex%2Fproblem-diagnostics-01). |
 | Codex | Algebra III, A3.1–10 in order, front and back matter and volume review | `codex/algebra-iii-03` | 2026-12-17 | In progress, [A3.7 rewrite in review](https://github.com/Almond200/CompMath2.0/pulls?q=is%3Apr+head%3Acodex%2Falgebra-iii-03). |
 | Codex | Tier III prerequisite and assessment audit | `codex/tier-iii-core-audit` | 2026-12-15 | Done 2026-12-15. [Audit notes](curriculum/PROGRESSION.md#second-review-of-the-required-lessons) and [pull request](https://github.com/Almond200/CompMath2.0/pulls?q=is%3Apr+head%3Acodex%2Ftier-iii-core-audit). Drafting paused. |
 | Codex | Geometry III from G3.2 onward, including figures, verification and the volume review | No active drafting branch | 2026-12-14 | Stopped 2026-12-17: the owner handed Geometry III to Claude (row below). |

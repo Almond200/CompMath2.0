@@ -116,6 +116,7 @@ check('2025-chmmc-individual-10', '7', 'Incorrect');
 assert.match(notes['2025-chmmc-individual-10'], /accepting 7.*6/);
 assert.match(voided['2015-bmt-analysis-4'], /1 \+ 2a₄/);
 assert.match(voided['2016-bmt-analysis-6'], /no path/);
+assert.match(voided['2018-smt-general-25'], /nonzero-root.*zero.*published answer 3/);
 assert.match(voided['2016-bmt-geometry-10'], /return to the incircle/);
 const permutationOrder = '2013-bmt-discrete-math-10';
 const priorPractice = practice.create('Saved permutation order answer', 'Any', [permutationOrder]);
@@ -676,6 +677,8 @@ for (const [slug, correct, former] of [
   ['2013-smt-general-5', 'sqrt(720)', 'sqrt(125)'],
   ['2013-smt-geometry-9', 'sqrt(35/5184)', '35/72'],
   ['2013-smt-geometry-5', 'sqrt(3)/4', '3/4'],
+  ['2018-smt-geometry-1', 'sqrt(20)', 'sqrt(25)'],
+  ['2018-smt-geometry-7', '2/(3sqrt(2))', '2/3'],
   ['2018-smt-geometry-4', '2/(2+sqrt(3))', '-42sqrt(3)'],
   ['2020-smt-algebra-5', 'sqrt(10100)', 'sqrt(10101)'],
   ['2023-smt-algebra-7', 'sqrt(17/4)', '17/2'],

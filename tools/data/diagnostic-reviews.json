@@ -4840,5 +4840,742 @@
       "elo": 3100,
       "reason": "Unchanged. Recognizing the circumscribed maximum as the dual of the Fermat sum is the whole difficulty."
     }
+  },
+  "2018-smt-algebra-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Solving in cents gives prices 160 and 200. Their sum is 360 cents and both bills check.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 900,
+      "elo": 900,
+      "reason": "Unchanged. The two shopping lists give a direct elimination with one small multiplier."
+    }
+  },
+  "2018-smt-algebra-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The quadratic b²−4b−96 has roots −8 and 12. Only 8,12,18,24 is increasing.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1300,
+      "reason": "1200 to 1300. Two standard progression conditions lead to a quadratic with one inadmissible root."
+    }
+  },
+  "2018-smt-algebra-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Factoring as (x−1)(x²−6x+7) gives a reciprocal sum of 1+6/7=13/7.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Unchanged. One common denominator exposes two standard Vieta coefficients."
+    }
+  },
+  "2018-smt-algebra-4": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For absolute factors 2^u and 2^v with u<v, 12=2^u(2^(v−u)−1) forces u=2,v=4. Both m=9 and m=−11 give 64.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1700,
+      "elo": 2000,
+      "reason": "1700 to 2000. The key discovery is to extract the smaller power of two from a fixed difference. Both signs then need checking."
+    }
+  },
+  "2018-smt-algebra-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The exponent in a_n is n−1−4035/2. At n=2018 and 2019 the exponents are −1/2 and 1/2, respectively.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1800,
+      "elo": 1900,
+      "reason": "1800 to 1900. Eliminating the initial term leaves a strict crossing between consecutive indices."
+    }
+  },
+  "2018-smt-algebra-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Possible totals are every even integer from −2018 to 2018. Exhausting these totals minimizes the positive pair sum at 49, attained by 1032 plus signs.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1900,
+      "elo": 2000,
+      "reason": "1900 to 2000. The square expansion hides a parity restriction and a separate attainability check."
+    }
+  },
+  "2018-smt-algebra-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The quintic expands from (x+2)³(x+3)². Dividing by the three monic quadratics gives (b,d)=(12,6),(16,5),(21,4). Each product reproduces all five coefficients.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2700,
+      "elo": 2500,
+      "reason": "2700 to 2500. Finding the product from overlapping coefficients is the main leap. Repeated roots make an exhaustive split necessary."
+    }
+  },
+  "2018-smt-algebra-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "In P(1+t) the constant and linear coefficients are 673 and 2037171. Their ratio is 3027. The product over the shifted roots gives the same ratio.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2600,
+      "elo": 2300,
+      "reason": "2600 to 2300. Transforming the roots and isolating just two coefficients avoids an enormous expansion."
+    }
+  },
+  "2018-smt-discrete-1": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Enumeration of the 24 digit strings, including the six starting with zero, gives 11 successes on both papers.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/discrete-solutions.pdf",
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Unchanged. The leading digit separates the cases, with one equality to remove. The same question appears as General 7."
+    }
+  },
+  "2018-smt-discrete-2": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "2018=9·224+2, so at most 224 trailing nines disappear. Adding one to 3·10^224−1 attains a digit sum of 3.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Unchanged. The carry rule gives the bound and a short example attains it."
+    }
+  },
+  "2018-smt-discrete-3": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The weighted sums for n=34 are 289 and 595, giving 17/35. Testing all n through 499 found no other match. The ratios on the odd and even branches prove uniqueness.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1900,
+      "elo": 1800,
+      "reason": "1900 to 1800. Face weights have to be normalized and the parity of the last face determined before solving."
+    }
+  },
+  "2018-smt-discrete-4": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exhausting all 54 single-digit replacements, even allowing a leading zero, gives only 405·605=245025=495². Both statements coincide.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/discrete-solutions.pdf",
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 1900,
+      "reason": "2000 to 1900. The squarefree part restricts one changed factor to a short list. The same edit is required on General 22."
+    }
+  },
+  "2018-smt-discrete-5": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "An integer simulation from 2^2018−2018 reaches 1 after 4027 operations. The starting integer has 2018 bits and 2011 ones.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2100,
+      "reason": "2200 to 2100. Counting binary operations and complementing the subtrahend are separate observations. The final count also requires the endpoint convention."
+    }
+  },
+  "2018-smt-discrete-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Propagating counts from zero gives 45 at both 150 and 180. Distinct totals give 121 at 210. Counting the two choices from 180 separately gives 166. Both first exceed 100 there.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2500,
+      "elo": 2200,
+      "reason": "2500 to 2200. The directed transitions must go to the next multiple. An overlap at the first common target calls for a counting convention check."
+    }
+  },
+  "2018-smt-discrete-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The weighted sum of j times C(2018−j,999) for j from 1 through 1019 divided by C(2018,1000) reduces exactly to 2019/1001.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2000,
+      "reason": "2300 to 2000. The uniform subset induces exchangeable gaps. Recognizing the two endpoint gaps makes the calculation short."
+    }
+  },
+  "2018-smt-discrete-8": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Enumerating unequal same-parity factor pairs for every n from 1 to 1440 gives the first twelve at 1440. The least integers with at least 24 divisors and two, three or four distinct primes are 864, 360 and 420.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2500,
+      "reason": "2400 to 2500. The parity reduction and a rigorous minimum over all exponent patterns both matter. Checking only exactly 24 divisors misses the point of the lower bound."
+    }
+  },
+  "2018-smt-discrete-9": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1009 is prime. Independently summing the geometric progression for each base from 2 to 1008 modulo 1009, then adding 2018102 for base 1, gives 16.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2700,
+      "elo": 2600,
+      "reason": "2700 to 2600. The complete nonzero residue system allows cancellation, but the exceptional exponents and endpoint still need a separate count."
+    }
+  },
+  "2018-smt-discrete-10": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For each finite stopping path the payout is affine in x. Comparing coefficients in 4F(x)=2F(x+2)+F(x/2+2)+x/2 yields slope 1/3 and intercept 2, hence 8/3 at x=2.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/discrete-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3000,
+      "elo": 2500,
+      "reason": "3000 to 2500. The payout can be tracked as an affine function of initial wealth. A restart after a tail and a head must include the new gain."
+    }
+  },
+  "2018-smt-geometry-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With the center at the origin, the upper corners are (±1,2). Both squared radii are 5, so the diameter is 2√5, as printed on Stanford's page 1. The imported √25 was incorrect.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1100,
+      "elo": 1200,
+      "reason": "1100 to 1200. Finding the half-width is the only preliminary construction before a right-triangle calculation."
+    }
+  },
+  "2018-smt-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Similar right triangles give BM:MC=3:4. The two sloping lengths are 75/7 and 100/7, with sum 25.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1500,
+      "elo": 1600,
+      "reason": "1500 to 1600. The equal angles suggest one reflection. A 7 by 24 right triangle then finishes the calculation."
+    }
+  },
+  "2018-smt-geometry-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "ASA gives CD=√6 and equal triangle areas. Multiplying 2√6 by sin 75° simplifies to 3+√3.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Unchanged. Two bisectors imply congruence. The remaining exact area uses the sine of a nonstandard angle."
+    }
+  },
+  "2018-smt-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Taking A=(0,0), B=(3,0) gives C=(3/2,3√15/2) up to reflection. Reflecting the point one third of the way from B to C across AB yields CE²=61.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Unchanged. Reflection and parallelism first force an isosceles triangle. A side ratio and a doubled angle supply the remaining data."
+    }
+  },
+  "2018-smt-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For opposite vertices on the coordinate axes at distance 1/√2 from the origin, every edge is one. The eight coordinate octants give total volume 8(1/√2)³/6=√2/3. This agrees with Stanford's radical, lost in the imported 2/3.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2600,
+      "elo": 2000,
+      "reason": "2600 to 2000. Recognizing the solid from its edge pattern reduces the problem to two congruent square pyramids."
+    }
+  },
+  "2018-smt-geometry-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With C=(0,0), A=(12,0), B=(0,16), the incenter is (4,4). The chord endpoints P=(24/5,48/5) and Q=(48/5,16/5) have squared distance 32 from I. The coordinate area with D=(0,6) and E=(16/3,0) is 136/3.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2700,
+      "elo": 2400,
+      "reason": "2700 to 2400. Reflecting C in two different bisectors locates both chord endpoints and reveals parallel sides. The order of the endpoints matters."
+    }
+  },
+  "2018-smt-geometry-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Normalize AB:AD:AE to 2:3:1. Areas ABY, AEY, ABE, ABD and ADX are 5, 5/2, 15/2, 45/2 and 27/2. Subtracting AEY gives 11.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2900,
+      "elo": 2200,
+      "reason": "2900 to 2200. Equal chords give one angle bisector that cuts two triangles. Two area partitions replace a longer transversal calculation."
+    }
+  },
+  "2018-smt-geometry-10": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The kite has area 32 and semiperimeter 12. Placing both centers on a coordinate axis at √80 and 2√80/3, subtracting the circle equations gives CQ²=128/3. The smaller chord is CQ/3=8√6/9.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/geometry-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3000,
+      "elo": 2600,
+      "reason": "3000 to 2600. The inner radius comes from the kite area. A dilation and a tangent power then determine a chord on a line of unknown direction."
+    }
+  },
+  "2018-smt-general-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "After three hours together the writer has worked five hours. Both totals equal 30.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 900,
+      "elo": 900,
+      "reason": "Unchanged. A constant net rate clears a known backlog. The question then asks for the total output."
+    }
+  },
+  "2018-smt-general-2": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The four counts by head and feather colors are 250, 68, 212 and 470, totaling 1000.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1100,
+      "elo": 1000,
+      "reason": "1100 to 1000. The given overlap makes this a direct two-set count."
+    }
+  },
+  "2018-smt-general-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both volumes simplify to 9π/2 at radius 3/2.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 900,
+      "elo": 1000,
+      "reason": "900 to 1000. Equating the given volumes leaves one cube root."
+    }
+  },
+  "2018-smt-general-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "12 comics among 36 books become 32 among 56. Both fractions reduce as required.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1000,
+      "elo": 1100,
+      "reason": "1000 to 1100. The numerator and denominator change by the same amount. One linear equation recovers the old total."
+    }
+  },
+  "2018-smt-general-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The line is y=x/2+2, which contains both given points and gives 11/2 at x=7.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 800,
+      "elo": 800,
+      "reason": "Unchanged. A direct slope calculation followed by one substitution."
+    }
+  },
+  "2018-smt-general-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Enumerating all 99 ordered rolls gives 45 wins, including nine ties.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1100,
+      "elo": 1200,
+      "reason": "1100 to 1200. Conditioning on the smaller die gives a short triangular sum including ties."
+    }
+  },
+  "2018-smt-general-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The length scale is √3/2, giving area ratio 3/4 and inner area 9√3/8.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1100,
+      "elo": 1300,
+      "reason": "1100 to 1300. The circle radius is an apothem in the first hexagon and a side length in the second."
+    }
+  },
+  "2018-smt-general-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The union of the powers and their successors contains 21 distinct integers, ending at 1025. This leaves 1997.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1200,
+      "reason": "Unchanged. The list is short. The only subtleties are the zeroth power and one duplicated deletion."
+    }
+  },
+  "2018-smt-general-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The digit equation gives Anna 26 and Carly 8. Enumerating ages below 1000 confirms the pair. For d≥3, 10^(d−1)>18d+10 rules out larger ages.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1600,
+      "reason": "1300 to 1600. Translating future ages is routine, but uniqueness requires controlling the number of digits and testing a digit restriction."
+    }
+  },
+  "2018-smt-general-11": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "There are 45 squares through 2063. Counting the nonsquares directly gives 2017 through 2062 and 2018 through 2063.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1400,
+      "reason": "1300 to 1400. Counting excluded squares is simple once the endpoint is checked again after shifting."
+    }
+  },
+  "2018-smt-general-12": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Each pentagon angle is 108°. The three angles along BFC sum to 48°+60°+72°=180°.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1600,
+      "elo": 1400,
+      "reason": "1600 to 1400. The parallel line transfers one interior angle, followed by a straight-angle subtraction."
+    }
+  },
+  "2018-smt-general-13": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Computing the actual eleventh term by repeated multiplication and factoring it gives 2^34·3^55.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Unchanged. Tracking the exponent converts multiplication into addition. Only the index offset remains."
+    }
+  },
+  "2018-smt-general-14": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With all eight corner counts zero, the final row is 1,1,1,11,41,102,208. The last two incoming counts are 102 and 106.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1500,
+      "elo": 1700,
+      "reason": "1500 to 1700. The recurrence is standard but eight blocked vertices require careful placement and bookkeeping."
+    }
+  },
+  "2018-smt-general-15": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Direct enumeration over the 625 ordered pairs leaves 120 with unequal coordinates and sum divisible by five.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1400,
+      "reason": "1300 to 1400. Complementary residues give a short count with one diagonal correction."
+    }
+  },
+  "2018-smt-general-16": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The space and surface distances are 18√3 and 18√5. Dividing by 6 and 9 gives a positive wait of 3√3−2√5 minutes.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1500,
+      "elo": 1700,
+      "reason": "1500 to 1700. The two routes have different geometries. Unfolding adjacent faces makes the surface distance accessible."
+    }
+  },
+  "2018-smt-general-17": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For the convex cover used by Stanford, the hull vertices are (0,0),(3,0),(5,2),(5,5),(2,5),(0,3). Their shoelace area is 21.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 1600,
+      "reason": "2000 to 1600. The standard convex cover is obtained by filling two notches after accounting for the shared area."
+    }
+  },
+  "2018-smt-general-18": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "2018=2·1009 with 1009 prime. Testing signed divisors of 2018² gives 18 ordered candidates. Only divisor −2018 produces a zero denominator.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Unchanged. The hidden product is a standard factoring trick. Signed divisors and the forbidden zero pair require a careful final check."
+    }
+  },
+  "2018-smt-general-19": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Testing all restorations with 2 or 3 for displayed ones gives only the rows (9,22,20), (28,17,6), (14,12,25). Every line sums to 51.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Unchanged. The repeated entry identifies the replacement digit. Combining the center rule with the middle row avoids a broad digit search."
+    }
+  },
+  "2018-smt-general-20": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With B=(0,0) and D=(1+√3,0), the vertices can be taken as A=(1,1), C=(1,−1). The side lengths and angles check, giving AC=2.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 1600,
+      "reason": "2000 to 1600. Projecting both sides onto the same diagonal produces familiar right triangles with coincident feet."
+    }
+  },
+  "2018-smt-general-21": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For positive k up to 7 the residues of k³+64 modulo 37 are 28,35,17,17,4,21,0. The final value is 407.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1700,
+      "elo": 1500,
+      "reason": "1700 to 1500. Checking increasing cube residues is short and certifies minimality without factoring a general expression."
+    }
+  },
+  "2018-smt-general-23": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The six sectors total 2π and the hexagon has area 6√3. Their ratio simplifies to π√3/9.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1500,
+      "elo": 1600,
+      "reason": "1500 to 1600. A uniform area ratio requires the angle of each sector and a check that adjacent sectors have no area in common."
+    }
+  },
+  "2018-smt-general-24": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checking the 22 roots from 10 to 31 gives just 25 with a consistent four-digit assignment. The tempting 324+18=342 repeats the digit 2.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 1800,
+      "reason": "2200 to 1800. A tight square-root bound makes a finite search practical. Repeated letters and distinct digits need separate tests."
+    }
+  },
+  "2018-smt-general-25": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Stanford's published 3 gives n₁=9, n₂=27, n₃=81 and x(x−3)(x−6). In general n₂=3m²=3mk forces m=k since the middle root cannot be zero. The first root then vanishes. The printed problem has no solution.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2018/general-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2500,
+      "elo": 2200,
+      "reason": "2500 to 2200. The coefficient comparison is standard, but the apparent numerical answer must be tested against the nonzero-root condition. Exclude this inconsistent item from scored draws."
+    }
   }
 }

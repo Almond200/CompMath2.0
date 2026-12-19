@@ -14003,7 +14003,8 @@ The book remembers the last lesson you opened, in this browser, and the contents
     };
     const result = render();
     if (result === true) finish();
-    else result.then(rendered => { if (rendered) finish(); });
+    // An untimed retry redirects immediately. The next hashchange finishes navigation.
+    else if (result) result.then(rendered => { if (rendered) finish(); });
   }
 
   window.addEventListener("hashchange", event => {

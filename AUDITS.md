@@ -2,6 +2,15 @@
 
 This file collects the project audits, reviews and repair logs. The 2026-11-12 consolidation preserves the original historical sections. The grading checkpoint and its source audits are linked below.
 
+## 2018 SMT diagnostics
+
+The December 19 review completes all 55 appearances across Algebra, Discrete, Geometry and General. Four problems already had reviews. The other 51 appearances added 49 distinct reviews to the [register](tools/data/diagnostic-reviews.json), bringing the total to 371 distinct problems across 453 appearances.
+
+- General #7 repeats Discrete #1, and General #22 repeats Discrete #4. Each pair shares a solution, difficulty, topic filing and follow-up while retaining both paper links.
+- Of the 49 new reviews, 17 raised the manual rating, 20 lowered it and 12 kept it. Each entry records its reasoning.
+- [Grading notes](tools/answer-keys/short-answers.md#source-discrepancies) cover the corrected radicals in Geometry #1 and #7 and the Practice ruling for General #25.
+- Discrete #6 first exceeds 100 ways at 210 jellybeans whether the two jumps from 180 to 210 count once or twice. General #17 uses the convex covering hexagon intended by the published solution.
+
 ## Problem diagnostics through PR #515
 
 **Continued by Claude (owner, 2026-12-06).** Codex had stopped (it is working again since 2026-12-14; the current split is in [WHO-DOES-WHAT.md](WHO-DOES-WHAT.md)), and Claude continues the register by the same procedure (CONTRIBUTING, "Cards, solution routes and follow-up questions"). The first six identities are the database items found while writing the new books; they are listed under [Claude's continuation](#claudes-continuation-2026-12-06), with the two adapted prompts that were waiting for an owner decision. Before that, PRs after this checkpoint (Codex's [#518](https://github.com/Almond200/CompMath2.0/pull/518), [#520](https://github.com/Almond200/CompMath2.0/pull/520) and [#522](https://github.com/Almond200/CompMath2.0/pull/522) on BMT, PUMaC and SMT, and Claude's [#517](https://github.com/Almond200/CompMath2.0/pull/517) and [#521](https://github.com/Almond200/CompMath2.0/pull/521) on the 2013 and 2014 SMT papers) had brought the register to 307 identities across 385 appearances by 2026-12-05 (66 BMT, 65 PUMaC, 172 SMT and the 4 pilots); their derivations are in the register, not in the tables below. With these eight, the register has 315 identities across 395 appearances; 2020 Columbus #39, found while writing A2.19, brings it to 316 across 396, and 2012 CHMMC Fall #6, found while writing A2.20, to 317 across 397.
