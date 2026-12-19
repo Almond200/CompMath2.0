@@ -33,4 +33,5 @@ G3.4–6 compare transformations, trigonometry and coordinates. G3.7–9 develop
 - G3.6 written and verified in preview by Claude on 2026-12-18 (eight sections, 17 Examples, 20 Practice, 12 Review, 5 Challenge). See [packet](../packets/G3.6.md).
 - G3.7 written and verified in preview by Claude on 2026-12-18 (six sections, 17 Examples, 22 Practice, 12 Review, 5 Challenge). See [packet](../packets/G3.7.md).
 - G3.8 written and verified in preview by Claude on 2026-12-18 (six sections, 17 Examples, 22 Practice, 10 Review, 5 Challenge). See [packet](../packets/G3.8.md).
-- G3.9 next. It has provisional selections only. See the [evidence and audit](../G3-AUDIT.md).
+- G3.9 written and verified in preview by Claude on 2026-12-19 (six sections, 11 Examples, 20 Practice, 8 Review, 5 Challenge; Descartes' relation proved). See [packet](../packets/G3.9.md).
+- G3.10 next, when the owner restarts the work. It has provisional selections only. See the [evidence and audit](../G3-AUDIT.md).

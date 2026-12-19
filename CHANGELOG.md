@@ -1,5 +1,7 @@
 # Changelog
 
+**Geometry III, chapter 9 (Claude, 2026-12-19).** G3.9 *Inversion* is written in preview from the approved six-section plan: the definition and the distance formula, images of lines and circles and of their two sides, angles and tangencies, chains between touching circles, a full proof of Descartes' relation (promised in G3.3.5), circles mapped to themselves and inversion of negative power, orthogonal circles, Ptolemy's inequality for any four points, and the return from the image. 58 items with 49 figures; all 19 archive keys were recomputed and none was wrong. Work on Geometry III is paused at the owner's word; PLAN.md has a handoff paragraph for whoever restarts it with G3.10.
+
 **Algebra III · A3.7 (2026-12-18).** A3.7 follows both ends of finite sums, works through factorial and inverse tangent telescoping, and proves the tail estimates behind infinite sums.
 
 **Algebra III · A3.6 (2026-12-18).** All ten chapters now use Algebra II’s lesson openings and two problem sets. The extra mixed tasks join Review, and prerequisite lists stay in the plans.
