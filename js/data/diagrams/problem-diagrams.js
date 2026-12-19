@@ -4275,7 +4275,7 @@
       txt(add(Q(A), [-12, 4]), "A", DIM, 13), txt(add(Q(B), [12, 6]), "B", DIM, 13), txt(add(Q(C), [-12, 6]), "C", DIM, 13),
       txt(add(Q(H), [10, -6]), "H", ACC, 12.5), txt(add(Q(M), [0, 16]), "M", GLD, 12.5),
       txt(add(Q(mid(P, H)), [-2, -9]), "x", ACC, 13), txt(add(Q(mid(C, P)), [-10, -6]), "y", ACC, 13),
-      angleArc(Q(A), Q(C), Q(B), 30, FNT), txt(add(Q(A), [8, 44]), "30°", FNT, 11.5), angleArc(Q(B), Q(A), Q(C), 24, FNT), txt(add(Q(B), [-34, -10]), "60°", FNT, 11.5),
+      angleArc(Q(A), Q(C), Q(B), 62, FNT), txt(add(Q(A), [11, 82]), "30°", FNT, 11.5), angleArc(Q(B), Q(A), Q(C), 24, FNT), txt(add(Q(B), [-34, -10]), "60°", FNT, 11.5),
       cap(430, 270, "The 30-60-90 triangle with the altitude CH to the hypotenuse (blue) and the median AM to the shortest side BC (gold), which cuts the altitude into x and y." + MM(ok))
     ]);
   })();
@@ -4316,13 +4316,14 @@
     const V = [0, 1, 2, 3, 4, 5].map(k => [2 * Math.cos(Math.PI / 3 * k + Math.PI), 2 * Math.sin(Math.PI / 3 * k + Math.PI)]);
     const [A, B, C, D, E, F] = V, G = mid(A, B), H = mid(D, E);
     const ok = V.every((v, i) => Math.abs(dist(v, V[(i + 1) % 6]) - 2) < 1e-9);
+    const out = v => { const n = norm(v); return [n[0], -n[1]]; };   // screen y points down
     const Q = fitQ(V, 34, 430, 270), names = ["A", "B", "C", "D", "E", "F"];
     return wrap(430, 270, [
       poly(V.map(Q), DIM, 2), poly([G, C, H, F].map(Q), ACC, 2, ACCS),
       ticksOn(Q(A), Q(G), 1, DIM), ticksOn(Q(G), Q(B), 1, DIM), ticksOn(Q(D), Q(H), 2, DIM), ticksOn(Q(H), Q(E), 2, DIM),
       ...V.map(v => dot(Q(v), DIM, 3)), dot(Q(G), ACC, 3.5), dot(Q(H), ACC, 3.5),
-      ...V.map((v, i) => txt(add(Q(v), mul(norm(v), 15)), names[i])), txt(add(Q(G), mul(norm(G), 15)), "G", ACC, 13), txt(add(Q(H), mul(norm(H), 15)), "H", ACC, 13),
-      txt(add(Q(mid(B, C)), mul(norm(mid(B, C)), 12)), "2", DIM, 12),
+      ...V.map((v, i) => txt(add(Q(v), mul(out(v), 15)), names[i])), txt(add(Q(G), mul(out(G), 15)), "G", ACC, 13), txt(add(Q(H), mul(out(H), 15)), "H", ACC, 13),
+      txt(add(Q(mid(B, C)), mul(out(mid(B, C)), 12)), "2", DIM, 12),
       cap(430, 270, "The regular hexagon ABCDEF of side 2, with G and H the midpoints of AB and DE, and the quadrilateral GCHF (blue)." + MM(ok))
     ]);
   })();
@@ -4621,7 +4622,7 @@
       poly(P.map(Q), DIM, 2, ACCS), poly([P[3], P[2], T].map(Q), GLD, 2, GLDS), seg(Q([0, 0]), Q(T), FNT, 1.2, "4 4"),
       txt(add(Q([0, 0]), [0, 16]), "2", DIM, 12), txt(add(Q([1, 4]), [0, -6]), "4", DIM, 12),
       txt(add(Q([0, 2]), [16, 4]), "h = 4", DIM, 12), txt(add(Q([0, 5.6]), [16, 4]), "h = 4", GLD, 12),
-      txt(add(Q([0, 1]), [-26, 4]), "frustum", ACC, 12), txt(add(Q([0, 4.9]), [-24, 4]), "cone", GLD, 12),
+      txt(add(Q([0, 2.9]), [-26, 4]), "frustum", ACC, 11), txt(add(Q([0, 4.9]), [-24, 4]), "cone", GLD, 12),
       cap(430, 270, "A cut through the axis: the frustum (diameters 2 and 4, height 4) and the cone of height 4 standing on its top." + MM(ok))
     ]);
   })();
@@ -4668,7 +4669,7 @@
       seg(Pj(Al), Pj(Bo), DIM, 1.6, "5 4"), seg(Pj(Al), Pj(G), DIM, 1.8), seg(Pj(Bo), Pj(G), DIM, 1.8), seg(Pj(G), Pj(X), FNT, 1.4, "4 4"),
       seg(Pj(Al), Pj(X), ACC, 1.8), seg(Pj(Bo), Pj(X), GLD, 1.8), dot(Pj(X), DIM, 4),
       txt(add(Pj(Al), [-16, 6]), "Alice"), txt(add(Pj(Bo), [18, 10]), "Bob"), txt(add(Pj(G), [10, 14]), "G"), txt(add(Pj(X), [0, -10]), "plane"),
-      txt(add(Pj(mid(Al, Bo)), [6, 16]), "10", DIM, 12), txt(add(Pj(Al), [34, -8]), "30°", ACC, 12), txt(add(Pj(Bo), [-22, -14]), "60°", GLD, 12),
+      txt(add(mid(Pj(Al), Pj(Bo)), [6, 16]), "10", DIM, 12), txt(add(Pj(Al), [34, -27]), "30°", ACC, 11), txt(add(Pj(Bo), [-22, -14]), "60°", GLD, 12),
       cap(430, 270, "Alice looks due north and Bob due west at the same plane, at elevations 30° and 60°; they stand 10 miles apart, and G is the point below the plane." + MM(ok))
     ]);
   })();
@@ -4683,7 +4684,7 @@
       poly([A, B, C, D].map(Q), DIM, 2), seg(Q(B), Q(D), DIM, 1.4),
       ...qs.map((q, i) => poly([D, [q, 0], Ps[i]].map(Q), i ? FNT : ACC, 1.5, i ? "none" : ACCS)),
       ...qs.map((q, i) => seg(Q(A), Q([q, 0]), FNT, 1.2)),
-      ...qs.map((q, i) => txt(add(Q([q, 0]), [0, 16]), "Q" + "₁₂₃"[i], ACC, 12)), ...Ps.map((P, i) => txt(add(Q(P), [[-10, -8], [-12, -6], [16, -2]][i]), "P" + "₁₂₃"[i], ACC, 11.5)),
+      ...qs.map((q, i) => txt(add(Q([q, 0]), [0, 16]), "Q" + "₁₂₃"[i], ACC, 12)), ...Ps.map((P, i) => txt(add(Q(P), [[-10, -8], [16, 10], [-16, -6]][i]), "P" + "₁₂₃"[i], ACC, 11.5)),
       txt(add(Q(A), [-12, -2]), "A"), txt(add(Q(B), [12, -2]), "B"), txt(add(Q(C), [12, 12]), "C"), txt(add(Q(D), [-12, 12]), "D"),
       cap(430, 270, "The unit square: Q₁ is the midpoint of CD, P₁ is where AQ₁ meets BD, Q₂ is the foot below P₁, and so on (first triangle shaded)." + MM(ok))
     ]);
@@ -4728,7 +4729,7 @@
     const ok = Math.abs(Math.hypot(6, H) - 8) < 1e-12;
     return wrap(430, 270, [
       ...solidEdges(V, faces, view, Pj),
-      txt(add(Pj(V.T), [0, -10]), "apex"), txt(add(Pj(mid(V.V5, V.V0)), [12, 12]), "6", DIM, 12), txt(add(Pj(mid(V.T, V.V0)), [12, -2]), "8", DIM, 12),
+      txt(add(Pj(V.T), [0, -10]), "apex"), txt(add(mid(Pj(V.V5), Pj(V.V0)), [12, 12]), "6", DIM, 12), txt(add(mid(Pj(V.T), Pj(V.V0)), [12, -2]), "8", DIM, 12),
       cap(430, 270, "The pyramid on the regular hexagon of side 6, with every lateral edge 8 (the isosceles triangles folded up)." + MM(ok))
     ]);
   })();
@@ -5648,8 +5649,8 @@
       seg(upper, lower, FNT, 1.3, "4 4"),
       ...solidEdges(vertices, faces, view, Pj),
       poly(section.map(Pj), ACC, 2.2, ACCS), seg(upper, slice, ACC, 1.5, "4 3"),
-      dot(upper, ACC, 3), dot(slice, ACC, 3), txt(add(mid(upper,slice), [-11, 1]), "½", ACC, 12),
-      txt(add(mid(upper,Pj(vertices[1])), [14,-3]), "√2", DIM, 12),
+      dot(upper, ACC, 3), dot(slice, ACC, 3), txt(add(mid(upper,slice), [8, 0]), "½", ACC, 11),
+      txt(add(mid(Pj(vertices[1]),lower), [10,16]), "√2", DIM, 12),
       cap(430, 276, "The cutting plane is perpendicular to the dashed axis and intersects it half a unit from the upper vertex." + MM(ok))
     ]);
   })();
