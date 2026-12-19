@@ -276,7 +276,7 @@ Chapter G3.8 writes $u(\theta_k)$ as a complex number, and then the sum becomes 
 
 :::theorem edges | Edges with prescribed directions | edge vectors of a polygon
 Let a polygon $V_0V_1\dots V_{n-1}$ have edge vectors $e_i=V_i-V_{i-1}$, with $V_n=V_0$, and write $e_i=s_iu_i$ with $u_i$ a unit vector. Then
-$$\sum_{i=1}^ne_i=0,\qquad 2[V_0V_1\dots V_{n-1}]=\sum_{1\le i<j\le n}\det(e_i,e_j),$$
+$$\begin{gathered}\sum_{i=1}^ne_i=0,\\2[V_0V_1\dots V_{n-1}]=\sum_{1\le i<j\le n}\det(e_i,e_j),\end{gathered}$$
 where the area is signed, positive when the vertices run counterclockwise.
 :::
 
@@ -421,7 +421,6 @@ The configuration exists: a circle of radius about $6.92$ fits all the data ({{r
       kind: "practice",
       answer: "34560/169",
       problem: String.raw`Find the sum of the areas of all triangles $ABC$, up to congruence, with circumradius $13$, $BC=24$ and $CA=10$.`,
-      hints: [String.raw`Find $\sin A$ and $\sin B$. Which of the two angles can be obtuse?`],
       solution: String.raw`By {{ref:chord}}, $\sin A=\tfrac{24}{26}=\tfrac{12}{13}$ and $\sin B=\tfrac{10}{26}=\tfrac5{13}$. Since $BC>CA$, $B$ is acute, $\cos B=\tfrac{12}{13}$, and $\cos A=\pm\tfrac5{13}$. Then $\sin C=\tfrac{144}{169}\pm\tfrac{25}{169}$, which is $1$ or $\tfrac{119}{169}$, and both triangles exist ({{ref:fig:two13}}). The areas $120\sin C$ are $120$ and $\tfrac{14280}{169}$, with sum $\tfrac{34560}{169}$.
 
 {{fig:two13}}`
@@ -430,7 +429,6 @@ The configuration exists: a circle of radius about $6.92$ fits all the data ({{r
       kind: "practice",
       slug: "2024-smt-geometry-4",
       answer: "4sqrt(3)",
-      hints: [String.raw`Find $\angle AOB'$ from the two right angles and the $60^\circ$ angles of the equilateral triangles.`],
       solution: String.raw`Let $s$ be the side of $OAB$. Going counterclockwise from $OA$, the ray $OA'$ is at $90^\circ$ and $OB'$ is $60^\circ$ further, at $150^\circ$, which is obtuse as required ({{ref:fig:smt24}}). So $\angle AOB'=150^\circ$, and by {{ref:chord}} in triangle $OAB'$,
 $$AB'=2\sqrt{61}\sin150^\circ=\sqrt{61}.$$
 The law of cosines gives $61=s^2+1-2s\cos150^\circ=s^2+\sqrt3s+1$, so $s^2+\sqrt3s-60=0$ and $s=4\sqrt3$. The other arrangement puts $OB'$ at $30^\circ$, where $\angle AOB'$ is acute.
@@ -441,7 +439,6 @@ The law of cosines gives $61=s^2+1-2s\cos150^\circ=s^2+\sqrt3s+1$, so $s^2+\sqrt
       kind: "practice",
       slug: "2026-hmmt-february-geometry-6",
       answer: "sqrt(17)-1",
-      hints: [String.raw`Show that $\angle PMQ=180^\circ-\angle A$. What does that say about $A$, $P$, $M$, $Q$?`, String.raw`Use the law of sines in triangles $BPM$ and $CQM$ to compare $BP$ and $CQ$.`],
       solution: String.raw`Write $\alpha=\angle BAC$. The angles at $M$ along $BC$ add to $180^\circ$, so $\angle PMQ=180^\circ-\alpha$, and $APMQ$ is cyclic.
 
 In triangles $BPM$ and $CQM$ the law of sines gives
@@ -510,7 +507,6 @@ Squaring $40-24\cos A=40\sin A$ to remove the sine would have produced a quartic
       kind: "practice",
       answer: "9/25",
       problem: String.raw`A triangle $ABC$ has $AB=1$, $AC=4$ and $BC^2=\tfrac{25}2[ABC]$. Find the product of all possible values of $\tan\tfrac A2$.`,
-      hints: [String.raw`Write $BC^2$ by the law of cosines and $[ABC]$ with $\sin A$, then substitute $t=\tan\tfrac A2$.`],
       solution: String.raw`Here $BC^2=17-8\cos A$ and $[ABC]=2\sin A$, so $17-8\cos A=25\sin A$. By {{ref:half}},
 $$17(1+t^2)-8(1-t^2)=50t,$$
 that is $25t^2-50t+9=0$. The roots are $\tfrac15$ and $\tfrac95$, both positive, so both triangles exist, and the product is $\tfrac9{25}$.`
@@ -611,7 +607,6 @@ so by {{ref:menelaus}} the three feet are collinear ({{ref:fig:bisect}}). With a
       kind: "practice",
       answer: "-3/4",
       problem: String.raw`In triangle $ABC$, $AB=6$, $AC=4$ and $\angle BAC=60^\circ$, with $C$ counterclockwise from $B$ as seen from $A$. The ray from $A$ obtained by turning ray $AB$ counterclockwise by $150^\circ$ meets line $BC$ at $D$. Find the signed ratio $BD/DC$.`,
-      hints: [String.raw`Find the turn from $AD$ to $AC$. Its sine is negative.`],
       solution: String.raw`The turn from $AB$ to $AD$ is $150^\circ$, and the turn from $AD$ to $AC$ is $60^\circ-150^\circ=-90^\circ$. By {{ref:ratio}},
 $$\frac{BD}{DC}=\frac{6\sin150^\circ}{4\sin(-90^\circ)}=\frac{3}{-4}=-\frac34.$$
 The point $D$ lies outside segment $BC$ on the side of $B$, as in {{ref:fig:ext}}.
@@ -630,7 +625,6 @@ The point $D$ lies outside segment $BC$ on the side of $B$, as in {{ref:fig:ext}
       kind: "practice",
       slug: "2020-smt-geometry-7",
       answer: "20sqrt(14)/9",
-      hints: [String.raw`Write $CE$ and $EA$ in terms of $\cos C$, and use the angle bisector ratio for $F$.`],
       solution: String.raw`Ceva's theorem with $BD/DC=1$, $AF/FB=CA/CB=\tfrac54$ and $CE=4\cos C$, $EA=5-4\cos C$ (the triangle is acute, so $E$ is inside $CA$) gives
 $$1\cdot\frac{4\cos C}{5-4\cos C}\cdot\frac54=1.$$
 So $5\cos C=5-4\cos C$ and $\cos C=\tfrac59$. Then $\sin C=\tfrac{\sqrt{56}}9=\tfrac{2\sqrt{14}}9$ and the area is $\tfrac12\cdot4\cdot5\cdot\tfrac{2\sqrt{14}}9=\tfrac{20\sqrt{14}}9$ ({{ref:fig:smt20}}).
@@ -641,11 +635,10 @@ So $5\cos C=5-4\cos C$ and $\cos C=\tfrac59$. Then $\sin C=\tfrac{\sqrt{56}}9=\t
       kind: "practice",
       slug: "2025-lehigh-math-contest-21",
       answer: "12sqrt(6)/55",
-      hints: [String.raw`In triangles $PAB$ and $PBC$, find $\angle APB$ and $\angle BPC$, then write $PB$ by the law of sines in each.`, String.raw`Aim for $\cot\alpha=\cot A+\cot B+\cot C$.`],
       solution: String.raw`In triangle $PAB$ the angles at $A$ and $B$ are $\alpha$ and $B-\alpha$, so $\angle APB=180^\circ-B$. In triangle $PBC$ the angles at $B$ and $C$ are $\alpha$ and $C-\alpha$, so $\angle BPC=180^\circ-C$. The law of sines in each gives
 $$PB=\frac{c\sin\alpha}{\sin B}=\frac{a\sin(C-\alpha)}{\sin C}.$$
 With $a=2R\sin A$ and $c=2R\sin C$,
-$$\sin\alpha\sin^2C=\sin A\sin B\,(\sin C\cos\alpha-\cos C\sin\alpha).$$
+$$\begin{aligned}&\sin\alpha\sin^2C\\&\quad=\sin A\sin B\,(\sin C\cos\alpha-\cos C\sin\alpha).\end{aligned}$$
 Divide by $\sin\alpha\sin A\sin B\sin C$:
 $$\frac{\sin C}{\sin A\sin B}=\cot\alpha-\cot C.$$
 Since $\sin C=\sin(A+B)$, the left side is $\cot A+\cot B$, so $\cot\alpha=\cot A+\cot B+\cot C$ ({{ref:fig:lehigh}}).
@@ -713,7 +706,6 @@ The $120^\circ$ angle is the largest, so the side opposite it is the longest. If
       kind: "practice",
       answer: "18",
       problem: String.raw`A triangle $ABC$ has $BC=6$ and $\angle A=60^\circ$. Find its largest possible perimeter.`,
-      hints: [String.raw`Write $AB+AC=2R(\sin B+\sin C)$ with $B+C=120^\circ$.`],
       solution: String.raw`By {{ref:chord}}, $2R=\tfrac{6}{\sin60^\circ}=4\sqrt3$. With $B+C=120^\circ$,
 $$\begin{aligned}AB+AC&=4\sqrt3(\sin B+\sin C)\\&=8\sqrt3\sin60^\circ\cos\tfrac{B-C}2\\&=12\cos\tfrac{B-C}2.\end{aligned}$$
 The feasible interval is $-120^\circ<B-C<120^\circ$, and $B-C=0$ lies inside it. So the largest perimeter is $6+12=18$, attained by the equilateral triangle ({{ref:fig:perim}}).
@@ -771,7 +763,6 @@ In triangle $BCD$, $\angle BCD=165^\circ$ and $BD^2=x^2+y^2-2xy\cos165^\circ$, w
       kind: "practice",
       answer: "6",
       problem: String.raw`A path starts at $A$ and takes steps of lengths $1,2,3,4,5,6$ in order, turning $60^\circ$ to the left after each step. How far from $A$ does it end?`,
-      hints: [String.raw`The steps of lengths $k$ and $k+3$ point in opposite directions.`],
       solution: String.raw`The directions are $0^\circ,60^\circ,\dots,300^\circ$. Steps $k$ and $k+3$ point in opposite directions, so each pair adds to a step of length $3$ in the direction of the longer one: $3u(180^\circ)+3u(240^\circ)+3u(300^\circ)$. The outer two add to $3u(240^\circ)$, because $u(180^\circ)+u(300^\circ)=u(240^\circ)$. So the end is $6u(240^\circ)$ from $A$, at distance $6$ ({{ref:fig:turns}}). The turns add to $300^\circ$, and the path does not close.
 
 {{fig:turns}}`
@@ -780,7 +771,7 @@ In triangle $BCD$, $\angle BCD=165^\circ$ and $BD^2=x^2+y^2-2xy\cos165^\circ$, w
       kind: "practice",
       slug: "2021-cmimc-geometry-division-1-4",
       answer: "21sqrt(5)/10",
-      hints: [String.raw`Take the hexagon convex. Each angle of the hexagon is the apex angle of an isosceles triangle with legs $s$, in two ways.`],
+      hints: [String.raw`If the hexagon is convex, each angle of the hexagon is the apex angle of an isosceles triangle with legs $s$, in two ways.`],
       solution: String.raw`Let $s$ be the side, and let triangles $ABC$, $CDE$, $EFA$ have apex angles $\beta$, $\delta$, $\varphi$, so $\sin\tfrac\beta2=\tfrac7{2s}$, $\sin\tfrac\delta2=\tfrac8{2s}$, $\sin\tfrac\varphi2=\tfrac9{2s}$. Take the hexagon convex, as in {{ref:fig:cmimc21}}. Its angles at $B$, $D$, $F$ are $\beta$, $\delta$, $\varphi$.
 
 The congruence gives $DF=7$, $FB=8$, $BD=9$, so triangles $DEF$, $FAB$, $BCD$ are isosceles with legs $s$ and bases $7$, $8$, $9$. Their apex angles are again $\beta$, $\delta$, $\varphi$, and these are the angles of the hexagon at $E$, $A$, $C$. The six angles add to $720^\circ$, so $\beta+\delta+\varphi=360^\circ$.
@@ -852,7 +843,7 @@ $$[ABCDEF]=\tfrac{\sqrt3}4\big(12^2-2^2-3^2-4^2\big)=\tfrac{115\sqrt3}4.$$`
       slug: "2021-fall-amc-12a-14",
       answer: "E",
       solution: String.raw`Let the side be $s$. The three acute angles are apexes of isosceles triangles with legs $s$ and apex $30^\circ$, each of area $\tfrac12s^2\sin30^\circ=\tfrac{s^2}4$. Their bases form an equilateral triangle in the middle, of side $2s\sin15^\circ$. The hexagon is the middle triangle with the three isosceles triangles attached, so its area is
-$$\frac{3s^2}4+\frac{\sqrt3}4\cdot4s^2\sin^215^\circ=\frac{3s^2}4+\frac{\sqrt3(2-\sqrt3)s^2}4=\frac{\sqrt3s^2}2.$$
+$$\begin{aligned}&\frac{3s^2}4+\frac{\sqrt3}4\cdot4s^2\sin^215^\circ\\&\quad=\frac{3s^2}4+\frac{\sqrt3(2-\sqrt3)s^2}4=\frac{\sqrt3s^2}2.\end{aligned}$$
 Setting this equal to $6\sqrt3$ gives $s^2=12$, so $s=2\sqrt3$ and the perimeter is $12\sqrt3$, choice E.`
     },
     "p-amc18": {
@@ -931,7 +922,6 @@ Then $s^2=2116$ and $AB=\boxed{46}$.
       kind: "practice",
       slug: "2012-amc-12b-21",
       answer: "A",
-      hints: [String.raw`Let $\theta=\angle BAX$. Use the law of sines in triangle $ABX$, and in the two triangles on side $EF$.`],
       solution: String.raw`Let the square have side $s$ and let $\theta=\angle BAX$. Every angle of the hexagon is $120^\circ$, so $\angle ZAF=30^\circ-\theta$.
 
 - In triangle $ABX$, $\angle AXB=60^\circ-\theta$ and the law of sines gives $s\sin(60^\circ-\theta)=40\sin120^\circ=20\sqrt3$.
@@ -945,7 +935,6 @@ and $s=29\sqrt3$, choice A.`
       kind: "practice",
       slug: "2024-amc-12b-22",
       answer: "C",
-      hints: [String.raw`Show that $\angle B=2\angle A$ forces $b^2=a(a+c)$.`],
       solution: String.raw`By the law of sines $b=2a\cos A$, and the law of cosines $a^2=b^2+c^2-2bc\cos A=b^2+c^2-\tfrac{b^2c}a$ rearranges to $a(a-c)(a+c)=b^2(a-c)$. If $a=c$ then $A=C$ and $B=2A$ makes the triangle a right isosceles one, which has no integer sides. So
 $$b^2=a(a+c),\qquad a<b<2a,$$
 the bounds because $b=2a\cos A$ with $0^\circ<A<60^\circ$. For $a=1,2,3$ no $b$ in range makes $c=\tfrac{b^2}a-a$ a positive integer. For $a=4$, $b=6$ gives $c=5$, the triangle $4,6,5$ of {{ref:fig:amc24}}. A triangle with $a\ge8$ has perimeter at least $8+9+1=18$, and $a=5,6,7$ need $a\mid b^2$ with $a<b<2a$, which fails. The least perimeter is $15$, choice C.
@@ -972,7 +961,6 @@ choice B.`
       kind: "practice",
       slug: "2024-aime-ii-5",
       answer: "80",
-      hints: [String.raw`Each corner triangle is similar to the big triangle, with ratio $s$ over the matching side.`],
       solution: String.raw`Let the big triangle $PQR$ have sides $p$, $q$, $r$ opposite $P$, $Q$, $R$, and let the hexagon have side $s$. The hexagon sides that do not lie on the big triangle are parallel to its sides and cut off three corner triangles similar to $PQR$ ({{ref:fig:aime24}}). The corner at $Q$ has its cut side, parallel to $PR$, equal to $s$, so its ratio is $\tfrac sq$ and its side along $QR$ is $\tfrac{sp}q$. Side $QR$ is made of the corner at $Q$, a hexagon side and the corner at $R$:
 $$p=\frac{sp}q+s+\frac{sp}r,\qquad\text{so}\qquad\frac1s=\frac1p+\frac1q+\frac1r.$$
 With $\tfrac1{200}+\tfrac1{240}+\tfrac1{300}=\tfrac{6+5+4}{1200}=\tfrac1{80}$, the side is $\boxed{80}$.
@@ -987,7 +975,7 @@ With $\tfrac1{200}+\tfrac1{240}+\tfrac1{300}=\tfrac{6+5+4}{1200}=\tfrac1{80}$, t
       solution: String.raw`Let $BN=x$ and $AN=m$. Menelaus' theorem in triangle $ANC$ with the line through $B$, $X$, $M$, and $CM=MA$, gives $\tfrac{AB}{BN}\cdot\tfrac{NX}{XC}=1$, that is $\tfrac{m+x}x\cdot\tfrac{x}{NC-x}=1$, so $NC=m+2x$ ({{ref:fig:amc13b}}). The equilateral triangle makes $\angle BNC=60^\circ$ and $\angle ANC=120^\circ$. The law of cosines in $ANC$ and $BNC$ gives
 $$\begin{aligned}4&=3m^2+6mx+4x^2,\\ BC^2&=m^2+3mx+3x^2.\end{aligned}$$
 The bisector gives $\tfrac{AN}{NB}=\tfrac{AC}{BC}$, so $BC=\tfrac{2x}m$. With $r=\tfrac xm$, the two equations are $m^2(1+3r+3r^2)=4r^2$ and $m^2(3+6r+4r^2)=4$. Dividing,
-$$4r^4+6r^3-3r-1=(2r+1)(r+1)(2r^2-1)=0,$$
+$$\begin{aligned}&4r^4+6r^3-3r-1\\&\quad=(2r+1)(r+1)(2r^2-1)=0,\end{aligned}$$
 so $r=\tfrac1{\sqrt2}$. Then
 $$x^2=r^2m^2=\frac{2}{5+3\sqrt2}=\frac{10-6\sqrt2}7,$$
 choice A.
@@ -1011,7 +999,7 @@ and $a+b+c=122$, choice D.
       kind: "practice",
       slug: "2013-aime-ii-10",
       answer: "146",
-      hints: [String.raw`Let $d$ be the distance from $O$ to the line. Write $KL$ and the distance from $B$ to the line in terms of $d$.`],
+      hints: [String.raw`If $d$ is the distance from $O$ to the line, what are $KL$ and the distance from $B$ to the line in terms of $d$?`],
       solution: String.raw`Let $d$ be the distance from $O$ to the line $AKL$. Then $KL=2\sqrt{13-d^2}$. The point $B$ lies on segment $OA$ with $AB=4$, so its distance from the line through $A$ is $d\cdot\tfrac{AB}{AO}=\tfrac{4d}{4+\sqrt{13}}$ ({{ref:fig:aime13}}). The area is
 $$[BKL]=\frac{4d\sqrt{13-d^2}}{4+\sqrt{13}}.$$
 The feasible interval is $0\le d<\sqrt{13}$, and $d^2(13-d^2)$ is largest at $d^2=\tfrac{13}2$, inside it, where $d\sqrt{13-d^2}=\tfrac{13}2$. So the maximum is
@@ -1024,7 +1012,7 @@ and $a+b+c+d=104+26+13+3=\boxed{146}$.
       kind: "practice",
       slug: "2000-aime-i-14",
       answer: "571",
-      hints: [String.raw`Let $\angle A=a$ and chase the isosceles triangles: $\angle QBP=\tfrac a2$ and $\angle BPC=\tfrac{3a}2$.`, String.raw`The law of sines in triangle $BPC$ gives an equation in $a$ alone.`],
+      hints: [String.raw`With $\angle A=a$, the four equal segments make a chain of isosceles triangles. What are the angles at $B$ and $P$ in terms of $a$?`, String.raw`Which triangle then has known angles and two sides in a known ratio?`],
       solution: String.raw`Let $\angle A=a$ and take $AP=PQ=QB=BC=1$. In triangle $APQ$, $\angle PQA=a$, so $\angle PQB=180^\circ-a$ and the isosceles triangle $PQB$ has $\angle QBP=\angle QPB=\tfrac a2$ and $BP=2\cos\tfrac a2$. The exterior angle of triangle $ABP$ at $P$ is $\angle BPC=\tfrac{3a}2$, and $C=90^\circ-\tfrac a2$. The law of sines in triangle $BPC$ gives
 $$\frac{1}{\sin\frac{3a}2}=\frac{2\cos\frac a2}{\cos\frac a2}=2,$$
 so $\sin\tfrac{3a}2=\tfrac12$ and $a=20^\circ$ or $a=100^\circ$. The second is not feasible: then $B=40^\circ$ is smaller than $\angle QBP=50^\circ$. So $a=20^\circ$, $\angle ACB=80^\circ$ and $\angle APQ=180^\circ-2a=140^\circ$ ({{ref:fig:aime00}}). Then $r=\tfrac{80}{140}=\tfrac47$ and $\lfloor1000r\rfloor=\boxed{571}$.
@@ -1039,7 +1027,7 @@ so $\sin\tfrac{3a}2=\tfrac12$ and $a=20^\circ$ or $a=100^\circ$. The second is n
       solution: String.raw`Each side equals its opposite side and is parallel to it, so the hexagon is symmetric about the midpoint of $AD$, and opposite vertices have heights adding to $10$. So $D$ has height $10$, $E$ has height $8$, and $C$ and $F$ have heights $4$ and $6$. Reflecting in the $y$-axis if needed, take $b>0$ and the vertices counterclockwise. Then $F$ is $B$ turned $120^\circ$ about $A$, so $y_F=\tfrac{\sqrt3}2b-1$.
 
 If $y_F=4$, then $b=\tfrac{10}{\sqrt3}$ and $F=\big(-\tfrac8{\sqrt3},4\big)$. The side has $s^2=\tfrac{112}3$, $CD=-FA=\big(-\tfrac8{\sqrt3},4\big)$, and $BC$ rises by $4$ with length $s$, so $BC=\big(\pm\tfrac8{\sqrt3},4\big)$. The minus sign makes $BC$ parallel to $CD$, so $C=\big(\tfrac{18}{\sqrt3},6\big)$. The vertices are
-$$(0,0),\ \big(\tfrac{10}{\sqrt3},2\big),\ \big(\tfrac{18}{\sqrt3},6\big),\ \big(\tfrac{10}{\sqrt3},10\big),\ (0,8),\ \big(-\tfrac8{\sqrt3},4\big)$$
+$$\begin{gathered}(0,0),\ \big(\tfrac{10}{\sqrt3},2\big),\ \big(\tfrac{18}{\sqrt3},6\big),\\\big(\tfrac{10}{\sqrt3},10\big),\ (0,8),\ \big(-\tfrac8{\sqrt3},4\big)\end{gathered}$$
 ({{ref:fig:aime03h}}), and the shoelace formula gives the area $48\sqrt3$.
 
 If $y_F=6$, then $C$ has height $4$, below $F$, and the same construction gives a hexagon that is not convex. So the answer is $48+3=\boxed{51}$.
@@ -1050,11 +1038,11 @@ If $y_F=6$, then $C$ has height $4$, below $F$, and the same construction gives 
       kind: "practice",
       slug: "2025-aime-ii-12",
       answer: "19",
-      hints: [String.raw`The products $A_1A_i\cdot A_1A_{i+1}$ are all equal, so the lengths from $A_1$ alternate between two values.`, String.raw`Write each side $A_iA_{i+1}$ in terms of $S=A_1A_2+A_1A_{11}$.`],
+      hints: [String.raw`The products $A_1A_i\cdot A_1A_{i+1}$ are all equal, so the lengths from $A_1$ alternate between two values.`, String.raw`The sides $A_iA_{i+1}$ with $2\le i\le 10$ are all equal. What is their length in terms of $S=A_1A_2+A_1A_{11}$?`],
       solution: String.raw`Let $x_i=A_1A_i$. Each triangle has $\sin\angle A_iA_1A_{i+1}=\tfrac5{13}$ and area $1$, so $x_ix_{i+1}=\tfrac{26}5$. The lengths alternate: $x_2=x_4=\dots=x_{10}=p$ and $x_3=\dots=x_{11}=q$ with $pq=\tfrac{26}5$. Each side $A_iA_{i+1}$ for $2\le i\le10$ satisfies
 $$\begin{aligned}A_iA_{i+1}^2&=p^2+q^2-2pq\cdot\tfrac{12}{13}\\&=(p+q)^2-\tfrac{52}5-\tfrac{48}5=S^2-20,\end{aligned}$$
 where $S=p+q=A_1A_2+A_1A_{11}$. The perimeter is $S+9\sqrt{S^2-20}=20$, so
-$$81(S^2-20)=(20-S)^2,\qquad4S^2+2S-101=0,$$
+$$\begin{gathered}81(S^2-20)=(20-S)^2,\\4S^2+2S-101=0,\end{gathered}$$
 and $S=\tfrac{9\sqrt5-1}4$, the positive root. The answer is $9+5+1+4=\boxed{19}$.
 
 The nine angles at $A_1$ add to $9\arccos\tfrac{12}{13}\approx203.6^\circ$, so the angle of the polygon at $A_1$ is reflex, which is why the polygon is not convex ({{ref:fig:aime25}}).
@@ -1065,9 +1053,9 @@ The nine angles at $A_1$ add to $9\arccos\tfrac{12}{13}\approx203.6^\circ$, so t
       kind: "practice",
       slug: "2018-aime-i-13",
       answer: "126",
-      hints: [String.raw`Let $\alpha=\angle AXB$. Find $AI_1$ and $AI_2$ by the law of sines, and $\angle I_1AI_2$.`, String.raw`The area becomes a constant divided by $\sin\alpha$.`],
+      hints: [String.raw`Angle $I_1AI_2$ does not depend on $X$. With $\alpha=\angle AXB$, what are $AI_1$ and $AI_2$?`, String.raw`The area becomes a constant divided by $\sin\alpha$.`],
       solution: String.raw`Let $\alpha=\angle AXB$, and write $a=32$, $b=34$, $c=30$. In triangle $ABX$, $\angle AI_1B=90^\circ+\tfrac\alpha2$, so the law of sines gives $AI_1=\tfrac{c\sin\frac B2}{\cos\frac\alpha2}$. In triangle $ACX$ the angle at $X$ is $180^\circ-\alpha$, so $AI_2=\tfrac{b\sin\frac C2}{\sin\frac\alpha2}$. The angle $I_1AI_2$ is half of $\angle BAX+\angle XAC$, that is $\tfrac A2$ ({{ref:fig:aime18c}}). So
-$$[AI_1I_2]=\tfrac12AI_1\cdot AI_2\sin\tfrac A2=\frac{bc\sin\frac A2\sin\frac B2\sin\frac C2}{\sin\alpha}.$$
+$$\begin{aligned}[AI_1I_2]&=\tfrac12AI_1\cdot AI_2\sin\tfrac A2\\&=\frac{bc\sin\frac A2\sin\frac B2\sin\frac C2}{\sin\alpha}.\end{aligned}$$
 The feasible interval for $\alpha$ contains $90^\circ$, because the triangle is acute and the foot of the altitude from $A$ lies inside $BC$. The minimum is at $\alpha=90^\circ$. With $s=48$ and $\sin\tfrac A2=\sqrt{\tfrac{(s-b)(s-c)}{bc}}$ and its analogues,
 $$\begin{aligned}bc\sin\tfrac A2\sin\tfrac B2\sin\tfrac C2&=\frac{(s-a)(s-b)(s-c)}a\\&=\frac{16\cdot14\cdot18}{32}=\boxed{126}.\end{aligned}$$
 

@@ -203,7 +203,8 @@ Since $[PBC]_s=\tfrac12 a\,d_a$, the weights give $d_a=2K\alpha/a$, and similarl
 Split $DEF$ at $P$ as in {{ref:fig:pedal-proof}}. Oriented areas add even when $P$ is outside $DEF$, so
 
 $$\begin{aligned}
-2[DEF]_s={}&\det(E-P,F-P)+\det(F-P,D-P)\\
+2[DEF]_s={}&\det(E-P,F-P)\\
+&+\det(F-P,D-P)\\
 &+\det(D-P,E-P).
 \end{aligned}$$
 
@@ -321,7 +322,8 @@ Each equation describes a circle about $O$, a single point or nothing.
 Another common reduction uses two squared distances. Let $M$ be the midpoint of $BC$, let $u$ be the vector from $M$ to $B$ and $v$ the vector from $M$ to $P$. Then
 
 $$\begin{aligned}
-PB^2+PC^2&=|v-u|^2+|v+u|^2=2PM^2+\tfrac12BC^2,\\
+PB^2+PC^2&=|v-u|^2+|v+u|^2\\
+&=2PM^2+\tfrac12BC^2,\\
 PB^2-PC^2&=-4\,u\cdot v.
 \end{aligned}$$
 
@@ -533,7 +535,6 @@ Many circles appeared here: the circle through the feet, circles of fixed ratio 
     "p-cycle": {
       kind: "practice",
       answer: "84/13",
-      hints: [String.raw`Can you write each of $X,Y,Z$ as a weighted average of $A,B,C$ alone?`],
       slug: "2022-cmimc-geometry-division-2-6",
       solution: String.raw`The definitions in {{ref:fig:cycle}} give $3Y=A+B+X$, $3Z=B+C+Y$ and $3X=C+A+Z$. Substituting twice yields $13X=5A+2B+6C$. Cycling gives $13Y=6A+5B+2C$ and $13Z=2A+6B+5C$. All weights are positive. In the basis from $A$ toward $B,C$, the two edge vectors from $X$ have coordinates $(3,-4)/13$ and $(4,-1)/13$. Their determinant is $13/169=1/13$, so the area is $1/13$ of $[ABC]=84$ (Heron), which is $84/13$.
 
@@ -945,7 +946,6 @@ Why can we use the perpendicular? The only other possible closest point on the s
     "r-four": {
       kind: "practice",
       answer: "253",
-      hints: [String.raw`How much of each position vector survives in the difference $H-I$?`],
       slug: "2013-pumac-division-a-geometry-6",
       solution: String.raw`With the common center as origin, $H=A+B+C$ and $I=B+C+D$. Thus $HI=AD$. Cycling the missing letter gives $AB=3$, $BC=4$, $CD=5$ and $DA=2$ in {{ref:fig:four}}. The opposite angles are supplementary. Equating the two formulas for $BD^2$ gives $13-12\cos A=41+40\cos A$, so $\cos A=-7/13$. Hence $13BD^2=253$.
 
@@ -967,7 +967,6 @@ The roots are zero and four. Only $4$ gives a positive radius, and both contacts
     "r-sum": {
       kind: "practice",
       answer: "43",
-      hints: [String.raw`Which three equal lengths lie along the cevians?`],
       slug: "2018-pumac-division-a-geometry-5",
       solution: String.raw`All angles are acute since $11^2<9^2+10^2$. In {{ref:fig:sum}}, the area share opposite $A$ is $OD/AD=1-R/AD$. Add the three such equations. The shares sum to one, so the required sum is $2/R$. By Heron, $K=\sqrt{15\cdot6\cdot5\cdot4}=30\sqrt2$. Hence $2/R=8K/(9\cdot10\cdot11)=8\sqrt2/33$. The requested total is $43$.
 
@@ -976,7 +975,6 @@ The roots are zero and four. Only $4$ gives a positive radius, and both contacts
     "r-cancel": {
       kind: "practice",
       answer: "288",
-      hints: [String.raw`What happens to the mixed product in the two squared distances?`],
       slug: "2021-hmmt-february-geometry-6",
       solution: String.raw`In {{ref:fig:cancel}}, choose $O$ as origin. We have $H=A+2M$ and $N=2H-M$. Instead of finding the angle between $H$ and $M$, subtract the equal squares:
 
@@ -1085,7 +1083,7 @@ The point $M$ is inside the circle on chord $BC$, so $MP\cdot MQ=28^2=784$. With
       slug: "2024-aime-i-10",
       solution: String.raw`Angle $A$ is acute, since $5^2+10^2>9^2$, so $AD$ is the symmedian (G2.8.8). Let it meet $BC$ at $K$ ({{ref:fig:aime}}). Then $BK/KC=5^2/10^2=1/4$, so $BK=9/5$ and $KC=36/5$. Stewart's theorem gives
 
-$$AK^2=\frac{100\cdot\tfrac95+25\cdot\tfrac{36}5}{9}-\frac95\cdot\frac{36}5=40-\frac{324}{25}=\frac{676}{25},$$
+$$\begin{aligned}AK^2&=\frac{100\cdot\tfrac95+25\cdot\tfrac{36}5}{9}-\frac95\cdot\frac{36}5\\&=40-\frac{324}{25}=\frac{676}{25},\end{aligned}$$
 
 so $AK=26/5$. The power of $K$ gives $AK\cdot KP=BK\cdot KC=324/25$, so $KP=162/65$. Therefore $AP=\tfrac{26}5+\tfrac{162}{65}=\tfrac{100}{13}$, and the answer is $113$.
 

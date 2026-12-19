@@ -586,7 +586,6 @@ a homothety with ratio $4$. Its center solves $x=4x+3$ and $y=4y-3$, so it is $(
       kind: "practice",
       answer: "C",
       slug: "2020-amc-10b-23",
-      hints: [String.raw`Sort the eight symmetries of the square into those that keep orientation and those that reverse it. What does each kind do to the other?`],
       solution: String.raw`The symmetries of the square split into two sets of four. Call $K$ the identity, the half-turn and the reflections in the two diagonals, and note that the given set is $S=\{L,R,H,V\}$. Composing two members of $S$ gives a member of $K$, and composing a member of $K$ with a member of $S$ gives a member of $S$. (Check one: $L$ then $H$ is a reflection in a diagonal.)
 
 Choose the first $19$ transformations freely, in $4^{19}$ ways. The product of $19$ members of $S$ lies in $S$, and the twentieth must undo it. Every member of $S$ has its inverse in $S$ ($L$ and $R$ undo each other, $H$ and $V$ undo themselves), so exactly one choice works. The count is $4^{19}=2^{38}$, choice (C).`
@@ -595,7 +594,6 @@ Choose the first $19$ transformations freely, in $4^{19}$ ways. The product of $
       kind: "practice",
       answer: "18",
       slug: "2026-chmmc-individual-8",
-      hints: [String.raw`Which angles of $BDC$ and $CBE$ sit at $B$ and $C$? Compare the two perpendiculars with the altitudes of $ABC$.`],
       solution: String.raw`Write $a=BC$. Triangle $BDC$ matches $ABC$ with $B,D,C$ for $A,B,C$, and has twice the area, so $BC=\sqrt2\,AC$ and $AC=\tfrac a{\sqrt2}$. Triangle $CBE$ matches with $C,B,E$ for $A,B,C$ and has four times the area, so $BC=2AB$ and $AB=\tfrac a2$.
 
 The matching also says $\angle DCB=\angle ACB$ and $\angle EBC=\angle ABC$, with $D$ and $E$ across $BC$ from $A$. So line $CD$ is the reflection of line $CA$ in $BC$, and line $BE$ is the reflection of line $BA$. The perpendicular from $B$ to $CD$ is then the reflection of the altitude from $B$, and likewise at $C$. Their meeting point $F$ is the reflection in $BC$ of the orthocenter $H$ ({{ref:fig:chmmc}}).
@@ -662,7 +660,6 @@ The homothety about $H$ with ratio $3$ takes the small circle to the large one a
       kind: "practice",
       answer: "D",
       slug: "2017-amc-12b-24",
-      hints: [String.raw`Put $B=(0,0)$ and $C=(1,0)$. Where can $E$ be if $\angle CEB=90^\circ$ and $CE:EB=AB:BC$?`],
       solution: String.raw`Let $x=AB/BC$ and put $B=(0,0)$, $C=(1,0)$, $A=(0,x)$. From $\triangle ABC\sim\triangle BCD$ we get $CD=\tfrac1x$, so $D=\big(1,\tfrac1x\big)$. Triangle $CEB$ matches $ABC$ with the right angle at $E$ and $CE:EB=x$. So $E$ lies on the circle with diameter $BC$, and
 $$E=\Big(\frac1{1+x^2},\ \frac x{1+x^2}\Big).$$
 Each of $[ABE]$, $[BEC]$ and $[CED]$ equals $\tfrac{x}{2(1+x^2)}$, as {{ref:fig:amc17}} shows: for instance $[ABE]=\tfrac12\cdot x\cdot\tfrac1{1+x^2}$ and $[CED]=\tfrac12\cdot\tfrac1x\cdot\tfrac{x^2}{1+x^2}$.
@@ -805,7 +802,7 @@ Adding, $5(a^2+b^2)=361+484=845$, so $c^2=169$ and $FH=13$.`
       kind: "practice",
       answer: "110",
       slug: "2017-aime-ii-12",
-      hints: [String.raw`Find one map that takes $C_0$ to $C_1$ and $A_0$ to $A_1$. Does it also take $C_1$ to $C_2$?`],
+      hints: [String.raw`Is there one map that takes $C_0$ to $C_1$ and $A_0$ to $A_1$, and also $C_1$ to $C_2$?`],
       solution: String.raw`Put the center of $C_0$ at the origin $O_0$ and $A_0=(1,0)$. Then $C_1$ has center $O_1=(1-r,0)$, and $A_1=O_1+(0,r)$. Let
 $$g(X)=O_1+rR_{90^\circ}X.$$
 It takes $O_0$ to $O_1$ and $A_0$ to $O_1+(0,r)=A_1$, so it takes $C_0$ to $C_1$. It also takes $O_1$ to $O_1+(0,r(1-r))$, which is the center of $C_2$, since $C_2$ has radius $r^2$ and touches $C_1$ internally at $A_1$. The construction repeats itself, so $g$ takes each circle to the next and each $A_n$ to $A_{n+1}$.
@@ -818,7 +815,7 @@ and the answer is $49+61=110$.`
       kind: "practice",
       answer: "24sqrt(10)-49",
       slug: "2019-cmimc-geometry-10",
-      hints: [String.raw`Rotate $C$ to $A$ about $B_1$, then $A$ to $B$ about $C_1$. What single map takes $C$ to $B$?`],
+      hints: [String.raw`A quarter turn about $B_1$ takes $C$ to $A$, and one about $C_1$ takes $A$ to $B$. What single map are the two together?`],
       solution: String.raw`The quarter-turn about $B_1$ takes $C$ to $A$, and the quarter-turn about $C_1$ in the same direction takes $A$ to $B$. By {{ref:compose}} their composition is a half-turn, and it takes $C$ to $B$, so it is the half-turn about the midpoint $N$ of $BC$.
 
 Put $B_1=(-6,6)$ and $C_1=(6,6)$, so $M=(0,6)$. Follow $B_1$: the first quarter-turn fixes it, and the second takes it to $C_1+R_{90^\circ}(-12,0)=(6,-6)$. A half-turn moves a point to its reflection through the center, so $N$ is the midpoint of $(-6,6)$ and $(6,-6)$, which is the origin ({{ref:fig:cmimc}}).
@@ -826,7 +823,7 @@ Put $B_1=(-6,6)$ and $C_1=(6,6)$, so $M=(0,6)$. Follow $B_1$: the first quarter-
 {{fig:cmimc}}
 
 So $B=(u,v)$ and $C=(-u,-v)$. The distances give $u^2+(v-6)^2=49$ and $u^2+(v+6)^2=121$. Subtracting, $24v=72$, so $v=3$ and $u^2=40$; take $u=2\sqrt{10}$, as the other sign is the mirror image. Turning $C$ about $B_1$ gives $A=(3,\ 12-2\sqrt{10})$, and turning $A$ about $C_1$ does give $B$, which checks the directions of both turns. The area is
-$$\begin{aligned}&\tfrac12\Big|\det\big(B-C,\ A-C\big)\Big|\\&\quad=\tfrac12\Big|\det\big((4\sqrt{10},6),\ (3+2\sqrt{10},\,15-2\sqrt{10})\big)\Big|\\&\quad=24\sqrt{10}-49.\end{aligned}$$`
+$$\begin{aligned}&\tfrac12\Big|\det\big(B-C,\ A-C\big)\Big|\\&\;=\tfrac12\Big|\det\big((4\sqrt{10},6),(3+2\sqrt{10},15-2\sqrt{10})\big)\Big|\\&\quad=24\sqrt{10}-49.\end{aligned}$$`
     },
     "h-aime15": {
       kind: "practice",
@@ -834,7 +831,7 @@ $$\begin{aligned}&\tfrac12\Big|\det\big(B-C,\ A-C\big)\Big|\\&\quad=\tfrac12\Big
       slug: "2017-aime-i-15",
       hints: [String.raw`Fix the vertices on the two legs. Where is the third vertex, and what condition puts it on the hypotenuse?`],
       solution: String.raw`Put the right angle at the origin, the leg of length $5$ along the positive $x$-axis and the leg of length $2\sqrt3$ along the positive $y$-axis. Let the vertices on the legs be $X=(x,0)$ and $Y=(0,y)$. The third vertex $Z$ is the image of $Y$ under the rotation about $X$ by $-60^\circ$:
-$$Z=X+R_{-60^\circ}(Y-X)=\Big(\tfrac x2+\tfrac{\sqrt3}2y,\ \tfrac{\sqrt3}2x+\tfrac y2\Big).$$
+$$\begin{aligned}Z&=X+R_{-60^\circ}(Y-X)\\&=\Big(\tfrac x2+\tfrac{\sqrt3}2y,\ \tfrac{\sqrt3}2x+\tfrac y2\Big).\end{aligned}$$
 The hypotenuse is the set of points $(u,v)$ with $\tfrac u5+\tfrac v{2\sqrt3}=1$, and $Z$ lies on it exactly when $7\sqrt3\,x+11y=20\sqrt3$.
 
 The side of the triangle is $XY=\sqrt{x^2+y^2}$, the distance from the origin to $(x,y)$, and $(x,y)$ ranges over that line. The least value of $x^2+y^2$ is the squared distance from the origin to the line:
@@ -858,13 +855,13 @@ Since $961=31^2$ and $31\nmid30240$, the fraction is in lowest terms and $q=961$
       kind: "practice",
       answer: "(1+sqrt(5))/2",
       slug: "2009-hmmt-february-geometry-4",
-      hints: [String.raw`Which homothety takes the incircle of $ABCD$ to $\omega$? Compare the heights of $M$ and $N'$ above line $AC$.`],
+      hints: [String.raw`Which homothety takes the incircle of $ABCD$ to $\omega$? How do the heights of $M$ and $N'$ above line $AC$ compare?`],
       solution: String.raw`Let $AB=t$ and $BC=1$. The kite has area $t$ and semiperimeter $t+1$, so its inradius is $\rho=\tfrac t{1+t}$. The circle $\omega$ has radius $1$, the distance from $C$ to $AB$. Both kites are symmetric about $AC$, so the homothety about $A$ with ratio $\tfrac1\rho$ takes $ABCD$ to $AB'C'D'$, its incircle to $\omega$, and $N$ to $N'$. In {{ref:fig:kite}}, $N'$ is labelled $K$.
 
 {{fig:kite}}
 
 Write $\varphi=\angle BAC$ and measure heights above line $AC$. The point $M$ is $t-\rho$ from $A$ along $AB$, so its height is $(t-\rho)\sin\varphi$. The point $N$ is $\rho$ from $B$ along $BC$, so its height is $(1-\rho)$ times that of $B$, which is $t\sin\varphi$. The homothety multiplies heights by $\tfrac1\rho$. So $MN'\parallel AC$ means
-$$t-\rho=\frac{(1-\rho)t}{\rho},\quad\text{that is,}\quad \frac{t^2}{1+t}\cdot\frac t{1+t}=\frac t{1+t}.$$
+$$\begin{gathered}t-\rho=\frac{(1-\rho)t}{\rho},\\\text{that is,}\quad \frac{t^2}{1+t}\cdot\frac t{1+t}=\frac t{1+t}.\end{gathered}$$
 This gives $t^2=t+1$, so $AB:BC=\tfrac{1+\sqrt5}2$.`
     }
   },

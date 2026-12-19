@@ -979,7 +979,6 @@ so $\beta=\dfrac h{25}=\dfrac{36}{125}$ and $m+n=\boxed{161}$.
       kind: "practice",
       slug: "2018-cmimc-geometry-5",
       answer: "sqrt(3)/3",
-      hints: [String.raw`Two of the four conditions involve faces of equal area. Where does that put $X$?`],
       solution: String.raw`Let $T_0=(0,0,h)$ with $h>0$, and $X$ in the plane $z=0$. The four areas are
 $$\begin{aligned}[T_1T_2T_3]&=\tfrac12,&[T_2T_3T_0]&=\tfrac h2,\\ [T_3T_0T_1]&=\tfrac12\sqrt{2h^2+1},&[T_0T_1T_2]&=\tfrac h2.\end{aligned}$$
 The conditions for $i=1$ and $i=3$ involve the equal areas $\tfrac h2$, so $XT_1=XT_3$ and $X$ is on the perpendicular bisector of $T_1T_3$: $X=(a,a,0)$ ({{ref:fig:cmimc18}}).
@@ -1203,7 +1202,7 @@ __The median.__ $4MA^2=2\cdot49+2\cdot25-a^2=148-a^2$, so $3(148-a^2)=a^2$ and $
       kind: "practice",
       slug: "2025-hmmt-february-geometry-10",
       answer: "sqrt(95/24)",
-      hints: [String.raw`Opposite sides of the hexagon lie in opposite faces. How do their lengths change when the plane moves parallel to itself, and what are they when it passes through the center?`, String.raw`Call $d_x$ the distance from the center to the plane measured along the $x$-axis. How do $d_x$, $d_y$, $d_z$ give the distance to the plane?`],
+      hints: [String.raw`Opposite sides of the hexagon lie in opposite faces. How do their lengths change when the plane moves parallel to itself, and what are they when it passes through the center?`, String.raw`If $d_x$ is the distance from the center to the plane measured along the $x$-axis, how do $d_x$, $d_y$, $d_z$ give the distance to the plane?`],
       solution: String.raw`__The section.__ Let the box be $|x|\le a$, $|y|\le b$, $|z|\le c$, and the plane $n\cdot X=D$ with $n=(n_x,n_y,n_z)$ a unit vector with positive entries, so $D$ is the distance from the center. A hexagonal section visits the faces in the order $x,y,z,-x,-y,-z$, so opposite sides of the hexagon lie in opposite faces. The given sides in order are $45,66,63,55,54,77$, so the opposite pairs are $(45,55)$, $(66,54)$ and $(63,77)$ ({{ref:fig:hmmt25}}).
 
 __One pair.__ In the face $x=a$ the plane is the line $n_yy+n_zz=D-n_xa$, which cuts off a corner of the face rectangle. That side has length

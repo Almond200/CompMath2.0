@@ -556,7 +556,6 @@ __Existence.__ $PA$ and $PC$ are the roots $\tfrac12\left(\sqrt{133}\pm\sqrt{61}
       kind: "practice",
       slug: "2013-pumac-division-a-geometry-8",
       answer: "15",
-      hints: [String.raw`Put the common point at the origin with the chords along the axes. How far is each chord from the center of the sphere?`],
       solution: String.raw`Put the common point $P$ at the origin with the chords of lengths $5$, $6$, $7$ along the $x$-, $y$- and $z$-axes, and let the center be $O=(a,b,c)$. The chord along the $x$-axis is at distance $\sqrt{b^2+c^2}$ from $O$ and has half-length $\tfrac52$, so $R^2=b^2+c^2+\tfrac{25}4$, and similarly
 $$R^2=a^2+c^2+9,\qquad R^2=a^2+b^2+\tfrac{49}4.$$
 Adding the last two and subtracting the first,
@@ -716,7 +715,6 @@ $$\begin{aligned}\tfrac12(25+25-36)&=7,\\\tfrac12(36+25-25)&=18,\ \text{and }18\
       kind: "practice",
       slug: "2024-amc-12a-24",
       answer: "D",
-      hints: [String.raw`Which triangles can be the four faces of a disphenoid?`],
       solution: String.raw`__The faces are acute.__ A disphenoid has equal opposite edges, so by {{ref:box}} its face must be acute; conversely every acute triangle is the face of one. So the question is the least area of an acute scalene triangle with integer sides $a<b<c$.
 
 __The smallest sides.__ Acute means $a^2+b^2>c^2\ge(b+1)^2$, so $a^2>2b+1\ge2a+3$, which fails for $a\le3$. So $a\ge4$ and $b\ge5$.
@@ -864,7 +862,6 @@ __The slab, by decomposition.__ The part with $x+y+z\le1$ is the corner tetrahed
       kind: "practice",
       slug: "2013-pumac-division-b-geometry-3",
       answer: "432",
-      hints: [String.raw`A section through the center is symmetric about the center. How many sides can it have, and which faces of the cube do its sides lie on?`],
       solution: String.raw`Put the cube at $-1\le x,y,z\le1$. A plane through the center gives a section that is symmetric about the center, so it has an even number of sides, each on a different face: $4$ or $6$.
 
 __Squares.__ A quadrilateral section misses two opposite faces, say $z=\pm1$, so its vertices are on the four vertical edges, at heights $z(x,y)=-(\alpha x+\beta y)$ for $(x,y)=(\pm1,\pm1)$. Its diagonals have squared lengths $8+4(\alpha+\beta)^2$ and $8+4(\alpha-\beta)^2$, and its sides $4+4\alpha^2$ and $4+4\beta^2$. A square needs equal diagonals, so $\alpha\beta=0$, and equal sides, so $|\alpha|=|\beta|$. So $\alpha=\beta=0$: the three sections parallel to the faces, squares of area $4$.
@@ -1143,7 +1140,6 @@ choice $\boxed{\text{(D)}}$.
       kind: "practice",
       slug: "2017-pumac-division-a-geometry-3",
       answer: "323",
-      hints: [String.raw`Project the section onto the base. What is the projection, and by what factor does the projection shrink areas?`],
       solution: String.raw`Put the base in $z=0$ with $A=(6,0,0)$, $C=(-3,3\sqrt3,0)$, $E=(-3,-3\sqrt3,0)$. The triangle $ACE$ is equilateral with side $6\sqrt3$, so $C$ is at distance $9$ from the line $AE$, and the plane through $A$, $E$ and $C'$ rises $5$ over the horizontal distance $9$.
 
 __The section.__ Over the side of $AE$ that contains $B$, $C$, $D$, the plane's height is $\tfrac59$ times the distance to $AE$. That distance is $6$ at $B$ and at $D$ and $9$ at $C$, so the height stays within $[0,5]$, reaching $5$ only at $C'$. On the other side the plane is below the base. So the section is the pentagon with vertices $A$, $E$ and the points above $B$, $C$, $D$, and its projection is the pentagon $ABCDE$: the hexagon of area $54\sqrt3$ minus the triangle $EFA$, of area $\tfrac12\cdot36\sin120^\circ=9\sqrt3$, leaving $45\sqrt3$ ({{ref:fig:pumac17}}).
@@ -1222,7 +1218,7 @@ So $r=10$, choice $\boxed{\text{(B)}}$. Such a box exists: $c=4$ with $a,b=12\pm
       kind: "practice",
       slug: "2004-hmmt-february-geometry-9",
       answer: "1/2",
-      hints: [String.raw`Put the tetrahedron on alternate corners of a cube. Which four inequalities describe it, and which describe its reflection?`],
+      hints: [String.raw`A regular tetrahedron sits on alternate corners of a cube. Which four inequalities describe it, and which describe its reflection?`],
       solution: String.raw`Put the tetrahedron at the alternate corners $(1,1,1)$, $(1,-1,-1)$, $(-1,1,-1)$, $(-1,-1,1)$ of the cube $[-1,1]^3$. Its faces are $x+y+z=-1$ and the three planes $x-y-z=-1$, $-x+y-z=-1$, $-x-y+z=-1$, so it is the set where
 $$\begin{aligned}x+y+z&\ge-1,&x-y-z&\ge-1,\\-x+y-z&\ge-1,&-x-y+z&\ge-1.\end{aligned}$$
 The reflection through the center negates each expression, so the intersection is the set where all eight $\pm x\pm y\pm z$ are at most $1$: the octahedron $|x|+|y|+|z|\le1$, whose vertices $(\pm1,0,0)$, $(0,\pm1,0)$, $(0,0,\pm1)$ are the midpoints of the edges of the tetrahedron ({{ref:fig:hmmt04}}).
@@ -1305,7 +1301,7 @@ The corner reaches $\tfrac{\ell}{\sqrt3}=2\sqrt2<10$ below the rim, and $\ell<8$
       kind: "practice",
       slug: "2020-aime-ii-7",
       answer: "298",
-      hints: [String.raw`Replace each cone by the two planes tangent to it along the generators in the plane of the axes. Can positive weights make their normals cancel?`],
+      hints: [String.raw`Each cone has two tangent planes along the generators in the plane of the axes. Can positive weights make the normals of these four planes cancel?`],
       solution: String.raw`Put the axes along the $x$- and $y$-axes, meeting at the origin. The first cone has its apex at $(5,0,0)$ and its base in the plane $x=-3$, with radius $3$; the second is the same along $y$.
 
 __The bound.__ The plane tangent to the first cone along the generator through $(-3,3,0)$ contains that generator and the vertical direction: it is $3x+8y=15$, with the cone on the side $3x+8y\le15$. So the first cone lies in $3x\pm8y\le15$ and the second in $\pm8x+3y\le15$. A ball of radius $r$ with center $(a,b,c)$ inside both cones satisfies
@@ -1320,7 +1316,7 @@ __The witness.__ The ball of radius $\tfrac{15}{\sqrt{73}}$ about the origin wor
       kind: "practice",
       slug: "2020-cmimc-geometry-10",
       answer: "sqrt(4+sqrt(3))",
-      hints: [String.raw`Put the tetrahedron in its box. What do the volume, the face area and the side $3$ say about the squared edges of the box?`],
+      hints: [String.raw`A tetrahedron with four congruent faces sits in a box. What do the volume, the face area and the side $3$ say about the squared edges of the box?`],
       solution: String.raw`__The box.__ Four congruent faces mean equal opposite edges, and the face is acute, so by {{ref:box}} the tetrahedron sits in a box with squared edges $X$, $Y$, $Z$; the sides of the face have squares $X+Y$, $Y+Z$, $Z+X$. The volume is $\tfrac13\sqrt{XYZ}=4$, so $XYZ=144$. Each face has area $6$, and by the cross product of {{ref:e-aime24}}, $\tfrac14(XY+YZ+ZX)=36$. Let the side $3$ be the one with $X+Y=9$.
 
 __Solving.__ With $P=XY$, $Z=\tfrac{144}P$, and $XY+Z(X+Y)=144$ becomes
@@ -1337,7 +1333,7 @@ so $(abc)^2=9\left(256+64\sqrt3\right)=576\left(4+\sqrt3\right)$ and $R=\sqrt{4+
       kind: "practice",
       slug: "2002-aime-i-15",
       answer: "163",
-      hints: [String.raw`Put the square in the plane $z=0$. Where can $E$ be, given its distance to the face and its distances to $C$ and $D$?`, String.raw`The face $ADEG$ is a plane through the line $AD$. Which plane, and where on it can $G$ be, given the trapezoid?`],
+      hints: [String.raw`With the square in the plane $z=0$, where can $E$ be, given its distance to the face and its distances to $C$ and $D$?`, String.raw`The face $ADEG$ is a plane through the line $AD$. Which plane, and where on it can $G$ be, given the trapezoid?`],
       solution: String.raw`__The point $E$.__ Put $A=(0,0,0)$, $B=(12,0,0)$, $C=(12,12,0)$, $D=(0,12,0)$. $CE=DE$ puts $E$ above the line $x=6$, and the distance from $E$ to the face $ABCD$ is $12$, so $E=(6,e,12)$ with its foot $(6,e,0)$ in the square, for the distance to the face to be the height. Then $CE^2=36+(12-e)^2+144=196$ gives $e=8$; the other root $e=16$ puts the foot outside the square.
 
 __The point $G$.__ The plane $ADE$ contains the $y$-direction and $E$, so it is $z=2x$; the plane $BCE$ is $z=24-2x$. In the trapezoid, $GF$ is parallel to $AB$ with $GF=6$ and $AG=BF$, so $G=(3,g,h)$ and $F=(9,g,h)$. $G$ is in $z=2x$, so $h=6$, and $F$ is then in $z=24-2x$ as it must be. Finally $AG^2=9+g^2+36=64$ gives $g^2=19$ ({{ref:fig:aime02}}).
@@ -1353,7 +1349,7 @@ With $g=\sqrt{19}$ the points $F$ and $G$ lie on the inner side of the plane $AB
       kind: "practice",
       slug: "2023-aime-ii-14",
       answer: "751",
-      hints: [String.raw`Write $B$, $C$, $D$ as $A$ plus sums of the three edges at $A$. What are the heights of the three edges, and what is the edge of the cube?`, String.raw`Which part of the cube is above height $7$? Is it a whole corner tetrahedron?`],
+      hints: [String.raw`$B$, $C$, $D$ are $A$ plus sums of the three edges at $A$. What are the heights of the three edges, and what is the edge of the cube?`, String.raw`Which part of the cube is above height $7$? Is it a whole corner tetrahedron?`],
       solution: String.raw`__The edges.__ Let $\mathbf e_1$, $\mathbf e_2$, $\mathbf e_3$ be the edges at $A$, with $B=A+\mathbf e_1$. Then $AC$ is a face diagonal not containing $\mathbf e_1$, so $C=A+\mathbf e_2+\mathbf e_3$ and $D=C+\mathbf e_1$. Let $h_i$ be the height gained along $\mathbf e_i$. Then $h_1=2$, $h_2+h_3=8$, and $D$ at $10$ checks. The plane $ABDC$ is vertical, so the vertical direction is a combination of $\mathbf e_1$ and $\mathbf e_2+\mathbf e_3$, and it has equal components on $\mathbf e_2$ and $\mathbf e_3$: $h_2=h_3=4$. The vertical unit vector has components $\tfrac{h_i}s$ on the unit edges, so $h_1^2+h_2^2+h_3^2=s^2$, and $s^2=4+16+16=36$: the cube has edge $6$.
 
 __The water.__ A point $A+x\mathbf e_1+y\mathbf e_2+z\mathbf e_3$ with $0\le x,y,z\le1$ is at height $2x+4y+4z$. The air is where $2x+4y+4z>7$; with $x'=1-x$, $y'=1-y$, $z'=1-z$ this is $2x'+4y'+4z'<3$, a corner at $D$ ({{ref:fig:aime23b}}). That corner has legs $\tfrac32$, $\tfrac34$, $\tfrac34$ in these coordinates, and the leg $\tfrac32$ pokes out of the cube, past $x'=1$; the part outside is the smaller corner $2(x'-1)+4y'+4z'<1$, with legs $\tfrac12$, $\tfrac14$, $\tfrac14$. So the air fills
