@@ -11,6 +11,8 @@
 
 ## Current state (updated 2026-12-19)
 
+**Problem diagnostics resumed at the owner's request (2026-12-19).** The 2018 SMT is complete across all four indexed papers. The [review register](tools/data/diagnostic-reviews.json) now covers 371 distinct problems across 453 appearances. [Audit notes](AUDITS.md#2018-smt-diagnostics) record the repeats and grading changes. For the next batch, check the live register and [aliases](js/data/problems/problem-aliases.json) before selecting unreviewed BMT, PUMaC or SMT problems around 2000 Elo and above. The 2019 SMT has 14 unreviewed problems at 2000 Elo or higher at this checkpoint.
+
 **Algebra III · A3.7 (2026-12-18).** A3.7 follows both ends of finite sums, works through factorial and inverse tangent telescoping, and proves the tail estimates behind infinite sums. Next up is A3.8.
 
 **Volume II approved (owner, 2026-12-17).** Algebra II, Combinatorics & Probability II and Number Theory II are approved as reviewed, with the decisions their review notes list; their 44 chapters are at S5 in `curriculum/TRACKER.md`, as Geometry II's are. The owner also approved the Volume I and Volume III plans the same day.
@@ -51,7 +53,7 @@
 
 ### Earlier project checkpoints
 
-**Moved here from "Current state" on 2026-12-12** (the problem-diagnostics checkpoint, paused since 2026-12-06, and the app notes of November):
+**Moved here from "Current state" on 2026-12-12** (the problem-diagnostics checkpoint, paused on 2026-12-06, and the app notes of November):
 
 **Problem diagnostics, December 4 checkpoint (PR #515).** The register covers **182 distinct problems across 242 catalog appearances**. Of these, 170 were completed after the 12-problem handoff in PR #502, 114 of them in PR #515. There are 56 BMT, 57 PUMaC and 65 SMT identities in addition to the four pilots below. PR #515 corrected four imported keys (2018 SMT Geometry 4, 2020 SMT Algebra 5, 2023 SMT Algebra 7 / General 25), accepts both kite areas for 2020 SMT Geometry 4, and grades 2023 PUMaC Algebra A7 as the mean over the 119 quartics; none of these is placed in the new books. Individual papers remain in progress. [Completed problems, verified answers and Elo decisions](AUDITS.md#problem-diagnostics-through-pr-515)
 
@@ -64,7 +66,7 @@ Open an incorrect result in Practice or Arena and expand **Mark your mistake** t
 | Number theory | 1999 AIME #7 |
 | Combinatorics | 2021 Fall AMC 12A #25 |
 
-**If the owner resumes the diagnostics.** Select unregistered BMT, PUMaC and SMT problems around 2000 Elo and above. Exclude every identity in the live register and all its aliases, including cross-division and cross-paper appearances. [Review register](tools/data/diagnostic-reviews.json) · [Catalog aliases](js/data/problems/problem-aliases.json)
+**Queue at that checkpoint.** Select unregistered BMT, PUMaC and SMT problems around 2000 Elo and above. Exclude every identity in the live register and all its aliases, including cross-division and cross-paper appearances. [Review register](tools/data/diagnostic-reviews.json) · [Catalog aliases](js/data/problems/problem-aliases.json)
 
 **Audit procedure.** Solve from the statement before opening the stored answer, exact rating, solution, topics or cards. Verify against the contest source, compare the shortest verified route to the rating anchors, and record the derivation. Synchronize confirmed duplicates. Test each problem’s follow-up choices in both Practice and Arena, including switching activities, opening the selected card and clearing the recommendation. Student-performance calibration and evidence of learning gains remain pending. [Rating anchors](tools/data/initial-rating-anchors.json) · [Tricycle wording](QUESTIONS.md#bmt-tricycle-wording) · [Princeton radical domain](QUESTIONS.md#pumac-radical-domain)
 

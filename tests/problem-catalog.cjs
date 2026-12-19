@@ -83,6 +83,19 @@ for (const [slug, review] of Object.entries(reviews)) {
   }
 }
 
+// Both copies of each repeated question must lead to the same complete review.
+const smt2018 = catalog.problems.filter(p => p.slug.startsWith('2018-smt-'));
+assert.equal(smt2018.length, 55);
+assert.equal(new Set(smt2018.map(p => p.identity)).size, 53);
+assert.equal(aliases['2018-smt-general-7'], '2018-smt-discrete-1');
+assert.equal(aliases['2018-smt-general-22'], '2018-smt-discrete-4');
+for (const p of smt2018) {
+  assert(reviews[p.identity] && p.strategy, p.slug);
+  const {choices} = activity.guidanceFor(p.slug).diagnostic;
+  for (const id of ['concept','starting','recognition','carelessness','timing','connect','different','none'])
+    assert(choices[id], p.slug + ' / ' + id);
+}
+
 const octagon = catalog.bySlug['2018-amc-10b-17'];
 const reported = diagnosis => arena.studyRecommendations([{
   kind:'problem', source:'arena', item:octagon.slug, at:now, outcome:'incorrect',

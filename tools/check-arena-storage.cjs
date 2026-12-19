@@ -463,6 +463,8 @@ async function checkReviewGradingNote(browser) {
 
 async function checkAnchorReview(browser) {
   const page = await browser.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
   const slug = '2018-amc-10b-17';
   await page.goto(base + '/#/arena');
   await page.locator('#arena-start').waitFor();
@@ -500,6 +502,7 @@ async function checkAnchorReview(browser) {
   await retry.click();
   await page.locator('#finish-practice').waitFor();
   assert.deepEqual(await page.evaluate(() => JSON.parse(localStorage.getItem('mq-practice-sets'))[0].slugs), [slug]);
+  assert.deepEqual(errors, [], 'opening an untimed retry should redirect without errors');
   await page.close();
 }
 

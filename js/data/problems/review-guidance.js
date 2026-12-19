@@ -14121,5 +14121,2110 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2018-smt-algebra-1": {
+    "practiceCard": "linear-elimination",
+    "insight": "Look for a combination of receipts that leaves one of each fruit.",
+    "check": "Check the subtraction in cents so that the decimal point stays in place.",
+    "diagnostic": {
+      "question": "What made it hard to price the two fruits together?",
+      "choices": {
+        "concept": {
+          "label": "Subtracting whole purchases",
+          "task": "Write each receipt as an equation and subtract the item counts and the totals in the same order.",
+          "card": "linear-elimination"
+        },
+        "starting": {
+          "label": "Choosing a multiplier",
+          "task": "List the fruit counts after doubling each receipt separately. Which pair of counts exceeds the other receipt by one in both columns?",
+          "card": "linear-elimination"
+        },
+        "recognition": {
+          "label": "Seeing the useful difference",
+          "task": "Subtract the smaller receipt from the larger one. Compare what remains with the items you want."
+        },
+        "carelessness": {
+          "label": "Working with prices",
+          "task": "Repeat the subtraction using 880 and 1400 cents. Convert back to dollars only at the end."
+        },
+        "timing": {
+          "label": "Solving both prices separately",
+          "task": "Try to get the requested basket in one subtraction. Write just the fruit counts first."
+        },
+        "connect": {
+          "label": "Changing the target basket",
+          "task": "Find the price of two avocados and one pineapple from the same receipts."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use your individual prices to reconstruct both receipts before adding them."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-algebra-2": {
+    "practiceCard": "geometric-series",
+    "insight": "The shared term c has two descriptions.",
+    "check": "Check both triples in order, including the requirement that the terms increase.",
+    "diagnostic": {
+      "question": "Where did the two progressions become difficult to combine?",
+      "choices": {
+        "concept": {
+          "label": "Using the common ratio",
+          "task": "Equate the two successive ratios among the first three terms. Clear the denominators.",
+          "card": "geometric-series"
+        },
+        "starting": {
+          "label": "Writing the midpoint condition",
+          "task": "In the last three terms, mark the term that is the average of its neighbors.",
+          "card": "arithmetic-series"
+        },
+        "recognition": {
+          "label": "Eliminating a shared term",
+          "task": "Write c in terms of b two ways and set them equal. Which term can you remove without dividing by an unknown?"
+        },
+        "carelessness": {
+          "label": "Selecting a root",
+          "task": "Find both roots of the resulting quadratic and reconstruct c for each. Check all three inequalities.",
+          "card": "quadratic-formula"
+        },
+        "timing": {
+          "label": "Searching possible ratios",
+          "task": "Start with b as the only unknown and replace c by the average of b and 24."
+        },
+        "connect": {
+          "label": "Changing the endpoint",
+          "task": "Keep the first term 8 and change the last to 48. Check whether an increasing sequence still exists."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write down your four terms and compare the first two ratios and the last two differences."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-algebra-3": {
+    "practiceCard": "vietas-general",
+    "insight": "Adding the fractions turns the numerator into the sum of the pairwise products.",
+    "check": "Check the sign of the constant in the expanded product of three monic linear factors.",
+    "diagnostic": {
+      "question": "Which part of the reciprocal sum slowed you down?",
+      "choices": {
+        "concept": {
+          "label": "Reading the coefficients",
+          "task": "Expand (x−r)(x−s)(x−t) just far enough to identify the linear and constant terms.",
+          "card": "vietas-general"
+        },
+        "starting": {
+          "label": "Combining the fractions",
+          "task": "Use rst as the denominator. Write down which two factors remain above each fraction."
+        },
+        "recognition": {
+          "label": "Choosing the symmetric sum",
+          "task": "For each reciprocal write the product of the other two roots. Decide whether you need the sum of roots or the sum of pairs."
+        },
+        "carelessness": {
+          "label": "Checking signs",
+          "task": "Test your coefficient rule on roots 1, 2 and 3 by adding their reciprocals directly."
+        },
+        "timing": {
+          "label": "Solving for all three roots",
+          "task": "Cover the quadratic coefficient. Find the reciprocal sum using only the last two coefficients."
+        },
+        "connect": {
+          "label": "Testing the role of zero",
+          "task": "Change the constant term to zero and explain which part of the reciprocal calculation breaks."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Factor out the root 1 and use the sum and product of the other two roots to check your result."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-algebra-4": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "The two factor magnitudes differ by twelve regardless of their common sign.",
+    "check": "Changing the sign of m+1 preserves the square. Use that symmetry to check for a missing solution.",
+    "diagnostic": {
+      "question": "Which part of finding all integer pairs needs another try?",
+      "choices": {
+        "concept": {
+          "label": "Proving the powers are forced",
+          "task": "Factor the smaller power out of the difference of two powers of two. How many factors of two remain in the bracket?",
+          "card": "exponent-tracking"
+        },
+        "starting": {
+          "label": "Factoring the quadratic",
+          "task": "Complete the square around m+1. Write the remaining difference of squares as a product.",
+          "card": "difference-of-squares"
+        },
+        "recognition": {
+          "label": "Recognizing a fixed gap",
+          "task": "Write both factors on a number line for one large positive m and one large negative m. Compare their absolute differences."
+        },
+        "carelessness": {
+          "label": "Recovering negative factors",
+          "task": "Order both negative factors from smaller to larger and check their difference before solving for m."
+        },
+        "timing": {
+          "label": "Trying many exponents",
+          "task": "Start from the prime factorization of twelve. Extract the smaller power before looking for the larger one."
+        },
+        "connect": {
+          "label": "Changing the gap",
+          "task": "Find all positive powers of two that differ by 24. Compare their exponents with the original pair."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Prove that no larger power can work and substitute each proposed pair in the original equation."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-algebra-5": {
+    "practiceCard": "geometric-series",
+    "insight": "Use the given equality to write the initial value as a power of the ratio.",
+    "check": "For ratios between zero and one, positive exponents give values below one.",
+    "diagnostic": {
+      "question": "Where did the first index below one become difficult to locate?",
+      "choices": {
+        "concept": {
+          "label": "Cubing a whole term",
+          "task": "Cube both the leading factor and the power of the ratio. Divide by the smaller indexed term.",
+          "card": "exponent-laws"
+        },
+        "starting": {
+          "label": "Indexing the terms",
+          "task": "Write the first three terms starting with A. Count the ratio factors needed for terms 34 and 1357.",
+          "card": "geometric-series"
+        },
+        "recognition": {
+          "label": "Removing the initial value",
+          "task": "Isolate the square of the initial term as a power of r. Explain why only the positive square root works."
+        },
+        "carelessness": {
+          "label": "Direction of the inequality",
+          "task": "Use a ratio of one quarter and test exponents −1/2 and 1/2. Apply the same comparison to consecutive indices."
+        },
+        "timing": {
+          "label": "Working with large powers",
+          "task": "Use a table of exponents. Write the indices of the two terms first, then cube by tripling the exponent."
+        },
+        "connect": {
+          "label": "Checking an exact crossing",
+          "task": "Try a sequence starting at 8 with ratio one half. Which index first gives a term strictly below one?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Take logarithms of all terms and check where the resulting arithmetic sequence crosses zero."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-algebra-6": {
+    "practiceCard": "square-of-sum",
+    "insight": "Squaring the total counts both orders of each pair.",
+    "check": "Flipping one sign changes the total by two. Check that your chosen total can actually occur.",
+    "diagnostic": {
+      "question": "Which step in minimizing the positive pair sum was difficult?",
+      "choices": {
+        "concept": {
+          "label": "Expanding the square",
+          "task": "Expand a sum of three signs squared. Mark the diagonal terms and pair the remaining products.",
+          "card": "square-of-sum"
+        },
+        "starting": {
+          "label": "Finding the first positive value",
+          "task": "List the possible totals for six signs. Use their spacing to choose a magnitude just above the square root of 2018."
+        },
+        "recognition": {
+          "label": "Choosing a useful total",
+          "task": "Compare the number of terms in a fully expanded square with the number of pairs having i less than j."
+        },
+        "carelessness": {
+          "label": "Showing the value occurs",
+          "task": "Solve for the two counts of signs using their sum and difference. Recompute the pair sum from those counts."
+        },
+        "timing": {
+          "label": "Enumerating sign patterns",
+          "task": "Group all sign assignments by their number of plus signs. Which two neighboring even totals bracket the threshold?"
+        },
+        "connect": {
+          "label": "Testing parity",
+          "task": "Repeat the problem with nine signs. Pay attention to the choice giving a pair sum of zero."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count pairs of equal signs and pairs of opposite signs separately. Express their difference using the number of plus signs."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-algebra-9": {
+    "practiceCard": "system-as-polynomial-product",
+    "insight": "Read the five equations as the successive coefficients of a single product.",
+    "check": "Each copy of a linear factor placed in the quadratic must be removed from the cubic.",
+    "diagnostic": {
+      "question": "Which step in reconstructing the polynomial product needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding repeated factors",
+          "task": "Evaluate the quintic at −2 and −3. After each exact division, test the same root again.",
+          "card": "factor-remainder-theorem"
+        },
+        "starting": {
+          "label": "Recognizing the product",
+          "task": "Start with the constant ce and the next coefficient cd+be. Build the two factors from their lowest powers upward.",
+          "card": "system-as-polynomial-product"
+        },
+        "recognition": {
+          "label": "Accounting for multiplicities",
+          "task": "Lay out five cards marked with the five roots. Which different pairs can you put into a monic quadratic?"
+        },
+        "carelessness": {
+          "label": "Reading b and d",
+          "task": "Make one row for each possible quadratic. Track the coefficient of x in each factor, then add the two entries.",
+          "card": "comparing-coefficients"
+        },
+        "timing": {
+          "label": "Searching five integers",
+          "task": "Read the equations in descending powers and write the entire quintic before trying any constants."
+        },
+        "connect": {
+          "label": "Checking uniqueness",
+          "task": "For each possible quadratic ask whether two different monic cubics could give the same product. Justify your answer."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you enumerated divisors of 72, show that every remaining choice solves all five equations and that the list is exhaustive."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-algebra-10": {
+    "practiceCard": "root-transformations",
+    "insight": "Make each requested fraction a root of a new polynomial.",
+    "check": "Only the two highest coefficients matter for the sum. The constant in the original polynomial contributes to the leading one.",
+    "diagnostic": {
+      "question": "Which part of transforming the roots needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding the next coefficient",
+          "task": "Expand only the constant and linear terms in (1−t) to powers 2, 3 and 4. Generalize the pattern.",
+          "card": "binomial-theorem"
+        },
+        "starting": {
+          "label": "Inverting the substitution",
+          "task": "Solve y=1/(1−x) for x. Check why substituting x=1 into the original polynomial matters.",
+          "card": "root-transformations"
+        },
+        "recognition": {
+          "label": "Reading off the leading term",
+          "task": "Explain why the leading coefficient of the transformed polynomial is the original polynomial evaluated at one."
+        },
+        "carelessness": {
+          "label": "Taking the coefficient ratio",
+          "task": "Use a quadratic with a leading coefficient other than one to check the sign and denominator in the root sum.",
+          "card": "vietas-general"
+        },
+        "timing": {
+          "label": "Expanding too many terms",
+          "task": "For a ninth power retain only the terms contributing to the two highest degrees. Apply the same shortcut to every power."
+        },
+        "connect": {
+          "label": "Testing a smaller polynomial",
+          "task": "Try the transformation on a quadratic with roots two and four. Compare with the sum of the two fractions computed directly."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare the linear and constant coefficients of P(1+t) by expanding its factored form."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-discrete-1": {
+    "practiceCard": "casework-method",
+    "insight": "Group arrangements by their first digit.",
+    "check": "In the group beginning with two, compare the smallest possible suffix with 018.",
+    "diagnostic": {
+      "question": "What was tricky about counting the numbers above 2018?",
+      "choices": {
+        "concept": {
+          "label": "Allowing a leading zero",
+          "task": "Arrange 0, 1 and 2 in every order. Keep the strings starting with zero, then repeat the count with four digits.",
+          "card": "permutations-combinations"
+        },
+        "starting": {
+          "label": "Separating the cases",
+          "task": "Make four groups by thousands digit. Which group needs a second comparison?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Ordering the suffixes",
+          "task": "Put the three digits after the leading 2 in ascending order. How many rearrangements can make that suffix smaller?"
+        },
+        "carelessness": {
+          "label": "Checking the strict inequality",
+          "task": "List the six strings beginning with 2. Cross out any that equal or fall below the threshold.",
+          "card": "basic-probability"
+        },
+        "timing": {
+          "label": "Listing every arrangement",
+          "task": "Count an entire block at once when the first digit alone settles the comparison."
+        },
+        "connect": {
+          "label": "Changing the threshold",
+          "task": "Use the same four digits and ask for numbers above 2081. Which block needs recounting?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the strings at most 2018 instead, including equality, then subtract from the full sample space."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-discrete-2": {
+    "practiceCard": "digit-sum-carries",
+    "insight": "Only a trailing run of nines propagates the carry.",
+    "check": "Check that the example attaining the bound has digit sum 2018 before the addition.",
+    "diagnostic": {
+      "question": "Which part of the carry argument was difficult?",
+      "choices": {
+        "concept": {
+          "label": "Tracking a carry",
+          "task": "Compare 2999 and 9929 after adding one. Mark exactly which digits change.",
+          "card": "digit-sum-carries"
+        },
+        "starting": {
+          "label": "Bounding the run",
+          "task": "Divide the digit sum by nine. Decide how many whole nines you can put at the end."
+        },
+        "recognition": {
+          "label": "Finding which nines matter",
+          "task": "Compare 929 and 299. They have the same digit sum. Which gives a smaller digit sum after adding one?"
+        },
+        "carelessness": {
+          "label": "Attaining the bound",
+          "task": "Place the remainder in front of the nines. Check both digit sums before claiming a minimum."
+        },
+        "timing": {
+          "label": "Writing hundreds of digits",
+          "task": "Represent the trailing run by its length. Express the change in digit sum using only that length."
+        },
+        "connect": {
+          "label": "Testing a multiple of nine",
+          "task": "Try a starting digit sum of 27. Explain how a new leading digit can appear."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use congruence modulo nine for a lower bound and construct an integer that reaches it."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-discrete-3": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Add the weights of the odd faces before dividing by the total weight.",
+    "check": "An odd last face would make the odd probability greater than half.",
+    "diagnostic": {
+      "question": "Where did the weighted die calculation get difficult?",
+      "choices": {
+        "concept": {
+          "label": "Turning likelihoods into weights",
+          "task": "Write the probabilities of faces 1 through 4 in terms of the probability of 1. Normalize their sum.",
+          "card": "basic-probability"
+        },
+        "starting": {
+          "label": "Deciding the parity of n",
+          "task": "Pair each even face with the odd face just above it when n is odd. Which side has more weight?",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Comparing with one half",
+          "task": "For six and seven faces, compare total odd and even weights without dividing by the grand total."
+        },
+        "carelessness": {
+          "label": "Summing the odd weights",
+          "task": "Write the first m odd weights as an arithmetic sequence. Check the formula on three terms.",
+          "card": "arithmetic-series"
+        },
+        "timing": {
+          "label": "Adding each face separately",
+          "task": "Write the odd total as a square. Cancel the common factor before solving for the face count."
+        },
+        "connect": {
+          "label": "Changing the target probability",
+          "task": "Can this weighting give exactly one half on any finite die? Check both parities."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare the sums of odd and even weights directly using the ratio 17 to 18."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-discrete-4": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "The unchanged factor determines which primes must have odd exponents in the replacement.",
+    "check": "Compare digits in the same positions. The changed product must be a square, even if neither factor is one.",
+    "diagnostic": {
+      "question": "What made it hard to find the one-digit change?",
+      "choices": {
+        "concept": {
+          "label": "Identifying the required primes",
+          "task": "Factor 605. Remove pairs of equal primes and identify the factor still needed for a square.",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "starting": {
+          "label": "Deciding which number to change",
+          "task": "Hold 435 fixed. List its square multiples below 1000 and compare each with 605.",
+          "card": "organized-listing"
+        },
+        "recognition": {
+          "label": "Filtering square multiples",
+          "task": "Keep 605 unchanged and factor it. Determine what form the other factor must take without testing any products."
+        },
+        "carelessness": {
+          "label": "Checking one changed digit",
+          "task": "Write the candidate factors in three columns. Reject any row that changes two positions and square your proposed N."
+        },
+        "timing": {
+          "label": "Testing every replacement",
+          "task": "Bound the multiplier using the largest three-digit number. Test the shorter list against the digit condition."
+        },
+        "connect": {
+          "label": "Checking the square root",
+          "task": "Recover the square root by halving exponents in the product factorization. Compare with direct multiplication."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try every possible position for the edit. For each resulting product compare it with the squares bracketing it."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-discrete-5": {
+    "practiceCard": "base-conversion",
+    "insight": "Track deleted binary positions and cleared ones separately.",
+    "check": "The leading one is never cleared. Count terms by adding one to the number of moves.",
+    "diagnostic": {
+      "question": "Which part of counting the binary steps needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Reading the two moves",
+          "task": "Write the sequence starting at 13 in binary. Circle the digit affected by each move.",
+          "card": "base-conversion"
+        },
+        "starting": {
+          "label": "Counting the initial ones",
+          "task": "Write 2⁸−14 as 255−13 in eight bits. Explain why subtracting from all ones requires no borrowing."
+        },
+        "recognition": {
+          "label": "Seeing the complement",
+          "task": "Compare the binary forms of 31 and 31 minus 9. Which positions in the second number become zero?"
+        },
+        "carelessness": {
+          "label": "Counting terms versus moves",
+          "task": "Check your rule on 1, 4 and 7. Count the starting term once and stop as soon as you reach 1."
+        },
+        "timing": {
+          "label": "Simulating thousands of steps",
+          "task": "Predict the count for one less than a power of two using only the bit length. Modify the count for the missing ones."
+        },
+        "connect": {
+          "label": "Comparing neighboring starts",
+          "task": "Compare the sequence lengths from 31 and 32. Explain why the larger starting value can finish sooner."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Group the sequence by bit length. Count the extra step at each length that begins with an odd number."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-discrete-6": {
+    "practiceCard": "grid-path-fill",
+    "insight": "Count ways to reach a total by its possible last steps.",
+    "check": "At the first shared multiple, even the smaller count is already above the threshold.",
+    "diagnostic": {
+      "question": "Where did the jellybean path count go off track?",
+      "choices": {
+        "concept": {
+          "label": "Combining earlier counts",
+          "task": "List every total below 110 that can reach 110 in one step. Add its path count, including the empty path at zero.",
+          "card": "recursive-counting"
+        },
+        "starting": {
+          "label": "Drawing the legal jumps",
+          "task": "From 70 draw the three outgoing arrows. Check each target against the next strictly larger multiple.",
+          "card": "grid-path-fill"
+        },
+        "recognition": {
+          "label": "Transferring the recurrence",
+          "task": "Try jumps to the next multiple of two or three. Count paths to six with and without identifying identical jumps."
+        },
+        "carelessness": {
+          "label": "Handling a shared target",
+          "task": "At 180 compare the next multiples of 30 and 70. Recheck the threshold counting that destination just once."
+        },
+        "timing": {
+          "label": "Redrawing whole paths",
+          "task": "Keep one running count per reachable total and pass it forward. Stop as soon as a finalized count exceeds the threshold."
+        },
+        "connect": {
+          "label": "Changing the threshold",
+          "task": "Use your table to find the first total with strictly more than 31 paths. Explain why equality does not suffice."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List the reachable totals in increasing order and check that every earlier total stays at or below the threshold."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-discrete-7": {
+    "practiceCard": "symmetry-probability",
+    "insight": "A subset can be reconstructed from the gaps around its marked positions.",
+    "check": "Zero gaps count, and the first marked position is one beyond the initial gap.",
+    "diagnostic": {
+      "question": "Which step in averaging the minimum was difficult?",
+      "choices": {
+        "concept": {
+          "label": "Justifying equal means",
+          "task": "Swap the initial and final gaps in a gap list. Explain how to recover a unique subset and undo the swap.",
+          "card": "symmetry-probability"
+        },
+        "starting": {
+          "label": "Choosing the gaps",
+          "task": "Mark two positions in a row of five. Record the numbers of unmarked positions before, between and after them."
+        },
+        "recognition": {
+          "label": "Using the total gap length",
+          "task": "Count the unchosen positions and the gaps separately. Explain why the mean of one gap is their quotient."
+        },
+        "carelessness": {
+          "label": "Converting the mean to a position",
+          "task": "Check a subset containing 1. What is the gap before its first mark, and how does that differ from its minimum?",
+          "card": "expected-value"
+        },
+        "timing": {
+          "label": "Summing over all minima",
+          "task": "Try replacing the weighted binomial sum with one symmetric list of gaps. Identify its total and its length."
+        },
+        "connect": {
+          "label": "Reversing the order",
+          "task": "Reflect each selected position about the midpoint of the row. Use the expected minimum to predict the expected maximum."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count subsets with minimum at least j and sum those probabilities over all possible j."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-discrete-8": {
+    "practiceCard": "difference-of-squares-rep",
+    "insight": "Both factors must have the same parity. Divide both by two in the even case.",
+    "check": "A square's central factor pair gives b equal to zero. Exclude it before comparing with twelve.",
+    "diagnostic": {
+      "question": "Which step in proving the least possible difference of squares needs work?",
+      "choices": {
+        "concept": {
+          "label": "Translating factor pairs",
+          "task": "From factors u and v reconstruct a and b. Test an equal pair, a mixed-parity pair and an unequal even pair.",
+          "card": "difference-of-squares-rep"
+        },
+        "starting": {
+          "label": "Counting enough pairs",
+          "task": "Compare the counts for 24 and 25 divisors. Explain why both give twelve unequal pairs.",
+          "card": "number-of-divisors"
+        },
+        "recognition": {
+          "label": "Minimizing over prime powers",
+          "task": "For three primes, fix the two smaller exponents at 2 and 1. Find the least allowed largest exponent and compare with the other patterns."
+        },
+        "carelessness": {
+          "label": "Excluding the middle divisor",
+          "task": "Write all factor pairs of 36 and mark the pair giving b equal to zero. Check how your formula treats it."
+        },
+        "timing": {
+          "label": "Scanning possible differences",
+          "task": "Sort the prime exponents from largest to smallest. Stop a branch when even its smallest possible product exceeds your candidate."
+        },
+        "connect": {
+          "label": "Justifying the exponent order",
+          "task": "For two primes with the larger exponent on the larger prime, swap the exponents. Compare both the product and the divisor count."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your candidate by listing the valid factor pairs. Then explain how your method excludes every smaller odd number and multiple of four."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-discrete-9": {
+    "practiceCard": "primitive-roots",
+    "insight": "Reorder the nonzero residues as powers of a single generator.",
+    "check": "Separate ratio one before dividing by the denominator of the geometric sum.",
+    "diagnostic": {
+      "question": "Where did the modular power sum become difficult?",
+      "choices": {
+        "concept": {
+          "label": "Reordering the bases",
+          "task": "List powers of 3 modulo 7 starting at exponent zero. Check that each nonzero residue occurs exactly once before repetition.",
+          "card": "primitive-roots"
+        },
+        "starting": {
+          "label": "Separating the exceptional exponents",
+          "task": "Sum six powers of a ratio modulo 7. Compare the calculation for ratios 1 and 2.",
+          "card": "geometric-series"
+        },
+        "recognition": {
+          "label": "Finding the cancellation",
+          "task": "Multiply every nonzero residue by a primitive root. How does that permutation change the sum of kth powers?"
+        },
+        "carelessness": {
+          "label": "Counting full periods",
+          "task": "Write the upper exponent as a multiple of 1008 plus a remainder. Check whether the k sum includes zero.",
+          "card": "fermats-little-theorem"
+        },
+        "timing": {
+          "label": "Looping over exponents",
+          "task": "Group the exponents by their remainder modulo 1008. Identify the only group that can contribute."
+        },
+        "connect": {
+          "label": "Changing the endpoint",
+          "task": "Extend the outer sum to the next multiple of 1008. Predict exactly how the residue changes."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Sum over exponents first, separating base 1. Compare your method on a small prime with a direct table."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-discrete-10": {
+    "practiceCard": "states-recursion-prob",
+    "insight": "A head resets the last-flip condition. Two tails end play after just one halving.",
+    "check": "Test the payout rule on THTT before writing an expectation equation.",
+    "diagnostic": {
+      "question": "Which part of the stopping game was hard to model?",
+      "choices": {
+        "concept": {
+          "label": "Weighting the branches",
+          "task": "Write the probabilities of H, TH and TT and the balance on each branch starting from x.",
+          "card": "total-expectation"
+        },
+        "starting": {
+          "label": "Choosing restart states",
+          "task": "Draw branches until the first head or two tails. Mark which branches can start the game afresh.",
+          "card": "states-recursion-prob"
+        },
+        "recognition": {
+          "label": "Justifying a linear expression",
+          "task": "Track the starting balance through HTH and through TT. Separate the surviving fraction of x from the added money."
+        },
+        "carelessness": {
+          "label": "Checking the last tail",
+          "task": "Track four dollars through TT and through THTT. Mark the flip at which the balance stops changing."
+        },
+        "timing": {
+          "label": "Enumerating long flip histories",
+          "task": "Stop your tree at the first head or the second consecutive tail. Replace each fresh start by a new value of F."
+        },
+        "connect": {
+          "label": "Separating gains from initial money",
+          "task": "Play the same flips from balances two dollars apart. What happens to the difference after each effective halving?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use two expectation functions according to the last flip. Check that a tail after a tail returns the current balance unchanged."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-geometry-1": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Join the center to one of the two corners on the arc.",
+    "check": "The horizontal leg is half the side. The final length is twice the radius.",
+    "diagnostic": {
+      "question": "Which length in the semicircle was hard to identify?",
+      "choices": {
+        "concept": {
+          "label": "Choosing the two legs",
+          "task": "Mark the horizontal and vertical moves from the center to a top corner. Square each separately.",
+          "card": "pythagorean-theorem"
+        },
+        "starting": {
+          "label": "Locating the center",
+          "task": "Draw the perpendicular bisector of the upper side and explain why it passes through the circle center.",
+          "card": "perpendicular-bisector-locus"
+        },
+        "recognition": {
+          "label": "Distinguishing a diagonal from a radius",
+          "task": "Draw a square diagonal and the segment from the circle center to a top corner. Compare their horizontal components."
+        },
+        "carelessness": {
+          "label": "Converting to a diameter",
+          "task": "If the squared radius is five, find the squared diameter before taking the square root."
+        },
+        "timing": {
+          "label": "Introducing unnecessary variables",
+          "task": "Mark the square's vertical axis of symmetry. Find both legs of the radius triangle before using any equations."
+        },
+        "connect": {
+          "label": "Scaling the square",
+          "task": "Double the side and predict the new diameter. Check that your formula scales by the same factor."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Place the diameter on a number line. Verify that both upper corners are the same distance from your proposed center."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-geometry-2": {
+    "practiceCard": "reflect-across-the-line",
+    "insight": "Reflect one endpoint so the two equal angles make a straight path.",
+    "check": "After reflection the endpoints lie on opposite sides of the mirror.",
+    "diagnostic": {
+      "question": "Which part of straightening the broken path needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding the total width",
+          "task": "Measure from the reflected endpoint to BC and then out to D. Use that width with the length of BC.",
+          "card": "pythagorean-theorem"
+        },
+        "starting": {
+          "label": "Choosing the mirror",
+          "task": "Draw the image of A in BC and mark the length that is preserved because M lies on BC.",
+          "card": "reflect-across-the-line"
+        },
+        "recognition": {
+          "label": "Proving collinearity",
+          "task": "Use the given angle equality to compare the two rays through M with the opposite rays MB and MC."
+        },
+        "carelessness": {
+          "label": "Adding the offsets",
+          "task": "Place the mirror on a vertical coordinate axis. Give the two endpoints signed horizontal coordinates and subtract."
+        },
+        "timing": {
+          "label": "Solving for the bounce point",
+          "task": "Reflect the endpoint first and find the whole straight segment without locating M."
+        },
+        "connect": {
+          "label": "Moving the sides",
+          "task": "Try parallel sides of lengths five and seven with separation five. Use the reflected segment to find the new total."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use the two similar right triangles to split BC in a ratio. Add the two hypotenuses and compare."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-geometry-3": {
+    "practiceCard": "triangle-congruence",
+    "insight": "The two bisected angles share a side, so one triangle supplies all the data for the other.",
+    "check": "The given angle lies between AC and CD. Match CD with its corresponding side first.",
+    "diagnostic": {
+      "question": "Which part of finding the kite area needs another look?",
+      "choices": {
+        "concept": {
+          "label": "Matching the two triangles",
+          "task": "Mark both pairs of equal angles and the side between them. Write the triangle names in corresponding order.",
+          "card": "triangle-congruence"
+        },
+        "starting": {
+          "label": "Using the included angle",
+          "task": "Identify the two sides that enclose 75 degrees. Compute just one triangle's area before doubling it.",
+          "card": "trig-area"
+        },
+        "recognition": {
+          "label": "Choosing the diagonal",
+          "task": "Compare the data available on each side of AD. Which two angles and one side can be matched without calculation?"
+        },
+        "carelessness": {
+          "label": "Evaluating the sine",
+          "task": "Expand the sine of 45 degrees plus 30 degrees and check that its value is between the sine of 60 degrees and one.",
+          "card": "angle-addition"
+        },
+        "timing": {
+          "label": "Solving for extra sides",
+          "task": "Locate a triangle with two known sides after congruence. Compute its area without finding AD."
+        },
+        "connect": {
+          "label": "Changing the included angle",
+          "task": "Keep the same two adjacent side lengths in one triangle and change 75 degrees to 105 degrees. Compare the areas."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you split along the other diagonal, prove the diagonals are perpendicular and show how you found their lengths."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-geometry-6": {
+    "practiceCard": "angle-chasing",
+    "insight": "Reflection relates the angle at B to the one made by the parallel lines.",
+    "check": "The angle between BC and BE includes two copies of the base angle.",
+    "diagnostic": {
+      "question": "Where did the reflection argument become difficult?",
+      "choices": {
+        "concept": {
+          "label": "Splitting the base",
+          "task": "Write BD divided by DC using the sides through A. Then use reflection to find BE.",
+          "card": "angle-bisector-theorem"
+        },
+        "starting": {
+          "label": "Finding equal angles",
+          "task": "Mark the two angles at B on either side of BA. Transfer the angle involving BE to A using parallel lines.",
+          "card": "angle-chasing"
+        },
+        "recognition": {
+          "label": "Recognizing an isosceles triangle",
+          "task": "After marking two equal angles, trace the sides opposite them. Which unknown length now equals six?"
+        },
+        "carelessness": {
+          "label": "Choosing the cosine",
+          "task": "Sketch triangle CBE and decide whether its angle at B is acute or obtuse. Check the sign of your double-angle cosine.",
+          "card": "double-angle"
+        },
+        "timing": {
+          "label": "Finding an angle numerically",
+          "task": "Drop the altitude to the base and find a cosine directly from lengths. Use it without computing the angle in degrees."
+        },
+        "connect": {
+          "label": "Checking a second route",
+          "task": "Place AB horizontally. Express D as a fraction of the way from B to C and change just its vertical coordinate."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use coordinates with AB horizontal. Check that reflecting your D across that axis really gives a line BE parallel to AC."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-geometry-7": {
+    "practiceCard": "regular-octahedron",
+    "insight": "The six vertices make a solid with eight triangular faces. Look for a square through four of the vertices.",
+    "check": "A sloping unit edge joins the apex to a corner. The vertical height is shorter.",
+    "diagnostic": {
+      "question": "What made the octahedron volume difficult?",
+      "choices": {
+        "concept": {
+          "label": "Finding the perpendicular height",
+          "task": "Draw the triangular section through the apex, square center and one corner. Label half the square diagonal.",
+          "card": "pythagorean-theorem"
+        },
+        "starting": {
+          "label": "Recognizing the solid",
+          "task": "Choose one vertex, list its four neighbors and trace the four edges between those neighbors.",
+          "card": "regular-octahedron"
+        },
+        "recognition": {
+          "label": "Finding a square section",
+          "task": "Pick two opposite vertices. Show that the four others lie in the perpendicular bisector plane and form an equilateral cyclic quadrilateral."
+        },
+        "carelessness": {
+          "label": "Combining the two volumes",
+          "task": "Compute the volume of one square pyramid using its vertical height. Check how many copies fill the solid.",
+          "card": "prism-pyramid-volumes"
+        },
+        "timing": {
+          "label": "Computing individual face volumes",
+          "task": "Replace eight small tetrahedra with two pyramids. Identify the common base and find just one height."
+        },
+        "connect": {
+          "label": "Scaling the solid",
+          "task": "Double every edge. Compare how the base area, pyramid height and volume change."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you used the projected hexagon, distinguish the projected side length from an actual unit edge and check your slice areas."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-geometry-8": {
+    "practiceCard": "reflect-across-the-line",
+    "insight": "Reflect the right-angle vertex across each angle bisector. The circle center lies on both mirrors.",
+    "check": "Measure both images from A to distinguish P from Q before taking their separation.",
+    "diagnostic": {
+      "question": "Which part of the two reflections needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding the parallel sides",
+          "task": "Use each angle bisector to find the piece adjacent to C. Reflect each piece and mark its right angle on AB.",
+          "card": "angle-bisector-theorem"
+        },
+        "starting": {
+          "label": "Locating the images",
+          "task": "Reflect C across AD. Explain why both A and I stay fixed and which line contains the image.",
+          "card": "reflect-across-the-line"
+        },
+        "recognition": {
+          "label": "Recognizing the trapezoid",
+          "task": "Reflect the right angle at C in each bisector. Which two new segments are both perpendicular to AB?"
+        },
+        "carelessness": {
+          "label": "Ordering the chord endpoints",
+          "task": "Draw AB as a segment of length 20. Mark one point 12 from A and the other 16 from B."
+        },
+        "timing": {
+          "label": "Solving two circle intersections",
+          "task": "Mark the two distances that reflection preserves along AB. Use those instead of solving a quadratic for the chord endpoints."
+        },
+        "connect": {
+          "label": "Checking the shape",
+          "task": "Use the two parallel side lengths and their separation to decompose the trapezoid into a rectangle and a triangle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Set the legs on coordinate axes. Verify each endpoint against both the hypotenuse equation and the circle equation."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-geometry-9": {
+    "practiceCard": "angle-bisector-theorem",
+    "insight": "Use the same angle bisector in the small triangle ABE and the larger triangle ABD.",
+    "check": "The area you want is the part of ADX left after removing AEY.",
+    "diagnostic": {
+      "question": "Which area comparison was hardest to see?",
+      "choices": {
+        "concept": {
+          "label": "Using the correct side ratios",
+          "task": "Set AB to two units. Find AD and AE, then label the splits on BE and BD separately.",
+          "card": "angle-bisector-theorem"
+        },
+        "starting": {
+          "label": "Finding the bisector",
+          "task": "Identify the chords subtending angles BAC and CAD. Explain how their equality places Y on another angle bisector.",
+          "card": "inscribed-angle-theorem"
+        },
+        "recognition": {
+          "label": "Choosing the whole triangle",
+          "task": "Work backward from the requested quadrilateral. Which larger triangle contains it along with exactly one small triangle?"
+        },
+        "carelessness": {
+          "label": "Choosing the area to remove",
+          "task": "Shade ADX, then shade DEYX in a different color. Name the triangle left over and identify its base.",
+          "card": "cevian-area-ratio"
+        },
+        "timing": {
+          "label": "Solving simultaneous area equations",
+          "task": "Compute the area of ABE first. Scale it to ABD in one step before splitting along AX."
+        },
+        "connect": {
+          "label": "Testing area scaling",
+          "task": "If the given area doubles with all side ratios fixed, say which pieces double and why."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute all four pieces inside ABD and verify that the two different partitions give the same total area."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-geometry-10": {
+    "practiceCard": "homothety-monge",
+    "insight": "Use the kite's area to find the smaller radius, then scale the two circles from C.",
+    "check": "On the shared secant, the two intersections with the smaller circle are at different distances from C.",
+    "diagnostic": {
+      "question": "Which link between the two circles needs work?",
+      "choices": {
+        "concept": {
+          "label": "Matching the intersections",
+          "task": "Draw two scaled copies of the same secant through C. Order the near and far intersections and mark the one that occurs twice.",
+          "card": "homothety-monge"
+        },
+        "starting": {
+          "label": "Finding the inner radius",
+          "task": "Split the kite along CI for its area. Then connect the small center to all vertices and sum the four base times height contributions.",
+          "card": "inradius-area"
+        },
+        "recognition": {
+          "label": "Using the tangent length",
+          "task": "Scale the tangent from C to the larger circle. Write the product of the two distances from C on the smaller secant.",
+          "card": "power-of-a-point"
+        },
+        "carelessness": {
+          "label": "Checking the direction of scaling",
+          "task": "Label the near and far points on each circle. Verify that the smaller circle's far point coincides with the larger circle's near point."
+        },
+        "timing": {
+          "label": "Solving for the chord coordinates",
+          "task": "Use the ratio of radii to write both secant distances as multiples of one unknown. Apply the tangent product once."
+        },
+        "connect": {
+          "label": "Verifying the smaller radius",
+          "task": "Use the two right triangles at the smaller circle's tangencies to confirm the radius found from area."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put CI on an axis. Subtract the circle equations to locate the common chord and check your secant length."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-general-1": {
+    "practiceCard": "work-rates",
+    "insight": "Both people keep working while the backlog shrinks.",
+    "check": "Use different elapsed times for the writer and the solver.",
+    "diagnostic": {
+      "question": "Which part of the catch-up calculation needs another try?",
+      "choices": {
+        "concept": {
+          "label": "Finding the net rate",
+          "task": "Start with twelve unsolved problems. Add one hour of writing and remove one hour of solving.",
+          "card": "work-rates"
+        },
+        "starting": {
+          "label": "Counting the head start",
+          "task": "Draw a timeline and mark the number of problems already written when Elizabeth starts."
+        },
+        "recognition": {
+          "label": "Distinguishing backlog from output",
+          "task": "At the moment solving starts, compare the number waiting with the additional number written in the next hour."
+        },
+        "carelessness": {
+          "label": "Reporting a total",
+          "task": "Multiply each person's own hours by their rate. Check that the two totals agree."
+        },
+        "timing": {
+          "label": "Building a long time table",
+          "task": "Find the backlog after just one hour of solving. Use its change to jump directly to the finish."
+        },
+        "connect": {
+          "label": "Changing the head start",
+          "task": "Double the head start and predict the effect on the total solved. Check with the net rate."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write a formula for each person's total after t hours of solving and equate the totals."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-general-2": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "A duck with two red features is outside both blue groups.",
+    "check": "A duck with two blue features appears in both blue counts.",
+    "diagnostic": {
+      "question": "What made the two-color count confusing?",
+      "choices": {
+        "concept": {
+          "label": "Correcting the overlap",
+          "task": "Add the blue-head and blue-feather counts. Trace how often a duck with both blue features was included.",
+          "card": "inclusion-exclusion"
+        },
+        "starting": {
+          "label": "Matching the groups",
+          "task": "Draw a two-by-two table with heads down the side and feathers across the top. Mark where 250 belongs."
+        },
+        "recognition": {
+          "label": "Interpreting the intersection",
+          "task": "Point to the ducks that are counted by both blue descriptions. Which group is counted by neither?"
+        },
+        "carelessness": {
+          "label": "Taking the complement",
+          "task": "Name the colors of a duck outside both blue groups before subtracting from the total."
+        },
+        "timing": {
+          "label": "Filling every table cell",
+          "task": "Subtract the blue-headed red-feather count directly from the total with red feathers."
+        },
+        "connect": {
+          "label": "Testing the other cell",
+          "task": "Recover the number with a red head and blue feathers. Add all four groups to check the count."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Split the blue-headed ducks by feather color. Remove just the red-feathered ones from the red-feather total."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-general-3": {
+    "practiceCard": "sphere-formulas",
+    "insight": "Use the same volume for the cylinder and sphere.",
+    "check": "The radius is cubed in the sphere formula and squared in the cylinder formula.",
+    "diagnostic": {
+      "question": "Which step in comparing the volumes needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Setting up the sphere",
+          "task": "Write the sphere volume with an unknown radius. Cancel the shared factor of pi.",
+          "card": "sphere-formulas"
+        },
+        "starting": {
+          "label": "Computing the coin volume",
+          "task": "Find the area of the circular base first, then multiply by the thickness.",
+          "card": "prism-pyramid-volumes"
+        },
+        "recognition": {
+          "label": "Deciding what stays fixed",
+          "task": "Sketch a thin disk and a sphere. Label the known dimensions and underline the common quantity."
+        },
+        "carelessness": {
+          "label": "Taking the cube root",
+          "task": "Cube your proposed fraction by cubing the numerator and denominator separately. Substitute into both volumes."
+        },
+        "timing": {
+          "label": "Working with decimals",
+          "task": "Leave one half as a fraction and cancel pi before extracting a cube root."
+        },
+        "connect": {
+          "label": "Changing the volume",
+          "task": "Keep the cylinder radius fixed and multiply the thickness by eight. Predict the new sphere radius."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use your radius to compute the height a cylinder of radius three would need for the same volume."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-general-4": {
+    "practiceCard": "setting-up-proportions",
+    "insight": "The twenty new comics increase both the comic count and the total count.",
+    "check": "The question asks for the size of the collection before the purchase.",
+    "diagnostic": {
+      "question": "Where did the book fractions become hard to track?",
+      "choices": {
+        "concept": {
+          "label": "Updating both counts",
+          "task": "Write the new fraction from your after column. Which two entries have increased by twenty?",
+          "card": "setting-up-proportions"
+        },
+        "starting": {
+          "label": "Choosing the unknown",
+          "task": "Make before and after columns for comics and for all books. Label the original total x."
+        },
+        "recognition": {
+          "label": "Finding the unchanged category",
+          "task": "Mark which kind of book was never bought. Compare its share of the collection before and after the sale."
+        },
+        "carelessness": {
+          "label": "Checking the original collection",
+          "task": "Use your proposed original total to compute both comic counts and simplify both fractions."
+        },
+        "timing": {
+          "label": "Testing possible totals",
+          "task": "Let the original number of comics be one unit. Express both new counts using that unit and twenty."
+        },
+        "connect": {
+          "label": "Changing the purchase",
+          "task": "Double the number of comics bought while keeping both fractions fixed. Predict how the original collection size must change."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Keep the nature book count fixed and express it as a fraction of the total at each stage."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-general-5": {
+    "practiceCard": "line-forms",
+    "insight": "Use the same rise per horizontal unit on both segments.",
+    "check": "The last horizontal change starts at four.",
+    "diagnostic": {
+      "question": "What made it difficult to extend the line?",
+      "choices": {
+        "concept": {
+          "label": "Finding the slope",
+          "task": "Subtract the two y coordinates in the same order as the two x coordinates. Label the rise and run.",
+          "card": "line-forms"
+        },
+        "starting": {
+          "label": "Choosing the starting point",
+          "task": "Start at (4,4). Count the horizontal steps to x=7 before using the slope."
+        },
+        "recognition": {
+          "label": "Using a half interval",
+          "task": "Compare the horizontal distance from 4 to 7 with that from −2 to 4. What fraction of the original rise is needed?"
+        },
+        "carelessness": {
+          "label": "Checking the height",
+          "task": "Compute the slope from (−2,1) to your new point and compare with the original slope."
+        },
+        "timing": {
+          "label": "Solving for the intercept first",
+          "task": "Use the nearest known point and the slope directly. Write the height as a starting value plus a change."
+        },
+        "connect": {
+          "label": "Checking the reverse move",
+          "task": "Move left from x=4 by three units instead. Compare the two resulting heights with 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the intercept from either given point. Test the resulting line on the other point before using x=7."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-general-6": {
+    "practiceCard": "casework-method",
+    "insight": "Fix Eric's roll first and count Harrison's allowed outcomes.",
+    "check": "Include equal rolls, even when Eric rolls one.",
+    "diagnostic": {
+      "question": "Which part of counting winning rolls needs work?",
+      "choices": {
+        "concept": {
+          "label": "Counting possible outcomes",
+          "task": "Draw a table with one axis for each die. Check the number of rows and columns against the side counts.",
+          "card": "basic-probability"
+        },
+        "starting": {
+          "label": "Choosing which die to fix",
+          "task": "Hold Eric's roll at three. List Harrison's losing or tying rolls. Repeat for four.",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Allowing ties",
+          "task": "Mark all tied rolls in the outcome table. How many cells would change if Eric had to win strictly?"
+        },
+        "carelessness": {
+          "label": "Summing the winning rows",
+          "task": "Write the first and last row counts including ties. Use the arithmetic sum and divide by all cells.",
+          "card": "arithmetic-series"
+        },
+        "timing": {
+          "label": "Writing all ordered rolls",
+          "task": "Count the cells row by row using the row number alone. Add the first and last rows in pairs."
+        },
+        "connect": {
+          "label": "Comparing different dice",
+          "task": "Give both players nine-sided dice. Use symmetry and the tie probability to check your row count."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Fix Harrison's roll instead. Account separately for rolls above nine and compare your total."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-general-8": {
+    "practiceCard": "regular-hexagon-area",
+    "insight": "The same circle touches outer sides and passes through inner vertices.",
+    "check": "A change of scale in length is squared in the area formula.",
+    "diagnostic": {
+      "question": "Which part of the nested hexagons needs another look?",
+      "choices": {
+        "concept": {
+          "label": "Finding the outer apothem",
+          "task": "Cut one of the six outer triangles in half. Label the hypotenuse and half the base.",
+          "card": "special-right-triangles"
+        },
+        "starting": {
+          "label": "Identifying the shared radius",
+          "task": "Draw the center, an outer side midpoint and an inner vertex. Identify the two equal segments."
+        },
+        "recognition": {
+          "label": "Recognizing the inner side",
+          "task": "Join adjacent inner vertices to the center. Use the central angle to classify that triangle."
+        },
+        "carelessness": {
+          "label": "Using the correct side",
+          "task": "Put the inner side length into the hexagon area formula. Check that the result is smaller than the outer area.",
+          "card": "regular-hexagon-area"
+        },
+        "timing": {
+          "label": "Recomputing every triangle",
+          "task": "Find the ratio of the inner and outer sides. Square it to compare the areas directly."
+        },
+        "connect": {
+          "label": "Repeating the construction",
+          "task": "Inscribe a circle and another hexagon once more. Predict what fraction of the original area remains."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the area of one inner equilateral triangle and explain why six copies fill the hexagon."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-general-9": {
+    "practiceCard": "organized-listing",
+    "insight": "List the powers and the numbers immediately following them in two columns.",
+    "check": "Count crossed-out numbers once even when they qualify in both columns.",
+    "diagnostic": {
+      "question": "Which part of the crossing-out count was difficult?",
+      "choices": {
+        "concept": {
+          "label": "Understanding a power of two",
+          "task": "List powers starting at exponent zero. Explain why the first term is one and the last below 2018 is 1024.",
+          "card": "organized-listing"
+        },
+        "starting": {
+          "label": "Choosing endpoints",
+          "task": "Write powers of two until the first one above 2018. Check whether one belongs on the list.",
+          "card": "organized-listing"
+        },
+        "recognition": {
+          "label": "Spotting double counts",
+          "task": "Compare the parity of a power and its successor. Find the exceptional pair of consecutive powers."
+        },
+        "carelessness": {
+          "label": "Counting what remains",
+          "task": "Repeat on the numbers 1 through 10 and compare the remaining list with the subtraction rule."
+        },
+        "timing": {
+          "label": "Scanning the whole list",
+          "task": "Write only the powers and their successors, stopping before the first power outside the range."
+        },
+        "connect": {
+          "label": "Testing an endpoint",
+          "task": "Replace the upper limit by 1024. Which power now has a successor outside the list?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Group the numbers into intervals between successive powers and count the survivors in each interval."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-general-10": {
+    "practiceCard": "age-problems",
+    "insight": "Add ten to both ages before comparing them.",
+    "check": "The ones digit must be between zero and nine. Check that the future ages have the stated ratio.",
+    "diagnostic": {
+      "question": "Which step in combining ages and digits needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Writing the future ages",
+          "task": "Make a row for today and one ten years later. Double Carly's entire future age.",
+          "card": "age-problems"
+        },
+        "starting": {
+          "label": "Expressing the digit sum",
+          "task": "For a two-digit age with digits a and b, write the age and the digit sum side by side."
+        },
+        "recognition": {
+          "label": "Justifying two digits",
+          "task": "Compare the smallest three-digit number with twice the largest three-digit sum plus ten. Explain why more digits cannot help."
+        },
+        "carelessness": {
+          "label": "Restricting the digits",
+          "task": "Test consecutive tens digits in your formula for the ones digit. Rule out all values outside zero through nine."
+        },
+        "timing": {
+          "label": "Guessing ages one at a time",
+          "task": "Solve the digit equation for the units digit. Bound the tens digit using the allowed range of the units digit."
+        },
+        "connect": {
+          "label": "Changing the time shift",
+          "task": "Repeat with a wait of nine years. Verify each candidate against the new future ages."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you tried possible ages, use the maximum digit sum for each digit length to show where the search can stop."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-general-11": {
+    "practiceCard": "squeeze-between-squares",
+    "insight": "Count squares up to your proposed answer.",
+    "check": "Shifting past a new square changes the number of skipped terms.",
+    "diagnostic": {
+      "question": "Where did the index shift become confusing?",
+      "choices": {
+        "concept": {
+          "label": "Locating the next square",
+          "task": "Find the consecutive squares around 2018, then around your shifted candidate.",
+          "card": "squeeze-between-squares"
+        },
+        "starting": {
+          "label": "Counting the missing terms",
+          "task": "List the nonsquares through 12 and compare each index with its value. What does the difference count?"
+        },
+        "recognition": {
+          "label": "Noticing a new skipped value",
+          "task": "Compare the square counts through 2018 and through 2062. Which square accounts for the change?"
+        },
+        "carelessness": {
+          "label": "Checking the final index",
+          "task": "Subtract the number of squares through your answer. Verify that the answer itself is a nonsquare."
+        },
+        "timing": {
+          "label": "Writing out the sequence",
+          "task": "Test candidate endpoints using the integer part of the square root to count omissions."
+        },
+        "connect": {
+          "label": "Handling an endpoint square",
+          "task": "Find the 20th and 21st nonsquares. Check what happens to the index as you pass 25."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use the block between successive squares. Count the nonsquares before that block and your offset inside it."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-general-12": {
+    "practiceCard": "angle-chasing",
+    "insight": "Look for the three adjacent angles on the straight side through F.",
+    "check": "The angle at F formed with FC is supplementary to the interior angle at C.",
+    "diagnostic": {
+      "question": "Which angle in the pentagon was hard to place?",
+      "choices": {
+        "concept": {
+          "label": "Finding the interior angle",
+          "task": "Divide the pentagon into triangles from one vertex. Use the total angle sum and regularity.",
+          "card": "polygon-angle-sums"
+        },
+        "starting": {
+          "label": "Transferring the angle to F",
+          "task": "Trace BC as the transversal of FG and CD. Mark the two interior angles on the same side.",
+          "card": "angle-chasing"
+        },
+        "recognition": {
+          "label": "Using the equilateral triangle",
+          "task": "Mark the exact rays enclosing the 60-degree angle at F. Keep that angle separate from the angle against BC."
+        },
+        "carelessness": {
+          "label": "Using the straight angle",
+          "task": "List the rays FB, FA, FG and FC in order. Label the three angles between them before subtracting."
+        },
+        "timing": {
+          "label": "Chasing too many angles",
+          "task": "Focus on the angles at C and F only. Which three known facts determine them?"
+        },
+        "connect": {
+          "label": "Checking the mirror image",
+          "task": "Reflect the pentagon through its symmetry axis through A. Name the angle at G matching the requested angle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use symmetry about the line through A and the midpoint of CD. Then work in triangle ABF."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-general-13": {
+    "practiceCard": "exponent-tracking",
+    "insight": "Track only the exponent of three in each term.",
+    "check": "The term at index one contains no factor of three.",
+    "diagnostic": {
+      "question": "Which part of the exponent recurrence needs work?",
+      "choices": {
+        "concept": {
+          "label": "Updating an exponent",
+          "task": "Multiply 18 by 6 and count factors of three before and after multiplication.",
+          "card": "exponent-tracking"
+        },
+        "starting": {
+          "label": "Starting the sequence",
+          "task": "Write each of the first four terms as a product of powers of two and three. Extract the second exponent."
+        },
+        "recognition": {
+          "label": "Recognizing the additive sequence",
+          "task": "Compare consecutive exponents with consecutive original terms. Explain why the same recurrence operation cannot describe both lists."
+        },
+        "carelessness": {
+          "label": "Keeping the index aligned",
+          "task": "Write the term numbers above the exponents. Check that the exponent at index four matches the factorization of 18."
+        },
+        "timing": {
+          "label": "Multiplying large terms",
+          "task": "Replace each term with the exponent alone and compute the next two entries using addition."
+        },
+        "connect": {
+          "label": "Changing the prime",
+          "task": "Track the exponent of two alongside the exponent of three. Explain the shift between the two lists."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you recognized Fibonacci numbers, identify which Fibonacci index corresponds to the first term and verify the next two indices."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-general-14": {
+    "practiceCard": "grid-path-fill",
+    "insight": "Cross out the four corners of each hole before filling the grid.",
+    "check": "A forbidden corner always gets zero, even when paths reach its neighbors.",
+    "diagnostic": {
+      "question": "Where did the path count become difficult?",
+      "choices": {
+        "concept": {
+          "label": "Counting safe arrivals",
+          "task": "Separate paths by their last step. Practice on the first three rows, setting each blocked point to zero.",
+          "card": "grid-path-fill"
+        },
+        "starting": {
+          "label": "Marking forbidden points",
+          "task": "From each lower left corner, add one to x, y or both. Mark all eight points on a seven-by-seven array."
+        },
+        "recognition": {
+          "label": "Separating vertices from cells",
+          "task": "Mark the corners of one hole on a small grid. Which paths touch a corner without passing through the interior?"
+        },
+        "carelessness": {
+          "label": "Checking the boundary",
+          "task": "Fill the bottom and left edges first. Compare a small unobstructed rectangle with its binomial path count.",
+          "card": "grid-paths"
+        },
+        "timing": {
+          "label": "Enumerating entire routes",
+          "task": "Fill one row at a time and keep only the preceding row and the current left neighbor."
+        },
+        "connect": {
+          "label": "Checking a changed obstacle",
+          "task": "On a two-by-two grid, block the center point. Count the surviving paths by subtraction and by filling the grid."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you split paths into regions, prove that every safe path enters exactly one region and check the routes along the outer edges."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-general-15": {
+    "practiceCard": "modular-basics",
+    "insight": "Fix x first. Its residue determines the required residue of y.",
+    "check": "Only one residue class can give equal entries.",
+    "diagnostic": {
+      "question": "Which part of counting the distinct choices needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Pairing residues",
+          "task": "Make a row for each residue from zero to four. Write the partner that makes the sum divisible by five.",
+          "card": "modular-basics"
+        },
+        "starting": {
+          "label": "Removing equal entries",
+          "task": "Set y equal to x in the divisibility condition. Identify every number from 1 to 25 that must be removed.",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Seeing uniform residue counts",
+          "task": "Divide 1 through 25 into blocks of five. Count how many representatives of a fixed residue occur in each block."
+        },
+        "carelessness": {
+          "label": "Keeping the order",
+          "task": "Check the choices (1,4) and (4,1). Track which coordinate is fixed when you count partners."
+        },
+        "timing": {
+          "label": "Writing every pair",
+          "task": "Count partners for a single fixed x first. Multiply by the number of choices for x before removing equal entries."
+        },
+        "connect": {
+          "label": "Changing the order convention",
+          "task": "Count unordered pairs under the same condition. Explain why no remaining pair is unchanged when the entries swap."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Repeat on the integers 1 through 10 and compare a full list of ordered pairs with your counting rule."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-general-16": {
+    "practiceCard": "unfold-the-surface",
+    "insight": "The turtle can use the full space diagonal. Flatten two faces to see the rabbit's route.",
+    "check": "Convert each distance to a time using that animal's own speed.",
+    "diagnostic": {
+      "question": "What was hard about comparing the two cube routes?",
+      "choices": {
+        "concept": {
+          "label": "Finding the interior distance",
+          "task": "Find a face diagonal, then combine it with the perpendicular third edge.",
+          "card": "space-diagonal"
+        },
+        "starting": {
+          "label": "Unfolding the surface",
+          "task": "Draw two adjacent square faces flat. Mark the start and opposite corner and label the rectangle's dimensions.",
+          "card": "unfold-the-surface"
+        },
+        "recognition": {
+          "label": "Choosing the face rectangle",
+          "task": "Mark the opposite vertices on a two-face net. Check that the diagonal crosses the common edge within the faces."
+        },
+        "carelessness": {
+          "label": "Subtracting the times",
+          "task": "Make a distance, speed and time row for each animal. Check that the faster arrival gives a positive wait for the rabbit."
+        },
+        "timing": {
+          "label": "Trying many cube nets",
+          "task": "Use symmetry to compare routes crossing different edges between a start face and a finish face."
+        },
+        "connect": {
+          "label": "Scaling the race",
+          "task": "Halve the side length while keeping the speeds unchanged. Predict the effect on the waiting time."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Locate the crossing point on the common edge of two faces and verify that both halves of the surface route have equal length."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-general-17": {
+    "practiceCard": "area-by-pieces",
+    "insight": "Trace a taut string around the two squares to see the convex cover.",
+    "check": "Count the shared square once and add only the regions inside the string.",
+    "diagnostic": {
+      "question": "Which areas in the covering hexagon were difficult to identify?",
+      "choices": {
+        "concept": {
+          "label": "Accounting for the overlap",
+          "task": "Color the shared square separately. Count how many times it appears in the sum of the two areas.",
+          "card": "area-by-pieces"
+        },
+        "starting": {
+          "label": "Positioning the squares",
+          "task": "Draw the first square on a grid. Place the second so their common corner region is one unit wide and one unit high."
+        },
+        "recognition": {
+          "label": "Tracing the convex boundary",
+          "task": "Trace straight segments between exposed corners. Identify the two boundary segments that are not sides of either square."
+        },
+        "carelessness": {
+          "label": "Measuring the corner triangles",
+          "task": "Mark the lengths left on each side after removing the shared unit. Compute the area of one triangular gap."
+        },
+        "timing": {
+          "label": "Counting individual grid pieces",
+          "task": "Start with the large bounding square and subtract the two triangular corners in one calculation."
+        },
+        "connect": {
+          "label": "Changing the overlap",
+          "task": "Repeat for two side-three squares sharing a side-two square. How do the two gap triangles change?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Enclose the figure in a larger square and subtract the two corners outside the convex hexagon."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-general-18": {
+    "practiceCard": "sfft",
+    "insight": "Complete a product by adding the square of the common coefficient.",
+    "check": "The factors may both be negative. Check the original denominators after shifting back.",
+    "diagnostic": {
+      "question": "Which step in counting the reciprocal pairs needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Counting signed factors",
+          "task": "Factor 2018 and list the exponent choices for a positive divisor of its square. Then include negative first factors.",
+          "card": "number-of-divisors"
+        },
+        "starting": {
+          "label": "Creating the product",
+          "task": "Expand (a−t)(b−t) and match the coefficients after clearing the fractions. Identify the missing constant.",
+          "card": "sfft"
+        },
+        "recognition": {
+          "label": "Assigning both factors",
+          "task": "Choose a signed divisor for the first factor. Explain why that determines the second and whether reversing them changes the pair."
+        },
+        "carelessness": {
+          "label": "Rejecting an invalid pair",
+          "task": "Set a equal to zero in the transformed equation and solve for b. Check that pair against the original fractions."
+        },
+        "timing": {
+          "label": "Searching integer denominators",
+          "task": "Replace the denominator search with the divisor list of the fixed product. Stop once every signed divisor has been used."
+        },
+        "connect": {
+          "label": "Checking a smaller denominator",
+          "task": "Replace 2018 by 2 and list every valid pair, including negative entries. Compare with your divisor rule."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve for b in terms of a. Show exactly when the remaining denominator divides the constant numerator."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-general-19": {
+    "practiceCard": "magic-squares",
+    "insight": "The repeated 11 reveals the output of the broken key.",
+    "check": "A candidate center fixes the magic sum. Check the left entry of its row against the displayed digits.",
+    "diagnostic": {
+      "question": "Which clue in the damaged magic square needs another look?",
+      "choices": {
+        "concept": {
+          "label": "Relating center and sum",
+          "task": "Add the two diagonals, the middle row and the middle column. Count how many extra times the center appears.",
+          "card": "magic-squares"
+        },
+        "starting": {
+          "label": "Identifying the faulty output",
+          "task": "Compare the two equal displays with the distinct-entry requirement. List the digits absent from the whole display."
+        },
+        "recognition": {
+          "label": "Distinguishing input and output",
+          "task": "A key always prints a different digit. Which displayed digits can you rule out as the broken input, and why?"
+        },
+        "carelessness": {
+          "label": "Testing a restoration",
+          "task": "Restore one proposed grid. Check that one consistent replacement reproduces all nine displays and verify both diagonals."
+        },
+        "timing": {
+          "label": "Restoring nine cells at once",
+          "task": "Start with the center and the fixed right entry of the middle row. Determine the left entry before considering any other row."
+        },
+        "connect": {
+          "label": "Checking the center rule",
+          "task": "Construct the ordinary magic square using 1 through 9. Verify the relation between its center and its line sum."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare the units digits of the row sums. Use them to reconstruct the repeated displays and check the full grid."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-general-20": {
+    "practiceCard": "special-right-triangles",
+    "insight": "Use BD as the common base for two right triangles.",
+    "check": "Compare the sum of the projected lengths with the full diagonal before adding heights.",
+    "diagnostic": {
+      "question": "Which part of locating the two perpendicular feet needs work?",
+      "choices": {
+        "concept": {
+          "label": "Matching legs and angles",
+          "task": "For each right triangle mark the hypotenuse, the leg along BD and the perpendicular leg. Use the two special angle ratios.",
+          "card": "special-right-triangles"
+        },
+        "starting": {
+          "label": "Choosing the common base",
+          "task": "Draw BD horizontally. Put A and C on opposite sides and draw both perpendiculars."
+        },
+        "recognition": {
+          "label": "Interpreting convexity",
+          "task": "Sketch A and C on the same side of BD, then on opposite sides. Which arrangement lets the diagonals intersect inside?"
+        },
+        "carelessness": {
+          "label": "Checking the feet coincide",
+          "task": "Measure both feet from B by reversing the distance measured from D. Compare their positions."
+        },
+        "timing": {
+          "label": "Starting with two cosine laws",
+          "task": "Use the known angles to draw the perpendiculars first. See whether any unknown angle is needed."
+        },
+        "connect": {
+          "label": "Changing the diagonal",
+          "task": "Lengthen BD by one unit while keeping the two angles and side lengths. Compute the horizontal gap between the feet and the new AC."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the coordinates of A and C with B at the origin. Compare their horizontal coordinates before using a distance formula."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-general-21": {
+    "practiceCard": "modular-basics",
+    "insight": "The smallest positive cube root that works also gives the smallest n.",
+    "check": "A candidate multiple is enough only after all smaller positive roots have been excluded.",
+    "diagnostic": {
+      "question": "What made the smallest cube shift difficult?",
+      "choices": {
+        "concept": {
+          "label": "Testing in increasing order",
+          "task": "Make columns for the root, its cube and the remainder modulo 37. Stop at the first match.",
+          "card": "organized-listing"
+        },
+        "starting": {
+          "label": "Finding the target residue",
+          "task": "Subtract 64 from a multiple of 37. Reduce the resulting negative residue to the range zero through 36.",
+          "card": "modular-basics"
+        },
+        "recognition": {
+          "label": "Recognizing monotonicity",
+          "task": "Compare the order of positive cube roots with the order of the resulting shifted cubes. Why can you stop at the first success?"
+        },
+        "carelessness": {
+          "label": "Recovering n",
+          "task": "Add back the shift and check both divisibility and the positivity of the cube."
+        },
+        "timing": {
+          "label": "Factoring a large expression",
+          "task": "Compute the first few cube residues modulo 37 before trying to solve a general congruence."
+        },
+        "connect": {
+          "label": "Checking another residue",
+          "task": "Find another positive root giving the same remainder by increasing the first root by 37. Explain why it cannot improve the answer."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you factored the sum of cubes, consider both factors and verify that no smaller positive root was missed."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-general-23": {
+    "practiceCard": "geometric-probability",
+    "insight": "Keep only the part of each unit disk inside the board.",
+    "check": "Check the distance between adjacent centers before adding all six areas.",
+    "diagnostic": {
+      "question": "Which part of the corner probability needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Choosing the denominator",
+          "task": "Compute the whole board area from six equilateral triangles. Divide the favorable area by that total.",
+          "card": "geometric-probability"
+        },
+        "starting": {
+          "label": "Finding a corner sector",
+          "task": "Draw the two sides meeting at one vertex. Find the interior angle and its fraction of a full turn.",
+          "card": "circle-basics"
+        },
+        "recognition": {
+          "label": "Checking for overlap",
+          "task": "Compare twice the disk radius with the shortest distance between two vertices."
+        },
+        "carelessness": {
+          "label": "Converting the angle to a fraction",
+          "task": "Check that the total angle of six equal corner sectors matches the interior angle sum of a hexagon."
+        },
+        "timing": {
+          "label": "Drawing whole circles",
+          "task": "Use the sum of the hexagon angles to obtain the combined sector area in one step."
+        },
+        "connect": {
+          "label": "Changing the corner distance",
+          "task": "Halve the corner distance. Determine how the area of each sector changes and check whether overlap is possible."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Split the hexagon into six congruent triangles and account for the two half-sectors in one triangle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-general-24": {
+    "practiceCard": "cryptarithms",
+    "insight": "The difference of the two three-digit numbers is the square root of the first.",
+    "check": "Check that every different letter receives a different digit, including U.",
+    "diagnostic": {
+      "question": "What made the alphametic search difficult?",
+      "choices": {
+        "concept": {
+          "label": "Tracking the repeated letter",
+          "task": "Underline the units digit of the square and the tens digit of the sum. Compare these positions for each candidate.",
+          "card": "cryptarithms"
+        },
+        "starting": {
+          "label": "Bounding the search",
+          "task": "Find the first and last three-digit perfect squares. List roots in that interval instead of guessing all letter assignments.",
+          "card": "organized-listing"
+        },
+        "recognition": {
+          "label": "Using the unchanged hundreds digit",
+          "task": "Adding the square root increases the number by at least ten. Explain why the tens digit must increase if the hundreds digit is fixed."
+        },
+        "carelessness": {
+          "label": "Rejecting a repeated digit",
+          "task": "Write the four letter assignments for 324+18=342. Which two different letters receive the same digit?"
+        },
+        "timing": {
+          "label": "Trying four independent digits",
+          "task": "Start from the possible roots and keep only squares with three different digits and the required tens-digit order."
+        },
+        "connect": {
+          "label": "Checking the distinctness rule",
+          "task": "Temporarily allow M and U to agree. Find the extra candidate and explain why the original wording excludes it."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use the column addition constraints to generate candidates and square each proposed difference to recover the original number."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-smt-general-25": {
+    "practiceCard": "vietas-general",
+    "insight": "The first two coefficient conditions already contradict the restriction on the roots.",
+    "check": "Substitute the proposed value into the polynomial and check all three roots against the question.",
+    "diagnostic": {
+      "question": "Which step in checking the published answer needs review?",
+      "choices": {
+        "concept": {
+          "label": "Comparing the pairwise products",
+          "task": "Expand the three pairwise products and combine them. Compare the coefficient of x with the geometric sequence condition.",
+          "card": "vietas-general"
+        },
+        "starting": {
+          "label": "Centering the three roots",
+          "task": "Call the middle root m. Express both neighboring roots using the common difference.",
+          "card": "arithmetic-series"
+        },
+        "recognition": {
+          "label": "Recognizing the contradiction",
+          "task": "Compare the middle root with the common difference. What happens to the first root if those two are equal?"
+        },
+        "carelessness": {
+          "label": "Checking nonzero roots",
+          "task": "Factor the equation from the first two coefficients without division. Identify the root that vanishes on each branch."
+        },
+        "timing": {
+          "label": "Using the constant too early",
+          "task": "Use only the first two Vieta relations. Check the three root restrictions before computing the product."
+        },
+        "connect": {
+          "label": "Repairing the statement",
+          "task": "Allow a zero first root but keep the middle root nonzero. Revisit the constant term and check the published answer."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Rebuild the cubic from the proposed sequence and test the constant term against the nonzero-root condition."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

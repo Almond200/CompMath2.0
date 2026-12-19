@@ -6088,27 +6088,27 @@
     ],
     "2018 SMT Algebra, Problem 1": [
       900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): double the first purchase and subtract."
+      "Unchanged. The two shopping lists give a direct elimination with one small multiplier."
     ],
     "2018 SMT Algebra, Problem 2": [
-      1200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): a quadratic in the ratio."
+      1300,
+      "1200 to 1300. Two standard progression conditions lead to a quadratic with one inadmissible root."
     ],
     "2018 SMT Algebra, Problem 3": [
       1100,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): sum of reciprocals is e2/e3."
+      "Unchanged. One common denominator exposes two standard Vieta coefficients."
     ],
     "2018 SMT Algebra, Problem 4": [
-      1700,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): two powers of 2 that differ by 12."
+      2000,
+      "1700 to 2000. The key discovery is to extract the smaller power of two from a fixed difference. Both signs then need checking."
     ],
     "2018 SMT Algebra, Problem 5": [
-      1800,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the condition fixes a1 as a power of r."
+      1900,
+      "1800 to 1900. Eliminating the initial term leaves a strict crossing between consecutive indices."
     ],
     "2018 SMT Algebra, Problem 6": [
-      1900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the pair sum is (S^2 - 2018)/2 with S even."
+      2000,
+      "1900 to 2000. The square expansion hides a parity restriction and a separate attainability check."
     ],
     "2018 SMT Algebra, Problem 7": [
       2000,
@@ -6119,64 +6119,64 @@
       "2400 to 1950. Replacing fractional parts by one integrality condition resembles the termwise simplification in 2018 AMC 10B #16 (2000). The remaining work is counting integer levels on two monotone branches and excluding integer inputs."
     ],
     "2018 SMT Algebra, Problem 9": [
-      2700,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): read the system as a product of two polynomials."
+      2500,
+      "2700 to 2500. Finding the product from overlapping coefficients is the main leap. Repeated roots make an exhaustive split necessary."
     ],
     "2018 SMT Algebra, Problem 10": [
-      2600,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): substitute b = 1/(1-a) and use Vieta on the new polynomial."
+      2300,
+      "2600 to 2300. Transforming the roots and isolating just two coefficients avoids an enormous expansion."
     ],
     "2018 SMT Discrete, Problem 1": [
       1100,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): count by the leading digit."
+      "Unchanged. The leading digit separates the cases, with one equality to remove. The same question appears as General 7."
     ],
     "2018 SMT Discrete, Problem 2": [
       1500,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): trailing nines carry away."
+      "Unchanged. The carry rule gives the bound and a short example attains it."
     ],
     "2018 SMT Discrete, Problem 3": [
-      1900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): odd and even weights as two arithmetic sums."
+      1800,
+      "1900 to 1800. Face weights have to be normalized and the parity of the last face determined before solving."
     ],
     "2018 SMT Discrete, Problem 4": [
-      2000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): factor both numbers and fix one digit."
+      1900,
+      "2000 to 1900. The squarefree part restricts one changed factor to a short list. The same edit is required on General 22."
     ],
     "2018 SMT Discrete, Problem 5": [
-      2200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): each step deletes a binary digit or clears a 1."
+      2100,
+      "2200 to 2100. Counting binary operations and complementing the subtrahend are separate observations. The final count also requires the endpoint convention."
     ],
     "2018 SMT Discrete, Problem 6": [
-      2500,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): a recursion on the count at each multiple, up to the lcm."
+      2200,
+      "2500 to 2200. The directed transitions must go to the next multiple. An overlap at the first common target calls for a counting convention check."
     ],
     "2018 SMT Discrete, Problem 7": [
-      2300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): count subsets by their minimum; the hockey stick sums them."
+      2000,
+      "2300 to 2000. The uniform subset induces exchangeable gaps. Recognizing the two endpoint gaps makes the calculation short."
     ],
     "2018 SMT Discrete, Problem 8": [
-      2400,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): same-parity factor pairs; at least 12 of them."
+      2500,
+      "2400 to 2500. The parity reduction and a rigorous minimum over all exponent patterns both matter. Checking only exactly 24 divisors misses the point of the lower bound."
     ],
     "2018 SMT Discrete, Problem 9": [
-      2700,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): power sums mod p vanish unless p - 1 divides k."
+      2600,
+      "2700 to 2600. The complete nonzero residue system allows cancellation, but the exceptional exponents and endpoint still need a separate count."
     ],
     "2018 SMT Discrete, Problem 10": [
-      3000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): expectation is linear in the starting amount; split by the last flip."
+      2500,
+      "3000 to 2500. The payout can be tracked as an affine function of initial wealth. A restart after a tail and a head must include the new gain."
     ],
     "2018 SMT Geometry, Problem 1": [
-      1100,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): centre at the base's midpoint; a radius to a top corner."
+      1200,
+      "1100 to 1200. Finding the half-width is the only preliminary construction before a right-triangle calculation."
     ],
     "2018 SMT Geometry, Problem 2": [
-      1500,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): reflect A across BC; the path is straight."
+      1600,
+      "1500 to 1600. The equal angles suggest one reflection. A 7 by 24 right triangle then finishes the calculation."
     ],
     "2018 SMT Geometry, Problem 3": [
       1900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the two halves are congruent; area by sines."
+      "Unchanged. Two bisectors imply congruence. The remaining exact area uses the sine of a nonstandard angle."
     ],
     "2018 SMT Geometry, Problem 4": [
       1900,
@@ -6188,23 +6188,23 @@
     ],
     "2018 SMT Geometry, Problem 6": [
       2200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): parallel lines make ABC isosceles."
+      "Unchanged. Reflection and parallelism first force an isosceles triangle. A side ratio and a doubled angle supply the remaining data."
     ],
     "2018 SMT Geometry, Problem 7": [
-      2600,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): the triangles are opposite faces of an octahedron-like solid."
+      2000,
+      "2600 to 2000. Recognizing the solid from its edge pattern reduces the problem to two congruent square pyramids."
     ],
     "2018 SMT Geometry, Problem 8": [
-      2700,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): SAS congruence gives AP = AC."
+      2400,
+      "2700 to 2400. Reflecting C in two different bisectors locates both chord endpoints and reveals parallel sides. The order of the endpoints matters."
     ],
     "2018 SMT Geometry, Problem 9": [
-      2900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): equal chords give equal angles and similar triangles; areas by ratios."
+      2200,
+      "2900 to 2200. Equal chords give one angle bisector that cuts two triangles. Two area partitions replace a longer transversal calculation."
     ],
     "2018 SMT Geometry, Problem 10": [
-      3000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the subject tests running from about an AMC 10 middle problem to a late HMMT February one): tangent lengths and the inradius, then the small circle in the kite."
+      2600,
+      "3000 to 2600. The inner radius comes from the kite area. A dilation and a tangent power then determine a chord on a line of unknown direction."
     ],
     "2019 SMT Algebra, Problem 1": [
       900,
@@ -8352,103 +8352,103 @@
     ],
     "2018 SMT General, Problem 1": [
       900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): a head start of 12 problems, closed at 4 an hour."
+      "Unchanged. A constant net rate clears a known backlog. The question then asks for the total output."
     ],
     "2018 SMT General, Problem 2": [
-      1100,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): a two-by-two table of feathers and heads."
+      1000,
+      "1100 to 1000. The given overlap makes this a direct two-set count."
     ],
     "2018 SMT General, Problem 3": [
-      900,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): equal volumes of a cylinder and a sphere."
+      1000,
+      "900 to 1000. Equating the given volumes leaves one cube root."
     ],
     "2018 SMT General, Problem 4": [
-      1000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): two fractions give a linear equation."
+      1100,
+      "1000 to 1100. The numerator and denominator change by the same amount. One linear equation recovers the old total."
     ],
     "2018 SMT General, Problem 5": [
       800,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): slope from the two points."
+      "Unchanged. A direct slope calculation followed by one substitution."
     ],
     "2018 SMT General, Problem 6": [
-      1100,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): count pairs with Eric's roll at least Harrison's."
+      1200,
+      "1100 to 1200. Conditioning on the smaller die gives a short triangular sum including ties."
     ],
     "2018 SMT General, Problem 7": [
       1100,
-      "Author estimate: the same problem as 2018 SMT Discrete, Problem 1; its rating is carried over."
+      "Unchanged. The leading digit separates the cases, with one equality to remove. The same question appears as General 7."
     ],
     "2018 SMT General, Problem 8": [
-      1100,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): the inner hexagon has side the apothem."
+      1300,
+      "1100 to 1300. The circle radius is an apothem in the first hexagon and a side length in the second."
     ],
     "2018 SMT General, Problem 9": [
       1200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): powers of 2 and their successors, with overlaps."
+      "Unchanged. The list is short. The only subtleties are the zeroth power and one duplicated deletion."
     ],
     "2018 SMT General, Problem 10": [
-      1300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): a digit-sum condition and an age equation."
+      1600,
+      "1300 to 1600. Translating future ages is routine, but uniqueness requires controlling the number of digits and testing a digit restriction."
     ],
     "2018 SMT General, Problem 11": [
-      1300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): n minus the number of squares up to n."
+      1400,
+      "1300 to 1400. Counting excluded squares is simple once the endpoint is checked again after shifting."
     ],
     "2018 SMT General, Problem 12": [
-      1600,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): symmetry about the axis through A."
+      1400,
+      "1600 to 1400. The parallel line transfers one interior angle, followed by a straight-angle subtraction."
     ],
     "2018 SMT General, Problem 13": [
       1500,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): exponents of 3 follow a Fibonacci recurrence."
+      "Unchanged. Tracking the exponent converts multiplication into addition. Only the index offset remains."
     ],
     "2018 SMT General, Problem 14": [
-      1500,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): subtract the paths through the blocked points."
+      1700,
+      "1500 to 1700. The recurrence is standard but eight blocked vertices require careful placement and bookkeeping."
     ],
     "2018 SMT General, Problem 15": [
-      1300,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): pair residues summing to 0 mod 5."
+      1400,
+      "1300 to 1400. Complementary residues give a short count with one diagonal correction."
     ],
     "2018 SMT General, Problem 16": [
-      1500,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): interior diagonal against the unfolded surface path."
+      1700,
+      "1500 to 1700. The two routes have different geometries. Unfolding adjacent faces makes the surface distance accessible."
     ],
     "2018 SMT General, Problem 17": [
-      2000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): the convex hull of the two squares."
+      1600,
+      "2000 to 1600. The standard convex cover is obtained by filling two notches after accounting for the shared area."
     ],
     "2018 SMT General, Problem 18": [
       2000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): (a - 2018)(b - 2018) = 2018^2, signs included."
+      "Unchanged. The hidden product is a standard factoring trick. Signed divisors and the forbidden zero pair require a careful final check."
     ],
     "2018 SMT General, Problem 19": [
       2100,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): the magic sum is three times the centre."
+      "Unchanged. The repeated entry identifies the replacement digit. Combining the center rule with the middle row avoids a broad digit search."
     ],
     "2018 SMT General, Problem 20": [
-      2000,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): coordinates from the 45 and 30 degree angles."
+      1600,
+      "2000 to 1600. Projecting both sides onto the same diagonal produces familiar right triangles with coincident feet."
     ],
     "2018 SMT General, Problem 21": [
-      1700,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): cubes mod 37 hitting -64."
+      1500,
+      "1700 to 1500. Checking increasing cube residues is short and certifies minimality without factoring a general expression."
     ],
     "2018 SMT General, Problem 22": [
-      2000,
-      "Author estimate: the same problem as 2018 SMT Discrete, Problem 4; its rating is carried over."
+      1900,
+      "2000 to 1900. The squarefree part restricts one changed factor to a short list. The same edit is required on General 22."
     ],
     "2018 SMT General, Problem 23": [
-      1500,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): six 120-degree sectors over the hexagon's area."
+      1600,
+      "1500 to 1600. A uniform area ratio requires the angle of each sector and a check that adjacent sectors have no area in common."
     ],
     "2018 SMT General, Problem 24": [
-      2200,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): digit constraints in the alphametic."
+      1800,
+      "2200 to 1800. A tight square-root bound makes a finite search practical. Repeated letters and distinct digits need separate tests."
     ],
     "2018 SMT General, Problem 25": [
-      2500,
-      "Author estimate (SMT publishes no solve counts; placed on the collection’s scale by its route, the General test running from an easy AMC 10 problem to an AIME one): roots a - d, a, a + d against the geometric coefficients."
+      2200,
+      "2500 to 2200. The coefficient comparison is standard, but the apparent numerical answer must be tested against the nonzero-root condition. Exclude this inconsistent item from scored draws."
     ],
     "2019 SMT General, Problem 1": [
       900,
