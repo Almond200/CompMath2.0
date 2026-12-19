@@ -436,10 +436,10 @@ s3=sqrt(3)
 band=[(s3*cos(u),s3*sin(u)) for u in [pi/6+(5*pi/6)*i/100 for i in range(101)]]+[(2*cos(u),2*sin(u)) for u in [5*pi/6-(5*pi/6)*i/100 for i in range(101)]]
 f.poly(band,"ff")
 f.curve(sample(lambda u:(s3*cos(u),s3*sin(u)),0,pi),"given"); f.curve(sample(lambda u:(2*cos(u),2*sin(u)),0,pi),"given"); f.seg((-2.2,0),(2.2,0),"aux")
-for th in (radians(180),radians(30),radians(100)):
-    inn=(s3*cos(th),s3*sin(th)); out=add(inn,mul(deg(degrees_ if False else 0),0)) if False else add(inn,mul(perp((cos(th),sin(th))),-1))
+for th,role in ((radians(180),"key"),(radians(30),"key"),(radians(100),"key2")):
+    inn=(s3*cos(th),s3*sin(th)); out=add(inn,mul(perp((cos(th),sin(th))),-1))
     assert close(dist(out,(0,0)),2) and close(dist(inn,out),1)
-    f.seg(inn,out,"key" if th!=radians(100) else "key2"); f.point(inn,"",at=0); f.point(out,"",at=0)
+    f.seg(inn,out,role); f.point(inn,"",at=0); f.point(out,"",at=0)
 f.point((0,0),"O",at=-90)
 keep(f)
 

@@ -88,8 +88,14 @@ class Gallery:
                f"{name} = {name} || {{}};\n"
                f'{name}["geometry-3/G3.{n}"] = {data};\n')
         if "--check" in sys.argv:
-            if path.read_text() != src:
-                raise SystemExit(f"Regenerate {path}")
+            old = path.read_text()
+            if old != src:
+                try:
+                    was = json.loads(old[old.index("= {", old.index("G3.")) + 2:].rstrip().rstrip(";"))
+                    differ = sorted(k for k in set(was) | set(self.figs) if was.get(k) != self.figs.get(k))
+                except ValueError:
+                    differ = ["(unreadable)"]
+                raise SystemExit(f"Regenerate {path} (figures that differ: {', '.join(differ)})")
         else:
             path.write_text(src)
         print(f"{path.name}: {len(self.figs)} figures")
