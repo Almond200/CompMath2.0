@@ -14122,6 +14122,50 @@ window.MATH_REVIEW_GUIDANCE = {
       }
     }
   },
+  "2025-hmmt-february-geometry-10": {
+    "practiceCard": "plane-cross-section",
+    "insight": "A plane through the center of a box cuts a centrally symmetric hexagon. Moving the plane off center changes each pair of opposite sides by equal and opposite amounts, so the six sides give three shifts directly.",
+    "check": "The sides pair as 45 + 55, 66 + 54 and 63 + 77, so the shifts are 5, 6, 7. Then the axis translations squared are 30, 19, 6, and 1/D² = 1/30 + 1/19 + 1/6 = 24/95: D = √(95/24), about 1.99.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The centered hexagon",
+          "task": "Show that a plane through the center of a box cuts it in a hexagon whose opposite sides are equal and parallel.",
+          "card": "plane-cross-section"
+        },
+        "starting": {
+          "label": "Reading the shifts from the sides",
+          "task": "Translate the plane to the center and write the six sides as a − t_a, b + t_b, c − t_c, a + t_a, b − t_b, c + t_c. Find t_a, t_b, t_c from 45, 66, 63, 55, 54, 77."
+        },
+        "recognition": {
+          "label": "One translation, three edge directions",
+          "task": "A plane at distance D from a parallel plane is reached by moving D/|n_x| along the x-axis. Write the three axis moves for a unit normal n and check that 1/D² is the sum of their reciprocals squared.",
+          "card": "point-plane-distance"
+        },
+        "carelessness": {
+          "label": "Solving for the axis moves",
+          "task": "From 25 = d_y² + d_z², 36 = d_z² + d_x², 49 = d_x² + d_y², find each square by adding two equations and subtracting the third.",
+          "card": "pythagorean-theorem"
+        },
+        "timing": {
+          "label": "Keeping the final form",
+          "task": "The distance is the square root of 95/24, not 95/24 itself. Check it against the box with half-edges √600, √1900, √3000."
+        },
+        "connect": {
+          "label": "I understood the steps but could not connect them.",
+          "task": "Center the plane, read the three shifts, turn each shift into a pair of axis moves, then combine the axis moves into the distance."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you set up the box and plane in coordinates, solve for the plane's intercepts and confirm the distance √(95/24)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2018-smt-algebra-1": {
     "practiceCard": "linear-elimination",
     "insight": "Look for a combination of receipts that leaves one of each fruit.",
