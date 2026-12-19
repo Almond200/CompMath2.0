@@ -14077,5 +14077,49 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2011-smt-geometry-10": {
+    "practiceCard": "fermat-point",
+    "insight": "The largest equilateral triangle around ABC is the Fermat sum read backward: its sides are perpendicular to the segments from the Fermat point F to A, B and C, so its height is FA + FB + FC.",
+    "check": "With BC = 5, CA = 7, AB = 8, the angle at B is 60°, the area is 10√3 and (FA + FB + FC)² = 69 + 60 = 129. The side is (2/√3)√129 = 2√43, about 13.1.",
+    "diagnostic": {
+      "question": "Which step in finding the largest equilateral triangle needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The point that sees each side at 120°",
+          "task": "For a triangle with all angles below 120°, prove that the point F seeing each side at 120° minimizes FA + FB + FC, and find that sum for sides 5, 7, 8.",
+          "card": "fermat-point"
+        },
+        "starting": {
+          "label": "Bounding the height",
+          "task": "For a point F inside an equilateral triangle, show that its distances to the three sides add to the height, and that each distance is at most F's distance to the given point on that side."
+        },
+        "recognition": {
+          "label": "Seeing each vertex angle as 60°",
+          "task": "Each vertex of PQR sees a side of ABC at 60°. Draw the arc of points that see BC at 60° and say where P can be.",
+          "card": "inscribed-angle-theorem"
+        },
+        "carelessness": {
+          "label": "Computing the sum",
+          "task": "Find the angle at B by the law of cosines, then the area, then (FA + FB + FC)² = (a² + b² + c²)/2 + 2√3·K.",
+          "card": "law-of-cosines"
+        },
+        "timing": {
+          "label": "Choosing the witness",
+          "task": "Draw the lines through A, B, C perpendicular to FA, FB, FC and check that they form an equilateral triangle with A, B, C on its sides."
+        },
+        "connect": {
+          "label": "I understood the steps but could not connect them.",
+          "task": "Bound the height by FA + FB + FC, then build the triangle that attains it, then convert the height to a side."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you rotated the triangle PQR around ABC, write its side as a function of the angle and check that the maximum is 2√43."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

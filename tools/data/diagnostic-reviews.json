@@ -4828,5 +4828,17 @@
       "elo": 2600,
       "reason": "Unchanged. A valuation argument at each prime power and a CRT count; the trap is the range 1 < a < n."
     }
+  },
+  "2011-smt-geometry-10": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Re-solved for G3.10. Each vertex of PQR sees a side of ABC at 60 degrees, so the circumscribed triangle with outward normals n1, n2, n3 has height h(n1)+h(n2)+h(n3), the sum of ABC's support values. A search over all orientations gives a largest side of sqrt(172) = 2sqrt(43), SMT's official answer; the app key sqrt(243) was a transcription error and is corrected with a grading note. The same value is (2/sqrt3)(AX+BX+CX) with X the Fermat point and (AX+BX+CX)^2 = (a^2+b^2+c^2)/2 + 2sqrt3 K = 129. Added the fermat-point card, which the official route uses.",
+    "ratingReview": {
+      "previous": 3100,
+      "elo": 3100,
+      "reason": "Unchanged. Recognizing the circumscribed maximum as the dual of the Fermat sum is the whole difficulty."
+    }
   }
 }
