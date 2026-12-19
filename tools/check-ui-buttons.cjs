@@ -29,6 +29,7 @@ const style=(loc,prop)=>loc.evaluate((el,p)=>getComputedStyle(el)[p],prop);
 async function settle(page){await page.mouse.move(1,899);await page.waitForTimeout(250);}
 
 (async()=>{const browser=await chromium.launch({executablePath:process.env.CHROME||undefined,args:['--no-sandbox']});try{
+await require("./check-progress.cjs")(browser,base);
 for(const theme of ['light','dark']){
   // 1. Textbook layout: centered text, the rail to its left, its own setting.
   for(const width of [1100,1280,1700])for(const [sidebars,rail] of [['hide','hide'],['hide','show'],['show','hide'],['show','show']])
@@ -344,6 +345,22 @@ for(const theme of ['light','dark']){
     const c=await page.evaluate(a=>{const s=document.createElement('button');s.className='hp-btn';s.style.cssText=`background:var(--c-${a});color:var(--btn-on);border:0`;s.textContent='Go';document.querySelector('#cx').appendChild(s);return s.outerHTML;},a);
     const r=await contrast(page.locator('#cx button.hp-btn').last());ok(r>=4.5,`a filled ${a} button reads at 4.5:1 (${theme}): ${r}`);
   }
+  // Use the book palettes with the live and preview button selectors in both themes.
+  await page.goto(base+'/#/preview/algebra-2');
+  await page.locator('.bk-reset').waitFor();
+  await page.evaluate(()=>{
+    const sample=document.createElement('div');
+    sample.id='book-colors';
+    sample.innerHTML=['amc-number-theory','amc-counting','aime-algebra','aime-number-theory','aime-geometry','olympiad-algebra']
+      .map(id=>`<div class="learn-page bk-contents bk-${id}"><a class="bk-start">Start</a></div>`).join('')+
+      ['number-theory','combinatorics'].map(id=>`<div class="cp-root cp-${id}"><button class="hp-btn cp-go">Check</button></div>`).join('');
+    document.body.append(sample);
+  });
+  for (const btn of await page.locator('#book-colors .bk-start, #book-colors .cp-go').all()) {
+    const ratio=await contrast(btn);
+    ok(ratio>=4.5,`book button contrast (${theme}): ${ratio}`);
+  }
+  await page.locator('#book-colors').evaluate(el=>el.remove());
   // The red action of a confirmation (Reset textbook).
   await page.goto(base+'/#/preview/algebra-2');await page.locator('.bk-reset').click();
   const del=page.locator('dialog.app-confirm .app-confirm-danger');await del.waitFor();

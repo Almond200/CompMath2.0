@@ -317,14 +317,19 @@
     return s + ")".repeat(depth);
   }
 
-  // Two answers agree when their values agree (within 1e-9 relative); a list is compared as
-  // a set, so "9, 4" matches "4, 9" and "6/8" matches "3/4".
+  // Whole-number answers require equality. Noninteger results retain the relative tolerance.
+  // Compare lists as sets, so "9, 4" matches "4, 9" and "6/8" matches "3/4".
   function values(src) { return parse(src).map(node => value(node)).sort((x, y) => x - y); }
   function same(a, b) {
+    // Compare decimal integer literals before Number rounds adjacent large counts together.
+    const integer = /^[+-]?(?:\d+|\d{1,3}(?:,\d{3})+)$/;
+    const left = String(a).trim(), right = String(b).trim();
+    if (integer.test(left) && integer.test(right)) return BigInt(left.replace(/,/g, "")) === BigInt(right.replace(/,/g, ""));
     let x, y;
     try { x = values(a); y = values(b); } catch (e) { return false; }
     if (x.length !== y.length) return false;
-    return x.every((v, i) => isFinite(v) && isFinite(y[i]) && Math.abs(v - y[i]) <= 1e-9 * Math.max(1, Math.abs(v), Math.abs(y[i])));
+    return x.every((v, i) => isFinite(v) && isFinite(y[i]) &&
+      (Number.isInteger(y[i]) ? v === y[i] : Math.abs(v - y[i]) <= 1e-9 * Math.max(1, Math.abs(v), Math.abs(y[i]))));
   }
 
   // Two expressions in one variable agree when they agree at several sample points (used by the new

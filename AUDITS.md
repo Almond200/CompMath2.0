@@ -2,6 +2,19 @@
 
 This file collects the project audits, reviews and repair logs. The 2026-11-12 consolidation preserves the original historical sections. The grading checkpoint and its source audits are linked below.
 
+## December 18 progress and grading audit
+
+Reviewed against the app on December 19, 2026. The numbers below refer to the supplied audit.
+
+- **1, 5.** An array passed import validation and replaced a record with notes. Validate both textbook records before writing. The dialog lists the groups present, leaves existing textbook work unchecked and requests a pre-import download. The browser controls whether that download is saved.
+- **2, 12.** A proof typed in G2.3 landed under G2.2 after navigation. A later answer also erased a different problem added to storage since the page loaded. Capture each proof immediately and merge changed entries into the latest saved record. Two edits to the same problem still use the last save.
+- **3.** The exact count 4,068,434,225,296 accepted answers off by one and by 4,000. Integer answers now require equality. Noninteger answers retain the previous tolerance.
+- **4, 14.** Both reset handlers continued after failed writes. The storage warning could obscure the success toast. Publish the reset only after persistence and tell the reader to copy unsaved work.
+- **6.** The six reported color pairs fell below 4.5 to 1 for white text. Adjust the button mix on those palettes and the two affected preview palettes. Cover colors stay unchanged.
+- **7, 8.** Live visits updated Continue while the reading record stayed empty. Record distinct lesson visits and announce when the live solution is expanded. Live lessons use written work and worked examples. They do not render the old empty-answer check described in the audit.
+- **9, 13.** Settings search left focus on the page body. Move focus to the matching control and expose the active result. The filter tooltip now names importance.
+- **10, 11, 15.** The old keypad has no live call site. Its overflow and focus reports do not establish current user-facing failures. The separate Flashcards confirmation is an interface preference. These controls are unchanged.
+
 ## 2018 SMT diagnostics
 
 The December 19 review completes all 55 appearances across Algebra, Discrete, Geometry and General. Four problems already had reviews. The other 51 appearances added 49 distinct reviews to the [register](tools/data/diagnostic-reviews.json), bringing the total to 371 distinct problems across 453 appearances.

@@ -149,3 +149,13 @@ for (const n of [4, 13]) {
   assert(statements[slug]);
 }
 console.log(`${Object.keys(answers).length} MAA and ${Object.keys(extra.answers).length} extra answer keys: coverage, formats, source links and explicit strategy choices passed.`);
+
+// Combinatorics II review. A relative tolerance used to admit thousands of extra pairs.
+const learn = require('../js/learn-answer.js');
+for (const [answer, correct] of [['4068434225296', true], ['4068434225297', false], ['4068434229296', false],
+  ['4,068,434,225,297', false], ['4068434225296+1', false], ['8136868450592/2', true]]) {
+  assert.equal(learn.same(answer, '4068434225296'), correct, answer);
+}
+assert.equal(learn.same('9007199254740993', '9007199254740992'), false);
+assert(learn.same('1.41421356237', 'sqrt(2)'));
+assert(learn.same('9, 4', '4, 9'));

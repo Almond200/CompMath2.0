@@ -11,6 +11,8 @@
 
 ## Current state (updated 2026-12-19)
 
+**Progress and grading audit (2026-12-19).** The [audit findings](AUDITS.md#december-18-progress-and-grading-audit) cover both readers, backup imports, scoring and keyboard navigation. The live textbooks keep their written-work format. The 2018 SMT review merged in #608.
+
 **Problem diagnostics resumed at the owner's request (2026-12-19).** The 2018 SMT is complete across all four indexed papers. The [review register](tools/data/diagnostic-reviews.json) now covers 371 distinct problems across 453 appearances. [Audit notes](AUDITS.md#2018-smt-diagnostics) record the repeats and grading changes. For the next batch, check the live register and [aliases](js/data/problems/problem-aliases.json) before selecting unreviewed BMT, PUMaC or SMT problems around 2000 Elo and above. The 2019 SMT has 14 unreviewed problems at 2000 Elo or higher at this checkpoint.
 
 **Algebra III · A3.7 (2026-12-18).** A3.7 follows both ends of finite sums, works through factorial and inverse tangent telescoping, and proves the tail estimates behind infinite sums. Next up is A3.8.

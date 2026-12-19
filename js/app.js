@@ -4815,8 +4815,8 @@
         <h1>Settings</h1>
         <p>Preferences are saved in this browser.</p>
         <div class="set-find">
-          <input type="search" class="set-find-input" placeholder="Search settings&hellip;" aria-label="Search settings" autocomplete="off" spellcheck="false">
-          <div class="set-find-list" role="listbox" hidden></div>
+          <input type="search" class="set-find-input" role="combobox" aria-expanded="false" aria-controls="setting-options" aria-autocomplete="list" placeholder="Search settings&hellip;" aria-label="Search settings" autocomplete="off" spellcheck="false">
+          <div id="setting-options" class="set-find-list" role="listbox" aria-label="Matching settings" hidden></div>
         </div>
       </div>
       <div class="settings-page">
@@ -4880,14 +4880,14 @@
         <section class="set-panel" id="set-progress">
           <h3 class="set-panel-title">Your progress</h3>
           <div class="set-row">
-            <div class="set-text"><div class="set-name">Export progress</div><div class="set-desc">Back up your settings, lists, study activity, Practice sets and Arena ratings as one file, or move them to another browser.</div></div>
+            <div class="set-text"><div class="set-name">Export progress</div><div class="set-desc">Back up textbook work, quiz mistakes, settings, lists, flashcards, study activity, Practice sets and Arena ratings as one file, or move them to another browser.</div></div>
             <div class="set-btns"><button type="button" class="hp-btn hp-btn-soft progress-export">Export</button></div>
           </div>
           <div class="set-row">
-            <div class="set-text"><div class="set-name">Import progress</div><div class="set-desc">Load a file made by Export. The app combines lists, Practice sets, Arena results and study activity with your saved progress. It restores settings, theme and flashcard progress from the file.</div></div>
+            <div class="set-text"><div class="set-name">Import progress</div><div class="set-desc">Choose which parts of an exported file to restore. Replacing textbook progress can erase newer answers, notes, proofs and reading history.</div></div>
             <div class="set-btns"><button type="button" class="hp-btn hp-btn-soft progress-import">Import</button><input type="file" class="progress-file" accept="application/json,.json" hidden></div>
           </div>
-          <p class="settings-hint progress-msg" hidden></p>
+          <p class="settings-hint progress-msg" role="status" hidden></p>
         </section>
         <details class="set-panel" id="set-credits"${anchor === "credits" ? " open" : ""}>
           <summary class="set-panel-title">Credits and attribution</summary>
@@ -5081,21 +5081,40 @@
         return total * (found / ws.length) + (strong ? 2 : 0);
       };
       let hits = [], cur = -1;
+      const close = () => {
+        list.hidden = true;
+        box.setAttribute("aria-expanded", "false");
+        box.removeAttribute("aria-activedescendant");
+      };
+      const highlight = () => {
+        list.querySelectorAll(".set-find-opt").forEach((option, index) => {
+          option.classList.toggle("is-cur", index === cur);
+          option.setAttribute("aria-selected", String(index === cur));
+        });
+        if (cur === -1) box.removeAttribute("aria-activedescendant");
+        else box.setAttribute("aria-activedescendant", "setting-option-" + cur);
+      };
       const draw = () => {
         const q = box.value.trim();
-        if (!q) { list.hidden = true; list.innerHTML = ""; return; }
+        if (!q) { close(); list.innerHTML = ""; return; }
         hits = items.map(it => ({ it, s: score(it, q) })).filter(x => x.s > 0).sort((a, b) => b.s - a.s).slice(0, 7).map(x => x.it);
         cur = hits.length ? 0 : -1;
-        list.innerHTML = hits.length ? hits.map((it, k) => `<button type="button" class="set-find-opt${k === cur ? " is-cur" : ""}" role="option" data-find="${it.i}"><span class="set-find-name">${escapeAttr(it.name)}</span><span class="set-find-group">${escapeAttr(it.group)}</span></button>`).join("")
+        list.innerHTML = hits.length ? hits.map((it, k) => `<button type="button" class="set-find-opt${k === cur ? " is-cur" : ""}" role="option" tabindex="-1" id="setting-option-${k}" data-find="${it.i}"><span class="set-find-name">${escapeAttr(it.name)}</span><span class="set-find-group">${escapeAttr(it.group)}</span></button>`).join("")
           : `<div class="set-find-none">No setting matches.</div>`;
         list.hidden = false;
+        box.setAttribute("aria-expanded", "true");
+        highlight();
       };
       const go = i => {
         const row = $content.querySelector(`[data-find-id="${i}"]`);
-        list.hidden = true;
+        close();
         if (!row) return;
         const lab = row.closest("details");
         if (lab) lab.open = true;
+        const control = row.querySelector('[aria-checked="true"]') ||
+          row.querySelector('button:not(:disabled), input:not([type="file"]):not(:disabled), select, a[href], summary');
+        if (!control) row.tabIndex = -1;
+        (control || row).focus({ preventScroll: true });
         const bar = document.querySelector(".topbar");
         const top = row.getBoundingClientRect().top + window.scrollY - (bar ? bar.offsetHeight : 0) - (window.innerHeight - row.offsetHeight) / 3;
         // The underline draws only once the page has stopped scrolling, so it is seen (owner, 2026-10-31).
@@ -5118,22 +5137,22 @@
       box.addEventListener("input", draw);
       box.addEventListener("focus", draw);
       box.addEventListener("keydown", e => {
-        if (list.hidden || !hits.length) { if (e.key === "Escape") box.blur(); return; }
+        if (!list.hidden && e.key === "Escape") { e.preventDefault(); close(); return; }
+        if (list.hidden || !hits.length) return;
         if (e.key === "ArrowDown" || e.key === "ArrowUp") {
           e.preventDefault();
           cur = (cur + (e.key === "ArrowDown" ? 1 : hits.length - 1)) % hits.length;
-          list.querySelectorAll(".set-find-opt").forEach((b, k) => b.classList.toggle("is-cur", k === cur));
-        } else if (e.key === "Enter") { e.preventDefault(); go(hits[cur].i); box.blur(); }
-        else if (e.key === "Escape") { list.hidden = true; }
+          highlight();
+        } else if (e.key === "Enter") { e.preventDefault(); go(hits[cur].i); }
       });
       list.addEventListener("mousedown", e => e.preventDefault());
-      list.addEventListener("click", e => { const b = e.target.closest("[data-find]"); if (b) { go(+b.dataset.find); box.blur(); } });
+      list.addEventListener("click", e => { const b = e.target.closest("[data-find]"); if (b) { go(+b.dataset.find); } });
       // The pointer moves the selection, so only one option is ever highlighted (owner, 2026-11-07).
       list.addEventListener("mousemove", e => {
         const b = e.target.closest(".set-find-opt"), opts = [...list.querySelectorAll(".set-find-opt")], k = opts.indexOf(b);
-        if (k >= 0 && k !== cur) { cur = k; opts.forEach((o, j) => o.classList.toggle("is-cur", j === cur)); }
+        if (k >= 0 && k !== cur) { cur = k; highlight(); }
       });
-      box.addEventListener("blur", () => setTimeout(() => { list.hidden = true; }, 120));
+      box.addEventListener("blur", () => setTimeout(() => { if (document.activeElement !== box) close(); }, 120));
     })();
     // Pointing at a setting dims the preview screens it does not change.
     const $page = $content.querySelector(".settings-page"), $pv = $content.querySelector(".set-preview");
@@ -5152,7 +5171,7 @@
     "mq-practice-off", "mq-mock-sources-off", "mq-mock-same-format", "mq-mock-options", activity.KEY, window.Arena.KEY];
   const studyStore = window.StudyStorage;
   const studyKeys = new Set([activity.KEY, window.Arena.KEY]);
-  async function exportProgress() {
+  async function exportProgress(prefix = "compmath-progress-") {
     const data = {};
     if (studyStore.enabled) {
       const snapshot = await studyStore.snapshot();
@@ -5169,7 +5188,7 @@
     const blob = new Blob([JSON.stringify(out, null, 2)], { type: "application/json" });
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
-    a.download = "compmath-progress-" + out.exported.slice(0, 10) + ".json";
+    a.download = prefix + out.exported.slice(0, 10) + ".json";
     document.body.appendChild(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   }
@@ -5178,10 +5197,49 @@
   // file is checked and every new value worked out first (lists merged on a copy), the current
   // values are kept, then everything is written; if any write fails, every key is put back as it
   // was, and the message says whether that worked.
-  async function importProgress(text) {
+  function parseProgress(text) {
     const obj = JSON.parse(text);
-    if (!obj || obj.format !== PROGRESS_FORMAT || !obj.data || typeof obj.data !== "object") throw new Error("This is not a progress file exported from this app.");
+    if (!obj || obj.format !== PROGRESS_FORMAT || !obj.data || Array.isArray(obj.data) || typeof obj.data !== "object") throw new Error("This is not a progress file exported from this app.");
     if (!(obj.version >= 1 && obj.version <= PROGRESS_VERSION)) throw new Error("This file was made by a newer version of the app (format " + obj.version + ").");
+    for (const key of ["mq-learn", "mq-learn2"]) {
+      if (!Object.hasOwn(obj.data, key)) continue;
+      let value = obj.data[key];
+      if (typeof value === "string") value = JSON.parse(value);
+      obj.data[key] = window.TextbookProgress.validate(key, value);
+    }
+    return obj;
+  }
+
+  async function chooseProgress(obj) {
+    const groups = [
+      ["Live textbook answers, notes and reading history", ["mq-learn"]],
+      ["Preview answers, proofs, hints and reading history", ["mq-learn2"]],
+      ["Quiz mistakes", ["mq-quiz-misses"]],
+      ["Settings and theme", ["mq-settings", "theme"]],
+      ["Recently viewed items", ["mq-recent"]],
+      ["Flashcard schedules and preferences", ["mq-flashcards", "mq-flashcards-prefs"]],
+      ["Practice and mock contest preferences", ["mq-practice-off", "mq-mock-sources-off", "mq-mock-same-format", "mq-mock-options"]],
+      ["Lists", ["mq-lists"], true],
+      ["Practice sets", ["mq-practice-sets"], true],
+      ["Study history and Arena results", [activity.KEY, window.Arena.KEY], true]
+    ];
+    const choices = groups.flatMap(([name, keys, merge], id) => {
+      const present = keys.filter(k => obj.data[k] != null);
+      if (!present.length) return [];
+      const replace = !merge && present.some(k => localStorage.getItem(k) !== null);
+      const protect = replace && keys.some(k => k === "mq-learn" || k === "mq-learn2");
+      return [{ id, label: (merge ? "Merge " : replace ? "Replace " : "Restore ") + name,
+        checked: !protect }];
+    });
+    if (!choices.length) throw new Error("This file holds no progress to import.");
+    const selected = await appConfirm({ title: "Import progress?", ok: "Import", danger: true, choices,
+      text: "Replacing a category can erase newer work. Leave it unchecked to keep your current copy. Your browser will download a recovery file before import." });
+    if (!selected) return null;
+    const keys = selected.flatMap(id => groups[id][1]);
+    await exportProgress("compmath-before-import-");
+    return { ...obj, data: Object.fromEntries(keys.filter(k => obj.data[k] != null).map(k => [k, obj.data[k]])) };
+  }
+  async function importProgress(obj) {
     const d = obj.data;
     // 1. Stage every value to write.
     const staged = {};
@@ -5265,17 +5323,21 @@
     const say = t => { msg.hidden = false; msg.textContent = t; };
     ex.addEventListener("click", async () => { try { await exportProgress(); say("Exported."); } catch (e) { say("Export failed: " + e.message); } });
     im.addEventListener("click", () => file.click());
-    file.addEventListener("change", () => {
+    file.addEventListener("change", async () => {
       const f = file.files && file.files[0];
       if (!f) return;
-      appConfirm({ title: "Import this file?", text: "Your lists keep their cards and gain the file's; your settings, theme, and flashcard progress are replaced.", ok: "Import" })
-        .then(yes => { if (yes) return f.text(); file.value = ""; return null; })
-        .then(async t => {
-        if (t == null) return;
-        try { say(await importProgress(t)); setTimeout(() => location.reload(), 800); }
-        catch (e) { say(e instanceof SyntaxError ? "That file is not valid JSON." : e.message); }
+      im.disabled = true;
+      try {
+        const selected = await chooseProgress(parseProgress(await f.text()));
+        if (!selected) return;
+        say(await importProgress(selected));
+        setTimeout(() => location.reload(), 800);
+      } catch (e) {
+        say(e instanceof SyntaxError ? "That file is not valid JSON." : e.message);
+      } finally {
         file.value = "";
-      });
+        im.disabled = false;
+      }
     });
   }
 
@@ -7481,10 +7543,6 @@
   }
   // Cross-tab updates to a draft alone can leave the active text input mounted.
   window.addEventListener("storage", event => {
-    // Another tab saved textbook progress: read it afresh before this tab next saves, so the two
-    // don't write over each other's answers (audit item 126). While this tab has a note still
-    // waiting to be written, its own copy is kept so the note isn't lost.
-    if (event.key === "mq-learn" && !learnNotesTimer) { learnProg = null; learnProgOk = true; }
     if (event.key === practiceSessions.KEY || event.key === activity.KEY || event.key === window.Arena.KEY) notifyStudyUpdate();
     if (event.key !== window.Arena.KEY || !/^#\/arena(?:\/session(?:\/\d+)?)?$/.test(location.hash)) return;
     try {
@@ -7733,22 +7791,9 @@
   // Progress lives in one localStorage key, "mq-learn", which Export and Import carry
   // (PROGRESS_KEYS). Reading a lesson, answering a check and working a problem are kept apart,
   // and a solution that was shown never counts as solved.
-  let learnProg = null, learnProgOk = true, learnProgWarned = false;
-  function learnProgress() {
-    if (learnProg) return learnProg;
-    let v = null;
-    try { v = JSON.parse(localStorage.getItem("mq-learn") || "null"); } catch (e) { learnProgOk = false; }
-    learnProg = v && typeof v === "object" ? v : { v: 1 };
-    ["read", "checks", "problems"].forEach(k => { if (!learnProg[k] || typeof learnProg[k] !== "object") learnProg[k] = {}; });
-    return learnProg;
-  }
-  // A value that could not be read is never overwritten, so a stored file this version does not
-  // understand survives until the reader exports it.
-  function saveLearn() {
-    // Said once, so answers and notes don't look saved when they aren't (audit item 125).
-    if (!learnProgOk) { if (!learnProgWarned) { learnProgWarned = true; toast("Your saved progress in the live textbooks couldn't be read, so new answers and notes there aren't being saved. The old record is kept.", 8000); } return; }
-    try { localStorage.setItem("mq-learn", JSON.stringify(learnProg)); } catch (e) { storageFailed(); }
-  }
+  const liveProgress = window.TextbookProgress.open("mq-learn", toast);
+  const learnProgress = liveProgress.get;
+  const saveLearn = liveProgress.save;
 
   const learnLevelSlug = lv => lv.toLowerCase().replace(/\s+/g, "");
   const learnLevelHtml = c => c.level ? `<span class="lb-level lb-${learnLevelSlug(c.level)}">${c.level}</span>` : "";
@@ -7874,8 +7919,7 @@
     const all = [];
     LEARN_SHELF.forEach(b => b.chapters.filter(c => c.kind !== "reference").forEach(c => c.lessons.forEach(l => { if (learnLessonSummary(c, l)) all.push({ b, c, l }); })));
     if (!all.length) return null;
-    // The lesson opened last, else the first written one (lessons are not marked read; owner,
-    // 2026-10-31).
+    // Continue opens the most recent lesson, regardless of its visit count.
     const last = prog.last && learnLessonByCode(prog.last);
     if (last && last.c.kind !== "reference" && learnLessonSummary(last.c, last.l)) return Object.assign({ again: true }, last);
     return all[0];
@@ -8301,15 +8345,14 @@
   function resetLearnBook(b) {
     const codes = new Set();
     b.chapters.forEach(c => { codes.add(c.code); c.lessons.forEach(l => codes.add(l.code)); });
-    appConfirm({ title: `Reset ${b.title}?`, text: "This removes all your answers to the lesson checks in this textbook, and Continue goes back to the beginning. Your work on contest problems stays, since Practice and Arena use it too. It can't be undone.", ok: "Reset", danger: true }).then(yes => {
+    appConfirm({ title: `Reset ${b.title}?`, text: "This removes your lesson answers and reading history in this textbook, and Continue goes back to the beginning. Your work on contest problems stays, since Practice and Arena use it too. It can't be undone.", ok: "Reset", danger: true }).then(yes => {
       if (!yes) return;
-      learnProg = null; learnProgOk = true;
-      const p = learnProgress();
-      if (!learnProgOk) { toast("Your progress couldn't be read, so nothing was reset.", 6000); return; }
-      Object.keys(p.checks).forEach(k => { if (codes.has(k.split("#")[0])) delete p.checks[k]; });
-      if (p.last && codes.has(p.last)) delete p.last;
-      if (p.lastBy) delete p.lastBy[b.id];
-      saveLearn();
+      if (!saveLearn(p => {
+        for (const key of Object.keys(p.checks)) if (codes.has(key.split("#")[0])) delete p.checks[key];
+        for (const code of codes) delete p.read[code];
+        if (codes.has(p.last)) delete p.last;
+        delete p.lastBy[b.id];
+      })) return;
       if (location.hash === learnHash(b)) renderLearnBook(b);
       toast(`${escapeAttr(b.title)} is reset.`);
     });
@@ -8470,7 +8513,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
           ${p.url ? `<p class="prob-note" data-statement-fallback><a href="${escapeAttr(p.url)}" target="_blank" rel="noopener noreferrer">Read the problem on ${p.urlLabel === "archive" ? "the official archive" : "AoPS"} ${uiIcon("arrow-up-right")}</a></p>` : ""}
           <div class="lp-work">
             <textarea class="lp-notes" rows="2" placeholder="Type your solution, notes and/or work here." aria-label="Your solution and notes for ${escapeAttr(refShort(p.ref))}">${escapeAttr(saved.notes || "")}</textarea>
-            <button type="button" class="hp-btn lp-show"${(saved.notes || "").trim() ? "" : " disabled"}>Show Solution</button>
+            <button type="button" class="hp-btn lp-show" aria-expanded="false"${(saved.notes || "").trim() ? "" : " disabled"}>Show Solution</button>
           </div>
           <div class="lp-sol" hidden></div>
         </li>`;
@@ -8503,7 +8546,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
     sol.innerHTML = learnSolutionHtml(p, /^\d+$/.test(n) ? "Problem " + n : n || refShort(p.ref));
     sol.hidden = false;
     const btn = li.querySelector(".lp-show");
-    if (btn) { btn.textContent = "Hide Solution"; btn.classList.add("is-open"); }
+    if (btn) { btn.setAttribute("aria-expanded", "true"); btn.textContent = "Hide Solution"; btn.classList.add("is-open"); }
     renderMath(li);
     return true;
   }
@@ -8699,7 +8742,8 @@ The book remembers the last lesson you opened, in this browser, and the contents
       main = learnLessonMainHtml(b, c, l, d);
     }
     learnBookShell(b, c, isReview ? (end || "review") : l, main);
-    if (l && d && c.kind !== "reference") { noteRecent("l:" + l.code); const prog = learnProgress(); if (prog.last !== l.code) {
+    if (l && d && c.kind !== "reference") { noteRecent("l:" + l.code); const prog = learnProgress(); if (prog.last !== l.code || !prog.read[l.code]) {
+      prog.read[l.code] = Date.now();
       prog.last = l.code;
       if (!prog.lastBy || typeof prog.lastBy !== "object") prog.lastBy = {};
       prog.lastBy[b.id] = l.code; saveLearn();
@@ -8737,7 +8781,7 @@ The book remembers the last lesson you opened, in this browser, and the contents
       // A shown solution can be hidden again; "shown" keeps the fact that it was seen.
       if (show.classList.contains("is-open")) {
         li.querySelector(".lp-sol").hidden = true;
-        show.textContent = "Show Solution"; show.classList.remove("is-open");
+        show.setAttribute("aria-expanded", "false"); show.textContent = "Show Solution"; show.classList.remove("is-open");
         prog.problems[li.dataset.slug] = Object.assign(prog.problems[li.dataset.slug] || {}, { notes, hidden: true });
         saveLearn();
         return;
@@ -9736,11 +9780,8 @@ The book remembers the last lesson you opened, in this browser, and the contents
   // dragging (mouse or pen) onto a section or a section's row in the sidebar, or by selecting
   // them (a click or a tap) and pressing a section under "Move to". Every change is saved at
   // once and can be undone; Done closes the editor.
-  // An app-styled confirmation in place of the browser's (owner's standing preference): a modal
-  // card with a title, a line, the action and an X. Escape, the X or a click outside declines;
-  // the X has the focus, so a stray Enter does nothing harmful. Resolves true or false. A popup
-  // with an X has no Cancel button beside it (owner, 2026-12-15).
-  function appConfirm({ title, text, ok = "OK", danger = false, signal }) {
+  // Destructive actions focus Cancel. Import can also return the selected categories.
+  function appConfirm({ title, text, ok = "OK", danger = false, signal, choices }) {
     return new Promise(resolve => {
       if (signal?.aborted) { resolve(false); return; }
       const d = document.createElement("dialog");
@@ -9753,10 +9794,36 @@ The book remembers the last lesson you opened, in this browser, and the contents
             ${danger ? `<button type="submit" value="cancel" class="hp-btn hp-btn-soft app-confirm-cancel">Cancel</button>` : ""}
             <button type="submit" value="ok" class="hp-btn${danger ? " app-confirm-danger" : ""}">${escapeAttr(ok)}</button>
           </div><button type="submit" value="cancel" class="modal-close app-dialog-x" aria-label="Close">${uiIcon("close")}</button></form>`;
+      // Import returns the selected groups. Other callers get a boolean.
+      const selected = () => choices.filter((_, i) => inputs[i].checked).map(c => c.id);
+      const inputs = [];
+      if (choices) {
+        const options = document.createElement("fieldset");
+        options.className = "import-options";
+        options.innerHTML = "<legend>Choose what to import</legend>";
+        const submit = d.querySelector('[value="ok"]');
+        for (const choice of choices) {
+          const label = document.createElement("label"), input = document.createElement("input");
+          input.type = "checkbox";
+          input.checked = choice.checked;
+          inputs.push(input);
+          label.append(input, document.createTextNode(choice.label));
+          options.appendChild(label);
+        }
+        const update = () => { submit.disabled = !selected().length; };
+        options.addEventListener("change", update);
+        update();
+        d.querySelector(".app-confirm-actions").before(options);
+      }
       document.body.appendChild(d);
       const abort = () => { if (d.open) d.close("cancel"); };
       signal?.addEventListener("abort", abort, { once:true });
-      d.addEventListener("close", () => { signal?.removeEventListener("abort", abort); resolve(d.returnValue === "ok" && !signal?.aborted); d.remove(); }, { once: true });
+      d.addEventListener("close", () => {
+        signal?.removeEventListener("abort", abort);
+        const accepted = d.returnValue === "ok" && !signal?.aborted;
+        resolve(accepted && (choices ? selected() : true));
+        d.remove();
+      }, { once: true });
       d.addEventListener("click", e => { if (e.target === d) d.close("cancel"); });
       d.showModal();
       // A red confirmation (Delete, Reset) keeps a Cancel button beside its action (owner,

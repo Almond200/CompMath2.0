@@ -8,8 +8,8 @@
 
 /* The four subjects take the colours of the matching live books. */
 .cp-root.cp-algebra { --bk-a: #e0566a; --bk-b: #8f1f33; }
-.cp-root.cp-number-theory { --bk-a: #d6a021; --bk-b: #7a5508; }
-.cp-root.cp-combinatorics { --bk-a: #2f9e8f; --bk-b: #145249; }
+.cp-root.cp-number-theory { --bk-a: #d6a021; --bk-b: #7a5508; --bk-button-mix: 30%; }
+.cp-root.cp-combinatorics { --bk-a: #2f9e8f; --bk-b: #145249; --bk-button-mix: 60%; }
 .cp-root.cp-geometry { --bk-a: #6c6fd8; --bk-b: #2f3187; }
 .cp-root { --cp-second: #c8711f; }
 :root[data-theme="dark"] .cp-root { --cp-second: #f0a35e; }
@@ -77,7 +77,7 @@
   border-radius: 8px; border: 1px solid var(--border); background: var(--bg); color: var(--text); }
 .cp-input:focus { outline: none; border-color: var(--bk-ink); }
 .cp-btns { display: inline-flex; gap: var(--sp-2); }
-:root[data-theme] .cp-root .cp-go { background: color-mix(in srgb, var(--bk-a) 72%, var(--bk-b)); color: #fff; }
+:root[data-theme] .cp-root .cp-go { background: color-mix(in srgb, var(--bk-a) var(--bk-button-mix, 72%), var(--bk-b)); color: #fff; }
 .cp-show:disabled { cursor: not-allowed; opacity: 0.45; }
 .cp-work-proof { align-items: flex-start; }
 .cp-proof { flex: 1 1 100%; min-width: 0; box-sizing: border-box; font: inherit; font-size: var(--fs-md); line-height: 1.5; padding: 8px 10px; resize: vertical;
