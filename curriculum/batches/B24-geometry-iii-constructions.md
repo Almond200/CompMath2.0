@@ -37,4 +37,5 @@ G3.4–6 compare transformations, trigonometry and coordinates. G3.7–9 develop
 - G3.10 written and verified in preview by Claude on 2026-12-19 (nine sections, 17 Examples, 28 Practice, 14 Review, 7 Challenge; the 2011 SMT Geometry 10 key corrected). See [packet](../packets/G3.10.md).
 - G3.11 written and verified in preview by Claude on 2026-12-19 (eight sections, 16 Examples, 27 Practice, 14 Review, 7 Challenge; 52 archive keys recomputed). See [packet](../packets/G3.11.md).
 - G3.12 written and verified in preview by Claude on 2026-12-19 (four sections, 12 Examples, 10 Checkpoints, 28 Practice, 14 Review, 7 Challenge; 55 archive keys recomputed, one corrected: `2025-hmmt-february-geometry-10`). See [packet](../packets/G3.12.md).
-- Front and back matter and the volume review next, then an accuracy review of every chapter.
+- Front and back matter (`js/data/curriculum/geometry-3/matter.js`: Preface, How to Use This Book, Prerequisites with a verified 10-item self-check, Notation, 95-term glossary, 268-term index) and the Geometry III Review (24 problems using all twelve chapters; [packet](../packets/G3-review.md)) written and verified by Claude on 2026-12-19.
+- Next: an accuracy review of every chapter.
