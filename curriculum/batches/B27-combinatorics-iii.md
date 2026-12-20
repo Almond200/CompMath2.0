@@ -13,3 +13,4 @@ The model is Number Theory III's: the chapter file `js/data/curriculum/combinato
 ## Status
 
 - C3.1 *Advanced Enumeration and Multi-Constraint Casework* written and verified in preview by Claude on 2026-12-20 (eight sections, the sixth an optional second pass; 14 Examples, 9 Checkpoints, 17 Practice, 7 Review, 5 Challenge; 29 archive keys recomputed, none changed; 16 figures). See [packet](../packets/C3.1.md).
+- C3.2 *Advanced Inclusion–Exclusion and Restricted Permutations* written and verified in preview by Claude on 2026-12-20 (five sections, the fourth an optional extension; 9 Examples, 8 Checkpoints, 12 Practice, 7 Review, 4 Challenge; 18 archive keys recomputed, none changed; the unplaced pool for exact multiplicities and surjections is thin, so more items are our own; 12 figures). See [packet](../packets/C3.2.md).
