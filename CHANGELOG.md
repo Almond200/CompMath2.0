@@ -1,5 +1,9 @@
 # Changelog
 
+**Figure checks are machine-independent, second fix (Claude, 2026-12-20).** After #613 merged, the full Checks run on `main` failed again, now naming the figure: `aime98` in G3.11. Its hexagonal section of a cube is centrally symmetric, so the vertex opposite the first lies at angle $\pm\pi$, and its place in the angle sort hung on the sign of a rounding-level zero. #613 had fixed this tie only inside `hull_faces`; this script and four others sort points by angle in their own code.
+- *Fix.* `figlib.sort_angle(y, x)` is `atan2` with $-\pi$ counted as $+\pi$. Every sort by angle in the figure scripts now uses it: `g3_11.py` (six sorts), `g3_12.py` (two), `a2_01.py`, `c2_03.py` and `g2_14.py`. Only `aime98` is redrawn, with the same six vertices in a rotated order.
+- *Test.* Each of the five scripts was rerun six times with random noise of $\pm10^{-13}$ added inside every angle key, and every output stayed the same. The same noise added to a plain `atan2` key changes more than twenty G3.11 figures, so the test can detect the problem. #613's noise sweep had perturbed only trigonometric results, which is why it missed these ties.
+
 **Figure checks are machine-independent (Claude, 2026-12-19).** The full Checks run on `main` failed after #611 merged: `g3_11.py --check` asked for `g3.11-figures.js` to be regenerated, although the same check passed on the pull request and locally.
 - *Cause.* The figure scripts for G3.11 and G3.12 list a face's vertices in order of angle. In symmetric faces one vertex lies exactly opposite the first, at angle ±π. Which sign `atan2` returns there depends on the last bit of a floating-point result, and that last bit differed on CI's machine, so the same edges were written in a different order.
 - *Fix.* ±π now counts as +π. Both figure files are regenerated; every figure draws exactly the same elements, only reordered.

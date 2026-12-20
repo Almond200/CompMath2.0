@@ -7,7 +7,7 @@ solutions and their repairs, case recovery, and a timed set. Solids are drawn in
 import itertools, math
 from math import sqrt, cos, sin, radians, pi, atan2, acos, degrees, tan
 import numpy as np
-from figlib import Fig
+from figlib import Fig, sort_angle
 from geometry3 import Gallery
 def close(a, b, tol=1e-7): return abs(a - b) < tol
 
@@ -82,12 +82,7 @@ def hull_faces(P, eps=1e-9):
         on = tuple(sorted(t for t in range(n) if abs(s[t]) <= eps))
         if on in out: continue
         m0 = sum(P[t] for t in on) / len(on); e1 = P[on[0]] - m0; e1 /= np.linalg.norm(e1); e2 = np.cross(nrm, e1)
-        # A vertex opposite on[0] lies at angle +-pi; which sign atan2 returns can depend on the last bit
-        # of a floating-point result (it differed between machines), so +-pi counts as +pi.
-        def ang(t):
-            a_ = atan2((P[t] - m0) @ e2, (P[t] - m0) @ e1)
-            return a_ + 2 * pi if a_ < -pi + 1e-9 else a_
-        out[on] = (sorted(on, key=ang), nrm)
+        out[on] = (sorted(on, key=lambda t: sort_angle((P[t] - m0) @ e2, (P[t] - m0) @ e1)), nrm)
     return list(out.values())
 def solid(f, view, P, front="given", back="aux"):
     edges = {}
@@ -747,7 +742,7 @@ hb = [sqrt(600), sqrt(1900), sqrt(3000)]; nh = A3(sqrt(95), sqrt(30), sqrt(19)) 
 VB = [A3(x, y, z) for x in (-hb[0], hb[0]) for y in (-hb[1], hb[1]) for z in (-hb[2], hb[2])]
 EB = [(i, j) for i, j in itertools.combinations(range(8), 2) if np.sum(np.abs(VB[i] - VB[j]) > 1e-9) == 1]
 sv = [p @ nh - Dh for p in VB]; hx = [VB[i] + (VB[j] - VB[i]) * sv[i] / (sv[i] - sv[j]) for i, j in EB if sv[i] * sv[j] < 0]
-m0 = sum(hx) / 6; q1 = (hx[0] - m0) / np.linalg.norm(hx[0] - m0); q2 = np.cross(nh, q1); hx.sort(key=lambda p: atan2((p - m0) @ q2, (p - m0) @ q1))
+m0 = sum(hx) / 6; q1 = (hx[0] - m0) / np.linalg.norm(hx[0] - m0); q2 = np.cross(nh, q1); hx.sort(key=lambda p: sort_angle((p - m0) @ q2, (p - m0) @ q1))
 Ls = [d3(hx[k], hx[(k + 1) % 6]) for k in range(6)]; Sd = [45, 66, 63, 55, 54, 77]
 assert any(all(close(x, y, 1e-7) for x, y in zip(L_[k:] + L_[:k], Sd)) for k in range(6) for L_ in (Ls, Ls[::-1]))
 vw = View(-40, 22); Oc = A3(0, 0, 0); Fp = Dh * nh

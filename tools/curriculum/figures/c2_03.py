@@ -200,7 +200,7 @@ assert all(sum(nb(v0, w) for w in F_) == 2 for F_ in faces) and len(faces) == 3
 f = Fig("cube-vertex", "A cube with one corner, the front top right, marked. The three faces that meet there, front, top and right, are shaded; the three edges from that corner are drawn heavy. Each of the three faces contains two of those edges",
         "A corner lies on $3$ faces, and on each of them it ends $2$ of the face's $4$ edges: the three heavy edges, each shared by two shaded faces.",
         (-0.6, 4.6, -0.6, 4.3), width=230)
-order = lambda F_: sorted(F_, key=lambda v: math.atan2(Pc(v)[1] - sum(Pc(w)[1] for w in F_) / 4, Pc(v)[0] - sum(Pc(w)[0] for w in F_) / 4))
+order = lambda F_: sorted(F_, key=lambda v: sort_angle(Pc(v)[1] - sum(Pc(w)[1] for w in F_) / 4, Pc(v)[0] - sum(Pc(w)[0] for w in F_) / 4))
 f.poly([Pc(v) for v in order(faces[2])]); f.poly([Pc(v) for v in order(faces[1])], "ff2"); f.poly([Pc(v) for v in order(faces[0])], "ff2")
 hidden = (0, 0, 1)
 for u in Vc:
