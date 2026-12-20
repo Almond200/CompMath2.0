@@ -227,13 +227,13 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Combinatorics & Probability III — Advanced Combinatorial Problem Solving
 
-[Volume file](books/combinatorics-3/README.md) · 11 chapters · 65 concept sections · **Being written by Claude from 2026-12-20 (Batch 27, [plan](batches/B27-combinatorics-iii.md)): C3.1 and C3.2 written. Preview only.**
+[Volume file](books/combinatorics-3/README.md) · 11 chapters · 65 concept sections · **Being written by Claude from 2026-12-20 (Batch 27, [plan](batches/B27-combinatorics-iii.md)): C3.1 to C3.3 written. Preview only.**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
 | [C3.1](books/combinatorics-3/C3.01-advanced-enumeration-and-multi-constraint-casework.md) | Advanced Enumeration and Multi-Constraint Casework | Proposed | 8 | S4 | [Packet](packets/C3.1.md) · Written and checked in preview (2026-12-20); 29 archive problems, every key recomputed, none changed; 16 figures; 1 second-pass extension (Optional). |
 | [C3.2](books/combinatorics-3/C3.02-advanced-inclusion-exclusion-and-restricted-permutations.md) | Advanced Inclusion–Exclusion and Restricted Permutations | Proposed | 5 | S4 | [Packet](packets/C3.2.md) · Written and checked in preview (2026-12-20); 18 archive problems (a thin pool, more of our own), every key recomputed, none changed; 12 figures; 1 extension (Optional). |
-| [C3.3](books/combinatorics-3/C3.03-bijections-double-counting-and-combinatorial-identities.md) | Bijections, Double Counting and Combinatorial Identities | Proposed | 5 | S0 |  |
+| [C3.3](books/combinatorics-3/C3.03-bijections-double-counting-and-combinatorial-identities.md) | Bijections, Double Counting and Combinatorial Identities | Proposed | 5 | S4 | [Packet](packets/C3.3.md) · Written and checked in preview (2026-12-20); 21 archive problems (a thin pool for ballots, more of our own), every key recomputed, none changed; 8 figures. |
 | [C3.4](books/combinatorics-3/C3.04-restricted-distributions-partitions-and-lattice-paths.md) | Restricted Distributions, Partitions and Lattice Paths | Proposed | 6 | S0 |  |
 | [C3.5](books/combinatorics-3/C3.05-advanced-recurrences-state-models-and-transfer-matrices.md) | Advanced Recurrences, State Models and Transfer Matrices | Proposed | 7 | S0 | 1 second-pass extension; Audit refinement 8 |
 | [C3.6](books/combinatorics-3/C3.06-advanced-generating-functions-and-coefficient-methods.md) | Advanced Generating Functions and Coefficient Methods | Proposed | 5 | S0 | Audit refinement 7 |
