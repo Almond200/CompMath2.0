@@ -9,7 +9,7 @@ face in front is dashed."""
 import cmath, itertools, math
 from math import sqrt, cos, sin, radians, pi, atan2, acos, degrees
 import numpy as np
-from figlib import Fig, foot
+from figlib import Fig, foot, sort_angle
 from geometry3 import Gallery
 def close(a, b, tol=1e-7): return abs(a - b) < tol
 
@@ -55,12 +55,7 @@ def hull_faces(P, eps=1e-9):
         on = tuple(sorted(t for t in range(n) if abs(s[t]) <= eps))
         if on in out: continue
         m0 = sum(P[t] for t in on) / len(on); e1 = P[on[0]] - m0; e1 /= np.linalg.norm(e1); e2 = np.cross(nrm, e1)
-        # A vertex opposite on[0] lies at angle +-pi; which sign atan2 returns can depend on the last bit
-        # of a floating-point result (it differed between machines), so +-pi counts as +pi.
-        def ang(t):
-            a_ = atan2((P[t] - m0) @ e2, (P[t] - m0) @ e1)
-            return a_ + 2 * pi if a_ < -pi + 1e-9 else a_
-        out[on] = (sorted(on, key=ang), nrm)
+        out[on] = (sorted(on, key=lambda t: sort_angle((P[t] - m0) @ e2, (P[t] - m0) @ e1)), nrm)
     return list(out.values())
 def solid(f, view, P, skip=(), front="given", back="aux"):
     """Draw the edges of the hull of P: an edge of a face toward the viewer is solid, any other dashed."""
@@ -398,7 +393,7 @@ def cube_sec(t, n=(1, 1, 1)):
                 q = p.copy(); q[k] = 1; sp_, sq = p @ n - t, q @ n - t
                 if sp_ * sq < 0 or abs(sp_) < 1e-12: out.append(p + (q - p) * (sp_ / (sp_ - sq)) if abs(sp_ - sq) > 1e-12 else p)
     m0 = sum(out) / len(out); e1 = out[0] - m0; e1 /= np.linalg.norm(e1); e2 = np.cross(n / np.linalg.norm(n), e1)
-    out = sorted(out, key=lambda q: atan2((q - m0) @ e2, (q - m0) @ e1)); return out
+    out = sorted(out, key=lambda q: sort_angle((q - m0) @ e2, (q - m0) @ e1)); return out
 vw = View(-15, 18)
 f = fig3("cube", "A unit cube with three sections by planes x + y + z = t: a small triangle near one corner, a hexagon in the middle, and a triangle near the opposite corner",
          "The sections $x+y+z=t$: a triangle for $t\\le1$, a hexagon for $1\\le t\\le2$ (here $t=1.5$, a regular hexagon), and a triangle again for $t\\ge2$.",
@@ -429,7 +424,7 @@ for p in C20:
             q = p.copy(); q[k] = 20; a_, b_ = p @ nrm - dd, q @ nrm - dd
             if a_ * b_ < 0 or abs(a_) < 1e-9: sec.append(p + (q - p) * (a_ / (a_ - b_)))
 m0 = sum(sec) / len(sec); e1 = sec[0] - m0; e1 /= np.linalg.norm(e1); e2 = np.cross(nrm / np.linalg.norm(nrm), e1)
-sec = sorted(sec, key=lambda q: atan2((q - m0) @ e2, (q - m0) @ e1)); assert len(sec) == 6
+sec = sorted(sec, key=lambda q: sort_angle((q - m0) @ e2, (q - m0) @ e1)); assert len(sec) == 6
 ar = sum(np.cross(sec[i] - m0, sec[(i + 1) % 6] - m0) @ (nrm / np.linalg.norm(nrm)) for i in range(6)) / 2; assert close(abs(ar), 525, 1e-7)
 vw = View(-35, 22)
 f = fig3("aime98", "A cube of edge 20 with edges AB, BC, CD, points P, Q, R on them, and the hexagonal section by the plane PQR",
@@ -474,7 +469,7 @@ keep(f)
 
 hh = 1.4
 hx0 = [A3(cos(k * pi / 3), sin(k * pi / 3), 0) for k in range(6)]; hx1 = [A3(cos(k * pi / 3 + pi / 6), sin(k * pi / 3 + pi / 6), hh) for k in range(6)]
-mid12 = sorted([(p + q) / 2 for p in hx0 for q in hx1 if d3(p[:2], q[:2]) < 0.6], key=lambda p: atan2(p[1], p[0]))
+mid12 = sorted([(p + q) / 2 for p in hx0 for q in hx1 if d3(p[:2], q[:2]) < 0.6], key=lambda p: sort_angle(p[1], p[0]))
 assert len(mid12) == 12 and all(close(np.linalg.norm(p[:2]), cos(pi / 12)) for p in mid12)
 vw = View(-75, 18)
 f = fig3("smt24", "A hexagonal antiprism: two regular hexagons of side 1, one turned 30 degrees, joined by twelve triangles, with its middle section, a regular dodecagon, shaded",
@@ -508,7 +503,7 @@ keep(f)
 
 tr0 = [A3(cos(k * 2 * pi / 3) / S3, sin(k * 2 * pi / 3) / S3, 0) for k in range(3)]; tr1 = [A3(-p[0], -p[1], sqrt(2 / 3)) for p in tr0]
 octa = tr0 + tr1; assert sum(1 for i in range(6) for j in range(i + 1, 6) if close(d3(octa[i], octa[j]), 1)) == 12
-midh = sorted([(p + q) / 2 for p in tr0 for q in tr1 if close(d3(p, q), 1)], key=lambda p: atan2(p[1], p[0]))
+midh = sorted([(p + q) / 2 for p in tr0 for q in tr1 if close(d3(p, q), 1)], key=lambda p: sort_angle(p[1], p[0]))
 vw = View(-80, 24)
 f = fig3("smt18", "Two parallel equilateral triangles of side 1, one turned half a turn, joined by six unit edges: a regular octahedron, with its middle section, a regular hexagon of side 1/2, shaded",
          "All twelve edges are $1$: the solid is a regular octahedron resting on a face, with height $\\sqrt{2/3}$ and a middle section that is a regular hexagon of side $\\tfrac12$.",
@@ -786,7 +781,7 @@ for p in cube:
         if p[k] == 0:
             q = p.copy(); q[k] = 1; a_, b_ = tr(p)[2] - 7, tr(q)[2] - 7
             if a_ * b_ < 0: water.append(tr(p + (q - p) * (a_ / (a_ - b_))))
-m0 = sum(water) / len(water); water = sorted(water, key=lambda q: atan2(q[1] - m0[1], q[0] - m0[0]))
+m0 = sum(water) / len(water); water = sorted(water, key=lambda q: sort_angle(q[1] - m0[1], q[0] - m0[0]))
 vw = View(-80, 35)
 f = fig3("aime23b", "The cube of edge 6 tilted with vertex A on the ground, B at height 2, C at height 8 and D at height 10, and the water surface at height 7, shaded",
          "The heights of the vertices are $2x+4y+4z$ for the unit coordinates $x,y,z$. The water fills the part of the cube where $2x+4y+4z\\le7$.",

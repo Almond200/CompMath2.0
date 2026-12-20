@@ -213,7 +213,7 @@ V, E = box_edges((0, 0, 0), (1, 1, 1))
 mids = [mul3(add3(a, b), .5) for a, b in E if (sum(a) - 1.5) * (sum(b) - 1.5) < 0]
 assert len(mids) == 6
 cen = (0.5, 0.5, 0.5); ax = v3(cen, mids[0]); ay = cross3((1 / math.sqrt(3),) * 3, ax)
-mids.sort(key=lambda p: math.atan2(dot3(v3(cen, p), ay), dot3(v3(cen, p), ax)))
+mids.sort(key=lambda p: sort_angle(dot3(v3(cen, p), ay), dot3(v3(cen, p), ax)))
 for i in range(6): assert close(norm3(v3(mids[i], mids[(i + 1) % 6])), math.sqrt(2) / 2)
 sc = 2.0
 f = Fig("hex-section", "A unit cube cut by the plane x plus y plus z equals three halves; the cross-section is a regular hexagon through the midpoints of six edges",

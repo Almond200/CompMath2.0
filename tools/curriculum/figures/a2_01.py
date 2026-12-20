@@ -26,7 +26,7 @@ f = Fig("venn", "Two overlapping circles A and B inside a rectangle U; the regio
 cA, cB, r = (-0.9, 0), (0.9, 0), 2.0
 for p, q in (((-4.2, -2.7), (4.2, -2.7)), ((4.2, -2.7), (4.2, 2.7)), ((4.2, 2.7), (-4.2, 2.7)), ((-4.2, 2.7), (-4.2, -2.7))): f.seg(p, q)
 lens = [p for p in ellipse(cA, r, r, 400) if dist(p, cB) <= r + 1e-9]
-lens = sorted(lens, key=lambda p: math.atan2(p[1], p[0] - cA[0]))
+lens = sorted(lens, key=lambda p: sort_angle(p[1], p[0] - cA[0]))
 lens2 = [p for p in ellipse(cB, r, r, 400) if dist(p, cA) <= r + 1e-9]
 lens2 = sorted(lens2, key=lambda p: -math.atan2(p[1], p[0] - cB[0]) % (2 * math.pi))
 f.poly(lens + lens2, "ff")

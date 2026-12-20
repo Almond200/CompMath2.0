@@ -13949,6 +13949,48 @@ window.MATH_REVIEW_GUIDANCE = {
       }
     }
   },
+  "2024-girls-in-math-at-yale-individual-11": {
+    "practiceCard": "terminating-decimals",
+    "insight": "1/n terminates in base k exactly when every prime of n divides k, so f(k) is the product of p/(p − 1) over the primes p dividing k.",
+    "check": "The sum over divisors of 10! factors prime by prime, (1 + 8·2)(1 + 4·3/2)(1 + 2·5/4)(1 + 7/6), but that product includes k = 1; the problem asks for k > 1, so subtract 1.",
+    "diagnostic": {
+      "question": "Which step in summing f(k) needs practice?",
+      "choices": {
+        "concept": {
+          "label": "When 1/n terminates in base k",
+          "task": "Decide whether 1/12 terminates in base 6 and in base 10, and state the rule in terms of the primes of n and k.",
+          "card": "terminating-decimals"
+        },
+        "starting": {
+          "label": "Writing f(k) as a product",
+          "task": "Compute f(6) as (1 + 1/2 + 1/4 + ⋯)(1 + 1/3 + 1/9 + ⋯) and check that it equals 3."
+        },
+        "recognition": {
+          "label": "Summing over divisors prime by prime",
+          "task": "For k dividing 12 = 2²·3, list f(k) for all six divisors and check that the total is (1 + 2·2)(1 + 3/2)."
+        },
+        "carelessness": {
+          "label": "Keeping the divisor k = 1",
+          "task": "Redo the divisors of 12 with k > 1 only, and say which factor of the product produced the extra 1."
+        },
+        "timing": {
+          "label": "Reducing the final fraction",
+          "task": "Check that 10817/12 is in lowest terms before adding numerator and denominator."
+        },
+        "connect": {
+          "label": "I understood the steps but could not connect them.",
+          "task": "State the termination rule, turn f(k) into a product over primes, sum over divisors one prime at a time, then remove k = 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you grouped the divisors by their set of primes, check that the 2⁴ = 16 groups give the same total as the factored product."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2016-cmimc-number-theory-6": {
     "practiceCard": "crt",
     "insight": "Split 2016 = 2⁵·3²·7 by the Chinese remainder theorem. Modulo each prime power, a^m ≡ a for some m > 1 exactly when a is 0 or a unit there, so count those residues and multiply.",

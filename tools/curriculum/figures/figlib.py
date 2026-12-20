@@ -24,6 +24,12 @@ EPS = 1e-9
 W = 460
 POINT_SIZE, LENGTH_SIZE = 24, 20
 
+def sort_angle(y, x):
+    """atan2(y, x) with -pi counted as +pi. Use it as the key whenever points are sorted by angle: a point
+    exactly opposite the reference direction has y = +-0 up to rounding, and the sign that a machine's last
+    bit gives would otherwise put it first or last (main's Checks failed on this, 2026-12-19 and 2026-12-20)."""
+    a = math.atan2(y, x)
+    return a + 2 * math.pi if a < -math.pi + 1e-9 else a
 def sub(a, b): return (a[0] - b[0], a[1] - b[1])
 def add(a, b): return (a[0] + b[0], a[1] + b[1])
 def mul(a, k): return (a[0] * k, a[1] * k)

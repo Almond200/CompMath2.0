@@ -175,19 +175,19 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Number Theory III — Advanced Number-Theoretic Problem Solving
 
-[Volume file](books/number-theory-3/README.md) · 9 chapters · 50 concept sections · **Being written by Claude from 2026-12-19 (Batch 26, [plan](batches/B26-number-theory-iii.md)): N3.1 to N3.3 written. Preview only.**
+[Volume file](books/number-theory-3/README.md) · 9 chapters · 50 concept sections · **Being written by Claude from 2026-12-19 (Batch 26, [plan](batches/B26-number-theory-iii.md)): N3.1 to N3.9 written (all nine chapters). Preview only.**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
 | [N3.1](books/number-theory-3/N3.01-strategic-modular-arithmetic-and-simultaneous-constraints.md) | Strategic Modular Arithmetic and Simultaneous Constraints | Proposed | 5 | S4 | [Packet](packets/N3.1.md) · Written and checked in preview (2026-12-19). |
 | [N3.2](books/number-theory-3/N3.02-orders-power-towers-and-periodic-residues.md) | Orders, Power Towers and Periodic Residues | Proposed | 6 | S4 | [Packet](packets/N3.2.md) · Written and checked in preview (2026-12-19); 1 second-pass extension. |
 | [N3.3](books/number-theory-3/N3.03-prime-valuations-factorials-and-exponent-lifting.md) | Prime Valuations, Factorials and Exponent Lifting | Proposed | 6 | S4 | [Packet](packets/N3.3.md) · Written and checked in preview (2026-12-19); 1 second-pass extension. |
-| [N3.4](books/number-theory-3/N3.04-arithmetic-functions-divisor-sums-and-multiplicative-structure.md) | Arithmetic Functions, Divisor Sums and Multiplicative Structure | Proposed | 5 | S2 (part) | Audit refinement 6; Pilot C (N3.1.1, N3.4.1) written |
-| [N3.5](books/number-theory-3/N3.05-quadratic-residues-and-modular-solvability.md) | Quadratic Residues and Modular Solvability | Proposed | 5 | S0 |  |
-| [N3.6](books/number-theory-3/N3.06-advanced-diophantine-equations-and-integer-bounds.md) | Advanced Diophantine Equations and Integer Bounds | Proposed | 6 | S0 | Has a teaching sequence |
-| [N3.7](books/number-theory-3/N3.07-pell-equations-norms-and-structured-integer-sequences.md) | Pell Equations, Norms and Structured Integer Sequences | Proposed | 6 | S0 |  |
-| [N3.8](books/number-theory-3/N3.08-advanced-digits-bases-and-carry-problems.md) | Advanced Digits, Bases and Carry Problems | Proposed | 6 | S0 | 1 second-pass extension |
-| [N3.9](books/number-theory-3/N3.09-advanced-integer-extremes-floors-and-mixed-number-theory.md) | Advanced Integer Extremes, Floors and Mixed Number Theory | Proposed | 5 | S0 |  |
+| [N3.4](books/number-theory-3/N3.04-arithmetic-functions-divisor-sums-and-multiplicative-structure.md) | Arithmetic Functions, Divisor Sums and Multiplicative Structure | Proposed | 5 | S4 | [Packet](packets/N3.4.md) · Written and checked in preview (2026-12-20); 1 second-pass extension; Pilot C (N3.4.1) used. |
+| [N3.5](books/number-theory-3/N3.05-quadratic-residues-and-modular-solvability.md) | Quadratic Residues and Modular Solvability | Proposed | 5 | S4 | [Packet](packets/N3.5.md) · Written and checked in preview (2026-12-20); 18 archive problems (a thin pool) and more of our own; one database statement restored. |
+| [N3.6](books/number-theory-3/N3.06-advanced-diophantine-equations-and-integer-bounds.md) | Advanced Diophantine Equations and Integer Bounds | Proposed | 6 | S4 | [Packet](packets/N3.6.md) · Written and checked in preview (2026-12-20); 27 archive problems, every key recomputed, none changed; 3 figures. |
+| [N3.7](books/number-theory-3/N3.07-pell-equations-norms-and-structured-integer-sequences.md) | Pell Equations, Norms and Structured Integer Sequences | Proposed | 6 | S4 | [Packet](packets/N3.7.md) · Written and checked in preview (2026-12-20); 16 archive problems, every key recomputed, none changed; 2 figures. |
+| [N3.8](books/number-theory-3/N3.08-advanced-digits-bases-and-carry-problems.md) | Advanced Digits, Bases and Carry Problems | Proposed | 6 | S4 | [Packet](packets/N3.8.md) · Written and checked in preview (2026-12-20); 29 archive problems, every key recomputed, one corrected (2024 GIM Individual #11); 2 figures; 1 second-pass extension. |
+| [N3.9](books/number-theory-3/N3.09-advanced-integer-extremes-floors-and-mixed-number-theory.md) | Advanced Integer Extremes, Floors and Mixed Number Theory | Proposed | 5 | S4 | [Packet](packets/N3.9.md) · Written and checked in preview (2026-12-20); 26 archive problems, every key recomputed, none changed; 3 figures. |
 
 ## Combinatorics & Probability I — Counting Models and Finite Probability
 
