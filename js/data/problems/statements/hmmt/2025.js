@@ -23,7 +23,8 @@ Compute $a + b + c$.`, u: "https://hmmt-archive.s3.amazonaws.com/tournaments/202
 $$\sum_{n = 1}^{\infty}\frac{\operatorname{sgn}(\sin(2^{n}))}{2^{n}}.$$
 
 (The arguments to sin are in radians.)`, u: "https://hmmt-archive.s3.amazonaws.com/tournaments/2025/feb/algnt/problems.pdf" },
-"2025-hmmt-february-algebra-and-number-theory-9": { s: String.raw`Let $f$ be the unique polynomial of degree at most 2026 such that for all $n\in \{1,2,3,\ldots ,2027\}$
+"2025-hmmt-february-algebra-and-number-theory-9": { s: String.raw`Let $f$ be the unique polynomial of degree at most 2026 such that for all $n\in \{1,2,3,\ldots ,2027\}$,
+$$f(n)=\begin{cases}1&\text{if }n\text{ is a perfect square},\\0&\text{otherwise}.\end{cases}$$
 
 Suppose that $\frac{a}{b}$ is the coefficient of $x^{2025}$ in $f$, where $a$ and $b$ are integers such that $\gcd (a,b) = 1$. Compute the unique integer $r$ between 0 and 2026 (inclusive) such that $a - rb$ is divisible by 2027. (Note that 2027 is prime.)`, u: "https://hmmt-archive.s3.amazonaws.com/tournaments/2025/feb/algnt/problems.pdf" },
 "2025-hmmt-february-algebra-and-number-theory-10": { s: String.raw`Let $a$, $b$, and $c$ be pairwise distinct complex numbers such that
