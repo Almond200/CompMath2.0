@@ -4387,6 +4387,7 @@ window.MATH_CURRICULUM_SHELF = {
   "number-theory-3/N3.4",
   "number-theory-3/N3.5",
   "number-theory-3/N3.6",
+  "number-theory-3/N3.7",
   "combinatorics-2/C2.1",
   "combinatorics-2/C2.2",
   "combinatorics-2/C2.3",
