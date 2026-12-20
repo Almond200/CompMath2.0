@@ -23,7 +23,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 VERIFY = ROOT / "tools/curriculum/verify"
 BOOKS = {"a2": "algebra-2", "a3": "algebra-3", "c2": "combinatorics-2", "g2": "geometry-2",
-         "g3": "geometry-3", "n2": "number-theory-2", "n3": "number-theory-3"}
+         "g3": "geometry-3", "n2": "number-theory-2", "n3": "number-theory-3", "c3": "combinatorics-3"}
 SHARED = ("tools/curriculum/verify/common.py", "tools/curriculum/run-verify.py", "js/learn-answer.js")
 
 
