@@ -5589,5 +5589,20 @@
       "elo": 2200,
       "reason": "2500 to 2200. The coefficient comparison is standard, but the apparent numerical answer must be tested against the nonzero-root condition. Exclude this inconsistent item from scored draws."
     }
+  },
+  "2024-girls-in-math-at-yale-individual-11": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Found while selecting problems for N3.8. 1/n terminates in base k exactly when n divides a power of k, that is, when every prime of n divides k. So f(k) = sum of 1/n over n built from the primes of k = product over primes p | k of 1/(1 − 1/p) = p/(p − 1). This depends only on which primes divide k, and the sum over divisors k of 10! = 2^8·3^4·5^2·7 factors prime by prime: (1 + 8·2)(1 + 4·3/2)(1 + 2·5/4)(1 + 7/6) = 17·7·(7/2)·(13/6) = 10829/12, which includes k = 1 (f(1) taken as 1). Removing k = 1, as the statement requires, leaves 10817/12, in lowest terms (10817 = 29·373), so m + n = 10829 (checked by summing f(k) exactly over all 269 divisors k > 1). The official solution subtracts the 1 and states 10829 in its last line; its answer line, 10841, is m + n for 10829/12, the sum with k = 1 left in.",
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/gim_2024_individual_solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Unchanged. The characterization of terminating expansions and a multiplicative sum over divisors; the trap is the excluded divisor k = 1, which the published answer line itself kept."
+    }
   }
 }
