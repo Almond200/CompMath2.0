@@ -231,6 +231,7 @@ A __perfect matching__ of a set of $2n$ objects is a partition into $n$ pairs. P
 Let $2n$ objects be split into a group of $a$ and a group of $b$, with $a+b=2n$. Write $(-1)!!=1$.
 1. The number of perfect matchings is $(2n-1)!!$.
 2. If $M_k$ is the number of matchings with exactly $k$ pairs joining the two groups, then $M_k=0$ unless $a-k$ is even and $0\le k\le\min(a,b)$, and then
+
 $$M_k=\binom ak\binom bk\,k!\,(a-k-1)!!\,(b-k-1)!!.$$
 3. The number of pairs (matching, one marked cross pair of it) is $\sum_kkM_k=ab\,(2n-3)!!$.
 :::

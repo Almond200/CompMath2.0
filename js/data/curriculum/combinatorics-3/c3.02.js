@@ -64,6 +64,7 @@ Put $n$ distinguishable balls into $k$ distinguishable boxes. Inclusion and excl
 Distribute $n$ distinguishable balls into $k$ distinguishable boxes in all $k^n$ ways. Call a box a __singleton__ if it receives exactly one ball.
 1. The number of distributions with no empty box is $\sum_j(-1)^j\binom kj(k-j)^n$.
 2. The number of pairs (distribution, set of $j$ boxes that are all singletons) is
+
 $$T_j=\binom kj\,n(n-1)\cdots(n-j+1)\,(k-j)^{n-j}.$$
 3. The number of distributions with exactly $m$ singleton boxes is $\sum_{j\ge m}(-1)^{j-m}\binom jmT_j$.
 4. No distribution has exactly $n-1$ singleton boxes.
@@ -100,6 +101,7 @@ A permutation can be forbidden more than one kind of structure. To count permuta
 Let $n\ge1$, and for $i,j\ge0$ with $i+2j\le n$ let $M(i,j)$ be the number of triples $(\sigma,I,J)$ where $\sigma$ is a permutation of $\{1,\dots,n\}$, $I$ is a set of $i$ fixed points of $\sigma$ and $J$ is a set of $j$ two-cycles of $\sigma$.
 1. $M(i,j)=\dfrac{n!}{i!\,j!\,2^j}$.
 2. The number of permutations with exactly $a$ fixed points and exactly $b$ two-cycles is
+
 $$\sum_{i\ge a}\sum_{j\ge b}(-1)^{i-a+j-b}\binom ia\binom jbM(i,j).$$
 :::
 
