@@ -227,11 +227,11 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Combinatorics & Probability III — Advanced Combinatorial Problem Solving
 
-[Volume file](books/combinatorics-3/README.md) · 11 chapters · 65 concept sections
+[Volume file](books/combinatorics-3/README.md) · 11 chapters · 65 concept sections · **Being written by Claude from 2026-12-20 (Batch 27, [plan](batches/B27-combinatorics-iii.md)): C3.1 written. Preview only.**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
-| [C3.1](books/combinatorics-3/C3.01-advanced-enumeration-and-multi-constraint-casework.md) | Advanced Enumeration and Multi-Constraint Casework | Proposed | 8 | S0 | 1 second-pass extension |
+| [C3.1](books/combinatorics-3/C3.01-advanced-enumeration-and-multi-constraint-casework.md) | Advanced Enumeration and Multi-Constraint Casework | Proposed | 8 | S4 | [Packet](packets/C3.1.md) · Written and checked in preview (2026-12-20); 29 archive problems, every key recomputed, none changed; 16 figures; 1 second-pass extension (Optional). |
 | [C3.2](books/combinatorics-3/C3.02-advanced-inclusion-exclusion-and-restricted-permutations.md) | Advanced Inclusion–Exclusion and Restricted Permutations | Proposed | 5 | S0 |  |
 | [C3.3](books/combinatorics-3/C3.03-bijections-double-counting-and-combinatorial-identities.md) | Bijections, Double Counting and Combinatorial Identities | Proposed | 5 | S0 |  |
 | [C3.4](books/combinatorics-3/C3.04-restricted-distributions-partitions-and-lattice-paths.md) | Restricted Distributions, Partitions and Lattice Paths | Proposed | 6 | S0 |  |

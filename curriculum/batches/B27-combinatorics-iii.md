@@ -1,0 +1,15 @@
+# Batch 27 · Combinatorics & Probability III
+
+On December 17 the owner approved the Volume III plan (CR-12: "I approve all the plans"). On December 20 the owner asked Claude to start Combinatorics & Probability III ("Can you start on C3 then?") and set the order of work after it: the Algebra III rewrite, then the Volume I books G1, A1, N1 and C1. The owner also asked that the full checks run on GitHub, periodically, rather than in the session. New material stays on the preview shelf, one chapter per commit, with the owner's review before release.
+
+## What the student is training for
+
+The same aim as Geometry III (Batch 24) and Number Theory III (Batch 26): difficult problems with exact answers, chosen for the idea they teach, from the whole archive and our own problems. AUTHORING-STANDARD §12.2 states the Combinatorics & Probability test: a state must preserve the correct counts or weights. Each packet records what the reader can now establish beyond C2, what the reader must decide without a cue, and the chapter's stress test from [C3-STRESS-TESTS.md](../C3-STRESS-TESTS.md).
+
+## How each chapter is made
+
+The model is Number Theory III's: the chapter file `js/data/curriculum/combinatorics-3/c3.NN.js`, a verify script that recomputes every answer by enumeration and checks the theorems on small cases (`tools/curriculum/verify/c3_NN.py`), a figure script for every visual item (`tools/curriculum/figures/c3_NN.py`), and a packet (`curriculum/packets/C3.N.md`). Hints follow the rule of the Geometry III hint pass: every Challenge item has one, two only for an especially hard one, and a Practice or Review item has one only when it is among the hardest archive problems of the chapter. Figures for archive Review and Challenge problems go in their solutions, as in Combinatorics & Probability II.
+
+## Status
+
+- C3.1 *Advanced Enumeration and Multi-Constraint Casework* written and verified in preview by Claude on 2026-12-20 (eight sections, the sixth an optional second pass; 14 Examples, 9 Checkpoints, 17 Practice, 7 Review, 5 Challenge; 29 archive keys recomputed, none changed; 16 figures). See [packet](../packets/C3.1.md).
