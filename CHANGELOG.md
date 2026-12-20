@@ -1,5 +1,10 @@
 # Changelog
 
+**Figure checks are machine-independent (Claude, 2026-12-19).** The full Checks run on `main` failed after #611 merged: `g3_11.py --check` asked for `g3.11-figures.js` to be regenerated, although the same check passed on the pull request and locally.
+- *Cause.* The figure scripts for G3.11 and G3.12 list a face's vertices in order of angle. In symmetric faces one vertex lies exactly opposite the first, at angle ±π. Which sign `atan2` returns there depends on the last bit of a floating-point result, and that last bit differed on CI's machine, so the same edges were written in a different order.
+- *Fix.* ±π now counts as +π. Both figure files are regenerated; every figure draws exactly the same elements, only reordered.
+- *Other changes.* A sweep that adds one- or two-bit noise to every trigonometric result finds no other figure whose drawing changes. Three exact float comparisons in the G3.2, G3.6 and C2.4 scripts became tolerance checks or explicit roles. A failing Geometry III figure check now names the figures that differ.
+
 **Problem figures (Claude, 2026-12-19).** `tools/check-labels.py`, which `gates.sh` does not run, found seven AMC 12B problem figures with misplaced labels. All are fixed, and the check now reports only the five Linux font findings recorded earlier, which pass on the Mac.
 - *2015 #16 and 2016 #13.* Four edge labels were never drawn: the "6" and "8" of the hexagonal pyramid, and the "10" between Alice and Bob. The midpoints of 3D points were taken in two coordinates, which made their positions NaN. They are now taken after projection.
 - *2022 #10.* The hexagon's vertex labels and the G, H and side-length labels were pushed inward onto the edges, because the outward direction ignored the screen's downward y.

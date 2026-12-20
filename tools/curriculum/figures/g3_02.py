@@ -55,7 +55,7 @@ draw('simson','Three aligned feet from a point on the circumcircle','The feet ar
      dict(**tri(),P=P,D=D,E=E,F=F),'ABCA','DF FE','','PD PE PF DB AE',[(O,R,'given')],right='PDC PEC PFA')
 
 A,B,U,S=(0,0),(6,0),(8,3),(8,0)
-assert dist(U,S)==3
+assert close(dist(U,S),3)
 draw('ratio','A distance-ratio circle and its two intercepts','The ends of the horizontal diameter are the two division points.',
      dict(A=A,B=B,U=U,S=S,L=(4,0),T=(12,0)),'AT','SU',circles=[(S,4,'given')])
 A,B,C,D=(3,7),(0,0),(10,0),(15,0)
@@ -202,7 +202,7 @@ draw('chord','Intersecting chords and a median','The median extends to a second 
      dict(**tri(),M=M,D=D,O=O),'ABCA','AD','AO OD',circles=[(O,2,'given')],ticks='BM,MC')
 A,B,C=(0,0),(24,0),(0,18)
 I,O,G=(6,6),mid(B,C),avg(A,B,C)
-assert area(I,O,G)==3
+assert close(area(I,O,G),3)
 draw('centers','Three centers in a right triangle','The centroid and the incenter are at the same height.',
      dict(**tri(),I=I,O=O,G=G),'ABCA','IOG','GI',right='BAC',prefs={'I':180,'G':-60})
 C,B,D=(0,0),mul(deg(150),2),(6,0)

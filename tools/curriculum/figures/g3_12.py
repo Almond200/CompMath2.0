@@ -82,7 +82,12 @@ def hull_faces(P, eps=1e-9):
         on = tuple(sorted(t for t in range(n) if abs(s[t]) <= eps))
         if on in out: continue
         m0 = sum(P[t] for t in on) / len(on); e1 = P[on[0]] - m0; e1 /= np.linalg.norm(e1); e2 = np.cross(nrm, e1)
-        out[on] = (sorted(on, key=lambda t: atan2((P[t] - m0) @ e2, (P[t] - m0) @ e1)), nrm)
+        # A vertex opposite on[0] lies at angle +-pi; which sign atan2 returns can depend on the last bit
+        # of a floating-point result (it differed between machines), so +-pi counts as +pi.
+        def ang(t):
+            a_ = atan2((P[t] - m0) @ e2, (P[t] - m0) @ e1)
+            return a_ + 2 * pi if a_ < -pi + 1e-9 else a_
+        out[on] = (sorted(on, key=ang), nrm)
     return list(out.values())
 def solid(f, view, P, front="given", back="aux"):
     edges = {}

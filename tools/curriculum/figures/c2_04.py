@@ -221,7 +221,7 @@ keep(f)
 
 # frog-jumps5 (2011 AMC 12B 11): three jumps of length 5 from (0, 0) to (1, 0).
 J = [(0, 0), (3, 4), (6, 0), (1, 0)]
-assert all(dist(J[k], J[k + 1]) == 5 for k in range(3))
+assert all(abs(dist(J[k], J[k + 1]) - 5) < 1e-9 for k in range(3))
 f = Fig("frog-jumps5", "Lattice points from (0, minus 1) to (7, 5). Three arrows, each of length 5: from (0, 0) to (3, 4), from (3, 4) to (6, 0), and from (6, 0) back to (1, 0)",
         "Three jumps of length $5$: $(3,4)$, $(3,-4)$ and $(-5,0)$, from $(0,0)$ to $(1,0)$.",
         (-0.9, 7.6, -1.6, 5.4), width=330)
