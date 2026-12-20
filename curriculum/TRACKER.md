@@ -27,7 +27,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
 | [A1.1](books/algebra-1/A1.01-expressions-identities-and-factoring.md) | Expressions, Identities and Factoring | Proposed | 6 | S0 | Has a teaching sequence |
-| [A1.2](books/algebra-1/A1.02-linear-equations-and-mathematical-modeling.md) | Linear Equations and Mathematical Modeling | Proposed | 6 | S4 | [Packet](packets/N3.8.md) · Written and checked in preview (2026-12-20); 29 archive problems, every key recomputed, one corrected (2024 GIM Individual #11); 2 figures; 1 second-pass extension. |
+| [A1.2](books/algebra-1/A1.02-linear-equations-and-mathematical-modeling.md) | Linear Equations and Mathematical Modeling | Proposed | 6 | S0 | 1 second-pass extension |
 | [A1.3](books/algebra-1/A1.03-proportionality-rates-and-quantitative-models.md) | Proportionality, Rates and Quantitative Models | Proposed | 6 | S2 (part) | 1 second-pass extension; Audit refinement 1; Pilot A (A1.3.2, A1.3.6) written |
 | [A1.4](books/algebra-1/A1.04-exponents-roots-and-exact-arithmetic.md) | Exponents, Roots and Exact Arithmetic | Proposed | 5 | S0 |  |
 | [A1.5](books/algebra-1/A1.05-quadratic-equations.md) | Quadratic Equations | Proposed | 7 | S0 | 1 second-pass extension |
@@ -175,7 +175,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Number Theory III — Advanced Number-Theoretic Problem Solving
 
-[Volume file](books/number-theory-3/README.md) · 9 chapters · 50 concept sections · **Being written by Claude from 2026-12-19 (Batch 26, [plan](batches/B26-number-theory-iii.md)): N3.1 to N3.8 written. Preview only.**
+[Volume file](books/number-theory-3/README.md) · 9 chapters · 50 concept sections · **Being written by Claude from 2026-12-19 (Batch 26, [plan](batches/B26-number-theory-iii.md)): N3.1 to N3.9 written (all nine chapters). Preview only.**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
@@ -186,8 +186,8 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 | [N3.5](books/number-theory-3/N3.05-quadratic-residues-and-modular-solvability.md) | Quadratic Residues and Modular Solvability | Proposed | 5 | S4 | [Packet](packets/N3.5.md) · Written and checked in preview (2026-12-20); 18 archive problems (a thin pool) and more of our own; one database statement restored. |
 | [N3.6](books/number-theory-3/N3.06-advanced-diophantine-equations-and-integer-bounds.md) | Advanced Diophantine Equations and Integer Bounds | Proposed | 6 | S4 | [Packet](packets/N3.6.md) · Written and checked in preview (2026-12-20); 27 archive problems, every key recomputed, none changed; 3 figures. |
 | [N3.7](books/number-theory-3/N3.07-pell-equations-norms-and-structured-integer-sequences.md) | Pell Equations, Norms and Structured Integer Sequences | Proposed | 6 | S4 | [Packet](packets/N3.7.md) · Written and checked in preview (2026-12-20); 16 archive problems, every key recomputed, none changed; 2 figures. |
-| [N3.8](books/number-theory-3/N3.08-advanced-digits-bases-and-carry-problems.md) | Advanced Digits, Bases and Carry Problems | Proposed | 6 | S0 | 1 second-pass extension |
-| [N3.9](books/number-theory-3/N3.09-advanced-integer-extremes-floors-and-mixed-number-theory.md) | Advanced Integer Extremes, Floors and Mixed Number Theory | Proposed | 5 | S0 |  |
+| [N3.8](books/number-theory-3/N3.08-advanced-digits-bases-and-carry-problems.md) | Advanced Digits, Bases and Carry Problems | Proposed | 6 | S4 | [Packet](packets/N3.8.md) · Written and checked in preview (2026-12-20); 29 archive problems, every key recomputed, one corrected (2024 GIM Individual #11); 2 figures; 1 second-pass extension. |
+| [N3.9](books/number-theory-3/N3.09-advanced-integer-extremes-floors-and-mixed-number-theory.md) | Advanced Integer Extremes, Floors and Mixed Number Theory | Proposed | 5 | S4 | [Packet](packets/N3.9.md) · Written and checked in preview (2026-12-20); 26 archive problems, every key recomputed, none changed; 3 figures. |
 
 ## Combinatorics & Probability I — Counting Models and Finite Probability
 
