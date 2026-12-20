@@ -9,7 +9,9 @@
 
 **The handoff rule.** After every major change, every finished step, and the start of every new step: update "Current state", add an entry to `CHANGELOG.md`, commit and push.
 
-## Current state (updated 2026-12-19)
+## Current state (updated 2026-12-20)
+
+**Number Theory III · N3.4 (Claude, 2026-12-20).** N3.4 *Arithmetic Functions, Divisor Sums and Multiplicative Structure* is written and verified in preview ([packet](curriculum/packets/N3.4.md)): the product formula and its inversion at prime powers, divisors in a residue class, reversing summatory divisor sums, the hyperbola split and equal floor quotients, coprime pairs by gcd classes, (extension) Möbius inversion and the square root of $1$, and the least integer with $k$ divisors. 64 items; 43 archive keys recomputed by `tools/curriculum/verify/n3_04.py`, none changed. #613 (machine-independent figure checks) merged on 2026-12-20. Next: N3.5.
 
 **Number Theory III · N3.3 (Claude, 2026-12-19).** N3.3 *Prime Valuations, Factorials and Exponent Lifting* is written and verified in preview ([packet](curriculum/packets/N3.3.md)): sums whose smallest valuations tie (and $H_n$), the unit left in $n!$ and the last nonzero digit, counting a row of Pascal's triangle by borrows, orders modulo $p^k$ from $v_p\left(a^d-1\right)$ with the rule at $2$, $\gcd\left(a^m\pm1,a^n+1\right)$, the least factorial and the largest valuation in a row, and (extension) lifting solutions of $x^j\equiv c$ and counting them. 70 items; 34 archive keys recomputed by `tools/curriculum/verify/n3_03.py`, none changed. Next: N3.4.
 
