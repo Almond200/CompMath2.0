@@ -107,7 +107,7 @@ and $m_1/g$ is a unit modulo $m_2/g$. So $t$ is one class modulo $m_2/g$, and $x
 With three conditions, merge two of them and then merge the result with the third. Each step is an instance of {{ref:merge}}, with the merged modulus in place of $m_1$. The final set does not depend on the order, since it is the set of residues satisfying all the conditions. The work does depend on the order. Two rules help:
 
 - __Smallest sets first.__ A merge tests $|R_1|\,|R_2|$ pairs, and its result can be as large as that product. Merging the two smallest sets first keeps the lists short.
-- __Strongest obstruction first.__ When a condition contradicts the common factor of another, compare the two conditions modulo the common factor before anything else. A single test modulo $g$ can remove most of a set at once.
+- __Strongest obstruction first.__ When the moduli of two conditions share a factor, compare the conditions modulo that common factor before anything else. A single test modulo $g$ can remove most of a set at once.
 
 {{item:e-three}}
 
@@ -128,7 +128,7 @@ With three conditions, merge two of them and then merge the result with the thir
 {{item:p-arml10}}`
     },
     "N3.1.3": {
-      body: String.raw`In the problems so far the modulus was given. Often it is the unknown: find every $d$ that can divide two expressions at once, or every $n$ for which $n+2$ divides $(n+15)^2$. The common tool is elimination. Any integer combination of the two expressions is also divisible by $d$, and a combination with the variable removed is a fixed number, so $d$ must be one of its divisors.
+      body: String.raw`In the problems so far the modulus was given. Often it is the unknown: find every $d$ that can divide two expressions at once, or every $n$ for which $n+2$ divides $(n+15)^2$. The common tool is elimination. Any integer combination of the two expressions is also divisible by $d$, and a combination with the variable removed is a fixed number, the __eliminant__, so $d$ must be one of its divisors.
 
 :::theorem elim | Eliminating the variable | the divisor divides every combination
 Let $f$ and $g$ be polynomials with integer coefficients. If $d$ divides $f(n)$ and $g(n)$, then $d$ divides $u(n)f(n)+v(n)g(n)$ for all polynomials $u$, $v$ with integer coefficients. In particular, if some such combination is a nonzero constant $R$, then $d\mid R$.
@@ -203,13 +203,13 @@ In a count of solutions modulo a prime power, the units and the nonunits are cou
 
 ### Practice
 
-{{item:p-amc05a}}
-
 {{item:p-lin72}}
 
-{{item:p-amc05b}}
+{{item:p-amc05a}}
 
 {{item:p-sq32}}
+
+{{item:p-amc05b}}
 
 {{item:p-amc24}}`
     },
@@ -255,11 +255,11 @@ The theorem gives a sufficient condition. The bound $2AB$ is reached only by spe
 
 {{item:p-recon77}}
 
+{{item:p-prob}}
+
 {{item:p-hit}}
 
 {{item:p-collide}}
-
-{{item:p-prob}}
 
 {{item:p-amc22}}`
     }
@@ -272,7 +272,7 @@ The theorem gives a sufficient condition. The bound $2AB$ is reached only by spe
 - The modulus that leaves the fewest residues should be examined first. With three or more conditions, merge the smallest sets first and apply gcd obstructions before anything else.
 - An unknown divisor of two expressions divides every combination of them, so it divides the eliminant; each candidate must then be tested for a common root ({{ref:elim}}). A common polynomial factor makes the eliminant zero, and it must be factored out first.
 - A factor can be cancelled from a congruence only if the modulus is divided by its gcd with the factor ({{ref:cancel}}). A fraction is a residue only when its denominator is a unit, and a quotient $N/k$ is reduced modulo $m$ by reducing $N$ modulo $km$.
-- One residue modulo $m$ determines a fraction with $|a|\le A$, $b\le B$ when $2AB<m$, and the fraction is recovered by bounding the subtracted multiple of $m$ ({{ref:recon}}).
+- One residue modulo $m$ determines a fraction with $|a|\le A$ and $1\le b\le B$, $b$ prime to $m$, when $2AB<m$, and the fraction is recovered by bounding the subtracted multiple of $m$ ({{ref:recon}}).
 
 ### Signals to look for
 
@@ -368,7 +368,7 @@ __Check.__ $269\equiv126\pmod{143}$, $269\equiv5\pmod{11}$ and $269\equiv9\pmod{
       problem: String.raw`How many residues $x$ modulo $36$ satisfy both $x^2\equiv1\pmod{12}$ and $x^2\equiv x\pmod{18}$?`,
       solution: String.raw`$x^2\equiv1\pmod{12}$ holds exactly for the units: $R_1=\{1,5,7,11\}$. For the second, $x(x-1)$ is always even, and $9\mid x(x-1)$ forces $9\mid x$ or $9\mid x-1$ since the two factors are coprime: $R_2=\{0,1,9,10\}$ modulo $18$.
 
-With $g=6$: $R_1$ reduces to $1,5,1,5$ and $R_2$ to $0,1,3,4$. The only common residue is $1$, with $n_1(1)=2$ and $n_2(1)=1$, so there are $2$ classes. They are $x\equiv1$ and $x\equiv19\pmod{36}$. Check $19$: $361=30\cdot12+1$, and $19\equiv1\pmod{18}$.`
+With $g=6$: $R_1$ reduces to $1,5,1,5$ and $R_2$ to $0,1,3,4$. The only common residue is $1$. Two elements of $R_1$ ($1$ and $7$) and one of $R_2$ ($1$) reduce to it, so there are $2\cdot1=2$ compatible pairs and $2$ classes. They are $x\equiv1$ and $x\equiv19\pmod{36}$. Check $19$: $361=30\cdot12+1$, and $19\equiv1\pmod{18}$.`
     },
     "p-smt22": {
       kind: "practice",
@@ -541,7 +541,7 @@ Count them by $a$. For $a=1$, $b+c+d=22$ with $d\in[1,18]$ means $c\in[4-b,21-b]
       slug: "1985-aime-13",
       answer: "401",
       title: String.raw`Eliminate, then test the candidate`,
-      solution: String.raw`__Eliminate.__ Let $d$ divide $a_n=100+n^2$ and $a_{n+1}=100+(n+1)^2$. Then $d$ divides the difference $2n+1$, and so it divides
+      solution: String.raw`__Eliminate.__ Let $d$ divide $a_n=100+n^2$ and $a_{n+1}=100+(n+1)^2$. Then $d$ divides the difference $2n+1$; conversely, a common divisor of $a_n$ and $2n+1$ divides $a_{n+1}=a_n+(2n+1)$. So $d_n=\gcd(100+n^2,\ 2n+1)$, and $d$ divides
 $$4(100+n^2)-(2n+1)(2n-1)=400+1=401.$$
 So $d_n$ divides $401$, which is prime.
 
@@ -796,7 +796,7 @@ __The tenth element.__ In increasing order the nonnegative roots are $16,484,516
       kind: "practice",
       slug: "2010-pumac-division-a-number-theory-7",
       answer: "4527",
-      solution: String.raw`$2010=2\cdot3\cdot5\cdot67$. By the Chinese remainder theorem a function modulo $2010$ is the same as four functions modulo $2$, $3$, $5$, $67$, and it is a polynomial function exactly when each of the four is: given polynomials $P_p$ for each prime, choose each coefficient by the CRT to match all four. Modulo a prime $p$ every function is a polynomial (Lagrange interpolation: $\sum_a f(a)\bigl(1-(x-a)^{p-1}\bigr)$ by Fermat's little theorem), so there are $p^p$ of them. Hence $n=2^2\cdot3^3\cdot5^5\cdot67^{67}$, and the sum of the primes is
+      solution: String.raw`$2010=2\cdot3\cdot5\cdot67$. By the Chinese remainder theorem a function modulo $2010$ is the same as four functions modulo $2$, $3$, $5$, $67$, and it is a polynomial function exactly when each of the four is: given polynomials $P_p$ for each prime, choose each coefficient by the CRT to match all four. Modulo a prime $p$ every function $f$ is a polynomial: by Fermat's little theorem $1-(x-a)^{p-1}$ is $1$ at $x=a$ and $0$ at every other residue, so $\sum_a f(a)\bigl(1-(x-a)^{p-1}\bigr)$ agrees with $f$. So there are $p^p$ of them. Hence $n=2^2\cdot3^3\cdot5^5\cdot67^{67}$, and the sum of the primes is
 $$\begin{aligned}&2\cdot2+3\cdot3+5\cdot5+67\cdot67\\&\quad=4+9+25+4489=\boxed{4527}.\end{aligned}$$`
     },
     "r-aime21": {
@@ -926,7 +926,7 @@ __Condition (2).__ Two mathematicians $d$ seats apart clockwise ($d\not\equiv0$)
 
 __Which $n$.__ The three consecutive integers $a-1,a,a+1$ must all be units. One of them is a multiple of $3$, and $a-1$, $a+1$ have the same parity while $a$ has the other, so one of them is even. Hence $\gcd(n,6)=1$. Conversely, if $\gcd(n,6)=1$, then $a=2$ works, since $1,2,3$ are units.
 
-__Count.__ Among $1,\dots,999$ there are $999\cdot\frac12\cdot\frac23=333$ integers prime to $6$; removing $n=1$ leaves $\boxed{332}$.`
+__Count.__ Each block of six consecutive integers has two that are prime to $6$, so $1,\dots,996$ contain $166\cdot2=332$, and $997,998,999$ add $997$: $333$ in all. Removing $n=1$ leaves $\boxed{332}$.`
     }
   },
   review: { title: "Review Problems", items: ["r-gcd", "r-sq144", "r-recon2", "r-amc07", "r-pumac10", "r-aime08", "r-aime14", "r-aime12", "r-aime21"] },

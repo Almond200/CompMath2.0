@@ -210,6 +210,7 @@ V["p-mmaths23"] = math.gcd(x[2023], x[721])
 def least(N):
     return next(n for n in range(1, 5000) if math.factorial(n) % N == 0)
 assert least(12 ** 50) == 105                                                                     # e-12
+assert least(2 ** 100) == 104 and least(3 ** 50) == 105                                          # e-12: the larger exponent (2^100) does not bind
 V["c-least"] = least(10 ** 100)
 n01 = next(n for n in range(1, 5000) if fact_v(2, n) >= 2001)
 assert 2000 <= n01 < 2500; V["p-umd01"] = "D"; LETTER["2001-umd-hsmc-part-i-22"] = ("D", n01)

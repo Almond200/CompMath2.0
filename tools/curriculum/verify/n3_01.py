@@ -272,4 +272,9 @@ for n in range(2, 40):
 V["h-aime12"] = sum(1 for n in range(2, 1000) if any(math.gcd(a - 1, n) == math.gcd(a, n) == math.gcd(a + 1, n) == 1 for a in range(n)))
 assert V["h-aime12"] == sum(1 for n in range(2, 1000) if math.gcd(n, 6) == 1)
 
+# ---- review 2026-12-21: values in reworded sentences ----
+assert all(math.gcd(100 + n * n, 100 + (n + 1)**2) == math.gcd(100 + n * n, 2 * n + 1) for n in range(1, 3000))   # e-aime85, d_n
+assert sum(1 for n in range(1, 997) if math.gcd(n, 6) == 1) == 332 and sum(1 for n in range(1, 1000) if math.gcd(n, 6) == 1) == 333   # h-aime12 count
+for p in (2, 3, 5, 67):                                                                             # r-pumac10, the indicator 1-(x-a)^(p-1)
+    assert all((1 - pow(xx - a, p - 1, p)) % p == (1 if xx == a else 0) for a in range(p) for xx in range(p))
 finish("number-theory-3/N3.1", V, LETTER)

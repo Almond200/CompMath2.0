@@ -3,13 +3,13 @@ window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
 window.MATH_CURRICULUM["number-theory-3/N3.3"] = {
   title: "Prime Valuations, Factorials and Exponent Lifting",
   opening: {
-    body: String.raw`The numbers $1500$ and $2500$ each end in exactly two zeros. Their sum $4000$ ends in three, and so does their difference $1000$. The pair $2500$ and $7500$ does better: the sum is $10000$, with four zeros. Adding or subtracting two numbers never loses zeros, but it can gain any number of them, and when the two numbers are equal the difference has no last nonzero digit at all.
+    body: String.raw`The numbers $1500$ and $2500$ each end in exactly two zeros. Their sum $4000$ ends in three, and so does their difference $1000$. The pair $2500$ and $7500$ does better: the sum is $10000$, with four zeros. Adding or subtracting two numbers that end in the same number of zeros never loses zeros, but it can gain any number of them, and when the two numbers are equal the difference has no last nonzero digit at all.
 
 What decides the gain is not the zeros but the digits in front of them. Write $x=a\cdot10^4$ and $y=b\cdot10^4$. Then $x+y$ ends in at least six zeros exactly when $a+b$ is a multiple of $100$. So to settle a question about six zeros, it is enough to know $x$ and $y$ modulo $10^6$: the four zeros and the two digits in front of them.
 
 {{item:c-open}}
 
-This chapter is about the exact power of a prime that divides a number: its __valuation__. Number Theory II proved the rules for $v_p$ of a product and of a sum with distinct valuations, Legendre's formula for $v_p(n!)$, Kummer's theorem on carries, Lucas's theorem and the lifting lemma for $v_p\left(a^n-b^n\right)$ (N2.5). Here we go one step further each time. Section 1 handles sums whose smallest valuations tie, including fractions such as $1+\frac12+\dots+\frac1n$. Section 2 finds the unit left in $n!$ after the primes $p$ are removed, which gives the last nonzero digit, and counts the entries of a row of Pascal's triangle by their valuation. Section 3 turns the lifting lemma into the exact order of a unit modulo $p^k$. Section 4 finds the common factors of $a^m+1$ and $a^n+1$. Section 5 optimizes over factorials and binomial coefficients, and Section 6, an extension, lifts solutions of $x^j\equiv c$ from $p^k$ to $p^{k+1}$ and counts them. Nothing before the Challenge Problems depends on Section 6; of those, only {{ref:h-aime25}} uses it.
+This chapter is about the exact power of a prime that divides a number: its __valuation__. Number Theory II proved the rules for $v_p$ of a product and of a sum with distinct valuations, Legendre's formula for $v_p(n!)$, Kummer's theorem on carries, Lucas's theorem and the lifting lemma for $v_p\left(a^n-b^n\right)$ (N2.5). Here we go one step further each time. Section 1 handles sums whose smallest valuations tie, including fractions such as $1+\frac12+\dots+\frac1n$. Section 2 finds the unit left in $n!$ after the primes $p$ are removed, which gives the last nonzero digit, and counts the entries of a row of Pascal's triangle by their valuation. Section 3 turns the lifting lemma into the exact order of a unit modulo $p^k$. Section 4 finds the common factors of $a^m+1$ and $a^n+1$. Section 5 optimizes over factorials and binomial coefficients, and Section 6, an extension, lifts solutions of $x^j\equiv c$ from $p^k$ to $p^{k+1}$ and counts them. Nothing else in this chapter before the Challenge Problems depends on Section 6, and of those only {{ref:h-aime25}} uses it; N3.5.3 builds on its lifting rule.
 
 ### From the earlier chapters
 
@@ -239,7 +239,7 @@ Let $p$ be prime and $e\ge1$. The least $n$ with $v_p(n!)\ge e$ is $n=pm$, where
 
 __Proof.__ $v_p(n!)$ is nondecreasing and increases only when $n$ passes a multiple of $p$, so the least $n$ is a multiple of $p$. By Legendre's formula $\lfloor pm/p^i\rfloor=\lfloor m/p^{i-1}\rfloor$, so $v_p\left((pm)!\right)=m+v_p(m!)$. For a composite $N$, $N\mid n!$ exactly when every $p^e\parallel N$ divides $n!$, and each of these holds from its own threshold on.
 
-The prime that sets the answer is the one whose supply grows slowest compared with its demand, and it is often not the largest prime of $N$ ({{ref:e-12}}). Near the threshold the digit form $v_p(n!)=\frac{n-s_p(n)}{p-1}$ is the quickest test.
+The prime that sets the answer is the one whose supply grows slowest compared with its demand. It need not be the prime with the largest exponent in $N$ ({{ref:e-12}}). Near the threshold the digit form $v_p(n!)=\frac{n-s_p(n)}{p-1}$ is the quickest test.
 
 {{item:e-12}}
 
@@ -279,6 +279,8 @@ The values of $k$ that reach the maximum are counted column by column, as in {{r
     "N3.3.6": {
       body: String.raw`### One more digit
 
+__Extension.__ The rest of this chapter does not use this section, apart from {{ref:h-aime25}}. N3.5.3 builds on its lifting rule to count square roots modulo $p^k$.
+
 Suppose $x$ solves $x^j\equiv c\pmod{p^k}$. Which of the $p$ numbers $x+tp^k$, $0\le t<p$, solve it modulo $p^{k+1}$?
 
 :::theorem lift | Lifting a solution of $x^j\equiv c$ | unit slope: one lift; zero slope: all or none
@@ -294,7 +296,7 @@ Case 1 is the usual situation for a unit $x$ and $p\nmid j$, and then the number
 
 ### Images and fibres
 
-The other way to count is through a generator. Modulo an odd prime power the units are cyclic: take a primitive root $g$ modulo $p$ with $g^{p-1}\not\equiv1\pmod{p^2}$ (if $g$ fails, $g+p$ works, since $(g+p)^{p-1}\equiv g^{p-1}-pg^{p-2}\pmod{p^2}$), and {{ref:olift}} gives it order $\varphi\left(p^k\right)$. Then N3.2.4 says that on the units $x\mapsto x^j$ takes $\varphi\left(p^k\right)/e$ values, each exactly $e$ times, where $e=\gcd\left(j,\varphi\left(p^k\right)\right)$. Lifting tells which residues are values, and the generator tells how many preimages each has. These are different questions: the image can be small while each fibre is large.
+The other way to count is through a generator. Modulo an odd prime power the units are cyclic: take a primitive root $g$ modulo $p$ with $g^{p-1}\not\equiv1\pmod{p^2}$ (if $g$ fails, $g+p$ works, since $(g+p)^{p-1}\equiv g^{p-1}-pg^{p-2}\pmod{p^2}$), and {{ref:olift}} gives it order $\varphi\left(p^k\right)$. Then N3.2.4 says that on the units $x\mapsto x^j$ takes $\varphi\left(p^k\right)/e$ values, each exactly $e$ times, where $e=\gcd\left(j,\varphi\left(p^k\right)\right)$. Lifting tells which residues are values, and the generator tells how many preimages each has: the size of its __fibre__, the set of $x$ that map to it. These are different questions: the image can be small while each fibre is large.
 
 {{item:e-cube}}
 
@@ -455,7 +457,7 @@ __Combine.__ The two lists share $21,22,23$ and then $567,568,\dots,624$. The te
       kind: "practice",
       slug: "2009-aime-ii-7",
       answer: "401",
-      hints: [String.raw`Can each term be written as a central binomial coefficient divided by a power of $2$? If so, which term has the smallest $2$-adic valuation, and is it the only one?`],
+      hints: [String.raw`What is the exact power of $2$ in each term? Which term has the smallest valuation $v_2$, and is it the only one?`],
       solution: String.raw`__The terms.__ $(2i)!!=2^ii!$ and $(2i-1)!!=\frac{(2i)!}{2^ii!}$, so the $i$th term is $\binom{2i}i/4^i$. Adding $i$ to itself in base $2$ carries once for every digit $1$ of $i$, so by Kummer's theorem $v_2\binom{2i}i=s_2(i)$, the number of ones in $i$. The term has valuation $s_2(i)-2i$, and every denominator is a power of $2$, so $b=1$.
 
 __The smallest valuation.__ Multiply the whole sum by $4^{2009}$. The $i$th term becomes an integer of valuation $s_2(i)+2(2009-i)$. For $i=2009=11111011001_2$ this is $8$. For $i\le2005$ it is at least $1+8=9$, and for $i=2006,2007,2008$ it is $8+6$, $9+4$ and $7+2$. So the minimum $8$ is attained once, and by {{ref:tie}} the numerator has valuation exactly $8$.
@@ -708,7 +710,7 @@ __Answer.__ $\gcd(2023,721)=\gcd(7\cdot17^2,7\cdot103)=7$. The terms run $0,1,2,
     },
     "e-12": {
       kind: "example",
-      title: String.raw`The binding prime is not the larger one`,
+      title: String.raw`The larger exponent need not bind`,
       answer: "105",
       problem: String.raw`Find the least $n$ such that $12^{50}$ divides $n!$.`,
       solution: String.raw`$12^{50}=2^{100}3^{50}$. Use {{ref:leastfact}} for each prime.
@@ -1028,7 +1030,7 @@ __Total.__ $N=19683+354294+354294+118098+39366=885735$, and the remainder is $\b
       kind: "practice",
       slug: "2021-pumac-division-a-number-theory-8",
       answer: "35",
-      hints: [String.raw`Does each term divide the next? For an odd prime $p$ dividing $2^x+1$, what does the lifting lemma say about $p$ in $2^{xu}+1$ with $u$ odd?`, String.raw`If $p$ first divides $a_k$, how does $v_p(a_j)$ grow with $j$? Which prime of $a_3$ divides the sequence earliest?`],
+      hints: [String.raw`Does each term divide the next? For an odd prime $p$ dividing $2^x+1$ and an odd $u$, how does $v_p\left(2^{xu}+1\right)$ compare with $v_p\left(2^x+1\right)$?`, String.raw`If $p$ first divides $a_k$, how does $v_p(a_j)$ grow with $j$? Which prime of $a_3$ divides the sequence earliest?`],
       solution: String.raw`__A chain.__ Every $a_i$ is odd. Put $a_{-1}=1$, so that $a_0=2^{a_{-1}}+1$ as well. If $a_{i-1}\mid a_i$ with odd quotient $u$, then $a_i=2^{a_{i-1}}+1$ divides $\left(2^{a_{i-1}}\right)^u+1=a_{i+1}$. So $a_{-1}\mid a_0\mid a_1\mid\cdots$.
 
 __Valuations.__ Let $p$ be a prime, $k\ge0$ the first index with $p\mid a_k$, and $c=v_p(a_k)$. For $j>k$, $a_j=\left(2^{a_{k-1}}\right)^u+1$ with odd $u=a_{j-1}/a_{k-1}$, and $p\mid2^{a_{k-1}}+1$. The lifting lemma with $b=-1$ gives
