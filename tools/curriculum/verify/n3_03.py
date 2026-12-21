@@ -113,6 +113,14 @@ for p in [2, 3, 5, 7]:                                                          
                     else: assert len(lifts) in (0, p)
 
 # ---- opening and Section 1 ----
+xs9 = [x for x in range(-600, 601) if x and v(3, x) == 2]                                         # c-share
+pr9 = [(x, y) for x in xs9 for y in xs9]
+assert not all(x + y and v(3, x + y) == 2 for x, y in pr9) and v(3, 9 + 18) == 3                   # (A) false
+assert not all(x + y == 0 or v(3, x + y) >= 3 for x, y in pr9) and v(3, 9 + 9) == 2                # (B) false
+assert not all(x + y and v(3, x + y) == 4 for x, y in pr9)                                         # (C) false
+assert all((x + y == 0 or v(3, x + y) >= 2) and ((x + y != 0 and v(3, x + y) == 2) == ((x // 9 + y // 9) % 3 != 0)) for x, y in pr9)
+assert all(x + y == 0 or v(2, x + y) > 1 for x in range(2, 200, 4) for y in range(2, 200, 4))     # (B) at the prime 2
+V["c-share"] = "D"
 V["c-open"] = sum(1 for a in range(1, 100) for b in range(1, 100) if a % 10 and b % 10 and ((a + b) * 10 ** 4) % 10 ** 6 == 0)
 assert v(5, H(24)) == 1                                                                          # e-tie
 V["c-tie"] = v(7, H(48))
@@ -123,6 +131,8 @@ assert amc == 8; LETTER["2022-amc-12a-23"] = ("D", 8)                           
 assert [n for n in range(1, 40) if (3 ** n + 5 ** n) % 2 ** n == 0] == [1, 3]                   # e-cancel
 assert all((3 ** n + (-3) ** n) == 0 for n in range(1, 40, 2)) and all((2 * 3 ** n) % 2 ** n for n in range(2, 40, 2))
 umd = sum(1 for n in range(1, 200) if (math.factorial(n) + math.factorial(n + 1) + math.factorial(n + 2)) % 100)
+assert [n for n in range(1, 10) if (math.factorial(n) * (n + 2) ** 2) % 100 == 0] == [8]
+assert all(math.factorial(n) + math.factorial(n + 1) + math.factorial(n + 2) == math.factorial(n) * (n + 2) ** 2 for n in range(1, 30))
 assert umd == 8; V["p-umd21"] = "D"; LETTER["2021-umd-hsmc-part-i-11"] = ("D", 8)
 order3 = sorted(range(1, 2003), key=lambda k: (v(3, k), k)); V["p-lehigh02"] = order3[-1]
 quix = [n for n in range(1, 700) if (Ls(n) * H(n)).numerator % 45 == 0]
@@ -243,6 +253,9 @@ tot = {2: 0, 3: 0, 5: 0, 67: 0}
 for n in range(2, 5301):
     p, e = pw(n)
     if p in tot: tot[p] += e
+cnt23 = lambda B: sum(1 for i in range(14) for j in range(9) if 2 ** i * 3 ** j <= B)
+assert [sum(1 for i in range(14) if 3 ** j * 2 ** i <= 5300) for j in range(1, 5)] == [11, 10, 8, 7] and 11 + 20 + 24 + 28 == 83
+assert cnt23(5300 / 5) == 41 and cnt23(5300 / 25) == 25 and tot[3] >= 83 and tot[5] >= 91
 assert tot[67] == 77 and tot[2] == 78 and min(tot.values()) == 77
 V["r-amc10"] = "D"; LETTER["2010-amc-12b-25"] = ("D", 77)
 dd = lambda n: math.prod(range(n, 0, -2))

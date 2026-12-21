@@ -110,6 +110,12 @@ for k in range(1, 41):
 V["c-open"] = sum(1 for d in divs(math.factorial(12) // 2 ** 10 // 25) if d % 10 == 1)   # odd, prime to 5 part
 assert V["c-open"] == sum(1 for d in sp.divisors(math.factorial(12)) if d % 10 == 1)
 V["c-inv"] = inv_n2(12)
+_nsep = 2 ** 4 * 3 ** 3 * 5 ** 2 * 7
+_cubes = [d for d in sp.divisors(_nsep) if round(d ** (1 / 3)) ** 3 == d]
+assert len(_cubes) == 2 * 2 * 1 * 1                      # (B) a cube: one count per prime
+_res3 = [d for d in sp.divisors(_nsep) if d % 3 == 1]
+assert len(_res3) == 16 and (4 // 2 + 1) * 1 * (2 // 2 + 1) * 2 + (4 // 2) * 1 * (2 // 2) * 2 == 16  # (A) couples a and c
+V["c-sep"] = "B"
 V["c-mod4"] = sum(1 for d in sp.divisors(3 ** 5 * 7 ** 3 * 11 ** 2) if d % 4 == 1)
 V["c-crt"] = sum(1 for d in sp.divisors(5 ** 4 * 7 ** 4 * 11 ** 4) if d % 12 == 1)
 assert sum(1 for d in sp.divisors(2 ** 20 * 3 ** 10) if d % 10 == 6) == 55                  # e-six

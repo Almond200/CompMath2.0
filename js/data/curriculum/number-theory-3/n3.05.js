@@ -19,7 +19,7 @@ Two other questions run through the chapter. Which right sides have square roots
     "N3.5.1": {
       body: String.raw`### The quadratic character
 
-Throughout this chapter $p$ is an odd prime and $h=\frac{p-1}2$. Number Theory II (N2.6) proved that exactly $h$ of the units modulo $p$ are squares, each with two square roots, and Euler's criterion: for $p\nmid a$, $a^h\equiv1$ if $a$ is a square and $a^h\equiv-1$ if not. Package the three possibilities in one number,
+Throughout this chapter $p$ is an odd prime and $h=\frac{p-1}2$. Number Theory II proved that exactly $h$ of the units modulo $p$ are squares, each with two square roots (N2.6.1), and Euler's criterion (N2.6.3): for $p\nmid a$, $a^h\equiv1$ if $a$ is a square and $a^h\equiv-1$ if not. Package the three possibilities in one number,
 $$\left(\frac ap\right)=\begin{cases}0&\text{if }p\mid a,\\1&\text{if }a\text{ is a nonzero square},\\-1&\text{otherwise}.\end{cases}$$
 This is the __Legendre symbol__, or __quadratic character__, of $a$ modulo $p$. A nonzero square is a __quadratic residue__, and a unit that is not a square is a __non-residue__.
 
@@ -37,7 +37,7 @@ __Proof.__ 1. For $p\nmid a$ this is Euler's criterion, and for $p\mid a$ both s
 
 3. The sum has $h$ terms $1$, $h$ terms $-1$ and one term $0$.
 
-4. Both sides are monic of degree $h$, and both vanish at the $h$ residues, by part 1. Their difference has degree less than $h$ and at least $h$ roots modulo $p$, so by Lagrange's theorem (N2.6) every coefficient of the difference is $\equiv0$.
+4. Both sides are monic of degree $h$, and both vanish at the $h$ residues, by part 1. Their difference has degree less than $h$ and at least $h$ roots modulo $p$, so by Lagrange's theorem (N2.6.3) every coefficient of the difference is $\equiv0$.
 
 Part 1 is a test that needs no table of squares: $a$ is a residue exactly when $a^h\equiv1$, and a power is computed by repeated squaring.
 
@@ -84,11 +84,11 @@ The same counts evaluate a sum of powers along the squares, which Number Theory 
 
 ### Practice
 
-{{item:p-cmimc21}}
-
 {{item:p-consec}}
 
 {{item:p-sphere}}
+
+{{item:p-cmimc21}}
 
 {{item:p-pumac20}}`
     },
@@ -132,7 +132,7 @@ Over a prime $p\nmid 2a$, the values of $ax^2+bx+c$ are the $c'$ with $\left(\fr
     "N3.5.3": {
       body: String.raw`### Roots modulo $p^k$ for odd $p$
 
-N3.3 lifted a solution of $x^j\equiv c$ from $p^k$ to $p^{k+1}$ by expanding $(x+tp^k)^j$: when the slope $jx^{j-1}$ is a unit, the next digit $t$ is unique. For $j=2$ and odd $p$ the slope is $2x$, a unit exactly when $p\nmid x$. So a root of a unit $b$ has exactly one lift at each step, and $x^2\equiv b\pmod{p^k}$ has $1+\left(\frac bp\right)$ solutions for every $k$. (The fourth-power Challenge of N2.11 lifted a root digit by digit in the same way, with one choice at each step.) The interesting cases are the right sides divisible by $p$, where the slope vanishes.
+N3.3.6 lifted a solution of $x^j\equiv c$ from $p^k$ to $p^{k+1}$ by expanding $(x+tp^k)^j$: when the slope $jx^{j-1}$ is a unit, the next digit $t$ is unique. For $j=2$ and odd $p$ the slope is $2x$, a unit exactly when $p\nmid x$. So a root of a unit $b$ has exactly one lift at each step, and $x^2\equiv b\pmod{p^k}$ has $1+\left(\frac bp\right)$ solutions for every $k$. (The fourth-power Challenge of N2.11 lifted a root digit by digit in the same way, with one choice at each step.) The interesting cases are the right sides divisible by $p$, where the slope vanishes.
 
 :::theorem oddlift | Counting square roots modulo $p^k$ | $(1+\left(\frac up\right))p^t$ roots of $p^{2t}u$
 Let $p$ be an odd prime, $k\ge1$, and $b=p^vu$ with $p\nmid u$.
@@ -151,9 +151,11 @@ The $p^t$ extra roots are not duplicates of each other: they are different resid
 
 {{item:c-36}}
 
+{{item:c-lift}}
+
 ### Roots modulo $2^k$
 
-At $p=2$ the slope $2x$ is never a unit, and the lifting rule of N3.3 decides nothing. Pair the lifts instead.
+At $p=2$ the slope $2x$ is never a unit, and the lifting rule of N3.3.6 decides nothing. Pair the lifts instead.
 
 :::theorem twolift | Square roots of an odd number modulo $2^k$ | $4$ roots when $b\equiv1\pmod8$, $k\ge3$
 Let $b$ be odd.
@@ -164,13 +166,13 @@ Let $b$ be odd.
 For an even $b=2^vu$ the reduction of {{ref:oddlift}} applies unchanged: no roots if $v<k$ is odd, and $2^t$ roots $x=2^ty$ for each root $y$ of $y^2\equiv u\pmod{2^{k-2t}}$ if $v=2t<k$.
 :::
 
-__Proof.__ An odd square is $\equiv1\pmod8$ (N2.6), so the conditions are necessary, and part 1 is a check of $x=1,3$.
+__Proof.__ An odd square is $\equiv1\pmod8$ (N2.6.1), so the conditions are necessary, and part 1 is a check of $x=1,3$.
 
 __Part 3.__ Since $x$ is odd and $2k-2\ge k+1$,
 $$\begin{aligned}(x+2^{k-1})^2&=x^2+2^kx+2^{2k-2}\\&\equiv x^2+2^k\pmod{2^{k+1}}.\end{aligned}$$
 Both squares are $\equiv b\pmod{2^k}$, and they differ by $2^k$ modulo $2^{k+1}$, so exactly one of them is $\equiv b\pmod{2^{k+1}}$.
 
-__Part 2.__ Modulo $8$, all four odd residues square to $1$, so $b\equiv1\pmod8$ has the four roots. By part 3 and induction, every $b\equiv1\pmod8$ has a root modulo every $2^k$. If $x_0$ is one, then $y^2\equiv x_0^2\pmod{2^k}$ means $2^k\mid(y-x_0)(y+x_0)$. Both factors are even and their sum $2y$ is $\equiv2\pmod4$, so one factor is $\equiv2\pmod4$ and the other is divisible by $2^{k-1}$. That is $y\equiv\pm x_0\pmod{2^{k-1}}$: four residues modulo $2^k$. (For $b=1$ this is the count of square roots of $1$ in N2.6.)
+__Part 2.__ Modulo $8$, all four odd residues square to $1$, so $b\equiv1\pmod8$ has the four roots. By part 3 and induction, every $b\equiv1\pmod8$ has a root modulo every $2^k$. If $x_0$ is one, then $y^2\equiv x_0^2\pmod{2^k}$ means $2^k\mid(y-x_0)(y+x_0)$. Both factors are even and their sum $2y$ is $\equiv2\pmod4$, so one factor is $\equiv2\pmod4$ and the other is divisible by $2^{k-1}$. That is $y\equiv\pm x_0\pmod{2^{k-1}}$: four residues modulo $2^k$. (For $b=1$ this is the count of square roots of $1$ in N2.6.2.)
 
 {{item:c-32}}
 
@@ -197,6 +199,10 @@ Completing the square (Section 2) needs these counts whenever the modulus is eve
 
 Euler's criterion decides whether $a$ is a residue by computing $a^h$. Gauss found a way to read the same sign off the multiples $a,2a,\dots,ha$ reduced modulo $p$. Reduce each to the __signed residue__ in $\left(-\frac p2,\frac p2\right)$, the one of least absolute value.
 
+{{item:c-gauss}}
+
+The number of negative signs is even, and $3$ is a residue modulo $13$, since $4^2=16\equiv3$. That is no accident.
+
 :::theorem gauss | Gauss's lemma | count the negative signed residues of $a,2a,\dots,ha$
 Let $p$ be an odd prime, $h=\frac{p-1}2$ and $p\nmid a$. If $\mu$ of the signed residues of $a,2a,\dots,ha$ are negative, then $\left(\frac ap\right)=(-1)^\mu$.
 :::
@@ -204,8 +210,6 @@ Let $p$ be an odd prime, $h=\frac{p-1}2$ and $p\nmid a$. If $\mu$ of the signed 
 __Proof.__ The absolute values of the $h$ signed residues lie in $\{1,\dots,h\}$, and they are distinct: if $ra$ and $sa$ had signed residues of equal absolute value, then $ra\equiv\pm sa$, so $r\equiv\pm s$; but $1\le r,s\le h$ gives $0<r+s<p$ and $|r-s|<p$, so $r=s$. So the absolute values are $1,\dots,h$ in some order, and multiplying the $h$ congruences gives
 $$a^h\cdot h!\equiv(-1)^\mu h!\pmod p.$$
 Cancel $h!$, which is prime to $p$, and use part 1 of {{ref:char}}.
-
-{{item:c-gauss}}
 
 ### The supplementary laws
 
@@ -230,7 +234,7 @@ __Proof.__ 1. Write $ka=p\lfloor ka/p\rfloor+r_k$ with $0<r_k<p$, and let $L$ be
 $$\sum_{k=1}^hr_k=\sum_{j=1}^hj-\mu p+2\sum_{k\in L}r_k.$$
 Adding the equations $ka=p\lfloor ka/p\rfloor+r_k$ gives $a\sum k=pS+\sum r_k$. Modulo $2$, with $a$ and $p$ odd, this reads $\sum k\equiv S+\sum j-\mu$, so $\mu\equiv S\pmod2$, and {{ref:gauss}} finishes.
 
-2. Count the lattice points $(x,y)$ with $1\le x\le\frac{p-1}2$ and $1\le y\le\frac{q-1}2$, a rectangle of $\frac{p-1}2\cdot\frac{q-1}2$ points. None lies on the diagonal $py=qx$, since that would need $p\mid x$. Below the diagonal, the column $x$ holds the points with $y<qx/p$: there are $\lfloor qx/p\rfloor$ of them, and all lie in the rectangle because $qx/p<\frac q2$. So the points below the diagonal number $\sum_x\lfloor qx/p\rfloor$, whose parity gives $\left(\frac qp\right)$ by part 1. In the same way the points above it number $\sum_y\lfloor py/q\rfloor$, whose parity gives $\left(\frac pq\right)$. The two counts add up to the whole rectangle, as {{ref:fig:recip}} shows for $p=5$ and $q=7$.
+2. Count the lattice points $(x,y)$ with $1\le x\le\frac{p-1}2$ and $1\le y\le\frac{q-1}2$, a rectangle of $\frac{p-1}2\cdot\frac{q-1}2$ points. None lies on the diagonal $py=qx$, since that would need $p\mid x$. Below the diagonal, the column $x$ holds the points with $y<qx/p$: there are $\lfloor qx/p\rfloor$ of them, and all lie in the rectangle because $qx/p<\frac q2$. So the points below the diagonal number $\sum_x\lfloor qx/p\rfloor$, whose parity gives $\left(\frac qp\right)$ by part 1. In the same way the points above it number $\sum_y\lfloor py/q\rfloor$, whose parity gives $\left(\frac pq\right)$. The two counts add up to the whole rectangle, as {{ref:fig:recip}} shows for $p=5$ and $q=7$, so $\left(\frac qp\right)\left(\frac pq\right)=(-1)^{\frac{p-1}2\cdot\frac{q-1}2}$.
 
 {{fig:recip}}
 
@@ -255,7 +259,7 @@ Reciprocity also turns "for which primes $p$ is $a$ a residue" into a congruence
 
 A question about the solutions of a quadratic congruence, or about the integers that a quadratic expression can equal, now has three tools.
 
-1. __A large-prime test.__ Whether a prime $p$ can divide $x^2-d$, or $ax^2+bx+c$, depends only on the symbol $\left(\frac dp\right)$ or $\left(\frac{b^2-4ac}p\right)$, computed by reciprocity ({{ref:recip}}). This rules primes in or out without listing squares.
+1. __A large-prime test.__ Whether an odd prime $p$ (with $p\nmid a$ in the second case) can divide $x^2-d$, or $ax^2+bx+c$, depends only on the symbol $\left(\frac dp\right)$ or $\left(\frac{b^2-4ac}p\right)$, computed by reciprocity ({{ref:recip}}). This rules primes in or out without listing squares.
 2. __A prime-power count.__ How many solutions there are modulo $p^k$ ({{ref:oddlift}}, {{ref:twolift}}), multiplied over the prime powers of the modulus by the Chinese remainder theorem.
 3. __A direct search__ over an interval, once the first two tools have made the interval short or the classes few.
 
@@ -265,7 +269,7 @@ A complete answer usually needs all three kinds of evidence: an __obstruction__ 
 
 {{item:c-650}}
 
-Modulo $p$, the polynomial $m^2-m+11$ takes a value divisible by $p$ exactly when its discriminant $-43$ is a square modulo $p$. A small prime that fails this test can never divide it, which forces every factor to be large, and size does the rest.
+For an odd prime $p$, the polynomial $m^2-m+11$ takes a value divisible by $p$ exactly when its discriminant $-43$ is $0$ or a residue modulo $p$; and its values are all odd, so $2$ never divides them. A small prime that fails this test can never divide it, which forces every factor to be large, and size does the rest.
 
 {{item:e-aime16}}
 
@@ -275,9 +279,9 @@ Modulo $p$, the polynomial $m^2-m+11$ takes a value divisible by $p$ exactly whe
 
 {{item:p-lehigh08}}
 
-{{item:p-pumac11}}
+{{item:p-pumac17}}
 
-{{item:p-pumac17}}`
+{{item:p-pumac11}}`
     },
   },
   close: {
@@ -428,7 +432,7 @@ __Total.__ $1+120=\boxed{121}=11^2$.`
       kind: "practice",
       slug: "2020-pumac-division-a-number-theory-6",
       answer: "2352",
-      hints: [String.raw`Split $2167=11\cdot197$ and count the pairs modulo each prime with {{ref:conic}}.`],
+      hints: [String.raw`Is $2167$ prime? How is a count of pairs modulo $2167$ related to counts modulo its factors?`],
       solution: String.raw`__Split.__ $2167=11\cdot197$, and by the Chinese remainder theorem the pairs $(x,y)$ modulo $2167$ correspond to pairs of pairs modulo $11$ and modulo $197$. The range $0\le x,y\le2166$ is one full set of residues.
 
 __Modulo $11$.__ $2021\equiv8$, so the congruence is $3x^2+5y^2\equiv-8\equiv3$. Here $-ab=-15\equiv7$, a non-residue (the residues are $1,3,4,5,9$), so there are $11+1=12$ pairs.
@@ -454,11 +458,11 @@ __Count.__ Two residues out of every ten: $20$ numbers in $1,\dots,100$. The ans
       problem: String.raw`How many residues $x$ modulo $243$ satisfy $3x^2+x+1\equiv0\pmod{243}$? Find them.`,
       solution: String.raw`__Complete the square.__ Here $a=3$ and $D=1-12=-11$. By {{ref:complete}}, $x$ is a solution exactly when $y=6x+1$ satisfies $y^2\equiv-11\pmod{2916}$, where $2916=4\cdot3\cdot243=4\cdot729$, with $y\equiv1\pmod6$ and $y$ read modulo $1458=2\cdot729$.
 
-__Count.__ Modulo $4$, $-11\equiv1$, so $y$ must be odd, which $y\equiv1\pmod6$ already says. Modulo $729=3^6$, $-11\equiv1\pmod3$ is a residue, so $y^2\equiv-11$ has exactly two roots $\pm r$, each lifting uniquely (N3.3). They are not congruent modulo $3$, so exactly one is $\equiv1\pmod3$. That leaves one residue $y$ modulo $1458$, so exactly one solution $x$.
+__Count.__ Modulo $4$, $-11\equiv1$, so $y$ must be odd, which $y\equiv1\pmod6$ already says. Modulo $729=3^6$, $-11\equiv1\pmod3$ is a residue, so $y^2\equiv-11$ has exactly two roots $\pm r$, each lifting uniquely (N3.3.6). They are not congruent modulo $3$, so exactly one is $\equiv1\pmod3$. That leaves one residue $y$ modulo $1458$, so exactly one solution $x$.
 
 __Naive completion fails.__ The formula $x\equiv(-1\pm\sqrt{-11})/6$ has no meaning modulo $243$, since $6$ is not invertible there, and "two roots or none" is false.
 
-__Find it.__ Write $f(x)=3x^2+x+1$. Modulo $3$ the congruence reads $x+1\equiv0$, so $x\equiv2$, and $f(5)=81$, so $x\equiv5$ is the root modulo $81$. For $x=5+81u$,
+__Find it.__ Write $f(x)=3x^2+x+1$. The count above works for every power of $3$, so there is exactly one root modulo $81$ too. Modulo $3$ the congruence reads $x+1\equiv0$, so $x\equiv2$; trying $x=2$ and $5$ gives $f(2)=15$ and $f(5)=81$, so the root modulo $81$ is $x\equiv5$. For $x=5+81u$,
 $$\begin{aligned}f(5+81u)&=81+2511u+3^9u^2\\&\equiv81(1+31u)\pmod{243},\end{aligned}$$
 so $1+31u\equiv0\pmod3$ and $u\equiv2$. The solution is $x\equiv5+162=\boxed{167}$: $f(167)=83835=243\cdot345$.`
     },
@@ -466,7 +470,7 @@ so $1+31u\equiv0\pmod3$ and $u\equiv2$. The solution is $x\equiv5+162=\boxed{167
       kind: "checkpoint",
       answer: "2",
       q: String.raw`Use {{ref:complete}} to count the residues $x$ modulo $12$ with $3x^2+5x+2\equiv0\pmod{12}$.`,
-      solution: String.raw`$y=6x+5$ must satisfy $y^2\equiv25-24=1\pmod{144}$, with $y\equiv5\pmod6$ and $y$ read modulo $72$. Now $y^2\equiv1\pmod{144}$ means $y\equiv\pm1\pmod9$ and $y\equiv\pm1\pmod8$ (N2.6). The side condition makes $y$ odd and $y\equiv2\pmod3$, so $y\equiv-1\pmod9$. With the two choices modulo $8$ that is $\boxed{2}$ residues modulo $72$: $y=17,71$, so $x=2,11$.`
+      solution: String.raw`$y=6x+5$ must satisfy $y^2\equiv25-24=1\pmod{144}$, with $y\equiv5\pmod6$ and $y$ read modulo $72$. Now $y^2\equiv1\pmod{144}$ means $y\equiv\pm1\pmod9$ and $y\equiv\pm1\pmod8$ (N2.6.2). The side condition makes $y$ odd and $y\equiv2\pmod3$, so $y\equiv-1\pmod9$. With the two choices modulo $8$ that is $\boxed{2}$ residues modulo $72$: $y=17,71$, so $x=2,11$.`
     },
     "c-tri": {
       kind: "checkpoint",
@@ -492,7 +496,7 @@ __Total.__ $1\cdot3=\boxed{3}$: $x\equiv4,28,52$.`
       slug: "2016-hmmt-february-geometry-7",
       answer: "1021",
       solution: String.raw`__The squares cancel.__ For $O=(x,y)$, $d(O,A)-d(O,B)$ is linear in $x$ and $y$, since $x^2$ and $y^2$ cancel: $d(O,A)\equiv d(O,B)$ exactly when
-$$\begin{aligned}&2x(x_B-x_A)+2y(y_B-y_A)\\&\qquad\equiv|B|^2-|A|^2\pmod{2017}.\end{aligned}$$
+$$\begin{aligned}&2x(x_B-x_A)+2y(y_B-y_A)\\&\qquad\equiv\left(x_B^2+y_B^2\right)-\left(x_A^2+y_A^2\right)\pmod{2017}.\end{aligned}$$
 
 __Solve.__ With $A=(5,5)$, $B=(2,6)$, $C=(7,11)$ the two conditions are $-6x+2y\equiv-10$ and $4x+12y\equiv120$, that is, $y\equiv3x-5$ and $x+3y\equiv30$. So $10x\equiv45$, $x\equiv\frac92$ and $y\equiv\frac{17}2$, residues modulo the prime $2017$.
 
@@ -518,6 +522,13 @@ __$0$.__ $729\mid x^2$ exactly when $27\mid x$: $27$ solutions.`
       answer: "6",
       q: String.raw`How many residues $x$ modulo $243$ satisfy $x^2\equiv36\pmod{243}$?`,
       solution: String.raw`$36=3^2\cdot4$, so $t=1$ and the unit part $4\equiv1\pmod3$ is a residue. {{ref:oddlift}} gives $(1+1)\cdot3=\boxed{6}$.`
+    },
+    "c-lift": {
+      kind: "checkpoint",
+      answer: "C",
+      q: String.raw`Let $p$ be an odd prime and $k\ge2$. Which statement is true?`,
+      choices: [String.raw`$x^2\equiv b\pmod{p^k}$ has at most two solutions, as it does modulo $p$.`, String.raw`If $x^2\equiv b\pmod p$ has a solution, then so does $x^2\equiv b\pmod{p^k}$.`, String.raw`If $p\nmid b$ and $x^2\equiv b\pmod p$ has a solution, then $x^2\equiv b\pmod{p^k}$ has exactly two.`, String.raw`$x^2\equiv0\pmod{p^k}$ has only the solution $x\equiv0$.`],
+      solution: String.raw`(C) is true: a root of a unit has the unit slope $2x$, so it lifts in exactly one way at each step. The tempting (B) assumes that every root modulo $p$ lifts, but the lifting rule needs that unit slope. For $b=p$ the root $x\equiv0$ modulo $p$ has slope $0$, and $x^2\equiv p\pmod{p^2}$ has no solution, by part 2 of {{ref:oddlift}}. (A) carries the bound for a prime modulus over to $p^k$: $x^2\equiv81\pmod{729}$ has $18$ solutions ({{ref:e-729}}). (D) forgets that $x^2$ can vanish when $x$ does not: there are $p^{\lfloor k/2\rfloor}$ solutions.`
     },
     "c-32": {
       kind: "checkpoint",
@@ -601,7 +612,7 @@ __Total.__ $8\cdot53=\boxed{424}$.`
       kind: "practice",
       slug: "2022-pumac-division-a-number-theory-7",
       answer: "37",
-      hints: [String.raw`By the Chinese remainder theorem $f\left(225^k\right)=f\left(3^{2k}\right)f\left(5^{2k}\right)$. Count the squares modulo $p^n$ by the valuation of the residue, with {{ref:oddlift}}.`],
+      hints: [String.raw`When is a residue modulo $p^n$ a square? What does the power of $p$ that divides it have to do with it?`],
       solution: String.raw`__Split.__ A residue modulo $225^k$ is a square exactly when it is a square modulo $3^{2k}$ and modulo $5^{2k}$, so $f\left(225^k\right)=f\left(3^{2k}\right)f\left(5^{2k}\right)$.
 
 __Squares modulo $p^n$, $p$ odd.__ By {{ref:oddlift}}, $m\not\equiv0$ is a square exactly when $v_p(m)=2t$ is even and the unit part is a residue modulo $p$. There are $(p-1)p^{n-2t-1}$ residues with $v_p(m)=2t<n$, and half of them have a residue as unit part. So
@@ -614,7 +625,7 @@ __The limit.__ For $p=3$ and $p=5$ the limits are $\frac38$ and $\frac5{12}$, an
       kind: "checkpoint",
       answer: "2",
       q: String.raw`Reduce $3,6,9,12,15,18$ modulo $13$ to signed residues between $-6$ and $6$. How many are negative?`,
-      solution: String.raw`They are $3,6,-4,-1,2,5$: $\boxed{2}$ negative. So $\left(\frac3{13}\right)=(-1)^2=1$ by {{ref:gauss}}; indeed $4^2=16\equiv3$.`
+      solution: String.raw`$9\equiv-4$, $12\equiv-1$, $15\equiv2$ and $18\equiv5$, so the signed residues are $3,6,-4,-1,2,5$: $\boxed{2}$ negative. Their absolute values $3,6,4,1,2,5$ are $1,\dots,6$ in some order.`
     },
     "e-103": {
       kind: "example",
@@ -661,10 +672,10 @@ __The primes.__ $3,19,29,31,37,47,53,59,83$, with sum $\boxed{361}$.`
       kind: "practice",
       slug: "2020-smt-discrete-10",
       answer: "30277",
-      hints: [String.raw`Every odd prime factor of $n=m^2+1$ has $-1$ as a residue ({{ref:supp}}). Show that the least prime factor is $13$, $17$ or $29$ when $m\le174$.`],
+      hints: [String.raw`Which primes can divide a number of the form $m^2+1$? Once one value of $n$ is found, how large can the least of the three primes be in a smaller $n$?`],
       solution: String.raw`__Parity.__ If $m$ is odd, $n=m^2+1$ is even, but its least prime factor has two digits. So $m$ is even.
 
-__Which primes.__ A prime $p\mid m^2+1$ has $m^2\equiv-1$, so $p\equiv1\pmod4$ by {{ref:supp}}. So $p_1,p_2,p_3$ come from $13,17,29,37,41,\dots$ and $n\ge13\cdot17\cdot29=6409$, which gives $m\ge82$.
+__Which primes.__ A prime $p\mid m^2+1$ has $m^2\equiv-1$, so $p\equiv1\pmod4$ by {{ref:supp}}. So $p_1,p_2,p_3$ come from $13,17,29,37,41,\dots$ and $n\ge13\cdot17\cdot29=6409$, which gives $m\ge81$, so $m\ge82$ as $m$ is even.
 
 __A witness and a bound.__ $m=174$ works: $174^2+1=30277=13\cdot17\cdot137$. For $m\le174$, $p_1^3<n\le30277$ forces $p_1<32$, so $p_1\in\{13,17,29\}$. Also $5\nmid n$, so $m\not\equiv\pm2\pmod5$.
 
@@ -800,7 +811,7 @@ __Remainder.__ $n^2-1\equiv64-1=\boxed{63}\pmod{1000}$.`
       title: "The circle modulo $2023$",
       answer: "2176",
       problem: String.raw`How many pairs $(x,y)$ of residues modulo $2023=7\cdot17^2$ satisfy $x^2+y^2\equiv1\pmod{2023}$?`,
-      hints: [String.raw`Count modulo $7$ and modulo $17$ with {{ref:conic}}. Then show that every solution modulo $17$ has exactly $17$ lifts to a solution modulo $17^2$.`],
+      hints: [String.raw`How many solutions are there modulo $7$, and modulo $17$? Then: how many solutions modulo $17^2$ lie above one solution modulo $17$?`],
       solution: String.raw`__Modulo $7$ and $17$.__ By {{ref:conic}}, there are $7-\left(\frac{-1}7\right)=8$ solutions modulo $7$ and $17-\left(\frac{-1}{17}\right)=16$ modulo $17$.
 
 __Lifting a point.__ Let $(x,y)$ solve the congruence modulo $17$; then $x$ and $y$ are not both $\equiv0$. The lifts modulo $289$ are $(x+17s,y+17t)$ with $0\le s,t<17$, and
@@ -809,20 +820,20 @@ So the lift is a solution exactly when $2(xs+yt)\equiv-\frac{x^2+y^2-1}{17}\pmod
 
 __Total.__ $8\cdot272=\boxed{2176}$.
 
-The lifting is the two-variable form of N3.3's rule: a point where the gradient $(2x,2y)$ is not zero lifts to exactly $p$ points at each step.`
+The lifting is the two-variable form of the rule of N3.3.6: a point where the coefficients $2x,2y$ of the linear congruence are not both $0$ modulo $p$ lifts to exactly $p$ points at each step.`
     },
     "h-pumac18": {
       kind: "practice",
       slug: "2018-pumac-division-a-number-theory-6",
       answer: "70",
-      hints: [String.raw`$1-2n^2+n^4=\left(n^2-1\right)^2$, and $1-n^2+n^4=\left(n^2-1\right)^2+n^2$ factors modulo $101$ because $-1\equiv10^2$. For the product of $u^2-d$ over all residues $u$, use part 4 of {{ref:char}}.`],
+      hints: [String.raw`One of the two factors is a perfect square. Is the other one a difference of two squares modulo $101$?`],
       solution: String.raw`__The square factor.__ $\prod_{n=2}^{99}\left(n^2-1\right)=\prod(n-1)\cdot\prod(n+1)=98!\cdot\frac{100!}2$. By Wilson, $100!\equiv-1$ and $98!\equiv\frac{-1}{99\cdot100}=\frac{-1}{(-2)(-1)}=-\frac12$. So the product is $\frac14$, and its square is $\frac1{16}$.
 
 __The other factor.__ Since $10^2\equiv-1\pmod{101}$,
 $$\begin{aligned}n^4-n^2+1&=\left(n^2-1\right)^2+n^2\\&\equiv\left(n^2-10n-1\right)\left(n^2+10n-1\right).\end{aligned}$$
 At $n=0,\pm1$ the left side is $1$, so the product over $2\le n\le99$ equals the product over all residues. And $n^2\pm10n-1=(n\pm5)^2-26$, so each factor contributes $P=\prod_u\left(u^2-26\right)$ over all residues $u$.
 
-__$26$ is a non-residue.__ $\left(\frac{26}{101}\right)=\left(\frac2{101}\right)\left(\frac{13}{101}\right)$. Here $101\equiv5\pmod8$, so the first factor is $-1$, and $\left(\frac{13}{101}\right)=\left(\frac{101}{13}\right)=\left(\frac{10}{13}\right)=\left(\frac2{13}\right)\left(\frac5{13}\right)=(-1)\left(\frac35\right)=1$.
+__$26$ is a non-residue.__ $\left(\frac{26}{101}\right)=\left(\frac2{101}\right)\left(\frac{13}{101}\right)$. Here $101\equiv5\pmod8$, so the first factor is $-1$, and $\left(\frac{13}{101}\right)=\left(\frac{101}{13}\right)=\left(\frac{10}{13}\right)=\left(\frac2{13}\right)\left(\frac5{13}\right)=(-1)\left(\frac{13}5\right)=(-1)\left(\frac35\right)=1$.
 
 __The product over $u$.__ For a non-residue $d$, the term $u=0$ is $-d$, and the nonzero $u$ give each residue $s$ twice as $u^2$. By part 4 of {{ref:char}}, $\prod_s(X-s)=X^{50}-1$, so $\prod_s(d-s)=d^{50}-1=-2$ by Euler's criterion, and $\prod_s(s-d)=-2$ as well. So
 $$\begin{aligned}P&=-d\cdot(-2)^2=-4d\\&=-104\equiv-3\pmod{101}.\end{aligned}$$
@@ -833,10 +844,12 @@ __Total.__ $\frac1{16}\cdot P^2=\frac9{16}$. Since $16\cdot19=304\equiv1$, this 
       kind: "practice",
       slug: "2017-hmmt-february-algebra-and-number-theory-10",
       answer: "12066",
-      hints: [String.raw`Follow the squaring map $x\mapsto x^2$ on the residues modulo $17$: $0$ and $1$ are fixed, and every other residue reaches $1$ after at most four squarings. Build $f$ outward from $1$, one level at a time, counting the choices with a table.`],
+      hints: [String.raw`What does repeated squaring do to the residues modulo $17$? Which residues are fixed, and where do the others end up?`],
       solution: String.raw`__The condition.__ Let $g(y)=y^2+15\equiv y^2-2\pmod{17}$. Since $f$ has period $17$, it is a function on residues, and the condition is $f\left(x^2\right)=g(f(x))$ for every residue $x$.
 
-__The squaring map.__ Modulo $17$, $0$ and $1$ are fixed, $-1\mapsto1$, $\pm4\mapsto-1$, $\pm2\mapsto4$, $\pm8\mapsto-4$, and the eight non-residues $\pm3,\pm5,\pm6,\pm7$ map to $\pm8,\pm2$ ($3^2\equiv-8$, $5^2\equiv8$, $6^2\equiv2$, $7^2\equiv-2$). So the units form a tree: $1$, then $-1$, then $\pm4$, then $\pm2,\pm8$, then the non-residues. Each node at levels $1,2,3$ has two children, its square roots, and the non-residues at level $4$ have none.
+__The squaring map.__ Modulo $17$, $0$ and $1$ are fixed, $-1\mapsto1$, $\pm4\mapsto-1$, $\pm2\mapsto4$, $\pm8\mapsto-4$, and the eight non-residues $\pm3,\pm5,\pm6,\pm7$ map to $\pm8,\pm2$ ($3^2\equiv-8$, $5^2\equiv8$, $6^2\equiv2$, $7^2\equiv-2$). So the units form a tree ({{ref:fig:squaring}}): $1$, then $-1$, then $\pm4$, then $\pm2,\pm8$, then the non-residues. Each node at levels $1,2,3$ has two children, its square roots, and the non-residues at level $4$ have none.
+
+{{fig:squaring}}
 
 __Fixed points.__ $f(0)=g(f(0))$ means $c=c^2-2$, so $f(0)\in\{2,-1\}$: $2$ choices. The same holds for $f(1)$.
 
@@ -853,10 +866,10 @@ __The root.__ The node $1$ has the single child $-1$. If $f(1)=2$, then $f(-1)=\
       kind: "practice",
       slug: "2015-hmmt-february-algebra-8",
       answer: "225",
-      hints: [String.raw`Reduce $f$ modulo $x^2+1$ to $c+dx$. Then $(c+dx)^2\equiv(c^2-d^2)+2cd\,x$, so the condition is $b\equiv c^2-d^2$ and $a\equiv2cd\pmod{35}$. Split $35=5\cdot7$.`, String.raw`Modulo $7$, the numbers $c+di$ with $i^2=-1$ form a field with $49$ elements, because $-1$ is a non-residue. Modulo $5$, $i\equiv2$, and $c+di$ splits into the two numbers $c+2d$ and $c-2d$.`],
+      hints: [String.raw`What is the remainder of $f(x)^2$ on division by $x^2+1$, in terms of the remainder of $f(x)$? And $35$ is not prime.`, String.raw`Is $-1$ a square modulo $7$? Modulo $5$? What does the answer say about numbers $c+di$ with $i^2=-1$?`],
       solution: String.raw`__Reduce.__ Every $f$ is $\equiv c+dx$ modulo $x^2+1$, and $(c+dx)^2\equiv\left(c^2-d^2\right)+2cd\,x$. So $(a,b)$ qualifies exactly when $b\equiv c^2-d^2$ and $a\equiv2cd\pmod{35}$ for some $c,d$. The pairs $(a,b)$ run over all residues modulo $35$, so by the Chinese remainder theorem the count is the product of the counts modulo $5$ and modulo $7$.
 
-__Modulo $7$.__ Multiply pairs as $c+di$ with $i^2=-1$: $(c+di)(c'+d'i)=(cc'-dd')+(cd'+c'd)i$. Since $(c+di)(c-di)=c^2+d^2$ and $-1$ is a non-residue modulo $7$ ({{ref:supp}}), $c^2+d^2\not\equiv0$ unless $c\equiv d\equiv0$; so every nonzero element has an inverse, and the $49$ elements form a field. The qualifying pairs are its squares $b+ai$. In a field of odd order, $z^2=w^2$ means $(z-w)(z+w)=0$, so $z=\pm w$, and squaring is two-to-one on the $48$ nonzero elements. That gives $24$ nonzero squares and $0$: $25$ pairs.
+__Modulo $7$.__ Multiply pairs as $c+di$ with $i^2=-1$: $(c+di)(c'+d'i)=(cc'-dd')+(cd'+c'd)i$. Since $(c+di)(c-di)=c^2+d^2$ and $-1$ is a non-residue modulo $7$ ({{ref:supp}}), $c^2+d^2\not\equiv0$ unless $c\equiv d\equiv0$; so every nonzero element has an inverse, $(c-di)/(c^2+d^2)$, and a product of nonzero elements is nonzero. (A number system with this property, like the residues modulo a prime, is called a __field__.) The qualifying pairs are the squares $b+ai$ of these $49$ elements. If $z^2=w^2$, then $(z-w)(z+w)=0$, so $z=\pm w$; and $z\ne-z$ for $z\ne0$, since $2$ is a unit. So squaring is two-to-one on the $48$ nonzero elements. That gives $24$ nonzero squares and $0$: $25$ pairs.
 
 __Modulo $5$.__ Put $u=c+2d$ and $v=c-2d$; since $2^2\equiv-1$, $u^2=c^2-d^2+4cd$ and $v^2=c^2-d^2-4cd$. So $b+2a\equiv u^2$ and $b-2a\equiv v^2$. The maps $(c,d)\mapsto(u,v)$ and $(a,b)\mapsto(b+2a,b-2a)$ are invertible modulo $5$, so the qualifying pairs correspond to pairs of squares $(u^2,v^2)$: $3\cdot3=9$.
 
@@ -866,7 +879,7 @@ __Total.__ $25\cdot9=\boxed{225}$.`
       kind: "practice",
       slug: "2024-hmmt-february-algebra-and-number-theory-10",
       answer: "693",
-      hints: [String.raw`$x^4+16x^2+n=\left(x^2+8\right)^2-(64-n)$, and if $n=s^2$ it is also $\left(x^2+s\right)^2-(2s-16)x^2$ and $\left(x^2-s\right)^2-(-2s-16)x^2$. Note $(2s-16)(-2s-16)=4(64-s^2)$.`, String.raw`If $p$ is an odd prime with $p\nmid n(64-n)$, try to write the polynomial as a product of two quadratics modulo $p$. Show that this, or a root, forces $n$ or $64-n$ to be a residue.`],
+      hints: [String.raw`In how many ways can $x^4+16x^2+n$ be written as a difference of two squares of polynomials? Some of the ways need $n$ to be a perfect square.`, String.raw`For an $n$ that is not splitty, some prime $p$ must show it. What would $n$ and $64-n$ have to be modulo that prime?`],
       solution: String.raw`Write $F(x)=x^4+16x^2+n$. A difference of two squares factors, and $F$ is one in three ways:
 $$\begin{aligned}F&=\left(x^2+8\right)^2-(64-n)\\&=\left(x^2+s\right)^2-(2s-16)x^2\\&=\left(x^2-s\right)^2-(-2s-16)x^2,\end{aligned}$$
 the last two when $n\equiv s^2$.
