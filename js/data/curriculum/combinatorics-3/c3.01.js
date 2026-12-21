@@ -456,7 +456,7 @@ $$f(k)=k!-\sum_{j<k}f(j)\,(k-j)!,$$
 so $f(1)=1$, $f(2)=2-1=1$, $f(3)=6-2-1=3$, $f(4)=24-6-2-3=13$ and $f(5)=120-24-6-6-13=71$.
 
 __The count.__ By part 1 of {{ref:firstfail}},
-$$720-\left(1\cdot120+1\cdot24+3\cdot6+13\cdot2+71\cdot1\right)=720-259=\boxed{461}.$$
+$$\begin{aligned}&720-\left(1\cdot120+1\cdot24+3\cdot6+13\cdot2+71\cdot1\right)\\&\quad=720-259=\boxed{461}.\end{aligned}$$
 The permutations counted are those with no initial block at all, so $461=f(6)$, which the recursion gives too.`
     },
     "c-overcount": {
@@ -578,7 +578,7 @@ The answer is $560-44=516$, $\boxed{\text{(D)}}$. The outer-pair count is the on
       slug: "2017-aime-i-1",
       answer: "390",
       solution: String.raw`The only collinear triples are those inside one side ({{ref:fig:sides}}): side $AB$ carries $5$ points, $BC$ carries $6$ and $CA$ carries $7$. So the count is
-$$\binom{15}3-\binom53-\binom63-\binom73=455-10-20-35=\boxed{390}.$$`
+$$\begin{aligned}&\binom{15}3-\binom53-\binom63-\binom73\\&\quad=455-10-20-35=\boxed{390}.\end{aligned}$$`
     },
     "p-amc17": {
       kind: "practice",
@@ -796,7 +796,7 @@ __The complement.__ None of the cycles is divisible by $7$ exactly when all thre
 __Propagation on a cycle.__ On a cycle of even length at least $4$, once one segment is chosen the neighbouring vertices are forced in turn (part 1 of {{ref:forced}}), so there are exactly $2$ perfect matchings. A cycle of odd length has none. For $k=12$ each vertex has one opposite vertex, and there is $1$ way.
 
 __The sum.__ For $k=1,\dots,11$ the counts $2^g$ (or $0$ when $24/g$ is odd) are $2,4,8,16,2,64,2,0,8,4,2$, and $k=12$ adds $1$:
-$$2+4+8+16+2+64+2+0+8+4+2+1=\boxed{113}.$$`
+$$\begin{aligned}&2+4+8+16+2+64+2+0+8+4+2+1\\&\quad=\boxed{113}.\end{aligned}$$`
     },
     "h-hmmt19": {
       kind: "practice",

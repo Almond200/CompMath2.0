@@ -21,10 +21,13 @@ Count the solutions of $x_1+\cdots+x_n=N$ in integers with $0\le x_i\le c_i$. In
 
 :::theorem caps | Caps of several sizes | one term for each number of violations in each group of equal caps
 1. The number of solutions of $x_1+\cdots+x_n=N$ with $0\le x_i\le c_i$ is
+
 $$\sum_{J\subseteq\{1,\dots,n\}}(-1)^{|J|}\binom{N-\sum_{i\in J}(c_i+1)+n-1}{n-1},$$
 where $\binom{M}{n-1}=0$ for $M<n-1$.
+
 2. If the caps take the values $d_1,\dots,d_r$, with $m_t$ variables of cap $d_t$, the sum is
-$$\sum_{j_1,\dots,j_r}(-1)^{j_1+\cdots+j_r}\binom{m_1}{j_1}\cdots\binom{m_r}{j_r}\binom{N-\sum_tj_t(d_t+1)+n-1}{n-1}.$$
+
+$$\begin{aligned}&\sum_{j_1,\dots,j_r}(-1)^{j_1+\cdots+j_r}\binom{m_1}{j_1}\cdots\binom{m_r}{j_r}\\&\qquad\cdot\binom{N-\sum_tj_t(d_t+1)+n-1}{n-1}.\end{aligned}$$
 :::
 
 __Proof.__ 1. For a set $J$, the solutions with $x_i\ge c_i+1$ for all $i\in J$ correspond, by subtracting $c_i+1$ from each such $x_i$, to the nonnegative solutions of a sum $N-\sum_J(c_i+1)$, of which there are $\binom{N-\sum_J(c_i+1)+n-1}{n-1}$ (C2.7.1). Inclusion and exclusion over these events (C2.2.3) gives the formula.
@@ -93,7 +96,7 @@ A walk of $n$ steps $\pm1$ starts at $a$ and must stay strictly between $0$ and 
 
 :::theorem images | Walks between two walls | alternate images at $a+2km$ (plus) and $-a+2km$ (minus)
 For $0<a,b<m$, the number of walks of $n$ steps $\pm1$ from $a$ to $b$ that stay in $1,\dots,m-1$ is
-$$W_n(a,b)=\sum_{k\in\mathbb Z}\Bigl(N_n(b-a-2km)-N_n(b+a-2km)\Bigr).$$
+$$\begin{aligned}W_n(a,b)=\sum_{k\in\mathbb Z}\Bigl(&N_n(b-a-2km)\\&-N_n(b+a-2km)\Bigr).\end{aligned}$$
 Only finitely many terms are nonzero: those with $|2km\pm a-b|\le n$.
 :::
 
@@ -272,7 +275,7 @@ __The terms.__ $(j,l)=(0,0)$: $\binom{15}3=455$. $(1,0)$: $-2\binom{11}3=-330$. 
       answer: "12",
       problem: String.raw`Among the solutions of $x_1+x_2+x_3+x_4=12$ with $0\le x_i\le4$, how many have exactly one $x_i$ equal to $4$?`,
       solution: String.raw`__Marked counts.__ Let $f(m,t)$ be the number of solutions of a sum $t$ in $m$ variables between $0$ and $4$. Then $f(3,8)=\binom{10}2-3\binom52=15$, $f(2,4)=5$ and $f(1,0)=1$. Setting a chosen set of $j$ variables equal to $4$ and letting the others be anything allowed gives
-$$S_1=4f(3,8)=60,\quad S_2=6f(2,4)=30,\quad S_3=4f(1,0)=4,\quad S_4=0.$$
+$$\begin{aligned}S_1&=4f(3,8)=60,&S_2&=6f(2,4)=30,\\S_3&=4f(1,0)=4,&S_4&=0.\end{aligned}$$
 
 __Inversion.__ By C3.2.1, the number with exactly one variable at $4$ is
 $$S_1-2S_2+3S_3-4S_4=60-60+12-0=\boxed{12}.$$
@@ -284,7 +287,7 @@ Directly: one variable is $4$ and the other three, each at most $3$, sum to $8$;
       answer: "651",
       problem: String.raw`Five ordinary dice are rolled. In how many of the $6^5$ outcomes is the total $20$?`,
       solution: String.raw`Write each die as $1+x_i$ with $0\le x_i\le5$: then $\sum x_i=15$. By {{ref:caps}} with five caps of $5$,
-$$\binom{19}4-5\binom{13}4+10\binom74=3876-3575+350=\boxed{651}.$$`
+$$\begin{aligned}&\binom{19}4-5\binom{13}4+10\binom74\\&\quad=3876-3575+350=\boxed{651}.\end{aligned}$$`
     },
     "p-aime98": {
       kind: "practice",
@@ -313,9 +316,9 @@ __By the middle digit.__ For $e=13-2t$ the first half has sum $t$ in $h\ge0$ dig
       problem: String.raw`How many partitions of $6$ have at most $3$ parts, each at most $3$? Find the whole area polynomial $G_{3,3}(q)$.`,
       solution: String.raw`__The recursion.__ By {{ref:box}}, part 1, starting from $G_{a,1}=1+q+\cdots+q^a$:
 $$G_{2,2}=G_{2,1}+q^2G_{1,2}=1+q+2q^2+q^3+q^4,$$
-$$G_{2,3}=G_{2,2}+q^3G_{1,3}=1+q+2q^2+2q^3+2q^4+q^5+q^6,$$
+$$\begin{aligned}G_{2,3}&=G_{2,2}+q^3G_{1,3}\\&=1+q+2q^2+2q^3+2q^4+q^5+q^6,\end{aligned}$$
 and with $G_{3,2}=G_{2,3}$ (transpose the partitions),
-$$G_{3,3}=G_{3,2}+q^3G_{2,3}=1+q+2q^2+3q^3+3q^4+3q^5+3q^6+2q^7+q^8+q^9.$$
+$$\begin{aligned}G_{3,3}&=G_{3,2}+q^3G_{2,3}\\&=1+q+2q^2+3q^3+3q^4+3q^5\\&\quad+3q^6+2q^7+q^8+q^9.\end{aligned}$$
 
 __The answer.__ The coefficient of $q^6$ is $\boxed3$: the partitions $3+3$, $3+2+1$ and $2+2+2$ ({{ref:fig:box}}). The coefficients add up to $20=\binom63$ and read the same backwards, as part 2 says.`
     },
@@ -386,7 +389,7 @@ The two images at distance $12$ add back the two walks of {{ref:c-open}}.`
       solution: String.raw`__The gaps.__ Mark the six freshmen with handouts. A freshman without one can read a neighbour's exactly when the run of freshmen without handouts containing them has length at most $2$. So the condition is that each of the six gaps between consecutive handouts, around the circle, has size $0$, $1$ or $2$ ({{ref:fig:handouts}}).
 
 __Mark and compose.__ Count pairs (distribution, marked freshman with a handout). Put the mark on any of the $15$ seats; reading the gaps clockwise from it gives $h_1+\cdots+h_6=9$ with $0\le h_i\le2$, which by {{ref:caps}} has
-$$\binom{14}5-6\binom{11}5+15\binom85-20\binom55=2002-2772+840-20=50$$
+$$\begin{aligned}&\binom{14}5-6\binom{11}5+15\binom85-20\binom55\\&\quad=2002-2772+840-20=50\end{aligned}$$
 solutions.
 
 __Divide by the marks.__ Each distribution has six marks, so the count is $\frac{15\cdot50}6=\boxed{125}$.`
@@ -588,7 +591,7 @@ $$184756-2\cdot38760+2\cdot190=\boxed{107616}.$$`
       slug: "2009-hmmt-february-combinatorics-9",
       answer: "2448",
       hints: [String.raw`$2009=7^2\cdot41$. What does the condition say about the exponent of each prime, square by square? A monotone array of $0$'s and $1$'s is one lattice path; what is an array with values $0$, $1$, $2$?`],
-      solution: String.raw`__One prime at a time.__ Divisibility to the right and below means that the exponent of $7$, and separately that of $41$, does not decrease along rows and down columns. The exponent arrays are independent, so the answer is a product.
+      solution: String.raw`__One prime at a time.__ Divisibility to the right and below ({{ref:fig:grid33}}) means that the exponent of $7$, and separately that of $41$, does not decrease along rows and down columns. The exponent arrays are independent, so the answer is a product.
 
 __The prime $41$.__ A monotone array of $0$'s and $1$'s in the $3\times3$ grid is determined by the boundary between the $0$'s and the $1$'s, a lattice path: $\binom63=20$ arrays. The corners must be $0$ and $1$, which rules out the all-$0$ and all-$1$ arrays: $18$.
 
@@ -616,7 +619,7 @@ $$N=\sum_{k=1}^5\binom4{k-1}^3=1+64+216+64+1=\boxed{346}.$$`
       solution: String.raw`__The gaps.__ A $992$-element subset of $\{1,\dots,1984\}$ leaves $992$ numbers out. Let $g_0$ be the number of them before the first element, $g_i$ the number between the $i$-th and $(i+1)$-th elements ($1\le i\le991$), and $g_{992}$ the number after the last. Exactly one pair differs by $1$, so exactly one internal gap $g_z$ is $0$ and the other $990$ are at least $1$. That uses $990$ of the $992$ numbers left out; the other two add $1$ to the gaps $e_1\le e_2$, chosen from $0,\dots,992$ other than $z$.
 
 __The sum.__ The $j$-th element is $j+g_0+\cdots+g_{j-1}$, so a gap $g_i$ adds $992-i$ to the sum. With all internal gaps $1$ except $g_z=0$ and the two extra numbers at $e_1,e_2$, the sum is
-$$\frac{992\cdot993}2+\frac{991\cdot992}2-(992-z)+(992-e_1)+(992-e_2).$$
+$$\begin{aligned}&\frac{992\cdot993}2+\frac{991\cdot992}2\\&\quad-(992-z)+(992-e_1)+(992-e_2).\end{aligned}$$
 Setting this equal to $\frac12\cdot\frac{1984\cdot1985}2=984560$ gives $e_1+e_2=z+496$.
 
 __Which $n$.__ The adjacent pair is $n,n+1$ with $n=2z-1+c$, where $c$ is the number of $e_1,e_2$ below $z$. Both can be below $z$ only if $z+496\le2z-2$, that is $z\ge498$; neither only if $z+496\ge2z+2$, that is $z\le494$; and exactly one is always possible (for example $e_1=0$, $e_2=z+496$ when $z\le496$, and $e_1=495$, $e_2=z+1$ when $z\ge497$). So $n$ takes every value from $1$ to $988$ (from $z\le494$), the values $990,992,994$ (from $z=495,496,497$), and every value from $996$ to $1983$. The missing values are $989$, $991$, $993$ and $995$, and

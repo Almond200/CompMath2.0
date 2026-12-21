@@ -227,7 +227,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Combinatorics & Probability III — Advanced Combinatorial Problem Solving
 
-[Volume file](books/combinatorics-3/README.md) · 11 chapters · 65 concept sections · **Being written by Claude from 2026-12-20 (Batch 27, [plan](batches/B27-combinatorics-iii.md)): C3.1 to C3.4 written. Preview only.**
+[Volume file](books/combinatorics-3/README.md) · 11 chapters · 65 concept sections · **Being written by Claude from 2026-12-20 (Batch 27, [plan](batches/B27-combinatorics-iii.md)): C3.1 to C3.5 written. Preview only.**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
@@ -235,7 +235,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 | [C3.2](books/combinatorics-3/C3.02-advanced-inclusion-exclusion-and-restricted-permutations.md) | Advanced Inclusion–Exclusion and Restricted Permutations | Proposed | 5 | S4 | [Packet](packets/C3.2.md) · Written and checked in preview (2026-12-20); 18 archive problems (a thin pool, more of our own), every key recomputed, none changed; 12 figures; 1 extension (Optional). |
 | [C3.3](books/combinatorics-3/C3.03-bijections-double-counting-and-combinatorial-identities.md) | Bijections, Double Counting and Combinatorial Identities | Proposed | 5 | S4 | [Packet](packets/C3.3.md) · Written and checked in preview (2026-12-20); 21 archive problems (a thin pool for ballots, more of our own), every key recomputed, none changed; 8 figures. |
 | [C3.4](books/combinatorics-3/C3.04-restricted-distributions-partitions-and-lattice-paths.md) | Restricted Distributions, Partitions and Lattice Paths | Proposed | 6 | S4 | [Packet](packets/C3.4.md) · Written and checked in preview (2026-12-20); 20 archive problems (none with two walls, so Section 3 is our own), every key recomputed, none changed; 7 figures. |
-| [C3.5](books/combinatorics-3/C3.05-advanced-recurrences-state-models-and-transfer-matrices.md) | Advanced Recurrences, State Models and Transfer Matrices | Proposed | 7 | S0 | 1 second-pass extension; Audit refinement 8 |
+| [C3.5](books/combinatorics-3/C3.05-advanced-recurrences-state-models-and-transfer-matrices.md) | Advanced Recurrences, State Models and Transfer Matrices | Proposed | 7 | S4 | [Packet](packets/C3.5.md) · Written and checked in preview (2026-12-21); 17 archive problems, every key recomputed, none changed; Section 6 is the optional second pass; 2 figures. |
 | [C3.6](books/combinatorics-3/C3.06-advanced-generating-functions-and-coefficient-methods.md) | Advanced Generating Functions and Coefficient Methods | Proposed | 5 | S0 | Audit refinement 7 |
 | [C3.7](books/combinatorics-3/C3.07-symmetry-burnsides-lemma-and-counting-up-to-equivalence.md) | Symmetry, Burnside’s Lemma and Counting up to Equivalence | Proposed | 5 | S0 |  |
 | [C3.8](books/combinatorics-3/C3.08-advanced-graph-based-counting-and-discrete-structures.md) | Advanced Graph-Based Counting and Discrete Structures | Proposed | 6 | S2 (part) | Audit refinement 8; Pilot D (C3.8.5, C2.4.6) written |
