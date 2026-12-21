@@ -1,605 +1,724 @@
-// A3.2 · Advanced Systems of Equations — see curriculum/packets/A3.2.md
+// Algebra III · curriculum/packets/A3.2.md and tools/curriculum/verify/a3_02.py
 window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
 window.MATH_CURRICULUM["algebra-3/A3.2"] = {
   title: "Advanced Systems of Equations",
-  opening: { body: String.raw`A lock accepts three real numbers in order. It records their sum, the sum of their three pairwise products and their product. Its record reads $7,14,8$. One possible combination is $(1,2,4)$. Before solving any equations, write down a second combination. How many can you find? How would you convince someone that your list was complete?
+  opening: {
+    body: String.raw`Algebra II wrote a polynomial's coefficients in terms of its roots and back (A2.13.1), and Chapter A3.1 counted how many inputs lie above each value of a substitution. A system of equations asks the same two questions with several unknowns at once: which combination of the unknowns do the equations control, and which ordered solutions does each value of that combination give back?
 
-Now the maker adds one more measurement,
-$$C=x^2y+y^2z+z^2x.$$
-It treats each position in the same way, multiplying its square by the next entry and returning to the beginning after the third.
+Start with two triples made of the same three numbers.
 
-{{item:c1}}
+{{item:c-open}}
 
-Does the extra measurement identify the original combination? Test a rotation and an interchange separately. We shall come back to the lock twice. First we shall recover the entries. Then we shall decide exactly how much the fourth measurement tells us about their order.
+{{item:c-open2}}
 
-Systems of equations often contain more information than a question needs. Eliminating a variable can save considerable work, provided we know what information disappears along with it.
+The triples $(1,2,4)$ and $(1,4,2)$ have the same sum $7$, the same sum of products $1\cdot2+2\cdot4+4\cdot1=14$ and the same product $8$. Every expression that treats the three letters alike, such as $x^2+y^2+z^2$ or $x^3+y^3+z^3$, takes the same value on both. The cyclic sum $x^2y+y^2z+z^2x$ does not: it sees the cyclic order of the three numbers, and the two cyclic orders of $1,2,4$ give $34$ and $40$.
 
-### What you need
-
-Use A3.1.5 on information lost in substitution and A2.13.1 on symmetric functions.` },
-  sections: {
-    "A3.2.1": { body: String.raw`A2.13.1 read symmetric expressions from coefficients. Run that argument backwards. If we were handed the three entries, the polynomial with those roots would be
-$$(T-x)(T-y)(T-z)=T^3-sT^2+pT-r,$$
-where $s=x+y+z$, $p=xy+yz+zx$ and $r=xyz$. Each of these coefficients is already on the lock's record. What can change when we choose a different combination?
-
-{{item:e1}}
-
-__Why the list is complete.__ Every solution supplies a factorization of the very same monic polynomial. Unique factorization fixes the roots including their multiplicities. Conversely every ordering of those roots works by expanding the product. This converse matters. Checking that each entry is a root would also allow $(1,1,1)$ in the opening example.
-
-{{item:orders}}
-
-Three different real roots give $3!=6$ orders. With one repeated pair the position of the singleton determines the order. With a triple root there is only one. A nonreal root leaves no real triple at all.
-
-{{item:e2}}
-
-__A preliminary test.__ We can sometimes reject a record before looking for roots. Expand the following identity:
-$$2(s^2-3p)=(x-y)^2+(y-z)^2+(z-x)^2.$$
-For real entries $s^2\ge3p$, and equality forces all three entries to equal $s/3$. In that case $r$ is forced too. The test can save a cubic factorization, although passing it alone proves little. For example $T^3-1$ passes with equality and has only one real root.
-
-{{item:complete}}
-
-### Practice
-
-{{item:p1}}
-
-{{item:p2}}
-
-{{item:reconstruct}}
-
-{{item:ages}}` },
-    "A3.2.2": { body: String.raw`Return to $C$. A rotation of $(x,y,z)$ merely changes the order of its three terms. A swap gives
-$$D=xy^2+yz^2+zx^2.$$
-These are all the possibilities, since the three rotations of a list and the three rotations of its reversal account for all six permutations.
-
-{{item:rotate}}
-
-Adding $C$ and $D$ collects all six terms of the form $x^2y$ with different variables. They occur in $sp$ along with three copies of $xyz$. Subtracting looks less promising until we try $x=y$. The difference vanishes. The same holds for $y=z$ and $x=z$.
-
-:::theorem order | The two cyclic values | cyclic sum
-$$\begin{aligned}C+D&=sp-3r,\\C-D&=(x-y)(y-z)(x-z).\end{aligned}$$
-:::
-
-__Proof of the second identity.__ Group by powers of $x$. The difference is
-$$(y-z)x^2-(y^2-z^2)x+yz(y-z).$$
-Removing $y-z$ leaves $x^2-(y+z)x+yz=(x-y)(x-z)$. Check the sign on $(1,2,4)$. We get $(-1)(-2)(-3)=-6$, agreeing with $34-40$. Reversing the order in just one factor would have exchanged the answers. $\square$
-
-{{item:e3}}
-
-__If the roots are awkward.__ The square $d=(C-D)^2$ is symmetric. Once we know $d$ we have both possible values $(sp-3r\pm\sqrt d)/2$. We can even compute $d$ without solving the cubic. Let $H(T)=3T^2-2sT+p$. Substitution gives $H(x)=(x-y)(x-z)$. Multiplying its three versions gives $-d$, since three pairs of differences have opposite signs.
-
-{{item:gap}}
-
-The orientations coincide exactly when at least two entries agree. The converse direction is useful for ruling out a proposed record.
-
-{{item:e4}}
-
-### Practice
-
-{{item:p3}}
-
-{{item:p4}}
-
-{{item:orient}}
-
-{{item:fractions}}` },
-    "A3.2.3": { body: String.raw`The equations $2^x+2^y=6$ and $x+y=3$ have different appearances. One involves a sum of powers and the other tells us their product. This is a good reason to name both powers at once.
-
-{{item:e5}}
-
-Now keep the sum of the powers fixed at six and increase the sum of the exponents. A larger sum of exponents means a larger product. How far can it increase before the two exponents cease to exist?
-
-{{item:power}}
-
-__The exact image.__ Let $a>0$, $a\ne1$. The pairs $(S,P)=(a^x+a^y,a^{x+y})$ are exactly those satisfying
-$$S>0,\qquad P>0,\qquad S^2\ge4P.$$
-Indeed the powers are the roots of $T^2-ST+P=0$, so these inequalities are necessary. Conversely the discriminant supplies two real roots counting multiplicity. Their positive product puts them on the same side of zero, and their positive sum puts both above zero. Their logarithms to base $a$ recover the required exponents uniquely in either order. Equality gives one ordered pair. This works even when $0<a<1$. For $a=1$ every pair maps to $(2,1)$.
-
-__A rational substitution.__ With reciprocals the restriction changes from a sign to an excluded value. Keep every original denominator visible until the return step.
-
-{{item:recip}}
-
-{{item:e6}}
-
-A canceled equation may still exclude a point of every intermediate calculation. The preliminary question is whether a whole family of candidates lies outside the domain.
-
-### Practice
-
-{{item:p5}}
-
-{{item:p6}}
-
-{{item:cycle}}
-
-{{item:base}}` },
-    "A3.2.4": { body: String.raw`A substitution can lose solutions through division even when every original expression was a polynomial. Compare the two parts of the equation $(x-1)(y-1)=0$ in {{ref:fig:branch}}. If we keep only $y=1$, which point do we lose?
-
-{{fig:branch}}
-
-__Eliminate without choosing a sign.__ Fix $x$ for the moment. Suppose the first equation is $Q(y)=y^2+by+c=0$. Divide the second polynomial $G(y)$ by $Q$. Write $G=HQ+uy+v$, where $b,c,u,v$ may depend on $x$. At the roots $\alpha,\beta$ of $Q$ we only need the remainder. At least one of the two remainders must vanish. That is a condition on their product.
-
-:::theorem resultant | Quadratic elimination | resultant
-The equations $Q(y)=G(y)=0$ have a common complex root exactly when their __resultant__ $R=v^2-buv+cu^2$ vanishes.
-:::
-
-__Proof.__ The product $(u\alpha+v)(u\beta+v)$ equals $u^2\alpha\beta+uv(\alpha+\beta)+v^2$. Vieta gives $\alpha\beta=c$ and $\alpha+\beta=-b$. Hence the product is $R$. A product of complex numbers is zero exactly when at least one factor is zero. Because the remainder agrees with $G$ at both roots, this proves both implications, even when they coincide. $\square$
-
-{{item:e7}}
-
-__Return to real pairs.__ For real coefficients at a real zero of $R$ there are two cases.
-
-1. If $u\ne0$, the only candidate is $-v/u$. It works since $u^2Q(-v/u)=R$.
-2. If $u=0$, then $R=v^2=0$, so the entire remainder vanishes. Every root of $Q$ works over the complex numbers. Count the real ones by $b^2-4c$.
-
-{{item:c2}}
-
-{{item:reduce}}
-
-One step came even earlier. Making the quadratic monic divides by its leading coefficient. Set that coefficient equal to zero separately and read the original equations afresh. The degree may fall, or the whole equation may disappear.
-
-{{item:e8}}
-
-### Practice
-
-{{item:p7}}
-
-{{item:p8}}
-
-{{item:shared}}
-
-{{item:param}}` },
-    "A3.2.5": { body: String.raw`For $x^2+y^2=13$, $xy=6$ there are two sensible eliminations. Substitution $y=6/x$ is safe because the product is nonzero. It gives $x^4-13x^2+36=0$, and every permissible $x$ recovers its partner. But suppose the question asks only for the possible sums.
-
-{{item:e9}}
-
-__Eliminate onto the target.__ Put $S=x+y$ and $P=xy$. The equations become $S^2-2P=13$ and $P=6$. We have saved two degrees. In exchange, we must remember that the return equation $T^2-ST+P=0$ requires $S^2\ge4P$ for real entries. Neither approach is always shorter.
-
-{{item:feasible}}
-
-{{item:aime}}
-
-__What if the final equation says $0=0$?__ An identity after substitution says that the second equation imposes no further condition wherever that substitution is valid. It says nothing about the points discarded in producing it. The next system changes from inconsistent to an entire family as a parameter passes through one value.
-
-{{item:e10}}
-
-For $k=0$ it is worth writing the answer as the set of all $(t,t^2)$ with $t\ne1$. That last qualification is the only trace left of the original denominator. A count of projected roots alone could never recover it.
-
-### Practice
-
-{{item:p9}}
-
-{{item:p10}}
-
-{{item:integral}}
-
-{{item:complex}}` },
+So a system that fixes only the symmetric data of $(x,y,z)$ cannot decide a cyclic sum, and a system written in cyclic sums is not symmetric. This chapter makes both statements exact. It reconstructs ordered solutions from symmetric data (Section A3.2.1), finds the two possible values of a cyclic sum and the exceptional cases where they coincide (Section A3.2.2), treats exponential and rational systems whose substitutions have restricted ranges (Section A3.2.3), eliminates one unknown between two equations with a test that keeps track of every common root (Section A3.2.4), and finally eliminates toward the quantity the problem asks for instead of toward a coordinate (Section A3.2.5).`
   },
-  close: { body: String.raw`### What this chapter established
+  sections: {
+    "A3.2.1": {
+      body: String.raw`### From symmetric data to ordered solutions
 
-Knowing $s,p,r$ fixes the cubic and its multiset of roots. Reality, signs and order are separate questions. The opening lock accepts six orders before the extra measurement. A cyclic sum distinguishes the two orientations when all entries differ, leaving three rotations.
+For numbers $x$, $y$, $z$ write
+$$\begin{gathered}e_1=x+y+z,\qquad e_2=xy+yz+zx,\\ e_3=xyz,\end{gathered}$$
+the __elementary symmetric values__. By Vieta's formulas (A2.13.1), $x$, $y$, $z$ are the roots of $t^3-e_1t^2+e_2t-e_3$. That is the whole reason a symmetric system is solved in the $e_k$: knowing them is the same as knowing the triple up to order.
 
-For a quadratic and another polynomial, division reduces the second to a linear remainder. Its product over the two roots is a test for a common complex root. Only the return to the original equations counts the distinct real pairs.
+:::theorem triples | Triples from symmetric data | reconstruction of a triple
+Let $e_1$, $e_2$, $e_3$ be given numbers and let $f(t)=t^3-e_1t^2+e_2t-e_3$.
+1. The ordered triples of complex numbers with these elementary symmetric values are exactly the orderings of the roots of $f$, counted with multiplicity: $6$ triples if the roots are distinct, $3$ if exactly two are equal, $1$ if all three are equal.
+2. When the $e_k$ are real, there is a real triple exactly when all three roots of $f$ are real. Otherwise $f$ has one real root and a pair of complex conjugate roots.
 
+The same holds for two numbers with sum $s$ and product $p$: they are the roots of $t^2-st+p$, and they are real exactly when $s^2\ge4p$.
+:::
 
-### Signals to look for
+__Proof.__ If $(x,y,z)$ has these values, then $(t-x)(t-y)(t-z)=f(t)$, so $x$, $y$, $z$ are the roots of $f$ in some order. Conversely, any ordering of the roots expands back to $f$, so it has these values. Two orderings give the same triple exactly when they differ by swapping equal roots, which gives the counts $6$, $3$ and $1$. For part 2, a real cubic has a real root, and dividing by it leaves a real quadratic, whose roots are real or a conjugate pair.
 
-1. A sum of powers and a sum of exponents may be the sum and product of two positive numbers. Check their image before using logarithms.
-2. When a swap changes the target, subtract the swapped expression and look for factors that vanish at equal entries.
-3. A vanishing coefficient of the eliminated variable calls for substitution into the original equations. A repeated projected root can hide several partners or none.
-4. If only a statistic is requested, compare the degree of an equation for that statistic with the cost of reconstructing a coordinate.
+Part 2 matters because a system can have perfectly good symmetric values and still no real solution. A sign test on the coefficients cannot replace finding the roots.
 
+{{item:c-real}}
+
+The first Example hides the symmetric values behind coefficients.
+
+{{item:e-scaled}}
+
+{{item:e-aime83}}
+
+In {{ref:e-aime83}} the problem allowed complex numbers, and the answer $4$ came from a pair that is not real. The next system has four unknowns and is only partly symmetric. Its last step is a choice between two candidates, and realness makes it.
+
+{{item:e-aime21}}
+
+### Practice
+
+{{item:p-aime08}}
+
+{{item:p-hmmt04}}
+
+{{item:p-cmimc21}}
+
+{{item:p-smt25}}
+
+{{item:p-count}}`
+    },
+    "A3.2.2": {
+      body: String.raw`### The two cyclic sums
+
+For a triple $(x,y,z)$ let
+$$A=x^2y+y^2z+z^2x,\qquad B=xy^2+yz^2+zx^2.$$
+Swapping two of the letters exchanges $A$ and $B$, so neither is symmetric, but their sum and product are. The opening showed $A=34$ and $B=40$ for $(1,2,4)$, with $e_1=7$, $e_2=14$, $e_3=8$.
+
+:::theorem cyclic | The two cyclic sums | cyclic-sum formulas
+For any numbers $x$, $y$, $z$,
+1. $A+B=e_1e_2-3e_3$;
+2. $AB=e_2^3+e_1^3e_3-6e_1e_2e_3+9e_3^2$;
+3. $A-B=-(x-y)(y-z)(z-x)$.
+
+So $A$ and $B$ are the two roots of $T^2-(e_1e_2-3e_3)T+\left(e_2^3+e_1^3e_3-6e_1e_2e_3+9e_3^2\right)$, and $A=B$ exactly when two of $x$, $y$, $z$ are equal.
+:::
+
+__Proof.__ __Part 1.__ $e_1e_2=(x+y+z)(xy+yz+zx)$ contains every term of $A$ and $B$ once and the product $xyz$ three times.
+
+__Part 2.__ Multiplying out $AB$ term by term gives nine products: $x^3y^3$, $y^3z^3$, $z^3x^3$; three of the form $x^4yz$, which add to $xyz\left(x^3+y^3+z^3\right)$; and three equal to $x^2y^2z^2$. By the power-sum identities (A2.13.1), $x^3+y^3+z^3=e_1^3-3e_1e_2+3e_3$, and applied to $xy$, $yz$, $zx$ (whose elementary symmetric values are $e_2$, $e_1e_3$, $e_3^2$), $x^3y^3+y^3z^3+z^3x^3=e_2^3-3e_1e_2e_3+3e_3^2$. Adding,
+$$\begin{aligned}AB&=e_2^3-3e_1e_2e_3+3e_3^2\\&\quad+e_3\left(e_1^3-3e_1e_2+3e_3\right)+3e_3^2,\end{aligned}$$
+which is the formula.
+
+__Part 3.__ Swapping two letters exchanges $A$ and $B$, so $A-B$ changes sign. Hence $A-B$ is $0$ whenever two letters are equal. As a polynomial in $x$ it then vanishes at $x=y$ and at $x=z$, so it is divisible by $(x-y)(x-z)$, and the quotient, which vanishes at $y=z$, is divisible by $y-z$. Both have degree $3$, so the quotient is a constant, and the triple $(1,2,4)$ finds it: $34-40=-6$ while $(1-2)(2-4)(4-1)=6$.
+
+The last statement follows from part 3. The two values exchange when two letters are swapped, so which root is $A$ depends on the order of the triple, and a numerical triple fixes it.
+
+{{item:e-cyc}}
+
+{{item:c-equal}}
+
+### Subtracting equations
+
+A cyclic system usually changes one letter at a time. Subtracting two of its equations then leaves a difference of two letters as a factor, and the system splits into branches: one where two letters are equal, and one where the other factor vanishes. The branch with equal letters is the exceptional line, and it must be solved, not divided away.
+
+{{item:e-hmmt06}}
+
+{{item:e-aime23}}
+
+### Practice
+
+{{item:p-own-cyc}}
+
+{{item:p-lehigh13}}
+
+{{item:p-hmmt26}}
+
+{{item:p-aime00}}
+
+{{item:p-cmimc18}}`
+    },
+    "A3.2.3": {
+      body: String.raw`### Exponential variables
+
+In Chapter A3.1 the numbers $2^x$ and $2^{-x}$ were one variable on a curve. In a system, $2^x$ and $2^y$ are two independent positive numbers, and the useful combinations are again their sum and product. The question is which pairs (sum, product) can occur.
+
+:::theorem posimage | Positive pairs from a sum and a product | positive image of the sum and product
+Real numbers $p,q>0$ with $p+q=s$ and $pq=\pi$ exist exactly when $s>0$, $\pi>0$ and $s^2\ge4\pi$; then $\{p,q\}$ is determined, and $p=q$ exactly when $s^2=4\pi$. If $b>0$ and $b\ne1$, each such pair gives exactly one pair $(x,y)$ with $b^x=p$ and $b^y=q$.
+:::
+
+__Proof.__ By {{ref:triples}}, $p$ and $q$ are the roots of $t^2-st+\pi$, which are real exactly when $s^2\ge4\pi$. Two real numbers are both positive exactly when their product and sum are positive. The last statement holds because $x\mapsto b^x$ is a one-to-one correspondence between the reals and the positive reals when $b>0$ and $b\ne1$ (A2.2.6). For $b=1$ the map collapses: $1^x=1$ for every $x$.
+
+{{item:e-exp}}
+
+{{item:c-k}}
+
+A power of a variable that is not an integer can hide a homogeneous system. In the next Example both equations have total degree $2$ once each cube root is counted as $\frac13$, so the direction-and-scale reduction of Section A3.1.3 applies.
+
+{{item:e-lehigh99}}
+
+### Rational systems and forbidden lines
+
+Clearing denominators can make a forbidden point look like a solution. The system
+$$\frac{x^2-y^2}{x-y}=5,\qquad xy=k$$
+becomes $x+y=5$, $xy=k$ after cancelling, but the cancellation needs $x\ne y$, so every solution on the line $x=y$ must be removed.
+
+{{item:c-rat}}
+
+A cyclic system of rational equations often has a combination in which every term cancels in pairs, whatever the unknowns are.
+
+### Practice
+
+{{item:p-hmmt14n}}
+
+{{item:p-umd23}}
+
+{{item:p-hmmt07}}
+
+{{item:p-cmimc16}}
+
+{{item:p-hmmt21}}`
+    },
+    "A3.2.4": {
+      body: String.raw`### When do two equations share a root?
+
+Consider two equations in $x$ and $y$, the first a monic quadratic in $y$:
+$$y^2+P\,y+Q=0,$$
+where $P$ and $Q$ are polynomials in $x$. Using the first equation to replace $y^2$ (and higher powers of $y$) in the second equation reduces the second to the form $U\,y+V=0$, with $U$ and $V$ polynomials in $x$. For a fixed $x$, the two equations have a common root $y$ exactly when one of the two roots $y_1$, $y_2$ of the quadratic satisfies $Uy+V=0$. Multiplying over both roots and using Vieta's formulas removes $y$ altogether.
+
+:::theorem resultant | Eliminating a variable with a quadratic | reduced resultant
+Let $y_1$, $y_2$ be the roots of $y^2+Py+Q$ for a fixed value of $x$, and put
+$$R=V^2-P\,UV+Q\,U^2=(Uy_1+V)(Uy_2+V).$$
+1. $R=0$ exactly when the two equations have a common (possibly complex) root $y$.
+2. If $R=0$ and $U\ne0$, the common root is $y=-\frac VU$, and it is the only one; when $x$ and the coefficients are real, it is real.
+3. If $U=V=0$, every root of the quadratic is common: one or two values of $y$. If $U=0$ and $V\ne0$, there is no common root.
+:::
+
+__Proof.__ Vieta's formulas give $y_1+y_2=-P$ and $y_1y_2=Q$, so the product $(Uy_1+V)(Uy_2+V)=U^2Q-UVP+V^2$. A product is $0$ exactly when a factor is, which is part 1. If $U\ne0$, the only number with $Uy+V=0$ is $-\frac VU$, which is real when $U$ and $V$ are. Part 3 is read off the reduced equation $Uy+V=0$.
+
+The polynomial $R$ in $x$ is the __eliminant__. It catches every $x$ at which the curves meet, but it does not say how many points lie above each root: that is part 2 or part 3, and the cases must be checked one by one. The specification's test case shows what goes wrong otherwise.
+
+{{item:e-stress}}
+
+{{fig:stress}}
+
+{{item:c-u0}}
+
+{{item:e-smt11}}
+
+{{fig:smt11}}
+
+When the quadratic's leading coefficient also depends on $x$, multiply through first, and check separately the values of $x$ at which that coefficient vanishes: there the quadratic drops to a linear equation and the theorem does not apply.
+
+### Practice
+
+{{item:p-own-res}}
+
+{{item:p-ahsme85}}
+
+{{item:p-ahsme83}}`
+    },
+    "A3.2.5": {
+      body: String.raw`### Eliminating toward the target
+
+The natural projection of a system is onto a coordinate, but a problem rarely asks for a coordinate. When it asks for a quantity $T$ such as $xyz$ or $x+y$, adjoin the equation $T=\dots$ and eliminate everything else. The result is an equation in $T$ alone. It is often of lower degree than the eliminant for a coordinate, and its roots are exactly the candidate answers. Each candidate must still be lifted: there has to be an actual solution of the system with that value of $T$.
+
+{{item:e-hmmt21n}}
+
+An eliminant can also vanish identically. Then the two equations share a whole curve, and the system has infinitely many solutions, unless a condition removes the shared curve or a point of it.
+
+{{item:e-ident}}
+
+### Practice
+
+{{item:p-ahsme83b}}
+
+{{item:p-own-target}}
+
+{{item:p-aime18}}
+
+{{item:p-bmt20}}`
+    }
+  },
+  close: {
+    body: String.raw`### What this chapter established
+
+- __Symmetric systems.__ The elementary symmetric values determine a triple up to order; counting ordered solutions needs the multiplicities, and realness needs the roots themselves ({{ref:triples}}).
+- __Cyclic sums.__ The two cyclic sums are the roots of a quadratic whose coefficients are symmetric; their difference is $-(x-y)(y-z)(z-x)$, so they coincide exactly when two letters are equal ({{ref:cyclic}}).
+- __Positive variables.__ A sum and product come from two positive numbers exactly when both are positive and $s^2\ge4\pi$ ({{ref:posimage}}); a base $b\ne1$ then gives unique exponents.
+- __Elimination.__ The reduced resultant $V^2-PUV+QU^2$ detects every common root; the points above each root of the eliminant are counted separately, with $U=V=0$ as the exceptional case ({{ref:resultant}}).
+- __Targets.__ Eliminating toward the requested quantity gives its candidates directly; each must lift to a solution, and an eliminant that vanishes identically means a shared curve.
+
+### Choosing a projection
+
+Ask what the equations control: symmetric data, a cyclic difference, a common block, or a quantity that is the target itself. Eliminate toward that, keep every branch that a division would lose (the line $x=y$, the zeros of $U$), and count ordered solutions only after the candidates are lifted.
 
 ### Where this goes next
 
-In A3.3 a transformation will be applied to all roots of a polynomial at once. When two roots acquire the same image, coefficients still count both. Keep the distinction between a list and a set in view.
+Chapter A3.3 returns to transformations of roots and asks when two different roots give the same output, the polynomial version of the collisions counted here. Chapter A3.10 revisits a proposed solution that dropped a denominator condition and repairs it.
 
 ### Reference cards
 
-[[vietas-general]] recovers coefficients. [[antisymmetric-factorization]] explains the differences in a cyclic expression.` },
+- [[vietas-general]] Coefficients from the roots of a polynomial.
+- [[symmetric-polynomial-strategies]] Writing symmetric expressions in the elementary symmetric values.
+- [[subtract-swapped-equations]] Subtracting two equations of a cyclic system.
+- [[cubes-minus-3abc]] The factorization of $a^3+b^3+c^3-3abc$.
+- [[newtons-sums]] Power sums from the elementary symmetric values.`
+  },
   items: {
-    "c1": {
+    "c-open": {
       kind: "checkpoint",
-      q: String.raw`Find $C$ for the first triple.`,
+      q: String.raw`Compute $x^2y+y^2z+z^2x$ for $(x,y,z)=(1,2,4)$.`,
       answer: "34",
-      solution: String.raw`The three terms give $2+16+16=34$. Interchanging the last two entries gives $4+32+4=40$.`,
+      solution: String.raw`$1\cdot2+4\cdot4+16\cdot1=34$.`
     },
-    "e1": {
-      kind: "example",
-      problem: String.raw`Count ordered triples for $(s,p,r)=(7,14,8)$.`,
-      title: "Recovering the entries",
-      solution: String.raw`The cubic factors as $(T-1)(T-2)(T-4)$. Every order works by expansion, giving six.
-
-To find the factors, a monic cubic with constant term $-8$ suggests trying $1$ first. Division leaves $T^2-6T+8$. Reading the product back also checks $p=2+8+4=14$.`,
-    },
-    "e2": {
-      kind: "example",
-      problem: String.raw`Are $s,p,r\ge0$ sufficient for nonnegative real entries?`,
-      title: "A necessary reality check",
-      solution: String.raw`The data $(1,1,1)$ give $(T-1)(T^2+1)$, so no. Once reality is known, the answer changes. For $T<0$ the cubic is strictly negative, ruling out every negative root.`,
-    },
-    "p1": {
-      kind: "practice",
-      problem: String.raw`Count orders for $(5,8,4)$.`,
-      answer: "3",
-      solution: String.raw`The cubic is $(T-1)(T-2)^2$. Choose where $1$ goes, giving three.`,
-    },
-    "p2": {
-      kind: "practice",
-      problem: String.raw`For $(3,3,1)$ find the number of distinct entries.`,
-      answer: "1",
-      solution: String.raw`The cubic is $(T-1)^3$, giving one.`,
-    },
-    "e3": {
-      kind: "example",
-      problem: String.raw`How many permutations of $(1,2,4)$ give $C=34$?`,
-      title: "Keeping orientation",
-      solution: String.raw`Each rotation gives $34$, and the three reversed rotations give $40$. This counts three without six evaluations.`,
-    },
-    "e4": {
-      kind: "example",
-      problem: String.raw`When do both orientations give $20$ if $s=5,p=8$?`,
-      title: "Testing a proposed value",
-      solution: String.raw`They cannot. Their sum would force $r=0$, and the remaining two entries would have sum $5$ and product $8$, impossible over the reals.
-
-There is another way to see the obstruction. Coincidence requires a repeated entry, while $r=0$ forces some entry to vanish. Two zeros contradict $p=8$. Equal remaining entries would give $p=(5/2)^2$, also impossible.`,
-    },
-    "p3": {
-      kind: "practice",
-      problem: String.raw`For $(0,2,5)$ find $C-D$.`,
-      answer: "-30",
-      solution: String.raw`The signed product is $(-2)(-3)(-5)=-30$.`,
-    },
-    "p4": {
-      kind: "practice",
-      problem: String.raw`Find the larger cyclic value for entries $1,3,5$.`,
-      answer: "89",
-      solution: String.raw`Their total is $9\cdot23-45=162$ and the gap is $16$, giving $89$.`,
-    },
-    "e5": {
-      kind: "example",
-      problem: String.raw`Solve $2^x+2^y=6$, $x+y=3$.`,
-      title: "A linear condition on exponents",
-      solution: String.raw`Multiplication of powers fixes $P=8$. The roots $2,4$ give $(1,2),(2,1)$.
-
-In detail $T^2-6T+8=(T-2)(T-4)$. Each root is a power of $2$ and logarithms are unique. The sum of their exponents is $\log_2(2\cdot4)=3$, checking both orders.`,
-    },
-    "e6": {
-      kind: "example",
-      problem: String.raw`Solve $(x^2-y^2)/(x-y)=4$, $x-y=0$.`,
-      title: "The deleted line",
-      solution: String.raw`The denominator excludes every candidate. Clearing first would leave the whole forbidden line because both sides of $x^2-y^2=4(x-y)$ vanish there.`,
-    },
-    "p5": {
-      kind: "practice",
-      problem: String.raw`How many pairs give $S=8,P=16$ at base $3$?`,
-      answer: "1",
-      solution: String.raw`Both powers must be $4$, giving one pair.`,
-    },
-    "p6": {
-      kind: "practice",
-      problem: String.raw`At base $1/2$ find $x+y$ for $S=10,P=16$.`,
-      answer: "-4",
-      solution: String.raw`The roots $2,8$ are feasible. The product equals $(1/2)^{-4}$, so the sum is $-4$.`,
-    },
-    "e7": {
-      kind: "example",
-      problem: "Count the intersections in {{ref:fig:branch}}.",
-      title: "Counting on the exceptional line",
-      solution: String.raw`At fixed $x$ we have $b=0,c=-x,u=x-1,v=1-x$. Hence $R=(x-1)^2-x(x-1)^2=(1-x)^3$. The only candidate $x=1$ kills both coefficients of the remainder. The original equation $y^2=1$ gives two points $(1,1),(1,-1)$. The projected root has multiplicity three. One point is on both parts of the second equation, which explains why simply adding counts along the two parts overcounts.`,
-    },
-    "e8": {
-      kind: "example",
-      problem: String.raw`Solve $xy^2+y=1$, $y=1$.`,
-      title: "Degree loss",
-      solution: String.raw`Substitution gives $x=0$, where the first equation is linear and true. Dividing by $x$ to make it monic would lose the only pair.`,
-    },
-    "c2": {
+    "c-open2": {
       kind: "checkpoint",
-      q: String.raw`At a zero of $R$ with $u=v=0$, how many distinct real partners are guaranteed?`,
-      choices: ["None", "One", "Two"],
-      answer: "A",
-      solution: String.raw`The original quadratic could be $y^2+1$. Counting two complex roots as real ones would give the last choice.`,
+      q: String.raw`Compute $x^2y+y^2z+z^2x$ for $(x,y,z)=(1,4,2)$.`,
+      answer: "40",
+      solution: String.raw`$1\cdot4+16\cdot2+4\cdot1=40$. The two triples have the same sum, sum of products and product, but different cyclic orders.`
     },
-    "p7": {
-      kind: "practice",
-      problem: String.raw`Count pairs for $y^2=x$, $(x-1)y=0$.`,
-      answer: "3",
-      solution: String.raw`At $x=1$ there are two. Otherwise $y=x=0$, giving three in all.`,
-    },
-    "p8": {
-      kind: "practice",
-      problem: String.raw`Count real pairs for $y^2=x-2$, $(x-1)y=x-1$.`,
-      answer: "1",
-      solution: String.raw`At $1$ the square is negative. Else $y=1$ gives $x=3$, so one pair.`,
-    },
-    "e9": {
-      kind: "example",
-      problem: String.raw`Find all sums for $x^2+y^2=13$, $xy=6$.`,
-      title: "A shorter projection",
-      solution: String.raw`Eliminating $y$ gives a quartic in $x$. Instead $S^2=25$, and both signs work by $(2,3)$ and $(-2,-3)$. For $S$ the quadratic needs no exceptional division.`,
-    },
-    "e10": {
-      kind: "example",
-      problem: String.raw`For $y=x^2$, $(y-x^2)/(x-1)=k$, when are there infinitely many solutions?`,
-      title: "An identity after elimination",
-      solution: String.raw`Substitution after clearing gives $k(x-1)=0$. For $k\ne0$ its only candidate is forbidden. For $k=0$ the eliminant vanishes identically, and every $x\ne1$ supplies exactly one pair.`,
-    },
-    "p9": {
-      kind: "practice",
-      problem: String.raw`Find the largest possible sum for $x^2+y^2=25$, $xy=12$.`,
-      answer: "7",
-      solution: String.raw`The sum squares to $49$ and $(3,4)$ works, giving $7$.`,
-    },
-    "p10": {
-      kind: "practice",
-      problem: String.raw`Count ordered real solutions to $x+y=5$, $(x^2-y^2)/(x-y)=4$.`,
-      answer: "0",
-      solution: String.raw`Cancellation on the domain requires sum $4$, so none.`,
-    },
-    "r3": {
-      kind: "practice",
-      problem: String.raw`For $x+y=6,xy=7$ find $x^2+y^2$.`,
-      answer: "22",
-      solution: String.raw`The discriminant is $8$, so real pairs exist. The answer is $36-14=22$.`,
-    },
-    "r4": {
-      kind: "practice",
-      problem: String.raw`Count pairs with $2^x+2^y=3$ and $x+y=2$.`,
-      answer: "0",
-      solution: String.raw`The powers would have product $4$, exceeding $9/4$. There are none.`,
-    },
-    "r5": {
-      kind: "practice",
-      problem: String.raw`For $y^2=4$, $2y+x=0$ sum all possible $x$.`,
-      answer: "0",
-      solution: String.raw`The values $\pm4$ cancel.`,
-    },
-    "r6": {
-      kind: "practice",
-      problem: String.raw`For entries $1,1,2$, find the sum of $x^2y+y^2z+z^2x$ and its reversal.`,
-      answer: "14",
-      solution: String.raw`Both orientations give $1+2+4=7$, hence $14$.`,
-    },
-    "r7": {
-      kind: "practice",
-      problem: String.raw`Count real solutions of $xy^2+y=2$, $y=2$.`,
-      answer: "1",
-      solution: String.raw`Substitution gives $4x=0$, hence one pair.`,
-    },
-    "r8": {
-      kind: "practice",
-      problem: String.raw`How many distinct values can $C=x^2y+y^2z+z^2x$ take on permutations of $-1,0,1$?`,
-      answer: "2",
-      solution: "The difference product is nonzero, giving two.",
-    },
-    "r9": {
-      kind: "practice",
-      problem: String.raw`With $x^2+y^2=8$, $xy=-4$, find $x+y$.`,
-      answer: "0",
-      solution: String.raw`Its square is zero and $(2,-2)$ works.`,
-    },
-    "r10": {
-      kind: "practice",
-      problem: String.raw`Find the largest $P$ when $3^x+3^y=12$, $P=3^{x+y}$.`,
-      answer: "36",
-      solution: String.raw`The discriminant requires $P\le36$, attained at equal powers $6$.`,
-    },
-    "r12": {
-      kind: "practice",
-      problem: String.raw`For $x+y=7$, $xy=10$ find $|x-y|$.`,
-      answer: "3",
-      solution: String.raw`The roots are $2,5$, giving $3$.`,
-    },
-    "h1": {
-      kind: "practice",
-      problem: String.raw`How many ordered triples of sum $6$, pair sum $11$ and product $6$ have $x^2y+y^2z+z^2x>xy^2+yz^2+zx^2$?`,
-      answer: "3",
-      hints: ["What changes on reversing an order?"],
-      solution: String.raw`The roots $1,2,3$ are distinct. Swapping the first two reverses the inequality, so half of six work.
-
-Indeed the polynomial is $(T-1)(T-2)(T-3)$, and the difference product is never zero. Without this last observation the pairing argument could count ties.`,
-    },
-    "h2": {
-      kind: "practice",
-      problem: String.raw`For real $x,y$ with $y^2=x+1$, $(x-3)y=2(x-3)$, sum $y$ over distinct pairs.`,
-      answer: "0",
-      hints: ["Can two branches meet?"],
-      solution: String.raw`Only $x=3$ is possible since $y=2$ also forces it. Both signs occur there, giving zero.`,
-    },
-    "h3": {
-      kind: "practice",
-      problem: String.raw`How many real pairs have $y^2=x^2+1$, $xy=x$?`,
-      answer: "2",
-      hints: ["Where does cancellation fail?"],
-      solution: String.raw`For nonzero $x$, $y=1$ forces zero. At zero both signs work, giving two.`,
-    },
-    "h4": {
-      kind: "practice",
-      problem: String.raw`For $x+y=xy=5$ find $x^3+y^3$.`,
-      answer: "50",
-      solution: String.raw`The discriminant is $5$. Cubing the sum gives $125-75=50$.`,
-    },
-    "h5": {
-      kind: "practice",
-      problem: String.raw`How many ordered pairs satisfy $x^2+y^2=10$, $|xy|=3$?`,
-      answer: "8",
-      hints: ["What survives a sign change?"],
-      solution: String.raw`Squares have sum $10$, product $9$, hence are $1,9$. Two orders and four sign choices give eight.
-
-Conversely $x^2,y^2$ solve $T^2-10T+9=0$. Neither square is zero and they differ, so all sign choices give different pairs. Each pair has product of absolute value $3$.`,
-    },
-    "m1": {
-      kind: "practice",
-      problem: String.raw`Count real pairs with $2^x+2^y=5$ and $4^x+4^y=17$.`,
-      answer: "2",
-      solution: String.raw`The powers multiply to $4$, so they are $1,4$ in either order. Both lift, giving two.`,
-    },
-    "m2": {
-      kind: "practice",
-      problem: String.raw`Count pairs with $x=y^2$ and $(x-4)(y-2)/(y+2)=0$.`,
-      answer: "1",
-      solution: String.raw`The numerator allows $y=\pm2$, but $-2$ is forbidden. Only $(4,2)$ remains.`,
-    },
-    orders: {
+    "c-real": {
       kind: "checkpoint",
-      q: String.raw`If the recovered polynomial is $(T+1)^2(T-4)$, how many ordered triples have this record?`,
-      answer: "3",
-      solution: String.raw`The singleton $4$ may occupy any of three positions. Interchanging the two copies of $-1$ leaves the ordered triple unchanged.`,
-    },
-    complete: {
-      kind: "example",
-      slug: "2017-lehigh-math-contest-24",
-      title: "One equation hiding three",
-      solution: String.raw`Add the equations. On collecting like terms the result is $a^2+b^2+c^2+6a-4b-8c+29=0$. The constant $29=9+4+16$ makes three complete squares,
-
-$$(a+3)^2+(b-2)^2+(c-4)^2=0.$$
-
-Thus only $(-3,2,4)$ is possible. Its three left sides are $10,37,11$, equal to the three right sides. Addition lost information, so this last check is essential.`,
-    },
-    ages: {
-      kind: "practice",
-      slug: "2006-lehigh-math-contest-22",
-      answer: "23",
-      solution: String.raw`Each age appears four times. The total of all ages is $(124+128+130+136+142)/4=165$. The largest four-person sum omits the youngest, whose age is $165-142=23$. Subtracting the other sums gives $41,37,35,29$, confirming the record.`,
-    },
-    reconstruct: {
-      kind: "practice",
-      problem: String.raw`A real triple has sum $6$ and sum of squares $14$. Determine every product for which exactly three different orderings occur.`,
-      proof: true,
-      hints: ["Which multiplicity pattern gives exactly three orders?"],
-      solution: String.raw`Let $a$ be the repeated entry. Then $2a^2+(6-2a)^2=14$, or $3(a-2)^2=1$. Thus $a=2\pm1/\sqrt3$ and the other entry is $2\mp2/\sqrt3$. Each pair gives three orders since the entries differ. The products are $6\mp2/(3\sqrt3)$. Each product fixes the pair sum $11$ together with the given data and so fixes the multiset.`,
-    },
-    rotate: {
-      kind: "checkpoint",
-      q: String.raw`How many permutations of $(2,3,7)$ are obtained by repeated rotation, including the initial order?`,
-      answer: "3",
-      solution: String.raw`The first coordinate cycles through $2,3,7$ and then the original order returns. The other three orders require a reversal.`,
-    },
-    gap: {
-      kind: "example",
-      problem: String.raw`The three entries are the roots of $T^3-3T=0$. Find the two possible cyclic sums.`,
-      title: "Find both values without extracting all the roots",
-      solution: String.raw`Here $s=r=0$ and $p=-3$. The roots have squares $0,3,3$, so $H(T)=3T^2-3$ takes values $-3,6,6$. Their product gives $-d=-108$, and $C+D=0$. Therefore $C,D$ are $\pm3\sqrt3$.
-
-Check on $(0,\sqrt3,-\sqrt3)$. Only its middle term survives and gives $-3\sqrt3$, so the reverse order supplies the positive value.`,
-    },
-    orient: {
-      kind: "practice",
-      problem: String.raw`If $x<y<z$ and $y-x=z-y$, recover the common difference given $D-C=54$. Prove the record is possible.`,
-      proof: true,
-      solution: String.raw`For spacing $h>0$, $C-D=(-h)(-h)(-2h)=-2h^3$. Thus $h=3$. The triple $(0,3,6)$ gives $C=54$, $D=108$, as required. A translation changes the individual values but preserves their difference.`,
-    },
-    fractions: {
-      kind: "practice",
-      slug: "2017-chmmc-individual-12",
-      answer: "11",
-      hints: ["What happens if you add before clearing denominators?"],
-      solution: String.raw`Add the equations fraction by fraction. The first two numerators over $a+b$ sum to $c(a+b)$, so this yields $s=a+b+c=1$. In the second equation write $c=s-(a+b)$ in the first numerator and rotate. Then $bc/(a+b)=sb/(a+b)-b$, and the entire sum is $sT-s$ for the requested $T$. Hence $10=T-1$ and $T=11$.`,
-    },
-    power: {
-      kind: "checkpoint",
-      q: String.raw`What is the largest possible $2^{x+y}$ when $2^x+2^y=6$?`,
-      answer: "9",
-      solution: String.raw`For $u=2^x$, the product is $u(6-u)=9-(u-3)^2$. Equality is possible at $x=y=\log_2 3$.`,
-    },
-    recip: {
-      kind: "example",
-      slug: "1951-ahsme-44",
-      title: "An invertible change on its domain",
-      solution: String.raw`None of $x,y,z$ can vanish because the given ratios are nonzero. Invert all three equations. Adding the first two and subtracting the third gives $2/x=1/a+1/b-1/c$. Thus $x=2abc/(bc+ac-ab)$, choice (E). The new denominator cannot vanish for any actual solution, since its vanishing would give $2/x=0$.`,
-    },
-    cycle: {
-      kind: "practice",
-      slug: "2000-amc-12-20",
+      q: String.raw`Is there a triple of real numbers with $x+y+z=3$, $xy+yz+zx=3$ and $xyz=3$?`,
+      choices: [String.raw`Yes, because all three symmetric values are positive.`, String.raw`No: $t^3-3t^2+3t-3=(t-1)^3-2$ has only one real root.`, String.raw`Yes: $x=y=z=1$.`, String.raw`No, because a symmetric system never has real solutions.`],
       answer: "B",
-      hints: ["Which denominators must stay positive as you go around the cycle?"],
-      solution: String.raw`Use $y=1/(4-x)$, $z=1/(1-y)=(4-x)/(3-x)$. Positivity requires $0<x<3$. Then $(4-x)/(3-x)+1/x=7/3$ gives $(2x-3)^2=0$. Thus $x=3/2$, $y=2/5$, $z=5/3$. They satisfy all three equations and their product is $1$, choice (B).`,
+      solution: String.raw`By {{ref:triples}} the triple would consist of the roots of $(t-1)^3-2$, which are $1+\sqrt[3]2$ and two nonreal numbers. Choice (A) is the tempting one: positive symmetric values say that three real numbers would all be positive, not that three real numbers exist. The triple $(1,1,1)$ has product $1$, not $3$.`
     },
-    base: {
-      kind: "practice",
-      problem: String.raw`For $0<a<1$ and $x,y\ge0$, determine the possible values of $a^{x+y}$ given $a^x+a^y=3/2$.`,
-      proof: true,
-      solution: String.raw`The powers belong to $(0,1]$. Their sum forces the first into $[1/2,1]$, and every choice there works because both powers have nonnegative logarithms to base $a$. With first power $u$, the product is $9/16-(u-3/4)^2$. Its range is $[1/2,9/16]$. For any proposed $P$ there take $u=3/4+\sqrt{9/16-P}$ to prove attainment.`,
-    },
-    reduce: {
+    "e-scaled": {
       kind: "example",
-      problem: String.raw`Solve $y^2=x+1$, $y^3-xy=2$ over the reals.`,
-      title: "A cubic remainder",
-      solution: String.raw`At first sight eliminating $y$ requires a square root. Instead subtract $y(y^2-x-1)$ from $y^3-xy-2$. The remainder is $y-2$. Thus $u=1,v=-2$, and $R=4-(x+1)=3-x$. The only candidate $x=3$ gives $y=2$, and $8-6=2$ checks.
-
-Once the remainder is this simple there is no need to calculate $R$. Set $y=2$ and substitute directly. Both routes work because the coefficient of $y$ never vanishes.`,
-    },
-    shared: {
-      kind: "practice",
-      problem: String.raw`For $y^2=x$ and $(x-1)(y-k)=0$, classify the number of real pairs for each real $k$.`,
-      proof: true,
-      solution: String.raw`The first factor yields $(1,\pm1)$ for every $k$. The second yields $(k^2,k)$. These lists overlap exactly when $k=\pm1$, and then only once. Thus the count is two at those parameters and three otherwise. The resultant $(x-1)^2(k^2-x)$ alone does not distinguish a repeated projected root from a repeated pair.`,
-    },
-    param: {
-      kind: "practice",
-      problem: String.raw`Determine all real $t$ for which $y^2=x-t$ and $xy=x$ have exactly one real ordered solution.`,
-      proof: true,
-      hints: ["When might the same pair occur in two cases?"],
-      solution: String.raw`For $x=0$ the equation $y^2=-t$ gives two, one or zero partners according as $t<0$, $t=0$ or $t>0$. The other possibility is $(t+1,1)$. At $t=-1$ this duplicates one partner, leaving two distinct pairs. Thus exactly one pair occurs precisely for $t>0$.`,
-    },
-    feasible: {
-      kind: "checkpoint",
-      q: String.raw`How many real pairs have $x^2+y^2=5$ and $xy=3$?`,
-      answer: "0",
-      solution: String.raw`The sum could appear to be $\pm\sqrt{11}$, but $(x-y)^2=5-6=-1$. Equivalently the reconstruction quadratic has negative discriminant for either sum.`,
-    },
-    aime: {
-      kind: "example",
-      slug: "1991-aime-1",
-      title: "The unknowns exchange roles",
-      solution: String.raw`Set $S=x+y$, $P=xy$. Then $P+S=71$ and $PS=880$. Hence $P,S$ are $16,55$ in some order. Which is which?
-
-For $S=16,P=55$ the roots of $T^2-16T+55$ are $5,11$. The opposite assignment gives $T^2-55T+16$ whose discriminant $2961$ lies strictly between $54^2$ and $55^2$. Its roots cannot be integers. Thus the answer is $16^2-110=146$.
-
-If the problem had asked about positive real inputs, both assignments would have survived. The integrality check did the separating.`,
-    },
-    integral: {
-      kind: "practice",
-      slug: "2009-lehigh-math-contest-29",
-      answer: "3",
-      solution: String.raw`Let $S=x+y$, $P=xy$. Then $S^2-3P=13$ and $2P=S+17$. Thus $(S-7)(2S+11)=0$. The integer sum must be $7$ and $P=12$. The roots are $3,4$, and $x<y$ requires $x=3$.`,
-    },
-    complex: {
-      kind: "practice",
-      slug: "2021-smt-algebra-4",
-      answer: "7",
-      hints: ["Compare the role of the discriminant over the two number systems."],
-      solution: String.raw`Write $S=x+y$. Since $2xy=S^2-31$, substitution into $154=S^3-3xyS$ gives $S^3-93S+308=0$. Testing small divisors gives the factorization $(S-4)(S-7)(S+11)$. Every root works over the complex numbers since $T^2-ST+(S^2-31)/2$ always has two complex roots counting multiplicity. Thus the largest real sum is $7$.`,
-    },
-    positive: {
-      kind: "practice",
-      slug: "2007-umd-hsmc-part-i-25",
+      slug: "1976-ahsme-30",
       answer: "E",
-      hints: ["Which powers would turn every term into a monomial of degree four?"],
-      solution: String.raw`Put $x=u^2,y=v^2$ with $u,v>0$. The equations are $u(u^3+v^3)=336$ and $v(u^3+v^3)=112$. Dividing gives $u=3v$. Then $28v^4=112$, so $v^2=2$ and $u^2=18$. Their sum is $20$, choice (E). The common cubic would have been harder to spot with just $x,y$.`,
-    },
-    reverse: {
-      kind: "practice",
-      problem: String.raw`A triple of real numbers has sum $0$, pair sum $-7$ and $x^2y+y^2z+z^2x=7$. Find every possible product.`,
-      proof: true,
-      hints: ["Can the squared difference be evaluated without solving for the entries?"],
-      solution: String.raw`Write $r=xyz$. By {{ref:order}}, $C-D=14+3r$. The squared difference is the negative product of $3x^2-7$, $3y^2-7$, $3z^2-7$. Since the squares have sum $14$, pair sum $49$ and product $r^2$, this gives $(14+3r)^2=1372-27r^2$.
+      solution: String.raw`__The hidden symmetric values.__ The coefficients $1,2,4$ in the first equation suggest the unknowns $u=x$, $v=2y$, $w=4z$. Then
+$$\begin{gathered}u+v+w=12,\qquad uvw=8xyz=48,\\ uv+vw+wu=2(xy+4yz+2xz)=44.\end{gathered}$$
 
-Simplifying gives $(r+7)(3r-14)=0$. For $r=-7$ and $14/3$ the squared differences are respectively $49$ and $784$, both positive. To check existence, take the roots of $T^3-7T-r$. If two were a nonreal conjugate pair, their squared difference would be negative and the product of the other two squared differences positive, impossible. Thus all three are real. Their cyclic values have sum $-3r$ and difference of magnitude $\lvert14+3r\rvert$, so one orientation gives $7$ in each case. Both products work.`,
+__Reconstruction.__ By {{ref:triples}}, $u$, $v$, $w$ are the roots of $t^3-12t^2+44t-48=(t-2)(t-4)(t-6)$, in some order. The roots are distinct, so there are $6$ orderings, and each gives one triple $(x,y,z)=\left(u,\frac v2,\frac w4\right)$. The answer is $6$, choice $\boxed{\text{(E)}}$.
+
+Without the scaling, the system is not symmetric in $x$, $y$, $z$, and elimination would lead to a cubic in one variable with a careful count of the others.`
     },
-    classify: {
+    "e-aime83": {
+      kind: "example",
+      slug: "1983-aime-5",
+      answer: "4",
+      solution: String.raw`__Sum and product.__ Let $s=x+y$ and $p=xy$. Then $x^2+y^2=s^2-2p=7$ gives $p=\frac{s^2-7}2$, and
+$$x^3+y^3=s^3-3ps=\frac{-s^3+21s}2=10,$$
+so $s^3-21s+20=(s-1)(s-4)(s+5)=0$.
+
+__Every root is attained.__ For each root $s$, the numbers $x$ and $y$ are the roots of $t^2-st+p$, which always exist as complex numbers. So $x+y$ can be $1$, $4$ or $-5$, and the largest real value is $\boxed4$.
+
+__Realness.__ At $s=4$, $p=\frac92$ and $s^2-4p=-2<0$, so $x$ and $y$ are the nonreal pair $2\pm\frac i{\sqrt2}$. If the problem had asked for real $x$ and $y$, {{ref:triples}} would require $s^2\ge4p=2s^2-14$, that is $s^2\le14$, and only $s=1$ would survive.`
+    },
+    "e-aime21": {
+      kind: "example",
+      slug: "2021-aime-ii-7",
+      answer: "145",
+      solution: String.raw`__Using $a+b$.__ Only $a$ and $b$ are treated symmetrically, so write everything with $a+b=-3$ and $ab$. The second equation is $ab+c(a+b)=-4$, so $ab=3c-4$. The third is $ab(c+d)+cd(a+b)=(3c-4)(c+d)-3cd=14$, that is $3c^2-4c-4d=14$, so $d=\frac{3c^2-4c-14}4$. The fourth is $ab\cdot cd=(3c-4)c\,d=30$.
+
+__A hidden variable.__ Substituting $d$, $\left(3c^2-4c\right)\left(3c^2-4c-14\right)=120$. With $w=3c^2-4c$, $w^2-14w-120=(w-20)(w+6)=0$. The value $w=-6$ gives no real $c$. The value $w=20$ gives $c=\frac{10}3$ or $c=-2$, and in both cases $d=\frac{20-14}4=\frac32$.
+
+__Realness decides.__ For $c=\frac{10}3$, $ab=6$ while $a+b=-3$; since $9<24$, $a$ and $b$ are not real, and this candidate is rejected. For $c=-2$, $ab=-10$, so $\{a,b\}=\{2,-5\}$. Then $a^2+b^2+c^2+d^2=4+25+4+\frac94=\frac{141}4$, and $m+n=\boxed{145}$.`
+    },
+    "p-aime08": {
       kind: "practice",
-      problem: String.raw`For which real $a$ do $y^2=x+a$ and $(x-1)y=x^2-1$ have exactly four distinct real pairs?`,
-      proof: true,
-      hints: ["What is the largest contribution each factor can make?", "When do the lists overlap?"],
-      solution: String.raw`At $x=1$ the two possible partners are distinct exactly if $a>-1$. Off that line substitute $y=x+1$ to get $x^2+x+1-a=0$. For four pairs we need two distinct roots, hence $a>3/4$, and neither may equal $1$, so $a\ne3$. These conditions suffice. At the exceptional value $3$ one of the quadratic solutions was already counted.`,
+      slug: "2008-aime-ii-7",
+      answer: "753",
+      solution: String.raw`The cubic has no $x^2$ term, so $r+s+t=0$ and $r+s=-t$, and similarly. The sum is $-\left(r^3+s^3+t^3\right)$. When $e_1=0$, $r^3+s^3+t^3=3rst$, and $rst=-\frac{2008}8=-251$. So the sum is $3\cdot251=\boxed{753}$.`
     },
+    "p-hmmt04": {
+      kind: "practice",
+      slug: "2004-hmmt-february-algebra-6",
+      answer: "1+sqrt(2),1-sqrt(2)",
+      solution: String.raw`Let $y=2-x$, so $s=x+y=2$ and $p=xy$. Then $x^4+y^4=\left(s^2-2p\right)^2-2p^2=2p^2-16p+16=34$, so $p^2-8p-9=0$ and $p=9$ or $p=-1$. Real $x$ and $y$ need $s^2\ge4p$, that is $p\le1$, so $p=-1$, and $x$ is a root of $t^2-2t-1$: $x=\boxed{1\pm\sqrt2}$. The value $p=9$ gives the nonreal roots $1\pm2\sqrt2\,i$.`
+    },
+    "p-cmimc21": {
+      kind: "practice",
+      slug: "2021-cmimc-algebra-and-number-theory-division-1-3",
+      answer: "1160",
+      solution: String.raw`Let $s=a+b$ and $p=ab$. The first equation is $p+s+1=2$, so $p=1-s$. The second is $(a^2+1)(b^2+1)=p^2+(s^2-2p)+1=32$; substituting $p$ gives $2s^2=32$, so $s=\pm4$.
+- $s=4$, $p=-3$: $a^2+b^2=22$, $a^4+b^4=22^2-2\cdot9=466$, and $(a^4+1)(b^4+1)=81+466+1=548$.
+- $s=-4$, $p=5$: $a^2+b^2=6$, $a^4+b^4=36-50=-14$, and the value is $625-14+1=612$.
+
+Complex numbers are allowed, so both cases occur. The sum is $548+612=\boxed{1160}$.`
+    },
+    "p-smt25": {
+      kind: "practice",
+      slug: "2025-smt-algebra-5",
+      answer: "-14",
+      solution: String.raw`Pair the factors: $(s+m+t)(s+m-t)=(s+m)^2-t^2$ and $(s-m+t)(s-m-t)=(s-m)^2-t^2$. Their product expands to $s^4+m^4+t^4-2\left(s^2m^2+m^2t^2+t^2s^2\right)$. The sum of the products of the squares is $\frac{8^2-25}2=\frac{39}2$, so the value is $25-39=\boxed{-14}$. The sum of the cubes is not needed.`
+    },
+    "p-count": {
+      kind: "practice",
+      title: "Which products are possible",
+      answer: "5",
+      hints: [String.raw`Fix the largest of the three numbers. What does {{ref:triples}} require of the other two?`],
+      problem: String.raw`For how many integers $k$ are there real numbers $x$, $y$, $z$ with $x+y+z=6$, $xy+yz+zx=9$ and $xyz=k$?`,
+      solution: String.raw`__Reduce to two numbers.__ Fix $x$. Then $y+z=6-x$ and $yz=9-x(6-x)=(x-3)^2$. By {{ref:triples}}, real $y$ and $z$ exist exactly when $(6-x)^2\ge4(x-3)^2$, that is $(12-3x)\,x\ge0$, or $0\le x\le4$. So the possible values of $k=x\,yz$ are the values of $g(x)=x(x-3)^2$ for $0\le x\le4$.
+
+__The range of $g$.__ $g\ge0$ there, with $g(0)=g(3)=0$. On $[0,3]$, AM–GM gives $g(x)=\frac12\cdot2x\,(3-x)(3-x)\le\frac12\left(\frac{2x+(3-x)+(3-x)}3\right)^3=4$, with equality at $x=1$; on $[3,4]$, $g(x)\le4\cdot1=4$. As $x$ runs from $0$ to $1$, $g$ takes every value from $0$ to $4$. So the possible $k$ are exactly $0\le k\le4$, and the integers are $0,1,2,3,4$: there are $\boxed5$.`
+    },
+    "e-cyc": {
+      kind: "example",
+      title: "Both cyclic sums without the roots",
+      answer: "40",
+      problem: String.raw`Numbers $x$, $y$, $z$ have $e_1=7$, $e_2=14$, $e_3=8$. Without finding them, find the two possible values of $x^2y+y^2z+z^2x$, and give the larger.`,
+      solution: String.raw`By {{ref:cyclic}}, $A+B=7\cdot14-3\cdot8=74$ and
+$$AB=14^3+7^3\cdot8-6\cdot7\cdot14\cdot8+9\cdot8^2=1360.$$
+So $A$ and $B$ are the roots of $T^2-74T+1360=(T-34)(T-40)$. The cyclic sum is $34$ or $40$ depending on the cyclic order, and the larger is $\boxed{40}$. For the order $(1,2,4)$, part 3 gives $A-B=-(1-2)(2-4)(4-1)=-6$, so $A=34$, as the opening found. As a check, $(A-B)^2=74^2-4\cdot1360=36$.`
+    },
+    "c-equal": {
+      kind: "checkpoint",
+      q: String.raw`When is $x^2y+y^2z+z^2x=xy^2+yz^2+zx^2$?`,
+      choices: [String.raw`Never.`, String.raw`Exactly when $x+y+z=0$.`, String.raw`Exactly when two of $x$, $y$, $z$ are equal.`, String.raw`Exactly when $xyz=0$.`],
+      answer: "C",
+      solution: String.raw`By part 3 of {{ref:cyclic}}, $A-B=-(x-y)(y-z)(z-x)$, which is $0$ exactly when two letters are equal. Choice (B) is tempting because $e_1=0$ simplifies $A+B$, but it does not make the two sums equal: $(1,2,-3)$ gives $-1$ and $19$.`
+    },
+    "e-hmmt06": {
+      kind: "example",
+      slug: "2006-hmmt-february-algebra-2",
+      solution: String.raw`__Subtract.__ The equations $x^2+y=12$ and $y^2+x=12$ differ by swapping the letters. Subtracting, $x^2-y^2-(x-y)=(x-y)(x+y-1)=0$. So every solution has $x=y$ or $x+y=1$, and both branches must be solved.
+
+__The exceptional line.__ On $x=y$: $x^2+x-12=0$, so $(3,3)$ and $(-4,-4)$.
+
+__The other branch.__ On $y=1-x$: $x^2+1-x=12$, so $x^2-x-11=0$ and $x=\frac{1\pm3\sqrt5}2$, with $y=1-x=\frac{1\mp3\sqrt5}2$.
+
+There are four solutions. Dividing the difference by $x-y$ would keep only the second branch and lose the two symmetric solutions.`
+    },
+    "e-aime23": {
+      kind: "example",
+      slug: "2023-aime-ii-4",
+      answer: "273",
+      solution: String.raw`__Subtract in pairs.__ The first two equations give $xy-yz+4z-4x=(x-z)(y-4)=0$. Cyclically, $(y-x)(z-4)=0$ and $(z-y)(x-4)=0$.
+
+__The branches.__
+- If $y=4$: the first equation gives $x+z=15$ and the third $xz=44$, so $\{x,z\}=\{4,11\}$. The values of $x$ are $4$ and $11$.
+- If $y\ne4$, then $x=z$, and $(y-x)(x-4)=0$. If $x=4$ then $z=4$ and $4y+16=60$, so $y=11$: this gives $x=4$ again. If $y=x$, all three are equal and $x^2+4x=60$, so $x=6$ or $x=-10$.
+
+__The answer.__ $S=\{4,11,6,-10\}$, and the sum of the squares is $16+121+36+100=\boxed{273}$.`
+    },
+    "p-own-cyc": {
+      kind: "practice",
+      title: "The larger cyclic sum",
+      answer: "25",
+      problem: String.raw`Real numbers $x$, $y$, $z$ satisfy $x+y+z=6$, $xy+yz+zx=11$ and $xyz=6$. What is the largest possible value of $x^2y+y^2z+z^2x$?`,
+      solution: String.raw`By {{ref:cyclic}}, $A+B=66-18=48$ and $AB=11^3+6^3\cdot6-6\cdot6\cdot11\cdot6+9\cdot36=575$. So $A$ and $B$ are the roots of $T^2-48T+575=(T-23)(T-25)$, and the largest value is $\boxed{25}$, attained for instance at $(1,3,2)$.`
+    },
+    "p-lehigh13": {
+      kind: "practice",
+      slug: "2013-lehigh-math-contest-37",
+      answer: "-3",
+      solution: String.raw`Call the common value $k$. Then each of $a$, $b$, $c$ satisfies $1+t^3=kt$, so the three distinct numbers are the three roots of $t^3-kt+1$. Their elementary symmetric values are $e_1=0$, $e_2=-k$, $e_3=-1$, and $a^3+b^3+c^3=e_1^3-3e_1e_2+3e_3=\boxed{-3}$.`
+    },
+    "p-hmmt26": {
+      kind: "practice",
+      slug: "2026-hmmt-february-algebra-and-number-theory-4",
+      answer: "7/2",
+      solution: String.raw`Subtracting the second equation from the first, $ab-ac+b^2-c^2=3(b-c)$, that is $(b-c)(a+b+c)=3(b-c)$, so $a+b+c=3$ since $b\ne c$. Subtracting the third from the first, $(a-c)(a+b+c)=3(a+b)-5(b+c)-1$, so $3a-3c=3a-2b-5c-1$, which gives $b+c=-\frac12$. Hence $a=3+\frac12=\boxed{\frac72}$.`
+    },
+    "p-aime00": {
+      kind: "practice",
+      slug: "2000-aime-i-7",
+      answer: "5",
+      hints: [String.raw`Which expression in $x$, $y$, $z$ can be computed in two ways from the three sums?`],
+      solution: String.raw`Let $T=z+\frac1y$. Expanding the product of the three sums,
+$$\begin{aligned}&\left(x+\tfrac1z\right)\left(y+\tfrac1x\right)\left(z+\tfrac1y\right)\\&\quad=xyz+\tfrac1{xyz}+x+y+z+\tfrac1x+\tfrac1y+\tfrac1z.\end{aligned}$$
+With $xyz=1$ this is $2+5+29+T$, and it is also $5\cdot29\cdot T$. So $145T=36+T$, $T=\frac14$, and $m+n=\boxed5$.`
+    },
+    "p-cmimc18": {
+      kind: "practice",
+      slug: "2018-cmimc-algebra-5",
+      answer: "-cbrt(3)/2",
+      hints: [String.raw`The common value is $\frac1{a+b+c}$. Which combination of the three equations brings in $a+b+c$?`],
+      solution: String.raw`Let $k=\frac1{a+b+c}$ be the common value. Multiplying each equation by its own letter, $abc+1=ak$, $abc+2=bk$, $abc+7=ck$. Adding, $3abc+10=k(a+b+c)=1$, so $abc=-3$. Then $a=-\frac2k$, $b=-\frac1k$, $c=\frac4k$, whose sum is indeed $\frac1k$, and $abc=\frac8{k^3}=-3$. So $a+b+c=\frac1k=\sqrt[3]{-\frac38}=\boxed{-\frac{\sqrt[3]3}2}$.`
+    },
+    "e-exp": {
+      kind: "example",
+      title: "Two exponential unknowns",
+      answer: "2",
+      problem: String.raw`How many pairs of real numbers $(x,y)$ satisfy $2^x+2^y=6$ and $2^{x+y}=8$?`,
+      solution: String.raw`Let $p=2^x$ and $q=2^y$. Then $p+q=6$ and $pq=8$. Since $6^2\ge4\cdot8$, {{ref:posimage}} gives the positive pair $\{p,q\}=\{2,4\}$, and each order gives one pair of exponents: $(x,y)=(1,2)$ or $(2,1)$. There are $\boxed2$ solutions.`
+    },
+    "c-k": {
+      kind: "checkpoint",
+      q: String.raw`What is the least $k$ for which $2^x+2^y=k$ and $2^{x+y}=8$ have a real solution?`,
+      answer: "4sqrt(2)",
+      solution: String.raw`By {{ref:posimage}} the condition is $k^2\ge32$ with $k>0$, so the least value is $k=4\sqrt2$, where $2^x=2^y=2\sqrt2$ and $x=y=\frac32$.`
+    },
+    "e-lehigh99": {
+      kind: "example",
+      slug: "1999-lehigh-math-contest-33",
+      solution: String.raw`__Hidden homogeneity.__ Let $u=\sqrt[3]x$ and $v=\sqrt[3]y$, both positive. Then $x\sqrt[3]{xy^2}=u^3\cdot uv^2=u^4v^2$, so the equations are
+$$u^4\left(u^2+v^2\right)=208,\qquad v^4\left(u^2+v^2\right)=1053.$$
+Both sides have degree $6$ in $u$ and $v$.
+
+__Direction, then scale.__ Dividing, $\left(\frac uv\right)^4=\frac{208}{1053}=\frac{16}{81}$, so $\frac uv=\frac23$. With $u=2w$ and $v=3w$, the first equation is $16w^4\cdot13w^2=208$, so $w^6=1$ and $w=1$. Hence $(x,y)=(8,27)$. As a check, $64+8\sqrt[3]{8\cdot729}=64+8\cdot18=208$.
+
+The same steps as in Section A3.1.3: a quotient fixes the direction, and one equation then fixes the scale, with the sign settled by positivity.`
+    },
+    "c-rat": {
+      kind: "checkpoint",
+      q: String.raw`For $k=\frac{25}4$, how many real solutions does the system $\dfrac{x^2-y^2}{x-y}=5$, $xy=k$ have?`,
+      answer: "0",
+      solution: String.raw`Cancelling gives $x+y=5$ and $xy=\frac{25}4$, so $x$ and $y$ are the double root $\frac52$. That point lies on the forbidden line $x=y$, where the first equation is undefined. There is no solution.`
+    },
+    "p-hmmt14n": {
+      kind: "practice",
+      slug: "2014-hmmt-november-general-8",
+      answer: "-34",
+      solution: String.raw`Add the three equations, moving every fraction to the left. The fractions with denominator $a+b$ are $\frac{a^2}{a+b}$ and $-\frac{b^2}{b+a}$, which add to $\frac{a^2-b^2}{a+b}=a-b$. Likewise the denominators $b+c$ and $c+a$ give $b-c$ and $c-a$. The total is $0$, so $0=20+14+x$ and $x=\boxed{-34}$. The condition $(a+b)(b+c)(c+a)\ne0$ is what allows the cancellation.`
+    },
+    "p-umd23": {
+      kind: "practice",
+      slug: "2023-umd-hsmc-part-i-12",
+      answer: "D",
+      solution: String.raw`From the first equation $b=\frac1{3-a}$. Then $\frac3c=\frac13-\frac1{3-a}=\frac{-a}{3(3-a)}$, so $c=-\frac{9(3-a)}a$. Therefore $c+\frac{27}a=\frac{-27+9a+27}a=9$, choice $\boxed{\text{(D)}}$, whatever $a$ is.`
+    },
+    "p-hmmt07": {
+      kind: "practice",
+      slug: "2007-hmmt-february-algebra-3",
+      answer: "1/2",
+      solution: String.raw`Let $k$ be the common value: $x+4=2k$, $y+9=k(z-3)$, $x+5=k(z-5)$. Subtracting the third from the second, $y+4-x=2k=x+4$, so $y=2x$ and $\frac xy=\boxed{\frac12}$.`
+    },
+    "p-cmimc16": {
+      kind: "practice",
+      slug: "2016-cmimc-algebra-2",
+      answer: "72",
+      solution: String.raw`Let $t=\log_2x$ ($x>0$, $x\ne1$). Then $\log_8x=\frac t3$, $\log_{64}x=\frac t6$, and $\log_x2^m=\frac mt$. The equation is $\frac32t=\frac{1+4+7}t$, so $t^2=8$ and $t=\pm2\sqrt2$. Then $t+\frac1t=\pm\left(2\sqrt2+\frac{\sqrt2}4\right)=\pm\frac{9\sqrt2}4$, and the positive value gives $abc=9\cdot2\cdot4=\boxed{72}$.`
+    },
+    "p-hmmt21": {
+      kind: "practice",
+      slug: "2021-hmmt-february-algebra-and-number-theory-2",
+      answer: "43",
+      solution: String.raw`Let $t=\log_ba$, so $\log_ab=\frac1t$. Taking $\log_b$ of both sides, the left is $\log_b\left(a^{-4}\right)\cdot t=-4t^2$ and the right is $\log_a\left(ba^{-3}\right)=\frac1t-3$. So $4t^3-3t+1=(t+1)(2t-1)^2=0$. The root $t=-1$ means $a=\frac1b<1$, impossible. So $t=\frac12$ and $b=a^2$. With $2\le a$ and $a^2\le2021$, $a=2,\dots,44$: there are $\boxed{43}$ pairs.`
+    },
+    "e-stress": {
+      kind: "example",
+      title: "Counting the points above a root",
+      answer: "2",
+      problem: String.raw`How many pairs of real numbers $(x,y)$ satisfy $y^2=x$ and $(x-1)y=x-1$? How many if the second equation is $(x-1)y=0$?`,
+      solution: String.raw`__The eliminant.__ The first equation is $y^2+0\cdot y-x=0$, so $P=0$ and $Q=-x$. The second is already $Uy+V=0$ with $U=x-1$ and $V=-(x-1)$. By {{ref:resultant}},
+$$\begin{aligned}R&=V^2-PUV+QU^2=(x-1)^2-x(x-1)^2\\&=(1-x)(x-1)^2,\end{aligned}$$
+whose only root is $x=1$.
+
+__The points above it.__ At $x=1$, $U=V=0$, so by part 3 both roots of $y^2=1$ are common: the pairs $(1,1)$ and $(1,-1)$. There are $\boxed2$ solutions. Dividing the second equation by $x-1$ first would leave $y=1$ and lose $(1,-1)$. {{ref:fig:stress}} shows the parabola and the line $x=1$.
+
+__The variant.__ With $(x-1)y=0$, $V=0$ and $R=-x(x-1)^2$. At $x=0$, $U=-1\ne0$, so part 2 gives the single point $y=0$. At $x=1$, $U=V=0$ again gives $y=\pm1$. There are $3$ solutions.`
+    },
+    "c-u0": {
+      kind: "checkpoint",
+      q: String.raw`At a root $x$ of the eliminant where $U=V=0$, how many common roots $y$ are there?`,
+      choices: [String.raw`Exactly one, $y=-\frac VU$.`, String.raw`One or two: every root of the quadratic is common.`, String.raw`None.`, String.raw`Infinitely many.`],
+      answer: "B",
+      solution: String.raw`When $U=V=0$ the reduced second equation holds for every $y$, so the common roots are the roots of $y^2+Py+Q$: two, or one if it has a double root. Choice (A) divides by $U=0$. Choice (D) forgets that $y$ must still satisfy the quadratic.`
+    },
+    "e-smt11": {
+      kind: "example",
+      slug: "2011-smt-algebra-2",
+      solution: String.raw`__Reduce the second equation.__ The circle is the monic quadratic $y^2+0\cdot y+\left(x^2-1\right)=0$. In the second curve replace $y^2$ by $1-x^2$:
+$$\begin{aligned}&2x^2+2xy+\left(1-x^2\right)-2x-2y\\&\quad=(x-1)^2+2(x-1)\,y.\end{aligned}$$
+So $U=2(x-1)$ and $V=(x-1)^2$.
+
+__The eliminant.__ With $P=0$ and $Q=x^2-1$,
+$$\begin{aligned}R&=V^2+QU^2=(x-1)^2\left((x-1)^2+4\left(x^2-1\right)\right)\\&=(x-1)^3(5x+3).\end{aligned}$$
+
+__The points.__ At $x=1$, $U=V=0$: the common roots are the roots of $y^2=0$, giving the known point $(1,0)$. At $x=-\frac35$, $U\ne0$ and $y=-\frac VU=\frac{1-x}2=\frac45$. The other point is $\left(-\frac35,\frac45\right)$, which is on the circle. {{ref:fig:smt11}} shows both curves.`
+    },
+    "p-own-res": {
+      kind: "practice",
+      title: "Two points above one value",
+      answer: "3",
+      problem: String.raw`How many pairs of real numbers $(x,y)$ satisfy $y^2-2y=x$ and $xy=x$?`,
+      solution: String.raw`Here $P=-2$, $Q=-x$, and the second equation is $Uy+V=0$ with $U=x$, $V=-x$. Then $R=x^2-2x^2-x^3=-x^2(x+1)$. At $x=0$, $U=V=0$, so both roots of $y^2-2y=0$ count: $(0,0)$ and $(0,2)$. At $x=-1$, $y=-\frac VU=1$, and indeed $1-2=-1$: the point $(-1,1)$. There are $\boxed3$ solutions.`
+    },
+    "p-ahsme85": {
+      kind: "practice",
+      slug: "1985-ahsme-19",
+      answer: "A",
+      solution: String.raw`__Project onto $y$.__ On the parabola $x^2=\frac yA$ with $y\ge0$. Substituting into the second equation, $y^2-\left(4+\frac1A\right)y+3=0$. Its discriminant exceeds $16-12>0$, and its roots have product $3$ and a positive sum, so both are positive.
+
+__Lift.__ Each positive $y$ gives two values $x=\pm\sqrt{y/A}$, so there are exactly $4$ intersection points for every $A>0$: choice $\boxed{\text{(A)}}$. {{ref:fig:ahsme85}} shows the case $A=\frac12$.
+
+{{fig:ahsme85}}`
+    },
+    "p-ahsme83": {
+      kind: "practice",
+      slug: "1983-ahsme-22",
+      answer: "B",
+      solution: String.raw`The graphs meet where $x^2+2bx+1=2ax+2ab$, that is $x^2+2(b-a)x+1-2ab=0$. They do not meet exactly when this has no real root: $(b-a)^2-(1-2ab)<0$, which simplifies to $a^2+b^2<1$. So $S$ is the open unit disk in {{ref:fig:ahsme83}}, with area $\pi$: choice $\boxed{\text{(B)}}$.
+
+{{fig:ahsme83}}`
+    },
+    "e-hmmt21n": {
+      kind: "example",
+      slug: "2021-hmmt-november-general-10",
+      answer: "5272",
+      solution: String.raw`__The target as a variable.__ Let $p=xyz$. If $p=0$ one letter is $0$, and each case contradicts an equation ($x=0$ gives $0=1$; $y=0$ forces $z=2$ and then $0=2$; $z=0$ forces $y=2$ and $x=\frac13$, and then $0=4$). So $x$, $y$, $z$, $p$ are nonzero, and the equations read
+$$\begin{gathered}x(1+y)=1-p,\qquad y(1+z)=2-p,\\ z(1+x)=4-p.\end{gathered}$$
+
+__Each letter in terms of $p$.__ From the second equation, $y=2-p-yz=2-p-\frac px$. From the first, $y=\frac{1-p}x-1$. Equating, $3-p=\frac1x$, so $x=\frac1{3-p}$. In the same way $y=\frac2{5-p}$ and $z=\frac4{2-p}$.
+
+__The eliminant in $p$.__ Then $p=xyz=\frac8{(3-p)(5-p)(2-p)}$, that is
+$$p^4-10p^3+31p^2-30p+8=0.$$
+With $w=p^2-5p$ the left side is $w^2+6w+8=(w+2)(w+4)$, so $p^2-5p+4=0$ or $p^2-5p+2=0$: $p\in\left\{1,4,\frac{5\pm\sqrt{17}}2\right\}$.
+
+__Every candidate lifts.__ None of these is $2$, $3$ or $5$, so $x$, $y$, $z$ are defined, and each step above is reversible when the letters are nonzero. The largest value is $\frac{5+\sqrt{17}}2$, so the answer is $1000\cdot5+100\cdot1+10\cdot17+2=\boxed{5272}$. Eliminating toward $x$ instead would have produced an equation for $x$ and then a separate search for the largest product.`
+    },
+    "e-ident": {
+      kind: "example",
+      title: "An eliminant that vanishes identically",
+      problem: String.raw`For which real numbers $a$ does the system $(y-1)(y-x)=0$, $y-1+a(x-1)=0$ have infinitely many solutions? For the other values of $a$, how many solutions are there, and how many if the first equation is replaced by $\frac{(y-1)(y-x)}{x-1}=0$?`,
+      solution: String.raw`__The eliminant.__ The second equation gives $y=1-a(x-1)$. Substituting into the first,
+$$\begin{aligned}(y-1)(y-x)&=-a(x-1)\cdot(1-x)(1+a)\\&=a(1+a)(x-1)^2.\end{aligned}$$
+
+__Generic $a$.__ If $a\ne0$ and $a\ne-1$, the eliminant vanishes only at $x=1$, where $y=1$: one solution, $(1,1)$.
+
+__The identical cases.__ If $a=0$, the second equation is $y=1$, which is one of the two lines that make up the first equation; if $a=-1$, it is $y=x$, the other line. In both cases the eliminant is $0$ for every $x$, and every point of the shared line is a solution.
+
+__A removed point.__ With the denominator $x-1$, the point $(1,1)$ is forbidden. Then for generic $a$ there is no solution at all, and for $a=0$ or $a=-1$ the solutions are the shared line without $(1,1)$. The same eliminant gives different answers once the excluded set is rechecked.`
+    },
+    "p-ahsme83b": {
+      kind: "practice",
+      slug: "1983-ahsme-13",
+      answer: "E",
+      solution: String.raw`The target is a sum of squares, and each square is a ratio of the given products: $x^2=\frac{(xy)(xz)}{yz}=\frac{ab}c$, and likewise $y^2=\frac{ac}b$, $z^2=\frac{bc}a$. Adding, $x^2+y^2+z^2=\frac{(ab)^2+(ac)^2+(bc)^2}{abc}$, choice $\boxed{\text{(E)}}$. No square root is needed.`
+    },
+    "p-own-target": {
+      kind: "practice",
+      title: "The largest sum",
+      answer: "2",
+      problem: String.raw`Real numbers $x$ and $y$ satisfy $x^2+xy+y^2=3$. What is the largest possible value of $x+y$?`,
+      solution: String.raw`Let $s=x+y$ and $p=xy$. The equation is $s^2-p=3$, so $p=s^2-3$. Real $x$ and $y$ exist exactly when $s^2\ge4p=4s^2-12$, that is $s^2\le4$. The largest value is $\boxed2$, attained at $x=y=1$.`
+    },
+    "p-aime18": {
+      kind: "practice",
+      slug: "2018-aime-ii-5",
+      answer: "74",
+      solution: String.raw`__One square first.__ $x^2=\frac{(xy)(zx)}{yz}=\frac{(-80-320i)(-96+24i)}{60}=256+480i=(20+12i)^2$. So $x=\pm(20+12i)$; take the plus sign (the minus sign negates everything).
+
+__The other two.__ $y=\frac{xy}x=\frac{-80-320i}{20+12i}=-10-10i$ and $z=\frac{zx}x=\frac{-96+24i}{20+12i}=-3+3i$. Then $x+y+z=7+5i$, and $a^2+b^2=49+25=\boxed{74}$.`
+    },
+    "p-bmt20": {
+      kind: "practice",
+      slug: "2020-bmt-algebra-7",
+      answer: "77",
+      solution: String.raw`Let $u=a-\frac1b$, $v=b-\frac1c$, $w=c-\frac1a$. Then $u+v+w=(a+b+c)-\left(\frac1a+\frac1b+\frac1c\right)=0$, so $u^3+v^3+w^3=3uvw$. Expanding the product,
+$$\begin{aligned}uvw&=abc-(a+b+c)+\left(\tfrac1a+\tfrac1b+\tfrac1c\right)-\tfrac1{abc}\\&=5-\tfrac15=\tfrac{24}5.\end{aligned}$$
+So the value is $\frac{72}5$, and $m+n=\boxed{77}$.`
+    },
+    "r-amc15": {
+      kind: "practice",
+      slug: "2015-amc-10a-16",
+      answer: "B",
+      solution: String.raw`Subtracting, $y-x=(x-2)^2-(y-2)^2=(x-y)(x+y-4)$. Since $x\ne y$, $x+y-4=-1$ and $x+y=3$. Adding, $x+y+8=x^2+y^2-4(x+y)+8$, so $x^2+y^2=5(x+y)=15$: choice $\boxed{\text{(B)}}$.`
+    },
+    "r-amc13": {
+      kind: "practice",
+      slug: "2013-amc-12a-8",
+      answer: "D",
+      solution: String.raw`The equation says $x-y=\frac2y-\frac2x=\frac{2(x-y)}{xy}$. Since $x\ne y$, $xy=2$: choice $\boxed{\text{(D)}}$.`
+    },
+    "r-ahsme87": {
+      kind: "practice",
+      slug: "1987-ahsme-15",
+      answer: "D",
+      solution: String.raw`The second equation is $xy(x+y)+(x+y)=7(x+y)=63$, so $x+y=9$. Then $x^2+y^2=81-12=69$, choice $\boxed{\text{(D)}}$. The numbers are real, since $81\ge24$.`
+    },
+    "r-smt19": {
+      kind: "practice",
+      slug: "2019-smt-algebra-3",
+      answer: "-21",
+      solution: String.raw`With $s=2$ and $p=xy$, $x^4+y^4=\left(4-2p\right)^2-2p^2=2p^2-16p+16=1234$, so $p^2-8p-609=0$ and $p=29$ or $p=-21$. Real $x$ and $y$ need $4\ge4p$, so $xy=\boxed{-21}$.`
+    },
+    "r-hmmt10": {
+      kind: "practice",
+      slug: "2010-hmmt-february-algebra-1",
+      answer: "(3+sqrt(17))/2",
+      solution: String.raw`Let $u=y^2>0$. Then $x=u+3$ and $(u+3)^2+u^2=13$, so $u^2+3u-2=0$ and $u=\frac{-3+\sqrt{17}}2$, the positive root. Hence $x=\boxed{\frac{3+\sqrt{17}}2}$.`
+    },
+    "r-cmimc21b": {
+      kind: "practice",
+      slug: "2021-cmimc-algebra-and-number-theory-division-2-2",
+      answer: "1",
+      solution: String.raw`The number $b^2$ is positive and satisfies $t+t^2=1$, the same equation as $a$. That equation has one positive root, since its roots have product $-1$, so $b^2=a$. Then $a^2+b^2=a^2+a=\boxed1$.`
+    },
+    "r-lehigh06": {
+      kind: "practice",
+      slug: "2006-lehigh-math-contest-24",
+      answer: "57",
+      solution: String.raw`Here $e_1=0$, $e_2=-17$, $e_3=19$, and $a^3+b^3+c^3=e_1^3-3e_1e_2+3e_3=\boxed{57}$. Equivalently, each root satisfies $t^3=17t+19$, and adding gives $17\cdot0+57$.`
+    },
+    "r-hmmt05": {
+      kind: "practice",
+      slug: "2005-hmmt-february-algebra-3",
+      answer: "-1/2",
+      solution: String.raw`With $e_1=0$, $x^2+y^2+z^2=e_1^2-2e_2=-2e_2$, which is positive since the numbers are distinct. So the ratio is $\frac{e_2}{-2e_2}=-\frac12$ for every such triple, and the maximum is $\boxed{-\frac12}$.`
+    },
+    "r-amc12": {
+      kind: "practice",
+      slug: "2012-amc-10a-24",
+      answer: "E",
+      solution: String.raw`Adding the two equations, $2a^2+2b^2+2c^2-2ab-2ac-2bc=14$, that is $(a-b)^2+(b-c)^2+(c-a)^2=14$. With $d_1=a-b\ge0$ and $d_2=b-c\ge0$, $d_1^2+d_2^2+(d_1+d_2)^2=14$ forces $\{d_1,d_2\}=\{1,2\}$. If $d_1=2$, $d_2=1$, the first equation becomes $8a-13=2011$, so $a=253$; if $d_1=1$, $d_2=2$, it becomes $7a-10=2011$, which has no integer solution. So $a=253$, choice $\boxed{\text{(E)}}$.`
+    },
+    "r-own-cyc": {
+      kind: "practice",
+      title: "Cyclic sums with zero sum",
+      answer: "-1",
+      problem: String.raw`Real numbers $x$, $y$, $z$ satisfy $x+y+z=0$, $xy+yz+zx=-7$ and $xyz=-6$. What is the smallest possible value of $x^2y+y^2z+z^2x$?`,
+      solution: String.raw`By {{ref:cyclic}}, $A+B=0-3(-6)=18$ and $AB=(-7)^3+0-0+9\cdot36=-19$. So $A$ and $B$ are the roots of $T^2-18T-19=(T-19)(T+1)$, and the smallest value is $\boxed{-1}$, attained at $(1,2,-3)$.`
+    },
+    "r-bmt25": {
+      kind: "practice",
+      slug: "2025-bmt-algebra-5",
+      answer: "3cbrt(2)/2",
+      solution: String.raw`__Three cubes.__ The equations say $(a+b)^3=2$, $(b+c)^3=16$, $(c+a)^3=54$, and $a+b+c$ is half the sum of the three bases. With $\omega=e^{2\pi i/3}$, the bases are $\sqrt[3]2\,\omega^i$, $2\sqrt[3]2\,\omega^j$, $3\sqrt[3]2\,\omega^k$, and every choice gives a solution $(a,b,c)$ of the linear system.
+
+__Real sums.__ The imaginary part of $\omega^i+2\omega^j+3\omega^k$ is a multiple of $s_i+2s_j+3s_k$, where $s=0$ for $\omega^0$, $1$ for $\omega$ and $-1$ for $\omega^2$. It vanishes only for $(0,0,0)$ and $\pm(1,1,-1)$. These give the sums $6\sqrt[3]2$ and $-3\sqrt[3]2$, so $a+b+c$ is $3\sqrt[3]2$ or $-\frac32\sqrt[3]2$. The sum of the distinct real values is $\boxed{\frac32\sqrt[3]2}$.`
+    },
+    "r-smt18": {
+      kind: "practice",
+      slug: "2018-smt-algebra-9",
+      answer: "18,21,25",
+      solution: String.raw`__The system is a product.__ The five equations say that
+$$\begin{aligned}&\left(x^3+ax^2+bx+c\right)\left(x^2+dx+e\right)\\&\quad=x^5+12x^4+57x^3+134x^2+156x+72,\end{aligned}$$
+since the left side has coefficients $a+d$, $b+ad+e$, $c+bd+ae$, $cd+be$, $ce$.
+
+__Factor.__ The right side vanishes at $x=-2$ and $x=-3$, and it equals $(x+2)^3(x+3)^2$. The monic integer quadratic factors are $(x+2)^2$, $(x+2)(x+3)$ and $(x+3)^2$, with cubic cofactors $(x+2)(x+3)^2$, $(x+2)^2(x+3)$ and $(x+2)^3$. Reading off $b$ and $d$: $21+4=25$, $16+5=21$, $12+6=18$. The values of $b+d$ are $\boxed{18,21,25}$.`
+    },
+    "h-hmmt25n": {
+      kind: "practice",
+      slug: "2025-hmmt-november-general-9",
+      answer: "1/91",
+      hints: [String.raw`After multiplying the first equation by $a$, which terms depend only on $a$, and which are the same in all three equations?`],
+      solution: String.raw`__One cubic for all three.__ Let $S=a+b+c$ and $P=abc$. The first left side is $100a^2+10a(b+c)+bc=90a^2+10aS+\frac Pa$. Multiplying the equation by $a$,
+$$90a^3+(10S-1)a^2+P-1=0.$$
+The other two equations give the same cubic in $b$ and in $c$. Since $a$, $b$, $c$ are distinct, they are its three roots.
+
+__Vieta.__ The sum of the roots is $S=-\frac{10S-1}{90}$, so $S=\frac1{100}$. The coefficient of $t$ is $0$, so $ab+bc+ca=0$. The product is $P=-\frac{P-1}{90}$, so $P=\boxed{\frac1{91}}$.`
+    },
+    "h-umd24": {
+      kind: "practice",
+      slug: "2024-umd-hsmc-part-i-23",
+      answer: "D",
+      hints: [String.raw`Subtract the equations. What is left, and what does it say about $y-x$ and $x+y-1$?`],
+      solution: String.raw`__Subtract.__ Subtracting the first equation from the second, $(y-x)(x+y-1)=n-m=:d\ge0$, and $z$ is then determined by either equation. If $d=0$ there are infinitely many triples, so $d\ge1$.
+
+__Factor pairs.__ Write $A=y-x$ and $B=x+y-1$. Then $A+B=2y-1$ is odd, so $A$ and $B$ have opposite parity, and each ordered factorization $AB=d$ with opposite parities gives one integer triple. If $d=2^ko$ with $o$ odd, the even factor must carry all of $2^k$ (so $k\ge1$), and there are $\tau(o)$ choices for the odd factor, $2$ for which of $A$, $B$ is odd, and $2$ for the signs: $4\tau(o)$ triples.
+
+__Exactly four.__ So $\tau(o)=1$: $d$ is $2,4,8,16$ or $32$. The pairs with $0<m<n\le50$ and $n-m=d$ number $50-d$, for a total of $48+46+42+34+18=188$, choice $\boxed{\text{(D)}}$.`
+    },
+    "h-cmimc17": {
+      kind: "practice",
+      slug: "2017-cmimc-algebra-7",
+      answer: "13",
+      hints: [String.raw`Let $S=a+b+c$. How is $\frac{a^2}{b+c}$ related to $\frac a{b+c}$?`],
+      solution: String.raw`__The sum.__ Let $S=a+b+c$. Since $a^2=a\left(S-(b+c)\right)$, $\frac{a^2}{b+c}=S\cdot\frac a{b+c}-a$. Summing, $32=9S-S$, so $S=4$. In the same way $\frac{a^3}{b+c}=S\frac{a^2}{b+c}-a^2$, so $122=4\cdot32-\left(a^2+b^2+c^2\right)$, giving $a^2+b^2+c^2=6$ and $e_2=\frac{16-6}2=5$.
+
+__The product.__ Now $\frac a{4-a}=\frac4{4-a}-1$, so the first equation says $\sum\frac1{4-a}=3$. Over a common denominator,
+$$\begin{aligned}\sum\frac1{4-a}&=\frac{\sum(4-b)(4-c)}{(4-a)(4-b)(4-c)}\\&=\frac{48-8S+e_2}{64-16S+4e_2-e_3}=\frac{21}{20-e_3}.\end{aligned}$$
+So $20-e_3=7$ and $abc=\boxed{13}$.`
+    },
+    "h-smt23": {
+      kind: "practice",
+      slug: "2023-smt-algebra-9",
+      answer: "5",
+      hints: [String.raw`The second equation is about $x^3+y^3+z^3$ and $xyz$. Which factorization does that suggest?`],
+      solution: String.raw`__The sum is zero.__ Clearing denominators, the second equation is $x^3+y^3+z^3=3xyz$, that is $(x+y+z)\left(x^2+y^2+z^2-xy-yz-zx\right)=0$. The second factor is half the left side of the first equation, so it equals $12yz\ne0$. Hence $x+y+z=0$.
+
+__The ratio.__ Then $x^2+y^2+z^2=-2e_2$, so the first equation says $2\left(-2e_2-e_2\right)=24yz$, that is $e_2=-4yz$. But $e_2=x(y+z)+yz=-x^2+yz$. So $-x^2+yz=-4yz$, $x^2=5yz$, and $\frac{x^2}{yz}=\boxed5$.`
+    },
+    "h-smt12": {
+      kind: "practice",
+      slug: "2012-smt-algebra-8",
+      answer: "2,cbrt(1/2)",
+      hints: [String.raw`The two left sides are the two cyclic sums. What do their sum and product say about $e_1$ and $e_2$?`],
+      solution: String.raw`__Two equations in $e_1$, $e_2$.__ Here $A=-1$, $B=5$, $e_3=-2$. By {{ref:cyclic}}, $A+B=4=e_1e_2+6$, so $e_1e_2=-2$, and
+$$\begin{aligned}AB=-5&=e_2^3-2e_1^3-6e_1e_2e_3+36\\&=e_2^3-2e_1^3+12.\end{aligned}$$
+With $e_2=-\frac2{e_1}$ and $w=e_1^3$: $-\frac8w-2w=-17$, so $2w^2-17w+8=0$ and $w=8$ or $w=\frac12$.
+
+__Both lift.__ For either value the numbers are the roots of $t^3-e_1t^2+e_2t+2$, and $(x-y)^2(y-z)^2(z-x)^2=(A-B)^2=36>0$. A real cubic with a pair of nonreal roots $u\pm iv$ would make this product negative, since one factor is $(2iv)^2=-4v^2$, so all three roots are real and distinct. Swapping two of them exchanges $A$ and $B$, so one order has $A=-1$. The values of $x+y+z$ are $\boxed{2,\sqrt[3]{1/2}}$.`
+    },
+    "h-aime15": {
+      kind: "practice",
+      slug: "2015-aime-ii-14",
+      answer: "89",
+      hints: [String.raw`Both equations are $(xy)^3$ or $(xy)^4$ times a symmetric expression. Which ratio removes most of them?`],
+      solution: String.raw`__Symmetric form.__ With $s=x+y$ and $p=xy$, the equations are $p^4s=810$ and $p^3\left(x^3+y^3\right)=p^3\left(s^3-3ps\right)=945$. The target is $2\left(s^3-3ps\right)+p^3$.
+
+__Direction first.__ Dividing, $\frac{ps}{s^3-3ps}=\frac67$, so $25ps=6s^3$ and $p=\frac{6s^2}{25}$ ($s\ne0$). Then $p^4s=\frac{6^4s^9}{25^4}=810$ gives $s^9=\frac{5^9}{2^3}$, so $s=\frac5{\sqrt[3]2}$ and $p=3\sqrt[3]2$. These are real with $s^2\ge4p$, so real $x$ and $y$ exist.
+
+__The target.__ $s^3-3ps=\frac{125}2-45=\frac{35}2$ and $p^3=54$, so the value is $35+54=\boxed{89}$.`
+    }
   },
-  review: {
-    title: "Review Problems",
-    items: ["r3", "r4", "r5", "r6", "r7", "r8", "r9", "r10", "r12", "h4", "h2", "h3", "m1", "m2"],
-  },
-  challenge: {
-    title: "Challenge Problems",
-    items: ["h1", "positive", "h5", "reverse", "classify"],
-  },
+  review: { title: "Review Problems", items: ["r-amc13", "r-ahsme87", "r-amc15", "r-smt19", "r-hmmt10", "r-cmimc21b", "r-hmmt05", "r-own-cyc", "r-lehigh06", "r-amc12", "r-bmt25", "r-smt18"] },
+  challenge: { title: "Challenge Problems", items: ["h-hmmt25n", "h-umd24", "h-cmimc17", "h-smt23", "h-smt12", "h-aime15"] }
 };
