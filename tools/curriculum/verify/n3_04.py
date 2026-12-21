@@ -301,6 +301,10 @@ def quads(n):
 cands = [n for n in range(77, 41581, 77) if quads(n) == 77000]
 assert cands[0] == 27720
 V["r-amc16"] = cands[0]; LETTER["2016-amc-12b-24"] = ("D", 27720)
+for g in range(1, 9):                                                     # r-amc16: the per-prime count is 2(6g^2+1)
+    assert sum(1 for q in itertools.product(range(g + 1), repeat=4) if min(q) == 0 and max(q) == g) == 2 * (6 * g * g + 1)
+assert [g for g in range(1, 100) if 9625 % (6 * g * g + 1) == 0] == [1, 2, 3, 8]
+assert sorted(sorted(c) for c in itertools.combinations_with_replacement([7, 25, 55, 385], 3) if math.prod(c) == 9625) == [[7, 25, 55]]
 V["r-aime19ii"] = sum(n for n in range(20, 2019, 20) if T[n] == 20) // 20
 sols, n = [], 1
 while len(sols) < 6:
@@ -311,6 +315,9 @@ from decimal import Decimal, getcontext
 getcontext().prec = 400
 Sd = sum(Decimal(1) / (Decimal(10) ** k - 1) for k in range(1, 400))
 V["r-aime26"] = int(Sd * Decimal(10) ** 100) % 1000
+assert Fr(int(T[101]), 10) + Fr(int(T[102]), 100) + Fr(int(T[103]), 1000) == Fr(282, 1000)   # r-aime26: the tail t
+assert sum(2 * math.sqrt(n) / 10 ** (n - 100) for n in range(104, 400)) < 0.01
+assert 0 < Sd * Decimal(10) ** 100 - sum(int(T[n]) * Decimal(10) ** (100 - n) for n in range(1, 101)) < 1
 def nice_set(k):
     out = set()
     def rec(val, mn):

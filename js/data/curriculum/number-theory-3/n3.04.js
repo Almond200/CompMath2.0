@@ -119,7 +119,7 @@ __Proof.__ A lattice point with $ab\le N$ cannot have both $a>s$ and $b>s$, sinc
 
 ### Equal floor quotients
 
-The sum $\sum_{d\le N}\lfloor N/d\rfloor$ has $N$ terms, but the quotient $\lfloor N/d\rfloor$ takes few values. For $d\le s$ the values $\lfloor N/d\rfloor$ are all different and at least $s$. For $d>s$ the quotient is less than $\sqrt N$, so it is one of $1,\dots,s$. Each value $q$ is taken for the block of $d$ with $\frac N{q+1}<d\le\frac Nq$.
+The sum $\sum_{d\le N}\lfloor N/d\rfloor$ has $N$ terms, but the quotient $\lfloor N/d\rfloor$ takes few values. For $d\le s$ the values $\lfloor N/d\rfloor$ are all different, since for $d<s$ the gap $\frac Nd-\frac N{d+1}=\frac N{d(d+1)}$ is at least $1$, and they are at least $s$. For $d>s$ the quotient is less than $\sqrt N$, so it is one of $1,\dots,s$. Each value $q$ is taken for the block of $d$ with $\frac N{q+1}<d\le\frac Nq$.
 
 Count the values exactly. The small values $q=1,\dots,s$ all occur: the value $q$ is $\lfloor N/d\rfloor$ for $d=\lfloor N/q\rfloor$. The large values $\lfloor N/d\rfloor$, $d\le s$, are $s$ more, but the smallest of them, $\lfloor N/s\rfloor$, equals $s$ when $N<s(s+1)$. So there are $2s-1$ values when $s^2\le N<s^2+s$, and $2s$ values when $s^2+s\le N<(s+1)^2$. Compare a square with its predecessor: $N=s^2$ gives $2s-1$, and $N=s^2-1$, whose root is $s-1$ and which is at least $(s-1)^2+(s-1)$, gives $2s-2$.
 
@@ -176,7 +176,7 @@ where $\operatorname{rad}(n)$ is the product of the distinct primes of $n$ and $
 
 The same sorting works for one modulus with weights. The $k\le n$ with $\gcd(k,n)=d$ are $k=dj$ with $j\le n/d$ and $\gcd(j,n/d)=1$, and there are $\varphi(n/d)$ of them. So for any function $h$,
 $$\sum_{k=1}^nh\big(\gcd(k,n)\big)=\sum_{d\mid n}h(d)\,\varphi\!\left(\frac nd\right).$$
-With $h(d)=1$ this is $\sum_{d\mid n}\varphi(d)=n$ again. With $h(d)=d$ the sum $\sum_{k\le n}\gcd(k,n)$ is a divisor sum of the multiplicative function $d\mapsto d\,\varphi(n/d)$; at a prime power it is $\sum_{i=0}^ep^i\varphi\left(p^{e-i}\right)=(e+1)p^e-ep^{e-1}$. Sums of powers of the units of $n$ are found the same way: the full sum $\sum_{k\le n}k^j$ splits into classes by $\gcd(k,n)$, and the classes are smaller versions of the same sum.
+With $h(d)=1$ this is $\sum_{d\mid n}\varphi(d)=n$ again. With $h(d)=d$ the sum $\sum_{k\le n}\gcd(k,n)=\sum_{d\mid n}d\,\varphi(n/d)$ is multiplicative in $n$, since the term $d\,\varphi(n/d)$ factors over the primes of $n$ when $d$ is chosen one prime power at a time, as in {{ref:prodform}}. At a prime power it is $\sum_{i=0}^ep^i\varphi\left(p^{e-i}\right)=(e+1)p^e-ep^{e-1}$. Sums of powers of the units of $n$ come from the full sum $\sum_{k\le n}k^j$ by the inclusion–exclusion of the previous subsection: the multiples of $d$ contribute $d^j\sum_{i\le n/d}i^j$ in place of $\lfloor n/d\rfloor$.
 
 {{item:e-pumac21}}
 
@@ -366,7 +366,7 @@ __Recognize.__ $2e+1=\tau\left(p^{2e}\right)$, so $f(n)=\tau\left(n^2\right)$. F
       answer: "B",
       q: String.raw`Let $n=2^4\cdot3^3\cdot5^2\cdot7$. For which condition on a divisor $d$ of $n$ is the number of such divisors a product of one count for each prime?`,
       choices: [String.raw`$d\equiv1\pmod3$`, String.raw`$d$ is a perfect cube`, String.raw`$d$ ends in the digit $1$`, String.raw`$d<\sqrt n$`],
-      solution: String.raw`(B) is separable: $d=2^a3^b5^c7^e$ is a cube exactly when each exponent is a multiple of $3$, so the count is $2\cdot2\cdot1\cdot1=4$. (A) is the tempting one, since each prime has a fixed residue modulo $3$, but the residues of $2^a$, $5^c$ and $7^e$ multiply, so the condition $3\nmid d$ with $(-1)^{a+c}\equiv1$ ties $a$ and $c$ together. (C) is a residue condition modulo $10$ and couples $3$ and $7$, as in the opening. (D) compares the size of the whole divisor and couples every exponent.`
+      solution: String.raw`(B) is separable: $d=2^a3^b5^c7^e$ is a cube exactly when each exponent is a multiple of $3$, so the count is $2\cdot2\cdot1\cdot1=4$. (A) is the tempting one, since each prime has a fixed residue modulo $3$, but the residues of $2^a$, $5^c$ and $7^e$ multiply, so the condition is $3\nmid d$ and $(-1)^{a+c}\equiv1\pmod3$, which ties $a$ and $c$ together. (C) is a residue condition modulo $10$ and couples $3$ and $7$, as in the opening. (D) compares the size of the whole divisor and couples every exponent.`
     },
     "c-mod4": {
       kind: "checkpoint",
@@ -526,7 +526,7 @@ __List.__ $6,8,10,14,15,21,22,26,27,33$, with sum $\boxed{182}$.`
       kind: "practice",
       slug: "2017-bmt-discrete-math-10",
       answer: "-652",
-      hints: [String.raw`The sum has the shape $\sum_ng(n)\lfloor64/n\rfloor$. Of which function is it the summatory sum, and does that function behave differently on odd and on even numbers?`],
+      hints: [String.raw`The sum has the shape $\sum_ng(n)\lfloor64/n\rfloor$. Of which function is it the summatory function, and does that function behave differently on odd and on even numbers?`],
       solution: String.raw`__Reverse.__ By {{ref:swap}} the sum is $\sum_{m\le64}h(m)$, where $h(m)=\sum_{n\mid m}(-1)^n\varphi(n)$.
 
 __Odd $m$.__ Every divisor is odd, so $h(m)=-\sum_{n\mid m}\varphi(n)=-m$.
@@ -664,7 +664,7 @@ __Count.__ There are $61$ squarefree numbers up to $100$ ({{ref:p-sqf}}), $60$ o
 __Powers of $2$.__ Only the powers of $2$ can spoil integrality. By Kummer's theorem (N2.5), $v_2\binom{2e}e$ is the number of carries in adding $e+e$ in base $2$, which is $s_2(e)$, the number of ones in the binary form of $e$. With $2^a\parallel n$,
 $$\begin{aligned}v_2(f(n))&=2a-3+\sum_{p^e\parallel n}\big(s_2(e)-2e\big)\\&=s_2(a)-3+\sum_{p\text{ odd}}\big(s_2(e_p)-2e_p\big).\end{aligned}$$
 
-__Least $n$.__ Each odd prime lowers the valuation, so $n=2^a$ with $s_2(a)\ge3$. The least such $a$ is $7$, and $n=\boxed{128}$.`
+__Least $n$.__ Each odd prime lowers the valuation by at least $1$, since $s_2(e)\le e<2e$. Without odd primes we need $s_2(a)\ge3$, so $a\ge7$; with one, $s_2(a)\ge4$, so $a\ge15$ and $n\ge3\cdot2^{15}$. The least $n$ is $2^7=\boxed{128}$.`
     },
     "p-sqf": {
       kind: "practice",
@@ -757,7 +757,7 @@ $$(b+1)(c+1)(d+2)=(b+2)(c+2)(d+1).$$
 
 __$d=0$.__ $2(b+1)(c+1)=(b+2)(c+2)$ simplifies to $bc=2$: $(b,c)=(2,1)$ or $(1,2)$, giving $19^2\cdot53=19133$ or $19\cdot53^2$.
 
-__$d\ge1$.__ Then $n\ge107$ and $\frac{(b+2)(c+2)}{(b+1)(c+1)}=\frac{d+2}{d+1}$. For $d=1$ this is $(b-1)(c-1)=6$, so $\max(b,c)\ge4$ and $n>19^4$. Larger $d$ bring the ratio closer to $1$, which needs $b$ and $c$ larger still. Neither beats $19133$.
+__$d\ge1$.__ Then $\frac{(b+2)(c+2)}{(b+1)(c+1)}=\frac{d+2}{d+1}\le\frac32$. Each factor $\frac{b+2}{b+1}$ is at least $\frac54$ when $b\le3$, and $\left(\frac54\right)^2>\frac32$, so $b\ge4$ or $c\ge4$, and $n\ge19^4\cdot107$. That does not beat $19133$.
 
 __Answer.__ $n=\boxed{19133}$.`
     },
@@ -817,10 +817,10 @@ __Answer.__ $\frac{27904}{32768}=\frac{109}{128}$, and $109+128=\boxed{237}$.`
       slug: "2016-amc-12b-24",
       answer: "D",
       solution: String.raw`__Divide out.__ The quadruples correspond to $(a,b,c,d)/77$ with gcd $1$ and lcm $m=n/77$. At a prime with exponent $g\ge1$ in $m$, the exponent quadruples in $[0,g]$ with minimum $0$ and maximum $g$ number, by inclusion–exclusion,
-$$(g+1)^4-2g^4+(g-1)^4,$$
+$$(g+1)^4-2g^4+(g-1)^4=2\left(6g^2+1\right),$$
 which is $14,50,110,194,302$ for $g=1,\dots,5$.
 
-__Factor $77000$.__ $77000=2^3\cdot5^3\cdot7\cdot11$. The factor $11$ needs $110$ ($g=3$) and the factor $7$ needs $14$ ($g=1$), leaving $50$ ($g=2$). So $m$ has three primes, with exponents $3,2,1$.
+__Factor $77000$.__ Each factor is twice an odd number, and $77000=2^3\cdot9625$ with $9625=5^3\cdot7\cdot11$. So $m$ has exactly three primes, and three numbers $6g^2+1$ multiply to $9625$. The divisors of $9625$ of that form are $7$, $25$, $55$ and $385$ ($g=1,2,3,8$), and $385$ leaves $25$, which is not a product of two of them. So the three are $7\cdot25\cdot55$, and the exponents of $m$ are $3,2,1$.
 
 __Least $n$.__ $m=2^3\cdot3^2\cdot5=360$ and $n=77\cdot360=27720$: $\boxed{\text{D}}$.`
     },
@@ -854,7 +854,7 @@ __Six least.__ $n=8,9,16,25,121,361$, with sum $\boxed{540}$.`
       hints: [String.raw`What is $\frac1{10^k-1}$ as a decimal? Which terms of the sum put a digit in the $n$-th place after the point?`],
       solution: String.raw`__Collect.__ $\frac1{10^k-1}=\sum_{j\ge1}10^{-kj}$, and $10^{-n}$ appears once for each $k\mid n$. So $S=\sum_n\tau(n)10^{-n}$.
 
-__Scale.__ $10^{100}S=\sum_{n\le100}\tau(n)10^{100-n}+t$, where $t=\sum_{n>100}\tau(n)10^{100-n}$. Since $\tau(n)\le2\sqrt n$ (each pair $d,n/d$ has a member at most $\sqrt n$), the terms of $t$ are tiny and $0<t<1$, so the floor is the first sum.
+__Scale.__ $10^{100}S=\sum_{n\le100}\tau(n)10^{100-n}+t$, where $t=\sum_{n>100}\tau(n)10^{100-n}$. Its first terms are $\frac{\tau(101)}{10}+\frac{\tau(102)}{100}+\frac{\tau(103)}{1000}=0.282$. Since $\tau(n)\le2\sqrt n$ (each pair $d,n/d$ has a member at most $\sqrt n$), the terms from $n=104$ on add up to less than $0.01$. So $0<t<1$, and the floor is the first sum.
 
 __Last three digits.__ Only $n=98,99,100$ matter: $100\tau(98)+10\tau(99)+\tau(100)=600+60+9=\boxed{669}$.`
     },
@@ -862,7 +862,7 @@ __Last three digits.__ Only $n=98,99,100$ matter: $100\tau(98)+10\tau(99)+\tau(1
       kind: "practice",
       slug: "2016-aime-ii-11",
       answer: "749",
-      hints: [String.raw`$\tau\left(a^k\right)=\prod(ke_i+1)$. Which residues modulo $k$ can it have, and is every such $N$ reached?`],
+      hints: [String.raw`If $a$ has prime exponents $e_i$, how many divisors does $a^k$ have, and what is that number modulo $k$? Is every such $N$ reached?`],
       solution: String.raw`__$k$-nice numbers.__ $\tau\left(a^k\right)=\prod(ke_i+1)\equiv1\pmod k$. Conversely $N\equiv1\pmod k$ is $\tau\left(2^{N-1}\right)$ with $2^{N-1}=\left(2^{(N-1)/k}\right)^k$. So $N$ is $k$-nice exactly when $N\equiv1\pmod k$.
 
 __Count.__ Below $1000$: $143$ numbers are $\equiv1\pmod7$, $125$ are $\equiv1\pmod8$, and $18$ are $\equiv1\pmod{56}$. So $250$ are nice, and $999-250=\boxed{749}$ are neither.`
@@ -897,7 +897,7 @@ __At $2019=3\cdot673$.__ $(2\cdot3-1)(2\cdot673-1)=5\cdot1345=6725$, and the ans
       kind: "example",
       slug: "2019-hmmt-february-algebra-and-number-theory-8",
       answer: "choose(4038,2019)^2/2^8076",
-      solution: String.raw`__Identify.__ At $n=1$, $f(1)^2=1$, so $f(1)=1$. By {{ref:root}}, $f$ is the unique solution $h$, multiplicative with $h\left(p^e\right)=\binom{2e}e/4^e$.
+      solution: String.raw`__Identify.__ At $n=1$, $f(1)^2=1$, and $f(1)>0$, so $f(1)=1$. By {{ref:root}}, $f$ is the unique solution $h$, multiplicative with $h\left(p^e\right)=\binom{2e}e/4^e$.
 
 __Evaluate.__ $2018^{2019}=2^{2019}\cdot1009^{2019}$, so
 $$f\left(2018^{2019}\right)=\left(\frac{\binom{4038}{2019}}{4^{2019}}\right)^2=\boxed{\frac{\binom{4038}{2019}^2}{2^{8076}}}.$$

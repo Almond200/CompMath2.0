@@ -223,7 +223,11 @@ __Proof.__ The first is Euler's criterion with $a=-1$. For the second, the multi
 
 ### Quadratic reciprocity
 
-For distinct odd primes $p$ and $q$, the symbols $\left(\frac pq\right)$ and $\left(\frac qp\right)$ are tied together. The proof below counts lattice points, and it needs one step first: for odd $a$, the parity of Gauss's $\mu$ is the parity of a sum of floors.
+For distinct odd primes $p$ and $q$, compare the two symbols $\left(\frac pq\right)$ and $\left(\frac qp\right)$ on small cases first.
+
+{{item:c-flip}}
+
+The three opposite pairs, $\{3,7\}$, $\{3,11\}$ and $\{7,11\}$, are exactly the pairs in which both primes are $\equiv3\pmod4$. The symbols are tied together in this way for all odd primes. The proof below counts lattice points, and it needs one step first: for odd $a$, the parity of Gauss's $\mu$ is the parity of a sum of floors.
 
 :::theorem recip | Quadratic reciprocity | $\left(\frac pq\right)\left(\frac qp\right)=(-1)^{\frac{p-1}2\cdot\frac{q-1}2}$
 1. If $p$ is an odd prime and $a$ is odd with $p\nmid a$, then $\left(\frac ap\right)=(-1)^{S}$, where $S=\sum_{k=1}^{h}\left\lfloor\frac{ka}p\right\rfloor$.
@@ -275,9 +279,9 @@ For an odd prime $p$, the polynomial $m^2-m+11$ takes a value divisible by $p$ e
 
 ### Practice
 
-{{item:p-euler41}}
-
 {{item:p-lehigh08}}
+
+{{item:p-euler41}}
 
 {{item:p-pumac17}}
 
@@ -288,7 +292,7 @@ For an odd prime $p$, the polynomial $m^2-m+11$ takes a value divisible by $p$ e
     body: String.raw`### What this chapter established
 
 - The Legendre symbol $\left(\frac ap\right)\equiv a^{(p-1)/2}$ is multiplicative, $x^2\equiv a\pmod p$ has $1+\left(\frac ap\right)$ roots, and $X^{(p-1)/2}-1$ is the product of $X-s$ over the residues $s$ ({{ref:char}}).
-- $ax^2+by^2\equiv c\pmod p$ has $p-\left(\frac{-ab}p\right)$ solutions when $p\nmid c$; the characters of $x$ and $x+c$ have correlation $-1$ ({{ref:conic}}).
+- $ax^2+by^2\equiv c\pmod p$ has $p-\left(\frac{-ab}p\right)$ solutions when $p\nmid c$; the products $\left(\frac xp\right)\left(\frac{x+c}p\right)$ add up to $-1$ ({{ref:conic}}).
 - $m\mid ax^2+bx+c$ exactly when $y=2ax+b$ has $y^2\equiv b^2-4ac\pmod{4|a|m}$, with the side condition $y\equiv b\pmod{2|a|}$ and $y$ read modulo $2|a|m$ ({{ref:complete}}).
 - For odd $p$, $x^2\equiv p^{2t}u\pmod{p^k}$ has $\left(1+\left(\frac up\right)\right)p^t$ roots when $2t<k$, an odd power of $p$ leaves none, and $0$ has $p^{\lfloor k/2\rfloor}$ ({{ref:oddlift}}). An odd $b$ has four square roots modulo $2^k$, $k\ge3$, exactly when $b\equiv1\pmod8$ ({{ref:twolift}}).
 - Gauss's lemma, the laws for $-1$ and $2$, and quadratic reciprocity compute any symbol without a table ({{ref:gauss}}, {{ref:supp}}, {{ref:recip}}).
@@ -305,7 +309,7 @@ For an odd prime $p$, the polynomial $m^2-m+11$ takes a value divisible by $p$ e
 
 ### Where this goes next
 
-N3.6 meets equations that survive every modulus one cares to test and still have no solutions in a bounded range, and needs integer bounds and descent to finish them. N3.7 counts the representations by $x^2-dy^2$ through units, where the residue tests of this chapter decide which norms can occur.
+N3.6 meets equations that no single modulus or factorization settles, some of them with infinitely many solutions, and needs integer bounds and descent to finish them. N3.7 counts the representations by $x^2-dy^2$ through units, where the residue tests of this chapter decide which norms can occur.
 
 ### Reference cards
 
@@ -417,7 +421,7 @@ __$326$ works.__ $326=2\cdot163$ with $163$ prime. If $326\mid(i-j)(i+j)$, then 
     },
     "p-sphere": {
       kind: "practice",
-      title: "The cone $x^2+y^2+z^2\equiv0$",
+      title: String.raw`The cone $x^2+y^2+z^2\equiv0$`,
       answer: "121",
       problem: String.raw`How many triples $(x,y,z)$ of residues modulo $11$ satisfy $x^2+y^2+z^2\equiv0\pmod{11}$?`,
       solution: String.raw`__Fix $z$.__ The pairs $(x,y)$ satisfy $x^2+y^2\equiv-z^2$. Here $\left(\frac{-1}{11}\right)=(-1)^5=-1$.
@@ -487,7 +491,7 @@ so $1+31u\equiv0\pmod3$ and $u\equiv2$. The solution is $x\equiv5+162=\boxed{167
 
 __Modulo $9$.__ $16$ is a unit modulo $9$, and $16\left(4x^2+x+4\right)=(8x+1)^2+63$. So the condition is $(8x+1)^2\equiv0\pmod9$, that is, $3\mid8x+1$, or $x\equiv1\pmod3$: $3$ residues modulo $9$. The discriminant $-63$ is divisible by $9$, so the root is double, and the free digit gives three solutions.
 
-__Modulo $8$.__ By {{ref:complete}}, $y=8x+1$ must satisfy $y^2\equiv-63\equiv65\pmod{128}$, with $y\equiv1\pmod8$ and $y$ read modulo $64$. Since $33^2=1089=8\cdot128+65$, the roots modulo $128$ are $\pm33$ and $\pm33+64$ ({{ref:twolift}}), that is, $\pm33$ modulo $64$. Only $33$ is $\equiv1\pmod8$: one solution, $x=4$.
+__Modulo $8$.__ By {{ref:complete}}, $y=8x+1$ must satisfy $y^2\equiv-63\equiv65\pmod{128}$, with $y\equiv1\pmod8$ and $y$ read modulo $64$. Since $33^2=1089=8\cdot128+65$ and $33$ is a unit, the roots modulo $128$ are the $y=33z$ with $z^2\equiv1$, that is, $z\equiv\pm1$ or $\pm1+64$ (N2.6.2). Modulo $64$ they are $\pm33$. Only $33$ is $\equiv1\pmod8$: one solution, $x=4$.
 
 __Total.__ $1\cdot3=\boxed{3}$: $x\equiv4,28,52$.`
     },
@@ -619,13 +623,19 @@ __Squares modulo $p^n$, $p$ odd.__ By {{ref:oddlift}}, $m\not\equiv0$ is a squar
 $$\frac{f(p^n)}{p^n}=\frac1{p^n}+\sum_{2t<n}\frac{p-1}{2p}\cdot\frac1{p^{2t}}.$$
 As $n\to\infty$ this tends to $\frac{p-1}{2p}\cdot\frac{1}{1-p^{-2}}=\frac p{2(p+1)}$.
 
-__The limit.__ For $p=3$ and $p=5$ the limits are $\frac38$ and $\frac5{12}$, and their product is $\frac{15}{96}=\frac5{32}$. So $p+q=\boxed{37}$.`
+__The limit.__ For $p=3$ and $p=5$ the limits are $\frac38$ and $\frac5{12}$, and their product is $\frac{15}{96}=\frac5{32}$, in lowest terms. The answer is $5+32=\boxed{37}$.`
     },
     "c-gauss": {
       kind: "checkpoint",
       answer: "2",
       q: String.raw`Reduce $3,6,9,12,15,18$ modulo $13$ to signed residues between $-6$ and $6$. How many are negative?`,
       solution: String.raw`$9\equiv-4$, $12\equiv-1$, $15\equiv2$ and $18\equiv5$, so the signed residues are $3,6,-4,-1,2,5$: $\boxed{2}$ negative. Their absolute values $3,6,4,1,2,5$ are $1,\dots,6$ in some order.`
+    },
+    "c-flip": {
+      kind: "checkpoint",
+      answer: "3",
+      q: String.raw`The nonzero squares are $1$ modulo $3$; $1,4$ modulo $5$; $1,2,4$ modulo $7$; and $1,3,4,5,9$ modulo $11$. For each of the six pairs $\{p,q\}$ of distinct primes from $3,5,7,11$, find $\left(\frac pq\right)$ and $\left(\frac qp\right)$. For how many pairs are the two symbols opposite?`,
+      solution: String.raw`$\left(\frac35\right)=\left(\frac53\right)=-1$, $\left(\frac57\right)=\left(\frac75\right)=-1$ and $\left(\frac5{11}\right)=\left(\frac{11}5\right)=1$ are equal pairs. The opposite ones are $\left(\frac37\right)=-1$ with $\left(\frac73\right)=1$, $\left(\frac3{11}\right)=1$ with $\left(\frac{11}3\right)=-1$, and $\left(\frac7{11}\right)=-1$ with $\left(\frac{11}7\right)=1$: $\boxed{3}$ pairs.`
     },
     "e-103": {
       kind: "example",
@@ -685,7 +695,7 @@ each a product of two primes. So the least $n$ is $\boxed{30277}$.`
     },
     "e-1625": {
       kind: "example",
-      title: "The least $n$ with $1625\mid n^2+1$",
+      title: String.raw`The least $n$ with $1625\mid n^2+1$`,
       answer: "57",
       problem: String.raw`Find the least positive integer $n$ such that $1625$ divides $n^2+1$.`,
       solution: String.raw`__No obstruction.__ $1625=5^3\cdot13$, and $5\equiv13\equiv1\pmod4$, so $-1$ is a residue modulo both primes. Each prime power contributes two roots, and there are $2\cdot2=4$ residues modulo $1625$.
@@ -724,7 +734,7 @@ __The witness.__ $m=132$: $132\cdot131+11=17303=11^3\cdot13$. The answer is $\bo
       solution: String.raw`__The discriminant.__ $4\left(m^2+m+41\right)=(2m+1)^2+163$, and the value is odd. So a prime factor $p$ is odd and $-163$ is $0$ or a residue modulo $p$.
 
 __The obstruction.__ For the odd primes below $41$, $-163$ reduces to $2,2,5,2,6,7,8,21,11,23,22$ modulo $3,5,7,11,13,17,19,23,29,31,37$, and each is a non-residue:
-$$\begin{gathered}\left(\tfrac23\right)=\left(\tfrac25\right)=\left(\tfrac2{11}\right)=\left(\tfrac2{19}\right)=-1,\\\left(\tfrac57\right)=\left(\tfrac75\right)=\left(\tfrac25\right)=-1,\\\left(\tfrac6{13}\right)=\left(\tfrac2{13}\right)\left(\tfrac3{13}\right)=(-1)(1)=-1,\\\left(\tfrac7{17}\right)=\left(\tfrac{17}7\right)=\left(\tfrac37\right)=-1,\\\left(\tfrac{21}{23}\right)=\left(\tfrac{-1}{23}\right)\left(\tfrac2{23}\right)=(-1)(1)=-1,\\\left(\tfrac{11}{29}\right)=\left(\tfrac7{11}\right)=-\left(\tfrac4{7}\right)=-1,\\\left(\tfrac{23}{31}\right)=\left(\tfrac{-1}{31}\right)\left(\tfrac2{31}\right)^3=-1,\\\left(\tfrac{22}{37}\right)=\left(\tfrac2{37}\right)\left(\tfrac{11}{37}\right)=(-1)\left(\tfrac4{11}\right)=-1.\end{gathered}$$
+$$\begin{gathered}\left(\tfrac23\right)=\left(\tfrac25\right)=\left(\tfrac2{11}\right)=-1,\\\left(\tfrac8{19}\right)=\left(\tfrac2{19}\right)^3=-1,\\\left(\tfrac57\right)=\left(\tfrac75\right)=\left(\tfrac25\right)=-1,\\\left(\tfrac6{13}\right)=\left(\tfrac2{13}\right)\left(\tfrac3{13}\right)=(-1)(1)=-1,\\\left(\tfrac7{17}\right)=\left(\tfrac{17}7\right)=\left(\tfrac37\right)=-1,\\\left(\tfrac{21}{23}\right)=\left(\tfrac{-1}{23}\right)\left(\tfrac2{23}\right)=(-1)(1)=-1,\\\left(\tfrac{11}{29}\right)=\left(\tfrac7{11}\right)=-\left(\tfrac4{7}\right)=-1,\\\left(\tfrac{23}{31}\right)=\left(\tfrac{-1}{31}\right)\left(\tfrac2{31}\right)^3=-1,\\\left(\tfrac{22}{37}\right)=\left(\tfrac2{37}\right)\left(\tfrac{11}{37}\right)=(-1)\left(\tfrac4{11}\right)=-1.\end{gathered}$$
 So every prime factor is at least $41$.
 
 __The bound.__ A composite value has at least two such factors, so it is at least $41^2=1681$. For $m\le39$ the value is at most $39\cdot40+41=1601$, so it is prime.
@@ -801,7 +811,7 @@ __Remainder.__ $n^2-1\equiv64-1=\boxed{63}\pmod{1000}$.`
     },
     "r-sumsq": {
       kind: "practice",
-      title: "Pairs with $x^2\equiv3y^2$",
+      title: String.raw`Pairs with $x^2\equiv3y^2$`,
       answer: "25",
       problem: String.raw`How many pairs $(x,y)$ of residues modulo $13$ satisfy $x^2\equiv3y^2\pmod{13}$?`,
       solution: String.raw`This is $x^2-3y^2\equiv0$, part 2 of {{ref:conic}} with $-ab=3$. Since $4^2=16\equiv3$, $\left(\frac3{13}\right)=1$, and the count is $1+12\cdot2=\boxed{25}$: $(0,0)$ and $x\equiv\pm4y$ for each $y\ne0$.`
