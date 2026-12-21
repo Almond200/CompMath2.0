@@ -373,7 +373,7 @@ __Removing the divisors of $n$.__ Every divisor of $n$ other than $n$ is a divis
       solution: String.raw`__The forced elements.__ Let $|\mathcal A|=k$, so $|\mathcal B|=12-k$ and $1\le k\le11$. Since $k\notin\mathcal A$, $k\in\mathcal B$; since $12-k\notin\mathcal B$, $12-k\in\mathcal A$. These are different elements unless $k=6$, which is impossible.
 
 __The bijection.__ For $k\ne6$, remove the two forced elements. What is left is a free choice of $k-1$ of the other $10$ elements for $\mathcal A$, and every such choice gives a valid pair. So
-$$N=\sum_{k\ne6}\binom{10}{k-1}=2^{10}-\binom{10}5=1024-252=\boxed{772}.$$`
+$$\begin{aligned}N&=\sum_{k\ne6}\binom{10}{k-1}=2^{10}-\binom{10}5\\&=1024-252=\boxed{772}.\end{aligned}$$`
     },
     "e-squares": {
       kind: "example",
@@ -484,7 +484,7 @@ __The even ones.__ Since $|B|=6-|A|$, $|B|$ is even exactly when $|A|$ is. The p
       slug: "2000-aime-ii-7",
       answer: "137",
       solution: String.raw`Multiply by $19!$: the left side becomes $\sum_{k=2}^9\binom{19}k$ and the right side $19N$. By the symmetry $\binom{19}k=\binom{19}{19-k}$, the sum for $k=0,\dots,9$ is half of $2^{19}$, so
-$$19N=2^{18}-\binom{19}0-\binom{19}1=262144-20=262124.$$
+$$\begin{aligned}19N&=2^{18}-\binom{19}0-\binom{19}1\\&=262144-20=262124.\end{aligned}$$
 So $N=13796$, and the greatest integer less than $\frac N{100}=137.96$ is $\boxed{137}$.`
     },
     "p-aime03": {
@@ -610,7 +610,7 @@ __The power of two.__ The factor $\frac7{37}$ is odd over odd, so $m$ is the exp
       solution: String.raw`__The order.__ Let $a_1=(0,0)$, $b_1=(4,4)$, $a_2=(2,0)$, $b_2=(6,4)$ ({{ref:fig:hmmt14}}). All the paths stay in the strip $0\le y\le4$. A path from $a_2$ to $b_1$ runs from the bottom edge of the strip to the top edge, so it cuts the strip into a left part and a right part; a path from $a_1$ to $b_2$ starts in the left part and ends in the right part, so the two meet, at a lattice point. Here a path is a sequence of lattice points, so sharing a point means sharing a lattice point.
 
 __The determinant.__ By {{ref:planar}},
-$$D=e(a_1,b_1)e(a_2,b_2)-e(a_1,b_2)e(a_2,b_1)=\binom84\binom84-\binom{10}4\binom62=4900-210\cdot15=\boxed{1750}.$$`
+$$\begin{aligned}D&=e(a_1,b_1)e(a_2,b_2)-e(a_1,b_2)e(a_2,b_1)\\&=\binom84\binom84-\binom{10}4\binom62\\&=4900-210\cdot15=\boxed{1750}.\end{aligned}$$`
     },
     "e-rotate": {
       kind: "example",
@@ -731,7 +731,7 @@ __Modulo $2017$.__ For $k\ge5$ the product $2020\cdot2019\cdot2018\cdot2017\cdot
       answer: "1355",
       hints: [String.raw`What do the unsigned and the signed counts of pairs with total $42$ give together, as in {{ref:e-even}}? Which theorem handles binomial coefficients modulo $41$ and $43$?`],
       solution: String.raw`__The count.__ A way is a pair ($A$, $B$) of subsets of the $42$ types with $|A|+|B|=42$ and $|A|$, $|B|$ even; $|B|$ is even exactly when $|A|$ is. As in {{ref:e-even}}, with {{ref:signed}} for the signed count,
-$$N=\frac12\left(\binom{84}{42}+(-1)^{21}\binom{42}{21}\right)=\frac12\left(\binom{84}{42}-\binom{42}{21}\right).$$
+$$\begin{aligned}N&=\frac12\left(\binom{84}{42}+(-1)^{21}\binom{42}{21}\right)\\&=\frac12\left(\binom{84}{42}-\binom{42}{21}\right).\end{aligned}$$
 
 __Modulo $43$.__ By Lucas's theorem ($84=1\cdot43+41$, $42<43$), $\binom{84}{42}\equiv\binom10\binom{41}{42}=0$, and $\binom{42}{21}\equiv(-1)^{21}=-1$ since $\binom{p-1}k\equiv(-1)^k$. So $N\equiv\frac12\equiv22$.
 

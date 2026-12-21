@@ -372,7 +372,7 @@ __Checks.__ The total is $24+30+20+1=75=N(0)$, the first moment $30+40+5=75=N(1)
 $$\sum_\sigma f(f-1)\cdots(f-j+1)=n!.$$
 
 __The fourth power in falling powers.__ Expanding the right side shows
-$$x^4=x(x-1)(x-2)(x-3)+6x(x-1)(x-2)+7x(x-1)+x.$$
+$$\begin{aligned}x^4&=x(x-1)(x-2)(x-3)+6x(x-1)(x-2)\\&\quad+7x(x-1)+x.\end{aligned}$$
 
 __The sum.__ Each falling power sums to $n!=2013!$ over all permutations, so
 $$\sum_\sigma f(\sigma)^4=(1+6+7+1)\cdot2013!=\boxed{15\cdot2013!}.$$
