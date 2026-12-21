@@ -72,7 +72,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
-| [A3.1](books/algebra-3/A3.01-strategic-substitutions-and-hidden-variables.md) | Strategic Substitutions and Hidden Variables | Proposed | 6 | S4 | [Packet](packets/A3.1.md) · Written and checked in preview. |
+| [A3.1](books/algebra-3/A3.01-strategic-substitutions-and-hidden-variables.md) | Strategic Substitutions and Hidden Variables | Proposed | 6 | S4 | [Packet](packets/A3.1.md) · Rewritten by Claude (2026-12-20) and checked in preview. |
 | [A3.2](books/algebra-3/A3.02-advanced-systems-of-equations.md) | Advanced Systems of Equations | Proposed | 5 | S4 | [Packet](packets/A3.2.md) · Written and checked in preview. |
 | [A3.3](books/algebra-3/A3.03-advanced-polynomial-structure-and-root-problems.md) | Advanced Polynomial Structure and Root Problems | Proposed | 7 | S4 | [Packet](packets/A3.3.md) · Written and checked in preview. |
 | [A3.4](books/algebra-3/A3.04-advanced-inequalities-and-constrained-optimization.md) | Advanced Inequalities and Constrained Optimization | Proposed | 7 | S4 | [Packet](packets/A3.4.md) · Written and checked in preview. |
