@@ -55,7 +55,7 @@ In {{ref:e-aime83}} the problem allowed complex numbers, and the answer $4$ came
 
 {{item:p-cmimc21}}
 
-{{item:p-smt25}}
+{{item:p-smt21}}
 
 {{item:p-count}}`
     },
@@ -311,11 +311,13 @@ __Realness decides.__ For $c=\frac{10}3$, $ab=6$ while $a+b=-3$; since $9<24$, $
 
 Complex numbers are allowed, so both cases occur. The sum is $548+612=\boxed{1160}$.`
     },
-    "p-smt25": {
+    "p-smt21": {
       kind: "practice",
-      slug: "2025-smt-algebra-5",
-      answer: "-14",
-      solution: String.raw`Pair the factors: $(s+m+t)(s+m-t)=(s+m)^2-t^2$ and $(s-m+t)(s-m-t)=(s-m)^2-t^2$. Their product expands to $s^4+m^4+t^4-2\left(s^2m^2+m^2t^2+t^2s^2\right)$. The sum of the products of the squares is $\frac{8^2-25}2=\frac{39}2$, so the value is $25-39=\boxed{-14}$. The sum of the cubes is not needed.`
+      slug: "2021-smt-algebra-4",
+      answer: "7",
+      solution: String.raw`With $s=x+y$ and $p=xy$, the first equation gives $p=\frac{s^2-31}2$. The second is $s^3-3ps=154$, so $s^3-\frac32s\left(s^2-31\right)=154$, that is
+$$s^3-93s+308=0=(s-7)\left(s^2+7s-44\right)=(s-7)(s-4)(s+11).$$
+Each value of $s$ gives a pair of complex numbers $x$, $y$ (the roots of $t^2-st+p$), and the question allows complex $x$ and $y$, so all three values occur. The largest is $\boxed7$. By the realness test of {{ref:triples}}, the pairs with $s=7$ ($p=9$) and $s=4$ ($p=-\frac{15}2$) are real and the pair with $s=-11$ ($p=45$) is not, so the answer would be the same for real $x$ and $y$.`
     },
     "p-count": {
       kind: "practice",

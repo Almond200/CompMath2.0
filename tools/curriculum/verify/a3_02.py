@@ -85,11 +85,15 @@ for sol in sp.solve([(a + 1)*(b + 1) - 2, (a**2 + 1)*(b**2 + 1) - 32], [a, b], d
     tot.add(sp.nsimplify(sp.N((sol[a]**4 + 1)*(sol[b]**4 + 1), 40)))
 V["p-cmimc21"] = sum(tot); assert tot == {548, 612}
 S = sp.symbols("S")
-sm, mm, tm = sp.symbols("sm mm tm")
-for sol in sp.solve([sm**2 + mm**2 + tm**2 - 8, sm**3 + mm**3 + tm**3 - 11, sm**4 + mm**4 + tm**4 - 25], [sm, mm, tm], dict=True)[:3]:
-    val = sp.N((sol[sm] + sol[mm] + sol[tm]) * (sol[sm] + sol[mm] - sol[tm]) * (sol[sm] - sol[mm] + sol[tm]) * (sol[sm] - sol[mm] - sol[tm]), 30)
-    assert abs(val + 14) < 1e-20
-V["p-smt25"] = -14
+# 2021 SMT Algebra 4: complex x, y with x^2+y^2=31, x^3+y^3=154; largest real x+y
+xs, ys = sp.symbols("xs ys")
+vals = set()
+for sol in sp.solve([xs**2 + ys**2 - 31, xs**3 + ys**3 - 154], [xs, ys], dict=True):
+    sv = sp.nsimplify(sp.N(sol[xs] + sol[ys], 40), rational=True)
+    vals.add(sv)
+assert vals == {7, 4, -11}, vals
+assert 7**2 >= 4 * 9 and 4**2 >= 4 * sp.Rational(-15, 2) and 11**2 < 4 * 45  # realness of the three pairs
+V["p-smt21"] = max(vals)
 cnt = 0
 for k in range(-20, 21):
     rts = sp.Poly(t**3 - 6*t**2 + 9*t - k, t).all_roots()
