@@ -9,7 +9,9 @@
 
 **The handoff rule.** After every major change, every finished step, and the start of every new step: update "Current state", add an entry to `CHANGELOG.md`, commit and push.
 
-## Current state (updated 2026-12-20)
+## Current state (updated 2026-12-21)
+
+**Number Theory III · full review of N3.1 to N3.6 done (Claude, 2026-12-21; owner's word "just finish that and mark in the files somewhere that it is done", "Review N3.1 to 3 too").** Each chapter was read in full for teaching mistakes and readability and every answer recomputed; all 194 archive keys agree, none changed. Fixes are targeted: a wrong Markov triple (N3.6), false lines in N3.2, N3.3, N3.4 and N3.5, incomplete solutions, two printed answers, five conceptual Checkpoints, about 60 hints rewritten as questions. [Findings](curriculum/reviews/N3.1-6-review.md), branch `claude/n3-review`. N3.7 to N3.9 were not reviewed. The N3 front and back matter and the 2016 CMIMC NT 4 key fix are still pending in the other session.
 
 **Combinatorics & Probability III · C3.3 (Claude, 2026-12-20).** C3.3 *Bijections, Double Counting and Combinatorial Identities* is written and verified in preview ([packet](curriculum/packets/C3.3.md)): sign-reversing involutions by the first available defect, incidences with two marks and balancing, the signed convolution, the cycle lemma and ballot counts, and switching tails for the $2\times2$ determinant. 54 items, 8 figures; 21 archive keys recomputed by `tools/curriculum/verify/c3_03.py`, none changed. **Owner's changes (2026-12-20):** the Algebra III rewrite now runs as a separate task on its own branch, and the owner wants two books in progress at once, each its own task, so this task covers C3 only; G1, A1, N1 and C1 will be started as new tasks by the main chat. Shared files (this file, CHANGELOG, TRACKER, AUDITS, answer keys, `index.html` version numbers) are edited line by line, with main pulled before each push. Next: C3.4.
 
