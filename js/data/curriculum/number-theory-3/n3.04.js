@@ -230,7 +230,8 @@ $$h\left(p^e\right)=\binom{2e}e\Big/4^e.$$
 :::
 
 __Proof.__ Uniqueness: $2h(n)=1-\sum_{1<d<n}h(d)h(n/d)$ fixes $h(n)$ from smaller values. Existence: let $c_e=\binom{2e}e/4^e$. For any number $t$ put $\binom te=\frac{t(t-1)\cdots(t-e+1)}{e!}$. Then $\binom{-1}e=(-1)^e$, and
-$$\binom{-1/2}e=\frac{(-1)(-3)\cdots(-(2e-1))}{2^e\,e!}=\frac{(-1)^e(2e)!}{4^e\,e!\,e!}=(-1)^ec_e.$$
+$$\binom{-1/2}e=\frac{(-1)(-3)\cdots(-(2e-1))}{2^e\,e!}.$$
+Multiplying the top and the bottom by $2\cdot4\cdots(2e)=2^e\,e!$ turns this into $\frac{(-1)^e(2e)!}{4^e\,e!\,e!}=(-1)^ec_e$.
 Vandermonde's identity (C2.3.3), $\sum_i\binom si\binom t{e-i}=\binom{s+t}e$, holds for nonnegative integers $s,t$. For a fixed such $t$, both sides are polynomials in $s$ of degree at most $e$ that agree at infinitely many points, so they agree for every number $s$; then, for a fixed $s$, the same argument in $t$ gives every $t$. At $s=t=-\frac12$ it reads $\sum_i(-1)^ic_i\,(-1)^{e-i}c_{e-i}=(-1)^e$, that is, $\sum_{i=0}^ec_ic_{e-i}=1$ for every $e$. Define $h$ to be multiplicative with $h\left(p^e\right)=c_e$. Then $\sum_{d\mid n}h(d)h(n/d)$ is multiplicative in $n$ (the function $d\mapsto h(d)h(n/d)$ factors over the primes of $n$, as in {{ref:prodform}}), and at $p^e$ it is $\sum_ic_ic_{e-i}=1$.
 
 {{item:e-hmmt19}}
