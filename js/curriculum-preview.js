@@ -882,7 +882,12 @@
     // A typed answer the reader cannot parse is reported as unreadable, as on the live Learn pages,
     // and is not recorded as a wrong attempt.
     if (!it.choices && !/^[A-E]$/.test(it.answer) && root.LearnAnswer) {
-      try { root.LearnAnswer.parse(a, !!it.variable, false, it.variable); }
+      try {
+        // A point or ordered tuple is read entry by entry.
+        const tuple = !it.variable && root.LearnAnswer.entries(it.answer), typed = tuple && root.LearnAnswer.entries(a);
+        if (tuple && !typed) throw Error("Enter it in brackets, for example (2, 3).");
+        if (typed) typed.forEach(v => root.LearnAnswer.parse(v)); else root.LearnAnswer.parse(a, !!it.variable, false, it.variable);
+      }
       catch (err) {
         const res = art.querySelector(`[data-cp-result="${id}"]`);
         if (res) { res.hidden = false; res.className = "lc-result lc-unread"; res.textContent = "This answer cannot be read yet. " + err.message; }
