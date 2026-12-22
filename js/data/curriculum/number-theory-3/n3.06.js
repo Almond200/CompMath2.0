@@ -40,6 +40,8 @@ Part 2 says that $y$ falls as $x$ rises: the step in $y$ is $-a'$. An exact coun
 
 {{item:c-lin}}
 
+{{item:p-amc26}}
+
 ### Residue conditions and empty intersections
 
 A residue condition on $x$ selects one class of $t$, and a residue condition on $y$ selects another. Whether both can hold together is a question about the modulus, not about the size of the interval.
@@ -61,8 +63,6 @@ The same parametrization answers the reverse question: how large must $n$ be bef
 With three variables, fix one of them and count the solutions of the two-variable equation that remains. The count is a sum of interval lengths, and the parity or residue of the fixed variable decides which interval applies.
 
 {{item:c-3var}}
-
-{{item:p-amc26}}
 
 {{item:p-hmmt15}}
 
@@ -121,6 +121,10 @@ N2.7 found every Pythagorean triple from one rational point on the unit circle: 
 
 The conic here is $X^2+XY+Y^2=1$. By the law of cosines, a triangle with sides $x$, $y$ and $z$ and a $120^\circ$ angle between $x$ and $y$ has $z^2=x^2+xy+y^2$, so the integer solutions are the integer triangles with a $120^\circ$ angle. Dividing by $z^2$ gives a rational point $(X,Y)=\left(\frac xz,\frac yz\right)$ on the conic.
 
+Try two lines through $(-1,0)$. The line of slope $\frac12$ meets the conic again at $\left(\frac37,\frac57\right)$, as {{ref:fig:conic}} shows: the triangle with sides $3$, $5$ and $7$. The line of slope $\frac14$ meets it at $\left(\frac57,\frac37\right)$, the same triangle with $x$ and $y$ exchanged. Computed from the slope, that point comes out as $\left(\frac{15}{21},\frac9{21}\right)$, and clearing the denominator gives $(15,9,21)=3\cdot(5,3,7)$. So both steps that need care already show: a common factor $3$, and a triangle that appears twice.
+
+{{fig:conic}}
+
 :::theorem eis | Triangles with a $120^\circ$ angle | primitive ones from coprime $m>n$ with $m\not\equiv n\pmod3$
 1. The line through $(-1,0)$ with slope $t$ meets $X^2+XY+Y^2=1$ again at $X=\frac{1-t^2}{1+t+t^2}$, $Y=\frac{t(2+t)}{1+t+t^2}$. Every rational point other than $(-1,0)$ and $(-1,1)$ comes from exactly one rational $t$; the point $(-1,1)$ lies on the vertical line, which has no slope.
 2. Let $m>n>0$ be coprime. The numbers $m^2-n^2$, $2mn+n^2$ and $m^2+mn+n^2$ have greatest common divisor $3$ if $m\equiv n\pmod3$ and $1$ otherwise.
@@ -131,17 +135,13 @@ __Proof.__ __Part 1.__ Substitute $Y=t(X+1)$. The equation becomes $X^2-1+tX(X+1
 $$(X+1)\left[(X-1)+tX+t^2(X+1)\right]=0.$$
 The second factor gives $X(1+t+t^2)=1-t^2$, which is the formula, and then $Y=t(X+1)$. Conversely a rational point with $X\ne-1$ lies on the line of slope $t=\frac Y{X+1}$, a rational number. The points with $X=-1$ satisfy $Y^2-Y=0$, so they are $(-1,0)$ and $(-1,1)$.
 
-__Part 2.__ A prime $p$ dividing $m^2-n^2$ and $n(2m+n)$ does not divide $n$, or it would divide $m$. So $p\mid2m+n$. If $p\mid m+n$, then $p$ divides $(2m+n)-(m+n)=m$, which is impossible; so $p\mid m-n$, and then $p$ divides $(2m+n)-2(m-n)=3n$, so $p=3$. Conversely $m\equiv n\pmod3$ makes $3$ divide all three numbers: $m-n$, $2m+n=2(m-n)+3n$ and $m^2+mn+n^2=(m-n)^2+3mn$. And $9$ cannot divide both of the first two. Since $m+n\equiv2n\not\equiv0$, the power of $3$ in $m^2-n^2$ is the power in $m-n$. If $9\nmid m-n$, that power is $3^1$. If $9\mid m-n$, then $2m+n=2(m-n)+3n$ is divisible by $3$ exactly once, and so is $n(2m+n)$.
+__Part 2.__ A prime $p$ dividing $m^2-n^2$ and $n(2m+n)$ does not divide $n$, or it would divide $m$. So $p\mid2m+n$. If $p\mid m+n$, then $p$ divides $(2m+n)-(m+n)=m$, which is impossible; so $p\mid m-n$, and then $p$ divides $(2m+n)-2(m-n)=3n$, so $p=3$. Conversely $m\equiv n\pmod3$ makes $3$ divide all three numbers: $m-n$, $2m+n=2(m-n)+3n$ and $m^2+mn+n^2=(m-n)^2+3mn$. And $9$ cannot divide both of the first two. Since $3\nmid n$ (it would divide $m$ too), $m+n\equiv2n\not\equiv0$, and the power of $3$ in $m^2-n^2$ is the power in $m-n$. If $9\nmid m-n$, that power is $3^1$. If $9\mid m-n$, then $2m+n=2(m-n)+3n$ is divisible by $3$ exactly once, and so is $n(2m+n)$.
 
 __Part 3.__ A positive solution gives a point with $X,Y>0$. $Y>0$ needs $t>0$ or $t<-2$, and $X>0$ needs $-1<t<1$; together, $0<t<1$. Write $t=\frac nm$ in lowest terms, so $m>n>0$. Clearing denominators shows that $(x,y,z)$ is proportional to $\left(m^2-n^2,\,2mn+n^2,\,m^2+mn+n^2\right)$, so a primitive solution is this triple divided by the factor of part 2.
 
 When $m\equiv n\pmod3$ the reduced triangle is already on the list, with $x$ and $y$ exchanged. Put $m'=\frac{m+2n}3$ and $n'=\frac{m-n}3$. Then $m'>n'>0$, $m=m'+2n'$ and $n=m'-n'$, so $\gcd(m',n')=1$, and $m'-n'=n$ is not divisible by $3$. A short computation gives
 $$\begin{aligned}m'^2-n'^2&=\tfrac13\left(2mn+n^2\right),\\2m'n'+n'^2&=\tfrac13\left(m^2-n^2\right).\end{aligned}$$
 So each unordered triangle comes from one pair with $m\not\equiv n$, giving $(x,y)$, and one with $m\equiv n$, giving $(y,x)$. Listing only the pairs with $m\not\equiv n\pmod 3$ gives every triangle once. Finally $(m^2-n^2)+(2mn+n^2)+(m^2+mn+n^2)=2m^2+3mn+n^2=(2m+n)(m+n)$.
-
-{{fig:conic}}
-
-The slope $t=\frac12$ gives $X=\frac37$ and $Y=\frac57$, the triangle with sides $3$, $5$ and $7$, as {{ref:fig:conic}} shows.
 
 {{item:e-120}}
 
@@ -191,7 +191,7 @@ With three variables, each variable has its own move. In Markov's equation $x^2+
 
 ### Bound first, then search
 
-A finite solution set calls for two parts. The bound must be complete: it covers every case, including every ordering of the variables. Only then does a search finish the problem, and the search checks every surviving candidate. Useful bounds come from comparing a product with a sum, from the AM-GM inequality, and from the ordering of the variables.
+A finite solution set calls for two parts. The bound must be complete: it covers every case, including every ordering of the variables. Only then does a search finish the problem, and the search checks every surviving candidate. Useful bounds come from comparing a product with a sum, from the AM-GM inequality (A2.11.1), and from the ordering of the variables.
 
 {{item:p-hmmt09}}
 
@@ -221,6 +221,8 @@ The certificate is a finite check: one inequality for each class and each genera
 
 {{item:c-gaps}}
 
+{{item:c-cert}}
+
 {{item:e-common}}
 
 {{item:p-8}}
@@ -242,7 +244,7 @@ An exponential equation such as $2^a+1=3^b$ has two quantities that grow at diff
 - __A valuation__ computed by lifting the exponent grows only like the logarithm of the exponent (N3.3). An equation that needs $2^n\mid3^n-1$ asks a linear quantity to be at most a logarithmic one, so $n$ is small.
 - __Size__ finishes: a number trapped strictly between consecutive squares is not a square.
 
-The order step often needs a second modulus. A residue class of the exponent fixes the power modulo every prime whose order divides the period. Choosing such a prime where the equation fails gives the contradiction.
+The order step often needs a second modulus. A residue class of the exponent fixes the power modulo every prime $p$ for which the order of the base modulo $p$ divides the period. Choosing such a prime where the equation fails gives the contradiction.
 
 {{item:e-pow}}
 
@@ -404,7 +406,7 @@ __Total.__ $1+1+1+0+150=\boxed{153}$.`
       kind: "practice",
       slug: "2009-aime-ii-9",
       answer: "0",
-      hints: [String.raw`Parity fixes $y$: it is odd for $2009$ and even for $2000$. Substitute $y=2k+1$ in the first and $y=2k+2$ in the second.`],
+      hints: [String.raw`What does parity say about $y$ in each equation? Once both equations are in the same shape, which solutions does one have that the other lacks?`],
       solution: String.raw`__Parity.__ $4x+2z$ is even, so $3y$ has the parity of the right side: $y$ is odd for $2009$ and even for $2000$.
 
 __One equation in both cases.__ For $2009$ put $y=2k+1$ with $k\ge0$: $4x+6k+2z=2006$, that is, $2x+3k+z=1003$. For $2000$ put $y=2k+2$ with $k\ge0$: $2x+3k+z=997$. In both, $x,z\ge1$ and $k\ge0$. Let $f(N)$ count the solutions of $2x+3k+z=N$, so $m=f(1003)$ and $n=f(997)$.
@@ -487,7 +489,7 @@ __The sum.__ The first case gives $3\left[2\left(1+2018+2017\cdot2018\right)+\le
       answer: "3",
       solution: String.raw`__Clear denominators.__ $\frac1c=\frac1{2026}-\frac a{b^2}=\frac D{2026b^2}$ with $D=b^2-2026a$. So $D>0$ and $D\mid2026b^2$. Since $b^2=D+2026a$, $D\mid2026\left(D+2026a\right)$ gives $D\mid2026^2a$.
 
-__$a=1$.__ $D$ divides $2026^2=4\cdot1013^2$ ($1013$ is prime), and $b^2=2026+D$. The nine divisors give $b^2\in\{2027,2028,2030,3039,4052,6078,1028195,2054364,4106702\}$, and none is a square ($45^2=2025$, $46^2=2116$, $55^2=3025$, $63^2=3969$, $64^2=4096$, $77^2=5929$, $78^2=6084$, $1014^2=1028196$, $1433^2=2053489$, $1434^2=2056356$, $2026^2=4104676$, $2027^2=4108729$).
+__$a=1$.__ $D$ divides $2026^2=4\cdot1013^2$ ($1013$ is prime), and $b^2=2026+D$. The nine divisors give $b^2\in\{2027,2028,2030,3039,4052,6078,1028195,2054364,4106702\}$, and none is a square ($45^2=2025$, $46^2=2116$, $55^2=3025$, $56^2=3136$, $63^2=3969$, $64^2=4096$, $77^2=5929$, $78^2=6084$, $1014^2=1028196$, $1433^2=2053489$, $1434^2=2056356$, $2026^2=4104676$, $2027^2=4108729$).
 
 __$a=2$.__ $D\mid8\cdot1013^2$ and $b^2=4052+D$. The twelve divisors give $4053$, $4054$, $4056$, $4060$, $5065$, $6078$, $8104$, $12156$, $1030221$, $2056390$, $4108728$ and $8213404$. None is a square: they lie strictly between $63^2$ and $64^2$, $71^2$ and $72^2$, $77^2$ and $78^2$, $90^2$ and $91^2$, $110^2$ and $111^2$, $1014^2$ and $1015^2$, $1434^2$ and $1435^2$, $2026^2$ and $2027^2$, $2865^2$ and $2866^2$.
 
@@ -540,7 +542,7 @@ __$(4,1)$.__ Here $m\equiv n\pmod3$, and the numbers $15$, $9$, $21$ share the f
       kind: "checkpoint",
       answer: "13",
       q: String.raw`Which primitive triangle does $(m,n)=(5,2)$ give after the common factor is removed? Enter its longest side.`,
-      solution: String.raw`$m^2-n^2=21$, $2mn+n^2=24$, $m^2+mn+n^2=39$, all divisible by $3$ since $5\equiv2\pmod3$. Dividing gives $7,8,13$, the triangle of $(3,1)$ with the legs exchanged; the longest side is $\boxed{13}$.`
+      solution: String.raw`$m^2-n^2=21$, $2mn+n^2=24$, $m^2+mn+n^2=39$, all divisible by $3$ since $5\equiv2\pmod3$. Dividing gives $7,8,13$, the triangle of $(3,1)$ with $x$ and $y$ exchanged; the longest side is $\boxed{13}$.`
     },
     "e-120count": {
       kind: "example",
@@ -586,7 +588,7 @@ The total is $\boxed{23}$; the first few are $(1,2,3)$, $(7,4,9)$, $(7,6,11)$, $
       kind: "practice",
       slug: "2011-aime-i-15",
       answer: "98",
-      hints: [String.raw`$c=-a-b$, and the coefficient of $x$ gives $a^2+ab+b^2=2011$. Multiply by $4$.`],
+      hints: [String.raw`What do Vieta's formulas say about $a+b+c$ and $ab+bc+ca$? Once $c$ is gone, which quadratic form in $a$ and $b$ is fixed?`],
       solution: String.raw`__The form.__ By Vieta's formulas $a+b+c=0$ and $ab+bc+ca=-2011$. With $c=-a-b$, $ab+c(a+b)=ab-(a+b)^2=-\left(a^2+ab+b^2\right)$, so $a^2+ab+b^2=2011$.
 
 __Complete the square.__ $4\cdot2011=(2a+b)^2+3b^2=8044$, so $3b^2\le8044$ and $|b|\le51$. By symmetry take $b\ge0$. Among $b=0,\dots,51$, $8044-3b^2$ is a square only for $b=10$ ($7744=88^2$), $b=39$ ($3481=59^2$) and $b=49$ ($841=29^2$).
@@ -621,7 +623,7 @@ __Descent.__ Let $x<y$. For $x\ge3$, $y'\le\frac{x^2+2}{x+1}=x-1+\frac3{x+1}<x$.
 
 __The seed.__ $2x^2+2=kx^2$ gives $x^2\mid2$, so $x=1$ and $k=4$.
 
-__The chain.__ From $(1,1)$ the reverse move $(x,y)\to(y,4y-x)$ gives $(1,3)$, $(3,11)$, $(11,41)$, $(41,153)$, $(153,571)$, $(571,2131)$. Six pairs have $y\le1000$: $\boxed{6}$.`
+__The chain.__ From $(1,1)$ the reverse move $(x,y)\to(y,4y-x)$ gives $(1,3)$, $(3,11)$, $(11,41)$, $(41,153)$, $(153,571)$, $(571,2131)$. Together with $(1,1)$, six pairs have $y\le1000$: $\boxed{6}$.`
     },
     "e-markov": {
       kind: "example",
@@ -644,13 +646,13 @@ __The tree.__ Run the moves backwards. From a sorted triple $(x,y,z)$ the new tr
 - from $(2,29,169)$: $(2,169,985)$;
 - along the edge $x=1$: $(1,34,89)$, $(1,89,233)$, $(1,233,610)$.
 
-Every other new triple exceeds $1000$; for instance $(13,34,1321)$ and $(1,610,1597)$. With the two seeds the count is $\boxed{13}$.`
+Every other new triple exceeds $1000$; for instance $(13,34,1325)$ and $(1,610,1597)$. With the two seeds the count is $\boxed{13}$.`
     },
     "c-markov": {
       kind: "checkpoint",
-      answer: "194",
-      q: String.raw`In the Markov triple $(1,5,13)$, replace $1$ by the other root of the quadratic in that variable. What is the new entry?`,
-      solution: String.raw`$3\cdot5\cdot13-1=\boxed{194}$. Check: $25+169+194^2=37830=3\cdot5\cdot13\cdot194$.`
+      answer: "14701",
+      q: String.raw`In the Markov triple $(2,29,169)$, replace $2$ by the other root of the quadratic in that variable. What is the new entry?`,
+      solution: String.raw`The other root is $3\cdot29\cdot169-2=14703-2=\boxed{14701}$, and it is the new largest entry, so this triple lies outside the box of {{ref:e-markov}}. Check: $29^2+169^2+14701^2=216148803=3\cdot29\cdot169\cdot14701$.`
     },
     "p-hmmt09": {
       kind: "practice",
@@ -708,6 +710,13 @@ __The answer.__ The largest amount that cannot be paid is $\max M_r-6=22-6=\boxe
       q: String.raw`How many positive amounts cannot be paid with coins of $6$, $7$ and $11$?`,
       solution: String.raw`By part 1 of {{ref:apery}}, $\sum\left\lfloor\frac{M_r}6\right\rfloor=0+1+2+3+3+1=\boxed{10}$. They are $1,2,3,4,5,8,9,10,15,16$.`
     },
+    "c-cert": {
+      kind: "checkpoint",
+      answer: "B",
+      q: String.raw`For coins of $5$, $7$ and $9$, a student's search finds $M_0=0$, $M_1=21$, $M_2=7$, $M_3=18$, $M_4=9$, each a sum of coins, and concludes that the largest amount that cannot be paid is $21-5=16$. Which is right?`,
+      choices: [String.raw`The conclusion is right: every $M_r$ is a sum of coins, so the table is the table of least amounts.`, String.raw`The conclusion is wrong: the certificate fails, since $M_2+9=16<M_1$, and the largest amount that cannot be paid is $13$.`, String.raw`The conclusion is wrong: the largest amount that cannot be paid is $\max M_r=21$ itself.`, String.raw`No table can settle it; only a list of every amount up to $21$ can.`],
+      solution: String.raw`(B). The tempting (A) treats a payable amount as a least one, which is exactly what a search cannot show: $16=7+9$ is a smaller payable amount in the class of $1$, and the certificate of {{ref:apery}} catches it at $M_2+9=16<21$. With $M_1=16$ every inequality holds, $\max M_r=M_3=18$, and the answer is $18-5=13$. (C) forgets that $M_r$ itself is payable; the largest gap in its class is $M_r-5$. (D) ignores part 2 of {{ref:apery}}: ten inequalities replace the list.`
+    },
     "e-common": {
       kind: "example",
       title: "A common divisor",
@@ -764,7 +773,7 @@ __Collect.__ The divisors of these numbers are $1,2,4,5,7,8,10,11,13,14,16,17,20
       problem: String.raw`Find all pairs of positive integers $(a,b)$ with $2^a+1=3^b$. What is the largest value of $3^b$?`,
       solution: String.raw`__Small cases.__ $b=1$ gives $a=1$, and $b=2$ gives $2^a=8$, $a=3$.
 
-__An order.__ Suppose $b\ge3$. Then $2^a\equiv-1\pmod{27}$. Now $2^9=512=18\cdot27+26\equiv-1$, so $2$ has order $18$ modulo $27$, and $2^a\equiv-1$ exactly when $a\equiv9\pmod{18}$.
+__An order.__ Suppose $b\ge3$. Then $2^a\equiv-1\pmod{27}$. Now $2^9=512=18\cdot27+26\equiv-1$, so the order of $2$ divides $18$ but not $9$; as $2^2=4$ and $2^6=64\equiv10$, it is $18$, and $2^a\equiv-1$ exactly when $a\equiv9\pmod{18}$.
 
 __A second prime.__ Modulo $19$ the powers of $2$ also repeat with period $18$, by Fermat, and $2^9=512=26\cdot19+18\equiv-1$. So $a\equiv9\pmod{18}$ gives $2^a\equiv-1\pmod{19}$, and $19\mid2^a+1=3^b$, which is impossible.
 
@@ -790,7 +799,7 @@ __Answer.__ $n\in\{1,2,4\}$, with sum $\boxed{7}$.`
     },
     "p-17": {
       kind: "practice",
-      title: "$2^n\mid17^n-1$",
+      title: "$2^n\\mid17^n-1$",
       answer: "10",
       problem: String.raw`Find the sum of all positive integers $n$ such that $2^n$ divides $17^n-1$.`,
       solution: String.raw`__The valuation.__ For odd $n$, $v_2\left(17^n-1\right)=v_2(16)=4$. For even $n$, $v_2\left(17^n-1\right)=v_2(16)+v_2(18)+v_2(n)-1=4+v_2(n)$.
@@ -849,7 +858,7 @@ __Answer.__ The smallest five are $1,3,8,25,343$, with sum $\boxed{380}$. For ex
       kind: "practice",
       slug: "2016-cmimc-number-theory-9",
       answer: "18",
-      hints: [String.raw`Clear denominators to $a^2+b^2=n(a+b)$, then complete squares: $(2a-n)^2+(2b-n)^2=2n^2$.`],
+      hints: [String.raw`Without fractions the condition is a quadratic equation in $a$ and $b$. What curve is it, and where is its center?`],
       solution: String.raw`__A circle.__ Multiplying by $ab$ gives $a^2+b^2=n(a+b)$, and completing squares, $(2a-n)^2+(2b-n)^2=2n^2$. Put $u=2a-n$ and $v=2b-n$.
 
 __Halve the sum of squares.__ $u^2+v^2$ is even, so $u\equiv v\pmod2$, and $s=\frac{u+v}2$, $r=\frac{u-v}2$ are integers with $s^2+r^2=\frac{u^2+v^2}2=n^2$. Distinct $a,b$ means $r\ne0$. If $s=0$, then $u=-v=\pm n$, and $a$ or $b$ is $0$. So a solution gives $n^2=s^2+r^2$ with $s,r$ nonzero.
@@ -862,7 +871,7 @@ __The count.__ So $n$ works exactly when $n$ is the hypotenuse of a right triang
       kind: "practice",
       slug: "2022-smt-discrete-10",
       answer: "13",
-      hints: [String.raw`Each variable has a move: $x\to yz-x$, $y\to\frac{xz}2-y$, $z\to xy-z$, all keeping the entries even. Compare the three sizes $x$, $\sqrt2y$ and $z$, and replace the largest.`],
+      hints: [String.raw`Each variable has its own Vieta move. Since $y$ enters as $2y^2$, which entry should count as the largest when you look for a descent?`],
       solution: String.raw`__Moves.__ As quadratics, $x^2-yz\,x+\left(2y^2+z^2\right)=0$, $2y^2-xz\,y+\left(x^2+z^2\right)=0$ and $z^2-xy\,z+\left(x^2+2y^2\right)=0$. So $x\to yz-x$, $y\to\frac{xz}2-y$ and $z\to xy-z$ give new solutions, by {{ref:jump}}. The new entries are positive (the product of the two roots is positive) and even ($4\mid xz$).
 
 __Balanced sizes.__ Put $(p,q,r)$ for the three numbers $x$, $\sqrt2y$, $z$ in increasing order. The equation reads $p^2+q^2+r^2=\frac{pqr}{\sqrt2}$, and the move on the variable of $r$ replaces $r$ by $r'=\frac{pq}{\sqrt2}-r=\frac{p^2+q^2}r$.
@@ -883,7 +892,7 @@ and every further move leaves the box. So there are $\boxed{13}$ solutions.`
       kind: "practice",
       slug: "2004-aime-ii-14",
       answer: "108",
-      hints: [String.raw`With $a$ terms $7$, $b$ terms $77$ and $c$ terms $777$, $a+11b+111c=1000$, and $n=a+2b+3c=1000-9(b+12c)$. Which values of $s=b+12c$ can occur?`],
+      hints: [String.raw`Which lengths of term can appear in the sum, and how does $n$ depend on how many terms of each length are used?`],
       solution: String.raw`__The equation.__ A term $7777$ exceeds $7000$, so the terms are $7$, $77$ and $777$, say $a$, $b$ and $c$ of them. Dividing by $7$: $a+11b+111c=1000$, and the number of sevens is $n=a+2b+3c=1000-9b-108c=1000-9s$ with $s=b+12c$.
 
 __Feasibility of $s$.__ $n$ depends only on $s$, so count the values of $s$ that occur. For a given $s$, choose $c$ to make $a=1000-11b-111c=1000-11s+21c$ as large as possible: take $c=\left\lfloor\frac s{12}\right\rfloor$. Writing $s=12q+r$ with $0\le r\le11$, the condition $a\ge0$ becomes $111q+11r\le1000$.
@@ -895,8 +904,8 @@ __Count.__ For $q=0,\dots,7$, $111q\le777$ leaves room for all $12$ values of $r
       slug: "2025-bmt-discrete-math-10",
       answer: "1998",
       hints: [
-        String.raw`Write the number as $3^{p+q}7^q+9\cdot2^r$. If $p+q=1$ it has a single factor $3$. If $p+q\ge2$, divide by $9$ and study $F=3^t7^q+2^r$ with $t=p+q-2$.`,
-        String.raw`Split by $r$. For $r\ge3$, $F\equiv1\pmod8$ forces $t$ and $q$ even, and $F-a^2=2^r$ with $a=3^{t/2}7^{q/2}$ gives $a=2^{r-2}-1$. For $r\le2$, factor $F-1$ or $F-4$ into two coprime factors.`
+        String.raw`How many factors of $3$ does the number have when $p+q$ is $0$, $1$, or at least $2$?`,
+        String.raw`Once the factors of $3$ are handled, what do residues modulo $8$ say about the exponents? Which small values of $r$ behave differently from the rest?`
       ],
       solution: String.raw`Let $E=3^{p+q}7^q+9\cdot2^r$ and $s=p+q$. Many filters are available here (parity, residues modulo $3$, $8$ and $49$, factoring, orders); the work is to apply them in an order that leaves finitely many cases.
 
@@ -925,8 +934,8 @@ __The sum.__ The nine triples give $5+300+310+111+212+203+404+25+428=\boxed{1998
       slug: "2022-aime-ii-14",
       answer: "188",
       hints: [
-        String.raw`To make $1$ cent, $a=1$. With $x$, $y$, $z$ stamps of $1$, $b$, $c$, show the collection works exactly when $x\ge b-1$, $x+by\ge c-1$ and $x+by+cz\ge1000$.`,
-        String.raw`An extra $1$-cent or $b$-cent stamp saves at most one $c$-cent stamp, so take $x=b-1$ and $y$ as small as allowed. For $c\le10$ the $c$-cent stamps alone make $f>97$; for $12\le c\le87$ show $f\le96$ for every $b$.`
+        String.raw`What must $a$ be? Which amounts below $b$, and which below $c$, have to be made without the larger stamps?`,
+        String.raw`Can one more small stamp ever save more than one $c$-cent stamp? For which sizes of $c$ is $97$ stamps too few, and for which is it more than enough?`
       ],
       solution: String.raw`__The conditions.__ A $1$-cent value needs $a=1$. Take $x$, $y$, $z\ge1$ stamps of $1$, $b$ and $c$ cents. Making $b-1$ cents uses only $1$-cent stamps, so $x\ge b-1$. Making $c-1$ uses no $c$-cent stamp, so $x+by\ge c-1$. And $x+by+cz\ge1000$. These suffice: with $x\ge b-1$ the $1$- and $b$-cent stamps make every amount from $0$ to $x+by$, and with $x+by\ge c-1$ adding $c$-cent stamps fills every amount up to $x+by+cz$.
 
@@ -980,7 +989,7 @@ __Answer.__ The largest admissible sum is $48+108=\boxed{156}$.`
       kind: "practice",
       slug: "2021-smt-number-theory-9",
       answer: "28",
-      hints: [String.raw`Over $k$ distinct integers greater than $1$, the product is at least $\prod_{j=2}^{k+1}\left(1-\frac1j\right)=\frac1{k+1}$.`],
+      hints: [String.raw`For a given $k$, which $k$ distinct integers make the product as small as possible?`],
       solution: String.raw`__A bound.__ No $n_i$ equals $1$, since that factor is $0$. The factor $1-\frac1n$ increases with $n$, so $k$ distinct integers greater than $1$ give a product at least $\prod_{j=2}^{k+1}\frac{j-1}j=\frac1{k+1}$. So $\frac{72}{2021}\ge\frac1{k+1}$, $k+1\ge\frac{2021}{72}>28$, and $k\ge28$.
 
 __A construction with $28$.__ A block of consecutive integers telescopes: $\prod_{n=a}^b\frac{n-1}n=\frac{a-1}b$. Take $2,\dots,23$, then $25,\dots,28$, then $43$ and $47$, which is $22+4+2=28$ numbers:
@@ -1008,6 +1017,6 @@ __Answer.__ $44-9=\boxed{35}$.`
       solution: String.raw`By {{ref:recip}} with $m=2$, $n=675=3^35^2$, the test $d\equiv-n\pmod2$ says $d$ is odd, and every divisor of $n^2$ is odd. So there are $\tau\left(3^65^4\right)=7\cdot5=35$ ordered solutions. Now $m=2$, so the diagonal $x=y=675$ exists, and the unordered count is $\frac{35+1}2=\boxed{18}$.`
     }
   },
-  review: { title: "Review Problems", items: ["r-aime10", "r-amc18", "r-aime03", "r-smt21", "r-frob", "r-two"] },
+  review: { title: "Review Problems", items: ["r-two", "r-frob", "r-aime10", "r-amc18", "r-aime03", "r-smt21"] },
   challenge: { title: "Challenge Problems", items: ["h-cmimc16", "h-smt22", "h-aime04", "h-bmt25", "h-aime22"] }
 };

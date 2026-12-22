@@ -9,7 +9,9 @@
 
 **The handoff rule.** After every major change, every finished step, and the start of every new step: update "Current state", add an entry to `CHANGELOG.md`, commit and push.
 
-## Current state (updated 2026-12-20)
+## Current state (updated 2026-12-21)
+
+**Number Theory III · full review of N3.1 to N3.6 done (Claude, 2026-12-21; owner's word "just finish that and mark in the files somewhere that it is done", "Review N3.1 to 3 too").** Each chapter was read in full for teaching mistakes and readability and every answer recomputed; all 194 archive keys agree, none changed. Fixes are targeted: a wrong Markov triple (N3.6), false lines in N3.2, N3.3, N3.4 and N3.5, incomplete solutions, two printed answers, five conceptual Checkpoints, about 60 hints rewritten as questions. [Findings](curriculum/reviews/N3.1-6-review.md), branch `claude/n3-review`. N3.7 to N3.9 were not reviewed. The N3 front and back matter and the 2016 CMIMC NT 4 key fix are still pending in the other session.
 
 **Combinatorics & Probability III · front and back matter and Review (Claude, 2026-12-22).** The C3 front matter (Preface, How to Use This Book, Prerequisites with a ten-problem self-check, Notation and conventions), the glossary (54 terms) and subject index (103 terms) are in `js/data/curriculum/combinatorics-3/matter.js`, and the volume review set *Combinatorics & Probability III Review* (25 problems: 23 archive problems no chapter places and 2 of the book's own, every chapter used, hints on the four hardest) is in `review.js` ([packet](curriculum/packets/C3-review.md)). Every self-check and Review answer is recomputed by `tools/curriculum/verify/c3_front.py` and `c3_review.py`; no live key changed. C3.8.4 now names the chromatic polynomial. Next: the full read-through of all eleven chapters.
 

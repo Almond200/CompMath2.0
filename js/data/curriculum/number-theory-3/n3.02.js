@@ -7,7 +7,7 @@ window.MATH_CURRICULUM["number-theory-3/N3.2"] = {
 
 {{item:c-open}}
 
-The designer added $20$ to the remainder for a reason. Returning the last two digits of $2^r$ itself would be wrong whenever $r$ is $0$ or $1$ and $n\ge20$: for instance $2^{20}=1048576$ ends in $76$, not in $01$. The cycle starts at $n=2$, so a reduced exponent must still be at least $2$. The first collision is between $2^1=02$ and $2^{21}=2097152$, which ends in $52$. From $n=2$ on every replacement is safe.
+The calculator adds $20$ to the remainder for a reason. Returning the last two digits of $2^r$ itself would be wrong whenever $r$ is $0$ or $1$ and $n\ge20$: for instance $2^{20}=1048576$ ends in $76$, not in $01$. The cycle starts at $n=2$, so a reduced exponent must still be at least $2$. The first collision is between $2^1=02$ and $2^{21}=2097152$, which ends in $52$. From $n=2$ on every replacement is safe.
 
 This chapter is about such cycles: where they begin, how long they are, and how to use them when the exponent is itself a power. Number Theory II proved that the powers of any integer are eventually periodic modulo $m$ (N2.2.4), defined the order of a unit and tested it (N2.2.3, N2.3.2), and used primitive roots, Wilson's theorem and the product of all units (N2.3). Section 1 finds the exact start and the exact length of the cycle of $a^n$ modulo $m$, and when a power can be $-1$. Section 2 computes towers such as $2^{3^{4^5}}$ modulo $1000$. Section 3 samples a periodic sequence at every $d$th term and reads one digit of it. Section 4 counts the solutions of $x^k\equiv c$ in a modulus with a generator, and Section 5 multiplies all the units. Section 6, an extension, finds one exponent that sends every unit to $1$.
 
@@ -39,7 +39,7 @@ __Proof.__ By the Chinese remainder theorem, $a^{n+t'}\equiv a^n\pmod m$ exactly
 
 Modulo $m_1$, $a$ is a unit, so cancelling $a^n$ shows that the relation holds for one $n$ exactly when $a^{t'}\equiv1$, that is, when $t\mid t'$. Modulo $p^e\parallel m_0$, $a^n\equiv0$ for $n\ge s_p$, and $a^n\not\equiv0$ for $n<s_p$.
 
-So $a^{n+t}\equiv a^n$ for every $n\ge s$: both sides are $0$ modulo $m_0$, and they agree modulo $m_1$. No smaller $t'$ works, even for a single $n$, since $t\mid t'$ is needed modulo $m_1$. And no smaller onset works. If $s\ge1$, choose $p$ with $s_p=s$; at $n=s-1$ the left side $a^{s-1+t'}$ is $0$ modulo $p^e$ (its exponent is at least $s$), but $a^{s-1}$ is not. Finally, for $m=1$ every residue is $0$: the onset is $0$ and the period is $1$.
+So $a^{n+t}\equiv a^n$ for every $n\ge s$: both sides are $0$ modulo $m_0$, and they agree modulo $m_1$. No smaller $t'$ works, even for a single $n$, since $t\mid t'$ is needed modulo $m_1$. And no smaller onset works. If $s\ge1$, choose $p$ with $s_p=s$; at $n=s-1$ the left side $a^{s-1+t'}$ is $0$ modulo $p^e$ (its exponent is at least $s$), but $a^{s-1}$ is not.
 
 Two consequences are used all the time. The onset is at most the largest exponent $e$ in $m$, so it is small, but a reduced exponent must stay at least $s$. And the period is the order modulo $m_1$. It divides $\varphi(m_1)$, which can be much smaller than $\varphi(m)$, but $a^{\varphi(m)}$ itself need not be $1$ when $a$ is not a unit.
 
@@ -79,17 +79,17 @@ The useful form is about an odd prime $p$ that divides $a^n+1$: the order of $a$
 
 {{item:p-period}}
 
-{{item:p-amc26}}
-
 {{item:p-pumac11}}
 
-{{item:p-aime04}}
+{{item:p-cmimc19}}
+
+{{item:p-amc26}}
 
 {{item:p-aime01}}
 
-{{item:p-cmimc20}}
+{{item:p-aime04}}
 
-{{item:p-cmimc19}}`
+{{item:p-cmimc20}}`
     },
     "N3.2.2": {
       body: String.raw`A __power tower__ $b_1^{b_2^{\cdot^{\cdot^{b_k}}}}$ is read from the top: $b_{k-1}^{b_k}$ is the exponent of $b_{k-2}$, and so on. Its exponent is far too large to write down. By {{ref:eventual}}, the residue of $a^E$ modulo $m$ needs only two facts about $E$: its residue modulo the period $t$, and whether $E$ is at least the onset $s$.
@@ -108,7 +108,7 @@ To find $b_1^{E}$ modulo $m$, where $E$ is the tower on $b_2,\dots,b_k$:
 2. Find $E$ modulo $t$: the same problem, with the shorter tower $E$ and the modulus $t$.
 3. Decide whether $E\ge s$, and replace $E$ by $E^*$.
 
-Step 3 is a size question, and it is easy because $s$ is small: $s$ is at most the largest exponent in $m$, so $s\le\log_2m$. A tower whose top two entries are at least $2$ has $E\ge b_{k-1}^{b_k}\ge4$, and a direct multiplication settles every smaller case. So the recursion carries a pair for $E$: its residue modulo $t$ and its size capped at $s$, that is $\min(E,s)$.
+Step 3 is a size question, and it is easy because $s$ is small: $s$ is at most the largest exponent in $m$, so $s\le\log_2m$. If $E$ has at least two entries, all at least $2$, then $E\ge b_{k-1}^{b_k}\ge4$, and each further level makes it far larger; when that does not settle $E\ge s$, a direct multiplication does. So the recursion carries a pair for $E$: its residue modulo $t$ and its size capped at $s$, that is $\min(E,s)$.
 
 The recursion stops. Each call removes the bottom of the tower, so the height falls by $1$. The modulus falls too, since $t\le\varphi(m_1)<m$ when $m_1\ge2$, and $t=1<m$ otherwise. Once the modulus is $1$, every residue is $0$ and only the size is needed.
 
@@ -116,7 +116,7 @@ Three special cases need care.
 
 - __Base $1$.__ $1^E=1$ whatever $E$ is: the onset is $0$ and the period $1$, and nothing about $E$ is needed.
 - __A base divisible by $m$.__ Then $s=1$ and $t=1$: $a^E\equiv0$ for every $E\ge1$.
-- __A zero reduced residue.__ If $E\equiv0\pmod t$, the representative is not $0$ but a multiple of $t$ that is at least $s$. Using $a^0=1$ is the calculator's mistake from the opening.
+- __A zero reduced residue.__ If $E\equiv0\pmod t$ and $s\ge1$, the representative is not $0$ but the multiple of $t$ in $[s,s+t)$. Using $a^0=1$ there is the mistake that the opening's calculator avoids by adding $20$.
 
 {{item:e-ladder}}
 
@@ -128,11 +128,11 @@ Three special cases need care.
 
 {{item:c-tower}}
 
-{{item:p-pumac12}}
+{{item:p-tower3}}
 
 {{item:p-amc08}}
 
-{{item:p-tower3}}`
+{{item:p-pumac12}}`
     },
     "N3.2.3": {
       body: String.raw`### Sampling a periodic sequence
@@ -163,19 +163,19 @@ The digits of a fraction are another record of powers. If $a/q$ is in lowest ter
 
 {{item:c-decimal}}
 
+{{item:p-stride}}
+
+{{item:p-decimal}}
+
 {{item:p-hmmt11}}
 
 {{item:p-hmmt01}}
-
-{{item:p-hmmt16}}
 
 {{item:p-amc16}}
 
 {{item:p-smt22}}
 
-{{item:p-stride}}
-
-{{item:p-decimal}}`
+{{item:p-hmmt16}}`
     },
     "N3.2.4": {
       body: String.raw`### Generators
@@ -204,13 +204,13 @@ Without a generator the counts change. Modulo $15$ there are $8$ units, and ever
 
 {{item:e-lehigh}}
 
-{{item:p-pumac25}}
+{{item:p-image}}
 
 {{item:p-intersect}}
 
 {{item:p-composite}}
 
-{{item:p-image}}`
+{{item:p-pumac25}}`
     },
     "N3.2.5": {
       body: String.raw`### Pairing the units
@@ -245,18 +245,18 @@ $$(p-1-k)!\;k!\equiv(-1)^{k+1}\pmod p.$$
 
 {{item:e-hmmt16}}
 
-{{item:p-cmimc16}}
-
 {{item:p-fact}}
 
 {{item:p-prod2}}
 
-{{item:p-hmmt18}}`
+{{item:p-hmmt18}}
+
+{{item:p-cmimc16}}`
     },
     "N3.2.6": {
       body: String.raw`### One exponent for every unit
 
-Euler's theorem gives one exponent, $\varphi(m)$, that sends every unit to $1$. The least such exponent is the __Carmichael exponent__ $\lambda(m)$: the least $L\ge1$ with $a^L\equiv1\pmod m$ for every unit $a$. Since $a^L\equiv1$ exactly when the order of $a$ divides $L$, $\lambda(m)$ is the least common multiple of the orders of all the units. It compares with a particular order as a common multiple compares with one number: every order divides it.
+Euler's theorem gives one exponent, $\varphi(m)$, that sends every unit to $1$. The least such exponent is the __Carmichael exponent__ $\lambda(m)$: the least $L\ge1$ with $a^L\equiv1\pmod m$ for every unit $a$. Since $a^L\equiv1$ exactly when the order of $a$ divides $L$, $\lambda(m)$ is the least common multiple of the orders of all the units. Every order divides it, and it divides $\varphi(m)$.
 
 :::theorem lambda | The Carmichael exponent | lcm over the prime powers
 (i) $\lambda(m)=\operatorname{lcm}\{\lambda(p^e):p^e\parallel m\}$.
@@ -311,7 +311,7 @@ A composite $n$ with this property is a __Carmichael number__. The least is $561
 
 - The powers of $a$ modulo $m$ have onset exactly the largest saturation threshold $\lceil e/v_p(a)\rceil$ over the primes of $m$ that divide $a$, and period exactly the order of $a$ modulo the part of $m$ prime to $a$ ({{ref:eventual}}).
 - An order $d$ is certified by $a^d\equiv1$ and one power $a^{d/q}$ for each prime $q\mid d$ ({{ref:exact}}). A power $a^n$ is $-1$ only if the order $d$ is even and $n\equiv d/2\pmod d$ ({{ref:minus}}).
-- A tower is computed from the top. Each level carries a residue modulo the next period and the size of the exponent capped at the onset ({{ref:tower}}). A zero residue is replaced by a multiple of the period that is at least the onset.
+- A tower is computed from the top. Each level carries a residue modulo the next period and the size of the exponent capped at the onset ({{ref:tower}}). When the onset is positive, a zero residue is replaced by a multiple of the period that is at least the onset.
 - Sampling every $d$th term divides the period by $\gcd(t,d)$ and shifts the onset to $\lceil(s-c)/d\rceil$ ({{ref:decimate}}). One digit of a periodic state may have a smaller period.
 - With a generator, $x\mapsto x^k$ on the units has $n/\gcd(n,k)$ values, each taken $\gcd(n,k)$ times ({{ref:image}}). Without one, count prime power by prime power.
 - The product of the units modulo $m$ is $-1$ for $m=4$, $p^e$, $2p^e$ and $1$ otherwise, component by component ({{ref:crtprod}}). A factorial with nonunit factors behaves differently.
@@ -424,7 +424,7 @@ For $p=2$: $49-36+2=15$. For $p=3$: $-1-1+2=0$, so $p=3$ works. Every prime $p>3
       kind: "practice",
       slug: "2004-aime-ii-10",
       answer: "913",
-      hints: [String.raw`A number with exactly two $1$'s is $2^i\left(2^{j-i}+1\right)$. When is $2^d\equiv-1\pmod9$?`],
+      hints: [String.raw`Which numbers have exactly two $1$'s in binary, and which factor of such a number decides whether $9$ divides it?`],
       solution: String.raw`$\mathcal S$ consists of the numbers $2^j+2^i$ with $0\le i<j\le39$, so it has $\binom{40}2=780$ elements. Since $2^j+2^i=2^i\left(2^d+1\right)$ with $d=j-i$, divisibility by $9$ means $2^d\equiv-1\pmod9$. The powers of $2$ modulo $9$ are $2,4,8,7,5,1$, so the order is $6$. By {{ref:minus}} ($9$ is an odd prime power, whose only square roots of $1$ are $\pm1$), $2^d\equiv-1$ exactly when $d\equiv3\pmod6$.
 
 For each such $d\le39$ there are $40-d$ pairs:
@@ -582,7 +582,7 @@ with sum $94$. The hundred terms are five periods, so the sum is $5\cdot94=470$,
       kind: "practice",
       slug: "2016-hmmt-february-algebra-4",
       answer: "14",
-      hints: [String.raw`$\left\lfloor2^i/25\right\rfloor=\left(2^i-r_i\right)/25$, where $r_i=2^i\bmod25$. What is the sum of the $r_i$ over one period?`],
+      hints: [String.raw`How far is $\left\lfloor2^i/25\right\rfloor$ from $2^i/25$, and what do those gaps add up to over a period?`],
       solution: String.raw`__Remove the floors.__ With $r_i=2^i\bmod25$,
 $$\sum_{i=0}^{2015}\left\lfloor\frac{2^i}{25}\right\rfloor=\frac{2^{2016}-1-R}{25},\quad R=\sum_{i=0}^{2015}r_i.$$
 To know this modulo $100$ we need the numerator modulo $2500$.
@@ -654,7 +654,7 @@ __The case $a\equiv1$ or $b\equiv1$.__ If $a=1$, then $(*)$ says $b^{n+9}(b-1)\e
 
 __Otherwise $a=b$.__ Let $g_n=a^n(a-1)$ and $h_n=b^{n+9}(b-1)$, so $g_n\equiv-h_n$, with $g_{n+1}=ag_n$ and $h_{n+1}=bh_n$. Then $ag_n\equiv-bh_n\equiv bg_n$, and $g_n$ is a unit, so $a=b$. Now $(*)$ reads $a^n(a-1)\left(1+a^9\right)\equiv0$, so $a^9\equiv-1$.
 
-__Solve $a^9\equiv-1$.__ By {{ref:minus}} the order $d$ of $a$ is even with $9\equiv d/2\pmod d$, and $d\mid12$. That leaves $d=2$ ($9\equiv1\pmod2$) and $d=6$ ($9\equiv3\pmod6$), and rules out $d=4$ and $d=12$. The element of order $2$ is $12$. Since $4^3=64\equiv-1$, $4$ has order $6$, and so does $4^5\equiv10$. So $a\in\{4,10,12\}$.
+__Solve $a^9\equiv-1$.__ By {{ref:minus}} the order $d$ of $a$ is even with $9\equiv d/2\pmod d$, and $d\mid12$. That leaves $d=2$ ($9\equiv1\pmod2$) and $d=6$ ($9\equiv3\pmod6$), and rules out $d=4$ and $d=12$. The element of order $2$ is $12$. Since $4^3=64\equiv-1$, $4$ has order $6$. Its powers $1,4,3,12,9,10$ are all $\gcd(12,6)=6$ roots of $x^6\equiv1$ ({{ref:image}}), so every unit of order $6$ is among them, and by N2.3.2 only $4$ and $4^5\equiv10$ have order $6$. So $a\in\{4,10,12\}$.
 
 __Sum.__ The pairs are $(1,1),(4,4),(10,10),(12,12)$, and the first coordinates sum to $\boxed{27}$.`
     },
@@ -679,9 +679,9 @@ __Total.__ $40+28+30+15=\boxed{113}$.`
     },
     "p-composite": {
       kind: "practice",
-      answer: "8",
-      problem: String.raw`How many units $x$ modulo $15$ satisfy $x^4\equiv1\pmod{15}$? Compare with the count $\gcd(n,4)$ that {{ref:image}} would give if there were a generator.`,
-      solution: String.raw`Modulo $3$ every unit has $x^2\equiv1$, and modulo $5$ every unit has $x^4\equiv1$. So every unit modulo $15$ satisfies $x^4\equiv1$: all $\boxed{8}$ of them. A modulus with a generator and $n=8$ units would give only $\gcd(8,4)=4$. So there is no generator modulo $15$: no unit has order $8$.`
+      answer: "12",
+      problem: String.raw`How many units $x$ modulo $35$ satisfy $x^6\equiv1\pmod{35}$? Compare with the count $\gcd(n,6)$ that {{ref:image}} would give if there were a generator.`,
+      solution: String.raw`Split the modulus. Modulo $5$ there is a generator with $n=4$, so $x^6\equiv1$ has $\gcd(4,6)=2$ roots, $\pm1$. Modulo $7$ there is a generator with $n=6$, so all $\gcd(6,6)=6$ units are roots. By the Chinese remainder theorem the count modulo $35$ is $2\cdot6=\boxed{12}$. A modulus with a generator and $\varphi(35)=24$ units would give only $\gcd(24,6)=6$. So there is no generator modulo $35$. Indeed every unit has $x^{12}\equiv1$, since $x^4\equiv1\pmod5$ and $x^6\equiv1\pmod7$, so no unit has order $24$.`
     },
     "p-image": {
       kind: "practice",
@@ -707,9 +707,10 @@ __By the roots of $x^2\equiv1$.__ There are $2\cdot2\cdot2=8$ roots: $1,11,19,29
     },
     "c-fact": {
       kind: "checkpoint",
-      answer: "0",
-      q: String.raw`Find $8!\bmod9$. (The product of the units modulo $9$ is $-1$.)`,
-      solution: String.raw`$8!$ contains the nonunits $3$ and $6$, and $3\cdot6=18$ is divisible by $9$, so $8!\equiv\boxed{0}$. The units alone, $1,2,4,5,7,8$, multiply to $2240\equiv8\equiv-1$, as $9$ is an odd prime power.`
+      answer: "B",
+      q: String.raw`Which statement is true?`,
+      choices: [String.raw`$8!\equiv-1\pmod9$, because the product of the units modulo $9$ is $-1$.`, String.raw`$8!\equiv0\pmod9$.`, String.raw`$(m-1)!\equiv0\pmod m$ for every composite $m$, including $m=4$.`, String.raw`The product of the units modulo $16$ is $-1$, because $16$ is a prime power.`],
+      solution: String.raw`$8!$ contains the nonunits $3$ and $6$, and $3\cdot6=18$ is divisible by $9$, so $8!\equiv0$ and (B) is true. (A) is the tempting mistake: it treats $8!$ as the product of the units. The units alone, $1,2,4,5,7,8$, do multiply to $2240\equiv-1$, but $8!$ also contains $3$ and $6$. In (C), $3!=6\equiv2\pmod4$: $m=4$ is the one exception. In (D), $x^2\equiv1$ has four roots modulo $16$, and the product of the units is $1$; only $4$, $p^e$ and $2p^e$ with $p$ odd give $-1$.`
     },
     "e-hmmt16": {
       kind: "example",
@@ -732,7 +733,7 @@ The total is $2+18+10=\boxed{30}$.`
       slug: "2016-cmimc-number-theory-8",
       answer: "12",
       hints: [String.raw`Every denominator $y\le70$ is a unit modulo $71$. What is $\sum_{x=1}^{70}x^y$ modulo $71$?`],
-      solution: String.raw`__Reduce the double sum.__ Let $T$ be the double sum. Its denominators $y\le70$ are units modulo $71$, so $T$ has a residue modulo $71$, and $m=67!\,T\equiv67!\,T\pmod{71}$. By the power sums of N2.3, $\sum_{x=1}^{70}x^y\equiv-1$ if $70\mid y$ and $\equiv0$ otherwise. Only $y=70$ survives:
+      solution: String.raw`__Reduce the double sum.__ Let $T$ be the double sum. Its denominators $y\le70$ are units modulo $71$, so $T$ has a residue modulo $71$, and $m=67!\,T$ is congruent modulo $71$ to $67!$ times that residue. By the power sums of N2.3, $\sum_{x=1}^{70}x^y\equiv-1$ if $70\mid y$ and $\equiv0$ otherwise. Only $y=70$ survives:
 $$T\equiv\frac{-1}{70}\equiv\frac{-1}{-1}=1\pmod{71}.$$
 
 __The factorial.__ By Wilson's theorem $70!\equiv-1$, and $70\cdot69\cdot68\equiv(-1)(-2)(-3)=-6$. So
@@ -806,7 +807,7 @@ $$\begin{aligned}k=2:&\quad(p-1)\mid28,\\k=3:&\quad(p-1)\mid32,\\k=4:&\quad(p-1)
 
 __The candidates.__ For $k=2$: $p=29$ gives $q=73$. For $k=3$: $p=17$ gives $q=29$. For $k=4$: $p=13$ gives $q=17$, while $p=7,19,37$ give $q=\frac{38}4,\frac{98}4$ or $q=47$ with $36\nmid234$. The other divisors give no prime $q>p$.
 
-__Check.__ For $(13,17)$, $(17,29)$, $(29,73)$: $5N-1=1104,\ 2464,\ 10584$, divisible by $4$, by $12,16$; $16,28$; $28,72$ respectively. The sum of the $p$ is $13+17+29=\boxed{59}$.`
+__Check.__ For $(13,17)$, $(17,29)$ and $(29,73)$, $5N-1$ is $1104$, $2464$ and $10584$. Each is divisible by $4$ and by its $p-1$ and $q-1$: $12$ and $16$, $16$ and $28$, $28$ and $72$. The sum of the $p$ is $13+17+29=\boxed{59}$.`
     },
     "p-lambda": {
       kind: "practice",
@@ -818,7 +819,7 @@ __Check.__ For $(13,17)$, $(17,29)$, $(29,73)$: $5N-1=1104,\ 2464,\ 10584$, divi
       kind: "practice",
       slug: "2017-aime-i-14",
       answer: "896",
-      hints: [String.raw`Put $a=2^{1/t}$, so that $\log_a y=t\log_2y$. Which $t$ makes the first equation true, and why can there be only one?`],
+      hints: [String.raw`Both equations are about logarithms of powers of $2$. If $a$ is itself a power of $2$, which power makes $24\log_a2$ a power of $2$ too?`],
       solution: String.raw`__Find $a$.__ The first equation says $\log_a\!\left(24\log_a2\right)=128+a^{128}$. With $a=2^{1/t}$ and $t>0$, this is
 $$t\log_2(24t)=128+2^{128/t}.$$
 For $t=\tfrac{64}3$: $24t=512$, so the left side is $\tfrac{64}3\cdot9=192$, and the right side is $128+2^6=192$. The left side is negative when $24t<1$ and increasing when $24t\ge1$, and the right side is decreasing, so this is the only solution, and $a^{128}=2^{6}$.
@@ -836,7 +837,7 @@ __Reduce.__ $\lambda(1000)=100$ and $e_{\max}=3$, so $2^{192}\equiv2^{92}\pmod{1
 
 __$677$ divides both.__ $a_0,\dots,a_4=1,2,5,26,677$. Modulo $677$ the period is $5$, and $999\equiv4$, $2004\equiv4\pmod5$, so $a_{999}\equiv a_{2004}\equiv a_4\equiv0$.
 
-__Nothing larger does.__ Let $g=\gcd(a_{999},a_{2004})$. Modulo $g$ the sequence has periods $1000$ and $2005$ from the start, so it also has period $\gcd(1000,2005)=5$: indeed $5=2\cdot2005-4\cdot1000$, and $a_{n+5}\equiv a_{n+4010}\equiv a_n$. Then $a_4\equiv a_{999}\equiv0\pmod g$, so $g\mid677$. Hence $g=\boxed{677}$.`
+__Nothing larger does.__ Let $g=\gcd(a_{999},a_{2004})$. Modulo $g$ the sequence has periods $1000$ and $2005$ from the start, so it also has period $\gcd(1000,2005)=5$: indeed $5=2005-2\cdot1000$, and $a_{n+5}\equiv a_{n+2005}\equiv a_n$, the first step by the period $1000$ used twice. Then $a_4\equiv a_{999}\equiv0\pmod g$, so $g\mid677$. Hence $g=\boxed{677}$.`
     },
     "r-umd10": {
       kind: "practice",
@@ -878,7 +879,7 @@ __Nothing larger does.__ Let $g=\gcd(a_{999},a_{2004})$. Modulo $g$ the sequence
       kind: "practice",
       slug: "2023-aime-ii-13",
       answer: "167",
-      hints: [String.raw`$\sec^2A$ and $-\tan^2A$ are the roots of $x^2-x-4=0$. For which $n$ is $\sec^nA+\tan^nA$ rational?`],
+      hints: [String.raw`Two simple expressions in $\sec A$ and $\tan A$ are constants here. Which ones, and for which $n$ can $\sec^nA+\tan^nA$ be rational at all?`],
       solution: String.raw`__The numbers.__ From $\sin A=2\cos^2A$, $\sec A\tan A=2$, and $\sec^2A-\tan^2A=1$. So $u=\sec^2A$ and $w=-\tan^2A$ satisfy $u+w=1$ and $uw=-4$: they are the roots $\frac{1\pm\sqrt{17}}2$ of $x^2-x-4=0$. Let $L_k=u^k+w^k$ and $G_k=\frac{u^k-w^k}{u-w}$, integer sequences with $L_0=2$, $L_1=1$, $G_0=0$, $G_1=1$, and both satisfy $x_k=x_{k-1}+4x_{k-2}$. $G_k>0$ for $k\ge1$.
 
 __Only $4\mid n$ works.__ For $n=2k$, $\sec^nA+\tan^nA=u^k+(-w)^k$, which is $L_k$ for even $k$ and $\sqrt{17}\,G_k$ for odd $k$. For odd $n$, the square of $\sec^nA+\tan^nA$ is $u^n+(-w)^n+2(\sec A\tan A)^n=\sqrt{17}\,G_n+2^{n+1}$, irrational. So the value is an integer exactly when $n=4j$, and then it is $L_{2j}$.
@@ -891,20 +892,20 @@ __Count.__ $j=1,\dots,250$ and $250=3\cdot83+1$, so the number of $j\not\equiv0\
       kind: "practice",
       slug: "2017-hmmt-february-algebra-and-number-theory-9",
       answer: "256",
-      hints: [String.raw`With $Q=\begin{pmatrix}1&1\\1&0\end{pmatrix}$, $Q^m=\begin{pmatrix}F_{m+1}&F_m\\F_m&F_{m-1}\end{pmatrix}$. The condition is $Q^m\equiv I$. Can the doubling formulas for $F_{2n}$ and $F_{2n+1}$ find $Q^{128}$?`],
+      hints: [String.raw`The condition says that the pair $(F_m,F_{m+1})$ is back at $(F_0,F_1)$. Of what object is the least such $m$ an order, and which exponents are worth testing?`],
       solution: String.raw`__An order.__ With $Q=\begin{pmatrix}1&1\\1&0\end{pmatrix}$, $Q^m=\begin{pmatrix}F_{m+1}&F_m\\F_m&F_{m-1}\end{pmatrix}$. If $F_m\equiv0$ and $F_{m+1}\equiv1$, then $F_{m-1}=F_{m+1}-F_m\equiv1$, so the condition is $Q^m\equiv I\pmod{127}$. The least such $m$ is the order of $Q$, and as in N2.2.3 every $m$ with $Q^m\equiv I$ is a multiple of it.
 
 __Doubling.__ $F_{2n}=F_n\left(2F_{n+1}-F_n\right)$ and $F_{2n+1}=F_n^2+F_{n+1}^2$. Starting from $(F_1,F_2)=(1,1)$, the pairs $\left(F_{2^k},F_{2^k+1}\right)$ modulo $127$ are
 $$\begin{array}{c|cccccccc}2^k&1&2&4&8&16&32&64&128\\\hline F&1&1&3&21&98&5&80&0\\F_{+1}&1&2&5&34&73&74&40&126\end{array}$$
 For example $F_{16}=21\cdot47=987\equiv98$ and $F_{17}=21^2+34^2=1597\equiv73$.
 
-__Conclude.__ $F_{128}\equiv0$ and $F_{129}\equiv-1$, so $F_{127}\equiv-1$ and $Q^{128}\equiv-I$. Then $Q^{256}\equiv I$, so the order divides $256$, and it does not divide $128$. By {{ref:exact}} the order is $\boxed{256}$.`
+__Conclude.__ $F_{128}\equiv0$ and $F_{129}\equiv-1$, so $F_{127}\equiv-1$ and $Q^{128}\equiv-I$. Then $Q^{256}\equiv I$, so the order divides $256$, and it does not divide $128$. The only such divisor is $\boxed{256}$.`
     },
     "h-hmmt22": {
       kind: "practice",
       slug: "2022-hmmt-february-algebra-and-number-theory-8",
       answer: "675",
-      hints: [String.raw`Write $a_i=g^{x_i}$ for a generator $g$ modulo $167$, with $x_i$ modulo $166=2\cdot83$. What does going once around the cycle say about $b_1\cdots b_7$ modulo $83$?`],
+      hints: [String.raw`What do the conditions say about the exponents of the $a_i$ with respect to a generator modulo $167$? What does going once around the cycle say about $b_1\cdots b_7$?`],
       solution: String.raw`__Exponents.__ $167$ is prime and $166=2\cdot83$. Let $g$ be a generator and $a_i=g^{x_i}$. Since $2\le a_i\le166$, $x_i\not\equiv0\pmod{166}$. The conditions are
 $$b_ix_i\equiv2x_{i+1}\pmod{166},\quad x_8=x_1.$$
 
@@ -932,7 +933,7 @@ __The least $n$.__ $n=\operatorname{lcm}(43\cdot42,47\cdot46)=\operatorname{lcm}
       kind: "practice",
       slug: "2018-pumac-division-a-number-theory-8",
       answer: "331",
-      hints: [String.raw`Let $n=p-1$. By {{ref:image}}, $a^b\equiv x$ has $\gcd(n,b)$ solutions $a$ when $x$ is a $b$th power, and none otherwise. On what property of $x$ alone does $f(x)$ depend?`, String.raw`$f$ factors over the prime powers $q^c\parallel n$. If $q^2\mid n$, compare the factor for $q$ when the order of $x$ changes by a factor $q$.`],
+      hints: [String.raw`For a fixed $b$, how many $a$ satisfy $a^b\equiv x$? Which single property of $x$ decides that?`, String.raw`If a prime $q$ divides $p-1$ more than once, compare $f$ at two residues whose orders differ by a factor of $q$.`],
       solution: String.raw`__A formula for $f$.__ Let $n=p-1$ and let $x$ have order $d$, with $e=n/d$. By {{ref:image}}, $a^b\equiv x$ has $\gcd(n,b)$ solutions if $x^{n/\gcd(n,b)}\equiv1$, that is, if $\gcd(n,b)\mid e$, and none otherwise. Grouping the $b\in[1,n]$ by $g=\gcd(n,b)$, of which there are $\varphi(n/g)$:
 $$f(x)=F(e)=\sum_{g\mid e}g\,\varphi(n/g).$$
 Every divisor $e$ of $n$ occurs, and $F$ factors over the prime powers $q^c\parallel n$ as $\prod F_q(j)$ with $j=v_q(e)$ and $F_q(j)=\sum_{i\le j}q^i\varphi(q^{c-i})$.
@@ -949,7 +950,7 @@ No value is twice another, and the maximum $2835$ exceeds $2018$. The answer is 
       kind: "practice",
       slug: "2021-aime-ii-13",
       answer: "797",
-      hints: [String.raw`Split modulo $8$ and $125$. Modulo $125$, $2^n$ depends on $n$ modulo $100$, and $n\equiv2^n$ pins down $n$ modulo $25$. Which residues $r$ modulo $100$ satisfy $r\equiv2^r\pmod{25}$?`],
+      hints: [String.raw`What does each prime power factor of $1000$ say about $n$? Modulo $125$, on which residue of $n$ does $2^n$ depend?`],
       solution: String.raw`__Modulo $8$.__ For $n\ge3$ the condition is $5^n\equiv n\pmod8$. Since $5^n$ is $5$ for odd $n$ and $1$ for even $n$, and $n\equiv1$ is impossible for even $n$, we need $n\equiv5\pmod8$. So $n\equiv1\pmod4$. (Small $n$ fail: $n<3$ gives no multiple of $1000$.)
 
 __Modulo $125$.__ The condition is $2^n\equiv n$. The order of $2$ modulo $125$ is $100$, and modulo $25$ it is $20$. Let $r=n\bmod100$ and $v=n\bmod20$. Then $n\equiv2^n$ modulo $25$ says $r\equiv2^v\pmod{25}$, and reducing modulo $5$, $v\equiv2^v\pmod5$. With $v\equiv1\pmod4$, $2^v\equiv2\pmod5$, so $v\equiv2\pmod5$: $v=17$. Then $r\equiv17\pmod{20}$ and $r\equiv2^{17}\pmod{25}$, where $2^{10}\equiv-1$ gives $2^{17}\equiv-128\equiv22$. So $r=97$.
@@ -960,7 +961,7 @@ __Assemble.__ $n\equiv2^{97}\pmod{125}$, and $2^{97}=2^{100}/8\equiv8^{-1}\equiv
       kind: "practice",
       slug: "2020-pumac-division-a-number-theory-7",
       answer: "2704",
-      hints: [String.raw`Every odd residue modulo $256$ is $\pm5^k$ with $k$ modulo $64$ ({{ref:e-five}}). Write $-95\equiv161$ in this form. Which exponents $k$ allow a solution, and what is the least $n$?`, String.raw`For a fixed $v=v_2(k)$, the least $n$ is $2^{3-v}w$ with $w$ odd and below $8$. How often does each $w$ occur?`],
+      hints: [String.raw`Every odd residue modulo $256$ has the form shown in {{ref:e-five}}. Where does $-95$ sit in that form?`, String.raw`For $x=\pm5^k$, how does the least $n$ depend on $v_2(k)$, and when does the sign matter?`],
       solution: String.raw`__The target.__ For even $x$, $x^n+95$ is odd, so $\phi(x,8)=0$. For odd $x$ we need $x^n\equiv-95\equiv161\pmod{256}$. Since $161=1+2^5\cdot5$, squaring three times reaches $1$ modulo $2^8$ and twice does not, so $161$ has order $8$. It is $\equiv1\pmod4$, so $161=5^{8u}$ with $u$ odd (the power $5^k$ has order $64/\gcd(64,k)$).
 
 __One unit.__ Let $x=\varepsilon5^k$ with $\varepsilon=\pm1$. Then $x^n\equiv161$ means $\varepsilon^n=1$ and $kn\equiv8u\pmod{64}$. Let $v=v_2(k)$. If $v\ge4$ (including $k=0$), $v_2(kn)\ge4$, impossible. If $v\le3$, the solutions are $n\equiv2^{3-v}w\pmod{2^{6-v}}$, where $w\equiv u\left(k/2^v\right)^{-1}\pmod8$ is odd. The least is $n_0=2^{3-v}w$ with $w\in\{1,3,5,7\}$. For $\varepsilon=-1$ we also need $n$ even: for $v\le2$ $n_0$ is even, and for $v=3$ every solution is odd, so $\phi=0$.
@@ -969,6 +970,6 @@ __Sum.__ For a fixed $v\le3$ there are $2^{5-v}$ residues $k$ with $v_2(k)=v$, a
 $$2(1024+256+64)+16=\boxed{2704}.$$`
     }
   },
-  review: { title: "Review Problems", items: ["r-hmmt04", "r-umd10", "r-onset", "r-tower", "r-prod", "r-power", "r-lambda"] },
+  review: { title: "Review Problems", items: ["r-onset", "r-power", "r-prod", "r-umd10", "r-tower", "r-lambda", "r-hmmt04"] },
   challenge: { title: "Challenge Problems", items: ["h-hmmt17", "h-aime21", "h-aime23", "h-aime21b", "h-hmmt22", "h-pumac20", "h-pumac18"] }
 };

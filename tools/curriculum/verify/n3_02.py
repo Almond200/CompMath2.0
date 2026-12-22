@@ -164,13 +164,18 @@ S = [(a, b) for a in range(1, 13) for b in range(1, 13) if len({(pow(a, n, 13) +
 assert S == [(1, 1), (4, 4), (10, 10), (12, 12)]; V["e-lehigh"] = sum(a for a, b in S)
 V["p-pumac25"] = sum(sum(1 for x in range(1, p ** k) if pow(x, 2 ** k, p ** k) == 1) for k in range(1, 5) for p in sp.primerange(2, 25))
 V["p-intersect"] = sum(1 for x in range(61) if pow(x, 12, 61) == 1 and pow(x, 20, 61) == 1)
-V["p-composite"] = sum(1 for x in units(15) if pow(x, 4, 15) == 1); assert max(order(a, 15) for a in units(15)) == 4
+V["p-composite"] = sum(1 for x in units(35) if pow(x, 6, 35) == 1); assert max(order(a, 35) for a in units(35)) == 12 < len(units(35))
 V["p-image"] = len({pow(x, 12, 37) for x in range(1, 37)})
 
 # ---- Section 5 ----
 assert math.prod(units(60)) % 60 == 1
 V["c-prod"] = math.prod(units(50)) % 50
-V["c-fact"] = math.factorial(8) % 9
+# c-fact (lettered): only (B) is true.
+_pu = lambda m: math.prod(units(m)) % m
+_truth = {"A": math.factorial(8) % 9 == 8, "B": math.factorial(8) % 9 == 0,
+          "C": all(math.factorial(m - 1) % m == 0 for m in range(4, 200) if not sp.isprime(m)), "D": _pu(16) == 15}
+assert [k for k, v in _truth.items() if v] == ["B"] and _pu(9) == 8 and math.factorial(3) % 4 == 2 and _pu(16) == 1
+V["c-fact"] = "B"
 V["e-hmmt16"] = sum(1 for n in range(2, 51) if (math.prod(units(n)) + 1) % n == 0)
 T = sum(Fr(x ** y, y) for x in range(1, 71) for y in range(1, 71))
 mm = T * math.factorial(67); assert mm.denominator == 1; V["p-cmimc16"] = int(mm) % 71

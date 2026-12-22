@@ -212,8 +212,12 @@ for x in range(1, 1001):
             for zz in ((3 * x * y + r) // 2, (3 * x * y - r) // 2):
                 if (3 * x * y + r) % 2 == 0 and y <= zz <= 1000 and x * x + y * y + zz * zz == 3 * x * y * zz: M.add((x, y, zz))
 V["e-markov"] = len(M)
-nz = 3 * 5 * 13 - 1; assert 1 + 25 + 169 == 3 * 5 * 13 and nz ** 2 + 25 + 169 == 3 * nz * 5 * 13
-V["c-markov"] = nz
+assert 13 ** 2 + 34 ** 2 + 1325 ** 2 == 3 * 13 * 34 * 1325   # e-markov names (13,34,1325) as leaving the box
+# c-markov: the other root in the first variable of (2,29,169), found by solving the quadratic, not by 3yz - x
+ck = sp.symbols("ck"); assert 4 + 29 ** 2 + 169 ** 2 == 3 * 2 * 29 * 169
+nz = [int(r) for r in sp.solve(ck ** 2 - 3 * 29 * 169 * ck + 29 ** 2 + 169 ** 2, ck) if r != 2]
+assert len(nz) == 1 and nz[0] > 1000 and (nz[0], 29, 169) not in M
+V["c-markov"] = nz[0]
 V["p-hmmt09"] = sum(1 for t in itertools.product(range(1, 11), repeat=5) if sum(t) <= 10 and math.prod(t) <= sum(t))
 gim = set()
 def rec(rem, prod, tup):
@@ -229,6 +233,13 @@ V["p-gimy"] = len(gim)
 V["e-6711"], V["c-gaps"] = frob((6, 7, 11))
 V["p-8"] = frob((8, 11, 13))[0]
 V["r-frob"] = frob((9, 10, 14))[0]
+# c-cert: the student's attainable table for 5, 7, 9 fails the certificate; the true least table and gap
+T = rep((5, 7, 9), 400); stud = [0, 21, 7, 18, 9]
+assert all(T[m] for m in stud)                                     # every entry is payable
+least = [min(n for n in range(400) if T[n] and n % 5 == r) for r in range(5)]
+assert least == [0, 16, 7, 18, 9] and stud[2] + 9 < stud[1]        # (B)'s failing inequality
+assert frob((5, 7, 9))[0] == 13 and 21 - 5 != 13 and 21 != 13      # (A) and (C) give 16 and 21
+V["c-cert"] = "B"
 R = rep((12, 18, 20), 3000)
 assert all(R[n] == (n % 2 == 0 and rep((6, 9, 10), 1500)[n // 2]) for n in range(3001))
 V["e-common"] = max(n for n in range(0, 3001, 2) if not R[n])

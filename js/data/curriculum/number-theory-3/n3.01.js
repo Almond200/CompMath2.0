@@ -13,7 +13,7 @@ The record is one of many problems in this chapter where an integer, or a fracti
 
 ### From the earlier chapters
 
-The chapter uses the whole of N2.1: inverses and the test for a unit (N2.1.1), the general linear congruence (N2.1.2), the Chinese remainder theorem and its construction (N2.1.3, N2.1.5), the compatibility condition for moduli that share a factor (N2.1.4), and the count of polynomial roots factor by factor (N2.1.6). Section 3 extends the divisor bounds of N2.8.1, and Section 5 uses the cross-multiplication of N2.9.1.
+The chapter uses the whole of N2.1: inverses and the test for a unit (N2.1.1), the general linear congruence (N2.1.2), the Chinese remainder theorem and its construction (N2.1.3, N2.1.5), the compatibility condition for moduli that share a factor (N2.1.4), and the count of polynomial roots factor by factor (N2.1.6). Section 3 traps an unknown divisor among the divisors of a fixed number, as the reciprocal equations of N2.8.1 did, and Section 5 uses the cross-multiplication of N2.9.1.
 
 ### What you need
 
@@ -69,11 +69,11 @@ When a condition modulo $m$ splits by the Chinese remainder theorem into conditi
 
 {{item:p-root91}}
 
-{{item:p-aime17}}
-
 {{item:p-lehigh14}}
 
-{{item:p-amc26}}`
+{{item:p-amc26}}
+
+{{item:p-aime17}}`
     },
     "N3.1.2": {
       body: String.raw`The merge theorem lists the solutions. Often only their number is needed, or the conditions are three or more and the order of merging matters.
@@ -107,7 +107,7 @@ and $m_1/g$ is a unit modulo $m_2/g$. So $t$ is one class modulo $m_2/g$, and $x
 With three conditions, merge two of them and then merge the result with the third. Each step is an instance of {{ref:merge}}, with the merged modulus in place of $m_1$. The final set does not depend on the order, since it is the set of residues satisfying all the conditions. The work does depend on the order. Two rules help:
 
 - __Smallest sets first.__ A merge tests $|R_1|\,|R_2|$ pairs, and its result can be as large as that product. Merging the two smallest sets first keeps the lists short.
-- __Strongest obstruction first.__ When a condition contradicts the common factor of another, compare the two conditions modulo the common factor before anything else. A single test modulo $g$ can remove most of a set at once.
+- __Strongest obstruction first.__ When the moduli of two conditions share a factor, compare the conditions modulo that common factor before anything else. A single test modulo $g$ can remove most of a set at once.
 
 {{item:e-three}}
 
@@ -119,16 +119,16 @@ With three conditions, merge two of them and then merge the result with the thir
 
 {{item:p-hmmt99}}
 
+{{item:p-chmmc19}}
+
 {{item:p-aime12}}
 
 {{item:p-aime01}}
 
-{{item:p-arml10}}
-
-{{item:p-chmmc19}}`
+{{item:p-arml10}}`
     },
     "N3.1.3": {
-      body: String.raw`In the problems so far the modulus was given. Often it is the unknown: find every $d$ that can divide two expressions at once, or every $n$ for which $n+2$ divides $(n+15)^2$. The common tool is elimination. Any integer combination of the two expressions is also divisible by $d$, and a combination with the variable removed is a fixed number, so $d$ must be one of its divisors.
+      body: String.raw`In the problems so far the modulus was given. Often it is the unknown: find every $d$ that can divide two expressions at once, or every $n$ for which $n+2$ divides $(n+15)^2$. The common tool is elimination. Any integer combination of the two expressions is also divisible by $d$, and a combination with the variable removed is a fixed number, the __eliminant__, so $d$ must be one of its divisors.
 
 :::theorem elim | Eliminating the variable | the divisor divides every combination
 Let $f$ and $g$ be polynomials with integer coefficients. If $d$ divides $f(n)$ and $g(n)$, then $d$ divides $u(n)f(n)+v(n)g(n)$ for all polynomials $u$, $v$ with integer coefficients. In particular, if some such combination is a nonzero constant $R$, then $d\mid R$.
@@ -160,9 +160,9 @@ because the gcd of $ha$ and $hb$ is $|h|\gcd(a,b)$. The common factor contribute
 
 {{item:p-umd21}}
 
-{{item:p-ahsme56}}
-
 {{item:p-ahsme90}}
+
+{{item:p-ahsme56}}
 
 {{item:p-ahsme85}}
 
@@ -173,7 +173,7 @@ because the gcd of $ha$ and $hb$ is $|h|\gcd(a,b)$. The common factor contribute
 {{item:p-pumac08}}`
     },
     "N3.1.4": {
-      body: String.raw`A congruence can be multiplied by anything, but it can be divided only by a unit. Dividing by a factor that shares a prime with the modulus is allowed only if the modulus is divided too, and forgetting this loses solutions or invents them.
+      body: String.raw`A congruence can be multiplied by anything, but it can be divided, with the modulus kept, only by a unit. Dividing by a factor that shares a prime with the modulus is allowed only if the modulus is divided too, and forgetting this loses solutions or invents them.
 
 :::theorem cancel | Cancelling a factor | the modulus shrinks by the gcd
 Let $d=\gcd(k,m)$. Then
@@ -181,13 +181,13 @@ $$ka\equiv kb\pmod m\iff a\equiv b\pmod{m/d}.$$
 Consequently $kx\equiv c\pmod m$ is solvable exactly when $d\mid c$, and then its solutions are one class modulo $m/d$, which is $d$ classes modulo $m$.
 :::
 
-Write $k=dk'$ and $m=dm'$ with $\gcd(k',m')=1$. Then $m\mid k(a-b)$ exactly when $m'\mid k'(a-b)$, and since $k'$ is a unit modulo $m'$ this happens exactly when $m'\mid a-b$. For the second statement, $d$ divides $kx$ and $m$, so a solution forces $d\mid c$. If $d\mid c$, dividing by $d$ gives $k'x\equiv c/d\pmod{m'}$, which has the single solution $x_0\equiv(c/d)(k')^{-1}$ modulo $m'$. Above it lie the $d$ residues $x_0,\ x_0+m',\ \dots,\ x_0+(d-1)m'$ modulo $m$.
+Write $k=dk'$ and $m=dm'$ with $\gcd(k',m')=1$. Then $m\mid k(a-b)$ exactly when $m'\mid k'(a-b)$, and since $k'$ is a unit modulo $m'$ this happens exactly when $m'\mid a-b$. For the second statement, $d$ divides $kx$ and $m$, so a solution forces $d\mid c$. If $d\mid c$, dividing by $d$ gives $k'x\equiv c/d\pmod{m'}$, which has the single solution $x_0\equiv(c/d)(k')^{-1}$ modulo $m'$. Above it lie the $d$ residues $x_0,\ x_0+m',\ \dots,\ x_0+(d-1)m'$ modulo $m$. The second statement is the linear-congruence theorem of N2.1.2; the first says that the same division works on both sides of any congruence, not only a linear one.
 
 {{item:c-cancel}}
 
 ### A fraction is a residue only when its denominator is a unit
 
-The notation $c/k\pmod m$ names the unique solution of $kx\equiv c$, and it makes sense only when $k$ is a unit. When $d=\gcd(k,m)>1$, the cross-product congruence $kx\equiv c$ has either no solution or $d$ of them, so "$c/k$" is not one residue, even when $c$ is divisible by $k$ as an integer: modulo $8$, the congruence $2x\equiv6$ has the two solutions $3$ and $7$.
+The notation $c/k\pmod m$ names the unique solution of $kx\equiv c$, and it makes sense only when $k$ is a unit. When $d=\gcd(k,m)>1$, the cross-product congruence $kx\equiv c$ has either no solution or $d$ of them, so "$c/k$" is not one residue, even when $c$ is divisible by $k$ as an integer: modulo $10$, the congruence $2x\equiv4$ has the two solutions $2$ and $7$, so "$4/2$" is not one residue.
 
 {{item:c-undef}}
 
@@ -203,13 +203,13 @@ In a count of solutions modulo a prime power, the units and the nonunits are cou
 
 ### Practice
 
-{{item:p-amc05a}}
-
 {{item:p-lin72}}
 
-{{item:p-amc05b}}
+{{item:p-amc05a}}
 
 {{item:p-sq32}}
+
+{{item:p-amc05b}}
 
 {{item:p-amc24}}`
     },
@@ -231,7 +231,8 @@ The computation above shows $ab'=a'b$, so $a/b=a'/b'$, and two fractions in lowe
 Uniqueness says there is at most one fraction. To find it, bound the multiple of $m$ that is subtracted. Take $0\le r<m$ and write
 $$a=rb-km.$$
 If $r=0$, then $m\mid a$ and $|a|\le A<m$, so $a=0$ and the fraction is $0$. Otherwise $r\ge1$, and from $|a|\le A$ and $1\le b\le B$,
-$$0\le k\le\frac{rB+A}m.$$
+$$0\le k\le\frac{rB+A}m,$$
+where $k\ge0$ because $km=rb-a\ge1-A>-m$.
 For each such $k$ the condition $|rb-km|\le A$ says
 $$\frac{km-A}r\le b\le\frac{km+A}r,$$
 an interval of length $2A/r$. Intersect it with $[1,B]$, test the integers in it, and reduce. Each $k$ gives at most a few denominators, and the uniqueness theorem says that at most one of them survives, after reduction.
@@ -254,11 +255,11 @@ The theorem gives a sufficient condition. The bound $2AB$ is reached only by spe
 
 {{item:p-recon77}}
 
+{{item:p-prob}}
+
 {{item:p-hit}}
 
 {{item:p-collide}}
-
-{{item:p-prob}}
 
 {{item:p-amc22}}`
     }
@@ -271,7 +272,7 @@ The theorem gives a sufficient condition. The bound $2AB$ is reached only by spe
 - The modulus that leaves the fewest residues should be examined first. With three or more conditions, merge the smallest sets first and apply gcd obstructions before anything else.
 - An unknown divisor of two expressions divides every combination of them, so it divides the eliminant; each candidate must then be tested for a common root ({{ref:elim}}). A common polynomial factor makes the eliminant zero, and it must be factored out first.
 - A factor can be cancelled from a congruence only if the modulus is divided by its gcd with the factor ({{ref:cancel}}). A fraction is a residue only when its denominator is a unit, and a quotient $N/k$ is reduced modulo $m$ by reducing $N$ modulo $km$.
-- One residue modulo $m$ determines a fraction with $|a|\le A$, $b\le B$ when $2AB<m$, and the fraction is recovered by bounding the subtracted multiple of $m$ ({{ref:recon}}).
+- One residue modulo $m$ determines a fraction with $|a|\le A$ and $1\le b\le B$, $b$ prime to $m$, when $2AB<m$, and the fraction is recovered by bounding the subtracted multiple of $m$ ({{ref:recon}}).
 
 ### Signals to look for
 
@@ -284,7 +285,7 @@ The theorem gives a sufficient condition. The bound $2AB$ is reached only by spe
 
 ### Where this goes next
 
-Chapter N3.2 merges conditions on exponents, where the residue of $a^n$ depends on $n$ through a period and an onset. The merging and branching of this chapter return there, with the moduli now orders. The recovery of fractions returns in N3.9 with a larger box.
+Chapter N3.2 merges conditions on exponents, where the residue of $a^n$ depends on $n$ through a period and an onset. The merging and branching of this chapter return there, with the moduli now orders. The cross-product bound behind the recovery returns in N3.9, where a determinant bounds the denominators of the fractions in a window.
 
 ### Reference cards
 
@@ -357,7 +358,7 @@ __Modulo $13$.__ The quadratic is $p^2+p+1$, with roots of sum $-1\equiv12$ and 
 
 __Merge.__ By the Chinese remainder theorem the $2\cdot2$ pairs give four classes modulo $143$:
 $$\begin{gathered}(5,3)\to16,\quad(5,9)\to126,\\(9,3)\to42,\quad(9,9)\to9.\end{gathered}$$
-None of $9,16,42,126$ is prime. Adding $143$ gives $152$ (even), $159=3\cdot53$, $185=5\cdot37$ and $269$, which is prime. A smaller prime would lie in one of the four classes below $143$, and there is none. The answer is $\boxed{269}$.
+None of $9,16,42,126$ is prime. Adding $143$ gives $152$ (even), $159=3\cdot53$, $185=5\cdot37$ and $269$, which is prime. These are all the members of the four classes below $270$, so no smaller prime works. The answer is $\boxed{269}$.
 
 __Check.__ $269\equiv126\pmod{143}$, $269\equiv5\pmod{11}$ and $269\equiv9\pmod{13}$, both roots.`
     },
@@ -367,15 +368,15 @@ __Check.__ $269\equiv126\pmod{143}$, $269\equiv5\pmod{11}$ and $269\equiv9\pmod{
       problem: String.raw`How many residues $x$ modulo $36$ satisfy both $x^2\equiv1\pmod{12}$ and $x^2\equiv x\pmod{18}$?`,
       solution: String.raw`$x^2\equiv1\pmod{12}$ holds exactly for the units: $R_1=\{1,5,7,11\}$. For the second, $x(x-1)$ is always even, and $9\mid x(x-1)$ forces $9\mid x$ or $9\mid x-1$ since the two factors are coprime: $R_2=\{0,1,9,10\}$ modulo $18$.
 
-With $g=6$: $R_1$ reduces to $1,5,1,5$ and $R_2$ to $0,1,3,4$. The only common residue is $1$, with $n_1(1)=2$ and $n_2(1)=1$, so there are $2$ classes. They are $x\equiv1$ and $x\equiv19\pmod{36}$. Check $19$: $361=30\cdot12+1$, and $19\equiv1\pmod{18}$.`
+With $g=6$: $R_1$ reduces to $1,5,1,5$ and $R_2$ to $0,1,3,4$. The only common residue is $1$. Two elements of $R_1$ ($1$ and $7$) and one of $R_2$ ($1$) reduce to it, so there are $2\cdot1=2$ compatible pairs and $2$ classes. They are $x\equiv1$ and $x\equiv19\pmod{36}$. Check $19$: $361=30\cdot12+1$, and $19\equiv1\pmod{18}$.`
     },
     "p-smt22": {
       kind: "practice",
       slug: "2022-smt-general-12",
       answer: "24",
-      solution: String.raw`$S_n=T^2$ with $T=n(n+1)/2$. Then $1000=2^35^3\mid T^2$ exactly when $2^2\cdot5^2\mid T$, that is, $200\mid n(n+1)$. Only one of $n$, $n+1$ is even, so $8\mid n$ or $8\mid n+1$: $n\equiv0,7\pmod8$. And $25$ divides one of them: $n\equiv0,24\pmod{25}$.
+      solution: String.raw`$S_n=T^2$ with $T=n(n+1)/2$. Then $1000=2^3\cdot5^3\mid T^2$ exactly when $2^2\cdot5^2\mid T$, that is, $200\mid n(n+1)$. Only one of $n$, $n+1$ is even, so $8\mid n$ or $8\mid n+1$: $n\equiv0,7\pmod8$. And $25$ divides one of them: $n\equiv0,24\pmod{25}$.
 
-The four classes modulo $200$ have least members $200$, $24$ (for $0$ and $24$), $175$ and $199$. The least is $\boxed{24}$: $S_{24}=300^2=90000$.`
+The four classes modulo $200$, for $(n\bmod8,\ n\bmod25)=(0,0),(0,24),(7,0),(7,24)$, have least positive members $200$, $24$, $175$ and $199$. The least is $\boxed{24}$: $S_{24}=300^2=90000$.`
     },
     "p-root91": {
       kind: "practice",
@@ -409,7 +410,7 @@ Modulo $9$: $n(n+1)\equiv0$, and the factors are coprime, so $n\equiv0$ or $8$. 
 
 Odd prime powers cost the same number of roots whatever the exponent, so use distinct small primes to the first power. The cheapest ways to reach $2^6$:
 $$\begin{aligned}&8\cdot3\cdot5\cdot7\cdot11=9240,\\&4\cdot3\cdot5\cdot7\cdot11\cdot13=60060,\\&3\cdot5\cdot7\cdot11\cdot13\cdot17.\end{aligned}$$
-The first uses the factor $4$ from $8$ and four odd primes. The least is $9240$, with digit sum $15$: $\boxed{\textbf{(B)}}$.`
+In the first, $8$ supplies $4$ roots and each of the four odd primes $2$. The least is $9240$, with digit sum $15$: $\boxed{\textbf{(B)}}$.`
     },
     "e-units": {
       kind: "example",
@@ -428,7 +429,7 @@ __Compare.__ An integer is a unit modulo $36$ exactly when it is prime to $2$ an
       kind: "checkpoint",
       answer: "3",
       q: String.raw`How many residues $x$ modulo $30$ satisfy $x\bmod6\in\{0,1,2\}$ and $x\bmod10\in\{0,5\}$?`,
-      solution: String.raw`$g=2$. In $\{0,1,2\}$ the even residues are $0,2$ and the odd one is $1$; in $\{0,5\}$ there is one of each. The count is $2\cdot1+1\cdot1=3$: the classes $0$, $10$ and $25$ modulo $30$.`
+      solution: String.raw`$g=2$. In $\{0,1,2\}$ the even residues are $0,2$ and the odd one is $1$; in $\{0,5\}$ there is one of each. The count is $2\cdot1+1\cdot1=3$: the classes $0$, $20$ and $25$ modulo $30$.`
     },
     "e-aime23": {
       kind: "example",
@@ -468,7 +469,7 @@ For example $17\equiv1\pmod4$, $17\equiv5\pmod6$ and $17\equiv7\pmod{10}$. The f
 
 __The obstruction.__ A remainder of $3$ needs $x\ge4$. For $N\equiv3\pmod x$ to be compatible with $N\equiv0\pmod{1680}$, the gcd $\gcd(x,1680)$ must divide $3$. Among $4,\dots,13$, this leaves only $x$ that are odd and prime to $5$ and $7$: that is $9$, $11$ and $13$, whose gcds with $1680$ are $3$, $1$ and $1$. Exactly three values are needed, so $\{x,y,z\}=\{9,11,13\}$. Testing this first removes every other choice of three numbers at once.
 
-__Merge.__ $N\equiv3\pmod{1287}$ with $1287=9\cdot11\cdot13$, and $N=1680t$. The moduli share the factor $3$, and $3\equiv0\pmod3$ is compatible. Dividing $1680t\equiv3\pmod{1287}$ by $3$ (and the modulus too, {{ref:cancel}}) gives
+__Merge.__ $N\equiv3\pmod{1287}$ with $1287=9\cdot11\cdot13$, and $N=1680t$. The moduli share the factor $3$, and $3\equiv0\pmod3$ is compatible. Dividing $1680t\equiv3\pmod{1287}$ by $3$, and the modulus too (N2.1.2), gives
 $$560t\equiv1\pmod{429},\qquad 131t\equiv1\pmod{429}.$$
 Since $131^2=17161=40\cdot429+1$, the least $t$ is $131$, so $N=1680\cdot131=220080$.
 
@@ -522,7 +523,8 @@ For $N=149$: $c_2=7$, $c_1=32$, $c_3=141$, $c_5=107$, $c_4=88$, all between $1$ 
 Write the class with the two idempotents $e_1=625$ ($\equiv1\bmod16$, $\equiv0\bmod625$) and $e_2=9376$ ($\equiv0\bmod16$, $\equiv1\bmod625$, since $9376=16\cdot586$ and $9376-1=15\cdot625$):
 $$n\equiv625\beta+9376\varphi\pmod{10000}.$$
 Over the $16$ strings each digit is $1$ eight times, so $\sum\beta=8\cdot15=120$ and $\sum\varphi=8\cdot156=1248$. Then
-$$\begin{aligned}\sum n&\equiv625\cdot120+9376\cdot1248\\&\equiv5000+1248=\boxed{6248}\pmod{10000}.\end{aligned}$$`
+$$\begin{aligned}\sum n&\equiv625\cdot120+9376\cdot1248\\&\equiv5000+1248=\boxed{6248}\pmod{10000},\end{aligned}$$
+since $625\cdot120=75000$, and $9376\cdot1248-1248=(15\cdot625)(16\cdot78)$ is a multiple of $10000$.`
     },
     "p-chmmc19": {
       kind: "practice",
@@ -539,7 +541,7 @@ Count them by $a$. For $a=1$, $b+c+d=22$ with $d\in[1,18]$ means $c\in[4-b,21-b]
       slug: "1985-aime-13",
       answer: "401",
       title: String.raw`Eliminate, then test the candidate`,
-      solution: String.raw`__Eliminate.__ Let $d$ divide $a_n=100+n^2$ and $a_{n+1}=100+(n+1)^2$. Then $d$ divides the difference $2n+1$, and so it divides
+      solution: String.raw`__Eliminate.__ Let $d$ divide $a_n=100+n^2$ and $a_{n+1}=100+(n+1)^2$. Then $d$ divides the difference $2n+1$; conversely, a common divisor of $a_n$ and $2n+1$ divides $a_{n+1}=a_n+(2n+1)$. So $d_n=\gcd(100+n^2,\ 2n+1)$, and $d$ divides
 $$4(100+n^2)-(2n+1)(2n-1)=400+1=401.$$
 So $d_n$ divides $401$, which is prime.
 
@@ -654,7 +656,7 @@ $$T\equiv\begin{cases}10&m\text{ odd},\\ \tfrac m2+10&m\text{ even}\end{cases}\p
 
 __$m$ odd.__ $100\equiv17$, so $m\mid83$, and $m>17$ gives $m=83$, $n=78$.
 
-__$m$ even.__ Write $m=2k$, so $T\equiv k+10\pmod{2k}$ and $T^2\equiv k^2+20k+100\equiv k^2+100$. Modulo $2k$, $k^2\equiv0$ if $k$ is even and $k^2\equiv k$ if $k$ is odd. For even $k$ we would need $2k\mid83$, impossible. For odd $k$ we need $2k\mid k+83$, so $k\mid83$, and $k=83$ works: $2\cdot83\mid166$. So $m=166$ and $n=161$.
+__$m$ even.__ Write $m=2k$, so $T\equiv k+10\pmod{2k}$ and $T^2\equiv k^2+20k+100\equiv k^2+100$. Modulo $2k$, $k^2\equiv0$ if $k$ is even and $k^2\equiv k$ if $k$ is odd. For even $k$ we would need $2k\mid83$, impossible. For odd $k$ we need $2k\mid k+83$, so $k\mid83$. Since $m>17$ rules out $k=1$, only $k=83$ remains, and it works: $2\cdot83\mid166$. So $m=166$ and $n=161$.
 
 __Answer.__ $78+161=\boxed{239}$. The shortcut $T\equiv10$ finds only $n=78$. Check $n=161$: $T=13041\equiv93\pmod{166}$ and $93^2=8649=52\cdot166+17$.`
     },
@@ -667,7 +669,7 @@ __Answer.__ $78+161=\boxed{239}$. The shortcut $T\equiv10$ finds only $n=78$. Ch
 
 __Modulo $7$.__ The cubes modulo $7$ are $0$ for $y=0$, $1$ for $y=1,2,4$, and $6$ for $y=3,5,6$. Now $x^2\equiv0$ has one root, $x^2\equiv1$ has two, and $x^2\equiv6$ has none, since the squares are $0,1,2,4$. So $N(7)=1+3\cdot2=7$.
 
-__Modulo $289$, units.__ If $17\nmid y$, then $x^2\equiv y^3$ is a unit, and it has two roots or none according as $y^3$ is a square. Since $y^3=y\cdot y^2$, it is a square exactly when $y$ is. Half of the $\varphi(289)=272$ units are squares (N2.6), so the units contribute $136\cdot2=272$ pairs.
+__Modulo $289$, units.__ If $17\nmid y$, then $y^3$ is a unit, and so is any root $x$. If $x_0$ is one root, every root $x$ has $(x/x_0)^2\equiv1$, and the only square roots of $1$ modulo $17^2$ are $\pm1$ (N2.6.2). So a unit square has exactly two square roots, squaring is two-to-one on the $\varphi(289)=272$ units, and exactly $136$ of them are squares. Since $y^3=y\cdot y^2$, it is a square exactly when $y$ is. So $136$ values of $y$ give two roots each, and the units contribute $136\cdot2=272$ pairs.
 
 __Modulo $289$, nonunits.__ If $17\mid y$, then $17^3\mid y^3$, so $y^3\equiv0$ and the condition is $289\mid x^2$, that is $17\mid x$. There are $17$ choices of $y$ and $17$ of $x$, and all $289$ pairs work: here nothing can be cancelled, and a whole block of residues lies above the reduced solution $x\equiv y\equiv0\pmod{17}$.
 
@@ -726,7 +728,7 @@ The fraction is $\tfrac15$. The three values of $k$ are three steep lines $a=15b
     },
     "e-sharp": {
       kind: "example",
-      title: String.raw`How small can the modulus be?`,
+      title: String.raw`Below the theorem's bound`,
       problem: String.raw`For the box $|a|\le3$, $1\le b\le5$, {{ref:recon}} needs $m>30$. Show that every residue modulo $29$ still determines at most one fraction in the box, and find two different fractions in the box with the same residue modulo $27$.`,
       solution: String.raw`__What a collision needs.__ Two different fractions $a/b$ and $a'/b'$ in the box with the same residue modulo $m$ have $m\mid ab'-a'b\ne0$, with $b,b'$ units modulo $m$. Each product $|a|b'$ and $|a'|b$ is one of the numbers $|a|\cdot b$ with $|a|\le3$, $b\le5$, so it is at most $15$, and the products that are at least $13$ are only $15=3\cdot5$.
 
@@ -740,7 +742,7 @@ The theorem's condition is sufficient. For a particular box the exact threshold 
       kind: "practice",
       answer: "5/4",
       problem: String.raw`A fraction $a/b$ in lowest terms with $|a|\le5$ and $1\le b\le9$ has residue $77$ modulo $101$. Find it.`,
-      solution: String.raw`$2\cdot5\cdot9=90<101$, so the fraction is unique. With $a=77b-101k$, $k\le(693+5)/101<7$, and the intervals $\frac{101k-5}{77}\le b\le\frac{101k+5}{77}$ are: $k=1$: $[1.25,1.38]$; $k=2$: $[2.56,2.69]$; $k=3$: $[3.87,4.00]$. So $k=3$, $b=4$, $a=308-303=5$, and the fraction is $\tfrac54$. By uniqueness the remaining $k$ need not be tested.`
+      solution: String.raw`$2\cdot5\cdot9=90<101$, so the fraction is unique. With $a=77b-101k$, $k\le(693+5)/101<7$, and $k=0$ would need $b\le\tfrac5{77}$. The intervals $\frac{101k-5}{77}\le b\le\frac{101k+5}{77}$ are: $k=1$: $[1.25,1.38]$; $k=2$: $[2.56,2.69]$; $k=3$: $[3.87,4.00]$. So $k=3$, $b=4$, $a=308-303=5$, and the fraction is $\tfrac54$. By uniqueness the remaining $k$ need not be tested.`
     },
     "p-hit": {
       kind: "practice",
@@ -762,7 +764,7 @@ For $m=85=45+40$: $\tfrac59$ and $-\tfrac58$ have cross product $5\cdot8+5\cdot9
       kind: "practice",
       answer: "7/9",
       problem: String.raw`A probability $p=a/b$ in lowest terms with $0\le a\le b\le10$ is computed modulo the prime $211$, and the result is $118$. Find $p$.`,
-      solution: String.raw`The box $|a|\le10$, $1\le b\le10$ has $2AB=200<211$, so $p$ is determined. With $a=118b-211k$, $k\le(1180+10)/211<6$. The intervals $\frac{211k-10}{118}\le b\le\frac{211k+10}{118}$ are $[1.70,1.87]$, $[3.49,3.66]$, $[5.28,5.45]$, $[7.07,7.24]$ for $k=1,2,3,4$, with no integer, and $[8.86,9.03]$ for $k=5$, giving $b=9$ and $a=1062-1055=7$. So $p=\tfrac79$.`
+      solution: String.raw`The box $|a|\le10$, $1\le b\le10$ has $2AB=200<211$, so $p$ is determined. With $a=118b-211k$, $k\le(1180+10)/211<6$, and $k=0$ would need $b\le\tfrac{10}{118}$. The intervals $\frac{211k-10}{118}\le b\le\frac{211k+10}{118}$ are $[1.70,1.87]$, $[3.49,3.66]$, $[5.28,5.45]$, $[7.07,7.24]$ for $k=1,2,3,4$, with no integer, and $[8.86,9.03]$ for $k=5$, giving $b=9$ and $a=1062-1055=7$. So $p=\tfrac79$.`
     },
     "p-amc22": {
       kind: "practice",
@@ -778,13 +780,13 @@ Since $3\mid2019$ and $3\mid2022$, the sum is $0+2\cdot1+4\cdot1+8\cdot0=6$: $\b
       kind: "practice",
       slug: "2014-aime-i-8",
       answer: "937",
-      solution: String.raw`$N^2\equiv N\pmod{10000}$ means $N(N-1)\equiv0$ modulo $16$ and modulo $625$. Since $N$ and $N-1$ are coprime, each prime power divides one of them, so the root set of $x^2-x$ is $\{0,1\}$ modulo $16$ and $\{0,1\}$ modulo $625$, and there are four classes modulo $10000$: $0$, $1$, and the two mixed ones. The class with $N\equiv0\pmod{16}$ and $N\equiv1\pmod{625}$ is $N=625t+1$ with $625t+1\equiv t+1\equiv0\pmod{16}$, so $t=15$ and $N\equiv9376$. The other mixed class is $10001-9376=625$, which begins with the digit $0$ as a four-digit ending. So $abcd=9376$ and $abc=\boxed{937}$.`
+      solution: String.raw`$N^2\equiv N\pmod{10000}$ means $N(N-1)\equiv0$ modulo $16$ and modulo $625$. Since $N$ and $N-1$ are coprime, each prime power divides one of them, so the root set of $x^2-x$ is $\{0,1\}$ modulo $16$ and $\{0,1\}$ modulo $625$, and there are four classes modulo $10000$: $0$, $1$, and the two mixed ones. The class with $N\equiv0\pmod{16}$ and $N\equiv1\pmod{625}$ is $N=625t+1$ with $625t+1\equiv t+1\equiv0\pmod{16}$, so $t=15$ and $N\equiv9376$. The other mixed class is $10001-9376=625$. As four-digit endings, $0000$, $0001$ and $0625$ begin with the digit $0$, which is not allowed. So $abcd=9376$ and $abc=\boxed{937}$.`
     },
     "r-aime12": {
       kind: "practice",
       slug: "2012-aime-i-10",
       answer: "170",
-      solution: String.raw`__The root set.__ $x^2\equiv256\pmod{1000}$ splits into $x^2\equiv0\pmod8$ and $x^2\equiv256\equiv6\pmod{125}$. Modulo $8$ the roots are $x\equiv0,4$, that is $x\equiv0\pmod4$: here $x^2\equiv0$ has a nonunit root set and $2$ cannot be cancelled. Modulo $125$, $6$ is a unit and $16^2=256$, so the roots are $\pm16$ (a unit square has exactly two square roots modulo an odd prime power, N2.6).
+      solution: String.raw`__The root set.__ $x^2\equiv256\pmod{1000}$ splits into $x^2\equiv0\pmod8$ and $x^2\equiv256\equiv6\pmod{125}$. Modulo $8$ the roots are $x\equiv0,4$, that is $x\equiv0\pmod4$: here $x^2\equiv0$ has a nonunit root set and $2$ cannot be cancelled. Modulo $125$, $6$ is a unit and $16^2=256$, so a root $x$ has $(x/16)^2\equiv1$, and the only square roots of $1$ modulo $5^3$ are $\pm1$ (N2.6.2): the roots are $\pm16$.
 
 __Merge.__ $x\equiv0\pmod4$ with $x\equiv\pm16\pmod{125}$ gives $x\equiv16$ or $484\pmod{500}$, that is $x\equiv16,484,516,984\pmod{1000}$.
 
@@ -794,7 +796,7 @@ __The tenth element.__ In increasing order the nonnegative roots are $16,484,516
       kind: "practice",
       slug: "2010-pumac-division-a-number-theory-7",
       answer: "4527",
-      solution: String.raw`$2010=2\cdot3\cdot5\cdot67$. By the Chinese remainder theorem a function modulo $2010$ is the same as four functions modulo $2$, $3$, $5$, $67$, and it is a polynomial function exactly when each of the four is: given polynomials $P_p$ for each prime, choose each coefficient by the CRT to match all four. Modulo a prime $p$ every function is a polynomial (Lagrange interpolation: $\sum_a f(a)\bigl(1-(x-a)^{p-1}\bigr)$ by Fermat's little theorem), so there are $p^p$ of them. Hence $n=2^2\cdot3^3\cdot5^5\cdot67^{67}$, and the sum of the primes is
+      solution: String.raw`$2010=2\cdot3\cdot5\cdot67$. By the Chinese remainder theorem a function modulo $2010$ is the same as four functions modulo $2$, $3$, $5$, $67$, and it is a polynomial function exactly when each of the four is: given polynomials $P_p$ for each prime, choose each coefficient by the CRT to match all four. Modulo a prime $p$ every function $f$ is a polynomial: by Fermat's little theorem $1-(x-a)^{p-1}$ is $1$ at $x=a$ and $0$ at every other residue, so $\sum_a f(a)\bigl(1-(x-a)^{p-1}\bigr)$ agrees with $f$. So there are $p^p$ of them. Hence $n=2^2\cdot3^3\cdot5^5\cdot67^{67}$, and the sum of the primes is
 $$\begin{aligned}&2\cdot2+3\cdot3+5\cdot5+67\cdot67\\&\quad=4+9+25+4489=\boxed{4527}.\end{aligned}$$`
     },
     "r-aime21": {
@@ -850,7 +852,7 @@ __Cancel the unit.__ $2^k$ is a unit modulo $67$, so $67$ divides the entry exac
       kind: "practice",
       slug: "2023-aime-ii-15",
       answer: "363",
-      hints: [String.raw`$a_n=23t_n$, where $t_n$ is the residue of the fraction $\tfrac1{23}$ modulo $2^n$. How are $t_n$ and $t_{n+1}$ related, digit by digit?`],
+      hints: [String.raw`What is $a_n/23$ modulo $2^n$? How does that number change when $n$ grows by $1$?`],
       solution: String.raw`__Translate.__ $a_n=23t_n$, where $t_n\in[1,2^n)$ is the residue of $\tfrac1{23}$ modulo $2^n$. As in {{ref:p-amc22}}, these residues are the truncations of one infinite binary expansion: $t_{n+1}=t_n+x_n2^n$, where $x_n$ is the $n$th binary digit. So $a_n=a_{n+1}$ exactly when $x_n=0$.
 
 __The digits.__ The order of $2$ modulo $23$ is $11$, and $2^{11}-1=2047=23\cdot89$. So
@@ -863,7 +865,7 @@ __Count.__ For $1\le n\le1000=11\cdot90+10$: $90$ values with $n\equiv0$ and $91
       kind: "practice",
       slug: "2026-hmmt-february-algebra-and-number-theory-8",
       answer: "279",
-      hints: [String.raw`Every term is a unit modulo $397$. What does the recurrence say about $1/a_{n+1}$?`],
+      hints: [String.raw`Can a term be $0$ or $-1$ modulo $397$? If not, what may you divide the recurrence by?`],
       solution: String.raw`__The terms are units.__ If some $a_n\equiv0$, then $a_{n+1}\equiv0$, and every later term is $0$, contradicting $a_{2026}=9$. If $a_n\equiv-1$, the recurrence says $0\equiv-1$. So every $a_n$ and every $a_n+1$ is a unit, and the recurrence can be divided:
 $$\frac1{a_{n+1}}=\frac{(a_n+1)^2}{a_n}=a_n+2+\frac1{a_n}.$$
 
@@ -877,7 +879,7 @@ using $4052=10\cdot397+82$. The answer is $\boxed{279}$.`
       kind: "practice",
       slug: "2016-pumac-division-a-number-theory-8",
       answer: "1410",
-      hints: [String.raw`By the CRT, $f(k)$ is a product of four counts, one for each prime power. How many roots does $x^2\equiv k^2\pmod{p^e}$ have when $v_p(k)=v$, in the two cases $2v\ge e$ and $2v<e$?`],
+      hints: [String.raw`Does $f(k)$ split over the four prime powers of $n$? For one prime power $p^e$, how does the number of roots of $x^2\equiv k^2$ depend on $v_p(k)$?`],
       solution: String.raw`__One prime power.__ Let $v=v_p(k)$. If $2v\ge e$, then $x^2\equiv k^2\equiv0\pmod{p^e}$, and the roots are the multiples of $p^{\lceil e/2\rceil}$: there are $p^{\lfloor e/2\rfloor}$. If $2v<e$, a root has $v_p(x)=v$; write $x=p^vy$, $k=p^vk'$. Then $y^2\equiv k'^2\pmod{p^{e-2v}}$ with $y$ a unit, and $x$ modulo $p^e$ corresponds to $y$ modulo $p^{e-v}$, so the count is $c\cdot p^v$, where $c$ is the number of square roots of a unit square modulo $p^{e-2v}$: $c=2$ for odd $p$, and for $p=2$, $c=1,2,4$ when $e-2v=1,2,\ge3$.
 
 __Which $k$.__ $f(k)$ has only the prime factors $2,3,5,7$, so $k=2^a3^b5^c7^d$, and $k\mid f(k)$ is a condition on each prime.
@@ -915,16 +917,18 @@ __Total.__ $2^{10}+1=\boxed{1025}$.`
       kind: "practice",
       slug: "2012-aime-i-15",
       answer: "332",
-      hints: [String.raw`Two mathematicians $d$ seats apart move to seats $ad$ apart. Condition (2) says $ad$ is neither $d$ nor $-d$ modulo $n$. For which $a$ does that hold for every $d\not\equiv0$?`],
+      hints: [String.raw`If two mathematicians sit $d$ seats apart before the break, how far apart are they after it? What must then be true of $a$ for condition (2)?`],
       solution: String.raw`__Condition (1).__ The map $k\mapsto ka$ must be a permutation of the seats modulo $n$, so $a$ is a unit.
 
-__Condition (2).__ Two mathematicians $d$ seats apart clockwise ($d\not\equiv0$) have $d-1$ and $n-d-1$ people between them; afterwards they are $ad$ apart. The condition says $ad\not\equiv d$ and $ad\not\equiv-d$, that is $(a-1)d\not\equiv0$ and $(a+1)d\not\equiv0$ for every $d\not\equiv0\pmod n$. By {{ref:cancel}}, $(a-1)d\equiv0$ has a solution $d\not\equiv0$ exactly when $\gcd(a-1,n)>1$. So (2) says $a-1$ and $a+1$ are units.
+__Condition (2).__ Two mathematicians $d$ seats apart clockwise ($d\not\equiv0$) have $d-1$ and $n-d-1$ people between them; afterwards they are $ad$ apart ({{ref:fig:seats}}). The condition says $ad\not\equiv d$ and $ad\not\equiv-d$, that is $(a-1)d\not\equiv0$ and $(a+1)d\not\equiv0$ for every $d\not\equiv0\pmod n$. By {{ref:cancel}}, $(a-1)d\equiv0$ has a solution $d\not\equiv0$ exactly when $\gcd(a-1,n)>1$. So (2) says $a-1$ and $a+1$ are units.
+
+{{fig:seats}}
 
 __Which $n$.__ The three consecutive integers $a-1,a,a+1$ must all be units. One of them is a multiple of $3$, and $a-1$, $a+1$ have the same parity while $a$ has the other, so one of them is even. Hence $\gcd(n,6)=1$. Conversely, if $\gcd(n,6)=1$, then $a=2$ works, since $1,2,3$ are units.
 
-__Count.__ Among $1,\dots,999$ there are $999\cdot\frac12\cdot\frac23=333$ integers prime to $6$; removing $n=1$ leaves $\boxed{332}$.`
+__Count.__ Each block of six consecutive integers has two that are prime to $6$, so $1,\dots,996$ contain $166\cdot2=332$, and $997,998,999$ add $997$: $333$ in all. Removing $n=1$ leaves $\boxed{332}$.`
     }
   },
-  review: { title: "Review Problems", items: ["r-aime14", "r-aime12", "r-pumac10", "r-aime21", "r-amc07", "r-aime08", "r-gcd", "r-sq144", "r-recon2"] },
+  review: { title: "Review Problems", items: ["r-gcd", "r-sq144", "r-recon2", "r-amc07", "r-pumac10", "r-aime08", "r-aime14", "r-aime12", "r-aime21"] },
   challenge: { title: "Challenge Problems", items: ["h-pumac16", "h-pumac23", "h-hmmt26", "h-aime23", "h-aime12"] }
 };
