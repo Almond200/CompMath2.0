@@ -112,7 +112,7 @@ for (const key of MATH_CURRICULUM_SHELF.written) {
       // A typed answer must be one the answer box can grade: the key compared with itself by the preview's own
       // comparison (a complex number such as -1+2i cannot be, so such a question asks for a real part instead).
       if (it.answer && !it.choices && !/^[A-E]$/.test(it.answer) && !(it.variable ? LA.sameExpression(it.answer, it.answer, it.variable) : LA.same(it.answer, it.answer))) err(`${id}: the answer ${it.answer} cannot be graded by the answer box`);
-      if (verify && !new RegExp(`V\\["${id}"\\]`).test(verify)) err(`${id}: answer ${it.answer} is not recomputed in ${path.basename(verifyPath)}`);
+      if (verify && !new RegExp(`(V\\[|let\\()"${id}"`).test(verify)) err(`${id}: answer ${it.answer} is not recomputed in ${path.basename(verifyPath)}`);
     }
     // Hints (AUTHORING-STANDARD §14): only on Practice, Review and Challenge Problems, one or two, never
     // giving the answer away. Whether a problem is hard enough to deserve one is the author's judgement.

@@ -19,7 +19,7 @@
 **Check only what changed (owner, 2026-12-22: "This is really important for saving time").** This rule comes before every list of checks in these files.
 
 - **Run only the checks that apply to the files you changed**, once, and side by side when they are independent. Don't rerun a check whose files haven't changed since it passed.
-  - *A chapter or matter page:* its own verify script, `check-chapters.cjs` or `check-matter.cjs`, `check-display-width.cjs`, its figure script if a figure changed, and `check-preview.cjs` with `CHAPTERS` naming only those pages.
+  - *A chapter or matter page:* its own verify script, `check-chapters.cjs` or `check-matter.cjs`, `check-display-width.cjs`, its figure script if a figure changed, and `check-preview.cjs` with `PART=pages` and `CHAPTERS` naming only those pages (about ten seconds; the other part, `PART=app`, tests answering, saving and the live app, so it runs only when the preview's code changes).
   - *An answer key, tag or statement:* `tests/problem-catalog.cjs`, `tests/answer-keys.cjs`, `tools/validate-problem-db.js`, and the verify scripts of the chapters that place the problem (none if no chapter does).
   - *App code:* the browser checks and tests of the feature you touched.
   - *Markdown only:* nothing, except `build-topic-tree.py --check` after `TOPIC-TREE.md` and `check-spec.py` after a chapter specification.

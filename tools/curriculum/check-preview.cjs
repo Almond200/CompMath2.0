@@ -36,6 +36,8 @@ const RUN = CHAPTERS.filter(c => !ONLY || ONLY.includes(c.chId));
 // A name that matches nothing would check nothing and still pass, so it stops the run.
 const UNKNOWN = (ONLY || []).filter(x => ![...CHAPTERS, ...MATTER].some(c => c.chId === x));
 if (UNKNOWN.length) { console.error("CHAPTERS names nothing in the preview: " + UNKNOWN.join(", ")); process.exit(1); }
+// PART=pages runs only section 1 and PART=app only sections 2 to 4, so that the two can run side by side.
+const PART = process.env.PART || "all";
 const PAGES = [["#/preview", null], ...RUN.flatMap(c => c.pages.map(p => [p, c])), ...MATTER.filter(c => !ONLY || ONLY.includes(c.chId)).flatMap(c => c.pages.map(p => [p, c]))];
 const fails = [];
 const fail = m => { fails.push(m); console.log("FAIL", m); };
@@ -44,7 +46,8 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
   const browser = await chromium.launch(process.env.CHROME ? { executablePath: process.env.CHROME } : {});
   // ---------- 1. rendering ----------
   const seen = {};   // "G2.3|Example 3.1" -> pages
-  for (const width of [1280, 375]) for (const theme of ["light", "dark"]) {
+  // The four views are independent, so they are checked at the same time, each in its own browser context.
+  const view = async (width, theme) => {
     const ctx = await browser.newContext({ viewport: { width, height: 900 } });
     await ctx.addInitScript(t => { try { localStorage.setItem("theme", t); } catch (e) {} }, theme);
     const pg = await ctx.newPage(); const errs = [];
@@ -108,19 +111,21 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
     }
     if (errs.length) fail(`${width}/${theme}: page errors ${JSON.stringify(errs.slice(0, 3))}`);
     await ctx.close();
-  }
+  };
+  if (PART !== "app") await Promise.all([1280, 375].flatMap(w => ["light", "dark"].map(t => view(w, t))));
   // Every label is used on one page only: numbering is unique through the chapter.
   for (const [l, pages] of Object.entries(seen)) if (pages.size > 1) fail(`label ${l} appears on ${[...pages].join(", ")}`);
   // Each chapter's counts (AUTHORING-STANDARD §11 gives the ranges; a chapter outside them says why in its packet).
   // G2.2, the approved prototype, is held to its ranges.
-  for (const c of RUN.filter(c => !c.matter)) {
+  for (const c of PART === "app" ? [] : RUN.filter(c => !c.matter)) {
     const count = kind => Object.keys(seen).filter(l => l.startsWith(c.chId + "|" + kind + " ")).length;
     const kinds = ["Example", "Checkpoint", "Practice Problem", "Review Problem", "Challenge Problem"];
     if (c.chId === "G2.2") { const ranges = { "Practice Problem": [15, 20], "Review Problem": [12, 18], "Challenge Problem": [5, 8] };
       for (const [kind, [lo, hi]] of Object.entries(ranges)) if (count(kind) < lo || count(kind) > hi) fail(`G2.2: ${count(kind)} ${kind}s, outside ${lo}-${hi}`); }
     console.log(`${c.chId}: ${c.pages.length} pages; ` + kinds.map(k => `${count(k)} ${k}s`).join(", "));
   }
-  console.log(`rendering checked: 2 widths x 2 themes x ${PAGES.length} pages`);
+  if (PART !== "app") console.log(`rendering checked: 2 widths x 2 themes x ${PAGES.length} pages`);
+  if (PART === "pages") { await browser.close(); if (fails.length) { console.log(`${fails.length} failure(s)`); process.exit(1); } return; }
 
   // ---------- 2. interactions, persistence and isolation ----------
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 }, acceptDownloads: true });

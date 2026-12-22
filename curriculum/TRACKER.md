@@ -89,7 +89,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
-| [G1.1](books/geometry-1/G1.01-angles-lines-and-geometric-argument.md) | Angles, Lines and Geometric Argument | Proposed | 5 | S0 |  |
+| [G1.1](books/geometry-1/G1.01-angles-lines-and-geometric-argument.md) | Angles, Lines and Geometric Argument | Proposed | 5 | S4 | [Packet](packets/G1.1.md) · Written and checked in preview (2026-12-22). |
 | [G1.2](books/geometry-1/G1.02-triangle-congruence-and-isosceles-structure.md) | Triangle Congruence and Isosceles Structure | Proposed | 6 | S0 | Has a teaching sequence |
 | [G1.3](books/geometry-1/G1.03-similarity-ratios-and-parallel-lines.md) | Similarity, Ratios and Parallel Lines | Proposed | 5 | S0 |  |
 | [G1.4](books/geometry-1/G1.04-right-triangles-and-special-lengths.md) | Right Triangles and Special Lengths | Proposed | 5 | S0 |  |
