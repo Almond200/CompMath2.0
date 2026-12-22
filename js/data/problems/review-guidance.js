@@ -16613,5 +16613,48 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2022-smt-algebra-1": {
+    "practiceCard": "rationalizing",
+    "insight": "The conjugate of √a + √b makes the denominator 1 here. The numerator a + b + √(ab) is the other factor of a difference of cubes, so every term becomes b√b − a√a.",
+    "check": "The terms increase. The first one is about 2.37 and the last one about 8.42, so thirty terms must add up to something between 71 and 253. 126√2 is about 178.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Removing the radicals from the denominator",
+          "task": "Write 1/(√6 + √5) and 3/(√7 − 2) without a radical in the denominator.",
+          "card": "rationalizing"
+        },
+        "starting": {
+          "label": "Knowing how to begin with a long sum of fractions",
+          "task": "Work out only the first two terms, each without a radical in the denominator. Which part of the first one cancels a part of the second?",
+          "card": "telescoping"
+        },
+        "recognition": {
+          "label": "Seeing the difference of cubes",
+          "task": "Put x = √b and y = √a. Write the numerator a + b + √(ab) with x and y, and multiply it by x − y."
+        },
+        "carelessness": {
+          "label": "The first or the last term of the collapsed sum",
+          "task": "For the shorter sum that ends with (9 + √20)/(√4 + √5), write all three differences and cross out what cancels. What is left?"
+        },
+        "timing": {
+          "label": "I rationalized every fraction separately",
+          "task": "Do the calculation once for the general term with a and a + 1. Then write only the first and the last difference."
+        },
+        "connect": {
+          "label": "I understood the steps but could not connect them.",
+          "task": "Write the chain in order: general term, conjugate, difference of cubes, cancellation, simplifying 32√32."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your method on the first two terms only. Their sum should be 8 − 2√2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };
