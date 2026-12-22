@@ -14,27 +14,27 @@ window.MATH_CURRICULUM_SHELF = {
      "sections": [
       {
        "id": "A1.1.1",
-       "title": "Algebraic notation and structure"
+       "title": "Arithmetic fluency and exact computation"
       },
       {
        "id": "A1.1.2",
-       "title": "Distributive law and identities"
+       "title": "Algebraic notation and structure"
       },
       {
        "id": "A1.1.3",
-       "title": "Factoring and common structure"
+       "title": "Distributive law and identities"
       },
       {
        "id": "A1.1.4",
-       "title": "Fractions and domain restrictions"
+       "title": "Factoring and common structure"
       },
       {
        "id": "A1.1.5",
-       "title": "Choosing equivalent forms"
+       "title": "Fractions and domain restrictions"
       },
       {
        "id": "A1.1.6",
-       "title": "Arithmetic fluency and exact computation"
+       "title": "Choosing equivalent forms"
       }
      ]
     },
@@ -4313,6 +4313,7 @@ window.MATH_CURRICULUM_SHELF = {
   }
  ],
  "written": [
+  "algebra-1/A1.1",
   "algebra-2/A2.1",
   "algebra-2/A2.2",
   "algebra-2/A2.3",
