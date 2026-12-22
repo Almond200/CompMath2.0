@@ -97,7 +97,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 | [G1.6](books/geometry-1/G1.06-triangle-centers-incircles-and-circumcircles.md) | Triangle Centers, Incircles and Circumcircles | Proposed | 5 | S4 | [Packet](packets/G1.6.md) · Written and checked in preview (2026-12-22). |
 | [G1.7](books/geometry-1/G1.07-polygons-and-elementary-circle-geometry.md) | Polygons and Elementary Circle Geometry | Proposed | 6 | S4 | [Packet](packets/G1.7.md) · Written and checked in preview (2026-12-22). |
 | [G1.8](books/geometry-1/G1.08-coordinate-geometry-and-rigid-transformations.md) | Coordinate Geometry and Rigid Transformations | Proposed | 7 | S4 | [Packet](packets/G1.8.md) · Written and checked in preview (2026-12-22). |
-| [G1.9](books/geometry-1/G1.09-solid-geometry-and-integrated-foundations.md) | Solid Geometry and Integrated Foundations | Proposed | 7 | S0 | 1 second-pass extension |
+| [G1.9](books/geometry-1/G1.09-solid-geometry-and-integrated-foundations.md) | Solid Geometry and Integrated Foundations | Proposed | 7 | S4 | [Packet](packets/G1.9.md) · Written and checked in preview (2026-12-22). |
 
 ## Geometry II — Circle Geometry, Triangle Methods and Analytic Geometry
 
