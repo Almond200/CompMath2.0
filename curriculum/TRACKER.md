@@ -122,7 +122,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Geometry III — Advanced Geometric Problem Solving
 
-[Volume file](books/geometry-3/README.md) · 12 chapters · 81 concept sections · **All 12 chapters written (2026-12-19), with front and back matter and the Geometry III Review ([packet](packets/G3-review.md), 24 problems). Batch 24 ([plan](batches/B24-geometry-iii-constructions.md)); the accuracy review of every chapter is done (2026-12-19: hints cut back to §14, 32 phone displays reset, no key changed). Awaiting the owner's review, after which the chapters move to S5. Preview only.** **Reviewed with the other third volumes (2026-12-22, [log](reviews/Volume-III-review.md)).**
+[Volume file](books/geometry-3/README.md) · 12 chapters · 81 concept sections · **All 12 chapters written (2026-12-19), with front and back matter and the Geometry III Review ([packet](packets/G3-review.md), 24 problems). Batch 24 ([plan](batches/B24-geometry-iii-constructions.md)); the accuracy review of every chapter is done (2026-12-19: hints cut back to §14, 32 phone displays reset, no key changed). Awaiting the owner's review, after which the chapters move to S5. Preview only.** **Reviewed with the other third volumes (2026-12-22, [log](reviews/Volume-III-review.md)) and read for teaching, chapter by chapter (2026-12-22, [findings](reviews/G3-review.md)).**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
