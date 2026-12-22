@@ -1,4 +1,4 @@
-"""Algebra III, Chapter 7. Rebuild with Python or compare with --check."""
+"""Algebra III, Chapter 7 (A3.7): figures computed from exact data. Rebuild with Python or compare with --check."""
 import json, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -14,17 +14,85 @@ def axes(f, x0, x1, y0, y1):
     f.seg((x0, 0), (x1, 0)); f.seg((0, y0), (0, y1))
     f.tag((x1, 0), "x", at=-60); f.tag((0, y1), "y", at=180)
 
-f=Fig("triangle","Pairs with zero at most j at most k at most four.",
-      r"A row fixes $k$. A column fixes $j$.",(-1,5,-1,5),width=300)
+import math, cmath
+from fractions import Fraction as Fr
+
+# ---- the triangle of pairs, for reversing a double sum ----
+f = Fig("triangle", "Dots at the pairs (j, k) with 0 at most j at most k at most 4, forming a triangle; one row and one column are highlighted.",
+        r"The pairs $0\le j\le k\le4$. Adding row by row fixes $k$ first; adding column by column fixes $j$ first. Both orders cover the same dots.",
+        (-1, 5, -1, 5), width=300)
 for k in range(5):
-    for j in range(k+1):
-        f.dot((j,k))
-    f.tag((k,0),str(k),at=-90)
-    f.tag((0,k),str(k),at=180)
-f.tag((4.5,0),"j",at=0)
-f.tag((0,4.5),"k",at=90)
-f.seg((-.2,3),(3.2,3),"key")
-f.seg((2,1.8),(2,4.2),"key2")
+    for j in range(k + 1):
+        f.dot((j, k))
+    f.tag((k, 0), str(k), at=-90)
+    f.tag((0, k), str(k), at=180)
+f.tag((4.5, 0), "j", at=0)
+f.tag((0, 4.5), "k", at=90)
+f.seg((-.2, 3), (3.2, 3), "key")
+f.seg((2, 1.8), (2, 4.2), "key2")
+keep(f)
+
+# ---- 2013 Lehigh 28: the chord for n = 1 ----
+n = 1
+c = n + 1 - Fr(1, 32)
+disc = 1 + 32 * c
+assert disc == 64                       # 8x^2 - x - c = 0 has roots (1 +- 8)/16
+x1, x2 = Fr(9, 16), Fr(-7, 16)
+for xr in (x1, x2): assert 8 * xr * xr - xr - c == 0
+assert 2 * (x1 - x2) ** 2 == n + 1      # d_n^2 = n + 1
+f = Fig("lehigh13", "The parabola y = 8x squared plus 1/32 and the line y = x + 2 crossing it at two points; the chord between them is highlighted.",
+        r"For $n=1$ the line $y=x+2$ meets the parabola at $x=-\frac7{16}$ and $x=\frac9{16}$. The chord has slope $1$, so $d_1^2=2\left(x_1-x_2\right)^2=2$.",
+        (-0.85, 0.85, -0.3, 3.2), width=280)
+axes(f, -0.8, 0.8, -0.2, 3.1)
+f.curve(sample(lambda q: 8 * q * q + 1 / 32, -0.62, 0.62, 300), "given")
+f.seg((-0.8, 1.2), (0.8, 2.8), "aux")
+A_ = (float(x2), float(x2) + 2); B_ = (float(x1), float(x1) + 2)
+f.seg(A_, B_, "key"); f.dot(A_); f.dot(B_)
+f.length(A_, B_, "d₁", side=1)
+keep(f)
+
+# ---- 2016 AMC 12B 21: the triangles D Q_i P_i ----
+D, C, B, A = (0, 0), (1, 0), (1, 1), (0, 1)
+f = Fig("amc16", "Unit square ABCD with the diagonal BD. Lines from A to points Q1, Q2, Q3 on side DC meet BD at P1, P2, P3; the triangles D Q_i P_i are shaded and nested toward D.",
+        r"$Q_i=\left(\frac1{i+1},0\right)$ and $P_i=\left(\frac1{i+2},\frac1{i+2}\right)$, so $\triangle DQ_iP_i$ has area $\frac12\cdot\frac1{i+1}\cdot\frac1{i+2}$.",
+        (-0.15, 1.15, -0.2, 1.15), width=340)
+q = Fr(1, 2); pts = []
+for i in range(1, 4):
+    P = q / (1 + q)
+    assert q == Fr(1, i + 1) and P == Fr(1, i + 2)
+    pts.append((float(q), float(P))); q = P
+for i, (qq, pp) in enumerate(pts):
+    f.poly([(0, 0), (qq, 0), (pp, pp)], "ff" if i % 2 == 0 else "ff2")
+f.seg(A, B); f.seg(B, C); f.seg(C, D); f.seg(D, A)
+f.seg(B, D, "aux")
+for i, (qq, pp) in enumerate(pts):
+    f.seg(A, (qq, 0), "key2" if i else "key")
+    f.seg((pp, pp), (pp, 0), "aux")
+    f.dot((qq, 0)); f.dot((pp, pp))
+for P_, nm, at in ((A, "A", 135), (B, "B", 45), (C, "C", -45), (D, "D", -135)):
+    f.point(P_, nm, at=at)
+f.tag((pts[0][0], 0), "Q₁", at=-90); f.tag((pts[1][0], 0), "Q₂", at=-90)
+f.tag((pts[0][1], pts[0][1]), "P₁", at=-10); f.tag((pts[1][1], pts[1][1]), "P₂", at=-10)
+keep(f)
+
+# ---- 2015 AMC 12B 25: the bee's first twelve flights ----
+w = cmath.exp(1j * math.pi / 6)
+pos = [0j]
+for j in range(12): pos.append(pos[-1] + (j + 1) * w ** j)
+assert abs(pos[12] - (-12 / (1 - w))) < 1e-9
+assert all(abs(abs(pos[j + 1] - pos[j]) - (j + 1)) < 1e-9 for j in range(12))
+xs_ = [p.real for p in pos]; ys_ = [p.imag for p in pos]
+f = Fig("amc15", "A spiral path of twelve straight flights of lengths 1, 2, up to 12, each turning 30 degrees counterclockwise from the last, starting at P0 and ending at P12.",
+        r"The first twelve flights $1,2w,3w^2,\ldots,12w^{11}$ with $w=e^{i\pi/6}$. After them the bee is at $-\frac{12}{1-w}$, a distance $\frac{12}{2\sin15^\circ}\approx23.2$ from $P_0$.",
+        (min(xs_) - 2, max(xs_) + 2, min(ys_) - 2, max(ys_) + 2), width=340)
+for j in range(12):
+    a_, b_ = (pos[j].real, pos[j].imag), (pos[j + 1].real, pos[j + 1].imag)
+    f.seg(a_, b_, "key" if j < 2 else "given")
+    f.dot(a_)
+f.dot((pos[12].real, pos[12].imag))
+f.seg((0, 0), (pos[12].real, pos[12].imag), "aux")
+f.point((0, 0), "P₀", at=-120); f.point((pos[1].real, pos[1].imag), "P₁", at=-60)
+f.point((pos[12].real, pos[12].imag), "P₁₂", at=200)
 keep(f)
 
 js = ("// Generated by tools/curriculum/figures/a3_07.py from exact formulas; do not edit by hand.\n"

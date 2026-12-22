@@ -1,595 +1,701 @@
-// A3.7 · Advanced Summation, Products and Series — see curriculum/packets/A3.7.md
+// New curriculum, Algebra III, Chapter A3.7: Advanced Summation, Products and Series
+// (algebra-3/A3.7). Written to curriculum/AUTHORING-STANDARD.md from curriculum/packets/A3.7.md.
+// Every number is checked by tools/curriculum/verify/a3_07.py; figures by tools/curriculum/figures/a3_07.py.
 window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
 window.MATH_CURRICULUM["algebra-3/A3.7"] = {
   title: "Advanced Summation, Products and Series",
-  opening: { body: String.raw`A scoreboard has lost the scores of three rounds. It still shows the running totals $2,7,8$. The first round counts three times, the second twice and the last once. Can you calculate the weighted score without recovering any of the individual scores?
+  opening: { body: String.raw`A shop keeps only the running totals of its daily sales: $S_1$ after the first day, $S_2$ after the second, and so on, so that the sales on day $k$ are $a_k=S_k-S_{k-1}$ (with $S_0=0$). A bonus scheme pays $k$ times the sales of day $k$. Can the total bonus $\sum k\,a_k$ be found from the running totals alone, without first working out every $a_k$?
 
-{{item:c1}}
+Write each $a_k$ as a difference and collect the terms that multiply each $S_k$:
+$$\sum_{k=1}^nk\,(S_k-S_{k-1})=nS_n-\left(S_1+S_2+\cdots+S_{n-1}\right).$$
+Each $S_k$ with $k<n$ appears once with weight $k$ and once with weight $-(k+1)$, so only the difference of neighbouring weights survives.
 
-Now the middle round should count four times. One way is to recover all the scores and begin again. How many entries on the scoreboard do we actually need to read to correct our answer?
+{{item:c-open}}
 
-The original calculation worked because of the pattern in the weights. Adding all the running totals gave the first score three appearances, the second two and the last one. A different set of weights will tell us how many copies of each running total to take, including when to subtract a copy.
+The weights enter only through their differences. That suggests a question about stability: if one weight changes, how much of the computation changes?
 
-In A2.14 we telescoped differences that were visible after partial fractions. Here a weight can prevent cancellation, create it, or leave a small term whose size matters. Keep track of the last index even when the eventual question is about an infinite sum.
+{{item:c-open2}}
 
-### What you need
-
-Partial sums (A3.4.3), finite differences (A3.3.3), geometric decay (A3.6.6) and inverse tangent (A2.19.2).` },
+The rearrangement in the display is summation by parts, which Section A3.4.3 used to compare sums. This chapter uses it, with differences of other kinds, to evaluate them. It builds on telescoping and partial fractions (Section A2.14.3), arctangent sums (Section A2.19.2), recurrences (Chapter A3.6) and binomial coefficients. Section A3.7.1 telescopes sums whose differences are hidden. Section A3.7.2 sums polynomials through binomial coefficients. Section A3.7.3 reverses double sums and inverts binomial transforms. Section A3.7.4 sums a polynomial times a geometric factor, and Section A3.7.5 selects every second or third term with roots of unity. Section A3.7.6 turns to harmonic sequences and infinite products.` },
   sections: {
-    "A3.7.1": { body: String.raw`Let $S_k=a_1+\cdots+a_k$ and $S_0=0$. Change just the middle weight in the opening from $2$ to $4$. The correction is $2a_2=2(S_2-S_1)=10$. Only the neighboring totals matter. In the general sum, each interior total receives a contribution from two neighboring weights.
+    "A3.7.1": { body: String.raw`### Summation by parts
 
-{{item:first}}
-
-__Summation by parts with a starting index.__ Replace $a_k$ by $S_k-S_{k-1}$. In the second sum set $j=k-1$, so its range is $m-1$ through $n-1$. The last term of the first sum and first term of the second are unpaired. The common indices give
-$$\begin{aligned}\sum_{k=m}^n w_ka_k&=w_nS_n-w_mS_{m-1}\\&+\sum_{k=m}^{n-1}(w_k-w_{k+1})S_k.\end{aligned}$$
-At $m=1$ the initial boundary vanishes. At $m=n$ the interior sum is empty, leaving exactly $w_ma_m$. These are useful checks on both signs.
-
-__A longer gap.__ In $\sum_{k=m}^n w_k(b_k-b_{k+d})$ with $d>0$, extend $w_j$ by zero outside $[m,n]$. The coefficient of $b_j$ is $w_j-w_{j-d}$ for $m\le j\le n+d$. For constant weights only the first and last blocks survive. If the blocks overlap, their common terms cancel as well.
-
-{{item:e1}}
-
-{{item:gap}}
-
-__Finding a difference of angles.__ A2.19.2 gives $\tan(A-B)=(u-v)/(1+uv)$ when $u=\tan A$, $v=\tan B$. To make the numerator $2$ try $u=k+1$, $v=k-1$. Their product is exactly $k^2-1$. Both angles are in $[0,\pi/2)$ and the first is larger. Therefore their difference is in the principal range, proving
-$$\arctan(2/k^2)=\arctan(k+1)-\arctan(k-1).$$
-
-{{item:e2}}
-
-__Products.__ For nonzero $b_j$, the product of $b_{k+1}/b_k$ from $1$ to $n$ leaves $b_{n+1}/b_1$. Raise each factor to the power $k$ instead. An interior $b_j$ occurs with exponent $j-1$ above and $j$ below. Hence
-$$\prod_{k=1}^n\left(\frac{b_{k+1}}{b_k}\right)^k=\frac{b_{n+1}^n}{b_1\cdots b_n}.$$
-The weights changed perfect cancellation into a whole product of surviving factors.
-
-### Practice
-
-{{item:p1}}
-
-{{item:p2}}
-
-{{item:squares}}
-
-{{item:angles}}` },
-    "A3.7.2": { body: String.raw`What polynomial has first difference $x$? Counting pairs gives $\binom{x+1}2-\binom x2=x$. Generally $\binom xj=x(x-1)\cdots(x-j+1)/j!$ with $\binom x0=1$. Pascal's identity for positive integer inputs extends by polynomial identity, so $\Delta\binom x{j+1}=\binom xj$. These polynomials span by subtracting leading terms in decreasing degree. Thus raising the lower index gives a polynomial __antidifference__, unique up to a constant by degree drop.
-
-__Read the coefficients directly.__ Write $P(x)=\sum_{j=0}^d c_j\binom xj$. Taking $i$ forward differences lowers each surviving index by $i$. At $x=0$ only the term originally indexed by $i$ survives, since $\binom00=1$ and $\binom0k=0$ for positive $k$. Thus $c_i=\Delta^iP(0)$. The left edge of a difference table gives every coefficient.
-
-{{item:diff}}
-
-{{item:e3}}
-
-{{item:e4}}
-
-__Where do the endpoints go?__ If $\Delta F(k)=P(k)$ then summing from $k=L$ through $U$ gives $F(U+1)-F(L)$. A polynomial solution is unique up to a constant because any two differ by a polynomial with zero first difference. For a step $h\ne0$, a leading term $cx^d$ gives difference $cdh x^{d-1}$ plus lower powers. This proves the same uniqueness for every nonzero step. Arbitrary functions could differ by a periodic term, as in A3.5.4.
-
-### Practice
-
-{{item:p3}}
-
-{{item:cubes}}
-
-{{item:p4}}` },
-    "A3.7.3": { body: String.raw`Suppose $a_n=\sum_{k=0}^n\binom nk b_k$. We could recover the $b_k$ successively since the final coefficient is one. Is there a direct formula? The first recoveries are $b_0=a_0$, $b_1=a_1-a_0$, $b_2=a_2-2a_1+a_0$.
-
-The alternating signs suggest a high difference. For small $n$ direct recursion is efficient. To find one late term we would prefer to bypass all the intermediate recoveries. Here is what has to cancel if that shortcut is to work.
-
-:::theorem inversion | Binomial inversion | binomial inversion
-$$b_n=\sum_{k=0}^n(-1)^{n-k}\binom nk a_k.$$
+:::theorem parts | Summation by parts | summation by parts
+For numbers $a_k$ and $B_k$ and integers $m<n$,
+$$\begin{aligned}\sum_{k=m+1}^na_k\left(B_k-B_{k-1}\right)&=a_nB_n-a_{m+1}B_m\\&\quad-\sum_{k=m+1}^{n-1}\left(a_{k+1}-a_k\right)B_k.\end{aligned}$$
 :::
 
-__Proof.__ Substitute the definition of $a_k$. In {{ref:fig:triangle}} sum by columns. Since $\binom nk\binom kj=\binom nj\binom{n-j}{k-j}$ by factorials, the coefficient of $b_j$ is $\binom nj(1-1)^{n-j}$ for $j<n$, hence zero. At $j=n$ the single term is one. $\square$
+This is the identity of Section A3.4.3, now with any starting index and both boundary terms.
+
+__Proof.__ Expand the left side: each $B_k$ with $m<k<n$ appears twice, as $a_kB_k$ and as $-a_{k+1}B_k$, giving $-(a_{k+1}-a_k)B_k$. The two ends are $a_nB_n$ and $-a_{m+1}B_m$, each appearing once.
+
+The theorem holds for any starting index, and it keeps both boundary terms. With $a_k=k$, $B_k=S_k$ and $m=0$ it is the opening's identity, since $S_0=0$. It is useful when the $B_k$ are simpler than their differences, or when the differences $a_{k+1}-a_k$ are simpler than the $a_k$.
+
+### Writing a term as a difference
+
+A sum $\sum_{k=m}^nt_k$ collapses as soon as $t_k=f(k+1)-f(k)$: it equals $f(n+1)-f(m)$. With a gap, $t_k=f(k+2)-f(k)$, two terms survive at each end. The work is to find $f$. Partial fractions find it for rational terms (Section A2.14.3). Factorials need their own pair of identities:
+$$k\cdot k!=(k+1)!-k!,\qquad \frac k{(k+1)!}=\frac1{k!}-\frac1{(k+1)!}.$$
+
+{{item:c-fact}}
+
+{{item:e-lehigh08}}
+
+### Hidden differences: arctangents
+
+By the subtraction formula, $\arctan u-\arctan v=\arctan\dfrac{u-v}{1+uv}$ whenever $uv>-1$, since then both sides lie strictly between $-\frac\pi2$ and $\frac\pi2$. A term $\arctan\dfrac{c}{1+uv}$ with $c=u-v$ is therefore a difference of arctangents, often with a gap.
+
+{{item:e-own-arctan}}
+
+### Practice
+
+{{item:p-hmmt02}}
+
+{{item:p-ahsme74}}
+
+{{item:p-lehigh13}}
+
+{{item:p-smt11}}
+
+{{item:p-amc16}}
+
+{{item:p-aime09}}` },
+    "A3.7.2": { body: String.raw`### Binomial coefficients as a basis
+
+For each $k\ge0$, $\dbinom xk=\dfrac{x(x-1)\cdots(x-k+1)}{k!}$ is a polynomial in $x$ of degree $k$. Pascal's rule $\dbinom{x+1}{k+1}-\dbinom x{k+1}=\dbinom xk$ is a polynomial identity, true for every $x$ because it is true for every positive integer $x$. Write $\Delta P(x)=P(x+1)-P(x)$.
+
+:::theorem antidiff | Summing in the binomial basis | binomial antidifference
+Every polynomial $P$ of degree $d$ can be written as $P(x)=\sum_{k=0}^dc_k\dbinom xk$ with $c_k=\Delta^kP(0)$, the entries of the left edge of the difference table of $P(0),P(1),\ldots,P(d)$. Then
+$$\sum_{j=0}^{n-1}P(j)=\sum_{k=0}^dc_k\binom n{k+1}.$$
+:::
+
+__Proof.__ The polynomials $\binom xk$ have degrees $0,1,\ldots,d$, so subtracting suitable multiples of them, from the top degree down, writes $P$ in this form. Applying $\Delta$ to $\binom xk$ gives $\binom x{k-1}$, so $\Delta^j\binom xk$ at $x=0$ is $\binom0{k-j}$, which is $1$ when $j=k$ and $0$ otherwise. Hence $\Delta^jP(0)=c_j$. For the sum, $\binom n{k+1}=\sum_{j=0}^{n-1}\left(\binom{j+1}{k+1}-\binom j{k+1}\right)=\sum_{j=0}^{n-1}\binom jk$.
+
+An antidifference is unique up to a constant among polynomials. If $\Delta Q=0$ for a polynomial $Q$, then $Q(n)=Q(0)$ for every integer $n\ge0$, so $Q-Q(0)$ has infinitely many roots and $Q$ is constant.
+
+{{item:e-own-cube}}
+
+{{item:e-lehigh06}}
+
+### The identity beyond the integers
+
+The power sum $1^k+2^k+\cdots+n^k$ equals a polynomial $P_k(n)$, and $P_k(x)-P_k(x-1)=x^k$ holds for every integer $x\ge1$. Both sides are polynomials, so it holds for every real $x$. That lets us evaluate $P_k$ at negative numbers, where no sum makes sense.
+
+{{item:e-smtpow}}
+
+{{item:c-step}}
+
+### Practice
+
+{{item:p-ahsme84}}
+
+{{item:p-ahsme72}}
+
+{{item:p-own-binom}}
+
+{{item:p-smt19}}
+
+{{item:p-aime07}}` },
+    "A3.7.3": { body: String.raw`### Reversing a double sum
+
+A sum over pairs $(i,j)$ with $i<j$ can be added row by row or column by column. When one direction gives a sum that is hard to evaluate, the other may be easy. For finite sums the order never matters; for infinite sums of nonnegative terms it does not matter either, since every rearrangement has the same total. {{ref:fig:triangle}} shows the pairs $0\le j\le k\le4$: a row is one value of $k$, a column one value of $j$.
 
 {{fig:triangle}}
 
-For a closer look at the diagonal, hold $j$ fixed. The choices are exactly $j\le k\le n$. The sign of a term is $(-1)^{n-k}$. Factoring out $\binom nj$ leaves the alternating binomial sum of order $n-j$. When $j=n$ the sum consists of a single positive term. This is why the last entry survives with coefficient one.
+{{item:e-aime098}}
 
-{{item:missing}}
+### Binomial inversion
 
-{{item:e5}}
+Suppose $f(n)=\sum_{k=0}^n\binom nkg(k)$ for every $n\ge0$. Then $f$ is known from $g$; the question is how to recover $g$ from $f$.
 
-__Which diagonal?__ In a finite product $(\sum u_iq^i)(\sum v_jq^j)$ the coefficient of $q^n$ is $\sum_{i=0}^n u_i v_{n-i}$, the __convolution__ of the two lists. In a double sum, inspect the exponent before grouping. An exponent $ij$ leads to a different index set from $i+j$.
+:::theorem invert | Binomial inversion | binomial inversion
+If $f(n)=\sum_{k=0}^n\binom nkg(k)$ for every $n\ge0$, then $g(n)=\sum_{k=0}^n(-1)^{n-k}\binom nkf(k)$ for every $n\ge0$.
+:::
 
-{{item:e6}}
+__Proof.__ Substitute and reverse the order of the triangular double sum:
+$$\begin{aligned}&\sum_{j=0}^n(-1)^{n-j}\binom njf(j)\\&\quad=\sum_{k=0}^ng(k)\sum_{j=k}^n(-1)^{n-j}\binom nj\binom jk.\end{aligned}$$
+Since $\binom nj\binom jk=\binom nk\binom{n-k}{j-k}$, the inner sum is $\binom nk(1-1)^{n-k}$, which is $0$ unless $k=n$, and then it is $1$. Only the diagonal $k=n$ survives, leaving $g(n)$.
 
-### Practice
+{{item:e-stress}}
 
-{{item:p5}}
+{{item:c-perturb}}
 
-{{item:recover}}
+### Regrouping by products
 
-{{item:p6}}` },
-    "A3.7.4": { body: String.raw`Why keep a finite upper bound even for an infinite sum? Put $S_n=\sum_{k=1}^n kq^k$. Subtracting $qS_n$ leaves $q+\cdots+q^n-nq^{n+1}$. Thus for $q\ne1$,
-
-$$(1-q)^2S_n=q-(n+1)q^{n+1}+nq^{n+2}.$$
-
-For $0<|q|<1$, ratios of successive $n^d|q|^n$ equal $|q|(1+1/n)^d$. Expand by the binomial theorem. All terms after the constant total at most $|q|(2^d-1)/n$ for integer $d\ge0$. Eventually the ratio is at most $(1+|q|)/2<1$. Geometric decay now proves every polynomial tail vanishes. At zero this is immediate.
-
-__An actual error bound.__ In the preceding argument take $N$ large enough that $(2^d-1)\lvert q\rvert/N\le(1-\lvert q\rvert)/2$. Put $\rho=(1+\lvert q\rvert)/2$. For $n\ge N$ the absolute sum from $n$ onwards is bounded by the geometric series with first term $n^d\lvert q\rvert^n$ and ratio $\rho$. This bound is $n^d\lvert q\rvert^n/(1-\rho)$ and tends to zero. It justifies taking the limit of the finite formula as well as regrouping absolutely convergent tails.
-
-{{item:tail}}
-
-{{item:e7}}
-
-{{item:e8}}
-
-{{item:second}}
-
-A polynomial weight of degree two required a linear weight after subtraction. The same reasoning works for higher powers. Multiplying by $1-q$ replaces consecutive coefficients by their first differences, so one degree disappears at each step.
+A double sum over pairs $(a,b)$ can be grouped by the value of $ab$. The pairs with $ab=n$ are the divisor pairs of $n$, so $\sum_{a,b\ge1}\dfrac1{(ab)^2}=\sum_{n\ge1}\dfrac{d(n)}{n^2}$, where $d(n)$ is the number of divisors of $n$. This is the link with Chapter N1.4, where divisor counts first appear.
 
 ### Practice
 
-{{item:p7}}
+{{item:p-hmmt08}}
 
-{{item:geometric}}
+{{item:p-pumac11}}` },
+    "A3.7.4": { body: String.raw`### Shift and subtract
 
-{{item:p8}}` },
-    "A3.7.5": { body: String.raw`In the row of coefficients of $(1+x)^7$, pairing the first and last entries matches an even index with an odd one. In $(1+x)^8$ the same pairing matches even with even. Does that mean the even and odd totals are different?
+For $r\ne1$, let $T_n=\sum_{k=0}^nk\,r^k$. Multiplying by $r$ shifts every term one place, and subtracting leaves a geometric sum plus one leftover term:
+$$T_n-rT_n=\left(r+r^2+\cdots+r^n\right)-nr^{n+1}.$$
+So $T_n=\dfrac{r-(n+1)r^{n+1}+nr^{n+2}}{(1-r)^2}$. The terms with $r^{n+1}$ and $r^{n+2}$ are the __tail__; they must be kept for a finite sum. A weight $k^2$ needs the step twice, or one step that reduces $k^2$ to the already known weight $k$.
 
-{{item:e9}}
+### Polynomial times geometric decays
 
-__Make the unwanted terms cancel.__ For $P(x)=\sum a_kx^k$, evaluation at $1$ gives the sum of both classes. Evaluation at $-1$ gives their difference. Thus $(P(1)+P(-1))/2$ selects even indices and the half difference selects odd ones. This method uses no symmetry of the coefficients.
+:::theorem decay | A polynomial loses to a geometric factor | polynomial times geometric
+If $\lvert r\rvert<1$ and $P$ is a polynomial, then $P(n)\,r^n\to0$ as $n\to\infty$, and $\sum_kP(k)\,r^k$ converges.
+:::
 
-{{item:parity}}
+__Proof.__ The ratio of consecutive terms is $\dfrac{P(n+1)}{P(n)}\,r$ (for $n$ past the roots of $P$), and $\dfrac{P(n+1)}{P(n)}\to1$. So past some $N$ the ratio has absolute value at most $q=\frac{1+\lvert r\rvert}2<1$, and then $\lvert P(n)r^n\rvert\le\lvert P(N)r^N\rvert q^{n-N}$. The terms are bounded by a convergent geometric series.
 
-For three classes use a nonreal cube root of unity $\omega$. The numbers $1,\omega,\omega^2$ sum to zero, and their powers repeat every three steps. In $P(1)+P(\omega)+P(\omega^2)$ the multiplier on $a_k$ is $1+\omega^k+\omega^{2k}$. Only multiples of three survive, each three times.
+So the infinite sum is the limit of the finite formula: the tail goes to $0$ and $\sum_{k\ge0}kr^k=\dfrac r{(1-r)^2}$. Two values of $r$ need separate treatment. At $r=1$ the formula divides by $0$, and the sum is $\frac{n(n+1)}2$. At $r=-1$ the formula is fine for finite $n$, but the terms do not shrink and the infinite sum diverges; pairing neighbours is the quickest way to the finite sum.
 
-To keep indices congruent to $r$, we want that multiplier with $k-r$ in place of $k$. The powers depending on $r$ can be taken outside their evaluations. Thus the desired sum is
-$$\frac{P(1)+\omega^{-r}P(\omega)+\omega^{-2r}P(\omega^2)}3.$$
-This also explains the minus sign. A positive exponent would select $k\equiv-r$ instead. A3.9 proves the general version.
+{{item:c-alt}}
 
-{{item:e10}}
+{{item:e-lehigh15}}
 
-{{item:c2}}
-
-### Practice
-
-{{item:p9}}
-
-{{item:p10}}
-
-{{item:residue}}` },
-    "A3.7.6": { body: String.raw`A __harmonic progression__ is a sequence of nonzero terms whose reciprocals are in arithmetic progression. For example $1/2,1/5,1/8$ has reciprocal difference three. Solving for the middle term of $a,b,c$ gives $2/b=1/a+1/c$, hence $b=2ac/(a+c)$ provided $a+c\ne0$. If $a=-c$ no finite middle term works.
-
-{{item:harmonic}}
-
-__Small terms and long blocks.__ Write $H_n=1+1/2+\cdots+1/n$. In $H_{2n}-H_n$ each of the $n$ remaining terms lies between $1/(2n)$ and $1/(n+1)$. Thus
-$$\frac12\le H_{2n}-H_n\le\frac n{n+1}.$$
-Although each added term tends to zero, the whole block never does. Summing over $n=1,2,4,\ldots,2^{m-1}$ gives $H_{2^m}\ge1+m/2$. This proves divergence without estimating any logarithms.
-
-__A product of near ones.__ Define an infinite product here by the limit of its finite partial products, allowing a zero limit. The question is about all factors together. Keep both ends of each telescoping chain until they have been multiplied.
-
-{{item:e11}}
-
-{{item:e12}}
-
-One can also trap the error without knowing the exact product. For $0\le u_i\le1$, multiplying the inequality for the first $m-1$ factors by $1-u_m$ proves by induction that $\prod(1-u_i)\ge1-\sum u_i$. For $u_k=1/k^2$ beyond $n$, the sum through any $N$ is at most $\sum_{k=n+1}^N1/[k(k-1)]=1/n-1/N$. Thus the remaining factors decrease the current product by at most a fraction $1/n$ of its value.
+{{item:e-hmmt98}}
 
 ### Practice
 
-{{item:p11}}
+{{item:p-bmt17}}
 
-{{item:p12}}
+{{item:p-aime16}}` },
+    "A3.7.5": { body: String.raw`### Every second term
 
-{{item:bound}}` },
+For a polynomial $A(x)=\sum a_kx^k$, the two values $A(1)$ and $A(-1)$ separate even and odd indices:
+$$\begin{gathered}\sum_{k\text{ even}}a_k=\frac{A(1)+A(-1)}2,\\\sum_{k\text{ odd}}a_k=\frac{A(1)-A(-1)}2.\end{gathered}$$
+For $A(x)=(1+x)^n$ with $n\ge1$, both are $2^{n-1}$.
+
+### Every third term
+
+Let $\omega=-\frac12+\frac{\sqrt3}2i$, a cube root of unity (Section A2.20.4): $\omega^3=1$ and $1+\omega+\omega^2=0$. Then $1+\omega^m+\omega^{2m}$ is $3$ when $3$ divides $m$ and $0$ otherwise, because for $3\nmid m$ the number $\omega^m$ is $\omega$ or $\omega^2$.
+
+:::theorem filter | Selecting a residue class modulo 3 | roots-of-unity filter
+For a polynomial $A(x)=\sum a_kx^k$ and $r\in\{0,1,2\}$,
+$$\sum_{k\equiv r\ (\mathrm{mod}\ 3)}a_k=\frac13\left(A(1)+\omega^{-r}A(\omega)+\omega^{-2r}A(\omega^2)\right).$$
+:::
+
+__Proof.__ The right side is $\frac13\sum_ka_k\left(1+\omega^{k-r}+\omega^{2(k-r)}\right)$, and the bracket is $3$ when $k\equiv r$ and $0$ otherwise.
+
+For $A(x)=(1+x)^n$: $1+\omega=\frac12+\frac{\sqrt3}2i$ has absolute value $1$ and angle $60^\circ$, and $1+\omega^2$ is its conjugate. So $A(\omega)+A(\omega^2)=2\cos\frac{n\pi}3$, and
+$$\sum_{k\equiv0}\binom nk=\frac{2^n+2\cos\frac{n\pi}3}3.$$
+For $r\ne0$ the factors $\omega^{-r}$ and $\omega^{-2r}$ rotate the two complex terms before they are added: $\omega^{-r}A(\omega)$ has angle $60^\circ n-120^\circ r$, so the sum is $\dfrac{2^n+2\cos\frac{(n-2r)\pi}3}3$. Chapter A3.9 uses the same idea with any number of classes.
+
+{{item:e-own-filter}}
+
+{{item:c-res}}
+
+### Pairing
+
+An alternating sum $\sum(-1)^kt_k$ can often be evaluated by adding neighbours in pairs, $t_{2j}-t_{2j-1}$, when those differences are simpler than the terms. When $t_k$ is itself a sum of two parts, the parts may cancel across neighbours, as in a telescoping sum.
+
+### Practice
+
+{{item:p-own-alt}}
+
+{{item:p-aime14}}
+
+{{item:p-bmt15}}` },
+    "A3.7.6": { body: String.raw`### Harmonic progressions
+
+A sequence of nonzero numbers is a __harmonic progression__ when the reciprocals form an arithmetic progression. Zero must be excluded first: it has no reciprocal. The harmonic mean of positive numbers is the reciprocal of the mean of the reciprocals, so the middle term of three in harmonic progression is the harmonic mean of the outer two.
+
+{{item:c-hp}}
+
+### Telescoping products
+
+A product collapses when each factor is a ratio $\dfrac{g(k+1)}{g(k)}$, or a product of such ratios:
+$$\begin{aligned}\prod_{k=2}^n\left(1-\frac1{k^2}\right)&=\prod_{k=2}^n\frac{k-1}k\cdot\prod_{k=2}^n\frac{k+1}k\\&=\frac1n\cdot\frac{n+1}2=\frac{n+1}{2n}.\end{aligned}$$
+As $n$ grows, the partial products decrease to $\frac12$, and the error is exactly $\frac1{2n}$. By contrast $\prod_{k=2}^n\left(1-\frac1k\right)=\frac1n$ tends to $0$, although its factors also tend to $1$. The factors $1-\frac1k$ approach $1$ too slowly: the sum of $\frac1k$ grows without bound, while the sum of $\frac1{k^2}$ stays bounded.
+
+{{item:e-own-prod}}
+
+{{item:e-duke20}}
+
+### Practice
+
+{{item:p-amc25}}
+
+{{item:p-lehigh07}}
+
+{{item:p-ahsme71}}
+
+{{item:p-duke22}}
+
+{{item:p-hmmt01}}
+
+{{item:p-amc26}}` }
   },
   close: { body: String.raw`### What this chapter established
 
-The coefficients left after a shift are differences of weights. Writing the two index ranges before collecting terms gives the missing boundary contributions automatically. A difference table reverses this operation on polynomials. Alternating binomial coefficients reverse a triangular sum by canceling everything except its diagonal.
-
-Infinite sums require control of the discarded part. A geometric comparison handles every fixed polynomial weight when the ratio has magnitude below one. A block of harmonic terms can remain large even though every term tends to zero.
-
+- __Summation by parts.__ A weighted sum can be computed from running totals; only differences of neighbouring weights appear, with a boundary term at each end ({{ref:parts}}).
+- __Differences.__ A sum telescopes once each term is a difference of neighbours or near neighbours; factorials and arctangents have their own differences.
+- __The binomial basis.__ A polynomial written through $\binom xk$ sums at once, with coefficients read from the difference table ({{ref:antidiff}}); antidifferences are unique up to a constant, and identities between polynomials extend beyond the integers.
+- __Inversion.__ Reversing the double sum inverts a binomial transform; only the diagonal survives ({{ref:invert}}).
+- __Geometric weights.__ Shift and subtract, keeping the tail; a polynomial times $r^n$ with $\lvert r\rvert<1$ tends to $0$ ({{ref:decay}}).
+- __Filters.__ Evaluations at $\pm1$ separate even and odd indices; cube roots of unity separate three classes ({{ref:filter}}).
+- __Products.__ Telescoping products need the same care as sums: the limit can be positive or $0$ even when the factors tend to $1$.
 
 ### Signals to look for
 
-1. Compare neighboring denominators and their difference. For factorials, first move the index into the factorial itself.
-2. Before combining inverse tangents, locate the sum in an interval that distinguishes angles differing by $\pi$.
-3. In a double sum write the allowed indices for one fixed output. A sum of indices suggests convolution, a product suggests divisors.
-4. Check the discarded tail before taking a limit. For a coefficient class decide which powers should have multiplier one and which should vanish.
-
+- A weight times a difference: sum by parts.
+- A rational term: partial fractions, possibly with a gap of two.
+- A polynomial summand: the difference table.
+- A double sum: reverse the order, or group by a product.
+- $\binom nk$ with $k$ restricted modulo $2$ or $3$: evaluate at roots of unity.
+- A product of $1+x^{2^k}$: multiply by $1-x$.
 
 ### Where this goes next
 
-A3.8 returns to inverse angles and the correct interval for a recovered solution. In A3.9 the phase factors in a three-class sum become a general tool for extracting coefficients.
+Chapter A3.8 sums trigonometric functions, where products of sines telescope through the same difference identities. Chapter A3.9 extends the filter to any number of classes and studies the sums of roots of unity behind it.
 
 ### Reference cards
 
-[[telescoping]] gives the basic cancellation. [[roots-of-unity]] explains the vanishing average.` },
+- [[telescoping]] Writing a term as a difference of neighbours.
+- [[geometric-series]] Finite and infinite geometric sums.
+- [[arithmetico-geometric]] Shift and subtract for $\sum k\,r^k$.
+- [[roots-of-unity-filter]] Selecting terms by residue class.
+- [[power-sums]] Sums of powers as polynomials.` },
   items: {
-    "c1": {
+    "c-open": {
       kind: "checkpoint",
-      q: "Find the weighted sum.",
-      answer: "17",
-      solution: String.raw`Adding the totals counts each term the right number of times, giving $17$. Changing just the middle weight by one would add $7-2=5$.`,
+      q: String.raw`The running totals are $S_k=k^2$ for $k=0,1,\ldots,10$. Using only them, find $\sum_{k=1}^{10}k\,a_k$.`,
+      answer: "715",
+      solution: String.raw`$10S_{10}-(S_1+\cdots+S_9)=1000-285=715$. Directly, $a_k=2k-1$ and $\sum k(2k-1)=2\cdot385-55=715$.`
     },
-    "e1": {
-      kind: "example",
-      problem: String.raw`Sum $k/(k+1)!$ and $k\cdot k!$ separately from one to $n$.`,
-      title: "Two factorial weights",
-      solution: String.raw`Write the first as $1/k!-1/(k+1)!$ and the second as $(k+1)!-k!$. Cancellation gives $1-1/(n+1)!$ and $(n+1)!-1$. The weight has become part of a difference.
-
-To find the first decomposition, notice that $1/k!$ becomes $(k+1)/(k+1)!$ over the given denominator. Subtracting one copy of $1/(k+1)!$ leaves exactly the numerator $k$. In the second problem write $k=(k+1)-1$ before multiplying by $k!$. For $n=1$ both formulas agree with their single summands.`,
-    },
-    "e2": {
-      kind: "example",
-      problem: String.raw`Add $\arctan(2/k^2)$ from one through three.`,
-      title: "A hidden shift of two",
-      solution: String.raw`The first three differences are $\arctan2-0$, $\arctan3-\pi/4$ and $\arctan4-\arctan2$. Thus the answer is $\arctan3+\arctan4-\pi/4$.
-
-The first two angles add to a number between $\pi/2$ and $\pi$ with tangent $(3+4)/(1-12)=-7/11$. Subtracting $\pi/4$ gives tangent $(-7/11-1)/(1-7/11)=-9/2$. The result is positive and below $\pi$, so the angle is $\pi-\arctan(9/2)$. A principal inverse tangent applied to $-9/2$ alone would return a negative number.`,
-    },
-    "p1": {
-      kind: "practice",
-      problem: String.raw`Sum $k\cdot k!$ from $3$ to $6$.`,
-      answer: "5034",
-      solution: String.raw`The endpoints give $7!-3!=5034$.`,
-    },
-    "p2": {
-      kind: "practice",
-      problem: String.raw`Compute $\prod_{k=1}^4((k+1)/k)^k$.`,
-      answer: "625/24",
-      solution: String.raw`The result is $5^4/4!=625/24$.`,
-    },
-    "e3": {
-      kind: "example",
-      problem: String.raw`Sum $k^2$ from zero through $n-1$.`,
-      title: "Reading initial differences",
-      solution: String.raw`The values $0,1,4$ have initial differences $0,1,2$ of orders zero through two. Thus $k^2=\binom k1+2\binom k2$ by expansion. Raising both indices gives $\binom n2+2\binom n3$.
-
-Taking $n=3$ gives $0+1+4=5$, agreeing with $3+2$. Using $n-1$ in the final binomial coefficients would forget the last term, since a forward difference shifts the upper endpoint once.`,
-    },
-    "e4": {
-      kind: "example",
-      problem: String.raw`Find all polynomial solutions of $F(x+2)-F(x)=x$.`,
-      title: "A longer step",
-      solution: String.raw`Put $x=2u$. An antidifference for $2u$ is $u(u-1)$, giving $F=x(x-2)/4+C$. Substitution checks it. The nonzero step still drops degree by one.`,
-    },
-    "p3": {
-      kind: "practice",
-      problem: String.raw`Sum $k^2$ for $0\le k<10$.`,
-      answer: "285",
-      solution: String.raw`The answer is $45+2(120)=285$.`,
-    },
-    "p4": {
-      kind: "practice",
-      problem: String.raw`Sum $\binom k3$ for $2\le k\le9$.`,
-      answer: "210",
-      solution: String.raw`The lower boundary vanishes and $\binom{10}4=210$.`,
-    },
-    "e5": {
-      kind: "example",
-      problem: String.raw`If $a_n=3^n$, recover $b_n$.`,
-      title: "An endpoint matters",
-      solution: String.raw`The alternating sum expands $(3-1)^n=2^n$. Starting at $k=1$ instead would lose $(-1)^na_0$.
-
-Direct recovery starts $1,3-1,9-1-2\cdot2$, or $1,2,4$. The pattern suggests powers of two, but the alternating expansion proves the pattern for all $n$. Conversely $\sum\binom nk2^k=3^n$ verifies the original relation.`,
-    },
-    "e6": {
-      kind: "example",
-      problem: String.raw`Compare coefficients in the product of two geometric series with regrouping $\sum_{i,j\ge1}q^{ij}$ for $0<q<1$.`,
-      title: "Grouping by products",
-      solution: String.raw`In a product of ordinary series we group by $i+j$, a convolution. Here the coefficient of $q^m$ counts positive divisors of $m$ since $j=m/i$ (N1.4.1). Each count is at most $m$, so the discarded tail is bounded by $\sum_{m>N}mq^m$, shown to vanish in A3.7.4.`,
-    },
-    "p5": {
-      kind: "practice",
-      problem: String.raw`Given $a_0=2$, $a_1=5$ and $a_2=13$ in {{ref:inversion}}, find $b_2$.`,
-      answer: "5",
-      solution: String.raw`Inversion gives $13-10+2=5$.`,
-    },
-    "p6": {
-      kind: "practice",
-      problem: String.raw`Find the coefficient of $q^{36}$ in the double series.`,
-      answer: "9",
-      solution: String.raw`The nine positive divisors of $36=2^2 3^2$ give nine.`,
-    },
-    "e7": {
-      kind: "example",
-      problem: String.raw`Sum $k/2^k$ over $k\ge1$.`,
-      title: "An infinite limit",
-      solution: String.raw`The tail vanishes, leaving $q/(1-q)^2=2$. Dropping it for a finite sum would overcount.`,
-    },
-    "e8": {
-      kind: "example",
-      problem: String.raw`Compare $q=1,-1$.`,
-      title: "Two exceptions",
-      solution: String.raw`At one the finite total is $n(n+1)/2$. At minus one successive pairs contribute one, so $S_{2m}=m$ and $S_{2m+1}=-m-1$. Neither converges.`,
-    },
-    "p7": {
-      kind: "practice",
-      problem: String.raw`Sum $k/3^k$ for $k\ge1$.`,
-      answer: "3/4",
-      solution: String.raw`The formula gives $(1/3)/(2/3)^2=3/4$.`,
-    },
-    "p8": {
-      kind: "practice",
-      problem: String.raw`Find the least $n$ such that the tail of $\sum_{k\ge1}k/2^k$ after $n$ terms is below $1/20$.`,
-      answer: "8",
-      solution: String.raw`The error is $(n+2)/2^n$ by the finite formula. At seven it is $9/128>1/20$, and at eight $10/256<1/20$. Every term is positive so the error decreases, proving minimality.`,
-    },
-    "e9": {
-      kind: "example",
-      problem: String.raw`Find the odd coefficient sum in $(1+x)^8$.`,
-      title: "A parity test",
-      solution: String.raw`The evaluations are $256,0$, giving $128$. Symmetry alone pairs exponents of the same parity here.`,
-    },
-    "e10": {
-      kind: "example",
-      problem: String.raw`Sum the coefficients with index one modulo three in $(1+x)^6$.`,
-      title: "The phase chooses the class",
-      solution: String.raw`Since $1+\omega=-\omega^2$, the two nontrivial evaluations are one. The phase gives $(64+\omega^2+\omega)/3=21$. Directly $6+15=21$ is quicker for this small degree.`,
-    },
-    "c2": {
+    "c-open2": {
       kind: "checkpoint",
-      q: "Omitting both phase factors selects which class?",
-      choices: ["Zero", "One", "All"],
-      answer: "A",
-      solution: "Only multiples of three survive the unshifted average. The desired class one needs a shift of the exponent.",
+      q: String.raw`In $\sum_{k=1}^nw_ka_k$, written through the running totals, the weight $w_4$ changes and every other weight stays the same ($n>5$). How many of the running totals $S_k$ get a new coefficient?`,
+      choices: [String.raw`One`, String.raw`Two`, String.raw`Four`, String.raw`All of them`],
+      answer: "B",
+      solution: String.raw`By summation by parts, the coefficient of $S_k$ for $k<n$ is $-(w_{k+1}-w_k)$. Changing $w_4$ changes $w_4-w_3$ and $w_5-w_4$, the coefficients of $S_3$ and $S_4$: two running totals.`
     },
-    "p9": {
-      kind: "practice",
-      problem: String.raw`Find the even coefficient sum of $(2+x)^4$.`,
-      answer: "41",
-      solution: String.raw`Half the sum of $81$ and $1$ gives $41$.`,
-    },
-    "p10": {
-      kind: "practice",
-      problem: String.raw`For $(1+x)^9$ find the total at indices two modulo three.`,
-      answer: "171",
-      solution: String.raw`The relevant coefficients give $36+126+9=171$.`,
-    },
-    "e11": {
-      kind: "example",
-      problem: String.raw`Find the product of $1-1/k^2$ from two through $n$.`,
-      title: "Two boundaries",
-      solution: String.raw`Factor each term into $(k-1)/k$ and $(k+1)/k$. The product is $(n+1)/(2n)$, exceeding its limit $1/2$ by exactly $1/(2n)$.`,
-    },
-    "e12": {
-      kind: "example",
-      problem: String.raw`Replace $1/k^2$ by $1/k$.`,
-      title: "A vanishing product",
-      solution: String.raw`Only the first factor remains. The product is $1/n$ and tends to zero although each individual factor approaches one.`,
-    },
-    "p11": {
-      kind: "practice",
-      problem: String.raw`Find the next harmonic term after $1/3,1/7$.`,
-      answer: "1/11",
-      solution: String.raw`The next reciprocal is $11$, giving $1/11$.`,
-    },
-    "p12": {
-      kind: "practice",
-      problem: String.raw`Find the product of $1-1/k^2$ from $3$ through $9$.`,
-      answer: "20/27",
-      solution: String.raw`Divide $10/18$ by $3/4$ to get $20/27$.`,
-    },
-    "r2": {
-      kind: "practice",
-      problem: String.raw`Sum $k/(k+1)!$ from one through four.`,
-      answer: "119/120",
-      solution: String.raw`The endpoints give $1-1/120=119/120$.`,
-    },
-    "r4": {
-      kind: "practice",
-      problem: String.raw`Find $\sum_{k=0}^6\binom k2$.`,
-      answer: "35",
-      solution: String.raw`Pascal gives $\binom73=35$.`,
-    },
-    "r5": {
-      kind: "practice",
-      problem: String.raw`Sum $(-1)^k k$ from one through $19$.`,
-      answer: "-10",
-      solution: String.raw`Nine pairs then $-19$ give $-10$.`,
-    },
-    "r6": {
-      kind: "practice",
-      problem: String.raw`Find the coefficient of $x^6$ in $(1+x+\cdots+x^6)^2$.`,
-      answer: "7",
-      solution: "The first index can be zero through six, giving seven.",
-    },
-    "r7": {
-      kind: "practice",
-      problem: String.raw`Sum $k/4^k$ over positive $k$.`,
-      answer: "4/9",
-      solution: String.raw`The infinite formula gives $4/9$.`,
-    },
-    "r8": {
-      kind: "practice",
-      problem: String.raw`Find the product of $(j+2)/j$ from one through five.`,
-      answer: "21",
-      solution: String.raw`The endpoints give $6\cdot7/2=21$.`,
-    },
-    "r9": {
-      kind: "practice",
-      problem: String.raw`Find the alternating coefficient sum of $(3+2x)^8$ starting positive.`,
-      answer: "1",
-      solution: String.raw`Evaluate at $-1$ for $1$.`,
-    },
-    "r10": {
-      kind: "practice",
-      problem: String.raw`If $a_n=1$ for all $n$ in {{ref:inversion}}, find $b_5$.`,
-      answer: "0",
-      solution: "The alternating binomial sum vanishes.",
-    },
-    "r11": {
-      kind: "practice",
-      problem: String.raw`Find the coefficient of $q^{15}$ in $\sum_{i,j\ge1}q^{ij}$.`,
-      answer: "4",
-      solution: String.raw`The first index divides $15$, giving four possibilities.`,
-    },
-    "r12": {
-      kind: "practice",
-      problem: String.raw`Sum the odd coefficients of $(1+2x)^5$.`,
-      answer: "122",
-      solution: String.raw`Half the difference of $243,-1$ is $122$.`,
-    },
-    "h1": {
-      kind: "practice",
-      problem: String.raw`For $a_n=4^n$ in {{ref:inversion}}, find $b_6$.`,
-      answer: "729",
-      solution: String.raw`The binomial expansion gives $3^6=729$.`,
-    },
-    "h2": {
-      kind: "practice",
-      problem: String.raw`Find the exact sum of $k(k-1)/2^k$ over $k\ge1$.`,
-      answer: "4",
-      hints: ["What happens to a quadratic weight after shifting?"],
-      solution: String.raw`Subtract half the shifted series from itself. The difference is $\sum_{k\ge2}2(k-1)/2^k=2$, so the sum is four. The polynomial tail estimate justifies the shift.
-
-For a direct finite check, put $B_N=\sum_{k=1}^N k(k-1)/2^k$. Then $B_N-B_N/2=\sum_{k=2}^N 2(k-1)/2^k-N(N-1)/2^{N+1}$. The last term tends to zero and the sum tends to $2$. Thus $B_N$ tends to $4$.`,
-    },
-    "h3": {
-      kind: "practice",
-      problem: String.raw`A binomial transform has $a_0=0$ and $a_n=n2^{n-1}$ for positive $n$. Increase only $a_2$ by one. Find the new $b_7$.`,
-      answer: "-14",
-      hints: ["Which coefficient multiplies the single change?"],
-      solution: String.raw`Originally $b_k=k$ by counting a subset and marking one element. Inversion adds $-\binom72=-21$ to seven, giving $-14$.
-
-To justify the unperturbed transform, there are $n$ choices for the marked member and $2^{n-1}$ choices for the others. Counting by the subset size gives $\sum_k k\binom nk$. The change in a single observation is therefore enough to compute the correction without reconstructing any earlier terms.`,
-    },
-    "h4": {
-      kind: "practice",
-      problem: String.raw`Find the sum of coefficients of $(1+x)^{12}$ with indices divisible by three.`,
-      answer: "1366",
-      hints: ["Which powers coincide at a cube root of unity?"],
-      solution: String.raw`Both nontrivial evaluations are one. Averaging gives $(4096+2)/3=1366$.`,
-    },
-    "h5": {
-      kind: "practice",
-      slug: "2025-smt-algebra-9",
-      answer: "(23-5sqrt(21))/10",
-      hints: ["What relation connects three consecutive terms?"],
-      solution: String.raw`Set $a_0=1$. A3.6.3 proves $a_{n+1}=5a_n-a_{n-1}$ with the correct branch and $a_n^2-a_{n-1}a_{n+1}=1$. Divide by $a_na_{n+1}$ and sum through $N$ to obtain $a_N/a_{N+1}-1/5$.
-
-Let $r=(5+\sqrt{21})/2$. Substitution and the two initial values give $a_n=(r^{n+1}-r^{-n-1})/(r-r^{-1})$. Since $r>1$, the ratio tends to $1/r$. Subtracting $1/5$ gives $(23-5\sqrt{21})/10$.`,
-    },
-    "m1": {
-      kind: "practice",
-      problem: String.raw`Find the least $n\ge2$ for which $\prod_{k=2}^n(1-1/k^2)<51/100$.`,
-      answer: "51",
-      solution: String.raw`The error $1/(2n)$ must be less than $1/100$, first at $51$.`,
-    },
-    "m2": {
-      kind: "practice",
-      problem: String.raw`Find $\sum_{k=1}^{10}k(1/k-1/(k+1))$.`,
-      answer: "55991/27720",
-      solution: String.raw`The summand is $1/(k+1)$. Summing from $2$ to $11$ gives $55991/27720$.`,
-    },
-    first: {
+    "c-fact": {
       kind: "checkpoint",
-      q: String.raw`The running totals are $S_1=2,S_2=7,S_3=8$. Find $4a_2+3a_3$.`,
-      answer: "23",
-      solution: String.raw`This is $4(7-2)+3(8-7)=23$. Collecting totals gives $3S_3+S_2-4S_1$. Dropping the lower boundary would give $31$ because a first round that should count zero times would be counted four times.`,
+      q: String.raw`Evaluate $1\cdot1!+2\cdot2!+\cdots+9\cdot9!$.`,
+      answer: "3628799",
+      solution: String.raw`$k\cdot k!=(k+1)!-k!$, so the sum telescopes to $10!-1!=3628799$.`
     },
-    gap: {
+    "e-lehigh08": {
       kind: "example",
-      slug: "2000-hmmt-february-advanced-topics-3",
-      title: "Two boundary terms survive",
-      solution: String.raw`The factors differ by two, so $1/[k(k+2)]=(1/k-1/(k+2))/2$. Through $N$ the sum is
-
-$$\frac12\left(1+\frac12-\frac1{N+1}-\frac1{N+2}\right).$$
-
-Both final terms tend to zero, giving $3/4$. Keeping just the very first and very last terms would have treated the gap as one and lost $1/4$ in the limit.`,
+      slug: "2008-lehigh-math-contest-19",
+      solution: String.raw`Each term is $\dfrac k{(k+1)!}=\dfrac{(k+1)-1}{(k+1)!}=\dfrac1{k!}-\dfrac1{(k+1)!}$. The sum from $k=1$ to $99$ telescopes to $\dfrac1{1!}-\dfrac1{100!}=\boxed{1-\dfrac1{100!}}$.`
     },
-    squares: {
+    "e-own-arctan": {
+      kind: "example",
+      title: "An arctangent sum that passes a right angle",
+      problem: String.raw`Evaluate $\displaystyle\sum_{n=1}^\infty\arctan\frac2{n^2}$.`,
+      solution: String.raw`__The hidden difference.__ With $u=n+1$ and $v=n-1$, $u-v=2$ and $1+uv=n^2$. Since $uv=n^2-1\ge0>-1$,
+$$\arctan\frac2{n^2}=\arctan(n+1)-\arctan(n-1).$$
+__Telescope with a gap of two.__ The partial sum is
+$$\begin{aligned}\sum_{n=1}^N\arctan\frac2{n^2}&=\arctan(N+1)+\arctan N\\&\quad-\arctan1-\arctan0.\end{aligned}$$
+As $N\to\infty$, $\arctan(N+1)$ and $\arctan N$ tend to $\frac\pi2$, so the sum is $\pi-\frac\pi4=\boxed{\dfrac{3\pi}4}$.
+
+__Why the gap form matters.__ Adding the terms with the tangent addition formula instead would give $\tan$ of the partial sum, and from $N=3$ on the partial sum is larger than $\frac\pi2$: at $N=2$ it is exactly $\frac\pi2$. Reading an angle back from its tangent loses that multiple of $\pi$; the difference form keeps every angle in its place.`
+    },
+    "p-hmmt02": {
       kind: "practice",
       slug: "2002-hmmt-february-algebra-8",
       answer: "224/225",
-      solution: String.raw`The numerator $2k+1$ is the difference $(k+1)^2-k^2$. Each term is therefore $1/k^2-1/(k+1)^2$. The last numerator $29$ occurs at $k=14$, leaving $1-1/225=224/225$.`,
+      solution: String.raw`$\dfrac{2k+1}{k^2(k+1)^2}=\dfrac{(k+1)^2-k^2}{k^2(k+1)^2}=\dfrac1{k^2}-\dfrac1{(k+1)^2}$. The sum from $k=1$ to $14$ is $1-\dfrac1{225}=\boxed{\dfrac{224}{225}}$.`
     },
-    angles: {
+    "p-ahsme74": {
       kind: "practice",
-      problem: String.raw`Find the limit of $\sum_{k=1}^N\arctan(2/k^2)$. Explain why it exceeds $\pi/2$ although every term is acute.`,
-      proof: true,
-      hints: ["Which two angles at the upper boundary have no partners?"],
-      solution: String.raw`Summing the angle differences leaves $\arctan N+\arctan(N+1)-\pi/4$. Both large angles approach $\pi/2$, since their complements are inverse tangents of reciprocals tending to zero. The limit is $3\pi/4$. Already the third partial sum has negative tangent and lies in $(0,\pi)$.`,
+      slug: "1974-ahsme-20",
+      answer: "D",
+      solution: String.raw`Rationalize each term: $\dfrac1{\sqrt{k+1}-\sqrt k}=\sqrt{k+1}+\sqrt k$. With $3=\sqrt9$ and $2=\sqrt4$, the alternating signs make the sum telescope:
+$$\begin{aligned}&(\sqrt9+\sqrt8)-(\sqrt8+\sqrt7)+(\sqrt7+\sqrt6)\\&\quad-(\sqrt6+\sqrt5)+(\sqrt5+\sqrt4)=3+2=5.\end{aligned}$$
+So $T=5>2$, choice $\boxed{\text{(D)}}$.`
     },
-    diff: {
-      kind: "checkpoint",
-      q: String.raw`For $P(x)=x^3$, what coefficient multiplies $\binom x2$ in its binomial expansion?`,
-      answer: "6",
-      solution: String.raw`The second difference at zero is $8-2\cdot1+0=6$. It is a coincidence that the third difference also equals $6$. The coefficient of $\binom x1$ is $1$.`,
-    },
-    cubes: {
+    "p-lehigh13": {
       kind: "practice",
-      problem: String.raw`Use forward differences to prove $\sum_{k=0}^{n-1}k^3=\binom n2^2$.`,
-      proof: true,
-      solution: String.raw`The successive rows beginning at $0,1,8,27$ are $1,7,19$, then $6,12$, then $6$. Thus the sum is $\binom n2+6\binom n3+6\binom n4$. To check the simplification, the difference of consecutive squares of the proposed answer is $(n(n+1)/2)^2-(n(n-1)/2)^2=n^3$, and both expressions start at zero.`,
+      slug: "2013-lehigh-math-contest-28",
+      answer: "1000/1001",
+      solution: String.raw`__The chord.__ The intersections satisfy $8x^2=x+n+1-\frac1{32}$, that is $8x^2-x-\left(n+1-\frac1{32}\right)=0$, so
+$$(x_1-x_2)^2=\frac{1+32\left(n+1-\frac1{32}\right)}{64}=\frac{n+1}2.$$
+The line has slope $1$, so $d_n^2=2(x_1-x_2)^2=n+1$ ({{ref:fig:lehigh13}}).
+
+__Telescope.__ $\dfrac1{n\,d_n^2}=\dfrac1{n(n+1)}=\dfrac1n-\dfrac1{n+1}$, and the sum to $n=1000$ is $1-\dfrac1{1001}=\boxed{\dfrac{1000}{1001}}$.
+
+{{fig:lehigh13}}`
     },
-    missing: {
+    "p-smt11": {
+      kind: "practice",
+      slug: "2011-smt-advanced-2",
+      answer: "33/2",
+      hints: [String.raw`Split $\dfrac{7n+32}{n(n+2)}$ into partial fractions, then compare $9\left(\frac34\right)^n$ with $\left(\frac34\right)^{n+2}$.`],
+      solution: String.raw`__Partial fractions.__ $\dfrac{7n+32}{n(n+2)}=\dfrac{16}n-\dfrac9{n+2}$. With $x=\frac34$, note $9x^n=16x^{n+2}$, so each term is
+$$16\left(\frac{x^n}n-\frac{x^{n+2}}{n+2}\right),$$
+a difference with a gap of two.
+
+__Telescope.__ The partial sum to $N$ is $16\left(x+\frac{x^2}2-\frac{x^{N+1}}{N+1}-\frac{x^{N+2}}{N+2}\right)$, and the last two terms tend to $0$. The sum is $16\left(\frac34+\frac9{32}\right)=\boxed{\dfrac{33}2}$.`
+    },
+    "p-amc16": {
+      kind: "practice",
+      slug: "2016-amc-12b-21",
+      answer: "B",
+      hints: [String.raw`Put $D$ at the origin with $\overline{DC}$ on the $x$-axis. If $Q_i=(q,0)$, where is $Q_{i+1}$?`],
+      solution: String.raw`__Coordinates.__ Take $D=(0,0)$, $C=(1,0)$, $A=(0,1)$, so $\overline{BD}$ is $y=x$. If $Q_i=(q,0)$, the line $AQ_i$ is $y=1-\frac xq$, and it meets $y=x$ at $P_i=\left(\frac q{1+q},\frac q{1+q}\right)$. So $Q_{i+1}=\left(\frac q{1+q},0\right)$. Starting from $q=\frac12$, the reciprocal $\frac1q$ goes up by $1$ each step, so $Q_i=\left(\frac1{i+1},0\right)$ and $P_i=\left(\frac1{i+2},\frac1{i+2}\right)$ ({{ref:fig:amc16}}).
+
+__Telescope.__ The area of $\triangle DQ_iP_i$ is $\frac12\cdot\frac1{i+1}\cdot\frac1{i+2}=\frac12\left(\frac1{i+1}-\frac1{i+2}\right)$, and the sum over $i\ge1$ is $\frac12\cdot\frac12=\frac14$, choice $\boxed{\text{(B)}}$.
+
+{{fig:amc16}}`
+    },
+    "p-aime09": {
+      kind: "practice",
+      slug: "2009-aime-i-7",
+      answer: "41",
+      solution: String.raw`The condition is $5^{a_{n+1}-a_n}=1+\dfrac1{n+\frac23}=\dfrac{3n+5}{3n+2}$, so $a_{n+1}-a_n=\log_5(3n+5)-\log_5(3n+2)$. This telescopes: $a_k=1+\log_5\dfrac{3k+2}5=\log_5(3k+2)$. It is an integer exactly when $3k+2$ is a power of $5$; the powers $5$ and $25$ give no integer $k>1$ ($k=1$ and $k=\frac{23}3$), and $125$ gives $k=\boxed{41}$.`
+    },
+    "e-own-cube": {
+      kind: "example",
+      title: "Sums of cubes from a difference table",
+      problem: String.raw`Find a formula for $1^3+2^3+\cdots+n^3$.`,
+      solution: String.raw`__The difference table.__ For $P(j)=j^3$ the values at $j=0,1,2,3$ are $0,1,8,27$. Their differences are $1,7,19$, then $6,12$, then $6$. The left edge is $0,1,6,6$, so by {{ref:antidiff}}
+$$j^3=\binom j1+6\binom j2+6\binom j3.$$
+__Sum.__ Summing over $j=0,\ldots,n$ (that is, $j<n+1$),
+$$\begin{aligned}\sum_{j=1}^nj^3&=\binom{n+1}2+6\binom{n+1}3+6\binom{n+1}4\\&=\left(\frac{n(n+1)}2\right)^2,\end{aligned}$$
+where the last step is algebra: factor out $\frac{n(n+1)}{4}$ and simplify the bracket to $n(n+1)$. The formula is unique up to a constant among polynomials, and the value $0$ at $n=0$ fixes the constant.`
+    },
+    "e-lehigh06": {
+      kind: "example",
+      slug: "2006-lehigh-math-contest-30",
+      solution: String.raw`__The differences.__ $a_n=2n+4$, and $b_n-b_{n-1}=a_n$. A sequence whose differences are linear is quadratic.
+
+__The sum.__ $b_n=3+\sum_{k=2}^n(2k+4)=3+\left(n(n+1)-2\right)+4(n-1)=n^2+5n-3$. Check: $b_1=3$, $b_2=3+8=11=4+10-3$. So $b_n=\boxed{n^2+5n-3}$.`
+    },
+    "e-smtpow": {
+      kind: "example",
+      slug: "2011-smt-algebra-9",
+      solution: String.raw`__The identity everywhere.__ $P_k(x)-P_k(x-1)=x^k$ holds for every integer $x\ge1$, and both sides are polynomials, so it holds for all $x$. Also $P_k(0)=0$ (the empty sum).
+
+__Step backwards.__ At $x=0$: $P_k(-1)=P_k(0)-0^k=0$ (for $k\ge1$). Then $P_k(x-1)=P_k(x)-x^k$ gives
+$$\begin{gathered}P_7(-2)=0-(-1)^7=1,\\P_7(-3)=1-(-2)^7=129,\end{gathered}$$
+$$\begin{gathered}P_6(-2)=-1,\quad P_6(-3)=-1-64=-65,\\P_6(-4)=-65-729=-794.\end{gathered}$$
+__The answer.__ $P_7(-3)+P_6(-4)=129-794=\boxed{-665}$.`
+    },
+    "c-step": {
       kind: "checkpoint",
-      q: String.raw`In the inverse sum for $b_3$, what contribution would be lost by starting at $k=1$ if $a_0=2$?`,
-      answer: "-2",
-      solution: String.raw`The $k=0$ term is $(-1)^3\binom30a_0=-2$. Omitting it makes the computed value two too large.`,
+      q: String.raw`A polynomial $Q$ satisfies $Q(x+2)-Q(x)=4x+2$ for all $x$, and $Q(0)=0$. What is $Q(10)$?`,
+      answer: "90",
+      solution: String.raw`Try $Q(x)=ax^2+bx$: $Q(x+2)-Q(x)=4ax+4a+2b$, so $a=1$ and $b=-1$. Two polynomial solutions differ by a polynomial with $R(x+2)=R(x)$, which is constant, and $Q(0)=0$ fixes it. So $Q(x)=x^2-x$ and $Q(10)=90$.`
     },
-    divisor: {
+    "p-ahsme84": {
+      kind: "practice",
+      slug: "1984-ahsme-12",
+      answer: "B",
+      solution: String.raw`$a_{100}=a_1+2(1+2+\cdots+99)=2+99\cdot100=9902$, choice $\boxed{\text{(B)}}$.`
+    },
+    "p-ahsme72": {
+      kind: "practice",
+      slug: "1972-ahsme-19",
+      answer: "D",
+      solution: String.raw`The $k$th term is $2^k-1$. The sum of the first $n$ is $(2+4+\cdots+2^n)-n=2^{n+1}-2-n$, choice $\boxed{\text{(D)}}$.`
+    },
+    "p-own-binom": {
+      kind: "practice",
+      title: "Rising products",
+      answer: "53130",
+      problem: String.raw`Evaluate $\displaystyle\sum_{k=1}^{20}k(k+1)(k+2)$.`,
+      solution: String.raw`$k(k+1)(k+2)=6\binom{k+2}3$, and $\sum_{k=1}^{20}\binom{k+2}3=\binom{23}4$ by {{ref:antidiff}}. So the sum is $6\binom{23}4=\dfrac{20\cdot21\cdot22\cdot23}4=\boxed{53130}$.`
+    },
+    "p-smt19": {
+      kind: "practice",
+      slug: "2019-smt-discrete-8",
+      answer: "141",
+      solution: String.raw`$S_n=T^2$ with $T=\frac{n(n+1)}2$. The first three digits of $T^2$ are $100$ when $10^m\le T^2<1.01\cdot10^m$ for some $m$, that is $10^{m/2}\le T<\sqrt{1.01}\cdot10^{m/2}\approx1.005\cdot10^{m/2}$. For $n>100$, $T>5050$. With $m$ even, $T$ must start $1000$ to $1004$ (as in $10000$ to $10049$); with $m$ odd, $T$ must lie between $3162.3\cdot10^j$ and $3178\cdot10^j$. The first triangular number past $5050$ in either window is $T=10011=\frac{141\cdot142}2$, with $T^2=100220121$. So $n=\boxed{141}$.`
+    },
+    "p-aime07": {
+      kind: "practice",
+      slug: "2007-aime-i-11",
+      answer: "955",
+      solution: String.raw`$b(p)=k$ exactly when $\left(k-\frac12\right)^2<p<\left(k+\frac12\right)^2$, that is $k^2-k+1\le p\le k^2+k$: $2k$ values of $p$. Since $44^2+44=1980\le2007<45^2+45$, the sum is
+$$\begin{aligned}&\sum_{k=1}^{44}2k\cdot k+45\cdot(2007-1980)\\&\quad=2\cdot29370+1215=59955,\end{aligned}$$
+using $\sum_{k=1}^{44}k^2=\frac{44\cdot45\cdot89}6=29370$. The remainder is $\boxed{955}$.`
+    },
+    "e-aime098": {
+      kind: "example",
+      slug: "2009-aime-i-8",
+      solution: String.raw`__Reverse the order.__ $N=\sum_{0\le i<j\le10}\left(2^j-2^i\right)$. Instead of adding pair by pair, ask how often each power appears. The power $2^k$ is the larger element in $k$ pairs (with $i<k$) and the smaller element in $10-k$ pairs. So
+$$N=\sum_{k=0}^{10}\bigl(k-(10-k)\bigr)2^k=2\sum_{k=0}^{10}k\,2^k-10\sum_{k=0}^{10}2^k.$$
+__Evaluate.__ By shift and subtract (Section A3.7.4), $\sum_{k=0}^{10}k\,2^k=9\cdot2^{11}+2=18434$, and $\sum_{k=0}^{10}2^k=2047$. So $N=36868-20470=16398$, and the remainder is $\boxed{398}$.`
+    },
+    "e-stress": {
+      kind: "example",
+      title: "Inverting a count",
+      problem: String.raw`Numbers $g(0),g(1),g(2),\ldots$ satisfy $\displaystyle\sum_{k=0}^n\binom nkg(k)=n\,2^{n-1}$ for every $n\ge0$ (the right side is $0$ at $n=0$). Find $g(n)$.`,
+      solution: String.raw`__A guess by counting.__ $n\,2^{n-1}$ counts the ways to choose a subset of an $n$-element set and mark one of its members: mark the member first ($n$ ways), then choose the rest of the subset ($2^{n-1}$ ways). Counting by the size $k$ of the subset instead gives $\sum_k\binom nk\,k$. So $g(k)=k$ works.
+
+__Only one answer.__ {{ref:invert}} gives $g$ from $f$ by a formula, so no other $g$ works. As a check at $n=3$:
+$$\begin{aligned}g(3)&=-\binom32\cdot2\cdot2+\binom31\cdot1\cdot1+\binom33\cdot3\cdot4\\&=-12+3+12=3.\end{aligned}$$
+So $g(n)=\boxed{n}$.
+
+__What inversion costs.__ The formula for $g(n)$ uses every value $f(0),\ldots,f(n)$ with alternating signs. A single change in one value of $f$ therefore reaches every later $g$, as the next checkpoint shows.`
+    },
+    "c-perturb": {
+      kind: "checkpoint",
+      q: String.raw`In the previous example, change $f(2)$ from $4$ to $5$ and keep every other value of $f$. What is $g(5)$ now?`,
+      answer: "-5",
+      solution: String.raw`By {{ref:invert}}, $g(5)$ changes by $(-1)^{5-2}\binom52\cdot1=-10$, so it becomes $5-10=-5$.`
+    },
+    "p-hmmt08": {
+      kind: "practice",
+      slug: "2008-hmmt-february-algebra-7",
+      answer: "4/9",
+      solution: String.raw`The pairs are $1\le k<n$. Sum over $n$ first, for fixed $k$: $\sum_{n=k+1}^\infty\dfrac1{2^n}=\dfrac1{2^k}$. The terms are positive, so the order may be reversed, and the sum is
+$$\sum_{k=1}^\infty\frac k{2^k}\cdot\frac1{2^k}=\sum_{k=1}^\infty\frac k{4^k}=\frac{1/4}{(3/4)^2}=\boxed{\dfrac49}.$$`
+    },
+    "p-pumac11": {
       kind: "practice",
       slug: "2011-pumac-division-a-number-theory-5",
       answer: "36",
-      hints: ["What does the number of divisors count in an ordered pair?", "Can two finite square ranges enclose the required range of indices?"],
-      solution: String.raw`Pair the positive integers $i,j$ by their product. Each $n$ has $d(n)$ such ordered pairs. For finite $N$ the sum over $ij\le N$ lies between the sums on the squares $i,j\le\lfloor\sqrt N\rfloor$ and $i,j\le N$, since every term $1/(ij)^2$ is positive. Both bounds tend to $(\pi^2/6)^2$. Thus $p(x)=x^4/36$ by the stated uniqueness, and $p(6)=36$.`,
+      hints: [String.raw`$d(n)$ is the number of pairs $(a,b)$ of positive integers with $ab=n$.`],
+      solution: String.raw`Group the double sum by products, as at the end of Section A3.7.3:
+$$\sum_{n\ge1}\frac{d(n)}{n^2}=\sum_{a,b\ge1}\frac1{a^2b^2}=\left(\sum_{a\ge1}\frac1{a^2}\right)^2=\frac{\pi^4}{36}.$$
+The terms are positive, so the regrouping is safe. So $p(x)=\dfrac{x^4}{36}$; it is the only such polynomial with rational coefficients because $\pi$ is not a root of any nonzero one, as the problem's word "unique" also says. Then $p(6)=\dfrac{1296}{36}=\boxed{36}$.`
     },
-    tail: {
+    "c-alt": {
       kind: "checkpoint",
-      q: String.raw`What part of $\sum_{k\ge1}k/2^k$ remains after the first four terms?`,
-      answer: "3/8",
-      solution: String.raw`At $q=1/2$ the finite formula simplifies to $S_n=2-(n+2)/2^n$. The discarded quantity at $n=4$ is $6/16=3/8$.`,
+      q: String.raw`Evaluate $-1+2-3+4-\cdots-99+100$.`,
+      answer: "50",
+      solution: String.raw`Pair neighbours: $(-1+2)+(-3+4)+\cdots+(-99+100)$ is $50$ pairs, each equal to $1$. The total is $50$.`
     },
-    second: {
+    "e-lehigh15": {
       kind: "example",
       slug: "2015-lehigh-math-contest-24",
-      title: "A second difference of weights",
-      solution: String.raw`Put $q=1/3$ and $A=\sum_{n\ge1}n^2q^{n-1}$. Subtracting $qA$ leaves the coefficient $n^2-(n-1)^2=2n-1$ at $q^{n-1}$. The tail bound above justifies both sums. Thus
+      solution: String.raw`__Reduce the weight.__ Let $r=\frac13$ and $S=\sum_{n\ge1}n^2r^{n-1}$, which converges by {{ref:decay}}. Shift and subtract:
+$$\begin{aligned}S-rS&=\sum_{n\ge1}\bigl(n^2-(n-1)^2\bigr)r^{n-1}\\&=\sum_{n\ge1}(2n-1)\,r^{n-1}.\end{aligned}$$
+No tail is left, because $n^2r^n\to0$.
 
-$$(1-q)A=\frac2{(1-q)^2}-\frac1{1-q}.$$
-
-Hence $A=(1+q)/(1-q)^3=9/2$. The first three terms already add to $10/3$, a check on the size.`,
+__The known sums.__ $\sum_{n\ge1}nr^{n-1}=\dfrac1{(1-r)^2}=\dfrac94$ and $\sum_{n\ge1}r^{n-1}=\dfrac32$, so the right side is $\dfrac92-\dfrac32=3$. Then $\dfrac23S=3$ and $S=\boxed{\dfrac92}$.`
     },
-    geometric: {
+    "e-hmmt98": {
+      kind: "example",
+      slug: "1998-hmmt-february-advanced-topics-3",
+      solution: String.raw`Let $x=\frac1{1998}$ and $S=\sum_{n\ge0}(n+1)x^n$. The terms tend to $0$ by {{ref:decay}}, so shifting leaves no tail:
+$$S-xS=\sum_{n\ge0}x^n=\frac1{1-x}.$$
+So $S=\dfrac1{(1-x)^2}=\boxed{\left(\dfrac{1998}{1997}\right)^2}$.`
+    },
+    "p-bmt17": {
+      kind: "practice",
+      slug: "2017-bmt-analysis-4",
+      answer: "6",
+      solution: String.raw`Let $S=\sum_{n\ge1}\dfrac{n^2}{2^n}$. Then
+$$\begin{aligned}S-\frac S2&=\sum_{n\ge1}\frac{n^2-(n-1)^2}{2^n}=\sum_{n\ge1}\frac{2n-1}{2^n}\\&=2\cdot2-1=3,\end{aligned}$$
+using $\sum\frac n{2^n}=2$ and $\sum\frac1{2^n}=1$. So $S=\boxed6$.`
+    },
+    "p-aime16": {
       kind: "practice",
       slug: "2016-aime-i-1",
       answer: "336",
-      solution: String.raw`Since $\lvert a\rvert<1$, the two series sum to $12/(1-a)$ and $12/(1+a)$. Their sum is $24/(1-a^2)$ and their product $144/(1-a^2)$. The sum is therefore one sixth of the product, or $336$. Either sign of $a$ gives the same result.`,
+      solution: String.raw`$S(a)=\dfrac{12}{1-a}$ and $S(-a)=\dfrac{12}{1+a}$. Their product is $\dfrac{144}{1-a^2}=2016$, so $\dfrac1{1-a^2}=14$. Their sum is $\dfrac{24}{1-a^2}=24\cdot14=\boxed{336}$. There is no need to find $a$.`
     },
-    parity: {
+    "e-own-filter": {
+      kind: "example",
+      title: "Every third binomial coefficient",
+      problem: String.raw`Evaluate $\dbinom{10}0+\dbinom{10}3+\dbinom{10}6+\dbinom{10}9$.`,
+      answer: "341",
+      solution: String.raw`__The filter.__ By {{ref:filter}} with $A(x)=(1+x)^{10}$ and $r=0$, the sum is $\dfrac{2^{10}+2\cos\frac{10\pi}3}3$.
+
+__The cosine.__ $\frac{10\pi}3=2\pi+\frac{4\pi}3$, and $\cos\frac{4\pi}3=-\frac12$. So the sum is $\dfrac{1024-1}3=\boxed{341}$.
+
+__Check.__ $1+120+210+10=341$.`
+    },
+    "c-res": {
       kind: "checkpoint",
-      q: String.raw`The sum of all coefficients of $P$ is $18$ and $P(-1)=8$. Find the sum at odd indices.`,
-      answer: "5",
-      solution: String.raw`Subtracting the second evaluation from the first counts odd coefficients twice. Thus the sum is $(18-8)/2=5$.`,
+      q: String.raw`Evaluate $\displaystyle\sum_{k\equiv1\ (\mathrm{mod}\ 3)}\binom6k$.`,
+      answer: "21",
+      solution: String.raw`The formula with $n=6$, $r=1$ gives $\dfrac{64+2\cos\frac{4\pi}3}3=\dfrac{63}3=21$. Directly, $\binom61+\binom64=6+15=21$.`
     },
-    residue: {
+    "p-own-alt": {
       kind: "practice",
-      problem: String.raw`Show that the three residue totals of $(1+x+x^2)^n$ are equal for every positive integer $n$. What happens for $n=0$?`,
-      proof: true,
-      solution: String.raw`At $\omega$ and $\omega^2$ the polynomial vanishes for $n>0$. At one it is $3^n$, so every total is $3^{n-1}$. At $n=0$ the polynomial is identically one, including at both nonreal cube roots. The totals become $1,0,0$.`,
+      title: "Alternating squares",
+      answer: "5050",
+      problem: String.raw`Evaluate $-1^2+2^2-3^2+4^2-\cdots-99^2+100^2$.`,
+      solution: String.raw`Pair neighbours: $(2j)^2-(2j-1)^2=4j-1$. The sum is $\sum_{j=1}^{50}(4j-1)=4\cdot1275-50=\boxed{5050}$. It equals $1+2+\cdots+100$, because each pair is $(2j)+(2j-1)$.`
     },
-    harmonic: {
+    "p-aime14": {
+      kind: "practice",
+      slug: "2014-aime-ii-7",
+      answer: "21",
+      solution: String.raw`__The terms.__ $\cos\pi k=(-1)^k$ and $x^2+3x+2=(x+1)(x+2)$, so $\log_{10}f(k)=(-1)^k\bigl(\log(k+1)+\log(k+2)\bigr)$, with logarithms to base $10$.
+
+__Pair neighbours.__ For $k=2j$, the pair of terms $k=2j-1$ and $k=2j$ is $\log(2j+2)-\log(2j)$: the shared $\log(2j+1)$ cancels. These pairs telescope.
+- For even $n$, the sum is $\log(n+2)-\log2=\log\dfrac{n+2}2$. It is positive, and equals $1$ when $n=18$.
+- For odd $n$, subtract the last term: $\log\dfrac{n+1}2-\log(n+1)-\log(n+2)=-\log\bigl(2(n+2)\bigr)$. Its absolute value is $1$ when $2(n+2)=10$, so $n=3$.
+
+The sum is $3+18=\boxed{21}$.`
+    },
+    "p-bmt15": {
+      kind: "practice",
+      slug: "2015-bmt-analysis-7",
+      answer: "-2^37",
+      hints: [String.raw`The signs $1,-1,1,\ldots$ on the even powers are the values of $i^{2k}$. Evaluate $(1+x)^{75}$ at $x=i$.`],
+      solution: String.raw`__The real part.__ In $(1+i)^{75}=\sum_m\binom{75}mi^m$, the even $m=2k$ give the real terms $(-1)^k\binom{75}{2k}$. So the sum is the real part of $(1+i)^{75}$.
+
+__Polar form.__ $1+i=\sqrt2\,e^{i\pi/4}$, so $(1+i)^{75}=2^{75/2}e^{75i\pi/4}$. Since $\frac{75\pi}4=18\pi+\frac{3\pi}4$, the real part is $2^{75/2}\cos\frac{3\pi}4=-2^{75/2}\cdot\frac{\sqrt2}2=\boxed{-2^{37}}$.
+
+This is the filter of Section A3.7.5 with the fourth roots of unity in place of the cube roots; Chapter A3.9 treats any number of classes.`
+    },
+    "c-hp": {
       kind: "checkpoint",
-      q: String.raw`The first and third terms of a harmonic progression are $2$ and $6$. Find the middle term.`,
-      answer: "3",
-      solution: String.raw`The middle reciprocal is $(1/2+1/6)/2=1/3$. Thus the middle term is $3$. The arithmetic mean $4$ belongs to a different progression.`,
+      q: String.raw`Three numbers are in harmonic progression. The first is $12$ and the third is $4$. What is the second?`,
+      answer: "6",
+      solution: String.raw`The reciprocals $\frac1{12},x,\frac14$ are in arithmetic progression, so $x=\frac12\left(\frac1{12}+\frac14\right)=\frac16$. The second number is $6$.`
     },
-    bound: {
+    "e-own-prod": {
+      kind: "example",
+      title: "How fast a product settles",
+      problem: String.raw`Find the least $n\ge2$ for which $\displaystyle\prod_{k=2}^n\left(1-\frac1{k^2}\right)<0.51$.`,
+      answer: "51",
+      solution: String.raw`__The partial product.__ The product telescopes to $\dfrac{n+1}{2n}=\dfrac12+\dfrac1{2n}$, as shown above.
+
+__The inequality.__ $\dfrac12+\dfrac1{2n}<\dfrac{51}{100}$ means $\dfrac1{2n}<\dfrac1{100}$, that is $n>50$. The least $n$ is $\boxed{51}$.
+
+The exact error $\frac1{2n}$ answers questions that the limit $\frac12$ alone cannot.`
+    },
+    "e-duke20": {
+      kind: "example",
+      slug: "2020-duke-math-meet-individual-6",
+      solution: String.raw`__Use the equation of $\alpha$.__ $\alpha=3+\sqrt{10}$ is a root of $t^2-6t-1=0$, so $6\alpha+1=\alpha^2$. Each factor is
+$$\begin{aligned}1+\frac{5\alpha+1}{\alpha^k+\alpha}&=\frac{\alpha^k+6\alpha+1}{\alpha^k+\alpha}=\frac{\alpha^k+\alpha^2}{\alpha^k+\alpha}\\&=\frac{\alpha\left(\alpha^{k-1}+\alpha\right)}{\alpha^k+\alpha}.\end{aligned}$$
+__Telescope.__ With $T_k=\alpha^k+\alpha$, the factor is $\dfrac{\alpha\,T_{k-1}}{T_k}$, and the product of the first $K$ factors is
+$$\frac{\alpha^KT_0}{T_K}=\frac{\alpha^K(1+\alpha)}{\alpha^K+\alpha}.$$
+Since $\alpha>1$, this tends to $1+\alpha=4+\sqrt{10}$. So $m=4$, $n=10$ and $10m+n=\boxed{50}$.`
+    },
+    "p-amc25": {
       kind: "practice",
-      problem: String.raw`For integers $N>n\ge2$ prove $0<1-\prod_{k=n+1}^N(1-1/k^2)<1/n$. Then find its limit for fixed $n$ as $N$ increases.`,
-      proof: true,
-      solution: String.raw`The two chains give $n(N+1)/[(n+1)N]$. Subtracting from one leaves $(N-n)/[(n+1)N]$, positive and strictly below $1/(n+1)$. It approaches $1/(n+1)$ as $N$ increases. The general estimate by a sum was enough for the bound but did not identify the limit.`,
+      slug: "2025-amc-10a-18",
+      answer: "B",
+      solution: String.raw`Each factor $kx^2-4x-3$ has discriminant $16+12k>0$, so it has two real roots, and none is $0$. By Vieta's formulas the reciprocals of its roots add to $\dfrac{\text{sum}}{\text{product}}=\dfrac{4/k}{-3/k}=-\dfrac43$, whatever $k$ is. The $4050$ reciprocals add to $2025\cdot\left(-\frac43\right)=-2700$, so the harmonic mean is $\dfrac{4050}{-2700}=-\dfrac32$, choice $\boxed{\text{(B)}}$.`
     },
-    weighted: {
+    "p-lehigh07": {
       kind: "practice",
-      problem: String.raw`Find a closed form for $\prod_{k=2}^n(1-1/k^2)^k$ and its limit. Why does the unweighted product have a different limit?`,
-      proof: true,
-      hints: ["Count the exponent on each interior integer first.", "How can the binomial theorem give a uniform bound?"],
-      solution: String.raw`Separate $(k-1)^k(k+1)^k/k^{2k}$. At interior $j$ the exponent is $(j-1)+(j+1)-2j=0$. At $2$ the missing $k=1$ term leaves exponent $-1$, and at $n,n+1$ the exponents are $-n-1,n$. Thus the product is $(1+1/n)^n/(2n)$, also correct at $n=2$ by substitution. Its numerator is at most $\sum_{j=0}^n1/j!<3$ by the binomial theorem and $j!\ge2^{j-1}$ for $j\ge1$. The limit is zero. Without the weights there is no residual factor $1/n$ outside the bounded power.`,
+      slug: "2007-lehigh-math-contest-23",
+      answer: "52/21",
+      hints: [String.raw`Track the fraction of the strip behind the ant. Stretching does not change it.`],
+      solution: String.raw`__Fractions.__ During minute $j$ the strip is $80+40(j-1)=40(j+1)$ cm long, so the ant covers the fraction $\dfrac{42}{40(j+1)}=\dfrac{21}{20}\cdot\dfrac1{j+1}$ of it. Stretching keeps the fraction already covered.
+
+__Add.__ After two minutes the fraction is $\dfrac{21}{20}\left(\dfrac12+\dfrac13\right)=\dfrac78$. A third full minute would add $\dfrac{21}{20}\cdot\dfrac14>\dfrac18$, so the ant finishes during minute $3$. The strip is then $160$ cm long and the ant needs $\frac18\cdot160=20$ cm, which takes $\frac{20}{42}=\frac{10}{21}$ minute. The total is $2+\frac{10}{21}=\boxed{\dfrac{52}{21}}$ minutes.
+
+The fractions are a harmonic series, so the ant would reach the end of any strip stretched this way, however slowly it walked.`
     },
-    recover: {
+    "p-ahsme71": {
       kind: "practice",
-      problem: String.raw`For $a_n=\sum_{j=0}^n\binom nj b_j$, suppose $a_j=0$ except at $j=3$, where $a_3=1$. Find $b_n$ and check by substituting it back.`,
-      proof: true,
-      solution: String.raw`Inversion gives zero for $n<3$ and $(-1)^{n-3}\binom n3$ otherwise. Substitution leaves $\binom n3\sum_{k=3}^n(-1)^{k-3}\binom{n-3}{k-3}$. This equals one for $n=3$ and vanishes for $n>3$, as required.`,
+      slug: "1971-ahsme-32",
+      answer: "A",
+      solution: String.raw`Let $x=2^{-1/32}$, so the factors are $1+x,1+x^2,1+x^4,1+x^8,1+x^{16}$. Multiplying by $1-x$ collapses the product step by step: $(1-x)(1+x)=1-x^2$, then $(1-x^2)(1+x^2)=1-x^4$, and so on to $1-x^{32}=1-\frac12=\frac12$. So $s=\dfrac12\left(1-2^{-1/32}\right)^{-1}$, choice $\boxed{\text{(A)}}$.`
     },
+    "p-duke22": {
+      kind: "practice",
+      slug: "2022-duke-math-meet-individual-3",
+      answer: "1",
+      solution: String.raw`Let $x=2022$. Multiply the numerator by $x-1$: the product collapses as in the previous problem, to $x^{2^{2023}}-1$, since the exponents in the numerator run $2^0,2^1,\ldots,2^{2022}$. The denominator is a geometric sum, equal to $\dfrac{x^{2^{2023}}-1}{x-1}$. So the numerator and denominator are equal, and the value is $\boxed1$.`
+    },
+    "p-hmmt01": {
+      kind: "practice",
+      slug: "2001-hmmt-february-algebra-2",
+      answer: "1/(1-x)",
+      variable: "x",
+      solution: String.raw`The partial product times $1-x$ is $1-x^{2^{n+1}}$, which tends to $1$ because $\lvert x\rvert<1$. So the product is $\boxed{\dfrac1{1-x}}$. Expanded, this says every positive integer has exactly one binary expansion: each power $x^m$ appears once in the product.`
+    },
+    "p-amc26": {
+      kind: "practice",
+      slug: "2026-amc-12a-23",
+      answer: "D",
+      solution: String.raw`__The product.__ As in the previous problem, the product equals $\dfrac1{1-x}$, since $0<x<1$.
+
+__Clear the denominator.__ We need $ax^2+bx+c$ with $(1-x)(ax^2+bx+c)=1$. Expanding and replacing $x^3$ by $1-x^2$:
+$$\begin{aligned}&(1-x)(ax^2+bx+c)\\&\quad=c+(b-c)x+(a-b)x^2-a(1-x^2)\\&\quad=(c-a)+(b-c)x+(2a-b)x^2.\end{aligned}$$
+So $c-a=1$, $b=c$ and $2a=b$, giving $a=1$, $b=c=2$. Check: $(1-x)(x^2+2x+2)=2-x^2-x^3=2-1=1$. The answer is $a+b+c=5$, choice $\boxed{\text{(D)}}$. The integers are unique because $x^3+x^2-1$ has no rational root, so $1$, $x$, $x^2$ are independent over the rationals.`
+    },
+    "r-own-tele": {
+      kind: "practice",
+      title: "A first telescoping sum",
+      answer: "99/100",
+      problem: String.raw`Evaluate $\dfrac1{1\cdot2}+\dfrac1{2\cdot3}+\cdots+\dfrac1{99\cdot100}$.`,
+      solution: String.raw`$\dfrac1{k(k+1)}=\dfrac1k-\dfrac1{k+1}$, so the sum is $1-\dfrac1{100}=\boxed{\dfrac{99}{100}}$.`
+    },
+    "r-own-binom": {
+      kind: "practice",
+      title: "Summing a column of Pascal's triangle",
+      answer: "1330",
+      problem: String.raw`Evaluate $\dbinom22+\dbinom32+\dbinom42+\cdots+\dbinom{20}2$.`,
+      solution: String.raw`By Pascal's rule $\binom j2=\binom{j+1}3-\binom j3$, and the sum telescopes to $\binom{21}3-\binom23=\binom{21}3=\boxed{1330}$.`
+    },
+    "r-own-geo": {
+      kind: "practice",
+      title: "Weights against halves",
+      answer: "2",
+      problem: String.raw`Evaluate $\displaystyle\sum_{n=1}^\infty\frac n{2^n}$.`,
+      solution: String.raw`With $S$ the sum, $S-\frac S2=\sum_{n\ge1}\frac1{2^n}=1$, and no tail is left because $\frac n{2^n}\to0$ ({{ref:decay}}). So $S=\boxed2$.`
+    },
+    "r-hmmt00": {
+      kind: "practice",
+      slug: "2000-hmmt-february-advanced-topics-3",
+      answer: "3/4",
+      solution: String.raw`$\dfrac1{n(n+2)}=\dfrac12\left(\dfrac1n-\dfrac1{n+2}\right)$. With a gap of two, the terms $\frac11$ and $\frac12$ survive at the start, so the sum is $\dfrac12\left(1+\dfrac12\right)=\boxed{\dfrac34}$.`
+    },
+    "r-ahsme92": {
+      kind: "practice",
+      slug: "1992-ahsme-21",
+      answer: "A",
+      solution: String.raw`The running totals of the new sequence are $1$, then $1+S_1,1+S_2,\ldots,1+S_{99}$. Their sum is $100+(S_1+\cdots+S_{99})=100+99\cdot1000=99100$, and the Cesàro sum is $991$, choice $\boxed{\text{(A)}}$.`
+    },
+    "h-smt22": {
+      kind: "practice",
+      slug: "2022-smt-general-23",
+      answer: "1",
+      hints: [String.raw`Write $\dfrac1{24691-2j}=1-\dfrac{24690-2j}{24691-2j}$.`, String.raw`Let $P_j$ be the product in the $j$th term. Compare $P_{j+1}$ with $P_j$.`],
+      solution: String.raw`__A difference of products.__ Let $P_j=\displaystyle\prod_{k=1}^{j-1}\frac{24690-2k}{24691-2k}$, so $P_1=1$ and $P_{j+1}=P_j\cdot\dfrac{24690-2j}{24691-2j}$. Since $\dfrac1{24691-2j}=1-\dfrac{24690-2j}{24691-2j}$, the $j$th term is $P_j-P_{j+1}$.
+
+__Telescope.__ The sum is $P_1-P_{12346}$. The product $P_{12346}$ contains the factor with $k=12345$, whose numerator is $24690-24690=0$. So the sum is $\boxed1$.`
+    },
+    "h-amc15": {
+      kind: "practice",
+      slug: "2015-amc-12b-25",
+      answer: "B",
+      hints: [String.raw`Place the bee in the complex plane. With $w=e^{i\pi/6}$, the $j$th flight is $(j+1)w^j$.`, String.raw`Shift and subtract: compute $(1-w)S$, and use $w^{12}=1$.`],
+      solution: String.raw`__Complex numbers.__ With $w=e^{i\pi/6}$, the bee's flights are $1,2w,3w^2,\ldots$, so $P_{2015}$ is
+$$S=\sum_{j=0}^{2014}(j+1)w^j$$
+({{ref:fig:amc15}}).
+
+__Shift and subtract.__ As in Section A3.7.4, $(1-w)S=\left(1+w+\cdots+w^{2014}\right)-2015w^{2015}$. Since $w^{12}=1$ and $2015=12\cdot167+11$, $w^{2015}=w^{-1}$. The geometric sum is $\dfrac{1-w^{-1}}{1-w}=-w^{-1}$. So $(1-w)S=-2016\,w^{-1}$ and
+$$\lvert S\rvert=\frac{2016}{\lvert1-w\rvert}.$$
+__The distance.__ $\lvert1-w\rvert=2\sin15^\circ=\dfrac{\sqrt6-\sqrt2}2$, so $\lvert S\rvert=\dfrac{4032}{\sqrt6-\sqrt2}=1008\sqrt6+1008\sqrt2$. Then $a+b+c+d=1008+6+1008+2=2024$, choice $\boxed{\text{(B)}}$.
+
+{{fig:amc15}}`
+    },
+    "h-bmt17": {
+      kind: "practice",
+      slug: "2017-bmt-analysis-10",
+      answer: "-1/2017",
+      hints: [String.raw`Write $H_n=\sum_{k\le n}\frac1k$ and reverse the order: for fixed $k$, sum $(-1)^n\binom Nn$ over $n\ge k$.`, String.raw`Pascal's rule gives $\sum_{n=0}^m(-1)^n\binom Nn=(-1)^m\binom{N-1}m$.`],
+      solution: String.raw`__Reverse the order.__ Let $N=2017$. Then
+$$\sum_{n=1}^N\binom Nn(-1)^nH_n=\sum_{k=1}^N\frac1k\sum_{n=k}^N(-1)^n\binom Nn.$$
+__The inner sum.__ Writing $\binom Nn=\binom{N-1}n+\binom{N-1}{n-1}$ makes the partial alternating sum telescope: $\sum_{n=0}^m(-1)^n\binom Nn=(-1)^m\binom{N-1}m$. The full sum is $(1-1)^N=0$, so
+$$\begin{aligned}\sum_{n=k}^N(-1)^n\binom Nn&=-(-1)^{k-1}\binom{N-1}{k-1}\\&=(-1)^k\binom{N-1}{k-1}.\end{aligned}$$
+__The outer sum.__ Since $\dfrac1k\dbinom{N-1}{k-1}=\dfrac1N\dbinom Nk$,
+$$\sum_{k=1}^N\frac{(-1)^k}N\binom Nk=\frac1N\bigl((1-1)^N-1\bigr)=-\frac1N.$$
+The answer is $\boxed{-\dfrac1{2017}}$.`
+    },
+    "h-pumac16": {
+      kind: "practice",
+      slug: "2016-pumac-division-a-algebra-8",
+      answer: "4033",
+      hints: [String.raw`Write $m=2^a3^b$, so the denominator is $1-x^{6m}$. Expand each term as a geometric series for $\lvert x\rvert<1$.`, String.raw`Every positive integer is $m\,t$ in exactly one way with $m=2^a3^b$ and $t$ prime to $6$.`],
+      solution: String.raw`__Expand.__ Let $m=2^a3^b$; then $2^{a+1}3^{b+1}=6m$. For $\lvert x\rvert<1$,
+$$\begin{gathered}\frac{x^m}{1-x^{6m}}=\sum_{t\equiv1\ (\mathrm{mod}\ 6)}x^{mt},\\\frac{x^{-m}}{1-x^{-6m}}=-\frac{x^{5m}}{1-x^{6m}}=-\sum_{t\equiv5\ (\mathrm{mod}\ 6)}x^{mt}.\end{gathered}$$
+__Regroup.__ So $f(x)-f\left(\frac1x\right)=\sum x^{mt}$ over all $m=2^a3^b$ and all $t\ge1$ prime to $6$. Every positive integer $N$ arises exactly once, with $m$ the part of $N$ made of $2$s and $3$s. Hence
+$$f(x)-f\left(\tfrac1x\right)=\sum_{N\ge1}x^N=\frac x{1-x}\qquad(\lvert x\rvert<1).$$
+__Solve.__ If $\lvert y\rvert<1$, then $\dfrac y{1-y}=2016$ gives $y=\dfrac{2016}{2017}$. If $\lvert y\rvert>1$, swap the roles of $y$ and $\frac1y$: the difference is $-\dfrac{1/y}{1-1/y}=\dfrac1{1-y}$, and $\dfrac1{1-y}=2016$ gives $y=\dfrac{2015}{2016}$, which is not larger than $1$ in absolute value. So $y=\dfrac{2016}{2017}$ and $p+q=\boxed{4033}$.`
+    },
+    "h-hmmt19": {
+      kind: "practice",
+      slug: "2019-hmmt-february-algebra-and-number-theory-7",
+      answer: "1/54",
+      hints: [String.raw`The factor $\dfrac1{4^{a+b+c}(a+b)(b+c)(c+a)}$ does not change when $a$, $b$, $c$ are permuted. Average the numerator over all six orders.`],
+      solution: String.raw`__Symmetrize.__ The terms are positive, and renaming the variables does not change the sum. So the numerator $ab(3a+c)=3a^2b+abc$ may be replaced by its average over the six orders of $(a,b,c)$. The term $3a^2b$ averages to $\frac12\sum_{\text{sym}}a^2b$, where $\sum_{\text{sym}}a^2b$ is the sum of the six products $a^2b,a^2c,b^2a,b^2c,c^2a,c^2b$; and $abc$ stays $abc$.
+
+__Factor.__ $(a+b)(b+c)(c+a)=\sum_{\text{sym}}a^2b+2abc$, so the averaged numerator is exactly $\frac12(a+b)(b+c)(c+a)$. The sum becomes
+$$\frac12\sum_{a,b,c\ge1}\frac1{4^{a+b+c}}=\frac12\left(\frac13\right)^3=\boxed{\dfrac1{54}}.$$`
+    }
   },
-  review: {
-    title: "Review Problems",
-    items: ["r2", "r4", "r5", "r6", "r7", "r8", "r9", "r10", "r11", "r12", "h1", "h4", "m1", "m2"],
-  },
-  challenge: {
-    title: "Challenge Problems",
-    items: ["h2", "h3", "divisor", "weighted", "h5"],
-  },
+  review: { title: "Review Problems", items: ["r-own-tele", "r-own-binom", "r-own-geo", "r-hmmt00", "r-ahsme92"] },
+  challenge: { title: "Challenge Problems", items: ["h-smt22", "h-amc15", "h-bmt17", "h-pumac16", "h-hmmt19"] }
 };

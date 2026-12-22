@@ -1,652 +1,867 @@
-// A3.4 · Advanced Inequalities and Constrained Optimization — see curriculum/packets/A3.4.md
+// New curriculum, Algebra III, Chapter A3.4: Advanced Inequalities and Constrained Optimization
+// (algebra-3/A3.4). Written to curriculum/AUTHORING-STANDARD.md from curriculum/packets/A3.4.md.
+// Every number is checked by tools/curriculum/verify/a3_04.py; figures by tools/curriculum/figures/a3_04.py.
 window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
 window.MATH_CURRICULUM["algebra-3/A3.4"] = {
   title: "Advanced Inequalities and Constrained Optimization",
-  opening: { body: String.raw`Three nonnegative numbers add to $6$ and their squares add to $14$. How large can their product be?
+  opening: { body: String.raw`Three nonnegative numbers add to $6$, and their squares add to $14$. How large can their product be?
 
-The triple $1,2,3$ gives $6$. AM–GM gives an upper bound of $8$. To attain it we would need $2,2,2$, whose squares add to $12$. Even a perfectly correct inequality can leave us with a poor estimate.
+The triple $1,2,3$ satisfies both conditions and has product $6$. The AM–GM inequality says the product is at most $\left(\frac63\right)^3=8$, with equality only for $2,2,2$. But the squares of $2,2,2$ add to $12$, not $14$, so the bound $8$ is never reached. A correct inequality can still give the wrong answer, because its equality case is not allowed.
 
-Try improving the product by moving the two smaller entries closer together. If the third entry stays fixed, we have prescribed the sum and the sum of squares of the other two.
+{{item:c-open}}
 
-{{item:c1}}
+A natural way to improve $1,2,3$ is to move two of the entries while holding the third fixed.
 
-It follows that their product is fixed too. Those two entries can only exchange places. A successful change must move all three at once. In A3.2 we could recover the three entries once we knew the product. This time we shall turn that calculation around. Which products give a cubic with three nonnegative real roots?
+{{item:c-open2}}
 
-Keep a second problem in mind. If the product is $r$, what is the largest possible $r(12-r)$ under exactly the same constraints? The two questions have surprisingly different equality cases.
+So no pair of entries can be moved on its own: a better triple must change all three at once. Chapter A3.2 recovered a triple from its sum, its sum of products and its product, as the roots of $X^3-6X^2+11X-r$. Here the question runs the other way: for which values of $r$ does this cubic have three nonnegative real roots? Section A3.4.4 answers it, and the largest product turns out to be $6+\frac{2\sqrt3}9$, at a triple with two equal entries.
 
-### What you need
+Keep a second question in mind. Under the same two conditions, how large can $r(12-r)$ be? Its answer, $36$, is attained at $1,2,3$, where no two entries are equal. Many solutions of symmetric problems begin "suppose two of the variables are equal". This chapter asks when that step is justified.
 
-Equality in weighted means (A2.12.3), ordering (A2.12.4), multiplicity (A3.3.2) and real reconstruction (A3.2.1).` },
+The chapter builds on the classical inequalities of Algebra II (A2.11 and A2.12), on multiplicity (A3.3.2) and on reconstructing a triple (A3.2.1). Section A3.4.1 chooses a bound by its equality case. Section A3.4.2 builds supporting lines and uses them to prove the power-mean inequality. Section A3.4.3 compares weighted sums by summation by parts. Sections A3.4.4 and A3.4.5 find the exact range of a symmetric quantity and decide where an objective is largest on it. Section A3.4.6 optimizes over integers, and Section A3.4.7 proves Schur's inequality and tests the two-equal reduction.` },
   sections: {
-    "A3.4.1": { body: String.raw`For $x+y=10$, $x,y\ge0$, a guess of $25$ for the largest product leaves $25-x(10-x)=(x-5)^2$. Why a square? The gap is nonnegative on both sides of an interior zero. A3.3.2 forces even multiplicity unless the gap vanishes identically.
+    "A3.4.1": { body: String.raw`### Equality first
 
-__Find the bound from the contact.__ Pretend we do not know the maximum $M$. At an interior maximum $a$, the quadratic $M-x(10-x)$ must have a double root. It is monic, so it must be $(x-a)^2$. Comparing coefficients forces $2a=10$ and $M=a^2=25$. Now read the identity in reverse. The square is nonnegative everywhere and vanishes at a permitted point. These checks turn the guess into a proof.
+Two numbers $x$ and $y$ are nonnegative with $x+y=10$. Guess that the largest product is $25$. The gap between the guess and the product is
+$$25-x(10-x)=(x-5)^2.$$
+A square is nonnegative, so the guess is a bound, and it is attained at $x=5$, so it is the maximum. Why should the gap be a square? Because the maximum is at an interior point, and a polynomial that stays on one side of zero near a root must have a root of even multiplicity there.
 
-{{item:cap}}
+:::theorem contact | Contact at an interior maximum | contact principle
+Let $g$ be a polynomial, and suppose that on an interval $I$ it is largest at a point $a$ that is not an endpoint of $I$, with largest value $M$. Then $a$ is a root of even multiplicity of $M-g$. At an endpoint of $I$ this can fail: the root may be simple.
+:::
 
-{{item:e1}}
+__Proof.__ The polynomial $M-g$ is at least $0$ on $I$ and vanishes at $a$. If $a$ had odd multiplicity, $M-g$ would change sign at $a$ (A3.3.2), so it would be negative at points of $I$ just to one side of $a$. Both sides of $a$ contain points of $I$, because $a$ is not an endpoint. So the multiplicity is even. At an endpoint only one side is in $I$, so a sign change there does no harm.
 
-At $3$ the gap has a simple root because we use only one side of it. A candidate can also be missing altogether. For $0<x<3$ the same $21$ is the least upper bound, since $21-xy=(3-x)(7-x)$ can be made smaller than any positive number by choosing $3-x$ sufficiently small.
+The theorem turns into a method. If you do not know $M$, write the gap $M-g$ with an unknown double root $(x-a)^2$ and compare coefficients: for $x(10-x)$, the gap $M-10x+x^2$ is monic, so it must be $(x-a)^2$, which forces $2a=10$ and $M=a^2=25$. Then read the identity backwards: the factored gap is nonnegative on $I$ and vanishes at a point of $I$. That second reading is the proof. The first was only a search.
 
-{{item:e2}}
+{{item:c-cap}}
 
-A choice of method begins with the equality conditions. When two estimates are to be added, write down what would make each exact. If their requirements conflict, one estimate may have to be weakened at one point to get a better sum.
+With the extra condition $x\le3$, the gap from $21$ is $(3-x)(7-x)$. It vanishes at $x=3$ with multiplicity one, which is allowed because $3$ is an endpoint. On the open condition $0<x<3$ the number $21$ is still the least upper bound, because the gap $(3-x)(7-x)$ can be made as small as we like, but it is no longer attained: there is no maximum.
 
-{{item:absolute}}
+{{item:e-hmmt03}}
+
+### Choosing a bound by its equality case
+
+When a solution combines several inequalities, each one has its own equality case, and the combined bound is attained only if all of them hold at the same point. So write down the equality conditions before carrying out the estimate. If they cannot hold together, the bound is not sharp, and one of the steps must be replaced.
+
+{{item:e-mbmt}}
+
+{{item:p-own-cube}}
 
 ### Practice
 
-{{item:p1}}
+{{item:p-amc24}}
 
-{{item:p2}}
+{{item:p-ahsme93}}
 
-{{item:support}}` },
-    "A3.4.2": { body: String.raw`Which line touches $x^3$ at $a>0$ and stays below it for nonnegative $x$? Write the difference as $(x-a)^2(x+b)$. The missing square term forces $b=2a$, giving
+{{item:p-amc11}}
 
+{{item:p-pumac09}}` },
+    "A3.4.2": { body: String.raw`### A line that touches a cubic
+
+Which line $y=mx+k$ touches the graph of $x^3$ at $x=a$, where $a>0$, and stays below it for $x\ge0$? The difference $x^3-mx-k$ must have a double root at $a$, so it is $(x-a)^2(x+b)$ for some $b$. Its $x^2$ coefficient is $0$, which forces $b=2a$. Multiplying out:
+
+:::theorem support | The supporting line of a cube | tangent-line bound
+For every real $a$,
 $$x^3-3a^2x+2a^3=(x-a)^2(x+2a).$$
+So $x^3\ge3a^2x-2a^3$ for all $x\ge-2a$, with equality only at $x=a$ (and at $x=-2a$).
+:::
 
-The bound works exactly for $x\ge-2a$. See {{ref:fig:support}}.
+The proof is the multiplication; {{ref:fig:support}} shows the case $a=1$. The line can also be found by division: dividing $x^3$ by $(x-a)^2$ leaves the remainder $3a^2x-2a^3$, and that remainder is the only line with double contact at $a$.
 
 {{fig:support}}
 
-__Where did the line come from?__ To make $x^3-(mx+k)$ vanish twice at $a$, divide $x^3$ by $(x-a)^2$. The quotient is $x+2a$ and the remainder is $3a^2x-2a^3$. No other line has the required double contact. Its value can now be added over several variables because it is linear in the measured quantity.
+The value of a supporting line is that it is linear. If several variables satisfy a linear condition, the supporting lines can be added, and the variables disappear from the right side.
 
-{{item:zero}}
+{{item:e-cube}}
 
-{{item:e3}}
+{{item:c-sign}}
 
-{{item:e4}}
+The same idea works when the constraint is on squares rather than on the variables: choose a supporting curve that is linear in the constrained quantity.
 
-__From a cube to any power.__ A2.12.3 compares an order with twice that order. Repeating the argument takes us from $2$ to $4$ to $8$, but it skips $3$. To compare orders $2$ and $3$ directly, notice that $x^3=(x^2)^{3/2}$. The natural variable for a supporting line is $x^2$. We can also place the contact at $1$ by changing units.
+{{item:e-sq}}
 
-:::theorem means | Power means of positive orders | power mean
-For nonnegative $x_i$ and positive weights summing to one let $M_p=(\sum w_i x_i^p)^{1/p}$. If $0<p<q$, then $M_p\le M_q$, with equality exactly for equal entries.
+### Weighted sums
+
+When the constraint has weights, the supporting lines must have matching slopes. For $x+y=8$ and the target $x^3+4y^3$, a support for $x^3$ at $a$ has slope $3a^2$, and a support for $4y^3$ at $b$ has slope $12b^2$. The sum of the two lines depends only on $x+y$ exactly when the slopes agree, $a=2b$. Together with $a+b=8$ this picks the contact points. The weighted AM–GM inequality (A2.12.3) works the same way: its equality case says that the weighted terms are equal, and the weights are chosen to make that possible.
+
+{{item:e-chmmc10}}
+
+### The power-mean inequality
+
+For nonnegative numbers $x_1,\dots,x_n$, positive weights $w_i$ with $w_1+\dots+w_n=1$ and $p>0$, the __power mean__ of order $p$ is
+$$M_p=\left(w_1x_1^p+\dots+w_nx_n^p\right)^{1/p}.$$
+Algebra II compared $M_p$ with $M_{2p}$ (A2.12.3). Repeating that comparison goes from $1$ to $2$ to $4$, but never reaches $3$. A supporting line does every pair of orders at once.
+
+:::theorem bernoulli | A supporting line for a power | Bernoulli's inequality
+Let $r>1$ be rational. Then $t^r\ge1+r(t-1)$ for every $t\ge0$, with equality only at $t=1$.
 :::
 
-__Proof.__ Put $r=q/p>1$. For rational $r$ weighted AM–GM on $t^r,1$ with weights $1/r,1-1/r$ gives $t^r\ge1+r(t-1)$ for $t\ge0$. For real $r$ take rational orders tending to $r$, using continuity of real powers for $t>0$ (at zero the bound is immediate). Strictness survives for $t\ne1$ by first choosing rational $1<s<r$. With $u=t^{r/s}$, the strict bound $u^s>1+s(u-1)$ and the weak bound $u\ge1+(r/s)(t-1)$ suffice.
+__Proof.__ Write $r=\frac mn$ with $m>n\ge1$. The AM–GM inequality for the $m$ numbers made of $n$ copies of $t^r$ and $m-n$ copies of $1$ gives
+$$\frac{n\,t^r+(m-n)}m\ge\left(t^{rn}\right)^{1/m}=t.$$
+Multiplying by $\frac mn=r$ gives $t^r+r-1\ge rt$, which is the claim. Equality in AM–GM needs all $m$ numbers equal, so $t^r=1$ and $t=1$.
 
-Unless all entries vanish, set $t_i=(x_i/M_p)^p$. Their weighted average is one. Summing the supporting bounds gives $\sum w_it_i^r\ge1$, as required. $\square$
+:::theorem means | Power means | power-mean inequality
+If $0<p<q$ with $\frac qp$ rational, then $M_p\le M_q$, with equality exactly when all the $x_i$ are equal.
+:::
 
-__Read the last step explicitly.__ The weighted sum of $1+r(t_i-1)$ is $1+r(1-1)=1$. The left side sums to $(M_q/M_p)^q$. Since each weight is positive, equality requires every $t_i=1$. Zero entries cause no difficulty unless all vanish, in which case both means are zero without division.
+__Proof.__ If every $x_i$ is $0$, both means are $0$. Otherwise $M_p>0$; put $t_i=\left(\frac{x_i}{M_p}\right)^p$ and $r=\frac qp>1$. The weighted average of the $t_i$ is $\frac{M_p^p}{M_p^p}=1$. By {{ref:bernoulli}}, $t_i^r\ge1+r(t_i-1)$; multiplying by $w_i$ and adding,
+$$\sum w_it_i^r\ge1+r(1-1)=1.$$
+The left side is $\frac{\sum w_ix_i^q}{M_p^q}=\left(\frac{M_q}{M_p}\right)^q$, so $M_q\ge M_p$. Equality needs every $t_i=1$, that is, every $x_i=M_p$.
 
-{{item:meansuse}}
+The theorem also holds when $\frac qp$ is irrational, by approximating with rational orders, but contest problems use rational orders, and nothing later in the book needs more.
 
 ### Practice
 
-{{item:p3}}
+{{item:p-utah14}}
 
-{{item:p4}}` },
-    "A3.4.3": { body: String.raw`An interchange proves rearrangement by comparing two orders of the same list. But $(5,2,2)$ and $(4,3,2)$ have different entries. Which earns the larger total against weights $w_1\ge w_2\ge w_3$? Subtracting gives $w_1-w_2$. The first list moved one unit to a position of at least equal weight.
+{{item:p-own-mix}}
 
-{{item:prefix}}
+{{item:p-own-mean}}` },
+    "A3.4.3": { body: String.raw`### Comparing two lists against the same weights
 
-__A running balance.__ Let $D_0=0$ and $D_j=\sum_{i=1}^j(a_i-b_i)$. Then $a_i-b_i=D_i-D_{i-1}$. For three terms the weighted sum of the differences becomes
-$$w_1D_1+w_2(D_2-D_1)+w_3(D_3-D_2).$$
-Each balance except the last appears twice. Collecting its two coefficients gives the general identity called __summation by parts__.
+The rearrangement inequality (A2.12.4) compares two orders of one list. Here is a comparison it cannot make. The lists $(5,2,2)$ and $(4,3,2)$ have the same total. Against weights $w_1\ge w_2\ge w_3$, which earns more? The difference is
+$$(5-4)w_1+(2-3)w_2+(2-2)w_3=w_1-w_2\ge0.$$
+The first list moved one unit from the second place to the first, where the weight is at least as large. To see this in general, keep a running balance.
 
-:::theorem parts | Comparing initial sums | summation by parts
-$$\begin{aligned}\sum_{i=1}^n w_i(a_i-b_i)&=w_nD_n\\&+\sum_{i=1}^{n-1}(w_i-w_{i+1})D_i.\end{aligned}$$
-For equal totals and nonincreasing weights, nonnegative initial balances imply that the first list earns at least as much. Equality requires and suffices that $D_i=0$ at every strict drop in weight.
+:::theorem parts | Summation by parts | Abel summation
+For numbers $w_i$, $a_i$, $b_i$ ($1\le i\le n$), let $D_0=0$ and $D_j=\sum_{i=1}^j(a_i-b_i)$. Then
+$$\begin{aligned}\sum_{i=1}^nw_i(a_i-b_i)&=w_nD_n\\&\quad+\sum_{i=1}^{n-1}(w_i-w_{i+1})D_i.\end{aligned}$$
+Consequently, if $w_1\ge w_2\ge\dots\ge w_n$, the totals are equal ($D_n=0$) and every running balance $D_1,\dots,D_{n-1}$ is at least $0$, then $\sum w_ia_i\ge\sum w_ib_i$. Equality holds exactly when $D_i=0$ at every $i$ with $w_i>w_{i+1}$.
 :::
 
-Indeed $D_n=0$ and each remaining term is nonnegative. Only the places with a positive coefficient matter for equality.
+__Proof.__ Replace $a_i-b_i$ by $D_i-D_{i-1}$:
+$$\sum_{i=1}^nw_i(D_i-D_{i-1})=\sum_{i=1}^nw_iD_i-\sum_{i=1}^{n-1}w_{i+1}D_i,$$
+using $D_0=0$ in the second sum. Collecting the coefficient of each $D_i$ gives the identity. Under the hypotheses, $w_nD_n=0$ and each $(w_i-w_{i+1})D_i$ is a product of two nonnegative numbers; the sum is $0$ exactly when each such product is $0$.
 
-{{item:e5}}
+Two classical inequalities follow at once. If $a$ lists numbers in decreasing order and $b$ is any rearrangement of them, the first $j$ entries of $a$ are the $j$ largest, so every $D_j\ge0$: that is the rearrangement inequality. If $b$ is the constant list of the mean of $a$, then $D_j\ge0$ says that the average of the first $j$ entries is at least the overall average, which holds for a decreasing list; the result $\sum w_ia_i\ge\frac1n\sum a_i\sum w_i$ is __Chebyshev's inequality__ for two lists ordered the same way.
 
-{{item:e6}}
+{{item:c-dot}}
 
-Is the initial-sum condition necessary if we want to win against __every__ decreasing list of weights? A single failed balance $D_k<0$ suggests a witness. Give the first $k$ places weight one and all remaining places zero. The difference is exactly $D_k$. If the weights must strictly decrease, add sufficiently small decreasing perturbations. The negative difference persists.
+The condition on the running balances is also necessary. If some $D_k<0$, give the first $k$ places weight $1$ and the others weight $0$: the difference of the weighted sums is $D_k<0$. So a list beats another against every decreasing set of weights exactly when all its running balances are nonnegative.
+
+### Ordering as a tool
+
+Often the useful step is only to sort the unknowns. Once $x_1\le x_2\le\dots\le x_n$, each $x_k$ is at least the average of $x_1,\dots,x_k$ and at most the average of $x_k,\dots,x_n$, and these averages are often controlled by the constraints.
+
+{{item:e-aime22}}
+
+{{item:p-own-order}}
 
 ### Practice
 
-{{item:p5}}
+{{item:p-hmmt00}}
 
-{{item:p6}}
+{{item:p-ahsme72}}
 
-{{item:median}}
+{{item:p-umd06}}` },
+    "A3.4.4": { body: String.raw`### Three numbers with a given sum and sum of products
 
-{{item:order}}` },
-    "A3.4.4": { body: String.raw`Return to the triple. Its cubic is $X^3-6X^2+11X-r$ with $r$ the product. Which $r$ give three real roots? First shift a general monic real cubic to remove its square term by subtracting the mean of its roots. Call the new polynomial $z^3+pz+q$.
+Return to the opening. Nonnegative numbers with sum $s$ and sum of products $P$ are the roots of
+$$X^3-sX^2+PX-r,$$
+where $r$ is their product (A3.2.1). Changing $r$ moves the graph of this cubic up and down without changing its shape. For which $r$ does it cross the axis three times, counting a touch as two? First remove the $X^2$ term. Put $X=z+\frac s3$; expanding,
+$$\begin{gathered}X^3-sX^2+PX-r=z^3+pz+q,\\ p=P-\frac{s^2}3,\qquad q=\frac{sP}3-\frac{2s^3}{27}-r.\end{gathered}$$
+So $p$ does not depend on $r$, and $q$ falls by exactly as much as $r$ rises.
 
-:::theorem disc | Cubic discriminant | discriminant of a cubic
-For roots $a,b,c$, the squared product of their differences is $\Delta=-4p^3-27q^2$. All three are real exactly when $\Delta\ge0$.
+:::theorem disc | The discriminant of a cubic | discriminant
+Let $z^3+pz+q$ have real coefficients and roots $z_1$, $z_2$, $z_3$. Then
+$$\Delta=\left[(z_1-z_2)(z_2-z_3)(z_3-z_1)\right]^2=-4p^3-27q^2,$$
+and all three roots are real exactly when $\Delta\ge0$.
 :::
 
-__Proof.__ Write $a=u,b=v,c=-u-v$. Then $p=-u^2-uv-v^2$, $q=uv(u+v)$. Multiplying $(u-v)^2(2u+v)^2(u+2v)^2$ gives $4(u^2+uv+v^2)^3-27u^2v^2(u+v)^2$.
+__Proof.__ __The formula.__ The roots add to $0$, so write them $u$, $v$, $-u-v$. Then $p=uv-(u+v)^2=-(u^2+uv+v^2)$ and $q=uv(u+v)$, while the three differences are $u-v$, $u+2v$ and $-(2u+v)$. Multiplying out,
+$$\begin{aligned}&(u-v)^2(2u+v)^2(u+2v)^2\\&\quad=4\left(u^2+uv+v^2\right)^3-27u^2v^2(u+v)^2,\end{aligned}$$
+which is $-4p^3-27q^2$.
 
-By A2.13.6 and conjugate pairing, a nonreal pair would leave one real root. The pair's squared difference is negative, and the two other squared differences multiply to a positive fourth power of a modulus. A repeated nonreal root would require its conjugate twice too, impossible in degree three. Real roots give a nonnegative square. $\square$
+__The sign.__ If the roots are real, $\Delta$ is the square of a real number, so $\Delta\ge0$. Otherwise there is a nonreal root $z_1=\alpha+\beta i$ with $\beta\ne0$, and its conjugate is also a root (A2.20.1), say $z_2=\alpha-\beta i$; the third root $z_3$ is then real, since a real cubic has a real root. Now $(z_1-z_2)^2=(2\beta i)^2=-4\beta^2<0$ and $(z_2-z_3)(z_3-z_1)$ is the product of $z_3-z_2$ and its conjugate, up to sign, so its square is $\lvert z_3-z_2\rvert^4>0$. Hence $\Delta<0$.
 
-__Put the constant term back.__ With sum $s$ and pair sum $P$ fixed, write $X=z+s/3$ in $X^3-sX^2+PX-r$. The coefficient of $z^2$ vanishes. Collecting the others gives
-$$p=P-s^2/3,\qquad q=sP/3-2s^3/27-r.$$
-Thus $p$ is fixed, and $q$ moves by exactly the negative of the change in product. For $p>0$ no real triple works. Otherwise put $h=\sqrt{-p/3}$ and $m=sP/3-2s^3/27$. Then $\Delta\ge0$ becomes $27(m-r)^2\le108h^6$, or
+With $p$ fixed and $p<0$, put $h=\sqrt{-p/3}$ and $m=\frac{sP}3-\frac{2s^3}{27}$, so that $q=m-r$ and $-4p^3=108h^6$. The condition $\Delta\ge0$ becomes $27(m-r)^2\le108h^6$, that is,
 $$m-2h^3\le r\le m+2h^3.$$
+At either end $\Delta=0$, so two roots are equal. If $p>0$ there are no real triples at all, and if $p=0$ the three numbers are all equal to $\frac s3$. {{ref:fig:band}} shows the opening's case, where the roots are the crossings of $y=z^3-z$ with the line $y=r-6$.
 
-{{item:middle}}
+{{fig:band}}
 
-To require nonnegative entries, first require $s,P\ge0$ and intersect this interval with $r\ge0$. For every surviving product the cubic is strictly negative at every negative input. Thus all three real roots are nonnegative, and expanding their factors checks all three constraints. This proves that the entire interval works, including its endpoints. When zero survives, factor out $X$ and check $X^2-sX+P$ directly.
-
-{{item:e7}}
-
-{{item:e8}}
-
-### Practice
-
-{{item:p7}}
-
-{{item:p8}}` },
-    "A3.4.5": { body: String.raw`Does a feasible interval justify testing only its ends? The answer depends on what we maximize.
-
-For the opening constraints we have already proved that every product between $6-2/(3\sqrt3)$ and $6+2/(3\sqrt3)$ occurs. The endpoint argument needs one more ingredient. If $F(r_2)-F(r_1)$ always has the same sign for $r_2>r_1$ in this interval, we know which end to test. Factoring that difference often settles the matter.
-
-{{item:e9}}
-
-For $F(r)=12r-r^2$ the corresponding difference is $(r_2-r_1)(12-r_1-r_2)$. Its sign reverses. What product separates the increasing and decreasing parts?
-
-{{item:e10}}
-
-__How far does the failure extend?__ Replace $12$ by $2k$. Completing the square gives $k^2-(r-k)^2$. On a closed interval $[L,U]$ the closest point to $k$ is $L$ when $k<L$, $k$ when $L\le k\le U$ and $U$ when $k>U$. Each case supplies a product. We must still exhibit a triple or invoke the full converse in A3.4.4.
-
-{{item:c2}}
-
-The sign test there used the original cubic. After centering, a negative root merely represents an entry below the mean. For instance the centered roots $-1,0,1$ represent the positive entries $1,2,3$ when the mean is two.
-
-### Practice
-
-{{item:p9}}
-
-{{item:p10}}
-
-{{item:vary}}` },
-    "A3.4.6": { body: String.raw`Two integer entries $2,6$ cost $40$ in squares. Moving one unit gives $3,5$ at cost $34$, and another gives $4,4$ at cost $32$. How can we tell when to stop if the cost is more complicated or some entries have caps?
-
-{{item:unit}}
-
-__The discrete supporting line.__ Put $d_j=f(j+1)-f(j)$ and assume these differences increase strictly. For an integer $n>k$, adding $d_k,\ldots,d_{n-1}$ gives at least $(n-k)d_k$. For $n<k$, the terms in $f(k)-f(n)$ are all below $d_k$. Thus in either direction
-$$f(n)\ge f(k)+(n-k)d_k.$$
-Equality holds at $k,k+1$ only. If $N$ units go into $m$ positions, write $N=mk+r$ with $0\le r<m$. Adding the bounds gives $mf(k)+rd_k$, attained by taking $r$ copies of $k+1$ and the rest $k$.
-
-{{item:e11}}
-
-__When some positions are full.__ Moving a unit from $b$ to $a$ saves $d_{b-1}-d_a$. Make the transfer whenever $b>a+1$ and $a$ can increase. The cost strictly decreases among finitely many allocations, so the process stops.
-
-Why is the final allocation globally best? Compare it with any competitor. Every unit removed saves at most the original last increment at its position. Every unit added costs at least the original next increment at its destination. At termination no permitted first addition is cheaper than any such removal. Pair the same number of removals and additions. The competitor saves nothing.
-
-{{item:e12}}
-
-{{item:balanced}}
-
-### Practice
-
-{{item:p11}}
-
-{{item:p12}}
-
-{{item:signs}}` },
-    "A3.4.7": { body: String.raw`A2.11.4 left a puzzle. Equality can hold at $a=b>0,c=0$ as well as at three equal entries. Which comparison sees both?
-
-The three cyclic terms look alike until the variables are ordered. With $a\ge b\ge c$, the middle term has one negative difference. To pay for it, compare it with the first term. Their common factor $a-b$ leaves two products whose factors are ordered in the same direction.
-
-{{item:eq}}
-
-:::theorem schur | Schur’s inequality | Schur’s inequality
-For $a,b,c\ge0$ and $t>0$, $\sum_{\rm cyc}a^t(a-b)(a-c)\ge0$.
+:::theorem prodrange | The range of the product | product interval
+Let $s\ge0$ and $P\ge0$ with $s^2\ge3P$. The products of the nonnegative triples with sum $s$ and sum of products $P$ are exactly the numbers $r\ge0$ in the interval $\left[m-2h^3,\;m+2h^3\right]$. At an end of this interval two of the numbers are equal; at $r=0$ one of them is $0$.
 :::
 
-__Proof.__ By symmetry order $a\ge b\ge c$. The first two terms combine to $(a-b)[a^t(a-c)-b^t(b-c)]\ge0$. The last is $c^t(a-c)(b-c)\ge0$. Equality requires $a=b$ and either $b=c$ or $c=0$, and these work. $\square$
+__Proof.__ By {{ref:disc}}, the cubic has three real roots exactly for $r$ in the interval. A triple with product $r<0$ has a negative entry, so only $r\ge0$ can occur. Conversely, if $r\ge0$, then for every $X<0$ each of $X^3$, $-sX^2$, $PX$ and $-r$ is at most $0$ and the first is negative, so the cubic is negative there: none of its real roots is negative. So every $r\ge0$ in the interval is the product of a nonnegative triple with the given $s$ and $P$. The hypothesis $s^2\ge3P$ is $p\le0$.
 
-{{item:e13}}
+{{item:e-stress}}
 
-{{item:e14}}
+{{item:c-real}}
 
-__Return to the product interval.__ At $t=1$ write $s=a+b+c$, $P=ab+bc+ca$, $r=abc$. The mixed terms sum to $sP-3r$. The cubes sum to $s^3-3sP+3r$. Thus the gap becomes $s^3-4sP+9r$. For fixed $s,P$ it increases with $r$. We have a second proof available by checking the least product.
-
-If that product is zero, the gap reduces to $(a+b)(a-b)^2$ after relabeling. Otherwise it is an endpoint where two entries agree. Substituting $a=b$ directly leaves $c(c-a)^2$. This route recovers both equality families too. It is longer than the ordering proof for this inequality, but it tells us why the reduction to a boundary or a repeated pair is valid here.
+{{item:e-zero}}
 
 ### Practice
 
-{{item:p13}}
+{{item:p-own-z}}
 
-{{item:p14}}` },
+{{item:p-own-q}}
+
+{{item:p-umd21}}` },
+    "A3.4.5": { body: String.raw`### Where on the interval?
+
+Section A3.4.4 turns a symmetric problem with fixed $s$ and $P$ into a problem about one number $r$ on a known interval. If the objective is a function $F(r)$ that only rises (or only falls) as $r$ grows, its extreme values are at the ends of the interval, where two entries are equal or one is $0$. That is the honest form of "suppose two of the variables are equal": the reduction is valid because $F$ is monotonic in $r$, and the ends of the interval are exactly where the cubic has a repeated root or a zero root.
+
+To test monotonicity, factor a difference. For $r_2>r_1$, $F(r_2)-F(r_1)$ should have one sign on the whole interval.
+
+{{item:e-turn}}
+
+{{item:c-mono}}
+
+### One parameter, then monotonicity
+
+The same pattern appears whenever a symmetric quantity is reduced to one parameter: find the exact range of the parameter, then show that the objective moves in one direction across it. Only then is the endpoint the answer.
+
+{{item:e-bmt23}}
+
+### Practice
+
+{{item:p-ahsme84}}
+
+{{item:p-own-vary}}` },
+    "A3.4.6": { body: String.raw`### Moving one unit at a time
+
+Two whole numbers add to $8$. The pair $2,6$ has squares adding to $40$; moving one unit gives $3,5$ and $34$; one more gives $4,4$ and $32$. Each move from a larger entry to a smaller one lowered the sum of squares, until the entries were within one of each other. To see when this works for other costs, look at the cost of each additional unit.
+
+{{item:c-unit}}
+
+Let $f$ be a function on the integers and put $d_j=f(j+1)-f(j)$, the cost of raising an entry from $j$ to $j+1$. Say that $f$ has __increasing differences__ if $d_0<d_1<d_2<\cdots$. For $f(j)=j^2$, $d_j=2j+1$.
+
+:::theorem balance | Balancing integer entries | discrete smoothing
+Let $f$ have increasing differences. Among all lists of $m$ nonnegative integers with a fixed total $N$, the sum $f(n_1)+\dots+f(n_m)$ is least exactly for the lists whose entries differ pairwise by at most $1$. Writing $N=mk+e$ with $0\le e<m$, these are the lists with $e$ entries equal to $k+1$ and the rest equal to $k$.
+:::
+
+__Proof.__ __A supporting line.__ For every integer $n$, $f(n)\ge f(k)+(n-k)d_k$, with equality only for $n=k$ and $n=k+1$. Indeed, if $n>k$, then $f(n)-f(k)=d_k+\dots+d_{n-1}\ge(n-k)d_k$, with equality only if $n=k+1$; if $n<k$, then $f(k)-f(n)=d_n+\dots+d_{k-1}<(k-n)d_k$.
+
+__Adding.__ Summing over the $m$ entries, $\sum f(n_i)\ge mf(k)+(N-mk)d_k=mf(k)+e\,d_k$, and the balanced lists attain this value. Equality needs every entry to be $k$ or $k+1$, and there is only one way to do that with total $N$, up to order.
+
+This is the discrete form of the supporting lines of Section A3.4.2. The second approach, moving units, is often easier to apply. Moving one unit from an entry $b$ to an entry $a$ with $b\ge a+2$ changes the cost by $d_a-d_{b-1}<0$, so the cost falls until no such move is possible, that is, until the list is balanced. When some entries have caps, move units only where the caps allow; the process still stops, and a comparison of removals and additions shows that the final list is optimal.
+
+{{item:e-cap}}
+
+{{item:e-amc00}}
+
+### Integers in a short range
+
+When every entry lies in a small set, such as $\{-1,0,1,2\}$, only the number of entries of each kind matters. The constraints become linear equations in those numbers, and the objective is linear in them too.
+
+{{item:e-ahsme99}}
+
+### Practice
+
+{{item:p-own-cap}}
+
+{{item:p-smt18}}
+
+{{item:p-pumac09b}}
+
+{{item:p-amc05}}
+
+{{item:p-hmmt12}}
+
+{{item:p-smt23}}` },
+    "A3.4.7": { body: String.raw`### An inequality with two equality cases
+
+The AM–GM inequality is an equality only when all its terms are equal. Section A2.11.4 stated Schur's inequality, whose equality cases are three equal numbers and also two equal numbers with the third $0$, and observed that no sum of AM–GM steps can prove it. Ordering the variables does.
+
+{{item:c-schur}}
+
+:::theorem schur | Schur's inequality | Schur's inequality
+Let $a,b,c\ge0$ and $t>0$. Then
+$$\begin{aligned}&a^t(a-b)(a-c)+b^t(b-c)(b-a)\\&\quad+c^t(c-a)(c-b)\ge0.\end{aligned}$$
+Equality holds exactly when $a=b=c$, or when two of the numbers are equal and the third is $0$.
+:::
+
+__Proof.__ The left side is symmetric, so assume $a\ge b\ge c$. The first two terms together are
+$$(a-b)\left[a^t(a-c)-b^t(b-c)\right],$$
+and $a^t\ge b^t\ge0$, $a-c\ge b-c\ge0$, so the bracket is at least $0$. The third term is $c^t(a-c)(b-c)\ge0$. So the sum is at least $0$. It is $0$ only if both parts are $0$: the first needs $a=b$ (the bracket is positive when $a>b$ and $a>c$), and then the third needs $c=0$ or $c=b$.
+
+For $t=1$ it helps to write Schur's inequality in the quantities of Section A3.4.4. With $s=a+b+c$, $P=ab+bc+ca$ and $r=abc$, the left side is
+$$s^3-4sP+9r\ge0.$$
+
+{{item:e-schur3}}
+
+### When symmetry breaks
+
+A symmetric constraint with a weighted objective needs care: the constraint may force several variables to be equal, but the weights then decide which ones.
+
+{{item:e-bmt24}}
+
+### Practice
+
+{{item:p-chmmc20}}
+
+{{item:p-own-schur}}` },
   },
   close: { body: String.raw`### What this chapter established
 
-A candidate equality case suggests a factor, a support or an arrangement. A proof must still show the sign on the full domain and give an admissible equality case. At a missing endpoint we may have a sharp bound without attainment.
-
-A fixed sum and pair sum make the coefficient of the linear term in the centered cubic constant. Varying the product changes only its constant term. {{ref:disc}} gives the exact interval of reality. Intersect it with the sign constraints before optimizing.
-
+- __Equality first.__ At an interior extremum the gap between a polynomial and its extreme value has a root of even multiplicity ({{ref:contact}}); at an endpoint the root may be simple. A bound built from several inequalities is sharp only if their equality cases hold together.
+- __Supporting lines.__ A line with double contact bounds a cubic on one side ({{ref:support}}); with matching slopes, supports add over a linear constraint. Bernoulli's inequality ({{ref:bernoulli}}) gives the power-mean inequality for all orders ({{ref:means}}).
+- __Running balances.__ Summation by parts ({{ref:parts}}) compares two lists against decreasing weights through their running balances; it contains the rearrangement and Chebyshev inequalities.
+- __The product interval.__ With sum and sum of products fixed, the products of real triples form an interval whose ends are repeated roots ({{ref:disc}}, {{ref:prodrange}}); nonnegative triples add only $r\ge0$.
+- __Endpoints need monotonicity.__ An objective in $r$ is extreme at an end of the interval only when it is monotonic there; otherwise the turning point may be interior, with no two entries equal.
+- __Integers.__ With increasing differences, balanced lists are optimal ({{ref:balance}}).
+- __Schur.__ Ordering proves Schur's inequality ({{ref:schur}}), whose second equality case, two equal and one zero, is invisible to AM–GM.
 
 ### Signals to look for
 
-1. A double factor is appropriate at an interior contact. Test endpoints separately.
-2. For a weighted sum choose contacts that make the linear terms add to a known quantity. Scaling the lower mean to one gives {{ref:means}}.
-3. For decreasing weights compute the initial balances at strict drops. For integer allocations compare successive increments.
-4. Before trying two equal variables, prove the objective moves in one direction with the product or split at its turning points. For {{ref:schur}} the zero boundary matters as much as the equal triple.
-
+- A guessed extreme value: factor the gap; expect a square at an interior point.
+- A sum of powers under a linear constraint: supporting lines with matching slopes.
+- Two lists and decreasing weights: running balances.
+- Symmetric conditions on three numbers: the cubic, its discriminant, and the sign at negative inputs.
+- "Assume two are equal": first prove the objective is monotonic in the remaining parameter.
+- Integer entries with a convex cost: balance them, then respect the caps.
 
 ### Where this goes next
 
-A3.5 asks whether local equations around a cycle can hold together. The same distinction between a forced candidate and an actual solution returns. In A3.8 an interval for an angle will restrict a polynomial optimization.
+Chapter A3.5 asks whether equations that hold locally around a cycle can hold all together, and meets the same distinction between a forced candidate and an actual solution. Chapter A3.8 restricts an angle to an interval before optimizing a polynomial in it, and Chapter A3.10 tests integer restrictions on these bounds.
 
 ### Reference cards
 
-[[power-mean-inequality]] records the mean comparison. [[rearrangement]] summarizes the permutation case.` },
+- [[am-gm]] The arithmetic and geometric means, with equality cases.
+- [[power-mean-inequality]] Comparing means of different orders.
+- [[rearrangement]] Matching two lists in the same order.
+- [[schurs-inequality]] Schur's inequality and its equality cases.
+- [[smoothing-method]] Moving entries toward each other.` },
   items: {
-    "c1": {
+    "c-open": {
       kind: "checkpoint",
-      q: "Find the sum of pairwise products.",
+      q: String.raw`Three numbers have sum $6$ and their squares add to $14$. What is the sum of their pairwise products $ab+bc+ca$?`,
       answer: "11",
-      solution: String.raw`Subtract the squares from the square of the sum and halve, giving $11$.`,
+      solution: String.raw`$(a+b+c)^2=a^2+b^2+c^2+2(ab+bc+ca)$, so $36=14+2(ab+bc+ca)$ and $ab+bc+ca=11$.`
     },
-    "e1": {
-      kind: "example",
-      problem: String.raw`Maximize $xy$ with the additional condition $x\le3$.`,
-      title: "One side only",
-      solution: String.raw`Equality in AM–GM is now forbidden. The gap from $21$ factors as $(3-x)(7-x)$, nonnegative and zero at $3$. A simple factor suffices at this endpoint.`,
-    },
-    "e2": {
-      kind: "example",
-      problem: "Compare three routes without the cap.",
-      title: "Three equality tests",
-      solution: String.raw`AM–GM gives $25$ directly. Cauchy gives $x^2+y^2\ge50$, hence $2xy\le50$. Ordering $(x,y)$ against itself and its reverse gives $x^2+y^2\ge2xy$, hence $100\ge4xy$. Each requires $x=y=5$.`,
-    },
-    "p1": {
-      kind: "practice",
-      problem: String.raw`With $x+y=9$ and $x,y$ nonnegative integers, maximize $xy$.`,
-      answer: "20",
-      solution: String.raw`The real bound $81/4$ rounds down to $20$, attained by $4,5$.`,
-    },
-    "p2": {
-      kind: "practice",
-      problem: String.raw`For $0<x<3$ find the greatest lower bound of $9-x^2$.`,
-      answer: "0",
-      solution: String.raw`It is positive but approaches zero since $(3-x)(3+x)<6(3-x)$. Thus zero is the infimum and there is no minimum.`,
-    },
-    "e3": {
-      kind: "example",
-      problem: String.raw`For $2x+y=6$, $x,y\ge0$, minimize $2x^3+y^3$.`,
-      title: "One common contact",
-      solution: String.raw`The weighted average is $2$. Use contact at $2$ twice for $x$ and once for $y$. This gives $12(6)-3(16)=24$, attained with both equal to $2$.
-
-Indeed $x^3\ge12x-16$ and $y^3\ge12y-16$. The multipliers $2,1$ match those of the constraint, so all dependence on the unknowns disappears. Both residual factors are strictly positive on the domain, which also proves uniqueness.`,
-    },
-    "e4": {
-      kind: "example",
-      problem: "Does the same bound work for arbitrary signs?",
-      title: "Inspecting the residual",
-      solution: String.raw`No. At $x=10,y=-14$ the weighted sum is still $6$ but the cost is $-744$. The residual factor for $y$ has changed sign.`,
-    },
-    "p3": {
-      kind: "practice",
-      problem: String.raw`At $a=3$ find the slope of the cubic support.`,
-      answer: "27",
-      solution: String.raw`The coefficient is $3a^2=27$.`,
-    },
-    "p4": {
-      kind: "practice",
-      problem: String.raw`For nonnegative $x,y$ with $x+y=8$ minimize $x^3+4y^3$.`,
-      answer: "2048/9",
-      solution: String.raw`A lower support at $a$ for $x^3$ has slope $3a^2$. The corresponding slope at $b$ for $4y^3$ is $12b^2$. To make the linear part depend only on $x+y$ require $a=2b$. Together with $a+b=8$ this gives $(a,b)=(16/3,8/3)$. The excess over $a^3+4b^3$ is then $(x-a)^2(x+2a)+4(y-b)^2(y+2b)$ because the linear terms cancel. Both terms are nonnegative, so the attained minimum is $2048/9$.`,
-      hints: ["Which slopes make the unknown linear terms cancel?"],
-    },
-    "e5": {
-      kind: "example",
-      problem: String.raw`Compare the lists $5,2,2$ and $4,3,2$ against $4,4,1$.`,
-      title: "Tied weights",
-      solution: String.raw`Only the second gap is strict and $D_2=0$. The two totals are both $30$. Swapping entries alone cannot turn one list into the other.`,
-    },
-    "e6": {
-      kind: "example",
-      problem: "Why does the decreasing permutation win?",
-      title: "Two old inequalities",
-      solution: String.raw`Its first $j$ terms have the largest possible sum of $j$ entries. The formula proves rearrangement. Against the constant list of the mean, the same prefix comparison proves Chebyshev since each initial average is at least the overall average.`,
-    },
-    "p5": {
-      kind: "practice",
-      problem: String.raw`For the lists $5,2,2$ and $4,3,2$ find the advantage against $6,2,1$.`,
-      answer: "4",
-      solution: String.raw`Only $D_1=1$ contributes, giving $4$.`,
-    },
-    "p6": {
-      kind: "practice",
-      problem: String.raw`If $D_1=2,D_2=1,D_3=0$ find the advantage against $7,5,2$.`,
-      answer: "7",
-      solution: String.raw`The gaps contribute $2(2)+3(1)=7$.`,
-    },
-    "e7": {
-      kind: "example",
-      problem: "Determine all products in the opening.",
-      title: "The full interval",
-      solution: String.raw`Put $X=z+2$. Then $p=-1,q=6-r$. Hence $|r-6|\le2/(3\sqrt3)$. Throughout this interval the original cubic is negative for $X<0$, so every product works. At the ends a double root $z=u$ gives $(z-u)^2(z+2u)$ with $3u^2=1$. Both signs give positive original entries.
-
-More explicitly the centered equation is $z^3-z+6-r=0$, so $\Delta=4-27(6-r)^2$. For $u=\pm1/\sqrt3$, the triple $(2+u,2+u,2-2u)$ has product $6-2u^3$. Thus the smaller repeated entry gives the larger product. The maximum is strictly below the opening AM–GM bound.`,
-    },
-    "e8": {
-      kind: "example",
-      problem: String.raw`What if the sum and pair sum are $5,4$?`,
-      title: "A different boundary",
-      solution: String.raw`Intersect the discriminant interval with $r\ge0$. At zero the remaining quadratic is $(X-1)(X-4)$, so zero really is an endpoint. For pair sum zero instead, $X^2(X-5)$ gives two zeros. A repeated positive pair need not give the lower limit.
-
-Here $p=-13/3$, $m=-70/27$. Thus the upper product is $(-70+26\sqrt{13})/27$ and the lower algebraic endpoint is negative. At the upper end the repeated entry is $(5-\sqrt{13})/3$, and the remaining entry is $(5+2\sqrt{13})/3$. Both are positive.`,
-    },
-    "p7": {
-      kind: "practice",
-      problem: String.raw`Compute the discriminant of $z^3-3z+1$.`,
-      answer: "81",
-      solution: String.raw`It is $108-27=81$.`,
-    },
-    "p8": {
-      kind: "practice",
-      problem: String.raw`For $z^3-3z+q$ find the largest $q$ giving all roots real.`,
-      answer: "2",
-      solution: String.raw`The test gives $|q|\le2$, with $2$ attained by roots $1,1,-2$.`,
-    },
-    "e9": {
-      kind: "example",
-      problem: String.raw`Maximize $r^2$ in the opening.`,
-      title: "An increasing target",
-      solution: String.raw`As $r>0$, squaring preserves order. The upper endpoint gives $(6+2/(3\sqrt3))^2$. Its entries are $2-1/\sqrt3$ twice and $2+2/\sqrt3$ once.`,
-    },
-    "e10": {
-      kind: "example",
-      problem: String.raw`Maximize $12r-r^2$ instead.`,
-      title: "An interior winner",
-      solution: String.raw`It is $36-(r-6)^2$. The triple $1,2,3$ attains $36$. Checking only two equal entries loses the maximum.`,
-    },
-    "c2": {
+    "c-open2": {
       kind: "checkpoint",
-      q: String.raw`Does $\Delta\ge0$ alone ensure nonnegative roots?`,
-      choices: ["Yes", "No"],
+      q: String.raw`Keep $c$ fixed, and change $a$ and $b$ so that the sum is still $6$ and the sum of squares is still $14$. What happens to the product $abc$?`,
+      choices: [String.raw`It can increase.`, String.raw`It cannot change.`, String.raw`It must decrease.`, String.raw`It can take any value up to $8$.`],
       answer: "B",
-      solution: String.raw`The sign test decides reality only. The polynomial $z^3-z$ has three real roots including $-1$.`,
+      solution: String.raw`With $c$ fixed, $a+b=6-c$ and $a^2+b^2=14-c^2$ are fixed, so $ab=\frac{(a+b)^2-(a^2+b^2)}2$ is fixed too. Then $a$ and $b$ are the two roots of one quadratic: they can only exchange places, and $abc$ stays the same.`
     },
-    "p9": {
-      kind: "practice",
-      problem: String.raw`For nonnegative triples of sum $6$ and pair sum $11$, minimize $(r-6)^2$ where $r$ is the product.`,
-      answer: "0",
-      solution: String.raw`The square vanishes at $1,2,3$.`,
-    },
-    "p10": {
-      kind: "practice",
-      problem: String.raw`For nonnegative triples of sum $6$ and pair sum $11$, maximize $(r-6)^2$ where $r$ is the product.`,
-      answer: "4/27",
-      solution: String.raw`Both feasible endpoints give $4/27$.`,
-    },
-    "e11": {
-      kind: "example",
-      problem: String.raw`Minimize the sum of squares of three nonnegative integers with sum $11$.`,
-      title: "A missing unit",
-      solution: String.raw`Independent rounding gives $4,4,4$, too much. The balanced list $3,4,4$ costs $41$.`,
-    },
-    "e12": {
-      kind: "example",
-      problem: String.raw`Cap the first entry at $2$.`,
-      title: "A binding cap",
-      solution: String.raw`Until it reaches $2$ a transfer improves the cost. Balance the remaining $9$ into $4,5$, for $45$.`,
-    },
-    "p11": {
-      kind: "practice",
-      problem: String.raw`Minimize $a^2+b^2$ for integers with $a+b=13$.`,
-      answer: "85",
-      solution: String.raw`Neighbors $6,7$ give $85$.`,
-    },
-    "p12": {
-      kind: "practice",
-      problem: String.raw`Minimize $a^2+b^2$ for integers with $a+b=13$ and $a\le4$.`,
-      answer: "97",
-      solution: String.raw`The closest allowed pair $4,9$ gives $97$.`,
-    },
-    "e13": {
-      kind: "example",
-      problem: "Give the degree-three form.",
-      title: "Two equality families",
-      solution: String.raw`Expand at $t=1$. The result is $\sum a^3+3abc\ge\sum_{\rm cyc}a^2(b+c)$. Ordinary smoothing toward three equal entries could miss the zero case.
-
-If $a=b$ and $c=0$, every term in the factored sum vanishes separately. A proof requiring equality of all positive-weight arguments in a single three-variable AM–GM step would discard this possibility.`,
-    },
-    "e14": {
-      kind: "example",
-      problem: "Can we double only the middle term?",
-      title: "Broken symmetry",
-      solution: String.raw`At $a=3,b=2,c=0,t=1$ the sum becomes $9-8=1$. At $a=5,b=4,c=0$ it becomes $25-32=-7$. The comparison used equal weights. A symmetric product interval also forgets which entry got the extra weight.`,
-    },
-    "p13": {
-      kind: "practice",
-      problem: String.raw`Evaluate the Schur gap for $3,2,1$ at $t=1$.`,
-      answer: "6",
-      solution: String.raw`The terms are $6,-2,2$, giving $6$.`,
-    },
-    "p14": {
-      kind: "practice",
-      problem: String.raw`Among nonnegative equality triples of sum $12$, find the largest entry possible.`,
-      answer: "6",
-      solution: String.raw`All equal gives $4$. A zero and two sixes give $6$.`,
-    },
-    "r1": {
-      kind: "practice",
-      problem: String.raw`Minimize $x^2+y^2$ at sum $8$.`,
-      answer: "32",
-      solution: String.raw`Equal entries give $32$ by the square of their difference.`,
-    },
-    "r2": {
-      kind: "practice",
-      problem: String.raw`At $a=2$ find the constant term of the cubic support.`,
-      answer: "-16",
-      solution: String.raw`It is $-2a^3=-16$.`,
-    },
-    "r3": {
-      kind: "practice",
-      problem: String.raw`Count real roots of $x^3+x+1$.`,
-      answer: "1",
-      solution: "The discriminant is negative, giving one.",
-    },
-    "r4": {
-      kind: "practice",
-      problem: String.raw`Maximize the product of nonnegative integers of sum $7$ in a pair.`,
-      answer: "12",
-      solution: String.raw`Balancing gives $3,4$, hence $12$.`,
-    },
-    "r6": {
-      kind: "practice",
-      problem: String.raw`For $z^3-12z+q$ find the least $q$ for three real roots counting repeats.`,
-      answer: "-16",
-      solution: String.raw`The discriminant requires $q^2\le256$, so $-16$.`,
-    },
-    "r8": {
-      kind: "practice",
-      problem: String.raw`Find the largest $k$ such that $x^3\ge kx-2$ for every $x\ge0$.`,
-      answer: "3",
-      solution: String.raw`At one $k\le3$. Contact there proves equality possible.`,
-    },
-    "r10": {
-      kind: "practice",
-      problem: String.raw`Minimize $(x-2)^2$ on $[3,5]$.`,
-      answer: "1",
-      solution: String.raw`The closest point is $3$, giving $1$.`,
-    },
-    "r11": {
-      kind: "practice",
-      problem: String.raw`Find the largest dot product of permutations of $1,2,4$ with $3,2,1$.`,
-      answer: "17",
-      solution: String.raw`Match in descending order for $12+4+1=17$.`,
-    },
-    "r12": {
-      kind: "practice",
-      problem: String.raw`Find the least product for a nonnegative triple of sum $7$ and pair sum $10$.`,
-      answer: "0",
-      solution: String.raw`Zero works with $2,5,0$ and is least.`,
-    },
-    "h1": {
-      kind: "practice",
-      slug: "2024-smt-algebra-8",
-      answer: "4sqrt(30)/5",
-      hints: ["What scaling makes the same weights appear twice?"],
-      solution: String.raw`Write $c_i$ for the coefficients and $S=\sum c_i^{-2}=30/576$. Put $t_i=c_i a_i\sqrt S$ and weights $w_i=c_i^{-2}/S$. The weighted mean square is one. By {{ref:means}} the weighted mean cube is at least one. The cost is this mean divided by $\sqrt S$, giving $4\sqrt{30}/5$, attained at all $t_i=1$.
-
-To discover the weights, ask for $w_it_i^2=a_i^2$ and for the cubic contribution to be a common multiple of $c_i a_i^3$. Dividing these requirements forces $t_i$ proportional to $c_i a_i$. Normalizing the weights to have sum one then forces the factor $\sqrt S$. The equality inputs are $(4,3,2,1)/\sqrt{30}$, whose squares sum to one.`,
-    },
-    "h2": {
-      kind: "practice",
-      problem: String.raw`In {{ref:h1}} impose $a_1=0$. Find the minimum.`,
-      answer: "24/sqrt(14)",
-      hints: ["Which weights remain available?"],
-      solution: String.raw`Drop the first term. The remaining reciprocal squares sum to $14/576$, giving $24/\sqrt{14}$ by the same argument, with the remaining entries proportional to the reciprocals.
-
-The equality vector is now $(0,3,2,1)/\sqrt{14}$. Keeping the old weights would have required a positive first coordinate, which is why the normalization has to change.`,
-    },
-    "h3": {
-      kind: "practice",
-      problem: String.raw`For positive integers of sum $20$ in three places with the first capped at $3$, minimize the sum of squares.`,
-      answer: "154",
-      hints: ["Which exchanges are still permitted?"],
-      solution: String.raw`Fill the cap by exchanges. The remaining neighbors $8,9$ give $9+64+81=154$.`,
-    },
-    "h4": {
-      kind: "practice",
-      problem: String.raw`For nonnegative entries of sum $6$ and pair sum $11$, maximize $27(r-6)^2$, where $r$ is the product.`,
-      answer: "4",
-      hints: ["Which polynomial has these entries as roots?"],
-      solution: String.raw`The shifted cubic test gives $27(r-6)^2\le4$. Both endpoints were reconstructed in {{ref:e7}}.`,
-    },
-    "h5": {
-      kind: "practice",
-      problem: String.raw`Prove $s^3+9r\ge4sp$ for nonnegative triples with sum $s$, pair sum $p$, product $r$.`,
-      proof: true,
-      solution: String.raw`The sum of cubes is $s^3-3sp+3r$ and the six mixed terms sum to $sp-3r$. Substitute in {{ref:schur}} for $t=1$ and collect.
-
-If two equal positive variables and a zero occur, both sides agree. If all variables are positive, the ordering argument forces all three equal. These conditions cover the all-zero triple as well.`,
-    },
-    "m1": {
-      kind: "practice",
-      problem: String.raw`For nonnegative integers $a,b,c$ of sum six and square sum fourteen, put $r=abc$. Maximize $r(12-r)$.`,
-      answer: "36",
-      solution: String.raw`Completing the square gives $36-(r-6)^2$. The feasible triple $1,2,3$ gives $36$.`,
-    },
-    "m2": {
-      kind: "practice",
-      problem: String.raw`For $a,b\ge0$ and $a+2b=9$, minimize $a^3+2b^3$.`,
-      answer: "81",
-      solution: String.raw`The weighted mean is three. Equal inputs minimize by the power means, giving $81$.`,
-    },
-    cap: {
+    "c-cap": {
       kind: "checkpoint",
-      q: String.raw`For $x+y=10$ with $0\le x\le3$, what is the largest product?`,
+      q: String.raw`Two nonnegative numbers $x$ and $y$ satisfy $x+y=10$ and $x\le3$. What is the largest possible value of $xy$?`,
       answer: "21",
-      solution: String.raw`The distance from $5$ is least at $3$, so $25-(x-5)^2$ reaches $25-4=21$. The unrestricted equality case violates the cap.`,
+      solution: String.raw`$xy=x(10-x)=25-(x-5)^2$, and on $0\le x\le3$ the distance from $5$ is least at $x=3$. So the largest value is $25-4=21$. The unconstrained equality case $x=5$ is not allowed, and the maximum moves to the endpoint.`
     },
-    absolute: {
+    "e-hmmt03": {
       kind: "example",
-      slug: "2011-amc-12a-18",
-      title: "Where all three estimates agree",
-      solution: String.raw`For $u=\lvert x\rvert$ and $v=\lvert y\rvert$ the two absolute values in some order are $u+v$ and $\lvert u-v\rvert$. Their sum is $2\max(u,v)$. Thus both magnitudes are at most one and at least one equals one.
+      slug: "2003-hmmt-february-algebra-1",
+      solution: String.raw`__The gap.__ Write $u=\sqrt a$, so $u$ ranges over all $u\ge0$. The condition is that $u^2-14u+x\ge0$ for every $u\ge0$.
 
-We get $x^2\le1$, $-6x\le6$, $y^2\le1$. All three are sharp simultaneously at $x=-1,y=1$ or $-1$, so the maximum is $8$, choice (D). Checking the original constraint at these points finishes the argument.`,
+__Contact.__ The smallest admissible $x$ makes this quadratic touch $0$ somewhere. Its smallest value over all real $u$ is at $u=7$, which is an allowed value of $u$ (an interior point of $u\ge0$), so by {{ref:contact}} the quadratic must be $(u-7)^2$ at the best $x$. Comparing constant terms, $x=49$.
+
+__Proof that $49$ works and nothing smaller does.__ For $x=49$ the gap is $(u-7)^2\ge0$. For $x<49$ the gap at $u=7$, that is at $a=49$, is $x-49<0$. So the answer is $x=\boxed{49}$.`
     },
-    support: {
+    "e-mbmt": {
+      kind: "example",
+      slug: "2018-mbmt-upper-algebra-8",
+      solution: String.raw`__A tempting bound.__ Put $t=a+\frac8a$. The expression is $t+\frac8t$, and AM–GM gives $t+\frac8t\ge2\sqrt8=4\sqrt2$, with equality at $t=\sqrt8$. But AM–GM also gives $t=a+\frac8a\ge4\sqrt2$, with equality at $a=\sqrt8$. The two equality cases cannot hold together: the first needs $t=2\sqrt2$, the second says $t\ge4\sqrt2$. So the bound $4\sqrt2$ is not attained.
+
+__Use what $t$ can be.__ The variable $t$ takes exactly the values $t\ge4\sqrt2$. On that range $t+\frac8t$ increases: for $t_2>t_1\ge4\sqrt2$,
+$$\left(t_2+\tfrac8{t_2}\right)-\left(t_1+\tfrac8{t_1}\right)=(t_2-t_1)\left(1-\tfrac8{t_1t_2}\right)>0,$$
+since $t_1t_2>32>8$. So the minimum is at $t=4\sqrt2$, that is $a=2\sqrt2$, and equals $4\sqrt2+\frac8{4\sqrt2}=4\sqrt2+\sqrt2=\boxed{5\sqrt2}$.`
+    },
+    "p-own-cube": {
       kind: "practice",
-      problem: String.raw`For $0\le x\le1$ prove $x^2(1-x)\le4/27$ by finding the point of double contact. Account for both endpoints.`,
-      proof: true,
-      solution: String.raw`The endpoints give zero. To discover a candidate write $M-x^2+x^3=(x-a)^2(x+b)$. Matching terms gives $b-2a=-1$ and $a(a-2b)=0$. An interior $a$ forces $b=1/3,a=2/3$. Now $4/27-x^2(1-x)=(x-2/3)^2(x+1/3)$ is nonnegative on the whole interval, with equality precisely at $2/3$.`,
-    },
-    zero: {
-      kind: "checkpoint",
-      q: String.raw`The support to $x^3$ at $2$ agrees with the cubic at one further input. Which one?`,
-      answer: "-4",
-      solution: String.raw`The excess is $(x-2)^2(x+4)$, so the second input is $-4$. The sign of the excess changes there.`,
-    },
-    meansuse: {
-      kind: "example",
-      problem: String.raw`If $a,b,c\ge0$ and $a^2+b^2+c^2=12$, minimize $a^3+b^3+c^3$.`,
-      title: "A constraint on squares",
-      solution: String.raw`The known mean is $M_2=2$, so $M_3\ge2$ gives a lower bound of $3\cdot2^3=24$, attained at $(2,2,2)$.
+      title: "A cubic on an interval",
+      answer: "32",
+      problem: String.raw`Find the largest value of $x(6-x)^2$ for $0\le x\le6$, and prove that it is the largest.`,
+      solution: String.raw`The endpoints give $0$, so the maximum $M$ is at an interior point $a$, and $M-x(6-x)^2=M-36x+12x^2-x^3$ has a double root there: it equals $-(x-a)^2(x-b)$ for some $b$. Comparing the coefficients of $x^2$ and $x$: $2a+b=12$ and $a^2+2ab=36$. Substituting $b=12-2a$ gives $-3a^2+24a-36=0$, so $a=2$ or $a=6$; the interior point is $a=2$, with $b=8$ and $M=a^2b=32$.
 
-To see the support directly, $x^3-3x^2+4=(x-2)^2(x+1)$ is nonnegative for $x\ge0$. Summing gives $3\cdot12-12=24$. This time the supporting expression is linear in $x^2$, the quantity whose sum is known.`,
+__Proof.__ $32-x(6-x)^2=-(x-2)^2(x-8)=(x-2)^2(8-x)\ge0$ for $x\le8$, so on $[0,6]$ the value never exceeds $\boxed{32}$, and $x=2$ attains it.`
     },
-    prefix: {
+    "p-amc24": {
+      kind: "practice",
+      slug: "2024-amc-12b-13",
+      answer: "C",
+      solution: String.raw`Adding the equations, $h+k=2x^2+2y^2-16x-4y=2(x-4)^2+2(y-1)^2-34$. Every real $x$, $y$ gives some $h$ and $k$, so the smallest value is $-34$, at $x=4$, $y=1$: choice $\boxed{\text{(C)}}$.`
+    },
+    "p-ahsme93": {
+      kind: "practice",
+      slug: "1993-ahsme-26",
+      answer: "C",
+      solution: String.raw`__Domain.__ $8x-x^2\ge0$ means $0\le x\le8$, and $14x-x^2-48=(x-6)(8-x)\ge0$ means $6\le x\le8$. So $6\le x\le8$.
+
+__The function falls.__ $f(x)=\sqrt{8-x}\left(\sqrt x-\sqrt{x-6}\right)$. On $[6,8]$ the factor $\sqrt{8-x}$ decreases, and $\sqrt x-\sqrt{x-6}=\frac6{\sqrt x+\sqrt{x-6}}$ decreases too; both are nonnegative. So $f$ is largest at the endpoint $x=6$: $f(6)=\sqrt{12}=2\sqrt3$, choice $\boxed{\text{(C)}}$. The maximum is at an end of the domain, where no square appears in the gap.`
+    },
+    "p-amc11": {
+      kind: "practice",
+      slug: "2011-amc-12a-18",
+      answer: "D",
+      solution: String.raw`__The curve.__ The numbers $\lvert x+y\rvert$ and $\lvert x-y\rvert$ are, in some order, $\lvert x\rvert+\lvert y\rvert$ and $\bigl\lvert\lvert x\rvert-\lvert y\rvert\bigr\rvert$, so their sum is $2\max(\lvert x\rvert,\lvert y\rvert)$. The condition says $\max(\lvert x\rvert,\lvert y\rvert)=1$: the boundary of the square with vertices $(\pm1,\pm1)$.
+
+__The bound.__ On it, $x^2\le1$, $-6x\le6$ and $y^2\le1$, so $x^2-6x+y^2\le8$. All three are equalities at $x=-1$, $y=\pm1$, which are on the square. The maximum is $8$, choice $\boxed{\text{(D)}}$: it sits at a corner, where three separate equality conditions meet. Geometrically, $x^2-6x+y^2+9$ is the squared distance from $(3,0)$, and the corners $(-1,\pm1)$ are the farthest points of the square ({{ref:fig:amc11}}).
+
+{{fig:amc11}}`
+    },
+    "p-pumac09": {
+      kind: "practice",
+      slug: "2009-pumac-division-a-algebra-8",
+      answer: "125",
+      hints: [String.raw`The left side is a sum of squares plus $1$. Which single expression in $x$, $y$, $z$ does the equation really constrain?`],
+      solution: String.raw`__Squares.__ The quadratic part is $Q=(x+y-z)^2+(x+y)^2+y^2$. Let $u=\sqrt{y+z-t}\ge0$, so $t=y+z-u^2$. The equation becomes $y+z-u^2+u=Q+1$, that is,
+$$(y+z)-Q=u^2-u+1=\left(u-\tfrac12\right)^2+\tfrac34\ge\tfrac34.$$
+
+__The other side is at most $\frac34$.__ Put $m=x+y$. Then $(y+z)-Q=\left(y-y^2\right)+\left(z-(m-z)^2\right)-m^2$, and completing squares,
+$$\begin{aligned}y-y^2&\le\tfrac14,\\ z-(m-z)^2&\le m+\tfrac14,\\ m-m^2&\le\tfrac14,\end{aligned}$$
+so $(y+z)-Q\le\frac34$. Equality holds only for $y=\frac12$, $z=m+\frac12$, $m=\frac12$, that is $(x,y,z)=\left(0,\frac12,1\right)$.
+
+__Everything is forced.__ Both sides equal $\frac34$, so $u=\frac12$ and $t=y+z-u^2=\frac32-\frac14=\frac54$. This is the only possible $t$, so the maximum is $\frac54$ and the answer is $\boxed{125}$.`
+    },
+    "e-cube": {
+      kind: "example",
+      title: "Adding supporting lines",
+      problem: String.raw`Nonnegative numbers $x$, $y$, $z$ satisfy $x+y+z=6$. Find the least possible value of $x^3+y^3+z^3$.`,
+      answer: "24",
+      solution: String.raw`__Guess the equality case.__ The condition and the target are symmetric, so try $x=y=z=2$, which gives $24$.
+
+__Support at $2$.__ By {{ref:support}} with $a=2$, $x^3\ge12x-16$ for $x\ge-4$, in particular for $x\ge0$, with equality at $x=2$. Adding the three supports,
+$$x^3+y^3+z^3\ge12(x+y+z)-48=72-48=24.$$
+The right side no longer depends on the variables, because the supports are linear and the constraint is linear. Equality needs $x=y=z=2$. The least value is $\boxed{24}$.`
+    },
+    "c-sign": {
       kind: "checkpoint",
-      q: String.raw`What is the advantage of $(5,2,2)$ over $(4,3,2)$ against weights $(7,7,1)$?`,
-      answer: "0",
-      solution: String.raw`The unit moved between equally rewarded positions. Both totals are $51$, so the advantage is zero.`,
+      q: String.raw`For which real $x$ does $x^3\ge12x-16$ hold?`,
+      choices: [String.raw`For all real $x$.`, String.raw`For $x\ge0$ only.`, String.raw`Exactly for $x\ge-4$.`, String.raw`Exactly for $x\le2$.`],
+      answer: "C",
+      solution: String.raw`$x^3-12x+16=(x-2)^2(x+4)$, which is at least $0$ exactly when $x\ge-4$. A supporting line is only one-sided. If a variable may be below $-4$, the added supports prove nothing, and the bound can fail: $x=-20$, $y=z=13$ has sum $6$ but $x^3+y^3+z^3=-3606$.`
     },
-    median: {
+    "e-sq": {
+      kind: "example",
+      title: "A constraint on squares",
+      problem: String.raw`Nonnegative numbers $a$, $b$, $c$ satisfy $a^2+b^2+c^2=12$. Find the least possible value of $a^3+b^3+c^3$.`,
+      answer: "24",
+      solution: String.raw`__The guess.__ $a=b=c=2$ gives $24$.
+
+__A support in $x^2$.__ The constrained quantity is $x^2$, so look for $x^3\ge\lambda x^2+\mu$ with contact at $2$. The cubic $x^3-\lambda x^2-\mu$ must have a double root at $2$; trying $\lambda=3$, $\mu=-4$,
+$$x^3-3x^2+4=(x-2)^2(x+1)\ge0\quad\text{for }x\ge-1.$$
+Adding over $a$, $b$, $c$: $a^3+b^3+c^3\ge3\cdot12-12=24$, with equality only at $a=b=c=2$. The least value is $\boxed{24}$.
+
+The power-mean inequality gives the same result: $M_2=\sqrt{\frac{12}3}=2$, so $M_3\ge2$ and $a^3+b^3+c^3=3M_3^3\ge24$.`
+    },
+    "e-chmmc10": {
+      kind: "example",
+      slug: "2010-chmmc-winter-individual-12",
+      solution: String.raw`__The constraint.__ By Heron's formula the triangle has $s=24$ and area $\sqrt{24\cdot14\cdot7\cdot3}=84$. Splitting the triangle at $P$ into three triangles with bases $21$, $17$, $10$,
+$$21x+17y+10z=2\cdot84=168.$$
+Conversely, every positive $x$, $y$, $z$ with this sum are the distances from some interior point, since the three small areas then add to the whole.
+
+__Equal parts.__ The product $xyz$ is $\frac{(21x)(17y)(10z)}{21\cdot17\cdot10}$, and the three numbers $21x$, $17y$, $10z$ have fixed sum $168$. By AM–GM their product is at most $56^3$, with equality when each is $56$. So
+$$xyz\le\frac{56^3}{3570}=\boxed{\frac{12544}{255}},$$
+attained at $x=\frac83$, $y=\frac{56}{17}$, $z=\frac{28}5$ ({{ref:fig:chmmc10}}). The weights were chosen so that the equality case of AM–GM is reachable.
+
+{{fig:chmmc10}}`
+    },
+    "p-utah14": {
+      kind: "practice",
+      slug: "2014-utah-state-math-contest-senior-5",
+      answer: "E",
+      solution: String.raw`The given inequality is a supporting line of the exponential at $x=e$, and its right side is $\frac xe$. So $e^{x/e-1}\ge\frac xe$, that is $e^{x/e}\ge x$. For $x>0$, raising both sides to the power $\frac1x$ gives $e^{1/e}\ge x^{1/x}$. Equality in the given fact holds only at $x=e$, so $\sqrt[x]x$ is largest at $x=e$, choice $\boxed{\text{(E)}}$.`
+    },
+    "p-own-mix": {
+      kind: "practice",
+      title: "Matching the slopes",
+      answer: "2048/9",
+      hints: [String.raw`A support for $x^3$ at $a$ and a support for $4y^3$ at $b$ add to something depending only on $x+y$ when their slopes agree. What does that say about $a$ and $b$?`],
+      problem: String.raw`Nonnegative numbers $x$ and $y$ satisfy $x+y=8$. Find the least possible value of $x^3+4y^3$.`,
+      solution: String.raw`__The contact points.__ By {{ref:support}}, $x^3\ge3a^2x-2a^3$ and $4y^3\ge12b^2y-8b^3$, for $x,y\ge0$ and $a,b>0$. The sum of the right sides depends only on $x+y$ when $3a^2=12b^2$, that is $a=2b$; with $a+b=8$, $a=\frac{16}3$ and $b=\frac83$.
+
+__The bound.__ Then the slopes are both $3a^2=\frac{256}3$, and
+$$\begin{aligned}x^3+4y^3&\ge\tfrac{256}3\cdot8-2a^3-8b^3\\&=\tfrac{2048}3-\tfrac{8192}{27}-\tfrac{4096}{27}=\tfrac{2048}9.\end{aligned}$$
+Equality holds at $x=\frac{16}3$, $y=\frac83$, which satisfy $x+y=8$. The least value is $\boxed{\frac{2048}9}$.`
+    },
+    "p-own-mean": {
+      kind: "practice",
+      title: "A sum from a sum of cubes",
+      answer: "6",
+      problem: String.raw`Nonnegative numbers $a$, $b$, $c$ satisfy $a^3+b^3+c^3=24$. Find the largest possible value of $a+b+c$.`,
+      solution: String.raw`With equal weights $\frac13$, $M_3=\sqrt[3]{\frac{24}3}=2$. By {{ref:means}}, $M_1\le M_3=2$, so $a+b+c=3M_1\le6$, with equality only at $a=b=c=2$. The largest value is $\boxed6$.`
+    },
+    "c-dot": {
+      kind: "checkpoint",
+      q: String.raw`The numbers $1,2,4$ are placed against the weights $3,2,1$ in some order. What is the largest possible value of the weighted sum?`,
+      answer: "17",
+      solution: String.raw`By {{ref:parts}}, the decreasing order $4,2,1$ has nonnegative running balances against every other order, so it wins: $4\cdot3+2\cdot2+1\cdot1=17$.`
+    },
+    "e-aime22": {
+      kind: "example",
+      slug: "2022-aime-ii-6",
+      solution: String.raw`__Split the mass.__ The sum is $0$ and the absolute values add to $1$, so the negative entries add to $-\frac12$ and the positive entries add to $\frac12$.
+
+__Sort, then average.__ Since the list is sorted, $x_{16}$ is the largest of $x_1,\dots,x_{16}$, so $16x_{16}\ge x_1+\dots+x_{16}\ge-\frac12$, the sum of all the negative entries. Hence $x_{16}\ge-\frac1{32}$. In the same way $x_{76}$ is the smallest of $x_{76},\dots,x_{100}$, so $25x_{76}\le x_{76}+\dots+x_{100}\le\frac12$, and $x_{76}\le\frac1{50}$. Therefore
+$$x_{76}-x_{16}\le\frac1{50}+\frac1{32}=\frac{41}{800}.$$
+
+__Equality.__ Both averaging steps are equalities when $x_1=\dots=x_{16}=-\frac1{32}$ and $x_{76}=\dots=x_{100}=\frac1{50}$, with the other $59$ entries $0$. This list satisfies both conditions. So the greatest value is $\frac{41}{800}$ and $m+n=\boxed{841}$.`
+    },
+    "p-own-order": {
+      kind: "practice",
+      title: "No winner for all weights",
+      proof: true,
+      problem: String.raw`The lists $(6,3,3)$ and $(5,5,2)$ have the same total. Show that each list earns more than the other against some strictly decreasing list of positive weights.`,
+      solution: String.raw`The running balances of $(6,3,3)$ minus $(5,5,2)$ are $D_1=1$, $D_2=-1$, $D_3=0$. By {{ref:parts}} the difference of the weighted sums is $(w_1-w_2)D_1+(w_2-w_3)D_2=(w_1-w_2)-(w_2-w_3)$. The weights $4,2,1$ give $2-1=1>0$, so $(6,3,3)$ wins; the weights $4,3,1$ give $1-2=-1<0$, so $(5,5,2)$ wins. Because one balance is positive and another negative, neither list wins against all decreasing weights.`
+    },
+    "p-hmmt00": {
       kind: "practice",
       slug: "2000-hmmt-february-algebra-3",
       answer: "40",
-      solution: String.raw`Order the scores and fix the median $m$. The sum is at least $3m$ since three scores are at least $m$. The median exceeds the mean by at most $2m/5\le40$, attained at $0,0,100,100,100$. Replacing each score by $100$ minus itself reverses the difference, covering the other order.`,
+      solution: String.raw`Sort the scores $s_1\le\dots\le s_5$; the median is $m=s_3$. The three largest scores are at least $m$ and the two smallest are at least $0$, so the mean is at least $\frac{3m}5$ and the median exceeds the mean by at most $\frac{2m}5\le40$. Replacing every score $s$ by $100-s$ turns "mean minus median" into "median minus mean", so that difference is at most $40$ too. The scores $0,0,100,100,100$ give exactly $40$. The answer is $\boxed{40}$.`
     },
-    order: {
+    "p-ahsme72": {
       kind: "practice",
-      problem: String.raw`Two decreasing lists have total $12$ each. One begins $6,3$ and the other begins $5,5$, with one entry left in each. Can each win under some strictly decreasing positive weights?`,
-      proof: true,
-      solution: String.raw`The lists are $(6,3,3)$ and $(5,5,2)$. The initial balances are $1,-1,0$. By {{ref:parts}} the difference is $(w_1-w_2)-(w_2-w_3)$. Thus $(4,2,1)$ favors the first and $(4,3,1)$ the second. Ordering each list did not order their initial sums.`,
+      slug: "1972-ahsme-33",
+      answer: "C",
+      solution: String.raw`For the digits $a$, $b$, $c$ (hundreds, tens, units),
+$$\frac{100a+10b+c}{a+b+c}=1+\frac{9(11a+b)}{a+b+c}.$$
+For fixed $a$ and $b$, a larger $c$ makes this smaller, so $c=9$. Then with $a=1$ the value is $1+9\left(1+\frac1{10+b}\right)$, smallest for the largest allowed $b$, which is $8$: $1+9\cdot\frac{19}{18}=10.5$. Any $a\ge2$ gives at least $1+\frac{9\cdot22}{19}>10.5$. The large digits go to the places of small weight. The minimum is $10.5$, choice $\boxed{\text{(C)}}$.`
     },
-    middle: {
-      kind: "checkpoint",
-      q: String.raw`For the opening data $s=6,P=11$, find the product for which the centered cubic has constant term zero.`,
-      answer: "6",
-      solution: String.raw`One original entry must be the mean $2$. The other two have sum $4$ and product $11-8=3$, so the product is $6$.`,
-    },
-    vary: {
+    "p-umd06": {
       kind: "practice",
-      problem: String.raw`For nonnegative triples of sum $5$, pair sum $4$ and product $r$, determine the maximum of $r(1-r)$ and explain whether a repeated entry is required.`,
-      proof: true,
-      solution: String.raw`The expression is $1/4-(r-1/2)^2$. By {{ref:e8}} the product $1/2$ lies strictly between the endpoints, since $26\sqrt{13}>83.5$. Hence $1/4$ is attained and all three entries there are distinct. A repeated root would make the discriminant vanish.`,
+      slug: "2006-umd-hsmc-part-i-22",
+      answer: "C",
+      hints: [String.raw`When $p$ grows, $x$ falls. What happens to $x$ when the part below $q$ grows, and when the part below $r$ grows?`],
+      solution: String.raw`__Alternating directions.__ Write $x=\dfrac1{p+\frac1{T_q}}$, where $T_q=q+\frac1{T_r}$, $T_r=r+\frac1{T_s}$ and $T_s=s+\frac1t$. Making $p$ larger makes $x$ smaller. Making $T_q$ larger makes $\frac1{T_q}$ smaller and $x$ larger. In the same way $x$ increases with $T_s$ and decreases with $T_r$. So $x$ falls as $p$, $r$ or $t$ grows and rises as $q$ or $s$ grows.
+
+__Assign the numbers.__ For the largest $x$, the smallest number goes to the most influential falling position $p$, and the largest to $q$: $p=1$, $q=5$. Of $2,3,4$, the position $s$ wants the largest, $4$, and $r$ and $t$ get $2$ and $3$. Comparing the two remaining choices directly, $r=2$, $t=3$ gives $x=\frac{158}{187}$, while $r=3$, $t=2$ gives $\frac{154}{183}$, which is smaller (since $158\cdot183>154\cdot187$). So $t=3$, choice $\boxed{\text{(C)}}$.`
     },
-    unit: {
+    "e-stress": {
+      kind: "example",
+      title: "The opening, finished",
+      problem: String.raw`Nonnegative numbers have sum $6$ and sum of squares $14$. Find all possible values of their product, and the triples at the ends of that range.`,
+      answer: "6+2sqrt(3)/9",
+      solution: String.raw`__The depressed cubic.__ Here $s=6$ and $P=11$. Then $p=11-12=-1$, $h=\frac1{\sqrt3}$, $m=22-16=6$, so the shifted cubic is $z^3-z+(6-r)$ with $X=z+2$.
+
+__The interval.__ By {{ref:prodrange}}, the products are exactly the $r\ge0$ with $\lvert r-6\rvert\le2h^3=\frac2{3\sqrt3}=\frac{2\sqrt3}9$. Both ends are positive, so every product from $6-\frac{2\sqrt3}9$ to $6+\frac{2\sqrt3}9$ occurs.
+
+__The ends.__ At an end $\Delta=0$, so $z^3-z+(6-r)=(z-k)^2(z+2k)$ for some $k$; comparing the $z$ coefficients, $-3k^2=-1$ and $k=\pm\frac1{\sqrt3}$. With $X=z+2$: the largest product $6+\frac{2\sqrt3}9$ comes from $k=-\frac1{\sqrt3}$, the triple $2-\frac1{\sqrt3},\,2-\frac1{\sqrt3},\,2+\frac2{\sqrt3}$; the smallest from $k=\frac1{\sqrt3}$, the triple $2+\frac1{\sqrt3},\,2+\frac1{\sqrt3},\,2-\frac2{\sqrt3}$. The largest product is $\boxed{6+\frac{2\sqrt3}9}$, and both ends have two equal entries.`
+    },
+    "c-real": {
       kind: "checkpoint",
-      q: String.raw`How much does the sum of squares decrease on moving one unit from $9$ to $5$?`,
-      answer: "6",
-      solution: String.raw`The removal saves $81-64=17$, and the addition costs $36-25=11$. The net saving is $6$.`,
+      q: String.raw`A cubic $X^3-sX^2+PX-r$ with real coefficients has $\Delta\ge0$. What does that guarantee?`,
+      choices: [String.raw`Three nonnegative real roots.`, String.raw`Three real roots, possibly with a repeat, but not necessarily nonnegative.`, String.raw`Three distinct real roots.`, String.raw`At least one positive root.`],
+      answer: "B",
+      solution: String.raw`{{ref:disc}} decides only whether the roots are real; $\Delta=0$ allows a repeated root. Signs need a separate test: $X^3-X$ has $\Delta=4>0$ and the root $-1$. That is why {{ref:prodrange}} also checks the sign of the cubic at negative inputs.`
     },
-    balanced: {
+    "e-zero": {
+      kind: "example",
+      title: "When zero is an end",
+      problem: String.raw`Nonnegative numbers have sum $5$ and sum of products $4$. Find the range of their product.`,
+      answer: "(26sqrt(13)-70)/27",
+      solution: String.raw`__The interval.__ Here $p=4-\frac{25}3=-\frac{13}3$, so $h=\frac{\sqrt{13}}3$ and $2h^3=\frac{26\sqrt{13}}{27}$, and $m=\frac{20}3-\frac{250}{27}=-\frac{70}{27}$. The real triples have products in $\left[\frac{-70-26\sqrt{13}}{27},\frac{-70+26\sqrt{13}}{27}\right]$.
+
+__Intersect with $r\ge0$.__ The lower end is negative, so by {{ref:prodrange}} the products of nonnegative triples are exactly $0\le r\le\frac{26\sqrt{13}-70}{27}\approx0.879$.
+
+__The two ends are different in kind.__ At $r=0$ the cubic is $X(X^2-5X+4)=X(X-1)(X-4)$: the triple $0,1,4$, with no repeated entry. The upper end has $\Delta=0$, so two entries are equal there. A solution that tried only "two equal entries" would find the upper end and miss that the lower end is the boundary $r=0$. The range is $\boxed{\left[0,\frac{26\sqrt{13}-70}{27}\right]}$.`
+    },
+    "p-own-z": {
+      kind: "practice",
+      title: "The largest entry",
+      answer: "13/3",
+      problem: String.raw`Real numbers satisfy $x+y+z=5$ and $xy+yz+zx=3$. Find the largest possible value of $z$.`,
+      solution: String.raw`For a given $z$, the numbers $x$ and $y$ have sum $5-z$ and product $3-z(5-z)$, so they are real exactly when $(5-z)^2\ge4\left(3-5z+z^2\right)$, that is $3z^2-10z-13\le0$, or $(3z-13)(z+1)\le0$. So $-1\le z\le\frac{13}3$, and $z=\frac{13}3$ occurs with $x=y=\frac13$. The largest value is $\boxed{\frac{13}3}$. At the end of the range, the other two entries are equal.`
+    },
+    "p-own-q": {
+      kind: "practice",
+      title: "Three real roots",
+      answer: "-16",
+      problem: String.raw`Find the least real $q$ for which $z^3-12z+q$ has three real roots, counted with multiplicity.`,
+      solution: String.raw`By {{ref:disc}}, $\Delta=-4(-12)^3-27q^2=6912-27q^2\ge0$, that is $q^2\le256$. The least value is $q=\boxed{-16}$, where $z^3-12z-16=(z-4)(z+2)^2$ has a double root.`
+    },
+    "p-umd21": {
+      kind: "practice",
+      slug: "2021-umd-hsmc-part-i-16",
+      answer: "E",
+      solution: String.raw`__Necessary.__ Two distinct real roots each need $a^2>4b$ and $b^2>4a$. Then $a^4>16b^2>64a$, so $a^3>64$ and $a>4$.
+
+__Sufficient.__ For $a>4$ choose $b$ with $2\sqrt a<b<\frac{a^2}4$; such a $b$ exists because $\frac{a^2}4>2\sqrt a$ is $a^{3/2}>8$, true for $a>4$. Then $b^2>4a$ and $a^2>4b$. So the possible values are exactly $a>4$, choice $\boxed{\text{(E)}}$.`
+    },
+    "e-turn": {
+      kind: "example",
+      title: "An interior winner",
+      problem: String.raw`Nonnegative numbers have sum $6$ and sum of squares $14$, and their product is $r$. Find the largest possible value of $r(12-r)$.`,
+      answer: "36",
+      solution: String.raw`__Not an endpoint.__ $r(12-r)=36-(r-6)^2$. For $r_2>r_1$, $F(r_2)-F(r_1)=(r_2-r_1)(12-r_1-r_2)$, which is positive while $r_1+r_2<12$ and negative after: $F$ rises up to $r=6$ and falls after it. The turning point $r=6$ lies inside the interval $\left[6-\frac{2\sqrt3}9,6+\frac{2\sqrt3}9\right]$ of the opening.
+
+__The triple.__ The product $6$ comes from $1,2,3$, and then $r(12-r)=\boxed{36}$. No two entries are equal. The ends of the interval, where two entries are equal, give only $36-\frac4{27}$: checking "two equal entries" would have missed the answer.`
+    },
+    "c-mono": {
+      kind: "checkpoint",
+      q: String.raw`For nonnegative triples with fixed sum and fixed sum of products, which objective is certainly largest at a triple with two equal entries or with a zero entry?`,
+      choices: [String.raw`$r^2+r$, where $r$ is the product.`, String.raw`$r(12-r)$.`, String.raw`$(r-6)^2$ only when the interval contains $6$.`, String.raw`Every function of $r$.`],
+      answer: "A",
+      solution: String.raw`$r^2+r$ increases with $r$ for $r\ge0$, so its largest value is at the upper end of the product interval, where two entries are equal ({{ref:prodrange}}). Choice (B) can turn inside the interval, as in the last Example. Choice (C) is largest at an end, but the condition attached to it is wrong. Choice (D) fails for (B).`
+    },
+    "e-bmt23": {
+      kind: "example",
+      slug: "2023-bmt-algebra-8",
+      solution: String.raw`__What $t$ is.__ Let the roots be $p$, $q$, $r$ with $p^2+q^2=r^2$. By Vieta, $a=p+q+r$, $b=pq+qr+rp$ and $\frac{ab}t=pqr$, so $t=\frac{(p+q+r)(pq+qr+rp)}{pqr}$. This is unchanged by scaling, so take $r=1$, $p=\cos\theta$, $q=\sin\theta$ with $0<\theta<\frac\pi2$.
+
+__One parameter.__ Let $u=\cos\theta+\sin\theta$. Then $pq=\frac{u^2-1}2$, and as $\theta$ ranges over $\left(0,\frac\pi2\right)$, $u$ takes exactly the values $1<u\le\sqrt2$. Substituting,
+$$t=\frac{(1+u)\left(\frac{u^2-1}2+u\right)}{\frac{u^2-1}2}=\frac{u^2+2u-1}{u-1}.$$
+
+__Monotonic.__ For $1<u_1<u_2\le\sqrt2$,
+$$t(u_2)-t(u_1)=\frac{(u_2-u_1)\left(u_1u_2-u_1-u_2-1\right)}{(u_1-1)(u_2-1)},$$
+and $u_1u_2-u_1-u_2-1=(u_1-1)(u_2-1)-2<0$ because both factors are less than $\sqrt2-1$. So $t$ falls as $u$ rises, and its least value is at the end $u=\sqrt2$, the isosceles right triangle:
+$$t=\frac{1+2\sqrt2}{\sqrt2-1}=(1+2\sqrt2)(\sqrt2+1)=\boxed{5+3\sqrt2}.$$
+The symmetric guess $p=q$ is right here, but only because $t$ is monotonic in $u$.`
+    },
+    "p-ahsme84": {
+      kind: "practice",
+      slug: "1984-ahsme-24",
+      answer: "E",
+      solution: String.raw`Real roots need $a^2\ge8b$ and $4b^2\ge4a$, that is $b^2\ge a$. Then $a^4\ge64b^2\ge64a$, so $a\ge4$, and $b\ge\sqrt a\ge2$. Hence $a+b\ge6$. Both equalities hold at $a=4$, $b=2$, where $16=8\cdot2$ and $4=4$. The smallest value is $6$, choice $\boxed{\text{(E)}}$.`
+    },
+    "p-own-vary": {
+      kind: "practice",
+      title: "A turning point inside",
+      answer: "1/4",
+      problem: String.raw`Nonnegative numbers have sum $5$ and sum of products $4$, and their product is $r$. Find the largest possible value of $r(1-r)$. Is it attained at a triple with two equal entries?`,
+      solution: String.raw`$r(1-r)=\frac14-\left(r-\frac12\right)^2\le\frac14$, with equality at $r=\frac12$. By {{ref:e-zero}}, the products fill $\left[0,\frac{26\sqrt{13}-70}{27}\right]$, and $\frac12$ lies strictly inside, since $26\sqrt{13}>83.5$. So the largest value is $\boxed{\frac14}$. It is attained at a triple with product $\frac12$, which is not an end of the interval, so $\Delta>0$ there and the three entries are distinct.`
+    },
+    "c-unit": {
+      kind: "checkpoint",
+      q: String.raw`Two entries of a list of whole numbers are $9$ and $5$. By how much does the sum of the squares of the list fall when one unit is moved from the $9$ to the $5$?`,
+      answer: "6",
+      solution: String.raw`Removing a unit from $9$ saves $81-64=17$, and adding it to $5$ costs $36-25=11$. The net saving is $17-11=6$. In the notation below it is $d_8-d_5=17-11$.`
+    },
+    "e-cap": {
+      kind: "example",
+      title: "Balancing under a cap",
+      problem: String.raw`Three nonnegative whole numbers add to $11$. Find the least possible sum of their squares, and then the least possible sum if the first number is at most $2$.`,
+      answer: "45",
+      solution: String.raw`__No cap.__ Here $11=3\cdot3+2$, so by {{ref:balance}} the best list is $3,4,4$, with $9+16+16=41$. Rounding the real optimum $\frac{11}3$ to $4,4,4$ would break the total.
+
+__The cap.__ With the first entry at most $2$, any list with first entry below $2$ can move a unit into it from a larger entry and lower the cost, so the first entry is $2$. The other two add to $9$ and are balanced: $4,5$. The least sum is $4+16+25=\boxed{45}$. To see that no other list does better, compare any list $(2,b,c)$ with $b+c=9$: by {{ref:balance}} for two entries, $b^2+c^2\ge16+25$.`
+    },
+    "e-amc00": {
       kind: "example",
       slug: "2000-amc-10-20",
-      title: "A disguised product",
-      solution: String.raw`Add the fixed $A+M+C+1=11$ to obtain $(A+1)(M+1)(C+1)$. The new positive integers add to $13$. If two entries $a<b$ differ by at least two, replacing them by $a+1,b-1$ increases their product by $b-a-1$. The third factor is positive, so a maximizing triple must be balanced.
+      solution: String.raw`__A product.__ Adding $A+M+C+1=11$ to the expression gives $(A+1)(M+1)(C+1)$. So we maximize a product of three positive integers with sum $13$.
 
-The factors are $4,4,5$ in some order. Subtracting $11$ gives $69$, choice (C). The entries $3,3,4$ check that the bound is attained.`,
+__Balance.__ If two factors $u\le v-2$, replacing them by $u+1$ and $v-1$ changes their product by $(u+1)(v-1)-uv=v-u-1>0$, and the third factor is positive. So at the maximum the factors differ by at most $1$: they are $4,4,5$, with product $80$. The answer is $80-11=69$, choice $\boxed{\text{(C)}}$, at $A=M=3$, $C=4$ in some order.`
     },
-    signs: {
+    "e-ahsme99": {
+      kind: "example",
+      slug: "1999-ahsme-28",
+      solution: String.raw`__Count kinds.__ Let the sequence have $a$ entries $-1$, $b$ entries $1$ and $c$ entries $2$; zeros change nothing. Then
+$$-a+b+2c=19,\qquad a+b+4c=99.$$
+Subtracting, $2a+2c=80$, so $a=40-c$ and $b=19+a-2c=59-3c$.
+
+__The objective is linear in $c$.__ $\sum x_i^3=-a+b+8c=-(40-c)+(59-3c)+8c=19+6c$. The constraints $a\ge0$ and $b\ge0$ allow exactly $0\le c\le19$. So $m=19$ (at $c=0$) and $M=19+114=133$ (at $c=19$), and $\frac Mm=7$, choice $\boxed{\text{(E)}}$.`
+    },
+    "p-own-cap": {
+      kind: "practice",
+      title: "Three places, one cap",
+      answer: "154",
+      problem: String.raw`Three positive whole numbers add to $20$, and the first is at most $3$. Find the least possible value of the sum of their squares.`,
+      solution: String.raw`As in {{ref:e-cap}}, the cap is filled: a first entry below $3$ could take a unit from a larger entry and lower the cost. The other two add to $17$ and are balanced: $8,9$. The least value is $9+64+81=\boxed{154}$.`
+    },
+    "p-smt18": {
       kind: "practice",
       slug: "2018-smt-algebra-6",
       answer: "49",
-      hints: ["Which sums are possible before squaring?"],
-      solution: String.raw`For $S=\sum a_i$ the pair sum is $(S^2-2018)/2$. Now $S$ is even, so its least possible magnitude above $\sqrt{2018}$ is $46$. It occurs with $1032$ plus signs and $986$ minus signs. Thus the smallest positive value is $(2116-2018)/2=49$.`,
+      solution: String.raw`Let $S=a_1+\dots+a_{2018}$. Since each $a_k^2=1$, $S^2=2018+2\sum_{i<j}a_ia_j$, so the sum is $\frac{S^2-2018}2$. It is positive exactly when $S^2>2018$. Now $S$ is the number of $+1$'s minus the number of $-1$'s, and these add to $2018$, so $S$ is even. The least even $\lvert S\rvert$ with $S^2>2018$ is $46$, since $44^2=1936$ and $46^2=2116$. It occurs with $1032$ plus signs and $986$ minus signs. The smallest positive value is $\frac{2116-2018}2=\boxed{49}$.`
     },
-    eq: {
-      kind: "checkpoint",
-      q: String.raw`For $a=5,b=4,c=3$ how many of the three terms in Schur's sum are strictly positive?`,
-      answer: "2",
-      solution: "The extreme entries give products of like signs. Only the middle entry gives opposite signs. This identifies the term requiring compensation.",
-    },
-    binary: {
+    "p-pumac09b": {
       kind: "practice",
-      slug: "2018-pumac-division-a-algebra-5",
-      answer: "174762",
-      hints: ["What values nearest zero can a signed sum of the powers attain?"],
-      solution: String.raw`Put $S=\sum_{k=0}^9\epsilon_k2^k$. Squaring gives $2m=S^2-\sum_{k=0}^9 4^k$ at a minimizing assignment. The sum $S$ is odd, so $S^2\ge1$. Taking the largest term positive and every other term negative gives $512-511=1$. Thus the minimum is $(1-(4^{10}-1)/3)/2=-174762$, and its magnitude is $174762$.`,
+      slug: "2009-pumac-division-a-algebra-7",
+      answer: "511",
+      solution: String.raw`With $a$ entries $-1$, $b$ entries $1$ and $c$ entries $2$: $-a+b+2c=7$ and $a+b+256c=2009$. Subtracting, $2a+254c=2002$, so $a=1001-127c$ and $b=1008-129c$; these are nonnegative exactly for $0\le c\le7$. The sum of ninth powers is $-a+b+512c=7+510c$, from $m=7$ to $M=3577$, and $\frac Mm=\boxed{511}$.`
     },
-    weighted: {
+    "p-amc05": {
       kind: "practice",
-      slug: "2024-bmt-algebra-8",
-      answer: "128",
-      hints: ["Which equalities follow by subtracting the constraints?", "Which position receives the exceptional value?"],
-      solution: String.raw`Subtract the equalities in pairs. For example $(w-z)(x-y)=0$. By symmetry suppose a pair agrees, say $x=y$. Then $wx+xz=wz+x^2$ gives $(w-x)(x-z)=0$. Hence three entries coincide. We can use symmetry for these constraints, but must restore the weights for the objective.
+      slug: "2005-amc-12b-20",
+      answer: "C",
+      solution: String.raw`__Balance.__ The eight numbers add to $8$. If one group adds to $u$, the value is $u^2+(8-u)^2=2(u-4)^2+32$, smallest when $u$ is as close to $4$ as possible.
 
-Write the repeated value as $u$ and the exceptional one as $v=\alpha/u-u$. If its weight is $j$ the cost is $(10-2j)u+j\alpha/u$. AM–GM bounds this below by $2\sqrt{j(10-2j)\alpha}$. For $j=1,2,3,4$ the products are $8,12,12,8$. The universal bound $2\sqrt{8\alpha}$ is attained with $j=1$, $u=\sqrt{\alpha/8}$ and $v=7u$. Equating it to $\alpha/2$ yields $\alpha=128$.`,
+__Can $u=4$?__ The group containing $13$ would need three other numbers adding to $-9$. An odd total needs an odd number of odd entries among $-7,-5,-3$. All three give $-15$. One odd entry and two of $-2,2,4,6$ would need the two even entries to add to $-2$, $-4$ or $-6$, and no two of them do. So $u\ne4$.
+
+__$u=3$ works.__ $13-7-5+2=3$, and the rest add to $5$. The least value is $2+32=34$, choice $\boxed{\text{(C)}}$.`
     },
-    odd: {
+    "p-hmmt12": {
+      kind: "practice",
+      slug: "2012-hmmt-february-algebra-2",
+      answer: "168",
+      solution: String.raw`With $r$ red, $b$ blue and $y$ yellow cards, $r+b+y=15$ and the score is $r+2rb+3by$. For a fixed $b$, put $y=15-b-r$: the score is $r(1-b)+3b(15-b)$. For $b\ge2$ it is largest with $r=0$, giving $3b(15-b)$, which is largest for the balanced split $b=7$ or $b=8$: $3\cdot56=168$. For $b=0$ and $b=1$ the score is at most $15$ and $42$. The maximum is $\boxed{168}$.`
+    },
+    "p-smt23": {
+      kind: "practice",
+      slug: "2023-smt-algebra-3",
+      answer: "5339",
+      hints: [String.raw`Number the added columns $1$ to $19$ and the added rows $1$ to $19$. For one column and one row, which is added first, and how does that order show up in the costs?`],
+      solution: String.raw`__The cost as a sum over pairs.__ Call the step that raises the width from $i$ to $i+1$ column $i$, and the step that raises the height from $j$ to $j+1$ row $j$. Column $i$ costs $h^2$, where $h$ is the height at that moment, and $h^2=1+\sum(2j+1)$ over the rows $j$ already added. Likewise row $j$ costs $1+\sum(2i+1)$ over the columns $i$ already added. For each pair $(i,j)$ exactly one of the two steps comes first: if row $j$ comes first it adds $c_{ij}=2j+1$ to the cost of column $i$, and otherwise column $i$ adds $c_{ij}=2i+1$ to the cost of row $j$. The $38$ steps also cost $1$ each, so the cost is $38+\sum c_{ij}$. Since $c_{ij}\ge2\min(i,j)+1$,
+$$\text{cost}\ge38+\sum_{i,j=1}^{19}\bigl(2\min(i,j)+1\bigr).$$
+
+__Equality.__ Adding a column and a row alternately makes the step with the smaller index come first in every pair. The bound is $38+361+2\sum_{i,j}\min(i,j)=399+2\cdot2470=\boxed{5339}$, using $\sum_{i,j=1}^n\min(i,j)=\frac{n(n+1)(2n+1)}6$.`
+    },
+    "c-schur": {
+      kind: "checkpoint",
+      q: String.raw`For $a=5$, $b=4$, $c=3$ and $t=1$, how many of the three terms $a(a-b)(a-c)$, $b(b-c)(b-a)$, $c(c-a)(c-b)$ are positive?`,
+      answer: "2",
+      solution: String.raw`The terms are $5\cdot1\cdot2=10$, $4\cdot1\cdot(-1)=-4$ and $3\cdot(-2)\cdot(-1)=6$. The largest and smallest numbers give products of like signs; only the middle one gives a negative term, which the proof pays for with the first term.`
+    },
+    "e-schur3": {
+      kind: "example",
+      title: "Two equality cases",
+      problem: String.raw`Nonnegative numbers $a$, $b$, $c$ satisfy $a+b+c=2$. Find the largest possible value of $8(ab+bc+ca)-9abc$, and every triple where it is attained.`,
+      answer: "8",
+      solution: String.raw`__Schur in symmetric form.__ For $t=1$, expanding the three terms of {{ref:schur}} gives
+$$\begin{aligned}&a^3+b^3+c^3+3abc\\&\quad-\left(a^2b+a^2c+b^2a+b^2c+c^2a+c^2b\right)\ge0.\end{aligned}$$
+With $s=a+b+c$, $P=ab+bc+ca$, $r=abc$, the cubes add to $s^3-3sP+3r$ and the six mixed terms to $sP-3r$, so this is $s^3-4sP+9r\ge0$.
+
+__Apply it.__ With $s=2$: $8-8P+9r\ge0$, that is $8P-9r\le8$. Equality holds exactly in Schur's equality cases: $a=b=c=\frac23$, or two entries equal to $1$ and the third $0$. Both give $8$: $8\cdot\frac43-9\cdot\frac8{27}=8$ and $8\cdot1-0=8$. The largest value is $\boxed8$.
+
+__Why the two-equal guess is safe here.__ For a fixed $P$, the objective $8P-9r$ falls as $r$ rises, so it is largest at the least product of the interval in {{ref:prodrange}}: either $r=0$ or a repeated pair. Both kinds of end appear among the equality cases.`
+    },
+    "e-bmt24": {
+      kind: "example",
+      slug: "2024-bmt-algebra-8",
+      solution: String.raw`__The constraint forces three equal.__ Subtracting the equations in pairs,
+$$\begin{gathered}(w-z)(x-y)=0,\qquad(w-y)(x-z)=0,\\(w-x)(y-z)=0.\end{gathered}$$
+Suppose no three of $w,x,y,z$ are equal. The first equation gives $w=z$ or $x=y$; say $x=y$ (the case $w=z$ is the same with the roles exchanged). Then the third gives $w=x$ or $y=z$, either of which makes three equal. So three of the four are equal; call the common value $v$ and the fourth $u$. Each equation then reads $uv+v^2=\alpha$, so $u=\frac{\alpha-v^2}v$, with $0<v<\sqrt\alpha$.
+
+__The weights decide which three.__ The objective is $w+2x+3y+4z$. If the odd one is $w$, it is $u+9v=\frac\alpha v+8v$; if it is $x$, $y$ or $z$, it is $2u+8v$, $3u+7v$ or $4u+6v$, that is $\frac{2\alpha}v+6v$, $\frac{3\alpha}v+4v$, $\frac{4\alpha}v+2v$. By AM–GM these are at least $2\sqrt{8\alpha}$, $2\sqrt{12\alpha}$, $2\sqrt{12\alpha}$, $2\sqrt{8\alpha}$. The least is $4\sqrt{2\alpha}$, attained for example at $v=\sqrt{\alpha/8}$ with $w=u$, where $u=\frac{7\alpha/8}{\sqrt{\alpha/8}}>0$.
+
+__Solve.__ $4\sqrt{2\alpha}=\frac\alpha2$ gives $\sqrt\alpha=8\sqrt2$ and $\alpha=\boxed{128}$. The constraints are symmetric, but the minimum is not at a symmetric point: the large weight $4$ must sit on a small entry.`
+    },
+    "p-chmmc20": {
+      kind: "practice",
+      slug: "2020-chmmc-individual-13",
+      answer: "-8",
+      hints: [String.raw`Name the three gaps $a-b$, $b-c$, $c-d$. What is $d-a$ in terms of them, and which configuration of the gaps makes the left side smallest for a given total?`],
+      solution: String.raw`__Gaps.__ Let $p=a-b$, $q=b-c$, $u=c-d$, all at least $0$, and $S=p+q+u=a-d$. With $e_2=pq+qu+up$ and $e_3=pqu$, the identities $p^3+q^3+u^3=S^3-3Se_2+3e_3$ and $12S^2-12\left(p^2+q^2+u^2\right)=24e_2$ turn the left side into
+$$L=3S^3-(3S-24)e_2+(3+2020S)e_3.$$
+We want the largest $S$ for which $L=1536$ is possible.
+
+__A lower bound.__ Always $e_3\ge0$ and $e_2\le\frac{S^2}3$. If $S>8$, the coefficient $3S-24$ is positive, so
+$$\begin{aligned}L&\ge3S^3-(3S-24)\frac{S^2}3=2S^3+8S^2\\&>2\cdot512+8\cdot64=1536.\end{aligned}$$
+So $L=1536$ forces $S\le8$.
+
+__Attained.__ At $S=8$ the gaps $(8,0,0)$ give $L=3\cdot512=1536$. So $d-a=-S\ge-8$, and the minimum is $\boxed{-8}$, for example at $a=8$, $b=c=d=0$.`
+    },
+    "p-own-schur": {
+      kind: "practice",
+      title: "Schur in a classical inequality",
+      proof: true,
+      problem: String.raw`Nonnegative numbers $a$, $b$, $c$ satisfy $a+b+c=1$. Prove that $ab+bc+ca-2abc\le\frac7{27}$.`,
+      solution: String.raw`Let $P=ab+bc+ca$ and $r=abc$. By the symmetric form of Schur's inequality with $s=1$, $1-4P+9r\ge0$, so $r\ge\frac{4P-1}9$. If $4P\ge1$, then
+$$P-2r\le P-\frac{2(4P-1)}9=\frac{P+2}9\le\frac{\frac13+2}9=\frac7{27},$$
+using $P\le\frac{s^2}3=\frac13$. If $4P<1$, then $P-2r\le P<\frac14<\frac7{27}$. Equality holds at $a=b=c=\frac13$.`
+    },
+    "r-own-support": {
+      kind: "practice",
+      title: "The best supporting line",
+      answer: "3",
+      problem: String.raw`Find the largest $k$ such that $x^3\ge kx-2$ for every $x\ge0$.`,
+      solution: String.raw`At $x=1$ the inequality says $1\ge k-2$, so $k\le3$. For $k=3$, $x^3-3x+2=(x-1)^2(x+2)\ge0$ for $x\ge0$. The largest $k$ is $\boxed3$, the slope of the supporting line at the contact point $1$.`
+    },
+    "r-own-disc": {
+      kind: "practice",
+      title: "Distinct real roots",
+      answer: "3",
+      problem: String.raw`For how many integers $q$ does $z^3-3z+q$ have three distinct real roots?`,
+      solution: String.raw`By {{ref:disc}}, the roots are real and distinct exactly when $\Delta=-4(-3)^3-27q^2=108-27q^2>0$, that is $q^2<4$. The integers are $-1$, $0$, $1$: there are $\boxed3$. At $q=\pm2$ two roots coincide.`
+    },
+    "r-amc10": {
+      kind: "practice",
+      slug: "2010-amc-12b-14",
+      answer: "B",
+      solution: String.raw`The sums $a+b$, $c+d$ and $d+e$ are each at most $M$, and together they cover $a+b+c+d+e=2010$ with $d$ counted twice. So $2010<(a+b)+(c+d)+(d+e)\le3M$, and $M\ge671$. The list $670,1,670,1,668$ has sum $2010$ and largest adjacent sum $671$. The answer is $671$, choice $\boxed{\text{(B)}}$.`
+    },
+    "r-own-int": {
+      kind: "practice",
+      title: "Whole numbers in the opening",
+      answer: "36",
+      problem: String.raw`Nonnegative whole numbers $a$, $b$, $c$ have sum $6$ and sum of squares $14$. Let $r=abc$. Find the largest possible value of $r(12-r)$.`,
+      solution: String.raw`Whole numbers with squares adding to $14$ and sum $6$: each square is at most $14$, so each number is at most $3$, and the only possibility up to order is $1,2,3$ (since $9+4+1=14$). So $r=6$ and $r(12-r)=\boxed{36}$. The whole interval of real products collapses to one point.`
+    },
+    "r-umd07": {
       kind: "practice",
       slug: "2007-umd-hsmc-part-i-24",
       answer: "A",
-      solution: String.raw`Twice the sum is $(\sum x_i)^2-\sum x_i^2\ge-2007$. The sum itself is integral and so at least $-1003$. Taking $1003$ ones, $1003$ negative ones and one zero attains the bound, choice (A).`,
+      solution: String.raw`Let $T=x_1+\dots+x_{2007}$ and let $k$ be the number of nonzero $x_i$. Then $T^2=k+2S$, so $S=\frac{T^2-k}2\ge\frac{-2007}2$, and since $S$ is a whole number, $S\ge-1003$. Taking $1003$ entries $1$, $1003$ entries $-1$ and one $0$ gives $T=0$, $k=2006$ and $S=-1003$, choice $\boxed{\text{(A)}}$.`
     },
+    "r-own-range": {
+      kind: "practice",
+      title: "The largest product",
+      answer: "2sqrt(3)/9",
+      problem: String.raw`Nonnegative numbers $a$, $b$, $c$ satisfy $a+b+c=3$ and $ab+bc+ca=2$. Find the largest possible value of $abc$.`,
+      solution: String.raw`Here $p=2-3=-1$, so $h=\frac1{\sqrt3}$ and $2h^3=\frac{2\sqrt3}9$, and $m=2-2=0$. By {{ref:prodrange}} the products are exactly $0\le r\le\frac{2\sqrt3}9$. The largest is $\boxed{\frac{2\sqrt3}9}$, at the triple $1-\frac1{\sqrt3},\,1-\frac1{\sqrt3},\,1+\frac2{\sqrt3}$.`
+    },
+    "r-pumac18": {
+      kind: "practice",
+      slug: "2018-pumac-division-a-algebra-5",
+      answer: "174762",
+      solution: String.raw`Let $S=\sum_{k=0}^9\epsilon_k2^k$. Then $S^2=\sum_k4^k+2\sum_{i>j}\epsilon_i\epsilon_j2^{i+j}$, so the double sum is $\frac{S^2-\sum_k4^k}2=\frac{S^2-349525}2$, using $\sum_{k=0}^94^k=\frac{4^{10}-1}3$. Now $S$ is odd, so $S^2\ge1$, and $S=1$ occurs: $512-(1+2+\dots+256)=1$. So $m=\frac{1-349525}2=-174762$ and $\lvert m\rvert=\boxed{174762}$.`
+    },
+    "r-lehigh16": {
+      kind: "practice",
+      slug: "2016-lehigh-math-contest-40",
+      answer: "200sqrt(3)/63",
+      solution: String.raw`For a point inside the triangle, call its distances to the sides of lengths $5$, $7$, $8$ by $x$, $y$, $z$. The triangle has area $\sqrt{10\cdot5\cdot3\cdot2}=10\sqrt3$, so $5x+7y+8z=20\sqrt3$, and every positive solution comes from an interior point. By AM–GM on $5x$, $7y$, $8z$, their product is at most $\left(\frac{20\sqrt3}3\right)^3$, with equality when all three equal $\frac{20\sqrt3}3$. So the largest product is
+$$xyz=\frac{\left(\frac{20\sqrt3}3\right)^3}{280}=\boxed{\frac{200\sqrt3}{63}}.$$`
+    },
+    "h-hmmt13": {
+      kind: "practice",
+      slug: "2013-hmmt-february-algebra-5",
+      answer: "1+sqrt(5)",
+      hints: [String.raw`The number $-1$ is $i^2$. How is $g(-1)$ related to the values of $f$ at $i$ and $-i$?`],
+      solution: String.raw`__Evaluate at $i$.__ $g(-1)=\prod\left(-1-r^2\right)=-\prod(i-r)(-i-r)$. Since $f(x)=\prod(x-r)$, this is $-f(i)f(-i)$, and $f(-i)$ is the conjugate of $f(i)$ because $a$ and $b$ are real. With $f(i)=-i-a+bi-1=-(a+1)+(b-1)i$,
+$$g(-1)=-\left[(a+1)^2+(b-1)^2\right]=-5.$$
+
+__The largest $b$.__ So $(a+1)^2+(b-1)^2=5$, and $b\le1+\sqrt5$, with equality at $a=-1$. Any real $a$, $b$ give a cubic with some roots, so the maximum is $b=\boxed{1+\sqrt5}$.`
+    },
+    "h-hmmt14": {
+      kind: "practice",
+      slug: "2014-hmmt-february-algebra-7",
+      answer: "5151/50",
+      hints: [String.raw`Suppose $M>0$. How many of the numbers are at least $M$, and what can you say about the sum of the others?`],
+      solution: String.raw`__Reduce.__ If $M=0$ there is nothing to prove; replacing every $x_i$ by $-x_i$ changes the sign of $M$, so assume $M>0$. Sort the numbers; the $51$ largest are at least $M$, and the other $50$ add to $-T$, where $T$ is the sum of the $51$ largest, so $T\ge51M$.
+
+__Two bounds.__ The $51$ largest have squares adding to at least $51M^2$. The other $50$ add to $-T$, so by the QM–AM inequality their squares add to at least $\frac{T^2}{50}\ge\frac{51^2M^2}{50}$. Together,
+$$\sum x_i^2\ge51M^2+\frac{2601}{50}M^2=\frac{5151}{50}M^2.$$
+
+__Sharp.__ Fifty numbers equal to $-\frac{51}{50}$ and fifty-one equal to $1$ add to $0$, have median $1$, and give equality. So $c=\boxed{\frac{5151}{50}}$.`
+    },
+    "h-arml14": {
+      kind: "practice",
+      slug: "2014-arml-individual-10",
+      answer: "136",
+      hints: [String.raw`Let $m$ be the smallest of $g(1),\dots,g(20)$. Which lower bound does each $g(k)$ satisfy in terms of $m$?`],
+      solution: String.raw`__Reduce to one parameter.__ Taking $x=y$ gives $2g(y)>y^2$, so every value of $g$ is positive and $g(y)\ge221$ for $y\ge21$. Let $m$ be the least of $g(1),\dots,g(20)$, attained at $y_0$. For $k\le20$, taking $x=k$ and $y=y_0$ gives $g(k)>k^2-m$, so
+$$g(k)\ge F_k(m)=\max\left(m,\;k^2+1-m\right).$$
+Conversely, for any integer $m$ with $1\le m\le221$, the function equal to $F_k(m)$ at $k\le20$ and to $x^2$ at $x\ge21$ is tenuous. So the least possible sum is the least value of $F(m)=\sum_{k=1}^{20}F_k(m)$, and a function with the least sum must equal $F_k(m)$ at every $k\le20$, where $m$ is its own least value there.
+
+__Balance the two kinds of term.__ When $m$ rises by $1$, a term with $k^2+1\le2m$ rises by $1$, and a term with $k^2+1\ge2m+2$ falls by $1$. For $51\le m\le60$, the ten terms $k\le10$ rise ($k^2+1\le101$) and the ten terms $k\ge11$ fall ($k^2+1\ge122$), so $F$ is constant from $m=51$ to $m=61$. Below $51$ more terms fall than rise, and above $61$ more rise, so these are exactly the minimizing values. The least sum is $F(51)=10\cdot51+\sum_{k=11}^{20}\left(k^2-50\right)=510+1985=2495$.
+
+__The value at $14$.__ For $51\le m\le61$, $g(14)=\max(m,197-m)=197-m$, which is least at $m=61$: $g(14)=\boxed{136}$.`
+    },
+    "h-cmimc17": {
+      kind: "practice",
+      slug: "2017-cmimc-algebra-8",
+      answer: "286",
+      hints: [String.raw`Which quadratic in $k$ is $0$ at $k=5$ and $k=6$, and what is its sign at every other integer?`, String.raw`For the maximum, which quadratic is $0$ at $k=1$ and $k=10$?`],
+      solution: String.raw`__A supporting quadratic for the minimum.__ The quadratic $(k-5)(k-6)$ is at least $0$ at every integer $k$. Since $(k-5)(k-6)=k^2-11k+30$,
+$$\begin{aligned}\sum k^2a_k&=\sum(k-5)(k-6)a_k+11\cdot80-30\cdot15\\&\ge430,\end{aligned}$$
+with equality when every $a_k$ with $k\ne5,6$ is $0$: $a_5+a_6=15$ and $5a_5+6a_6=80$ give $a_5=10$, $a_6=5$. So $m=430$.
+
+__The maximum.__ Now $(k-1)(k-10)=k^2-11k+10\le0$ for $1\le k\le10$, so
+$$\sum k^2a_k=\sum(k-1)(k-10)a_k+880-150\le730,$$
+with equality only if all the weight is at $k=1$ and $k=10$. That needs $a_1+a_{10}=15$ and $a_1+10a_{10}=80$, so $9a_{10}=65$, which is impossible. The penalty $\sum(k-1)(k-10)a_k$ is a sum of terms $-8,-14,-18,\dots$ at $k=2,3,4,\dots$, and the constraints say $\sum(k-1)a_k=65$. Putting $a_{10}=7$ uses $63$ of it; the remaining $2$ is one entry at $k=3$ (penalty $-14$) or two at $k=2$ (penalty $-16$). Any other choice uses fewer tens and pays more. So $M=730-14=716$ at $a_1=7$, $a_3=1$, $a_{10}=7$. Then $M-m=\boxed{286}$.`
+    },
+    "h-hmmt99": {
+      kind: "practice",
+      slug: "1999-hmmt-february-advanced-topics-10",
+      answer: "4/9",
+      hints: [String.raw`What do the three quantities add to?`, String.raw`Write them in terms of $x+y$ and $xy$. Which condition on these two numbers says that $x$ and $y$ are real?`],
+      solution: String.raw`__The sum.__ With $s=x+y$ and $p=xy$, the three quantities are $p$, $1-s+p$ and $s-2p$, and they add to $1$. So the largest is at least $\frac13$, but equality would need $s=1$ and $p=\frac13$, and then $s^2<4p$: no real $x$, $y$.
+
+__The bound.__ Suppose all three are less than $\frac49$. Then $s<\frac49+2p$ and $s>\frac59+p$, so $p>\frac19$. Real $x$ and $y$ need $s^2\ge4p$, so $\left(\frac49+2p\right)^2>4p$, that is $81p^2-45p+4>0$, or $(9p-1)(9p-4)>0$. With $p>\frac19$ this gives $p>\frac49$, contradicting $p<\frac49$. So the largest quantity is at least $\frac49$.
+
+__Attained.__ At $x=y=\frac23$ the quantities are $\frac49$, $\frac19$, $\frac49$. The minimum is $\boxed{\frac49}$. The extremum sits where the realness condition $s^2=4p$ is an equality, that is where $x=y$.`
+    }
   },
-  review: {
-    title: "Review Problems",
-    items: ["r1", "r2", "r4", "odd", "r6", "r8", "h3", "r10", "r11", "h4", "r12", "r3", "m1", "m2"],
-  },
-  challenge: {
-    title: "Challenge Problems",
-    items: ["binary", "h5", "h1", "h2", "weighted"],
-  },
+  review: { title: "Review Problems", items: ["r-own-support", "r-own-disc", "r-amc10", "r-own-int", "r-umd07", "r-own-range", "r-pumac18", "r-lehigh16"] },
+  challenge: { title: "Challenge Problems", items: ["h-hmmt13", "h-hmmt14", "h-arml14", "h-cmimc17", "h-hmmt99"] }
 };

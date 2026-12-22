@@ -13,16 +13,11 @@ Now try to find
 $$\frac1{a+1}+\frac1{b+1}+\frac1{c+1}.$$
 A rational root would make the calculation easier, but neither $1$ nor $-1$ works. In fact that second failure is good news. What does $P(-1)$ tell us about the denominators?
 
-There are two promising starts. One is to combine the fractions and look for symmetric expressions, as in A3.2. The other is to imagine a polynomial whose three roots are the three fractions. If you choose the second start, which coefficient would end the problem? Try carrying one route through before reading the comparison.
+There are two promising starts. One is to combine the fractions and look for symmetric expressions, as in Chapter A3.2. The other is to imagine a polynomial whose three roots are the three fractions. If you choose the second start, which coefficient would end the problem? Try carrying one route through before reading the comparison.
 
 Throughout the chapter we shall have to decide what a polynomial records. A list of roots remembers repetitions. A list of distinct values forgets them. Even a complete list of values at a few inputs may leave some coefficients free. We shall use each of these distinctions to decide how much calculation a question needs.
 
-### What you need
-
-- Power sums and transformations (A2.13.1, A2.13.2), interpolation (A2.13.3) and rational roots (A2.13.4).
-- Complex conjugates and roots of unity (A2.20.1, A2.20.4).
-- Polynomial division and remainders (A2.14.2).
-- Recovering inputs and symmetric systems (A3.1.5, A3.2.1).` },
+The chapter starts from what Algebra II proved about polynomials: Vieta's formulas and power sums (A2.13.1), transformed roots (A2.13.2), interpolation (A2.13.3), division with remainder (A2.14.2) and complex roots (A2.20.1). Section A3.3.1 turns sums over roots into coefficients, and Section A3.3.2 detects repeated roots without derivatives. Sections A3.3.3 and A3.3.4 rebuild a polynomial from values and from remainders, and Section A3.3.5 solves identities between polynomials. Section A3.3.6 handles transformations that are not one-to-one, where a symmetric computation must be followed by a count of collisions. Section A3.3.7, a second pass, locates real roots that cannot be found.` },
   sections: {
     "A3.3.1": { body: String.raw`Two ideas turn questions about unknown roots into questions about known coefficients.
 
@@ -304,7 +299,9 @@ The contest question below permits complex square roots. The argument using an o
 {{item:p-umd97}}
 
 {{item:p-aime05}}` },
-    "A3.3.7": { body: String.raw`A polynomial is continuous because sums and products preserve continuity. We use the intermediate value property here. On a closed interval a continuous real function takes every value between its endpoint values. Locating real roots without finding them uses three facts about polynomials with real coefficients.
+    "A3.3.7": { body: String.raw`__Optional.__ This section is a second pass on Sections A3.3.2 and A3.3.6. Nothing later in this book depends on it.
+
+A polynomial is continuous because sums and products preserve continuity. We use the intermediate value property here. On a closed interval a continuous real function takes every value between its endpoint values. Locating real roots without finding them uses three facts about polynomials with real coefficients.
 
 - __Sign changes.__ If $P(a)$ and $P(b)$ have opposite signs, $P$ has a root between $a$ and $b$ (a polynomial's graph is unbroken). It may have three, or five.
 - __Degree.__ A polynomial of degree $n$ has at most $n$ real roots, and odd degree forces at least one.
@@ -356,15 +353,17 @@ Short reference versions: [[newtons-sums]], [[root-transformations]], [[lagrange
   items: {
     "m-repeat": {
       kind: "practice",
+      title: "A remainder at a repeated node",
       problem: String.raw`A polynomial $P$ of degree at most two vanishes at $-1$ and leaves remainder $1+2(x-1)$ modulo $(x-1)^2$. Find $P(0)$.`,
       answer: "-1/4",
-      solution: String.raw`Write $P=1+2(x-1)+c(x-1)^2$. At $-1$ this gives $-3+4c=0$, hence $P(0)=-1+3/4=-1/4$. The construction satisfies both conditions.`,
+      solution: String.raw`Write $P=1+2(x-1)+c(x-1)^2$. At $-1$ this gives $-3+4c=0$, so $c=\frac34$ and $P(0)=1-2+\frac34=\boxed{-\frac14}$. This $P$ has degree two, vanishes at $-1$, and its remainder modulo $(x-1)^2$ is $1+2(x-1)$ by construction, so it meets both conditions.`,
     },
     "m-freedom": {
       kind: "practice",
+      title: "A value is not a remainder",
       proof: true,
-      problem: String.raw`If we know only $P(1)=1$, $P(-1)=0$ and $\deg P\le2$, can we still recover $P(0)$? Justify your answer.`,
-      solution: String.raw`No. Both $(x+1)/2$ and $(x+1)/2+x^2-1$ fit. Their constant terms differ by one. A value at a repeated node leaves the linear coefficient in its remainder free.`,
+      problem: String.raw`In the last problem, replace the remainder modulo $(x-1)^2$ by the single value $P(1)=1$. If we know only $P(1)=1$, $P(-1)=0$ and $\deg P\le2$, can we still recover $P(0)$? Justify your answer.`,
+      solution: String.raw`No. Both $\frac{x+1}2$ and $\frac{x+1}2+x^2-1$ have degree at most two and take the values $1$ at $1$ and $0$ at $-1$, but their values at $0$ are $\frac12$ and $-\frac12$. In general any two solutions differ by a polynomial of degree at most two vanishing at $1$ and $-1$, that is, by a multiple of $x^2-1$, and every such multiple can be added. The remainder modulo $(x-1)^2$ fixed two coefficients in powers of $x-1$; the value $P(1)$ fixes only the first, so one coefficient is left free.`,
     },
     "c-open": {
       kind: "checkpoint",
@@ -464,7 +463,9 @@ __Solve.__ $2r^3=-3r^2$ with $r\ne0$ (if $r=0$ then $s=0=r$, a triple root) give
 
 __Use the remaining fact.__ $P(1)=0$ gives $-3=-a\cdot1\cdot4$, so $a=\tfrac34$.
 
-__Evaluate.__ $P(5)=3-\tfrac34\cdot9\cdot4=-24$.`,
+__Evaluate.__ $P(5)=3-\tfrac34\cdot9\cdot4=-24$. {{ref:fig:smt12}} shows $P$ and the line $y=3$.
+
+{{fig:smt12}}`,
     },
     "p-ahsme80": {
       kind: "practice",
@@ -711,6 +712,7 @@ So the answer is (B).`,
       slug: "2021-fall-amc-12b-14",
       answer: "B",
       prompt: "Enter the letter of your choice.",
+      hints: [String.raw`Can all the solutions of $P(z)Q(z)=R(z)$ be the same number?`],
       solution: String.raw`The equation is $R-PQ=0$, a polynomial of degree $6$ (since $PQ$ has degree $5$) with constant term $3-2=1$. It has at least one complex root, so $N\ge1$. All six roots can coincide: choose $R=PQ+(z-1)^6$, which has degree $6$, real coefficients and constant term $2+1=3$. Then the only solution is $z=1$, so $N=1$, choice (B).`,
     },
     "p-own-roots": {
@@ -759,6 +761,7 @@ So the answer is (B).`,
       slug: "2021-duke-math-meet-individual-8",
       answer: "16",
       prompt: "Enter the minimum.",
+      hints: [String.raw`Which part of $P$ do the sums $P(5)+P(-5)$ and $P(2)+P(-2)$ see?`],
       solution: String.raw`Split $P(x)=E(x^2)+xO(x^2)$ with integer polynomials $E,O$. Then $P(5)+P(-5)=2E(25)=26$, so $E(25)=13$, and $P(2)+P(-2)=2E(4)$. Since $25-4=21$ divides $E(25)-E(4)$, $E(4)\equiv13\pmod{21}$; the value of least absolute size is $-8$, giving $\lvert P(2)+P(-2)\rvert=16$. It is attained: $E(y)=y-12$, $O(y)=2$, that is $P(x)=x^2+2x-12$, with $P(-5)=3$, $P(5)=23$, $P(2)+P(-2)=-16$.`,
     },
     "r-rem2": {
@@ -773,6 +776,7 @@ So the answer is (B).`,
       slug: "2022-bmt-algebra-7",
       answer: "2025/2023",
       prompt: "Enter the value.",
+      hints: [String.raw`How does $\frac1{1-r^2}$ split into two simpler fractions?`],
       solution: String.raw`Split $\frac1{1-r^2}=\frac12\left(\frac1{1-r}+\frac1{1+r}\right)$. With $e_1=2022$, $e_2=2022$: $\sum\frac1{1-r}=\frac{\sum(1-s)(1-t)}{\prod(1-r)}=\frac{3-2e_1+e_2}{f(1)}=\frac{-2019}{2023}$, and $\sum\frac1{1+r}=\frac{3+2e_1+e_2}{-f(-1)}=\frac{6069}{2023}$. Half the sum is $\frac{4050}{2\cdot2023}=\frac{2025}{2023}$.`,
     },
     "r-lehigh01": {
@@ -814,6 +818,7 @@ e0$ and its fourth differences are $0$ ({{ref:thm-diff}}): choice (D).`,
       slug: "2025-smt-algebra-5",
       answer: "-14",
       prompt: "Enter the value.",
+      hints: [String.raw`Which products of two of the four factors are differences of two squares?`],
       solution: String.raw`__See what is symmetric in the squares.__ Pair the factors: $(s+m+t)(s-m-t)=s^2-(m+t)^2$ and $(s+m-t)(s-m+t)=s^2-(m-t)^2$. Their product is $s^4-2s^2(m^2+t^2)+(m^2-t^2)^2$, which equals $A^2+B^2+C^2-2(AB+BC+CA)$ with $A=s^2$, $B=m^2$, $C=t^2$.
 
 __Use only what is needed.__ $A+B+C=8$ and $A^2+B^2+C^2=25$, so $AB+BC+CA=\tfrac{64-25}2=\tfrac{39}2$, and the product is $25-39=-14$. The sum of cubes is not needed: deciding which data matter is the problem.`,
@@ -823,6 +828,7 @@ __Use only what is needed.__ $A+B+C=8$ and $A^2+B^2+C^2=25$, so $AB+BC+CA=\tfrac
       slug: "2024-hmmt-february-algebra-and-number-theory-4",
       answer: "24/17",
       prompt: String.raw`Enter $f(0)$.`,
+      hints: [String.raw`If $f=\frac pq$, which polynomial built from $p$ and $q$ vanishes at $1$, $2$, $3$, $4$ and $5$, and what is its degree?`],
       solution: String.raw`__Clear the denominator.__ Write $f=\tfrac pq$ with $p,q$ of degree at most $2$. Then $x^3q(x)-p(x)$ has degree at most $5$ and vanishes at $1,\dots,5$: $x^3q(x)-p(x)=c(x-1)(x-2)\cdots(x-5)$ with $c\ne0$.
 
 __Read off $q$.__ The terms $x^5,x^4,x^3$ come only from $x^3q$. Matching them, $q(x)=c\,(x^2-15x+85)$, since $\prod(x-k)=x^5-15x^4+85x^3-\dots$.
@@ -834,6 +840,7 @@ __Evaluate at $0$.__ $-p(0)=c\cdot(-120)$, so $p(0)=120c$, and $q(0)=85c$. Hence
       slug: "2023-pumac-division-a-algebra-3",
       answer: "5100",
       prompt: "Enter the sum.",
+      hints: [String.raw`The quadratic $x^2-10x+26$ has nonreal roots. Which factor on the left side must vanish there?`],
       solution: String.raw`__Guess the shape.__ Write $q_k(x)=(x-k)^2+1$, so $x^2+1=q_0$ and $x^2-10x+26=q_5$. The identity reads $q_0(x)P(x-1)=q_5(x)P(x)$, and $q_{k}(x)=q_{k-1}(x-1)$. Then $P_0=q_0q_1q_2q_3q_4$ works: $P_0(x-1)=q_1q_2q_3q_4q_5$, and both sides equal $q_0q_1\cdots q_5$.
 
 __Every solution is a multiple.__ $q_5$ has the nonreal roots $5\pm i$, which are not roots of $q_0$, so they are roots of $P(x-1)$: $4\pm i$ are roots of $P$. Repeating with the identity at those points, $3\pm i,\dots,0\pm i$ are roots of $P$ too, so $P_0$ divides $P$. Writing $P=P_0R$, the identity becomes $R(x-1)=R(x)$, so $R$ is a constant $c$ ({{ref:thm-zero}}), an integer since $P_0$ is monic.
@@ -845,6 +852,7 @@ __The values.__ $P(0)=c\cdot1\cdot2\cdot5\cdot10\cdot17=1700c$. Between $1$ and 
       slug: "2011-hmmt-november-general-10",
       answer: "117649",
       prompt: String.raw`Enter $K^2$.`,
+      hints: [String.raw`Every factor of $K$ appears twice in $K^2$. For a fixed $i$, the numbers $r_i+r_j$ are $r_i$ minus the roots of which polynomial?`],
       solution: String.raw`__Square the product over pairs.__ $K^2=\prod_{i\ne j}(r_i+r_j)$, the product over ordered pairs. For fixed $i$, $\prod_{j}(r_i+r_j)=-P(-r_i)=-(-r_i^7-7)=14$, including the term $j=i$, which is $2r_i$. So $\prod_{j\ne i}(r_i+r_j)=\tfrac{14}{2r_i}=\tfrac7{r_i}$.
 
 __Multiply over $i$.__ $K^2=\prod_i\tfrac7{r_i}=\tfrac{7^7}{r_1\cdots r_7}=\tfrac{7^7}7=7^6=117649$.`,
@@ -854,6 +862,7 @@ __Multiply over $i$.__ $K^2=\prod_i\tfrac7{r_i}=\tfrac{7^7}{r_1\cdots r_7}=\tfra
       slug: "2010-hmmt-february-algebra-6",
       answer: "1005",
       prompt: "Enter the maximum.",
+      hints: [String.raw`What sign does a polynomial with no real roots and positive leading coefficient have at $x=1$?`, String.raw`Which polynomial with alternating signs has a short closed form?`],
       solution: String.raw`__A bound.__ $p$ has positive leading coefficient and no real roots, so $p(x)>0$ for every $x$. In particular $p(1)>0$. If $k$ coefficients are $-1$, then $p(1)=2011-2k>0$, so $k\le1005$.
 
 __A construction.__ The alternating polynomial $x^{2010}-x^{2009}+\dots-x+1=\dfrac{x^{2011}+1}{x+1}$ has $1005$ minus signs. Its only possible real root would be a real root of $x^{2011}=-1$, namely $x=-1$, but there the polynomial equals $2011$. So $1005$ is attained.`,
@@ -863,6 +872,7 @@ __A construction.__ The alternating polynomial $x^{2010}-x^{2009}+\dots-x+1=\dfr
       slug: "2016-pumac-division-a-algebra-4",
       answer: "2013",
       prompt: "Enter the remainder.",
+      hints: [String.raw`Which polynomial with integer coefficients vanishes at $1$, $2$ and $3$, and what does adding it to $P$ change?`],
       solution: String.raw`__Newton form.__ An integer polynomial can be written $P(x)=2+(x-1)+a(x-1)(x-2)+(x-1)(x-2)(x-3)Q(x)$, and $a$ and $Q$ must be integral (the divided differences of an integer polynomial at integers are integers). $P(3)=4+2a=2016$ gives $a=1006$.
 
 __The value at $2016$.__ $P(2016)=2017+1006\cdot2015\cdot2014+2015\cdot2014\cdot2013\,Q(2016)$, and $Q(2016)$ can be any integer. So $N$ is $2017+1006\cdot2015\cdot2014$ reduced modulo $M=2015\cdot2014\cdot2013$ to the least positive value.
@@ -879,7 +889,9 @@ __Modulo $2016$.__ $2015\equiv-1$, $2014\equiv-2$, $2013\equiv-3$, so $M\equiv-6
       kind: "checkpoint",
       q: String.raw`For $0\le x\le3$ let $P(x)=x(x-1)^2(x-3)$. At how many distinct inputs is the maximum attained?`,
       answer: "3",
-      solution: String.raw`The product is nonpositive on the interval, and its three zeros $0,1,3$ all give the maximum. Only the interior zero is repeated.`,
+      solution: String.raw`The product is nonpositive on the interval, and its three zeros $0,1,3$ all give the maximum. Only the interior zero is repeated, which is why only there does the graph touch the axis without crossing ({{ref:fig:contact}}).
+
+{{fig:contact}}`,
     },
     spare: {
       kind: "checkpoint",
@@ -920,6 +932,6 @@ With just the two values, one solution is $3-(x-2)/3$. Adding any multiple $k(x-
   },
   challenge: {
     title: "Challenge Problems",
-    items: ["ch-smt25", "ch-hmmt24", "ch-hmmt11", "ch-hmmt10", "ch-pumac23", "ch-pumac16"],
+    items: ["ch-pumac16", "ch-smt25", "ch-pumac23", "ch-hmmt24", "ch-hmmt10", "ch-hmmt11"],
   },
 };

@@ -1,5 +1,5 @@
-"""Algebra III, Chapter 1. Rebuild with Python or compare with --check."""
-import json, sys
+"""Algebra III, Chapter 1 (A3.1): figures computed from exact formulas. Rebuild with Python or compare with --check."""
+import json, math, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from figlib import *  # noqa: F401,F403
@@ -8,21 +8,77 @@ KEY = "algebra-3/A3.1"
 OUT = Path(__file__).resolve().parents[3] / "js/data/curriculum/algebra-3/a3.01-figures.js"
 FIGS = {}
 def keep(f): FIGS[f.name] = f.svg()
-def close(a, b, tol=1e-9): return abs(a - b) < tol
-def sample(fn, a, b, n=200): return [(a + (b - a) * i / n, fn(a + (b - a) * i / n)) for i in range(n + 1)]
-def axes(f, x0, x1, y0, y1):
-    f.seg((x0, 0), (x1, 0)); f.seg((0, y0), (0, y1))
-    f.tag((x1, 0), "x", at=-60); f.tag((0, y1), "y", at=180)
+def sample(fn, a, b, n=240): return [(a + (b - a) * i / n, fn(a + (b - a) * i / n)) for i in range(n + 1)]
+def axes(f, x0, x1, y0, y1, xn="x", yn="y"):
+    f.arrow((x0, 0), (x1, 0)); f.arrow((0, y0), (0, y1))
+    f.tag((x1, 0), xn, at=-60); f.tag((0, y1), yn, at=180)
+def num(f, p, text, dx=0, dy=0):
+    X, Y = f.X(p); f.free(X + dx, Y + dy, text)
 
-f = Fig("dials", "Two successive reciprocal additions, from x to u to t.",
-        r"Each dial adds the reciprocal of its own input.", (-1, 9, -1.5, 2), width=340)
-for a, b, label in [(0, 4, "I"), (4, 8, "II")]:
-    f.circle((a+2, 0), 1, "key")
-    f.tag((a+2, -0.4), label, at=90)
-    f.arrow((a+0.3, 0), (a+1, 0))
-    f.arrow((b-1, 0), (b-0.3, 0))
-for a, label in enumerate("xut"):
-    f.tag((4*a, -0.4), label, at=90)
+# ---- the two dials ----
+f = Fig("dials", "Two dials in succession, from x to u to t.",
+        r"Each dial shows its input plus the reciprocal of its input.", (-0.6, 10.6, -1.6, 1.6), width=420)
+for c in (3, 7):
+    f.circle((c, 0), 1.05, "key")
+f.arrow((0.2, 0), (1.85, 0)); f.arrow((4.15, 0), (5.85, 0)); f.arrow((8.15, 0), (9.8, 0))
+f.tag((0, 0), "x", at=180); f.tag((5, 0), "u", at=90); f.tag((10.1, 0), "t", at=0)
+X, Y = f.X((3, 0)); f.free(X, Y + 7, "dial 1")
+X, Y = f.X((7, 0)); f.free(X, Y + 7, "dial 2")
+keep(f)
+
+# ---- the graph of x + 1/x ----
+g = lambda x: x + 1 / x
+f = Fig("recip", "The graph of x + 1/x and three horizontal lines.",
+        r"The graph of $u=x+\frac1x$. A line above $u=2$ meets the right branch twice, the line $u=2$ touches it at $x=1$, and a line between $-2$ and $2$ misses the graph.",
+        (-4.6, 4.8, -5.4, 5.6), width=380)
+axes(f, -4.4, 4.6, -5.2, 5.4, "x", "u")
+f.curve(sample(g, 0.19, 4.3), "key"); f.curve(sample(g, -4.3, -0.19), "key")
+for level, role in ((2, "key2"), (2.5, "aux"), (1, "aux")):
+    f.seg((-4.2, level), (4.4, level), role)
+assert abs(g(1) - 2) < 1e-12 and abs(g(2) - 2.5) < 1e-12 and abs(g(0.5) - 2.5) < 1e-12
+f.dot((1, 2)); f.dot((0.5, 2.5)); f.dot((2, 2.5))
+num(f, (-0.35, 2), "2", dy=6)
+keep(f)
+
+# ---- the outer roots against t for two identical dials ----
+f = Fig("same", "The two roots of u + 1/u = t against t, and the line u = 2.",
+        r"The roots $u_\pm$ of $u+\frac1u=t$ for $t\ge2$. Only $u_+$ rises above the line $u=2$ (dashed), and it crosses it at $t=\frac52$.",
+        (-0.4, 6.4, -0.6, 6.4), width=360)
+axes(f, -0.2, 6.2, -0.4, 6.2, "t", "u")
+up = lambda t: (t + math.sqrt(max(t * t - 4, 0))) / 2
+um = lambda t: (t - math.sqrt(max(t * t - 4, 0))) / 2
+f.curve(sample(up, 2, 6, 300), "key"); f.curve(sample(um, 2, 6, 300), "key2")
+f.seg((0, 2), (6.1, 2), "aux")
+assert abs(up(2.5) - 2) < 1e-12
+f.dot((2.5, 2)); f.seg((2.5, 0), (2.5, 2), "aux")
+num(f, (2.5, 0), "5/2", dy=22); num(f, (0, 2), "2", dx=-12, dy=6)
+f.tag((5.6, up(5.6)), "u₊", at=110); f.tag((5.6, um(5.6)), "u₋", at=90)
+keep(f)
+
+# ---- the outer roots for the second dial u + 9/u ----
+f = Fig("nine", "The two roots of u + 9/u = t against t, and the line u = 2.",
+        r"The roots $u_1\le u_2$ of $u+\frac9u=t$ for $t\ge6$. They meet at $t=6$; the lower one crosses $u=2$ (dashed) at $t=\frac{13}2$.",
+        (-0.4, 9.4, -0.6, 8.4), width=380)
+axes(f, -0.2, 9.2, -0.4, 8.2, "t", "u")
+u2 = lambda t: (t + math.sqrt(max(t * t - 36, 0))) / 2
+u1 = lambda t: (t - math.sqrt(max(t * t - 36, 0))) / 2
+f.curve(sample(u2, 6, 9, 400), "key"); f.curve(sample(u1, 6, 9, 400), "key2")
+f.seg((0, 2), (9.1, 2), "aux")
+assert abs(u1(6.5) - 2) < 1e-12 and abs(u2(6.5) - 4.5) < 1e-12 and abs(u1(6) - 3) < 1e-12
+f.dot((6, 3)); f.dot((6.5, 2)); f.seg((6.5, 0), (6.5, 2), "aux"); f.seg((6, 0), (6, 3), "aux")
+num(f, (6, 0), "6", dx=-8, dy=22); num(f, (6.5, 0), "13/2", dx=16, dy=22); num(f, (0, 2), "2", dx=-12, dy=6)
+f.tag((8.7, u2(8.7)), "u₂", at=110); f.tag((8.7, u1(8.7)), "u₁", at=-80)
+keep(f)
+
+# ---- 2^x + 2^-x and 2^x - 2^-x ----
+f = Fig("expo", "The graphs of 2^x + 2^-x and 2^x - 2^-x.",
+        r"Solid: $u=2^x+2^{-x}$, at least $2$, with each value above $2$ taken twice. Dashed: $v=2^x-2^{-x}$, which takes every value once.",
+        (-3.4, 3.4, -4.6, 5.4), width=360)
+axes(f, -3.2, 3.2, -4.4, 5.2, "x", "y")
+cosh2 = lambda x: 2 ** x + 2 ** (-x); sinh2 = lambda x: 2 ** x - 2 ** (-x)
+f.curve(sample(cosh2, -2.25, 2.25), "key"); f.curve(sample(sinh2, -2.1, 2.1), "key2")
+f.dot((0, 2)); num(f, (0, 2), "2", dx=-12, dy=-6)
+assert abs(cosh2(0) - 2) < 1e-12 and abs(sinh2(0)) < 1e-12
 keep(f)
 
 js = ("// Generated by tools/curriculum/figures/a3_01.py from exact formulas; do not edit by hand.\n"

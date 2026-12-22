@@ -38,7 +38,9 @@ console.log(JSON.stringify(out));"""], cwd=ROOT, capture_output=True, text=True,
 def live_keys():
     keys = {}
     for f in ("answer-keys.js", "answer-keys-more.js"):
-        for slug, v in re.findall(r'^\s*"([a-z0-9-]+)": "([^"]*)"', (ROOT / "js/data/problems" / f).read_text(), re.M): keys[slug] = v
+        text = (ROOT / "js/data/problems" / f).read_text()
+        text = re.split(r'^\s*"notes": \{', text, maxsplit=1, flags=re.M)[0]   # grading notes are not keys
+        for slug, v in re.findall(r'^\s*"([a-z0-9-]+)": "([^"]*)"', text, re.M): keys[slug] = v
     short = (ROOT / "js/data/problems/answer-keys-short.js").read_text(); short = short[short.index("\n  answers: {"):]
     for slug, body in re.findall(r'^\s*"([a-z0-9-]+)": \{(.*)\},?$', short, re.M):
         m = re.search(r'"answers": \[(.*?)\]', body)

@@ -1,694 +1,874 @@
-// A3.1 · Strategic Substitutions and Hidden Variables — see curriculum/packets/A3.1.md
+// Algebra III · curriculum/packets/A3.1.md and tools/curriculum/verify/a3_01.py
 window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
 window.MATH_CURRICULUM["algebra-3/A3.1"] = {
   title: "Strategic Substitutions and Hidden Variables",
-  opening: { body: String.raw`In A2.21 a reciprocal pair gave us its powers almost for free. Given $x+1/x=5/2$, squaring and subtracting $2$ gives $x^2+1/x^2=17/4$. Even the hundredth power sum is determined. Yet we still cannot say whether $x$ is greater than $1$.
+  opening: {
+    body: String.raw`Algebra II gave the tools this chapter starts from: the range of a quadratic (A2.6.2), the polynomial whose roots are a transformation of another's (A2.13.2), and the habit of checking a rational equation against its domain (A2.14.1, A2.14.5). A substitution replaces a complicated expression by one letter, and the equation in that letter is usually easier. What is easy to forget is that the letter has its own range, and that one value of it can come from several original inputs, or from none.
 
-Two dials each replace the number they receive by the sum of that number and its reciprocal. The first receives a nonzero real number. As in {{ref:fig:dials}}, the second receives the first dial's reading.
+Here is a machine with two dials, drawn in {{ref:fig:dials}}. Each dial takes the number it receives and shows that number plus its reciprocal. The first dial receives a nonzero real number $x$; the second receives the first dial's reading.
 
 {{fig:dials}}
 
-{{item:c1}}
+{{item:c-open}}
 
-Now cover the first dial. Both $2$ and $1/2$ produce the reading you just found. Could a third starting number give that reading? Could four different starting numbers ever give the same reading? Try to settle these questions before going on. A quadratic equation enters twice, so four is a plausible guess.
+Now hide the first dial and look only at the second. Which starting numbers make it show $\frac{29}{10}$? The equation $u+\frac1u=\frac{29}{10}$ has two solutions, and each of them, as a reading of the first dial, is again an equation of the same kind with two solutions. Clearing denominators turns the whole question into a polynomial of degree $4$, so four starting numbers is a reasonable guess. Try to decide before reading on.
 
-The trouble with a new variable is also the reason for introducing it. Several inputs can acquire the same name. In this chapter we shall sometimes need to recover all of them, sometimes need only their sum, and sometimes be able to forget them altogether.
+{{item:c-open2}}
 
-### What you need
+The equation $u+\frac1u=\frac{29}{10}$ has the roots $u=\frac52$ and $u=\frac25$. The first is a reading the first dial can show, from $x=2$ or $x=\frac12$. The second is not: $x+\frac1x=\frac25$ has no real solution, because a number plus its reciprocal is never strictly between $-2$ and $2$. The quartic has four roots, two of them not real. Nothing was wrong with the algebra. The substitution $u=x+\frac1x$ was simply not onto, and the count of inputs depends on which intermediate values actually occur.
 
-Quadratic roots and ranges (A2.6.2), transformations of roots (A2.13.2) and restrictions on rational expressions (A2.14.1).` },
-  sections: {
-    "A3.1.1": { body: String.raw`Work backwards from $29/10$. A number and its reciprocal add to $29/10$ if they are the roots of
-$$z^2-\frac{29}{10}z+1=0.$$
-The two possible readings of the hidden dial appear to be $5/2$ and $2/5$. The first occurred in the opening. Try to make the second occur. The equation $x^2-\frac25x+1=0$ has negative discriminant. One of the two perfectly good solutions of the last equation in the chain was impossible at the preceding step.
-
-__One dial.__ Call an input giving a specified output a __preimage__ of that output. A2.14.5 counted preimages by solving a polynomial equation at each proposed output. Here the constant term tells us at once whether clearing the denominator was safe.
-
-:::theorem lifts | Counting real preimages | preimage
-For $a\ne0$ the rule $x\mapsto x+a/x$ on nonzero real numbers gives $u$ twice, once or never according as $u^2-4a$ is positive, zero or negative. Two distinct inputs giving $u$ have product $a$.
-:::
-
-__Proof.__ The equation is $x^2-ux+a=0$. Neither root is zero since their product is $a$. Thus every real root gives a permissible input, and the discriminant counts the distinct ones. $\square$
-
-For $a<0$ every reading occurs twice, once on each side of zero. For $a>0$ there is a gap between $-2\sqrt a$ and $2\sqrt a$. At an endpoint the two partners $x$ and $a/x$ coincide. For $a=0$ the formula reduces to $x$ on its original domain, so zero alone is missing. The polynomial would also supply a spurious zero root for every $u$.
-
-{{item:c2}}
-
-__Two dials.__ List the distinct possible intermediate readings. Add their preimage counts. Why add? A particular starting number has just one intermediate reading, so the lists of starting numbers are disjoint. Multiplying two degrees would count even nonreal roots and would keep repetitions.
-
-{{item:e1}}
-
-What made four impossible? The two candidates had product $1$, too small for both to reach $2$. Keep the first dial and change the second to $u+9/u$. At a final reading of $25/4$ the candidates are $4$ and $9/4$. Both now qualify. As the reading increases, will both continue to qualify?
-
-{{item:edge}}
-
-{{item:e2}}
-
-The following problem has no reciprocals. What plays the part of the gap?
-
-{{item:poly}}
-
-### Practice
-
-{{item:p1}}
-
-{{item:p2}}
-
-{{item:triple}}` },
-    "A3.1.2": { body: String.raw`The equation $\sqrt{x+5}-\sqrt x=3$ looks routine. Move one radical across and square. This gives $5=6\sqrt x+9$, or $\sqrt x=-2/3$. Squaring again would supply $x=4/9$. Substitution gives $7/3-2/3=5/3$. Where did the $3$ go?
-
-The two radicals have a known difference of squares. If their difference were $3$, their sum would be $5/3$, smaller than their difference. That is already impossible for two nonnegative numbers.
-
-{{item:rad}}
-
-__Recover the pair.__ Fix $h>0$ and write $A=\sqrt{x+h}$, $B=\sqrt x$, $d=A-B$. Since $A>B\ge0$, division by $d$ is safe. From $(A-B)(A+B)=h$ we get
-$$A=\frac{h/d+d}{2},\qquad B=\frac{h/d-d}{2}.$$
-The inequality $B\ge0$ now reads $d^2\le h$. Does every $d$ passing that test work?
-
-:::theorem difference | Inverting a difference of radicals | conjugate
-For $h>0$, the expression $\sqrt{x+h}-\sqrt x$ takes each value in $(0,\sqrt h]$ exactly once, at $x=(h/d-d)^2/4$ for the value $d$.
-:::
-
-__Proof.__ Given $0<d\le\sqrt h$, the two displayed numbers $A,B$ are nonnegative. Their squares differ by $h$, so for $x=B^2$ the principal square roots really are $A$ and $B$. Their difference is $d$. The preceding calculation forced $B$ and hence $x$, proving uniqueness. $\square$
-
-At $d=\sqrt h$ we recover $x=0$. As $d$ decreases towards zero, $B$ becomes arbitrarily large. No finite input makes the radicals equal. The two ends have different status.
-
-{{item:e3}}
-
-{{item:e4}}
-
-__A different conjugate.__ When a radical accompanies a linear term, look for a product that stays fixed. Then the same sum-and-difference calculation can recover the input.
-
-{{item:conj}}
-
-### Practice
-
-{{item:p3}}
-
-{{item:p4}}
-
-{{item:cube}}
-
-{{item:aime}}` },
-    "A3.1.3": { body: String.raw`Suppose $x^2+y^2=5$. Knowing $y/x=2$ gives $5x^2=5$. The pairs $(1,2)$ and $(-1,-2)$ are still indistinguishable. Which kind of second equation could separate them?
-
-A polynomial is __homogeneous of degree $m$__ if all its terms have total degree $m$. Thus $G(x,y)=x^3-3xy^2$ has degree three in this sense. Multiplying both coordinates by $k$ multiplies its value by $k^3$. This explains both the usefulness of a ratio and the information it discards.
-
-{{item:sign}}
-
-__Separate direction and scale.__ Consider $F(x,y)=A$, $G(x,y)=B$ with degrees two and three and $AB\ne0$. First substitute $x=0$ directly in both equations. For all remaining pairs set $t=y/x$. Homogeneity gives
-$$x^2 F(1,t)=A,\qquad x^3G(1,t)=B.$$
-A zero of either coefficient is impossible here. For a proposed ratio we now know two powers of the same number. How can we test them without choosing signs of square roots?
-
-:::theorem compat | Recovering a common scale | homogeneity
-Put $U=A/F(1,t)$ and $V=B/G(1,t)$. A ratio $t$ works exactly when $U>0$ and $U^3=V^2$. Its unique scale is $x=V/U$.
-:::
-
-__Proof.__ Both sides of the proposed equality have to equal $x^6$. Conversely $(V/U)^2=U$, so multiplying this square by $V/U$ gives $V$. Taking $y=tx$ recovers both original equations. $\square$
-
-{{item:scale}}
-
-__When to skip the ratio.__ Inspect the forms before cubing a denominator. Sometimes the equations give one coordinate directly.
-
-{{item:e5}}
-
-{{item:e6}}
-
-For degrees two and four the analogous test is $U>0$, $V=U^2$. Both signs of $\sqrt U$ work. If one right side vanishes, a whole direction might solve its equation. The division used to define $U$ or $V$ could then be precisely the step that loses that direction.
-
-### Practice
-
-{{item:p5}}
-
-{{item:p6}}
-
-{{item:ratio}}
-
-{{item:fourth}}` },
-    "A3.1.4": { body: String.raw`The equation $2^x+2^{-x}=5$ becomes the linear equation $u+v=5$ on setting $u=2^x$, $v=2^{-x}$. There seem to be infinitely many positive pairs. For instance $(1,4)$ satisfies this equation, but $2^x=1$ forces $x=0$, hence $v=1$.
-
-What second equation did the notation hide? The exponents add to zero, so $uv=1$. Conversely if $u>0$ and $uv=1$, take $x=\log_2u$. Then $2^{-x}=1/u=v$. This proves that no further condition is needed.
-
-{{item:interval}}
-
-__Build the interval first.__ With $a>1$ and $L\le x\le H$, the allowable values of $a^x$ are exactly $[a^L,a^H]$. With $0<a<1$ the order of the endpoints reverses. At $a=1$ the whole interval collapses to a single value and the logarithmic inverse ceases to exist.
-
-{{item:e7}}
-
-For a more informative comparison keep the same quadratic in $u$ and change only the way $u$ is made.
-
-{{item:e8}}
-
-__An equation with a parameter.__ For $1\le u\le4$ how many solutions can $u+4/u=t$ have? Rather than estimate both roots, compare two values:
-$$\left(v+\frac4v\right)-\left(u+\frac4u\right)=(v-u)\left(1-\frac4{uv}\right).$$
-For $1\le u<v\le2$ this is negative. For $2\le u<v\le4$ it is positive. The two ends give $5$, and $2$ gives $4$. Every $4<t\le5$ occurs twice. Indeed the quadratic has positive roots of product $4$, one below $2$ and one above, and a smaller root below $1$ would give a reading above $5$. Exactly $4$ occurs once. This argument also explains what cutting off part of the interval will do.
-
-### Practice
-
-{{item:p7}}
-
-{{item:p8}}
-
-{{item:cut}}
-
-{{item:log}}` },
-    "A3.1.5": { body: String.raw`A root of $x^2-5x+1=0$ is selected without telling us which. Can we calculate $x^2$? The two roots are positive and different, so their squares differ. Can we calculate $x^2+1/x^2$? It equals $5^2-2=23$ whichever root was chosen. Finally, can we sum $x^2$ over the two choices? The sum is also $23$, for a different reason. The other root is $1/x$.
-
-{{item:fixed}}
-
-__Test the target.__ A substitution $u=f(x)$ determines $T(x)$ exactly when any two permitted inputs with the same $u$ give the same $T$. Necessity follows because a rule in $u$ can return only one answer. For sufficiency choose any input above each attained $u$ and assign its target value. Agreement makes this definition independent of the choice.
-
-For $u=x+a/x$ with $a\ne0$ the partner test is especially short. Replace $x$ by $a/x$ wherever both are allowed. For instance $x^3+a^3/x^3$ survives the interchange. Expanding $u^3$ shows its value is $u^3-3au$. The difference of the cubes changes sign. A single counterexample rules out a formula for the difference in $u$ alone.
-
-{{item:e9}}
-
-__A total over inputs.__ If $r,s$ are the two roots above $u$, then $r+s=u$ and $rs=a$. The totals $S_j=r^j+s^j$ obey
-$$S_0=2,\quad S_1=u,\quad S_j=uS_{j-1}-aS_{j-2}\quad(j\ge2),$$
-by multiplying each root equation by the appropriate power and adding. This formula counts a double root twice. At $u^2=4a$ replace the total by $(u/2)^j$ when summing over distinct inputs.
-
-{{item:e10}}
-
-### Practice
-
-{{item:p9}}
-
-{{item:p10}}
-
-{{item:geom}}
-
-{{item:stat}}` },
-    "A3.1.6": { body: String.raw`Multiply $(x+1)(x+2)$ and $(x+4)(x+5)$. The two quadratics have different linear terms. Try the outside factors together and the inside factors together. The products are now $x^2+6x+5$ and $x^2+6x+8$. A quartic has become a quadratic in a single expression. Was that luck?
-
-{{item:pair}}
-
-__Which pairing can work?__ The difference of $(x+a)(x+b)$ and $(x+c)(x+d)$ is
-$$(a+b-c-d)x+ab-cd.$$
-It is constant exactly when the pairs have the same sum. For four distinct shifts in increasing order the smallest must go with the largest. Otherwise the pair containing the largest has a larger partner as well. Ties can allow different labels for the same products.
-
-Write $m$ for the common midpoint. The paired shifts are $m\pm r$ and $m\pm s$. Now the reason for completing a square becomes visible:
-$$[(x+m)^2-r^2][(x+m)^2-s^2]=K.$$
-Putting $u=(x+m)^2$ records the restriction $u\ge0$ at the outset. A positive $u$ gives two inputs of sum $-2m$, while $u=0$ gives just one. Even with integral shifts $m$ may be a half-integer. For an integer solution check whether $-m\pm\sqrt u$ is integral.
-
-{{item:e11}}
-
-{{item:e12}}
-
-__A product without an equation.__ In the next example pairing produces a near square. Look for the relationship between the two constant terms before multiplying large numbers.
-
-{{item:large}}
-
-### Practice
-
-{{item:p11}}
-
-{{item:p12}}
-
-{{item:ap}}
-
-{{item:perturb}}` },
+This chapter is about that bookkeeping. A new variable can hide several inputs under one name, and a problem may need all of them, only their sum or product, or none of them. The sections build substitutions for reciprocal pairs (Section A3.1.1), conjugate radicals (Section A3.1.2), homogeneous systems (Section A3.1.3), exponentials and logarithms (Section A3.1.4), and paired factors (Section A3.1.6), and Section A3.1.5 asks when the hidden inputs can be ignored altogether.`
   },
-  close: { body: String.raw`### What this chapter established
+  sections: {
+    "A3.1.1": {
+      body: String.raw`### One reciprocal map
 
-For a chain of substitutions, solve backwards one stage at a time. At each stage keep only distinct intermediate values in the preceding range. Add the counts above those values. The opening problem changed twice when one pair of intermediate values separated and one of them later left the range.
+Fix a real number $a$ and look at the map $x\mapsto x+\frac ax$ on the nonzero real numbers. A real number $x\ne0$ with $x+\frac ax=u$ is a __preimage__ of $u$. Multiplying by $x$ gives $x^2-ux+a=0$, but before using it we should ask whether clearing the denominator was safe: could the quadratic have the root $0$, which is not an input? Its roots have product $a$, so when $a\ne0$ neither root is $0$, and every real root is an input.
 
-A formula for the inverse must satisfy the original signs and domain. Reconstructing both radicals proves the exact interval for their difference. Recovering two powers of the same scale proves that a direction actually gives a solution.
+:::theorem lifts | Preimages of a reciprocal map | preimage count of $x+\frac ax$
+Let $a\ne0$. The equation $x+\frac ax=u$ has two nonzero real solutions, one, or none, according as $u^2-4a$ is positive, zero or negative. When there are two, their product is $a$ and their sum is $u$.
+- If $a<0$, every real $u$ has exactly two preimages, one positive and one negative.
+- If $a>0$, the values with a preimage are $u\ge2\sqrt a$ and $u\le-2\sqrt a$; the values $u=\pm2\sqrt a$ have one preimage each, $x=\pm\sqrt a$.
+:::
 
+__Proof.__ The solutions are the roots of $x^2-ux+a=0$, and none is $0$ because their product is $a\ne0$. The discriminant $u^2-4a$ counts the distinct real roots, and Vieta's formulas give the sum and product. If $a<0$ the discriminant is positive for every $u$, and the product $a<0$ puts the roots on opposite sides of $0$. If $a>0$ the discriminant is nonnegative exactly when $|u|\ge2\sqrt a$, and at $u=\pm2\sqrt a$ the double root is $\frac u2=\pm\sqrt a$.
 
-### Signals to look for
+The case $a=0$ is different: the map is $x\mapsto x$ on the nonzero reals, every $u\ne0$ has one preimage and $u=0$ has none. The polynomial $x^2-ux=0$ would wrongly offer the root $x=0$ for every $u$, which is why the theorem excludes it.
 
-1. When a reciprocal pair occurs, try interchanging its members in the target. An unchanged expression may be calculated without choosing a root.
-2. When the question asks for a total, decide whether a double root contributes once or twice. Vieta counts multiplicity.
-3. When terms have equal total degree within each equation, test a coordinate axis before taking a ratio. Compare the parity of the degrees before choosing signs.
-4. Four shifted factors invite a check of the two extreme shifts against the middle two. If their sums disagree, the two quadratics retain different linear terms.
+For $a>0$ the two preimages of $u$ are partners: $x$ and $\frac ax$. They coincide only at $x=\pm\sqrt a$, where the graph turns back; {{ref:fig:recip}} shows the case $a=1$. Every horizontal line above $2\sqrt a$ meets the right branch twice, the line at $2\sqrt a$ touches it, and a line strictly between $-2\sqrt a$ and $2\sqrt a$ misses the graph.
 
+{{fig:recip}}
+
+{{item:c-gap}}
+
+### Two maps in succession
+
+Now compose. Suppose $u=f(x)$ and $t=g(u)$, and we want the number of real $x$ with $g(f(x))=t$. Each input $x$ has exactly one intermediate value $f(x)$, so the inputs are sorted into disjoint groups by their intermediate values. That gives the rule we shall use throughout the chapter.
+
+:::theorem compose | Counting through a composition | counting rule for a composition
+Let $f$ and $g$ be functions and $t$ a value. The number of inputs $x$ with $g(f(x))=t$ is the sum, over the distinct values $u$ with $g(u)=t$, of the number of preimages of $u$ under $f$.
+:::
+
+__Proof.__ The set of solutions is the union of the sets $f^{-1}(u)$ over the distinct $u$ with $g(u)=t$. Two of these sets are disjoint, since an input has only one value of $f$. So the sizes add.
+
+The theorem does not multiply degrees, and it does not count a value $u$ twice when the outer equation has a double root. Both habits come from clearing denominators: the cleared polynomial counts nonreal roots and repeated roots, and its degree says nothing about how many of the outer roots lie in the range of $f$.
+
+{{item:e-same}}
+
+{{fig:same}}
+
+In {{ref:e-same}} the two outer roots had product $1$, so they could never both be at least $2$, and four inputs never happened. Change only the second dial.
+
+{{item:e-nine}}
+
+{{fig:nine}}
+
+The two breakpoints in {{ref:e-nine}} come from two different events, and a problem can hide either of them. At $t=6$ the two outer roots coincide, so two intermediate values merge into one. At $t=\frac{13}2$ an outer root reaches the edge $u=2$ of the range of the first dial, so its two preimages merge into one. Clearing denominators gives a quartic in $x$ in both cases, and only the second produces a repeated root in $x$.
+
+{{item:c-three}}
+
+### Practice
+
+{{item:p-cmimc18}}
+
+{{item:p-reverse}}
+
+{{item:p-lehigh19}}
+
+{{item:p-cmimc16}}`
+    },
+    "A3.1.2": {
+      body: String.raw`### A difference that cannot happen
+
+Solve $\sqrt{x+7}-\sqrt x=3$. The usual method moves a radical across and squares: $x+7=9+6\sqrt x+x$, so $\sqrt x=-\frac13$, and squaring again would give $x=\frac19$. But $\sqrt{\frac19+7}-\sqrt{\frac19}=\frac83-\frac13=\frac73$, not $3$. The second squaring hid a sign, and in fact the equation has no solution. A shorter argument sees this at once.
+
+{{item:c-conj}}
+
+The two radicals $P=\sqrt{x+h}$ and $Q=\sqrt x$ are linked by $P^2-Q^2=h$, a number that does not depend on $x$. So their difference determines their sum, and the two together determine both radicals.
+
+:::theorem conj | Conjugate radicals | conjugate-radical inverse
+Let $h>0$. For $x\ge0$ put $P=\sqrt{x+h}$ and $Q=\sqrt x$, so that $P^2-Q^2=h$.
+1. If $P-Q=d$, then $d>0$ and $P+Q=\frac hd$, so $P=\frac12\left(\frac hd+d\right)$ and $Q=\frac12\left(\frac hd-d\right)$.
+2. The equation $\sqrt{x+h}-\sqrt x=d$ has a solution $x\ge0$ exactly when $0<d\le\sqrt h$, and then it has one: $x=\left(\dfrac{h-d^2}{2d}\right)^2$.
+:::
+
+__Proof.__ 1. Since $P>Q\ge0$, $d=P-Q>0$, and $(P-Q)(P+Q)=h$ gives $P+Q=\frac hd$. Adding and subtracting the two equations gives $P$ and $Q$.
+
+2. If $x$ is a solution, part 1 gives $Q=\frac{h-d^2}{2d}$, which must be at least $0$; so $d^2\le h$, and $x=Q^2$ is the stated number. Conversely, if $0<d\le\sqrt h$, put $Q=\frac{h-d^2}{2d}\ge0$ and $x=Q^2$. Then $x+h=Q^2+h=\left(\frac{h+d^2}{2d}\right)^2$, since the two squares differ by $\frac{4hd^2}{4d^2}=h$. So $\sqrt{x+h}=\frac{h+d^2}{2d}$ and the difference of the radicals is $\frac{2d^2}{2d}=d$.
+
+So the image of $x\mapsto\sqrt{x+h}-\sqrt x$ on $[0,\infty)$ is the interval $\left(0,\sqrt h\right]$: the value $\sqrt h$ occurs at $x=0$, and as $x$ grows the difference falls toward $0$ without reaching it. Squaring twice loses exactly this information. The proof also shows the method to use in a problem: replace two radicals with a fixed difference of squares by their sum and difference.
+
+{{item:c-neg}}
+
+{{item:e-hmmt11}}
+
+The same idea works on a sum. If $S=\sqrt{A+B}+\sqrt{A-B}$, then $S^2=2A+2\sqrt{A^2-B^2}$, and the product of the two conjugates has lost one radical.
+
+{{item:e-hmmt18}}
+
+### Cube roots
+
+For square roots the useful pair was the difference and the sum. For cube roots it is the sum and the product. If $a=\sqrt[3]{p}$ and $b=\sqrt[3]{q}$ are real cube roots with $s=a+b$, then
+$$s^3=a^3+b^3+3ab(a+b)=p+q+3\sqrt[3]{pq}\,s.$$
+When $p+q$ and $pq$ are rational and $pq$ is a perfect cube, this is a cubic with rational coefficients for $s$, and $s$ is one of its real roots.
+
+{{item:e-lehigh10}}
+
+The cubic in {{ref:e-lehigh10}} had one real root, so it decided $s$. A cubic with three real roots would not, and then the sizes of $a$ and $b$ must choose among them.
+
+### Practice
+
+{{item:p-utah}}
+
+{{item:p-ahsme63}}
+
+{{item:p-ahsme81}}
+
+{{item:p-umd18}}`
+    },
+    "A3.1.3": {
+      body: String.raw`### Direction and scale
+
+An expression such as $x^2-3xy+y^2$ is __homogeneous__ of degree $2$: every term has total degree $2$, so replacing $(x,y)$ by $(\lambda x,\lambda y)$ multiplies it by $\lambda^2$. A homogeneous equation $F(x,y)=0$ therefore says nothing about the size of $(x,y)$, only about its direction. A homogeneous expression set equal to a nonzero constant fixes the size once the direction is known.
+
+{{item:c-ratio}}
+
+The quotient in {{ref:c-ratio}} worked because both left sides had degree $2$, so their ratio depended only on the direction $t=\frac yx$. This is the general mechanism.
+
+:::theorem hom | Direction and scale | direction-and-scale reduction
+Let $F$ and $G$ be homogeneous polynomials in $x$ and $y$ of degrees $m\le n$, and let $a,b$ be nonzero numbers. Every solution of $F(x,y)=a$, $G(x,y)=b$ with $x\ne0$ has the form $(x,tx)$, where
+$$x^mF(1,t)=a\quad\text{and}\quad x^nG(1,t)=b.$$
+1. If $m=n$, the direction satisfies the homogeneous equation $bF(1,t)-aG(1,t)=0$, and each admissible $t$ gives $x^m=\frac a{F(1,t)}$.
+2. If $n=m+k$ with $k\ge1$, then $x^k=\dfrac{b\,F(1,t)}{a\,G(1,t)}$. For odd $k$ each $t$ gives one real $x$; for even $k$ it gives two, $\pm x$, when the right side is positive, and none otherwise. Substituting into either equation leaves one equation for $t$.
+
+Solutions with $x=0$ are not of this form and must be checked separately.
+:::
+
+__Proof.__ For $x\ne0$ put $t=\frac yx$. Each monomial $x^iy^j$ of $F$ with $i+j=m$ equals $x^m t^j$, so $F(x,y)=x^mF(1,t)$, and likewise for $G$. In part 1, $bF(x,y)-aG(x,y)=x^m\left(bF(1,t)-aG(1,t)\right)$ vanishes at a solution, and $x^m\ne0$. In part 2, dividing the second equation by the first (both sides are nonzero) gives $x^k$, and a real $k$th root exists and is unique for odd $k$, while for even $k$ it needs a positive radicand and comes with both signs.
+
+The theorem separates two decisions. The direction is found from an equation in one variable, and the scale is then recovered with its allowed signs. A solution of the original system also needs the two scales to agree, which is the remaining equation in part 2.
+
+{{item:e-four}}
+
+{{item:c-axis}}
+
+When the degrees differ, part 2 of {{ref:hom}} replaces a search for two numbers by an equation for the direction. The next system is symmetric in $x$ and $y$, so a shorter route exists, and the Example compares the two.
+
+{{item:e-deg}}
+
+Raise the second degree from $3$ to $4$. The difference $k=2$ is now even, and each admissible direction gives a scale with both signs.
+
+{{item:c-even}}
+
+### Practice
+
+{{item:p-hmmt00}}
+
+{{item:p-aime25}}`
+    },
+    "A3.1.4": {
+      body: String.raw`### Two quantities on one curve
+
+The numbers $p=2^x$ and $q=2^{-x}$ look like two unknowns, but they always satisfy $pq=1$, so the point $(p,q)$ lies on one branch of a hyperbola. An expression that treats $p$ and $q$ alike is a function of $u=p+q$ alone: for instance $4^x+4^{-x}=p^2+q^2=u^2-2$. So an equation in $4^x$, $2^x$ and their reciprocals may become a quadratic in $u$. But $u$ is a number plus its reciprocal, so {{ref:lifts}} with $a=1$ already tells us which values of $u$ occur and how often.
+
+:::theorem expo | Exponential pairs | preimages of $b^x\pm b^{-x}$
+Let $b>0$ and $b\ne1$.
+1. The equation $b^x+b^{-x}=u$ has two real solutions if $u>2$, one ($x=0$) if $u=2$, and none if $u<2$. The two solutions are $x$ and $-x$.
+2. The equation $b^x-b^{-x}=v$ has exactly one real solution for every real $v$.
+:::
+
+__Proof.__ The map $x\mapsto b^x$ is a one-to-one correspondence between the real numbers and the positive numbers (A2.2.6). For part 1, the solutions correspond to the positive $p$ with $p+\frac1p=u$. By {{ref:lifts}} there are two such $p$ when $u>2$, namely $p$ and $\frac1p$, which give $x$ and $-x$; one, $p=1$, when $u=2$; and none when $u<2$, since a positive number plus its reciprocal is at least $2$. For part 2, $p-\frac1p=v$ means $p^2-vp-1=0$, whose roots have product $-1$, so exactly one is positive.
+
+The two parts differ for the same reason as the two cases of {{ref:lifts}}: the product of the two partners is $+1$ in part 1 and $-1$ in part 2. {{ref:fig:expo}} shows the two graphs.
+
+{{fig:expo}}
+
+{{item:e-exp}}
+
+{{item:c-minus}}
+
+### A shifted square
+
+A quadratic that appears both inside a radical and outside it is a disguised variable. Here the lift from the new variable back to $x$ is a quadratic, and whether it has two real solutions depends on the vertex.
+
+{{item:e-aime83}}
+
+The same move applies to logarithms whose arguments differ by known factors. If $a=\log_23$, then $\log_26=a+1$ and $\log_212=a+2$, and an expression in several logarithms is a polynomial in one.
+
+### Practice
+
+{{item:p-aime86}}
+
+{{item:p-lift}}
+
+{{item:p-hmmt14}}
+
+{{item:p-umd08}}
+
+{{item:p-hmmt20}}`
+    },
+    "A3.1.5": {
+      body: String.raw`### When the inputs can be forgotten
+
+A substitution sorts the inputs by their intermediate values. Sometimes the question asks for something that the intermediate value already determines, and then the inputs never need to be found. Sometimes it asks for something that is the same for all the inputs above one intermediate value, such as their sum, and then each intermediate value contributes a number we can read off without solving. And sometimes it asks for something, such as how many inputs are positive, that splits the inputs above one value, and then a little more work is needed.
+
+{{item:c-econ}}
+
+The sum in {{ref:c-econ}} came from Vieta's formulas applied to $x^2+x-u=0$, one intermediate value at a time, and from the observation that only $u=2$ has real lifts. Neither step extracted a root.
+
+{{item:c-stat}}
+
+{{item:e-amc05}}
+
+In {{ref:e-amc05}} the answer was a symmetric function of $x$ and $y$, so it was a function of the two quantities the equations controlled. The next Example has three unknowns and three equations, and the variable that makes it simple is not any of them.
+
+{{item:e-aime10}}
+
+### Sums and signs
+
+Asking for the number of positive solutions instead of their sum changes what each intermediate value must supply. The sum of the two lifts of $u$ is enough for the sum; for the signs we also need their product.
+
+### Practice
+
+{{item:p-sum}}
+
+{{item:p-pos}}
+
+{{item:p-bmt15}}`
+    },
+    "A3.1.6": {
+      body: String.raw`### Pairing four factors
+
+A product of four linear factors is a quartic, but it can sometimes be written as a quadratic in a quadratic. The product $(x+1)(x+4)=x^2+5x+4$ and the product $(x+2)(x+3)=x^2+5x+6$ differ by the constant $2$, because the two pairs have the same sum of shifts, $1+4=2+3$. With $v=x^2+5x+4$ the product of all four factors is $v(v+2)$.
+
+:::theorem pair | Pairing shifted factors | midpoint criterion for four factors
+Let $a,b,c,d$ be numbers with $a+d=b+c$, and let $m=\frac{a+d}2$ be the common midpoint of the two pairs. Then with $y=x+m$,
+$$\begin{gathered}(x+a)(x+b)(x+c)(x+d)=\left(y^2-p^2\right)\left(y^2-q^2\right),\\p=\frac{d-a}2,\quad q=\frac{c-b}2.\end{gathered}$$
+Equivalently, with $v=(x+a)(x+d)$ the product is $v\,(v+bc-ad)$. If no two of the shifts have the same sum as the other two, no pairing of the factors gives two quadratics that differ by a constant.
+:::
+
+__Proof.__ Since $x+a=y-p$ and $x+d=y+p$, their product is $y^2-p^2$, and likewise $(x+b)(x+c)=y^2-q^2$. The difference of the two quadratics is $p^2-q^2=bc-ad$. For the last statement, two monic quadratics $(x+a)(x+d)$ and $(x+b)(x+c)$ differ by a constant exactly when their $x$ coefficients agree, that is when $a+d=b+c$.
+
+The midpoint $-m$ is the center of symmetry of the four roots $-a,-b,-c,-d$, and $y$ measures distance from it. The quartic then depends only on $y^2$, which is the second substitution of the chapter hiding inside the first: a value of $y^2$ lifts to two values of $x$, symmetric about $-m$, or to one.
+
+{{item:e-amc19}}
+
+{{item:e-lehigh09}}
+
+{{item:e-smt25}}
+
+{{item:c-perturb}}
+
+### When integers are required
+
+A pairing gives real solutions easily, because every value of $v$ above the minimum of the quadratic lifts to real $x$. An integer problem asks for more: the lift must be an integer, so a discriminant must be a perfect square. Counting the real reconstructions would overcount.
+
+### Practice
+
+{{item:p-arml12}}
+
+{{item:p-cmimc16b}}
+
+{{item:p-lehigh18}}
+
+{{item:p-square}}`
+    }
+  },
+  close: {
+    body: String.raw`### What this chapter established
+
+- __Counting through a substitution.__ The inputs of $g(f(x))=t$ are counted by summing, over the distinct intermediate values that solve the outer equation, their numbers of preimages ({{ref:compose}}). For $x+\frac ax$ the count is read from $u^2-4a$ ({{ref:lifts}}); a breakpoint occurs where two outer roots coincide or where an outer root reaches the edge of the range.
+- __Conjugates.__ Two radicals with a fixed difference of squares are recovered from their difference; the image of $\sqrt{x+h}-\sqrt x$ is $\left(0,\sqrt h\right]$ ({{ref:conj}}). For cube roots the sum and product give a cubic.
+- __Homogeneity.__ A homogeneous system splits into a direction, found from an equation in $t=\frac yx$, and a scale, whose signs depend on the parity of the difference of the degrees; the axis $x=0$ is checked separately ({{ref:hom}}).
+- __Linearizing.__ Two quantities tied by a fixed relation, such as $2^x$ and $2^{-x}$, are one variable on a curve, with its own range ({{ref:expo}}).
+- __Economy.__ When the requested quantity is the same for all inputs above one intermediate value, it is computed from the intermediate values alone; a count of positive inputs also needs the product of the lifts.
+- __Pairing.__ Four shifted factors with a common midpoint become a quadratic in a quadratic ({{ref:pair}}); integer solutions need a square discriminant as well.
+
+### Choosing a substitution
+
+Look for an expression that appears more than once, or two quantities with a fixed relation (a product, a difference of squares, a common block). Before solving in the new variable, find its range. After solving, decide what the question needs: every input, a statistic of the inputs above each value, or nothing more.
 
 ### Where this goes next
 
-A3.2 replaces an ordered triple by its sum, pair sum and product. The resulting cubic will recover the entries with multiplicity. Will it tell us which entry followed which? Try interchanging two entries in $x^2y+y^2z+z^2x$ before reading on.
+Chapter A3.2 applies the same questions to systems: a symmetric system is solved in its sum and product, and the decision there is which combination to eliminate and how to recover the ordered solutions, including those on an exceptional line such as $x=y$. Chapter A3.8 counts the inputs of a trigonometric substitution on a given interval in the same way.
 
 ### Reference cards
 
-[[vietas-quadratic]] gives the sum and product within a pair. [[quadratic-root-location]] helps decide which pairs survive.` },
+- [[substitute-repeated-block]] Replacing a repeated expression by one letter.
+- [[reciprocal-power-sums]] Power sums of a number and its reciprocal.
+- [[rationalizing]] Multiplying by a conjugate.
+- [[denesting-radicals]] Writing a nested radical as a sum of simpler ones.
+- [[cardano-cubic]] The cubic satisfied by a sum of cube roots.
+- [[useful-factorizations]] Factorizations that reveal a hidden square.`
+  },
   items: {
-    "c1": {
+    "c-open": {
       kind: "checkpoint",
-      q: String.raw`What does the second dial read for $x=2$?`,
+      q: String.raw`The first dial receives $x=2$. What does the second dial show?`,
       answer: "29/10",
-      solution: String.raw`The first reads $5/2$, so the second reads $5/2+2/5=29/10$.`,
+      solution: String.raw`The first dial shows $2+\frac12=\frac52$, and the second shows $\frac52+\frac25=\frac{29}{10}$.`
     },
-    "e1": {
-      kind: "example",
-      problem: String.raw`Count the inputs for every final reading $t$ of the identical dials.`,
-      title: "Two inversions",
-      solution: String.raw`Since the two rules are odd, changing the sign of $x$ changes the sign of $t$. Take $t\ge0$. Any intermediate reading must be positive and at least $2$. The outer equation $u^2-tu+1=0$ has no real roots for $0\le t<2$. At $2$ it gives only $1$, which is too small. Above $2$ the smaller root is below $1$ because the product is $1$.
-
-__When does the larger root qualify?__ Substitute $2$ into the outer polynomial. Its value is $5-2t$. Since $2$ is to the right of the smaller root, this value is positive until the larger root reaches $2$, zero there and negative afterwards. At equality $x=1$ is the sole input. Beyond it two inputs work. Thus the count is $0,1,2$ as $\lvert t\rvert$ is below, equal to or above $5/2$. The opening reading is in the last case.`,
-    },
-    "c2": {
+    "c-open2": {
       kind: "checkpoint",
-      q: "If two different intermediate values have two and three predecessors respectively, how many original inputs work?",
-      choices: [String.raw`$6$`, String.raw`$5$`, String.raw`Possibly fewer than $5$`],
+      q: String.raw`How many nonzero real numbers $x$ make the second dial show $\frac{29}{10}$?`,
+      answer: "2",
+      solution: String.raw`The second dial shows $\frac{29}{10}$ exactly when its input is $\frac52$ or $\frac25$. The first dial shows $\frac52$ for $x=2$ and $x=\frac12$, and it never shows $\frac25$, since $x^2-\frac25x+1=0$ has negative discriminant. So there are $2$ starting numbers, not $4$.`
+    },
+    "c-gap": {
+      kind: "checkpoint",
+      q: String.raw`Let $a>0$. Which outputs of the map $x\mapsto x+\frac ax$ have exactly one preimage?`,
+      choices: [String.raw`Only $u=0$.`, String.raw`$u=2\sqrt a$ and $u=-2\sqrt a$.`, String.raw`Only $u=\sqrt a$.`, String.raw`Every output, because the map is one-to-one on the positive numbers.`],
       answer: "B",
-      solution: "A single input has only one intermediate value. Add the two disjoint counts. Multiplication would give every first choice three further choices.",
+      solution: String.raw`One preimage means a zero discriminant, $u^2=4a$, so $u=\pm2\sqrt a$, reached at $x=\pm\sqrt a$. Choice (D) is the tempting one: on the positive numbers the map is not one-to-one, because $x$ and $\frac ax$ give the same output; it falls until $x=\sqrt a$ and then rises. The output $0$ has no preimage at all when $a>0$.`
     },
-    "e2": {
+    "e-same": {
       kind: "example",
-      problem: String.raw`Change just the second rule to $u+9/u$. How many inputs give each $t$?`,
-      title: "Two different thresholds",
-      solution: String.raw`For $t\ge0$ the outer quadratic first has a root at $t=6$, a double $u=3$ giving two inputs. Above $6$ its larger root increases and the smaller decreases since their product stays $9$. The smaller hits $2$ when $t=2+9/2=13/2$. Equivalently, substituting $2$ in $u^2-tu+9$ gives $13-2t$, negative exactly when $2$ lies between the roots.
+      title: "Two identical dials",
+      problem: String.raw`Let $f(x)=x+\frac1x$. For each real number $t$, how many nonzero real numbers $x$ satisfy $f(f(x))=t$?`,
+      solution: String.raw`__The outer equation.__ By {{ref:compose}} we first find the intermediate values: $u+\frac1u=t$. Since $f(-x)=-f(x)$, the count for $-t$ equals the count for $t$, so take $t\ge0$. For $0\le t<2$ there is no real $u$, and the count is $0$. For $t\ge2$ the two roots are
+$$u_\pm=\frac{t\pm\sqrt{t^2-4}}2,$$
+both positive, with $u_+u_-=1$.
 
-Thus for $|t|<6$, $=6$, between $6$ and $13/2$, at $13/2$, and beyond, the counts are $0,2,4,3,2$. At the second boundary the inner double root contributes once. Expanding to a quartic would hide which step caused the repetition.
+__Which intermediate values occur.__ By {{ref:lifts}} with $a=1$, a positive $u$ has preimages only if $u\ge2$, two if $u>2$ and one if $u=2$. The smaller root satisfies $u_-\le1$, so it never occurs. The larger root $u_+$ is at least $2$ exactly when $t=u_++\frac1{u_+}\ge2+\frac12=\frac52$, because $u+\frac1u$ increases for $u\ge1$ (if $1\le u<w$ then $w+\frac1w-u-\frac1u=(w-u)\left(1-\frac1{uw}\right)>0$).
 
-As a check on the two special readings, at $6$ the cleared equation is $(x^2-3x+1)^2=0$. Both roots repeat. At $13/2$ it becomes $(x-1)^2(2x^2-9x+2)=0$ after multiplication by $2$. Just one root repeats. These are two quite different ways for a quartic to have fewer than four distinct real roots.`,
+__The count.__ For $|t|<\frac52$ there is no input; for $|t|=\frac52$ there is one ($x=\pm1$); for $|t|>\frac52$ there are two. {{ref:fig:same}} plots the two outer roots against $t$: only the upper curve ever rises above the line $u=2$. The opening value $t=\frac{29}{10}$ lies beyond $\frac52$, so it had two inputs.`
     },
-    "p1": {
-      kind: "practice",
-      problem: String.raw`How many real $x$ give $x-4/x=-3$?`,
-      answer: "2",
-      solution: String.raw`The product is negative, so the two roots $1,-4$ both work.`,
-    },
-    "p2": {
-      kind: "practice",
-      problem: String.raw`Take $u=x+4/x$. How many $x$ give $u+25/u=41/4$?`,
-      answer: "3",
-      solution: String.raw`The outer roots are $4,25/4$. One is the inner threshold and the other is beyond it, giving $1+2=3$.`,
-    },
-    "e3": {
+    "e-nine": {
       kind: "example",
-      problem: String.raw`Recover $x$ when $h=7,d=1$.`,
-      title: "Recovering both radicals",
-      solution: String.raw`The value $1$ lies in $(0,\sqrt7]$, so there is exactly one solution. The two radicals have difference $1$ and product of sum and difference $7$. Thus their sum is $7$, giving $4$ and $3$ for the radicals. The smaller is $\sqrt x$, so $x=9$. Check $\sqrt{16}-\sqrt9=1$.`,
-    },
-    "e4": {
-      kind: "example",
-      problem: String.raw`What changes for $h=-4$?`,
-      title: "Changing the order",
-      solution: String.raw`Set $y=x-4\ge0$. The difference is the negative of $\sqrt{y+4}-\sqrt y$, so its image is $[-2,0)$. The left endpoint occurs at $x=4$.
+      title: "A second dial with a different constant",
+      problem: String.raw`Keep $f(x)=x+\frac1x$ and let $g(u)=u+\frac9u$. For each $t>0$, how many nonzero real numbers $x$ satisfy $g(f(x))=t$?`,
+      solution: String.raw`__The intermediate values.__ The outer equation $u^2-tu+9=0$ has real roots exactly when $t\ge6$ (for $t>0$). Its roots $u_1\le u_2$ are positive with $u_1u_2=9$, so $u_1\le3\le u_2$. As $t$ grows from $6$, the larger root $u_2=\frac{t+\sqrt{t^2-36}}2$ grows, so $u_1=\frac9{u_2}$ falls from $3$.
 
-In general, with $h=-k<0$, write $y=x-k$. The condition $y\ge0$ is equivalent to $x\ge k$, and the difference is $-(\sqrt{y+k}-\sqrt y)$. This shows both that $[-\sqrt k,0)$ is the exact image and that every value occurs once. When $h=0$ the only value is zero and every $x\ge0$ gives it.`,
-    },
-    "p3": {
-      kind: "practice",
-      problem: String.raw`Find $x$ if $\sqrt{x+12}-\sqrt x=2$.`,
-      answer: "4",
-      solution: String.raw`The radicals have sum $6$ and difference $2$, so the smaller is $2$ and $x=4$.`,
-    },
-    "p4": {
-      kind: "practice",
-      problem: String.raw`How many integer differences occur for real $x$ in $\sqrt{x-30}-\sqrt x$?`,
-      answer: "5",
-      solution: String.raw`The range is $[-\sqrt{30},0)$, giving $-5$ through $-1$.`,
-    },
-    "e5": {
-      kind: "example",
-      problem: String.raw`Solve $x^2+y^2=5$, $x(x^2+y^2)=10$.`,
-      title: "Recovering scale first",
-      solution: String.raw`Division immediately fixes $x=2$, then $y=\pm1$. The general compatibility test works, but the common factor saves the cubing.`,
-    },
-    "e6": {
-      kind: "example",
-      problem: String.raw`Replace the second equation by $x^2(x^2+y^2)=20$.`,
-      title: "An even constraint",
-      solution: String.raw`Now $x^2=4$, so both signs of $2$ combine with both signs of $1$. All four satisfy both equations.`,
-    },
-    "p5": {
-      kind: "practice",
-      problem: String.raw`How many real pairs have $x^2+y^2=9$ and $xy^2=0$?`,
-      answer: "4",
-      solution: String.raw`One coordinate vanishes and the other is $\pm3$. Dividing by $x$ would lose half the four pairs.`,
-    },
-    "p6": {
-      kind: "practice",
-      problem: String.raw`Find the sum of $x$ over real pairs with $x^2+y^2=10$ and $y^2=9x^2$, $xy>0$.`,
-      answer: "0",
-      solution: String.raw`The ratio must be $3$, so $x=\pm1$. Both signs work and cancel.`,
-    },
-    "e7": {
-      kind: "example",
-      problem: String.raw`Count solutions of $3^x+3^{-x}=4$ for $x\ge0$.`,
-      title: "A restricted exponent",
-      solution: String.raw`The two positive roots of $u^2-4u+1=0$ straddle $1$. Only $2+\sqrt3$ is at least $1$, and gives one logarithm.
+__Their preimages.__ A positive intermediate value has two preimages if it exceeds $2$, one if it equals $2$ and none below. The larger root is at least $3$, so it always contributes two. The smaller root contributes two while $u_1>2$, one when $u_1=2$, that is at $t=2+\frac92=\frac{13}2$, and none after.
 
-More explicitly, $u=3^x$ ranges over $[1,\infty)$, and $u+1/u=4$ gives $u=2\pm\sqrt3$. Thus $x=\log_3(2+\sqrt3)$. The other root would give the opposite exponent, a solution of the unrestricted equation.`,
-    },
-    "e8": {
-      kind: "example",
-      problem: String.raw`How many real $x$ satisfy $(x-1)^2+1/(x-1)^2=4$?`,
-      title: "A shifted square",
-      solution: String.raw`Both positive roots now work. Each permits two signs for $x-1$, giving four inputs. Taking only the principal square root would halve the answer.
+__The count.__ Adding over the distinct intermediate values ({{ref:compose}}):
+- $0<t<6$: no input;
+- $t=6$: one intermediate value, $u=3$, so $2$ inputs;
+- $6<t<\frac{13}2$: two intermediate values above $2$, so $4$ inputs;
+- $t=\frac{13}2$: $u=2$ gives $x=1$ and $u=\frac92$ gives two, so $3$ inputs;
+- $t>\frac{13}2$: only $u_2$ occurs, so $2$ inputs.
 
-Here $x=1$ was excluded before multiplication. For each $u=2\pm\sqrt3$ we have $x=1\pm\sqrt u$. The two signs are independent because neither $u$ vanishes. Different $u$ cannot produce the same $x$.`,
+{{ref:fig:nine}} shows both roots against $t$ and the line $u=2$. The count jumps where the curves meet each other and where the lower curve crosses the line.`
     },
-    "p7": {
-      kind: "practice",
-      problem: String.raw`Count solutions of $4^x+4^{-x}=2$.`,
-      answer: "1",
-      solution: String.raw`The two candidates coincide at $1$ and $x=0$ is unique.`,
-    },
-    "p8": {
-      kind: "practice",
-      problem: String.raw`For $x>0$, find the sum of the solutions of $2^{2x}+8=6\cdot2^x$.`,
-      answer: "3",
-      solution: String.raw`The quadratic in $2^x$ has roots $2,4$. The exponents are $1,2$, with sum $3$.`,
-    },
-    "e9": {
-      kind: "example",
-      problem: String.raw`Sum the distinct real $x$ with $u=x+1/x$ and $(u-2)(u-4)=0$.`,
-      title: "A repeated input",
-      solution: String.raw`The root $2$ contributes only $1$. The two inputs for $4$ sum to $4$ by Vieta. The total is $5$. Adding both quadratic root sums would count $1$ twice.
-
-The two equations are $x^2-2x+1=0$ and $x^2-4x+1=0$. The first contributes $1$, the second $2\pm\sqrt3$. This checks the total and explains why the sum of all four roots with multiplicity would have been $6$.`,
-    },
-    "e10": {
-      kind: "example",
-      problem: String.raw`For $u=x+1/x$ with $u^2=16$, how many positive inputs are there? What is the sum of all real inputs?`,
-      title: "A sign-sensitive count",
-      solution: String.raw`For either sign the product is $1$, so the two inputs have the sign of their sum. Only $u=4$ contributes, giving two.
-
-For the sum over all inputs both readings matter. Each has two distinct roots, and their contributions are $4$ and $-4$. The total vanishes even though two inputs are positive.`,
-    },
-    "p9": {
-      kind: "practice",
-      problem: String.raw`Sum the distinct inputs for $u^2-3u-10=0$, $u=x+1/x$.`,
-      answer: "4",
-      solution: String.raw`The readings $5,-2$ contribute $5,-1$, giving $4$.`,
-    },
-    "p10": {
-      kind: "practice",
-      problem: String.raw`Sum the squares of distinct inputs for $u^2-3u-10=0$, $u=x+1/x$.`,
-      answer: "24",
-      solution: String.raw`The pair contributes $5^2-2=23$ and the singleton $1$, giving $24$.`,
-    },
-    "e11": {
-      kind: "example",
-      problem: String.raw`Solve $(x+1)(x+2)(x+4)(x+5)=40$ over the reals.`,
-      title: "Centering four factors",
-      solution: String.raw`With $u=(x+3)^2$ we need $(u-4)(u-1)=40$, giving $u=9,-4$. Only $9$ works, with $x=0,-6$.
-
-A direct check at $0$ gives $1\cdot2\cdot4\cdot5=40$. Reflection in the center $-3$ exchanges the two factors of each pair and changes both signs, explaining why $-6$ works as well.`,
-    },
-    "e12": {
-      kind: "example",
-      problem: String.raw`For $(x+1)(x+2)(x+4)(x+6)=0$, can we still make the two products differ by a constant?`,
-      title: "A broken symmetry",
-      solution: String.raw`The sums $7,6$ differ. Eliminating $x$ through a square would require a sign choice. Here the original factors already give $-1,-2,-4,-6$.
-
-To see the cost when the right side is nonzero, write $v=(x+3)^2$. The inner product is $v-1$, but the outer product is now $v-6+(x+3)$. Isolating $x+3$ and squaring introduces a sign condition and an equation of degree four in $v$. The proposed reduction saves no degree.`,
-    },
-    "p11": {
-      kind: "practice",
-      problem: String.raw`Sum the real roots of $(x^2-1)(x^2-9)=0$.`,
-      answer: "0",
-      solution: "The four roots form opposite pairs, with total zero.",
-    },
-    "p12": {
-      kind: "practice",
-      problem: String.raw`Count integer roots of $(x^2-1)(x^2-9)=-7$.`,
-      answer: "0",
-      solution: String.raw`The reduced roots are $2,8$. Neither is a square of an integer, so none work.`,
-    },
-    "r3": {
-      kind: "practice",
-      problem: String.raw`Count real solutions to $x+0/x=0$.`,
-      answer: "0",
-      solution: "Zero is excluded, leaving none.",
-    },
-    "r4": {
-      kind: "practice",
-      problem: String.raw`How many real pairs satisfy $x^2+y^2=2$ and $x^2=y^2$?`,
-      answer: "4",
-      solution: String.raw`Each coordinate is independently $\pm1$, giving four.`,
-    },
-    "r5": {
-      kind: "practice",
-      problem: String.raw`Consider all solutions of $5^x+5^{-x}=7$. Enter the product of the corresponding $5^x$ values.`,
-      answer: "1",
-      solution: String.raw`The powers are the two positive roots of $u^2-7u+1$, with product $1$.`,
-    },
-    "r6": {
-      kind: "practice",
-      problem: String.raw`Count positive roots of $x^4-7x^2+1=0$.`,
-      answer: "2",
-      solution: String.raw`Dividing by $x^2$ gives $(x+1/x)^2=9$. Only $3$ gives positive inputs, two of them.`,
-    },
-    "r8": {
-      kind: "practice",
-      problem: String.raw`Find the greatest integer in the image of $\sqrt{x+17}-\sqrt x$.`,
-      answer: "4",
-      solution: String.raw`The image ends at $\sqrt{17}$ and contains $4$.`,
-    },
-    "r9": {
-      kind: "practice",
-      problem: String.raw`For $x-1/x=2$, sum $x^3$ over both inputs.`,
-      answer: "14",
-      solution: String.raw`The sum is $2^3-3(-1)2=14$.`,
-    },
-    "r10": {
-      kind: "practice",
-      problem: String.raw`How many real $x$ give $(x-2)^2+4/(x-2)^2=5$?`,
-      answer: "4",
-      solution: String.raw`The squares $1,4$ each give two, hence four.`,
-    },
-    "r12": {
-      kind: "practice",
-      problem: String.raw`Find the number of integer roots of $x^4-10x^2+9=0$.`,
-      answer: "4",
-      solution: String.raw`The squares $1,9$ both work, giving four roots.`,
-    },
-    "h1": {
-      kind: "practice",
-      slug: "2025-smt-algebra-4",
-      answer: "-20",
-      hints: ["How far apart are the four zeros on the left?"],
-      solution: String.raw`The four shifts are $4,12,8,16$. Center at $10$ to get $(u-36)(u-4)$ for $u=(x+10)^2$. The right side exceeds $144$, so the quadratic has opposite-sign roots. The positive one gives two simple real roots centered at $-10$, with sum $-20$.`,
-    },
-    "h2": {
-      kind: "practice",
-      problem: String.raw`For $u=x+4/x$, how many distinct inputs solve $u^2-10u+24=0$?`,
-      answer: "3",
-      solution: String.raw`The reduced roots are $4,6$. At $4$ the equation is $(x-2)^2=0$, while $6$ gives $x=3\pm\sqrt5$. Both are nonzero and different from $2$, giving three distinct inputs.`,
-    },
-    "h3": {
-      kind: "practice",
-      problem: String.raw`For what positive $b$ does $u+ b/u=10$ with $u=x+1/x$ give exactly three real inputs?`,
-      answer: "16",
-      hints: ["Which step could give an odd count?"],
-      solution: String.raw`There must be one double inner root. Its reading is $2$ since both readings are positive. Then the other is $8$ and $b=16$, which works.
-
-Conversely the resulting equations are $(x-1)^2=0$ and $x^2-8x+1=0$. The latter has positive discriminant and neither root is $1$, so the required three distinct inputs really occur.`,
-    },
-    "h4": {
-      kind: "practice",
-      problem: String.raw`Find the sum of all distinct real roots of $(x^2-4x+1)^2=4x^2$.`,
-      answer: "7",
-      solution: String.raw`The two signs give $x^2-6x+1=0$ or $x^2-2x+1=0$. A common solution would have $4x=0$, impossible. The first discriminant is positive, so those distinct roots contribute $6$. The second equation has just $x=1$. The sum is $7$. Direct Vieta on the expanded polynomial gives $8$ because it counts $1$ twice.`,
-      hints: ["Which roots would Vieta count more than once?"],
-    },
-    "h5": {
-      kind: "practice",
-      problem: String.raw`How many real $x$ have $u=\sqrt{x+9}-\sqrt x$ and $u^2+4/u^2=5$?`,
-      answer: "2",
-      solution: String.raw`The equation in $u^2$ factors as $(u^2-1)(u^2-4)=0$. The difference is in $(0,3]$, leaving $1,2$. By {{ref:difference}} each is attained once. In fact the inputs are $16$ and $25/16$. They are distinct because they have different outputs, so the count is $2$.`,
-      hints: ["Check which signs the original difference permits."],
-    },
-    "m1": {
-      kind: "practice",
-      problem: String.raw`Find the sum of the fourth powers of the real solutions of $x^2-3x+1=0$.`,
-      answer: "47",
-      solution: String.raw`The squares sum to $7$ and multiply to $1$, so the answer is $49-2=47$.`,
-    },
-    "m2": {
-      kind: "practice",
-      problem: String.raw`How many integers $n$ satisfy $n(n+1)(n+5)(n+6)=84$?`,
-      answer: "2",
-      solution: String.raw`With $v=n(n+6)$ this is $v(v+5)=84$, so $v=7,-12$. Only $7$ is at least $-9$ and it gives $1,-7$, hence two.`,
-    },
-    edge: {
+    "c-three": {
       kind: "checkpoint",
-      q: String.raw`How many distinct starting numbers give $13/2$ under $u=x+1/x$, $t=u+9/u$?`,
-      answer: "3",
-      solution: String.raw`The equation $2u^2-13u+18=(u-2)(2u-9)=0$ gives $2$ and $9/2$. The former has only the input $1$. The latter has two different inputs. Counting both quadratic equations as contributing two would count $1$ twice.`,
+      q: String.raw`At $t=\frac{13}2$ the equation of {{ref:e-nine}}, cleared of denominators, is a polynomial equation of degree $4$ in $x$. Why does it have only three distinct real solutions?`,
+      choices: [String.raw`One of its four roots is not real.`, String.raw`The intermediate value $u=2$ is at the edge of the range of $f$, so $x=1$ is a double root.`, String.raw`One of its roots is $x=0$, which is not allowed.`, String.raw`Two different intermediate values give the same $x$.`],
+      answer: "B",
+      solution: String.raw`The value $u=2$ has the single preimage $x=1$, where $x$ and $\frac1x$ coincide, so the quartic has a double root there and four real roots counted with multiplicity. Choice (D) is impossible by {{ref:compose}}: an input has only one intermediate value. Choice (C) fails because the quartic's constant term is $1$, and (A) would leave three roots counted with multiplicity, not four.`
     },
-    poly: {
-      kind: "example",
+    "p-cmimc18": {
+      kind: "practice",
       slug: "2018-cmimc-algebra-3",
-      title: "A quadratic inside itself",
-      solution: String.raw`The two roots of $P$ are $-2\pm\sqrt3$. Before solving another pair of quadratics, ask which of these numbers $P(x)$ can equal. Since $P(x)=(x+2)^2-3$, the value $-2-\sqrt3$ is impossible. The other lies strictly above $-3$, so it gives two real inputs.
+      answer: "3-sqrt(3)",
+      solution: String.raw`__The intermediate values.__ $P(u)=0$ at $u=-2\pm\sqrt3$. The equation $P(x)=u$ is $x^2+4x+1-u=0$, with discriminant $4(3+u)$.
 
-Their equation is $x^2+4x+3-\sqrt3=0$. Vieta gives the product $3-\sqrt3$. The constant term of the monic quartic would give the product including the two nonreal roots.`,
+__Which ones lift.__ For $u=-2+\sqrt3$, $3+u=1+\sqrt3>0$, so there are two real roots, with product $1-u=3-\sqrt3$. For $u=-2-\sqrt3$, $3+u=1-\sqrt3<0$, so there are none. The product of the real solutions is $\boxed{3-\sqrt3}$.
+
+Vieta's formulas on the quartic $P(P(x))$ would give $(1-u_1)(1-u_2)=6$, the product of all four roots, two of which are not real.`
     },
-    triple: {
+    "p-reverse": {
       kind: "practice",
-      problem: String.raw`Let $b>0$. Determine all $b$ for which $x+1/x+b/(x+1/x)=t$ has exactly three distinct real solutions for some real $t$. Give all such $t$.`,
-      proof: true,
-      hints: ["Which intermediate readings could contribute an odd number?"],
-      solution: String.raw`Two different intermediate readings must contribute one and two inputs. By oddness take $t>0$. Both readings are positive, so the singleton requires $u=2$. Its partner is $b/2$, which must exceed $2$. Thus $b>4$. Conversely for any such $b$, $t=2+b/2$ gives exactly these two readings and hence three inputs. Negating $t$ works too. At $b=4$ the two readings merge and give just one input.`,
+      title: "When four inputs first appear",
+      answer: "5",
+      problem: String.raw`Let $f(x)=x+\frac1x$ and $g(u)=u+\frac ku$, where $k>0$. Find the least integer $k$ for which some real $t$ has exactly four nonzero real numbers $x$ with $g(f(x))=t$.`,
+      solution: String.raw`__What four inputs need.__ By {{ref:compose}} four inputs need two distinct intermediate values with two preimages each, that is two distinct values above $2$ (or below $-2$; by symmetry take $t>0$). The outer roots $u_1<u_2$ are positive with $u_1u_2=k$, so $u_1<\sqrt k$. If both exceed $2$, then $2<u_1<\sqrt k$ and $k>4$.
+
+__$k=5$ works.__ The numbers $\frac{20}9$ and $\frac94$ have product $5$, so both are roots of $g(u)=t$ for $t=\frac{20}9+\frac94=\frac{161}{36}$, and both exceed $2$. That $t$ has four inputs. The answer is $\boxed{5}$.
+
+For $k=4$ the roots satisfy $u_1\le2\le u_2$, and $u_1=2$ forces $u_2=2$, so at most two inputs ever occur.`
     },
-    rad: {
+    "p-lehigh19": {
+      kind: "practice",
+      slug: "2019-lehigh-math-contest-34",
+      answer: "0",
+      solution: String.raw`__Lifts.__ $f(x)=u$ means $(x+2)^2=u+4-c$, so a value $u$ has two, one or no preimages as $u$ is greater than, equal to or less than $c-4$.
+
+__Three roots.__ $f(f(x))=0$ needs $f(u)=0$, so $u=-2\pm s$ with $s=\sqrt{4-c}$ (and $c\le4$). Three distinct roots means one outer root lifts once and the other twice, so the outer roots are distinct ($s>0$) and one of them equals $c-4=-s^2$.
+- If $-2+s=-s^2$, then $s=1$, and the other root $-3$ is below $c-4=-1$: only one root in total.
+- If $-2-s=-s^2$, then $s=2$ and $c=0$. The outer roots are $-4=c-4$ (one preimage, $x=-2$) and $0$ (two, $x=0$ and $x=-4$).
+
+So $c=\boxed{0}$, and the three roots are $0$, $-2$ and $-4$.`
+    },
+    "p-cmimc16": {
+      kind: "practice",
+      slug: "2016-cmimc-algebra-3",
+      answer: "62",
+      solution: String.raw`__An invariant combination.__ $\ell\ne0$, since $\ell=0$ gives $1$ on the left. Dividing numerator and denominator by $\ell$,
+$$\frac{(1+\ell)^2}{1+\ell^2}=1+\frac{2\ell}{1+\ell^2}=1+\frac2s,\qquad s=\ell+\frac1\ell.$$
+So $\frac2s=\frac{13}{37}-1=-\frac{24}{37}$ and $s=-\frac{37}{12}$. Since $|s|\ge2$, real $\ell$ exist (two of them, $\ell$ and $\frac1\ell$).
+
+__The target.__ $\ell\ne-1$, so cancel $1+\ell$ and divide by $\ell$ again:
+$$\frac{(1+\ell)^3}{1+\ell^3}=\frac{(1+\ell)^2}{1-\ell+\ell^2}=\frac{s+2}{s-1}=\frac{-13/12}{-49/12}=\frac{13}{49}.$$
+Both values of $\ell$ give the same answer, because it depends only on $s$. So $m+n=\boxed{62}$.`
+    },
+    "c-conj": {
       kind: "checkpoint",
-      q: String.raw`How many of $-1,0,2,3$ could equal $\sqrt{x+5}-\sqrt x$ for a real $x$?`,
-      answer: "1",
-      solution: String.raw`The difference is positive and $3$ was just excluded. For $2$ the sum must be $5/2$, giving radicals $9/4,1/4$. Their squares differ by $5$, so $x=1/16$ works.`,
+      q: String.raw`If $\sqrt{x+7}-\sqrt x=3$, what would $\sqrt{x+7}+\sqrt x$ equal?`,
+      answer: "7/3",
+      solution: String.raw`The product of the difference and the sum is $(x+7)-x=7$, so the sum would be $\frac73$. But the sum of two nonnegative numbers is at least their difference, and $\frac73<3$. So the equation has no solution.`
     },
-    conj: {
+    "c-neg": {
+      kind: "checkpoint",
+      q: String.raw`For $x\ge5$, what is the set of values of $\sqrt{x-5}-\sqrt x$?`,
+      choices: [String.raw`$\left(0,\sqrt5\right]$`, String.raw`$\left[-\sqrt5,\sqrt5\right]$`, String.raw`$\left[-\sqrt5,0\right)$`, String.raw`$(-\infty,0)$`],
+      answer: "C",
+      solution: String.raw`Put $w=x-5\ge0$. Then $\sqrt{x-5}-\sqrt x=-\left(\sqrt{w+5}-\sqrt w\right)$, and by {{ref:conj}} the bracket takes every value in $\left(0,\sqrt5\right]$. So the values are $\left[-\sqrt5,0\right)$. Choice (D) is the tempting one: the difference does not grow without bound as $x$ grows; it shrinks toward $0$, because the sum of the radicals grows.`
+    },
+    "e-hmmt11": {
       kind: "example",
-      slug: "2015-umd-hsmc-part-i-22",
-      title: "Recover an input from a product",
-      solution: String.raw`Let $T(x)=x+\sqrt{x^2+1}$. Its conjugate gives $1/T(x)=\sqrt{x^2+1}-x=T(-x)$. Thus $T(y)=T(-x)$. To deduce equality of the inputs we still need uniqueness. Subtract the reciprocal from $T(z)$ to get $2z$, so the output determines $z$. Hence $y=-x$, choice (B). Conversely every such pair works. In particular $(1,-1)$ rules out (A).`,
+      slug: "2011-hmmt-november-general-5",
+      answer: "257/16",
+      solution: String.raw`__What signalled the method.__ Each denominator is a sum of two radicals whose squares differ by $2$. Multiplying by the conjugate turns each fraction into a difference of radicals:
+$$\frac1{\sqrt x+\sqrt{x-2}}=\frac{\sqrt x-\sqrt{x-2}}2,\qquad\frac1{\sqrt{x+2}+\sqrt x}=\frac{\sqrt{x+2}-\sqrt x}2.$$
+The sum telescopes, and the equation becomes $\sqrt{x+2}-\sqrt{x-2}=\frac12$.
+
+__Recovering $x$.__ The squares of $P=\sqrt{x+2}$ and $Q=\sqrt{x-2}$ differ by $4$, so $P+Q=\frac4{1/2}=8$ by {{ref:conj}} (with $x-2$ in the role of $x$). Then $P=\frac12\left(8+\frac12\right)=\frac{17}4$ and $x=\frac{289}{16}-2=\boxed{\frac{257}{16}}$. As a check, $Q=\frac{15}4$ and $Q^2=\frac{225}{16}=x-2$. Squaring the equation twice would also reach $x$, but it would not show that the solution is unique and positive.`
     },
-    cube: {
-      kind: "practice",
-      slug: "2025-umd-hsmc-part-i-17",
-      answer: "B",
-      hints: ["What extra terms appear on cubing a sum?"],
-      solution: String.raw`Write $a,b$ for the cube roots on the left. The cube of the right side is $a^3+b^3$, so cubing gives $3ab(a+b)=0$. Cubing is reversible over the reals. The factors vanish at $x=-1,-2$ and $-3/2$ respectively, three distinct solutions, choice (B).`,
-    },
-    aime: {
-      kind: "practice",
-      slug: "1983-aime-3",
-      answer: "20",
-      solution: String.raw`The two occurrences of $x^2+18x$ suggest naming the radical itself. With $u=\sqrt{x^2+18x+45}\ge0$ the equation reads $u^2-15=2u$, so $u=5$ or $-3$. Only $5$ survives. The return equation $x^2+18x+20=0$ has positive discriminant, and both roots give the required principal square root. Their product is $20$.`,
-    },
-    sign: {
-      kind: "checkpoint",
-      q: String.raw`Of $(1,2)$ and $(-1,-2)$, how many can satisfy $x^3-3xy^2=11$?`,
-      answer: "1",
-      solution: String.raw`The first gives $1-12=-11$. The second reverses the signs of both terms, giving $11$. Any homogeneous equation of even degree would accept both or neither.`,
-    },
-    scale: {
+    "e-hmmt18": {
       kind: "example",
-      problem: String.raw`Solve $x^2+y^2=2$, $x^3-3xy^2=2$ over the reals.`,
-      title: "Two powers must agree",
-      solution: String.raw`At $x=0$ the cubic vanishes. Elsewhere $t=y/x$ gives $U=2/(1+t^2)$ and $V=2/(1-3t^2)$, with $1-3t^2\ne0$. Equating $U^3$ to $V^2$ and writing $z=t^2$ gives
+      slug: "2018-hmmt-november-general-5",
+      answer: "6156",
+      solution: String.raw`__Squaring a conjugate sum.__ Let $S=\sqrt{100+\sqrt n}+\sqrt{100-\sqrt n}$, defined for $n\le10000$. The product of the two radicals is $\sqrt{10000-n}$, so
+$$S^2=200+2\sqrt{10000-n}.$$
 
-$$(1+z)^3-2(1-3z)^2=(z-1)(z^2-14z+1)=0.$$
+__The possible integers.__ For $0<n\le10000$ the root $\sqrt{10000-n}$ lies in $[0,100)$, so $200\le S^2<400$ and $S\in\{15,16,17,18,19\}$. Then $\sqrt{10000-n}=r$ with $r=\frac{S^2-200}2$, and $n=10000-r^2$ is an integer exactly when $r$ is: for odd $S$, $r$ is half an odd integer and $r^2$ is not an integer.
 
-The three possible squares are $1,7-4\sqrt3,7+4\sqrt3$, all positive and none equal to $1/3$. Thus take each of $t=\pm1,\pm(2-\sqrt3),\pm(2+\sqrt3)$. For each the unique pair is
-
-$$(x,y)=\frac{1+t^2}{1-3t^2}(1,t).$$
-
-The converse in {{ref:compat}} checks all six pairs at once. For example $t=1$ gives $(-1,-1)$. Taking the positive square root of $U$ would have lost that solution.`,
+__The smallest $n$.__ $n$ decreases as $S$ increases, so take the largest even $S$: $S=18$ gives $r=62$ and $n=10000-3844=\boxed{6156}$.`
     },
-    ratio: {
-      kind: "practice",
-      slug: "2000-hmmt-february-advanced-topics-7",
-      answer: "108",
-      hints: ["Which combination of the two scale factors is fixed?"],
-      solution: String.raw`Positivity allows $(a,c)=(3u,4u)$ and $(b,d)=(3v,4v)$ with $u,v>0$. The square roots become $5u$ and $5v$, so $u-v=3$. The requested expression factors as $(a-b)(c-d)=12(u-v)^2=108$. For example $u=4,v=1$ gives permissible integers.`,
-    },
-    fourth: {
-      kind: "practice",
-      problem: String.raw`Solve $x^2+y^2=5$, $x^4+y^4=17$ twice, once with a ratio and once without it. Why is the second method shorter?`,
-      proof: true,
-      solution: String.raw`Neither coordinate can vanish. With $z=(y/x)^2$ compatibility gives $25(1+z^2)=17(1+z)^2$, or $(4z-1)(z-4)=0$ after division by $2$. Thus $x^2=5/(1+z)$ is $4$ or $1$ and $y^2$ is the other.
-
-Directly, squaring the first equation gives $2x^2y^2=8$. The squares have sum $5$ and product $4$, hence are $1,4$ in either order. All eight independent choices of signs and order work. The second route uses symmetry and never has to check an omitted axis.`,
-    },
-    interval: {
-      kind: "checkpoint",
-      q: String.raw`For $-1<x\le2$, how many of $1/2,1,8$ can equal $2^x$?`,
-      answer: "1",
-      solution: String.raw`The range is $(1/2,4]$. Only $1=2^0$ belongs. Treating both endpoints as included would let in $x=-1$.`,
-    },
-    cut: {
-      kind: "practice",
-      problem: String.raw`Classify the number of solutions of $2^x+4\cdot2^{-x}=t$ on $0<x\le3$ for all real $t$.`,
-      proof: true,
-      solution: String.raw`The interval for $u$ is $(1,8]$. On $(1,2]$ the reading decreases from the missing endpoint $5$ to $4$. On $[2,8]$ it increases from $4$ to $17/2$. Alternatively the roots have product $4$, and one leaves the interval when its partner reaches $4$. There are two solutions for $4<t<5$, one at $4$ and throughout $5\le t\le17/2$, none elsewhere. At $4$ the two lists share one input.`,
-    },
-    log: {
-      kind: "practice",
-      slug: "2014-hmmt-february-algebra-3",
-      answer: "72",
-      solution: String.raw`All four logarithms are translates of $u=\log_2 3$. Expand $u^3-(u+1)^3-(u+2)^3+(u+3)^3$. The cubic and quadratic terms cancel, leaving $12u+18$. Hence $A=2u+3$ and $2^A=3^2\cdot8=72$.`,
-    },
-    fixed: {
-      kind: "checkpoint",
-      q: String.raw`For $x+1/x=5$, how many of $x^2$, $x-1/x$, $(x-1/x)^2$, $x^3+1/x^3$ are determined without choosing a root?`,
-      answer: "2",
-      solution: String.raw`The two roots are distinct and positive. Interchanging them changes the first two expressions and preserves the last two. Their fixed values are $25-4=21$ and $125-15=110$.`,
-    },
-    geom: {
-      kind: "practice",
-      slug: "2015-bmt-analysis-6",
-      answer: "243",
-      hints: ["Compare a term with the one equally far from the other end."],
-      solution: String.raw`Write the geometric progression as $m/q^2,m/q,m,mq,mq^2$. The product of any term and its mirror is $m^2$. Thus summing the reciprocals gives $180/m^2=20$, so $m^2=9$. The product of all five terms is $m^5$, and $\lvert D\rvert=3^5=243$. Neither the common ratio nor the sign of the middle term is needed.`,
-    },
-    stat: {
-      kind: "practice",
-      problem: String.raw`For real $k$ let $S$ be the sum of the distinct real roots of $x^4-kx^3+2x^2-kx+1=0$. Find $S$ as a function of $k$.`,
-      proof: true,
-      solution: String.raw`Zero is impossible. Divide by $x^2$ to get $u(u-k)=0$ for $u=x+1/x$. No real input gives $0$. Thus $S=0$ for $\lvert k\rvert<2$ (empty sum), $S=k/2$ at $\lvert k\rvert=2$ and $S=k$ for $\lvert k\rvert>2$. Vieta applied directly to the quartic would include the two nonreal inputs above zero and count multiplicities.`,
-    },
-    pair: {
-      kind: "checkpoint",
-      q: String.raw`Which $d>5$ makes $(x+1)(x+d)-(x+4)(x+5)$ independent of $x$?`,
-      answer: "8",
-      solution: String.raw`The $x^2$ terms already cancel. Matching linear coefficients gives $1+d=4+5$, so $d=8$. The remaining difference is $8-20=-12$.`,
-    },
-    large: {
+    "e-lehigh10": {
       kind: "example",
-      slug: "2009-lehigh-math-contest-38",
-      title: "An exact square hidden in four factors",
-      solution: String.raw`The outside pair has sum $4017$, as does the inside pair. Put $N=2000\cdot2017=4034000$. The other product is $(2000+8)(2017-8)=N+72$. Since $1296=36^2$, the radicand is $N(N+72)+36^2=(N+36)^2$. The positive square root is $4034036$.
+      slug: "2010-lehigh-math-contest-35",
+      answer: "3",
+      solution: String.raw`__The cubic.__ Let $a=\sqrt[3]{9+4\sqrt5}$ and $b=\sqrt[3]{9-4\sqrt5}$. Then $a^3+b^3=18$ and $ab=\sqrt[3]{81-80}=1$. With $s=a+b$,
+$$s^3=a^3+b^3+3ab\,s=18+3s,$$
+so $s^3-3s-18=0$, which factors as $(s-3)\left(s^2+3s+6\right)=0$.
 
-The small added square was a clue to look for two products whose difference was twice $36$.`,
+__Choosing the root.__ The quadratic factor has discriminant $9-24<0$, so the only real root is $s=\boxed{3}$. Denesting directly is also possible here, since $9+4\sqrt5=\left(\frac{3+\sqrt5}2\right)^3$, but finding the cube is harder than solving the cubic.`
     },
-    ap: {
+    "p-utah": {
       kind: "practice",
-      slug: "2012-arml-individual-5",
-      answer: "-50",
-      solution: String.raw`The missing cubic term forces the center of the progression to be zero. Write the roots as $\pm d,\pm3d$ with $d>0$. The product gives $9d^4=225$, so $d^2=5$. Expanding $(x^2-d^2)(x^2-9d^2)$ gives $j=-10d^2=-50$.`,
+      slug: "2017-utah-state-math-contest-junior-38",
+      answer: "D",
+      solution: String.raw`Let $a=\sqrt[3]{2\sqrt{13}+5}$ and $b=\sqrt[3]{2\sqrt{13}-5}$, so $a^3-b^3=10$ and $ab=\sqrt[3]{52-25}=3$. With $d=a-b$, $d^3=a^3-b^3-3ab\,d=10-9d$, so $d^3+9d-10=(d-1)\left(d^2+d+10\right)=0$. The quadratic has no real root, so $d=1$, choice $\boxed{\text{(D)}}$.`
     },
-    perturb: {
-      kind: "practice",
-      problem: String.raw`Can $(x-1)(x-3)(x-7)(x-10)$ be a quadratic in some monic quadratic $x^2+px+q$? Justify your answer even if the factors are rearranged.`,
-      proof: true,
-      solution: String.raw`Such a polynomial would be unchanged by $x\mapsto-p-x$. Its smallest and largest roots would therefore have the same sum as its middle roots. But $1+10\ne3+7$. The obstruction applies to every quadratic substitution of this form, even one obtained without first pairing factors.`,
-    },
-    six: {
-      kind: "practice",
-      slug: "2020-cmimc-algebra-and-number-theory-7",
-      answer: "sqrt(25+8sqrt(3))",
-      hints: ["Which three products have the same linear term?", "Compare the least possible value of the middle product with each candidate."],
-      solution: String.raw`The pairs $(1,8),(2,7),(4,5)$ all sum to $9$. Put $w=(x-2)(x-7)=(x-9/2)^2-25/4$. Then the equation becomes
-
-$$\begin{aligned}0&=(w-6)w(w+6)+48\sqrt3\\&=(w-2\sqrt3)^2(w+4\sqrt3).\end{aligned}$$
-
-To find the factorization try $w=c\sqrt3$, giving $c^3-12c+16=0$ with the small root $2$. The root $-4\sqrt3$ lies below $-25/4$ and is impossible. The double root $2\sqrt3$ gives two distinct inputs whose difference is $2\sqrt{25/4+2\sqrt3}=\sqrt{25+8\sqrt3}$.`,
-    },
-    fractions: {
-      kind: "practice",
-      slug: "2018-bmt-algebra-9",
-      answer: "20",
-      hints: ["How do the six products change under the same reflection?", "Separate the constant part of each quotient."],
-      solution: String.raw`All products are centered at $1$. With $u=(x-1)^2$ the first quotient is $(u-4)/(u-9)=1+5/(u-9)$. The others are $1+9/(u-25)$ and $1+13/(u-49)$. The constant terms cancel the right side exactly, leaving
-
-$$\frac1{u-9}+\frac1{u-25}=\frac2{u-49}.$$
-
-Excluding the three poles, multiply through to get $(u-17)(u-49)=(u-9)(u-25)$. The quadratic terms cancel, leaving $32u=608$, or $u=19$. Only $1+\sqrt{19}$ is positive, so $a+b=20$.`,
-    },
-    radcube: {
+    "p-ahsme63": {
       kind: "practice",
       slug: "1963-ahsme-40",
       answer: "C",
-      solution: String.raw`Let $a,b$ be the two real cube roots. Then $a-b=3$ and $18=a^3-b^3=27+9ab$, so $ab=-1$. Hence $x^2-81=(ab)^3=-1$ and $x^2=80$, choice (C). For existence choose $b$ solving $b(b+3)=-1$, set $a=b+3$ and take $x$ to be the mean of their cubes.`,
+      solution: String.raw`Let $a=\sqrt[3]{x+9}$ and $b=\sqrt[3]{x-9}$. Then $a-b=3$ and $a^3-b^3=18$. Since $a^3-b^3=(a-b)^3+3ab(a-b)$, $18=27+9ab$ and $ab=-1$. So $\sqrt[3]{x^2-81}=-1$ and $x^2=80$, between $75$ and $85$: choice $\boxed{\text{(C)}}$.`
     },
-    inverse: {
+    "p-ahsme81": {
       kind: "practice",
-      problem: String.raw`Find all real $a$ such that $(x^2+ax+1)^2=4(x^2+ax+1)+a^2-3$ has exactly three distinct real roots.`,
-      proof: true,
-      hints: ["What is special about the level with only one input?"],
-      solution: String.raw`Write $u=x^2+ax+1$. Three roots require two different levels, one at the minimum $m=1-a^2/4$ and one strictly above. Since the two levels sum to $4$ and $m\le1$, the other level automatically works if $m$ solves the equation. Substituting gives $a^4-8a^2=0$, so $a=0$ or $a=\pm2\sqrt2$. At $0$ the two levels are $1,3$. At either of the other two parameters they are $-1,5$. In each case the lower is the minimum and the upper is reached twice.`,
+      slug: "1981-ahsme-29",
+      answer: "E",
+      hints: [String.raw`Which two equations link $x$ and $\sqrt{a+x}$?`],
+      solution: String.raw`__A hidden variable.__ Let $y=\sqrt{a+x}\ge0$. A solution has $x\ge0$, $x^2=a-y$ and $y^2=a+x$. Subtracting, $y^2-x^2=x+y$, so $(y-x)(y+x)=x+y$. If $x+y=0$ then $x=y=0$ and $a=0$, which is excluded, so $y=x+1$.
+
+__Back to $x$.__ Then $x^2=a-x-1$, that is $x^2+x+1-a=0$, whose only nonnegative root is $x=\frac{\sqrt{4a-3}-1}2$ (the other root is negative). Conversely, for this $x$, $y=x+1$ satisfies $y^2=x^2+2x+1=a+x$, and $a-y=x^2\ge0$ with $\sqrt{a-y}=x$. There is exactly one solution, so the sum is $\frac{\sqrt{4a-3}-1}2$, choice $\boxed{\text{(E)}}$.`
     },
+    "p-umd18": {
+      kind: "practice",
+      slug: "2018-umd-hsmc-part-i-24",
+      answer: "D",
+      hints: [String.raw`The sum of the two cube roots is an integer. How large can it be when both cube roots are real?`],
+      solution: String.raw`__Sum and product.__ Let $a=\sqrt[3]{2+x}$ and $b=\sqrt[3]{2-x}$, with $s=a+b$ and $p=ab=\sqrt[3]{4-x^2}$. Then $a^3+b^3=4$ gives $s^3-3ps=4$. For $x>0$, $2+x>|2-x|$, so $a>|b|$ and $s>0$; then $p=\frac{s^3-4}{3s}$.
+
+__Which integers.__ The real numbers $a$ and $b$ are the roots of $z^2-sz+p$, so $s^2\ge4p=\frac{4\left(s^3-4\right)}{3s}$, which gives $s^3\le16$ and $s\le2\sqrt[3]2<3$. So $s=1$ or $s=2$.
+
+__Recovering $x$.__ For $s=1$, $p=-1$ and $4-x^2=-1$, so $x=\sqrt5$. For $s=2$, $p=\frac23$ and $4-x^2=\frac8{27}$, so $x=\frac{10}{3\sqrt3}$. Conversely, at these $x$ the cubic $s^3-3ps-4$ has $1$, respectively $2$, as its only real root ($s^3+3s-4$ and $s^3-2s-4$ have quadratic factors $s^2+s+4$ and $s^2+2s+2$ with no real roots), so the sum is an integer there. The answer is $\sqrt5+\frac{10}{3\sqrt3}=\frac{3\sqrt{15}+10}{3\sqrt3}$, choice $\boxed{\text{(D)}}$.`
+    },
+    "c-ratio": {
+      kind: "checkpoint",
+      q: String.raw`Real numbers $x$ and $y$ satisfy $x^2+xy=15$ and $xy+y^2=10$. What is $\frac xy$?`,
+      answer: "3/2",
+      solution: String.raw`The equations are $x(x+y)=15$ and $y(x+y)=10$, and $x+y\ne0$. Dividing, $\frac xy=\frac32$. Adding the equations gives $(x+y)^2=25$, so the solutions are $(3,2)$ and $(-3,-2)$.`
+    },
+    "e-four": {
+      kind: "example",
+      title: "Two equations of degree two",
+      answer: "4",
+      problem: String.raw`How many ordered pairs of real numbers $(x,y)$ satisfy $x^2+xy+y^2=7$ and $x^2-2xy+6y^2=21$?`,
+      solution: String.raw`__What signalled the method.__ Both left sides are homogeneous of degree $2$ and both constants are nonzero, so part 1 of {{ref:hom}} applies: a combination that cancels the constants leaves a homogeneous equation.
+
+__The direction.__ Three times the first equation minus the second gives
+$$2x^2+5xy-3y^2=(2x-y)(x+3y)=0.$$
+So every solution has $y=2x$ or $x=-3y$. The axis $x=0$ gives $y^2=7$ and $6y^2=21$, which are inconsistent, so nothing is lost.
+
+__The scale.__ On $y=2x$ the first equation is $7x^2=7$, so $x=\pm1$: the pairs $(1,2)$ and $(-1,-2)$. On $x=-3y$ it is $7y^2=7$: the pairs $(-3,1)$ and $(3,-1)$. All four satisfy the second equation (for instance $9+6+6=21$), so there are $\boxed4$ solutions.
+
+Eliminating one variable directly, for instance by solving the first equation for $x$, would bring in a square root and a quartic. The homogeneous combination found the two directions with no radical at all.`
+    },
+    "c-axis": {
+      kind: "checkpoint",
+      q: String.raw`The substitution $y=tx$ assumes $x\ne0$. Which solutions of a homogeneous system can it miss?`,
+      choices: [String.raw`Solutions with $x=0$.`, String.raw`Solutions with $y=0$.`, String.raw`None, since every line through the origin has the form $y=tx$.`, String.raw`Solutions with $x=y$.`],
+      answer: "A",
+      solution: String.raw`The line $x=0$, the $y$-axis, is the one line through the origin that is not $y=tx$ for any $t$; it would need an infinite slope. Choice (C) forgets it. Solutions with $y=0$ have $t=0$ and $x=y$ has $t=1$, so neither is missed. Using $x=sy$ instead would miss the $x$-axis, which is why the excluded axis is checked first.`
+    },
+    "e-deg": {
+      kind: "example",
+      title: "Degrees two and three",
+      answer: "4",
+      problem: String.raw`How many ordered pairs of real numbers $(x,y)$ satisfy $x^2+y^2=5$ and $x^3+y^3=9$?`,
+      solution: String.raw`__Direction and scale.__ The axis $x=0$ gives $y^2=5$ and $y^3=9$, which are inconsistent. Otherwise put $y=tx$: $x^2\left(1+t^2\right)=5$ and $x^3\left(1+t^3\right)=9$, so $t\ne-1$. The degrees differ by $1$, so part 2 of {{ref:hom}} gives the scale with no choice of sign:
+$$x=\frac{9\left(1+t^2\right)}{5\left(1+t^3\right)}.$$
+Substituting into the first equation, $81\left(1+t^2\right)^3=125\left(1+t^3\right)^2$, that is
+$$44t^6-243t^4+250t^3-243t^2+44=0.$$
+
+__A reciprocal equation.__ The coefficients read the same in both directions, because swapping $x$ and $y$ replaces $t$ by $\frac1t$. Dividing by $t^3$ and writing $w=t+\frac1t$, with $t^2+\frac1{t^2}=w^2-2$ and $t^3+\frac1{t^3}=w^3-3w$, gives $44w^3-375w+250=0$, which factors as $(2w-5)\left(22w^2+55w-50\right)=0$. By {{ref:lifts}}, a real $t$ needs $|w|\ge2$: $w=\frac52$ qualifies, and of $w=\frac{-55\pm15\sqrt{33}}{44}$, approximately $0.71$ and $-3.21$, only the second does. Each admissible $w$ gives two directions $t$ and $\frac1t$, and each direction one point. So there are $\boxed4$ solutions.
+
+__The shorter route.__ The system is symmetric, so $s=x+y$ and $p=xy$ are natural: $s^2-2p=5$ and $s^3-3ps=9$ give $s^3-15s+18=(s-3)\left(s^2+3s-6\right)=0$. Real $x$ and $y$ need $s^2\ge4p=2s^2-10$, that is $s^2\le10$, which keeps $s=3$ and $s=\frac{-3+\sqrt{33}}2$ and rejects the third root. Each kept $s$ gives two ordered pairs. The symmetric route is shorter here; the direction route works for any homogeneous system, symmetric or not. Chapter A3.2 develops the symmetric one.`
+    },
+    "c-even": {
+      kind: "checkpoint",
+      q: String.raw`How many ordered pairs of real numbers $(x,y)$ satisfy $x^2+y^2=5$ and $x^4+y^4=17$?`,
+      answer: "8",
+      solution: String.raw`Since $x^4+y^4=\left(x^2+y^2\right)^2-2x^2y^2$, $x^2y^2=4$ and $xy=\pm2$. If $xy=2$, then $(x+y)^2=9$, giving $(1,2)$, $(2,1)$, $(-1,-2)$, $(-2,-1)$. If $xy=-2$, then $(x+y)^2=1$, giving $(2,-1)$, $(-1,2)$, $(1,-2)$, $(-2,1)$. There are $8$. The difference of the degrees is now even, so in {{ref:hom}} each admissible direction comes with both signs, and the solutions occur in pairs $\pm(x,y)$.`
+    },
+    "p-hmmt00": {
+      kind: "practice",
+      slug: "2000-hmmt-february-advanced-topics-7",
+      answer: "108",
+      solution: String.raw`The ratios fix the directions: $a=3k$, $c=4k$, $b=3m$, $d=4m$ for positive integers $k$ and $m$. Then $\sqrt{a^2+c^2}=5k$ and $\sqrt{b^2+d^2}=5m$, so $k-m=3$. The target factors: $ac+bd-ad-bc=(a-b)(c-d)=3(k-m)\cdot4(k-m)=12\cdot9=\boxed{108}$.`
+    },
+    "p-aime25": {
+      kind: "practice",
+      slug: "2025-aime-i-4",
+      answer: "117",
+      solution: String.raw`The equation is homogeneous, so it fixes directions: $12x^2-xy-6y^2=(4x-3y)(3x+2y)=0$. On $4x=3y$ the integer points are $(3k,4k)$, and $|4k|\le100$ allows $51$ values of $k$. On $3x=-2y$ they are $(2k,-3k)$, and $|3k|\le100$ allows $67$. Only $(0,0)$ is on both lines, so the count is $51+67-1=\boxed{117}$.`
+    },
+    "e-exp": {
+      kind: "example",
+      title: "Powers of two and their reciprocals",
+      answer: "3",
+      problem: String.raw`How many real numbers $x$ satisfy $4^x+4^{-x}-5\left(2^x+2^{-x}\right)+8=0$?`,
+      solution: String.raw`__One variable on a curve.__ With $u=2^x+2^{-x}$, $4^x+4^{-x}=u^2-2$, so the equation is $u^2-5u+6=0$, with roots $u=2$ and $u=3$.
+
+__The lifts.__ By {{ref:expo}}, $u=2$ has one preimage, $x=0$, and $u=3$ has two, $x=\pm\log_2\frac{3+\sqrt5}2$. The answer is $\boxed3$.
+
+Written in $p=2^x$, the equation is the quartic $p^4-5p^3+8p^2-5p+1=0$, and $p=1$ is a double root. A count of positive roots of the quartic would have to notice that; the substitution $u$ shows it as the edge of the range.`
+    },
+    "c-minus": {
+      kind: "checkpoint",
+      q: String.raw`How many real numbers $x$ satisfy $2^x-2^{-x}=3$?`,
+      answer: "1",
+      solution: String.raw`By part 2 of {{ref:expo}}, exactly one. With $p=2^x$, $p^2-3p-1=0$ has roots of product $-1$, so one is positive and gives one $x$.`
+    },
+    "e-aime83": {
+      kind: "example",
+      slug: "1983-aime-3",
+      answer: "20",
+      solution: String.raw`__The hidden variable.__ The quadratic $x^2+18x$ appears inside and outside the radical. Let $y=\sqrt{x^2+18x+45}\ge0$; then $x^2+18x+30=y^2-15$, and the equation is $y^2-15=2y$, so $y=5$ or $y=-3$. A square root is not negative, so $y=5$.
+
+__The lift.__ Then $x^2+18x+45=25$, that is $x^2+18x+20=0$. Its discriminant $324-80$ is positive, so both roots are real, and both are solutions because each gives $y=5$. Their product is $\boxed{20}$.
+
+Squaring the original equation would give a quartic that also contains the roots of $x^2+18x+45=9$, the lifts of the rejected value $y=-3$. Those two real numbers are not solutions.`
+    },
+    "p-aime86": {
+      kind: "practice",
+      slug: "1986-aime-1",
+      answer: "337",
+      solution: String.raw`Let $y=\sqrt[4]x\ge0$. Then $y(7-y)=12$, so $y^2-7y+12=0$ and $y=3$ or $y=4$, both nonnegative and with $7-y\ne0$. So $x=81$ or $x=256$, and the sum is $\boxed{337}$.`
+    },
+    "p-lift": {
+      kind: "practice",
+      title: "A double root in disguise",
+      answer: "3",
+      problem: String.raw`Find the sum of the distinct real solutions of $\left(x^2-2x\right)^2-2\left(x^2-2x\right)=3$.`,
+      solution: String.raw`Let $u=x^2-2x=(x-1)^2-1\ge-1$. Then $u^2-2u-3=0$, so $u=3$ or $u=-1$. The value $u=3$ lifts to $x=3$ and $x=-1$. The value $u=-1$ is the vertex and lifts to $x=1$ only. The distinct solutions are $3$, $-1$, $1$, with sum $\boxed3$. Vieta's formulas on the quartic would give $4$, counting $x=1$ twice.`
+    },
+    "p-hmmt14": {
+      kind: "practice",
+      slug: "2014-hmmt-february-algebra-3",
+      answer: "72",
+      solution: String.raw`Let $a=\log_23$. The four logarithms are $a$, $a+1$, $a+2$ and $a+3$. In $a^3-(a+1)^3-(a+2)^3+(a+3)^3$ the terms in $a^3$ and $a^2$ cancel, leaving $12a+18$. So $A=2a+3$ and $2^A=\left(2^a\right)^2\cdot8=9\cdot8=\boxed{72}$.`
+    },
+    "p-umd08": {
+      kind: "practice",
+      slug: "2008-umd-hsmc-part-i-22",
+      answer: "B",
+      solution: String.raw`Let $y=\sqrt x\ge0$. The right side $y^2-1$ must be nonnegative, so $y\ge1$. Squaring, $1+y=\left(y^2-1\right)^2=(y-1)^2(y+1)^2$, and dividing by $y+1>0$ gives $(y-1)^2(y+1)=1$. For $y\ge1$ the left side is a product of increasing nonnegative factors, rising from $0$ without bound, so it equals $1$ exactly once. On $y\ge1$ the squaring step was reversible, because both sides of $\sqrt{1+y}=y^2-1$ are nonnegative there. There is one solution, choice $\boxed{\text{(B)}}$.`
+    },
+    "p-hmmt20": {
+      kind: "practice",
+      slug: "2020-hmmt-february-algebra-and-number-theory-3",
+      answer: "2^32",
+      hints: [String.raw`How does $\log_{a^2}y$ compare with $\log_ay$?`],
+      solution: String.raw`__One base.__ $\log_{a^2}y=\frac12\log_ay$, and with $a=2^8$, $\log_a\frac12=-\frac18$. Let $u=\log_ax$ and $v=\log_au$. Then
+$$\begin{aligned}\log_{a^2}\log_{a^2}\log_{a^2}x&=\tfrac12\log_a\left(\tfrac12\log_a\tfrac u2\right)\\&=\tfrac12\left(-\tfrac18+\log_a\left(v-\tfrac18\right)\right),\end{aligned}$$
+using $\log_a\frac u2=v-\frac18$. The left side of the equation is $\log_av$.
+
+__A square.__ So $2\log_av+\frac18=\log_a\left(v-\frac18\right)$, that is $v^2a^{1/8}=v-\frac18$. Since $a^{1/8}=2$, $16v^2-8v+1=0$, so $(4v-1)^2=0$ and $v=\frac14$. Then $u=a^{1/4}=4$ and $x=a^4=\boxed{2^{32}}$, which exceeds $a^2$.`
+    },
+    "c-econ": {
+      kind: "checkpoint",
+      q: String.raw`Find the sum of the real solutions of $\left(x^2+x\right)^2+\left(x^2+x\right)=6$.`,
+      answer: "-1",
+      solution: String.raw`With $u=x^2+x\ge-\frac14$, $u^2+u-6=0$ gives $u=2$ or $u=-3$, and $u=-3$ has no real lifts. The lifts of $u=2$ are the roots of $x^2+x-2=0$, which are real with sum $-1$. Vieta's formulas on the quartic would give $-2$, including the two nonreal lifts of $u=-3$.`
+    },
+    "c-stat": {
+      kind: "checkpoint",
+      q: String.raw`Real numbers $x$, $y$ and $z$ satisfy $x+y=10^z$ and $x^2+y^2=10^{z+1}$. Which of these is determined by $z$ alone?`,
+      choices: [String.raw`$x$`, String.raw`$x-y$`, String.raw`$x^3+y^3$`, String.raw`$\frac xy$`],
+      answer: "C",
+      solution: String.raw`The equations do not change when $x$ and $y$ are swapped, so a quantity that changes under the swap, such as $x$, $\frac xy$ or $x-y$ (which changes sign), cannot be determined. A symmetric polynomial is a polynomial in $x+y$ and $xy$, and both are fixed by $z$. Choice (B) is tempting because $(x-y)^2$ is determined; its sign is not.`
+    },
+    "e-amc05": {
+      kind: "example",
+      slug: "2005-amc-12b-23",
+      answer: "B",
+      solution: String.raw`__Only the symmetric data are needed.__ Let $s=x+y=10^z$. The second equation says $x^2+y^2=10s$, so $xy=\frac{s^2-10s}2$. The target is symmetric, so it is a function of $s$:
+$$\begin{aligned}x^3+y^3&=s\left(x^2+y^2-xy\right)\\&=s\left(10s-\frac{s^2-10s}2\right)=-\frac12s^3+15s^2.\end{aligned}$$
+So $a=-\frac12$ and $b=15$, and $a+b=\frac{29}2$, choice $\boxed{\text{(B)}}$.
+
+The individual numbers $x$ and $y$ are the roots of $w^2-sw+xy$, and finding them would add a square root that cancels at the end.`
+    },
+    "e-aime10": {
+      kind: "example",
+      slug: "2010-aime-i-9",
+      answer: "158",
+      solution: String.raw`__The common block.__ The product $xyz$ appears in all three equations. Call its value $p$. A solution has $a^3=p+2$, $b^3=p+6$, $c^3=p+20$, and multiplying, $p^3=(p+2)(p+6)(p+20)$. Expanding, $28p^2+172p+240=0$, that is $7p^2+43p+60=(7p+15)(p+4)=0$.
+
+__Every value is attained.__ For either root $p$, take the real cube roots $a=\sqrt[3]{p+2}$, $b=\sqrt[3]{p+6}$, $c=\sqrt[3]{p+20}$. Their product is the real cube root of $(p+2)(p+6)(p+20)=p^3$, which is $p$, so all three equations hold.
+
+__The target.__ $a^3+b^3+c^3=3p+28$, which is $\frac{151}7$ for $p=-\frac{15}7$ and $16$ for $p=-4$. The greatest value is $\frac{151}7$, and $m+n=\boxed{158}$. The solution never found $a$, $b$ or $c$; the target depended only on $p$.`
+    },
+    "p-sum": {
+      kind: "practice",
+      title: "A sum over all lifts",
+      answer: "-6",
+      problem: String.raw`Find the sum of the real solutions of $\left(x^2+3x\right)^2-2\left(x^2+3x\right)=8$.`,
+      solution: String.raw`Let $u=x^2+3x$, so $u\ge-\frac94$. Then $u^2-2u-8=0$ gives $u=4$ or $u=-2$, and both are at least $-\frac94$, so each has two real lifts (the discriminants $9+4u$ are $25$ and $1$). The two lifts of each $u$ have sum $-3$, so the total is $\boxed{-6}$.`
+    },
+    "p-pos": {
+      kind: "practice",
+      title: "Counting positive lifts",
+      answer: "1",
+      problem: String.raw`How many of the real solutions of $\left(x^2+3x\right)^2-2\left(x^2+3x\right)=8$ are positive?`,
+      solution: String.raw`As in {{ref:p-sum}}, $u=4$ and $u=-2$, each with two real lifts. The lifts of $u$ are the roots of $x^2+3x-u=0$, with product $-u$. For $u=4$ the product is $-4$, so one lift is positive and one negative. For $u=-2$ the product is $2$ and the sum is $-3$, so both are negative. Exactly $\boxed1$ solution is positive (it is $x=1$). The sum needed only the sum of each pair of lifts; the sign count also needed the product.`
+    },
+    "p-bmt15": {
+      kind: "practice",
+      slug: "2015-bmt-analysis-6",
+      answer: "243",
+      solution: String.raw`Write the roots as $ar^{-2},ar^{-1},a,ar,ar^2$, centered on the middle one, and let $T=r^{-2}+r^{-1}+1+r+r^2$. The sum of the roots is $aT=180$ and the sum of their reciprocals is $\frac Ta=20$, so $T\ne0$ and $a^2=9$. The product of the roots is $a^5$, so $|D|=|a|^5=\boxed{243}$. Neither $r$ nor the roots were needed.`
+    },
+    "e-amc19": {
+      kind: "example",
+      slug: "2019-amc-10a-19",
+      answer: "B",
+      solution: String.raw`__The pairing.__ The shifts $1,2,3,4$ pair as $1+4=2+3$, so by {{ref:pair}} the two quadratics $(x+1)(x+4)=x^2+5x+4$ and $(x+2)(x+3)=x^2+5x+6$ differ by $2$. With $v=x^2+5x+4$ the expression is
+$$v(v+2)+2019=(v+1)^2+2018.$$
+
+__Is the minimum attained?__ The value $(v+1)^2$ is $0$ when $v=-1$, and $v$ takes the value $-1$ because the range of $v$ is $v\ge-\frac94$; the lifts are the real roots of $x^2+5x+5=0$. The least value is $2018$, choice $\boxed{\text{(B)}}$.
+
+Expanding to a quartic and minimizing it would need the methods of a later chapter; the pairing reduced it to a square.`
+    },
+    "e-lehigh09": {
+      kind: "example",
+      slug: "2009-lehigh-math-contest-38",
+      answer: "4034036",
+      solution: String.raw`__What signalled the pairing.__ The four numbers $2000$, $2008$, $2009$, $2017$ satisfy $2000+2017=2008+2009$, and $1296=36^2$. Let $v=2000\cdot2017=4034000$. Then $2008\cdot2009=4034072=v+72$, so the radicand is
+$$v(v+72)+36^2=(v+36)^2.$$
+The square root is $v+36=\boxed{4034036}$.
+
+The pairing is the numerical form of {{ref:pair}}: the four numbers are $x+a,\dots,x+d$ for $x=2000$ and shifts $0,8,9,17$, whose two pairs have the same sum.`
+    },
+    "e-smt25": {
+      kind: "example",
+      slug: "2025-smt-algebra-4",
+      answer: "-20",
+      solution: String.raw`__Finding the shifts.__ Each quadratic factors: $x^2+16x+48=(x+4)(x+12)$ and $x^2+24x+128=(x+8)(x+16)$. The shifts $4,8,12,16$ pair as $4+16=8+12=20$, with midpoint $10$. With $y=x+10$, {{ref:pair}} gives
+$$\begin{aligned}&(x+4)(x+16)(x+8)(x+12)\\&\quad=\left(y^2-36\right)\left(y^2-4\right).\end{aligned}$$
+
+__One admissible value of $y^2$.__ Let $w=y^2\ge0$ and $N=44^{2^{2025}}$. The equation $w^2-40w+144-N=0$ has roots with product $144-N<0$, so exactly one root $w_+$ is positive and the other is negative. The negative root has no real lift. The positive one lifts to $y=\pm\sqrt{w_+}$, two distinct real roots $x=-10\pm\sqrt{w_+}$, each of multiplicity one.
+
+__The sum.__ The two real roots are symmetric about $-10$, so their sum is $\boxed{-20}$. The enormous right side mattered only through one fact: it is larger than $144$.`
+    },
+    "c-perturb": {
+      kind: "checkpoint",
+      q: String.raw`Which statement about $(x+1)(x+2)(x+3)(x+5)$ is true?`,
+      choices: [String.raw`$(x+1)(x+5)$ and $(x+2)(x+3)$ differ by a constant.`, String.raw`$(x+1)(x+2)$ and $(x+3)(x+5)$ differ by a constant.`, String.raw`$(x+1)(x+3)$ and $(x+2)(x+5)$ differ by a constant.`, String.raw`No pairing of the factors gives two quadratics that differ by a constant.`],
+      answer: "D",
+      solution: String.raw`The pair sums are $6$ and $5$, $3$ and $8$, $4$ and $7$; none of the three pairings has equal sums, so by {{ref:pair}} no pairing works. Choice (A) is the tempting one, because it pairs the outer factors as in the symmetric case, but $1+5\ne2+3$: the quadratics are $x^2+6x+5$ and $x^2+5x+6$, which differ by $x-1$. An equation in this product needs another method, such as a rational root of the quartic.`
+    },
+    "p-arml12": {
+      kind: "practice",
+      slug: "2012-arml-individual-5",
+      answer: "-50",
+      solution: String.raw`There is no $x^3$ term, so the roots sum to $0$, and an arithmetic progression with sum $0$ is symmetric about $0$: $-3d,-d,d,3d$ with $d>0$. The midpoint criterion in reverse gives the polynomial as $\left(x^2-d^2\right)\left(x^2-9d^2\right)=x^4-10d^2x^2+9d^4$. So $9d^4=225$, $d^2=5$ and $j=-10d^2=\boxed{-50}$ (with $k=0$).`
+    },
+    "p-cmimc16b": {
+      kind: "practice",
+      slug: "2016-cmimc-algebra-5",
+      answer: "-31",
+      solution: String.raw`A common point satisfies both equations, so it satisfies their sum: $x+y=x^2+15x+32+y^2+49y+593$, that is $x^2+14x+y^2+48y+625=0$, or
+$$(x+7)^2+(y+24)^2=49+576-625=0.$$
+So $x=-7$ and $y=-24$, and indeed $49-105+32=-24$ and $576-1176+593=-7$. The sum is $\boxed{-31}$. The sum of squares also proves that this is the only common point.`
+    },
+    "p-lehigh18": {
+      kind: "practice",
+      slug: "2018-lehigh-math-contest-21",
+      answer: "17,44",
+      hints: [String.raw`The four denominators in $y=\sqrt{x-8}$ have shifts $\pm9$ and $\pm4$. Which two fractions belong together?`],
+      solution: String.raw`__Pairing opposite shifts.__ Let $y=\sqrt{x-8}\ge0$. Then
+$$\begin{gathered}\frac6{y-9}+\frac{12}{y+9}=\frac{18(y-3)}{y^2-81},\\\frac1{y-4}+\frac7{y+4}=\frac{8(y-3)}{y^2-16}.\end{gathered}$$
+So the equation is $(y-3)\left(\frac{18}{y^2-81}+\frac8{y^2-16}\right)=0$.
+
+__The two factors.__ $y=3$ gives $x=17$. Otherwise $18\left(y^2-16\right)+8\left(y^2-81\right)=0$, so $26y^2=936$, $y^2=36$ and $y=6$, giving $x=44$. Neither value makes a denominator zero. The solutions are $\boxed{17,44}$.`
+    },
+    "p-square": {
+      kind: "practice",
+      title: "Four consecutive integers",
+      answer: "4",
+      problem: String.raw`For how many integers $n$ is $n(n+1)(n+2)(n+3)$ a perfect square?`,
+      solution: String.raw`Pair the outer and inner factors: with $v=n^2+3n$, the product is $v(v+2)=(v+1)^2-1$. If this equals $m^2$ with $m\ge0$, then $(v+1-m)(v+1+m)=1$, so $v+1-m=v+1+m=\pm1$, forcing $m=0$ and $v=0$ or $v=-2$. Then $n^2+3n=0$ gives $n=0,-3$, and $n^2+3n=-2$ gives $n=-1,-2$. So there are $\boxed4$ integers, each making the product $0$. Every real $v\ge-\frac94$ has real lifts; the integer condition is what cuts the count down to these.`
+    },
+    "r-amc02": {
+      kind: "practice",
+      slug: "2002-amc-12a-13",
+      answer: "C",
+      solution: String.raw`A positive number differing from its reciprocal by $1$ satisfies $a-\frac1a=1$ or $\frac1a-a=1$. Each equation has one positive root, since the roots of $a^2-a-1$ and of $a^2+a-1$ have product $-1$: they are $\frac{1+\sqrt5}2$ and $\frac{\sqrt5-1}2$. The two numbers are different, and their sum is $\sqrt5$, choice $\boxed{\text{(C)}}$.`
+    },
+    "r-ahsme57": {
+      kind: "practice",
+      slug: "1957-ahsme-22",
+      answer: "A",
+      solution: String.raw`The equation says $\sqrt{x+1}-\sqrt{x-1}=1$. The squares differ by $2$, so the sum of the radicals is $2$, and $\sqrt{x+1}=\frac32$. Then $x=\frac54$, which satisfies $\sqrt{x-1}=\frac12$, and $4x=5$: choice $\boxed{\text{(A)}}$.`
+    },
+    "r-lehigh08": {
+      kind: "practice",
+      slug: "2008-lehigh-math-contest-10",
+      answer: "sqrt(22)",
+      solution: String.raw`The difference $D$ is positive, and $D^2=38-2\sqrt{19^2-297}=38-2\cdot8=22$. So $D=\boxed{\sqrt{22}}$.`
+    },
+    "r-ahsme54": {
+      kind: "practice",
+      slug: "1954-ahsme-40",
+      answer: "C",
+      solution: String.raw`Let $s=a+\frac1a$, so $s^2=3$. Then $a^3+\frac1{a^3}=s^3-3s=s\left(s^2-3\right)=0$, choice $\boxed{\text{(C)}}$, for either sign of $s$. Here $|s|=\sqrt3<2$, so by {{ref:lifts}} $a$ is not real; the identity holds for complex numbers all the same.`
+    },
+    "r-own-dial": {
+      kind: "practice",
+      title: "An intermediate value at the edge",
+      answer: "3",
+      problem: String.raw`Let $y=x+\frac4x$. How many nonzero real numbers $x$ satisfy $y+\frac{20}y=9$?`,
+      solution: String.raw`The outer equation $y^2-9y+20=0$ gives $y=4$ or $y=5$. The values of $x+\frac4x$ satisfy $|y|\ge4$. The value $y=4$ is at the edge, with the one preimage $x=2$; the value $y=5$ has two, $x=1$ and $x=4$. So there are $\boxed3$ solutions.`
+    },
+    "r-ahsme70": {
+      kind: "practice",
+      slug: "1970-ahsme-18",
+      answer: "A",
+      solution: String.raw`Since $3\pm2\sqrt2=\left(\sqrt2\pm1\right)^2$, the expression is $\left(\sqrt2+1\right)-\left(\sqrt2-1\right)=2$, choice $\boxed{\text{(A)}}$. Squaring the difference gives the same: $6-2\sqrt{9-8}=4$.`
+    },
+    "r-umd25": {
+      kind: "practice",
+      slug: "2025-umd-hsmc-part-i-17",
+      answer: "B",
+      solution: String.raw`Let $a=\sqrt[3]{x+1}$ and $b=\sqrt[3]{x+2}$. Then $a^3+b^3=2x+3$, so the equation says $a+b=\sqrt[3]{a^3+b^3}$, that is $(a+b)^3=a^3+b^3$, or $3ab(a+b)=0$. So $a=0$, $b=0$ or $b=-a$, giving $x=-1$, $x=-2$ and $x=-\frac32$. Cubing is reversible for real numbers, so all three are solutions: choice $\boxed{\text{(B)}}$.`
+    },
+    "r-own-hom": {
+      kind: "practice",
+      title: "A system with two directions",
+      answer: "4",
+      problem: String.raw`How many ordered pairs of real numbers $(x,y)$ satisfy $x^2+3xy=28$ and $xy+4y^2=8$?`,
+      solution: String.raw`Neither variable is $0$ (if $y=0$ the second equation fails; if $x=0$, $4y^2=8$ but $0=28$). Both sides are homogeneous of degree $2$: $2\left(x^2+3xy\right)=7\left(xy+4y^2\right)$ gives $2x^2-xy-28y^2=(x-4y)(2x+7y)=0$. On $x=4y$, $8y^2=8$, giving $(4,1)$ and $(-4,-1)$. On $x=-\frac72y$, $\frac12y^2=8$, giving $(-14,4)$ and $(14,-4)$. There are $\boxed4$ solutions.`
+    },
+    "r-amc24": {
+      kind: "practice",
+      slug: "2024-amc-10b-13",
+      answer: "B",
+      solution: String.raw`Here $1183=7\cdot13^2$, so the equation is $\sqrt x+\sqrt y=13\sqrt7$. Then $x=\left(13\sqrt7-\sqrt y\right)^2=1183+y-26\sqrt{7y}$, so $\sqrt{7y}$ is rational, hence an integer, and $y=7b^2$; likewise $x=7a^2$, with $a+b=13$ and $a,b\ge1$. Then $x+y=7\left(a^2+b^2\right)$ is least when $a$ and $b$ are $6$ and $7$: $7\cdot85=595$, choice $\boxed{\text{(B)}}$.`
+    },
+    "r-umd15": {
+      kind: "practice",
+      slug: "2015-umd-hsmc-part-i-22",
+      answer: "B",
+      solution: String.raw`For a real $t$ let $\varphi(t)=t+\sqrt{t^2+1}>0$. Its conjugate is $\sqrt{t^2+1}-t=\frac1{\varphi(t)}$, so $\varphi(t)-\frac1{\varphi(t)}=2t$, and $\varphi(-t)=\frac1{\varphi(t)}$. The equation says $\varphi(y)=\frac1{\varphi(x)}=\varphi(-x)$. Applying $t=\frac12\left(\varphi-\frac1\varphi\right)$ to both sides gives $y=-x$. So $x+y=0$ always, and (A) is too strong, since $x=1$, $y=-1$ works: choice $\boxed{\text{(B)}}$.`
+    },
+    "r-lehigh10b": {
+      kind: "practice",
+      slug: "2010-lehigh-math-contest-19",
+      answer: "1-sqrt(3)/2",
+      solution: String.raw`Squaring, $2-x=1+2\sqrt x+x$, so $1-2x=2\sqrt x$, which needs $x\le\frac12$. With $s=\sqrt x\ge0$, $2s^2+2s-1=0$ and $s=\frac{\sqrt3-1}2$, so $x=s^2=1-\frac{\sqrt3}2$, which is at most $\frac12$. Check: $\left(1+s\right)^2=\left(\frac{1+\sqrt3}2\right)^2=1+\frac{\sqrt3}2=2-x$. The solution is $\boxed{1-\frac{\sqrt3}2}$.`
+    },
+    "r-aime08": {
+      kind: "practice",
+      slug: "2008-aime-ii-1",
+      answer: "100",
+      solution: String.raw`Group the terms in blocks of four, $(4k)^2+(4k-1)^2-(4k-2)^2-(4k-3)^2$ for $k=1,\dots,25$. Pairing each square with the one two places later, $(4k)^2-(4k-2)^2=2(8k-2)$ and $(4k-1)^2-(4k-3)^2=2(8k-4)$, so a block is $32k-12$. The total is $32\cdot325-25\cdot12=10100$, with remainder $\boxed{100}$.`
+    },
+    "r-aime00": {
+      kind: "practice",
+      slug: "2000-aime-i-6",
+      answer: "997",
+      hints: [String.raw`Which perfect square appears when the condition on the means is rearranged?`],
+      solution: String.raw`The condition $\frac{x+y}2=\sqrt{xy}+2$ rearranges to $\left(\sqrt y-\sqrt x\right)^2=4$, so $\sqrt y=\sqrt x+2$ since $y>x$. Squaring, $y=x+4\sqrt x+4$, so $\sqrt x$ is rational, and therefore an integer $a\ge1$; then $y=(a+2)^2$. The condition $y<10^6$ is $a+2\le999$, so there are $\boxed{997}$ pairs.`
+    },
+    "h-umd09": {
+      kind: "practice",
+      slug: "2009-umd-hsmc-part-i-24",
+      answer: "B",
+      hints: [String.raw`The two radicands differ by $x-1$. What does that say about the difference of the two radicals?`],
+      solution: String.raw`__The domain.__ For $x<0$ the radicands need $-1\le x<0$, and then the right side is nonnegative while $x$ is negative. So $x\ge1$.
+
+__Conjugates.__ Let $P=\sqrt{x-\frac1x}$ and $Q=\sqrt{1-\frac1x}$. Then $P^2-Q^2=x-1$ and the equation says $P+Q=x$, so $P-Q=\frac{x-1}x=Q^2$. Adding the two expressions for $P$, $x=2Q+Q^2$, and since $Q^2=1-\frac1x$, $2Q=x-1+\frac1x$. Squaring and multiplying by $x^2$,
+$$\left(x^2-x+1\right)^2=4x(x-1).$$
+
+__A hidden square.__ With $z=x^2-x$ this is $(z+1)^2=4z$, that is $(z-1)^2=0$. So $x^2-x-1=0$ and $x=\frac{1+\sqrt5}2$, the only root with $x\ge1$. It satisfies the equation: $x^2=x+1$ gives $x-\frac1x=1$, so $P=1$, and $Q^2=\frac{x-1}x=\frac1{x^2}$, so $Q=\frac1x$; then $P+Q=\frac{x+1}x=\frac{x^2}x=x$. There is one solution, choice $\boxed{\text{(B)}}$.`
+    },
+    "h-cmimc20": {
+      kind: "practice",
+      slug: "2020-cmimc-algebra-and-number-theory-7",
+      answer: "sqrt(25+8sqrt(3))",
+      hints: [String.raw`Which pairs of the six shifts have the same sum?`],
+      solution: String.raw`__Three pairs.__ The shifts pair as $1+8=2+7=4+5=9$: $(x-1)(x-8)=x^2-9x+8$, $(x-2)(x-7)=x^2-9x+14$ and $(x-4)(x-5)=x^2-9x+20$. With $w=x^2-9x+14$ the equation is
+$$(w-6)\,w\,(w+6)+48\sqrt3=w^3-36w+48\sqrt3=0.$$
+
+__The cubic.__ Trying a multiple of $\sqrt3$, $w=2\sqrt3$ is a root, and $w^3-36w+48\sqrt3=\left(w-2\sqrt3\right)^2\left(w+4\sqrt3\right)$.
+
+__The lifts.__ The equation $x^2-9x+14=w$ has discriminant $81-4(14-w)=25+4w$. For $w=2\sqrt3$ it is $25+8\sqrt3>0$, giving two real $x$ whose difference is $\sqrt{25+8\sqrt3}$. For $w=-4\sqrt3$ it is $25-16\sqrt3<0$, since $16\sqrt3>27$. So the two real solutions differ by $\boxed{\sqrt{25+8\sqrt3}}$.`
+    },
+    "h-umd19": {
+      kind: "practice",
+      slug: "2019-umd-hsmc-part-i-25",
+      answer: "E",
+      hints: [String.raw`What are the cubic terms in terms of $x+y$ and $x-y$?`],
+      solution: String.raw`__New coordinates.__ The cubic terms are $x^3-y^3+x^2y-xy^2=(x-y)(x+y)^2$. Let $s=x+y$ and $d=x-y$, so $x=\frac{s+d}2$ and $y=\frac{s-d}2$. Then
+$$\begin{gathered}-2xy-7x^2+5y^2=-s^2-6sd,\\11x+y=6s+5d.\end{gathered}$$
+
+__The factorization.__ The equation becomes $ds^2-s^2-6sd+6s+5d-5=0$, that is $(d-1)\left(s^2-6s+5\right)=(d-1)(s-1)(s-5)=0$. So the solutions lie on the lines $x-y=1$, $x+y=1$ and $x+y=5$.
+
+__Counting.__ In $0\le x,y\le100$ the line $x-y=1$ has $100$ lattice points, $x+y=1$ has $2$ and $x+y=5$ has $6$. The points $(1,0)$ and $(3,2)$ lie on two lines each, so the count is $100+2+6-2=106$, choice $\boxed{\text{(E)}}$.`
+    },
+    "h-bmt18": {
+      kind: "practice",
+      slug: "2018-bmt-algebra-9",
+      answer: "20",
+      hints: [String.raw`In every fraction the numerator and the denominator are products of two factors with the same midpoint. Which midpoint?`],
+      solution: String.raw`__One variable.__ Each pair of factors is symmetric about $1$: with $y=(x-1)^2$,
+$$(x+k)(x-k-2)=y-(k+1)^2.$$
+So the fractions are $\frac{y-4}{y-9}$, $\frac{y-16}{y-25}$ and $\frac{y-36}{y-49}$, and each is $1+\frac{2n+1}{y-(n+1)^2}$ with $n=2,4,6$.
+
+__The constants cancel.__ Since $\frac15+\frac19-\frac2{13}=\frac{92}{585}$, the equation becomes
+$$\frac1{y-9}+\frac1{y-25}-\frac2{y-49}=0.$$
+With $z=y-25$, $z(z-24)+(z+16)(z-24)-2z(z+16)=-64z-384=0$, so $z=-6$ and $y=19$.
+
+__The lift.__ $(x-1)^2=19$ gives $x=1\pm\sqrt{19}$, and the positive one is $1+\sqrt{19}$, which makes no denominator zero. So $a+b=1+19=\boxed{20}$.`
+    },
+    "h-smt23": {
+      kind: "practice",
+      slug: "2023-smt-algebra-8",
+      answer: "-1",
+      hints: [String.raw`If the minimum is $m$, which quartic in $t=\frac xy$ must be nonnegative? Try small integers $m$.`],
+      solution: String.raw`__Homogeneous of degree $0$.__ Numerator and denominator both have degree $4$, so the expression depends only on the direction; with $t=\frac xy$ (the axis $y=0$ gives $0$) it is $E(t)=\frac{4t\left(3t^2+10t+6\right)}{t^4+4}$.
+
+__A square.__ $E\ge m$ means $4t\left(3t^2+10t+6\right)-m\left(t^4+4\right)\ge0$ for all $t$. For $m=-1$ the left side is
+$$t^4+12t^3+40t^2+24t+4=\left(t^2+6t+2\right)^2\ge0.$$
+So $E\ge-1$, with equality when $t^2+6t+2=0$, at the real values $t=-3\pm\sqrt7$. The minimum is $\boxed{-1}$.`
+    }
   },
-  review: {
-    title: "Review Problems",
-    items: ["r3", "r6", "h2", "r9", "r10", "radcube", "h5", "r8", "r5", "r4", "r12", "h4", "m1", "m2"],
-  },
-  challenge: {
-    title: "Challenge Problems",
-    items: ["h1", "h3", "fractions", "six", "inverse"],
-  },
+  review: { title: "Review Problems", items: ["r-amc02", "r-ahsme57", "r-lehigh08", "r-ahsme54", "r-own-dial", "r-ahsme70", "r-umd25", "r-own-hom", "r-amc24", "r-umd15", "r-lehigh10b", "r-aime08", "r-aime00"] },
+  challenge: { title: "Challenge Problems", items: ["h-umd09", "h-cmimc20", "h-umd19", "h-bmt18", "h-smt23"] }
 };
