@@ -16,7 +16,15 @@ Both answers come from the same polynomial, read in two ways: as a polynomial in
 
 {{fig:open}}
 
-{{ref:fig:open}} shows the graph of the polynomial behind $\cos5x$ with the two levels of the checkpoints.` },
+{{ref:fig:open}} shows the graph of the polynomial behind $\cos5x$ with the two levels of the checkpoints.
+
+### What you need
+
+- Multiple-angle, product-to-sum and sum-to-product formulas (A2.17.1 to A2.17.5).
+- $\sin x<x<\tan x$ for $0<x<\frac\pi2$ (A2.18.1).
+- Complete solutions of $\sin u=\sin v$ and $\cos u=\cos v$ (A2.19.3).
+- Inclusion and exclusion for two sets (C2.2).
+- A substitution is followed by a count of preimages (A3.1.1).` },
   sections: {
     "A3.8.1": { body: String.raw`### The Chebyshev polynomials
 

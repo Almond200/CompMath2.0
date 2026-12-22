@@ -16,7 +16,15 @@ The weights enter only through their differences. That suggests a question about
 
 {{item:c-open2}}
 
-The rearrangement in the display is summation by parts, which Section A3.4.3 used to compare sums. This chapter uses it, with differences of other kinds, to evaluate them. It builds on telescoping and partial fractions (Section A2.14.3), arctangent sums (Section A2.19.2), recurrences (Chapter A3.6) and binomial coefficients. Section A3.7.1 telescopes sums whose differences are hidden. Section A3.7.2 sums polynomials through binomial coefficients. Section A3.7.3 reverses double sums and inverts binomial transforms. Section A3.7.4 sums a polynomial times a geometric factor, and Section A3.7.5 selects every second or third term with roots of unity. Section A3.7.6 turns to harmonic sequences and infinite products.` },
+The rearrangement in the display is summation by parts, which Section A3.4.3 used to compare sums. This chapter uses it, with differences of other kinds, to evaluate them. It builds on telescoping and partial fractions (Section A2.14.3), arctangent sums (Section A2.19.2), recurrences (Chapter A3.6) and binomial coefficients. Section A3.7.1 telescopes sums whose differences are hidden. Section A3.7.2 sums polynomials through binomial coefficients. Section A3.7.3 reverses double sums and inverts binomial transforms. Section A3.7.4 sums a polynomial times a geometric factor, and Section A3.7.5 selects every second or third term with roots of unity. Section A3.7.6 turns to harmonic sequences and infinite products.
+
+### What you need
+
+- Telescoping sums and products (A2.10.1), and partial fractions (A2.14.3).
+- The sum of a geometric series, finite or infinite.
+- The difference of two arctangents (A2.19.2).
+- The three cube roots of unity add to $0$ (A2.20.4).
+- Summation by parts (A3.4.3), and the differences of a polynomial (A3.3.3).` },
   sections: {
     "A3.7.1": { body: String.raw`### Summation by parts
 

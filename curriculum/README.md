@@ -18,7 +18,7 @@ The aim is genuine teaching resources, not explanatory encyclopedias (spec/overv
 - **Volume I is specified.** The [Tier I audit and revised sequence](TIER-I.md) (CR-13) and [exit assessments](TIER-I-ASSESSMENTS.md) await the owner's review; nothing in Volume I is written yet.
 - **How to read the new books:** `#/preview` on a deployment or a local server (`python3 -m http.server 8765`, then `http://localhost:8765/#/preview`); no page of the live app links to it (the browser check asserts this). Inside the preview, "All new books" in the page menu returns to the shelf. The books stay out of the live Learn, search and recommendations until a release decision (S7).
 - **Checks:** `tools/gates.sh` runs the curriculum checks: the specification (`check-spec.py`, `build-curriculum.py`), the shelf (`build-shelf.py --check`), the figure scripts, the chapter data (`check-chapters.cjs`), the front and back matter (`check-matter.cjs`) and every verification script (`tools/curriculum/verify/`). The browser check is `tools/curriculum/check-preview.cjs`; its header comment gives the usage, and `CHAPTERS=A2.1,A2.2` limits it to some chapters.
-- **Branches:** Claude works on a `claude/` branch and Codex on a `codex/` branch; the work reaches `main` through pull requests the owner merges; each push updates the branch's open PR, or opens a new one once the last has merged.
+- **Branches:** Claude works on a `claude/` branch and Codex on a `codex/` branch; the work reaches `main` through pull requests, and each agent merges its own right after each chapter ([rule](../WHO-DOES-WHAT.md#standing-arrangements)); each push updates the branch's open PR, or opens a new one once the last has merged.
 
 ## Layout
 

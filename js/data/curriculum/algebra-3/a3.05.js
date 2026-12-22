@@ -20,7 +20,15 @@ Both shuffles that work make the unwanted second exchange. Section A3.5.2 proves
 
 A functional equation behaves like the shuffle. It links the value of $f$ at one input to its value at another, and those inputs form a chain. When the chain closes into a loop, the values around the loop have to agree, and that may force a value, allow any value, or allow none.
 
-The chapter builds on substitution and special values (Chapter A2.9), composition and inverses (Chapter A2.8) and shifts of polynomials (Section A3.3.5). Section A3.5.1 follows a functional equation around an orbit. Section A3.5.2 studies maps whose square is known and settles the magician's question. Section A3.5.3 iterates fractional-linear maps through their fixed points, and Section A3.5.4 solves relations between $f(x)$ and $f(x+1)$. Section A3.5.5 builds functions piece by piece and checks that the pieces still fit after a second application.` },
+The chapter builds on substitution and special values (Chapter A2.9), composition and inverses (Chapter A2.8) and shifts of polynomials (Section A3.3.5). Section A3.5.1 follows a functional equation around an orbit. Section A3.5.2 studies maps whose square is known and settles the magician's question. Section A3.5.3 iterates fractional-linear maps through their fixed points, and Section A3.5.4 solves relations between $f(x)$ and $f(x+1)$. Section A3.5.5 builds functions piece by piece and checks that the pieces still fit after a second application.
+
+### What you need
+
+- Functional equations solved by substituting special values (A2.9.3).
+- Composite, one-to-one and inverse functions (A2.8.2, A2.8.3).
+- Products and determinants of two-by-two matrices (A2.21.1, A2.21.2).
+- A permutation splits into disjoint cycles (C2.3.6).
+- Two polynomials that agree at infinitely many points are identical (A3.3.5).` },
   sections: {
     "A3.5.1": { body: String.raw`### Following the inputs
 

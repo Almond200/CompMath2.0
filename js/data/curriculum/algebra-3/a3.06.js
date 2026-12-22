@@ -18,7 +18,14 @@ So five equal terms do not force the sixth to be equal. Is there a number of mat
 
 Section A3.6.2 answers the question with an operator that shifts a sequence one place, and Section A3.6.5 changes one assumption, that the rule holds from the first term, and finds that the answer changes completely.
 
-The chapter builds on recursive sequences (Chapter A2.10), matrix powers (Section A2.21.5), partial fractions (Section A2.14.3) and the orbits of Chapter A3.5. Section A3.6.1 solves first-order recurrences whose coefficients change with $n$. Section A3.6.2 handles repeated roots and proves when matching terms force agreement. Section A3.6.3 turns nonlinear recurrences into linear ones. Section A3.6.4 studies sequences that must repeat, Section A3.6.5 reads recurrences off generating functions, and Section A3.6.6 asks when a sequence converges.` },
+The chapter builds on recursive sequences (Chapter A2.10), matrix powers (Section A2.21.5), partial fractions (Section A2.14.3) and the orbits of Chapter A3.5. Section A3.6.1 solves first-order recurrences whose coefficients change with $n$. Section A3.6.2 handles repeated roots and proves when matching terms force agreement. Section A3.6.3 turns nonlinear recurrences into linear ones. Section A3.6.4 studies sequences that must repeat, Section A3.6.5 reads recurrences off generating functions, and Section A3.6.6 asks when a sequence converges.
+
+### What you need
+
+- First-order recurrences solved by the fixed point, and second-order ones by the characteristic equation (A2.10.2, A2.10.4).
+- Partial fractions with distinct and with repeated factors (A2.14.3, A2.14.4).
+- Matrix powers as repeated steps of a recurrence (A2.21.5).
+- Orbits, and fractional-linear maps through their fixed points (A3.5.1, A3.5.3).` },
   sections: {
     "A3.6.1": { body: String.raw`### A product as an integrating factor
 

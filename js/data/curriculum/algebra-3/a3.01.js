@@ -17,7 +17,14 @@ Now hide the first dial and look only at the second. Which starting numbers make
 
 The equation $u+\frac1u=\frac{29}{10}$ has the roots $u=\frac52$ and $u=\frac25$. The first is a reading the first dial can show, from $x=2$ or $x=\frac12$. The second is not: $x+\frac1x=\frac25$ has no real solution, because a number plus its reciprocal is never strictly between $-2$ and $2$. The quartic has four roots, two of them not real. Nothing was wrong with the algebra. The substitution $u=x+\frac1x$ was simply not onto, and the count of inputs depends on which intermediate values actually occur.
 
-This chapter is about that bookkeeping. A new variable can hide several inputs under one name, and a problem may need all of them, only their sum or product, or none of them. The sections build substitutions for reciprocal pairs (Section A3.1.1), conjugate radicals (Section A3.1.2), homogeneous systems (Section A3.1.3), exponentials and logarithms (Section A3.1.4), and paired factors (Section A3.1.6), and Section A3.1.5 asks when the hidden inputs can be ignored altogether.`
+This chapter is about that bookkeeping. A new variable can hide several inputs under one name, and a problem may need all of them, only their sum or product, or none of them. The sections build substitutions for reciprocal pairs (Section A3.1.1), conjugate radicals (Section A3.1.2), homogeneous systems (Section A3.1.3), exponentials and logarithms (Section A3.1.4), and paired factors (Section A3.1.6), and Section A3.1.5 asks when the hidden inputs can be ignored altogether.
+
+### What you need
+
+- The values a quadratic takes on an interval (A2.6.2).
+- The polynomial whose roots are a transformation of another polynomial's roots (A2.13.2).
+- A rational equation is solved on its domain, and every candidate is tested there (A2.14.1, A2.14.5).
+- Exponentials take only positive values and are one-to-one (A2.2.6); the rules for logarithms and the change of base (A2.3.3, A2.3.4).`
   },
   sections: {
     "A3.1.1": {

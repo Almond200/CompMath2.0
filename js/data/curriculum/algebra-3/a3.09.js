@@ -18,7 +18,15 @@ No vertex was located. The vertices entered only as the full set of roots of $x^
 
 This chapter turns that observation into methods. It continues the polar form and the roots of unity of Chapter A2.20, products over the roots of a quadratic (Section A3.2.4), remainders read off from roots (Section A3.3.4), fractional-linear maps (Section A3.5.3) and the filter for three residue classes (Section A3.7.5). Section A3.9.1 exchanges the two polynomials in a product over roots, so that a long product becomes a short one. Section A3.9.2 sums reciprocals over the roots of unity, and removes a root when a denominator vanishes there. Section A3.9.3 measures a polynomial at equally spaced points and says exactly which sums of coefficients the measurements determine. Section A3.9.4 follows circles and lines through a fractional-linear map. Section A3.9.5 uses roots of unity to run a repeated rule on a cycle.
 
-Throughout, $\zeta=\cos\frac{2\pi}n+i\sin\frac{2\pi}n$, so the $n$th roots of unity are $1,\zeta,\dots,\zeta^{n-1}$.` },
+Throughout, $\zeta=\cos\frac{2\pi}n+i\sin\frac{2\pi}n$, so the $n$th roots of unity are $1,\zeta,\dots,\zeta^{n-1}$.
+
+### What you need
+
+- Conjugates, polar form and de Moivre's formula (A2.20.1 to A2.20.3).
+- The $n$th roots of unity, and the sum of their powers (A2.20.4).
+- A product over the roots of a quadratic (A3.2.4), and a remainder found from its values at the roots (A3.3.4).
+- Fractional-linear maps (A3.5.3).
+- The filter that keeps one residue class modulo $3$ (A3.7.5).` },
   sections: {
     "A3.9.1": { body: String.raw`### Exchanging the two root lists
 

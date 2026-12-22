@@ -17,7 +17,14 @@ There are two promising starts. One is to combine the fractions and look for sym
 
 Throughout the chapter we shall have to decide what a polynomial records. A list of roots remembers repetitions. A list of distinct values forgets them. Even a complete list of values at a few inputs may leave some coefficients free. We shall use each of these distinctions to decide how much calculation a question needs.
 
-The chapter starts from what Algebra II proved about polynomials: Vieta's formulas and power sums (A2.13.1), transformed roots (A2.13.2), interpolation (A2.13.3), division with remainder (A2.14.2) and complex roots (A2.20.1). Section A3.3.1 turns sums over roots into coefficients, and Section A3.3.2 detects repeated roots without derivatives. Sections A3.3.3 and A3.3.4 rebuild a polynomial from values and from remainders, and Section A3.3.5 solves identities between polynomials. Section A3.3.6 handles transformations that are not one-to-one, where a symmetric computation must be followed by a count of collisions. Section A3.3.7, a second pass, locates real roots that cannot be found.` },
+The chapter starts from what Algebra II proved about polynomials: Vieta's formulas and power sums (A2.13.1), transformed roots (A2.13.2), interpolation (A2.13.3), division with remainder (A2.14.2) and complex roots (A2.20.1). Section A3.3.1 turns sums over roots into coefficients, and Section A3.3.2 detects repeated roots without derivatives. Sections A3.3.3 and A3.3.4 rebuild a polynomial from values and from remainders, and Section A3.3.5 solves identities between polynomials. Section A3.3.6 handles transformations that are not one-to-one, where a symmetric computation must be followed by a count of collisions. Section A3.3.7, a second pass, locates real roots that cannot be found.
+
+### What you need
+
+- Vieta's formulas and Newton's identities (A2.13.1), and transformed roots (A2.13.2).
+- A polynomial of degree at most $n$ is determined by its values at $n+1$ points (A2.13.3).
+- Division with remainder (A2.14.2).
+- The roots of a real polynomial that are not real come in conjugate pairs (A2.20.1).` },
   sections: {
     "A3.3.1": { body: String.raw`Two ideas turn questions about unknown roots into questions about known coefficients.
 

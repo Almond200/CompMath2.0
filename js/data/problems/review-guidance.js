@@ -16484,5 +16484,91 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2016-cmimc-algebra-10": {
+    "practiceCard": "largest-term-ratio",
+    "insight": "Multiplying by x turns Fₘ into Fₘ₊₁ − Fₘ₋₁, so the coefficients count walks that never go below 0. Their sizes are differences of neighboring binomial coefficients, and the ratio of consecutive sizes finds the peak.",
+    "check": "With k = 1000 − 2j, the size grows from k to k − 2 exactly when k² > 1002. Test k = 32 and k = 30: 1024 > 1002, but 900 < 1002.",
+    "diagnostic": {
+      "question": "Which step in finding the largest coefficient needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding the peak from the ratio of consecutive terms",
+          "task": "For which j is C(20, j)·3ʲ largest? Form the ratio of the term at j + 1 to the term at j, and find the last j for which it is above 1.",
+          "card": "largest-term-ratio"
+        },
+        "starting": {
+          "label": "Finding a pattern in the coefficients",
+          "task": "Write x², x³ and x⁴ in terms of F₀, F₁, F₂, F₃ and F₄. Get each one from the one before, using xFₘ = Fₘ₊₁ − Fₘ₋₁."
+        },
+        "recognition": {
+          "label": "Recognizing differences of binomial coefficients",
+          "task": "Count the walks of 4 steps, each +1 or −1, that start at 0, never go below 0 and end at 2. Compare the count with C(4, 1) − C(4, 0).",
+          "card": "reflection-principle"
+        },
+        "carelessness": {
+          "label": "Rounding at the end, or turning j into k",
+          "task": "The sizes rise while j < 484.17. Compare j = 484 with j = 485: which is larger? Then compute k = 1000 − 2j for that one."
+        },
+        "timing": {
+          "label": "Expanding too many powers by hand",
+          "task": "The powers up to x⁴ are enough to guess the pattern. Prove the guess with one step from xⁿ to xⁿ⁺¹."
+        },
+        "connect": {
+          "label": "I understood the steps but could not connect them.",
+          "task": "Write the three steps in order: find |λ| as a difference of binomial coefficients, find where consecutive sizes stop rising, and turn that j into k."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your method on x⁸ in place of x¹⁰⁰⁰. The sizes at k = 8, 6, 4, 2, 0 should be 1, 7, 20, 28, 14."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-cmimc-combinatorics-9": {
+    "practiceCard": "total-expectation",
+    "insight": "Average S for each value of p first. For p > 1 the average is p²/2, but p = 1 is a separate case where S = 1, and it happens almost half the time.",
+    "check": "Your formula must give S = 1 when p = 1. If it gives 1/2, add (1/2)·P(p = 1) = 1007/4032.",
+    "diagnostic": {
+      "question": "Which step in finding the expected value needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Averaging over the cases of p",
+          "task": "Two numbers are chosen from 1, 2, 3, 4 and p is the smaller. Find P(p = 1), P(p = 2) and P(p = 3), and use them to find the average of p².",
+          "card": "total-expectation"
+        },
+        "starting": {
+          "label": "Finding the average of S for a fixed p",
+          "task": "Let p = 5. The potatoes 1, 2, 3, 4 are all still in the box. Which of them is drawn first, and with what probability? Find the average of 5q."
+        },
+        "recognition": {
+          "label": "Summing the binomial coefficients",
+          "task": "Find C(2, 2) + C(3, 2) + C(4, 2) + C(5, 2) as one binomial coefficient. Then find 1·C(5, 2) + 2·C(4, 2) + 3·C(3, 2) + 4·C(2, 2) in the same way.",
+          "card": "hockey-stick"
+        },
+        "carelessness": {
+          "label": "The case p = 1",
+          "task": "Read the rule for S when no smaller potato exists. Find S when p = 1, compare it with p²/2, and find the probability of this case."
+        },
+        "timing": {
+          "label": "The algebra with large numbers was too long",
+          "task": "Find the averages of p and of p(p + 1) with hockey-stick sums, and subtract to get the average of p². Cancel common factors before multiplying."
+        },
+        "connect": {
+          "label": "I understood the steps but could not connect them.",
+          "task": "Write the steps in order: the average of S for each p, the probability of each p, the sum, and the correction for p = 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your method on a box of 5 potatoes with 2 chosen. The expected value should be 27/10."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

@@ -12,7 +12,15 @@ Whether four measurements are enough depends on the question. Two polynomials th
 
 That is the theme of this last chapter. Section A3.10.1 finds exactly which questions a set of values answers, and Section A3.10.2 changes the measurements, or adds a rule, until the object itself is determined. Section A3.10.3 goes back over finished solutions: a correct number can come from an argument that would fail on the next problem. Section A3.10.4 mixes problems without labels and compares two possible starts for each. Section A3.10.5 turns algebraic conditions into counting and geometry.
 
-The chapter uses the whole book. It leans most on the weighted filter and the class totals (Section A3.9.3), finite differences and remainders (Sections A3.3.3 and A3.3.4), equality cases (Section A3.4.1), the half-angle substitution with its missing point (Section A3.8.3) and square roots of permutations (Section A3.5.2).` },
+The chapter uses the whole book. It leans most on the weighted filter and the class totals (Section A3.9.3), finite differences and remainders (Sections A3.3.3 and A3.3.4), equality cases (Section A3.4.1), the half-angle substitution with its missing point (Section A3.8.3) and square roots of permutations (Section A3.5.2).
+
+### What you need
+
+- Finite differences, and remainders from roots (A3.3.3, A3.3.4).
+- A bound is an answer only when its equality case is allowed (A3.4.1).
+- Which permutations are squares (A3.5.2).
+- The half-angle substitution and the point it misses (A3.8.3).
+- The weighted filter and the class totals (A3.9.3).` },
   sections: {
     "A3.10.1": { body: String.raw`### The polynomials that cannot be seen
 
