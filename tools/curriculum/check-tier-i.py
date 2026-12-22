@@ -116,7 +116,7 @@ def archive_checks():
     aliases = json.loads((DB/'problem-aliases.json').read_text())
     def canon(k):
         return aliases.get(k,k)
-    taken = {canon(k) for p in (CUR/'packets').glob('*.md')
+    taken = {canon(k) for p in (CUR/'packets').glob('*.md') if not p.stem.endswith('-review')  # the volume Reviews use them
              for k in re.findall(r'(?:^\| [PF]\d+ \| |Twin )\x60([a-z0-9-]+)\x60',p.read_text(),re.M)}
     ratings = json.loads((DB/'difficulty-ratings.js').read_text().split(' = ',1)[1].strip().rstrip(';'))['ratings']
     doc = (CUR/'TIER-I-ASSESSMENTS.md').read_text()
