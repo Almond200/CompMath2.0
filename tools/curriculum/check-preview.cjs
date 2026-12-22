@@ -33,6 +33,9 @@ const MATTER = SHELF.books.filter(b => fs.existsSync(`${__dirname}/../../js/data
 });
 const ONLY = process.env.CHAPTERS ? process.env.CHAPTERS.split(",") : null;   // e.g. CHAPTERS=G2.3,G2.4 to check some chapters only; "algebra-2 matter" adds a book's contents, front and back pages
 const RUN = CHAPTERS.filter(c => !ONLY || ONLY.includes(c.chId));
+// A name that matches nothing would check nothing and still pass, so it stops the run.
+const UNKNOWN = (ONLY || []).filter(x => ![...CHAPTERS, ...MATTER].some(c => c.chId === x));
+if (UNKNOWN.length) { console.error("CHAPTERS names nothing in the preview: " + UNKNOWN.join(", ")); process.exit(1); }
 const PAGES = [["#/preview", null], ...RUN.flatMap(c => c.pages.map(p => [p, c])), ...MATTER.filter(c => !ONLY || ONLY.includes(c.chId)).flatMap(c => c.pages.map(p => [p, c]))];
 const fails = [];
 const fail = m => { fails.push(m); console.log("FAIL", m); };

@@ -167,7 +167,7 @@ Let $\omega=-\frac12+\frac{\sqrt3}2i$, a cube root of unity (Section A2.20.4): $
 
 :::theorem filter | Selecting a residue class modulo 3 | roots-of-unity filter
 For a polynomial $A(x)=\sum a_kx^k$ and $r\in\{0,1,2\}$,
-$$\sum_{k\equiv r\ (\mathrm{mod}\ 3)}a_k=\frac13\left(A(1)+\omega^{-r}A(\omega)+\omega^{-2r}A(\omega^2)\right).$$
+$$\begin{aligned}&\sum_{k\equiv r\ (\mathrm{mod}\ 3)}a_k\\&\quad=\frac13\left(A(1)+\omega^{-r}A(\omega)+\omega^{-2r}A(\omega^2)\right).\end{aligned}$$
 :::
 
 __Proof.__ The right side is $\frac13\sum_ka_k\left(1+\omega^{k-r}+\omega^{2(k-r)}\right)$, and the bracket is $3$ when $k\equiv r$ and $0$ otherwise.

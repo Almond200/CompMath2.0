@@ -128,7 +128,7 @@ $$t^2-c\,a_nt+\left(a_n^2-k\right)=0.$$
 
 :::theorem neighbours | Two neighbours as two roots | conserved quadratic relation
 If consecutive terms satisfy $a_{n+1}^2-c\,a_na_{n+1}+a_n^2=k$ and $a_{n-1}\ne a_{n+1}$, then
-$$a_{n+1}+a_{n-1}=c\,a_n\qquad\text{and}\qquad a_{n+1}a_{n-1}=a_n^2-k.$$
+$$\begin{gathered}a_{n+1}+a_{n-1}=c\,a_n\\\text{and}\quad a_{n+1}a_{n-1}=a_n^2-k.\end{gathered}$$
 :::
 
 __Proof.__ The quadratic has the two different roots $a_{n-1}$ and $a_{n+1}$, so their sum and product are given by Vieta's formulas.
@@ -642,7 +642,7 @@ __The same series.__ $\dfrac1{1-2x+x^2}=\dfrac1{(1-x)^2}=\sum(m+1)x^m$, so the c
 __Many applications.__ By induction, $t$ applications give $\dfrac1{1-tx}A\!\left(\dfrac x{1-tx}\right)$: applying the rule once more to this gives $\dfrac1{1-x}\cdot\dfrac1{1-\frac{tx}{1-x}}A\!\left(\dfrac{x}{1-(t+1)x}\right)=\dfrac1{1-(t+1)x}A\!\left(\dfrac x{1-(t+1)x}\right)$. Reading off coefficients, $t$ applications send $a_n$ to $\sum_k\binom nkt^{n-k}a_k$.
 
 __The answer.__ With $t=2022\equiv22\pmod{1000}$ and $F_0,\ldots,F_5=0,1,1,2,3,5$:
-$$c_5\equiv5\cdot22^4+10\cdot22^3+10\cdot22^2\cdot2+5\cdot22\cdot3+5.$$
+$$\begin{aligned}c_5\equiv{}&5\cdot22^4+10\cdot22^3\\&+10\cdot22^2\cdot2+5\cdot22\cdot3+5.\end{aligned}$$
 Modulo $1000$ the terms are $280$, $480$, $680$, $330$ and $5$, and their sum is $1775\equiv\boxed{775}$.`
     },
     "c-osc": {
@@ -696,7 +696,7 @@ __Compare.__ The values of $I$ are $14$, $7$, $35$, $33$ and $32$. Choice (C) ha
       answer: "20/3",
       hints: [String.raw`Weight the entries by how recently they were replaced: $1$ for the oldest, $3$ for the newest. Does the weighted sum change?`],
       solution: String.raw`__A conserved weighted sum.__ Before each step, give the entry about to be replaced (the oldest) weight $1$, the next weight $2$ and the newest weight $3$. Replacing the oldest entry $p$ by the mean $m=\frac{p+q+r}3$ of the entries $p,q,r$ (oldest to newest) makes $q$ the oldest and $m$ the newest, and
-$$q+2r+3m=q+2r+(p+q+r)=p+2q+3r.$$
+$$\begin{aligned}q+2r+3m&=q+2r+(p+q+r)\\&=p+2q+3r.\end{aligned}$$
 So the weighted sum never changes. At the start the oldest is $2$, then $7$, then $8$, so it is $2+14+24=40$.
 
 __The limit.__ All entries tend to $N$, so the weighted sum tends to $6N$. Hence $6N=40$ and $N=\boxed{\dfrac{20}3}$.`

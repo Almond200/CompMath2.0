@@ -333,7 +333,7 @@ On $\left(0,\frac\pi2\right)$ the cosine is positive, so $\sin x=\frac34$ and $\
       answer: "1/2+A^2-A^4/2",
       variable: "A",
       solution: String.raw`$A^2=1+2\sin x\cos x$, so $\sin x\cos x=\frac{A^2-1}2$. Then
-$$\begin{aligned}\sin^4x+\cos^4x&=\left(\sin^2x+\cos^2x\right)^2-2\sin^2x\cos^2x\\&=1-\frac{(A^2-1)^2}2=\boxed{\frac12+A^2-\frac{A^4}2}.\end{aligned}$$`
+$$\begin{aligned}&\sin^4x+\cos^4x\\&\qquad=\left(\sin^2x+\cos^2x\right)^2-2\sin^2x\cos^2x\\&\qquad=1-\frac{(A^2-1)^2}2=\boxed{\frac12+A^2-\frac{A^4}2}.\end{aligned}$$`
     },
     "p-aime19": {
       kind: "practice",
@@ -605,7 +605,7 @@ __Pair neighbours.__ Since $T_{k+1}-T_k=k$, the pairs $(19,20),(21,22),\ldots,(9
       kind: "example",
       slug: "2006-amc-12b-24",
       solution: String.raw`__A quadratic in $\sin x$.__ Fix $y$ and let $a=\sin x$, $b=\sin y$. The condition $a^2-ab+b^2-\frac34\le0$ holds between the roots of the quadratic in $a$:
-$$a=\frac{b\pm\sqrt{3-3b^2}}2=\frac{\sin y\pm\sqrt3\cos y}2=\sin\left(y\pm\frac\pi3\right).$$
+$$\begin{aligned}a&=\frac{b\pm\sqrt{3-3b^2}}2=\frac{\sin y\pm\sqrt3\cos y}2\\&=\sin\left(y\pm\frac\pi3\right).\end{aligned}$$
 So the condition is $\sin\left(y-\frac\pi3\right)\le\sin x\le\sin\left(y+\frac\pi3\right)$.
 
 __On the actual square.__ For $x,y\in\left[0,\frac\pi2\right]$ the sine is increasing on $\left[-\frac\pi2,\frac\pi2\right]$, so the left inequality is $x\ge y-\frac\pi3$. For the right one, if $y+\frac\pi3\le\frac\pi2$ it is $x\le y+\frac\pi3$; if $y+\frac\pi3>\frac\pi2$, then $\sin\left(y+\frac\pi3\right)=\sin\left(\frac{2\pi}3-y\right)$ with $\frac{2\pi}3-y$ in $\left[\frac\pi6,\frac\pi2\right]$, and it is $x\le\frac{2\pi}3-y$. Together: $\lvert x-y\rvert\le\frac\pi3$ and $x+y\le\frac{2\pi}3$.

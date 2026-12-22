@@ -165,7 +165,7 @@ So $p$ does not depend on $r$, and $q$ falls by exactly as much as $r$ rises.
 
 :::theorem disc | The discriminant of a cubic | discriminant
 Let $z^3+pz+q$ have real coefficients and roots $z_1$, $z_2$, $z_3$. Then
-$$\Delta=\left[(z_1-z_2)(z_2-z_3)(z_3-z_1)\right]^2=-4p^3-27q^2,$$
+$$\begin{aligned}\Delta&=\left[(z_1-z_2)(z_2-z_3)(z_3-z_1)\right]^2\\&=-4p^3-27q^2,\end{aligned}$$
 and all three roots are real exactly when $\Delta\ge0$.
 :::
 
@@ -746,7 +746,7 @@ __Attained.__ At $S=8$ the gaps $(8,0,0)$ give $L=3\cdot512=1536$. So $d-a=-S\ge
       proof: true,
       problem: String.raw`Nonnegative numbers $a$, $b$, $c$ satisfy $a+b+c=1$. Prove that $ab+bc+ca-2abc\le\frac7{27}$.`,
       solution: String.raw`Let $P=ab+bc+ca$ and $r=abc$. By the symmetric form of Schur's inequality with $s=1$, $1-4P+9r\ge0$, so $r\ge\frac{4P-1}9$. If $4P\ge1$, then
-$$P-2r\le P-\frac{2(4P-1)}9=\frac{P+2}9\le\frac{\frac13+2}9=\frac7{27},$$
+$$\begin{aligned}P-2r&\le P-\frac{2(4P-1)}9=\frac{P+2}9\\&\le\frac{\frac13+2}9=\frac7{27},\end{aligned}$$
 using $P\le\frac{s^2}3=\frac13$. If $4P<1$, then $P-2r\le P<\frac14<\frac7{27}$. Equality holds at $a=b=c=\frac13$.`
     },
     "r-own-support": {
@@ -843,11 +843,11 @@ __The value at $14$.__ For $51\le m\le61$, $g(14)=\max(m,197-m)=197-m$, which is
       answer: "286",
       hints: [String.raw`Which quadratic in $k$ is $0$ at $k=5$ and $k=6$, and what is its sign at every other integer?`, String.raw`For the maximum, which quadratic is $0$ at $k=1$ and $k=10$?`],
       solution: String.raw`__A supporting quadratic for the minimum.__ The quadratic $(k-5)(k-6)$ is at least $0$ at every integer $k$. Since $(k-5)(k-6)=k^2-11k+30$,
-$$\begin{aligned}\sum k^2a_k&=\sum(k-5)(k-6)a_k+11\cdot80-30\cdot15\\&\ge430,\end{aligned}$$
+$$\begin{aligned}&\sum k^2a_k\\&\quad=\sum(k-5)(k-6)a_k+11\cdot80-30\cdot15\\&\quad\ge430,\end{aligned}$$
 with equality when every $a_k$ with $k\ne5,6$ is $0$: $a_5+a_6=15$ and $5a_5+6a_6=80$ give $a_5=10$, $a_6=5$. So $m=430$.
 
 __The maximum.__ Now $(k-1)(k-10)=k^2-11k+10\le0$ for $1\le k\le10$, so
-$$\sum k^2a_k=\sum(k-1)(k-10)a_k+880-150\le730,$$
+$$\begin{aligned}\sum k^2a_k&=\sum(k-1)(k-10)a_k+880-150\\&\le730,\end{aligned}$$
 with equality only if all the weight is at $k=1$ and $k=10$. That needs $a_1+a_{10}=15$ and $a_1+10a_{10}=80$, so $9a_{10}=65$, which is impossible. The penalty $\sum(k-1)(k-10)a_k$ is a sum of terms $-8,-14,-18,\dots$ at $k=2,3,4,\dots$, and the constraints say $\sum(k-1)a_k=65$. Putting $a_{10}=7$ uses $63$ of it; the remaining $2$ is one entry at $k=3$ (penalty $-14$) or two at $k=2$ (penalty $-16$). Any other choice uses fewer tens and pays more. So $M=730-14=716$ at $a_1=7$, $a_3=1$, $a_{10}=7$. Then $M-m=\boxed{286}$.`
     },
     "h-hmmt99": {

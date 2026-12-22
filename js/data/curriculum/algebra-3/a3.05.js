@@ -382,7 +382,7 @@ __The numbers.__ $D(n)=n$ exactly for $n=p^p$: $4$, $27$, $3125,\ldots$ Below $1
       solution: String.raw`__The degree is at most $3$.__ Let $p$ have degree $d$ and $T(x)=\dfrac1{1-x}$. As $x\to1$, $T(x)\to\infty$ and $q(T(x))$ has size about a constant times $T(x)^{d-2}=(1-x)^{-(d-2)}$, while $q(x)=\dfrac{p(x)}{x(1-x)}$ has size at most a constant times $(1-x)^{-1}$. If $d\ge4$ these cannot be equal for all $x$ near $1$. So $p(x)=ax^3+bx^2+cx+e$.
 
 __The condition.__ $T(x)\bigl(1-T(x)\bigr)=-\dfrac x{(1-x)^2}$, so $q(T(x))=q(x)$ becomes
-$$\begin{aligned}p(x)&=-(1-x)^3\,p\!\left(\tfrac1{1-x}\right)\\&=-\left[a+b(1-x)+c(1-x)^2+e(1-x)^3\right].\end{aligned}$$
+$$\begin{aligned}p(x)&=-(1-x)^3\,p\!\left(\tfrac1{1-x}\right)\\&=-\bigl[a+b(1-x)+c(1-x)^2\\&\qquad\quad+e(1-x)^3\bigr].\end{aligned}$$
 Expanding the right side gives $ex^3-(c+3e)x^2+(b+2c+3e)x-(a+b+c+e)$. Comparing coefficients: $e=a$ and $b+c=-3a$, and the other two comparisons say the same. So
 $$p(x)=a\left(x^3-3x+1\right)+b\left(x^2-x\right).$$
 __The data.__ $p(2)=3a+2b=-7$ and $p(3)=19a+6b=-11$ give $a=1$, $b=-5$. Then $p(10)=971-450=\boxed{521}$.`
@@ -497,7 +497,7 @@ __Iterate.__ Start at $y_0=2011^{2011}$. The values $y_0$, $T(y_0)$, $T(T(y_0))$
       slug: "2011-amc-12b-17",
       answer: "B",
       solution: String.raw`$h_1(x)=\log_{10}\dfrac{10^{10x}}{10}=10x-1$. Its fixed point is $\frac19$, and $h_1(x)-\frac19=10\left(x-\frac19\right)$, so $h_n(x)-\frac19=10^n\left(x-\frac19\right)$. Then
-$$h_{2011}(1)=\frac19+\frac89\cdot10^{2011}=\frac{8\cdot10^{2011}+1}9=88\cdots89,$$
+$$\begin{aligned}h_{2011}(1)&=\frac19+\frac89\cdot10^{2011}\\&=\frac{8\cdot10^{2011}+1}9=88\cdots89,\end{aligned}$$
 with $2010$ eights followed by a $9$. The digit sum is $8\cdot2010+9=16089$, choice $\boxed{\text{(B)}}$.`
     },
     "p-lehigh18": {

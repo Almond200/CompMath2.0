@@ -243,7 +243,7 @@ A product of four linear factors is a quartic, but it can sometimes be written a
 
 :::theorem pair | Pairing shifted factors | midpoint criterion for four factors
 Let $a,b,c,d$ be numbers with $a+d=b+c$, and let $m=\frac{a+d}2$ be the common midpoint of the two pairs. Then with $y=x+m$,
-$$\begin{gathered}(x+a)(x+b)(x+c)(x+d)=\left(y^2-p^2\right)\left(y^2-q^2\right),\\p=\frac{d-a}2,\quad q=\frac{c-b}2.\end{gathered}$$
+$$\begin{gathered}(x+a)(x+b)(x+c)(x+d)\\=\left(y^2-p^2\right)\left(y^2-q^2\right),\\p=\frac{d-a}2,\quad q=\frac{c-b}2.\end{gathered}$$
 Equivalently, with $v=(x+a)(x+d)$ the product is $v\,(v+bc-ad)$. If no two of the shifts have the same sum as the other two, no pairing of the factors gives two quadratics that differ by a constant.
 :::
 
@@ -420,7 +420,7 @@ Both values of $\ell$ give the same answer, because it depends only on $s$. So $
       slug: "2011-hmmt-november-general-5",
       answer: "257/16",
       solution: String.raw`__What signalled the method.__ Each denominator is a sum of two radicals whose squares differ by $2$. Multiplying by the conjugate turns each fraction into a difference of radicals:
-$$\frac1{\sqrt x+\sqrt{x-2}}=\frac{\sqrt x-\sqrt{x-2}}2,\qquad\frac1{\sqrt{x+2}+\sqrt x}=\frac{\sqrt{x+2}-\sqrt x}2.$$
+$$\begin{aligned}\frac1{\sqrt x+\sqrt{x-2}}&=\frac{\sqrt x-\sqrt{x-2}}2,\\\frac1{\sqrt{x+2}+\sqrt x}&=\frac{\sqrt{x+2}-\sqrt x}2.\end{aligned}$$
 The sum telescopes, and the equation becomes $\sqrt{x+2}-\sqrt{x-2}=\frac12$.
 
 __Recovering $x$.__ The squares of $P=\sqrt{x+2}$ and $Q=\sqrt{x-2}$ differ by $4$, so $P+Q=\frac4{1/2}=8$ by {{ref:conj}} (with $x-2$ in the role of $x$). Then $P=\frac12\left(8+\frac12\right)=\frac{17}4$ and $x=\frac{289}{16}-2=\boxed{\frac{257}{16}}$. As a check, $Q=\frac{15}4$ and $Q^2=\frac{225}{16}=x-2$. Squaring the equation twice would also reach $x$, but it would not show that the solution is unique and positive.`
@@ -824,7 +824,7 @@ __A hidden square.__ With $z=x^2-x$ this is $(z+1)^2=4z$, that is $(z-1)^2=0$. S
       answer: "sqrt(25+8sqrt(3))",
       hints: [String.raw`Which pairs of the six shifts have the same sum?`],
       solution: String.raw`__Three pairs.__ The shifts pair as $1+8=2+7=4+5=9$: $(x-1)(x-8)=x^2-9x+8$, $(x-2)(x-7)=x^2-9x+14$ and $(x-4)(x-5)=x^2-9x+20$. With $w=x^2-9x+14$ the equation is
-$$(w-6)\,w\,(w+6)+48\sqrt3=w^3-36w+48\sqrt3=0.$$
+$$\begin{aligned}(w-6)\,w\,(w+6)+48\sqrt3&=w^3-36w+48\sqrt3\\&=0.\end{aligned}$$
 
 __The cubic.__ Trying a multiple of $\sqrt3$, $w=2\sqrt3$ is a root, and $w^3-36w+48\sqrt3=\left(w-2\sqrt3\right)^2\left(w+4\sqrt3\right)$.
 
