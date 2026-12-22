@@ -18,7 +18,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
 | Claude | App interface requests from the owner: buttons, the textbook chapter sidebar, Reset textbook | `claude/channel-1` | 2026-12-12 | Taken up as the owner asks; nothing open. The latest merged in PR #586. |
-| Claude | Algebra I, the whole book (owner, 2026-12-22: after Geometry I) | `claude/kind-darwin-0pdd21` | 2026-12-22 | Started: A1.1 is next. |
+| Claude | Algebra I, the whole book (owner, 2026-12-22: after Geometry I) | `claude/kind-darwin-0pdd21` | 2026-12-22 | In progress ([batch plan](curriculum/batches/B29-algebra-i.md)); the chapters done are listed there. |
 
 **Not started:** Number Theory I and Combinatorics & Probability I. They follow Geometry I and Algebra I, once the owner starts them. The four third volumes are written and wait for the owner's review.
 

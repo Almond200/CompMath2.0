@@ -282,3 +282,7 @@ Most of these were taught in none of the books. A few were first met later (tang
 **Pointers fixed.** N1.5 and C1.5 announced the wrong next chapter. G1.8.6 pointed to C2.7 for lattice points, which C2.7 does not treat; it now points to G2.13.4, where the shoelace formula is proved. In Geometry II, G2.5.5 cited G1.6.2 for the angle bisector theorem; it is G1.3.4.
 
 **Left out on purpose.** Clock and calendar drills stay out (CR-13). Cards marked Olympiad are not given a home in Volume I.
+
+## CR-18 · Section order in A1.1 (2026-12-22)
+
+Made while writing the chapter. The plan opened with the arithmetic check of the old A1.1.6 but numbered that section last. *Arithmetic fluency and exact computation* is now A1.1.1, and the other five sections follow in their old order: notation A1.1.2, identities A1.1.3, factoring A1.1.4, fractions A1.1.5, choosing forms A1.1.6. No content changed. The one book reference to a moved section, in the Number Theory II front matter (now A1.1.3), is updated. Entries above this one use the old numbers.

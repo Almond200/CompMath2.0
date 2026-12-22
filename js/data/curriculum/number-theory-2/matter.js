@@ -107,7 +107,7 @@ Two sections are extensions. Section N2.8.6, on unit fractions with other numera
 
 ### From the other first volumes
 
-- Factoring identities such as $a^n-b^n=(a-b)\left(a^{n-1}+\dots+b^{n-1}\right)$, and geometric series (A1.1.2, A1.9.2).
+- Factoring identities such as $a^n-b^n=(a-b)\left(a^{n-1}+\dots+b^{n-1}\right)$, and geometric series (A1.1.3, A1.9.2).
 - Binomial coefficients, the binomial theorem and Pascal's triangle (C1.4). Inclusion and exclusion for two sets is in C1.3.4; for any number of sets it is in C2.2.3, which Chapters N2.4 and N2.11 use, so read C2.2 before them.
 - The Pythagorean theorem (Geometry I), for the triples and circle points of Section N2.7.4.
 

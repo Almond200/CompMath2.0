@@ -1,4 +1,4 @@
-"""Shared setup for the Geometry I figure scripts (g1_NN.py): the file they write, and a few exact constructions.
+"""Shared setup for the Volume I figure scripts (g1_NN.py, a1_NN.py): the file they write, and a few exact constructions.
 
 A script does:  from geometry1 import *;  keep, done = book("G1.1")  ... keep(f) ... done()
 """
@@ -6,11 +6,11 @@ import json, math, sys
 from pathlib import Path
 from figlib import *  # noqa: F401,F403
 
-def book(chapter):
-    """The figures of a chapter ("G1.7"), or of the volume review ("back")."""
-    n = None if chapter == "back" else int(chapter.split(".")[1]); key = "geometry-1/" + chapter
-    script, data = ("g1_review", "review") if n is None else (f"g1_{n:02d}", f"g1.{n:02d}")
-    out = Path(__file__).resolve().parents[3] / f"js/data/curriculum/geometry-1/{data}-figures.js"; figs = {}
+def book(chapter, vol="geometry-1"):
+    """The figures of a chapter ("G1.7"), or of the volume review ("back"); vol="algebra-1" for Algebra I."""
+    n = None if chapter == "back" else int(chapter.split(".")[1]); key = vol + "/" + chapter; v = vol[0] + "1"
+    script, data = (f"{v}_review", "review") if n is None else (f"{v}_{n:02d}", f"{v}.{n:02d}")
+    out = Path(__file__).resolve().parents[3] / f"js/data/curriculum/{vol}/{data}-figures.js"; figs = {}
     def keep(f):
         assert f.name not in figs, f.name
         figs[f.name] = f.svg()
