@@ -57,9 +57,9 @@ Each written chapter's answers are recomputed by its verification script and its
 
 **The order after Geometry II (owner, 2026-12-05: the other Volume II books next, in Claude's judgement; the owner gave the go-ahead the same day and confirmed the order on 2026-12-11):**
 
-1. **Algebra II** (21 core chapters, 123 sections; A2.22 is deferred). **Done (2026-12-12)**, awaiting the owner's review: Batches 7–13 below.
-2. **Combinatorics & Probability II** (12 chapters, 73 sections since CR-10 added C2.6 States and Transitions on 2026-12-12; C2.5 is written).
-3. **Number Theory II** (11 chapters, 59 sections; N2.1 is written).
+1. **Algebra II** (21 core chapters, 123 sections; A2.22 is deferred). **Done (2026-12-12)**, approved by the owner on 2026-12-17: Batches 7–13 below.
+2. **Combinatorics & Probability II** (12 chapters, 73 sections since CR-10 added C2.6 States and Transitions on 2026-12-12). **Done (Batches 14–19)**, approved on 2026-12-17.
+3. **Number Theory II** (11 chapters, 59 sections). **Done (Batches 20–25)**, approved on 2026-12-17.
 
 Why this order:
 - **Algebra II is what the finished books lean on.** Geometry II already cites Algebra II 31 times (trigonometry A2.15–A2.17 and A2.19 for the triangle laws and polar graphs, AM–GM A2.11, complex numbers A2.20, matrices A2.21), and those links lead to chapters that do not exist yet. The written C2 and N2 chapters cite A2.1, A2.10 and A2.8.
@@ -81,7 +81,9 @@ Algebra II would be written in reading order, in internal batches of three to fi
 
 Each chapter goes to the volume's open PR as it is finished; nothing reaches the live Learn without a release decision. All seven batches are complete (B13, 2026-12-12).
 
-Combinatorics & Probability II and Number Theory II are planned the same way when they begin: batches of three to five chapters in reading order, each with a plan in `batches/`, and a final batch by §15.2.
+Combinatorics & Probability II and Number Theory II were planned the same way: batches of three to five chapters in reading order, each with a plan in `batches/`, and a final batch by §15.2.
+
+**After Volume II (status 2026-12-22).** Volume III is written in preview and waits for the owner's review: Geometry III ([Batch 24](batches/B24-geometry-iii-constructions.md)), Algebra III (Claude's rewrite; [findings](reviews/A3-review.md)), Number Theory III ([Batch 26](batches/B26-number-theory-iii.md)) and Combinatorics & Probability III ([Batch 27](batches/B27-combinatorics-iii.md)), each finished with a read-through of the whole book and reviewed together ([log](reviews/Volume-III-review.md)). Volume I comes next, in the order G1, A1, N1, C1, each its own task and two at a time, once the owner starts it (owner, 2026-12-20); it is not started.
 
 ## Phase 5: Test and migrate (roadmap Stage 5)
 

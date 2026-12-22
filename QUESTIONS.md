@@ -4,7 +4,7 @@ Style and judgment calls found while working through `PLAN.md`. Verified errors 
 
 A candidate card lists, under "Needed by", the problems whose routes would cite it. A card needs at least two practice problems before it ships (CONVENTIONS §3b); when fewer than two real problems use it, the row says so and the card gets supplementary exercises.
 
-## Current decision status (checked 2026-11-08; the new-textbook entries below are current to 2026-12-17)
+## Current decision status (checked 2026-11-08; the new-textbook entries below are current to 2026-12-22)
 
 P54–P69 and TQ6–TQ19 are settled (P64–P69 approved 2026-11-11 and written 2026-11-12); P70 to P73 are settled (approved 2026-11-13: P70 to P72 written, P73 as an extension of `lagrange-roots-mod-p`); TQ20 is implemented following the owner’s request to fix the audited tree issues; the next available ids are P74 and TQ22 (TQ21, a Calculus area for SMT, was applied for the owner's four-test request and can be reversed). Approved/rejected rows and older proposals below are retained as the decision record; technical follow-ups are tracked in PLAN.md and TEXTBOOK-REVISION.md.
 
@@ -12,9 +12,9 @@ P54–P69 and TQ6–TQ19 are settled (P64–P69 approved 2026-11-11 and written 
 
 The final structure review ([curriculum/FLOW-REVIEW.md](curriculum/FLOW-REVIEW.md#final-structure-review-2026-12-17)) found the twelve-book structure consistent and ready. On 2026-12-17 the owner approved all three plans ("I approve all the plans") and all three Volume II reviews ("Approve all three"). Nothing here is open.
 
-1. **Geometry III plan (CR-11): approved 2026-12-17.** [The twelve-chapter plan](curriculum/G3-ARCHITECTURE.md) and its [pilots](curriculum/G3-PILOTS.md). Codex is no longer working on Geometry III, so Claude writes it, starting with a review of Codex's G3.1 (WHO-DOES-WHAT.md). Status 2026-12-19: G3.1 to G3.8 are on `main`; G3.9 waits for the owner's merge; work is paused at the owner's word, and G3.10 is next when the owner restarts it (PLAN.md, "Geometry III handoff").
-2. **Algebra, Number Theory and Combinatorics & Probability III plans (CR-12): approved 2026-12-17.** [Series audit and chapter map](curriculum/VOLUME-III.md). Drafting of these three books may start; who writes them is recorded in WHO-DOES-WHAT.md.
-3. **Volume I plan (CR-13): approved 2026-12-17.** [Tier I audit](curriculum/TIER-I.md) and [exit assessments](curriculum/TIER-I-ASSESSMENTS.md).
+1. **Geometry III plan (CR-11): approved 2026-12-17.** [The twelve-chapter plan](curriculum/G3-ARCHITECTURE.md) and its [pilots](curriculum/G3-PILOTS.md). Codex is no longer working on Geometry III, so Claude writes it, starting with a review of Codex's G3.1 (WHO-DOES-WHAT.md). Status 2026-12-22: all of Geometry III is written and merged (G3.1 to G3.12, front and back matter, the Review and the accuracy review) and waits for the owner's review (PLAN.md, "Geometry III handoff").
+2. **Algebra, Number Theory and Combinatorics & Probability III plans (CR-12): approved 2026-12-17.** [Series audit and chapter map](curriculum/VOLUME-III.md). Drafting of these three books may start; who writes them is recorded in WHO-DOES-WHAT.md. Status 2026-12-22: all three are written in preview and wait for the owner's review.
+3. **Volume I plan (CR-13): approved 2026-12-17.** [Tier I audit](curriculum/TIER-I.md) and [exit assessments](curriculum/TIER-I-ASSESSMENTS.md). Status 2026-12-22: not started; G1, A1, N1 and C1 begin when the owner starts them.
 4. **Volume II reviews: approved 2026-12-17.** Algebra II and Combinatorics & Probability II (the two entries below) and Number Theory II (finished in PR #582; [Batch 25](curriculum/batches/B25-number-theory-ii-review.md) records the finish). The owner approved all three; their 44 chapters are at S5.
 
 ### Algebra II volume review (2026-12-12; approved 2026-12-17)
