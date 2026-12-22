@@ -106,7 +106,7 @@ __Proof.__ Expand both sides; each equals $a^2c^2+D^2b^2d^2-Da^2d^2-Db^2c^2$. In
 
 :::theorem thm-pell | Generating solutions | Pell's equation
 If $(x_1,y_1)$ is a solution of $x^2-Dy^2=1$ in positive integers, then so is every $(x_k,y_k)$ defined by
-$$x_k+y_k\sqrt D=\left(x_1+y_1\sqrt D\right)^k,\qquad k=1,2,3,\dots$$
+$$\begin{gathered}x_k+y_k\sqrt D=\left(x_1+y_1\sqrt D\right)^k,\\k=1,2,3,\dots\end{gathered}$$
 These solutions are all different and increase, and they satisfy
 $$x_{k+1}=x_1x_k+Dy_1y_k,\qquad y_{k+1}=y_1x_k+x_1y_k.$$
 :::
@@ -169,7 +169,7 @@ A second kind of bound traps a polynomial between consecutive powers. If $k^3<P(
 
 :::theorem thm-sfft | Completing the product | Simon's factoring trick
 For integers $a,b,c$,
-$$xy+ax+by=c\iff(x+b)(y+a)=c+ab.$$
+$$\begin{aligned}&xy+ax+by=c\\&\quad\iff(x+b)(y+a)=c+ab.\end{aligned}$$
 So when $c+ab\ne0$, the integer solutions correspond one to one to the ordered factorizations $c+ab=uv$ with $u,v$ integers, by $x=u-b$, $y=v-a$.
 :::
 
@@ -209,7 +209,7 @@ The same idea works for equations that are not linear in $x$ and $y$ separately,
       body: String.raw`__Second-pass extension.__ Nothing later depends on this section. It reuses the shift of N2.8.1 for unequal numerators and for counting questions.
 
 For $\frac ax+\frac by=c$ with positive integers $a,b,c$, multiply by $xy$ and then by $c$:
-$$cxy-bcx-acy=0\quad\Longrightarrow\quad(cx-a)(cy-b)=ab.$$
+$$\begin{aligned}&cxy-bcx-acy=0\\&\quad\iff(cx-a)(cy-b)=ab.\end{aligned}$$
 The new unknowns $cx-a$ and $cy-b$ must be divisors of $ab$, but not every divisor pair works: $cx-a\equiv-a\pmod c$ and $cy-b\equiv-b\pmod c$. So the method is the same as in {{ref:thm-recip}}, with two extra checks.
 
 1. __Signs.__ For positive $x,y$: $\frac ax<c$, so $cx-a>0$, and likewise $cy-b>0$. Only positive divisor pairs remain.
@@ -238,7 +238,7 @@ For example, $3^m=2^n+1$ in positive integers. Modulo $3$, $2^n\equiv-1$, so $n$
 
 Keep the necessary conditions apart from the solution. "$m$ must be even" is a necessary condition. The solution set is only known once every survivor has been tested and every case has been closed.
 
-{{item:c-23}}
+{{item:c-27}}
 
 {{item:ex-smt18}}
 
@@ -337,7 +337,7 @@ Short reference versions: [[sfft]], [[chicken-mcnugget]], [[pell-equation]] and 
 - class $5$: a $9$ and a $20$, total $29$; class $4$: two $20$s, total $40$;
 - class $1$: a $9$ and two $20$s, total $49$.
 
-Each is the smallest in its class, since it uses the fewest $9$s and $20$s with the right parities. Adding $6$s reaches everything above each start, so the largest total that cannot be bought is $49-6=43$.`
+Each is the smallest in its class, since it uses the fewest $9$s and $20$s with the right remainders of $i$ and $j$. Adding $6$s reaches everything above each start, so the largest total that cannot be bought is $49-6=43$.`
     },
     "ex-coinland": {
       kind: "example", slug: "2023-amc-12b-16",
@@ -374,15 +374,15 @@ with remainders $0,4,10,8,1,7,12,5,11,3,4,9,2,7,8,0,1$. Every class except $6$ a
     },
     "c-pell2": {
       kind: "checkpoint",
-      q: String.raw`The solutions of $x^2-2y^2=1$ in positive integers begin $(3,2)$, $(17,12)$. What is $x$ in the next one?`,
-      answer: "99", prompt: "Enter the number.",
-      solution: String.raw`By {{ref:thm-pell}}, $x_3=3\cdot17+2\cdot2\cdot12=99$ and $y_3=2\cdot17+3\cdot12=70$. Check: $99^2-2\cdot70^2=9801-9800=1$.`
+      q: String.raw`The solutions of $x^2-2y^2=1$ in positive integers begin $(3,2)$, $(17,12)$, $(99,70)$, $(577,408)$. What is $x$ in the next one?`,
+      answer: "3363", prompt: "Enter the number.",
+      solution: String.raw`By {{ref:thm-pell}}, $x_5=3\cdot577+2\cdot2\cdot408=3363$ and $y_5=2\cdot577+3\cdot408=2378$. Check: $3363^2-2\cdot2378^2=11309769-11309768=1$.`
     },
     "ex-lehigh04": {
       kind: "example", slug: "2004-lehigh-math-contest-39",
       title: "Squaring a solution",
       solution: String.raw`Square $649+180\sqrt{13}$ ({{ref:thm-pell}}):
-$$\begin{aligned}\left(649+180\sqrt{13}\right)^2&=649^2+13\cdot180^2+2\cdot649\cdot180\sqrt{13}\\&=842401+233640\sqrt{13}.\end{aligned}$$
+$$\begin{aligned}\left(649+180\sqrt{13}\right)^2&=649^2+13\cdot180^2\\&\quad+2\cdot649\cdot180\sqrt{13}\\&=842401+233640\sqrt{13}.\end{aligned}$$
 So $a=842401$, $b=233640$ works, and $649<842401<10^8$. This is the only answer: $649+180\sqrt{13}$ is the smallest solution, and the next power, about $1.09\cdot10^9$, is above $10^8$.`
     },
     "ex-pell3": {
@@ -556,11 +556,11 @@ Each satisfies both original equations: $3$ triples, choice (B).`
       answer: "12", prompt: "Enter the number.",
       solution: String.raw`The count is $\tau\left(n^2\right)$ ({{ref:thm-recip}}). If $n=\prod p_i^{e_i}$, then $\tau\left(n^2\right)=\prod(2e_i+1)$. For $15$: either one prime with $2e+1=15$, so $n=p^7\ge128$, or two primes with exponents $2$ and $1$, so $n=p^2q\ge2^2\cdot3=12$. The smallest is $12$.`
     },
-    "c-23": {
+    "c-27": {
       kind: "checkpoint",
-      q: String.raw`How many pairs of positive integers $(m,n)$ satisfy $2^m+1=3^n$?`,
-      answer: "2", prompt: "Enter the number.",
-      solution: String.raw`This is the equation solved in the text with the letters swapped: the solutions are $(m,n)=(1,1)$ and $(3,2)$.`
+      q: String.raw`How many pairs of positive integers $(m,n)$ satisfy $3^m=2^n+7$?`,
+      answer: "1", prompt: "Enter the number.",
+      solution: String.raw`If $n\ge3$, then $3^m\equiv7\pmod8$, but a power of $3$ is $1$ or $3$ modulo $8$. So $n\le2$: $n=1$ gives $9=3^2$, and $n=2$ gives $11$, not a power of $3$. The only pair is $(2,1)$.`
     },
     "ex-smt18": {
       kind: "example", slug: "2018-smt-algebra-4",
@@ -670,7 +670,7 @@ The solutions are the arrangements of $\{1,1,6\}$ (three) and of $\{-1,-1,2\}$ (
       kind: "practice", slug: "1984-aime-10",
       answer: "119", prompt: "Enter the number.",
       hints: [String.raw`For a given score $s$, which numbers $c$ of correct answers are possible, with only $30$ questions?`],
-      solution: String.raw`With $c$ correct, the score $s=30+4c-w$ ranges over $5c\le s\le4c+30$ (from $w=30-c$ down to $w=0$). The intervals $[5c,4c+30]$ and $[5(c+1),4(c+1)+30]$ overlap when $5c+5\le4c+30$, that is, for $c\le25$. So for $81\le s\le118$, the score lies in the interval for $c=\left\lfloor s/5\right\rfloor$ and also in the one for $c-1$ or $c+1$: two values of $c$ are possible, and John could not decide. The score $119$ lies in $[115,122]$ ($c=23$) but not in $[110,118]$ ($c=22$) or $[120,126]$ ($c=24$). So the answer is $119$.`
+      solution: String.raw`With $c$ correct, the score $s=30+4c-w$ ranges over $5c\le s\le4c+30$ (from $w=30-c$ down to $w=0$). The intervals $[5c,4c+30]$ and $[5(c+1),4(c+1)+30]$ overlap when $5c+5\le4c+30$, that is, for $c\le25$. So for $81\le s\le118$, the score lies in the interval for $c=\left\lfloor s/5\right\rfloor$ and also in the one for $c-1$, since $s\le4c+26$ (for $c\le22$ because $s\le5c+4$, and for $c=23$ because $s\le118$): two values of $c$ are possible, and John could not decide. The score $119$ lies in $[115,122]$ ($c=23$) but not in $[110,118]$ ($c=22$) or $[120,126]$ ($c=24$). So the answer is $119$.`
     },
     "r-ahsme89": {
       kind: "practice", slug: "1989-ahsme-27",

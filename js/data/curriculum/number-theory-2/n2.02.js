@@ -19,11 +19,11 @@ This chapter explains why powers modulo $m$ repeat, how long the repeat is, and 
 - Congruence arithmetic, cycles of powers and units digits (N1.7.1, N1.7.2, N1.7.5).
 - Units, inverses and cancellation modulo $m$ (N2.1.1).
 - The Chinese remainder theorem for coprime moduli (N2.1.3).
-- The division algorithm and gcd (N1.3).`
+- Division with remainder (N1.1) and the gcd (N1.3).`
   },
   sections: {
     "N2.2.1": {
-      body: String.raw`To compute $3^{45}$ modulo $101$, multiplying by $3$ forty-four times works but is slow. Squaring is faster: each squaring doubles the exponent, so six squarings reach $3^{32}$.
+      body: String.raw`To compute $3^{45}$ modulo $101$, multiplying by $3$ forty-four times works but is slow. Squaring is faster: each squaring doubles the exponent, so five squarings reach $3^{32}$.
 
 :::recall | Powers respect congruence (N1.7.1)
 If $a\equiv b\pmod m$, then $a^k\equiv b^k\pmod m$ for every $k\ge1$, and $a^jb^k\equiv$ the product of the reduced factors. So a power may be reduced after every multiplication.
@@ -206,7 +206,7 @@ Repeated squaring computes any power modulo $m$ in about $2\log_2 n$ multiplicat
 - "For every integer $n$, $m$ divides $n^k-n$": Fermat in the form $a^p\equiv a$, prime by prime.
 - "Smallest $n$ with $a^n\equiv1$" or "how many $n$ with $a^n\equiv c$": the order, by testing divisors.
 - Last digits of powers of a base sharing a factor with $10^k$: split into the power of $2$ or $5$ and the unit part.
-- A tower of exponents: reduce the top modulo the period of the level below.
+- A tower of exponents: each exponent is reduced modulo the period of the powers of the number just below it.
 
 ### Where this goes next
 
@@ -422,9 +422,9 @@ For $5\le a<b\le100$ with $b=a+6t$, $t\ge1$: the number of $t$ is $\left\lfloor\
     },
     "c-euler": {
       kind: "checkpoint",
-      q: String.raw`Using the split $100=4\cdot25$, find the remainder when $3^{20}$ is divided by $100$.`,
-      answer: "1",
-      solution: String.raw`Modulo $4$, $3^{20}=\left(3^2\right)^{10}\equiv1$. Modulo $25$, $3^{20}\equiv1$ by {{ref:thm-euler}} with $\varphi(25)=20$. So $3^{20}\equiv1\pmod{100}$. (Directly: $3^5=243\equiv43$, $43^2=1849\equiv49$, $49^2=2401\equiv1$.)`
+      q: String.raw`Find the remainder when $3^{24}$ is divided by $100$.`,
+      answer: "81",
+      solution: String.raw`Modulo $4$, $3^{20}=\left(3^2\right)^{10}\equiv1$. Modulo $25$, $3^{20}\equiv1$ by {{ref:thm-euler}} with $\varphi(25)=20$. So $3^{20}\equiv1\pmod{100}$, and $3^{24}\equiv3^4=81$. (Euler's exponent $40$ alone would not reduce $24$.)`
     },
     "ex-smt22": {
       kind: "example", slug: "2022-smt-general-6",
@@ -437,7 +437,7 @@ __Modulo $25$__: $22$ is a unit, so its exponent may be reduced modulo $20$ ({{r
 
 __Combine__: $\equiv0\pmod4$ and $\equiv6\pmod{25}$ gives $56$ (since $56=2\cdot25+6$ and $4\mid56$). The last two digits are $56$.
 
-Each level of a tower is reduced modulo the period of the level above it, and each period may need its own split.`
+In a tower, each exponent is reduced modulo the period of the powers of the number just below it, and each period may need its own split.`
     },
     "ex-pumac13": {
       kind: "example", slug: "2013-pumac-division-a-number-theory-2",
@@ -622,7 +622,7 @@ So $x$ is any residue modulo $1011$ with $x\equiv0$ or $336\pmod{337}$. In $1\le
 
 If $16\mid n$, every unit has $a_j^n\equiv1$, and the sum is $\equiv527=31\cdot17\equiv0$. If $16\nmid n$, take $u=3$, which has order $16$ modulo $17$ ($3^8\equiv-1$), so $3^n\not\equiv1$. With $a_1=3$ and every other $a_j=1$, the sum is $3^n+526\equiv3^n-1\not\equiv0\pmod{17}$, and the product $3$ is not a multiple of $17$: the number is not divisible by $527$. So $16\mid n$.
 
-The same argument modulo $31$, where $527\equiv0$ again and $3$ has order $30$ ($3^{15}\equiv-1$), forces $30\mid n$. Conversely $n=\operatorname{lcm}(16,30)=240$ works modulo both primes. The answer is $240$.`
+The same argument modulo $31$, where $527\equiv0$ again and $3$ has order $30$ ($3^{15}\equiv-1$, $3^{10}\equiv25$ and $3^6\equiv16$, so no proper divisor of $30$ works), forces $30\mid n$. Conversely $n=\operatorname{lcm}(16,30)=240$ works modulo both primes. The answer is $240$.`
     }
   },
   review: { title: "Review Problems", items: ["r-columbus11", "r-14", "r-77", "r-ord7", "r-lehigh18", "r-pumacb15", "r-pumac09", "r-duke13", "r-umd18", "r-bmt16", "r-bmt13", "r-chmmc14", "r-pumac22"] },

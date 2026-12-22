@@ -12,7 +12,7 @@ All eleven chapters of Number Theory II are written and verified (Batch 23 ended
 |---|---|---|
 | A | **Light finish** of N2.1 to N2.11: difficulty order of the problem lists (§15.4), hints, a diagram for every visual problem, a misconception Checkpoint in every chapter. | Done 2026-12-14 |
 | B | **Supporting material** (§15.1): front matter (Preface, How to Use This Book, Prerequisites with a self-check, Notation and conventions); back matter (the Number Theory II Review, the Glossary, the subject index, and the generated theorem index and sources). | Done 2026-12-14 |
-| C | **In-depth review of N2.10 and N2.11** (owner, 2026-12-14): every solution read for gaps and loose arguments. N2.1 to N2.9 again if there is room. | N2.10 and N2.11 done 2026-12-15; N2.1 to N2.9 next |
+| C | **In-depth review of N2.10 and N2.11** (owner, 2026-12-14): every solution read for gaps and loose arguments. N2.1 to N2.9 again if there is room. | N2.10 and N2.11 done 2026-12-15; N2.1 to N2.9 done 2026-12-22 ([findings](../reviews/N2.1-9-review.md)) |
 
 ## 2. Light finish (Stage A)
 

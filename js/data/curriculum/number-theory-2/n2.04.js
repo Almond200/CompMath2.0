@@ -154,7 +154,7 @@ __Proof.__ Let $g$ be a primitive root, which exists by the primitive root theor
 
 Modulo $13$: one residue of order $1$, one of order $2$, and $2,2,2,4$ of orders $3,4,6,12$. These add to $12$, a first glimpse of {{ref:thm-gauss}} in the next section.
 
-{{item:c-ord13}}
+{{item:c-ord17}}
 
 ### Orders and greatest common divisors
 
@@ -391,11 +391,11 @@ Indeed $2^6=64\equiv1$. Since $1000=6\cdot166+4$, $2^{1000}\equiv2^4=16$.
 
 With $36$ one would reduce $1000$ to $28$ and still have to compute $2^{28}$; the lcm brings the exponent down to $4$.`
     },
-    "c-ord13": {
+    "c-ord17": {
       kind: "checkpoint",
-      q: String.raw`How many residues modulo $13$ have order exactly $4$?`,
-      answer: "2",
-      solution: String.raw`By {{ref:thm-ordcount}}, $\varphi(4)=2$. They are $5$ and $8$: $5^2=25\equiv-1$ and $8^2=64\equiv-1$.`
+      q: String.raw`How many residues modulo $17$ have order exactly $8$?`,
+      answer: "4",
+      solution: String.raw`By {{ref:thm-ordcount}}, $\varphi(8)=4$. They are $2,8,15,9$, the odd powers $2^1,2^3,2^5,2^7$: since $2^4\equiv-1$, the order of $2$ is $8$.`
     },
     "ex-pumac13g": {
       kind: "example", slug: "2013-pumac-division-a-number-theory-4",
@@ -488,10 +488,10 @@ which has $6\cdot4\cdot2\cdot2\cdot2\cdot2=384$ divisors.`
     },
     "c-units": {
       kind: "checkpoint",
-      q: String.raw`Which statement is true for the units modulo $60$?`,
-      choices: [String.raw`$a^{16}\equiv1$ for every unit, and some unit has order $16$`, String.raw`$a^4\equiv1$ for every unit`, String.raw`$a^2\equiv1$ for every unit`, String.raw`$a^8\equiv1$ for every unit, but not $a^4$`],
+      q: String.raw`There are $\varphi(84)=24$ units modulo $84$. Which statement about them is true?`,
+      choices: [String.raw`$a^{24}\equiv1$ for every unit, and some unit has order $24$`, String.raw`$a^6\equiv1$ for every unit`, String.raw`$a^2\equiv1$ for every unit`, String.raw`$a^{12}\equiv1$ for every unit, but not $a^6$`],
       answer: "B",
-      solution: String.raw`{{ref:thm-lcmexp}} gives $a^4\equiv1$, and $7$ has order exactly $4$, so (C) and (D) fail. (A) fails because no unit has order $16$: the count of units is not the order of any one of them.`
+      solution: String.raw`$84=4\cdot3\cdot7$, so {{ref:thm-lcmexp}} gives the exponent $\operatorname{lcm}(2,2,6)=6$, and (D) fails. Every order divides $6$, so (A) fails: the count of units is not the order of any one of them. And $5$ has order $6$ already modulo $7$, so (C) fails.`
     },
     "ex-smt11": {
       kind: "example", slug: "2011-smt-general-5",
@@ -652,7 +652,7 @@ As a function of $n$, $h(n)=\sum_{d\mid n}\varphi(d)\frac nd$ is multiplicative:
 
 __$2$ has order $100$.__ It divides $\varphi(125)=100$; $2^{10}=1024\equiv24$, $2^{20}\equiv576\equiv76$, $2^{40}\equiv76^2\equiv26$, $2^{50}\equiv26\cdot24=624\equiv-1$. So the order divides neither $50$ nor $20$, and it is $100$. Hence the units are $2^t$, $0\le t\le99$.
 
-__Counting.__ For fixed $b$, $\left(2^t\right)^b\equiv1$ exactly when $100\mid tb$, that is, when $\frac{100}{\gcd(b,100)}\mid t$: $\gcd(b,100)$ values of $t$. So the answer is $\sum_{b=1}^{100}\gcd(b,100)$. Sorting $b$ by $g=\gcd(b,100)$ as in {{ref:thm-gauss}}, $g$ occurs $\varphi\left(\frac{100}g\right)$ times, so the sum is $\sum_{g\mid100}g\,\varphi\left(\frac{100}g\right)$. This splits over $4\cdot25$: $4+2\cdot2=8$ and $25+2\cdot20=65$ (the formula of the previous Challenge), and $8\cdot65=520$.`
+__Counting.__ For fixed $b$, $\left(2^t\right)^b\equiv1$ exactly when $100\mid tb$, that is, when $\frac{100}{\gcd(b,100)}\mid t$: $\gcd(b,100)$ values of $t$. So the answer is $\sum_{b=1}^{100}\gcd(b,100)$. Sorting $b$ by $g=\gcd(b,100)$ as in {{ref:thm-gauss}}, $g$ occurs $\varphi\left(\frac{100}g\right)$ times, so the sum is $\sum_{g\mid100}g\,\varphi\left(\frac{100}g\right)$. This splits over $4\cdot25$: $4+2\cdot2=8$ and $25+2\cdot20=65$ (a prime power $q^e$ gives $q^e$ from $g=q^e$ and $q^e-q^{e-1}$ from each of the $e$ smaller $g$), and $8\cdot65=520$.`
     }
   },
   review: { title: "Review Problems", items: ["r-phi1000", "r-sigma360", "r-80", "r-ord10", "r-sumunits100", "r-inv24", "r-half", "r-hmmt23", "r-hmmt21", "r-lehigh21", "r-amc23"] },

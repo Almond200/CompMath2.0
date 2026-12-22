@@ -56,7 +56,7 @@ V["open-sq"] = sum(1 for n in range(1, 11) if r2(n))
 assert [n for n in range(1, 11) if r2(n)] == [1, 2, 4, 5, 8, 9, 10]
 assert 7 ** 2 - 3 ** 2 == 4 * 10 and (1 * 1 + 2 * 2) * (2 * 2 + 3 * 3) == 65 == 4 ** 2 + 7 ** 2 == 8 ** 2 + 1 ** 2
 V["c-2022"] = "A"; assert [n for n in (2022, 2023, 2024, 2025) if n % 4 == 2] == [2022]
-V["c-65"] = sum(1 for x in range(1, 9) if issq(65 - x * x) and 65 - x * x > 0)
+V["c-85"] = sum(1 for x in range(1, 10) if issq(85 - x * x) and 85 - x * x > 0)
 V["c-r2"] = r2(325)
 V["c-ppt"] = next(m + n for m in range(2, 10) for n in range(1, m) if sorted((m * m - n * n, 2 * m * n)) == [20, 21] and m * m + n * n == 29)
 V["c-bound"] = sum(1 for x in range(-5, 6) for y in range(-4, 5) if x * x + 2 * y * y == 18)

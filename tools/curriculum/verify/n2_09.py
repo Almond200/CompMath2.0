@@ -169,7 +169,7 @@ assert val([0, 1, 2, 2]) == Fr(5, 7) and [val(c) for c in ([0, 1, 7, 5], [0, 1, 
 V["p-utah14"] = "E"; LETTER["2014-utah-state-math-contest-junior-6"] = ("E", None)
 V["p-conv157"] = min(x for x in range(1, 200) if (157 * x - 1) % 68 == 0)
 V["p-endings"] = len([e for n in range(0, 6) for e in all_expansions(Fr(7, 3), n)])
-pq = convergents(cf_sqrt(2, 6)); assert pq[:4] == [(1, 1), (3, 2), (7, 5), (17, 12)]; V["c-next"] = sp.Rational(*pq[4])
+pq = convergents(cf_sqrt(2, 8)); assert pq[:6] == [(1, 1), (3, 2), (7, 5), (17, 12), (41, 29), (99, 70)]; V["c-next"] = sp.Rational(*pq[6])
 assert cf_sqrt(10, 6) == [3] + [6] * 5; V["ex-utah14s"] = "B"; LETTER["2014-utah-state-math-contest-senior-9"] = ("B", None)
 y = sp.symbols("y", positive=True)
 sols = [r for r in sp.solve(sp.Eq(y, 3 + 1 / (4 + 1 / y)), y) if r > 3]; assert len(sols) == 1
@@ -187,12 +187,12 @@ def pell(D, k=1, sign=1):                    # k-th smallest positive solution, 
         X2 = D * Y * Y + sign
         if issq(X2): out.append((math.isqrt(X2), Y))
         if len(out) == k: return out[-1]
-V["c-pell6"] = pell(6)[0]
+V["c-pell12"] = pell(12)[0]; assert cf_sqrt(12, 5) == [3, 2, 6, 2, 6] and pell(5) == (9, 4) and pell(6) == (5, 2)
 V["ex-pell7"] = pell(7, 2)[0]; assert pell(7, 3) == (2024, 765)
 V["ex-pell13"] = next(Y for Y in range(1, 10 ** 4) if issq(13 * Y * Y + 1)); assert pell(13, 1, -1) == (18, 5)
-V["p-pell5"] = pell(5)[0]; V["p-pell11"] = pell(11)[0]; V["p-pell14"] = pell(14)[0]
+V["p-pell10"] = pell(10)[0]; V["p-pell11"] = pell(11)[0]; V["p-pell14"] = pell(14)[0]
 tri = [n for n in range(1, 2 * 10 ** 6) if issq(n * (n + 1) // 2)]
-V["c-tri"] = (577 - 1) // 2; assert V["c-tri"] in tri and 288 * 289 // 2 == 204 ** 2
+V["c-tri"] = tri[5]; assert 2 * tri[5] + 1 == 19601 and 9800 * 9801 // 2 == 6930 ** 2
 assert tri[:5] == [1, 8, 49, 288, 1681]
 ts = [n * (n + 1) // 2 for n in tri]
 V["ex-amc22"] = sum(map(int, str(ts[3]))); LETTER["2022-amc-12a-16"] = ("D", 18)

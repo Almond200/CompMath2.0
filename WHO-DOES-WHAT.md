@@ -17,7 +17,6 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
-| Claude | Number Theory II, full review of N2.1 to N2.9 (owner, 2026-12-22), after the final audit of the Volume I plans (done, [findings](curriculum/FLOW-REVIEW.md#cr-17--final-audit-of-volume-i-before-it-is-written-2026-12-22)) | `claude/kind-darwin-0pdd21` | 2026-12-22 | In progress |
 | Claude | App interface requests from the owner: buttons, the textbook chapter sidebar, Reset textbook | `claude/channel-1` | 2026-12-12 | Taken up as the owner asks; nothing open. The latest merged in PR #586. |
 
 **Not started:** Volume I (Geometry I, Algebra I, Number Theory I, Combinatorics & Probability I). Nobody is working on it; each book will be its own task, in the order G1, A1, N1, C1, once the owner starts them (owner, 2026-12-20). The four third volumes are written and wait for the owner's review.
@@ -26,6 +25,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | Final audit of the Volume I plans ([findings](curriculum/FLOW-REVIEW.md#cr-17--final-audit-of-volume-i-before-it-is-written-2026-12-22)); the five-minute limit on checks; full review of N2.1 to N2.9 ([findings](curriculum/reviews/N2.1-9-review.md)) | [#625](https://github.com/Almond200/CompMath2.0/pull/625), [#626](https://github.com/Almond200/CompMath2.0/pull/626), [#627](https://github.com/Almond200/CompMath2.0/pull/627) | 2026-12-22 |
 | Claude | Records and rules brought up to date with the rules of 2026-12-22 (owner, 2026-12-22: "check if there are any loose ends in documentation and rules that haven't been updated") | [#624](https://github.com/Almond200/CompMath2.0/pull/624) | 2026-12-22 |
 | Claude | Loose ends before Volume I: review of the N3 and A3 front and back matter, two CMIMC keys, the C3 records; then the new merge and check rules | [#622](https://github.com/Almond200/CompMath2.0/pull/622), [#623](https://github.com/Almond200/CompMath2.0/pull/623) ([findings](curriculum/reviews/N3-A3-matter-review.md)) | 2026-12-22 |
 | Claude | Algebra III: A3.9, A3.10, front and back matter, the Algebra III Review and the read-through of the book, then the review of the four third volumes as a set ([log](curriculum/reviews/Volume-III-review.md)) | [#621](https://github.com/Almond200/CompMath2.0/pull/621) | 2026-12-22 |

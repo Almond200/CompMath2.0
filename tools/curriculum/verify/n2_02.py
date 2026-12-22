@@ -88,7 +88,7 @@ V["p-pumac21"] = (2 ** (3 ** 5) + 3 ** (5 ** 2) + 5 ** (2 ** 3)) % 30
 V["p-cmimc16"] = sum(1 for a in range(0, 101) for b in range(a + 1, 101) if (2 ** b - 2 ** a) % 2016 == 0)
 
 # ---- N2.2.5 ----
-V["c-euler"] = pow(3, 20, 100)
+V["c-euler"] = pow(3, 24, 100); assert pow(3, 20, 100) == 1 and order(3, 31) == 30
 N = pow(2022, 2022)
 assert pow(2022, N, 100) == 56                                                                       # ex-smt22 (N has 6680 digits; pow handles it)
 assert min(n for n in range(1, 1000) if pow(2013, n, 1000) == 1) == 100                              # ex-pumac13
