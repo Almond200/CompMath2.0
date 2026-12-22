@@ -80,11 +80,11 @@ Vieta's formulas give the __symmetric__ functions of the roots: those unchanged 
 
 {{item:p-smt11}}
 
-{{item:p-hmmt03}}
-
 {{item:p-amc19}}
 
-{{item:p-amc24}}` },
+{{item:p-amc24}}
+
+{{item:p-hmmt03}}` },
     "A3.3.2": { body: String.raw`A root $r$ of $P$ has __multiplicity__ $m$ if $(x-r)^m$ divides $P$ but $(x-r)^{m+1}$ does not. Repeated roots are where the number of distinct roots changes as a parameter moves, and the parity of the multiplicity decides what the graph does at a real root.
 
 :::theorem thm-parity | Crossing and touching | odd and even multiplicity
@@ -167,9 +167,9 @@ __A spare measurement.__ Three values determine a polynomial of degree at most t
 
 {{item:p-amc14}}
 
-{{item:p-lehigh08}}
+{{item:p-bmt18}}
 
-{{item:p-bmt18}}` },
+{{item:p-lehigh08}}` },
     "A3.3.4": { body: String.raw`Polynomials can be reduced modulo a polynomial just as integers are reduced modulo an integer: $A\equiv B\pmod D$ means $D$ divides $A-B$. Every $A$ is congruent to exactly one remainder of degree less than $\deg D$.
 
 :::theorem thm-rem | Remainders from roots | remainder theorem, general form
@@ -211,11 +211,11 @@ Subtract two proposed answers in the last example. The difference must have a do
 
 {{item:p-smt20}}
 
+{{item:p-pumac08}}
+
 {{item:p-amc22a}}
 
-{{item:p-amc17}}
-
-{{item:p-pumac08}}` },
+{{item:p-amc17}}` },
     "A3.3.5": { body: String.raw`An identity between polynomials, true for all $x$, can be used in three ways: plug in well-chosen values, compare degrees and leading coefficients, or compare all coefficients. Behind all three is one fact.
 
 :::theorem thm-zero | Polynomials with too many roots | identity principle
@@ -292,11 +292,11 @@ The contest question below permits complex square roots. The argument using an o
 
 ### Practice
 
-{{item:p-hmmt08}}
+{{item:p-umd97}}
 
 {{item:p-duke17}}
 
-{{item:p-umd97}}
+{{item:p-hmmt08}}
 
 {{item:p-aime05}}` },
     "A3.3.7": { body: String.raw`__Optional.__ This section is a second pass on Sections A3.3.2 and A3.3.6. Nothing later in this book depends on it.
@@ -530,7 +530,7 @@ Seven unknowns and three equations look underdetermined; the polynomial structur
       slug: "2018-bmt-algebra-3",
       answer: "4",
       prompt: "Enter the degree.",
-      solution: String.raw`Five values determine a unique polynomial of degree at most $4$ ({{ref:thm-interp}}), so the question is whether that polynomial has degree less than $4$. The $x^4$ coefficient of the interpolating polynomial is $\sum_iy_i/\prod_{j\ne i}(x_i-x_j)$: with nodes $-2,-1,1,2,3$ and values $3,-3,-3,6,5$ this is $\tfrac3{60}+\tfrac{-3}{-24}+\tfrac{-3}{12}+\tfrac6{-12}+\tfrac5{60}=\tfrac1{20}+\tfrac18-\tfrac14-\tfrac12+\tfrac1{12}=-\tfrac{59}{120}\ne0$. So the least degree is $4$.`,
+      solution: String.raw`Five values determine a unique polynomial of degree at most $4$ ({{ref:thm-interp}}), so the question is whether that polynomial has degree less than $4$. The $x^4$ coefficient of the interpolating polynomial is $\sum_iy_i/\prod_{j\ne i}(x_i-x_j)$: with nodes $-2,-1,1,2,3$ and values $3,-3,-3,6,5$ this is $\tfrac3{60}+\tfrac{-3}{-24}+\tfrac{-3}{12}+\tfrac6{-12}+\tfrac5{40}=\tfrac1{20}+\tfrac18-\tfrac14-\tfrac12+\tfrac18=-\tfrac9{20}\ne0$. So the least degree is $4$.`,
     },
     "ex-amc21b": {
       kind: "example",
@@ -703,7 +703,9 @@ A monic integer quartic $f$ with $f(\alpha)=0$ differs from $x^4-40x^2+36$ by a 
 
 __The middle exponent.__ For $x$ in $(-1,0)$, $\lvert x\rvert^{13}<\lvert x\rvert^{11}$, so $2018x^{11}$ is the more negative term; the polynomials with $x^{11}$ reach $0$ closer to $0$. Compare (A) with (B) by evaluating (B) at the root $r$ of (A):
 $$r^{17}+2018r^{11}+1=r^{17}-r^{19}=r^{17}(1-r^2)<0.$$
-(B) is negative at $r$ and positive at $0$, so its root lies in $(r,0)$: it is greater. The same evaluation shows (B) beats (D).
+(B) is negative at $r$ and positive at $0$, so its root lies in $(r,0)$: it is greater. Evaluating (B) at the root $s$ of (D) gives $2018(s^{11}-s^{13})<0$ in the same way, so (B) beats (D), and (A) beats (C) likewise.
+
+__The linear choice.__ At $x=-0.9$, (B) is already negative: $2018\cdot0.9^{11}>600$. So its root is greater than $-0.9$, and it beats (E).
 
 So the answer is (B).`,
     },
@@ -791,8 +793,7 @@ So the answer is (B).`,
       slug: "1976-ahsme-25",
       answer: "D",
       prompt: "Enter the letter of your choice.",
-      solution: String.raw`$u_n$ is a cubic in $n$, so its third differences are the constant $3!\cdot1=6
-e0$ and its fourth differences are $0$ ({{ref:thm-diff}}): choice (D).`,
+      solution: String.raw`$u_n$ is a cubic in $n$, so its third differences are the constant $3!\cdot1=6\ne0$ and its fourth differences are $0$ ({{ref:thm-diff}}): choice (D).`,
     },
     "r-smt19": {
       kind: "practice",

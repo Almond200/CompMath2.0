@@ -389,4 +389,12 @@ assert close(dist(A,P),100/13)
 draw('aime','The tangents at $B$ and $C$','The line from $A$ to the tangent point $D$ is the symmedian. It crosses $BC$ at $K$.',
      dict(A=A,B=B,C=C,D=T,P=P,K=K),'ABCA','AD','','BD CD',[(O,R,'given')])
 
+# == Figures added in the volume review (2026-12-22) ==
+# The orthic triangle of 13, 14, 15 (e-perimeter)
+Ao,Bo,Co=(5,12),(0,0),(14,0)
+Do,Eo,Fo=foot(Ao,Bo,Co),foot(Bo,Ao,Co),foot(Co,Ao,Bo)
+assert close(dist(Do,Eo)+dist(Eo,Fo)+dist(Fo,Do),1344/65)
+gallery.draw('perimeter','The orthic triangle of the 13, 14, 15 triangle','$D$, $E$, $F$ are the feet of the altitudes of the triangle with sides $13$, $14$, $15$. The perimeter of $DEF$ is $\\frac{1344}{65}$.',
+     dict(A=Ao,B=Bo,C=Co,D=Do,E=Eo,F=Fo),'ABCA','DEFD','','AD BE CF',width=330,prefs={'D':-90})
+
 gallery.write()

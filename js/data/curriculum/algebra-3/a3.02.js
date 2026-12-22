@@ -49,13 +49,13 @@ In {{ref:e-aime83}} the problem allowed complex numbers, and the answer $4$ came
 
 ### Practice
 
-{{item:p-aime08}}
-
-{{item:p-hmmt04}}
+{{item:p-smt21}}
 
 {{item:p-cmimc21}}
 
-{{item:p-smt21}}
+{{item:p-hmmt04}}
+
+{{item:p-aime08}}
 
 {{item:p-count}}`
     },
@@ -115,10 +115,10 @@ A cyclic system usually changes one letter at a time. Subtracting two of its equ
 In Chapter A3.1 the numbers $2^x$ and $2^{-x}$ were one variable on a curve. In a system, $2^x$ and $2^y$ are two independent positive numbers, and the useful combinations are again their sum and product. The question is which pairs (sum, product) can occur.
 
 :::theorem posimage | Positive pairs from a sum and a product | positive image of the sum and product
-Real numbers $p,q>0$ with $p+q=s$ and $pq=\pi$ exist exactly when $s>0$, $\pi>0$ and $s^2\ge4\pi$; then $\{p,q\}$ is determined, and $p=q$ exactly when $s^2=4\pi$. If $b>0$ and $b\ne1$, each such pair gives exactly one pair $(x,y)$ with $b^x=p$ and $b^y=q$.
+Real numbers $p,q>0$ with $p+q=s$ and $pq=m$ exist exactly when $s>0$, $m>0$ and $s^2\ge4m$; then $\{p,q\}$ is determined, and $p=q$ exactly when $s^2=4m$. If $b>0$ and $b\ne1$, each such pair gives exactly one pair $(x,y)$ with $b^x=p$ and $b^y=q$.
 :::
 
-__Proof.__ By {{ref:triples}}, $p$ and $q$ are the roots of $t^2-st+\pi$, which are real exactly when $s^2\ge4\pi$. Two real numbers are both positive exactly when their product and sum are positive. The last statement holds because $x\mapsto b^x$ is a one-to-one correspondence between the reals and the positive reals when $b>0$ and $b\ne1$ (A2.2.6). For $b=1$ the map collapses: $1^x=1$ for every $x$.
+__Proof.__ By {{ref:triples}}, $p$ and $q$ are the roots of $t^2-st+m$, which are real exactly when $s^2\ge4m$. Two real numbers are both positive exactly when their product and sum are positive. The last statement holds because $x\mapsto b^x$ is a one-to-one correspondence between the reals and the positive reals when $b>0$ and $b\ne1$ (A2.2.6). For $b=1$ the map collapses: $1^x=1$ for every $x$.
 
 {{item:e-exp}}
 
@@ -159,7 +159,7 @@ where $P$ and $Q$ are polynomials in $x$. Using the first equation to replace $y
 
 :::theorem resultant | Eliminating a variable with a quadratic | reduced resultant
 Let $y_1$, $y_2$ be the roots of $y^2+Py+Q$ for a fixed value of $x$, and put
-$$R=V^2-P\,UV+Q\,U^2=(Uy_1+V)(Uy_2+V).$$
+$$\begin{aligned}R&=V^2-P\,UV+Q\,U^2\\&=(Uy_1+V)(Uy_2+V).\end{aligned}$$
 1. $R=0$ exactly when the two equations have a common (possibly complex) root $y$.
 2. If $R=0$ and $U\ne0$, the common root is $y=-\frac VU$, and it is the only one; when $x$ and the coefficients are real, it is real.
 3. If $U=V=0$, every root of the quadratic is common: one or two values of $y$. If $U=0$ and $V\ne0$, there is no common root.
@@ -167,7 +167,7 @@ $$R=V^2-P\,UV+Q\,U^2=(Uy_1+V)(Uy_2+V).$$
 
 __Proof.__ Vieta's formulas give $y_1+y_2=-P$ and $y_1y_2=Q$, so the product $(Uy_1+V)(Uy_2+V)=U^2Q-UVP+V^2$. A product is $0$ exactly when a factor is, which is part 1. If $U\ne0$, the only number with $Uy+V=0$ is $-\frac VU$, which is real when $U$ and $V$ are. Part 3 is read off the reduced equation $Uy+V=0$.
 
-The polynomial $R$ in $x$ is the __eliminant__. It catches every $x$ at which the curves meet, but it does not say how many points lie above each root: that is part 2 or part 3, and the cases must be checked one by one. The specification's test case shows what goes wrong otherwise.
+The polynomial $R$ in $x$ is the __eliminant__. It catches every $x$ at which the curves meet, but it does not say how many points lie above each root: that is part 2 or part 3, and the cases must be checked one by one. The next Example shows what goes wrong otherwise.
 
 {{item:e-stress}}
 
@@ -216,7 +216,7 @@ An eliminant can also vanish identically. Then the two equations share a whole c
 
 - __Symmetric systems.__ The elementary symmetric values determine a triple up to order; counting ordered solutions needs the multiplicities, and realness needs the roots themselves ({{ref:triples}}).
 - __Cyclic sums.__ The two cyclic sums are the roots of a quadratic whose coefficients are symmetric; their difference is $-(x-y)(y-z)(z-x)$, so they coincide exactly when two letters are equal ({{ref:cyclic}}).
-- __Positive variables.__ A sum and product come from two positive numbers exactly when both are positive and $s^2\ge4\pi$ ({{ref:posimage}}); a base $b\ne1$ then gives unique exponents.
+- __Positive variables.__ A sum $s$ and a product $m$ come from two positive numbers exactly when both are positive and $s^2\ge4m$ ({{ref:posimage}}); a base $b\ne1$ then gives unique exponents.
 - __Elimination.__ The reduced resultant $V^2-PUV+QU^2$ detects every common root; the points above each root of the eliminant are counted separately, with $U=V=0$ as the exceptional case ({{ref:resultant}}).
 - __Targets.__ Eliminating toward the requested quantity gives its candidates directly; each must lift to a solution, and an eliminant that vanishes identically means a shared curve.
 
@@ -316,7 +316,7 @@ Complex numbers are allowed, so both cases occur. The sum is $548+612=\boxed{116
       slug: "2021-smt-algebra-4",
       answer: "7",
       solution: String.raw`With $s=x+y$ and $p=xy$, the first equation gives $p=\frac{s^2-31}2$. The second is $s^3-3ps=154$, so $s^3-\frac32s\left(s^2-31\right)=154$, that is
-$$\begin{aligned}0&=s^3-93s+308\\&=(s-7)\left(s^2+7s-44\right)=(s-7)(s-4)(s+11).\end{aligned}$$
+$$\begin{aligned}0&=s^3-93s+308\\&=(s-7)\left(s^2+7s-44\right)\\&=(s-7)(s-4)(s+11).\end{aligned}$$
 Each value of $s$ gives a pair of complex numbers $x$, $y$ (the roots of $t^2-st+p$), and the question allows complex $x$ and $y$, so all three values occur. The largest is $\boxed7$. By the realness test of {{ref:triples}}, the pairs with $s=7$ ($p=9$) and $s=4$ ($p=-\frac{15}2$) are real and the pair with $s=-11$ ($p=45$) is not, so the answer would be the same for real $x$ and $y$.`
     },
     "p-count": {
@@ -660,7 +660,7 @@ __Factor.__ The right side vanishes at $x=-2$ and $x=-3$, and it equals $(x+2)^3
       kind: "practice",
       slug: "2025-hmmt-november-general-9",
       answer: "1/91",
-      hints: [String.raw`After multiplying the first equation by $a$, which terms depend only on $a$, and which are the same in all three equations?`],
+      hints: [String.raw`Can the first equation be written so that $b$ and $c$ appear only in expressions that treat all three letters alike?`],
       solution: String.raw`__One cubic for all three.__ Let $S=a+b+c$ and $P=abc$. The first left side is $100a^2+10a(b+c)+bc=90a^2+10aS+\frac Pa$. Multiplying the equation by $a$,
 $$90a^3+(10S-1)a^2+P-1=0.$$
 The other two equations give the same cubic in $b$ and in $c$. Since $a$, $b$, $c$ are distinct, they are its three roots.
@@ -671,7 +671,7 @@ __Vieta.__ The sum of the roots is $S=-\frac{10S-1}{90}$, so $S=\frac1{100}$. Th
       kind: "practice",
       slug: "2024-umd-hsmc-part-i-23",
       answer: "D",
-      hints: [String.raw`Subtract the equations. What is left, and what does it say about $y-x$ and $x+y-1$?`],
+      hints: [String.raw`Which condition must $x$ and $y$ satisfy by themselves, whatever $z$ is?`],
       solution: String.raw`__Subtract.__ Subtracting the first equation from the second, $(y-x)(x+y-1)=n-m=:d\ge0$, and $z$ is then determined by either equation. If $d=0$ there are infinitely many triples, so $d\ge1$.
 
 __Factor pairs.__ Write $A=y-x$ and $B=x+y-1$. Then $A+B=2y-1$ is odd, so $A$ and $B$ have opposite parity, and each ordered factorization $AB=d$ with opposite parities gives one integer triple. If $d=2^ko$ with $o$ odd, the even factor must carry all of $2^k$ (so $k\ge1$), and there are $\tau(o)$ choices for the odd factor, $2$ for which of $A$, $B$ is odd, and $2$ for the signs: $4\tau(o)$ triples.
@@ -682,7 +682,7 @@ __Exactly four.__ So $\tau(o)=1$: $d$ is $2,4,8,16$ or $32$. The pairs with $0<m
       kind: "practice",
       slug: "2017-cmimc-algebra-7",
       answer: "13",
-      hints: [String.raw`Let $S=a+b+c$. How is $\frac{a^2}{b+c}$ related to $\frac a{b+c}$?`],
+      hints: [String.raw`If $a+b+c$ were known, what would each equation say about the next one?`],
       solution: String.raw`__The sum.__ Let $S=a+b+c$. Since $a^2=a\left(S-(b+c)\right)$, $\frac{a^2}{b+c}=S\cdot\frac a{b+c}-a$. Summing, $32=9S-S$, so $S=4$. In the same way $\frac{a^3}{b+c}=S\frac{a^2}{b+c}-a^2$, so $122=4\cdot32-\left(a^2+b^2+c^2\right)$, giving $a^2+b^2+c^2=6$ and $e_2=\frac{16-6}2=5$.
 
 __The product.__ Now $\frac a{4-a}=\frac4{4-a}-1$, so the first equation says $\sum\frac1{4-a}=3$. Over a common denominator,
@@ -693,7 +693,7 @@ So $20-e_3=7$ and $abc=\boxed{13}$.`
       kind: "practice",
       slug: "2023-smt-algebra-9",
       answer: "5",
-      hints: [String.raw`The second equation is about $x^3+y^3+z^3$ and $xyz$. Which factorization does that suggest?`],
+      hints: [String.raw`What does the second equation say once the denominators are cleared?`],
       solution: String.raw`__The sum is zero.__ Clearing denominators, the second equation is $x^3+y^3+z^3=3xyz$, that is $(x+y+z)\left(x^2+y^2+z^2-xy-yz-zx\right)=0$. The second factor is half the left side of the first equation, so it equals $12yz\ne0$. Hence $x+y+z=0$.
 
 __The ratio.__ Then $x^2+y^2+z^2=-2e_2$, so the first equation says $2\left(-2e_2-e_2\right)=24yz$, that is $e_2=-4yz$. But $e_2=x(y+z)+yz=-x^2+yz$. So $-x^2+yz=-4yz$, $x^2=5yz$, and $\frac{x^2}{yz}=\boxed5$.`
@@ -702,7 +702,7 @@ __The ratio.__ Then $x^2+y^2+z^2=-2e_2$, so the first equation says $2\left(-2e_
       kind: "practice",
       slug: "2012-smt-algebra-8",
       answer: "2,cbrt(1/2)",
-      hints: [String.raw`The two left sides are the two cyclic sums. What do their sum and product say about $e_1$ and $e_2$?`],
+      hints: [String.raw`Which symmetric quantities do the three equations determine?`],
       solution: String.raw`__Two equations in $e_1$, $e_2$.__ Here $A=-1$, $B=5$, $e_3=-2$. By {{ref:cyclic}}, $A+B=4=e_1e_2+6$, so $e_1e_2=-2$, and
 $$\begin{aligned}AB=-5&=e_2^3-2e_1^3-6e_1e_2e_3+36\\&=e_2^3-2e_1^3+12.\end{aligned}$$
 With $e_2=-\frac2{e_1}$ and $w=e_1^3$: $-\frac8w-2w=-17$, so $2w^2-17w+8=0$ and $w=8$ or $w=\frac12$.
@@ -713,7 +713,7 @@ __Both lift.__ For either value the numbers are the roots of $t^3-e_1t^2+e_2t+2$
       kind: "practice",
       slug: "2015-aime-ii-14",
       answer: "89",
-      hints: [String.raw`Both equations are $(xy)^3$ or $(xy)^4$ times a symmetric expression. Which ratio removes most of them?`],
+      hints: [String.raw`Which two quantities are enough to write both equations and the target?`],
       solution: String.raw`__Symmetric form.__ With $s=x+y$ and $p=xy$, the equations are $p^4s=810$ and $p^3\left(x^3+y^3\right)=p^3\left(s^3-3ps\right)=945$. The target is $2\left(s^3-3ps\right)+p^3$.
 
 __Direction first.__ Dividing, $\frac{ps}{s^3-3ps}=\frac67$, so $25ps=6s^3$ and $p=\frac{6s^2}{25}$ ($s\ne0$). Then $p^4s=\frac{6^4s^9}{25^4}=810$ gives $s^9=\frac{5^9}{2^3}$, so $s=\frac5{\sqrt[3]2}$ and $p=3\sqrt[3]2$. These are real with $s^2\ge4p$, so real $x$ and $y$ exist.

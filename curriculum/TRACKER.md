@@ -68,7 +68,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Algebra III — Advanced Algebraic Problem Solving
 
-[Volume file](books/algebra-3/README.md) · 10 chapters · 57 concept sections
+[Volume file](books/algebra-3/README.md) · 10 chapters · 57 concept sections · **Rewritten by Claude from 2026-12-20: all ten chapters, the front and back matter and the Algebra III Review ([packet](packets/A3-review.md)) written; every chapter read through (2026-12-22, [findings](reviews/A3-review.md)). Preview only.** **Reviewed with the other third volumes (2026-12-22, [log](reviews/Volume-III-review.md)).**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
@@ -79,9 +79,9 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 | [A3.5](books/algebra-3/A3.05-functional-equations-iteration-and-hidden-symmetry.md) | Functional Equations, Iteration and Hidden Symmetry | Proposed | 5 | S4 | [Packet](packets/A3.5.md) · Rewritten by Claude (2026-12-22) and checked in preview. |
 | [A3.6](books/algebra-3/A3.06-advanced-recurrences-and-discrete-dynamics.md) | Advanced Recurrences and Discrete Dynamics | Proposed | 6 | S4 | [Packet](packets/A3.6.md) · Rewritten by Claude (2026-12-22) and checked in preview. |
 | [A3.7](books/algebra-3/A3.07-advanced-summation-products-and-series.md) | Advanced Summation, Products and Series | Proposed | 6 | S4 | [Packet](packets/A3.7.md) · Rewritten by Claude (2026-12-22) and checked in preview. |
-| [A3.8](books/algebra-3/A3.08-advanced-trigonometric-algebra.md) | Advanced Trigonometric Algebra | Proposed | 5 | S4 | [Packet](packets/A3.8.md) · Rewritten by Claude (2026-12-22); chapter checks pass, not yet checked in preview. |
-| [A3.9](books/algebra-3/A3.09-advanced-complex-numbers-and-roots-of-unity.md) | Advanced Complex Numbers and Roots of Unity | Proposed | 5 | S4 | [Packet](packets/A3.9.md) · Written and checked in preview. |
-| [A3.10](books/algebra-3/A3.10-algebraic-synthesis-late-aime-and-beyond.md) | Algebraic Synthesis: Late AIME and Beyond | Proposed | 5 | S4 | [Packet](packets/A3.10.md) · Written and checked in preview. |
+| [A3.8](books/algebra-3/A3.08-advanced-trigonometric-algebra.md) | Advanced Trigonometric Algebra | Proposed | 5 | S4 | [Packet](packets/A3.8.md) · Rewritten by Claude (2026-12-22) and checked in preview. |
+| [A3.9](books/algebra-3/A3.09-advanced-complex-numbers-and-roots-of-unity.md) | Advanced Complex Numbers and Roots of Unity | Proposed | 5 | S4 | [Packet](packets/A3.9.md) · Rewritten by Claude (2026-12-22) and checked in preview. |
+| [A3.10](books/algebra-3/A3.10-algebraic-synthesis-late-aime-and-beyond.md) | Algebraic Synthesis: Late AIME and Beyond | Proposed | 5 | S4 | [Packet](packets/A3.10.md) · Rewritten by Claude (2026-12-22) and checked in preview. |
 
 ## Geometry I — Euclidean Foundations and Visual Reasoning
 
@@ -122,7 +122,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Geometry III — Advanced Geometric Problem Solving
 
-[Volume file](books/geometry-3/README.md) · 12 chapters · 81 concept sections · **All 12 chapters written (2026-12-19), with front and back matter and the Geometry III Review ([packet](packets/G3-review.md), 24 problems). Batch 24 ([plan](batches/B24-geometry-iii-constructions.md)); the accuracy review of every chapter is done (2026-12-19: hints cut back to §14, 32 phone displays reset, no key changed). Preview only.**
+[Volume file](books/geometry-3/README.md) · 12 chapters · 81 concept sections · **All 12 chapters written (2026-12-19), with front and back matter and the Geometry III Review ([packet](packets/G3-review.md), 24 problems). Batch 24 ([plan](batches/B24-geometry-iii-constructions.md)); the accuracy review of every chapter is done (2026-12-19: hints cut back to §14, 32 phone displays reset, no key changed). Preview only.** **Reviewed with the other third volumes (2026-12-22, [log](reviews/Volume-III-review.md)).**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
@@ -175,7 +175,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Number Theory III — Advanced Number-Theoretic Problem Solving
 
-[Volume file](books/number-theory-3/README.md) · 9 chapters · 50 concept sections · **Being written by Claude from 2026-12-19 (Batch 26, [plan](batches/B26-number-theory-iii.md)): N3.1 to N3.9 written (all nine chapters). Preview only.**
+[Volume file](books/number-theory-3/README.md) · 9 chapters · 50 concept sections · **Being written by Claude from 2026-12-19 (Batch 26, [plan](batches/B26-number-theory-iii.md)): N3.1 to N3.9 written (all nine chapters); front and back matter and the Number Theory III Review written (2026-12-20, [packet](packets/N3-review.md)). Every chapter reviewed (N3.1 to N3.6 on 2026-12-21, N3.7 to N3.9 on 2026-12-22). Preview only.** **Reviewed with the other third volumes (2026-12-22, [log](reviews/Volume-III-review.md)).**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
@@ -185,9 +185,9 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 | [N3.4](books/number-theory-3/N3.04-arithmetic-functions-divisor-sums-and-multiplicative-structure.md) | Arithmetic Functions, Divisor Sums and Multiplicative Structure | Proposed | 5 | S4 | [Packet](packets/N3.4.md) · Written and checked in preview (2026-12-20); 1 second-pass extension; Pilot C (N3.4.1) used. Full review done (2026-12-21, [findings](reviews/N3.1-6-review.md)). |
 | [N3.5](books/number-theory-3/N3.05-quadratic-residues-and-modular-solvability.md) | Quadratic Residues and Modular Solvability | Proposed | 5 | S4 | [Packet](packets/N3.5.md) · Written and checked in preview (2026-12-20); 18 archive problems (a thin pool) and more of our own; one database statement restored. Full review done (2026-12-21, [findings](reviews/N3.1-6-review.md)). |
 | [N3.6](books/number-theory-3/N3.06-advanced-diophantine-equations-and-integer-bounds.md) | Advanced Diophantine Equations and Integer Bounds | Proposed | 6 | S4 | [Packet](packets/N3.6.md) · Written and checked in preview (2026-12-20); 27 archive problems, every key recomputed, none changed; 3 figures. Full review done (2026-12-21, [findings](reviews/N3.1-6-review.md)). |
-| [N3.7](books/number-theory-3/N3.07-pell-equations-norms-and-structured-integer-sequences.md) | Pell Equations, Norms and Structured Integer Sequences | Proposed | 6 | S4 | [Packet](packets/N3.7.md) · Written and checked in preview (2026-12-20); 16 archive problems, every key recomputed, none changed; 2 figures. |
-| [N3.8](books/number-theory-3/N3.08-advanced-digits-bases-and-carry-problems.md) | Advanced Digits, Bases and Carry Problems | Proposed | 6 | S4 | [Packet](packets/N3.8.md) · Written and checked in preview (2026-12-20); 29 archive problems, every key recomputed, one corrected (2024 GIM Individual #11); 2 figures; 1 second-pass extension. |
-| [N3.9](books/number-theory-3/N3.09-advanced-integer-extremes-floors-and-mixed-number-theory.md) | Advanced Integer Extremes, Floors and Mixed Number Theory | Proposed | 5 | S4 | [Packet](packets/N3.9.md) · Written and checked in preview (2026-12-20); 26 archive problems, every key recomputed, none changed; 3 figures. |
+| [N3.7](books/number-theory-3/N3.07-pell-equations-norms-and-structured-integer-sequences.md) | Pell Equations, Norms and Structured Integer Sequences | Proposed | 6 | S4 | [Packet](packets/N3.7.md) · Written and checked in preview (2026-12-20); 16 archive problems, every key recomputed, none changed; 2 figures. Full review done (2026-12-22, [findings](reviews/N3.7-9-review.md)). |
+| [N3.8](books/number-theory-3/N3.08-advanced-digits-bases-and-carry-problems.md) | Advanced Digits, Bases and Carry Problems | Proposed | 6 | S4 | [Packet](packets/N3.8.md) · Written and checked in preview (2026-12-20); 29 archive problems, every key recomputed, one corrected (2024 GIM Individual #11); 2 figures; 1 second-pass extension. Full review done (2026-12-22, [findings](reviews/N3.7-9-review.md)). |
+| [N3.9](books/number-theory-3/N3.09-advanced-integer-extremes-floors-and-mixed-number-theory.md) | Advanced Integer Extremes, Floors and Mixed Number Theory | Proposed | 5 | S4 | [Packet](packets/N3.9.md) · Written and checked in preview (2026-12-20); 26 archive problems, every key recomputed, none changed; 3 figures. Full review done (2026-12-22, [findings](reviews/N3.7-9-review.md)). |
 
 ## Combinatorics & Probability I — Counting Models and Finite Probability
 
@@ -227,7 +227,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Combinatorics & Probability III — Advanced Combinatorial Problem Solving
 
-[Volume file](books/combinatorics-3/README.md) · 11 chapters · 65 concept sections · **Being written by Claude from 2026-12-20 (Batch 27, [plan](batches/B27-combinatorics-iii.md)): C3.1 to C3.11, the front and back matter and the volume Review written. Preview only.**
+[Volume file](books/combinatorics-3/README.md) · 11 chapters · 65 concept sections · **Being written by Claude from 2026-12-20 (Batch 27, [plan](batches/B27-combinatorics-iii.md)): C3.1 to C3.11, the front and back matter and the volume Review written. Preview only.** **Reviewed with the other third volumes (2026-12-22, [log](reviews/Volume-III-review.md)).**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|

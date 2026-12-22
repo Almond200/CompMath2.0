@@ -5604,5 +5604,53 @@
       "elo": 2300,
       "reason": "Unchanged. The characterization of terminating expansions and a multiplicative sum over divisors; the trap is the excluded divisor k = 1, which the published answer line itself kept."
     }
+  },
+  "2016-cmimc-number-theory-4": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Found while selecting problems for the Number Theory III Review. R(n) = ∏ e_i^{e_i} divides Q(n) = ∏ p_i^{p_i} unless an exponent e ≥ 2 contributes primes Q cannot cover. Every n ≤ 70 with all exponents 1 works, and so does n = 1 (empty products). Checking the rest: 4 (R = 4 | 4), 12, 20, 28, 44, 52, 60, 68 (R = 4, and 2² | Q), 18 and 50 (R = 4 divides 2²·3³ and 2²·5⁵), 27 and 54 (R = 27 | 3³), all work; 8, 16, 32, 64 (R = 27, 256, 3125, 6^6), 9, 25, 49 (R = 4, Q odd), 36 (R = 16, Q = 108), 40, 48, 56 (R = 27 or 256, 3 ∤ Q or too many 2s), 45 and 63 (R = 4, Q odd) fail: 13 failures, so 57. A direct check of every n from 1 to 70 gives 57. The official solution lists 18, 50 and 54 as failures as well, giving 54.",
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Unchanged. A case check over the n ≤ 70 with a repeated prime; the trap is treating the condition prime by prime."
+    }
+  },
+  "2016-cmimc-algebra-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Found while selecting problems for the Algebra III Review. With P(x) = x^20 - 7x^3 + 1, 1/(r^2+1) = (1/2i)(1/(r-i) - 1/(r+i)), and the sum of 1/(r-i) is -P'(i)/P(i). Here P(i) = 1 + 7i + 1 = 2 + 7i and P'(i) = 20 i^19 - 21 i^2 = 21 - 20i, so the sum is -(21-20i)(2-7i)/53 = (98+187i)/53; the sum over r+i is the conjugate, and the requested sum is the imaginary part, 187/53. The twenty roots computed numerically give 3.528301887 = 187/53. The official solution reaches the same quotient and prints 182 for 147 + 40, giving 182 + 53 = 235; the answer is 240.",
+    "ratingReview": {
+      "previous": 2700,
+      "elo": 2700,
+      "reason": "Unchanged. Partial fractions over the complex numbers followed by a shifted polynomial or a logarithmic derivative; the arithmetic slip is the source's, not a trap of the problem."
+    }
+  },
+  "2022-smt-algebra-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Found while selecting problems for Algebra III. f(2cos t) = 2cos 3t, so f^n(x)/x has the N-1 distinct roots +-2sin(pi k/N), 1 <= k <= (N-1)/2, N = 3^n, and the sum of 1/r^2 is (1/4) sum csc^2(pi k/N) = (N^2-1)/12. Exact polynomial computation for n = 1, 2, 3, 4 gives 2/3, 20/3, 182/3, 1640/3 = (9^n-1)/12, with no repeated roots. At n = 2022 the sum is (3^4044-1)/12, so 3+4044+1+12 = 4060. The official solution states the sum as -2 c3/c1 with c3/c1 = -(a+1)a/6 (N = 2a+1), but then uses (a+1)a/6 without the factor 2, giving the denominator 24 and 4072.",
+    "ratingReview": {
+      "previous": 3200,
+      "elo": 3200,
+      "reason": "Unchanged. The substitution, the root list and a cosecant sum or two Chebyshev coefficients are needed at an index that cannot be expanded."
+    }
+  },
+  "2023-girls-in-math-at-yale-individual-12": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Found while selecting problems for A3.4. The statement was compared with the printed test. With a, b, c the base 10 logarithms, the inequality is a^2+b^2+c^2 <= 24a+16b+18c, the ball of radius 17 about (12,8,9). The maximum of (5a+3b+c)/2 is (93+17 sqrt 35)/2 = 96.7868, reached at (12,8,9)+(17/sqrt 35)(5,3,1), which has positive coordinates; a million random boundary points give at most 96.7866. So a+b+c+d = 93+17+35+2 = 147. The organizer published only the answer list, with 133.",
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Unchanged. Logarithms turn the condition into a ball and Cauchy-Schwarz finishes; the notation is the main difficulty."
+    }
   }
 }

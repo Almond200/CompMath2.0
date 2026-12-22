@@ -676,7 +676,7 @@ The left side is $\tfrac42\big/\tfrac{y}{y-2}=\tfrac{2(y-2)}y$, so $10(y-2)=6y$ 
       kind: "practice",
       slug: "2017-bmt-geometry-9",
       answer: "2sqrt(5)/5",
-      hints: [String.raw`$AE$ is the polar of $D$, and line $DBC$ is a secant through $D$. What does {{ref:harmonic}} say about $F$?`, String.raw`Triangles $DAB$ and $DCA$ are similar.`],
+      hints: [String.raw`$AE$ is the polar of $D$, and line $DBC$ is a secant through $D$. What does {{ref:harmonic}} say about $F$?`, String.raw`Is there a pair of similar triangles with a vertex at $D$?`],
       solution: String.raw`The tangents from $D$ touch at $A$ and $E$, so $AE$ is the polar of $D$. The secant $DBC$ meets it at $F$, and by {{ref:harmonic}}, $(B,C;F,D)=-1$. For $F$ between $B$ and $C$ and $D$ outside, this says $\tfrac{BF}{FC}=\tfrac{DB}{DC}$, so $\tfrac{DB}{DC}=\tfrac45$.
 
 The tangent $DA$ makes triangles $DAB$ and $DCA$ similar, since they share the angle at $D$ and $\angle DAB=\angle DCA$ by the tangent-chord angle. So $\tfrac{DB}{DA}=\tfrac{DA}{DC}=\tfrac{AB}{AC}$, and multiplying, $\tfrac{DB}{DC}=\bigl(\tfrac{AB}{AC}\bigr)^2$. Hence $\tfrac{AB}{AC}=\tfrac2{\sqrt5}$.
@@ -1084,7 +1084,7 @@ Equality needs $P$ on both segments $F_1G_1$ and $F_2G_2$, so at their crossing 
       kind: "practice",
       slug: "2007-aime-i-12",
       answer: "875",
-      hints: [String.raw`The turn is by $15^\circ$. The overlap is the wedge between the rays at $15^\circ$ and $75^\circ$, cut by $BC$ and $B'C'$.`, String.raw`At what angle does $AB'$ cross $BC$?`],
+      hints: [String.raw`Through which angle does the figure turn, and between which rays does the overlap lie?`, String.raw`At what angle does $AB'$ cross $BC$?`],
       solution: String.raw`The base angles are $75^\circ$, so $C$ is at $75^\circ$ from the $x$-axis and the turn is by $15^\circ$. The turned triangle $AB'C'$ has $AB'=20$ at angle $15^\circ$. The overlap lies in the wedge at $A$ between $AB'$ and $AC$, and it is bounded by $BC$ and $B'C'$ ({{ref:fig:aime07}}). Let $AB'$ meet $BC$ at $P$, let $BC$ and $B'C'$ meet at $X$, and let $B'C'$ meet $AC$ at $Q$. The overlap is triangle $AB'Q$ minus triangle $PB'X$.
 
 In triangle $AB'Q$ the angles are $60^\circ$ at $A$, $75^\circ$ at $B'$ and $45^\circ$ at $Q$. By the law of sines $AQ=20\sqrt2\sin75^\circ=10+10\sqrt3$, so
@@ -1122,7 +1122,7 @@ $$\pi-\Bigl(\frac\pi3-\frac{\sqrt3}4\Bigr)=\frac{2\pi}3+\frac{\sqrt3}4.$$
       kind: "practice",
       slug: "2021-aime-i-15",
       answer: "285",
-      hints: [String.raw`A combination of the two equations is a circle through every common point.`, String.raw`For four points, look at the signs of the quartic in $x$. For small $k$, show that every common point has $x\ge0$.`],
+      hints: [String.raw`Which combination of the two equations is a circle?`, String.raw`For four points, how often must the quartic in $x$ change sign? For small $k$, which sign can $x$ have at a common point?`],
       solution: String.raw`The circle. At a common point, $2(x^2-k-y)+\bigl(2(y-20)^2-k-x\bigr)=0$, which is
 $$\Bigl(x-\tfrac14\Bigr)^2+\Bigl(y-\tfrac{41}2\Bigr)^2=\tfrac{325}{16}+\tfrac32k$$
 ({{ref:fig:aime21}}). The radius is at most $21$ when $\tfrac{325}{16}+\tfrac32k\le441$, that is $k\le280$.

@@ -283,11 +283,11 @@ A ratio such as $\tau(n)/n^c$ is a product over the primes of $n$ of the factors
 
 {{item:p-aime00ii}}
 
-{{item:p-arml14}}
-
 {{item:p-smt22}}
 
 {{item:p-bmt24}}
+
+{{item:p-arml14}}
 
 {{item:p-hmmtn25}}`
     }
@@ -338,7 +338,7 @@ N3.5 counts solutions of quadratic congruences, which are multiplicative in the 
 
 __Coupled part.__ Modulo $10$ the powers of $3$ are $1,3,9,7,1$ for $b=0,\dots,4$. With $e=0$ we need $3^b\equiv1$: $b=0$ or $4$, giving $1$ and $81$. With $e=1$ we need $3^b\cdot7\equiv1$, that is $3^b\equiv3$: $b=1$, giving $21$.
 
-__Sum.__ $1+21+81=\boxed{103}$.`
+The total is $1+21+81=\boxed{103}$.`
     },
     "c-open": {
       kind: "checkpoint",
@@ -390,7 +390,7 @@ __Recognize.__ $2e+1=\tau\left(p^{2e}\right)$, so $f(n)=\tau\left(n^2\right)$. F
 
 __The units.__ Modulo $5$, $3$ has order $4$ and $2\equiv3^3$. So $2^a3^b\equiv3^{3a+b}$, which is $1$ exactly when $3a+b\equiv0$, that is $b\equiv a\pmod4$.
 
-__Count.__ For $1\le a\le20$ each residue of $a$ modulo $4$ occurs five times. The $b$ in $0,\dots,10$ with $b\equiv0,1,2,3\pmod4$ number $3,3,3,2$. Total $5(3+3+3+2)=\boxed{55}$.`
+For $1\le a\le20$ each residue of $a$ modulo $4$ occurs five times. The $b$ in $0,\dots,10$ with $b\equiv0,1,2,3\pmod4$ number $3,3,3,2$. Total $5(3+3+3+2)=\boxed{55}$.`
     },
     "e-hmmt16": {
       kind: "example",
@@ -433,7 +433,7 @@ __Combine.__ $x\equiv1\pmod{77}$ and $x\equiv11\pmod{13}$: $x=1+77t$ with $77\eq
 
 __Factor.__ $S=\sum_x2^x\sum_y5^y=\left(15+\tfrac78\right)\left(156+\tfrac{31}{125}\right)=\frac{127}8\cdot\frac{19531}{125}=\frac{2480437}{1000}$.
 
-__Answer.__ $S/10=248.04\ldots$, so the answer is $\boxed{248}$.`
+Then $S/10=248.04\ldots$, so the answer is $\boxed{248}$.`
     },
     "p-aime87": {
       kind: "practice",
@@ -575,7 +575,7 @@ __At $2020=2^2\cdot5\cdot101$.__ $\varphi(2020)=800$ and $\prod(1-p)=(-1)(-4)(-1
 $$\begin{aligned}f(2020)&=\frac{2020^2}4\left(2020\cdot800-400\right)\\&=2020^2\cdot100\cdot4039.\end{aligned}$$
 With $4039=7\cdot577$ this is $2^6\cdot5^4\cdot7\cdot101^2\cdot577$.
 
-__Answer.__ $2\cdot6+5\cdot4+7+101\cdot2+577=\boxed{818}$.`
+The sum is $2\cdot6+5\cdot4+7+101\cdot2+577=\boxed{818}$.`
     },
     "p-bmt19": {
       kind: "practice",
@@ -599,7 +599,7 @@ __Force a square.__ Then $\gcd(a,z)=\gcd\left(\frac ag\,g,\frac ag\,h\right)=\fr
 
 __Conversely.__ If $a=g^2$ and $h$ is any divisor of $a-1$, then $z=gh$ has $\gcd(a,z)=g$ and $\gcd(z,a-1)=h$ (as $g$ is prime to $a-1$), and the condition holds. So for a square $a$ the solutions $z$ match the divisors of $a-1$, and other $a$ have none.
 
-__Count.__ The squares in $[200,300]$ are $225,256,289$, and $\tau(224)+\tau(255)+\tau(288)=12+8+18=\boxed{38}$.`
+The squares in $[200,300]$ are $225,256,289$, and $\tau(224)+\tau(255)+\tau(288)=12+8+18=\boxed{38}$.`
     },
     "p-pumacb21": {
       kind: "practice",
@@ -616,7 +616,7 @@ __Cases.__ Divide by $4$: $\frac{a+2}4\prod_{p\text{ odd}}\left(1+k_p\frac{p-1}p
 - $\frac{a+2}4=3$, $a=10$: the odd product is $1$, so there are no odd primes: $n=1024$.
 - $\frac{a+2}4=1$, $a=2$: the odd factors multiply to $3$. Each is at least $\frac53$ (at $p=3$), $\frac95$ (at $p=5$), $\frac{13}7,\ldots$, increasing in $k$. Two factors give at least $\frac53\cdot\frac95=3$, with equality only for $3\cdot5$; three give more. One factor: $1+k\frac{p-1}p=3$ needs $p\mid k$, $k=pj$, $j(p-1)=2$, so $p=3$, $k=3$. That gives $n=4\cdot15=60$ and $n=4\cdot27=108$.
 
-__Sum.__ $60+108+1024=\boxed{1192}$.`
+The sum is $60+108+1024=\boxed{1192}$.`
     },
     "e-notmult": {
       kind: "example",
@@ -654,7 +654,7 @@ __Invert.__ By {{ref:mobius}}, $g(n)=\sum_{d\mid n}\mu(n/d)G(d)=\sum_{p\mid n}\m
 
 __All at once.__ Take every $c_p=1$. For squarefree $n>1$ each $\mu(n/p)=-\mu(n)$, so $g(n)=-\mu(n)\omega(n)\ne0$. For $n=q^2m$ only $p=q$ counts, and $g(n)=\mu(qm)\ne0$. So the maximum is the number of such $n\le100$.
 
-__Count.__ There are $61$ squarefree numbers up to $100$ ({{ref:p-sqf}}), $60$ of them above $1$. With exactly one square prime factor: $4,12,20,28,44,52,60,68,76,84,92$; $9,18,45,63,90,99$; $25,50,75$; $49,98$. That is $22$. Total $\boxed{82}$.`
+__One square prime factor.__ There are $61$ squarefree numbers up to $100$ ({{ref:p-sqf}}), $60$ of them above $1$. With exactly one square prime factor: $4,12,20,28,44,52,60,68,76,84,92$; $9,18,45,63,90,99$; $25,50,75$; $49,98$. That is $22$. Total $\boxed{82}$.`
     },
     "p-smt24": {
       kind: "practice",
@@ -700,7 +700,7 @@ __Search with a bound.__ Take the partitions with the most factors first, since 
 
 __The residue.__ $n\equiv3\pmod4$ needs an odd total exponent on the primes $\equiv3\pmod4$. The least odd $n$ with $8$ divisors, $3\cdot5\cdot7=105$, has exponent sum $2$ there and is $\equiv1$. Among $pqr$ we need one or three primes $\equiv3$: $3\cdot5\cdot13=195$ and $3\cdot7\cdot11=231$ are the least. Among $p^3q$: $3^3\cdot5=135\equiv3$, while $3\cdot5^3=375$ is larger and $3^3\cdot7=189\equiv1$. And $3^7$ is far larger.
 
-__Answer.__ $\boxed{135}$. The plain search of {{ref:least}} stops at $105$, which the residue rejects. After that, size alone decides nothing: $3^3\cdot5$ and $3^3\cdot7$ have the same shape, and only the first has the right residue.`
+__Size is not enough.__ The answer is $\boxed{135}$. The plain search of {{ref:least}} stops at $105$, which the residue rejects. After that, size alone decides nothing: $3^3\cdot5$ and $3^3\cdot7$ have the same shape, and only the first has the right residue.`
     },
     "e-aime90": {
       kind: "example",
@@ -710,7 +710,7 @@ __Answer.__ $\boxed{135}$. The plain search of {{ref:least}} stops at $105$, whi
 
 __Factorizations of $75$.__ $75$, $25\cdot3$, $15\cdot5$ and $5\cdot5\cdot3$, giving exponent lists $(74)$, $(24,2)$, $(14,4)$ and $(4,4,2)$. One exponent cannot cover two primes, so $(74)$ fails. $(24,2)$ and $(14,4)$ put an exponent of at least $14$ on $3$ or $5$. The list $(4,4,2)$ needs a third prime, best $2$; its least arrangement with $5^2\mid n$ puts the $2$ on $5$ and gives $2^4\cdot3^4\cdot5^2=32400$, far smaller.
 
-__Answer.__ $n/75=32400/75=\boxed{432}$. The plain theorem would also put the $2$ on the largest of three primes; the condition removes $(74)$ and forces the primes $3$ and $5$ in.`
+So $n/75=32400/75=\boxed{432}$. The plain theorem would also put the $2$ on the largest of three primes; the condition removes $(74)$ and forces the primes $3$ and $5$ in.`
     },
     "e-amc21": {
       kind: "example",
@@ -747,7 +747,7 @@ Each maximum is strict, so $N=2^3\cdot3^2\cdot5\cdot7=2520$ is unique, and its d
 
 __Splitting helps.__ For factors $x,y\ge2$, $(2x-1)(2y-1)=4xy-2x-2y+1\ge2xy-1$, since $2xy-2x-2y+2=2(x-1)(y-1)\ge0$. So splitting a factor $e+1=xy$ never lowers the count, and the finest factorization $7\cdot7\cdot43$ wins.
 
-__Answer.__ $(e_i)=(6,6,42)$ and $\tau\left(n^2\right)=13\cdot13\cdot85=\boxed{14365}$.`
+So $(e_i)=(6,6,42)$ and $\tau\left(n^2\right)=13\cdot13\cdot85=\boxed{14365}$.`
     },
     "p-arml14": {
       kind: "practice",
@@ -760,7 +760,7 @@ __$d=0$.__ $2(b+1)(c+1)=(b+2)(c+2)$ simplifies to $bc=2$: $(b,c)=(2,1)$ or $(1,2
 
 __$d\ge1$.__ Then $\frac{(b+2)(c+2)}{(b+1)(c+1)}=\frac{d+2}{d+1}\le\frac32$. Each factor $\frac{b+2}{b+1}$ is at least $\frac54$ when $b\le3$, and $\left(\frac54\right)^2>\frac32$, so $b\ge4$ or $c\ge4$, and $n\ge19^4\cdot107$. That does not beat $19133$.
 
-__Answer.__ $n=\boxed{19133}$.`
+So $n=\boxed{19133}$.`
     },
     "p-smt22": {
       kind: "practice",
@@ -768,7 +768,7 @@ __Answer.__ $n=\boxed{19133}$.`
       answer: "44100",
       solution: String.raw`__One prime.__ With exponents $x$ in $m$ and $e$ in $n$, the condition is $2\min(x,e)=\max(x,e)$. If $x\le e$, then $x=e/2$, which needs $e$ even. If $x>e$, then $x=2e$, which needs $e\ge1$. A prime not dividing $n$ allows only $x=0$.
 
-__Count.__ So each prime of $n$ allows $2$ choices if its exponent is even and $1$ if odd, and $f(n)=2^j$, where $j$ is the number of primes with even exponent. $f(n)>10$ needs $j\ge4$, and the least such $n$ is $2^2\cdot3^2\cdot5^2\cdot7^2=\boxed{44100}$.`
+So each prime of $n$ allows $2$ choices if its exponent is even and $1$ if odd, and $f(n)=2^j$, where $j$ is the number of primes with even exponent. $f(n)>10$ needs $j\ge4$, and the least such $n$ is $2^2\cdot3^2\cdot5^2\cdot7^2=\boxed{44100}$.`
     },
     "p-bmt24": {
       kind: "practice",
@@ -782,7 +782,7 @@ __One prime at a time.__ $f(n)/n=\prod\binom{e+5}5/p^e$. Going from $e$ to $e+1$
 - $p=5$: $\frac65,\frac7{10}$: $e=1$.
 - $p\ge7$: $\frac6p<1$: $e=0$.
 
-__Answer.__ $n=2^4\cdot9\cdot5=720$ or $1440$, with sum $\boxed{2160}$.`
+So $n=2^4\cdot9\cdot5=720$ or $1440$, with sum $\boxed{2160}$.`
     },
     "p-hmmtn25": {
       kind: "practice",
@@ -811,7 +811,7 @@ __Attained.__ $M=2^4\cdot5^8\cdot101^{28}$ has $\tau=1305$, and its divisors up 
 __Inclusion–exclusion.__ The subsets missing all multiples of $3^4$ are the subsets of the $12$ divisors of $675$; missing all multiples of $5^2$, of the $10$ divisors of $405$; both, of the $8$ divisors of $135$. So the good subsets number
 $$2^{15}-2^{12}-2^{10}+2^8=27904.$$
 
-__Answer.__ $\frac{27904}{32768}=\frac{109}{128}$, and $109+128=\boxed{237}$.`
+So the probability is $\frac{27904}{32768}=\frac{109}{128}$, and $109+128=\boxed{237}$.`
     },
     "r-amc16": {
       kind: "practice",
@@ -834,7 +834,7 @@ __Least $n$.__ $m=2^3\cdot3^2\cdot5=360$ and $n=77\cdot360=27720$: $\boxed{\text
 - $a=4$, $b=3$, $m=1$: $n=2000$.
 - $a=3$, $b=4$: $5000$; $a=9$, $b=1$: $2560$. Both too big.
 
-__Sum.__ $S=80(3+7+11+13+17+19+23)+2000=9440$, and $S/20=\boxed{472}$.`
+So $S=80(3+7+11+13+17+19+23)+2000=9440$, and $S/20=\boxed{472}$.`
     },
     "r-aime19i": {
       kind: "practice",
@@ -866,7 +866,7 @@ __Last three digits.__ Only $n=98,99,100$ matter: $100\tau(98)+10\tau(99)+\tau(1
       hints: [String.raw`If $a$ has prime exponents $e_i$, how many divisors does $a^k$ have, and what is that number modulo $k$? Is every such $N$ reached?`],
       solution: String.raw`__$k$-nice numbers.__ $\tau\left(a^k\right)=\prod(ke_i+1)\equiv1\pmod k$. Conversely $N\equiv1\pmod k$ is $\tau\left(2^{N-1}\right)$ with $2^{N-1}=\left(2^{(N-1)/k}\right)^k$. So $N$ is $k$-nice exactly when $N\equiv1\pmod k$.
 
-__Count.__ Below $1000$: $143$ numbers are $\equiv1\pmod7$, $125$ are $\equiv1\pmod8$, and $18$ are $\equiv1\pmod{56}$. So $250$ are nice, and $999-250=\boxed{749}$ are neither.`
+Below $1000$: $143$ numbers are $\equiv1\pmod7$, $125$ are $\equiv1\pmod8$, and $18$ are $\equiv1\pmod{56}$. So $250$ are nice, and $999-250=\boxed{749}$ are neither.`
     },
     "r-cop": {
       kind: "practice",
@@ -915,7 +915,7 @@ and a divisor $d=\sqrt n$ contributes $0$.
 
 __The inequality.__ It says $\sigma(n)-\tau(n)\sqrt n\le\left(\sqrt n-1\right)^2$. For $n>1$ the pair $\{1,n\}$ alone contributes exactly $\left(\sqrt n-1\right)^2$, so the inequality holds exactly when there is no other pair: every divisor other than $1$ and $n$ equals $\sqrt n$. That means $n$ is prime or the square of a prime. For $n=1$ both sides are $0$.
 
-__Count.__ $1$, the $25$ primes below $100$, and $4,9,25,49$: $\boxed{30}$.`
+The values of $n$ are $1$, the $25$ primes below $100$, and $4,9,25,49$: $\boxed{30}$.`
     },
     "h-pumac25": {
       kind: "practice",
@@ -933,7 +933,7 @@ __Bounds.__ $\frac{1+eq}{q^e}\le1+\frac1q$, with equality only for $e=1$, and it
 - $a=3$: $7\mid n$, product $\frac87$. With $e_7=1$ the factor is already $\frac87$, and the other odd primes would need product $1$, which is impossible. So $n=2^3\cdot7=56$; check $(1+6)(1+7)=56$. With $e_7\ge2$ the factor is at most $\frac{15}{49}$ and the others would need more than $3$: no.
 - $a=4$: $9\mid n$, so $e_3\ge2$ and its factor is at most $\frac79$; the other primes, at least $5$, would need $\frac{16}7>\frac65\cdot\frac87\cdot\frac{12}{11}$: no.
 
-__Sum.__ $1+56=\boxed{57}$.`
+The sum is $1+56=\boxed{57}$.`
     },
     "h-cmimc18": {
       kind: "practice",
@@ -945,7 +945,7 @@ $$\begin{gathered}\sum_n\frac{\varphi(n)}{5^n+1}=\sum_mc(m)x^m,\\c(m)=\sum_{n\mi
 
 __The coefficients.__ For odd $m$ all signs are $+$, and $c(m)=m$. For even $m=2^ao$ with $o$ odd, $m/n$ is odd exactly when $2^a\mid n$; those $n=2^ad$ give $\sum_{d\mid o}\varphi\left(2^ad\right)=2^{a-1}o=\frac m2$, and the rest give $m-\frac m2$. So $c(m)=\frac m2-\frac m2=0$.
 
-__Sum.__ $\sum_{m\text{ odd}}mx^m=\frac x{(1-x)^2}-\frac{2x^2}{\left(1-x^2\right)^2}=\frac{x\left(1+x^2\right)}{\left(1-x^2\right)^2}$. At $x=\frac15$: $x\left(1+x^2\right)=\frac{26}{125}$ and $\left(1-x^2\right)^2=\frac{576}{625}$, so the sum is $\frac{26}{125}\cdot\frac{625}{576}=\frac{130}{576}=\boxed{\frac{65}{288}}$.`
+__A rational function.__ $\sum_{m\text{ odd}}mx^m=\frac x{(1-x)^2}-\frac{2x^2}{\left(1-x^2\right)^2}=\frac{x\left(1+x^2\right)}{\left(1-x^2\right)^2}$. At $x=\frac15$: $x\left(1+x^2\right)=\frac{26}{125}$ and $\left(1-x^2\right)^2=\frac{576}{625}$, so the sum is $\frac{26}{125}\cdot\frac{625}{576}=\frac{130}{576}=\boxed{\frac{65}{288}}$.`
     },
     "h-aime06": {
       kind: "practice",
@@ -982,7 +982,7 @@ __The square.__ $m\cdot\frac{343}{60000}$ must be the square of a rational. $\fr
 
 __Gcd classes.__ $(A,B)=(ka,kb)$ runs over every pair of positive integers exactly once ({{ref:gcdclass}}). So the sum is the number of positive $(A,B)$ with $2A+3B\le300$.
 
-__Count.__ For each $B$ from $1$ to $99$ there are $\left\lfloor\frac{300-3B}2\right\rfloor$ values of $A$. For $B=2t$, $t\le49$: $150-3t$, total $7350-3675=3675$. For $B=2t-1$, $t\le50$: $151-3t$, total $7550-3825=3725$. The answer is $\boxed{7400}$.`
+__Pairs on the plane.__ For each $B$ from $1$ to $99$ there are $\left\lfloor\frac{300-3B}2\right\rfloor$ values of $A$. For $B=2t$, $t\le49$: $150-3t$, total $7350-3675=3675$. For $B=2t-1$, $t\le50$: $151-3t$, total $7550-3825=3725$. The answer is $\boxed{7400}$.`
     }
   },
   review: { title: "Review Problems", items: ["r-cop", "r-lcm", "r-armlloc", "r-aime25", "r-amc16", "r-aime19ii", "r-aime19i", "r-aime26", "r-aime16"] },

@@ -215,4 +215,17 @@ B1,C1,B2,C2=mul(Bp,kk),mul(Cp,kk),mul(Bp,kk*kk),mul(Cp,kk*kk)
 draw('aime13','Similar triangles shrinking toward $A$','Each triangle $B_{n-1}C_nB_n$ is the previous one scaled by $336/625$ about $A$. Here $B=B_0$, $C=C_0$, $D=B_1$, $E=C_1$, $F=B_2$, $G=C_2$.',
      dict(A=Ap,B=Bp,C=Cp,D=B1,E=C1,F=B2,G=C2),'ABCA','BED','DGF','',prefs={'A':180})
 
+# == Figures added in the volume review (2026-12-22) ==
+# 2020 AMC 10B 23, p-side and p-contact
+draw('amc20','The square of the transformations','The square $ABCD$ and the two axes of the reflections. Each of the four transformations moves every vertex to a neighbouring corner.',
+     dict(A=(1,1),B=(-1,1),C=(-1,-1),D=(1,-1),a=(-1.5,0),b=(1.5,0),c=(0,-1.5),d=(0,1.5)),'ABCDA','','','ab cd',width=230)
+As,Bs,Es,Cs,Ds,Fs=(0,0),(2,0),(0,1),(1,1),(1,5),(3,1)
+assert close(dist(Cs,Fs),2*dist(As,Es)) and close(dist(Ds,Fs),2*dist(Bs,Es)) and close(dist(Cs,Ds),2*dist(As,Bs))
+draw('side','Two similar triangles with opposite orientations','$ABE$ runs counterclockwise and $CDF$ clockwise, so the similarity includes a reflection.',
+     dict(A=As,B=Bs,E=Es,C=Cs,D=Ds,F=Fs),'ABEA','CDFC',width=260,prefs={'C':200,'E':135,'A':200})
+Hc=(-4,0); dc=12; tl=sqrt(108); th=math.asin(6/12); Tc=(-4+tl*cos(th),tl*sin(th)); Uc=(-4+tl/3*cos(th),tl/3*sin(th))
+assert close(dist(Tc,(8,0)),6) and close(dist(Uc,(0,0)),2) and close(dist(Hc,Tc),6*sqrt(3))
+draw('touching','Two touching circles and their external center','The circles touch at $(2,0)$. The common tangent through $H=(-4,0)$ touches the larger circle at $T$, and $HT=6\\sqrt3$.',
+     dict(H=Hc,O=(8,0),T=Tc,p=(0,0),q=Uc),'HO','HT','','OT pq',circles=[((0,0),2,'given'),((8,0),6,'given')],right='HTO',width=360,prefs={'H':180,'O':-60})
+
 gallery.write()

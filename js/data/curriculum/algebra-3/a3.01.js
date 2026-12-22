@@ -73,9 +73,9 @@ The two breakpoints in {{ref:e-nine}} come from two different events, and a prob
 
 {{item:p-reverse}}
 
-{{item:p-lehigh19}}
+{{item:p-cmimc16}}
 
-{{item:p-cmimc16}}`
+{{item:p-lehigh19}}`
     },
     "A3.1.2": {
       body: String.raw`### A difference that cannot happen
@@ -243,7 +243,7 @@ A product of four linear factors is a quartic, but it can sometimes be written a
 
 :::theorem pair | Pairing shifted factors | midpoint criterion for four factors
 Let $a,b,c,d$ be numbers with $a+d=b+c$, and let $m=\frac{a+d}2$ be the common midpoint of the two pairs. Then with $y=x+m$,
-$$\begin{gathered}(x+a)(x+b)(x+c)(x+d)=\left(y^2-p^2\right)\left(y^2-q^2\right),\\p=\frac{d-a}2,\quad q=\frac{c-b}2.\end{gathered}$$
+$$\begin{gathered}(x+a)(x+b)(x+c)(x+d)\\=\left(y^2-p^2\right)\left(y^2-q^2\right),\\p=\frac{d-a}2,\quad q=\frac{c-b}2.\end{gathered}$$
 Equivalently, with $v=(x+a)(x+d)$ the product is $v\,(v+bc-ad)$. If no two of the shifts have the same sum as the other two, no pairing of the factors gives two quadratics that differ by a constant.
 :::
 
@@ -265,11 +265,11 @@ A pairing gives real solutions easily, because every value of $v$ above the mini
 
 ### Practice
 
-{{item:p-arml12}}
+{{item:p-lehigh18}}
 
 {{item:p-cmimc16b}}
 
-{{item:p-lehigh18}}
+{{item:p-arml12}}
 
 {{item:p-square}}`
     }
@@ -420,7 +420,7 @@ Both values of $\ell$ give the same answer, because it depends only on $s$. So $
       slug: "2011-hmmt-november-general-5",
       answer: "257/16",
       solution: String.raw`__What signalled the method.__ Each denominator is a sum of two radicals whose squares differ by $2$. Multiplying by the conjugate turns each fraction into a difference of radicals:
-$$\frac1{\sqrt x+\sqrt{x-2}}=\frac{\sqrt x-\sqrt{x-2}}2,\qquad\frac1{\sqrt{x+2}+\sqrt x}=\frac{\sqrt{x+2}-\sqrt x}2.$$
+$$\begin{aligned}\frac1{\sqrt x+\sqrt{x-2}}&=\frac{\sqrt x-\sqrt{x-2}}2,\\\frac1{\sqrt{x+2}+\sqrt x}&=\frac{\sqrt{x+2}-\sqrt x}2.\end{aligned}$$
 The sum telescopes, and the equation becomes $\sqrt{x+2}-\sqrt{x-2}=\frac12$.
 
 __Recovering $x$.__ The squares of $P=\sqrt{x+2}$ and $Q=\sqrt{x-2}$ differ by $4$, so $P+Q=\frac4{1/2}=8$ by {{ref:conj}} (with $x-2$ in the role of $x$). Then $P=\frac12\left(8+\frac12\right)=\frac{17}4$ and $x=\frac{289}{16}-2=\boxed{\frac{257}{16}}$. As a check, $Q=\frac{15}4$ and $Q^2=\frac{225}{16}=x-2$. Squaring the equation twice would also reach $x$, but it would not show that the solution is unique and positive.`
@@ -810,7 +810,7 @@ __The two factors.__ $y=3$ gives $x=17$. Otherwise $18\left(y^2-16\right)+8\left
       kind: "practice",
       slug: "2009-umd-hsmc-part-i-24",
       answer: "B",
-      hints: [String.raw`The two radicands differ by $x-1$. What does that say about the difference of the two radicals?`],
+      hints: [String.raw`How are the two radicands related?`],
       solution: String.raw`__The domain.__ For $x<0$ the radicands need $-1\le x<0$, and then the right side is nonnegative while $x$ is negative. So $x\ge1$.
 
 __Conjugates.__ Let $P=\sqrt{x-\frac1x}$ and $Q=\sqrt{1-\frac1x}$. Then $P^2-Q^2=x-1$ and the equation says $P+Q=x$, so $P-Q=\frac{x-1}x=Q^2$. Adding the two expressions for $P$, $x=2Q+Q^2$, and since $Q^2=1-\frac1x$, $2Q=x-1+\frac1x$. Squaring and multiplying by $x^2$,
@@ -824,7 +824,7 @@ __A hidden square.__ With $z=x^2-x$ this is $(z+1)^2=4z$, that is $(z-1)^2=0$. S
       answer: "sqrt(25+8sqrt(3))",
       hints: [String.raw`Which pairs of the six shifts have the same sum?`],
       solution: String.raw`__Three pairs.__ The shifts pair as $1+8=2+7=4+5=9$: $(x-1)(x-8)=x^2-9x+8$, $(x-2)(x-7)=x^2-9x+14$ and $(x-4)(x-5)=x^2-9x+20$. With $w=x^2-9x+14$ the equation is
-$$(w-6)\,w\,(w+6)+48\sqrt3=w^3-36w+48\sqrt3=0.$$
+$$\begin{aligned}(w-6)\,w\,(w+6)+48\sqrt3&=w^3-36w+48\sqrt3\\&=0.\end{aligned}$$
 
 __The cubic.__ Trying a multiple of $\sqrt3$, $w=2\sqrt3$ is a root, and $w^3-36w+48\sqrt3=\left(w-2\sqrt3\right)^2\left(w+4\sqrt3\right)$.
 
@@ -846,7 +846,7 @@ __Counting.__ In $0\le x,y\le100$ the line $x-y=1$ has $100$ lattice points, $x+
       kind: "practice",
       slug: "2018-bmt-algebra-9",
       answer: "20",
-      hints: [String.raw`In every fraction the numerator and the denominator are products of two factors with the same midpoint. Which midpoint?`],
+      hints: [String.raw`Where does each pair of factors have its midpoint?`],
       solution: String.raw`__One variable.__ Each pair of factors is symmetric about $1$: with $y=(x-1)^2$,
 $$(x+k)(x-k-2)=y-(k+1)^2.$$
 So the fractions are $\frac{y-4}{y-9}$, $\frac{y-16}{y-25}$ and $\frac{y-36}{y-49}$, and each is $1+\frac{2n+1}{y-(n+1)^2}$ with $n=2,4,6$.
@@ -861,7 +861,7 @@ __The lift.__ $(x-1)^2=19$ gives $x=1\pm\sqrt{19}$, and the positive one is $1+\
       kind: "practice",
       slug: "2023-smt-algebra-8",
       answer: "-1",
-      hints: [String.raw`If the minimum is $m$, which quartic in $t=\frac xy$ must be nonnegative? Try small integers $m$.`],
+      hints: [String.raw`What happens to the value when $x$ and $y$ are both doubled? If the minimum is $m$, what is true of every pair $(x,y)$?`],
       solution: String.raw`__Homogeneous of degree $0$.__ Numerator and denominator both have degree $4$, so the expression depends only on the direction; with $t=\frac xy$ (the axis $y=0$ gives $0$) it is $E(t)=\frac{4t\left(3t^2+10t+6\right)}{t^4+4}$.
 
 __A square.__ $E\ge m$ means $4t\left(3t^2+10t+6\right)-m\left(t^4+4\right)\ge0$ for all $t$. For $m=-1$ the left side is

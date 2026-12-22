@@ -250,7 +250,7 @@ The smallest disk containing a finite set $S$ with at least two points is one of
 Conversely, such a disk is the smallest exactly when it contains $S$.
 :::
 
-With two contacts in the hull, the center is on the segment between them and equidistant from both, so it is the midpoint. With three, the center is inside or on the contact triangle, and the circumcenter is inside or on a triangle exactly when no angle is obtuse (G2.6). The converse is the first half of {{ref:contacts}}. So the procedure is: guess the contacts, check that the center is in their hull, and check that every other point is inside.
+With two contacts in the hull, the center is on the segment between them and equidistant from both, so it is the midpoint. With three, the center is inside or on the contact triangle, and the circumcenter is inside or on a triangle exactly when no angle is obtuse (G2.8.1). The converse is the first half of {{ref:contacts}}. So the procedure is: guess the contacts, check that the center is in their hull, and check that every other point is inside.
 
 An obtuse triangle is never its own answer: its circumcenter is outside it, and the disk on the longest side contains the third vertex because the angle there is obtuse. An acute triangle's smallest disk is its circumcircle. That is what went wrong with the first guess in {{ref:c-open}}.
 
@@ -1296,7 +1296,7 @@ __The witness.__ Take $\angle ABD=90^\circ$. Then $\angle ABC=90^\circ+\angle DB
       kind: "practice",
       answer: "4sqrt(5)/5",
       problem: String.raw`Let $A=(-1,0)$, $B=(1,0)$ and $C=(0,2)$. Find the least $w>0$ for which $PA+PB+w\cdot PC$ is least at $P=C$.`,
-      hints: [String.raw`What does the site test say at $C$?`, String.raw`For a smaller $w$, compare $C$ with a point just below it.`],
+      hints: [String.raw`What does the site test say at $C$?`, String.raw`For a smaller $w$, does the sum rise or fall as the point moves down from $C$?`],
       solution: String.raw`__Large weights.__ The unit vectors from $C$ toward $A$ and $B$ are $\tfrac1{\sqrt5}(\mp1,-2)$, with sum $\left(0,-\tfrac4{\sqrt5}\right)$ of length $\tfrac4{\sqrt5}$. By {{ref:site}}, $C$ is a minimizer when $w\ge\tfrac4{\sqrt5}$.
 
 __Small weights.__ Let $w<\tfrac4{\sqrt5}$ and $P=(0,2-\varepsilon)$ with small $\varepsilon>0$. Then $PA=PB=\sqrt{5-4\varepsilon+\varepsilon^2}$, and

@@ -141,7 +141,11 @@ chainA = [(3, 1)]
 while chainA[-1][0] < 100: x, y = chainA[-1]; chainA.append((3 * x + 4 * y, 2 * x + 3 * y))
 assert [p for p in A if p in chainA] == [(3, 1), (13, 9), (75, 53)]
 V["e-open"] = len(A)
-x, y = 3 * 3 + 2 * 1 * 2, 3 * 2 + 1 * 3; assert x * x - 2 * y * y == 7; V["c-open"] = x
+x, y = 5 * 3 - 2 * 3 * 2, 3 * 3 - 5 * 2; assert (x, y) == (3, -1) and x * x - 2 * y * y == 7; V["c-open"] = y
+# part 1 of unitpos: over all units of norm +1 or -1, x and y grow together
+for D_ in [d for d in range(2, 60) if not sq(d)]:
+    U_ = sorted((isqrt(D_ * y * y + n), y) for y in range(1, 400) for n in (1, -1) if D_ * y * y + n > 0 and sq(D_ * y * y + n))
+    assert all(a[0] < b[0] and a[1] < b[1] for a, b in zip(U_, U_[1:]))
 assert (4 * 2 + 3 * 1, 4 + 2) == (11, 6) and 11 ** 2 - 3 * 36 == 13 and (4 * 2 - 3, 2 - 4) == (5, -2)
 x, y = 4 * 7 + 3 * 1 * 4, 4 * 4 + 1 * 7; assert x * x - 3 * y * y == 13; V["c-brahma"] = x
 e = 3 + 2 * R(2); al = 41 + 29 * R(2)
@@ -170,6 +174,8 @@ V["e-square"] = len([p for p in S3 if (p[0], p[1] // 2) not in S12 or p[1] % 2])
 y = next(y for y in range(1, 100) if sq(10 * y * y + 1)); V["c-ten"] = isqrt(10 * y * y + 1)
 y = next(y for y in range(1, 100) if sq(34 * y * y + 1)); V["e-34"] = isqrt(34 * y * y + 1)
 assert not pos_sols(34, -1, 10 ** 6)
+for a_, b_ in ((sp.Rational(5, 3), sp.Rational(1, 3)), (sp.Rational(3, 5), sp.Rational(1, 5))): assert a_ ** 2 - 34 * b_ ** 2 == -1
+assert all(any((x * x - 34 * y * y + 1) % m == 0 for x in range(m) for y in range(m)) for m in range(2, 80))
 assert all(not sq(29 * y * y + 1) and not sq(29 * y * y - 1) for y in range(1, 13)) and sq(29 * 13 ** 2 - 1)
 V["p-29"] = next(isqrt(29 * y * y + 1) for y in range(1, 10 ** 4) if sq(29 * y * y + 1))
 V["p-units5"] = len(units(5, 1000))
@@ -180,6 +186,9 @@ assert seeds(2, -7, (3, 2)) == [(-1, 2), (1, 2)]
 V["c-neg7"] = len(seeds(2, -7, (3, 2)))
 assert seeds(3, 13, (2, 1)) == [(4, -1), (5, -2)]
 V["e-13"] = len(pos_sols(3, 13, 1000))
+# c-chains: only (C) is always true. Two chains for n=7, D=2; conjugates (4,1), (4,-1) in different chains; a negative seed
+assert len(seeds(2, 7, (3, 2))) == 2 and len(seeds(2, 7, (17, 12))) == 4 and len(seeds(3, 13, (7, 4))) == 4 and len(seeds(7, 2, (127, 48))) == 2
+V["c-chains"] = "C"
 assert seeds(7, 2, (8, 3)) == [(3, 1)]
 V["p-gen7"] = len(pos_sols(7, 2, 10 ** 4))
 V["p-neg7"] = len(pos_sols(2, -7, 1000))
@@ -192,7 +201,9 @@ assert [q[0] % 100 for q in P[:32]] == [1, 3, 17, 99, 77, 63, 1, 43, 57, 99, 37,
 assert [p[0] for p in P[:6]] == [1, 3, 17, 99, 577, 3363]; V["c-trace"] = P[5][0]
 k = next(k for k in range(1, 100) if P[k][1] % 13 == 0)
 assert P[k][0] % 13 == 12; V["e-zero"] = k
-V["c-period"] = next(p for p in range(1, 100) if (P[p][0] % 13, P[p][1] % 13) == (1, 0))
+assert next(p for p in range(1, 100) if (P[p][0] % 13, P[p][1] % 13) == (1, 0)) == 14          # the period modulo 13 in the solution
+assert next(p for p in range(1, 100) if P[p][1] % 7 == 0) == 3
+V["c-period"] = next(p for p in range(1, 100) if (P[p][0] % 7, P[p][1] % 7) == (1, 0))
 r = sp.sqrt(sp.Integer(2))                                         # e-smt23: run the defining relation
 Fs = [sp.Integer(2), sp.Integer(3)]
 for n in range(1, 8): Fs.append(sp.nsimplify((Fs[n] ** 2 + (-1) ** n * 2) / Fs[n - 1]))

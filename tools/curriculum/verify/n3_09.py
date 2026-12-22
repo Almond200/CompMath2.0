@@ -142,6 +142,10 @@ V["p-hmmt21c"] = 100 * best[0].numerator + best[0].denominator
 # ---------------- section 4 ----------------
 assert frob((5, 7))[-1] == 23 and len(frob((5, 7))) == 12
 V["c-table"] = frob((5, 7))[-1]
+# c-empty: with 6, 10, 14 no odd sum exists, and 8 is the largest missing even integer
+okE = [True] + [False] * 400
+for n in range(1, 401): okE[n] = any(n >= p and okE[n - p] for p in (6, 10, 14))
+assert not any(okE[1::2]) and max(n for n in range(0, 401, 2) if not okE[n]) == 8 and [n for n in range(2, 401, 2) if not okE[n]] == [2, 4, 8]; V["c-empty"] = "B"
 non = frob((8, 9, 19)); V["e-hmmt98"] = non[-1] * non[-2]
 V["p-table"] = frob((6, 10, 15))[-1]
 ok = [False] * 300; ok[1] = True

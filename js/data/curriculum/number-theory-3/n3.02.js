@@ -933,7 +933,7 @@ __The least $n$.__ $n=\operatorname{lcm}(43\cdot42,47\cdot46)=\operatorname{lcm}
       kind: "practice",
       slug: "2018-pumac-division-a-number-theory-8",
       answer: "331",
-      hints: [String.raw`For a fixed $b$, how many $a$ satisfy $a^b\equiv x$? Which single property of $x$ decides that?`, String.raw`If a prime $q$ divides $p-1$ more than once, compare $f$ at two residues whose orders differ by a factor of $q$.`],
+      hints: [String.raw`For a fixed $b$, how many $a$ satisfy $a^b\equiv x$? Which single property of $x$ decides that?`, String.raw`Suppose a prime $q$ divides $p-1$ more than once. Which two residues have orders that differ by a factor of $q$, and what does $f$ do at them?`],
       solution: String.raw`__A formula for $f$.__ Let $n=p-1$ and let $x$ have order $d$, with $e=n/d$. By {{ref:image}}, $a^b\equiv x$ has $\gcd(n,b)$ solutions if $x^{n/\gcd(n,b)}\equiv1$, that is, if $\gcd(n,b)\mid e$, and none otherwise. Grouping the $b\in[1,n]$ by $g=\gcd(n,b)$, of which there are $\varphi(n/g)$:
 $$f(x)=F(e)=\sum_{g\mid e}g\,\varphi(n/g).$$
 Every divisor $e$ of $n$ occurs, and $F$ factors over the prime powers $q^c\parallel n$ as $\prod F_q(j)$ with $j=v_q(e)$ and $F_q(j)=\sum_{i\le j}q^i\varphi(q^{c-i})$.
@@ -971,5 +971,5 @@ $$2(1024+256+64)+16=\boxed{2704}.$$`
     }
   },
   review: { title: "Review Problems", items: ["r-onset", "r-power", "r-prod", "r-umd10", "r-tower", "r-lambda", "r-hmmt04"] },
-  challenge: { title: "Challenge Problems", items: ["h-hmmt17", "h-aime21", "h-aime23", "h-aime21b", "h-hmmt22", "h-pumac20", "h-pumac18"] }
+  challenge: { title: "Challenge Problems", items: ["h-hmmt17", "h-aime23", "h-aime21b", "h-hmmt22", "h-aime21", "h-pumac20", "h-pumac18"] }
 };

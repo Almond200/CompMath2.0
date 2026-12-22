@@ -269,7 +269,7 @@ A function defined in pieces raises two checks. Each piece must send its inputs 
 
 ### Where this goes next
 
-Chapter A3.6 iterates maps on integers and residues, where an orbit either returns to its start or runs into a loop after a tail, as the orbit of $2$ did in the 2014 BMT problem. Chapter A3.9 returns to fractional-linear maps as rotations, through complex numbers and trigonometry.
+Chapter A3.6 iterates maps on integers and residues, where an orbit either returns to its start or runs into a loop after a tail, as the orbit of $2$ did in the 2014 BMT problem. Chapter A3.9 applies fractional-linear maps to circles and lines in the complex plane.
 
 ### Reference cards
 
@@ -367,7 +367,7 @@ __Back along the tail.__ At $x=2$: $4f(2)+4f(1)=9$, so $f(2)=\dfrac{9-\frac83}4=
       kind: "practice",
       slug: "2017-cmimc-number-theory-7",
       answer: "31",
-      hints: [String.raw`Divide the product rule by $ab$. What does it say about $\dfrac{D(n)}n$?`],
+      hints: [String.raw`Which quotient turns the product rule into a rule about sums?`],
       solution: String.raw`__Divide by $n$.__ As in {{ref:p-duke20}}, $\dfrac{D(n)}n$ is additive, and $\dfrac{D(p^e)}{p^e}=\dfrac ep$. So for $n=p_1^{e_1}\cdots p_r^{e_r}$,
 $$D(n)=n\iff\frac{e_1}{p_1}+\cdots+\frac{e_r}{p_r}=1.$$
 __Each exponent is a multiple of its prime.__ Multiply by $P=p_1\cdots p_r$: $\sum_i e_i\dfrac P{p_i}=P$. Every term except the $j$th is a multiple of $p_j$, and so is $P$; hence $p_j$ divides $e_j\dfrac P{p_j}$, and since $\dfrac P{p_j}$ is not a multiple of $p_j$, $p_j$ divides $e_j$. Then each $\frac{e_j}{p_j}\ge1$, and the sum is $1$ only when $r=1$ and $e_1=p_1$.
@@ -382,7 +382,7 @@ __The numbers.__ $D(n)=n$ exactly for $n=p^p$: $4$, $27$, $3125,\ldots$ Below $1
       solution: String.raw`__The degree is at most $3$.__ Let $p$ have degree $d$ and $T(x)=\dfrac1{1-x}$. As $x\to1$, $T(x)\to\infty$ and $q(T(x))$ has size about a constant times $T(x)^{d-2}=(1-x)^{-(d-2)}$, while $q(x)=\dfrac{p(x)}{x(1-x)}$ has size at most a constant times $(1-x)^{-1}$. If $d\ge4$ these cannot be equal for all $x$ near $1$. So $p(x)=ax^3+bx^2+cx+e$.
 
 __The condition.__ $T(x)\bigl(1-T(x)\bigr)=-\dfrac x{(1-x)^2}$, so $q(T(x))=q(x)$ becomes
-$$\begin{aligned}p(x)&=-(1-x)^3\,p\!\left(\tfrac1{1-x}\right)\\&=-\left[a+b(1-x)+c(1-x)^2+e(1-x)^3\right].\end{aligned}$$
+$$\begin{aligned}p(x)&=-(1-x)^3\,p\!\left(\tfrac1{1-x}\right)\\&=-\bigl[a+b(1-x)+c(1-x)^2\\&\qquad\quad+e(1-x)^3\bigr].\end{aligned}$$
 Expanding the right side gives $ex^3-(c+3e)x^2+(b+2c+3e)x-(a+b+c+e)$. Comparing coefficients: $e=a$ and $b+c=-3a$, and the other two comparisons say the same. So
 $$p(x)=a\left(x^3-3x+1\right)+b\left(x^2-x\right).$$
 __The data.__ $p(2)=3a+2b=-7$ and $p(3)=19a+6b=-11$ give $a=1$, $b=-5$. Then $p(10)=971-450=\boxed{521}$.`
@@ -497,7 +497,7 @@ __Iterate.__ Start at $y_0=2011^{2011}$. The values $y_0$, $T(y_0)$, $T(T(y_0))$
       slug: "2011-amc-12b-17",
       answer: "B",
       solution: String.raw`$h_1(x)=\log_{10}\dfrac{10^{10x}}{10}=10x-1$. Its fixed point is $\frac19$, and $h_1(x)-\frac19=10\left(x-\frac19\right)$, so $h_n(x)-\frac19=10^n\left(x-\frac19\right)$. Then
-$$h_{2011}(1)=\frac19+\frac89\cdot10^{2011}=\frac{8\cdot10^{2011}+1}9=88\cdots89,$$
+$$\begin{aligned}h_{2011}(1)&=\frac19+\frac89\cdot10^{2011}\\&=\frac{8\cdot10^{2011}+1}9=88\cdots89,\end{aligned}$$
 with $2010$ eights followed by a $9$. The digit sum is $8\cdot2010+9=16089$, choice $\boxed{\text{(B)}}$.`
     },
     "p-lehigh18": {
@@ -523,7 +523,7 @@ __The answer.__ $2002=3\cdot667+1$, so $z_{2002}=z_1=F(z_0)=\dfrac{\frac1{137}+2
       kind: "practice",
       slug: "1991-aime-7",
       answer: "383",
-      hints: [String.raw`The right side is $g(g(g(g(g(x)))))$ for $g(x)=\sqrt{19}+\frac{91}x$. In the coordinate of {{ref:conjugacy}}, what does $g^5(x)=x$ say?`],
+      hints: [String.raw`One step is repeated five times. What are its fixed points, and can five steps have any others?`],
       solution: String.raw`__Five iterates.__ With $g(x)=\sqrt{19}+\dfrac{91}x$, the equation is $g^5(x)=x$.
 
 __Fixed points.__ $g(x)=x$ means $x^2-\sqrt{19}\,x-91=0$, with two real roots $p$ and $q$ of opposite signs ($pq=-91$). By {{ref:conjugacy}}, in the coordinate $w=\dfrac{x-p}{x-q}$ the map $g$ multiplies by a real number $k$, and $k\ne\pm1$: $k=1$ would make $g$ the identity, and $k=-1$ would make it an involution, which needs $a+d=0$, but here $a+d=\sqrt{19}$. So $g^5$ multiplies $w$ by $k^5\ne1$, and $g^5(x)=x$ holds only at $w=0$ and at $x=q$: the same roots as $g(x)=x$.
@@ -585,7 +585,7 @@ __Lower the degree.__ Each difference lowers the degree by one and multiplies th
       kind: "practice",
       slug: "2020-bmt-algebra-5",
       answer: "47",
-      hints: [String.raw`Put $y=x$. Then look at $f(2)$, $f(4)$, $f(16)$, $\ldots$`],
+      hints: [String.raw`Which choice of $y$ gives $f(x^2)$ in terms of $f(x)$ alone?`],
       solution: String.raw`__Special values.__ At $x=y=1$: $f(1)^2=2f(1)$, and $f(1)>0$, so $f(1)=2$. At $y=x$: $f(x)^2=f(x^2)+2$, so
 $$f(x^2)=f(x)^2-2.$$
 __Iterate.__ Let $h_k=f\left(2^{2^k}\right)$. Then $h_0=f(2)=3$ and $h_{k+1}=h_k^2-2$. Modulo $100$:
@@ -695,18 +695,18 @@ So $\lvert b\rvert$ ranges from $1$ to $\sqrt3$, and the difference is $\sqrt3-1
       kind: "practice",
       slug: "2017-bmt-discrete-math-6",
       answer: "1296",
-      hints: [String.raw`Show first that $f(1)=1$.`],
+      hints: [String.raw`What must $f(1)$ be?`],
       solution: String.raw`__The point $1$ is fixed.__ $f(1)=f\left(f^5(1)\right)=f^5\left(f(1)\right)=1$.
 
 __No other cycles.__ Every $s$ reaches $1$, so the only cycle of $f$ is the fixed point $1$. Conversely, if $f(1)=1$ and every element eventually reaches $1$, the path from $s$ to $1$ passes through distinct elements other than $1$, so it has at most $5$ steps and $f^5(s)=1$.
 
-__Count.__ Such an $f$ is a tree on the six elements with every edge pointing toward $1$. By Cayley's formula there are $6^{6-2}=\boxed{1296}$ trees on six labelled vertices, and each gives exactly one such $f$.`
+__Count.__ Such an $f$ is a tree on the six elements with every edge pointing toward $1$. By Cayley's formula, proved in Chapter C3.8, there are $6^{6-2}=\boxed{1296}$ trees on six labelled vertices, and each gives exactly one such $f$.`
     },
     "h-amc24": {
       kind: "practice",
       slug: "2024-amc-12a-25",
       answer: "B",
-      hints: [String.raw`A graph is symmetric about $y=x$ exactly when the function is its own inverse. When is a fractional-linear map its own inverse?`],
+      hints: [String.raw`What does reflection in $y=x$ turn a function into?`],
       solution: String.raw`__Symmetry means involution.__ Reflecting in $y=x$ swaps the roles of $x$ and $y$, so the graph is symmetric exactly when the function equals its inverse.
 
 __$c=0$.__ Then $d\ne0$ and the graph is the line $y=\frac adx+\frac bd$. A horizontal line ($a=0$) is not symmetric. A line is its own inverse when its slope is $-1$, or when it is $y=x$. Slope $-1$: $a=-d$, with $10$ choices of $d$ and $11$ of $b$, giving $110$. The line $y=x$: $a=d\ne0$, $b=0$, giving $10$. Together, $120$.
@@ -732,7 +732,7 @@ __Count.__ There are $T_{n-1}+1$ zeros, so their sum is $n\left(\frac{n(n-1)}2+1
       kind: "practice",
       slug: "2025-aime-i-11",
       answer: "259",
-      hints: [String.raw`Every intersection has $0\le x\le34$. On the period $[4k-1,4k+3)$ the graph is $y=x-4k$ and then $y=4k+2-x$. Substitute $x=34y^2$ into each.`],
+      hints: [String.raw`How large can $x$ be at an intersection, and what is the equation of each straight piece up to there?`],
       solution: String.raw`__Which periods.__ Since $\lvert f\rvert\le1$, an intersection has $\lvert y\rvert\le1$ and $x=34y^2\le34$, so only the periods $[4k-1,4k+3)$ with $0\le k\le8$ matter.
 
 __Rising pieces.__ On $[4k-1,4k+1)$, $y=x-4k$, so $34y^2-y-4k=0$. A root is valid exactly when $-1\le y<1$, since then $x=4k+y$ lies in the piece. For $k\le8$ both roots satisfy this (for $k=8$ they are $\frac{1\pm\sqrt{4353}}{68}$, between $-1$ and $1$). Each pair sums to $\frac1{34}$: nine pairs give $\frac9{34}$.
@@ -745,7 +745,7 @@ __Total.__ $\frac9{34}-\frac8{34}+\frac{-1+5\sqrt{185}}{68}=\frac{1+5\sqrt{185}}
       kind: "practice",
       slug: "2018-aime-ii-10",
       answer: "756",
-      hints: [String.raw`The condition says $f$ fixes every value of $f\circ f$. So every element is at most two steps from a fixed point.`],
+      hints: [String.raw`What does the condition say about the element $f(f(x))$?`],
       solution: String.raw`__Structure.__ Put $y=f(f(x))$; the condition says $f(y)=y$. So every element reaches a fixed point within two steps. Let $F$ be the set of fixed points, $D_1$ the other elements whose image is in $F$, and $D_2$ the rest, whose images lie in $D_1$ (they cannot lie in $D_2$, or the element would need three steps). Conversely any such arrangement works.
 
 __Count.__ With $\lvert F\rvert=k$ and $m=5-k$ other elements, choose $D_1$ of size $j$, map it into $F$ in $k^j$ ways and map the other $m-j$ elements into $D_1$ in $j^{m-j}$ ways:
@@ -761,7 +761,7 @@ The total is $205+380+150+20+1=\boxed{756}$.`
       kind: "practice",
       slug: "2003-hmmt-february-algebra-10",
       answer: "-5/21",
-      hints: [String.raw`Write the condition as $(x+7)P(2x)=8xP(x+1)$. Substituting $x=0$, $x=-7$ and then $x=-3$ finds three roots.`],
+      hints: [String.raw`Clear the denominators. Which values of $x$ make one side zero?`],
       solution: String.raw`__A polynomial identity.__ $8-\dfrac{56}{x+7}=\dfrac{8x}{x+7}$, so $(x+7)P(2x)=8xP(x+1)$ for infinitely many $x$, hence for all $x$.
 
 __The degree.__ If $P$ has degree $d$ and leading coefficient $\ell$, the leading terms are $2^d\ell x^{d+1}$ and $8\ell x^{d+1}$, so $d=3$.

@@ -366,4 +366,16 @@ q=44-6*sqrt(35)
 draw('aime08','Two circles in the base corners','Circle $P$ has radius $16$ and circle $Q$ is externally tangent to it.',
      dict(A=(28,96),B=(0,0),C=(56,0)),'ABCA',circles=[((104/3,16),16,'given'),((4*q/3,q),q,'key')])
 
+# == Figures added in the volume review (2026-12-22) ==
+# The two members tangent to y = x + 3 (p-member)
+t1,t2=3-2*sqrt(5),3+2*sqrt(5)
+r1,r2=sqrt(t1*t1-1),sqrt(t2*t2-1)
+assert close(abs(t1+3)/sqrt(2),r1) and close(abs(t2+3)/sqrt(2),r2) and close(r1*r1+r2*r2,56)
+f1,f2=foot((t1,0),(0,3),(1,4)),foot((t2,0),(0,3),(1,4))
+from figlib import Fig
+fm=Fig('member','The line y equals x plus 3 and the two circles of the family that touch it, with centers on the x-axis','The two members of the family that touch $y=x+3$, with centers $(3\\pm2\\sqrt5,0)$. All members meet the $x$-axis at points $x_1$, $x_2$ with $x_1x_2=1$.',(-4,15.2,-7.6,12),width=330)
+fm.seg((-3.5,0),(15,0)); fm.seg((0,-5),(0,11)); fm.seg((-3.7,-.7),(7.5,10.5),'key')
+for t,r,q in ((t1,r1,f1),(t2,r2,f2)): fm.circle((t,0),r); fm.dot((t,0),2.8); fm.dot(q,2.8); fm.seg((t,0),q,'aux')
+gallery.figs['member']=fm.svg()
+
 gallery.write()

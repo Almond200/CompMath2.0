@@ -260,6 +260,13 @@ def polya(a, c, n):  # small exact check: probabilities by walking the urn
 d = polya(2, 1, 6)
 assert all(d[2 + kk] == F(2 * (kk + 1), 7 * 8) for kk in range(7))
 
+# c-doors: posterior of door 1 under the four mechanisms behind the same report
+def door1(L): return F(L[0]) / sum(map(F, L))
+doors = {"A": (F(1, 2), F(1, 2), 0), "B": (F(1, 2), 1, 0), "C": (1, 1, 0), "D": (1, 1, 0)}
+hits = [k for k, L in doors.items() if door1(L) == F(1, 3)]
+assert len(hits) == 1
+V["c-doors"] = hits[0]
+
 LIVE = live_keys()
 def one(k): return k[0] if isinstance(k, list) and len(k) == 1 else k
 def same(v, key):

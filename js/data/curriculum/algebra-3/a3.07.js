@@ -29,7 +29,7 @@ This is the identity of Section A3.4.3, now with any starting index and both bou
 
 __Proof.__ Expand the left side: each $B_k$ with $m<k<n$ appears twice, as $a_kB_k$ and as $-a_{k+1}B_k$, giving $-(a_{k+1}-a_k)B_k$. The two ends are $a_nB_n$ and $-a_{m+1}B_m$, each appearing once.
 
-The theorem holds for any starting index, and it keeps both boundary terms. With $a_k=k$, $B_k=S_k$ and $m=0$ it is the opening's identity, since $S_0=0$. It is useful when the $B_k$ are simpler than their differences, or when the differences $a_{k+1}-a_k$ are simpler than the $a_k$.
+With $a_k=k$, $B_k=S_k$ and $m=0$ it is the opening's identity, since $S_0=0$. It is useful when the $B_k$ are simpler than their differences, or when the differences $a_{k+1}-a_k$ are simpler than the $a_k$.
 
 ### Writing a term as a difference
 
@@ -125,9 +125,9 @@ A double sum over pairs $(a,b)$ can be grouped by the value of $ab$. The pairs w
 
 ### Practice
 
-{{item:p-hmmt08}}
+{{item:p-pumac11}}
 
-{{item:p-pumac11}}` },
+{{item:p-hmmt08}}` },
     "A3.7.4": { body: String.raw`### Shift and subtract
 
 For $r\ne1$, let $T_n=\sum_{k=0}^nk\,r^k$. Multiplying by $r$ shifts every term one place, and subtracting leaves a geometric sum plus one leftover term:
@@ -167,7 +167,7 @@ Let $\omega=-\frac12+\frac{\sqrt3}2i$, a cube root of unity (Section A2.20.4): $
 
 :::theorem filter | Selecting a residue class modulo 3 | roots-of-unity filter
 For a polynomial $A(x)=\sum a_kx^k$ and $r\in\{0,1,2\}$,
-$$\sum_{k\equiv r\ (\mathrm{mod}\ 3)}a_k=\frac13\left(A(1)+\omega^{-r}A(\omega)+\omega^{-2r}A(\omega^2)\right).$$
+$$\begin{aligned}&\sum_{k\equiv r\ (\mathrm{mod}\ 3)}a_k\\&\quad=\frac13\left(A(1)+\omega^{-r}A(\omega)+\omega^{-2r}A(\omega^2)\right).\end{aligned}$$
 :::
 
 __Proof.__ The right side is $\frac13\sum_ka_k\left(1+\omega^{k-r}+\omega^{2(k-r)}\right)$, and the bracket is $3$ when $k\equiv r$ and $0$ otherwise.
@@ -213,9 +213,9 @@ As $n$ grows, the partial products decrease to $\frac12$, and the error is exact
 
 {{item:p-lehigh07}}
 
-{{item:p-ahsme71}}
-
 {{item:p-duke22}}
+
+{{item:p-ahsme71}}
 
 {{item:p-hmmt01}}
 
@@ -318,7 +318,7 @@ __Telescope.__ $\dfrac1{n\,d_n^2}=\dfrac1{n(n+1)}=\dfrac1n-\dfrac1{n+1}$, and th
       kind: "practice",
       slug: "2011-smt-advanced-2",
       answer: "33/2",
-      hints: [String.raw`Split $\dfrac{7n+32}{n(n+2)}$ into partial fractions, then compare $9\left(\frac34\right)^n$ with $\left(\frac34\right)^{n+2}$.`],
+      hints: [String.raw`After splitting the fraction, how do the two coefficients compare with the powers of $\frac34$?`],
       solution: String.raw`__Partial fractions.__ $\dfrac{7n+32}{n(n+2)}=\dfrac{16}n-\dfrac9{n+2}$. With $x=\frac34$, note $9x^n=16x^{n+2}$, so each term is
 $$16\left(\frac{x^n}n-\frac{x^{n+2}}{n+2}\right),$$
 a difference with a gap of two.
@@ -444,8 +444,8 @@ $$\sum_{k=1}^\infty\frac k{2^k}\cdot\frac1{2^k}=\sum_{k=1}^\infty\frac k{4^k}=\f
       kind: "practice",
       slug: "2011-pumac-division-a-number-theory-5",
       answer: "36",
-      hints: [String.raw`$d(n)$ is the number of pairs $(a,b)$ of positive integers with $ab=n$.`],
-      solution: String.raw`Group the double sum by products, as at the end of Section A3.7.3:
+      hints: [String.raw`Which pairs of positive integers does $d(n)$ count?`],
+      solution: String.raw`Group the double sum by products, as described above:
 $$\sum_{n\ge1}\frac{d(n)}{n^2}=\sum_{a,b\ge1}\frac1{a^2b^2}=\left(\sum_{a\ge1}\frac1{a^2}\right)^2=\frac{\pi^4}{36}.$$
 The terms are positive, so the regrouping is safe. So $p(x)=\dfrac{x^4}{36}$; it is the only such polynomial with rational coefficients because $\pi$ is not a root of any nonzero one, as the problem's word "unique" also says. Then $p(6)=\dfrac{1296}{36}=\boxed{36}$.`
     },
@@ -525,7 +525,7 @@ The sum is $3+18=\boxed{21}$.`
       kind: "practice",
       slug: "2015-bmt-analysis-7",
       answer: "-2^37",
-      hints: [String.raw`The signs $1,-1,1,\ldots$ on the even powers are the values of $i^{2k}$. Evaluate $(1+x)^{75}$ at $x=i$.`],
+      hints: [String.raw`For which number $x$ do the even powers $x^{2k}$ have the signs $1,-1,1,\ldots$?`],
       solution: String.raw`__The real part.__ In $(1+i)^{75}=\sum_m\binom{75}mi^m$, the even $m=2k$ give the real terms $(-1)^k\binom{75}{2k}$. So the sum is the real part of $(1+i)^{75}$.
 
 __Polar form.__ $1+i=\sqrt2\,e^{i\pi/4}$, so $(1+i)^{75}=2^{75/2}e^{75i\pi/4}$. Since $\frac{75\pi}4=18\pi+\frac{3\pi}4$, the real part is $2^{75/2}\cos\frac{3\pi}4=-2^{75/2}\cdot\frac{\sqrt2}2=\boxed{-2^{37}}$.
@@ -568,7 +568,7 @@ Since $\alpha>1$, this tends to $1+\alpha=4+\sqrt{10}$. So $m=4$, $n=10$ and $10
       kind: "practice",
       slug: "2007-lehigh-math-contest-23",
       answer: "52/21",
-      hints: [String.raw`Track the fraction of the strip behind the ant. Stretching does not change it.`],
+      hints: [String.raw`Which quantity does a stretch leave unchanged?`],
       solution: String.raw`__Fractions.__ During minute $j$ the strip is $80+40(j-1)=40(j+1)$ cm long, so the ant covers the fraction $\dfrac{42}{40(j+1)}=\dfrac{21}{20}\cdot\dfrac1{j+1}$ of it. Stretching keeps the fraction already covered.
 
 __Add.__ After two minutes the fraction is $\dfrac{21}{20}\left(\dfrac12+\dfrac13\right)=\dfrac78$. A third full minute would add $\dfrac{21}{20}\cdot\dfrac14>\dfrac18$, so the ant finishes during minute $3$. The strip is then $160$ cm long and the ant needs $\frac18\cdot160=20$ cm, which takes $\frac{20}{42}=\frac{10}{21}$ minute. The total is $2+\frac{10}{21}=\boxed{\dfrac{52}{21}}$ minutes.
@@ -585,7 +585,7 @@ The fractions are a harmonic series, so the ant would reach the end of any strip
       kind: "practice",
       slug: "2022-duke-math-meet-individual-3",
       answer: "1",
-      solution: String.raw`Let $x=2022$. Multiply the numerator by $x-1$: the product collapses as in the previous problem, to $x^{2^{2023}}-1$, since the exponents in the numerator run $2^0,2^1,\ldots,2^{2022}$. The denominator is a geometric sum, equal to $\dfrac{x^{2^{2023}}-1}{x-1}$. So the numerator and denominator are equal, and the value is $\boxed1$.`
+      solution: String.raw`Let $x=2022$. Multiply the numerator by $x-1$: each factor squares the power, $(x-1)(x+1)=x^2-1$ and so on, and the product collapses to $x^{2^{2023}}-1$, since the exponents in the numerator run $2^0,2^1,\ldots,2^{2022}$. The denominator is a geometric sum, equal to $\dfrac{x^{2^{2023}}-1}{x-1}$. So the numerator and denominator are equal, and the value is $\boxed1$.`
     },
     "p-hmmt01": {
       kind: "practice",
@@ -598,7 +598,7 @@ The fractions are a harmonic series, so the ant would reach the end of any strip
       kind: "practice",
       slug: "2026-amc-12a-23",
       answer: "D",
-      solution: String.raw`__The product.__ As in the previous problem, the product equals $\dfrac1{1-x}$, since $0<x<1$.
+      solution: String.raw`__The product.__ As in {{ref:p-hmmt01}}, the product equals $\dfrac1{1-x}$, since $0<x<1$.
 
 __Clear the denominator.__ We need $ax^2+bx+c$ with $(1-x)(ax^2+bx+c)=1$. Expanding and replacing $x^3$ by $1-x^2$:
 $$\begin{aligned}&(1-x)(ax^2+bx+c)\\&\quad=c+(b-c)x+(a-b)x^2-a(1-x^2)\\&\quad=(c-a)+(b-c)x+(2a-b)x^2.\end{aligned}$$
@@ -641,7 +641,7 @@ So $c-a=1$, $b=c$ and $2a=b$, giving $a=1$, $b=c=2$. Check: $(1-x)(x^2+2x+2)=2-x
       kind: "practice",
       slug: "2022-smt-general-23",
       answer: "1",
-      hints: [String.raw`Write $\dfrac1{24691-2j}=1-\dfrac{24690-2j}{24691-2j}$.`, String.raw`Let $P_j$ be the product in the $j$th term. Compare $P_{j+1}$ with $P_j$.`],
+      hints: [String.raw`How is $\dfrac1{24691-2j}$ related to the next factor of the product?`, String.raw`What is the difference between the product in one term and the product in the next?`],
       solution: String.raw`__A difference of products.__ Let $P_j=\displaystyle\prod_{k=1}^{j-1}\frac{24690-2k}{24691-2k}$, so $P_1=1$ and $P_{j+1}=P_j\cdot\dfrac{24690-2j}{24691-2j}$. Since $\dfrac1{24691-2j}=1-\dfrac{24690-2j}{24691-2j}$, the $j$th term is $P_j-P_{j+1}$.
 
 __Telescope.__ The sum is $P_1-P_{12346}$. The product $P_{12346}$ contains the factor with $k=12345$, whose numerator is $24690-24690=0$. So the sum is $\boxed1$.`
@@ -650,7 +650,7 @@ __Telescope.__ The sum is $P_1-P_{12346}$. The product $P_{12346}$ contains the 
       kind: "practice",
       slug: "2015-amc-12b-25",
       answer: "B",
-      hints: [String.raw`Place the bee in the complex plane. With $w=e^{i\pi/6}$, the $j$th flight is $(j+1)w^j$.`, String.raw`Shift and subtract: compute $(1-w)S$, and use $w^{12}=1$.`],
+      hints: [String.raw`Which complex number describes each flight?`, String.raw`Each term is a weight times a power. Which step of Section A3.7.4 removes the weight?`],
       solution: String.raw`__Complex numbers.__ With $w=e^{i\pi/6}$, the bee's flights are $1,2w,3w^2,\ldots$, so $P_{2015}$ is
 $$S=\sum_{j=0}^{2014}(j+1)w^j$$
 ({{ref:fig:amc15}}).
@@ -665,7 +665,7 @@ __The distance.__ $\lvert1-w\rvert=2\sin15^\circ=\dfrac{\sqrt6-\sqrt2}2$, so $\l
       kind: "practice",
       slug: "2017-bmt-analysis-10",
       answer: "-1/2017",
-      hints: [String.raw`Write $H_n=\sum_{k\le n}\frac1k$ and reverse the order: for fixed $k$, sum $(-1)^n\binom Nn$ over $n\ge k$.`, String.raw`Pascal's rule gives $\sum_{n=0}^m(-1)^n\binom Nn=(-1)^m\binom{N-1}m$.`],
+      hints: [String.raw`Each $H_n$ is itself a sum. What does the double sum look like in the other order?`, String.raw`What does Pascal's rule do to $\sum_{n=0}^m(-1)^n\binom Nn$?`],
       solution: String.raw`__Reverse the order.__ Let $N=2017$. Then
 $$\sum_{n=1}^N\binom Nn(-1)^nH_n=\sum_{k=1}^N\frac1k\sum_{n=k}^N(-1)^n\binom Nn.$$
 __The inner sum.__ Writing $\binom Nn=\binom{N-1}n+\binom{N-1}{n-1}$ makes the partial alternating sum telescope: $\sum_{n=0}^m(-1)^n\binom Nn=(-1)^m\binom{N-1}m$. The full sum is $(1-1)^N=0$, so
@@ -678,7 +678,7 @@ The answer is $\boxed{-\dfrac1{2017}}$.`
       kind: "practice",
       slug: "2016-pumac-division-a-algebra-8",
       answer: "4033",
-      hints: [String.raw`Write $m=2^a3^b$, so the denominator is $1-x^{6m}$. Expand each term as a geometric series for $\lvert x\rvert<1$.`, String.raw`Every positive integer is $m\,t$ in exactly one way with $m=2^a3^b$ and $t$ prime to $6$.`],
+      hints: [String.raw`For $\lvert x\rvert<1$, which powers of $x$ appear when one term is expanded?`, String.raw`In how many ways is a positive integer the product of a number $2^a3^b$ and a number prime to $6$?`],
       solution: String.raw`__Expand.__ Let $m=2^a3^b$; then $2^{a+1}3^{b+1}=6m$. For $\lvert x\rvert<1$,
 $$\begin{gathered}\frac{x^m}{1-x^{6m}}=\sum_{t\equiv1\ (\mathrm{mod}\ 6)}x^{mt},\\\frac{x^{-m}}{1-x^{-6m}}=-\frac{x^{5m}}{1-x^{6m}}=-\sum_{t\equiv5\ (\mathrm{mod}\ 6)}x^{mt}.\end{gathered}$$
 __Regroup.__ So $f(x)-f\left(\frac1x\right)=\sum x^{mt}$ over all $m=2^a3^b$ and all $t\ge1$ prime to $6$. Every positive integer $N$ arises exactly once, with $m$ the part of $N$ made of $2$s and $3$s. Hence
@@ -689,7 +689,7 @@ __Solve.__ If $\lvert y\rvert<1$, then $\dfrac y{1-y}=2016$ gives $y=\dfrac{2016
       kind: "practice",
       slug: "2019-hmmt-february-algebra-and-number-theory-7",
       answer: "1/54",
-      hints: [String.raw`The factor $\dfrac1{4^{a+b+c}(a+b)(b+c)(c+a)}$ does not change when $a$, $b$, $c$ are permuted. Average the numerator over all six orders.`],
+      hints: [String.raw`Which part of the term does not change when $a$, $b$, $c$ are permuted? What does that allow you to do with the rest?`],
       solution: String.raw`__Symmetrize.__ The terms are positive, and renaming the variables does not change the sum. So the numerator $ab(3a+c)=3a^2b+abc$ may be replaced by its average over the six orders of $(a,b,c)$. The term $3a^2b$ averages to $\frac12\sum_{\text{sym}}a^2b$, where $\sum_{\text{sym}}a^2b$ is the sum of the six products $a^2b,a^2c,b^2a,b^2c,c^2a,c^2b$; and $abc$ stays $abc$.
 
 __Factor.__ $(a+b)(b+c)(c+a)=\sum_{\text{sym}}a^2b+2abc$, so the averaged numerator is exactly $\frac12(a+b)(b+c)(c+a)$. The sum becomes

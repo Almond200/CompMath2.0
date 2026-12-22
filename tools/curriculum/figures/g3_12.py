@@ -597,7 +597,8 @@ cs = [(-(R / 3) * Vv / np.linalg.norm(Vv), 2 * R / 3) for Vv in verts]; pts_ = [
 for (c1, r1), (c2, r2) in itertools.combinations(cs, 2):
     dv = c2 - c1; dl = d(c1, c2); aa = (r1 * r1 - r2 * r2 + dl * dl) / (2 * dl); hh = sqrt(r1 * r1 - aa * aa); m_ = c1 + aa * dv / dl
     w_ = rot(dv / dl, pi / 2); pts_ += [m_ + hh * w_, m_ - hh * w_]
-small = sorted(pts_, key=lambda p: np.linalg.norm(p))[:3]; assert close(d(small[0], small[1]), sqrt(351) - sqrt(27))
+small = sorted(sorted(pts_, key=lambda p: np.linalg.norm(p))[:3], key=lambda p: sort_angle(p[1], p[0]))   # by angle: their distances are equal, so sorting by distance alone depends on the machine
+assert close(d(small[0], small[1]), sqrt(351) - sqrt(27))
 f = fig("aime22", "Equilateral triangle ABC in the circle ω of radius 18, the three circles each tangent to two sides and internally to ω, and the small equilateral triangle formed by three of their meeting points",
         r"Each of the three circles has radius $12$ and its center is $6$ from the center of $\omega$.", verts, [(V(0, 0), R)], width=320)
 circ(f, V(0, 0), R); poly(f, verts)

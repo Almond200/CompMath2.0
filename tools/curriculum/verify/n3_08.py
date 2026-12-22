@@ -105,6 +105,8 @@ V["p-duke15"] = next(n for n in range(1, 10 ** 6) if 9 * n == rev(n))
 V["c-alt"] = A(5097) + A(3958) - A(9055)
 V["e-aime15"] = next(n for n in range(1, 10 ** 5) if S(n) == 20 and S(n + 864) == 20)
 k = int("9" * 13 + "8" + "999"); assert S(k) == 152 and str(k).endswith("8999"); V["c-trail"] = S(k + 1)
+# c-digit: S(n+1)-S(n) is always 1 mod 9; the other three statements fail
+assert all((S(n + 1) - S(n)) % 9 == 1 for n in range(1, 10 ** 5)) and S(108) != S(99) and S(10) != S(9) + 1 and S(10) != 2 * S(5); V["c-digit"] = "B"
 n, s = 1, 1
 while True:                                                        # e-eleven, by direct digit sums
     s2 = S(n + 1)

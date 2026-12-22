@@ -13991,6 +13991,91 @@ window.MATH_REVIEW_GUIDANCE = {
       }
     }
   },
+  "2016-cmimc-algebra-8": {
+    "practiceCard": "root-transformations",
+    "insight": "A sum of 1/(r − a) over all the roots of P is read from the polynomial P(x + a), whose roots are r − a: minus its linear coefficient over its constant term. Partial fractions at a = i and a = −i turn 1/(r² + 1) into two such sums, and they are conjugates.",
+    "check": "Multiply out (21 + 20i)(2 + 7i) with all four products: 42 + 147i + 40i − 140 = −98 + 187i. The imaginary part is 187.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of 1/(r² + 1) needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Summing 1/(r − a) over the roots",
+          "task": "Let P(x) = x² − 5x + 6. Write P(x + 1), and use its last two coefficients to find the sum of 1/(r − 1) over the roots r of P. Check it with r = 2 and r = 3.",
+          "card": "root-transformations"
+        },
+        "starting": {
+          "label": "Splitting 1/(r² + 1)",
+          "task": "Find constants A and B with 1/(r² + 1) = A/(r − i) + B/(r + i).",
+          "card": "partial-fractions"
+        },
+        "recognition": {
+          "label": "Seeing that the two sums are conjugates",
+          "task": "P has real coefficients. Explain why the sum of 1/(r + i) is the conjugate of the sum of 1/(r − i), and what their difference divided by 2i is."
+        },
+        "carelessness": {
+          "label": "Powers of i, or the complex division",
+          "task": "Compute i³, i¹⁹ and i²⁰, then P(i) and P′(i). Divide by multiplying above and below by the conjugate of the denominator, and write all four products."
+        },
+        "timing": {
+          "label": "Expanding the whole polynomial P(x + i)",
+          "task": "Only the constant term and the coefficient of x are needed. Write each as one line from the binomial theorem."
+        },
+        "connect": {
+          "label": "I understood the steps but could not connect them.",
+          "task": "Write the three steps in order: split the fraction, find one of the two sums from P(x + i), and take its imaginary part."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you built the polynomial with roots r² + 1, check that its last two coefficients have the ratio 187/53 up to sign."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-cmimc-number-theory-4": {
+    "practiceCard": "multiplicative-functions",
+    "insight": "R(n) and Q(n) are products over the primes of n, so compare the whole of R(n) with the whole of Q(n): an exponent e ≥ 2 adds the primes of e^e to R, and those can be supplied by any prime power in Q, not only by the prime that carries e.",
+    "check": "Only n with a repeated prime can fail. Check 18 = 2·3²: R = 4 and Q = 2²·3³, so it works, although 4 does not divide 3³.",
+    "diagnostic": {
+      "question": "Which step in deciding when R(n) divides Q(n) needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Comparing two products prime by prime",
+          "task": "For n = 50 = 2·5², write R(n) and Q(n) as products of prime powers and decide whether R(n) divides Q(n).",
+          "card": "multiplicative-functions"
+        },
+        "starting": {
+          "label": "Seeing which n can fail",
+          "task": "Explain why R(n) = 1 when every exponent of n is 1, and list the n ≤ 70 with some exponent at least 2."
+        },
+        "recognition": {
+          "label": "Matching each prime of R(n) with the same prime in Q(n)",
+          "task": "For n = 54 = 2·3³, find v₃(R(n)) and v₃(Q(n)), then v₂ of each, and decide."
+        },
+        "carelessness": {
+          "label": "Leaving out n = 1, or testing each prime on its own",
+          "task": "Say what R(1) and Q(1) are, and why 4 ∤ 3³ does not stop 18 from working."
+        },
+        "timing": {
+          "label": "Checking every n one at a time",
+          "task": "Group the n ≤ 70 with a repeated prime by their exponent pattern (2², 3², 2³, …) and decide each group once."
+        },
+        "connect": {
+          "label": "I understood the steps but could not connect them.",
+          "task": "List the n ≤ 70 that have a repeated prime, compute R(n) and Q(n) for each, count the failures and subtract from 70."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you counted failures prime by prime, recheck 18, 50 and 54 with the whole products, and compare your count with 57."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2016-cmimc-number-theory-6": {
     "practiceCard": "crt",
     "insight": "Split 2016 = 2⁵·3²·7 by the Chinese remainder theorem. Modulo each prime power, a^m ≡ a for some m > 1 exactly when a is 0 or a unit there, so count those residues and multiply.",
@@ -16306,6 +16391,93 @@ window.MATH_REVIEW_GUIDANCE = {
         "different": {
           "label": "I attempted a different approach.",
           "task": "Rebuild the cubic from the proposed sequence and test the constant term against the nonzero-root condition."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-smt-algebra-10": {
+    "practiceCard": "chebyshev-polynomials",
+    "insight": "With x = 2cos t, the cubic x³ − 3x becomes 2cos 3t. So iterating it n times gives 2cos(3ⁿt), and the roots of every iterate are explicit.",
+    "check": "Test n = 1: f(x)/x = x² − 3 has roots √3 and −√3, so the sum is 2/3. Your formula (9ⁿ − 1)/12 must give 2/3 at n = 1.",
+    "diagnostic": {
+      "question": "Which step in summing 1/r² over the roots needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Finding a formula for the iterates",
+          "task": "Write f(2cos t) with the triple-angle identity. Then write f(f(2cos t)) and state the pattern.",
+          "card": "chebyshev-polynomials"
+        },
+        "concept": {
+          "label": "Summing the squared cosecants or secants",
+          "task": "For N = 3, compute csc² 60° + csc² 120° and compare it with (N² − 1)/3. Then repeat for N = 9 with a calculator.",
+          "card": "cosecant-cotangent-square-sums"
+        },
+        "starting": {
+          "label": "Using coefficients in place of the roots",
+          "task": "For c₁ + c₃u + c₅u² + … with u = x², the sum of 1/u over its roots is −c₃/c₁. Explain why the sum of 1/r² over the roots r = ±√u is twice that."
+        },
+        "carelessness": {
+          "label": "A factor of 2, or the root 0",
+          "task": "Each value r² belongs to two roots, r and −r, and 0 is not a root of f(x)/x. Check both points on f(x)/x = x² − 3."
+        },
+        "timing": {
+          "label": "Expanding the iterates",
+          "task": "Do not expand. Only the roots, or the two lowest coefficients, are needed. Find those two for f(f(x)) without writing the other terms."
+        },
+        "connect": {
+          "label": "I understood the steps but could not connect them.",
+          "task": "Write the three steps in order: substitute x = 2cos t, list the nonzero roots, and sum 1/r² with N = 3ⁿ."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you used a recurrence for the sum Sₙ, check that S₁ = 2/3 and S₂ = 20/3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-girls-in-math-at-yale-individual-12": {
+    "practiceCard": "completing-the-square",
+    "insight": "In the logarithms a, b, c the constraint is a ball: a² + b² + c² ≤ 24a + 16b + 18c. The largest value of a linear expression on a ball is its value at the center plus the radius times the length of the coefficient vector.",
+    "check": "The center is (12, 8, 9) and 144 + 64 + 81 = 289 = 17². At the center (5a + 3b + c)/2 is 93/2, so the maximum must be larger than 46.5.",
+    "diagnostic": {
+      "question": "Which step in finding the maximum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Rewriting the inequality in logarithms",
+          "task": "Let a = log x. Write log(x^(log x)) and log √(x¹²) in terms of a. Then clear the denominator, and say why its sign is known.",
+          "card": "take-logs-linearize"
+        },
+        "recognition": {
+          "label": "Seeing the constraint as a ball",
+          "task": "Complete the squares in a² + b² ≤ 6a + 8b and name the center and the radius.",
+          "card": "completing-the-square"
+        },
+        "concept": {
+          "label": "Maximizing a linear expression on a ball",
+          "task": "Find the largest value of 3a + 4b when (a − 1)² + (b − 2)² ≤ 25, and the point where it occurs.",
+          "card": "cauchy-schwarz"
+        },
+        "carelessness": {
+          "label": "The factor ½ or the arithmetic",
+          "task": "There are two square roots: the base gives 4 · ½ = 2, and the target is ½(5a + 3b + c). Recompute 5 · 12 + 3 · 8 + 9 and 12² + 8² + 9²."
+        },
+        "timing": {
+          "label": "Using too many variables at once",
+          "task": "Solve the version with x and y only first: the same three steps, with a circle in place of a ball."
+        },
+        "connect": {
+          "label": "I understood the steps but could not connect them.",
+          "task": "Write the steps in order: take logarithms, complete the squares, bound the linear expression, and check that the equality point has a, b, c > 0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you used Lagrange multipliers, the point should be (12, 8, 9) plus 17/√35 times (5, 3, 1)."
         },
         "none": {
           "label": "None of these describes my difficulty."

@@ -757,7 +757,7 @@ The length of the bisector is given by $AB^2=AP\cdot AQ-PB\cdot BQ=\tfrac{75}{2}
       kind: "practice",
       answer: "18+2sqrt(21)",
       slug: "2018-cmimc-geometry-6",
-      hints: [String.raw`The distance between the centers of $\omega_1$ and $\omega_2$ can be found in two ways.`],
+      hints: [String.raw`In how many ways can you find the distance between the centers of $\omega_1$ and $\omega_2$?`],
       solution: String.raw`Let $\Gamma$ have center $O$ and radius $R$. In {{ref:fig:cmimc18}} the centers $K$ and $L$ of $\omega_1,\omega_2$ lie on the radii to $X$ and $Y$, with $OK=R-12$ and $OL=R-15$.
 
 {{fig:cmimc18}}
@@ -849,7 +849,9 @@ using circle $AEFM$ in the second step and circle $BFDM$ in the fourth. Hence $M
       kind: "practice",
       answer: "56",
       problem: String.raw`Find the sum of the squared radii of all members of $x^2+y^2-2tx+1=0$ that are tangent to the line $y=x+3$.`,
-      solution: String.raw`A member has center $(t,0)$ and $r^2=t^2-1$. Its distance to $x-y+3=0$ is $|t+3|/\sqrt2$, so tangency means $(t+3)^2=2(t^2-1)$, that is, $t^2-6t-11=0$. The roots $3\pm2\sqrt5$ both have $|t|>1$, so both are real circles. The sum of $t^2-1$ is $(t_1+t_2)^2-2t_1t_2-2=36+22-2=56$.`
+      solution: String.raw`A member has center $(t,0)$ and $r^2=t^2-1$. Its distance to $x-y+3=0$ is $|t+3|/\sqrt2$, so tangency means $(t+3)^2=2(t^2-1)$, that is, $t^2-6t-11=0$. The roots $3\pm2\sqrt5$ both have $|t|>1$, so both are real circles. The sum of $t^2-1$ is $(t_1+t_2)^2-2t_1t_2-2=36+22-2=56$. {{ref:fig:member}} shows both circles.
+
+{{fig:member}}`
     },
     "p-amc06": {
       kind: "practice",
@@ -1051,7 +1053,7 @@ $$XY=18\sin P=36\sin\tfrac P2\cos\tfrac P2=4\sqrt{14}.$$`
       kind: "practice",
       answer: "254",
       slug: "2008-aime-ii-11",
-      hints: [String.raw`Both circles rest on $BC$. Measure the three pieces of $BC$.`],
+      hints: [String.raw`Both circles rest on $BC$. Into which pieces do they divide it?`],
       solution: String.raw`Let $Q$ have radius $q$. The base angles satisfy $\cos C=28/100=7/25$, so $\tan\tfrac C2=\sqrt{\tfrac{18}{32}}=\tfrac34$. Circle $P$ in the corner at $C$ touches $BC$ at $16\cdot\tfrac43=\tfrac{64}3$ from $C$, and circle $Q$ touches it at $\tfrac{4q}3$ from $B$ ({{ref:fig:aime08}}). Both rest on $BC$ and touch, so their contacts are $2\sqrt{16q}=8\sqrt q$ apart:
 $$56-\frac{64}3-\frac{4q}3=8\sqrt q.$$
 This gives $q+6\sqrt q-26=0$, so $\sqrt q=\sqrt{35}-3$ and $q=44-6\sqrt{35}$. The answer is $44+6\cdot35=254$.
@@ -1060,5 +1062,5 @@ This gives $q+6\sqrt q-26=0$, so $\sqrt q=\sqrt{35}-3$ and $q=44-6\sqrt{35}$. Th
     }
   },
   review: { title: "Review Problems", items: ["r-chord", "r-kp", "r-heptagon", "r-chain", "r-family", "r-feet", "r-coaxial", "r-four", "r-hidden", "r-tangents", "r-gimy", "r-amc09", "r-tan-dist", "r-mid", "r-medial", "r-hom", "r-perp"] },
-  challenge: { title: "Challenge Problems", items: ["h-aime19", "h-aime05", "h-amc15", "h-cmimc17", "h-aime08"] }
+  challenge: { title: "Challenge Problems", items: ["h-amc15", "h-cmimc17", "h-aime08", "h-aime05", "h-aime19"] }
 };

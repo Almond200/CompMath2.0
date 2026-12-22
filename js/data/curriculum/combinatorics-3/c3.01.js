@@ -170,11 +170,11 @@ A leading zero needs care. Counting numbers with fewer than $k$ digits as $k$-di
 
 {{item:p-rank4}}
 
-{{item:p-aime06}}
+{{item:p-stacked}}
 
 {{item:p-snake}}
 
-{{item:p-stacked}}`
+{{item:p-aime06}}`
     },
     "C3.1.5": {
       body: String.raw`### Collinear triples
@@ -376,7 +376,7 @@ The first route follows the definition; the second notices that the third card i
 
 __Every record gives $m=5$.__ After that row, three numbers below $5$ and three above remain for the other two rows. A row of three of them has median below $5$ exactly when it holds at least two of the small numbers. The three small numbers split between the two rows as $3+0$ or $2+1$, in some order, so one row has at least two of them and the other at most one. One median is below $5$ and the other above, and the median of the three medians is $5$. Conversely, if $5$ is not a row median, $m\ne5$.
 
-__The count.__ There are $3$ rows for the $5$, $4\cdot4$ choices of its partners, $3!$ orders of that row and $6!$ ways to place the other six numbers:
+There are $3$ rows for the $5$, $4\cdot4$ choices of its partners, $3!$ orders of that row and $6!$ ways to place the other six numbers:
 $$Q=3\cdot16\cdot6\cdot720=207360.$$
 The remainder is $\boxed{360}$. The proof that every record works is what allowed the product; without it, the rows would have needed cases.`
     },
@@ -407,7 +407,7 @@ __Profiles.__ The first row is any of $\binom42=6$ rows. By part 1 of {{ref:prof
 - one $1$ in the first two columns and one in the last two ($2\cdot2=4$ ways): the profile is one column needing $2$, two needing $1$ and one needing $0$. Both remaining rows use the column needing $2$, and each takes one of the two columns needing $1$: $2$ completions;
 - $0011$ (one way): every column needs $1$, the third row is any of $\binom42=6$ rows and the fourth is forced: $6$ completions.
 
-__The count.__ $6\,(1\cdot1+4\cdot2+1\cdot6)=6\cdot15=\boxed{90}$. By part 2 of {{ref:profile}} the second row's choices are the products $\binom22$, $\binom21\binom21$ and $\binom22$; only the profile, not the exact columns, was needed afterwards.`
+Altogether that is $6\,(1\cdot1+4\cdot2+1\cdot6)=6\cdot15=\boxed{90}$. By part 2 of {{ref:profile}} the second row's choices are the products $\binom22$, $\binom21\binom21$ and $\binom22$; only the profile, not the exact columns, was needed afterwards.`
     },
     "c-forbid": {
       kind: "checkpoint",
@@ -451,7 +451,7 @@ __The last three rows.__
 - From $(2,2)$: this is {{ref:p-margin}}, $15$.
 - From $(3,0)$: each row omits one of the three columns and each column is omitted once, $3!=6$.
 
-__The count.__ $10\,(3\cdot36+6\cdot15+1\cdot6)=10\cdot204=\boxed{2040}$.`
+Altogether that is $10\,(3\cdot36+6\cdot15+1\cdot6)=10\cdot204=\boxed{2040}$.`
     },
     "e-aime18": {
       kind: "example",
@@ -463,7 +463,7 @@ __First failures.__ A permutation fails first at $C_k$ when its first $k$ terms 
 $$f(k)=k!-\sum_{j<k}f(j)\,(k-j)!,$$
 so $f(1)=1$, $f(2)=2-1=1$, $f(3)=6-2-1=3$, $f(4)=24-6-2-3=13$ and $f(5)=120-24-6-6-13=71$.
 
-__The count.__ By part 1 of {{ref:firstfail}},
+__Remove the failures.__ By part 1 of {{ref:firstfail}},
 $$\begin{aligned}&720-\left(1\cdot120+1\cdot24+3\cdot6+13\cdot2+71\cdot1\right)\\&\quad=720-259=\boxed{461}.\end{aligned}$$
 The permutations counted are those with no initial block at all, so $461=f(6)$, which the recursion gives too.`
     },
@@ -479,7 +479,7 @@ The permutations counted are those with no initial block at all, so $461=f(6)$, 
       answer: "71",
       problem: String.raw`How many permutations $a_1,\dots,a_5$ of $1,\dots,5$ have the property that for no $k$ with $1\le k\le4$ are $a_1,\dots,a_k$ the numbers $1,\dots,k$ in some order?`,
       solution: String.raw`By part 3 of {{ref:firstfail}}, a permutation of $\{1,\dots,5\}$ that has an initial block has a shortest one, of some length $j$, and is a block-free permutation of $\{1,\dots,j\}$ followed by any order of the rest. With the values $1,1,3,13$ of {{ref:e-aime18}} for $j=1,\dots,4$, the count is
-$$120-(1\cdot24+1\cdot6+3\cdot2+13\cdot1)=120-49=\boxed{71}.$$`
+$$\begin{aligned}&120-(1\cdot24+1\cdot6+3\cdot2+13\cdot1)\\&\quad=120-49=\boxed{71}.\end{aligned}$$`
     },
     "p-amc13": {
       kind: "practice",
@@ -489,7 +489,7 @@ $$120-(1\cdot24+1\cdot6+3\cdot2+13\cdot1)=120-49=\boxed{71}.$$`
 
 __The gaps.__ Let $d_1,d_2,d_3$ be the remainders of $x-y$, $y-z$, $z-x$ modulo $19$. Each is between $1$ and $9$, and their sum is a multiple of $19$ between $3$ and $27$, so it is $19$. Conversely, given $x$ and such a triple, $y$ and $z$ are determined. The triples of positive integers with sum $19$ number $\binom{18}2=153$; those with some entry at least $10$ number $3\binom92=108$, since two entries cannot both be that large. So there are $45$ admissible triples of gaps.
 
-__The count.__ $19\cdot45=855$, answer $\boxed{\text{(B)}}$.`
+That makes $19\cdot45=855$, answer $\boxed{\text{(B)}}$.`
     },
     "e-rank": {
       kind: "example",
@@ -561,7 +561,7 @@ $$\binom94\cdot5+\binom93\cdot3=630+252=\boxed{882}.$$`
 
 __The state.__ Reading from the units digit, the only thing the next digit needs is whether the current digit is small ($0$ to $4$) or big ($5$ to $9$). The units digit has no incoming carry, so it is one of $0,\dots,5$: five small and one big. A next digit after a small one is small in $5$ ways or big ($5$) in $1$; after a big one it is $1$ (small) or $9$ (big).
 
-__The count.__ One digit: $1,2,3,4$, so $4$. Two digits: the leading digit (from $1$ to $4$) follows a small units digit in $5\cdot4=20$ ways and a big one only as $1$: $21$. Three digits: after two digits there are $5\cdot5+1=26$ small and $5+1=6$ big states, and the leading digit gives $26\cdot4+6\cdot1=110$. The total is $4+21+110=\boxed{135}$.`
+__Digit by digit.__ One digit: $1,2,3,4$, so $4$. Two digits: the leading digit (from $1$ to $4$) follows a small units digit in $5\cdot4=20$ ways and a big one only as $1$: $21$. Three digits: after two digits there are $5\cdot5+1=26$ small and $5+1=6$ big states, and the leading digit gives $26\cdot4+6\cdot1=110$. The total is $4+21+110=\boxed{135}$.`
     },
     "c-mid": {
       kind: "checkpoint",
@@ -654,7 +654,7 @@ __A first-object count instead.__ Pairing the first boy first, his partner is a 
       answer: "100800",
       solution: String.raw`__The record is forced.__ Let $x$, $y$, $z$ be the numbers of cow–pig, cow–horse and pig–horse pairs. Every cow is in one pair, so $x+y=5$; similarly $x+z=4$ and $y+z=7$. So $x=1$, $y=4$, $z=3$: every admissible pairing has the same record.
 
-__The count.__ Choose the cow and the pig of the cow–pig pair, $5\cdot4=20$ ways. The other four cows and three pigs must all be paired with horses: choose which four horses go with cows, $\binom74=35$ ways, match them in $4!$ ways, and the other three horses with the pigs in $3!$ ways. The count is $20\cdot35\cdot24\cdot6=\boxed{100800}$.
+Choose the cow and the pig of the cow–pig pair, $5\cdot4=20$ ways. The other four cows and three pigs must all be paired with horses: choose which four horses go with cows, $\binom74=35$ ways, match them in $4!$ ways, and the other three horses with the pigs in $3!$ ways. The count is $20\cdot35\cdot24\cdot6=\boxed{100800}$.
 
 The system of equations was the record, and solving it showed that there is only one fiber, so no case split was needed.`
     },
@@ -679,7 +679,7 @@ __The probability.__ $\frac{1920}{10395}=\frac{128}{693}$, so $m+n=\boxed{821}$.
 
 __Propagation.__ Suppose the numbers $1,\dots,m$ (with $3\le m<2002$) are placed on a run of consecutive vertices, with $m-1$ and $m$ at its two ends. The empty neighbour of the end holding $m-1$ needs a value within $2$ of $m-1$, and every such value except $m+1$ is already used. So it is $m+1$ (part 1 of {{ref:forced}}), and the ends now hold $m$ and $m+1$. By induction the odd numbers run along one side from $1$ and the even numbers along the other, as in {{ref:fig:zigzag}}. The last two numbers, $2001$ and $2002$, meet and differ by $1$, so the arrangement closes up correctly.
 
-__The count.__ Every choice of position and order gives exactly one arrangement: $2002\cdot2=\boxed{4004}$. Choosing to split on the position of $1$ left every other cell forced.`
+Every choice of position and order gives exactly one arrangement: $2002\cdot2=\boxed{4004}$. Choosing to split on the position of $1$ left every other cell forced.`
     },
     "c-deadend": {
       kind: "checkpoint",
@@ -698,7 +698,7 @@ __Removing $n$.__ In a quasi-increasing permutation of $1,\dots,n$, the term aft
 
 __Inserting $n$.__ Conversely, in a quasi-increasing permutation of $1,\dots,n-1$, the number $n$ can be put at the end, or immediately before $n-1$, or immediately before $n-2$. In each case $n\le y+2$ for the next term $y$, and the term before $n$ is at most $n+2$. In any other position $n$ would precede a term below $n-2$. For $n\ge3$ these are $3$ different permutations.
 
-__The count.__ Each permutation of $1,\dots,n-1$ has exactly $3$ extensions, so the count triples from $n=2$ on, where both permutations work: $2\cdot3^5=\boxed{486}$.`
+Each permutation of $1,\dots,n-1$ has exactly $3$ extensions, so the count triples from $n=2$ on, where both permutations work: $2\cdot3^5=\boxed{486}$.`
     },
     "p-hmmt23": {
       kind: "practice",
@@ -712,7 +712,7 @@ __The rest.__ Put the $5$ in any of $9$ cells and the $4$ in any of $4$ cells; b
 - $R'$ has maximum $1$: its cells are $1$. If $R''$ has maximum $2$ and $C''$ maximum $3$, the shared cell is at most $2$, so the last cell of $C''$ is $3$, and $R''$'s three cells from $\{1,2\}$ include a $2$: $7$ ways. If $R''$ has maximum $3$ and $C''$ maximum $2$, the two cells of $C''$ outside $R'$ are from $\{1,2\}$ with a $2$ ($3$ ways), and the other two cells of $R''$ include a $3$ ($5$ ways): $15$. Together $22$.
 - $R''$ has maximum $1$: $22$ by symmetry.
 
-__The count.__ $9\cdot4\cdot(30+22+22)=36\cdot74=\boxed{2664}$.`
+Altogether that is $9\cdot4\cdot(30+22+22)=36\cdot74=\boxed{2664}$.`
     },
     "r-margin2": {
       kind: "practice",
@@ -733,7 +733,9 @@ __The count.__ $9\cdot4\cdot(30+22+22)=36\cdot74=\boxed{2664}$.`
       title: "Triangles in a five by three grid",
       answer: "412",
       problem: String.raw`How many triangles of positive area have their vertices among the $15$ points $(x,y)$ with $0\le x\le4$ and $0\le y\le2$?`,
-      solution: String.raw`By {{ref:collinear}}, add $\gcd(|u|,|v|)-1$ over the pairs. In a row of five points, displacement $2$ occurs $3$ times with one point between, displacement $3$ twice with two between, and displacement $4$ once with three between: $3+4+3=10$ per row, $30$ for the three rows. Vertical displacement $2$ occurs once per column, $5$. Displacements $(2,\pm2)$ fit in $3$ positions each, one point between: $6$. Displacements $(4,\pm2)$ fit once each, one point between: $2$. Every other displacement in the grid has $\gcd$ equal to $1$. So there are $30+5+6+2=43$ collinear triples. The answer is $\binom{15}3-43=455-43=\boxed{412}$.`
+      solution: String.raw`By {{ref:collinear}}, add $\gcd(|u|,|v|)-1$ over the pairs. In a row of five points, displacement $2$ occurs $3$ times with one point between, displacement $3$ twice with two between, and displacement $4$ once with three between: $3+4+3=10$ per row, $30$ for the three rows. Vertical displacement $2$ occurs once per column, $5$. Displacements $(2,\pm2)$ fit in $3$ positions each, one point between: $6$. Displacements $(4,\pm2)$ fit once each, one point between: $2$. Every other displacement in the grid has $\gcd$ equal to $1$. So there are $30+5+6+2=43$ collinear triples. The answer is $\binom{15}3-43=455-43=\boxed{412}$. {{ref:fig:tri53}} shows the grid with one triangle and one of the collinear triples.
+
+{{fig:tri53}}`
     },
     "r-smt14": {
       kind: "practice",
@@ -747,7 +749,9 @@ __The count.__ $9\cdot4\cdot(30+22+22)=36\cdot74=\boxed{2664}$.`
       kind: "practice",
       slug: "2006-aime-i-11",
       answer: "458",
-      solution: String.raw`Read a tower from the bottom: $a_1,\dots,a_8$ with $a_{i+1}\le a_i+2$. Remove the largest cube $n$. The cube above it has edge at most $n+2$ anyway, and the cube below it, say $x$, satisfies $n\le x+2$, so $x\ge n-2$; joining $x$ to the cube above $n$, whose edge is less than $n\le x+2$, keeps the rule. Conversely $n$ can be put at the bottom, or directly on top of $n-1$ or $n-2$, and nowhere else: $3$ ways for $n\ge3$. With $2$ towers of two cubes, $T(8)=2\cdot3^6=1458$, and the remainder is $\boxed{458}$.`
+      solution: String.raw`Read a tower from the bottom: $a_1,\dots,a_8$ with $a_{i+1}\le a_i+2$. Remove the largest cube $n$. The cube above it has edge at most $n+2$ anyway, and the cube below it, say $x$, satisfies $n\le x+2$, so $x\ge n-2$; joining $x$ to the cube above $n$, whose edge is less than $n\le x+2$, keeps the rule. Conversely $n$ can be put at the bottom, or directly on top of $n-1$ or $n-2$, and nowhere else: $3$ ways for $n\ge3$. With $2$ towers of two cubes, $T(8)=2\cdot3^6=1458$, and the remainder is $\boxed{458}$. {{ref:fig:tower}} shows one of these towers.
+
+{{fig:tower}}`
     },
     "r-hmmt17": {
       kind: "practice",
@@ -778,7 +782,7 @@ The total is $252+13782=\boxed{14034}$.`
 
 __The record.__ Map each pair $(R,C)$ of sets of rows and columns to the union. If $|R|<5$ and $|C|<5$, the full rows of the union are exactly those in $R$ (a row outside $R$ misses a column outside $C$), and the full columns are exactly those in $C$, so the pair is recovered: those fibers have one element. If $R$ or $C$ is everything, the union is the whole room: one fiber with $2^5+2^5-1=63$ elements.
 
-__The count.__ By part 1 of {{ref:record}}, the arrangements number $(2^{10}-63)+1=\boxed{962}$. Dividing $2^{10}$ by any constant would be wrong: one fiber has $63$ elements and the rest have one.`
+By part 1 of {{ref:record}}, the arrangements number $(2^{10}-63)+1=\boxed{962}$. Dividing $2^{10}$ by any constant would be wrong: one fiber has $63$ elements and the rest have one.`
     },
     "h-hmmt15": {
       kind: "practice",
@@ -817,7 +821,7 @@ $$\begin{aligned}&2+4+8+16+2+64+2+0+8+4+2+1\\&\quad=\boxed{113}.\end{aligned}$$`
 
 __The record.__ So for each $b\in\{1,2,4\}$ the cells whose entry contains the bit $b$ form a set with one cell in each row, and by the same argument for the columns, one in each column: a permutation pattern $P_b$. The grid is $P_1+2P_2+4P_4$. Conversely, for any three permutation patterns, $P_1+2P_2+4P_4$ has row and column sums $7$, and the nonzero entries of a line are sums of disjoint sets of bits, hence distinct. The grid determines its three patterns by the base-$2$ digits.
 
-__The count.__ The record is a bijection onto triples of permutation patterns, $3!^3=\boxed{216}$.`
+The record is a bijection onto triples of permutation patterns, $3!^3=\boxed{216}$.`
     },
     "h-hmmt21": {
       kind: "practice",
@@ -833,7 +837,7 @@ __The other letters.__ Each block contains exactly two non-$M$ cells, which must
 - Alternating rows, not a checkerboard: each block holds one non-$M$ cell from each of its two rows. If two adjacent rows have the same pattern, the non-$M$ cells are stacked and each must differ from the one below. If they have opposite patterns, each non-$M$ cell differs from both diagonal neighbours below, which forces both rows to be constant. If all rows have the same pattern ($2$ patterns), the first row's four letters are free and the rest follow: $2\cdot16=32$. Otherwise ($2^8-4=252$ patterns) some adjacent pair is opposite, so all rows are constant and the first letter decides: $252\cdot2=504$. Together $536$.
 - Alternating columns, not a checkerboard: $536$ by symmetry.
 
-__The count.__ $4+536+536=\boxed{1076}$.`
+The total is $4+536+536=\boxed{1076}$.`
     }
   },
   review: { title: "Review Problems", items: ["r-margin2", "r-mixed", "r-dist", "r-tri53", "r-smt14", "r-tower", "r-hmmt17"] },

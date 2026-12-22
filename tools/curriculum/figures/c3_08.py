@@ -153,6 +153,79 @@ for a, b in BR: f.seg(pos[a], pos[b], "given")
 for v, p in pos.items(): f.point(p, str(v), toward=(0, 0.3))
 keep(f)
 
+# == Figures added in the volume review (2026-12-22) ==
+# ---- tree7 (e-degree) ----
+def decode(code):
+    n = len(code) + 2; d = {v: 1 + code.count(v) for v in range(1, n + 1)}; E = []
+    for c in code:
+        leaf = min(v for v in d if d[v] == 1); E.append((leaf, c)); d[c] -= 1; del d[leaf]
+    E.append(tuple(sorted(d))); return E
+E7 = decode([1, 2, 1, 3, 4])
+assert sum(1 in e for e in E7) == 3 and len(E7) == 6
+f = Fig("tree7", "A tree on the vertices 1 to 7 in which vertex 1 is joined to 2, 3 and 5; 2 is joined to 6, 3 to 4, and 4 to 7",
+        "The tree of the sequence $1,2,1,3,4$, in which $1$ appears twice: vertex $1$ has degree $3$.",
+        (-2.4, 3.4, -1.5, 1.6), width=300)
+P7 = {1: (0, 0), 5: (0, 1), 2: (-1, -0.5), 6: (-2, -0.5), 3: (1, -0.5), 4: (2, -0.5), 7: (3, -0.5)}
+for a, b in E7: f.seg(P7[a], P7[b], "key" if 1 in (a, b) else "given")
+for v, p in P7.items(): f.point(p, str(v), at=0 if v == 5 else 270)
+keep(f)
+
+# ---- parity (e-cmimc20) ----
+XX = [add((0, 0), mul(deg(45 + 90 * k), 1)) for k in range(4)]; YY = [add((3.6, 0), mul(deg(180 + 120 * k), 0.95)) for k in range(3)]
+G = [0] * 4 + [1] * 3; ALL = XX + YY
+assert all((sum(G[a] == G[b] for a, b in combinations(t, 2))) % 2 for t in combinations(range(7), 3))
+f = Fig("parity", "Seven points in two groups, one of four and one of three. Points in the same group are joined by heavy lines, points in different groups by dashed lines",
+        "Seven vertices in two classes: marking every edge inside a class (heavy) and none between the classes (dashed) gives each triangle one or three marked edges.",
+        (-1.1, 4.8, -1.1, 1.1), width=380)
+for a, b in combinations(range(7), 2): f.seg(ALL[a], ALL[b], "key" if G[a] == G[b] else "aux")
+for p in ALL: f.dot(p, 3.6)
+keep(f)
+
+# ---- grid88 (e-aime26) ----
+f = Fig("grid88", "An eight by eight board colored like a checkerboard, with the inner six by six square outlined",
+        "The construction: the shaded cells hold $33,\\dots,64$, the largest of them inside the outlined $6\\times6$ square and the smallest in the corners; the plain cells hold $1,\\dots,32$, the smallest inside.",
+        (-0.2, 8.2, -0.2, 8.2), width=250)
+hi = [(x, y) for x in range(8) for y in range(8) if (x + y) % 2 == 0]
+inn = [c for c in hi if 1 <= c[0] <= 6 and 1 <= c[1] <= 6]; cor = [c for c in hi if c[0] in (0, 7) and c[1] in (0, 7)]
+assert (len(hi), len(inn), len(cor)) == (32, 18, 2)
+for x, y in hi: f.poly([(x, y), (x + 1, y), (x + 1, y + 1), (x, y + 1)], "ff")
+for k in range(9): f.seg((0, k), (8, k)); f.seg((k, 0), (k, 8))
+for a, b in (((1, 1), (7, 1)), ((7, 1), (7, 7)), ((7, 7), (1, 7)), ((1, 7), (1, 1))): f.seg(a, b, "key")
+keep(f)
+
+# ---- cycle6, path6, path5 (p-cycle6, p-path6, r-path5) ----
+def score(L, closed): return sum(abs(L[i] - L[(i + 1) % len(L)]) for i in range(len(L) - (not closed)))
+C6 = [4, 1, 5, 2, 6, 3]
+assert score(C6, True) == 18 == max(score((6,) + p, True) for p in permutations(range(1, 6)))
+f = Fig("cycle6", "A hexagon with the labels 4, 1, 5, 2, 6, 3 at its vertices and the differences 3, 4, 3, 4, 3, 1 on its sides",
+        "The labels $4,1,5,2,6,3$ around the cycle, with the differences on the edges: $3+4+3+4+3+1=18$.",
+        (-1.5, 1.5, -1.45, 1.45), width=250)
+H6 = [deg(120 - 60 * k) for k in range(6)]
+D6 = [abs(C6[k] - C6[(k + 1) % 6]) for k in range(6)]; assert D6 == [3, 4, 3, 4, 3, 1]
+for k in range(6): f.seg(H6[k], H6[(k + 1) % 6]); text_at(f, mul(add(H6[k], H6[(k + 1) % 6]), 0.36), str(D6[k]), 14)
+for k in range(6): f.dot(H6[k], 4); text_at(f, mul(H6[k], 1.25), str(C6[k]), 17)
+keep(f)
+for name, L, best in (("path6", [3, 5, 1, 6, 2, 4], 17), ("path5", [2, 4, 1, 5, 3], 11)):
+    n = len(L); D = [abs(a - b) for a, b in zip(L, L[1:])]
+    assert score(L, False) == best == max(score(p, False) for p in permutations(range(1, n + 1)))
+    f = Fig(name, f"A path of {n} vertices labelled {', '.join(map(str, L))}, with the differences {', '.join(map(str, D))} below its edges",
+            f"The labels ${','.join(map(str, L))}$ along the path, with the differences below the edges: ${'+'.join(map(str, D))}={best}$.",
+            (-0.4, n - 0.6, -0.7, 0.7), width=70 * n)
+    f.seg((0, 0), (n - 1, 0))
+    for k in range(n): f.dot((k, 0), 4); text_at(f, (k, 0.36), str(L[k]), 17)
+    for k in range(n - 1): text_at(f, (k + 0.5, -0.3), str(D[k]), 14)
+    keep(f)
+
+# ---- k56 (r-mantel) ----
+f = Fig("k56", "Five points in a row above six points in a row, with every upper point joined to every lower point",
+        "The complete bipartite graph with parts of $5$ and $6$ vertices: $30$ edges and no triangle.", (-0.3, 5.3, -0.3, 2.3), width=320)
+U5 = [(k + 0.5, 2) for k in range(5)]; W6 = [(k, 0) for k in range(6)]
+assert len(U5) * len(W6) == 30
+for a in U5:
+    for b in W6: f.seg(a, b)
+for p in U5 + W6: f.dot(p, 4)
+keep(f)
+
 js = ("// Generated by tools/curriculum/figures/c3_08.py; do not edit by hand.\n"
       "window.MATH_CURRICULUM_FIGURES = window.MATH_CURRICULUM_FIGURES || {};\n"
       f"window.MATH_CURRICULUM_FIGURES[\"{KEY}\"] = {json.dumps(FIGS, ensure_ascii=False, indent=1)};\n")

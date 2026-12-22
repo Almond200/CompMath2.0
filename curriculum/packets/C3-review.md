@@ -52,3 +52,5 @@ Archive slugs below are the problems this set places; the candidate tool treats 
 - `2023-pumac-division-a-combinatorics-7` (810): correct (matrix-tree count), but a clean solution needs weighted spanning-tree counts beyond the book.
 - `2012-pumac-division-a-combinatorics-7` (78): correct (the counts are $2\cdot3^{n-2}$), but the proof of that pattern is long casework.
 - `2004-aime-i-15` (511): correct, but the count rests on a carry analysis with no clean route through the book's methods.
+
+**Figures in the solutions** (added in the [Volume III review](../reviews/Volume-III-review.md), 2026-12-22): `rv-smt20`, `rv-pumac17`, `rv-hmmt19`, `rv-necklace` and `rv-aime10`, drawn by `tools/curriculum/figures/c3_review.py`.

@@ -644,7 +644,7 @@ answer $\boxed{\text{C}}$.
       kind: "practice",
       slug: "2009-lehigh-math-contest-37",
       answer: "6/5",
-      hints: [String.raw`Each point of a side is a pair of weights. $P$ must agree with $B'$ in its first and third weights and with $A'$ in its last two.`],
+      hints: [String.raw`Each point of a side is a pair of weights. Which weights can $P$ share with $A'$, and which with $B'$?`],
       solution: String.raw`$B'$ has $AB':B'C=5:2$, so $B'=(2:0:5)$; the weight of $A$ is the length $B'C$. Likewise $A'=(0:4:5)$. Line $BB'$ is the set of points with $x:z=2:5$, and line $AA'$ is the set with $y:z=4:5$. So $P=(2:4:5)$, and $C'=(2:4:0)$.
 
 Then $P=\tfrac6{11}C'+\tfrac5{11}C$, so $CP:PC'=6:5$ and the ratio is $\boxed{\tfrac65}$ ({{ref:fig:lehigh09}}).
@@ -1080,7 +1080,7 @@ The weight of $C$ in $F$ is $\tfrac13$, so $F=\tfrac23E+\tfrac13C$ and $EF:FC=1:
       kind: "practice",
       slug: "2006-hmmt-february-geometry-5",
       answer: "22/35",
-      hints: [String.raw`$BF+BC=CF$, so $F$ is on line $BC$. Can it be written with a negative weight?`, String.raw`$[CDEB]=[ABC]-[ADE]$.`],
+      hints: [String.raw`$BF+BC=CF$, so $F$ is on line $BC$. Can it be written with a negative weight?`, String.raw`Which two triangles have areas that differ by $[CDEB]$?`],
       solution: String.raw`Since $BF+BC=2+1=3=CF$, the point $F$ is on line $BC$ beyond $B$, and $F=3B-2C=(0:3:-2)$. Also $D=(1:0:4)$, since $CD=1$ and $DA=4$. By {{ref:line}}, line $DF$ is
 $$\det\begin{pmatrix}x&y&z\\1&0&4\\0&3&-2\end{pmatrix}=-12x+2y+3z=0.$$
 On $AB$, $z=0$, so $y=6x$ and $E=(1:6:0)$, with $AE:EB=6:1$.
@@ -1108,7 +1108,7 @@ and $m+n=\boxed{901}$ ({{ref:fig:aime02}}).
       kind: "practice",
       slug: "2025-hmmt-february-geometry-7",
       answer: "7/18",
-      hints: [String.raw`Let $BP$ meet $AC$ at $E$ and $CP$ meet $AB$ at $F$. What do the equal angles say about $B$, $F$, $E$, $C$?`, String.raw`Two conditions on $P=(x:y:z)$: the power of $A$, and the similar triangles $PFB$ and $PEC$.`],
+      hints: [String.raw`Let $BP$ meet $AC$ at $E$ and $CP$ meet $AB$ at $F$. What do the equal angles say about $B$, $F$, $E$, $C$?`, String.raw`Which two conditions on $P=(x:y:z)$ does the statement give?`],
       solution: String.raw`Let $BP$ meet $AC$ at $E$ and $CP$ meet $AB$ at $F$. Since $\angle FBE=\angle FCE$, the quadrilateral $BFEC$ is cyclic. Let $P=(x,y,z)$ with $x+y+z=1$. Then $E=(x:0:z)$ and $F=(x:y:0)$, so
 $$AE=\frac z{x+z}\cdot8,\quad AF=\frac y{x+y}\cdot6,$$
 $$EC=\frac x{x+z}\cdot8,\quad FB=\frac x{x+y}\cdot6.$$
@@ -1130,7 +1130,7 @@ $$\frac{[BPC]}{[ABC]}=x=\boxed{\frac7{18}}$$
       kind: "practice",
       slug: "1989-aime-15",
       answer: "108",
-      hints: [String.raw`$AP:PD$ and $BP:PE$ give two weights of $P$. The third gives $PF$.`, String.raw`Now apply Stewart's theorem in triangle $APB$ with the cevian $PF$.`],
+      hints: [String.raw`Which two weights of $P$ do the given lengths fix?`, String.raw`In which triangle is $PF$ a cevian with every other length known?`],
       solution: String.raw`The weight of $A$ in $P$ is $\tfrac{PD}{AD}=\tfrac12$, and the weight of $B$ is $\tfrac{PE}{BE}=\tfrac14$. So $P=(\tfrac12,\tfrac14,\tfrac14)$. The weight of $C$ is $\tfrac{PF}{CF}=\tfrac14$, so $PF=5$ and $CP=15$. Also $F=(\tfrac12:\tfrac14:0)$, so $AF:FB=1:2$.
 
 Let $AF=k$ and $FB=2k$. Stewart's theorem in triangle $APB$, the two-point case of {{ref:zero-sum}}, gives
@@ -1143,7 +1143,7 @@ Finally $[APB]/[ABC]$ is the $C$-weight of $P$, which is $\tfrac14$. So $[ABC]=\
       kind: "practice",
       slug: "2015-hmmt-february-geometry-9",
       answer: "4/7",
-      hints: [String.raw`Weights work on the four vertices of a tetrahedron too.`, String.raw`The lines $YZ$ and $BC$ meet exactly when $Y$, $Z$, $B$, $C$ lie in one plane. Adding multiples of $B$ and $C$ does not change the $A$- and $D$-weights.`],
+      hints: [String.raw`What takes the place of the three weights when the figure is a tetrahedron?`, String.raw`Lines $YZ$ and $BC$ meet exactly when $Y$, $Z$, $B$, $C$ lie in one plane. What does that say about the $A$- and $D$-weights of $Y$ and $Z$?`],
       solution: String.raw`Weights work in space with four reference points. Since $[XCD]:[XBD]:[XBC]=1:2:4$, the point $X$ of face $BCD$ is $\tfrac17(B+2C+4D)$. Then
 $$Y=\tfrac23A+\tfrac13X=\tfrac1{21}(14A+B+2C+4D),$$
 and with $M=\tfrac12(B+D)$, a point of segment $AM$ is $Z=(1-t)A+\tfrac t2B+\tfrac t2D$.
@@ -1175,7 +1175,7 @@ So $DE:EF=\bigl(\tfrac{507}{867}-\tfrac12\bigr):\bigl(1-\tfrac{507}{867}\bigr)=1
       kind: "practice",
       slug: "1999-hmmt-february-geometry-10",
       answer: "27/17",
-      hints: [String.raw`Stewart's theorem in triangle $ABD$ gives $BF$, and then $FE$.`, String.raw`Which lengths along $EC$ are still needed before weights on triangle $BEC$ can finish?`],
+      hints: [String.raw`In which triangle is $BF$ a cevian with every other length known?`, String.raw`Which lengths along $EC$ are still needed before weights on triangle $BEC$ can finish?`],
       solution: String.raw`In the figure, $A$, $F$, $D$ are collinear with $AD=27$, and $B$, $F$, $E$ are collinear. Stewart's theorem in triangle $ABD$ with the cevian $BF$:
 $$\begin{aligned}BF^2&=\tfrac{12}{27}\cdot15^2+\tfrac{15}{27}\cdot18^2-15\cdot12\\&=100+180-180=100.\end{aligned}$$
 So $BF=10$ and $FE=14$. In triangle $ABF$, $\cos\angle AFB=\tfrac{225+100-225}{2\cdot15\cdot10}=\tfrac13$, and $\angle EFD$ is the vertical angle, so

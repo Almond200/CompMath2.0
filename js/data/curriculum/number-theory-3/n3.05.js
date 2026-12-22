@@ -13,7 +13,18 @@ Modulo $81$, the congruence $x^2\equiv28$ has exactly two solutions. Now move th
 
 So the right side $28$ gives two solutions, $9$ gives six, $27$ gives none and $0$ gives nine. A right side prime to $p$ behaves as it does modulo $p$; a right side divisible by $p$ changes the count, and an odd power of $p$ in it destroys every solution. Section 3 counts the solutions in every case.
 
-Two other questions run through the chapter. Which right sides have square roots at all, modulo a large prime, without a table of squares? Sections 1 and 4 answer it with the quadratic character and quadratic reciprocity. And how does a general quadratic $ax^2+bx+c$ reduce to a square, when $2a$ cannot be divided out? Section 2 answers that. Section 5 puts the tools together to prove that an equation has no solutions, or to find its least one.`
+Two other questions run through the chapter. Which right sides have square roots at all, modulo a large prime, without a table of squares? Sections 1 and 4 answer it with the quadratic character and quadratic reciprocity. And how does a general quadratic $ax^2+bx+c$ reduce to a square, when $2a$ cannot be divided out? Section 2 answers that. Section 5 puts the tools together to prove that an equation has no solutions, or to find its least one.
+
+### From the earlier chapters
+
+The chapter uses the squares modulo a prime and the root bound of N2.6, orders and Fermat's theorem (N2.2), primitive roots (N2.3), the Chinese remainder theorem (N2.1), and in Section 3 the lifting of N3.3.
+
+### What you need
+
+- A polynomial of degree $2$ has at most two roots modulo a prime, and exactly $\frac{p-1}2$ of the nonzero residues modulo an odd prime $p$ are squares (N2.6).
+- If $p\nmid a$, then $a^{p-1}\equiv1\pmod p$, and the order of $a$ divides $p-1$ (N2.2).
+- Every prime has a primitive root $g$, and every unit modulo $p$ is a power of $g$ (N2.3.3).
+- For coprime $m_1$ and $m_2$, the number of solutions of a polynomial congruence modulo $m_1m_2$ is the product of the numbers of solutions modulo $m_1$ and modulo $m_2$ (N2.1).`
   },
   sections: {
     "N3.5.1": {
@@ -279,11 +290,11 @@ For an odd prime $p$, the polynomial $m^2-m+11$ takes a value divisible by $p$ e
 
 ### Practice
 
-{{item:p-lehigh08}}
+{{item:p-pumac17}}
 
 {{item:p-euler41}}
 
-{{item:p-pumac17}}
+{{item:p-lehigh08}}
 
 {{item:p-pumac11}}`
     },
@@ -330,7 +341,7 @@ N3.6 meets equations that no single modulus or factorization settles, some of th
 
 __Roots of $1$.__ $9\mid(u-1)(u+1)$, and the two factors differ by $2$, so $3$ divides at most one of them. So $9$ divides one of them: $u\equiv\pm1\pmod9$.
 
-__Count.__ The residue of $x$ modulo $81$ fixes $u$ modulo $27$, not modulo $9$. Each of $u\equiv1$ and $u\equiv8\pmod9$ gives three residues modulo $27$: $u=1,10,19,8,17,26$. So $x=3,30,57,24,51,78$: $\boxed{6}$ solutions. The digit of $u$ that the congruence $u^2\equiv1\pmod9$ cannot see is free.`
+__Back to $x$.__ The residue of $x$ modulo $81$ fixes $u$ modulo $27$, not modulo $9$. Each of $u\equiv1$ and $u\equiv8\pmod9$ gives three residues modulo $27$: $u=1,10,19,8,17,26$. So $x=3,30,57,24,51,78$: $\boxed{6}$ solutions. The digit of $u$ that the congruence $u^2\equiv1\pmod9$ cannot see is free.`
     },
     "c-open": {
       kind: "checkpoint",
@@ -430,7 +441,7 @@ __$z\equiv0$.__ Part 2 of {{ref:conic}}: $1+10\cdot(1-1)=1$ pair.
 
 __$z\not\equiv0$.__ Part 1: $11-(-1)=12$ pairs, for each of $10$ values of $z$.
 
-__Total.__ $1+120=\boxed{121}=11^2$.`
+The total is $1+120=\boxed{121}=11^2$.`
     },
     "p-pumac20": {
       kind: "practice",
@@ -443,7 +454,7 @@ __Modulo $11$.__ $2021\equiv8$, so the congruence is $3x^2+5y^2\equiv-8\equiv3$.
 
 __Modulo $197$.__ $2021=10\cdot197+51$, so the right side is $-51\not\equiv0$, and $-ab=-81$. Since $197\equiv1\pmod4$, $\left(\frac{-81}{197}\right)=\left(\frac{-1}{197}\right)=1$, so there are $197-1=196$ pairs.
 
-__Total.__ $12\cdot196=\boxed{2352}$.`
+The number of solutions is $12\cdot196=\boxed{2352}$.`
     },
     "e-ahsme94": {
       kind: "example",
@@ -453,7 +464,7 @@ __Total.__ $12\cdot196=\boxed{2352}$.`
 
 __Table.__ For $n\equiv0,1,\dots,9\pmod{10}$, the squares modulo $20$ are $0,1,4,9,16,5,16,9,4,1$. Only $n\equiv4$ and $n\equiv6$ give a value from $10$ to $19$.
 
-__Count.__ Two residues out of every ten: $20$ numbers in $1,\dots,100$. The answer is $\boxed{\textbf{(B)}}$.`
+Two residues out of every ten: $20$ numbers in $1,\dots,100$. The answer is $\boxed{\textbf{(B)}}$.`
     },
     "e-nine": {
       kind: "example",
@@ -462,7 +473,7 @@ __Count.__ Two residues out of every ten: $20$ numbers in $1,\dots,100$. The ans
       problem: String.raw`How many residues $x$ modulo $243$ satisfy $3x^2+x+1\equiv0\pmod{243}$? Find them.`,
       solution: String.raw`__Complete the square.__ Here $a=3$ and $D=1-12=-11$. By {{ref:complete}}, $x$ is a solution exactly when $y=6x+1$ satisfies $y^2\equiv-11\pmod{2916}$, where $2916=4\cdot3\cdot243=4\cdot729$, with $y\equiv1\pmod6$ and $y$ read modulo $1458=2\cdot729$.
 
-__Count.__ Modulo $4$, $-11\equiv1$, so $y$ must be odd, which $y\equiv1\pmod6$ already says. Modulo $729=3^6$, $-11\equiv1\pmod3$ is a residue, so $y^2\equiv-11$ has exactly two roots $\pm r$, each lifting uniquely (N3.3.6). They are not congruent modulo $3$, so exactly one is $\equiv1\pmod3$. That leaves one residue $y$ modulo $1458$, so exactly one solution $x$.
+__One root survives.__ Modulo $4$, $-11\equiv1$, so $y$ must be odd, which $y\equiv1\pmod6$ already says. Modulo $729=3^6$, $-11\equiv1\pmod3$ is a residue, so $y^2\equiv-11$ has exactly two roots $\pm r$, each lifting uniquely (N3.3.6). They are not congruent modulo $3$, so exactly one is $\equiv1\pmod3$. That leaves one residue $y$ modulo $1458$, so exactly one solution $x$.
 
 __Naive completion fails.__ The formula $x\equiv(-1\pm\sqrt{-11})/6$ has no meaning modulo $243$, since $6$ is not invertible there, and "two roots or none" is false.
 
@@ -493,7 +504,7 @@ __Modulo $9$.__ $16$ is a unit modulo $9$, and $16\left(4x^2+x+4\right)=(8x+1)^2
 
 __Modulo $8$.__ By {{ref:complete}}, $y=8x+1$ must satisfy $y^2\equiv-63\equiv65\pmod{128}$, with $y\equiv1\pmod8$ and $y$ read modulo $64$. Since $33^2=1089=8\cdot128+65$ and $33$ is a unit, the roots modulo $128$ are the $y=33z$ with $z^2\equiv1$, that is, $z\equiv\pm1$ or $\pm1+64$ (N2.6.2). Modulo $64$ they are $\pm33$. Only $33$ is $\equiv1\pmod8$: one solution, $x=4$.
 
-__Total.__ $1\cdot3=\boxed{3}$: $x\equiv4,28,52$.`
+That makes $1\cdot3=\boxed{3}$: $x\equiv4,28,52$.`
     },
     "p-hmmt16": {
       kind: "practice",
@@ -548,7 +559,7 @@ __$0$.__ $729\mid x^2$ exactly when $27\mid x$: $27$ solutions.`
 
 __Complete the square.__ $T_n\equiv c\pmod{64}$ exactly when $128\mid n^2+n-2c$. By {{ref:complete}} with $a=1$ and $m=128$, that is $y^2\equiv1+8c\pmod{512}$ for $y=2n+1$, an odd number read modulo $256$.
 
-__Count.__ $1+8c\equiv1\pmod8$, so by {{ref:twolift}} it has four square roots modulo $512$, namely $\pm y_0$ and $\pm y_0+256$. Modulo $256$ they are the two residues $\pm y_0$. So exactly two $n$ modulo $128$ give $T_n\equiv c$, for every $c$.
+__Two roots for every $c$.__ $1+8c\equiv1\pmod8$, so by {{ref:twolift}} it has four square roots modulo $512$, namely $\pm y_0$ and $\pm y_0+256$. Modulo $256$ they are the two residues $\pm y_0$. So exactly two $n$ modulo $128$ give $T_n\equiv c$, for every $c$.
 
 Modulo an odd prime $p$, by contrast, only $\frac{p+1}2$ residues are triangular ({{ref:c-tri}}).`
     },
@@ -580,7 +591,7 @@ __Combine.__ The four solutions modulo $1000$ are $32$ and $-32\equiv968$ (both 
 
 __Modulo $3^5$.__ $144=3^2\cdot16$ and $16\equiv1\pmod3$, so {{ref:oddlift}} gives $2\cdot3=6$.
 
-__Total.__ $16\cdot6=\boxed{96}$.`
+That makes $16\cdot6=\boxed{96}$.`
     },
     "p-pow2": {
       kind: "practice",
@@ -610,7 +621,7 @@ __Modulo $8$.__ Every residue is triangular, by the argument of {{ref:e-tri}}.
 
 __Modulo $125$.__ Multiplying by the unit $8$, $T_n\equiv c$ exactly when $(2n+1)^2\equiv8c+1$. As $n$ and $c$ run over the residues, so do $2n+1$ and $8c+1$; so the count is the number of squares modulo $125$. By {{ref:oddlift}}: $50$ unit squares (half of $\varphi(125)=100$), the residues $25u$ with $u\equiv1,4\pmod5$, two of them, and $0$. That is $53$.
 
-__Total.__ $8\cdot53=\boxed{424}$.`
+That makes $8\cdot53=\boxed{424}$.`
     },
     "p-pumac22": {
       kind: "practice",
@@ -749,7 +760,7 @@ __The witness.__ $40^2+40+41=1681=41^2$. The answer is $\boxed{40}$.`
 
 __The witnesses.__ An odd $n$ is $\left(\frac{n+1}2\right)^2-\left(\frac{n-1}2\right)^2$, and $n=4k$ is $(k+1)^2-(k-1)^2$.
 
-__Count.__ The numbers $\equiv2\pmod4$ from $1$ to $1000$ are $2,6,\dots,998$: $\boxed{250}$ of them.`
+The numbers $\equiv2\pmod4$ from $1$ to $1000$ are $2,6,\dots,998$: $\boxed{250}$ of them.`
     },
     "p-pumac11": {
       kind: "practice",
@@ -775,7 +786,7 @@ __The prime $5$.__ $n\pm30\equiv n\pmod5$; $m\equiv\pm4\equiv\pm1$, or $m^2\equi
 
 __The prime $7$.__ $n\pm30\equiv n\pm2\pmod7$, and $7$ divides $p(m)$ when $m\equiv\pm4$ or $m^2\equiv-10\equiv4$, that is, $m\equiv\pm2$ or $\pm3$ (as $\pm4\equiv\mp3$). So $m\equiv2,3,4,5$. Then $n+2\in\{2,3,4,5\}$ or $n-2\in\{2,3,4,5\}$ covers $n\equiv0,1,2,3$ and $n\equiv4,5,6,0$: every $n$. So $a_n\le7$ always.
 
-__Count.__ $672$ multiples of $3$ up to $2017$. Writing $n=3j$ with $1\le j\le672$, $n\equiv0,\pm1\pmod5$ exactly when $j\equiv0,2,3\pmod5$: $134+135+134=403$ values. So the sum is
+There are $672$ multiples of $3$ up to $2017$. Writing $n=3j$ with $1\le j\le672$, $n\equiv0,\pm1\pmod5$ exactly when $j\equiv0,2,3\pmod5$: $134+135+134=403$ values. So the sum is
 $$3\cdot1345+5\cdot403+7\cdot269=\boxed{7933}.$$`
     },
     "r-aime94": {
@@ -828,7 +839,7 @@ __Lifting a point.__ Let $(x,y)$ solve the congruence modulo $17$; then $x$ and 
 $$\begin{aligned}&(x+17s)^2+(y+17t)^2\\&\qquad\equiv x^2+y^2+34(xs+yt)\pmod{289}.\end{aligned}$$
 So the lift is a solution exactly when $2(xs+yt)\equiv-\frac{x^2+y^2-1}{17}\pmod{17}$: one linear congruence in $(s,t)$ whose coefficients $2x,2y$ are not both $0$. It has exactly $17$ solutions. Different points modulo $17$ have different lifts, so there are $16\cdot17=272$ solutions modulo $289$.
 
-__Total.__ $8\cdot272=\boxed{2176}$.
+That makes $8\cdot272=\boxed{2176}$.
 
 The lifting is the two-variable form of the rule of N3.3.6: a point where the coefficients $2x,2y$ of the linear congruence are not both $0$ modulo $p$ lifts to exactly $p$ points at each step.`
     },
@@ -848,7 +859,7 @@ __$26$ is a non-residue.__ $\left(\frac{26}{101}\right)=\left(\frac2{101}\right)
 __The product over $u$.__ For a non-residue $d$, the term $u=0$ is $-d$, and the nonzero $u$ give each residue $s$ twice as $u^2$. By part 4 of {{ref:char}}, $\prod_s(X-s)=X^{50}-1$, so $\prod_s(d-s)=d^{50}-1=-2$ by Euler's criterion, and $\prod_s(s-d)=-2$ as well. So
 $$\begin{aligned}P&=-d\cdot(-2)^2=-4d\\&=-104\equiv-3\pmod{101}.\end{aligned}$$
 
-__Total.__ $\frac1{16}\cdot P^2=\frac9{16}$. Since $16\cdot19=304\equiv1$, this is $9\cdot19=171\equiv\boxed{70}\pmod{101}$.`
+So the product is $\frac1{16}\cdot P^2=\frac9{16}$. Since $16\cdot19=304\equiv1$, this is $9\cdot19=171\equiv\boxed{70}\pmod{101}$.`
     },
     "h-hmmt17": {
       kind: "practice",
@@ -883,7 +894,7 @@ __Modulo $7$.__ Multiply pairs as $c+di$ with $i^2=-1$: $(c+di)(c'+d'i)=(cc'-dd'
 
 __Modulo $5$.__ Put $u=c+2d$ and $v=c-2d$; since $2^2\equiv-1$, $u^2=c^2-d^2+4cd$ and $v^2=c^2-d^2-4cd$. So $b+2a\equiv u^2$ and $b-2a\equiv v^2$. The maps $(c,d)\mapsto(u,v)$ and $(a,b)\mapsto(b+2a,b-2a)$ are invertible modulo $5$, so the qualifying pairs correspond to pairs of squares $(u^2,v^2)$: $3\cdot3=9$.
 
-__Total.__ $25\cdot9=\boxed{225}$.`
+That makes $25\cdot9=\boxed{225}$.`
     },
     "h-hmmt24": {
       kind: "practice",

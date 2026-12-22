@@ -24,7 +24,7 @@ Geometry II handled turns with angle chasing and handled lengths with vectors (G
 ### What you need
 
 - Complex arithmetic, conjugates, polar form and roots of unity (A2.20.1–5).
-- Directed angles and the inscribed angle theorem (G3.1.1, G2.6.3–4).
+- Directed angles and the inscribed angle theorem (G3.1.1, G2.2.1).
 - Spiral similarities, their two correspondences and their compositions (G3.4.1–5).
 - The orthocenter, its reflections and the nine-point circle (G2.8.1, G3.2.3).
 - Two-by-two linear systems (A2.21.3).`
@@ -358,7 +358,7 @@ Reading the answer back also takes care. Each problem fixed the picture by placi
 
 ### When the plane is better
 
-The second problem is the power of a point (G3.3.4) in disguise: $PA\cdot PB=OP^2-R^2=49-25$. The complex computation is a proof of that fact, but in a contest the synthetic line is quicker. Complex numbers do best when the target is a length or an angle built from turns and circles, and least well when a classical theorem already names the target.
+The second problem is the power of a point (G2.2.5) in disguise: $PA\cdot PB=OP^2-R^2=49-25$. The complex computation is a proof of that fact, but in a contest the synthetic line is quicker. Complex numbers do best when the target is a length or an angle built from turns and circles, and least well when a classical theorem already names the target.
 
 {{item:c-route}}
 
@@ -615,7 +615,7 @@ $$\pi\Bigl(\frac{\sqrt5}6\Bigr)^2=\boxed{\frac{5\pi}{36}}.$$
       kind: "practice",
       slug: "1992-aime-10",
       answer: "572",
-      hints: [String.raw`The first condition is a square. For the second, write $\frac{40}{\bar z}=\frac{40z}{|z|^2}$.`, String.raw`Each condition $\operatorname{Re}\le1$ and $\operatorname{Im}\le1$ excludes the inside of a circle through the origin.`],
+      hints: [String.raw`What region does the first condition describe? For the second, how can $\frac{40}{\bar z}$ be written with $z$ and $|z|^2$?`, String.raw`What curve is the boundary of each condition $\operatorname{Re}\le1$ and $\operatorname{Im}\le1$?`],
       solution: String.raw`The condition on $z/40$ puts $z=x+iy$ in the square $[0,40]^2$. Since $\frac{40}{\bar z}=\frac{40z}{|z|^2}$, the second condition keeps $x,y\ge0$ and asks
 $$40x\le x^2+y^2,\qquad 40y\le x^2+y^2.$$
 These say that $z$ is outside the circles of radius $20$ centered at $20$ and at $20i$ ({{ref:fig:aime92}}). Each circle covers half a disk inside the square, $200\pi$, and the two half disks overlap in a lens of area $2(100\pi-200)$. So the excluded area is
@@ -1060,7 +1060,7 @@ Then $z^4=125(1+2i)^2=-375+500i$, so $c+d=\boxed{125}$. The condition $b>0$ pick
       kind: "practice",
       slug: "2022-cmimc-geometry-division-1-5",
       answer: "10",
-      hints: [String.raw`$AH=2R\cos A$ fixes angle $A$, and $AI=\dfrac r{\sin(A/2)}$ fixes $r$.`, String.raw`Section 3 gives $OH^2=9R^2-(a^2+b^2+c^2)$. What are $b+c$ and $bc$?`],
+      hints: [String.raw`What does $AH$ determine about the triangle, and what does $AI$ add?`, String.raw`Section 3 gives $OH^2=9R^2-(a^2+b^2+c^2)$. What are $b+c$ and $bc$?`],
       solution: String.raw`Since $AO=R=13$ and $AH=2R\cos A=13$, we get $\cos A=\tfrac12$ and $A=60^\circ$. Then $AI=\dfrac r{\sin30^\circ}=2r=11$, so $r=\tfrac{11}2$. The side $a=2R\sin A=13\sqrt3$. The tangent length from $A$ is $s-a=r\cot30^\circ=\tfrac{11\sqrt3}2$, so $s=\tfrac{37\sqrt3}2$ and $b+c=2s-a=24\sqrt3$. The law of cosines with $A=60^\circ$ gives
 $$a^2=(b+c)^2-3bc,$$
 $$507=1728-3bc,\qquad bc=407.$$
@@ -1074,7 +1074,7 @@ So $OH=\boxed{10}$ ({{ref:fig:hcmimc22}}).
       kind: "practice",
       slug: "2009-aime-ii-13",
       answer: "672",
-      hints: [String.raw`On the full circle, the points $A$, $C_1,\dots,C_6$, $B$ and their mirror images are the vertices of a regular $14$-gon.`, String.raw`Each chord is $2|1-\zeta^k|$ with $\zeta=e^{i\pi/7}$. Which product of factors $1-\zeta^k$ is known?`],
+      hints: [String.raw`What do the points become when the semicircle is completed to a full circle?`, String.raw`Each chord is $2|1-\zeta^k|$ with $\zeta=e^{i\pi/7}$. Which product of factors $1-\zeta^k$ is known?`],
       solution: String.raw`Put the center at $0$ with $A=2$, $B=-2$ and $C_k=2\zeta^k$, where $\zeta=e^{i\pi/7}$ is a primitive $14$th root of unity. Then
 $$AC_k=2|1-\zeta^k|,$$
 $$BC_k=2|1+\zeta^k|=2|1-\zeta^{k+7}|.$$
@@ -1088,7 +1088,7 @@ and the remainder is $\boxed{672}$ ({{ref:fig:haime09}}).
       kind: "practice",
       answer: "sqrt(25/3+4sqrt(3))",
       problem: String.raw`Equilateral triangles are erected outward on the three sides of a right triangle with legs $3$ and $4$. Show that their centers form an equilateral triangle, and find its side.`,
-      hints: [String.raw`Let $\omega=e^{2\pi i/3}$. The center of the triangle on $AB$ is the center of a turn through $120^\circ$ that takes $A$ to $B$.`, String.raw`A triangle $XYZ$ is equilateral, with this orientation, exactly when $x+\omega y+\omega^2z=0$.`],
+      hints: [String.raw`The center of the triangle on $AB$ is the center of a turn that takes $A$ to $B$. Through which angle?`, String.raw`How can "equilateral, with this orientation" be written as one linear equation in the three vertices?`],
       solution: String.raw`Let the triangle $ABC$ be counterclockwise and $\omega=e^{2\pi i/3}$. The center $N_c$ of the outward triangle on $AB$ sees $AB$ at $120^\circ$, and the turn about $N_c$ through $-120^\circ$ takes $A$ to $B$: $b-n_c=\bar\omega(a-n_c)$. So
 $$n_c=\frac{b-\bar\omega a}{1-\bar\omega},$$
 and cyclically $n_a=\dfrac{c-\bar\omega b}{1-\bar\omega}$, $n_b=\dfrac{a-\bar\omega c}{1-\bar\omega}$. Then
@@ -1106,7 +1106,7 @@ after $bc\cos A=\tfrac{b^2+c^2-a^2}2$ and $bc\sin A=2K$. Here $a^2+b^2+c^2=50$ a
       kind: "practice",
       slug: "2022-hmmt-february-algebra-and-number-theory-7",
       answer: "1152",
-      hints: [String.raw`The vertices are $z_j=re^{i\theta}\zeta^j$ with $\zeta=e^{2\pi i/5}$, and $x=\tfrac{z+\bar z}2$, $y=\tfrac{z-\bar z}{2i}$. Which terms of $x_j^k$ and $y_j^k$ survive the sum over $j$?`, String.raw`By {{ref:cancel}} a term $z^m\bar z^{\,k-m}$ survives the sum over $j$ only when $5\mid 2m-k$.`],
+      hints: [String.raw`The vertices are $z_j=re^{i\theta}\zeta^j$ with $\zeta=e^{2\pi i/5}$, and $x=\tfrac{z+\bar z}2$, $y=\tfrac{z-\bar z}{2i}$. Which terms of $x_j^k$ and $y_j^k$ survive the sum over $j$?`, String.raw`For which $m$ does the sum over $j$ of the powers of $\zeta$ in $z^m\bar z^{\,k-m}$ vanish? Compare {{ref:cancel}}.`],
       solution: String.raw`Write $z_j=re^{i\theta}\zeta^j$ with $\zeta=e^{2\pi i/5}$. Expanding,
 $$\sum_jx_j^k=2^{-k}\sum_m\binom km\sum_jz_j^m\bar z_j^{\,k-m},$$
 $$\begin{aligned}\sum_jy_j^k={}&(2i)^{-k}\sum_m\binom km(-1)^{k-m}\\&\cdot\sum_jz_j^m\bar z_j^{\,k-m}.\end{aligned}$$
@@ -1122,7 +1122,7 @@ The values are $k=1,2,3,4,6,8$, with product $\boxed{1152}$.`
       kind: "practice",
       slug: "2012-aime-ii-13",
       answer: "677",
-      hints: [String.raw`With $A=0$, a triangle congruent to $ABC$ with vertex $A$ has its other vertices at $d$ and $d\omega^{\pm1}$, where $\omega=e^{i\pi/3}$.`, String.raw`The two points $D_1$, $D_2$ are mirror images in line $AB$.`],
+      hints: [String.raw`With $A=0$, where can the other two vertices of a triangle congruent to $ABC$ be?`, String.raw`How do $D_1$ and $D_2$ lie with respect to line $AB$?`],
       solution: String.raw`Let $s^2=111$. Put $A=0$, $B=s$ and $C=s\omega$ with $\omega=e^{i\pi/3}$. A triangle $ADE$ congruent to $ABC$ is equilateral with $AD=s$, so $E=d\omega$ or $E=d\bar\omega$.
 
 For $E=d\omega$, $CE=|d\omega-s\omega|=|d-s|=BD=\sqrt{11}$, so $CE^2=11$.

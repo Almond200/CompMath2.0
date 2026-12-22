@@ -34,6 +34,8 @@ __Proof.__ The report is the union of the histories that produce it. Those with 
 
 Three things follow, and each is a common trap. First, $L_i$ belongs to the mechanism, not to the words of the report: in {{ref:e-open}} the same sentence had likelihoods $\frac14$ and $\frac34$ from a random inspection, and $1$ and $1$ from a search. Second, when every $L_i$ is equal the report cancels and the prior stands; that is what happened with the search. Third, if every $L_i$ is $0$ the report is impossible, and the question has no answer; if a report says that box $A$ holds two marks, it is not evidence about $A$, it is a sign that the model is wrong.
 
+{{item:c-doors}}
+
 {{item:e-ring}}
 
 {{item:c-ring}}
@@ -106,7 +108,7 @@ Choose a uniformly random $j$-element subset of $\{1,\dots,n\}$ and list it as $
 
 :::theorem kth | The kth smallest | split at the chosen value; the gaps are exchangeable
 For $1\le k\le j\le n$ and $k\le m\le n-j+k$,
-$$P(x_k=m)=\frac{\binom{m-1}{k-1}\binom{n-m}{j-k}}{\binom nj},\qquad E[x_k]=\frac{k(n+1)}{j+1}.$$
+$$\begin{gathered}P(x_k=m)=\frac{\binom{m-1}{k-1}\binom{n-m}{j-k}}{\binom nj},\\E[x_k]=\frac{k(n+1)}{j+1}.\end{gathered}$$
 :::
 
 __Proof.__ For the distribution, $x_k=m$ means that $k-1$ of the chosen numbers lie below $m$ and $j-k$ above it. For the expectation, record the __gaps__ $g_0=x_1-1$, $g_i=x_{i+1}-x_i-1$ and $g_j=n-x_j$: they are $j+1$ nonnegative integers with sum $n-j$, and each such list comes from exactly one subset (stars and bars, C1.3.3). Permuting the gaps permutes these lists, so every $g_i$ has the same distribution and $E[g_i]=\frac{n-j}{j+1}$. Then $x_k=k+g_0+\cdots+g_{k-1}$ has mean $k+\frac{k(n-j)}{j+1}=\frac{k(n+1)}{j+1}$.
@@ -125,9 +127,9 @@ Draws __with__ replacement can repeat, and then the $k$th smallest is not a clea
 
 ### Practice
 
-{{item:p-cmimc18}}
-
 {{item:p-chmmc18}}
+
+{{item:p-cmimc18}}
 
 {{item:p-second}}`
     },
@@ -152,9 +154,9 @@ Uniformity is a property of the procedure, not of the region. If $X$ is uniform 
 
 ### Practice
 
-{{item:p-lehigh12}}
-
 {{item:p-chmmc17}}
+
+{{item:p-lehigh12}}
 
 {{item:p-aime17}}`
     },
@@ -226,6 +228,13 @@ The answers are $\boxed{\frac34\text{ and }\frac12}$: the same words, two mechan
       answer: "2/3",
       q: String.raw`In {{ref:e-open}}, the inspector instead takes two objects at random and reports that at least one of them is marked. What is the probability that the box is $B$?`,
       solution: String.raw`From $A$ the report fails only when both objects are unmarked: $\binom32$ of the $\binom42$ pairs, so its probability is $1-\frac36=\frac12$. From $B$ it is certain. So $P(B)=\dfrac{1}{\frac12+1}=\boxed{\frac23}$.`
+    },
+    "c-doors": {
+      kind: "checkpoint",
+      answer: "B",
+      q: String.raw`A prize is behind one of three doors, each equally likely. You pick door $1$, and you then learn, truthfully, that door $3$ is empty. In which case is the probability that the prize is behind door $1$ still $\frac13$?`,
+      choices: [String.raw`Someone who does not know where the prize is opened door $2$ or door $3$ at random`, String.raw`Someone who knows opened an empty door among $2$ and $3$, choosing at random if both were empty`, String.raw`You asked "Is door $3$ empty?" and were answered yes`, String.raw`Someone who knows opened the empty door with the larger number among $2$ and $3$`],
+      solution: String.raw`(B). Write the likelihood of the report for the prize behind door $1$, $2$, $3$. In (A) it is $\frac12,\frac12,0$. In (B) it is $\frac12,1,0$. In (C) and (D) it is $1,1,0$. The priors are equal, so door $1$ has probability $\frac{1/2}{1/2+1}=\frac13$ in (B) and $\frac12$ in the other three. The report is the same sentence each time; only the mechanism differs.`
     },
     "e-ring": {
       kind: "example",
@@ -556,7 +565,7 @@ __Compare $HT$.__ After a head, a tail completes $HT$ and a head keeps the progr
       kind: "practice",
       slug: "2026-aime-i-9",
       answer: "29",
-      hints: [String.raw`Write the rolls as $r_1,\dots,r_6$. Sticker $2$ stays visible exactly when $r_3,\dots,r_6$ all differ from $r_2$. Count the histories that satisfy the condition, then those that also use exactly five faces.`],
+      hints: [String.raw`In terms of the six rolls, when is the sticker $2$ still visible at the end? Which histories form the new sample space?`],
       solution: String.raw`__The record.__ Let the rolls be $r_1,\dots,r_6$. Sticker $6$ is always visible. Sticker $2$ is visible exactly when $r_3,r_4,r_5,r_6\ne r_2$, and sticker $4$ when $r_5,r_6\ne r_4$. Counting choices in order: $6\cdot6\cdot5\cdot5\cdot4\cdot4=14400$ histories ($r_4\ne r_2$, and $r_5,r_6$ avoid both).
 
 __The event.__ Exactly one blank face means exactly five different faces: exactly one pair $i<j$ with $r_i=r_j$, all else distinct. The record forbids $i=2$ and $i=4$, so the pair is one of $(1,j)$ for $j=2,\dots,6$, $(3,j)$ for $j=4,5,6$, or $(5,6)$: $9$ pairs, each with $6\cdot5\cdot4\cdot3\cdot2=720$ histories.

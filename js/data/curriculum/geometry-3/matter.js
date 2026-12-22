@@ -32,7 +32,7 @@ Later chapters return to earlier results with new tools and name the first home 
 
 ### The problems
 
-Every section has worked Examples and Practice Problems, and every chapter ends with Review and Challenge Problems. Most of the harder ones come from past contests, chiefly the AIME, HMMT, PUMaC, CMIMC, SMT, BMT and ARML. Each shows its source beside its number, and the {{go:back/sources|References and problem sources}} page lists them by contest and year. Where the archive's printed answer key was wrong, the problem gives the correct answer and its solution says why. After the last chapter, the {{go:back/review|Geometry III Review}} mixes problems that need two or more chapters at once.
+Every section has worked Examples and Practice Problems, and every chapter ends with Review and Challenge Problems. Most of the harder ones come from past contests, chiefly the AIME, HMMT, PUMaC, CMIMC, SMT, BMT and ARML. Each shows its source beside its number, and the {{go:back/sources|References and problem sources}} page lists them by contest and year. Where a printed answer key was wrong, the book gives the correct answer, and the grading note on the problem's page in the app explains the difference. After the last chapter, the {{go:back/review|Geometry III Review}} mixes problems that need two or more chapters at once.
 
 The book assumes Geometry II and the parts of Algebra II listed under {{go:front/prerequisites|Prerequisites}}, which also has a short self-check.` },
 

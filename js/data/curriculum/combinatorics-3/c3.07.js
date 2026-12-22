@@ -114,11 +114,11 @@ The same method works for any figure whose symmetries are known: list them, find
 
 ### Practice
 
+{{item:p-chmmc10}}
+
 {{item:p-pumac09}}
 
-{{item:p-aime06}}
-
-{{item:p-chmmc10}}`
+{{item:p-aime06}}`
     },
     "C3.7.4": {
       body: String.raw`### Rotations of the cube
@@ -145,11 +145,11 @@ When the colors are all different, only the identity fixes a coloring, every orb
 
 {{item:p-lehigh11}}
 
-{{item:p-amc00}}
-
 {{item:p-amc21}}
 
-{{item:p-pumac12}}`
+{{item:p-pumac12}}
+
+{{item:p-amc00}}`
     },
     "C3.7.5": {
       body: String.raw`### Symmetry with adjacency restrictions
@@ -236,7 +236,9 @@ __At most three blue vertices.__ The differences $b-b'$ of distinct blue vertice
 
 __Four blue vertices.__ Now $B+r$ must be exactly the red set, so $B+2r=B$. For $r=4$, $B$ contains exactly one of each opposite pair: $2^4=16$ sets. For $r=2$ or $6$, $B+4=B$ and $B$ contains one of each pair $\{i,i+2\}$: the $4$ sets $\{0,1,4,5\},\{1,2,5,6\},\{2,3,6,7\},\{3,4,7,0\}$. For odd $r$, $B+2r=B$ forces $B$ to be the even or the odd vertices: $2$ sets. These three families are different (the sets of the first have $B+4\ne B$, those of the second have $B+2\ne B$), so there are $22$.
 
-__The answer.__ The probability is $\frac{93+22}{256}=\frac{115}{256}$, and $m+n=\boxed{371}$. Counting classes instead would give each class one vote, whatever its size, and the wrong probability.`
+__The answer.__ The probability is $\frac{93+22}{256}=\frac{115}{256}$, and $m+n=\boxed{371}$. Counting classes instead would give each class one vote, whatever its size, and the wrong probability. {{ref:fig:aime24}} shows a coloring from the case $r=2$.
+
+{{fig:aime24}}`
     },
     "p-neck5": {
       kind: "practice",
@@ -249,7 +251,9 @@ __The answer.__ The probability is $\frac{93+22}{256}=\frac{115}{256}$, and $m+n
       kind: "practice",
       slug: "2024-umd-hsmc-part-i-19",
       answer: "B",
-      solution: String.raw`(B). The rotations of the quilt move each of the $16$ squares around a cycle of $4$ (there is no central square), so the squares fall into $4$ classes, and a quilt that looks the same after each rotation is constant on each class: $3^4=81$ quilts. Removing those that miss a color by inclusion and exclusion, $81-3\cdot2^4+3=\boxed{36}$.`
+      solution: String.raw`(B). The rotations of the quilt move each of the $16$ squares around a cycle of $4$ (there is no central square), so the squares fall into $4$ classes, and a quilt that looks the same after each rotation is constant on each class: $3^4=81$ quilts. Removing those that miss a color by inclusion and exclusion, $81-3\cdot2^4+3=\boxed{36}$. {{ref:fig:umd24}} shows the four classes.
+
+{{fig:umd24}}`
     },
     "p-cmimc19": {
       kind: "practice",
@@ -258,7 +262,7 @@ __The answer.__ The probability is $\frac{93+22}{256}=\frac{115}{256}$, and $m+n
       hints: [String.raw`If $x^a=y^b$, the common word is fixed by the rotation by $|x|$ and by the rotation by $|y|$. What does that say about $x$ and $y$?`],
       solution: String.raw`__The condition.__ If $x^a=y^b=z$, then rotating $z$ by $|x|$ or by $|y|$ leaves it unchanged, so it is fixed by rotation by $\gcd(|x|,|y|)$, and $x$ and $y$ are both powers of the same word of that length. So $x^+\cap y^+\ne\varnothing$ exactly when $x$ and $y$ are powers of the same primitive word, and conversely two powers of $u$ have the common power $u^{\operatorname{lcm}}$.
 
-__The count.__ For a primitive word $u$ of length $d\le9$, the strings in $L$ that are powers of $u$ number $\lfloor9/d\rfloor$, giving $\lfloor9/d\rfloor^2$ ordered pairs. With $P(1),\dots,P(9)=2,2,6,12,30,54,126,240,504$ from {{ref:primitive}}, the total is
+__Pairs of powers.__ For a primitive word $u$ of length $d\le9$, the strings in $L$ that are powers of $u$ number $\lfloor9/d\rfloor$, giving $\lfloor9/d\rfloor^2$ ordered pairs. With $P(1),\dots,P(9)=2,2,6,12,30,54,126,240,504$ from {{ref:primitive}}, the total is
 $$\begin{aligned}&2\cdot81+2\cdot16+6\cdot9+12\cdot4\\&\quad+(30+54+126+240+504)\\&=162+32+54+48+954=\boxed{1250}.\end{aligned}$$`
     },
     "e-smt21": {
@@ -269,7 +273,9 @@ $$\begin{aligned}&2\cdot81+2\cdot16+6\cdot9+12\cdot4\\&\quad+(30+54+126+240+504)
 
 __The fixed counts.__ By {{ref:rings}}, rotation by $r$ fixes $2^{\gcd(r,12)}$ subsets. The number of $r$ with $\gcd(r,12)=g$ is $\varphi(\frac{12}g)$, so the sum of the fixed counts is
 $$\begin{aligned}&2^{12}+2^6+2\cdot2^4+2\cdot2^3+2\cdot2^2+4\cdot2\\&\quad=4096+64+32+16+8+8=4224.\end{aligned}$$
-By {{ref:burnside}} there are $\frac{4224}{12}=352$ classes, and $352-2=\boxed{350}$ chords.`
+By {{ref:burnside}} there are $\frac{4224}{12}=352$ classes, and $352-2=\boxed{350}$ chords. {{ref:fig:pitches}} shows a chord and one of its transpositions.
+
+{{fig:pitches}}`
     },
     "c-fix": {
       kind: "checkpoint",
@@ -292,7 +298,9 @@ Dividing $924$ by $12$ would not even give an integer.`
       kind: "practice",
       slug: "2014-umd-hsmc-part-i-24",
       answer: "B",
-      solution: String.raw`(B). By {{ref:rings}}, the identity fixes $\binom84=70$ colorings; the rotations by $1,3,5,7$ (one cycle of $8$) fix none; the rotations by $2$ and $6$ ($2$ cycles of $4$) fix $\binom21=2$ each; the rotation by $4$ ($4$ cycles of $2$) fixes $\binom42=6$. By {{ref:burnside}}, $\frac{70+2+2+6}8=\boxed{10}$.`
+      solution: String.raw`(B). By {{ref:rings}}, the identity fixes $\binom84=70$ colorings; the rotations by $1,3,5,7$ (one cycle of $8$) fix none; the rotations by $2$ and $6$ ($2$ cycles of $4$) fix $\binom21=2$ each; the rotation by $4$ ($4$ cycles of $2$) fixes $\binom42=6$. By {{ref:burnside}}, $\frac{70+2+2+6}8=\boxed{10}$. {{ref:fig:umd14}} shows colorings fixed by rotations.
+
+{{fig:umd14}}`
     },
     "p-weight": {
       kind: "practice",
@@ -310,7 +318,7 @@ Dividing $924$ by $12$ would not even give an integer.`
 
 __Reflections.__ By {{ref:reflect}}, the $3$ axes through two beads have $2$ fixed beads and $2$ pairs, so each fixes $2^4=16$ words; the $3$ axes between beads have $3$ pairs and fix $2^3=8$ each ({{ref:fig:axes}}).
 
-__The count.__ By {{ref:burnside}}, $\frac{84+48+24}{12}=\frac{156}{12}=\boxed{13}$ bracelets. There are $14$ necklaces, so $14-13=1$ chiral pair: $110100$ and its mirror image $001011$ (read backwards, $001011$ is $110100$ reversed), which no rotation matches.`
+By {{ref:burnside}}, $\frac{84+48+24}{12}=\frac{156}{12}=\boxed{13}$ bracelets. There are $14$ necklaces, so $14-13=1$ chiral pair: $110100$ and its mirror image $001011$ (read backwards, $001011$ is $110100$ reversed), which no rotation matches.`
     },
     "c-chiral": {
       kind: "checkpoint",
@@ -336,7 +344,11 @@ $$\frac{2187+6\cdot3+7\cdot81}{14}=\frac{2772}{14}=\boxed{198}.$$`
       slug: "2010-chmmc-winter-individual-10",
       answer: "102",
       solution: String.raw`The square has $8$ symmetries. On the $9$ cells, the identity has $9$ cycles; the quarter turns $3$ (the center and two cycles of $4$); the half turn $5$; each of the $4$ reflections $6$ (three cells on the axis and three pairs). By {{ref:burnside}},
-$$\frac{2^9+2\cdot2^3+2^5+4\cdot2^6}8=\frac{512+16+32+256}8=\boxed{102}.$$`
+$$\begin{aligned}\frac{2^9+2\cdot2^3+2^5+4\cdot2^6}8&=\frac{512+16+32+256}8\\&=\boxed{102}.\end{aligned}$$
+
+{{ref:fig:chmmc10}} shows the cycles of three of the symmetries.
+
+{{fig:chmmc10}}`
     },
     "e-cube3": {
       kind: "example",
@@ -368,13 +380,17 @@ $$\frac{729+162+243+72+162}{24}=\frac{1368}{24}=\boxed{57}.$$`
       kind: "practice",
       slug: "2021-fall-amc-10b-24",
       answer: "A",
-      solution: String.raw`(A). The unit cubes sit at the $8$ vertices of the large cube, so use the vertex cycles. The identity fixes $\binom84=70$; each quarter turn (two $4$-cycles) $2$; each face half turn (four $2$-cycles) $\binom42=6$; each vertex turn (cycles $1,1,3,3$) $4$, since four whites are one fixed vertex and one $3$-cycle; each edge half turn $6$. By {{ref:burnside}}, $\frac{70+6\cdot2+3\cdot6+8\cdot4+6\cdot6}{24}=\frac{168}{24}=\boxed7$.`
+      solution: String.raw`(A). The unit cubes sit at the $8$ vertices of the large cube, so use the vertex cycles. The identity fixes $\binom84=70$; each quarter turn (two $4$-cycles) $2$; each face half turn (four $2$-cycles) $\binom42=6$; each vertex turn (cycles $1,1,3,3$) $4$, since four whites are one fixed vertex and one $3$-cycle; each edge half turn $6$. By {{ref:burnside}}, $\frac{70+6\cdot2+3\cdot6+8\cdot4+6\cdot6}{24}=\frac{168}{24}=\boxed7$. {{ref:fig:amc21}} shows one of the constructions.
+
+{{fig:amc21}}`
     },
     "p-pumac12": {
       kind: "practice",
       slug: "2012-pumac-division-a-combinatorics-6",
       answer: "120",
-      solution: String.raw`The solid has $10$ rotations: $5$ about the axis through the two apexes, and $5$ half turns about axes in the plane of the pentagon, each swapping the two pyramids. The identity fixes $2^{10}$ colorings. A nonzero turn about the axis cycles the $5$ upper faces and the $5$ lower faces: $2^2$. A half turn swaps the faces in $5$ pairs, one upper with one lower: $2^5$. By {{ref:burnside}}, $\frac{1024+4\cdot4+5\cdot32}{10}=\frac{1200}{10}=\boxed{120}$.`
+      solution: String.raw`The solid has $10$ rotations: $5$ about the axis through the two apexes, and $5$ half turns about axes in the plane of the pentagon, each swapping the two pyramids. The identity fixes $2^{10}$ colorings. A nonzero turn about the axis cycles the $5$ upper faces and the $5$ lower faces: $2^2$. A half turn swaps the faces in $5$ pairs, one upper with one lower: $2^5$. By {{ref:burnside}}, $\frac{1024+4\cdot4+5\cdot32}{10}=\frac{1200}{10}=\boxed{120}$. {{ref:fig:pyramids}} shows the two kinds of axes.
+
+{{fig:pyramids}}`
     },
     "e-ring6": {
       kind: "example",
@@ -402,7 +418,7 @@ __Reflections.__ Each of these five reads the same backwards up to rotation, so 
 
 __Fixed counts.__ By {{ref:quotient}}: the rotations by $1$ and $5$ have a single cycle with a loop, so they fix $0$. The rotations by $2$ and $4$ have two cycles joined by an edge: $3\cdot2=6$ each. The rotation by $3$ has three cycles forming a triangle: $3\cdot2\cdot1=6$.
 
-__The count.__ $\frac{66+0+6+6+6+0}6=\frac{84}6=\boxed{14}$.`
+The average is $\frac{66+0+6+6+6+0}6=\frac{84}6=\boxed{14}$.`
     },
     "e-octa": {
       kind: "example",
@@ -414,7 +430,9 @@ __Labeled colorings.__ Faces with an even number of minus signs are adjacent onl
 
 __Fixed counts.__ The rotations are named as for the cube, whose vertices the faces stand for. By {{ref:quotient}}: a quarter turn's two $4$-cycles each contain adjacent faces, so it fixes $0$. A face half turn has four $2$-cycles forming a $4$-cycle in the quotient: $2^4+2=18$. A vertex turn fixes two faces and has two $3$-cycles; the quotient is a path of four: $3\cdot2^3=24$. An edge half turn swaps two adjacent faces: $0$.
 
-__The count.__ $\frac{114+3\cdot18+8\cdot24}{24}=\frac{360}{24}=\boxed{15}$.`
+The average is $\frac{114+3\cdot18+8\cdot24}{24}=\frac{360}{24}=\boxed{15}$. {{ref:fig:octa}} shows why the octahedron's faces behave like a cube's vertices.
+
+{{fig:octa}}`
     },
     "p-proper6": {
       kind: "practice",
@@ -473,7 +491,7 @@ __The count.__ $\frac{114+3\cdot18+8\cdot24}{24}=\frac{360}{24}=\boxed{15}$.`
 
 __Fixed counts.__ A coloring fixed by $g$ is a coloring of the cycles of $g$ on the $8$ regions, and it uses all three colors exactly when the cycle coloring does, so the count is $3^c-3\cdot2^c+3$ for $c$ cycles. The identity has $8$ cycles: $5796$. A swap of two circles, say $A$ and $B$, fixes $\varnothing$, $C$, $AB$, $ABC$ and swaps $A$ with $B$ and $AC$ with $BC$: $6$ cycles, $540$. A rotation of the circles fixes $\varnothing$ and $ABC$ and has two $3$-cycles: $4$ cycles, $36$.
 
-__The count.__ $\frac{5796+3\cdot540+2\cdot36}6=\frac{7488}6=\boxed{1248}$.
+The average is $\frac{5796+3\cdot540+2\cdot36}6=\frac{7488}6=\boxed{1248}$.
 
 {{fig:venn}}`
     },
@@ -487,7 +505,9 @@ __The count.__ $\frac{5796+3\cdot540+2\cdot36}6=\frac{7488}6=\boxed{1248}$.
 
 __Fixed counts.__ By {{ref:quotient}}: a quarter turn's $4$-cycle of side faces contains neighbours, so $0$; a vertex turn's $3$-cycles contain neighbours, so $0$; an edge half turn swaps two adjacent faces, so $0$. A face half turn swaps opposite side faces in two pairs $X$, $Y$ and fixes top $T$ and bottom $U$; the quotient has edges $XY$, $XT$, $XU$, $YT$, $YU$ but not $TU$: $4\cdot3$ for $X,Y$, then $2$ each for $T$ and $U$, $48$.
 
-__The count.__ $\frac{96+3\cdot48}{24}=\frac{240}{24}=\boxed{10}$.`
+The average is $\frac{96+3\cdot48}{24}=\frac{240}{24}=\boxed{10}$. {{ref:fig:quot4}} is this quotient graph.
+
+{{fig:quot4}}`
     },
     "h-smt23": {
       kind: "practice",
@@ -498,7 +518,7 @@ __The count.__ $\frac{96+3\cdot48}{24}=\frac{240}{24}=\boxed{10}$.`
 
 __Fixed counts.__ By {{ref:quotient}}, ring by ring: the turns by $60^\circ$ and $300^\circ$ fix $0$ (a loop); the turns by $120^\circ$ and $240^\circ$ fix $6^2=36$ each (an edge on each ring); the turn by $180^\circ$ fixes $6^2=36$ (a triangle on each ring). A half turn swapping the pyramids pairs each upper face with a lower face. Faces on different pyramids are never restricted, even when they share an edge, so a fixed coloring is any proper coloring of the upper ring with the lower ring as its image: $66$ each.
 
-__The count.__ $\frac{4356+2\cdot36+36+6\cdot66}{12}=\frac{4860}{12}=\boxed{405}$.`
+The average is $\frac{4356+2\cdot36+36+6\cdot66}{12}=\frac{4860}{12}=\boxed{405}$.`
     }
   },
   review: { title: "Review Problems", items: ["r-neck4", "r-bracelet5", "r-eight", "r-three", "r-cube2", "r-amc20"] },

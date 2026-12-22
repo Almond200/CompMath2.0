@@ -41,7 +41,7 @@ keep(f)
 pts = [deg(90 - 60 * k) for k in range(6)]
 f = Fig("axes", "A ring of six beads at the corners of a regular hexagon. Three solid lines pass through opposite beads; three dashed lines pass through the midpoints of opposite sides, between beads",
         "The six reflections of a ring of six: axes through two opposite beads (solid) fix those beads and swap the other four in pairs; axes between beads (dashed) swap all six in three pairs.",
-        (-1.6, 1.6, -1.5, 1.5), width=230)
+        (-1.6, 1.6, -1.5, 1.5), width=233)
 for k in range(6): f.seg(pts[k], pts[(k + 1) % 6], "aux")
 for k in range(3): f.seg(mul(pts[k], 1.35), mul(pts[k + 3], 1.35), "key")
 for k in range(3):
@@ -98,6 +98,126 @@ f = Fig("venn", "Three overlapping circles A, B and C in a symmetric arrangement
 for c, p in C.items(): f.circle(p, R)
 for c, p in C.items():
     d = unit(p) if norm(p) > 0 else (0, 1); f.tag(add(p, mul(d, R)), c, toward=(0, 0))
+keep(f)
+
+# == Figures added in the volume review (2026-12-22) ==
+# ---- aime24 (e-aime24), umd14 (p-umd14) ----
+def octagon(f, cx, B, r=0.13):
+    pts = [add((cx, 0), deg(112.5 - 45 * k)) for k in range(8)]
+    for k in range(8): f.seg(pts[k], pts[(k + 1) % 8], "aux")
+    for k in range(8): bead(f, pts[k], k in B, r)
+B8 = {0, 1, 4, 5}; rot = lambda B, r: {(b + r) % 8 for b in B}
+assert not B8 & rot(B8, 2) and B8 | rot(B8, 2) == set(range(8)) and rot(B8, 4) == B8
+f = Fig("aime24", "Two regular octagons. In the left one, two neighbouring vertices at the top and the two opposite ones are filled. The right one is the same coloring turned a quarter turn: the other four vertices are filled",
+        "Left: a coloring with four blue vertices (filled). Right: after a quarter turn the blue vertices stand where the red ones were.",
+        (-1.3, 4.3, -1.25, 1.25), width=360)
+octagon(f, 0, B8); octagon(f, 3, rot(B8, 2)); keep(f)
+E8 = {0, 2, 4, 6}; assert rot(E8, 2) == E8 and rot(B8, 2) != B8
+f = Fig("umd14", "Two regular octagons. Left: every other vertex is filled. Right: two neighbouring vertices and the two opposite ones are filled",
+        "Red vertices are filled. Left: fixed by the rotations by $2$, $4$ and $6$ places. Right: fixed only by the rotation by $4$.",
+        (-1.3, 4.3, -1.25, 1.25), width=360)
+octagon(f, 0, E8); octagon(f, 3, B8); keep(f)
+
+# ---- umd24 (p-umd24), chmmc10 (p-chmmc10) ----
+def text_at(f, p, text, size=16, italic=True):
+    x, y = f.X(p); f.free(x, y + size * 0.32, text, size=size, italic=italic)
+def classes(n, g):
+    """Label the cells (row, column) of an n by n board by the cycles of g, in reading order."""
+    lab, k = {}, 0
+    for r in range(n):
+        for c in range(n):
+            if (r, c) in lab: continue
+            p = (r, c)
+            while p not in lab: lab[p] = "abcdefghij"[k]; p = g(p)
+            k += 1
+    return lab, k
+def board(f, ox, n, lab):
+    for k in range(n + 1): f.seg((ox, k), (ox + n, k)); f.seg((ox + k, 0), (ox + k, n))
+    for (r, c), t in lab.items(): text_at(f, (ox + c + 0.5, n - r - 0.5), t, 17)
+quarter = lambda n: (lambda p: (p[1], n - 1 - p[0]))
+L4, k4 = classes(4, quarter(4)); assert k4 == 4
+f = Fig("umd24", "A four by four board. Each square carries one of the letters a, b, c, d, and squares that a quarter turn moves onto each other carry the same letter",
+        "Squares with the same letter are carried onto each other by quarter turns, so a certified quilt gives each letter one color.",
+        (-0.2, 4.2, -0.2, 4.2), width=210)
+board(f, 0, 4, L4); keep(f)
+Q3, a3 = classes(3, quarter(3)); H3, b3 = classes(3, lambda p: (2 - p[0], 2 - p[1])); M3, c3 = classes(3, lambda p: (p[0], 2 - p[1]))
+assert (a3, b3, c3) == (3, 5, 6)
+f = Fig("chmmc10", "Three copies of a three by three board with letters marking the cycles of a quarter turn, of a half turn, and of the reflection in the vertical middle line",
+        "The cycles of a quarter turn ($3$), a half turn ($5$) and a reflection ($6$). Cells with the same letter need the same color.",
+        (-0.2, 11.2, -0.2, 3.2), width=400)
+for ox, L in ((0, Q3), (4, H3), (8, M3)): board(f, ox, 3, L)
+f.seg((9.5, -0.15), (9.5, 0.2), "key"); f.seg((9.5, 2.8), (9.5, 3.15), "key")
+keep(f)
+
+# ---- pitches (e-smt21) ----
+PIT = ["C", "C♯", "D", "D♯", "E", "F", "F♯", "G", "G♯", "A", "A♯", "B"]
+CH = [0, 4, 7]; CH2 = [(c + 2) % 12 for c in CH]
+assert [PIT[c] for c in CH] == ["C", "E", "G"] and [PIT[c] for c in CH2] == ["D", "F♯", "A"]
+f = Fig("pitches", "Twelve points on a circle labelled with the twelve pitches in order. One triangle joins C, E and G; a second, the first turned by two places, joins D, F sharp and A",
+        "The chord $\\{C,E,G\\}$ and its transposition by two pitches, $\\{D,F\\sharp,A\\}$: a rotation of the ring by two places.",
+        (-1.45, 1.45, -1.4, 1.4), width=260)
+RP = [deg(90 - 30 * k) for k in range(12)]
+f.circle((0, 0), 1, "aux")
+for S, role in ((CH, "key"), (CH2, "key2")):
+    for i in range(3): f.seg(RP[S[i]], RP[S[(i + 1) % 3]], role)
+for k in range(12): f.dot(RP[k], 3); text_at(f, mul(RP[k], 1.24), PIT[k], 15, italic=False)
+keep(f)
+
+# ---- octa (e-octa) ----
+def P4(x, y, z): return (x + 0.42 * z + 0.12 * y, y + 0.30 * z)
+CV = {(x, y, z): P4(x, y, z) for x in (-1, 1) for y in (-1, 1) for z in (-1, 1)}
+OV = {(s if i == 0 else 0, s if i == 1 else 0, s if i == 2 else 0): None for i in range(3) for s in (-1, 1)}
+OV = {v: P4(*v) for v in OV}
+f = Fig("octa", "A cube drawn with dashed edges and, inside it, the octahedron whose six vertices are the centers of the cube's faces",
+        "The octahedron whose vertices are the centers of a cube's faces: each of its $8$ faces looks toward one corner of the cube, and faces that share an edge look toward corners joined by an edge.",
+        (-1.7, 1.7, -1.6, 1.6), width=270)
+ce = [(a, b) for a in CV for b in CV if a < b and sum(i != j for i, j in zip(a, b)) == 1]; assert len(ce) == 12
+oe = [(a, b) for a in OV for b in OV if a < b and all(i != -j or i == 0 for i, j in zip(a, b))]; assert len(oe) == 12
+for a, b in ce: f.seg(CV[a], CV[b], "aux")
+for a, b in oe: f.seg(OV[a], OV[b], "key")
+for p in OV.values(): f.dot(p, 3)
+keep(f)
+
+# ---- amc21 (p-amc21) ----
+WH = {(0, 0, 0), (1, 1, 0), (1, 0, 1), (0, 1, 1)}     # an even number of ones: any two white cubes share an edge of the block, not a face
+f = Fig("amc21", "A cube made of eight unit cubes, seen from the front, above and the right. On each visible face two unit squares that touch only at a corner are shaded",
+        "One construction, with the blue cubes shaded: no two cubes of the same color share a face.",
+        (-0.2, 3.2, -0.2, 2.9), width=230)
+def P5(x, y, z): return (x + 0.45 * z, y + 0.32 * z)
+for i in (0, 1):
+    for j in (0, 1):
+        if (i, j, 0) not in WH: f.poly([P5(i, j, 0), P5(i + 1, j, 0), P5(i + 1, j + 1, 0), P5(i, j + 1, 0)], "ff")
+        if (i, 1, j) not in WH: f.poly([P5(i, 2, j), P5(i + 1, 2, j), P5(i + 1, 2, j + 1), P5(i, 2, j + 1)], "ff")
+        if (1, i, j) not in WH: f.poly([P5(2, i, j), P5(2, i + 1, j), P5(2, i + 1, j + 1), P5(2, i, j + 1)], "ff")
+for t in range(3):
+    f.seg(P5(t, 0, 0), P5(t, 2, 0)); f.seg(P5(0, t, 0), P5(2, t, 0)); f.seg(P5(t, 2, 0), P5(t, 2, 2)); f.seg(P5(2, t, 0), P5(2, t, 2))
+    if t: f.seg(P5(0, 2, t), P5(2, 2, t)); f.seg(P5(2, 0, t), P5(2, 2, t))
+keep(f)
+
+# ---- pyramids (p-pumac12) ----
+PB = [(1.25 * deg(108 + 72 * k)[0], 0.42 * deg(108 + 72 * k)[1]) for k in range(5)]
+f = Fig("pyramids", "Two pentagonal pyramids glued at their bases: five points around the middle, one apex above and one below. The axis through the two apexes and one axis in the plane of the pentagon are drawn",
+        "The two pyramids and two of the axes: turns about the line through the apexes, and a half turn about a line in the plane of the pentagon, which swaps the pyramids.",
+        (-1.9, 1.9, -1.75, 1.75), width=250)
+top, bot = (0, 1.15), (0, -1.15)
+back = {0}; assert PB[0][1] == max(p[1] for p in PB)      # the only vertex behind the front faces
+for k in range(5):
+    hid = k in back or (k + 1) % 5 in back
+    f.seg(PB[k], PB[(k + 1) % 5], "aux" if hid else "given")
+    if k in back: f.seg(PB[k], top, "aux"); f.seg(PB[k], bot, "aux")
+    else: f.seg(PB[k], top); f.seg(PB[k], bot)
+f.seg((0, -1.6), (0, 1.6), "key")
+m = mul(add(PB[2], PB[3]), 0.5); v = PB[0]; u = unit(sub(v, m))
+f.seg(add(m, mul(u, -0.7)), add(v, mul(u, 0.7)), "key2")
+f.dot(top, 3); f.dot(bot, 3); keep(f)
+
+# ---- quot4 (h-cube4) ----
+QV = {"X": (-1, 0), "Y": (1, 0), "T": (0, 1), "U": (0, -1)}
+f = Fig("quot4", "Four points X, Y, T, U. X and Y are joined, and each of them is joined to T and to U. T and U are not joined",
+        "The quotient of the face half turn: $X$ and $Y$ are the two pairs of side faces, and top $T$ and bottom $U$ are not neighbours.",
+        (-1.6, 1.6, -1.5, 1.5), width=200)
+for e in ("XY", "XT", "XU", "YT", "YU"): f.seg(QV[e[0]], QV[e[1]])
+for k, p in QV.items(): f.point(p, k, toward=(0, 0))
 keep(f)
 
 js = ("// Generated by tools/curriculum/figures/c3_07.py; do not edit by hand.\n"

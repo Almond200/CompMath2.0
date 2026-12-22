@@ -262,7 +262,7 @@ So $2\cdot(96+30)=\boxed{252}$.`
       slug: "2018-aime-ii-10",
       answer: "756",
       solution: String.raw`The condition says that every value of $f\circ f$ is a fixed point. So the arrows $x\to f(x)$ form trees of depth at most $2$ hanging from fixed points. Choose $k$ fixed points, then $j$ of the other $m=5-k$ elements to map to fixed points ($k^j$ ways), and map the remaining $m-j$ to those $j$ ($j^{m-j}$ ways):
-$$\begin{aligned}&\sum_k\binom5k\sum_j\binom mjk^jj^{m-j}\\&\quad=5\cdot41+10\cdot38+10\cdot15+5\cdot4+1=\boxed{756}.\end{aligned}$$`
+$$\begin{aligned}&\sum_k\binom5k\sum_j\binom mjk^jj^{m-j}\\&\quad=5\cdot41+10\cdot38+10\cdot15+5\cdot4+1\\&\quad=\boxed{756}.\end{aligned}$$`
     },
     "p-info": {
       kind: "practice",
@@ -309,7 +309,9 @@ $$\begin{aligned}&\sum_k\binom5k\sum_j\binom mjk^jj^{m-j}\\&\quad=5\cdot41+10\cd
 
 __The cycles.__ The cycle changes color only along opposite pairs, an even number of times. Twice: a path through one color class ($12$ undirected Hamiltonian paths of a complete graph on $4$ corners), across, a path through the other class between the two fixed opposite corners ($2$ ways), and back: $24$. Four times: the first class splits into two adjacent pairs ($3$ ways) and the second is then joined in $2$ ways: $6$. So there are $30$ cycles.
 
-__Count, then divide.__ Each cycle gives $8\cdot2$ labelings, so $480$ of the $8!$ placements work: $\frac{480}{40320}=\frac1{84}$, and $m+n=\boxed{85}$. Using the octahedron's $24$ rotations here would only complicate the count; the direct count of cycles is shorter.`
+__Count, then divide.__ Each cycle gives $8\cdot2$ labelings, so $480$ of the $8!$ placements work: $\frac{480}{40320}=\frac1{84}$, and $m+n=\boxed{85}$. Using the octahedron's $24$ rotations here would only complicate the count; the direct count of cycles is shorter. {{ref:fig:aime01}} shows one of the cycles, of the kind that changes color twice.
+
+{{fig:aime01}}`
     }
   },
   review: { title: "Review Problems", items: ["r-weight", "r-modp", "r-trace"] },

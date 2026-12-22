@@ -47,7 +47,7 @@ class Gallery:
         dx, dy = max(xs)-min(xs), max(ys)-min(ys)
         pad = max(dx, dy) * .065
         box = min(xs)-pad, max(xs)+pad, min(ys)-pad, max(ys)+pad
-        f = Fig(name, title, caption, box, width=min(width, int(410*(dx+2*pad)/(dy+2*pad)+50)), pad=30)
+        f = Fig(name, title, caption, box, width=min(width, int(410*(dx+2*pad)/(dy+2*pad)+50+1e-6)), pad=30)   # 1e-6: a square gives 459.99… on some machines
         for o, r, role in circles:
             f.circle(o, r, role)
         for paths, role in [(given,'given'), (aux,'aux'), (key,'key'), (key2,'key2')]:
