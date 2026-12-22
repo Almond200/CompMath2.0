@@ -227,7 +227,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Combinatorics & Probability III — Advanced Combinatorial Problem Solving
 
-[Volume file](books/combinatorics-3/README.md) · 11 chapters · 65 concept sections · **Being written by Claude from 2026-12-20 (Batch 27, [plan](batches/B27-combinatorics-iii.md)): C3.1 to C3.11 written. Preview only.**
+[Volume file](books/combinatorics-3/README.md) · 11 chapters · 65 concept sections · **Being written by Claude from 2026-12-20 (Batch 27, [plan](batches/B27-combinatorics-iii.md)): C3.1 to C3.11, the front and back matter and the volume Review written. Preview only.**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|

@@ -99,7 +99,7 @@ The code describes vertices, not edges. For a condition on an edge, symmetry wor
     "C3.8.4": {
       body: String.raw`### Colorings, Ramsey and Mantel
 
-Let $P(G,k)$ be the number of ways to color the vertices of $G$ with $k$ colors so that adjacent vertices differ. For an edge $e=uv$, $G-e$ deletes it and $G/e$ merges $u$ and $v$ into one vertex adjacent to all their neighbours.
+Let $P(G,k)$, the __chromatic polynomial__ of $G$, be the number of ways to color the vertices of $G$ with $k$ colors so that adjacent vertices differ. It is a polynomial in $k$: by {{ref:delcon}} and induction on the number of edges, since a graph with no edges has $P=k^n$. For an edge $e=uv$, $G-e$ deletes it and $G/e$ merges $u$ and $v$ into one vertex adjacent to all their neighbours.
 
 :::theorem delcon | Deletion and contraction | split the colorings of G - e by whether u and v agree
 $P(G,k)=P(G-e,k)-P(G/e,k)$. A loop makes $P=0$, and a repeated edge can be replaced by a single one. For the cycle of length $n\ge2$, $P(C_n,k)=(k-1)^n+(-1)^n(k-1)$.
