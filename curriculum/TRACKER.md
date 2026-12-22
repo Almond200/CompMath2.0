@@ -81,7 +81,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 | [A3.7](books/algebra-3/A3.07-advanced-summation-products-and-series.md) | Advanced Summation, Products and Series | Proposed | 6 | S4 | [Packet](packets/A3.7.md) · Rewritten by Claude (2026-12-22) and checked in preview. |
 | [A3.8](books/algebra-3/A3.08-advanced-trigonometric-algebra.md) | Advanced Trigonometric Algebra | Proposed | 5 | S4 | [Packet](packets/A3.8.md) · Rewritten by Claude (2026-12-22) and checked in preview. |
 | [A3.9](books/algebra-3/A3.09-advanced-complex-numbers-and-roots-of-unity.md) | Advanced Complex Numbers and Roots of Unity | Proposed | 5 | S4 | [Packet](packets/A3.9.md) · Rewritten by Claude (2026-12-22) and checked in preview. |
-| [A3.10](books/algebra-3/A3.10-algebraic-synthesis-late-aime-and-beyond.md) | Algebraic Synthesis: Late AIME and Beyond | Proposed | 5 | S4 | [Packet](packets/A3.10.md) · Written and checked in preview. |
+| [A3.10](books/algebra-3/A3.10-algebraic-synthesis-late-aime-and-beyond.md) | Algebraic Synthesis: Late AIME and Beyond | Proposed | 5 | S4 | [Packet](packets/A3.10.md) · Rewritten by Claude (2026-12-22) and checked in preview. |
 
 ## Geometry I — Euclidean Foundations and Visual Reasoning
 
