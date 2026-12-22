@@ -489,10 +489,10 @@ Check: $OP'=9$ and $OQ'=6$ with the same $60^\circ$ angle, and $81+36-54=63=(3\s
     },
     "c-side": {
       kind: "checkpoint",
-      answer: "B",
-      q: String.raw`The pole lies inside a circle $\omega$. Where does the inside of $\omega$, with the pole removed, go?`,
-      choices: [String.raw`To the inside of the image circle`, String.raw`To the outside of the image circle`, String.raw`To the image circle itself`, String.raw`To a half-plane`],
-      solution: String.raw`The power $d$ is negative, so by {{ref:sides}} the inside goes to the outside. A quick test: points near the pole are inside $\omega$, and their images are far away.`
+      answer: "A",
+      q: String.raw`The circle $|z-1|=1$ passes through the pole $0$. Where does its inside go under inversion of radius $1$ about $0$?`,
+      choices: [String.raw`To the half-plane $\operatorname{Re}w>\tfrac12$`, String.raw`To the half-plane $\operatorname{Re}w<\tfrac12$`, String.raw`To the inside of a circle`, String.raw`To the outside of a circle`],
+      solution: String.raw`To $\operatorname{Re}w>\tfrac12$. The circle passes through the pole, so its image is a line. The point $2$ of the circle goes to $\tfrac12$, and the line is perpendicular to the real axis there. The point $1$ inside the circle stays at $1$, which decides the side.`
     },
     "e-aime08": {
       kind: "example",
@@ -579,17 +579,17 @@ For $n=100$ the radius is $\boxed{\tfrac1{10002}}$. As a check, $n=0$ gives $\tf
     },
     "c-back": {
       kind: "checkpoint",
-      answer: "A",
-      q: String.raw`In {{ref:e-mmaths18}}, drop the condition that the circles are distinct. What becomes possible?`,
-      choices: [String.raw`$\omega_2$ could be the same circle as $\omega_0$.`, String.raw`The image circles could have different radii.`, String.raw`$\omega_1$ could have radius $\tfrac12$.`, String.raw`$\omega_{100}$ could pass through $T$.`],
-      solution: String.raw`Each step moves the image center up or down by $\tfrac12$. Without distinctness, $\omega_2'$ could step back to $\omega_0'$. The image radius is always $\tfrac14$, $\omega_1$ always has radius $\tfrac13$, and no image circle in the strip can be a line, so no $\omega_k$ passes through $T$.`
+      answer: "C",
+      q: String.raw`In {{ref:e-mmaths18}}, continue the chain from $\omega_0$ in both directions. How many circles of the chain have radius $\tfrac1{11}$?`,
+      choices: [String.raw`None`, String.raw`One`, String.raw`Two`, String.raw`Infinitely many`],
+      solution: String.raw`Two. The image circle with center $\left(\tfrac34,\tfrac n2\right)$ comes from a circle of radius $\tfrac1{n^2+2}$, for negative $n$ as well, and $n^2+2=11$ for $n=\pm3$. The two circles are mirror images in the line of centers. The condition that the circles are distinct is what keeps the original chain going in one direction.`
     },
     "c-two": {
       kind: "checkpoint",
-      answer: "C",
-      q: String.raw`Three circles touch each other at three different points. Descartes' relation gives two values for a fourth curvature. What do the two values describe?`,
-      choices: [String.raw`One circle and its mirror image`, String.raw`Two equal circles`, String.raw`The two circles, or a circle and a line, that touch all three given circles`, String.raw`One real circle; the other value is always extraneous`],
-      solution: String.raw`In the proof of {{ref:descartes}}, the two given circles $C_1$, $C_2$ and a third curve fix the strip and one image circle. The fourth image circle can sit on either side of the third, at $u+2s$ or at $u-2s$, and those are the two roots. One is usually the small circle in the gap and the other is a curve around or beside the three; a root of $0$ is a line, and a negative root encloses the others.`
+      answer: "B",
+      q: String.raw`Circles of radii $1$, $1$ and $\tfrac14$ touch each other externally. A small circle of radius $\tfrac1{12}$ touches all three. What is the other curve that touches all three?`,
+      choices: [String.raw`A circle that encloses the three`, String.raw`A line`, String.raw`Another circle of radius $\tfrac1{12}$`, String.raw`There is none.`],
+      solution: String.raw`A line. The curvatures are $1$, $1$ and $4$, so {{ref:descartes}} gives $6\pm2\sqrt{1+4+4}=6\pm6$. The root $12$ is the small circle, and the root $0$ is a curve of curvature $0$: the common tangent of the two unit circles, which also touches the circle of radius $\tfrac14$ between them. A negative root would have meant an enclosing circle.`
     },
     "e-amc25": {
       kind: "example",
@@ -647,10 +647,10 @@ and the radius of $\omega_n$ is $\dfrac{1/6}{(4n^2+3)/36}=\dfrac6{4n^2+3}$. For 
     },
     "c-neg": {
       kind: "checkpoint",
-      answer: "A",
-      q: String.raw`The pole $O$ is inside a circle $\omega$, and its power with respect to $\omega$ is $-16$. Which map sends $\omega$ to itself?`,
-      choices: [String.raw`Inversion of radius $4$ followed by the half-turn about $O$`, String.raw`Inversion of radius $4$`, String.raw`Inversion of radius $16$`, String.raw`Inversion of radius $4$ followed by reflection in a line through $O$`],
-      solution: String.raw`A chord through $O$ has pieces $OX\cdot OY=16$ on opposite rays. Inversion of radius $4$ sends $X$ to the point opposite $Y$, and the half-turn brings it to $Y$, as in {{ref:selfmap}}. The inversion alone sends $\omega$ to the half-turn of $\omega$, which is a different circle unless $O$ is the center.`
+      answer: "D",
+      q: String.raw`The circle $\omega$ has center $(3,0)$ and radius $5$. What is its image under inversion of radius $4$ about the origin?`,
+      choices: [String.raw`$\omega$ itself`, String.raw`The circle with center $\left(\tfrac{16}3,0\right)$ and radius $\tfrac{16}5$`, String.raw`A line`, String.raw`The circle with center $(-3,0)$ and radius $5$`],
+      solution: String.raw`The power of the origin is $9-25=-16$, so the origin is inside $\omega$. By {{ref:selfmap}}, the inversion followed by the half-turn about the origin sends $\omega$ to itself, so the inversion alone sends it to its half-turn: center $(-3,0)$, radius $5$. Check on the axis: $8$ goes to $2$ and $-2$ goes to $-8$, the ends of a diameter of that circle. Inverting the center does not give the center of the image.`
     },
     "c-hom": {
       kind: "checkpoint",
@@ -795,10 +795,10 @@ choice (C). Its center is $\tfrac{640}{1024}\left(-26,8\sqrt6\right)=\left(-\tfr
     },
     "c-admit": {
       kind: "checkpoint",
-      answer: "B",
-      q: String.raw`In {{ref:e-umd26}}, why was the image circle with center $(-26,0)$ discarded?`,
-      choices: [String.raw`Its radius would be negative.`, String.raw`Its preimage is the circle on diameter $AC$, which touches $\ell$ and the smaller semicircle at the same point and lies half below line $AB$.`, String.raw`It passes through the pole.`, String.raw`It does not touch the line $x=-32$.`],
-      solution: String.raw`The image problem has two solutions, and both are correct images. The one centered at $(-26,0)$ comes from the circle on diameter $AC$, which is not a circle of the original problem: half of it is below $AB$ where there are no semicircles, and it meets $\ell$ and the semicircle on $CB$ at the single point $C$.`
+      answer: "C",
+      q: String.raw`In {{ref:e-umd26}}, replace the two semicircles by full circles. How many circles now touch $\ell$, touch the larger circle internally and touch the smaller one externally, and have radius $\tfrac{15}4$?`,
+      choices: [String.raw`None`, String.raw`One`, String.raw`Two`, String.raw`Four`],
+      solution: String.raw`Two. In the image the center is $(-26,y)$ with $y=\pm8\sqrt6$, and both signs now count. The two circles are mirror images in line $AB$, so they have the same radius. The original problem has only the upper one, since there are no semicircles below $AB$. The solution $y=0$ is a different circle, of radius $6$.`
     },
     "e-arb": {
       kind: "example",
@@ -860,8 +860,10 @@ so the radius of $\omega_2$ is $\dfrac{3/16}{97/256}=\boxed{\tfrac{48}{97}}$.`
     "r-outer": {
       kind: "practice",
       answer: "6",
-      problem: String.raw`Circles of radii $1$, $2$ and $3$ touch each other externally. A fourth circle encloses all three and touches each of them. Find its radius.`,
-      solution: String.raw`By {{ref:e-amc25}} the two roots are $\tfrac{23}6$ and $-\tfrac16$. The enclosing circle has the negative root, so its radius is $\boxed{6}$ ({{ref:fig:router}}).
+      problem: String.raw`Circles of radii $3$, $3$ and $2$ touch each other externally. A fourth circle encloses all three and touches each of them. Find its radius.`,
+      solution: String.raw`The curvatures are $\tfrac13$, $\tfrac13$ and $\tfrac12$, with sum $\tfrac76$, and
+$$2\sqrt{\tfrac13\cdot\tfrac13+\tfrac13\cdot\tfrac12+\tfrac12\cdot\tfrac13}=2\cdot\tfrac23=\tfrac43.$$
+By {{ref:descartes}} the fourth curvature is $\tfrac76\pm\tfrac43$, that is, $\tfrac52$ or $-\tfrac16$. The enclosing circle has the negative root, so its radius is $\boxed{6}$. Its center is the point where the two circles of radius $3$ touch ({{ref:fig:router}}), and the check there is $3^2+4^2=(3+2)^2$.
 
 {{fig:router}}`
     },

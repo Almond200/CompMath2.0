@@ -103,7 +103,7 @@ Let $A_1,\dots,A_n$ be points in space with positive weights $w_i$, and let $P$ 
 
 Multiply the inequality for each $A_i$ by $w_i$ and add. The terms $(P-X)\cdot\sum_iw_iu_i$ cancel, and what is left is $\sum_iw_i\,XA_i\ge\sum_iw_i\,PA_i$.
 
-The certificate is what makes a symmetric candidate a minimum. Symmetry suggests a point, often the centroid, but symmetry alone proves nothing: the corner tetrahedron of {{ref:c-corner}} has a centroid that is not the minimizer. When the unit vectors balance, the candidate is certified; when they do not, their sum points along the direction in which the sum of distances increases fastest, and the minimum is elsewhere.
+The certificate is what makes a symmetric candidate a minimum. Symmetry suggests a point, often the centroid, but symmetry alone proves nothing: the corner tetrahedron of {{ref:c-corner}} has a centroid that is not the minimizer. When the unit vectors balance, the candidate is certified; when they do not, their sum points in the direction in which the sum of distances decreases fastest, and the minimum is elsewhere.
 
 {{item:e-balance}}
 
@@ -685,10 +685,10 @@ __Record.__ Case 1 is a separate configuration, not a limit of case 2; the refle
     },
     "c-lost": {
       kind: "checkpoint",
-      answer: "C",
-      q: String.raw`A student solves {{ref:e-cases}} in one line: "$I$, $E$, $B'$, $D$ are concyclic, so $\tfrac12\angle CDA=80^\circ$", and answers $160^\circ$. Which value was lost?`,
-      choices: [String.raw`$110^\circ$`, String.raw`$200^\circ$`, String.raw`$70^\circ$`, String.raw`$20^\circ$`],
-      solution: String.raw`"Concyclic" needs four distinct points. When $D=B'$ there are only three, the quadrilateral is the kite, and $\angle CDA=70^\circ$. The value $200^\circ$ is not lost: it comes from the same concyclic argument and is rightly rejected, because the quadrilateral is convex.`
+      answer: "D",
+      q: String.raw`Change the data in {{ref:e-cases}} to $\angle IDE=45^\circ$, $\angle ABC=90^\circ$ and $\angle BCD=60^\circ$. What are all possible measures of $\angle CDA$?`,
+      choices: [String.raw`$120^\circ$ only`, String.raw`$90^\circ$ only`, String.raw`$60^\circ$ and $120^\circ$`, String.raw`$90^\circ$ and $120^\circ$`],
+      solution: String.raw`Again $\angle IBE=45^\circ=\angle IDE$, so both cases occur. If $D=B'$, the figure is symmetric in $CI$ and $\angle CDA=\angle ABC=90^\circ$. If $D\ne B'$, the points $I$, $E$, $B'$, $D$ are concyclic. Here $\angle CEB=180^\circ-90^\circ-30^\circ=60^\circ$, so half of $\angle CDA$ is $60^\circ$ or $120^\circ$, and convexity leaves $\angle CDA=120^\circ$. Starting from "$I$, $E$, $B'$, $D$ are concyclic" would lose the first case, because it assumes four distinct points.`
     },
     "p-square": {
       kind: "practice",
@@ -797,10 +797,10 @@ __Final check.__ The triangle needs $BC<AB+AC=425$, so $m\le4$. At $m=5$ the tri
     },
     "c-valid": {
       kind: "checkpoint",
-      answer: "A",
-      q: String.raw`In {{ref:e-log}}, which check rules out $m=5$?`,
-      choices: [String.raw`The triangle inequality: $BC=425=AB+AC$`, String.raw`Integrality: $AE$ is not an integer`, String.raw`The ratio $BD:CD=8:9$ fails`, String.raw`None: $m=5$ gives a valid triangle`],
-      solution: String.raw`At $m=5$, $AE=200-200=0$ and $AF=0$ are integers, and $BD:CD=200:225=8:9$ still holds. What fails is the triangle: $BC=425=AB+AC$, so $A$ is on segment $BC$ and the configuration is flat. Integrality was never the problem; existence was.`
+      answer: "B",
+      q: String.raw`In {{ref:e-log}}, drop the words "greatest possible" and ask for all values of $BC$. How many are there?`,
+      choices: [String.raw`$3$`, String.raw`$4$`, String.raw`$5$`, String.raw`$24$`],
+      solution: String.raw`Four: $BC=85m$ for $m=1,2,3,4$, that is, $85$, $170$, $255$ and $340$. For each of them $AE=200-8m^2$ and $AF=225-9m^2$ are positive integers, and $25<BC<425$, so the triangle exists. The value $m=5$ gives integers too, but $BC=425=AB+AC$ is flat. Forgetting $5\mid k$ would leave $24$ values of $k$.`
     },
     "c-score": {
       kind: "checkpoint",

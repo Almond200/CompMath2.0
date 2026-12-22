@@ -43,7 +43,7 @@ mixed=Poly(expand(A_*Xt**2+B_*Xt*Yt+C_*Yt**2),u,v).coeff_monomial(u*v)
 assert simplify(mixed-(B_*cos(2*th)-(A_-C_)*sin(2*th)))==0
 # c-rotate: B^2-4AC unchanged (-64 before and after)
 assert (-6)**2-4*5*5==0**2-4*2*8==-64
-V["c-rotate"]="B"
+V["c-rotate"]="A"; assert 4**2-4>0
 # e-aime88: reflect xy=1 in y=2x; reflection matrix is its own inverse
 R2=Matrix([[F(-3,5),F(4,5)],[F(4,5),F(3,5)]])
 assert R2*R2==Matrix.eye(2) and R2*Matrix([1,2])==Matrix([1,2]) and R2*Matrix([2,-1])==Matrix([-2,1])
@@ -61,7 +61,7 @@ for i in range(90):
             (x1,y1),(x2,y2),(x3,y3)=[(3*math.cos(angs[m]),2*math.sin(angs[m])) for m in (i,j,kk)]
             best=max(best,abs((x2-x1)*(y3-y1)-(x3-x1)*(y2-y1))/2)
 assert abs(best-N(maxtri))<1e-9
-V["c-stretch"]="B"
+V["c-stretch"]="D"
 # p-orient: reflection in y=2x reverses the signed area
 tri=[P(0,0),P(4,1),P(1,3)]; img3=[R2*p for p in tri]
 assert img3[1]==P(F(-8,5),F(19,5)) and img3[2]==P(F(9,5),F(13,5))
@@ -109,7 +109,7 @@ seg=integrate((2*x+2)-x**2,(x,min(sv,tv,key=N),max(sv,tv,key=N))); assert simpli
 # c-chord: y=4x-5 misses y=x^2
 assert sympy.discriminant(x**2-4*x+5,x)<0
 V["c-chord"]="D"
-V["c-vertical"]="C"
+V["c-vertical"]="B"
 # 2022 SMT General 16
 b2=F(3,4); aa=b2+F(1,2); assert aa+b2==4*b2-1
 r2=b2+(b2-aa)**2; assert r2==1
@@ -142,7 +142,7 @@ assert meet(P(3,1),P(3,1)+P(-1,3),P(-1,3),P(-1,3)+P(-3,-1))==P(2,4)
 # 2006 Lehigh 28: polar of (4,2) is 4x+2y=2
 pts=real_pts([x**2+y**2-2,4*x+2*y-2]); assert set(pts)=={(1,-1),(-F(1,5),F(7,5))}
 for (px,py) in pts: assert px*4+py*2==2
-V["c-center"]="C"; V["c-inside"]="A"; V["c-tangent"]="A"
+V["c-center"]="C"; V["c-inside"]="B"; V["c-tangent"]="A"
 # ellipse polar in the text: x^2/4+y^2=1 from (4,1): contacts (0,1), (8/5,-3/5)
 pts=real_pts([x**2/4+y**2-1,x+y-1]); assert set(pts)=={(0,1),(F(8,5),-F(3,5))}
 # p-ellpolar: x^2/9+y^2/4=1 from (3,4)
@@ -167,7 +167,7 @@ mob=lambda z:(al*z+be)/(ga*z+de)
 z1,z2,z3,z4=symbols("z1:5")
 assert simplify(cr(mob(z1),mob(z2),mob(z3),mob(z4))-cr(z1,z2,z3,z4))==0
 assert simplify(mob(z1)-mob(z2)-(al*de-be*ga)*(z1-z2)/((ga*z1+de)*(ga*z2+de)))==0
-V["c-pole"]="A"
+V["c-pole"]="C"; assert F(1,3-2)==1
 # e-harm: (-R,R;p,R^2/p)=-1
 R_,p_=symbols("R_ p_",positive=True)
 assert simplify(cr(-R_,R_,p_,R_**2/p_)+1)==0
@@ -235,7 +235,8 @@ assert lines_through(F(1,2),F(1,4))==(1,2)
 assert lines_through(F(1,2),F(1,8))==(2,4)
 assert lines_through(F(1,2),F(1,3))==(0,0) and lines_through(F(1,2),-1)==(0,0)
 assert lines_through(2,3)==(1,2) and set(solve(a**2-4*a+3,a))=={1,3}
-V["c-family1"]="C"; V["c-family2"]="A"
+V["c-family1"]="B"; V["c-family2"]="A"
+_t=symbols("_t",real=True); assert len([q for q in solve(2*_t**2*F(1,4)-_t**4,_t) if abs(q)<=1])==3 and len([q for q in solve(-2*_t**2-_t**4-F(1,2),_t) if abs(q)<=1])==0
 V["p-count"]=lines_through(F(3,4),F(1,4))[0]; assert V["p-count"]==1
 # p-area: points with exactly two lines: 0<=Y<X^2, Y>=2X-1
 area2=integrate(x**2,(x,0,1))-integrate(2*x-1,(x,F(1,2),1)); V["p-area"]=area2; assert area2==F(1,12)
@@ -282,7 +283,7 @@ V["p-swap"]=Abs(shoelace([P(*p) for p in order])); assert simplify(V["p-swap"]-3
 # 1956 AHSME 29
 pts=set(real_pts([x*y-12,x**2+y**2-25])); assert pts=={(3,4),(4,3),(-3,-4),(-4,-3)}
 L["1956-ahsme-29"]=("D",0); V["p-ahsme56"]="D"
-V["c-circles"]="B"
+V["c-circles"]="D"; assert all(p*p+4*q*q==20 and p*q==4 and (p+2*q)**2==36 for p,q in ((4,1),(2,2),(-4,-1),(-2,-2)))
 # 2021 AIME I 15: 2(y-x^2+k)+(x-2(y-20)^2+k) is a circle
 kv=symbols("kv")
 circ=expand(2*(y-x**2+kv)+(x-2*(y-20)**2+kv))

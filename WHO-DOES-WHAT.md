@@ -18,8 +18,9 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
 | Claude | App interface requests from the owner: buttons, the textbook chapter sidebar, Reset textbook | `claude/channel-1` | 2026-12-12 | Taken up as the owner asks; nothing open. The latest merged in PR #586. |
+| Claude | Read of Geometry III (G3.1 to G3.12), N2.10 and N2.11 for teaching quality; then Geometry I, then Algebra I (owner, 2026-12-22) | `claude/kind-darwin-0pdd21` | 2026-12-22 | In progress: the read. |
 
-**Not started:** Volume I (Geometry I, Algebra I, Number Theory I, Combinatorics & Probability I). Nobody is working on it; each book will be its own task, in the order G1, A1, N1, C1, once the owner starts them (owner, 2026-12-20). The four third volumes are written and wait for the owner's review.
+**Not started:** Number Theory I and Combinatorics & Probability I. They follow Geometry I and Algebra I, once the owner starts them. The four third volumes are written and wait for the owner's review.
 
 ## Finished
 

@@ -61,7 +61,7 @@ A linear function changes at a constant rate along a segment, so it is least at 
 
 ### Nearest feasible points
 
-So far $P$ could be anywhere. When $P$ is restricted, {{ref:center}} turns the problem into finding the admissible point nearest to $G$, and that is a projection question from G2.13.3. For a line, the nearest point is the perpendicular foot. For a segment, it is the foot if the foot lies on the segment, and otherwise the nearer endpoint. For a disk, it is $G$ itself if $G$ is inside, and otherwise the point where segment $G$ to center crosses the circle.
+So far $P$ could be anywhere. When $P$ is restricted, {{ref:center}} turns the problem into finding the admissible point nearest to $G$, and that is a projection question from G2.13.3. For a line, the nearest point is the perpendicular foot. For a segment, it is the foot if the foot lies on the segment, and otherwise the nearer endpoint. For a disk, it is $G$ itself if $G$ is inside, and otherwise the point where the segment from $G$ to the center crosses the circle.
 
 {{item:e-smt14}}
 
@@ -345,7 +345,7 @@ If $F$ fits, its shadow on each $n_i$ fits inside the shadow of $K$, of length $
 The smallest square that contains $F$ is found by turning the square. With $u_\theta=(\cos\theta,\sin\theta)$, a square of side $s$ in the orientation $\theta$ can contain $F$ exactly when $s\ge\max\bigl(w_F(u_\theta),w_F(u_\theta^\perp)\bigr)$, so the least side is
 $$\min_\theta\max\bigl(w_F(u_\theta),\,w_F(u_\theta^\perp)\bigr).$$
 
-The width of a polygon is a simple function of $\theta$ in pieces. On an interval of $\theta$ where the same two vertices $V$, $W$ give the largest and smallest projections, $w_F(u_\theta)=(V-W)\cdot u_\theta=|VW|\cos(\theta-\varphi)$, where $\varphi$ is the direction of $W$ to $V$. The pieces change where a support vertex changes. On a piece, $\cos(\theta-\varphi)$ increases up to $\theta=\varphi$ and then decreases, so it is least at an end of the piece. The larger of two spans changes from one to the other where they are equal. So the minimum of the larger span is found among the ends of the pieces and the angles where the two spans cross. Neither the flush position nor the diagonal one is right in general.
+The width of a polygon is a simple function of $\theta$ in pieces. On an interval of $\theta$ where the same two vertices $V$, $W$ give the largest and smallest projections, $w_F(u_\theta)=(V-W)\cdot u_\theta=|VW|\cos(\theta-\varphi)$, where $\varphi$ is the direction from $W$ to $V$. The pieces change where a support vertex changes. On a piece, $\cos(\theta-\varphi)$ increases up to $\theta=\varphi$ and then decreases, so it is least at an end of the piece. The larger of two spans changes from one to the other where they are equal. So the minimum of the larger span is found among the ends of the pieces and the angles where the two spans cross. Neither the flush position nor the diagonal one is right in general.
 
 {{item:e-two}}
 
@@ -599,7 +599,7 @@ The foot of $G$ on the line $y=3$ is $(2,3)$, which is not on the segment, so th
       problem: String.raw`Let $A=(0,0)$ and $B=(3,0)$. Find the least value of $2PA^2-PB^2$ over the points $P$ of the disk of radius $1$ centered at $(0,1)$.`,
       solution: String.raw`The weights total $1$, so the weighted center is $G=2A-B=(-3,0)$, and by {{ref:center}}
 $$2PA^2-PB^2=2\cdot9-36+PG^2=-18+PG^2.$$
-The center $(0,1)$ of the disk is at distance $\sqrt{10}>1$ from $G$, so the nearest point of the disk to $G$ is on segment from $G$ to the center, at distance $\sqrt{10}-1$ from $G$ ({{ref:fig:negw}}). The least value is
+The center $(0,1)$ of the disk is at distance $\sqrt{10}>1$ from $G$, so the nearest point of the disk to $G$ is on the segment from $G$ to the center, at distance $\sqrt{10}-1$ from $G$ ({{ref:fig:negw}}). The least value is
 $$-18+(\sqrt{10}-1)^2=\boxed{-7-2\sqrt{10}}.$$
 
 {{fig:negw}}`
@@ -653,10 +653,10 @@ __Check.__ The products also follow: $xy+yz+zx=\dfrac{4K}{\sqrt3}=40$. Solving t
     },
     "c-120": {
       kind: "checkpoint",
-      answer: "A",
-      q: String.raw`In triangle $ABC$, $\angle A=135^\circ$. Where is $PA+PB+PC$ least?`,
-      choices: [String.raw`At $A$`, String.raw`At the point inside that sees each side at $120^\circ$`, String.raw`At the centroid`, String.raw`At the midpoint of $BC$`],
-      solution: String.raw`By {{ref:threshold}}, an angle of at least $120^\circ$ puts the minimizer at its vertex: $|u_B+u_C|^2=2+2\cos135^\circ<1$, so the site test holds at $A$. No point inside sees all three sides at $120^\circ$, since such a point would see $BC$ at $120^\circ<135^\circ=\angle A$ and would then lie outside the triangle.`
+      answer: "B",
+      q: String.raw`In which triangle is $PA+PB+PC$ least at a vertex?`,
+      choices: [String.raw`Sides $3,3,5$`, String.raw`Sides $4,4,7$`, String.raw`Sides $5,6,9$`, String.raw`Sides $3,4,6$`],
+      solution: String.raw`By {{ref:threshold}} the largest angle must be at least $120^\circ$, that is, its cosine at most $-\tfrac12$. The four cosines are $-\tfrac7{18}$, $-\tfrac{17}{32}$, $-\tfrac13$ and $-\tfrac{11}{24}$. Only $-\tfrac{17}{32}$ is below $-\tfrac12$. All four triangles are obtuse, so an obtuse angle alone is not enough.`
     },
     "c-proj": {
       kind: "checkpoint",
@@ -749,10 +749,10 @@ The weights are the certificate. By {{ref:center}} with them, every point $P$ ha
     },
     "c-three": {
       kind: "checkpoint",
-      answer: "B",
-      q: String.raw`The smallest disk containing a finite set has contacts $T$. Which statement is always true?`,
-      choices: [String.raw`There are at least three contacts.`, String.raw`The center lies in the convex hull of the contacts.`, String.raw`The two points of the set farthest apart are both contacts.`, String.raw`The center is the centroid of the contacts.`],
-      solution: String.raw`The hull condition is {{ref:contacts}}. Two contacts suffice when they are ends of a diameter. The farthest pair need not both be contacts: an equilateral triangle on a circle, together with a point just inside the circle opposite one vertex, has a farthest pair that includes the inner point. The center is a weighted average of the contacts, but usually not with equal weights.`
+      answer: "D",
+      q: String.raw`A point $P$ is added to a finite set $S$, and the smallest disk that contains the set changes. What must be true?`,
+      choices: [String.raw`The center stays where it was.`, String.raw`Every old contact is still a contact.`, String.raw`The new radius is half the distance from $P$ to the farthest point of $S$.`, String.raw`$P$ is a contact of the new disk.`],
+      solution: String.raw`$P$ must be a contact. Suppose it isn't. Then all contacts of the new disk are in $S$, and the center lies in their convex hull by {{ref:contacts}}. So the new disk was already the smallest disk for $S$, and nothing changed. The other statements hold for some sets only: the center usually moves, old contacts can end up strictly inside, and the new disk can have three contacts instead of a diameter.`
     },
     "e-hmmt17": {
       kind: "example",
@@ -801,10 +801,10 @@ The root $\tfrac43$ is less than $2$, in the other regime, so it is rejected. Th
     },
     "c-shift": {
       kind: "checkpoint",
-      answer: "A",
-      q: String.raw`A disk with center $X$ and radius $r$ lies in the half-plane $n\cdot Y\le c$, where $n$ is a unit vector. Which condition on $X$ is equivalent?`,
-      choices: [String.raw`$n\cdot X\le c-r$`, String.raw`$n\cdot X\le c+r$`, String.raw`$n\cdot X\le c$`, String.raw`$|n\cdot X-c|\le r$`],
-      solution: String.raw`The point of the disk farthest in the direction $n$ is $X+rn$, and the disk lies in the half-plane exactly when that point does: $n\cdot X+r\le c$. The center's line moves inward by $r$.`
+      answer: "B",
+      q: String.raw`A triangle has inradius $3$ and area $54$. A disk of radius $1$ moves inside it. What is the area of the region that its center can reach?`,
+      choices: [String.raw`$36$`, String.raw`$24$`, String.raw`$18$`, String.raw`$6$`],
+      solution: String.raw`Each side moves inward by $1$, so the centers fill a smaller triangle with sides parallel to the original ones. It has the same incenter and inradius $3-1=2$, so it is the original scaled by $\tfrac23$, with area $\tfrac49\cdot54=24$. Subtracting the perimeter times $1$, $54-36=18$, takes away the corners twice.`
     },
     "e-aime18": {
       kind: "example",
@@ -871,9 +871,9 @@ This is greater than $6-2\sqrt2$, so the regime is the right one. The witness is
     "c-width": {
       kind: "checkpoint",
       answer: "C",
-      q: String.raw`What is the width of a unit square in a direction that makes $30^\circ$ with one of its sides?`,
-      choices: [String.raw`$1$`, String.raw`$\sqrt2$`, String.raw`$\dfrac{1+\sqrt3}2$`, String.raw`$\dfrac{\sqrt3}2$`],
-      solution: String.raw`The two edge vectors from one vertex project to $\cos30^\circ$ and $\sin30^\circ$, and the extreme vertices are the ends of the diagonal whose shadow is their sum: $\cos30^\circ+\sin30^\circ=\tfrac{1+\sqrt3}2$.`
+      q: String.raw`In some direction a unit square has width $\tfrac75$. What is its width in the perpendicular direction?`,
+      choices: [String.raw`$\tfrac15$`, String.raw`$1$`, String.raw`$\tfrac75$`, String.raw`It depends on the direction.`],
+      solution: String.raw`Also $\tfrac75$. If the direction makes the angle $\theta$ with a side, $0^\circ\le\theta\le90^\circ$, the two edges from a vertex project to $\cos\theta$ and $\sin\theta$, and the width is their sum. Turning by $90^\circ$ exchanges the two edges, and with them the two terms. Here $\{\cos\theta,\sin\theta\}=\left\{\tfrac35,\tfrac45\right\}$.`
     },
     "e-two": {
       kind: "example",
@@ -1036,9 +1036,9 @@ Then $4r^2=\left(\tfrac{39}4\right)^2-54=\tfrac{657}{16}$ and $r^2=\tfrac{657}{6
     "c-repeat": {
       kind: "checkpoint",
       answer: "B",
-      q: String.raw`Positive numbers $x<y<z$ have $xy+yz+zx=q$, $xyz=p$ and sum $s$. Which statement is true?`,
-      choices: [String.raw`$s$ is the largest sum of positive triples with these $q$ and $p$.`, String.raw`Some triple with these $q$ and $p$ has a larger sum, and some has a smaller one.`, String.raw`$s$ is the smallest such sum.`, String.raw`No other positive triple has the same $q$ and $p$.`],
-      solution: String.raw`By {{ref:split}}, the three distinct roots survive a small change of $s$ in either direction, so nearby sums on both sides are admissible. That is why an extreme sum needs a repeated root.`
+      q: String.raw`Fix $xy+yz+zx=q$ and $xyz=p$. For which triple do other positive triples with the same $q$ and $p$ reach both a larger and a smaller sum?`,
+      choices: [String.raw`$1,1,5$`, String.raw`$1,2,3$`, String.raw`$2,3,3$`, String.raw`$2,2,2$`],
+      solution: String.raw`Only $1,2,3$. Its three numbers are distinct, so by {{ref:split}} the sum can move a little in either direction. The other three have a repeated number. The triple $1,1,5$ has the largest sum for its $q$ and $p$, and $2,3,3$ the smallest. For $2,2,2$, $q=12$ and $p=8$ give $q^3=27p^2$, the equality case of AM-GM for $xy,yz,zx$, so no other triple exists.`
     },
     "e-cap": {
       kind: "example",
@@ -1164,9 +1164,11 @@ $$\frac12\cdot\frac{441}4\cdot\frac{12}{13}=\boxed{\frac{1323}{26}}.$$
     },
     "r-713": {
       kind: "practice",
-      answer: "15",
-      problem: String.raw`Triangle $ABC$ has $AB=7$, $AC=8$ and $BC=13$. Find the least value of $PA+PB+PC$.`,
-      solution: String.raw`The angle at $A$ has $\cos A=\dfrac{49+64-169}{112}=-\dfrac12$, so $A=120^\circ$. That is the threshold, and $A$ is the minimizer: the least value is $AB+AC=\boxed{15}$ ({{ref:fig:r713}}).
+      answer: "sqrt(7)",
+      problem: String.raw`Triangle $ABC$ has a right angle at $C$, $CA=1$ and $CB=\sqrt3$. Find the least value of $PA+PB+PC$.`,
+      solution: String.raw`The largest angle is $90^\circ<120^\circ$, so the minimizer is the point inside that sees each side at $120^\circ$. Turn triangle $APC$ by $60^\circ$ about $C$, outward, so that $A$ goes to $A'$ and $P$ to $P'$. Then $PC=PP'$ and $PA=P'A'$, so the sum is the length of the path $BPP'A'$, and it is at least $BA'$ ({{ref:fig:r713}}). Now $CA'=1$ and $\angle BCA'=90^\circ+60^\circ=150^\circ$, so
+$$BA'^2=1+3-2\sqrt3\cos150^\circ=4+3=7,$$
+and the least value is $\boxed{\sqrt7}$.
 
 {{fig:r713}}`
     },

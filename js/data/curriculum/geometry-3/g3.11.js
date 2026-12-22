@@ -242,7 +242,7 @@ Let a tetrahedron have face areas $S_0,S_1,S_2,S_3$, and let $\theta_i$ be the d
 $$S_0=S_1\cos\theta_1+S_2\cos\theta_2+S_3\cos\theta_3.$$
 :::
 
-The outward normal of face $i$ makes the angle $180^\circ-\theta_i$ with the outward normal of face $0$, so the dot product of the vector identity with that unit normal gives $S_0-\sum S_i\cos\theta_i=0$. Geometrically, the projections of the three other faces onto the plane of face $0$ cover it. If the foot of the opposite vertex is outside face $0$, one projection lies partly outside, its dihedral angle is obtuse, and its negative cosine subtracts the excess. At a right corner the three faces at the vertex project onto each other, and the identity becomes $S_0^2=S_1^2+S_2^2+S_3^2$.
+The outward normal of face $i$ makes the angle $180^\circ-\theta_i$ with the outward normal of face $0$, so the dot product of the vector identity with that unit normal gives $S_0-\sum S_i\cos\theta_i=0$. Geometrically, the projections of the three other faces onto the plane of face $0$ cover it. If the foot of the opposite vertex is outside face $0$, one projection lies partly outside, its dihedral angle is obtuse, and its negative cosine subtracts the excess. Suppose the three edges at one vertex are perpendicular to each other, and call the face opposite that vertex face $0$. The projection of face $0$ onto the plane of face $i$ is then exactly face $i$, so $S_i=S_0\cos\theta_i$. Putting $\cos\theta_i=\tfrac{S_i}{S_0}$ into the identity turns it into $S_0^2=S_1^2+S_2^2+S_3^2$.
 
 {{item:c-proj}}
 
@@ -263,7 +263,7 @@ The outward normal of face $i$ makes the angle $180^\circ-\theta_i$ with the out
 Let two solids lie between the same two parallel planes. If every plane parallel to these cuts the two solids in sections of equal area, the solids have equal volumes.
 :::
 
-Cut both solids into thin slabs by planes parallel to the given ones. In a thin slab each solid is close to a prism on its section, and matched sections have equal areas, so matched slabs have nearly equal volumes. The difference shrinks as the slabs get thinner, and so the totals are equal. For the solids of this chapter, bounded by planes, spheres and cylinders, this is the definition of volume at work, and we use the principle freely. It needs equal areas at every level. Equal areas at a few chosen levels are not enough, as {{ref:c-cav}} shows.
+Cut both solids into thin slabs by planes parallel to the given ones. In a thin slab each solid is close to a prism on its section, and matched sections have equal areas, so matched slabs have nearly equal volumes. The difference shrinks as the slabs get thinner, and so the totals are equal. For the solids of this chapter, bounded by planes, spheres and cylinders, this is the definition of volume at work, and we use the principle freely. It needs equal areas at every level. Equal areas at a few chosen levels are not enough. A cylinder of radius $1$ and height $2$ has volume $2\pi$. A solid of revolution made of four frustums, with radius $1$ at heights $0$, $1$, $2$ and radius $2$ at heights $\tfrac12$ and $\tfrac32$, has the same sections at the three levels $0$, $1$, $2$ but volume $4\cdot\tfrac\pi3\cdot\tfrac12(1+2+4)=\tfrac{14\pi}3$.
 
 {{item:e-bead}}
 
@@ -591,9 +591,9 @@ __By symmetry.__ Equal edges $DA=DB=DC$ put the foot of $D$ at the circumcenter 
     "c-r2": {
       kind: "checkpoint",
       answer: "C",
-      q: String.raw`In {{ref:e-regular}}, what do the data with $r=2$ describe?`,
-      choices: [String.raw`A tetrahedron of height $\tfrac12$`, String.raw`No configuration at all`, String.raw`A flat figure: $D$ is the center of triangle $ABC$`, String.raw`Two tetrahedra that are mirror images`],
-      solution: String.raw`$\det G=108(4-4)=0$, so by {{ref:exists}} there is exactly one configuration and it is flat. Its height is $0$, and the point at distance $2$ from all three vertices in the plane is the circumcenter, which for an equilateral triangle is its center. Two mirror images need $\det G>0$, and no configuration needs $\det G<0$.`
+      q: String.raw`Triangle $ABC$ has sides $6$, $8$ and $10$. For which $r$ is there a tetrahedron $ABCD$ with $DA=DB=DC=r$?`,
+      choices: [String.raw`$r>3$`, String.raw`$r>4$`, String.raw`$r>5$`, String.raw`$r>10$`],
+      solution: String.raw`$D$ is equidistant from the three vertices, so it lies directly above the circumcenter of $ABC$. The triangle is right with circumradius $5$, and $D$ has height $\sqrt{r^2-25}$, so a solid needs $r>5$. At $r=5$ the figure is flat, with $D$ at the midpoint of the hypotenuse. In this case the triangle inequality for the face on the side $10$ gives the same bound. For an acute base it would not: the circumradius is larger than half of every side, as in {{ref:e-regular}}.`
     },
     "c-line": {
       kind: "checkpoint",
@@ -775,17 +775,17 @@ So $CD=\boxed{2\sqrt5}$ when $\theta$ is acute and $\boxed{2\sqrt{14}}$ when it 
     },
     "c-supp": {
       kind: "checkpoint",
-      answer: "C",
-      q: String.raw`Two tetrahedra have the same edge $AB$, the same faces $ABC$ and $ABD$, and dihedral angles $\theta$ and $180^\circ-\theta$ along $AB$, with $\theta\ne90^\circ$. What do they have in common?`,
-      choices: [String.raw`Everything: they are congruent.`, String.raw`Nothing beyond the given faces.`, String.raw`The volume, but not the edge $CD$`, String.raw`The edge $CD$, but not the volume`],
-      solution: String.raw`The volume $\tfrac{2S_1S_2\sin\theta}{3a}$ depends on $\sin\theta$, which the two angles share. The edge $CD$ depends on $\cos\theta$, which changes sign, as in {{ref:e-dihed}}, where it is $2\sqrt5$ or $2\sqrt{14}$. So the tetrahedra have equal volumes and are not congruent.`
+      answer: "B",
+      q: String.raw`Triangles $ABC$ and $ABD$ share the edge $AB=4$ and have areas $6$ and $10$. They are hinged along $AB$. For how many values of $CD$ does the tetrahedron $ABCD$ have volume $10$?`,
+      choices: [String.raw`None`, String.raw`One`, String.raw`Two`, String.raw`Infinitely many`],
+      solution: String.raw`One. The volume is $\tfrac{2\cdot6\cdot10\sin\theta}{3\cdot4}=10\sin\theta$, and it equals $10$ only for $\theta=90^\circ$. The two triangles are fixed, so $\theta$ decides $CD$. Any volume between $0$ and $10$ comes from two angles, $\theta$ and $180^\circ-\theta$, and so from two values of $CD$.`
     },
     "c-proj": {
       kind: "checkpoint",
-      answer: "B",
-      q: String.raw`At one vertex of a tetrahedron the three edges are mutually perpendicular, and the three faces there have areas $3$, $4$ and $12$. What is the area of the fourth face?`,
-      choices: [String.raw`$19$`, String.raw`$13$`, String.raw`$\sqrt{19}$`, String.raw`$12$`],
-      solution: String.raw`At a right corner, {{ref:project}} becomes $S_0^2=S_1^2+S_2^2+S_3^2$, so $S_0=\sqrt{9+16+144}=13$. The sum $19$ would hold only if the faces were coplanar, and the fourth face is the largest, so $12$ is too small.`
+      answer: "A",
+      q: String.raw`Every dihedral angle of a regular tetrahedron is the same angle $\theta$. What does {{ref:project}} give for $\cos\theta$?`,
+      choices: [String.raw`$\tfrac13$`, String.raw`$\tfrac12$`, String.raw`$\tfrac{\sqrt3}3$`, String.raw`$\tfrac{2\sqrt2}3$`],
+      solution: String.raw`All four faces have the same area $S$, so $S=3S\cos\theta$ and $\cos\theta=\tfrac13$. The value $\tfrac{2\sqrt2}3$ is $\sin\theta$. The angle, about $70.5^\circ$, is not the $60^\circ$ of the faces.`
     },
     "p-aime13": {
       kind: "practice",
@@ -853,10 +853,10 @@ __The slab, by decomposition.__ The part with $x+y+z\le1$ is the corner tetrahed
     },
     "c-cav": {
       kind: "checkpoint",
-      answer: "B",
-      q: String.raw`Two solids lie between the planes $z=0$ and $z=2$, and their sections at $z=0$, $z=1$ and $z=2$ have equal areas. Must their volumes be equal?`,
-      choices: [String.raw`Yes, by Cavalieri's principle.`, String.raw`No: the principle needs equal areas at every level.`, String.raw`Yes, because the middle section determines the volume.`, String.raw`Only if both solids are prisms.`],
-      solution: String.raw`{{ref:cav}} compares every level. A cylinder of radius $1$ and height $2$ has volume $2\pi$. A solid of revolution whose radius is $1$ at $z=0,1,2$ and $2$ at $z=\tfrac12,\tfrac32$, made of four frustums, has the same three sections but volume $4\cdot\tfrac\pi3\cdot\tfrac12(1+2+4)=\tfrac{14\pi}3$. For two prisms the sections are constant, so equal areas at one level already give equal areas at every level: that is the principle applied, not a different reason.`
+      answer: "A",
+      q: String.raw`A hemisphere of radius $R$ stands on its flat face. Which solid has a section of the same area at every height from $0$ to $R$?`,
+      choices: [String.raw`A cylinder of radius $R$ and height $R$ with a cone removed whose apex is the center of the bottom face`, String.raw`The same cylinder with a cone removed whose apex is the center of the top face`, String.raw`A cylinder of radius $R$ and height $\tfrac23R$`, String.raw`A cone of base radius $R$ and height $2R$`],
+      solution: String.raw`At height $h$ the hemisphere has a section of area $\pi(R^2-h^2)$. The first solid has the ring $\pi R^2-\pi h^2$ there, because a cone with its apex at the bottom and base radius $R$ at height $R$ has radius $h$ at height $h$. All four solids have volume $\tfrac23\pi R^3$, but in the other three the sections differ: equal volumes do not give equal sections. In the second one the full section $\pi R^2$ is at the top.`
     },
     "p-pumac13b": {
       kind: "practice",
@@ -1002,10 +1002,10 @@ __The witness.__ Put the four centers at the vertices of the reduced tetrahedron
     },
     "c-reduce": {
       kind: "checkpoint",
-      answer: "B",
-      q: String.raw`A tetrahedron, not necessarily regular, has incenter $I$ and inradius $\rho$, and $0<r<\rho$. Which set is the set of possible centers of a ball of radius $r$ inside it?`,
-      choices: [String.raw`The tetrahedron with each vertex moved a distance $r$ toward $I$`, String.raw`The tetrahedron dilated about $I$ with ratio $\tfrac{\rho-r}\rho$`, String.raw`The ball of radius $\rho-r$ about $I$`, String.raw`The tetrahedron with each edge shortened by $2r$`],
-      solution: String.raw`By {{ref:reduce}} the admissible centers are inside the four face planes moved inward by $r$, which bound the dilated copy. The dilation moves each vertex by $\tfrac r\rho\,IV$, more than $r$, because every vertex is farther than $\rho$ from $I$; moving the vertices only $r$ leaves the faces less than $r$ inside. The ball about $I$ is too small: points near a vertex of the dilated copy are admissible. Shortening each edge by $2r$ is the dilation only for one particular shape.`
+      answer: "C",
+      q: String.raw`A tetrahedron has inradius $1$ and longest edge $6$. What is the largest $r$ for which two balls of radius $r$ fit inside without overlapping?`,
+      choices: [String.raw`$\tfrac12$`, String.raw`$\tfrac35$`, String.raw`$\tfrac34$`, String.raw`$1$`],
+      solution: String.raw`By {{ref:reduce}} the centers lie in the tetrahedron scaled by $1-r$ about the incenter. Its longest edge is $6(1-r)$, and that is the greatest distance between two of its points. The centers must be at least $2r$ apart, so $2r\le6(1-r)$ and $r\le\tfrac34$. At $r=\tfrac34$ the centers are the ends of the longest edge of the scaled copy.`
     },
     "p-ahsme80": {
       kind: "practice",
@@ -1069,9 +1069,9 @@ So $m+n=\boxed{125}$. Expanding the two $3\times3$ determinants directly gives t
     "c-sign": {
       kind: "checkpoint",
       answer: "B",
-      q: String.raw`A parallelepiped has edges $\mathbf u$, $\mathbf v$, $\mathbf w$ at a vertex, with $\mathbf u\cdot\mathbf v>0$, $\mathbf u\cdot\mathbf w<0$ and $\mathbf v\cdot\mathbf w<0$. Viewed from another vertex, some edges are replaced by their negatives. Which sign pattern for $\left(\mathbf u\cdot\mathbf v,\,\mathbf u\cdot\mathbf w,\,\mathbf v\cdot\mathbf w\right)$ can appear?`,
-      choices: [String.raw`$(-,-,-)$`, String.raw`$(+,+,+)$`, String.raw`$(+,+,-)$`, String.raw`$(-,+,+)$`],
-      solution: String.raw`Replacing an edge by its negative changes two signs, so the product of the three signs never changes. It starts as $(+)(-)(-)=+1$, and of the choices only $(+,+,+)$ has product $+1$. Replacing $\mathbf w$ by $-\mathbf w$ reaches it.`
+      q: String.raw`At one vertex of a parallelepiped the edge vectors satisfy $\mathbf u\cdot\mathbf v>0$, $\mathbf u\cdot\mathbf w<0$ and $\mathbf v\cdot\mathbf w<0$. At how many of its eight vertices are all three face angles acute?`,
+      choices: [String.raw`$0$`, String.raw`$2$`, String.raw`$4$`, String.raw`$8$`],
+      solution: String.raw`At the eight vertices the edge vectors are $\pm\mathbf u$, $\pm\mathbf v$, $\pm\mathbf w$ in all combinations. Replacing $\mathbf w$ by $-\mathbf w$ makes all three products positive, and so does replacing $\mathbf u$ and $\mathbf v$ by their negatives. Those are two opposite vertices. Any other choice of signs makes exactly two products negative, so the other six vertices have two obtuse angles and one acute one.`
     },
     "p-rhomb": {
       kind: "practice",
@@ -1339,7 +1339,8 @@ so $(abc)^2=9\left(256+64\sqrt3\right)=576\left(4+\sqrt3\right)$ and $R=\sqrt{4+
 __The point $G$.__ The plane $ADE$ contains the $y$-direction and $E$, so it is $z=2x$; the plane $BCE$ is $z=24-2x$. In the trapezoid, $GF$ is parallel to $AB$ with $GF=6$ and $AG=BF$, so $G=(3,g,h)$ and $F=(9,g,h)$. $G$ is in $z=2x$, so $h=6$, and $F$ is then in $z=24-2x$ as it must be. Finally $AG^2=9+g^2+36=64$ gives $g^2=19$ ({{ref:fig:aime02}}).
 
 __The distance.__ With $g^2=19$,
-$$\begin{aligned}EG^2&=(6-3)^2+(8-g)^2+(12-6)^2\\&=45+64-16g+19=128-16g.\end{aligned}$$ The form $p-q\sqrt r$ with $q>0$ needs $g=\sqrt{19}$, so $EG^2=128-16\sqrt{19}$ and $p+q+r=128+16+19=\boxed{163}$.
+$$\begin{aligned}EG^2&=(6-3)^2+(8-g)^2+(12-6)^2\\&=45+64-16g+19=128-16g.\end{aligned}$$
+The form $p-q\sqrt r$ with $q>0$ needs $g=\sqrt{19}$, so $EG^2=128-16\sqrt{19}$ and $p+q+r=128+16+19=\boxed{163}$.
 
 With $g=\sqrt{19}$ the points $F$ and $G$ lie on the inner side of the plane $ABE$, so the faces $ABFG$ and $EFG$ form a dent and the solid is not convex; the face $ADEG$ has a reflex angle at $G$. The problem does not ask for a convex polyhedron, and the stated form picks this one.
 

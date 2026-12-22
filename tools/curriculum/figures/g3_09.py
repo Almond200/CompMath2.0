@@ -378,11 +378,11 @@ f = Fig("rcirc", "The circle of inversion of radius 4 centered at the origin O a
         "The circle of inversion has radius $4$; the other circle has center $(0,6)$ and radius $2$.", (-4.6, 4.6, -4.6, 8.6), width=260)
 circ(f, 0, 4, "aux"); circ(f, 6j, 2); names(f, ((0, "O", 225), (6j, "", 0))); keep(f)
 
-ca, cb_, cc_ = 0j, 3 + 0j, 4j; co = 3 + 4j
-assert tangent_int(co, 6, ca, 1) and tangent_int(co, 6, cb_, 2) and tangent_int(co, 6, cc_, 3)
-f = Fig("router", "Circles of radii 1, 2 and 3 touching each other externally, and the circle of radius 6 that encloses and touches all three",
-        "The centers of the circles of radii $1$, $2$, $3$ form a $3$-$4$-$5$ triangle; the enclosing circle of radius $6$ has signed curvature $-\\tfrac16$.", (-3.4, 9.4, -2.4, 10.4), width=300)
-circ(f, ca, 1); circ(f, cb_, 2); circ(f, cc_, 3); circ(f, co, 6, "key"); keep(f)
+ca, cb_, cc_ = -3 + 0j, 3 + 0j, 4j; co = 0j
+assert tangent_int(co, 6, ca, 3) and tangent_int(co, 6, cb_, 3) and tangent_int(co, 6, cc_, 2) and tangent_ext(ca, 3, cc_, 2)
+f = Fig("router", "Two circles of radius 3 and one of radius 2 touching each other externally, and the circle of radius 6 that encloses and touches all three",
+        "The two circles of radius $3$ touch at the center of the enclosing circle, and the center of the circle of radius $2$ is $4$ above it. The enclosing circle has signed curvature $-\\tfrac16$.", (-6.4, 6.4, -6.4, 6.4), width=300)
+circ(f, ca, 3); circ(f, cb_, 3); circ(f, cc_, 2); circ(f, co, 6, "key"); keep(f)
 
 X, Y = cc(0, 5, 13, 12); assert close(abs(X - Y), 120 / 13)
 f = Fig("rorth", "Orthogonal circles of radii 5 and 12 and their common chord", "Orthogonal circles of radii $5$ and $12$.", (-5.6, 25.6, -12.6, 12.6), width=340)

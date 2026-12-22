@@ -281,7 +281,7 @@ for d in (70, 160): assert close(case(d)[0], 35, 1e-7)
 assert close(case(70)[1], 0, 1e-7)   # at 70 the point E is A: the kite
 assert KEYS["2010-hmmt-february-geometry-9"] in ("70, 160", ["70, 160"])
 # c-lost (ours): the case D = B' (the kite) is the one a student loses; it gives 70 degrees
-V["c-lost"] = "C"
+V["c-lost"] = "D"
 # c-plain (ours): legs 3, 4: the circle tangent to both legs and internally to the circumcircle has radius 2
 O_, R_ = circ(P(0, 0), P(4, 0), P(0, 3)); rp = roots(lambda t: nrm(P(t, t) - O_) + t - R_, 0.01, 2.4, 2401)
 assert len(rp) == 1 and close(rp[0], 2) and close(12 * 1 / 6, 2); V["c-plain"] = "B"
@@ -339,7 +339,7 @@ def bisector_max(ab, ac):
     return best
 # e-log (2026 AIME II 10): greatest BC = 340; the next multiple, 425, is degenerate (c-valid)
 assert bisector_max(200, 225) == 340; EX.append(("2026-aime-ii-10", 340))
-assert 85 * 5 == 200 + 225 and 200 - 8 * 25 == 0; V["c-valid"] = "A"
+assert 85 * 5 == 200 + 225 and 200 - 8 * 25 == 0; V["c-valid"] = "B"; assert [m for m in range(1, 9) if 200 - 8*m*m > 0 and 225 - 9*m*m > 0 and 25 < 85*m < 425] == [1, 2, 3, 4]
 # c-score (ours): a point needs a right answer and a recorded check: 5 of the 7 right answers
 V["c-score"] = "C"
 # p-quad (2000 AIME II 10): r^2 = 647

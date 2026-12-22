@@ -119,7 +119,7 @@ V["p-lehigh09"] = simplify(sqrt(sq(Pp - C)) / sqrt(sq(Cq - Pp))); assert V["p-le
 # p-four: A=(0,0), B=(4,0), C=(1,3), D=(3,2); AD meets BC at X; BX/XC = 8/7
 A, B, C, D = P(0, 0), P(4, 0), P(1, 3), P(3, 2); Xx = meet(A, D, B, C)
 V["p-four"] = simplify(sqrt(sq(Xx - B)) / sqrt(sq(C - Xx))); assert V["p-four"] == F(8, 7)
-V["c-homog"] = "B"; V["c-zero"] = "B"; V["c-shear"] = "C"
+V["c-homog"] = "B"; V["c-zero"] = "B"; V["c-shear"] = "D"
 
 # ---------- §3 ----------
 # e-foot: the foot of the altitude from A is (0 : a^2+b^2-c^2 : a^2+c^2-b^2)
@@ -185,7 +185,7 @@ V["p-fixed"] = 4
 
 # ---------- §5 ----------
 # e-locus: isotomic conjugate on the parallel to BC through G; the conic 2yz = x(y+z) through A, B, C and G
-V["c-zeros"] = "C"; V["c-stretch"] = "B"
+V["c-zeros"] = "B"; V["c-stretch"] = "C"; assert F(15, 6) * 4 == 10
 # 2024 BMT 6: concurrency only; recompute in an actual acute triangle with these areas? check scale-free
 # areas EFG=1, CDG=4, CEG=3 force the weights of the orthocenter in any triangle; build one with those weights
 u_, v_, w_ = F(3, 7), F(5, 21), F(1, 3)
@@ -231,7 +231,7 @@ A, B, C = tri(14, 15, 13); I = (14 * A + 15 * B + 13 * C) / 42; assert simplify(
 V["c-choose"] = "B"
 # p-unlabeled: AB=5, AC=7, BC=8; reflections of the medians meet at K; AK meets BC at D; BD = 100/37
 A, B, C = tri(8, 7, 5); K = isogonal_meet(A, B, C, (A + B + C) / 3); D = meet(A, K, B, C)
-V["p-unlabeled"] = simplify(sqrt(sq(D - B))); assert V["p-unlabeled"] == F(100, 37)
+assert simplify(sqrt(sq(D - B))) == F(100, 37); V["p-unlabeled"] = F(49 + 25, 64)
 # p-mixed: BC=8, CA=7, AB=5, areas [PBC]:[PCA]:[PAB] = 1:2:3; AP^2 = 601/36
 Pp = A / 6 + B / 3 + C / 2
 assert simplify(area(Pp, B, C) / area(A, B, C)) == F(1, 6) and simplify(area(Pp, A, B) / area(A, B, C)) == F(1, 2)

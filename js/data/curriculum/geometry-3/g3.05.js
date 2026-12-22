@@ -93,11 +93,9 @@ In a quadrilateral the diagonal is the shared segment. Write its square by the l
 
 {{item:e-aime03}}
 
-Dividing by $AD-BC$ there was a choice. The data excluded $AD=BC$, and that case would have given no information about $\cos A$. A factor that we cancel is a branch that we have decided not to follow, and the decision should be checked against the hypotheses.
+When we divided by $AD-BC$ there was a choice. The data excluded $AD=BC$, and that case would have given no information about $\cos A$. A factor that we cancel is a branch that we have decided not to follow, and the decision should be checked against the hypotheses.
 
 {{item:e-stewart}}
-
-{{item:c-degree}}
 
 ### The tangent half-angle substitution
 
@@ -116,6 +114,8 @@ $$(r+p)t^2-2qt+(r-p)=0.$$
 Its positive roots are the angles we want, with no extra roots and none lost. Two edge cases are worth knowing. The value $A=180^\circ$ corresponds to no finite $t$, and if $r+p=0$ the quadratic drops to a linear equation because a root has gone to infinity. The sign of $\cos A$ is read off from whether $t<1$ or $t>1$.
 
 {{item:e-half}}
+
+{{item:c-degree}}
 
 {{item:c-half}}
 
@@ -365,10 +365,10 @@ Both triangles appear in {{ref:fig:branch}}: $A$ on the major arc gives the righ
     },
     "c-branch": {
       kind: "checkpoint",
-      answer: "B",
-      q: String.raw`In the triangles with circumradius $5$, $BC=8$ and $CA=6$, which angle can be obtuse?`,
-      choices: [String.raw`$\angle B$`, String.raw`$\angle A$`, String.raw`$\angle C$`, String.raw`None of them`],
-      solution: String.raw`Only $\angle A$. The angle $B$ is opposite the shorter of the two given sides, so it is acute. The angle $C$ is $90^\circ$ in one triangle and about $16.3^\circ$ in the other. The angle $A$ is about $53.1^\circ$ in one triangle and about $126.9^\circ$ in the other.`
+      answer: "A",
+      q: String.raw`How many triangles, up to congruence, have circumradius $5$, $BC=8$ and $CA=10$?`,
+      choices: [String.raw`One`, String.raw`Two`, String.raw`None`, String.raw`Infinitely many`],
+      solution: String.raw`One. $CA=10$ is a diameter, so $\angle B=90^\circ$. Then $\angle A$ must be acute, and of the two angles with $\sin A=\tfrac45$ only one fits. The third side is $AB=6$. The two branches of $\sin A$ give two triangles only when the rest of the data allows both.`
     },
     "c-closed": {
       kind: "checkpoint",
@@ -477,10 +477,10 @@ Stewart's theorem checks the result: $AB^2\cdot DC+AC^2\cdot BD=245+387=632$ and
     },
     "c-degree": {
       kind: "checkpoint",
-      answer: "A",
-      q: String.raw`An equation $p\cos A+q\sin A=r$, with $p$, $q$, $r$ given, describes the angle $A$ of a triangle. At most how many values of $A$ can it have?`,
-      choices: [String.raw`Two`, String.raw`One`, String.raw`Four`, String.raw`Infinitely many`],
-      solution: String.raw`Two. With $t=\tan\tfrac A2$ the equation becomes the quadratic $(r+p)t^2-2qt+(r-p)=0$ of {{ref:half}}, and each positive root gives one angle. The exception $p=q=r=0$ says nothing at all.`
+      answer: "B",
+      q: String.raw`How many angles $A$ of a triangle satisfy $3\cos A+4\sin A=2$?`,
+      choices: [String.raw`None`, String.raw`One`, String.raw`Two`, String.raw`Four`],
+      solution: String.raw`One. With $t=\tan\tfrac A2$ the equation becomes $5t^2-8t-1=0$ by {{ref:half}}. The product of its roots is $-\tfrac15$, so one root is positive and one is negative, and only the positive root is an angle between $0^\circ$ and $180^\circ$. Having two real roots isn't enough: check their signs.`
     },
     "e-half": {
       kind: "example",
@@ -498,10 +498,10 @@ Squaring $40-24\cos A=40\sin A$ to remove the sine would have produced a quartic
     },
     "c-half": {
       kind: "checkpoint",
-      answer: "D",
-      q: String.raw`Why does $t=\tan\tfrac A2$ find every triangle, with no extra roots, while solving for $\sin A$ first might lose one?`,
-      choices: [String.raw`Because $\tan$ has period $180^\circ$.`, String.raw`Because $t$ is always rational.`, String.raw`Because it turns every equation into a linear one.`, String.raw`Because each angle $0^\circ<A<180^\circ$ has exactly one $t>0$, and each $t>0$ has exactly one angle.`],
-      solution: String.raw`Choice D. The correspondence between $A$ and $t$ is one-to-one on the whole range of triangle angles, so a root in $t$ is an angle and nothing else ({{ref:half}}). A value of $\sin A$ matches two angles, $A$ and $180^\circ-A$.`
+      answer: "C",
+      q: String.raw`Which angles $A$ of a triangle satisfy $\cos A+\sin A=1$?`,
+      choices: [String.raw`$0^\circ$ and $90^\circ$`, String.raw`$45^\circ$ only`, String.raw`$90^\circ$ only`, String.raw`None`],
+      solution: String.raw`$90^\circ$ only. Here $p=q=r=1$, and {{ref:half}} gives $2t^2-2t=0$, so $t=0$ or $t=1$. The root $t=1$ is $A=90^\circ$. The root $t=0$ would be $A=0^\circ$, which solves the equation but is not an angle of a triangle.`
     },
     "p-half": {
       kind: "practice",
@@ -580,9 +580,9 @@ and the three lines are parallel ({{ref:fig:parallel}}). A product of $1$ does n
     "c-test": {
       kind: "checkpoint",
       answer: "B",
-      q: String.raw`Points $D$, $E$, $F$ on lines $BC$, $CA$, $AB$ give $\frac{BD}{DC}\cdot\frac{CE}{EA}\cdot\frac{AF}{FB}=1$. What follows?`,
-      choices: [String.raw`$AD$, $BE$, $CF$ pass through one point.`, String.raw`$AD$, $BE$, $CF$ pass through one point or are all parallel.`, String.raw`$D$, $E$, $F$ are collinear.`, String.raw`Nothing, unless the feet are inside the sides.`],
-      solution: String.raw`Choice B, by {{ref:ceva}}. The example with three lines of slope $1$ shows that the parallel case really occurs. Collinearity of the feet goes with the product $-1$ instead.`
+      q: String.raw`Points $D$, $E$, $F$ are on lines $BC$, $CA$, $AB$, with signed ratios $\frac{BD}{DC}=2$ and $\frac{CE}{EA}=-\frac13$. Lines $AD$, $BE$, $CF$ pass through one point. Where is $F$ on line $AB$?`,
+      choices: [String.raw`Between $A$ and $B$`, String.raw`Beyond $B$`, String.raw`Beyond $A$`, String.raw`It could be on either side of $A$.`],
+      solution: String.raw`Beyond $B$. By {{ref:ceva}} the product of the three signed ratios is $1$, so $\tfrac{AF}{FB}=-\tfrac32$. The negative sign puts $F$ outside segment $AB$, and $|AF|>|FB|$ puts it on the side of $B$. In fact $AF=3\,AB$ and $BF=2\,AB$.`
     },
     "e-bisect": {
       kind: "example",
@@ -754,8 +754,10 @@ In triangle $BCD$, $\angle BCD=165^\circ$ and $BD^2=x^2+y^2-2xy\cos165^\circ$, w
     "p-chord": {
       kind: "practice",
       answer: "sqrt(21)/3",
-      problem: String.raw`A hexagon inscribed in a circle has sides $1,2,1,2,1,2$ in order. Find the radius of the circle.`,
-      solution: String.raw`As in the example, the central angles of a side $1$ and a side $2$ add to $120^\circ$, so $\angle ABC=120^\circ$ and $AC^2=1+4+2=7$. Then $R=\tfrac{\sqrt7}{2\sin60^\circ}=\tfrac{\sqrt7}{\sqrt3}=\tfrac{\sqrt{21}}3$ ({{ref:fig:chord}}).
+      problem: String.raw`A hexagon inscribed in a circle has sides $1,1,1,2,2,2$ in order. Find the radius of the circle.`,
+      solution: String.raw`Let a side $1$ have central angle $\alpha$ and a side $2$ central angle $\beta$. Then $3\alpha+3\beta=360^\circ$, so $\alpha+\beta=120^\circ$, whatever the order of the sides. At the vertex $D$ a side $CD=1$ meets a side $DE=2$, and the arc $CDE$ is $120^\circ$, so $\angle CDE=120^\circ$ and $CE^2=1+4+2=7$. Then
+$$R=\frac{\sqrt7}{2\sin120^\circ}=\frac{\sqrt7}{\sqrt3}=\boxed{\frac{\sqrt{21}}3}$$
+({{ref:fig:chord}}).
 
 {{fig:chord}}`
     },
@@ -824,10 +826,10 @@ There are two possible areas, and their sum is $\tfrac{132\sqrt3}4=\boxed{33\sqr
     },
     "c-order": {
       kind: "checkpoint",
-      answer: "C",
-      q: String.raw`The edge vectors of a closed polygon are put in a different order, head to tail. Which statement is true?`,
-      choices: [String.raw`The path no longer closes.`, String.raw`The new polygon has the same area.`, String.raw`The path still closes, but the shape and the area can change.`, String.raw`The new polygon is congruent to the old one.`],
-      solution: String.raw`Choice C. The sum of the vectors does not depend on their order, so the path still closes by {{ref:closure}}. The sum in {{ref:edges}} does depend on the order, since it uses only the pairs $i<j$. The six sticks of the equiangular hexagon example close up with two different areas.`
+      answer: "D",
+      q: String.raw`Which list, in order around the hexagon, can be the side lengths of an equiangular hexagon?`,
+      choices: [String.raw`$1,1,1,2,2,2$`, String.raw`$1,2,3,1,2,4$`, String.raw`$3,1,1,1,1,2$`, String.raw`$1,2,1,2,1,2$`],
+      solution: String.raw`The last list. The edges close up exactly when $a_1+a_2=a_4+a_5$ and $a_2+a_3=a_5+a_6$. For $1,2,1,2,1,2$ both sides are $3$ each time. The first list fails at once, since $1+1\ne2+2$; the second has $1+2=1+2$ but $2+3\ne2+4$; the third has $3+1\ne1+1$. The first and last lists contain the same six lengths, so the order decides whether the path closes at equal angles.`
     },
     "p-equi": {
       kind: "practice",

@@ -26,7 +26,7 @@ Geometry II rotated, reflected and dilated figures about centers that were given
 - Directed angles and the concyclicity test (G3.1.1), Apollonius circles (G3.2.4) and the equal-power line of two circles (G3.3.1).
 - Sum and difference formulas for sine and cosine (A2.16.4–5).
 - Rotation matrices and solving a $2\times2$ linear system with an inverse (A2.21.3–4).
-- Ptolemy's theorem (G2.5.1) and centers of similarity of two circles (G3.3.4, G3.3.8).`
+- Ptolemy's theorem (G2.5.1) and centers of similarity of two circles (G3.3.8).`
   },
   sections: {
     "G3.4.1": {
@@ -252,7 +252,7 @@ The square of an indirect similarity is direct, with the scale squared. A glide 
 - __Two similar triangles with a common vertex.__ If $SAC\sim SBD$ with the same orientation, the spiral similarity about $S$ takes $A,B$ to $C,D$, and {{ref:second}} supplies the partner pair $SAB\sim SCD$.
 - __Two segments meeting at a point with equal or proportional lengths.__ Equal chords of a circle, the sides of two squares or two equilateral triangles at a common vertex: the rotation about the center or the common vertex carries one onto the other.
 - __Two circles through a common point.__ If circles meet at $X$ and $S$, a line through $X$ cuts them at $A$ and $C$, and another line through $X$ cuts them at $B$ and $D$, then $S$ is the center of the map taking $A,B$ to $C,D$. This is {{ref:center}} read backwards, and it is the Miquel point of G3.3.6 in disguise.
-- __Two circles that touch, or two circles and their common tangents.__ The relevant maps are the homotheties about the centers of similarity (G3.3.4, G3.3.8).
+- __Two circles that touch, or two circles and their common tangents.__ The relevant maps are the homotheties about the centers of similarity (G3.3.8).
 
 Once a correspondence is chosen, check it against the statement. A map that fits two pairs of points by length can still be the mirror image of the right one, so test a third point, or a side or angle condition, before relying on it.
 
@@ -266,7 +266,7 @@ In a cyclic quadrilateral with two equal adjacent sides, the rotation about thei
 
 ### Choosing a center of similarity
 
-Two circles with different radii have two centers of similarity (G3.3.4). The external center takes each circle to the other with a positive ratio, and lies on the common external tangents. The internal center does it with a negative ratio, and lies on the internal tangents. When the radii are equal, the positive ratio would be $1$, the map would be a translation, and the external center does not exist. A problem that names a contact point or a tangent decides which of the two maps it uses.
+Two circles with different radii have two centers of similarity (G3.3.8). The external center takes each circle to the other with a positive ratio, and lies on the common external tangents. The internal center does it with a negative ratio, and lies on the internal tangents. When the radii are equal, the positive ratio would be $1$, the map would be a translation, and the external center does not exist. A problem that names a contact point or a tangent decides which of the two maps it uses.
 
 {{item:e-contact}}
 
@@ -333,10 +333,10 @@ Check: $f(B)=(1,2)+(2,4)=(3,6)=D$, and $|f(E)-C|=\sqrt{4+\tfrac{49}4}=\tfrac{\sq
     },
     "c-reverse": {
       kind: "checkpoint",
-      answer: "A",
-      q: String.raw`Which of these maps is the same as the direct similarity taking segment $BA$ to segment $DC$, with $B$ going to $D$?`,
-      choices: [String.raw`The direct similarity taking $B$ to $D$ and $A$ to $C$.`, String.raw`The direct similarity taking $A$ to $D$ and $B$ to $C$.`, String.raw`The direct similarity taking $C$ to $A$ and $D$ to $B$.`],
-      solution: String.raw`Choice A. Reversing both segments keeps the same pairs, $B\to D$ and $A\to C$, and {{ref:direct}} says these two pairs decide the map. Choice B pairs the points the other way, which adds $180^\circ$ to the turn. Choice C is the inverse map, which goes in the opposite direction.`
+      answer: "130",
+      prompt: "Enter the number of degrees.",
+      q: String.raw`The direct similarity taking $A$ to $C$ and $B$ to $D$ turns by $50^\circ$ counterclockwise. By how many degrees counterclockwise, from $0$ to $360$, does the direct similarity taking $C$ to $B$ and $D$ to $A$ turn?`,
+      solution: String.raw`The map in the question takes $D-C$ to $A-B$. The first map turns $B-A$ by $50^\circ$ to the direction of $D-C$, so going back from $D-C$ to $B-A$ is a turn of $-50^\circ$. The vector $A-B$ points the opposite way, another $180^\circ$. The turn is $180^\circ-50^\circ=130^\circ$. It isn't the inverse map, which would take $C$ to $A$ and $D$ to $B$.`
     },
     "e-mirror": {
       kind: "example",
@@ -569,10 +569,10 @@ a homothety with ratio $4$. Its center solves $x=4x+3$ and $y=4y-3$, so it is $(
     },
     "c-scaled": {
       kind: "checkpoint",
-      answer: "B",
-      q: String.raw`An indirect similarity has scale $3$. What is the map applied twice?`,
-      choices: [String.raw`A glide reflection with scale $9$.`, String.raw`A homothety with ratio $9$.`, String.raw`A rotation by twice some angle, with scale $9$.`, String.raw`A translation.`],
-      solution: String.raw`Choice B. The square is direct with scale $9$. An indirect linear part $3A$ with $A$ a reflection matrix squares to $9A^2=9I$, so there is no turn, and with scale $9\ne1$ the map has a center by {{ref:fixed}}.`
+      answer: "16",
+      prompt: "Enter the distance.",
+      q: String.raw`An indirect similarity $h$ has scale $3$ and fixed point $F$. If $XF=2$, how far is $h(h(X))$ from $X$?`,
+      solution: String.raw`An indirect linear part is $3A$ with $A$ a reflection matrix, and $(3A)^2=9A^2=9I$. So $h$ applied twice is the homothety about $F$ with ratio $9$, with no turn. It takes $X$ to the point at distance $18$ from $F$ on ray $FX$, which is $18-2=16$ from $X$.`
     },
     "p-fall21": {
       kind: "practice",
@@ -655,10 +655,10 @@ The homothety about $H$ with ratio $3$ takes the small circle to the large one a
     },
     "c-contact": {
       kind: "checkpoint",
-      answer: "B",
-      q: String.raw`Two circles of radius $3$ have centers $(0,0)$ and $(10,0)$. Which centers of similarity exist?`,
-      choices: [String.raw`Both, at $(-5,0)$ and $(5,0)$.`, String.raw`Only the internal center, at $(5,0)$.`, String.raw`Only the external center.`, String.raw`Neither, since the circles are congruent.`],
-      solution: String.raw`Choice B. The map with ratio $-1$ about $(5,0)$ is a half-turn taking one circle to the other. A positive ratio would have to be $1$. The only direct map with ratio $1$ and no turn that moves one circle onto the other is a translation, which has no center. The external tangents are parallel, which is the same fact seen another way.`
+      answer: "A",
+      q: String.raw`Two circles with the same center $O$ have radii $1$ and $2$. Where are their centers of similarity?`,
+      choices: [String.raw`Both are at $O$.`, String.raw`Only the internal one exists, at $O$.`, String.raw`Only the external one exists, at $O$.`, String.raw`Neither exists, since the circles have no common tangents.`],
+      solution: String.raw`Both are at $O$. The homotheties about $O$ with ratios $2$ and $-2$ each take the smaller circle to the larger one, and a homothety that does so must take $O$ to $O$. Common tangents help us draw the centers of similarity of separate circles, but the centers are defined by the homotheties, which exist here without any tangent. An external center is missing only when the radii are equal.`
     },
     "p-amc17": {
       kind: "practice",
@@ -782,9 +782,13 @@ Adding, $5(a^2+b^2)=361+484=845$, so $c^2=169$ and $FH=13$.`
     },
     "r-reverse": {
       kind: "practice",
-      answer: "210",
-      problem: String.raw`The direct similarity taking $A$ to $C$ and $B$ to $D$ has turn $30^\circ$. The direct similarity taking $A$ to $D$ and $B$ to $C$ has turn $\varphi^\circ$ with $0\le\varphi<360$. Find $\varphi$.`,
-      solution: String.raw`The second map takes $B-A$ to $C-D$, the negative of $D-C$. Negating a vector adds $180^\circ$ to its direction, so $\varphi=210$.`
+      answer: "sqrt(3)",
+      problem: String.raw`A direct similarity with scale $2$ and turn $120^\circ$ takes $A$ to $B$ and $B$ to $C$. If $AB=1$, find $AC$.`,
+      solution: String.raw`The map takes $\overrightarrow{AB}$ to $\overrightarrow{BC}$, so $BC=2$ and the direction changes by $120^\circ$ at $B$. The turn is the exterior angle, so $\angle ABC=180^\circ-120^\circ=60^\circ$ ({{ref:fig:rturn}}), and
+$$AC^2=1+4-2\cdot1\cdot2\cos60^\circ=3.$$
+So $AC=\boxed{\sqrt3}$. Using $120^\circ$ as the angle of the triangle would give $\sqrt7$.
+
+{{fig:rturn}}`
     },
     "r-homs": {
       kind: "practice",
