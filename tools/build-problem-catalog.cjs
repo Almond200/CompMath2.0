@@ -8,6 +8,7 @@ const sources = require('../js/contest-sources.js');
 const root = path.resolve(__dirname, '..');
 global.window = {};
 for (const file of ['problem-db', 'difficulty-ratings', 'contest-papers']) require(`../js/data/problems/${file}.js`);
+for (const file of ['answer-keys', 'answer-keys-more', 'answer-keys-short']) require(`../js/data/problems/${file}.js`);
 require('../js/data/topic-tree.js');
 require('../js/data/learn/shelf.js');
 require('../js/data/learn-summary.js');
@@ -30,6 +31,10 @@ const links = [], linkIds = new Map(), papers = [], paperIds = new Map();
 const tags = [[]], tagIds = new Map([["[]", 0]]), sourcesOfRating = [null];
 const byCard = new Map(), byTopic = new Map(), byPaper = new Map();
 const prose = new Map();
+// A voided problem's ruling, else its grading note, travels with the solution, so a problem's own
+// page can show it without loading the answer keys.
+const keyFiles = [window.MATH_ANSWER_KEYS, window.MATH_EXTRA_KEYS, window.MATH_SHORT_ANSWER_KEYS];
+const gradingNote = slug => keyFiles.map(k => k.voided?.[slug]).find(Boolean) || keyFiles.map(k => k.notes?.[slug]).find(Boolean) || '';
 const tagSet = ids => intern(tags, tagIds, ids || []);
 const append = (index, key, row) => {
   if (!index.has(key)) index.set(key, []);
@@ -67,10 +72,11 @@ const rows = db.map((entry, i) => {
   }
   for (const id of topics) append(byTopic, id, i);
   const hints = (entry.hints || []).filter(hint => typeof hint === 'string' && hint.trim());
-  if (entry.strategy || entry.alternateStrategy || hints.length) {
+  const note = gradingNote(slug);
+  if (entry.strategy || entry.alternateStrategy || hints.length || note) {
     const group = Math.floor(year / 10) * 10;
     if (!prose.has(group)) prose.set(group, {});
-    prose.get(group)[slug] = [entry.strategy || '', entry.alternateStrategy || '', hints];
+    prose.get(group)[slug] = [entry.strategy || '', entry.alternateStrategy || '', hints, ...(note ? [note] : [])];
   }
   const ratingSource = rating?.source ?? null;
   if (!sourcesOfRating.includes(ratingSource)) sourcesOfRating.push(ratingSource);

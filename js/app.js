@@ -11849,7 +11849,11 @@ The book remembers the last lesson you opened, in this browser, and the contents
     </div>`;
   }
   function chainBoxHtml(p, preview) {
-    const inner = chainInnerHtml(p);
+    // The grading note stands beside the official solution here as in the review (owner, 2026-12-22):
+    // the reader who opens a solution with another answer learns why the app's differs. It comes with the solution file (tools/build-problem-catalog.cjs).
+    const note = p.gradingNote;
+    const inner = (note && !p.solUrl ? `<p class="prob-note"><strong>Grading note.</strong> ${escapeAttr(note)}</p>` : "")
+      + chainInnerHtml(p, "", {includeOfficial:!!note, gradingNote:note});
     // A small "+ Show" / "- Hide" beside the heading opens and closes the strategy, like the
     // new-list + (owner, 2026-10-31). Click to show starts it closed; Shown starts it open.
     // Every problem gets the button, calculus and other off-tree ones with nothing classified
