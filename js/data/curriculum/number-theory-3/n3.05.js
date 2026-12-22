@@ -13,7 +13,18 @@ Modulo $81$, the congruence $x^2\equiv28$ has exactly two solutions. Now move th
 
 So the right side $28$ gives two solutions, $9$ gives six, $27$ gives none and $0$ gives nine. A right side prime to $p$ behaves as it does modulo $p$; a right side divisible by $p$ changes the count, and an odd power of $p$ in it destroys every solution. Section 3 counts the solutions in every case.
 
-Two other questions run through the chapter. Which right sides have square roots at all, modulo a large prime, without a table of squares? Sections 1 and 4 answer it with the quadratic character and quadratic reciprocity. And how does a general quadratic $ax^2+bx+c$ reduce to a square, when $2a$ cannot be divided out? Section 2 answers that. Section 5 puts the tools together to prove that an equation has no solutions, or to find its least one.`
+Two other questions run through the chapter. Which right sides have square roots at all, modulo a large prime, without a table of squares? Sections 1 and 4 answer it with the quadratic character and quadratic reciprocity. And how does a general quadratic $ax^2+bx+c$ reduce to a square, when $2a$ cannot be divided out? Section 2 answers that. Section 5 puts the tools together to prove that an equation has no solutions, or to find its least one.
+
+### From the earlier chapters
+
+The chapter uses the squares modulo a prime and the root bound of N2.6, orders and Fermat's theorem (N2.2), primitive roots (N2.3), the Chinese remainder theorem (N2.1), and in Section 3 the lifting of N3.3.
+
+### What you need
+
+- A polynomial of degree $2$ has at most two roots modulo a prime, and exactly $\frac{p-1}2$ of the nonzero residues modulo an odd prime $p$ are squares (N2.6).
+- If $p\nmid a$, then $a^{p-1}\equiv1\pmod p$, and the order of $a$ divides $p-1$ (N2.2).
+- Every prime has a primitive root $g$, and every unit modulo $p$ is a power of $g$ (N2.3.3).
+- For coprime $m_1$ and $m_2$, the number of solutions of a polynomial congruence modulo $m_1m_2$ is the product of the numbers of solutions modulo $m_1$ and modulo $m_2$ (N2.1).`
   },
   sections: {
     "N3.5.1": {

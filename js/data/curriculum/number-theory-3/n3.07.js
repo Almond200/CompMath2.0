@@ -17,7 +17,18 @@ about $0.757$, $4.414$ and $25.73$, each $3+2\sqrt2\approx5.83$ times the one be
 
 {{fig:hyper}}
 
-So the solutions of $x^2-2y^2=7$ form at least two chains. Section 3 proves that there are exactly two, by a finite search with a proof that nothing outside it can start a new chain. The tool is the norm, which turns multiplication of numbers $x+y\sqrt D$ into multiplication of the values of $x^2-Dy^2$ (Section 1). Section 2 proves that one least unit generates all the others, and that a larger one can miss solutions. Sections 4 and 6 study the integer sequences that the chains produce: their recurrences, their periods modulo $m$ and the indices of the terms divisible by $m$. Section 5 uses the norm to turn a question about close approximations to $\sqrt D$ into a finite list of equations.`
+So the solutions of $x^2-2y^2=7$ form at least two chains. Section 3 proves that there are exactly two, by a finite search with a proof that nothing outside it can start a new chain. The tool is the norm, which turns multiplication of numbers $x+y\sqrt D$ into multiplication of the values of $x^2-Dy^2$ (Section 1). Section 2 proves that one least unit generates all the others, and that a larger one can miss solutions. Sections 4 and 6 study the integer sequences that the chains produce: their recurrences, their periods modulo $m$ and the indices of the terms divisible by $m$. Section 5 uses the norm to turn a question about close approximations to $\sqrt D$ into a finite list of equations.
+
+### From the earlier chapters
+
+The chapter continues Pell's equation from N2.8 and N2.9, and uses the periods of N3.2 and the linear recurrences of C2.5.
+
+### What you need
+
+- For a positive integer $D$ that is not a square, $x^2-Dy^2=1$ has a least solution in positive integers, which the continued fraction of $\sqrt D$ finds (N2.9).
+- $\left(x^2-Dy^2\right)\left(u^2-Dv^2\right)=(xu+Dyv)^2-D(xv+yu)^2$, so the product of two solutions is a solution (N2.8).
+- A sequence in which each term is determined by a fixed number of earlier terms is eventually periodic modulo every $m$, since there are only finitely many states (N3.2).
+- The Fibonacci numbers satisfy $F_1=F_2=1$ and $F_{n+1}=F_n+F_{n-1}$ (C2.5).`
   },
   sections: {
     "N3.7.1": {

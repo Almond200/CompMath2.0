@@ -13991,6 +13991,48 @@ window.MATH_REVIEW_GUIDANCE = {
       }
     }
   },
+  "2016-cmimc-number-theory-4": {
+    "practiceCard": "multiplicative-functions",
+    "insight": "R(n) and Q(n) are products over the primes of n, so compare the whole of R(n) with the whole of Q(n): an exponent e ≥ 2 adds the primes of e^e to R, and those can be supplied by any prime power in Q, not only by the prime that carries e.",
+    "check": "Only n with a repeated prime can fail. Check 18 = 2·3²: R = 4 and Q = 2²·3³, so it works, although 4 does not divide 3³.",
+    "diagnostic": {
+      "question": "Which step in deciding when R(n) divides Q(n) needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Comparing two products prime by prime",
+          "task": "For n = 50 = 2·5², write R(n) and Q(n) as products of prime powers and decide whether R(n) divides Q(n).",
+          "card": "multiplicative-functions"
+        },
+        "starting": {
+          "label": "Seeing which n can fail",
+          "task": "Explain why R(n) = 1 when every exponent of n is 1, and list the n ≤ 70 with some exponent at least 2."
+        },
+        "recognition": {
+          "label": "Matching each prime of R(n) with the same prime in Q(n)",
+          "task": "For n = 54 = 2·3³, find v₃(R(n)) and v₃(Q(n)), then v₂ of each, and decide."
+        },
+        "carelessness": {
+          "label": "Leaving out n = 1, or testing each prime on its own",
+          "task": "Say what R(1) and Q(1) are, and why 4 ∤ 3³ does not stop 18 from working."
+        },
+        "timing": {
+          "label": "Checking every n one at a time",
+          "task": "Group the n ≤ 70 with a repeated prime by their exponent pattern (2², 3², 2³, …) and decide each group once."
+        },
+        "connect": {
+          "label": "I understood the steps but could not connect them.",
+          "task": "List the n ≤ 70 that have a repeated prime, compute R(n) and Q(n) for each, count the failures and subtract from 70."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you counted failures prime by prime, recheck 18, 50 and 54 with the whole products, and compare your count with 57."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
   "2016-cmimc-number-theory-6": {
     "practiceCard": "crt",
     "insight": "Split 2016 = 2⁵·3²·7 by the Chinese remainder theorem. Modulo each prime power, a^m ≡ a for some m > 1 exactly when a is 0 or a unit there, so count those residues and multiply.",

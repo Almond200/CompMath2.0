@@ -5604,5 +5604,17 @@
       "elo": 2300,
       "reason": "Unchanged. The characterization of terminating expansions and a multiplicative sum over divisors; the trap is the excluded divisor k = 1, which the published answer line itself kept."
     }
+  },
+  "2016-cmimc-number-theory-4": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Found while selecting problems for the Number Theory III Review. R(n) = ∏ e_i^{e_i} divides Q(n) = ∏ p_i^{p_i} unless an exponent e ≥ 2 contributes primes Q cannot cover. Every n ≤ 70 with all exponents 1 works, and so does n = 1 (empty products). Checking the rest: 4 (R = 4 | 4), 12, 20, 28, 44, 52, 60, 68 (R = 4, and 2² | Q), 18 and 50 (R = 4 divides 2²·3³ and 2²·5⁵), 27 and 54 (R = 27 | 3³), all work; 8, 16, 32, 64 (R = 27, 256, 3125, 6^6), 9, 25, 49 (R = 4, Q odd), 36 (R = 16, Q = 108), 40, 48, 56 (R = 27 or 256, 3 ∤ Q or too many 2s), 45 and 63 (R = 4, Q odd) fail: 13 failures, so 57. A direct check of every n from 1 to 70 gives 57. The official solution lists 18, 50 and 54 as failures as well, giving 54.",
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Unchanged. A case check over the n ≤ 70 with a repeated prime; the trap is treating the condition prime by prime."
+    }
   }
 }

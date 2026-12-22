@@ -175,7 +175,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Number Theory III — Advanced Number-Theoretic Problem Solving
 
-[Volume file](books/number-theory-3/README.md) · 9 chapters · 50 concept sections · **Being written by Claude from 2026-12-19 (Batch 26, [plan](batches/B26-number-theory-iii.md)): N3.1 to N3.9 written (all nine chapters). Preview only.**
+[Volume file](books/number-theory-3/README.md) · 9 chapters · 50 concept sections · **Being written by Claude from 2026-12-19 (Batch 26, [plan](batches/B26-number-theory-iii.md)): N3.1 to N3.9 written (all nine chapters); front and back matter and the Number Theory III Review written (2026-12-20, [packet](packets/N3-review.md)). Preview only.**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|

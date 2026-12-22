@@ -13,7 +13,19 @@ Start with a search. Which pairs of positive integers $x\le y$ satisfy $x^2+y^2+
 
 The search finds eight pairs below $1000$ and suggests a rule: each pair $(x,y)$ leads to $(y,3y-x)$. But no search shows that the rule produces every solution. A ninth pair, unrelated to the others, could appear at $y=10^9$. Section 4 proves that it cannot, by running the rule backwards. From any solution, the move $(x,y)\to(3x-y,x)$ gives a smaller solution, until $(1,1)$ is reached. The proof needs two facts about the reverse move: it produces positive integers, and it strictly decreases. Both are inequalities, and the chapter keeps returning to the same two questions. What must decrease, and which assumptions make the step legal?
 
-The other sections make the same demand on finite problems. A count of solutions of a linear equation needs exact endpoints (Section 1). A reciprocal equation is classified by divisors without listing them (Section 2). A quadratic form is parametrized completely, including the point the parametrization misses (Section 3). The largest sum that several coin values cannot make is certified by a table that proves its own minimality (Section 5). Section 6 uses orders and valuations to cut an exponential equation down to a finite search.`
+The other sections make the same demand on finite problems. A count of solutions of a linear equation needs exact endpoints (Section 1). A reciprocal equation is classified by divisors without listing them (Section 2). A quadratic form is parametrized completely, including the point the parametrization misses (Section 3). The largest sum that several coin values cannot make is certified by a table that proves its own minimality (Section 5). Section 6 uses orders and valuations to cut an exponential equation down to a finite search.
+
+### From the earlier chapters
+
+The chapter uses linear Diophantine equations (N1.8), the factoring and bounding of N2.8, the rational line through a point of a conic (N2.7), Vieta's formulas (A2.6), and orders and valuations (N3.2, N3.3).
+
+### What you need
+
+- If $g=\gcd(a,b)$ divides $n$, then $ax+by=n$ has integer solutions, and any two differ by a multiple of $\left(\frac bg,-\frac ag\right)$ (N1.8).
+- An equation that can be written as $XY=N$ has one solution for each way of writing $N$ as a product of two factors (N2.8).
+- The primitive Pythagorean triples come from a rational line through a point of the unit circle (N2.7).
+- The roots of $x^2-sx+q$ add to $s$ and multiply to $q$ (A2.6).
+- For coprime coins $a$ and $b$, the largest amount that cannot be paid is $ab-a-b$ (N2.8).`
   },
   sections: {
     "N3.6.1": {

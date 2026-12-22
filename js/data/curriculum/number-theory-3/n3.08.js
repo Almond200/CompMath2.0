@@ -15,7 +15,18 @@ Start with an addition that is read from both ends.
 
 The units column fixes the outer pair at once, and the thousands column then needs a carry of $1$ arriving from the hundreds. Neither end can be finished alone: the two inner columns hold the same pair of digits, $b$ and $c$, and each makes a demand on its sum. The carries $c_1,\dots,c_4$, drawn above the columns in {{ref:fig:columns}}, are unknowns as real as the digits, each $0$ or $1$, and the count comes out only after every column's equation is written and the carries are solved together.
 
-Section 1 sets up the column equations and the bounds on carries for any number of summands. Section 2 applies them to a numeral added to its reversal, where columns come in pairs with equal digit sums and the middle column needs its own test. Section 3 sums the column equations into statements about digit sums and alternating sums. Section 4 turns to the digits of a repeating block, where moving a digit from one end to the other is a multiplication. Section 5 counts numerals under a divisibility condition by keeping a running remainder. Section 6 treats the base itself as unknown.`
+Section 1 sets up the column equations and the bounds on carries for any number of summands. Section 2 applies them to a numeral added to its reversal, where columns come in pairs with equal digit sums and the middle column needs its own test. Section 3 sums the column equations into statements about digit sums and alternating sums. Section 4 turns to the digits of a repeating block, where moving a digit from one end to the other is a multiplication. Section 5 counts numerals under a divisibility condition by keeping a running remainder. Section 6 treats the base itself as unknown.
+
+### From the earlier chapters
+
+The chapter uses numerals as polynomials in the base, digit-sum tests and decimal periods (N2.10), the carries of N2.5, and the Möbius inversion of N3.4.
+
+### What you need
+
+- The numeral $\left(d_k\dots d_1d_0\right)_b$ has the value $d_kb^k+\dots+d_1b+d_0$ (N2.10).
+- $n\equiv S(n)\pmod9$ and $n\equiv A(n)\pmod{11}$, where $S(n)$ is the digit sum and $A(n)=d_0-d_1+d_2-\cdots$ the alternating digit sum (N2.10).
+- For $\gcd(n,b)=1$, the period of $\frac1n$ in base $b$ is the order of $b$ modulo $n$ (N2.10).
+- The number of carries when $a$ and $b$ are added in base $p$ is $v_p\binom{a+b}a$ (N2.5.3).`
   },
   sections: {
     "N3.8.1": {

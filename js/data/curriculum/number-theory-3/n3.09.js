@@ -13,7 +13,20 @@ Start with a count below a sloping line, done in two directions.
 
 {{item:c-open}}
 
-Counting by columns uses floors, $\left\lfloor\frac{3x}4\right\rfloor$, and counting by rows uses ceilings, $\left\lceil\frac{4y}3\right\rceil$. The two totals agree because they count the same points. The points on the line, $(4,3)$ and $(8,6)$ in {{ref:fig:layers}}, are the ones a change from $\le$ to $<$ removes, and a careless exchange of axes counts them in the wrong set. Section 1 turns the exchange into an algorithm: the sum over columns becomes a sum over rows with the roles of slope and denominator swapped, and the new denominator is smaller, as in the Euclidean algorithm.`
+Counting by columns uses floors, $\left\lfloor\frac{3x}4\right\rfloor$, and counting by rows uses ceilings, $\left\lceil\frac{4y}3\right\rceil$. The two totals agree because they count the same points. The points on the line, $(4,3)$ and $(8,6)$ in {{ref:fig:layers}}, are the ones a change from $\le$ to $<$ removes, and a careless exchange of axes counts them in the wrong set. Section 1 turns the exchange into an algorithm: the sum over columns becomes a sum over rows with the roles of slope and denominator swapped, and the new denominator is smaller, as in the Euclidean algorithm.
+
+Section 2 counts fractions with bounded denominators in the same way and finds the least denominator between two fractions. Section 3 maximizes a remainder, or counts distinct floors, by grouping the values of $k$ that give the same quotient. Section 4 returns to the least representatives of N3.6.5 for pieces given by a formula. Section 5 is a laboratory whose problems do not say which tool they need.
+
+### From the earlier chapters
+
+The chapter uses the floor identities of A2.7, the least representatives of N3.6.5, the two-coin bound of N2.8 and the factorial base of N3.8.
+
+### What you need
+
+- $\lfloor x+n\rfloor=\lfloor x\rfloor+n$ for every integer $n$, and $\lfloor x\rfloor+\lfloor-x\rfloor$ is $0$ when $x$ is an integer and $-1$ otherwise (A2.7).
+- The number of multiples of $d$ among $1,\dots,N$ is $\left\lfloor\frac Nd\right\rfloor$ (N1.1).
+- $0+1+\dots+(n-1)=\binom n2$.
+- For pieces with least element $a$, the least sum in each class modulo $a$ decides which integers are sums (N3.6.5).`
   },
   sections: {
     "N3.9.1": {
