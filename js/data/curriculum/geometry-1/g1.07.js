@@ -360,8 +360,6 @@ For a tangent outside, use the third line in place of an inscribed angle in the 
 
 {{fig:ptan}}
 
-A useful picture: move the vertex from outside through the circle to its center. The angle grows all the way, from less than half the arc to the whole arc.
-
 {{item:c-arcs}}
 
 {{item:ex-77}}
@@ -399,7 +397,7 @@ Now put a circle inside a quadrilateral so that it touches all four sides. Such 
 
 One pair of opposite sides is $(p+q)+(s+t)$, and the other is $(q+s)+(t+p)$. Both sums use each letter once.
 
-:::theorem thm-pitot | Opposite sides of a tangential quadrilateral | opposite-side sums
+:::theorem thm-pitot | Opposite sides of a tangential quadrilateral | opposite-side rule
 If a circle touches all four sides of a convex quadrilateral $ABCD$, then
 $$AB+CD=BC+DA.$$
 If its radius is $r$ and $s$ is half the perimeter, the area is $rs$.
@@ -473,10 +471,10 @@ So far every point was found by a drawing. The next chapter gives points names m
     },
     "c-turn": {
       kind: "checkpoint",
-      q: String.raw`A convex polygon has five more sides than another one. How do the sums of their exterior angles compare?`,
-      choices: [String.raw`The first sum is larger by $900^\circ$.`, String.raw`The first sum is smaller.`, String.raw`The two sums are equal.`, String.raw`This cannot be decided.`],
+      q: String.raw`All interior angles of a convex polygon are acute. How many sides can it have?`,
+      choices: [String.raw`any number`, String.raw`$3$ or $4$`, String.raw`only $3$`, String.raw`$3$, $4$ or $5$`],
       answer: "C",
-      solution: String.raw`Both sums are $360^\circ$. The interior sums differ by $5\cdot180^\circ=900^\circ$.`
+      solution: String.raw`If an interior angle is acute, the exterior angle next to it is more than $90^\circ$. Four or more of these would add up to more than $360^\circ$, but all exterior angles together make exactly $360^\circ$. So there are only three sides, choice (C). A square shows how close four sides come: its angles are exactly $90^\circ$.`
     },
     "ex-82": {
       kind: "example", slug: "1982-ahsme-6",
@@ -762,7 +760,7 @@ Then $AP=4+\frac52=\frac{13}2$. $ADQP$ is a rectangle, so $DQ=\frac{13}2$ too, a
 
 {{fig:eqch}}
 
-By {{ref:thm-chord}}, $M$ and $N$ are midpoints, so $AM=CN$. Right triangles $OMA$ and $ONC$ have equal hypotenuses $OA=OC$ and equal legs $AM=CN$, so they are congruent by HL. Hence $OM=ON$. (If the chords are diameters, both distances are $0$.)`
+By the {{ref:thm-chord}}, $M$ and $N$ are midpoints, so $AM=CN$. Right triangles $OMA$ and $ONC$ have equal hypotenuses $OA=OC$ and equal legs $AM=CN$, so they are congruent by HL. Hence $OM=ON$. (If the chords are diameters, both distances are $0$.)`
     },
     "c-arc": {
       kind: "checkpoint",
@@ -1042,7 +1040,7 @@ So every trapezoid with its vertices on a circle is isosceles.`
       q: String.raw`Points $P$, $Q$ and $S$ see the same chord $AB$ of a circle. $P$ is on the circle, $Q$ is inside it and $S$ is outside it, all on the same side of $AB$. How do the angles compare?`,
       choices: [String.raw`$\angle ASB<\angle APB<\angle AQB$`, String.raw`$\angle AQB<\angle APB<\angle ASB$`, String.raw`All three are equal.`, String.raw`It depends on how long $AB$ is.`],
       answer: "A",
-      solution: String.raw`At $P$ the angle is half of the arc $AB$ below the chord. Inside, another arc is added before halving. Outside, an arc is subtracted. So the angle is largest inside and smallest outside.`
+      solution: String.raw`At $P$ the angle is half of the arc $AB$ below the chord. Inside, another arc is added before halving. Outside, an arc is subtracted. So the angle is largest inside and smallest outside. If a point moves from outside through the circle to its center, the angle grows all the way.`
     },
     "ex-77": {
       kind: "example", slug: "1977-ahsme-9",
@@ -1213,7 +1211,7 @@ The sector at $O$ has $360^\circ-90^\circ-90^\circ-120^\circ=60^\circ$ and area 
     "p-rhom": {
       kind: "practice", proof: true,
       problem: String.raw`A circle touches all four sides of a parallelogram $ABCD$. Prove that $ABCD$ is a rhombus.`,
-      solution: String.raw`In a parallelogram $AB=CD$ and $BC=DA$. By {{ref:thm-pitot}} (see {{ref:fig:pitot}}) $AB+CD=BC+DA$, so $2AB=2BC$ and $AB=BC$. All four sides are equal, and $ABCD$ is a rhombus.`
+      solution: String.raw`In a parallelogram $AB=CD$ and $BC=DA$. By the {{ref:thm-pitot}} (see {{ref:fig:pitot}}) $AB+CD=BC+DA$, so $2AB=2BC$ and $AB=BC$. All four sides are equal, and $ABCD$ is a rhombus.`
     },
     "r-forgot": {
       kind: "practice", slug: "2017-amc-12a-11", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1327,7 +1325,7 @@ In right triangle $ONA$ we have $R^2=(R-3)^2+16$, so $6R=25$ and $R=\frac{25}6$.
     "ch-hm21": {
       kind: "practice", slug: "2021-hmmt-february-geometry-2", answer: "4112", prompt: "Enter a number.",
       hints: [String.raw`Describe $X_n$ directly in terms of the triangle.`, String.raw`Which part of the area formula cancels when you subtract?`],
-      solution: String.raw`A point within $1$ of some point of $X_{n-1}$ is within $n$ of the triangle, and the other way round. So $X_n$ is the triangle together with the band of width $n$ around it. The triangle has area $6$ and perimeter $12$, so by {{ref:thm-near}} (see {{ref:fig:near}}) $X_n$ has area $6+12n+\pi n^2$.
+      solution: String.raw`A point within $1$ of some point of $X_{n-1}$ is within $n$ of the triangle, and the other way round. So $X_n$ is the triangle together with the band of width $n$ around it. The triangle has area $6$ and perimeter $12$, so by the {{ref:thm-near}} (see {{ref:fig:near}}) $X_n$ has area $6+12n+\pi n^2$.
 
 The region between $X_{20}$ and $X_{21}$ has area
 $$12(21-20)+\pi(21^2-20^2)=12+41\pi.$$

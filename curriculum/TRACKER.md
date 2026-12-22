@@ -85,7 +85,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Geometry I — Euclidean Foundations and Visual Reasoning
 
-[Volume file](books/geometry-1/README.md) · 9 chapters · 53 concept sections · **All 9 chapters written (2026-12-22), with front and back matter and the Geometry I Review ([packet](packets/G1-review.md), 29 problems). Batch 28 ([plan](batches/B28-geometry-i.md)); the read-through of the whole book is next. Preview only.**
+[Volume file](books/geometry-1/README.md) · 9 chapters · 53 concept sections · **All 9 chapters written (2026-12-22), with front and back matter and the Geometry I Review ([packet](packets/G1-review.md), 29 problems). Batch 28 ([plan](batches/B28-geometry-i.md)); the whole book was read through ([findings](reviews/G1-review.md)). Preview only.**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|

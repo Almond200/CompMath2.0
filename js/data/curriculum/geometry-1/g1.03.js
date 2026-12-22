@@ -728,7 +728,7 @@ So $\frac x{AB}+\frac x{AC}=1$. Divide by $x$.`
 
 {{fig:ahsme75}}
 
-The angle bisector theorem gives $\frac{BD}{AB}=\frac{CD}{AC}$. Replace the numerators: $\frac{BM}{AB}=\frac{CN}{AC}$. Subtract both from $1$: $\frac{AM}{AB}=\frac{AN}{AC}$. By {{ref:thm-par}}, $MN\parallel BC$, choice (C).
+The angle bisector theorem gives $\frac{BD}{AB}=\frac{CD}{AC}$. Replace the numerators: $\frac{BM}{AB}=\frac{CN}{AC}$. Subtract both from $1$: $\frac{AM}{AB}=\frac{AN}{AC}$. By the {{ref:thm-par}}, $MN\parallel BC$, choice (C).
 
 The theorem on parallels was used in its second direction: equal ratios, measured from the same vertex, prove that lines are parallel.`
     },

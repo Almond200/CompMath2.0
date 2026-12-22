@@ -96,7 +96,7 @@ In {{ref:fig:para}} the parallel sides make equal angles along each diagonal. So
 
 Is that enough to __recognize__ a parallelogram? Yes, each of these facts works backward.
 
-:::theorem thm-para | Tests for a parallelogram | tests for a parallelogram
+:::theorem thm-para | Tests for a parallelogram | parallelogram tests
 Each of the following is true in every parallelogram $ABCD$, and each of them alone makes a convex quadrilateral a parallelogram.
 
 - The opposite sides are equal: $AB=CD$ and $BC=DA$.
@@ -177,7 +177,7 @@ Now draw both diagonals.
 
 The triangles $ABD$ and $ABC$ in {{ref:fig:wings}} have the same base and the same height. Take away their common part $ABK$, and what is left is equal: $[AKD]=[BKC]$. The other two triangles are similar, since $AB\parallel CD$.
 
-:::theorem thm-wings | The four triangles in a trapezoid | four triangles in a trapezoid
+:::theorem thm-wings | The four triangles in a trapezoid | trapezoid triangle rule
 Let the diagonals of a trapezoid with bases $AB=a$ and $CD=b$ meet at $K$. Then the areas of $ABK$, $BCK$, $CDK$, $DAK$ are in the ratio
 $$a^2:ab:b^2:ab.$$
 :::
@@ -233,7 +233,7 @@ What do two medians do? Let $BE$ and $CF$ be medians that meet at $G$, and draw 
 
 In {{ref:fig:sixth}}, $GE$ is a median of triangle $AGC$, so $[AGE]=[EGC]$. In the same way $[AGF]=[FGB]$. Also $[ABE]=[ACF]$, since both are half of $[ABC]$. Take away the common part $AFGE$: $[FGB]=[EGC]$. So the four small triangles have the same area $x$. Triangle $ABE$ consists of three of them, so $3x=\frac12[ABC]$ and $x=\frac16[ABC]$. For triangle $GBC$ the remaining $\frac13$ is left.
 
-:::theorem thm-med | Medians and area | medians and area
+:::theorem thm-med | Medians and area | median area rule
 - If $D$ is on side $BC$, then $[ABD]=[ADC]$ exactly when $AD$ is a median.
 - If two medians of triangle $ABC$ meet at $G$, then $[GAB]=[GBC]=[GCA]=\frac13[ABC]$.
 :::
@@ -291,7 +291,7 @@ If a triangle is cut off at a corner, two bases change at once. Handle them one 
 
 In {{ref:fig:prod}} we get $[ADE]:[ABE]=AD:AB$ and $[ABE]:[ABC]=AE:AC$. Multiply the two.
 
-:::theorem thm-ratio | Two area ratios in a triangle | area ratios in a triangle
+:::theorem thm-ratio | Two area ratios in a triangle | triangle area ratios
 Let $ABC$ be a triangle.
 
 - If $P$ is on $AD$, with $D$ on side $BC$, then $\dfrac{[ABP]}{[ACP]}=\dfrac{BD}{DC}$.
@@ -553,7 +553,7 @@ Divide by $2K$: $\frac1c=\frac12\cdot\frac16=\frac1{12}$. So $c=12$, choice (D).
 
 {{fig:varig}}
 
-In triangle $ABC$, the segment $PQ$ is parallel to $AC$ and half as long. In triangle $ACD$ the same is true of $SR$. So $PQ$ and $SR$ are parallel and equal, and by {{ref:thm-para}} $PQRS$ is a parallelogram.
+In triangle $ABC$, the segment $PQ$ is parallel to $AC$ and half as long. In triangle $ACD$ the same is true of $SR$. So $PQ$ and $SR$ are parallel and equal, and by the {{ref:thm-para}} $PQRS$ is a parallelogram.
 
 For the area, look at the four corners outside $PQRS$. Triangle $PBQ$ is similar to $ABC$ with ratio $\frac12$, so its area is $\frac14[ABC]$. In the same way $[SDR]=\frac14[ACD]$. Together these two are $\frac14[ABCD]$. The corners at $A$ and $C$ give another $\frac14[ABCD]$, by the diagonal $BD$. That leaves half.
 
@@ -624,7 +624,7 @@ The side is the hypotenuse of a right triangle with legs $\frac x2$ and $x$, so 
 
 {{fig:pfdiag}}
 
-The diagonals of $ABCD$ halve each other at $M$, so $BM=MD$ and $AM=MC$. Subtract the equal lengths $AE$ and $CF$: $EM=AM-AE=CM-CF=FM$. So $BD$ and $EF$ also halve each other at $M$, and by {{ref:thm-para}} $BFDE$ is a parallelogram.`
+The diagonals of $ABCD$ halve each other at $M$, so $BM=MD$ and $AM=MC$. Subtract the equal lengths $AE$ and $CF$: $EM=AM-AE=CM-CF=FM$. So $BD$ and $EF$ also halve each other at $M$, and by the {{ref:thm-para}} $BFDE$ is a parallelogram.`
     },
     "p-mids": {
       kind: "practice", slug: "2022-amc-8-18", answer: "C", prompt: "Enter the letter of your choice.",
@@ -698,7 +698,7 @@ The answer is (C). The line works for any trapezoid with four known sides: it ma
 
 {{fig:amc08}}
 
-By {{ref:thm-wings}} the four areas are $9$, $12$, $16$ and $12$ parts. Triangle $AKD$ is one of the two with $12$ parts, so a part is $2$. The whole is $(3+4)^2=49$ parts, which is $98$. Choice (D).`
+By the {{ref:thm-wings}} the four areas are $9$, $12$, $16$ and $12$ parts. Triangle $AKD$ is one of the two with $12$ parts, so a part is $2$. The whole is $(3+4)^2=49$ parts, which is $98$. Choice (D).`
     },
     "p-ahsme53": {
       kind: "practice", slug: "1953-ahsme-13", answer: "B", prompt: "Enter the letter of your choice.",
@@ -811,7 +811,7 @@ The answer is (B).`
 
 {{fig:ahsme75}}
 
-$AN$ and $CM$ are medians of triangle $ABC$, and by {{ref:thm-med}} $[AOC]=\frac13[ABC]$. Let the square have area $1$. Then $[ABC]=[ACD]=\frac12$, and
+$AN$ and $CM$ are medians of triangle $ABC$, and by the {{ref:thm-med}} $[AOC]=\frac13[ABC]$. Let the square have area $1$. Then $[ABC]=[ACD]=\frac12$, and
 $$[AOCD]=\frac12+\frac13\cdot\frac12=\frac23.$$
 The answer is (C).`
     },
@@ -849,7 +849,7 @@ $AE$ is a median, so $[AED]=\frac12[ABD]$. And $DF=\frac13DA$, so $[DFE]=\frac13
 
 {{fig:ahsme61}}
 
-By {{ref:thm-med}} $[MAB]=\frac13[ABC]$. $E$ is the midpoint of $AB$, so $[MAE]=\frac16[ABC]$. $N$ is the midpoint of $AE$, so $[MNE]=\frac1{12}[ABC]$. Choice (D).`
+By the {{ref:thm-med}} $[MAB]=\frac13[ABC]$. $E$ is the midpoint of $AB$, so $[MAE]=\frac16[ABC]$. $N$ is the midpoint of $AE$, so $[MNE]=\frac1{12}[ABC]$. Choice (D).`
     },
     "p-girls26": {
       kind: "practice", slug: "2026-girls-in-math-at-yale-individual-2", answer: "24", prompt: "Enter a number.",
@@ -901,7 +901,7 @@ With $at=8$ we get $\frac58bt=15$ and $bt=24$. So $[DIME]=\frac12(8+24)=16$. The
 
 {{fig:amc05r}}
 
-By {{ref:thm-ratio}},
+By the {{ref:thm-ratio}},
 $$\frac{[ADE]}{[ABC]}=\frac{19}{25}\cdot\frac{14}{42}=\frac{19}{75}.$$
 If $ADE$ is $19$ parts, the whole is $75$ parts, and $BCED$ is $56$ parts. The ratio is $\frac{19}{56}$, choice (D).
 
@@ -949,7 +949,7 @@ The ratio is $\frac52:9=\frac5{18}$, choice (C).`
     },
     "p-cols08": {
       kind: "practice", slug: "2008-columbus-state-tournament-31", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let $[DEF]=1$. At each corner a triangle is cut off, with $\frac13$ of one side and $\frac23$ of the other. For example $EC=\frac13ED$ and $EB=\frac23EF$. By {{ref:thm-ratio}} each has area $\frac13\cdot\frac23=\frac29$. So $[ABC]=1-3\cdot\frac29=\frac13$, and the ratio is $3$, choice (D).`
+      solution: String.raw`Let $[DEF]=1$. At each corner a triangle is cut off, with $\frac13$ of one side and $\frac23$ of the other. For example $EC=\frac13ED$ and $EB=\frac23EF$. By the {{ref:thm-ratio}} each has area $\frac13\cdot\frac23=\frac29$. So $[ABC]=1-3\cdot\frac29=\frac13$, and the ratio is $3$, choice (D).`
     },
     "p-lehigh03": {
       kind: "practice", slug: "2003-lehigh-math-contest-18", answer: "108", prompt: "Enter a number.",
@@ -992,7 +992,7 @@ Triangles $ABP$ and $CXP$ are similar with this ratio, so $[ABP]=\frac94\cdot2=\
     "p-pfmed": {
       kind: "practice", proof: true,
       problem: String.raw`Let $P$ be a point inside triangle $ABC$. Prove that $[PAB]=[PAC]$ exactly when $P$ lies on the median from $A$.`,
-      solution: String.raw`Let line $AP$ meet $BC$ at $D$. By {{ref:thm-ratio}}
+      solution: String.raw`Let line $AP$ meet $BC$ at $D$. By the {{ref:thm-ratio}}
 $$\frac{[PAB]}{[PAC]}=\frac{BD}{DC}.$$
 The areas are equal exactly when $BD=DC$, that is, when $D$ is the midpoint of $BC$. That says that $AD$ is the median from $A$, and $P$ lies on $AD$. (The labels are those of {{ref:fig:cev}}.)`
     },

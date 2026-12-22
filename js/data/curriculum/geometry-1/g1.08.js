@@ -833,7 +833,7 @@ The center is the midpoint of $(1,0)$ and $(5,12)$, which is $(3,6)$. From $(0,1
     "p-two": {
       kind: "practice", proof: true,
       problem: String.raw`$P=(x,y)$ is reflected in the line $y=x$, and the image is reflected in the $y$-axis. Prove that the result is the counterclockwise quarter turn of $P$ around the origin. What happens if the two reflections are done in the other order?`,
-      solution: String.raw`The first reflection gives $(y,x)$. The second changes the sign of the first coordinate and gives $(-y,x)$. By {{ref:thm-motion}} this is the image of $P$ under the counterclockwise rotation by $90^\circ$.
+      solution: String.raw`The first reflection gives $(y,x)$. The second changes the sign of the first coordinate and gives $(-y,x)$. By the {{ref:thm-motion}} this is the image of $P$ under the counterclockwise rotation by $90^\circ$.
 
 In the other order we get $(x,y)\to(-x,y)\to(y,-x)$. This is the rotation by $270^\circ$ counterclockwise, which is a quarter turn clockwise. So the order matters.`
     },
@@ -1177,10 +1177,10 @@ Its area is $4\cdot\frac12\cdot20\cdot20=800$. Each side has $20$ steps, so $B=8
     },
     "c-fold": {
       kind: "checkpoint",
-      q: String.raw`A rectangular sheet is folded so that the corner $A$ lands on a point $P$ of the sheet. The crease meets an edge of the sheet at $X$. Which statement is always true?`,
-      choices: [String.raw`$X$ is the midpoint of the edge.`, String.raw`$\angle AXP=90^\circ$`, String.raw`$XA=XP$`, String.raw`The crease goes through $P$.`],
+      q: String.raw`A rectangular sheet $ABCD$ is folded so that the corner $A$ lands on the opposite corner $C$. What is always true about the crease?`,
+      choices: [String.raw`It is the diagonal $BD$.`, String.raw`It is parallel to a side of the sheet.`, String.raw`It goes through the center of the sheet.`, String.raw`It ends at a corner of the sheet.`],
       answer: "C",
-      solution: String.raw`$XA$ is moved onto $XP$ by the fold, so the lengths are equal. The angle $AXP$ can have any size, and the crease halves it.`
+      solution: String.raw`The crease is perpendicular to $AC$ at its midpoint, and the midpoint of a diagonal is the center of the rectangle. So (C) is always true. The diagonal $BD$ also goes through the center, but it is perpendicular to $AC$ only if the sheet is a square. In that case (A) and (D) hold, and otherwise they do not.`
     },
     "ex-crease": {
       kind: "example",
@@ -1383,7 +1383,7 @@ The other two vertices can be found as well. The center is $(5,5)$, and from the
       hints: [String.raw`Calculate the area in two ways.`],
       solution: String.raw`Suppose there is one, with side $s$. Then $s^2$ is a whole number, because it is a sum of two squares of whole numbers. Its area is $\frac{\sqrt3}4s^2$. Since $s^2$ is a whole number other than $0$, this is irrational.
 
-But by {{ref:thm-det}} the area of a lattice triangle is half of a whole number, which is rational. This is a contradiction. So there is no such triangle.`
+But by the {{ref:thm-det}} the area of a lattice triangle is half of a whole number, which is rational. This is a contradiction. So there is no such triangle.`
     },
     "r-net": {
       kind: "practice", answer: "10", prompt: "Enter a number.",

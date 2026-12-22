@@ -18,7 +18,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
 | Claude | App interface requests from the owner: buttons, the textbook chapter sidebar, Reset textbook | `claude/channel-1` | 2026-12-12 | Taken up as the owner asks; nothing open. The latest merged in PR #586. |
-| Claude | Read of Geometry III (G3.1 to G3.12), N2.10 and N2.11 for teaching quality; then Geometry I, then Algebra I (owner, 2026-12-22) | `claude/kind-darwin-0pdd21` | 2026-12-22 | The read is done ([findings](curriculum/reviews/G3-review.md), PR #628). In progress: Geometry I ([batch plan](curriculum/batches/B28-geometry-i.md)). |
+| Claude | Algebra I, the whole book (owner, 2026-12-22: after Geometry I) | `claude/kind-darwin-0pdd21` | 2026-12-22 | Started: A1.1 is next. |
 
 **Not started:** Number Theory I and Combinatorics & Probability I. They follow Geometry I and Algebra I, once the owner starts them. The four third volumes are written and wait for the owner's review.
 
@@ -26,6 +26,8 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | Geometry I, the whole book: G1.1 to G1.9, front and back matter, the Geometry I Review and the read-through ([findings](curriculum/reviews/G1-review.md)) | [#630](https://github.com/Almond200/CompMath2.0/pull/630) to [#637](https://github.com/Almond200/CompMath2.0/pull/637), [#640](https://github.com/Almond200/CompMath2.0/pull/640) to [#642](https://github.com/Almond200/CompMath2.0/pull/642) | 2026-12-22 |
+| Claude | Read of Geometry III (G3.1 to G3.12), N2.10 and N2.11 for teaching quality ([findings](curriculum/reviews/G3-review.md)); grading notes on a problem's own page | [#628](https://github.com/Almond200/CompMath2.0/pull/628), [#629](https://github.com/Almond200/CompMath2.0/pull/629), [#639](https://github.com/Almond200/CompMath2.0/pull/639) | 2026-12-22 |
 | Claude | Final audit of the Volume I plans ([findings](curriculum/FLOW-REVIEW.md#cr-17--final-audit-of-volume-i-before-it-is-written-2026-12-22)); the five-minute limit on checks; full review of N2.1 to N2.9 ([findings](curriculum/reviews/N2.1-9-review.md)) | [#625](https://github.com/Almond200/CompMath2.0/pull/625), [#626](https://github.com/Almond200/CompMath2.0/pull/626), [#627](https://github.com/Almond200/CompMath2.0/pull/627) | 2026-12-22 |
 | Claude | Records and rules brought up to date with the rules of 2026-12-22 (owner, 2026-12-22: "check if there are any loose ends in documentation and rules that haven't been updated") | [#624](https://github.com/Almond200/CompMath2.0/pull/624) | 2026-12-22 |
 | Claude | Loose ends before Volume I: review of the N3 and A3 front and back matter, two CMIMC keys, the C3 records; then the new merge and check rules | [#622](https://github.com/Almond200/CompMath2.0/pull/622), [#623](https://github.com/Almond200/CompMath2.0/pull/623) ([findings](curriculum/reviews/N3-A3-matter-review.md)) | 2026-12-22 |
