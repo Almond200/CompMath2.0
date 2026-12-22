@@ -254,7 +254,7 @@ On a closed arc a continuous function reaches its largest and smallest values. O
 
 ### Where this goes next
 
-Chapter A3.9 encodes the same equally spaced samples as roots of unity, where products and sums over them become values of $z^n-1$ and its factors. Chapter A3.10 combines the angle counts and estimates of this chapter in longer problems.
+Chapter A3.9 encodes the same equally spaced samples as roots of unity, where products and sums over them become values of $z^n-1$ and its factors. Chapter A3.10 uses the half-angle tangent, and the angle it misses, in longer problems.
 
 ### Reference cards
 
@@ -316,7 +316,6 @@ __No angle.__ None of these is the cosine of a real angle, as expected: $\cos4\t
       kind: "practice",
       slug: "1975-ahsme-30",
       answer: "B",
-      hints: [String.raw`By the previous Example, $\cos72^\circ$ and $\cos144^\circ$ are the roots of $4u^2+2u-1$.`],
       solution: String.raw`$\cos36^\circ=-\cos144^\circ$, so $x=-\left(\cos144^\circ+\cos72^\circ\right)$. These two cosines are the roots of $4u^2+2u-1$, whose roots add to $-\frac12$. So $x=\frac12$, choice $\boxed{\text{(B)}}$.`
     },
     "p-mbmt24": {
@@ -349,7 +348,7 @@ __Finish.__ $p_6=1-1+\frac9{36}-\frac2{216}=\frac{13}{54}$, and $m+n=\boxed{67}$
       kind: "practice",
       slug: "2013-bmt-analysis-6",
       answer: "-7/8",
-      hints: [String.raw`$\cos\left(7\cdot\frac\pi7\right)=-1$. Factor $T_7(u)+1$ as in the Example for $T_5$.`],
+      hints: [String.raw`What is $\cos\left(7\cdot\frac\pi7\right)$, and what does that say about $T_7$?`],
       solution: String.raw`__A cubic.__ $u=\cos\frac\pi7$ satisfies $T_7(u)=-1$. By {{ref:levels}} the roots of $T_7(u)+1$ are $u=-1$ (simple) and $\cos\frac\pi7,\cos\frac{3\pi}7,\cos\frac{5\pi}7$ (double), so
 $$T_7(u)+1=(u+1)\left(8u^3-4u^2-4u+1\right)^2,$$
 where the cubic has these three roots and the leading coefficients match ($64=8^2$).
@@ -362,7 +361,7 @@ __Evaluate.__ $f(-1)=-1-\frac12+\frac12+\frac18=\boxed{-\dfrac78}$.`
       kind: "practice",
       slug: "2023-amc-12a-25",
       answer: "C",
-      hints: [String.raw`$\cos nx+i\sin nx=(\cos x+i\sin x)^n=\cos^nx\,(1+i\tan x)^n$.`],
+      hints: [String.raw`Which formula gives $\cos nx$ and $\sin nx$ together?`],
       solution: String.raw`With $t=\tan x$ and $n=2023$, de Moivre's formula (Section A2.20.3) gives $\cos nx+i\sin nx=\cos^nx\,(1+it)^n$. So $\tan nx$ is the imaginary part of $(1+it)^n$ divided by its real part. The real part has constant term $1$, matching the denominator in the problem, and the uniqueness the problem states lets us read off the coefficients. The top coefficient comes from $(it)^{2023}=i^{2023}t^{2023}=-i\,t^{2023}$, since $2023\equiv3\pmod4$. So $a_{2023}=-1$, choice $\boxed{\text{(C)}}$.`
     },
     "e-own-freq": {
@@ -417,7 +416,7 @@ Either way some term is not negative, so the answer is $\boxed{120}$.`
       kind: "practice",
       slug: "2019-aime-ii-10",
       answer: "547",
-      hints: [String.raw`$\tan\varphi>0$ exactly when $\varphi$ is between $0^\circ$ and $90^\circ$ modulo $180^\circ$. Write $x=\frac\theta{180^\circ}$ in base $2$: what does doubling do to its digits?`],
+      hints: [String.raw`The tangent has period $180^\circ$. If $\frac\theta{180^\circ}$ is written in base $2$, what does doubling do to its digits?`],
       solution: String.raw`__Binary digits.__ Let $x=\frac\theta{180^\circ}$, so $0<x<\frac12$. Modulo $180^\circ$, the angle $2^n\theta$ corresponds to the fractional part of $2^nx$, which is $x$ with its first $n$ binary digits removed. Then $\tan(2^n\theta)>0$ when that fractional part is below $\frac12$, that is, when the digit in place $n+1$ is $0$, and $\tan(2^n\theta)<0$ when it is $1$. (A fractional part exactly $0$ or $\frac12$ makes the tangent $0$ or undefined, which the condition rules out.)
 
 __The digits are forced.__ The condition makes the digits $0,1,1,0,1,1,\ldots$, so $x=0.\overline{011}_2=\frac3{7}$. This is the only possibility, which also explains why $\theta$ is unique.
@@ -504,7 +503,7 @@ and twice this is $6$, which is not listed: choice $\boxed{\text{(e)}}$.`
       kind: "practice",
       slug: "2020-lehigh-math-contest-36",
       answer: "sqrt(6)",
-      hints: [String.raw`Call the common ratio $k$: $\sin\theta=kx$ and $\cos\theta=ky$. What is $k^2$?`],
+      hints: [String.raw`The first condition says that two ratios are equal. What is the square of their common value?`],
       solution: String.raw`__One ratio.__ Let $\sin\theta=kx$ and $\cos\theta=ky$; then $k^2(x^2+y^2)=1$. The right side of the second equation is $\dfrac{14\sin\theta\cos\theta}{xy(x^2+y^2)}=14k^2\cdot k^2=14k^4$, and the left side is $k^4\left(\dfrac{y^4}{x^4}+\dfrac{x^4}{y^4}\right)$. So $\dfrac{x^4}{y^4}+\dfrac{y^4}{x^4}=14$.
 
 __Climb down.__ With $w=\frac xy+\frac yx$: $\frac{x^2}{y^2}+\frac{y^2}{x^2}=w^2-2$, and $(w^2-2)^2-2=14$. So $w^2-2=4$ (it cannot be $-4$), and $w=\boxed{\sqrt6}$ since $w>0$.`
@@ -555,7 +554,7 @@ __The limit.__ $3^N\sin\frac\pi{2\cdot3^N}\to\frac\pi2$, since $\frac{\sin y}y\t
       kind: "practice",
       slug: "2015-aime-i-13",
       answer: "91",
-      hints: [String.raw`The product of $\sin k^\circ$ for $k=1,\ldots,179$ and for even $k$ only are both known from the formula $\prod\sin\frac{\pi k}n=\frac n{2^{n-1}}$.`],
+      hints: [String.raw`The angles here are the odd ones. For which sets of whole-degree angles do you already know the product of the sines?`],
       solution: String.raw`__All, then even.__ With $n=180$, $\prod_{k=1}^{179}\sin k^\circ=\dfrac{180}{2^{179}}$. The even angles $2j^\circ=\frac{\pi j}{90}$ for $j=1,\ldots,89$ give, with $n=90$, $\dfrac{90}{2^{89}}$. Dividing, the odd angles give
 $$\prod_{k=1}^{90}\sin(2k-1)^\circ=\frac{180/2^{179}}{90/2^{89}}=\frac1{2^{89}}.$$
 __Fold.__ $\sin(180^\circ-a)=\sin a$ pairs $(2k-1)^\circ$ with $(181-2k)^\circ$, so the product over $k=1,\ldots,90$ is the square of the product over $k=1,\ldots,45$. Hence $\prod_{k=1}^{45}\csc^2(2k-1)^\circ=2^{89}$, and $m+n=2+89=\boxed{91}$.`
@@ -564,7 +563,7 @@ __Fold.__ $\sin(180^\circ-a)=\sin a$ pairs $(2k-1)^\circ$ with $(181-2k)^\circ$,
       kind: "practice",
       slug: "2021-pumac-division-a-algebra-5",
       answer: "3031",
-      hints: [String.raw`Since $2021$ is odd, $2j$ runs over every residue modulo $2021$ as $j$ does. Absolute values do not see a shift by $\pi$.`],
+      hints: [String.raw`What does the absolute value do to two angles that differ by $\pi$? Which residues modulo $2021$ does $2j$ reach?`],
       solution: String.raw`__Fold the angles.__ $\left\lvert\sin\frac{2\pi j}{2021}\right\rvert=\left\lvert\sin\frac{\pi m}{2021}\right\rvert$ where $m\equiv2j\pmod{2021}$, because changing the angle by a multiple of $\pi$ only changes the sign. As $j$ runs from $1$ to $2021$, $m$ runs over $0,1,\ldots,2020$ once each, and for these $m$ the sine is not negative. So
 $$S=\sum_{m=0}^{2020}\sin\frac{\pi m}{2021}.$$
 __Sum the progression.__ By the sum of equally spaced sines (Section A2.17.7) with $n=2021$ terms and step $d=\frac\pi{2021}$, the sum is $\dfrac{\sin\frac{nd}2}{\sin\frac d2}\sin\dfrac{(n-1)d}2=\dfrac{\cos\frac\pi{4042}}{\sin\frac\pi{4042}}=\cot\dfrac\pi{4042}$.
@@ -575,7 +574,7 @@ __The form asked.__ $\cot\frac\pi{4042}=\tan\left(\frac\pi2-\frac\pi{4042}\right
       kind: "practice",
       slug: "2021-pumac-division-a-algebra-7",
       answer: "31",
-      hints: [String.raw`$\log_{2^{1/k}}j=k\log_2j$ and $\log_{j^2}y=\frac{\log_2y}{2\log_2j}$. Then pair $k$ with $2020-k$.`],
+      hints: [String.raw`What do the two logarithms become in base $2$, and how much of $j$ is left?`],
       solution: String.raw`__Base $2$.__ Each term is $k\log_2j\cdot\dfrac{\log_2\sin\frac{\pi k}{2020}}{2\log_2j}=\dfrac k2\log_2\sin\dfrac{\pi k}{2020}$, the same for each of the $2019$ values of $j$. So the double sum is $\dfrac{2019}2\displaystyle\sum_{k=1}^{2019}k\log_2\sin\frac{\pi k}{2020}$.
 
 __Pair.__ $\sin\frac{\pi k}{2020}=\sin\frac{\pi(2020-k)}{2020}$, so pairing $k$ with $2020-k$ replaces the weight $k$ by the average $1010$:
@@ -586,7 +585,7 @@ __Estimate.__ So the absolute value inside is $\dfrac{2019\cdot1010}2\left(2019-
       kind: "practice",
       slug: "2020-lehigh-math-contest-39",
       answer: "pi/2",
-      hints: [String.raw`A regular $m$-gon circumscribed about a circle of radius $r$ has circumradius $\frac r{\cos(\pi/m)}$.`],
+      hints: [String.raw`What is the ratio of the radii of the circles inside and outside a regular $m$-gon?`],
       solution: String.raw`__One step.__ The apothem of a regular $m$-gon is its circumradius times $\cos\frac\pi m$ ({{ref:fig:lehigh20b}}). $P_n$ is a $2^{n+1}$-gon around $C_n$, so $r_{n+1}=\dfrac{r_n}{\cos(\pi/2^{n+1})}$, and $r_n=\prod_{k=2}^{n}\sec\frac\pi{2^k}$.
 
 __The limit.__ The product of $\cos\frac\pi{2^k}$ for $k\ge2$ is the halving product of Section A3.8.4 with $a=\frac\pi4$: it equals $\dfrac{\sin\frac\pi2}{\frac\pi2}=\dfrac2\pi$. So $r_n\to\boxed{\dfrac\pi2}$.
@@ -697,7 +696,7 @@ __The range__ is $\left[0,\frac43\right]$. The ends are reached: $m=0$ at $t=-1$
       kind: "practice",
       slug: "2022-aime-i-15",
       answer: "33",
-      hints: [String.raw`Each of $x,y,z$ is at most $2$. Put $x=2\sin^2A$, $y=2\sin^2B$, $z=2\sin^2C$ with angles in $\left(0,\frac\pi2\right]$.`, String.raw`Then $2x-xy=4\sin^2A\cos^2B$, and each equation is a sine of a sum. Which values of the sums are compatible?`],
+      hints: [String.raw`How large can each variable be? Which substitution makes $x$ and $2-x$ perfect squares together?`, String.raw`Each equation now fixes the sine of a sum of two angles. Which values of the three sums are compatible?`],
       solution: String.raw`__Angles.__ Since $2x-xy=x(2-y)\ge0$ and $x>0$, $y\le2$; likewise each variable is in $(0,2]$. Put $x=2\sin^2A$, $y=2\sin^2B$, $z=2\sin^2C$ with $A,B,C\in\left(0,\frac\pi2\right]$. Then $2x-xy=4\sin^2A\cos^2B$ and $2y-xy=4\sin^2B\cos^2A$, so the first equation is $2\sin(A+B)=1$. The system becomes
 $$\begin{gathered}\sin(A+B)=\tfrac12,\qquad\sin(B+C)=\tfrac{\sqrt2}2,\\\sin(C+A)=\tfrac{\sqrt3}2.\end{gathered}$$
 __Branches.__ The sums lie in $(0,\pi]$, so $A+B\in\left\{\frac\pi6,\frac{5\pi}6\right\}$, $B+C\in\left\{\frac\pi4,\frac{3\pi}4\right\}$, $C+A\in\left\{\frac\pi3,\frac{2\pi}3\right\}$. Each of the eight choices determines $A$, $B$, $C$; six of them make an angle negative or larger than $\frac\pi2$. The two that remain are
@@ -710,7 +709,7 @@ So $m+n=\boxed{33}$.`
       kind: "practice",
       slug: "2012-smt-algebra-7",
       answer: "2047",
-      hints: [String.raw`Which integers are zeros of $\sin(ax)$? Of $\cos(ax)$? Show that each is either all multiples of some positive integer $g$, or all odd multiples of $g$, or no integer at all.`, String.raw`Write $b=2^e\cdot o$ with $o$ odd. Which factor could vanish at $2^e$ without vanishing at $b$?`],
+      hints: [String.raw`Which integers can be zeros of $\sin(ax)$? Of $\cos(ax)$?`, String.raw`Suppose $b$ has an odd divisor greater than $1$. Which smaller integer is divisible by the same power of $2$, and what vanishes there?`],
       solution: String.raw`__Zero sets.__ No factor is $\sin0x$, since then $f$ would vanish at $b$ too. The zeros of $\sin(ax)$ are the multiples of $c=\frac\pi{\lvert a\rvert}$, and the zeros of $\cos(ax)$ are the odd multiples of $c=\frac\pi{2\lvert a\rvert}$. If $c=\frac pq$ in lowest terms, the integers among the multiples of $c$ are the multiples of $p$, and the integers among the odd multiples are the odd multiples of $p$ when $q$ is odd and none when $q$ is even. If $c$ is irrational, no positive integer is a multiple of $c$. So the integer zeros of each factor form one of the families "multiples of $g$" or "odd multiples of $g$".
 
 __$b$ is a power of $2$.__ Write $b=2^eo$ with $o$ odd, and suppose $o>1$. The integer $2^e$ is a zero, so some family contains it. If it is the multiples of $g$, then $g$ divides $2^e$, hence $b$. If it is the odd multiples of $g$, then $2^e=g\cdot(\text{odd})$ forces $g=2^e$, and $b=g\cdot o$ is an odd multiple of $g$. Either way $b$ is a zero, a contradiction.
@@ -723,7 +722,7 @@ __Sum.__ $b\in\{1,2,4,\ldots,1024\}$, and the sum is $2^{11}-1=\boxed{2047}$.`
       kind: "practice",
       slug: "2018-pumac-division-a-algebra-6",
       answer: "88",
-      hints: [String.raw`Clear denominators: $b(a+c)=ac-1$. Put $a=\tan\alpha$ and $c=\tan\gamma$.`, String.raw`Then $b=\tan\left(\alpha+\gamma-\frac\pi2\right)$, and $\frac1{1+\tan^2\beta}=\cos^2\beta$.`],
+      hints: [String.raw`Solve the condition for $b$. Which trigonometric formula does the result resemble?`, String.raw`What is $\frac1{a^2+1}$ when $a$ is the tangent of an angle?`],
       solution: String.raw`__Angles.__ Multiplying by $abc$, the condition is $1+ab+bc=ac$, so $b(a+c)=ac-1$ (and $a+c\ne0$, since $a=-c$ would give $ac=-a^2<0<1$). With $a=\tan\alpha$, $c=\tan\gamma$,
 $$\begin{aligned}b&=\frac{\tan\alpha\tan\gamma-1}{\tan\alpha+\tan\gamma}=-\cot(\alpha+\gamma)\\&=\tan\beta,\qquad\beta=\alpha+\gamma-\tfrac\pi2.\end{aligned}$$
 __The expression.__ It is $4\cos^2\alpha+4\cos^2\beta+7\cos^2\gamma=\frac{15}2+2\cos2\alpha+2\cos2\beta+\frac72\cos2\gamma$, and $\cos2\beta=-\cos(2\alpha+2\gamma)$. By sum-to-product,
@@ -736,7 +735,7 @@ __Equality.__ Take $\sin\gamma=\frac27$ and $2\alpha+\gamma=\frac\pi2$; then $a$
       kind: "practice",
       slug: "2025-hmmt-february-algebra-and-number-theory-7",
       answer: "9/sqrt(23)",
-      hints: [String.raw`If $A+B+C=\pi$, then $\cot A\cot B+\cot B\cot C+\cot C\cot A=1$. Try $a=\cot A$, $b=\cot B$, $c=\cot C$.`],
+      hints: [String.raw`Which identity about the three angles of a triangle has the same form as $ab+bc+ca=1$?`],
       solution: String.raw`__A triangle.__ Let $A,B,C\in\left(0,\frac\pi2\right)$ with $a=\cot A$, $b=\cot B$, $c=\cot C$. Then $\cot(A+B)=\dfrac{ab-1}{a+b}=-c$, using $ab+c(a+b)=1$, so $A+B=\pi-C$: the angles of a triangle.
 
 __Its shape.__ $a^2+1=\csc^2A$, so the first condition says $2\csc^2A=3\csc^2B=4\csc^2C$, that is, $\sin A:\sin B:\sin C=\sqrt2:\sqrt3:2$. By the law of sines the triangle has sides proportional to $\sqrt2$, $\sqrt3$, $2$.

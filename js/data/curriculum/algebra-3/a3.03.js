@@ -530,7 +530,7 @@ Seven unknowns and three equations look underdetermined; the polynomial structur
       slug: "2018-bmt-algebra-3",
       answer: "4",
       prompt: "Enter the degree.",
-      solution: String.raw`Five values determine a unique polynomial of degree at most $4$ ({{ref:thm-interp}}), so the question is whether that polynomial has degree less than $4$. The $x^4$ coefficient of the interpolating polynomial is $\sum_iy_i/\prod_{j\ne i}(x_i-x_j)$: with nodes $-2,-1,1,2,3$ and values $3,-3,-3,6,5$ this is $\tfrac3{60}+\tfrac{-3}{-24}+\tfrac{-3}{12}+\tfrac6{-12}+\tfrac5{60}=\tfrac1{20}+\tfrac18-\tfrac14-\tfrac12+\tfrac1{12}=-\tfrac{59}{120}\ne0$. So the least degree is $4$.`,
+      solution: String.raw`Five values determine a unique polynomial of degree at most $4$ ({{ref:thm-interp}}), so the question is whether that polynomial has degree less than $4$. The $x^4$ coefficient of the interpolating polynomial is $\sum_iy_i/\prod_{j\ne i}(x_i-x_j)$: with nodes $-2,-1,1,2,3$ and values $3,-3,-3,6,5$ this is $\tfrac3{60}+\tfrac{-3}{-24}+\tfrac{-3}{12}+\tfrac6{-12}+\tfrac5{40}=\tfrac1{20}+\tfrac18-\tfrac14-\tfrac12+\tfrac18=-\tfrac9{20}\ne0$. So the least degree is $4$.`,
     },
     "ex-amc21b": {
       kind: "example",
@@ -703,7 +703,9 @@ A monic integer quartic $f$ with $f(\alpha)=0$ differs from $x^4-40x^2+36$ by a 
 
 __The middle exponent.__ For $x$ in $(-1,0)$, $\lvert x\rvert^{13}<\lvert x\rvert^{11}$, so $2018x^{11}$ is the more negative term; the polynomials with $x^{11}$ reach $0$ closer to $0$. Compare (A) with (B) by evaluating (B) at the root $r$ of (A):
 $$r^{17}+2018r^{11}+1=r^{17}-r^{19}=r^{17}(1-r^2)<0.$$
-(B) is negative at $r$ and positive at $0$, so its root lies in $(r,0)$: it is greater. The same evaluation shows (B) beats (D).
+(B) is negative at $r$ and positive at $0$, so its root lies in $(r,0)$: it is greater. Evaluating (B) at the root $s$ of (D) gives $2018(s^{11}-s^{13})<0$ in the same way, so (B) beats (D), and (A) beats (C) likewise.
+
+__The linear choice.__ At $x=-0.9$, (B) is already negative: $2018\cdot0.9^{11}>600$. So its root is greater than $-0.9$, and it beats (E).
 
 So the answer is (B).`,
     },
@@ -791,8 +793,7 @@ So the answer is (B).`,
       slug: "1976-ahsme-25",
       answer: "D",
       prompt: "Enter the letter of your choice.",
-      solution: String.raw`$u_n$ is a cubic in $n$, so its third differences are the constant $3!\cdot1=6
-e0$ and its fourth differences are $0$ ({{ref:thm-diff}}): choice (D).`,
+      solution: String.raw`$u_n$ is a cubic in $n$, so its third differences are the constant $3!\cdot1=6\ne0$ and its fourth differences are $0$ ({{ref:thm-diff}}): choice (D).`,
     },
     "r-smt19": {
       kind: "practice",

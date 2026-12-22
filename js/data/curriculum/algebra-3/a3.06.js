@@ -272,7 +272,7 @@ The coefficient of a growing mode depends on the starting values, and one choice
 
 ### Where this goes next
 
-Chapter A3.7 sums and multiplies along recurrent sequences, using telescoping like the one that finished the 2025 SMT problem. Chapter A3.9 diagonalizes the matrix of a recurrence through complex roots of unity.
+Chapter A3.7 sums and multiplies along recurrent sequences, using telescoping like the one that finished the 2025 SMT problem. Chapter A3.9 finds the modes of a cyclic averaging rule, and how fast each one dies, with complex roots of unity.
 
 ### Reference cards
 
@@ -344,7 +344,7 @@ __The remainder.__ $2^{100}\equiv0\pmod4$, and $2^{20}=(2^{10})^2\equiv(-1)^2=1\
       kind: "practice",
       slug: "2008-amc-12b-24",
       answer: "C",
-      hints: [String.raw`Write $x_n$ for the $x$-coordinate of $A_n$ and $s_n$ for the side of the $n$th triangle. Subtract the equations that say $B_n$ and $B_{n+1}$ lie on the curve.`],
+      hints: [String.raw`What equation says that $B_n$ lies on the curve, and how does it compare with the one for $B_{n+1}$?`],
       solution: String.raw`__The equations.__ Let $A_n=(x_n,0)$ and let $s_n=x_n-x_{n-1}$ be the side of the $n$th triangle. Its top vertex is $B_n=\left(x_{n-1}+\frac{s_n}2,\ \frac{\sqrt3}2s_n\right)$, on $y=\sqrt x$, so
 $$\tfrac34s_n^2=x_{n-1}+\tfrac12s_n.$$
 __Subtract neighbours.__ The same equation for $n+1$ minus this one, using $x_n-x_{n-1}=s_n$, gives
@@ -359,7 +359,7 @@ __The answer.__ $\frac{n(n+1)}3\ge100$ means $n(n+1)\ge300$: $16\cdot17=272$ is 
       kind: "practice",
       slug: "2021-mmaths-individual-5",
       answer: "2022",
-      hints: [String.raw`Subtract the rule for $a_{n-1}$ from the rule for $a_n$. For which $n$ is that allowed?`],
+      hints: [String.raw`How do the rules for $a_{n-1}$ and $a_n$ compare, and from which $n$ on do both hold?`],
       solution: String.raw`__Subtract neighbours.__ For $n\ge3$ both $a_n=\sum_{k=1}^{n-1}(n-k)a_k$ and $a_{n-1}=\sum_{k=1}^{n-2}(n-1-k)a_k$ hold, and subtracting leaves
 $$a_n-a_{n-1}=a_{n-1}+\sum_{k=1}^{n-2}a_k=b_{n-1}.$$
 At $n=2$ this fails: $a_2=a_1=1$, but $b_1=1$.
@@ -438,7 +438,7 @@ __Uniqueness.__ Each $a_n$ is determined by $a_{n-1}$ and $a_{n-2}$, because $a_
       kind: "practice",
       slug: "2022-cmimc-combinatorics-and-computer-science-division-1-2",
       answer: "2008",
-      hints: [String.raw`The differences between consecutive terms are multiplied by $-\frac12$ at each step. What does that force on $a_2-a_1$?`],
+      hints: [String.raw`How does the difference between consecutive terms change from step to step, and when does it stop being a whole number?`],
       solution: String.raw`__The differences.__ From $a_{k+2}=\frac{a_k+a_{k+1}}2$, $a_{k+2}-a_{k+1}=-\frac12(a_{k+1}-a_k)$. The characteristic roots are $1$ and $-\frac12$, so with $d=a_2-a_1$ the differences are $d,-\frac d2,\frac d4,\ldots$ Every term lies between $a_1$ and $a_2$, and the terms are distinct because the partial sums of these differences are.
 
 __The longest sequences.__ A sequence with $M$ terms has the difference $\dfrac d{(-2)^{M-2}}$, which must be an integer, so $2^{M-2}$ divides $d$. Since $1\le\lvert d\rvert\le2021$, $M-2\le10$. For $M=12$, $\lvert d\rvert=1024$ exactly, and all terms then lie between $a_1$ and $a_2$, so they stay in range.
@@ -487,7 +487,7 @@ Guessing the limiting ratio from $r=5-\frac1r$ alone would leave open which root
       kind: "practice",
       slug: "2019-umd-hsmc-part-i-21",
       answer: "C",
-      hints: [String.raw`Complete the square: what does the rule say about $a_n+\frac12$?`],
+      hints: [String.raw`Which shift of $a_n$ removes the linear term from the rule?`],
       solution: String.raw`__Complete the square.__ $a_{n-1}^2+a_{n-1}=\left(a_{n-1}+\frac12\right)^2-\frac14$, so $b_n=a_n+\frac12$ satisfies $b_n=b_{n-1}^2-2$, with $b_1=\frac52=2+\frac12$.
 
 __Squaring in disguise.__ If $b=t+\frac1t$, then $b^2-2=t^2+\frac1{t^2}$. Starting from $t=2$, $b_n=2^{2^{n-1}}+2^{-2^{n-1}}$. So
@@ -566,7 +566,7 @@ __Each value equal to $2001$.__ $x=2001$; $\frac{2001}x=2001$ gives $x=1$; $\fra
       kind: "practice",
       slug: "2023-girls-in-math-at-yale-individual-10",
       answer: "13",
-      hints: [String.raw`$a_{k+1}=\dfrac1{\ell-a_k}$ is a fractional-linear map. If it is not of finite order, which points can return to themselves?`],
+      hints: [String.raw`What kind of map takes $a_k$ to $a_{k+1}$? If a point that it moves returns after $28$ steps, what does that say about the map?`],
       solution: String.raw`__A fractional-linear map.__ $a_{k+1}=f(a_k)$ with $f(t)=\dfrac1{\ell-t}$, matrix $\begin{pmatrix}0&1\\-1&\ell\end{pmatrix}$, trace $\ell$ and determinant $1$.
 
 __Periodic points force finite order.__ Suppose some $a_1$ that is not a fixed point returns after $28$ steps. If $\ell\ne2$, $f$ has two distinct fixed points (possibly complex); then $f^{28}$ fixes them and $a_1$, three points in all, and a fractional-linear map that fixes three points is the identity. If $\ell=2$, the only fixed point is $1$, and in the coordinate $\dfrac1{t-1}$ the map is a translation (Section A3.5.3), so no other point ever returns. So $f^{28}$ is the identity. Conversely, if $f^{28}$ is the identity and $f$ is not, any real start whose orbit avoids $t=\ell$ (all but countably many) gives a nonconstant sequence of period dividing $28$.
@@ -625,7 +625,7 @@ __The failing step.__ In the proof, $w=u-v$ satisfies $p(E)q(E)w=0$ only for ind
       kind: "practice",
       slug: "2018-bmt-algebra-8",
       answer: "2018",
-      hints: [String.raw`Expand $\dfrac1{1-(2x-x^2)}$ as a geometric series. Which coefficient is the sum?`],
+      hints: [String.raw`The top of the binomial coefficient falls as the bottom rises. Which generating function collects terms along such a diagonal?`],
       solution: String.raw`__A coefficient.__ $\dfrac1{1-(2x-x^2)}=\sum_ix^i(2-x)^i$, and the coefficient of $x^m$ collects the terms with $i=m-j$ and $x^j$ taken from $(2-x)^i$:
 $$\sum_j(-1)^j\binom{m-j}j2^{m-2j}.$$
 With $j=k-1$ and $m=2017$, this is exactly the given sum.
@@ -636,7 +636,7 @@ __The same series.__ $\dfrac1{1-2x+x^2}=\dfrac1{(1-x)^2}=\sum(m+1)x^m$, so the c
       kind: "practice",
       slug: "2022-pumac-division-a-algebra-8",
       answer: "775",
-      hints: [String.raw`Show that one application turns the generating function $A(x)$ into $\dfrac1{1-x}A\!\left(\dfrac x{1-x}\right)$. What do $t$ applications give?`],
+      hints: [String.raw`What does one application of $f$ do to the generating function of a sequence?`],
       solution: String.raw`__One application.__ $\sum_nb_nx^n=\sum_ka_k\sum_n\binom nkx^n=\sum_ka_k\dfrac{x^k}{(1-x)^{k+1}}=\dfrac1{1-x}A\!\left(\dfrac x{1-x}\right)$.
 
 __Many applications.__ By induction, $t$ applications give $\dfrac1{1-tx}A\!\left(\dfrac x{1-tx}\right)$: applying the rule once more to this gives $\dfrac1{1-x}\cdot\dfrac1{1-\frac{tx}{1-x}}A\!\left(\dfrac{x}{1-(t+1)x}\right)=\dfrac1{1-(t+1)x}A\!\left(\dfrac x{1-(t+1)x}\right)$. Reading off coefficients, $t$ applications send $a_n$ to $\sum_k\binom nkt^{n-k}a_k$.
@@ -694,7 +694,7 @@ __Compare.__ The values of $I$ are $14$, $7$, $35$, $33$ and $32$. Choice (C) ha
       kind: "practice",
       slug: "2009-duke-math-meet-individual-10",
       answer: "20/3",
-      hints: [String.raw`Weight the entries by how recently they were replaced: $1$ for the oldest, $3$ for the newest. Does the weighted sum change?`],
+      hints: [String.raw`Order the entries from the oldest to the newest. Is there a weighted sum of them that a step does not change?`],
       solution: String.raw`__A conserved weighted sum.__ Before each step, give the entry about to be replaced (the oldest) weight $1$, the next weight $2$ and the newest weight $3$. Replacing the oldest entry $p$ by the mean $m=\frac{p+q+r}3$ of the entries $p,q,r$ (oldest to newest) makes $q$ the oldest and $m$ the newest, and
 $$\begin{aligned}q+2r+3m&=q+2r+(p+q+r)\\&=p+2q+3r.\end{aligned}$$
 So the weighted sum never changes. At the start the oldest is $2$, then $7$, then $8$, so it is $2+14+24=40$.
@@ -744,7 +744,7 @@ __The limit.__ All entries tend to $N$, so the weighted sum tends to $6N$. Hence
       kind: "practice",
       slug: "2021-chmmc-individual-13",
       answer: "1043",
-      hints: [String.raw`Find $a_j$ as a product. Then divide $b_j$ by $n^j(j!)^2$, the product of its multipliers.`],
+      hints: [String.raw`The multiplier in the rule for $b_j$ changes with $j$. What does {{ref:normalize}} suggest, once $a_j$ is known?`],
       solution: String.raw`__The first sequence.__ $a_j=\prod_{i=2}^ji(n-i+1)\cdot\frac1n=\dfrac{j!\,(n-1)!}{n\,(n-j)!}$. In particular $a_n=\left((n-1)!\right)^2$.
 
 __Normalize the second.__ The multipliers of $b$ are $nj^2$, so by {{ref:normalize}} put $c_j=\dfrac{b_j}{n^j(j!)^2}$. Then
@@ -758,16 +758,16 @@ $$\begin{aligned}m&\equiv36\left(1+5^5-4^5\right)=36\cdot2102\\&\equiv36\cdot85=
       kind: "practice",
       slug: "2016-lehigh-math-contest-39",
       answer: "19",
-      hints: [String.raw`Write $d_n=a_n-a_{n-1}$ and clear the denominator.`],
+      hints: [String.raw`What does the rule say about the differences of consecutive terms?`],
       solution: String.raw`__The differences.__ Multiply the rule by $a_n-a_{n-1}$ and rearrange: $(a_{n+1}-a_n)(a_n-a_{n-1})=(a_n-a_{n-1})+1$. With $d_n=a_n-a_{n-1}$ this is $d_{n+1}=1+\dfrac1{d_n}$, with $d_1=1$, the recurrence of {{ref:e-own-phi}}. So $d_n=\dfrac{F_{n+1}}{F_n}$.
 
-__The sum.__ $a_{12}=d_1+\cdots+d_{12}=1+2+\frac32+\frac53+\frac85+\cdots+\frac{233}{144}$. The terms from $d_3$ on differ from $\varphi\approx1.618$ by errors that alternate in sign and shrink by a factor of about $\varphi$ at each step (the first is $-0.118$), so the ten of them add to $10\varphi-0.08\approx16.10$. Then $a_{12}\approx3+16.10=19.10$, and the closest integer is $\boxed{19}$.`
+__The sum.__ $a_{12}=d_1+\cdots+d_{12}=1+2+\frac32+\frac53+\frac85+\cdots+\frac{233}{144}$. The terms from $d_3$ on differ from $\varphi\approx1.618$ by errors that alternate in sign and shrink by a factor of about $\varphi^2\approx2.6$ at each step (the first is $-0.118$), so the ten of them add to $10\varphi-0.08\approx16.10$. Then $a_{12}\approx3+16.10=19.10$, and the closest integer is $\boxed{19}$.`
     },
     "h-aime09a": {
       kind: "practice",
       slug: "2009-aime-i-13",
       answer: "90",
-      hints: [String.raw`Subtract the rule at $n$ from the rule at $n+1$, and look at $a_{n+2}-a_n$.`],
+      hints: [String.raw`The terms are integers. How does $a_{n+2}-a_n$ change when $n$ goes up by one?`],
       solution: String.raw`__Differences two apart.__ The rule says $a_{n+2}+a_{n+2}a_{n+1}=a_n+2009$. Subtracting it from the same rule one step later and grouping,
 $$(a_{n+3}-a_{n+1})(1+a_{n+2})=a_{n+2}-a_n.$$
 So $D_n=a_{n+2}-a_n$ satisfies $D_{n+1}=\dfrac{D_n}{1+a_{n+2}}$.
@@ -780,7 +780,7 @@ __The least sum.__ The factor pairs of $2009$ are $1\cdot2009$, $7\cdot287$ and 
       kind: "practice",
       slug: "2009-aime-ii-14",
       answer: "983",
-      hints: [String.raw`The terms satisfy $\lvert a_n\rvert\le2^n$. Write $a_n=2^n\sin\theta_n$.`],
+      hints: [String.raw`How large can $\lvert a_n\rvert$ be, and which familiar pair of functions do $a_n$ and $\sqrt{4^n-a_n^2}$ resemble?`],
       solution: String.raw`__An angle.__ Put $a_n=2^n\sin\theta_n$ with $\theta_n$ in $\left[-\frac\pi2,\frac\pi2\right]$ (the square root shows $\lvert a_n\rvert\le2^n$ by induction). With $\cos\alpha=\frac45$ and $\sin\alpha=\frac35$, the rule becomes
 $$\sin\theta_{n+1}=\sin\theta_n\cos\alpha+\lvert\cos\theta_n\rvert\sin\alpha,$$
 and $\lvert\cos\theta_n\rvert=\cos\theta_n$, so $\sin\theta_{n+1}=\sin(\theta_n+\alpha)$.

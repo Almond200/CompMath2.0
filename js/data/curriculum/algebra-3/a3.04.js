@@ -27,7 +27,7 @@ $$25-x(10-x)=(x-5)^2.$$
 A square is nonnegative, so the guess is a bound, and it is attained at $x=5$, so it is the maximum. Why should the gap be a square? Because the maximum is at an interior point, and a polynomial that stays on one side of zero near a root must have a root of even multiplicity there.
 
 :::theorem contact | Contact at an interior maximum | contact principle
-Let $g$ be a polynomial, and suppose that on an interval $I$ it is largest at a point $a$ that is not an endpoint of $I$, with largest value $M$. Then $a$ is a root of even multiplicity of $M-g$. At an endpoint of $I$ this can fail: the root may be simple.
+Let $g$ be a nonconstant polynomial, and suppose that on an interval $I$ it is largest at a point $a$ that is not an endpoint of $I$, with largest value $M$. Then $a$ is a root of even multiplicity of $M-g$. At an endpoint of $I$ this can fail: the root may be simple.
 :::
 
 __Proof.__ The polynomial $M-g$ is at least $0$ on $I$ and vanishes at $a$. If $a$ had odd multiplicity, $M-g$ would change sign at $a$ (A3.3.2), so it would be negative at points of $I$ just to one side of $a$. Both sides of $a$ contain points of $I$, because $a$ is not an endpoint. So the multiplicity is even. At an endpoint only one side is in $I$, so a sign change there does no harm.
@@ -233,7 +233,7 @@ Let $f$ be a function on the integers and put $d_j=f(j+1)-f(j)$, the cost of rai
 Let $f$ have increasing differences. Among all lists of $m$ nonnegative integers with a fixed total $N$, the sum $f(n_1)+\dots+f(n_m)$ is least exactly for the lists whose entries differ pairwise by at most $1$. Writing $N=mk+e$ with $0\le e<m$, these are the lists with $e$ entries equal to $k+1$ and the rest equal to $k$.
 :::
 
-__Proof.__ __A supporting line.__ For every integer $n$, $f(n)\ge f(k)+(n-k)d_k$, with equality only for $n=k$ and $n=k+1$. Indeed, if $n>k$, then $f(n)-f(k)=d_k+\dots+d_{n-1}\ge(n-k)d_k$, with equality only if $n=k+1$; if $n<k$, then $f(k)-f(n)=d_n+\dots+d_{k-1}<(k-n)d_k$.
+__Proof.__ __A supporting line.__ For every integer $n\ge0$, $f(n)\ge f(k)+(n-k)d_k$, with equality only for $n=k$ and $n=k+1$. Indeed, if $n>k$, then $f(n)-f(k)=d_k+\dots+d_{n-1}\ge(n-k)d_k$, with equality only if $n=k+1$; if $n<k$, then $f(k)-f(n)=d_n+\dots+d_{k-1}<(k-n)d_k$.
 
 __Adding.__ Summing over the $m$ entries, $\sum f(n_i)\ge mf(k)+(N-mk)d_k=mf(k)+e\,d_k$, and the balanced lists attain this value. Equality needs every entry to be $k$ or $k+1$, and there is only one way to do that with total $N$, up to order.
 
@@ -316,7 +316,7 @@ A symmetric constraint with a weighted objective needs care: the constraint may 
 
 ### Where this goes next
 
-Chapter A3.5 asks whether equations that hold locally around a cycle can hold all together, and meets the same distinction between a forced candidate and an actual solution. Chapter A3.8 restricts an angle to an interval before optimizing a polynomial in it, and Chapter A3.10 tests integer restrictions on these bounds.
+Chapter A3.5 asks whether equations that hold locally around a cycle can hold all together, and meets the same distinction between a forced candidate and an actual solution. Chapter A3.8 restricts an angle to an interval before optimizing a polynomial in it, and Chapter A3.10 repairs arguments whose bounds are never reached.
 
 ### Reference cards
 
@@ -464,7 +464,7 @@ attained at $x=\frac83$, $y=\frac{56}{17}$, $z=\frac{28}5$ ({{ref:fig:chmmc10}})
       kind: "practice",
       title: "Matching the slopes",
       answer: "2048/9",
-      hints: [String.raw`A support for $x^3$ at $a$ and a support for $4y^3$ at $b$ add to something depending only on $x+y$ when their slopes agree. What does that say about $a$ and $b$?`],
+      hints: [String.raw`Which pairs of supporting lines have a sum that depends only on $x+y$?`],
       problem: String.raw`Nonnegative numbers $x$ and $y$ satisfy $x+y=8$. Find the least possible value of $x^3+4y^3$.`,
       solution: String.raw`__The contact points.__ By {{ref:support}}, $x^3\ge3a^2x-2a^3$ and $4y^3\ge12b^2y-8b^3$, for $x,y\ge0$ and $a,b>0$. The sum of the right sides depends only on $x+y$ when $3a^2=12b^2$, that is $a=2b$; with $a+b=8$, $a=\frac{16}3$ and $b=\frac83$.
 
@@ -523,7 +523,7 @@ For fixed $a$ and $b$, a larger $c$ makes this smaller, so $c=9$. Then with $a=1
       hints: [String.raw`When $p$ grows, $x$ falls. What happens to $x$ when the part below $q$ grows, and when the part below $r$ grows?`],
       solution: String.raw`__Alternating directions.__ Write $x=\dfrac1{p+\frac1{T_q}}$, where $T_q=q+\frac1{T_r}$, $T_r=r+\frac1{T_s}$ and $T_s=s+\frac1t$. Making $p$ larger makes $x$ smaller. Making $T_q$ larger makes $\frac1{T_q}$ smaller and $x$ larger. In the same way $x$ increases with $T_s$ and decreases with $T_r$. So $x$ falls as $p$, $r$ or $t$ grows and rises as $q$ or $s$ grows.
 
-__Assign the numbers.__ For the largest $x$, the smallest number goes to the most influential falling position $p$, and the largest to $q$: $p=1$, $q=5$. Of $2,3,4$, the position $s$ wants the largest, $4$, and $r$ and $t$ get $2$ and $3$. Comparing the two remaining choices directly, $r=2$, $t=3$ gives $x=\frac{158}{187}$, while $r=3$, $t=2$ gives $\frac{154}{183}$, which is smaller (since $158\cdot183>154\cdot187$). So $t=3$, choice $\boxed{\text{(C)}}$.`
+__Assign the numbers from the outside in.__ Each of $\frac1{T_q}$, $\frac1{T_r}$, $\frac1{T_s}$ lies between $0$ and $1$, so the outermost number always decides first. The smallest $p+\frac1{T_q}$ needs $p=1$. Then the largest $T_q=q+\frac1{T_r}$ needs $q=5$, the smallest $T_r=r+\frac1{T_s}$ needs $r=2$, and the largest $T_s=s+\frac1t$ needs $s=4$. So $t=3$ (and $x=\frac{158}{187}$), choice $\boxed{\text{(C)}}$.`
     },
     "e-stress": {
       kind: "example",
@@ -729,7 +729,7 @@ __Solve.__ $4\sqrt{2\alpha}=\frac\alpha2$ gives $\sqrt\alpha=8\sqrt2$ and $\alph
       kind: "practice",
       slug: "2020-chmmc-individual-13",
       answer: "-8",
-      hints: [String.raw`Name the three gaps $a-b$, $b-c$, $c-d$. What is $d-a$ in terms of them, and which configuration of the gaps makes the left side smallest for a given total?`],
+      hints: [String.raw`The left side sees only differences. How many of them are independent, and what do they add to?`],
       solution: String.raw`__Gaps.__ Let $p=a-b$, $q=b-c$, $u=c-d$, all at least $0$, and $S=p+q+u=a-d$. With $e_2=pq+qu+up$ and $e_3=pqu$, the identities $p^3+q^3+u^3=S^3-3Se_2+3e_3$ and $12S^2-12\left(p^2+q^2+u^2\right)=24e_2$ turn the left side into
 $$L=3S^3-(3S-24)e_2+(3+2020S)e_3.$$
 We want the largest $S$ for which $L=1536$ is possible.
@@ -806,7 +806,7 @@ $$xyz=\frac{\left(\frac{20\sqrt3}3\right)^3}{280}=\boxed{\frac{200\sqrt3}{63}}.$
       kind: "practice",
       slug: "2013-hmmt-february-algebra-5",
       answer: "1+sqrt(5)",
-      hints: [String.raw`The number $-1$ is $i^2$. How is $g(-1)$ related to the values of $f$ at $i$ and $-i$?`],
+      hints: [String.raw`The roots of $g$ are squares. Of which numbers is $-1$ the square?`],
       solution: String.raw`__Evaluate at $i$.__ $g(-1)=\prod\left(-1-r^2\right)=-\prod(i-r)(-i-r)$. Since $f(x)=\prod(x-r)$, this is $-f(i)f(-i)$, and $f(-i)$ is the conjugate of $f(i)$ because $a$ and $b$ are real. With $f(i)=-i-a+bi-1=-(a+1)+(b-1)i$,
 $$g(-1)=-\left[(a+1)^2+(b-1)^2\right]=-5.$$
 
@@ -841,7 +841,7 @@ __The value at $14$.__ For $51\le m\le61$, $g(14)=\max(m,197-m)=197-m$, which is
       kind: "practice",
       slug: "2017-cmimc-algebra-8",
       answer: "286",
-      hints: [String.raw`Which quadratic in $k$ is $0$ at $k=5$ and $k=6$, and what is its sign at every other integer?`, String.raw`For the maximum, which quadratic is $0$ at $k=1$ and $k=10$?`],
+      hints: [String.raw`The averages are fixed. Near which values of $k$ should the weight sit to make the sum of $k^2a_k$ small?`, String.raw`Which quadratic in $k$ is $0$ at exactly those values, and what is its sign at the other integers?`],
       solution: String.raw`__A supporting quadratic for the minimum.__ The quadratic $(k-5)(k-6)$ is at least $0$ at every integer $k$. Since $(k-5)(k-6)=k^2-11k+30$,
 $$\begin{aligned}&\sum k^2a_k\\&\quad=\sum(k-5)(k-6)a_k+11\cdot80-30\cdot15\\&\quad\ge430,\end{aligned}$$
 with equality when every $a_k$ with $k\ne5,6$ is $0$: $a_5+a_6=15$ and $5a_5+6a_6=80$ give $a_5=10$, $a_6=5$. So $m=430$.
@@ -854,7 +854,7 @@ with equality only if all the weight is at $k=1$ and $k=10$. That needs $a_1+a_{
       kind: "practice",
       slug: "1999-hmmt-february-advanced-topics-10",
       answer: "4/9",
-      hints: [String.raw`What do the three quantities add to?`, String.raw`Write them in terms of $x+y$ and $xy$. Which condition on these two numbers says that $x$ and $y$ are real?`],
+      hints: [String.raw`What do the three quantities add to?`, String.raw`All three depend only on $x+y$ and $xy$. Which condition on that pair have you not used yet?`],
       solution: String.raw`__The sum.__ With $s=x+y$ and $p=xy$, the three quantities are $p$, $1-s+p$ and $s-2p$, and they add to $1$. So the largest is at least $\frac13$, but equality would need $s=1$ and $p=\frac13$, and then $s^2<4p$: no real $x$, $y$.
 
 __The bound.__ Suppose all three are less than $\frac49$. Then $s<\frac49+2p$ and $s>\frac59+p$, so $p>\frac19$. Real $x$ and $y$ need $s^2\ge4p$, so $\left(\frac49+2p\right)^2>4p$, that is $81p^2-45p+4>0$, or $(9p-1)(9p-4)>0$. With $p>\frac19$ this gives $p>\frac49$, contradicting $p<\frac49$. So the largest quantity is at least $\frac49$.
