@@ -183,7 +183,7 @@ Take $m=n=\tfrac a2$ in the {{ref:thm-stewart}}: $\tfrac a2\left(b^2+c^2\right)=
 
 {{item:ex-lehigh05}}
 
-Stewart's theorem pairs naturally with the angle bisector theorem (G1.6.2), which gives $m$ and $n$ for a bisector, and with power of a point, which gives $mn$ when the cevian is extended to a circle.
+Stewart's theorem pairs naturally with the angle bisector theorem (G1.3.4), which gives $m$ and $n$ for a bisector, and with power of a point, which gives $mn$ when the cevian is extended to a circle.
 
 ### Practice
 

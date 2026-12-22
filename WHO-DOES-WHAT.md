@@ -17,6 +17,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
+| Claude | Number Theory II, full review of N2.1 to N2.9 (owner, 2026-12-22), after the final audit of the Volume I plans (done, [findings](curriculum/FLOW-REVIEW.md#cr-17--final-audit-of-volume-i-before-it-is-written-2026-12-22)) | `claude/kind-darwin-0pdd21` | 2026-12-22 | In progress |
 | Claude | App interface requests from the owner: buttons, the textbook chapter sidebar, Reset textbook | `claude/channel-1` | 2026-12-12 | Taken up as the owner asks; nothing open. The latest merged in PR #586. |
 
 **Not started:** Volume I (Geometry I, Algebra I, Number Theory I, Combinatorics & Probability I). Nobody is working on it; each book will be its own task, in the order G1, A1, N1, C1, once the owner starts them (owner, 2026-12-20). The four third volumes are written and wait for the owner's review.
