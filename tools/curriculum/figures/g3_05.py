@@ -249,10 +249,10 @@ draw('alt','A cyclic hexagon with sides $3,5,3,5,3,5$','Triangle $ACE$ is equila
 Rc=sqrt(21)/3; a1=2*math.degrees(math.asin(1/(2*Rc)))
 pts=[]; th=90
 for k in range(6):
-    pts.append(mul(deg(th),Rc)); th+= a1 if k%2==0 else 120-a1
-P6c=dict(zip(names,pts)); assert close(dist(P6c['B'],P6c['C']),2)
-draw('chord','A cyclic hexagon with sides $1,2,1,2,1,2$','The sides alternate $AB=1$, $BC=2$ around the circle.',
-     P6c,'ABCDEFA','','','',circles=[((0,0),Rc,'aux')])
+    pts.append(mul(deg(th),Rc)); th+= a1 if k<3 else 120-a1
+P6c=dict(zip(names,pts)); assert close(dist(P6c['C'],P6c['D']),1) and close(dist(P6c['D'],P6c['E']),2) and close(dist(P6c['F'],P6c['A']),2)
+draw('chord','A cyclic hexagon with sides $1,1,1,2,2,2$','$AB=BC=CD=1$ and $DE=EF=FA=2$. The angle at $D$, between a side $1$ and a side $2$, is $120^\\circ$.',
+     P6c,'ABCDEFA','CE','','',circles=[((0,0),Rc,'aux')])
 # p-turns: lengths 1..6, left turns of 60
 tp=walk((0,0),[(k,60*(k-1)) for k in range(1,7)])
 assert close(dist(tp[0],tp[6]),6)

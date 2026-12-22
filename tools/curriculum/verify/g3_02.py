@@ -77,7 +77,8 @@ for wts in [(F(1,3),F(1,3),F(1,3)),(F(2,7),F(6,7),F(-1,7)),(F(-14,14),F(15,14),F
 V["c-in"]=F(15,15+13+12)
 Rr=[t for t in solve(x*(x-6)-25,x) if t>0][0]
 assert Rr==3+sqrt(34)
-V["c-equal"]="B"
+V["c-equal"]="C"   # R(R-2r) = 40, 0, -20
+assert [10*(10-2*r) for r in (3,5,6)]==[40,0,-20]
 I=(14*A+15*B+13*C)/42
 Ia=(-14*A+15*B+13*C)/14
 assert Ia[1]==-12 and sq(Ia-O)==F(16705,64) and sq(I-O)==F(65,64)
@@ -89,7 +90,7 @@ V["p-reflection"]=sq(8*Matrix([sqrt(3)/2,F(1,2)])-10*Matrix([sqrt(3)/2,F(-1,2)])
 # G3.2.3
 R=sqrt(R2)
 H=A+B+C-2*O
-V["c-half"]=F(1,2)
+V["c-half"]="C"
 def pedal(Pt,A,B,C):
     return sarea(foot(Pt,B,C),foot(Pt,C,A),foot(Pt,A,B))
 O2=O

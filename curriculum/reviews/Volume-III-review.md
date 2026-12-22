@@ -1,6 +1,6 @@
 # Volume III: review of the four books together (2026-12-22)
 
-One pass over Geometry III, Algebra III, Number Theory III and Combinatorics & Probability III, against AUTHORING-STANDARD §15.4 (cross-references, arc, one home per fact, one notation, order of difficulty) and §15.5 (figures, headings, pages at phone width). Each chapter already had its own read-through ([A3](A3-review.md), [N3.1 to N3.6](N3.1-6-review.md), [N3.7 to N3.9](N3.7-9-review.md), [G3](../G3-AUDIT.md), and C3 in its own batch); this pass looks at what only shows across chapters. No archive key changed.
+One pass over Geometry III, Algebra III, Number Theory III and Combinatorics & Probability III, against AUTHORING-STANDARD §15.4 (cross-references, arc, one home per fact, one notation, order of difficulty) and §15.5 (figures, headings, pages at phone width). Each chapter already had its own review ([A3](A3-review.md), [N3.1 to N3.6](N3.1-6-review.md), [N3.7 to N3.9](N3.7-9-review.md), [G3](G3-review.md), whose read for teaching came after this pass, and C3 in its own batch); this pass looks at what only shows across chapters. No archive key changed.
 
 ## Found and fixed
 

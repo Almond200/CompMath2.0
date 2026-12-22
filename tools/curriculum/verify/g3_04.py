@@ -56,7 +56,7 @@ assert f(E)==P(-1,F(11,2))
 assert f(reflect_line(E,A,B))==P(5,F(5,2))
 assert det(B-A,E-A)>0 and det(D-C,f(E)-C)>0 and det(D-C,P(5,F(5,2))-C)<0
 V["c-prop"]="B"
-V["c-reverse"]="A"
+V["c-reverse"]=(180-50)%360
 V["p-turn"]=(70+180)%360
 f=direct(P(1,1),P(3,2),P(0,0),P(-1,3)); img=f(P(2,4))
 assert img==P(-4,2)
@@ -182,7 +182,7 @@ glide=lambda X: P(X[0]+2,-X[1])
 assert glide(glide(P(0,1)))==P(4,1)
 hs=lambda X: P(2*X[0]+1,3-2*X[1])
 assert hs(P(-1,1))==P(-1,1) and hs(hs(P(0,0)))==P(-1,1)+4*(P(0,0)-P(-1,1))
-V["c-scaled"]="B"
+V["c-scaled"]=2*3**2-2
 # 2021 Fall AMC 10B 17
 Pq=P(-1,4); Pp=reflect_line(Pq,P(0,0),P(1,5))
 m_dir=None
@@ -232,7 +232,7 @@ assert det(D-C,Fi-C)<0 and Fi==P(3,1)
 V["p-side"]=Fi[0]
 
 # ---------- G3.4.6 ----------
-V["c-contact"]="B"
+V["c-contact"]="A"
 # 2021 HMMT February Geometry 5
 Ap=P(0,0); half=sqrt(21**2-10**2)
 Ee,Ff=P(-10,-half),P(10,-half)
@@ -360,7 +360,7 @@ q=P(0,0)
 for _ in range(3): q=hs(q)
 assert q==P(7,9)
 V["r-scaled"]=q[0]+q[1]
-V["r-reverse"]=(30+180)%360
+_A,_B=0j,1+0j; _C=_B+2*complex(-0.5,3**0.5/2)*(_B-_A); assert abs(abs(_C-_A)-3**0.5)<1e-12; V["r-reverse"]=sqrt(3)
 H1=P(-3,0); assert H1+3*(P(0,0)-H1)==P(6,0)
 H2=P(F(3,2),0); assert H2-3*(P(0,0)-H2)==P(6,0)
 V["r-homs"]=dist(H1,H2)

@@ -70,7 +70,7 @@ V["c-center"] = "C"
 cp, rp = inv_circle(3 + 4j, 1.0, 4); assert abs(rp - 1 / 6) < 1e-12 and abs(abs(cp) - 5 / 6) < 1e-12
 assert all(on_circle(inv(z, 4), cp, rp) for z in sample(3 + 4j, 1.0))
 V["p-circimg"] = F(1, 6)
-V["c-side"] = "B"
+V["c-side"] = "A"; assert abs(inv(1 + np.exp(1j * 0.9)).real - 0.5) < 1e-12 and inv(1.2 + 0.3j).real > 0.5
 for c, r in ((1 + 0j, 3.0), (-2 + 1j, 4.0)):          # O inside: interior goes to exterior
     cp, rp = inv_circle(c, r, 16)
     for z in (c, c + 0.5 * r, c - 0.3j * r): assert abs(inv(z, 16) - cp) > rp
@@ -128,7 +128,7 @@ for n in range(4):
     assert abs(r - 1 / (n * n + 2)) < 1e-12
     if n: cprev, rprev = chain(n - 1, 1, 0.5); assert abs(abs(c - cprev) - (r + rprev)) < 1e-12
 L["2018-mmaths-individual-12"] = None
-V["c-back"] = "A"
+V["c-back"] = "C"; assert [n for n in range(-9, 10) if n * n + 2 == 11] == [-3, 3]
 V["c-par"] = "B"                      # internally tangent at O: both diameters point the same way, lines on one side
 # p-pappus: R=3, rho=1, r_n = 6/(4n^2+3); n=2
 c, r = chain(2, 3, 1); assert abs(r - 6 / 19) < 1e-12 and abs(abs(c - 3) - (3 - r)) < 1e-12 and abs(abs(c - 1) - (1 + r)) < 1e-12
@@ -153,7 +153,7 @@ def desc(k1, k2, k3):
     root = sp.sqrt(k1 * k2 + k2 * k3 + k3 * k1); return [simplify(k1 + k2 + k3 + 2 * root), simplify(k1 + k2 + k3 - 2 * root)]
 # 2025 AMC 10A 22: radii 1, 2, 3
 kk = desc(1, F(1, 2), F(1, 3)); assert kk == [F(23, 6), F(-1, 6)]; L["2025-amc-10a-22"] = ("B", F(6, 23))
-V["r-outer"] = 6
+V["r-outer"] = -1 / (F(1, 3) + F(1, 3) + F(1, 2) - 2 * sqrt(F(1, 9) + F(1, 6) + F(1, 6))); assert V["r-outer"] == 6
 # 2024 AMC 10B 21: pipes of radii 1 and 1/4 on a floor (curvature 0)
 kk = desc(1, 4, 0); assert sorted(kk) == [1, 9]; L["2024-amc-10b-21"] = ("C", F(10, 9))
 # 2016 Duke: 7, 7, 18, r
@@ -178,7 +178,7 @@ V["r-ahsme65"] = "B"; assert round(2 * 3 / 7, 2) == 0.86
 # three unit circles: inner circle
 kk = desc(1, 1, 1); V["r-unit3"] = 1 / kk[0]
 assert simplify(V["r-unit3"] - (2 * sqrt(3) - 3) / 3) == 0
-V["c-two"] = "C"
+V["c-two"] = "B"; assert 1 + 1 + 4 - 2 * math.sqrt(1 + 4 + 4) == 0
 
 # ---------- §4 ----------
 # self-map: power p > 0 swaps the secant points
@@ -186,7 +186,7 @@ c, r = 5 + 2j, 2.0; pw = abs(c) ** 2 - r * r
 cp, rp = inv_circle(c, r, pw); assert abs(cp - c) < 1e-12 and abs(rp - r) < 1e-12
 V["p-swap"] = 9                        # tangent 6: AB*AC = 36, AB = 4
 V["p-negpow"] = 8                      # radius 5, O at distance 3: power -16; 2 -> 8
-V["c-neg"] = "A"
+V["c-neg"] = "D"; cp, rp = inv_circle(3 + 0j, 5.0, 16); assert abs(cp + 3) < 1e-12 and abs(rp - 5) < 1e-12
 cp, rp = inv_circle(10 + 0j, 6.0, 16); assert abs(cp - 2.5) < 1e-12 and abs(rp - 1.5) < 1e-12; V["c-hom"] = "D"
 # homothety picture: inversion of P equals the homothety image of the second point on line OP
 for t in (0.4, 1.3, 2.9):
@@ -275,7 +275,7 @@ c, r = ret(4, 1); assert abs(r - 48 / 25) < 1e-12 and abs(c - complex(16 / 5, 48
 c, r = ret(3, 1); assert abs(r - 1.5) < 1e-12 and abs(c.imag - r) < 1e-12; V["p-ret1"] = F(3, 2)
 c2_, r2_ = ret(4, 1, 2); assert abs(r2_ - 48 / 97) < 1e-12 and abs(abs(c2_ - c) * 0 + abs(c2_ - ret(4, 1)[0]) - (r2_ + 48 / 25)) < 1e-9
 V["p-ret2"] = F(48, 97)
-V["c-admit"] = "B"
+V["c-admit"] = "C"
 
 # ---------- review ----------
 V["r-dist"] = F(225 * 7, 15)

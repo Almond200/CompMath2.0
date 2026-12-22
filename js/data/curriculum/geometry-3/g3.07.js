@@ -589,10 +589,10 @@ So $A$ is the midpoint of $FB$: the point $F$ is on line $AB$ beyond $A$, with $
     },
     "c-shear": {
       kind: "checkpoint",
-      answer: "C",
-      q: String.raw`An affine map is applied to a right triangle. Which of these need not hold for the image?`,
-      choices: [String.raw`The midpoint of the hypotenuse goes to the midpoint of a side.`, String.raw`The medians of the image meet at the image of the centroid.`, String.raw`The image has a right angle at the image of the right-angle vertex.`, String.raw`The ratio of the areas of two pieces of the triangle is unchanged.`],
-      solution: String.raw`The right angle. The shear in {{ref:fig:shear}} turns two perpendicular directions into directions with dot product $1$. Midpoints, centroids and area ratios are all defined by affine combinations or determinant ratios, which every affine map keeps.`
+      answer: "D",
+      q: String.raw`An affine map is applied to a square. Which of these can be the image?`,
+      choices: [String.raw`A trapezoid with only one pair of parallel sides`, String.raw`A triangle`, String.raw`A kite that is not a rhombus`, String.raw`A parallelogram with a $40^\circ$ angle`],
+      solution: String.raw`The parallelogram. An affine map keeps parallel lines parallel, so the image of a square always has two pairs of parallel sides, which rules out the other three. The right angles need not survive, as the shear in {{ref:fig:shear}} shows, and any angle strictly between $0^\circ$ and $180^\circ$ is possible.`
     },
     "p-ahsme67": {
       kind: "practice",
@@ -861,10 +861,10 @@ To see the shape, find where the curve meets the line at infinity $x+y+z=0$. Sub
     },
     "c-zeros": {
       kind: "checkpoint",
-      answer: "C",
-      q: String.raw`The curve $2yz=x(y+z)$ in the last example passes through the vertex $A$. Is $A$ in the locus?`,
-      choices: [String.raw`Yes, because its weights satisfy the equation.`, String.raw`Yes, because its isotomic conjugate is $G$.`, String.raw`No. Clearing denominators added it, and $A$ has no isotomic conjugate.`, String.raw`Only when the triangle is equilateral.`],
-      solution: String.raw`No. The condition was written with $\tfrac1x$, $\tfrac1y$, $\tfrac1z$, which are undefined at $A=(1:0:0)$. Multiplying by $xyz$ made the equation hold there, but the original condition does not.`
+      answer: "B",
+      q: String.raw`The isotomic conjugate of $P=(x:y:z)$ is to lie on the median from $A$, so $\tfrac1y=\tfrac1z$. Multiplying by $xyz$ gives $x(y-z)=0$. Which whole line of points did this multiplication add?`,
+      choices: [String.raw`The median from $A$`, String.raw`Line $BC$`, String.raw`Line $CA$`, String.raw`None`],
+      solution: String.raw`Line $BC$, which is $x=0$. Points on a side line have a zero weight, so they have no isotomic conjugate, and the condition says nothing about them. On the other factor, $y=z$, the vertex $A$ and the midpoint of $BC$ must be left out for the same reason. The locus is the median from $A$ without those two points.`
     },
     "e-bmt24": {
       kind: "example",
@@ -898,10 +898,10 @@ The ratio $DE/EF$ compares lengths in two directions, and it changes. In an equi
     },
     "c-stretch": {
       kind: "checkpoint",
-      answer: "B",
-      q: String.raw`In the last example, which quantity is unchanged by every affine map?`,
-      choices: [String.raw`The ratio $DE/EF$.`, String.raw`The ratio $BD/DC$.`, String.raw`The angle $EDF$.`, String.raw`The area $[DEF]$ itself.`],
-      solution: String.raw`$BD/DC$, a ratio of two lengths along one line. A single area is multiplied by the determinant of the map, and lengths in different directions, and so angles, are stretched by different factors.`
+      answer: "C",
+      q: String.raw`An affine map takes a triangle of area $6$ to a triangle of area $15$. What does it do to a pentagon of area $4$?`,
+      choices: [String.raw`The image has area $13$.`, String.raw`The image has area $4$.`, String.raw`The image has area $10$.`, String.raw`It depends on where the pentagon is.`],
+      solution: String.raw`The image has area $10$. The map multiplies every area by the same number, the size of its determinant, and the triangle shows that this number is $\tfrac{15}6=\tfrac52$. The shape and the position of the pentagon do not matter.`
     },
     "p-locus2": {
       kind: "practice",
@@ -909,7 +909,7 @@ The ratio $DE/EF$ compares lengths in two directions, and it changes. In an equi
       answer: "9/49",
       solution: String.raw`The median from $A$ is $v=w$. With $(u:v:w)=(\tfrac{a^2}x:\tfrac{b^2}y:\tfrac{c^2}z)$, the condition is $\tfrac{b^2}y=\tfrac{c^2}z$, that is, $y:z=b^2:c^2$. This is the line through $A$ and $D=(0:b^2:c^2)$, the symmedian ({{ref:fig:locus2}}). The weight of $B$ is proportional to $DC$, so
 $$\frac{BD}{DC}=\frac{c^2}{b^2}=\boxed{\frac9{49}}.$$
-The points $A$ and $D$ themselves are excluded, since they have zero weights.
+The points $A$ and $D$ themselves are excluded, since they have zero weights. So is the second point where the line meets the circumcircle, whose isogonal conjugate is at infinity.
 
 {{fig:locus2}}`
     },
@@ -921,7 +921,7 @@ The points $A$ and $D$ themselves are excluded, since they have zero weights.
 
 The image triangle is inscribed in the circle and has its centroid at the center $O$. Then each median passes through $O$, which is equidistant from the endpoints of each side, so each median is perpendicular to its side. A triangle in which every median is an altitude is equilateral. Its area is $\tfrac{3\sqrt3}4\cdot9=\tfrac{27\sqrt3}4$.
 
-So every such triangle on the ellipse has area $\tfrac23\cdot\tfrac{27\sqrt3}4=\boxed{\tfrac{9\sqrt3}2}$ ({{ref:fig:ellipse}}).
+So every such triangle on the ellipse has area $\tfrac23\cdot\tfrac{27\sqrt3}4=\boxed{\tfrac{9\sqrt3}2}$ ({{ref:fig:ellipse}}). This is the largest area that a triangle in the ellipse can have (G3.6.1): the triangles of largest area are exactly the ones centered at the center.
 
 {{fig:ellipse}}`
     },
@@ -964,11 +964,10 @@ Both give $AI=\sqrt{65}$. The weighted route gives the general formula at no ext
     },
     "p-unlabeled": {
       kind: "practice",
-      problem: String.raw`In triangle $ABC$, $AB=5$, $AC=7$ and $BC=8$. Each median is reflected in the bisector of the angle at its vertex, and the three new lines meet at $K$. Line $AK$ meets $BC$ at $D$. Find $BD$.`,
-      answer: "100/37",
-      solution: String.raw`The medians meet at the centroid $(1:1:1)$, so the reflected lines meet at its isogonal conjugate $K=(a^2:b^2:c^2)=(64:49:25)$. Then $D=(0:49:25)$, and the weight of $B$ is proportional to $DC$, so $BD:DC=25:49$ and
-$$BD=8\cdot\frac{25}{74}=\boxed{\frac{100}{37}}.$$
-({{ref:fig:unlabeled}})
+      answer: "37/32",
+      problem: String.raw`In triangle $ABC$, $AB=5$, $AC=7$ and $BC=8$. Each median is reflected in the bisector of the angle at its vertex, and the three new lines meet at $K$. Line $AK$ meets $BC$ at $D$. Find $AK/KD$.`,
+      solution: String.raw`The medians meet at the centroid $(1:1:1)$, so the reflected lines meet at its isogonal conjugate $K=(a^2:b^2:c^2)=(64:49:25)$ ({{ref:fig:unlabeled}}). On line $AD$, $K$ balances the weight $64$ at $A$ and the combined weight $49+25=74$ at $D=(0:49:25)$, so
+$$\frac{AK}{KD}=\frac{74}{64}=\boxed{\frac{37}{32}}.$$
 
 {{fig:unlabeled}}`
     },

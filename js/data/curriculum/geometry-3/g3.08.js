@@ -422,10 +422,10 @@ G3.9 uses inversion, which turns circles through a point into lines, for configu
     },
     "c-zero": {
       kind: "checkpoint",
-      answer: "C",
-      q: String.raw`To test whether $AB\perp CD$, a student computes $\dfrac{d-c}{b-a}$ and gets $0$. What follows?`,
-      choices: [String.raw`$AB\perp CD$, because $0$ is purely imaginary.`, String.raw`$AB\parallel CD$, because $0$ is real.`, String.raw`$C=D$, so there is no line $CD$ and the test says nothing.`, String.raw`$A=B$.`],
-      solution: String.raw`The quotient is $0$ exactly when $d=c$. Then $CD$ is not a line, and {{ref:tests}} does not apply. The number $0$ passes both the real and the purely imaginary test, which is why the tests require nonzero displacements.`
+      answer: "B",
+      q: String.raw`Four points satisfy $\dfrac{d-c}{b-a}=-2$. What follows?`,
+      choices: [String.raw`$AB\perp CD$ and $CD=2AB$`, String.raw`$CD=2AB$, and the lines $AB$ and $CD$ are parallel or equal, with $\overrightarrow{AB}$ and $\overrightarrow{CD}$ opposite`, String.raw`$CD=2AB$, and $\overrightarrow{AB}$ and $\overrightarrow{CD}$ have the same direction`, String.raw`$AB=2CD$ and the lines $AB$ and $CD$ are parallel or equal`],
+      solution: String.raw`The quotient is real, so by {{ref:tests}} the lines are parallel or equal. Its absolute value $2$ is $\tfrac{CD}{AB}$, and its argument $180^\circ$ is the turn from $\overrightarrow{AB}$ to $\overrightarrow{CD}$, so the arrows are opposite. A single number carries the ratio of the lengths, the angle and the sense.`
     },
     "c-origin": {
       kind: "checkpoint",
@@ -563,12 +563,12 @@ and the quotient is $3-2i$. The first crossing is inside the circle and the seco
     },
     "c-par": {
       kind: "checkpoint",
-      answer: "B",
-      q: String.raw`Points $a$, $b$, $c$, $d$ on the unit circle satisfy $a\ne b$, $c\ne d$ and $ab=cd$. What can you conclude about lines $AB$ and $CD$?`,
-      choices: [String.raw`They meet at $0$.`, String.raw`They are parallel or equal.`, String.raw`They are perpendicular.`, String.raw`They meet on the circle.`],
-      solution: String.raw`They are parallel or equal. The conjugate of $(b-a)/(d-c)$ is
-$$\frac{1/b-1/a}{1/d-1/c}=\frac{(a-b)\,cd}{(c-d)\,ab},$$
-which equals $(b-a)/(d-c)$ when $ab=cd$. So the quotient is real, and {{ref:tests}} gives parallel or equal lines. This is the zero determinant in {{ref:meet}}.`
+      answer: "D",
+      q: String.raw`$a$, $b$, $c$ are points of the unit circle. The chord through $C$ parallel to $AB$ meets the circle again at $D$. What is $d$?`,
+      choices: [String.raw`$-\dfrac{ab}c$`, String.raw`$\dfrac c{ab}$`, String.raw`$abc$`, String.raw`$\dfrac{ab}c$`],
+      solution: String.raw`$d=\tfrac{ab}c$. The conjugate of $\tfrac{b-a}{d-c}$ is
+$$\frac{1/b-1/a}{1/d-1/c}=\frac{b-a}{d-c}\cdot\frac{cd}{ab},$$
+so the quotient is real exactly when $ab=cd$, and then {{ref:tests}} gives parallel lines. The value $-\tfrac{ab}c$ is the other end of the chord through $C$ perpendicular to $AB$.`
     },
     "e-aime17": {
       kind: "example",
@@ -627,9 +627,9 @@ and the region has area $1600-400-200\pi=1200-200\pi\approx571.7$. The nearest i
     "c-off": {
       kind: "checkpoint",
       answer: "A",
-      q: String.raw`Points $a$ and $b$ are on the unit circle. What is the reflection of the center $0$ in line $AB$?`,
-      choices: [String.raw`$a+b$`, String.raw`$\tfrac12(a+b)$`, String.raw`$ab$`, String.raw`$-ab$`],
-      solution: String.raw`$a+b$. Put $z=0$ in {{ref:reflect}}: $a+b-ab\cdot\bar0=a+b$. The midpoint $\tfrac12(a+b)$ is the foot of the perpendicular from $0$, which is the midpoint of the chord. Writing $\bar0$ as $1/0$ would be meaningless, which is the reason to use $\bar z$ and not $1/z$.`
+      q: String.raw`Points $a$ and $b$ are on the unit circle, with $b\ne-a$. What is the foot of the perpendicular from $-a$ to line $AB$?`,
+      choices: [String.raw`$b$`, String.raw`$a$`, String.raw`$\tfrac12(a+b)$`, String.raw`$\tfrac12(b-a)$`],
+      solution: String.raw`The foot is halfway between a point and its reflection. For $z=-a$, {{ref:reflect}} gives the reflection $a+b-ab\,\overline{(-a)}=a+b+b=a+2b$, so the foot is $\tfrac12(-a+a+2b)=b$. This is Thales' theorem: $-a$ is the other end of the diameter through $A$, so the angle at $B$ is a right angle.`
     },
     "e-cmimc16": {
       kind: "example",
@@ -753,10 +753,10 @@ To choose, compute $\frac{c_1-a}{b-a}=\frac{2i}{2+2i}=\frac{1+i}2$, with positiv
     },
     "c-compose": {
       kind: "checkpoint",
-      answer: "B",
-      q: String.raw`Reflect in the real axis, $z\mapsto\bar z$, and then in the line through $0$ at $30^\circ$, $z\mapsto e^{i\pi/3}\bar z$. What is the composite map?`,
-      choices: [String.raw`A rotation by $30^\circ$ about $0$`, String.raw`A rotation by $60^\circ$ about $0$`, String.raw`A reflection`, String.raw`A translation`],
-      solution: String.raw`The composite is $z\mapsto e^{i\pi/3}\,\overline{\bar z}=e^{i\pi/3}z$, a rotation by $60^\circ$ about $0$. Two indirect maps compose to a direct one, and reflections in lines meeting at $30^\circ$ give a turn through twice that angle.`
+      answer: "C",
+      q: String.raw`The map $z\mapsto e^{i\pi/3}\bar z$ reflects in the line through $0$ at $30^\circ$. Apply it first, and then reflect in the real axis. What is the composite map?`,
+      choices: [String.raw`A rotation by $60^\circ$ counterclockwise about $0$`, String.raw`A reflection in the line at $-30^\circ$`, String.raw`A rotation by $60^\circ$ clockwise about $0$`, String.raw`A rotation by $30^\circ$ clockwise about $0$`],
+      solution: String.raw`The composite is $z\mapsto\overline{e^{i\pi/3}\bar z}=e^{-i\pi/3}z$, a rotation by $60^\circ$ clockwise. The turn is twice the angle from the first mirror, at $30^\circ$, to the second, at $0^\circ$. In the opposite order the turn would be $60^\circ$ counterclockwise.`
     },
     "e-amc25": {
       kind: "example",
@@ -934,10 +934,10 @@ The center origin would have left $p$ on a line not through $0$, with a linear t
     },
     "c-route": {
       kind: "checkpoint",
-      answer: "C",
-      q: String.raw`A circle with center $O$ has a chord $AB$, and $P$ moves on the circle. Which target and origin go together best?`,
-      choices: [String.raw`For $PA^2+PB^2$, the midpoint of $AB$.`, String.raw`For $PA\cdot PB$ with $P$ on line $AB$, the center $O$.`, String.raw`For $PA^2+PB^2$, the center $O$.`, String.raw`For either target, the vertex $A$.`],
-      solution: String.raw`For $PA^2+PB^2$ with $P$ on the circle, use the center: $|p|$, $|a|$, $|b|$ are constant and one conjugate term remains. The product along line $AB$ wants the midpoint, as in {{ref:e-pairB}}, and the vertex $A$ helps neither.`
+      answer: "B",
+      q: String.raw`$A$ and $B$ are fixed, and $P$ moves in the plane so that $PA^2-PB^2=12$. Which origin gives the shortest equation for $p$?`,
+      choices: [String.raw`The point $A$`, String.raw`The midpoint of $AB$`, String.raw`The point $B$`, String.raw`All three give equations of the same length.`],
+      solution: String.raw`The midpoint. Put $b=m$ and $a=-m$. Then $PA^2-PB^2=|p+m|^2-|p-m|^2=4\operatorname{Re}(p\bar m)$, and the equation is $\operatorname{Re}(p\bar m)=3$, a line perpendicular to $AB$. With $A$ as origin it is $2\operatorname{Re}(p\bar b)-|b|^2=12$, which keeps an extra constant, and $B$ is no better.`
     },
     "p-diff": {
       kind: "practice",
@@ -1094,7 +1094,8 @@ $$n_c=\frac{b-\bar\omega a}{1-\bar\omega},$$
 and cyclically $n_a=\dfrac{c-\bar\omega b}{1-\bar\omega}$, $n_b=\dfrac{a-\bar\omega c}{1-\bar\omega}$. Then
 $$\begin{aligned}&(1-\bar\omega)(n_a+\omega n_b+\omega^2n_c)\\&=(c-\bar\omega b)+\omega(a-\bar\omega c)\\&\quad+\omega^2(b-\bar\omega a).\end{aligned}$$
 Using $\omega\bar\omega=1$ and $\omega^2=\bar\omega$, the right side is
-$$c-\bar\omega b+\omega a-c+\bar\omega b-\omega a=0.$$ A triangle $XYZ$ is equilateral exactly when $x+\omega y+\omega^2z=0$ in one of its two orientations, so $N_aN_bN_c$ is equilateral.
+$$c-\bar\omega b+\omega a-c+\bar\omega b-\omega a=0.$$
+A triangle $XYZ$ is equilateral exactly when $x+\omega y+\omega^2z=0$ in one of its two orientations, so $N_aN_bN_c$ is equilateral.
 
 For the side, $AN_b=\tfrac b{\sqrt3}$ and $AN_c=\tfrac c{\sqrt3}$, and angle $N_bAN_c$ is $A+60^\circ$. The law of cosines gives
 $$\begin{aligned}N_bN_c^2&=\frac{b^2+c^2}3-\frac{2bc}3\cos(A+60^\circ)\\&=\frac{a^2+b^2+c^2}6+\frac{2\sqrt3}3K,\end{aligned}$$

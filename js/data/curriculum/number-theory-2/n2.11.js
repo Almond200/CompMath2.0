@@ -33,7 +33,8 @@ N2.11.1 counts integers that satisfy several conditions at once. N2.11.2 builds 
 
 :::theorem thm-periodic | Counting in blocks | periodic counting
 Suppose a condition on an integer $n$ depends only on $n\bmod m$, and exactly $k$ of the residues modulo $m$ satisfy it. Then every $m$ consecutive integers contain exactly $k$ that satisfy it, and $1,2,\dots,N$ contain
-$$k\left\lfloor\frac Nm\right\rfloor+\#\{\,1\le n\le N\bmod m:\ n\text{ satisfies it}\,\}.$$
+$$k\left\lfloor\frac Nm\right\rfloor+k',$$
+where $k'$ is the number of $n$ from $1$ to $N\bmod m$ that satisfy it.
 If conditions modulo pairwise coprime $m_1,\dots,m_r$ are satisfied by $k_1,\dots,k_r$ residues, then together they are satisfied by $k_1k_2\cdots k_r$ residues modulo $m_1m_2\cdots m_r$.
 :::
 
@@ -82,7 +83,7 @@ When the conditions are not about exponents, the proof of minimality comes from 
 
 {{item:ex-amc23}}
 
-The last example asks for a least $n$ where the property must hold for every factorization. The construction is a single bad factorization; the minimality is a reason why every smaller $n$ has none.
+The last example asks for a least $n$ where the property must hold for every factorization. Here the two halves change places. Every smaller $n$ is ruled out by a single bad factorization, and the $n$ that is the answer needs a proof that it has none.
 
 {{item:ex-aime00}}
 
@@ -352,7 +353,7 @@ __The least $y$.__ $y(y+1)\ge x(x+1)$ and $y\ne x$, so $y>x$. For $x\ge20$, $x^2
       answer: "C",
       solution: String.raw`By lifting the exponent for $p=2$ and even $n$ (N2.5),
 $$\begin{aligned}v_2\!\left(3^{20}-1\right)&=v_2(3-1)+v_2(3+1)+v_2(20)-1\\&=1+2+2-1=4.\end{aligned}$$
-Directly: $3^{20}-1=(3^5-1)(3^5+1)(3^{10}+1)=242\cdot244\cdot59050$, with $1+2+1=4$ factors of $2$. So the answer is (c). The tempting $3$ uses the form for odd primes, $v_2(3-1)+v_2(20)=1+2$, which does not hold for $p=2$ and an even exponent: the factor $3+1$ brings two more $2$s. The $5$ comes from $v_2\left(3^2-1\right)+v_2(20)$, which counts the squaring twice; the correct version of that route is $v_2\left(3^2-1\right)+v_2(10)=3+1$.`
+Directly: $3^{20}-1=(3^5-1)(3^5+1)(3^{10}+1)=242\cdot244\cdot59050$, with $1+2+1=4$ factors of $2$. So the answer is $4$. The tempting $3$ uses the form for odd primes, $v_2(3-1)+v_2(20)=1+2$, which does not hold for $p=2$ and an even exponent: the factor $3+1$ brings two more $2$s. The $5$ comes from $v_2\left(3^2-1\right)+v_2(20)$, which counts the squaring twice; the correct version of that route is $v_2\left(3^2-1\right)+v_2(10)=3+1$.`
     },
     "ex-amc10": {
       kind: "example", slug: "2010-amc-10a-24",
@@ -407,7 +408,7 @@ That gives $6\cdot4\cdot1\cdot2=48$, choice (D).`
       kind: "practice", slug: "2023-aime-i-4",
       answer: "12", prompt: "Enter the number.",
       solution: String.raw`$13!=2^{10}3^55^27\cdot11\cdot13$. $\frac{13!}m$ is a square when each exponent of $m$ has the same parity as in $13!$, so the sum of all $m$ factors prime by prime:
-$$\begin{aligned}&(1+4+\dots+4^5)(3+27+243)(1+25)\cdot7\cdot11\cdot13\\&=1365\cdot273\cdot26\cdot7\cdot11\cdot13.\end{aligned}$$
+$$\begin{aligned}&(1+4+\dots+4^5)(3+27+243)\\&\quad\cdot(1+25)\cdot7\cdot11\cdot13\\&=1365\cdot273\cdot26\cdot7\cdot11\cdot13.\end{aligned}$$
 With $1365=3\cdot5\cdot7\cdot13$, $273=3\cdot7\cdot13$ and $26=2\cdot13$, this is $2\cdot3^2\cdot5\cdot7^3\cdot11\cdot13^4$, and $1+2+1+3+1+4=12$.`
     },
     "p-aime02": {
@@ -442,7 +443,7 @@ __By a congruence.__ $n^3\equiv1\pmod{16}$ with $n$ odd. Cubing permutes the $8$
 $$n^3-1=16k\left(256k^2+48k+3\right),$$
 so $p=k(256k^2+48k+3)$ forces $k=1$ and $p=307$.
 
-Both use that $p$ is prime; the first also uses that $n^2+n+1$ is odd, the second that $3$ is coprime to the order of the group of odd residues. They agree, and $307$ is prime ($17^2<307<19^2$, and none of $2,3,5,7,11,13,17$ divides it).`
+Both use that $p$ is prime; the first also uses that $n^2+n+1$ is odd, the second that $3$ is coprime to $8$, the number of odd residues modulo $16$. They agree, and $307$ is prime ($17^2<307<19^2$, and none of $2,3,5,7,11,13,17$ divides it).`
     },
     "ex-aime18": {
       kind: "example", slug: "2018-aime-ii-3",
@@ -481,7 +482,7 @@ Check (C) directly: it is odd; $2^{607}\equiv2\pmod3$, $\equiv2^3\equiv3\pmod5$ 
       kind: "practice", slug: "2005-amc-10b-24",
       answer: "E", prompt: "Enter the letter of your choice.",
       solution: String.raw`With $x=10a+b$ and $y=10b+a$,
-$$m^2=x^2-y^2=(x-y)(x+y)=99(a-b)(a+b).$$
+$$\begin{aligned}m^2&=x^2-y^2=(x-y)(x+y)\\&=99(a-b)(a+b).\end{aligned}$$
 So $11\mid(a-b)(a+b)$, and since $0<a-b\le8$, $a+b=11$. Then $m^2=9\cdot121\,(a-b)$, so $a-b$ is a square; it is odd because $a+b$ is, so $a-b=1$ ($a-b=9$ would need $a=10$). So $x=65$, $y=56$, $m=33$, and $x+y+m=154$, choice (E).`
     },
     "p-aime24": {

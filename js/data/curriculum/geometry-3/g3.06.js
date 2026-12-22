@@ -419,10 +419,10 @@ that is, $\tfrac{u^2}4+v^2=1$. The curve is an ellipse with semi-axes $2$ along 
     },
     "c-rotate": {
       kind: "checkpoint",
-      answer: "B",
-      q: String.raw`Without rotating, what kind of curve is $5x^2-6xy+5y^2=8$?`,
-      choices: [String.raw`A hyperbola, because $B$ is negative.`, String.raw`An ellipse, because $B^2-4AC=-64<0$.`, String.raw`A parabola, because $A=C$.`, String.raw`It cannot be decided without rotating.`],
-      solution: String.raw`An ellipse. By {{ref:rotate}}, $B^2-4AC=36-100=-64$ is the same in every rotated frame, and in the frame of the axes it is $-4A'C'$ with $A'=2$, $C'=8$ of the same sign. The sign of $B$ alone says nothing.`
+      answer: "A",
+      q: String.raw`Without rotating, what kind of curve is $x^2+4xy+y^2=3$?`,
+      choices: [String.raw`A hyperbola`, String.raw`An ellipse`, String.raw`A parabola`, String.raw`A circle, because $A=C$`],
+      solution: String.raw`A hyperbola, because $B^2-4AC=16-4=12>0$ ({{ref:rotate}}). The equal coefficients $A=C$ say only that the axes of the curve are at $45^\circ$ to the coordinate axes. In the turned frame the equation is $3x'^2-y'^2=3$.`
     },
     "e-aime88": {
       kind: "example",
@@ -454,10 +454,10 @@ In {{ref:fig:maxtri}} the vertex $C$ is at the top of the ellipse, and $A$ and $
     },
     "c-stretch": {
       kind: "checkpoint",
-      answer: "B",
-      q: String.raw`The stretch $(x,y)\mapsto(\tfrac x3,\tfrac y2)$ sends $\tfrac{x^2}9+\tfrac{y^2}4=1$ to the unit circle. Which of these does it keep?`,
-      choices: [String.raw`The length of a chord.`, String.raw`The ratio of the areas of two triangles.`, String.raw`The angle between two chords.`, String.raw`The foci of the ellipse.`],
-      solution: String.raw`The ratio of two areas, because every area is multiplied by the same factor $\tfrac16$. Lengths change by different factors in different directions, so lengths and angles are not kept. The foci $(\pm\sqrt5,0)$ go to $(\pm\tfrac{\sqrt5}3,0)$, which are not special points of the circle.`
+      answer: "D",
+      q: String.raw`Which question about the ellipse $\tfrac{x^2}9+\tfrac{y^2}4=1$ can be answered by stretching it to the unit circle and answering the same question there?`,
+      choices: [String.raw`The largest perimeter of an inscribed quadrilateral`, String.raw`The longest chord at $45^\circ$ to the $x$-axis`, String.raw`The largest angle at which a chord is seen from the center`, String.raw`The largest area of an inscribed quadrilateral`],
+      solution: String.raw`The area question. The stretch $(x,y)\mapsto(\tfrac x3,\tfrac y2)$ multiplies every area by $\tfrac16$, so the quadrilateral of largest area goes to the one of largest area. In the unit circle that is a square, area $2$, so the answer for the ellipse is $12$. Lengths are divided by different numbers in different directions, so perimeters, chords and angles don't carry over.`
     },
     "p-orient": {
       kind: "practice",
@@ -514,10 +514,10 @@ The region between the chord and the parabola is a parabolic segment whose ends 
     },
     "c-vertical": {
       kind: "checkpoint",
-      answer: "C",
-      q: String.raw`The line $x=3$ meets $y=x^2$ only at $(3,9)$. Is it tangent there?`,
-      choices: [String.raw`Yes, one common point means a double root.`, String.raw`Yes, because a vertical line has no slope to compare.`, String.raw`No. Substituting $x=3$ gives no quadratic, so the double-root test does not apply, and the line crosses the curve.`, String.raw`Only if the axes are drawn to the same scale.`],
-      solution: String.raw`No. A single common point is a double root only when the substitution gives a quadratic, and $x=3$ gives the linear equation $y=9$. Points of the line just to one side of $(3,9)$ are inside the parabola and points on the other side are outside, so the line crosses it.`
+      answer: "B",
+      q: String.raw`How many lines through $(3,9)$ meet the parabola $y=x^2$ at only one point?`,
+      choices: [String.raw`One`, String.raw`Two`, String.raw`Three`, String.raw`Infinitely many`],
+      solution: String.raw`Two. A line $y-9=m(x-3)$ gives $x^2-mx+3m-9=0$, with roots $3$ and $m-3$, and they are equal only for $m=6$, the tangent. The second line is the vertical one, $x=3$. Substituting it gives no quadratic at all, so the double-root test does not apply: it meets the parabola once and crosses it there.`
     },
     "e-smt22": {
       kind: "example",
@@ -583,25 +583,25 @@ so $x=1$ or $x=-\tfrac15$. The contacts are $P_1=(1,-1)$ and $P_2=\bigl(-\tfrac1
     "c-center": {
       kind: "checkpoint",
       answer: "C",
-      q: String.raw`What is the polar of the center $O$ of $x^2+y^2=r^2$?`,
-      choices: [String.raw`A line at distance $r$ from $O$.`, String.raw`The circle itself.`, String.raw`There is none: $0x+0y=r^2$ has no points.`, String.raw`Every line through $O$.`],
-      solution: String.raw`There is none. The polar of $(u,v)$ is at distance $\tfrac{r^2}{\sqrt{u^2+v^2}}$ from $O$, which grows without bound as the point approaches $O$, and for $O$ itself the equation has no solutions.`
+      q: String.raw`A point $P$ moves away from the center $O$ of a circle along a fixed ray. What does its polar do?`,
+      choices: [String.raw`It turns about a fixed point.`, String.raw`It moves away from $O$, staying perpendicular to the ray.`, String.raw`It moves toward $O$, staying perpendicular to the ray.`, String.raw`It stays where it is.`],
+      solution: String.raw`The polar is perpendicular to $OP$ at distance $\tfrac{r^2}{OP}$ from $O$. The direction of $OP$ is fixed and $OP$ grows, so the polar moves toward $O$ without turning. In the other direction, as $P$ approaches $O$ the polar moves off without bound, and $O$ itself has no polar.`
     },
     "c-inside": {
       kind: "checkpoint",
-      answer: "A",
-      q: String.raw`For $P=(1,1)$ and the circle $x^2+y^2=4$, what does the polar $x+y=4$ do?`,
-      choices: [String.raw`It misses the circle, and no tangent passes through $P$.`, String.raw`It is the chord of contact of the tangents from $P$.`, String.raw`It passes through $P$.`, String.raw`It is tangent to the circle.`],
-      solution: String.raw`It misses the circle. Its distance from $O$ is $\tfrac4{\sqrt2}=2\sqrt2>2$, because $P$ is inside ({{ref:fig:inside}}). A tangent through $P$ would have its contact on the polar, so there is none.
+      answer: "B",
+      q: String.raw`The line $x+y=4$ does not meet the circle $x^2+y^2=4$. Where is its pole?`,
+      choices: [String.raw`At $(4,4)$`, String.raw`At $(1,1)$`, String.raw`At $(2,2)$`, String.raw`It has none, since the line misses the circle.`],
+      solution: String.raw`The polar of $(u,v)$ is $ux+vy=4$, and this is $x+y=4$ for $(u,v)=(1,1)$, a point inside the circle ({{ref:fig:inside}}). A line that misses the circle has its pole inside; a line that cuts it has its pole outside. The point $(2,2)$ is the foot of the perpendicular from $O$ to the line, not the pole.
 
 {{fig:inside}}`
     },
     "c-tangent": {
       kind: "checkpoint",
       answer: "A",
-      q: String.raw`A point $P$ lies on the circle $x^2+y^2=r^2$. What is its polar?`,
-      choices: [String.raw`The tangent at $P$.`, String.raw`The diameter through $P$.`, String.raw`The line through $O$ perpendicular to $OP$.`, String.raw`It is not defined.`],
-      solution: String.raw`The tangent at $P$. For $P=(u,v)$ on the circle, $ux+vy=r^2$ is the tangent at $P$, the second case of {{ref:polar}}.`
+      q: String.raw`The polar of $P$ with respect to a circle passes through $P$ itself. Where is $P$?`,
+      choices: [String.raw`On the circle`, String.raw`At the center`, String.raw`Inside the circle but not at the center`, String.raw`Outside the circle`],
+      solution: String.raw`On the circle. If $P=(u,v)$ lies on $ux+vy=r^2$, then $u^2+v^2=r^2$. Its polar is then the tangent at $P$.`
     },
     "p-ellpolar": {
       kind: "practice",
@@ -637,10 +637,10 @@ Two points are exceptional. The point $t=0$ is joined to $O$ by the line $x=0$, 
     },
     "c-pole": {
       kind: "checkpoint",
-      answer: "A",
-      q: String.raw`In the projection of the last example, which point of the $x$-axis has no image on $x=1$?`,
-      choices: [String.raw`The origin, because the line through it and $O$ is parallel to $x=1$.`, String.raw`The point $t=1$, because its image is at height $0$.`, String.raw`The point $t=2$.`, String.raw`Every point has an image.`],
-      solution: String.raw`The origin. The line through $(0,0)$ and $O=(0,2)$ is $x=0$, parallel to $x=1$. In the formula $s=\tfrac{2t-2}t$ this is the zero of the denominator. The point $t=1$ has the image $(1,0)$, at height $0$.`
+      answer: "C",
+      q: String.raw`The points of the $x$-axis are projected from $O=(3,1)$ onto the line $y=x$. Which point has no image?`,
+      choices: [String.raw`$(0,0)$`, String.raw`$(3,0)$`, String.raw`$(2,0)$`, String.raw`Every point has an image.`],
+      solution: String.raw`The point $(2,0)$. The line from $(t,0)$ to $(3,1)$ has slope $\tfrac1{3-t}$, and it is parallel to $y=x$ when $t=2$. The origin is on both lines, so it is its own image, and the vertical line through $(3,0)$ meets $y=x$ at $(3,3)$.`
     },
     "e-harm": {
       kind: "example",
@@ -718,17 +718,17 @@ The count of lines and the count of parameters differ, and a question has to say
     },
     "c-family1": {
       kind: "checkpoint",
-      answer: "C",
-      q: String.raw`In the family $y=2t^2x-t^4$, $-1\le t\le1$, how many values of $t$ give a line through $(\tfrac12,\tfrac18)$?`,
-      choices: [String.raw`$2$`, String.raw`$3$`, String.raw`$4$`, String.raw`$0$`],
-      solution: String.raw`Four. The equation $a^2-a+\tfrac18=0$ has roots $a=\tfrac12\pm\tfrac1{2\sqrt2}$, about $0.15$ and $0.85$. Both lie in $(0,1)$, so there are two lines, and each comes from two parameters $t=\pm\sqrt a$.`
+      answer: "B",
+      q: String.raw`In the family $y=2t^2x-t^4$, $-1\le t\le1$, how many values of $t$ give a line through $(\tfrac14,0)$?`,
+      choices: [String.raw`$2$`, String.raw`$3$`, String.raw`$4$`, String.raw`$1$`],
+      solution: String.raw`Three. With $a=t^2$ the condition is $0=\tfrac a2-a^2$, so $a=0$ or $a=\tfrac12$, and both are in $[0,1]$. The value $a=\tfrac12$ comes from two parameters, $t=\pm\tfrac{\sqrt2}2$, but $a=0$ comes from $t=0$ alone.`
     },
     "c-family2": {
       kind: "checkpoint",
       answer: "A",
-      q: String.raw`In the same family, how many lines pass through $(\tfrac12,-1)$?`,
+      q: String.raw`In the same family, how many lines pass through $(-1,\tfrac12)$?`,
       choices: [String.raw`$0$`, String.raw`$1$`, String.raw`$2$`, String.raw`$4$`],
-      solution: String.raw`None. The equation $a^2-a-1=0$ has two real roots, $a=\tfrac{1\pm\sqrt5}2$, about $1.62$ and $-0.62$. Neither lies in $[0,1]$. A positive discriminant says that tangents to the whole parabola pass through the point, not that tangents to the arc do.`
+      solution: String.raw`None. With $a=t^2$ the condition is $a^2+2a+\tfrac12=0$, with roots $a=-1\pm\tfrac{\sqrt2}2$. Both are real, since two tangents to the whole parabola pass through the point, but both are negative, and $a=t^2$ must be in $[0,1]$.`
     },
     "p-count": {
       kind: "practice",
@@ -795,10 +795,10 @@ The other value works too: $5f-g=5(x-2)^2-(y+2)^2$ is a pair of lines through $(
     },
     "c-circles": {
       kind: "checkpoint",
-      answer: "B",
-      q: String.raw`Two circles $x^2+y^2+D_1x+E_1y+F_1=0$ and $x^2+y^2+D_2x+E_2y+F_2=0$ meet in two points. Which combination of the two equations finds them most directly?`,
-      choices: [String.raw`Their sum, which is another circle through the points.`, String.raw`Their difference, which is a line through the points.`, String.raw`Their product, which is a quartic through the points.`, String.raw`None: the points need a quartic equation.`],
-      solution: String.raw`The difference. It cancels $x^2+y^2$ and leaves the line $(D_1-D_2)x+(E_1-E_2)y+F_1-F_2=0$, the radical axis of G3.3.1. Substituting that line into either circle gives a quadratic for the two points.`
+      answer: "D",
+      q: String.raw`The curves $x^2+4y^2=20$ and $xy=4$ meet in four points. Which combination of the two equations is a pair of lines through those points?`,
+      choices: [String.raw`The first plus the second`, String.raw`The first minus the second`, String.raw`The first plus twice the second`, String.raw`The first plus four times the second`],
+      solution: String.raw`The first plus four times the second is $x^2+4xy+4y^2=36$, that is, $(x+2y)^2=36$, the two parallel lines $x+2y=\pm6$. The combination with $-4$ also works, giving $x-2y=\pm2$. The four lines meet at the four points $(4,1)$, $(2,2)$, $(-4,-1)$, $(-2,-2)$. The other choices are curves through the four points that do not split.`
     },
     "p-swap": {
       kind: "practice",
@@ -816,7 +816,7 @@ The two pairs lie on perpendicular lines that cross at $(-\tfrac12,-\tfrac12)$, 
       kind: "practice",
       slug: "1956-ahsme-29",
       answer: "D",
-      solution: String.raw`Adding and subtracting $2xy=24$ gives $(x+y)^2=49$ and $(x-y)^2=1$. So $x+y=\pm7$ and $x-y=\pm1$, and the four points are $(4,3)$, $(3,4)$, $(-4,-3)$, $(-3,-4)$ ({{ref:fig:ahsme56}}). Joined in this order, the sides have lengths $\sqrt2$, $7\sqrt2$, $\sqrt2$, $7\sqrt2$, and the diagonals are diameters of the circle, so they are equal and bisect each other. The figure is a rectangle that is not a square, $\textbf{(D)}$.
+      solution: String.raw`Adding and subtracting $2xy=24$ gives $(x+y)^2=49$ and $(x-y)^2=1$. So $x+y=\pm7$ and $x-y=\pm1$, and the four points are $(4,3)$, $(3,4)$, $(-4,-3)$, $(-3,-4)$ ({{ref:fig:ahsme56}}). Joined in this order, the sides have lengths $\sqrt2$, $7\sqrt2$, $\sqrt2$, $7\sqrt2$, and the diagonals are diameters of the circle, so they are equal and bisect each other. The figure is a rectangle that is not a square, choice D.
 
 {{fig:ahsme56}}`
     },
@@ -987,7 +987,7 @@ None of the four points in the first case is on the third parabola. A point shar
       kind: "practice",
       slug: "1998-ahsme-23",
       answer: "D",
-      solution: String.raw`The circles are $(x-6)^2+(y-3)^2=49$ and $(x-2)^2+(y-6)^2=k+40$. Their centers are $5$ apart and the first radius is $7$. Two circles meet exactly when the distance between their centers is between the difference and the sum of the radii, so the second radius $r$ must satisfy $2\le r\le12$ ({{ref:fig:r-ahsme98}}). Then $k=r^2-40$ runs over $[-36,104]$, and $b-a=140$, $\textbf{(D)}$.
+      solution: String.raw`The circles are $(x-6)^2+(y-3)^2=49$ and $(x-2)^2+(y-6)^2=k+40$. Their centers are $5$ apart and the first radius is $7$. Two circles meet exactly when the distance between their centers is between the difference and the sum of the radii, so the second radius $r$ must satisfy $2\le r\le12$ ({{ref:fig:r-ahsme98}}). Then $k=r^2-40$ runs over $[-36,104]$, and $b-a=140$, choice D.
 
 {{fig:r-ahsme98}}`
     },
@@ -997,7 +997,7 @@ None of the four points in the first case is on the third parabola. A point shar
       answer: "C",
       solution: String.raw`Put the right angle at $(p,q)$ and the other vertices at $(p+2b,q)$ and $(p,q+2c)$. The median from $(p,q+2c)$ to $(p+b,q)$ has slope $-\tfrac{2c}b$, and the median from $(p+2b,q)$ to $(p,q+c)$ has slope $-\tfrac c{2b}$. One slope is always four times the other. With one median slope equal to $3$, the other is $12$ or $\tfrac34$.
 
-Both values occur. Choose $b$ and $c$ to give the two slopes, and translate the triangle so that its centroid is the point where $y=3x+1$ meets $y=mx+2$. Both medians pass through the centroid, so they lie on the two lines ({{ref:fig:r-ahsme86}}). So there are $2$ values, $\textbf{(C)}$.
+Both values occur. Choose $b$ and $c$ to give the two slopes, and translate the triangle so that its centroid is the point where $y=3x+1$ meets $y=mx+2$. Both medians pass through the centroid, so they lie on the two lines ({{ref:fig:r-ahsme86}}). So there are $2$ values, choice C.
 
 {{fig:r-ahsme86}}`
     },
@@ -1007,7 +1007,7 @@ Both values occur. Choose $b$ and $c$ to give the two slopes, and translate the 
       answer: "C",
       solution: String.raw`Put $A=(0,0)$, $B=(1,0)$, $C=(1,1)$, $D=(0,1)$ and $P=(x,y)$. Then
 $$u^2+v^2-w^2=x^2+(y+1)^2-2,$$
-so the condition says that $P$ is on the circle with center $(0,-1)$ and radius $\sqrt2$ ({{ref:fig:r-ahsme83}}). The center is $2$ from $D$, so the farthest point of the circle is $2+\sqrt2$ from $D$, $\textbf{(C)}$.
+so the condition says that $P$ is on the circle with center $(0,-1)$ and radius $\sqrt2$ ({{ref:fig:r-ahsme83}}). The center is $2$ from $D$, so the farthest point of the circle is $2+\sqrt2$ from $D$, choice C.
 
 {{fig:r-ahsme83}}`
     },
@@ -1019,7 +1019,7 @@ so the condition says that $P$ is on the circle with center $(0,-1)$ and radius 
 $$\begin{aligned}A+D&=1,\\A+3C-D&=1,\\4A+2C-2D&=1,\end{aligned}$$
 so $A=\tfrac5{14}$, $C=\tfrac37$, $D=\tfrac9{14}$. Multiplying by $14$ and completing the square,
 $$5\Bigl(x+\tfrac9{10}\Bigr)^2+6y^2=\tfrac{361}{20}.$$
-The squared semi-axes are $\tfrac{361}{100}$ and $\tfrac{361}{120}$, so the eccentricity satisfies $e^2=1-\tfrac{100}{120}=\tfrac16$, and $m+n=7$, $\textbf{(A)}$.
+The squared semi-axes are $\tfrac{361}{100}$ and $\tfrac{361}{120}$, so the eccentricity satisfies $e^2=1-\tfrac{100}{120}=\tfrac16$, and $m+n=7$, choice A.
 
 {{fig:r-amc21}}`
     },

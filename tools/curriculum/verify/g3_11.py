@@ -260,8 +260,8 @@ for sg, cd2, cs in ((1, 20, F(3, 5)), (-1, 56, F(-3, 5))):
     v = vol6(4, sqrt(10), sqrt(34), sqrt(18), sqrt(26), sqrt(cd2)); assert v == 8
     D_ = np.array([3, 3 * sg, 4.]); assert close(dist(D_, [1, 3, 0]) ** 2, cd2) and close(D_[1:] @ np.array([3, 0]) / 15, float(cs))
 assert 2 * 6 * 10 * F(4, 5) / (3 * 4) == 8
-V["c-supp"] = "C"
-V["c-proj"] = "B"; assert 9 + 16 + 144 == 169   # right corner faces 3, 4, 12 -> 13
+V["c-supp"] = "B"
+V["c-proj"] = "A"; assert 9 + 16 + 144 == 169   # right corner faces 3, 4, 12 -> 13
 # p-aime13: triangle of face centers has area^2 = 24^2 + (3h/2)^2 + (2h)^2 = 900 -> h = 36/5 -> 41
 hh = sp.symbols('h', positive=True); hs = sp.solve(576 + (3 * hh / 2) ** 2 + (2 * hh) ** 2 - 900, hh); assert hs == [F(36, 5)]
 tri = [np.array([6, 8, 0.]), np.array([6, 0, 3.6]), np.array([0, 8, 3.6])]; assert close(np.linalg.norm(np.cross(tri[1] - tri[0], tri[2] - tri[0])) / 2, 30)
@@ -290,7 +290,7 @@ for tv in (0.4, 1.0, 1.3, 1.5, 2.2, 2.8):
     assert close(ar, want, 1e-9)
 assert cube_below((1, 1, 1), F(3, 2)) == F(1, 2) and cube_below((1, 1, 1), 1) == F(1, 6) and cube_below((1, 1, 1), 2) == F(5, 6)
 assert 1 - 2 * F(1, 6) == F(2, 3)   # the slab 1 <= x+y+z <= 2
-V["c-cav"] = "B"
+V["c-cav"] = "A"
 # p-pumac13b: 3 squares (area 4) and 4 regular hexagons (side sqrt2) through the center of the 2-cube -> 12 + 12sqrt3 -> 432
 C2 = [2 * c - 1 for c in CUBE]
 ar, H = section(C2, (0, 0, 1), 0); assert close(ar, 4) and len(H) == 4
@@ -391,7 +391,7 @@ for _ in range(30):
     best = max(best, climb(margin, x0))
 assert best <= rstar + 1e-9 and best > rstar - 2e-3
 EX.append(("2015-pumac-division-a-geometry-4", 15)); assert 6 - 1 + 10 == 15
-V["c-reduce"] = "B"
+V["c-reduce"] = "C"; assert 2 * F(3, 4) == 6 * (1 - F(3, 4))
 # p-ahsme80: four unit balls: centers form a tetrahedron of edge 2, inradius sqrt6/6; outer inradius sqrt6/6 + 1 -> s = 2+2sqrt6 (E)
 s80 = (sqrt(6) / 6 + 1) * 12 / sqrt(6); assert simplify(s80 - (2 + 2 * sqrt(6))) == 0
 V["p-ahsme80"] = 2 + 2 * sqrt(6); L["1980-ahsme-26"] = ("E", 2 + 2 * sqrt(6))
@@ -419,7 +419,7 @@ EX.append(("2023-aime-i-13", 125))
 for sg in itertools.product((1, -1), repeat=3):
     Gm = Matrix([[13, sg[0] * F(5, 2), sg[1] * F(5, 2)], [sg[0] * F(5, 2), 13, sg[2] * F(5, 2)], [sg[1] * F(5, 2), sg[2] * F(5, 2), 13]])
     assert Gm.det() == (d1 if sg[0] * sg[1] * sg[2] == 1 else d2)
-V["c-sign"] = "B"
+V["c-sign"] = "B"; assert sum(1 for a in (1, -1) for b in (1, -1) for c in (1, -1) if a*b > 0 and -a*c > 0 and -b*c > 0) == 2
 d1, d2 = rhombic(4, 12); assert sorted([d1, d2]) == [0, 32]; V["p-rhomb"] = 4 * sqrt(2)
 d1, d2 = rhombic(4, 16); assert sorted([d1, d2]) == [-64, 44]; V["p-ambig"] = 2 * sqrt(11)
 

@@ -15,7 +15,7 @@ b, c = symbols("b c")
 e, g = -I * b, I * c; assert simplify((g - e) - 2 * I * (b + c) / 2) == 0
 V["c-open"] = "B"
 assert simplify(2 / (1 + I) - (1 - I)) == 0; V["c-order"] = "B"
-V["c-zero"] = "C"
+V["c-zero"] = "B"
 for p0, a3 in ((0.3 + 0.2j, [2 * cmath.exp(1j * t) for t in (0.1, 2.0, 4.4)]), (-1 + 1j, [2 * cmath.exp(1j * t) for t in (1, 3, 5)])):
     S = sum(abs(p0 - a) ** 2 for a in a3)
     assert abs(S - (3 * abs(p0) ** 2 + 12 - 2 * (p0.conjugate() * sum(a3)).real)) < 1e-12
@@ -80,7 +80,7 @@ for ts in ((0.2, 1.9, 3.5, 5.0), (0.7, 2.2, 4.1, 5.9)):
 # ab = cd makes the formula's denominator vanish: the chords are parallel
 a_, b_ = cmath.exp(0.4j), cmath.exp(2.0j); c_ = cmath.exp(0.9j); d_ = a_ * b_ / c_
 assert abs(((a_ - b_) / (c_ - d_)).imag) < 1e-12
-V["c-par"] = "B"
+V["c-par"] = "D"
 # 2017 AIME I 10: the circumcenter of z1, z2, z3
 z1, z2, z3 = 18 + 83 * I, 18 + 39 * I, 78 + 99 * I
 cx, cy = symbols("cx cy", real=True); C0 = cx + I * cy
@@ -102,6 +102,7 @@ V["p-tan"] = Abs(tv)
 
 # ---------- §3 ----------
 V["c-off"] = "A"
+_a, _b = cmath.exp(0.7j), cmath.exp(2.9j); _z = -_a; assert abs((_z + _a + _b - _a * _b * _z.conjugate()) / 2 - _b) < 1e-12
 # 2016 CMIMC Geometry 6: numerical parallelogram with the orthocenter construction
 Rr = F(821, 2); ang_a = sp.atan2(350, sp.sqrt(Rr**2 - 350**2))
 av, cv = sp.sqrt(Rr**2 - 350**2) + 350 * I, -sp.sqrt(Rr**2 - 350**2) + 350 * I
@@ -150,7 +151,7 @@ av, bv, cv, dv = 0, 2, 4, 2 + 4 * I; u = (dv - cv) / (bv - av); s0 = (av * dv - 
 assert simplify(s0 + u * (av - s0) - cv) == 0 and simplify(s0 + u * (bv - s0) - dv) == 0
 V["e-center"] = None
 assert (0 + (3 + I) - 1 - (2 + I)) == 0; V["c-trans"] = "B"
-zs = symbols("zs"); comp = E(60) * conjugate(conjugate(zs)); assert simplify(comp - E(60) * zs) == 0; V["c-compose"] = "B"
+zs = symbols("zs"); comp = E(60) * conjugate(conjugate(zs)); assert simplify(comp - E(60) * zs) == 0; V["c-compose"] = "C"
 av, bv = 1, 1 + 2 * I; cand = av + (bv - av) * (4 + 3 * I) / 4
 assert im((cand - av) / (bv - av)) > 0
 V["p-side"] = sqrt(cabs2(cand))
@@ -236,7 +237,7 @@ assert abs(max(abs(p_ - A6) ** 2 + abs(p_ - B6) ** 2 for p_ in pts) - 160) < 1e-
 V["e-pairA"] = None
 x6 = math.sqrt(40); assert abs(abs(complex(x6, -3)) - 7) < 1e-12 and abs(abs(complex(x6, -3) - A6) * abs(complex(x6, -3) - B6) - 24) < 1e-9
 V["e-pairB"] = None
-V["c-route"] = "C"
+V["c-route"] = "B"
 V["p-diff"] = sp.Integer(round(max(abs(p_ - A6) ** 2 - abs(p_ - B6) ** 2 for p_ in pts))); assert V["p-diff"] == 80
 # 2011 SMT Geometry 7: grid minimum over the unit square
 gx = np.linspace(0, 1, 2001); GX, GY = np.meshgrid(gx, gx)

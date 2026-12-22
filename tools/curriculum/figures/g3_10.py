@@ -563,13 +563,17 @@ f = Fig("smt20", "A unit circle with a circumscribed square of side 2 and, dashe
         (-2.3, 2.3, -1.4, 1.4), width=340)
 circ(f, 0, 1); poly(f, rh, "aux"); poly(f, sq, "key"); keep(f)
 
-A, B = 0j, 7 + 0j; C = 8 * E(120); assert close(abs(B - C), 13)
-f = Fig("r713", "Triangle ABC with AB = 7, AC = 8 and an angle of 120 degrees at A",
-        "The angle at $A$ is $120^\\circ$, so $A$ is the minimizer and the least sum is $7+8=15$.",
-        (-4.8, 7.8, -1.0, 7.6), width=360)
-poly(f, [A, B, C]); angle(f, A, B, C, "120°", r=20)
-length(f, A, B, "7", -1); length(f, A, C, "8", -1)
-names(f, ((A, "A", -90), (B, "B", 0), (C, "C", 90))); keep(f)
+A, B, C = 1j, S3 + 0j, 0j; A1 = E(150); assert close(abs(B - A1), math.sqrt(7))
+def _fermat(pts):
+    z = sum(pts) / 3
+    for _ in range(4000): z = sum(p / abs(z - p) for p in pts) / sum(1 / abs(z - p) for p in pts)
+    return z
+Pz = _fermat([A, B, C]); P1 = Pz * E(60); assert close(sum(abs(Pz - p) for p in (A, B, C)), math.sqrt(7)) and close(abs(A1 - A * E(60)), 0)
+f = Fig("r713", "Right triangle ABC with CA = 1 and CB = root 3, the minimizing point P, and triangle APC turned by 60 degrees about C to A'P'C",
+        "Turning $APC$ by $60^\\circ$ about $C$ puts the three lengths end to end on segment $BA'$.",
+        (-1.2, 2.0, -0.35, 1.3), width=360)
+poly(f, [A, B, C]); seg(f, B, A1, "key"); seg(f, C, A1, "aux"); seg(f, C, Pz, "aux"); seg(f, C, P1, "aux"); seg(f, A, Pz, "aux"); right(f, C, A, B)
+names(f, ((A, "A", 90), (B, "B", 0), (C, "C", -90), (A1, "A'", 180), (Pz, "P", 60), (P1, "P'", 110))); keep(f)
 
 A, B, C = complex(0, 1.5 * S3), -1.5 + 0j, 1.5 + 0j; O = A - 1j; Q = 0j; Pz = O - 0.5j
 assert close(dline(O, A, B), 0.5) and close(dline(O, A, C), 0.5) and close(abs(Pz - Q), (3 * S3 - 3) / 2)

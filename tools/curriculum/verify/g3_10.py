@@ -155,7 +155,7 @@ for _ in range(10):
     assert close(pmin(wsum(P3, [1, 1, 1]), P3.mean(0))[1] ** 2, sum(s*s for s in sides) / 2 + 2 * S3 * K, 1e-6)
 # c-120: angle 135 at A -> vertex A
 A1, B1, C1 = np.array([0., 0.]), np.array([3., 0.]), 2 * np.array([math.cos(3*math.pi/4), math.sin(3*math.pi/4)])
-f = wsum([A1, B1, C1], [1, 1, 1]); assert np.hypot(*multistart(f, ((-2, 3), (-1, 2)), n=6)[0]) < 1e-5; V["c-120"] = "A"
+f = wsum([A1, B1, C1], [1, 1, 1]); assert np.hypot(*multistart(f, ((-2, 3), (-1, 2)), n=6)[0]) < 1e-5; V["c-120"] = "B"; assert [(a * a + b * b - c * c) / (2 * a * b) <= -0.5 for a, b, c in ((3, 3, 5), (4, 4, 7), (5, 6, 9), (3, 4, 6))] == [False, True, False, False]
 # c-proj: unit square, min of the four distances is 2 sqrt 2 > 2
 f = wsum([(0, 0), (1, 0), (1, 1), (0, 1)], [1] * 4); assert close(pmin(f, (0.2, 0.7))[1], 2 * math.sqrt(2), 1e-9); V["c-proj"] = "B"
 # p-120: 3,5,7 has a 120 degree angle; min = 8
@@ -183,7 +183,7 @@ V["p-mid"] = sqrt(25 - 9); assert V["p-mid"] == 4
 # ---------- §4 ----------
 pts = [(F(-4), F(3)), (F(4), F(3)), (F(0), F(-5)), (F(3), F(-2))]; r2, cen = mec(pts); assert r2 == 25 and cen == (0, 0)
 w_ = [F(5, 16), F(5, 16), F(6, 16)]; assert sum(w_) == 1 and sum(wi * p[0] for wi, p in zip(w_, pts)) == 0 and sum(wi * p[1] for wi, p in zip(w_, pts)) == 0
-V["c-three"] = "B"
+V["c-three"] = "D"
 # 2017 HMMT February Geometry 3: witnesses, and D/R >= sqrt3 over random sets
 eq = [(math.cos(2*math.pi*k/3), math.sin(2*math.pi*k/3)) for k in range(3)]
 assert close(farthest_min(eq + [(0.1, 0.05), (-0.2, 0.1)]), 1, 1e-6)
@@ -204,7 +204,7 @@ def R_of_t(t_): return float(sqrt(mec([(F(-2), F(0)), (F(2), F(0)), (F(0), nsimp
 assert close(R_of_t(3), 13 / 6) and close(R_of_t(F(4, 3)), 2); V["p-pilot"] = 3
 
 # ---------- §5 ----------
-V["c-shift"] = "A"
+V["c-shift"] = "B"; assert abs((2 / 3) ** 2 * 54 - 24) < 1e-12
 # 2018 AIME I 8: hexagon by its sides, largest disk by bisection
 hexv = [0j]; dirs = [6, 8, 10, 12, 2, 16]
 for k, s_ in enumerate(dirs): hexv.append(hexv[-1] + s_ * cmath.exp(1j * math.pi / 3 * k))
@@ -235,7 +235,7 @@ V["p-hmmt98"] = 5 - 3 * sqrt(2); assert close(best_r98(), float(V["p-hmmt98"]), 
 r98 = float(V["p-hmmt98"]); assert close((2 - r98) * math.sqrt(2), 1 + r98)
 
 # ---------- §6 ----------
-V["c-width"] = "C"; assert close(width([(0, 0), (1, 0), (1, 1), (0, 1)], math.pi / 6), (1 + S3) / 2)
+V["c-width"] = "C"; _th = math.asin(3 / 5); assert close(width([(0, 0), (1, 0), (1, 1), (0, 1)], _th), 1.4) and close(width([(0, 0), (1, 0), (1, 1), (0, 1)], _th + math.pi / 2), 1.4); assert close(width([(0, 0), (1, 0), (1, 1), (0, 1)], math.pi / 6), (1 + S3) / 2)
 assert close(least_square([(0, 0), (4, 0), (4, 1), (0, 1)]), 5 / math.sqrt(2), 1e-8)
 assert close(least_square([(0, 0), (3, 0), (3, 2), (0, 2)]), 3, 1e-8)
 V["p-rect52"] = 7 * sqrt(2) / 2; assert close(least_square([(0, 0), (5, 0), (5, 2), (0, 2)]), float(V["p-rect52"]), 1e-8)
@@ -315,6 +315,12 @@ for x_ in np.linspace(0.3, 5.2, 4901):
     S_ = (27 - 23 / x_) / x_; disc = S_ * S_ - 4 * 23 / x_
     if S_ > 0 and disc >= 0: best = max(best, x_ + S_)
 assert close(best, 39 / 4, 1e-5); EX.append(("2024-aime-i-15", 721)); assert F(39, 4) ** 2 - 54 == F(657, 16)
+def _sums(x, y, z):
+    """Can the sum go up, and down, by a little with xy+yz+zx and xyz fixed?"""
+    q, p, s = x*y + y*z + z*x, x*y*z, x + y + z
+    ok = lambda s2: (lambda r: max(abs(r.imag)) < 1e-9 and min(r.real) > 0)(np.roots([1, -s2, q, -p]))
+    return ok(s + 1e-3), ok(s - 1e-3)
+assert (_sums(1, 1, 5), _sums(1, 2, 3), _sums(2, 3, 3), _sums(2, 2, 2)) == ((False, True), (True, True), (True, False), (False, False))
 V["c-repeat"] = "B"; V["c-excl"] = "A"
 ep = F(1, 1000); g_ = (t - 2)**2 * (t - F(23, 4)) + ep * t**2
 assert g_.subs(t, 0) < 0 < g_.subs(t, 2) and g_.subs(t, 3) < 0 < g_.subs(t, 10)
@@ -378,8 +384,8 @@ V["p-hmmt17f"] = F(1323, 26); assert close(best, 1323 / 26, 1e-6)
 # ---------- review ----------
 V["r-smt20"] = 4   # rhombus with inradius 1: area 2s, s >= 2; check a family of rhombi
 for ang in np.linspace(0.3, math.pi / 2, 50): assert 2 / math.sin(ang) * 2 >= 4 - 1e-12
-V["r-713"] = 15; A7, B7 = np.array([0., 0.]), np.array([7., 0.]); C7 = 8 * np.array([math.cos(2*math.pi/3), math.sin(2*math.pi/3)])
-assert close(np.hypot(*(B7 - C7)), 13) and close(multistart(wsum([A7, B7, C7], [1, 1, 1]), ((-4, 7), (0, 7)), n=6)[1], 15, 1e-7)
+V["r-713"] = sqrt(7); T7 = [np.array(q) for q in ((0., 1.), (S3, 0.), (0., 0.))]
+assert close(multistart(wsum(T7, [1, 1, 1]), ((0, 2), (0, 1)), n=6)[1], math.sqrt(7), 1e-7)
 # 2011 HMMT November Theme 6
 A_ = np.array([1.5, 1.5 * S3]); O_ = A_ + np.array([0, -1.0]); V["r-hmmt11"] = (3 * sqrt(3) - 3) / 2
 th = np.linspace(0, 2 * math.pi, 3601); Pc = O_ + 0.5 * np.c_[np.cos(th), np.sin(th)]

@@ -408,7 +408,7 @@ Centers of similarity were the first transformations to appear here. Chapter G3.
       kind: "checkpoint",
       answer: "13/4",
       q: String.raw`The circles $x^2+y^2=4$ and $(x-6)^2+y^2=1$ do not meet. At what value of $x$ does their radical axis cross the $x$-axis?`,
-      solution: String.raw`Here $d=6$, $r_1=2$ and $r_2=1$, so $h=(36+4-1)/12=39/12=13/4$. The axis is nearer the smaller circle, as it should be: a point midway between the circles is closer to the edge of the larger one in power.`
+      solution: String.raw`Here $d=6$, $r_1=2$ and $r_2=1$, so $h=(36+4-1)/12=39/12=13/4$. The axis is not at the middle of the gap, which is $x=\tfrac72$. There the power is $\tfrac{49}4-4=\tfrac{33}4$ with respect to the larger circle and $\tfrac{25}4-1=\tfrac{21}4$ with respect to the smaller one, so the axis is closer to the larger circle.`
     },
     "e-disjoint": {
       kind: "example",

@@ -378,7 +378,9 @@ $$\begin{aligned}
 &\sin2A+\sin2B+\sin2C\\
 &=2\sin C\bigl(\cos(A-B)-\cos(A+B)\bigr)\\
 &=4\sin A\sin B\sin C.
-\end{aligned}$$ Finally $K=abc/(4R)=2R^2\sin A\sin B\sin C$, so the perimeter is $4R\sin A\sin B\sin C=2K/R$.
+\end{aligned}$$
+
+Finally $K=abc/(4R)=2R^2\sin A\sin B\sin C$, so the perimeter is $4R\sin A\sin B\sin C=2K/R$.
 
 Which form is better depends on the data. With all three sides, $2K/R$ needs only Heron's formula and $abc=4RK$. With one side, its altitude and $\cos A$, the radius comes from $a=2R\sin A$.
 
@@ -556,10 +558,10 @@ To see that a triangle really exists, try isosceles shapes. Take equal sides $1$
     },
     "c-equal": {
       kind: "checkpoint",
-      answer: "B",
-      q: String.raw`A triangle has $R=10$ and $r=5$. What can you conclude?`,
-      choices: [String.raw`It is a right triangle.`, String.raw`It is equilateral.`, String.raw`No such triangle exists.`],
-      solution: String.raw`Here $R=2r$, so $OI^2=R(R-2r)=0$. The centers coincide, which happens only for an equilateral triangle.`
+      answer: "C",
+      q: String.raw`Which pair cannot be the circumradius $R$ and inradius $r$ of a triangle?`,
+      choices: [String.raw`$R=10$, $r=3$`, String.raw`$R=10$, $r=5$`, String.raw`$R=10$, $r=6$`],
+      solution: String.raw`The pair $(10,6)$: it would give $OI^2=R(R-2r)=10\cdot(-2)=-20$. The pair $(10,5)$ gives $OI=0$, and an equilateral triangle has it. The pair $(10,3)$ gives $OI^2=40$, and the isosceles triangles of {{ref:e-center}} reach every ratio $\tfrac rR$ up to $\tfrac12$, so some triangle has it.`
     },
     "e-contact": {
       kind: "example",
@@ -583,9 +585,10 @@ To see that a triangle really exists, try isosceles shapes. Take equal sides $1$
     },
     "c-half": {
       kind: "checkpoint",
-      answer: "1/2",
-      q: String.raw`The dilation about $H$ with factor $1/2$ sends a circle of radius $R$ to one of radius $qR$. Find $q$.`,
-      solution: String.raw`Every distance between image points is half the original distance. In particular a diameter of $2R$ becomes a diameter of $R$.`
+      answer: "C",
+      q: String.raw`The dilation about $H$ with factor $\tfrac12$ is applied to the circumcircle, whose center is $O$. Where is the center of the image circle?`,
+      choices: [String.raw`At $O$`, String.raw`At $H$`, String.raw`At the midpoint of $OH$`, String.raw`At the centroid $G$`],
+      solution: String.raw`At the midpoint of $OH$. A dilation takes the center of a circle to the center of the image, and the image of $O$ is halfway from $H$ to $O$. The image radius is $\tfrac12R$. The circle does not stay centered at $O$, because $O$ is not the center of the dilation.`
     },
     "c-quarter": {
       kind: "checkpoint",

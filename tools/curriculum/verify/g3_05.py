@@ -55,7 +55,7 @@ for cA in (F(5,13),-F(5,13)):
         sA,sB=F(12,13),F(5,13)
         if N(acos(cA)+acos(cB))<N(pi)-1e-12: tot+=F(1,2)*24*10*(sA*cB+cA*sB)
 V["p-two"]=tot; assert tot==F(34560,169)
-V["c-branch"]="B"
+V["c-branch"]="A"
 # 2011 AIME II 13: P=(p,p) on AC; both circumcenters on x=6; equal radii; O1O2^2=3R^2
 p=symbols("p",positive=True)
 yy=symbols("yy")
@@ -111,7 +111,7 @@ for r in rts:
     cA=(1-r**2)/(1+r**2); sA=2*r/(1+r**2)
     assert simplify(17-8*cA-F(25,2)*F(1,2)*4*sA)==0
 V["p-half"]=rts[0]*rts[1]
-V["c-half"]="D"
+V["c-half"]="C"; assert set(solve(2*symbols("w")**2-2*symbols("w")))=={0,1}
 # p-elim: AB=5, BC=8, angle B=60 -> AC=7; CD=3, angle D=120 -> DA
 assert 25+64-40==49
 da=[r for r in solve(Eq(49,9+s**2+3*s),s) if r>0][0]; V["p-elim"]=da; assert da==5
@@ -128,7 +128,7 @@ for opp in ("x","5","4"):
     tot+=sum(vals)
 assert simplify(tot-(2+sqrt(13)+sqrt(21)))==0
 L["2013-amc-12a-12"]=("A",36); V["p-amc13"]="A"
-V["c-degree"]="A"
+V["c-degree"]="B"; assert sum(1 for q in solve(5*symbols("w")**2-8*symbols("w")-1) if q>0)==1
 
 # ---------- G3.5.3 ----------
 # e-ratio: A=(0,0), B=(4,0), C=(0,3), D=(-4,6)
@@ -219,8 +219,8 @@ V["e-pumac09"]=9
 AC=sqrt(9+25+15); assert AC==7; Rr=AC/(2*sin(rad(120))); assert simplify(Rr-7/sqrt(3))==0
 # check by arcs: 3=2R sin a, 5=2R sin(60-a)
 al=asin(3/(2*Rr)); assert abs(N(2*Rr*sin(pi/3-al))-5)<1e-12
-# p-chord: 1,2 alternating
-Rr2=sqrt(1+4+2)/(2*sin(rad(120))); V["p-chord"]=simplify(Rr2); assert simplify(Rr2-sqrt(21)/3)==0
+# p-chord: 1,1,1,2,2,2 (the order does not change the circle)
+Rr2=sqrt(1+4+2)/(2*sin(rad(120))); V["p-chord"]=simplify(Rr2); assert simplify(Rr2-sqrt(21)/3)==0; assert abs(N(6*asin(1/(2*Rr2))+6*asin(2/(2*Rr2))-2*pi))<1e-12
 # p-turns: lengths 1..6, left turns of 60
 end=sum((k*u(60*(k-1)) for k in range(1,7)),zeros(2,1))
 V["p-turns"]=simplify(sqrt(sq(end))); assert V["p-turns"]==6
@@ -257,7 +257,9 @@ sol=solve(list(sum([2*w6[0],7*w6[1],3*w6[2],5*w6[3],e5*w6[4],f6*w6[5]],zeros(2,1
 assert sol=={e5:4,f6:6}
 es=[2*w6[0],7*w6[1],3*w6[2],5*w6[3],4*w6[4],6*w6[5]]
 V["p-equi"]=simplify(sum(det(es[i],es[j]) for i in range(6) for j in range(i+1,6))/2); assert simplify(V["p-equi"]-115*sqrt(3)/4)==0
-V["c-order"]="C"
+V["c-order"]="D"
+for _h,_ok in (((1,1,1,2,2,2),False),((1,2,3,1,2,4),False),((3,1,1,1,1,2),False),((1,2,1,2,1,2),True)):
+    assert (abs(sum(_h[k]*complex(float(cos(k*pi/3)),float(sin(k*pi/3))) for k in range(6)))<1e-9)==_ok
 # 2021 Fall AMC 12A 14: area sqrt3/2 s^2 = 6 sqrt3
 ss=symbols("ss",positive=True)
 hexa=3*F(1,2)*ss**2*sin(rad(30))+sqrt(3)/4*(2*ss*sin(rad(15)))**2

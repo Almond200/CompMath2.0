@@ -228,4 +228,9 @@ assert close(dist(Tc,(8,0)),6) and close(dist(Uc,(0,0)),2) and close(dist(Hc,Tc)
 draw('touching','Two touching circles and their external center','The circles touch at $(2,0)$. The common tangent through $H=(-4,0)$ touches the larger circle at $T$, and $HT=6\\sqrt3$.',
      dict(H=Hc,O=(8,0),T=Tc,p=(0,0),q=Uc),'HO','HT','','OT pq',circles=[((0,0),2,'given'),((8,0),6,'given')],right='HTO',width=360,prefs={'H':180,'O':-60})
 
+# r-reverse: AB = 1, BC = 2 and the direction turns by 120 degrees at B
+Ar,Br=(0,0),(1,0); Cr=add(Br,mul(deg(120),2)); assert close(dist(Ar,Cr),sqrt(3)) and close(Cr[0],0)
+draw('rturn','A turn of $120^\\circ$ at $B$','$AB=1$, $BC=2$, and $D$ is on the extension of $AB$. The turn from $AB$ to $BC$ is the exterior angle $DBC=120^\\circ$.',
+     dict(A=Ar,B=Br,C=Cr,D=(1.8,0)),'ABC','AC','','BD',width=240,prefs={'A':200,'B':-90,'D':-90})
+
 gallery.write()
