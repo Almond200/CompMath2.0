@@ -14,7 +14,7 @@ One pass over Geometry III, Algebra III, Number Theory III and Combinatorics & P
 | Book text that comments on answer keys | G3.12 `h-hmmt25`, N3.8 `p-gim24`, A3.10 | Removed. The grading note on the problem's page in the app does this. The Geometry III, Algebra III and Number Theory III front matter said that "the solution says why"; it now points to the grading note. |
 | Few Checkpoints with lettered answers | C3.9 | `c-doors` added (three doors, four mechanisms), recomputed in `verify/c3_09.py`. |
 | Visual problems with no diagram | 73 items, listed below | Drawn by the chapter figure scripts; every figure asserts what it shows. |
-| Displays too wide for a phone (375 px) | C3: 17 displays in C3.1 to C3.4, C3.7, C3.9 to C3.11 and the Review | Broken over two or three lines. |
+| Displays too wide for a phone (375 px) | C3: 19 displays in C3.1 to C3.4, C3.7, C3.9 to C3.11 and the Review | Broken over two or three lines. |
 | Link text with a formula in it, which printed as raw markup | C3 Review, 2 links | Reworded. |
 | A figure label under 11 px on a phone | C3.3 `open` | Redrawn narrower. |
 | Dollar signs inside formulas | C3.3 `p-queue` (tickets), C3.4 (the gambler) | Written as words, as elsewhere in the shelf. |
