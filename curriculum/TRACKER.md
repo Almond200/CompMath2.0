@@ -227,7 +227,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Combinatorics & Probability III — Advanced Combinatorial Problem Solving
 
-[Volume file](books/combinatorics-3/README.md) · 11 chapters · 65 concept sections · **Being written by Claude from 2026-12-20 (Batch 27, [plan](batches/B27-combinatorics-iii.md)): C3.1 to C3.9 written. Preview only.**
+[Volume file](books/combinatorics-3/README.md) · 11 chapters · 65 concept sections · **Being written by Claude from 2026-12-20 (Batch 27, [plan](batches/B27-combinatorics-iii.md)): C3.1 to C3.10 written. Preview only.**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
@@ -240,5 +240,5 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 | [C3.7](books/combinatorics-3/C3.07-symmetry-burnsides-lemma-and-counting-up-to-equivalence.md) | Symmetry, Burnside’s Lemma and Counting up to Equivalence | Proposed | 5 | S4 | [Packet](packets/C3.7.md) · Written and checked in preview (2026-12-21); 16 archive problems, every key recomputed by listing the classes, none changed; 5 figures. |
 | [C3.8](books/combinatorics-3/C3.08-advanced-graph-based-counting-and-discrete-structures.md) | Advanced Graph-Based Counting and Discrete Structures | Proposed | 6 | S4 | [Packet](packets/C3.8.md) · Written and checked in preview (2026-12-21); 6 archive problems, every key recomputed by listing, none changed; 8 figures. |
 | [C3.9](books/combinatorics-3/C3.09-advanced-conditional-probability-and-distributions.md) | Advanced Conditional Probability and Distributions | Proposed | 5 | S4 | [Packet](packets/C3.9.md) · Written and checked in preview (2026-12-22); 15 archive problems, every key recomputed, none changed; 6 figures. |
-| [C3.10](books/combinatorics-3/C3.10-advanced-expectation-random-processes-and-games.md) | Advanced Expectation, Random Processes and Games | Proposed | 9 | S0 | Has a teaching sequence; 2 second-pass extensions |
+| [C3.10](books/combinatorics-3/C3.10-advanced-expectation-random-processes-and-games.md) | Advanced Expectation, Random Processes and Games | Proposed | 9 | S4 | [Packet](packets/C3.10.md) · Written and checked in preview (2026-12-22); Sections 7 and 8 a second pass; 11 archive problems, every key recomputed, none changed; 4 figures. |
 | [C3.11](books/combinatorics-3/C3.11-combinatorial-synthesis-late-aime-and-beyond.md) | Combinatorial Synthesis: Late AIME and Beyond | Proposed | 4 | S0 |  |
