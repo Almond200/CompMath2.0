@@ -115,7 +115,7 @@ Three segments can be drawn from a vertex of any triangle to the opposite side: 
 
 Triangles $ABD$ and $ACD$ have $AB=AC$, a shared side $AD$, and equal angles between them. By SAS they are congruent, and all six equalities follow. So $\angle B=\angle C$. Also $BD=CD$, so $AD$ is a median. And $\angle ADB=\angle ADC$, two equal angles that make a straight angle, so each is $90^\circ$ and $AD$ is an altitude.
 
-:::theorem thm-iso | Isosceles triangles | isosceles triangles
+:::theorem thm-iso | Isosceles triangles | isosceles triangle theorem
 In triangle $ABC$:
 
 - if $AB=AC$, then $\angle B=\angle C$;
@@ -161,7 +161,7 @@ Two right triangles are congruent if their hypotenuses are equal and a leg of on
 
 {{fig:hl}}
 
-Put the equal legs together as $AC$, with the triangles on opposite sides and both right angles at $C$ ({{ref:fig:hl}}). The two right angles make a straight angle, so $B'$, $C$, $B$ are on one line and $AB'B$ is a triangle. It has $AB=AB'$, so $\angle B=\angle B'$ by {{ref:thm-iso}}. Now the right angles, these equal angles and the hypotenuses give AAS.
+Put the equal legs together as $AC$, with the triangles on opposite sides and both right angles at $C$ ({{ref:fig:hl}}). The two right angles make a straight angle, so $B'$, $C$, $B$ are on one line and $AB'B$ is a triangle. It has $AB=AB'$, so $\angle B=\angle B'$ by the {{ref:thm-iso}}. Now the right angles, these equal angles and the hypotenuses give AAS.
 
 ### Practice
 
@@ -594,7 +594,7 @@ $\angle BPX$ is an exterior angle of triangle $ABP$, so $\angle BPX=\angle BAP+2
 
 In triangles $ABM$ and $ECM$: $BM=CM$, the angles at $M$ are vertical, and $\angle ABM=\angle ECM$ are alternate interior angles for $AB\parallel DE$. By ASA they are congruent, so $CE=AB$, and $DE=DC+AB$.
 
-It remains to show $AD=DE$. The parallel lines give $\angle DEA=\angle EAB$, and the bisector gives $\angle EAB=\angle DAE$. So triangle $DAE$ has equal angles at $A$ and $E$, and $AD=DE$ by {{ref:thm-iso}}.`
+It remains to show $AD=DE$. The parallel lines give $\angle DEA=\angle EAB$, and the bisector gives $\angle EAB=\angle DAE$. So triangle $DAE$ has equal angles at $A$ and $E$, and $AD=DE$ by the {{ref:thm-iso}}.`
     },
     "ex-kite": {
       kind: "example",
@@ -604,7 +604,7 @@ It remains to show $AD=DE$. The parallel lines give $\angle DEA=\angle EAB$, and
 {{fig:kite}}`,
       solution: String.raw`Triangles $ABC$ and $ADC$ have $AB=AD$, $CB=CD$ and the shared side $AC$. They are congruent by SSS, so $\angle BAC=\angle DAC$ and $\angle BCA=\angle DCA$. That is the first claim.
 
-For the second, look at which points are equally far from $B$ and $D$. $A$ is one, since $AB=AD$. $C$ is another, since $CB=CD$. By {{ref:thm-pbis}} both lie on the perpendicular bisector of $BD$, and there is only one line through $A$ and $C$. So $AC$ __is__ that perpendicular bisector.
+For the second, look at which points are equally far from $B$ and $D$. $A$ is one, since $AB=AD$. $C$ is another, since $CB=CD$. By the {{ref:thm-pbis}} both lie on the perpendicular bisector of $BD$, and there is only one line through $A$ and $C$. So $AC$ __is__ that perpendicular bisector.
 
 The other diagonal does not usually bisect $AC$. In {{ref:fig:kite}}, $K$ is the midpoint of $BD$ and not of $AC$.`
     },
@@ -660,7 +660,7 @@ $\angle B=90^\circ-20^\circ=70^\circ$, so $\angle EBG=35^\circ$, and in the righ
       problem: String.raw`In an acute triangle $ABC$ the altitudes $BE$ and $CF$ are equal. Prove that $AB=AC$ ({{ref:fig:alts}}).
 
 {{fig:alts}}`,
-      solution: String.raw`Look at the overlapping triangles $BCE$ and $CBF$. They have right angles at $E$ and $F$, they share the hypotenuse $BC$, and $BE=CF$. By HL ({{ref:thm-hl}}) they are congruent, with $B$ matching $C$, so $\angle BCE=\angle CBF$. These are the angles $C$ and $B$ of the original triangle, so $AB=AC$ by {{ref:thm-iso}}.
+      solution: String.raw`Look at the overlapping triangles $BCE$ and $CBF$. They have right angles at $E$ and $F$, they share the hypotenuse $BC$, and $BE=CF$. By HL ({{ref:thm-hl}}) they are congruent, with $B$ matching $C$, so $\angle BCE=\angle CBF$. These are the angles $C$ and $B$ of the original triangle, so $AB=AC$ by the {{ref:thm-iso}}.
 
 The triangles $ABE$ and $ACF$ also work: they have right angles, the shared angle $A$ and $BE=CF$, so AAS gives $AB=AC$ directly.`
     },
@@ -789,7 +789,7 @@ The line $AC$ also crosses both lines. The angle $x^\circ$ and $\angle BCA$ are 
 {{fig:base}}`,
       solution: String.raw`$AB$ and $AC$ are sides of triangles $ABD$ and $ACE$. Two pairs of sides are given: $BD=CE$ and $AD=AE$. The angles between them are $\angle ADB$ and $\angle AEC$. Triangle $ADE$ is isosceles, so $\angle ADE=\angle AED$, and the angles we want are their supplements, so they are equal too. By SAS, $\triangle ABD\cong\triangle ACE$ and $AB=AC$.
 
-A second way: let $M$ be the midpoint of $DE$. Then $AM\perp BC$ by {{ref:thm-iso}}, and $M$ is also the midpoint of $BC$, since $BD=EC$. So $A$ is on the perpendicular bisector of $BC$.`
+A second way: let $M$ be the midpoint of $DE$. Then $AM\perp BC$ by the {{ref:thm-iso}}, and $M$ is also the midpoint of $BC$, since $BD=EC$. So $A$ is on the perpendicular bisector of $BC$.`
     },
     "r-cayley10": {
       kind: "practice", slug: "2010-cayley-contest-18", answer: "E", prompt: "Enter the letter of your choice.",

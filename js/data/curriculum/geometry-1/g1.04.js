@@ -110,7 +110,7 @@ In a $30$-$60$-$90$ triangle start from the __shortest__ side, the one opposite 
 
 One more fact about halves. In a right triangle, the midpoint of the hypotenuse is special.
 
-:::corollary cor-hmed | Median to the hypotenuse | median to the hypotenuse
+:::corollary cor-hmed | Median to the hypotenuse | hypotenuse median rule
 In a right triangle the midpoint of the hypotenuse is equally far from all three vertices. So the median to the hypotenuse is half of the hypotenuse.
 :::
 
@@ -243,7 +243,7 @@ In a problem we know the three sides, and want the altitude. Both right triangle
 
 {{item:ex-out}}
 
-The converse in {{ref:thm-pyth}} tells you beforehand whether the foot is inside: it falls outside the base exactly when one of the angles at the base is obtuse.
+The converse in the {{ref:thm-pyth}} tells you beforehand whether the foot is inside: it falls outside the base exactly when one of the angles at the base is obtuse.
 
 {{item:c-foot}}
 
@@ -371,7 +371,7 @@ The distance is $\sqrt{10^2+8^2}=\sqrt{164}$, a little less than $\sqrt{169}=13$
     },
     "p-cayley04": {
       kind: "practice", slug: "2004-cayley-contest-9", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The top of $CD$ is $12$ m higher than $A$, and $16$ m away across. So $AC=\sqrt{12^2+16^2}=20$. The rope from $B$ on the ground has length $\sqrt{16^2+30^2}=34$, which is twice $8,15,17$. The total is $54$ m, choice (A).`
+      solution: String.raw`The top of $CD$ is $12$ m higher than $A$, and $16$ m away across. So $AC=\sqrt{12^2+16^2}=20$. The rope from $B$ on the ground has length $\sqrt{16^2+30^2}=34$, because $16,30,34$ is twice $8,15,17$. The total is $54$ m, choice (A).`
     },
     "p-aime06": {
       kind: "practice", slug: "2006-aime-i-1", answer: "84", prompt: "Enter a number.",
@@ -501,7 +501,7 @@ $$x=\frac2{\sqrt3-1}=\frac{2(\sqrt3+1)}{3-1}=1+\sqrt3.$$`
     },
     "p-hmmt14": {
       kind: "practice", slug: "2014-hmmt-november-general-2", answer: "sqrt(3)", prompt: "Enter an exact value.",
-      solution: String.raw`$D$ is the midpoint of the hypotenuse, so $DB=DC$ by {{ref:cor-hmed}}. With $BD=BC$, triangle $BCD$ is equilateral and $\angle C=60^\circ$. So $\frac{AB}{BC}=\sqrt3$.`
+      solution: String.raw`$D$ is the midpoint of the hypotenuse, so $DB=DC$ by the {{ref:cor-hmed}}. With $BD=BC$, triangle $BCD$ is equilateral and $\angle C=60^\circ$. So $\frac{AB}{BC}=\sqrt3$.`
     },
     "p-ahsme53": {
       kind: "practice", slug: "1953-ahsme-33", answer: "C", prompt: "Enter the letter of your choice.",
@@ -834,7 +834,7 @@ $$x=\frac{\sqrt3/2}{1+\sqrt3}=\frac{\sqrt3(\sqrt3-1)}{2\cdot2}=\frac{3-\sqrt3}4.
       problem: String.raw`A median of a triangle is half as long as the side to which it is drawn. Prove that the triangle has a right angle.`,
       solution: String.raw`Let $M$ be the midpoint of $AB$ and $CM=\frac12AB$. Then $MA=MB=MC$, so triangles $AMC$ and $BMC$ are isosceles. Let their base angles be $\alpha$ (at $A$ and $C$) and $\beta$ (at $B$ and $C$).
 
-The angles of triangle $ABC$ are $\alpha$, $\beta$ and $\alpha+\beta$, with sum $2\alpha+2\beta=180^\circ$. So $\angle C=\alpha+\beta=90^\circ$. This is the converse of {{ref:cor-hmed}}.`
+The angles of triangle $ABC$ are $\alpha$, $\beta$ and $\alpha+\beta$, with sum $2\alpha+2\beta=180^\circ$. So $\angle C=\alpha+\beta=90^\circ$. This is the converse of the {{ref:cor-hmed}}.`
     },
     "ch-amc07": {
       kind: "practice", slug: "2007-amc-10a-19", answer: "C", prompt: "Enter the letter of your choice.",
@@ -887,7 +887,7 @@ From the first, $y=5-5x$. Then $x+25-25x=7$, so $x=\frac34$. The area is $\frac1
 
 Take $AC=CD=4$ and $DE=EB=3$. Then $CE=5$ and $CB=8$, so $AB=\sqrt{16+64}=4\sqrt5$.
 
-The altitude from $C$ in the isosceles triangle $ACD$ meets $AD$ at its midpoint, and it is also the altitude to the hypotenuse $AB$. By {{ref:thm-alt}} its foot is at distance $\frac{AC^2}{AB}=\frac{16}{4\sqrt5}=\frac4{\sqrt5}$ from $A$. So $AD=\frac8{\sqrt5}$. Since $AB=\frac{20}{\sqrt5}$, $DB=\frac{12}{\sqrt5}$ and $AD:DB=2:3$, choice (A).`
+The altitude from $C$ in the isosceles triangle $ACD$ meets $AD$ at its midpoint, and it is also the altitude to the hypotenuse $AB$. By the {{ref:thm-alt}} its foot is at distance $\frac{AC^2}{AB}=\frac{16}{4\sqrt5}=\frac4{\sqrt5}$ from $A$. So $AD=\frac8{\sqrt5}$. Since $AB=\frac{20}{\sqrt5}$, $DB=\frac{12}{\sqrt5}$ and $AD:DB=2:3$, choice (A).`
     },
     "ch-chmmc25": {
       kind: "practice", slug: "2025-chmmc-individual-4", answer: "150", prompt: "Enter a number.",

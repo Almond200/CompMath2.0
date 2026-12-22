@@ -79,7 +79,7 @@ Two lines in a plane are __parallel__, written $\ell\parallel m$, if they never 
 
 Angles in the same position at the two crossings of {{ref:fig:transversal}}, such as 1 and 5, are __corresponding angles__. Picture sliding the upper line down the transversal without turning it. If the lines are parallel, it lands on the lower one, and each angle lands on its partner.
 
-:::theorem thm-corr | Corresponding angles | corresponding angles
+:::theorem thm-corr | Corresponding angles | corresponding angle theorem
 Let a transversal cross two lines.
 
 - If the lines are parallel, corresponding angles are equal.
@@ -90,14 +90,14 @@ This is the one fact about parallel lines that we take as known instead of provi
 
 Two more pairs are used all the time. Angles 4 and 6 in {{ref:fig:transversal}} lie between the lines on opposite sides of the transversal: they are __alternate interior angles__, and so are 3 and 5. Angles 4 and 5 lie between the lines on the same side: __same-side interior angles__, and so are 3 and 6.
 
-:::theorem thm-alt | Interior angles and parallel lines | alternate and same-side interior angles
+:::theorem thm-alt | Interior angles and parallel lines | interior angle theorem
 Let a transversal cross two lines. Each of these is true if the lines are parallel, and each one, if true, proves that they are:
 
 - two alternate interior angles are equal;
 - two same-side interior angles add to $180^\circ$.
 :::
 
-Angles 3 and 1 are vertical, so $\angle3=\angle1$ no matter what. So saying "$\angle3=\angle5$" is the same as saying "$\angle1=\angle5$", which is a pair of corresponding angles: {{ref:thm-corr}} settles both directions at once. Angles 4 and 1 make a straight angle, so $\angle4+\angle5=180^\circ$ says exactly that $\angle5=180^\circ-\angle4=\angle1$ again.
+Angles 3 and 1 are vertical, so $\angle3=\angle1$ no matter what. So saying "$\angle3=\angle5$" is the same as saying "$\angle1=\angle5$", which is a pair of corresponding angles: the {{ref:thm-corr}} settles both directions at once. Angles 4 and 1 make a straight angle, so $\angle4+\angle5=180^\circ$ says exactly that $\angle5=180^\circ-\angle4=\angle1$ again.
 
 Notice that the theorem goes both ways. __From__ parallel lines you get equal angles, and __from__ equal angles you get parallel lines. In a problem, always know which of the two you are using.
 
@@ -117,7 +117,7 @@ The three angles of every triangle add to $180^\circ$.
 
 {{fig:sum}}
 
-Let the triangle be $ABC$, and draw through $C$ the line $DE$ parallel to $AB$ ({{ref:fig:sum}}). Then $\angle DCA=\angle A$ and $\angle ECB=\angle B$, both by {{ref:thm-alt}}. The three angles at $C$ fill one side of the line $DE$, so
+Let the triangle be $ABC$, and draw through $C$ the line $DE$ parallel to $AB$ ({{ref:fig:sum}}). Then $\angle DCA=\angle A$ and $\angle ECB=\angle B$, both by the {{ref:thm-alt}}. The three angles at $C$ fill one side of the line $DE$, so
 $$\angle A+\angle ACB+\angle B=180^\circ.$$
 The line $DE$ was not part of the triangle. We drew it because the three angles were in three different places, and a parallel line is a way to move an angle to a new place without changing it. That is the idea to keep: __when an angle is in the wrong place, move it with a parallel.__
 
@@ -191,7 +191,7 @@ A good proof names its angles so that a reader can follow without watching your 
 
 ### Converses and counterexamples
 
-Swap the hypothesis and the conclusion of a statement and you get its __converse__. A true statement may have a false converse. "If an animal is a cat, then it has four legs" is true, and its converse is not. {{ref:thm-corr}} is really a statement together with its converse, and we needed both halves to be true.
+Swap the hypothesis and the conclusion of a statement and you get its __converse__. A true statement may have a false converse. "If an animal is a cat, then it has four legs" is true, and its converse is not. The {{ref:thm-corr}} is really a statement together with its converse, and we needed both halves to be true.
 
 {{item:c-converse}}
 
@@ -268,7 +268,7 @@ Vertical angles are equal ({{ref:thm-vert}}). Corresponding angles are equal exa
 
 ### Where this goes next
 
-Angles alone can't tell you a length. Two triangles with the same three angles can have very different sizes. The next chapter asks how much information does pin a triangle down, and uses it to carry both lengths and angles from one triangle to another.`
+Angles alone can't tell you a length. Two triangles with the same three angles can have very different sizes. The next chapter asks how much information pins a triangle down, and uses it to carry both lengths and angles from one triangle to another.`
   },
   items: {
     "c-open": {
@@ -485,7 +485,7 @@ Line $TU$ passes through $Q$, so $\angle RQU$ is vertical to $\angle TQP$ and eq
       q: String.raw`All three statements are true. Which one also has a true __converse__?`,
       choices: [String.raw`If two angles are vertical angles, then they are equal.`, String.raw`If a triangle has an obtuse angle, then its other two angles are acute.`, String.raw`If two lines are parallel, then the alternate interior angles made by a transversal are equal.`],
       answer: "C",
-      solution: String.raw`The converse of the third is the other half of {{ref:thm-alt}}, and it is true. The converse of the first says that equal angles are vertical angles. Two $50^\circ$ angles on different pages are a counterexample. The converse of the second says that a triangle with two acute angles has an obtuse third angle. Every triangle has two acute angles, and a triangle with angles $60^\circ$, $60^\circ$, $60^\circ$ has no obtuse one.`
+      solution: String.raw`The converse of the third is the other half of the {{ref:thm-alt}}, and it is true. The converse of the first says that equal angles are vertical angles. Two $50^\circ$ angles on different pages are a counterexample. The converse of the second says that a triangle with two acute angles has an obtuse third angle. Every triangle has two acute angles, and a triangle with angles $60^\circ$, $60^\circ$, $60^\circ$ has no obtuse one.`
     },
     "ex-counter": {
       kind: "example",
@@ -536,7 +536,7 @@ One triangle rules out the rest. Take the angles at $A$ and $D$ as $x=40^\circ$ 
 
 Now look at the lines $PX$ and $QY$ with the same transversal $PQ$. $X$ is inside $\angle APQ$ and $Y$ is inside $\angle PQB$, so $X$ and $Y$ are on opposite sides of $PQ$, and $\angle XPQ$ and $\angle PQY$ are alternate interior angles. They are equal, so $PX\parallel QY$.
 
-The proof uses {{ref:thm-alt}} twice, once in each direction.`
+The proof uses the {{ref:thm-alt}} twice, once in each direction.`
     },
     "p-extbis": {
       kind: "practice", proof: true,
@@ -564,7 +564,7 @@ A common slip is to set the two expressions __equal__, which gives $x=10$ and an
       q: String.raw`Erase the arrowheads from {{ref:fig:parx}}, so that nobody says the lines are parallel. What can you say about $x$ now?`,
       choices: [String.raw`Still $x=17$: the lines look parallel.`, String.raw`$x=10$, since the angles must be equal.`, String.raw`$x$ is not determined, and the lines are parallel exactly when $x=17$.`],
       answer: "C",
-      solution: String.raw`Without parallel lines nothing ties the two angles together, and many values of $x$ are possible. For $x=10$, both angles are $55^\circ$, their sum is $110^\circ$, and the two lines meet on the right. But the converse half of {{ref:thm-alt}} still speaks: the lines are parallel if the sum is $180^\circ$, which happens only for $x=17$. The same equation answers two different questions, "given parallel, find $x$" and "which $x$ makes them parallel?"`
+      solution: String.raw`Without parallel lines nothing ties the two angles together, and many values of $x$ are possible. For $x=10$, both angles are $55^\circ$, their sum is $110^\circ$, and the two lines meet on the right. But the converse half of the {{ref:thm-alt}} still speaks: the lines are parallel if the sum is $180^\circ$, which happens only for $x=17$. The same equation answers two different questions, "given parallel, find $x$" and "which $x$ makes them parallel?"`
     },
     "ex-fermat": {
       kind: "example", slug: "2004-fermat-contest-13",

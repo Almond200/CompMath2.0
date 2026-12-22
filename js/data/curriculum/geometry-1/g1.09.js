@@ -1126,10 +1126,10 @@ $$p^2+q^2+r^2=2(a^2+b^2+c^2)=2d^2.$$`
     },
     "c-sec": {
       kind: "checkpoint",
-      q: String.raw`A plane cuts the top face of a cube in a segment and also cuts the bottom face in a segment. What is always true about these two segments?`,
-      choices: [String.raw`They have the same length.`, String.raw`They are perpendicular.`, String.raw`One is exactly below the other.`, String.raw`They are parallel.`],
+      q: String.raw`Which of these polygons can __not__ be a section of a cube?`,
+      choices: [String.raw`an equilateral triangle`, String.raw`a rectangle that is not a square`, String.raw`a pentagon`, String.raw`a regular pentagon`],
       answer: "D",
-      solution: String.raw`The two lines are in the cutting plane and never meet, because the top and the bottom never meet. So they are parallel, choice (D). Their lengths can be different, for example when the section is a trapezoid. And one is below the other only if the plane is vertical.`
+      solution: String.raw`A section with five sides uses five of the six faces, so among them are two pairs of opposite faces. On each pair the sides are parallel. So a pentagon in a cube has two pairs of parallel sides, and a regular pentagon has none. The answer is (D). Other pentagons do occur, as {{ref:ex-pent}} will show. A plane that cuts off a corner evenly gives an equilateral triangle, and the plane through two opposite parallel edges gives a rectangle with sides in the ratio $1:\sqrt2$.`
     },
     "ex-three": {
       kind: "example",
@@ -1170,7 +1170,7 @@ The perimeter is $3\sqrt2+6\sqrt{13}$. As a check, $PR$ and $TG$ lie on parallel
 
 {{fig:hexa05}}
 
-The cube looks the same from both ends of its space diagonal, and turning it by $120^\circ$ around this diagonal keeps the hexagon. So the angles are equal, too, and the hexagon is regular. By G1.7.2 it consists of six equilateral triangles with side $2\sqrt2$:
+The cube looks the same from both ends of its space diagonal, and turning it by $120^\circ$ around this diagonal keeps the hexagon. So the angles are equal, too, and the hexagon is regular. By G1.7.1 it consists of six equilateral triangles with side $2\sqrt2$:
 $$6\cdot\tfrac{\sqrt3}4\cdot8=12\sqrt3\approx20.8.$$
 The surface of the cube is $6\cdot16=96$. The two pieces are congruent, so each has half of it, $48$, and also the cut. That is $48+20.8\approx69$, choice (A).`
     },

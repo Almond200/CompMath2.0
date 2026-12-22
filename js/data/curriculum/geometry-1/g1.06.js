@@ -16,7 +16,7 @@ For two of these points the cause is a short chain of equal distances, like the 
 
 ### What you need
 
-- Points equally far from $A$ and $B$ are exactly the points of the perpendicular bisector of $AB$ (G1.2.5).
+- Points equally far from $A$ and $B$ are exactly the points of the perpendicular bisector of $AB$, and points equally far from the sides of an angle are on its bisector (G1.2.5).
 - Similar triangles and midsegments (G1.3), and triangle areas (G1.3 and G1.5).
 - The Pythagorean theorem, the median to the hypotenuse and the special right triangles (G1.4).`
   },
@@ -100,7 +100,7 @@ In {{ref:fig:equi}}, $O$, the midpoint of a side and a vertex form a $30$-$60$-$
 {{item:p-rmid}}`
     },
     "G1.6.2": {
-      body: String.raw`Now ask for a point equally far from the three sides. The distance from a point to a line is measured along the perpendicular, and that gives right triangles.
+      body: String.raw`Now ask for a point equally far from the three sides. The distance from a point to a line is measured along the perpendicular, and that gives right triangles. We met the answer for two sides in G1.2.5, and here is the reason again.
 
 In {{ref:fig:bisloc}} the point $P$ is inside the angle at $A$, with perpendiculars $PE$ and $PF$ to the sides.
 
@@ -118,7 +118,7 @@ The rest goes as before. The bisectors of angles $B$ and $C$ meet at a point $I$
 
 Let $r$ be the distance from $I$ to the sides, and draw the circle with center $I$ and radius $r$. How does it meet a side?
 
-:::theorem thm-touch | Radius and tangent | radius and tangent
+:::theorem thm-touch | Radius and tangent | radius-tangent rule
 If a line is perpendicular to a radius at its end $T$ on the circle, the line meets the circle only at $T$. Such a line is called __tangent__ to the circle. Conversely, a line that meets a circle only at $T$ is perpendicular to the radius to $T$.
 :::
 
@@ -338,7 +338,7 @@ A triangle with sides $a,b,c$ and semiperimeter $s=\frac12(a+b+c)$ has area
 $$K=\sqrt{s(s-a)(s-b)(s-c)}.$$
 :::
 
-The factors $s-a$, $s-b$, $s-c$ are old friends. They are the tangent lengths of {{ref:thm-tan}}.
+The factors $s-a$, $s-b$, $s-c$ are old friends. They are the lengths of the tangents from the three vertices ({{ref:thm-tan}}).
 
 The formula belongs to a triangle, so check the triangle inequality before using it.
 
@@ -646,7 +646,7 @@ Since $B+C=180^\circ-A$, this is $\frac12(180^\circ-A)$, choice (C).`
 
 {{fig:semi16}}
 
-By {{ref:thm-touch}} it is perpendicular to $AC$. So $MT$ is the altitude to the hypotenuse in right triangle $AMC$, whose legs are $8$ and $15$ and whose hypotenuse is $17$. Writing its area twice gives $17r=8\cdot15$ and $r=\frac{120}{17}$, choice (B).`
+By the {{ref:thm-touch}} it is perpendicular to $AC$. So $MT$ is the altitude to the hypotenuse in right triangle $AMC$, whose legs are $8$ and $15$ and whose hypotenuse is $17$. Writing its area twice gives $17r=8\cdot15$ and $r=\frac{120}{17}$, choice (B).`
     },
     "p-70": {
       kind: "practice", slug: "1970-ahsme-27", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1191,7 +1191,7 @@ The triangle inequality needs $AB<AC+2016$, so $AB<4032-AB+2016$ and $AB<3024$. 
     "ch-hm15": {
       kind: "practice", slug: "2015-hmmt-november-general-7", answer: "252", prompt: "Enter a number.",
       hints: [String.raw`What do $MI$ and $NI$ equal?`, String.raw`You know the sum of the legs and the hypotenuse. Do you need the legs?`],
-      solution: String.raw`As in {{ref:thm-inc}}, $AI$ and $BI$ are bisectors, and $MN\parallel AB$ gives $MI=MA$ and $NI=NB$ ({{ref:fig:hmmt15}}).
+      solution: String.raw`As in the {{ref:thm-inc}}, $AI$ and $BI$ are bisectors, and $MN\parallel AB$ gives $MI=MA$ and $NI=NB$ ({{ref:fig:hmmt15}}).
 
 {{fig:hmmt15}}
 
