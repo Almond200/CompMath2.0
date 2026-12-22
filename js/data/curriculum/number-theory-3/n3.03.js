@@ -3,13 +3,13 @@ window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
 window.MATH_CURRICULUM["number-theory-3/N3.3"] = {
   title: "Prime Valuations, Factorials and Exponent Lifting",
   opening: {
-    body: String.raw`The numbers $1500$ and $2500$ each end in exactly two zeros. Their sum $4000$ ends in three, and so does their difference $1000$. The pair $2500$ and $7500$ does better: the sum is $10000$, with four zeros. Adding or subtracting two numbers never loses zeros, but it can gain any number of them, and when the two numbers are equal the difference has no last nonzero digit at all.
+    body: String.raw`The numbers $1500$ and $2500$ each end in exactly two zeros. Their sum $4000$ ends in three, and so does their difference $1000$. The pair $2500$ and $7500$ does better: the sum is $10000$, with four zeros. Adding or subtracting two numbers that end in the same number of zeros never loses zeros, but it can gain any number of them, and when the two numbers are equal the difference has no last nonzero digit at all.
 
 What decides the gain is not the zeros but the digits in front of them. Write $x=a\cdot10^4$ and $y=b\cdot10^4$. Then $x+y$ ends in at least six zeros exactly when $a+b$ is a multiple of $100$. So to settle a question about six zeros, it is enough to know $x$ and $y$ modulo $10^6$: the four zeros and the two digits in front of them.
 
 {{item:c-open}}
 
-This chapter is about the exact power of a prime that divides a number: its __valuation__. Number Theory II proved the rules for $v_p$ of a product and of a sum with distinct valuations, Legendre's formula for $v_p(n!)$, Kummer's theorem on carries, Lucas's theorem and the lifting lemma for $v_p\left(a^n-b^n\right)$ (N2.5). Here we go one step further each time. Section 1 handles sums whose smallest valuations tie, including fractions such as $1+\frac12+\dots+\frac1n$. Section 2 finds the unit left in $n!$ after the primes $p$ are removed, which gives the last nonzero digit, and counts the entries of a row of Pascal's triangle by their valuation. Section 3 turns the lifting lemma into the exact order of a unit modulo $p^k$. Section 4 finds the common factors of $a^m+1$ and $a^n+1$. Section 5 optimizes over factorials and binomial coefficients, and Section 6, an extension, lifts solutions of $x^j\equiv c$ from $p^k$ to $p^{k+1}$ and counts them.
+This chapter is about the exact power of a prime that divides a number: its __valuation__. Number Theory II proved the rules for $v_p$ of a product and of a sum with distinct valuations, Legendre's formula for $v_p(n!)$, Kummer's theorem on carries, Lucas's theorem and the lifting lemma for $v_p\left(a^n-b^n\right)$ (N2.5). Here we go one step further each time. Section 1 handles sums whose smallest valuations tie, including fractions such as $1+\frac12+\dots+\frac1n$. Section 2 finds the unit left in $n!$ after the primes $p$ are removed, which gives the last nonzero digit, and counts the entries of a row of Pascal's triangle by their valuation. Section 3 turns the lifting lemma into the exact order of a unit modulo $p^k$. Section 4 finds the common factors of $a^m+1$ and $a^n+1$. Section 5 optimizes over factorials and binomial coefficients, and Section 6, an extension, lifts solutions of $x^j\equiv c$ from $p^k$ to $p^{k+1}$ and counts them. Nothing else in this chapter before the Challenge Problems depends on Section 6, and of those only {{ref:h-aime25}} uses it; N3.5.3 builds on its lifting rule.
 
 ### From the earlier chapters
 
@@ -30,6 +30,8 @@ The chapter leans on N2.5 throughout, on the order of a unit (N2.2.3) and on N3.
 Valuations extend to fractions. For a nonzero rational number $r=a/b$, put $v_p(r)=v_p(a)-v_p(b)$. This does not depend on how $r$ is written, and the product rule still holds. In lowest terms, $p$ divides the denominator of $r$ exactly when $v_p(r)<0$, and then $p^{-v_p(r)}$ is the exact power of $p$ in the denominator. We also put $v_p(0)=\infty$: zero is divisible by every power of $p$.
 
 The rule for sums says that when one term has a strictly smaller valuation than all the others, the sum has that valuation. When the smallest valuation is shared, divide it out and look at what is left.
+
+{{item:c-share}}
 
 :::theorem tie | Terms tied at the minimum | divide out, test the unit sum
 Let $x_1,\dots,x_r$ be nonzero rational numbers, let $m=\min_iv_p(x_i)$, and let $T$ be the set of indices with $v_p(x_i)=m$. Write $u_i=x_i/p^m$ for $i\in T$, so that $v_p(u_i)=0$. Then
@@ -164,7 +166,7 @@ Let $a$ be odd, $a\ne\pm1$.
 
 __Proof.__ The order divides $\varphi\left(2^k\right)=2^{k-1}$, so it is a power of $2$. For $a\equiv1\pmod4$, $v_2(a+1)=1$, and the lifting lemma gives $v_2\left(a^t-1\right)=v_2(a-1)+v_2(t)=s+v_2(t)$ for every $t$, odd or even. For $a\equiv3\pmod4$ and $k\ge2$, an odd exponent gives $v_2\left(a^t-1\right)=v_2(a-1)=1<k$, so $t$ is even, and then $v_2\left(a^t-1\right)=v_2(a-1)+v_2(a+1)+v_2(t)-1=s+v_2(t)-1$. In both cases solve for the least power of $2$.
 
-For example $s=3$ for $a=3$ (as $3^2-1=8$) and $s=2$ for $a=5$, so both have order $2^{k-2}$ modulo $2^k$ for $k\ge3$. That is the largest possible: every odd square is $1$ modulo $8$, so no odd number has order $2^{k-1}$ when $k\ge3$.
+For example $s=3$ for $a=3$ (as $3^2-1=8$) and $s=2$ for $a=5$, so both have order $2^{k-2}$ modulo $2^k$ for $k\ge3$. That is the largest possible: every odd square is $1$ modulo $8$, so part 1 applied to $a^2$ gives $a^{2^{k-2}}\equiv1\pmod{2^k}$, and no odd number has order $2^{k-1}$ when $k\ge3$.
 
 {{item:e-two}}
 
@@ -181,7 +183,7 @@ For example $s=3$ for $a=3$ (as $3^2-1=8$) and $s=2$ for $a=5$, so both have ord
     "N3.3.4": {
       body: String.raw`### Sums of powers
 
-Number Theory II proved $\gcd\left(a^m-1,a^n-1\right)=a^{\gcd(m,n)}-1$ by comparing orders (N2.4). Sums of powers behave differently, because $a^m\equiv-1$ pins down the power of $2$ in $m$ (N3.2.1): if $a$ has order $d$ modulo $q$ and $a^m\equiv-1\pmod q$, then $d$ is even and $m\equiv d/2\pmod d$, so $v_2(m)=v_2(d)-1$.
+Number Theory II proved $\gcd\left(a^m-1,a^n-1\right)=a^{\gcd(m,n)}-1$ by comparing orders (N2.4.3). Sums of powers behave differently, because $a^m\equiv-1$ pins down the power of $2$ in $m$ (N3.2.1): if $a$ has order $d$ modulo $q$ and $a^m\equiv-1\pmod q$, then $d$ is even and $m\equiv d/2\pmod d$, so $v_2(m)=v_2(d)-1$.
 
 :::theorem gcdsum | Common factors of $a^m\pm1$ and $a^n+1$ | compare $v_2(m)$ and $v_2(n)$
 Let $a\ge2$, $m,n\ge1$ and $g=\gcd(m,n)$.
@@ -192,7 +194,7 @@ Let $a\ge2$, $m,n\ge1$ and $g=\gcd(m,n)$.
 
 __Proof.__ __Odd prime powers.__ Let $q^k$ be a power of an odd prime dividing $a^n+1$, and let $d$ be the order of $a$ modulo $q^k$. Then $v_2(n)=v_2(d)-1$ and $n$ is an odd multiple of $d/2$.
 
-If $q^k$ also divides $a^m+1$, the same holds for $m$, so $v_2(m)=v_2(n)$, which proves that no odd prime divides the gcd in part 2. In part 1, $d/2$ divides $g$ and $v_2(g)=v_2(n)=v_2(d/2)$, so $g$ is an odd multiple of $d/2$. Then $a^g=\left(a^{d/2}\right)^{g/(d/2)}\equiv-1\pmod{q^k}$, because $a^{d/2}\equiv-1$: its square is $1$, it is not $1$, and modulo an odd prime power the only square roots of $1$ are $\pm1$.
+If $q^k$ also divides $a^m+1$, the same holds for $m$, so $v_2(m)=v_2(n)$, which proves that no odd prime divides the gcd in part 2. In part 1, $d/2$ divides $g$ and $v_2(g)=v_2(n)=v_2(d/2)$, so $g$ is an odd multiple of $d/2$. Then $a^g=\left(a^{d/2}\right)^{g/(d/2)}\equiv-1\pmod{q^k}$, because $a^{d/2}\equiv-1$: its square is $1$, it is not $1$, and modulo an odd prime power the only square roots of $1$ are $\pm1$ (if $q^k\mid(x-1)(x+1)$, the odd prime $q$ cannot divide both factors, whose difference is $2$).
 
 If instead $q^k$ divides $a^m-1$, then $d\mid m$, so $v_2(m)\ge v_2(d)>v_2(n)$, and again $g$ is an odd multiple of $d/2$.
 
@@ -237,7 +239,7 @@ Let $p$ be prime and $e\ge1$. The least $n$ with $v_p(n!)\ge e$ is $n=pm$, where
 
 __Proof.__ $v_p(n!)$ is nondecreasing and increases only when $n$ passes a multiple of $p$, so the least $n$ is a multiple of $p$. By Legendre's formula $\lfloor pm/p^i\rfloor=\lfloor m/p^{i-1}\rfloor$, so $v_p\left((pm)!\right)=m+v_p(m!)$. For a composite $N$, $N\mid n!$ exactly when every $p^e\parallel N$ divides $n!$, and each of these holds from its own threshold on.
 
-The prime that sets the answer is the one whose supply grows slowest compared with its demand, and it is often not the largest prime of $N$ ({{ref:e-12}}). Near the threshold the digit form $v_p(n!)=\frac{n-s_p(n)}{p-1}$ is the quickest test.
+The prime that sets the answer is the one whose supply grows slowest compared with its demand. It need not be the prime with the largest exponent in $N$ ({{ref:e-12}}). Near the threshold the digit form $v_p(n!)=\frac{n-s_p(n)}{p-1}$ is the quickest test.
 
 {{item:e-12}}
 
@@ -255,7 +257,7 @@ The prime that sets the answer is the one whose supply grows slowest compared wi
 
 ### A row is not monotone
 
-Along a row of Pascal's triangle the valuation jumps up and down. Row $8$ for $p=2$ reads $0,3,2,3,1,3,2,3,0$: the least $k$ with $4\mid\binom8k$ is $k=1$, but $k=4$ is not divisible by $4$. So "least $k$" questions about a row are not threshold questions; they are answered by the digits. The largest valuation in a row has a clean answer.
+Along a row of Pascal's triangle the valuation jumps up and down. Row $8$ for $p=2$ reads $0,3,2,3,1,3,2,3,0$: the least $k$ with $4\mid\binom8k$ is $k=1$, but $\binom84=70$ is not divisible by $4$. So "least $k$" questions about a row are not threshold questions; they are answered by the digits. The largest valuation in a row has a clean answer.
 
 :::theorem maxcarry | The most carries in a row | trailing digits $p-1$ block carries
 For a prime $p$ and $n\ge1$,
@@ -277,6 +279,8 @@ The values of $k$ that reach the maximum are counted column by column, as in {{r
     "N3.3.6": {
       body: String.raw`### One more digit
 
+__Extension.__ The rest of this chapter does not use this section, apart from {{ref:h-aime25}}. N3.5.3 builds on its lifting rule to count square roots modulo $p^k$.
+
 Suppose $x$ solves $x^j\equiv c\pmod{p^k}$. Which of the $p$ numbers $x+tp^k$, $0\le t<p$, solve it modulo $p^{k+1}$?
 
 :::theorem lift | Lifting a solution of $x^j\equiv c$ | unit slope: one lift; zero slope: all or none
@@ -292,7 +296,7 @@ Case 1 is the usual situation for a unit $x$ and $p\nmid j$, and then the number
 
 ### Images and fibres
 
-The other way to count is through a generator. Modulo an odd prime power the units are cyclic: take a primitive root $g$ modulo $p$ with $g^{p-1}\not\equiv1\pmod{p^2}$ (if $g$ fails, $g+p$ works, since $(g+p)^{p-1}\equiv g^{p-1}-pg^{p-2}\pmod{p^2}$), and {{ref:olift}} gives it order $\varphi\left(p^k\right)$. Then N3.2.4 says that on the units $x\mapsto x^j$ takes $\varphi\left(p^k\right)/e$ values, each exactly $e$ times, where $e=\gcd\left(j,\varphi\left(p^k\right)\right)$. Lifting tells which residues are values, and the generator tells how many preimages each has. These are different questions: the image can be small while each fibre is large.
+The other way to count is through a generator. Modulo an odd prime power the units are cyclic: take a primitive root $g$ modulo $p$ with $g^{p-1}\not\equiv1\pmod{p^2}$ (if $g$ fails, $g+p$ works, since $(g+p)^{p-1}\equiv g^{p-1}-pg^{p-2}\pmod{p^2}$), and {{ref:olift}} gives it order $\varphi\left(p^k\right)$. Then N3.2.4 says that on the units $x\mapsto x^j$ takes $\varphi\left(p^k\right)/e$ values, each exactly $e$ times, where $e=\gcd\left(j,\varphi\left(p^k\right)\right)$. Lifting tells which residues are values, and the generator tells how many preimages each has: the size of its __fibre__, the set of $x$ that map to it. These are different questions: the image can be small while each fibre is large.
 
 {{item:e-cube}}
 
@@ -355,6 +359,13 @@ N3.4 works prime by prime with divisor sums and multiplicative functions. N3.5 l
       q: String.raw`Let $x=a\cdot10^4$ and $y=b\cdot10^4$, where $1\le a,b\le99$ and neither $a$ nor $b$ is a multiple of $10$, so each of $x$ and $y$ ends in exactly four zeros. For how many ordered pairs $(a,b)$ does $x+y$ end in at least six zeros?`,
       solution: String.raw`$x+y=(a+b)\cdot10^4$, so we need $100\mid a+b$. Since $2\le a+b\le198$, this means $a+b=100$. Any $a$ from $1$ to $99$ that is not a multiple of $10$ works, and then $b=100-a$ is not a multiple of $10$ either. That leaves $99-9=\boxed{90}$ pairs.`
     },
+    "c-share": {
+      kind: "checkpoint",
+      answer: "D",
+      q: String.raw`Let $x$ and $y$ be integers with $v_3(x)=v_3(y)=2$. Which statement is true?`,
+      choices: [String.raw`$v_3(x+y)=2$.`, String.raw`$v_3(x+y)\ge3$.`, String.raw`$v_3(x+y)=4$.`, String.raw`$v_3(x+y)\ge2$, with equality exactly when $\frac x9+\frac y9$ is not divisible by $3$.`],
+      solution: String.raw`Write $x=9a$ and $y=9b$ with $3\nmid a$ and $3\nmid b$. Then $x+y=9(a+b)$, so $v_3(x+y)\ge2$, with equality exactly when $3\nmid a+b$: (D) is true. (A) uses the rule for a sum with distinct valuations on two equal ones, but $9+18=27$ has valuation $3$. (B) holds at the prime $2$, where two odd numbers always add up to an even one, but here $9+9=18$ has valuation $2$. (C) adds the valuations, which is the rule for a product.`
+    },
     "e-tie": {
       kind: "example",
       title: String.raw`A tie that cancels more than once`,
@@ -410,7 +421,7 @@ __Count.__ For $n\le22$ the values are $6,7,8,18,19,20,21,22$, which is $8$ valu
 $$v_2\left(3^n-(-5)^n\right)=v_2\big(3-(-5)\big)=v_2(8)=3,$$
 so $n\le3$: $n=1$ and $n=3$ work. For even $n$ both powers are odd squares, so $3^n+5^n\equiv1+1=2\pmod8$ and $v_2=1<n$. The answer is $n\in\{1,3\}$; indeed $\frac{3+5}2=4$ and $\frac{27+125}8=19$.
 
-__The second sum.__ Write it as $3^n-b^n$ with $b=3$ for odd $n$. The same formula now reads $v_2\left(3^n-3^n\right)=v_2(3-3)=v_2(0)=\infty$: the sum is $0$, an integer, for every odd $n$. Had we computed $v_2(x+y)$ as if it were a positive number, we would have missed all of these. For even $n\ge2$ the sum is $2\cdot3^n/2^n$, which is not an integer. So the answer is: every odd $n$.
+__The second sum.__ Write it as $3^n-b^n$ with $b=3$ for odd $n$. The same formula now reads $v_2\left(3^n-3^n\right)=v_2(3-3)=v_2(0)=\infty$: the sum is $0$, an integer, for every odd $n$. Had we assumed that the sum is nonzero and looked for a finite valuation, we would have missed all of these. For even $n\ge2$ the sum is $2\cdot3^n/2^n$, which is not an integer. So the answer is: every odd $n$.
 
 __The lesson.__ Before assigning a finite valuation to $x^n+y^n$, check whether $x+y=0$. Of the Challenge problems, {{ref:h-smt23}} turns on exactly this.`
     },
@@ -420,7 +431,7 @@ __The lesson.__ Before assigning a finite valuation to $x^n+y^n$, check whether 
       answer: "D",
       solution: String.raw`Factor out $n!$:
 $$n!\left(1+(n+1)+(n+1)(n+2)\right)=n!\,(n+2)^2.$$
-For $n\ge10$, $n!$ is divisible by $4$ and by $25$. For $n\le9$, check: $(n+2)^2$ supplies the missing factor only at $n=8$, where $8!\cdot100$ works. At $n=3$ the product $6\cdot25$ has only one $2$, and at $n=5,9$ it has only one $5$. So $n=1,2,3,4,5,6,7,9$ fail: $8$ values, $\boxed{\textbf{(D)}}$.`
+For $n\ge10$, $n!$ is divisible by $4$ and by $25$. For $n\le4$, $n!$ has no factor $5$, so we would need $25\mid(n+2)^2$, which happens only at $n=3$, and $3!\cdot25=150$ is not a multiple of $100$. For $5\le n\le9$, $n!$ has one factor $5$ and at least three factors $2$, so we need $5\mid n+2$: only $n=8$, where $8!\cdot100$ works. So $n=1,2,3,4,5,6,7,9$ fail: $8$ values, $\boxed{\textbf{(D)}}$.`
     },
     "p-lehigh02": {
       kind: "practice",
@@ -446,7 +457,7 @@ __Combine.__ The two lists share $21,22,23$ and then $567,568,\dots,624$. The te
       kind: "practice",
       slug: "2009-aime-ii-7",
       answer: "401",
-      hints: [String.raw`Each term is $\binom{2i}i/4^i$. By Kummer's theorem, what is $v_2\binom{2i}i$? Then which term has the smallest $2$-adic valuation?`],
+      hints: [String.raw`What is the exact power of $2$ in each term? Which term has the smallest valuation $v_2$, and is it the only one?`],
       solution: String.raw`__The terms.__ $(2i)!!=2^ii!$ and $(2i-1)!!=\frac{(2i)!}{2^ii!}$, so the $i$th term is $\binom{2i}i/4^i$. Adding $i$ to itself in base $2$ carries once for every digit $1$ of $i$, so by Kummer's theorem $v_2\binom{2i}i=s_2(i)$, the number of ones in $i$. The term has valuation $s_2(i)-2i$, and every denominator is a power of $2$, so $b=1$.
 
 __The smallest valuation.__ Multiply the whole sum by $4^{2009}$. The $i$th term becomes an integer of valuation $s_2(i)+2(2009-i)$. For $i=2009=11111011001_2$ this is $8$. For $i\le2005$ it is at least $1+8=9$, and for $i=2006,2007,2008$ it is $8+6$, $9+4$ and $7+2$. So the minimum $8$ is attained once, and by {{ref:tie}} the numerator has valuation exactly $8$.
@@ -483,7 +494,7 @@ __No borrow.__ By Lucas's theorem, $(1+1)(2+1)(1+1)=12$ entries are not divisibl
 
 __One borrow.__ By {{ref:borrow}}:
 $$\begin{aligned}j=0&:\ (2-n_0)\,n_1\,(n_2+1)=1\cdot2\cdot2=4,\\j=1&:\ (2-n_1)\,n_2\,(n_0+1)=0.\end{aligned}$$
-A borrow out of column $1$ is impossible, because column $1$ holds the largest digit $2$. So $4$ entries are divisible by $3$ exactly once: $k=2+3k_1+9k_2$ with $k_1,k_2\in\{0,1\}$, that is $k=2,5,11,14$.
+With no borrow coming in, column $1$ cannot borrow, because it holds the largest digit $2$. So $4$ entries are divisible by $3$ exactly once: $k=2+3k_1+9k_2$ with $k_1,k_2\in\{0,1\}$, that is $k=2,5,11,14$.
 
 __The rest.__ $17-12-4=\boxed{1}$ entry is divisible by $9$. It is $k=8=022_3$: subtracting $022$ from $121$ borrows in column $0$ and again in column $1$ ({{ref:fig:borrow}}), so $v_3\binom{16}8=2$. Indeed $\binom{16}8=12870=2\cdot3^2\cdot5\cdot11\cdot13$.`
     },
@@ -529,7 +540,7 @@ Here the twos are scarcer: the product ends in $\boxed{161}$ zeros.`
       kind: "practice",
       slug: "2018-umd-hsmc-part-i-23",
       answer: "B",
-      solution: String.raw`$f(n)=v_5(n!)$ is nondecreasing, starts at $f(0)=f(1)=0$ and ends at $f(2018)=403+80+16+3=502$. It changes only at multiples of $5$, by $v_5(n)$, so at $n$ it skips $v_5(n)-1$ values. The skipped values number
+      solution: String.raw`$f(n)=v_5(n!)$ is nondecreasing, starts at $f(1)=0$ and ends at $f(2018)=403+80+16+3=502$. It changes only at multiples of $5$, by $v_5(n)$, so at $n$ it skips $v_5(n)-1$ values. The skipped values number
 $$\sum_{5\mid n\le2018}\left(v_5(n)-1\right)=80+16+3=99,$$
 one for each multiple of $25$, $125$ and $625$. Of the $503$ values $0,\dots,502$, $503-99=404$ occur, $\boxed{\textbf{(B)}}$.`
     },
@@ -655,7 +666,7 @@ __$F_5$.__ A prime factor is $1$ modulo $64$: the candidates are $193,257,449,57
       title: String.raw`Pairwise coprime numbers $10^k+1$`,
       solution: String.raw`__The numbers.__ An elementary integer is $10^k+1$ with $k\ge1$, so $S=\left\{10^k+1:1\le k\le2025\right\}$.
 
-__When two are coprime.__ By {{ref:gcdsum}} with $a=10$, $\gcd\left(10^a+1,10^b+1\right)$ is $10^{\gcd(a,b)}+1>1$ when $v_2(a)=v_2(b)$, and $1$ otherwise. So a subset is pairwise coprime exactly when its exponents have distinct values of $v_2$.
+__When two are coprime.__ By {{ref:gcdsum}} with $a=10$, $\gcd\left(10^j+1,10^k+1\right)$ is $10^{\gcd(j,k)}+1>1$ when $v_2(j)=v_2(k)$, and $1$ otherwise. So a subset is pairwise coprime exactly when its exponents have distinct values of $v_2$.
 
 __Count.__ For $k\le2025$, $v_2(k)$ takes the values $0,1,\dots,10$, since $2^{10}=1024\le2025<2048$. One exponent for each value, such as $1,2,4,\dots,1024$, gives the largest set: $\boxed{11}$ elements.`
     },
@@ -663,7 +674,7 @@ __Count.__ For $k\le2025$, $v_2(k)$ takes the values $0,1,\dots,10$, since $2^{1
       kind: "practice",
       slug: "2008-lehigh-math-contest-35",
       answer: "11111",
-      solution: String.raw`$9a_n=10^n-1$, so $9\gcd(a_{45},a_{140})=\gcd\left(10^{45}-1,10^{140}-1\right)=10^{\gcd(45,140)}-1=10^5-1$ (N2.4). The gcd is $a_5=\boxed{11111}$.`
+      solution: String.raw`$9a_n=10^n-1$, so $9\gcd(a_{45},a_{140})=\gcd\left(10^{45}-1,10^{140}-1\right)=10^{\gcd(45,140)}-1=10^5-1$ (N2.4.3). The gcd is $a_5=\boxed{11111}$.`
     },
     "p-umd04": {
       kind: "practice",
@@ -699,7 +710,7 @@ __Answer.__ $\gcd(2023,721)=\gcd(7\cdot17^2,7\cdot103)=7$. The terms run $0,1,2,
     },
     "e-12": {
       kind: "example",
-      title: String.raw`The binding prime is not the larger one`,
+      title: String.raw`The larger exponent need not bind`,
       answer: "105",
       problem: String.raw`Find the least $n$ such that $12^{50}$ divides $n!$.`,
       solution: String.raw`$12^{50}=2^{100}3^{50}$. Use {{ref:leastfact}} for each prime.
@@ -748,13 +759,13 @@ since $61\cdot60\cdot11/20=2013$. So $a_1=61$, $b_1=59$ and $|a_1-b_1|=2$, $\box
       answer: "2240",
       solution: String.raw`__Set up.__ Order $a\le b\le c$. Then $c<d$ (if $c=d$, then $a=b=1$ and $2+2d=37$). Put $k=d-c$, so
 $$\begin{gathered}(c+1)(c+2)\cdots(c+k)=a!\,b!,\\a+b=37-2c-k.\end{gathered}$$
-A prime in $(c,d]$ would divide $d!$ but not $a!b!c!$, so $c+1,\dots,d$ are all composite. Also $2c+k\le35$, so $c\le16$.
+A prime in $(c,d]$ would divide $d!$ but not $a!b!c!$, so $c+1,\dots,d$ are all composite. Also $a+b\ge2$, so $2c+k\le35$.
 
 __$k=1$.__ $d=a!b!$ and $a+b=38-2d\ge2$, so $d\le18$, and $a!b!\in\{1,2,4,6,12\}$. Then $a+b=38-2d\ge14$ is far too large for such small factorials.
 
 __$k=2$.__ $d(d-1)=a!b!$ with $a+b=39-2d$. Among $d(d-1)$ for $d\le18$, the products of two factorials are $2,6,12$ and $240=2!\cdot5!$. Only $d=16$ fits $a+b=39-32=7$: $(a,b,c,d)=(2,5,14,16)$, and $2!\,5!\,14!=240\cdot14!=16!$.
 
-__$k\ge3$.__ Three consecutive composites with $c\le16$ start at $c=7$ ($8,9,10$) or $c=13$ ($14,15,16$), and four do not occur. The products $720$ and $3360$ would need $a+b=20$ and $8$; with $a+b=20$ the product $a!b!$ is far larger than $720$, and with $a+b=8$ the products are $5040,1440,720,576$, none $3360$.
+__$k\ge3$.__ Now $2c\le32$, so $c\le16$. Three consecutive composites with $c\le16$ start at $c=7$ ($8,9,10$) or $c=13$ ($14,15,16$), and four do not occur. The products $720$ and $3360$ would need $a+b=20$ and $8$; with $a+b=20$ the product $a!b!$ is far larger than $720$, and with $a+b=8$ the products are $5040,1440,720,576$, none $3360$.
 
 So $abcd=2\cdot5\cdot14\cdot16=\boxed{2240}$.`
     },
@@ -853,7 +864,7 @@ The total is $54+162+81=\boxed{297}$.`
       kind: "practice",
       slug: "1998-ahsme-30",
       answer: "E",
-      hints: [String.raw`After removing $10^{\min(v_2,v_5)}$, the last digit is odd exactly when no factor $2$ is left over. Compare $v_2(a_k)$ with $v_5(a_k)$.`],
+      hints: [String.raw`What must be true of the factors $2$ and $5$ of $a_k$ for its last nonzero digit to be odd?`],
       solution: String.raw`__The condition.__ $a_k=k(k+1)\cdots(k+9)$. Its last nonzero digit is odd exactly when $v_2(a_k)\le v_5(a_k)$.
 
 __The twos.__ Ten consecutive integers contain five even numbers, at least two multiples of $4$ and at least one of $8$, so $v_2(a_k)\ge8$.
@@ -871,7 +882,7 @@ The odd digit that is $4$ modulo $5$ is $9$, $\boxed{\textbf{(E)}}$.`
       hints: [String.raw`$2010=2\cdot3\cdot5\cdot67$. Which of the four primes is scarcest in the product, and which $n$ contribute a factor $67$ at all?`],
       solution: String.raw`__The prime $67$.__ $\operatorname{pow}(n)$ is a power of $67$ exactly when $67$ is the largest prime of $n$, so $n=67s$ with every prime of $s$ at most $67$ and $s\le5300/67$, that is $s\le79$. That excludes $s=71,73,79$, leaving $76$ values. One of them, $s=67$, gives $n=67^2$ and contributes $2$; the other $75$ contribute $1$. So $v_{67}=77$.
 
-__The other primes.__ For $2$: $\operatorname{pow}(n)$ is a power of $2$ only for $n=2^j$, $j\le12$, giving $1+2+\dots+12=78$. For $3$ and $5$ there are many more contributors; the numbers $3^j2^i$ with $j\le4$ already give more than $77$ factors $3$.
+__The other primes.__ For $2$: $\operatorname{pow}(n)$ is a power of $2$ only for $n=2^j$, $j\le12$, giving $1+2+\dots+12=78$. For $3$ and $5$ there are many more contributors: the numbers $3^j2^i\le5300$ with $j\le4$ already give $11+20+24+28=83$ factors $3$, and the numbers $5\cdot2^i3^j$ and $25\cdot2^i3^j$ give $41+2\cdot25=91$ factors $5$.
 
 So $m=77$, $\boxed{\textbf{(D)}}$. The prime $2$ is a near miss.`
     },
@@ -920,7 +931,7 @@ The order modulo $10^5$ is $\operatorname{lcm}(4,500)=\boxed{500}$.`
     "h-two": {
       kind: "practice",
       answer: "64",
-      hints: [String.raw`Find $N=100!/10^{24}$ modulo $4$ and modulo $25$. Modulo $25$, a complete block of $25$ consecutive numbers contributes the product of the units modulo $25$, which is $-1$ (N3.2.5).`],
+      hints: [String.raw`Two digits means working modulo $4$ and modulo $25$. Section 2 noted what replaces Wilson's theorem modulo a higher power of $p$: what is the product of the numbers prime to $5$ in a block of $25$ consecutive integers?`],
       problem: String.raw`Find the last two nonzero digits of $100!$.`,
       solution: String.raw`Let $z=v_5(100!)=24$ and $N=100!/10^{24}$.
 
@@ -936,7 +947,7 @@ __Combine.__ $N\equiv0\pmod4$ and $N\equiv14\pmod{25}$ give $N\equiv64\pmod{100}
       kind: "practice",
       slug: "2021-cmimc-algebra-and-number-theory-division-1-7",
       answer: "354",
-      hints: [String.raw`Show that $v_p(n)/v_p(2021!)$ is a weighted average of the numbers $M_j/2$, where $M_j$ is the least multiple of $p^j$ greater than $2021$.`],
+      hints: [String.raw`For each prime $p$, how does $v_p(n)$ compare with $v_p(2021!)$? Write both as sums over $j$ of terms built from $\lfloor2021/p^j\rfloor$.`],
       solution: String.raw`__A formula.__ Let $N=2021$ and $q_j=\lfloor N/p^j\rfloor$. Counting each factor $p^j$ of $k$ separately,
 $$\begin{aligned}v_p(n)&=\sum_{k\le N}k\,v_p(k)=\sum_{j\ge1}\ \sum_{p^j\mid k\le N}k\\&=\sum_{j\ge1}p^j\frac{q_j(q_j+1)}2,\end{aligned}$$
 while $v_p(N!)=\sum_jq_j$. So the ratio $v_p(n)/v_p(N!)$ is the average of the numbers $\frac{p^j(q_j+1)}2$ with weights $q_j$. Here $M_j=p^j(q_j+1)$ is the least multiple of $p^j$ greater than $N$, so $M_j\ge2022$ and every ratio is at least $1011$.
@@ -956,12 +967,12 @@ So $b$ has prime factors $17$ and $337$, with sum $\boxed{354}$.`
       kind: "practice",
       slug: "2020-aime-i-10",
       answer: "407",
-      hints: [String.raw`If $n$ were squarefree, $n^n\mid m^m$ would force every prime of $n$ to divide $m$, hence $n\mid m$. Which primes may $n$ contain, given $\gcd(m+n,210)=1$?`],
+      hints: [String.raw`Must every prime of $n$ divide $m$? Which primes can $n$ then contain, given $\gcd(m+n,210)=1$, and what happens if $n$ is squarefree?`],
       solution: String.raw`__The shape of $n$.__ Every prime $p\mid n$ divides $m$, since $n^n\mid m^m$. Then $p\mid m+n$, so $p\notin\{2,3,5,7\}$. If $n$ were squarefree, then $n\mid m$; so some $p^e\parallel n$ has $e\ge2$, and since $n\nmid m$ some prime has $v_p(m)<v_p(n)$. The smallest such $n$ are $11^2=121$ and $13^2=169$.
 
 __A bound on $m$.__ For a prime with $f=v_p(m)<e=v_p(n)$, $n^n\mid m^m$ gives $mf\ge ne$, so $m\ge ne/f>n$. For $n=121$: $v_{11}(m)=1$ and $m\ge242$. Any other $n$ is at least $169$. If its prime with $f<e$ has $e=2$, then $f=1$ and $m\ge2n$, so $m+n\ge3n\ge507$; if $e\ge3$, then $n\ge11^3$. Either way $m+n>407$, the value found next.
 
-__$n=121$.__ $m=11k$ with $11\nmid k$, $m\ge242$, so $k\ge22$, and $m+n=11(k+11)$ must be prime to $210$: $k+11$ is odd and not divisible by $3$, $5$, $7$. $k=22$ gives $33$, $k=24$ gives $35$, $k=26$ gives $37$. So $m=286=2\cdot11\cdot13$, and $286^{286}$ has $11^{286}$, enough for $121^{121}=11^{242}$.
+__$n=121$.__ $m=11k$ with $11\nmid k$, $m\ge242$, so $k\ge22$, and $m+n=11(k+11)$ must be prime to $210$: $k+11$ is odd and not divisible by $3$, $5$, $7$, so $k$ is even. $k=22$ gives $33$, $k=24$ gives $35$, $k=26$ gives $37$. So $m=286=2\cdot11\cdot13$, and $286^{286}$ has $11^{286}$, enough for $121^{121}=11^{242}$.
 
 The least sum is $286+121=\boxed{407}$.`
     },
@@ -969,7 +980,7 @@ The least sum is $286+121=\boxed{407}$.`
       kind: "practice",
       slug: "2017-cmimc-number-theory-10",
       answer: "82",
-      hints: [String.raw`$k!(n-k)!=n!/\binom nk$, so $g(n)=n!/\operatorname{lcm}_k\binom nk$. The theorem on the most carries in a row gives the lcm prime by prime.`],
+      hints: [String.raw`How is $k!(n-k)!$ related to $\binom nk$? What does the gcd over $k$ then become, in terms of the entries of row $n$?`],
       solution: String.raw`__The lcm of a row.__ $g(n)=n!/\ell_n$, where $\ell_n=\operatorname{lcm}_k\binom nk$. By {{ref:maxcarry}},
 $$\begin{aligned}v_p(\ell_n)&=\left\lfloor\log_p(n+1)\right\rfloor-v_p(n+1)\\&=v_p\left(L_{n+1}\right)-v_p(n+1),\end{aligned}$$
 where $L_m=\operatorname{lcm}(1,\dots,m)$, since $\lfloor\log_p(n+1)\rfloor$ is the exponent of the highest power of $p$ up to $n+1$. So $\ell_n=L_{n+1}/(n+1)$ and
@@ -983,7 +994,7 @@ __Sum.__ $n+2\in\{3,5,7,11,13,17,19,23\}$ for $n\le25$, so $n\in\{1,3,5,9,11,15,
       kind: "practice",
       slug: "2023-smt-discrete-9",
       answer: "6",
-      hints: [String.raw`Multiply by $2^n$: with $x=2a^3-6ab+1$ and $y=2b^3+1$, both odd, the condition is $2^n\mid x^n+y^n$. What does the lifting lemma give for odd and for even $n$, and what happens if $x+y=0$?`],
+      hints: [String.raw`Can the number be written as $\left(x^n+y^n\right)/2^n$ with $x$ and $y$ odd integers? For which $n$ is that an integer, and what if $x+y=0$?`],
       solution: String.raw`__Reformulate.__ The number is $\frac{x^n+y^n}{2^n}$ with $x=2a^3-6ab+1$ and $y=2b^3+1$, both odd.
 
 __Even $n$.__ $x^n+y^n\equiv1+1=2\pmod4$, so $n\ge2$ even never works.
@@ -1000,7 +1011,7 @@ __Search.__ $a+b=3$: $a+b+1=4$ and $Q=1$. $a+b=4$: $a+b+1=5$ and $Q\in\{4,1\}$. 
       kind: "practice",
       slug: "2025-aime-i-15",
       answer: "735",
-      hints: [String.raw`Sort $a$ by $v_3(a)\in\{0,1,2\}$ or $\ge3$. Modulo $3^7$, what does $a^3$ look like in each case?`, String.raw`For units, $a^3\bmod3^7$ depends only on $a\bmod3^6$, and as $a$ runs over the $486$ units modulo $3^6$, $a^3$ runs once over the $486$ residues that are $\pm1$ modulo $9$. Use this to solve for the last of the three numbers.`],
+      hints: [String.raw`How does $a^3$ modulo $3^7$ depend on $v_3(a)$?`, String.raw`As $a$ runs over the units up to $3^6$, which residues modulo $3^7$ does $a^3$ take, and how often? Once two of the numbers are chosen, how many choices are left for the third?`],
       solution: String.raw`__The cubes.__ The numbers $1,\dots,729$ form a complete residue system modulo $3^6$, and $a^3\bmod3^7$ depends only on $a\bmod3^6$. Sort by $v_3$:
 - $v_3(a)=0$ ($486$ numbers): $a^3$ runs once over the $486$ residues $\equiv\pm1\pmod9$, as in {{ref:p-image}}.
 - $v_3(a)=1$ ($162$ numbers): $a^3=27w$, where $w=(a/3)^3$ modulo $81$ is one of the $18$ residues $\pm1$ modulo $9$, each for $9$ values of $a$.
@@ -1019,7 +1030,7 @@ __Total.__ $N=19683+354294+354294+118098+39366=885735$, and the remainder is $\b
       kind: "practice",
       slug: "2021-pumac-division-a-number-theory-8",
       answer: "35",
-      hints: [String.raw`For odd $x\mid y$, $2^x+1$ divides $2^y+1$, and for an odd prime $p\mid2^x+1$ the lifting lemma gives $v_p\left(2^y+1\right)=v_p\left(2^x+1\right)+v_p(y/x)$.`, String.raw`If $p$ first divides $a_k$, show $v_p(a_j)=(j-k+1)\,v_p(a_k)$ for $j\ge k$. Which prime appears first?`],
+      hints: [String.raw`Does each term divide the next? For an odd prime $p$ dividing $2^x+1$ and an odd $u$, how does $v_p\left(2^{xu}+1\right)$ compare with $v_p\left(2^x+1\right)$?`, String.raw`If $p$ first divides $a_k$, how does $v_p(a_j)$ grow with $j$? Which prime of $a_3$ divides the sequence earliest?`],
       solution: String.raw`__A chain.__ Every $a_i$ is odd. Put $a_{-1}=1$, so that $a_0=2^{a_{-1}}+1$ as well. If $a_{i-1}\mid a_i$ with odd quotient $u$, then $a_i=2^{a_{i-1}}+1$ divides $\left(2^{a_{i-1}}\right)^u+1=a_{i+1}$. So $a_{-1}\mid a_0\mid a_1\mid\cdots$.
 
 __Valuations.__ Let $p$ be a prime, $k\ge0$ the first index with $p\mid a_k$, and $c=v_p(a_k)$. For $j>k$, $a_j=\left(2^{a_{k-1}}\right)^u+1$ with odd $u=a_{j-1}/a_{k-1}$, and $p\mid2^{a_{k-1}}+1$. The lifting lemma with $b=-1$ gives
@@ -1031,6 +1042,6 @@ __The first index.__ $a_3^3\mid a_m$ needs, for each prime $p\mid a_3$ (so $k\le
 __The second.__ $a_{11}^3\mid a_{m'}$ needs $m'-k+1\ge3(12-k)$, that is $m'\ge35-2k$, for every prime of $a_{11}$. Again $p=3$ decides: $m'=\boxed{35}$.`
     }
   },
-  review: { title: "Review Problems", items: ["r-ahsme98", "r-amc10", "r-arml12", "r-last", "r-row", "r-order", "r-gcd"] },
+  review: { title: "Review Problems", items: ["r-gcd", "r-order", "r-last", "r-row", "r-arml12", "r-ahsme98", "r-amc10"] },
   challenge: { title: "Challenge Problems", items: ["h-two", "h-cmimc21", "h-aime20", "h-cmimc17", "h-smt23", "h-aime25", "h-pumac21"] }
 };

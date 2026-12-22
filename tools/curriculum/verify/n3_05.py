@@ -120,6 +120,17 @@ assert nsol(lambda x: x * x - 27, 729) == 0 and nsol(lambda x: x * x, 729) == 27
 assert [nsol(lambda x: x * x - 81, 3 ** k) for k in range(1, 9)] == [1, 3, 3, 9, 18, 18, 18, 18]
 V["c-36"] = nsol(lambda x: x * x - 36, 243)
 V["c-32"] = nsol(lambda x: x * x - 4, 32)
+# c-lift: (A), (B), (D) fail on an example and (C) holds for p <= 13, k <= 3
+cl = {}
+cl["A"] = all(nsol(lambda x: x * x - b, p ** k) <= 2 for p in (3, 5) for k in (2, 3) for b in range(p ** k))
+cl["B"] = all(nsol(lambda x: x * x - b, p ** k) > 0 for p in (3, 5, 7) for k in (2, 3) for b in range(p ** k)
+              if nsol(lambda x: x * x - b, p) > 0)
+cl["C"] = all(nsol(lambda x: x * x - b, p ** k) == 2 for p in (3, 5, 7, 11, 13) for k in (2, 3) for b in range(p ** k)
+              if b % p and nsol(lambda x: x * x - b, p) > 0)
+cl["D"] = all(nsol(lambda x: x * x, p ** k) == 1 for p in (3, 5, 7) for k in (2, 3))
+assert nsol(lambda x: x * x - 3, 9) == 0 and nsol(lambda x: x * x - 3, 3) == 1   # (B) fails at b = p
+assert [k for k, ok in cl.items() if ok] == ["C"]
+V["c-lift"] = "C"
 cnt = Counter(n * (n + 1) // 2 % 64 for n in range(128)); assert len(cnt) == 64 and set(cnt.values()) == {2}
 s24 = [x for x in range(1000) if x * x % 1000 == 24]; assert s24 == [32, 468, 532, 968]
 V["e-smt24"] = max(s24)
@@ -140,6 +151,10 @@ for p in (3, 5, 7):                       # the exact count of squares modulo p^
 V["p-pumac22"] = lim.p + lim.q
 
 # ---------------- Section 4 ----------------
+flip = {(p, q): (leg(p, q), leg(q, p)) for p, q in itertools.combinations((3, 5, 7, 11), 2)}   # c-flip, by tables
+assert flip == {(3, 5): (-1, -1), (3, 7): (-1, 1), (3, 11): (1, -1), (5, 7): (-1, -1), (5, 11): (1, 1), (7, 11): (-1, 1)}
+assert [pq for pq, (s1, s2) in flip.items() if s1 != s2] == [pq for pq in flip if pq[0] % 4 == pq[1] % 4 == 3]
+V["c-flip"] = sum(1 for s1, s2 in flip.values() if s1 != s2)
 V["c-gauss"] = sum(1 for k in range(1, 7) if (3 * k) % 13 > 6.5)
 assert (leg(3, 103), leg(5, 103), leg(15, 103)) == (-1, -1, 1) and 18 ** 2 % 103 == 15
 V["c-recip"] = sum(1 for p in sp.primerange(5, 100) if leg(3, p) == 1)

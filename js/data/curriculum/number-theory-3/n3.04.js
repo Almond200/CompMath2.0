@@ -52,6 +52,8 @@ The number of divisors of $n$ in a given residue class modulo $m$ is not a produ
 1. __Separable conditions.__ When the condition is a list of conditions on the individual exponents, such as "odd" or "prime to $5$" or "a perfect square", the count is a product of counts, one for each prime.
 2. __Coupled conditions.__ When the condition is on the residue of the whole divisor modulo $m$, list the residue of each prime power $p^a$ modulo $m$, and count the exponent choices whose residues multiply to the target. Primes that divide $m$ are __nonunits__: their powers decide divisibility by the factors of $m$, so they are settled first, and the rest of the condition lives among the units.
 
+{{item:c-sep}}
+
 For example, modulo $4$ every odd prime is $\pm1$, so an odd divisor $\prod p_i^{a_i}$ is $\equiv1\pmod4$ exactly when the exponents of the primes $\equiv3\pmod4$ have an even sum. One parity bit couples all the exponents.
 
 {{item:c-mod4}}
@@ -117,7 +119,7 @@ __Proof.__ A lattice point with $ab\le N$ cannot have both $a>s$ and $b>s$, sinc
 
 ### Equal floor quotients
 
-The sum $\sum_{d\le N}\lfloor N/d\rfloor$ has $N$ terms, but the quotient $\lfloor N/d\rfloor$ takes few values. For $d\le s$ the values $\lfloor N/d\rfloor$ are all different and at least $s$. For $d>s$ the quotient is less than $\sqrt N$, so it is one of $1,\dots,s$. Each value $q$ is taken for the block of $d$ with $\frac N{q+1}<d\le\frac Nq$.
+The sum $\sum_{d\le N}\lfloor N/d\rfloor$ has $N$ terms, but the quotient $\lfloor N/d\rfloor$ takes few values. For $d\le s$ the values $\lfloor N/d\rfloor$ are all different, since for $d<s$ the gap $\frac Nd-\frac N{d+1}=\frac N{d(d+1)}$ is at least $1$, and they are at least $s$. For $d>s$ the quotient is less than $\sqrt N$, so it is one of $1,\dots,s$. Each value $q$ is taken for the block of $d$ with $\frac N{q+1}<d\le\frac Nq$.
 
 Count the values exactly. The small values $q=1,\dots,s$ all occur: the value $q$ is $\lfloor N/d\rfloor$ for $d=\lfloor N/q\rfloor$. The large values $\lfloor N/d\rfloor$, $d\le s$, are $s$ more, but the smallest of them, $\lfloor N/s\rfloor$, equals $s$ when $N<s(s+1)$. So there are $2s-1$ values when $s^2\le N<s^2+s$, and $2s$ values when $s^2+s\le N<(s+1)^2$. Compare a square with its predecessor: $N=s^2$ gives $2s-1$, and $N=s^2-1$, whose root is $s-1$ and which is at least $(s-1)^2+(s-1)$, gives $2s-2$.
 
@@ -129,7 +131,7 @@ That is {{ref:swap}} again, one row at a time.
 
 ### Products of divisors
 
-The divisors of $n$ pair off as $d$ and $n/d$, so their product is $n^{\tau(n)/2}$ (N2.4). A condition on a product of divisors is therefore a condition on $\tau(n)$.
+Multiplying $d$ by $n/d$ over all $\tau(n)$ divisors $d$ gives $n^{\tau(n)}$, and it counts every divisor twice, once as $d$ and once as $n/d$. So the product of the divisors is $n^{\tau(n)/2}$. A condition on a product of divisors is therefore a condition on $\tau(n)$.
 
 ### Practice
 
@@ -146,7 +148,7 @@ The divisors of $n$ pair off as $d$ and $n/d$, so their product is $n^{\tau(n)/2
     "N3.4.3": {
       body: String.raw`### Sorting pairs by their gcd
 
-How many ordered pairs $(a,b)$ with $1\le a,b\le M$ are coprime? Call the number $C(M)$. For one fixed number $n$ the count of $k\le n$ prime to $n$ is $\varphi(n)$, found by inclusion–exclusion over the primes of $n$. Here there is no fixed $n$: the two coordinates range independently, and every prime up to $M$ can be a common factor. A table of prime factors cannot be multiplied, since the condition couples $a$ and $b$ at every prime at once. Sort all $M^2$ pairs by their gcd instead.
+How many ordered pairs $(a,b)$ with $1\le a,b\le M$ are coprime? Call the number $C(M)$. For one fixed number $n$ the count of $k\le n$ prime to $n$ is $\varphi(n)$, found by inclusion–exclusion over the primes of $n$. Here there is no fixed $n$: the two coordinates range independently, and every prime up to $M$ can be a common factor. A table of prime factors cannot be multiplied either: $a$ and $b$ are not divisors of one fixed number, so their exponents at different primes are not chosen independently (with $a\le M$, a large power of $2$ in $a$ leaves room only for small powers of $3$). Sort all $M^2$ pairs by their gcd instead.
 
 :::theorem gcdclass | Exact gcd classes | every pair is its gcd times a coprime pair
 For $M\ge1$, the pairs in $[1,M]^2$ with gcd exactly $g$ are the pairs $(ga',gb')$ with $(a',b')$ coprime in $\left[1,\lfloor M/g\rfloor\right]^2$. Hence
@@ -166,7 +168,7 @@ The recurrence subtracts the larger exact gcd classes first: the class of $g$ ha
 
 For a fixed $n$ and an interval, use inclusion–exclusion over the primes of $n$. With $P(x)$ the number of $k$ with $1\le k\le x$ and $\gcd(k,n)=1$,
 $$P(x)=\sum_{d\mid\operatorname{rad}(n)}(-1)^{\omega(d)}\left\lfloor\frac xd\right\rfloor,$$
-where $\omega(d)$ is the number of primes of $d$. The count on $[a,b]$ is $P(b)-P(a-1)$: the left endpoint belongs to the interval, so subtract the count up to $a-1$, not up to $a$.
+where $\operatorname{rad}(n)$ is the product of the distinct primes of $n$ and $\omega(d)$ is the number of primes of $d$. The count on $[a,b]$ is $P(b)-P(a-1)$: the left endpoint belongs to the interval, so subtract the count up to $a-1$, not up to $a$.
 
 {{item:c-int}}
 
@@ -174,20 +176,22 @@ where $\omega(d)$ is the number of primes of $d$. The count on $[a,b]$ is $P(b)-
 
 The same sorting works for one modulus with weights. The $k\le n$ with $\gcd(k,n)=d$ are $k=dj$ with $j\le n/d$ and $\gcd(j,n/d)=1$, and there are $\varphi(n/d)$ of them. So for any function $h$,
 $$\sum_{k=1}^nh\big(\gcd(k,n)\big)=\sum_{d\mid n}h(d)\,\varphi\!\left(\frac nd\right).$$
-With $h(d)=1$ this is $\sum_{d\mid n}\varphi(d)=n$ again. With $h(d)=d$ the sum $\sum_{k\le n}\gcd(k,n)$ is a divisor sum of the multiplicative function $d\mapsto d\,\varphi(n/d)$; at a prime power it is $\sum_{i=0}^ep^i\varphi\left(p^{e-i}\right)=(e+1)p^e-ep^{e-1}$. Sums of powers of the units of $n$ are found the same way: the full sum $\sum_{k\le n}k^j$ splits into classes by $\gcd(k,n)$, and the classes are smaller versions of the same sum.
+With $h(d)=1$ this is $\sum_{d\mid n}\varphi(d)=n$ again. With $h(d)=d$ the sum $\sum_{k\le n}\gcd(k,n)=\sum_{d\mid n}d\,\varphi(n/d)$ is multiplicative in $n$, since the term $d\,\varphi(n/d)$ factors over the primes of $n$ when $d$ is chosen one prime power at a time, as in {{ref:prodform}}. At a prime power it is $\sum_{i=0}^ep^i\varphi\left(p^{e-i}\right)=(e+1)p^e-ep^{e-1}$. Sums of powers of the units of $n$ come from the full sum $\sum_{k\le n}k^j$ by the inclusion–exclusion of the previous subsection: the multiples of $d$ contribute $d^j\sum_{i\le n/d}i^j$ in place of $\lfloor n/d\rfloor$.
 
 {{item:e-pumac21}}
 
 ### Practice
 
-{{item:p-bmt19}}
-
 {{item:p-hmmt24}}
+
+{{item:p-bmt19}}
 
 {{item:p-pumacb21}}`
     },
     "N3.4.4": {
       body: String.raw`### The Möbius function
+
+Section 5 does not use this section, but N3.8 uses Möbius inversion ({{ref:mobius}}) to count primitive words.
 
 The recurrence of {{ref:gcdclass}} can be solved once and for all. Look for the function $\mu$ whose divisor sum is as simple as possible:
 $$\sum_{d\mid n}\mu(d)=[n=1],$$
@@ -210,9 +214,9 @@ The prime-power rule of {{ref:prodform}} is the special case in which $f$ and $F
 
 ### The primitive count again
 
-With $\mu$, the gcd classes collapse. A pair $(a,b)$ in $[1,M]^2$ is coprime exactly when $\sum_{d\mid\gcd(a,b)}\mu(d)=1$, and is $0$ otherwise. Add over all pairs and exchange the sums: $d$ divides both $a$ and $b$ for $\lfloor M/d\rfloor^2$ pairs. So
+With $\mu$, the gcd classes collapse. For a pair $(a,b)$ in $[1,M]^2$ the sum $\sum_{d\mid\gcd(a,b)}\mu(d)$ is $1$ when the pair is coprime and $0$ otherwise. Add over all pairs and exchange the sums: $d$ divides both $a$ and $b$ for $\lfloor M/d\rfloor^2$ pairs. So
 $$C(M)=\sum_{d=1}^M\mu(d)\left\lfloor\frac Md\right\rfloor^2.$$
-This is {{ref:gcdclass}} solved by Möbius inversion. The same indicator trick counts squarefree numbers: $n$ is squarefree exactly when $\sum_{d^2\mid n}\mu(d)=1$.
+This solves the recurrence of {{ref:gcdclass}} in closed form. The same indicator trick counts squarefree numbers: $n$ is squarefree exactly when $\sum_{d^2\mid n}\mu(d)=1$.
 
 {{item:e-c6}}
 
@@ -220,22 +224,25 @@ This is {{ref:gcdclass}} solved by Möbius inversion. The same indicator trick c
 
 Some problems define $f$ by a divisor sum of $f$ with itself, $\sum_{d\mid n}f(d)f(n/d)=G(n)$. Such an equation determines $f(n)$ from the values at smaller divisors, once $f(1)$ is chosen: the terms $d=1$ and $d=n$ give $2f(1)f(n)$ and the others are known.
 
-:::theorem root | The square root of the constant $1$ | the coefficients of $(1-x)^{-1/2}$
+:::theorem root | The square root of the constant $1$ | Vandermonde's identity at $-\frac12$
 There is exactly one function $h$ with $h(1)=1$ and $\sum_{d\mid n}h(d)h(n/d)=1$ for every $n$. It is multiplicative, with
 $$h\left(p^e\right)=\binom{2e}e\Big/4^e.$$
 :::
 
-__Proof.__ Uniqueness: $2h(n)=1-\sum_{1<d<n}h(d)h(n/d)$ fixes $h(n)$ from smaller values. Existence: let $c_e=\binom{2e}e/4^e$. The binomial series gives $\sum_ec_ex^e=(1-x)^{-1/2}$, whose square is $\frac1{1-x}=\sum x^e$, so $\sum_{i=0}^ec_ic_{e-i}=1$ for every $e$. Define $h$ to be multiplicative with $h\left(p^e\right)=c_e$. Then $\sum_{d\mid n}h(d)h(n/d)$ is multiplicative in $n$ (the function $d\mapsto h(d)h(n/d)$ factors over the primes of $n$, as in {{ref:prodform}}), and at $p^e$ it is $\sum_ic_ic_{e-i}=1$.
+__Proof.__ Uniqueness: $2h(n)=1-\sum_{1<d<n}h(d)h(n/d)$ fixes $h(n)$ from smaller values. Existence: let $c_e=\binom{2e}e/4^e$. For any number $t$ put $\binom te=\frac{t(t-1)\cdots(t-e+1)}{e!}$. Then $\binom{-1}e=(-1)^e$, and
+$$\binom{-1/2}e=\frac{(-1)(-3)\cdots(-(2e-1))}{2^e\,e!}.$$
+Multiplying the top and the bottom by $2\cdot4\cdots(2e)=2^e\,e!$ turns this into $\frac{(-1)^e(2e)!}{4^e\,e!\,e!}=(-1)^ec_e$.
+Vandermonde's identity (C2.3.3), $\sum_i\binom si\binom t{e-i}=\binom{s+t}e$, holds for nonnegative integers $s,t$. For a fixed such $t$, both sides are polynomials in $s$ of degree at most $e$ that agree at infinitely many points, so they agree for every number $s$; then, for a fixed $s$, the same argument in $t$ gives every $t$. At $s=t=-\frac12$ it reads $\sum_i(-1)^ic_i\,(-1)^{e-i}c_{e-i}=(-1)^e$, that is, $\sum_{i=0}^ec_ic_{e-i}=1$ for every $e$. Define $h$ to be multiplicative with $h\left(p^e\right)=c_e$. Then $\sum_{d\mid n}h(d)h(n/d)$ is multiplicative in $n$ (the function $d\mapsto h(d)h(n/d)$ factors over the primes of $n$, as in {{ref:prodform}}), and at $p^e$ it is $\sum_ic_ic_{e-i}=1$.
 
 {{item:e-hmmt19}}
 
 ### Practice
 
-{{item:p-cmimc20}}
+{{item:p-sqf}}
 
 {{item:p-smt24}}
 
-{{item:p-sqf}}`
+{{item:p-cmimc20}}`
     },
     "N3.4.5": {
       body: String.raw`### The least integer with a given number of divisors
@@ -272,9 +279,9 @@ A ratio such as $\tau(n)/n^c$ is a product over the primes of $n$ of the factors
 
 {{item:p-umd26}}
 
-{{item:p-aime00ii}}
-
 {{item:p-lehigh13}}
+
+{{item:p-aime00ii}}
 
 {{item:p-arml14}}
 
@@ -355,6 +362,13 @@ __Recognize.__ $2e+1=\tau\left(p^{2e}\right)$, so $f(n)=\tau\left(n^2\right)$. F
       q: String.raw`The function $f$ satisfies $\sum_{d\mid n}f(d)=n^2$ for every $n$. Find $f(12)$.`,
       solution: String.raw`$n^2$ is multiplicative, so $f\left(p^e\right)=p^{2e}-p^{2e-2}$. Then $f(12)=f(4)f(3)=(16-4)(9-1)=\boxed{96}$.`
     },
+    "c-sep": {
+      kind: "checkpoint",
+      answer: "B",
+      q: String.raw`Let $n=2^4\cdot3^3\cdot5^2\cdot7$. For which condition on a divisor $d$ of $n$ is the number of such divisors a product of one count for each prime?`,
+      choices: [String.raw`$d\equiv1\pmod3$`, String.raw`$d$ is a perfect cube`, String.raw`$d$ ends in the digit $1$`, String.raw`$d<\sqrt n$`],
+      solution: String.raw`(B) is separable: $d=2^a3^b5^c7^e$ is a cube exactly when each exponent is a multiple of $3$, so the count is $2\cdot2\cdot1\cdot1=4$. (A) is the tempting one, since each prime has a fixed residue modulo $3$, but the residues of $2^a$, $5^c$ and $7^e$ multiply, so the condition is $3\nmid d$ and $(-1)^{a+c}\equiv1\pmod3$, which ties $a$ and $c$ together. (C) is a residue condition modulo $10$ and couples $3$ and $7$, as in the opening. (D) compares the size of the whole divisor and couples every exponent.`
+    },
     "c-mod4": {
       kind: "checkpoint",
       answer: "36",
@@ -365,7 +379,7 @@ __Recognize.__ $2e+1=\tau\left(p^{2e}\right)$, so $f(n)=\tau\left(n^2\right)$. F
       kind: "checkpoint",
       answer: "35",
       q: String.raw`How many divisors of $5^4\cdot7^4\cdot11^4$ are $\equiv1\pmod{12}$?`,
-      solution: String.raw`The exponents $a,b,c$ must have the same parity. Each range $0,\dots,4$ has three even and two odd values, so the count is $3^3+2^3=\boxed{35}$, not a rescaling of the count for exponents up to $3$.`
+      solution: String.raw`The exponents $a,b,c$ must have the same parity. Each range $0,\dots,4$ has three even and two odd values, so the count is $3^3+2^3=\boxed{35}$. The parity counts of the ranges decide it, not their lengths alone.`
     },
     "e-six": {
       kind: "example",
@@ -437,7 +451,7 @@ __Total.__ $7\cdot10=\boxed{70}$.`
       kind: "practice",
       slug: "2018-pumac-division-a-number-theory-4",
       answer: "58",
-      hints: [String.raw`At one prime, with exponents $x,y,z$ of $a,b,c$, the condition reads $\min\big(x,\max(y,z)\big)=\max\big(x,\min(y,z)\big)$. When does that hold?`],
+      hints: [String.raw`Fix one prime of $n$. What does the condition say about the exponents $x,y,z$ of that prime in $a,b,c$?`],
       solution: String.raw`__One prime.__ With exponents $x,y,z\in[0,e]$ of a prime $p^e\parallel n$ in $a,b,c$, the condition is $\min\big(x,\max(y,z)\big)=\max\big(x,\min(y,z)\big)$. If $x$ lies between $y$ and $z$, both sides are $x$. If $x<\min(y,z)$, the left side is $x$ and the right side is larger, and if $x>\max(y,z)$ it is the other way round. So the condition says $x$ lies between $y$ and $z$.
 
 __Probability at $p^e$.__ With $N=e+1$ values, the triples with $y\le x\le z$ number $\binom{N+2}3$, and those with $z\le x\le y$ as many, with the $N$ constant triples counted twice. So
@@ -513,7 +527,7 @@ __List.__ $6,8,10,14,15,21,22,26,27,33$, with sum $\boxed{182}$.`
       kind: "practice",
       slug: "2017-bmt-discrete-math-10",
       answer: "-652",
-      hints: [String.raw`Reverse the sum: it is $\sum_{m\le64}h(m)$ with $h(m)=\sum_{n\mid m}(-1)^n\varphi(n)$. Compute $h$ separately for odd and even $m$.`],
+      hints: [String.raw`The sum has the shape $\sum_ng(n)\lfloor64/n\rfloor$. Of which function is it the summatory function, and does that function behave differently on odd and on even numbers?`],
       solution: String.raw`__Reverse.__ By {{ref:swap}} the sum is $\sum_{m\le64}h(m)$, where $h(m)=\sum_{n\mid m}(-1)^n\varphi(n)$.
 
 __Odd $m$.__ Every divisor is odd, so $h(m)=-\sum_{n\mid m}\varphi(n)=-m$.
@@ -533,13 +547,13 @@ __Small cases.__ $C(2)=4-C(1)=3$ and $C(3)=9-C(1)-C(1)=7$. So the classes $g=3$ 
 
 __Subtract.__ $C(6)=36-(1+1+1+3+7)=\boxed{23}$.
 
-Multiplying separate prime tables does not work here: "neither $2$ nor $3$ nor $5$ divides both" is a condition on every prime at once, and the two coordinates have no common modulus to factor.`
+Multiplying separate prime tables does not work here: a pair is coprime when neither $2$ nor $3$ nor $5$ divides both, but $a$ and $b$ are not divisors of one fixed number, so the conditions at different primes are not independent. With $a\le6$, for instance, $a$ cannot be a multiple of both $2$ and $5$.`
     },
     "c-c10": {
       kind: "checkpoint",
       answer: "63",
       q: String.raw`Compute $C(10)$, the number of coprime ordered pairs in $[1,10]^2$.`,
-      solution: String.raw`The quotients $\lfloor10/g\rfloor$ for $g=2,\dots,10$ are $5,3,2,2,1,1,1,1,1$. $C(4)=16-C(2)-C(1)-C(1)=11$ and $C(5)=25-C(2)-C(1)-C(1)-C(1)=19$. So $C(10)=100-(19+7+3+3+5\cdot1)=\boxed{63}$.`
+      solution: String.raw`The quotients $\lfloor10/g\rfloor$ for $g=2,\dots,10$ are $5,3,2,2,1,1,1,1,1$, and $C(5)=25-C(2)-C(1)-C(1)-C(1)=19$. So $C(10)=100-(19+7+3+3+5\cdot1)=\boxed{63}$.`
     },
     "c-int": {
       kind: "checkpoint",
@@ -591,7 +605,7 @@ __Count.__ The squares in $[200,300]$ are $225,256,289$, and $\tau(224)+\tau(255
       kind: "practice",
       slug: "2021-pumac-division-b-number-theory-8",
       answer: "1192",
-      hints: [String.raw`By the weighted gcd classes, $f(n)=\sum_{e\mid n}\varphi(e)/e$, which is $1+k\left(1-\frac1p\right)$ at $p^k$. Multiply $f(n)=6$ by $\operatorname{rad}(n)$ and look at the power of $2$.`],
+      hints: [String.raw`What is $f$ at a prime power? Once the denominators of $f(n)=6$ are cleared, how many factors of $2$ can each side have?`],
       solution: String.raw`__A formula.__ Sorting $i$ by $\gcd(i,n)$, $\sum_{i\le n}\gcd(i,n)=\sum_{d\mid n}d\,\varphi(n/d)$, so $f(n)=\sum_{e\mid n}\varphi(e)/e$. It is multiplicative, with $f\left(p^k\right)=1+k\frac{p-1}p$. Multiply by $\operatorname{rad}(n)$:
 $$\prod_{p\mid n}\big(p+k_p(p-1)\big)=6\prod_{p\mid n}p.$$
 
@@ -633,7 +647,7 @@ The shortcut of {{ref:prodform}} assumed that $F$ is a product over the primes; 
       kind: "practice",
       slug: "2020-cmimc-algebra-and-number-theory-8",
       answer: "82",
-      hints: [String.raw`Take logarithms, $g=\log f$. Then $\sum_{d\mid n}g(d)$ is $0$ unless $n$ is prime, where it is a free value $c_p$. Invert.`],
+      hints: [String.raw`The condition is a product over divisors. What does it become under logarithms, and which theorem of this section then gives $f$?`],
       solution: String.raw`__Logarithms.__ Let $g=\log f$ and $G(n)=\sum_{d\mid n}g(d)$. Then $G(n)=0$ unless $n$ is a prime $p$, where $G(p)=c_p$ can be anything.
 
 __Invert.__ By {{ref:mobius}}, $g(n)=\sum_{d\mid n}\mu(n/d)G(d)=\sum_{p\mid n}\mu(n/p)\,c_p$. So $f(n)\ne1$ is possible only if $n/p$ is squarefree for some prime $p\mid n$: $n>1$ squarefree, or $n=q^2m$ with $m$ squarefree and prime to $q$.
@@ -648,10 +662,10 @@ __Count.__ There are $61$ squarefree numbers up to $100$ ({{ref:p-sqf}}), $60$ o
       answer: "128",
       solution: String.raw`__Rescale.__ Put $f(n)=\frac{n^2}8h(n)$. Since $d^2(n/d)^2=n^2$, the equation becomes $\sum_{d\mid n}h(d)h(n/d)=1$. So $h(1)=\pm1$ and $h=\pm$ the function of {{ref:root}}: $f(n)=\pm\frac{n^2}8\prod_{p^e\parallel n}\binom{2e}e\big/4^e$.
 
-__Powers of $2$.__ Only the powers of $2$ can spoil integrality. By Kummer, $v_2\binom{2e}e=s_2(e)$, the number of ones in the binary form of $e$. With $2^a\parallel n$,
+__Powers of $2$.__ Only the powers of $2$ can spoil integrality. By Kummer's theorem (N2.5), $v_2\binom{2e}e$ is the number of carries in adding $e+e$ in base $2$, which is $s_2(e)$, the number of ones in the binary form of $e$. With $2^a\parallel n$,
 $$\begin{aligned}v_2(f(n))&=2a-3+\sum_{p^e\parallel n}\big(s_2(e)-2e\big)\\&=s_2(a)-3+\sum_{p\text{ odd}}\big(s_2(e_p)-2e_p\big).\end{aligned}$$
 
-__Least $n$.__ Each odd prime lowers the valuation, so $n=2^a$ with $s_2(a)\ge3$. The least such $a$ is $7$, and $n=\boxed{128}$.`
+__Least $n$.__ Each odd prime lowers the valuation by at least $1$, since $s_2(e)\le e<2e$. Without odd primes we need $s_2(a)\ge3$, so $a\ge7$; with one, $s_2(a)\ge4$, so $a\ge15$ and $n\ge3\cdot2^{15}$. The least $n$ is $2^7=\boxed{128}$.`
     },
     "p-sqf": {
       kind: "practice",
@@ -684,7 +698,7 @@ __Search with a bound.__ Take the partitions with the most factors first, since 
       problem: String.raw`Find the least $n\equiv3\pmod4$ with exactly $8$ divisors.`,
       solution: String.raw`__Odd primes only.__ $n$ is odd. For odd $n$ the shapes are $p^7$, $p^3q$ and $pqr$.
 
-__The residue.__ $n\equiv3\pmod4$ needs an odd total exponent on the primes $\equiv3\pmod4$. The least odd $n$ with $8$ divisors, $3\cdot5\cdot7=105$, has exponent sum $2$ there and is $\equiv1$. Among $pqr$ we need one or three primes $\equiv3$: $3\cdot5\cdot13=195$ and $3\cdot7\cdot11=231$ are the least. Among $p^3q$: $3^3\cdot5=135\equiv3$, while $3\cdot5^3=375$ and $3^3\cdot7=189\equiv1$. And $3^7$ is far larger.
+__The residue.__ $n\equiv3\pmod4$ needs an odd total exponent on the primes $\equiv3\pmod4$. The least odd $n$ with $8$ divisors, $3\cdot5\cdot7=105$, has exponent sum $2$ there and is $\equiv1$. Among $pqr$ we need one or three primes $\equiv3$: $3\cdot5\cdot13=195$ and $3\cdot7\cdot11=231$ are the least. Among $p^3q$: $3^3\cdot5=135\equiv3$, while $3\cdot5^3=375$ is larger and $3^3\cdot7=189\equiv1$. And $3^7$ is far larger.
 
 __Answer.__ $\boxed{135}$. The plain search of {{ref:least}} stops at $105$, which the residue rejects. After that, size alone decides nothing: $3^3\cdot5$ and $3^3\cdot7$ have the same shape, and only the first has the right residue.`
     },
@@ -694,7 +708,7 @@ __Answer.__ $\boxed{135}$. The plain search of {{ref:least}} stops at $105$, whi
       answer: "432",
       solution: String.raw`__Forced primes.__ $75=3\cdot5^2$ divides $n$, so $3$ and $5$ appear, $5$ with exponent at least $2$.
 
-__Factorizations of $75$.__ $75$, $25\cdot3$, $15\cdot5$ and $5\cdot5\cdot3$, giving exponent lists $(74)$, $(24,2)$, $(14,4)$ and $(4,4,2)$. One exponent cannot cover two primes, so $(74)$ fails. $(24,2)$ and $(14,4)$ put an exponent of at least $14$ on $3$ or $5$. The list $(4,4,2)$ with the $2$ on $5$, as the condition requires, gives $2^4\cdot3^4\cdot5^2=32400$, far smaller.
+__Factorizations of $75$.__ $75$, $25\cdot3$, $15\cdot5$ and $5\cdot5\cdot3$, giving exponent lists $(74)$, $(24,2)$, $(14,4)$ and $(4,4,2)$. One exponent cannot cover two primes, so $(74)$ fails. $(24,2)$ and $(14,4)$ put an exponent of at least $14$ on $3$ or $5$. The list $(4,4,2)$ needs a third prime, best $2$; its least arrangement with $5^2\mid n$ puts the $2$ on $5$ and gives $2^4\cdot3^4\cdot5^2=32400$, far smaller.
 
 __Answer.__ $n/75=32400/75=\boxed{432}$. The plain theorem would also put the $2$ on the largest of three primes; the condition removes $(74)$ and forces the primes $3$ and $5$ in.`
     },
@@ -744,7 +758,7 @@ $$(b+1)(c+1)(d+2)=(b+2)(c+2)(d+1).$$
 
 __$d=0$.__ $2(b+1)(c+1)=(b+2)(c+2)$ simplifies to $bc=2$: $(b,c)=(2,1)$ or $(1,2)$, giving $19^2\cdot53=19133$ or $19\cdot53^2$.
 
-__$d\ge1$.__ Then $n\ge107$ and $\frac{(b+2)(c+2)}{(b+1)(c+1)}=\frac{d+2}{d+1}$. For $d=1$ this is $(b-1)(c-1)=6$, so $\max(b,c)\ge4$ and $n>19^4$. Larger $d$ bring the ratio closer to $1$, which needs $b$ and $c$ larger still. Neither beats $19133$.
+__$d\ge1$.__ Then $\frac{(b+2)(c+2)}{(b+1)(c+1)}=\frac{d+2}{d+1}\le\frac32$. Each factor $\frac{b+2}{b+1}$ is at least $\frac54$ when $b\le3$, and $\left(\frac54\right)^2>\frac32$, so $b\ge4$ or $c\ge4$, and $n\ge19^4\cdot107$. That does not beat $19133$.
 
 __Answer.__ $n=\boxed{19133}$.`
     },
@@ -804,10 +818,10 @@ __Answer.__ $\frac{27904}{32768}=\frac{109}{128}$, and $109+128=\boxed{237}$.`
       slug: "2016-amc-12b-24",
       answer: "D",
       solution: String.raw`__Divide out.__ The quadruples correspond to $(a,b,c,d)/77$ with gcd $1$ and lcm $m=n/77$. At a prime with exponent $g\ge1$ in $m$, the exponent quadruples in $[0,g]$ with minimum $0$ and maximum $g$ number, by inclusion–exclusion,
-$$(g+1)^4-2g^4+(g-1)^4,$$
+$$(g+1)^4-2g^4+(g-1)^4=2\left(6g^2+1\right),$$
 which is $14,50,110,194,302$ for $g=1,\dots,5$.
 
-__Factor $77000$.__ $77000=2^3\cdot5^3\cdot7\cdot11$. The factor $11$ needs $110$ ($g=3$) and the factor $7$ needs $14$ ($g=1$), leaving $50$ ($g=2$). So $m$ has three primes, with exponents $3,2,1$.
+__Factor $77000$.__ Each factor is twice an odd number, and $77000=2^3\cdot9625$ with $9625=5^3\cdot7\cdot11$. So $m$ has exactly three primes, and three numbers $6g^2+1$ multiply to $9625$. The divisors of $9625$ of that form are $7$, $25$, $55$ and $385$ ($g=1,2,3,8$), and $385$ leaves $25$, which is not a product of two of them. So the three are $7\cdot25\cdot55$, and the exponents of $m$ are $3,2,1$.
 
 __Least $n$.__ $m=2^3\cdot3^2\cdot5=360$ and $n=77\cdot360=27720$: $\boxed{\text{D}}$.`
     },
@@ -816,7 +830,7 @@ __Least $n$.__ $m=2^3\cdot3^2\cdot5=360$ and $n=77\cdot360=27720$: $\boxed{\text
       slug: "2019-aime-ii-9",
       answer: "472",
       solution: String.raw`__Shape.__ $n=2^a5^bm$ with $a\ge2$, $b\ge1$ and $m$ prime to $10$, and $(a+1)(b+1)\tau(m)=20$. Since $a+1\ge3$ divides $20$, $a+1\in\{4,5,10,20\}$, and $b+1\ge2$.
-- $a=4$, $b=1$, $\tau(m)=2$: $n=80p$ with $p<25.3$: $p=3,7,11,13,17,19,23$.
+- $a=4$, $b=1$, $\tau(m)=2$: $n=80p<2019$ with $p\ne2,5$: $p=3,7,11,13,17,19,23$.
 - $a=4$, $b=3$, $m=1$: $n=2000$.
 - $a=3$, $b=4$: $5000$; $a=9$, $b=1$: $2560$. Both too big.
 
@@ -838,10 +852,10 @@ __Six least.__ $n=8,9,16,25,121,361$, with sum $\boxed{540}$.`
       kind: "practice",
       slug: "2026-aime-ii-9",
       answer: "669",
-      hints: [String.raw`Expand $\frac1{10^k-1}=\sum_{j\ge1}10^{-kj}$ and collect the powers $10^{-n}$.`],
+      hints: [String.raw`What is $\frac1{10^k-1}$ as a decimal? Which terms of the sum put a digit in the $n$-th place after the point?`],
       solution: String.raw`__Collect.__ $\frac1{10^k-1}=\sum_{j\ge1}10^{-kj}$, and $10^{-n}$ appears once for each $k\mid n$. So $S=\sum_n\tau(n)10^{-n}$.
 
-__Scale.__ $10^{100}S=\sum_{n\le100}\tau(n)10^{100-n}+t$, where $t=\sum_{n>100}\tau(n)10^{100-n}$. Since $\tau(n)\le2\sqrt n$, the terms of $t$ are tiny and $0<t<1$, so the floor is the first sum.
+__Scale.__ $10^{100}S=\sum_{n\le100}\tau(n)10^{100-n}+t$, where $t=\sum_{n>100}\tau(n)10^{100-n}$. Its first terms are $\frac{\tau(101)}{10}+\frac{\tau(102)}{100}+\frac{\tau(103)}{1000}=0.282$. Since $\tau(n)\le2\sqrt n$ (each pair $d,n/d$ has a member at most $\sqrt n$), the terms from $n=104$ on add up to less than $0.01$. So $0<t<1$, and the floor is the first sum.
 
 __Last three digits.__ Only $n=98,99,100$ matter: $100\tau(98)+10\tau(99)+\tau(100)=600+60+9=\boxed{669}$.`
     },
@@ -849,7 +863,7 @@ __Last three digits.__ Only $n=98,99,100$ matter: $100\tau(98)+10\tau(99)+\tau(1
       kind: "practice",
       slug: "2016-aime-ii-11",
       answer: "749",
-      hints: [String.raw`$\tau\left(a^k\right)=\prod(ke_i+1)$. Which residues modulo $k$ can it have, and is every such $N$ reached?`],
+      hints: [String.raw`If $a$ has prime exponents $e_i$, how many divisors does $a^k$ have, and what is that number modulo $k$? Is every such $N$ reached?`],
       solution: String.raw`__$k$-nice numbers.__ $\tau\left(a^k\right)=\prod(ke_i+1)\equiv1\pmod k$. Conversely $N\equiv1\pmod k$ is $\tau\left(2^{N-1}\right)$ with $2^{N-1}=\left(2^{(N-1)/k}\right)^k$. So $N$ is $k$-nice exactly when $N\equiv1\pmod k$.
 
 __Count.__ Below $1000$: $143$ numbers are $\equiv1\pmod7$, $125$ are $\equiv1\pmod8$, and $18$ are $\equiv1\pmod{56}$. So $250$ are nice, and $999-250=\boxed{749}$ are neither.`
@@ -859,7 +873,7 @@ __Count.__ Below $1000$: $143$ numbers are $\equiv1\pmod7$, $125$ are $\equiv1\p
       title: "Coprime pairs up to twelve",
       answer: "91",
       problem: String.raw`How many ordered pairs $(a,b)$ with $1\le a,b\le12$ are coprime?`,
-      solution: String.raw`The quotients $\lfloor12/g\rfloor$ for $g=2,\dots,12$ are $6,4,3,2,2,1,1,1,1,1,1$, and $C(6)=23$, $C(4)=11$, $C(3)=7$, $C(2)=3$, $C(1)=1$. So $C(12)=144-(23+11+7+3+3+6)=\boxed{91}$. By Möbius, over the squarefree $d=1,2,3,5,6,7,10,11$: $144-36-16-4+4-1+1-1=91$.`
+      solution: String.raw`The quotients $\lfloor12/g\rfloor$ for $g=2,\dots,12$ are $6,4,3,2,2,1,1,1,1,1,1$, and $C(6)=23$, $C(4)=16-C(2)-C(1)-C(1)=11$, $C(3)=7$, $C(2)=3$, $C(1)=1$. So $C(12)=144-(23+11+7+3+3+6)=\boxed{91}$. By Möbius, over the squarefree $d=1,2,3,5,6,7,10,11$: $144-36-16-4+4-1+1-1=91$.`
     },
     "r-lcm": {
       kind: "practice",
@@ -872,7 +886,7 @@ __Count.__ Below $1000$: $143$ numbers are $\equiv1\pmod7$, $125$ are $\equiv1\p
       kind: "practice",
       slug: "2019-cmimc-algebra-and-number-theory-7",
       answer: "11431",
-      hints: [String.raw`$\lfloor n/k\rfloor$ differs from $\lfloor(n-1)/k\rfloor$ only when $k\mid n$.`],
+      hints: [String.raw`Which terms of the sum change between $f(n-1)$ and $f(n)$, and by how much?`],
       solution: String.raw`__The difference.__ $\lfloor n/k\rfloor=\lfloor(n-1)/k\rfloor+1$ when $k\mid n$ and is equal otherwise, and $q^2-(q-1)^2=2q-1$. So
 $$\begin{aligned}f(n)-f(n-1)&=\sum_{k\mid n}\varphi(k)\left(\frac{2n}k-1\right)\\&=2\sum_{k\mid n}\varphi(k)\frac nk-n.\end{aligned}$$
 
@@ -884,17 +898,17 @@ __At $2019=3\cdot673$.__ $(2\cdot3-1)(2\cdot673-1)=5\cdot1345=6725$, and the ans
       kind: "example",
       slug: "2019-hmmt-february-algebra-and-number-theory-8",
       answer: "choose(4038,2019)^2/2^8076",
-      solution: String.raw`__Identify.__ At $n=1$, $f(1)^2=1$, so $f(1)=1$. By {{ref:root}}, $f$ is the unique solution $h$, multiplicative with $h\left(p^e\right)=\binom{2e}e/4^e$.
+      solution: String.raw`__Identify.__ At $n=1$, $f(1)^2=1$, and $f(1)>0$, so $f(1)=1$. By {{ref:root}}, $f$ is the unique solution $h$, multiplicative with $h\left(p^e\right)=\binom{2e}e/4^e$.
 
 __Evaluate.__ $2018^{2019}=2^{2019}\cdot1009^{2019}$, so
 $$f\left(2018^{2019}\right)=\left(\frac{\binom{4038}{2019}}{4^{2019}}\right)^2=\boxed{\frac{\binom{4038}{2019}^2}{2^{8076}}}.$$
-The value is about $1.58\times10^{-4}$: each factor $\binom{2e}e/4^e$ is close to $1/\sqrt{\pi e}$.`
+The value is about $1.58\times10^{-4}$.`
     },
     "h-duke12": {
       kind: "practice",
       slug: "2012-duke-math-meet-individual-10",
       answer: "30",
-      hints: [String.raw`$\sigma(n)-\tau(n)\sqrt n=\sum_{d\mid n}\left(d-\sqrt n\right)$. Pair $d$ with $n/d$.`],
+      hints: [String.raw`Write $\sigma(n)-\tau(n)\sqrt n$ as a sum over the divisors. What do $d$ and $n/d$ contribute together?`],
       solution: String.raw`__Pair the divisors.__ $\sigma(n)-\tau(n)\sqrt n=\sum_{d\mid n}\left(d-\sqrt n\right)$. Group $d$ with $n/d$: a pair with $d<n/d$ contributes
 $$d+\frac nd-2\sqrt n=\left(\sqrt{\tfrac nd}-\sqrt d\right)^2>0,$$
 and a divisor $d=\sqrt n$ contributes $0$.
@@ -907,7 +921,7 @@ __Count.__ $1$, the $25$ primes below $100$, and $4,9,25,49$: $\boxed{30}$.`
       kind: "practice",
       slug: "2025-pumac-division-a-number-theory-7",
       answer: "57",
-      hints: [String.raw`The left side is multiplicative, with value $1+ep$ at $p^e$. Show $n$ is even unless $n=1$. Then, for odd $q$, $\frac{1+eq}{q^e}\le1+\frac1q$. With $2^a\parallel n$ and $k$ odd primes, show $a\ge k$ and $\frac{2^a}{2a+1}\le\prod\left(1+\frac1q\right)$; this bounds $a$ by $4$.`],
+      hints: [String.raw`The left side is multiplicative. What is it at $p^e$, and what is its parity when $n>1$ is odd? For an odd prime $q$, how large can its factor $\frac{1+eq}{q^e}$ be?`],
       solution: String.raw`__Multiplicative.__ $\operatorname{rad}$ is multiplicative, so the sum is $\prod_{p^e\parallel n}(1+ep)$, and the equation is $\prod(1+ep)=\prod p^e$. $n=1$ works.
 
 __Even.__ For $n>1$ odd, each $1+ep$ is even, so the left side is even: impossible. Let $2^a\parallel n$, $a\ge1$, with $k$ odd primes $q$. The factor at $2$ is $1+2a$, odd, so
@@ -925,7 +939,7 @@ __Sum.__ $1+56=\boxed{57}$.`
       kind: "practice",
       slug: "2018-cmimc-number-theory-9",
       answer: "65/288",
-      hints: [String.raw`Expand $\frac1{5^n+1}$ as a geometric series in $5^{-n}$ with alternating signs, and collect the powers $5^{-m}$.`],
+      hints: [String.raw`$\frac1{5^n+1}$ is the sum of a geometric series in $5^{-n}$. Once every term is expanded, what is the coefficient of $5^{-m}$?`],
       solution: String.raw`__Expand.__ With $x=\frac15$, $\frac1{5^n+1}=\sum_{j\ge1}(-1)^{j-1}x^{nj}$. Everything converges absolutely, so collect by $m=nj$:
 $$\begin{gathered}\sum_n\frac{\varphi(n)}{5^n+1}=\sum_mc(m)x^m,\\c(m)=\sum_{n\mid m}(-1)^{m/n-1}\varphi(n).\end{gathered}$$
 
@@ -937,7 +951,7 @@ __Sum.__ $\sum_{m\text{ odd}}mx^m=\frac x{(1-x)^2}-\frac{2x^2}{\left(1-x^2\right
       kind: "practice",
       slug: "2006-aime-ii-13",
       answer: "15",
-      hints: [String.raw`$j$ consecutive odd numbers starting at $2a+1$ add up to $j(j+2a)$. So the representations are the factorizations $N=jk$ with $k\ge j$ and $k\equiv j\pmod2$.`],
+      hints: [String.raw`What do $j$ consecutive odd numbers starting at $2a+1$ add up to, written as a product of two factors?`],
       solution: String.raw`__Factorizations.__ The sum of $j$ consecutive odd numbers from $2a+1$ is $j(2a+1)+j(j-1)=j(j+2a)$. So the representations of $N$ match the factorizations $N=jk$ with $k\ge j$ and $k-j$ even.
 
 __Odd $N$.__ All factors are odd, so every pair $j\le k$ counts: $\lceil\tau(N)/2\rceil=5$ means $\tau(N)\in\{9,10\}$. Below $1000$: $\tau=9$ gives $3^25^2=225$ and $3^27^2=441$; $\tau=10$ gives $3^4\cdot5=405$, $3^4\cdot7=567$ and $3^4\cdot11=891$. Five numbers.
@@ -950,11 +964,11 @@ __Total.__ $5+10=\boxed{15}$.`
       kind: "practice",
       slug: "2016-cmimc-number-theory-10",
       answer: "42",
-      hints: [String.raw`$\frac1{\operatorname{lcm}(k,n)^2}=\frac{\gcd(k,n)^2}{k^2n^2}$. Write $k=2^i5^jm$ with $m$ prime to $10$.`, String.raw`The sum over $m$ prime to $10$ of $\frac1{m^2}$ is $\frac{\pi^2}6\left(1-\frac14\right)\left(1-\frac1{25}\right)$; the sums over $i$ and $j$ are geometric.`],
+      hints: [String.raw`How is $\operatorname{lcm}(k,10)$ related to $\gcd(k,10)$, and which parts of $k$ decide that gcd?`, String.raw`Once $k$ is split into its powers of $2$ and $5$ and a part $m$ prime to $10$, the sum factors. How is $\sum1/m^2$ over $m$ prime to $10$ related to $\sum1/k^2$ over all $k$?`],
       solution: String.raw`__Split $k$.__ $\frac1{\operatorname{lcm}(k,10)^2}=\frac{\gcd(k,10)^2}{100k^2}$. With $k=2^i5^jm$, $\gcd(m,10)=1$, the gcd is $2^{\min(i,1)}5^{\min(j,1)}$, so the sum factors:
 $$100f(10)=\sum_m\frac1{m^2}\cdot\sum_{i\ge0}\frac{4^{\min(i,1)}}{4^i}\cdot\sum_{j\ge0}\frac{25^{\min(j,1)}}{25^j}.$$
 
-__Each factor.__ $\sum_m\frac1{m^2}=\frac{\pi^2}6\cdot\frac34\cdot\frac{24}{25}$. $\sum_i=1+4\cdot\frac13=\frac73$ and $\sum_j=1+25\cdot\frac1{24}=\frac{49}{24}$. So $100f(10)=\frac{\pi^2}6\cdot\frac{343}{100}$ and
+__Each factor.__ Every $k$ is $2^i5^jm$ in exactly one way, so $\frac{\pi^2}6=\sum_k\frac1{k^2}=\sum_i\frac1{4^i}\sum_j\frac1{25^j}\sum_m\frac1{m^2}=\frac43\cdot\frac{25}{24}\sum_m\frac1{m^2}$, and $\sum_m\frac1{m^2}=\frac{\pi^2}6\cdot\frac34\cdot\frac{24}{25}$. $\sum_i=1+4\cdot\frac13=\frac73$ and $\sum_j=1+25\cdot\frac1{24}=\frac{49}{24}$. So $100f(10)=\frac{\pi^2}6\cdot\frac{343}{100}$ and
 $$f(10)=\frac{343\,\pi^2}{60000}.$$
 
 __The square.__ $m\cdot\frac{343}{60000}$ must be the square of a rational. $\frac{343}{60000}=\frac{7^3}{2^5\cdot3\cdot5^4}$, so $m$ must supply odd powers of $2$, $3$ and $7$: the least is $2\cdot3\cdot7=\boxed{42}$.`
@@ -963,7 +977,7 @@ __The square.__ $m\cdot\frac{343}{60000}$ must be the square of a rational. $\fr
       kind: "practice",
       slug: "2023-hmmt-february-algebra-and-number-theory-8",
       answer: "7400",
-      hints: [String.raw`$\left\lfloor\frac{300}{2a+3b}\right\rfloor$ is the number of $k\ge1$ with $k(2a+3b)\le300$.`, String.raw`Every pair of positive integers is, in exactly one way, a positive integer $k$ times a coprime pair.`],
+      hints: [String.raw`What does $\left\lfloor\frac{300}{2a+3b}\right\rfloor$ count?`, String.raw`If $(a,b)$ is coprime and $k\ge1$, which pairs of positive integers are of the form $(ka,kb)$, and how often?`],
       solution: String.raw`__Count multiples.__ $\left\lfloor\frac{300}{2a+3b}\right\rfloor$ counts the $k\ge1$ with $2ka+3kb\le300$. So the sum counts triples $(a,b,k)$ with $\gcd(a,b)=1$ and $2(ka)+3(kb)\le300$.
 
 __Gcd classes.__ $(A,B)=(ka,kb)$ runs over every pair of positive integers exactly once ({{ref:gcdclass}}). So the sum is the number of positive $(A,B)$ with $2A+3B\le300$.

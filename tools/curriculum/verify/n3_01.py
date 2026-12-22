@@ -69,6 +69,7 @@ assert next(p for p in sp.primerange(2, 10**4) if 143 % p and (p + pow(p, -1, 14
 assert sorted(p % 143 for p in range(143) if math.gcd(p, 143) == 1 and (p + pow(p, -1, 143)) % 143 == 25) == [9, 16, 42, 126]
 V["p-mix"] = sum(1 for x in range(36) if (x * x - 1) % 12 == 0 and (x * x - x) % 18 == 0)
 V["p-smt22"] = next(n for n in range(1, 10**4) if (n * (n + 1) // 2) ** 2 % 1000 == 0)
+assert sorted(n for n in range(1, 201) if n * (n + 1) % 200 == 0) == [24, 175, 199, 200]
 V["p-root91"] = sum(1 for n in range(1, 1001) if (n * n + n + 1) % 91 == 0)
 assert sorted({n % 91 for n in range(91) if (n * n + n + 1) % 91 == 0}) == [9, 16, 74, 81]
 a, n = 10, 10
@@ -89,6 +90,7 @@ V["p-amc26"] = sum(map(int, str(amc26))); LETTER["2026-amc-12a-25"] = ("B", 15)
 # ---- Section 2 ----
 units36 = sum(1 for x in range(36) if math.gcd(x, 12) == 1 and math.gcd(x, 18) == 1); assert units36 == sp.totient(36) == 12   # e-units
 V["c-count"] = sum(1 for x in range(30) if x % 6 in (0, 1, 2) and x % 10 in (0, 5))
+assert [x for x in range(30) if x % 6 in (0, 1, 2) and x % 10 in (0, 5)] == [0, 20, 25]          # c-count classes
 assert sorted(n % 60 for n in range(60) if len({n % 2, n % 3, n % 4, n % 5, n % 6}) == 5) == [35, 58, 59]
 assert sum(1 for n in range(1, 1000) if len({n % 2, n % 3, n % 4, n % 5, n % 6}) == 5) == 49         # e-aime23
 e_three = [x for x in range(60) if x % 4 in (1, 2) and x % 6 in (1, 2, 5) and x % 10 in (1, 2, 7)]
@@ -115,6 +117,7 @@ S = 0
 for t in range(10000):
     if [(t >> k) & 1 for k in range(4)] == [(t // 5 ** k) % 5 for k in range(4)]: S += t
 V["p-arml10"] = S % 10000
+assert (625 * 120 + 9376 * 1248) % 10000 == 6248 and (9376 * 1248 - 1248) % 10000 == 0
 tot = 0
 for a in (1, 2):
     for b in range(1, 11):
@@ -150,6 +153,7 @@ assert sp.factorint(f(19)) == {2: 3, 3: 2, 5: 1, 19: 1, 3253: 1} and sp.factorin
 V["c-cancel"] = len(roots(lambda t: 6 * t - 15, 21))
 assert roots(lambda t: 2 * t - 6, 8) == [3, 7] and roots(lambda t: 2 * t - 3, 8) == [] and roots(lambda t: 3 * t - 6, 8) == [2]
 V["c-undef"] = "B"
+assert roots(lambda t: 2 * t - 4, 10) == [2, 7]                                                  # Section 4 text, 4/2 modulo 10
 V_e20 = [n for n in range(1, 10**5) if (n * (n + 1) // 2) ** 2 % (n + 5) == 17]; assert V_e20 == [78, 161]   # e-aime20
 assert len(roots(lambda t: 0, 1)) == 1
 def npairs(m): return sum(1 for X in range(m) for Y in range(m) if (Y**3 - X * X) % m == 0)
@@ -268,4 +272,9 @@ for n in range(2, 40):
 V["h-aime12"] = sum(1 for n in range(2, 1000) if any(math.gcd(a - 1, n) == math.gcd(a, n) == math.gcd(a + 1, n) == 1 for a in range(n)))
 assert V["h-aime12"] == sum(1 for n in range(2, 1000) if math.gcd(n, 6) == 1)
 
+# ---- review 2026-12-21: values in reworded sentences ----
+assert all(math.gcd(100 + n * n, 100 + (n + 1)**2) == math.gcd(100 + n * n, 2 * n + 1) for n in range(1, 3000))   # e-aime85, d_n
+assert sum(1 for n in range(1, 997) if math.gcd(n, 6) == 1) == 332 and sum(1 for n in range(1, 1000) if math.gcd(n, 6) == 1) == 333   # h-aime12 count
+for p in (2, 3, 5, 67):                                                                             # r-pumac10, the indicator 1-(x-a)^(p-1)
+    assert all((1 - pow(xx - a, p - 1, p)) % p == (1 if xx == a else 0) for a in range(p) for xx in range(p))
 finish("number-theory-3/N3.1", V, LETTER)
