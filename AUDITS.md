@@ -295,6 +295,7 @@ PR #515 covers 114 identities across 151 appearances: 105 estimates moved (84 do
 | 2016 CMIMC Algebra #10 | — | 30 | 3300 |
 | 2016 CMIMC Combinatorics #9 | — | 17141 | 2800 |
 | 2019 BmMT Individual #19 | 750 | $3\sqrt3$ | 1350 |
+| 2022 SMT Algebra #1 | — | $126\sqrt2$ | 1700 |
 
 **Corrections.** Two keys were wrong at the source (2015 Utah, 2015 CHMMC #12) and two were imports that lost a radical (2020 Lehigh #23 dropped it; 2016 MBMT Upper Algebra #8 ran $2016\sqrt5$ together as $\sqrt{20165}$). Three routes changed their cards: 2020 Utah Senior #4 uses a difference of squares, not linear elimination; 2020 Lehigh #23 uses a discriminant to find an extreme value (Writing the Tangency Equation), not the quadratic formula; and 2020 CHMMC #14 contains no ellipse. 2020 Columbus #39, added while writing A2.19, was wrong at the source: its key, (e) $7$, counted $x=\pi$, where $\tan\frac x2$ and $\cot3x$ are both undefined, so the answer is (d) $6$; its route is a cofunction reduction (Reduction Formulas), not a double angle. 2012 CHMMC Fall Individual #6, added while writing A2.20, was wrong at the source: the product of all pairwise distances among $n$ equally spaced points on the unit circle is $n^{n/2}$, an integer for every even $n$, and CHMMC's answer, 21, counted only the odd squares, so the answer is $1006+21=1027$; its route is the distance product from one vertex (Distance Products over Roots of Unity), not the general Roots of Unity card. Every entry now has a written route naming its cards.
 
@@ -4883,3 +4884,24 @@ The owner approved the cross-subject pilot batch (A2.8, C2.5, N2.1, A3.3) and as
 | A3.3.4 | The remainder theorem's exact condition: $D$ of degree $k$ with $k$ distinct complex roots (no repeated root); what fails otherwise | A3.3.4 | $(x-1)^2\nmid x^2-1$ |
 | A3.3.6 | Irreducibility justified: a lemma ($1,\sqrt p,\sqrt q,\sqrt{pq}$ independent over $\mathbb Q$ for different primes) with proof; 2009 PUMaC B4 and 2017 Duke 9 now prove that nothing of lower degree works and that the polynomial is unique | A3.3.6 | the cubes used in both solutions; `minimal_polynomial` |
 | N2.1 | The root bound modulo a prime (Lagrange) used in 2013 PUMaC A7 is now proved in the solution by induction on the degree, with the composite counterexample $x^2\equiv1\pmod8$ | Challenge Problem; packet dependency row | every monic cubic modulo $3,5,7,11$ has at most $3$ roots |
+
+## Radical keys garbled in transcription (2026-12-22)
+
+While choosing problems for A1.4, Claude found that the key of 2022 SMT Algebra 1 had been read as $\sqrt{1262}$ from a PDF text in which the radical sign of $126\sqrt2$ stands on the line above. The 2016 MBMT, 2019 BmMT and 2020 Lehigh keys corrected earlier had the same cause. So every key with a bare radical was checked, and the 195 radical answers in the official BMT, BmMT, MBMT and SMT solution PDFs the app links were extracted again and compared with the app's keys. Twelve keys were wrong. Each was worked out again and agrees with the official answer. Each has a grading note and a short solution.
+
+| Problem | Old key | Correct key |
+|---|---|---|
+| 2022 SMT Algebra #1 | √1262 | 126√2 |
+| 2016 MBMT Upper Geometry #3 | √1445 | 144√5 |
+| 2022 BmMT Individual #7 | √33 | 3√3 |
+| 2018 BmMT Individual #18 | √215 | 21√5 |
+| 2016 MBMT Lower Geometry #8 | √123 | 12√3 |
+| 2024 BmMT Individual #13 | √142 | 14√2 |
+| 2011 SMT Geometry #5 | √102 | 10√2 |
+| 2019 BmMT Individual #8 | √82 | 8√2 |
+| 2019 SMT Geometry #9 | √122 | 12√2 |
+| 2022 SMT General #21 | √222 | 22√2 |
+| 2012 SMT General #12 | −2112√3 | 21 − 12√3 |
+| 2020 SMT General #19 | −74√3 | 7 − 4√3 |
+
+The other radical, $\pi$ and long integer keys of these contests were read against their statements, and none looked wrong. Lost minus signs or fraction bars in keys without a radical were not searched for. Ratings and cards are unchanged. The Mark your mistake follow-up was written only for 2022 SMT Algebra 1, the one a book uses.

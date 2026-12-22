@@ -5691,5 +5691,20 @@
       "elo": 1350,
       "reason": "750 to 1350. The cone must be unrolled, its angle found from the base circumference and a 120-degree chord computed, close to 2015 Columbus #50 at 1400."
     }
+  },
+  "2022-smt-algebra-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Noted while choosing problems for A1.4. The statement matches the printed one. A direct sum of the thirty fractions gives 178.19..., which is 126*sqrt(2); sqrt(1262) is 35.5. The official solutions print 126*sqrt(2); the app's key lost the space between 126 and the radicand. Rationalizing and Telescoping Sums are the two steps of the solution.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2022/algebra-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1700,
+      "elo": 1700,
+      "reason": "Unchanged. The conjugate must be chosen for a numerator that turns into a difference of cubes before the sum collapses."
+    }
   }
 }
