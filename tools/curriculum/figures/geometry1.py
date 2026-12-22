@@ -62,3 +62,9 @@ def parallel(f, a, b, n=1, role="given"):
             f.seg(c, add(c, add(mul(u, -7 / f.s), mul(perp(u), sg * 5 / f.s))), role)
 def arc(f, c, r, a1, a2, role="given"):
     f.curve([ray(c, a1 + (a2 - a1) * i / 60, r) for i in range(61)], role)
+
+
+def sss(a, b, c):
+    """Triangle A, B, C with BC = a on the x-axis, CA = b, AB = c and A above."""
+    x = (a * a + c * c - b * b) / (2 * a)
+    return (x, math.sqrt(c * c - x * x)), (0.0, 0.0), (float(a), 0.0)
