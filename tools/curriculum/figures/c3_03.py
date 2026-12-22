@@ -59,11 +59,11 @@ assert all(abs(a - b) > 1 for a in fixed for b in fixed if a != b)
 assert all(any(abs(x - y) == 1 for y in fixed) for x in range(1, n + 1) if x not in fixed)
 f = Fig("noadj", "A row of twenty cells numbered 1 to 20. The cells 2, 5, 8, 11, 14, 17 and 20 are shaded",
         "The cells $3t+2$ (shaded) decide the toggle: the first $t$ with $3t+2\\notin S$ picks the element $3t+1$. For $n=20$ the only fixed set is the shaded set $\\{2,5,\\dots,20\\}$.",
-        (-0.3, 20.3, -0.3, 1.3), width=520)
+        (-0.3, 20.3, -0.3, 1.3), width=480)
 for c in fixed: f.poly([(c - 1, 0), (c, 0), (c, 1), (c - 1, 1)], "ff")
 for c in range(n + 1): f.seg((c, 0), (c, 1))
 f.seg((0, 0), (n, 0)); f.seg((0, 1), (n, 1))
-for c in range(1, n + 1): text_at(f, (c - 0.5, 0.5), str(c), 11)
+for c in range(1, n + 1): text_at(f, (c - 0.5, 0.5), str(c), 12.5)
 keep(f)
 
 # ---- dividers ----

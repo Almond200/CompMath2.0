@@ -16,7 +16,7 @@ One pass over Geometry III, Algebra III, Number Theory III and Combinatorics & P
 | Visual problems with no diagram | 73 items, listed below | Drawn by the chapter figure scripts; every figure asserts what it shows. |
 | Displays too wide for a phone (375 px) | C3: 19 displays in C3.1 to C3.4, C3.7, C3.9 to C3.11 and the Review | Broken over two or three lines. |
 | Link text with a formula in it, which printed as raw markup | C3 Review, 2 links | Reworded. |
-| A figure label under 11 px on a phone | C3.3 `open` | Redrawn narrower. |
+| A figure label under 11 px on a phone | C3.3 `noadj` | Redrawn with larger numbers. |
 | Dollar signs inside formulas | C3.3 `p-queue` (tickets), C3.4 (the gambler) | Written as words, as elsewhere in the shelf. |
 
 ## Figures added
