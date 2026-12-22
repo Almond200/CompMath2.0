@@ -68,7 +68,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Algebra III — Advanced Algebraic Problem Solving
 
-[Volume file](books/algebra-3/README.md) · 10 chapters · 57 concept sections
+[Volume file](books/algebra-3/README.md) · 10 chapters · 57 concept sections · **Rewritten by Claude from 2026-12-20: all ten chapters, the front and back matter and the Algebra III Review ([packet](packets/A3-review.md)) written; every chapter read through (2026-12-22, [findings](reviews/A3-review.md)). Preview only.**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|

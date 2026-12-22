@@ -289,6 +289,9 @@ PR #515 covers 114 identities across 151 appearances: 105 estimates moved (84 do
 | 2022 PUMaC Algebra A #5 | 2022 PUMaC Algebra B #7 | 29 | 2300 |
 | 2024 Girls in Math at Yale Individual #11 | — | 10829 | 2300 |
 | 2016 CMIMC Number Theory #4 | — | 57 | 2300 |
+| 2016 CMIMC Algebra #8 | — | 240 | 2700 |
+| 2022 SMT Algebra #10 | — | 4060 | 3200 |
+| 2023 Girls in Math at Yale Individual #12 | — | 147 | 2400 |
 
 **Corrections.** Two keys were wrong at the source (2015 Utah, 2015 CHMMC #12) and two were imports that lost a radical (2020 Lehigh #23 dropped it; 2016 MBMT Upper Algebra #8 ran $2016\sqrt5$ together as $\sqrt{20165}$). Three routes changed their cards: 2020 Utah Senior #4 uses a difference of squares, not linear elimination; 2020 Lehigh #23 uses a discriminant to find an extreme value (Writing the Tangency Equation), not the quadratic formula; and 2020 CHMMC #14 contains no ellipse. 2020 Columbus #39, added while writing A2.19, was wrong at the source: its key, (e) $7$, counted $x=\pi$, where $\tan\frac x2$ and $\cot3x$ are both undefined, so the answer is (d) $6$; its route is a cofunction reduction (Reduction Formulas), not a double angle. 2012 CHMMC Fall Individual #6, added while writing A2.20, was wrong at the source: the product of all pairwise distances among $n$ equally spaced points on the unit circle is $n^{n/2}$, an integer for every even $n$, and CHMMC's answer, 21, counted only the odd squares, so the answer is $1006+21=1027$; its route is the distance product from one vertex (Distance Products over Roots of Unity), not the general Roots of Unity card. Every entry now has a written route naming its cards.
 

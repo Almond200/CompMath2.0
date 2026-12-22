@@ -49,6 +49,11 @@ for (const b of shelf.books) {
   const err = m => errors.push(`${b.id}: ${m}`);
   const loc = l => P.resolveLoc(b, l);
   const links = (src, where) => {
+    // A figure on a matter page comes from MATH_CURRICULUM_FIGURES["<book>/front"] or ["<book>/back"] (review-figures.js).
+    String(src || "").replace(/\{\{fig:([\w-]+)\}\}/g, (m, id) => {
+      const side = where.startsWith("review") ? "back" : "front";
+      if (!((win.MATH_CURRICULUM_FIGURES || {})[`${b.id}/${side}`] || {})[id]) err(`${where}: missing figure ${id}`);
+    });
     String(src || "").replace(/\{\{go:([\w./:-]+)(?:\|([^}]*))?\}\}/g, (m, l, t) => {
       if (!loc(l)) err(`${where}: {{go:${l}}} does not resolve`);
       // "Section G2.7.3" is linked by itself; inside a {{go:}} link it would nest one link in another.

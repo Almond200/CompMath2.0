@@ -5155,7 +5155,7 @@ window.MATH_PROBLEM_DB = [
   { ref: "2022 SMT Algebra, Problem 7", cards: ["permutation-cycle-structure"], mainCards: ["permutation-cycle-structure"], tree: ["alg.fn.op.props", "cp.basic.perm.cycle"], strategy: "Define $T(a,b)=(b,f(a,b))$ on the $2023^2$ ordered pairs. If $c=f(a,b)$, the given identity first gives $f(b,c)=a$ and then $f(c,a)=b$. Thus $T$ cycles $(a,b),(b,c),(c,a)$ and $T^3$ is the identity. A fixed pair would require $a=b=c$, ruled out by $f(a,a)\\ne a$. Hence all orbits have exactly three members. But $2023^2\\equiv1\\pmod3$, a contradiction. The number of functions is $0$." },
   { ref: "2022 SMT Algebra, Problem 8", cards: ["estimating-answers"], strategy: "", tree: ["alg.exp.rules.growth"] },
   { ref: "2022 SMT Algebra, Problem 9", cards: ["conjugate-root-theorems", "rational-root-theorem"], strategy: "", tree: ["alg.poly.introot"] },
-  { ref: "2022 SMT Algebra, Problem 10", cards: ["chebyshev-polynomials", "trig-substitution", "cosecant-cotangent-square-sums"], strategy: "", tree: ["alg.trig.identity.sum"] },
+  { ref: "2022 SMT Algebra, Problem 10", cards: ["chebyshev-polynomials", "trig-substitution", "cosecant-cotangent-square-sums"], strategy: "With $x=2\\cos t$, $f(x)=2\\cos3t$, so $f^{2022}(x)=2\\cos Nt$ with $N=3^{2022}$. Its nonzero roots are $\\pm2\\sin\\frac{\\pi k}N$ for $1\\le k\\le\\frac{N-1}2$, so the sum is $\\frac14\\sum_{k=1}^{N-1}\\csc^2\\frac{\\pi k}N=\\frac14\\cdot\\frac{N^2-1}3=\\frac{3^{4044}-1}{12}$, and $3+4044+1+12=4060$.", tree: ["alg.trig.identity.sum"] },
   // ---- 2022 SMT Discrete. Topics, cards and rating only (Step H); the official PDFs are linked by the app.
   { ref: "2022 SMT Discrete, Problem 1", cards: ["grid-paths", "complementary-counting"], strategy: "", tree: ["cp.struct.paths.obstacle"] },
   { ref: "2022 SMT Discrete, Problem 2", cards: ["casework-method"], strategy: "", tree: ["nt.digit.sum.condition"] },
@@ -6581,7 +6581,7 @@ window.MATH_PROBLEM_DB = [
   { ref: "2016 CMIMC Algebra, Problem 5", cards: ["completing-the-square", "add-all-equations"], strategy: "", tree: ["alg.eq.system"] },
   { ref: "2016 CMIMC Algebra, Problem 6", cards: ["complex-bash", "equilateral-triangle-facts"], strategy: "", tree: ["alg.cx.polar.plane"] },
   { ref: "2016 CMIMC Algebra, Problem 7", cards: ["linear-elimination", "am-gm"], strategy: "", tree: ["alg.eq.system"] },
-  { ref: "2016 CMIMC Algebra, Problem 8", cards: ["partial-fractions", "root-transformations"], strategy: "", tree: ["alg.poly.vieta.transform"] },
+  { ref: "2016 CMIMC Algebra, Problem 8", cards: ["partial-fractions", "root-transformations"], strategy: "Split $\\frac1{r^2+1}=\\frac1{2i}\\left(\\frac1{r-i}-\\frac1{r+i}\\right)$. The numbers $r_k-i$ are the roots of $P(x+i)$, so the sum of their reciprocals is $-\\frac{P'(i)}{P(i)}=-\\frac{21-20i}{2+7i}=\\frac{98+187i}{53}$, and the other sum is its conjugate. The total is the imaginary part, $\\frac{187}{53}$, so $m+n=240$.", tree: ["alg.poly.vieta.transform"] },
   { ref: "2016 CMIMC Algebra, Problem 9", cards: ["cauchy-schwarz", "floor-basics"], strategy: "", tree: ["alg.fn.floor.eq"] },
   { ref: "2016 CMIMC Algebra, Problem 10", cards: ["generating-function-method", "binomial-theorem"], strategy: "", tree: ["alg.seq.rec.linear"] },
   // ---- 2016 CMIMC Combinatorics. Topics, cards and rating only (Step H); the official PDFs are linked by the app.
@@ -7475,7 +7475,7 @@ window.MATH_PROBLEM_DB = [
   { ref: "2023 Girls in Math at Yale Individual, Problem 9", cards: ["incenter-excenter-lemma", "ptolemys-theorem"], strategy: "", tree: ["geo.circ.cyclic.ptolemy"] },
   { ref: "2023 Girls in Math at Yale Individual, Problem 10", cards: ["mobius-transformations", "roots-of-unity"], strategy: "", tree: ["alg.seq.period.cycle"] },
   { ref: "2023 Girls in Math at Yale Individual, Problem 11", cards: ["base-conversion"], strategy: "", tree: ["nt.digit.base.arith"] },
-  { ref: "2023 Girls in Math at Yale Individual, Problem 12", cards: ["take-logs-linearize", "cauchy-schwarz"], strategy: "", tree: ["alg.ineq.means.cs"] },
+  { ref: "2023 Girls in Math at Yale Individual, Problem 12", cards: ["take-logs-linearize", "completing-the-square", "cauchy-schwarz"], strategy: "With $a=\\log x$, $b=\\log y$, $c=\\log z$, the inequality is $a^2+b^2+c^2\\le24a+16b+18c$, that is, $(a-12)^2+(b-8)^2+(c-9)^2\\le17^2$. By Cauchy–Schwarz, $5a+3b+c\\le(60+24+9)+17\\sqrt{35}$, with equality at a point with positive coordinates. The maximum of half of this is $\\frac{93+17\\sqrt{35}}2$, so $a+b+c+d=147$.", tree: ["alg.ineq.means.cs"] },
   // ---- 2024 Girls in Math at Yale Individual. Topics, cards and rating only (Step H); the official PDFs are linked by the app.
   { ref: "2024 Girls in Math at Yale Individual, Problem 1", cards: ["time-per-leg"], strategy: "", tree: ["alg.word.rates.motion.stages"] },
   { ref: "2024 Girls in Math at Yale Individual, Problem 2", cards: ["casework-method"], strategy: "", tree: ["cp.logic.puzzle.deduce"] },
