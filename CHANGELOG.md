@@ -1,5 +1,7 @@
 # Changelog
 
+**Geometry I · G1.9 (Claude, 2026-12-22).** *Solid Geometry and Integrated Foundations* is written and checked in preview ([packet](curriculum/packets/G1.9.md)): nets, volumes and surfaces of prisms, pyramids, cylinders, cones and spheres, diagonals and distances in space, plane sections, scaling, shortest paths on a surface, and solids of unit cubes. This is the last chapter of the book; its front and back matter and its Review come next. 7 sections; 25 Examples, 8 Checkpoints, 132 Practice, 13 Review, 7 Challenge Problems; 3 proof problems; hints on 9; 85 figures; 167 archive problems; no archive key changed.
+
 **Grading notes on a problem's own page (owner, 2026-12-22).** How this problem works now shows the grading note, or a voided problem's ruling, beside the official solution, as the Practice and Arena review does. Before, the page could send a reader to an official solution with a different answer and say nothing. The notes travel in the generated solution files, so the page does not load the answer keys; `tests/problem-catalog.cjs` and `tools/check-browse.cjs` check them.
 
 **2019 BmMT Individual 19: key corrected (Claude, 2026-12-22).** Found while choosing problems for G1.9. The app's key was √33, a copying error for BmMT's official 3√3. The key, a grading note, a short solution, the Unfold the Surface card, the rating (750 to 1350) and a Mark your mistake follow-up are in place; the register is in [AUDITS.md](AUDITS.md). The figures of G1.9 are drawn; its text comes next.
