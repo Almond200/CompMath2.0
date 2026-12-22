@@ -1,0 +1,18 @@
+# Batch 28 · Geometry I
+
+On December 22 the owner asked Claude to write Geometry I and then Algebra I ("finish G1 and then finish A1"). The plan is the one approved in CR-13 and completed in [CR-17](../FLOW-REVIEW.md#cr-17--final-audit-of-volume-i-before-it-is-written-2026-12-22). New material stays on the preview shelf until the owner decides a release.
+
+## What the student is training for
+
+AMC 8 at the start, substantial AMC 10 and accessible AMC 12 problems at the end, and a few AIME problems with a complete elementary route. [TIER-I.md](../TIER-I.md) states the main risk of this book: the diagram already contains the solution. So each chapter separates what is marked from what only looks true, asks the student to supply a missing line, and removes the method cue in the Review and Challenge sets. The [exit assessments](../TIER-I-ASSESSMENTS.md) say what a finished student can do.
+
+## How each chapter is made
+
+- The student has no proof background and little algebra. A rule is met in a small case first, then stated, then proved, then used directly, then used where it is hidden. A fact taken without proof is named as such.
+- Facts from later chapters are not used early. Where an archive problem needs one, it is placed later.
+- Contest problems come from the whole archive, easiest first within a section. The Canadian contests (Pascal, Cayley, Fermat) and AMC 8 supply the first practice, AMC 10/12, AHSME and the individual rounds the rest. Our own problems fill what the archive lacks: converses, false claims, proofs, figures that lie.
+- Files: `js/data/curriculum/geometry-1/g1.NN.js`, figures from `tools/curriculum/figures/g1_NN.py` (shared constructions in `geometry1.py`), checks in `tools/curriculum/verify/g1_NN.py`, and a packet.
+- Hints follow AUTHORING-STANDARD §14: each Challenge Problem has one or two, and only the hardest Practice and Review Problems have one.
+
+## Status
+- G1.1 *Angles, Lines and Geometric Argument* written and verified in preview by Claude on 2026-12-22 (5 sections; 13 Examples, 6 Checkpoints, 26 Practice, 14 Review, 7 Challenge Problems; 3 proof problems; hints on 9; 29 figures; 49 archive problems; no key changed). See [packet](../packets/G1.1.md).
