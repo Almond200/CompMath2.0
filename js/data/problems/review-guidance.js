@@ -16570,5 +16570,48 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2019-bmmt-individual-19": {
+    "practiceCard": "unfold-the-surface",
+    "insight": "On the unrolled cone the shortest way is a straight segment. The only thing to find first is the angle of the sector, and it comes from the base circumference.",
+    "check": "The distance must be less than 6, the way straight over the vertex, and less than 2π, the way along the base circle. 3√3 is about 5.2.",
+    "diagnostic": {
+      "question": "Which step in finding the shortest way needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Unrolling the cone into a sector",
+          "task": "A cone has base radius 1 and slant height 4. Find the angle of the sector you get when you cut it along a slant line and unroll it.",
+          "card": "cone-formulas"
+        },
+        "starting": {
+          "label": "Knowing how to begin with a path on a curved surface",
+          "task": "On a cylinder with circumference 6 and height 4, two points are on opposite sides, one on the bottom rim and one on the top rim. Unroll the side and draw both points on the rectangle. How long is the segment between them?",
+          "card": "unfold-the-surface"
+        },
+        "recognition": {
+          "label": "Finding the angle between the two points",
+          "task": "The whole sector here has 240°. Mark the start in the middle of the arc instead of at its end. Where does the opposite point go, and what angle lies between them?"
+        },
+        "carelessness": {
+          "label": "Mixing up the height and the slant height",
+          "task": "Draw the right triangle with legs 2 and √5. Which side becomes the radius of the sector?"
+        },
+        "timing": {
+          "label": "Comparing many paths on the cone",
+          "task": "Draw only the sector and one straight segment. Explain in one sentence why no other path has to be checked."
+        },
+        "connect": {
+          "label": "I understood the steps but could not connect them.",
+          "task": "Write the chain in order: slant height, arc length, angle of the sector, half of it, chord."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your method on a cone with base radius 1 and slant height 2. The sector is a half disk, and opposite points should be 2√2 apart."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

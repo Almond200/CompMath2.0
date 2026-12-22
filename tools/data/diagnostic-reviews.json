@@ -5676,5 +5676,20 @@
       "elo": 2800,
       "reason": "Unchanged. A conditional average, two hockey-stick sums with large parameters and one exceptional case."
     }
+  },
+  "2019-bmmt-individual-19": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Noted while writing G1.9. The statement matches the printed one. The slant height is 3, the unrolled angle 240 degrees and the angle between the points 120 degrees, so the distance is 3*sqrt(3), about 5.196; the way over the vertex is 6. The official solutions print 3*sqrt(3); the app's sqrt(33) lost the space between the two 3s. Unfold the Surface replaces the Pythagorean Theorem, because the unrolling is the step that decides the problem.",
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2019/IFa2019S.pdf"
+    ],
+    "ratingReview": {
+      "previous": 750,
+      "elo": 1350,
+      "reason": "750 to 1350. The cone must be unrolled, its angle found from the base circumference and a 120-degree chord computed, close to 2015 Columbus #50 at 1400."
+    }
   }
 }
