@@ -5652,5 +5652,29 @@
       "elo": 2400,
       "reason": "Unchanged. Logarithms turn the condition into a ball and Cauchy-Schwarz finishes; the notation is the main difficulty."
     }
+  },
+  "2016-cmimc-algebra-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Noted while writing C3.6. The statement matches the printed official solution (F_0 = 1, F_1 = x). From xF_m = F_(m+1) - F_(m-1) and xF_0 = F_1, |lambda_(1000-2j)| = C(1000,j) - C(1000,j-1), checked against direct elimination for x^40. With k = n-2j the ratio of the value at k-2 to the value at k exceeds 1 exactly when k^2 > n+2 = 1002, so the values rise through k = 32 (1024 > 1002) and fall from k = 30 (900 < 1002). Exact integers over all j confirm the maximum at j = 485, k = 30; |lambda_30|/|lambda_32| = 1.00137. The official solution derives the same formula and the same inequality, whose boundary is j = 484.17, but takes j = floor(484.17) = 484 and prints 32. The answer is 30. Cards changed to the walk count (The Reflection Principle) and Largest Term by the Consecutive Ratio, which the solution uses.",
+    "ratingReview": {
+      "previous": 3300,
+      "elo": 3300,
+      "reason": "Unchanged. The coefficients must be found and proved, then an exact peak located between two values that differ by about a thousandth."
+    }
+  },
+  "2016-cmimc-combinatorics-9": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Noted while writing C3.3. The statement matches the printed official solution. Given p > 1, q is uniform on 1..p-1, so S averages p^2/2; given p = 1, S = 1. The exact sum over p gives 13109/4032, so m+n = 17141. The formula agrees with a list of every choice and drawing order for boxes (5,2), (6,3) and (7,3). The official solution says that p = 1 also gives p^2/2 = 1/2, against its own statement that S = 1 there, and so gets 2017/672 and 2689; the difference is (1/2)(1007/2016) = 1007/4032. Expected Value was replaced by the Law of Total Expectation, the step the solution uses.",
+    "ratingReview": {
+      "previous": 2800,
+      "elo": 2800,
+      "reason": "Unchanged. A conditional average, two hockey-stick sums with large parameters and one exceptional case."
+    }
   }
 }

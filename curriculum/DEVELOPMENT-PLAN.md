@@ -94,4 +94,4 @@ Combinatorics & Probability II and Number Theory II are planned the same way whe
 
 - Every finished step updates README.md "Current state" and the relevant TRACKER.md rows, then commits and pushes; the repository's PLAN.md "Current state" and CHANGELOG.md get the same step (CLAUDE.md, item 2).
 - REVIEW-NOTES.md §4 records changes to the specification and the owner's approvals; a batch's work is recorded in its plan in `batches/` and the chapters' packets.
-- The work reaches `main` through pull requests the owner merges; the new books stay in the preview until a release decision.
+- The work reaches `main` through pull requests, and each agent merges its own right after each chapter ([rule](../WHO-DOES-WHAT.md#standing-arrangements)); the new books stay in the preview until a release decision.

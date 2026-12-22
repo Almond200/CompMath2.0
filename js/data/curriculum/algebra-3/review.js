@@ -190,7 +190,7 @@ __The other sum__ is the conjugate, because $P$ has real coefficients ({{go:A3.9
 $$\frac1{2i}\cdot\frac{2\cdot187i}{53}=\frac{187}{53},$$
 in lowest terms, and $m+n=240$.
 
-__Grading note.__ CMIMC's answer is $235$. Its solution reaches the same quotient but writes $182$ where the product gives $147+40=187$. Computing the twenty roots numerically gives $3.5283\ldots=\frac{187}{53}$.`
+__Check.__ Computing the twenty roots numerically gives $3.5283\ldots$, which is $\frac{187}{53}$.`
     },
     "rv-hmmt12b": {
       kind: "review", slug: "2012-hmmt-february-algebra-7", uses: ["A3.1", "A3.5"],

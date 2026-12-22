@@ -13,7 +13,14 @@ Start with two triples made of the same three numbers.
 
 The triples $(1,2,4)$ and $(1,4,2)$ have the same sum $7$, the same sum of products $1\cdot2+2\cdot4+4\cdot1=14$ and the same product $8$. Every expression that treats the three letters alike, such as $x^2+y^2+z^2$ or $x^3+y^3+z^3$, takes the same value on both. The cyclic sum $x^2y+y^2z+z^2x$ does not: it sees the cyclic order of the three numbers, and the two cyclic orders of $1,2,4$ give $34$ and $40$.
 
-So a system that fixes only the symmetric data of $(x,y,z)$ cannot decide a cyclic sum, and a system written in cyclic sums is not symmetric. This chapter makes both statements exact. It reconstructs ordered solutions from symmetric data (Section A3.2.1), finds the two possible values of a cyclic sum and the exceptional cases where they coincide (Section A3.2.2), treats exponential and rational systems whose substitutions have restricted ranges (Section A3.2.3), eliminates one unknown between two equations with a test that keeps track of every common root (Section A3.2.4), and finally eliminates toward the quantity the problem asks for instead of toward a coordinate (Section A3.2.5).`
+So a system that fixes only the symmetric data of $(x,y,z)$ cannot decide a cyclic sum, and a system written in cyclic sums is not symmetric. This chapter makes both statements exact. It reconstructs ordered solutions from symmetric data (Section A3.2.1), finds the two possible values of a cyclic sum and the exceptional cases where they coincide (Section A3.2.2), treats exponential and rational systems whose substitutions have restricted ranges (Section A3.2.3), eliminates one unknown between two equations with a test that keeps track of every common root (Section A3.2.4), and finally eliminates toward the quantity the problem asks for instead of toward a coordinate (Section A3.2.5).
+
+### What you need
+
+- Vieta's formulas in any degree, and power sums from them (A2.13.1).
+- The rules for logarithms and the change of base (A2.3.3, A2.3.4).
+- The number of real preimages of a value of $x+\frac ax$ (A3.1.1).
+- A homogeneous system is solved for the ratio of the unknowns first (A3.1.3).`
   },
   sections: {
     "A3.2.1": {

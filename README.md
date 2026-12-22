@@ -368,7 +368,7 @@ tools/practice-gaps.js         cards under two practice problems (--check is a g
 tools/live-cache/              LIVE's concept tags for every paper (hints only, never a source of tags)
 ```
 
-Run every checker before committing (the list in CONVENTIONS §7); each gate exits non-zero on a
+Run the checkers that apply to what you changed before committing (CLAUDE.md, "Running the checks in a cloud session"); the list is in CONVENTIONS §7; each gate exits non-zero on a
 finding.
 
 A card's write-up, examples and diagram are all keyed by its id in flat maps, so **moving a

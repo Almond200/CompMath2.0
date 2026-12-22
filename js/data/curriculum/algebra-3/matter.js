@@ -41,7 +41,7 @@ The book assumes Algebra II and a few facts from the other second volumes, liste
 
 Every chapter has the same parts, each on its own page.
 
-- __Introduction.__ A question that the methods of Algebra II answer only partly, the chapter's plan, and the earlier sections it builds on.
+- __Introduction.__ A question that the methods of Algebra II answer only partly, the chapter's plan, and a list headed "What you need" that names the earlier results the chapter uses.
 - __Sections.__ Each teaches one idea: an explanation that starts from a question or a small case, the numbered statements with their proofs, worked Examples, short Checkpoints, and Practice Problems.
 - __Summary and next steps.__ The chapter's results in one place, the signals that call for each method, and reference cards for the facts it uses most.
 - __Review Problems and Challenge Problems.__ Two problem sets that close the chapter.
@@ -78,18 +78,18 @@ Show Solution opens the solution under the problem, and a correct answer opens i
 
 ### Routes through the book
 
-The chapters are meant to be read in order. The main dependencies are these.
+The chapters are meant to be read in order, and each Introduction's "What you need" list names what it uses. The main dependencies are these.
 
 - Chapter A3.1 (substitutions and preimages) is used throughout, and most directly in Chapters A3.2 and A3.8.
 - Chapter A3.2 (symmetric values) comes before Chapters A3.3 and A3.4: the range of a product under constraints is a question about the roots of a cubic.
-- Chapter A3.3 (polynomials) is used by every later chapter: root multiplicity in Chapter A3.4, the identity principle in Chapter A3.5, finite differences in Chapter A3.7, and remainders in Chapters A3.9 and A3.10.
+- Chapter A3.3 (polynomials) is used by most later chapters: root multiplicity in Chapters A3.4 and A3.8, the identity principle in Chapter A3.5, finite differences in Chapters A3.7 and A3.10, and remainders in Chapters A3.9 and A3.10.
 - Chapter A3.5 (iteration) comes before Chapter A3.6, and Section A3.5.3 also helps with the circles and lines of Section A3.9.4.
 - Chapter A3.7 introduces the filter modulo $3$, and Chapter A3.9 extends it to every modulus.
 - Chapter A3.10 assumes the whole volume.
 
-One section is an extension: Section A3.3.7, on the location of roots. A first reading can leave it for later.` },
+One section is optional: Section A3.3.7, on the location of roots. A first reading can leave it for later.` },
 
-    { slug: "prerequisites", title: "Prerequisites", body: String.raw`The book assumes Algebra II and a few facts from Combinatorics II and the number theory course. Each chapter's Introduction names the earlier sections that chapter uses; this page collects them, with the self-check after it to help you decide where to start.
+    { slug: "prerequisites", title: "Prerequisites", body: String.raw`The book assumes Algebra II and a few facts from Combinatorics II and the number theory course. Each chapter's Introduction lists the main results that chapter uses; this page collects them, with the self-check after it to help you decide where to start.
 
 ### From Algebra II
 
@@ -106,8 +106,8 @@ One section is an extension: Section A3.3.7, on the location of roots. A first r
 
 ### From the other volumes
 
-- Inclusion and exclusion (C2.2) and the cycles of a permutation (C2.3.6), used in Chapters A3.5 and A3.7.
-- Divisors and congruences (N1.4 and N2.1), used when a parameter must be an integer.
+- The cycles of a permutation (C2.3.6), used in Chapter A3.5, and inclusion and exclusion (C2.2), used in Chapter A3.8.
+- Counting divisors (N1.4), used in Chapter A3.7, and the Chinese remainder theorem (N2.1), which Chapter A3.3 carries over to polynomials.
 
 ### Self-check
 
@@ -228,7 +228,7 @@ $$\frac12\left(1+\frac12-\frac19-\frac1{10}\right)=\frac12\cdot\frac{58}{45}=\fr
     { term: "Finite difference", def: String.raw`$\Delta f(x)=f(x+1)-f(x)$. For a polynomial of degree $d$ with leading coefficient $a$, the $d$th difference is the constant $d!\,a$, and every later one is $0$.`, at: "A3.3:thm-diff", card: "finite-differences" },
     { term: "Remainder from roots", def: String.raw`The remainder of $A$ on division by a polynomial with $k$ distinct roots: the polynomial of degree less than $k$ that takes the values of $A$ at those roots.`, at: "A3.3:thm-rem", card: "factor-remainder-theorem" },
     { term: "Identity principle", def: String.raw`Two polynomials that agree at more points than their degrees are identical. In particular, a polynomial equation that holds for infinitely many $x$ holds coefficient by coefficient.`, at: "A3.3:thm-zero", card: "comparing-coefficients" },
-    { term: "Contact principle", def: String.raw`If a polynomial $g$ reaches its largest value $M$ on an interval at an interior point $a$, then $a$ is a root of even multiplicity of $M-g$.`, at: "A3.4:contact", card: "tangency-equation" },
+    { term: "Contact principle", def: String.raw`If a nonconstant polynomial $g$ reaches its largest value $M$ on an interval at an interior point $a$, then $a$ is a root of even multiplicity of $M-g$.`, at: "A3.4:contact", card: "tangency-equation" },
     { term: "Supporting line", def: String.raw`A linear bound that touches a curve at the expected equality point and stays on one side of it. Adding such bounds over the variables turns a sum of powers into a constraint on the sum.`, at: ["A3.4:support", "A3.4:bernoulli"], card: "tangent-line-trick" },
     { term: "Bernoulli's inequality", def: String.raw`$t^r\ge1+r(t-1)$ for $t\ge0$ and rational $r>1$, with equality only at $t=1$.`, at: "A3.4:bernoulli", card: "bernoulli-inequality" },
     { term: "Power mean", def: String.raw`$M_p$, the $p$th root of the mean of the $p$th powers of positive numbers. It increases with $p$ unless all the numbers are equal.`, at: "A3.4:means", card: "power-mean-inequality" },
@@ -314,7 +314,7 @@ $$\frac12\left(1+\frac12-\frac19-\frac1{10}\right)=\frac12\cdot\frac{58}{45}=\fr
     { term: "excluded value", find: String.raw`exclud` },
     { term: "extraneous solution", find: String.raw`extraneous|add(s|ed)? (a )?(roots?|solutions?)|false solution` },
     { term: "filter, roots-of-unity", find: String.raw`\bfilter` },
-    { term: "finite difference", find: String.raw`finite difference|\\Delta\^` },
+    { term: "finite difference", at: ["A3.3.3", "A3.7.2"] },
     { term: "fixed point", find: String.raw`fixed points?` },
     { term: "fractional-linear map", find: String.raw`fractional-linear` },
     { term: "functional equation", find: String.raw`functional equation` },
@@ -338,13 +338,13 @@ $$\frac12\left(1+\frac12-\frac19-\frac1{10}\right)=\frac12\cdot\frac{58}{45}=\fr
     { term: "logarithm", find: String.raw`logarithm|\\log` },
     { term: "matrix", find: String.raw`matri(x|ces)` },
     { term: "Möbius transformation", see: "fractional-linear map" },
-    { term: "mode of a cycle", find: String.raw`\bmodes?\b` },
+    { term: "mode of a cycle", at: ["A3.9.5"] },
     { term: "multiplicity", find: String.raw`multiplicit` },
     { term: "nested radical", find: String.raw`nested radical` },
     { term: "Newton's identities", find: String.raw`Newton's identities|power-sum recurrence` },
     { term: "one-to-one function", find: String.raw`one-to-one|injectiv` },
     { term: "orbit", find: String.raw`\borbits?\b` },
-    { term: "order of a map", find: String.raw`finite order|order \$3\$|has order` },
+    { term: "order of a map", at: ["A3.5.3", "A3.6.4"] },
     { term: "ordering", find: String.raw`rearrangement|same order|opposite order` },
     { term: "pairing of factors", find: String.raw`midpoint criterion|pair(ing|ed)? (the )?(shifted )?factors` },
     { term: "palindromic polynomial", find: String.raw`palindrom|reciprocal polynomial` },
@@ -372,14 +372,14 @@ $$\frac12\left(1+\frac12-\frac19-\frac1{10}\right)=\frac12\cdot\frac{58}{45}=\fr
     { term: "shift operator", find: String.raw`\\bE\\b|\(E-|shift identity|p\(E\)` },
     { term: "sign change", find: String.raw`changes? (of )?sign|sign change` },
     { term: "square root of a permutation", at: ["A3.5:roots"] },
-    { term: "squaring an equation", find: String.raw`squar(e|ing) both sides|squaring` },
+    { term: "squaring an equation", find: String.raw`squar(e|ing) both sides|squaring (an equation|the equation|adds|can add)` },
     { term: "state", find: String.raw`\bstates?\b` },
     { term: "substitution, trigonometric", find: String.raw`x=2\\cos|\\sin\^2\\theta|trigonometric substitution|=\\tan` },
-    { term: "summation by parts", find: String.raw`summation by parts|by parts` },
+    { term: "summation by parts", at: ["A3.4.3", "A3.7.1"] },
     { term: "supporting line", find: String.raw`supporting (line|bound)|tangent-line bound` },
     { term: "symmetric system", find: String.raw`symmetric (system|equation)|symmetric in` },
     { term: "synthesis", at: ["A3.10"] },
-    { term: "tail of a series", find: String.raw`\btails?\b` },
+    { term: "tail of a series", at: ["A3.7.4"] },
     { term: "telescoping", find: String.raw`telescop` },
     { term: "transformed roots", find: String.raw`transform(ed|ation|ations|ing) (of )?(the )?roots?|root transformation` },
     { term: "transient", find: String.raw`transient` },

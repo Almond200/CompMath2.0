@@ -32,7 +32,7 @@ Later chapters return to earlier results with new tools and name the first home 
 
 ### The problems
 
-Every section has worked Examples and Practice Problems, and every chapter ends with Review and Challenge Problems. Most of the harder ones come from past contests, chiefly the AIME, HMMT, PUMaC, SMT, CMIMC, BMT and ARML, with others from the AMC, the Lehigh, UMD and Duke contests and Girls in Math at Yale. Each shows its source beside its number, and the {{go:back/sources|References and problem sources}} page lists them by contest and year. Every answer key was recomputed independently; where a printed key was wrong, the book gives the correct answer, and the grading note on the problem's page in the app explains the difference. After the last chapter, the {{go:back/review|Number Theory III Review}} mixes problems that need two or more chapters at once.
+Every section has worked Examples and Practice Problems, and every chapter ends with Review and Challenge Problems. Most of the harder ones come from past contests, chiefly the AIME, HMMT, PUMaC, SMT, CMIMC, BMT and ARML, with others from the AMC and AHSME, the Lehigh, UMD and Duke contests and Girls in Math at Yale. Each shows its source beside its number, and the {{go:back/sources|References and problem sources}} page lists them by contest and year. Every answer key was recomputed independently; where a printed key was wrong, the book gives the correct answer, and the grading note on the problem's page in the app explains the difference. After the last chapter, the {{go:back/review|Number Theory III Review}} mixes problems that need two or more chapters at once.
 
 The book assumes Number Theory II and the parts of the other second volumes listed under {{go:front/prerequisites|Prerequisites}}, which also has a short self-check.` },
 
@@ -75,8 +75,8 @@ Show Solution opens the solution under the problem, and a correct answer opens i
 
 The chapters are meant to be read in order, and each Introduction's "What you need" list names what it uses. The main dependencies are these.
 
-- Chapter N3.1 is used throughout: merged residue conditions appear in almost every later chapter.
-- Chapter N3.2 (orders and periods) is used by Chapters N3.3, N3.6, N3.7 and N3.8.
+- Chapter N3.1 comes first: Chapters N3.2 and N3.6 merge residue conditions, and most later chapters split a modulus into coprime parts.
+- Chapter N3.2 (orders and periods) is used by Chapters N3.3, N3.6 and N3.7.
 - Chapter N3.3 (valuations and lifting) is used by Chapter N3.5 for roots modulo $p^k$ and by Chapter N3.6 for exponential equations.
 - Chapter N3.4 (divisor sums) is used by the primitive words of Chapter N3.8 and the fraction counts of Chapter N3.9.
 - Chapter N3.6 comes before Chapter N3.7, and its least representatives return in Chapter N3.9.
@@ -84,7 +84,7 @@ The chapters are meant to be read in order, and each Introduction's "What you ne
 
 Three sections are extensions: Section N3.2.6 (the Carmichael exponent), Section N3.3.6 (lifting solutions of $x^j\equiv c$) and Section N3.4.4 (Möbius inversion). A first reading can leave them for later. Chapter N3.5 needs only the statement that a root whose derivative is a unit lifts in exactly one way, and Chapter N3.8 uses Möbius inversion only to count primitive words.` },
 
-    { slug: "prerequisites", title: "Prerequisites", body: String.raw`The book assumes Number Theory II and parts of Algebra II and Combinatorics II. Each chapter's Introduction lists exactly what that chapter uses; this page collects the list, with the self-check after it to help you decide where to start.
+    { slug: "prerequisites", title: "Prerequisites", body: String.raw`The book assumes Number Theory II, two facts from Number Theory I, and parts of Algebra II and Combinatorics II. Each chapter's Introduction lists the main results that chapter uses; this page collects them, with the self-check after it to help you decide where to start.
 
 ### From Number Theory II
 
@@ -99,10 +99,11 @@ Three sections are extensions: Section N3.2.6 (the Carmichael exponent), Section
 - Continued fractions and the least solution of Pell's equation (N2.9).
 - Decimal periods as orders, divisibility tests, and expansions in any base (N2.10).
 
-### From the other second volumes
+### From the other volumes
 
-- The floor function and its identities (A2.7), Vieta's formulas (A2.6) and recursive sequences (A2.10).
-- Inclusion and exclusion (C2.2), linear recurrences and the Fibonacci numbers (C2.5), and lattice paths and the Catalan numbers (C2.7).
+- The number of multiples of $d$ up to $N$ (N1.1.4), and the integer solutions of $ax+by=n$ (N1.8).
+- The sum and product of the roots of a quadratic (A2.6), the floor function and its identities (A2.7), and the inequality of arithmetic and geometric means (A2.11).
+- Inclusion and exclusion (C2.2), Vandermonde's identity (C2.3), linear recurrences, states and the Fibonacci numbers (C2.5), and the Catalan numbers (C2.7).
 
 ### Self-check
 
@@ -214,13 +215,13 @@ Number Theory II's notation is used without change: $a\mid b$, $\gcd$ and $\oper
     { term: "Exact order test", def: String.raw`$\operatorname{ord}_m(a)=d$ exactly when $a^d\equiv1$ and $a^{d/q}\not\equiv1$ for every prime $q\mid d$: one power to check for each prime factor of $d$.`, at: "N3.2:exact", card: "multiplicative-order" },
     { term: "Power tower", def: String.raw`An expression such as $2^{3^{4^5}}$. It is reduced modulo $m$ by keeping the exponent's residue modulo the period and enough of its size to know that it is past the onset.`, at: "N3.2:tower" },
     { term: "Sampled sequence", def: String.raw`The terms $x_c,x_{c+d},x_{c+2d},\dots$ of a periodic sequence. If the sequence has period $t$, the sample has a period dividing $\frac t{\gcd(t,d)}$.`, at: "N3.2:decimate", card: "periodic-sequences" },
-    { term: "Generator", def: String.raw`A unit $g$ modulo $m$ whose powers give every unit, that is, a primitive root. With a generator, $x\mapsto x^k$ takes $\frac{\varphi(m)}{\gcd(\varphi(m),k)}$ values.`, at: "N3.2:image", card: "primitive-roots" },
+    { term: "Generator", def: String.raw`A unit $g$ modulo $m$ whose powers give every unit, that is, a primitive root. With a generator, the map $x\mapsto x^k$ on the units takes $\frac{\varphi(m)}{\gcd(\varphi(m),k)}$ values.`, at: "N3.2:image", card: "primitive-roots" },
     { term: "Product of the units", def: String.raw`The product of all units modulo $m$. It is $-1$ when $m$ is $4$, $p^k$ or $2p^k$ for an odd prime $p$, and $1$ otherwise; it is computed one coprime factor at a time.`, at: "N3.2:crtprod", card: "wilsons-theorem" },
     { term: "Carmichael exponent", def: String.raw`$\lambda(m)$, the least $e\ge1$ with $a^e\equiv1\pmod m$ for every unit $a$: the lcm of $\lambda(p^k)$ over the prime powers of $m$. It divides $\varphi(m)$ and is often much smaller.`, at: "N3.2:lambda", card: "carmichael-function" },
     { term: "Korselt's criterion", def: String.raw`$a^n\equiv a\pmod n$ for every $a$ exactly when $n$ is squarefree and $p-1\mid n-1$ for every prime $p\mid n$.`, at: "N3.2:korselt" },
-    { term: "Tie at the minimum valuation", def: String.raw`When several terms of a sum have the least $p$-adic valuation, the valuation of the sum is decided by the sum of their unit parts, and can be larger than the minimum.`, at: "N3.3:tie", card: "p-adic-valuation" },
-    { term: "Unit part of a factorial", def: String.raw`$\mathrm{u}_p(n)$, the residue modulo $p$ of $n!$ with every factor $p$ removed. It satisfies $\mathrm{u}_p(pq+r)\equiv(-1)^qr!\,\mathrm{u}_p(q)$, which gives the last nonzero digit of $n!$.`, at: "N3.3:strip", card: "trailing-zeros" },
-    { term: "Borrow", def: String.raw`A position where a digit of $k$ exceeds the digit of $n$ in base $p$, so the subtraction $n-k$ borrows. The number of borrows is $v_p\binom nk$.`, at: "N3.3:borrow", card: "kummers-theorem" },
+    { term: "Tie at the minimum valuation", def: String.raw`Several terms of a sum sharing the least $p$-adic valuation $m$. The sum has valuation exactly $m$ unless $p$ divides the sum of their unit parts; then it is larger, and the other terms matter too.`, at: "N3.3:tie", card: "p-adic-valuation" },
+    { term: "Unit part of a factorial", def: String.raw`$\mathrm{u}_p(n)$, the residue modulo $p$ of $n!$ with every factor $p$ removed. It satisfies $\mathrm{u}_p(pq+r)\equiv(-1)^qr!\,\mathrm{u}_p(q)$, which for $p=5$ leads to the last nonzero digit of $n!$.`, at: "N3.3:strip", card: "trailing-zeros" },
+    { term: "Borrow", def: String.raw`In the base-$p$ subtraction $n-k$, a column where the digit of $k$, plus the borrow coming in from the column before, exceeds the digit of $n$. The number of borrows is $v_p\binom nk$.`, at: "N3.3:borrow", card: "kummers-theorem" },
     { term: "Order lifting", def: String.raw`The growth of $\operatorname{ord}_{p^k}(a)$ with $k$: it stays equal to the order modulo $p$ up to the level $s=v_p\left(a^d-1\right)$ and gains a factor $p$ at each level after it, with a separate rule at $p=2$.`, at: ["N3.3:olift", "N3.3:olift2"], card: "lte" },
     { term: "Least factorial divisible by a prime power", def: String.raw`The least $n$ with $p^e\mid n!$. It is a multiple of $p$, found from the least $m$ with $m+v_p(m!)\ge e$.`, at: "N3.3:leastfact", card: "legendres-formula" },
     { term: "Hensel lifting", def: String.raw`Extending a solution of a congruence from modulus $p^k$ to $p^{k+1}$. If the derivative at the solution is a unit there is exactly one lift; if it is divisible by $p$ there are $p$ lifts or none.`, at: "N3.3:lift", card: "hensel-lifting" },
@@ -240,8 +241,8 @@ Number Theory II's notation is used without change: $a\mid b$, $\gcd$ and $\oper
     { term: "Square roots modulo a prime power", def: String.raw`The solutions of $x^2\equiv b\pmod{p^k}$. For odd $p$ and $b=p^{2t}u$ with $p\nmid u$ there are $\left(1+\left(\frac up\right)\right)p^t$ of them; an odd power of $p$ in $b$ leaves none. An odd $b$ modulo $2^k$, $k\ge3$, has four roots or none.`, at: ["N3.5:oddlift", "N3.5:twolift"], card: "hensel-lifting" },
     { term: "Gauss's lemma", def: String.raw`$\left(\frac ap\right)=(-1)^\mu$, where $\mu$ is the number of negative signed residues among $a,2a,\dots,\frac{p-1}2a$.`, at: "N3.5:gauss" },
     { term: "Quadratic reciprocity", def: String.raw`For distinct odd primes, $\left(\frac pq\right)\left(\frac qp\right)=(-1)^{\frac{p-1}2\cdot\frac{q-1}2}$: the two symbols agree unless $p\equiv q\equiv3\pmod4$. With the supplements for $-1$ and $2$ it decides any Legendre symbol.`, at: ["N3.5:recip", "N3.5:supp"], card: "quadratic-reciprocity" },
-    { term: "Linear family of solutions", def: String.raw`The solutions $x=x_0+\frac bgt$, $y=y_0-\frac agt$ of $ax+by=n$. A bound on $x$ or $y$ becomes an interval of $t$, and a residue condition a class of $t$.`, at: "N3.6:lin", card: "bezouts-identity" },
-    { term: "Reciprocal pair", def: String.raw`A solution of $\frac1x+\frac1y=\frac mn$. The solutions match the divisors $d$ of $n^2$ with $d\equiv-n\pmod m$.`, at: "N3.6:recip", card: "sfft" },
+    { term: "Linear family of solutions", def: String.raw`The solutions $x=x_0+\frac bgt$, $y=y_0-\frac agt$ of $ax+by=n$, where $g=\gcd(a,b)$. A bound on $x$ or $y$ becomes an interval of $t$, and a residue condition a class of $t$.`, at: "N3.6:lin", card: "bezouts-identity" },
+    { term: "Reciprocal pair", def: String.raw`A solution of $\frac1x+\frac1y=\frac mn$ in positive integers. With $\frac mn$ in lowest terms, the ordered solutions match the divisors $d$ of $n^2$ with $d\equiv-n\pmod m$.`, at: "N3.6:recip", card: "sfft" },
     { term: "Rational parametrization", def: String.raw`Finding every rational point of a conic by drawing lines of rational slope through one known point. Clearing denominators then gives every integer solution, once the point the lines miss is checked.`, at: "N3.6:eis", card: "pythagorean-triples" },
     { term: "Vieta descent", def: String.raw`Replacing the larger variable of a solution of a quadratic equation by the other root, which gives a smaller solution. Repeating it reaches a seed, so every solution comes from a seed. Also called Vieta jumping.`, at: "N3.6:jump", card: "vieta-jumping" },
     { term: "Least representatives", def: String.raw`For pieces with least element $a$, the least sum of pieces in each class modulo $a$. They decide which integers are sums, give the largest that is not, and count those that are not; a certificate proves them least.`, at: ["N3.6:apery", "N3.9.4"], card: "chicken-mcnugget" },
@@ -296,7 +297,7 @@ Number Theory II's notation is used without change: $a\mid b$, $\gcd$ and $\oper
     { term: "column equation", find: String.raw`column equations?|\\sigma_j\+c_j` },
     { term: "common root modulo d", find: String.raw`common root` },
     { term: "completing the square", find: String.raw`completing the square|complete the square` },
-    { term: "conic modulo p", find: String.raw`ax\^2\+by\^2\\equiv|conic` },
+    { term: "conic modulo p", find: String.raw`ax\^2\+by\^2\\equiv` },
     { term: "conjugate", find: String.raw`conjugate|\\bar\\alpha|\\bar\\varepsilon` },
     { term: "consecutive integers", find: String.raw`consecutive integers` },
     { term: "construction", find: String.raw`\bconstruct(ion|ed)?\b|witness` },
@@ -307,7 +308,7 @@ Number Theory II's notation is used without change: $a\mid b$, $\gcd$ and $\oper
     { term: "cubic residue", find: String.raw`x\^3\\equiv|cubes? modulo|cubic` },
     { term: "curve identity", find: String.raw`g\^\{-1\}|inverse function` },
     { term: "cycle of powers", find: String.raw`\bcycles?\b` },
-    { term: "decimal expansion", find: String.raw`decimal` },
+    { term: "decimal expansion", at: ["N3.2.3", "N3.8.4"] },
     { term: "descent", find: String.raw`descent|descend` },
     { term: "determinant of two fractions", find: String.raw`determinant` },
     { term: "difference of squares", find: String.raw`difference of (two )?squares|x\^2-y\^2` },
@@ -322,7 +323,7 @@ Number Theory II's notation is used without change: $a\mid b$, $\gcd$ and $\oper
     { term: "Euler's theorem", find: String.raw`Euler's theorem` },
     { term: "Euler's totient", find: String.raw`\\varphi\(|totient` },
     { term: "exact order", find: String.raw`exact order|order exactly|exactly \$d\$` },
-    { term: "exchange of axes", find: String.raw`exchang` },
+    { term: "exchange of axes", at: ["N3.9.1", "N3.9:e-euclid"] },
     { term: "exchange of summation", find: String.raw`order of summation|exchange the order|swap the (order|sums)|reversing` },
     { term: "exponential equation", find: String.raw`exponential equations?|2\^x|3\^y|\^m-|\^n=` },
     { term: "extremal problem", find: String.raw`\b(largest|least|smallest|maximum|minimum)\b` },
@@ -346,15 +347,15 @@ Number Theory II's notation is used without change: $a\mid b$, $\gcd$ and $\oper
     { term: "harmonic number", find: String.raw`harmonic|H_n|H_\{` },
     { term: "Hensel lifting", find: String.raw`Hensel|\blifts?\b|lifting` },
     { term: "hint", find: String.raw`hint` , at: ["front/how-to-use"] },
-    { term: "hyperbola split", find: String.raw`hyperbola` },
+    { term: "hyperbola split", at: ["N3.4.2"] },
     { term: "index of a power map", find: String.raw`x\\mapsto x\^k|power maps?` },
     { term: "induction", find: String.raw`induction` },
     { term: "infinite descent", see: "descent" },
     { term: "integer part", see: "floor function" },
     { term: "invariant", find: String.raw`invariant` },
-    { term: "inverse modulo m", find: String.raw`inverses?\b|\^\{-1\}` },
+    { term: "inverse modulo m", at: ["N3.2.5", "N3.6.1"] },
     { term: "Korselt's criterion", find: String.raw`Korselt` },
-    { term: "Kummer's theorem", find: String.raw`Kummer` },
+    { term: "Kummer's theorem", at: ["N3.3.2"] },
     { term: "laboratory", find: String.raw`laboratory`, at: ["N3.9.5"] },
     { term: "last digits", find: String.raw`last (two|three|nonzero|digit)|units digit` },
     { term: "last nonzero digit", find: String.raw`last nonzero digit|nonzero digit` },
@@ -383,9 +384,9 @@ Number Theory II's notation is used without change: $a\mid b$, $\gcd$ and $\oper
     { term: "orbit", find: String.raw`\borbits?\b` },
     { term: "order", find: String.raw`\\operatorname\{ord\}` },
     { term: "order modulo a prime power", find: String.raw`\\operatorname\{ord\}_\{(p\^k|2\^k|p\^\{k\}|3\^k|5\^k)` },
-    { term: "orders of 2 and 5 modulo powers", find: String.raw`powers of two|modulo \$2\^k\$` },
+    { term: "orders of 2 and 5 modulo powers", at: ["N3.2:e-five", "N3.3.3"] },
     { term: "palindrome", find: String.raw`palindrom` },
-    { term: "parametrization", find: String.raw`parametri` },
+    { term: "parametrization", at: ["N3.6.1", "N3.6.3"] },
     { term: "parity", find: String.raw`parity|\bodd\b` },
     { term: "Pell equation", find: String.raw`Pell|x\^2-Dy\^2` },
     { term: "period", find: String.raw`\bperiods?\b` },
@@ -394,13 +395,13 @@ Number Theory II's notation is used without change: $a\mid b$, $\gcd$ and $\oper
     { term: "point count", find: String.raw`solutions \$\(x,y\)\$|number of solutions` },
     { term: "power tower", find: String.raw`towers?\b` },
     { term: "prime power", find: String.raw`prime powers?|p\^k\b|p\^e\b` },
-    { term: "primitive root", find: String.raw`primitive roots?` },
+    { term: "primitive root", at: ["N3.2.4", "N3.3.3"] },
     { term: "primitive word", find: String.raw`primitive words?` },
-    { term: "product formula", find: String.raw`product formula|\\prod_` },
+    { term: "product formula", find: String.raw`product formula` },
     { term: "product of the units", find: String.raw`product of (all )?the units|P\(m\)` },
     { term: "Pythagorean triple", find: String.raw`Pythagorean` },
     { term: "quadratic character", find: String.raw`quadratic character|\\chi` },
-    { term: "quadratic reciprocity", find: String.raw`reciprocity` },
+    { term: "quadratic reciprocity", find: String.raw`quadratic reciprocity` },
     { term: "quadratic residue", find: String.raw`quadratic residues?|nonresidues?|\bresidues? modulo \$p\$|is a residue` },
     { term: "rank of apparition", find: String.raw`z\(M\)|z\(m\)|first zero index` },
     { term: "rational point", find: String.raw`rational points?` },
@@ -408,11 +409,11 @@ Number Theory II's notation is used without change: $a\mid b$, $\gcd$ and $\oper
     { term: "reciprocal equation", find: String.raw`\\frac1x\+\\frac1y|reciprocal` },
     { term: "reduced fraction", find: String.raw`reduced fractions?|lowest terms` },
     { term: "remainder, largest", find: String.raw`largest remainder|remainder is largest|\bmax\b.{0,20}\\bmod` },
-    { term: "repeating decimal", find: String.raw`repeating|\\overline\{` },
-    { term: "repunit", find: String.raw`repunit|11\\dots1|R_n|R_k` },
+    { term: "repeating decimal", at: ["N3.2.3", "N3.8.4"] },
+    { term: "repunit", find: String.raw`repunit` },
     { term: "residue table", see: "least representatives" },
-    { term: "reversal of a numeral", find: String.raw`revers` },
-    { term: "root of unity modulo m", find: String.raw`x\^2\\equiv1|square roots? of \$1\$|\\pm1` },
+    { term: "reversal of a numeral", at: ["N3.8.2"] },
+    { term: "root of unity modulo m", find: String.raw`x\^2\\equiv1|square roots? of \$1\$` },
     { term: "rotation of digits", find: String.raw`rotat` },
     { term: "seam", find: String.raw`\bseam` },
     { term: "seed", find: String.raw`\bseeds?\b` },
@@ -425,13 +426,13 @@ Number Theory II's notation is used without change: $a\mid b$, $\gcd$ and $\oper
     { term: "strong divisibility", find: String.raw`strong divisibility|\\gcd\\left\(F_|\\gcd\(F_` },
     { term: "sum of divisors", find: String.raw`\\sigma\(` },
     { term: "sum of two squares", find: String.raw`sums? of two squares|x\^2\+y\^2` },
-    { term: "summation by blocks", find: String.raw`\bblocks?\b` },
+    { term: "summation by blocks", at: ["N3.9.3"] },
     { term: "symmetry", find: String.raw`symmetr` },
     { term: "terminating decimal", find: String.raw`terminat` },
     { term: "trace", find: String.raw`\btrace\b` },
     { term: "trailing nines", find: String.raw`trailing nines?|ends? in (exactly )?\$t\$ nines` },
-    { term: "transient", find: String.raw`transient` },
-    { term: "unit (modulo m)", find: String.raw`\bunits?\b` },
+    { term: "transient", at: ["N3.2.1", "N3.9.5", "N3.9:e-transient"] },
+    { term: "unit (modulo m)", at: ["N3.2.4", "N3.2.5", "N3.2.6", "N3.2:e-prod"] },
     { term: "unit part of a factorial", find: String.raw`\\mathrm\{u\}_p|unit (left )?in \$n!\$|stripped` },
     { term: "unit of a quadratic ring", find: String.raw`norm-one unit|units? greater than|\\varepsilon` },
     { term: "valuation", find: String.raw`v_p|v_2|v_3|v_5|valuation` },
