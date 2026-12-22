@@ -337,7 +337,7 @@ The other way to count is through a generator. Modulo an odd prime power the uni
 
 ### Where this goes next
 
-N3.4 works prime by prime with divisor sums and multiplicative functions. N3.5 lifts square roots to prime powers, including the singular inputs that Section 6 sets aside, and splits a square by its valuation. N3.6 uses orders modulo prime powers in exponential equations, and N3.8 counts digits by carries and borrows. Counting solutions of a congruence one digit at a time returns in C3.5 as a state model.
+N3.4 works prime by prime with divisor sums and multiplicative functions. N3.5 lifts square roots to prime powers, including the singular inputs that Section 6 sets aside, and splits a square by its valuation. N3.6 uses orders modulo prime powers in exponential equations, and N3.8 counts digits by carries and borrows. Reading a number one digit at a time, with the carry as the state, returns in C3.5.
 
 ### Reference cards
 

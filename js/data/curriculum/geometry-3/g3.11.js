@@ -70,13 +70,13 @@ Often the coordinates are not needed. A length, an angle or a volume that the pr
 
 ### Practice
 
+{{item:p-pumac13}}
+
 {{item:p-amc24b}}
 
 {{item:p-aime21}}
 
-{{item:p-smt25}}
-
-{{item:p-pumac13}}`
+{{item:p-smt25}}`
     },
     "G3.11.2": {
       body: String.raw`Section 1 rebuilt the solid one coordinate at a time. This section packages the whole computation into one determinant, which gives the volume and decides whether the data describe a solid at all.
@@ -193,13 +193,13 @@ This is the plane perpendicular to $AB$ through its midpoint. Three such equatio
 
 ### Practice
 
-{{item:p-bmt20}}
-
-{{item:p-amc24a}}
-
 {{item:p-amc08}}
 
-{{item:p-amc19}}`
+{{item:p-amc19}}
+
+{{item:p-bmt20}}
+
+{{item:p-amc24a}}`
     },
     "G3.11.4": {
       body: String.raw`The volume of a tetrahedron is a third of a base times a height. When two faces share an edge, the height of one vertex above the other face is set by the angle between the faces.
@@ -248,11 +248,11 @@ The outward normal of face $i$ makes the angle $180^\circ-\theta_i$ with the out
 
 ### Practice
 
+{{item:p-hmmt18}}
+
 {{item:p-aime13}}
 
-{{item:p-hmmt15}}
-
-{{item:p-hmmt18}}`
+{{item:p-hmmt15}}`
     },
     "G3.11.5": {
       body: String.raw`A volume can be found without any formula for the solid, by comparing it, level by level, with a solid whose volume is known.
@@ -281,9 +281,9 @@ The level $t$ in {{ref:e-cube}} is not a distance. The plane $x+y+z=t$ is at dis
 
 {{item:p-pumac13b}}
 
-{{item:p-aime98}}
-
 {{item:p-chmmc16}}
+
+{{item:p-aime98}}
 
 {{item:p-wedge}}`
     },
@@ -362,9 +362,9 @@ When the boxes vary with $ab+bc+ca$ and $abc$ fixed, the question becomes the la
 
 ### Practice
 
-{{item:p-ahsme80}}
-
 {{item:p-amc14}}
+
+{{item:p-ahsme80}}
 
 {{item:p-box}}`
     },
@@ -1360,5 +1360,5 @@ of the cube. The water is $216\cdot\tfrac{83}{96}=\tfrac{747}4$ cubic meters, an
     },
   },
   review: { title: "Review Problems", items: ["r-amc22", "r-aime00", "r-ahsme93", "r-amc12b", "r-pumac17", "r-amc16", "r-aime99", "r-pumac23", "r-lehigh11", "r-ahsme90", "r-amc05", "r-hmmt04", "r-amc12", "r-aime12"] },
-  challenge: { title: "Challenge Problems", items: ["h-smt13", "h-bmt23", "h-aime15", "h-aime20", "h-cmimc20", "h-aime02", "h-aime23"] }
+  challenge: { title: "Challenge Problems", items: ["h-smt13", "h-bmt23", "h-aime20", "h-aime15", "h-cmimc20", "h-aime02", "h-aime23"] }
 };

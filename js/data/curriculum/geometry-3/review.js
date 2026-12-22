@@ -24,7 +24,9 @@ __The apex.__ Coordinates suited to the circle: $O$ is above the midpoint of $BC
 $$81+h^2=(6-9)^2+(3h-h)^2=9+4h^2,$$
 so $h^2=24$ and $AO^2=81+24=105$. The triangle with $A=(6,6\sqrt6)$, $B=(0,0)$, $C=(18,0)$ is acute (the foot of $A$ is inside $BC$, and $\overrightarrow{AB}\cdot\overrightarrow{AC}=-72+216>0$), so $AO=\sqrt{105}$.
 
-__Without the homothety.__ Put $A=(p,q)$ and $O=(9,k)$ and write the two parallel conditions and $OA=OB$ as three equations; they give the same answer after some elimination. The homothety replaces that elimination with one ratio.`
+__Without the homothety.__ Put $A=(p,q)$ and $O=(9,k)$ and write the two parallel conditions and $OA=OB$ as three equations; they give the same answer after some elimination. The homothety replaces that elimination with one ratio.
+
+{{fig:review-hmmt26}}`
     },
     "rv-aime88": {
       kind: "review", slug: "1988-aime-11", uses: ["G3.7", "G3.8"],
@@ -54,7 +56,9 @@ __The angle.__ By the law of cosines in triangle $OEF$,
 $$\cos\angle FOE=\frac{169+196-267}{2\cdot13\cdot14}=\frac{98}{364}=\frac7{26},$$
 so $p+q=33$.
 
-__With the polar.__ The point $F$ lies on the {{go:G3.6:polar|polar}} of $E$ (the diagonal points of a cyclic quadrilateral are conjugate). The polar of $E$ is perpendicular to $OE$ at distance $\frac{49}{13}$ from $O$, so $\cos\angle FOE=\frac{49/13}{14}=\frac7{26}$ at once. The first route proves the fact this route quotes.`
+__With the polar.__ The point $F$ lies on the {{go:G3.6:polar|polar}} of $E$ (the diagonal points of a cyclic quadrilateral are conjugate). The polar of $E$ is perpendicular to $OE$ at distance $\frac{49}{13}$ from $O$, so $\cos\angle FOE=\frac{49/13}{14}=\frac7{26}$ at once. The first route proves the fact this route quotes.
+
+{{fig:review-pumac14}}`
     },
     "rv-ball": {
       kind: "review", uses: ["G3.10", "G3.11"],
@@ -70,7 +74,9 @@ __The bound.__ A ball of radius $\rho$ centered at $P$ inside the tetrahedron ha
 $$\begin{aligned}3V=\sum S_id_i\ge\rho\,S,\\\rho\le\frac{3V}S=\frac{36}{12\sqrt{14}}=\frac{3\sqrt{14}}{14}.\end{aligned}$$
 The insphere, centered at the center of the box, touches all four faces and attains the bound. The answer is $\frac{3\sqrt{14}}{14}$.
 
-The inequality is the same weighted-sum argument as {{go:G3.10:weights|bounds from cancelling normals}}: the four face-area vectors add to zero, so no point is far from every face at once.`
+The inequality is the same weighted-sum argument as {{go:G3.10:weights|bounds from cancelling normals}}: the four face-area vectors add to zero, so no point is far from every face at once.
+
+{{fig:review-ball}}`
     },
     "rv-pumac11": {
       kind: "review", slug: "2011-pumac-division-a-geometry-6", uses: ["G3.1", "G3.10"],
@@ -86,7 +92,9 @@ with equality when $S$ is on segment $OA$.
 
 __The minimum is attained.__ {{go:G3.1:turn|Directed angles}} show that $MN$ is parallel to the tangent of $\omega_2$ at $P$: both make with line $PA$ the angle $\measuredangle(BP,BA)$, by the tangent-chord angle in $\omega_2$ and the inscribed angles on chord $NA$ of $\omega_1$. So $OS$, perpendicular to $MN$, is parallel to the radius of $\omega_2$ to $P$, and $S$ is in the same direction from $O$ as $P$ is from $(5,0)$. The direction of $A$ is reached at $P=(5,0)+5\left(\frac35,\frac45\right)=(8,4)$, which is on the major arc, with $M$ and $N$ distinct from $A$ and $B$. So the minimum is $\frac{12}5$, and $a+b=17$.
 
-At the midpoint $(10,0)$ of the arc both secants are tangent to $\omega_1$ and $S$ is the midpoint of $AB$, at distance $\frac{24}5$ from $A$; the minimum is elsewhere.`
+At the midpoint $(10,0)$ of the arc both secants are tangent to $\omega_1$ and $S$ is the midpoint of $AB$, at distance $\frac{24}5$ from $A$; the minimum is elsewhere.
+
+{{fig:review-pumac11}}`
     },
     "rv-cmimc21": {
       kind: "review", slug: "2021-cmimc-geometry-division-1-3", uses: ["G3.1", "G3.3"],
@@ -99,7 +107,9 @@ __Ptolemy.__ Since $AB<AC$, the order on the circle is $B,A,P,C$. Let $PB=PC=x$ 
 
 __The law of cosines twice.__ In triangle $BPC$ the angle at $P$ is $A$: $a^2=2x^2(1-\cos A)$. In triangle $ABC$, $\cos A=\frac{356-a^2}{320}$. So
 $$\begin{aligned}a^2=\frac{32a^2}9\cdot\frac{a^2-36}{320},\\a^2-36=90,\end{aligned}$$
-and $a^2=126$, $BC=3\sqrt{14}$. (The triangle $10$, $16$, $3\sqrt{14}$ exists, since $6<3\sqrt{14}<26$.)`
+and $a^2=126$, $BC=3\sqrt{14}$. (The triangle $10$, $16$, $3\sqrt{14}$ exists, since $6<3\sqrt{14}<26$.)
+
+{{fig:review-cmimc21}}`
     },
     "rv-hmmt17n": {
       kind: "review", slug: "2017-hmmt-november-theme-8", uses: ["G3.7", "G3.10", "G3.11"],
@@ -129,7 +139,9 @@ __The intersections.__ With $AB$, $y=\frac{12}5x$: $K=\left(3,\frac{36}5\right)$
 $$\begin{aligned}KL^2=\left(\tfrac{245}{55}\right)^2+\left(\tfrac{84}{55}\right)^2=\frac{67081}{3025},\\KL=\frac{259}{55},\end{aligned}$$
 and $m+n=314$.
 
-__A check.__ The incircle is the $A$-excircle of triangle $AKL$, so that triangle's perimeter is twice the tangent length from $A$, $2(s-a)=14$. Indeed $AK=13-\frac{39}5=\frac{26}5$ and $AL=15-\frac{120}{11}=\frac{45}{11}$, and $\frac{286+225+259}{55}=14$.`
+__A check.__ The incircle is the $A$-excircle of triangle $AKL$, so that triangle's perimeter is twice the tangent length from $A$, $2(s-a)=14$. Indeed $AK=13-\frac{39}5=\frac{26}5$ and $AL=15-\frac{120}{11}=\frac{45}{11}$, and $\frac{286+225+259}{55}=14$.
+
+{{fig:review-mmaths25}}`
     },
     "rv-hmmt17f": {
       kind: "review", slug: "2017-hmmt-february-geometry-9", uses: ["G3.4", "G3.8"],
@@ -145,7 +157,9 @@ so $YZ$ is $AX$ turned through $90^\circ$ ({{go:G3.8:tests|the perpendicular tes
 __Heron.__ So $XYZ$ has sides $6$, $7$, $8$, and with $s=\frac{21}2$ its area is
 $$\sqrt{\tfrac{21}2\cdot\tfrac92\cdot\tfrac72\cdot\tfrac52}=\frac{\sqrt{6615}}4=\frac{21\sqrt{15}}4.$$
 
-__In transformations.__ The identity $y-z=i(x-a)$ says that a quarter-turn carries segment $AX$ onto segment $ZY$, so the two are related by a rotation through $90^\circ$ about some center ({{go:G3.4:direct|the map of one ordered segment onto another}}). Locating that center is unnecessary here: the lengths are all the problem asks for.`
+__In transformations.__ The identity $y-z=i(x-a)$ says that a quarter-turn carries segment $AX$ onto segment $ZY$, so the two are related by a rotation through $90^\circ$ about some center ({{go:G3.4:direct|the map of one ordered segment onto another}}). Locating that center is unnecessary here: the lengths are all the problem asks for.
+
+{{fig:review-hmmt17f}}`
     },
     "rv-pedal": {
       kind: "review", uses: ["G3.2", "G3.3", "G3.12"],
@@ -163,7 +177,9 @@ __The point.__ With $O_1P=x$ and $O_2P=10-x$,
 $$\begin{aligned}25-x^2=9-(10-x)^2=-91+20x-x^2,\\x=\frac{116}{20}=\frac{29}5.\end{aligned}$$
 Here $P$ is outside both circles ($\frac{29}5>5$ and $\frac{21}5>3$), so both pedal triangles have the opposite orientation to their triangles and both sides of the equation are negative; the signed convention is what makes the equation hold.
 
-The radical axis crosses the line of centers at the point found by subtracting the two circle equations, $x=\frac{d^2+R_1^2-R_2^2}{2d}$, the same computation.`
+The radical axis crosses the line of centers at the point found by subtracting the two circle equations, $x=\frac{d^2+R_1^2-R_2^2}{2d}$, the same computation.
+
+{{fig:review-pedal}}`
     },
     "rv-smt19": {
       kind: "review", slug: "2019-smt-geometry-10", uses: ["G3.1", "G3.3"],
@@ -176,7 +192,9 @@ __The tangent.__ The line through $A$ parallel to $BC$ is perpendicular to the a
 
 __The answer.__ $P$ is on the radical axis, so its power with respect to the circle about $M$ is also $100$:
 $$\begin{aligned}PM^2-24^2=100,\\PM=\sqrt{676}=26.\end{aligned}$$
-The answer does not depend on the triangle, as long as it is acute and $AP=10$.`
+The answer does not depend on the triangle, as long as it is acute and $AP=10$.
+
+{{fig:review-smt19}}`
     },
     "rv-aime24": {
       kind: "review", slug: "2024-aime-ii-12", uses: ["G3.6", "G3.10"],
@@ -191,7 +209,9 @@ __Only one root.__ Both terms of $h$ are convex on $(0,\frac\pi2)$ and $h\to\inf
 $$2\sqrt3\,x=\tfrac23\,y,\qquad y=3\sqrt3\,x.$$
 With $2x+\frac{2y}{\sqrt3}=1$ (line $AB$), $8x=1$: $C=\left(\frac18,\frac{3\sqrt3}8\right)$, and $OC^2=\frac{1+27}{64}=\frac7{16}$. So $p+q=23$.
 
-__The envelope.__ The same computation for a general $t$ gives the point of tangency $(\cos^3t,\sin^3t)$ of the member $t$ with the envelope $x^{2/3}+y^{2/3}=1$; at $t=60^\circ$ it is $C$. Every other point of $\overline{AB}$ lies on a second segment.`
+__The envelope.__ The same computation for a general $t$ gives the point of tangency $(\cos^3t,\sin^3t)$ of the member $t$ with the envelope $x^{2/3}+y^{2/3}=1$; at $t=60^\circ$ it is $C$. Every other point of $\overline{AB}$ lies on a second segment.
+
+{{fig:review-aime24}}`
     },
     "rv-smt22": {
       kind: "review", slug: "2022-smt-geometry-10", uses: ["G3.3", "G3.6"],
@@ -204,7 +224,9 @@ __The locus.__ If the circles are tangent at $K$, the radical axis is their comm
 
 __The lengths.__ Coordinates suited to the octagon: with side $s$ and $k=\frac{(1+\sqrt2)s}2$, take $A=(-\frac s2,k)$, $C=(k,\frac s2)$, $D=(k,-\frac s2)$, $H=(-k,\frac s2)$. Line $HA$ has slope $1$ and line $CD$ is $x=k$, so $X=(k,2k+\frac s2)$, and
 $$\begin{aligned}XA=XC=2k=(1+\sqrt2)s,\\XH=XD=2k+s=(2+\sqrt2)s.\end{aligned}$$
-So $XA\cdot XH=s^2(4+3\sqrt2)=60(4+3\sqrt2)$, and the area is $(240+180\sqrt2)\pi$.`
+So $XA\cdot XH=s^2(4+3\sqrt2)=60(4+3\sqrt2)$, and the area is $(240+180\sqrt2)\pi$.
+
+{{fig:review-smt22}}`
     },
     "rv-pumac22": {
       kind: "review", slug: "2022-pumac-division-a-geometry-7", uses: ["G3.2", "G3.9"],
@@ -224,7 +246,9 @@ the power of $P$ with respect to the incircle, read along chord $EF$.
 
 __The numbers.__ Triangle $DEF$ has angles $90^\circ-\frac A2$, $90^\circ-\frac B2$, $90^\circ-\frac C2$ at $D$, $E$, $F$, and $DE=2(s-c)\sin\frac C2$, $DF=2(s-b)\sin\frac B2$. With $P$ the foot from $D$,
 $$\begin{aligned}PE\cdot PF&=DE\sin\tfrac B2\cdot DF\sin\tfrac C2\\&=4(s-b)(s-c)\sin^2\tfrac B2\sin^2\tfrac C2.\end{aligned}$$
-Here $s=9$, $s-b=3$, $s-c=4$, $\sin^2\frac B2=\frac{(s-a)(s-c)}{ac}=\frac8{35}$ and $\sin^2\frac C2=\frac{(s-a)(s-b)}{ab}=\frac17$, so $XP\cdot IP=48\cdot\frac8{245}=\frac{384}{245}$ and $m+n=629$.`
+Here $s=9$, $s-b=3$, $s-c=4$, $\sin^2\frac B2=\frac{(s-a)(s-c)}{ac}=\frac8{35}$ and $\sin^2\frac C2=\frac{(s-a)(s-b)}{ab}=\frac17$, so $XP\cdot IP=48\cdot\frac8{245}=\frac{384}{245}$ and $m+n=629$.
+
+{{fig:review-pumac22}}`
     },
     "rv-hmmt21": {
       kind: "review", slug: "2021-hmmt-february-geometry-8", uses: ["G3.1", "G3.10"],
@@ -238,7 +262,9 @@ $$\begin{aligned}[PQR]&=\tfrac12\,RP\cdot RQ=RP\cdot d(O,RP)\\&=2[ORP]=OR\cdot O
 
 __The bound.__ With $O$ the center of the circle of radius $100$, $OP\le100+71+71=242$ (the far end of the small circle), giving $24200$; $P$ on the large circle gives at most $100\cdot200$. With $O$ the center of the small circle, $OP\le71+200$, giving $71\cdot271=19241$. So the area is at most $24200$.
 
-__Equality.__ Take $P$ at the far end of the small circle's diameter on the line of centers, $R$ on the large circle with $OR\perp OP$, and $Q$ the second point where the perpendicular to $RP$ at $R$ meets the large circle. Every inequality above is then an equality, so the largest area is $24200$. A bound is an answer only once a configuration attains it.`
+__Equality.__ Take $P$ at the far end of the small circle's diameter on the line of centers, $R$ on the large circle with $OR\perp OP$, and $Q$ the second point where the perpendicular to $RP$ at $R$ meets the large circle. Every inequality above is then an equality, so the largest area is $24200$. A bound is an answer only once a configuration attains it.
+
+{{fig:review-hmmt21}}`
     },
     "rv-hmmt09": {
       kind: "review", slug: "2009-hmmt-february-geometry-10", uses: ["G3.5", "G3.6"],
@@ -252,7 +278,9 @@ __The configuration.__ Let $O$ and $R$ be the center and radius. $A$ and $B$ are
 $$AB=\frac{2R^2\,DC}{OD\cdot OC}<2\,DC,$$
 since $OD,OC>R$. If $E$ were not between $D$ and $C$, then $DC=3-2=1$ and $AB<2$; but $AB=7$. So $E$ is between $D$ and $C$. Measure along $\ell$ from $E$, with $D=-3$ and $C=2$. Then $|x+3|=\frac32|x-2|$ gives $x=0$ or $x=12$, and $x=0$ is $E$, a point of the circle, which $P$ is not (line $AB$ meets the circle only at $A$ and $B$). So $P=12$: $PC=10$ and $PE=12$.
 
-__The power of $P$.__ $PE^2=PB\cdot PA$: $144=PB(PB+7)$, so $(PB-9)(PB+16)=0$ and $BP=9$.`
+__The power of $P$.__ $PE^2=PB\cdot PA$: $144=PB(PB+7)$, so $(PB-9)(PB+16)=0$ and $BP=9$.
+
+{{fig:review-hmmt09}}`
     },
     "rv-aime10": {
       kind: "review", slug: "2010-aime-ii-14", uses: ["G3.1", "G3.5"],
@@ -265,7 +293,9 @@ __The product.__ By intersecting chords, $AP\cdot PB=CP\cdot PD=2$, and $AP+PB=4
 
 __Which is which.__ In triangle $APC$, $\angle A+\theta+2\theta=180^\circ$ with $\angle A<45^\circ$, so $\theta>45^\circ>\angle PCB=90^\circ-\theta$. The {{go:G3.5:ratio|ratio lemma}} gives
 $$\frac{AP}{PB}=\frac{CA\sin\theta}{CB\sin(90^\circ-\theta)}=\frac{CA}{CB}\tan\theta>1,$$
-since $CA>CB$ and $\tan\theta>1$. So $\frac{AP}{PB}=\frac{2+\sqrt2}{2-\sqrt2}=3+2\sqrt2$, and $p+q+r=7$.`
+since $CA>CB$ and $\tan\theta>1$. So $\frac{AP}{PB}=\frac{2+\sqrt2}{2-\sqrt2}=3+2\sqrt2$, and $p+q+r=7$.
+
+{{fig:review-aime10}}`
     },
     "rv-aime02": {
       kind: "review", slug: "2002-aime-ii-15", uses: ["G3.3", "G3.6"],
@@ -280,7 +310,9 @@ __The slope.__ So $117k^2=68$, $k^2=\frac{68}{117}$, $1-k^2=\frac{49}{117}$, and
 $$\begin{aligned}m=\frac{2k}{1-k^2}=\frac{234k}{49},\\k=\sqrt{\tfrac{68}{117}}=\frac{2\sqrt{221}}{39},\end{aligned}$$
 so $m=\frac{12\sqrt{221}}{49}$ and $a+b+c=12+221+49=282$.
 
-The coordinates were chosen to keep one tangent line as an axis ({{go:G3.6:rotate|turning the axes}} would do the same for any pair of lines); the second intersection of the circles is the reflection of $(9,6)$ in the bisector and plays no part.`
+The coordinates were chosen to keep one tangent line as an axis ({{go:G3.6:rotate|turning the axes}} would do the same for any pair of lines); the second intersection of the circles is the reflection of $(9,6)$ in the bisector and plays no part.
+
+{{fig:review-aime02}}`
     },
     "rv-cmimc18": {
       kind: "review", slug: "2018-cmimc-geometry-10", uses: ["G3.2", "G3.5"],
@@ -300,7 +332,9 @@ __The inradius.__ With $r_a=4R\sin\frac A2\cos\frac B2\cos\frac C2$ and $r=4R\si
 $$r_a-r=4R\sin\tfrac A2\cos\tfrac{B+C}2=4R\sin^2\tfrac A2=\tfrac12r_a,$$
 so $r_a=2r=8$ and $\sin^2\frac A2=\frac8{136}=\frac1{17}$, $\tan\frac A2=\frac14$.
 
-__The area.__ From $r=(s-a)\tan\frac A2$ and $r_a=s\tan\frac A2$ ({{go:G3.5:half|the tangent half-angle substitution}}), $a\tan\frac A2=r_a-r=4$, so $a=16$, and $rs=r_a(s-a)$ gives $4s=8(s-16)$, $s=32$. The area is $rs=128$. Such a triangle exists: $b+c=48$, and with $\cos A=\frac{15}{17}$ the law of cosines gives $b,c=24\pm4\sqrt2$.`
+__The area.__ From $r=(s-a)\tan\frac A2$ and $r_a=s\tan\frac A2$ ({{go:G3.5:half|the tangent half-angle substitution}}), $a\tan\frac A2=r_a-r=4$, so $a=16$, and $rs=r_a(s-a)$ gives $4s=8(s-16)$, $s=32$. The area is $rs=128$. Such a triangle exists: $b+c=48$, and with $\cos A=\frac{15}{17}$ the law of cosines gives $b,c=24\pm4\sqrt2$.
+
+{{fig:review-cmimc18}}`
     },
     "rv-aime19": {
       kind: "review", slug: "2019-aime-ii-15", uses: ["G3.2", "G3.3"],
@@ -317,7 +351,9 @@ Also $(b^2k^2)(c^2k^2)=u^2k^2$, so $(u-400)(u-525)=u(u-775)$, which gives $150u=
 $$bc=\frac uk=1400\cdot\frac{\sqrt{56}}5=560\sqrt{14},$$
 so $m+n=574$.
 
-The similarity $APQ\sim ACB$ is the orthic-triangle fact behind the {{go:G3.2:orthic-perimeter|perimeter of the orthic triangle}}.`
+The similarity $APQ\sim ACB$ is the orthic-triangle fact behind the {{go:G3.2:orthic-perimeter|perimeter of the orthic triangle}}.
+
+{{fig:review-aime19}}`
     },
     "rv-aime20b": {
       kind: "review", slug: "2020-aime-ii-15", uses: ["G3.1", "G3.5"],
@@ -334,7 +370,9 @@ $$\begin{aligned}TX^2+TY^2=256+176c,\\2\,TX\cdot TY\cos A=176c+121.\end{aligned}
 The condition is $2(256+176c)+176c+121=1143$, so $528c=510$ and $c=\frac{85}{88}$. Then
 $$XY^2=377+352c=377+340=717.$$
 
-__A check.__ $X$ and $Y$ are on the circle with diameter $AT$, so $XY=AT\sin A$; with the triangle found, $AT^2\sin^2A=717$ as well.`
+__A check.__ $X$ and $Y$ are on the circle with diameter $AT$, so $XY=AT\sin A$; with the triangle found, $AT^2\sin^2A=717$ as well.
+
+{{fig:review-aime20b}}`
     },
     "rv-aime21": {
       kind: "review", slug: "2021-aime-ii-14", uses: ["G3.1", "G3.2"],
@@ -347,7 +385,9 @@ using that $G$ is on the median $AM$.
 
 __The tangent and $BC$.__ The tangent at $A$ makes angle $C$ with $AB$, and $AB$ makes angle $B$ with $BC$, so the tangent meets $BC$ at angle $B-C$. So $\angle XOY$ is $11t$ or $180^\circ-11t$, where $B=13t$ and $C=2t$.
 
-__The angles.__ $17t=11t$ is impossible, so $17t=180^\circ-11t$ and $t=\frac{45}7$. Then $B=\frac{585}7^\circ$, $C=\frac{90}7^\circ$ and $\angle BAC=180^\circ-15t=\frac{585}7^\circ$, all acute. So $m+n=592$.`
+__The angles.__ $17t=11t$ is impossible, so $17t=180^\circ-11t$ and $t=\frac{45}7$. Then $B=\frac{585}7^\circ$, $C=\frac{90}7^\circ$ and $\angle BAC=180^\circ-15t=\frac{585}7^\circ$, all acute. So $m+n=592$.
+
+{{fig:review-aime21}}`
     },
     "rv-aime18": {
       kind: "review", slug: "2018-aime-ii-14", uses: ["G3.5", "G3.6"],
@@ -367,7 +407,9 @@ __The perimeter.__ The incircle is the $A$-excircle of triangle $APQ$, so $AP+PQ
 $$(12-a-q)^2=9+q^2-\frac{6q(113-a^2)}{112}.$$
 Substituting $q$ and clearing denominators leaves $(a-15)(a+1)(5a-33)(7a+1)=0$. The side $a=15$ would flatten the triangle ($7+8=15$), so $a=\frac{33}5$ and
 $$AQ=\frac{24\cdot\frac{28}5}{\frac{231}5+1}=\frac{672}{236}=\frac{168}{59},$$
-so $m+n=227$.`
+so $m+n=227$.
+
+{{fig:review-aime18}}`
     },
     "rv-aime20": {
       kind: "review", slug: "2020-aime-i-15", uses: ["G3.3", "G3.8"],
@@ -388,7 +430,9 @@ __The angles.__ $AH=2R\cos A=3$, so $\cos A=\frac{3}{2R}=\frac{\sqrt5}7$ and $\s
 
 __The area.__ $\sin B\sin C=\frac12\left(\cos(B-C)+\cos A\right)=\frac12\cdot\frac{10\sqrt5}{21}=\frac{5\sqrt5}{21}$, and
 $$\begin{aligned}[ABC]&=2R^2\sin A\sin B\sin C\\&=2\cdot\frac{441}{20}\cdot\frac{2\sqrt{11}}7\cdot\frac{5\sqrt5}{21}=3\sqrt{55},\end{aligned}$$
-so $m+n=58$.`
+so $m+n=58$.
+
+{{fig:review-aime20}}`
     }
   }
 };

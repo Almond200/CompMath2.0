@@ -125,9 +125,9 @@ Its positive roots are the angles we want, with no extra roots and none lost. Tw
 
 {{item:p-elim}}
 
-{{item:p-aime18}}
+{{item:p-amc13}}
 
-{{item:p-amc13}}`
+{{item:p-aime18}}`
     },
     "G3.5.3": {
       body: String.raw`Ceva's theorem in Geometry II was stated for cevians inside the triangle (G2.7.10, G2.8.3). Here the feet may lie on the extensions of the sides, and the lines may be parallel. Signs keep track of both.
@@ -196,9 +196,9 @@ Combining the theorem with the ratio lemma at each vertex gives a collinearity t
 
 {{item:p-bis}}
 
-{{item:p-smt20}}
+{{item:p-lehigh25}}
 
-{{item:p-lehigh25}}`
+{{item:p-smt20}}`
     },
     "G3.5.4": {
       body: String.raw`To optimize over triangles, first describe the triangles that exist. Fix one quantity as the parameter, usually an angle. Then write down the interval of values it can take, and mark which ends of that interval are included.
@@ -219,9 +219,9 @@ The answer to a maximum question is the largest value that some triangle attains
 
 ### Practice
 
-{{item:p-umd21}}
-
 {{item:p-umd15}}
+
+{{item:p-umd21}}
 
 {{item:p-perim}}
 
@@ -588,7 +588,7 @@ and the three lines are parallel ({{ref:fig:parallel}}). A product of $1$ does n
       kind: "example",
       title: String.raw`Bisector feet on one line`,
       problem: String.raw`In a triangle with $AB=c$, $BC=a$, $CA=b$, all different, let the bisector of the exterior angle at $A$ meet line $BC$ at $D$, and let the interior bisectors from $B$ and $C$ meet $CA$ and $AB$ at $E$ and $F$. Show that $D$, $E$, $F$ are collinear.`,
-      solution: String.raw`The interior bisectors divide the opposite sides in the ratio of the adjacent sides (G2.7), so
+      solution: String.raw`The interior bisectors divide the opposite sides in the ratio of the adjacent sides (G2.8.2), so
 $$\frac{CE}{EA}=\frac{BC}{BA}=\frac ac,\qquad\frac{AF}{FB}=\frac{CA}{CB}=\frac ba.$$
 For the exterior bisector at $A$, the turns from $AB$ to $AD$ and from $AD$ to $AC$ differ by $180^\circ$, so their sines have equal size and opposite signs, and {{ref:ratio}} gives $\frac{BD}{DC}=-\frac cb$. The product is
 $$-\frac cb\cdot\frac ac\cdot\frac ba=-1,$$
@@ -771,7 +771,7 @@ In triangle $BCD$, $\angle BCD=165^\circ$ and $BD^2=x^2+y^2-2xy\cos165^\circ$, w
       kind: "practice",
       slug: "2021-cmimc-geometry-division-1-4",
       answer: "21sqrt(5)/10",
-      hints: [String.raw`If the hexagon is convex, each angle of the hexagon is the apex angle of an isosceles triangle with legs $s$, in two ways.`],
+      hints: [String.raw`If the hexagon is convex, which isosceles triangles have an angle of the hexagon as apex angle?`],
       solution: String.raw`Let $s$ be the side, and let triangles $ABC$, $CDE$, $EFA$ have apex angles $\beta$, $\delta$, $\varphi$, so $\sin\tfrac\beta2=\tfrac7{2s}$, $\sin\tfrac\delta2=\tfrac8{2s}$, $\sin\tfrac\varphi2=\tfrac9{2s}$. Take the hexagon convex, as in {{ref:fig:cmimc21}}. Its angles at $B$, $D$, $F$ are $\beta$, $\delta$, $\varphi$.
 
 The congruence gives $DF=7$, $FB=8$, $BD=9$, so triangles $DEF$, $FAB$, $BCD$ are isosceles with legs $s$ and bases $7$, $8$, $9$. Their apex angles are again $\beta$, $\delta$, $\varphi$, and these are the angles of the hexagon at $E$, $A$, $C$. The six angles add to $720^\circ$, so $\beta+\delta+\varphi=360^\circ$.
@@ -971,7 +971,7 @@ With $\tfrac1{200}+\tfrac1{240}+\tfrac1{300}=\tfrac{6+5+4}{1200}=\tfrac1{80}$, t
       kind: "practice",
       slug: "2013-amc-12b-24",
       answer: "A",
-      hints: [String.raw`Menelaus in triangle $ANC$ with the line $BXM$ relates $NC$ to $AN$ and $BN$.`],
+      hints: [String.raw`Which line cuts the three side lines of triangle $ANC$ in points you know?`],
       solution: String.raw`Let $BN=x$ and $AN=m$. Menelaus' theorem in triangle $ANC$ with the line through $B$, $X$, $M$, and $CM=MA$, gives $\tfrac{AB}{BN}\cdot\tfrac{NX}{XC}=1$, that is $\tfrac{m+x}x\cdot\tfrac{x}{NC-x}=1$, so $NC=m+2x$ ({{ref:fig:amc13b}}). The equilateral triangle makes $\angle BNC=60^\circ$ and $\angle ANC=120^\circ$. The law of cosines in $ANC$ and $BNC$ gives
 $$\begin{aligned}4&=3m^2+6mx+4x^2,\\ BC^2&=m^2+3mx+3x^2.\end{aligned}$$
 The bisector gives $\tfrac{AN}{NB}=\tfrac{AC}{BC}$, so $BC=\tfrac{2x}m$. With $r=\tfrac xm$, the two equations are $m^2(1+3r+3r^2)=4r^2$ and $m^2(3+6r+4r^2)=4$. Dividing,
@@ -986,7 +986,7 @@ choice A.
       kind: "practice",
       slug: "2021-spring-amc-12a-24",
       answer: "D",
-      hints: [String.raw`$QR$ is a chord of $\Omega$ seen from $P$ at $60^\circ$, which gives the radius of $\Omega$. Then find how far each center is from line $QR$.`],
+      hints: [String.raw`At what angle is the chord $QR$ of $\Omega$ seen from $P$, and what does that fix?`],
       solution: String.raw`By {{ref:chord}}, $QR=2r\sin60^\circ$ gives the radius $r=3$ of $\Omega$. Put the center $O$ of $\Gamma$ at the origin and $P=(p,0)$, so $\Omega$ has center $O'=(p,3)$ ({{ref:fig:amc21s}}). The common chord $QR$ is perpendicular to $OO'$, at distance $\sqrt{49-\tfrac{27}4}=\tfrac{13}2$ from $O$ and $\sqrt{9-\tfrac{27}4}=\tfrac32$ from $O'$. So $OO'=5$ or $8$. Then $p^2+9=25$ or $64$, and $p^2=55$ puts $P$ off the diameter, so $p=4$.
 
 Along the unit vector $\tfrac15(4,3)$ from $O$ to $O'$, the line $QR$ is at $\tfrac{13}2$ and $P$ projects to $\tfrac{16}5$. So $P$ is $\tfrac{13}2-\tfrac{16}5=\tfrac{33}{10}$ from $QR$, on the far side from $O'$, as the $60^\circ$ angle requires. The area is
@@ -1023,7 +1023,7 @@ so $\sin\tfrac{3a}2=\tfrac12$ and $a=20^\circ$ or $a=100^\circ$. The second is n
       kind: "practice",
       slug: "2003-aime-ii-14",
       answer: "51",
-      hints: [String.raw`Opposite sides are equal and parallel, so the hexagon is symmetric about its center. Which heights must be opposite?`, String.raw`$F$ is $B$ turned through $120^\circ$ about $A$.`],
+      hints: [String.raw`Opposite sides are equal and parallel, so the hexagon is symmetric about its center. Which heights must be opposite?`, String.raw`Which turn about $A$ takes $B$ to $F$?`],
       solution: String.raw`Each side equals its opposite side and is parallel to it, so the hexagon is symmetric about the midpoint of $AD$, and opposite vertices have heights adding to $10$. So $D$ has height $10$, $E$ has height $8$, and $C$ and $F$ have heights $4$ and $6$. Reflecting in the $y$-axis if needed, take $b>0$ and the vertices counterclockwise. Then $F$ is $B$ turned $120^\circ$ about $A$, so $y_F=\tfrac{\sqrt3}2b-1$.
 
 If $y_F=4$, then $b=\tfrac{10}{\sqrt3}$ and $F=\big(-\tfrac8{\sqrt3},4\big)$. The side has $s^2=\tfrac{112}3$, $CD=-FA=\big(-\tfrac8{\sqrt3},4\big)$, and $BC$ rises by $4$ with length $s$, so $BC=\big(\pm\tfrac8{\sqrt3},4\big)$. The minus sign makes $BC$ parallel to $CD$, so $C=\big(\tfrac{18}{\sqrt3},6\big)$. The vertices are
@@ -1038,7 +1038,7 @@ If $y_F=6$, then $C$ has height $4$, below $F$, and the same construction gives 
       kind: "practice",
       slug: "2025-aime-ii-12",
       answer: "19",
-      hints: [String.raw`The products $A_1A_i\cdot A_1A_{i+1}$ are all equal, so the lengths from $A_1$ alternate between two values.`, String.raw`The sides $A_iA_{i+1}$ with $2\le i\le 10$ are all equal. What is their length in terms of $S=A_1A_2+A_1A_{11}$?`],
+      hints: [String.raw`What do the products $A_1A_i\cdot A_1A_{i+1}$ have in common?`, String.raw`The sides $A_iA_{i+1}$ with $2\le i\le 10$ are all equal. What is their length in terms of $S=A_1A_2+A_1A_{11}$?`],
       solution: String.raw`Let $x_i=A_1A_i$. Each triangle has $\sin\angle A_iA_1A_{i+1}=\tfrac5{13}$ and area $1$, so $x_ix_{i+1}=\tfrac{26}5$. The lengths alternate: $x_2=x_4=\dots=x_{10}=p$ and $x_3=\dots=x_{11}=q$ with $pq=\tfrac{26}5$. Each side $A_iA_{i+1}$ for $2\le i\le10$ satisfies
 $$\begin{aligned}A_iA_{i+1}^2&=p^2+q^2-2pq\cdot\tfrac{12}{13}\\&=(p+q)^2-\tfrac{52}5-\tfrac{48}5=S^2-20,\end{aligned}$$
 where $S=p+q=A_1A_2+A_1A_{11}$. The perimeter is $S+9\sqrt{S^2-20}=20$, so
@@ -1053,7 +1053,7 @@ The nine angles at $A_1$ add to $9\arccos\tfrac{12}{13}\approx203.6^\circ$, so t
       kind: "practice",
       slug: "2018-aime-i-13",
       answer: "126",
-      hints: [String.raw`Angle $I_1AI_2$ does not depend on $X$. With $\alpha=\angle AXB$, what are $AI_1$ and $AI_2$?`, String.raw`The area becomes a constant divided by $\sin\alpha$.`],
+      hints: [String.raw`Angle $I_1AI_2$ does not depend on $X$. With $\alpha=\angle AXB$, what are $AI_1$ and $AI_2$?`, String.raw`On how many angles does the area really depend?`],
       solution: String.raw`Let $\alpha=\angle AXB$, and write $a=32$, $b=34$, $c=30$. In triangle $ABX$, $\angle AI_1B=90^\circ+\tfrac\alpha2$, so the law of sines gives $AI_1=\tfrac{c\sin\frac B2}{\cos\frac\alpha2}$. In triangle $ACX$ the angle at $X$ is $180^\circ-\alpha$, so $AI_2=\tfrac{b\sin\frac C2}{\sin\frac\alpha2}$. The angle $I_1AI_2$ is half of $\angle BAX+\angle XAC$, that is $\tfrac A2$ ({{ref:fig:aime18c}}). So
 $$\begin{aligned}[AI_1I_2]&=\tfrac12AI_1\cdot AI_2\sin\tfrac A2\\&=\frac{bc\sin\frac A2\sin\frac B2\sin\frac C2}{\sin\alpha}.\end{aligned}$$
 The feasible interval for $\alpha$ contains $90^\circ$, because the triangle is acute and the foot of the altitude from $A$ lies inside $BC$. The minimum is at $\alpha=90^\circ$. With $s=48$ and $\sin\tfrac A2=\sqrt{\tfrac{(s-b)(s-c)}{bc}}$ and its analogues,

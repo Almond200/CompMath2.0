@@ -263,7 +263,9 @@ __The table.__ After one letter the weights are $(a,o)=(1,2)$. Each step sends $
       kind: "practice",
       slug: "2023-pumac-division-b-combinatorics-1",
       answer: "40",
-      solution: String.raw`Read the grid column by column. The state is the shading of the current column: empty, top, or bottom (both is not allowed). An empty column may follow anything; a top column may follow an empty or a bottom one, and similarly for a bottom column. With $(e,t,b)$ the numbers of shadings ending in each state, one column gives $(1,1,1)$, and each step sends $(e,t,b)$ to $(e+t+b,\ e+b,\ e+t)$: the totals for $1,2,3,4$ columns are $3,7,17,41$. Excluding the empty shading leaves $\boxed{40}$.`
+      solution: String.raw`Read the grid column by column. The state is the shading of the current column: empty, top, or bottom (both is not allowed). An empty column may follow anything; a top column may follow an empty or a bottom one, and similarly for a bottom column. With $(e,t,b)$ the numbers of shadings ending in each state, one column gives $(1,1,1)$, and each step sends $(e,t,b)$ to $(e+t+b,\ e+b,\ e+t)$: the totals for $1,2,3,4$ columns are $3,7,17,41$. Excluding the empty shading leaves $\boxed{40}$. {{ref:fig:pumac23}} shows one shading.
+
+{{fig:pumac23}}`
     },
     "p-aime05": {
       kind: "practice",
@@ -273,7 +275,9 @@ __The table.__ After one letter the weights are $(a,o)=(1,2)$. Each step sends $
 
 __Count by diagonals.__ A path with $d$ diagonal moves has $5-d$ east and $5-d$ north moves. The diagonal moves cut the path into $d+1$ gaps, and an east move next to a north move would be a right-angle turn, so each gap holds only east moves or only north moves. Choose $a$ gaps for the east moves and $b$ other gaps for the north moves, and split each kind into its gaps: $\binom{d+1}a\binom{d+1-a}b\binom{4-d}{a-1}\binom{4-d}{b-1}$ ways.
 
-__The cases.__ $d=5$: $1$. $d=4$: one east and one north move in different gaps of $5$: $20$. $d=3$: two of each in $4$ gaps, $(a,b)=(1,1),(1,2),(2,1),(2,2)$ give $12+12+12+6=42$. $d=2$: three of each in $3$ gaps, $6+6+6=18$. $d=1$: four of each in $2$ gaps, $2$. $d=0$ is impossible. The total is $1+20+42+18+2=\boxed{83}$.`
+__The cases.__ $d=5$: $1$. $d=4$: one east and one north move in different gaps of $5$: $20$. $d=3$: two of each in $4$ gaps, $(a,b)=(1,1),(1,2),(2,1),(2,2)$ give $12+12+12+6=42$. $d=2$: three of each in $3$ gaps, $6+6+6=18$. $d=1$: four of each in $2$ gaps, $2$. $d=0$ is impossible. The total is $1+20+42+18+2=\boxed{83}$. {{ref:fig:aime05}} shows one path from the case $d=3$.
+
+{{fig:aime05}}`
     },
     "e-hmmt08": {
       kind: "example",
@@ -350,7 +354,9 @@ __Check.__ A nonconstant word is cut by its runs into pairs of letters: choose a
       title: "Seven beads, three colors",
       answer: "126",
       problem: String.raw`Seven beads in a fixed ring (the positions are labeled) are colored with $3$ colors so that no two neighbours share a color. In how many ways can this be done?`,
-      solution: String.raw`As in {{ref:e-aime16}}, fix the first color and record whether the current bead matches it ($S$) or not ($D$): from $S$ the next bead goes to $D$ in $2$ ways, from $D$ to $S$ in $1$ way or to $D$ in $1$. From $(1,0)$ the weights at $S$ after $1,\dots,7$ steps are $0,2,2,6,10,22,42$, so there are $42$ rings for each first color and $3\cdot42=\boxed{126}$ in all.`
+      solution: String.raw`As in {{ref:e-aime16}}, fix the first color and record whether the current bead matches it ($S$) or not ($D$): from $S$ the next bead goes to $D$ in $2$ ways, from $D$ to $S$ in $1$ way or to $D$ in $1$. From $(1,0)$ the weights at $S$ after $1,\dots,7$ steps are $0,2,2,6,10,22,42$, so there are $42$ rings for each first color and $3\cdot42=\boxed{126}$ in all. {{ref:fig:ring7}} shows one coloring.
+
+{{fig:ring7}}`
     },
     "p-lucas": {
       kind: "practice",
@@ -366,7 +372,9 @@ __Check.__ A nonconstant word is cut by its runs into pairs of letters: choose a
       problem: String.raw`A graph has two vertices, two distinguishable loops at each, and one arrow from each vertex to the other. How many closed walks of length $5$ are there, summed over both starting vertices? What does the merged one-state model predict?`,
       solution: String.raw`__The modes.__ The matrix is $\begin{pmatrix}2&1\\1&2\end{pmatrix}$, so by {{ref:modes}} the closed walks over both starts number $3^5+1^5=\boxed{244}$, and from a prescribed start $\frac{243+1}2=122$.
 
-__The merger.__ Each vertex has three choices per step, so merging gives one state with weight $3$; it counts the open walks from a prescribed start correctly, $3^5=243$, but its trace is also $243$. The error is exactly the lost difference mode, $(2-1)^5=1$.`
+__The merger.__ Each vertex has three choices per step, so merging gives one state with weight $3$; it counts the open walks from a prescribed start correctly, $3^5=243$, but its trace is also $243$. The error is exactly the lost difference mode, $(2-1)^5=1$. {{ref:fig:stress}} shows the graph.
+
+{{fig:stress}}`
     },
     "c-loopless": {
       kind: "checkpoint",
@@ -380,7 +388,9 @@ __The merger.__ Each vertex has three choices per step, so merging gives one sta
       answer: "182",
       solution: String.raw`__Two classes.__ The vertices other than $A$ are interchangeable, so by {{ref:modes}} with $k=4$, $a=0$, $b=1$, the closed walks of length $n$ over all starts number $3^n+3(-1)^n$, and by symmetry each start has a quarter of them.
 
-__The count.__ The walks of length $7$ that return to $A$ number $\frac{3^7-3}4=546$, out of $3^7$ walks, so $p=\frac{546}{2187}=\frac{182}{729}$ and $n=\boxed{182}$.`
+__The count.__ The walks of length $7$ that return to $A$ number $\frac{3^7-3}4=546$, out of $3^7$ walks, so $p=\frac{546}{2187}=\frac{182}{729}$ and $n=\boxed{182}$. {{ref:fig:tetra}} shows the tetrahedron.
+
+{{fig:tetra}}`
     },
     "p-k5": {
       kind: "practice",
@@ -441,7 +451,7 @@ __Below $2008$.__ Since $2008=2202101_3$, every $7$-digit base-$3$ string of $0$
       kind: "practice",
       slug: "2024-hmmt-february-combinatorics-10",
       answer: "184320",
-      hints: [String.raw`A digit $d$ of the half produces a carry when it is doubled exactly when $d\ge5$. Call $0,\dots,4$ small and $5,\dots,9$ big. Which positions of the double receive a carry, and what must hold for each pair $\{j,j+5\}$?`, String.raw`For a fixed pattern of small and big positions, count the digit assignments; the answer depends only on the number of big digits followed (to the right) by a big digit.`],
+      hints: [String.raw`A digit $d$ of the half produces a carry when it is doubled exactly when $d\ge5$. Call $0,\dots,4$ small and $5,\dots,9$ big. Which positions of the double receive a carry, and what must hold for each pair $\{j,j+5\}$?`, String.raw`Fix which positions hold the big digits. What does the number of digit assignments then depend on?`],
       solution: String.raw`__The carries.__ Write the half $H$, a peacock, and double it. A digit $d$ of $H$ sends a carry to the left exactly when $d$ is big ($d\ge5$), and the leading digit of $H$ must be small, or $2H$ would have $11$ digits. The doubled digit in a position is $2d\bmod10$ plus the incoming carry. The pairs $\{j,j+5\}$ give the same value $2d\bmod10$, which is even; so the doubled number has distinct digits exactly when, for each pair, one member receives a carry and the other does not. The positions that receive a carry are the $5$ positions just to the left of a big digit.
 
 __A pattern of sizes.__ Fix the pattern of small and big positions (leading position small). Let $r$ be the number of big positions that receive a carry; then $5-r$ small positions receive one. Choose which $r$ pairs place their big member in a carry position, $\binom5r$ ways, and arrange the four groups (big receiving, big not receiving, small receiving, small not receiving), of sizes $r$, $5-r$, $5-r$, $r$: in all $\binom5r\,r!\,(5-r)!\,(5-r)!\,r!=5!\,r!\,(5-r)!$ ways. Of these, exactly $\frac15$ put $0$ in the leading position, by symmetry among the small digits in that position's group.
@@ -519,7 +529,9 @@ __A ring of four.__ Going around the centre, the four inner segments and the fou
       title: "Two by eight",
       answer: "258",
       problem: String.raw`In how many ways can a $2\times8$ rectangle be tiled by dominoes and L-trominoes, as in {{ref:e-tromino}}?`,
-      solution: String.raw`Continue the recurrences of {{ref:e-tromino}}: $g_6=44$, $f_7=53+24+2\cdot20=117$, $g_7=97$, $f_8=117+53+2\cdot44=\boxed{258}$.`
+      solution: String.raw`Continue the recurrences of {{ref:e-tromino}}: $g_6=44$, $f_7=53+24+2\cdot20=117$, $g_7=97$, $f_8=117+53+2\cdot44=\boxed{258}$. {{ref:fig:tile8}} shows one of the tilings.
+
+{{fig:tile8}}`
     },
     "r-runs": {
       kind: "practice",
@@ -537,7 +549,9 @@ __A ring of four.__ Going around the centre, the four inner segments and the fou
 
 __The steps.__ From $(n_0,n_1)$, a row may take two columns with $0$ ($\binom{n_0}2$ ways, to $(n_0-2,n_1+2)$), one with $0$ and one with $1$ ($n_0n_1$ ways, to $(n_0-1,n_1)$), or two with $1$ ($\binom{n_1}2$ ways, to $(n_0,n_1-2)$). Start at $(6,0)$ and end at $(0,0)$ after six rows.
 
-__The table.__ After row $1$: $(4,2)$ with weight $15$. After row $2$: $(2,4)$: $90$; $(3,2)$: $120$; $(4,0)$: $15$. After row $3$: $(0,6)$: $90$; $(1,4)$: $1080$; $(2,2)$: $1350$; $(3,0)$: $120$. After row $4$: $(0,4)$: $7020$; $(1,2)$: $12240$; $(2,0)$: $1350$. After row $5$: $(0,2)$: $67950$; $(1,0)$: $12240$. The last row must finish two columns with $1$ red each, which only $(0,2)$ allows, in one way: $\boxed{67950}$.`
+__The table.__ After row $1$: $(4,2)$ with weight $15$. After row $2$: $(2,4)$: $90$; $(3,2)$: $120$; $(4,0)$: $15$. After row $3$: $(0,6)$: $90$; $(1,4)$: $1080$; $(2,2)$: $1350$; $(3,0)$: $120$. After row $4$: $(0,4)$: $7020$; $(1,2)$: $12240$; $(2,0)$: $1350$. After row $5$: $(0,2)$: $67950$; $(1,0)$: $12240$. The last row must finish two columns with $1$ red each, which only $(0,2)$ allows, in one way: $\boxed{67950}$. {{ref:fig:hmmt12}} shows one coloring and its state after row $3$.
+
+{{fig:hmmt12}}`
     },
     "h-duke18": {
       kind: "practice",
@@ -548,7 +562,9 @@ __The table.__ After row $1$: $(4,2)$ with weight $15$. After row $2$: $(2,4)$: 
 
 __Free cells and forced cells.__ Every cell in row $i\ge11$ and column $j\ge3$ is the bottom right corner of exactly one $11\times3$ rectangle (rows $i-10$ to $i$, columns $j-2$ to $j$). Fill the cells in the first $10$ rows and the first $2$ columns freely. Then go through the other cells row by row, left to right: each is the last cell of its rectangle to be filled, so exactly one residue makes that rectangle's sum divisible by $9$. Every rectangle is the rectangle of its own corner, so all conditions hold, and every valid filling arises this way.
 
-__The count.__ The free cells number $10\cdot2018+2\cdot2018-10\cdot2=24196$, so $n=9^{24196}=3^{48392}$, and $\log_3n=\boxed{48392}$.`
+__The count.__ The free cells number $10\cdot2018+2\cdot2018-10\cdot2=24196$, so $n=9^{24196}=3^{48392}$, and $\log_3n=\boxed{48392}$. {{ref:fig:duke18}} shows the free cells and one rectangle.
+
+{{fig:duke18}}`
     },
     "h-aime07": {
       kind: "practice",
@@ -561,5 +577,5 @@ __The table.__ Record the multiset of column counts. After row $1$: $\{1,1,0,0\}
     }
   },
   review: { title: "Review Problems", items: ["r-k4", "r-tile", "r-runs", "r-abc", "r-aime06", "r-aime25"] },
-  challenge: { title: "Challenge Problems", items: ["h-hmmt12", "h-aime07", "h-duke18"] }
+  challenge: { title: "Challenge Problems", items: ["h-aime07", "h-duke18", "h-hmmt12"] }
 };

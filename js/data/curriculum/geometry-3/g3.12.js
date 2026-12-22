@@ -238,10 +238,6 @@ Score each problem in two passes. First, validity: one point if the answer is ri
 
 Allow $100$ minutes for the eight problems, in any order. Fill in the log for each.
 
-{{item:p-quad}}
-
-{{item:p-tangent}}
-
 {{item:p-rhombus}}
 
 {{item:p-diagonals}}
@@ -251,6 +247,10 @@ Allow $100$ minutes for the eight problems, in any order. Fill in the log for ea
 {{item:p-kite}}
 
 {{item:p-arbelos}}
+
+{{item:p-tangent}}
+
+{{item:p-quad}}
 
 {{item:p-fourcircles}}
 
@@ -329,7 +329,7 @@ This is the circle about $(\tfrac72,\tfrac72)$ of radius $\tfrac7{\sqrt2}$, whic
 
 The locus is the line $y=x$ together with the circle $\left(x-\tfrac72\right)^2+\left(y-\tfrac72\right)^2=\tfrac{49}2$ ({{ref:fig:twopedal}}).
 
-__Check.__ At $P=(7,0)$, $\sigma_1=25-(9+9)=7$ and $\sigma_2=25-(16+16)=-7$: equal sizes, opposite signs. The line and the circle meet at $(0,0)$ and $(7,7)$, the two points common to both circumcircles, where both pedal triangles are flat (Simson lines).`
+__One point on each set.__ At $P=(7,0)$, $\sigma_1=25-(9+9)=7$ and $\sigma_2=25-(16+16)=-7$: equal sizes, opposite signs. The line and the circle meet at $(0,0)$ and $(7,7)$, the two points common to both circumcircles, where both pedal triangles are flat (Simson lines).`
     },
     "c-concentric": {
       kind: "checkpoint",
@@ -372,7 +372,7 @@ $$AI_A=AI+IM+MI_A=3\,AI.$$
 __The product.__ $\angle BAI=\angle I_AAC=\tfrac A2$. Also $\angle AIB=180^\circ-\tfrac A2-\tfrac B2=90^\circ+\tfrac C2$, and $\angle ACI_A=C+\tfrac12(180^\circ-C)=90^\circ+\tfrac C2$, because $CI_A$ bisects the exterior angle at $C$. So triangles $ABI$ and $AI_AC$ are similar, $\dfrac{AB}{AI_A}=\dfrac{AI}{AC}$, and
 $$AB\cdot AC=AI\cdot AI_A=3\,AI^2=\boxed{468}.$$
 
-__Check.__ Such a triangle exists: $\sin\tfrac A2=\dfrac r{AI}=\dfrac6{\sqrt{156}}$ fixes $A$, and $r=4R\sin\tfrac A2\sin\tfrac B2\sin\tfrac C2$ then has a solution for $B$ and $C$. Built in coordinates, it has $AB\cdot AC=468$.
+__The triangle exists.__ Such a triangle exists: $\sin\tfrac A2=\dfrac r{AI}=\dfrac6{\sqrt{156}}$ fixes $A$, and $r=4R\sin\tfrac A2\sin\tfrac B2\sin\tfrac C2$ then has a solution for $B$ and $C$. Built in coordinates, it has $AB\cdot AC=468$.
 
 {{fig:perp}}`
     },
@@ -404,7 +404,7 @@ So $AB^2-AD^2=24$. The parallelogram law $AC^2+BD^2=2AB^2+2AD^2$ adds nothing: w
 
 $(AB-AD)(AB+AD)=24$ with both factors of the same parity gives $(AB,AD)=(7,5)$ or $(5,1)$. Sides $5$, $1$ and $BD=8$ fail the triangle inequality in triangle $ABD$, so $AB=7$, $AD=5$. Then $AP^2=AD^2-4=21$ and $AC=2AP=\boxed{2\sqrt{21}}$.
 
-__Check.__ Triangle $ABD$ with sides $7$, $5$, $8$ exists, and building it in coordinates puts $Q$ on segment $PD$ with $PQ=3$ and $QD=1$.
+Triangle $ABD$ with sides $7$, $5$, $8$ exists, and building it in coordinates puts $Q$ on segment $PD$ with $PQ=3$ and $QD=1$.
 
 {{fig:parallelogram}}`
     },
@@ -422,7 +422,7 @@ __Check.__ Triangle $ABD$ with sides $7$, $5$, $8$ exists, and building it in co
 
 The centers $(4,3)$ and $(2,2)$ differ, so by {{ref:twopedal}} $P$ is on the radical axis. The circumcircles are $x^2+y^2-8x-6y=0$ and $x^2+y^2-4x-4y=0$, and the powers agree where $-4x-2y=0$, that is, $y=-2x$. At $x=1$, $y=\boxed{-2}$.
 
-__Check.__ Both circles pass through the origin, so the radical axis is their common chord. Its other end is $\left(-\tfrac45,\tfrac85\right)$, which lies on both circles and on $y=-2x$ ({{ref:fig:ratio}}).
+Both circles pass through the origin, so the radical axis is their common chord. Its other end is $\left(-\tfrac45,\tfrac85\right)$, which lies on both circles and on $y=-2x$ ({{ref:fig:ratio}}).
 
 {{fig:ratio}}`
     },
@@ -456,7 +456,7 @@ so $\sin\angle M_1OM_2=\tfrac{2\sqrt{14}}{15}$ and, by the law of sines,
 $$OP^2=\left(\frac{12}{\sin\angle M_1OM_2}\right)^2=\frac{144\cdot225}{56}=\frac{4050}7.$$
 Then $m+n=4057$, and the remainder is $\boxed{57}$.
 
-__Check.__ Placing the chords with these midpoints puts $P$ at distance less than $15$ from $M_1$ and less than $7$ from $M_2$, so $P$ is on both chords, not only on their lines.
+__$P$ is on both chords.__ Placing the chords with these midpoints puts $P$ at distance less than $15$ from $M_1$ and less than $7$ from $M_2$, so $P$ is on both chords, not only on their lines.
 
 {{fig:chords}}`
     },
@@ -485,7 +485,7 @@ With $s=\dfrac{17+\sqrt{51}}{34}$, $s(1-s)=\dfrac{289-51}{34^2}=\dfrac7{34}$, so
 $$AI^2=\frac{bc\,(s-a)}s.$$
 With $AI^2=16$ and $bc=80$, $\dfrac{s-a}s=\dfrac15$, so $4s=5a$. Since $2s=a+21$, this gives $2a+42=5a$ and $a=\boxed{14}$ ({{ref:fig:bisect}}).
 
-__Check.__ The sides $14$, $5$, $16$ form a triangle, and the relation is linear in $a$, so there is no other value. In coordinates the incenter of this triangle is at distance $4$ from $A$.
+The sides $14$, $5$, $16$ form a triangle, and the relation is linear in $a$, so there is no other value. In coordinates the incenter of this triangle is at distance $4$ from $A$.
 
 {{fig:bisect}}`
     },
@@ -538,7 +538,7 @@ and $\sin\tfrac\varphi2=\tfrac{23}{\sqrt{1105}}$, $\cos\tfrac\varphi2=\tfrac{24}
 
 __Back to space.__ The small sphere touches $\mathcal P$ at the foot of its center. In the section perpendicular to $\ell$ through that center ({{ref:fig:wedge}}), the foot is at distance $13\cot\tfrac\varphi2=13\cdot\tfrac{24}{23}=\tfrac{312}{23}$ from $\ell$. So $m+n=\boxed{335}$.
 
-__Check.__ In coordinates, centers at $(\pm36,d_1)$ and $(0,d_3)$ on the bisecting plane are $72$, $49$, $49$ apart and at distances $36$, $36$, $13$ from both planes.`
+__The centers exist.__ In coordinates, centers at $(\pm36,d_1)$ and $(0,d_3)$ on the bisecting plane are $72$, $49$, $49$ apart and at distances $36$, $36$, $13$ from both planes.`
     },
     "c-balls": {
       kind: "checkpoint",
@@ -592,7 +592,7 @@ With $u=R^2$ this is $44-2u=2\sqrt{(u-1)(u-4)}$. Squaring, $(22-u)^2=u^2-5u+4$, 
 $$d^2=\left(\frac7{8\sqrt2}\right)^2+7\left(\frac1{8\sqrt2}\right)^2=\frac{49+7}{128}=\frac7{16},$$
 and $d=\boxed{\dfrac{\sqrt7}4}$.
 
-__Check.__ The same computation for $n+1$ vertices gives $d^2=\dfrac n{2(n+1)}$: $\tfrac13$ for the triangle and $\tfrac38$ for the regular tetrahedron, as in G3.11.`
+The same computation for $n+1$ vertices gives $d^2=\dfrac n{2(n+1)}$: $\tfrac13$ for the triangle and $\tfrac38$ for the regular tetrahedron, as in G3.11.`
     },
     "p-tilt": {
       kind: "practice",
@@ -857,7 +857,7 @@ since the squared lengths of the four vertex vectors cancel. So $2pq\cos\theta=|
 $$\tan\theta=\frac{60}{10.5}=\frac{40}7,$$
 and $m+n=\boxed{47}$.
 
-__Check.__ A convex quadrilateral with these sides and area $30$ exists, and in coordinates its diagonals meet at an angle with tangent $\tfrac{40}7$.
+A convex quadrilateral with these sides and area $30$ exists, and in coordinates its diagonals meet at an angle with tangent $\tfrac{40}7$.
 
 {{fig:diagonals}}`
     },
@@ -937,7 +937,7 @@ so $p+q=\boxed{79}$.
       answer: "pi/6",
       solution: String.raw`Put $E$ at the origin with $B=(1,0,1)$, $D=(0,1,1)$, $G=(1,1,0)$. The plane $BDG$ is $x+y+z=2$. The inscribed sphere has center $\left(\tfrac12,\tfrac12,\tfrac12\right)$ and radius $\tfrac12$, and its center is at distance $\dfrac{|3/2-2|}{\sqrt3}=\dfrac1{2\sqrt3}$ from the plane. The circle has radius$^2$ $\tfrac14-\tfrac1{12}=\tfrac16$, and area $\boxed{\dfrac\pi6}$.
 
-__Check.__ The midpoint of $BD$ is $\left(\tfrac12,\tfrac12,1\right)$, the center of the top face, where the sphere touches the cube. So the circle passes through the midpoints of the three sides of $BDG$: it is the incircle of an equilateral triangle of side $\sqrt2$, with radius $\tfrac{\sqrt2}{2\sqrt3}=\tfrac1{\sqrt6}$ ({{ref:fig:smt11}}).
+The midpoint of $BD$ is $\left(\tfrac12,\tfrac12,1\right)$, the center of the top face, where the sphere touches the cube. So the circle passes through the midpoints of the three sides of $BDG$: it is the incircle of an equilateral triangle of side $\sqrt2$, with radius $\tfrac{\sqrt2}{2\sqrt3}=\tfrac1{\sqrt6}$ ({{ref:fig:smt11}}).
 
 {{fig:smt11}}`
     },
@@ -987,7 +987,7 @@ __Two equations.__ With $u=h^2$, the conditions for $i=0$ and $i=1$, and for $i=
 $$\begin{aligned}2a^2+u&=u\left(2a^2-2a+1\right),\\u\left(2a^2-2a+1\right)&=2a^2(2u+1).\end{aligned}$$
 The first gives $a\left(a-ua+u\right)=0$. The root $a=0$ makes the second read $u=0$, which is excluded since $T_0\ne T_2$. So $a=\dfrac u{u-1}$, and substituting into the second leaves $u(u+1)(3u-1)=0$, so $u=\tfrac13$ and $a=-\tfrac12$.
 
-__Check.__ At $X=\left(-\tfrac12,-\tfrac12,0\right)$ with $h=\tfrac1{\sqrt3}$: $XT_0\cdot\tfrac12=\tfrac12\sqrt{\tfrac56}$, $XT_1\cdot\tfrac h2=XT_3\cdot\tfrac h2=\tfrac h2\sqrt{\tfrac52}=\tfrac12\sqrt{\tfrac56}$, and $XT_2\cdot\tfrac12\sqrt{2h^2+1}=\tfrac12\sqrt{\tfrac12\cdot\tfrac53}=\tfrac12\sqrt{\tfrac56}$. All four agree. The answer is $\boxed{\dfrac{\sqrt3}3}$.
+__The four products agree.__ At $X=\left(-\tfrac12,-\tfrac12,0\right)$ with $h=\tfrac1{\sqrt3}$: $XT_0\cdot\tfrac12=\tfrac12\sqrt{\tfrac56}$, $XT_1\cdot\tfrac h2=XT_3\cdot\tfrac h2=\tfrac h2\sqrt{\tfrac52}=\tfrac12\sqrt{\tfrac56}$, and $XT_2\cdot\tfrac12\sqrt{2h^2+1}=\tfrac12\sqrt{\tfrac12\cdot\tfrac53}=\tfrac12\sqrt{\tfrac56}$. All four agree. The answer is $\boxed{\dfrac{\sqrt3}3}$.
 
 {{fig:cmimc18}}`
     },
@@ -1045,7 +1045,7 @@ Since $\sin7^\circ\sin83^\circ=\sin7^\circ\cos7^\circ=\tfrac12\sin14^\circ$ and 
 $$\frac{\sin x}{\sin(37^\circ-x)}=\frac{\sin14^\circ}{\sin23^\circ}.$$
 The left side increases with $x$ on $(0^\circ,37^\circ)$, so $x=14^\circ$ is the only solution ({{ref:fig:aime03}}). Then $\angle CMB=180^\circ-83^\circ-14^\circ=\boxed{83}$ degrees.
 
-__Check.__ $\angle CMB=\angle MCB=83^\circ$, so $BM=BC$: the point $M$ is where the circle about $B$ through $C$ meets the line from $A$ at $7^\circ$ to $AC$, which a coordinate model confirms.
+$\angle CMB=\angle MCB=83^\circ$, so $BM=BC$: the point $M$ is where the circle about $B$ through $C$ meets the line from $A$ at $7^\circ$ to $AC$, which a coordinate model confirms.
 
 {{fig:aime03}}`
     },
@@ -1093,7 +1093,7 @@ __Two bounds.__ As a function of $\ell$, $L^2-L\ell+\ell^2$ is least at $\ell=\t
 
 __The distance.__ $F$ is the foot from $C$, at $x=L-\tfrac\ell2=15\sqrt7$. So $EF=25\sqrt7$ and $m+n=\boxed{32}$.
 
-__Check.__ The shorter base is $BC=L-\ell=10\sqrt7>0$, so the trapezoid exists.
+The shorter base is $BC=L-\ell=10\sqrt7>0$, so the trapezoid exists.
 
 {{fig:aime08}}`
     },
@@ -1145,7 +1145,7 @@ __The area.__ Let $M$ be the midpoint of $EF$, so $QM=\tfrac12$ and $IM^2=IQ^2-Q
 $$AM=AI-IM=\frac{57-8}{4\sqrt2}=\frac{49}{4\sqrt2},$$
 and $[AEF]=\tfrac12\cdot7\cdot\dfrac{49}{4\sqrt2}=\boxed{\dfrac{343\sqrt2}{16}}$.
 
-__Check.__ A numerical search over triangle shapes finds the ratios $QF:QE=4:3$ and $QR:QE=8:3$ only at shapes that give this area.
+A numerical search over triangle shapes finds the ratios $QF:QE=4:3$ and $QR:QE=8:3$ only at shapes that give this area.
 
 {{fig:bmt24}}`
     },
@@ -1217,7 +1217,7 @@ giving $d_x^2=30$, $d_y^2=19$, $d_z^2=6$. Since $n_x^2+n_y^2+n_z^2=1$,
 $$\frac1{D^2}=\frac1{d_x^2}+\frac1{d_y^2}+\frac1{d_z^2}=\frac{19+30+95}{570}=\frac{24}{95}.$$
 So $D=\boxed{\sqrt{\dfrac{95}{24}}}$, about $1.99$.
 
-__Check.__ The box with half-edges $\sqrt{600}$, $\sqrt{1900}$, $\sqrt{3000}$ and a plane at this distance has the six sides $45,66,63,55,54,77$ in order. The app's key once read $\tfrac{95}{24}$, without the square root; HMMT's official answer is $\sqrt{95/24}$, and the key has been corrected.
+__A box with this section.__ The box with half-edges $\sqrt{600}$, $\sqrt{1900}$, $\sqrt{3000}$ and a plane at this distance has the six sides $45,66,63,55,54,77$ in order.
 
 {{fig:hmmt25}}`
     }

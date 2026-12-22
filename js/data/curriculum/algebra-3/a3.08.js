@@ -73,9 +73,9 @@ So a level strictly between $-1$ and $1$ gives $n$ values of $u$, each the cosin
 
 {{item:p-aime19}}
 
-{{item:p-bmt13}}
+{{item:p-amc23}}
 
-{{item:p-amc23}}` },
+{{item:p-bmt13}}` },
     "A3.8.2": { body: String.raw`### Two frequencies
 
 An equation such as $\cos5x=\cos3x$ has two frequencies. Sum-to-product turns the difference into a product:
@@ -108,9 +108,9 @@ The map $\theta\mapsto2\theta$ is $T_2$ in disguise: $\cos2\theta=T_2(\cos\theta
 
 ### Practice
 
-{{item:p-aime19ii}}
+{{item:p-amc25b}}
 
-{{item:p-amc25b}}` },
+{{item:p-aime19ii}}` },
     "A3.8.3": { body: String.raw`### The half-angle tangent
 
 Number Theory II found every rational point of the unit circle by drawing lines through $(-1,0)$ (Section N2.7.4). The slope of that line is a half-angle tangent.
@@ -159,9 +159,9 @@ The same care applies to any substitution. Writing $p=\sin\theta+\cos\theta$ tur
 
 {{item:p-utah20}}
 
-{{item:p-lehigh20}}
+{{item:p-amc10}}
 
-{{item:p-amc10}}` },
+{{item:p-lehigh20}}` },
     "A3.8.4": { body: String.raw`### The polynomial of the samples
 
 Equally spaced angles $\theta,\theta+\frac{2\pi}n,\ldots,\theta+\frac{2\pi(n-1)}n$ all have $n$ times the angle equal to $n\theta$ up to multiples of $2\pi$. So their cosines are roots of the single equation $T_n(u)=\cos n\theta$, and a product over them is the value of a polynomial.
@@ -199,15 +199,15 @@ and since $2^N\sin\frac a{2^{N-1}}\to2a$ as $N\to\infty$ (from $\sin x<x<\tan x$
 
 {{item:p-columbus17}}
 
-{{item:p-aime15}}
-
 {{item:p-pumac21}}
-
-{{item:p-pumac21b}}
 
 {{item:p-lehigh20b}}
 
-{{item:p-aime98}}` },
+{{item:p-aime98}}
+
+{{item:p-pumac21b}}
+
+{{item:p-aime15}}` },
     "A3.8.5": { body: String.raw`### A sign problem on the actual arc
 
 An inequality between trigonometric expressions becomes a polynomial inequality after a substitution: $u=\cos\theta$, $s=\sin x$, or $t=\tan\frac\theta2$. The polynomial inequality must then be solved on the set of values the substitution actually takes, not on all real numbers. The boundary of the solution set is usually where an equation holds, so the equation of Sections A3.8.1 to A3.8.3 is solved first, and the sign between consecutive roots is read off.
@@ -427,7 +427,7 @@ __Answer.__ $\theta=\frac37\cdot180^\circ=\frac{540}7$ degrees, and $p+q=\boxed{
       kind: "practice",
       slug: "2025-amc-12b-24",
       answer: "D",
-      hints: [String.raw`Solutions need $\lvert\log_{20}x\rvert\le1$. Count the crossings in each half-wave of the sine, and look closely near $x=1$.`],
+      hints: [String.raw`On which interval of $x$ can the two sides be equal? How often can the logarithm cross one half-wave of the sine there, and what happens near $x=1$?`],
       solution: String.raw`__Where to look.__ The sine lies in $[-1,1]$, so a solution has $\frac1{20}\le x\le20$. The sine has period $\frac1{10}$, with positive half-waves on $\left(\frac k{10},\frac k{10}+\frac1{20}\right)$ and negative ones on $\left(\frac k{10}+\frac1{20},\frac{k+1}{10}\right)$.
 
 __Below $1$.__ There $-1<\log_{20}x<0$ (for $x>\frac1{20}$), so only the ten negative half-waves can meet the curve. Each of the first nine starts and ends above the curve and dips to $-1$ below it: two crossings each. The tenth ends at $x=1$, where both graphs are $0$; just to the left of $1$ the sine, which falls steeply, is below the slowly changing logarithm, so this half-wave has one crossing before $x=1$.
@@ -690,7 +690,9 @@ __The range__ is $\left[0,\frac43\right]$. The ends are reached: $m=0$ at $t=-1$
       kind: "practice",
       slug: "2022-bmt-geometry-8",
       answer: "pi^3/4",
-      solution: String.raw`Circumscribing a regular $2^n$-gon about a circle of radius $r$ and then a circle about the polygon multiplies the radius by $\sec\frac\pi{2^n}$. So the radius of $\omega_n$ is $\prod_{k=2}^n\sec\frac\pi{2^k}$, which tends to $\frac\pi2$ (as in the Lehigh problem of Section A3.8.4). The area tends to $\pi\left(\frac\pi2\right)^2=\boxed{\dfrac{\pi^3}4}$.`
+      solution: String.raw`Circumscribing a regular $2^n$-gon about a circle of radius $r$ and then a circle about the polygon multiplies the radius by $\sec\frac\pi{2^n}$. So the radius of $\omega_n$ is $\prod_{k=2}^n\sec\frac\pi{2^k}$, which tends to $\frac\pi2$ (as in the Lehigh problem of Section A3.8.4). The area tends to $\pi\left(\frac\pi2\right)^2=\boxed{\dfrac{\pi^3}4}$. {{ref:fig:bmt22}} shows the first three circles.
+
+{{fig:bmt22}}`
     },
     "h-aime22": {
       kind: "practice",
@@ -745,5 +747,5 @@ $$a+b+c=\boxed{\frac9{\sqrt{23}}}.$$`
     }
   },
   review: { title: "Review Problems", items: ["r-aime84", "r-ahsme79", "r-duke12", "r-ahsme80", "r-umd17", "r-bmt22"] },
-  challenge: { title: "Challenge Problems", items: ["h-aime22", "h-smt12", "h-pumac18", "h-hmmt25"] }
+  challenge: { title: "Challenge Problems", items: ["h-pumac18", "h-smt12", "h-hmmt25", "h-aime22"] }
 };

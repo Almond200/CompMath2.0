@@ -379,7 +379,7 @@ The two images at distance $12$ add back the two walks of {{ref:c-open}}.`
       kind: "practice",
       title: "A gambler between two limits",
       answer: "34",
-      problem: String.raw`A gambler starts with $\$2$ and bets $\$1$ at a time, winning or losing each bet. Play stops if the gambler reaches $\$0$ or $\$5$. In how many of the $2^8$ sequences of wins and losses of length $8$ is play still going after the eighth bet, with $\$2$ in hand?`,
+      problem: String.raw`A gambler starts with $2$ dollars and bets $1$ dollar at a time, winning or losing each bet. Play stops if the gambler reaches $0$ or $5$ dollars. In how many of the $2^8$ sequences of wins and losses of length $8$ is play still going after the eighth bet, with $2$ dollars in hand?`,
       solution: String.raw`By {{ref:images}} with $a=b=2$, $m=5$ and $n=8$, the nonzero terms are $N_8(0)-N_8(4)=70-28$ and, for $k=1$, $-N_8(-6)=-8$. The count is $70-28-8=\boxed{34}$.`
     },
     "p-long": {
@@ -412,14 +412,18 @@ __Divide by the marks.__ Each distribution has six marks, so the count is $\frac
       title: "No two neighbours at a round table",
       answer: "105",
       problem: String.raw`In how many ways can $4$ of the $12$ seats at a round table be chosen so that no two chosen seats are next to each other?`,
-      solution: String.raw`{{ref:cyclic}} with $n=12$, $k=4$, $g=1$: $\frac{12}4\binom{7}3=3\cdot35=\boxed{105}$.`
+      solution: String.raw`{{ref:cyclic}} with $n=12$, $k=4$, $g=1$: $\frac{12}4\binom{7}3=3\cdot35=\boxed{105}$. {{ref:fig:circ12}} shows one of the choices.
+
+{{fig:circ12}}`
     },
     "p-onegap": {
       kind: "practice",
       title: "One short gap",
       answer: "36",
       problem: String.raw`How many $4$-element sets of seats at a round table of $12$ have exactly one gap of exactly one unchosen seat, and at least two unchosen seats in each other gap?`,
-      solution: String.raw`Mark the chosen seat at the start (clockwise) of the short gap: each set has exactly one such seat, so no division is needed. Place the mark ($12$ ways); the other three gaps are at least $2$ and sum to $12-4-1=7$, so after subtracting $2$ from each they are a composition of $1$ into three nonnegative parts, $3$ ways. The count is $12\cdot3=\boxed{36}$.`
+      solution: String.raw`Mark the chosen seat at the start (clockwise) of the short gap: each set has exactly one such seat, so no division is needed. Place the mark ($12$ ways); the other three gaps are at least $2$ and sum to $12-4-1=7$, so after subtracting $2$ from each they are a composition of $1$ into three nonnegative parts, $3$ ways. The count is $12\cdot3=\boxed{36}$. {{ref:fig:onegap}} shows one of the sets, with the mark.
+
+{{fig:onegap}}`
     },
     "p-aime09": {
       kind: "practice",
@@ -616,7 +620,11 @@ __The answer.__ $18\cdot136=\boxed{2448}$.
       solution: String.raw`__The pattern.__ Read the chairs $1,2,\dots,15$ and back to $1$. The rules say that a Martian is never followed by an Earthling, a Venusian never by a Martian, and an Earthling never by a Venusian. So after a Martian comes a Martian or a Venusian, after a Venusian a Venusian or an Earthling, after an Earthling an Earthling or a Martian. Starting at chair $1$ (a Martian) and ending at chair $15$ (an Earthling), the chairs form blocks M, V, E, M, V, E, $\dots$, ending with E: $k$ rounds of a Martian block, a Venusian block and an Earthling block, each block nonempty.
 
 __Count the blocks.__ For $k$ rounds, the five Martians are split into $k$ nonempty blocks in $\binom4{k-1}$ ways, and the same for the others. Arranging the people within their seats gives the factor $(5!)^3$, so
-$$N=\sum_{k=1}^5\binom4{k-1}^3=1+64+216+64+1=\boxed{346}.$$`
+$$\begin{aligned}N=\sum_{k=1}^5\binom4{k-1}^3&=1+64+216+64+1\\&=\boxed{346}.\end{aligned}$$
+
+{{ref:fig:aime09}} shows one pattern with $k=2$.
+
+{{fig:aime09}}`
     },
     "h-gimy": {
       kind: "practice",
@@ -634,5 +642,5 @@ $$989\cdot991\cdot993\cdot995\equiv\boxed{465}\pmod{1000}.$$`
     }
   },
   review: { title: "Review Problems", items: ["r-caps", "r-part", "r-wall", "r-aime90", "r-amc08", "r-aime19", "r-aime08"] },
-  challenge: { title: "Challenge Problems", items: ["h-wall", "h-aime09", "h-hmmt09", "h-gimy"] }
+  challenge: { title: "Challenge Problems", items: ["h-wall", "h-gimy", "h-aime09", "h-hmmt09"] }
 };

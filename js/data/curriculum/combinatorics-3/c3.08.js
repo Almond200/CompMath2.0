@@ -304,7 +304,9 @@ $$\begin{aligned}N&=120-10\cdot24+35\cdot6-50\cdot2+25\cdot1-2\cdot1\\&=\boxed{1
       title: "A vertex of degree three",
       answer: "2160",
       problem: String.raw`How many trees on the vertices $1,\dots,7$ have vertex $1$ of degree $3$?`,
-      solution: String.raw`By {{ref:pruefer}}, these are the sequences of length $5$ in which $1$ appears exactly $3-1=2$ times: choose the two positions, $\binom52=10$, and fill the other three with the labels $2,\dots,7$, $6^3$ ways. The count is $10\cdot216=\boxed{2160}$.`
+      solution: String.raw`By {{ref:pruefer}}, these are the sequences of length $5$ in which $1$ appears exactly $3-1=2$ times: choose the two positions, $\binom52=10$, and fill the other three with the labels $2,\dots,7$, $6^3$ ways. The count is $10\cdot216=\boxed{2160}$. {{ref:fig:tree7}} shows one of these trees.
+
+{{fig:tree7}}`
     },
     "c-leaf": {
       kind: "checkpoint",
@@ -375,7 +377,9 @@ __The count.__ The $5$-cycles on $5$ labeled vertices number $\frac{4!}2=\boxed{
       answer: "1019090",
       solution: String.raw`__The structure.__ Fix a vertex $v$, and let $X$ be the other vertices joined to $v$ by a marked edge and $Y$ the rest. For $u,w\ne v$, the triangle $vuw$ has an odd number of marked edges, so $uw$ is marked exactly when $vu$ and $vw$ are both marked or both unmarked: when $u$ and $w$ lie in the same class. So the marked edges are the edges inside $X\cup\{v\}$ and the edges inside $Y$. Conversely, for any split of the vertices into two classes, marking the edges inside each class gives every triangle $1$ or $3$ marked edges.
 
-__The minimum.__ With classes of sizes $a$ and $2020-a$, the count is $\binom a2+\binom{2020-a}2$, smallest when $a=1010$: $2\binom{1010}2=1010\cdot1009=\boxed{1019090}$. Here the parity condition, not a matching or an extremal theorem, gives the right model.`
+__The minimum.__ With classes of sizes $a$ and $2020-a$, the count is $\binom a2+\binom{2020-a}2$, smallest when $a=1010$: $2\binom{1010}2=1010\cdot1009=\boxed{1019090}$. Here the parity condition, not a matching or an extremal theorem, gives the right model. {{ref:fig:parity}} shows the structure for seven vertices.
+
+{{fig:parity}}`
     },
     "p-goodman": {
       kind: "practice",
@@ -434,7 +438,9 @@ $$\begin{aligned}M&\le2\Bigl(4\sum_{k=1}^{18}k+\sum_{k=19}^{30}(3k+18)+110\Bigr)
 
 __Construction.__ Put $33,\dots,64$ on one checkerboard color and $1,\dots,32$ on the other; each color has $18$ interior, $12$ edge and $2$ corner cells. Give $47$–$64$ to the high interior cells, $35$–$46$ to the high edge cells and $33,34$ to the high corners, and $1$–$18$, $19$–$30$, $31,32$ to the low interior, edge and corner cells. Every edge joins high to low, so $M$ is the degree-weighted sum of the high labels minus that of the low labels:
 $$\begin{aligned}M&=(4\cdot999+3\cdot486+2\cdot67)\\&\quad-(4\cdot171+3\cdot294+2\cdot63)\\&=5588-1692=3896.\end{aligned}$$
-The maximum is $3896$, and the remainder is $\boxed{896}$.`
+The maximum is $3896$, and the remainder is $\boxed{896}$. {{ref:fig:grid88}} shows the two colors of the construction.
+
+{{fig:grid88}}`
     },
     "p-star": {
       kind: "practice",
@@ -452,7 +458,9 @@ The cut bounds alone overshoot here. The best possible cuts are $c_1\le4$, $c_2\
       problem: String.raw`Place $1,\dots,6$ on the vertices of a $6$-cycle. What is the largest possible sum of the absolute differences across the $6$ edges?`,
       solution: String.raw`__Bound.__ Each vertex has degree $2$, so $c_k\le2\min(k,6-k)$: $M\le2+4+6+4+2=18$.
 
-__Construction.__ Alternate high and low labels: $4,1,5,2,6,3$ around the cycle. Every edge joins high to low, so $M=2(4+5+6)-2(1+2+3)=\boxed{18}$.`
+__Construction.__ Alternate high and low labels: $4,1,5,2,6,3$ around the cycle. Every edge joins high to low, so $M=2(4+5+6)-2(1+2+3)=\boxed{18}$. {{ref:fig:cycle6}} shows this labeling.
+
+{{fig:cycle6}}`
     },
     "p-path6": {
       kind: "practice",
@@ -461,7 +469,9 @@ __Construction.__ Alternate high and low labels: $4,1,5,2,6,3$ around the cycle.
       problem: String.raw`Place $1,\dots,6$ on a path of $6$ vertices. What is the largest possible sum of the absolute differences across the $5$ edges?`,
       solution: String.raw`__Bound.__ $c_1\le2$, $c_2\le4$, $c_3\le5$ (only $5$ edges), $c_4\le4$, $c_5\le2$, so $M\le17$.
 
-__Construction.__ The two ends must carry the middle labels: $3,5,1,6,2,4$ gives $2+4+5+4+2=\boxed{17}$. Each set $S_k$ of the $k$ largest labels, $\{6\}$, $\{6,5\}$, $\{6,5,4\}$, $\dots$, meets its bound.`
+__Construction.__ The two ends must carry the middle labels: $3,5,1,6,2,4$ gives $2+4+5+4+2=\boxed{17}$. Each set $S_k$ of the $k$ largest labels, $\{6\}$, $\{6,5\}$, $\{6,5,4\}$, $\dots$, meets its bound. {{ref:fig:path6}} shows this labeling.
+
+{{fig:path6}}`
     },
     "e-scores5": {
       kind: "example",
@@ -520,14 +530,18 @@ __The count.__ Two disjoint $K_4$'s: $\frac12\binom84=35$. Cube graphs: the cube
       problem: String.raw`Place $1,\dots,5$ on a path of $5$ vertices. What is the largest possible sum of the absolute differences across the $4$ edges?`,
       solution: String.raw`__Bound.__ By {{ref:threshold}}, $M=c_1+c_2+c_3+c_4$ with $c_1,c_4\le2$ and $c_2,c_3\le4$, so $M\le12$. Number the vertices $1$ to $5$ along the path. The only two vertices that cut $4$ edges are the second and the fourth (two vertices of degree $2$, not adjacent). So $c_2=4$ puts the labels $4,5$ there, while $c_3=4$ needs the complement of $S_3$, the labels $1,2$, there. Both cannot happen, so $M\le11$.
 
-__Construction.__ The order $2,4,1,5,3$ gives $2+3+4+2=\boxed{11}$.`
+__Construction.__ The order $2,4,1,5,3$ gives $2+3+4+2=\boxed{11}$. {{ref:fig:path5}} shows this labeling.
+
+{{fig:path5}}`
     },
     "r-mantel": {
       kind: "practice",
       title: "Eleven vertices, no triangle",
       answer: "30",
       problem: String.raw`What is the largest number of edges in a graph on $11$ vertices with no triangle?`,
-      solution: String.raw`By {{ref:mantel}}, $\left\lfloor\frac{121}4\right\rfloor=\boxed{30}$, attained by the complete bipartite graph with parts $5$ and $6$.`
+      solution: String.raw`By {{ref:mantel}}, $\left\lfloor\frac{121}4\right\rfloor=\boxed{30}$, attained by the complete bipartite graph with parts $5$ and $6$. {{ref:fig:k56}} shows this graph.
+
+{{fig:k56}}`
     },
     "r-deg": {
       kind: "practice",
@@ -577,5 +591,5 @@ In all $14+2+6=\boxed{22}$ lists.`
     }
   },
   review: { title: "Review Problems", items: ["r-c5", "r-mantel", "r-deg", "r-paths", "r-path5", "r-hmmt24"] },
-  challenge: { title: "Challenge Problems", items: ["h-hmmt09", "h-cmimc6", "h-scores6"] }
+  challenge: { title: "Challenge Problems", items: ["h-cmimc6", "h-hmmt09", "h-scores6"] }
 };

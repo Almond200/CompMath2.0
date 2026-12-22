@@ -32,7 +32,7 @@ Later chapters return to earlier results with new tools and name the first home 
 
 ### The problems
 
-Every section has worked Examples and Practice Problems, and every chapter ends with Review and Challenge Problems. Most of the harder ones come from past contests, chiefly the AIME, HMMT, PUMaC, SMT, CMIMC, BMT and ARML, with others from the AMC, the Lehigh, UMD and Duke contests and Girls in Math at Yale. Each shows its source beside its number, and the {{go:back/sources|References and problem sources}} page lists them by contest and year. Every answer key was recomputed independently; where the archive's printed key was wrong, the problem gives the correct answer and its solution says why. After the last chapter, the {{go:back/review|Number Theory III Review}} mixes problems that need two or more chapters at once.
+Every section has worked Examples and Practice Problems, and every chapter ends with Review and Challenge Problems. Most of the harder ones come from past contests, chiefly the AIME, HMMT, PUMaC, SMT, CMIMC, BMT and ARML, with others from the AMC, the Lehigh, UMD and Duke contests and Girls in Math at Yale. Each shows its source beside its number, and the {{go:back/sources|References and problem sources}} page lists them by contest and year. Every answer key was recomputed independently; where a printed key was wrong, the book gives the correct answer, and the grading note on the problem's page in the app explains the difference. After the last chapter, the {{go:back/review|Number Theory III Review}} mixes problems that need two or more chapters at once.
 
 The book assumes Number Theory II and the parts of the other second volumes listed under {{go:front/prerequisites|Prerequisites}}, which also has a short self-check.` },
 

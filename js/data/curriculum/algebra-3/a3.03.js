@@ -80,11 +80,11 @@ Vieta's formulas give the __symmetric__ functions of the roots: those unchanged 
 
 {{item:p-smt11}}
 
-{{item:p-hmmt03}}
-
 {{item:p-amc19}}
 
-{{item:p-amc24}}` },
+{{item:p-amc24}}
+
+{{item:p-hmmt03}}` },
     "A3.3.2": { body: String.raw`A root $r$ of $P$ has __multiplicity__ $m$ if $(x-r)^m$ divides $P$ but $(x-r)^{m+1}$ does not. Repeated roots are where the number of distinct roots changes as a parameter moves, and the parity of the multiplicity decides what the graph does at a real root.
 
 :::theorem thm-parity | Crossing and touching | odd and even multiplicity
@@ -167,9 +167,9 @@ __A spare measurement.__ Three values determine a polynomial of degree at most t
 
 {{item:p-amc14}}
 
-{{item:p-lehigh08}}
+{{item:p-bmt18}}
 
-{{item:p-bmt18}}` },
+{{item:p-lehigh08}}` },
     "A3.3.4": { body: String.raw`Polynomials can be reduced modulo a polynomial just as integers are reduced modulo an integer: $A\equiv B\pmod D$ means $D$ divides $A-B$. Every $A$ is congruent to exactly one remainder of degree less than $\deg D$.
 
 :::theorem thm-rem | Remainders from roots | remainder theorem, general form
@@ -211,11 +211,11 @@ Subtract two proposed answers in the last example. The difference must have a do
 
 {{item:p-smt20}}
 
+{{item:p-pumac08}}
+
 {{item:p-amc22a}}
 
-{{item:p-amc17}}
-
-{{item:p-pumac08}}` },
+{{item:p-amc17}}` },
     "A3.3.5": { body: String.raw`An identity between polynomials, true for all $x$, can be used in three ways: plug in well-chosen values, compare degrees and leading coefficients, or compare all coefficients. Behind all three is one fact.
 
 :::theorem thm-zero | Polynomials with too many roots | identity principle
@@ -292,11 +292,11 @@ The contest question below permits complex square roots. The argument using an o
 
 ### Practice
 
-{{item:p-hmmt08}}
+{{item:p-umd97}}
 
 {{item:p-duke17}}
 
-{{item:p-umd97}}
+{{item:p-hmmt08}}
 
 {{item:p-aime05}}` },
     "A3.3.7": { body: String.raw`__Optional.__ This section is a second pass on Sections A3.3.2 and A3.3.6. Nothing later in this book depends on it.

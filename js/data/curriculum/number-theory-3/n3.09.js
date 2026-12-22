@@ -166,11 +166,11 @@ The method is: write the objective on each block, take the endpoint that part 2 
 
 ### Practice
 
-{{item:p-aime07b}}
+{{item:p-hmmt21c}}
 
 {{item:p-hmmt21}}
 
-{{item:p-hmmt21c}}`
+{{item:p-aime07b}}`
     },
     "N3.9.4": {
       body: String.raw`### Which integers can be built
@@ -221,11 +221,11 @@ The first Example pairs the divisors of a common multiple.
 
 ### Practice
 
+{{item:p-amc26}}
+
 {{item:p-aime02}}
 
-{{item:p-hmmt22}}
-
-{{item:p-amc26}}`
+{{item:p-hmmt22}}`
     }
   },
   close: {
@@ -258,7 +258,9 @@ $$0+1+2+3+3+4+5+6=24.$$
 
 __By rows.__ The largest $y$ is $6$. Row $y$ holds the $x$ with $\frac{4y}3\le x\le8$, which number $9-\left\lceil\frac{4y}3\right\rceil$. For $y=1,\dots,6$ the ceilings are $2,3,4,6,7,8$, so the rows hold
 $$7+6+5+3+2+1=24.$$
-Both counts give $\boxed{24}$. The rows use ceilings because the condition on $x$ is a lower bound.`
+Both counts give $\boxed{24}$. The rows use ceilings because the condition on $x$ is a lower bound. {{ref:fig:open24}} shows the points.
+
+{{fig:open24}}`
     },
     "c-open": {
       kind: "checkpoint",
@@ -614,7 +616,9 @@ The total is $2+99+132+2=235$: $\boxed{\textbf{(D)}}$.`
       answer: "56",
       solution: String.raw`__Layers.__ $\lfloor w\rfloor$ counts the integers $k\ge1$ with $k\le w$, so the volume is $\sum_{k\ge1}$ (area of the part of the square where $x+y\ge k$), the exchange of {{ref:floorsum}} with area in place of counting.
 
-__The areas.__ In the square $[0,4]^2$, the area with $x+y\ge k$ is $16-\frac{k^2}2$ for $k\le4$ and $\frac{(8-k)^2}2$ for $4\le k\le8$. For $k=1,\dots,7$ these are $15.5,14,11.5,8,4.5,2,0.5$. Their sum is $\boxed{56}$.`
+__The areas.__ In the square $[0,4]^2$, the area with $x+y\ge k$ is $16-\frac{k^2}2$ for $k\le4$ and $\frac{(8-k)^2}2$ for $4\le k\le8$. For $k=1,\dots,7$ these are $15.5,14,11.5,8,4.5,2,0.5$. Their sum is $\boxed{56}$. {{ref:fig:arml12}} shows the parts of the square.
+
+{{fig:arml12}}`
     },
     "r-sum": {
       kind: "practice",
@@ -733,7 +737,9 @@ __Modulo $2$.__ $(j+1)^4-j^4$ is odd, so the sum is $\equiv\sum_{j=1}^{k-1}j=\fr
 - $k\equiv1\pmod4$: when $n$ is odd, $k+1$ values;
 - $k\equiv3\pmod4$: when $n$ is even, $k$ values.
 
-__The count.__ For $2\le n\le1000$, $k$ runs from $1$ to $31$, with $n\ge2$ in block $1$ and $n\le1000$ in block $31$. The blocks $k=4,8,\dots,28$ give $231$; $k=5,9,\dots,29$ give $126$ and $k=1$ gives $1$ ($n=3$); $k=3,7,\dots,27$ give $105$ and $k=31$ gives $20$ ($n=962,\dots,1000$ even). The total is $231+127+125=\boxed{483}$.`
+__The count.__ For $2\le n\le1000$, $k$ runs from $1$ to $31$, with $n\ge2$ in block $1$ and $n\le1000$ in block $31$. The blocks $k=4,8,\dots,28$ give $231$; $k=5,9,\dots,29$ give $126$ and $k=1$ gives $1$ ($n=3$); $k=3,7,\dots,27$ give $105$ and $k=31$ gives $20$ ($n=962,\dots,1000$ even). The total is $231+127+125=\boxed{483}$. {{ref:fig:aime15}} shows the region for $n=12$.
+
+{{fig:aime15}}`
     }
   },
   review: { title: "Review Problems", items: ["r-near", "r-distinct", "r-frob", "r-last", "r-sum", "r-arml12", "r-farey30"] },

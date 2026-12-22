@@ -56,9 +56,9 @@ __Proof.__ The quantity $|S|-(\text{bad configurations})$ has mean at least $t$,
 
 {{item:p-cmimc16}}
 
-{{item:p-hmmt18}}
+{{item:p-smt25}}
 
-{{item:p-smt25}}`
+{{item:p-hmmt18}}`
     },
     "C3.10.2": {
       body: String.raw`### Spread, covariance and hidden cases
@@ -66,7 +66,7 @@ __Proof.__ The quantity $|S|-(\text{bad configurations})$ has mean at least $t$,
 The __variance__ of $X$ is $\operatorname{Var}X=E[(X-\mu)^2]$ with $\mu=E[X]$; expanding the square gives $E[X^2]-\mu^2$ (C2.10.4). The __covariance__ of $X$ and $Y$ centers both: $\operatorname{Cov}(X,Y)=E[(X-E X)(Y-E Y)]=E[XY]-E[X]E[Y]$.
 
 :::theorem variance | Variance of a sum, and total variance | covariances add in; a hidden case adds the spread of the conditional means
-$$\operatorname{Var}\Bigl(\sum_iX_i\Bigr)=\sum_i\operatorname{Var}X_i+2\sum_{i<j}\operatorname{Cov}(X_i,X_j),$$
+$$\begin{aligned}\operatorname{Var}\Bigl(\sum_iX_i\Bigr)&=\sum_i\operatorname{Var}X_i\\&\quad+2\sum_{i<j}\operatorname{Cov}(X_i,X_j),\end{aligned}$$
 and for any random quantity $Y$ (a hidden case),
 $$\operatorname{Var}X=E\bigl[\operatorname{Var}(X\mid Y)\bigr]+\operatorname{Var}\bigl(E[X\mid Y]\bigr).$$
 :::
@@ -296,7 +296,9 @@ C3.11 combines these with counting and symmetry, and changes one observation or 
       kind: "example",
       slug: "2009-hmmt-february-combinatorics-7",
       answer: "147/2",
-      solution: String.raw`Use one indicator for each of the $\binom{49}2=1176$ pairs of numbers. In one random arrangement, once the first number is placed, $12$ of the other $48$ cells share its row or column, so a pair is aligned with probability $\frac{12}{48}=\frac14$. The two arrangements are independent, so a pair is aligned in both with probability $\frac1{16}$. By {{ref:indicators}} the expected number is $\frac{1176}{16}=\boxed{\frac{147}2}$.`
+      solution: String.raw`Use one indicator for each of the $\binom{49}2=1176$ pairs of numbers. In one random arrangement, once the first number is placed, $12$ of the other $48$ cells share its row or column, so a pair is aligned with probability $\frac{12}{48}=\frac14$. The two arrangements are independent, so a pair is aligned in both with probability $\frac1{16}$. By {{ref:indicators}} the expected number is $\frac{1176}{16}=\boxed{\frac{147}2}$. {{ref:fig:aligned}} shows the $12$ cells.
+
+{{fig:aligned}}`
     },
     "c-pairs": {
       kind: "checkpoint",
@@ -332,7 +334,7 @@ and $m+n=\boxed{1759}$.`
       slug: "2018-hmmt-february-combinatorics-8",
       answer: "151/105",
       solution: String.raw`The finest correct partition cuts after position $k$ exactly when the first $k$ entries are $1,\dots,k$ in some order, which has probability $\frac{k!\,(7-k)!}{7!}=\frac1{\binom7k}$. The number of blocks is $1$ plus the number of cuts, so by {{ref:indicators}}
-$$E=1+\sum_{k=1}^6\frac1{\binom7k}=1+2\Bigl(\frac17+\frac1{21}+\frac1{35}\Bigr)=\boxed{\frac{151}{105}}.$$`
+$$\begin{aligned}E=1+\sum_{k=1}^6\frac1{\binom7k}&=1+2\Bigl(\frac17+\frac1{21}+\frac1{35}\Bigr)\\&=\boxed{\frac{151}{105}}.\end{aligned}$$`
     },
     "p-smt25": {
       kind: "practice",
@@ -437,7 +439,7 @@ Comparing coefficients of $m$: $a_0=\frac12a_0+\frac14a_1$ and $a_1=\frac12a_0+\
       solution: String.raw`__States.__ The player holds $0$, $1$ or $2$ unmatched tiles, and with $k$ held and $n$ in the bag, a draw matches with probability $\frac kn$. With $2$ held, a miss ends the game.
 
 __The path.__ Starting with $12$ tiles, let $P_0(n)$ and $P_1(n)$ be the chances of emptying the bag from $0$ or $1$ tile held with $n$ in the bag. Then $P_0(n)=P_1(n-1)$ and
-$$\begin{aligned}P_1(n)&=\tfrac1nP_0(n-1)+\tfrac{n-1}n\cdot\tfrac2{n-1}P_1(n-2)\\&=\tfrac1nP_1(n-2)+\tfrac2nP_1(n-2)=\tfrac3nP_1(n-2),\end{aligned}$$
+$$\begin{aligned}P_1(n)&=\tfrac1nP_0(n-1)+\tfrac{n-1}n\cdot\tfrac2{n-1}P_1(n-2)\\&=\tfrac1nP_1(n-2)+\tfrac2nP_1(n-2)\\&=\tfrac3nP_1(n-2),\end{aligned}$$
 where from $2$ held the next draw must match. With $P_1(1)=1$: $P_1(11)=\frac3{11}\cdot\frac39\cdot\frac37\cdot\frac35\cdot\frac33\cdot1=\frac{9}{385}$, and $p+q=\boxed{394}$.`
     },
     "e-cond": {
@@ -509,7 +511,7 @@ __Greedy.__ The greedy rule keeps a first roll of $4$, since $4>\frac72$, and ge
 __Both small.__ With both dice at most $2$, reroll one: $u=\dfrac{u+u+\frac{13}2+10}4-2$ gives $u=\frac{17}4$, better than the $4$ of a pair of $2$'s.
 
 __Check and average.__ Each value is at least every alternative, so by {{ref:backward}} (with no horizon, the same equations have these as the only bounded solution) the policy is optimal. Over the $16$ first rolls,
-$$\frac{4\cdot\frac{17}4+4\cdot\frac{13}2+4\cdot10+9+2\cdot12+16}{16}=\frac{132}{16}=\boxed{\frac{33}4}.$$`
+$$\begin{aligned}&\frac{4\cdot\frac{17}4+4\cdot\frac{13}2+4\cdot10+9+2\cdot12+16}{16}\\&\quad=\frac{132}{16}=\boxed{\frac{33}4}.\end{aligned}$$`
     },
     "p-greedy": {
       kind: "practice",
@@ -626,7 +628,9 @@ Here stopping is an action that changes what we receive, unlike a guess, and it 
       title: "Couples at a round table",
       answer: "10/9",
       problem: String.raw`Five couples sit at random around a round table of $10$ seats. What is the expected number of couples sitting side by side?`,
-      solution: String.raw`Each person has $2$ neighbours among the $9$ others, so a couple sits together with probability $\frac29$. By {{ref:indicators}}, $5\cdot\frac29=\boxed{\frac{10}9}$.`
+      solution: String.raw`Each person has $2$ neighbours among the $9$ others, so a couple sits together with probability $\frac29$. By {{ref:indicators}}, $5\cdot\frac29=\boxed{\frac{10}9}$. {{ref:fig:couples}} shows one seating.
+
+{{fig:couples}}`
     },
     "r-var": {
       kind: "practice",
@@ -662,17 +666,17 @@ The first gives $e_1=e_0-6$; then $\frac56e_1=1+\frac23e_0$ gives $\frac56e_0-5=
       kind: "practice",
       title: "Guessing a larger deck",
       answer: "41/10",
-      hints: [String.raw`Fill the table $g(r,b)$ of {{ref:c-cards}} up to $r=b=3$.`],
+      hints: [String.raw`Which smaller decks does the table $g(r,b)$ of {{ref:c-cards}} need before it reaches $r=b=3$?`],
       problem: String.raw`A deck of $3$ red and $3$ black cards is shuffled, and before each card is turned you guess its color, always guessing the majority of the cards left (either when tied). What is the expected number of correct guesses?`,
       solution: String.raw`With $g(r,0)=r$ and $g(r,b)=g(b,r)$: $g(1,1)=\frac32$, $g(2,1)=\frac73$, $g(2,2)=\frac{17}6$, $g(3,1)=\frac34\bigl(1+g(2,1)\bigr)+\frac14\cdot3=\frac{13}4$, $g(3,2)=\frac35\bigl(1+g(2,2)\bigr)+\frac25g(3,1)=\frac{23}{10}+\frac{13}{10}=\frac{18}5$, and
-$$g(3,3)=\tfrac12\bigl(1+g(2,3)\bigr)+\tfrac12g(3,2)=\tfrac12+\tfrac{18}5=\boxed{\frac{41}{10}}.$$
+$$\begin{aligned}g(3,3)&=\tfrac12\bigl(1+g(2,3)\bigr)+\tfrac12g(3,2)\\&=\tfrac12+\tfrac{18}5=\boxed{\frac{41}{10}}.\end{aligned}$$
 Guessing never changes the deck, so no guess is better than another in a tie, and majority guessing is optimal card by card.`
     },
     "h-redblack": {
       kind: "practice",
       title: "A larger red and black game",
       answer: "17/20",
-      hints: [String.raw`Fill a table of $V(r,b)$ for $r,b\le3$, starting from $V(r,0)=r$ and $V(0,b)=0$.`],
+      hints: [String.raw`What should the value depend on, and for which decks is it known without a decision?`],
       problem: String.raw`Play the game of {{ref:e-redblack}} with $3$ red and $3$ black cards. What is its value?`,
       solution: String.raw`By {{ref:backward}} over the states $(r,b)$, with $V(r,0)=r$ and $V(0,b)=0$: $V(1,1)=\frac12$, $V(1,2)=V(1,3)=0$, $V(2,1)=\frac43$, $V(2,2)=\frac23$, $V(2,3)=\frac15$, $V(3,1)=\frac94$, $V(3,2)=\frac32$, and
 $$\begin{aligned}V(3,3)&=\tfrac12\bigl(1+V(2,3)\bigr)+\tfrac12\bigl(-1+V(3,2)\bigr)\\&=\tfrac12\cdot\tfrac65+\tfrac12\cdot\tfrac12=\boxed{\frac{17}{20}}.\end{aligned}$$
@@ -682,7 +686,7 @@ For instance $V(2,3)=\frac25\bigl(1+V(1,3)\bigr)+\frac35\bigl(-1+V(2,2)\bigr)=\f
       kind: "practice",
       title: "Duration of a biased win",
       answer: "18/7",
-      hints: [String.raw`Find the win probabilities first, then solve the equations of {{ref:condtime}}.`],
+      hints: [String.raw`Which probabilities must be known before the equations of {{ref:condtime}} can be written?`],
       problem: String.raw`A walk on $0,1,2,3$ starts at $1$, steps up with probability $\frac23$ and down with probability $\frac13$, and stops at $0$ or $3$. Given that it reaches $3$, what is the expected time?`,
       solution: String.raw`__Win probabilities.__ With $r=\frac12$, $w_1=\dfrac{1-\frac12}{1-\frac18}=\frac47$ and $w_2=\dfrac{1-\frac14}{\frac78}=\frac67$.
 

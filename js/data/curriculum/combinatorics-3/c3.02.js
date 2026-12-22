@@ -58,9 +58,9 @@ Setting $z=0$ in part 3 gives the familiar $e_0=S_0-S_1+S_2-\cdots$, and $z=1$ g
 
 {{item:p-exact}}
 
-{{item:p-aime07}}
+{{item:p-aime02}}
 
-{{item:p-aime02}}`
+{{item:p-aime07}}`
     },
     "C3.2.2": {
       body: String.raw`### Boxes hit exactly once
@@ -415,7 +415,7 @@ The total is $256$, and the probability is $\frac{256}{720}=\boxed{\frac{16}{45}
       solution: String.raw`__The board.__ A marking is a permutation of the $8$ rows to the $8$ columns that avoids the four corner cells ({{ref:fig:corners}}). The corners lie in rows $1,8$ and columns $1,8$: they form a full $2\times2$ board, with $r_0=1$, $r_1=4$ and $r_2=2$ (the two diagonals).
 
 __Inversion.__ By part 3 of {{ref:rook}},
-$$8!-4\cdot7!+2\cdot6!=40320-20160+1440=\boxed{21600}.$$`
+$$\begin{aligned}8!-4\cdot7!+2\cdot6!&=40320-20160+1440\\&=\boxed{21600}.\end{aligned}$$`
     },
     "c-rook": {
       kind: "checkpoint",
@@ -473,7 +473,7 @@ __Counting.__ Choose the two odd rows and two odd columns of the white squares t
 
 __Marked counts by pattern.__ One square: $4$ cells, so $S_1=4\cdot2^5=128$. Two squares: four pairs are side by side (union $6$ cells) and two are diagonal (union $7$ cells), so by {{ref:pattern}} $S_2=4\cdot2^3+2\cdot2^2=40$. Any three squares cover $8$ cells: $S_3=4\cdot2=8$. All four cover the grid: $S_4=1$.
 
-__The count.__ The colorings with no red $2\times2$ square number $512-128+40-8+1=417$, so the probability is $\frac{417}{512}$ and $m+n=\boxed{929}$. Treating all pairs alike would have used one size for both patterns and given a wrong $S_2$.`
+The colorings with no red $2\times2$ square number $512-128+40-8+1=417$, so the probability is $\frac{417}{512}$ and $m+n=\boxed{929}$. Treating all pairs alike would have used one size for both patterns and given a wrong $S_2$.`
     },
     "e-aime20": {
       kind: "example",
@@ -490,7 +490,7 @@ __Marked counts.__ By {{ref:pattern}}:
 - $j=4$: $2\cdot2\cdot2+3\cdot2\cdot4=32$;
 - $j=5$: $1\cdot1\cdot2=2$.
 
-__The count.__ $720-1200+768-228+32-2=\boxed{90}$.
+So the number of seatings is $720-1200+768-228+32-2=\boxed{90}$.
 
 __Why not the first violation.__ Counting by the first pair that sits together (C3.1.3) leaves a seating in which the later pairs are still restricted, so the remainder is not free; the marked counts have no such problem.`
     },
@@ -503,7 +503,7 @@ __Why not the first violation.__ Counting by the first pair that sits together (
 
 __Two triangles.__ Two red triangles need $5$ red segments only if they share a side (two disjoint ones need $6$). Pairs of triangles sharing a side: $15$ sides and $\binom42=6$ pairs of third vertices, so $90$ pairs, each forcing all five red segments: $S_2=90$. Three triangles need at least $6$ segments: $S_3=0$.
 
-__The count.__ $3003-1320+90=\boxed{1773}$. The pairs of triangles of the same size split by pattern, sharing a side or not, and only one pattern contributes.`
+So the number is $3003-1320+90=\boxed{1773}$. The pairs of triangles of the same size split by pattern, sharing a side or not, and only one pattern contributes.`
     },
     "r-onto": {
       kind: "practice",
@@ -540,7 +540,7 @@ __The count.__ $3003-1320+90=\boxed{1773}$. The pairs of triangles of the same s
       answer: "19",
       solution: String.raw`__Events.__ Let $A_1,A_2,A_3$ be the orders in which positions $1$ to $3$, $2$ to $4$ or $3$ to $5$ increase. Each has $\frac{120}6=20$ orders. $A_1\cap A_2$ and $A_2\cap A_3$ force four increasing positions: $5$ each. $A_1\cap A_3$ forces all five to increase: $1$, and so does the triple intersection.
 
-__The count.__ Orders with some increasing run of three: $60-(5+5+1)+1=50$. The probability of none is $\frac{70}{120}=\frac7{12}$, and $m+n=\boxed{19}$. The pairs $A_1\cap A_2$ and $A_1\cap A_3$ have the same size as sets of events but different intersections.`
+Orders with some increasing run of three: $60-(5+5+1)+1=50$. The probability of none is $\frac{70}{120}=\frac7{12}$, and $m+n=\boxed{19}$. The pairs $A_1\cap A_2$ and $A_1\cap A_3$ have the same size as sets of events but different intersections.`
     },
     "r-aime21": {
       kind: "practice",
@@ -548,7 +548,7 @@ __The count.__ Orders with some increasing run of three: $60-(5+5+1)+1=50$. The 
       answer: "454",
       solution: String.raw`__The condition.__ With $x=|A\cap B|$, $a=|A|-x$ and $b=|B|-x$, the equation is $(x+a)(x+b)=x(x+a+b)$, that is $ab=0$: one set contains the other.
 
-__The count.__ Pairs with $A\subseteq B$: each element is in both, in $B$ only, or in neither, $3^5=243$. The same for $B\subseteq A$. Both hold when $A=B$, $2^5=32$ pairs. So $243+243-32=\boxed{454}$.`
+Pairs with $A\subseteq B$: each element is in both, in $B$ only, or in neither, $3^5=243$. The same for $B\subseteq A$. Both hold when $A=B$, $2^5=32$ pairs. So $243+243-32=\boxed{454}$.`
     },
     "r-bmt16": {
       kind: "practice",
@@ -556,7 +556,7 @@ __The count.__ Pairs with $A\subseteq B$: each element is in both, in $B$ only, 
       answer: "56",
       solution: String.raw`__The pattern.__ Call the people $1,2,3$. Person $1$ gives $k$ socks to $2$ and $3-k$ to $3$; person $2$ gives $l$ to $3$ and $3-l$ to $1$; person $3$ gives $m$ to $1$ and $3-m$ to $2$. Person $1$ receives $(3-l)+m=3$, so $m=l$; person $2$ receives $k+(3-m)=3$, so $k=m$. So $k=l=m$.
 
-__The count.__ For each $k$, each person chooses which $k$ of their socks go to the next person: $\binom3k^3$ ways. The total is $1+27+27+1=\boxed{56}$.`
+For each $k$, each person chooses which $k$ of their socks go to the next person: $\binom3k^3$ ways. The total is $1+27+27+1=\boxed{56}$.`
     },
     "h-n7": {
       kind: "practice",
@@ -595,7 +595,7 @@ __Sets with two touching edges.__ A $16$-edge and a $24$-edge that share a numbe
 
 __Sets with two separate edges.__ Otherwise the set is a $16$-edge and a $24$-edge with no common number. No edge can join them, since an edge touching both would have to be of neither kind. So the set has exactly these two edges and determines them: there are $7\cdot8-10=46$ such pairs.
 
-__The count.__ $164+46=\boxed{210}$.
+The total is $164+46=\boxed{210}$.
 
 {{fig:paths}}`
     },
@@ -608,7 +608,7 @@ __The count.__ $164+46=\boxed{210}$.
 
 __Events by country.__ Count the $\frac{9!}{3!\,3!\,3!}=1680$ assignments of countries to the nine labeled chairs. Country $X$ consecutive: $9$ positions for its block and $\binom63=20$ for the rest, so $180$, and $S_1=540$. Two countries consecutive: $9$ positions for the first block, and the second block is one of the $4$ runs of three among the other six chairs (a path of six): $36$, so $S_2=3\cdot36=108$. All three: the second block must be at an end of that path, $2$ ways: $S_3=18$.
 
-__The count.__ The assignments in which every delegate qualifies number $1680-540+108-18=1230$, so the probability is $\frac{1230}{1680}=\frac{41}{56}$ and $m+n=\boxed{97}$.
+The assignments in which every delegate qualifies number $1680-540+108-18=1230$, so the probability is $\frac{1230}{1680}=\frac{41}{56}$ and $m+n=\boxed{97}$.
 
 {{fig:table9}}`
     }

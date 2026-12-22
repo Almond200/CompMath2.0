@@ -244,11 +244,11 @@ When the question asks for the least numeral with a property, the states are exp
 
 {{item:p-aime13}}
 
+{{item:p-bmt24}}
+
 {{item:p-hmmt11}}
 
-{{item:p-aime03}}
-
-{{item:p-bmt24}}`
+{{item:p-aime03}}`
     },
     "N3.8.6": {
       body: String.raw`### The base as an unknown
@@ -340,7 +340,7 @@ __The outer pair.__ $a\ge1$, so $a+d=10$ and $c_1=1$. The thousands column then 
 
 __The inner pair.__ The tens column gives $b+c=10c_2$, and the hundreds column gives $b+c=11-c_2$. So $10c_2=11-c_2$, which forces $c_2=1$ and $b+c=10$.
 
-__The count.__ $a+d=10$ with $a\ge1$ has $9$ solutions, and so does $b+c=10$. The total is $9\cdot9=\boxed{81}$.`
+__Two independent choices.__ $a+d=10$ with $a\ge1$ has $9$ solutions, and so does $b+c=10$. The total is $9\cdot9=\boxed{81}$.`
     },
     "c-open": {
       kind: "checkpoint",
@@ -363,7 +363,7 @@ __The count.__ $a+d=10$ with $a\ge1$ has $9$ solutions, and so does $b+c=10$. Th
 
 __The tens, hundreds and thousands.__ In each of these columns the total's digit is $1$, so the column reads $u+v+c_j=1+10c_{j+1}$. Since $c_j=1$ arrives from below, $u+v=10c_{j+1}$, and $u+v\ge2$ forces $u+v=10$ and $c_{j+1}=1$. By induction every column has digit sum $10$, and the last carry $c_4=1$ is the leading $1$ of $11110$.
 
-__The count.__ The ordered pairs of odd digits with sum $10$ are $(1,9),(3,7),(5,5),(7,3),(9,1)$. With $5$ choices in each of the four columns there are $5^4=\boxed{625}$ pairs.
+__Five pairs in each column.__ The ordered pairs of odd digits with sum $10$ are $(1,9),(3,7),(5,5),(7,3),(9,1)$. With $5$ choices in each of the four columns there are $5^4=\boxed{625}$ pairs.
 
 __Why parity decides.__ The equation of part 3 of {{ref:column}} gives each column sum from the carries on both sides. Here the parity of the column sum is known in advance, so each carry is determined before any digit is chosen.`
     },
@@ -377,7 +377,7 @@ __The three columns.__ The columns are read top to bottom as $\underline a\,\und
 $$10(a+b+c)+(d+e+f)=99.$$
 Substituting $d+e+f=27-(a+b+c)$ gives $9(a+b+c)+27=99$, so $a+b+c=8$.
 
-__The count.__ Each choice of digits $a,b,c\ge0$ with $a+b+c=8$ determines $d=9-a$, $e=9-b$, $f=9-c$. The number of choices is $\binom{10}2=\boxed{45}$.`
+Each choice of digits $a,b,c\ge0$ with $a+b+c=8$ determines $d=9-a$, $e=9-b$, $f=9-c$. The number of choices is $\binom{10}2=\boxed{45}$.`
     },
     "p-even": {
       kind: "practice",
@@ -389,7 +389,7 @@ __The count.__ Each choice of digits $a,b,c\ge0$ with $a+b+c=8$ determines $d=9-
 __The column sums.__ By part 3 of {{ref:column}}, $\sigma_j=z_j+10c_{j+1}-c_j$. So
 $$\begin{aligned}\sigma_0&=2+10-0=12,\\\sigma_1=\sigma_2=\sigma_3&=3+10-1=12.\end{aligned}$$
 
-__The count.__ The ordered pairs of even digits with sum $12$ are $(4,8),(6,6),(8,4)$. They are all nonzero, so the leading digits are allowed. The count is $3^4=\boxed{81}$.`
+The ordered pairs of even digits with sum $12$ are $(4,8),(6,6),(8,4)$. They are all nonzero, so the leading digits are allowed. The count is $3^4=\boxed{81}$.`
     },
     "p-amc18": {
       kind: "practice",
@@ -413,7 +413,7 @@ __No carry from the units.__ If $s\le9$, the units digit is $s$ and $c_1=0$. If 
 
 __A carry from the units.__ If $s\ge10$, the total has four digits, $1$ followed by the hundreds, tens and units digits. The units digit is $s-10$, so a palindrome needs $s-10=1$, $s=11$. Then the hundreds digit is $s-10+c_2=1+c_2$ and the tens digit is $2b+1-10c_2$, and they must be equal. With $c_2=0$ this is $2b+1=1$, so $b=0$. With $c_2=1$ it is $2b-9=2$, impossible.
 
-__The count.__ The first case has $\sum_{s=1}^9s=45$ pairs $(a,c)$ (part 4 of {{ref:reverse}}: $s+1$ pairs, less the one with $a=0$) and $5$ values of $b$, so $225$. The second has $s=11$, $b=0$ and $19-11=8$ pairs. The total is $225+8=\boxed{233}$.`
+The first case has $\sum_{s=1}^9s=45$ pairs $(a,c)$ (part 4 of {{ref:reverse}}: $s+1$ pairs, less the one with $a=0$) and $5$ values of $b$, so $225$. The second has $s=11$, $b=0$ and $19-11=8$ pairs. The total is $225+8=\boxed{233}$.`
     },
     "c-mid": {
       kind: "checkpoint",
@@ -432,7 +432,7 @@ __The second pair.__ The tens column gives $s_1+1=2+10c_2$, so $s_1=1+10c_2$. Th
 
 __The central column.__ It reads $2d_2+c_2=1+10c_3$. The left side has the parity of $c_2$ and the right side is odd, so $c_2=1$. Then $s_1=11$, the thousands column gives $c_3=0$, and the central column gives $2d_2+1=1$, so $d_2=0$.
 
-__The count.__ $s_0=11$ with $d_4\ge1$: $19-11=8$ pairs. $s_1=11$: $8$ pairs. $d_2=0$: one choice. So $8\cdot8=\boxed{64}$.
+Here $s_0=11$ with $d_4\ge1$: $19-11=8$ pairs. $s_1=11$: $8$ pairs. $d_2=0$: one choice. So $8\cdot8=\boxed{64}$.
 
 The carry $c_2$ was not decided by either end; only the parity of the central column fixed it.`
     },
@@ -455,7 +455,7 @@ __The inner pair.__ $x\le999$ needs $B-C<0$, and then $x=999+90(B-C)$ runs from 
 
 __The seam.__ The digits of $9988$ from the units are $8,8,9,9$. The tens column gives $s_1+c_1=8+10c_2$, so $s_1=8+10c_2$, and the hundreds column gives $s_1+c_2=9+10c_3=19$. With $c_2=0$ this reads $8=19$; with $c_2=1$ it reads $18+1=19$. So $c_2=1$ and $s_1=18$, which forces both middle digits to be $9$.
 
-__The count.__ $s_0=8$ with leading digit at least $1$: $9-1=8$ pairs. $s_1=18$: one pair. The answer is $\boxed{8}$.`
+Here $s_0=8$ with leading digit at least $1$: $9-1=8$ pairs. $s_1=18$: one pair. The answer is $\boxed{8}$.`
     },
     "p-rev6": {
       kind: "practice",
@@ -468,7 +468,7 @@ __The count.__ $s_0=8$ with leading digit at least $1$: $9-1=8$ pairs. $s_1=18$:
 
 __The seam.__ The middle columns are $s_2+1=2+10c_3$ and $s_2+c_3=2+10c_4=12$. So $1+10c_3=12-c_3$, giving $c_3=1$ and $s_2=11$. The seam is consistent.
 
-__The count.__ Every pair sums to $11$, with $8$ ordered pairs each (the leading digit is at least $2$ automatically). The answer is $8^3=\boxed{512}$.`
+Every pair sums to $11$, with $8$ ordered pairs each (the leading digit is at least $2$ automatically). The answer is $8^3=\boxed{512}$.`
     },
     "p-duke15": {
       kind: "practice",
@@ -499,7 +499,7 @@ __Three digits suffice.__ A number with at most two digits has digit sum at most
 - __Units and hundreds.__ No carry out of the tens needs $b+7\le9$, so $b\le2$. Then $a+c=20-b\ge18$ forces $a=c=9$ and $b=2$: $n=929$.
 - __Tens and hundreds.__ No carry out of the units needs $a\le5$; the tens carry needs $b\ge4$; the hundreds carry needs $c\ge1$. To make $n$ small, make $c$ small: $c=20-a-b\ge20-5-9=6$, with equality at $a=5$, $b=9$. So $n=695$.
 
-__The answer.__ The smallest is $\boxed{695}$, and indeed $695+864=1559$, with digit sums $20$ and $20$.`
+The smallest is $\boxed{695}$, and indeed $695+864=1559$, with digit sums $20$ and $20$.`
     },
     "c-trail": {
       kind: "checkpoint",
@@ -523,7 +523,7 @@ __The answer.__ The smallest is $\boxed{695}$, and indeed $695+864=1559$, with d
 
 __The other digits.__ Take $t=5$; a larger $t$ means at least $16$ trailing nines. Write $n=10^5m+99999$, where the last digit of $m$ is not $9$. Then $S(n)=S(m)+45$, and $11\mid S(n)$ means $S(m)\equiv-45\equiv10\pmod{11}$. The smallest $m$ has $S(m)=10$ and last digit not $9$. One digit cannot reach $10$; among two-digit numbers with digit sum $10$, the smallest is $19$, which ends in $9$, and the next is $28$.
 
-__The answer.__ $n=\boxed{2899999}$, with $S(n)=55$ and $S(n+1)=S(2900000)=11$.`
+So $n=\boxed{2899999}$, with $S(n)=55$ and $S(n+1)=S(2900000)=11$.`
     },
     "p-smt19": {
       kind: "practice",
@@ -541,7 +541,7 @@ __They occur.__ For $t=12$ take twelve nines (sum $108$) preceded by digits summ
 
 __Every $C$ occurs.__ $x=10^C-1$, a string of $C$ nines, has $C$ carries ($x+2=10^C+1$). So the values are $2$ and $9C-2$ for every $C\ge1$.
 
-__The count.__ $9C-2\le1999$ means $C\le222$. With the value $2$, there are $222+1=\boxed{223}$ values.`
+__The bound on $C$.__ $9C-2\le1999$ means $C\le222$. With the value $2$, there are $222+1=\boxed{223}$ values.`
     },
     "p-amc07": {
       kind: "practice",
@@ -565,7 +565,7 @@ The solutions are $1977,1980,1983,2001$: four values, $\boxed{\textbf{(D)}}$.`
 
 __The condition.__ $f(n)=f(n+1)$ exactly when $t=1$: $n$ ends in $01$ in base $2$, that is, $n\equiv1\pmod4$.
 
-__The count.__ $1,5,\dots,2001$ gives $\frac{2001-1}4+1=\boxed{501}$ values.`
+The list $1,5,\dots,2001$ gives $\frac{2001-1}4+1=\boxed{501}$ values.`
     },
     "e-cyclic": {
       kind: "example",
@@ -625,7 +625,7 @@ __The number.__ $x=\frac{4\cdot99996}{39}=10256$, which has five digits as requi
 
 __The order of $10$.__ $10^2=100\equiv-2$, $10^4\equiv4$, $10^8\equiv16\equiv-1\pmod{17}$. So $10^{16}\equiv1$, while $10^8\not\equiv1$, and the order of $10$ is $16$. The powers $10^0,\dots,10^{15}$ are then $16$ distinct nonzero residues, which is all of them.
 
-__The count.__ Every $k$ from $1$ to $16$ is some $10^r\bmod17$, so $kW$ is a rotation in all $\boxed{16}$ cases.`
+Every $k$ from $1$ to $16$ is some $10^r\bmod17$, so $kW$ is a rotation in all $\boxed{16}$ cases.`
     },
     "p-necklace": {
       kind: "practice",
@@ -648,7 +648,7 @@ $$\underline a\,\underline b\,\underline c\,\underline c\,\underline b\,\underli
 
 __Modulo $7$.__ $100001=7\cdot14285+6$, $10010=7\cdot1430$ and $1100=7\cdot157+1$. So the palindrome is $\equiv6a+c\equiv c-a\pmod7$, and the condition is $c\equiv a\pmod7$, with $b$ free.
 
-__The count.__ For $a=1,2,7,8,9$ there are two digits $c\equiv a$ (for instance $c\in\{0,7\}$ when $a=7$), and for $a=3,4,5,6$ only $c=a$. That gives $5\cdot2+4=14$ pairs $(a,c)$, and with ten choices of $b$ the count is $\boxed{140}$.`
+For $a=1,2,7,8,9$ there are two digits $c\equiv a$ (for instance $c\in\{0,7\}$ when $a=7$), and for $a=3,4,5,6$ only $c=a$. That gives $5\cdot2+4=14$ pairs $(a,c)$, and with ten choices of $b$ the count is $\boxed{140}$.`
     },
     "c-pal11": {
       kind: "checkpoint",
@@ -696,7 +696,7 @@ The total is $49+49+56=\boxed{154}$.`
 
 __Modulo $5$.__ $121\equiv11\equiv1\pmod5$, so $x\equiv a+b+c\pmod5$. For each pair $a<c$, the middle digit $b\in\{0,\dots,10\}$ must satisfy $b\equiv-(a+c)\pmod5$. The residue $0$ has three such $b$ ($0,5,10$) and every other residue two.
 
-__The count.__ There are $\binom{10}2=45$ pairs $1\le a<c\le10$. Those with $a+c\equiv0\pmod5$ are $\{5,10\}$ and the $4+4$ pairs taking one number from each of the classes $\{1,6\},\{4,9\}$ or $\{2,7\},\{3,8\}$: nine in all. So the count is $45\cdot2+9=\boxed{99}$.`
+There are $\binom{10}2=45$ pairs $1\le a<c\le10$. Those with $a+c\equiv0\pmod5$ are $\{5,10\}$ and the $4+4$ pairs taking one number from each of the classes $\{1,6\},\{4,9\}$ or $\{2,7\},\{3,8\}$: nine in all. So the count is $45\cdot2+9=\boxed{99}$.`
     },
     "p-aime03": {
       kind: "practice",
@@ -738,7 +738,7 @@ __Modulo $b+1$.__ The alternating sum from the units digit is $4-2+0-2=0$, so $b
       answer: "279",
       solution: String.raw`__Monotonicity.__ Let $n$ have digits $d_k\dots d_0$ and read them as the polynomial $P$, so that $n=P(10)$ and $f(n)=P(b)$ with $b=\max d_i+1\le10$. If $n$ has at least two digits, part 1 of {{ref:base}} says $P$ is strictly increasing on valid bases, so $P(b)=P(10)$ only when $b=10$, that is, when $n$ has a digit $9$. A one-digit $n$ gives $f(n)=n$ in every base.
 
-__The count.__
+__Numbers with a digit $9$.__
 - One digit: $9$ numbers.
 - Two digits with a $9$: $90$ to $99$, and $19,29,\dots,89$: $18$ numbers.
 - Three digits with a $9$: $900-8\cdot9\cdot9=252$.
@@ -780,7 +780,7 @@ __The sum.__ $s=(b+2)+(b+5)+(b+6)=3b+13=40=4\cdot9+4$, which is $44_9$: $\boxed{
 
 __Neat bases.__ If $b$ is divisible by $p^2$ for a prime $p$, take $x=1$ and $y=\frac bp<b$: then $b\mid\frac{b^2}{p^2}$ because $p^2\mid b$. If $b$ is squarefree, $b\mid y^2$ forces $b\mid y$, impossible for $0<y<b$. So $b$ is neat exactly when it is not squarefree.
 
-__The count.__ Up to $100$, inclusion and exclusion over $4,9,25,49$ counts the non-squarefree numbers as
+Up to $100$, inclusion and exclusion over $4,9,25,49$ counts the non-squarefree numbers as
 $$25+11+4+2-2-1=39,$$
 where $36$ and $72$ are counted twice under $4$ and $9$, and $100$ under $4$ and $25$. None of them is $1$, so the answer is $\boxed{39}$.`
     },
@@ -794,7 +794,7 @@ $$f(k)=\prod_{p\mid k}\left(1+\frac1p+\frac1{p^2}+\cdots\right)=\prod_{p\mid k}\
 __Organizing the divisors.__ $10!=2^8\cdot3^4\cdot5^2\cdot7$. A divisor whose set of primes is $T$ can be chosen in $\prod_{p\in T}e_p$ ways, where $e_p$ is the exponent of $p$ in $10!$. So the sum over all divisors, $k=1$ included, factors:
 $$\prod_p\left(1+e_p\cdot\frac p{p-1}\right)=17\cdot7\cdot\frac72\cdot\frac{13}6=\frac{10829}{12}.$$
 
-__The answer.__ Removing $k=1$, whose term is $f(1)=1$, leaves $\frac{10817}{12}$, in lowest terms since $10817$ is odd and its digit sum is $17$. So $m+n=10817+12=\boxed{10829}$. The answer printed on the official solutions, $10841$, is $10829+12$: it comes from the same fraction without the removal of $k=1$, which the official solution itself performs.`
+Removing $k=1$, whose term is $f(1)=1$, leaves $\frac{10817}{12}$, in lowest terms since $10817$ is odd and its digit sum is $17$. So $m+n=10817+12=\boxed{10829}$. (Without removing $k=1$ the fraction would be $\frac{10829}{12}$, and the sum $10841$.)`
     },
     "r-arml09": {
       kind: "practice",
@@ -812,7 +812,7 @@ So $k=9m$ is reachable exactly when $m=d_1+11d_2+111d_3+\cdots$ with digits $d_i
 
 __The gaps.__ Below $111$ only $d_1$ and $d_2$ matter, and $m=11d_2+d_1$ covers the blocks $[11d_2,11d_2+9]$ for $d_2=0,\dots,9$. Between two blocks there is a single gap, $11d_2+10$, until the last block ends at $108$. Then $109$ and $110$ are both missed, and $111$ is reached with $d_3=1$.
 
-__The answer.__ The first two consecutive unreachable values of $m$ are $109$ and $110$. So $k=9\cdot109=\boxed{981}$, and $k+9=990$ is also missed.`
+The first two consecutive unreachable values of $m$ are $109$ and $110$. So $k=9\cdot109=\boxed{981}$, and $k+9=990$ is also missed.`
     },
     "r-pumac19": {
       kind: "practice",
@@ -840,7 +840,7 @@ __The least.__ The smallest $q$ ending in five nines is $99999$, and $S(99999)=4
       problem: String.raw`How many five-digit palindromes are divisible by $11$?`,
       solution: String.raw`__The condition.__ For $\underline a\,\underline b\,\underline c\,\underline b\,\underline a$, part 3 of {{ref:states}} gives the alternating sum $a-b+c-b+a=2a-2b+c$, so the condition is $c\equiv2(b-a)\pmod{11}$.
 
-__The count.__ For each of the $9\cdot10=90$ pairs $(a,b)$, the residue of $c$ is fixed, and a digit $c$ exists unless that residue is $10$. The residue is $10$ when $2(b-a)\equiv10$, that is, $b-a\equiv5\pmod{11}$: $b-a=5$ ($4$ pairs) or $b-a=-6$ ($4$ pairs). The count is $90-8=\boxed{82}$.`
+For each of the $9\cdot10=90$ pairs $(a,b)$, the residue of $c$ is fixed, and a digit $c$ exists unless that residue is $10$. The residue is $10$ when $2(b-a)\equiv10$, that is, $b-a\equiv5\pmod{11}$: $b-a=5$ ($4$ pairs) or $b-a=-6$ ($4$ pairs). The count is $90-8=\boxed{82}$.`
     },
     "r-six": {
       kind: "practice",
@@ -861,7 +861,7 @@ __The units digit.__ $s\equiv C\pmod{10}$, so $C$ is a multiple of $10$. As a su
 
 __The minimum.__ $A\ge1+2+3=6$, and $s$ grows with $A$ and falls with $C$. With $A=6$ the hundreds digits are $1,2,3$, and $C=20$ needs three of $4,\dots,9$ summing to $20$: $\{4,7,9\}$, $\{5,6,9\}$ or $\{5,7,8\}$. So $m=540-180+450=810$, and every other choice gives at least $90\cdot7-180+450=900$ or $540-90+450=900$.
 
-__The count.__ Each of the $3$ choices of the units set fixes the tens set, and the three digits in each column can be arranged in $3!$ ways: $n=3\cdot6^3=648$. So $|m-n|=810-648=\boxed{162}$.`
+Each of the $3$ choices of the units set fixes the tens set, and the three digits in each column can be arranged in $3!$ ways: $n=3\cdot6^3=648$. So $|m-n|=810-648=\boxed{162}$.`
     },
     "h-ahsme85": {
       kind: "practice",
@@ -889,7 +889,7 @@ __Their valuations.__ The term $i$ is $2^{v(i)}5^{e_i}$ with $v(i)=10i+e_i$. Con
 $$v(i)-v(i+1)=L_{i+1}-10=3i-6,$$
 so $v$ rises from $i=1$ to $2$, is level from $2$ to $3$, and falls from $3$ on. The least valuation among $i<n$ is therefore at $i=1$ or $i=n-1$, with $v(n-1)=10(n-1)+L_n=13n-9$.
 
-__The answer.__ For $n=14$, every term $i\le13$ has valuation at least $v(13)=173\ge170$ (and $v(1)$ is far larger), so $n=14$ works. For $6\le n\le13$ the least valuation $13n-9\le160$ is attained only at $i=n-1$, and the sum has exactly that valuation. For $n=3$ and $n=4$ it is attained only at $i=1$, with valuations $27$ and $40$. For $n=5$, $v(1)=v(4)=56$; those two terms add to $2^{56}5^{16}\left(5^{30}+1\right)$, of valuation $57$, and the other two have valuation $59$. In every case below $14$ the valuation is below $170$. The answer is $\boxed{14}$.`
+For $n=14$, every term $i\le13$ has valuation at least $v(13)=173\ge170$ (and $v(1)$ is far larger), so $n=14$ works. For $6\le n\le13$ the least valuation $13n-9\le160$ is attained only at $i=n-1$, and the sum has exactly that valuation. For $n=3$ and $n=4$ it is attained only at $i=1$, with valuations $27$ and $40$. For $n=5$, $v(1)=v(4)=56$; those two terms add to $2^{56}5^{16}\left(5^{30}+1\right)$, of valuation $57$, and the other two have valuation $59$. In every case below $14$ the valuation is below $170$. The answer is $\boxed{14}$.`
     },
     "h-aime00": {
       kind: "practice",
@@ -924,5 +924,5 @@ So the answer is $2266-2185=\boxed{81}$.`
     }
   },
   review: { title: "Review Problems", items: ["r-arml09", "r-rev999", "r-pal5", "r-six", "r-lehigh06", "r-pumac19"] },
-  challenge: { title: "Challenge Problems", items: ["h-aime16", "h-ahsme85", "h-hmmt16", "h-aime00", "h-hmmt23"] }
+  challenge: { title: "Challenge Problems", items: ["h-ahsme85", "h-aime16", "h-hmmt16", "h-aime00", "h-hmmt23"] }
 };

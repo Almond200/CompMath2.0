@@ -353,7 +353,7 @@ Divide by $s_n+s_{n+1}>0$: $s_{n+1}-s_n=\frac23$. The first equation at $n=1$, w
 
 {{fig:amc08}}
 
-__The answer.__ $\frac{n(n+1)}3\ge100$ means $n(n+1)\ge300$: $16\cdot17=272$ is too small and $17\cdot18=306$ is enough. The least $n$ is $17$, choice $\boxed{\text{(C)}}$.`
+$\frac{n(n+1)}3\ge100$ means $n(n+1)\ge300$: $16\cdot17=272$ is too small and $17\cdot18=306$ is enough. The least $n$ is $17$, choice $\boxed{\text{(C)}}$.`
     },
     "p-mmaths21": {
       kind: "practice",
@@ -502,7 +502,7 @@ whose fractional part is $\frac12+2^{-512}$, closest to $0.5$: choice $\boxed{\t
 
 For $b$, the ratio starts at $3$ and also goes up by $1$, so it is $n+2$ and $b_n=3\cdot4\cdots(n+2)=\dfrac{(n+2)!}2$.
 
-__The answer.__ $\dfrac{b_{32}}{a_{32}}=\dfrac{34!}{2\cdot32!}=\dfrac{33\cdot34}2=\boxed{561}$.`
+So $\dfrac{b_{32}}{a_{32}}=\dfrac{34!}{2\cdot32!}=\dfrac{33\cdot34}2=\boxed{561}$.`
     },
     "p-aime05": {
       kind: "practice",
@@ -519,7 +519,7 @@ __Find the period.__ The terms are
 $$2,5,8,5,6,10,7,4,7,6,2,5,8,\ldots$$
 and the first three come back at index $10$. So $a_n$ depends only on $n$ modulo $10$.
 
-__The answer.__ $a_{2018}=a_8=7$, $a_{2020}=a_0=2$, $a_{2022}=a_2=8$, and the product is $\boxed{112}$.`
+Hence $a_{2018}=a_8=7$, $a_{2020}=a_0=2$, $a_{2022}=a_2=8$, and the product is $\boxed{112}$.`
     },
     "c-output": {
       kind: "checkpoint",
@@ -597,7 +597,7 @@ so $S\left(1-\frac15-\frac1{25}\right)=\frac15$ and $S=\boxed{\dfrac5{19}}$, the
 $$QZ=P+5Q,$$
 a polynomial of degree $3$. The coefficient of $x^3$ in $QZ$, which tests the recurrence at $n=0$, is $5\cdot(-2)=-10\ne0$; every later coefficient is $0$.
 
-__The answer.__ The recurrence fails at $n=0$ ($z_3=11$, but $4\cdot6-5\cdot3+2\cdot6=21$) and holds from $n=1$ on, so $N=\boxed{1}$. The least order is still $3$: $P+5Q$ and $Q$ have no common factor because $P$ and $Q$ have none. One term changed where the recurrence starts, not how long it is.`
+__Where the recurrence starts.__ The recurrence fails at $n=0$ ($z_3=11$, but $4\cdot6-5\cdot3+2\cdot6=21$) and holds from $n=1$ on, so $N=\boxed{1}$. The least order is still $3$: $P+5Q$ and $Q$ have no common factor because $P$ and $Q$ have none. One term changed where the recurrence starts, not how long it is.`
     },
     "e-own-long": {
       kind: "example",
@@ -641,7 +641,7 @@ __The same series.__ $\dfrac1{1-2x+x^2}=\dfrac1{(1-x)^2}=\sum(m+1)x^m$, so the c
 
 __Many applications.__ By induction, $t$ applications give $\dfrac1{1-tx}A\!\left(\dfrac x{1-tx}\right)$: applying the rule once more to this gives $\dfrac1{1-x}\cdot\dfrac1{1-\frac{tx}{1-x}}A\!\left(\dfrac{x}{1-(t+1)x}\right)=\dfrac1{1-(t+1)x}A\!\left(\dfrac x{1-(t+1)x}\right)$. Reading off coefficients, $t$ applications send $a_n$ to $\sum_k\binom nkt^{n-k}a_k$.
 
-__The answer.__ With $t=2022\equiv22\pmod{1000}$ and $F_0,\ldots,F_5=0,1,1,2,3,5$:
+With $t=2022\equiv22\pmod{1000}$ and $F_0,\ldots,F_5=0,1,1,2,3,5$:
 $$\begin{aligned}c_5\equiv{}&5\cdot22^4+10\cdot22^3\\&+10\cdot22^2\cdot2+5\cdot22\cdot3+5.\end{aligned}$$
 Modulo $1000$ the terms are $280$, $480$, $680$, $330$ and $5$, and their sum is $1775\equiv\boxed{775}$.`
     },
@@ -787,7 +787,7 @@ and $\lvert\cos\theta_n\rvert=\cos\theta_n$, so $\sin\theta_{n+1}=\sin(\theta_n+
 
 __The angles.__ From $\theta_0=0$ the angle grows to $\alpha$ and $2\alpha\approx73.7^\circ$. One more step gives $\sin3\alpha$, and $3\alpha\approx110.6^\circ$ has the same sine as $180^\circ-3\alpha\approx69.4^\circ$, so $\theta_3=\pi-3\alpha$. Then $\theta_4$ has sine $\sin(\pi-2\alpha)=\sin2\alpha$, so $\theta_4=2\alpha$, and the angle alternates: $\theta_n=2\alpha$ for even $n\ge2$.
 
-__The answer.__ $a_{10}=2^{10}\sin2\alpha=1024\cdot\frac{24}{25}=983.04$, so the greatest integer is $\boxed{983}$.`
+Then $a_{10}=2^{10}\sin2\alpha=1024\cdot\frac{24}{25}=983.04$, so the greatest integer is $\boxed{983}$.`
     }
   },
   review: { title: "Review Problems", items: ["r-own-fib", "r-own-norm", "r-own-period", "r-ahsme77", "r-bmt20", "r-lehigh08"] },

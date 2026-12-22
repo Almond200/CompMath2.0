@@ -58,7 +58,9 @@ The start has residue $0$, and $(20,20)$ has $x+y=40\equiv1$.
 - __First step right or up.__ Then $x+y=1$, and from there the path is a string of pairs (right or up, then diagonal), each adding $3$. To reach $40$ takes $13$ pairs, so there are $14$ right-or-up steps and $13$ diagonal steps. The $x$-coordinate is the number of right steps plus $13$, so $7$ of the $14$ are right: $\binom{14}7=3432$ paths.
 - __First step diagonal.__ Then $x+y=2$, the next step is forced to be diagonal ($x+y=4$), and $12$ pairs follow. Now there are $12$ right-or-up steps and $14$ diagonal ones, so $6$ right steps: $\binom{12}6=924$ paths.
 
-The total is $3432+924=4356$.`
+The total is $3432+924=4356$.
+
+{{fig:review-smt20}}`
     },
 
     "rv-ballot": {
@@ -91,7 +93,7 @@ So there are $2+9=11$ choices, $4\cdot11=44$ nonempty sets, and $N=45$. The answ
       solution: String.raw`The condition is local, one rook at a time, but it has a global consequence that has to be proved before counting: every row and every column holds exactly two rooks.
 
 A rook in a row with $r$ rooks and a column with $c$ rooks attacks $(r-1)+(c-1)$ others, so $r+c=4$. Let $a_r$ be the number of rows with $r$ rooks and $b_c$ the number of columns with $c$ rooks. The $ra_r$ rooks in rows with $r$ rooks are exactly the rooks in columns with $4-r$ rooks, so $ra_r=(4-r)b_{4-r}$ for $r=1,2,3$. The number of rows and columns that hold a rook is then
-$$\sum_r\left(a_r+b_{4-r}\right)=\sum_r ra_r\cdot\frac4{r(4-r)}\ge\sum_r ra_r=16,$$
+$$\begin{aligned}\sum_r\left(a_r+b_{4-r}\right)&=\sum_r ra_r\cdot\frac4{r(4-r)}\\&\ge\sum_r ra_r=16,\end{aligned}$$
 since $r(4-r)\le4$, with equality only at $r=2$ (the same comparison as in {{go:C3.3:balance|balancing}}). There are only $16$ rows and columns, so equality holds: every line holds exactly two rooks, and conversely every such placement works.
 
 Now make a graph whose vertices are the $8$ rows and $8$ columns, with an edge for each rook. Every vertex has degree $2$, so the graph is a union of disjoint cycles, each alternating between rows and columns and using $k\ge2$ of each. On given sets of $k$ rows and $k$ columns there are $\frac{k!\,(k-1)!}2$ such cycles. Splitting the rows and the columns into matched blocks of sizes $k_1,k_2,\dots$ and multiplying, a cycle type contributes
@@ -108,7 +110,9 @@ where $m_j$ is the number of blocks of size $j$ (equal blocks are unordered). Th
 | $3,3,2$ | $5644800$ |
 | $2,2,2,2$ | $264600$ |
 
-The total is $187530840$, and the remainder is $840$. The same number comes from filling the board row by row and recording how many columns still need two rooks and how many need one ({{go:C3.1:profile|the capacity profile}}).`
+The total is $187530840$, and the remainder is $840$. The same number comes from filling the board row by row and recording how many columns still need two rooks and how many need one ({{go:C3.1:profile|the capacity profile}}).
+
+{{fig:review-pumac17}}`
     },
 
     "rv-smt25": {
@@ -137,8 +141,10 @@ $$x=2\left(\varepsilon_j-\varepsilon_{j-1}+\varepsilon_{j-2}-\cdots\pm\varepsilo
 Changing the sign of every other $\varepsilon_i$ is a bijection of the sign sequences, so $x$ returns to $0$ for as many sequences as there are $\pm1$ sequences of length $j$ with sum $0$: $\binom j{j/2}$ for even $j$, none for odd $j$. Two reflections in parallel lines make a translation, the same bookkeeping as the images of {{go:C3.4:images|walks between two walls}}.
 
 So the number of returning sequences of $8$ reflections is
-$$\begin{aligned}&\sum_{j\text{ even}}\binom8j\binom j{j/2}\binom{8-j}{(8-j)/2}\\&\quad=70+1120+2520+1120+70=4900=\binom84^2,\end{aligned}$$
-which is the identity $\sum_i\binom{2n}{2i}\binom{2i}i\binom{2n-2i}{n-i}=\binom{2n}n^2$ at $n=4$: a sequence of $2n$ steps in four directions corresponds to a pair of $\pm1$ sequences by rotating the plane through $45^\circ$ (Section C3.3.3 proves identities of this kind by such correspondences). The probability is $\frac{4900}{4^8}=\frac{1225}{16384}$.`
+$$\begin{aligned}&\sum_{j\text{ even}}\binom8j\binom j{j/2}\binom{8-j}{(8-j)/2}\\&\quad=70+1120+2520+1120+70\\&\quad=4900=\binom84^2,\end{aligned}$$
+which is the identity $\sum_i\binom{2n}{2i}\binom{2i}i\binom{2n-2i}{n-i}=\binom{2n}n^2$ at $n=4$: a sequence of $2n$ steps in four directions corresponds to a pair of $\pm1$ sequences by rotating the plane through $45^\circ$ (Section C3.3.3 proves identities of this kind by such correspondences). The probability is $\frac{4900}{4^8}=\frac{1225}{16384}$.
+
+{{fig:review-hmmt19}}`
     },
 
     "rv-aime97": {
@@ -161,7 +167,9 @@ necklaces.
 
 Now only colorings with four red beads. Four red beads on a ring of eight with no two adjacent sit on alternate beads: $2$ ways, and the other four beads, also on alternate places, are green or blue freely: $2\cdot16=32$ colorings. The identity fixes all $32$. The half turn ($g=4$) fixes those whose green and blue beads repeat after two places: $2\cdot4=8$. The quarter turns ($g=2$) fix those with the four non-red beads all one color: $2\cdot2=4$ each. An odd rotation moves red beads onto non-red places and fixes none. So there are $\frac{32+8+4+4}8=6$ such necklaces, and the probability is $\frac6{36}=\frac16$.
 
-With a uniformly random coloring instead, the answer would be $\frac{32}{258}=\frac{16}{129}$: the necklaces with four red beads have small classes.`
+With a uniformly random coloring instead, the answer would be $\frac{32}{258}=\frac{16}{129}$: the necklaces with four red beads have small classes.
+
+{{fig:review-necklace}}`
     },
 
     "rv-pumac21": {
@@ -192,7 +200,7 @@ $$E[M\bmod64]=\sum_{k=0}^5\frac12\cdot2^k=\frac{63}2.$$`
       answer: "15/44", prompt: "Enter the probability.",
       solution: String.raw`Whether Andrea stops depends only on the last digit written, so the last digit is the state. First list the stopping pairs: two digits from $1$ to $4$ have a prime sum ($2$, $3$, $5$ or $7$) exactly when one is odd and the other even, or both are $1$. After a $2$ or a $4$ the next digit stops the process when it is $1$ or $3$, so the states $2$ and $4$ have the same transitions and merge ({{go:C3.5:lump|merging states}}).
 
-Let $v_d$ be the probability that the last digit is $1$, given that the last digit written so far is $d$ ({{go:C3.10:absorb|the process stops with probability $1$}}, since every state stops within one step with probability at least $\frac14$).
+Let $v_d$ be the probability that the last digit is $1$, given that the last digit written so far is $d$ ({{go:C3.10:absorb|the process is sure to stop}}, since every state stops within one step with probability at least $\frac14$).
 
 - After an even digit: the next digit is $1$ (stop, last digit $1$), $3$ (stop) or even (continue): $v_e=\frac14+\frac12v_e$, so $v_e=\frac12$.
 - After a $3$: an even digit stops without a $1$; a $1$ or a $3$ continues: $v_3=\frac14v_1+\frac14v_3$.
@@ -243,7 +251,7 @@ So $5x=\frac32+2y$ and $5y=\frac52+x$, which give $y=\frac{14}{23}$ and $x=\frac
 
 If a stronger player comes before her, she loses her first game, which is already counted. So
 $$E=\frac{20}{21}+\frac5{66}+\frac1{11}=\frac{20}{21}+\frac16=\frac{47}{42}.$$
-Each probability uses only the order of a few players, which is uniform ({{go:C3.9:kth|as for the $k$th smallest}}).`
+Each probability uses only the order of a few players, which is uniform ({{go:C3.9:kth|as for order statistics}}).`
     },
 
     "rv-lehigh12": {
@@ -274,7 +282,7 @@ So $\lfloor E\rfloor=505$, $E-\lfloor E\rfloor=2^{-1010}$, $k=1010$, and the ans
       solution: String.raw`An average over all subsets is a total divided by $2^{15}$, and the total counts pairs (subset, anchor). Count those pairs the other way round, starting from the size and the anchor ({{go:C3.3:incidence|two counts of incidences}}).
 
 Fix the size $k\ge2$ and an anchor $n$ with $n+k\le15$: there are $15-k$ such $n$. The subsets of size $k$ containing $n$ and $n+k$ number $\binom{13}{k-2}$. So the total is
-$$\begin{aligned}\sum_{k=2}^{15}(15-k)\binom{13}{k-2}&=\sum_{j=0}^{13}(13-j)\binom{13}j\\&=13\cdot2^{13}-13\cdot2^{12}=13\cdot2^{12},\end{aligned}$$
+$$\begin{aligned}&\sum_{k=2}^{15}(15-k)\binom{13}{k-2}=\sum_{j=0}^{13}(13-j)\binom{13}j\\&\quad=13\cdot2^{13}-13\cdot2^{12}=13\cdot2^{12},\end{aligned}$$
 using $\sum_jj\binom{13}j=13\cdot2^{12}$. The average is $\frac{13\cdot2^{12}}{2^{15}}=\frac{13}8$. In the language of probability, this is the expected number of anchors of a random subset, found as a sum of indicators, one for each possible pair $(n,n+k)$ ({{go:C3.10:indicators|linearity}}).`
     },
 
@@ -287,7 +295,9 @@ using $\sum_jj\binom{13}j=13\cdot2^{12}$. The average is $\frac{13\cdot2^{12}}{2
 - __A line of zeros and a line of ones.__ They cannot meet, so they are parallel: two rows or two columns. Choose the row of zeros, the row of ones and the place of the last zero in the third row: $3\cdot2\cdot3=18$, and the same for columns. No column and no diagonal is then constant, and no grid has both a row and a column of zeros (that needs five zeros).
 - __Two lines of zeros__ need at least five zeros: none.
 
-So there are $22+36=58$ bad grids, which never fall into two cases, and $126-58=68$ good ones. The exact count of grids with at least two equal lines is the second step of {{go:C3.2:marked|the exact counts}}; here the overlaps are empty, so no signs are needed.`
+So there are $22+36=58$ bad grids, which never fall into two cases, and $126-58=68$ good ones. The exact count of grids with at least two equal lines is the second step of {{go:C3.2:marked|the exact counts}}; here the overlaps are empty, so no signs are needed.
+
+{{fig:review-aime10}}`
     },
 
     "rv-aime11": {
@@ -297,7 +307,7 @@ So there are $22+36=58$ bad grids, which never fall into two cases, and $126-58=
       solution: String.raw`Given the condition, every arrangement that satisfies it is equally likely, so $p$ is a ratio of counts ({{go:C3.9:hist|divide at the end}}). Only the pattern of men and women matters. With $w$ women, the men form blocks of size at least $2$ placed in distinct gaps among the women, so a pattern is a composition of $6$ into parts at least $2$ together with a choice of gaps: with $n=w+1$ gaps, a composition with $b$ parts can be placed in $\binom nb$ ways ({{go:C3.4.4|gapped selections}}).
 
 The compositions are $6$; $2+4$, $4+2$, $3+3$; and $2+2+2$. Those with a block of at least four are $6$, $2+4$ and $4+2$. So
-$$p=\frac{n+2\binom n2}{n+3\binom n2+\binom n3}=\frac{n^2}{\frac{n(n^2+6n-1)}6}=\frac{6n}{n^2+6n-1}.$$
+$$\begin{aligned}p=\frac{n+2\binom n2}{n+3\binom n2+\binom n3}&=\frac{n^2}{\frac{n(n^2+6n-1)}6}\\&=\frac{6n}{n^2+6n-1}.\end{aligned}$$
 Now $p\le\frac1{100}$ exactly when $n^2-594n-1\ge0$, that is, $n\ge595$ (at $n=594$ the left side is $-1$). So the least number of women is $w=594$.`
     },
 
@@ -312,7 +322,7 @@ $$M(z)=\begin{pmatrix}z&1\\1&z^{-1}\end{pmatrix},$$
 and the inner-to-inner entry of $M(z)^{15}$ is a sum of powers of $z$, one for each path from $A$ along $15$ steps ending on the inner circle, by its net turn. The paths back to $A$ are those with exponent divisible by $5$, so with $\omega=e^{2\pi i/5}$,
 $$n=\frac15\sum_{j=0}^4\left[M(\omega^j)^{15}\right]_{11}.$$
 Now $\det M(z)=0$ and $\operatorname{tr}M(z)=z+z^{-1}$, so $M^2=(z+z^{-1})M$ and $M^{15}=(z+z^{-1})^{14}M$, whose inner entry is $(z+z^{-1})^{14}z$. With $t_j=\omega^j+\omega^{-j}=2\cos\frac{2\pi j}5$, the terms for $j$ and $5-j$ add to $t_j^{14}\cdot t_j$, so
-$$n=\frac15\left(2^{14}+t_1^{15}+t_2^{15}\right),\qquad t_1=\frac{\sqrt5-1}2,\ t_2=-\frac{1+\sqrt5}2.$$
+$$\begin{gathered}n=\frac15\left(2^{14}+t_1^{15}+t_2^{15}\right),\\t_1=\frac{\sqrt5-1}2,\quad t_2=-\frac{1+\sqrt5}2.\end{gathered}$$
 These are $-\psi$ and $-\varphi$, where $\varphi,\psi$ are the roots of $x^2=x+1$, so $t_1^{15}+t_2^{15}=-(\varphi^{15}+\psi^{15})=-L_{15}=-1364$, a Lucas number ($2,1,3,4,7,\dots$). So $n=\frac{16384-1364}5=3004$, and the remainder is $4$.
 
 Counting directly also works: a path is a choice of an even number of spoke moves and a distribution of the circle moves into the stretches between them (Section C3.4.1), restricted by the net turn modulo $5$. It takes longer.`
@@ -361,7 +371,7 @@ The total is $7065$.`
 Suppose the first $i$ cards have no subset with a square product. Then their $2^i$ subsets give $2^i$ different symmetric differences, since two subsets with the same one would combine (by symmetric difference) into a nonempty subset with a square product. The next card makes a square subset exactly when its prime set is one of these $2^i$ sets, and these sets belong to $2^i$ divisors, of which $i$ are already in the hand. So among the $16-i$ cards left, exactly $16-2^i$ keep the process going. With $T$ the number of cards held at the end,
 $$P(T>k)=\prod_{i=0}^{k-1}\frac{16-2^i}{16-i},$$
 which is $1,\frac{15}{16},\frac{14}{16},\frac{12}{16},\frac6{13}$ for $k=0,\dots,4$ and $0$ for $k=5$ (then $2^5>16$). By the tail-sum formula $E[T]=\sum_kP(T>k)$, used in the proof of {{go:C3.10:absorb|positive reach}},
-$$E[T]=1+\frac{15}{16}+\frac{14}{16}+\frac{12}{16}+\frac6{13}=\frac{57}{16}+\frac6{13}=\frac{837}{208}.$$`
+$$\begin{aligned}E[T]&=1+\frac{15}{16}+\frac{14}{16}+\frac{12}{16}+\frac6{13}\\&=\frac{57}{16}+\frac6{13}=\frac{837}{208}.\end{aligned}$$`
     }
   }
 };

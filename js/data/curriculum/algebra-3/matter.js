@@ -33,7 +33,7 @@ Later chapters return to earlier results with new tools and name the first home 
 
 ### The problems
 
-Every section has worked Examples and Practice Problems, and every chapter ends with Review and Challenge Problems. Most of the harder ones come from past contests, chiefly the AIME, HMMT, PUMaC, SMT, CMIMC and BMT, with others from the AMC and AHSME, ARML, and the Lehigh, UMD and Duke contests. Each shows its source beside its number, and the {{go:back/sources|References and problem sources}} page lists them by contest and year. Every answer key was recomputed independently; where a contest's printed key was wrong, the problem gives the correct answer and its solution says why. After the last chapter, the {{go:back/review|Algebra III Review}} mixes problems that need two or more chapters at once.
+Every section has worked Examples and Practice Problems, and every chapter ends with Review and Challenge Problems. Most of the harder ones come from past contests, chiefly the AIME, HMMT, PUMaC, SMT, CMIMC and BMT, with others from the AMC and AHSME, ARML, and the Lehigh, UMD and Duke contests. Each shows its source beside its number, and the {{go:back/sources|References and problem sources}} page lists them by contest and year. Every answer key was recomputed independently; where a printed key was wrong, the book gives the correct answer, and the grading note on the problem's page in the app explains the difference. After the last chapter, the {{go:back/review|Algebra III Review}} mixes problems that need two or more chapters at once.
 
 The book assumes Algebra II and a few facts from the other second volumes, listed under {{go:front/prerequisites|Prerequisites}}, which also has a short self-check.` },
 

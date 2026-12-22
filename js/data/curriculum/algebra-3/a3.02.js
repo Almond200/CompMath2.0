@@ -49,13 +49,13 @@ In {{ref:e-aime83}} the problem allowed complex numbers, and the answer $4$ came
 
 ### Practice
 
-{{item:p-aime08}}
-
-{{item:p-hmmt04}}
+{{item:p-smt21}}
 
 {{item:p-cmimc21}}
 
-{{item:p-smt21}}
+{{item:p-hmmt04}}
+
+{{item:p-aime08}}
 
 {{item:p-count}}`
     },

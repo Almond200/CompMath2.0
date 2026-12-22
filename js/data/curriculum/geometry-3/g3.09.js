@@ -337,9 +337,9 @@ Two poles are natural in a figure with tangents. A pole at a point of contact tu
 
 ### Practice
 
-{{item:p-cmimc17}}
-
 {{item:p-pumac22a1}}
+
+{{item:p-cmimc17}}
 
 {{item:p-heptagon}}`
     },
@@ -899,7 +899,7 @@ so the radius of $\omega_2$ is $\dfrac{3/16}{97/256}=\boxed{\tfrac{48}{97}}$.`
       kind: "practice",
       slug: "2017-hmmt-february-geometry-10",
       answer: "21/22",
-      hints: [String.raw`Where does inversion in $\omega$ send the vertices?`, String.raw`Triangle $IAC$ is similar to triangle $IC'A'$.`],
+      hints: [String.raw`Where does inversion in $\omega$ send the vertices?`, String.raw`Which triangle with vertex $I$ is similar to triangle $IAC$?`],
       solution: String.raw`Let $\omega$ have radius $r$, and let it touch $AB$, $BC$, $CD$, $DA$ at $W$, $X$, $Y$, $Z$. Invert in $\omega$. The tangents from $A$ touch at $Z$ and $W$, and $IA$ is perpendicular to $ZW$ at its midpoint. In the right triangle $IAW$ that midpoint $A'$ satisfies $IA\cdot IA'=r^2$, so $A'$ is the image of $A$. In the same way the images $B'$, $C'$, $D'$ are the midpoints of $WX$, $XY$, $YZ$.
 
 These four midpoints form the Varignon parallelogram of $WXYZ$, so the diagonals $A'C'$ and $B'D'$ have a common midpoint $K$ ({{ref:fig:hmmt17}}).
@@ -915,7 +915,7 @@ $$\frac{IM}{IN}=\frac{IA\cdot IC}{IB\cdot ID}=\frac{12\cdot14}{16\cdot11}=\boxed
       kind: "practice",
       slug: "2020-hmmt-february-geometry-9",
       answer: "294",
-      hints: [String.raw`The line $\ell$ and the circle of radius $49$ are the two curves that touch all three circles.`, String.raw`$T$ is the point with barycentric weights $\tfrac1{r_a}:\tfrac1{r_b}:\tfrac1{r_c}$.`],
+      hints: [String.raw`Which two curves touch all three circles?`, String.raw`What are the barycentric weights of $T$ in terms of the three radii?`],
       solution: String.raw`Let the curvatures be $k_a$, $k_b$, $k_c$ and $S=k_a+k_b+k_c$. The two curves that touch all three circles are the roots of {{ref:descartes}}, and by the formula of {{ref:e-amc25}} the two roots add to $2S$. One root is the line, with curvature $0$, and the other is the circle of radius $49$. So $2S=\tfrac1{49}$ and $S=\tfrac1{98}$.
 
 The point $E$ divides $CA$ with $AE=r_a$ and $EC=r_c$, so $E=\dfrac{r_cA+r_aC}{r_a+r_c}$, which has weights proportional to $k_a$ and $k_c$. In the same way for $F$. So the cevians meet at
@@ -932,7 +932,7 @@ The radius $341$ only guarantees that such a configuration exists.
       problem: String.raw`Circles $\Gamma$ and $\gamma$ touch internally at $T$, with $\gamma$ inside $\Gamma$. Circles $\omega_0$, $\omega_1$, $\omega_2$, $\omega_3$ lie inside $\Gamma$ and outside $\gamma$ and touch both. The center of $\omega_0$ is on the line of centers of $\Gamma$ and $\gamma$, each $\omega_{k+1}$ touches $\omega_k$, and the four circles are different. The circle $\omega_3$ has radius $r$, and its center is at distance $h$ from the line of centers. Find $h/r$.
 
 {{fig:hpappus}}`,
-      hints: [String.raw`Which inversion with pole $T$ maps $\omega_3$ to itself, and what do $\Gamma$ and $\gamma$ become?`, String.raw`The line of centers passes through $T$.`],
+      hints: [String.raw`Which inversion with pole $T$ maps $\omega_3$ to itself, and what do $\Gamma$ and $\gamma$ become?`, String.raw`Which marked point lies on the line of centers?`],
       solution: String.raw`The pole $T$ is outside $\omega_3$ ({{ref:fig:hpappus}}). By {{ref:selfmap}}, inversion with pole $T$ and radius the square root of the power of $T$ maps $\omega_3$ to itself. It sends $\Gamma$ and $\gamma$ to two parallel lines, both perpendicular to the line of centers, and $\omega_3$ touches both lines, so they are $2r$ apart.
 
 The chain becomes a chain of circles of radius $r$ between the lines, each touching the next, by {{ref:contact}}. The line of centers passes through $T$ and is kept, and $\omega_0$ is symmetric in it, so $\omega_0'$ has its center on that line. Each step moves the center by $2r$ along the strip, so the center of $\omega_3'=\omega_3$ is at distance $6r$ from the line. So $h/r=\boxed{6}$, whatever the two radii are. In general the $n$th circle of the chain has its center at height $2n$ times its radius.`
@@ -943,7 +943,7 @@ The chain becomes a chain of circles of radius $r$ between the lines, each touch
       problem: String.raw`A circle $\gamma$ of radius $1$ lies inside a circle $\Gamma$ of radius $9$. Six circles form a closed chain around $\gamma$: each touches $\Gamma$ from inside, $\gamma$ from outside, and its two neighbors in the chain, and the chain goes around once. Find the distance between the centers of $\Gamma$ and $\gamma$.
 
 {{fig:steiner}}`,
-      hints: [String.raw`For two circles define $\delta=\dfrac{d^2-R^2-r^2}{2Rr}$, where $d$ is the distance between the centers. An inversion keeps $\delta$ when the pole has powers of the same sign with respect to both circles.`, String.raw`Which inversion makes $\Gamma$ and $\gamma$ concentric (G3.3.7)?`],
+      hints: [String.raw`For two circles define $\delta=\dfrac{d^2-R^2-r^2}{2Rr}$, where $d$ is the distance between the centers. What does an inversion do to $\delta$?`, String.raw`Which inversion makes $\Gamma$ and $\gamma$ concentric (G3.3.7)?`],
       solution: String.raw`For circles with centers $c_1$, $c_2$, radii $r_1$, $r_2$ and powers $p_1$, $p_2$ of the pole $O=0$, the images have centers $k^2c_i/p_i$ and radii $k^2r_i/|p_i|$ by {{ref:images}}. Since $|c_i|^2=p_i+r_i^2$,
 $$\begin{aligned}\left|\frac{c_1}{p_1}-\frac{c_2}{p_2}\right|^2-\frac{r_1^2}{p_1^2}-\frac{r_2^2}{p_2^2}&=\frac1{p_1}+\frac1{p_2}-\frac{2\,c_1\cdot c_2}{p_1p_2}\\&=\frac{|c_1-c_2|^2-r_1^2-r_2^2}{p_1p_2}.\end{aligned}$$
 The factor $k^4$ cancels, and dividing by $2r_1r_2/|p_1p_2|$ shows that $\delta$ is kept when $p_1p_2>0$.
@@ -958,7 +958,7 @@ which gives $d^2=52$ and $d=\boxed{2\sqrt{13}}$. This is less than $9-1$, so $\g
       kind: "practice",
       slug: "2022-pumac-division-a-geometry-6",
       answer: "6272",
-      hints: [String.raw`A circle that touches ray $AB$ and passes through $B$ touches it at $B$.`, String.raw`Inversion with pole $A$ and radius $\sqrt{140}$ swaps $\omega_1$ and $\omega_2$.`],
+      hints: [String.raw`Where can a circle through $B$ touch ray $AB$?`, String.raw`Which inversion with pole $A$ swaps $\omega_1$ and $\omega_2$?`],
       solution: String.raw`A circle tangent to both rays meets ray $AB$ only at its point of contact, so $\omega_1$ touches the rays at distance $10$ from $A$, and $\omega_2$ touches them at distance $14$. Inversion with pole $A$ and radius $\sqrt{140}$ keeps the two lines and sends the points at distance $10$ to the points at distance $14$, so by {{ref:contact}} it swaps $\omega_1$ and $\omega_2$. As in {{ref:e-pumac20}}, $X$ and $Y$ are on different rays from $A$, so both are fixed and $AX=AY=\sqrt{140}=2\sqrt{35}$ ({{ref:fig:pumac22}}).
 
 Now $\cos A=\dfrac{100+196-256}{280}=\dfrac17$, so $\cos\tfrac A2=\tfrac2{\sqrt7}$ and $\tan\tfrac A2=\tfrac{\sqrt3}2$. The center $O_1$ of $\omega_1$ is on the bisector with $AO_1=\tfrac{10}{\cos(A/2)}=5\sqrt7$, and its radius is $10\tan\tfrac A2=5\sqrt3$. The chord $XY$ is perpendicular to $AO_1$. If $\theta=\angle XAO_1$, the law of cosines in triangle $AXO_1$ gives
@@ -971,5 +971,5 @@ So $a+b+c+d=5536+224+505+7=\boxed{6272}$.
     }
   },
   review: { title: "Review Problems", items: ["r-dist", "r-line", "r-circ", "r-outer", "r-orth", "r-pent", "r-unit3", "r-ahsme65"] },
-  challenge: { title: "Challenge Problems", items: ["h-hmmt17", "h-hmmt20", "h-pappus", "h-steiner", "h-pumac22"] }
+  challenge: { title: "Challenge Problems", items: ["h-pumac22", "h-hmmt20", "h-pappus", "h-steiner", "h-hmmt17"] }
 };

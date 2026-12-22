@@ -152,9 +152,9 @@ Often the useful step is only to sort the unknowns. Once $x_1\le x_2\le\dots\le 
 
 {{item:p-hmmt00}}
 
-{{item:p-ahsme72}}
+{{item:p-umd06}}
 
-{{item:p-umd06}}` },
+{{item:p-ahsme72}}` },
     "A3.4.4": { body: String.raw`### Three numbers with a given sum and sum of products
 
 Return to the opening. Nonnegative numbers with sum $s$ and sum of products $P$ are the roots of
@@ -253,9 +253,9 @@ When every entry lies in a small set, such as $\{-1,0,1,2\}$, only the number of
 
 {{item:p-own-cap}}
 
-{{item:p-smt18}}
-
 {{item:p-pumac09b}}
+
+{{item:p-smt18}}
 
 {{item:p-amc05}}
 
@@ -800,7 +800,11 @@ using $P\le\frac{s^2}3=\frac13$. If $4P<1$, then $P-2r\le P<\frac14<\frac7{27}$.
       slug: "2016-lehigh-math-contest-40",
       answer: "200sqrt(3)/63",
       solution: String.raw`For a point inside the triangle, call its distances to the sides of lengths $5$, $7$, $8$ by $x$, $y$, $z$. The triangle has area $\sqrt{10\cdot5\cdot3\cdot2}=10\sqrt3$, so $5x+7y+8z=20\sqrt3$, and every positive solution comes from an interior point. By AM–GM on $5x$, $7y$, $8z$, their product is at most $\left(\frac{20\sqrt3}3\right)^3$, with equality when all three equal $\frac{20\sqrt3}3$. So the largest product is
-$$xyz=\frac{\left(\frac{20\sqrt3}3\right)^3}{280}=\boxed{\frac{200\sqrt3}{63}}.$$`
+$$xyz=\frac{\left(\frac{20\sqrt3}3\right)^3}{280}=\boxed{\frac{200\sqrt3}{63}}.$$
+
+{{ref:fig:lehigh16}} shows the three distances.
+
+{{fig:lehigh16}}`
     },
     "h-hmmt13": {
       kind: "practice",

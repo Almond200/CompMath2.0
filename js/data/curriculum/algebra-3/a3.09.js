@@ -61,19 +61,19 @@ There is also a check on every product over roots. If $F$ and $G$ have real coef
 
 ### Practice
 
-{{item:p-lehigh12}}
-
-{{item:p-bmt14}}
-
 {{item:p-pumac22}}
 
 {{item:p-pumac15}}
 
-{{item:p-bmt15}}
+{{item:p-lehigh12}}
+
+{{item:p-bmt14}}
 
 {{item:p-lehigh24}}
 
 {{item:p-pumac19}}
+
+{{item:p-bmt15}}
 
 {{item:p-aime23}}
 
@@ -137,11 +137,11 @@ A sum $\sum kz^k$ is handled as in Section A3.7.4: multiply by $1-z$ and subtrac
 
 {{item:p-bmt19}}
 
-{{item:p-ahsme84}}
-
 {{item:p-pumac17}}
 
 {{item:p-chmmc20}}
+
+{{item:p-ahsme84}}
 
 {{item:p-aime94}}
 
@@ -369,7 +369,7 @@ Now $\prod z=1$, since $n$ is odd. The factors $-1$ and $\frac12$ give $-\frac1{
 __Reverse each factor.__ With $F(x)=x^n-1$ and $n$ odd, $\prod(z+1)=-F(-1)=2$. Also
 $$\begin{aligned}\prod(3z+1)&=3^n\cdot\left(-F\left(-\tfrac13\right)\right)\\&=3^n\left(\frac1{3^n}+1\right)=1+3^n.\end{aligned}$$
 
-__Result.__
+Together these give
 $$Q(-2)=-\frac{2\left(1+3^{2019}\right)}{2^{2019}}=\boxed{-\frac{1+3^{2019}}{2^{2018}}}.$$
 The points $2x+iy$ lie on an ellipse, not on a circle. The product was still a product over roots of unity, because each new root was a rational function of an old one.`
     },
@@ -466,7 +466,7 @@ $$\operatorname{Im}s^2=2\cdot\frac{\sqrt3}2\cdot\sqrt5=\sqrt{15}$$
 and, since $\bar sp=\left(-\frac{\sqrt3}2+i\sqrt5\right)\left(\sqrt3+i\sqrt5\right)$,
 $$\operatorname{Im}\bar sp=-\frac{\sqrt{15}}2+\sqrt{15}=\frac{\sqrt{15}}2.$$
 
-__Result.__ The sum is $\frac12\left(\sqrt{15}-\frac{\sqrt{15}}2\right)=\frac{\sqrt{15}}4$, its square is $\frac{15}{16}$, and $100a+b=\boxed{1516}$.`
+The sum is $\frac12\left(\sqrt{15}-\frac{\sqrt{15}}2\right)=\frac{\sqrt{15}}4$, its square is $\frac{15}{16}$, and $100a+b=\boxed{1516}$.`
     },
     "c-recip": {
       kind: "checkpoint",
@@ -689,9 +689,11 @@ So every even $n$ gives $\frac{\sqrt2}2$ and every odd $n$ gives $-\frac{\sqrt2}
 
 __Arguments.__ The four choices of the second kind have directions $e^{i\pi/4}$ times a uniformly random power of $i$. So their product has direction $e^{i\pi}$ times a power of $i$, and that power is uniform among $1,i,-1,-i$: whatever the first three are, the last one makes all four results equally likely. The eight choices $\pm\sqrt2i$ contribute $\pm1$, which only permutes the four results. So, given $m=8$, $P=-1$ with probability $\frac14$.
 
-__Result.__
+So $P=-1$ has probability
 $$\begin{aligned}\binom{12}8\left(\frac13\right)^8\left(\frac23\right)^4\cdot\frac14&=\frac{495\cdot4}{3^{12}}\\&=\frac{220}{3^{10}}=\frac{2^2\cdot5\cdot11}{3^{10}},\end{aligned}$$
-choice $\boxed{\text{(E)}}$.`
+choice $\boxed{\text{(E)}}$. {{ref:fig:amc17}} shows the six vertices.
+
+{{fig:amc17}}`
     },
     "c-inv": {
       kind: "checkpoint",
@@ -857,7 +859,9 @@ where $\beta=2\cos72^\circ$ and $\gamma=2\cos144^\circ$.
 
 __The power sum.__ $\beta$ and $\gamma$ are the roots of $x^2+x-1$, since the four fifth roots of unity other than $1$ add to $-1$ and $\beta\gamma=-1$. So $\beta^{10}+\gamma^{10}$ is the power sum $123$ of $x^2-x-1$ (the sequence $2,1,3,4,7,\dots$ continues $11,18,29,47,76,123$, and an even power ignores the sign). The count is $\dfrac{1024+246}5=\boxed{254}$.
 
-__By counting.__ With $k$ moves in one direction and $10-k$ in the other, the bug ends at $A$ when $5\mid10-2k$, that is $k=0,5,10$: $1+252+1=254$.`
+__By counting.__ With $k$ moves in one direction and $10-k$ in the other, the bug ends at $A$ when $5\mid10-2k$, that is $k=0,5,10$: $1+252+1=254$. {{ref:fig:ownwalk}} shows the two moves from $A$.
+
+{{fig:ownwalk}}`
     },
     "r-own-prod": {
       kind: "practice",
@@ -881,7 +885,9 @@ __By counting.__ With $k$ moves in one direction and $10-k$ in the other, the bu
       kind: "practice",
       problem: String.raw`Find the area enclosed by the image of the circle $|z|=3$ under $w=\dfrac{z+1}{z-1}$.`,
       answer: "9pi/16",
-      solution: String.raw`$z(w-1)=w+1$, so $z=\dfrac{w+1}{w-1}$ and the condition is $|w+1|=3|w-1|$. Squaring, $|w|^2+2\operatorname{Re}w+1=9|w|^2-18\operatorname{Re}w+9$, or $|w|^2-\frac52\operatorname{Re}w+1=0$. The center is $\frac54$ and the radius is $\sqrt{\frac{25}{16}-1}=\frac34$. The area is $\boxed{\dfrac{9\pi}{16}}$. As a check, $z=3$ and $z=-3$ go to $2$ and $\frac12$.`
+      solution: String.raw`$z(w-1)=w+1$, so $z=\dfrac{w+1}{w-1}$ and the condition is $|w+1|=3|w-1|$. Squaring, $|w|^2+2\operatorname{Re}w+1=9|w|^2-18\operatorname{Re}w+9$, or $|w|^2-\frac52\operatorname{Re}w+1=0$. The center is $\frac54$ and the radius is $\sqrt{\frac{25}{16}-1}=\frac34$. The area is $\boxed{\dfrac{9\pi}{16}}$. As a check, $z=3$ and $z=-3$ go to $2$ and $\frac12$. {{ref:fig:ownimage}} shows the image.
+
+{{fig:ownimage}}`
     },
     "r-lehigh19": {
       kind: "practice",
@@ -936,7 +942,7 @@ So the numbers $w=\frac1{1+z}$ have sum $\frac n2$, and their squares add to $\f
 
 __Absolute squares.__ $\bar w=\dfrac1{1+\frac1z}=\dfrac z{1+z}=1-w$, so $|w|^2=w-w^2$ and $\sum|w|^2=\frac n2-\frac{2n-n^2}4=\frac{n^2}4$.
 
-__Result.__ $2n\cdot\dfrac{n^2}4=\dfrac{n^3}2=\boxed{\dfrac{1030301}2}$. For $n=1$ the formula gives $\frac12$, and the only term is $\frac1{1+1}$.`
+So the double sum is $2n\cdot\dfrac{n^2}4=\dfrac{n^3}2=\boxed{\dfrac{1030301}2}$. For $n=1$ the formula gives $\frac12$, and the only term is $\frac1{1+1}$.`
     },
     "h-pumac23": {
       kind: "practice",
@@ -964,7 +970,7 @@ __The degree must be exactly $4$.__ The leading coefficient is $\frac1{24}$ of t
 
 So exactly one choice fails, the constant polynomial $f=1$. Its constant term is $1$, and it must be left out.
 
-__Result.__
+The average over the remaining choices is
 $$\frac{120\cdot1643751-1}{119}=\boxed{\frac{197250119}{119}}.$$`
     },
     "h-hmmt07": {
@@ -998,7 +1004,7 @@ __The two products.__ Let $N=2025$. The odd powers of $\omega$ are the $N$ roots
 $$\begin{gathered}\prod_{z^N=1}\frac{z+i}{z-i}=\frac{(-i)^N-1}{i^N-1}=\frac{-1-i}{-1+i}=i,\\\prod_{z^N=-1}\frac{z+i}{z-i}=\frac{(-i)^N+1}{i^N+1}=\frac{1-i}{1+i}=-i.\end{gathered}$$
 Removing $z=1$ from the first divides it by $m(1)=\dfrac{1+i}{1-i}=i$ and leaves $1$.
 
-__Result.__ $m(x_{4049})=\dfrac{2-i}{2+i}\cdot\dfrac1{-i}=\dfrac{i(3-4i)}5=\dfrac{4+3i}5$. Since $m(3)=\dfrac{3+i}{3-i}=\dfrac{(3+i)^2}{10}=\dfrac{4+3i}5$ and $m$ is one-to-one, the last number is $\boxed3$.`
+Hence $m(x_{4049})=\dfrac{2-i}{2+i}\cdot\dfrac1{-i}=\dfrac{i(3-4i)}5=\dfrac{4+3i}5$. Since $m(3)=\dfrac{3+i}{3-i}=\dfrac{(3+i)^2}{10}=\dfrac{4+3i}5$ and $m$ is one-to-one, the last number is $\boxed3$.`
     },
     "h-hmmt13": {
       kind: "practice",
@@ -1014,5 +1020,5 @@ __Sum.__ Over the $22$ values of $x$, the term $1$ gives $22$, and each of the s
     }
   },
   review: { title: "Review Problems", items: ["r-own-prod", "r-ahsme87", "r-own-class", "r-own-image", "r-lehigh19", "r-aime11", "r-chmmc22"] },
-  challenge: { title: "Challenge Problems", items: ["h-smt24", "h-pumac23", "h-hmmt07", "h-hmmt13", "h-pumac25"] }
+  challenge: { title: "Challenge Problems", items: ["h-smt24", "h-pumac23", "h-pumac25", "h-hmmt07", "h-hmmt13"] }
 };

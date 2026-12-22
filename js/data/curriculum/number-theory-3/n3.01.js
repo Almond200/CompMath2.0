@@ -117,9 +117,9 @@ With three conditions, merge two of them and then merge the result with the thir
 
 {{item:p-pair}}
 
-{{item:p-hmmt99}}
-
 {{item:p-chmmc19}}
+
+{{item:p-hmmt99}}
 
 {{item:p-aime12}}
 
@@ -162,15 +162,15 @@ because the gcd of $ha$ and $hb$ is $|h|\gcd(a,b)$. The common factor contribute
 
 {{item:p-ahsme90}}
 
-{{item:p-ahsme56}}
-
-{{item:p-ahsme85}}
-
 {{item:p-hmmt02}}
 
 {{item:p-lehigh34}}
 
-{{item:p-pumac08}}`
+{{item:p-pumac08}}
+
+{{item:p-ahsme85}}
+
+{{item:p-ahsme56}}`
     },
     "N3.1.4": {
       body: String.raw`A congruence can be multiplied by anything, but it can be divided, with the modulus kept, only by a unit. Dividing by a factor that shares a prime with the modulus is allowed only if the modulus is divided too, and forgetting this loses solutions or invents them.

@@ -73,9 +73,9 @@ The two breakpoints in {{ref:e-nine}} come from two different events, and a prob
 
 {{item:p-reverse}}
 
-{{item:p-lehigh19}}
+{{item:p-cmimc16}}
 
-{{item:p-cmimc16}}`
+{{item:p-lehigh19}}`
     },
     "A3.1.2": {
       body: String.raw`### A difference that cannot happen
@@ -265,11 +265,11 @@ A pairing gives real solutions easily, because every value of $v$ above the mini
 
 ### Practice
 
-{{item:p-arml12}}
+{{item:p-lehigh18}}
 
 {{item:p-cmimc16b}}
 
-{{item:p-lehigh18}}
+{{item:p-arml12}}
 
 {{item:p-square}}`
     }

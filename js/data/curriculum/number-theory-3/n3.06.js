@@ -789,7 +789,7 @@ __An order.__ Suppose $b\ge3$. Then $2^a\equiv-1\pmod{27}$. Now $2^9=512=18\cdot
 
 __A second prime.__ Modulo $19$ the powers of $2$ also repeat with period $18$, by Fermat, and $2^9=512=26\cdot19+18\equiv-1$. So $a\equiv9\pmod{18}$ gives $2^a\equiv-1\pmod{19}$, and $19\mid2^a+1=3^b$, which is impossible.
 
-__Answer.__ The solutions are $(1,1)$ and $(3,2)$, and the largest $3^b$ is $\boxed{9}$.`
+The solutions are $(1,1)$ and $(3,2)$, and the largest $3^b$ is $\boxed{9}$.`
     },
     "c-sign": {
       kind: "checkpoint",
@@ -807,7 +807,7 @@ $$\begin{aligned}v_2\left(3^n-1\right)&=v_2(3-1)+v_2(3+1)+v_2(n)-1\\&=2+v_2(n).\
 
 __The comparison.__ Odd $n$ needs $n\le1$. Even $n$ needs $n\le2+v_2(n)\le2+\log_2n$. For $n=5$ the right side is below $5$, and when $n$ increases by $1$ the left side grows by $1$ and the right side by less than $1$, so $n>2+\log_2n$ for every $n\ge5$. So $n\le4$, and $n=2$ ($2\le3$) and $n=4$ ($4\le4$) work.
 
-__Answer.__ $n\in\{1,2,4\}$, with sum $\boxed{7}$.`
+So $n\in\{1,2,4\}$, with sum $\boxed{7}$.`
     },
     "p-17": {
       kind: "practice",
@@ -820,7 +820,7 @@ __Odd $n$.__ $n\le4$: $n=1,3$.
 
 __Even $n$.__ $n\le4+v_2(n)$. $n=2$ ($2\le5$) and $n=4$ ($4\le6$) work; $n=6$ ($6>5$) and $n=8$ ($8>7$) fail, and for $n\ge8$, $n>4+\log_2n\ge4+v_2(n)$, since the left side gains $1$ per step and the right side less.
 
-__Answer.__ $1+2+3+4=\boxed{10}$.`
+The sum is $1+2+3+4=\boxed{10}$.`
     },
     "c-plus": {
       kind: "checkpoint",
@@ -838,7 +838,7 @@ __Small $n\ge0$.__ $n=0,1,2,3,4$ give $0,1,5,17,49$: squares for $n=0,1,4$.
 
 __$n\ge5$.__ Let $(n-1)2^n+1=k^2$ with $k$ odd, so $(k-1)(k+1)=(n-1)2^n$. The two factors are even and differ by $2$, so one of them is $2s$ with $s$ odd. The other then carries at least $2^{n-1}$; write it as $2^{n-1}t$ with $t$ a positive integer. Then $st=n-1$ and $\left|2^{n-1}t-2s\right|=2$, so $s=2^{n-2}t\pm1\ge2^{n-2}-1$. But $s\le st=n-1$, so $2^{n-2}\le n$, which fails for $n\ge5$.
 
-__Answer.__ $n\in\{-1,0,1,4\}$.`
+So $n\in\{-1,0,1,4\}$.`
     },
     "p-umd10": {
       kind: "practice",
@@ -864,7 +864,7 @@ __The rational exponent.__ Write $s=\frac uv$ in lowest terms. Then $x^u=\left(\
 - If $u$ is odd, $\gcd(u+2v,u)=\gcd(2v,u)=1$, so $u=1$ and $x=(2v+1)^v$: $3,25,343,6561,\dots$
 - If $u=2w$ is even, $v$ is odd, the fraction is $\frac{w+v}w$ in lowest terms, so $w=1$ and $x^2=(v+1)^v$. With $v$ odd, $v+1$ must be a square: $v=3$ gives $x=8$; the next, $v=15$, gives $x=2^{30}$.
 
-__Answer.__ The smallest five are $1,3,8,25,343$, with sum $\boxed{380}$. For example $x=8$, $y=32$: $8^{40}=2^{120}=32^{24}$.`
+The smallest five are $1,3,8,25,343$, with sum $\boxed{380}$. For example $x=8$, $y=32$: $8^{40}=2^{120}=32^{24}$.`
     },
     "h-cmimc16": {
       kind: "practice",
@@ -981,7 +981,7 @@ __Count.__ $a_3=0$ allows every $a_1\le99$: $100$. $a_3=1$ needs $10a_1\le1010$:
 
 __Cases.__ For $d=1,3,7,9$ the left side is negative and the right side is $-51,-27,21,45$; only $d=1$ and $d=3$ have a negative right side, and they give $-19xy=-51$ and $-51xy=-27$, impossible. For $d=63$, $63\cdot43\,xy=693$ is impossible. For $d=21$, $21xy=189$, $xy=9$, and the coprime ordered pairs are $(1,9)$ and $(9,1)$.
 
-__Answer.__ $(a,b)=(21,189)$ and $(189,21)$: $2$ pairs, answer $\boxed{\text{(B)}}$.`
+The pairs are $(a,b)=(21,189)$ and $(189,21)$: $2$ pairs, answer $\boxed{\text{(B)}}$.`
     },
     "r-aime03": {
       kind: "practice",
@@ -995,7 +995,7 @@ __Factor.__ $b(b+60)=k^2$ gives $(b+30)^2-k^2=900$, so $(b+30-k)(b+30+k)=900$. T
 - $(5,45)$: $b=20$, $a=80$, $c=100+80=180$.
 - $(9,25)$: $b=4$, $a=64$, $c=100$, a square.
 
-__Answer.__ The largest admissible sum is $48+108=\boxed{156}$.`
+The largest admissible sum is $48+108=\boxed{156}$.`
     },
     "r-smt21": {
       kind: "practice",
@@ -1019,7 +1019,7 @@ with $24=10+14$, $34=20+14$ and $44=30+14$.
 
 __The certificate.__ $M_r+10\ge M_{r+1}$ and $M_r+14\ge M_{r+5}$: for $r=0,1,2,3$ these are equalities or $14\ge14$, $24\ge24$, $34\ge34$, $44\ge44$. For $r=4,\dots,8$: $50\ge14$, $54\ge0$; $24\ge24$, $28\ge10$; $34\ge34$, $38\ge20$; $44\ge44$, $48\ge30$; $54\ge0$, $58\ge40$.
 
-__Answer.__ $44-9=\boxed{35}$.`
+So the largest missing amount is $44-9=\boxed{35}$.`
     },
     "r-two": {
       kind: "practice",

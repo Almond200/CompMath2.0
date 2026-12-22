@@ -742,7 +742,9 @@ The roots $20$ and $180/41$ are positive and both satisfy every condition, so bo
       kind: "example",
       title: String.raw`The perimeter without the feet`,
       problem: String.raw`Find the perimeter of the orthic triangle of the triangle with sides $13,14,15$.`,
-      solution: String.raw`The triangle is acute, $K=84$ and $R=65/8$. So the perimeter is $2K/R=168\cdot 8/65=1344/65$. As a check, the sides $a\cos A$ are $13\cdot\tfrac35$, $14\cdot\tfrac{33}{65}$ and $15\cdot\tfrac5{13}$, and they add to $(507+462+375)/65=1344/65$.`
+      solution: String.raw`The triangle is acute, $K=84$ and $R=65/8$. So the perimeter is $2K/R=168\cdot 8/65=1344/65$. As a check, the sides $a\cos A$ are $13\cdot\tfrac35$, $14\cdot\tfrac{33}{65}$ and $15\cdot\tfrac5{13}$, and they add to $(507+462+375)/65=1344/65$. {{ref:fig:perimeter}} shows the two triangles.
+
+{{fig:perimeter}}`
     },
     "e-obtuse": {
       kind: "example",

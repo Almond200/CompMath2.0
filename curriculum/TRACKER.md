@@ -68,7 +68,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Algebra III — Advanced Algebraic Problem Solving
 
-[Volume file](books/algebra-3/README.md) · 10 chapters · 57 concept sections · **Rewritten by Claude from 2026-12-20: all ten chapters, the front and back matter and the Algebra III Review ([packet](packets/A3-review.md)) written; every chapter read through (2026-12-22, [findings](reviews/A3-review.md)). Preview only.**
+[Volume file](books/algebra-3/README.md) · 10 chapters · 57 concept sections · **Rewritten by Claude from 2026-12-20: all ten chapters, the front and back matter and the Algebra III Review ([packet](packets/A3-review.md)) written; every chapter read through (2026-12-22, [findings](reviews/A3-review.md)). Preview only.** **Reviewed with the other third volumes (2026-12-22, [log](reviews/Volume-III-review.md)).**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
@@ -122,7 +122,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Geometry III — Advanced Geometric Problem Solving
 
-[Volume file](books/geometry-3/README.md) · 12 chapters · 81 concept sections · **All 12 chapters written (2026-12-19), with front and back matter and the Geometry III Review ([packet](packets/G3-review.md), 24 problems). Batch 24 ([plan](batches/B24-geometry-iii-constructions.md)); the accuracy review of every chapter is done (2026-12-19: hints cut back to §14, 32 phone displays reset, no key changed). Preview only.**
+[Volume file](books/geometry-3/README.md) · 12 chapters · 81 concept sections · **All 12 chapters written (2026-12-19), with front and back matter and the Geometry III Review ([packet](packets/G3-review.md), 24 problems). Batch 24 ([plan](batches/B24-geometry-iii-constructions.md)); the accuracy review of every chapter is done (2026-12-19: hints cut back to §14, 32 phone displays reset, no key changed). Preview only.** **Reviewed with the other third volumes (2026-12-22, [log](reviews/Volume-III-review.md)).**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
@@ -175,7 +175,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Number Theory III — Advanced Number-Theoretic Problem Solving
 
-[Volume file](books/number-theory-3/README.md) · 9 chapters · 50 concept sections · **Being written by Claude from 2026-12-19 (Batch 26, [plan](batches/B26-number-theory-iii.md)): N3.1 to N3.9 written (all nine chapters); front and back matter and the Number Theory III Review written (2026-12-20, [packet](packets/N3-review.md)). Every chapter reviewed (N3.1 to N3.6 on 2026-12-21, N3.7 to N3.9 on 2026-12-22). Preview only.**
+[Volume file](books/number-theory-3/README.md) · 9 chapters · 50 concept sections · **Being written by Claude from 2026-12-19 (Batch 26, [plan](batches/B26-number-theory-iii.md)): N3.1 to N3.9 written (all nine chapters); front and back matter and the Number Theory III Review written (2026-12-20, [packet](packets/N3-review.md)). Every chapter reviewed (N3.1 to N3.6 on 2026-12-21, N3.7 to N3.9 on 2026-12-22). Preview only.** **Reviewed with the other third volumes (2026-12-22, [log](reviews/Volume-III-review.md)).**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
@@ -227,7 +227,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Combinatorics & Probability III — Advanced Combinatorial Problem Solving
 
-[Volume file](books/combinatorics-3/README.md) · 11 chapters · 65 concept sections · **Being written by Claude from 2026-12-20 (Batch 27, [plan](batches/B27-combinatorics-iii.md)): C3.1 to C3.11, the front and back matter and the volume Review written. Preview only.**
+[Volume file](books/combinatorics-3/README.md) · 11 chapters · 65 concept sections · **Being written by Claude from 2026-12-20 (Batch 27, [plan](batches/B27-combinatorics-iii.md)): C3.1 to C3.11, the front and back matter and the volume Review written. Preview only.** **Reviewed with the other third volumes (2026-12-22, [log](reviews/Volume-III-review.md)).**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|

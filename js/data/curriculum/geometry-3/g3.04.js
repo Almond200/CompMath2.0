@@ -588,7 +588,9 @@ a homothety with ratio $4$. Its center solves $x=4x+3$ and $y=4y-3$, so it is $(
       slug: "2020-amc-10b-23",
       solution: String.raw`The symmetries of the square split into two sets of four. Call $K$ the identity, the half-turn and the reflections in the two diagonals, and note that the given set is $S=\{L,R,H,V\}$. Composing two members of $S$ gives a member of $K$, and composing a member of $K$ with a member of $S$ gives a member of $S$. (Check one: $L$ then $H$ is a reflection in a diagonal.)
 
-Choose the first $19$ transformations freely, in $4^{19}$ ways. The product of $19$ members of $S$ lies in $S$, and the twentieth must undo it. Every member of $S$ has its inverse in $S$ ($L$ and $R$ undo each other, $H$ and $V$ undo themselves), so exactly one choice works. The count is $4^{19}=2^{38}$, choice (C).`
+Choose the first $19$ transformations freely, in $4^{19}$ ways. The product of $19$ members of $S$ lies in $S$, and the twentieth must undo it. Every member of $S$ has its inverse in $S$ ($L$ and $R$ undo each other, $H$ and $V$ undo themselves), so exactly one choice works. The count is $4^{19}=2^{38}$, choice (C). {{ref:fig:amc20}} shows the square and the axes.
+
+{{fig:amc20}}`
     },
     "p-chmmc26": {
       kind: "practice",
@@ -608,7 +610,9 @@ From $\cos A=-\tfrac{\sqrt2}4$ we get $\sin A=\tfrac{\sqrt{14}}4$, and the area 
       kind: "practice",
       answer: "3",
       problem: String.raw`Let $A=(0,0)$, $B=(2,0)$, $E=(0,1)$, $C=(1,1)$ and $D=(1,5)$. Triangle $CDF$ is similar to triangle $ABE$ with $C,D,F$ matching $A,B,E$, and $F$ lies to the right of line $CD$. Find the $x$-coordinate of $F$.`,
-      solution: String.raw`The direct map takes $(2,0)$ to $(0,4)$: scale $2$, turn $90^\circ$. It sends $E$ to $C+2R_{90^\circ}(0,1)=(1,1)+(-2,0)=(-1,1)$, which is on the left. The reflected placement sends $E'=(0,-1)$ to $(1,1)+2R_{90^\circ}(0,-1)=(3,1)$. So $F=(3,1)$ and the answer is $3$. Check: $CF=2=2\,AE$ and $DF=2\sqrt5=2\,BE$.`
+      solution: String.raw`The direct map takes $(2,0)$ to $(0,4)$: scale $2$, turn $90^\circ$. It sends $E$ to $C+2R_{90^\circ}(0,1)=(1,1)+(-2,0)=(-1,1)$, which is on the left. The reflected placement sends $E'=(0,-1)$ to $(1,1)+2R_{90^\circ}(0,-1)=(3,1)$. So $F=(3,1)$ and the answer is $3$. Check: $CF=2=2\,AE$ and $DF=2\sqrt5=2\,BE$. {{ref:fig:side}} shows the two triangles.
+
+{{fig:side}}`
     },
     "e-hmmt21": {
       kind: "example",
@@ -682,7 +686,9 @@ Line $BE$ is $y=-3(x-2)$, and line $DG$ is $y=2+\tfrac x3$. They meet where $6-3
       kind: "practice",
       answer: "6sqrt(3)",
       problem: String.raw`Circles of radius $2$ and $6$ have centers $(0,0)$ and $(8,0)$, so they touch at $(2,0)$. Their external center of similarity is $H$. Find the length of a tangent from $H$ to the larger circle.`,
-      solution: String.raw`The external center satisfies $(8,0)-H=3\big((0,0)-H\big)$, so $H=(-4,0)$. It is $12$ from the larger center, so the tangent has length $\sqrt{144-36}=6\sqrt3$. The internal center is the contact point $(2,0)$ itself, so here the choice of center is forced by the external tangents.`
+      solution: String.raw`The external center satisfies $(8,0)-H=3\big((0,0)-H\big)$, so $H=(-4,0)$. It is $12$ from the larger center, so the tangent has length $\sqrt{144-36}=6\sqrt3$. The internal center is the contact point $(2,0)$ itself, so here the choice of center is forced by the external tangents. {{ref:fig:touching}} shows the tangent.
+
+{{fig:touching}}`
     },
     "r-amc24": {
       kind: "practice",
@@ -866,5 +872,5 @@ This gives $t^2=t+1$, so $AB:BC=\tfrac{1+\sqrt5}2$.`
     }
   },
   review: { title: "Review Problems", items: ["r-amc24", "r-amc20a", "r-amc06", "r-pumac22", "r-bmt16", "r-image", "r-center", "r-fix", "r-glide", "r-scaled", "r-reverse", "r-homs", "r-indirect", "r-two"] },
-  challenge: { title: "Challenge Problems", items: ["h-aime17", "h-cmimc19", "h-aime15", "h-aime13", "h-kite"] }
+  challenge: { title: "Challenge Problems", items: ["h-kite", "h-aime17", "h-aime13", "h-cmimc19", "h-aime15"] }
 };

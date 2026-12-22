@@ -12,7 +12,7 @@ Whether four measurements are enough depends on the question. Two polynomials th
 
 That is the theme of this last chapter. Section A3.10.1 finds exactly which questions a set of values answers, and Section A3.10.2 changes the measurements, or adds a rule, until the object itself is determined. Section A3.10.3 goes back over finished solutions: a correct number can come from an argument that would fail on the next problem. Section A3.10.4 mixes problems without labels and compares two possible starts for each. Section A3.10.5 turns algebraic conditions into counting and geometry.
 
-The chapter uses the whole book. It leans most on the weighted filter and the class totals (Section A3.9.3), finite differences and remainders (Sections A3.3.3 and A3.3.4), equality cases (Section A3.4.5), the half-angle substitution with its missing point (Section A3.8.3) and square roots of permutations (Section A3.5.2).` },
+The chapter uses the whole book. It leans most on the weighted filter and the class totals (Section A3.9.3), finite differences and remainders (Sections A3.3.3 and A3.3.4), equality cases (Section A3.4.1), the half-angle substitution with its missing point (Section A3.8.3) and square roots of permutations (Section A3.5.2).` },
   sections: {
     "A3.10.1": { body: String.raw`### The polynomials that cannot be seen
 
@@ -350,7 +350,7 @@ __Result.__ $g(43)-g(0)=\boxed{3^{43}-2^{43}-1}$.`
 $$\begin{aligned}P(x)&=c_0+c_1x+c_2x(x-1)\\&\qquad+\dots+c_5x(x-1)\cdots(x-4).\end{aligned}$$
 (Divide by $x$, then by $x-1$, and so on; all the divisors are monic.) Once $c_0,\dots,c_{k-1}$ are fixed, the values $P(0),\dots,P(k-1)$ are fixed, and $P(k)$ equals a fixed integer plus $k!\,c_k$.
 
-__Count.__ So $P(k)$ may be any number in a fixed residue class modulo $k!$. Since $k!$ divides $120$ for $k\le5$, there are exactly $\frac{120}{k!}$ choices in the range $0\le P(k)<120$. In all
+__Choices for each value.__ So $P(k)$ may be any number in a fixed residue class modulo $k!$. Since $k!$ divides $120$ for $k\le5$, there are exactly $\frac{120}{k!}$ choices in the range $0\le P(k)<120$. In all
 $$120\cdot120\cdot60\cdot20\cdot5\cdot1=\boxed{86400000}.$$`
     },
     "c-dim": {
@@ -396,7 +396,7 @@ __The other rule.__ Now the coefficients are $s,t,-s,-t,s,t,-s,-t$, and $P(1)=P(
 
 __When the reading changes.__ The reading of $n$ differs from that of $n-1$ exactly when $n$ is a multiple of $4$, $5$ or $6$. So $n$ is determined exactly when both $n$ and $n+1$ are multiples of at least one of $4,5,6$.
 
-__Count.__ The pattern repeats modulo $60$. The multiples up to $60$ are $4,5,6,8,10,12,15,16,18,20,24,25,28,30$ and their reflections $60-n$, with $60$. The consecutive pairs start at
+__One block of $60$.__ The pattern repeats modulo $60$. The multiples up to $60$ are $4,5,6,8,10,12,15,16,18,20,24,25,28,30$ and their reflections $60-n$, with $60$. The consecutive pairs start at
 $$4,\ 5,\ 15,\ 24,\ 35,\ 44,\ 54,\ 55.$$
 That is $8$ values of $n$ in each block of $60$. None of them is $0$ or $59$ modulo $60$, so the ends of the blocks cause no trouble. The numbers $1,2,3$ share the reading $0,0,0$ and are not determined. Up to $600$ there are $8\cdot10=\boxed{80}$.`
     },
@@ -503,7 +503,7 @@ After the cancellation the inequality is true at $x=0$ as well. Nothing in the s
 
 __The turning levels.__ A horizontal line $y=r$ meets the cubic in a double root where $P(x)-r=(x-u)^2(x-v)$. Comparing coefficients with $x^3+x^2-x+(2-r)$: $2u+v=-1$ and $u^2+2uv=-1$. So $u^2-2u(1+2u)=-1$, or $3u^2+2u-1=0$, and $u=-1$ or $u=\frac13$. The levels are $P(-1)=3$ and $P\left(\frac13\right)=\frac{49}{27}$.
 
-__Count.__ For $r$ strictly between the two levels there are three different real roots ({{ref:fig:cubic}}). For $r$ outside, the line meets the graph once, at a simple root, and the other two roots are not real.
+__How many real roots.__ For $r$ strictly between the two levels there are three different real roots ({{ref:fig:cubic}}). For $r$ outside, the line meets the graph once, at a simple root, and the other two roots are not real.
 
 __The endpoints.__ At $r=3$ the roots are $-1,-1,1$, and at $r=\frac{49}{27}$ they are $\frac13,\frac13,-\frac53$. All are real. A double root is still two real roots, so both endpoints are excluded from the answer:
 $$\boxed{r<\tfrac{49}{27}\ \text{ or }\ r>3}.$$`
@@ -605,7 +605,7 @@ The least $n$ is $\boxed8$: $x^4-8x+63=\left(x^2+4x+9\right)\left(x^2-4x+7\right
       answer: "B",
       solution: String.raw`__What divisibility means.__ $P(x)$ divides $P(Q(x))$ exactly when $Q(1),Q(2),Q(3)$ are all roots of $P$, that is, all in $\{1,2,3\}$. The quotient has degree $3$ exactly when $P(Q(x))$ has degree $6$, so $Q$ must be a quadratic.
 
-__Count.__ Each of the $27$ choices of three values gives one polynomial $Q$ of degree at most $2$. It has smaller degree when the three values are in arithmetic progression: $(1,1,1)$, $(2,2,2)$, $(3,3,3)$, $(1,2,3)$, $(3,2,1)$. That leaves $27-5=22$, choice $\boxed{\text{(B)}}$.`
+__The degree of $Q$.__ Each of the $27$ choices of three values gives one polynomial $Q$ of degree at most $2$. It has smaller degree when the three values are in arithmetic progression: $(1,1,1)$, $(2,2,2)$, $(3,3,3)$, $(1,2,3)$, $(3,2,1)$. That leaves $27-5=22$, choice $\boxed{\text{(B)}}$.`
     },
     "p-aime14": {
       kind: "practice",
@@ -623,7 +623,7 @@ With $s=\frac{5r+13}2$ and $r+s+1=\frac{7r+15}2$ this becomes $54r^2+216r-270=0$
 
 __The values.__ $r=1$ gives $s=9$ and $b=90$. $r=-5$ gives $s=-6$ and $b=30\cdot(-11)=-330$. The sum of $|b|$ is $\boxed{420}$.
 
-(If $r+4$ and $s-3$ could be the same simple root of $q$, or $r$ and $s$ the same simple root of $p$, more values of $b$ would appear, such as $390$ from $r=3$, $s=10$. The official answer does not count them.)`
+(If $r+4$ and $s-3$ could be the same simple root of $q$, or $r$ and $s$ the same simple root of $p$, more values of $b$ would appear, such as $390$ from $r=3$, $s=10$. Here $r$ and $s$ are meant as two roots of $p$, and $r+4$ and $s-3$ as two roots of $q$.)`
     },
     "p-aime23": {
       kind: "practice",
@@ -683,7 +683,7 @@ __A product.__ The relation between $p$ and $q$ is linear with factor $100$, whi
 $$\begin{aligned}&(a-100)(b-100)(c-100)\\&\qquad=p-100q+100^2\cdot300-100^3\\&\qquad=-2000000+3000000-1000000=0.\end{aligned}$$
 So the condition says exactly that at least one of the numbers is $100$.
 
-__Count.__ If $a=100$, then $b+c=200$, with $201$ solutions. The same holds for $b=100$ and $c=100$. If two of the numbers are $100$, so is the third, so the three families share exactly one triple, and any two of them share only that one. The count is $3\cdot201-3+1=\boxed{601}$.`
+__Three overlapping families.__ If $a=100$, then $b+c=200$, with $201$ solutions. The same holds for $b=100$ and $c=100$. If two of the numbers are $100$, so is the third, so the three families share exactly one triple, and any two of them share only that one. The count is $3\cdot201-3+1=\boxed{601}$.`
     },
     "c-pos": {
       kind: "checkpoint",
@@ -919,5 +919,5 @@ __Evaluate.__ For $s=5\pm\sqrt{17}$ this is $\dfrac{44\pm12\sqrt{17}}{1\pm\sqrt{
     }
   },
   review: { title: "Review Problems", items: ["r-own-weight", "r-own-clear", "r-own-shift", "r-hmmt04", "r-aime18", "r-aime97"] },
-  challenge: { title: "Challenge Problems", items: ["h-aime07", "h-pumac25", "h-hmmt16", "h-hmmt21", "h-hmmt13"] }
+  challenge: { title: "Challenge Problems", items: ["h-pumac25", "h-aime07", "h-hmmt16", "h-hmmt21", "h-hmmt13"] }
 };

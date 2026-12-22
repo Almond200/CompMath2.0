@@ -124,7 +124,7 @@ Vandermonde's identity $\sum_k\binom nk\binom n{m-k}=\binom{2n}m$ counts pairs (
 
 :::theorem signed | The signed convolution | match at the first singly selected index; the survivors have $A=B$
 For $n\ge0$ and $m\ge0$,
-$$\sum_k(-1)^k\binom nk\binom n{m-k}=\begin{cases}(-1)^{m/2}\binom n{m/2}&m\text{ even},\\0&m\text{ odd}.\end{cases}$$
+$$\begin{aligned}&\sum_k(-1)^k\binom nk\binom n{m-k}\\&\quad=\begin{cases}(-1)^{m/2}\binom n{m/2}&m\text{ even},\\0&m\text{ odd}.\end{cases}\end{aligned}$$
 In particular $\sum_k(-1)^k\binom nk^2=(-1)^{n/2}\binom n{n/2}$ for even $n$ and $0$ for odd $n$.
 :::
 
@@ -150,11 +150,11 @@ A sign makes terms cancel; to count only some of the objects, combine the unsign
 
 {{item:p-aime00}}
 
-{{item:p-aime03}}
+{{item:p-aime22}}
 
 {{item:p-weight}}
 
-{{item:p-aime22}}`
+{{item:p-aime03}}`
     },
     "C3.3.4": {
       body: String.raw`### The cycle lemma
@@ -575,8 +575,8 @@ $$2E[L]=\boxed{\frac{2^{100}}{\binom{100}{50}}-1}.$$`
       kind: "practice",
       title: "Making change",
       answer: "275",
-      problem: String.raw`A ticket costs $\$5$. Twelve people stand in line: eight hold only a $\$5$ bill and four hold only a $\$10$ bill. The seller starts with no money. In how many of the $\binom{12}4$ orders (by type of bill) can the seller always give change?`,
-      solution: String.raw`A $\$5$ customer is a step $+1$ (one more bill to give as change) and a $\$10$ customer a step $-1$. Change is always possible exactly when every partial sum is at least $0$. By {{ref:ballot}}, part 2, with $a=8$ and $b=4$, the count is $\frac{8-4+1}9\binom{12}4=\frac59\cdot495=\boxed{275}$.`
+      problem: String.raw`A ticket costs 5 dollars. Twelve people stand in line: eight hold only a five-dollar bill and four hold only a ten-dollar bill. The seller starts with no money. In how many of the $\binom{12}4$ orders (by type of bill) can the seller always give change?`,
+      solution: String.raw`A customer with a five is a step $+1$ (one more bill to give as change) and a customer with a ten a step $-1$. Change is always possible exactly when every partial sum is at least $0$. By {{ref:ballot}}, part 2, with $a=8$ and $b=4$, the count is $\frac{8-4+1}9\binom{12}4=\frac59\cdot495=\boxed{275}$.`
     },
     "p-cyc": {
       kind: "practice",
@@ -593,7 +593,7 @@ $$2E[L]=\boxed{\frac{2^{100}}{\binom{100}{50}}-1}.$$`
       solution: String.raw`__The walk.__ Measure the audience from $90$: a walk of $100$ steps $+1$ and $100$ steps $-1$ from $0$ to $0$ whose highest point is exactly $10$. The audience can never become negative: a walk that reached $10$ and also $-91$ would need at least $202$ steps.
 
 __Reflection.__ Reflecting the part after the first visit to $10$, the walks that reach $10$ correspond to the walks from $0$ to $20$, so there are $\binom{200}{110}=\binom{200}{90}$ of them; similarly $\binom{200}{89}$ walks reach $11$. The count is
-$$\binom{200}{90}-\binom{200}{89}=\binom{200}{90}\left(1-\frac{90}{111}\right)=\frac7{37}\binom{200}{90}.$$
+$$\begin{aligned}\binom{200}{90}-\binom{200}{89}&=\binom{200}{90}\left(1-\frac{90}{111}\right)\\&=\frac7{37}\binom{200}{90}.\end{aligned}$$
 
 __The power of two.__ The factor $\frac7{37}$ is odd over odd, so $m$ is the exponent of $2$ in $\binom{200}{90}$, the number of carries when $90=1011010_2$ and $110=1101110_2$ are added in base $2$. That number is $s(90)+s(110)-s(200)=4+5-3=\boxed6$, where $s$ is the sum of the binary digits.`
     },
@@ -696,7 +696,11 @@ __Decreasing then increasing.__ By the same argument with the smallest entry, an
       answer: "175",
       problem: String.raw`How many pairs ($P$, $Q$) are there with $P$ an east-north path from $(0,1)$ to $(3,4)$ and $Q$ an east-north path from $(1,0)$ to $(4,3)$, such that $P$ and $Q$ share no point?`,
       solution: String.raw`A path from $(1,0)$ to $(3,4)$ runs from the bottom edge of the strip $0\le y\le4$ to the top edge, and a path from $(0,1)$ to $(4,3)$ starts to its left and ends to its right, so they meet and {{ref:planar}} applies. The four counts are $e=\binom63=20$ for the straight pairs and $\binom62=15$ for each crossed path (each makes $4$ steps one way and $2$ the other):
-$$20\cdot20-15\cdot15=\boxed{175}.$$`
+$$20\cdot20-15\cdot15=\boxed{175}.$$
+
+{{ref:fig:rlgv}} shows one of these pairs.
+
+{{fig:rlgv}}`
     },
     "h-circ": {
       kind: "practice",
@@ -748,5 +752,5 @@ __Together.__ $42^2-1=41\cdot43=1763$, and the residue that is $2$ modulo $41$ a
     }
   },
   review: { title: "Review Problems", items: ["r-vdm", "r-pairs", "r-prime", "r-hmmt23", "r-smt12", "r-lehigh", "r-rlgv"] },
-  challenge: { title: "Challenge Problems", items: ["h-circ", "h-quiz", "h-hmmt21", "h-bmt22"] }
+  challenge: { title: "Challenge Problems", items: ["h-circ", "h-quiz", "h-bmt22", "h-hmmt21"] }
 };

@@ -125,9 +125,9 @@ A double sum over pairs $(a,b)$ can be grouped by the value of $ab$. The pairs w
 
 ### Practice
 
-{{item:p-hmmt08}}
+{{item:p-pumac11}}
 
-{{item:p-pumac11}}` },
+{{item:p-hmmt08}}` },
     "A3.7.4": { body: String.raw`### Shift and subtract
 
 For $r\ne1$, let $T_n=\sum_{k=0}^nk\,r^k$. Multiplying by $r$ shifts every term one place, and subtracting leaves a geometric sum plus one leftover term:
@@ -213,9 +213,9 @@ As $n$ grows, the partial products decrease to $\frac12$, and the error is exact
 
 {{item:p-lehigh07}}
 
-{{item:p-ahsme71}}
-
 {{item:p-duke22}}
+
+{{item:p-ahsme71}}
 
 {{item:p-hmmt01}}
 
@@ -585,7 +585,7 @@ The fractions are a harmonic series, so the ant would reach the end of any strip
       kind: "practice",
       slug: "2022-duke-math-meet-individual-3",
       answer: "1",
-      solution: String.raw`Let $x=2022$. Multiply the numerator by $x-1$: the product collapses as in the previous problem, to $x^{2^{2023}}-1$, since the exponents in the numerator run $2^0,2^1,\ldots,2^{2022}$. The denominator is a geometric sum, equal to $\dfrac{x^{2^{2023}}-1}{x-1}$. So the numerator and denominator are equal, and the value is $\boxed1$.`
+      solution: String.raw`Let $x=2022$. Multiply the numerator by $x-1$: each factor squares the power, $(x-1)(x+1)=x^2-1$ and so on, and the product collapses to $x^{2^{2023}}-1$, since the exponents in the numerator run $2^0,2^1,\ldots,2^{2022}$. The denominator is a geometric sum, equal to $\dfrac{x^{2^{2023}}-1}{x-1}$. So the numerator and denominator are equal, and the value is $\boxed1$.`
     },
     "p-hmmt01": {
       kind: "practice",
@@ -598,7 +598,7 @@ The fractions are a harmonic series, so the ant would reach the end of any strip
       kind: "practice",
       slug: "2026-amc-12a-23",
       answer: "D",
-      solution: String.raw`__The product.__ As in the previous problem, the product equals $\dfrac1{1-x}$, since $0<x<1$.
+      solution: String.raw`__The product.__ As in {{ref:p-hmmt01}}, the product equals $\dfrac1{1-x}$, since $0<x<1$.
 
 __Clear the denominator.__ We need $ax^2+bx+c$ with $(1-x)(ax^2+bx+c)=1$. Expanding and replacing $x^3$ by $1-x^2$:
 $$\begin{aligned}&(1-x)(ax^2+bx+c)\\&\quad=c+(b-c)x+(a-b)x^2-a(1-x^2)\\&\quad=(c-a)+(b-c)x+(2a-b)x^2.\end{aligned}$$

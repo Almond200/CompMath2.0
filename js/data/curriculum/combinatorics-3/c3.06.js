@@ -15,7 +15,7 @@ Grouping exponents by their class needs only multiplication and addition, so it 
 
 - Generating functions, their products and stars and bars (C2.8.1, C2.8.2); closed forms by partial fractions (C2.8.3, A2.14.4).
 - Partitions as Ferrers diagrams (C2.8.4); stars and bars with caps (C2.7.1).
-- Geometric series (A2.10).
+- Geometric series (A1.9).
 - Complex numbers and roots of unity (A2.20) and binomial coefficients modulo a prime (N2.5.6), for Section C3.6.4.
 - Marked counts (C3.2.1) and partitions in a rectangle (C3.4.2).`
   },
@@ -102,9 +102,9 @@ Partial fractions divide by differences of roots, and the coefficients $\frac c{
 
 {{item:p-lehigh22}}
 
-{{item:p-bmt18}}
+{{item:p-pumac19}}
 
-{{item:p-pumac19}}`
+{{item:p-bmt18}}`
     },
     "C3.6.3": {
       body: String.raw`### Partition products
@@ -206,19 +206,19 @@ The two markers of Section 1 and the filter work together: a derivative weights 
 
 ### Practice
 
-{{item:p-ahsme89}}
-
-{{item:p-bmt19}}
-
 {{item:p-pumac23}}
-
-{{item:p-umd21}}
-
-{{item:p-aime07}}
 
 {{item:p-pumac18}}
 
-{{item:p-mmaths}}`
+{{item:p-mmaths}}
+
+{{item:p-umd21}}
+
+{{item:p-bmt19}}
+
+{{item:p-ahsme89}}
+
+{{item:p-aime07}}`
     },
     "C3.6.5": {
       body: String.raw`__Optional.__ This section is a second pass; nothing later in the book depends on it.
@@ -424,7 +424,7 @@ __The value.__ The sum in the problem is $\sum a_{m,n}(3x)^m3^{-n}=A\bigl(3x,\tf
       problem: String.raw`How many partitions of $8$ have no part appearing three or more times?`,
       solution: String.raw`__The other family.__ By {{ref:glaisher}} with $d=3$, they are as many as the partitions of $8$ with no part divisible by $3$, which are easier to list: the parts come from $\{1,2,4,5,7,8\}$.
 
-__The count.__ By the parts above $2$: $8$; $7+1$; $5$ with a partition of $3$ into $1$'s and $2$'s ($2$ ways); $4+4$; $4$ with a partition of $4$ into $1$'s and $2$'s ($3$ ways); and partitions of $8$ into $1$'s and $2$'s ($5$ ways). The total is $1+1+2+1+3+5=\boxed{13}$.
+__List them.__ By the parts above $2$: $8$; $7+1$; $5$ with a partition of $3$ into $1$'s and $2$'s ($2$ ways); $4+4$; $4$ with a partition of $4$ into $1$'s and $2$'s ($3$ ways); and partitions of $8$ into $1$'s and $2$'s ($5$ ways). The total is $1+1+2+1+3+5=\boxed{13}$.
 
 __The bijection.__ For example $2+2+2+1+1$ (the part $2$ three times, $3=10_3$; the part $1$ twice, $2=2_3$) becomes $6+1+1$: the three $2$'s merge into one $6$.`
     },
@@ -449,7 +449,7 @@ __The values.__ Write $t=p+2q+4r$. The seven triples with $p+q+r=3$ and entries 
       title: "Partitions in a box",
       answer: "18",
       problem: String.raw`How many partitions of $12$ have at most $4$ parts, each at most $6$? What is the total number of partitions, of any size, with at most $4$ parts each at most $6$?`,
-      solution: String.raw`__The count.__ By the largest part: with largest part $6$, the rest is a partition of $6$ into at most $3$ parts, $7$ ways; with $5$, a partition of $7$ into at most $3$ parts each at most $5$, $6$ ways ($5{+}2$, $5{+}1{+}1$, $4{+}3$, $4{+}2{+}1$, $3{+}3{+}1$, $3{+}2{+}2$); with $4$, a partition of $8$ into at most $3$ parts each at most $4$, $4$ ways; with $3$, only $3+3+3$. The total is $7+6+4+1=\boxed{18}$.
+      solution: String.raw`__By the largest part.__ With largest part $6$, the rest is a partition of $6$ into at most $3$ parts, $7$ ways; with $5$, a partition of $7$ into at most $3$ parts each at most $5$, $6$ ways ($5{+}2$, $5{+}1{+}1$, $4{+}3$, $4{+}2{+}1$, $3{+}3{+}1$, $3{+}2{+}2$); with $4$, a partition of $8$ into at most $3$ parts each at most $4$, $4$ ways; with $3$, only $3+3+3$. The total is $7+6+4+1=\boxed{18}$.
 
 __All sizes.__ By {{ref:gauss}} at $q=1$ (each factor $\frac{1-q^{6+i}}{1-q^i}$ tends to $\frac{6+i}i$), the total is $\binom{10}4=210$, the number of lattice paths across the box. The coefficient $18$ is the middle one, since the box has area $24$ and the coefficients are symmetric.`
     },
@@ -477,7 +477,7 @@ All terms are positive, so the rearrangement is justified. The sum is $\boxed{\f
 
 __The values.__ $F(1)=2^{10}$. For $j=1,\dots,4$, $\omega^j$ is again a primitive fifth root of unity, so as $k$ runs over $1,\dots,10$ the powers $\omega^{jk}$ run twice over all fifth roots of unity. Since $x^5-1=\prod_r(x-\omega^r)$, putting $x=-1$ gives $\prod_r(1+\omega^r)=2$. So $F(\omega^j)=2^2=4$.
 
-__The count.__ $S_0=\frac{1024+4\cdot4}5=\boxed{208}$.`
+So $S_0=\frac{1024+4\cdot4}5=\boxed{208}$.`
     },
     "c-div": {
       kind: "checkpoint",
@@ -493,7 +493,7 @@ __The count.__ $S_0=\frac{1024+4\cdot4}5=\boxed{208}$.`
 $$(1+x)^{503}\equiv1+x.$$
 Each block of $503$ factors can be replaced by one factor: the exponent drops by $502$. Since $10000=19\cdot502+462$, we get $(1+x)^{10000}\equiv(1+x)^{462}$.
 
-__The count.__ This has degree $462<502$, so it is its own remainder: $S_r\equiv\binom{462}r$ for $r\le462$ and $S_r\equiv0$ for $463\le r\le501$. Each $\binom{462}r$ is a product of numbers below $503$ divided by others, so it is not divisible by $503$. The multiples of $503$ are the $\boxed{39}$ values $S_{463},\dots,S_{501}$. Every step multiplied; nothing was cancelled.`
+__Read the coefficients.__ This has degree $462<502$, so it is its own remainder: $S_r\equiv\binom{462}r$ for $r\le462$ and $S_r\equiv0$ for $463\le r\le501$. Each $\binom{462}r$ is a product of numbers below $503$ divided by others, so it is not divisible by $503$. The multiples of $503$ are the $\boxed{39}$ values $S_{463},\dots,S_{501}$. Every step multiplied; nothing was cancelled.`
     },
     "c-cancel": {
       kind: "checkpoint",
@@ -656,7 +656,7 @@ __Modulo 2017.__ By {{ref:frob}}, $(x^2-3x+1)^{2017}\equiv x^{4034}-3x^{2017}+1$
 
 __The values.__ At $x=1$, $[y^7](1+y)^{14}=\binom{14}7=3432$. For $j\ne0$, the residues $jk$ run twice over all classes, and $\prod_{r=0}^6(1+y\omega^r)=1+y^7$ (put $x=-1/y$ in $x^7-1=\prod(x-\omega^r)$ and multiply by $-y^7$). So $F(\omega^j,y)=(1+y^7)^2$, with $[y^7]=2$.
 
-__The count.__ $\frac{3432+6\cdot2}7=\frac{3444}7=\boxed{492}$. The same computation for any odd prime $p$ gives $\frac1p\bigl(\binom{2p}p+2(p-1)\bigr)$.`
+So the number is $\frac{3432+6\cdot2}7=\frac{3444}7=\boxed{492}$. The same computation for any odd prime $p$ gives $\frac1p\bigl(\binom{2p}p+2(p-1)\bigr)$.`
     },
     "h-hmmt14": {
       kind: "practice",
@@ -678,5 +678,5 @@ __The minimum.__ The exponents $0,73,\dots,1971$ (there are $28$) carry $S_0\ge2
     }
   },
   review: { title: "Review Problems", items: ["r-sub7", "r-filter3", "r-lucas3", "r-parts3", "r-pumac23", "r-cmimc18"] },
-  challenge: { title: "Challenge Problems", items: ["h-subsets7", "h-hmmt14", "h-pumac15"] }
+  challenge: { title: "Challenge Problems", items: ["h-subsets7", "h-pumac15", "h-hmmt14"] }
 };
