@@ -4315,6 +4315,7 @@ window.MATH_CURRICULUM_SHELF = {
  "written": [
   "algebra-1/A1.1",
   "algebra-1/A1.2",
+  "algebra-1/A1.3",
   "algebra-2/A2.1",
   "algebra-2/A2.2",
   "algebra-2/A2.3",
