@@ -11,7 +11,7 @@
 
 ## Current state (updated 2026-12-22)
 
-**Algebra I is being written (Claude, from 2026-12-22; owner's request: Algebra I after Geometry I).** Written and checked in preview: A1.1 to A1.3 ([batch plan](curriculum/batches/B29-algebra-i.md), with the working method and a status line for each chapter; packets in `curriculum/packets/`). *Next:* A1.4 *Exponents, Roots and Exact Arithmetic*, then the rest of the book in order, its front and back matter and Review, and a read-through of the whole book. Then stop: N1 and C1 wait for the owner.
+**Algebra I is being written (Claude, from 2026-12-22; owner's request: Algebra I after Geometry I).** Written and checked in preview: A1.1 to A1.4 ([batch plan](curriculum/batches/B29-algebra-i.md), with the working method and a status line for each chapter; packets in `curriculum/packets/`). *Next:* A1.5 *Quadratic Equations*, then the rest of the book in order, its front and back matter and Review, and a read-through of the whole book. Then stop: N1 and C1 wait for the owner.
 
 **Geometry I is complete in preview (Claude, 2026-12-22).** G1.1 to G1.9, front and back matter and the Review are written and checked ([batch plan](curriculum/batches/B28-geometry-i.md)), and the whole book was read through ([findings](curriculum/reviews/G1-review.md)).
 
