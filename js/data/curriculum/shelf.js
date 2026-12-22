@@ -4346,6 +4346,7 @@ window.MATH_CURRICULUM_SHELF = {
   "algebra-3/A3.10",
   "geometry-1/G1.1",
   "geometry-1/G1.2",
+  "geometry-1/G1.3",
   "geometry-2/G2.1",
   "geometry-2/G2.2",
   "geometry-2/G2.3",
