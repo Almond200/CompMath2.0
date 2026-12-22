@@ -9,7 +9,14 @@ window.MATH_CURRICULUM["combinatorics-3/C3.8"] = {
 
 {{item:c-open}}
 
-A group of players with too few slots between them blocks a schedule even when every player alone is fine. Section 2 proves that such a group is the only obstruction. Section 1 counts walks by their first return, Section 3 codes trees by sequences, Section 4 counts colorings and proves two extremal theorems, Section 5 turns a sum of differences into cuts, and Section 6 decides which score lists a round robin can produce.`
+A group of players with too few slots between them blocks a schedule even when every player alone is fine. Section 2 proves that such a group is the only obstruction. Section 1 counts walks by their first return, Section 3 codes trees by sequences, Section 4 counts colorings and proves two extremal theorems, Section 5 turns a sum of differences into cuts, and Section 6 decides which score lists a round robin can produce.
+
+### What you need
+
+- Graphs, degrees, trees and coloring (C2.11.1, C2.11.3, C2.11.4); planar graphs (C2.11.5).
+- Walks and the adjacency matrix (C2.11.6); round robins (C2.11.8).
+- Pigeonhole, and bounds met by a construction (C2.4).
+- Forbidden cells on a board (C3.2.4), selections on a circle (C3.4.4) and closed walks on a ring (C3.5.4).`
   },
   sections: {
     "C3.8.1": {
@@ -251,7 +258,7 @@ Directly: the walk stays on one side, and after its first step and before its la
       problem: String.raw`A walk moves along the edges of a tetrahedron, starting at vertex $v$. How many walks of length $5$ return to $v$ for the first time at step $5$?`,
       solution: String.raw`__By the theorem.__ The closed walks number $r_n=\frac{3^n+3(-1)^n}4$ (C3.5.4): $r_0,\dots,r_5=1,0,3,6,21,60$. Then $f_1=0$, $f_2=3$, $f_3=6$, $f_4=21-3\cdot3=12$, and $f_5=60-3\cdot6-6\cdot3-12\cdot0=\boxed{24}$.
 
-__Directly.__ After leaving $v$ the walk moves among the other three vertices for $4$ steps without repeating a vertex in consecutive steps and then returns: $3\cdot2\cdot2\cdot2=24$.`
+__Directly.__ At times $1,2,3,4$ the walk is at one of the other three vertices, never at the same one twice in a row, and at time $5$ it returns to $v$: $3\cdot2\cdot2\cdot2=24$.`
     },
     "p-tworet": {
       kind: "practice",
@@ -461,9 +468,7 @@ __Construction.__ The two ends must carry the middle labels: $3,5,1,6,2,4$ gives
       title: "Score lists for five players",
       answer: "9",
       problem: String.raw`Is $(0,0,3,3)$ the score list of a round robin of $4$ players? Is $(1,1,2,2)$? How many score lists (sorted) are possible for $5$ players?`,
-      solution: String.raw`__Four players.__ $(0,0,3,3)$ fails Landau's condition at $k=2$: the two weakest players have $0$ wins between them, but they played each other. $(1,1,2,2)$ passes ($1\ge0$, $2\ge1$, $4\ge3$, $6=6$), and a directed $4$-cycle $a\to b\to c\to d\to a$ with the diagonals $a\to c$ and $b\to d$ realizes it.
-
-__Four players.__ The same check lists all four of them: $(0,1,2,3)$, $(0,2,2,2)$, $(1,1,1,3)$, $(1,1,2,2)$.
+      solution: String.raw`__Four players.__ $(0,0,3,3)$ fails Landau's condition at $k=2$: the two weakest players have $0$ wins between them, but they played each other. $(1,1,2,2)$ passes ($1\ge0$, $2\ge1$, $4\ge3$, $6=6$), and a directed $4$-cycle $a\to b\to c\to d\to a$ with the diagonals $a\to c$ and $b\to d$ realizes it. The same check finds all four score lists for four players: $(0,1,2,3)$, $(0,2,2,2)$, $(1,1,1,3)$, $(1,1,2,2)$.
 
 __Five players.__ By {{ref:landau}}, the list $s_1\le\cdots\le s_5$ adds up to $10$, its partial sums are at least $0,1,3,6$, and $s_5\le4$ (the other four won at least $6$). Split by $s_1$.
 

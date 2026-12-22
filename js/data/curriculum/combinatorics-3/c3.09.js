@@ -9,7 +9,15 @@ window.MATH_CURRICULUM["combinatorics-3/C3.9"] = {
 
 {{item:c-open}}
 
-Section 1 turns every report into a likelihood by counting the histories that produce it. Section 2 studies draws without replacement through the ratio of neighbouring probabilities. Section 3 finds the distribution of the $k$th smallest of a random sample, Section 4 measures continuous choices that are not uniform, and Section 5 conditions a random process on a partial record.`
+Section 1 turns every report into a likelihood by counting the histories that produce it. Section 2 studies draws without replacement through the ratio of neighbouring probabilities. Section 3 finds the distribution of the $k$th smallest of a random sample, Section 4 measures continuous choices that are not uniform, and Section 5 conditions a random process on a partial record.
+
+### What you need
+
+- Total probability and Bayes' theorem (C2.9.1); the binomial and hypergeometric distributions (C2.9.2); equally likely outcomes (C2.9.3).
+- Probability as length and area (C2.9.4); waiting for a first success (C2.9.6).
+- Stars and bars (C1.3.3).
+- Rotation classes and their sizes (C3.7.1).
+- A little integration (powers and $\int\frac{dx}x=\ln x$), in Section C3.9.4.`
   },
   sections: {
     "C3.9.1": {
@@ -101,7 +109,7 @@ For $1\le k\le j\le n$ and $k\le m\le n-j+k$,
 $$P(x_k=m)=\frac{\binom{m-1}{k-1}\binom{n-m}{j-k}}{\binom nj},\qquad E[x_k]=\frac{k(n+1)}{j+1}.$$
 :::
 
-__Proof.__ For the distribution, $x_k=m$ means that $k-1$ of the chosen numbers lie below $m$ and $j-k$ above it. For the expectation, record the __gaps__ $g_0=x_1-1$, $g_i=x_{i+1}-x_i-1$ and $g_j=n-x_j$: they are $j+1$ nonnegative integers with sum $n-j$, and each such list comes from exactly one subset (C3.4.1). Permuting the gaps permutes these lists, so every $g_i$ has the same distribution and $E[g_i]=\frac{n-j}{j+1}$. Then $x_k=k+g_0+\cdots+g_{k-1}$ has mean $k+\frac{k(n-j)}{j+1}=\frac{k(n+1)}{j+1}$.
+__Proof.__ For the distribution, $x_k=m$ means that $k-1$ of the chosen numbers lie below $m$ and $j-k$ above it. For the expectation, record the __gaps__ $g_0=x_1-1$, $g_i=x_{i+1}-x_i-1$ and $g_j=n-x_j$: they are $j+1$ nonnegative integers with sum $n-j$, and each such list comes from exactly one subset (stars and bars, C1.3.3). Permuting the gaps permutes these lists, so every $g_i$ has the same distribution and $E[g_i]=\frac{n-j}{j+1}$. Then $x_k=k+g_0+\cdots+g_{k-1}$ has mean $k+\frac{k(n-j)}{j+1}=\frac{k(n+1)}{j+1}$.
 
 For $j$ independent uniform numbers in $[0,1]$, the same gap argument gives $E[x_k]=\frac k{j+1}$: the $j$ points and the $j+1$ gaps between $0$, the points and $1$ play the same roles. Ranks carry the same symmetry: when $r$ samples are mixed, every assignment of the ranks is equally likely.
 
@@ -303,7 +311,7 @@ __The solutions.__ Then $5\mid R-4$: $R=4+5k$ and $B=2+3k$. The condition $B\ge7
       kind: "checkpoint",
       answer: "14",
       q: String.raw`In {{ref:e-aime26}}, drop the condition "at least $7$ marbles of each color" but keep $n\ge7$. What is the least $n$ for which the probabilities of exactly $4$ and exactly $5$ red are equal and positive?`,
-      solution: String.raw`The equation still gives $R=4+5k$, $B=2+3k$, but now $k=0$ and $k=1$ need checking. For $k=0$ there are only $6$ marbles, fewer than $7$. For $k=1$, $R=9$ and $B=5$: both probabilities need at least $3$ blue, which holds, so both are positive and equal. The least is $n=\boxed{14}$.`
+      solution: String.raw`The equation still gives $R=4+5k$, $B=2+3k$, but now $k=0$ and $k=1$ need checking. For $k=0$ there are only $6$ marbles, fewer than $7$. For $k=1$, $R=9$ and $B=5$: exactly $4$ red needs $3$ blue and exactly $5$ red needs $2$, and both are available, so both probabilities are positive and equal. The least is $n=\boxed{14}$.`
     },
     "e-pond": {
       kind: "example",
@@ -536,7 +544,7 @@ __Compare $HT$.__ After a head, a tail completes $HT$ and a head keeps the progr
       title: "Waiting for HTH",
       answer: "10",
       problem: String.raw`What is the expected number of flips of a fair coin until $HTH$ appears?`,
-      solution: String.raw`Track the longest end of the flips that starts $HTH$. From nothing: $e_0=1+\frac12e_1+\frac12e_0$. After $H$: a head keeps $H$, a tail gives $HT$: $e_1=1+\frac12e_1+\frac12e_2$. After $HT$: a head finishes, a tail loses everything: $e_2=1+\frac12e_0$. Then $e_0=2+e_1$, $e_1=2+e_2=3+\frac12e_0$, so $e_0=5+\frac12e_0$ and $e_0=\boxed{10}$.`
+      solution: String.raw`Track the longest final stretch of the flips that is a beginning of $HTH$. From nothing: $e_0=1+\frac12e_1+\frac12e_0$. After $H$: a head keeps $H$, a tail gives $HT$: $e_1=1+\frac12e_1+\frac12e_2$. After $HT$: a head finishes, a tail loses everything: $e_2=1+\frac12e_0$. Then $e_0=2+e_1$, $e_1=2+e_2=3+\frac12e_0$, so $e_0=5+\frac12e_0$ and $e_0=\boxed{10}$.`
     },
     "r-smt": {
       kind: "practice",

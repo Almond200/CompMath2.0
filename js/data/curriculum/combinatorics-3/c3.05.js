@@ -9,7 +9,14 @@ window.MATH_CURRICULUM["combinatorics-3/C3.5"] = {
 
 {{item:c-open}}
 
-A merger that is harmless for open words can destroy information that a ring needs. Section 1 states exactly when a merger is allowed, Section 2 builds recurrences by a canonical cut, Section 3 counts rings, and Section 4 measures what a symmetric merger loses. Section 5 carries two statistics at once, Section 6 (optional) carries a digit, and Section 7 counts occurrences of a pattern that may overlap itself.`
+A merger that is harmless for open words can destroy information that a ring needs. Section 1 states exactly when a merger is allowed, Section 2 builds recurrences by a canonical cut, Section 3 counts rings, and Section 4 measures what a symmetric merger loses. Section 5 carries two statistics at once, Section 6 (optional) carries a digit, and Section 7 counts occurrences of a pattern that may overlap itself.
+
+### What you need
+
+- Recurrences for tilings and colorings, and counting point by point (C2.5.1 to C2.5.3).
+- States, merged states and forbidden words (C2.6.1 to C2.6.3); transfer matrices (C2.6.6).
+- Matrix powers (A2.21.5) and solving linear recurrences (A2.10).
+- What a partial filling remembers (C3.1.2).`
   },
   sections: {
     "C3.5.1": {
@@ -186,7 +193,7 @@ Let $P$ have length $\ell$. For a word $w$, let the state after reading $w$ be t
 2. the power of $x$ on the history of $w$ is the number of occurrences of $P$ in $w$, overlaps included.
 :::
 
-__Proof.__ 1. Any occurrence of a prefix of $P$ ending at the new letter is the longest suffix-prefix before it, extended by the letter, or a shorter one; the shorter ones are suffixes of the longer, so they are determined by the state too. 2. Each occurrence ends at a unique position, and an occurrence ends at a position exactly when the state before it is $P$ minus its last letter, or a border that can be completed; the reset to the longest border keeps every shorter suffix that could begin the next occurrence, so overlapping occurrences are not lost, and none is counted twice because each is marked at its last letter.
+__Proof.__ 1. Let $s$ be the state after $w$ and $c$ the next letter. A nonempty suffix of $wc$ that is a prefix of $P$ has the form $uc$, where $u$ is a suffix of $w$ and a proper prefix of $P$. Every such $u$ is a suffix of $s$: before a match $s$ is the longest of them, and after a match the longest proper prefix of $P$ that ends $w$ is the longest proper border, which is $s$. So the longest suffix of $wc$ that begins $P$ is found from $s$ and $c$ alone. 2. An occurrence of $P$ ends at the new letter exactly when that longest suffix is $P$ itself, which the state detects and marks with $x$. Resetting to the longest border loses no suffix that could begin a later occurrence, by part 1, so overlapping occurrences are all found, and each is marked once, at its last letter.
 
 A __borderless__ pattern such as $HHT$ cannot overlap itself: after a match the state returns to the empty word. A __self-overlapping__ pattern such as $HTH$ keeps its border $H$ after a match, so the next $TH$ completes another occurrence.
 
@@ -317,9 +324,9 @@ __Count.__ The numbers up to $2014<2^{11}$ with no two consecutive $1$'s in at m
       kind: "example",
       slug: "2016-aime-ii-12",
       answer: "732",
-      solution: String.raw`__The ring.__ The six sections form a cycle ({{ref:fig:ring6}}), and a coloring is a rooted cyclic word in $4$ colors with no two neighbours equal. The state is the color; the matrix has $0$ on the diagonal and $1$ elsewhere, which is the case $a=0$, $b=1$ of {{ref:modes}} with $k=4$ interchangeable states.
+      solution: String.raw`__The ring.__ The six sections form a cycle ({{ref:fig:ring6}}), and a coloring is a rooted cyclic word in $4$ colors with no two neighbours equal. With the color as the state, the matrix has $0$ on the diagonal and $1$ elsewhere, and the count is its trace of the sixth power: each coloring is one closed history, started at its own first color.
 
-__The trace.__ By the trace rule and {{ref:modes}}, the count is $(0+3)^6+3(0-1)^6=729+3=\boxed{732}$. Each coloring has one consistent starting state, its own first color, so the trace needs no correction.`
+__The trace by merging.__ Fix the color of section $1$; the other colors play the same part, so record only whether the current section has the same color as section $1$ ($S$) or not ($D$). From $S$ the next section goes to $D$ in $3$ ways; from $D$ it goes to $S$ in $1$ way and stays in $D$ in $2$. Starting from $(S,D)=(1,0)$, the weights after $1,\dots,6$ steps are $(0,3)$, $(3,6)$, $(6,21)$, $(21,60)$, $(60,183)$, $(183,546)$. A ring returns to $S$ at step $6$: $183$ colorings for each of the $4$ first colors, $4\cdot183=\boxed{732}$. Section C3.5.4 gives the closed form $3^6+3(-1)^6$ for this trace.`
     },
     "e-runs": {
       kind: "example",
@@ -343,7 +350,7 @@ __Check.__ A nonconstant word is cut by its runs into pairs of letters: choose a
       title: "Seven beads, three colors",
       answer: "126",
       problem: String.raw`Seven beads in a fixed ring (the positions are labeled) are colored with $3$ colors so that no two neighbours share a color. In how many ways can this be done?`,
-      solution: String.raw`By {{ref:modes}} with $k=3$, $a=0$, $b=1$: $2^7+2(-1)^7=128-2=\boxed{126}$.`
+      solution: String.raw`As in {{ref:e-aime16}}, fix the first color and record whether the current bead matches it ($S$) or not ($D$): from $S$ the next bead goes to $D$ in $2$ ways, from $D$ to $S$ in $1$ way or to $D$ in $1$. From $(1,0)$ the weights at $S$ after $1,\dots,7$ steps are $0,2,2,6,10,22,42$, so there are $42$ rings for each first color and $3\cdot42=\boxed{126}$ in all.`
     },
     "p-lucas": {
       kind: "practice",

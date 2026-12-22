@@ -11,7 +11,14 @@ window.MATH_CURRICULUM["combinatorics-3/C3.4"] = {
 
 {{item:c-open}}
 
-The two subtractions in {{ref:e-open}} were enough only because no ten-step walk can reach both walls. Section 3 finds the terms that a longer walk needs. Before that, Section 1 groups caps of the same size, and Section 2 draws partitions as paths in a rectangle. Sections 4 and 5 count selections on a circle and selections with a prescribed sum, and Section 6 counts balls in boxes that are only partly identical.`
+The two subtractions in {{ref:e-open}} were enough only because no ten-step walk can reach both walls. Section 3 finds the terms that a longer walk needs. Before that, Section 1 groups caps of the same size, and Section 2 draws partitions as paths in a rectangle. Sections 4 and 5 count selections on a circle and selections with a prescribed sum, and Section 6 counts balls in boxes that are only partly identical.
+
+### What you need
+
+- Stars and bars with caps (C2.7.1) and inclusion–exclusion (C2.2.3).
+- Lattice paths and the reflection principle (C2.7.2).
+- Partitions and Ferrers diagrams (C2.8.4); set partitions and the four occupancy models (C2.7.7).
+- Marked counts (C3.2.1), signed convolutions (C3.3.3) and switching tails (C3.3.5).`
   },
   sections: {
     "C3.4.1": {

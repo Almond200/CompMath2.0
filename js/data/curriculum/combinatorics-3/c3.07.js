@@ -9,7 +9,15 @@ window.MATH_CURRICULUM["combinatorics-3/C3.7"] = {
 
 {{item:c-open}}
 
-Dividing by the number of rotations fails because a periodic word has fewer distinct rotations; it is counted fewer times, and the division undercounts its class. Section 1 measures the size of each class, Section 2 proves Burnside's lemma by counting fixed pairs, Section 3 adds reflections, Section 4 classifies the rotations of grids and of the cube, and Section 5 counts colorings with adjacency restrictions by rebuilding the restriction on the classes that a symmetry forces equal.`
+Dividing by the number of rotations fails because a periodic word has fewer distinct rotations; it is counted fewer times, and the division undercounts its class. Section 1 measures the size of each class, Section 2 proves Burnside's lemma by counting fixed pairs, Section 3 adds reflections, Section 4 classifies the rotations of grids and of the cube, and Section 5 counts colorings with adjacency restrictions by rebuilding the restriction on the classes that a symmetry forces equal.
+
+### What you need
+
+- Division by a symmetry when the classes have equal size, and the statement of Burnside's lemma (C2.3.4).
+- The cycles of a permutation (C2.3.6).
+- The greatest common divisor and Euler's function (C2.2.5).
+- Stars and bars for multisets (C1.3.3).
+- Proper colorings of a ring (C3.5.4), for Section C3.7.5.`
   },
   sections: {
     "C3.7.1": {
@@ -404,7 +412,7 @@ __The count.__ $\frac{66+0+6+6+6+0}6=\frac{84}6=\boxed{14}$.`
 
 __Labeled colorings.__ Faces with an even number of minus signs are adjacent only to faces with an odd number, and each odd face is adjacent to the three even faces other than its opposite. Color the even faces first. If they use one color ($3$ ways), each odd face has $2$ choices: $48$. If they use two colors, an odd face has $2$ choices when the three even faces it touches share a color and $1$ otherwise: the $24$ even colorings split $3+1$ give $2$ each and the $18$ split $2+2$ give $1$, so $66$. If they use three colors, some odd face touches all three: $0$. In all $114$.
 
-__Fixed counts.__ By {{ref:quotient}}: a quarter turn's two $4$-cycles each contain adjacent faces, so it fixes $0$. A face half turn has four $2$-cycles forming a $4$-cycle in the quotient: $2^4+2=18$. A vertex turn fixes two faces and has two $3$-cycles; the quotient is a path of four: $3\cdot2^3=24$. An edge half turn swaps two adjacent faces: $0$.
+__Fixed counts.__ The rotations are named as for the cube, whose vertices the faces stand for. By {{ref:quotient}}: a quarter turn's two $4$-cycles each contain adjacent faces, so it fixes $0$. A face half turn has four $2$-cycles forming a $4$-cycle in the quotient: $2^4+2=18$. A vertex turn fixes two faces and has two $3$-cycles; the quotient is a path of four: $3\cdot2^3=24$. An edge half turn swaps two adjacent faces: $0$.
 
 __The count.__ $\frac{114+3\cdot18+8\cdot24}{24}=\frac{360}{24}=\boxed{15}$.`
     },
@@ -488,7 +496,7 @@ __The count.__ $\frac{96+3\cdot48}{24}=\frac{240}{24}=\boxed{10}$.`
       hints: [String.raw`The die has $12$ rotations: $6$ about the long axis and $6$ half turns that swap the two pyramids. Adjacent faces on different pyramids may share a color. What does each rotation's quotient look like?`],
       solution: String.raw`__Labeled colorings.__ Each pyramid's six faces form a ring in which neighbours differ, and the two rings are independent: $(2^6+2)^2=66^2=4356$, as in {{ref:e-proper6}}.
 
-__Fixed counts.__ By {{ref:quotient}}, ring by ring: the turns by $60^\circ$ and $300^\circ$ fix $0$ (a loop); the turns by $120^\circ$ and $240^\circ$ fix $6^2=36$ each (an edge on each ring); the turn by $180^\circ$ fixes $6^2=36$ (a triangle on each ring). A half turn swapping the pyramids pairs each upper face with a lower face, and no pair is adjacent, so a fixed coloring is any proper coloring of the upper ring, copied below: $66$ each.
+__Fixed counts.__ By {{ref:quotient}}, ring by ring: the turns by $60^\circ$ and $300^\circ$ fix $0$ (a loop); the turns by $120^\circ$ and $240^\circ$ fix $6^2=36$ each (an edge on each ring); the turn by $180^\circ$ fixes $6^2=36$ (a triangle on each ring). A half turn swapping the pyramids pairs each upper face with a lower face. Faces on different pyramids are never restricted, even when they share an edge, so a fixed coloring is any proper coloring of the upper ring with the lower ring as its image: $66$ each.
 
 __The count.__ $\frac{4356+2\cdot36+36+6\cdot66}{12}=\frac{4860}{12}=\boxed{405}$.`
     }
