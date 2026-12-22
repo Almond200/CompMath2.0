@@ -4347,6 +4347,7 @@ window.MATH_CURRICULUM_SHELF = {
   "geometry-1/G1.1",
   "geometry-1/G1.2",
   "geometry-1/G1.3",
+  "geometry-1/G1.4",
   "geometry-2/G2.1",
   "geometry-2/G2.2",
   "geometry-2/G2.3",
