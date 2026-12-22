@@ -1,0 +1,309 @@
+// Combinatorics & Probability III · curriculum/packets/C3.11.md and tools/curriculum/verify/c3_11.py
+window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
+window.MATH_CURRICULUM["combinatorics-3/C3.11"] = {
+  title: "Combinatorial Synthesis: Late AIME and Beyond",
+  opening: {
+    body: String.raw`The last problems of an AIME rarely ask for one formula. They ask which outcomes are equally likely, which distinctions can be thrown away, and how to be sure the final number is right. This chapter practises those decisions on problems that combine the tools of the volume.
+
+{{item:e-open}}
+
+{{item:c-open}}
+
+The two devices report the same kind of number, and the numbers they can report are the same. What differs is the experiment behind each denominator. Section 1 turns one model into the other. Section 2 counts rings that repeat a block, Section 3 checks exact answers in more than one way, and Section 4 is a mixed set.`
+  },
+  sections: {
+    "C3.11.1": {
+      body: String.raw`### Choosing the sample space
+
+A ring of $n$ sites is colored, and rotations act on the colorings. C3.9.1 showed that a uniform coloring lands in a class with probability proportional to the class's size. To get a uniform class from uniform colorings, give each coloring a weight.
+
+:::theorem orbitweight | Weights for uniform classes | each coloring counts 1 over the size of its class
+Let a group $G$ act on a finite set $X$ with $k$ orbits, and write $O(x)$ for the orbit of $x$. Then
+$$\sum_{x\in X}\frac1{|O(x)|}=k,$$
+and for a property $E$ that is the same for all members of each orbit, the probability that a uniformly random orbit has $E$ is $\dfrac1k\sum_{x\in E}\dfrac1{|O(x)|}$.
+:::
+
+__Proof.__ The members of one orbit contribute $|O|\cdot\frac1{|O|}=1$, so the sum counts orbits, and the second statement counts the orbits with $E$. By orbit and stabilizer (C3.7.1), $\frac1{|O(x)|}=\frac{|\operatorname{Stab}(x)|}{|G|}$, so the first sum is also the number of fixed pairs divided by $|G|$: Burnside's lemma again.
+
+The property must be the same for every member of an orbit. "Site $1$ is black" is not: it depends on which representative is chosen, and it has no probability under the class model until the experiment says how a representative is chosen. Then the experiment is a uniform class followed by a uniform rotation (C3.9.1), or the property must be replaced by one that every rotation keeps, such as the number of black sites.
+
+{{item:e-weight}}
+
+{{item:c-rep}}
+
+### Practice
+
+{{item:p-four}}
+
+{{item:p-trace}}`
+    },
+    "C3.11.2": {
+      body: String.raw`### Rings that repeat a block
+
+A ring word of length $n$ with least period $d$ is a block of length $d$ repeated $\frac nd$ times. A statistic that counts a local pattern around the ring is the same in each copy of the block.
+
+:::theorem scale | Scaling by the repetition count | a periodic word's pattern count is n/d times its block's count
+Let $s_n(w)$ count the positions $i$ of a ring word $w$ of length $n$ at which a fixed pattern of length at most $d$ starts (reading cyclically). If $w$ has least period $d$ and block $b$, then $s_n(w)=\frac nd\,s_d(b)$, where $s_d(b)$ counts the pattern around the ring of length $d$.
+:::
+
+__Proof.__ Positions $i$ and $i+d$ read the same letters, so the $n$ positions fall into $\frac nd$ groups of $d$ that each repeat the count around the block's own ring.
+
+So a class of least period $d$ has a given statistic exactly when its block has the scaled-down value; when $\frac ds_n$ is not a whole number, no class of that period qualifies. And a residue condition such as "$s_n$ is even" can hold automatically when $\frac nd$ is even. There are two ways to count classes with a rotation-invariant property: list the primitive blocks by least period and divide each count by its period, or count the words fixed by each rotation and average (C3.7.2). Each checks the other.
+
+{{item:e-period}}
+
+{{item:e-mod}}
+
+{{item:c-period}}
+
+### Practice
+
+{{item:p-mod}}`
+    },
+    "C3.11.3": {
+      body: String.raw`### Exact answers, checked twice
+
+A large count is trusted when two different routes agree on it. Three habits help.
+
+- __Rule out first.__ Before counting assignments, test whether any exists: a group with too few options (C3.8.2) makes the count $0$ without listing anything.
+- __Check a small case.__ Run the same argument on a case small enough to list, and compare.
+- __Keep enough precision.__ When an answer is $\frac Mp$ and only its residue modulo $p$ is needed, $M$ modulo $p$ is not enough, since $M$ is a multiple of $p$; compute $M$ modulo $p^2$ and then divide.
+
+{{item:c-hall}}
+
+{{item:e-modp}}
+
+{{item:c-modp}}
+
+{{item:e-aime26}}`
+    },
+    "C3.11.4": {
+      body: String.raw`### A mixed set
+
+The problems of this section are not grouped by method. Before computing, decide what the sample space is, which distinctions can be dropped, and what a small case would show.
+
+{{item:p-aime14}}
+
+{{item:p-aime17}}
+
+{{item:p-aime18}}
+
+{{item:p-info}}`
+    }
+  },
+  close: {
+    body: String.raw`### What this chapter established
+
+- __The sample space comes first.__ Uniform labeled outcomes weight classes by size; weights of $\frac1{|O|}$ make classes uniform. A property must be the same across each class before a class model can ask about it.
+- __Periodic rings.__ A periodic word's pattern count is the repetition count times its block's count; count classes by least period or by fixed words, and compare.
+- __Checks.__ Rule out impossible cases, check a small case, keep enough precision to divide.
+
+### Looking ahead
+
+The volume review returns to these problems with one change each: sampling a uniform class instead of a rooted word, or allowing reflections. Before computing, decide which experiment the new question describes; then count a small case by hand, and only then the full one.`
+  },
+  items: {
+    "e-open": {
+      kind: "example",
+      title: "Two devices, one report",
+      answer: String.raw`$\frac{15}{64}$ and $\frac3{14}$`,
+      problem: String.raw`Each of six sites on a ring is black ($1$) or white ($0$), and a device reports the number of places where two neighbouring sites are both black. Device $A$ colors the sites by fair coins. Device $B$ picks one of the $14$ rotation classes of colorings uniformly and reports for it. What is the probability that the report is $2$, for each device?`,
+      solution: String.raw`__Device A.__ The colorings with exactly two black neighbouring pairs number $15$: $000111$ and $010111$ with their $6$ rotations each, and $011011$ with its $3$. So $P=\frac{15}{64}$.
+
+__Device B.__ Those $15$ colorings form $3$ of the $14$ classes, so $P=\frac3{14}$ ({{ref:fig:rings}}).
+
+The answers are $\boxed{\frac{15}{64}\text{ and }\frac3{14}}$. Neither is "the" probability: $A$ describes a random coloring, $B$ a random pattern up to rotation.
+
+{{fig:rings}}`
+    },
+    "c-open": {
+      kind: "checkpoint",
+      answer: "5/14",
+      q: String.raw`With device $B$ of {{ref:e-open}}, what is the probability that the report is $0$?`,
+      solution: String.raw`No two black neighbours: the classes of $000000$, $000001$, $000101$, $001001$ and $010101$. So $P=\boxed{\frac5{14}}$, against $\frac{18}{64}$ for device $A$.`
+    },
+    "e-weight": {
+      kind: "example",
+      title: "From colorings to classes",
+      answer: "3/14",
+      problem: String.raw`Recover device $B$'s answer in {{ref:e-open}} from the $15$ labeled colorings, without listing the classes.`,
+      solution: String.raw`By {{ref:orbitweight}}, weight each coloring by $\frac1{|O|}$. Of the $15$, twelve have no rotation symmetry and lie in classes of size $6$; the three rotations of $011011$ repeat after $3$ and lie in a class of size $3$. The weights add up to $12\cdot\frac16+3\cdot\frac13=3$, and the same weights over all $64$ colorings add up to $14$. So $P=\boxed{\frac3{14}}$.`
+    },
+    "c-rep": {
+      kind: "checkpoint",
+      answer: "C",
+      q: String.raw`Device $B$ of {{ref:e-open}} is asked for the probability that site $1$ is black. Which answer is right?`,
+      choices: [String.raw`$\frac12$, since half of all colorings have site $1$ black`, String.raw`$\frac{7}{14}$, the classes whose least representative ends in $1$`, String.raw`The question has no answer until the device says how it places a class on the sites; with a uniform rotation of the chosen class it is $\frac12$`, String.raw`$\frac9{14}$, the classes that contain a black site`],
+      solution: String.raw`(C). "Site $1$ is black" changes from one rotation of a coloring to another, so it is not a property of a class. Once the device places the chosen class by a uniform rotation, the experiment is complete. Swapping black and white maps the classes to the classes one to one, so it keeps the device's experiment the same, and site $1$ is black or white with equal chances: $\frac12$. (A) answers for device $A$; (B) and (D) depend on how a class is written down.`
+    },
+    "p-four": {
+      kind: "practice",
+      title: "Four beads",
+      answer: "1/3",
+      problem: String.raw`Four beads on a ring are black or white, and a rotation class is chosen uniformly. What is the probability that exactly two beads are black? Compare with fair coins.`,
+      solution: String.raw`The $16$ colorings form $6$ classes: $0000$, $0001$, $0011$, $0101$, $0111$, $1111$. Two of them have two black beads, so $P=\frac26=\boxed{\frac13}$; with fair coins it is $\frac6{16}=\frac38$.`
+    },
+    "p-trace": {
+      kind: "practice",
+      title: "Counting by a trace",
+      answer: "18",
+      problem: String.raw`Let $T=\begin{pmatrix}1&1\\1&y\end{pmatrix}$, with rows and columns indexed by the previous and the next bit. The trace of $T^6$ is $y^6+6y^4+6y^3+15y^2+18y+18$. How many of the $64$ colorings of {{ref:e-open}} have exactly one pair of black neighbours?`,
+      solution: String.raw`A closed walk of length $6$ through the states $0,1$ is a ring coloring, and the entry $y$ marks each step from $1$ to $1$, that is, each black neighbouring pair. So the coefficient of $y^k$ in the trace counts the colorings with exactly $k$ pairs: $\boxed{18}$ for $k=1$, and $15$ for $k=2$, as in {{ref:e-open}} (C3.5.6).`
+    },
+    "e-period": {
+      kind: "example",
+      title: "Classes by least period",
+      answer: "3",
+      problem: String.raw`Count the rotation classes of {{ref:e-open}} with exactly two black neighbouring pairs by least period.`,
+      solution: String.raw`By {{ref:scale}}, a class of least period $d$ has two pairs exactly when its block has $\frac d6\cdot2$ pairs around its own ring.
+
+- $d=6$: of the $15$ colorings, those of smaller period are the $3$ rotations of $011011$, so $12$ are primitive: $\frac{12}6=2$ classes.
+- $d=3$: blocks with exactly one pair around a ring of $3$: $011$ and its rotations, $1$ class.
+- $d=2$ and $d=1$: $\frac26\cdot2$ and $\frac16\cdot2$ are not whole numbers, so no class.
+
+In all $\boxed3$ classes.`
+    },
+    "e-mod": {
+      kind: "example",
+      title: "An even number of pairs",
+      answer: "10",
+      problem: String.raw`How many rotation classes of colorings of a ring of $6$ sites have an even number of black neighbouring pairs?`,
+      solution: String.raw`__By least period.__ For $d=1$: $000000$ and $111111$ have $0$ and $6$ pairs, both even: $2$ classes. For $d=2$: $010101$ has $3\cdot0=0$: $1$ class. For $d=3$: any block gives $2s_3$, which is even: the $2$ classes of $001001$ and $011011$. For $d=6$: the colorings with an even count number $18+15+6+1=40$ (from {{ref:p-trace}}); taking away the $2+2+6=10$ of smaller period leaves $30$ primitive ones, $\frac{30}6=5$ classes. In all $2+1+2+5=\boxed{10}$.
+
+__By fixed colorings.__ The rotation by $0$ fixes all $40$; by $1$ or $5$, the $2$ constant colorings; by $2$ or $4$, the $4$ colorings of period $2$, all even; by $3$, the $8$ colorings of period $3$, all even since their count is $2s_3$. The average is $\frac{40+2\cdot2+2\cdot4+8}6=10$.`
+    },
+    "c-period": {
+      kind: "checkpoint",
+      answer: "1",
+      q: String.raw`Among the rotation classes of $8$-site rings, how many classes of least period $4$ have exactly two black neighbouring pairs?`,
+      solution: String.raw`By {{ref:scale}} the block needs exactly one pair around a ring of $4$: the blocks $0011$, $0110$, $1100$, $1001$, which are rotations of one another and form $\boxed1$ class.`
+    },
+    "p-mod": {
+      kind: "practice",
+      title: "A multiple of four",
+      answer: "13",
+      hints: [String.raw`For each least period $d$ of $8$, the count is $\frac8d$ times the block's count. Which periods make the count a multiple of $4$ automatically?`],
+      problem: String.raw`How many rotation classes of colorings of a ring of $8$ sites have a number of black neighbouring pairs that is a multiple of $4$?`,
+      solution: String.raw`By {{ref:scale}}, a class of least period $d$ has count $\frac8ds_d$.
+
+- $d=1$: $0$ and $8$ pairs, both multiples of $4$: $2$ classes.
+- $d=2$: $4s_2$, always a multiple of $4$: the $1$ class $01010101$.
+- $d=4$: $2s_4$, a multiple of $4$ when $s_4$ is even. The primitive blocks of length $4$ form the classes of $0001$, $0011$, $0111$, with $s_4=0,1,2$: $2$ classes.
+- $d=8$: the colorings with $0$, $4$ or $8$ pairs number $47+28+1=76$. Those of smaller period among them: $2$ of period $1$, $2$ of period $2$, and the $8$ rotations of the period-$4$ words $00010001$ and $01110111$; that leaves $64$ primitive colorings, $8$ classes.
+
+In all $2+1+2+8=\boxed{13}$.`
+    },
+    "c-hall": {
+      kind: "checkpoint",
+      answer: "0",
+      q: String.raw`Five students are to sit in five chairs, one each. Students $1$, $2$ and $3$ may use only chairs $1$ and $2$; students $4$ and $5$ may use any chair. In how many ways can they sit?`,
+      solution: String.raw`Three students share two chairs, so by C3.8.2 no seating exists: $\boxed0$, before any counting.`
+    },
+    "e-modp": {
+      kind: "example",
+      title: "A count modulo the prime that divides it",
+      answer: "6",
+      problem: String.raw`The number of rotation classes of black and white rings of $7$ sites is $N=\frac{2^7+6\cdot2}7$ (C3.7.2). Find $N$ modulo $7$ without computing $N$.`,
+      solution: String.raw`Modulo $7$ the numerator is $0$, which says nothing about $N$. Work modulo $49$ instead: $2^7=128\equiv30$, so the numerator is $\equiv42\pmod{49}$, and $N\equiv\frac{42}7=\boxed6\pmod7$. Indeed $N=20$.`
+    },
+    "c-modp": {
+      kind: "checkpoint",
+      answer: "1",
+      q: String.raw`The number of rotation classes of black and white rings of $11$ sites is $\frac{2^{11}+10\cdot2}{11}$. Find it modulo $11$ by working modulo $121$.`,
+      solution: String.raw`$2^{11}=2048\equiv2048-16\cdot121=112\pmod{121}$, so the numerator is $\equiv132$ and the count is $\equiv\frac{132}{11}=12\equiv\boxed1\pmod{11}$. The count is $188$.`
+    },
+    "e-aime26": {
+      kind: "example",
+      slug: "2026-aime-ii-15",
+      answer: "393",
+      solution: String.raw`__The structure.__ Work modulo $3$, writing each $a_k$ as $0$ (for $3$) or $\pm1$ (for $1$ and $2$). The seven triples in the second sum are the lines of a configuration in which every two positions lie on exactly one line and every two lines meet in exactly one position ({{ref:fig:fano}}). A line's product is $0$ unless all three of its positions are nonzero, and then it is the product of their signs. Count by the number $m$ of nonzero positions.
+
+__Small $m$.__ $m=0$: $1$. $m=1$: the sum is $\pm1$: $0$. $m=2$: no full line, and the two signs must be opposite: $\binom72\cdot2=42$. $m=3$: the sum of three signs is a multiple of $3$ only when they are equal, and the three positions must not form a line: $(35-7)\cdot2=56$.
+
+__$m=4$.__ Two signs of each kind ($6$ ways). A $4$-set contains one line unless it is the complement of a line, and a full line would contribute $\pm1$; so the $7$ complements of lines: $42$.
+
+__$m=5$.__ Four signs of one kind and one of the other ($10$ ways). The two zero positions lie on one line; the two lines avoiding both meet at a point $P$ and cover all five active positions. Their products must be opposite, so the minority sign lies on exactly one of the two lines: one of the $4$ positions other than $P$. That gives $\binom72\cdot2\cdot4=168$.
+
+__$m=6$.__ One zero position $z$; the $4$ lines avoiding it meet in pairs at the $6$ active positions, so think of the positions as the edges of a complete graph on the $4$ lines. All signs equal fails (the four products add to $\pm4$). Three minus signs form a graph with $3$ edges, and a line's product is $-1$ exactly when it meets an odd number of them; the four products add to $0$ exactly when two lines are odd, which happens for the $12$ paths and not for the triangles or stars. That gives $7\cdot12=84$.
+
+__$m=7$.__ The signs must be five and two; the four lines through exactly one minority position contribute one sign, the other three the other, and the sum is $\pm1$: $0$.
+
+__Total.__ $1+42+56+42+168+84=\boxed{393}$. Listing all $3^7$ tuples gives the same count, subtotal by subtotal.
+
+{{fig:fano}}`
+    },
+    "p-aime14": {
+      kind: "practice",
+      slug: "2014-aime-ii-13",
+      answer: "28",
+      solution: String.raw`The child's pairing is a permutation $\sigma$: the left shoe of adult $i$ goes with the right shoe of adult $\sigma(i)$. A collection of $k$ pairs holds the shoes of exactly $k$ adults exactly when it is a union of cycles of $\sigma$. So the condition says no union of cycles has size $1$ to $4$: every cycle has length at least $5$, and the cycle type is $10$ or $5+5$. These number $9!+\frac12\binom{10}5(4!)^2=362880+72576$, and the probability is $\frac{435456}{10!}=\frac3{25}$, so $m+n=\boxed{28}$.`
+    },
+    "p-aime17": {
+      kind: "practice",
+      slug: "2017-aime-i-12",
+      answer: "252",
+      solution: String.raw`The number $1$ is excluded ($1\cdot a=a$) and $7$ is free (no product involves it), a factor of $2$. Among $2,3,4,5,6,8,9,10$ the products are $2\cdot2=4$, $2\cdot3=6$, $2\cdot4=8$, $2\cdot5=10$, $3\cdot3=9$.
+
+- Without $2$: only $3$ and $9$ conflict: $2^7-2^5=96$.
+- With $2$: then $4$ is out, and the conflicts are $\{3,6\}$, $\{3,9\}$, $\{5,10\}$, with $8$ free. With $3$: $6,9$ out, $3$ choices for $\{5,10\}$, $2$ for $8$: $6$. Without $3$: $4\cdot3\cdot2=24$. Total $30$.
+
+So $2\cdot(96+30)=\boxed{252}$.`
+    },
+    "p-aime18": {
+      kind: "practice",
+      slug: "2018-aime-ii-10",
+      answer: "756",
+      solution: String.raw`The condition says that every value of $f\circ f$ is a fixed point. So the arrows $x\to f(x)$ form trees of depth at most $2$ hanging from fixed points. Choose $k$ fixed points, then $j$ of the other $m=5-k$ elements to map to fixed points ($k^j$ ways), and map the remaining $m-j$ to those $j$ ($j^{m-j}$ ways):
+$$\begin{aligned}&\sum_k\binom5k\sum_j\binom mjk^jj^{m-j}\\&\quad=5\cdot41+10\cdot38+10\cdot15+5\cdot4+1=\boxed{756}.\end{aligned}$$`
+    },
+    "p-info": {
+      kind: "practice",
+      title: "A changed rule",
+      answer: "4/3",
+      problem: String.raw`Play the red and black game of C3.10.9 with $2$ red and $2$ black cards, but before you start you are told that the bottom card is black. What is the value of the game now, played well? Is the policy of C3.10.9 still right?`,
+      solution: String.raw`The known black card at the bottom is never worth turning, so the game is the same game played on the top three cards, $2$ red and $1$ black in random order. Its value is $V(2,1)=\boxed{\frac43}$, against $\frac23$ without the information. The old policy, which may turn the last card, is no longer optimal: the new state must record that the last card is known.`
+    },
+    "r-weight": {
+      kind: "practice",
+      title: "Five beads",
+      answer: "1/4",
+      problem: String.raw`Five beads on a ring are black or white, and a rotation class is chosen uniformly. What is the probability of exactly one pair of black neighbours?`,
+      solution: String.raw`There are $\frac{2^5+4\cdot2}5=8$ classes. Exactly one pair: $00011$ and $01011$, $2$ classes; so $P=\frac28=\boxed{\frac14}$. With fair coins it is $\frac{10}{32}$.`
+    },
+    "r-modp": {
+      kind: "practice",
+      title: "Thirteen sites",
+      answer: "8",
+      problem: String.raw`Find the number of rotation classes of black and white rings of $13$ sites, $\frac{2^{13}+12\cdot2}{13}$, modulo $13$.`,
+      solution: String.raw`$2^{13}=8192\equiv8192-48\cdot169=80\pmod{169}$, so the numerator is $\equiv104$ and the count is $\equiv\frac{104}{13}=\boxed8\pmod{13}$. (The count is $632$.)`
+    },
+    "r-trace": {
+      kind: "practice",
+      title: "No two black neighbours",
+      answer: "18",
+      problem: String.raw`How many of the $64$ colorings of a ring of $6$ sites have no two black neighbours?`,
+      solution: String.raw`The constant term of the trace in {{ref:p-trace}}: $\boxed{18}$, the Lucas number $L_6$.`
+    },
+    "h-eight": {
+      kind: "practice",
+      title: "Eight beads",
+      answer: "2/9",
+      hints: [String.raw`By {{ref:scale}}, which least periods can give exactly two pairs?`],
+      problem: String.raw`Eight beads on a ring are black or white, and one of the $36$ rotation classes is chosen uniformly. What is the probability of exactly two pairs of black neighbours? (With fair coins it is $\frac{60}{256}=\frac{15}{64}$.)`,
+      solution: String.raw`By {{ref:scale}}, period $4$ needs blocks with one pair around a ring of $4$: the one class of $0011$, whose $4$ rotations have period $4$ as words of length $8$. Periods $2$ and $1$ would need $\frac12$ and $\frac14$ of a pair. The other $60-4=56$ colorings are primitive: $7$ classes. So $8$ classes of the $36$, and $P=\frac8{36}=\boxed{\frac29}$.`
+    },
+    "h-aime01": {
+      kind: "practice",
+      slug: "2001-aime-i-15",
+      answer: "85",
+      hints: [String.raw`Draw the faces as the corners of a cube (two faces share an edge exactly when the corners are joined). Which pairs of corners are not joined, and what must the cycle $1,2,\dots,8,1$ look like among them?`],
+      solution: String.raw`__The graph.__ The faces of the octahedron correspond to the corners of a cube, with shared edges as cube edges. Two corners are not joined exactly when they are on the same side of the cube's two-coloring, or opposite. So consecutive numbers must sit on such pairs, and $1,2,\dots,8$ is a cycle through all eight corners in the graph of non-joined pairs: two complete graphs on the four corners of each color, linked by the four opposite pairs.
+
+__The cycles.__ The cycle changes color only along opposite pairs, an even number of times. Twice: a path through one color class ($12$ undirected Hamiltonian paths of a complete graph on $4$ corners), across, a path through the other class between the two fixed opposite corners ($2$ ways), and back: $24$. Four times: the first class splits into two adjacent pairs ($3$ ways) and the second is then joined in $2$ ways: $6$. So there are $30$ cycles.
+
+__Count, then divide.__ Each cycle gives $8\cdot2$ labelings, so $480$ of the $8!$ placements work: $\frac{480}{40320}=\frac1{84}$, and $m+n=\boxed{85}$. Using the octahedron's $24$ rotations here would only complicate the count; the direct count of cycles is shorter.`
+    }
+  },
+  review: { title: "Review Problems", items: ["r-weight", "r-modp", "r-trace"] },
+  challenge: { title: "Challenge Problems", items: ["h-eight", "h-aime01"] }
+};
