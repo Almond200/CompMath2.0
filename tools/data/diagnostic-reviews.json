@@ -3833,7 +3833,7 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "Stanford gives 625π/51. With central angles t and 2t, 5=2R sin(t/2) and 7=2R sin t give cos(t/2)=7/10 and R=5/(2·√51/10)=25/√51, so πR²=625π/51≈38.50.",
+    "verification": "Stanford gives 625π/51. With central angles t and 2t, 5=2R sin(t/2) and 7=2R sin t give cos(t/2)=7/10 and R=5/(2·√51/10)=25/√51, so πR²=625π/51≈38.50. Rechecked while choosing problems for Geometry I: cos(t/2)=7/10 makes arc AC about 182.3°, so the printed condition that both arcs are under 180° cannot hold. The key stays as published, with a grading note.",
     "sources": [
       "https://www.stanfordmathtournament.com/pdfs/smt2014/geometry-solutions.pdf"
     ],

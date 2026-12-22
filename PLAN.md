@@ -11,7 +11,7 @@
 
 ## Current state (updated 2026-12-22)
 
-**Geometry I is being written (Claude, from 2026-12-22; owner's request: Geometry I, then Algebra I).** Written and checked in preview: G1.1 to G1.6 ([batch plan](curriculum/batches/B28-geometry-i.md), with the working method and a status line for each chapter; packets in `curriculum/packets/`). *Next:* G1.7 *Polygons and Elementary Circle Geometry*, then G1.8 and G1.9, the book's front and back matter and Review, a read-through of the whole book, and then Algebra I.
+**Geometry I is being written (Claude, from 2026-12-22; owner's request: Geometry I, then Algebra I).** Written and checked in preview: G1.1 to G1.7 ([batch plan](curriculum/batches/B28-geometry-i.md), with the working method and a status line for each chapter; packets in `curriculum/packets/`). *Next:* G1.8 *Coordinate Geometry and Rigid Transformations*, then G1.9, the book's front and back matter and Review, a read-through of the whole book, and then Algebra I.
 
 **Final audit of Volume I and full review of N2.1 to N2.9 done (Claude, 2026-12-22; owner's request).** *Audit:* the 38 chapter plans of G1, A1, N1 and C1 were checked against the eight written books ([findings](curriculum/FLOW-REVIEW.md#cr-17--final-audit-of-volume-i-before-it-is-written-2026-12-22)): the order is right, nothing moved, and missing facts were added inside existing sections. *N2 review:* N2.1 to N2.9 were read in full ([findings](curriculum/reviews/N2.1-9-review.md)); no key changed. Every chapter of Number Theory II has now been reviewed. Nothing is running. *Next:* Volume I, in the order G1, A1, N1, C1, only when the owner starts it.
 

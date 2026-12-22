@@ -885,6 +885,7 @@ window.MATH_SHORT_ANSWER_KEYS = {
     "2023-smt-algebra-7": "Both Stanford solutions give √17/2. The earlier imported key dropped the square root from the numerator.",
     "2014-smt-geometry-9": "Stanford gives 5√11. The earlier imported key gave √511, a garbled reading of 5√11.",
     "2014-smt-general-18": "Stanford gives 2√5, for the scoop centred at the centre of the opening with its lower half in the cone. The earlier imported key gave √25, which is 5.",
+    "2014-smt-geometry-2": "The official 625π/51 drops one printed condition. The chords 5 and 7 and the doubled arc give cos(AB/2) = 7/10, so arc AB is about 91° and arc AC about 182°, slightly more than 180°. No circle meets every printed condition.",
     "2014-smt-geometry-3": "Stanford gives 2√5, for the scoop centred at the centre of the opening with its lower half in the cone. The earlier imported key gave √25, which is 5.",
     "2013-smt-general-5": "Stanford gives 12√5. The earlier imported key gave √125, which is 5√5.",
     "2013-smt-geometry-9": "Stanford gives √35/72. The earlier imported key gave 35/72, dropping the square root.",
