@@ -810,7 +810,7 @@ __The two factors.__ $y=3$ gives $x=17$. Otherwise $18\left(y^2-16\right)+8\left
       kind: "practice",
       slug: "2009-umd-hsmc-part-i-24",
       answer: "B",
-      hints: [String.raw`The two radicands differ by $x-1$. What does that say about the difference of the two radicals?`],
+      hints: [String.raw`How are the two radicands related?`],
       solution: String.raw`__The domain.__ For $x<0$ the radicands need $-1\le x<0$, and then the right side is nonnegative while $x$ is negative. So $x\ge1$.
 
 __Conjugates.__ Let $P=\sqrt{x-\frac1x}$ and $Q=\sqrt{1-\frac1x}$. Then $P^2-Q^2=x-1$ and the equation says $P+Q=x$, so $P-Q=\frac{x-1}x=Q^2$. Adding the two expressions for $P$, $x=2Q+Q^2$, and since $Q^2=1-\frac1x$, $2Q=x-1+\frac1x$. Squaring and multiplying by $x^2$,
@@ -846,7 +846,7 @@ __Counting.__ In $0\le x,y\le100$ the line $x-y=1$ has $100$ lattice points, $x+
       kind: "practice",
       slug: "2018-bmt-algebra-9",
       answer: "20",
-      hints: [String.raw`In every fraction the numerator and the denominator are products of two factors with the same midpoint. Which midpoint?`],
+      hints: [String.raw`Where does each pair of factors have its midpoint?`],
       solution: String.raw`__One variable.__ Each pair of factors is symmetric about $1$: with $y=(x-1)^2$,
 $$(x+k)(x-k-2)=y-(k+1)^2.$$
 So the fractions are $\frac{y-4}{y-9}$, $\frac{y-16}{y-25}$ and $\frac{y-36}{y-49}$, and each is $1+\frac{2n+1}{y-(n+1)^2}$ with $n=2,4,6$.
@@ -861,7 +861,7 @@ __The lift.__ $(x-1)^2=19$ gives $x=1\pm\sqrt{19}$, and the positive one is $1+\
       kind: "practice",
       slug: "2023-smt-algebra-8",
       answer: "-1",
-      hints: [String.raw`If the minimum is $m$, which quartic in $t=\frac xy$ must be nonnegative? Try small integers $m$.`],
+      hints: [String.raw`What happens to the value when $x$ and $y$ are both doubled? If the minimum is $m$, what is true of every pair $(x,y)$?`],
       solution: String.raw`__Homogeneous of degree $0$.__ Numerator and denominator both have degree $4$, so the expression depends only on the direction; with $t=\frac xy$ (the axis $y=0$ gives $0$) it is $E(t)=\frac{4t\left(3t^2+10t+6\right)}{t^4+4}$.
 
 __A square.__ $E\ge m$ means $4t\left(3t^2+10t+6\right)-m\left(t^4+4\right)\ge0$ for all $t$. For $m=-1$ the left side is
