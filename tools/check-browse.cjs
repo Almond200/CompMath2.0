@@ -138,7 +138,14 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
   assert.equal(await route.locator('.chain-grid a').count(),1);
   assert.equal(await card.evaluate(el=>getComputedStyle(el).borderTopStyle),'solid');
  }
+ assert.equal(await page.locator('.prob-chain').getByText('Grading note.',{exact:true}).count(),0,'no note on an ordinary problem');
+ // A corrected key's note and a voided problem's ruling stand in the solution box of the problem's own page.
+ for(const [slug,text] of [['2016-cmimc-number-theory-6',/^Grading note\. .*833.*831/s],['2012-utah-state-math-contest-senior-4',/^Grading note\. Organizer ruling\./],['2025-amc-12a-25',/^Grading note\. Organizer ruling\./]]){
+  await go('#/problem/'+slug);await page.waitForFunction(s=>location.hash.endsWith(s)&&document.querySelector('.prob-chain .chain-toggle')?.dataset.solutionKey==='problem-'+s,slug);
+  const open=page.locator('.prob-chain .chain-toggle');if(await open.getAttribute('aria-expanded')==='false')await open.click();
+  assert.match(await page.locator('.prob-chain .chain-official-note,.prob-chain .prob-note').first().innerText(),text);await fits();
+ }
  await fits();assert.equal(await page.locator('.katex-error').count(),0);assert.deepEqual(errors,[]);
- console.log(theme,width,'problem sections, arrow alignment, Contests buttons, topic rail and contest groups, difficulty chart and ranges: passed');await page.close();
+ console.log(theme,width,'problem sections, grading notes, arrow alignment, Contests buttons, topic rail and contest groups, difficulty chart and ranges: passed');await page.close();
 }
 }finally{await browser.close();}})().catch(e=>{console.error(e);process.exitCode=1});

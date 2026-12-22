@@ -1,5 +1,7 @@
 # Changelog
 
+**Grading notes on a problem's own page (owner, 2026-12-22).** How this problem works now shows the grading note, or a voided problem's ruling, beside the official solution, as the Practice and Arena review does. Before, the page could send a reader to an official solution with a different answer and say nothing. The notes travel in the generated solution files, so the page does not load the answer keys; `tests/problem-catalog.cjs` and `tools/check-browse.cjs` check them.
+
 **2019 BmMT Individual 19: key corrected (Claude, 2026-12-22).** Found while choosing problems for G1.9. The app's key was √33, a copying error for BmMT's official 3√3. The key, a grading note, a short solution, the Unfold the Surface card, the rating (750 to 1350) and a Mark your mistake follow-up are in place; the register is in [AUDITS.md](AUDITS.md). The figures of G1.9 are drawn; its text comes next.
 
 **Geometry I · G1.8 (Claude, 2026-12-22).** *Coordinate Geometry and Rigid Transformations* is written and checked in preview ([packet](curriculum/packets/G1.8.md)): distances and midpoints, slopes, translations, reflections and rotations, areas from determinants, the choice of axes, the shoelace formula, lattice points and Pick's theorem, and paper folding. The books can now grade an answer that is a point, such as (2, 3). 7 sections; 20 Examples, 8 Checkpoints, 88 Practice, 14 Review, 7 Challenge Problems; 3 proof problems; hints on 22; 64 figures; 106 archive problems; no archive key changed.

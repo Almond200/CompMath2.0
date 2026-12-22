@@ -3,7 +3,10 @@ const fs = require('node:fs');
 const path = require('node:path');
 global.window = {};
 const data = '../js/data/problems/';
-for (const file of ['problem-db', 'contest-papers', 'difficulty-ratings', 'problem-catalog']) require(data + file);
+for (const file of ['problem-db', 'contest-papers', 'difficulty-ratings', 'problem-catalog',
+  'answer-keys', 'answer-keys-more', 'answer-keys-short']) require(data + file);
+const keyFiles = [window.MATH_ANSWER_KEYS, window.MATH_EXTRA_KEYS, window.MATH_SHORT_ANSWER_KEYS];
+const noteFor = slug => ['voided', 'notes'].flatMap(kind => keyFiles.map(keys => keys[kind]?.[slug])).find(Boolean) || '';
 const { open } = require('../js/problem-catalog');
 const sources = require('../js/contest-sources');
 const aliases = require(data + 'problem-aliases.json');
@@ -23,6 +26,7 @@ for (const [i, entry] of window.MATH_PROBLEM_DB.entries()) {
   assert.equal(p.eloSource, rating?.source ?? null);
   assert.equal(p.strategy, entry.strategy || '');
   assert.equal(p.alternateStrategy, entry.alternateStrategy || '');
+  assert.equal(p.gradingNote, noteFor(slug), entry.ref);
   assert.equal(p.url, entry.url || archive?.url || sources.officialPdf(entry.ref, 'problems') || fallback, entry.ref);
   assert.equal(p.solUrl, archive?.solUrl || sources.officialPdf(entry.ref, 'solutions') ||
     (!entry.strategy && sources.linkLabel(p.fam) === 'AoPS' ? fallback : null), entry.ref);
