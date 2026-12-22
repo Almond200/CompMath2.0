@@ -192,4 +192,6 @@ All twelve decisions are made. Each now governs the work; AUTHORING-STANDARD.md 
 
 - **CR-16 · Optional prerequisite checks.** [Executive review follow-up](FLOW-REVIEW.md#cr-16--optional-prerequisite-checks) covers the four cross-book examples, return behavior and the limits of self-check evidence.
 
+- **CR-17 · Final audit of Volume I before it is written (owner's request, 2026-12-22).** [Findings](FLOW-REVIEW.md#cr-17--final-audit-of-volume-i-before-it-is-written-2026-12-22). All 38 plans checked against the written second and third volumes; missing facts added inside existing sections. Chapter order, section titles and IDs are unchanged.
+
 - **2026-12-17, final structure review (owner's request).** Every book was checked for citations, "Builds on" order, numbering, chapter sizes, READMEs, the tracker, the index and the Volume III plans against their chapter files ([report](FLOW-REVIEW.md#final-structure-review-2026-12-17)). Changes: G3.2.3 cites G2.8.6; the tracker's section counts for A1.3, G1.7, N1.9 and C1.6 now match CR-13. No section ID, count or title changed.

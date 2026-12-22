@@ -245,3 +245,40 @@ Claude, at the owner's request ("can you make all final reviews to the structure
 **Where this leaves the curriculum**
 
 The structure is in a good state to move forward. Nothing structural is left to fix. What remains is the owner's word on the plans and volume reviews listed in [QUESTIONS.md](../QUESTIONS.md#decisions-that-let-the-curriculum-move-forward-2026-12-17).
+
+## CR-17 · Final audit of Volume I before it is written (2026-12-22)
+
+The owner asked for one last look at the four first volumes against the second and third volumes, now that all eight of those are written. All 38 Volume I chapter plans were read in full and checked in three ways:
+
+1. **What the written books cite.** Each of the 313 sentences in the second and third volumes that names a Volume I section was compared with what that section's plan promises.
+2. **What nobody teaches.** Every reference card that no written book cites was looked up in the Volume I plans, to find standard contest facts with no home in any of the twelve books.
+3. **The plans themselves.** Every "Independent check" was solved again (all 38 answers are right), and every pointer to a later chapter was compared with the section titles that exist.
+
+**Result.** The order of the chapters and sections is right, and none was added, removed, moved or renumbered. The gaps were facts inside sections, and each now has a line in the plan of the section where it belongs.
+
+**Cited by a written book, but not promised by the plan**
+
+| Section | Added | Used by |
+|---|---|---|
+| A1.4.2 | Exponent laws for rational exponents proved for a positive base; $a<b$ exactly when $a^n<b^n$ for positive numbers | A2.2, A2.11 |
+| A1.10.2 | A nonzero polynomial of degree $n$ has at most $n$ roots; the sum of the roots read from an expanded product | A2.5 |
+| A1.10.5 | Quotient and remainder are unique, and rational coefficients stay rational | A2.13 |
+| G1.4.1 | Acute, right or obtuse from the squares of the sides | A2.16, G2.3 |
+| G1.4.2 | Height and area of an equilateral triangle | G2.1 |
+| G1.7.2 | The converses: a perpendicular to a radius at its endpoint is a tangent, and a chord is perpendicular to the radius through its midpoint | G2.2 |
+| G1.7.5 | Angle between two chords that cross inside a circle | G2.4 |
+| N1.7.1 | Powers and integer polynomials respect congruence | N2.2 |
+| C1.3.1, C1.3.3 | Subsets with no two consecutive numbers; the name *composition* | C2.3, C2.8 |
+
+**Standard contest facts with no home in Volume I**
+
+Most of these were taught in none of the books. A few were first met later (tangent circles in G2.6.7, the inradius of a right triangle inside G2.8.1, the rectangle identity in a G3.11 solution), although ordinary AMC problems need them early.
+
+- *Algebra:* the square of $a+b+c$ (A1.1.2), the factors of $a^n+b^n$ for odd $n$ (A1.9.2), adding equal ratios (A1.3.1), $|a+b|\le|a|+|b|$ (A1.8.3), and $1^2+\cdots+n^2$ and $1^3+\cdots+n^3$ (A1.9.3; until now only A3.7).
+- *Geometry:* the angle between two secants or tangents that meet outside a circle (G1.7.5), tangent circles (G1.7.2), circular segments and the region within a given distance of a polygon (G1.7.3), the midsegment and diagonals of a trapezoid (G1.5.3), area from perpendicular diagonals (G1.5.2), the inradius of a right triangle (G1.6.2), a square inscribed in a triangle (G1.3.1), $PA^2+PC^2=PB^2+PD^2$ in a rectangle (G1.4.5), and the side area of a cone by unrolling (G1.9.2).
+- *Number theory:* equal remainders (N1.1.1), primes next to multiples of $6$ (N1.2.1), $1001$, $999$ and repeated blocks (N1.2.2), $a=gx$, $b=gy$ and "when does $n+3$ divide $n^2+5$" (N1.3.1, N1.3.2), factoring out a factorial (N1.4.3), ordered pairs with a given least common multiple (N1.4.6), and placing digits for the largest or smallest result (N1.5.4).
+- *Combinatorics:* diagonals of a polygon and handshakes (C1.2.2), and the center of a magic square (C1.10.4).
+
+**Pointers fixed.** N1.5 and C1.5 announced the wrong next chapter. G1.8.6 pointed to C2.7 for lattice points, which C2.7 does not treat; it now points to G2.13.4, where the shoelace formula is proved. In Geometry II, G2.5.5 cited G1.6.2 for the angle bisector theorem; it is G1.3.4.
+
+**Left out on purpose.** Clock and calendar drills stay out (CR-13). Cards marked Olympiad are not given a home in Volume I.
