@@ -316,7 +316,7 @@ Complex numbers are allowed, so both cases occur. The sum is $548+612=\boxed{116
       slug: "2021-smt-algebra-4",
       answer: "7",
       solution: String.raw`With $s=x+y$ and $p=xy$, the first equation gives $p=\frac{s^2-31}2$. The second is $s^3-3ps=154$, so $s^3-\frac32s\left(s^2-31\right)=154$, that is
-$$s^3-93s+308=0=(s-7)\left(s^2+7s-44\right)=(s-7)(s-4)(s+11).$$
+$$\begin{aligned}0&=s^3-93s+308\\&=(s-7)\left(s^2+7s-44\right)=(s-7)(s-4)(s+11).\end{aligned}$$
 Each value of $s$ gives a pair of complex numbers $x$, $y$ (the roots of $t^2-st+p$), and the question allows complex $x$ and $y$, so all three values occur. The largest is $\boxed7$. By the realness test of {{ref:triples}}, the pairs with $s=7$ ($p=9$) and $s=4$ ($p=-\frac{15}2$) are real and the pair with $s=-11$ ($p=45$) is not, so the answer would be the same for real $x$ and $y$.`
     },
     "p-count": {
