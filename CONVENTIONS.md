@@ -579,6 +579,8 @@ caught only because the census read 554/556.
 
 ## 7. Verify, in this order
 
+**Check only what changed (owner, 2026-12-22).** Run the checks below that apply to the files you changed, not the whole list; GitHub runs the gates on the pull request, and you look at them once later ([CLAUDE.md](CLAUDE.md), "Running the checks in a cloud session").
+
 **The handoff rule (2026-10-16).** After every major change, every finished step, and the start of every new step, update "Current state" at the top of `PLAN.md`, add an entry to `CHANGELOG.md`, and push. New chats start from that block (`CLAUDE.md` sends them there), so it must never be stale.
 
 ```bash
@@ -911,7 +913,7 @@ See `MIGRATION-NOTES.md` for the full answers.
 - Before drawing a figure, check `PROB["<slug>"]` does not exist (`check-statements.py` fails on a duplicate). A new helper used in `problem-diagrams.js` goes into its `GEO_KIT` import list (a missing `rotv` once made the whole file fail to load). `check-diagrams.py` fails when an `ok` self-check prints MISMATCH.
 
 **Working safely.**
-- Commit only after every gate passes: chain the commit after the gates with `&&`, never `;`.
+- Commit only after the gates that apply to the change pass (CLAUDE.md, "Running the checks in a cloud session"): chain the commit after them with `&&`, never `;`.
 - Never edit a source file with a slice-and-replace that is not checked afterwards (a mis-sliced edit to `js/app.js` once deleted a block). Check syntax (`node --check`, `new Function(text)` or `jsc`) after any large edit.
 - Serve pages with `python3 -m http.server 8765`, started and killed by PID inside one command, after `curl -s -o /dev/null -w '%{http_code}' localhost:8765/` prints `000` (the port is free). Never `pkill -f http.server`, which kills the calling shell.
 - `node tools/check-pages.js '#/f/<id>' ...` prints only light 1280 rows and FAIL rows, so no FAIL means all four modes passed.

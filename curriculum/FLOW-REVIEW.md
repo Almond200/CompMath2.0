@@ -244,4 +244,4 @@ Claude, at the owner's request ("can you make all final reviews to the structure
 
 **Where this leaves the curriculum**
 
-The structure is in a good state to move forward. Nothing structural is left to fix. What remains is the owner's word on the plans and volume reviews listed in [QUESTIONS.md](../QUESTIONS.md#decisions-that-let-the-curriculum-move-forward-2026-12-17-open).
+The structure is in a good state to move forward. Nothing structural is left to fix. What remains is the owner's word on the plans and volume reviews listed in [QUESTIONS.md](../QUESTIONS.md#decisions-that-let-the-curriculum-move-forward-2026-12-17).

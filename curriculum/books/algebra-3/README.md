@@ -12,7 +12,7 @@
 
 **Instructional approach.** Start each chapter with a deceptively approachable exploration; move from guided structural examples to unlabeled mixed problems. Proofs justify transformations and completeness, rather than being the sole objective.
 
-**Architecture under review.** [Series plan and acceptance criteria](../../VOLUME-III.md) · [Worked diagnostics and competition checks](../../A3-STRESS-TESTS.md). Each chapter opens with its prerequisite audit. Each section lists dependencies and the argument or decision to develop. All ten chapters, the front and back matter and the [Algebra III Review](../../packets/A3-review.md) are written and in the preview ([read-through](../../reviews/A3-review.md)).
+**Architecture approved by the owner on 2026-12-17 (CR-12).** [Series plan and acceptance criteria](../../VOLUME-III.md) · [Worked diagnostics and competition checks](../../A3-STRESS-TESTS.md). Each chapter opens with its prerequisite audit. Each section lists dependencies and the argument or decision to develop. All ten chapters, the front and back matter and the [Algebra III Review](../../packets/A3-review.md) are written and in the preview ([read-through](../../reviews/A3-review.md)).
 
 ## Chapter contents
 
