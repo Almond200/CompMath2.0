@@ -4409,6 +4409,7 @@ window.MATH_CURRICULUM_SHELF = {
   "combinatorics-3/C3.5",
   "combinatorics-3/C3.6",
   "combinatorics-3/C3.7",
-  "combinatorics-3/C3.8"
+  "combinatorics-3/C3.8",
+  "combinatorics-3/C3.9"
  ]
 };
