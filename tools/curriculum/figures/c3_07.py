@@ -41,7 +41,7 @@ keep(f)
 pts = [deg(90 - 60 * k) for k in range(6)]
 f = Fig("axes", "A ring of six beads at the corners of a regular hexagon. Three solid lines pass through opposite beads; three dashed lines pass through the midpoints of opposite sides, between beads",
         "The six reflections of a ring of six: axes through two opposite beads (solid) fix those beads and swap the other four in pairs; axes between beads (dashed) swap all six in three pairs.",
-        (-1.6, 1.6, -1.5, 1.5), width=230)
+        (-1.6, 1.6, -1.5, 1.5), width=233)
 for k in range(6): f.seg(pts[k], pts[(k + 1) % 6], "aux")
 for k in range(3): f.seg(mul(pts[k], 1.35), mul(pts[k + 3], 1.35), "key")
 for k in range(3):

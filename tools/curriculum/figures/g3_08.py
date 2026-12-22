@@ -324,7 +324,7 @@ assert close(T_.imag, -0.5) and close(abs(T_), 4 * sqrt(21) / 21) and abs(a - b)
 k4 = ccenter(b, c, h); assert close(abs(k4 - b), abs(k4)) 
 f = Fig("chmmc21", "Triangle ABC in the unit circle with angle A 60 degrees, its orthocenter H, the circle through B, H, O and C dashed, and the line OH meeting BC at T",
         "Since $B$, $H$, $O$, $C$ are concyclic, $A=60^\\circ$, and with $b+c=-i$ the orthocenter is $h=a-i$. Line $OH$ meets $BC$ at $T$.",
-        (-1.5, 1.5, -1.9, 1.3), width=420)
+        (-1.5, 1.5, -1.9, 1.3), width=423)
 f.circle((0, 0), 1); f.circle(P(k4), abs(k4 - b), "aux"); poly(f, [a, b, c]); seg(f, 0, h, "key")
 f.dot((0, 0)); f.tag((0, 0), "O", at=30)
 names(f, ((a, "A", 150), (b, "B", 210), (c, "C", -30), (h, "H", 200), (T_, "T", -60)))

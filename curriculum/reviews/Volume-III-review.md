@@ -19,6 +19,10 @@ One pass over Geometry III, Algebra III, Number Theory III and Combinatorics & P
 | A figure label under 11 px on a phone | C3.3 `noadj` | Redrawn with larger numbers. |
 | Dollar signs inside formulas | C3.3 `p-queue` (tickets), C3.4 (the gambler) | Written as words, as elsewhere in the shelf. |
 
+## Figures that came out differently on another machine
+
+GitHub's check failed once because G3.12's `aime22` listed three equally distant points in an order set by the last bit of the arithmetic. They are now sorted by angle. Rerunning every figure script with last-bit noise showed a second cause: `geometry3.py` cut the width of a square figure down to 459 or 460 by the same accident (G3.2, G3.3 and G3.5). Both are fixed, and two Volume III figures with a coordinate exactly between two roundings (C3.7 `axes`, G3.8 `chmmc21`) were resized slightly.
+
 ## Figures added
 
 - **Geometry III Review** (22): every problem but two. `rv-aime88` (a slope through a centroid) and `rv-hmmt17n` (a radius in the coordinates of a tetrahedron) are computed from coordinates in one line, so they have none. The figures stand in the solutions, so they give nothing away.
