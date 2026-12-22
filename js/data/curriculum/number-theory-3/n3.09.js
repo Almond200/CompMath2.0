@@ -3,7 +3,7 @@ window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
 window.MATH_CURRICULUM["number-theory-3/N3.9"] = {
   title: "Advanced Integer Extremes, Floors and Mixed Number Theory",
   opening: {
-    body: String.raw`Algebra II defined the floor function and proved its identities (A2.7), and Number Theory II closed with a chapter that mixed its tools (N2.11). This last chapter of the book turns a floor sum into a lattice count that can be shortened by exchanging the axes, bounds the denominators of fractions in a window, optimizes over blocks of equal quotients, and decides which integers can be built from given pieces. It ends with a laboratory in which the first task is to choose among these tools.
+    body: String.raw`Algebra II defined the floor function and proved its identities (A2.7.4), and Number Theory II closed with a chapter that mixed its tools (N2.11). This last chapter of the book turns a floor sum into a lattice count that can be shortened by exchanging the axes, bounds the denominators of fractions in a window, optimizes over blocks of equal quotients, and decides which integers can be built from given pieces. It ends with a laboratory in which the first task is to choose among these tools.
 
 Start with a count below a sloping line, done in two directions.
 
@@ -19,12 +19,12 @@ Section 2 counts fractions with bounded denominators in the same way and finds t
 
 ### From the earlier chapters
 
-The chapter uses the floor identities of A2.7, the least representatives of N3.6.5, the two-coin bound of N2.8 and the factorial base of N3.8.
+The chapter uses the floor identities of A2.7.4, the least representatives of N3.6.5 and the two-coin bound of N2.8.2.
 
 ### What you need
 
-- $\lfloor x+n\rfloor=\lfloor x\rfloor+n$ for every integer $n$, and $\lfloor x\rfloor+\lfloor-x\rfloor$ is $0$ when $x$ is an integer and $-1$ otherwise (A2.7).
-- The number of multiples of $d$ among $1,\dots,N$ is $\left\lfloor\frac Nd\right\rfloor$ (N1.1).
+- $\lfloor x+n\rfloor=\lfloor x\rfloor+n$ for every integer $n$, and $\lfloor x\rfloor+\lfloor-x\rfloor$ is $0$ when $x$ is an integer and $-1$ otherwise (A2.7.4).
+- The number of multiples of $d$ among $1,\dots,N$ is $\left\lfloor\frac Nd\right\rfloor$ (N1.1.4).
 - $0+1+\dots+(n-1)=\binom n2$.
 - For pieces with least element $a$, the least sum in each class modulo $a$ decides which integers are sums (N3.6.5).`
   },
@@ -98,7 +98,7 @@ Let $\alpha>0$ and $n\ge1$.
 1. The number of pairs $(a,b)$ with $1\le b\le n$, $a\ge1$ and $\frac ab\le\alpha$ is $F(n)=\sum_{b=1}^n\lfloor\alpha b\rfloor$. If $R(n)$ counts those with $\gcd(a,b)=1$, then
 
 $$\begin{gathered}F(n)=\sum_{d=1}^nR\left(\left\lfloor\frac nd\right\rfloor\right),\\R(n)=F(n)-\sum_{d=2}^nR\left(\left\lfloor\frac nd\right\rfloor\right).\end{gathered}$$
-2. __The boundary.__ If $\alpha=\frac pq$ in lowest terms, the condition $\frac ab<\alpha$ instead of $\le$ removes exactly one reduced fraction when $q\le n$, namely $\frac pq$, and $\left\lfloor\frac nq\right\rfloor$ unreduced ones.
+2. __The boundary.__ If $\alpha=\frac pq$ in lowest terms, the condition $\frac ab<\alpha$ instead of $\le$ removes exactly one reduced fraction when $q\le n$, namely $\frac pq$. From the count $F(n)$ of all pairs it removes $\left\lfloor\frac nq\right\rfloor$, the pairs $(kp,kq)$.
 3. __The determinant bound.__ If $\frac ab<\frac cd$ with $bc-ad=1$, then every fraction $\frac xy$ strictly between them has $y\ge b+d$, and the only one with $y=b+d$ is the mediant $\frac{a+c}{b+d}$.
 :::
 
@@ -175,7 +175,7 @@ The method is: write the objective on each block, take the endpoint that part 2 
     "N3.9.4": {
       body: String.raw`### Which integers can be built
 
-Number Theory II found the largest amount that two coprime coins cannot pay (N2.8), and Section N3.6.5 proved that a table of least representatives settles the question for any set of pieces. This section is a second pass: it uses that table where the pieces come from a formula or a rule, and where some classes are empty.
+Number Theory II found the largest amount that two coprime coins cannot pay (N2.8.2), and Section N3.6.5 proved that a table of least representatives settles the question for any set of pieces. This section is a second pass: it uses that table where the pieces come from a formula or a rule, and where some classes are empty.
 
 __The table, recalled.__ Let $A$ be a set of positive integers with least element $a$, and let $M$ be the set of sums of elements of $A$, with repetition and with $0$. For each residue $r$ modulo $a$ let $t_r$ be the least element of $M$ in the class of $r$, when the class meets $M$. By the least representatives of N3.6.5:
 - an integer $n\ge0$ is in $M$ exactly when its class has an entry $t_r$ and $n\ge t_r$;
@@ -183,9 +183,11 @@ __The table, recalled.__ Let $A$ be a set of positive integers with least elemen
 
 __Building it.__ The table is found by a short search: start from $t_0=0$, add each piece to each entry found so far, and keep the least value in each class. The certificate of N3.6.5 proves the result least: each entry plus each piece is at least the entry of the class it lands in. When there are infinitely many pieces, as with the numbers $n^2-1$ or the factorials, only the pieces below the largest entry matter, since a sum that uses a larger piece exceeds the entry of its class.
 
-__Empty classes.__ If every piece lies in a set closed under addition that misses some class (all multiples of $d$, all residues in $\{0,2\}$ modulo $3$, all at least $c$), every sum lies in that set too. Then a class without an entry is an obstruction: no integer in it is a sum, however large. A size bound works the same way, since a sum of $k$ pieces is at least $k$ times the least piece.
+__Empty classes.__ If every piece is a multiple of $d$, so is every sum, and a class modulo $a$ that holds no multiple of $d$ has no entry. Such a class is an obstruction: no integer in it is a sum, however large. An unreached class is not yet an empty one, though. The pieces $3$ and $8$ lie in the classes $0$ and $2$ modulo $3$, but $8+8=16$ reaches the class of $1$. A size bound obstructs in another way, since a sum of $k$ pieces is at least $k$ times the least piece.
 
 {{item:c-table}}
+
+{{item:c-empty}}
 
 {{item:e-hmmt98}}
 
@@ -211,7 +213,7 @@ The problems in this section do not say which section they belong to. Before com
 
 Algebra II met such a shortcut in A2.7, where opposite terms of a floor sum were paired: every pair contributed $-1$ except the few whose terms were integers, and finding those few was the whole proof.
 
-The first Example is the specification's test of this section, a common multiple whose divisors are paired.
+The first Example pairs the divisors of a common multiple.
 
 {{item:e-hmmt23}}
 
@@ -230,7 +232,7 @@ The first Example is the specification's test of this section, a common multiple
     body: String.raw`### What this chapter established
 
 - __Floor sums.__ Normalizing and exchanging the axes shortens a floor sum like a step of the Euclidean algorithm; reciprocity counts a full period, and the exchange for a curve counts the points on it once.
-- __Fractions.__ Reduced fractions below a line are counted by subtracting the scaled copies; the boundary loses one reduced fraction and $\left\lfloor\frac nq\right\rfloor$ unreduced ones; two fractions with determinant $1$ have nothing with a smaller denominator between them.
+- __Fractions.__ Reduced fractions below a line are counted by subtracting the scaled copies; a strict inequality at $\frac pq$ loses one reduced fraction, and $\left\lfloor\frac nq\right\rfloor$ of all the pairs; two fractions with determinant $1$ have nothing with a smaller denominator between them.
 - __Blocks.__ The quotient $\left\lfloor\frac Nk\right\rfloor$ has at most $2\sqrt N$ values; on each block the remainder is monotone, so an endpoint wins, and a residue restriction moves to the nearest allowed endpoint.
 - __Representability.__ The least representatives of N3.6.5, built by a search, decide which integers are sums of the pieces; when the pieces are infinitely many, only those below the largest entry matter, and an empty class or a size bound is an obstruction.
 - __Choosing a tool.__ Identify the count, the period and its transient, and test any shortcut on the boundary before using it.
@@ -342,7 +344,7 @@ __$K=9$.__ For $512\le n\le1023$, $f(n)=9n-1013$, so $n\mid1013$. As $1013$ is p
       kind: "practice",
       slug: "2021-lehigh-math-contest-28",
       answer: "1706",
-      hints: [String.raw`The condition says that the line $x=\sqrt2\,y$ passes through the open square $(m,m+1)\times(n,n+1)$.`],
+      hints: [String.raw`What do the two inequalities say about the line $x=\sqrt2\,y$ and the unit square with lower left corner $(m,n)$?`],
       solution: String.raw`__Squares crossed by a line.__ The condition is $\sqrt2\,n<m+1$ and $m<\sqrt2(n+1)$, that is, the intervals $\left(\sqrt2\,n,\sqrt2(n+1)\right)$ and $(m,m+1)$ overlap. So $(m,n)$ is counted exactly when the line $x=\sqrt2\,y$ passes through the open unit square $(m,m+1)\times(n,n+1)$.
 
 __The box.__ The squares with $1\le m,n\le1000$ fill the box $[1,1001]\times[1,1001]$. The line enters it through the bottom edge at $(\sqrt2,1)$ and leaves through the right edge at $\left(1001,\frac{1001}{\sqrt2}\right)$, with $\frac{1001}{\sqrt2}\approx707.8$.
@@ -362,13 +364,13 @@ $$\begin{aligned}R(1)&=F(1)=0,\\R(2)&=F(2)-R(1)=1,\\R(3)&=F(3)-2R(1)=3,\\R(5)&=F
 Then
 $$\begin{aligned}R(10)&=33-\left(R(5)+R(3)+2R(2)+5R(1)\right)\\&=33-12=\boxed{21}.\end{aligned}$$
 
-__A check.__ $R(5)=7$ lists $\frac12,\frac13,\frac23,\frac14,\frac15,\frac25,\frac35$. The specification's stress test asks for exactly this count.`
+__A check.__ $R(5)=7$ lists $\frac12,\frac13,\frac23,\frac14,\frac15,\frac25,\frac35$.`
     },
     "c-strict": {
       kind: "checkpoint",
       answer: "20",
       q: String.raw`How many of the $21$ fractions satisfy the strict inequality $\frac ab<\frac23$?`,
-      solution: String.raw`By part 2 of {{ref:farey}}, the strict inequality removes the one reduced fraction $\frac23$, leaving $\boxed{20}$. Among the $33$ unreduced pairs counted by $F(10)$, the strict inequality removes $\frac23,\frac46,\frac69$: $\left\lfloor\frac{10}3\right\rfloor=3$ of them.`
+      solution: String.raw`By part 2 of {{ref:farey}}, the strict inequality removes the one reduced fraction $\frac23$, leaving $\boxed{20}$. Among all $33$ pairs counted by $F(10)$, reduced or not, the strict inequality removes $\frac23,\frac46,\frac69$: $\left\lfloor\frac{10}3\right\rfloor=3$ of them.`
     },
     "c-mediant": {
       kind: "checkpoint",
@@ -429,13 +431,13 @@ The count is $\boxed{7}$.`
 - $q=3$: $25<k\le33$. The best is $k=26$, with remainder $22$.
 - $q\ge4$: $k\le25$, so the remainder is at most $24$.
 
-__The answer.__ The maximum is $\boxed{32}$, at $k=34$. In general the first block wins: its left end sits just above $\frac N3$ and leaves about $\frac N3$, while every later block leaves less than about $\frac N4$. The Challenge Problems use this.`
+__The answer.__ The maximum is $\boxed{32}$, at $k=34$. The first block won here, but the later ones had to be checked.`
     },
     "c-odd": {
       kind: "checkpoint",
       answer: "330",
       q: String.raw`Find the largest remainder when $1000$ is divided by an odd integer $k$ with $1\le k\le500$.`,
-      solution: String.raw`The first block is $333<k\le500$. By part 3 of {{ref:blocks}}, the best allowed $k$ is the least odd one, $335$, with remainder $1000-670=\boxed{330}$. Later blocks have $k\le333$ and remainders at most $332$, but there the second block's left end gives only $1000-3\cdot251=247$, and later blocks less than $250$.`
+      solution: String.raw`The first block is $333<k\le500$. By part 3 of {{ref:blocks}}, the best allowed $k$ is the least odd one, $335$, with remainder $1000-670=\boxed{330}$. On the second block, $250<k\le333$, the left end gives only $1000-3\cdot251=247$, and every later block has $k\le250$, so a remainder below $250$.`
     },
     "e-lehigh10": {
       kind: "example",
@@ -473,7 +475,7 @@ $$p_N=1-\frac{o^2+f^2-g^2}{N^2}.$$
 
 __Deviations by residue.__ Write $o=\frac N2+\alpha$, $f=\frac{4N}5+\beta$ and $g=\frac{2N}5+\gamma$. Then
 $$\begin{aligned}&o^2+f^2-g^2-\tfrac{73}{100}N^2\\&\quad=N\left(\alpha+\tfrac85\beta-\tfrac45\gamma\right)+\left(\alpha^2+\beta^2-\gamma^2\right).\end{aligned}$$
-The deviations depend only on $r=N\bmod10$. For $r=0$ all three are $0$, and $p_N=\frac{27}{100}$. For $r=1$ they are $\frac12,\frac15,\frac35$: the bracket is $\frac{17}{50}$ and the constant $-\frac7{100}$, so the difference is positive for every $N\ge1$. For $r=2,\dots,9$ the bracket is $\frac{12}{25},\frac{41}{50},\frac{24}{25},\frac12,\frac{16}{25},\frac{49}{50},\frac{28}{25},\frac{73}{50}$ and the constant is at least $-\frac3{25}$ (at $r=6$). Since $N\ge r$, the linear term exceeds $\frac{12}{25}\cdot2>\frac3{25}$, so again the difference is positive.
+The deviations depend only on $r=N\bmod10$. For $r=0$ all three are $0$, and $p_N=\frac{27}{100}$. For $r=1$ they are $\frac12,\frac15,\frac35$: the bracket is $\frac{17}{50}$ and the constant $-\frac7{100}$, so the difference is positive for every $N\ge1$. For $r=2,\dots,9$ the bracket is $\frac{12}{25},\frac{41}{50},\frac{24}{25},\frac12,\frac{16}{25},\frac{49}{50},\frac{28}{25},\frac{73}{50}$ and the constant is at least $-\frac3{25}$ (at $r=6$). Since $N\ge r$, the linear term is at least $\frac{12}{25}\cdot2>\frac3{25}$, so again the difference is positive.
 
 __The answer.__ $p_N\le\frac{27}{100}$, with equality exactly when $10\mid N$. So $100a+b=2700+100=\boxed{2800}$.`
     },
@@ -482,6 +484,13 @@ __The answer.__ $p_N\le\frac{27}{100}$, with equality exactly when $10\mid N$. S
       answer: "23",
       q: String.raw`Build the residue table of $\{5,7\}$ modulo $5$, and find the largest integer that is not a sum of $5$s and $7$s.`,
       solution: String.raw`The least sums in the classes $0,1,2,3,4$ are $0,21,7,28,14$ (multiples of $7$). By the least representatives of N3.6.5, the largest missing integer is $28-5=\boxed{23}$, and the number missing is $\frac{0+20+5+25+10}5=12$, which agrees with $\frac{(5-1)(7-1)}2$ from N2.8.`
+    },
+    "c-empty": {
+      kind: "checkpoint",
+      answer: "B",
+      q: String.raw`For the pieces $6$, $10$ and $14$, a student builds the table modulo $6$ and finds $t_0=0$, $t_2=14$ and $t_4=10$, but no entry for the classes $1$, $3$ and $5$. What follows?`,
+      choices: [String.raw`The search stopped too early: large enough sums will fill the other classes.`, String.raw`No odd integer is ever a sum, and $8$ is the largest even integer that is not a sum.`, String.raw`The largest integer that is not a sum is $14-6=8$.`, String.raw`All pieces are even, so every even integer is a sum.`],
+      solution: String.raw`(B). Every piece is a multiple of $2$, so every sum is even and the odd classes stay empty. In the even classes the largest missing integer is $\max t_r-6=14-6=8$. The tempting (C) uses the formula $\max_rt_r-a$, which needs an entry in every class: here $9$, $11$ and every larger odd number are missing too. (A) mistakes an obstruction for an unfinished search, and (D) forgets the size of the pieces: $2$, $4$ and $8$ are not sums.`
     },
     "e-hmmt98": {
       kind: "example",
@@ -516,7 +525,7 @@ __The answer.__ The unobtainable counts are these plus $1$: $2,5,8,11,14$ and $3
       kind: "practice",
       slug: "2013-lehigh-math-contest-36",
       answer: "359",
-      solution: String.raw`__The fewest factorials.__ In any sum of factorials, $i+1$ copies of $i!$ can be replaced by one $(i+1)!$, which lowers the number of terms. Repeating this ends with at most $i$ copies of each $i!$, which is the factorial-base expansion of N3.8 (digits $f_i\le i$), and it is unique. So the fewest factorials adding to $n$ is the digit sum $f_1+f_2+\cdots$ of $n$ in the factorial base.
+      solution: String.raw`__The fewest factorials.__ In any sum of factorials, $i+1$ copies of $i!$ can be replaced by one $(i+1)!$, which lowers the number of terms. Repeating this ends with at most $i$ copies of each $i!$, $n=\sum_if_i\,i!$ with $0\le f_i\le i$. This is the factorial base expansion of $n$, and it is unique: since $\sum_{i<j}i\cdot i!=j!-1$, the places below $j$ can never replace one $j!$, as in an ordinary base. So the fewest factorials adding to $n$ is the digit sum $f_1+f_2+\cdots$ of $n$ in the factorial base.
 
 __The smallest digit sum of $12$.__ We need the least $n$ whose factorial digits add to at least $12$. Below $3\cdot120$ the digit $f_5$ is at most $2$. If $f_5\le1$, the sum is at most $1+2+3+4+1=11$. So $f_5=2$, and the lower digits must reach their maximum, $1+2+3+4=10$:
 $$n=2\cdot120+4\cdot24+3\cdot6+2\cdot2+1=\boxed{359}.$$`
@@ -561,7 +570,7 @@ __The exponent.__ $e=2^{2026}$ is $\equiv0\pmod4$, and modulo $5$ it is $2^{2026
       kind: "practice",
       slug: "2002-aime-i-7",
       answer: "428",
-      hints: [String.raw`Expand to two terms. Which term carries digits to the right of the decimal point, and how does $10^k$ behave modulo $7$?`],
+      hints: [String.raw`Which term of the expansion has the first digits to the right of the decimal point?`],
       solution: String.raw`__The expansion.__ With $x=10^{2002}$, $y=1$ and $r=\frac{10}7$,
 $$\begin{aligned}\left(10^{2002}+1\right)^{10/7}&=10^{2860}+\frac{10}7\cdot10^{858}\\&\quad+\frac{15}{49}\cdot10^{-1144}+\cdots.\end{aligned}$$
 The first term is an integer, and the terms after the second add to less than $10^{-1000}$.
@@ -572,7 +581,7 @@ __The period of $\frac{10^{859}}7$.__ The second term is $\frac{10^{859}}7$. Its
       kind: "practice",
       slug: "2022-hmmt-february-algebra-and-number-theory-5",
       answer: "89800",
-      hints: [String.raw`Between $i^2$ and $(i+1)^2$ the values $\|k\|$ rise to $i$ and fall back; the average up to $J^2-1$ is exactly $\frac J3$.`],
+      hints: [String.raw`What is the average of $\|1\|,\dots,\|n\|$ when $n$ is $3$, $8$ or $15$?`],
       solution: String.raw`__Blocks.__ For $i^2\le k\le(i+1)^2-1$ the values of $\|k\|$ are $0,1,\dots,i,i,\dots,1$, which add to $i(i+1)$. So with $S(n)=\|1\|+\dots+\|n\|$,
 $$S\left(J^2-1\right)=\sum_{i=1}^{J-1}i(i+1)=\frac{(J-1)J(J+1)}3,$$
 and the average at $n=J^2-1$ is exactly $\frac J3$. Let $D(n)=S(n)-100n$, so that $D\left(J^2-1\right)=\frac{(J^2-1)(J-300)}3$.
@@ -634,7 +643,7 @@ Back up: $f(4,3,5,13)=65$, $f(9,13,5,13)=169$, $f(5,0,9,26)=169$, $f(14,18,9,26)
       title: "A larger window",
       answer: "186",
       problem: String.raw`How many reduced fractions $\frac ab$ satisfy $0<\frac ab\le\frac23$ and $b\le30$?`,
-      solution: String.raw`__The unreduced counts.__ With $F(n)=\sum_{b=1}^n\left\lfloor\frac{2b}3\right\rfloor$, the floors for $b=3j+1,3j+2,3j+3$ add to $6j+3$, so $F(3t)=3t^2$. The values needed are $F(1)=0$, $F(2)=1$, $F(3)=3$, $F(4)=5$, $F(5)=8$, $F(6)=12$, $F(7)=16$, $F(10)=33$, $F(15)=75$ and $F(30)=300$.
+      solution: String.raw`__Counting all pairs.__ With $F(n)=\sum_{b=1}^n\left\lfloor\frac{2b}3\right\rfloor$, the floors for $b=3j+1,3j+2,3j+3$ add to $6j+3$, so $F(3t)=3t^2$. The values needed are $F(1)=0$, $F(2)=1$, $F(3)=3$, $F(4)=5$, $F(5)=8$, $F(6)=12$, $F(7)=16$, $F(10)=33$, $F(15)=75$ and $F(30)=300$.
 
 __The recursion.__ By part 1 of {{ref:farey}}, $R(n)=F(n)-\sum_{d=2}^nR\left(\left\lfloor\frac nd\right\rfloor\right)$, and only the values $\left\lfloor\frac{30}d\right\rfloor$ and their own quotients are needed:
 - $R(1)=0$, $R(2)=1$, $R(3)=3$, $R(4)=5-1=4$, $R(5)=8-1=7$;
@@ -668,7 +677,7 @@ Then the quotients $\left\lfloor\frac{30}d\right\rfloor$ for $d=2,\dots,15$ are 
       kind: "practice",
       slug: "2020-hmmt-february-algebra-and-number-theory-5",
       answer: "32/55",
-      hints: [String.raw`With $x=\log_{10}m$, $n_1+\dots+n_{10}=10+\sum_i\lfloor ix\rfloor$. How does this step function change when $x$ increases by $1$, and where does it jump?`],
+      hints: [String.raw`How does $n_1+\dots+n_{10}$ depend on $\log_{10}m$, and what happens to it when $m$ is multiplied by $10$?`],
       solution: String.raw`__A step function.__ The number of digits of $m^i$ is $\lfloor ix\rfloor+1$ with $x=\log_{10}m$. So $N=10+s(x)$ with $s(x)=\sum_{i=1}^{10}\lfloor ix\rfloor$, a nondecreasing step function with $s(x+1)=s(x)+55$.
 
 __The values in one period.__ On $[k,k+1)$, $s$ jumps exactly at the points $k+\frac ji$ with $0\le j<i\le10$, and it is constant between jumps. The distinct jump points are the reduced fractions in $[0,1)$ with denominator at most $10$: $1+\sum_{i=2}^{10}\varphi(i)=1+31=32$ of them. So $s$ takes exactly $32$ of the $55$ integers in $[s(k),s(k)+55)$.
@@ -679,7 +688,7 @@ __Reaching them.__ Each value is taken on an interval of positive length, and fo
       kind: "practice",
       slug: "2023-aime-i-10",
       answer: "944",
-      hints: [String.raw`Write each floor as $\frac{n^2-na}5$ minus a remainder over $5$. The main term vanishes for one $a$.`],
+      hints: [String.raw`How large would the sum be without the floors, and for which $a$ can that be small?`],
       solution: String.raw`__Main term and remainders.__ Let $r_n$ be the remainder of $n^2-na$ modulo $5$. Then
 $$\begin{aligned}5U&=\sum_{n=1}^{2023}\left(n^2-na\right)-\sum r_n\\&=2023\cdot1012\cdot(1349-a)-\sum r_n,\end{aligned}$$
 using $\sum n^2=\frac{2023\cdot2024\cdot4047}6$, $\sum n=\frac{2023\cdot2024}2$ and $4047=3\cdot1349$.
@@ -692,7 +701,7 @@ __The remainders.__ $a\equiv4$, so $n^2-na\equiv n^2+n=n(n+1)\pmod5$, which for 
       kind: "practice",
       slug: "2013-aime-ii-14",
       answer: "512",
-      hints: [String.raw`Compare the first block, $\frac n3<k\le\frac n2$, with all the others.`],
+      hints: [String.raw`For $n=100$, which $k$ gives the largest remainder, and what is the quotient there?`],
       solution: String.raw`__The first block.__ For $\frac n3<k\le\frac n2$ the quotient is $2$, and by part 2 of {{ref:blocks}} the best $k$ is $\left\lfloor\frac n3\right\rfloor+1$. With $n=3t+s$ ($0\le s\le2$) the remainder there is $n-2(t+1)=t+s-2$.
 
 __The other blocks.__ For quotient $3$ the best remainder is $n-3\left(\left\lfloor\frac n4\right\rfloor+1\right)\le\frac n4-\frac34$, and for quotient $4$ or more the remainder is less than $k\le\frac n4$, so at most $\frac n4-1$. Since $t+s-2=\frac{n-s}3+s-2>\frac n4-\frac34$ whenever $n+8s>15$, the first block wins for every $n\ge20$. So $F(n)=\left\lfloor\frac n3\right\rfloor+(n\bmod3)-2$.
@@ -703,18 +712,18 @@ __The sum.__ Over $n=20,\dots,100$: $\sum\left\lfloor\frac n3\right\rfloor=1593$
       kind: "practice",
       slug: "2007-hmmt-february-combinatorics-10",
       answer: "1430",
-      hints: [String.raw`A supported set contains every sum of $8$s and $9$s, so it is decided by which of the $28$ gaps it contains.`, String.raw`Write each gap as $9y-8u$ with $1\le u\le y\le7$. Adding $8$ lowers $u$, adding $9$ raises $y$; count the closed sets in this triangle.`],
+      hints: [String.raw`Which integers must every supported set contain? How many are left to decide?`, String.raw`Each remaining integer is $9y-8u$. How do $u$ and $y$ change when $8$ or $9$ is added?`],
       solution: String.raw`__The gaps.__ $S$ contains $0$ and is closed under $+8$ and $+9$, so it contains every sum $8x+9y$ with $x,y\ge0$. The table of $\{8,9\}$ modulo $8$ (the least representatives of N3.6.5) has the entry $9y$ in the class of $y$, for $0\le y\le7$. So each integer is $8x+9y$ with a unique $0\le y\le7$, and it is a sum of $8$s and $9$s exactly when $x\ge0$. So the positive non-sums, the gaps, are $9y-8u>0$ with $u\ge1$, which means $1\le u\le y\le7$: $28$ gaps in a triangle.
 
 __The closure.__ Adding $8$ to the gap $(u,y)$ gives $(u-1,y)$, a gap or (when $u=1$) a sum; adding $9$ gives $(u,y+1)$, a gap when $y<7$ and a sum when $y=7$. So $S$ is decided by a set $G$ of gaps that is closed under lowering $u$ and raising $y$ within the triangle, and every such $G$ gives a supported set.
 
-__Catalan.__ Such a $G$ is cut off from the rest of the triangle by a staircase: in each row $y$ it contains the cells $u\le h_y$, and closure forces $h_y\le h_{y+1}$ with $0\le h_y\le y$. These staircases are the lattice paths that stay on one side of the diagonal of an $8\times8$ grid, counted by the Catalan number (C2.7) $C_8=\frac1{9}\binom{16}8=\boxed{1430}$.`
+__Catalan.__ Such a $G$ is cut off from the rest of the triangle by a staircase: in each row $y$ it contains the cells $u\le h_y$, and closure forces $h_y\le h_{y+1}$ with $0\le h_y\le y$. These staircases are the lattice paths that stay on one side of the diagonal of an $8\times8$ grid, counted by the Catalan number (C2.7.3) $C_8=\frac1{9}\binom{16}8=\boxed{1430}$.`
     },
     "h-aime15": {
       kind: "practice",
       slug: "2015-aime-i-14",
       answer: "483",
-      hints: [String.raw`On $\left[k^2,(k+1)^2\right)$ the integrand is $kx$. Work with $2A(n)$ modulo $2$.`, String.raw`$(j+1)^4-j^4$ is odd, so the condition becomes $\frac{k(k-1)}2+k(n-k)\equiv0\pmod2$; split by $k$ modulo $4$.`],
+      hints: [String.raw`What is the area over one block $k^2\le x<(k+1)^2$, and when is a half-integer area an integer?`, String.raw`What is the parity of $(j+1)^4-j^4$?`],
       solution: String.raw`__The area.__ For $k^2\le n<(k+1)^2$,
 $$2A(n)=\sum_{j=1}^{k-1}j\left((j+1)^4-j^4\right)+k\left(n^2-k^4\right).$$
 
@@ -727,6 +736,6 @@ __Modulo $2$.__ $(j+1)^4-j^4$ is odd, so the sum is $\equiv\sum_{j=1}^{k-1}j=\fr
 __The count.__ For $2\le n\le1000$, $k$ runs from $1$ to $31$, with $n\ge2$ in block $1$ and $n\le1000$ in block $31$. The blocks $k=4,8,\dots,28$ give $231$; $k=5,9,\dots,29$ give $126$ and $k=1$ gives $1$ ($n=3$); $k=3,7,\dots,27$ give $105$ and $k=31$ gives $20$ ($n=962,\dots,1000$ even). The total is $231+127+125=\boxed{483}$.`
     }
   },
-  review: { title: "Review Problems", items: ["r-arml12", "r-sum", "r-near", "r-farey30", "r-distinct", "r-frob", "r-last"] },
+  review: { title: "Review Problems", items: ["r-near", "r-distinct", "r-frob", "r-last", "r-sum", "r-arml12", "r-farey30"] },
   challenge: { title: "Challenge Problems", items: ["h-hmmt20", "h-aime23", "h-aime13", "h-hmmt07", "h-aime15"] }
 };

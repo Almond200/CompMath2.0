@@ -3,7 +3,7 @@ window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
 window.MATH_CURRICULUM["number-theory-3/N3.8"] = {
   title: "Advanced Digits, Bases and Carry Problems",
   opening: {
-    body: String.raw`Number Theory II wrote a numeral as a polynomial in its base, read periods of decimals as orders, and counted the carries of an addition through the digit sum (N2.10). Those tools answer a question about one end of a numeral at a time: the last digits for divisibility by $8$, the digit sum for divisibility by $9$. This chapter is about conditions that tie the two ends of a numeral together, and about the carries that pass between columns without being written down.
+    body: String.raw`Number Theory II wrote a numeral as a polynomial in its base, read periods of decimals as orders, and counted the carries of an addition through the digit sum (N2.10.1–3). Those tools answer a question about one end of a numeral at a time: the last digits for divisibility by $8$, the digit sum for divisibility by $9$. This chapter is about conditions that tie the two ends of a numeral together, and about the carries that pass between columns without being written down.
 
 Start with an addition that is read from both ends.
 
@@ -19,13 +19,13 @@ Section 1 sets up the column equations and the bounds on carries for any number 
 
 ### From the earlier chapters
 
-The chapter uses numerals as polynomials in the base, digit-sum tests and decimal periods (N2.10), the carries of N2.5, and the Möbius inversion of N3.4.
+The chapter uses numerals as polynomials in the base, digit-sum tests and decimal periods (N2.10.1–3), the carries of N2.5.3, and the Möbius inversion of N3.4.4.
 
 ### What you need
 
-- The numeral $\left(d_k\dots d_1d_0\right)_b$ has the value $d_kb^k+\dots+d_1b+d_0$ (N2.10).
-- $n\equiv S(n)\pmod9$ and $n\equiv A(n)\pmod{11}$, where $S(n)$ is the digit sum and $A(n)=d_0-d_1+d_2-\cdots$ the alternating digit sum (N2.10).
-- For $\gcd(n,b)=1$, the period of $\frac1n$ in base $b$ is the order of $b$ modulo $n$ (N2.10).
+- The numeral $\left(d_k\dots d_1d_0\right)_b$ has the value $d_kb^k+\dots+d_1b+d_0$ (N2.10.2).
+- $n\equiv S(n)\pmod9$ and $n\equiv A(n)\pmod{11}$, where $S(n)$ is the digit sum and $A(n)=d_0-d_1+d_2-\cdots$ the alternating digit sum (N2.10.2).
+- For $\gcd(n,b)=1$, the period of $\frac1n$ in base $b$ is the order of $b$ modulo $n$ (N2.10.5).
 - The number of carries when $a$ and $b$ are added in base $p$ is $v_p\binom{a+b}a$ (N2.5.3).`
   },
   sections: {
@@ -114,7 +114,7 @@ Each difference of a pair is between $-9$ and $9$, and the size of the result bo
     "N3.8.3": {
       body: String.raw`### Summing the column equations
 
-N2.10 proved that adding two numbers lowers the digit sum by $b-1$ for each carry. Summing the column equations of {{ref:column}} with different weights gives that fact for any number of summands, and a second fact for the alternating digit sum. Write $S(x)$ for the digit sum of $x$ in base $10$, and
+N2.10.3 proved that adding two numbers lowers the digit sum by $b-1$ for each carry. Summing the column equations of {{ref:column}} with different weights gives that fact for any number of summands, and a second fact for the alternating digit sum. Write $S(x)$ for the digit sum of $x$ in base $10$, and
 $$A(x)=x_0-x_1+x_2-x_3+\cdots$$
 for its alternating digit sum read from the units digit, so that $A(x)\equiv x\pmod{11}$.
 
@@ -145,29 +145,31 @@ Part 3 describes how digit sums move along consecutive integers: up by one, exce
 
 {{item:c-trail}}
 
+{{item:c-digit}}
+
 {{item:e-eleven}}
 
 ### Practice
 
 {{item:p-smt19}}
 
-{{item:p-aime99}}
-
 {{item:p-amc07}}
+
+{{item:p-aime99}}
 
 {{item:p-hmmt02}}`
     },
     "N3.8.4": {
       body: String.raw`### Rotating a block
 
-N2.10 showed that the repeating block of $\frac1n$ is $\frac{10^k-1}n$ and that rotating a repeating block multiplies the fraction by a power of $10$. Here the block itself is the object. A __word__ of length $k$ in base $b$ is a string of $k$ digits, leading zeros allowed. Its value $W$ satisfies $0\le W\le b^k-1$. Moving the first digit to the end is the __rotation__ of the word.
+N2.10.4 showed that the repeating block of $\frac1n$ is $\frac{10^k-1}n$ and that rotating a repeating block multiplies the fraction by a power of $10$. Here the block itself is the object. A __word__ of length $k$ in base $b$ is a string of $k$ digits, leading zeros allowed. Its value $W$ satisfies $0\le W\le b^k-1$. Moving the first digit to the end is the __rotation__ of the word.
 
 :::theorem rotate | Rotation is multiplication modulo $b^k-1$ | orbits, least periods and primitive words
 Let $W$ be the value of a word of length $k$ in base $b$, and $M=b^k-1$.
 1. The rotation has value $bW-M\cdot d$, where $d$ is the first digit. So it is $\equiv bW\pmod M$, and for $0<W<M$ it is the remainder of $bW$ on division by $M$.
 2. The words $0\dots0$ (value $0$) and $(b-1)\dots(b-1)$ (value $M$) are fixed by rotation. For any other word, the least $r\ge1$ with $r$ rotations returning the word is the order of $b$ modulo $\frac M{\gcd(W,M)}$, and $r\mid k$.
 3. A word has least period $r$ exactly when it is a word $U$ of length $r$ with least period $r$, repeated $\frac kr$ times. Then $W=U\cdot\frac{b^k-1}{b^r-1}$.
-4. The number of words of length $k$ with least period exactly $k$ is $P(k)=\sum_{d\mid k}\mu\left(\frac kd\right)b^d$. They fall into $\frac{P(k)}k$ rotation classes of $k$ words each.
+4. Call a word of length $k$ __primitive__ if its least period is $k$. The number of primitive words is $P(k)=\sum_{d\mid k}\mu\left(\frac kd\right)b^d$. They fall into $\frac{P(k)}k$ rotation classes of $k$ words each.
 :::
 
 __Proof.__ 1. If $W=d\,b^{k-1}+W'$ with $W'<b^{k-1}$, the rotation is $bW'+d=bW-d\left(b^k-1\right)$.
@@ -176,7 +178,7 @@ __Proof.__ 1. If $W=d\,b^{k-1}+W'$ with $W'<b^{k-1}$, the rotation is $bW'+d=bW-
 
 3. If $r$ rotations return the word, its digits repeat with period $r$, and the least such $r$ divides $k$ by part 2. So the word is a block $U$ of length $r$ repeated, and $U$ itself has no smaller period. The value is $U\left(1+b^r+b^{2r}+\cdots\right)=U\cdot\frac{b^k-1}{b^r-1}$.
 
-4. By part 3, each of the $b^k$ words has a least period $d\mid k$, and the words of least period $d$ correspond to the primitive words of length $d$. So $\sum_{d\mid k}P(d)=b^k$, and Möbius inversion (N3.4) gives the formula. A primitive word has $k$ distinct rotations, all primitive.
+4. By part 3, each of the $b^k$ words has a least period $d\mid k$, and the words of least period $d$ correspond to the primitive words of length $d$. So $\sum_{d\mid k}P(d)=b^k$, and Möbius inversion (N3.4.4) gives the formula. A primitive word has $k$ distinct rotations, all primitive.
 
 Two cautions come with part 2. The congruence alone cannot tell the zero word from the all-$(b-1)$ word, since both values are $\equiv0\pmod M$. And a statement about "numbers" whose digits rotate must say whether a leading zero is allowed: the block of $\frac1{17}$ is the word $0588235294117647$, but as a number it has $15$ digits.
 
@@ -269,7 +271,7 @@ __Proof.__ 1. Each term $d_ix^i$ is nondecreasing for $x\ge0$, and $d_kx^k$ is s
 
 4. $\frac1n$ terminates in base $b$ exactly when $\frac{b^t}n$ is an integer for some $t$, that is, when $n\mid b^t$. If every prime of $n$ divides $b$, a large $t$ works, and if a prime of $n$ does not divide $b$, it divides no power of $b$.
 
-Part 1 often settles a problem by itself: a numeral read in a smaller base names a smaller number. Part 3 is the polynomial remainder of the specification: a divisibility question about $P(b)$ for all bases at once becomes a question about a fixed number. Part 4 says that termination depends only on which primes divide the base. So a sum over bases is organized by the set of primes the base contains, and nothing else about the base matters.
+Part 1 often settles a problem by itself: a numeral read in a smaller base names a smaller number. Part 3 is the remainder of a polynomial: a divisibility question about $P(b)$ for all bases at once becomes a question about a fixed number. Part 4 says that termination depends only on which primes divide the base. So a sum over bases is organized by the set of primes the base contains, and nothing else about the base matters.
 
 {{item:c-121}}
 
@@ -505,6 +507,13 @@ __The answer.__ The smallest is $\boxed{695}$, and indeed $695+864=1559$, with d
       q: String.raw`A positive integer $k$ has digit sum $152$ and ends in exactly three nines. What is $S(k+1)$?`,
       solution: String.raw`By part 3 of {{ref:carrysum}}, $S(k+1)=152+1-9\cdot3=\boxed{126}$.`
     },
+    "c-digit": {
+      kind: "checkpoint",
+      answer: "B",
+      q: String.raw`Which statement is true for every positive integer $n$?`,
+      choices: [String.raw`$S(n+1)=S(n)+1$`, String.raw`$S(n+1)-S(n)$ leaves the remainder $1$ on division by $9$.`, String.raw`$S(2n)=2S(n)$`, String.raw`$S(n+9)=S(n)$`],
+      solution: String.raw`(B). By part 3 of {{ref:carrysum}} the difference is $1-9t$. The tempting (D) holds for many $n$ ($S(10)=S(1)$, $S(14)=S(5)$), but only the remainder modulo $9$ is forced: $S(99)=18$ and $S(108)=9$. (A) and (C) are true exactly when the addition has no carries: $S(9)=9$ but $S(10)=1$, and $S(5)=5$ but $S(10)=1$.`
+    },
     "e-eleven": {
       kind: "example",
       title: "Two consecutive digit sums divisible by 11",
@@ -522,7 +531,7 @@ __The answer.__ $n=\boxed{2899999}$, with $S(n)=55$ and $S(n+1)=S(2900000)=11$.`
       answer: "90",
       solution: String.raw`__The possible values.__ If $k$ ends in exactly $t$ nines, part 3 of {{ref:carrysum}} gives $S(k+1)=153-9t$. This is a multiple of $5$ when $9t\equiv153\equiv3\pmod5$, that is, $4t\equiv3$, so $t\equiv2\pmod5$. The values are $t=2,7,12$, giving $135$, $90$ and $45$; $t=17$ gives $0$, which is not the digit sum of a positive integer.
 
-__They occur.__ For $t=12$ take twelve nines (sum $108$) preceded by digits summing to $44$ whose last digit is not $9$, such as $8,9,9,9,9$. The cases $t=2$ and $t=7$ work the same way. The difference is $135-45=\boxed{90}$.`
+__They occur.__ For $t=12$ take twelve nines (sum $108$) preceded by digits summing to $44$ whose last digit is not $9$, such as $9,9,9,9,8$. The cases $t=2$ and $t=7$ work the same way. The difference is $135-45=\boxed{90}$.`
     },
     "p-aime99": {
       kind: "practice",
@@ -562,7 +571,7 @@ __The count.__ $1,5,\dots,2001$ gives $\frac{2001-1}4+1=\boxed{501}$ values.`
       kind: "example",
       title: "The rotations of 142857",
       answer: "6",
-      problem: String.raw`For how many positive integers $n$ is $n\cdot142857$ a rotation of $142857$, that is, a six-digit number obtained by moving some initial block of the digits $1,4,2,8,5,7$ to the end?`,
+      problem: String.raw`For how many positive integers $n$ is $n\cdot142857$ a rotation of $142857$, that is, a six-digit number obtained by moving some initial block of the digits $1,4,2,8,5,7$ (possibly none) to the end?`,
       solution: String.raw`__The value as a fraction of $M$.__ $142857=\frac{999999}7=\frac M7$ with $M=10^6-1$. By part 1 of {{ref:rotate}}, $r$ rotations give the remainder of $10^r\cdot\frac M7$ on division by $M$, which is $\frac M7\cdot\left(10^r\bmod7\right)$.
 
 __The six rotations.__ The powers $10^0,\dots,10^5$ leave remainders $1,3,2,6,4,5$ modulo $7$. So the rotations are $j\cdot142857$ for $j=1,\dots,6$, as {{ref:fig:wheel}} shows:
@@ -660,7 +669,7 @@ __Six digits.__ Now $A=\underline p\,\underline q$ with $p\ge1$, and $A-B+10t$ l
 - If it is $0$, then $B=A+10t$ has the same units digit as $A$: a repeat.
 - If it is $101$, then $B=A+10t-101\ge0$. For $q\ge1$, $B$ has digits $p+t-10$ and $q-1$; for $q=0$, digits $p+t-11$ and $9$. Either way $p+t\ge10$, and with $t\le8$ this needs $p\ge2$.
 
-__The least.__ $p=2$ forces $t=8$ and the digit $p+t-10=0$, which repeats the final $0$; the case $q=0$ would need $p+t\ge11$. So $p\ge3$. With $p=3$: $A-B+10t=101$ needs $A+10t\ge101$, so $t=8$, and $N$ has digits $3,q,1,q-1,8,0$. The smallest $q$ that keeps them distinct is $5$ ($q=0,1,2,4$ each clash). So $N=\boxed{351480}=2020\cdot174$.`
+__The least.__ $p=2$ forces $t=8$ and the digit $p+t-10=0$, which repeats the final $0$; the case $q=0$ would need $p+t\ge11$. So $p\ge3$. With $p=3$: $A-B+10t=101$ needs $30+q+10t\ge101$ with $t$ even, so $t=8$, and $N$ has digits $3,q,1,q-1,8,0$. The smallest $q$ that keeps them distinct is $5$ ($q=0,1,2,3,4$ each clash). So $N=\boxed{351480}=2020\cdot174$.`
     },
     "p-25": {
       kind: "practice",
@@ -759,7 +768,7 @@ __Base 10.__ Of those below $1000$, only $585$ is a palindrome in base $10$. So 
       kind: "practice",
       slug: "1967-ahsme-16",
       answer: "B",
-      solution: String.raw`__The base.__ $(b+2)(b+5)(b+6)=b^3+13b^2+52b+60$ must equal $3b^3+b^2+4b+6$. Reducing modulo $b$ (part 3 of {{ref:base}} with $c=0$) gives $60\equiv6$, so $b\mid54$. The digit $6$ needs $b\ge7$, so $b\in\{9,18,27,54\}$, and the equation $2b^3-12b^2-48b-54=0$, or $b^3-6b^2-24b-27=0$, holds at $b=9$: $729-486-216-27=0$. By part 1 there is only one base.
+      solution: String.raw`__The base.__ $(b+2)(b+5)(b+6)=b^3+13b^2+52b+60$ must equal $3b^3+b^2+4b+6$. Reducing modulo $b$ (part 3 of {{ref:base}} with $c=0$) gives $60\equiv6$, so $b\mid54$. The digit $6$ needs $b\ge7$, so $b\in\{9,18,27,54\}$, and the equation $2b^3-12b^2-48b-54=0$, or $b^3-6b^2-24b-27=0$, holds at $b=9$: $729-486-216-27=0$. The other three candidates fail: for $b\ge18$, $b^3-6b^2-24b-27=b\left(b(b-6)-24\right)-27\ge18(18\cdot12-24)-27>0$.
 
 __The sum.__ $s=(b+2)+(b+5)+(b+6)=3b+13=40=4\cdot9+4$, which is $44_9$: $\boxed{\textbf{(B)}}$.`
     },
@@ -844,7 +853,7 @@ __The count.__ For each of the $9\cdot10=90$ pairs $(a,b)$, the residue of $c$ i
       kind: "practice",
       slug: "2016-aime-i-8",
       answer: "162",
-      hints: [String.raw`Write $s(p)$ in terms of the hundreds-column sum $A$ and the units-column sum $C$.`],
+      hints: [String.raw`Which column sums does the units digit of $s(p)$ depend on? Which of the three sums matters most for its size?`],
       solution: String.raw`__The column sums.__ Let $A$, $B$, $C$ be the sums of the hundreds, tens and units digits. Then $A+B+C=45$ and
 $$s=100A+10B+C=90A-9C+450.$$
 
@@ -858,7 +867,7 @@ __The count.__ Each of the $3$ choices of the units set fixes the tens set, and 
       kind: "practice",
       slug: "1985-ahsme-29",
       answer: "C",
-      hints: [String.raw`With $R=11\dots1$, $9R=10^n-1$. For $0<X<10^n$, what is the digit sum of $X\left(10^n-1\right)$?`],
+      hints: [String.raw`Can you write $9ab$ with a factor $10^{1985}-1$? What does multiplying by $99$ or $999$ do to a short number?`],
       solution: String.raw`__A lemma.__ If $0<X<10^n$, then
 $$X\left(10^n-1\right)=(X-1)\cdot10^n+\left(10^n-X\right),$$
 and the second part is $\left(10^n-1\right)-(X-1)$. Written with $n$ digits, its digits are $9$ minus those of $X-1$, with no borrows. So the digit sum is $S(X-1)+9n-S(X-1)=9n$.
@@ -871,7 +880,7 @@ $X=4R=44\dots4$ has $n$ digits, so $0<X<10^n$, and the trailing factor $10$ adds
       kind: "practice",
       slug: "2016-hmmt-february-algebra-7",
       answer: "14",
-      hints: [String.raw`Write $A$ as a sum of terms $2^{10i}\cdot10^{e_i}$ and find the power of $2$ dividing each term other than the last.`],
+      hints: [String.raw`What power of $2$ divides the block $2^{10i}$ once its place in the concatenation is included?`],
       solution: String.raw`__The terms.__ $2^{10j}=10^{3j}\cdot1.024^j$, and $1\le1.024^j<10$ for $j\le97$, so $2^{10j}$ has $L_j=3j+1$ digits. The term $2^{10i}$ is followed by the later terms, so
 $$A=\sum_{i=1}^n2^{10i}\cdot10^{e_i},\qquad e_i=\sum_{j=i+1}^nL_j.$$
 The last term is $2^{10n}$ itself, so the condition is that $2^{170}$ divides the sum of the terms $i<n$.
@@ -886,7 +895,7 @@ __The answer.__ For $n=14$, every term $i\le13$ has valuation at least $v(13)=17
       kind: "practice",
       slug: "2000-aime-ii-14",
       answer: "495",
-      hints: [String.raw`$(i+1)!-i!=i\cdot i!$. Telescope a difference of two factorials.`, String.raw`Pair the terms as $16!+\sum_j\left[(32j+16)!-(32j)!\right]$; each bracket writes the largest allowed digit in a block of sixteen places.`],
+      hints: [String.raw`What is the factorial base expansion of $5!-2!$?`, String.raw`How can the given sum be grouped so that every bracket is a difference of that kind?`],
       solution: String.raw`__A difference of factorials.__ $(i+1)!-i!=i\cdot i!$, so for $a<c$,
 $$c!-a!=\sum_{i=a}^{c-1}i\cdot i!.$$
 In the factorial base this is the digit $f_i=i$, the largest allowed, in every place from $a$ to $c-1$.
@@ -901,10 +910,10 @@ __The alternating sum.__ $f_{16}=1$ enters with sign $(-1)^{17}=-1$. In a block,
       kind: "practice",
       slug: "2023-hmmt-february-algebra-and-number-theory-9",
       answer: "81",
-      hints: [String.raw`Show that $s_b(m)=m-(b-1)\sum_{j\ge1}\left\lfloor\frac m{b^j}\right\rfloor$.`, String.raw`Write both given sums with this formula. A double sum of $\left\lfloor\frac n{20^j23^i}\right\rfloor$ appears in both; eliminate it.`],
+      hints: [String.raw`How is $s_b(m)$ related to $m$ and the floors $\left\lfloor\frac m{b^j}\right\rfloor$?`, String.raw`After that, which double sum appears in both of the given sums?`],
       solution: String.raw`__The digit-sum formula.__ If $m=\sum_jd_jb^j$, then $\left\lfloor\frac m{b^k}\right\rfloor=\sum_{j\ge k}d_jb^{j-k}$, and summing over $k\ge1$ gives $\sum_jd_j\left(1+b+\dots+b^{j-1}\right)=\sum_jd_j\frac{b^j-1}{b-1}$. So
 $$s_b(m)=m-(b-1)\sum_{k\ge1}\left\lfloor\frac m{b^k}\right\rfloor,$$
-which is part 1 of {{ref:carrysum}} for the base-$b$ carries.
+which agrees with part 1 of {{ref:carrysum}} in base $b$: counting up to $m$ by adding $1$ makes $\sum_{k\ge1}\left\lfloor\frac m{b^k}\right\rfloor$ carries.
 
 __The two sums.__ Let $P=\sum_{i\ge1}\left\lfloor\frac n{23^i}\right\rfloor$, $Q=\sum_{j\ge1}\left\lfloor\frac n{20^j}\right\rfloor$, and $D=\sum_{i,j\ge1}\left\lfloor\frac n{23^i20^j}\right\rfloor$, using $\left\lfloor\frac{\lfloor n/x\rfloor}y\right\rfloor=\left\lfloor\frac n{xy}\right\rfloor$. Terms with $23^i>n$ or $20^j>n$ are $0$, so the sums in the problem run over all $i,j\ge1$:
 $$\begin{aligned}103&=\sum_is_{20}\left(\left\lfloor\tfrac n{23^i}\right\rfloor\right)=P-19D,\\115&=\sum_js_{23}\left(\left\lfloor\tfrac n{20^j}\right\rfloor\right)=Q-22D.\end{aligned}$$
@@ -914,6 +923,6 @@ $$\begin{aligned}&22\cdot103-19\cdot115\\&\quad=22(P-19D)-19(Q-22D)\\&\quad=22P-
 So the answer is $2266-2185=\boxed{81}$.`
     }
   },
-  review: { title: "Review Problems", items: ["r-arml09", "r-lehigh06", "r-pumac19", "r-rev999", "r-pal5", "r-six"] },
+  review: { title: "Review Problems", items: ["r-arml09", "r-rev999", "r-pal5", "r-six", "r-lehigh06", "r-pumac19"] },
   challenge: { title: "Challenge Problems", items: ["h-aime16", "h-ahsme85", "h-hmmt16", "h-aime00", "h-hmmt23"] }
 };
