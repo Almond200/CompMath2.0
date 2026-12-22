@@ -13773,7 +13773,7 @@ window.MATH_PROBLEM_RATINGS = {
     "2019-bmmt-individual-16": {"elo":700,"source":"manual"},
     "2019-bmmt-individual-17": {"elo":800,"source":"manual"},
     "2019-bmmt-individual-18": {"elo":850,"source":"manual"},
-    "2019-bmmt-individual-19": {"elo":750,"source":"manual"},
+    "2019-bmmt-individual-19": {"elo":1350,"source":"manual"},
     "2019-bmmt-individual-2": {"elo":100,"source":"manual"},
     "2019-bmmt-individual-20": {"elo":1100,"source":"manual"},
     "2019-bmmt-individual-3": {"elo":150,"source":"manual"},

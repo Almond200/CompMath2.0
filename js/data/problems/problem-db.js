@@ -20041,7 +20041,7 @@ window.MATH_PROBLEM_DB = [
   { ref: "2019 BmMT Individual, Problem 16", cards: ["surjections", "inclusion-exclusion"], strategy: "", tree: ["cp.tech.pie.general"] },
   { ref: "2019 BmMT Individual, Problem 17", cards: ["pythagorean-theorem"], strategy: "", tree: ["geo.basic.pyth.fold"] },
   { ref: "2019 BmMT Individual, Problem 18", cards: ["grid-paths"], strategy: "", tree: ["cp.struct.paths.walks"] },
-  { ref: "2019 BmMT Individual, Problem 19", cards: ["cone-formulas", "pythagorean-theorem"], strategy: "", tree: ["geo.solid.round.cone"] },
+  { ref: "2019 BmMT Individual, Problem 19", cards: ["unfold-the-surface", "cone-formulas"], strategy: "The slant height is $\\sqrt{2^2+5}=3$. Unroll the hat into a sector with radius $3$. Its arc is the base circumference $4\\pi$, which is $\\frac23$ of a full circle, so its angle is $240^\\circ$. The two points are at the angle $120^\\circ$ from each other. The straight segment between them stays in the sector, and its length is $2\\cdot3\\sin60^\\circ=3\\sqrt3$.", tree: ["geo.solid.round.cone"] },
   { ref: "2019 BmMT Individual, Problem 20", cards: [], strategy: "", tree: ["alg.seq.sum.telescope"] },
   // ---- 2018 BmMT Individual Round. Topics, cards and rating; the official papers are linked by the app.
   { ref: "2018 BmMT Individual, Problem 1", cards: [], strategy: "", tree: ["alg.eq.linear.one"] },
