@@ -19,8 +19,8 @@ So in every section of this chapter, ask first: which plane do I look at, and wh
 - Areas of triangles, trapezoids and circles (G1.5 and G1.7).
 - The Pythagorean theorem (G1.4).
 - Similar triangles and the ratio of areas (G1.3).
-- Sectors and arc lengths (G1.7.4).
-- The circle inside a triangle and its radius (G1.6.3).`
+- Sectors and arc lengths (G1.7.3).
+- The circle inside a triangle and its radius (G1.6.2).`
   },
   sections: {
     "G1.9.1": {
@@ -951,7 +951,7 @@ The pyramid with apex $M$ is this half without the two pyramids $M$-$BFE$ and $M
 
 The sphere touches each face, and the radius to the point of contact is perpendicular to the face. So the height of each pyramid is $r$. If the faces have the areas $S_1,S_2,\ldots$, then
 $$V=\tfrac13rS_1+\tfrac13rS_2+\cdots=\tfrac13rS.$$
-This is the analog in space of the formula for the area of a triangle in G1.6.3.`
+This is the analog in space of the formula for the area of a triangle in G1.6.2.`
     },
     "c-diag": {
       kind: "checkpoint",
