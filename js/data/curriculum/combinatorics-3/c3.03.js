@@ -3,7 +3,7 @@ window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
 window.MATH_CURRICULUM["combinatorics-3/C3.3"] = {
   title: "Bijections, Double Counting and Combinatorial Identities",
   opening: {
-    body: String.raw`Marked objects (C2.3.1) and the first reflection arguments (C2.7.2, C2.7.6) showed that a count can often be found by matching one set of objects with another. This chapter makes the matching itself the object of study. A matching that reverses a sign cancels terms; a matching that is defined only on some of the objects leaves survivors; and the hard part is to prove that the matching really is reversible.
+    body: String.raw`Bijections (C2.3.1), marked objects (C2.3.5) and the first reflection arguments (C2.7.2, C2.7.6) showed that a count can often be found by matching one set of objects with another. This chapter makes the matching itself the object of study. A matching that reverses a sign cancels terms; a matching that is defined only on some of the objects leaves survivors; and the hard part is to prove that the matching really is reversible.
 
 {{item:e-open}}
 
@@ -11,7 +11,14 @@ window.MATH_CURRICULUM["combinatorics-3/C3.3"] = {
 
 {{item:c-open}}
 
-The subtraction in {{ref:e-open}} works because a pair of paths that meet can be switched at the first point they share, and switching twice returns the original pair. Section 1 turns this into a method: build a reversible switch that changes a sign, choose the first place where it applies, and count what is left. Section 2 counts incidences in two ways, Section 3 proves binomial identities by the same switching, Section 4 proves the cycle lemma and the ballot counts, and Section 5 returns to pairs of paths.`
+The subtraction in {{ref:e-open}} works because a pair of paths that meet can be switched at the first point they share, and switching twice returns the original pair. Section 1 turns this into a method: build a reversible switch that changes a sign, choose the first place where it applies, and count what is left. Section 2 counts incidences in two ways, Section 3 proves binomial identities by the same switching, Section 4 proves the cycle lemma and the ballot counts, and Section 5 returns to pairs of paths.
+
+### What you need
+
+- Bijections (C2.3.1), double counting and binomial identities (C2.3.3), and marked objects (C2.3.5).
+- Lattice paths and the reflection principle (C2.7.2); Catalan numbers and the ballot problem (C2.7.3, C2.7.6).
+- Determinants of $2\times2$ matrices (A2.21.2), for Section C3.3.5.
+- Binomial coefficients modulo a prime (N2.5.6), in one Challenge problem.`
   },
   sections: {
     "C3.3.1": {
@@ -135,7 +142,7 @@ The same switch works on words. A word of length $n$ in the letters $x$, $y$, $z
 
 {{item:c-multi}}
 
-A sign makes terms cancel; to count only some of the objects, combine the unsigned count with the signed one. If a sign is $(-1)^{|A|}$, then (unsigned count $+$ signed count)$/2$ counts the objects with $|A|$ even. A weight that is not a sign, such as $|A|$ itself, does not cancel; it is a mark (C2.3.1), and it is counted by choosing the marked element first.
+A sign makes terms cancel; to count only some of the objects, combine the unsigned count with the signed one. If a sign is $(-1)^{|A|}$, then (unsigned count $+$ signed count)$/2$ counts the objects with $|A|$ even. A weight that is not a sign, such as $|A|$ itself, does not cancel; it is a mark (C2.3.5), and it is counted by choosing the marked element first.
 
 {{item:e-even}}
 
@@ -733,7 +740,7 @@ __Modulo $2017$.__ For $k\ge5$ the product $2020\cdot2019\cdot2018\cdot2017\cdot
       solution: String.raw`__The count.__ A way is a pair ($A$, $B$) of subsets of the $42$ types with $|A|+|B|=42$ and $|A|$, $|B|$ even; $|B|$ is even exactly when $|A|$ is. As in {{ref:e-even}}, with {{ref:signed}} for the signed count,
 $$\begin{aligned}N&=\frac12\left(\binom{84}{42}+(-1)^{21}\binom{42}{21}\right)\\&=\frac12\left(\binom{84}{42}-\binom{42}{21}\right).\end{aligned}$$
 
-__Modulo $43$.__ By Lucas's theorem ($84=1\cdot43+41$, $42<43$), $\binom{84}{42}\equiv\binom10\binom{41}{42}=0$, and $\binom{42}{21}\equiv(-1)^{21}=-1$ since $\binom{p-1}k\equiv(-1)^k$. So $N\equiv\frac12\equiv22$.
+__Modulo $43$.__ By Lucas's theorem (N2.5.6; also Section C3.6.4) ($84=1\cdot43+41$, $42<43$), $\binom{84}{42}\equiv\binom10\binom{41}{42}=0$, and $\binom{42}{21}\equiv(-1)^{21}=-1$ since $\binom{p-1}k\equiv(-1)^k$. So $N\equiv\frac12\equiv22$.
 
 __Modulo $41$.__ $84=2\cdot41+2$ and $42=41+1$, so $\binom{84}{42}\equiv\binom21\binom21=4$; and $\binom{42}{21}\equiv\binom10\binom1{21}=0$. So $N\equiv2$.
 

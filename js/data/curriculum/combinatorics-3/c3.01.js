@@ -13,7 +13,15 @@ Start with a small grid.
 
 {{item:c-open}}
 
-Every first row in {{ref:fig:margins}} has two ones, yet the first two have two completions and the third has one. What matters is not how many ones the first row has but which columns it uses up: the row $011$ spends the two columns that needed only one each, and leaves the column that needs two with two rows to fill it. A count by cases is correct only when each case is described by a record that really determines its number of completions. Finding that record, and proving that it does, is the work of this chapter.`
+Every first row in {{ref:fig:margins}} has two ones, yet the first two have two completions and the third has one. What matters is not how many ones the first row has but which columns it uses up: the row $011$ spends the two columns that needed only one each, and leaves the column that needs two with two rows to fill it. A count by cases is correct only when each case is described by a record that really determines its number of completions. Finding that record, and proving that it does, is the work of this chapter.
+
+### What you need
+
+- Casework and tree diagrams (C2.1.2), and several conditions at once (C2.1.4).
+- Inclusion–exclusion and onto functions (C2.2.3); derangements (C2.2.6).
+- Division by a symmetry when the classes have equal size (C2.3.4).
+- States and transfer matrices (C2.6.1, C2.6.6).
+- Lattice points on a segment and the greatest common divisor, for Section C3.1.5.`
   },
   sections: {
     "C3.1.1": {

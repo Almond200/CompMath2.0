@@ -9,7 +9,15 @@ window.MATH_CURRICULUM["combinatorics-3/C3.10"] = {
 
 {{item:c-open}}
 
-The chapter has two halves. Sections 1 and 2 are about one random quantity: its mean by indicators, and its spread with covariances and hidden cases. Sections 3 to 6 are about processes: absorption, conditional durations, decisions and their objectives. Sections 7 and 8 are a second pass, and Section 9 adds information to decisions.`
+The chapter has two halves. Sections 1 and 2 are about one random quantity: its mean by indicators, and its spread with covariances and hidden cases. Sections 3 to 6 are about processes: absorption, conditional durations, decisions and their objectives. Sections 7 and 8 are a second pass, and Section 9 adds information to decisions.
+
+### What you need
+
+- Linearity of expectation and indicators (C2.10.1); waiting times by first-step analysis (C2.10.2, C2.10.3).
+- Variance (C2.10.4) and the law of total expectation (C2.10.6).
+- Ordered pairs and the count $X(X-1)$ (C3.3.2).
+- Solving linear recurrences (A2.10), for gambler's ruin.
+- Reports as evidence (C3.9.1), for Section C3.10.9.`
   },
   sections: {
     "C3.10.1": {
@@ -202,7 +210,7 @@ Two chords whose four endpoints are independent uniform points on a circle cross
 
 __Proof.__ The four endpoints are distinct with probability $1$, and given their positions each of the three ways to pair them is equally likely; exactly one of the three crosses. For the regions, add the chords one at a time: a chord that crosses $k$ earlier chords is cut into $k+1$ arcs, and each arc splits a region in two.
 
-If three chords pass through one point, that point counts once but splits the third chord only once: the third chord crosses two chords at a single point and adds $2$ regions, not $3$. So count crossing points, not crossing pairs, when chords can be concurrent.
+If three chords pass through one point, the third chord meets the first two at that single point, is cut into $2$ arcs rather than $3$, and adds $2$ regions, not $3$. So when chords can be concurrent, a point where $m$ chords meet adds $m-1$ regions: counting it once per crossing pair counts too many, and counting it once counts too few ({{ref:c-concur}}).
 
 {{item:e-chords}}
 
@@ -514,7 +522,7 @@ $$\frac{4\cdot\frac{17}4+4\cdot\frac{13}2+4\cdot10+9+2\cdot12+16}{16}=\frac{132}
       kind: "practice",
       title: "A coin or an opponent",
       answer: "1",
-      problem: String.raw`You choose row $1$ or row $2$; then a column is chosen and you receive the entry of the table below. Row $1$ pays $3$ in column $1$ and $0$ in column $2$; row $2$ pays $1$ and $2$. If an opponent who sees your row chooses the column, what can you guarantee? (If the column were chosen by a fair coin, both rows would average $\frac32$.)`,
+      problem: String.raw`You choose row $1$ or row $2$; then a column is chosen, and you receive an amount that depends on both. Row $1$ pays $3$ in column $1$ and $0$ in column $2$; row $2$ pays $1$ and $2$. If an opponent who sees your row chooses the column, what can you guarantee? (If the column were chosen by a fair coin, both rows would average $\frac32$.)`,
       solution: String.raw`Against an opponent the average becomes a minimum: row $1$ guarantees $0$ and row $2$ guarantees $1$. So you choose row $2$ and guarantee $\boxed1$.`
     },
     "e-lab": {

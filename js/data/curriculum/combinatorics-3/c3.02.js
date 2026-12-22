@@ -3,13 +3,20 @@ window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
 window.MATH_CURRICULUM["combinatorics-3/C3.2"] = {
   title: "Advanced Inclusion–Exclusion and Restricted Permutations",
   opening: {
-    body: String.raw`Inclusion and exclusion (C2.2.3) counts the objects that satisfy none of several conditions, and derangements (C2.2.6) and surjections (C2.7.7) are its best-known uses. This chapter asks for more: how many objects satisfy exactly one condition, or exactly two, when all we can count easily are the objects with a chosen set of conditions marked.
+    body: String.raw`Inclusion and exclusion (C2.2.3) counts the objects that satisfy none of several conditions, and derangements (C2.2.6) and onto functions (C2.2.3) are its best-known uses. This chapter asks for more: how many objects satisfy exactly one condition, or exactly two, when all we can count easily are the objects with a chosen set of conditions marked.
 
 {{item:e-open}}
 
 {{item:c-open}}
 
-The numbers $24$, $12$, $4$ and $1$ do not count permutations; they count permutations together with a marked set of fixed points. A permutation with $v$ fixed points is counted $\binom vj$ times in the $j$-th number. Section 1 shows that this table can always be inverted, so the marked counts, which are easy, determine the exact counts, which are wanted. Sections 2 and 3 apply the inversion to occupied boxes and to permutations with several kinds of marked structure; Section 4 (optional) counts the marked placements on an irregular board; Section 5 deals with conditions whose intersections are not all alike.`
+The numbers $24$, $12$, $4$ and $1$ do not count permutations; they count permutations together with a marked set of fixed points. A permutation with $v$ fixed points is counted $\binom vj$ times in the $j$-th number. Section 1 shows that this table can always be inverted, so the marked counts, which are easy, determine the exact counts, which are wanted. Sections 2 and 3 apply the inversion to occupied boxes and to permutations with several kinds of marked structure; Section 4 (optional) counts the marked placements on an irregular board; Section 5 deals with conditions whose intersections are not all alike.
+
+### What you need
+
+- Inclusion–exclusion in general form and onto functions (C2.2.3); derangements and forbidden positions (C2.2.6).
+- The binomial theorem and binomial coefficients.
+- The cycles of a permutation (C2.3.6).
+- Counting the failures once (C3.1.3) and pairings across two groups (C3.1.7).`
   },
   sections: {
     "C3.2.1": {
@@ -109,7 +116,7 @@ __Proof.__ 1. Choose $I$ in $\binom ni$ ways. Choose $j$ disjoint pairs from the
 
 2. For a permutation with $v$ fixed points and $w$ two-cycles, the triples with $|I|=i$ and $|J|=j$ number $\binom vi\binom wj$. Apply part 2 of {{ref:marked}} first in $j$ (for each fixed $i$) and then in $i$.
 
-The factor $j!\,2^j$ is the internal exchange inside each pair and the order of the pairs, the same factor as in a perfect matching (C3.1.7). Forbidding only fixed points is the case $b$ arbitrary and $a=0$: then only one inversion is needed.
+The factor $j!\,2^j$ is the internal exchange inside each pair and the order of the pairs, the same factor as in a perfect matching (C3.1.7). When only fixed points are restricted, mark fixed points alone ($j=0$ throughout): then one inversion is enough.
 
 {{item:e-stress}}
 
@@ -341,7 +348,7 @@ __A check.__ Part 4 says no outcome has exactly five numbers appearing once, and
       kind: "example",
       title: "No two-cycles",
       answer: "20",
-      problem: String.raw`Among the permutations of $\{1,2,3,4,5\}$ with no two-cycle, how many have exactly $0,1,2,3,4,5$ fixed points?`,
+      problem: String.raw`Among the permutations of $\{1,2,3,4,5\}$ with no two-cycle, how many have exactly $k$ fixed points, for $k=0,1,\dots,5$? In particular, how many have exactly two?`,
       solution: String.raw`__Marked counts.__ By part 1 of {{ref:cycles2}}, $M(i,j)=\frac{120}{i!\,j!\,2^j}$:
 
 | | $i=0$ | $1$ | $2$ | $3$ | $4$ | $5$ |
@@ -385,7 +392,7 @@ The distribution of $f$ was never needed: the marked counts are the moments in f
       problem: String.raw`How many permutations of $\{1,\dots,6\}$ have no fixed point and exactly one two-cycle?`,
       solution: String.raw`By {{ref:cycles2}} with $n=6$, $a=0$, $b=1$:
 $$\sum_{i\ge0}\sum_{j\ge1}(-1)^{i+j-1}\,j\,\frac{720}{i!\,j!\,2^j}.$$
-The sum is $90$. Directly: choose the two-cycle, $\binom62=15$ ways; the other four elements have no fixed point and no two-cycle, so they form a four-cycle, $6$ ways. Both give $\boxed{90}$; the formula is the check, and the direct count is shorter.`
+Only $i+2j\le6$ contributes. For $j=1$ the terms over $i$ give $360\left(1-1+\frac12-\frac16+\frac1{24}\right)=135$; for $j=2$, $-180\left(1-1+\frac12\right)=-90$; for $j=3$, $45$. The sum is $135-90+45=90$. Directly: choose the two-cycle, $\binom62=15$ ways; the other four elements have no fixed point and no two-cycle, so they form a four-cycle, $6$ ways. Both give $\boxed{90}$; the formula is the check, and the direct count is shorter.`
     },
     "p-cmimc17": {
       kind: "practice",

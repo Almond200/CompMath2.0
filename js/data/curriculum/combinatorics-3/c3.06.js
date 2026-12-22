@@ -9,7 +9,15 @@ window.MATH_CURRICULUM["combinatorics-3/C3.6"] = {
 
 {{item:c-open}}
 
-Grouping exponents by their class needs only multiplication and addition, so it survives in any arithmetic; averaging over roots of unity divides by the number of classes. Section 1 changes the variables of a two-marker series, Section 2 inverts series and extracts coefficients from rational functions, Section 3 transforms partition products, and Section 4 filters coefficients by exponent class, over the integers and modulo a prime. Section 5 (optional) solves the Catalan equation.`
+Grouping exponents by their class needs only multiplication and addition, so it survives in any arithmetic; averaging over roots of unity divides by the number of classes. Section 1 changes the variables of a two-marker series, Section 2 inverts series and extracts coefficients from rational functions, Section 3 transforms partition products, and Section 4 filters coefficients by exponent class, over the integers and modulo a prime. Section 5 (optional) solves the Catalan equation.
+
+### What you need
+
+- Generating functions, their products and stars and bars (C2.8.1, C2.8.2); closed forms by partial fractions (C2.8.3, A2.14.4).
+- Partitions as Ferrers diagrams (C2.8.4); stars and bars with caps (C2.7.1).
+- Geometric series (A2.10).
+- Complex numbers and roots of unity (A2.20) and binomial coefficients modulo a prime (N2.5.6), for Section C3.6.4.
+- Marked counts (C3.2.1) and partitions in a rectangle (C3.4.2).`
   },
   sections: {
     "C3.6.1": {

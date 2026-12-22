@@ -9,7 +9,15 @@ window.MATH_CURRICULUM["combinatorics-3/C3.11"] = {
 
 {{item:c-open}}
 
-The two devices report the same kind of number, and the numbers they can report are the same. What differs is the experiment behind each denominator. Section 1 turns one model into the other. Section 2 counts rings that repeat a block, Section 3 checks exact answers in more than one way, and Section 4 is a mixed set.`
+The two devices report the same kind of number, and the numbers they can report are the same. What differs is the experiment behind each denominator. Section 1 turns one model into the other. Section 2 counts rings that repeat a block, Section 3 checks exact answers in more than one way, and Section 4 is a mixed set.
+
+### What you need
+
+- Orbits, least periods and Burnside's lemma (C3.7.1, C3.7.2).
+- Rings, the trace and two statistics at once (C3.5.3, C3.5.5).
+- Hall's theorem (C3.8.2).
+- Size-biased classes (C3.9.1).
+- Deciding with information (C3.10.9).`
   },
   sections: {
     "C3.11.1": {
@@ -25,7 +33,7 @@ and for a property $E$ that is the same for all members of each orbit, the proba
 
 __Proof.__ The members of one orbit contribute $|O|\cdot\frac1{|O|}=1$, so the sum counts orbits, and the second statement counts the orbits with $E$. By orbit and stabilizer (C3.7.1), $\frac1{|O(x)|}=\frac{|\operatorname{Stab}(x)|}{|G|}$, so the first sum is also the number of fixed pairs divided by $|G|$: Burnside's lemma again.
 
-The property must be the same for every member of an orbit. "Site $1$ is black" is not: it depends on which representative is chosen, and it has no probability under the class model until the experiment says how a representative is chosen. Then the experiment is a uniform class followed by a uniform rotation (C3.9.1), or the property must be replaced by one that every rotation keeps, such as the number of black sites.
+The property must be the same for every member of an orbit. "Site $1$ is black" is not: it depends on which representative is chosen, and it has no probability under the class model until the experiment says how a representative is chosen. Either the experiment says how, for instance a uniform class followed by a uniform rotation (C3.9.1), or the property must be replaced by one that every rotation keeps, such as the number of black sites.
 
 {{item:e-weight}}
 
@@ -48,7 +56,7 @@ Let $s_n(w)$ count the positions $i$ of a ring word $w$ of length $n$ at which a
 
 __Proof.__ Positions $i$ and $i+d$ read the same letters, so the $n$ positions fall into $\frac nd$ groups of $d$ that each repeat the count around the block's own ring.
 
-So a class of least period $d$ has a given statistic exactly when its block has the scaled-down value; when $\frac ds_n$ is not a whole number, no class of that period qualifies. And a residue condition such as "$s_n$ is even" can hold automatically when $\frac nd$ is even. There are two ways to count classes with a rotation-invariant property: list the primitive blocks by least period and divide each count by its period, or count the words fixed by each rotation and average (C3.7.2). Each checks the other.
+So a class of least period $d$ has a given statistic exactly when its block has the scaled-down value; when $\frac dn\,s_n$ is not a whole number, no class of that period qualifies. And a residue condition such as "$s_n$ is even" can hold automatically when $\frac nd$ is even. There are two ways to count classes with a rotation-invariant property: list the primitive blocks by least period and divide each count by its period, or count the words fixed by each rotation and average (C3.7.2). Each checks the other.
 
 {{item:e-period}}
 
@@ -148,7 +156,7 @@ The answers are $\boxed{\frac{15}{64}\text{ and }\frac3{14}}$. Neither is "the" 
       title: "Counting by a trace",
       answer: "18",
       problem: String.raw`Let $T=\begin{pmatrix}1&1\\1&y\end{pmatrix}$, with rows and columns indexed by the previous and the next bit. The trace of $T^6$ is $y^6+6y^4+6y^3+15y^2+18y+18$. How many of the $64$ colorings of {{ref:e-open}} have exactly one pair of black neighbours?`,
-      solution: String.raw`A closed walk of length $6$ through the states $0,1$ is a ring coloring, and the entry $y$ marks each step from $1$ to $1$, that is, each black neighbouring pair. So the coefficient of $y^k$ in the trace counts the colorings with exactly $k$ pairs: $\boxed{18}$ for $k=1$, and $15$ for $k=2$, as in {{ref:e-open}} (C3.5.6).`
+      solution: String.raw`A closed walk of length $6$ through the states $0,1$ is a ring coloring, and the entry $y$ marks each step from $1$ to $1$, that is, each black neighbouring pair. So the coefficient of $y^k$ in the trace counts the colorings with exactly $k$ pairs: $\boxed{18}$ for $k=1$, and $15$ for $k=2$, as in {{ref:e-open}} (C3.5.3, C3.5.5).`
     },
     "e-period": {
       kind: "example",
