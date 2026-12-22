@@ -320,7 +320,24 @@
   // Whole-number answers require equality. Noninteger results retain the relative tolerance.
   // Compare lists as sets, so "9, 4" matches "4, 9" and "6/8" matches "3/4".
   function values(src) { return parse(src).map(node => value(node)).sort((x, y) => x - y); }
+  // The entries of a point or ordered tuple such as (2, 3sqrt(5)); null for anything else.
+  function entries(src) {
+    const s = String(src).trim();
+    if (!s.startsWith("(") || !s.endsWith(")")) return null;
+    const out = []; let depth = 0, from = 1;
+    for (let i = 0; i < s.length; i++) {
+      if (s[i] === "(") depth++;
+      else if (s[i] === ")") { if (!--depth && i < s.length - 1) return null; }
+      if ((s[i] === "," && depth === 1) || i === s.length - 1) { out.push(s.slice(from, i)); from = i + 1; }
+    }
+    return depth === 0 && out.length > 1 ? out : null;
+  }
   function same(a, b) {
+    if (sameValues(a, b)) return true;
+    const p = entries(a), q = entries(b);
+    return !!p && !!q && p.length === q.length && p.every((v, i) => sameValues(v, q[i]));
+  }
+  function sameValues(a, b) {
     // Compare decimal integer literals before Number rounds adjacent large counts together.
     const integer = /^[+-]?(?:\d+|\d{1,3}(?:,\d{3})+)$/;
     const left = String(a).trim(), right = String(b).trim();
@@ -354,7 +371,7 @@
     return compared >= 3;
   }
 
-  const api = { parse, value, values, toTex, toSymbolicTex, closeOpen, same, sameExpression, binomial, fibonacci };
+  const api = { parse, value, values, toTex, toSymbolicTex, closeOpen, same, sameExpression, entries, binomial, fibonacci };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.LearnAnswer = api;
 })(typeof window !== "undefined" ? window : this);
