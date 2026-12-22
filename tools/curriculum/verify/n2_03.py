@@ -100,7 +100,7 @@ assert order(pow(g31, 12, 31), 31) == V["p-ordpow"] and sum(1 for k in range(1, 
 # ---- N2.3.3 ----
 assert primroots(23)[0] == 5 and pow(2, 11, 23) == 1 and pow(3, 11, 23) == 1 and pow(5, 11, 23) == 22  # ex-pr23 (example)
 V["c-pr17"] = "A"; assert order(3, 17) == 16 and pow(3, 8, 17) == 16
-V["c-mod8"] = max(order(a, 8) for a in units(8))
+V["c-mod15"] = max(order(a, 15) for a in units(15)); assert len(units(15)) == 8
 V["p-count37"] = len(primroots(37))
 V["p-pr41"] = primroots(41)[0]
 assert pow(6, 20, 41) == 40 and pow(5, 20, 41) == 1 and pow(3, 8, 41) == 1 and pow(6, 8, 41) == 10

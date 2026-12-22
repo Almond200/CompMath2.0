@@ -110,7 +110,7 @@ The same reasoning applies to any exponent: a prime $q$ with $\operatorname{ord}
     "N2.3.3": {
       body: String.raw`Modulo $7$ the powers of $3$ are $3,2,6,4,5,1$: every unit appears. Modulo $13$ the powers of $2$ above also reach all $12$ units. A residue whose powers reach every unit is the most useful residue there is, because every unit can then be written as a power of it.
 
-The course plan lists this section as an extension, but later chapters use it: N2.4.3 counts the residues of each order modulo a prime, N2.6.5 finds which primes divide $n^2+n+1$, and N2.10.4 explains the rotations of a repeating decimal block. Each of them needs only the definition and {{ref:thm-primroot}}.
+Later chapters use such a residue: N2.4.3 counts the residues of each order modulo a prime, N2.6.3 finds which primes divide $n^2+n+1$, and N2.10.4 explains the rotations of a repeating decimal block. Each of them needs only the definition and {{ref:thm-primroot}}.
 
 :::definition def-primroot | Primitive root | primitive root
 Let $p$ be prime. A __primitive root__ modulo $p$ is an integer $g$ with $\operatorname{ord}_p(g)=p-1$. Then $g^0,g^1,\dots,g^{p-2}$ are the $p-1$ units modulo $p$, each once.
@@ -138,7 +138,7 @@ __Proof.__ If $g$ is a primitive root, no exponent below $p-1$ gives $1$. Conver
 
 {{item:c-pr17}}
 
-{{item:c-mod8}}
+{{item:c-mod15}}
 
 A primitive root also finishes a question left open in N2.2.2. If $(p-1)\nmid(k-1)$, then $g^{k-1}\not\equiv1$, so $p\nmid g^k-g$: a prime divides $n^k-n$ for every $n$ only when $(p-1)\mid(k-1)$.
 
@@ -375,11 +375,11 @@ Two tests per candidate replaced listing up to $21$ powers. Since $5^{11}\equiv-
       answer: "A",
       solution: String.raw`$16=2^4$ has only the prime factor $2$, so {{ref:thm-prtest}} needs one test, $3^{8}\not\equiv1$. Since $3^8\equiv-1$, the order of $3$ is $16=p-1$: $3$ is a primitive root.`
     },
-    "c-mod8": {
+    "c-mod15": {
       kind: "checkpoint",
-      q: String.raw`What is the largest order of a unit modulo $8$?`,
-      answer: "2",
-      solution: String.raw`$1^2=1$, $3^2=9$, $5^2=25$, $7^2=49$ are all $\equiv1\pmod8$, so every unit other than $1$ has order $2$. There are $4$ units but no unit of order $4$: modulo $8$ there is no primitive root.`
+      q: String.raw`What is the largest order of a unit modulo $15$?`,
+      answer: "4",
+      solution: String.raw`Let $a$ be a unit modulo $15$. Then $a^4\equiv1$ modulo $3$ (since $a^2\equiv1$) and modulo $5$, so $a^4\equiv1\pmod{15}$ and every order divides $4$. The order $4$ occurs: $2^2=4\not\equiv1$. There are $8$ units but none of order $8$, so there is no primitive root modulo $15$.`
     },
     "p-count37": {
       kind: "practice",
@@ -492,7 +492,7 @@ The factorial was large compared with the small prime powers, which it swallows,
       hints: [String.raw`For $a\ne1$, when is the sum a multiple of $p$? How does $(p-2)!$ compare with $p-1$?`],
       solution: String.raw`Let $E=(p-2)!$. For $a=1$ the sum is $E$, and $E\equiv1\pmod p$ by Wilson ($(p-1)!=E\cdot(p-1)\equiv-E$), so it is not divisible: every prime contributes $a=1$.
 
-For $a\ne1$, the sum is $a\cdot\frac{a^E-1}{a-1}$, divisible by $p$ exactly when $a^E\equiv1$. If $(p-1)\mid E$, this holds by Fermat. For $p\ge7$, $p-1$ is even and composite but not $4$, so $p-1=uv$ with $u,v<p-2$ distinct or $p-1=2u$, and in every case $(p-1)\mid(p-2)!$. So for $p\ge7$ only $a=1$ gives a non-multiple.
+For $a\ne1$, the sum is $a\cdot\frac{a^E-1}{a-1}$, divisible by $p$ exactly when $a^E\equiv1$. If $(p-1)\mid E$, this holds by Fermat. For $p\ge7$, $2$ and $\frac{p-1}2\ge3$ are different numbers, both at most $p-2$, so their product $p-1$ divides $(p-2)!$. So for $p\ge7$ only $a=1$ gives a non-multiple.
 
 For $p=3$: $E=1$, the sum is $a$, not divisible for $a=1,2$: $2$ pairs. For $p=5$: $E=6$, and $a^6\equiv a^2\pmod5$ equals $1$ only for $a=4$: so $a=1,2,3$ give $3$ pairs.
 
@@ -543,7 +543,7 @@ There are $22$ primes from $7$ to $97$. Total: $22+2+3=27$.`
 __The divisor is a prime above $n$.__ For $n\ge3$, let $q=2n-3\ge3$. Any prime factor $r\le n$ of $q$ divides $n!$, hence divides $15\,n!^2$ and not $15\,n!^2+1$. A composite $q$ has a prime factor $\le\sqrt q<n$. So $q=p$ is a prime with $p>n$, $n=\frac{p+3}2$.
 
 __Compute modulo $p$.__ Let $h=\frac{p-1}2=n-2$. Then $n!=h!\cdot\frac{p+1}2\cdot\frac{p+3}2\equiv h!\cdot\frac12\cdot\frac32=\frac34h!$, and $(h!)^2\equiv(-1)^{h+1}$ by the {{ref:cor-factpair}}. So
-$$15\,n!^2+1\equiv\frac{135}{16}(-1)^{h+1}+1=\frac{135(-1)^{h+1}+16}{16}.$$
+$$\begin{aligned}15\,n!^2+1&\equiv\frac{135}{16}(-1)^{h+1}+1\\&=\frac{135(-1)^{h+1}+16}{16}.\end{aligned}$$
 If $h$ is odd, $p\mid151$, so $p=151$, which is $\equiv3\pmod4$ (so $h=75$ is odd): $n=77$. If $h$ is even, $p\mid119=7\cdot17$; $p=17$ has $h=8$, even: $n=10$; $p=7$ has $h=3$, odd, so it fails.
 
 The values are $n=1,2,10,77$, with sum $90$.`
@@ -566,7 +566,7 @@ Finally $16!=13!\cdot14\cdot15\cdot16\equiv13!\cdot(-3)(-2)(-1)=-6\cdot13!$, so 
 
 __$q$ composite.__ The order of $2$ modulo $q$ is the lcm of its orders modulo the prime powers $r^e$ of $q$, and each divides $\varphi\!\left(r^e\right)=r^{e-1}(r-1)$. If $q$ has two prime factors, each $r^e\le\frac q3<n$, so each order is at most $n$ and divides $n!$, and so does their lcm. If $q=r^e$ with $e\ge2$, then $r^{e-1}$ and $r-1$ are coprime and both less than $n$, so their product divides $n!$. Either way $q\mid2^{n!}-1$.
 
-__$q$ prime.__ The order divides $q-1=2(n+1)$. If $n+1$ is composite, $n+1=uv$ with $2\le u\le v\le\frac{n+1}2$, and $2(n+1)\mid n!$ (the factors $2,u,v$, or $u$ and $2u$ when $u=v$, are distinct numbers up to $n$). If $n+1=r$ is prime, the order is $1,2,r$ or $2r$; it is not $1$ or $2$ since $q>3$, so $r\mid\operatorname{ord}_q(2)$, and $r=n+1\nmid n!$.
+__$q$ prime.__ The order divides $q-1=2(n+1)$. If $n+1$ is composite, $n+1=uv$ with $2\le u\le v\le\frac{n+1}2$, and $2(n+1)\mid n!$ ($2(n+1)=2u\cdot v$, where $2u$ and $v$ are different numbers up to $n$ unless $v=2u$, and then $2(n+1)=2\cdot u\cdot2u$ with $u>2$). If $n+1=r$ is prime, the order is $1,2,r$ or $2r$; it is not $1$ or $2$ since $q>3$, so $r\mid\operatorname{ord}_q(2)$, and $r=n+1\nmid n!$.
 
 So the $n$ that work are those with $n+1$ and $2n+3$ both prime. For $51\le n+1\le101$: $n+1=53,83,89$ give $107,167,179$, all prime; the other primes $59,61,67,71,73,79,97,101$ give $119=7\cdot17$, $123$, $135$, $143$, $147$, $159$, $195$, $203=7\cdot29$. The sum is $52+82+88=222$.`
     },

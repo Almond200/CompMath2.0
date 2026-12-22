@@ -386,7 +386,7 @@ The solutions are $3, 2523, 5043,\dots$; the next after $3$ is $2523$.`
     "p-ahsme51": {
       kind: "practice", slug: "1951-ahsme-37",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Each condition says $n\equiv-1\pmod k$ for $k=2,\dots,10$, so $n\equiv-1\pmod{\operatorname{lcm}(2,\dots,10)}=2520$. The least positive such number is $2519$, choice (D). (The others fail: $59$ and $419$ are not $\equiv-1\pmod7$, and $1259$ is not $\equiv-1\pmod8$.)`
+      solution: String.raw`Each condition says $n\equiv-1\pmod k$ for $k=2,\dots,10$, so $n\equiv-1\pmod{\operatorname{lcm}(2,\dots,10)}=2520$. The least positive such number is $2519$, choice (D). (The others fail: $59$ is not $\equiv-1\pmod7$, and $419$ and $1259$ are not $\equiv-1\pmod8$.)`
     },
     "p-amc18": {
       kind: "practice", slug: "2018-amc-8-21",

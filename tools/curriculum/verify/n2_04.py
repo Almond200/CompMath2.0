@@ -90,7 +90,7 @@ for a in range(2, 7):
 assert math.gcd(30 ** 10 - 1, 30 ** 45 - 1) == 30 ** 5 - 1
 assert (2 * (pow(2, 30 ** 5 - 1, 2013) - 1)) % 2013 == 2012 and lcm(2, 10, 60) == 60                   # ex-pumac13g
 assert (30 ** 5) % 1200 == 0
-V["c-ord13"] = sum(1 for a in range(1, 13) if order(a, 13) == 4)
+V["c-ord17"] = sum(1 for a in range(1, 17) if order(a, 17) == 8)
 assert [a for a in range(1, 13) if order(a, 13) == 4] == [5, 8]
 V["p-7pow"] = pow(7, 2026, 72); assert pow(7, 6, 72) == 1
 V["p-pr61"] = sum(1 for a in range(1, 61) if order(a, 61) == 60)
@@ -110,7 +110,7 @@ V["p-columbus22"] = "D"; LETTER["2022-columbus-state-tournament-2"] = ("D", sum(
 s12 = [n for n in range(1, 500) if phi(n) == 12]; assert s12 == [13, 21, 26, 28, 36, 42]; V["p-inv12"] = len(s12)
 
 # ---- N2.4.5 ----
-V["c-units"] = "B"
+V["c-units"] = "B"; assert {order(a, 84) for a in range(1, 84) if math.gcd(a, 84) == 1} == {1, 2, 3, 6}
 assert all(pow(a, 4, 60) == 1 for a in range(1, 60) if math.gcd(a, 60) == 1)
 assert not all(pow(a, 2, 60) == 1 for a in range(1, 60) if math.gcd(a, 60) == 1)
 assert 16 not in {order(a, 60) for a in range(1, 60) if math.gcd(a, 60) == 1}

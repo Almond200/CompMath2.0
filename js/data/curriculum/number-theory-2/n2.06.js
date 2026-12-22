@@ -14,7 +14,7 @@ Can $2027$ be written as a sum of two squares? Trying all $x$ up to $45$ would s
 
 - Congruences and the Chinese remainder theorem (N1.7, N2.1.3–N2.1.6).
 - Fermat's little theorem and Euler's theorem (N2.2.2, N2.2.5), and orders (N2.2.3).
-- Primitive roots, used once, in N2.6.5 (N2.3.3).`
+- Primitive roots, used in one Example of N2.6.3 and one Review Problem (N2.3.3–4).`
   },
   sections: {
     "N2.6.1": {
@@ -76,7 +76,7 @@ __Proof.__ Add the possible values $0,1,4$ modulo $8$: two of them give $0,1,2,4
 
 {{item:p-ahsme82}}
 
-{{item:p-mod16}}`
+{{item:p-mod32}}`
     },
     "N2.6.2": {
       body: String.raw`To solve a quadratic congruence modulo $m$, solve it modulo each prime power of $m$ and combine by the CRT: the number of solutions modulo $m$ is the product of the numbers modulo the prime powers (N2.1.6). The simplest case already shows how a composite modulus differs from a prime.
@@ -95,7 +95,7 @@ __Proof.__ (1) $p^k\mid(x-1)(x+1)$, and the two factors differ by $2$, so $p$ di
 
 So modulo $24=8\cdot3$ there are $4\cdot2=8$ square roots of $1$, and in fact every unit modulo $24$ is one of them. A prime modulus allows only two; a composite modulus allows more, and each extra root gives a factorization: $5^2\equiv1\pmod{24}$ because $24\mid4\cdot6$.
 
-{{item:c-sq1}}
+{{item:c-sq60}}
 
 {{item:ex-sq11}}
 
@@ -301,17 +301,17 @@ The modulus $3$ was chosen because $p^2\equiv1$ and $26\equiv2$ add to $0$. For 
       answer: "4", prompt: "Enter the sum.",
       solution: String.raw`$1!+2!+3!+4!=33$, and $k!$ ends in $0$ for $k\ge5$, so for $n\ge4$ the sum ends in $3$, which no square does. For $n=1,2,3$ the sums are $1,3,9$, and $1$ and $9$ are squares. The answer is $1+3=4$.`
     },
-    "p-mod16": {
+    "p-mod32": {
       kind: "practice",
-      problem: String.raw`How many of $0,1,2,\dots,15$ are remainders of perfect squares modulo $16$?`,
-      answer: "4",
-      solution: String.raw`$0,1,4,9$ ({{ref:thm-tables}}): four.`
+      problem: String.raw`How many of $0,1,2,\dots,31$ are remainders of perfect squares modulo $32$?`,
+      answer: "7",
+      solution: String.raw`An odd square is $\equiv1\pmod8$ ({{ref:thm-tables}}), and all four such remainders occur: $1^2=1$, $3^2=9$, $7^2=49\equiv17$, $5^2=25$. An even square is $4x^2$, and $x^2$ is $0$, $1$ or $4$ modulo $8$, which gives $0$, $4$ and $16$. That is $4+3=7$.`
     },
-    "c-sq1": {
+    "c-sq60": {
       kind: "checkpoint",
-      q: String.raw`How many $x$ with $0\le x<24$ satisfy $x^2\equiv1\pmod{24}$?`,
+      q: String.raw`How many $x$ with $0\le x<60$ satisfy $x^2\equiv1\pmod{60}$?`,
       answer: "8",
-      solution: String.raw`$24=8\cdot3$: four roots modulo $8$ and two modulo $3$, so $4\cdot2=8$ by {{ref:thm-sq1}}. They are $1,5,7,11,13,17,19,23$: every unit.`
+      solution: String.raw`$60=4\cdot3\cdot5$, with two roots modulo each of $4$, $3$ and $5$, so $2\cdot2\cdot2=8$ by {{ref:thm-sq1}}. They are $1,11,19,29,31,41,49,59$. Not every unit is one: $7^2=49$.`
     },
     "ex-sq11": {
       kind: "example",
@@ -515,7 +515,7 @@ The argument works because the equation is homogeneous (every term has degree $2
     "p-col12": {
       kind: "practice", slug: "2012-columbus-state-tournament-47",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$2012\equiv4\pmod8$. Three squares, each $0,1,4$ modulo $8$, add to $4$ only as $4+0+0$ or $0+4+0$ or $0+0+4$ or $4+4+4\equiv4$; any odd square brings an odd total or a total of $2,3,5,6$. So $a,b,c$ are all even, and $\left(\frac a2\right)^2+\left(\frac b2\right)^2+\left(\frac c2\right)^2=503\equiv7\pmod8$, which is impossible ({{ref:cor-sums}}). No triples: choice (e).`
+      solution: String.raw`$2012\equiv4\pmod8$. An odd square is $\equiv1$ and an even one $\equiv0$ or $4\pmod8$. The sum is even, so the number of odd squares is $0$ or $2$; two odd squares give $1+1+0$ or $1+1+4$, that is, $2$ or $6$. So $a,b,c$ are all even, and $\left(\frac a2\right)^2+\left(\frac b2\right)^2+\left(\frac c2\right)^2=503\equiv7\pmod8$, which is impossible ({{ref:cor-sums}}). No triples: choice (e).`
     },
     "p-lehigh13": {
       kind: "practice", slug: "2013-lehigh-math-contest-33",
@@ -534,11 +534,11 @@ The argument works because the equation is homogeneous (every term has degree $2
       answer: "4",
       solution: String.raw`Modulo $3$, $x^2\equiv2028\equiv0$, so $x=3u$ and $3u^2+y^2=676=26^2$. Then $y<26$ and $y^2\equiv676\equiv1\pmod3$, so $3\nmid y$; and modulo $4$, $3u^2+y^2\equiv0$ forces $u$ and $y$ to have the same parity. Checking the $y<26$ with $3\nmid y$ for which $\frac{676-y^2}3$ is a square: $y=1$ ($u=15$), $y=13$ ($u=13$), $y=22$ ($u=8$), $y=23$ ($u=7$). So $(x,y)=(45,1),(39,13),(24,22),(21,23)$: $4$ pairs.`
     },
-    "r-mod9": {
+    "r-mod45": {
       kind: "practice",
-      problem: String.raw`How many of $0,1,\dots,8$ are remainders of perfect squares modulo $9$?`,
-      answer: "4",
-      solution: String.raw`$0,1,4,7$.`
+      problem: String.raw`How many of $0,1,\dots,44$ are remainders of perfect squares modulo $45$?`,
+      answer: "12",
+      solution: String.raw`A number is a square modulo $45=9\cdot5$ exactly when it is a square modulo $9$ and modulo $5$, by the CRT. There are $4$ squares modulo $9$ and $3$ modulo $5$ ({{ref:thm-tables}}), so $4\cdot3=12$.`
     },
     "r-sum3": {
       kind: "practice",
@@ -665,6 +665,6 @@ and the last three digits are $192$.`
 Starting from $2^{2012}=4^{1006}$ and halving $1005$ times reaches $4=1^2+1^2+1^2+1^2$, the only way to write $4$ as four positive squares. So the only way is $a=b=c=d=2^{1005}$: $1$ way.`
     }
   },
-  review: { title: "Review Problems", items: ["r-mod9", "r-sum3", "r-sq64", "r-sq1000", "r-cube37", "r-p101", "r-utah16", "r-lehigh02", "r-hmmt22", "r-smt23"] },
+  review: { title: "Review Problems", items: ["r-mod45", "r-sum3", "r-sq64", "r-sq1000", "r-cube37", "r-p101", "r-utah16", "r-lehigh02", "r-hmmt22", "r-smt23"] },
   challenge: { title: "Challenge Problems", items: ["ch-pumac12", "ch-pumac17", "ch-pumac25", "ch-hmmt14", "ch-cmimc19", "ch-cmimc17"] }
 };

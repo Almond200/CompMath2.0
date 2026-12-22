@@ -84,7 +84,7 @@ If $n=a^2+b^2$ and $p\equiv3\pmod4$ divides $n$, then $p^2\mid n$ and $\frac n{p
 
 So $21=3\cdot7$ is not a sum of two squares, and neither is $2024=2^3\cdot11\cdot23$. When the exponent is even the corollary does more than allow a representation: it forces both squares to be multiples of $p$, which shrinks the search.
 
-{{item:c-65}}
+{{item:c-85}}
 
 {{item:ex-smt21}}
 
@@ -125,7 +125,7 @@ The $4$ counts the signs and order of one representation: $(x,y)$, $(-y,x)$, $(-
 
 {{fig:circle25}}
 
-To count positive or ordered positive pairs, remove the points on the axes (there are $4$ of them exactly when $n$ is a square) and divide by $4$.
+To count the ordered pairs of positive integers, remove the points on the axes ($4$ of them when $n$ is a square, none otherwise) and divide by $4$.
 
 {{item:c-r2}}
 
@@ -281,11 +281,11 @@ Short reference versions: [[difference-of-squares-rep]], [[sum-of-two-squares]],
       hints: [String.raw`Which factor pairs of $n$ come from a difference of two positive squares? How many divisors does that ask of $n$?`],
       solution: String.raw`Three representations with $y\ge1$ need three factor pairs $d<e$ of equal parity. An odd $n$ then needs at least $6$ divisors, and the smallest odd numbers with $6$ divisors are $45=3^2\cdot5$ and $63$; for $n=4m$ the number $m$ needs $6$ divisors, so $n\ge4\cdot12=48$. Even numbers $\equiv2\pmod4$ have none. So the answer is $45$: $45=23^2-22^2=9^2-6^2=7^2-2^2$.`
     },
-    "c-65": {
+    "c-85": {
       kind: "checkpoint",
-      q: String.raw`How many ordered pairs of positive integers $(x,y)$ satisfy $x^2+y^2=65$?`,
+      q: String.raw`How many ordered pairs of positive integers $(x,y)$ satisfy $x^2+y^2=85$?`,
       answer: "4", prompt: "Enter the number.",
-      solution: String.raw`From the text, $65=8^2+1^2=4^2+7^2$, and trying $x=1,\dots,8$ finds no others. The ordered pairs are $(1,8)$, $(8,1)$, $(4,7)$, $(7,4)$: $4$ of them.`
+      solution: String.raw`$85=5\cdot17=\left(1^2+2^2\right)\left(1^2+4^2\right)$, so {{ref:thm-bf}} gives $85=7^2+6^2=9^2+2^2$, and trying $x=1,\dots,9$ finds no others. The ordered pairs are $(2,9)$, $(9,2)$, $(6,7)$, $(7,6)$: $4$ of them.`
     },
     "ex-smt21": {
       kind: "example", slug: "2021-smt-number-theory-5",
@@ -479,7 +479,7 @@ So $|w|\le2$. For $w=0$, $(u-4)^2=16$ and $u=0$ or $8$; for $w=\pm1$, $(u-4)^2=1
       kind: "practice", slug: "2009-lehigh-math-contest-31",
       answer: "1", prompt: "Enter the number.",
       solution: String.raw`If two lattice points $(x_1,y_1)\ne(x_2,y_2)$ were the same distance from $\left(\sqrt2,\sqrt3\right)$, expanding would give
-$$2\sqrt2\,(x_1-x_2)+2\sqrt3\,(y_1-y_2)=x_1^2+y_1^2-x_2^2-y_2^2.$$
+$$\begin{aligned}&2\sqrt2\,(x_1-x_2)+2\sqrt3\,(y_1-y_2)\\&\qquad=x_1^2+y_1^2-x_2^2-y_2^2.\end{aligned}$$
 The right side is an integer. Since $\sqrt2$, $\sqrt3$ and $\sqrt6$ are irrational, an equation $a\sqrt2+b\sqrt3=c$ with integers forces $a=b=0$ (squaring gives $2ab\sqrt6=c^2-2a^2-3b^2$). So $x_1=x_2$ and $y_1=y_2$. A circle centered there can pass through one lattice point, and no more: the answer is $1$.`
     },
     "r-cmimc18": {
@@ -523,7 +523,7 @@ Since $X^2+Y^2=\left|z^3\right|^2=p^3>p^2$, we get $|X|+|Y|>p$, and the conditio
 $$\begin{aligned}X-Y&=(a+b)\left(a^2-4ab+b^2\right),\\X+Y&=(a-b)\left(a^2+4ab+b^2\right).\end{aligned}$$
 The second has absolute value more than $p$ (as $a-b\ge1$), so the parts must have the same sign and $|X-Y|<p$:
 $$(a+b)\left|(a-2b)^2-3b^2\right|<a^2+b^2.$$
-The middle factor is a nonzero integer, and since $a+b>\sqrt{a^2+b^2}$ it must be small; so $\frac{a-2b}b$ is close to $\sqrt3$ and $\frac ab$ close to $2+\sqrt3\approx3.73$. With $p<1000$, $b\le8$. Trying the $a$ nearest $3.73b$ for $b=1,\dots,8$, the pairs with $a^2+b^2$ prime that pass are $(4,1)$, $(7,2)$, $(15,4)$ and $(18,5)$, giving $p=17,53,241,349$. The largest is $349$: there $X=4482$, $Y=4735$, and $4735-4482=253<349$.`
+The middle factor is a nonzero integer, and since $a+b>\sqrt{a^2+b^2}$ it must be small; so $\frac{a-2b}b$ is close to $\sqrt3$ and $\frac ab$ close to $2+\sqrt3\approx3.73$. With $p<1000$, $b\le8$. For these $b$ the inequality holds only when $a$ is within $1$ of $3.73b$. Trying those $a$ for $b=1,\dots,8$, the pairs with $a^2+b^2$ prime that pass are $(4,1)$, $(7,2)$, $(15,4)$ and $(18,5)$, giving $p=17,53,241,349$. The largest is $349$: there $X=4482$, $Y=4735$, and $4735-4482=253<349$.`
     },
     "ch-lehigh26": {
       kind: "practice", slug: "2026-lehigh-math-contest-23",

@@ -12,7 +12,7 @@ The decimal of $\frac1{27}$ repeats after three digits, the decimal of $\frac1{1
 
 ### What you need
 
-- Place value, digit sums and turning a repeating decimal into a fraction (N1.5); arithmetic in other bases (N1.6.3).
+- Place value, digit sums and turning a repeating decimal into a fraction (N1.5); arithmetic in other bases (N1.5.1, N1.6.3).
 - Orders and the order divisibility theorem (N2.2.3); primitive roots (N2.3).
 - The Chinese remainder theorem (N2.1) and the carry count of N2.5.3.`
   },

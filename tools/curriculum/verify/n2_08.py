@@ -73,7 +73,7 @@ V["p-pumac13"] = frob([13, 17, 23])
 V["p-smt12"] = len({4 * h + 3 * (n - h) for n in range(6, 11) for h in range(n + 1)})
 
 # ---- N2.8.3 ----
-V["c-pell2"] = [x for y in range(1, 200) for x in [math.isqrt(2 * y * y + 1)] if x * x == 2 * y * y + 1][2]
+V["c-pell2"] = [x for y in range(1, 3000) for x in [math.isqrt(2 * y * y + 1)] if x * x == 2 * y * y + 1][4]
 b13 = [b for b in range(1, 10 ** 6) if issq(13 * b * b + 1)]   # a < 10^8 needs b < 2.8e7; the next b after these is 649*233640 + 180*842401 > 3e8
 assert b13 == [180, 233640] and math.isqrt(13 * 233640 ** 2 + 1) == 842401
 assert 649 * 842401 + 13 * 180 * 233640 > 10 ** 8   # the next solution (thm-pell; all solutions are powers, checked above for D=13 up to y < 3000)
@@ -116,7 +116,7 @@ V["p-count15"] = min(n for n in range(1, 1000) if sum(1 for x in range(n + 1, n 
 
 # ---- N2.8.7 ----
 assert [(m, n) for m in range(1, 60) for n in range(1, 100) if 3 ** m == 2 ** n + 1] == [(1, 1), (2, 3)]
-V["c-23"] = sum(1 for m in range(1, 100) for n in range(1, 60) if 2 ** m + 1 == 3 ** n)
+V["c-27"] = sum(1 for m in range(1, 60) for n in range(1, 100) if 3 ** m == 2 ** n + 7)
 assert [(m, n) for m in range(-300, 300) for n in range(0, 60) if m * m + 2 * m - 35 == 2 ** n] == [(-11, 6), (9, 6)]
 assert sorted(a + b for a in range(0, 60) for b in range(0, 120) if issq(4 ** a + 2 ** b + 5)) == [4, 5]
 V["p-lehigh03"] = sum(1 for x in range(-3000, 3000) for y in range(0, 40) if (x - 4) * (x - 10) == 2 ** y)

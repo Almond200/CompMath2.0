@@ -69,10 +69,10 @@ for n in range(1, 60):
     fs += math.factorial(n)
     if math.isqrt(fs) ** 2 == fs: ok.append(n)
 V["p-pumac09"] = sum(ok)
-V["p-mod16"] = len(sq(16))
+V["p-mod32"] = len(sq(32))
 
 # ---- N2.6.2 ----
-V["c-sq1"] = len(roots(lambda x: x * x - 1, 24))
+V["c-sq60"] = len(roots(lambda x: x * x - 1, 60)); assert roots(lambda x: x * x - 1, 60) == [1, 11, 19, 29, 31, 41, 49, 59]
 assert roots(lambda x: x * x - 11, 35) == [9, 16, 19, 26]                                      # ex-sq11
 assert [n for n in range(1, 500) if all((x * x - 1) % n == 0 for x in range(1, n + 1) if math.gcd(x, n) == 1)] == [1, 2, 3, 4, 6, 8, 12, 24]
 V["p-bmmt17"] = min(x for x in range(2, 100) if x * x % 7 == 1)
@@ -124,7 +124,7 @@ V["p-x23"] = sum(1 for x in range(1, 46) for y in range(1, 27) if x * x + 3 * y 
 V["p-x3"] = sum(1 for x in range(1, 46) for y in range(1, 27) if x * x + 3 * y * y == 2028)
 
 # ---- Review ----
-V["r-mod9"] = len(sq(9))
+V["r-mod45"] = len(sq(45))
 V["r-sum3"] = min(n for n in range(1, 100) if not sum_sq(n, 3))
 V["r-sq64"] = len(roots(lambda x: x * x - 1, 64))
 V["r-sq1000"] = len(roots(lambda x: x * x - 1, 1000))

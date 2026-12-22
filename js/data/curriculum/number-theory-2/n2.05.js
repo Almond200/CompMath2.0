@@ -139,7 +139,7 @@ __Proof.__ There is no carry exactly when the digits of $k$ and $n-k$ add to tho
       body: String.raw`Factor first. $a^n-b^n=(a-b)\left(a^{n-1}+a^{n-2}b+\dots+b^{n-1}\right)$, and for even $n$ also $a^n-b^n=\left(a^{n/2}-b^{n/2}\right)\left(a^{n/2}+b^{n/2}\right)$. Often these factorizations alone settle the exponent, as in $13^4-11^4=(13-11)(13+11)\left(13^2+11^2\right)=2\cdot24\cdot290$, with $v_2=1+3+1=5$. When the exponent is large, a formula is needed, and it holds only under stated hypotheses.
 
 :::lemma lem-ltestep | The two steps of lifting the exponent | lifting the exponent steps
-Let $p$ be an odd prime and $a,b$ integers with $p\mid a-b$ and $p\nmid ab$.
+Let $p$ be an odd prime and $a\ne b$ integers with $p\mid a-b$ and $p\nmid ab$.
 1. If $p\nmid n$, then $v_p\left(a^n-b^n\right)=v_p(a-b)$.
 2. $v_p\left(a^p-b^p\right)=v_p(a-b)+1$.
 :::
@@ -151,7 +151,7 @@ $$\begin{aligned}S&=\sum_{j=0}^{p-1}a^jb^{p-1-j}\\&\equiv pb^{p-1}+tb^{p-2}\left
 Since $p$ is odd, $\frac{p-1}2$ is an integer, so the last term is a multiple of $tp$, hence of $p^2$. So $S\equiv pb^{p-1}\pmod{p^2}$, and $v_p(S)=1$.
 
 :::theorem thm-lte | Lifting the exponent for odd primes | lifting the exponent
-Let $p$ be an odd prime, $p\mid a-b$ and $p\nmid ab$. Then for every $n\ge1$, $v_p\left(a^n-b^n\right)=v_p(a-b)+v_p(n)$.
+Let $p$ be an odd prime and $a\ne b$ integers with $p\mid a-b$ and $p\nmid ab$. Then for every $n\ge1$, $v_p\left(a^n-b^n\right)=v_p(a-b)+v_p(n)$.
 :::
 
 __Proof.__ Write $n=p^km$ with $p\nmid m$. Applying {{ref:lem-ltestep}} (2) $k$ times, to $a^{p^i}$ and $b^{p^i}$ (which still satisfy the hypotheses), raises the valuation by $1$ each time: $v_p\left(a^{p^k}-b^{p^k}\right)=v_p(a-b)+k$. Then part (1), with exponent $m$, changes nothing.
@@ -159,8 +159,8 @@ __Proof.__ Write $n=p^km$ with $p\nmid m$. Applying {{ref:lem-ltestep}} (2) $k$ 
 Each hypothesis matters. Without $p\mid a-b$ it fails ($v_5\left(3^4-1\right)=v_5(80)=1$, while the formula would give $0$); without $p\nmid ab$ it fails ($v_3\left(6^3-3^3\right)=v_3(189)=3$, not $v_3(3)+v_3(3)=2$); and for $p=2$ the step (2) fails ($v_2\left(3^2-1\right)=3$, not $2$). The even prime needs its own statement.
 
 :::theorem thm-lte2 | Lifting the exponent for p = 2 | lifting the exponent for 2
-Let $a,b$ be odd. If $n$ is odd, $v_2\left(a^n-b^n\right)=v_2(a-b)$. If $n$ is even,
-$$v_2\left(a^n-b^n\right)=v_2(a-b)+v_2(a+b)+v_2(n)-1.$$
+Let $a,b$ be odd with $a\ne\pm b$. If $n$ is odd, $v_2\left(a^n-b^n\right)=v_2(a-b)$. If $n$ is even,
+$$\begin{aligned}v_2\left(a^n-b^n\right)&=v_2(a-b)+v_2(a+b)\\&\quad+v_2(n)-1.\end{aligned}$$
 :::
 
 __Proof.__ For odd $n$, $S$ is a sum of $n$ odd terms, so it is odd. For even $n=2^km$ with $m$ odd and $k\ge1$,
@@ -591,7 +591,7 @@ So $n\le3s_5(n)$. A number below $125$ has at most three base-$5$ digits, so $s_
       hints: [String.raw`$\binom n4=\frac{n(n-1)(n-2)(n-3)}{24}$. Where can the factors $5^4$ come from?`],
       solution: String.raw`We need $v_5$ and $v_2$ of $\binom n4=\frac{n(n-1)(n-2)(n-3)}{24}$ to be at least $4$. Among four consecutive numbers at most one is a multiple of $5$, so $625$ divides one of $n,n-1,n-2,n-3$. Similarly $2^{4+3}=2^7$ must divide the product, and at most two of the four are even, one of them $\equiv2\pmod4$; so $2^6$ divides the other even one.
 
-So some $m\in\{n,\dots,n-3\}$ is a multiple of $625$ and some $m'$ within $3$ of it is a multiple of $64$. Searching the multiples of $625$: $625\cdot13=8125$, and $8128=64\cdot127$ is $3$ away. Then $\binom{8128}4$ has $v_5=4$ and $v_2=6+1-3=4$ ($8126$ contributes one $2$). Smaller multiples of $625$ have no multiple of $64$ within $3$. So $n=8128$.`
+So some $m\in\{n,\dots,n-3\}$ is a multiple of $625$ and some $m'$ within $3$ of it is a multiple of $64$. Searching the multiples of $625$: $625\cdot13=8125$, and $8128=64\cdot127$ is $3$ away. Then $\binom{8128}4$ has $v_5=4$ and $v_2=6+1-3=4$ ($8126$ contributes one $2$). Smaller multiples of $625$ have no multiple of $64$ within $3$: $625k\equiv-15k\pmod{64}$, and for $k=1,\dots,12$ the remainders of $15k$ are $15,30,45,60,11,26,41,56,7,22,37,52$, none within $3$ of $0$ or $64$. So $n=8128$.`
     },
     "ch-aime20": {
       kind: "practice", slug: "2020-aime-i-12",

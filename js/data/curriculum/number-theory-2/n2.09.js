@@ -12,8 +12,8 @@ The fractions $\frac75$ and $\frac{10}7$ come within about $0.0143$ of $\sqrt2$,
 
 ### What you need
 
-- The Euclidean algorithm and Bézout's identity (N1.3, N1.8); integer parts (N1.6).
-- Irrationality of $\sqrt D$ for nonsquare $D$ (N1.6).
+- The Euclidean algorithm and Bézout's identity (N1.3); integer parts (N1.6.1).
+- Irrationality of $\sqrt D$ for nonsquare $D$ (N1.6.2).
 - Norms of $x+y\sqrt D$ and generating solutions of $x^2-Dy^2=1$ (N2.8.3).`
   },
   sections: {
@@ -112,7 +112,7 @@ In a table, each new entry is the term above it times the entry to its left, plu
 | $p_k$ | $0$ | $1$ | $1$ | $5$ | $26$ |
 | $q_k$ | $1$ | $0$ | $1$ | $4$ | $21$ |
 
-Part 3 for $k=2$ says $26\cdot4-5\cdot21=-1$. So the last two columns solve $26x-21y=\pm1$: this table is the extended Euclidean algorithm of N1.8, written so that no back-substitution is needed.
+Part 3 for $k=2$ says $26\cdot4-5\cdot21=-1$. So the last two columns solve $26x-21y=\pm1$: this table is the extended Euclidean algorithm of N1.3.3, written so that no back-substitution is needed.
 
 {{item:c-cf}}
 
@@ -154,7 +154,7 @@ The bounds compare errors exactly, with no decimals. For $\sqrt2$: $\frac{17}{12
 
 __Periodic expansions.__ If an expansion repeats, its value $y$ satisfies $y=[b_0;\dots,b_m,y]$, which by {{ref:thm-conv}} part 1 is a quadratic equation in $y$. So a periodic continued fraction is a root of a quadratic with integer coefficients. The converse also holds (Lagrange): every irrational root of such a quadratic has an eventually periodic expansion. For $\sqrt D$ with $D$ not a square, the expansion has the form
 $$\sqrt D=\left[a_0;\overline{a_1,a_2,\dots,a_{r-1},2a_0}\right].$$
-These two facts are quoted here; their proofs are in Number Theory III.
+These two facts are quoted; their proofs are beyond these books.
 
 __Extension: best approximation.__ The next statements are quoted with their exact conditions, not proved. Let $x$ be irrational.
 
@@ -196,7 +196,7 @@ $$p_{r-1}^2-Dq_{r-1}^2=(-1)^r.$$
 - If $r$ is even, $\left(p_{r-1},q_{r-1}\right)$ is the smallest positive solution of $x^2-Dy^2=1$, and $x^2-Dy^2=-1$ has no solutions.
 - If $r$ is odd, $\left(p_{r-1},q_{r-1}\right)$ is the smallest positive solution of $x^2-Dy^2=-1$, and its square, $\left(p_{2r-1},q_{2r-1}\right)$, is the smallest positive solution of $x^2-Dy^2=1$.
 
-In both cases every positive solution of $x^2-Dy^2=1$ is a power of the smallest one. (Quoted; the proof is in Number Theory III.)
+In both cases every positive solution of $x^2-Dy^2=1$ is a power of the smallest one. (Quoted. Number Theory III proves the last sentence, in N3.7.2; the proof of the rest is beyond these books.)
 :::
 
 The smallest positive solution is the __fundamental solution__. For small $D$:
@@ -210,7 +210,7 @@ The smallest positive solution is the __fundamental solution__. For small $D$:
 
 What is proved and what is quoted should stay apart. The calculation above proves that solutions lie close to $\sqrt D$; Legendre's theorem, quoted, makes them convergents; and {{ref:thm-pellcf}}, quoted, says which convergent comes first and that its powers give everything. For $D=2$ completeness was proved by descent in N2.8.3, and when a problem needs only a few small solutions, a direct check of the small cases replaces the quoted part.
 
-{{item:c-pell6}}
+{{item:c-pell12}}
 
 {{item:ex-pell7}}
 
@@ -218,7 +218,7 @@ What is proved and what is quoted should stay apart. The calculation above prove
 
 ### Practice
 
-{{item:p-pell5}}
+{{item:p-pell10}}
 
 {{item:p-pell11}}
 
@@ -416,9 +416,9 @@ __All solutions.__ They are $x=4+27t$, $y=9+61t$ (N1.8), so the smallest positiv
     },
     "c-next": {
       kind: "checkpoint",
-      q: String.raw`The convergents of $\sqrt2=\left[1;\overline2\right]$ begin $\frac11,\frac32,\frac75,\frac{17}{12}$. What is the next one?`,
-      answer: "41/29", prompt: "Enter a fraction.",
-      solution: String.raw`By {{ref:thm-conv}} with $a_4=2$: $p_4=2\cdot17+7=41$ and $q_4=2\cdot12+5=29$. Check: $41^2-2\cdot29^2=1681-1682=-1$.`
+      q: String.raw`The convergents of $\sqrt2=\left[1;\overline2\right]$ continue $\frac{17}{12},\frac{41}{29},\frac{99}{70}$. What is the next one?`,
+      answer: "239/169", prompt: "Enter a fraction.",
+      solution: String.raw`By {{ref:thm-conv}} with $a_6=2$: $p_6=2\cdot99+41=239$ and $q_6=2\cdot70+29=169$. Check: $239^2-2\cdot169^2=57121-57122=-1$.`
     },
     "ex-utah14s": {
       kind: "example", slug: "2014-utah-state-math-contest-senior-9",
@@ -467,11 +467,11 @@ Decimals would also settle it, but only with enough digits of $\sqrt3$ to be sur
       answer: "99/70", prompt: "Enter a fraction.",
       solution: String.raw`The convergents are $\frac11,\frac32,\frac75,\frac{17}{12},\frac{41}{29},\frac{99}{70},\frac{239}{169},\dots$. By {{ref:thm-alternate}}, $\frac{41}{29}$ is more than $\frac1{29(29+70)}=\frac1{2871}$ away, too far, and the earlier ones are farther. $\frac{99}{70}$ is less than $\frac1{70\cdot169}=\frac1{11830}$ away. The answer is $\frac{99}{70}$.`
     },
-    "c-pell6": {
+    "c-pell12": {
       kind: "checkpoint",
-      q: String.raw`$\sqrt6=\left[2;\overline{2,4}\right]$. What is the smallest positive $x$ for which $x^2-6y^2=1$ has a solution in positive integers $y$?`,
-      answer: "5", prompt: "Enter the number.",
-      solution: String.raw`The period is $r=2$, so by {{ref:thm-pellcf}} the fundamental solution is $\left(p_1,q_1\right)$. The convergents are $\frac21$ and $\frac{2\cdot2+1}2=\frac52$, and $5^2-6\cdot2^2=1$. A direct check agrees: $y=1$ gives $7$, not a square. So $x=5$.`
+      q: String.raw`$\sqrt{12}=\left[3;\overline{2,6}\right]$. What is the smallest positive $x$ for which $x^2-12y^2=1$ has a solution in positive integers $y$?`,
+      answer: "7", prompt: "Enter the number.",
+      solution: String.raw`The period is $r=2$, so by {{ref:thm-pellcf}} the fundamental solution is $\left(p_1,q_1\right)$. The convergents are $\frac31$ and $\frac{2\cdot3+1}2=\frac72$, and $7^2-12\cdot2^2=1$. A direct check agrees: $y=1$ gives $13$, not a square. So $x=7$.`
     },
     "ex-pell7": {
       kind: "example",
@@ -498,14 +498,14 @@ Searching $y$ directly finds $(8,3)$ at once, but $(127,48)$ only after $48$ tri
 __The expansion.__ $\sqrt{13}=\left[3;\overline{1,1,1,1,6}\right]$ (the complete quotients are $\frac{\sqrt{13}+3}4$, $\frac{\sqrt{13}+1}3$, $\frac{\sqrt{13}+2}3$, $\frac{\sqrt{13}+1}4$, $\sqrt{13}+3$). The convergents are $\frac31,\frac41,\frac72,\frac{11}3,\frac{18}5$.
 
 __The odd period.__ Here $r=5$, so by {{ref:thm-pellcf}} $\left(p_4,q_4\right)=(18,5)$ solves the negative equation: $324-325=-1$. Its square solves the positive one:
-$$\left(18+5\sqrt{13}\right)^2=324+325+180\sqrt{13}=649+180\sqrt{13}.$$
+$$\begin{aligned}\left(18+5\sqrt{13}\right)^2&=324+325+180\sqrt{13}\\&=649+180\sqrt{13}.\end{aligned}$$
 So $y=180$. The trap is to stop at $\frac{18}5$: it is the end of the first period, but with the wrong sign. The same number appeared in N2.8.3, where the solution $649+180\sqrt{13}$ was given and only its powers were computed.`
     },
-    "p-pell5": {
+    "p-pell10": {
       kind: "practice",
-      problem: String.raw`Find the smallest positive integer $x$ for which $x^2-5y^2=1$ has a solution in positive integers $y$.`,
-      answer: "9", prompt: "Enter the number.",
-      solution: String.raw`$\sqrt5=\left[2;\overline4\right]$ has odd period $r=1$, so $\left(p_0,q_0\right)=(2,1)$ solves $x^2-5y^2=-1$ ({{ref:thm-pellcf}}), and its square $(2+\sqrt5)^2=9+4\sqrt5$ is the fundamental solution: $81-80=1$. Direct check: $y=1,2,3$ give $6,21,46$, not squares, and $y=4$ gives $81$. So $x=9$.`
+      problem: String.raw`Find the smallest positive integer $x$ for which $x^2-10y^2=1$ has a solution in positive integers $y$.`,
+      answer: "19", prompt: "Enter the number.",
+      solution: String.raw`$\sqrt{10}=\left[3;\overline6\right]$ has odd period $r=1$, so $\left(p_0,q_0\right)=(3,1)$ solves $x^2-10y^2=-1$ ({{ref:thm-pellcf}}), and its square $\left(3+\sqrt{10}\right)^2=19+6\sqrt{10}$ is the fundamental solution: $361-360=1$. Direct check: $y=1,\dots,5$ give $11,41,91,161,251$, not squares, and $y=6$ gives $361$. So $x=19$.`
     },
     "p-pell11": {
       kind: "practice",
@@ -522,9 +522,9 @@ So $y=180$. The trap is to stop at $\frac{18}5$: it is the end of the first peri
     },
     "c-tri": {
       kind: "checkpoint",
-      q: String.raw`The solution $(577,408)$ of $x^2-2y^2=1$ gives a triangular number $\frac{n(n+1)}2$ that is a perfect square. What is $n$?`,
-      answer: "288", prompt: "Enter $n$.",
-      solution: String.raw`$x=2n+1$, so $n=\frac{577-1}2=288$; and $m=\frac{408}2=204$. Check: $\frac{288\cdot289}2=41616=204^2$.`
+      q: String.raw`The next solution of $x^2-2y^2=1$ after the table is $(19601,13860)$. Which $n$ does it give, with $\frac{n(n+1)}2$ a perfect square?`,
+      answer: "9800", prompt: "Enter $n$.",
+      solution: String.raw`$x=2n+1$, so $n=\frac{19601-1}2=9800$; and $m=\frac{13860}2=6930$. Check: $\frac{9800\cdot9801}2=48024900=6930^2$.`
     },
     "ex-amc22": {
       kind: "example", slug: "2022-amc-12a-16",
@@ -541,7 +541,7 @@ Guessing a pattern from $1,8,49$ (for instance "multiply by about $6$") gives $n
       kind: "example", slug: "2010-pumac-division-a-number-theory-8",
       title: "Consecutive legs",
       solution: String.raw`As in N2.9.5 and {{ref:fig:legs}}, $a^2+(a+1)^2=b^2$ becomes $(2a+1)^2-2b^2=-1$, and the solutions are the odd powers of $1+\sqrt2$:
-$$1+\sqrt2,\quad 7+5\sqrt2,\quad 41+29\sqrt2,\quad 239+169\sqrt2,\dots$$
+$$\begin{gathered}1+\sqrt2,\quad 7+5\sqrt2,\\41+29\sqrt2,\quad 239+169\sqrt2,\dots\end{gathered}$$
 The first gives $a=0$, not positive. The next three give $a=3$, $20$, $119$: the triples $(3,4,5)$, $(20,21,29)$, $(119,120,169)$. The third is $a=119$. Check: $119^2+120^2=14161+14400=28561=169^2$.`
     },
     "ex-ahsme75": {
@@ -638,7 +638,7 @@ Each $n$ is about $5.83$ times the last. Eight values are at most $10^6$.`
 __If $k=\frac{m-1}m$, it holds.__ From $\frac wg<\frac{m-1}m$: $mw<mg-g$, so $g<m(g-w)$. From $\frac{m-1}m<\frac{w+1}{g+1}$: $(m-1)(g+1)<m(w+1)$, so $m(g-w)<g+1$. Then $g<m(g-w)<g+1$, impossible for integers.
 
 __Otherwise it fails.__ If $1\le p\le q-2$, choose $g$ with $pg\equiv1\pmod q$ and $1\le g\le q$, and $w=\frac{pg-1}q$; then $0\le w<g$, and $\frac wg$ is a neighbor of $\frac pq$ from below: $pg-qw=1$. So $\frac wg<\frac pq$, and
-$$\frac{w+1}{g+1}-\frac pq=\frac{q(w+1)-p(g+1)}{q(g+1)}=\frac{q-p-1}{q(g+1)}>0,$$
+$$\begin{aligned}\frac{w+1}{g+1}-\frac pq&=\frac{q(w+1)-p(g+1)}{q(g+1)}\\&=\frac{q-p-1}{q(g+1)}>0,\end{aligned}$$
 so a single win carries the rate past $k$.
 
 __The product.__ The possible values are $\frac12,\frac23,\dots,\frac{2014}{2015}$ (and $k=1$, if counted, adds a factor $1$). The product telescopes to $\frac1{2015}$.`
