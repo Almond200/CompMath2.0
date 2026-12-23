@@ -32,7 +32,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 | [A1.4](books/algebra-1/A1.04-exponents-roots-and-exact-arithmetic.md) | Exponents, Roots and Exact Arithmetic | Proposed | 5 | S4 | [Packet](packets/A1.4.md) · Written and checked in preview (2026-12-22). |
 | [A1.5](books/algebra-1/A1.05-quadratic-equations.md) | Quadratic Equations | Proposed | 7 | S4 | [Packet](packets/A1.5.md) · Written and checked in preview (2026-12-22). |
 | [A1.6](books/algebra-1/A1.06-functions-graphs-and-coordinate-interpretation.md) | Functions, Graphs and Coordinate Interpretation | Proposed | 6 | S4 | [Packet](packets/A1.6.md) · Written and checked in preview (2026-12-22). |
-| [A1.7](books/algebra-1/A1.07-rational-expressions-and-rational-equations.md) | Rational Expressions and Rational Equations | Proposed | 4 | S0 |  |
+| [A1.7](books/algebra-1/A1.07-rational-expressions-and-rational-equations.md) | Rational Expressions and Rational Equations | Proposed | 4 | S4 | [Packet](packets/A1.7.md) · Written and checked in preview (2026-12-22). |
 | [A1.8](books/algebra-1/A1.08-inequalities-absolute-value-and-bounds.md) | Inequalities, Absolute Value and Bounds | Proposed | 6 | S0 | 1 second-pass extension |
 | [A1.9](books/algebra-1/A1.09-sequences-series-and-patterns.md) | Sequences, Series and Patterns | Proposed | 5 | S0 |  |
 | [A1.10](books/algebra-1/A1.10-polynomial-structure-and-algebraic-synthesis.md) | Polynomial Structure and Algebraic Synthesis | Proposed | 5 | S0 |  |
