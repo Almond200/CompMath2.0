@@ -255,7 +255,7 @@ __End behavior.__ For large $|x|$ the leading term $a_nx^n$ outweighs the rest, 
 
 __The sign chart.__ Mark the real roots on a line. Start at the right end, where $P$ has the sign of $a_n$, and move left; the sign changes at each root of odd multiplicity and stays at each root of even multiplicity. This solves polynomial inequalities without testing points ({{ref:fig:mult}}).
 
-__How many roots.__ {{ref:thm-roots}} bounds the number of different roots by the degree. Counted with multiplicity, a polynomial of degree $n$ has exactly $n$ roots among the complex numbers: this is the __fundamental theorem of algebra__, which we state without proof (A2.20 says more). It does not say that any root is real; real roots come from sign changes, as in Sections A2.6.4 and A3.3.7.
+__How many roots.__ {{ref:thm-roots}} bounds the number of different roots by the degree. Counted with multiplicity, a polynomial of degree $n$ has exactly $n$ roots among the complex numbers: this is the __fundamental theorem of algebra__, which we state without proof (A2.20 says more). It does not say that any root is real; real roots come from sign changes, as in Section A2.6.4.
 
 {{item:c-sign}}
 

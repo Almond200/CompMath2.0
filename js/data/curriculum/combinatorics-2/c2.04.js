@@ -19,7 +19,7 @@ Section C2.4.1 makes that argument precise and shows how to design the boxes. Se
 ### What you need
 
 - Statements, implications, counterexamples and contrapositives (C1.10).
-- Remainders and congruences modulo $m$, floors and ceilings, divisibility (N1).
+- Remainders and congruences modulo $m$, floors and ceilings, divisibility (N1.1, N1.6, N1.7).
 - Sets, subsets and mappings (A2.1); organized casework (C2.1).`
   },
   sections: {
@@ -283,15 +283,12 @@ Chapter C2.5 builds objects step by step and counts them with recurrences, and C
 ### Reference cards
 
 - [[pigeonhole]] More objects than boxes forces two in one box.
-- [[pigeonhole-argument]] Choosing the boxes, as with partial sums and remainders.
 - [[extremal-principle]] Looking at the largest or smallest object, or a minimal counterexample.
-- [[erdos-szekeres]] A long sequence always has a long monotone subsequence.
 - [[invariants-coloring]] A quantity that no move changes.
 - [[monovariant]] A quantity that every move changes in one direction.
 - [[coloring-arguments]] A coloring that shows a covering or a tour is impossible.
 - [[bound-and-construct]] Proving a bound and then meeting it with a construction.
-- [[pairing-to-bound]] Pairing elements so that a set can hold at most one from each pair.
-- [[odd-part-chains]] Chains of numbers that share an odd part.`
+- [[pairing-to-bound]] Pairing elements so that a set can hold at most one from each pair.`
   },
   items: {
     "open-pairs": {

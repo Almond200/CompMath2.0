@@ -23,7 +23,7 @@ Geometry II measured tangent circles with right triangles and the power of a poi
 - Similar triangles, dilations and reflections (G2.12.1–3).
 - Equations of circles and lines (G2.6.4–5), and the complex plane (G3.8.1–2).
 - Touching circles on a line and Descartes' relation (G3.3.5).
-- Coaxal families of circles (G3.3.7).
+- Coaxial families of circles (G3.3.7).
 - Ptolemy's theorem and inequality (G2.5.1–2).`
   },
   sections: {
@@ -945,16 +945,19 @@ The chain becomes a chain of circles of radius $r$ between the lines, each touch
       problem: String.raw`A circle $\gamma$ of radius $1$ lies inside a circle $\Gamma$ of radius $9$. Six circles form a closed chain around $\gamma$: each touches $\Gamma$ from inside, $\gamma$ from outside, and its two neighbors in the chain, and the chain goes around once. Find the distance between the centers of $\Gamma$ and $\gamma$.
 
 {{fig:steiner}}`,
-      hints: [String.raw`For two circles define $\delta=\dfrac{d^2-R^2-r^2}{2Rr}$, where $d$ is the distance between the centers. What does an inversion do to $\delta$?`, String.raw`Which inversion makes $\Gamma$ and $\gamma$ concentric (G3.3.7)?`],
-      solution: String.raw`For circles with centers $c_1$, $c_2$, radii $r_1$, $r_2$ and powers $p_1$, $p_2$ of the pole $O=0$, the images have centers $k^2c_i/p_i$ and radii $k^2r_i/|p_i|$ by {{ref:images}}. Since $|c_i|^2=p_i+r_i^2$,
-$$\begin{aligned}\left|\frac{c_1}{p_1}-\frac{c_2}{p_2}\right|^2-\frac{r_1^2}{p_1^2}-\frac{r_2^2}{p_2^2}&=\frac1{p_1}+\frac1{p_2}-\frac{2\,c_1\cdot c_2}{p_1p_2}\\&=\frac{|c_1-c_2|^2-r_1^2-r_2^2}{p_1p_2}.\end{aligned}$$
-The factor $k^4$ cancels, and dividing by $2r_1r_2/|p_1p_2|$ shows that $\delta$ is kept when $p_1p_2>0$.
+      hints: [String.raw`Which inversion makes $\Gamma$ and $\gamma$ concentric (G3.3.7)?`, String.raw`The line through the two centers meets the circles in four points. Which ratio of their distances does every inversion keep?`],
+      solution: String.raw`__Making the circles concentric.__ Put the centers on the $x$-axis and the radical axis of $\Gamma$ and $\gamma$ at $x=0$. They belong to one coaxial family (G3.3.7), so both have the form $x^2+y^2-2hx+g=0$ with the same $g$, and $h^2=g+r^2$. The circles do not meet, so $g>0$. They are nested, so they lie on the same side of the axis, and we may take both $h>\sqrt g$. Let the pole be $O=(\sqrt g,0)$. Its power with respect to such a circle is
+$$2g-2h\sqrt g=-2\sqrt g\left(h-\sqrt g\right)<0,$$
+so $O$ is inside both circles. By {{ref:homothety}} the image is homothetic to the circle with center $O$ and ratio $k^2$ over this power, so the image's center is at the signed distance $-\dfrac{k^2}{2\sqrt g}$ from $O$. This does not depend on $h$, so the two images are concentric.
 
-Invert at a limiting point of the coaxal family of $\Gamma$ and $\gamma$ in {{ref:fig:steiner}} (G3.3.7). It is inside both circles or outside both, so $p_1p_2>0$, and the images are concentric circles with radii $A>a$. Tangencies are kept, so the six circles become a closed chain of six equal circles in the ring, each of radius $\tfrac{A-a}2$ with center at distance $\tfrac{A+a}2$ from the common center. Neighbors touch, so
-$$\frac{(A-a)/2}{(A+a)/2}=\sin30^\circ=\frac12,$$
-and $A=3a$. For the concentric pair, $\delta=\dfrac{-9a^2-a^2}{6a^2}=-\dfrac53$. So for $\Gamma$ and $\gamma$,
-$$\frac{d^2-81-1}{18}=-\frac53,$$
-which gives $d^2=52$ and $d=\boxed{2\sqrt{13}}$. This is less than $9-1$, so $\gamma$ is inside $\Gamma$ as required.`
+__The ring.__ Let the images have radii $M>m$. Tangencies are kept, so the six circles in {{ref:fig:steiner}} become six equal circles in the ring, each of radius $\frac{M-m}2$ with center at distance $\frac{M+m}2$ from the common center. Neighbors touch, so
+$$\frac{(M-m)/2}{(M+m)/2}=\sin30^\circ=\frac12.$$
+
+__Coming back.__ The line of centers meets $\Gamma$ at $A,B$ and $\gamma$ at $C,D$, in the order $A,C,D,B$. In
+$$q=\frac{AD\cdot CB}{AC\cdot DB}$$
+each point appears once above and once below, so by {{ref:distance}} the inversion keeps $q$. Since $O$ is inside both circles, $A$ and $C$ are on one side of it and $B$ and $D$ on the other. For the images, then, $AC=DB=M-m$ and $AD=CB=M+m$, so $q=2^2=4$. For the original circles, with centers $d$ apart, $AD\cdot CB=(10+d)(10-d)$ and $AC\cdot DB=(8+d)(8-d)$. So
+$$\frac{100-d^2}{64-d^2}=4,$$
+which gives $3d^2=156$, $d^2=52$ and $d=\boxed{2\sqrt{13}}$. This is less than $9-1$, so $\gamma$ is inside $\Gamma$ as required.`
     },
     "h-pumac22": {
       kind: "practice",

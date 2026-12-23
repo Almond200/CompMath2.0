@@ -1,5 +1,11 @@
 # Changelog
 
+**The flow between the three volumes, and the small audit findings (Claude, 2026-12-23; owner's request).**
+- *Flow.* Every prerequisite list, forward pointer and repeated topic of the twelve books was compared across volumes ([CR-19](curriculum/FLOW-REVIEW.md)). The order stands. C3.9.4 no longer uses integrals, twelve lessons name the earlier lesson they return to, and 13 prerequisite lists name sections instead of whole books.
+- *Proofs.* G2.9 proves both directions for the hyperbola, G3.4 proves which side of the line an image falls on, and a Challenge Problem of G3.9 is solved with what the chapter teaches.
+- *Reference cards.* Nine Volume II chapters ended with 8 to 13 cards; each now has seven.
+- No answer key changed.
+
 **Optional lessons are marked one way, and every reference is a link (Claude, 2026-12-23; owner's requests; PR #694).**
 - *Titles.* 31 lessons end in "(Optional)". "Extension" and "second pass" are gone from titles, openings, introductions and How to Use This Book. Five Algebra II titles say "formulas", not "formulae".
 - *The note.* The app prints one note at the top of each optional lesson: it can be skipped, nothing builds on it, and the Review and Challenge Problems do not use it. C2.10.4 names the one optional section that uses it, C3.10.2.

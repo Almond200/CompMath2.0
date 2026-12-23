@@ -216,7 +216,9 @@ Given ordered segments $AB$ and $CD$, the direct map $f$ of {{ref:direct}} is on
 Let $AB$ and $CD$ be nonzero ordered segments and $f$ the direct similarity taking $A$ to $C$ and $B$ to $D$. The similarities taking $A$ to $C$ and $B$ to $D$ are exactly $f$ and $f\circ\sigma_{AB}$. The image of a point off line $AB$ tells them apart: $f$ keeps it on the same side of the image line as the original is of $AB$, and $f\circ\sigma_{AB}$ puts it on the other side.
 :::
 
-__Proof.__ Any similarity $g$ with $g(A)=C$ and $g(B)=D$ gives a map $f^{-1}\circ g$ that fixes $A$ and $B$ and keeps all distances. An isometry fixing two points fixes every point of their line, so it is the identity or the reflection in that line (G2.12.4). Hence $g=f$ or $g=f\circ\sigma_{AB}$. $\square$
+__Proof.__ Any similarity $g$ with $g(A)=C$ and $g(B)=D$ gives a map $f^{-1}\circ g$ that fixes $A$ and $B$ and keeps all distances. An isometry fixing two points fixes every point of their line, so it is the identity or the reflection in that line (G2.12.4). Hence $g=f$ or $g=f\circ\sigma_{AB}$.
+
+For the sides, take a point $X$ off line $AB$. The direct map $f$ keeps the sign of every determinant, so $f(X)$ lies to the left of ray $CD$ exactly when $X$ lies to the left of ray $AB$. The reflection $\sigma_{AB}$ first moves $X$ to the other side of $AB$, so $f(\sigma_{AB}(X))$ lies on the other side of $CD$ from $f(X)$. $\square$
 
 An indirect map reverses turns: if a ray turns counterclockwise by $\theta$ to reach another ray, their images are related by a clockwise turn of $\theta$. Two indirect maps therefore make a direct one, since each reverses orientation and the second undoes the reversal.
 

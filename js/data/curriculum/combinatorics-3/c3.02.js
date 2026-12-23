@@ -14,7 +14,7 @@ The numbers $24$, $12$, $4$ and $1$ do not count permutations; they count permut
 ### What you need
 
 - Inclusion–exclusion in general form and onto functions (C2.2.3); derangements and forbidden positions (C2.2.6).
-- The binomial theorem and binomial coefficients.
+- The binomial theorem and binomial coefficients (C1.4.1, C1.4.2).
 - The cycles of a permutation (C2.3.6).
 - Counting the failures once (C3.1.3) and pairings across two groups (C3.1.7).`
   },

@@ -18,7 +18,7 @@ This chapter moves between the two descriptions of each curve, the distance cond
 ### What you need
 
 - The distance formula and the equation of a circle; completing the square (G1.8, Chapter G2.6).
-- The quadratic formula, the discriminant and Vieta's formulas (Algebra I and II).
+- The quadratic formula, the discriminant and Vieta's formulas (A1.5).
 - The AM–GM (A2.11) and Cauchy–Schwarz (A2.12) inequalities for two or more terms.
 - Sine and cosine of a sum and the double-angle formulas (A2.16, A2.17), for Section G2.9.7.`
   },
@@ -120,7 +120,9 @@ $$\frac{x^2}{a^2}-\frac{y^2}{b^2}=1.$$
 On it $PF_1=|ex+a|$ and $PF_2=|ex-a|$ with $e=\frac ca>1$; on the right branch ($x\ge a$) these are $ex+a$ and $ex-a$.
 :::
 
-__Proof.__ The computation of $PF_1^2$ from the equation is the one in the ellipse proof with the signs of $b^2$ changed, and it gives $\left(a+\frac cax\right)^2$ again. On the right branch $x\ge a$, so both $ex+a$ and $ex-a$ are positive and their difference is $2a$; on the left branch the signs reverse ({{ref:fig:hyperbola}}). $\square$
+__Proof.__ The computation of $PF_1^2$ from the equation is the one in the ellipse proof with the signs of $b^2$ changed, and it gives $\left(a+\frac cax\right)^2$ again. On the right branch $x\ge a$, so both $ex+a$ and $ex-a$ are positive and their difference is $2a$; on the left branch the signs reverse ({{ref:fig:hyperbola}}).
+
+Conversely, let $PF_1-PF_2=\pm2a$ with $P=(x,y)$. Since $PF_1^2-PF_2^2=(x+c)^2-(x-c)^2=4cx$, dividing gives $PF_1+PF_2=\pm\frac{2cx}a$ with the same sign, and adding the two equations gives $PF_1=\pm\left(a+\frac cax\right)$. So $PF_1^2=\left(a+\frac cax\right)^2$, and the computation read backward gives the equation. $\square$
 
 {{fig:hyperbola}}
 

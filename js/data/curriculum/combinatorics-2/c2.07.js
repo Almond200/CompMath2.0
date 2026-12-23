@@ -333,7 +333,6 @@ Chapter C2.8 encodes these counts as generating functions: the cap of {{ref:thm-
 - [[catalan-numbers]] The Catalan numbers and the objects they count.
 - [[ballot-problem]] Paths that stay ahead, by reflection.
 - [[multinomial-theorem]] Multinomial coefficients and the expansion of a power of a sum.
-- [[multiset-permutations]] Arrangements of objects with repeats.
 - [[surjections]] Distributions that leave no box empty.
 - [[stirling-bell]] Partitions of a set into blocks.`
   },

@@ -401,19 +401,13 @@ Chapter G2.9 begins the volume's turn to curves as equations, where a locus defi
 
 ### Reference cards
 
-- [[triangle-center-angles]] The angles that the incenter, circumcenter and orthocenter see a side under.
 - [[incircle-tangent-lengths]] The tangent lengths $s-a$, $s-b$, $s-c$ from the vertices.
 - [[angle-bisector-theorem]] A bisector divides the opposite side in the ratio of the adjacent sides.
 - [[mass-points]] Masses at the vertices that locate crossing points and their ratios.
 - [[cevas-theorem]] The product of ratios that tests three cevians for concurrency.
 - [[menelaus-theorem]] The product of ratios that tests three points for collinearity.
-- [[angle-bisector-length]] The length of a bisector from Stewart's theorem.
-- [[cevian-ratio-sum]] The ratio sum of three concurrent cevians, from areas.
 - [[euler-line-ratio]] The circumcenter, centroid and orthocenter on one line.
-- [[nine-point-circle]] The circle through nine special points, centered at the midpoint of $OH$.
-- [[exradii]] Excircles, the tangent length $s$ and the exradius $\frac K{s-a}$.
-- [[vivianis-theorem]] Distances to the sides of an equilateral triangle add up to its height.
-- [[symmedian-lemoine]] The symmedian, which divides the opposite side as $c^2:b^2$.`
+- [[exradii]] Excircles, the tangent length $s$ and the exradius $\frac K{s-a}$.`
   },
   items: {
     "c-open": {

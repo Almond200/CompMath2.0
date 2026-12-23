@@ -18,7 +18,7 @@ Section C2.2.1 proves the two-set rule in a way that will generalize. Section C2
 
 - Complementary counting and the two-set count of an overlap (C1.3.4); sets, unions and intersections (A2.1).
 - Binomial coefficients, and the binomial theorem $(x+y)^k=\sum\binom kjx^{k-j}y^j$ (C1.2, C1.4).
-- Divisibility, primes, the least common multiple and the floor function (N1).
+- Divisibility, primes, the least common multiple and the floor function (N1.1, N1.2, N1.3, N1.6).
 - Organized casework (C2.1).`
   },
   sections: {

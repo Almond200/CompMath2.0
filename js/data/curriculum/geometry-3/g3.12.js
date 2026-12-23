@@ -17,7 +17,7 @@ Every earlier chapter had a heading that named its method. In this chapter the p
 
 Everything in Chapters G3.1 to G3.11 may be needed, and nothing says which. The results used most often in this chapter are the signed pedal area and Euler's relation (G3.2.2–3), the difference of powers and the radical axis (G3.3.1–2), sines around a vertex and trigonometric Ceva (G3.5.1–3), poles and polars (G3.6.3–4), inversion (G3.9.1–3), the balance certificate (G3.10.2), and the box model and sections of solids (G3.11.3–6).
 
-- The median length and Stewart's theorem (G2.5.5), and the power of a point.
+- The median length and Stewart's theorem (G2.5.5), and the power of a point (G2.2.5).
 - The pedal area formula $[DEF]_s/[ABC]_s=(R^2-OP^2)/(4R^2)$ (G3.2.3) and $OI^2=R(R-2r)$ (G3.2.2).
 - The radical axis as the set where two powers agree (G3.3.1).
 - The balance certificate for weighted distance sums (G3.10.2).

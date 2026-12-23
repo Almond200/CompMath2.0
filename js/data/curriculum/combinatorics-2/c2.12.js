@@ -299,14 +299,10 @@ This chapter ends Volume II. Volume III takes each thread further: Ramsey's theo
 ### Reference cards
 
 - [[pigeonhole]] More objects than boxes, in existence problems.
-- [[pigeonhole-argument]] Finding the boxes when the problem does not show them.
 - [[invariants-coloring]] Parity and other quantities that no move changes.
 - [[monovariant]] A quantity that moves one way and must stop.
 - [[bound-and-construct]] A bound and a construction that meets it.
-- [[complementary-counting]] Counting what fails when it is simpler.
-- [[pie]] Inclusion-exclusion in a mixed counting problem.
 - [[bijection-method]] Matching a set with one that is easier to count.
-- [[conditional-probability]] Probability given an event, in a mixed problem.
 - [[total-expectation]] Expectation by conditioning on the first step or the cases.
 - [[small-cases-pattern]] Small cases suggest a conjecture, which still needs a proof.`
   },

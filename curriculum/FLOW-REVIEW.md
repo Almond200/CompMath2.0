@@ -286,3 +286,17 @@ Most of these were taught in none of the books. A few were first met later (tang
 ## CR-18 · Section order in A1.1 (2026-12-22)
 
 Made while writing the chapter. The plan opened with the arithmetic check of the old A1.1.6 but numbered that section last. *Arithmetic fluency and exact computation* is now A1.1.1, and the other five sections follow in their old order: notation A1.1.2, identities A1.1.3, factoring A1.1.4, fractions A1.1.5, choosing forms A1.1.6. No content changed. The one book reference to a moved section, in the Number Theory II front matter (now A1.1.3), is updated. Entries above this one use the old numbers.
+
+## CR-19 · Flow between the three volumes, after all twelve books were written (2026-12-23)
+
+The owner approved Volumes I and III and asked for a last look at how the material flows between the volumes, with small changes only. No section moved and no title changed.
+
+**What was compared.** Every "What you need" list of Volumes II and III against the sections it names; all 1,290 section and chapter citations, and the 127 that point forward; all 138 "Where this goes next" paragraphs; and every card taught in two or more sections (230), to see whether the later section names the earlier one.
+
+**Result.** The order is sound. Every fact a later volume relies on is taught before it, and every forward citation is a pointer, never something the reader needs.
+
+**Changed.**
+- *C3.9.4 used integrals, which no book teaches.* The Example on a number inside a random interval now quotes one area fact, and the CHMMC problem is solved by cutting at the integers. No other lesson uses an integral.
+- *Twelve lessons name the earlier lesson they return to:* A2.2.5 (A1.3.5), A3.7.1 (A2.10.1), G2.14.7 (G1.9.2), G3.1.2 (G1.2.4), G3.3.1 (G2.4.4), G3.4.1 (G2.13.4), N2.8.4 (N1.8.5), N2.10.3 (N1.6.3), C2.9.2 (C1.7.6), C3.1.7 (C1.2.6), C3.1.8 (C1.10.4) and C3.2.3 (C2.5.6).
+- *Prerequisite lists that named a whole book* ("N1", "A1, A2") now name the sections, in 13 chapters. C2.1 sent the reader to A2.1.3 for the number of subsets, which C1.1.4 already gives.
+- *The last chapters of A1, G1 and C1* say what Volume II opens with. A2.13.6 no longer cites a later optional lesson, and G2.11 no longer points on from one.

@@ -19,7 +19,7 @@ Section C2.10.1 proves linearity and counts with indicator variables. Section C2
 - Expected value of a random variable with finitely many values (C1.7).
 - Conditional probability, total probability and the geometric distribution (C2.9.1, C2.9.6).
 - States, transitions and merging states by symmetry (C2.6).
-- Binomial coefficients and the hockey-stick identity (C2.3); geometric series (A1, A2).`
+- Binomial coefficients and the hockey-stick identity (C2.3); geometric series (A1.9.5).`
   },
   sections: {
     "C2.10.1": {
@@ -425,13 +425,11 @@ Chapter C2.11 turns to graphs, where indicators count edges, triangles and cross
 
 - [[expected-value]] Expected value and its linearity.
 - [[indicator-variables]] Writing a count as a sum of indicators.
-- [[expected-fixed-points]] The expected number of fixed points of a random permutation.
 - [[total-expectation]] Expectation by conditioning on the cases.
 - [[tail-sum-expectation]] The expectation as a sum of the probabilities $P(X\ge k)$.
 - [[states-recursion-prob]] First-step equations for probabilities and expected waiting times.
 - [[gamblers-ruin]] The walk between two absorbing ends.
-- [[geometric-distribution]] The expected wait $\frac1p$ for a first success.
-- [[variance-independence]] Variance, and why independence makes it add.`
+- [[geometric-distribution]] The expected wait $\frac1p$ for a first success.`
   },
   items: {
     "open-hats": {

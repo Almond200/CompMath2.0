@@ -580,7 +580,7 @@ Prisms and cylinders have the volume base times height ({{ref:thm-prism}}), and 
 
 ### Where this goes next
 
-This was the last chapter of the book. The Geometry I Review that follows mixes problems from all nine chapters, without saying which tool to use. In Geometry II, Chapter G2.14 brings the same solids back with coordinates in space.
+This was the last chapter of the book. The Geometry I Review that follows mixes problems from all nine chapters, without saying which tool to use. Geometry II begins with polygons (Chapter G2.1) and then measures with circles (Chapter G2.2). Much later, Chapter G2.14 brings the same solids back with coordinates in space.
 
 ### Reference cards
 
