@@ -341,3 +341,14 @@ In headless Chromium at 375 px and 1280 px, in light and dark themes, beyond `ch
 - the chapter opening, a statement block, a table, the hints, the close and the review pages are read by eye at 375 px in both themes.
 
 A new kind of defect found here becomes a lint rule or a browser check, so the next volume cannot repeat it.
+
+## 16. House style across the shelf (final consistency audit, 2026-12-23)
+
+The owner asked for the books to be consistent and, where they differed on a large scale, for the choice that makes them best overall ([audit](reviews/consistency-audit.md)). These rules hold for all twelve books and for any later writing.
+
+- **Language.** American spelling; no contractions; straight quotation marks; no em dashes in prose.
+- **The close** has, in this order: What this chapter established, Signals to look for, Common mistakes (Volume I only), Where this goes next, Reference cards. Signals are bullets, "what you see in a problem: what to do". Where this goes next names chapters as "Chapter X.Y" and says only what those chapters contain. Reference cards are a bullet list, one card per line: `- [[card-id]] One line on what the card summarizes`, 3 to 7 cards in a chapter.
+- **Proofs.** A proof that follows its statement opens with `__Proof.__` (or a run-in such as `__Proof by induction.__`) and its last sentence ends with ` $\square$`; when it ends in a display, the square is inside it (`\qquad\square$$`). A remark after a proof starts a new paragraph after the square. Reasoning that comes before its statement stays as prose.
+- **Optional sections** open with `__Optional.__` and say that nothing later in the book depends on them. A section that later chapters use is not marked Optional; it says which chapters use it.
+- **Practice.** A section's own problems stand under a `### Practice` heading. A multiple-choice archive problem asks for the letter: `prompt: "Enter the letter of your choice."`.
+- **Openings** have one prerequisite heading, "What you need"; a sentence about the earlier chapters goes under it, before the list. (Geometry III's "From Geometry II to Geometry III" is part of its approved architecture, §12.1.)

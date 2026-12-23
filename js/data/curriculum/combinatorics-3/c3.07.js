@@ -29,7 +29,7 @@ A __symmetry group__ $G$ is a set of permutations of the positions (the beads of
 For every coloring $x$, $|G\cdot x|\cdot|\operatorname{Stab}(x)|=|G|$.
 :::
 
-__Proof.__ Consider the map $g\mapsto g\cdot x$ from $G$ onto the orbit. If $g\cdot x=h\cdot x$, then $h^{-1}g$ fixes $x$, so $g=hs$ with $s\in\operatorname{Stab}(x)$; conversely each $hs$ with $s$ in the stabilizer sends $x$ to $h\cdot x$. So every coloring in the orbit is the image of exactly $|\operatorname{Stab}(x)|$ symmetries, and the $|G|$ symmetries are shared among the orbit's members in groups of that size.
+__Proof.__ Consider the map $g\mapsto g\cdot x$ from $G$ onto the orbit. If $g\cdot x=h\cdot x$, then $h^{-1}g$ fixes $x$, so $g=hs$ with $s\in\operatorname{Stab}(x)$; conversely each $hs$ with $s$ in the stabilizer sends $x$ to $h\cdot x$. So every coloring in the orbit is the image of exactly $|\operatorname{Stab}(x)|$ symmetries, and the $|G|$ symmetries are shared among the orbit's members in groups of that size. $\square$
 
 For words on a ring of $n$ positions under the $n$ rotations, the stabilizer of a word is the set of rotations by multiples of some $d$, where $d\mid n$ is the word's __least period__: the word is a primitive word of length $d$ repeated $\frac nd$ times, and its orbit has exactly $d$ members. A word whose least period is its length is __primitive__ ({{ref:fig:ring6}}).
 
@@ -37,7 +37,7 @@ For words on a ring of $n$ positions under the $n$ rotations, the stabilizer of 
 Let $P(d)$ be the number of primitive words of length $d$ in $k$ letters. Then $\sum_{d\mid n}P(d)=k^n$, so $P(n)=k^n-\sum_{d\mid n,\,d<n}P(d)$, and the number of orbits of words of length $n$ under rotation is $\sum_{d\mid n}\frac{P(d)}d$.
 :::
 
-__Proof.__ The rotations fixing a word $w$ form a set closed under composition and inverses, so by the paragraph above they are the multiples of one $d\mid n$, and $w$ is the $\frac nd$-th power of its first $d$ letters, which form a primitive word. That primitive word is unique: if $w$ is also a power of a primitive word of length $e$, then rotation by $e$ fixes $w$, so $d\mid e$, and the primitive word of length $e$ would itself be a power. Sorting the $k^n$ words by their least period gives the first formula. A word of least period $d$ has an orbit of $d$ words, all of least period $d$, so these words form $\frac{P(d)}d$ orbits.
+__Proof.__ The rotations fixing a word $w$ form a set closed under composition and inverses, so by the paragraph above they are the multiples of one $d\mid n$, and $w$ is the $\frac nd$-th power of its first $d$ letters, which form a primitive word. That primitive word is unique: if $w$ is also a power of a primitive word of length $e$, then rotation by $e$ fixes $w$, so $d\mid e$, and the primitive word of length $e$ would itself be a power. Sorting the $k^n$ words by their least period gives the first formula. A word of least period $d$ has an orbit of $d$ words, all of least period $d$, so these words form $\frac{P(d)}d$ orbits. $\square$
 
 {{fig:ring6}}
 
@@ -68,7 +68,7 @@ Write $\operatorname{Fix}(g)$ for the set of colorings that $g$ fixes.
 The number of orbits is $\dfrac1{|G|}\sum_{g\in G}|\operatorname{Fix}(g)|$. More generally, if $w$ is a weight with the same value on all colorings of an orbit, the sum of $w$ over the orbits (one value per orbit) is $\dfrac1{|G|}\sum_{g\in G}\sum_{x\in\operatorname{Fix}(g)}w(x)$.
 :::
 
-__Proof.__ Count the pairs $(g,x)$ with $g\cdot x=x$, weighted by $w(x)$. By symmetries, the total is $\sum_g\sum_{x\in\operatorname{Fix}(g)}w(x)$. By colorings, it is $\sum_x|\operatorname{Stab}(x)|w(x)=\sum_x\frac{|G|}{|G\cdot x|}w(x)$ by {{ref:orbstab}}. The colorings of one orbit contribute $|G\cdot x|$ terms of $\frac{|G|}{|G\cdot x|}w$, which is $|G|\,w$ in total. Dividing by $|G|$ gives one $w$ per orbit; with $w=1$ this counts the orbits.
+__Proof.__ Count the pairs $(g,x)$ with $g\cdot x=x$, weighted by $w(x)$. By symmetries, the total is $\sum_g\sum_{x\in\operatorname{Fix}(g)}w(x)$. By colorings, it is $\sum_x|\operatorname{Stab}(x)|w(x)=\sum_x\frac{|G|}{|G\cdot x|}w(x)$ by {{ref:orbstab}}. The colorings of one orbit contribute $|G\cdot x|$ terms of $\frac{|G|}{|G\cdot x|}w$, which is $|G|\,w$ in total. Dividing by $|G|$ gives one $w$ per orbit; with $w=1$ this counts the orbits. $\square$
 
 The lemma replaces the question "how large is each class?" by "which colorings does each symmetry fix?", and a coloring is fixed by $g$ exactly when it is constant on each cycle of $g$.
 
@@ -76,7 +76,7 @@ The lemma replaces the question "how large is each class?" by "which colorings d
 On a ring of $n$ positions, rotation by $r$ splits the positions into $g=\gcd(r,n)$ cycles of length $\frac ng$. It fixes $k^g$ colorings in $k$ colors. It fixes a coloring that uses color $i$ exactly $a_i$ times only if $\frac ng$ divides every $a_i$, and then it fixes $\dbinom{g}{a_1g/n,\ \dots,\ a_kg/n}$ of them.
 :::
 
-__Proof.__ The cycle of position $p$ is $p,p+r,p+2r,\dots$ modulo $n$, of length the least $t$ with $n\mid tr$, which is $\frac n{\gcd(r,n)}$; so there are $\gcd(r,n)$ cycles. A fixed coloring gives each cycle one color, freely, which gives $k^g$; a color used $a_i$ times covers $\frac{a_ig}n$ whole cycles, and choosing which cycles get which color is a multinomial coefficient.
+__Proof.__ The cycle of position $p$ is $p,p+r,p+2r,\dots$ modulo $n$, of length the least $t$ with $n\mid tr$, which is $\frac n{\gcd(r,n)}$; so there are $\gcd(r,n)$ cycles. A fixed coloring gives each cycle one color, freely, which gives $k^g$; a color used $a_i$ times covers $\frac{a_ig}n$ whole cycles, and choosing which cycles get which color is a multinomial coefficient. $\square$
 
 {{item:e-smt21}}
 
@@ -100,7 +100,7 @@ A __bracelet__ is a ring that may also be turned over: its group is the $2n$ sym
 2. If $n$ is even, $\frac n2$ axes pass through two opposite beads (fixing both, with $\frac{n-2}2$ swapped pairs) and $\frac n2$ axes pass between beads (with $\frac n2$ swapped pairs and no bead fixed).
 :::
 
-__Proof.__ Number the beads $0,\dots,n-1$; the reflections are $p\mapsto c-p$ modulo $n$ for $c=0,\dots,n-1$. A bead is fixed when $2p\equiv c$. If $n$ is odd this has exactly one solution for every $c$. If $n$ is even it has two solutions when $c$ is even and none when $c$ is odd. Every other bead is swapped with $c-p\ne p$, and applying the reflection twice gives the identity, so the rest of the cycles are pairs.
+__Proof.__ Number the beads $0,\dots,n-1$; the reflections are $p\mapsto c-p$ modulo $n$ for $c=0,\dots,n-1$. A bead is fixed when $2p\equiv c$. If $n$ is odd this has exactly one solution for every $c$. If $n$ is even it has two solutions when $c$ is even and none when $c$ is odd. Every other bead is swapped with $c-p\ne p$, and applying the reflection twice gives the identity, so the rest of the cycles are pairs. $\square$
 
 {{fig:axes}}
 
@@ -129,7 +129,7 @@ The symmetries of a solid are rotations; a mirror image is a different object un
 The cube has exactly $24$ rotations: the identity; $6$ quarter turns and $3$ half turns about the axes through the centers of opposite faces; $8$ turns of $120^\circ$ about the axes through opposite vertices; and $6$ half turns about the axes through the midpoints of opposite edges.
 :::
 
-__Proof.__ A rotation is determined by where it sends one face, say the top, and a neighboring face, say the front: once these two are placed, the rest of the cube is placed. The top can go to $6$ faces and then the front to the $4$ faces adjacent to that one, so there are at most $24$ rotations. The list names $1+6+3+8+6=24$ different rotations ($3$ face axes with $3$ turns each, $4$ vertex axes with $2$ turns each, $6$ edge axes), so the list is complete.
+__Proof.__ A rotation is determined by where it sends one face, say the top, and a neighboring face, say the front: once these two are placed, the rest of the cube is placed. The top can go to $6$ faces and then the front to the $4$ faces adjacent to that one, so there are at most $24$ rotations. The list names $1+6+3+8+6=24$ different rotations ($3$ face axes with $3$ turns each, $4$ vertex axes with $2$ turns each, $6$ edge axes), so the list is complete. $\square$
 
 {{fig:cube}}
 
@@ -160,7 +160,7 @@ When neighboring positions may not share a color, or may not both be chosen, a f
 Let $g$ be a symmetry that preserves the adjacency of the positions. Form the __quotient graph__: one vertex for each cycle of $g$, an edge between two cycles when some position of one is adjacent to some position of the other, and a __loop__ at a cycle that contains two adjacent positions. Then the colorings fixed by $g$ that obey a restriction on adjacent positions correspond to the colorings of the quotient graph that obey the same restriction, with a loop requiring a color to be allowed next to itself.
 :::
 
-__Proof.__ A fixed coloring is the same as a color for each cycle. Two adjacent positions lie in the same cycle or in two cycles joined by an edge, so the restriction on all adjacent pairs is exactly the restriction on the edges and loops of the quotient.
+__Proof.__ A fixed coloring is the same as a color for each cycle. Two adjacent positions lie in the same cycle or in two cycles joined by an edge, so the restriction on all adjacent pairs is exactly the restriction on the edges and loops of the quotient. $\square$
 
 A loop is the usual way that a symmetry fixes nothing: if adjacent beads must differ and a rotation's cycle contains two neighbors, it fixes no coloring at all.
 
@@ -187,9 +187,24 @@ A loop is the usual way that a symmetry fixes nothing: if adjacent beads must di
 - __Reflections and solids.__ Axes through beads and between beads have different cycles; necklaces minus bracelets count chiral pairs. The cube has $24$ rotations in five types, found by placing one face and a neighbor.
 - __Restrictions.__ Check that every symmetry preserves every condition. A fixed coloring with an adjacency restriction is a coloring of the quotient graph on the cycles, and a loop usually forces zero.
 
-### Looking ahead
+### Signals to look for
 
-C3.9 asks what changes when the classes, rather than the colorings, are chosen at random. C3.11 separates the least period, the allowed reflections and the rule by which a coloring is sampled.`
+- Colorings counted up to rotation or another symmetry: the average number of fixed colorings over the group.
+- The size of one class, or words on a ring: orbit times stabilizer, and the least period gives the class size.
+- A ring that may be turned over: axes through beads and between beads have different cycles.
+- Colorings of a cube or another solid: list the rotations by type first, by placing one face and a neighbor.
+- Symmetry together with an adjacency rule: a fixed coloring is a coloring of the quotient graph on the cycles.
+
+### Where this goes next
+
+Chapter C3.9 asks what changes when the classes, rather than the colorings, are chosen at random. Chapter C3.11 separates the least period, the allowed reflections and the rule by which a coloring is sampled.
+
+### Reference cards
+
+- [[burnsides-lemma]] Classes counted as an average of fixed colorings.
+- [[necklace-formula]] Necklaces under rotation.
+- [[figure-symmetries]] The rotations and reflections of a figure.
+- [[permutation-cycle-structure]] The cycles of a symmetry.`
   },
   items: {
     "e-open": {
@@ -504,7 +519,7 @@ The average is $\frac{5796+3\cdot540+2\cdot36}6=\frac{7488}6=\boxed{1248}$.
       kind: "practice",
       title: "Four colors on the cube",
       answer: "10",
-      hints: [String.raw`For each type of rotation, find the cycles on the faces. Does a cycle contain two adjacent faces? If not, what is the quotient graph?`],
+      hints: [String.raw`For each type of rotation, what are the cycles on the faces? Does a cycle contain two adjacent faces? If not, what is the quotient graph?`],
       problem: String.raw`In how many ways can the faces of a cube be colored with $4$ colors so that faces sharing an edge have different colors, up to rotation?`,
       solution: String.raw`__Labeled colorings.__ Faces from different pairs of opposite faces are adjacent, so the three pairs use disjoint sets of colors. With $4$ colors, either every pair is one color ($4\cdot3\cdot2=24$ colorings) or exactly one pair uses two colors and the other two pairs one color each ($3$ choices of the pair, $4\cdot3$ for its two faces, $2$ for the others: $72$). In all $96$.
 

@@ -1009,7 +1009,7 @@ The numerator is $17^2=289$. The denominator is $4+34\left(\omega+\omega^2\right
       kind: "practice",
       slug: "2025-pumac-division-a-algebra-7",
       answer: "3",
-      hints: [String.raw`Simplify the rule to one fraction. Which addition formula does it resemble?`, String.raw`For $z=\cot A$, what is $\dfrac{z+i}{z-i}$, and what does the rule do to that quantity?`],
+      hints: [String.raw`Written as one fraction, which addition formula does the rule resemble?`, String.raw`For $z=\cot A$, what is $\dfrac{z+i}{z-i}$, and what does the rule do to that quantity?`],
       solution: String.raw`__The rule.__ $\dfrac1{z_1+z_2}-\dfrac{z_1z_2}{z_1+z_2}=\dfrac{1-z_1z_2}{z_1+z_2}$, which is $-\cot(A+B)$ when $z_1=\cot A$ and $z_2=\cot B$. This suggests the quantity $m(z)=\dfrac{z+i}{z-i}$, which is $e^{2iA}$ for $z=\cot A$. Indeed, if $z_3$ is the new number, then
 $$\begin{aligned}m(z_3)&=\frac{1-z_1z_2+i(z_1+z_2)}{1-z_1z_2-i(z_1+z_2)}\\&=\frac{(1+iz_1)(1+iz_2)}{(1-iz_1)(1-iz_2)}=\frac1{m(z_1)m(z_2)},\end{aligned}$$
 because $\dfrac{1+iz}{1-iz}=\dfrac{i(z-i)}{-i(z+i)}=-\dfrac1{m(z)}$. This identity holds for all complex numbers other than $\pm i$, and no $\omega^k$ is $\pm i$, because $4\nmid4050$.

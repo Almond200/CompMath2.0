@@ -32,7 +32,7 @@ More precisely, for $n\ge1$ the pairs $x>y\ge0$ (or $x\ge y\ge0$) with $x^2-y^2=
 $$x=\frac{e+d}{2},\qquad y=\frac{e-d}{2}.$$
 :::
 
-__Proof.__ If $x^2-y^2=n$, put $d=x-y$ and $e=x+y$; then $de=n$, $d\le e$, and $d,e$ have the same parity. Conversely, from such $d,e$ the formulas give integers $x\ge y\ge0$ with $x-y=d$ and $x+y=e$. If $n\equiv2\pmod4$, then $d$ and $e$ cannot both be odd (the product would be odd) or both be even (the product would be a multiple of $4$), so there is no representation. If $n$ is odd, $d=1,e=n$ works: $n=\left(\frac{n+1}2\right)^2-\left(\frac{n-1}2\right)^2$. If $n=4m$, $d=2,e=2m$ works: $n=(m+1)^2-(m-1)^2$.
+__Proof.__ If $x^2-y^2=n$, put $d=x-y$ and $e=x+y$; then $de=n$, $d\le e$, and $d,e$ have the same parity. Conversely, from such $d,e$ the formulas give integers $x\ge y\ge0$ with $x-y=d$ and $x+y=e$. If $n\equiv2\pmod4$, then $d$ and $e$ cannot both be odd (the product would be odd) or both be even (the product would be a multiple of $4$), so there is no representation. If $n$ is odd, $d=1,e=n$ works: $n=\left(\frac{n+1}2\right)^2-\left(\frac{n-1}2\right)^2$. If $n=4m$, $d=2,e=2m$ works: $n=(m+1)^2-(m-1)^2$. $\square$
 
 {{fig:gnomon}}
 
@@ -66,7 +66,7 @@ For all integers $a,b,c,d$,
 $$\begin{aligned}\left(a^2+b^2\right)\left(c^2+d^2\right)&=(ac-bd)^2+(ad+bc)^2\\&=(ac+bd)^2+(ad-bc)^2.\end{aligned}$$
 :::
 
-__Proof.__ Expand: both right sides equal $a^2c^2+b^2d^2+a^2d^2+b^2c^2$, since the cross terms $\pm2abcd$ cancel. In complex numbers this is $|z|^2|w|^2=|zw|^2$ for $z=a+bi$ and $w=c+di$; the second line uses $\overline w$ in place of $w$.
+__Proof.__ Expand: both right sides equal $a^2c^2+b^2d^2+a^2d^2+b^2c^2$, since the cross terms $\pm2abcd$ cancel. In complex numbers this is $|z|^2|w|^2=|zw|^2$ for $z=a+bi$ and $w=c+di$; the second line uses $\overline w$ in place of $w$. $\square$
 
 For example, $5=1^2+2^2$ and $13=2^2+3^2$ give $65=(2-6)^2+(3+4)^2=4^2+7^2$ and $65=(2+6)^2+(3-4)^2=8^2+1^2$. Two different representations of the factors' product come out, and that is typical.
 
@@ -76,7 +76,7 @@ The obstruction goes the other way. Modulo $4$, sums of two squares miss $3$. Mo
 Let $p$ be a prime with $p\equiv3\pmod4$. If $p\mid a^2+b^2$, then $p\mid a$ and $p\mid b$.
 :::
 
-__Proof.__ Suppose $p\nmid b$. Then $b$ has an inverse $\bar b$ modulo $p$, and $a^2\equiv-b^2$ gives $\left(a\bar b\right)^2\equiv-1\pmod p$. But $-1$ is not a square modulo a prime $p\equiv3\pmod4$ (N2.6.3). So $p\mid b$, and then $p\mid a^2$, so $p\mid a$.
+__Proof.__ Suppose $p\nmid b$. Then $b$ has an inverse $\bar b$ modulo $p$, and $a^2\equiv-b^2$ gives $\left(a\bar b\right)^2\equiv-1\pmod p$. But $-1$ is not a square modulo a prime $p\equiv3\pmod4$ (N2.6.3). So $p\mid b$, and then $p\mid a^2$, so $p\mid a$. $\square$
 
 :::corollary cor-even | Even exponents | prime 3 mod 4 in a sum of two squares
 If $n=a^2+b^2$ and $p\equiv3\pmod4$ divides $n$, then $p^2\mid n$ and $\frac n{p^2}=\left(\frac ap\right)^2+\left(\frac bp\right)^2$. Repeating, every prime $p\equiv3\pmod4$ divides $n$ to an even power, and divides $a$ and $b$ to half that power.
@@ -105,13 +105,13 @@ So $21=3\cdot7$ is not a sum of two squares, and neither is $2024=2^3\cdot11\cdo
 Every prime $p\equiv1\pmod4$ is a sum of two squares of integers.
 :::
 
-__Optional proof.__ Since $p\equiv1\pmod4$, there is an $x$ with $x^2\equiv-1\pmod p$ (N2.6.3). Let $k=\left\lfloor\sqrt p\right\rfloor$, so $k<\sqrt p<k+1$ ($p$ is not a square). The $(k+1)^2>p$ numbers $u+xv$ with $0\le u,v\le k$ cannot all be different modulo $p$, so two of them agree: $u_1+xv_1\equiv u_2+xv_2$. Put $a=u_1-u_2$ and $b=v_1-v_2$; they are not both $0$, and $a\equiv-xb$, so $a^2\equiv x^2b^2\equiv-b^2$, that is, $p\mid a^2+b^2$. Also $|a|,|b|\le k<\sqrt p$, so $0<a^2+b^2<2p$. The only multiple of $p$ there is $p$ itself, so $a^2+b^2=p$.
+__Optional proof.__ Since $p\equiv1\pmod4$, there is an $x$ with $x^2\equiv-1\pmod p$ (N2.6.3). Let $k=\left\lfloor\sqrt p\right\rfloor$, so $k<\sqrt p<k+1$ ($p$ is not a square). The $(k+1)^2>p$ numbers $u+xv$ with $0\le u,v\le k$ cannot all be different modulo $p$, so two of them agree: $u_1+xv_1\equiv u_2+xv_2$. Put $a=u_1-u_2$ and $b=v_1-v_2$; they are not both $0$, and $a\equiv-xb$, so $a^2\equiv x^2b^2\equiv-b^2$, that is, $p\mid a^2+b^2$. Also $|a|,|b|\le k<\sqrt p$, so $0<a^2+b^2<2p$. The only multiple of $p$ there is $p$ itself, so $a^2+b^2=p$. $\square$
 
 :::theorem thm-two-sq | Which numbers are sums of two squares | sum of two squares theorem
 A positive integer $n$ is a sum of two squares of integers exactly when every prime $p\equiv3\pmod4$ divides $n$ to an even power.
 :::
 
-__Proof.__ Necessity is {{ref:cor-even}}. For sufficiency, write $n$ as a product of the factors $2=1^2+1^2$, primes $p\equiv1\pmod4$ (sums of two squares by {{ref:thm-fermat}}) and squares $q^2=q^2+0^2$ of primes $q\equiv3\pmod4$, and combine them with {{ref:thm-bf}}.
+__Proof.__ Necessity is {{ref:cor-even}}. For sufficiency, write $n$ as a product of the factors $2=1^2+1^2$, primes $p\equiv1\pmod4$ (sums of two squares by {{ref:thm-fermat}}) and squares $q^2=q^2+0^2$ of primes $q\equiv3\pmod4$, and combine them with {{ref:thm-bf}}. $\square$
 
 The same factorization also counts the representations. We state the count; its proof uses unique factorization in the Gaussian integers $a+bi$, which is beyond this book.
 
@@ -160,7 +160,7 @@ $$a=m^2-n^2,\qquad b=2mn,\qquad c=m^2+n^2,$$
 with $m>n>0$, $\gcd(m,n)=1$ and $m-n$ odd. Every triple is a multiple $k(a,b,c)$ of a primitive one.
 :::
 
-__Proof.__ In a primitive triple $a$ and $b$ are not both even, and not both odd, since then $c^2\equiv2\pmod4$. So exactly one leg is even; call it $b$. Then $a$ and $c$ are odd and $b^2=(c-a)(c+a)$, so $\left(\frac b2\right)^2=\frac{c-a}2\cdot\frac{c+a}2$. The two factors are coprime: a common prime divides their sum $c$ and difference $a$. So each is a square, $\frac{c+a}2=m^2$ and $\frac{c-a}2=n^2$, which gives the formulas; $\gcd(m,n)=1$, and $m-n$ is odd because $c=m^2+n^2$ is odd. Conversely, these conditions make $a,c$ odd and any prime dividing $a$ and $c$ divide $2m^2$ and $2n^2$, which is impossible, so the triple is primitive.
+__Proof.__ In a primitive triple $a$ and $b$ are not both even, and not both odd, since then $c^2\equiv2\pmod4$. So exactly one leg is even; call it $b$. Then $a$ and $c$ are odd and $b^2=(c-a)(c+a)$, so $\left(\frac b2\right)^2=\frac{c-a}2\cdot\frac{c+a}2$. The two factors are coprime: a common prime divides their sum $c$ and difference $a$. So each is a square, $\frac{c+a}2=m^2$ and $\frac{c-a}2=n^2$, which gives the formulas; $\gcd(m,n)=1$, and $m-n$ is odd because $c=m^2+n^2$ is odd. Conversely, these conditions make $a,c$ odd and any prime dividing $a$ and $c$ divide $2m^2$ and $2n^2$, which is impossible, so the triple is primitive. $\square$
 
 Two consequences connect back to the earlier sections. A leg $a$ with $a^2=c^2-b^2$ is a difference of squares, so all triangles with a given leg come from the factor pairs of $a^2$ ({{ref:thm-diff}}). A hypotenuse $c$ with $c^2=a^2+b^2$ is a sum of two squares, so all triangles with a given hypotenuse come from the representations of $c^2$ ({{ref:thm-r2}}): there is one with integer legs exactly when $c$ has a prime factor $p\equiv1\pmod4$.
 
@@ -224,7 +224,11 @@ N2.8 combines these tools with bounding and factoring for harder Diophantine equ
 
 ### Reference cards
 
-Short reference versions: [[difference-of-squares-rep]], [[sum-of-two-squares]], [[brahmagupta-fibonacci]], [[lattice-points-circle]] and [[pythagorean-triples]].`
+- [[difference-of-squares-rep]] Which numbers are differences of two squares, and in how many ways.
+- [[sum-of-two-squares]] Which numbers are sums of two squares.
+- [[brahmagupta-fibonacci]] A product of sums of two squares is a sum of two squares.
+- [[lattice-points-circle]] The number of lattice points on $x^2+y^2=n$.
+- [[pythagorean-triples]] Every primitive Pythagorean triple, from the rational points of the circle.`
   },
   items: {
     "open-sq": {

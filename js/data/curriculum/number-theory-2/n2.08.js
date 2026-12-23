@@ -33,7 +33,7 @@ Let $n$ be a positive integer.
 2. The solutions in nonzero integers are these together with $x=n-d$, $y=n-\frac{n^2}d$ for each positive divisor $d\ne n$ of $n^2$. There are $2\tau\left(n^2\right)-1$ of them.
 :::
 
-__Proof.__ For positive solutions, $\frac1x<\frac1n$, so $x>n$, and likewise $y>n$. So $x-n$ and $y-n$ are positive divisors of $n^2$ with product $n^2$, and each positive divisor $d$ gives one solution. For integer solutions, $x-n$ and $y-n$ can also both be negative: $x-n=-d$, $y-n=-\frac{n^2}d$. This gives nonzero $x$ and $y$ except when $d=n$, which gives $x=y=0$. That one pair is not a solution, so it is removed.
+__Proof.__ For positive solutions, $\frac1x<\frac1n$, so $x>n$, and likewise $y>n$. So $x-n$ and $y-n$ are positive divisors of $n^2$ with product $n^2$, and each positive divisor $d$ gives one solution. For integer solutions, $x-n$ and $y-n$ can also both be negative: $x-n=-d$, $y-n=-\frac{n^2}d$. This gives nonzero $x$ and $y$ except when $d=n$, which gives $x=y=0$. That one pair is not a solution, so it is removed. $\square$
 
 {{fig:recip6}}
 
@@ -66,7 +66,7 @@ Exactly $\frac{(a-1)(b-1)}2$ positive integers are not of this form.
 
 __Proof.__ The numbers $0,b,2b,\dots,(a-1)b$ have different remainders modulo $a$, since $a\mid ib-jb$ forces $a\mid i-j$. So each remainder class modulo $a$ contains exactly one of them, say $rb$. In that class, $rb$ is representable, so everything $rb,rb+a,rb+2a,\dots$ is too. Nothing smaller in the class is: a representation $ax+by$ in the class of $rb$ has $by\equiv rb\pmod a$, so $y\equiv r\pmod a$ and $y\ge r$, and then $ax+by\ge rb$.
 
-So in the class of $rb$ the numbers that are not representable are $rb-a,rb-2a,\dots$, down to the last positive one. The largest of them over all classes comes from the largest $r=a-1$: it is $(a-1)b-a=ab-a-b$. The class of $rb$ has $\left\lfloor\frac{rb}a\right\rfloor$ positive numbers below $rb$. Summing over $r=0,\dots,a-1$ and pairing $r$ with $a-r$ (the two floors add up to $b-1$, since $rb/a$ is not an integer for $0<r<a$) gives $\frac{(a-1)(b-1)}2$.
+So in the class of $rb$ the numbers that are not representable are $rb-a,rb-2a,\dots$, down to the last positive one. The largest of them over all classes comes from the largest $r=a-1$: it is $(a-1)b-a=ab-a-b$. The class of $rb$ has $\left\lfloor\frac{rb}a\right\rfloor$ positive numbers below $rb$. Summing over $r=0,\dots,a-1$ and pairing $r$ with $a-r$ (the two floors add up to $b-1$, since $rb/a$ is not an integer for $0<r<a$) gives $\frac{(a-1)(b-1)}2$. $\square$
 
 {{fig:frob58}}
 
@@ -102,7 +102,7 @@ For integers $a,b,c,d$ and any $D$,
 $$\begin{aligned}\left(a^2-Db^2\right)\left(c^2-Dd^2\right)&=(ac+Dbd)^2\\&\quad-D(ad+bc)^2.\end{aligned}$$
 :::
 
-__Proof.__ Expand both sides; each equals $a^2c^2+D^2b^2d^2-Da^2d^2-Db^2c^2$. In terms of $\sqrt D$, the identity says that $\left(a+b\sqrt D\right)\left(c+d\sqrt D\right)=(ac+Dbd)+(ad+bc)\sqrt D$ has norm equal to the product of the two norms. For $D=-1$ this is the identity of N2.7.2.
+__Proof.__ Expand both sides; each equals $a^2c^2+D^2b^2d^2-Da^2d^2-Db^2c^2$. In terms of $\sqrt D$, the identity says that $\left(a+b\sqrt D\right)\left(c+d\sqrt D\right)=(ac+Dbd)+(ad+bc)\sqrt D$ has norm equal to the product of the two norms. For $D=-1$ this is the identity of N2.7.2. $\square$
 
 :::theorem thm-pell | Generating solutions | Pell's equation
 If $(x_1,y_1)$ is a solution of $x^2-Dy^2=1$ in positive integers, then so is every $(x_k,y_k)$ defined by
@@ -111,7 +111,7 @@ These solutions are all different and increase, and they satisfy
 $$x_{k+1}=x_1x_k+Dy_1y_k,\qquad y_{k+1}=y_1x_k+x_1y_k.$$
 :::
 
-__Proof.__ The recurrence is the multiplication $\left(x_k+y_k\sqrt D\right)\left(x_1+y_1\sqrt D\right)$ written out, and by {{ref:thm-norm}} the product has norm $1\cdot1=1$. Since all numbers involved are positive, $x_{k+1}>x_k$ and $y_{k+1}>y_k$.
+__Proof.__ The recurrence is the multiplication $\left(x_k+y_k\sqrt D\right)\left(x_1+y_1\sqrt D\right)$ written out, and by {{ref:thm-norm}} the product has norm $1\cdot1=1$. Since all numbers involved are positive, $x_{k+1}>x_k$ and $y_{k+1}>y_k$. $\square$
 
 {{fig:pell2}}
 
@@ -173,7 +173,7 @@ $$\begin{aligned}&xy+ax+by=c\\&\quad\iff(x+b)(y+a)=c+ab.\end{aligned}$$
 So when $c+ab\ne0$, the integer solutions correspond one to one to the ordered factorizations $c+ab=uv$ with $u,v$ integers, by $x=u-b$, $y=v-a$.
 :::
 
-__Proof.__ Expand: $(x+b)(y+a)=xy+ax+by+ab$. Adding $ab$ to both sides is reversible.
+__Proof.__ Expand: $(x+b)(y+a)=xy+ax+by+ab$. Adding $ab$ to both sides is reversible. $\square$
 
 For example, $xy+x+y=11$ becomes $(x+1)(y+1)=12$, and the positive solutions come from factor pairs of $12$ with both factors at least $2$: $(2,6),(3,4),(4,3),(6,2)$, so $(x,y)=(1,5),(2,3),(3,2),(5,1)$.
 
@@ -282,7 +282,10 @@ N2.9 finds the fundamental solution of Pell's equation with continued fractions 
 
 ### Reference cards
 
-Short reference versions: [[sfft]], [[chicken-mcnugget]], [[pell-equation]] and [[coins-and-prices]].`
+- [[sfft]] Completing a product, as in $(x+b)(y+a)=c+ab$.
+- [[chicken-mcnugget]] The largest amount that two coprime coins cannot pay.
+- [[pell-equation]] One solution of $x^2-Dy^2=1$, which generates infinitely many.
+- [[coins-and-prices]] Totals made from items of fixed values.`
   },
   items: {
     "open-xy": {

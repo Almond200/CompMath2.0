@@ -87,7 +87,7 @@ Two known powers are worth a distance. In the next example the unknown circle is
 Let three circles have noncollinear centers. Then their three radical axes pass through one point, the __radical center__, and it is the only point with equal power with respect to all three circles.
 :::
 
-The axis of the first two circles is perpendicular to $O_1O_2$, and the axis of the first and third is perpendicular to $O_1O_3$. These two directions differ because the centers are not collinear, so the two lines meet in exactly one point $P$. At $P$ we have $p_1=p_2$ and $p_1=p_3$, hence $p_2=p_3$, and $P$ lies on the third axis. Any point with three equal powers lies on the first two axes, so it is $P$.
+__Proof.__ The axis of the first two circles is perpendicular to $O_1O_2$, and the axis of the first and third is perpendicular to $O_1O_3$. These two directions differ because the centers are not collinear, so the two lines meet in exactly one point $P$. At $P$ we have $p_1=p_2$ and $p_1=p_3$, hence $p_2=p_3$, and $P$ lies on the third axis. Any point with three equal powers lies on the first two axes, so it is $P$. $\square$
 
 {{fig:center}}
 
@@ -128,7 +128,9 @@ So the equation of the third axis is the sum of the other two equations, provide
 Let a common tangent touch two circles at distinct points $M$ and $N$. Then the midpoint $K$ of $MN$ lies on the radical axis of the two circles.
 :::
 
-The power of $K$ with respect to the first circle is $KM^2$, and with respect to the second it is $KN^2$. These are equal because $K$ is the midpoint. When the circles meet at $P$ and $Q$, this says that the common chord bisects every common tangent, as in {{ref:fig:midtan}}, and that $KM^2=KP\cdot KQ$.
+__Proof.__ The power of $K$ with respect to the first circle is $KM^2$, and with respect to the second it is $KN^2$. These are equal because $K$ is the midpoint. $\square$
+
+When the circles meet at $P$ and $Q$, this says that the common chord bisects every common tangent, as in {{ref:fig:midtan}}, and that $KM^2=KP\cdot KQ$.
 
 {{fig:midtan}}
 
@@ -161,7 +163,7 @@ In problems with several tangent lines, it pays to find the line of centers or t
 Let lines $AB$ and $CD$ be distinct and meet at $P$, where $P$ is none of $A,B,C,D$. If $[PA][PB]=[PC][PD]$, then $A,B,C,D$ lie on one circle.
 :::
 
-The points $A,B,C$ are not collinear, so they lie on one circle. Line $CD$ meets this circle at $C$ and at a second point $D'$, which is $C$ itself if the line is tangent. The power of $P$ gives $[PC][PD']=[PA][PB]=[PC][PD]$, and $[PC]\ne0$, so $[PD']=[PD]$ and $D'=D$.
+__Proof.__ The points $A,B,C$ are not collinear, so they lie on one circle. Line $CD$ meets this circle at $C$ and at a second point $D'$, which is $C$ itself if the line is tangent. The power of $P$ gives $[PC][PD']=[PA][PB]=[PC][PD]$, and $[PC]\ne0$, so $[PD']=[PD]$ and $D'=D$. $\square$
 
 {{fig:signed}}
 
@@ -194,7 +196,7 @@ The next example has a tempting order that turns out to be impossible.
 Two circles of radii $a$ and $b$ lie on the same side of a line, touch it, and touch each other externally. Then their points of contact with the line are $2\sqrt{ab}$ apart.
 :::
 
-In {{ref:fig:chain}} the centers $K$ and $L$ are $a+b$ apart, since the circles touch externally. Their heights above the line differ by $|a-b|$. The horizontal distance is the third side of a right triangle, so it is $\sqrt{(a+b)^2-(a-b)^2}=2\sqrt{ab}$.
+__Proof.__ In {{ref:fig:chain}} the centers $K$ and $L$ are $a+b$ apart, since the circles touch externally. Their heights above the line differ by $|a-b|$. The horizontal distance is the third side of a right triangle, so it is $\sqrt{(a+b)^2-(a-b)^2}=2\sqrt{ab}$. $\square$
 
 {{fig:chain}}
 
@@ -257,7 +259,7 @@ Let $D,E,F$ lie on lines $BC,CA,AB$, distinct from the vertices. Suppose the cir
 
 {{fig:miquel}}
 
-We use directed angles from G3.1.1, so the proof does not depend on where the points lie. In {{ref:fig:miquel}}, the lines $EA$ and $EC$ are the same line, and so are $FA,FB$ and $DB,DC$. Equal directed angles on the same chord of a circle give
+__Proof.__ We use directed angles from G3.1.1, so the proof does not depend on where the points lie. In {{ref:fig:miquel}}, the lines $EA$ and $EC$ are the same line, and so are $FA,FB$ and $DB,DC$. Equal directed angles on the same chord of a circle give
 
 $$\begin{aligned}
 \measuredangle MEC&=\measuredangle MEA\\
@@ -267,7 +269,9 @@ $$\begin{aligned}
 &=\measuredangle MDC.
 \end{aligned}$$
 
-The second equality uses the circle $AEFM$ and the fourth uses the circle $BFDM$. The chord $MC$ is therefore seen at the same directed angle from $E$ and from $D$, so $M,C,E,D$ are concyclic by G3.1.1. The excluded coincidences behave differently. If $M=D$, for example, the circle $AEF$ already passes through $D$, and the claim says only that $D$ is on circle $CDE$. Each such case is checked directly rather than by the angle chain, which would use a line through two equal points.
+The second equality uses the circle $AEFM$ and the fourth uses the circle $BFDM$. The chord $MC$ is therefore seen at the same directed angle from $E$ and from $D$, so $M,C,E,D$ are concyclic by G3.1.1. $\square$
+
+The excluded coincidences behave differently. If $M=D$, for example, the circle $AEF$ already passes through $D$, and the claim says only that $D$ is on circle $CDE$. Each such case is checked directly rather than by the angle chain, which would use a line through two equal points.
 
 {{item:c-miquel}}
 
@@ -294,7 +298,9 @@ Because the proof used directed angles, it holds when $D,E,F$ lie on the extensi
 Every member of $F+tL=0$ with $t\ne0$ has radical axis $L=0$ with $F=0$. Conversely, if a second normalized equation $F'=0$, different from $F=0$, has radical axis $L=0$ with $F=0$, then $F'=F+tL$ for some $t\ne0$.
 :::
 
-The first part is subtraction: $(F+tL)-F=tL$, which vanishes exactly on the line $L=0$. For the converse, $F'-F$ has no squares, so it is a linear function. It vanishes exactly on the line $L=0$, so it is a nonzero constant multiple $tL$ of $L$. The family $F+tL=0$ is called a __coaxial family__.
+__Proof.__ The first part is subtraction: $(F+tL)-F=tL$, which vanishes exactly on the line $L=0$. For the converse, $F'-F$ has no squares, so it is a linear function. It vanishes exactly on the line $L=0$, so it is a nonzero constant multiple $tL$ of $L$. $\square$
+
+The family $F+tL=0$ is called a __coaxial family__.
 
 ### Which members are circles
 
@@ -340,7 +346,9 @@ Let two circles have centers $O_1,O_2$ and different radii $r_1,r_2$. The extern
 
 {{fig:hom}}
 
-On a common tangent through $E$, drop perpendiculars from both centers. They have lengths $r_1$ and $r_2$ and are parallel, so the two right triangles with vertex $E$ are similar and $EO_1:EO_2=r_1:r_2$. The same argument at $I$ gives the internal ratio. These are the centers of the two homotheties (G2.12.1) taking one circle to the other. For equal radii the external tangents are parallel and $E$ does not exist, while $I$ is the midpoint of $O_1O_2$.
+__Proof.__ On a common tangent through $E$, drop perpendiculars from both centers. They have lengths $r_1$ and $r_2$ and are parallel, so the two right triangles with vertex $E$ are similar and $EO_1:EO_2=r_1:r_2$. The same argument at $I$ gives the internal ratio. $\square$
+
+These are the centers of the two homotheties (G2.12.1) taking one circle to the other. For equal radii the external tangents are parallel and $E$ does not exist, while $I$ is the midpoint of $O_1O_2$.
 
 Locating a center of similarity is often faster than computing distances directly, because one ratio replaces a pair of right triangles. The next chapter, G3.4, builds a whole theory of such maps.
 
@@ -371,30 +379,28 @@ The difference of two powers is linear, $p_1-p_2=2d(x-h)$, so two circles with d
 
 ### Signals to look for
 
-- Two tangent lengths from one point mean that point is on a radical axis.
-- Three circles and one tangent point suggest the radical center.
-- A line through two intersection points can usually be replaced by the condition of equal power.
-- Two circles that do not meet still have an axis, which may be the line the problem needs.
-- Several circles resting on one line call for the distance $2\sqrt{ab}$.
-- Points chosen on all three sides of a triangle, with circles through them, suggest the common point of three circles.
-- A circle through two fixed points, or sharing an axis with a given circle, is a member of $F+tL=0$.
-- Tangency to lines and circles together means signed distances and a subtraction.
+- Two tangent lengths from one point: that point is on a radical axis.
+- Three circles and one tangent point: look for the radical center.
+- A line through two intersection points: replace it by the condition of equal power.
+- Two circles that do not meet: they still have an axis, which may be the line the problem needs.
+- Several circles resting on one line: use the distance $2\sqrt{ab}$ between points of contact.
+- Points chosen on all three sides of a triangle, with circles through them: look for the common point of three circles.
+- A circle through two fixed points, or sharing an axis with a given circle: write it as a member of $F+tL=0$.
+- Tangency to lines and circles together: use signed distances and a subtraction.
 
 ### Where this goes next
 
-Centers of similarity were the first transformations to appear here. Chapter G3.4 asks for a single map that explains several correspondences at once, including spiral similarities that move one circle's points to another's. Inversion in G3.9 explains Descartes' relation and turns many tangent circles into lines.
+Centers of similarity were the first transformations to appear here. Chapter G3.4 asks for a single map that explains several correspondences at once, including spiral similarities that move one circle's points to another's. Inversion in Chapter G3.9 explains Descartes' relation and turns many tangent circles into lines.
 
 ### Reference cards
 
-- [[radical-axis]] gives the equal-power line of two circles.
-- [[power-of-a-point]] states power for secants and tangents.
-- [[power-of-a-point-linearity]] records that a difference of powers is linear.
-- [[common-tangent-lengths]] gives the internal and external tangent lengths.
-- [[tangent-circles]] collects the distance conditions for touching circles.
-- [[miquels-theorem]] states the common point of three circles.
-- [[ptolemys-theorem]] relates the sides and diagonals of a cyclic quadrilateral.
-- [[descartes-circle-theorem]] relates four mutually tangent circles.
-- [[homothety-monge]] locates the centers of similarity of two circles.`
+- [[radical-axis]] The line of equal power of two circles, and the radical center.
+- [[power-of-a-point]] Power for secants and tangents, with signs.
+- [[power-of-a-point-linearity]] A difference of powers is a linear function.
+- [[tangent-circles]] The distance conditions for touching circles.
+- [[miquels-theorem]] The common point of three linked circles.
+- [[descartes-circle-theorem]] The curvatures of four mutually tangent circles.
+- [[homothety-monge]] The centers of similarity of two circles.`
   },
   items: {
     "c-open": {
@@ -694,7 +700,7 @@ so $3-u=u-14$ and $u=17/2$.
       kind: "practice",
       answer: "85",
       slug: "2022-mmaths-individual-12",
-      hints: [String.raw`Line $IP$ is a radical axis. Where does it meet $BC$?`],
+      hints: [String.raw`Which two circles pass through both $I$ and $P$, and which point of $BC$ has equal power with respect to them?`],
       solution: String.raw`Put $B=(0,0)$ and $C=(21,0)$. Then $A=(6,8)$, the incenter is $I=(21A+17B+10C)/48=(7,\tfrac72)$, and $D=(4,0)$, $E=(10,0)$.
 
 Line $IP$ is the radical axis of circles $BIE$ and $CID$. It meets $BC$ at a point $Z=(z,0)$ with equal power, so signed products give $z(z-10)=(z-21)(z-4)$. This simplifies to $15z=84$, so $z=28/5$ ({{ref:fig:mmaths}}).
@@ -1043,7 +1049,7 @@ choice (D).`
       kind: "practice",
       answer: "4sqrt(14)",
       slug: "2017-cmimc-geometry-7",
-      hints: [String.raw`$\omega$ is the incircle of triangle $PXY$ and $\Omega$ is an excircle. Where does line $XY$ cross the line of centers?`],
+      hints: [String.raw`Which circles of triangle $PXY$ are $\omega$ and $\Omega$, and where does line $XY$ cross their line of centers?`],
       solution: String.raw`Put $P$ at the origin with the centers on the positive $x$-axis, at $(p,0)$ for $\omega$ and $(q,0)$ for $\Omega$, with $\Omega$ of radius $R$. Then $\omega$ is the incircle of $PXY$ and $\Omega$ is the excircle opposite $P$ ({{ref:fig:cmimc17}}). The homothety at $P$ gives $q=pR/4$.
 
 {{fig:cmimc17}}

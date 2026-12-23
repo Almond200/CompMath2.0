@@ -291,7 +291,11 @@ Chapter C2.6 makes the table a general method: it asks what must be recorded at 
 
 ### Reference cards
 
-Short reference versions: [[recursive-counting]], [[tiling-a-board]], [[walk-counting-dp]], [[states-recursion-prob]] and [[derangements]].`
+- [[recursive-counting]] Counting by the first or last step, and a recurrence.
+- [[tiling-a-board]] Tilings counted by the piece that covers the first square.
+- [[walk-counting-dp]] Counting paths square by square, adding the counts that lead in.
+- [[states-recursion-prob]] Probabilities from the first step, one equation for each state.
+- [[derangements]] The recurrence for permutations with no fixed point.`
   },
   items: {
     "open-list": {
@@ -799,6 +803,7 @@ If $n$ is odd, then $n-1$ is even, so $D_{n-1}$ is odd: by the case just proved 
     },
     "ch-amc19": {
       kind: "practice", slug: "2019-amc-10b-25",
+      hints: [String.raw`What can stand between two consecutive $0$s?`],
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`__The shape.__ No two $0$s are adjacent and no three $1$s, so between consecutive $0$s there is a block $1$ or $11$. A sequence is $0$, then blocks $10$ or $110$ repeated, ending in $0$.
 
@@ -810,6 +815,7 @@ __A check by runs.__ With $k$ blocks, of total length $18-k$, each $1$ or $2$: $
     },
     "ch-lehigh21": {
       kind: "practice", slug: "2021-lehigh-math-contest-24",
+      hints: [String.raw`Seen from the starting vertex, which vertices of the octahedron behave alike?`],
       answer: "171/1024", prompt: "Enter the probability.",
       solution: String.raw`__Three states.__ Group the octahedron's six vertices as the start $A$, its four neighbors (the middle), and the opposite vertex. From $A$ or the opposite vertex all four moves go to the middle; from a middle vertex one move goes to $A$, one to the opposite vertex and two stay in the middle ({{ref:fig:octahedron}}).
 
@@ -821,6 +827,7 @@ __The table.__ $a_2=\tfrac14$, $a_3=\tfrac18$, $a_4=\tfrac3{16}$, $a_5=\tfrac5{3
     },
     "ch-hmmt22": {
       kind: "practice", slug: "2022-hmmt-february-combinatorics-3",
+      hints: [String.raw`What do all the strings that can appear between $H$ and $T$ have in common? Can every string of that kind be reached?`],
       answer: "144", prompt: "Enter the number of strings.",
       solution: String.raw`__What every string looks like.__ Each operation adds one letter, so after $10$ operations the string has $14$ letters: $H$, then a middle block of $12$ letters, then $T$. The middle block starts as $MM$. The operations add an $M$ at its front, add an $M$ at its back, or put an $O$ between two adjacent $M$s. So the block always uses only $M$ and $O$, starts and ends with $M$, and never has two $O$s together.
 
@@ -832,6 +839,7 @@ The lesson: the operations look like a process to simulate, but only the set of 
     },
     "ch-pumac13": {
       kind: "practice", slug: "2013-pumac-division-a-combinatorics-5",
+      hints: [String.raw`The boxes of one row form runs with gaps between them. What can stand on top of a single run?`],
       answer: "3113", prompt: "Enter the number of arrangements.",
       solution: String.raw`__Two kinds of state.__ Let $W(n)$ count the colored arrangements on a base row of $n$ boxes (the base itself is not colored). The row above the base has $n-1$ positions. Its boxes form __blocks__ of consecutive positions, and the boxes above a block of $j$ form an arrangement on a base of $j$ (a box straddling two boxes of the row below never reaches across a gap). So a block of $j$ boxes, with everything above it, can be made in $A(j)=2^jW(j)$ ways: $2^j$ colorings of the block itself. In {{ref:fig:boxes}} the row above the base has blocks of $2$ and $1$.
 
@@ -844,6 +852,7 @@ $$\begin{aligned}W(5)&=G(4)\\&=171+2\cdot17+12\cdot3+136\cdot1+2736\\&=3113.\end
     },
     "ch-amc10": {
       kind: "practice", slug: "2010-amc-12a-18",
+      hints: [String.raw`Which lattice points must the path avoid, and how can a path get past them?`],
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`__The forbidden points.__ The path may touch the boundary of the square but not its inside, so the nine lattice points with $-2<x<2$ and $-2<y<2$ are forbidden ({{ref:fig:avoid-square}}).
 

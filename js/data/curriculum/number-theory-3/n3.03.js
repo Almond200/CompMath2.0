@@ -40,7 +40,7 @@ $$\sum_{i\in T}u_i+\sum_{i\notin T}\frac{x_i}{p^m}\equiv0\pmod{p^j}.$$
 
 The congruences are between rationals whose denominators are prime to $p$: $\frac ab\equiv\frac cd\pmod{p^j}$ means $p^j$ divides the numerator of $\frac ab-\frac cd$. Such a fraction can be reduced to an integer, since $b$ has an inverse modulo $p^j$.
 
-__Proof.__ Divide the sum by $p^m$: $\sum_ix_i=p^m\left(\sum_{i\in T}u_i+\sum_{i\notin T}x_i/p^m\right)$. The terms outside $T$ have valuation at least $1$, so the bracket has valuation at least $0$, and it is divisible by $p$ exactly when $\sum_{i\in T}u_i$ is. The general statement is the same computation with $p^j$ in place of $p$.
+__Proof.__ Divide the sum by $p^m$: $\sum_ix_i=p^m\left(\sum_{i\in T}u_i+\sum_{i\notin T}x_i/p^m\right)$. The terms outside $T$ have valuation at least $1$, so the bracket has valuation at least $0$, and it is divisible by $p$ exactly when $\sum_{i\in T}u_i$ is. The general statement is the same computation with $p^j$ in place of $p$. $\square$
 
 Two habits follow. First, an equation $\sum x_i=0$ makes every valuation true at once, so exact cancellation must be split off before a finite valuation is claimed. Second, deciding whether $p^{m+j}$ divides the sum needs each tied unit only modulo $p^j$, and each other term only modulo $p^{m+j}$: that is how many digits suffice.
 
@@ -56,7 +56,7 @@ Write $H_n=1+\frac12+\dots+\frac1n$. Its terms have valuations $-v_p(k)$, and th
 Let $p^e\le n<p^{e+1}$ and $t=\lfloor n/p^e\rfloor$, so $1\le t\le p-1$. Then $v_p(H_n)\ge-e$, with equality exactly when $p$ does not divide the numerator of $H_t$. For $p=2$, $t=1$, so $v_2(H_n)=-\lfloor\log_2n\rfloor$, and $H_n$ is not an integer for $n\ge2$.
 :::
 
-__Proof.__ Apply {{ref:tie}} with $m=-e$. The tied units are $u_j=1/j$ for $j\le t$, and their sum is $H_t$. Since $t<p$, the denominator of $H_t$ is prime to $p$.
+__Proof.__ Apply {{ref:tie}} with $m=-e$. The tied units are $u_j=1/j$ for $j\le t$, and their sum is $H_t$. Since $t<p$, the denominator of $H_t$ is prime to $p$. $\square$
 
 The same idea answers questions about $L_nH_n$, where $L_n=\operatorname{lcm}(1,\dots,n)$: the reduced denominator of $H_n$ is $L_n/\gcd(L_n,L_nH_n)$, and $v_p(L_n)=e$.
 
@@ -89,7 +89,7 @@ For a prime $p$ and $n\ge0$, with $n=pq+r$ and $0\le r<p$,
 $$\mathrm{u}_p(n)\equiv(-1)^q\,r!\,\mathrm{u}_p(q)\pmod p.$$
 :::
 
-__Proof.__ Split the factors $1,2,\dots,n$ into those prime to $p$ and the multiples of $p$. The multiples are $p\cdot1,p\cdot2,\dots,p\cdot q$, with product $p^q\,q!=p^q\,p^{v_p(q!)}\mathrm{u}_p(q)$. The others fall into $q$ complete blocks $\{ip+1,\dots,ip+p-1\}$, each congruent to $1,2,\dots,p-1$ and so with product $\equiv(p-1)!\equiv-1$ by Wilson's theorem, and one partial block $pq+1,\dots,pq+r$ with product $\equiv r!$. Collect the powers of $p$: they are exactly $p^{v_p(n!)}$, and the rest is $(-1)^q\,r!\,\mathrm{u}_p(q)$ modulo $p$.
+__Proof.__ Split the factors $1,2,\dots,n$ into those prime to $p$ and the multiples of $p$. The multiples are $p\cdot1,p\cdot2,\dots,p\cdot q$, with product $p^q\,q!=p^q\,p^{v_p(q!)}\mathrm{u}_p(q)$. The others fall into $q$ complete blocks $\{ip+1,\dots,ip+p-1\}$, each congruent to $1,2,\dots,p-1$ and so with product $\equiv(p-1)!\equiv-1$ by Wilson's theorem, and one partial block $pq+1,\dots,pq+r$ with product $\equiv r!$. Collect the powers of $p$: they are exactly $p^{v_p(n!)}$, and the rest is $(-1)^q\,r!\,\mathrm{u}_p(q)$ modulo $p$. $\square$
 
 The recursion runs down the base-$p$ digits of $n$: if $n$ has digits $n_k\dots n_1n_0$ in base $p$, then $\mathrm{u}_p(n)\equiv(-1)^{v_p(n!)}\prod_jn_j!$, since the quotients $q$ met along the way add up to $v_p(n!)$. Modulo $p^2$ or a higher power the same split works, with the product of the units in a complete block of $p^e$ numbers in place of Wilson's theorem (N3.2.5).
 
@@ -108,7 +108,7 @@ Let $n$ have base-$p$ digits $n_0,n_1,\dots,n_L$ (from the right). The number of
 $$\sum_{j=0}^{L-1}(p-1-n_j)\,n_{j+1}\prod_{i\ne j,\,j+1}(n_i+1).$$
 :::
 
-__Proof.__ A value $k$ has exactly one borrow, say in column $j$, when column $j$ borrows and no other column does. Column $j$ receives no borrow, so it borrows exactly when $k_j>n_j$: there are $p-1-n_j$ choices. Column $j+1$ receives a borrow and must not borrow again, so $k_{j+1}+1\le n_{j+1}$: there are $n_{j+1}$ choices. Every other column receives no borrow and makes none: $k_i\le n_i$, with $n_i+1$ choices. No borrow leaves the top column, so each such $k$ lies in $[0,n]$. The cases $j=L$ give nothing, since the borrow would leave the number.
+__Proof.__ A value $k$ has exactly one borrow, say in column $j$, when column $j$ borrows and no other column does. Column $j$ receives no borrow, so it borrows exactly when $k_j>n_j$: there are $p-1-n_j$ choices. Column $j+1$ receives a borrow and must not borrow again, so $k_{j+1}+1\le n_{j+1}$: there are $n_{j+1}$ choices. Every other column receives no borrow and makes none: $k_i\le n_i$, with $n_i+1$ choices. No borrow leaves the top column, so each such $k$ lies in $[0,n]$. The cases $j=L$ give nothing, since the borrow would leave the number. $\square$
 
 For two or more borrows the same column-by-column count works, carrying the borrow from column to column as a state. That is a small dynamic program, and the final state must be "no borrow".
 
@@ -146,7 +146,7 @@ $$\operatorname{ord}_{p^k}(a)=\begin{cases}d,&1\le k\le s,\\dp^{\,k-s},&k\ge s.\
 
 __Proof.__ The order $e$ modulo $p^k$ is a multiple of $d$, say $e=dt$. By the lifting lemma applied to $\left(a^d\right)^t-1^t$, which is allowed since $p\mid a^d-1$ and $p\nmid a$,
 $$v_p\left(a^{dt}-1\right)=s+v_p(t).$$
-So $a^{dt}\equiv1\pmod{p^k}$ exactly when $v_p(t)\ge k-s$, and the least such $t$ is $1$ if $k\le s$ and $p^{k-s}$ if $k\ge s$.
+So $a^{dt}\equiv1\pmod{p^k}$ exactly when $v_p(t)\ge k-s$, and the least such $t$ is $1$ if $k\le s$ and $p^{k-s}$ if $k\ge s$. $\square$
 
 Usually $s=1$, and the order is $dp^{k-1}$ for every $k$. When $s\ge2$ the order stays at $d$ for a while; this happens, for instance, for $10$ modulo $3$ and for $3$ modulo $11$ ({{ref:e-wief}}). If $g$ is a primitive root modulo $p$ with $s=1$, then $g$ has order $(p-1)p^{k-1}=\varphi\left(p^k\right)$, so it is a primitive root modulo every power of $p$.
 
@@ -166,7 +166,7 @@ Let $a$ be odd, $a\ne\pm1$.
 2. If $a\equiv3\pmod4$, let $s=v_2\left(a^2-1\right)\ge3$. Then $\operatorname{ord}_{2^k}(a)=2$ for $2\le k\le s$ and $2^{k-s+1}$ for $k\ge s$.
 :::
 
-__Proof.__ The order divides $\varphi\left(2^k\right)=2^{k-1}$, so it is a power of $2$. For $a\equiv1\pmod4$, $v_2(a+1)=1$, and the lifting lemma gives $v_2\left(a^t-1\right)=v_2(a-1)+v_2(t)=s+v_2(t)$ for every $t$, odd or even. For $a\equiv3\pmod4$ and $k\ge2$, an odd exponent gives $v_2\left(a^t-1\right)=v_2(a-1)=1<k$, so $t$ is even, and then $v_2\left(a^t-1\right)=v_2(a-1)+v_2(a+1)+v_2(t)-1=s+v_2(t)-1$. In both cases solve for the least power of $2$.
+__Proof.__ The order divides $\varphi\left(2^k\right)=2^{k-1}$, so it is a power of $2$. For $a\equiv1\pmod4$, $v_2(a+1)=1$, and the lifting lemma gives $v_2\left(a^t-1\right)=v_2(a-1)+v_2(t)=s+v_2(t)$ for every $t$, odd or even. For $a\equiv3\pmod4$ and $k\ge2$, an odd exponent gives $v_2\left(a^t-1\right)=v_2(a-1)=1<k$, so $t$ is even, and then $v_2\left(a^t-1\right)=v_2(a-1)+v_2(a+1)+v_2(t)-1=s+v_2(t)-1$. In both cases solve for the least power of $2$. $\square$
 
 For example $s=3$ for $a=3$ (as $3^2-1=8$) and $s=2$ for $a=5$, so both have order $2^{k-2}$ modulo $2^k$ for $k\ge3$. That is the largest possible: every odd square is $1$ modulo $8$, so part 1 applied to $a^2$ gives $a^{2^{k-2}}\equiv1\pmod{2^k}$, and no odd number has order $2^{k-1}$ when $k\ge3$.
 
@@ -204,7 +204,7 @@ If instead $q^k$ divides $a^m-1$, then $d\mid m$, so $v_2(m)\ge v_2(d)>v_2(n)$, 
 
 Conversely, when $m/g$ and $n/g$ are odd, $a^g+1$ divides $a^m+1$ and $a^n+1$, since $x+1$ divides $x^u+1$ for odd $u$. When $m/g$ is even and $n/g$ is odd, $a^g+1$ divides $a^{2g}-1$, which divides $a^m-1$.
 
-__The power of $2$.__ For even $a$ every number here is odd. For odd $a$, the lifting lemma with $b=-1$ gives $v_2\left(a^u+1\right)=v_2(a+1)$ for odd $u$, while $a^u+1\equiv2\pmod4$ for even $u$, since then $a^u\equiv1\pmod8$. Compare these with $v_2\left(a^g+1\right)$ in each case; when $v_2(m)\ne v_2(n)$ in part 2, one exponent is even and contributes exactly one factor $2$.
+__The power of $2$.__ For even $a$ every number here is odd. For odd $a$, the lifting lemma with $b=-1$ gives $v_2\left(a^u+1\right)=v_2(a+1)$ for odd $u$, while $a^u+1\equiv2\pmod4$ for even $u$, since then $a^u\equiv1\pmod8$. Compare these with $v_2\left(a^g+1\right)$ in each case; when $v_2(m)\ne v_2(n)$ in part 2, one exponent is even and contributes exactly one factor $2$. $\square$
 
 So the odd part of the gcd is $a^g+1$ or $1$, and the power of $2$ is always $2^{v_2(a^g+1)}$ or $2$: the factor $2$ is the one thing to track separately.
 
@@ -243,7 +243,7 @@ A condition such as "$p^e$ divides $n!$" holds for every $n$ beyond some point: 
 Let $p$ be prime and $e\ge1$. The least $n$ with $v_p(n!)\ge e$ is $n=pm$, where $m$ is the least integer with $m+v_p(m!)\ge e$. The least $n$ with $N\mid n!$ is the largest of the least values for the prime powers $p^e\parallel N$.
 :::
 
-__Proof.__ $v_p(n!)$ is nondecreasing and increases only when $n$ passes a multiple of $p$, so the least $n$ is a multiple of $p$. By Legendre's formula $\lfloor pm/p^i\rfloor=\lfloor m/p^{i-1}\rfloor$, so $v_p\left((pm)!\right)=m+v_p(m!)$. For a composite $N$, $N\mid n!$ exactly when every $p^e\parallel N$ divides $n!$, and each of these holds from its own threshold on.
+__Proof.__ $v_p(n!)$ is nondecreasing and increases only when $n$ passes a multiple of $p$, so the least $n$ is a multiple of $p$. By Legendre's formula $\lfloor pm/p^i\rfloor=\lfloor m/p^{i-1}\rfloor$, so $v_p\left((pm)!\right)=m+v_p(m!)$. For a composite $N$, $N\mid n!$ exactly when every $p^e\parallel N$ divides $n!$, and each of these holds from its own threshold on. $\square$
 
 The prime that sets the answer is the one whose supply grows slowest compared with its demand. It need not be the prime with the largest exponent in $N$ ({{ref:e-12}}). Near the threshold the digit form $v_p(n!)=\frac{n-s_p(n)}{p-1}$ is the quickest test.
 
@@ -272,7 +272,7 @@ $$\max_{0\le k\le n}v_p\binom nk=\left\lfloor\log_p(n+1)\right\rfloor-v_p(n+1).$
 
 __Proof.__ Let $n$ have digits $n_0,\dots,n_L$ with $n_L\ge1$, and add $k$ and $l=n-k$ column by column, with $c_j\in\{0,1\}$ the carry out of column $j$, $c_{-1}=0$ and $c_L=0$. Column $j$ reads $k_j+l_j+c_{j-1}=n_j+pc_j$, and digits $k_j,l_j\in[0,p-1]$ exist exactly when $0\le n_j+pc_j-c_{j-1}\le2p-2$. This fails only in two cases: $c_j=1$, $c_{j-1}=0$ needs $n_j\le p-2$, and $c_j=0$, $c_{j-1}=1$ needs $n_j\ge1$.
 
-So a run of carries can start only at a column whose digit is at most $p-2$. Let $j_0$ be the first such column: the digits below it are all $p-1$, so $j_0=v_p(n+1)$. No carry is possible below $j_0$, and carries in every column from $j_0$ to $L-1$ are possible, since the run ends at column $L$ with $n_L\ge1$. The maximum is $L-j_0$ when $j_0\le L$, and $0$ when every digit is $p-1$. In both cases this is $\lfloor\log_p(n+1)\rfloor-v_p(n+1)$.
+So a run of carries can start only at a column whose digit is at most $p-2$. Let $j_0$ be the first such column: the digits below it are all $p-1$, so $j_0=v_p(n+1)$. No carry is possible below $j_0$, and carries in every column from $j_0$ to $L-1$ are possible, since the run ends at column $L$ with $n_L\ge1$. The maximum is $L-j_0$ when $j_0\le L$, and $0$ when every digit is $p-1$. In both cases this is $\lfloor\log_p(n+1)\rfloor-v_p(n+1)$. $\square$
 
 The values of $k$ that reach the maximum are counted column by column, as in {{ref:borrow}}.
 
@@ -298,7 +298,7 @@ $$(x+tp^k)^j\equiv x^j+jx^{j-1}tp^k\pmod{p^{k+1}}.$$
 2. If $p\mid jx^{j-1}$, then $(x+tp^k)^j\equiv x^j\pmod{p^{k+1}}$ for every $t$: either all $p$ lifts are solutions or none is.
 :::
 
-__Proof.__ In the binomial expansion, the term with $t^i$ for $i\ge2$ has the factor $p^{ki}$, and $ki\ge2k\ge k+1$. In case 1, the condition is $x^j-c+jx^{j-1}tp^k\equiv0\pmod{p^{k+1}}$. Since $p^k\mid x^j-c$, this is $jx^{j-1}t\equiv-\frac{x^j-c}{p^k}\pmod p$, a linear congruence with a unit coefficient: one $t$. In case 2 the correction term vanishes.
+__Proof.__ In the binomial expansion, the term with $t^i$ for $i\ge2$ has the factor $p^{ki}$, and $ki\ge2k\ge k+1$. In case 1, the condition is $x^j-c+jx^{j-1}tp^k\equiv0\pmod{p^{k+1}}$. Since $p^k\mid x^j-c$, this is $jx^{j-1}t\equiv-\frac{x^j-c}{p^k}\pmod p$, a linear congruence with a unit coefficient: one $t$. In case 2 the correction term vanishes. $\square$
 
 Case 1 is the usual situation for a unit $x$ and $p\nmid j$, and then the number of solutions modulo $p^k$ is the same for every $k$. Case 2 happens for $p\mid j$, and there the count changes with $k$: solutions die out, or multiply by $p$.
 
@@ -347,7 +347,7 @@ The other way to count is through a generator. Modulo an odd prime power the uni
 
 ### Where this goes next
 
-N3.4 works prime by prime with divisor sums and multiplicative functions. N3.5 lifts square roots to prime powers, including the singular inputs that Section 6 sets aside, and splits a square by its valuation. N3.6 uses orders modulo prime powers in exponential equations, and N3.8 counts digits by carries and borrows. Reading a number one digit at a time, with the carry as the state, returns in C3.5.
+Chapter N3.4 works prime by prime with divisor sums and multiplicative functions. Chapter N3.5 lifts square roots to prime powers, including the singular inputs that Section N3.3.6 sets aside, and splits a square by its valuation. Chapter N3.6 uses orders modulo prime powers in exponential equations, and Chapter N3.8 counts digits by carries and borrows. Reading a number one digit at a time, with the carry as the state, returns in Chapter C3.5.
 
 ### Reference cards
 
@@ -355,10 +355,7 @@ N3.4 works prime by prime with divisor sums and multiplicative functions. N3.5 l
 - [[legendres-formula]] $v_p(n!)$ and its digit form.
 - [[trailing-zeros]] Trailing zeros of factorials and products.
 - [[kummers-theorem]] Carries and the valuation of a binomial coefficient.
-- [[lucas-theorem]] Binomial coefficients modulo a prime.
-- [[wolstenholme]] Harmonic sums modulo a prime.
-- [[lte]] The lifting lemma.
-- [[multiplicative-order]] The order of a unit.
+- [[lte]] The exact power of $p$ in $a^n-b^n$.
 - [[gcd-power-minus-one]] The gcd of $a^m-1$ and $a^n-1$.
 - [[hensel-lifting]] Lifting solutions to higher prime powers.`
   },
@@ -968,7 +965,7 @@ __Combine.__ $N\equiv0\pmod4$ and $N\equiv14\pmod{25}$ give $N\equiv64\pmod{100}
       kind: "practice",
       slug: "2021-cmimc-algebra-and-number-theory-division-1-7",
       answer: "354",
-      hints: [String.raw`For each prime $p$, how does $v_p(n)$ compare with $v_p(2021!)$? Write both as sums over $j$ of terms built from $\lfloor2021/p^j\rfloor$.`],
+      hints: [String.raw`For each prime $p$, how does $v_p(n)$ compare with $v_p(2021!)$? Which sums over $j$ of terms built from $\lfloor2021/p^j\rfloor$ give the two?`],
       solution: String.raw`__A formula.__ Let $N=2021$ and $q_j=\lfloor N/p^j\rfloor$. Counting each factor $p^j$ of $k$ separately,
 $$\begin{aligned}v_p(n)&=\sum_{k\le N}k\,v_p(k)=\sum_{j\ge1}\ \sum_{p^j\mid k\le N}k\\&=\sum_{j\ge1}p^j\frac{q_j(q_j+1)}2,\end{aligned}$$
 while $v_p(N!)=\sum_jq_j$. So the ratio $v_p(n)/v_p(N!)$ is the average of the numbers $\frac{p^j(q_j+1)}2$ with weights $q_j$. Here $M_j=p^j(q_j+1)$ is the least multiple of $p^j$ greater than $N$, so $M_j\ge2022$ and every ratio is at least $1011$.

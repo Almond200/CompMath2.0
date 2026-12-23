@@ -332,7 +332,13 @@ A2.18 draws the graphs of the sinusoids $A\sin(\omega x+\varphi)+C$ and of the t
 
 ### Reference cards
 
-Short reference versions: [[double-angle]], [[half-angle]], [[half-angle-tangent-identity]], [[triple-angle]], [[trig-power-reduction]], [[product-sum]], [[harmonic-addition]], [[sin-cos-ap-sum]], [[trig-telescoping-product]] and [[cot-tan-telescoping]].`
+- [[double-angle]] The sine, cosine and tangent of $2\theta$.
+- [[half-angle]] The half-angle formulas, with the sign chosen by the quadrant.
+- [[triple-angle]] The triple-angle formulas, as polynomials in one function.
+- [[trig-power-reduction]] Lowering a power of a sine or cosine to cosines of multiple angles.
+- [[product-sum]] Products of sines and cosines as sums, and sums as products.
+- [[sin-cos-ap-sum]] Sums of equally spaced sines and cosines.
+- [[trig-telescoping-product]] Products of cosines of doubling angles.`
   },
   items: {
     "open-dbl": {
@@ -834,7 +840,7 @@ For $46\le j\le134$ the partner $180-j$ is also in the range, with $(j-45)+(135-
     },
     "ch-aime15": {
       kind: "practice", slug: "2015-aime-ii-13",
-      hints: [String.raw`What closed form does a sum of sines of angles in arithmetic progression have?`, String.raw`Written as a difference of cosines, when is $a_n$ negative? Where must $n+\frac12$ lie?`],
+      hints: [String.raw`The angles $1,2,\dots,n$ are equally spaced. Is there a closed form for $a_n$?`, String.raw`Written as a difference of cosines, when is $a_n$ negative? Where must $n+\frac12$ lie?`],
       answer: "628", prompt: "Enter the index.",
       solution: String.raw`By {{ref:thm-ap}} with $a=d=1$, $a_n=\dfrac{\sin\frac n2\sin\frac{n+1}2}{\sin\frac12}$, and by {{ref:thm-ps}}
 $$a_n=\frac{\cos\frac12-\cos\left(n+\frac12\right)}{2\sin\frac12}.$$

@@ -272,7 +272,9 @@ A2.20 writes the point at angle $\theta$ on the unit circle as the complex numbe
 
 ### Reference cards
 
-Short reference versions: [[inverse-trig-identities]], [[arctan-telescoping]] and [[reduction-identities]].`
+- [[inverse-trig-identities]] The principal ranges, and the identities between the inverse functions.
+- [[arctan-telescoping]] Sums of arctangents that telescope.
+- [[reduction-identities]] The relations that give every angle with a given sine, cosine or tangent.`
   },
   items: {
     "open-first": {
@@ -686,7 +688,7 @@ For $x=-\frac12$ the left side is $2\left(-\frac\pi6\right)=-\frac\pi3$, which i
     },
     "ch-arml09": {
       kind: "practice", slug: "2009-arml-individual-10",
-      hints: [String.raw`With $\alpha=\tan^{-1}x$ and $\beta=\tan^{-1}3x$, what does the equation say about $3\alpha$ and $2\beta$?`, String.raw`Taking tangents gives two values of $x^2$. The size of the angles decides between them.`],
+      hints: [String.raw`With $\alpha=\tan^{-1}x$ and $\beta=\tan^{-1}3x$, what does the equation say about $3\alpha$ and $2\beta$?`, String.raw`How many values of $x^2$ does that relation allow? Which of them fits the sizes of the angles?`],
       answer: "(15-8sqrt(3))/33", prompt: "Enter the exact value.",
       solution: String.raw`The left side increases with $x$ and is $0$ at $x=0$, so there is exactly one solution, and it is positive. With $\alpha=\tan^{-1}x$ and $\beta=\tan^{-1}3x$ in $\left(0,\frac\pi2\right)$, the equation says $3\alpha=\frac\pi2-2\beta$, so $\tan3\alpha=\cot2\beta$. By A2.17.1 and A2.17.3,
 $$\begin{gathered}\frac{3x-x^3}{1-3x^2}=\frac{1-9x^2}{6x},\\ \text{so}\quad33x^4-30x^2+1=0,\qquad x^2=\frac{15\pm8\sqrt3}{33}.\end{gathered}$$

@@ -542,7 +542,17 @@ The number of ordered pairs of positive integers with the least common multiple 
 
 ### Where this goes next
 
-$10!=3628800$ ends in two zeros, and we can say why. But zeros at the end belong to the way we write numbers. If we had $12$ fingers and counted in groups of $12$, the same number would end in four zeros. In N1.5 we look at the digits themselves: what do they mean, and what changes when we use another base?`
+$10!=3628800$ ends in two zeros, and we can say why. But zeros at the end belong to the way we write numbers. If we had $12$ fingers and counted in groups of $12$, the same number would end in four zeros. In Chapter N1.5 we look at the digits themselves: what do they mean, and what changes when we use another base?
+
+### Reference cards
+
+- [[number-of-divisors]] Counting divisors by a free choice of each exponent.
+- [[perfect-square-divisors]] Divisors with a condition, such as squares, counted with fewer choices.
+- [[sum-of-divisors]] The sum of the divisors as a product of one bracket for each prime.
+- [[product-of-divisors]] Divisor pairs and the product of all divisors.
+- [[legendres-formula]] The exponent of a prime $p$ in $n!$ from the multiples of $p$, $p^2$, $p^3$ and the higher powers.
+- [[trailing-zeros]] The zeros at the end of $n!$ from the factors $5$.
+- [[stars-and-bars]] Equal prime factors distributed into an ordered product.`
   },
   items: {
     "c-open": {
@@ -1274,7 +1284,7 @@ $$\frac{\sigma(m)}m=\frac{63}{32}\cdot\frac{40}{27}\cdot\frac65\cdot\frac87=4.$$
     },
     "h-17r": {
       kind: "practice", slug: "2017-arml-individual-9", answer: "5040", prompt: "Enter a number.",
-      hints: [String.raw`Can you take out a factorial?`],
+      hints: [String.raw`What do $67\cdot9!$ and $27\cdot8!$ have in common?`],
       solution: String.raw`$67\cdot9!+27\cdot8!=8!(603+27)=8!\cdot630$. With $8!=2^7\cdot3^2\cdot5\cdot7$ and $630=2\cdot3^2\cdot5\cdot7$ the number is $2^8\cdot3^4\cdot5^2\cdot7^2$. This is a square, so it has an odd number of divisors, and the root stands in the middle. The median is $2^4\cdot3^2\cdot5\cdot7=5040$.`
     },
     "ex-05l": {
@@ -1438,7 +1448,7 @@ Below $100$: with $p=2$, $q$ goes from $3$ to $47$: $14$ primes. With $p=3$, $q$
     },
     "ch-24f": {
       kind: "practice", slug: "2024-fermat-contest-24", answer: "27", prompt: "Enter a number.",
-      hints: [String.raw`Which of the numbers from $101$ to $109$ can be the number of divisors of a multiple of $2^3\cdot11\cdot23$?`, String.raw`How can you give the prime $11$ and $23$ as little as possible?`],
+      hints: [String.raw`Which of the numbers from $101$ to $109$ can be the number of divisors of a multiple of $2^3\cdot11\cdot23$?`, String.raw`How can the primes $11$ and $23$ get exponents as small as possible?`],
       solution: String.raw`$2024=2^3\cdot11\cdot23$. So $\tau(N)$ is a product with one factor of at least $4$ for the prime $2$ and factors of at least $2$ for $11$ and $23$. The numbers $101$, $103$, $107$, $109$ are prime, and $106=2\cdot53$ has only two factors. So $\tau(N)$ is $102=2\cdot3\cdot17$, $104=2^3\cdot13$, $105=3\cdot5\cdot7$ or $108=2^2\cdot3^3$.
 
 - $108$ with the smallest exponents for $11$ and $23$: $27$ is left for the other primes. With $9\cdot3$ we get $2^8\cdot3^2\cdot11\cdot23=582912$. With $27$ alone we get $2^{26}$, which is far too large.
@@ -1487,7 +1497,7 @@ So only $n=48$ is possible, and the sum is $48$.`
     },
     "ch-22g": {
       kind: "practice", slug: "2022-girls-in-math-at-yale-individual-10", answer: "1225", prompt: "Enter a number.",
-      hints: [String.raw`Put the divisors into a table with $7$ rows and $7$ columns. When does one divide the other?`, String.raw`Can two of the four numbers have the same exponent of $3$?`],
+      hints: [String.raw`Each divisor is $3^a5^b$ with $0\le a,b\le6$. In a table of these exponents, when does one divisor divide another?`, String.raw`Can two of the four numbers have the same exponent of $3$?`],
       solution: String.raw`The divisors are $3^i5^j$ with $0\le i,j\le6$. If two of the numbers have the same exponent of $3$, then the one with the smaller exponent of $5$ divides the other. So the four exponents of $3$ are different, and so are the four exponents of $5$. Order the numbers by growing $i$. If $j$ grew somewhere, too, then one would divide the other. So $j$ must fall.
 
 So we choose four values for $i$ and four values for $j$, and then the pairs are fixed. How many ways are there to choose $4$ of $7$ values? One after the other there are $7\cdot6\cdot5\cdot4$, and each choice is counted $4!=24$ times. This gives $35$. The answer is $35^2=1225$.`
@@ -1503,7 +1513,7 @@ The number is $1\cdot3+4\cdot5+6\cdot7+4\cdot9+1\cdot11=112$, choice (A).`
     },
     "ch-16a": {
       kind: "practice", slug: "2016-amc-10a-25", answer: "A", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Treat the primes $2$, $3$ and $5$ separately. Which number must have the highest power?`],
+      hints: [String.raw`For each of the primes $2$, $3$ and $5$ alone, which number must have the highest power?`],
       solution: String.raw`$72=2^3\cdot3^2$, $600=2^3\cdot3\cdot5^2$ and $900=2^2\cdot3^2\cdot5^2$.
 
 - Prime $2$: $y$ and $z$ have at most $2$. So $x$ has $3$. The larger exponent of $y$ and $z$ is $2$, which gives $2\cdot2+1=5$ possibilities, as in the {{ref:thm-lcmpairs}}.

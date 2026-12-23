@@ -463,7 +463,15 @@ So events can overlap and be independent, or overlap and not be independent. We 
 
 ### Where this goes next
 
-Some experiments have infinitely many outcomes, such as a point chosen on a square. In Chapter C1.6 areas and lengths take the place of counting. There we also ask for the average of many results.`
+Some experiments have infinitely many outcomes, such as a point chosen on a square. In Chapter C1.6 areas and lengths take the place of counting. There we also ask for the average of many results.
+
+### Reference cards
+
+- [[basic-probability]] Probability as a ratio of equally likely outcomes, with the rules for complements and unions.
+- [[symmetry-probability]] Events that must be equally likely, which give a probability without a long count.
+- [[conditional-probability]] Probability after a message, and going backwards along a tree.
+- [[independent-events]] Events whose probabilities multiply, and why that is not the same as disjoint.
+- [[binomial-probability]] Exactly $k$ successes in independent trials, with the orders counted.`
   },
   items: {
     "c-open": {
@@ -624,7 +632,7 @@ In the columns $1$ and $3$ the shaded rows are $1$ and $3$: three of the six num
     },
     "a-14": {
       kind: "practice", slug: "2014-amc-10a-17", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Fix the die that shows the sum. How many pairs of values have a sum of at most $6$?`],
+      hints: [String.raw`Which die shows the sum, and how many pairs of values have a sum of at most $6$?`],
       solution: String.raw`Say the third die is the sum of the other two. The pairs of values with a sum of at most $6$ number $1+2+3+4+5=15$, and each one fixes the third die. Any of the three dice can be the sum. No outcome is counted twice, because the sum is larger than both others. So $\frac{45}{216}=\frac5{24}$, choice (D).`
     },
     "a-18a": {
@@ -743,7 +751,7 @@ Both ends are possible. Think of twelve equally likely outcomes, nine in $A$ and
     },
     "b-12": {
       kind: "practice", slug: "2012-amc-12b-13", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Set the two expressions equal. When does the equation have no solution?`],
+      hints: [String.raw`When does $x^2+ax+b=x^2+cx+d$ have no solution?`],
       solution: String.raw`$x^2+ax+b=x^2+cx+d$ means $(a-c)x=d-b$. If $a\ne c$, there is a solution. If $a=c$, there is one only if $b=d$. So the parabolas do not meet when $a=c$ and $b\ne d$. That is $6\cdot1$ of $36$ pairs $(a,c)$ and $30$ of $36$ pairs $(b,d)$: $\frac16\cdot\frac56=\frac5{36}$. The answer is $\frac{31}{36}$, choice (D).`
     },
     "b-19s": {
@@ -911,7 +919,7 @@ The term for $n=3$ is $10\cdot216=2160$. So the probability is $\frac{2160}{1680
     },
     "c-20": {
       kind: "practice", slug: "2020-amc-10b-18", answer: "B", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Find the probability of one order, such as red, red, blue, blue. Then compare it with another order.`],
+      hints: [String.raw`What is the probability of one order, such as red, red, blue, blue? Is another order more or less likely?`],
       solution: String.raw`Two of the four draws must be red. For the order red, red, blue, blue the probability is $\frac12\cdot\frac23\cdot\frac14\cdot\frac25$. In any other order with two reds and two blues the lower numbers are again $2,3,4,5$. The upper numbers are $1,2$ for the reds and $1,2$ for the blues, only in another order. So each of the $\binom42=6$ orders has the probability $\frac4{120}=\frac1{30}$. The answer is $\frac6{30}=\frac15$, choice (B).`
     },
     "c-09s": {
@@ -1059,7 +1067,7 @@ A cube is put in randomly, so its painted face is a hidden one with the probabil
     },
     "d-10": {
       kind: "practice", slug: "2010-amc-10b-18", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Factor the expression.`],
+      hints: [String.raw`What do all three terms of $abc+ab+a$ have in common?`],
       solution: String.raw`$abc+ab+a=a(bc+b+1)$. Since $2010$ is a multiple of $3$, all three remainders are equally likely for each number. With the probability $\frac13$, $a$ is a multiple of $3$. Otherwise $b(c+1)$ must leave the remainder $2$. So $b$ and $c+1$ leave $1$ and $2$ or $2$ and $1$: two of nine cases. Together $\frac13+\frac23\cdot\frac29=\frac{13}{27}$, choice (E).`
     },
     "d-17a": {
@@ -1096,7 +1104,7 @@ So $m+n=71$.`
     },
     "d-88": {
       kind: "practice", slug: "1988-ahsme-28", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Find one value of $p$ first. Then think about what happens when $p$ comes close to $1$.`],
+      hints: [String.raw`Is there a simple fraction $p$ that works? What happens to $w$ between that value and $p=1$?`],
       solution: String.raw`$10p^3(1-p)^2=\frac{144}{625}$ means $p^3(1-p)^2=\frac{72}{3125}$. For $p=\frac25$ we get $\frac8{125}\cdot\frac9{25}=\frac{72}{3125}$, which fits. For $p=\frac35$ we get $\frac{108}{3125}$, which is too large, and for $p=\frac45$ we get $\frac{64}{3125}$, which is too small. So there is another solution between $\frac35$ and $\frac45$. So $p$ is not determined, choice (D).`
     },
     "ex-01": {
@@ -1267,7 +1275,7 @@ So $\frac{14}{36}=\frac7{18}$, choice (B).`
     },
     "r-24": {
       kind: "practice", slug: "2024-amc-8-25", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Count the seatings that leave no two adjacent free seats. How can the free seats in one row look then?`],
+      hints: [String.raw`When do the four free seats include no two adjacent seats in one row? How can the free seats of a row look then?`],
       solution: String.raw`Four of the $12$ seats are free: $\binom{12}4=495$ sets. We count the sets in which no row has two neighboring free seats. A row can have no free seat in $1$ way, one in $3$ ways, or two in $1$ way, the left and the right seat.
 - One in each row: $3^4=81$.
 - Two, one, one and none: $4\cdot3=12$ ways to choose the rows with two and with none, and $3\cdot3$ ways for the others: $108$.
@@ -1277,7 +1285,7 @@ That is $195$ sets. So the probability is $\frac{300}{495}=\frac{20}{33}$, choic
     },
     "ch-20": {
       kind: "practice", slug: "2020-mmaths-individual-6", answer: "17", prompt: "Enter a number.",
-      hints: [String.raw`Let there be $r$ red and $g$ green balls. Compare the numbers of pairs, and look for a square.`],
+      hints: [String.raw`With $r$ red and $g$ green balls, what equation do the numbers of pairs give? What does it say about $r-g$?`],
       solution: String.raw`Different colors: $rg$ pairs. The same color: $\binom r2+\binom g2$ pairs. So $r(r-1)+g(g-1)=2rg$, which is $(r-g)^2=r+g$. So the number $n=r+g$ of balls must be a square $k^2$. Every square works: $r=\frac{k^2+k}2$ and $g=\frac{k^2-k}2$ are integers. Between $200$ and $1000$ there are $15^2=225$ up to $31^2=961$. That is $17$ values.`
     },
     "ch-23": {
@@ -1289,24 +1297,24 @@ She stops if the next marble is the last one of its color. That is true for $99$
     },
     "ch-02": {
       kind: "practice", slug: "2002-lehigh-math-contest-19", answer: "8", prompt: "Enter a number.",
-      hints: [String.raw`If $r$ socks are red, write the condition with $r(r-1)$ and $n(n-1)$. What must divide $n(n-1)$?`],
+      hints: [String.raw`With $r$ red socks, what does the condition say about $r(r-1)$ and $n(n-1)$? What must divide $n(n-1)$?`],
       solution: String.raw`$\frac{r(r-1)}{n(n-1)}=\frac5{14}$. So $n(n-1)$ is a multiple of $14$, because $5$ and $14$ have no common factor. $7$ must divide $n$ or $n-1$, so $n\ge7$. For $n=7$ we would need $r(r-1)=\frac{5\cdot42}{14}=15$, which is not a product of two neighbors. For $n=8$ we need $r(r-1)=20=5\cdot4$, so $r=5$. The smallest value is $8$.`
     },
     "ch-96": {
       kind: "practice", slug: "1996-ahsme-26", answer: "B", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Write the four numbers of selections with $r,w,b,g$ and compare each one with the next.`],
+      hints: [String.raw`What are the four numbers of selections in terms of $r$, $w$, $b$ and $g$? What does each equality say?`],
       solution: String.raw`The numbers of selections are $\binom r4$, $w\binom r3$, $wb\binom r2$ and $wbgr$. All are equal and not $0$. We divide neighbors:
 $$\frac{r-3}4=w,\qquad\frac{r-2}3=b,\qquad\frac{r-1}2=g.$$
 So $r$ leaves the remainder $3$ on division by $4$, $2$ on division by $3$ and $1$ on division by $2$. In other words, $r+1$ is a multiple of $12$. The smallest value is $r=11$, and then $w=2$, $b=3$, $g=5$. That is $21$ marbles, choice (B).`
     },
     "ch-14": {
       kind: "practice", slug: "2014-hmmt-february-combinatorics-1", answer: "19/165", prompt: "Enter a fraction.",
-      hints: [String.raw`Place Alex first. How many places are there for Zhu then?`],
+      hints: [String.raw`If Alex gets a place, how many places are left for Zhu, and how many of them are in Alex's section?`],
       solution: String.raw`Imagine a list of $100$ places: $20$ in each of the three sections and $40$ places for "not selected". Alex gets a place in a section with the probability $\frac{60}{100}=\frac35$. Zhu then gets one of the other $99$ places, all equally likely, and $19$ of them are in the same section. So the probability is $\frac35\cdot\frac{19}{99}=\frac{19}{165}$.`
     },
     "ch-15": {
       kind: "practice", slug: "2015-aime-ii-5", answer: "90", prompt: "Enter a number.",
-      hints: [String.raw`Count the pairs of neighboring squares in the rows, and then in the columns.`],
+      hints: [String.raw`How many pairs of neighboring squares does one row have?`],
       solution: String.raw`Each row has $n-1$ pairs of neighbors, and so has each column: $2n(n-1)$ pairs. There are $\binom{n^2}2=\frac{n^2(n^2-1)}2$ pairs of squares. The quotient is
 $$\frac{4n(n-1)}{n^2(n-1)(n+1)}=\frac4{n(n+1)}.$$
 It is less than $\frac1{2015}$ for $n(n+1)>8060$. $89\cdot90=8010$ is too small and $90\cdot91=8190$ is enough. So $n=90$.`
@@ -1320,7 +1328,7 @@ So the probability that Hugo's first roll was a $5$, given that he won, is the p
     },
     "ch-91": {
       kind: "practice", slug: "1991-aime-10", answer: "532", prompt: "Enter a number.",
-      hints: [String.raw`Compare the strings letter by letter. Which place decides the order?`],
+      hints: [String.raw`In alphabetical order, which place of the two strings decides which comes first?`],
       solution: String.raw`At each place, $S_a$ has an $a$ with the probability $\frac23$ and $S_b$ has an $a$ with $\frac13$. We compare the letters at one place.
 - $a$ in $S_a$ and $b$ in $S_b$: $\frac23\cdot\frac23=\frac49$. Then $S_a$ comes first.
 - $b$ in $S_a$ and $a$ in $S_b$: $\frac13\cdot\frac13=\frac19$. Then $S_b$ comes first.
@@ -1339,14 +1347,14 @@ So $F$ has the probability $\frac4{24}+\frac1{24}=\frac5{24}$ and $m+n=29$.`
     },
     "ch-94": {
       kind: "practice", slug: "1994-ahsme-30", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Turn over all dice. What happens to the sum?`],
+      hints: [String.raw`What happens to the sum if every die is turned upside down?`],
       solution: String.raw`If we replace each number $x$ by $7-x$, a sum $S$ becomes $7n-S$, and the probability stays the same. So $1994$ and $7n-1994$ are equally likely with $n$ dice. The number of dice must satisfy $6n\ge1994$, so $n\ge333$. The smallest value of $7n-1994$ is $7\cdot333-1994=337$.
 
 Could another sum have the same probability? From the smallest sum $n$ to the middle $\frac72n$ the probabilities grow, and then they fall in the same way. So only the two sums that lie equally far from the middle are equally likely. The answer is choice (C).`
     },
     "ch-92": {
       kind: "practice", slug: "1992-ahsme-29", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Expand $\left(\frac13+\frac23\right)^{50}$ and $\left(\frac13-\frac23\right)^{50}$. Which terms do they share?`],
+      hints: [String.raw`The probabilities of an even and of an odd number of heads add up to $1$. Which number is their difference?`],
       solution: String.raw`The probability of $k$ heads is $\binom{50}k\left(\frac23\right)^k\left(\frac13\right)^{50-k}$. These are the terms of $\left(\frac13+\frac23\right)^{50}=1$. In $\left(\frac13-\frac23\right)^{50}=\frac1{3^{50}}$ the terms with odd $k$ have a minus sign. If we add the two, the terms with odd $k$ cancel and the ones with even $k$ are doubled. So the probability is $\frac12\left(1+\frac1{3^{50}}\right)$, choice (D).`
     }
   },

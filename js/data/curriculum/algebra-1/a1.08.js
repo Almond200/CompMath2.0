@@ -653,7 +653,16 @@ Often $x$ and $y$ count something, and only integers are allowed. Then the regio
 
 ### Where this goes next
 
-For integers a bound often leaves only a few cases, and then we can list them. In the next chapter integers get another role: they number the terms of a sequence. We find formulas for the terms and for long sums, and we look for the first term that passes a given bound.`
+For integers a bound often leaves only a few cases, and then we can list them. In Chapter A1.9 integers get another role: they number the terms of a sequence. We find formulas for the terms and for long sums, and we look for the first term that passes a given bound.
+
+### Reference cards
+
+- [[sign-chart]] The sign of a product or a fraction between its zeros.
+- [[absolute-value-rules]] An absolute value as a distance on the number line.
+- [[abs-triangle-inequality]] The absolute value of a sum is at most the sum of the absolute values.
+- [[trivial-inequality]] A square is never negative, the source of the bounds for a sum and a product.
+- [[median-minimizes-abs]] Where a sum of distances to points on a line is smallest.
+- [[abs-value-relations]] Regions in the plane described by absolute values.`
   },
   items: {
     "c-open": {
@@ -1209,14 +1218,14 @@ The largest value is $29$ for $x=1$. This $x$ is allowed, because $y^2=8$ is pos
     },
     "p-22m": {
       kind: "practice", slug: "2022-mbmt-upper-algebra-7", answer: "69", prompt: "Enter a number.",
-      hints: [String.raw`Write the second equation with $x+y$ and $xy$ only. Which of the two is still free?`],
+      hints: [String.raw`What does the second equation become once $x+y=4$ is used? Which quantity is still free?`],
       solution: String.raw`$x^2+y^2+xy=(x+y)^2-xy=16-xy$, and $xz+yz=4z$. So $16-xy+4z=288$ and
 $$z=\frac{272+xy}4.$$
 The product $xy$ of two numbers with the sum $4$ is at most $4$. So $z\le\frac{276}4=69$, and $x=y=2$ reaches it.`
     },
     "p-13c": {
       kind: "practice", slug: "2013-columbus-state-tournament-39", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Can you write $t$ with $ab$ only? Then look for the largest and smallest value of $ab$.`],
+      hints: [String.raw`What is $t$ in terms of $ab$ alone, and how large or small can $ab$ be?`],
       solution: String.raw`From the condition $a^2+b^2=1-ab$, so $t=ab-(1-ab)=2ab-1$.
 
 How large and how small can $ab$ be? Since $a^2+b^2\ge2ab$, we get $1-ab\ge2ab$ and $ab\le\frac13$. Since $a^2+b^2\ge-2ab$ (this is $(a+b)^2\ge0$), we get $1-ab\ge-2ab$ and $ab\ge-1$. Equality holds for $a=b$ and for $a=-b$.
@@ -1657,7 +1666,7 @@ None of them always holds, choice (A).`
     },
     "r-97c": {
       kind: "practice", slug: "1997-ahsme-22", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Go once around the circle of the five people. What is the sum of the five differences with their signs?`],
+      hints: [String.raw`Around the circle of the five people, what is the sum of the five differences with their signs?`],
       solution: String.raw`The differences $A-B$, $B-C$, $C-D$, $D-E$, $E-A$ add up to $0$. Their absolute values are $19$, $7$, $5$, $4$, $11$ with the sum $46$. So the positive ones have the sum $23$, and the negative ones too. The number $19$ needs exactly $4$ more, and only the $4$ itself fits. So $19$ and $4$ have one sign, and $7$, $5$, $11$ have the other.
 
 Let Elgin have $e$ dollars, and let $A-B=19$ and $D-E=4$. Then $D=e+4$, $C=D-5=e-1$, $B=C-7=e-8$ and $A=B+19=e+11$. The sum is $5e+6=56$, so $e=10$.
@@ -1720,7 +1729,7 @@ The smallest value is $20$. The equation shows how much the triangle inequality 
     },
     "ch-24h": {
       kind: "practice", slug: "2024-hmmt-november-general-8", answer: "285", prompt: "Enter a number.",
-      hints: [String.raw`Follow $x=12$ step by step. When do the bars do something for the first time?`, String.raw`Write $x=1+2+\dots+m+r$ with $0\le r\le m$. What are the results of the next steps?`],
+      hints: [String.raw`What happens to $x=12$ step by step? When do the bars do something for the first time?`, String.raw`Let $x=1+2+\dots+m+r$ with $0\le r\le m$. What are the results of the next steps?`],
       solution: String.raw`Let $T_m=1+2+\dots+m$. Each $x$ from $1$ to $54$ can be written in one way as $x=T_m+r$ with $1\le m\le9$ and $0\le r\le m$.
 
 __Following one number.__ After the steps $1,2,\dots,m$ we have $r$, because the bars did nothing. The next steps give
@@ -1737,7 +1746,7 @@ For $x=55=T_{10}$ the result is $0$. The total is $11+15+22+25+33+35+44+45+55=28
     },
     "ch-22h": {
       kind: "practice", slug: "2022-hmmt-february-algebra-and-number-theory-3", answer: "1010", prompt: "Enter a number.",
-      hints: [String.raw`If $x_{k+1}$ is positive, what do you know about $x_k$? So how many can be positive at most?`, String.raw`Suppose that the signs alternate all the way around. Compare each product $|x_k|\cdot|x_{k+1}|$ with $1$.`],
+      hints: [String.raw`If $x_{k+1}$ is positive, what do you know about $x_k$? So how many can be positive at most?`, String.raw`Suppose that the signs alternate all the way around. How does each product $|x_k|\cdot|x_{k+1}|$ compare with $1$?`],
       solution: String.raw`__At most half.__ If $x_{k+1}>0$, then $x_k<-\frac1{x_{k+1}}<0$. So before every positive number (going around the circle) there is a negative one. This allows at most $1011$ positive numbers, and $1011$ only if the signs alternate.
 
 __$1011$ is impossible.__ Suppose that the signs alternate.

@@ -538,7 +538,15 @@ A power can be estimated by a simple power nearby. We know $2^{10}=1024$, which 
 
 ### Where this goes next
 
-Dividing by $7$ sorts all integers, also the negative ones, by their remainders. In this chapter we needed the quotient. Often only the remainder matters, and then we would like to calculate with remainders directly. When does $n^5$ leave the same remainder as another number? N1.7 gives this a notation and rules, and long lists of cases become short calculations.`
+Dividing by $7$ sorts all integers, also the negative ones, by their remainders. In this chapter we needed the quotient. Often only the remainder matters, and then we would like to calculate with remainders directly. When does $n^5$ leave the same remainder as another number? Chapter N1.7 gives this a notation and rules, and long lists of cases become short calculations.
+
+### Reference cards
+
+- [[floor-basics]] The floor, also for negative numbers, and the remainder that is never negative.
+- [[group-equal-floors]] A sum of floors taken block by block, where the floor is constant.
+- [[round-up-whole-items]] A ceiling for "at least so many" questions with whole items.
+- [[name-the-floor]] An unknown real number split into its integer part and the rest.
+- [[digit-count]] The number of digits in base $b$, read from the powers $b^{k-1}$ and $b^k$.`
   },
   items: {
     "c-open": {
@@ -670,7 +678,7 @@ Now $3m(m+1)=m(m+1)(m+2)-(m-1)m(m+1)$. When we add this for $m=1,\dots,999$, eve
     },
     "a-25m": {
       kind: "practice", slug: "2025-mbmt-lower-number-theory-8", answer: "320", prompt: "Enter a number.",
-      hints: [String.raw`Write $n$ with its five digits. How much does each digit contribute to the four floors together?`],
+      hints: [String.raw`How much does each of the five digits of $n$ contribute to the four floors together?`],
       solution: String.raw`Let $n$ have the digits $a,b,c,d,e$. The floors cut off digits, so their sum is
 $$\overline{abcd}+\overline{abc}+\overline{ab}+a=1111a+111b+11c+d.$$
 This is $2025$. If $a=2$, it would be too large, so $a=1$ and $111b+11c+d=914$. Here $11c+d\le108$. So $b=8$, because $b=7$ leaves $137$. Then $11c+d=26$, so $c=2$ and $d=4$. The digit sum $20$ gives $e=5$. The product is $1\cdot8\cdot2\cdot4\cdot5=320$.`
@@ -692,12 +700,12 @@ $$2009+43+11+5+3+2+4\cdot1=2077.$$`
     "pf-nest": {
       kind: "practice", proof: true,
       problem: String.raw`Let $d$ be a positive integer and $x$ a real number. Prove that $\left\lfloor\frac{\lfloor x\rfloor}d\right\rfloor=\left\lfloor\frac xd\right\rfloor$.`,
-      hints: [String.raw`Name the right side $q$ and write down what this means as a chain of inequalities.`],
+      hints: [String.raw`Let $q$ be the right side. Which chain of inequalities says what $q$ is?`],
       solution: String.raw`Let $q=\lfloor\frac xd\rfloor$. Then $qd\le x<(q+1)d$. The number $qd$ is an integer that is at most $x$. The floor of $x$ is the greatest such integer, so $qd\le\lfloor x\rfloor$. And $\lfloor x\rfloor\le x<(q+1)d$. Together $qd\le\lfloor x\rfloor<(q+1)d$, so $q\le\frac{\lfloor x\rfloor}d<q+1$. This says that the left side is $q$, too. So when we divide twice in a row, we may drop the remainders in between.`
     },
     "a-12p": {
       kind: "practice", slug: "2012-pumac-division-b-algebra-5", answer: "1995", prompt: "Enter a number.",
-      hints: [String.raw`How large is the step from $\frac{k^3}{2012}$ to $\frac{(k+1)^3}{2012}$? Compare it with $1$.`],
+      hints: [String.raw`How large is the step from $\frac{k^3}{2012}$ to $\frac{(k+1)^3}{2012}$, and when is it less than $1$?`],
       solution: String.raw`From $k$ to $k+1$ the fraction grows by $\frac{3k^2+3k+1}{2012}$. For $k=25$ the numerator is $1951$, and for $k=26$ it is $2107$. So up to $k=26$ each step is less than $1$, and the floors do not jump over an integer. They start with $0$ and end with $\lfloor\frac{26^3}{2012}\rfloor=\lfloor\frac{17576}{2012}\rfloor=8$. These are $9$ values. From $k=26$ on each step is greater than $1$, and every floor is new. That gives one more value for each $k=27,\dots,2012$, so $1986$ values. Together there are $1995$.`
     },
     "a-15c": {
@@ -710,7 +718,7 @@ The number $n=0$ is not positive, so we take away $1$ and get $1015055$.`
     "pf-half": {
       kind: "practice", proof: true,
       problem: String.raw`Prove that $\lfloor x\rfloor+\left\lfloor x+\frac12\right\rfloor=\lfloor2x\rfloor$ for every real number $x$.`,
-      hints: [String.raw`Write $x=m+t$ with an integer $m$ and $0\le t<1$. Where does something change?`],
+      hints: [String.raw`If $x=m+t$ with an integer $m$ and $0\le t<1$, at which value of $t$ does one of the floors change?`],
       solution: String.raw`Let $m=\lfloor x\rfloor$ and $x=m+t$ with $0\le t<1$. If $t<\frac12$, then $x+\frac12<m+1$, so the left side is $m+m$. And $2m\le2x<2m+1$, so the right side is $2m$, too. If $t\ge\frac12$, then $m+1\le x+\frac12<m+2$, so the left side is $m+(m+1)$. And $2m+1\le2x<2m+2$, so the right side is $2m+1$.`
     },
     "a-15u": {
@@ -847,7 +855,7 @@ choice (C).`
     },
     "b-04l": {
       kind: "practice", slug: "2004-lehigh-math-contest-31", answer: "12", prompt: "Enter a number.",
-      hints: [String.raw`Compute $2^8+2^{11}$. Then write the equation as a difference of two squares.`],
+      hints: [String.raw`What kind of number is $2^8+2^{11}$, and what does the equation then say about $2^n$?`],
       solution: String.raw`$2^8+2^{11}=256\cdot9=48^2$. If $48^2+2^n=m^2$, then $2^n=(m-48)(m+48)$. Both factors are powers of $2$, and their difference is $96$. So $2^s(2^t-1)=96=2^5\cdot3$, where $2^s$ is the smaller factor. This gives $s=5$ and $t=2$. The factors are $32$ and $128$, and $2^n=2^{12}$. The only solution is $n=12$. Check: $2304+4096=6400=80^2$.`
     },
     "b-67a": {
@@ -859,7 +867,7 @@ choice (C).`
       problem: String.raw`This proof that $\sqrt2$ is irrational needs only squares of paper. Suppose that a square with the integer side $a$ has the same area as two squares with the integer side $b$ together, and that $a$ is as small as possible. Put the two small squares into opposite corners of the large one, as in {{ref:fig:paper}}. Show that a smaller pair of integers has the same property, and explain why this is a contradiction.
 
 {{fig:paper}}`,
-      hints: [String.raw`The two small squares cover the large one except for two corners. One part is covered twice. Compare the areas.`],
+      hints: [String.raw`The two small squares leave two corners of the large one uncovered and cover one part twice. What do the equal areas say about these parts?`],
       solution: String.raw`The two small squares together have the area of the large one. So the area that they cover twice equals the area that they leave free. The part that is covered twice is the square in the middle. Its side is $2b-a$. The free parts are two squares in the other corners with the side $a-b$. So
 $$(2b-a)^2=2(a-b)^2.$$
 From $a^2=2b^2$ we get $b<a<2b$, so $2b-a$ and $a-b$ are positive integers. And $2b-a<a$, since $b<a$. So a smaller square has the same property. But we took $a$ as small as possible. So there is no such pair, and $\sqrt2$ is not a fraction.`
@@ -871,7 +879,7 @@ From $a^2=2b^2$ we get $b<a<2b$, so $2b-a$ and $a-b$ are positive integers. And 
     "pf-conj": {
       kind: "practice", proof: true,
       problem: String.raw`Let $n$ be a positive integer. Prove that $\sqrt n+\sqrt{n+1}$ is irrational.`,
-      hints: [String.raw`Multiply the number by $\sqrt{n+1}-\sqrt n$.`],
+      hints: [String.raw`Which partner of $\sqrt{n+1}+\sqrt n$ gives a rational product?`],
       solution: String.raw`Suppose that $r=\sqrt{n+1}+\sqrt n$ is rational. We have $(\sqrt{n+1}+\sqrt n)(\sqrt{n+1}-\sqrt n)=1$. So $\sqrt{n+1}-\sqrt n=\frac1r$ is rational, too. We add both numbers and divide by $2$, and we see that $\sqrt{n+1}$ is rational. We subtract them, and $\sqrt n$ is rational. By the {{ref:thm-roots}} both $n$ and $n+1$ are squares. But the square after $m^2$ is $m^2+2m+1$, and this is at least $m^2+3$ for $m\ge1$. So two positive squares are never neighbors. This is a contradiction.`
     },
     "b-67b": {
@@ -885,7 +893,7 @@ From $a^2=2b^2$ we get $b<a<2b$, so $2b-a$ and $a-b$ are positive integers. And 
     },
     "b-98h": {
       kind: "practice", slug: "1998-hmmt-february-algebra-4", answer: "4,5", prompt: "Enter $r$ and $s$, separated by a comma.",
-      hints: [String.raw`Both roots of roots disappear if you square. What is $(\sqrt2+\sqrt{10})^2$?`],
+      hints: [String.raw`What happens to the root of a root when you square the top and the bottom?`],
       solution: String.raw`$(\sqrt2+\sqrt{10})^2=12+2\sqrt{20}=12+4\sqrt5=4(3+\sqrt5)$. So $\sqrt2+\sqrt{10}=2\sqrt{3+\sqrt5}$, and the quotient is $\frac{2\cdot2}5=\frac45$. So $r=4$ and $s=5$.`
     },
     "b-57a": {
@@ -900,12 +908,12 @@ If $t>0$, then $t+\frac1t\ge2$, because $(t-1)^2\ge0$. So $x\ge4$. If $t<0$, the
     },
     "b-18s": {
       kind: "practice", slug: "2018-smt-discrete-4", answer: "495", prompt: "Enter a number.",
-      hints: [String.raw`Factor $605$. What must the other number look like?`],
+      hints: [String.raw`What is the prime factorization of $605$, and what must the other number look like?`],
       solution: String.raw`$605=5\cdot11^2$. If we change a digit of the first number, it must become $5m^2$. The three-digit numbers $5m^2$ are $125,180,245,320,405,500,605,720,845,980$. Only $405$ differs from $435$ in just one digit. If we change a digit of $605$ instead, it must become a multiple of $435=3\cdot5\cdot29$ of the form $435m^2$. The only one with three digits is $435$ itself, and it differs in two digits. So $N^2=405\cdot605=5^2\cdot9^2\cdot11^2$ and $N=495$.`
     },
     "b-06a": {
       kind: "practice", slug: "2006-amc-12a-17", answer: "B", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Find $AE^2$ with a right triangle that has a corner at the center of the square.`],
+      hints: [String.raw`Which right triangle with a corner at the center of the square gives $AE^2$?`],
       solution: String.raw`Let $O$ be the center of the square. The diagonals are perpendicular, and $AO=DO=\frac s{\sqrt2}$. So $EO=\frac s{\sqrt2}+r$, and
 $$\begin{aligned}AE^2&=\frac{s^2}2+\left(\frac s{\sqrt2}+r\right)^2\\&=s^2+rs\sqrt2+r^2.\end{aligned}$$
 The tangent is perpendicular to the radius $EF$, so $AF^2=AE^2-r^2=s^2+rs\sqrt2$. This equals $9+5\sqrt2$. Since $s^2$ and $rs$ are rational, the {{ref:thm-comp}} gives $s^2=9$ and $rs=5$. So $s=3$, $r=\frac53$ and $\frac rs=\frac59$, choice (B).`
@@ -913,7 +921,7 @@ The tangent is perpendicular to the radius $EF$, so $AF^2=AE^2-r^2=s^2+rs\sqrt2$
     "pf-three": {
       kind: "practice", proof: true,
       problem: String.raw`Prove that $\sqrt2+\sqrt3+\sqrt5$ is irrational.`,
-      hints: [String.raw`Move $\sqrt5$ to the other side before you square.`],
+      hints: [String.raw`If the sum were rational, which root should stand alone on one side before you square?`],
       solution: String.raw`Suppose that $r=\sqrt2+\sqrt3+\sqrt5$ is rational. Then $r-\sqrt5=\sqrt2+\sqrt3$. Squaring gives $r^2-2r\sqrt5+5=5+2\sqrt6$, so $r^2=2r\sqrt5+2\sqrt6$. We square again:
 $$r^4=20r^2+24+8r\sqrt{30}.$$
 Since $r>0$, we can solve for $\sqrt{30}=\frac{r^4-20r^2-24}{8r}$. This would be rational. But $30$ is not a square, so $\sqrt{30}$ is irrational. This is a contradiction.`
@@ -974,7 +982,7 @@ These are the same digits as in the list $1,2,3,4,5,\dots$ written in base $2$. 
     },
     "c-16c": {
       kind: "practice", slug: "2016-chmmc-individual-1", answer: "1100000100000", prompt: "Enter a number.",
-      hints: [String.raw`The rules for quotient and remainder work with the divisor $-2$, too, if the remainder must be $0$ or $1$.`],
+      hints: [String.raw`Does division with remainder still work with the divisor $-2$ if the remainder must be $0$ or $1$?`],
       solution: String.raw`We divide by $-2$ again and again and always choose the remainder $0$ or $1$. The quotients are
 $$\begin{aligned}2016&\to-1008\to504\to-252\\&\to126\to-63.\end{aligned}$$
 All of these had the remainder $0$, five times. Then $-63=32\cdot(-2)+1$ gives the digit $1$. From $32$ we go to $-16,8,-4,2,-1$, with five more zeros. Then $-1=1\cdot(-2)+1$ gives $1$, and the last quotient $1$ gives $1$. From the right the digits are $00000\,1\,00000\,1\,1$. So the string is $1100000100000$. Check: $2^{12}-2^{11}-2^5=4096-2048-32=2016$.`
@@ -991,7 +999,7 @@ No other pieces work. There are $3^4=81$ ways to place four pieces, and they mus
     },
     "c-19c": {
       kind: "practice", slug: "2019-chmmc-individual-2", answer: "435", prompt: "Enter a number.",
-      hints: [String.raw`Put the first relation into the second.`],
+      hints: [String.raw`Which part of the second relation is already known from the first?`],
       solution: String.raw`The second relation is $11H^2=(10M+C)C+1$, and the first is $H^2=MC+1$. So $11MC+11=10MC+C^2+1$, which gives $C^2-MC=10$, or $C(C-M)=10$. The digit $C$ is a divisor of $10$, so $1,2$ or $5$. For $C=1$ and $C=2$ the digit $M$ would be negative. So $C=5$, $M=3$ and $H^2=16$. The third relation holds: $444\cdot4=1776=355\cdot5+1$. The number is $435$.`
     },
     "c-09u": {
@@ -1012,7 +1020,7 @@ $2020$ has $11$ digits in base $2$. The number with $11$ digits is $10101010101_
     },
     "c-18m": {
       kind: "practice", slug: "2018-mbmt-upper-number-theory-5", answer: "19", prompt: "Enter a number.",
-      hints: [String.raw`Go backwards from $2018$. Which steps are possible?`],
+      hints: [String.raw`Which step could have led to $2018$, and which to the number before it?`],
       solution: String.raw`Backwards we either subtract $1$ or remove a final digit $1$. Removing a digit saves a lot, so we do it as often as we can. From $2018$ we need $7$ steps down to $2011$, and one step gives $201$. One more gives $20$. Then $9$ steps lead to $11$, and one step to $1$. Together this is $7+1+1+9+1=19$.
 
 There is no faster way. To reach the size of $1$ we have to remove three digits, because by subtracting alone we would never be done in $19$ steps. And before each removal the last digit must be brought down to $1$. That costs at least $7$, then $0$, then $9$ steps.`
@@ -1030,7 +1038,7 @@ If $A=5$, then $8$ divides $\overline{5B}$, so $B=6$. But $565\cdot56\cdot5$ has
     },
     "c-17l": {
       kind: "practice", slug: "2017-lehigh-math-contest-17", answer: "0,1,2,4", prompt: "Enter all the values, separated by commas.",
-      hints: [String.raw`The last two base-$6$ digits belong to the remainder on division by $36$.`],
+      hints: [String.raw`Which remainder do the last two base-$6$ digits describe?`],
       solution: String.raw`The digit $d$ is odd, so the number is an odd square $n^2$. The last two digits are the remainder of $n^2$ on division by $36$. If we replace $n$ by $n+18$ or by $18-n$, this remainder stays the same, because $18^2$ and $2\cdot18$ are multiples of $36$. So we only need $n=1,3,5,7,9$:
 $$1,\ 9,\ 25,\ 49=36+13,\ 81=2\cdot36+9.$$
 The remainders $1,9,25,13$ are $01$, $13$, $41$ and $21$ in base $6$. So $c$ can be $0$, $1$, $4$ or $2$. All of them occur among the squares from $216$ to $1295$: $17^2$, $15^2$, $23^2$ and $25^2$ have these remainders in this order.`
@@ -1046,14 +1054,14 @@ The remainders $1,9,25,13$ are $01$, $13$, $41$ and $21$ in base $6$. So $c$ can
     },
     "c-20p": {
       kind: "practice", slug: "2020-pumac-division-a-number-theory-3", answer: "1584", prompt: "Enter a number.",
-      hints: [String.raw`Write the base-$5$ palindromes with five and with four digits as sums.`],
+      hints: [String.raw`What does a base-$5$ palindrome with four or five digits look like as a sum of powers of $5$?`],
       solution: String.raw`From $625$ to $999$ a number has five digits in base $5$. A palindrome $1bcb1$ is $626+130b+25c$. For $b=0$ we get $626,651,676,701,726$. For $b=1$ we get $756,781,806,831,856$, and for $b=2$ we get $886,911,936,961,986$. Palindromes in base ten are only $626$ and $676$.
 
 With four digits $abba$ is $126a+30b$. For $a=4$ we get $504,534,564,594,624$. For $a=3$ we get $378,408,438,468,498$. For $a=2$ we get $252,282,312,342,372$. The largest palindrome in base ten is $282$. The sum is $676+626+282=1584$.`
     },
     "c-07l": {
       kind: "practice", slug: "2007-lehigh-math-contest-31", answer: "9", prompt: "Enter a number.",
-      hints: [String.raw`For a number with many digits, compare the front digit's own value with the product of the digits.`],
+      hints: [String.raw`For a number with many digits, which is larger: the value of its front digit in its place, or the product of all its digits?`],
       solution: String.raw`For one digit we would need $n=2n$, which is impossible. For $n=10a+b$ the equation is $10a+b=ab+a+b$, so $9a=ab$ and $b=9$. These are the $9$ numbers $19,29,\dots,99$.
 
 If $n$ has $k+1\ge3$ digits and the first digit $a$, then $n-S(n)\ge a(10^k-1)$, because each digit alone counts at least as much in $n$ as in $S(n)$. But $P(n)\le a\cdot9^k$, and this is less than $a(10^k-1)$. So there are no more. The answer is $9$.`
@@ -1071,7 +1079,7 @@ We need only the last three digits. The powers $26^2,26^3,\dots,26^6$ end in $67
     },
     "c-22p": {
       kind: "practice", slug: "2022-pumac-division-b-combinatorics-2", answer: "5163", prompt: "Enter a number.",
-      hints: [String.raw`First add the digits for all $n$ from $0$ to $719$. In how many of them does a given place have a given digit?`],
+      hints: [String.raw`Why is the range from $0$ to $719$ easier, and how often does a given place have a given digit there?`],
       solution: String.raw`The numbers from $0$ to $719=6!-1$ are all strings with a digit from $0$ to $k$ in the place of $k!$, for $k=1,\dots,5$. In each place all digits occur equally often, so the average digit is $\frac k2$. The sum of all the digits is
 $$720\cdot\left(\frac12+1+\frac32+2+\frac52\right)=720\cdot\frac{15}2=5400.$$
 Now we take away $n=701,\dots,719$. The number $719$ has the largest digit in every place. So the digits of $719-m$ are the largest digits minus those of $m$, and the digit sum is $15$ minus the one of $m$. Here $m=0,\dots,18$. For $m=0,\dots,5$ the digit sums are $0,1,1,2,2,3$, together $9$. For the next six they are greater by $1$, for the six after that by $2$, and $m=18$ has the digit sum $3$. Together this is $9+15+21+3=48$. So we take away $19\cdot15-48=237$ and get $5163$.`
@@ -1107,7 +1115,7 @@ Now $2018=2\cdot720+4\cdot120+4\cdot24+2$. If $c_6=1$, all other digits are free
     },
     "c-11r": {
       kind: "practice", slug: "2011-arml-local-individual-9", answer: "127", prompt: "Enter a number.",
-      hints: [String.raw`Work from the outside in. What is the smallest number $m$ with $b(m)>1$?`],
+      hints: [String.raw`What is the smallest number $m$ with $b(m)>1$, and what does that ask of $b(b(n))$?`],
       solution: String.raw`$b(m)>1$ holds first for $m=3$. So $b(b(n))\ge3$. A number with at least three ones is at least $111_2=7$, so $b(n)\ge7$. A number with at least seven ones is at least $1111111_2=127$. And $n=127$ works: $b(127)=7$, $b(7)=3$ and $b(3)=2$.`
     },
     "c-13b": {
@@ -1122,7 +1130,7 @@ Now $2018=2\cdot720+4\cdot120+4\cdot24+2$. If $c_6=1$, all other digits are free
     },
     "c-22b": {
       kind: "practice", slug: "2022-bmt-discrete-math-5", answer: "397", prompt: "Enter a number.",
-      hints: [String.raw`Write the right side with the square $(s+1)^2$. How large can $s(n)$ be for a number with four digits?`],
+      hints: [String.raw`Which square is close to the right side, and how large can $s(n)$ be for a number with four digits?`],
       solution: String.raw`Let $s=s(n)$. Then $n=(s+1)^2-3$. A number with $k$ digits has $s\le9k$. For $k=4$ this gives $n\le37^2-3=1366$. But the numbers from $1000$ to $1366$ have a digit sum of at most $21$, for $1299$, and then $n\le22^2-3=481$. So four digits are impossible. For $k\ge5$ the bound $(9k+1)^2$ is much smaller than $10^{k-1}$.
 
 So $s\le27$. Since $n$ and $s$ have the same remainder on division by $9$, the number $s^2+s-2=(s-1)(s+2)$ is a multiple of $9$. The factors differ by $3$, so both are multiples of $3$, and $s$ is one of $1,4,\dots,25$. For $s=25$ we get $673$ with the digit sum $16$. For $s=22$ we get $526$ with the digit sum $13$. For $s=19$ we get $397$, and $3+9+7=19$. This is the largest.`
@@ -1134,7 +1142,7 @@ So $s\le27$. Since $n$ and $s$ have the same remainder on division by $9$, the n
     },
     "c-13r": {
       kind: "practice", slug: "2013-arml-individual-4", answer: "5762", prompt: "Enter a number.",
-      hints: [String.raw`Since $8!=40320$, no digit after the first is larger than $7$. How many digits $7$ can there be?`],
+      hints: [String.raw`Which factorials are too large to appear, and how many digits $7$ can there be?`],
       solution: String.raw`$8!$ has five digits, and $2\cdot7!=10080$ has, too. So $B,C,D$ are at most $7$, and at most one of them is $7$. With one $7$ and two $6$ the sum is $5040+1440=6480$, which has the wrong digits. Otherwise the sum is at most $5040+720+120$. With a $7$ and a $6$ it is $5760+x!$ with a digit $x\le5$. For $x=5,4,3$ we get $5880$, $5784$ and $5766$, and none of them has the digits $7,6,x$. For $x=2$ we get $5762$, and this fits: $7!+6!+2!=5762$. Without a $6$ the sum is at most $5040+240$. So $5762$ is the largest.`
     },
     "c-12s": {
@@ -1148,7 +1156,7 @@ So $s\le27$. Since $n$ and $s$ have the same remainder on division by $9$, the n
     },
     "c-25y": {
       kind: "practice", slug: "2025-mmaths-individual-7", answer: "124", prompt: "Enter a number.",
-      hints: [String.raw`Write $x$ in base $3$. Which digit decides whether the decimal part of $\frac x{3^k}$ is at least $\frac13$?`],
+      hints: [String.raw`In base $3$, which digit of $x$ decides whether $\frac x{3^k}-\left\lfloor\frac x{3^k}\right\rfloor$ is at least $\frac13$?`],
       solution: String.raw`The number $\frac x{3^k}-\lfloor\frac x{3^k}\rfloor$ is $\frac r{3^k}$, where $r$ consists of the last $k$ base-$3$ digits of $x$. It is at least $\frac13$ exactly when $r\ge3^{k-1}$, so when the $k$th digit from the right is not $0$. The powers $3^k\le x$ belong to all the digits except the first, and the first is never $0$. So $x$ must have no digit $0$ in base $3$.
 
 With $m$ digits there are $2^m$ such numbers. From $3$ on we need $m\ge2$. For $m\le6$ all are less than $729$. With seven digits the smallest is $1111111_3=1093$, which is too large. The count is $4+8+16+32+64=124$.`
@@ -1310,13 +1318,13 @@ Both hold for $\frac5{14}\le c<\frac38$. Now $20c$ is at least $\frac{100}{14}=7
     "d-o2": {
       kind: "practice", answer: "31", prompt: "Enter a number.",
       problem: String.raw`How many digits does $2^{100}$ have in base ten?`,
-      hints: [String.raw`Write $2^{100}$ as a power of $1024$ and compare it with a power of $1000$.`],
+      hints: [String.raw`How does $2^{10}$ compare with $1000$?`],
       solution: String.raw`$2^{100}=1024^{10}=10^{30}\cdot1.024^{10}$. This is greater than $10^{30}$, so there are at least $31$ digits. Now $1.024^{10}<1.1^{10}=1.21^5<1.3^5<4$, because $1.3^2=1.69$, $1.69^2<3$ and $3\cdot1.3=3.9$. So $2^{100}<4\cdot10^{30}$, and there are exactly $31$ digits.`
     },
     "pf-med": {
       kind: "practice", proof: true,
       problem: String.raw`Let $a,b,c,d$ be positive with $\frac ab<\frac cd$. Prove that $\frac ab<\frac{a+c}{b+d}<\frac cd$.`,
-      hints: [String.raw`Write each of the inequalities without fractions.`],
+      hints: [String.raw`What does each inequality say once the positive denominators are cleared?`],
       solution: String.raw`$\frac ab<\frac cd$ means $ad<bc$. The left claim means $a(b+d)<b(a+c)$, so $ab+ad<ab+bc$. This is $ad<bc$ again. The right claim means $(a+c)d<(b+d)c$, so $ad+cd<bc+cd$, and this is $ad<bc$, too. So both claims are true. For example, between $\frac23$ and $\frac34$ lies $\frac57$.`
     },
     "d-23a": {
@@ -1341,7 +1349,7 @@ Both hold for $\frac5{14}\le c<\frac38$. Now $20c$ is at least $\frac{100}{14}=7
     },
     "d-13c": {
       kind: "practice", slug: "2013-chmmc-individual-15", answer: "144", prompt: "Enter a number.",
-      hints: [String.raw`Which last digit does a fifth power have? Then use the remainder on division by $3$.`],
+      hints: [String.raw`Which last digit does a fifth power have, and which remainder on division by $3$?`],
       solution: String.raw`A fifth power has the same last digit as the number itself. So $n$ ends in the last digit of $3+0+4+7=14$, so in $4$. Also $n>133$. This leaves $134,144,154,164$.
 
 On division by $3$ the numbers $84$ and $27$ leave $0$, $133$ leaves $1$, and $110$ leaves $2$. The fifth powers $1$ and $2^5=32$ leave $1$ and $2$, together $3$. So $n^5$ is a multiple of $3$, and so is $n$. Only $144=48\cdot3$ fits.`
@@ -1423,7 +1431,7 @@ The number of prizes is $6+9+9+8+8+1=41$.`
     },
     "r-12c": {
       kind: "practice", slug: "2012-chmmc-spring-individual-12", answer: "6975", prompt: "Enter a number.",
-      hints: [String.raw`Sum over the squares $j^2$ instead of over $k$. What does each square $j^2$ contribute?`],
+      hints: [String.raw`What does each square $j^2$ contribute to the sum, and for which $k$?`],
       solution: String.raw`Every square $j^2$ with $0\le j\le999$ is counted for exactly one $k$, because $100^3=1000^2$. It contributes $\lfloor\sqrt k\rfloor$. Let this be $i$. Then $i^2\le k<(i+1)^2$, and with $k^3\le j^2<(k+1)^3$ this says $i^6\le j^2<(i+1)^6$, since $k+1\le(i+1)^2$. So $i^3\le j<(i+1)^3$, and $i=\lfloor\sqrt[3]j\rfloor$.
 
 There are $3i^2+3i+1$ numbers $j$ with this value, and $i$ goes from $1$ to $9$. The sum is
@@ -1431,19 +1439,19 @@ $$\begin{aligned}\sum_{i=1}^9(3i^3+3i^2+i)&=3\cdot2025+3\cdot285+45\\&=6975.\end
     },
     "r-16r": {
       kind: "practice", slug: "2016-arml-individual-3", answer: "5/16", prompt: "Enter a fraction.",
-      hints: [String.raw`Compare each factor above with the factor below it. When are they different?`],
+      hints: [String.raw`When is a factor above different from the factor below it?`],
       solution: String.raw`Pair the factors for $2j-1$ and $2j$. The floors are equal, unless $2j$ is a fourth power. Up to $2016$ the even fourth powers are $2^4$, $4^4$ and $6^4=1296$. For them the pairs are $\frac12$, $\frac34$ and $\frac56$. All other pairs give $1$. The product is $\frac{1\cdot3\cdot5}{2\cdot4\cdot6}=\frac{15}{48}=\frac5{16}$.`
     },
     "r-15a": {
       kind: "practice", slug: "2015-amc-10b-21", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`The numbers of jumps are ceilings. Use $\frac sn\le\lceil\frac sn\rceil$ and an upper bound.`],
+      hints: [String.raw`Both numbers of jumps are ceilings. Between which bounds does each of them lie?`],
       solution: String.raw`For $s$ steps we need $\lceil\frac s2\rceil-\lceil\frac s5\rceil=19$. We have $\frac s2\le\lceil\frac s2\rceil\le\frac{s+1}2$ and $\frac s5\le\lceil\frac s5\rceil\le\frac{s+4}5$. So
 $$\frac s2-\frac{s+4}5\le19\le\frac{s+1}2-\frac s5.$$
 This gives $3s\le198$ and $3s\ge185$, so $62\le s\le66$. Now we try. For $s=62,63,64,65,66$ the differences are $31-13=18$, $32-13=19$, $32-13=19$, $33-13=20$ and $33-14=19$. So $s$ is $63$, $64$ or $66$, with the sum $193$. Its digit sum is $13$, choice (D).`
     },
     "h-26h": {
       kind: "practice", slug: "2026-hmmt-november-general-5", answer: "25/54", prompt: "Enter a fraction.",
-      hints: [String.raw`Let $\beta=\sqrt{\frac{11}{12}}$ and $\alpha=p-\beta$ with a rational number $p$.`, String.raw`Expand $\alpha^3$ and collect the parts with $\beta$. What must be true for them?`],
+      hints: [String.raw`Let $\beta=\sqrt{\frac{11}{12}}$. Why is $\alpha=p-\beta$ for a rational number $p$?`, String.raw`In $\alpha^3+\beta$, what must happen to the parts that contain $\beta$?`],
       solution: String.raw`Let $\beta=\sqrt{\frac{11}{12}}=\frac{\sqrt{33}}6$. This is irrational. We have $\alpha=p-\beta$ with a rational $p>0$, and $\beta^2=\frac{11}{12}$. Then
 $$\begin{aligned}\alpha^3&=p^3-3p^2\beta+3p\beta^2-\beta^3\\&=p^3+\frac{11}4p-\left(3p^2+\frac{11}{12}\right)\beta.\end{aligned}$$
 $\alpha^3+\beta$ is rational. So the coefficient of $\beta$ in $\alpha^3+\beta$ must be $0$: $3p^2+\frac{11}{12}=1$. This gives $p^2=\frac1{36}$ and $p=\frac16$, because $p$ is positive. The value is
@@ -1451,14 +1459,14 @@ $$p^3+\frac{11}4p=\frac1{216}+\frac{11}{24}=\frac{100}{216}=\frac{25}{54}.$$`
     },
     "h-12p": {
       kind: "practice", slug: "2012-pumac-division-a-algebra-8", answer: "1001", prompt: "Enter a number.",
-      hints: [String.raw`Simplify one term. How is $\frac{n-2^{i-1}}{2^i}$ related to $\frac n{2^i}$?`, String.raw`In N1.6.1 there is a practice problem about $\lfloor x\rfloor+\lfloor x+\frac12\rfloor$.`],
+      hints: [String.raw`How is $\frac{n-2^{i-1}}{2^i}$ related to $\frac n{2^i}$?`, String.raw`Which identity about $\lfloor x\rfloor+\lfloor x+\frac12\rfloor$ from Section N1.6.1 fits one term?`],
       solution: String.raw`The term with $2^i$ below is $\lfloor\frac n{2^i}-\frac12\rfloor=\lfloor\frac n{2^i}+\frac12\rfloor-1$. We know $\lfloor x+\frac12\rfloor=\lfloor2x\rfloor-\lfloor x\rfloor$ for every $x$. With $x=\frac n{2^i}$ the term is
 $$\left\lfloor\frac n{2^{i-1}}\right\rfloor-\left\lfloor\frac n{2^i}\right\rfloor-1.$$
 We add this for $i=1,\dots,k$. The floors cancel except for the first and the last, and we get $n-\lfloor\frac n{2^k}\rfloor-k$. From $2^k\le n<2^{k+1}$ the last floor is $1$. So the sum is $n-1-k$, and the result is $n-(n-1-k)=k+1=1001$.`
     },
     "h-17h": {
       kind: "practice", slug: "2017-hmmt-november-general-6", answer: "1330", prompt: "Enter a number.",
-      hints: [String.raw`If $n$ is not a square, then $\lceil\sqrt n\rceil$ and $\lfloor\sqrt n\rfloor$ are neighbors $b+1$ and $b$.`, String.raw`For which $b$ do the outer floor and ceiling meet in the same integer $t$?`],
+      hints: [String.raw`If $n$ is not a square, how are $\lceil\sqrt n\rceil$ and $\lfloor\sqrt n\rfloor$ related?`, String.raw`For which $b$ do the outer floor and ceiling meet in the same integer $t$?`],
       solution: String.raw`Let $b=\lfloor\sqrt n\rfloor$. If $n=b^2$, both sides are taken from the same number $b$. The floor and the ceiling of $\sqrt b$ are equal exactly when $b$ is a square, so when $n=t^4$. Up to $10000$ these are $10$ numbers.
 
 If $n$ is not a square, we need $\lfloor\sqrt{b+1}\rfloor=\lceil\sqrt b\rceil$. Call this $t$. Then $t^2\le b+1$ and $b\le t^2$. So $b=t^2$ or $b=t^2-1$. Both work: for $b=t^2$ both sides are $t$, and for $b=t^2-1$, with $t\ge2$, we have $\sqrt{b+1}=t$, and $\sqrt b$ is rounded up to $t$.
@@ -1467,21 +1475,21 @@ Between $b^2$ and $(b+1)^2$ there are $2b$ numbers. Here $b\le99$. For $b=t^2$ w
     },
     "h-13r": {
       kind: "practice", slug: "2013-arml-local-individual-10", answer: "5,14,21", prompt: "Enter all values, separated by commas.",
-      hints: [String.raw`Let $a=\lfloor x\rfloor$ and $b=\lfloor y\rfloor$. Between which powers does $x^b$ lie?`, String.raw`Go through the small values of $b$.`],
+      hints: [String.raw`Let $a=\lfloor x\rfloor$ and $b=\lfloor y\rfloor$. Between which powers does $x^b$ lie?`, String.raw`Which small values of $b$ are possible at all?`],
       solution: String.raw`Let $a=\lfloor x\rfloor$ and $b=\lfloor y\rfloor$. From $a\le x<a+1$ we get $a^b\le x^b<(a+1)^b$. So $x^b$ can have the floor $20$ exactly when $a^b\le20<(a+1)^b$. In the same way $b^a\le13<(b+1)^a$. If $a$ or $b$ were $0$, one of the powers would have the floor $1$ or $0$, so both are at least $1$.
 
 For $b=1$ the first condition gives $a=20$, and $1\le13<2^{20}$ is true. For $b=2$ we get $a=4$, but $2^4=16>13$. For $b=3$ we get $a=2$, and $9\le13<16$ is true. For $b=4$ we get $a=2$, but $4^2=16>13$. For $b\ge5$ we have $2^b>20$, so $a=1$, and the second condition gives $b=13$. The sums $a+b$ are $21$, $5$ and $14$.`
     },
     "h-20a": {
       kind: "practice", slug: "2020-amc-10a-22", answer: "A", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`When are the three floors not all equal?`, String.raw`$\lfloor\frac mn\rfloor$ is greater than $\lfloor\frac{m-1}n\rfloor$ exactly when $n$ divides $m$.`],
+      hints: [String.raw`When are the three floors not all equal?`, String.raw`When is $\lfloor\frac mn\rfloor$ greater than $\lfloor\frac{m-1}n\rfloor$?`],
       solution: String.raw`From $\lfloor\frac{m-1}n\rfloor$ to $\lfloor\frac mn\rfloor$ the value grows by $1$ exactly when $n$ divides $m$. Otherwise it stays the same. If $n$ divides neither $999$ nor $1000$, the three floors are equal, and the sum is a multiple of $3$. If $n>1$ divides $999$, it does not divide $1000$, and the sum is $3q+2$ with $q=\lfloor\frac{998}n\rfloor$. If $n>1$ divides $1000$, it does not divide $999$, and the sum is $3q+1$. For $n=1$ the sum is $998+999+1000=3\cdot999$, a multiple of $3$.
 
 So we count the divisors that are greater than $1$. $999=3^3\cdot37$ has $8$ divisors and $1000=2^3\cdot5^3$ has $16$. The count is $7+15=22$, choice (A).`
     },
     "h-20h": {
       kind: "practice", slug: "2020-hmmt-november-general-10", answer: "274", prompt: "Enter a number.",
-      hints: [String.raw`The number $a_{n+1}-1$ is the largest multiple of $n$ that is at most $a_n$. If $a_1$ grows, can $a_{30}$ become smaller?`, String.raw`Go backwards. What is the largest possible $a_{29}$, then the largest possible $a_{28}$, and so on?`],
+      hints: [String.raw`What is $a_{n+1}-1$ in words? If $a_1$ grows, can $a_{30}$ become smaller?`, String.raw`What is the largest possible $a_{29}$, then the largest possible $a_{28}$, and so on?`],
       solution: String.raw`The rule says: $a_{n+1}-1$ is the largest multiple of $n$ that is at most $a_n$. A larger $a_n$ never gives a smaller $a_{n+1}$. So the values of $a_1$ with $a_{30}=30$ are consecutive integers. For $a_1=1$ we get $a_2=2$, $a_3=3$, and always $a_n=n$, so $a_{30}=30$. It remains to find the largest $a_1$.
 
 Let $M_n=a_{n+1}-1$, a multiple of $n$. From $a_{30}=30$ we have $M_{29}=29$. If $M_n=nk$, then $a_n<n(k+1)$. So $M_{n-1}=a_n-1$ is at most $n(k+1)-2$, and we take the largest multiple of $n-1$ up to there. From $n=29$ down to $n=2$ this gives

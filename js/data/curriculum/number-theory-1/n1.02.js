@@ -553,7 +553,16 @@ A1.9 shows the same identity as a geometric sum. We only need the divisor.
 
 ### Where this goes next
 
-Take $360=2^3\cdot3^2\cdot5$ and $84=2^2\cdot3\cdot7$. Which is the greatest number that divides both? We can read it from the exponents. But if the numbers are large and cannot be factored easily, there is a much faster way that needs no primes at all. It is in N1.3, and it also gives the missing proof for this chapter.`
+Take $360=2^3\cdot3^2\cdot5$ and $84=2^2\cdot3\cdot7$. Which is the greatest number that divides both? We can read it from the exponents. But if the numbers are large and cannot be factored easily, there is a much faster way that needs no primes at all. It is in Chapter N1.3, and it also gives the missing proof for this chapter.
+
+### Reference cards
+
+- [[fundamental-theorem-arithmetic]] Every integer greater than $1$ is one product of primes, and its exponents describe it.
+- [[only-even-prime]] The prime $2$ and parity in questions about sums of primes.
+- [[primes-6k]] Primes greater than $3$ stand next to multiples of $6$.
+- [[exponent-tracking]] Divisors, squares and cubes read from the exponents, one prime at a time.
+- [[an-minus-bn]] $a-b$ divides $a^n-b^n$, and $a+b$ divides $a^n+b^n$ for odd $n$.
+- [[difference-of-squares]] Factoring a number that lies near a square or a cube.`
   },
   items: {
     "c-open": {
@@ -1335,7 +1344,7 @@ Now factor in pairs: $n^2(n-3)-81(n-3)=(n-3)(n-9)(n+9)$. So the primes are $997$
     },
     "k-15m": {
       kind: "practice", slug: "2015-mmaths-individual-10", answer: "10613", prompt: "Enter a number.",
-      hints: [String.raw`What is the number divided by $5$, written with powers of $101$?`],
+      hints: [String.raw`Once an obvious factor is removed, which power is the number very close to?`],
       solution: String.raw`Divide by $5$: $104060465$. This is close to $101^4=104060401$. The difference is $64$. So the number is $5(101^4+64)$.
 
 Now we make a square and take away a square. Since $64=8^2$,
@@ -1344,7 +1353,7 @@ We know that the largest prime factor has $5$ digits. A prime factor of $5\cdot9
     },
     "k-21u": {
       kind: "practice", slug: "2021-umd-hsmc-part-i-18", answer: "B", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Which cube has these four terms?`],
+      hints: [String.raw`Which power of $3$ could play the role of one letter in all four terms?`],
       solution: String.raw`Let $a=3^5$. Then $3^{15}+3^{11}+3^6+1=a^3+3a^2+3a+1=(a+1)^3$. So the number is $244^3=(2^2\cdot61)^3$. The largest prime factor is $61$, choice (B).`
     },
     "k-84a": {
@@ -1473,7 +1482,7 @@ So $d\ge6$. Then $a$ is odd and $a\ne3$, because $a+d$ would be a multiple of $3
     },
     "ch-09b": {
       kind: "practice", slug: "2009-amc-12b-19", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Can you see a square that contains $n^4$ and $400$?`],
+      hints: [String.raw`Which square is $f(n)$ close to, and what is the difference?`],
       solution: String.raw`Make a square with $n^4$ and $400$: $(n^2+20)^2=n^4+40n^2+400$. So
 $$\begin{aligned}f(n)&=(n^2+20)^2-400n^2\\&=(n^2-20n+20)(n^2+20n+20).\end{aligned}$$
 The second factor is greater than $1$. So the first one must be $1$: $n^2-20n+19=(n-1)(n-19)=0$. For $n=1$ we get $41$, a prime. For $n=19$ we get $361+380+20=761$. It is not divisible by $2,3,5,7,11,13,17,19,23$, and $29^2=841$. So it is prime. The sum is $802$, choice (E).`
@@ -1534,7 +1543,7 @@ The powers of $2$ are left. For $n=2$ we get $5$ and for $n=4$ we get $257$, bot
     },
     "ch-22u": {
       kind: "practice", slug: "2022-umd-hsmc-part-i-23", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`What is the number if you write it with $x=2^{21}$?`, String.raw`Which small number of the form $2^k-1$ divides $2^{63}-1$, but not $2^{21}-1$?`],
+      hints: [String.raw`Which single power of $2$ lets you write all three terms with one letter?`, String.raw`Which small number of the form $2^k-1$ divides $2^{63}-1$, but not $2^{21}-1$?`],
       solution: String.raw`We have $64^7=2^{42}$ and $128^3=2^{21}$. With $x=2^{21}$ the number is $M=x^2+x+1$, and
 $$(x-1)M=x^3-1=2^{63}-1.$$
 Since $63=9\cdot7$, the {{ref:thm-anbn}} says that $2^9-1=511=7\cdot73$ divides $2^{63}-1$. So the prime $73$ divides $(x-1)M$.

@@ -57,7 +57,7 @@ For the statement "if $P$, then $Q$" we call
 A statement "if $P$, then $Q$" and its contrapositive say the same. The converse and the inverse also say the same as each other, but in general not the same as the original statement.
 :::
 
-The reason: "if $P$, then $Q$" forbids exactly one case, namely that $P$ is true and $Q$ is false. The contrapositive forbids that "not $Q$" is true and "not $P$" is false. That is the same case. The converse forbids the case that $Q$ is true and $P$ is false.
+__Proof.__ "If $P$, then $Q$" forbids exactly one case, namely that $P$ is true and $Q$ is false. The contrapositive forbids that "not $Q$" is true and "not $P$" is false. That is the same case. The converse forbids the case that $Q$ is true and $P$ is false, and so does the inverse, which forbids that "not $P$" is true and "not $Q$" is false. $\square$
 
 In everyday language an implication can look different. "$P$ only if $Q$" means "if $P$, then $Q$". "No $P$ unless $Q$" means the same.
 
@@ -248,7 +248,7 @@ In a __magic square__ of size $3\times3$ all rows, all columns and both diagonal
 In a $3\times3$ magic square with the sum $S$ the middle entry is $\frac S3$.
 :::
 
-Look at the four lines through the center in {{ref:fig:center}}: the middle row, the middle column and the two diagonals. Together they have the sum $4S$. They contain each entry once, and the middle one $e$ four times. The sum of all nine entries is $3S$, because there are three rows. So $4S=3S+3e$, and $e=\frac S3$.
+__Proof.__ Look at the four lines through the center in {{ref:fig:center}}: the middle row, the middle column and the two diagonals. Together they have the sum $4S$. They contain each entry once, and the middle one $e$ four times. The sum of all nine entries is $3S$, because there are three rows. So $4S=3S+3e$, and $e=\frac S3$. $\square$
 
 {{item:ex-magic}}
 
@@ -328,7 +328,16 @@ Look at the four lines through the center in {{ref:fig:center}}: the middle row,
 
 ### Where this goes next
 
-This is the last chapter of the book. The Review mixes problems from all ten chapters. In Volume II the same careful reasoning leads to the pigeonhole principle, to bounds and constructions, and to random processes that can go on forever.`
+This is the last chapter of the book. The Review mixes problems from all ten chapters. In Volume II the same careful reasoning returns in Chapter C2.4, where the pigeonhole principle grows into extremal arguments, invariants, bounds and constructions, and in Chapter C2.12, which asks for proofs and counterexamples. Random processes that can go on forever follow in Chapter C2.10.
+
+### Reference cards
+
+- [[if-then-statements]] A statement, its contrapositive, its converse and its negation.
+- [[disproof-by-counterexample]] One counterexample, which disproves a statement about every case.
+- [[truth-tellers-logic]] Truth-tellers and liars, with every statement checked in every case.
+- [[forced-entries]] The places that the rules leave only one option for, filled one at a time.
+- [[casework-method]] A branch into a few cases, none missing and none overlapping, each followed to the end.
+- [[magic-squares]] The magic sum and the center of a $3\times3$ magic square.`
   },
   items: {
     "c-open": {
@@ -496,7 +505,7 @@ Both numbers must be the same. That is only right for $t=3$. So there is $1$ fal
     },
     "b-97": {
       kind: "practice", slug: "1997-umd-hsmc-part-i-14", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Count how often each person is named. How many of the names are right altogether?`],
+      hints: [String.raw`How often is each person named? How many of the names are right altogether?`],
       solution: String.raw`Four people named one thief each, and the fifth named none. So the names of the two thieves occur together $4$ times. In the five statements $B$ occurs $3$ times, $E$ and $F$ twice, and $A$, $C$ and $D$ once. The sum $4$ is possible with $E$ and $F$, or with $B$ and one of $A$, $C$, $D$. But nobody named both thieves. $E,F$ and $A,B$ and $B,C$ were named together. So $B$ and $D$ remain, choice (D).`
     },
     "b-09": {
@@ -598,7 +607,7 @@ So there are two solutions. Ana plays the guitar and Dan the violin, or the othe
     },
     "d-16": {
       kind: "practice", slug: "2016-amc-10a-13", answer: "B", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Add up the seat numbers of all five friends before and after.`],
+      hints: [String.raw`What happens to the sum of the five seat numbers?`],
       solution: String.raw`The sum of the five seat numbers is $15$ before and after. Bea's number grew by $2$, Ceci's became smaller by $1$, and for Dee and Edie together nothing changed. So Ada's number became smaller by $1$. Now she sits in an end seat. It cannot be $5$, so it is $1$. She had been in seat $2$, choice (B).`
     },
     "d-03": {
@@ -611,7 +620,7 @@ So there are two solutions. Ana plays the guitar and Dan the violin, or the othe
     },
     "d-15b": {
       kind: "practice", slug: "2015-amc-10b-6", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`On which three days can she run? List the possibilities before you look at tennis.`],
+      hints: [String.raw`On which three days can she run?`],
       solution: String.raw`Monday and Wednesday are taken. She runs on three of the days Tuesday, Thursday, Friday, Saturday, Sunday, and no two are consecutive. That is possible in three ways, always with Tuesday.
 - Tuesday, Thursday, Saturday: Friday and Sunday are left, both after a running day. So no place for tennis.
 - Tuesday, Thursday, Sunday: Friday and Saturday are left. Friday is after a running day. On Saturday, tennis would come after swimming.
@@ -621,7 +630,7 @@ So she swims on Saturday, choice (E).`
     },
     "d-19": {
       kind: "practice", slug: "2019-cayley-contest-22", answer: "B", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Suppose that three buses are enough. Give numbers to the buses of Bai, Abu and Don first.`],
+      hints: [String.raw`Suppose that three buses are enough. Which buses do Bai, Abu and Don take, and what is then forced?`],
       solution: String.raw`Bai, Abu and Don are on three different buses. Suppose that there are only three, and call them $1$, $2$, $3$ in this order. Eva is not with Abu or Bai, so she is on $3$. Cha is not with Bai or Eva, so on $2$. Gia is not with Don, Eva or Cha, so on $1$. Fan is not with Don, Cha or Gia. There is no bus left.
 
 With a fourth bus for Fan everything fits. So the least number is $4$, choice (B). No step had a choice, so we have not forgotten a case.`
@@ -865,7 +874,7 @@ Together $21$ positions.`
     },
     "ch-98": {
       kind: "practice", slug: "1998-ahsme-20", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`List all the triples first. Which of them does each sentence exclude?`],
+      hints: [String.raw`Which triples are possible at the start, and which of them does each sentence exclude?`],
       solution: String.raw`The possible triples are
 $$\begin{array}{l}1,2,10;\ \ 1,3,9;\ \ 1,4,8;\ \ 1,5,7;\\2,3,8;\ \ 2,4,7;\ \ 2,5,6;\ \ 3,4,6.\end{array}$$
 Casey would know everything with a $3$ on the left. So $3,4,6$ is out. Tracy knows this, too. Of the seven others, the right number is $10$, $9$ or $6$ only once each. So $1,2,10$ and $1,3,9$ and $2,5,6$ are out. Left are $1,4,8$ and $1,5,7$ and $2,3,8$ and $2,4,7$. Stacy would know everything with a $5$ or a $3$. She does not. So the middle number is $4$, choice (C).`
@@ -901,7 +910,7 @@ For $m=6$ it works: the circle $0,1,2,3,4,3,2,1,2,3,2,1$ has the sum $24$. So $n
     },
     "ch-12u": {
       kind: "practice", slug: "2012-umd-hsmc-part-i-25", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Look at the game between the first and the second player. How did it end?`],
+      hints: [String.raw`How did the game between the first and the second player end?`],
       solution: String.raw`The first player has no draws, and the second one did not lose. So the second player beat the first one. So the first one has at most $3$ points, a whole number. With $2$ points the others would have at most $1.5+1+0.5+0$, and the sum would be too small, since $10$ games give $10$ points. So the first one has $3$ points and beat the last three.
 
 The second player has one win and no loss in the three other games, so at least $1+1.5=2.5$ points, and less than $3$. So it is $2.5$, with three draws. The last three players have $10-5.5=4.5$ points, all different and less than $2.5$. The fourth one never won and lost to the first, so this player has at most $1.5$. So the only possibility is $2+1.5+1$.
@@ -929,21 +938,21 @@ A pib occurs in three pairs, so it has three maas: $T_2$ is true. The maa of the
     },
     "ch-25a": {
       kind: "practice", slug: "2025-amc-8-21", answer: "A", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Look for four pods that are all connected with each other.`],
+      hints: [String.raw`Are there four pods that are all connected with each other?`],
       solution: String.raw`$A$, $B$, $C$ and $F$ are all connected with each other. Their grades differ by at least $2$. Among $1$ to $7$ only $1,3,5,7$ are possible. So $D$, $E$, $G$ have $2,4,6$.
 
 $C$ is also connected with $D$ and $E$, and $F$ with $E$ and $G$. The grades $3$ and $5$ each have two of the numbers $2,4,6$ as neighbors in size, so they would allow only one of these pods. So $C$ and $F$ have $1$ and $7$. $E$ is connected with both, so it is not $2$ or $6$. So $E$ has $4$. The sum is $1+7+4=12$, choice (A). It is possible with $C=1$, $F=7$, $G=2$, $D=6$, $A=5$, $B=3$.`
     },
     "ch-04": {
       kind: "practice", slug: "2004-amc-12b-22", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`What is the product analog of the center rule?`],
+      hints: [String.raw`Which entry plays the role that the center plays in an ordinary magic square?`],
       solution: String.raw`We multiply the four lines through the center. As with sums, we get $P^4=P^3\cdot e^3$, so $P=e^3$. The diagonal gives $50\cdot e\cdot2=P=e^3$. So $e=10$ and $P=1000$.
 
 The other diagonal gives $cg=100$. From the first row, $bc=20$, and from the first column, $dg=20$. So $c$ and $g$ both divide $20$ and have the product $100$: $g=5$, $10$ or $20$. Then $f=\frac{500}c$ and $h=\frac{500}g$ are integers as well. The sum is $35$, choice (C).`
     },
     "ch-97": {
       kind: "practice", slug: "1997-ahsme-16", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Look at an entry that is the only altered one in its row and also in its column.`],
+      hints: [String.raw`What happens to the sums through an entry that is the only altered one in its row and also in its column?`],
       solution: String.raw`Two lines without an altered entry have the same sum. So at most one of the six lines may be without one. Suppose that three entries are enough. They must meet at least five lines, so all three rows (and two columns) or all three columns (and two rows). Say it is all rows. Then each row has one altered entry. The two or three columns cannot have two entries each, so one column has only one. This entry is alone in its row and in its column. Then both sums change by the same amount and stay equal. That is a contradiction, and with fewer entries it is no better.
 
 Four are enough. We change the entries in the first column of the rows $1$ and $2$ and in the second column of the rows $1$ and $3$ by $a$, $b$, $c$, $d$. The rows change by $a+c$, $b$ and $d$, the columns by $a+b$, $c+d$ and $0$. With $a=1$, $b=2$, $c=5$, $d=4$ these are $6,2,4,3,9,0$, all different. So the answer is $4$, choice (D).`
@@ -959,7 +968,7 @@ $n=9$ works with short students at the places $3$ and $7$. So $9$, choice (D).`
     },
     "ch-17": {
       kind: "practice", slug: "2017-pascal-contest-25", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Compare the guesses $71794$ and $71744$. Then branch with the guess $51545$.`],
+      hints: [String.raw`What do the guesses $71794$ and $71744$ tell you together? Which guess is a good one to branch on?`],
       solution: String.raw`The guess $71794$ has no match and $71744$ has one. They differ only in the fourth digit. So the fourth digit is $4$. It gives one match in $51545$, $58342$ and $37348$. So each of these needs exactly one more. From $71794$ we also know that the second digit is not $1$, and that the first and the third one are not $7$.
 
 We branch with $51545$. The other match is the first, third or last $5$.
@@ -972,7 +981,7 @@ The sums are $6\cdot57\,041+2900=345\,146$, then $39\,542$, then $6\cdot20\,345+
     },
     "ch-22f": {
       kind: "practice", slug: "2022-fermat-contest-25", answer: "73", prompt: "Enter a number.",
-      hints: [String.raw`Work with remainders after division by $5$. If you know $a$ and $b$, what else do you know?`],
+      hints: [String.raw`Which remainders after division by $5$ do the entries have? If you know $a$ and $b$, what else do you know?`],
       solution: String.raw`We look at the remainders after division by $5$. The remainder $0$ belongs only to the entry $5$. Each other remainder belongs to two entries, for example $1$ and $6$.
 
 The center has the remainder $0$. So $h\equiv-a$, $g\equiv-b$, and from the rows and columns $c\equiv-(a+b)$, $f\equiv a+b$, $d\equiv-a-f\equiv-(2a+b)$ and $e\equiv2a+b$. The last row and the last column then fit, too. So $a$ and $b$ can be chosen freely among the $25$ pairs of remainders. The eight entries form four opposite pairs that belong to $a$, $b$, $a+b$ and $2a+b$.

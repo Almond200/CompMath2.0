@@ -42,7 +42,7 @@ For all numbers $a,b\ne0$ and all integers $m,n$:
 - $(ab)^n=a^nb^n$ and $\left(\frac ab\right)^n=\frac{a^n}{b^n}$.
 :::
 
-For positive exponents this is counting. Negative exponents are reciprocals of positive ones, so we count in the numerator and in the denominator. For example, $a^m\cdot a^{-q}$ is $\frac{a^m}{a^q}$. If $m\ge q$, all $q$ factors below cancel, and $m-q$ are left above. If $m<q$, then $q-m$ factors are left below, and this is again $a^{m-q}$. Two negative exponents give $\frac1{a^p}\cdot\frac1{a^q}=\frac1{a^{p+q}}$. A power of a power works in the same way: $(a^{-p})^n=\left(\frac1{a^p}\right)^n=\frac1{a^{pn}}$.
+__Proof.__ For positive exponents this is counting. Negative exponents are reciprocals of positive ones, so we count in the numerator and in the denominator. For example, $a^m\cdot a^{-q}$ is $\frac{a^m}{a^q}$. If $m\ge q$, all $q$ factors below cancel, and $m-q$ are left above. If $m<q$, then $q-m$ factors are left below, and this is again $a^{m-q}$. Two negative exponents give $\frac1{a^p}\cdot\frac1{a^q}=\frac1{a^{p+q}}$. A power of a power works in the same way: $(a^{-p})^n=\left(\frac1{a^p}\right)^n=\frac1{a^{pn}}$. $\square$
 
 Two warnings about notation. The exponent belongs only to what stands directly below it: $(-2)^4=16$, but $-2^4=-16$. And in a tower we begin at the top: $2^{3^2}$ means $2^{(3^2)}=2^9$, and not $(2^3)^2=2^6$.
 
@@ -65,9 +65,9 @@ Let $a$ and $b$ be positive.
 - If $a>1$, then for integers $m$ and $n$: $m<n$ exactly when $a^m<a^n$.
 :::
 
-Let $a<b$. Multiply by the positive number $a$ and also by $b$: $a^2<ab<b^2$. Repeat this, and $a^n<b^n$ follows for every $n$. Conversely let $a^n<b^n$. Then $a=b$ is impossible, and $b<a$ would give $b^n<a^n$ by the first part. So $a<b$.
+__Proof.__ Let $a<b$. Multiply by the positive number $a$ and also by $b$: $a^2<ab<b^2$. Repeat this, and $a^n<b^n$ follows for every $n$. Conversely let $a^n<b^n$. Then $a=b$ is impossible, and $b<a$ would give $b^n<a^n$ by the first part. So $a<b$.
 
-For the second line, $a^n=a^m\cdot a^{n-m}$. If $n>m$, the second factor is a product of numbers greater than $1$, so $a^n>a^m$. The converse follows as before.
+For the second line, $a^n=a^m\cdot a^{n-m}$. If $n>m$, the second factor is a product of numbers greater than $1$, so $a^n>a^m$. The converse follows as before. $\square$
 
 So there are two ways to compare large powers. Make the bases equal and compare the exponents. Or make the exponents equal and compare the bases: $2^{300}=8^{100}$ is less than $3^{200}=9^{100}$.
 
@@ -210,7 +210,7 @@ For $a\ge0$ and $b>0$ and every positive integer $n$:
 $$\sqrt[n]{ab}=\sqrt[n]a\cdot\sqrt[n]b,\qquad\sqrt[n]{\frac ab}=\frac{\sqrt[n]a}{\sqrt[n]b}.$$
 :::
 
-The right side of the first equation is not negative, and its $n$th power is $ab$. There is only one such number, and $\sqrt[n]{ab}$ is its name. The second equation is proved in the same way.
+__Proof.__ The right side of the first equation is not negative, and its $n$th power is $ab$. There is only one such number, and $\sqrt[n]{ab}$ is its name. The second equation is proved in the same way. $\square$
 
 {{fig:eight}}
 
@@ -374,7 +374,7 @@ For $a\ge b\ge0$:
 $$\begin{aligned}\sqrt{a+b+2\sqrt{ab}}&=\sqrt a+\sqrt b,\\\sqrt{a+b-2\sqrt{ab}}&=\sqrt a-\sqrt b.\end{aligned}$$
 :::
 
-Square the right sides to see it. Both right sides are not negative. For the second one we need $a\ge b$: the larger number comes first.
+__Proof.__ Square the right sides to see it. Both right sides are not negative. For the second one we need $a\ge b$: the larger number comes first. $\square$
 
 The factor $2$ must stand in front of the inner root. If it is not there, create it: $\sqrt{40}=2\sqrt{10}$. Most nested roots cannot be simplified like this. For $\sqrt{7+2\sqrt5}$ we would need two numbers with the sum $7$ and the product $5$, and these are not integers.
 
@@ -478,7 +478,9 @@ For every $n>0$:
 $$\frac1{2\sqrt{n+1}}<\sqrt{n+1}-\sqrt n<\frac1{2\sqrt n}.$$
 :::
 
-By the {{ref:thm-conj}} the middle is $\frac1{\sqrt{n+1}+\sqrt n}$. The denominator lies between $2\sqrt n$ and $2\sqrt{n+1}$. For positive numbers, a larger denominator means a smaller fraction. In {{ref:fig:tele}} you can see that the steps get shorter.
+__Proof.__ By the {{ref:thm-conj}} the middle is $\frac1{\sqrt{n+1}+\sqrt n}$. The denominator lies between $2\sqrt n$ and $2\sqrt{n+1}$. For positive numbers, a larger denominator means a smaller fraction. $\square$
+
+In {{ref:fig:tele}} you can see that the steps get shorter.
 
 ### Add the small partner
 
@@ -736,7 +738,15 @@ Squaring can also lead to a quadratic equation, as in $\sqrt{x+4}=x$. The next c
 
 ### Where this goes next
 
-The equation $x^2=2$ has the two solutions $\pm\sqrt2$. What about $x^2-2x=1$? Here no factoring with integers helps. The next chapter brings every quadratic equation into the form of a square, and then the roots of this chapter are all we need.`
+The equation $x^2=2$ has the two solutions $\pm\sqrt2$. What about $x^2-2x=1$? Here no factoring with integers helps. Chapter A1.5 brings every quadratic equation into the form of a square, and then the roots of this chapter are all we need.
+
+### Reference cards
+
+- [[exponent-laws]] The laws of powers, also for zero, negative and fractional exponents.
+- [[rationalizing]] Multiplying by the conjugate to remove a root or shrink a difference.
+- [[denesting-radicals]] A nested root that is the square of a sum of two roots.
+- [[sqrt-approximation]] How far a root lies above the nearest square.
+- [[transforming-equations]] Squaring an equation, and why its candidates must be checked.`
   },
   items: {
     "c-open": {
@@ -2027,7 +2037,7 @@ For other bases the absolute value is not $1$, and no other power is $1$. The su
     },
     "ch-06": {
       kind: "practice", slug: "2006-aime-i-5", answer: "936", prompt: "Enter a number.",
-      hints: [String.raw`Square $a\sqrt2+b\sqrt3+c\sqrt5$. Where does each root come from?`, String.raw`Do you need $a$, $b$ and $c$ one by one?`],
+      hints: [String.raw`Which products in the square of $a\sqrt2+b\sqrt3+c\sqrt5$ give $\sqrt6$, $\sqrt{10}$ and $\sqrt{15}$?`, String.raw`Do you need $a$, $b$ and $c$ one by one?`],
       solution: String.raw`The square of $a\sqrt2+b\sqrt3+c\sqrt5$ is
 $$2a^2+3b^2+5c^2+2ab\sqrt6+2ac\sqrt{10}+2bc\sqrt{15}.$$
 Compare it with the given number: $2ab=104$, $2ac=468$ and $2bc=144$. So $ab=52$, $ac=234$ and $bc=72$. The product of the three is
@@ -2047,7 +2057,7 @@ The second factor is $s(s+1)+10$. It is always positive, because $s^2+s+10=\left
     },
     "ch-18": {
       kind: "practice", slug: "2018-umd-hsmc-part-i-18", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Put $p=\sqrt{\frac1n}$ and $q=\sqrt{\frac1{n+1}}$. How can the last root be written with $p$ and $q$?`, String.raw`Now $a_n$ has four terms. Can you factor it?`],
+      hints: [String.raw`Let $p=\sqrt{\frac1n}$ and $q=\sqrt{\frac1{n+1}}$. How can the last root be written with $p$ and $q$?`, String.raw`Now $a_n$ has four terms. Can you factor it?`],
       solution: String.raw`Let $p=\frac1{\sqrt n}$ and $q=\frac1{\sqrt{n+1}}$. Then $\frac1n-\frac1{n+1}=\frac1{n(n+1)}=(pq)^2$. So
 $$a_n=1+p-q-pq=(1+p)(1-q).$$
 The product of all $a_n$ is therefore
@@ -2058,21 +2068,21 @@ choice (C).`
     },
     "ch-09": {
       kind: "practice", slug: "2009-lehigh-math-contest-34", answer: "336", prompt: "Enter a number.",
-      hints: [String.raw`Isolate $\sqrt x$ and square. What must $\sqrt{525y}$ be?`],
+      hints: [String.raw`If $\sqrt x=\sqrt{525}-\sqrt y$ and $x$ is an integer, what must be true of $\sqrt{525y}$?`],
       solution: String.raw`$\sqrt x=\sqrt{525}-\sqrt y$. Square: $x=525+y-2\sqrt{525y}$. So $\sqrt{525y}$ is rational, and then $525y=5^2\cdot21y$ is a square. The number $21y$ is a square only if $y=21k^2$ with an integer $k$.
 
 So $\sqrt y=k\sqrt{21}$, and $\sqrt x=5\sqrt{21}-k\sqrt{21}=(5-k)\sqrt{21}$. Since $x$ is positive, $k\le4$. The largest value is $y=21\cdot16=336$, with $x=21$.`
     },
     "ch-87": {
       kind: "practice", slug: "1987-aime-12", answer: "19", prompt: "Enter a number.",
-      hints: [String.raw`The smallest $m$ for a given $n$ is $n^3+1$. How far is its cube root from $n$?`],
+      hints: [String.raw`For a given $n$, which $m$ has the cube root closest above $n$?`],
       solution: String.raw`For a given $n$ the first integer whose cube root is greater than $n$ is $n^3+1$. So we need the smallest $n$ with $\sqrt[3]{n^3+1}<n+\frac1{1000}$. Cube both sides and subtract $n^3$:
 $$1<\frac{3n^2}{1000}+\frac{3n}{1000^2}+\frac1{1000^3}.$$
 The last two terms are tiny. For $n=18$ the right side is $0.972+0.000054+\cdots<1$. For $n=19$ the first term alone is $1.083$. The right side grows with $n$, so $n=19$.`
     },
     "ch-95": {
       kind: "practice", slug: "1995-aime-13", answer: "400", prompt: "Enter a number.",
-      hints: [String.raw`For which $n$ is $f(n)=k$? Write the condition without a root.`, String.raw`How many integers $n$ belong to one $k$?`],
+      hints: [String.raw`For which $n$ is $f(n)=k$? What does the condition say without a root?`, String.raw`How many integers $n$ belong to one $k$?`],
       solution: String.raw`$f(n)=k$ means $k-\frac12<\sqrt[4]n<k+\frac12$, that is $\left(k-\frac12\right)^4<n<\left(k+\frac12\right)^4$. The bounds are not integers. The difference of the bounds is
 $$\left(k+\tfrac12\right)^4-\left(k-\tfrac12\right)^4=4k^3+k.$$
 Both bounds have the same fractional part: $\left(k\pm\frac12\right)^4=k^4+\frac32k^2+\frac1{16}\pm\left(2k^3+\frac k2\right)$, and the difference is an integer. So exactly $4k^3+k$ integers belong to $k$.

@@ -245,7 +245,14 @@ C2.2 counts what is left when sets overlap, the problem behind every complement 
 
 ### Reference cards
 
-Short reference versions: [[organized-listing]], [[casework-method]], [[constructive-counting]], [[counting-shapes]], [[rectangles-in-grid]], [[digit-occurrences]], [[digit-count]] and [[complementary-counting]].`
+- [[organized-listing]] Listing in lexicographic order so that nothing is missed or repeated.
+- [[casework-method]] Splitting a count into disjoint cases.
+- [[constructive-counting]] Building each object step by step and multiplying the choices.
+- [[counting-shapes]] Counting the figures in a picture by a feature that fixes each one.
+- [[rectangles-in-grid]] A rectangle in a grid as a choice of two horizontal and two vertical lines.
+- [[digit-occurrences]] Counting a digit position by position.
+- [[digit-count]] How many digits a number, or a range of numbers, has.
+- [[complementary-counting]] Counting the cases that fail and subtracting.`
   },
   items: {
     "open-coins": {

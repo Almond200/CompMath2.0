@@ -283,11 +283,11 @@ The theorem gives a sufficient condition. The bound $2AB$ is reached only by spe
 
 ### Where this goes next
 
-Chapter N3.2 merges conditions on exponents, where the residue of $a^n$ depends on $n$ through a period and an onset. The merging and branching of this chapter return there, with the moduli now orders. The cross-product bound behind the recovery returns in N3.9, where a determinant bounds the denominators of the fractions in a window.
+Chapter N3.2 merges conditions on exponents, where the residue of $a^n$ depends on $n$ through a period and an onset. The merging and branching of this chapter return there, with the moduli now orders. The cross-product bound behind the recovery returns in Chapter N3.9, where a determinant bounds the denominators of the fractions in a window.
 
 ### Reference cards
 
-- [[crt]] The Chinese remainder theorem.
+- [[crt]] Combining congruences into one.
 - [[crt-solution-counting]] Counting solutions modulo a composite number.
 - [[modular-inverse]] Inverses modulo $m$ and when they exist.
 - [[euclidean-algorithm]] The gcd of two expressions by elimination.

@@ -278,7 +278,12 @@ Chapter G2.13 writes translations as added vectors and dilations as scaled ones,
 
 ### Reference cards
 
-Short reference versions: [[rotation-trick]], [[reflect-across-the-line]], [[reflection-composition]], [[composing-rotations]], [[homothety-monge]] and [[folded-paper]].`
+- [[rotation-trick]] Rotating part of a figure to join lengths that are far apart.
+- [[reflect-across-the-line]] Reflection for shortest paths and equal angles.
+- [[reflection-composition]] Two reflections as a translation or a rotation.
+- [[composing-rotations]] The composition of rotations about different centers.
+- [[homothety-monge]] Homotheties, centers of similarity and how they scale lengths and areas.
+- [[folded-paper]] A fold as a reflection across the crease.`
   },
   items: {
     "c-open": {

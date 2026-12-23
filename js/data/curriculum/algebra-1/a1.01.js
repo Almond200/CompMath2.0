@@ -307,7 +307,9 @@ $$\begin{aligned}6x^2+11x-10&=6x^2+15x-4x-10\\&=3x(2x+5)-2(2x+5)\\&=(3x-2)(2x+5)
 A product is $0$ exactly when at least one of its factors is $0$.
 :::
 
-If $ab=0$ and $a\ne0$, we can divide by $a$ and get $b=0$. That is the whole reason. For a sum there is no such rule: $a+b=0$ says only that the numbers are opposite.
+__Proof.__ If $ab=0$ and $a\ne0$, we can divide by $a$ and get $b=0$. That is the whole reason. $\square$
+
+For a sum there is no such rule: $a+b=0$ says only that the numbers are opposite.
 
 Integers give a second use. If $m$ and $n$ are positive integers with $mn=35$, there are only four pairs. An equation between sums has no such short list.
 
@@ -450,7 +452,7 @@ For all numbers $a$ and $b$,
 $$\begin{aligned}a^2+b^2&=(a+b)^2-2ab\\&=(a-b)^2+2ab,\\(a+b)^2-(a-b)^2&=4ab,\\a^3+b^3&=(a+b)^3-3ab(a+b),\\a^3-b^3&=(a-b)^3+3ab(a-b).\end{aligned}$$
 :::
 
-The first two statements come from the square identities. {{ref:fig:four}} shows the second: four rectangles $ab$ around a small square $(a-b)^2$ fill the square $(a+b)^2$. The statements about cubes are the cube of a sum and of a difference, solved for the cubes.
+__Proof.__ The first two statements come from the square identities. {{ref:fig:four}} shows the second: four rectangles $ab$ around a small square $(a-b)^2$ fill the square $(a+b)^2$. The statements about cubes are the cube of a sum and of a difference, solved for the cubes. $\square$
 
 {{fig:four}}
 
@@ -527,7 +529,15 @@ Before you calculate, compare what is given with what is asked.
 
 ### Where this goes next
 
-So far we rewrote expressions without changing their value. The next chapter asks a new question: for which numbers do two expressions have the same value? Then an equation becomes a description of an unknown number, and words can be turned into equations.`
+So far we rewrote expressions without changing their value. Chapter A1.2 asks a new question: for which numbers do two expressions have the same value? Then an equation becomes a description of an unknown number, and words can be turned into equations.
+
+### Reference cards
+
+- [[difference-of-squares]] Factoring a difference of two squares, and a sum or difference of two cubes.
+- [[square-of-sum]] The square of a sum of three terms, with each product counted twice.
+- [[two-variable-identities]] How the sum, the product and the sum of the squares of two numbers fix each other.
+- [[symmetric-polynomial-strategies]] Writing an expression that does not change under exchange with the sum and the product.
+- [[substitute-repeated-block]] One letter for a number or block that appears several times.`
   },
   items: {
     "c-open": {
@@ -685,7 +695,7 @@ The value is $\frac{63}{64}-1=-\frac1{64}$, choice (A).`
     },
     "p-095": {
       kind: "practice", slug: "2009-amc-10a-5", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Try the squares of $11$, $111$ and $1111$. Why does the pattern appear?`],
+      hints: [String.raw`What are the squares of $11$, $111$ and $1111$, and why does a pattern appear?`],
       solution: String.raw`Small cases: $11^2=121$ and $111^2=12321$. To multiply by $111{,}111{,}111$ we add nine copies of it, each shifted by one place. The columns then contain $1,2,\ldots,8,9,8,\ldots,2,1$ ones. No column has a sum over $9$, so nothing is carried, and these are the digits.
 
 For the digit sum we do not even need the digits: nine copies of nine ones give $81$, choice (E).`
@@ -925,14 +935,14 @@ This is a trick for mental arithmetic: $43\cdot47=100\cdot4\cdot5+3\cdot7=2021$.
     },
     "p-21s": {
       kind: "practice", slug: "2021-spring-amc-10a-10", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`What factor could you put in front so that the first product becomes a difference of squares?`],
+      hints: [String.raw`Which factor equal to $1$ could stand in front, and what would it do to the first product?`],
       solution: String.raw`Since $3-2=1$, we may multiply by it without a change. Then the difference of squares works again and again:
 $$\begin{aligned}(3-2)(3+2)&=3^2-2^2,\\(3^2-2^2)(3^2+2^2)&=3^4-2^4,\end{aligned}$$
 and so on. The last step uses $3^{64}+2^{64}$ and gives $3^{128}-2^{128}$, choice (C).`
     },
     "p-duke": {
       kind: "practice", slug: "2019-duke-math-meet-individual-1", answer: "64000000", prompt: "Enter a number.",
-      hints: [String.raw`Compare the coefficients $1,-6,12,-8$ with the cube of a difference. What must $b$ be?`],
+      hints: [String.raw`Where have you seen the coefficients $1,-6,12,-8$ before?`],
       solution: String.raw`In $(a-b)^3=a^3-3a^2b+3ab^2-b^3$ take $a=818$ and $b=2\cdot209$. Then $3a^2b=6\cdot818^2\cdot209$, $3ab^2=12\cdot818\cdot209^2$ and $b^3=8\cdot209^3$. So
 $$N=(818-418)^3=400^3=64000000.$$`
     },
@@ -1207,7 +1217,7 @@ choice (B).`
     },
     "p-5540": {
       kind: "practice", slug: "1955-ahsme-40", answer: "A", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`When are two fractions equal? Multiply by both denominators and look at what remains.`],
+      hints: [String.raw`When are two fractions equal, and what is left of that condition here?`],
       solution: String.raw`The fractions are equal when $(ax+b)d=(cx+d)b$. The products $bd$ cancel, and $x(ad-bc)=0$ remains. So they are equal when $x=0$ or $ad=bc$, and unequal in all other cases.
 
 In (A) we have $x\ne0$ and $ad-bc=d-b\ne0$, so the fractions are unequal. In (B), (C) and (E) we have $ad=bc$, and in (D) $x=0$. The answer is (A).`
@@ -1312,7 +1322,7 @@ choice (E).`
     },
     "p-20f22": {
       kind: "practice", slug: "2020-fermat-contest-22", answer: "A", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Write both equations with only $(x+y)^2$ and $xy$.`],
+      hints: [String.raw`Which two quantities would let you write both equations in one form?`],
       solution: String.raw`Let $s=(x+y)^2$ and $p=xy$. Then $x^2+y^2=s-2p$, and the equations become
 $$s+p=909,\qquad3s-5p=1287.$$
 Five times the first plus the second gives $8s=5832$, so $s=729$. So $x+y$ is $27$ or $-27$, and $27$ is choice (A).`
@@ -1361,7 +1371,7 @@ Dividing by $ab$ leaves $3(a-b)=48$.`
     },
     "r-21w": {
       kind: "practice", slug: "2021-fall-amc-10b-12", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Can you write the left side with the squares $(x-y)^2$, $(y-z)^2$ and $(z-x)^2$?`],
+      hints: [String.raw`What does twice the left side look like?`],
       solution: String.raw`The left side is $x^2+y^2+z^2-xy-yz-zx$. Twice this is
 $$(x-y)^2+(y-z)^2+(z-x)^2,$$
 as expanding shows. So the equation says that the three squares have the sum $2$. For integers this means that two squares are $1$ and one is $0$: two of the numbers are equal, and the third differs from them by $1$.
@@ -1377,7 +1387,7 @@ So $3xyz=84-72=12$ and $xyz=4$, choice (D).`
     },
     "r-64": {
       kind: "practice", slug: "1964-ahsme-32", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`After cross multiplication bring everything to one side. Which terms contain $a$ and which contain $c$?`],
+      hints: [String.raw`Once the fractions are cleared, which terms contain $a$ and which contain $c$?`],
       solution: String.raw`Cross multiplication gives $(a+b)(a+d)=(b+c)(c+d)$. Expand and cancel $bd$:
 $$a^2+ab+ad=c^2+bc+cd.$$
 Everything on one side: $a^2-c^2+(a-c)(b+d)=0$. The factor $a-c$ is common:
@@ -1402,7 +1412,7 @@ On both sides $c^2$ cancels, and $1024-64c=80$. So $c=\frac{944}{64}=\frac{59}4$
     },
     "r-75": {
       kind: "practice", slug: "1975-ahsme-12", answer: "B", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Divide the equation for the cubes by $a-b=x$. Is this allowed?`],
+      hints: [String.raw`What does $a^3-b^3$ have in common with $a-b$, and may you divide by $x$?`],
       solution: String.raw`Since $a\ne b$, $x$ is not $0$, and we may divide $a^3-b^3=19x^3$ by $a-b=x$:
 $$a^2+ab+b^2=19x^2.$$
 Also $a^2-2ab+b^2=x^2$. The difference is $3ab=18x^2$, so $ab=6x^2$. Now put $b=a-x$:
@@ -1454,7 +1464,7 @@ $$a^3+b^3=s^3-3s\cdot s=125-75=50.$$`
     },
     "ch-17": {
       kind: "practice", slug: "2017-chmmc-individual-12", answer: "11", prompt: "Enter a number.",
-      hints: [String.raw`Compare the fractions with the denominator $a+b$ in the two equations. What is their sum?`, String.raw`You now know $a+b+c$. Can you use it to replace $c$ in $\dfrac{bc}{a+b}$?`],
+      hints: [String.raw`What do the two fractions with the denominator $a+b$ give together?`, String.raw`You now know $a+b+c$. Can you use it to replace $c$ in $\dfrac{bc}{a+b}$?`],
       solution: String.raw`Add the two equations. The fractions with the denominator $a+b$ give $\frac{ac+bc}{a+b}=c$, and the others give $a$ and $b$ in the same way. So $a+b+c=-9+10=1$.
 
 Now $c=1-(a+b)$, and in the second equation
@@ -1473,7 +1483,7 @@ $$x^2+y^2=16^2-2\cdot55=146.$$`
     },
     "ch-15": {
       kind: "practice", slug: "2015-aime-i-1", answer: "722", prompt: "Enter a number.",
-      hints: [String.raw`Write the two expressions below each other. Which products share a factor?`],
+      hints: [String.raw`Which products in $A$ and in $B$ share a factor?`],
       solution: String.raw`Compare a product of $B$ with the product of $A$ that shares its first factor:
 $$2\cdot3-1\cdot2=2\cdot2,\qquad4\cdot5-3\cdot4=4\cdot2,$$
 and in general $n(n+1)-(n-1)n=2n$. The last pair is $38\cdot39-37\cdot38=2\cdot38$. The numbers that are left are $1$ in $B$ and $39$ in $A$. So

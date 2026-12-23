@@ -40,7 +40,7 @@ Two triangles are similar if any one of these holds.
 - __SSS similarity__: all three pairs of sides have the same ratio.
 :::
 
-Each one follows from a congruence criterion. Suppose $\angle A=\angle D$ and $\angle B=\angle E$. Make a copy of $ABC$ with the scale factor $k=\frac{DE}{AB}$. The copy has a side as long as $DE$ and the angles of $ABC$ at its ends. By ASA the copy is congruent to $DEF$. So $DEF$ is a scaled copy of $ABC$. For the other two criteria, make the same copy and finish with SAS or SSS.
+__Proof.__ Each one follows from a congruence criterion. Suppose $\angle A=\angle D$ and $\angle B=\angle E$. Make a copy of $ABC$ with the scale factor $k=\frac{DE}{AB}$. The copy has a side as long as $DE$ and the angles of $ABC$ at its ends. By ASA the copy is congruent to $DEF$. So $DEF$ is a scaled copy of $ABC$. For the other two criteria, make the same copy and finish with SAS or SSS. $\square$
 
 In a problem, similarity takes three steps.
 
@@ -82,7 +82,7 @@ Let $D$ be on side $AB$ and $E$ on side $AC$ of triangle $ABC$.
 
 {{fig:par}}
 
-In {{ref:fig:par}}, $\angle ADE=\angle B$ and $\angle AED=\angle C$ are corresponding angles, which proves the similarity. For the last ratio, turn $\frac{AD}{AB}=\frac{AE}{AC}$ over and subtract $1$ from both sides: $\frac{AB}{AD}-1=\frac{AB-AD}{AD}=\frac{DB}{AD}$, and in the same way on the other side. For the second statement, the triangles $ADE$ and $ABC$ share $\angle A$, and the sides along it have the same ratio, so they are similar by SAS. Then $\angle ADE=\angle B$, and equal corresponding angles make the lines parallel.
+__Proof.__ In {{ref:fig:par}}, $\angle ADE=\angle B$ and $\angle AED=\angle C$ are corresponding angles, which proves the similarity. For the last ratio, turn $\frac{AD}{AB}=\frac{AE}{AC}$ over and subtract $1$ from both sides: $\frac{AB}{AD}-1=\frac{AB-AD}{AD}=\frac{DB}{AD}$, and in the same way on the other side. For the second statement, the triangles $ADE$ and $ABC$ share $\angle A$, and the sides along it have the same ratio, so they are similar by SAS. Then $\angle ADE=\angle B$, and equal corresponding angles make the lines parallel. $\square$
 
 Be careful with $DE$. The ratio $\frac{AD}{DB}$ compares the two pieces of a side, and it equals $\frac{AE}{EC}$, but it is __not__ equal to $\frac{DE}{BC}$. The segments $DE$ and $BC$ are sides of the small and the whole triangle, so their ratio is $\frac{AD}{AB}$.
 
@@ -177,14 +177,14 @@ $$\frac{BD}{DC}=\frac{AB}{AC}.$$
 In the other direction, if $D$ is on side $BC$ with this ratio, then $AD$ is the bisector.
 :::
 
-The four lengths are not in similar triangles: $ABD$ and $ACD$ share only one equal angle for sure. So we make a similar triangle. Draw through $C$ the line parallel to $AB$, and extend $AD$ until it meets that line at $E$.
+__Proof.__ The four lengths are not in similar triangles: $ABD$ and $ACD$ share only one equal angle for sure. So we make a similar triangle. Draw through $C$ the line parallel to $AB$, and extend $AD$ until it meets that line at $E$.
 
 {{fig:bis}}
 
 In {{ref:fig:bis}}, $\angle E=\angle BAD$ by the parallel lines, and $\angle BAD=\angle DAC$ is given. So triangle $ACE$ has two equal angles, and $CE=AC$. The crossing lines at $D$ give $\triangle DAB\sim\triangle DEC$, so
 $$\frac{BD}{DC}=\frac{AB}{EC}=\frac{AB}{AC}.$$
 
-For the other direction, only one point of segment $BC$ cuts it in a given ratio. The bisector passes through that point, so if $D$ is that point, $AD$ is the bisector.
+For the other direction, only one point of segment $BC$ cuts it in a given ratio. The bisector passes through that point, so if $D$ is that point, $AD$ is the bisector. $\square$
 
 To use the theorem, let the two pieces be $t\cdot AB$ and $t\cdot AC$, and let their sum decide $t$.
 
@@ -255,7 +255,16 @@ Two equal angles make two triangles similar, and so do proportional sides with a
 
 ### Where this goes next
 
-Some similar triangles carry exact lengths. Cut a right triangle along its altitude and the two pieces are similar to each other and to the whole. The next chapter turns that into the Pythagorean theorem and everything that follows from it.`
+Some similar triangles carry exact lengths. Cut a right triangle along its altitude and the two pieces are similar to each other and to the whole. Chapter G1.4 proves the Pythagorean theorem, and Section G1.4.3 turns these three similar triangles into the length relations of a right triangle and a second proof of the theorem.
+
+### Reference cards
+
+- [[triangle-similarity]] AA, SAS and SSS similarity, with the vertices in matching order.
+- [[intercept-theorem]] A line parallel to a side cuts the other two sides in equal ratios, and equal ratios give a parallel.
+- [[midsegment-theorem]] The segment joining two midpoints is parallel to the third side and half as long.
+- [[similar-figures-ratios]] Matching lengths scale by $k$ and areas by $k^2$.
+- [[angle-bisector-theorem]] The bisector cuts the opposite side in the ratio of the other two sides.
+- [[parallel-line-similarity]] Drawing a parallel line to make the similar triangles that a figure lacks.`
   },
   items: {
     "c-open": {
@@ -723,7 +732,7 @@ So $\frac x{AB}+\frac x{AC}=1$. Divide by $x$.`
     },
     "ch-ahsme75": {
       kind: "practice", slug: "1975-ahsme-26", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Translate the circles into equal lengths. In which ratio do $M$ and $N$ cut the sides?`],
+      hints: [String.raw`Which lengths do the two circles make equal? In which ratio do $M$ and $N$ cut the sides?`],
       solution: String.raw`The circles say that $BM=BD$ and $CN=CD$ ({{ref:fig:ahsme75}}).
 
 {{fig:ahsme75}}
@@ -743,7 +752,7 @@ The two small triangles are similar, since both have angles equal to those of th
     },
     "ch-amc01": {
       kind: "practice", slug: "2001-amc-12-22", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`In what ratios do $H$ and $J$ cut the diagonal $AC$?`, String.raw`Triangles $EHJ$ and $EAC$ have the same height from $E$.`],
+      hints: [String.raw`In what ratios do $H$ and $J$ cut the diagonal $AC$?`, String.raw`Which triangle with vertex $E$ has its base on the whole diagonal $AC$?`],
       solution: String.raw`Let $AB=6$ units. Then $AF=2$, $AG=4$ and $EC=3$. Since $AB\parallel EC$:
 
 - triangles $HAF$ and $HCE$ give $\frac{AH}{HC}=\frac23$, so $AH=\frac25AC$;
@@ -775,7 +784,7 @@ choice (C).`
     },
     "ch-amc09": {
       kind: "practice", slug: "2009-amc-12b-16", answer: "B", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`$46$ is twice $23$. Which triangle would have $46^\circ$ as an exterior angle?`, String.raw`Extend the sides $BA$ and $CD$ until they meet.`],
+      hints: [String.raw`$46$ is twice $23$. Which triangle would have $46^\circ$ as an exterior angle?`, String.raw`What triangle do the lines $BA$ and $CD$ make with $BD$?`],
       solution: String.raw`Extend $BA$ and $CD$ to meet at $E$ ({{ref:fig:amc09b}}). They do meet above $AD$, since $AD<BC$.
 
 {{fig:amc09b}}
@@ -786,7 +795,7 @@ $AD\parallel BC$ gives $\triangle EDA\sim\triangle ECB$, so $\frac{EC}{ED}=\frac
     },
     "ch-amc18": {
       kind: "practice", slug: "2018-amc-12b-12", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Express $BD$ by $AC$. What still has to be true for the triangle to exist?`],
+      hints: [String.raw`What is $BD$ in terms of $AC$, and what still has to be true for the triangle to exist?`],
       solution: String.raw`Let $AC=x$ ({{ref:fig:amc18}}).
 
 {{fig:amc18}}

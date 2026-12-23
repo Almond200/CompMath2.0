@@ -255,7 +255,11 @@ Chapter C2.7 counts paths and distributions with global restrictions by formulas
 
 ### Reference cards
 
-Short reference versions: [[walk-counting-dp]], [[restricted-sequences]], [[transfer-matrix-method]], [[tiling-a-board]] and [[recursive-counting]].`
+- [[walk-counting-dp]] Counting walks on a state graph one step at a time.
+- [[restricted-sequences]] Strings with a forbidden pattern counted by what they end with.
+- [[transfer-matrix-method]] The table of transitions, whose powers count walks.
+- [[tiling-a-board]] Tilings counted by the profile of the edge.
+- [[recursive-counting]] A recurrence read from the state graph.`
   },
   items: {
     "open-uu": {
@@ -801,6 +805,7 @@ __Avoiding $HHT$.__ Reverse a string and swap $H$ with $T$. This is a bijection 
     },
     "ch-hmmt15": {
       kind: "practice", slug: "2015-hmmt-february-combinatorics-6",
+      hints: [String.raw`The condition compares $f(y)$ with $f(y+2)$. Which residues modulo $22$ does it ever link?`],
       answer: "39601", prompt: "Enter the number of functions.",
       solution: String.raw`__Split the problem.__ A function with period $22$ is a coloring of the residues $0,1,\dots,21$, and the condition compares $y$ with $y+2$. So the even residues $0,2,\dots,20$ form a ring of $11$ (each joined to the next by $+2$, and $20$ to $0$), the odd residues form another, and the rule is "no two adjacent greens" on each ring separately.
 
@@ -810,6 +815,7 @@ The answer is $199^2=39601$.`
     },
     "ch-aime25": {
       kind: "practice", slug: "2025-aime-ii-10",
+      hints: [String.raw`What does the condition say about runs of chosen chairs?`],
       answer: "907", prompt: "Enter the remainder.",
       solution: String.raw`__The condition.__ No person sits next to two others exactly when no three consecutive chairs are chosen. So $N$ counts $8$-element subsets of $16$ chairs in a row with no three consecutive chairs.
 
@@ -820,6 +826,7 @@ The remainder is $907$.`
     },
     "ch-aime02": {
       kind: "practice", slug: "2002-aime-ii-12",
+      hints: [String.raw`After $n$ shots, how many makes does the condition allow?`],
       answer: "660", prompt: "Enter the integer answer.",
       solution: String.raw`__Count the sequences.__ Each sequence of $10$ shots with $4$ makes has probability $0.4^4\,0.6^6$, so we need the number of make/miss sequences with $4$ makes in $10$ shots and at most $0.4n$ makes after each $n\le9$. The state is the number of makes; the region allows $0$ makes for $n\le2$, at most $1$ for $n\le4$, at most $2$ for $n\le7$ and at most $3$ for $n\le9$. Counting sequences by the number $m$ of makes:
 

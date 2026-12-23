@@ -66,7 +66,7 @@ Let $P(n)$ be a statement about each integer $n\ge n_0$. Suppose that
 Then $P(n)$ is true for every integer $n\ge n_0$.
 :::
 
-Suppose not. Among the integers $n\ge n_0$ for which $P(n)$ is false, take the smallest. It is not $n_0$, by the base case, so $n-1\ge n_0$ and $P(n-1)$ is true because $n$ was the smallest failure. The induction step then makes $P(n)$ true, a contradiction.
+__Proof.__ Suppose not. Among the integers $n\ge n_0$ for which $P(n)$ is false, take the smallest. It is not $n_0$, by the base case, so $n-1\ge n_0$ and $P(n-1)$ is true because $n$ was the smallest failure. The induction step then makes $P(n)$ true, a contradiction. $\square$
 
 For the odd numbers, $P(n)$ is the statement $1+3+\dots+(2n-1)=n^2$. The base case is $1=1^2$. For the step, assume $P(n)$; this assumption is the __induction hypothesis__. Adding the next odd number, $1+3+\dots+(2n-1)+(2n+1)=n^2+2n+1=(n+1)^2$, which is $P(n+1)$. The step assumes the statement for one $n$ and proves it for the next; it never assumes the statement for every $n$.
 
@@ -92,7 +92,7 @@ Sometimes the case $n$ needs not the case $n-1$ but an earlier one, such as the 
 Let $P(n)$ be a statement about each integer $n\ge n_0$. Suppose that $P(n_0)$ is true and that, for every $n>n_0$, if $P(n_0),P(n_0+1),\dots,P(n-1)$ are all true then $P(n)$ is true. Then $P(n)$ is true for every integer $n\ge n_0$.
 :::
 
-The proof is the same as before: at the smallest $n$ for which $P(n)$ fails, all the earlier cases are true, and so $P(n)$ is true after all.
+__Proof.__ As for {{ref:thm-induction}}: at the smallest $n$ for which $P(n)$ fails, all the earlier cases are true, and so $P(n)$ is true after all. $\square$
 
 Here is the standard example. __Every integer $n\ge2$ is a product of primes.__ If $n$ is prime, it is a product of one prime. Otherwise $n=ab$ with $2\le a,b<n$. By the induction hypothesis $a$ and $b$ are products of primes, so $n$ is too. Ordinary induction would be no help here, since knowing about $n-1$ says nothing about $n$.
 
@@ -131,7 +131,7 @@ If instead $u$ returns to $x$ after three steps, a cycle of the kind met in A2.8
 If $f(x+y)=f(x)+f(y)$ for all rational $x$ and $y$, then $f(x)=cx$ for every rational $x$, where $c=f(1)$.
 :::
 
-With $x=y=0$, $f(0)=2f(0)$, so $f(0)=0$. With $y=1$, $f(n+1)=f(n)+c$, so $f(n)=nc$ for every positive integer $n$ by induction. With $y=-x$, $f(-x)=-f(x)$, which covers the negative integers. Finally let $q>0$. Adding $q$ copies of $\frac pq$ and using the equation $q-1$ times (an induction again), $q\,f\left(\frac pq\right)=f(p)=pc$, so $f\left(\frac pq\right)=c\cdot\frac pq$. Conversely, $f(x)=cx$ satisfies the equation.
+__Proof.__ With $x=y=0$, $f(0)=2f(0)$, so $f(0)=0$. With $y=1$, $f(n+1)=f(n)+c$, so $f(n)=nc$ for every positive integer $n$ by induction. With $y=-x$, $f(-x)=-f(x)$, which covers the negative integers. Finally let $q>0$. Adding $q$ copies of $\frac pq$ and using the equation $q-1$ times (an induction again), $q\,f\left(\frac pq\right)=f(p)=pc$, so $f\left(\frac pq\right)=c\cdot\frac pq$. Conversely, $f(x)=cx$ satisfies the equation. $\square$
 
 Two variants appear as often as the equation itself. If the equation has an extra term, subtract a known solution: $\frac{x^2}2$ satisfies $f(x+y)=f(x)+f(y)+xy$, so $g(x)=f(x)-\frac{x^2}2$ satisfies Cauchy's equation. And $f(xy)=f(x)+f(y)$ for positive $x$ and $y$ is the rule of a logarithm (A2.3); on the positive rationals it determines $f$ from its values at the primes.
 
@@ -208,7 +208,7 @@ A chain of inequalities that starts and ends at the same quantity works the same
 If $f\bigl(f(x)\bigr)=g(x)$ for every $x$, then $f\bigl(g(x)\bigr)=g\bigl(f(x)\bigr)$ for every $x$.
 :::
 
-Both sides equal $f\bigl(f(f(x))\bigr)$: grouped as $f\bigl((f\circ f)(x)\bigr)$ it is $f\bigl(g(x)\bigr)$, and grouped as $(f\circ f)\bigl(f(x)\bigr)$ it is $g\bigl(f(x)\bigr)$ (associativity, A2.8.2).
+__Proof.__ Both sides equal $f\bigl(f(f(x))\bigr)$: grouped as $f\bigl((f\circ f)(x)\bigr)$ it is $f\bigl(g(x)\bigr)$, and grouped as $(f\circ f)\bigl(f(x)\bigr)$ it is $g\bigl(f(x)\bigr)$ (associativity, A2.8.2). $\square$
 
 Two consequences are used constantly. If $g(a)=a$, then $g\bigl(f(a)\bigr)=f\bigl(g(a)\bigr)=f(a)$: __$f$ sends the fixed points of $g$ to fixed points of $g$__. And if $g$ is one-to-one, so is $f$, since $f(a)=f(b)$ gives $g(a)=g(b)$ (the argument of the last Review Problem of A2.8).
 
@@ -322,7 +322,11 @@ Chapter A2.10 studies sequences defined by recurrences, and replaces the guessin
 
 ### Reference cards
 
-Short reference versions: [[induction]], [[strong-induction]], [[functional-substitution]], [[cauchy-functional-equations]] and [[defined-operation]].`
+- [[induction]] A base case and a step prove a statement for every integer from the base on.
+- [[strong-induction]] Induction whose step may use every earlier case.
+- [[functional-substitution]] Choosing inputs, and solving the systems that the substitutions produce.
+- [[cauchy-functional-equations]] The equation $f(x+y)=f(x)+f(y)$ and its relatives.
+- [[defined-operation]] A newly defined operation, tested property by property.`
   },
   items: {
     "open-two": {

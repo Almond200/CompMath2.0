@@ -37,7 +37,7 @@ Let $XY$ be a chord of a circle of radius $R$, and let $P$ be a point of the cir
 $$R\sin\angle XPY=R'\sin\angle XQY.$$
 :::
 
-The first statement is the law of sines in triangle $XPY$, whose circumcircle is the given circle (G2.7.2). The second says that both circles give the same length $XY$.
+__Proof.__ The first statement is the law of sines in triangle $XPY$, whose circumcircle is the given circle (G2.7.2). The second says that both circles give the same length $XY$. $\square$
 
 The sine forgets which arc $P$ is on. Points of the major arc see $XY$ at some angle $\alpha$, and points of the minor arc see it at $180^\circ-\alpha$, with the same sine. Whenever we find an angle from its sine, both values must be tested against the rest of the data.
 
@@ -107,7 +107,7 @@ $$\sin A=\frac{2t}{1+t^2},\qquad\cos A=\frac{1-t^2}{1+t^2}.$$
 Each $t>0$ comes from exactly one angle $A$ with $0^\circ<A<180^\circ$.
 :::
 
-With $h=\tfrac A2$, $\sin A=2\sin h\cos h$ and $\cos A=\cos^2h-\sin^2h$ (A2.17.1). Divide each by $1=\cos^2h+\sin^2h$, then divide the top and bottom by $\cos^2h$, which is positive because $0^\circ<h<90^\circ$. That gives the two formulas. As $h$ runs over $(0^\circ,90^\circ)$, $\tan h$ increases through every positive value exactly once.
+__Proof.__ With $h=\tfrac A2$, $\sin A=2\sin h\cos h$ and $\cos A=\cos^2h-\sin^2h$ (A2.17.1). Divide each by $1=\cos^2h+\sin^2h$, then divide the top and bottom by $\cos^2h$, which is positive because $0^\circ<h<90^\circ$. That gives the two formulas. As $h$ runs over $(0^\circ,90^\circ)$, $\tan h$ increases through every positive value exactly once. $\square$
 
 After the substitution, $p\cos A+q\sin A=r$ becomes
 $$(r+p)t^2-2qt+(r-p)=0.$$
@@ -142,9 +142,9 @@ $$\frac{BD}{DC}=\frac{AB\,\sin\angle(AB,AD)}{AC\,\sin\angle(AD,AC)},$$
 where the turns are measured between the rays from $A$ through the named points.
 :::
 
-Write $D=B+k(C-B)$ and $w=\det(B-A,C-A)$, which is not $0$ because $A$ is off the line. Then
+__Proof.__ Write $D=B+k(C-B)$ and $w=\det(B-A,C-A)$, which is not $0$ because $A$ is off the line. Then
 $$\begin{aligned}\det(B-A,D-A)&=\det\big(B-A,\,k(C-B)\big)\\&=kw,\\ \det(D-A,C-A)&=w+k\det(C-B,C-A)\\&=(1-k)w.\end{aligned}$$
-The ratio of the two determinants is $k/(1-k)=BD/DC$. Writing each determinant as $|u||v|\sin\angle(u,v)$ and canceling $AD$ gives the formula.
+The ratio of the two determinants is $k/(1-k)=BD/DC$. Writing each determinant as $|u||v|\sin\angle(u,v)$ and canceling $AD$ gives the formula. $\square$
 
 {{item:e-ratio}}
 
@@ -162,12 +162,12 @@ $$\prod\frac{\sin\angle(AB,AD)}{\sin\angle(AD,AC)}=1,$$
 taken over the three vertices in the cyclic order $A\to B\to C\to A$.
 :::
 
-Suppose the lines meet at a point $P$ off the side lines. Then $D$ lies on line $AP$, and the ratio lemma at $A$ with the ray toward $P$ in place of the ray toward $D$ reads $BD/DC=\det(B-A,P-A)/\det(P-A,C-A)$. The same holds at $B$ and $C$. In the product, each determinant of the form $\det(X-Y,P-Y)$ is twice the signed area of triangle $YXP$, and the three numerators and three denominators are the signed areas of $PAB$, $PBC$, $PCA$ in some order, so the product is $1$.
+__Proof.__ Suppose the lines meet at a point $P$ off the side lines. Then $D$ lies on line $AP$, and the ratio lemma at $A$ with the ray toward $P$ in place of the ray toward $D$ reads $BD/DC=\det(B-A,P-A)/\det(P-A,C-A)$. The same holds at $B$ and $C$. In the product, each determinant of the form $\det(X-Y,P-Y)$ is twice the signed area of triangle $YXP$, and the three numerators and three denominators are the signed areas of $PAB$, $PBC$, $PCA$ in some order, so the product is $1$.
 
 Suppose instead that all three lines are parallel to a vector $w$. The ratio lemma with $w$ for the ray $AD$ gives $BD/DC=\det(B-A,w)/\det(w,C-A)$. Put $\alpha=\det(A,w)$, $\beta=\det(B,w)$, $\gamma=\det(C,w)$. Then $\det(B-A,w)=\beta-\alpha$ and $\det(w,C-A)=\alpha-\gamma$, and the product is
 $$\frac{\beta-\alpha}{\alpha-\gamma}\cdot\frac{\gamma-\beta}{\beta-\alpha}\cdot\frac{\alpha-\gamma}{\gamma-\beta}=1.$$
 
-For the converse, let the product be $1$. If $AD$ and $BE$ meet at a point $P$, the line $CP$ meets line $AB$ at a point $F'$ with the product equal to $1$ as well, so $AF'/F'B=AF/FB$, and since the signed ratio decides the point, $F'=F$. If $AD$ and $BE$ are parallel, the line through $C$ parallel to them works the same way. The sine form follows from the ratio lemma, because the factors $AB/AC$, $BC/BA$, $CA/CB$ multiply to $1$.
+For the converse, let the product be $1$. If $AD$ and $BE$ meet at a point $P$, the line $CP$ meets line $AB$ at a point $F'$ with the product equal to $1$ as well, so $AF'/F'B=AF/FB$, and since the signed ratio decides the point, $F'=F$. If $AD$ and $BE$ are parallel, the line through $C$ parallel to them works the same way. The sine form follows from the ratio lemma, because the factors $AB/AC$, $BC/BA$, $CA/CB$ multiply to $1$. $\square$
 
 {{item:e-parallel}}
 
@@ -180,9 +180,9 @@ Let $D$, $E$, $F$ lie on lines $BC$, $CA$, $AB$, none at a vertex. They are coll
 $$\frac{BD}{DC}\cdot\frac{CE}{EA}\cdot\frac{AF}{FB}=-1.$$
 :::
 
-Suppose $D$, $E$, $F$ lie on a line $\ell$ with direction $v$, and put $f(X)=\det(X-D,v)$, which is zero exactly on $\ell$ and is not zero at $A$, $B$, $C$. On line $BC$, $f$ changes linearly, so from $f(D)=0$ with $D=B+k(C-B)$ we get $k=f(B)/(f(B)-f(C))$ and $BD/DC=-f(B)/f(C)$. The same holds on the other two sides, and the product is
+__Proof.__ Suppose $D$, $E$, $F$ lie on a line $\ell$ with direction $v$, and put $f(X)=\det(X-D,v)$, which is zero exactly on $\ell$ and is not zero at $A$, $B$, $C$. On line $BC$, $f$ changes linearly, so from $f(D)=0$ with $D=B+k(C-B)$ we get $k=f(B)/(f(B)-f(C))$ and $BD/DC=-f(B)/f(C)$. The same holds on the other two sides, and the product is
 $$\Big(-\frac{f(B)}{f(C)}\Big)\Big(-\frac{f(C)}{f(A)}\Big)\Big(-\frac{f(A)}{f(B)}\Big)=-1.$$
-For the converse, the line $DE$ meets line $AB$ at a point $F'$, unless it is parallel to $AB$. In the first case $F'$ gives the same product, so $AF'/F'B=AF/FB$ and $F'=F$. If $DE$ is parallel to $AB$, then $BD/DC=AE/EC$, so the first two factors multiply to $1$, and the product could equal $-1$ only with $AF/FB=-1$, which no point gives.
+For the converse, the line $DE$ meets line $AB$ at a point $F'$, unless it is parallel to $AB$. In the first case $F'$ gives the same product, so $AF'/F'B=AF/FB$ and $F'=F$. If $DE$ is parallel to $AB$, then $BD/DC=AE/EC$, so the first two factors multiply to $1$, and the product could equal $-1$ only with $AF/FB=-1$, which no point gives. $\square$
 
 Combining the theorem with the ratio lemma at each vertex gives a collinearity test that uses only angles at the vertices and the sides: the feet are collinear exactly when the sine product of {{ref:ceva}} equals $-1$.
 
@@ -239,7 +239,7 @@ Let $A$, $B$, $C$ lie on a circle of radius $R$ in that order, and let the arcs 
 $$\begin{aligned}\angle ABC&=180^\circ-\tfrac12(\varphi_1+\varphi_2),\\ AC&=2R\sin\tfrac12(\varphi_1+\varphi_2).\end{aligned}$$
 :::
 
-The inscribed angle $\angle ABC$ subtends the arc $AC$ not containing $B$, whose central angle is $360^\circ-\varphi_1-\varphi_2$, and it is half of that. The chord $AC$ subtends the central angle $\varphi_1+\varphi_2$ on the other side.
+__Proof.__ The inscribed angle $\angle ABC$ subtends the arc $AC$ not containing $B$, whose central angle is $360^\circ-\varphi_1-\varphi_2$, and it is half of that. The chord $AC$ subtends the central angle $\varphi_1+\varphi_2$ on the other side. $\square$
 
 So in a cyclic polygon two consecutive sides can be replaced by one diagonal, with the angle between them fixed by the arcs alone. A polygon inscribed with its center inside closes exactly when its central angles add to $360^\circ$, which is the same as $\sum\arcsin\frac{\ell_k}{2R}=180^\circ$ over its sides $\ell_k$.
 
@@ -280,9 +280,9 @@ $$\begin{gathered}\sum_{i=1}^ne_i=0,\\2[V_0V_1\dots V_{n-1}]=\sum_{1\le i<j\le n
 where the area is signed, positive when the vertices run counterclockwise.
 :::
 
-The first equation is {{ref:closure}}. For the second, translate so that $V_0$ is the origin. Then $V_k=e_1+\dots+e_k$, and the shoelace formula (G2.13.4) gives
+__Proof.__ The first equation is {{ref:closure}}. For the second, translate so that $V_0$ is the origin. Then $V_k=e_1+\dots+e_k$, and the shoelace formula (G2.13.4) gives
 $$\begin{aligned}2[V_0\dots V_{n-1}]&=\sum_{k=1}^{n-1}\det(V_{k},V_{k+1})\\&=\sum_{k=1}^{n-1}\det(V_k,e_{k+1})\\&=\sum_{k=1}^{n-1}\sum_{i\le k}\det(e_i,e_{k+1}),\end{aligned}$$
-which is the sum over pairs $i<j$. The terms with $V_0=0$ vanish.
+which is the sum over pairs $i<j$. The terms with $V_0=0$ vanish. $\square$
 
 With the directions $u_i$ known, $\sum s_iu_i=0$ is two linear equations in the lengths. Two unknown lengths are then found from the others, by components or by the law of sines in a triangle formed by extending sides. The area formula then needs no coordinates at all.
 
@@ -335,11 +335,9 @@ Chapter G3.6 turns to coordinates, loci and conics, and asks how many actual con
 
 - [[law-of-sines]] The law of sines with the circumradius.
 - [[half-angle-tangent-identity]] Sine and cosine in terms of $\tan\tfrac A2$.
-- [[stewarts-theorem]] Stewart's theorem for a cevian.
 - [[ratio-lemma]] The ratio lemma for a cevian.
 - [[trig-ceva]] Ceva's theorem in sine form.
 - [[menelaus-theorem]] Menelaus' theorem.
-- [[brocard-angle]] The Brocard angle and $\cot\omega=\cot A+\cot B+\cot C$.
 - [[equiangular-hexagon-area]] Area of an equiangular hexagon.
 - [[closing-polygon-vectors]] Closing a polygon with edge vectors.`
   },

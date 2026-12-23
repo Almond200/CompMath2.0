@@ -37,7 +37,7 @@ A square is nonnegative, so the guess is a bound, and it is attained at $x=5$, s
 Let $g$ be a nonconstant polynomial, and suppose that on an interval $I$ it is largest at a point $a$ that is not an endpoint of $I$, with largest value $M$. Then $a$ is a root of even multiplicity of $M-g$. At an endpoint of $I$ this can fail: the root may be simple.
 :::
 
-__Proof.__ The polynomial $M-g$ is at least $0$ on $I$ and vanishes at $a$. If $a$ had odd multiplicity, $M-g$ would change sign at $a$ (A3.3.2), so it would be negative at points of $I$ just to one side of $a$. Both sides of $a$ contain points of $I$, because $a$ is not an endpoint. So the multiplicity is even. At an endpoint only one side is in $I$, so a sign change there does no harm.
+__Proof.__ The polynomial $M-g$ is at least $0$ on $I$ and vanishes at $a$. If $a$ had odd multiplicity, $M-g$ would change sign at $a$ (A3.3.2), so it would be negative at points of $I$ just to one side of $a$. Both sides of $a$ contain points of $I$, because $a$ is not an endpoint. So the multiplicity is even. At an endpoint only one side is in $I$, so a sign change there does no harm. $\square$
 
 The theorem turns into a method. If you do not know $M$, write the gap $M-g$ with an unknown double root $(x-a)^2$ and compare coefficients: for $x(10-x)$, the gap $M-10x+x^2$ is monic, so it must be $(x-a)^2$, which forces $2a=10$ and $M=a^2=25$. Then read the identity backwards: the factored gap is nonnegative on $I$ and vanishes at a point of $I$. That second reading is the proof. The first was only a search.
 
@@ -106,7 +106,7 @@ Let $r>1$ be rational. Then $t^r\ge1+r(t-1)$ for every $t\ge0$, with equality on
 
 __Proof.__ Write $r=\frac mn$ with $m>n\ge1$. The AM–GM inequality for the $m$ numbers made of $n$ copies of $t^r$ and $m-n$ copies of $1$ gives
 $$\frac{n\,t^r+(m-n)}m\ge\left(t^{rn}\right)^{1/m}=t.$$
-Multiplying by $\frac mn=r$ gives $t^r+r-1\ge rt$, which is the claim. Equality in AM–GM needs all $m$ numbers equal, so $t^r=1$ and $t=1$.
+Multiplying by $\frac mn=r$ gives $t^r+r-1\ge rt$, which is the claim. Equality in AM–GM needs all $m$ numbers equal, so $t^r=1$ and $t=1$. $\square$
 
 :::theorem means | Power means | power-mean inequality
 If $0<p<q$ with $\frac qp$ rational, then $M_p\le M_q$, with equality exactly when all the $x_i$ are equal.
@@ -114,7 +114,7 @@ If $0<p<q$ with $\frac qp$ rational, then $M_p\le M_q$, with equality exactly wh
 
 __Proof.__ If every $x_i$ is $0$, both means are $0$. Otherwise $M_p>0$; put $t_i=\left(\frac{x_i}{M_p}\right)^p$ and $r=\frac qp>1$. The weighted average of the $t_i$ is $\frac{M_p^p}{M_p^p}=1$. By {{ref:bernoulli}}, $t_i^r\ge1+r(t_i-1)$; multiplying by $w_i$ and adding,
 $$\sum w_it_i^r\ge1+r(1-1)=1.$$
-The left side is $\frac{\sum w_ix_i^q}{M_p^q}=\left(\frac{M_q}{M_p}\right)^q$, so $M_q\ge M_p$. Equality needs every $t_i=1$, that is, every $x_i=M_p$.
+The left side is $\frac{\sum w_ix_i^q}{M_p^q}=\left(\frac{M_q}{M_p}\right)^q$, so $M_q\ge M_p$. Equality needs every $t_i=1$, that is, every $x_i=M_p$. $\square$
 
 The theorem also holds when $\frac qp$ is irrational, by approximating with rational orders, but contest problems use rational orders, and nothing later in the book needs more.
 
@@ -139,7 +139,7 @@ Consequently, if $w_1\ge w_2\ge\dots\ge w_n$, the totals are equal ($D_n=0$) and
 
 __Proof.__ Replace $a_i-b_i$ by $D_i-D_{i-1}$:
 $$\sum_{i=1}^nw_i(D_i-D_{i-1})=\sum_{i=1}^nw_iD_i-\sum_{i=1}^{n-1}w_{i+1}D_i,$$
-using $D_0=0$ in the second sum. Collecting the coefficient of each $D_i$ gives the identity. Under the hypotheses, $w_nD_n=0$ and each $(w_i-w_{i+1})D_i$ is a product of two nonnegative numbers; the sum is $0$ exactly when each such product is $0$.
+using $D_0=0$ in the second sum. Collecting the coefficient of each $D_i$ gives the identity. Under the hypotheses, $w_nD_n=0$ and each $(w_i-w_{i+1})D_i$ is a product of two nonnegative numbers; the sum is $0$ exactly when each such product is $0$. $\square$
 
 Two classical inequalities follow at once. If $a$ lists numbers in decreasing order and $b$ is any rearrangement of them, the first $j$ entries of $a$ are the $j$ largest, so every $D_j\ge0$: that is the rearrangement inequality. If $b$ is the constant list of the mean of $a$, then $D_j\ge0$ says that the average of the first $j$ entries is at least the overall average, which holds for a decreasing list; the result $\sum w_ia_i\ge\frac1n\sum a_i\sum w_i$ is __Chebyshev's inequality__ for two lists ordered the same way.
 
@@ -180,7 +180,7 @@ __Proof.__ __The formula.__ The roots add to $0$, so write them $u$, $v$, $-u-v$
 $$\begin{aligned}&(u-v)^2(2u+v)^2(u+2v)^2\\&\quad=4\left(u^2+uv+v^2\right)^3-27u^2v^2(u+v)^2,\end{aligned}$$
 which is $-4p^3-27q^2$.
 
-__The sign.__ If the roots are real, $\Delta$ is the square of a real number, so $\Delta\ge0$. Otherwise there is a nonreal root $z_1=\alpha+\beta i$ with $\beta\ne0$, and its conjugate is also a root (A2.20.1), say $z_2=\alpha-\beta i$; the third root $z_3$ is then real, since a real cubic has a real root. Now $(z_1-z_2)^2=(2\beta i)^2=-4\beta^2<0$ and $(z_2-z_3)(z_3-z_1)$ is the product of $z_3-z_2$ and its conjugate, up to sign, so its square is $\lvert z_3-z_2\rvert^4>0$. Hence $\Delta<0$.
+__The sign.__ If the roots are real, $\Delta$ is the square of a real number, so $\Delta\ge0$. Otherwise there is a nonreal root $z_1=\alpha+\beta i$ with $\beta\ne0$, and its conjugate is also a root (A2.20.1), say $z_2=\alpha-\beta i$; the third root $z_3$ is then real, since a real cubic has a real root. Now $(z_1-z_2)^2=(2\beta i)^2=-4\beta^2<0$ and $(z_2-z_3)(z_3-z_1)$ is the product of $z_3-z_2$ and its conjugate, up to sign, so its square is $\lvert z_3-z_2\rvert^4>0$. Hence $\Delta<0$. $\square$
 
 With $p$ fixed and $p<0$, put $h=\sqrt{-p/3}$ and $m=\frac{sP}3-\frac{2s^3}{27}$, so that $q=m-r$ and $-4p^3=108h^6$. The condition $\Delta\ge0$ becomes $27(m-r)^2\le108h^6$, that is,
 $$m-2h^3\le r\le m+2h^3.$$
@@ -192,7 +192,7 @@ At either end $\Delta=0$, so two roots are equal. If $p>0$ there are no real tri
 Let $s\ge0$ and $P\ge0$ with $s^2\ge3P$. The products of the nonnegative triples with sum $s$ and sum of products $P$ are exactly the numbers $r\ge0$ in the interval $\left[m-2h^3,\;m+2h^3\right]$. At an end of this interval two of the numbers are equal; at $r=0$ one of them is $0$.
 :::
 
-__Proof.__ By {{ref:disc}}, the cubic has three real roots exactly for $r$ in the interval. A triple with product $r<0$ has a negative entry, so only $r\ge0$ can occur. Conversely, if $r\ge0$, then for every $X<0$ each of $X^3$, $-sX^2$, $PX$ and $-r$ is at most $0$ and the first is negative, so the cubic is negative there: none of its real roots is negative. So every $r\ge0$ in the interval is the product of a nonnegative triple with the given $s$ and $P$. The hypothesis $s^2\ge3P$ is $p\le0$.
+__Proof.__ By {{ref:disc}}, the cubic has three real roots exactly for $r$ in the interval. A triple with product $r<0$ has a negative entry, so only $r\ge0$ can occur. Conversely, if $r\ge0$, then for every $X<0$ each of $X^3$, $-sX^2$, $PX$ and $-r$ is at most $0$ and the first is negative, so the cubic is negative there: none of its real roots is negative. So every $r\ge0$ in the interval is the product of a nonnegative triple with the given $s$ and $P$. The hypothesis $s^2\ge3P$ is $p\le0$. $\square$
 
 {{item:e-stress}}
 
@@ -242,7 +242,7 @@ Let $f$ have increasing differences. Among all lists of $m$ nonnegative integers
 
 __Proof.__ __A supporting line.__ For every integer $n\ge0$, $f(n)\ge f(k)+(n-k)d_k$, with equality only for $n=k$ and $n=k+1$. Indeed, if $n>k$, then $f(n)-f(k)=d_k+\dots+d_{n-1}\ge(n-k)d_k$, with equality only if $n=k+1$; if $n<k$, then $f(k)-f(n)=d_n+\dots+d_{k-1}<(k-n)d_k$.
 
-__Adding.__ Summing over the $m$ entries, $\sum f(n_i)\ge mf(k)+(N-mk)d_k=mf(k)+e\,d_k$, and the balanced lists attain this value. Equality needs every entry to be $k$ or $k+1$, and there is only one way to do that with total $N$, up to order.
+__Adding.__ Summing over the $m$ entries, $\sum f(n_i)\ge mf(k)+(N-mk)d_k=mf(k)+e\,d_k$, and the balanced lists attain this value. Equality needs every entry to be $k$ or $k+1$, and there is only one way to do that with total $N$, up to order. $\square$
 
 This is the discrete form of the supporting lines of Section A3.4.2. The second approach, moving units, is often easier to apply. Moving one unit from an entry $b$ to an entry $a$ with $b\ge a+2$ changes the cost by $d_a-d_{b-1}<0$, so the cost falls until no such move is possible, that is, until the list is balanced. When some entries have caps, move units only where the caps allow; the process still stops, and a comparison of removals and additions shows that the final list is optimal.
 
@@ -283,7 +283,7 @@ Equality holds exactly when $a=b=c$, or when two of the numbers are equal and th
 
 __Proof.__ The left side is symmetric, so assume $a\ge b\ge c$. The first two terms together are
 $$(a-b)\left[a^t(a-c)-b^t(b-c)\right],$$
-and $a^t\ge b^t\ge0$, $a-c\ge b-c\ge0$, so the bracket is at least $0$. The third term is $c^t(a-c)(b-c)\ge0$. So the sum is at least $0$. It is $0$ only if both parts are $0$: the first needs $a=b$ (the bracket is positive when $a>b$ and $a>c$), and then the third needs $c=0$ or $c=b$.
+and $a^t\ge b^t\ge0$, $a-c\ge b-c\ge0$, so the bracket is at least $0$. The third term is $c^t(a-c)(b-c)\ge0$. So the sum is at least $0$. It is $0$ only if both parts are $0$: the first needs $a=b$ (the bracket is positive when $a>b$ and $a>c$), and then the third needs $c=0$ or $c=b$. $\square$
 
 For $t=1$ it helps to write Schur's inequality in the quantities of Section A3.4.4. With $s=a+b+c$, $P=ab+bc+ca$ and $r=abc$, the left side is
 $$s^3-4sP+9r\ge0.$$

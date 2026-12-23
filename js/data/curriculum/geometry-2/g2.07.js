@@ -52,7 +52,7 @@ $$K=\tfrac12bc\sin A=\tfrac12ca\sin B=\tfrac12ab\sin C.$$
 The area is half the product of two sides and the sine of the angle between them.
 :::
 
-Drop the perpendicular from $C$ to line $AB$, with foot $H$ ({{ref:fig:sine-area}}). If $A$ is acute, the right triangle $AHC$ has hypotenuse $b$ and angle $A$, so $CH=b\sin A$. If $A$ is obtuse, $H$ lies on the extension of $BA$ beyond $A$, and the right triangle $AHC$ has the angle $180^\circ-A$ at $A$, so $CH=b\sin(180^\circ-A)=b\sin A$. If $A=90^\circ$, $H=A$ and $CH=b=b\sin A$. In every case $K=\frac12\cdot AB\cdot CH=\frac12bc\sin A$, and the other two forms come from the other two vertices.
+__Proof.__ Drop the perpendicular from $C$ to line $AB$, with foot $H$ ({{ref:fig:sine-area}}). If $A$ is acute, the right triangle $AHC$ has hypotenuse $b$ and angle $A$, so $CH=b\sin A$. If $A$ is obtuse, $H$ lies on the extension of $BA$ beyond $A$, and the right triangle $AHC$ has the angle $180^\circ-A$ at $A$, so $CH=b\sin(180^\circ-A)=b\sin A$. If $A=90^\circ$, $H=A$ and $CH=b=b\sin A$. In every case $K=\frac12\cdot AB\cdot CH=\frac12bc\sin A$, and the other two forms come from the other two vertices. $\square$
 
 {{fig:sine-area}}
 
@@ -121,7 +121,7 @@ If triangle $ABC$ has circumradius $R$, then
 $$\frac a{\sin A}=\frac b{\sin B}=\frac c{\sin C}=2R.$$
 :::
 
-Let $O$ be the circumcenter and $D$ the point of the circle diametrically opposite $B$ ({{ref:fig:extended}}). The angle $\angle BCD$ stands on the diameter $BD$, so it is a right angle (G1.7.4), and in the right triangle $BCD$, $BC=BD\sin\angle BDC=2R\sin\angle BDC$. It remains to compare $\angle BDC$ with $A$. If $A$ is acute, $A$ and $D$ lie on the same arc $BC$, so $\angle BDC=\angle BAC=A$. If $A$ is obtuse, $A$ and $D$ lie on opposite arcs, $BACD$ is a cyclic quadrilateral, and $\angle BDC=180^\circ-A$, which has the same sine. If $A=90^\circ$, $BC$ is itself a diameter and $a=2R=2R\sin A$. So $a=2R\sin A$ in every case.
+__Proof.__ Let $O$ be the circumcenter and $D$ the point of the circle diametrically opposite $B$ ({{ref:fig:extended}}). The angle $\angle BCD$ stands on the diameter $BD$, so it is a right angle (G1.7.4), and in the right triangle $BCD$, $BC=BD\sin\angle BDC=2R\sin\angle BDC$. It remains to compare $\angle BDC$ with $A$. If $A$ is acute, $A$ and $D$ lie on the same arc $BC$, so $\angle BDC=\angle BAC=A$. If $A$ is obtuse, $A$ and $D$ lie on opposite arcs, $BACD$ is a cyclic quadrilateral, and $\angle BDC=180^\circ-A$, which has the same sine. If $A=90^\circ$, $BC$ is itself a diameter and $a=2R=2R\sin A$. So $a=2R\sin A$ in every case. $\square$
 
 {{fig:extended}}
 
@@ -156,9 +156,11 @@ $$a^2=b^2+c^2-2bc\cos A,$$
 and similarly $b^2=c^2+a^2-2ca\cos B$ and $c^2=a^2+b^2-2ab\cos C$.
 :::
 
-Put $A$ at the origin and $B$ at $(c,0)$ ({{ref:fig:cosines}}). By the definition of sine and cosine for any angle (A2.16.2), the point at distance $b$ from $A$ in the direction making angle $A$ with ray $AB$ is $C=(b\cos A,\,b\sin A)$. Then
+__Proof.__ Put $A$ at the origin and $B$ at $(c,0)$ ({{ref:fig:cosines}}). By the definition of sine and cosine for any angle (A2.16.2), the point at distance $b$ from $A$ in the direction making angle $A$ with ray $AB$ is $C=(b\cos A,\,b\sin A)$. Then
 $$\begin{aligned}a^2=BC^2&=(c-b\cos A)^2+(b\sin A)^2\\&=c^2-2bc\cos A+b^2\left(\cos^2A+\sin^2A\right)\\&=b^2+c^2-2bc\cos A.\end{aligned}$$
-Nothing in the computation depends on whether $A$ is acute or obtuse: when $A$ is obtuse, $\cos A<0$ and $C$ is to the left of $A$, and the same coordinates are correct. The coordinates do what the perpendicular did in {{ref:c-drop}}: $b\cos A$ and $b\sin A$ are the pieces $AH$ and $CH$.
+Nothing in the computation depends on whether $A$ is acute or obtuse: when $A$ is obtuse, $\cos A<0$ and $C$ is to the left of $A$, and the same coordinates are correct. $\square$
+
+The coordinates do what the perpendicular did in {{ref:c-drop}}: $b\cos A$ and $b\sin A$ are the pieces $AH$ and $CH$.
 
 {{fig:cosines}}
 
@@ -197,7 +199,7 @@ A circle meets a ray in zero, one or two points, and the picture shows which. Th
 Given an acute angle $A$ and sides $b=AC$, $a=BC$, let $h=b\sin A$. There is no triangle if $a<h$; one (right-angled at $B$) if $a=h$; two if $h<a<b$; one if $a\ge b$. If $A$ is right or obtuse, there is one triangle if $a>b$ and none otherwise.
 :::
 
-For acute $A$: the circle about $C$ misses the line when $a<h$ and touches it when $a=h$. When $a>h$ it meets the line in two points symmetric about the foot of the perpendicular from $C$. Both are on the ray, beyond $A$, exactly when $a<b$, because the circle then does not reach $A$; when $a\ge b$, the nearer point is at $A$ or behind it, and only the farther one gives a triangle. For $A\ge90^\circ$, the foot of the perpendicular from $C$ is at $A$ or behind it, so only the farther intersection can lie on the ray, and it lies beyond $A$ exactly when $a>b$.
+__Proof.__ For acute $A$: the circle about $C$ misses the line when $a<h$ and touches it when $a=h$. When $a>h$ it meets the line in two points symmetric about the foot of the perpendicular from $C$. Both are on the ray, beyond $A$, exactly when $a<b$, because the circle then does not reach $A$; when $a\ge b$, the nearer point is at $A$ or behind it, and only the farther one gives a triangle. For $A\ge90^\circ$, the foot of the perpendicular from $C$ is at $A$ or behind it, so only the farther intersection can lie on the ray, and it lies beyond $A$ exactly when $a>b$. $\square$
 
 In the two-triangle case, triangle $CB'B$ is isosceles, so the angles of the two triangles at $B'$ and at $B$ are supplementary. That is the geometric meaning of the trigonometric ambiguity: the law of sines gives $\sin B=\frac{b\sin A}a$, which has two solutions in $(0^\circ,180^\circ)$, an angle and its supplement. A calculator's $\arcsin$ returns only the acute one (A2.19.1). Each candidate must still satisfy $A+B<180^\circ$; when both do, there are two triangles.
 
@@ -221,11 +223,11 @@ For every triangle with sides $a$, $b$, $c$ and semiperimeter $s$,
 $$K=\sqrt{s(s-a)(s-b)(s-c)}.$$
 :::
 
-By the {{ref:thm-sinarea}}, $4K=2bc\sin A$, and by the {{ref:thm-loc}}, $2bc\cos A=b^2+c^2-a^2$. Square and subtract, using $\sin^2A=1-\cos^2A$:
+__Proof.__ By the {{ref:thm-sinarea}}, $4K=2bc\sin A$, and by the {{ref:thm-loc}}, $2bc\cos A=b^2+c^2-a^2$. Square and subtract, using $\sin^2A=1-\cos^2A$:
 $$16K^2=4b^2c^2-\left(b^2+c^2-a^2\right)^2.$$
 The right side is a difference of squares, and each factor is again a difference of squares:
 $$\begin{aligned}16K^2&=\left(2bc-b^2-c^2+a^2\right)\\&\qquad\cdot\left(2bc+b^2+c^2-a^2\right)\\&=\left(a^2-(b-c)^2\right)\left((b+c)^2-a^2\right)\\&=(a-b+c)(a+b-c)\\&\qquad\cdot(b+c-a)(a+b+c).\end{aligned}$$
-With $a+b+c=2s$, the factors are $2(s-b)$, $2(s-c)$, $2(s-a)$ and $2s$, so $16K^2=16s(s-a)(s-b)(s-c)$.
+With $a+b+c=2s$, the factors are $2(s-b)$, $2(s-c)$, $2(s-a)$ and $2s$, so $16K^2=16s(s-a)(s-b)(s-c)$. $\square$
 
 Three formulas now connect the area to the triangle's two circles:
 $$\begin{gathered}K=\sqrt{s(s-a)(s-b)(s-c)},\\K=rs,\qquad K=\frac{abc}{4R}.\end{gathered}$$
@@ -277,11 +279,11 @@ Let $ABCD$ be a convex quadrilateral with $AB=a$, $BC=b$, $CD=c$, $DA=d$, semipe
 $$\begin{aligned}K^2&=(s-a)(s-b)(s-c)(s-d)\\&\quad-abcd\cos^2\frac{A+C}2.\end{aligned}$$
 :::
 
-The diagonal $BD$ splits the quadrilateral into triangles $ABD$ and $CBD$ ({{ref:fig:bretschneider}}). By the {{ref:thm-sinarea}}, $2K=ad\sin A+bc\sin C$. By the {{ref:thm-loc}} in both triangles, $BD^2=a^2+d^2-2ad\cos A=b^2+c^2-2bc\cos C$, so $\frac12\left(a^2+d^2-b^2-c^2\right)=ad\cos A-bc\cos C$. Square both equations and add:
+__Proof.__ The diagonal $BD$ splits the quadrilateral into triangles $ABD$ and $CBD$ ({{ref:fig:bretschneider}}). By the {{ref:thm-sinarea}}, $2K=ad\sin A+bc\sin C$. By the {{ref:thm-loc}} in both triangles, $BD^2=a^2+d^2-2ad\cos A=b^2+c^2-2bc\cos C$, so $\frac12\left(a^2+d^2-b^2-c^2\right)=ad\cos A-bc\cos C$. Square both equations and add:
 $$\begin{gathered}4K^2+\tfrac14\left(a^2+d^2-b^2-c^2\right)^2\\=a^2d^2+b^2c^2-2abcd\cos(A+C).\end{gathered}$$
 Write $\cos(A+C)=2\cos^2\frac{A+C}2-1$, so the right side is $(ad+bc)^2-4abcd\cos^2\frac{A+C}2$. Multiply by $4$:
 $$\begin{aligned}16K^2&=4(ad+bc)^2-\left(a^2+d^2-b^2-c^2\right)^2\\&\quad-16abcd\cos^2\tfrac{A+C}2.\end{aligned}$$
-The first two terms factor as in the proof of {{ref:thm-heron}}: $\left((b+c)^2-(a-d)^2\right)\left((a+d)^2-(b-c)^2\right)$, a product of four factors that equal $2(s-a)$, $2(s-d)$, $2(s-b)$, $2(s-c)$. Dividing by $16$ gives the formula.
+The first two terms factor as in the proof of {{ref:thm-heron}}: $\left((b+c)^2-(a-d)^2\right)\left((a+d)^2-(b-c)^2\right)$, a product of four factors that equal $2(s-a)$, $2(s-d)$, $2(s-b)$, $2(s-c)$. Dividing by $16$ gives the formula. $\square$
 
 {{fig:bretschneider}}
 
@@ -289,7 +291,7 @@ The first two terms factor as in the proof of {{ref:thm-heron}}: $\left((b+c)^2-
 Among convex quadrilaterals with given side lengths, the area is greatest exactly when the quadrilateral is cyclic, and the greatest area is $\sqrt{(s-a)(s-b)(s-c)(s-d)}$.
 :::
 
-The subtracted term is never negative, and it is zero exactly when $\cos\frac{A+C}2=0$, that is, when $A+C=180^\circ$, which is the condition for a cyclic quadrilateral (Chapter G2.3). The bound is attained: when each side is shorter than the sum of the other three, a quadrilateral with the given sides can be flexed from one flat position to the other, and on the way $A+C$ passes continuously from one side of $180^\circ$ to the other. In that case the formula is Brahmagupta's.
+__Proof.__ The subtracted term is never negative, and it is zero exactly when $\cos\frac{A+C}2=0$, that is, when $A+C=180^\circ$, which is the condition for a cyclic quadrilateral (Chapter G2.3). The bound is attained: when each side is shorter than the sum of the other three, a quadrilateral with the given sides can be flexed from one flat position to the other, and on the way $A+C$ passes continuously from one side of $180^\circ$ to the other. In that case the formula is Brahmagupta's. $\square$
 
 {{item:ex-amc11}}
 
@@ -349,7 +351,7 @@ $$\frac{\sin\angle BAM}{\sin\angle MAC}\cdot\frac{\sin\angle ACM}{\sin\angle MCB
 Conversely, if segments from $A$, $B$, $C$ to points inside the opposite sides split the three angles so that the same product of sines is $1$, the three segments pass through one point.
 :::
 
-For the converse, let the segments from $B$ and $C$ meet at $M$. The line $AM$ splits angle $A$ so that the product is $1$, and so does the given segment from $A$. The other two factors are the same for both, so the two splittings of angle $A$ have the same value of $\frac{\sin x}{\sin(A-x)}$, and by the monotonicity of that ratio they are the same: the segment from $A$ lies on line $AM$.
+__Proof of the converse.__ Let the segments from $B$ and $C$ meet at $M$. The line $AM$ splits angle $A$ so that the product is $1$, and so does the given segment from $A$. The other two factors are the same for both, so the two splittings of angle $A$ have the same value of $\frac{\sin x}{\sin(A-x)}$, and by the monotonicity of that ratio they are the same: the segment from $A$ lies on line $AM$. $\square$
 
 Read the factors as a walk around the triangle: at each vertex, the angle on one side of the cevian over the angle on the other, always turning the same way.
 
@@ -405,7 +407,15 @@ Chapter G2.8 asks where special lines of a triangle meet, and uses the laws here
 
 ### Reference cards
 
-Short reference versions: [[trig-area]], [[law-of-sines]], [[circumradius-area]], [[law-of-cosines]], [[law-cosines-60-120]], [[herons-formula]], [[projection-formula]], [[bretschneiders-formula]] and [[trig-ceva]].`
+- [[trig-area]] The area as half the product of two sides and the sine of their angle.
+- [[law-of-sines]] The law of sines, with the common ratio equal to the circumdiameter.
+- [[circumradius-area]] The circumradius from the sides and the area, $K=\frac{abc}{4R}$.
+- [[law-of-cosines]] A side from two sides and their angle, or an angle from three sides.
+- [[law-cosines-60-120]] The law of cosines when the angle is $60^\circ$ or $120^\circ$.
+- [[herons-formula]] The area of a triangle from its three sides.
+- [[projection-formula]] A side as the sum of the projections of the other two.
+- [[bretschneiders-formula]] The area of any quadrilateral from its sides and two opposite angles.
+- [[trig-ceva]] Concurrent cevians tested by the sines of the angles they make.`
   },
   items: {
     "c-open": {
@@ -949,7 +959,7 @@ __Geometrically.__ Let $H$ be the foot of the perpendicular from $A$ to line $BC
     "ch-chmmc12": {
       kind: "practice", slug: "2012-chmmc-fall-individual-12",
       hints: [
-        String.raw`Each equation has the shape of the law of cosines for one particular angle. Which angle, and what triangle do the three equations describe together?`
+        String.raw`Where have you seen $u^2+uv+v^2$ as the square of a length? What triangle would the three equations then describe together?`
       ],
       answer: "8sqrt(3)", prompt: "Enter the value.",
       solution: String.raw`__See the triangle.__ Each equation has the form $u^2+uv+v^2=w^2$, the law of cosines with a $120^\circ$ angle. Take a point $P$ and draw $PA=x$, $PB=y$, $PC=z$ with $120^\circ$ between each pair ({{ref:fig:chmmc}}). Then $AB^2=x^2+xy+y^2=9$, $BC^2=16$ and $CA^2=25$: triangle $ABC$ has sides $3$, $4$, $5$ and area $6$.
@@ -991,7 +1001,7 @@ So $x^2-18x-60=0$ and $x=9\pm\sqrt{141}$. The configuration needs $x>10$, so $AB
     "ch-hmmt17": {
       kind: "practice", slug: "2017-hmmt-november-general-9",
       hints: [
-        String.raw`With $x=\cos\theta$, can each square root be read as a side of a triangle with two known sides?`
+        String.raw`What pair of numbers do $x$ and $\sqrt{1-x^2}$ look like? What could each square root then measure?`
       ],
       answer: "sqrt(109)", prompt: "Enter the minimum.",
       solution: String.raw`__Read the roots as sides.__ Write $x=\cos\theta$ with $0^\circ\le\theta\le180^\circ$, so $\sqrt{1-x^2}=\sin\theta$. Then

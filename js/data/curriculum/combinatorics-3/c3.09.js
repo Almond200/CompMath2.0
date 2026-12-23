@@ -30,7 +30,7 @@ Let the hidden state be one of $H_1,\dots,H_m$ with prior probabilities $P(H_i)$
 $$P(H_i\mid\text{report})=\frac{P(H_i)\,L_i}{\sum_jP(H_j)\,L_j}.$$
 :::
 
-__Proof.__ The report is the union of the histories that produce it. Those with hidden state $H_i$ have total probability $P(H_i)L_i$, and conditioning divides by the total over all states.
+__Proof.__ The report is the union of the histories that produce it. Those with hidden state $H_i$ have total probability $P(H_i)L_i$, and conditioning divides by the total over all states. $\square$
 
 Three things follow, and each is a common trap. First, $L_i$ belongs to the mechanism, not to the words of the report: in {{ref:e-open}} the same sentence had likelihoods $\frac14$ and $\frac34$ from a random inspection, and $1$ and $1$ from a search. Second, when every $L_i$ is equal the report cancels and the prior stands; that is what happened with the search. Third, if every $L_i$ is $0$ the report is impossible, and the question has no answer; if a report says that box $A$ holds two marks, it is not evidence about $A$, it is a sign that the model is wrong.
 
@@ -46,7 +46,7 @@ The ring shows a second difference between models. A uniform word reaches each r
 If $N$ equally likely objects are split into classes, a uniformly random object lies in the class $C$ with probability $\frac{|C|}N$, while a uniformly random class is $C$ with probability $\frac1k$, where $k$ is the number of classes.
 :::
 
-__Proof.__ The class $C$ contains $|C|$ of the $N$ objects.
+__Proof.__ The class $C$ contains $|C|$ of the $N$ objects. $\square$
 
 So the two models agree only when all classes have the same size. Rotation classes of different sizes (C3.7.1) are the usual source of trouble: a uniform word overweights the large classes.
 
@@ -77,7 +77,7 @@ and $p_{k+1}\ge p_k$ exactly when $(k+1)(N+2)\le(K+1)(n+1)$. So the probabilitie
 
 __Proof.__ Cancel the factorials: $\binom K{k+1}=\binom Kk\frac{K-k}{k+1}$ and $\binom{N-K}{n-k-1}=\binom{N-K}{n-k}\frac{n-k}{N-K-n+k+1}$. Then
 $$\begin{aligned}&(K-k)(n-k)-(k+1)(N-K-n+k+1)\\&\quad=(K+1)(n+1)-(k+1)(N+2),\end{aligned}$$
-as expanding both sides shows, and the right side decreases as $k$ grows.
+as expanding both sides shows, and the right side decreases as $k$ grows. $\square$
 
 The ratio needs both terms to be positive. At the ends one of them can be $0$, and then the ratio is meaningless: check feasibility first ({{ref:c-ends}}).
 
@@ -111,7 +111,7 @@ For $1\le k\le j\le n$ and $k\le m\le n-j+k$,
 $$\begin{gathered}P(x_k=m)=\frac{\binom{m-1}{k-1}\binom{n-m}{j-k}}{\binom nj},\\E[x_k]=\frac{k(n+1)}{j+1}.\end{gathered}$$
 :::
 
-__Proof.__ For the distribution, $x_k=m$ means that $k-1$ of the chosen numbers lie below $m$ and $j-k$ above it. For the expectation, record the __gaps__ $g_0=x_1-1$, $g_i=x_{i+1}-x_i-1$ and $g_j=n-x_j$: they are $j+1$ nonnegative integers with sum $n-j$, and each such list comes from exactly one subset (stars and bars, C1.3.3). Permuting the gaps permutes these lists, so every $g_i$ has the same distribution and $E[g_i]=\frac{n-j}{j+1}$. Then $x_k=k+g_0+\cdots+g_{k-1}$ has mean $k+\frac{k(n-j)}{j+1}=\frac{k(n+1)}{j+1}$.
+__Proof.__ For the distribution, $x_k=m$ means that $k-1$ of the chosen numbers lie below $m$ and $j-k$ above it. For the expectation, record the __gaps__ $g_0=x_1-1$, $g_i=x_{i+1}-x_i-1$ and $g_j=n-x_j$: they are $j+1$ nonnegative integers with sum $n-j$, and each such list comes from exactly one subset (stars and bars, C1.3.3). Permuting the gaps permutes these lists, so every $g_i$ has the same distribution and $E[g_i]=\frac{n-j}{j+1}$. Then $x_k=k+g_0+\cdots+g_{k-1}$ has mean $k+\frac{k(n-j)}{j+1}=\frac{k(n+1)}{j+1}$. $\square$
 
 For $j$ independent uniform numbers in $[0,1]$, the same gap argument gives $E[x_k]=\frac k{j+1}$: the $j$ points and the $j+1$ gaps between $0$, the points and $1$ play the same roles. Ranks carry the same symmetry: when $r$ samples are mixed, every assignment of the ranks is equally likely.
 
@@ -142,7 +142,7 @@ Two independent uniform numbers $X,Y$ in $[0,1]$ give a uniform point of the uni
 The pair $(U,V)=(\min(X,Y),\max(X,Y))$ is uniform on the triangle $0\le u\le v\le1$: the probability of a region in the triangle is twice its area.
 :::
 
-__Proof.__ The point $(X,Y)$ lands in a region $R$ of the triangle or in its mirror image across the diagonal, and both have the area of $R$.
+__Proof.__ The point $(X,Y)$ lands in a region $R$ of the triangle or in its mirror image across the diagonal, and both have the area of $R$. $\square$
 
 Uniformity is a property of the procedure, not of the region. If $X$ is uniform in $[0,1]$ and then $Y$ is uniform in $[0,X]$, the point $(X,Y)$ lies in the triangle $0\le y\le x\le1$ but is not uniform there: a thin vertical strip at $x$ always gets probability $dx$, however short it is, so short strips near $x=0$ are crowded. Weight each strip by $\frac1x$.
 
@@ -171,7 +171,7 @@ $$P(A\mid R)=\frac{w(A\cap R)}{w(R)}.$$
 Both weights can be built step by step: the weight of a partial history is the product of the probabilities of its steps.
 :::
 
-__Proof.__ This is the definition of conditional probability; the point is when to use it. Dividing after every step renormalizes each time and multiplies the chances of an arithmetic slip, while the totals at the end are two sums of products.
+__Proof.__ This is the definition of conditional probability; the point is when to use it. Dividing after every step renormalizes each time and multiplies the chances of an arithmetic slip, while the totals at the end are two sums of products. $\square$
 
 {{item:e-socks}}
 
@@ -202,9 +202,27 @@ A __fixed observation time__ and a __first occurrence__ are different questions.
 - __Area.__ Ordered pairs are uniform on a triangle; a two-stage choice is not uniform and needs weights.
 - __Processes.__ Carry the weights of the compatible histories and divide once; a first occurrence depends on overlaps, a fixed-time count does not.
 
-### Looking ahead
+### Signals to look for
 
-C3.10 asks how to act before and after seeing the report, and C3.11 replaces uniform records by uniform classes.`
+- A report such as an inspection or an announcement: list the histories and weigh each by the chance of this exact report.
+- A random object, then a question about its class: classes are weighted by their size, unless the class itself was chosen uniformly.
+- The most likely number of red balls, or an unknown population size: the ratio of neighboring terms.
+- The $k$th smallest of a random subset: split at the chosen value, and use that the gaps are exchangeable.
+- Two uniform numbers and their minimum or maximum: fold the square onto a triangle; a two-stage choice needs weights.
+- A process observed only in part: carry the weights of the compatible histories and divide once.
+
+### Where this goes next
+
+Chapter C3.10 asks how to act before and after seeing the report, and Chapter C3.11 replaces uniform records by uniform classes.
+
+### Reference cards
+
+- [[conditional-probability]] Probability given what is known.
+- [[bayes-theorem]] Reversing a conditional probability.
+- [[hypergeometric]] Draws without replacement.
+- [[largest-term-ratio]] The mode from the ratio of neighbors.
+- [[order-statistics]] Sorted uniform values and their gaps.
+- [[geometric-probability]] Probability as area.`
   },
   items: {
     "e-open": {
@@ -576,7 +594,7 @@ __Divide at the end.__ $p=\frac{9\cdot720}{14400}=\frac9{20}$, and $m+n=\boxed{2
       kind: "practice",
       slug: "2017-aime-ii-9",
       answer: "13",
-      hints: [String.raw`Draw the cards as cells of a $7\times7$ grid, rows for colors and columns for numbers. Eight cells meet every row and every column: what does that force?`],
+      hints: [String.raw`In a $7\times7$ grid of the cards, rows for colors and columns for numbers, eight cells meet every row and every column. What does that force?`],
       solution: String.raw`__Shapes.__ As cells of a $7\times7$ grid, $8$ cells meeting every row and column put two cells in exactly one row and two in exactly one column. A card can be discarded exactly when its row and its column both hold two cards, that is, when the doubled row and the doubled column meet at a chosen cell.
 
 __Count both shapes.__ Meeting: choose the shared cell ($49$), the other cell in its row ($6$) and in its column ($6$), and match the other $5$ rows with the other $5$ columns ($120$): $211680$. Not meeting: choose the doubled row and column ($7\cdot7$), the two cells of the row away from that column ($\binom62$) and of the column away from that row ($\binom62$), and match the remaining $4$ rows and $4$ columns ($24$): $264600$.
@@ -587,7 +605,7 @@ __Divide at the end.__ $\frac{211680}{211680+264600}=\frac49$, and $p+q=\boxed{1
       kind: "practice",
       slug: "2019-hmmt-february-combinatorics-7",
       answer: "1513/2017",
-      hints: [String.raw`Find the probability of one particular sequence of votes in which Alice gets $k$ of the $2016$ votes. Does it depend on the order?`],
+      hints: [String.raw`What is the probability of one particular sequence of votes in which Alice gets $k$ of the $2016$ votes, and does it depend on the order?`],
       solution: String.raw`__One history.__ Track Alice's and Celia's votes, starting at $2$ and $1$. A sequence in which Alice gets $k$ of the $2016$ new votes multiplies, in some order, the numerators $2,3,\dots,k+1$ for her votes and $1,2,\dots,2016-k$ for Celia's, over the denominators $3,4,\dots,2018$. So every such sequence has weight $\frac{(k+1)!\,(2016-k)!}{2018!/2}$.
 
 __Weights of $k$.__ Multiplying by $\binom{2016}k$, Alice gets exactly $k$ votes with probability $\frac{2(k+1)}{2017\cdot2018}$.

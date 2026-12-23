@@ -36,7 +36,7 @@ $$a_{n,k}=\sum_j(-1)^{j-k}\binom jkN_{n,j}.$$
 3. For $r\ge0$, $\frac1{r!}\frac{\partial^rF}{\partial y^r}(x,1)=\sum_n\Bigl(\sum_k\binom kra_{n,k}\Bigr)x^n$. For $r=1$ this is the total of the statistic over the objects of each size.
 :::
 
-__Proof.__ 1. Setting $y=1$ replaces each $y^k$ by $1$; setting $y=0$ keeps only the terms with $k=0$. 2. By the binomial theorem $(1+y)^k=\sum_j\binom kjy^j$, and $\binom kj$ is the number of ways to mark $j$ of the $k$ hits. For the converse, $F(x,y)=F\bigl(x,1+(y-1)\bigr)=\sum N_{n,j}x^n(y-1)^j$, and $[y^k](y-1)^j=(-1)^{j-k}\binom jk$. 3. Differentiating $y^k$ $r$ times gives $k(k-1)\cdots(k-r+1)y^{k-r}$; divided by $r!$ and evaluated at $y=1$ it is $\binom kr$.
+__Proof.__ 1. Setting $y=1$ replaces each $y^k$ by $1$; setting $y=0$ keeps only the terms with $k=0$. 2. By the binomial theorem $(1+y)^k=\sum_j\binom kjy^j$, and $\binom kj$ is the number of ways to mark $j$ of the $k$ hits. For the converse, $F(x,y)=F\bigl(x,1+(y-1)\bigr)=\sum N_{n,j}x^n(y-1)^j$, and $[y^k](y-1)^j=(-1)^{j-k}\binom jk$. 3. Differentiating $y^k$ $r$ times gives $k(k-1)\cdots(k-r+1)y^{k-r}$; divided by $r!$ and evaluated at $y=1$ it is $\binom kr$. $\square$
 
 Part 2 is the inversion of marked counts from C3.2.1 written as a change of variable: the marked counts $N_{n,j}$ are easy because a marked hit is placed first and the rest is free, and the exact counts come back by substituting $y-1$.
 
@@ -73,7 +73,7 @@ $$b_0=1,\qquad b_n=-\sum_{k=1}^na_kb_{n-k}\quad(n\ge1).$$
 In particular, if $Q(x)=1-c_1x-\cdots-c_dx^d$ and $P(x)$ is a polynomial, the coefficients $f_n$ of $P(x)/Q(x)$ satisfy $f_n=c_1f_{n-1}+\cdots+c_df_{n-d}$ for every $n>\deg P$.
 :::
 
-__Proof.__ The coefficient of $x^n$ in $AB$ is $\sum_{k=0}^na_kb_{n-k}$. It must be $1$ for $n=0$ and $0$ for $n\ge1$: the first condition says $b_0=1$, and for $n\ge1$ the condition is $b_n+\sum_{k\ge1}a_kb_{n-k}=0$, which determines $b_n$ from the earlier coefficients. So $B$ exists and is unique. For the second part, $Q(x)\cdot\frac{P(x)}{Q(x)}=P(x)$ has no terms above $\deg P$, and the coefficient of $x^n$ on the left is $f_n-c_1f_{n-1}-\cdots-c_df_{n-d}$.
+__Proof.__ The coefficient of $x^n$ in $AB$ is $\sum_{k=0}^na_kb_{n-k}$. It must be $1$ for $n=0$ and $0$ for $n\ge1$: the first condition says $b_0=1$, and for $n\ge1$ the condition is $b_n+\sum_{k\ge1}a_kb_{n-k}=0$, which determines $b_n$ from the earlier coefficients. So $B$ exists and is unique. For the second part, $Q(x)\cdot\frac{P(x)}{Q(x)}=P(x)$ has no terms above $\deg P$, and the coefficient of $x^n$ on the left is $f_n-c_1f_{n-1}-\cdots-c_df_{n-d}$. $\square$
 
 So "the generating function is $P/Q$" and "the sequence satisfies the recurrence read from $Q$, with initial values read from $P$" are the same statement. Closed forms come from factoring $Q$.
 
@@ -82,7 +82,7 @@ So "the generating function is $P/Q$" and "the sequence satisfies the recurrence
 2. If $Q(x)=\prod_i(1-\alpha_ix)^{k_i}$ with distinct $\alpha_i$ and $\deg P<\deg Q$, then $[x^n]\frac{P}{Q}=\sum_ip_i(n)\alpha_i^n$, where $p_i$ is a polynomial of degree less than $k_i$.
 :::
 
-__Proof.__ 1. The product of $k$ geometric series $\frac1{1-\alpha x}$ has, as coefficient of $x^n$, $\alpha^n$ times the number of ways to write $n$ as an ordered sum of $k$ nonnegative integers, which is $\binom{n+k-1}{k-1}$ by stars and bars (C2.7.1). 2. Partial fractions (A2.14.4) write $P/Q$ as a sum of terms $\frac{c}{(1-\alpha_ix)^j}$ with $j\le k_i$, and by part 1 the term contributes $c\binom{n+j-1}{j-1}\alpha_i^n$, a polynomial in $n$ of degree $j-1$ times $\alpha_i^n$.
+__Proof.__ 1. The product of $k$ geometric series $\frac1{1-\alpha x}$ has, as coefficient of $x^n$, $\alpha^n$ times the number of ways to write $n$ as an ordered sum of $k$ nonnegative integers, which is $\binom{n+k-1}{k-1}$ by stars and bars (C2.7.1). 2. Partial fractions (A2.14.4) write $P/Q$ as a sum of terms $\frac{c}{(1-\alpha_ix)^j}$ with $j\le k_i$, and by part 1 the term contributes $c\binom{n+j-1}{j-1}\alpha_i^n$, a polynomial in $n$ of degree $j-1$ times $\alpha_i^n$. $\square$
 
 {{item:e-three}}
 
@@ -115,7 +115,7 @@ An infinite product like $\prod_{k\ge1}\frac1{1-x^k}$ is a series only because e
 Let $f_1,f_2,\dots$ be series with $f_k=1+(\text{terms of degree at least }k)$. Then for each $n$, the coefficient of $x^n$ in $f_1f_2\cdots f_N$ is the same for every $N\ge n$. This common value defines $[x^n]\prod_{k\ge1}f_k$, and products, quotients and cancellations of such products may be checked degree by degree using only the factors with $k\le n$.
 :::
 
-__Proof.__ For $N\ge n$, $f_1\cdots f_{N+1}=f_1\cdots f_N+f_1\cdots f_N\,(f_{N+1}-1)$, and every term of the second product has degree at least $N+1>n$.
+__Proof.__ For $N\ge n$, $f_1\cdots f_{N+1}=f_1\cdots f_N+f_1\cdots f_N\,(f_{N+1}-1)$, and every term of the second product has degree at least $N+1>n$. $\square$
 
 C2.8 used this to cancel $\prod(1+x^k)=\prod\frac{1-x^{2k}}{1-x^k}$. The same cancellation with $d$ in place of $2$ gives a family of identities.
 
@@ -125,7 +125,7 @@ For each $d\ge2$ and $n$, the partitions of $n$ with no part divisible by $d$ ar
 
 __Proof.__ By {{ref:stable}}, compare the products degree by degree:
 $$\begin{aligned}\prod_{k\ge1}\bigl(1+x^k+\cdots+x^{(d-1)k}\bigr)&=\prod_{k\ge1}\frac{1-x^{dk}}{1-x^k}\\&=\prod_{d\nmid k}\frac1{1-x^k},\end{aligned}$$
-because each numerator factor $1-x^{dk}$ cancels the denominator factor with exponent $dk$, and every exponent divisible by $d$ is canceled once. The left side counts partitions with each multiplicity below $d$, the right side partitions with no part divisible by $d$. For the bijection, every positive integer is $md^i$ with $d\nmid m$ in exactly one way, and every multiplicity has exactly one base-$d$ expansion, so the map can be undone: collect the parts $md^i$ with the same $m$ and read their multiplicities as base-$d$ digits.
+because each numerator factor $1-x^{dk}$ cancels the denominator factor with exponent $dk$, and every exponent divisible by $d$ is canceled once. The left side counts partitions with each multiplicity below $d$, the right side partitions with no part divisible by $d$. For the bijection, every positive integer is $md^i$ with $d\nmid m$ in exactly one way, and every multiplicity has exactly one base-$d$ expansion, so the map can be undone: collect the parts $md^i$ with the same $m$ and read their multiplicities as base-$d$ digits. $\square$
 
 The bijection does not keep the number of parts. A part $m$ appearing $e$ times becomes $s_d(e)$ parts, where $s_d(e)$ is the sum of the base-$d$ digits of $e$; the statistic that the identity preserves is the size, and the number of parts changes from $\sum e$ to $\sum s_d(e)$.
 
@@ -141,7 +141,7 @@ $$G_{a,b}(q)=\prod_{i=1}^a\frac{1-q^{b+i}}{1-q^i}.$$
 
 __Proof.__ Call the product $H_{a,b}$; then $H_{0,b}=1$ (an empty product) and $H_{a,0}=1$ (each factor is $1$). The factors $1-q^{b+i}$ with $2\le i\le a$ appear in both $H_{a,b}$ and $H_{a,b-1}$, so
 $$\begin{aligned}&H_{a,b}-H_{a,b-1}\\&\quad=\frac{\prod_{i=2}^a(1-q^{b+i-1})\cdot\bigl((1-q^{a+b})-(1-q^b)\bigr)}{\prod_{i=1}^a(1-q^i)}.\end{aligned}$$
-The last bracket is $q^b(1-q^a)$, and canceling $1-q^a$ leaves $q^b\prod_{i=1}^{a-1}\frac{1-q^{b+i}}{1-q^i}=q^bH_{a-1,b}$. So $H$ satisfies the recursion and the boundary values of $G$, and the two agree by induction on $a+b$.
+The last bracket is $q^b(1-q^a)$, and canceling $1-q^a$ leaves $q^b\prod_{i=1}^{a-1}\frac{1-q^{b+i}}{1-q^i}=q^bH_{a-1,b}$. So $H$ satisfies the recursion and the boundary values of $G$, and the two agree by induction on $a+b$. $\square$
 
 For $a=b=3$, the product $\frac{(1-q^4)(1-q^5)(1-q^6)}{(1-q)(1-q^2)(1-q^3)}$ expands to the polynomial $1+q+2q^2+3q^3+3q^4+3q^5+3q^6+2q^7+q^8+q^9$ found in C3.4 by the recursion. At $q=1$ each factor tends to $\frac{b+i}i$, and the product becomes $\binom{a+b}a$, the number of lattice paths.
 
@@ -164,14 +164,14 @@ Many questions ask for $S_r=\sum_{k\equiv r\pmod m}a_k$, the coefficients of $F(
 The remainder of $F(x)$ on division by $x^m-1$ is $\sum_{r=0}^{m-1}S_rx^r$. The remainder of a product is the remainder of the product of the remainders, so the class sums of $FG$ can be computed from those of $F$ and $G$ by multiplying and reducing exponents modulo $m$, with no division.
 :::
 
-__Proof.__ $x^k-x^r$ is divisible by $x^m-1$ when $k\equiv r\pmod m$, because $x^m\equiv1$ gives $x^k\equiv x^r$. So $F\equiv\sum_rS_rx^r$, and a polynomial of degree less than $m$ is its own remainder. For products, if $F\equiv R$ and $G\equiv T$ then $FG-RT=F(G-T)+(F-R)T$ is divisible by $x^m-1$.
+__Proof.__ $x^k-x^r$ is divisible by $x^m-1$ when $k\equiv r\pmod m$, because $x^m\equiv1$ gives $x^k\equiv x^r$. So $F\equiv\sum_rS_rx^r$, and a polynomial of degree less than $m$ is its own remainder. For products, if $F\equiv R$ and $G\equiv T$ then $FG-RT=F(G-T)+(F-R)T$ is divisible by $x^m-1$. $\square$
 
 :::theorem filter | The roots-of-unity filter | average F over the m-th roots of unity
 Let $\omega=e^{2\pi i/m}$. Then
 $$S_r=\frac1m\sum_{j=0}^{m-1}\omega^{-jr}F(\omega^j).$$
 :::
 
-__Proof.__ The right side is $\sum_ka_k\cdot\frac1m\sum_{j=0}^{m-1}\omega^{j(k-r)}$. If $m\mid k-r$, every term of the inner sum is $1$ and the average is $1$. Otherwise $z=\omega^{k-r}\ne1$ satisfies $z^m=1$, and the geometric sum $\sum_{j=0}^{m-1}z^j=\frac{z^m-1}{z-1}=0$.
+__Proof.__ The right side is $\sum_ka_k\cdot\frac1m\sum_{j=0}^{m-1}\omega^{j(k-r)}$. If $m\mid k-r$, every term of the inner sum is $1$ and the average is $1$. Otherwise $z=\omega^{k-r}\ne1$ satisfies $z^m=1$, and the geometric sum $\sum_{j=0}^{m-1}z^j=\frac{z^m-1}{z-1}=0$. $\square$
 
 {{ref:fig:unity}} shows the fifth roots of unity. The filter needs $F$ only at $m$ points, which is fast when $F$ is a product; but it ends with a division by $m$.
 
@@ -188,7 +188,7 @@ Let $p$ be prime. For polynomials with integer coefficients, $(F+G)^p\equiv F^p+
 $$\binom nk\equiv\prod_i\binom{n_i}{k_i}\pmod p.$$
 :::
 
-__Proof.__ The binomial coefficients $\binom pj$ with $0<j<p$ are divisible by $p$, since $p$ divides $p!$ but not $j!(p-j)!$; this gives the first statement, and by induction on the number of terms $(\sum c_ix^i)^p\equiv\sum c_i^px^{ip}\equiv\sum c_ix^{ip}$, using $c^p\equiv c$ (Fermat). Then $(1+x)^n=\prod_i\bigl((1+x)^{p^i}\bigr)^{n_i}\equiv\prod_i(1+x^{p^i})^{n_i}$. Choosing $x^{k_ip^i}$ from the $i$-th factor, with $0\le k_i\le n_i<p$, gives each exponent $k$ at most once, because base-$p$ expansions are unique; so the coefficient of $x^k$ is $\prod\binom{n_i}{k_i}$, or $0$ if some digit $k_i$ exceeds $n_i$. This is the argument of N2.5.6.
+__Proof.__ The binomial coefficients $\binom pj$ with $0<j<p$ are divisible by $p$, since $p$ divides $p!$ but not $j!(p-j)!$; this gives the first statement, and by induction on the number of terms $(\sum c_ix^i)^p\equiv\sum c_i^px^{ip}\equiv\sum c_ix^{ip}$, using $c^p\equiv c$ (Fermat). Then $(1+x)^n=\prod_i\bigl((1+x)^{p^i}\bigr)^{n_i}\equiv\prod_i(1+x^{p^i})^{n_i}$. Choosing $x^{k_ip^i}$ from the $i$-th factor, with $0\le k_i\le n_i<p$, gives each exponent $k$ at most once, because base-$p$ expansions are unique; so the coefficient of $x^k$ is $\prod\binom{n_i}{k_i}$, or $0$ if some digit $k_i$ exceeds $n_i$. This is the argument of N2.5.6. $\square$
 
 Now the two methods can be compared. Modulo a prime $p$ that divides $m$, the filter's last step, dividing by $m$, is impossible; reducing modulo $x^m-1$ and modulo $p$ together is always possible, because it only multiplies and adds. One more rule: do not cancel a factor. Modulo $x^m-1$, the polynomial $1+x$ can be a factor of zero (for even $m$, $(1+x)(1-x+x^2-\cdots-x^{m-1})=1-x^m\equiv0$), so $(1+x)A\equiv(1+x)B$ does not give $A\equiv B$.
 
@@ -232,7 +232,7 @@ $$C(x)=1+xC(x)^2.$$
 The equation $C=1+xC^2$ has exactly one power series solution, and its coefficients are $c_n=\frac1{n+1}\binom{2n}n$. As a function, $C(x)=\frac{1-\sqrt{1-4x}}{2x}$.
 :::
 
-__Proof.__ Comparing coefficients of $x^n$ for $n\ge1$ gives $c_n=\sum_{i=0}^{n-1}c_ic_{n-1-i}$, and $c_0=1$ from the constant term: every coefficient is forced, so there is one solution. Solving the quadratic $xC^2-C+1=0$ gives $\frac{1\pm\sqrt{1-4x}}{2x}$. With the plus sign the numerator tends to $2$ as $x\to0$, so this branch behaves like $\frac1x$ and is not a power series. With the minus sign, $\sqrt{1-4x}=\sum_k\binom{1/2}k(-4x)^k$ starts $1-2x-\cdots$, the constant terms cancel, and the coefficient of $x^n$ in $\frac{1-\sqrt{1-4x}}{2x}$ is $-\frac12\binom{1/2}{n+1}(-4)^{n+1}=\frac1{n+1}\binom{2n}n$. A check of the first values, $1,1,2,5,14$, against the recursion confirms the branch.
+__Proof.__ Comparing coefficients of $x^n$ for $n\ge1$ gives $c_n=\sum_{i=0}^{n-1}c_ic_{n-1-i}$, and $c_0=1$ from the constant term: every coefficient is forced, so there is one solution. Solving the quadratic $xC^2-C+1=0$ gives $\frac{1\pm\sqrt{1-4x}}{2x}$. With the plus sign the numerator tends to $2$ as $x\to0$, so this branch behaves like $\frac1x$ and is not a power series. With the minus sign, $\sqrt{1-4x}=\sum_k\binom{1/2}k(-4x)^k$ starts $1-2x-\cdots$, the constant terms cancel, and the coefficient of $x^n$ in $\frac{1-\sqrt{1-4x}}{2x}$ is $-\frac12\binom{1/2}{n+1}(-4)^{n+1}=\frac1{n+1}\binom{2n}n$. A check of the first values, $1,1,2,5,14$, against the recursion confirms the branch. $\square$
 
 The split also marks statistics. A path with $k$ returns to the starting level is a sequence of $k$ primitive pieces (up, Dyck path, down), each with series $xC$; so $\frac1{1-y\,xC(x)}$ counts Dyck paths with $y$ marking returns. Because $C(1-xC)=1$ by the equation, $\frac1{1-xC}=C$, and identities such as $C^2=\frac{C-1}x$ turn powers of $C$ into single Catalan numbers.
 
@@ -257,9 +257,27 @@ The split also marks statistics. A path with $k$ returns to the starting level i
 - __Products.__ Infinite products are computed degree by degree; canceling $1-x^{dk}$ exchanges parts not divisible by $d$ with multiplicities below $d$, changing the number of parts; the rectangle's area polynomial is a product, proved by its recursion.
 - __Filters.__ Reducing modulo $x^m-1$ lists the class sums with no division; averaging over roots of unity gives them but divides by $m$; modulo a prime, $(1+x)^p\equiv1+x^p$ reduces exponents, and no factor may be canceled.
 
-### Looking ahead
+### Signals to look for
 
-C3.7 counts colorings up to symmetry: Burnside's lemma is an average over a group, and its division by the size of the group is exact over the integers but meets the same obstacle as the filter when only a remainder is wanted. C3.11 returns to a modulus that divides the size of the group.`
+- Objects counted by size and by a second statistic: a marker $y$, then set it to $1$, $0$ or $1+y$.
+- A rational generating function, or a recurrence with known initial terms: read the recurrence from the denominator; a repeated pole gives a polynomial factor.
+- Partitions with restricted parts or multiplicities: an infinite product, worked degree by degree, and a canceled factor that exchanges one condition for another.
+- Coefficients summed by exponent class: the remainder modulo $x^m-1$, or the average over roots of unity when division is allowed.
+- A coefficient or a binomial coefficient modulo a prime: $(1+x)^p\equiv1+x^p$.
+- A structure that splits at its first return: the Catalan equation.
+
+### Where this goes next
+
+Chapter C3.7 counts colorings up to symmetry: Burnside's lemma is an average over a group, and its division by the size of the group is exact over the integers but meets the same obstacle as the filter when only a remainder is wanted. Chapter C3.11 returns to a modulus that divides the size of the group.
+
+### Reference cards
+
+- [[generating-function-method]] Counting by multiplying series.
+- [[linear-recurrence]] The recurrence read from a denominator.
+- [[partitions]] Partition products and the identities they prove.
+- [[roots-of-unity-filter]] Sums of coefficients by exponent class.
+- [[lucas-theorem]] Binomial coefficients modulo a prime.
+- [[catalan-numbers]] The Catalan series and its coefficients.`
   },
   items: {
     "e-open": {
@@ -411,7 +429,7 @@ __The series.__ By {{ref:inverse}}, $\sum_{n\ge0}T_nx^n=\frac1{1-2x-2x^2}$. The 
       kind: "practice",
       slug: "2019-pumac-division-a-algebra-7",
       answer: "27",
-      hints: [String.raw`Put $A(y,z)=\sum a_{m,n}y^mz^n$. Multiply by $1-z-z^2-yz+yz^2$; which terms survive?`],
+      hints: [String.raw`With $A(y,z)=\sum a_{m,n}y^mz^n$, which polynomial times $A$ does the recurrence make simple, and which terms survive?`],
       solution: String.raw`__The series.__ Let $A(y,z)=\sum a_{m,n}y^mz^n$. Rule (d), and rule (c) for $m=0$, say that $A\cdot(1-z-z^2-yz+yz^2)$ has no terms with $n\ge2$. The terms with $n\le1$ come from $a_{0,0}=1$, $a_{1,1}=1$ and the products with the low terms: the constant $1$, then $-z$ from $1\cdot(-z)$, and $yz-yz=0$ from $a_{1,1}$ and $a_{0,0}\cdot(-yz)$. So
 $$A(y,z)=\frac{1-z}{1-z-z^2-yz+yz^2}.$$
 
@@ -653,7 +671,7 @@ __Modulo 2017.__ By {{ref:frob}}, $(x^2-3x+1)^{2017}\equiv x^{4034}-3x^{2017}+1$
       kind: "practice",
       title: "Seven of fourteen",
       answer: "492",
-      hints: [String.raw`Mark the size by $y$ and the sum by $x$: $\prod_{k=1}^{14}(1+yx^k)$. Filter in $x$ modulo $7$. What is $\prod_{r=0}^{6}(1+y\omega^r)$?`],
+      hints: [String.raw`Which product in two variables records both the size and the sum of a subset? After a filter on the sum modulo $7$, what is $\prod_{r=0}^{6}(1+y\omega^r)$?`],
       problem: String.raw`How many $7$-element subsets of $\{1,2,\dots,14\}$ have a sum divisible by $7$?`,
       solution: String.raw`__Two markers.__ $F(x,y)=\prod_{k=1}^{14}(1+yx^k)$; the answer is $[y^7]$ of the class sum $S_0$ in $x$ for $m=7$, which by {{ref:filter}} is $\frac17\sum_{j=0}^6[y^7]F(\omega^j,y)$.
 
@@ -665,7 +683,7 @@ So the number is $\frac{3432+6\cdot2}7=\frac{3444}7=\boxed{492}$. The same compu
       kind: "practice",
       slug: "2014-hmmt-february-algebra-10",
       answer: "28",
-      hints: [String.raw`Write $[d\mid n]$ with the filter: $\frac1d\sum_{j=0}^{d-1}e^{2\pi ijn/d}$. Which geometric sequences $\zeta^n$ appear in $f_9$, and with what coefficients?`, String.raw`A recurrence of order $m$ makes the generating function a rational function with a denominator of degree at most $m$. How many poles does $\sum f_9(n)x^n$ have?`],
+      hints: [String.raw`What does a filter make of $[d\mid n]$? Which geometric sequences $\zeta^n$ then appear in $f_9$, and with what coefficients?`, String.raw`A recurrence of order $m$ makes the generating function a rational function with a denominator of degree at most $m$. How many poles does $\sum f_9(n)x^n$ have?`],
       solution: String.raw`__The filter.__ $f_9(n)=\sum_{d=1}^9[d\mid n]=\sum_{d=1}^9\frac1d\sum_{j=0}^{d-1}e^{2\pi ijn/d}$ by {{ref:filter}}. Collect the terms by $\zeta=e^{2\pi ij/d}$ in lowest terms: $\zeta$ has some order $e\le9$, and its coefficient is $\sum_{e\mid d\le9}\frac1d>0$. So $f_9(n)=\sum_\zeta c_\zeta\zeta^n$ over the roots of unity of order at most $9$, all with $c_\zeta\ne0$. There are $1+\sum_{e=2}^9\varphi(e)=1+1+2+2+4+2+6+4+6=28$ of them.
 
 __The order.__ Then $\sum_nf_9(n)x^n=\sum_\zeta\frac{c_\zeta}{1-\zeta x}$ has exactly $28$ distinct poles, so in lowest terms its denominator is $\prod_\zeta(1-\zeta x)$, of degree $28$. A recurrence $f_9(n)=\sum_{j=1}^mb_jf_9(n-j)$ for all $n>m$ means, by {{ref:inverse}}, that $(1-\sum b_jx^j)\sum f_9(n)x^n$ is a polynomial, so $1-\sum b_jx^j$ is a multiple of that denominator and $m\ge28$. With $m=28$ the denominator itself works, and its coefficients are real because the roots come in conjugate pairs. The answer is $\boxed{28}$.`

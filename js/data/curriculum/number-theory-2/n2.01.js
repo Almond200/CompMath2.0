@@ -34,7 +34,7 @@ Not every nonzero residue has one. Modulo $6$, the multiples of $4$ are $0,4,2,0
 The integer $a$ has an inverse modulo $m$ if and only if $\gcd(a,m)=1$. The inverse is then unique modulo $m$.
 :::
 
-If $ab\equiv1\pmod m$, then $ab-1=km$ for some integer $k$, so every common divisor of $a$ and $m$ divides $ab-km=1$: $\gcd(a,m)=1$. Conversely, if $\gcd(a,m)=1$, Bézout's identity gives integers $x,y$ with $ax+my=1$, and then $ax\equiv1\pmod m$. For uniqueness, if $ab\equiv ab'\equiv1$, then $b\equiv b(ab')=(ba)b'\equiv b'$.
+__Proof.__ If $ab\equiv1\pmod m$, then $ab-1=km$ for some integer $k$, so every common divisor of $a$ and $m$ divides $ab-km=1$: $\gcd(a,m)=1$. Conversely, if $\gcd(a,m)=1$, Bézout's identity gives integers $x,y$ with $ax+my=1$, and then $ax\equiv1\pmod m$. For uniqueness, if $ab\equiv ab'\equiv1$, then $b\equiv b(ab')=(ba)b'\equiv b'$. $\square$
 
 {{item:c-inv7}}
 
@@ -69,7 +69,7 @@ For small moduli, trying multiples is quick. For larger ones, run the Euclidean 
 Let $d=\gcd(a,m)$. The congruence $ax\equiv b\pmod m$ has a solution if and only if $d\mid b$. In that case, writing $a=da'$, $b=db'$, $m=dm'$, it is equivalent to $a'x\equiv b'\pmod{m'}$, whose solutions form one class modulo $m'$; that class is $d$ different classes modulo $m$.
 :::
 
-If $x$ is a solution, then $ax-b$ is a multiple of $m$, so $d$ divides $ax$ and $ax-b$, hence divides $b$. If $d\mid b$, then $ax-b=km$ is the same equation as $a'x-b'=km'$ (divide by $d$), so $ax\equiv b\pmod m$ exactly when $a'x\equiv b'\pmod{m'}$. Since $\gcd(a',m')=1$, that holds exactly for $x\equiv a'^{-1}b'\pmod{m'}$ ({{ref:thm-unit}}). Finally, a class $x_0+m'\mathbb Z$ meets the residues $0,\dots,m-1$ in $x_0,\,x_0+m',\dots,x_0+(d-1)m'$: $d$ values.
+__Proof.__ If $x$ is a solution, then $ax-b$ is a multiple of $m$, so $d$ divides $ax$ and $ax-b$, hence divides $b$. If $d\mid b$, then $ax-b=km$ is the same equation as $a'x-b'=km'$ (divide by $d$), so $ax\equiv b\pmod m$ exactly when $a'x\equiv b'\pmod{m'}$. Since $\gcd(a',m')=1$, that holds exactly for $x\equiv a'^{-1}b'\pmod{m'}$ ({{ref:thm-unit}}). Finally, a class $x_0+m'\mathbb Z$ meets the residues $0,\dots,m-1$ in $x_0,\,x_0+m',\dots,x_0+(d-1)m'$: $d$ values. $\square$
 
 {{item:ex-lin}}
 
@@ -90,13 +90,13 @@ $$x\equiv a_1\pmod{m_1},\quad\dots,\quad x\equiv a_k\pmod{m_k}$$
 has a solution, and any two solutions are congruent modulo $M$.
 :::
 
-__Uniqueness.__ If $x$ and $y$ are solutions, each $m_i$ divides $x-y$. If coprime $a$ and $b$ both divide $N$, then $N=ak$ and $b\mid ak$, so $b\mid k$ (Euclid's lemma) and $ab\mid N$. Applying this one modulus at a time, $M\mid x-y$.
+__Proof.__ __Uniqueness.__ If $x$ and $y$ are solutions, each $m_i$ divides $x-y$. If coprime $a$ and $b$ both divide $N$, then $N=ak$ and $b\mid ak$, so $b\mid k$ (Euclid's lemma) and $ab\mid N$. Applying this one modulus at a time, $M\mid x-y$.
 
 __Existence, by counting.__ Send each residue $x$ modulo $M$ to its list of remainders $(x\bmod m_1,\dots,x\bmod m_k)$. By uniqueness, different residues give different lists. There are $M$ residues and $m_1m_2\cdots m_k=M$ possible lists, so every list is reached.
 
 __Existence, by construction.__ Let $M_i=M/m_i$. It is coprime to $m_i$, so it has an inverse $u_i$ modulo $m_i$. Then
 $$x=a_1M_1u_1+\dots+a_kM_ku_k$$
-works: modulo $m_i$, every term except the $i$-th contains the factor $m_i$, and the $i$-th is $a_i(M_iu_i)\equiv a_i$.
+works: modulo $m_i$, every term except the $i$-th contains the factor $m_i$, and the $i$-th is $a_i(M_iu_i)\equiv a_i$. $\square$
 
 The counting proof is a picture. Write $0,1,\dots,14$ in a table whose row is the remainder modulo $3$ and whose column is the remainder modulo $5$:
 
@@ -132,7 +132,7 @@ In practice the fastest method is to satisfy the conditions one at a time. To so
 The system $x\equiv a\pmod m$, $x\equiv b\pmod n$ has a solution if and only if $a\equiv b\pmod{\gcd(m,n)}$. Its solutions then form one class modulo $\operatorname{lcm}(m,n)$.
 :::
 
-Let $g=\gcd(m,n)$ and $L=\operatorname{lcm}(m,n)$. If $x$ is a solution, $g$ divides both $x-a$ and $x-b$, hence $a-b$. Conversely, write $x=a+mt$; the second condition becomes $mt\equiv b-a\pmod n$, which by {{ref:thm-linear}} is solvable exactly when $g\mid b-a$, and then determines $t$ modulo $n/g$. So $x=a+mt$ is determined modulo $m\cdot\frac ng=L$.
+__Proof.__ Let $g=\gcd(m,n)$ and $L=\operatorname{lcm}(m,n)$. If $x$ is a solution, $g$ divides both $x-a$ and $x-b$, hence $a-b$. Conversely, write $x=a+mt$; the second condition becomes $mt\equiv b-a\pmod n$, which by {{ref:thm-linear}} is solvable exactly when $g\mid b-a$, and then determines $t$ modulo $n/g$. So $x=a+mt$ is determined modulo $m\cdot\frac ng=L$. $\square$
 
 Two consequences are used constantly:
 
@@ -181,7 +181,7 @@ Some systems hide a shortcut: when $x\equiv-2$ modulo several of the moduli, or 
 Let $f$ be a polynomial with integer coefficients and let $N(m)$ be the number of residues $x$ modulo $m$ with $f(x)\equiv0\pmod m$. If $\gcd(m_1,m_2)=1$, then $N(m_1m_2)=N(m_1)\,N(m_2)$.
 :::
 
-$f(x)\equiv0\pmod{m_1m_2}$ holds exactly when it holds modulo $m_1$ and modulo $m_2$, and $f(x)\bmod m_i$ depends only on $x\bmod m_i$. By {{ref:thm-crt}}, choosing $x$ modulo $m_1m_2$ is the same as choosing $x$ modulo $m_1$ and modulo $m_2$ independently.
+__Proof.__ $f(x)\equiv0\pmod{m_1m_2}$ holds exactly when it holds modulo $m_1$ and modulo $m_2$, and $f(x)\bmod m_i$ depends only on $x\bmod m_i$. By {{ref:thm-crt}}, choosing $x$ modulo $m_1m_2$ is the same as choosing $x$ modulo $m_1$ and modulo $m_2$ independently. $\square$
 
 So it is enough to count modulo prime powers. For the congruence $x^2\equiv x$ that is easy.
 
@@ -189,7 +189,9 @@ So it is enough to count modulo prime powers. For the congruence $x^2\equiv x$ t
 If $m>1$ has exactly $k$ distinct prime factors, then $x^2\equiv x\pmod m$ has exactly $2^k$ solutions modulo $m$.
 :::
 
-Modulo a prime power $p^e$: $p^e\mid x(x-1)$, and $x$ and $x-1$ are coprime, so all the factors $p$ lie in one of them: $x\equiv0$ or $x\equiv1\pmod{p^e}$. That is $2$ solutions for each prime power, and {{ref:thm-mult}} multiplies them. The same argument fails for a composite modulus directly: $3\cdot4\equiv0\pmod{12}$ although neither factor is $0$, which is why the count is made prime power by prime power.
+__Proof.__ Modulo a prime power $p^e$: $p^e\mid x(x-1)$, and $x$ and $x-1$ are coprime, so all the factors $p$ lie in one of them: $x\equiv0$ or $x\equiv1\pmod{p^e}$. That is $2$ solutions for each prime power, and {{ref:thm-mult}} multiplies them. $\square$
+
+The same argument fails for a composite modulus directly: $3\cdot4\equiv0\pmod{12}$ although neither factor is $0$, which is why the count is made prime power by prime power.
 
 {{item:ex-mod60}}
 
@@ -227,7 +229,9 @@ Chapter N2.2 uses the CRT to compute powers modulo composite numbers, N2.4 uses 
 
 ### Reference cards
 
-Short reference versions: [[crt]], [[modular-inverse]] and [[crt-solution-counting]].`
+- [[crt]] One solution modulo the product, for pairwise coprime moduli.
+- [[modular-inverse]] An inverse modulo $m$, which exists exactly for numbers coprime to $m$.
+- [[crt-solution-counting]] Solution counts multiply over coprime factors of the modulus.`
   },
   items: {
     "open-bus": {

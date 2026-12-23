@@ -32,7 +32,7 @@ Three points that are not on a line always lie on exactly one circle, as Section
 Three points that are not on one line lie on exactly one circle. Three points on one line lie on no circle.
 :::
 
-The center of a circle through $A$, $B$ and $C$ is equidistant from $A$ and $B$, so it lies on the perpendicular bisector of $AB$; likewise it lies on the perpendicular bisector of $BC$ (G1.6.1). Conversely, a point on both bisectors is equidistant from all three points and is the center of a circle through them. So the circles through $A$, $B$, $C$ correspond to the common points of the two bisectors. The bisectors are perpendicular to $AB$ and to $BC$, so they are parallel exactly when $AB$ and $BC$ are parallel, that is, when $A$, $B$, $C$ are on one line. Otherwise two non-parallel lines meet in exactly one point: one center, one circle. If the points are on one line, the bisectors are parallel and distinct, and there is no circle. This center is the circumcenter of triangle $ABC$ ({{ref:fig:three-points}}).
+__Proof.__ The center of a circle through $A$, $B$ and $C$ is equidistant from $A$ and $B$, so it lies on the perpendicular bisector of $AB$; likewise it lies on the perpendicular bisector of $BC$ (G1.6.1). Conversely, a point on both bisectors is equidistant from all three points and is the center of a circle through them. So the circles through $A$, $B$, $C$ correspond to the common points of the two bisectors. The bisectors are perpendicular to $AB$ and to $BC$, so they are parallel exactly when $AB$ and $BC$ are parallel, that is, when $A$, $B$, $C$ are on one line. Otherwise two non-parallel lines meet in exactly one point: one center, one circle. If the points are on one line, the bisectors are parallel and distinct, and there is no circle. This center is the circumcenter of triangle $ABC$ ({{ref:fig:three-points}}). $\square$
 
 {{fig:three-points}}
 
@@ -69,13 +69,13 @@ If $ABCD$ is a cyclic quadrilateral, with its vertices in this order on the circ
 
 {{fig:opposite}}
 
-The angle at $A$ is the inscribed angle $\angle DAB$; it stands on the arc $BCD$ that does not contain $A$, so it is half of that arc. The angle at $C$ stands on the other arc, $DAB$. The two arcs make up the whole circle, $360^\circ$, so the two angles add to half of that, $180^\circ$ ({{ref:fig:opposite}}). The same argument works for $B$ and $D$.
+__Proof.__ The angle at $A$ is the inscribed angle $\angle DAB$; it stands on the arc $BCD$ that does not contain $A$, so it is half of that arc. The angle at $C$ stands on the other arc, $DAB$. The two arcs make up the whole circle, $360^\circ$, so the two angles add to half of that, $180^\circ$ ({{ref:fig:opposite}}). The same argument works for $B$ and $D$. $\square$
 
 :::corollary cor-exterior | Exterior angle | exterior-angle property
 In a cyclic quadrilateral, an exterior angle equals the interior angle at the opposite vertex.
 :::
 
-An exterior angle at $B$ is $180^\circ-\angle B$, and so is $\angle D$.
+__Proof.__ An exterior angle at $B$ is $180^\circ-\angle B$, and so is $\angle D$. $\square$
 
 The opposite-angle theorem is one of two facts that make a cyclic quadrilateral useful. The other you already have: inscribed angles on the same arc are equal (Section G2.2.1). In a cyclic quadrilateral $ABCD$ this gives four pairs of equal angles between a side and a diagonal, such as $\angle BAC=\angle BDC$, both standing on arc $BC$. They move angle information across the figure, and they make triangles similar.
 
@@ -89,7 +89,7 @@ The opposite-angle theorem is one of two facts that make a cyclic quadrilateral 
 A cyclic parallelogram is a rectangle. A cyclic trapezoid is isosceles.
 :::
 
-In a parallelogram, opposite angles are equal; if they also add to $180^\circ$, each is $90^\circ$. In a cyclic trapezoid $ABCD$ with $AB\parallel CD$, the alternate angles $\angle ABD$ and $\angle BDC$ are equal; they are inscribed angles on the arcs $AD$ and $BC$, so those arcs are equal, and equal arcs have equal chords: $AD=BC$.
+__Proof.__ In a parallelogram, opposite angles are equal; if they also add to $180^\circ$, each is $90^\circ$. In a cyclic trapezoid $ABCD$ with $AB\parallel CD$, the alternate angles $\angle ABD$ and $\angle BDC$ are equal; they are inscribed angles on the arcs $AD$ and $BC$, so those arcs are equal, and equal arcs have equal chords: $AD=BC$. $\square$
 
 {{item:c-which}}
 
@@ -122,12 +122,12 @@ If $C$ and $D$ lie on the same side of line $AB$ and $\angle ACB=\angle ADB$, th
 
 {{fig:equal-angle-test}}
 
-Let $\omega$ be the circle through $A$, $B$, $C$ (the {{ref:thm-three}}), and suppose $D$ is not on it. Let $M$ be the midpoint of $AB$; it is inside $\omega$, being the midpoint of a chord. We find a point $D'$ of $\omega$ on the same side of $AB$ as $C$ and $D$ ({{ref:fig:equal-angle-test}}):
+__Proof.__ Let $\omega$ be the circle through $A$, $B$, $C$ (the {{ref:thm-three}}), and suppose $D$ is not on it. Let $M$ be the midpoint of $AB$; it is inside $\omega$, being the midpoint of a chord. We find a point $D'$ of $\omega$ on the same side of $AB$ as $C$ and $D$ ({{ref:fig:equal-angle-test}}):
 
 - if $D$ is inside $\omega$, the ray from $M$ through $D$ starts inside the circle, so it leaves it at a point $D'$ beyond $D$;
 - if $D$ is outside $\omega$, the segment from $D$ to $M$ ends inside the circle, so it crosses it at a point $D'$ between $D$ and $M$.
 
-Either way $\angle AD'B=\angle ACB$, by the inscribed angle theorem. And one of the points $D$, $D'$ lies on a segment from the other to $M$, so it is inside the triangle that $A$ and $B$ form with the other. A point $X$ inside a triangle $ABY$ sees $AB$ under a larger angle than $Y$: extend $AX$ to meet $BY$ at $Z$; then $\angle AXB>\angle AZB>\angle AYB$, since each is an exterior angle of a triangle ($XZB$, then $AZY$). So $\angle ADB>\angle AD'B$ when $D$ is inside $\omega$, and $\angle ADB<\angle AD'B$ when it is outside. Either way $\angle ADB\ne\angle ACB$, a contradiction, so $D$ is on $\omega$.
+Either way $\angle AD'B=\angle ACB$, by the inscribed angle theorem. And one of the points $D$, $D'$ lies on a segment from the other to $M$, so it is inside the triangle that $A$ and $B$ form with the other. A point $X$ inside a triangle $ABY$ sees $AB$ under a larger angle than $Y$: extend $AX$ to meet $BY$ at $Z$; then $\angle AXB>\angle AZB>\angle AYB$, since each is an exterior angle of a triangle ($XZB$, then $AZY$). So $\angle ADB>\angle AD'B$ when $D$ is inside $\omega$, and $\angle ADB<\angle AD'B$ when it is outside. Either way $\angle ADB\ne\angle ACB$, a contradiction, so $D$ is on $\omega$. $\square$
 
 ### Opposite angles
 
@@ -137,7 +137,7 @@ If a convex quadrilateral $ABCD$ has $\angle A+\angle C=180^\circ$, then it is c
 
 {{fig:opposite-test}}
 
-Let $\omega$ be the circle through $A$, $B$, $D$, and let $C'$ be any point of $\omega$ on the arc $BD$ that does not contain $A$ ({{ref:fig:opposite-test}}). Then $ABC'D$ is cyclic, so $\angle BC'D=180^\circ-\angle A=\angle BCD$. The points $C$ and $C'$ lie on the same side of $BD$ (the side away from $A$, because $ABCD$ is convex), so the {{ref:thm-equal}} puts $C$ on the circle through $B$, $D$, $C'$, which is $\omega$.
+__Proof.__ Let $\omega$ be the circle through $A$, $B$, $D$, and let $C'$ be any point of $\omega$ on the arc $BD$ that does not contain $A$ ({{ref:fig:opposite-test}}). Then $ABC'D$ is cyclic, so $\angle BC'D=180^\circ-\angle A=\angle BCD$. The points $C$ and $C'$ lie on the same side of $BD$ (the side away from $A$, because $ABCD$ is convex), so the {{ref:thm-equal}} puts $C$ on the circle through $B$, $D$, $C'$, which is $\omega$. $\square$
 
 ### Right angles on a common segment
 
@@ -151,7 +151,11 @@ If segments $AB$ and $CD$ cross at a point $P$ inside both, and $PA\cdot PB=PC\c
 
 {{fig:crossing-products}}
 
-This is the converse that Chapter G2.2 asked for ({{ref:fig:crossing-products}}). The equation says $\dfrac{PA}{PC}=\dfrac{PD}{PB}$, and the angles $\angle APC$ and $\angle DPB$ are vertical angles, so triangles $PAC$ and $PDB$ are similar (SAS). Hence $\angle CAB=\angle CDB$. Because the segments cross, $A$, $C$, $B$, $D$ are the vertices of a convex quadrilateral in that order, so $A$ and $D$ lie on the same side of line $CB$, and the {{ref:thm-equal}} finishes. Chapter G2.4 extends this test to lines that meet outside the circle.
+This is the converse that Chapter G2.2 asked for ({{ref:fig:crossing-products}}).
+
+__Proof.__ The equation says $\dfrac{PA}{PC}=\dfrac{PD}{PB}$, and the angles $\angle APC$ and $\angle DPB$ are vertical angles, so triangles $PAC$ and $PDB$ are similar (SAS). Hence $\angle CAB=\angle CDB$. Because the segments cross, $A$, $C$, $B$, $D$ are the vertices of a convex quadrilateral in that order, so $A$ and $D$ lie on the same side of line $CB$, and the {{ref:thm-equal}} finishes. $\square$
+
+Chapter G2.4 extends this test to lines that meet outside the circle.
 
 {{item:c-products}}
 
@@ -229,7 +233,10 @@ Chapter G2.4 makes the choice of test the main skill, adds the tangent–chord a
 
 ### Reference cards
 
-Short reference versions: [[cyclic-opposite-angles]], [[cyclic-equal-angles]], [[concyclicity-tests]] and [[cyclic-perpendicular-diagonals]].`
+- [[cyclic-opposite-angles]] Opposite angles of a cyclic quadrilateral are supplementary.
+- [[cyclic-equal-angles]] Angles on the same chord and the same side are equal.
+- [[concyclicity-tests]] The angle conditions that prove four points lie on a circle.
+- [[cyclic-perpendicular-diagonals]] What perpendicular diagonals add to a cyclic quadrilateral.`
   },
   items: {
     "open-3pts": {

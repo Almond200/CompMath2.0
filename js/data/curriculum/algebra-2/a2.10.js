@@ -38,7 +38,7 @@ and if no term is $0$,
 $$a_n=a_1\prod_{k=1}^{n-1}\frac{a_{k+1}}{a_k}.$$
 :::
 
-__Proof.__ In the sum, each of $a_2,\dots,a_{n-1}$ appears once with a plus sign and once with a minus sign, and what is left is $a_n-a_1$ (A1.9). In the product, each of $a_2,\dots,a_{n-1}$ appears once in a numerator and once in a denominator, and what is left is $\frac{a_n}{a_1}$.
+__Proof.__ In the sum, each of $a_2,\dots,a_{n-1}$ appears once with a plus sign and once with a minus sign, and what is left is $a_n-a_1$ (A1.9). In the product, each of $a_2,\dots,a_{n-1}$ appears once in a numerator and once in a denominator, and what is left is $\frac{a_n}{a_1}$. $\square$
 
 So a recurrence $a_{n+1}=a_n+d(n)$ is solved by a sum, and $a_{n+1}=r(n)\,a_n$ by a product. In {{ref:c-diff}}, $a_n=1+(3+9+\dots+3^{n-1})=\frac{3^n-1}2$.
 
@@ -68,7 +68,7 @@ Let $a_{n+1}=pa_n+q$ with $p\ne1$, and let $c=\dfrac q{1-p}$, the number with $c
 $$a_n=c+p^{\,n-1}\left(a_1-c\right).$$
 :::
 
-__Proof.__ Subtract $c=pc+q$ from $a_{n+1}=pa_n+q$: $a_{n+1}-c=p(a_n-c)$. So the sequence $a_n-c$ is geometric with ratio $p$, and $a_n-c=p^{n-1}(a_1-c)$ (A1.9).
+__Proof.__ Subtract $c=pc+q$ from $a_{n+1}=pa_n+q$: $a_{n+1}-c=p(a_n-c)$. So the sequence $a_n-c$ is geometric with ratio $p$, and $a_n-c=p^{n-1}(a_1-c)$ (A1.9). $\square$
 
 The number $c$ is a __fixed point__ of the map $x\mapsto px+q$ (A2.8.2): a sequence that starts at $c$ stays there. Every other sequence is $c$ plus a geometric sequence, and the distance from $c$ is multiplied by $p$ at each step. In {{ref:open-double}}, $c=-1$ and $a_n+1=2^{n-1}(a_1+1)=2^n$.
 
@@ -102,7 +102,7 @@ Let $a_{n+1}=p_na_n+q_n$ for $n\ge0$, with every $p_n\ne0$. Put $P_0=1$ and $P_n
 $$a_n=P_n\left(a_0+\sum_{k=0}^{n-1}\frac{q_k}{P_{k+1}}\right).$$
 :::
 
-__Proof.__ Divide $a_{n+1}=p_na_n+q_n$ by $P_{n+1}=p_nP_n$: $\dfrac{a_{n+1}}{P_{n+1}}=\dfrac{a_n}{P_n}+\dfrac{q_n}{P_{n+1}}$. The differences of $b_n$ are known, and {{ref:thm-telescope}} adds them up; $b_0=a_0$.
+__Proof.__ Divide $a_{n+1}=p_na_n+q_n$ by $P_{n+1}=p_nP_n$: $\dfrac{a_{n+1}}{P_{n+1}}=\dfrac{a_n}{P_n}+\dfrac{q_n}{P_{n+1}}$. The differences of $b_n$ are known, and {{ref:thm-telescope}} adds them up; $b_0=a_0$. $\square$
 
 In {{ref:c-normal}}, $P_n=2^n$ and $\frac{q_n}{P_{n+1}}=\frac{2^{n+1}}{2^{n+1}}=1$, so $b_n=n$ and $a_n=n\cdot2^n$. The method always works; the work is in the sum.
 
@@ -151,7 +151,7 @@ $$\begin{aligned}&(n+2)r^{n+2}-p(n+1)r^{n+1}-qnr^n\\&\quad=r^n\Bigl(n\left(r^2-p
 
 __The initial terms can be matched.__ In part 1 we need $A+B=a_0$ and $Ar_1+Br_2=a_1$. Subtracting $r_1$ times the first equation from the second gives $B(r_2-r_1)=a_1-r_1a_0$, and $r_2\ne r_1$, so there is exactly one solution. In part 2 we need $A=a_0$ and $(A+B)r=a_1$; since $q=-r^2\ne0$, $r\ne0$ and $B=\frac{a_1}r-a_0$.
 
-__Nothing else is a solution.__ The formula with these $A,B$ obeys the recurrence and has the right initial terms, so it is the sequence (Section A2.10.1).
+__Nothing else is a solution.__ The formula with these $A,B$ obeys the recurrence and has the right initial terms, so it is the sequence (Section A2.10.1). $\square$
 
 {{item:c-double}}
 
@@ -204,7 +204,7 @@ Consequently, for $a_{n+1}=f(a_n)$, as long as no denominator is $0$:
 __Proof.__ Since $p\alpha+q=\alpha(r\alpha+s)$, we have $q-s\alpha=r\alpha^2-p\alpha$, and
 $$\begin{aligned}f(x)-\alpha&=\frac{px+q-\alpha(rx+s)}{rx+s}\\&=\frac{(p-r\alpha)x-\alpha(p-r\alpha)}{rx+s}.\end{aligned}$$
 For part 1, divide this identity by the same identity for $\beta$; the factor $rx+s$ cancels. For part 2, the double root is $\alpha=\frac{p-s}{2r}$, so $p-r\alpha=\frac{p+s}2=r\alpha+s$. Write $rx+s=r(x-\alpha)+(r\alpha+s)$; then
-$$\frac1{f(x)-\alpha}=\frac{r(x-\alpha)+r\alpha+s}{(p-r\alpha)(x-\alpha)}=\frac{2r}{p+s}+\frac1{x-\alpha}.$$
+$$\begin{aligned}\frac1{f(x)-\alpha}&=\frac{r(x-\alpha)+r\alpha+s}{(p-r\alpha)(x-\alpha)}\\&=\frac{2r}{p+s}+\frac1{x-\alpha}.\qquad\square\end{aligned}$$
 
 In {{ref:c-recip}}, the only fixed point of $\frac x{1+x}$ is $0$, and $\frac{2r}{p+s}=1$: the reciprocals go up by $1$ at each step. A recurrence of order two can have the same structure. In the next Example the reciprocals form an arithmetic sequence, though the terms depend on the two terms before them.
 
@@ -259,7 +259,7 @@ Let $a_{n+1}=pa_n+q$ with $p\ne1$, and $c=\frac q{1-p}$.
 4. If $\lvert p\rvert>1$ and $a_1\ne c$, then $\lvert a_n-c\rvert$ grows without bound.
 :::
 
-__Proof.__ By {{ref:thm-affine}}, $a_n-c=p^{n-1}(a_1-c)$, and each case is a statement about $p^{n-1}$: it tends to $0$ when $\lvert p\rvert<1$, it alternates between $1$ and $-1$ when $p=-1$, and $\lvert p\rvert^{n-1}$ grows without bound when $\lvert p\rvert>1$.
+__Proof.__ By {{ref:thm-affine}}, $a_n-c=p^{n-1}(a_1-c)$, and each case is a statement about $p^{n-1}$: it tends to $0$ when $\lvert p\rvert<1$, it alternates between $1$ and $-1$ when $p=-1$, and $\lvert p\rvert^{n-1}$ grows without bound when $\lvert p\rvert>1$. $\square$
 
 ### Possible limits and actual limits
 
@@ -333,7 +333,11 @@ Chapter C2.5 sets up recurrences from counting problems. A2.11 turns to inequali
 
 ### Reference cards
 
-Short reference versions: [[telescoping]], [[first-order-recurrence]], [[linear-recurrence]], [[binets-formula]] and [[infinite-nest]].`
+- [[telescoping]] Differences that add, and ratios that multiply, down to the two ends.
+- [[first-order-recurrence]] $a_{n+1}=pa_n+q$, made geometric by a shift by its fixed point.
+- [[linear-recurrence]] Second-order linear recurrences, solved by the characteristic equation.
+- [[binets-formula]] The Fibonacci numbers in closed form.
+- [[infinite-nest]] An infinite nested expression as the limit of its truncations.`
   },
   items: {
     "open-double": {

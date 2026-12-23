@@ -31,7 +31,7 @@ Let $X$ be a signed set and $\iota:X\to X$ a map with $\iota(\iota(x))=x$ for ev
 $$\sum_{x\in X}\varepsilon(x)=\sum_{x\in F}\varepsilon(x).$$
 :::
 
-__Proof.__ Because $\iota$ undoes itself, the elements outside $F$ fall into pairs $\{x,\iota(x)\}$ of two different elements, and every such element lies in exactly one pair. The two signs in a pair are opposite, so each pair contributes $0$.
+__Proof.__ Because $\iota$ undoes itself, the elements outside $F$ fall into pairs $\{x,\iota(x)\}$ of two different elements, and every such element lies in exactly one pair. The two signs in a pair are opposite, so each pair contributes $0$. $\square$
 
 The work is always in building $\iota$. The usual recipe is to __toggle the first available defect__:
 1. Fix an order on the places where a change can be made (the elements $1,2,\dots,n$, or the positions of a word).
@@ -79,7 +79,7 @@ __Proof.__ 1. Both sides count pairs ($p$, $b$) with $p\in b$.
 
 2. The left side counts triples ($b$, $p$, $q$) with $p,q\in b$, the two marks allowed to coincide. The triples with $p=q$ number $\sum_b|b|=\sum_pd(p)$ by part 1; for fixed $p\ne q$ the triples number $\lambda(p,q)$.
 
-3. $E[X(X-1)]$ is the average over blocks of $|b|(|b|-1)$, the number of ordered pairs of different points of $b$.
+3. $E[X(X-1)]$ is the average over blocks of $|b|(|b|-1)$, the number of ordered pairs of different points of $b$. $\square$
 
 The mean $E[X]$ counts one mark; the second factorial moment $E[X(X-1)]$ counts two different marks. Together they give $E[X^2]$ and the variance, without the distribution of $X$.
 
@@ -101,7 +101,7 @@ $$\sum_i\binom{d_i}2\ge(m-r)\binom q2+r\binom{q+1}2,$$
 with equality exactly when every $d_i$ is $q$ or $q+1$.
 :::
 
-__Proof.__ If $d_i\ge d_j+2$, replace $d_i,d_j$ by $d_i-1,d_j+1$. The sum changes by $\binom{d_i-1}2+\binom{d_j+1}2-\binom{d_i}2-\binom{d_j}2=d_j-(d_i-1)\le-1$. Each such move lowers a nonnegative integer quantity, so the moves stop, and they stop exactly when all the $d_i$ differ by at most one, that is, when $r$ of them are $q+1$ and the rest are $q$.
+__Proof.__ If $d_i\ge d_j+2$, replace $d_i,d_j$ by $d_i-1,d_j+1$. The sum changes by $\binom{d_i-1}2+\binom{d_j+1}2-\binom{d_i}2-\binom{d_j}2=d_j-(d_i-1)\le-1$. Each such move lowers a nonnegative integer quantity, so the moves stop, and they stop exactly when all the $d_i$ differ by at most one, that is, when $r$ of them are $q+1$ and the rest are $q$. $\square$
 
 A balancing bound is finished only when the equality pattern is shown to occur. If it cannot occur, the bound is still true but it is not the answer.
 
@@ -128,7 +128,7 @@ $$\begin{aligned}&\sum_k(-1)^k\binom nk\binom n{m-k}\\&\quad=\begin{cases}(-1)^{
 In particular $\sum_k(-1)^k\binom nk^2=(-1)^{n/2}\binom n{n/2}$ for even $n$ and $0$ for odd $n$.
 :::
 
-__Proof.__ The left side is $\sum(-1)^{|A|}$ over pairs ($A$, $B$) of subsets of $\{1,\dots,n\}$ with $|A|+|B|=m$. Call an index $i$ __singly selected__ if it lies in exactly one of $A$ and $B$. If there is one, take the least, and move it to the other set. The total $|A|+|B|$ is unchanged and $|A|$ changes by one, so the sign flips. The other indices keep their membership, so $i$ is still the least singly selected index, and moving it again restores ($A$, $B$). By {{ref:involution}} only the pairs with no singly selected index survive, that is, the pairs with $A=B$. Then $|A|=|B|=m/2$, which is impossible for odd $m$; for even $m$ there are $\binom n{m/2}$ survivors, each with sign $(-1)^{m/2}$. The second statement is the case $m=n$, since $\binom n{n-k}=\binom nk$.
+__Proof.__ The left side is $\sum(-1)^{|A|}$ over pairs ($A$, $B$) of subsets of $\{1,\dots,n\}$ with $|A|+|B|=m$. Call an index $i$ __singly selected__ if it lies in exactly one of $A$ and $B$. If there is one, take the least, and move it to the other set. The total $|A|+|B|$ is unchanged and $|A|$ changes by one, so the sign flips. The other indices keep their membership, so $i$ is still the least singly selected index, and moving it again restores ($A$, $B$). By {{ref:involution}} only the pairs with no singly selected index survive, that is, the pairs with $A=B$. Then $|A|=|B|=m/2$, which is impossible for odd $m$; for even $m$ there are $\binom n{m/2}$ survivors, each with sign $(-1)^{m/2}$. The second statement is the case $m=n$, since $\binom n{n-k}=\binom nk$. $\square$
 
 The same identity follows from polynomials: the left side is the coefficient of $x^m$ in $(1-x)^n(1+x)^n=(1-x^2)^n$, which has only even powers. The involution explains the odd zero: there is nothing left to count. The polynomial proof is shorter; the involution says which objects survive, and that is what a counting problem asks for.
 
@@ -167,7 +167,7 @@ Let $x_1,\dots,x_n$ be integers, each at most $1$, with $x_1+\cdots+x_n=k\ge1$. 
 
 __Proof.__ Extend the sequence periodically, $x_{t+n}=x_t$, and let $S_0=0$, $S_t=x_1+\cdots+x_t$. Then $S_{t+n}=S_t+k$, so $S_t\to\infty$, and $S_t$ has a least value $m$ over $t\ge0$. The shift starting after $i$ has partial sums $S_j-S_i$ for $j=i+1,\dots,i+n$; it is good when $S_j>S_i$ for these $j$, and then also for all $j>i$, because $S_{j+n}=S_j+k$. So $i$ is good exactly when $S_i$ is a __last visit__: no later partial sum is as low.
 
-Every step rises by at most $1$, so the walk cannot skip a level on the way up: from the level $m$ it visits every level $m,m+1,m+2,\dots$. Each level $L\ge m$ therefore has a last visit $\tau_L$, and the last visits are exactly the good times. The last visits increase with $L$, and $\tau_{L+k}=\tau_L+n$ by periodicity. So exactly $k$ of them lie in any $n$ consecutive times, in particular in $0,1,\dots,n-1$.
+Every step rises by at most $1$, so the walk cannot skip a level on the way up: from the level $m$ it visits every level $m,m+1,m+2,\dots$. Each level $L\ge m$ therefore has a last visit $\tau_L$, and the last visits are exactly the good times. The last visits increase with $L$, and $\tau_{L+k}=\tau_L+n$ by periodicity. So exactly $k$ of them lie in any $n$ consecutive times, in particular in $0,1,\dots,n-1$. $\square$
 
 {{item:e-cycle}}
 
@@ -188,7 +188,7 @@ __Proof.__ 3. Count pairs (arrangement $w$, good starting position $i$ of $w$). 
 
 1. Part 3 with $k=a-b$, $n=a+b$, $N=\binom{a+b}a$.
 
-2. Put an extra $+1$ in front. The partial sums of the old sequence are all at least $0$ exactly when those of the new one are all positive, so by part 1 the count is $\frac{a+1-b}{a+b+1}\binom{a+b+1}{a+1}=\frac{a-b+1}{a+1}\binom{a+b}a$.
+2. Put an extra $+1$ in front. The partial sums of the old sequence are all at least $0$ exactly when those of the new one are all positive, so by part 1 the count is $\frac{a+1-b}{a+b+1}\binom{a+b+1}{a+1}=\frac{a-b+1}{a+1}\binom{a+b}a$. $\square$
 
 The strict and weak conditions differ by one step in front, and confusing them is the commonest error with these counts.
 
@@ -228,7 +228,7 @@ $$D-D'=\det\begin{pmatrix}e(a_1,b_1)&e(a_1,b_2)\\e(a_2,b_1)&e(a_2,b_2)\end{pmatr
 
 __Proof.__ The determinant counts all straight pairs with sign $+1$ and all crossed pairs with sign $-1$ (A2.21.2 for the $2\times2$ determinant). On the pairs ($P$, $Q$) that share a vertex, let $v$ be the first vertex of $P$ that lies on $Q$, and swap the parts after $v$: $P'$ is $P$ up to $v$ followed by $Q$ after $v$, and $Q'$ is $Q$ up to $v$ followed by $P$ after $v$. A straight pair becomes a crossed pair and back, so the sign flips.
 
-It remains to check that $v$ is still the first vertex of $P'$ on $Q'$. The vertices of $P'$ before $v$ are those of $P$ before $v$; none lies on $Q$ (by the choice of $v$), and none lies on $P$ after $v$ (a path in a graph with no directed cycles never returns to a vertex). So none lies on $Q'$, and $v$ does. Switching again at $v$ restores ($P$, $Q$), so by {{ref:involution}} only the pairs that share no vertex are left, with sign $+1$ for straight and $-1$ for crossed.
+It remains to check that $v$ is still the first vertex of $P'$ on $Q'$. The vertices of $P'$ before $v$ are those of $P$ before $v$; none lies on $Q$ (by the choice of $v$), and none lies on $P$ after $v$ (a path in a graph with no directed cycles never returns to a vertex). So none lies on $Q'$, and $v$ does. Switching again at $v$ restores ($P$, $Q$), so by {{ref:involution}} only the pairs that share no vertex are left, with sign $+1$ for straight and $-1$ for crossed. $\square$
 
 :::corollary planar | Disjoint pairs in the plane | if every crossed pair must meet, the determinant counts the disjoint straight pairs
 If every path from $a_1$ to $b_2$ meets every path from $a_2$ to $b_1$, then $D'=0$ and $D$ is the determinant.
@@ -272,9 +272,26 @@ A second transformation changes what a step means. A step that changes two coord
 - __Cycle lemma.__ Steps at most one with total $k$ give exactly $k$ good cyclic shifts; counting shifts with their positions gives the ballot and Catalan counts, strict and weak.
 - __Switching tails.__ Swapping at the first common vertex gives the $2\times2$ determinant for disjoint pairs of paths, which counts the straight pairs when the order forces crossed pairs to meet.
 
-### Looking ahead
+### Signals to look for
 
-C3.4 counts lattice paths between two boundaries instead of one, where a single reflection is no longer enough. C3.7 asks whether counting starting positions, as in the cycle lemma, also counts the distinct rotated words, and answers with symmetry.`
+- An alternating sum of binomial coefficients or of signed objects: look for an involution that toggles the first defect.
+- Points and blocks, or a least number of shared pairs: count the incidences two ways, then balance.
+- A product of two binomial coefficients with a sign $(-1)^k$, summed over $k$: the signed convolution, matched at the first singly selected index.
+- Partial sums that must stay positive, or votes counted in order: the cycle lemma and the ballot counts.
+- Two paths that must not meet: switch the tails at the first common vertex and take the $2\times2$ determinant.
+
+### Where this goes next
+
+Chapter C3.4 counts lattice paths between two boundaries instead of one, where a single reflection is no longer enough. Chapter C3.7 asks whether counting starting positions, as in the cycle lemma, also counts the distinct rotated words, and answers with symmetry.
+
+### Reference cards
+
+- [[bijection-method]] Matching a set with one of known size.
+- [[double-counting]] Counting one set in two ways.
+- [[binomial-row-sums]] Row sums and alternating sums of binomial coefficients.
+- [[ballot-problem]] Counts in which one side stays ahead.
+- [[reflection-principle]] Reflecting a path at its first bad step.
+- [[lgv-lemma]] Paths that do not meet, counted by a determinant.`
   },
   items: {
     "e-open": {
@@ -728,7 +745,7 @@ So $\boxed{253}$ students always give laughable results, and $252$ need not.`
       kind: "practice",
       slug: "2021-hmmt-february-combinatorics-7",
       answer: "255",
-      hints: [String.raw`Which points of $S$ make up $T_f$? Count the pairs ($f$, $s$) with $s\in T_f$ by fixing $s$ first.`],
+      hints: [String.raw`Which points of $S$ make up $T_f$? For a fixed $s$, how many pairs ($f$, $s$) have $s\in T_f$?`],
       solution: String.raw`__What $T_f$ is.__ Following $f$ from any point reaches a cycle within $2020$ steps, so $f^{2021}(s)$ lies on a cycle; and $f$ permutes the points on cycles, so every such point is some $f^{2021}(s)$. So $|T_f|$ is the number of points on cycles of $f$.
 
 __Double count.__ $\sum_f|T_f|$ counts pairs ($f$, $s$) with $s$ on a cycle. Fix $s$ and the length $k$ of its cycle: choose the other cycle points in order, $2020\cdot2019\cdots(2022-k)$ ways, and the images of the other $2021-k$ points freely, $2021^{2021-k}$ ways. So

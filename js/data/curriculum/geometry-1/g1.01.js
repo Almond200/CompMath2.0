@@ -67,7 +67,7 @@ When two lines cross, the angles opposite each other are equal. They are called 
 
 {{fig:vertical}}
 
-In {{ref:fig:vertical}}, angles 1 and 2 make a straight angle, and so do angles 2 and 3. So $\angle1=180^\circ-\angle2=\angle3$, and in the same way $\angle2=\angle4$.
+__Proof.__ In {{ref:fig:vertical}}, angles 1 and 2 make a straight angle, and so do angles 2 and 3. So $\angle1=180^\circ-\angle2=\angle3$, and in the same way $\angle2=\angle4$. $\square$
 
 {{item:p-three}}
 
@@ -97,7 +97,7 @@ Let a transversal cross two lines. Each of these is true if the lines are parall
 - two same-side interior angles add to $180^\circ$.
 :::
 
-Angles 3 and 1 are vertical, so $\angle3=\angle1$ no matter what. So saying "$\angle3=\angle5$" is the same as saying "$\angle1=\angle5$", which is a pair of corresponding angles: the {{ref:thm-corr}} settles both directions at once. Angles 4 and 1 make a straight angle, so $\angle4+\angle5=180^\circ$ says exactly that $\angle5=180^\circ-\angle4=\angle1$ again.
+__Proof.__ Angles 3 and 1 are vertical, so $\angle3=\angle1$ no matter what. So saying "$\angle3=\angle5$" is the same as saying "$\angle1=\angle5$", which is a pair of corresponding angles: the {{ref:thm-corr}} settles both directions at once. Angles 4 and 1 make a straight angle, so $\angle4+\angle5=180^\circ$ says exactly that $\angle5=180^\circ-\angle4=\angle1$ again. $\square$
 
 Notice that the theorem goes both ways. __From__ parallel lines you get equal angles, and __from__ equal angles you get parallel lines. In a problem, always know which of the two you are using.
 
@@ -117,8 +117,8 @@ The three angles of every triangle add to $180^\circ$.
 
 {{fig:sum}}
 
-Let the triangle be $ABC$, and draw through $C$ the line $DE$ parallel to $AB$ ({{ref:fig:sum}}). Then $\angle DCA=\angle A$ and $\angle ECB=\angle B$, both by the {{ref:thm-alt}}. The three angles at $C$ fill one side of the line $DE$, so
-$$\angle A+\angle ACB+\angle B=180^\circ.$$
+__Proof.__ Let the triangle be $ABC$, and draw through $C$ the line $DE$ parallel to $AB$ ({{ref:fig:sum}}). Then $\angle DCA=\angle A$ and $\angle ECB=\angle B$, both by the {{ref:thm-alt}}. The three angles at $C$ fill one side of the line $DE$, so
+$$\angle A+\angle ACB+\angle B=180^\circ.\qquad\square$$
 The line $DE$ was not part of the triangle. We drew it because the three angles were in three different places, and a parallel line is a way to move an angle to a new place without changing it. That is the idea to keep: __when an angle is in the wrong place, move it with a parallel.__
 
 {{item:ex-zig}}
@@ -180,12 +180,12 @@ It is right, and only a few words short of a proof. If the side $AB$ of a triang
 An exterior angle of a triangle equals the sum of its two remote interior angles.
 :::
 
-Written out, with a reason for each line:
+__Proof.__ Written out, with a reason for each line:
 
 - $\angle CBD+\angle CBA=180^\circ$, because $A$, $B$, $D$ are collinear in that order.
 - $\angle A+\angle C+\angle CBA=180^\circ$, by the angle sum of a triangle ({{ref:thm-sum}}).
 - Both sums equal $180^\circ$, so $\angle CBD+\angle CBA=\angle A+\angle C+\angle CBA$.
-- Subtract $\angle CBA$: $\angle CBD=\angle A+\angle C$.
+- Subtract $\angle CBA$: $\angle CBD=\angle A+\angle C$. $\square$
 
 A good proof names its angles so that a reader can follow without watching your finger, gives the reason at the step where it is used, and stops when it reaches the conclusion. It does not need special formats or long words. Prose is fine.
 
@@ -268,7 +268,13 @@ Vertical angles are equal ({{ref:thm-vert}}). Corresponding angles are equal exa
 
 ### Where this goes next
 
-Angles alone cannot tell you a length. Two triangles with the same three angles can have very different sizes. The next chapter asks how much information pins a triangle down, and uses it to carry both lengths and angles from one triangle to another.`
+Angles alone cannot tell you a length. Two triangles with the same three angles can have very different sizes. Chapter G1.2 asks how much information pins a triangle down, and uses it to carry both lengths and angles from one triangle to another.
+
+### Reference cards
+
+- [[angle-chasing]] Finding an unknown angle step by step, with a reason for each step.
+- [[parallel-exterior-angles]] The equal angles at parallel lines, the angle sum of a triangle and its exterior angle.
+- [[parallel-by-angle-sum]] Proving two lines parallel from equal angles or a sum of $180^\circ$.`
   },
   items: {
     "c-open": {
@@ -507,7 +513,7 @@ The counterexample also shows how to repair the claim. Reversing one side replac
 
 {{fig:coint}}
 
-__Proof.__ Let $2\alpha$ and $2\beta$ be the same-side interior angles at $P$ and $Q$. The lines are parallel, so $2\alpha+2\beta=180^\circ$ ({{ref:thm-alt}}), and $\alpha+\beta=90^\circ$. Let the bisectors meet at $X$. Then $\angle XPQ=\alpha$ and $\angle XQP=\beta$, by the definition of a bisector. The angles of triangle $PQX$ add to $180^\circ$ ({{ref:thm-sum}}), so $\angle PXQ=180^\circ-(\alpha+\beta)=90^\circ$. This is what we wanted.
+__Proof.__ Let $2\alpha$ and $2\beta$ be the same-side interior angles at $P$ and $Q$. The lines are parallel, so $2\alpha+2\beta=180^\circ$ ({{ref:thm-alt}}), and $\alpha+\beta=90^\circ$. Let the bisectors meet at $X$. Then $\angle XPQ=\alpha$ and $\angle XQP=\beta$, by the definition of a bisector. The angles of triangle $PQX$ add to $180^\circ$ ({{ref:thm-sum}}), so $\angle PXQ=180^\circ-(\alpha+\beta)=90^\circ$. This is what we wanted. $\square$
 
 Calling the angles $2\alpha$ and $2\beta$, instead of $\alpha$ and $\beta$, kept fractions out of the proof. Where was "parallel" used? Only in the first equation. Without it the halves would not add to $90^\circ$, and the conclusion would fail.`
     },

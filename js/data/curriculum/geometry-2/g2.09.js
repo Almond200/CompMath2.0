@@ -79,9 +79,9 @@ On it the focal distances are $PF_1=a+ex$ and $PF_2=a-ex$, where $e=\frac ca$ is
 
 {{fig:ellipse}}
 
-The proof runs most smoothly backward. Take a point $(x,y)$ of the curve $\frac{x^2}{a^2}+\frac{y^2}{b^2}=1$, so $y^2=b^2-\frac{b^2}{a^2}x^2$. Then
+__Proof.__ The argument runs most smoothly backward. Take a point $(x,y)$ of the curve $\frac{x^2}{a^2}+\frac{y^2}{b^2}=1$, so $y^2=b^2-\frac{b^2}{a^2}x^2$. Then
 $$\begin{aligned}PF_1^2&=(x+c)^2+y^2=x^2+2cx+c^2+b^2-\tfrac{b^2}{a^2}x^2\\&=a^2+2cx+\tfrac{c^2}{a^2}x^2=\left(a+\tfrac ca x\right)^2,\end{aligned}$$
-using $c^2+b^2=a^2$ and $1-\frac{b^2}{a^2}=\frac{c^2}{a^2}$. Since $|x|\le a$ and $c<a$, the base $a+ex$ is positive, so $PF_1=a+ex$; likewise $PF_2=a-ex$. The sum is $2a$. Conversely, a point with $PF_1+PF_2=2a$ cannot lie off this curve. On a vertical line $x=x_0$ the sum $PF_1+PF_2$ is smallest on the axis, where it is $2\max(|x_0|,c)$, and grows steadily as $P$ moves up or down. So for $|x_0|<a$ it equals $2a$ at exactly two heights, which the curve already supplies, and for $|x_0|\ge a$ only at $(\pm a,0)$ or nowhere.
+using $c^2+b^2=a^2$ and $1-\frac{b^2}{a^2}=\frac{c^2}{a^2}$. Since $|x|\le a$ and $c<a$, the base $a+ex$ is positive, so $PF_1=a+ex$; likewise $PF_2=a-ex$. The sum is $2a$. Conversely, a point with $PF_1+PF_2=2a$ cannot lie off this curve. On a vertical line $x=x_0$ the sum $PF_1+PF_2$ is smallest on the axis, where it is $2\max(|x_0|,c)$, and grows steadily as $P$ moves up or down. So for $|x_0|<a$ it equals $2a$ at exactly two heights, which the curve already supplies, and for $|x_0|\ge a$ only at $(\pm a,0)$ or nowhere. $\square$
 
 The eccentricity measures the shape. At $e=0$ the foci coincide and the ellipse is a circle; as $e$ approaches $1$ the ellipse flattens toward the segment $F_1F_2$. Two ellipses with the same eccentricity are similar.
 
@@ -120,7 +120,7 @@ $$\frac{x^2}{a^2}-\frac{y^2}{b^2}=1.$$
 On it $PF_1=|ex+a|$ and $PF_2=|ex-a|$ with $e=\frac ca>1$; on the right branch ($x\ge a$) these are $ex+a$ and $ex-a$.
 :::
 
-The computation of $PF_1^2$ from the equation is the one in the ellipse proof with the signs of $b^2$ changed, and it gives $\left(a+\frac cax\right)^2$ again. On the right branch $x\ge a$, so both $ex+a$ and $ex-a$ are positive and their difference is $2a$; on the left branch the signs reverse ({{ref:fig:hyperbola}}).
+__Proof.__ The computation of $PF_1^2$ from the equation is the one in the ellipse proof with the signs of $b^2$ changed, and it gives $\left(a+\frac cax\right)^2$ again. On the right branch $x\ge a$, so both $ex+a$ and $ex-a$ are positive and their difference is $2a$; on the left branch the signs reverse ({{ref:fig:hyperbola}}). $\square$
 
 {{fig:hyperbola}}
 
@@ -181,7 +181,7 @@ A line meeting a conic in exactly one point, without crossing it, is __tangent__
 The line $y=mx+k$ is tangent to the ellipse $\frac{x^2}{a^2}+\frac{y^2}{b^2}=1$ exactly when $k^2=a^2m^2+b^2$, and to the hyperbola $\frac{x^2}{a^2}-\frac{y^2}{b^2}=1$ (with $m^2\ne\frac{b^2}{a^2}$) exactly when $k^2=a^2m^2-b^2$. It is tangent to the parabola $x^2=4py$ exactly when $k=-pm^2$.
 :::
 
-For the ellipse, substituting gives $\left(b^2+a^2m^2\right)x^2+2a^2mkx+a^2\left(k^2-b^2\right)=0$, with discriminant $4a^2b^2\left(a^2m^2+b^2-k^2\right)$; it is zero exactly when $k^2=a^2m^2+b^2$. The hyperbola is the same with $b^2$ replaced by $-b^2$. For the parabola, $x^2=4p(mx+k)$ has discriminant $16p^2m^2+16pk$, zero when $k=-pm^2$.
+__Proof.__ For the ellipse, substituting gives $\left(b^2+a^2m^2\right)x^2+2a^2mkx+a^2\left(k^2-b^2\right)=0$, with discriminant $4a^2b^2\left(a^2m^2+b^2-k^2\right)$; it is zero exactly when $k^2=a^2m^2+b^2$. The hyperbola is the same with $b^2$ replaced by $-b^2$. For the parabola, $x^2=4p(mx+k)$ has discriminant $16p^2m^2+16pk$, zero when $k=-pm^2$. $\square$
 
 {{item:c-tangent}}
 
@@ -245,7 +245,9 @@ by the double-angle formulas.
 The $XY$ term disappears when $\cot2\theta=\dfrac{A-C}B$ (when $A=C$, take $\theta=45^\circ$). The quantities $A+C$ and $B^2-4AC$ do not change under rotation. Hence the curve $Ax^2+Bxy+Cy^2+Dx+Ey+F=0$, if it is a nondegenerate conic, is an ellipse when $B^2-4AC<0$, a parabola when $B^2-4AC=0$, and a hyperbola when $B^2-4AC>0$.
 :::
 
-The formula for $B'$ is zero exactly when $B\cos2\theta=(A-C)\sin2\theta$. The invariance of $A+C$ and $B^2-4AC$ is a direct computation from the same substitution. After rotation $B'=0$, so $B^2-4AC=-4A'C'$, whose sign says whether $A'$ and $C'$ have the same sign, which is Section G2.9.4's classification. The test is about the quadratic part only: as there, the curve may still be degenerate or empty, so the test classifies the type of a real nondegenerate conic, not its existence.
+__Proof.__ The formula for $B'$ is zero exactly when $B\cos2\theta=(A-C)\sin2\theta$. The invariance of $A+C$ and $B^2-4AC$ is a direct computation from the same substitution. After rotation $B'=0$, so $B^2-4AC=-4A'C'$, whose sign says whether $A'$ and $C'$ have the same sign, which is Section G2.9.4's classification. $\square$
+
+The test is about the quadratic part only: as there, the curve may still be degenerate or empty, so the test classifies the type of a real nondegenerate conic, not its existence.
 
 {{item:c-rot}}
 
@@ -283,7 +285,13 @@ Chapter G2.10 describes curves by a moving point, $(a\cos t,b\sin t)$ for the el
 
 ### Reference cards
 
-Short reference versions: [[parabola-focus-directrix]], [[ellipse-properties]], [[hyperbola-properties]], [[conic-classification]], [[tangency-condition]], [[conic-reflective-property]] and [[axis-stretch-area]].`
+- [[parabola-focus-directrix]] The parabola as the points equidistant from a focus and a directrix.
+- [[ellipse-properties]] The ellipse as a constant sum of focal distances, with $a$, $b$, $c$.
+- [[hyperbola-properties]] The hyperbola as a constant difference of focal distances, with its asymptotes.
+- [[conic-classification]] Reading the type of conic from a second-degree equation.
+- [[tangency-condition]] Tangency as a double root, a zero discriminant.
+- [[conic-reflective-property]] The focal reflective property of the three conics.
+- [[axis-stretch-area]] Stretching one axis to turn an ellipse into a circle and scale its areas.`
   },
   items: {
     "c-open": {
@@ -442,7 +450,7 @@ The invariant $\frac1{r_1^2}+\frac1{r_2^2}$ is the key: perpendicular radii of a
       kind: "practice", slug: "2017-amc-10b-24",
       hints: [
         String.raw`An equilateral triangle's centroid is also its circumcenter. On which circle about $(-1,-1)$ do the vertices lie, and where does it meet the hyperbola?`,
-        String.raw`The quartic has four roots, and three of them are the vertices. Compare the sum of all four with the sum of the three.`
+        String.raw`The quartic has four roots, and three of them are the vertices. How does the sum of all four compare with the sum of the three?`
       ],
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`The vertices of $xy=1$ are $(1,1)$ and $(-1,-1)$; by symmetry let the centroid be $G=(-1,-1)$. An equilateral triangle's centroid is its circumcenter, so the vertices lie on a circle about $G$: $(x+1)^2+\left(\frac1x+1\right)^2=r^2$, which becomes the quartic $x^4+2x^3+\left(2-r^2\right)x^2+2x+1=0$. Its roots add to $-2$, while the three vertices' $x$-coordinates add to $3\cdot(-1)=-3$, so the fourth root is $1$. That root gives $r^2=8$, and the quartic is $(x-1)^2\left(x^2+4x+1\right)$: the vertices are at $x=1$ and $x=-2\pm\sqrt3$. The area is $\frac{3\sqrt3}4r^2=6\sqrt3$, whose square is $108$, choice (C).`

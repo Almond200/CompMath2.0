@@ -352,11 +352,16 @@ A symmetric quantity of the roots is a function of the coefficients: transform t
 
 ### Where this goes next
 
-A3.4 bounds polynomial values by inequalities. A3.9 develops roots of unity as filters, and A3.10 asks which measurements determine a polynomial statistic.
+Chapter A3.4 bounds polynomial values by inequalities. Chapter A3.9 develops roots of unity as filters, and Chapter A3.10 asks which measurements determine a polynomial statistic.
 
 ### Reference cards
 
-Short reference versions: [[newtons-sums]], [[root-transformations]], [[lagrange-interpolation]], [[finite-differences]], [[factor-remainder-theorem]] and [[palindromic-polynomials]].` },
+- [[newtons-sums]] Power sums of the roots from the coefficients.
+- [[root-transformations]] The polynomial whose roots are a function of the old roots.
+- [[lagrange-interpolation]] Rebuilding a polynomial from its values.
+- [[finite-differences]] Differences of polynomial values, constant at the last step.
+- [[factor-remainder-theorem]] Remainders read off from the divisor's roots.
+- [[palindromic-polynomials]] Polynomials equal to their reversal, through $y=x+\frac1x$.` },
   items: {
     "m-repeat": {
       kind: "practice",

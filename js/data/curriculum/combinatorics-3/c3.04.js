@@ -39,7 +39,7 @@ $$\begin{aligned}&\sum_{j_1,\dots,j_r}(-1)^{j_1+\cdots+j_r}\binom{m_1}{j_1}\cdot
 
 __Proof.__ 1. For a set $J$, the solutions with $x_i\ge c_i+1$ for all $i\in J$ correspond, by subtracting $c_i+1$ from each such $x_i$, to the nonnegative solutions of a sum $N-\sum_J(c_i+1)$, of which there are $\binom{N-\sum_J(c_i+1)+n-1}{n-1}$ (C2.7.1). Inclusion and exclusion over these events (C2.2.3) gives the formula.
 
-2. The term for $J$ depends only on how many members of $J$ come from each group, and there are $\binom{m_1}{j_1}\cdots\binom{m_r}{j_r}$ sets $J$ with $j_t$ members from group $t$.
+2. The term for $J$ depends only on how many members of $J$ come from each group, and there are $\binom{m_1}{j_1}\cdots\binom{m_r}{j_r}$ sets $J$ with $j_t$ members from group $t$. $\square$
 
 A cap of $0$ needs no special case: the event $x_i\ge1$ removes every solution with $x_i>0$, and the formula returns the count with $x_i=0$.
 
@@ -80,7 +80,7 @@ __Proof.__ 1. Either $\lambda_1<b$, and $\lambda$ fits in an $a\times(b-1)$ rect
 
 2. The cells of the rectangle outside $\lambda$, turned through a half turn, form a partition in the same rectangle, with $ab-N$ cells; doing it twice returns $\lambda$.
 
-3. Subtract the staircase $(k,k-1,\dots,1)$: $\mu_i=\lambda_i-(k+1-i)$. Since $\lambda_i\ge\lambda_{i+1}+1$, the $\mu_i$ are nonincreasing and nonnegative, and adding the staircase back reverses the map. If $\lambda_1\le b$ then $\mu_1\le b-k$.
+3. Subtract the staircase $(k,k-1,\dots,1)$: $\mu_i=\lambda_i-(k+1-i)$. Since $\lambda_i\ge\lambda_{i+1}+1$, the $\mu_i$ are nonincreasing and nonnegative, and adding the staircase back reverses the map. If $\lambda_1\le b$ then $\mu_1\le b-k$. $\square$
 
 {{item:e-box}}
 
@@ -113,7 +113,7 @@ __Proof.__ Let $F_n(x)$ be the right side with $b$ replaced by $x$, for every in
 - __The walls.__ $W_n$ is $0$ at $x=0$ and $x=m$. The terms of $F_n(0)$ cancel in pairs, $N_n(-a-2km)$ against $N_n(a-2km)$ after replacing $k$ by $-k$ (and $N_n(-d)=N_n(d)$); similarly at $x=m$, pairing $k$ with $1-k$.
 - __The start.__ $W_0(a,x)$ is $1$ at $x=a$ and $0$ at the other $x$ between the walls; in $F_0(x)$ a term is nonzero only when $x$ equals an image $a+2km$ or $-a+2km$, and of all the images only $a$ itself lies strictly between $0$ and $m$.
 
-So $F_n(x)=W_n(a,x)$ for $0<x<m$ by induction on $n$.
+So $F_n(x)=W_n(a,x)$ for $0<x<m$ by induction on $n$. $\square$
 
 The terms come in a clear pattern: the start $a$ has images $a+2km$ counted with $+$ and $-a+2km$ counted with $-$. A short walk sees only the nearest images, and a longer one needs the next ones. Two remarks complete the picture. A walk from $a$ to $b$ needs $n\equiv b-a\pmod2$; otherwise every term is $0$. And a walk starting on a wall ($a=0$) is over before it begins: the formula gives $0$ because the $+$ and $-$ terms coincide.
 
@@ -140,7 +140,7 @@ $$\frac nk\binom{n-kg-1}{k-1}=\frac n{n-kg}\binom{n-kg}k.$$
 For $k=0$ there is one set, the empty one.
 :::
 
-__Proof.__ Count pairs (set, marked chosen seat). Put the mark on any of the $n$ seats; going round from it, the $k$ gaps $h_1,\dots,h_k\ge g$ have sum $n-k$, which is a composition of $n-k-kg$ into $k$ nonnegative parts after subtracting $g$ from each: $\binom{n-k-kg+k-1}{k-1}=\binom{n-kg-1}{k-1}$ ways. Each set has exactly $k$ chosen seats to mark, so it is counted $k$ times, whatever symmetry it has. Divide by $k$.
+__Proof.__ Count pairs (set, marked chosen seat). Put the mark on any of the $n$ seats; going round from it, the $k$ gaps $h_1,\dots,h_k\ge g$ have sum $n-k$, which is a composition of $n-k-kg$ into $k$ nonnegative parts after subtracting $g$ from each: $\binom{n-k-kg+k-1}{k-1}=\binom{n-kg-1}{k-1}$ ways. Each set has exactly $k$ chosen seats to mark, so it is counted $k$ times, whatever symmetry it has. Divide by $k$. $\square$
 
 The division is by the number of marks, not by the number of rotations, so it is valid even for a set that looks the same after a rotation. Prescribing a gap changes the count: if one gap must have a given size, mark the chosen seat at the start of that gap; when exactly one gap has that size, each set has exactly one such seat, and there is nothing to divide.
 
@@ -180,7 +180,7 @@ __Proof.__ 1. The numbers $s_i-i$ are nondecreasing in $i$ and lie between $0$ a
 
 3. With $s_{i+1}\ge s_i+2$, the numbers $s_i-(2i-1)$ are nondecreasing, between $0$ and $n-2k+1$, with sum $s-k^2$.
 
-4. The sets without $n$ are counted by $c(n-1,k,s)$, and removing $n$ from the others leaves a $(k-1)$-element subset of $\{1,\dots,n-1\}$ with sum $s-n$.
+4. The sets without $n$ are counted by $c(n-1,k,s)$, and removing $n$ from the others leaves a $(k-1)$-element subset of $\{1,\dots,n-1\}$ with sum $s-n$. $\square$
 
 So $\sum_S q^{\text{sum}(S)}$ over the $k$-element subsets is $q^{k(k+1)/2}G_{k,n-k}(q)$. Setting $q=-1$ counts the sets by the parity of their sum, as in C3.3.3; whether the parity of the sum is that of the area depends on the parity of the shift.
 
@@ -231,9 +231,26 @@ So $\sum_S q^{\text{sum}(S)}$ over the $k$-element subsets is $q^{k(k+1)/2}G_{k,
 - __Sums.__ A sum of positions is an area after a staircase; complements reflect it, and a separation condition changes the staircase.
 - __Partly identical boxes.__ Boxes are identical only when they share every restriction; equal occupancies, empty boxes included, decide the division.
 
-### Looking ahead
+### Signals to look for
 
-C3.5 brings the walk back without walls and counts it with states and recurrences. C3.6 brings back the area polynomial as a generating function.`
+- Variables with upper bounds, many of them equal: inclusion and exclusion over the violations, with equal caps grouped.
+- Partitions with at most $a$ parts, each at most $b$, or a sum of chosen positions: a lattice path in a rectangle and the area under it.
+- A walk that must stay strictly between two levels: alternating images at $a+2km$ and $-a+2km$.
+- Seats chosen around a round table with gaps: mark a chosen seat, then divide by the number of marks.
+- Identical boxes that differ in color or capacity: boxes are identical only when they share every restriction.
+
+### Where this goes next
+
+Chapter C3.5 brings the walk back without walls and counts it with states and recurrences. Chapter C3.6 brings back the area polynomial as a generating function.
+
+### Reference cards
+
+- [[stars-bars-upper-bound]] Solutions with caps, by inclusion and exclusion.
+- [[partitions]] Partitions and their restrictions.
+- [[grid-paths]] Shortest paths in a grid.
+- [[reflection-principle]] Reflecting a walk at a wall.
+- [[non-adjacent-selection]] Selections with gaps, in a row and on a circle.
+- [[uniform-overcount]] Dividing by a constant number of marks.`
   },
   items: {
     "e-open": {
@@ -630,7 +647,7 @@ $$\begin{aligned}N=\sum_{k=1}^5\binom4{k-1}^3&=1+64+216+64+1\\&=\boxed{346}.\end
       kind: "practice",
       slug: "2022-girls-in-math-at-yale-individual-11",
       answer: "465",
-      hints: [String.raw`Write a halfthink set by its gaps: how many unchosen numbers lie before the first element, between consecutive elements and after the last? Where can the two numbers of slack go, and how do they change the sum?`],
+      hints: [String.raw`In a halfthink set, how many unchosen numbers lie before the first element, between consecutive elements and after the last? Where can the two numbers of slack go, and how do they change the sum?`],
       solution: String.raw`__The gaps.__ A $992$-element subset of $\{1,\dots,1984\}$ leaves $992$ numbers out. Let $g_0$ be the number of them before the first element, $g_i$ the number between the $i$-th and $(i+1)$-th elements ($1\le i\le991$), and $g_{992}$ the number after the last. Exactly one pair differs by $1$, so exactly one internal gap $g_z$ is $0$ and the other $990$ are at least $1$. That uses $990$ of the $992$ numbers left out; the other two add $1$ to the gaps $e_1\le e_2$, chosen from $0,\dots,992$ other than $z$.
 
 __The sum.__ The $j$-th element is $j+g_0+\cdots+g_{j-1}$, so a gap $g_i$ adds $992-i$ to the sum. With all internal gaps $1$ except $g_z=0$ and the two extra numbers at $e_1,e_2$, the sum is

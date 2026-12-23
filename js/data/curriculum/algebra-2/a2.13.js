@@ -219,7 +219,7 @@ The factor theorem works in several variables. Treat $P(x,y,z)$ as a polynomial 
 If $P(x,y,z)=0$ whenever $x=y$, then $P(x,y,z)=(x-y)Q(x,y,z)$ for a polynomial $Q$.
 :::
 
-An expression that changes sign when two variables are swapped vanishes when they are equal, so it has the factor $x-y$. If it changes sign under every swap, it has all three factors $(x-y)(y-z)(z-x)$, and the degree tells how much is left.
+__Proof.__ An expression that changes sign when two variables are swapped vanishes when they are equal, so it has the factor $x-y$. If it changes sign under every swap, it has all three factors $(x-y)(y-z)(z-x)$, and the degree tells how much is left. $\square$
 
 {{item:c-multi}}
 
@@ -342,7 +342,13 @@ A2.14 divides one polynomial by another. A2.20 supplies the complex roots that t
 
 ### Reference cards
 
-Short reference versions: [[vietas-general]], [[newtons-sums]], [[root-transformations]], [[lagrange-interpolation]], [[rational-root-theorem]], [[conjugate-root-theorems]], [[factor-remainder-theorem]], [[antisymmetric-factorization]], [[sophie-germain]] and [[denesting-radicals]].`
+- [[vietas-general]] The coefficients as the elementary symmetric sums of the roots.
+- [[newtons-sums]] Power sums of the roots, found from the coefficients.
+- [[root-transformations]] Shifting, scaling, reversing or squaring the roots by changing the polynomial.
+- [[lagrange-interpolation]] A polynomial of degree $n$, determined by $n+1$ values.
+- [[factor-remainder-theorem]] $P(a)$ as the remainder on division by $x-a$.
+- [[sophie-germain]] Sophie Germain's identity, which factors $a^4+4b^4$.
+- [[denesting-radicals]] Denesting $\sqrt{a\pm\sqrt b}$ through the square of a sum.`
   },
   items: {
     "open-exp": {

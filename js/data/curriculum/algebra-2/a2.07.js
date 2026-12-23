@@ -48,9 +48,9 @@ Let $f(x)=g(x)$ for $x<c$ and $f(x)=h(x)$ for $x\ge c$, where $g$ is increasing 
 2. If the formula for $g$ is defined and increasing on $(-\infty,c]$ and its graph has no break at $c$, the condition in part 1 is $g(c)\le h(c)$.
 :::
 
-For part 1, if $f$ is increasing then $f(x)<f(c)$ for $x<c$, that is, $g(x)<h(c)$. Conversely, take $u<v$. If both are less than $c$, or both at least $c$, then $f(u)<f(v)$ because that piece is increasing. If $u<c\le v$, then $f(u)=g(u)<h(c)\le h(v)=f(v)$.
+__Proof.__ For part 1, if $f$ is increasing then $f(x)<f(c)$ for $x<c$, that is, $g(x)<h(c)$. Conversely, take $u<v$. If both are less than $c$, or both at least $c$, then $f(u)<f(v)$ because that piece is increasing. If $u<c\le v$, then $f(u)=g(u)<h(c)\le h(v)=f(v)$.
 
-For part 2, if $g(c)\le h(c)$ then every $x<c$ has $g(x)<g(c)\le h(c)$. If instead $g(c)>h(c)$, choose a number $w$ with $w<g(c)$ and $w$ greater than both $h(c)$ and $g(c-1)$. Since $g(c-1)<w<g(c)$ and the graph of $g$ has no break, $g$ takes the value $w$ at some $x$ in $(c-1,c)$ (Section A2.2.6), and then $g(x)=w>h(c)$, so the condition fails.
+For part 2, if $g(c)\le h(c)$ then every $x<c$ has $g(x)<g(c)\le h(c)$. If instead $g(c)>h(c)$, choose a number $w$ with $w<g(c)$ and $w$ greater than both $h(c)$ and $g(c-1)$. Since $g(c-1)<w<g(c)$ and the graph of $g$ has no break, $g$ takes the value $w$ at some $x$ in $(c-1,c)$ (Section A2.2.6), and then $g(x)=w>h(c)$, so the condition fails. $\square$
 
 {{item:c-incr}}
 
@@ -73,7 +73,7 @@ Let $f$ be a function.
 2. The graph of $y=f(|x|)$ is the part of the graph of $y=f(x)$ with $x\ge0$, together with its reflection in the $y$-axis. In particular $f(|x|)$ is an even function.
 :::
 
-For part 1: where $f(x)\ge0$, $|f(x)|=f(x)$ and the point is unchanged; where $f(x)<0$, the point $(x,-f(x))$ is the reflection of $(x,f(x))$ in the $x$-axis. For part 2: for $x\ge0$, $f(|x|)=f(x)$; for $x<0$, $f(|x|)=f(-x)$, so the point $(x,f(-x))$ is the reflection of the point $(-x,f(-x))$ of the right half. And $f(|-x|)=f(|x|)$, so the function is even (Section A2.5.2).
+__Proof.__ For part 1: where $f(x)\ge0$, $|f(x)|=f(x)$ and the point is unchanged; where $f(x)<0$, the point $(x,-f(x))$ is the reflection of $(x,f(x))$ in the $x$-axis. For part 2: for $x\ge0$, $f(|x|)=f(x)$; for $x<0$, $f(|x|)=f(-x)$, so the point $(x,f(-x))$ is the reflection of the point $(-x,f(-x))$ of the right half. And $f(|-x|)=f(|x|)$, so the function is even (Section A2.5.2). $\square$
 
 Nested absolute values are built one layer at a time: shift, take the absolute value, shift again, and so on, applying part 1 at each absolute value.
 
@@ -96,9 +96,9 @@ Let $a_1\le a_2\le\dots\le a_n$ and $S(x)=|x-a_1|+|x-a_2|+\dots+|x-a_n|$.
 3. More generally, for positive weights $w_i$, the function $\sum w_i|x-a_i|$ is linear between consecutive $a_i$, with slope equal to the total weight of the $a_i$ less than $x$ minus the total weight of those greater than $x$. It decreases while this slope is negative and increases while it is positive.
 :::
 
-For parts 1 and 3, each term $w_i|x-a_i|$ equals $w_i(x-a_i)$, of slope $w_i$, where $a_i<x$, and $w_i(a_i-x)$, of slope $-w_i$, where $a_i>x$. Adding gives the slope. The sum has no breaks, so on a stretch where every slope is negative it is decreasing, and where every slope is positive it is increasing.
+__Proof.__ For parts 1 and 3, each term $w_i|x-a_i|$ equals $w_i(x-a_i)$, of slope $w_i$, where $a_i<x$, and $w_i(a_i-x)$, of slope $-w_i$, where $a_i>x$. Adding gives the slope. The sum has no breaks, so on a stretch where every slope is negative it is decreasing, and where every slope is positive it is increasing.
 
-For part 2 with $n=2m-1$: if $x<a_m$, then $a_m,\dots,a_n$ all exceed $x$, so $R\ge m$ and $L\le m-1$, and the slope is at most $-1$. If $x>a_m$ the slope is at least $1$ in the same way. So $S$ decreases up to $a_m$ and increases after it, and its least value is $S(a_m)$, taken only there. With $n=2m$: left of $a_m$ the slope is at most $-2$, right of $a_{m+1}$ at least $2$, and between them $L=R=m$, so $S$ is constant there.
+For part 2 with $n=2m-1$: if $x<a_m$, then $a_m,\dots,a_n$ all exceed $x$, so $R\ge m$ and $L\le m-1$, and the slope is at most $-1$. If $x>a_m$ the slope is at least $1$ in the same way. So $S$ decreases up to $a_m$ and increases after it, and its least value is $S(a_m)$, taken only there. With $n=2m$: left of $a_m$ the slope is at most $-2$, right of $a_{m+1}$ at least $2$, and between them $L=R=m$, so $S$ is constant there. $\square$
 
 {{item:c-median}}
 
@@ -136,7 +136,7 @@ For a real number $x$ and an integer $n$:
 4. $\lceil x\rceil=\lfloor x\rfloor$ if $x$ is an integer, and $\lceil x\rceil=\lfloor x\rfloor+1$ otherwise.
 :::
 
-For part 1, if $n=\lfloor x\rfloor$ then $n\le x$, and $n+1>x$ because $n+1$ is an integer larger than the greatest one not exceeding $x$. Conversely, if $n\le x<n+1$, then $n$ is an integer not exceeding $x$, and every larger integer is at least $n+1>x$, so $n$ is the greatest. The second form rearranges $x<n+1$ as $x-1<n$. Part 2 is the same argument with the inequalities reversed. Part 3 subtracts $\lfloor x\rfloor$ from $\lfloor x\rfloor\le x<\lfloor x\rfloor+1$. For part 4, both are $x$ when $x$ is an integer; otherwise $n=\lfloor x\rfloor$ has $n<x<n+1$, and $n+1$ is the least integer not less than $x$.
+__Proof.__ For part 1, if $n=\lfloor x\rfloor$ then $n\le x$, and $n+1>x$ because $n+1$ is an integer larger than the greatest one not exceeding $x$. Conversely, if $n\le x<n+1$, then $n$ is an integer not exceeding $x$, and every larger integer is at least $n+1>x$, so $n$ is the greatest. The second form rearranges $x<n+1$ as $x-1<n$. Part 2 is the same argument with the inequalities reversed. Part 3 subtracts $\lfloor x\rfloor$ from $\lfloor x\rfloor\le x<\lfloor x\rfloor+1$. For part 4, both are $x$ when $x$ is an integer; otherwise $n=\lfloor x\rfloor$ has $n<x<n+1$, and $n+1$ is the least integer not less than $x$. $\square$
 
 To find $\lfloor x\rfloor$ for a complicated $x$, it is enough to trap $x$ between consecutive integers: if $n\le x<n+1$, then $\lfloor x\rfloor=n$.
 
@@ -204,7 +204,7 @@ In an equation that contains $\lfloor x\rfloor$, give the floor a name, $n=\lflo
 3. For a positive integer $m$, $\lfloor\sqrt n\rfloor=m$ exactly for the $2m+1$ integers $n$ with $m^2\le n\le m^2+2m$.
 :::
 
-Part 1 is {{ref:thm-floorbasic}} with {{ref:thm-floorprops}}, part 1. For part 2, if $u<w<v$ and $u$, $v$ have $k\le g(u)$ and $g(v)<k+1$, then $k\le g(u)<g(w)<g(v)<k+1$; and if $\lfloor g(u)\rfloor<\lfloor g(v)\rfloor$ then $u<v$, since $g$ is increasing. For part 3, $m\le\sqrt n<m+1$ means $m^2\le n<(m+1)^2=m^2+2m+1$.
+__Proof.__ Part 1 is {{ref:thm-floorbasic}} with {{ref:thm-floorprops}}, part 1. For part 2, if $u<w<v$ and $u$, $v$ have $k\le g(u)$ and $g(v)<k+1$, then $k\le g(u)<g(w)<g(v)<k+1$; and if $\lfloor g(u)\rfloor<\lfloor g(v)\rfloor$ then $u<v$, since $g$ is increasing. For part 3, $m\le\sqrt n<m+1$ means $m^2\le n<(m+1)^2=m^2+2m+1$. $\square$
 
 Two methods come from the theorem. On each tooth $[n,n+1)$ the fractional part is the ordinary linear function $x-n$, so an equation in $\{x\}$ is solved one tooth at a time. And a sum of floors of an increasing function is computed level by level: group the terms on which the floor has the same value, count them, and add.
 
@@ -238,13 +238,13 @@ For real numbers $a$ and $b$:
 3. $\max(a,b)\le c$ exactly when $a\le c$ and $b\le c$; $\min(a,b)\ge c$ exactly when $a\ge c$ and $b\ge c$.
 :::
 
-If $a\ge b$, then $|a-b|=a-b$, and the two formulas give $a$ and $b$; if $a<b$, they give $b$ and $a$. Either way $\{\max(a,b),\min(a,b)\}=\{a,b\}$, which gives part 2. Part 3 is the definition.
+__Proof.__ If $a\ge b$, then $|a-b|=a-b$, and the two formulas give $a$ and $b$; if $a<b$, they give $b$ and $a$. Either way $\{\max(a,b),\min(a,b)\}=\{a,b\}$, which gives part 2. Part 3 is the definition. $\square$
 
 :::theorem thm-minmax | The lowest point of an upper envelope | upper envelope
 Let $f$ be decreasing and $g$ increasing on an interval $I$, with $f(c)=g(c)$ for some $c$ in $I$. Then on $I$, $\max\big(f(x),g(x)\big)$ is least at $x=c$ and only there, with least value $f(c)$; and $\min\big(f(x),g(x)\big)$ is greatest at $x=c$ and only there, with greatest value $f(c)$.
 :::
 
-For $x<c$ in $I$, $f(x)>f(c)=g(c)>g(x)$, so the maximum is $f(x)>f(c)$ and the minimum is $g(x)<g(c)$. For $x>c$ the roles change: $g(x)>g(c)=f(c)>f(x)$. So every $x\ne c$ gives a larger maximum and a smaller minimum than $c$ does.
+__Proof.__ For $x<c$ in $I$, $f(x)>f(c)=g(c)>g(x)$, so the maximum is $f(x)>f(c)$ and the minimum is $g(x)<g(c)$. For $x>c$ the roles change: $g(x)>g(c)=f(c)>f(x)$. So every $x\ne c$ gives a larger maximum and a smaller minimum than $c$ does. $\square$
 
 The maximum of two increasing functions is increasing, and so is their minimum: if $u<v$, then $\min\big(f(u),g(u)\big)\le f(u)<f(v)$, and likewise it is less than $g(v)$. So the theorem also applies when $f$ and $g$ are themselves maxima or minima of several functions. For the upper envelope of several lines, the least value is where a falling line meets a rising one ({{ref:fig:envelope}}).
 
@@ -288,7 +288,13 @@ Chapter A2.8 combines and reverses functions: composite and inverse functions. A
 
 ### Reference cards
 
-Short reference versions: [[piecewise-graph-counting]], [[abs-value-graphing]], [[median-minimizes-abs]], [[floor-basics]], [[name-the-floor]], [[hermite-identity]] and [[group-equal-floors]].`
+- [[piecewise-graph-counting]] Counting solutions as intersections of graphs.
+- [[abs-value-graphing]] Graphing $|f(x)|$ and $f(|x|)$ by reflections.
+- [[median-minimizes-abs]] A sum of distances on a line is least at the median.
+- [[floor-basics]] The floor, the ceiling and the fractional part.
+- [[name-the-floor]] Naming $\lfloor x\rfloor$ and $\{x\}$ as two unknowns.
+- [[hermite-identity]] Splitting a floor of a multiple into shifted floors, as in $\lfloor 2x\rfloor=\lfloor x\rfloor+\left\lfloor x+\tfrac12\right\rfloor$.
+- [[group-equal-floors]] Grouping the terms of a sum of floors by their common value.`
   },
   items: {
     "open-flat": {

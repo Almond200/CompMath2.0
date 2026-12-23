@@ -292,7 +292,15 @@ The same is true for divisors. "What is the smallest number that is a multiple o
 
 ### Where this goes next
 
-Here Number Theory I ends. In Number Theory II the ideas come back with more power. Linear congruences get an exact calculus with inverses (N2.1), powers get theorems that give the period without a list (N2.2), and several congruences are combined in one step. Everything there uses the tools you have practiced here: the gcd, prime exponents, remainders and complete lists.`
+Here the chapters of Number Theory I end, and the Number Theory I Review follows, with problems that need two or more chapters at once. In Number Theory II the ideas come back with more power. Linear congruences get an exact calculus with inverses, and several congruences are combined in one step (Chapter N2.1). Powers get theorems that give the period without a list (Chapter N2.2). Everything there uses the tools you have practiced here: the gcd, prime exponents, remainders and complete lists.
+
+### Reference cards
+
+- [[casework-method]] Cases that cover everything and do not overlap.
+- [[if-then-statements]] A statement and its converse are different claims, and each needs its own proof.
+- [[settle-with-an-example]] One example shows that something can happen, but examples never prove that it always does.
+- [[bound-and-construct]] Necessary conditions narrow the candidates, and a check in the problem shows which one works.
+- [[digit-manipulation]] Numbers like $\overline{aabb}$, $\overline{abab}$ and $\overline{abba}$ with their fixed factors.`
   },
   items: {
     "c-open": {
@@ -363,7 +371,7 @@ The sum is $4046+4047=8093$.`
     },
     "a-13f": {
       kind: "practice", slug: "2013-fermat-contest-19", answer: "A", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Which primes must be missing completely? Then compare the exponents of $2$.`],
+      hints: [String.raw`Which numbers cannot be among the six at all, and what do the exponents of $2$ then allow?`],
       solution: String.raw`The product of all nine numbers is $9!=2^7\cdot3^4\cdot5\cdot7$. $5$ and $7$ occur only once, so they are not chosen. One more number $k$ is left out, and $\frac{2^7\cdot3^4}k$ must be a square. So $k$ is an odd power of $2$ times a square: $k=2$ or $k=8$. The squares are $2^6\cdot3^4=72^2$ and $2^4\cdot3^4=36^2$. So $m+n=108$, choice (A).`
     },
     "a-17p": {
@@ -387,7 +395,7 @@ So one factor $7$ disappears in four steps. For four of them we need $16$ steps,
     },
     "a-17m": {
       kind: "practice", slug: "2017-lehigh-math-contest-37", answer: "180", prompt: "Enter a number.",
-      hints: [String.raw`When is $x$ among the first $n$ multiples of $n$? Compare $n$ with $\sqrt x$.`],
+      hints: [String.raw`When is $x$ among the first $n$ multiples of $n$, and how does $n$ compare with $\sqrt x$ then?`],
       solution: String.raw`$x$ is in $S_n$ if $n$ divides $x$ and $\frac xn\le n$, so $n\ge\sqrt x$. The divisors of $x$ come in pairs, one below and one above $\sqrt x$. So we need at least nine divisors from $\sqrt x$ on. This means $18$ divisors, or $17$ if $x$ is a square. The smallest number with $17$ divisors is $2^{16}$, which is large. With at least $18$ divisors the smallest is $180=2^2\cdot3^2\cdot5$. (The numbers below it have at most $16$, for example $120$ and $168$.) The answer is $180$.`
     },
     "a-13l": {
@@ -440,7 +448,7 @@ This is a square, so $11$ divides $(a-b)(a+b)$. Since $a-b<11$, we have $a+b=11$
     },
     "b-11p": {
       kind: "practice", slug: "2011-pumac-division-b-algebra-3", answer: "2", prompt: "Enter a number.",
-      hints: [String.raw`Find an integer root first.`],
+      hints: [String.raw`Does $f$ have an integer root, and what does it give?`],
       solution: String.raw`$f(1)=0$, so $f(x)=(x-1)(x^2-6x+10)$. The second factor is $(x-3)^2+1\ge1$. For a prime value one factor must be $1$ (the first cannot be negative). $x-1=1$ gives $f(2)=2$. $(x-3)^2+1=1$ gives $x=3$ and $f(3)=2$. So $2$ is the only prime value, and the sum is $2$.`
     },
     "b-07l": {
@@ -458,7 +466,7 @@ This is a square, so $11$ divides $(a-b)(a+b)$. Since $a-b<11$, we have $a+b=11$
     },
     "b-23p": {
       kind: "practice", slug: "2023-pumac-division-a-number-theory-2", answer: "447", prompt: "Enter a number.",
-      hints: [String.raw`Write both sums with a number in the middle. Which products appear?`, String.raw`One of the candidates does not come from four positive integers.`],
+      hints: [String.raw`What do both sums look like around their middle number, and which products appear?`, String.raw`One of the candidates does not come from four positive integers.`],
       solution: String.raw`With the middle number $m$ we have $G=(m-1)^2+m^2+(m+1)^2=3m^2+2$. For the four numbers $n-1,n,n+1,n+2$ we have $E=4n^2+4n+6=(2n+1)^2+5$. So $3G-E=2025$ becomes
 $$(3m)^2-(2n+1)^2=2024=2^3\cdot11\cdot23.$$
 The two factors $3m-(2n+1)$ and $3m+(2n+1)$ have the same parity, so both are even: $2\cdot1012$, $4\cdot506$, $22\cdot92$ or $44\cdot46$. Half of the sum is $3m=507,255,57,45$. These are all multiples of $3$, with $m=169,85,19,15$. Half of the difference is $2n+1=505,251,35,1$.
@@ -510,7 +518,7 @@ The empty set has the sum $0$ and does not work. So there are $6$, choice (C): $
     },
     "c-22p": {
       kind: "practice", slug: "2022-pascal-contest-24", answer: "30", prompt: "Enter a number.",
-      hints: [String.raw`Which digit connects the square and the cube? Make a case for each of its values.`],
+      hints: [String.raw`Which digit connects the square and the cube, and how many values can it take?`],
       solution: String.raw`The first three digits are a square from $10^2$ to $31^2$, and the last four are a cube from $10^3$ to $21^3$. The only connection is the last digit $u$, which must be the same for both. We count for each $u$ the squares and the cubes:
 $$\begin{array}{c|cccccc}u&0&1&4&5&6&9\\\hline\text{squares}&3&5&4&2&4&4\\\text{cubes}&2&2&1&1&1&1\end{array}$$
 Other last digits do not occur for squares. So there are $3\cdot2+5\cdot2+4+2+4+4=30$ numbers.`
@@ -529,7 +537,7 @@ Other last digits do not occur for squares. So there are $3\cdot2+5\cdot2+4+2+4+
     },
     "c-13a": {
       kind: "practice", slug: "2013-arml-individual-1", answer: "10112369", prompt: "Enter a number.",
-      hints: [String.raw`How small can the eighth digit be, and how small a ninth?`, String.raw`With the length fixed, make the digits as large as possible from the left. After each choice, compute how small the last digit can still be.`],
+      hints: [String.raw`How small can the eighth digit be, and how small a ninth?`, String.raw`With the length fixed, how large can each digit be from the left, so that the digits after it still fit?`],
       solution: String.raw`The first two digits are at least $1$ and $0$. Then the next ones are at least $1,1,2,3,5,8,13$. So a ninth digit is impossible, and the greatest number has eight digits, if there is room for a larger start:
 
 - The first digit is $1$: after $2,0$ we would need at least $2,2,4,6,10$.
@@ -695,7 +703,7 @@ This gives $672+8=680$. (No number of the set occurs twice among these cubes.)`
     },
     "e-05p": {
       kind: "practice", slug: "2005-pascal-contest-24", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`The answer is a little above $1000$. Count the perfect powers up to there, each of them once.`],
+      hints: [String.raw`The answer is a little above $1000$. How many perfect powers lie below it, each counted once?`],
       solution: String.raw`Up to $1088=33^2-1$ there are $32$ squares. The cubes are $1^3,\dots,10^3$, and $1,64,729$ are squares, too. So we have $7$ new numbers. The fifth powers give the new numbers $32$ and $243$ ($4^5=1024$ is a square). The seventh powers give $128$. Even exponents give squares, multiples of $3$ give cubes, and $2^{11}$ is too large. Together these are $32+7+2+1=42$ perfect powers, with $1$ among them. The largest of them is $1024$.
 
 So among the numbers up to $1042$ there are exactly $1000$ that are not perfect powers, and $1042$ is one of them. The sum of the squares of its digits is $1+0+16+4=21$, choice (E).`
@@ -719,7 +727,7 @@ So among the numbers up to $1042$ there are exactly $1000$ that are not perfect 
     },
     "e-24a": {
       kind: "practice", slug: "2024-amc-10a-19", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`What is the product $ab$?`, String.raw`List the possible odd parts of $b$. For each of them there is a smallest suitable power of $2$.`],
+      hints: [String.raw`What is the product $ab$?`, String.raw`Which odd parts can $b$ have, and which power of $2$ goes with each of them?`],
       solution: String.raw`In a geometric sequence $ab=720^2=2^8\cdot3^4\cdot5^2$. So $b$ is a divisor of this number and greater than $720$. Every such divisor belongs to an $a<720$. We look at the odd part $m$ of $b$, a divisor of $3^4\cdot5^2$, and take the smallest $2^k\cdot m$ above $720$:
 $$\begin{array}{c|ccccc}m&1&3&5&9&15\\\hline b&1024&768&1280&1152&960\end{array}$$
 $$\begin{array}{c|ccccc}m&25&27&45&75&81\\\hline b&800&864&1440&1200&1296\end{array}$$
@@ -802,7 +810,7 @@ The sum is $260$.`
     },
     "r-16l": {
       kind: "practice", slug: "2016-lehigh-math-contest-8", answer: "10.5", prompt: "Enter an exact value.",
-      hints: [String.raw`First find a number with a small ratio. Then show that no number has a smaller one.`],
+      hints: [String.raw`Which number has a small ratio, and why can no number have a smaller one?`],
       solution: String.raw`Let $N=100a+10b+c$. The ratio is small if the first digit is small and the last digit is large. $189\div18=10.5$ is a good candidate. Now we prove that it is the smallest. We need
 $$100a+10b+c\ge10.5\,(a+b+c),$$
 and this means $89.5a\ge0.5b+9.5c$. The digits $b$ and $c$ are different. So the right side is at most $0.5\cdot8+9.5\cdot9=89.5$. The left side is at least $89.5$. So the inequality always holds, with equality only for $a=1$, $b=8$, $c=9$. The answer is $10.5$.`
@@ -821,7 +829,7 @@ The converse is true, too. If $24$ divides $n^2-1$, then $n^2$ leaves $1$ modulo
     },
     "h-07p": {
       kind: "practice", slug: "2007-pascal-contest-25", answer: "A", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Multiply by $3$ digit by digit from the right. Which carries are allowed?`, String.raw`How many ways are there to continue after a carry of $0$, and after a carry of $2$?`],
+      hints: [String.raw`In the multiplication by $3$ from the right, which carries are allowed?`, String.raw`How many ways are there to continue after a carry of $0$, and after a carry of $2$?`],
       solution: String.raw`A digit $d$ of $x$ with the carry $c$ from the right gives $3d+c$. The last digit of this is even only if $c$ is even, since $3d$ is even. So all carries must be $0$ or $2$, and also the carry at the very front, because it is the first digit of $3x$.
 
 - After the carry $0$: $d=0,2$ give $0,6$ and the new carry $0$. $d=8$ gives $24$ and the carry $2$. $d=4,6$ give $12,18$ with the carry $1$, so they are forbidden.
@@ -833,7 +841,7 @@ The converse is true, too. If $24$ divides $n^2-1$, then $n^2$ leaves $1$ modulo
     },
     "h-23c": {
       kind: "practice", slug: "2023-cayley-contest-25", answer: "24", prompt: "Enter a number.",
-      hints: [String.raw`Which factor does every number $\overline{AB0AB}$ have?`, String.raw`How many prime factors must there be at least? Make cases for the number of prime factors of the two-digit number.`],
+      hints: [String.raw`Which factor does every number $\overline{AB0AB}$ have?`, String.raw`How many prime factors must there be at least, and how many can the two-digit number have?`],
       solution: String.raw`The number is $1001\cdot N=7\cdot11\cdot13\cdot N$ with the two-digit number $N=\overline{AB}$. $N$ is odd and not a multiple of $11$. We need five different factors greater than $1$. So we need at least five prime factors, and $N$ has at least two (counted with multiplicity).
 
 __Two primes in $N$.__ Then each factor is a prime, and all are different. $N$ is a product of two different primes from $3,5,17,19,\dots$: $15,51,57,69,85,87,93,95$. These are $8$ sets.
@@ -851,7 +859,7 @@ The sum is $8+12+4=24$.`
     },
     "h-19c": {
       kind: "practice", slug: "2019-cayley-contest-24", answer: "A", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Pull the factors $11$ and $101$ out. What remains?`, String.raw`The digits $5$ and $7$ can be treated separately. For the others, think of points with two exponents as coordinates.`],
+      hints: [String.raw`Which factors do all the numbers $s$ and all the numbers $t$ share, and what remains?`, String.raw`Why are the digits $5$ and $7$ special? For the others, what are the exponents of $2$ and $3$?`],
       solution: String.raw`$rst=1111\cdot xyz$, where $x,y,z$ are any three digits from $2$ to $9$. So we count the values of $xyz$. We sort by the number of factors from $\{5,7\}$. The other digits $2,3,4,6,8,9$ have the form $2^i3^j$, and products of them can be drawn as points $(i,j)$.
 
 - Three from $\{5,7\}$: $4$ products.
@@ -865,7 +873,7 @@ The sum is $8+12+4=24$.`
     },
     "h-24h": {
       kind: "practice", slug: "2024-hmmt-november-general-4", answer: "26", prompt: "Enter a number.",
-      hints: [String.raw`Multiply out. Which exponents of $10$ appear?`, String.raw`When do two of these exponents agree?`],
+      hints: [String.raw`Which powers of $10$ appear when the product is multiplied out?`, String.raw`When do two of these exponents agree?`],
       solution: String.raw`Let the exponents be $a<b<c$. The product is the sum of the powers of $10$ with the exponents
 $$0,\ a,\ b,\ c,\ a+b,\ a+c,\ b+c,\ a+b+c.$$
 If they are all different, only the digits $0$ and $1$ appear. In increasing order the only possible coincidence is $c=a+b$: all others are strictly ordered. Then a digit $2$ appears. So from all $35$ subsets we take away those with $a+b=c\le7$. For $a=1$ we have $b=2,\dots,6$, for $a=2$ we have $b=3,4,5$, for $a=3$ only $b=4$. These are $9$. So $26$ ways remain.`
@@ -879,7 +887,7 @@ The largest number has $a=9$, $b=7$, $c=0$. Then the larger number of the pair i
     },
     "h-06u": {
       kind: "practice", slug: "2006-umd-hsmc-part-i-17", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Split $n$ at the zero into a front part $A$ and a back part $B$. Write an equation.`, String.raw`Which decimals does $\frac A8$ have?`],
+      hints: [String.raw`If $A$ is the part of $n$ in front of the zero and $B$ the part behind it, which equation do they satisfy?`, String.raw`Which decimals does $\frac A8$ have?`],
       solution: String.raw`Let there be $k$ digits after the zero. Then $n=A\cdot10^{k+1}+B$ and $r=A\cdot10^k+B$ with $B<10^k$. The condition $9r=n$ gives $8B=A\cdot10^k$, so
 $$\frac B{10^k}=\frac A8<1.$$
 So $A$ is a digit from $1$ to $7$. $B$ consists of the first $k$ decimals of $\frac A8$, and all of them must be different from $0$. The decimals of $\frac18,\dots,\frac78$ end after at most three places. (If $k=0$, then $B=0$ and $A=0$.) So $k\le3$. With $k=3$ we get for example $10125=9\cdot1125$, and the largest is $70875=9\cdot7875$. It has $5$ digits, choice (D).`
@@ -893,7 +901,7 @@ For the smallest $n$ there is no factor $2$, and the exponents plus $1$ have the
     },
     "h-21s": {
       kind: "practice", slug: "2021-smt-algebra-2", answer: "2", prompt: "Enter a number.",
-      hints: [String.raw`Find a square of a quadratic polynomial that is close to the expression.`, String.raw`For large $|x|$ the expression lies between two neighboring squares. Which $x$ are left?`],
+      hints: [String.raw`Which square of a quadratic polynomial is close to the expression?`, String.raw`For large $|x|$ the expression lies between two neighboring squares. Which $x$ are left?`],
       solution: String.raw`Let $y=x^2+3x+1$. Then $y^2=x^4+6x^3+11x^2+6x+1$. So the expression is $N=y^2-3x+15$.
 
 For $x=5$ we have $N=y^2=41^2$. For $x>5$ we have $N<y^2$, and $N>(y-1)^2$, because $2y-1=2x^2+6x+1$ is larger than $3x-15$. So $N$ is not a square. For $x<5$ we have $N>y^2$. And $N<(y+1)^2$ holds if $2y+1>15-3x$, so if $2x^2+9x-12>0$. This is true for $x\ge2$ and for $x\le-6$. (At $x=1$ and $x=-5$ the value is $-1$ and $-7$.) So $x=2,3,4$ and all $x\le-6$ are excluded, too.
@@ -902,7 +910,7 @@ For $x=-5,-4,\dots,1$ the values are $151,52,25,22,19,16,37$. The squares are $2
     },
     "h-95a": {
       kind: "practice", slug: "1995-aime-11", answer: "40", prompt: "Enter a number.",
-      hints: [String.raw`Which side must the cut make shorter?`, String.raw`Compare the sides of the small prism and of $P$ in order of size.`],
+      hints: [String.raw`Which side must the cut make shorter?`, String.raw`How do the sides of the small prism match those of $P$ in order of size?`],
       solution: String.raw`{{fig:cut}}
 
 The cut makes one side shorter and keeps the other two. The small prism is similar to $P$ and smaller, so its sides are $ka\le kb\le kc$ with some $k<1$. Two of these are sides of $P$. Since $ka<a$, the shortest side $ka$ is the new one. So the two others are the old sides, and these are different from $c$, because $kc<c$. So $kb=a$ and $kc=b$, as in {{ref:fig:cut}}. This gives

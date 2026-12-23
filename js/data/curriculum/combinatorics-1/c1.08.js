@@ -291,7 +291,15 @@ The same question comes up for tiles. How many ways are there to cover a board w
 
 ### Where this goes next
 
-We have now met lists, products, combinations, identities, probabilities, expected values and recurrences. A contest problem does not tell us which of them to use. In Chapter C1.9 we practice the choice.`
+We have now met lists, products, combinations, identities, probabilities, expected values and recurrences. A contest problem does not tell us which of them to use. In Chapter C1.9 we practice the choice.
+
+### Reference cards
+
+- [[grid-paths]] Shortest grid paths as words in two letters.
+- [[grid-path-fill]] The number of paths to each point, written in and added up.
+- [[recursive-counting]] A count sorted by the last step, which gives a recurrence.
+- [[walk-counting-dp]] Walks in a graph, counted step by step from the neighbors.
+- [[states-recursion-prob]] A state that keeps what we must remember, and a random process followed step by step.`
   },
   items: {
     "c-open": {
@@ -359,7 +367,7 @@ The way has three parts, as in {{ref:fig:park}}. From her house to the corner of
     },
     "a-25": {
       kind: "practice", slug: "2025-amc-8-25", answer: "B", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Reflect a path in the vertical middle line. What do you know about the two areas?`],
+      hints: [String.raw`What happens to a path, and to its area, under the reflection in the vertical middle line?`],
       solution: String.raw`Each path has ten steps, five in each direction. So there are $\binom{10}5=252$ paths. If we reflect a path in the vertical line through the start and the end, the area to its right becomes the area to its left. The two areas have the sum $25$. So the average area is $\frac{25}2$, and the sum of all areas is $252\cdot\frac{25}2=3150$, choice (B).`
     },
     "ex-18": {
@@ -425,7 +433,7 @@ A path from $(1,n)$ must first go to $(2,n)$, because the first row is given. Fr
     "pf-split": {
       kind: "practice", proof: true,
       problem: String.raw`Let $a_n$ be the number of ways to climb $n$ steps with single and double steps. Prove that $a_{m+n}=a_ma_n+a_{m-1}a_{n-1}$ for all $m,n\ge2$.`,
-      hints: [String.raw`Look at step $m$. What can happen there?`],
+      hints: [String.raw`What can happen at step $m$?`],
       solution: String.raw`Look at a way up $m+n$ steps. Either you stand on step $m$ at some time, or you do not.
 
 If you do, the first part is a way up $m$ steps, and the second part is a way up the other $n$ steps. Every first part fits together with every second part. So there are $a_ma_n$ such ways.
@@ -563,7 +571,7 @@ After $4$ hops it is $\frac7{27}$, choice (E).`
     },
     "f-17": {
       kind: "practice", slug: "2017-cayley-contest-24", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Describe a position by three numbers: how far each coin has moved.`],
+      hints: [String.raw`How far has each coin moved? Which three numbers describe a position?`],
       solution: String.raw`Let $x\le y\le z$ be the numbers of steps that the coins X, Y, Z have made. Each is at most $3$, and a coin can never overtake the one before it. We write $f(xyz)$ for the number of ways to reach a position. It is the sum over the positions one step before.
 
 Without a move of X we get $1$ for $000,001,002,003$, then $f(011)=1$, $f(012)=2$, $f(013)=3$, $f(022)=2$, $f(023)=5$ and $f(033)=5$.
@@ -610,7 +618,7 @@ $$\left(\frac23\right)^5+3\cdot\frac13\left(\frac23\right)^2=\frac{32+108}{243}=
     },
     "f-19a": {
       kind: "practice", slug: "2019-amc-10b-22", answer: "B", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Which distributions of the three dollars can occur after a bell? Look at each of them as a state.`],
+      hints: [String.raw`Which distributions of the three dollars can occur after a bell, and where can each one lead?`],
       solution: String.raw`Nobody can have all three dollars, because a player who gives one away gets at most two. So everybody has $1$, or the amounts are $2,1,0$.
 
 If everybody has $1$, there are $8$ equally likely choices. Everybody has $1$ again only if the money goes around in a circle, in one of two directions: $\frac28=\frac14$.
@@ -742,7 +750,7 @@ The last row is the top row, and $Q$ is its last unshaded square. So $28$, choic
     },
     "r-77": {
       kind: "practice", slug: "1977-ahsme-20", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Begin at the T in the bottom row and read the word backward.`],
+      hints: [String.raw`From which letter is the word easiest to follow, read backward?`],
       solution: String.raw`We begin at the T in the middle of the bottom row and read backward. In the left half, with the middle column, each of the six steps goes left or up: $2^6=64$ paths. The right half gives $64$, too. The straight path is counted twice. So $127$. That is none of the numbers, so the answer is choice (E).`
     },
     "r-97": {
@@ -768,7 +776,7 @@ If two dominoes cross, four squares remain in the left half: the first column an
     },
     "r-08": {
       kind: "practice", slug: "2008-hmmt-february-combinatorics-4", answer: "10201", prompt: "Enter a number.",
-      hints: [String.raw`For the point $(x,y)$ look at $x+y$ and $x-y$. What does one hop do to them?`],
+      hints: [String.raw`What does one hop do to $x+y$ and to $x-y$?`],
       solution: String.raw`Let $u=x+y$ and $v=x-y$. Every hop changes both $u$ and $v$ by $1$, up or down, and all four combinations are possible. So $u$ and $v$ move independently. After $100$ hops each of them can be any even number from $-100$ to $100$. That is $101$ values. The point belongs to exactly one pair $(u,v)$. So there are $101^2=10\,201$ places.`
     },
     "r-o3": {
@@ -778,7 +786,7 @@ If two dominoes cross, four squares remain in the left half: the first column an
     },
     "ch-15": {
       kind: "practice", slug: "2015-cayley-contest-24", answer: "A", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Divide the part $4\times4$ by its vertical middle line. How many tiles can cross this line?`],
+      hints: [String.raw`How many tiles can cross the vertical middle line of the $4\times4$ part?`],
       solution: String.raw`The beam divides the ceiling into a part of $2\times4$ and a part of $4\times4$. The first part has $5$ tilings, by the rule for boards with two rows. For the second part we look at its vertical middle line. The left half has $8$ squares. Each tile that crosses the line takes one of them, and the others cover two or none. So the number of crossing tiles is even.
 - No tile crosses: each half has $5$ tilings, so $25$.
 - Four tiles cross. The first column and the last column are filled in one way each: $1$.
@@ -792,14 +800,14 @@ Together $25+1+4+4+1+1=36$, and $5\cdot36=180$, choice (A).`
     },
     "ch-18b": {
       kind: "practice", slug: "2018-bmmt-individual-19", answer: "15630", prompt: "Enter a number.",
-      hints: [String.raw`First let the people sit in a row. What is wrong with some of these rolls when the ends become neighbors?`],
+      hints: [String.raw`If the people sat in a row, which rolls would be counted wrongly once the ends become neighbors?`],
       solution: String.raw`Let $r_n$ be the number of valid rolls for $n$ people around the table. In a row of $n$ people, neighbors have different numbers in $6\cdot5^{n-1}$ ways. If the two ends are different, we have a valid roll for the table. If they are equal, we take away the last person. The new last person is different from the first one. So we get a valid roll for $n-1$ people, and every one of these comes from exactly one row. So
 $$r_n=6\cdot5^{n-1}-r_{n-1}.$$
 With $r_2=6\cdot5=30$ we get $r_3=150-30=120$, $r_4=750-120=630$, $r_5=3750-630=3120$ and $r_6=18\,750-3120=15\,630$.`
     },
     "ch-25k": {
       kind: "practice", slug: "2025-hmmt-november-general-6", answer: "81920", prompt: "Enter a number.",
-      hints: [String.raw`Look at the moves in the directions of $x$ and $y$ alone. What can Kelvin do between two of them?`],
+      hints: [String.raw`Between two moves in the directions of $x$ and $y$, what can Kelvin do?`],
       solution: String.raw`Kelvin makes three moves in the $x$-direction and three in the $y$-direction, in $\binom63=20$ orders. Between them he moves up and down in one column. In a column he enters at some height and chooses the height at which he leaves it. There are $4$ choices, and only one way to get there without visiting a point twice. This holds for the first six columns. In the seventh one he must go to the height $3$. So $20\cdot4^6=81\,920$ paths.`
     },
     "ch-82": {

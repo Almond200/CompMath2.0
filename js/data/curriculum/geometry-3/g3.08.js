@@ -59,7 +59,7 @@ Let $A\ne B$ and $C\ne D$, and let $w=\dfrac{d-c}{b-a}$.
 - Four distinct points $A$, $B$, $C$, $D$ lie on one circle or one line exactly when $\frac{c-a}{b-a}\cdot\frac{b-d}{c-d}$ is real.
 :::
 
-The first three tests need both displacements to be nonzero. If $C=D$ then $w=0$, which is real and also purely imaginary, but $CD$ is not a line. The last test is the inscribed angle theorem: the two factors carry the angles $BAC$ and $CDB$, and the product is real exactly when $\angle BAC$ and $\angle BDC$ agree as directed angles between lines (G3.1.1), which is the condition for $A$ and $D$ to see $BC$ from one circle.
+__Proof.__ The first three tests need both displacements to be nonzero. If $C=D$ then $w=0$, which is real and also purely imaginary, but $CD$ is not a line. The last test is the inscribed angle theorem: the two factors carry the angles $BAC$ and $CDB$, and the product is real exactly when $\angle BAC$ and $\angle BDC$ agree as directed angles between lines (G3.1.1), which is the condition for $A$ and $D$ to see $BC$ from one circle. $\square$
 
 {{item:c-zero}}
 
@@ -106,7 +106,9 @@ $$\bar\beta z+\beta\bar z+\gamma=0,$$
 with $\beta\ne0$ and $\gamma$ real, and $\beta$ is perpendicular to the line.
 :::
 
-For the circle, expand $(z-c)(\bar z-\bar c)=r^2$ and set $\beta=-c$. For the line, $\bar\beta z+\beta\bar z=2\operatorname{Re}(\bar\beta z)$ is twice the dot product of $\beta$ with $z$, so the equation says that this dot product is constant. A modulus condition such as $|z-p|=|z-q|$ is a line, because the $z\bar z$ terms cancel when both sides are squared.
+__Proof.__ For the circle, expand $(z-c)(\bar z-\bar c)=r^2$ and set $\beta=-c$. For the line, $\bar\beta z+\beta\bar z=2\operatorname{Re}(\bar\beta z)$ is twice the dot product of $\beta$ with $z$, so the equation says that this dot product is constant. $\square$
+
+A modulus condition such as $|z-p|=|z-q|$ is a line, because the $z\bar z$ terms cancel when both sides are squared.
 
 {{item:e-aime25}}
 
@@ -120,11 +122,13 @@ $$z+ab\,\bar z=a+b.$$
 The tangent at $a$ is $z+a^2\bar z=2a$.
 :::
 
-By {{ref:tests}}, $z$ is on line $AB$ when $(z-a)/(b-a)$ equals its conjugate:
+__Proof.__ By {{ref:tests}}, $z$ is on line $AB$ when $(z-a)/(b-a)$ equals its conjugate:
 $$\frac{z-a}{b-a}=\frac{\bar z-\bar a}{\bar b-\bar a}.$$
 Here $\bar b-\bar a=\frac1b-\frac1a=\frac{a-b}{ab}$, so the right side is $-ab(\bar z-\bar a)/(b-a)$. Multiply by $b-a$ and use $ab\bar a=b$ to get $z-a=-ab\bar z+b$, which is the chord equation. The tangent needs its own argument, because the chord argument divided by $b-a$. The tangent at $a$ is perpendicular to the radius, so $(z-a)/a$ is purely imaginary:
 $$\frac{z-a}a=-\frac{\bar z-\bar a}{\bar a}=-a\Bigl(\bar z-\frac1a\Bigr).$$
-Multiplying by $a$ gives $z+a^2\bar z=2a$. It agrees with the chord equation at $b=a$, as it should.
+Multiplying by $a$ gives $z+a^2\bar z=2a$. $\square$
+
+It agrees with the chord equation at $b=a$, as it should.
 
 {{fig:chord}}
 
@@ -142,9 +146,9 @@ $$z=\frac{ab(c+d)-cd(a+b)}{ab-cd}.$$
 If $ab=cd$, the lines are parallel or equal. The tangents at distinct points $a$ and $b$ with $a\ne-b$ meet at $\dfrac{2ab}{a+b}$.
 :::
 
-Multiply the equation of $AB$ by $cd$ and the equation of $CD$ by $ab$, and subtract. The $\bar z$ terms cancel and leave
+__Proof.__ Multiply the equation of $AB$ by $cd$ and the equation of $CD$ by $ab$, and subtract. The $\bar z$ terms cancel and leave
 $$(ab-cd)\,z=ab(c+d)-cd(a+b).$$
-If $ab=cd$ the left side is $0$ for every $z$. The system then has no solution, when the right side is nonzero and the lines are parallel, or a whole line of solutions, when the chords lie on one line. For the tangents, put $c=d=b$ and $a$ in place of both $a$ and $b$: $(a^2-b^2)z=2a^2b-2ab^2$, and dividing by $a^2-b^2=(a-b)(a+b)$ gives $2ab/(a+b)$.
+If $ab=cd$ the left side is $0$ for every $z$. The system then has no solution, when the right side is nonzero and the lines are parallel, or a whole line of solutions, when the chords lie on one line. For the tangents, put $c=d=b$ and $a$ in place of both $a$ and $b$: $(a^2-b^2)z=2a^2b-2ab^2$, and dividing by $a^2-b^2=(a-b)(a+b)$ gives $2ab/(a+b)$. $\square$
 
 {{item:e-chord}}
 
@@ -175,7 +179,7 @@ $$a+b-ab\,\bar z,$$
 and the foot of the perpendicular from $z$ to $AB$ is $\tfrac12\bigl(z+a+b-ab\,\bar z\bigr)$.
 :::
 
-The map $z\mapsto a+b-ab\bar z$ conjugates and then multiplies by a number of modulus $1$, so it keeps distances and reverses orientation. A point $z$ is fixed exactly when $z+ab\bar z=a+b$, that is, when $z$ is on the chord ({{ref:chord}}). A distance-keeping map that reverses orientation and fixes every point of a line is the reflection in that line: it fixes the chord and reverses its normal. The foot is the midpoint of $z$ and its reflection.
+__Proof.__ The map $z\mapsto a+b-ab\bar z$ conjugates and then multiplies by a number of modulus $1$, so it keeps distances and reverses orientation. A point $z$ is fixed exactly when $z+ab\bar z=a+b$, that is, when $z$ is on the chord ({{ref:chord}}). A distance-keeping map that reverses orientation and fixes every point of a line is the reflection in that line: it fixes the chord and reverses its normal. The foot is the midpoint of $z$ and its reflection. $\square$
 
 Test the formula on a point off the circle. The reflection of the center $0$ is $a+b$. The midpoint of $0$ and $a+b$ is the midpoint of the chord, and $a+b$ is perpendicular to $b-a$ because $(a+b)/(b-a)$ is purely imaginary. So the formula passes. Notice that $\bar z$ was used, not $1/z$. For $z=0$ there is no $1/z$, and for any point off the circle $1/z$ is a different number.
 
@@ -190,11 +194,11 @@ Let $a$, $b$, $c$ be distinct points of the unit circle, so that the circumcente
 - the reflection of $H$ in line $BC$ is $-bc/a$, which lies on the circumcircle.
 :::
 
-Check that $h=a+b+c$ lies on two altitudes. Here $h-a=b+c$, and
+__Proof.__ Check that $h=a+b+c$ lies on two altitudes. Here $h-a=b+c$, and
 $$\overline{\Bigl(\frac{b+c}{b-c}\Bigr)}=\frac{1/b+1/c}{1/b-1/c}=\frac{c+b}{c-b}=-\frac{b+c}{b-c},$$
 so $(h-a)/(c-b)$ is purely imaginary and $AH\perp BC$ by {{ref:tests}}. The same computation with the letters moved shows $BH\perp CA$. Two altitudes meet in one point, so that point is $h$. The nine-point center is the midpoint of $OH$, because the dilation at $H$ with factor $\tfrac12$ takes the circumcircle to the nine-point circle (G3.2.3). For the reflection, use {{ref:reflect}} with $\bar h=\tfrac1a+\tfrac1b+\tfrac1c$:
 $$b+c-bc\,\bar h=b+c-\frac{bc}a-c-b=-\frac{bc}a.$$
-Its modulus is $1$, which recovers the Geometry II fact that the reflection of $H$ in a side is on the circumcircle.
+Its modulus is $1$, which recovers the Geometry II fact that the reflection of $H$ in a side is on the circumcircle. $\square$
 
 {{fig:orth}}
 
@@ -241,7 +245,7 @@ $$u=\frac{b'-a'}{b-a}.$$
 A direct similarity with $u\ne1$ fixes exactly one point, $v/(1-u)$. With $u=1$ it is a translation.
 :::
 
-A direct similarity multiplies every displacement by the same ratio and turns it by the same angle (G3.4.1), so $f(z)-f(a)=u(z-a)$ for one fixed $u$, which is the first form. An indirect similarity followed by $z\mapsto\bar z$ is direct, which gives the second form. Putting $z=b$ in $f(z)-f(a)=u(z-a)$ recovers $u$ from the two ordered displacements, and solving $z=uz+v$ gives the fixed point.
+__Proof.__ A direct similarity multiplies every displacement by the same ratio and turns it by the same angle (G3.4.1), so $f(z)-f(a)=u(z-a)$ for one fixed $u$, which is the first form. An indirect similarity followed by $z\mapsto\bar z$ is direct, which gives the second form. Putting $z=b$ in $f(z)-f(a)=u(z-a)$ recovers $u$ from the two ordered displacements, and solving $z=uz+v$ gives the fixed point. $\square$
 
 For the spiral similarity taking $A$ to $C$ and $B$ to $D$, put $u=(d-c)/(b-a)$ and $v=c-ua$. The center is
 $$s=\frac{v}{1-u}=\frac{ad-bc}{a+d-b-c}.$$
@@ -294,7 +298,9 @@ $$\sum_k w_k|p-v_k|^2=W(|p|^2+1)-2\operatorname{Re}\bigl(\bar p\,S\bigr),$$
 where $W=\sum w_k$ and $S=\sum w_kv_k$.
 :::
 
-The first statement is A2.20.4. For the second, expand $|p-v_k|^2=|p|^2+1-(\bar pv_k+p\bar v_k)$ and add with the weights. The only term that depends on the direction of $p$ is $-2\operatorname{Re}(\bar pS)$, and $S$ is a weighted sum of vertices. With equal weights, $S=0$ by the first statement, so
+__Proof.__ The first statement is A2.20.4. For the second, expand $|p-v_k|^2=|p|^2+1-(\bar pv_k+p\bar v_k)$ and add with the weights. $\square$
+
+The only term that depends on the direction of $p$ is $-2\operatorname{Re}(\bar pS)$, and $S$ is a weighted sum of vertices. With equal weights, $S=0$ by the first statement, so
 $$\sum_k|p-v_k|^2=n\bigl(|p|^2+1\bigr)$$
 for every point $p$. At radius $R$ this reads $n(OP^2+R^2)$.
 
@@ -331,7 +337,9 @@ So $\prod_k|p-\zeta^k|=|p^n-1|$ for every point $p$, and
 $$\prod_{k=1}^{n-1}\bigl|1-\zeta^k\bigr|=n.$$
 :::
 
-The $n$ numbers $\zeta^k$ are the $n$ roots of $z^n-1$, which gives the factorization. Divide by $z-1$ to get $1+z+\dots+z^{n-1}=\prod_{k\ge1}(z-\zeta^k)$, and put $z=1$. So the $n-1$ chords from one vertex of a regular $n$-gon in the unit circle have product $n$.
+__Proof.__ The $n$ numbers $\zeta^k$ are the $n$ roots of $z^n-1$, which gives the factorization. Divide by $z-1$ to get $1+z+\dots+z^{n-1}=\prod_{k\ge1}(z-\zeta^k)$, and put $z=1$. $\square$
+
+So the $n-1$ chords from one vertex of a regular $n$-gon in the unit circle have product $n$.
 
 ### Practice
 
@@ -390,7 +398,7 @@ The second problem is the power of a point (G2.2.5) in disguise: $PA\cdot PB=OP^
 
 ### Where this goes next
 
-G3.9 uses inversion, which turns circles through a point into lines, for configurations that stay crowded under every choice of origin. G3.10 returns to the rotation argument of Section 6 when it minimizes sums of distances. G3.12 mixes the complex, barycentric and synthetic methods.
+Chapter G3.9 uses inversion, which turns circles through a point into lines, for configurations that stay crowded under every choice of origin. Chapter G3.10 minimizes sums of distances, where a balance of unit vectors takes over from the rotation that straightens a path. Chapter G3.12 mixes the complex, barycentric and synthetic methods.
 
 ### Reference cards
 
@@ -400,10 +408,7 @@ G3.9 uses inversion, which turns circles through a point into lines, for configu
 - [[roots-of-unity]] The vertices of a regular polygon as powers of one number.
 - [[roots-unity-distance-product]] Products of distances to the vertices.
 - [[spiral-similarity]] Centers and correspondences of spiral similarities.
-- [[orthocenter-properties]] Reflections of the orthocenter.
-- [[nine-point-circle]] The circle through the midpoints and feet.
-- [[point-in-equilateral]] Rotating a point inside an equilateral triangle.
-- [[squares-on-triangle-flanks]] Squares erected on two sides of a triangle.`
+- [[orthocenter-properties]] Reflections of the orthocenter.`
   },
   items: {
     "c-open": {
@@ -1062,7 +1067,7 @@ Then $z^4=125(1+2i)^2=-375+500i$, so $c+d=\boxed{125}$. The condition $b>0$ pick
       kind: "practice",
       slug: "2022-cmimc-geometry-division-1-5",
       answer: "10",
-      hints: [String.raw`What does $AH$ determine about the triangle, and what does $AI$ add?`, String.raw`Section 3 gives $OH^2=9R^2-(a^2+b^2+c^2)$. What are $b+c$ and $bc$?`],
+      hints: [String.raw`What does $AH$ determine about the triangle, and what does $AI$ add?`, String.raw`Which formula of this chapter gives $OH^2$ from $R$ and the three sides? What are $b+c$ and $bc$?`],
       solution: String.raw`Since $AO=R=13$ and $AH=2R\cos A=13$, we get $\cos A=\tfrac12$ and $A=60^\circ$. Then $AI=\dfrac r{\sin30^\circ}=2r=11$, so $r=\tfrac{11}2$. The side $a=2R\sin A=13\sqrt3$. The tangent length from $A$ is $s-a=r\cot30^\circ=\tfrac{11\sqrt3}2$, so $s=\tfrac{37\sqrt3}2$ and $b+c=2s-a=24\sqrt3$. The law of cosines with $A=60^\circ$ gives
 $$a^2=(b+c)^2-3bc,$$
 $$507=1728-3bc,\qquad bc=407.$$
@@ -1109,7 +1114,7 @@ after $bc\cos A=\tfrac{b^2+c^2-a^2}2$ and $bc\sin A=2K$. Here $a^2+b^2+c^2=50$ a
       kind: "practice",
       slug: "2022-hmmt-february-algebra-and-number-theory-7",
       answer: "1152",
-      hints: [String.raw`The vertices are $z_j=re^{i\theta}\zeta^j$ with $\zeta=e^{2\pi i/5}$, and $x=\tfrac{z+\bar z}2$, $y=\tfrac{z-\bar z}{2i}$. Which terms of $x_j^k$ and $y_j^k$ survive the sum over $j$?`, String.raw`For which $m$ does the sum over $j$ of the powers of $\zeta$ in $z^m\bar z^{\,k-m}$ vanish? Compare {{ref:cancel}}.`],
+      hints: [String.raw`Which complex numbers are the five vertices, and how are $x$ and $y$ written with $z$ and $\bar z$?`, String.raw`Once $x_j^k$ and $y_j^k$ are expanded in powers of $z_j$ and $\bar z_j$, which terms survive the sum over $j$?`],
       solution: String.raw`Write $z_j=re^{i\theta}\zeta^j$ with $\zeta=e^{2\pi i/5}$. Expanding,
 $$\sum_jx_j^k=2^{-k}\sum_m\binom km\sum_jz_j^m\bar z_j^{\,k-m},$$
 $$\begin{aligned}\sum_jy_j^k={}&(2i)^{-k}\sum_m\binom km(-1)^{k-m}\\&\cdot\sum_jz_j^m\bar z_j^{\,k-m}.\end{aligned}$$

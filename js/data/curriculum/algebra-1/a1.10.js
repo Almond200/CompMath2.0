@@ -601,7 +601,17 @@ Each root gives a factor, each remainder gives a value. A polynomial of degree $
 
 ### Where this goes next
 
-This is the end of Algebra I. The Algebra I Review mixes all ten chapters. In Algebra II polynomials return in A2.5, where we study even and odd functions, and in A2.13, with rational roots, all formulas for roots and coefficients, and polynomials through given points. Telescoping and recursions return in A2.10, and inequalities in A2.11.`
+This is the end of Algebra I. The Algebra I Review mixes all ten chapters. In Algebra II, Chapter A2.5 studies even and odd functions, among them even and odd polynomials, and Chapter A2.13 returns to polynomials with rational roots, Vieta's formulas for every degree, and polynomials through given points. Telescoping and recursions return in Chapter A2.10, and inequalities in Chapter A2.11.
+
+### Reference cards
+
+- [[polynomial-division]] Division of polynomials with quotient and remainder.
+- [[factor-remainder-theorem]] The remainder on division by $x-a$, and roots as linear factors.
+- [[vietas-general]] The sums and the product of the roots of a cubic from its coefficients.
+- [[rational-root-theorem]] Which integers can be roots of a polynomial with integer coefficients.
+- [[coefficient-extraction]] Sums of coefficients from the value at $1$ or $-1$.
+- [[subtract-and-factor]] Equal or patterned values turned into known roots.
+- [[palindromic-polynomials]] Coefficients that read the same from both sides, and the substitution $x+\frac1x$.`
   },
   items: {
     "c-open": {
@@ -742,7 +752,7 @@ $$Q(2)=2+4+0+16+32+32=86.$$`
     },
     "d-20c": {
       kind: "practice", slug: "2020-chmmc-individual-4", answer: "-22", prompt: "Enter a number.",
-      hints: [String.raw`The number $y$ is fixed, and the equation holds for all $n$. Sort the right side by powers of $n$.`],
+      hints: [String.raw`The number $y$ is fixed, and the equation holds for all $n$. Which powers of $n$ appear on the right side?`],
       solution: String.raw`In $P(y-n)+P(y+n)$ the odd powers of $n$ cancel. The even ones are doubled:
 $$\begin{aligned}(y-n)^3+(y+n)^3&=2y^3+6yn^2,\\(y-n)^2+(y+n)^2&=2y^2+2n^2.\end{aligned}$$
 So the right side is $2P(y)+(6y-12)n^2$. The left side does not depend on $n$. So $6y-12=0$ and $y=2$. The answer is $P(2)=8-24-10+4=-22$. (Then $z=2$.)`
@@ -941,7 +951,7 @@ So $a+b+c=79$.`
     },
     "f-08u": {
       kind: "practice", slug: "2008-umd-hsmc-part-i-19", answer: "B", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`The three values follow a simple rule. Subtract the rule from $P(X)$.`],
+      hints: [String.raw`The three values follow a simple rule. What do you know about $P(X)$ minus that rule?`],
       solution: String.raw`We have $P(X)=X+2006$ for $X=0,1,2$. So $P(X)-X-2006$ is monic, has the degree $4$ and the roots $0,1,2$:
 $$P(X)=X(X-1)(X-2)(X-t)+X+2006.$$
 The coefficient of $X^3$ is $-3-t$. It is an integer, so $t$ is an integer. Then $P(3)=6(3-t)+2009$. This can be every integer that leaves the same remainder as $2009$ on division by $6$. Since $2009=6\cdot334+5$, the smallest positive value is $5$, choice (B).`
@@ -1112,7 +1122,7 @@ For positive $x$ we have $s\ge2$. When $s$ grows, $4s$ grows and $\frac2s$ becom
     },
     "y-11d": {
       kind: "practice", slug: "2011-columbus-state-tournament-46", answer: "B", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Multiply the two given sums. What is the smallest value that such a product can have?`],
+      hints: [String.raw`How small can $(x+y+z)\left(\frac1x+\frac1y+\frac1z\right)$ be for positive numbers?`],
       solution: String.raw`The product of the two sums is $\sqrt{100-19}=9$. On the other hand,
 $$\begin{aligned}&(x+y+z)\left(\frac1x+\frac1y+\frac1z\right)\\&\quad=3+\left(\frac xy+\frac yx\right)+\left(\frac xz+\frac zx\right)\\&\qquad+\left(\frac yz+\frac zy\right)\ge3+2+2+2.\end{aligned}$$
 Equality holds only if $x=y=z$ (A1.7). So the three numbers are equal, and $a=3x^2=\frac{(x+y+z)^2}3=\frac{10+\sqrt{19}}3$. Then
@@ -1344,7 +1354,7 @@ So $m+n-p=5+6-8=3$, choice (C).`
     },
     "v-79a": {
       kind: "practice", slug: "1979-ahsme-25", answer: "B", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`The quotient of $x^8-a^8$ by $x-a$ was a theorem in A1.9.`],
+      hints: [String.raw`Which number $c$ makes $x^8-c$ divisible by $x+\frac12$, and what is the quotient then?`],
       solution: String.raw`Let $a=-\frac12$. The remainder is $r_1=a^8$, and $x^8-a^8=(x-a)q_1(x)$ with
 $$q_1(x)=x^7+ax^6+a^2x^5+\dots+a^7.$$
 The second remainder is the value $q_1(a)$. Each of the $8$ terms becomes $a^7$. So $r_2=8a^7=-\frac8{128}=-\frac1{16}$, choice (B).`
@@ -1434,7 +1444,7 @@ For $a=0$ the equation is $-25x^2+60x-36=-(5x-6)^2=0$. So $x=\frac65$, choice (E
     },
     "r-26m": {
       kind: "practice", slug: "2026-mbmt-upper-algebra-7", answer: "194", prompt: "Enter a number.",
-      hints: [String.raw`If $m$ is a root, so is $-m$. Express $a$ and $b$ with the squares of the roots.`],
+      hints: [String.raw`If $m$ is a root, so is $-m$. How do $a$ and $b$ depend on the squares of the roots?`],
       solution: String.raw`With $t=x^2$ the equation is $t^2-at+b=0$. All roots $x$ are integers, so both values of $t$ are squares $m^2$ and $n^2$. Then $a=m^2+n^2$ and $b=m^2n^2$, so
 $$a+b+1=(m^2+1)(n^2+1)=170.$$
 Both factors are $1$ greater than a square. The factorizations of $170$ are $1\cdot170$, $2\cdot85$, $5\cdot34$, $10\cdot17$. Only $1\cdot170=(0+1)(169+1)$ and $10\cdot17=(9+1)(16+1)$ fit. They give $a=169$ and $a=25$. The sum is $194$.`
@@ -1464,7 +1474,7 @@ In the sum $t$ cancels: $T=236+336\cdot14=4940$. The sum of the digits is $17$.`
     },
     "ch-13l": {
       kind: "practice", slug: "2013-lehigh-math-contest-29", answer: "110", prompt: "Enter a number.",
-      hints: [String.raw`Write $P(x)$ in two ways. Both divisors contain $x^2-5x$.`, String.raw`Compare the two forms. Which part has the degree $2$?`],
+      hints: [String.raw`Both divisors contain $x^2-5x$. What are the two forms of $P(x)$ that the divisions give?`, String.raw`Which part of the two forms has the degree $2$?`],
       solution: String.raw`Let $D=x^2-5x+4$, so the first divisor is $D+2$. Let $R$ be the remainder on division by $D$. Both quotients are monic and linear:
 $$P=(D+2)(x+u)+2R=D(x+v)+R.$$
 Collect the terms with $D$: $D\cdot(u-v)=-R-2(x+u)$. The right side has at most the degree $1$. So $u=v$, and then $R=-2(x+u)$. Put this in:
@@ -1482,7 +1492,7 @@ This is positive for $a\ge-10$. The smallest value is $440-420=20$. It belongs t
     },
     "ch-26a": {
       kind: "practice", slug: "2026-amc-10a-24", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Subtract the two values. Which factor comes out?`, String.raw`Only the sum and the product of $3+\sqrt5$ and $3-\sqrt5$ are needed.`],
+      hints: [String.raw`Which factor does a difference $f(u)-f(v)$ always contain?`, String.raw`Only the sum and the product of $3+\sqrt5$ and $3-\sqrt5$ are needed.`],
       solution: String.raw`Let $f(x)=x^3+ax^2+bx+c$, $u=3+\sqrt5$ and $v=3-\sqrt5$. The number $c$ cancels in the difference:
 $$\begin{aligned}&f(u)-f(v)\\&\quad=(u-v)\left(u^2+uv+v^2+a(u+v)+b\right).\end{aligned}$$
 Since $u\ne v$, the second factor must be $0$. We have $u+v=6$ and $uv=4$, so $u^2+uv+v^2=36-4=32$. The condition is
@@ -1491,7 +1501,7 @@ We need $-10\le b\le10$. For $a=-7,-6,-5,-4$ we get $b=10,4,-2,-8$, and all othe
     },
     "ch-13p": {
       kind: "practice", slug: "2013-pumac-division-b-algebra-6", answer: "1344", prompt: "Enter a number.",
-      hints: [String.raw`Let the roots be $r,r,s$. The coefficients give a relation between $r$ and $s$.`, String.raw`Solve it for $s$. When is the result an integer?`],
+      hints: [String.raw`Let the roots be $r,r,s$. The coefficients give a relation between $r$ and $s$.`, String.raw`What is $s$ in terms of $r$, and when is it an integer?`],
       solution: String.raw`Let the roots be $r,r,s$. Then
 $$2r+s=-a,\qquad r^2+2rs=b,\qquad r^2s=-9a.$$
 The first and the third give $r^2s=9(2r+s)$, so $s(r^2-9)=18r$. If $r=0$, then $s=0$ and $a=0$, which is not allowed. Also $r^2=9$ is impossible.
@@ -1504,7 +1514,7 @@ This gives $a=-(12+4)=-16$ or $a=16$, and $b=36+48=84$. So $|ab|=16\cdot84=1344$
     },
     "ch-24b": {
       kind: "practice", slug: "2024-bmt-algebra-6", answer: "3", prompt: "Enter a number.",
-      hints: [String.raw`In the first equation, compare the terms of degree $2$ with $(B+M)(B+T)$.`, String.raw`What do you get when you divide by such a product?`],
+      hints: [String.raw`In the first equation, how are the terms of degree $2$ related to $(B+M)(B+T)$?`, String.raw`What do you get when you divide by such a product?`],
       solution: String.raw`We have $(B+M)(B+T)=B^2+BT+BM+MT$. So the first equation is $(B+M)+(B+T)=2(B+M)(B+T)$. The others are built in the same way. Let $x=M+T$, $y=B+T$ and $z=B+M$:
 $$y+z=2yz,\qquad x+z=3xz,\qquad x+y=4xy.$$
 If one of $x,y,z$ is $0$, these equations make all of them $0$. Then $B=M=T=0$, which is not allowed. So we may divide:
@@ -1515,7 +1525,7 @@ Now write the target with these letters. $2B+3M+4T=ux+vy+wz$ means $v+w=2$, $u+w
     },
     "ch-20p": {
       kind: "practice", slug: "2020-pumac-division-b-algebra-4", answer: "101", prompt: "Enter a number.",
-      hints: [String.raw`The line gives $y=mx+k$. Two of the three common points are known.`, String.raw`Calculate $a^2$ and $d^2$ first. Then find $m$, but not $k$.`],
+      hints: [String.raw`The line gives $y=mx+k$. Two of the three common points are known.`, String.raw`What are $a^2$ and $d^2$? Which of $m$ and $k$ do you need?`],
       solution: String.raw`For $x=\frac12$ we get $a^2=\frac16\cdot\frac12\cdot\frac32\cdot2=\frac14$. For $x=24$ we get $d^2=\frac{24\cdot25\cdot49}6=4900$. The signs of $a$ and $d$ are different. The curve is symmetric to the $x$-axis, so let $a=\frac12$ and $d=-70$. The slope of the line is
 $$m=\frac{-70-\frac12}{24-\frac12}=-\frac{141}{47}=-3.$$
 Put $y=-3x+k$ into the equation of the curve and multiply by $6$:
@@ -1530,7 +1540,7 @@ The curve says that $1^2+2^2+\dots+x^2=y^2$ for a positive integer $x$ (A1.9). S
     },
     "ch-16b": {
       kind: "practice", slug: "2016-bmt-analysis-7", answer: "-434", prompt: "Enter a number.",
-      hints: [String.raw`The polynomial is a square. Begin with its root.`, String.raw`For the coefficient of $x^2$ you need the sum of the products in pairs of the numbers $-1,2,-3,\dots,-11$.`],
+      hints: [String.raw`The polynomial is a square. What are the first coefficients of the product inside the square?`, String.raw`Which numbers multiply $x$ in the eleven factors, and how do their products in pairs enter the coefficient of $x^2$?`],
       solution: String.raw`Let $Q(x)=(1-x)(1+2x)(1-3x)\cdots(1-11x)$. The polynomial is $Q(x)^2$. Only the start of $Q$ matters: $Q(x)=1+ux+vx^2+\cdots$ The square has the coefficient $2v+u^2$ at $x^2$.
 
 Let $c_1,\dots,c_{11}$ be the numbers $-1,2,-3,4,\dots,-11$. Then $u$ is their sum:

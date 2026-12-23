@@ -34,7 +34,7 @@ and that $v_s=v_{s'}$. Then the merged model, whose states are the classes, with
 
 __Proof.__ Let $x^{(n)}$ be the row vector $u^{\mathsf T}A^n$, the total weight of histories of length $n$ ending at each state. Its class sums $X^{(n)}_C=\sum_{t\in C}x^{(n)}_t$ satisfy
 $$X^{(n+1)}_C=\sum_sx^{(n)}_s\sum_{t\in C}w(s,t)=\sum_{C'}X^{(n)}_{C'}\,w(C',C),$$
-because the inner sum depends only on the class $C'$ of $s$. So the class sums evolve by the merged matrix, from the merged starting weights, and the final weights, being constant on classes, give the same total.
+because the inner sum depends only on the class $C'$ of $s$. So the class sums evolve by the merged matrix, from the merged starting weights, and the final weights, being constant on classes, give the same total. $\square$
 
 The theorem says nothing about histories that must return to where they started: the merged model has forgotten which state in the class a history began in. That is what went wrong in {{ref:e-open}}. A merger can also be valid for plain counts ($q=1$) and invalid for a statistic, as the next example shows.
 
@@ -57,7 +57,7 @@ A recurrence comes from cutting each object into a first (or last) block and the
 Suppose every object of size $n\ge1$ has a well-defined first position at which a given event happens, and removing the part up to that position leaves an object of the same family. Then the objects correspond to the pairs (first block, rest), and the count is $f_n=\sum_kb_kf_{n-k}$, where $b_k$ counts the first blocks of size $k$ and $f_0=1$ counts the empty object.
 :::
 
-__Proof.__ The first position is unique by definition, so each object gives one pair; conversely, a first block followed by any object of the family is an object whose first event is at the end of that block, provided the block itself contains no earlier such event, which is how the $b_k$ are counted.
+__Proof.__ The first position is unique by definition, so each object gives one pair; conversely, a first block followed by any object of the family is an object whose first event is at the end of that block, provided the block itself contains no earlier such event, which is how the $b_k$ are counted. $\square$
 
 The empty object counts $1$, not $0$: it is the rest when the first block is the whole object. Two blocks may need to be tracked at once, giving coupled recurrences; and when the information supplied is about the end of the object, processing it in reverse can turn a hard condition into a first event. A forbidden first step changes only the initial values.
 
@@ -84,7 +84,7 @@ On a ring there is no first position. A rooted cyclic word (positions $1,\dots,n
 Suppose each rooted cyclic word is read by the model as a closed history, and let $m(w)$ be the number of closed histories that read $w$. Then $\operatorname{tr}A^n=\sum_wm(w)$. In particular $\operatorname{tr}A^n$ counts the rooted cyclic words when every word has exactly one consistent hidden starting state.
 :::
 
-__Proof.__ A closed history of length $n$ is a term of $\sum_s(A^n)_{ss}$, and each one reads exactly one word.
+__Proof.__ A closed history of length $n$ is a term of $\sum_s(A^n)_{ss}$, and each one reads exactly one word. $\square$
 
 The danger is a word that two different closed histories read. Usually the state can be reconstructed from the word: the state at position $1$ is determined by the last few letters before it, read around the ring. A word that never shows the information the state records, such as a constant word read by a state that counts the length of the current run, is read several times. Count those words separately and correct. A pattern longer than one period is read by wrapping around the ring as many times as needed, so the problem must say how the wrapping is done.
 
@@ -116,7 +116,7 @@ Let $A=\begin{pmatrix}a&b\\b&a\end{pmatrix}$. Then
 More generally, for $k$ interchangeable states with weight $a$ on each loop and $b$ between any two, the closed histories over all starts number $(a+(k-1)b)^n+(k-1)(a-b)^n$.
 :::
 
-__Proof.__ If $x=(x_1,x_2)$ then $xA=(ax_1+bx_2,bx_1+ax_2)$, so $x_1+x_2$ is multiplied by $a+b$ and $x_1-x_2$ by $a-b$. Starting from $(1,0)$, after $n$ steps the sum is $(a+b)^n$ and the difference $(a-b)^n$, which gives the first row; the second is symmetric. Parts 2 and 3 read off the row sum, the diagonal entry and the trace. For $k$ states the same argument applies to the sum of all coordinates (multiplied by $a+(k-1)b$) and to each difference $x_i-x_1$ (multiplied by $a-b$); the trace is the sum of the multipliers, each to the power $n$, counted with multiplicity.
+__Proof.__ If $x=(x_1,x_2)$ then $xA=(ax_1+bx_2,bx_1+ax_2)$, so $x_1+x_2$ is multiplied by $a+b$ and $x_1-x_2$ by $a-b$. Starting from $(1,0)$, after $n$ steps the sum is $(a+b)^n$ and the difference $(a-b)^n$, which gives the first row; the second is symmetric. Parts 2 and 3 read off the row sum, the diagonal entry and the trace. For $k$ states the same argument applies to the sum of all coordinates (multiplied by $a+(k-1)b$) and to each difference $x_i-x_1$ (multiplied by $a-b$); the trace is the sum of the multipliers, each to the power $n$, counted with multiplicity. $\square$
 
 Merging the two states gives one state with weight $a+b$. It counts open histories correctly, by {{ref:lump}}, but for closed histories it gives $(a+b)^n$ and loses the difference mode $(a-b)^n$ entirely.
 
@@ -145,7 +145,7 @@ __Proof.__ 1. Expanding the product, each history contributes the product of its
 
 2. With nonnegative steps the running cost never decreases, so a history over budget stays over budget.
 
-3. A refund can bring a history that was over budget back under it.
+3. A refund can bring a history that was over budget back under it. $\square$
 
 The same bookkeeping can be done with a table indexed by the state and both counters; the polynomial entries are that table written compactly.
 
@@ -170,7 +170,7 @@ Adding or doubling numbers digit by digit, from the units digit up, needs one pi
 Reading the digits of $N$ from the units digit up, with the carry as the state, the digits of $2N$ are determined one at a time, and $2N$ has the same number of digits as $N$ exactly when the carry out of the leading digit is $0$, that is, when the leading digit of $N$ is at most $4$.
 :::
 
-__Proof.__ The column rule determines each output digit from the input digit and the incoming carry, and the outgoing carry from the input digit alone. An extra leading digit appears exactly when the last carry is $1$.
+__Proof.__ The column rule determines each output digit from the input digit and the incoming carry, and the outgoing carry from the input digit alone. An extra leading digit appears exactly when the last carry is $1$. $\square$
 
 Reading from the leading digit down is also possible, but then the incoming carry is not yet known; it must be guessed and checked when the next digit arrives. The two directions describe the same set of numbers, and the units-first direction needs no guessing.
 
@@ -193,7 +193,7 @@ Let $P$ have length $\ell$. For a word $w$, let the state after reading $w$ be t
 2. the power of $x$ on the history of $w$ is the number of occurrences of $P$ in $w$, overlaps included.
 :::
 
-__Proof.__ 1. Let $s$ be the state after $w$ and $c$ the next letter. A nonempty suffix of $wc$ that is a prefix of $P$ has the form $uc$, where $u$ is a suffix of $w$ and a proper prefix of $P$. Every such $u$ is a suffix of $s$: before a match $s$ is the longest of them, and after a match the longest proper prefix of $P$ that ends $w$ is the longest proper border, which is $s$. So the longest suffix of $wc$ that begins $P$ is found from $s$ and $c$ alone. 2. An occurrence of $P$ ends at the new letter exactly when that longest suffix is $P$ itself, which the state detects and marks with $x$. Resetting to the longest border loses no suffix that could begin a later occurrence, by part 1, so overlapping occurrences are all found, and each is marked once, at its last letter.
+__Proof.__ 1. Let $s$ be the state after $w$ and $c$ the next letter. A nonempty suffix of $wc$ that is a prefix of $P$ has the form $uc$, where $u$ is a suffix of $w$ and a proper prefix of $P$. Every such $u$ is a suffix of $s$: before a match $s$ is the longest of them, and after a match the longest proper prefix of $P$ that ends $w$ is the longest proper border, which is $s$. So the longest suffix of $wc$ that begins $P$ is found from $s$ and $c$ alone. 2. An occurrence of $P$ ends at the new letter exactly when that longest suffix is $P$ itself, which the state detects and marks with $x$. Resetting to the longest border loses no suffix that could begin a later occurrence, by part 1, so overlapping occurrences are all found, and each is marked once, at its last letter. $\square$
 
 A __borderless__ pattern such as $HHT$ cannot overlap itself: after a match the state returns to the empty word. A __self-overlapping__ pattern such as $HTH$ keeps its border $H$ after a match, so the next $TH$ completes another occurrence.
 
@@ -220,9 +220,25 @@ A __borderless__ pattern such as $HHT$ cannot overlap itself: after a match the 
 - __Markers and carries.__ Polynomial weights add costs; prune only without refunds. A carry is a state, and the final carry decides the length.
 - __Patterns.__ The longest suffix that begins the pattern is the state; after a match keep the longest border, so overlaps are counted once each.
 
-### Looking ahead
+### Signals to look for
 
-C3.6 turns the recurrences of this chapter into generating functions and reads off their coefficients. C3.7 counts words up to rotation, where a shorter repeated block plays the role that the constant word played here.`
+- Words or tilings built from left to right under a local rule: a state that decides the next steps, then merge the states with equal futures.
+- A recurrence that may count an object twice: cut at a first event, so each object has exactly one cut.
+- Arrangements around a ring: the trace of a power of the transfer matrix, checked against words that hide the state.
+- Two interchangeable states: follow their sum and their difference.
+- A budget or a second statistic: a marker for each, pruning only when no later step lowers a cost.
+- Digits of a sum or a double, or a pattern whose occurrences overlap: the carry, or the longest suffix that begins the pattern, is the state.
+
+### Where this goes next
+
+Chapter C3.6 turns the recurrences of this chapter into generating functions and reads off their coefficients. Chapter C3.7 counts words up to rotation, where a shorter repeated block plays the role that the constant word played here.
+
+### Reference cards
+
+- [[transfer-matrix-method]] Counting by powers of a matrix of states.
+- [[restricted-sequences]] Strings whose next symbol depends on the last few.
+- [[recursive-counting]] Relating a count to smaller ones.
+- [[walk-counting-dp]] Walk counts filled in one step at a time.`
   },
   items: {
     "e-open": {
@@ -544,7 +560,7 @@ __A ring of four.__ Going around the center, the four inner segments and the fou
       kind: "practice",
       slug: "2012-hmmt-february-combinatorics-8",
       answer: "67950",
-      hints: [String.raw`Fill the grid row by row. After some rows, what do you need to know about the columns, and which columns are interchangeable?`],
+      hints: [String.raw`If the grid is filled row by row, what do you need to know about the columns after some rows, and which columns are interchangeable?`],
       solution: String.raw`__The state.__ Fill the rows in order. After each row, a column has $0$, $1$ or $2$ red squares, and columns with the same number are interchangeable, so the state is the pair $(n_0,n_1)$ of the numbers of columns with $0$ and with $1$ red square ($n_2=6-n_0-n_1$). Each row chooses $2$ columns among those with fewer than $2$ reds.
 
 __The steps.__ From $(n_0,n_1)$, a row may take two columns with $0$ ($\binom{n_0}2$ ways, to $(n_0-2,n_1+2)$), one with $0$ and one with $1$ ($n_0n_1$ ways, to $(n_0-1,n_1)$), or two with $1$ ($\binom{n_1}2$ ways, to $(n_0,n_1-2)$). Start at $(6,0)$ and end at $(0,0)$ after six rows.
@@ -570,7 +586,7 @@ __The count.__ The free cells number $10\cdot2018+2\cdot2018-10\cdot2=24196$, so
       kind: "practice",
       slug: "2007-aime-i-10",
       answer: "860",
-      hints: [String.raw`Fill the six rows one at a time, two shaded squares each. What do the columns need to remember, and which of them are interchangeable?`],
+      hints: [String.raw`If the six rows are filled one at a time, two shaded squares each, what do the columns need to remember, and which of them are interchangeable?`],
       solution: String.raw`__The state.__ After some rows, each of the $4$ columns has $0$ to $3$ shaded squares, and columns with the same number are interchangeable. Each row shades $2$ columns that still have fewer than $3$. End with all columns at $3$.
 
 __The table.__ Record the multiset of column counts. After row $1$: $\{1,1,0,0\}$, $6$. After row $2$: $\{2,2,0,0\}$: $6$; $\{2,1,1,0\}$: $24$; $\{1,1,1,1\}$: $6$. After row $3$: $\{3,3,0,0\}$: $6$; $\{3,2,1,0\}$: $72$; $\{2,2,2,0\}$: $24$; $\{3,1,1,1\}$: $24$; $\{2,2,1,1\}$: $90$. After row $4$: $\{3,3,2,0\}$: $144$; $\{3,3,1,1\}$: $168$; $\{3,2,2,1\}$: $576$; $\{2,2,2,2\}$: $90$. After row $5$: $\{3,3,3,1\}$: $720$; $\{3,3,2,2\}$: $1860$. Only $\{3,3,2,2\}$ can be finished by the last row, in one way, so $N=1860$ and the remainder is $\boxed{860}$.`

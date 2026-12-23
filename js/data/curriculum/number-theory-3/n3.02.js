@@ -37,7 +37,7 @@ __Proof.__ By the Chinese remainder theorem, $a^{n+t'}\equiv a^n\pmod m$ exactly
 
 Modulo $m_1$, $a$ is a unit, so canceling $a^n$ shows that the relation holds for one $n$ exactly when $a^{t'}\equiv1$, that is, when $t\mid t'$. Modulo $p^e\parallel m_0$, $a^n\equiv0$ for $n\ge s_p$, and $a^n\not\equiv0$ for $n<s_p$.
 
-So $a^{n+t}\equiv a^n$ for every $n\ge s$: both sides are $0$ modulo $m_0$, and they agree modulo $m_1$. No smaller $t'$ works, even for a single $n$, since $t\mid t'$ is needed modulo $m_1$. And no smaller onset works. If $s\ge1$, choose $p$ with $s_p=s$; at $n=s-1$ the left side $a^{s-1+t'}$ is $0$ modulo $p^e$ (its exponent is at least $s$), but $a^{s-1}$ is not.
+So $a^{n+t}\equiv a^n$ for every $n\ge s$: both sides are $0$ modulo $m_0$, and they agree modulo $m_1$. No smaller $t'$ works, even for a single $n$, since $t\mid t'$ is needed modulo $m_1$. And no smaller onset works. If $s\ge1$, choose $p$ with $s_p=s$; at $n=s-1$ the left side $a^{s-1+t'}$ is $0$ modulo $p^e$ (its exponent is at least $s$), but $a^{s-1}$ is not. $\square$
 
 Two consequences are used all the time. The onset is at most the largest exponent $e$ in $m$, so it is small, but a reduced exponent must stay at least $s$. And the period is the order modulo $m_1$. It divides $\varphi(m_1)$, which can be much smaller than $\varphi(m)$, but $a^{\varphi(m)}$ itself need not be $1$ when $a$ is not a unit.
 
@@ -55,7 +55,7 @@ Number Theory II tested a primitive root by checking one power for each prime fa
 Let $a$ be a unit modulo $m$ and $d\ge1$. Then $\operatorname{ord}_m(a)=d$ if and only if $a^d\equiv1$ and $a^{d/q}\not\equiv1$ for every prime $q\mid d$.
 :::
 
-__Proof.__ If the order is $d$, no smaller positive exponent gives $1$. Conversely, the order $t$ divides $d$ (N2.2.3). If $t<d$, then $d/t$ has a prime factor $q$, and $t\mid d/q$, so $a^{d/q}\equiv1$.
+__Proof.__ If the order is $d$, no smaller positive exponent gives $1$. Conversely, the order $t$ divides $d$ (N2.2.3). If $t<d$, then $d/t$ has a prime factor $q$, and $t\mid d/q$, so $a^{d/q}\equiv1$. $\square$
 
 So an order $d=2^2\cdot5^2$ is certified by three powers, $a^{100}$, $a^{50}$ and $a^{20}$, not by checking all nine divisors of $100$.
 
@@ -67,7 +67,7 @@ So an order $d=2^2\cdot5^2$ is certified by three powers, $a^{100}$, $a^{50}$ an
 Let $m\ge3$ and let $a$ be a unit of order $d$ modulo $m$. If $a^n\equiv-1\pmod m$, then $d$ is even and $n\equiv d/2\pmod d$. If moreover $\pm1$ are the only roots of $x^2\equiv1$ modulo $m$ (for instance if $m$ is prime), then conversely $a^n\equiv-1$ for every $n\equiv d/2\pmod d$.
 :::
 
-__Proof.__ If $a^n\equiv-1$, then $a^{2n}\equiv1$, so $d\mid2n$, while $d\nmid n$ because $-1\not\equiv1$ for $m\ge3$. If $d$ were odd, $d\mid2n$ would give $d\mid n$. So $d$ is even, $d/2$ divides $n$, and the quotient $n/(d/2)$ is odd: $n\equiv d/2\pmod d$. For the converse, $b=a^{d/2}$ has $b^2\equiv1$ and $b\not\equiv1$, so $b\equiv-1$ by the hypothesis on $m$, and $a^{d/2+kd}\equiv b\equiv-1$.
+__Proof.__ If $a^n\equiv-1$, then $a^{2n}\equiv1$, so $d\mid2n$, while $d\nmid n$ because $-1\not\equiv1$ for $m\ge3$. If $d$ were odd, $d\mid2n$ would give $d\mid n$. So $d$ is even, $d/2$ divides $n$, and the quotient $n/(d/2)$ is odd: $n\equiv d/2\pmod d$. For the converse, $b=a^{d/2}$ has $b^2\equiv1$ and $b\not\equiv1$, so $b\equiv-1$ by the hypothesis on $m$, and $a^{d/2+kd}\equiv b\equiv-1$. $\square$
 
 The useful form is about an odd prime $p$ that divides $a^n+1$: the order of $a$ modulo $p$ is even, and $v_2(n)=v_2(d)-1$ exactly. If $p$ also divides $a^k-1$, then $d\mid k$, so $v_2(k)\ge v_2(d)>v_2(n)$.
 
@@ -98,7 +98,7 @@ The useful form is about an odd prime $p$ that divides $a^n+1$: the order of $a$
 Let $s$ and $t$ be the onset and period of $a^n$ modulo $m$. If $E\ge s$, $E'\ge s$ and $E\equiv E'\pmod t$, then $a^E\equiv a^{E'}\pmod m$. In particular, if $E\ge s$, then $a^E\equiv a^{E^*}$, where $E^*$ is the unique integer with $s\le E^*<s+t$ and $E^*\equiv E\pmod t$. If $E<s$, then $E$ itself is needed.
 :::
 
-__Proof.__ Say $E'=E+kt$ with $k\ge0$. Each of the $k$ steps $a^{E+jt}\to a^{E+(j+1)t}$ starts from an exponent at least $s$, so it does not change the residue.
+__Proof.__ Say $E'=E+kt$ with $k\ge0$. Each of the $k$ steps $a^{E+jt}\to a^{E+(j+1)t}$ starts from an exponent at least $s$, so it does not change the residue. $\square$
 
 ### The recursion
 
@@ -147,7 +147,7 @@ Let $g=\gcd(t,d)$ and $j_0=\max\!\left(0,\lceil(s-c)/d\rceil\right)$. Then $y_{j
 
 __Proof.__ The indices of $y_{j+t/g}$ and $y_j$ differ by $dt/g$, a multiple of $t$, so the two terms agree once $c+dj\ge s$, that is, once $j\ge j_0$. The least period of the record divides $t/g$, because two periods $u<v$ that hold from some point on give the period $v-u$, so the least one divides every other, as in the Euclidean algorithm.
 
-For powers, split $m=m_0m_1$ as in {{ref:eventual}}. Modulo $m_1$, $y_{j+k}\equiv y_j$ means $a^{c+dj}\left(a^{dk}-1\right)\equiv0$, so $a^{dk}\equiv1$, so $t\mid dk$, which is exactly $t/g\mid k$. Modulo a prime power $p^e$ with $s_p=s$, the term $y_j$ is $0$ exactly when $c+dj\ge s$. So a term recorded before index $s$ equals no term recorded after it, and the onset is exactly $j_0$.
+For powers, split $m=m_0m_1$ as in {{ref:eventual}}. Modulo $m_1$, $y_{j+k}\equiv y_j$ means $a^{c+dj}\left(a^{dk}-1\right)\equiv0$, so $a^{dk}\equiv1$, so $t\mid dk$, which is exactly $t/g\mid k$. Modulo a prime power $p^e$ with $s_p=s$, the term $y_j$ is $0$ exactly when $c+dj\ge s$. So a term recorded before index $s$ equals no term recorded after it, and the onset is exactly $j_0$. $\square$
 
 {{item:e-56}}
 
@@ -192,7 +192,7 @@ With a generator $g$ and $n=\varphi(m)$, every unit is $g^u$ for exactly one $u$
 Let $g$ be a generator modulo $m$, $n=\varphi(m)$, $k\ge1$ and $e=\gcd(n,k)$. On the units, the map $x\mapsto x^k$ takes exactly $n/e$ values, and each value is taken by exactly $e$ units. A unit $c$ is a value exactly when $c^{n/e}\equiv1$.
 :::
 
-__Proof.__ With $x=g^u$ and $c=g^v$, the equation $x^k\equiv c$ says $ku\equiv v\pmod n$. This has exactly $e$ solutions $u$ when $e\mid v$, and none otherwise (N2.1.2). So the values are the $g^v$ with $e\mid v$, which are $n/e$ units, each taken $e$ times. And $c^{n/e}=g^{vn/e}\equiv1$ exactly when $n\mid vn/e$, that is, when $e\mid v$.
+__Proof.__ With $x=g^u$ and $c=g^v$, the equation $x^k\equiv c$ says $ku\equiv v\pmod n$. This has exactly $e$ solutions $u$ when $e\mid v$, and none otherwise (N2.1.2). So the values are the $g^v$ with $e\mid v$, which are $n/e$ units, each taken $e$ times. And $c^{n/e}=g^{vn/e}\equiv1$ exactly when $n\mid vn/e$, that is, when $e\mid v$. $\square$
 
 For a prime modulus this is the count of $k$th roots in N2.3.4. The new points are that any modulus with a generator behaves the same way, and that the test $c^{n/e}\equiv1$ needs no index.
 
@@ -232,7 +232,7 @@ Let $P(m)$ be the product of the units modulo $m$, and let $m=m_1m_2$ with $\gcd
 $$P(m)\equiv P(m_1)^{\varphi(m_2)}\pmod{m_1}.$$
 :::
 
-__Proof.__ By the Chinese remainder theorem the units modulo $m$ correspond to the pairs $(u_1,u_2)$ of a unit modulo $m_1$ and a unit modulo $m_2$. Reducing modulo $m_1$ keeps only $u_1$, and each $u_1$ occurs once for each of the $\varphi(m_2)$ choices of $u_2$.
+__Proof.__ By the Chinese remainder theorem the units modulo $m$ correspond to the pairs $(u_1,u_2)$ of a unit modulo $m_1$ and a unit modulo $m_2$. Reducing modulo $m_1$ keeps only $u_1$, and each $u_1$ occurs once for each of the $\varphi(m_2)$ choices of $u_2$. $\square$
 
 For a single prime power the pairing gives $P(p^e)\equiv-1$ for odd $p$ (the roots $\pm1$), $P(4)\equiv-1$, $P(2)=1$, and for $k\ge3$
 $$P(2^k)\equiv1\cdot(-1)\cdot\left(2^{2k-2}-1\right)\equiv1.$$
@@ -283,7 +283,7 @@ __Proof.__ (i) $a^L\equiv1\pmod m$ exactly when it holds modulo each $p^e\parall
 $$a^{2^{k-1}}=1+2^{k+1}u+2^{2k}u^2\equiv1\pmod{2^{k+1}}.$$
 For sharpness, $5^{2^{k-3}}=1+2^{k-1}w$ with $w$ odd, for every $k\ge3$. For $k=3$, $5=1+4$. Squaring gives $1+2^kw+2^{2k-2}w^2$, and $2k-2\ge k+1$, so $5^{2^{k-2}}\equiv1+2^kw\pmod{2^{k+1}}$ with $w$ odd, which is the claim for $k+1$. So $5^{2^{k-3}}\not\equiv1\pmod{2^k}$, and by {{ref:exact}} the order of $5$ is $2^{k-2}$.
 
-(iv) For each $p^e\parallel m$ choose a unit of order $\lambda(p^e)$: a generator, or $5$, $3$ or $1$ for a power of $2$. Combine them by the Chinese remainder theorem. The order of the result is the least common multiple of its orders modulo the $p^e$, which is $\lambda(m)$.
+(iv) For each $p^e\parallel m$ choose a unit of order $\lambda(p^e)$: a generator, or $5$, $3$ or $1$ for a power of $2$. Combine them by the Chinese remainder theorem. The order of the result is the least common multiple of its orders modulo the $p^e$, which is $\lambda(m)$. $\square$
 
 Since $\lambda(m)$ is the order of some unit, a generator exists exactly when $\lambda(m)=\varphi(m)$. That fails for $2^k$ with $k\ge3$. It also fails whenever $m$ has two prime power factors with even $\varphi$ (two odd primes, or an odd prime and $4$), because the lcm of two even numbers is at most half their product. So $1$, $2$, $4$, $p^e$ and $2p^e$ are the only moduli with a generator.
 
@@ -305,7 +305,7 @@ By {{ref:eventual}}, the onset is at most $e_{\max}$, and the period divides $\l
 Let $n\ge2$. Then $a^n\equiv a\pmod n$ for every integer $a$ if and only if $n$ is squarefree and $(p-1)\mid(n-1)$ for every prime $p\mid n$.
 :::
 
-__Proof.__ If $p^2\mid n$, take $a=p$: $p^n\equiv0\pmod{p^2}$, but $p\not\equiv0$. If $n$ is squarefree, the condition holds modulo $n$ exactly when it holds modulo each prime $p\mid n$. For $p\mid a$ both sides are $0$. For the units it says $a^{n-1}\equiv1$ for every unit modulo $p$, that is, $\lambda(p)=p-1$ divides $n-1$.
+__Proof.__ If $p^2\mid n$, take $a=p$: $p^n\equiv0\pmod{p^2}$, but $p\not\equiv0$. If $n$ is squarefree, the condition holds modulo $n$ exactly when it holds modulo each prime $p\mid n$. For $p\mid a$ both sides are $0$. For the units it says $a^{n-1}\equiv1$ for every unit modulo $p$, that is, $\lambda(p)=p-1$ divides $n-1$. $\square$
 
 A composite $n$ with this property is a __Carmichael number__. The least is $561=3\cdot11\cdot17$: $560$ is divisible by $2$, $10$ and $16$.
 
@@ -341,18 +341,17 @@ A composite $n$ with this property is a __Carmichael number__. The least is $561
 
 ### Where this goes next
 
-N3.3 studies the exact power of a prime in $a^n-1$, which governs how the period grows from $p$ to $p^2$ and beyond. N3.8 uses periods to describe blocks of digits, and N3.9 returns to sampled records.
+Chapter N3.3 studies the exact power of a prime in $a^n-1$, which governs how the period grows from $p$ to $p^2$ and beyond. Chapter N3.8 uses periods to describe blocks of digits, and Chapter N3.9 returns to sampled records.
 
 ### Reference cards
 
 - [[multiplicative-order]] The order of a unit and the divisibility property.
-- [[eulers-theorem]] Euler's theorem.
+- [[eulers-theorem]] The exponent $\varphi(m)$ that returns every unit to $1$.
 - [[primitive-roots]] Generators and indices.
 - [[wilsons-theorem]] Wilson's theorem and the product of the units.
 - [[carmichael-function]] The Carmichael exponent.
 - [[cycle-hunting]] Finding the cycle of a sequence.
-- [[periodic-sequences]] Periodic sequences and their periods.
-- [[pisano-periods]] Fibonacci numbers modulo $m$.`
+- [[periodic-sequences]] Periodic sequences and their periods.`
   },
   items: {
     "c-open": {

@@ -82,7 +82,7 @@ Two triangles are congruent if any one of these holds.
 - __AAS__: two angles and a side that is not between them are equal, with the side in the matching place.
 :::
 
-Here is why. For SAS, place the equal angles on top of each other. The equal sides along them end at the same points, so the third sides coincide too. For ASA, place the equal sides on top of each other with the equal angles on the same side. The other two sides then run along the same rays and meet at the same point. AAS is ASA in disguise, because the angle sum gives the third angle. For SSS, place one side of each triangle together with the third vertices on the same side. Both third vertices are the point where the two circles of {{ref:fig:build}} cross, and there is only one such point on each side of $BC$.
+__Proof.__ For SAS, place the equal angles on top of each other. The equal sides along them end at the same points, so the third sides coincide too. For ASA, place the equal sides on top of each other with the equal angles on the same side. The other two sides then run along the same rays and meet at the same point. AAS is ASA in disguise, because the angle sum gives the third angle. For SSS, place one side of each triangle together with the third vertices on the same side. Both third vertices are the point where the two circles of {{ref:fig:build}} cross, and there is only one such point on each side of $BC$. $\square$
 
 Three equal angles are not on the list. A small and a large equilateral triangle have the same angles.
 
@@ -123,7 +123,7 @@ In triangle $ABC$:
 - if $AB=AC$, then the bisector of $\angle A$, the median from $A$ and the altitude from $A$ are the same segment.
 :::
 
-For the second statement, draw the bisector $AD$ again. Now $\angle B=\angle C$, the angles at $A$ are equal and $AD$ is shared, so AAS gives $\triangle ABD\cong\triangle ACD$ and $AB=AC$.
+__Proof of the second statement.__ Draw the bisector $AD$ again. Now $\angle B=\angle C$, the angles at $A$ are equal and $AD$ is shared, so AAS gives $\triangle ABD\cong\triangle ACD$ and $AB=AC$. $\square$
 
 An equilateral triangle is isosceles in three ways, so its three angles are equal and each is $60^\circ$. In the other direction, a triangle with three $60^\circ$ angles is equilateral. And so is an isosceles triangle with __one__ $60^\circ$ angle, wherever that angle is: if it is at the vertex, the base angles share $120^\circ$ equally; if it is at the base, the other base angle is $60^\circ$ too, and so is the third.
 
@@ -143,13 +143,13 @@ In a triangle, if $AC>AB$ then $\angle B>\angle C$, and if $\angle B>\angle C$ t
 
 {{fig:bigger}}
 
-On the longer side $AC$ mark $D$ with $AD=AB$ ({{ref:fig:bigger}}). Triangle $ABD$ is isosceles, so $\angle ABD=\angle ADB$. The whole angle $\angle ABC$ is larger than $\angle ABD$. And $\angle ADB$ is an exterior angle of triangle $BCD$, so it is larger than $\angle C$. Together, $\angle ABC>\angle C$. For the other direction, if $\angle B>\angle C$ then $AC=AB$ is impossible, since it would make the angles equal, and $AC<AB$ is impossible, since it would make $\angle B$ the smaller one. Only $AC>AB$ is left.
+__Proof.__ On the longer side $AC$ mark $D$ with $AD=AB$ ({{ref:fig:bigger}}). Triangle $ABD$ is isosceles, so $\angle ABD=\angle ADB$. The whole angle $\angle ABC$ is larger than $\angle ABD$. And $\angle ADB$ is an exterior angle of triangle $BCD$, so it is larger than $\angle C$. Together, $\angle ABC>\angle C$. For the other direction, if $\angle B>\angle C$ then $AC=AB$ is impossible, since it would make the angles equal, and $AC<AB$ is impossible, since it would make $\angle B$ the smaller one. Only $AC>AB$ is left. $\square$
 
 This proves the triangle inequality promised in G1.2.1. Extend $BA$ past $A$ to $D$ with $AD=AC$.
 
 {{fig:ineq}}
 
-In {{ref:fig:ineq}}, $\angle D=\angle ACD$, which is only part of $\angle BCD$. So in triangle $BCD$ the angle at $C$ is larger than the angle at $D$, and the side opposite it is longer: $BD>BC$. But $BD=BA+AC$.
+In {{ref:fig:ineq}}, $\angle D=\angle ACD$, which is only part of $\angle BCD$. So in triangle $BCD$ the angle at $C$ is larger than the angle at $D$, and the side opposite it is longer: $BD>BC$. But $BD=BA+AC$, so $BA+AC>BC$.
 
 ### Right triangles
 
@@ -161,7 +161,7 @@ Two right triangles are congruent if their hypotenuses are equal and a leg of on
 
 {{fig:hl}}
 
-Put the equal legs together as $AC$, with the triangles on opposite sides and both right angles at $C$ ({{ref:fig:hl}}). The two right angles make a straight angle, so $B'$, $C$, $B$ are on one line and $AB'B$ is a triangle. It has $AB=AB'$, so $\angle B=\angle B'$ by the {{ref:thm-iso}}. Now the right angles, these equal angles and the hypotenuses give AAS.
+__Proof.__ Put the equal legs together as $AC$, with the triangles on opposite sides and both right angles at $C$ ({{ref:fig:hl}}). The two right angles make a straight angle, so $B'$, $C$, $B$ are on one line and $AB'B$ is a triangle. It has $AB=AB'$, so $\angle B=\angle B'$ by the {{ref:thm-iso}}. Now the right angles, these equal angles and the hypotenuses give AAS. $\square$
 
 ### Practice
 
@@ -226,7 +226,7 @@ A point $P$ satisfies $PA=PB$ exactly when it lies on the perpendicular bisector
 
 {{fig:pbis}}
 
-If $P$ is on the perpendicular bisector ({{ref:fig:pbis}}), then $AM=MB$, $PM$ is shared and the angles at $M$ are right angles, so $\triangle PMA\cong\triangle PMB$ by SAS and $PA=PB$. In the other direction, let $PA=PB$ with $P$ not on the line $AB$. Now the sides are known and the angles are not: $AM=MB$, $PM=PM$ and $PA=PB$ give the same congruence by SSS. So the two angles at $M$ are equal, and since they make a straight angle, each is $90^\circ$. That says $PM$ is the perpendicular bisector.
+__Proof.__ If $P$ is on the perpendicular bisector ({{ref:fig:pbis}}), then $AM=MB$, $PM$ is shared and the angles at $M$ are right angles, so $\triangle PMA\cong\triangle PMB$ by SAS and $PA=PB$. In the other direction, let $PA=PB$ with $P$ not on the line $AB$. Now the sides are known and the angles are not: $AM=MB$, $PM=PM$ and $PA=PB$ give the same congruence by SSS. So the two angles at $M$ are equal, and since they make a straight angle, each is $90^\circ$. That says $PM$ is the perpendicular bisector. $\square$
 
 There is a twin statement for angles, about distances to two __lines__. The distance from a point to a line is measured along the perpendicular, because that is the shortest way: in a right triangle the hypotenuse is opposite the largest angle, so it is longer than either leg.
 
@@ -236,7 +236,7 @@ A point inside an angle is on the bisector of the angle exactly when its distanc
 
 {{fig:sides}}
 
-In {{ref:fig:sides}} triangles $APX$ and $APY$ have right angles at $X$ and $Y$ and share the hypotenuse $AP$. If $P$ is on the bisector, the angles at $A$ are equal, and AAS gives $PX=PY$. If $PX=PY$, then HL gives equal angles at $A$.
+__Proof.__ In {{ref:fig:sides}} triangles $APX$ and $APY$ have right angles at $X$ and $Y$ and share the hypotenuse $AP$. If $P$ is on the bisector, the angles at $A$ are equal, and AAS gives $PX=PY$. If $PX=PY$, then HL gives equal angles at $A$. $\square$
 
 Each theorem is a way to trade one kind of information for another. Equal lengths give you a right angle, and equal distances give you a bisector.
 
@@ -317,7 +317,15 @@ Three lengths make a triangle exactly when the longest is less than the sum of t
 
 ### Where this goes next
 
-Congruent triangles have the same shape and the same size. The next chapter keeps the shape and lets the size change. Two equal angles will then be enough, and instead of equal lengths we get equal ratios.`
+Congruent triangles have the same shape and the same size. Chapter G1.3 keeps the shape and lets the size change. Two equal angles will then be enough, and instead of equal lengths we get equal ratios.
+
+### Reference cards
+
+- [[triangle-inequality]] When three lengths make a triangle, and the range for a third side.
+- [[triangle-congruence]] SSS, SAS, ASA, AAS and HL, and why SSA is not on the list.
+- [[isosceles-triangle]] Equal sides face equal angles, and from the vertex one segment is bisector, median and altitude.
+- [[median-doubling]] Extending a median to twice its length to move a side across the figure.
+- [[perpendicular-bisector-locus]] The points that are equally far from two given points.`
   },
   items: {
     "c-open": {
@@ -843,14 +851,14 @@ Each new segment of such a zigzag adds one more $x$. That pattern comes back in 
     },
     "ch-lehigh07": {
       kind: "practice", slug: "2007-lehigh-math-contest-14", answer: "89", prompt: "Enter a number.",
-      hints: [String.raw`For three of the numbers in increasing order, what does "not the sides of a triangle" say?`, String.raw`To keep the last number small, make every number as small as the ones before it allow.`],
+      hints: [String.raw`For three of the numbers in increasing order, what does "not the sides of a triangle" say?`, String.raw`How small can each number be, once the two before it are fixed?`],
       solution: String.raw`Three numbers $a\le b\le c$ fail to be the sides of a triangle exactly when $c\ge a+b$. So each number in the list is at least the sum of the two before it: $a_3\ge a_1+a_2\ge2a_1$, then $a_4\ge a_2+a_3\ge3a_1$, and so on. Each lower limit is the sum of the two previous limits, so in units of $a_1$ they are
 $$1,1,2,3,5,8,13,21,34,55,89.$$
 So $a_{11}\ge89a_1$. The list itself reaches $89$: any two of its terms add to at most a later term, so no three make a triangle. The smallest ratio is $89$.`
     },
     "ch-pumac13": {
       kind: "practice", slug: "2013-pumac-division-b-geometry-2", answer: "12", prompt: "Enter a number of degrees.",
-      hints: [String.raw`Find all the angles of triangles $BCD$ and $BCE$. What kind of triangles are they?`],
+      hints: [String.raw`What are all the angles of triangles $BCD$ and $BCE$, and what kind of triangles are they?`],
       solution: String.raw`In triangle $BCD$ the angles at $B$ and $C$ are $78^\circ$ and $24^\circ$, so $\angle BDC=78^\circ$ and $CD=CB$. In triangle $BCE$ they are $51^\circ$ and $78^\circ$, so $\angle BEC=51^\circ$ and $CE=CB$.
 
 {{fig:pumac13}}
@@ -861,7 +869,7 @@ An angle chase alone cannot finish this problem. The angles at $D$ and $E$ are l
     },
     "ch-mbmt24": {
       kind: "practice", slug: "2024-mbmt-lower-geometry-7", answer: "540/7", prompt: "Enter a fraction.",
-      hints: [String.raw`Follow the four equal segments from $A$ and write every angle in terms of $\angle A$.`],
+      hints: [String.raw`Going from $A$ along the four equal segments, what is each new angle in terms of $\angle A$?`],
       solution: String.raw`Let $\angle A=\angle CBE=a$ and follow the equal segments in {{ref:fig:mbmt24}}.
 
 {{fig:mbmt24}}
@@ -875,7 +883,7 @@ Triangle $BEC$ gives $a+3a+3a=180^\circ$, so $a=\frac{180^\circ}{7}$. In triangl
     },
     "ch-ahsme66": {
       kind: "practice", slug: "1966-ahsme-35", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`One comparison uses the three small triangles around $O$.`, String.raw`For the other, extend $AO$ to the side $BC$. How does the path $A$, $O$, $B$ compare with $A$, $C$, $B$?`],
+      hints: [String.raw`Which triangles around $O$ give one of the two comparisons?`, String.raw`For the other, where does the line $AO$ meet $BC$? How does the path $A$, $O$, $B$ compare with $A$, $C$, $B$?`],
       solution: String.raw`__The lower limit.__ Triangles $AOB$, $BOC$ and $COA$ give $OA+OB>AB$, $OB+OC>BC$ and $OC+OA>CA$. Add them: $2s_1>s_2$, so $s_1>\frac12s_2$.
 
 __The upper limit.__ We show $OA+OB<CA+CB$. Extend $AO$ to $D$ on $BC$ ({{ref:fig:ahsme66}}).
@@ -888,7 +896,7 @@ The same holds for the other two pairs. Adding all three gives $2s_1<2s_2$, so $
     },
     "ch-amc08": {
       kind: "practice", slug: "2008-amc-10b-24", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`$70^\circ$ and $170^\circ$ leave $10^\circ$ and $110^\circ$ after you take away $60^\circ$. What could you draw on $BC$?`],
+      hints: [String.raw`Three sides are equal. Which figure on $BC$ would give a fourth equal segment?`],
       solution: String.raw`Angles of $70^\circ$ and $170^\circ$ with three equal sides give nothing by themselves. Draw a fourth equal length: let $BCE$ be the equilateral triangle on $BC$, on the same side as $A$ and $D$ ({{ref:fig:amc08}}). Then $EB=EC=BC$ too.
 
 {{fig:amc08}}
@@ -902,7 +910,7 @@ The collinearity is the key step, and it was proved and not read from the drawin
     },
     "ch-cayley03": {
       kind: "practice", slug: "2003-cayley-contest-25", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Start from $A$ and use exterior angles. What is the angle after the first segment, the second, the third?`, String.raw`The path is closed. What happens if you start from its other end?`],
+      hints: [String.raw`Going out from $A$, what is the angle at the end of the first segment, the second, the third?`, String.raw`The path is closed. What happens if you start from its other end?`],
       solution: String.raw`Let the angle be $a$ and go along the path from $A$. As in {{ref:ch-ahsme78}}, each step makes an isosceles triangle, and the angle between the new segment and the side of $\angle A$ that it reaches grows by $a$ each time: at $X_2$ it is $a$, at $X_3$ it is $2a$, and at $X_{n+1}$ it is $na$. {{ref:fig:lace}} shows a path with four points.
 
 {{fig:lace}}

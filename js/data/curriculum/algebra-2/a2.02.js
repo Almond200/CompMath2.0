@@ -64,7 +64,7 @@ Let $\alpha$ and $\beta$ be real numbers.
 2. If $\alpha>\beta$, then $x^\alpha>x^\beta$ for every $x>1$, and $x^\alpha<x^\beta$ for every $0<x<1$.
 :::
 
-We prove the theorem for rational exponents. Let $0<a<b$ and $\alpha=\tfrac pq>0$ with $p,q$ positive integers. If $a^{1/q}\ge b^{1/q}$, then multiplying $q$ copies of this inequality between positive numbers would give $a\ge b$, which is false; so $a^{1/q}<b^{1/q}$. Multiplying $p$ copies of this gives $a^{p/q}<b^{p/q}$. For $\alpha<0$, $a^\alpha=\dfrac1{a^{-\alpha}}>\dfrac1{b^{-\alpha}}=b^\alpha$, since $-\alpha>0$. That is part 1. For part 2, $\dfrac{x^\alpha}{x^\beta}=x^{\alpha-\beta}$ with $\alpha-\beta>0$; by part 1, $x^{\alpha-\beta}$ is greater than $1^{\alpha-\beta}=1$ when $x>1$ and less than $1$ when $0<x<1$.
+__Proof.__ We prove the theorem for rational exponents. Let $0<a<b$ and $\alpha=\tfrac pq>0$ with $p,q$ positive integers. If $a^{1/q}\ge b^{1/q}$, then multiplying $q$ copies of this inequality between positive numbers would give $a\ge b$, which is false; so $a^{1/q}<b^{1/q}$. Multiplying $p$ copies of this gives $a^{p/q}<b^{p/q}$. For $\alpha<0$, $a^\alpha=\dfrac1{a^{-\alpha}}>\dfrac1{b^{-\alpha}}=b^\alpha$, since $-\alpha>0$. That is part 1. For part 2, $\dfrac{x^\alpha}{x^\beta}=x^{\alpha-\beta}$ with $\alpha-\beta>0$; by part 1, $x^{\alpha-\beta}$ is greater than $1^{\alpha-\beta}=1$ when $x>1$ and less than $1$ when $0<x<1$. $\square$
 
 For irrational exponents the powers are limits of rational ones, and the theorem holds for them too; we state this without proof and use the theorem for all real exponents from now on.
 
@@ -217,7 +217,7 @@ Let $b>0$, $b\ne1$.
 3. For $x>0$, a larger base gives a larger value: if $0<b<c$, then $b^x<c^x$.
 :::
 
-For $u<v$, the exponent laws give $\dfrac{b^v}{b^u}=b^{v-u}$ with $v-u>0$, and by {{ref:thm-power}} (part 1, with exponent $v-u$) this is greater than $1^{v-u}=1$ if $b>1$ and less than $1$ if $b<1$. That proves part 1, and part 2 follows because two different exponents are never equal under it. Part 3 is part 1 of {{ref:thm-power}} with exponent $x$.
+__Proof.__ For $u<v$, the exponent laws give $\dfrac{b^v}{b^u}=b^{v-u}$ with $v-u>0$, and by {{ref:thm-power}} (part 1, with exponent $v-u$) this is greater than $1^{v-u}=1$ if $b>1$ and less than $1$ if $b<1$. That proves part 1, and part 2 follows because two different exponents are never equal under it. Part 3 is part 1 of {{ref:thm-power}} with exponent $x$. $\square$
 
 So an equation or inequality between two powers of the same base is an equation or inequality between the exponents, kept when the base exceeds $1$ and reversed when the base is less than $1$.
 
@@ -274,7 +274,11 @@ Chapter A2.3 inverts the exponential function: $\log_bx$ is the exponent to whic
 
 ### Reference cards
 
-Short reference versions: [[exponent-laws]], [[substitute-repeated-block]] (substituting $t=b^x$), [[estimating-answers]] (comparing large numbers), [[fx-pairing]] (pairing $x$ with $1-x$) and [[intermediate-value-theorem]].`
+- [[exponent-laws]] How powers with a positive base multiply, divide and nest.
+- [[substitute-repeated-block]] Substituting $t=b^x$ for a power that repeats.
+- [[estimating-answers]] Comparing large numbers by their rough size.
+- [[fx-pairing]] Pairing $f(x)$ with $f(1-x)$ in a sum of values.
+- [[intermediate-value-theorem]] A continuous function that changes sign has a zero in between.`
   },
   items: {
     "open-race": {

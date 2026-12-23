@@ -459,7 +459,17 @@ The exterior angles of a convex polygon make one full turn ({{ref:thm-poly}}). L
 
 ### Where this goes next
 
-So far every point was found by a drawing. The next chapter gives points names made of numbers. Distances, midpoints, areas and even reflections become calculations.`
+So far every point was found by a drawing. Chapter G1.8 gives points names made of numbers. Distances, midpoints, areas and even reflections become calculations.
+
+### Reference cards
+
+- [[polygon-angle-sums]] The interior angles add to $(n-2)\cdot180^\circ$ and the exterior angles to $360^\circ$.
+- [[chord-length]] Half a chord, its distance to the center and the radius form a right triangle.
+- [[common-tangent-lengths]] A tangent segment common to two circles, from a rectangle and one right triangle.
+- [[circle-basics]] Circumference, area, arc length and sector area.
+- [[inscribed-angle-theorem]] An inscribed angle is half of the arc it sees.
+- [[angle-chord-secant]] The angle between two chords, secants or tangents as half the sum or difference of arcs.
+- [[pitots-theorem]] In a quadrilateral with an incircle, the two sums of opposite sides are equal.`
   },
   items: {
     "c-open": {
@@ -1105,7 +1115,7 @@ choice (E).`
     },
     "p-umd12": {
       kind: "practice", slug: "2012-umd-hsmc-part-i-17", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`The four points on the circle form a quadrilateral. What do its opposite angles add up to?`],
+      hints: [String.raw`The four points on the circle form a quadrilateral. What do you know about its angles?`],
       solution: String.raw`The figure consists of two overlapping triangles. Both have the angle $3x$ at the left, at a point $L$ of the circle. The tall one also has the angle $2x$ at the top, and its third corner $B$ is on the circle, on the base line. The wide one has the angle $x$ at the right, and its third corner $T$ is on the circle, on the left line. Let $R$ be the point of the circle where the two triangles' other sides cross.
 
 So $\angle LBR=180^\circ-5x$ and $\angle LTR=180^\circ-4x$. These are opposite angles of the quadrilateral $LTRB$ in the circle, so
@@ -1276,7 +1286,7 @@ So the chord $XY$ is at distance $\frac R2$ from $O$, and $R^2=6^2+\frac{R^2}4$.
     },
     "r-26": {
       kind: "practice", slug: "2026-hmmt-february-geometry-2", answer: "191", prompt: "Enter a number.",
-      hints: [String.raw`Cut along $OS$. What are the two pieces?`],
+      hints: [String.raw`What two pieces does the segment $OS$ cut the pentagon into?`],
       solution: String.raw`The angles at $H$ and $E$ are right, so $HO$ and $ES$ are parallel, and $HOSE$ is a trapezoid ({{ref:fig:hmmt26}}).
 
 {{fig:hmmt26}}
@@ -1305,7 +1315,7 @@ Without arcs: $\angle OCP=90^\circ$ and $\angle ACB=90^\circ$. Take away the com
     },
     "ch-20": {
       kind: "practice", slug: "2017-mbmt-upper-geometry-5", answer: "450", prompt: "Enter a number.",
-      hints: [String.raw`What angles can occur between three vertices of a regular polygon?`, String.raw`Write $\frac{34}5$ as a multiple of $\frac{180}n$.`],
+      hints: [String.raw`What angles can occur between three vertices of a regular polygon?`, String.raw`For which $n$ is $\frac{34}5$ a multiple of $\frac{180}n$?`],
       solution: String.raw`The vertices of a regular $n$-gon lie on a circle and cut it into arcs of $\frac{360^\circ}n$. An inscribed angle sees a whole number $m$ of such arcs, so it is $\frac{180^\circ m}n$.
 
 We need $\frac{180m}n=\frac{34}5$, that is $n=\frac{900m}{34}=\frac{450m}{17}$. The smallest $m$ that makes this whole is $m=17$, and $n=450$. Such an angle exists, because $17$ steps leave room for the vertex.`
@@ -1313,7 +1323,7 @@ We need $\frac{180m}n=\frac{34}5$, that is $n=\frac{900m}{34}=\frac{450m}{17}$. 
     "ch-twice": {
       kind: "practice", answer: "625pi/36", prompt: "Enter an exact value.",
       problem: String.raw`In a circle, the chord $AB$ has length $5$ and the chord $AC$ has length $8$. The smaller arc $AC$ is twice as long as the smaller arc $AB$. Find the area of the circle.`,
-      hints: [String.raw`Take the midpoint of the smaller arc $AC$. How long are its chords to $A$ and $C$?`, String.raw`You know a triangle with sides $5$, $5$, $8$. Where is the center of its circumcircle?`],
+      hints: [String.raw`Where is the midpoint of the smaller arc $AC$, and how long are its chords to $A$ and $C$?`, String.raw`You know a triangle with sides $5$, $5$, $8$. Where is the center of its circumcircle?`],
       solution: String.raw`Let $M$ be the midpoint of the arc $AC$. Each half has the same central angle as the arc $AB$, so $AM=MC=5$ ({{ref:fig:twice}}).
 
 {{fig:twice}}
@@ -1324,7 +1334,7 @@ In right triangle $ONA$ we have $R^2=(R-3)^2+16$, so $6R=25$ and $R=\frac{25}6$.
     },
     "ch-hm21": {
       kind: "practice", slug: "2021-hmmt-february-geometry-2", answer: "4112", prompt: "Enter a number.",
-      hints: [String.raw`Describe $X_n$ directly in terms of the triangle.`, String.raw`Which part of the area formula cancels when you subtract?`],
+      hints: [String.raw`What does $X_n$ look like, in terms of the triangle?`, String.raw`Which part of the area formula cancels when you subtract?`],
       solution: String.raw`A point within $1$ of some point of $X_{n-1}$ is within $n$ of the triangle, and the other way round. So $X_n$ is the triangle together with the band of width $n$ around it. The triangle has area $6$ and perimeter $12$, so by the {{ref:thm-near}} (see {{ref:fig:near}}) $X_n$ has area $6+12n+\pi n^2$.
 
 The region between $X_{20}$ and $X_{21}$ has area
@@ -1342,7 +1352,7 @@ The arrow points up again when $3\theta=360^\circ$. So $\theta=120^\circ$, which
     },
     "ch-hm22": {
       kind: "practice", slug: "2022-hmmt-november-general-7", answer: "7", prompt: "Enter a number.",
-      hints: [String.raw`What quadrilateral do $P$, $M_1$, $M_2$ and the center form?`, String.raw`Compare the chord $AB$ with the segment $M_1M_2$, using the foot of the perpendicular from the center.`],
+      hints: [String.raw`What quadrilateral do $P$, $M_1$, $M_2$ and the center form?`, String.raw`Let $F$ be the foot of the perpendicular from the center to $AB$. How do $FA$ and $FB$ compare, and what does that leave of $BM_2-AM_1$?`],
       solution: String.raw`Let $O$ be the center. $OM_1$ and $OM_2$ are perpendicular to the two chords, and the chords are perpendicular to each other. So $OM_1PM_2$ is a rectangle with sides $15$ and $20$ ({{ref:fig:hmmt22}}).
 
 {{fig:hmmt22}}
@@ -1355,7 +1365,7 @@ The value is always $7$, whatever the radius is.`
     },
     "ch-pu20": {
       kind: "practice", slug: "2020-pumac-division-b-geometry-4", answer: "36", prompt: "Enter a number.",
-      hints: [String.raw`Where does the circle touch $AB$, and which right triangles appear there?`, String.raw`You need the tangent of $75^\circ$. Find a triangle with angles $15^\circ$ and $75^\circ$ by extending a $30$-$60$-$90$ triangle.`],
+      hints: [String.raw`Where does the circle touch $AB$, and which right triangles appear there?`, String.raw`Which right triangle has a $75^\circ$ angle, and can it be built from a $30$-$60$-$90$ triangle?`],
       solution: String.raw`Let $O$ be the center and $T$ the contact point on $AB$. $OA$ and $OB$ halve the angles of the hexagon, so triangle $OTA$ has the angle $60^\circ$ at $A$ and triangle $OTB$ has $75^\circ$ at $B$ ({{ref:fig:pumac20}}).
 
 {{fig:pumac20}}

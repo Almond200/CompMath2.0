@@ -29,7 +29,7 @@ Let $r_n$ be the number of walks of length $n$ from $v$ to $v$ (with $r_0=1$), a
 $$R(x)=\frac1{1-F(x)},\qquad F(x)=1-\frac1{R(x)}.$$
 :::
 
-__Proof.__ A closed walk of positive length has a unique first return, at some step $k$: the part up to it is counted by $f_k$, and the rest is any closed walk of length $n-k$. Conversely, a first-return walk followed by a closed walk is a closed walk whose first return is at the end of the first part. In series form, $R=1+FR$.
+__Proof.__ A closed walk of positive length has a unique first return, at some step $k$: the part up to it is counted by $f_k$, and the rest is any closed walk of length $n-k$. Conversely, a first-return walk followed by a closed walk is a closed walk whose first return is at the end of the first part. In series form, $R=1+FR$. $\square$
 
 When $A$ is the adjacency matrix, $r_n=(A^n)_{vv}$, so the matrix power gives $R$ and the convolution recovers $F$: the walks that avoid $v$ in between are those that a matrix power alone cannot isolate. The same split restricts visits: walks with exactly $j$ returns to $v$ (counting the end) are counted by $F(x)^j$.
 
@@ -52,13 +52,13 @@ Let a bipartite graph have applicants $A$ on one side and slots $B$ on the other
 There is a matching that places every applicant if and only if $|N(S)|\ge|S|$ for every $S\subseteq A$.
 :::
 
-__Proof.__ If every applicant is placed, the members of $S$ occupy $|S|$ distinct slots of $N(S)$. Conversely, suppose the condition holds and take a matching $M$ of largest size; suppose an applicant $a$ is unplaced. Call a path from $a$ __alternating__ if its edges alternate between edges outside $M$ and edges of $M$. Let $S$ and $T$ be the applicants and slots reachable from $a$ by alternating paths. Every slot in $T$ is taken: otherwise the alternating path to it, with its edges switched in and out of $M$, would place one more applicant. Its partner is reachable one step further, so it lies in $S$. Conversely every applicant of $S$ other than $a$ was reached through its own slot, which is in $T$. So $M$ pairs $T$ with $S\setminus\{a\}$, and $|T|=|S|-1$. But every slot eligible for a member of $S$ is reachable, so $N(S)=T$ and $|N(S)|<|S|$, contradicting the condition.
+__Proof.__ If every applicant is placed, the members of $S$ occupy $|S|$ distinct slots of $N(S)$. Conversely, suppose the condition holds and take a matching $M$ of largest size; suppose an applicant $a$ is unplaced. Call a path from $a$ __alternating__ if its edges alternate between edges outside $M$ and edges of $M$. Let $S$ and $T$ be the applicants and slots reachable from $a$ by alternating paths. Every slot in $T$ is taken: otherwise the alternating path to it, with its edges switched in and out of $M$, would place one more applicant. Its partner is reachable one step further, so it lies in $S$. Conversely every applicant of $S$ other than $a$ was reached through its own slot, which is in $T$. So $M$ pairs $T$ with $S\setminus\{a\}$, and $|T|=|S|-1$. But every slot eligible for a member of $S$ is reachable, so $N(S)=T$ and $|N(S)|<|S|$, contradicting the condition. $\square$
 
 :::corollary deficiency | The deficiency | the largest matching leaves out exactly the worst shortfall
 The largest matching places $|A|-d$ applicants, where $d=\max_S\bigl(|S|-|N(S)|\bigr)$ over all $S\subseteq A$, including $S=\varnothing$.
 :::
 
-__Proof.__ Any matching leaves at least $|S|-|N(S)|$ members of $S$ unplaced, so at most $|A|-d$ are placed. Add $d$ new slots eligible for everyone; now every group gains $d$ slots and the condition of {{ref:hall}} holds, so everyone can be placed. Removing the $d$ new slots unplaces at most $d$ applicants.
+__Proof.__ Any matching leaves at least $|S|-|N(S)|$ members of $S$ unplaced, so at most $|A|-d$ are placed. Add $d$ new slots eligible for everyone; now every group gains $d$ slots and the condition of {{ref:hall}} holds, so everyone can be placed. Removing the $d$ new slots unplaces at most $d$ applicants. $\square$
 
 The witness $S$ is part of the answer: it shows that nothing better is possible. Existence and counting are different questions. Hall's theorem says whether an assignment exists; the number of assignments needs a count, row by row or by inclusion and exclusion over forbidden cells, as in C3.2.
 
@@ -81,13 +81,13 @@ __Cayley's formula__ says that there are $n^{n-2}$ trees on the labeled vertices
 To code a tree on $\{1,\dots,n\}$ ($n\ge2$), repeatedly delete the leaf with the least label and record its neighbor, until two vertices remain. This gives a bijection from the trees to the sequences of length $n-2$ with entries in $\{1,\dots,n\}$, in which each vertex $v$ appears exactly $\deg v-1$ times.
 :::
 
-__Proof.__ A vertex is recorded once each time one of its neighbors is deleted while it remains; it is deleted itself only when it has become a leaf, or it is one of the last two, so it is recorded $\deg v-1$ times. In particular the leaves of the tree are the labels absent from the sequence. To decode, rebuild the deletions in order: the first deleted leaf is the least label absent from the whole sequence, joined to the first entry; remove that leaf from the labels and the first entry from the sequence, and repeat, each time taking the least remaining label that does not appear in the rest of the sequence. At the end join the two labels that remain. Each step is forced, so every sequence comes from exactly one tree, and the decoded graph has $n-1$ edges and no cycle.
+__Proof.__ A vertex is recorded once each time one of its neighbors is deleted while it remains; it is deleted itself only when it has become a leaf, or it is one of the last two, so it is recorded $\deg v-1$ times. In particular the leaves of the tree are the labels absent from the sequence. To decode, rebuild the deletions in order: the first deleted leaf is the least label absent from the whole sequence, joined to the first entry; remove that leaf from the labels and the first entry from the sequence, and repeat, each time taking the least remaining label that does not appear in the rest of the sequence. At the end join the two labels that remain. Each step is forced, so every sequence comes from exactly one tree, and the decoded graph has $n-1$ edges and no cycle. $\square$
 
 :::corollary degrees | Trees with given degrees | a multinomial coefficient
 The number of trees on $\{1,\dots,n\}$ with $\deg v=d_v$ for each $v$, where $\sum_v(d_v-1)=n-2$, is $\dfrac{(n-2)!}{\prod_v(d_v-1)!}$. In particular there are $n^{n-2}$ trees in all.
 :::
 
-__Proof.__ Count the sequences in which each $v$ appears $d_v-1$ times.
+__Proof.__ Count the sequences in which each $v$ appears $d_v-1$ times. $\square$
 
 The code describes vertices, not edges. For a condition on an edge, symmetry works instead: each of the $n^{n-2}$ trees has $n-1$ edges, and the $\binom n2$ possible edges play equal roles, so each lies in $\frac{n-1}{\binom n2}n^{n-2}=2n^{n-3}$ trees.
 
@@ -112,7 +112,7 @@ Let $P(G,k)$, the __chromatic polynomial__ of $G$, be the number of ways to colo
 $P(G,k)=P(G-e,k)-P(G/e,k)$. A loop makes $P=0$, and a repeated edge can be replaced by a single one. For the cycle of length $n\ge2$, $P(C_n,k)=(k-1)^n+(-1)^n(k-1)$.
 :::
 
-__Proof.__ The proper colorings of $G-e$ in which $u$ and $v$ differ are the proper colorings of $G$; those in which they agree are the proper colorings of $G/e$. A loop joins a vertex to itself, which can never differ from itself, and a second copy of an edge imposes the same condition twice. For the cycle, deleting an edge leaves a path, with $k(k-1)^{n-1}$ colorings, and contracting it leaves $C_{n-1}$; the formula holds for $n=2$ (two vertices joined twice: $k(k-1)$) and satisfies the recursion $P(C_n)=k(k-1)^{n-1}-P(C_{n-1})$.
+__Proof.__ The proper colorings of $G-e$ in which $u$ and $v$ differ are the proper colorings of $G$; those in which they agree are the proper colorings of $G/e$. A loop joins a vertex to itself, which can never differ from itself, and a second copy of an edge imposes the same condition twice. For the cycle, deleting an edge leaves a path, with $k(k-1)^{n-1}$ colorings, and contracting it leaves $C_{n-1}$; the formula holds for $n=2$ (two vertices joined twice: $k(k-1)$) and satisfies the recursion $P(C_n)=k(k-1)^{n-1}-P(C_{n-1})$. $\square$
 
 {{item:e-wheel}}
 
@@ -128,7 +128,7 @@ Now color edges instead. In any red and blue coloring of the edges of a complete
 Every red and blue coloring of the edges of $K_6$ has a monochromatic triangle, and some coloring of $K_5$ has none. So $R(3,3)=6$.
 :::
 
-__Proof.__ In $K_6$, a vertex $v$ has $5$ edges, so by pigeonhole three of them, to $a$, $b$, $c$, have one color, say red. If any of $ab$, $bc$, $ca$ is red, it makes a red triangle with $v$; if none is, $abc$ is a blue triangle. In $K_5$, color the edges of a pentagon red and its diagonals (a pentagram) blue: each color class is a $5$-cycle, which has no triangle ({{ref:fig:k5}}).
+__Proof.__ In $K_6$, a vertex $v$ has $5$ edges, so by pigeonhole three of them, to $a$, $b$, $c$, have one color, say red. If any of $ab$, $bc$, $ca$ is red, it makes a red triangle with $v$; if none is, $abc$ is a blue triangle. In $K_5$, color the edges of a pentagon red and its diagonals (a pentagram) blue: each color class is a $5$-cycle, which has no triangle ({{ref:fig:k5}}). $\square$
 
 {{fig:k5}}
 
@@ -138,7 +138,7 @@ __Proof.__ In $K_6$, a vertex $v$ has $5$ edges, so by pigeonhole three of them,
 A graph on $n$ vertices with no triangle has at most $\left\lfloor\frac{n^2}4\right\rfloor$ edges, and the complete bipartite graph with parts of sizes $\lfloor\frac n2\rfloor$ and $\lceil\frac n2\rceil$ attains it.
 :::
 
-__Proof.__ For an edge $uv$, no vertex is adjacent to both, so $\deg u+\deg v\le n$. Adding this over the $m$ edges, each vertex $w$ appears $\deg w$ times: $\sum_w(\deg w)^2\le nm$. By the inequality of the means, $\sum_w(\deg w)^2\ge\frac{(2m)^2}n$. So $\frac{4m^2}n\le nm$ and $m\le\frac{n^2}4$; since $m$ is a whole number, $m\le\left\lfloor\frac{n^2}4\right\rfloor$. The complete bipartite graph has no triangle (a triangle would need two of its vertices on the same side) and $\lfloor\frac n2\rfloor\lceil\frac n2\rceil=\left\lfloor\frac{n^2}4\right\rfloor$ edges.
+__Proof.__ For an edge $uv$, no vertex is adjacent to both, so $\deg u+\deg v\le n$. Adding this over the $m$ edges, each vertex $w$ appears $\deg w$ times: $\sum_w(\deg w)^2\le nm$. By the inequality of the means, $\sum_w(\deg w)^2\ge\frac{(2m)^2}n$. So $\frac{4m^2}n\le nm$ and $m\le\frac{n^2}4$; since $m$ is a whole number, $m\le\left\lfloor\frac{n^2}4\right\rfloor$. The complete bipartite graph has no triangle (a triangle would need two of its vertices on the same side) and $\lfloor\frac n2\rfloor\lceil\frac n2\rceil=\left\lfloor\frac{n^2}4\right\rfloor$ edges. $\square$
 
 For even $n$ nothing else attains the bound. Equality forces every inequality above to be an equality: all degrees are $\frac n2$. Take a vertex $u$ and its set $N$ of $\frac n2$ neighbors. No two vertices of $N$ are joined (with $u$ they would form a triangle), so each vertex of $N$ has all $\frac n2$ of its neighbors among the $\frac n2$ vertices outside $N$, that is, it is joined to all of them. Then each vertex outside $N$ already has its $\frac n2$ neighbors in $N$, and the graph is complete bipartite.
 
@@ -161,7 +161,7 @@ Label the vertices of a graph with $1,\dots,n$ and let $M$ be the sum of $|a-b|$
 $M=c_1+c_2+\cdots+c_{n-1}$.
 :::
 
-__Proof.__ An edge with labels $i<j$ joins a vertex of $S_k$ to a vertex outside it exactly when $i\le n-k<j$, that is, for $j-i$ values of $k$. So the edge contributes $j-i=|a-b|$ to the sum of the cuts.
+__Proof.__ An edge with labels $i<j$ joins a vertex of $S_k$ to a vertex outside it exactly when $i\le n-k<j$, that is, for $j-i$ values of $k$. So the edge contributes $j-i=|a-b|$ to the sum of the cuts. $\square$
 
 So any upper bound on the cuts bounds $M$: $c_k$ is at most the number of edges, at most the sum of the $k$ largest degrees, at most the sum of the $n-k$ largest (since the cut of a set is the cut of its complement), and at most what the structure of the graph allows. To show that the bound is the maximum, exhibit one labeling whose sets $S_1\subset S_2\subset\cdots$ attain every bound at once. Bounds that are attained separately by sets that are not nested may not be attainable together.
 
@@ -191,7 +191,7 @@ A list $s_1\le s_2\le\cdots\le s_n$ of nonnegative integers is the score list of
 $$\begin{aligned}s_1+\cdots+s_k&\ge\binom k2\quad(1\le k\le n),\\s_1+\cdots+s_n&=\binom n2.\end{aligned}$$
 :::
 
-__Proof.__ The conditions are necessary: the $k$ weakest players won at least the $\binom k2$ games among themselves, and every game has one winner. For sufficiency, give player $i$ exactly $s_i$ __winner slots__, and let a game between $i$ and $j$ be eligible for the slots of $i$ and of $j$. Assigning each game to an eligible slot, all slots different, is a round robin with the right scores (the owner of the slot wins). Apply {{ref:hall}} with the games as applicants. A set $X$ of games involves some set $P$ of players, so $|X|\le\binom{|P|}2$, while the eligible slots number $\sum_{i\in P}s_i$, which is at least the sum of the $|P|$ smallest scores, hence at least $\binom{|P|}2\ge|X|$. So every game gets a slot, and since there are exactly $\binom n2$ slots, every slot is used.
+__Proof.__ The conditions are necessary: the $k$ weakest players won at least the $\binom k2$ games among themselves, and every game has one winner. For sufficiency, give player $i$ exactly $s_i$ __winner slots__, and let a game between $i$ and $j$ be eligible for the slots of $i$ and of $j$. Assigning each game to an eligible slot, all slots different, is a round robin with the right scores (the owner of the slot wins). Apply {{ref:hall}} with the games as applicants. A set $X$ of games involves some set $P$ of players, so $|X|\le\binom{|P|}2$, while the eligible slots number $\sum_{i\in P}s_i$, which is at least the sum of the $|P|$ smallest scores, hence at least $\binom{|P|}2\ge|X|$. So every game gets a slot, and since there are exactly $\binom n2$ slots, every slot is used. $\square$
 
 {{item:e-scores5}}
 
@@ -212,9 +212,27 @@ The winner slots model a round robin, where every pair plays once. In a knockout
 - __Cuts.__ A sum of label differences is a sum of threshold cuts: bound every cut, then find one nested family that meets every bound.
 - __Round robins.__ Landau's inequalities decide score lists, proved with winner slots and Hall.
 
-### Looking ahead
+### Signals to look for
 
-C3.10 changes the objective from feasibility to the expected number of wins, and C3.11 combines a graph condition with symmetry.`
+- Closed walks from a vertex, or returns to it: split at the first return, $R=\frac1{1-F}$.
+- Everyone placed in a distinct eligible slot: Hall's condition, and for the largest matching, the worst shortfall.
+- Labeled trees, or trees with given degrees: the Prüfer code.
+- Proper colorings to count, or a triangle that must appear: deletion and contraction, or pigeonhole at a vertex.
+- A sum of $|a-b|$ over the edges of a labeling: a sum of threshold cuts.
+- A list of round-robin scores: Landau's inequalities on the $k$ weakest players.
+
+### Where this goes next
+
+Chapter C3.10 changes the objective from feasibility to the expected number of wins, and Chapter C3.11 combines a graph condition with symmetry.
+
+### Reference cards
+
+- [[walk-counting-dp]] Counting walks in a graph.
+- [[halls-marriage]] Matchings when no group is short of slots.
+- [[cayleys-formula]] Counting labeled trees.
+- [[graph-coloring]] Proper colorings of a graph.
+- [[turans-theorem]] The most edges with no triangle, and beyond.
+- [[round-robin-tournaments]] Wins and scores in a round robin.`
   },
   items: {
     "e-open": {
@@ -561,7 +579,7 @@ __Construction.__ The order $2,4,1,5,3$ gives $2+3+4+2=\boxed{11}$. {{ref:fig:pa
       kind: "practice",
       slug: "2009-hmmt-february-combinatorics-8",
       answer: "2040",
-      hints: [String.raw`Draw a graph with the $5$ tests as vertices and one edge for each student, joining the two tests the student takes. What must the graph look like, and how many students are there per edge?`],
+      hints: [String.raw`If the $5$ tests are vertices and each student is an edge joining the two tests the student takes, what must this graph look like, and how many students are there per edge?`],
       solution: String.raw`__A graph.__ Join the two tests chosen by each student: $5$ edges (labeled by the students) on $5$ test vertices, each vertex of degree $2$, possibly with a double edge (two students with the same pair). So the graph is a union of cycles covering the tests, where a "cycle" of length $2$ is a double edge.
 
 __Cycle types.__ A $5$-cycle: $\frac{4!}2=12$ cycles, and $5!$ ways to put the students on the edges: $1440$. A triangle and a double edge: $\binom53=10$ choices, $1$ triangle each, $5!=120$ ways to assign students, divided by $2$ for the two students on the double edge being an unordered pair: $10\cdot60=600$. The total is $1440+600=\boxed{2040}$.`
@@ -581,7 +599,7 @@ __Construction.__ Take islands $0,\dots,7$ with the bridges ({{ref:fig:islands}}
       kind: "practice",
       title: "Score lists for six players",
       answer: "22",
-      hints: [String.raw`Split by the smallest score $s_1$. What does Landau's condition say about $s_6$, and how does the case $s_1=0$ reduce to five players?`],
+      hints: [String.raw`What can the smallest score $s_1$ be? For each value, what does Landau's condition say about $s_6$, and how does the case $s_1=0$ reduce to five players?`],
       problem: String.raw`How many sorted lists $(s_1,\dots,s_6)$ are score lists of a round robin of $6$ players?`,
       solution: String.raw`__Two reductions.__ By {{ref:landau}} the scores add up to $15$ and $s_6\le5$. If $s_1=0$, that player lost every game and the other five form a round robin with one extra win each: $9$ lists, by {{ref:e-scores5}}. Reversing every game turns each score $s$ into $5-s$, so the lists with $s_6=5$ also number $9$. A list with both $s_1=0$ and $s_6=5$ is a four-player list with $1$ added to each score: $4$ of them. So $9+9-4=14$ lists have $s_1=0$ or $s_6=5$.
 

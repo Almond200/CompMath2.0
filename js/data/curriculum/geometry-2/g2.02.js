@@ -129,7 +129,9 @@ The example shows something the theorem alone did not say: the common product ca
 If $P$ is at distance $d$ from the center of a circle of radius $r$, with $d<r$, then every chord $AB$ through $P$ has $PA\cdot PB=r^2-d^2$.
 :::
 
-Indeed, the diameter through $P$ is a chord through $P$, cut into $r-d$ and $r+d$, and by the {{ref:thm-chords}} every chord through $P$ has the same product, $(r-d)(r+d)$. In the opening, $5^2-2^2=21$. This number becomes the subject of Section G2.2.5.
+__Proof.__ The diameter through $P$ is a chord through $P$, cut into $r-d$ and $r+d$, and by the {{ref:thm-chords}} every chord through $P$ has the same product, $(r-d)(r+d)$. $\square$
+
+In the opening, $5^2-2^2=21$. This number becomes the subject of Section G2.2.5.
 
 {{item:c-shortest}}
 
@@ -363,7 +365,9 @@ The equation says $\dfrac{PA}{PC}=\dfrac{PD}{PB}$, and the angles at $P$ are ver
 
 ### Reference cards
 
-Short reference versions of this chapter's results: [[power-of-a-point]] (the three cases and the signed power), [[tangent-facts]] (tangent lengths and the radius–tangent right angle) and [[chord-length]] (a chord from the radius and its distance to the center).`
+- [[power-of-a-point]] The three cases of the theorem and the signed power of a point.
+- [[tangent-facts]] Equal tangent lengths and the right angle between radius and tangent.
+- [[chord-length]] A chord from the radius and its distance to the center.`
   },
   items: {
     "open-product": {

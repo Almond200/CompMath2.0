@@ -328,18 +328,17 @@ __Part 5.__ Part 1 with $m=z$ gives $F_{z+n}\equiv F_{z-1}F_n$, and $F_{z-1}=F_{
 
 ### Where this goes next
 
-N3.8 turns to digits, bases and carries. N3.9 closes the book with floor sums, fractions with bounded denominators, and the question of which integers can be built from given pieces.
+Chapter N3.8 turns to digits, bases and carries. Chapter N3.9 closes the book with floor sums, fractions with bounded denominators, and the question of which integers can be built from given pieces.
 
 ### Reference cards
 
-- [[pell-equation]] Pell's equation.
-- [[continued-fraction-convergents]] Convergents of a continued fraction.
-- [[brahmagupta-fibonacci]] The Brahmagupta–Fibonacci identity.
-- [[sqrt-approximation]] Approximating a square root.
-- [[linear-recurrence]] Linear recurrences.
-- [[binets-formula]] Binet's formula.
-- [[fibonacci-doubling]] Fibonacci doubling formulas.
-- [[pisano-periods]] Pisano periods.`
+- [[pell-equation]] All solutions of $x^2-Dy^2=1$ from the fundamental one.
+- [[continued-fraction-convergents]] The fractions cut off from a continued fraction.
+- [[brahmagupta-fibonacci]] The identity that makes the norm multiplicative.
+- [[sqrt-approximation]] Fractions close to a square root.
+- [[linear-recurrence]] Recurrences with constant coefficients.
+- [[fibonacci-doubling]] $F_{2n}$ and $F_{2n+1}$ from $F_n$ and $F_{n+1}$.
+- [[pisano-periods]] The period of the Fibonacci numbers modulo $m$.`
   },
   items: {
     "e-open": {

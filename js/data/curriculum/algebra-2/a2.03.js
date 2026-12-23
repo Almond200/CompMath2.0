@@ -49,7 +49,7 @@ $$b^{\log_ba}=a\ \ (a>0),\qquad \log_b\left(b^x\right)=x\ \ (x\text{ real}).$$
 In particular $\log_b1=0$ and $\log_bb=1$.
 :::
 
-The first identity is the definition read aloud: $\log_ba$ is the exponent that turns $b$ into $a$. For the second, $b^x$ is a positive number, and the exponent that turns $b$ into it is $x$. Then $b^0=1$ and $b^1=b$ give the special values.
+__Proof.__ The first identity is the definition read aloud: $\log_ba$ is the exponent that turns $b$ into $a$. For the second, $b^x$ is a positive number, and the exponent that turns $b$ into it is $x$. Then $b^0=1$ and $b^1=b$ give the special values. $\square$
 
 {{item:c-undo}}
 
@@ -83,7 +83,7 @@ Let $b>0$, $b\ne1$.
 3. For $c>0$, the only solution of $b^u=c$ is $u=\log_bc$.
 :::
 
-Part 1 is part 2 of Chapter A2.2's theorem on the monotonicity of exponential functions. For part 2, if $\log_bM=\log_bN$, then by {{ref:thm-inverse}} $M=b^{\log_bM}=b^{\log_bN}=N$; the converse is clear. Part 3 is the definition.
+__Proof.__ Part 1 is part 2 of Chapter A2.2's theorem on the monotonicity of exponential functions. For part 2, if $\log_bM=\log_bN$, then by {{ref:thm-inverse}} $M=b^{\log_bM}=b^{\log_bN}=N$; the converse is clear. Part 3 is the definition. $\square$
 
 {{item:c-equate}}
 
@@ -134,9 +134,9 @@ Let $b>0$, $b\ne1$, let $M>0$ and $N>0$, and let $k$ be real. Then
 3. $\log_b\left(M^k\right)=k\log_bM$.
 :::
 
-Let $m=\log_bM$ and $n=\log_bN$, so $M=b^m$ and $N=b^n$ ({{ref:thm-inverse}}). By the exponent laws for the positive base $b$ (Chapter A2.2, the exponent laws),
+__Proof.__ Let $m=\log_bM$ and $n=\log_bN$, so $M=b^m$ and $N=b^n$ ({{ref:thm-inverse}}). By the exponent laws for the positive base $b$ (Chapter A2.2, the exponent laws),
 $$\begin{gathered}MN=b^{m+n},\qquad \frac MN=b^{m-n},\\ M^k=\left(b^m\right)^k=b^{km}.\end{gathered}$$
-Taking $\log_b$ of each and using {{ref:thm-inverse}} gives $m+n$, $m-n$ and $km$, which are the three laws.
+Taking $\log_b$ of each and using {{ref:thm-inverse}} gives $m+n$, $m-n$ and $km$, which are the three laws. $\square$
 
 {{item:c-split}}
 
@@ -210,7 +210,7 @@ Let $a$ and $c$ be positive and different from $1$, and let $b>0$. Then
 $$\log_ab=\frac{\log_cb}{\log_ca}.$$
 :::
 
-Let $x=\log_ab$, so $a^x=b$. Equal positive numbers have equal logarithms, so $\log_c\left(a^x\right)=\log_cb$, and by the power law $x\log_ca=\log_cb$. Since $a\ne1$, $\log_ca\ne0$ ({{ref:thm-one}}), and dividing gives the formula.
+__Proof.__ Let $x=\log_ab$, so $a^x=b$. Equal positive numbers have equal logarithms, so $\log_c\left(a^x\right)=\log_cb$, and by the power law $x\log_ca=\log_cb$. Since $a\ne1$, $\log_ca\ne0$ ({{ref:thm-one}}), and dividing gives the formula. $\square$
 
 So every logarithm is a ratio of two logarithms in any base we like, and three consequences follow by writing everything in one base.
 
@@ -221,7 +221,7 @@ Let $a$, $b$, $c$ be positive, with $a\ne1$, and $b\ne1$ wherever $b$ is a base.
 3. $\log_{a^m}\left(b^n\right)=\dfrac nm\log_ab$ for real $m\ne0$ and real $n$.
 :::
 
-With any common base, (1) is $\dfrac{\log b}{\log a}\cdot\dfrac{\log a}{\log b}=1$, (2) is $\dfrac{\log b}{\log a}\cdot\dfrac{\log c}{\log b}=\dfrac{\log c}{\log a}$, and (3) is $\dfrac{n\log b}{m\log a}$ by the power law.
+__Proof.__ With any common base, (1) is $\dfrac{\log b}{\log a}\cdot\dfrac{\log a}{\log b}=1$, (2) is $\dfrac{\log b}{\log a}\cdot\dfrac{\log c}{\log b}=\dfrac{\log c}{\log a}$, and (3) is $\dfrac{n\log b}{m\log a}$ by the power law. $\square$
 
 {{item:c-chain}}
 
@@ -281,7 +281,10 @@ Chapter A2.4 treats $\log_bx$ as a function of $x$: its domain, its graph (the r
 
 ### Reference cards
 
-Short reference versions: [[log-rules]], [[change-of-base]], [[log-substitution]] and [[take-logs-linearize]].`
+- [[log-rules]] The laws for the logarithm of a product, a quotient and a power.
+- [[change-of-base]] Rewriting a logarithm in any other base.
+- [[log-substitution]] Naming a logarithm to turn an equation into a polynomial one.
+- [[take-logs-linearize]] Taking logarithms to turn products and powers into a linear system.`
   },
   items: {
     "open-between": {

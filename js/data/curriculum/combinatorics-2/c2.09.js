@@ -337,7 +337,13 @@ Chapter C2.10 adds expectation: indicators and linearity give averages without d
 
 ### Reference cards
 
-Short reference versions: [[conditional-probability]], [[bayes-theorem]], [[independent-events]], [[binomial-probability]], [[hypergeometric]], [[geometric-probability]] and [[geometric-distribution]].`
+- [[conditional-probability]] Probability given an event, and total probability over cases.
+- [[bayes-theorem]] Reversing a conditional probability.
+- [[independent-events]] When the probability of both is the product.
+- [[binomial-probability]] Exactly $k$ successes in $n$ independent trials.
+- [[hypergeometric]] Drawing without replacement.
+- [[geometric-probability]] Probability as a ratio of lengths or areas.
+- [[geometric-distribution]] The number of trials until the first success.`
   },
   items: {
     "open-cards": {
@@ -829,6 +835,7 @@ The answer is barely above $\frac13$, and that has a reason: twenty primes take 
     },
     "ch-aime06": {
       kind: "practice", slug: "2006-aime-ii-10",
+      hints: [String.raw`Apart from the game between $A$ and $B$, are the numbers of games they win related?`],
       answer: "831", prompt: "Enter $m+n$.",
       solution: String.raw`Apart from their game with each other, $A$ and $B$ each play five games, and these ten games are all different, so $A$'s further wins $a$ and $B$'s further wins $b$ are independent, each binomial with $n=5$, $p=\frac12$. $A$ finishes ahead exactly when $a+1>b$, that is, $a\ge b$. By symmetry $P(a>b)=P(b>a)$, so $P(a\ge b)=\frac{1+P(a=b)}2$, and $P(a=b)=\sum_k\binom5k^2/2^{10}=\binom{10}5/1024=\frac{63}{256}$ by Vandermonde. So $P=\frac{319}{512}$, and $m+n=831$.`
     },
@@ -844,6 +851,7 @@ __Average.__ Pair each value $r$ with $55-r$: $\frac{50-r}{65}$ and $\frac{50-(5
     },
     "ch-aime04": {
       kind: "practice", slug: "2004-aime-i-10",
+      hints: [String.raw`Where can the center of the circle be, and where must it be for the circle to miss the diagonal?`],
       answer: "817", prompt: "Enter $m+n$.",
       solution: String.raw`__The center.__ The circle lies in the rectangle exactly when its center lies in the inner $34\times13$ rectangle, at distance at least $1$ from every side, and the center is uniform there. Put $A=(0,0)$ and $C=(36,15)$; then $AC=39$ and the distance from $(x,y)$ to line $AC$ is $\frac{|15x-36y|}{39}$.
 
@@ -855,6 +863,7 @@ __Answer.__ $\frac{375}{34\cdot13}=\frac{375}{442}$, and $m+n=817$.`
     },
     "ch-aime17": {
       kind: "practice", slug: "2017-aime-i-8",
+      hints: [String.raw`On which circle do $Q$ and $R$ lie?`],
       answer: "41", prompt: "Enter $m+n$.",
       solution: String.raw`Since $\angle OQP=\angle ORP=90^\circ$, both $Q$ and $R$ lie on the circle with diameter $OP=200$ ({{ref:fig:right-angles}}).
 

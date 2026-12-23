@@ -31,7 +31,7 @@ $$\sum_{x\in X}\frac1{|O(x)|}=k,$$
 and for a property $E$ that is the same for all members of each orbit, the probability that a uniformly random orbit has $E$ is $\dfrac1k\sum_{x\in E}\dfrac1{|O(x)|}$.
 :::
 
-__Proof.__ The members of one orbit contribute $|O|\cdot\frac1{|O|}=1$, so the sum counts orbits, and the second statement counts the orbits with $E$. By orbit and stabilizer (C3.7.1), $\frac1{|O(x)|}=\frac{|\operatorname{Stab}(x)|}{|G|}$, so the first sum is also the number of fixed pairs divided by $|G|$: Burnside's lemma again.
+__Proof.__ The members of one orbit contribute $|O|\cdot\frac1{|O|}=1$, so the sum counts orbits, and the second statement counts the orbits with $E$. By orbit and stabilizer (C3.7.1), $\frac1{|O(x)|}=\frac{|\operatorname{Stab}(x)|}{|G|}$, so the first sum is also the number of fixed pairs divided by $|G|$: Burnside's lemma again. $\square$
 
 The property must be the same for every member of an orbit. "Site $1$ is black" is not: it depends on which representative is chosen, and it has no probability under the class model until the experiment says how a representative is chosen. Either the experiment says how, for instance a uniform class followed by a uniform rotation (C3.9.1), or the property must be replaced by one that every rotation keeps, such as the number of black sites.
 
@@ -54,7 +54,7 @@ A ring word of length $n$ with least period $d$ is a block of length $d$ repeate
 Let $s_n(w)$ count the positions $i$ of a ring word $w$ of length $n$ at which a fixed pattern of length at most $d$ starts (reading cyclically). If $w$ has least period $d$ and block $b$, then $s_n(w)=\frac nd\,s_d(b)$, where $s_d(b)$ counts the pattern around the ring of length $d$.
 :::
 
-__Proof.__ Positions $i$ and $i+d$ read the same letters, so the $n$ positions fall into $\frac nd$ groups of $d$ that each repeat the count around the block's own ring.
+__Proof.__ Positions $i$ and $i+d$ read the same letters, so the $n$ positions fall into $\frac nd$ groups of $d$ that each repeat the count around the block's own ring. $\square$
 
 So a class of least period $d$ has a given statistic exactly when its block has the scaled-down value; when $\frac dn\,s_n$ is not a whole number, no class of that period qualifies. And a residue condition such as "$s_n$ is even" can hold automatically when $\frac nd$ is even. There are two ways to count classes with a rotation-invariant property: list the primitive blocks by least period and divide each count by its period, or count the words fixed by each rotation and average (C3.7.2). Each checks the other.
 
@@ -106,9 +106,23 @@ The problems of this section are not grouped by method. Before computing, decide
 - __Periodic rings.__ A periodic word's pattern count is the repetition count times its block's count; count classes by least period or by fixed words, and compare.
 - __Checks.__ Rule out impossible cases, check a small case, keep enough precision to divide.
 
-### Looking ahead
+### Signals to look for
 
-The volume review returns to these problems with one change each: sampling a uniform class instead of a rooted word, or allowing reflections. Before computing, decide which experiment the new question describes; then count a small case by hand, and only then the full one.`
+- A random ring or a random necklace: decide first whether a coloring or a class is uniform, and give each coloring the weight $\frac1{|O|}$ for uniform classes.
+- A pattern counted around a ring with a repeated block: the repetition count times the block's count.
+- A large final count: a second route or a small case before trusting it, with enough precision to divide.
+- A problem with no section label: name the sample space and the distinctions that can be dropped before choosing a method.
+
+### Where this goes next
+
+This is the last chapter of Combinatorics & Probability III. The Combinatorics & Probability III Review follows. It draws on every chapter of the book without saying which one a problem comes from. Before computing, decide which experiment each question describes; then count a small case by hand, and only then the full one.
+
+### Reference cards
+
+- [[burnsides-lemma]] Classes counted as an average of fixed colorings.
+- [[necklace-formula]] Necklaces counted period by period.
+- [[symmetry-probability]] Equal chances from symmetry.
+- [[casework-method]] Splitting a count into cases.`
   },
   items: {
     "e-open": {
@@ -304,7 +318,7 @@ $$\begin{aligned}&\sum_k\binom5k\sum_j\binom mjk^jj^{m-j}\\&\quad=5\cdot41+10\cd
       kind: "practice",
       slug: "2001-aime-i-15",
       answer: "85",
-      hints: [String.raw`Draw the faces as the corners of a cube (two faces share an edge exactly when the corners are joined). Which pairs of corners are not joined, and what must the cycle $1,2,\dots,8,1$ look like among them?`],
+      hints: [String.raw`Which solid has one corner for each face of the octahedron, two corners joined exactly when the faces share an edge? Which pairs of corners are not joined, and what must the cycle $1,2,\dots,8,1$ look like among them?`],
       solution: String.raw`__The graph.__ The faces of the octahedron correspond to the corners of a cube, with shared edges as cube edges. Two corners are not joined exactly when they are on the same side of the cube's two-coloring, or opposite. So consecutive numbers must sit on such pairs, and $1,2,\dots,8$ is a cycle through all eight corners in the graph of non-joined pairs: two complete graphs on the four corners of each color, linked by the four opposite pairs.
 
 __The cycles.__ The cycle changes color only along opposite pairs, an even number of times. Twice: a path through one color class ($12$ undirected Hamiltonian paths of a complete graph on $4$ corners), across, a path through the other class between the two fixed opposite corners ($2$ ways), and back: $24$. Four times: the first class splits into two adjacent pairs ($3$ ways) and the second is then joined in $2$ ways: $6$. So there are $30$ cycles.

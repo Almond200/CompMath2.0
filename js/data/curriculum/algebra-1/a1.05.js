@@ -35,7 +35,9 @@ Take $x^2-5x+6=0$. Factor the left side: $(x-2)(x-3)=0$. When is a product $0$?
 A product of real numbers is $0$ exactly when at least one factor is $0$.
 :::
 
-If a factor is $0$, so is the product. Conversely let $pq=0$ and $p\ne0$. Then we may divide by $p$, and $q=0$. You know this rule from A1.1.4. The whole section rests on it.
+__Proof.__ If a factor is $0$, so is the product. Conversely let $pq=0$ and $p\ne0$. Then we may divide by $p$, and $q=0$. $\square$
+
+You know this rule from A1.1.4. The whole section rests on it.
 
 So $x=2$ or $x=3$. Both are solutions.
 
@@ -137,7 +139,9 @@ For all $x$ and $b$:
 $$x^2+bx=\left(x+\frac b2\right)^2-\frac{b^2}4.$$
 :::
 
-Expand the right side to see it. In words: take half of the coefficient of $x$, and correct by its square.
+__Proof.__ Expand the right side to see it. $\square$
+
+In words: take half of the coefficient of $x$, and correct by its square.
 
 For $x^2-6x+7=0$ we get $(x-3)^2-9+7=0$, so $(x-3)^2=2$ and $x=3\pm\sqrt2$. No factoring with integers would have found this.
 
@@ -241,7 +245,7 @@ Let $a$, $b$, $c$ be real, $a\ne0$, and $D=b^2-4ac$. The equation $ax^2+bx+c=0$ 
 - no real solution if $D<0$.
 :::
 
-This can be read from the equation before the root was taken: $\left(x+\frac b{2a}\right)^2=\frac D{4a^2}$. The denominator is positive, so $D$ decides the sign of the right side.
+__Proof.__ This can be read from the equation before the root was taken: $\left(x+\frac b{2a}\right)^2=\frac D{4a^2}$. The denominator is positive, so $D$ decides the sign of the right side. $\square$
 
 For $D=0$ the expression is $a$ times a perfect square, $a\left(x+\frac b{2a}\right)^2$. We say that it has a __double root__. The problems say this in many ways: equal roots, one distinct solution, a line that touches a parabola.
 
@@ -540,7 +544,7 @@ $$(r-s)^2=\frac D{a^2}.$$
 For $D\ge0$ the distance of the roots is $\frac{\sqrt D}{|a|}$.
 :::
 
-By the {{ref:thm-vieta}} we have $(r+s)^2-4rs=\frac{b^2}{a^2}-\frac{4c}a=\frac{b^2-4ac}{a^2}$.
+__Proof.__ By the {{ref:thm-vieta}} we have $(r-s)^2=(r+s)^2-4rs=\frac{b^2}{a^2}-\frac{4c}a=\frac{b^2-4ac}{a^2}$. $\square$
 
 ### A relation determines a coefficient
 
@@ -625,7 +629,7 @@ $$x=\frac{-b\pm i\sqrt{-D}}{2a}.$$
 The {{ref:thm-vieta}} holds for them, too.
 :::
 
-The equation $\left(x+\frac b{2a}\right)^2=\frac D{4a^2}$ is still right, and the squares of $\pm\frac{i\sqrt{-D}}{2a}$ are $\frac D{4a^2}$. There are no other solutions, since $A^2=B^2$ gives $(A-B)(A+B)=0$, and the {{ref:thm-zero}} is true for complex numbers. (If $p+qi\ne0$, we can divide by it: its reciprocal is $\frac{p-qi}{p^2+q^2}$.) The proof of Vieta's formulas used only $(\sqrt D)^2=D$, and $i\sqrt{-D}$ has this property.
+__Proof.__ The equation $\left(x+\frac b{2a}\right)^2=\frac D{4a^2}$ is still right, and the squares of $\pm\frac{i\sqrt{-D}}{2a}$ are $\frac D{4a^2}$. There are no other solutions, since $A^2=B^2$ gives $(A-B)(A+B)=0$, and the {{ref:thm-zero}} is true for complex numbers. (If $p+qi\ne0$, we can divide by it: its reciprocal is $\frac{p-qi}{p^2+q^2}$.) The proof of Vieta's formulas used only $(\sqrt D)^2=D$, and $i\sqrt{-D}$ has this property. $\square$
 
 So a quadratic equation always has two complex roots, if a double root is counted twice. Read the question carefully: "real solutions" and "solutions" can have different numbers.
 
@@ -712,7 +716,16 @@ The powers of $i$ repeat: $i$, $-1$, $-i$, $1$, and then again from the beginnin
 
 ### Where this goes next
 
-So far a quadratic was an equation, and we asked for special values of $x$. The next chapter lets $x$ run through all values and draws what happens. The least value, the double root and the symmetry of the roots then become things we can see.`
+So far a quadratic was an equation, and we asked for special values of $x$. Chapter A1.6 lets $x$ run through all values and draws what happens. The least value, the double root and the symmetry of the roots then become things we can see.
+
+### Reference cards
+
+- [[completing-the-square]] A quadratic as a square plus a number, for roots and for extreme values.
+- [[quadratic-formula]] The formula for the roots and the discriminant that counts them.
+- [[vietas-quadratic]] The sum and the product of the roots from the coefficients.
+- [[tangency-condition]] Exactly one common point as a zero discriminant.
+- [[substitute-repeated-block]] A name for an expression that appears together with its square.
+- [[complex-basics]] The number $i$, conjugates and nonreal roots.`
   },
   items: {
     "c-open": {
@@ -1551,7 +1564,7 @@ This gives $s^2+26s-120=(s-4)(s+30)=0$, and $s=4$. The length $25$ is not needed
     },
     "p-26h": {
       kind: "practice", slug: "2026-hmmt-november-theme-6", answer: "sqrt(21)-2", prompt: "Enter an exact value.",
-      hints: [String.raw`After $t$ hours, which points can Raya reach? Let the wind move the whole picture first.`],
+      hints: [String.raw`After $t$ hours, which points can Raya reach, and where does the wind put their center?`],
       solution: String.raw`{{fig:island}}
 
 In $t$ hours the wind carries them to $(t,0)$. From there their own flight reaches every point with a distance of at most $2t$. They reach the island as soon as the circle around $(t,0)$ with the radius $2t$ touches the island ({{ref:fig:island}}). Then the distance of the centers is $2t+1$:
@@ -1901,7 +1914,7 @@ If $x_4>0$, the terms have the signs of $x_1$, $x_2$, $x_3$. Of the $8$ sign pat
     },
     "ch-11": {
       kind: "practice", slug: "2011-hmmt-february-algebra-and-combinatorics-1", answer: "4", prompt: "Enter a number.",
-      hints: [String.raw`Write the three conditions for real roots. What happens if you multiply them?`],
+      hints: [String.raw`What are the three conditions for real roots, and can all three hold at once?`],
       solution: String.raw`If all three polynomials have real roots, then
 $$b^2\ge4ac,\qquad c^2\ge4ab,\qquad a^2\ge4bc.$$
 All numbers are positive, so we may multiply: $(abc)^2\ge64(abc)^2$. This is impossible. So at most two of them have real roots, and there are at most $4$ roots.
@@ -1929,7 +1942,7 @@ $$\begin{aligned}&(3+4i)+(3-4i)+(4+7i)(4-7i)\\&\quad=6+65=71.\end{aligned}$$`
     },
     "ch-22": {
       kind: "practice", slug: "2022-umd-hsmc-part-i-17", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Subtract the equations and factor.`],
+      hints: [String.raw`If $x$ is a common root, what is the difference of the two left sides at $x$?`],
       solution: String.raw`Let $x$ be a common root. Subtract: $(a-b)x-(a-b)=(a-b)(x-1)=0$. So $a=b$ or $x=1$.
 
 If $x=1$, then $1+a+b=0$. The integer $a$ can go from $-20$ to $19$, and $b=-1-a$ stays in the range. These are $40$ pairs.
@@ -1940,7 +1953,7 @@ No pair is counted twice, because $a=b$ and $a+b=-1$ have no common integer solu
     },
     "ch-17": {
       kind: "practice", slug: "2017-arml-individual-3", answer: "12", prompt: "Enter a number.",
-      hints: [String.raw`Subtract the two polynomials at the common root. What kind of number is this root?`, String.raw`Which integers divide both $24$ and $36$?`],
+      hints: [String.raw`What is the difference of the two polynomials at the common root? What kind of number is this root?`, String.raw`Which integers divide both $24$ and $36$?`],
       solution: String.raw`Let $r$ be the common root. Subtract: $(b-a)r=12$. So $r$ is rational. A rational root $\frac mn$ in lowest terms fulfills $m^2-amn+24n^2=0$. So $n$ divides $m^2$, and $n=1$. The root is an integer.
 
 From $r(a-r)=24$ and $r(b-r)=36$ it follows that $r$ divides $24$ and $36$, so it divides $12$. Conversely every divisor $r$ of $12$, positive or negative, gives integers $a=r+\frac{24}r$ and $b=r+\frac{36}r$. There are $12$ such numbers $r$.
@@ -1949,7 +1962,7 @@ Different $r$ give different pairs, since $r=\frac{12}{b-a}$. This also shows th
     },
     "ch-21": {
       kind: "practice", slug: "2021-aime-ii-4", answer: "330", prompt: "Enter a number.",
-      hints: [String.raw`What are all three roots of the first polynomial? Which coefficient of it is known?`, String.raw`In the second polynomial another coefficient is known. Write it as a product of a linear and a quadratic factor.`],
+      hints: [String.raw`What are all three roots of the first polynomial? Which coefficient of it is known?`, String.raw`In the second polynomial another coefficient is known. What does the root $-21$ tell you about its factors?`],
       solution: String.raw`The coefficients are real, so $m-\sqrt n\,i$ is also a root of both. The quadratic factor with these two roots is
 $$x^2-2mx+K,\qquad K=m^2+n.$$
 First polynomial: $(x+20)(x^2-2mx+K)$ has the coefficient $20-2m$ at $x^2$. It must be $0$, so $m=10$.
@@ -1958,7 +1971,7 @@ Second polynomial: $(x+21)(x^2-20x+K)$ has the coefficient $K-420$ at $x$. It mu
     },
     "ch-19": {
       kind: "practice", slug: "2019-amc-12b-21", answer: "B", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Can the two roots be equal? How many different numbers are among $a$, $b$, $c$?`, String.raw`There are three ways to have exactly two equal coefficients. Use Vieta in each.`],
+      hints: [String.raw`Can the two roots be equal? How many different numbers are among $a$, $b$, $c$?`, String.raw`There are three ways to have exactly two equal coefficients. What do the sum and the product of the roots say in each?`],
       solution: String.raw`If the roots were equal, all coefficients would be equal, too. But $ax^2+ax+a$ has the discriminant $-3a^2<0$. So $r\ne s$, and exactly two of the coefficients are equal. The roots are coefficients, so they are real.
 
 - $a=b=r$ and $c=s$. Vieta: $r+s=-1$ and $rs=\frac sr$. If $s=0$, then $r=-1$, and the polynomial is $-x^2-x$. If $s\ne0$, then $r^2=1$. The value $r=1$ gives $s=-2$ and $x^2+x-2$. The value $r=-1$ gives $s=0$ again.

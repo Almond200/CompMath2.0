@@ -35,7 +35,9 @@ Two nonvertical lines $y=m_1x+b_1$ and $y=m_2x+b_2$ meet in exactly one point wh
 The lines $A_1x+B_1y+C_1=0$ and $A_2x+B_2y+C_2=0$ are parallel or equal exactly when $A_1B_2-A_2B_1=0$, and perpendicular exactly when $A_1A_2+B_1B_2=0$.
 :::
 
-The vector $(A,B)$ is perpendicular to the line $Ax+By+C=0$: if $(x_1,y_1)$ and $(x_2,y_2)$ are on the line, subtracting the two equations gives $A(x_2-x_1)+B(y_2-y_1)=0$. Two lines are parallel when these perpendicular vectors are multiples of each other, which is $A_1B_2-A_2B_1=0$, and perpendicular when the vectors are perpendicular, which is $A_1A_2+B_1B_2=0$. The test works for vertical lines too, where slopes do not exist.
+__Proof.__ The vector $(A,B)$ is perpendicular to the line $Ax+By+C=0$: if $(x_1,y_1)$ and $(x_2,y_2)$ are on the line, subtracting the two equations gives $A(x_2-x_1)+B(y_2-y_1)=0$. Two lines are parallel when these perpendicular vectors are multiples of each other, which is $A_1B_2-A_2B_1=0$, and perpendicular when the vectors are perpendicular, which is $A_1A_2+B_1B_2=0$. $\square$
+
+The test works for vertical lines too, where slopes do not exist.
 
 {{item:c-perp}}
 
@@ -63,13 +65,17 @@ The distance from $P=(x_0,y_0)$ to the line $Ax+By+C=0$ is
 $$d=\frac{\left|Ax_0+By_0+C\right|}{\sqrt{A^2+B^2}}.$$
 :::
 
-If $B=0$ the line is vertical, $x=-\tfrac CA$, and the distance is $\left|x_0+\tfrac CA\right|$, which is the formula. Likewise if $A=0$. Otherwise ({{ref:fig:point-line}}), move from $P$ horizontally to the line: the $x$-coordinate must change by $h=\dfrac{\left|Ax_0+By_0+C\right|}{|A|}$. Moving vertically, the $y$-coordinate changes by $v=\dfrac{\left|Ax_0+By_0+C\right|}{|B|}$. These two segments are the legs of a right triangle whose hypotenuse lies on the line, and the distance $d$ is the altitude to that hypotenuse: $d=\dfrac{hv}{\sqrt{h^2+v^2}}$ (G1.4.3). Substituting and simplifying gives the formula. For the origin and $3x+4y-12=0$ it gives $\tfrac{|-12|}{5}=\tfrac{12}5$, as in {{ref:c-origin}}.
+__Proof.__ If $B=0$ the line is vertical, $x=-\tfrac CA$, and the distance is $\left|x_0+\tfrac CA\right|$, which is the formula. Likewise if $A=0$. Otherwise ({{ref:fig:point-line}}), move from $P$ horizontally to the line: the $x$-coordinate must change by $h=\dfrac{\left|Ax_0+By_0+C\right|}{|A|}$. Moving vertically, the $y$-coordinate changes by $v=\dfrac{\left|Ax_0+By_0+C\right|}{|B|}$. These two segments are the legs of a right triangle whose hypotenuse lies on the line, and the distance $d$ is the altitude to that hypotenuse: $d=\dfrac{hv}{\sqrt{h^2+v^2}}$ (G1.4.3). Substituting and simplifying gives the formula. $\square$
+
+For the origin and $3x+4y-12=0$ it gives $\tfrac{|-12|}{5}=\tfrac{12}5$, as in {{ref:c-origin}}.
 
 :::corollary cor-parallel | Distance between parallel lines | parallel-line distance
 The parallel lines $Ax+By+C_1=0$ and $Ax+By+C_2=0$ are $\dfrac{\left|C_1-C_2\right|}{\sqrt{A^2+B^2}}$ apart.
 :::
 
-Take any point $(x_0,y_0)$ of the first line, so $Ax_0+By_0=-C_1$, and apply the {{ref:thm-point-line}} to the second line. Note that the two equations must have the __same__ $A$ and $B$ before the constants are compared.
+__Proof.__ Take any point $(x_0,y_0)$ of the first line, so $Ax_0+By_0=-C_1$, and apply the {{ref:thm-point-line}} to the second line. $\square$
+
+Note that the two equations must have the __same__ $A$ and $B$ before the constants are compared.
 
 {{item:c-dist}}
 
@@ -89,7 +95,7 @@ The reflection of $P=(x_0,y_0)$ in the line $Ax+By+C=0$ is
 $$Q=P-\frac{2\left(Ax_0+By_0+C\right)}{A^2+B^2}\,(A,B).$$
 :::
 
-$Q$ is $P$ moved along the normal direction $(A,B)$, so $PQ\perp\ell$. Moving from $P$ by $t(A,B)$ changes $Ax+By+C$ by $t(A^2+B^2)$; the midpoint corresponds to half the move, and it changes $Ax_0+By_0+C$ into $0$, so it lies on $\ell$.
+__Proof.__ $Q$ is $P$ moved along the normal direction $(A,B)$, so $PQ\perp\ell$. Moving from $P$ by $t(A,B)$ changes $Ax+By+C$ by $t(A^2+B^2)$; the midpoint corresponds to half the move, and it changes $Ax_0+By_0+C$ into $0$, so it lies on $\ell$. $\square$
 
 A reflection keeps all distances and angles, which is why it is useful beyond computation: a path that bounces off a line has the same length as the straight path to the mirror image ({{ref:fig:reflect-path}}).
 
@@ -141,7 +147,7 @@ $$S(P)=(x_0-a)^2+(y_0-b)^2-r^2.$$
 Then $P$ is inside, on or outside the circle according as $S(P)<0$, $S(P)=0$ or $S(P)>0$, and $S(P)$ is the power of $P$ (Section G2.2.5): if a line through $P$ meets the circle at $A$ and $B$, then $\overrightarrow{PA}\cdot\overrightarrow{PB}=S(P)$.
 :::
 
-$S(P)=PO^2-r^2$, where $O$ is the center, and that is the power of $P$ (Section G2.2.5); its sign compares $PO$ with $r$. For the circle in general form, $S(P)=x_0^2+y_0^2+Dx_0+Ey_0+F$: just substitute the point.
+__Proof.__ $S(P)=PO^2-r^2$, where $O$ is the center, and that is the power of $P$ (Section G2.2.5); its sign compares $PO$ with $r$. For the circle in general form, $S(P)=x_0^2+y_0^2+Dx_0+Ey_0+F$: just substitute the point. $\square$
 
 So the left side of a circle's equation, evaluated at a point, is that point's power. A tangent from an outside point has length $\sqrt{S(P)}$, and the inequality $S<0$ describes the inside of the circle, a region rather than a curve.
 
@@ -234,7 +240,7 @@ The midpoint $(1,-1)$ is at distance $1$ from $(1,0)$, the midpoint of the segme
 Let $P$ be a point inside a circle with center $C$, $P\ne C$. The midpoints of the chords through $P$ form the circle with diameter $CP$.
 :::
 
-If $M$ is the midpoint of a chord through $P$ and $M\ne C$, then $CM$ is perpendicular to the chord (G1.7.2), so $\angle CMP=90^\circ$ and $M$ lies on the circle with diameter $CP$ (or $M=P$). The diameter through $P$ has midpoint $C$. Conversely, every point $M$ of that circle other than $P$ and $C$ gives the chord through $P$ perpendicular to $CM$, whose midpoint is $M$; $P$ is the midpoint of the chord perpendicular to $CP$. So the whole circle is the locus ({{ref:fig:chord-midpoints}}).
+__Proof.__ If $M$ is the midpoint of a chord through $P$ and $M\ne C$, then $CM$ is perpendicular to the chord (G1.7.2), so $\angle CMP=90^\circ$ and $M$ lies on the circle with diameter $CP$ (or $M=P$). The diameter through $P$ has midpoint $C$. Conversely, every point $M$ of that circle other than $P$ and $C$ gives the chord through $P$ perpendicular to $CM$, whose midpoint is $M$; $P$ is the midpoint of the chord perpendicular to $CP$. So the whole circle is the locus ({{ref:fig:chord-midpoints}}). $\square$
 
 ### Practice
 
@@ -274,7 +280,7 @@ $$\begin{aligned}\text{external tangent length }&\sqrt{d^2-(r_1-r_2)^2},\\\text{
 when such tangents exist (external when neither circle is inside the other; internal when the circles are disjoint).
 :::
 
-Let the tangent touch the circles at $T_1$ and $T_2$, with centers $O_1$, $O_2$. Both radii are perpendicular to the tangent, so $O_1T_1T_2O_2$ is a right trapezoid ({{ref:fig:common-tangents}}). Draw the line through $O_2$ parallel to $T_1T_2$; it meets line $O_1T_1$ at a point $K$, and $O_2K=T_1T_2$. For an external tangent the radii point the same way, so $O_1K=r_1-r_2$; for an internal tangent they point opposite ways, so $O_1K=r_1+r_2$. The right triangle $O_1KO_2$ has hypotenuse $d$, and Pythagoras gives both formulas.
+__Proof.__ Let the tangent touch the circles at $T_1$ and $T_2$, with centers $O_1$, $O_2$. Both radii are perpendicular to the tangent, so $O_1T_1T_2O_2$ is a right trapezoid ({{ref:fig:common-tangents}}). Draw the line through $O_2$ parallel to $T_1T_2$; it meets line $O_1T_1$ at a point $K$, and $O_2K=T_1T_2$. For an external tangent the radii point the same way, so $O_1K=r_1-r_2$; for an internal tangent they point opposite ways, so $O_1K=r_1+r_2$. The right triangle $O_1KO_2$ has hypotenuse $d$, and Pythagoras gives both formulas. $\square$
 
 The count of common tangents follows the table of Section G2.6.7: four for circles outside each other, three when externally tangent, two when intersecting, one when internally tangent, none when one is inside the other.
 
@@ -317,7 +323,11 @@ Chapter G2.7 extends trigonometric ratios to all triangles: the laws of sines an
 
 ### Reference cards
 
-Short reference versions: [[point-line-distance]], [[circle-equation]], [[reflection-coordinates]], [[radical-axis]] and [[common-tangent-lengths]].`
+- [[point-line-distance]] The distance from a point to a line in coordinates.
+- [[circle-equation]] A circle's equation, its center and radius found by completing the square.
+- [[reflection-coordinates]] Reflecting a point over a line in coordinates.
+- [[radical-axis]] The line of equal power to two circles, and the point of equal power to three.
+- [[common-tangent-lengths]] The lengths of the common tangents of two circles.`
   },
   items: {
     "open-which": {

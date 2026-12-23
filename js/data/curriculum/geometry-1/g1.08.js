@@ -173,12 +173,12 @@ The point $(x,y)$ goes
 All of these keep distances, and so they keep angles and areas.
 :::
 
-{{ref:fig:motions}} shows most of these for $P=(3,1)$. Two of the rules need a reason.
+__Proof.__ {{ref:fig:motions}} shows most of these for $P=(3,1)$. Two of the rules need a reason.
 
 - For $y=x$: the points $(x,y)$ and $(y,x)$ have the midpoint $\left(\frac{x+y}2,\frac{x+y}2\right)$, which is on the line $y=x$. The segment between them has slope $\frac{x-y}{y-x}=-1$, so it is perpendicular to the line.
 - For the quarter turn: $(-y,x)$ is as far from $O$ as $(x,y)$, and the slopes $\frac yx$ and $\frac x{-y}$ have the product $-1$. If $x$ and $y$ are positive, the image is in the second quadrant, so the turn is counterclockwise. The other quadrants work in the same way.
 
-The distances stay the same, because each rule only swaps coordinates or changes signs, and the squares of the differences do not notice that. If all distances stay the same, then every triangle goes to a congruent triangle by SSS. So the angles stay the same, too.
+The distances stay the same, because each rule only swaps coordinates or changes signs, and the squares of the differences do not notice that. If all distances stay the same, then every triangle goes to a congruent triangle by SSS. So the angles stay the same, too. $\square$
 
 A line on which a reflection maps a figure to itself is a __line of symmetry__. If a half-turn around $M$ maps the figure to itself, $M$ is its __center of symmetry__.
 
@@ -469,7 +469,17 @@ Distances and midpoints come from differences and averages of coordinates ({{ref
 
 ### Where this goes next
 
-The last chapter of the book goes into space: prisms, pyramids, cylinders, cones and spheres. The way to work there is to find the right flat section, and then everything from this book applies again.`
+Chapter G1.9, the last chapter of the book, goes into space: prisms, pyramids, cylinders, cones and spheres.
+
+### Reference cards
+
+- [[distance-midpoint]] Distance, midpoint and slope from the coordinates of two points.
+- [[line-forms]] The equation of a line from a point and a slope, or from two points.
+- [[reflect-across-the-line]] Reflecting one end of a bent path to make it straight.
+- [[coordinate-bash]] Placing the axes so that a figure becomes a calculation.
+- [[shoelace-formula]] The area of a polygon from the coordinates of its vertices.
+- [[picks-theorem]] The area of a lattice polygon from its lattice points inside and on the boundary.
+- [[folded-paper]] A fold as a reflection in the crease. The way to work there is to find the right flat section, and then everything from this book applies again.`
   },
   items: {
     "c-open": {
@@ -693,7 +703,7 @@ The angles $ABP$ and $CBQ$ add up to $90^\circ$, so the right triangles $APB$ an
     },
     "p-21": {
       kind: "practice", slug: "2021-fall-amc-12a-13", answer: "A", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`A diagonal of a rhombus halves its angles. Which rhombus helps here?`],
+      hints: [String.raw`Which quadrilateral with sides along the two lines has the bisector as a diagonal?`],
       solution: String.raw`Take a point on each line at the same distance from the origin. $(1,3)$ has distance $\sqrt{10}$, and so has $(\sqrt5,\sqrt5)$. They are two vertices of a rhombus, and the vertex opposite the origin is their sum, $(1+\sqrt5,3+\sqrt5)$. The picture is like {{ref:fig:bis17}} in the Review. The diagonal halves the angle, so
 $$k=\frac{3+\sqrt5}{1+\sqrt5}=\frac{(3+\sqrt5)(\sqrt5-1)}4=\frac{1+\sqrt5}2,$$
 choice (A).`
@@ -946,7 +956,7 @@ Its sides are the distances between the parallel lines. In $P$ the parallelogram
     },
     "p-f22": {
       kind: "practice", slug: "2009-fermat-contest-22", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`On which sides of the figure do the two lines leave it? Test the corners $Q$ and $S$.`],
+      hints: [String.raw`On which sides of the figure do the two lines leave it? What do the corners $Q$ and $S$ tell you?`],
       solution: String.raw`The figure has area $6\cdot6+6\cdot2=48$, so each piece has $16$ ({{ref:fig:fer09}}).
 
 {{fig:fer09}}
@@ -1261,7 +1271,7 @@ $BN=BA=1$ and $NH=EB=\frac12$. So $BNH$ is a $30$-$60$-$90$ triangle, and $\angl
     },
     "p-19f": {
       kind: "practice", slug: "2019-bmmt-individual-17", answer: "11/8", prompt: "Enter a fraction.",
-      hints: [String.raw`The final figure is the rectangle minus the part that lies double.`],
+      hints: [String.raw`Which part of the rectangle lies double after the second fold?`],
       solution: String.raw`After the first fold we have a rectangle with sides $2$ and $1$. Now $A$ lands on the opposite corner $C$. The crease is $XY$, and the triangle $XYC$ lies double ({{ref:fig:fold19}}).
 
 {{fig:fold19}}
@@ -1276,7 +1286,7 @@ $A$ lands on $O$, so $A$ is just as far from $BC$ on the other side. The area is
     },
     "p-hm09": {
       kind: "practice", slug: "2009-hmmt-february-geometry-1", answer: "55/2", prompt: "Enter a fraction.",
-      hints: [String.raw`Where do the two folded corners meet? Use the symmetry and a length that does not change.`],
+      hints: [String.raw`Where do the two folded corners meet? Which length does folding not change?`],
       solution: String.raw`The folded corners meet at a point $P$ of the middle line. The left edge $BA$ lands on $BP$, so $BP=5$. The middle line is $4$ from $B$, so $P$ is $3$ above the bottom edge ({{ref:fig:fold9h}}).
 
 {{fig:fold9h}}
@@ -1340,7 +1350,7 @@ How many are there? The right angle can be at $A$, $B$ or $C$. In each case the 
     },
     "r-03m": {
       kind: "practice", slug: "2003-amc-12a-17", answer: "B", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`With axes along two sides, each circle gives an equation for $P$.`],
+      hints: [String.raw`With axes along two sides of the square, what does each circle say about $P$?`],
       solution: String.raw`Put $D$ at the origin, $C=(4,0)$ and $A=(0,4)$, so $M=(2,0)$ ({{ref:fig:amc03p}}).
 
 {{fig:amc03p}}
@@ -1380,7 +1390,7 @@ The other two vertices can be found as well. The center is $(5,5)$, and from the
     "r-equi": {
       kind: "practice", proof: true,
       problem: String.raw`Prove that no equilateral triangle has all its vertices at lattice points.`,
-      hints: [String.raw`Calculate the area in two ways.`],
+      hints: [String.raw`What kind of number is the area of a triangle with lattice vertices? And the area of an equilateral triangle with side $s$, when $s^2$ is a whole number?`],
       solution: String.raw`Suppose there is one, with side $s$. Then $s^2$ is a whole number, because it is a sum of two squares of whole numbers. Its area is $\frac{\sqrt3}4s^2$. Since $s^2$ is a whole number other than $0$, this is irrational.
 
 But by the {{ref:thm-det}} the area of a lattice triangle is half of a whole number, which is rational. This is a contradiction. So there is no such triangle.`
@@ -1392,7 +1402,7 @@ But by the {{ref:thm-det}} the area of a lattice triangle is half of a whole num
     },
     "ch-sweep": {
       kind: "practice", slug: "2013-hmmt-november-general-2", answer: "pi/4", prompt: "Enter an exact value.",
-      hints: [String.raw`Look at the points of $S$ at a fixed distance $r$ from $A$. How many are there?`, String.raw`Where does each of them go during the turn?`],
+      hints: [String.raw`Which points of $S$ are at a fixed distance $r$ from $A$, and how many are there?`, String.raw`Where does each of them go during the turn?`],
       solution: String.raw`Go along $S$ from $A$ over $B$ to $C$. The distance from $A$ grows all the way from $0$ to $\sqrt2$. So for every $r$ between $0$ and $\sqrt2$ there is exactly one point of $S$ at distance $r$ from $A$ ({{ref:fig:sweep}}).
 
 {{fig:sweep}}
@@ -1412,7 +1422,7 @@ From $A$ to $O$ the step is $(-2,-2)$, so from $A'$ it is $(-3,-3)$, and $O'=(5-
     },
     "ch-16": {
       kind: "practice", slug: "2022-mmaths-individual-5", answer: "9", prompt: "Enter a number.",
-      hints: [String.raw`Where is $A'$, compared with $C$ and the line $BD$?`, String.raw`Drop perpendiculars from $A'$ and $C$ to $BD$ and use similar triangles.`],
+      hints: [String.raw`Where is $A'$, compared with $C$ and the line $BD$?`, String.raw`How far are $A'$ and $C$ from $BD$, and where are the feet of those perpendiculars?`],
       solution: String.raw`$A$ and $C$ are equally far from $BD$, on different sides. The fold brings $A$ to $A'$ on the side of $C$, at the same distance. So $A'C\parallel BD$ ({{ref:fig:mma22}}).
 
 {{fig:mma22}}
@@ -1425,7 +1435,7 @@ The rectangle has twice the area of triangle $ABD$, so its area is $xh=\frac{\sq
     },
     "ch-hept": {
       kind: "practice", slug: "2016-hmmt-november-theme-7", answer: "42", prompt: "Enter a number.",
-      hints: [String.raw`Which numbers can be the square of a side? List the seven smallest.`, String.raw`Go once around the polygon. What can you say about the sum of all steps, and about even and odd?`],
+      hints: [String.raw`Which numbers can be the square of a side, and what are the seven smallest?`, String.raw`Once around the polygon, what can you say about the sum of all steps, and about even and odd?`],
       solution: String.raw`The square of a side is a sum of two squares of whole numbers. The smallest possible values are $1,2,4,5,8,9,10,13,\ldots$ All seven are different, so the sum is at least $1+2+4+5+8+9+10=39$.
 
 Can it be odd? A step $(a,b)$ has the square $a^2+b^2$, which is even or odd together with $a+b$. All steps around the polygon add up to $(0,0)$, so the sum of all $a+b$ is $0$, an even number. So the sum of the squares is even.
@@ -1439,14 +1449,14 @@ It does occur: {{ref:fig:hept}} shows a convex heptagon with the squares $1,5,2,
     "ch-mm": {
       kind: "practice", answer: "13", prompt: "Enter a number.",
       problem: String.raw`Let $x$ be a real number. Find the smallest value of $\sqrt{x^2+4}+\sqrt{(x-12)^2+9}$.`,
-      hints: [String.raw`Read each square root as a distance between two points.`, String.raw`Where should the two fixed points be, so that a straight path crosses the axis?`],
+      hints: [String.raw`What does the square root of a sum of two squares measure?`, String.raw`Where should the two fixed points be, so that a straight path crosses the axis?`],
       solution: String.raw`$\sqrt{x^2+4}$ is the distance from $X=(x,0)$ to $A=(0,2)$, and $\sqrt{(x-12)^2+9}$ is the distance from $X$ to $(12,3)$ or to $B'=(12,-3)$. Take $B'$, on the other side of the axis, as in {{ref:fig:reflect}}.
 
 Then the sum is at least $AB'=\sqrt{12^2+5^2}=13$, and it is $13$ when $X$ is on the segment $AB'$. That is at $x=\frac{24}5$, because the height falls from $2$ to $-3$ and is $0$ after $\frac25$ of the way.`
     },
     "ch-laser": {
       kind: "practice", slug: "2013-chmmc-individual-5", answer: "1008sqrt(2)", prompt: "Enter an exact value.",
-      hints: [String.raw`Instead of reflecting the beam at a side, reflect the box.`, String.raw`In the picture with many copies of the box, where are the corners?`],
+      hints: [String.raw`What does the path become if the box is unfolded at every side the beam hits?`, String.raw`In the picture with many copies of the box, where are the corners?`],
       solution: String.raw`When the beam hits a side, reflect the whole box in this side. In the new copy the beam simply goes straight on. So the broken path becomes one straight segment with slope $1$ through a grid of copies of the box, and it has the same length.
 
 Put the starting corner at the origin. The corners of all copies are the points $(48m,126n)$ with whole numbers $m$ and $n$. The beam goes through the points $(t,t)$, so it first meets a corner when $t$ is the smallest common multiple of $48$ and $126$. Since $48=2^4\cdot3$ and $126=2\cdot3^2\cdot7$, this is $t=2^4\cdot3^2\cdot7=1008$.
@@ -1455,7 +1465,7 @@ The path has length $1008\sqrt2$.`
     },
     "ch-rect": {
       kind: "practice", slug: "2021-spring-amc-10a-24", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Each equation stands for two lines. How do the four lines lie?`, String.raw`The origin is the center of the region. Find its distance from a line with the right triangle between the line and the axes.`],
+      hints: [String.raw`Each equation stands for two lines. How do the four lines lie?`, String.raw`The origin is the center of the region. Which right triangle between a line and the axes gives its distance from that line?`],
       solution: String.raw`The first equation gives the parallel lines $x+ay=2a$ and $x+ay=-2a$ with slope $-\frac1a$. The second gives $ax-y=a$ and $ax-y=-a$ with slope $a$. The slopes have the product $-1$, so the region is a rectangle. The half-turn around the origin swaps the lines of each pair, so the origin is its center.
 
 The line $x+ay=2a$ meets the axes at $(2a,0)$ and $(0,2)$. The right triangle there has the legs $2a$ and $2$ and the hypotenuse $2\sqrt{a^2+1}$. Its altitude is the distance of the line from the origin:

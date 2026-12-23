@@ -497,7 +497,16 @@ A question that asks how many objects "guarantee" something has two parts. First
 
 ### Where this goes next
 
-The multiplication principle already counts arrangements: $6$ people in a row can be ordered in $6\cdot5\cdot4\cdot3\cdot2\cdot1$ ways. But how many committees of $2$ can be chosen from $5$ people? Multiplying gives $5\cdot4=20$, and {{ref:c-mult}} showed that this counts every committee twice. Chapter C1.2 turns this observation into the formulas for permutations and combinations, and explains exactly when dividing is correct.`
+The multiplication principle already counts arrangements: $6$ people in a row can be ordered in $6\cdot5\cdot4\cdot3\cdot2\cdot1$ ways. But how many committees of $2$ can be chosen from $5$ people? Multiplying gives $5\cdot4=20$, and {{ref:c-mult}} showed that this counts every committee twice. Chapter C1.2 turns this observation into the formulas for permutations and combinations, and explains exactly when dividing is correct.
+
+### Reference cards
+
+- [[organized-listing]] Listing every outcome once, in an order fixed before we start.
+- [[fencepost-counting]] The whole numbers from $a$ to $b$, which number $b-a+1$.
+- [[invariants-coloring]] A quantity that no move changes, which shows that a position cannot be reached.
+- [[casework-method]] Cases with no overlap that cover everything, counted one by one and added.
+- [[constructive-counting]] An outcome built step by step, with the numbers of ways multiplied.
+- [[pigeonhole]] More than $kn$ objects in $n$ boxes, and the guarantee this gives.`
   },
   items: {
     "c-open": {
@@ -616,7 +625,7 @@ The numbers $12$, $18$ and $24$ are multiples of $3$ and of $6$, so the converse
     },
     "a-67a": {
       kind: "practice", slug: "1967-ahsme-28", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`For each choice, try to build a small world that satisfies I and II but not the choice.`],
+      hints: [String.raw`Is there a small world in which I and II hold but choice (A) is false? And one for each of the other choices?`],
       solution: String.raw`Each of (A) to (D) can fail while I and II hold.
 
 - Let the only Mem be a Vee that is not an En. Then I and II hold, but (A) and (C) fail.
@@ -1319,7 +1328,7 @@ Split into two cases: $ad$ odd and $bc$ even, $4\cdot12=48$ quadruples; $ad$ eve
     },
     "ch-00c": {
       kind: "practice", slug: "2000-cayley-contest-20", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`If every difference were $3$, what would be the partner of $1$? Of $2$? Keep going.`],
+      hints: [String.raw`If every difference were $3$, what would be the partner of $1$? Of $2$?`],
       solution: String.raw`The sum is $20$ plus $2$ for each pair with difference $3$. Can all $20$ pairs have difference $3$? Then $1$, $2$ and $3$ must be paired with $4$, $5$ and $6$, because they have no number $3$ below them. Now $7$, $8$, $9$ are the smallest numbers left, and their only partners are $10$, $11$, $12$. Continuing in blocks of six, the numbers up to $36$ are used, and $37,38,39,40$ remain. Now $38$ would need $35$ or $41$, and neither is available. So at most $19$ pairs have difference $3$, and the sum is at most $19\cdot3+1=58$.
 
 This is reached: the six blocks of pairs $\{n,n+3\}$ up to $36$, then $\{37,40\}$ and $\{38,39\}$. So the greatest sum is $58$, choice (D).`
@@ -1344,7 +1353,7 @@ If $0$ and $9$ are missing, the eight digits $1,\dots,8$ can be arranged in $8\c
     },
     "ch-13s": {
       kind: "practice", slug: "2013-smt-advanced-1", answer: "273", prompt: "Enter a number.",
-      hints: [String.raw`Count each reading. Which numbers are valid in both readings?`],
+      hints: [String.raw`Which three-digit numbers are valid in both readings?`],
       solution: String.raw`__The first reading.__ The month is $a$ from $1$ to $9$, and $\underline{b}\,\underline{c}$ is a day of it, written with two digits. The number of such numbers is the number of days in January to September $2013$: $31+28+31+30+31+30+31+31+30=273$.
 
 __The second reading.__ The month is $10$, $11$ or $12$, so $a=1$, and the day $c$ is $1$ to $9$: $27$ numbers, $101$ to $109$, $111$ to $119$ and $121$ to $129$.
@@ -1353,7 +1362,7 @@ __The overlap.__ Each of these $27$ numbers is also a January date in the first 
     },
     "ch-22b17": {
       kind: "practice", slug: "2022-amc-12b-17", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Look at the row with sum $4$ and the column with sum $1$ first.`, String.raw`Is the array decided once you know which row has which sum and which column has which sum?`],
+      hints: [String.raw`What must the row with sum $4$ and the column with sum $1$ look like?`, String.raw`Is the array decided once you know which row has which sum and which column has which sum?`],
       solution: String.raw`Name the rows $R_1,\dots,R_4$ by their sums and the columns $C_1,\dots,C_4$ likewise. We show that this record decides the array.
 
 $R_4$ is all $1$s, and so is $C_4$. Then $C_1$ has its single $1$ in $R_4$, and $R_1$ has its single $1$ in $C_4$. What is left are the four cells where $R_2,R_3$ meet $C_2,C_3$. Row $R_3$ already has $1$s in $C_4$ and $0$ in $C_1$, so it needs both of its cells there: $1,1$. Row $R_2$ has its $C_4$ entry and needs one more. Column $C_2$ has $1$s in $R_4$ and $R_3$, which is already its sum $2$, so $R_2C_2=0$ and $R_2C_3=1$. Every cell is forced, and the result has the right sums.
@@ -1377,7 +1386,7 @@ For $a=8$ we would need $64\le60$. The total is $60+29+18+12+8+5+2=134$.`
     },
     "ch-21ai": {
       kind: "practice", slug: "2021-aime-i-3", answer: "50", prompt: "Enter a number.",
-      hints: [String.raw`Write $2^a-2^b$ as a power of $2$ times an odd number. Can two different pairs give the same difference?`],
+      hints: [String.raw`Which power of $2$ divides $2^a-2^b$, and what is left over? Can two different pairs give the same difference?`],
       solution: String.raw`A positive difference is $2^a-2^b$ with $a>b\ge0$. Write it as $2^b(2^k-1)$ with $k=a-b\ge1$.
 
 __The record recovers the pair.__ The factor $2^k-1$ is odd. So $b$ is the number of times the difference can be halved, and then $2^k-1$, and with it $k$, is what is left. Different pairs $(b,k)$ give different numbers, so we count pairs with $2^b(2^k-1)<1000$.
@@ -1386,7 +1395,7 @@ __The count, split by $k$.__ For $k=1,\dots,9$ the odd factor is $1,3,7,15,31,63
     },
     "ch-19ai": {
       kind: "practice", slug: "2019-aime-i-4", answer: "122", prompt: "Enter a number.",
-      hints: [String.raw`Count the ways to make exactly $j$ substitutions. How many substitutes are available for the second one?`],
+      hints: [String.raw`How many choices does the coach have at the first substitution? How many substitutes are available for the second one?`],
       solution: String.raw`Split by the number of substitutions, $0$, $1$, $2$ or $3$. Each substitution chooses a player on the field ($11$ ways, since there are always $11$ on the field) and a substitute who has not played yet.
 
 - $0$ substitutions: $1$ way.

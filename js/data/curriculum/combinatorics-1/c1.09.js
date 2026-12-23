@@ -300,7 +300,15 @@ __False independence.__ "The first number is odd with $\frac12$, the second one,
 
 ### Where this goes next
 
-In all these problems the conditions were clear, and we counted what fits. In Chapter C1.10 the conditions themselves are the problem. Somebody may be lying, or we get only a few hints about an order, and we must find out what follows from them.`
+In all these problems the conditions were clear, and we counted what fits. In Chapter C1.10 the conditions themselves are the problem. Somebody may be lying, or we get only a few hints about an order, and we must find out what follows from them.
+
+### Reference cards
+
+- [[permutations-combinations]] Words, sets and splits into named groups, chosen by what one outcome is.
+- [[complementary-counting]] The forbidden outcomes, counted in the same universe as the total.
+- [[inclusion-exclusion]] Outcomes with two faults, subtracted once and not twice.
+- [[uniform-overcount]] Dividing by $k$, correct only when every object was counted $k$ times.
+- [[symmetry-probability]] Events that have the same probability for a good reason.`
   },
   items: {
     "c-open": {
@@ -461,7 +469,7 @@ If $5$ occurs twice, the third one is $4$ or $8$: $3\cdot2=6$. Together $102$.`
     },
     "b-22": {
       kind: "practice", slug: "2022-lehigh-math-contest-15", answer: "4/15", prompt: "Enter a fraction.",
-      hints: [String.raw`Fix one person. Where can this person's partner sit?`],
+      hints: [String.raw`Where can the partner of one fixed person sit?`],
       solution: String.raw`We fix one person at seat $1$ and count the $5!=120$ ways to seat the others at the seats $2$ to $6$. The partner sits at $3$, $4$ or $5$.
 
 At seat $4$: the seats $2,3$ must get people from different couples. There are $4\cdot2=8$ ways, and the two others have $2$ ways at $5,6$. So $16$.
@@ -586,7 +594,7 @@ The sum is $\frac{14}{32}=\frac7{16}$, and $a+b=23$.`
     },
     "d-17p": {
       kind: "practice", slug: "2017-pumac-division-a-combinatorics-1", answer: "1009", prompt: "Enter a number.",
-      hints: [String.raw`Follow one single turtle. What is the probability that it is not chosen while $n$ turtles are there?`],
+      hints: [String.raw`For one single turtle, what is the probability that it is not chosen while $n$ turtles are there?`],
       solution: String.raw`We follow one turtle. If there are $n$ turtles, it is not chosen with $\frac{n-2}n$. This must happen for $n=2017,2016,\dots,3$. In the product almost everything cancels:
 $$\frac{2015}{2017}\cdot\frac{2014}{2016}\cdots\frac24\cdot\frac13=\frac{2\cdot1}{2017\cdot2016}.$$
 Two turtles cannot both stay alone, because then $2015$ turtles would have become none. So we may add the probabilities for all $2017$ turtles: $\frac2{2016}=\frac1{1008}$. The answer is $1009$.`
@@ -685,7 +693,7 @@ The answer $\frac3{51}=\frac1{17}$ belongs to another question. There we would k
     "pf-circle": {
       kind: "practice", proof: true,
       problem: String.raw`$n$ seats stand in a circle. Prove that there are $\frac nk\binom{n-k-1}{k-1}$ ways to choose $k$ seats so that no two of them are neighbors, for $k\ge2$ and $n\ge2k$. Explain why the division by $k$ is allowed.`,
-      hints: [String.raw`Mark one of the chosen seats. How many such pairs of a choice and a mark are there?`],
+      hints: [String.raw`How many pairs of a choice and one marked seat in it are there?`],
       solution: String.raw`We count pairs: a good choice of $k$ seats together with a mark at one of the chosen seats.
 
 There are $n$ seats for the mark. Its two neighbors are forbidden. The other $n-3$ seats form a row, and in this row we need $k-1$ seats without neighbors. By the count of choices without neighbors from Section C1.3.1 there are $\binom{(n-3)-(k-1)+1}{k-1}=\binom{n-k-1}{k-1}$ ways. The first and the last seat of the row are not neighbors of each other, because the three removed seats lie between them. So there are $n\binom{n-k-1}{k-1}$ pairs.
@@ -859,6 +867,7 @@ With another way of choosing we would get another answer. If somebody starts at 
     },
     "ch-13": {
       kind: "practice", slug: "2013-aime-i-6", answer: "47", prompt: "Enter a number.",
+      hints: [String.raw`What is one outcome, if only the places of the mathematics textbooks matter?`],
       solution: String.raw`An outcome is the set of the three places of the mathematics textbooks among the $12$ places in the boxes: $\binom{12}3=220$ equally likely sets. All three are in the same box in $\binom33+\binom43+\binom53=15$ cases. So $\frac{15}{220}=\frac3{44}$, and $m+n=47$.`
     },
     "ch-98": {
@@ -868,7 +877,7 @@ With another way of choosing we would get another answer. If somebody starts at 
     },
     "ch-24": {
       kind: "practice", slug: "2024-amc-12a-16", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Treat all twelve tokens as different. How many black tokens does each player need?`],
+      hints: [String.raw`If all twelve tokens are different, how many black tokens does each player need?`],
       solution: String.raw`We treat all tokens as different. Then there are $\frac{12!}{4!\,4!\,4!}=34\,650$ equally likely divisions. In a good one the three colors go to the players in $3!$ ways. The player with the red tokens gets $1$ black one, the one with the white tokens $2$, and the one with the blue token $3$: $\frac{6!}{1!\,2!\,3!}=60$ ways. So $\frac{360}{34\,650}=\frac4{385}$, and $m+n=389$, choice (C).`
     },
     "ch-24m": {
@@ -889,7 +898,7 @@ A pair is completely blue with $\frac14$, completely red with $\frac14$ and mixe
     },
     "ch-20": {
       kind: "practice", slug: "2020-girls-in-math-at-yale-individual-12", answer: "1/25", prompt: "Enter a fraction.",
-      hints: [String.raw`Look at the two numbers that are missing from each set.`],
+      hints: [String.raw`Which two numbers are missing from each set, and what does a sunflower say about them?`],
       solution: String.raw`We look at the complements $a,b,c$. Each has two elements, and all $15^3$ choices are equally likely. The condition says that $a\cup b=a\cup c=b\cup c$.
 
 If all three are equal, it is true: $15$ choices. If exactly two are equal, say $a=b\ne c$, then $a\cup b$ has two elements and $a\cup c$ has more. So that is impossible.
@@ -900,7 +909,7 @@ So $\frac{15+120}{15^3}=\frac{135}{3375}=\frac1{25}$.`
     },
     "ch-23": {
       kind: "practice", slug: "2023-hmmt-november-general-9", answer: "3/10", prompt: "Enter a fraction.",
-      hints: [String.raw`Compare a possible saddle point only with the four numbers in its row and its column. Can there be two of them?`],
+      hints: [String.raw`Which numbers must a saddle point be compared with? Can there be two saddle points?`],
       solution: String.raw`Look at one cell with its row and its column. That is five numbers, and all their orders are equally likely. The cell is a saddle point if the two others in its row are smaller and the two others in its column are larger. So it must be the third in order, with the two of the row below: $\frac{2!\cdot2!}{5!}=\frac1{30}$.
 
 Can there be two saddle points $s$ and $t$? In the same row both would have to be the largest number, so no, and in the same column it is the same. If they are in different rows and columns, let $u$ be the number in the row of $s$ and the column of $t$. Then $s>u>t$. The other corner gives $t>s$ in the same way, a contradiction.
@@ -931,14 +940,14 @@ If $x$ goes from $0$ to $\frac12$, the side of this square grows evenly from $\f
     },
     "ch-09": {
       kind: "practice", slug: "2009-arml-local-individual-5", answer: "1/6", prompt: "Enter a fraction.",
-      hints: [String.raw`Look at how much each number must grow to become an integer.`],
+      hints: [String.raw`How much must each number grow to become an integer?`],
       solution: String.raw`Let $a=\lceil x\rceil-x$, and in the same way $b$ and $c$ for $y$ and $z$. These are independent random numbers from $0$ to $1$. Then $x+y+z=(\lceil x\rceil+\lceil y\rceil+\lceil z\rceil)-(a+b+c)$. The sum of the three integers is the next integer above exactly if $a+b+c<1$.
 
 In the cube with side $1$ the points with $a+b+c<1$ form a pyramid at one corner. Its base is a right triangle with the area $\frac12$, and its height is $1$. So the probability is its volume $\frac13\cdot\frac12\cdot1=\frac16$.`
     },
     "ch-18": {
       kind: "practice", slug: "2018-hmmt-november-general-10", answer: "3/8", prompt: "Enter a fraction.",
-      hints: [String.raw`Sort by the signs. What does the equation say if two numbers are positive and one is negative?`],
+      hints: [String.raw`What does the equation say if two numbers are positive and one is negative?`],
       solution: String.raw`If all three numbers have the same sign, both sides are $2(|x|+|y|+|z|)$. This has the probability $\frac14$.
 
 Otherwise two have one sign and the third one has the other. Let the absolute values be $a$, $b$ for the two and $c$ for the third one. The equation becomes
@@ -960,7 +969,7 @@ A string with two occurrences was counted twice. We subtract the $40$ pairs of o
     },
     "ch-15": {
       kind: "practice", slug: "2015-amc-12b-22", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Number the chairs. Who moves to an even chair, and who to an odd one?`],
+      hints: [String.raw`With the chairs numbered, who moves to an even chair, and who to an odd one?`],
       solution: String.raw`Everybody moves two chairs to the left or right, or to the opposite chair. We number the chairs from $0$ to $5$. A move by two chairs stays among the even or among the odd chairs. A move to the opposite chair changes between them.
 
 {{fig:chairs}}
@@ -975,7 +984,7 @@ Together $4+1+9+6=20$, choice (D).`
     },
     "ch-16": {
       kind: "practice", slug: "2016-fermat-contest-25", answer: "A", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Divide the numbers into chains in which each number is three times the one before.`],
+      hints: [String.raw`Which numbers are linked by the factor $3$, and what chains do they form?`],
       solution: String.raw`We divide $A$ into chains $k,3k,9k,\dots$, where $k$ is not divisible by $3$. A subset is triple-free if it never contains two neighbors in a chain. So we can choose in each chain separately.
 
 In a chain with an odd number of members, the largest choice is the first, third, fifth and so on. That is the only one. In a chain with $2m$ members we can take at most $m$, one from each of the pairs $1$–$2$, $3$–$4$ and so on. As soon as we take the second one of a pair, we must take the second one in all later pairs. So there are $m+1$ choices.
@@ -989,7 +998,7 @@ So $n=2^{302}\cdot3^{33}\cdot4^4=2^{310}\cdot3^{33}$, and $N=4+9+310^2+33^2=97\,
     },
     "ch-25p": {
       kind: "practice", slug: "2025-pumac-division-a-combinatorics-6", answer: "337/675", prompt: "Enter a fraction.",
-      hints: [String.raw`Pair up the choice $(a,b)$ with $(m-a,n-b)$. For which choices is this impossible?`],
+      hints: [String.raw`What happens to $\frac am+\frac bn$ when $(a,b)$ is replaced by $(m-a,n-b)$? For which choices does this pairing fail?`],
       solution: String.raw`If $a=0$ or $b=0$, the sum is less than $1$. For the other choices we pair $(a,b)$ with $(m-a,n-b)$. The two sums add up to $2$. So one is larger than $1$ and the other one smaller, or both are $1$.
 
 The sum is $1$ if $\frac bn=1-\frac am$, so if $\frac{an}m$ is an integer. With $g=\gcd(m,n)$ this is true for the multiples of $\frac mg$, so for $g-1$ values of $a$. David wins in
@@ -1002,7 +1011,7 @@ Since $ij\le\frac{t^2}4$, the fraction $\frac{t(t-1)}{ij}$ is at least $4\left(1
     },
     "ch-25h": {
       kind: "practice", slug: "2025-hmmt-november-theme-7", answer: "7350", prompt: "Enter a number.",
-      hints: [String.raw`Two moons are full at the same time $\gcd$ of their numbers of orbits times. Write two equations for the sums.`],
+      hints: [String.raw`How many times in a month are two given moons full together? Which equations do the given counts give?`],
       solution: String.raw`In a month two moons with $I$ and $E$ orbits are full together at $\gcd(I,E)$ moments, and all three at $g=\gcd(I,E,G)$ moments. Let $S$ be the sum of the three common numbers of two moons.
 
 At least two moons are full at $S-2g=11$ moments. At least one is full at $I+E+G-S+g=54$ moments. So $S=11+2g$ and $I+E+G=65+g$. Now $g$ divides all these numbers, so it divides $11$ and $65$. So $g=1$, $S=13$ and $I+E+G=66$.

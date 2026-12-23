@@ -46,7 +46,7 @@ __Proof.__ 1. For $p\nmid a$ this is Euler's criterion, and for $p\mid a$ both s
 
 3. The sum has $h$ terms $1$, $h$ terms $-1$ and one term $0$.
 
-4. Both sides are monic of degree $h$, and both vanish at the $h$ residues, by part 1. Their difference has degree less than $h$ and at least $h$ roots modulo $p$, so by Lagrange's theorem (N2.6.3) every coefficient of the difference is $\equiv0$.
+4. Both sides are monic of degree $h$, and both vanish at the $h$ residues, by part 1. Their difference has degree less than $h$ and at least $h$ roots modulo $p$, so by Lagrange's theorem (N2.6.3) every coefficient of the difference is $\equiv0$. $\square$
 
 Part 1 is a test that needs no table of squares: $a$ is a residue exactly when $a^h\equiv1$, and a power is computed by repeated squaring.
 
@@ -75,7 +75,7 @@ where $J=\sum_u\left(\frac up\right)\left(\frac{c-u}p\right)$; the two single su
 
 __Part 2.__ $(0,0)$ is a solution. In any other, $y\not\equiv0$ (if $y\equiv0$ then $ax^2\equiv0$ and $x\equiv0$), and the ratio $x/y$ satisfies $(x/y)^2\equiv-b/a$. That has $1+\left(\frac{-ab}p\right)$ solutions, since $-b/a=-ab/a^2$, and each ratio goes with $p-1$ values of $y$.
 
-__Part 3.__ Put $x=-u$: the sum is $\sum_u\left(\frac{-u}p\right)\left(\frac{c-u}p\right)=\left(\frac{-1}p\right)J=-1$.
+__Part 3.__ Put $x=-u$: the sum is $\sum_u\left(\frac{-u}p\right)\left(\frac{c-u}p\right)=\left(\frac{-1}p\right)J=-1$. $\square$
 
 {{item:e-circle}}
 
@@ -114,7 +114,7 @@ $$y^2\equiv D\pmod{4|a|m}.$$
 As $x$ runs over the residues modulo $m$, $y$ runs exactly once over the residues modulo $2|a|m$ that are $\equiv b\pmod{2|a|}$, and $y^2$ modulo $4|a|m$ depends only on $y$ modulo $2|a|m$. So the number of solutions modulo $m$ equals the number of $y$ modulo $2|a|m$ with $y\equiv b\pmod{2|a|}$ and $y^2\equiv D\pmod{4|a|m}$.
 :::
 
-__Proof.__ $4a\left(ax^2+bx+c\right)=(2ax+b)^2-D=y^2-D$. So $m\mid ax^2+bx+c$ exactly when $4|a|m\mid y^2-D$. Replacing $x$ by $x+m$ adds $2am$ to $y$, so $y$ modulo $2|a|m$ depends only on $x$ modulo $m$; it is $\equiv b\pmod{2|a|}$; and $2ax\equiv2ax'\pmod{2|a|m}$ exactly when $x\equiv x'\pmod m$, so different $x$ give different $y$. Every residue $y\equiv b\pmod{2|a|}$ arises, since there are $m$ of them modulo $2|a|m$. Finally $(y+2am)^2=y^2+4amy+4a^2m^2\equiv y^2\pmod{4|a|m}$.
+__Proof.__ $4a\left(ax^2+bx+c\right)=(2ax+b)^2-D=y^2-D$. So $m\mid ax^2+bx+c$ exactly when $4|a|m\mid y^2-D$. Replacing $x$ by $x+m$ adds $2am$ to $y$, so $y$ modulo $2|a|m$ depends only on $x$ modulo $m$; it is $\equiv b\pmod{2|a|}$; and $2ax\equiv2ax'\pmod{2|a|m}$ exactly when $x\equiv x'\pmod m$, so different $x$ give different $y$. Every residue $y\equiv b\pmod{2|a|}$ arises, since there are $m$ of them modulo $2|a|m$. Finally $(y+2am)^2=y^2+4amy+4a^2m^2\equiv y^2\pmod{4|a|m}$. $\square$
 
 Two things are new compared with the prime case. The modulus grows from $m$ to $4|a|m$, which brings in the powers of $2$ and the primes of $a$. And the __side condition__ $y\equiv b\pmod{2|a|}$ selects some of the square roots of $D$: a root in the wrong class comes from no $x$. When $2a$ is a unit modulo $m$ the side condition is automatic modulo $m$, and the theorem is the familiar formula.
 
@@ -152,7 +152,7 @@ Let $p$ be an odd prime, $k\ge1$, and $b=p^vu$ with $p\nmid u$.
 
 __Proof.__ 1. $p^k\mid x^2$ exactly when $2v_p(x)\ge k$, that is, $p^{\lceil k/2\rceil}\mid x$; there are $p^{k-\lceil k/2\rceil}=p^{\lfloor k/2\rfloor}$ such residues.
 
-2 and 3. If $x^2\equiv b\pmod{p^k}$ and $v<k$, then $x^2$ and $b$ differ by a multiple of $p^k$, so $v_p\left(x^2\right)=v$. But $v_p\left(x^2\right)=2v_p(x)$ is even. So $v$ is even, $v=2t$, and $x=p^ty$ with $p\nmid y$. Dividing by $p^{2t}$, the congruence becomes $y^2\equiv u\pmod{p^{k-2t}}$. It has $1+\left(\frac up\right)$ solutions $y$ modulo $p^{k-2t}$. But $x$ modulo $p^k$ determines $y$ only modulo $p^{k-t}$, and each class of $y$ modulo $p^{k-2t}$ splits into $p^t$ classes modulo $p^{k-t}$, all of them solutions. So there are $\left(1+\left(\frac up\right)\right)p^t$ values of $x$.
+2 and 3. If $x^2\equiv b\pmod{p^k}$ and $v<k$, then $x^2$ and $b$ differ by a multiple of $p^k$, so $v_p\left(x^2\right)=v$. But $v_p\left(x^2\right)=2v_p(x)$ is even. So $v$ is even, $v=2t$, and $x=p^ty$ with $p\nmid y$. Dividing by $p^{2t}$, the congruence becomes $y^2\equiv u\pmod{p^{k-2t}}$. It has $1+\left(\frac up\right)$ solutions $y$ modulo $p^{k-2t}$. But $x$ modulo $p^k$ determines $y$ only modulo $p^{k-t}$, and each class of $y$ modulo $p^{k-2t}$ splits into $p^t$ classes modulo $p^{k-t}$, all of them solutions. So there are $\left(1+\left(\frac up\right)\right)p^t$ values of $x$. $\square$
 
 The $p^t$ extra roots are not duplicates of each other: they are different residues modulo $p^k$, and all of them come from one root $y$ modulo $p^{k-2t}$. A digit that the lifting rule cannot fix, because the slope is divisible by $p$, is free.
 
@@ -181,7 +181,7 @@ __Part 3.__ Since $x$ is odd and $2k-2\ge k+1$,
 $$\begin{aligned}(x+2^{k-1})^2&=x^2+2^kx+2^{2k-2}\\&\equiv x^2+2^k\pmod{2^{k+1}}.\end{aligned}$$
 Both squares are $\equiv b\pmod{2^k}$, and they differ by $2^k$ modulo $2^{k+1}$, so exactly one of them is $\equiv b\pmod{2^{k+1}}$.
 
-__Part 2.__ Modulo $8$, all four odd residues square to $1$, so $b\equiv1\pmod8$ has the four roots. By part 3 and induction, every $b\equiv1\pmod8$ has a root modulo every $2^k$. If $x_0$ is one, then $y^2\equiv x_0^2\pmod{2^k}$ means $2^k\mid(y-x_0)(y+x_0)$. Both factors are even and their sum $2y$ is $\equiv2\pmod4$, so one factor is $\equiv2\pmod4$ and the other is divisible by $2^{k-1}$. That is $y\equiv\pm x_0\pmod{2^{k-1}}$: four residues modulo $2^k$. (For $b=1$ this is the count of square roots of $1$ in N2.6.2.)
+__Part 2.__ Modulo $8$, all four odd residues square to $1$, so $b\equiv1\pmod8$ has the four roots. By part 3 and induction, every $b\equiv1\pmod8$ has a root modulo every $2^k$. If $x_0$ is one, then $y^2\equiv x_0^2\pmod{2^k}$ means $2^k\mid(y-x_0)(y+x_0)$. Both factors are even and their sum $2y$ is $\equiv2\pmod4$, so one factor is $\equiv2\pmod4$ and the other is divisible by $2^{k-1}$. That is $y\equiv\pm x_0\pmod{2^{k-1}}$: four residues modulo $2^k$. (For $b=1$ this is the count of square roots of $1$ in N2.6.2.) $\square$
 
 {{item:c-32}}
 
@@ -218,7 +218,7 @@ Let $p$ be an odd prime, $h=\frac{p-1}2$ and $p\nmid a$. If $\mu$ of the signed 
 
 __Proof.__ The absolute values of the $h$ signed residues lie in $\{1,\dots,h\}$, and they are distinct: if $ra$ and $sa$ had signed residues of equal absolute value, then $ra\equiv\pm sa$, so $r\equiv\pm s$; but $1\le r,s\le h$ gives $0<r+s<p$ and $|r-s|<p$, so $r=s$. So the absolute values are $1,\dots,h$ in some order, and multiplying the $h$ congruences gives
 $$a^h\cdot h!\equiv(-1)^\mu h!\pmod p.$$
-Cancel $h!$, which is prime to $p$, and use part 1 of {{ref:char}}.
+Cancel $h!$, which is prime to $p$, and use part 1 of {{ref:char}}. $\square$
 
 ### The supplementary laws
 
@@ -228,7 +228,7 @@ $$\left(\frac{-1}p\right)=(-1)^{\frac{p-1}2},\qquad\left(\frac2p\right)=(-1)^{\f
 So $-1$ is a residue exactly when $p\equiv1\pmod4$, and $2$ exactly when $p\equiv\pm1\pmod8$.
 :::
 
-__Proof.__ The first is Euler's criterion with $a=-1$. For the second, the multiples $2,4,\dots,2h$ are already between $0$ and $p$, and the signed residue of $2k$ is negative exactly when $2k>\frac p2$, that is, $k>\frac p4$. So $\mu=h-\lfloor p/4\rfloor$. For $p=8j+1,8j+3,8j+5,8j+7$ this is $2j$, $2j+1$, $2j+1$ and $2j+2$: even exactly when $p\equiv\pm1\pmod8$, and $(-1)^{(p^2-1)/8}$ has the same pattern.
+__Proof.__ The first is Euler's criterion with $a=-1$. For the second, the multiples $2,4,\dots,2h$ are already between $0$ and $p$, and the signed residue of $2k$ is negative exactly when $2k>\frac p2$, that is, $k>\frac p4$. So $\mu=h-\lfloor p/4\rfloor$. For $p=8j+1,8j+3,8j+5,8j+7$ this is $2j$, $2j+1$, $2j+1$ and $2j+2$: even exactly when $p\equiv\pm1\pmod8$, and $(-1)^{(p^2-1)/8}$ has the same pattern. $\square$
 
 ### Quadratic reciprocity
 
@@ -247,7 +247,7 @@ __Proof.__ 1. Write $ka=p\lfloor ka/p\rfloor+r_k$ with $0<r_k<p$, and let $L$ be
 $$\sum_{k=1}^hr_k=\sum_{j=1}^hj-\mu p+2\sum_{k\in L}r_k.$$
 Adding the equations $ka=p\lfloor ka/p\rfloor+r_k$ gives $a\sum k=pS+\sum r_k$. Modulo $2$, with $a$ and $p$ odd, this reads $\sum k\equiv S+\sum j-\mu$, so $\mu\equiv S\pmod2$, and {{ref:gauss}} finishes.
 
-2. Count the lattice points $(x,y)$ with $1\le x\le\frac{p-1}2$ and $1\le y\le\frac{q-1}2$, a rectangle of $\frac{p-1}2\cdot\frac{q-1}2$ points. None lies on the diagonal $py=qx$, since that would need $p\mid x$. Below the diagonal, the column $x$ holds the points with $y<qx/p$: there are $\lfloor qx/p\rfloor$ of them, and all lie in the rectangle because $qx/p<\frac q2$. So the points below the diagonal number $\sum_x\lfloor qx/p\rfloor$, whose parity gives $\left(\frac qp\right)$ by part 1. In the same way the points above it number $\sum_y\lfloor py/q\rfloor$, whose parity gives $\left(\frac pq\right)$. The two counts add up to the whole rectangle, as {{ref:fig:recip}} shows for $p=5$ and $q=7$, so $\left(\frac qp\right)\left(\frac pq\right)=(-1)^{\frac{p-1}2\cdot\frac{q-1}2}$.
+2. Count the lattice points $(x,y)$ with $1\le x\le\frac{p-1}2$ and $1\le y\le\frac{q-1}2$, a rectangle of $\frac{p-1}2\cdot\frac{q-1}2$ points. None lies on the diagonal $py=qx$, since that would need $p\mid x$. Below the diagonal, the column $x$ holds the points with $y<qx/p$: there are $\lfloor qx/p\rfloor$ of them, and all lie in the rectangle because $qx/p<\frac q2$. So the points below the diagonal number $\sum_x\lfloor qx/p\rfloor$, whose parity gives $\left(\frac qp\right)$ by part 1. In the same way the points above it number $\sum_y\lfloor py/q\rfloor$, whose parity gives $\left(\frac pq\right)$. The two counts add up to the whole rectangle, as {{ref:fig:recip}} shows for $p=5$ and $q=7$, so $\left(\frac qp\right)\left(\frac pq\right)=(-1)^{\frac{p-1}2\cdot\frac{q-1}2}$. $\square$
 
 {{fig:recip}}
 
@@ -318,16 +318,16 @@ For an odd prime $p$, the polynomial $m^2-m+11$ takes a value divisible by $p$ e
 
 ### Where this goes next
 
-N3.6 meets equations that no single modulus or factorization settles, some of them with infinitely many solutions, and needs integer bounds and descent to finish them. N3.7 counts the representations by $x^2-dy^2$ through units, where the residue tests of this chapter decide which norms can occur.
+Chapter N3.6 meets equations that no single modulus or factorization settles, some of them with infinitely many solutions, and needs integer bounds and descent to finish them. Chapter N3.7 counts the representations by $x^2-dy^2$ through units, where the residue tests of this chapter decide which norms can occur.
 
 ### Reference cards
 
 - [[squares-mod-small]] Squares modulo small numbers.
 - [[quadratic-reciprocity]] Legendre symbols and quadratic reciprocity.
 - [[hensel-lifting]] Lifting roots from $p$ to $p^k$.
-- [[completing-the-square]] Completing the square.
+- [[completing-the-square]] Completing the square, modulo $n$ as over the integers.
 - [[difference-of-squares]] The difference of two squares.
-- [[eulers-criterion]] Euler's criterion.`
+- [[eulers-criterion]] Deciding a quadratic residue by one power.`
   },
   items: {
     "e-open": {

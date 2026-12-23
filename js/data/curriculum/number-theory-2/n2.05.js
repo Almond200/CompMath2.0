@@ -31,7 +31,7 @@ For nonzero integers $a$ and $b$ and a prime $p$:
 3. if $v_p(a)\ne v_p(b)$, then $v_p(a+b)=\min\big(v_p(a),v_p(b)\big)$.
 :::
 
-__Proof.__ Write $a=p^\alpha m$, $b=p^\beta n$ with $p\nmid m,n$. Then $ab=p^{\alpha+\beta}mn$, and $p\nmid mn$ because $p$ is prime (Euclid's lemma), which gives (1). For (2) and (3), say $\alpha\le\beta$; then $a+b=p^\alpha\left(m+p^{\beta-\alpha}n\right)$, so $p^\alpha\mid a+b$. If $\alpha<\beta$, the bracket is $\equiv m\not\equiv0\pmod p$, so the exponent is exactly $\alpha$.
+__Proof.__ Write $a=p^\alpha m$, $b=p^\beta n$ with $p\nmid m,n$. Then $ab=p^{\alpha+\beta}mn$, and $p\nmid mn$ because $p$ is prime (Euclid's lemma), which gives (1). For (2) and (3), say $\alpha\le\beta$; then $a+b=p^\alpha\left(m+p^{\beta-\alpha}n\right)$, so $p^\alpha\mid a+b$. If $\alpha<\beta$, the bracket is $\equiv m\not\equiv0\pmod p$, so the exponent is exactly $\alpha$. $\square$
 
 When the valuations are equal the rule gives only a lower bound: $v_2(2+6)=3$, while $v_2(2+10)=2$. Then the cofactors have to be looked at, and that is where most of the work in a problem lies.
 
@@ -60,7 +60,7 @@ $$v_p(n!)=\left\lfloor\frac np\right\rfloor+\left\lfloor\frac n{p^2}\right\rfloo
 a sum with only finitely many nonzero terms.
 :::
 
-__Proof.__ By {{ref:thm-valrules}}, $v_p(n!)=\sum_{k=1}^nv_p(k)$, and $v_p(k)$ is the number of $i\ge1$ with $p^i\mid k$. So $v_p(n!)$ counts the pairs $(k,i)$ with $p^i\mid k\le n$. For fixed $i$ there are $\left\lfloor\frac n{p^i}\right\rfloor$ such $k$.
+__Proof.__ By {{ref:thm-valrules}}, $v_p(n!)=\sum_{k=1}^nv_p(k)$, and $v_p(k)$ is the number of $i\ge1$ with $p^i\mid k$. So $v_p(n!)$ counts the pairs $(k,i)$ with $p^i\mid k\le n$. For fixed $i$ there are $\left\lfloor\frac n{p^i}\right\rfloor$ such $k$. $\square$
 
 So $v_5(1000!)=200+40+8+1=249$, and $1000!$ ends in $249$ zeros since $v_2$ is larger. The same sum has a closed form in base $p$.
 
@@ -68,7 +68,7 @@ So $v_5(1000!)=200+40+8+1=249$, and $1000!$ ends in $249$ zeros since $v_2$ is l
 If $s_p(n)$ is the sum of the base-$p$ digits of $n$, then $v_p(n!)=\dfrac{n-s_p(n)}{p-1}$.
 :::
 
-__Proof.__ Write $n=\sum_jd_jp^j$. Then $\left\lfloor\frac n{p^i}\right\rfloor=\sum_{j\ge i}d_jp^{j-i}$, so digit $d_j$ contributes $d_j\left(p^{j-1}+\dots+p+1\right)=d_j\frac{p^j-1}{p-1}$ to the sum. Adding over $j$ gives $\frac{n-s_p(n)}{p-1}$.
+__Proof.__ Write $n=\sum_jd_jp^j$. Then $\left\lfloor\frac n{p^i}\right\rfloor=\sum_{j\ge i}d_jp^{j-i}$, so digit $d_j$ contributes $d_j\left(p^{j-1}+\dots+p+1\right)=d_j\frac{p^j-1}{p-1}$ to the sum. Adding over $j$ gives $\frac{n-s_p(n)}{p-1}$. $\square$
 
 For example $1000=1111101000_2$ has digit sum $6$, so $v_2(1000!)=994$. The formula shows at once that $v_p(n!)<\frac n{p-1}$.
 
@@ -111,7 +111,7 @@ Digit sums change in a known way when numbers are added. Adding $k$ and $n-k$ in
 For a prime $p$ and $0\le k\le n$, $v_p\binom nk$ is the number of carries when $k$ and $n-k$ are added in base $p$.
 :::
 
-__Proof.__ With $c$ carries, $s_p(k)+s_p(n-k)-c(p-1)=s_p(n)$, by the paragraph above. Substitute into the digit formula.
+__Proof.__ With $c$ carries, $s_p(k)+s_p(n-k)-c(p-1)=s_p(n)$, by the paragraph above. Substitute into the digit formula. $\square$
 
 For example $\binom{10}4$: in base $2$, $4=100_2$ and $6=110_2$; adding them carries once (in the $4$s place), so $v_2\binom{10}4=1$. Indeed $\binom{10}4=210$.
 
@@ -119,7 +119,7 @@ For example $\binom{10}4$: in base $2$, $4=100_2$ and $6=110_2$; adding them car
 $p\nmid\binom nk$ exactly when every base-$p$ digit of $k$ is at most the corresponding digit of $n$. So row $n$ of Pascal's triangle has $\prod_j(d_j+1)$ entries not divisible by $p$, where the $d_j$ are the base-$p$ digits of $n$. In particular, row $n$ has $2^{s_2(n)}$ odd entries.
 :::
 
-__Proof.__ There is no carry exactly when the digits of $k$ and $n-k$ add to those of $n$ position by position, that is, when each digit of $k$ is at most the digit of $n$ there. Each digit of $k$ then has $d_j+1$ choices.
+__Proof.__ There is no carry exactly when the digits of $k$ and $n-k$ add to those of $n$ position by position, that is, when each digit of $k$ is at most the digit of $n$ there. Each digit of $k$ then has $d_j+1$ choices. $\square$
 
 {{item:c-carry}}
 
@@ -148,13 +148,13 @@ __Proof.__ Let $S=a^{n-1}+a^{n-2}b+\dots+b^{n-1}$, so $a^n-b^n=(a-b)S$. Since $a
 
 In (2), write $a=b+t$ with $p\mid t$. Modulo $p^2$, $a^j\equiv b^j+jtb^{j-1}$ (the other terms of the binomial expansion contain $t^2$). So
 $$\begin{aligned}S&=\sum_{j=0}^{p-1}a^jb^{p-1-j}\\&\equiv pb^{p-1}+tb^{p-2}\left(0+1+\dots+(p-1)\right)\\&=pb^{p-1}+tb^{p-2}\cdot\frac{p(p-1)}2\pmod{p^2}.\end{aligned}$$
-Since $p$ is odd, $\frac{p-1}2$ is an integer, so the last term is a multiple of $tp$, hence of $p^2$. So $S\equiv pb^{p-1}\pmod{p^2}$, and $v_p(S)=1$.
+Since $p$ is odd, $\frac{p-1}2$ is an integer, so the last term is a multiple of $tp$, hence of $p^2$. So $S\equiv pb^{p-1}\pmod{p^2}$, and $v_p(S)=1$. $\square$
 
 :::theorem thm-lte | Lifting the exponent for odd primes | lifting the exponent
 Let $p$ be an odd prime and $a\ne b$ integers with $p\mid a-b$ and $p\nmid ab$. Then for every $n\ge1$, $v_p\left(a^n-b^n\right)=v_p(a-b)+v_p(n)$.
 :::
 
-__Proof.__ Write $n=p^km$ with $p\nmid m$. Applying {{ref:lem-ltestep}} (2) $k$ times, to $a^{p^i}$ and $b^{p^i}$ (which still satisfy the hypotheses), raises the valuation by $1$ each time: $v_p\left(a^{p^k}-b^{p^k}\right)=v_p(a-b)+k$. Then part (1), with exponent $m$, changes nothing.
+__Proof.__ Write $n=p^km$ with $p\nmid m$. Applying {{ref:lem-ltestep}} (2) $k$ times, to $a^{p^i}$ and $b^{p^i}$ (which still satisfy the hypotheses), raises the valuation by $1$ each time: $v_p\left(a^{p^k}-b^{p^k}\right)=v_p(a-b)+k$. Then part (1), with exponent $m$, changes nothing. $\square$
 
 Each hypothesis matters. Without $p\mid a-b$ it fails ($v_5\left(3^4-1\right)=v_5(80)=1$, while the formula would give $0$); without $p\nmid ab$ it fails ($v_3\left(6^3-3^3\right)=v_3(189)=3$, not $v_3(3)+v_3(3)=2$); and for $p=2$ the step (2) fails ($v_2\left(3^2-1\right)=3$, not $2$). The even prime needs its own statement.
 
@@ -165,7 +165,7 @@ $$\begin{aligned}v_2\left(a^n-b^n\right)&=v_2(a-b)+v_2(a+b)\\&\quad+v_2(n)-1.\en
 
 __Proof.__ For odd $n$, $S$ is a sum of $n$ odd terms, so it is odd. For even $n=2^km$ with $m$ odd and $k\ge1$,
 $$\begin{aligned}&a^{2^k}-b^{2^k}=(a-b)(a+b)\\&\qquad\cdot\left(a^2+b^2\right)\left(a^4+b^4\right)\cdots\left(a^{2^{k-1}}+b^{2^{k-1}}\right).\end{aligned}$$
-An odd square is $\equiv1\pmod 8$, so every factor $a^{2^j}+b^{2^j}$ with $j\ge1$ is $\equiv2\pmod4$ and contributes exactly one $2$: that is $k-1$ more. The odd exponent $m$ then changes nothing.
+An odd square is $\equiv1\pmod 8$, so every factor $a^{2^j}+b^{2^j}$ with $j\ge1$ is $\equiv2\pmod4$ and contributes exactly one $2$: that is $k-1$ more. The odd exponent $m$ then changes nothing. $\square$
 
 {{item:ex-amc16}}
 
@@ -215,7 +215,7 @@ The valuations of the summands decide $v_p(a+b)$ only when they differ ({{ref:th
 For a prime $p$ and $0<k<p$, $p\mid\binom pk$. Consequently $(1+x)^p\equiv1+x^p$, and by induction $(1+x)^{p^i}\equiv1+x^{p^i}$, coefficient by coefficient modulo $p$.
 :::
 
-__Proof.__ $\binom pk=\frac{p!}{k!(p-k)!}$; the numerator has the factor $p$, and the denominator is a product of numbers below $p$. (By {{ref:thm-kummer}}: adding $k$ and $p-k$ in base $p$ carries once.) If $(1+x)^{p^i}\equiv1+x^{p^i}$, raising to the $p$th power and applying the first part with $x^{p^i}$ in place of $x$ gives the next case.
+__Proof.__ $\binom pk=\frac{p!}{k!(p-k)!}$; the numerator has the factor $p$, and the denominator is a product of numbers below $p$. (By {{ref:thm-kummer}}: adding $k$ and $p-k$ in base $p$ carries once.) If $(1+x)^{p^i}\equiv1+x^{p^i}$, raising to the $p$th power and applying the first part with $x^{p^i}$ in place of $x$ gives the next case. $\square$
 
 Kummer decides whether $p$ divides $\binom nk$. The next theorem gives the remainder.
 
@@ -225,7 +225,7 @@ $$\binom nk\equiv\prod_j\binom{n_j}{k_j}\pmod p,$$
 where $\binom{n_j}{k_j}=0$ if $k_j>n_j$.
 :::
 
-__Proof.__ By {{ref:thm-frosh}}, $(1+x)^n=\prod_j\left((1+x)^{p^j}\right)^{n_j}\equiv\prod_j\left(1+x^{p^j}\right)^{n_j}$. On the right, expanding each factor picks a term $\binom{n_j}{k_j}x^{k_jp^j}$ with $0\le k_j\le n_j<p$, and the product has exponent $\sum_jk_jp^j$. By uniqueness of base-$p$ digits, exactly one choice of the $k_j$ gives the exponent $k$. Comparing coefficients of $x^k$ gives the theorem.
+__Proof.__ By {{ref:thm-frosh}}, $(1+x)^n=\prod_j\left((1+x)^{p^j}\right)^{n_j}\equiv\prod_j\left(1+x^{p^j}\right)^{n_j}$. On the right, expanding each factor picks a term $\binom{n_j}{k_j}x^{k_jp^j}$ with $0\le k_j\le n_j<p$, and the product has exponent $\sum_jk_jp^j$. By uniqueness of base-$p$ digits, exactly one choice of the $k_j$ gives the exponent $k$. Comparing coefficients of $x^k$ gives the theorem. $\square$
 
 So $\binom{68}{12}\bmod5$: $68=233_5$ and $12=22_5$, giving $\binom20\binom32\binom32=9\equiv4$. The zero case is {{ref:cor-nocarry}} again; for odd entries ($p=2$) every factor is $0$ or $1$, which draws Pascal's triangle modulo $2$ ({{ref:fig:pascal2}}).
 
@@ -265,7 +265,12 @@ N2.6 turns from exponents to residues of squares. Lucas's theorem returns in C3.
 
 ### Reference cards
 
-Short reference versions: [[p-adic-valuation]], [[legendres-formula]], [[trailing-zeros]], [[kummers-theorem]], [[lte]] and [[lucas-theorem]].`
+- [[p-adic-valuation]] The exponent of a prime in a number, over products and sums.
+- [[legendres-formula]] The exponent of $p$ in $n!$.
+- [[trailing-zeros]] The number of zeros at the end of $n!$.
+- [[kummers-theorem]] The exponent of $p$ in $\binom nk$, as a count of carries in base $p$.
+- [[lte]] The exponent of $p$ in $a^n-b^n$.
+- [[lucas-theorem]] $\binom nk$ modulo $p$, from the base-$p$ digits.`
   },
   items: {
     "open-5": {

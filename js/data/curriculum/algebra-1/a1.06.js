@@ -637,7 +637,17 @@ The number changes only at special heights: at the highest and lowest points of 
 
 ### Where this goes next
 
-A forbidden input appeared here only on the side. In the next chapter it moves to the center. A fraction with $x$ in its denominator has places where it is not defined, and simplifying can hide them. We learn to calculate with such fractions, to solve equations with them, and to see on the graph what happens near a forbidden input.`
+A forbidden input appeared here only on the side. In Chapter A1.7 it moves to the center. A fraction with $x$ in its denominator has places where it is not defined, and simplifying can hide them. We learn to calculate with such fractions, to solve equations with them, and to see on the graph what happens near a forbidden input.
+
+### Reference cards
+
+- [[defined-operation]] A new symbol for a function with two inputs.
+- [[line-forms]] The equations of a line through given points or with a given slope.
+- [[vertex-form]] The vertex and the axis of a parabola.
+- [[quadratic-forms]] The standard, vertex and factored forms of a quadratic, and what each shows.
+- [[reading-graphs]] Reading values, scales and changes from a graph or a table.
+- [[piecewise-graph-counting]] Counting solutions as common points of two graphs.
+- [[periodic-sequences]] A rule applied many times that comes back to an earlier value.`
   },
   items: {
     "c-open": {
@@ -824,7 +834,7 @@ Choice (B). Test it with $x=3$: the formula for $f(3x)$ with $x=1$ gives $\frac3
     },
     "p-18f": {
       kind: "practice", slug: "2018-columbus-state-tournament-26", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Take $n=1$. What does the relation say about neighbors?`],
+      hints: [String.raw`Which choice of $n$ connects neighboring values?`],
       solution: String.raw`With $n=1$: $f(m+1)=f(m)+1+m$. So $f(2)=1+2$, $f(3)=1+2+3$, and in general
 $$\begin{aligned}f(200)&=1+2+\cdots+200\\&=\frac{200\cdot201}2=20100.\end{aligned}$$
 Choice (C). The function $f(m)=\frac{m(m+1)}2$ really fulfills the relation for all $m$ and $n$. Expand to see it.`
@@ -839,7 +849,7 @@ Choice (C). The function $f(m)=\frac{m(m+1)}2$ really fulfills the relation for 
     },
     "p-18s": {
       kind: "practice", slug: "2018-bmmt-individual-14", answer: "6", prompt: "Enter a number.",
-      hints: [String.raw`Can you write $a\#b-2$ as a product?`],
+      hints: [String.raw`Which familiar product hides in $ab-2a-2b+6$?`],
       solution: String.raw`$ab-2a-2b+4=(a-2)(b-2)$. So $a\#b=(a-2)(b-2)+2$. Subtract $2$ from both inputs and from the output, and the operation is only a multiplication. For $x-2=t$ we get
 $$t\cdot(7-2)\cdot t=82-2,\qquad 5t^2=80.$$
 So $t=\pm4$. For a positive $x$ take $t=4$ and $x=6$. The other value is $x=-2$.`
@@ -1600,7 +1610,7 @@ It was enough to measure all rates from one fixed point.`
     },
     "r-17m": {
       kind: "practice", slug: "2017-columbus-state-tournament-29", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`The point must not depend on $m$. Sort the right side by powers of $m$.`],
+      hints: [String.raw`The point must not depend on $m$. Which parts of the right side contain $m$, and which do not?`],
       solution: String.raw`Sort by powers of $m$:
 $$y=m^2(x^2+x)-2m(x+1)+2x^2+x+2.$$
 For $x=-1$ both terms with $m$ disappear. Then $y=2-1+2=3$. So the common point is $(-1,3)$ and $(a+b)^2=4$, choice (E).`
@@ -1660,7 +1670,7 @@ The two quadratics themselves are never needed.`
     },
     "ch-24q": {
       kind: "practice", slug: "2024-smt-algebra-3", answer: "378", prompt: "Enter a number.",
-      hints: [String.raw`What is the average of the inputs $-10,-8,\ldots,16$?`, String.raw`Write $q(x)$ with $(x-3)^3$.`],
+      hints: [String.raw`What is the average of the inputs $-10,-8,\ldots,16$?`, String.raw`How does $q(x)$ look when it is written in powers of $x-3$?`],
       solution: String.raw`The inputs are symmetric to $3$: $-10$ and $16$, $-8$ and $14$, and so on. There are $14$ of them, so $7$ pairs. Now look at $q$ around $x=3$. Since $(x-3)^3=x^3-9x^2+27x-27$,
 $$q(x)=(x-3)^3-9(x-3)+27.$$
 Let $t=x-3$. In $q(3+t)+q(3-t)$ the odd powers of $t$ cancel, and $54$ remains. The sum of the $7$ pairs is $7\cdot54=378$.
@@ -1669,12 +1679,12 @@ In the language of A1.6.3: the graph is an odd function, moved $3$ to the right 
     },
     "ch-25r": {
       kind: "practice", slug: "2025-bmt-algebra-4", answer: "-27/2", prompt: "Enter a fraction.",
-      hints: [String.raw`Find the distinct zeros of $f$ first. Where does each movement send them?`],
+      hints: [String.raw`What are the distinct zeros of $f$, and where does each movement send them?`],
       solution: String.raw`$2x^2+7x+3=(2x+1)(x+3)$ and $x^2-2x-15=(x-5)(x+3)$. The distinct zeros of $f$ are $-3$, $-\frac12$ and $5$. A zero is a point on the $x$-axis. The translation sends them to $1$, $\frac72$ and $9$. The half turn about the origin keeps points of the $x$-axis on the axis and changes the signs: $-1$, $-\frac72$, $-9$. The sum is $-\frac{27}2$.`
     },
     "ch-24v": {
       kind: "practice", slug: "2024-mbmt-lower-algebra-8", answer: "242", prompt: "Enter a number.",
-      hints: [String.raw`Complete the square in $g$. Which $b$ are possible?`, String.raw`Can $2b$ be negative?`],
+      hints: [String.raw`What is the height of the vertex of $g$ in terms of $b$? Which $b$ are possible?`, String.raw`Can $2b$ be negative?`],
       solution: String.raw`In $g$ the vertex has the height $-6-\frac{64}{4b}=-6-\frac{16}b$. Set it equal to $-b$: $b^2-6b-16=(b-8)(b+2)=0$. So $b=8$ or $b=-2$.
 
 The zeros of $f$ are $2a$ and $-3$. Half of their distance is $\left|\frac{2a+3}2\right|$. The greatest value of $f$ is taken in the middle, where both factors are equal. It is
@@ -1683,7 +1693,7 @@ A square is not negative, so $b=8$ and $\frac{2a+3}2=\pm4$. This gives $a=\frac5
     },
     "ch-22c": {
       kind: "practice", slug: "2022-girls-in-math-at-yale-individual-3", answer: "21", prompt: "Enter a number.",
-      hints: [String.raw`Follow small numbers one after another. When may you stop?`, String.raw`Which number starts a circle that avoids $1$?`],
+      hints: [String.raw`Where do the small numbers go, one after another, and when may you stop following one?`, String.raw`Which number starts a circle that avoids $1$?`],
       solution: String.raw`Follow the small inputs, and stop when a known number appears.
 
 - $1\to2\to1$, so $1$ and $2$ contain $1$.
@@ -1696,7 +1706,7 @@ The three smallest numbers are $5$, $7$ and $9$, with the sum $21$.`
     },
     "ch-69l": {
       kind: "practice", slug: "1969-ahsme-35", answer: "B", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Find $L(m)$ with a minus sign and a root.`, String.raw`The numerator is a difference of two roots. What did we do with such differences in A1.4?`],
+      hints: [String.raw`What is $L(m)$, and why does it carry a minus sign?`, String.raw`The numerator is a difference of two roots. What makes such a difference easy to estimate?`],
       solution: String.raw`From $x^2-6=m$ the left solution is $L(m)=-\sqrt{6+m}$. Also $L(-m)=-\sqrt{6-m}$. So
 $$r=\frac{\sqrt{6+m}-\sqrt{6-m}}m.$$
 For $m$ close to $0$ the numerator is close to $0$ too, and we cannot see anything. Multiply the numerator and the denominator by the sum of the roots. The numerator becomes $(6+m)-(6-m)=2m$, and
@@ -1720,7 +1730,7 @@ Without the inequalities we would get three whole lines through $(1,7)$. The wor
     },
     "ch-09h": {
       kind: "practice", slug: "2009-columbus-state-tournament-47", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`One point is on all the lines, whatever $k$ is. Which one?`, String.raw`Turn the line around this point. Which two positions are special?`],
+      hints: [String.raw`One point is on all the lines, whatever $k$ is. Which one?`, String.raw`As the line turns around this point, which two positions are special?`],
       solution: String.raw`Write the line as $y-4=k(x-2)$. It always passes through $(2,4)$, and $k$ is its slope. The other graph is the upper half of the circle with the center $(0,1)$ and the radius $2$. It ends at $(-2,1)$ and $(2,1)$.
 
 {{fig:semi}}

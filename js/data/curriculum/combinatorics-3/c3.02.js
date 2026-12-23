@@ -42,7 +42,7 @@ __Proof.__ 1. By the count of pairs above, $S_j=\sum_x\binom{v(x)}j$; group the 
 
 2. Part 3 is an identity between polynomials. Expanding each $(z-1)^j$ by the binomial theorem, the coefficient of $z^k$ on the right is $\sum_jS_j(-1)^{j-k}\binom jk$, and on the left it is $e_k$.
 
-4. Add part 2 over $k,k+1,\dots$ and use $\sum_{i=k}^{j}(-1)^{j-i}\binom ji=(-1)^{j-k}\binom{j-1}{k-1}$, which follows by induction on $j$ from Pascal's rule.
+4. Add part 2 over $k,k+1,\dots$ and use $\sum_{i=k}^{j}(-1)^{j-i}\binom ji=(-1)^{j-k}\binom{j-1}{k-1}$, which follows by induction on $j$ from Pascal's rule. $\square$
 
 Setting $z=0$ in part 3 gives the familiar $e_0=S_0-S_1+S_2-\cdots$, and $z=1$ gives $\sum_ke_k=S_0$. Differentiating would also give $\sum_kke_k=S_1$, but that is just part 1 with $j=1$: each $x$ is counted once for each event it satisfies. These two checks, the total and the first moment, should be made every time a distribution is recovered.
 
@@ -83,7 +83,7 @@ __Proof.__ 1. {{ref:marked}} with $A_b$ the distributions in which box $b$ is em
 
 3. {{ref:marked}}, part 2, with the events "box $b$ is a singleton".
 
-4. If $n-1$ balls lie alone in their boxes, the last ball lies in a box that holds no other ball, so that box is a singleton too.
+4. If $n-1$ balls lie alone in their boxes, the last ball lies in a box that holds no other ball, so that box is a singleton too. $\square$
 
 Part 4 is a check on part 3: the alternating sum for $m=n-1$ must come out to $0$, even though no term is $0$ on its own.
 
@@ -114,7 +114,7 @@ $$\sum_{i\ge a}\sum_{j\ge b}(-1)^{i-a+j-b}\binom ia\binom jbM(i,j).$$
 
 __Proof.__ 1. Choose $I$ in $\binom ni$ ways. Choose $j$ disjoint pairs from the other $n-i$ elements: an ordered list of $2j$ of them in $\frac{(n-i)!}{(n-i-2j)!}$ ways, divided by $2^j$ for the order inside each pair and by $j!$ for the order of the pairs. The remaining $n-i-2j$ elements are permuted freely. The product is $\frac{n!}{i!\,j!\,2^j}$.
 
-2. For a permutation with $v$ fixed points and $w$ two-cycles, the triples with $|I|=i$ and $|J|=j$ number $\binom vi\binom wj$. Apply part 2 of {{ref:marked}} first in $j$ (for each fixed $i$) and then in $i$.
+2. For a permutation with $v$ fixed points and $w$ two-cycles, the triples with $|I|=i$ and $|J|=j$ number $\binom vi\binom wj$. Apply part 2 of {{ref:marked}} first in $j$ (for each fixed $i$) and then in $i$. $\square$
 
 The factor $j!\,2^j$ is the internal exchange inside each pair and the order of the pairs, the same factor as in a perfect matching (C3.1.7). When only fixed points are restricted, mark fixed points alone ($j=0$ throughout): then one inversion is enough.
 
@@ -150,7 +150,7 @@ __Proof.__ 1. A placement of $k$ rooks either avoids $c$ (a placement on $B-c$) 
 
 2. A placement on $B$ is a placement on $B_1$ together with one on $B_2$, and any two such combine, since they share no row or column.
 
-3. Mark $k$ of the cells of $B$ that a permutation uses: a placement of $k$ non-attacking rooks on $B$ ($r_k(B)$ ways) completed to a permutation in $(n-k)!$ ways. So the marked count is $S_k=r_k(B)(n-k)!$, and part 2 of {{ref:marked}} gives the exact counts.
+3. Mark $k$ of the cells of $B$ that a permutation uses: a placement of $k$ non-attacking rooks on $B$ ($r_k(B)$ ways) completed to a permutation in $(n-k)!$ ways. So the marked count is $S_k=r_k(B)(n-k)!$, and part 2 of {{ref:marked}} gives the exact counts. $\square$
 
 Derangements are the board of the $n$ diagonal cells, with $r_k=\binom nk$; part 3 then gives the formula of C2.2.6.
 
@@ -187,7 +187,7 @@ $$S_j=\sum_{\pi}N_j(\pi)\,a(\pi),$$
 where $N_j(\pi)$ is the number of $j$-element sets $J$ with pattern $\pi$.
 :::
 
-__Proof.__ Group the terms of $S_j$ by pattern.
+__Proof.__ Group the terms of $S_j$ by pattern. $\square$
 
 The pattern is chosen so that the intersection is easy: the number of runs of adjacent events, whether two squares share an edge or a corner, how many rows and columns are chosen. Compared with counting by the first violation (C3.1.3), marking is better when the first broken condition does not leave the rest of the object free, as in {{ref:e-aime20}}.
 
@@ -217,14 +217,28 @@ The pattern is chosen so that the intersection is easy: the number of runs of ad
 - __Boards.__ Rook numbers satisfy a deletion recursion and multiply over independent boards; the marked count of hits is $r_k(B)(n-k)!$.
 - __Patterns.__ When intersections of the same size differ, the marked counts are summed by pattern.
 
-Ask first what is easy to count with marks, and then invert. Chapter C3.3 counts by bijections and double counting, and Chapter C3.6 extracts distributions like these as coefficients of a polynomial. Chapter C3.10 uses the moments without reconstructing the distribution.
+Ask first what is easy to count with marks, and then invert.
+
+### Signals to look for
+
+- Exactly $k$ of several conditions hold: compute the marked counts $S_j$, then invert with alternating signs.
+- Boxes that receive exactly one ball: mark the singleton boxes and give them distinct balls.
+- Permutations restricted in their fixed points and two-cycles together: mark both kinds and invert in each.
+- Permutations that avoid the forbidden cells of a board: rook numbers, deleting a cell or splitting the board into independent pieces.
+- Intersections of the same size that are not all alike: sort the sets of events by their overlap pattern before adding.
+- Only a mean or a variance of the number of fixed points: the marked counts give the moments without the distribution.
+
+### Where this goes next
+
+Chapter C3.3 counts by bijections and double counting, and Chapter C3.6 extracts distributions like these as coefficients of a polynomial. Chapter C3.10 uses the moments without reconstructing the distribution.
 
 ### Reference cards
 
 - [[inclusion-exclusion]] The alternating sum over intersections.
 - [[derangements]] Permutations with no fixed point.
 - [[counting-functions]] Counting maps between finite sets.
-- [[complementary-counting]] Counting the failures instead.`
+- [[complementary-counting]] Counting the failures instead.
+- [[surjections]] Maps that hit every box.`
   },
   items: {
     "e-open": {
@@ -455,7 +469,7 @@ By part 3 the count is $24-42+30-10+2=\boxed4$. The rook numbers agree with thos
       kind: "practice",
       slug: "2020-hmmt-february-combinatorics-4",
       answer: "20736",
-      hints: [String.raw`Sort the rows and columns by parity. How many of the eight squares can lie in an odd row and an odd column?`],
+      hints: [String.raw`Which rows and columns are odd, and how many of the eight squares can lie in an odd row and an odd column?`],
       solution: String.raw`__Parities.__ Color so that a square is black when its row and column have different parities ({{ref:fig:checker}}; swapping the colors changes nothing below). The eight chosen squares form a permutation. Let $x$ be the number in odd rows and odd columns. The four odd rows then have $4-x$ squares in even columns, and the four odd columns have $4-x$ squares in even rows, so there are $2(4-x)$ black squares. Four black squares means $x=2$.
 
 __Counting.__ Choose the two odd rows and two odd columns of the white squares there and match them: $\binom42^2\cdot2=72$. The other two odd rows go to two of the four even columns: $\binom42\cdot2=12$. The two unused odd columns take two of the even rows: $\binom42\cdot2=12$. The last two even rows and even columns match in $2$ ways. The count is $72\cdot12\cdot12\cdot2=\boxed{20736}$.`

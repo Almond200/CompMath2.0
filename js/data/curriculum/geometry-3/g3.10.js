@@ -55,7 +55,7 @@ $$\begin{aligned}&\sum_i\alpha_i\,PA_i^2=\sum_i\alpha_i|A_i|^2-2P\cdot v,\\&v=\s
 If the weights total $0$, then $\sum\alpha_i\,PA_i^2$ is a linear function of $P$: constant along each line perpendicular to $v=\sum\alpha_iA_i$, and constant everywhere when $v=0$. On a segment it is least at an endpoint, and on a convex polygon it is least at a vertex.
 :::
 
-A linear function changes at a constant rate along a segment, so it is least at one end unless it is constant there. A convex polygon is the set of convex combinations of its vertices, and a linear function of a convex combination is the same combination of its values, so its value somewhere is never below its least value at a vertex. The vector $v$ does not depend on the origin when $w=0$, since moving the origin by $t$ changes $v$ by $-wt$.
+__Proof.__ A linear function changes at a constant rate along a segment, so it is least at one end unless it is constant there. A convex polygon is the set of convex combinations of its vertices, and a linear function of a convex combination is the same combination of its values, so its value somewhere is never below its least value at a vertex. The vector $v$ does not depend on the origin when $w=0$, since moving the origin by $t$ changes $v$ by $-wt$. $\square$
 
 {{item:c-zero}}
 
@@ -113,9 +113,9 @@ If $P=A_k$, the vector $u_k$ is not defined, but the same argument gives a weake
 With the same points and positive weights, let $v=\sum_{i\ne k}w_i\,u_i$, where $u_i$ is the unit vector from $A_k$ toward $A_i$, and suppose no other $A_i$ equals $A_k$. If $|v|\le w_k$, then $A_k$ minimizes $\sum_iw_i\,XA_i$.
 :::
 
-For $i\ne k$ the projection inequality gives $w_iXA_i\ge w_iA_kA_i+w_i(A_k-X)\cdot u_i$, as before. For the $k$th term, $w_kXA_k=w_k|X-A_k|$. Adding,
+__Proof.__ For $i\ne k$ the projection inequality gives $w_iXA_i\ge w_iA_kA_i+w_i(A_k-X)\cdot u_i$, as before. For the $k$th term, $w_kXA_k=w_k|X-A_k|$. Adding,
 $$\begin{aligned}\sum_iw_i\,XA_i\ge{}&\sum_iw_i\,A_kA_i\\&+(A_k-X)\cdot v+w_k|X-A_k|.\end{aligned}$$
-By the Cauchy–Schwarz inequality, $(A_k-X)\cdot v\ge-|v|\,|X-A_k|$, so the last two terms add to at least $(w_k-|v|)|X-A_k|\ge0$. The hypothesis $|v|\le w_k$ is used exactly there ({{ref:fig:site}}).
+By the Cauchy–Schwarz inequality, $(A_k-X)\cdot v\ge-|v|\,|X-A_k|$, so the last two terms add to at least $(w_k-|v|)|X-A_k|\ge0$. The hypothesis $|v|\le w_k$ is used exactly there ({{ref:fig:site}}). $\square$
 
 {{fig:site}}
 
@@ -222,7 +222,7 @@ Let a disk with center $O$ and radius $r$ contain a finite set $S$. The points o
 Let a disk with center $O$ and radius $r>0$ contain a finite set $S$, and let $T$ be its set of contacts. The disk is the smallest disk containing $S$ if and only if $O$ lies in the convex hull of $T$.
 :::
 
-__If $O$ is in the hull.__ Write $O=\sum_t\lambda_tT_t$ with $\lambda_t\ge0$ and $\sum\lambda_t=1$. For any point $P$, {{ref:center}} with these weights and center $O$ gives
+__Proof.__ __If $O$ is in the hull.__ Write $O=\sum_t\lambda_tT_t$ with $\lambda_t\ge0$ and $\sum\lambda_t=1$. For any point $P$, {{ref:center}} with these weights and center $O$ gives
 $$\sum_t\lambda_t\,PT_t^2=\sum_t\lambda_t\,OT_t^2+PO^2=r^2+PO^2.$$
 An average of the numbers $PT_t^2$ is at most the largest of them, so some contact is at distance at least $\sqrt{r^2+PO^2}\ge r$ from $P$. Every disk containing $S$ therefore has radius at least $r$. The weights must be nonnegative for the average argument, which is where the hull is used.
 
@@ -234,7 +234,7 @@ Let $d=ON>0$ and let $e$ be the unit vector from $O$ toward $N$. For a contact $
 $$(T_t-O)\cdot e=(T_t-N)\cdot e+(N-O)\cdot e\ge0+d.$$
 Move the center to $O'=O+\delta e$. Then
 $$\begin{aligned}O'T_t^2&=r^2-2\delta(T_t-O)\cdot e+\delta^2\\&\le r^2-2\delta d+\delta^2<r^2\end{aligned}$$
-when $0<\delta<2d$. The other points of $S$ were strictly inside, so for $\delta$ smaller than their least room to spare, they stay strictly inside by the triangle inequality. All of $S$ is then strictly inside a disk of radius $r$ centered at $O'$, and a slightly smaller disk with the same center still contains $S$. So the original disk was not the smallest ({{ref:fig:contacts}}).
+when $0<\delta<2d$. The other points of $S$ were strictly inside, so for $\delta$ smaller than their least room to spare, they stay strictly inside by the triangle inequality. All of $S$ is then strictly inside a disk of radius $r$ centered at $O'$, and a slightly smaller disk with the same center still contains $S$. So the original disk was not the smallest ({{ref:fig:contacts}}). $\square$
 
 {{fig:contacts}}
 
@@ -250,7 +250,9 @@ The smallest disk containing a finite set $S$ with at least two points is one of
 Conversely, such a disk is the smallest exactly when it contains $S$.
 :::
 
-With two contacts in the hull, the center is on the segment between them and equidistant from both, so it is the midpoint. With three, the center is inside or on the contact triangle, and the circumcenter is inside or on a triangle exactly when no angle is obtuse (G2.8.1). The converse is the first half of {{ref:contacts}}. So the procedure is: guess the contacts, check that the center is in their hull, and check that every other point is inside.
+__Proof.__ With two contacts in the hull, the center is on the segment between them and equidistant from both, so it is the midpoint. With three, the center is inside or on the contact triangle, and the circumcenter is inside or on a triangle exactly when no angle is obtuse (G2.8.1). The converse is the first half of {{ref:contacts}}. $\square$
+
+So the procedure is: guess the contacts, check that the center is in their hull, and check that every other point is inside.
 
 An obtuse triangle is never its own answer: its circumcenter is outside it, and the disk on the longest side contains the third vertex because the angle there is obtuse. An acute triangle's smallest disk is its circumcircle. That is what went wrong with the first guess in {{ref:c-open}}.
 
@@ -291,7 +293,9 @@ $$r\le\frac{\sum_i\lambda_ic_i}{\sum_i\lambda_i}.$$
 Equality holds for a disk exactly when its center satisfies $n_i\cdot X+r=c_i$ for every $i$ with $\lambda_i>0$.
 :::
 
-Multiply the shifted inequality for side $i$ by $\lambda_i\ge0$ and add. The terms in $X$ add to $\bigl(\sum\lambda_in_i\bigr)\cdot X=0$, leaving $r\sum\lambda_i\le\sum\lambda_ic_i$. Equality needs every weighted inequality to be tight. To use the theorem, find weights on the sides the best disk should touch, and then exhibit a center that touches them and satisfies the others, the unused sides, with room to spare or exactly.
+__Proof.__ Multiply the shifted inequality for side $i$ by $\lambda_i\ge0$ and add. The terms in $X$ add to $\bigl(\sum\lambda_in_i\bigr)\cdot X=0$, leaving $r\sum\lambda_i\le\sum\lambda_ic_i$. Equality needs every weighted inequality to be tight. $\square$
+
+To use the theorem, find weights on the sides the best disk should touch, and then exhibit a center that touches them and satisfies the others, the unused sides, with room to spare or exactly.
 
 For a polygon with side lengths $\ell_i$, the weights $\lambda_i=\ell_i$ always work. The vector $\ell_in_i$ is the edge vector of side $i$ turned through $90^\circ$, and the edge vectors of a closed polygon add to $0$ (G3.5.6). With the origin inside $K$, $c_i$ is the distance from the origin to side $i$, so $\sum\ell_ic_i$ is twice the area. The bound is
 $$r\le\frac{2\cdot\text{area}}{\text{perimeter}},$$
@@ -330,7 +334,7 @@ the length of the shadow of $F$ on a line parallel to $u$. For a polygon the max
 Let $u$ and $u^\perp$ be perpendicular unit vectors. A figure $F$ can be translated into a rectangle of side $a$ parallel to $u$ and side $b$ parallel to $u^\perp$ if and only if $w_F(u)\le a$ and $w_F(u^\perp)\le b$.
 :::
 
-In coordinates along $u$ and $u^\perp$, the rectangle is a product of two intervals of lengths $a$ and $b$, and a translation shifts the two coordinates independently. So the shadow of $F$ on each axis can be moved into its interval separately, and that is possible exactly when each shadow is short enough. The two spans are attained at the same time because they are controlled by different coordinates ({{ref:fig:width}}).
+__Proof.__ In coordinates along $u$ and $u^\perp$, the rectangle is a product of two intervals of lengths $a$ and $b$, and a translation shifts the two coordinates independently. So the shadow of $F$ on each axis can be moved into its interval separately, and that is possible exactly when each shadow is short enough. The two spans are attained at the same time because they are controlled by different coordinates ({{ref:fig:width}}). $\square$
 
 For a container that is not a rectangle, the same idea works when both figures have a center of symmetry. A convex polygon with opposite sides parallel and a center of symmetry $O$ is an intersection of strips $|n_i\cdot(X-O)|\le h_i$.
 
@@ -338,7 +342,7 @@ For a container that is not a rectangle, the same idea works when both figures h
 Let $K$ be the intersection of strips $|n_i\cdot(X-O)|\le h_i$, and let $F$ be a figure with a center of symmetry. Then $F$ can be translated into $K$ if and only if $w_F(n_i)\le2h_i$ for every $i$.
 :::
 
-If $F$ fits, its shadow on each $n_i$ fits inside the shadow of $K$, of length $2h_i$. Conversely, move the center of $F$ to $O$. By symmetry the shadow of $F$ on $n_i$ is centered at the shadow of $O$, so it reaches only $\tfrac12w_F(n_i)\le h_i$ on each side, and $F$ lies in every strip.
+__Proof.__ If $F$ fits, its shadow on each $n_i$ fits inside the shadow of $K$, of length $2h_i$. Conversely, move the center of $F$ to $O$. By symmetry the shadow of $F$ on $n_i$ is centered at the shadow of $O$, so it reaches only $\tfrac12w_F(n_i)\le h_i$ on each side, and $F$ lies in every strip. $\square$
 
 ### Rotating the container
 
@@ -373,7 +377,9 @@ Fix $Y$ and $Z$, and let $X$ be a convex combination of points $V_1,\dots,V_m$. 
 $$|[XYZ]|\le\max_k|[V_kYZ]|.$$
 :::
 
-A convex combination of numbers lies between the least and the greatest of them, so its absolute value is at most the largest absolute value. On a segment this says that the area is largest at an endpoint unless it is constant along the segment, which happens when the segment is parallel to $YZ$ ({{ref:fig:affine}}).
+__Proof.__ A convex combination of numbers lies between the least and the greatest of them, so its absolute value is at most the largest absolute value. $\square$
+
+On a segment this says that the area is largest at an endpoint unless it is constant along the segment, which happens when the segment is parallel to $YZ$ ({{ref:fig:affine}}).
 
 {{fig:affine}}
 
@@ -385,7 +391,9 @@ A convex combination of numbers lies between the least and the greatest of them,
 Among the triangles whose vertices lie in a convex polygon $K$, a largest one has all three vertices at vertices of $K$.
 :::
 
-Every point of $K$ is a convex combination of the vertices of $K$: split $K$ into triangles from one vertex, and use the nonnegative barycentric weights of the triangle containing the point (G3.7.2). Start with any triangle $XYZ$ in $K$. By {{ref:affine}}, $X$ can be replaced by a vertex of $K$ without decreasing $|[XYZ]|$; then $Y$, with the new $X$ fixed; then $Z$. The area never decreases, so the best of the finitely many triangles on vertices of $K$ is at least as large as every triangle in $K$, and it is the largest. When two vertices tie, or the area is constant along a side of $K$, either choice works, and the largest triangle need not be unique.
+__Proof.__ Every point of $K$ is a convex combination of the vertices of $K$: split $K$ into triangles from one vertex, and use the nonnegative barycentric weights of the triangle containing the point (G3.7.2). Start with any triangle $XYZ$ in $K$. By {{ref:affine}}, $X$ can be replaced by a vertex of $K$ without decreasing $|[XYZ]|$; then $Y$, with the new $X$ fixed; then $Z$. The area never decreases, so the best of the finitely many triangles on vertices of $K$ is at least as large as every triangle in $K$, and it is the largest. $\square$
+
+When two vertices tie, or the area is constant along a side of $K$, either choice works, and the largest triangle need not be unique.
 
 {{item:e-pent}}
 
@@ -422,7 +430,7 @@ Changing $s$ changes $f_s(t)$ by a multiple of $t^2$, and we ask for which $s$ t
 If a polynomial $g$ has $g(a)<0<g(b)$, then $g$ has a root strictly between $a$ and $b$.
 :::
 
-On a bounded interval $|t|,|t'|\le T$ we have $|t^k-t'^k|\le kT^{k-1}|t-t'|$, from $t^k-t'^k=(t-t')(t^{k-1}+\dots+t'^{k-1})$. So $|g(t)-g(t')|\le M|t-t'|$ for a constant $M$. Halve the interval $[a,b]$ and keep a half whose endpoints still give opposite signs, or stop if the midpoint is a root. The kept intervals are nested and their lengths halve, so they close in on one number $c$. If $g(c)>0$, every $t$ within $g(c)/M$ of $c$ has $g(t)>0$, but a kept interval that short contains a point where $g<0$. If $g(c)<0$, the same argument with the other sign applies. So $g(c)=0$, and $c$ is not $a$ or $b$.
+__Proof.__ On a bounded interval $|t|,|t'|\le T$ we have $|t^k-t'^k|\le kT^{k-1}|t-t'|$, from $t^k-t'^k=(t-t')(t^{k-1}+\dots+t'^{k-1})$. So $|g(t)-g(t')|\le M|t-t'|$ for a constant $M$. Halve the interval $[a,b]$ and keep a half whose endpoints still give opposite signs, or stop if the midpoint is a root. The kept intervals are nested and their lengths halve, so they close in on one number $c$. If $g(c)>0$, every $t$ within $g(c)/M$ of $c$ has $g(t)>0$, but a kept interval that short contains a point where $g<0$. If $g(c)<0$, the same argument with the other sign applies. So $g(c)=0$, and $c$ is not $a$ or $b$. $\square$
 
 ### Three distinct roots survive a small change
 
@@ -430,9 +438,9 @@ On a bounded interval $|t|,|t'|\le T$ we have $|t^k-t'^k|\le kT^{k-1}|t-t'|$, fr
 If $f_s$ has three distinct positive roots, then so does $f_{s'}$ for every $s'$ close enough to $s$. Consequently, if the largest or least value of $s$ over the admissible triples is attained, two of the three lengths are equal there.
 :::
 
-Let the roots be $0<x<y<z$, and choose points $a_0<x<a_1<y<a_2<z<a_3$ with $a_0>0$. Since $f_s=(t-x)(t-y)(t-z)$, its signs at these points are $-,+,-,+$. Now
+__Proof.__ Let the roots be $0<x<y<z$, and choose points $a_0<x<a_1<y<a_2<z<a_3$ with $a_0>0$. Since $f_s=(t-x)(t-y)(t-z)$, its signs at these points are $-,+,-,+$. Now
 $$f_{s'}(t)=f_s(t)-(s'-s)t^2,$$
-and at the four points the change is at most $|s'-s|a_3^2$ in size. If that is less than the smallest $|f_s(a_k)|$, the signs at all four points survive, and {{ref:sign}} gives a root of $f_{s'}$ in each of the three intervals between them: three distinct positive roots. These roots are positive lengths with the same $q$ and $p$ and sum $s'$, so $s'$ is admissible. Thus with distinct lengths, $s$ can be raised and lowered, and it is neither the largest nor the least.
+and at the four points the change is at most $|s'-s|a_3^2$ in size. If that is less than the smallest $|f_s(a_k)|$, the signs at all four points survive, and {{ref:sign}} gives a root of $f_{s'}$ in each of the three intervals between them: three distinct positive roots. These roots are positive lengths with the same $q$ and $p$ and sum $s'$, so $s'$ is admissible. Thus with distinct lengths, $s$ can be raised and lowered, and it is neither the largest nor the least. $\square$
 
 The theorem only finds candidates. It assumes that an extreme value is attained, and it says nothing about which repeated root is right. The proof of optimality is a separate step: write $f_s$ at the candidate as a perfect square times a linear factor, and read off what happens for a larger $s$.
 
@@ -508,20 +516,17 @@ The last case comes from a strict inequality. A closed condition such as $x\le\t
 
 ### Where this goes next
 
-G3.11 proves bounds for solids with supporting planes and checks first that a proposed solid exists, and Section G3.11.7 reuses the repeated-root argument for boxes. G3.12 mixes these bounds with the other methods of the volume.
+Chapter G3.11 proves bounds for solids with supporting planes and checks first that a proposed solid exists, and Section G3.11.7 reuses the repeated-root argument for boxes. Chapter G3.12 mixes these bounds with the other methods of the volume.
 
 ### Reference cards
 
 - [[leibniz-formula]] Squared distances from a weighted center.
 - [[fermat-point]] The point that sees the sides at $120^\circ$.
+- [[vector-projection]] Projections and the projection inequality.
 - [[bound-and-construct]] A bound together with a construction that attains it.
 - [[extremal-principle]] Arguing from an extreme configuration.
-- [[vector-projection]] Projections and the projection inequality.
 - [[inradius-area]] The inradius from area and perimeter.
-- [[shoelace-formula]] Signed area from coordinates.
-- [[vietas-general]] Roots and coefficients of a cubic.
-- [[am-gm]] The arithmetic and geometric mean inequality.
-- [[herons-formula]] Area from the three sides.`
+- [[vietas-general]] Roots and coefficients of a cubic.`
   },
   items: {
     "c-open": {

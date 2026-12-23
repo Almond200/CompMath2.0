@@ -34,7 +34,7 @@ A perfect square leaves remainder
 In base $10$, a square ends in $0$, $1$, $4$, $5$, $6$ or $9$.
 :::
 
-__Proof.__ Square the residues up to half the modulus. Modulo $8$: $0,1,4,9,16\equiv0,1,4,1,0$. Modulo $9$: $0,1,4,9,16\equiv0,1,4,0,7$. Modulo $16$: $0,1,4,9,16,25,36,49,64\equiv0,1,4,9,0,9,4,1,0$. The odd squares $1,9,25,49$ are all $\equiv1\pmod8$; in general $(2k+1)^2=4k(k+1)+1$, and $k(k+1)$ is even. Modulo $10$, square $0,\dots,5$.
+__Proof.__ Square the residues up to half the modulus. Modulo $8$: $0,1,4,9,16\equiv0,1,4,1,0$. Modulo $9$: $0,1,4,9,16\equiv0,1,4,0,7$. Modulo $16$: $0,1,4,9,16,25,36,49,64\equiv0,1,4,9,0,9,4,1,0$. The odd squares $1,9,25,49$ are all $\equiv1\pmod8$; in general $(2k+1)^2=4k(k+1)+1$, and $k(k+1)$ is even. Modulo $10$, square $0,\dots,5$. $\square$
 
 Modulo a prime the pairing $x\leftrightarrow-x$ is exact.
 
@@ -42,7 +42,9 @@ Modulo a prime the pairing $x\leftrightarrow-x$ is exact.
 Let $p$ be an odd prime. Then $x^2\equiv y^2\pmod p$ exactly when $x\equiv\pm y$. So the nonzero squares modulo $p$ are $1^2,2^2,\dots,\left(\frac{p-1}2\right)^2$, they are distinct, and there are $\frac{p-1}2$ quadratic residues and $\frac{p-1}2$ non-residues. Each residue has exactly two square roots.
 :::
 
-__Proof.__ $x^2-y^2=(x-y)(x+y)$, and a prime divides a product only if it divides a factor. For $1\le x<y\le\frac{p-1}2$, neither $y-x$ nor $x+y$ is a multiple of $p$, so the squares listed are distinct; every nonzero $x$ is $\pm$ one of $1,\dots,\frac{p-1}2$. (N2.3.4 found the same count through a primitive root.)
+__Proof.__ $x^2-y^2=(x-y)(x+y)$, and a prime divides a product only if it divides a factor. For $1\le x<y\le\frac{p-1}2$, neither $y-x$ nor $x+y$ is a multiple of $p$, so the squares listed are distinct; every nonzero $x$ is $\pm$ one of $1,\dots,\frac{p-1}2$. $\square$
+
+N2.3.4 found the same count through a primitive root.
 
 {{fig:sqmap}}
 
@@ -52,7 +54,7 @@ Modulo $11$ ({{ref:fig:sqmap}}) the residues are $1,3,4,5,9$, each reached twice
 A sum of two squares is never $\equiv3\pmod4$, and is never $\equiv3,6,7\pmod8$. A sum of three squares is never $\equiv7\pmod8$.
 :::
 
-__Proof.__ Add the possible values $0,1,4$ modulo $8$: two of them give $0,1,2,4,5$, three of them give $0,1,2,3,4,5,6$.
+__Proof.__ Add the possible values $0,1,4$ modulo $8$: two of them give $0,1,2,4,5$, three of them give $0,1,2,3,4,5,6$. $\square$
 
 {{item:c-mod8}}
 
@@ -91,7 +93,7 @@ __Proof.__ (1) $p^k\mid(x-1)(x+1)$, and the two factors differ by $2$, so $p$ di
 
 (2) For $k\ge3$, $x$ is odd and $(x-1)(x+1)$ is divisible by $2^k$. The two factors are consecutive even numbers, so one of them is $\equiv2\pmod4$ and the other is divisible by $2^{k-1}$: $x\equiv\pm1\pmod{2^{k-1}}$. Modulo $2^k$ that gives four values, and all four work, since $\left(\pm1+2^{k-1}\right)^2=1\pm2^k+2^{2k-2}\equiv1$. The cases $k=1,2$ are checked directly.
 
-(3) Multiply the counts by the CRT.
+(3) Multiply the counts by the CRT. $\square$
 
 So modulo $24=8\cdot3$ there are $4\cdot2=8$ square roots of $1$, and in fact every unit modulo $24$ is one of them. A prime modulus allows only two; a composite modulus allows more, and each extra root gives a factorization: $5^2\equiv1\pmod{24}$ because $24\mid4\cdot6$.
 
@@ -120,7 +122,7 @@ So modulo $24=8\cdot3$ there are $4\cdot2=8$ square roots of $1$, and in fact ev
 Let $p$ be prime and $f(x)=c_dx^d+\dots+c_0$ a polynomial with integer coefficients and $p\nmid c_d$. Then $f(x)\equiv0\pmod p$ has at most $d$ solutions modulo $p$.
 :::
 
-__Proof.__ By induction on $d$; for $d=0$ there are none. If $r$ is a root, divide: $f(x)=(x-r)g(x)+f(r)$ with $g$ of degree $d-1$ and leading coefficient $c_d$. Since $p\mid f(r)$, every root $s$ satisfies $p\mid(s-r)g(s)$, so $s\equiv r$ or $s$ is a root of $g$: at most $1+(d-1)$ roots.
+__Proof.__ By induction on $d$; for $d=0$ there are none. If $r$ is a root, divide: $f(x)=(x-r)g(x)+f(r)$ with $g$ of degree $d-1$ and leading coefficient $c_d$. Since $p\mid f(r)$, every root $s$ satisfies $p\mid(s-r)g(s)$, so $s\equiv r$ or $s$ is a root of $g$: at most $1+(d-1)$ roots. $\square$
 
 The prime matters: $x^2-1$ has four roots modulo $8$ ({{ref:thm-sq1}}).
 
@@ -129,7 +131,7 @@ Let $p$ be an odd prime and $p\nmid a$. Then
 $$a^{\frac{p-1}2}\equiv\begin{cases}1&\text{if }a\text{ is a quadratic}\\&\text{residue modulo }p,\\-1&\text{if }a\text{ is a non-residue.}\end{cases}$$
 :::
 
-__Proof.__ Let $h=\frac{p-1}2$. If $a\equiv x^2$, then $a^h\equiv x^{p-1}\equiv1$ by Fermat. So the $h$ residues are roots of $x^h-1$, which by {{ref:thm-lagrange}} has at most $h$ roots: they are all of them, and a non-residue $a$ has $a^h\not\equiv1$. But $\left(a^h\right)^2=a^{p-1}\equiv1$, and the only square roots of $1$ are $\pm1$ ({{ref:thm-sq1}}). So $a^h\equiv-1$.
+__Proof.__ Let $h=\frac{p-1}2$. If $a\equiv x^2$, then $a^h\equiv x^{p-1}\equiv1$ by Fermat. So the $h$ residues are roots of $x^h-1$, which by {{ref:thm-lagrange}} has at most $h$ roots: they are all of them, and a non-residue $a$ has $a^h\not\equiv1$. But $\left(a^h\right)^2=a^{p-1}\equiv1$, and the only square roots of $1$ are $\pm1$ ({{ref:thm-sq1}}). So $a^h\equiv-1$. $\square$
 
 Two consequences follow at once.
 
@@ -139,7 +141,7 @@ Let $p$ be an odd prime.
 2. The product of two residues, or of two non-residues, is a residue; the product of a residue and a non-residue is a non-residue.
 :::
 
-__Proof.__ (1) $(-1)^{\frac{p-1}2}=1$ exactly when $\frac{p-1}2$ is even. If $p\mid n^2+1$, then $n^2\equiv-1$. (2) Multiply the two values $\pm1$ given by {{ref:thm-euler}}.
+__Proof.__ (1) $(-1)^{\frac{p-1}2}=1$ exactly when $\frac{p-1}2$ is even. If $p\mid n^2+1$, then $n^2\equiv-1$. (2) Multiply the two values $\pm1$ given by {{ref:thm-euler}}. $\square$
 
 Euler's criterion is a test, not a construction. It says $5$ is a square modulo $29$, but not which number squares to it. For that one still searches, or lifts a known root.
 
@@ -170,7 +172,7 @@ Euler's criterion is a test, not a construction. It says $5$ is a square modulo 
 A cube is $\equiv0$ or $\pm1$ modulo $7$ and modulo $9$. A fourth power is $\equiv0$ or $1$ modulo $5$ and modulo $16$.
 :::
 
-__Proof.__ If $7\nmid x$, then $\left(x^3\right)^2=x^6\equiv1\pmod7$ by Fermat, so $x^3\equiv\pm1$ ({{ref:thm-sq1}}). If $3\nmid x$, then $x^6\equiv1\pmod9$ by Euler's theorem ($\varphi(9)=6$), and again $x^3\equiv\pm1$; if $3\mid x$ then $27\mid x^3$. If $5\nmid x$, $x^4\equiv1\pmod5$ by Fermat. If $x$ is odd, $x^2=1+8t$ ({{ref:thm-tables}}), so $x^4=1+16t+64t^2\equiv1\pmod{16}$; if $x$ is even, $16\mid x^4$.
+__Proof.__ If $7\nmid x$, then $\left(x^3\right)^2=x^6\equiv1\pmod7$ by Fermat, so $x^3\equiv\pm1$ ({{ref:thm-sq1}}). If $3\nmid x$, then $x^6\equiv1\pmod9$ by Euler's theorem ($\varphi(9)=6$), and again $x^3\equiv\pm1$; if $3\mid x$ then $27\mid x^3$. If $5\nmid x$, $x^4\equiv1\pmod5$ by Fermat. If $x$ is odd, $x^2=1+8t$ ({{ref:thm-tables}}), so $x^4=1+16t+64t^2\equiv1\pmod{16}$; if $x$ is even, $16\mid x^4$. $\square$
 
 So a sum of three cubes is never $\equiv4$ or $5\pmod9$, and a sum of fewer than $15$ fourth powers can never be $\equiv15\pmod{16}$.
 
@@ -236,7 +238,10 @@ N2.7 decides exactly which numbers are sums of two squares and counts the ways; 
 
 ### Reference cards
 
-Short reference versions: [[squares-mod-small]], [[eulers-criterion]], [[lagrange-roots-mod-p]] and [[infinite-descent]].`
+- [[squares-mod-small]] The values that squares take modulo small numbers.
+- [[eulers-criterion]] Deciding whether $a$ is a square modulo $p$ by one power.
+- [[lagrange-roots-mod-p]] At most $d$ roots modulo a prime for a polynomial of degree $d$.
+- [[infinite-descent]] Turning a solution into a smaller one, to show there is none.`
   },
   items: {
     "open-11": {

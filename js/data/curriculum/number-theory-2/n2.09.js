@@ -27,7 +27,7 @@ If $b,d>0$ and $\frac ab<\frac cd$, then
 $$\frac ab<\frac{a+c}{b+d}<\frac cd.$$
 :::
 
-__Proof.__ $\frac{a+c}{b+d}-\frac ab=\frac{bc-ad}{b(b+d)}$ and $\frac cd-\frac{a+c}{b+d}=\frac{bc-ad}{d(b+d)}$, and both are positive since $bc-ad>0$.
+__Proof.__ $\frac{a+c}{b+d}-\frac ab=\frac{bc-ad}{b(b+d)}$ and $\frac cd-\frac{a+c}{b+d}=\frac{bc-ad}{d(b+d)}$, and both are positive since $bc-ad>0$. $\square$
 
 The __mediant__ $\frac{a+c}{b+d}$ is not the average. It is pulled toward the fraction with the larger denominator: the mediant of $\frac01$ and $\frac{1}{100}$ is $\frac1{101}$, not $\frac1{200}$.
 
@@ -42,7 +42,7 @@ Let $\frac ab<\frac cd$ with $b,d>0$ and $bc-ad=1$.
 
 __Proof.__ Since $\frac pq>\frac ab$, the integer $bp-aq$ is positive, so $bp-aq\ge1$. Likewise $cq-dp\ge1$. Split the gap between the neighbors at $\frac pq$:
 $$\begin{aligned}\frac1{bd}&=\left(\frac cd-\frac pq\right)+\left(\frac pq-\frac ab\right)\\&=\frac{cq-dp}{dq}+\frac{bp-aq}{bq}\ge\frac1{dq}+\frac1{bq}=\frac{b+d}{bdq}.\end{aligned}$$
-So $q\ge b+d$. If $q=b+d$, both inequalities are equalities, so $bp=1+a(b+d)=b(a+c)$, using $1+ad=bc$; hence $p=a+c$. Part 2 is the computation shown, using $bc-ad=1$.
+So $q\ge b+d$. If $q=b+d$, both inequalities are equalities, so $bp=1+a(b+d)=b(a+c)$, using $1+ad=bc$; hence $p=a+c$. Part 2 is the computation shown, using $bc-ad=1$. $\square$
 
 __Farey fractions.__ Start from the neighbors $\frac01$ and $\frac11$ and keep inserting mediants between adjacent fractions, but only those with denominator at most $n$. The result is the list of reduced fractions in $[0,1]$ with denominator at most $n$, the __Farey fractions of order $n$__, and adjacent ones are neighbors. {{ref:fig:farey}} shows order $5$.
 
@@ -87,7 +87,7 @@ Every rational number has an expansion $[a_0;a_1,\dots,a_n]$ with $a_1,\dots,a_n
 
 __Proof.__ Let $x=\frac uv$ with $v>0$. Divide: $u=a_0v+r$ with $0\le r<v$. If $r=0$, then $x=[a_0]$. Otherwise $x=a_0+\frac1{v/r}$, and expand $\frac vr$ the same way. The denominators $v>r>\cdots$ decrease, so this stops. The last division is $r'=a_nr''$ with $r''<r'$, so $a_n\ge2$ unless $n=0$.
 
-For uniqueness, take $[a_0;a_1,\dots,a_n]$ with $n\ge1$ and $a_n\ge2$, and let $t=[a_1;\dots,a_n]$. Then $t>1$: if $n=1$, $t=a_1\ge2$, and if $n\ge2$, $t>a_1\ge1$. So $x=a_0+\frac1t$ with $0<\frac1t<1$, which forces $a_0=\lfloor x\rfloor$ and $t=\frac1{x-a_0}$, and induction on $n$ finishes. Finally, $a_n=(a_n-1)+\frac11$ gives the second expansion, and an expansion ending in $1$ is always of this form.
+For uniqueness, take $[a_0;a_1,\dots,a_n]$ with $n\ge1$ and $a_n\ge2$, and let $t=[a_1;\dots,a_n]$. Then $t>1$: if $n=1$, $t=a_1\ge2$, and if $n\ge2$, $t>a_1\ge1$. So $x=a_0+\frac1t$ with $0<\frac1t<1$, which forces $a_0=\lfloor x\rfloor$ and $t=\frac1{x-a_0}$, and induction on $n$ finishes. Finally, $a_n=(a_n-1)+\frac11$ gives the second expansion, and an expansion ending in $1$ is always of this form. $\square$
 
 __Convergents.__ Cutting the expansion off after $a_k$ gives the __convergent__ $\frac{p_k}{q_k}=[a_0;a_1,\dots,a_k]$. The numerators and denominators follow one rule.
 
@@ -103,7 +103,7 @@ __Proof.__ Part 1 by induction on $k$. For $k=0$: $[a_0;t]=a_0+\frac1t=\frac{ta_
 $$\frac{sp_{k-1}+p_{k-2}}{sq_{k-1}+q_{k-2}}=\frac{p_k+\frac1tp_{k-1}}{q_k+\frac1tq_{k-1}}=\frac{tp_k+p_{k-1}}{tq_k+q_{k-1}}.$$
 Part 2 is part 1 for $k-1$ with $t=a_k$ (and $[a_0]=\frac{p_0}{q_0}$). For part 3, substitute the recurrence:
 $$\begin{aligned}&p_kq_{k-1}-p_{k-1}q_k\\&\quad=\left(a_kp_{k-1}+p_{k-2}\right)q_{k-1}-p_{k-1}\left(a_kq_{k-1}+q_{k-2}\right)\\&\quad=-\left(p_{k-1}q_{k-2}-p_{k-2}q_{k-1}\right).\end{aligned}$$
-Each step changes the sign, and $p_{-1}q_{-2}-p_{-2}q_{-1}=1$. A common factor of $p_k$ and $q_k$ divides $\pm1$.
+Each step changes the sign, and $p_{-1}q_{-2}-p_{-2}q_{-1}=1$. A common factor of $p_k$ and $q_k$ divides $\pm1$. $\square$
 
 In a table, each new entry is the term above it times the entry to its left, plus the entry two to the left. For $\frac{26}{21}=[1;4,5]$:
 
@@ -148,7 +148,7 @@ So the convergents are alternately below ($k$ even) and above ($k$ odd) $x$, and
 $$\frac1{q_k\left(q_k+q_{k+1}\right)}<\left|x-\frac{p_k}{q_k}\right|<\frac1{q_kq_{k+1}}\le\frac1{q_k^2}.$$
 :::
 
-__Proof.__ By {{ref:thm-conv}} part 1, $x=\frac{x_{k+1}p_k+p_{k-1}}{x_{k+1}q_k+q_{k-1}}$. Subtract $\frac{p_k}{q_k}$: the numerator of the difference is $q_kp_{k-1}-p_kq_{k-1}=-(-1)^{k-1}=(-1)^k$, by part 3. For the bounds, $a_{k+1}<x_{k+1}<a_{k+1}+1$, so $q_{k+1}<x_{k+1}q_k+q_{k-1}<q_{k+1}+q_k$. Finally $q_{k+1}\ge q_k$, since $q_0=1\le q_1$ and $q_{k+1}=a_{k+1}q_k+q_{k-1}>q_k$ for $k\ge1$.
+__Proof.__ By {{ref:thm-conv}} part 1, $x=\frac{x_{k+1}p_k+p_{k-1}}{x_{k+1}q_k+q_{k-1}}$. Subtract $\frac{p_k}{q_k}$: the numerator of the difference is $q_kp_{k-1}-p_kq_{k-1}=-(-1)^{k-1}=(-1)^k$, by part 3. For the bounds, $a_{k+1}<x_{k+1}<a_{k+1}+1$, so $q_{k+1}<x_{k+1}q_k+q_{k-1}<q_{k+1}+q_k$. Finally $q_{k+1}\ge q_k$, since $q_0=1\le q_1$ and $q_{k+1}=a_{k+1}q_k+q_{k-1}>q_k$ for $k\ge1$. $\square$
 
 The bounds compare errors exactly, with no decimals. For $\sqrt2$: $\frac{17}{12}$ is within $\frac1{12\cdot29}=\frac1{348}$, and not within $\frac1{12\cdot41}=\frac1{492}$.
 
@@ -294,7 +294,11 @@ Number Theory III proves that powers of the fundamental solution give every solu
 
 ### Reference cards
 
-Short reference versions: [[farey-sequences]], [[continued-fraction-convergents]], [[pell-equation]], [[sqrt-approximation]] and [[extended-euclidean-algorithm]].`
+- [[farey-sequences]] Farey neighbors and the mediant between them.
+- [[continued-fraction-convergents]] Convergents, their recurrence and how close they come.
+- [[pell-equation]] Solutions of $x^2-Dy^2=1$ among the convergents of $\sqrt D$.
+- [[sqrt-approximation]] Rational approximations to a square root.
+- [[extended-euclidean-algorithm]] Solving $ax-by=\pm1$ by running the Euclidean algorithm back.`
   },
   items: {
     "open-sqrt2": {

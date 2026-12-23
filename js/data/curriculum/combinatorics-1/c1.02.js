@@ -43,7 +43,7 @@ $$\begin{aligned}P(n,k)&=n(n-1)(n-2)\cdots(n-k+1)\\&=\frac{n!}{(n-k)!}.\end{alig
 In particular $n$ different objects can be arranged in a row in $n!$ ways.
 :::
 
-The product has $k$ factors, one for each place. The $k$th place has $n-(k-1)$ choices, because $k-1$ objects are already used.
+__Proof.__ The product has $k$ factors, one for each place. The $k$th place has $n-(k-1)$ choices, because $k-1$ objects are already used. $\square$
 
 {{item:ex-12u}}
 
@@ -125,7 +125,7 @@ For $0\le k\le n$,
 $$\begin{aligned}\binom nk=\frac{P(n,k)}{k!}&=\frac{n(n-1)\cdots(n-k+1)}{k!}\\&=\frac{n!}{k!\,(n-k)!}.\end{aligned}$$
 :::
 
-__Why.__ Count the ordered lists of $k$ different objects from $n$ in two ways. Directly, there are $P(n,k)$. Or first choose the set of $k$ objects, in $\binom nk$ ways, and then put the chosen objects in order, in $k!$ ways. Every list is made exactly once in the second way, so $\binom nk\cdot k!=P(n,k)$.
+__Proof.__ Count the ordered lists of $k$ different objects from $n$ in two ways. Directly, there are $P(n,k)$. Or first choose the set of $k$ objects, in $\binom nk$ ways, and then put the chosen objects in order, in $k!$ ways. Every list is made exactly once in the second way, so $\binom nk\cdot k!=P(n,k)$. $\square$
 
 The argument depends on one fact: __every__ set of $k$ objects gives exactly $k!$ lists. Dividing a count of ordered outcomes by a number is correct only when every unordered outcome is counted that number of times. The next checkpoint shows what happens when this fails.
 
@@ -249,7 +249,7 @@ If $n$ objects consist of $n_1$ identical objects of one kind, $n_2$ identical o
 $$\frac{n!}{n_1!\,n_2!\cdots n_r!}.$$
 :::
 
-__Why.__ Label the objects so that they are all different. They have $n!$ arrangements. Each arrangement of the unlabeled objects comes from exactly $n_1!\,n_2!\cdots n_r!$ labeled ones, because the labels of each kind can be put on the objects of that kind in any order, independently. So the labeled count is that many times the unlabeled count.
+__Proof.__ Label the objects so that they are all different. They have $n!$ arrangements. Each arrangement of the unlabeled objects comes from exactly $n_1!\,n_2!\cdots n_r!$ labeled ones, because the labels of each kind can be put on the objects of that kind in any order, independently. So the labeled count is that many times the unlabeled count. $\square$
 
 With two kinds the formula is $\frac{n!}{k!\,(n-k)!}=\binom nk$. This is no accident: a row of $k$ letters X and $n-k$ letters O is fixed by the set of $k$ places that hold an X. With more kinds we can choose places kind by kind. For A, A, B, C: choose $2$ of the $4$ places for the As, then $1$ of the $2$ remaining places for B, and C takes the last: $\binom42\binom21=12$.
 
@@ -447,7 +447,7 @@ Let $M_n$ be the number of ways to split $2n$ people into $n$ unlabeled pairs. T
 $$M_n=(2n-1)(2n-3)\cdots3\cdot1=\frac{(2n)!}{2^n\,n!}.$$
 :::
 
-The first formula is the argument above: the first person has $2n-1$ possible partners, and the other $2n-2$ people are then paired in $M_{n-1}$ ways. The values are $M_1=1$, $M_2=3$, $M_3=15$, $M_4=105$, $M_5=945$. The second formula is the division argument: arrange the $2n$ people in a row and pair them off from the left. Each pairing is made $n!\cdot2^n$ times, because the pairs can come in any order and each pair can be written in two orders.
+__Proof.__ The first formula is the argument above: the first person has $2n-1$ possible partners, and the other $2n-2$ people are then paired in $M_{n-1}$ ways. The values are $M_1=1$, $M_2=3$, $M_3=15$, $M_4=105$, $M_5=945$. The second formula is the division argument: arrange the $2n$ people in a row and pair them off from the left. Each pairing is made $n!\cdot2^n$ times, because the pairs can come in any order and each pair can be written in two orders. $\square$
 
 Note the difference between three ideas. Choosing two people is $\binom n2$. Choosing several pairs that do not overlap, but not using everyone, is another count. Pairing __everyone__ is $M_n$.
 
@@ -525,7 +525,14 @@ In general, two groups of $n$ people can be paired with each other in $n!$ ways.
 
 ### Where this goes next
 
-Chapter C1.3 adds rules about positions. Some objects must be next to each other, or must not be. People sit around a circle instead of in a row. Identical objects are given to different people. The counts of this chapter are the building blocks for all of them.`
+Chapter C1.3 adds rules about positions. Some objects must be next to each other, or must not be. People sit around a circle instead of in a row. Identical objects are given to different people. The counts of this chapter are the building blocks for all of them.
+
+### Reference cards
+
+- [[permutations-combinations]] Arrangements $n!$ and $P(n,k)$, and selections $\binom nk$, told apart by whether order matters.
+- [[uniform-overcount]] An ordered count divided by the number of descriptions of each object, when that number is the same for all.
+- [[multiset-permutations]] Arrangements of objects with repeats, $\frac{n!}{n_1!\cdots n_r!}$.
+- [[handshakes-diagonals]] Handshakes, games and diagonals as counts of unordered pairs.`
   },
   items: {
     "c-open": {
@@ -635,7 +642,7 @@ So $96+18=114$ words come before USAMO, and it is in position $115$, choice (D).
     },
     "a-14c": {
       kind: "practice", slug: "2014-cayley-contest-22", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Which digits cannot be the hundreds digit? Start with the place that is smaller than two others.`],
+      hints: [String.raw`The hundreds digit is smaller than two other digits. Which digits can it be?`],
       solution: String.raw`Write the number as $abcde$. The conditions say $b>c$, $b>a$, $d>c$, $d>e$. So $b$ and $d$ are each larger than two of the digits, and $c$ is smaller than both $b$ and $d$.
 
 The digit $9$ is larger than all others, so it must be $b$ or $d$: if it were $a$, $c$ or $e$, the digit beside it would have to be larger. By symmetry, say $b=9$; this gives half the numbers. Now $d$ must be larger than $c$ and $e$, so $d$ is $7$, $5$ or $3$, not $1$.
@@ -664,7 +671,7 @@ So $8$ numbers have $b=9$ and $8$ have $d=9$, $16$ in all, choice (C).`
     },
     "a-13s": {
       kind: "practice", slug: "2013-smt-advanced-4", answer: "3657214", prompt: "Enter a number.",
-      hints: [String.raw`Each first digit starts a block of $6!=720$ numbers. How many numbers come before the one you want?`],
+      hints: [String.raw`How many of the numbers begin with $1$? How many numbers come before the one you want?`],
       solution: String.raw`We want the number with $2012$ numbers before it. Work digit by digit, each time dividing the numbers still before it into blocks.
 
 - First digit: blocks of $6!=720$. Since $2012=2\cdot720+572$, two blocks come first, so the first digit is the $3$rd smallest, $3$. Still $572$ numbers to skip.
@@ -975,7 +982,7 @@ $$\frac{11!}{4!\,4!\,2!}=\frac{39916800}{1152}=34650.$$`
     },
     "c-25l": {
       kind: "practice", slug: "2025-lehigh-math-contest-4", answer: "36", prompt: "Enter a number.",
-      hints: [String.raw`First list the possible places of the three Cs.`],
+      hints: [String.raw`Where can the three Cs stand?`],
       solution: String.raw`The places of the Cs are evenly spaced with the distance $1$ or $2$. Distance $1$: $123,234,345,456$. Distance $2$: $135,246$. These are $6$ sets of places. The letters Y, L and I fill the other places in $3!=6$ ways. So there are $36$ arrangements.`
     },
     "c-85a": {
@@ -1065,7 +1072,7 @@ No other three numbers from $0,1,2$ have the sum $3$. The conditions on the wome
     },
     "d-16bm": {
       kind: "practice", slug: "2016-bmmt-individual-19", answer: "11760", prompt: "Enter a number.",
-      hints: [String.raw`Choose the first committee. Then sort the choices for the second one by the number of students in common.`],
+      hints: [String.raw`Once the first committee is fixed, how many students can the second one share with it?`],
       solution: String.raw`The first committee has $\binom{10}3=120$ choices. For the second one there are two cases. With no student in common, it comes from the other seven: $\binom73=35$. With exactly one in common, it is $3\cdot\binom72=63$. So there are $120\cdot(35+63)=120\cdot98=11760$ ways. The committees are distinguishable, so no division is needed.`
     },
     "d-05a8": {
@@ -1086,7 +1093,7 @@ No other three numbers from $0,1,2$ have the sum $3$. The conditions on the wome
     },
     "d-13ch": {
       kind: "practice", slug: "2013-chmmc-individual-2", answer: "42", prompt: "Enter a number.",
-      hints: [String.raw`Sort the digits by their remainder on division by $3$.`],
+      hints: [String.raw`What about a digit matters for whether a sum is divisible by $3$?`],
       solution: String.raw`The remainders split the digits into $\{0,3,6,9\}$, $\{1,4,7\}$ and $\{2,5,8\}$. The sum is a multiple of $3$ if all three digits have the same remainder, or if all three remainders occur. The first case gives $\binom43+1+1=6$ subsets. The second gives $4\cdot3\cdot3=36$. Together there are $42$. (Two equal remainders and a different one never work. For example, $1+1+0=2$ and $2+2+1=5$.)`
     },
     "d-24a8": {
@@ -1117,7 +1124,7 @@ The sum is $9+81+648+56=794$.`
     },
     "d-07h": {
       kind: "practice", slug: "2007-hmmt-february-combinatorics-1", answer: "41", prompt: "Enter a number.",
-      hints: [String.raw`Make two cases for Biff and Jacob. The rule for Alice and Jane is then a complement.`],
+      hints: [String.raw`Are Biff and Jacob both on the committee or both off it? In each case, which committees break the rule for Alice and Jane?`],
       solution: String.raw`If Biff and Jacob both serve, $3$ more come from the other $7$: $\binom73=35$. In $5$ of these sets Alice and Jane are both chosen, together with one of the other five. That leaves $30$. If neither of the two serves, all $5$ come from the $7$ others: $\binom75=21$. In $\binom53=10$ of these sets Alice and Jane are both chosen. That leaves $11$. The sum is $41$.`
     },
     "ex-lead": {
@@ -1214,7 +1221,7 @@ Every result of the race has exactly one description of this kind. The sum is $4
     },
     "e-09l": {
       kind: "practice", slug: "2009-lehigh-math-contest-23", answer: "60", prompt: "Enter a number.",
-      hints: [String.raw`Take two points on each line. How many crossings do the segments between them have?`],
+      hints: [String.raw`How many points on each line does a single crossing use?`],
       solution: String.raw`Two segments can cross only if they have four different endpoints, two on each line. {{ref:fig:cross}} shows the segments between two points on $\ell$ and two on $\ell'$: exactly one pair of them crosses. So each choice of two points on each line gives exactly one crossing point. No three segments meet in one point, so different choices give different points. There are $\binom42\cdot\binom52=6\cdot10=60$.
 
 {{fig:cross}}`
@@ -1302,7 +1309,7 @@ The sum is $2+5+5+1=13$, choice (C).`
     "f-3s": {
       kind: "practice", answer: "280", prompt: "Enter a number.",
       problem: String.raw`Nine people split into three groups of three. The groups have no names. In how many ways can they do this?`,
-      hints: [String.raw`Begin with one fixed person, as in the count of pairings.`],
+      hints: [String.raw`Who can share a group with one fixed person?`],
       solution: String.raw`We fix the first person and choose two partners from the other eight: $\binom82=28$ ways. Then we fix the first of the remaining six people and choose two partners from five: $\binom52=10$ ways. The last three form the last group. So there are $28\cdot10=280$ ways. As a check: $\frac{9!}{(3!)^3\cdot3!}=\frac{362880}{1296}=280$.`
     },
     "f-22f": {
@@ -1316,7 +1323,7 @@ So there are $25-7+1=19$ values.`
     },
     "f-10p": {
       kind: "practice", slug: "2010-pascal-contest-25", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Each team does not play against two others. Look at these pairs instead.`, String.raw`Draw a segment for every pair that does not play. What can the picture look like if each point has two segments?`],
+      hints: [String.raw`Each team does not play two of the others. What do the pairs that do not play look like?`, String.raw`In a picture of the pairs that do not play, each team has two segments. What shapes can such a picture have?`],
       solution: String.raw`Each team plays against $3$ of the $5$ others, so it does not play against $2$. We count the pictures of the games that are __not__ played: six points, and each point is joined to exactly two others. If we follow the segments from point to point, we come back to the start. So the picture consists of closed loops, and each loop has at least three points. With six points there are two cases.
 - Two loops with three points each: we split the teams into two unlabeled groups of three. These are $\frac12\binom63=10$ ways.
 - One loop with six points: we start at the first team and list the others in the order of the loop, in $5!=120$ ways. Each loop is described twice, once in each direction. These are $60$ ways.
@@ -1382,7 +1389,7 @@ The calculation: in $(2n)!$ we separate the even factors, $2\cdot4\cdots(2n)=2^n
     },
     "r-05ai": {
       kind: "practice", slug: "2005-aime-ii-1", answer: "13", prompt: "Enter a number.",
-      hints: [String.raw`Write both numbers as products divided by a factorial, and cancel.`],
+      hints: [String.raw`Which factors do $\binom n6$ and $\binom n3$ have in common?`],
       solution: String.raw`$\frac{n(n-1)(n-2)(n-3)(n-4)(n-5)}{720}=6\cdot\frac{n(n-1)(n-2)}6$. We cancel $n(n-1)(n-2)$ and get
 $$(n-3)(n-4)(n-5)=720=10\cdot9\cdot8.$$
 The left side grows with $n$, so $n-3=10$ is the only possibility. So $n=13$.`
@@ -1394,7 +1401,7 @@ The left side grows with $n$, so $n-3=10$ is the only possibility. So $n=13$.`
     },
     "r-09ar": {
       kind: "practice", slug: "2009-arml-individual-3", answer: "7", prompt: "Enter a number.",
-      hints: [String.raw`Count the teams by cases, and factor the result.`],
+      hints: [String.raw`With $b$ blue and $r$ red students, what is the number of good teams, and how does it factor?`],
       solution: String.raw`Let there be $b$ blue and $r$ red jerseys. Then
 $$\begin{aligned}25&=\frac{b(b-1)}2\cdot r+\frac{r(r-1)}2\cdot b\\&=\frac{br(b+r-2)}2.\end{aligned}$$
 So $br(n-2)=50$ with $n=b+r$. The number $n-2$ is a divisor of $50$, and $br\ge n-1$ because $(b-1)(r-1)\ge0$. $n-2=1$ would need $br=50$ with $b+r=3$, and $n-2=2$ would need $br=25$ with $b+r=4$. Both are impossible. $n-2=5$ gives $br=10$ and $b+r=7$, which works with $2$ and $5$. For $n-2\ge10$ we have $br\le5$, but it should be at least $n-1\ge11$. So the class has $7$ students.`
@@ -1419,7 +1426,7 @@ The sum is $90$.`
     },
     "ch-21bm": {
       kind: "practice", slug: "2021-bmmt-individual-17", answer: "108", prompt: "Enter a number.",
-      hints: [String.raw`Write the number of arrangements as a fraction of factorials. How many of each letter can there be?`, String.raw`With only two different letters the count is $\binom nk$. For which $n$ and $k$ is it $12$?`],
+      hints: [String.raw`The number of arrangements is a quotient of factorials. How many of each letter can there be?`, String.raw`With only two different letters the count is $\binom nk$. For which $n$ and $k$ is it $12$?`],
       solution: String.raw`A word with only one kind of letter has one permutation.
 
 __Two kinds of letters.__ Let there be $n$ letters in all, $k$ of them of the first kind. Then $\binom nk=12$. For $k=1$ or $k=n-1$ this gives $n=12$. For $2\le k\le n-2$ the value is at least $\binom n2$, because the numbers $\binom nk$ grow toward the middle. For $n=4$ and $n=5$ we get only $6$ and $10$, and for $n\ge6$ at least $15$. So one letter occurs once and another one $11$ times. There are $3\cdot2=6$ ways to choose these two letters, and each gives $12$ words: $72$.
@@ -1430,7 +1437,7 @@ The total is $72+36=108$.`
     },
     "ch-15pa": {
       kind: "practice", slug: "2015-pumac-division-a-combinatorics-1", answer: "170", prompt: "Enter a number.",
-      hints: [String.raw`Words with at most one o and words with two os behave differently. Count them separately.`, String.raw`In a word with two os, choose the places of the os first.`],
+      hints: [String.raw`Why do words with at most one o and words with two os behave differently?`, String.raw`In a word with two os, where can the os stand?`],
       solution: String.raw`__At most one o.__ Then all letters are different, and they come from c, o, m, b. By length these are $4+4\cdot3+4\cdot3\cdot2+4!=4+12+24+24=64$ words.
 
 __Two os__ and $j$ of the letters c, m, b. The word has $j+2$ places. We choose two of them for the os and fill the others with different letters:
@@ -1443,7 +1450,7 @@ These are $106$. The total is $170$.`
     },
     "ch-16mm": {
       kind: "practice", slug: "2016-mmaths-individual-7", answer: "9", prompt: "Enter a number.",
-      hints: [String.raw`Look at the finished board. In which states can a number be?`, String.raw`Choose the circled numbers first. What can happen to each of the others?`],
+      hints: [String.raw`In which states can a number be on the finished board?`, String.raw`Once the circled numbers are known, what can happen to each of the others?`],
       solution: String.raw`In the end each number is circled, erased, or neither. Exactly $n-4$ numbers are circled, so $4$ are not. Each of these $4$ is erased or not, in any combination, since at most $4$ may be erased. And each such picture comes from exactly one way of erasing and circling. So the number of ways is
 $$\binom n4\cdot2^4=2016,\qquad\binom n4=126.$$
 This means $n(n-1)(n-2)(n-3)=126\cdot24=3024=9\cdot8\cdot7\cdot6$. The left side grows with $n$, so $n=9$.`
@@ -1468,7 +1475,7 @@ This is choice (A).`
     },
     "ch-20pa": {
       kind: "practice", slug: "2020-pumac-division-a-combinatorics-2", answer: "79200", prompt: "Enter a number.",
-      hints: [String.raw`How many dots are there in the end, and how many steps does it take?`, String.raw`First decide which coin gets which number of dots. Then look at the step in which the coin with $4$ dots is missing.`],
+      hints: [String.raw`How many dots are there in the end, and how many steps does it take?`, String.raw`Which coin ends with which number of dots? In which step is the coin with $4$ dots left out?`],
       solution: String.raw`In the end there are $0+1+2+3+4+5=15$ dots, so Cary takes out coins $5$ times. The coin with $5$ dots is taken every time, and the coin with $0$ dots never. There are $6!=720$ ways to decide which coin gets which number. Now we count the orders for fixed roles. Let the coins be named by their final numbers.
 
 Coin $5$ is always there, so two of the coins $1,2,3,4$ are taken in each step. Coin $4$ is missing in exactly one of the five steps, $5$ ways. In that step two of the coins $1,2,3$ are taken. In the other four steps, coin $4$ and one of the coins $1,2,3$ are taken.
@@ -1480,7 +1487,7 @@ So for fixed roles there are $5\cdot(4+6+12)=110$ orders. The number is $720\cdo
     },
     "ch-13h": {
       kind: "practice", slug: "2013-hmmt-february-combinatorics-4", answer: "4608", prompt: "Enter a number.",
-      hints: [String.raw`What must the sum of $a_1,a_3,a_5,a_7$ be?`, String.raw`Count sets of four numbers with this sum. Which of them contain the $8$?`],
+      hints: [String.raw`What must the sum of $a_1,a_3,a_5,a_7$ be?`, String.raw`How many sets of four numbers have this sum? Which of them contain the $8$?`],
       solution: String.raw`The condition says $a_1+a_3+a_5+a_7=a_2+a_4+a_6+a_8$. All eight numbers have the sum $36$, so both sums are $18$.
 
 Which sets of four numbers have the sum $18$? If the $8$ belongs to the set, the other three have the sum $10$: $\{1,2,7\},\{1,3,6\},\{1,4,5\},\{2,3,5\}$. If the $8$ does not belong to it, then the complement is one of these four sets. So there are $8$ sets.
@@ -1489,7 +1496,7 @@ For each set, the four numbers fill the odd places in $4!$ ways, and the others 
     },
     "ch-20ai": {
       kind: "practice", slug: "2020-aime-i-5", answer: "52", prompt: "Enter a number.",
-      hints: [String.raw`Go backward: take the cards in ascending order, pull one card out and put it back somewhere.`, String.raw`Some rows are built more than once. Which ones, and how often?`],
+      hints: [String.raw`Which rows do you get from $123456$ by moving one card to another place?`, String.raw`Some rows are built more than once. Which ones, and how often?`],
       solution: String.raw`First we count the rows in which five of the cards can be left in ascending order. Each of them comes from the row $123456$: we take one card out ($6$ ways) and put it back in one of the $6$ places in the row of the other five. These are $36$ descriptions, but some rows have more than one.
 - The row $123456$ itself is built $6$ times, once with each card.
 - If a card moves by exactly one place, two neighbors are exchanged, like $213456$. The same row is built with the other one of the two cards. There are $5$ pairs of neighbors, each built twice, so $10$ descriptions.

@@ -212,7 +212,10 @@ Chapter G2.11 describes points by direction and distance, a parametrization of t
 
 ### Reference cards
 
-Short reference versions: [[conic-parametric]], [[harmonic-addition]], [[relative-motion]] and [[pythagorean-triples]].`
+- [[conic-parametric]] Parametrizations of lines, circles and ellipses, with their ranges.
+- [[harmonic-addition]] Writing $a\cos t+b\sin t$ as one cosine of amplitude $\sqrt{a^2+b^2}$.
+- [[relative-motion]] Two moving points reduced to one by watching from the first.
+- [[pythagorean-triples]] The rational parametrization of the circle and the triples it gives.`
   },
   items: {
     "c-open": {

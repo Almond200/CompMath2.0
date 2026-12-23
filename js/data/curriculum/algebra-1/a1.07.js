@@ -475,7 +475,15 @@ In {{ref:fig:sum}} we see the graph of $y=x+\frac1x$. For large $x$ the part $\f
 
 ### Where this goes next
 
-We compared the sizes of $\frac ap$ and $\frac aq$, and the sign of $pq$ decided the result. In the next chapter such questions are the main topic. We solve inequalities, also with $x$ in the denominator, we work with absolute values, and we find largest and smallest values.`
+We compared the sizes of $\frac ap$ and $\frac aq$, and the sign of $pq$ decided the result. In Chapter A1.8 such questions are the main topic. We solve inequalities, also with $x$ in the denominator, we work with absolute values, and we find largest and smallest values.
+
+### Reference cards
+
+- [[transforming-equations]] Clearing denominators, and keeping only the solutions that are not forbidden.
+- [[setting-up-proportions]] Two equal fractions and their cross products.
+- [[reciprocal-power-sums]] The number $x+\frac1x$ and the sums of powers built from it.
+- [[substitute-repeated-block]] A name for a fraction that appears several times.
+- [[work-rates]] Times as fractions of a job, and rates that add.`
   },
   items: {
     "c-open": {
@@ -618,7 +626,7 @@ Now only powers of $x^3=2$ occur. The value is $\frac{8+16+1}{1+4}=5$.`
     },
     "p-17o": {
       kind: "practice", slug: "2017-columbus-state-tournament-19", answer: "A", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Multiply by $a+1$. How can you get rid of $a^2$?`],
+      hints: [String.raw`Once the fraction is cleared, how can the second equation remove $a^2$?`],
       solution: String.raw`We look for rational $p$ and $q$. Multiply by $a+1$: $a+2=pa^2+(p+q)a+q$. Replace $a^2$ by $\frac{3a+8}2$:
 $$a+2=\left(\tfrac52p+q\right)a+(4p+q).$$
 The discriminant of $2a^2-3a-8$ is $73$, so $a$ is irrational. Since $p$ and $q$ are rational, the coefficients of $a$ and the constants must agree: $\frac52p+q=1$ and $4p+q=2$. So $p=\frac23$ and $q=-\frac23$. The sum is $0$, choice (A).`
@@ -967,7 +975,7 @@ So $t=12$, which is allowed. The equation $x^2-20x-12=0$ has a positive discrimi
     },
     "p-04c": {
       kind: "practice", slug: "2004-columbus-state-tournament-38", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Bring the terms with $x-3$ in the denominator and $x-2$ in the denominator to one side. What do the two sides have in common?`],
+      hints: [String.raw`Which terms have $x-3$ in the denominator, and which have $x-2$? What do the two groups have in common?`],
       solution: String.raw`Sort the terms and add on each side:
 $$\begin{aligned}\frac{x-3}2+\frac{x-2}3&=\frac2{x-3}+\frac3{x-2},\\\frac{5x-13}6&=\frac{5x-13}{(x-3)(x-2)}.\end{aligned}$$
 Either $5x-13=0$, or we may divide by this factor and get $(x-3)(x-2)=6$. The second equation is $x^2-5x=0$ with the solutions $0$ and $5$. So the solutions are $0$, $5$ and $\frac{13}5$, and the wanted product is $13$, choice (E).`
@@ -1101,7 +1109,7 @@ In {{ref:fig:pass}} the lines for $c=4$ and $c=-4$ touch the hyperbola. The line
     },
     "p-02d": {
       kind: "practice", slug: "2002-columbus-state-tournament-40", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Multiply $f(x)$ by $3$. Can you split off a whole part now?`],
+      hints: [String.raw`Which multiple of $f(x)$ has a whole part that is easy to split off?`],
       solution: String.raw`Let $y=f(x)$ with integers $x$ and $y$. Then
 $$3y=\frac{6x+6}{3x-1}=2+\frac8{3x-1}.$$
 So $3x-1$ divides $8$. The divisors of $8$ of the form $3x-1$ are $2$, $8$, $-1$, $-4$. They belong to $x=1,3,0,-1$, with the values $y=2,1,-2,0$. All are integers, so there are $4$ points, choice (c).`
@@ -1206,14 +1214,14 @@ So the least value of the fraction is $\frac{21}{10}$.`
     },
     "r-17j": {
       kind: "practice", slug: "2017-utah-state-math-contest-junior-39", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`What happens when you multiply the given equation by $x+y+z$?`],
+      hints: [String.raw`How are $\frac{x^2}{y+z}$ and $\frac x{y+z}$ related?`],
       solution: String.raw`Multiply the given equation by $x+y+z$. In the first term write this factor as $x+(y+z)$:
 $$\frac{x\left(x+(y+z)\right)}{y+z}=\frac{x^2}{y+z}+x.$$
 The other terms work in the same way. The left side is the wanted sum plus $x+y+z$, and the right side is $x+y+z$. So the wanted sum is $0$, choice (d).`
     },
     "ch-66a": {
       kind: "practice", slug: "1966-ahsme-33", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`What do you get when you add the two fractions on the left, and then the two on the right?`, String.raw`What can you say when both sides have the same numerator?`],
+      hints: [String.raw`What do the two sides look like as single fractions?`, String.raw`What can you say when both sides have the same numerator?`],
       solution: String.raw`Add on each side:
 $$\frac{a(x-a)+b(x-b)}{ab}=\frac{b(x-b)+a(x-a)}{(x-a)(x-b)}.$$
 Both numerators are $N=(a+b)x-(a^2+b^2)$. Here $a+b\ne0$, because $|a|\ne|b|$. There are two cases.
@@ -1236,7 +1244,7 @@ Such numbers exist, for example $x=1$, $y=-\frac12$, $z=-2$. All three sums are 
     },
     "ch-51a": {
       kind: "practice", slug: "1951-ahsme-44", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`How do the equations look when you take reciprocals on both sides?`],
+      hints: [String.raw`What does $\frac{x+y}{xy}$ split into?`],
       solution: String.raw`Take reciprocals. This is allowed because $a,b,c$ are not $0$:
 $$\begin{aligned}\frac1x+\frac1y&=\frac1a,\\\frac1x+\frac1z&=\frac1b,\\\frac1y+\frac1z&=\frac1c.\end{aligned}$$
 Add the first two and subtract the third:
@@ -1245,14 +1253,14 @@ So $x=\frac{2abc}{ac+bc-ab}$, choice (E).`
     },
     "ch-92a": {
       kind: "practice", slug: "1992-ahsme-16", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Equal ratios can be added. Which sum makes $z$ disappear?`],
+      hints: [String.raw`Which combination of the three fractions makes $z$ disappear?`],
       solution: String.raw`By the theorem on equal ratios (A1.3.1), adding all numerators and all denominators does not change the common value. The denominators have the sum $(x-z)+z+y=x+y$, which is not $0$. The numerators have the sum $y+(x+y)+x=2(x+y)$. So the common value is $2$, and $\frac xy=2$, choice (E).
 
 Such numbers exist: $x=4$, $y=2$, $z=3$ gives $\frac21=\frac63=\frac42$.`
     },
     "ch-22c": {
       kind: "practice", slug: "2022-chmmc-individual-2", answer: "11", prompt: "Enter a number.",
-      hints: [String.raw`Work with the part of the sink per minute. What is the rate of the two faucets together?`, String.raw`How can you get the rate of the drain from three rates without knowing each faucet?`],
+      hints: [String.raw`What part of the sink fills per minute in each case? What is the rate of the two faucets together?`, String.raw`How can you get the rate of the drain from three rates without knowing each faucet?`],
       solution: String.raw`Let $r$, $b$ and $d$ be the parts of the sink per minute for the red faucet, the blue faucet and the drain. Then $r-d=\frac15$ and $b-d=\frac1{10}$. The $15$ seconds are $\frac14$ minute, so $r+b=4$.
 
 Add the first two: $r+b-2d=\frac3{10}$. So $2d=\frac{37}{10}$ and $d=\frac{37}{20}$. A third of the sink is emptied in

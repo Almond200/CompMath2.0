@@ -678,7 +678,16 @@ If all terms are positive, or if we only split a sum into finitely many sums tha
 
 ### Where this goes next
 
-In this chapter the sum $1+r+\dots+r^{n-1}$ factored $r^n-1$. This is an identity between two polynomials. In the last chapter of the volume we study polynomials themselves. We divide them, we connect their factors with their roots, and we get relations like those of Vieta for degree three.`
+In this chapter the sum $1+r+\dots+r^{n-1}$ factored $r^n-1$. This is an identity between two polynomials. In Chapter A1.10, the last chapter of the volume, we study polynomials themselves. We divide them, we connect their factors with their roots, and we get relations like those of Vieta for degree three.
+
+### Reference cards
+
+- [[arithmetic-series]] Terms and sums of an arithmetic sequence.
+- [[geometric-series]] Terms and sums of a geometric sequence, finite and infinite.
+- [[telescoping]] Sums of differences of neighbors, where only the ends survive.
+- [[power-sums]] The sums of the first $n$ squares and cubes.
+- [[first-order-recurrence]] Multiply and add, measured from the fixed number.
+- [[cycle-hunting]] A repeating state and the period it gives.`
   },
   items: {
     "c-open": {
@@ -854,7 +863,7 @@ This gives $21k+7=20k+10$ and $k=3$. Then $m=\frac{320}{10}=32$ and $n=19$. The 
     },
     "p-64a": {
       kind: "practice", slug: "1964-ahsme-28", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Write the sum with $a$ and $n$. Which factor does it contain?`],
+      hints: [String.raw`What is the sum in terms of the first term $a$ and $n$? Which factor does it contain?`],
       solution: String.raw`With the first term $a$ the sum is $n\cdot\frac{a+a+2(n-1)}2=n(a+n-1)=153$. So $n$ is a divisor of $153=3^2\cdot17$, and for every divisor $n$ the number $a=\frac{153}n-n+1$ is an integer. The divisors greater than $1$ are $3,9,17,51,153$. There are $5$, choice (D).`
     },
     "p-23j": {
@@ -1189,14 +1198,14 @@ So the sum is $\frac12\left(\frac1{1\cdot2}-\frac1{(n+1)(n+2)}\right)$. It is th
     },
     "t-24g": {
       kind: "practice", slug: "2024-girls-in-math-at-yale-individual-5", answer: "716", prompt: "Enter a number.",
-      hints: [String.raw`Multiply the outer two factors, and multiply the inner two. What do the results have in common?`],
+      hints: [String.raw`What do the products $(k-1)(k+2)$ and $k(k+1)$ have in common?`],
       solution: String.raw`We have $(k-1)(k+2)=k^2+k-2$ and $k(k+1)=k^2+k$. With $m=k^2+k-1$ the product is $(m-1)(m+1)=m^2-1$. So the root is $\sqrt{m^2}=m$, because $m$ is positive for $k\ge1$. Now add:
 $$\sum_{k=1}^{12}(k^2+k-1)=\frac{12\cdot13\cdot25}6+\frac{12\cdot13}2-12.$$
 This is $650+78-12=716$.`
     },
     "t-17m": {
       kind: "practice", slug: "2017-mbmt-upper-algebra-7", answer: "264", prompt: "Enter a number.",
-      hints: [String.raw`First find the average at the end of a complete group of equal numbers.`],
+      hints: [String.raw`What is the average at the end of a complete group of equal numbers?`],
       solution: String.raw`After the complete group of the number $m$ we have $\frac{m(m+1)}2$ numbers with the sum $1^2+2^2+\dots+m^2$. The average is $\frac{m(m+1)(2m+1)}6\div\frac{m(m+1)}2=\frac{2m+1}3$.
 
 For $m=22$ this is $\frac{45}3=15$, and for $m=23$ it is $\frac{47}3$. We want $\frac{46}3$, so we stop inside the group of the number $23$. After the group of $22$ there are $253$ numbers with the sum $253\cdot15=3795$. Add $j$ times the number $23$:
@@ -1378,7 +1387,7 @@ The next term depends on three terms, and the triple $0,0,1$ comes back after $7
     },
     "s-25a": {
       kind: "practice", slug: "2025-amc-10a-5", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`At which places does the number $1$ stand? Look at the distances between them.`],
+      hints: [String.raw`At which places does the number $1$ stand, and how far apart are they?`],
       solution: String.raw`The number $1$ stands at the places $1,3,7,13,\dots$ Between two $1$s the sequence climbs to $2$, then to $3$, then to $4$, and comes down again. A climb to $m$ and back takes $2(m-1)$ steps. So the $1$ after the climb to $m$ stands at
 $$1+2(1+2+\dots+(m-1))=1+m(m-1).$$
 For $m=45$ this is $1+45\cdot44=1981$. The next climb goes to $46$ and takes $45$ steps upwards. From place $1981$ to place $2025$ there are $44$ steps, all upwards. So the term is $45$, choice (E).`
@@ -1516,7 +1525,7 @@ There is also a way without the infinite sum. In every round the three parts hav
     },
     "i-22h": {
       kind: "practice", slug: "2022-hmmt-november-general-4", answer: "3/40", prompt: "Enter a fraction.",
-      hints: [String.raw`Multiply the second series by $x$ and subtract the result from it.`],
+      hints: [String.raw`How do the coefficients $4,44,444,\dots$ grow from one to the next?`],
       solution: String.raw`Let $A=4+4x+4x^2+\cdots=\frac4{1-x}$, and let $B$ be the second sum. Multiply $B$ by $x$ and subtract:
 $$B-xB=4+40x+400x^2+\cdots=\frac4{1-10x}.$$
 So $B=\frac4{(1-x)(1-10x)}$. The condition $B=4A$ becomes $\frac1{1-10x}=4$. So $1-10x=\frac14$ and $x=\frac3{40}$. This is less than $0.1$, so all sums exist.`
@@ -1535,7 +1544,7 @@ So $B=\frac4{(1-x)(1-10x)}$. The condition $B=4A$ becomes $\frac1{1-10x}=4$. So 
     },
     "i-05i": {
       kind: "practice", slug: "2005-aime-ii-3", answer: "802", prompt: "Enter a number.",
-      hints: [String.raw`What do you get when you divide the sum of the squares by the sum of the terms?`],
+      hints: [String.raw`The two sums have the denominators $1-r$ and $1-r^2$. What do these denominators have in common?`],
       solution: String.raw`Let $a$ be the first term. The sums are $\frac a{1-r}=2005$ and $\frac{a^2}{1-r^2}=20050$. Their quotient is $\frac a{1+r}=10$. So
 $$2005(1-r)=a=10(1+r).$$
 This gives $1995=2015r$ and $r=\frac{1995}{2015}=\frac{399}{403}$. Since $399=3\cdot7\cdot19$ and $403=13\cdot31$, the fraction is in lowest terms. So $m+n=802$.`
@@ -1652,7 +1661,7 @@ Up to our number there are $500{,}000$ listed and $496{,}506$ skipped integers. 
     },
     "ch-87i": {
       kind: "practice", slug: "1987-aime-11", answer: "486", prompt: "Enter a number.",
-      hints: [String.raw`The sum of $k$ consecutive integers is $k$ times an average. Multiply by $2$ to avoid fractions.`, String.raw`If the integers are positive, which of the two factors is larger?`],
+      hints: [String.raw`The sum of $k$ consecutive integers is $k$ times an average. What does twice the sum factor into?`, String.raw`If the integers are positive, which of the two factors is larger?`],
       solution: String.raw`Let $a$ be the first integer. Then
 $$k\cdot(2a+k-1)=2\cdot3^{11}.$$
 Since $a\ge1$, the second factor is greater than $k$. So $k^2<2\cdot3^{11}=354{,}294$, and $k<596$.
@@ -1672,7 +1681,7 @@ It is not allowed to put $n=11$ into the ratio. This gives the ratio of two sums
     },
     "ch-10r": {
       kind: "practice", slug: "2010-arml-individual-7", answer: "61", prompt: "Enter a number.",
-      hints: [String.raw`What happens to an arithmetic sequence when you take differences? What happens to a geometric one?`, String.raw`Take differences twice.`],
+      hints: [String.raw`What happens to an arithmetic sequence when you take differences? What happens to a geometric one?`, String.raw`What remains of $c_n$ after two rounds of differences?`],
       solution: String.raw`In the first differences of $c_n$ the arithmetic part gives a constant. In the second differences it gives $0$. A geometric sequence with the ratio $r$ has differences $b_n(r-1)$, which are geometric with the same ratio. So the second differences of $c_n$ are geometric with the ratio $r$.
 
 | $c_n$ | $1$ | $4$ | $15$ | $2$ |
@@ -1686,7 +1695,7 @@ Such sequences exist: $b_n(r-1)^2=16b_n$ gives $b_1=\frac12$, and then the arith
     },
     "ch-16h": {
       kind: "practice", slug: "2016-hmmt-november-general-5", answer: "2/3", prompt: "Enter the value of the infinite product.",
-      hints: [String.raw`Look at the numbers $a_n-1$.`, String.raw`Multiply the product from $a_1$ on by $1-\frac14$. What happens to the first factors?`],
+      hints: [String.raw`Look at the numbers $a_n-1$.`, String.raw`Which factor put in front of $a_1a_2a_3\cdots$ makes the product collapse?`],
       solution: String.raw`The sign $\prod$ means a product, as $\sum$ means a sum. Here the product runs without end.
 
 Let $b_n=a_n-1$. Then $b_n=b_{n-1}^2$ and $b_0=-\frac12$. So $b_1=\frac14$, $b_2=\frac1{16}$, $b_3=\frac1{256}$, and so on: each number is the square of the one before it. We look for
@@ -1697,7 +1706,7 @@ With $n$ brackets we get $1-b_{n+1}$. This approaches $1$. So the brackets have 
     },
     "ch-19b": {
       kind: "practice", slug: "2019-bmmt-individual-20", answer: "21/2", prompt: "Enter a fraction.",
-      hints: [String.raw`The numbers $1,2,4,\dots,2^{20}$ can be paired so that each pair has the same product.`, String.raw`Calculate $f\left(\frac Nx\right)$ with $N=2^{20}$, and bring it to the denominator of $f(x)$.`],
+      hints: [String.raw`How can the numbers $1,2,4,\dots,2^{20}$ be paired so that each pair has the same product?`, String.raw`What is $f\left(\frac Nx\right)$ with $N=2^{20}$, and what is its sum with $f(x)$?`],
       solution: String.raw`Let $N=2^{20}$. Then $f(x)=\dfrac{\frac N2x+N}{x^2+Nx+N}$. Put $\frac Nx$ in place of $x$ and multiply above and below by $\frac{x^2}N$:
 $$f\left(\frac Nx\right)=\frac{\frac N2x+x^2}{N+Nx+x^2}.$$
 The denominators are the same. Add:
@@ -1706,7 +1715,7 @@ The $21$ numbers $1,2,\dots,2^{20}$ form ten pairs with the product $N$, and $2^
     },
     "ch-20m": {
       kind: "practice", slug: "2020-mmaths-individual-8", answer: "257", prompt: "Enter a number.",
-      hints: [String.raw`Add $1$ to both sides of $a_ib_i-a_i-b_i=0$ and factor.`, String.raw`Express $a_{i+1}-1$ with $a_i-1$.`],
+      hints: [String.raw`Which product is hidden in $a_ib_i-a_i-b_i$?`, String.raw`How is $a_{i+1}-1$ related to $a_i-1$?`],
       solution: String.raw`The first condition is $(a_i-1)(b_i-1)=1$. This suggests that we look at $u_i=a_i-1$. Then $b_i-1=\frac1{u_i}$.
 
 Since $a_ib_i=a_i+b_i$, the numerator of the rule is $2-a_i-b_i=(1-a_i)+(1-b_i)$. So
@@ -1715,7 +1724,7 @@ This means $u_{i+1}=u_i^2$. Each step squares. We start with $u_1=2^{-1/4}$, and
     },
     "ch-17h": {
       kind: "practice", slug: "2017-hmmt-february-algebra-and-number-theory-2", answer: "1/1624", prompt: "Enter a fraction.",
-      hints: [String.raw`Describe the triple by $a$ and by the two gaps.`, String.raw`When the gaps are free, the sum is a product of three geometric sums.`],
+      hints: [String.raw`What are the two gaps between $a$, $b$ and $c$, and which values can they take?`, String.raw`When the gaps are free, how does the sum split?`],
       solution: String.raw`The condition $a<b<c$ connects the three numbers. Free variables are easier. Let $b=a+i$ and $c=a+i+j$. Then $a,i,j$ can be any positive integers, and each triple occurs exactly once.
 
 The term becomes
@@ -1725,7 +1734,7 @@ $$\frac1{29}\cdot\frac1{14}\cdot\frac14=\frac1{1624}.$$`
     },
     "ch-19h": {
       kind: "practice", slug: "2019-hmmt-november-theme-8", answer: "49/3", prompt: "Enter a fraction.",
-      hints: [String.raw`How much does each of the three Krits take in one round, if Omkar left $y$ pints?`, String.raw`Let $z$ be the amount before the last time Omkar takes soup, and go backwards from there.`],
+      hints: [String.raw`How much does each of the three Krits take in one round, if Omkar left $y$ pints?`, String.raw`Let $z$ be the amount before the last time Omkar takes soup. What was there one round earlier?`],
       solution: String.raw`Suppose that Omkar took one pint and left $y$ pints. The first Krit takes $\frac y6$. The second takes $\frac15$ of $\frac{5y}6$, which is $\frac y6$ again. The third takes $\frac14$ of $\frac{4y}6$, again $\frac y6$. So all three Krits always get the same amount, and $\frac y2$ is left.
 
 So a round changes the amount $x$ into $\frac{x-1}2$. After $n$ full rounds an amount $z$ with $0<z\le1$ is left, and Omkar takes all of it. (If $z$ were $1$, he would take one pint and nothing would be left.) Backwards the rule is $x\to2x+1$. Its fixed number is $-1$, so the amount before the $n$ rounds is

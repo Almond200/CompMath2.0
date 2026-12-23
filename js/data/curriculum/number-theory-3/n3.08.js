@@ -46,7 +46,7 @@ __Proof.__ 1. Column $j$ receives $\sigma_j+c_j$ units of $b^j$. It keeps the re
 
 3. Part 3 restates part 1. The range of $\sigma_j$ is that of a sum of $k$ digits.
 
-4. Summing part 1 times $b^j$ over $j<L$, the carries telescope: $\sum_j\sigma_jb^j=\sum_{j<L}z_jb^j+c_Lb^L$.
+4. Summing part 1 times $b^j$ over $j<L$, the carries telescope: $\sum_j\sigma_jb^j=\sum_{j<L}z_jb^j+c_Lb^L$. $\square$
 
 For two summands in base $10$ every carry is $0$ or $1$, and the leading digit of a longer total is $1$. Part 3 is the useful direction in most problems. The total's digits are given, the carries are unknown, and each column's digit sum follows from the two carries around it. A problem becomes a short list of carry patterns, each of which fixes every column sum.
 
@@ -83,7 +83,7 @@ and $T$ has $c_n$ as its digit in column $n$ (with no digit above it).
 4. __Counting.__ For $0\le s\le18$ the number of ordered pairs of digits with sum $s$ is $s+1$ if $s\le9$ and $19-s$ if $s\ge10$. If the first digit of the pair must be at least $1$, subtract $1$ when $s\le9$.
 :::
 
-__Proof.__ The column equations are {{ref:column}} with $k=2$, and $s_j=s_{n-1-j}$ because both columns hold $d_j$ and $d_{n-1-j}$. Parts 2 and 3 restate these equations for the middle columns. For part 4, a pair $(u,s-u)$ needs $\max(0,s-9)\le u\le\min(9,s)$, and $u\ge1$ removes only $u=0$, which is possible when $s\le9$.
+__Proof.__ The column equations are {{ref:column}} with $k=2$, and $s_j=s_{n-1-j}$ because both columns hold $d_j$ and $d_{n-1-j}$. Parts 2 and 3 restate these equations for the middle columns. For part 4, a pair $(u,s-u)$ needs $\max(0,s-9)\le u\le\min(9,s)$, and $u\ge1$ removes only $u=0$, which is possible when $s\le9$. $\square$
 
 The equations are solved from both ends at once. The units column gives $s_0$ and $c_1$ in terms of $t_0$. The top column then uses the same $s_0$ and reveals $c_{n-1}$. Then come $s_1$ and $c_2$ from below and $c_{n-2}$ from above, and so on inward. The last step is the seam or the central column, and it is where a target usually fails. Once the carries are fixed, every $s_j$ is known, and the count is a product of the pair counts of part 4.
 
@@ -129,7 +129,7 @@ __Proof.__ Column $j$ gives $\sigma_j+c_j=z_j+10c_{j+1}$, with $c_0=0$.
 
 2. Multiply column $j$ by $(-1)^j$ and sum. The term $(-1)^jc_j$ is $-(-1)^{j-1}c_j$, so the carries on the left sum to $-\sum_j(-1)^jc_{j+1}$. Hence $\sum_j(-1)^j\sigma_j-A(z)=11\sum_j(-1)^jc_{j+1}$.
 
-3. Add $n$ and $1$: the $t$ trailing nines each carry once, and nothing else does. Part 1 with $S(1)=1$ gives $S(n)+1-S(n+1)=9t$.
+3. Add $n$ and $1$: the $t$ trailing nines each carry once, and nothing else does. Part 1 with $S(1)=1$ gives $S(n)+1-S(n+1)=9t$. $\square$
 
 Part 1 counts carries; part 2 also records where they happen. A carry out of an even column (units, hundreds, ...) adds $11$, a carry out of an odd column subtracts $11$. Two additions with the same number of carries can therefore differ in their alternating sums.
 
@@ -176,7 +176,7 @@ __Proof.__ 1. If $W=d\,b^{k-1}+W'$ with $W'<b^{k-1}$, the rotation is $bW'+d=bW-
 
 3. If $r$ rotations return the word, its digits repeat with period $r$, and the least such $r$ divides $k$ by part 2. So the word is a block $U$ of length $r$ repeated, and $U$ itself has no smaller period. The value is $U\left(1+b^r+b^{2r}+\cdots\right)=U\cdot\frac{b^k-1}{b^r-1}$.
 
-4. By part 3, each of the $b^k$ words has a least period $d\mid k$, and the words of least period $d$ correspond to the primitive words of length $d$. So $\sum_{d\mid k}P(d)=b^k$, and Möbius inversion (N3.4.4) gives the formula. A primitive word has $k$ distinct rotations, all primitive.
+4. By part 3, each of the $b^k$ words has a least period $d\mid k$, and the words of least period $d$ correspond to the primitive words of length $d$. So $\sum_{d\mid k}P(d)=b^k$, and Möbius inversion (N3.4.4) gives the formula. A primitive word has $k$ distinct rotations, all primitive. $\square$
 
 Two cautions come with part 2. The congruence alone cannot tell the zero word from the all-$(b-1)$ word, since both values are $\equiv0\pmod M$. And a statement about "numbers" whose digits rotate must say whether a leading zero is allowed: the block of $\frac1{17}$ is the word $0588235294117647$, but as a number it has $15$ digits.
 
@@ -222,7 +222,7 @@ __Proof.__ 1. The completions of a prefix are the strings that make the whole nu
 
 2. This is the place-value expansion grouped in pairs.
 
-3. Write the numeral as $Hb^t+L$ with $L<b^t$. If $m\mid b^t$, it is $\equiv L$. If $b^t\equiv-1$, each block of $t$ digits enters with a sign that alternates.
+3. Write the numeral as $Hb^t+L$ with $L<b^t$. If $m\mid b^t$, it is $\equiv L$. If $b^t\equiv-1$, each block of $t$ digits enters with a sign that alternates. $\square$
 
 Part 3 handles a modulus that shares a factor with the base. Split it as $m=m_1m_2$, where $m_1$ divides a power of $b$ and $\gcd(m_2,b)=1$. The factor $m_1$ is a condition on the last few digits. The factor $m_2$ is a remainder carried through the whole numeral.
 
@@ -267,7 +267,7 @@ __Proof.__ 1. Each term $d_ix^i$ is nondecreasing for $x\ge0$, and $d_kx^k$ is s
 
 3. $b-c$ divides $b^i-c^i$ for every $i$.
 
-4. $\frac1n$ terminates in base $b$ exactly when $\frac{b^t}n$ is an integer for some $t$, that is, when $n\mid b^t$. If every prime of $n$ divides $b$, a large $t$ works, and if a prime of $n$ does not divide $b$, it divides no power of $b$.
+4. $\frac1n$ terminates in base $b$ exactly when $\frac{b^t}n$ is an integer for some $t$, that is, when $n\mid b^t$. If every prime of $n$ divides $b$, a large $t$ works, and if a prime of $n$ does not divide $b$, it divides no power of $b$. $\square$
 
 Part 1 often settles a problem by itself: a numeral read in a smaller base names a smaller number. Part 3 is the remainder of a polynomial: a divisibility question about $P(b)$ for all bases at once becomes a question about a fixed number. Part 4 says that termination depends only on which primes divide the base. So a sum over bases is organized by the set of primes the base contains, and nothing else about the base matters.
 
@@ -313,16 +313,19 @@ A two-digit palindrome $dd$ in base $b$ is $d(b+1)$. A three-digit palindrome $d
 - "How many numerals divisible by $m$": a running remainder, and part 3 of {{ref:states}} when $m$ shares a factor with the base.
 - An unknown base: monotonicity first, then the size bound, then remainders modulo $b\pm1$.
 
+### Where this goes next
+
+Chapter N3.9 turns from digits to floors. A floor sum is a lattice count shortened like a step of the Euclidean algorithm, and the quotients $\left\lfloor\frac Nk\right\rfloor$ fall into blocks, another way to reduce an infinite question to finitely many states.
+
 ### Reference cards
 
-- [[digit-sum-carries]] Digit sums and carries.
+- [[digit-sum-carries]] How each carry lowers the digit sum.
 - [[numeral-as-polynomial]] A numeral as a polynomial in its base.
 - [[base-conversion]] Converting between bases.
-- [[repeating-decimals]] Repeating decimals.
-- [[terminating-decimals]] Terminating decimals.
-- [[divisibility-rules]] Divisibility rules.
-- [[palindromes]] Palindromes.
-- [[multiplicative-order]] Multiplicative order.`
+- [[repeating-decimals]] The period of a repeating decimal.
+- [[terminating-decimals]] When a fraction terminates.
+- [[divisibility-rules]] Divisibility tests read from the digits.
+- [[palindromes]] Numbers that read the same in both directions.`
   },
   items: {
     "e-open": {

@@ -40,9 +40,9 @@ Hence, if $O_1\ne O_2$, the equation $\sigma_1(P)=\sigma_2(P)$ holds exactly on 
 $$MP^2=\tfrac12\left(R_1^2+R_2^2\right)-\tfrac14\,O_1O_2^2.$$
 :::
 
-The pedal area formula gives $\sigma_i(P)=R_i^2-O_iP^2=-p_i(P)$, and subtracting gives the identity. When the centers differ, $p_1-p_2$ is zero exactly on the radical axis (G3.3.1), and the identity turns that statement into one about $\sigma_1-\sigma_2$, in both directions. When the centers coincide, $p_2(P)-p_1(P)=R_1^2-R_2^2$ at every point, a constant that is zero or never zero. For the last statement,
+__Proof.__ The pedal area formula gives $\sigma_i(P)=R_i^2-O_iP^2=-p_i(P)$, and subtracting gives the identity. When the centers differ, $p_1-p_2$ is zero exactly on the radical axis (G3.3.1), and the identity turns that statement into one about $\sigma_1-\sigma_2$, in both directions. When the centers coincide, $p_2(P)-p_1(P)=R_1^2-R_2^2$ at every point, a constant that is zero or never zero. For the last statement,
 $$\sigma_1+\sigma_2=R_1^2+R_2^2-\left(O_1P^2+O_2P^2\right),$$
-and the median length (G2.5.5) in triangle $O_1PO_2$ gives $O_1P^2+O_2P^2=2MP^2+\tfrac12O_1O_2^2$. The same identity holds when $P$ is on the line $O_1O_2$, by expanding in coordinates. Setting the sum to zero gives the circle.
+and the median length (G2.5.5) in triangle $O_1PO_2$ gives $O_1P^2+O_2P^2=2MP^2+\tfrac12O_1O_2^2$. The same identity holds when $P$ is on the line $O_1O_2$, by expanding in coordinates. Setting the sum to zero gives the circle. $\square$
 
 ### Unsigned areas
 
@@ -99,7 +99,7 @@ The balance certificate of G3.10.2 was proved in the plane, but its proof used o
 Let $A_1,\dots,A_n$ be points in space with positive weights $w_i$, and let $P$ be a point different from all of them, with $u_i$ the unit vector from $P$ toward $A_i$. If $\sum_iw_iu_i=0$, then $P$ minimizes $\sum_iw_i\,XA_i$ over all points $X$ of space.
 :::
 
-Multiply the inequality for each $A_i$ by $w_i$ and add. The terms $(P-X)\cdot\sum_iw_iu_i$ cancel, and what is left is $\sum_iw_i\,XA_i\ge\sum_iw_i\,PA_i$.
+__Proof.__ Multiply the inequality for each $A_i$ by $w_i$ and add. The terms $(P-X)\cdot\sum_iw_iu_i$ cancel, and what is left is $\sum_iw_i\,XA_i\ge\sum_iw_i\,PA_i$. $\square$
 
 The certificate is what makes a symmetric candidate a minimum. Symmetry suggests a point, often the centroid, but symmetry alone proves nothing: the corner tetrahedron of {{ref:c-corner}} has a centroid that is not the minimizer. When the unit vectors balance, the candidate is certified; when they do not, their sum points in the direction in which the sum of distances decreases fastest, and the minimum is elsewhere.
 
@@ -133,7 +133,9 @@ $$\sqrt{(x_1-x_2)^2\sec^2\theta+(y_1-y_2)^2},$$
 and the area of a region of $\Pi$ is $\sec\theta$ times the area of its shadow.
 :::
 
-The squared distance is $\Delta x^2+\Delta y^2+\Delta x^2\tan^2\theta=\Delta x^2\sec^2\theta+\Delta y^2$. So the map $(x,y)\mapsto(x\sec\theta,y)$ carries the shadow, with lengths measured in $\Pi$, to an ordinary plane with ordinary lengths. It stretches the $x$-direction by $\sec\theta$ and leaves the $y$-direction alone, so it multiplies areas by $\sec\theta$. In these coordinates $(u,y)=(x\sec\theta,y)$ every planar test applies unchanged ({{ref:fig:tilt}}).
+__Proof.__ The squared distance is $\Delta x^2+\Delta y^2+\Delta x^2\tan^2\theta=\Delta x^2\sec^2\theta+\Delta y^2$. So the map $(x,y)\mapsto(x\sec\theta,y)$ carries the shadow, with lengths measured in $\Pi$, to an ordinary plane with ordinary lengths. It stretches the $x$-direction by $\sec\theta$ and leaves the $y$-direction alone, so it multiplies areas by $\sec\theta$. $\square$
+
+In these coordinates $(u,y)=(x\sec\theta,y)$ every planar test applies unchanged ({{ref:fig:tilt}}).
 
 {{item:e-tilt}}
 
@@ -293,16 +295,9 @@ The volume review that follows revisits all twelve chapters with problems not us
 - [[pedal-triangle]] The pedal triangle and its area.
 - [[radical-axis]] The radical axis of two circles.
 - [[power-of-a-point]] Power of a point with respect to a circle.
-- [[euler-distance-theorem]] The distance between the circumcenter and the incenter.
 - [[incenter-excenter-lemma]] The arc midpoint equidistant from the incenter and the vertices.
-- [[apollonius-theorem]] The median length.
-- [[fermat-point]] The point minimizing the sum of distances.
 - [[plane-cross-section]] Sections of solids by planes.
 - [[point-plane-distance]] The distance from a point to a plane.
-- [[sqrt-bc-inversion]] The $\sqrt{bc}$ inversion at a vertex.
-- [[mixtilinear-incircle]] Circles tangent to two sides and the circumcircle.
-- [[pitots-theorem]] Tangent lengths in a tangential polygon.
-- [[pole-polar]] Poles and polars.
 - [[casework-method]] Splitting into cases and recovering each one.`
   },
   items: {
@@ -1100,7 +1095,7 @@ The shorter base is $BC=L-\ell=10\sqrt7>0$, so the trapezoid exists.
       kind: "practice",
       slug: "2014-bmt-geometry-4",
       answer: "9+2sqrt(6)+4sqrt(3)",
-      hints: [String.raw`Order the spheres along the axis. How close can two consecutive centers be along the axis, given how far each center can be from the axis?`],
+      hints: [String.raw`With the spheres listed in order along the axis, how close can two consecutive centers be along it, given how far each center can be from the axis?`],
       solution: String.raw`__A bound for two spheres.__ A sphere of radius $r_i$ inside the cylinder has its center within $6-r_i$ of the axis: $3$, $2$, $1$ for radii $3$, $4$, $5$. Two spheres of radii $r_i$, $r_j$ whose centers are $d$ apart across the axis direction need an axial gap of at least $\sqrt{(r_i+r_j)^2-d^2}$, and $d\le(6-r_i)+(6-r_j)$.
 
 __A bound for the order.__ Number the spheres by the axial order of their centers, first, middle, last. The length is at least
@@ -1117,7 +1112,7 @@ A numerical search over all placements and orders finds nothing shorter.
       kind: "practice",
       slug: "2017-hmmt-february-geometry-7",
       answer: "sqrt(170)",
-      hints: [String.raw`The homothety at $P$ that takes $\omega$ to $\Gamma$ takes $Q$ to $R$. What does it do to the line $AB$, and where does that put $R$?`],
+      hints: [String.raw`Which map centered at $P$ takes $\omega$ to $\Gamma$, and what does it do to the tangent line $AB$ at $Q$?`],
       solution: String.raw`__Where $R$ is.__ The homothety at $P$ with ratio $\tfrac{17}7$ takes $\omega$ to $\Gamma$ and $Q$ to $R$. It takes the tangent $AB$ at $Q$ to the tangent to $\Gamma$ at $R$, parallel to $AB$. So $R$ is the midpoint of arc $AB$ not containing $P$, and it is on the perpendicular bisector of $AB$ ({{ref:fig:hmmt17}}).
 
 __Lengths.__ Let $AQ=3t$, $QB=t$, and $M$ the midpoint of $AB$, so $AM=2t$ and $QM=t$. Let $h=RM$. The homothety gives $PQ=\tfrac7{17}PR$ and $QR=\tfrac{10}{17}PR$, so $PQ=\tfrac7{10}QR$. The power of $Q$ in $\Gamma$ gives
@@ -1133,7 +1128,7 @@ $$\begin{aligned}\frac{AQ\cdot QR\cdot AR}{4[AQR]}&=\frac{\sqrt{1530}}7\cdot\fra
       kind: "practice",
       slug: "2024-bmt-geometry-10",
       answer: "343sqrt(2)/16",
-      hints: [String.raw`$EF$ is the polar of $A$ and $BC$ is tangent at $D$. Whose polar is $AD$, and so whose pole is $Q$?`, String.raw`The circle $AEF$ has diameter $AI$. What does that make the angle $ARI$?`],
+      hints: [String.raw`For the incircle, what are the polars of $A$ and of $P$, and so whose pole is $Q$?`, String.raw`The circle $AEF$ has diameter $AI$. What does that make the angle $ARI$?`],
       solution: String.raw`__Polars.__ With respect to the incircle (center $I$, radius $r$), $EF$ is the polar of $A$. $P$ is on $EF$, so $A$ is on the polar of $P$; $P$ is on the tangent $BC$ at $D$, so $D$ is on it too. Hence $AD$ is the polar of $P$ (G3.6.3), and $Q=EF\cap AD$, on the polars of both $A$ and $P$, is the pole of line $AP$. So $IQ\perp AP$, and the foot $R_0$ of that perpendicular satisfies $IQ\cdot IR_0=r^2$.
 
 __The point $R$.__ $\angle AEI=\angle AFI=90^\circ$, so the circle $AEF$ has diameter $AI$, and $R$ on it satisfies $\angle ARI=90^\circ$. So $R=R_0$, on ray $IQ$ beyond $Q$ ({{ref:fig:bmt24}}).
@@ -1187,7 +1182,7 @@ The same problem is Combinatorics and Geometry Problem 13 of the same contest.
       kind: "practice",
       slug: "2023-hmmt-february-geometry-8",
       answer: "sqrt(111)",
-      hints: [String.raw`$M$, the midpoint of $BC$, is also the midpoint of $DE$. Which homothety about $M$ takes $D$ to $C$ and $E$ to $B$?`],
+      hints: [String.raw`Which point is the midpoint of both $BC$ and $DE$, and which map centered there takes $D$ to $C$ and $E$ to $B$?`],
       solution: String.raw`__A homothety.__ Let $M$ be the midpoint of $BC$, also the midpoint of $DE$, with $MD=ME=\tfrac a6$ and $MB=MC=\tfrac a2$. The homothety about $M$ with ratio $-3$ takes $D$ to $C$, $E$ to $B$, and $A$ to the point $A'$ with $MA'=3MA$ on the other side of $BC$ ({{ref:fig:hmmt23}}). It keeps angles, so $\angle BA'C=\angle DAE=180^\circ-\angle BAC$.
 
 __A circle.__ $A$ and $A'$ are on opposite sides of $BC$ and their angles over $BC$ add to $180^\circ$, so $A$, $B$, $A'$, $C$ are concyclic. The power of $M$ gives $MA\cdot MA'=MB\cdot MC$:

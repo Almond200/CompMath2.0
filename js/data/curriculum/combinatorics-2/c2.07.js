@@ -328,7 +328,14 @@ Chapter C2.8 encodes these counts as generating functions: the cap of {{ref:thm-
 
 ### Reference cards
 
-Short reference versions: [[stars-bars-upper-bound]], [[grid-paths]], [[catalan-numbers]], [[ballot-problem]], [[multinomial-theorem]], [[multiset-permutations]], [[surjections]] and [[stirling-bell]].`
+- [[stars-bars-upper-bound]] Distributions with upper bounds, by inclusion-exclusion over the bounds.
+- [[grid-paths]] Lattice paths counted by a binomial coefficient.
+- [[catalan-numbers]] The Catalan numbers and the objects they count.
+- [[ballot-problem]] Paths that stay ahead, by reflection.
+- [[multinomial-theorem]] Multinomial coefficients and the expansion of a power of a sum.
+- [[multiset-permutations]] Arrangements of objects with repeats.
+- [[surjections]] Distributions that leave no box empty.
+- [[stirling-bell]] Partitions of a set into blocks.`
   },
   items: {
     "open-cap": {
@@ -771,6 +778,7 @@ __Count.__ $\binom{10}5=252$.`
     },
     "ch-aime22": {
       kind: "practice", slug: "2022-aime-i-9",
+      hints: [String.raw`What does an even number of blocks between two positions say about the positions themselves?`],
       answer: "247", prompt: "Enter $m+n$.",
       solution: String.raw`An even number of blocks between the two blocks of a color means their positions differ by an odd number: one position is odd and the other even. So an arrangement is even exactly when each color appears once among the six odd positions and once among the six even ones: $6!$ ways to fill the odd positions and $6!$ for the even ones. All arrangements number $\frac{12!}{2^6}$ by {{ref:thm-multi}}. The probability is
 $$\frac{6!\cdot6!\cdot2^6}{12!}=\frac{16}{231},$$
@@ -778,11 +786,13 @@ so $m+n=247$.`
     },
     "ch-aime09": {
       kind: "practice", slug: "2009-aime-i-9",
+      hints: [String.raw`Once the seven digits are in order, what is left to choose?`],
       answer: "420", prompt: "Enter the number of guesses.",
       solution: String.raw`A guess is a string of the seven digits, $\binom73=35$ orders, cut into three consecutive prices $A,B,C$ of $1$ to $4$ digits each (no price begins with $0$, since there are no zeros). The lengths satisfy $\ell_1+\ell_2+\ell_3=7$ with $1\le\ell_i\le4$; with $m_i=\ell_i-1$, $m_1+m_2+m_3=4$ with $m_i\le3$: $\binom62-3=12$ by {{ref:thm-cap}}. So there are $35\cdot12=420$ guesses.`
     },
     "ch-aime13": {
       kind: "practice", slug: "2013-aime-ii-9",
+      hints: [String.raw`What does a tiling look like once its colors are forgotten?`],
       answer: "106", prompt: "Enter the remainder.",
       solution: String.raw`A tiling with $k$ tiles is a composition of $7$ into $k$ parts, $\binom6{k-1}$ ways (cuts at $k-1$ of the $6$ gaps, {{ref:fig:cuts}}), and its coloring with all three colors used is an onto function from the $k$ tiles to the colors, $3^k-3\cdot2^k+3$ ways. So
 $$\begin{aligned}N&=\sum_{k=3}^{7}\binom6{k-1}(3^k-3\cdot2^k+3)\\&=15\cdot6+20\cdot36+15\cdot150\\&\qquad+6\cdot540+1\cdot1806=8106,\end{aligned}$$

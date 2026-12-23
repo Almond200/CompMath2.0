@@ -34,7 +34,7 @@ Let $q>1$ be coprime to $10$, and let $0<a<q$ with $\gcd(a,q)=1$. The decimal of
 $$\frac aq=\frac B{10^d-1}.$$
 :::
 
-__Proof.__ Since $a$ and $10$ are units modulo $q$, $r_j=r_k$ for $j<k$ exactly when $a\cdot10^j\left(10^{k-j}-1\right)\equiv0$, that is, when $10^{k-j}\equiv1\pmod q$. By N2.2.3 this happens exactly when $d\mid k-j$. So $r_0,r_1,\dots,r_{d-1}$ are distinct and $r_d=r_0$: the remainders, and with them the digits, repeat from the start with period $d$ and no shorter one. If $x=0.\overline{B}$, then $10^dx=B+x$, so $x=\frac B{10^d-1}$.
+__Proof.__ Since $a$ and $10$ are units modulo $q$, $r_j=r_k$ for $j<k$ exactly when $a\cdot10^j\left(10^{k-j}-1\right)\equiv0$, that is, when $10^{k-j}\equiv1\pmod q$. By N2.2.3 this happens exactly when $d\mid k-j$. So $r_0,r_1,\dots,r_{d-1}$ are distinct and $r_d=r_0$: the remainders, and with them the digits, repeat from the start with period $d$ and no shorter one. If $x=0.\overline{B}$, then $10^dx=B+x$, so $x=\frac B{10^d-1}$. $\square$
 
 Read backward, the formula says $q\mid10^d-1$. The reduced fractions whose decimals repeat every $d$ digits are those whose denominators divide $10^d-1$. For a denominator with two coprime factors, the periods combine.
 
@@ -42,7 +42,7 @@ Read backward, the formula says $q\mid10^d-1$. The reduced fractions whose decim
 If $m$ and $n$ are coprime, and both are coprime to $10$, then $\operatorname{ord}_{mn}(10)=\operatorname{lcm}\big(\operatorname{ord}_m(10),\operatorname{ord}_n(10)\big)$.
 :::
 
-__Proof.__ Since $m$ and $n$ are coprime, $mn\mid10^k-1$ exactly when $m\mid10^k-1$ and $n\mid10^k-1$. By N2.2.3 that holds exactly when both orders divide $k$. The least such $k$ is their lcm.
+__Proof.__ Since $m$ and $n$ are coprime, $mn\mid10^k-1$ exactly when $m\mid10^k-1$ and $n\mid10^k-1$. By N2.2.3 that holds exactly when both orders divide $k$. The least such $k$ is their lcm. $\square$
 
 For example $\frac1{21}$ has period $\operatorname{lcm}(1,6)=6$, and indeed $\frac1{21}=0.\overline{047619}$.
 
@@ -52,7 +52,7 @@ __Factors of $2$ and $5$.__ The order of $10$ modulo $28$ does not exist, becaus
 Let $\frac aq$ be in lowest terms with $0<a<q$, and write $q=2^\alpha5^\beta q'$ with $q'$ coprime to $10$. The decimal of $\frac aq$ has exactly $t=\max(\alpha,\beta)$ digits before its repeating block, and the block has $\operatorname{ord}_{q'}(10)$ digits. If $q'=1$, the decimal ends after exactly $t$ digits.
 :::
 
-__Proof.__ $10^t\cdot\frac aq=\frac{N}{q'}$ with $N=a\,2^{t-\alpha}5^{t-\beta}$, and $N$ is coprime to $q'$. The digits after position $t$ are the digits of the fractional part of $\frac N{q'}$, which repeat from the start with period $\operatorname{ord}_{q'}(10)$ by {{ref:thm-period}}, or are all $0$ if $q'=1$. The delay is no shorter. If the digits after position $s$ repeated with some period $e$, then $10^s\left(10^e-1\right)\cdot\frac aq$ would be an integer, so $q\mid10^s\left(10^e-1\right)$. Since $10^e-1$ is coprime to $10$, this forces $2^\alpha5^\beta\mid10^s$, so $s\ge t$. For a decimal that ends after $s$ digits, $10^s\cdot\frac aq$ is an integer, and the same argument gives $s\ge t$.
+__Proof.__ $10^t\cdot\frac aq=\frac{N}{q'}$ with $N=a\,2^{t-\alpha}5^{t-\beta}$, and $N$ is coprime to $q'$. The digits after position $t$ are the digits of the fractional part of $\frac N{q'}$, which repeat from the start with period $\operatorname{ord}_{q'}(10)$ by {{ref:thm-period}}, or are all $0$ if $q'=1$. The delay is no shorter. If the digits after position $s$ repeated with some period $e$, then $10^s\left(10^e-1\right)\cdot\frac aq$ would be an integer, so $q\mid10^s\left(10^e-1\right)$. Since $10^e-1$ is coprime to $10$, this forces $2^\alpha5^\beta\mid10^s$, so $s\ge t$. For a decimal that ends after $s$ digits, $10^s\cdot\frac aq$ is an integer, and the same argument gives $s\ge t$. $\square$
 
 {{ref:fig:rho}} draws the remainders of $\frac1{28}$: since $28=2^2\cdot7$, two steps lead into a cycle of $\operatorname{ord}_7(10)=6$, and $\frac1{28}=0.03\overline{571428}$.
 
@@ -96,7 +96,7 @@ Let $b\ge2$ and $m\ge2$.
 3. If $b^j\equiv1\pmod m$, then $n$ is congruent to the sum of its $j$-digit blocks. If $b^j\equiv-1$, it is congruent to their alternating sum, with $+$ on the last block.
 :::
 
-__Proof.__ The "if" parts are the substitutions above. For "only if", test $n=b$, written $10_b$. Its digit sum is $1$ and its alternating sum is $-1$, so the two congruences force $b\equiv1$ and $b\equiv-1\pmod m$.
+__Proof.__ The "if" parts are the substitutions above. For "only if", test $n=b$, written $10_b$. Its digit sum is $1$ and its alternating sum is $-1$, so the two congruences force $b\equiv1$ and $b\equiv-1\pmod m$. $\square$
 
 __Where a test fails.__ In base $8$ the digit sum does not test $3$, since $3\nmid7$: $12_8=10$ has digit sum $3$. Contest rules often claim less than a congruence, only that $m\mid n$ exactly when $m$ divides some sum. To show such a rule fails, find one number it misjudges; a number with few nonzero digits, such as $b^j+1$, usually works, as in the third Example.
 
@@ -159,7 +159,7 @@ In base $b$, let $B$ be a block of $k$ digits and $A$ a block of $j$ digits, eac
 $$0.\overline{B}_b=\frac{B}{b^k-1},\qquad 0.A\overline{B}_b=\frac{A\left(b^k-1\right)+B}{b^j\left(b^k-1\right)}.$$
 :::
 
-__Proof.__ If $x=0.\overline B_b$, then $b^kx=B+x$. If $y=0.A\overline B_b$, then $b^jy=A+0.\overline B_b=A+\frac B{b^k-1}$.
+__Proof.__ If $x=0.\overline B_b$, then $b^kx=B+x$. If $y=0.A\overline B_b$, then $b^jy=A+0.\overline B_b=A+\frac B{b^k-1}$. $\square$
 
 For example $0.4\overline{81}=\frac{4\cdot99+81}{10\cdot99}=\frac{477}{990}=\frac{53}{110}$.
 
@@ -175,7 +175,7 @@ __Rotating the block.__ Multiplying $\frac17=0.\overline{142857}$ by $10$ moves 
 Let $q>1$ be coprime to $b$, let $d=\operatorname{ord}_q(b)$ and $0<a<q$, and let $B$ be the $d$-digit block of $\frac aq$ in base $b$, leading zeros kept. Moving the first digit of $B$ to the end gives the block of $\frac{a'}q$, where $a'=ba\bmod q$. As numbers, the new block is $bB\bmod\left(b^d-1\right)$.
 :::
 
-__Proof.__ $b\cdot\frac aq=d_1+0.d_2d_3\cdots$, so the digits of the fractional part $\frac{a'}q$ are those of $\frac aq$ shifted by one place. They repeat with period $d$, so the block of $\frac{a'}q$ is $d_2\cdots d_dd_1$. As numbers, $bB=d_1b^d+B'-d_1=d_1\left(b^d-1\right)+B'$, where $B'$ is the rotated block, and $0\le B'<b^d-1$ since $\frac{a'}q<1$.
+__Proof.__ $b\cdot\frac aq=d_1+0.d_2d_3\cdots$, so the digits of the fractional part $\frac{a'}q$ are those of $\frac aq$ shifted by one place. They repeat with period $d$, so the block of $\frac{a'}q$ is $d_2\cdots d_dd_1$. As numbers, $bB=d_1b^d+B'-d_1=d_1\left(b^d-1\right)+B'$, where $B'$ is the rotated block, and $0\le B'<b^d-1$ since $\frac{a'}q<1$. $\square$
 
 So the rotations of the block of $\frac aq$ are the blocks of $\frac{ab^i\bmod q}q$. When $b$ is a primitive root modulo a prime $q$ (N2.3), the residues $ab^i$ run through every unit, and all the fractions $\frac1q,\dots,\frac{q-1}q$ share one block up to rotation. With $q=7$ and $b=10$: $k\cdot142857=k\cdot\frac{999999}7$ is the block of $\frac k7$, so the multiples $142857,285714,428571,571428,714285,857142$ are rotations of each other. {{ref:fig:seven}} shows the cycle that produces them. When the order is smaller than $q-1$ the blocks fall into several cycles: modulo $13$, where $\operatorname{ord}_{13}(10)=6$, the blocks are the rotations of $076923$ and of $153846$.
 
@@ -204,7 +204,7 @@ $$t=\max_{p\mid q_1}\left\lceil\frac{v_p(q)}{v_p(b)}\right\rceil$$
 digits before its repeating block ($t=0$ if $q_1=1$), and the block has $\operatorname{ord}_{q'}(b)$ digits. If $q'=1$, the expansion ends after exactly $t$ digits.
 :::
 
-__Proof.__ $q_1\mid b^s$ exactly when $s\,v_p(b)\ge v_p(q)$ for every prime $p\mid q_1$, that is, when $s\ge t$. The proofs of {{ref:thm-period}} and {{ref:thm-preperiod}} then go through with $b$ in place of $10$: they used only that the base is a unit modulo $q'$, and that $b^e-1$ is coprime to every prime dividing the base.
+__Proof.__ $q_1\mid b^s$ exactly when $s\,v_p(b)\ge v_p(q)$ for every prime $p\mid q_1$, that is, when $s\ge t$. The proofs of {{ref:thm-period}} and {{ref:thm-preperiod}} then go through with $b$ in place of $10$: they used only that the base is a unit modulo $q'$, and that $b^e-1$ is coprime to every prime dividing the base. $\square$
 
 {{item:c-base6}}
 
@@ -252,7 +252,13 @@ N2.11 brings the whole volume together: counting, construction, valuations and c
 
 ### Reference cards
 
-Short reference versions: [[repeating-decimals]], [[terminating-decimals]], [[base-conversion]], [[divisibility-rules]], [[digit-sum-carries]], [[multiplicative-order]] and [[base10-curiosities]].`
+- [[repeating-decimals]] A repeating block of $k$ digits as a fraction over $10^k-1$.
+- [[terminating-decimals]] Which fractions have decimals that end, and after how many digits.
+- [[base-conversion]] Writing a number in base $b$.
+- [[divisibility-rules]] Digit tests for the divisors of $b-1$, $b+1$ and $b^j\mp1$.
+- [[digit-sum-carries]] Each carry in base $b$ lowers the digit sum by $b-1$.
+- [[multiplicative-order]] The period of $\frac aq$ as the order of $10$ modulo $q$, for $q$ coprime to $10$.
+- [[base10-curiosities]] Cyclic numbers such as $142857$.`
   },
   items: {
     "open-period": {

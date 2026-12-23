@@ -36,7 +36,7 @@ An equation keeps exactly the same solutions if
 - both sides are multiplied or divided by the same number that is not $0$.
 :::
 
-If $A=B$, then $A+C=B+C$. Subtracting $C$ leads back, so nothing is lost and nothing is added. In the same way, multiplying by $m\ne0$ is undone by dividing by $m$.
+__Proof.__ If $A=B$, then $A+C=B+C$. Subtracting $C$ leads back, so nothing is lost and nothing is added. In the same way, multiplying by $m\ne0$ is undone by dividing by $m$. $\square$
 
 An equation is __linear__ in $x$ if it can be brought to the form $ax=b$ with such steps. With fractions, first multiply both sides by a common denominator:
 $$\frac x3+\frac x4=7\quad\text{becomes}\quad 4x+3x=84,$$
@@ -237,7 +237,7 @@ The most common pair of conditions is worth remembering.
 If $x+y=s$ and $x-y=d$, then $x=\frac{s+d}2$ and $y=\frac{s-d}2$.
 :::
 
-Add the equations for $2x=s+d$ and subtract them for $2y=s-d$.
+__Proof.__ Add the equations for $2x=s+d$ and subtract them for $2y=s-d$. $\square$
 
 ### One solution, none, or infinitely many
 
@@ -252,7 +252,7 @@ Two lines can cross once, be parallel, or be the same line ({{ref:fig:cases}}). 
 The system $ax+by=e$, $cx+dy=f$ has exactly one solution if $ad-bc\ne0$. If $ad-bc=0$, it has no solution or infinitely many (as long as $a,b$ are not both $0$ and $c,d$ are not both $0$).
 :::
 
-Why? Multiply the first equation by $d$, the second by $b$, and subtract: $(ad-bc)x=ed-bf$. In the same way $(ad-bc)y=af-ce$. If $ad-bc\ne0$, this gives one value of $x$ and one of $y$, and inserting them shows that they fit. If $ad-bc=0$, the left sides are multiples of each other. Then the right sides fit together or they do not.
+__Proof.__ Multiply the first equation by $d$, the second by $b$, and subtract: $(ad-bc)x=ed-bf$. In the same way $(ad-bc)y=af-ce$. If $ad-bc\ne0$, this gives one value of $x$ and one of $y$, and inserting them shows that they fit. If $ad-bc=0$, the left sides are multiples of each other. Then the right sides fit together or they do not. $\square$
 
 ### Ask what is wanted
 
@@ -556,7 +556,16 @@ To build a target, look for the multipliers. From $2x+3y+z=10$ and $x+y+z=4$ we 
 
 ### Where this goes next
 
-Many models compare quantities by a factor: kilometers per hour, percent, parts of a mixture. The next chapter is about such rates and ratios. The equations stay linear. The new difficulty is to say which quantity the rate or the percentage refers to.`
+Many models compare quantities by a factor: kilometers per hour, percent, parts of a mixture. Chapter A1.3 is about such rates and ratios. The equations stay linear. The new difficulty is to say which quantity the rate or the percentage refers to.
+
+### Reference cards
+
+- [[transforming-equations]] Which steps keep the solutions of an equation, and which steps need a check.
+- [[age-problems]] Ages at two times, where every difference of ages stays the same.
+- [[working-backwards]] Undoing the steps of a chain from its known end.
+- [[linear-elimination]] Removing one unknown from two linear equations by a combination.
+- [[add-all-equations]] Adding all the equations when they treat the unknowns alike.
+- [[bounding-diophantine]] Bounding whole-number unknowns so that only a short list is left.`
   },
   items: {
     "c-open": {
@@ -1484,7 +1493,7 @@ So $\frac A2=3d$ and $A=6d$. Barbara is $5d$ years old. The sum $11d=44$ gives $
     },
     "ch-86": {
       kind: "practice", slug: "1986-aime-4", answer: "181", prompt: "Enter a number.",
-      hints: [String.raw`What do you get when you add all five equations?`],
+      hints: [String.raw`How often does each unknown appear in the five equations together?`],
       solution: String.raw`In the sum of all equations each unknown has the coefficient $2+1+1+1+1=6$. So $6S=6+12+24+48+96=186$, where $S=x_1+x_2+x_3+x_4+x_5$, and $S=31$.
 
 Each equation says $S+x_k=$ right side. So $x_4=48-31=17$ and $x_5=96-31=65$. The answer is $3\cdot17+2\cdot65=181$.`
@@ -1533,7 +1542,7 @@ Now $2b=74-3j-4s$ is $31$, $30$ or $29$. Only $30$ is even. So $b=15$, $j=8$, $s
     },
     "ch-12": {
       kind: "practice", slug: "2012-chmmc-spring-individual-13", answer: "508", prompt: "Enter a number.",
-      hints: [String.raw`Write the target as a sixth row under the five equations. Can you combine four neighboring rows so that $a$, $b$, $c$ and $d$ all disappear?`, String.raw`Subtract each row from the next one. Then do it again, and once more. What is left?`],
+      hints: [String.raw`The target looks like a sixth row of the system. How do the coefficients of $a$, $b$, $c$ and $d$ change from row to row?`, String.raw`What are the differences of neighboring rows, and the differences of those?`],
       solution: String.raw`Call the left sides $S_1,\ldots,S_5$, and let the target be $S_6$. We know $S_1=S_2=S_3=S_4=0$ and $S_5=42$. The coefficients of the six rows are
 
 - $a$: $1,1,1,1,1,1$

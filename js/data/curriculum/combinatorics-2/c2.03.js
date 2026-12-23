@@ -302,7 +302,15 @@ Chapter C2.4 changes the question from "how many?" to "must one exist?". Section
 
 ### Reference cards
 
-Short reference versions: [[bijection-method]], [[gap-method]], [[double-counting]], [[vandermonde]], [[squared-binomial-sum]], [[committee-chair]], [[uniform-overcount]], [[figure-symmetries]] and [[permutation-cycle-structure]].`
+- [[bijection-method]] Counting one set by matching it with a set that is easier to count.
+- [[gap-method]] Choosing objects with no two adjacent by placing them in gaps.
+- [[double-counting]] Counting one collection of incidences in two ways.
+- [[vandermonde]] Choosing from two groups and summing over the split.
+- [[squared-binomial-sum]] The sum of the squares of a row of binomial coefficients.
+- [[committee-chair]] Choosing a committee and its chair in two orders.
+- [[uniform-overcount]] Dividing by the number of times each object is counted.
+- [[figure-symmetries]] The rotations and reflections of a figure, and counting up to them.
+- [[permutation-cycle-structure]] A permutation as disjoint cycles, and its order.`
   },
   items: {
     "open-gap": {
