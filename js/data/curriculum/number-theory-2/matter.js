@@ -1,7 +1,7 @@
 // Number Theory II: the front matter's written pages, the Prerequisites self-check, and the glossary and
 // subject-index terms (curriculum/batches/B25-number-theory-ii-review.md; AUTHORING-STANDARD §15.1). The back
 // matter's other pages (the theorem and formula index, the references) and the index's links are generated
-// from the chapters by js/curriculum-preview.js; tools/curriculum/check-matter.cjs checks every location
+// from the chapters by js/textbooks.js; tools/curriculum/check-matter.cjs checks every location
 // here, and tools/curriculum/verify/n2_front.py every self-check answer.
 //
 // Locations ("at"): "N2.7" a chapter, "N2.7.3" a section, "N2.7:id" a statement, item or figure of
@@ -76,7 +76,7 @@ Some of the hardest Practice, Review and Challenge Problems have one or two hint
 
 Type an answer in the box and press Check, or Enter. Answers are exact: type a fraction as 33/190, and a large number in full, as 4068434225296. Any equivalent form is accepted. When a problem asks for several values, type them separated by commas, in any order. A multiple-choice problem from a contest takes its letter, and a problem that asks for $m+n$ takes that sum.
 
-Show Solution opens the solution under the problem, and a correct answer opens it by itself. Your answers, the solutions you opened and the pages you have read are saved in this browser, apart from the current books' progress.
+Show Solution opens the solution under the problem, and a correct answer opens it by itself. Your answers, the solutions you opened and the pages you have read are saved in this browser.
 
 ### Routes through the book
 

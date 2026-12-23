@@ -1,7 +1,7 @@
 // Geometry I: the front matter's written pages, the Prerequisites self-check, and the glossary and
 // subject-index terms (curriculum/AUTHORING-STANDARD.md §15.1). The back matter's other pages (the theorem
 // and formula index, the references) and the index's links are generated from the chapters by
-// js/curriculum-preview.js; tools/curriculum/check-matter.cjs checks every location here, and
+// js/textbooks.js; tools/curriculum/check-matter.cjs checks every location here, and
 // tools/curriculum/verify/g1_front.py every self-check answer.
 //
 // Locations ("at"): "G1.7" a chapter, "G1.7.3" a section, "G1.7:id" a statement, item or figure of
@@ -75,7 +75,7 @@ A few of the hardest Practice, Review and Challenge Problems have one or two hin
 
 Type an answer in the box and press Check, or Enter. Answers are exact: type $2\sqrt3$ as 2sqrt(3), $\frac{3}{4}$ as 3/4, and $7\pi$ as 7pi. Any equivalent form is accepted, so 6/8 and 0.75 both count for $\frac34$. A point is typed (2,3), and several answers are separated by commas in any order. A multiple-choice problem from a contest takes its letter. A proof problem has a box for your argument instead, and its solution can be opened once something is written.
 
-Show Solution opens the solution under the problem, and a correct answer opens it by itself. Your answers, the solutions you opened and the pages you have read are saved in this browser, apart from the current books' progress.
+Show Solution opens the solution under the problem, and a correct answer opens it by itself. Your answers, the solutions you opened and the pages you have read are saved in this browser.
 
 ### Routes through the book
 
@@ -305,7 +305,7 @@ Ten short problems. The first six are the arithmetic and algebra above. If one o
     { term: "Exposed face", def: String.raw`A face of a unit cube in an arrangement that no other cube covers.`, at: "G1.9:thm-expose", card: "cube-stack-views" }
   ],
 
-  // The subject index: each term's pattern ("find") locates it; the preview links the sections where
+  // The subject index: each term's pattern ("find") locates it; the app links the sections where
   // it is found, or the places given by hand ("at"). "see" sends the reader to another term.
   index: [
     { term: "30-60-90 triangle", find: String.raw`30.{0,12}60.{0,12}90|half (the|its) hypotenuse`, at: ["G1.4.2"] },

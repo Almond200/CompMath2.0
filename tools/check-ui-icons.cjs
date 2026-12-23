@@ -90,7 +90,7 @@ if(artifacts)fs.mkdirSync(artifacts,{recursive:true});
   assert.equal(await p.locator('[data-adv-tag-remove="circles"]').getAttribute('aria-label'),'Remove tag circles');
   await p.locator('[data-adv-tag-remove="circles"]').click();assert.equal(await p.locator('[data-adv-tag-remove="circles"]').count(),0);
   await p.locator('.adv-tagmodal .modal-close').click();assert.equal(await p.locator('.adv-tagmodal').count(),0);
-  await p.goto(base+'/#/learn/amc-geometry/s5/5');await p.locator('.bk-foot-link').first().waitFor();
+  await p.goto(base+'/#/learn/geometry-1/g1.5/5');await p.locator('.bk-foot-link').first().waitFor();
   const bookNext=p.locator('.bk-arrow:not(.is-off)').last();if(await bookNext.isVisible())await centered(bookNext);
   assert.ok(await p.locator('.bk-foot-a .ui-icon').count()>0);
   const next=p.locator('.bk-foot-next');const target=await next.getAttribute('href');await next.click();await p.waitForURL(u=>u.hash===target);

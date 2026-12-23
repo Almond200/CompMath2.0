@@ -13,10 +13,10 @@ files = sys.argv[1:]
 if files == ["--changed"]:
     out = subprocess.run(["git", "status", "--porcelain"], capture_output=True, text=True).stdout
     files = [l[3:].strip() for l in out.splitlines()]
-if any(f.startswith("js/data/learn/") and f.endswith(".js") for f in files):
-    summary = "js/data/learn-summary.js"
+if any(f.startswith("js/data/curriculum/") and f.endswith(".js") or f == "curriculum/data/section-links.json" for f in files):
+    summary = "js/data/textbook-summary.js"
     before = open(summary, "rb").read() if os.path.exists(summary) else b""
-    subprocess.run(["node", "tools/build-learn-summary.cjs"], check=True)
+    subprocess.run(["node", "tools/curriculum/build-summary.cjs"], check=True)
     with open(summary, "rb") as generated:
         if generated.read() != before and summary not in files:
             files.append(summary)
@@ -25,8 +25,7 @@ catalog_sources = {
     "js/contest-sources.js", "tools/build-problem-catalog.cjs",
     "js/data/problems/problem-db.js", "js/data/problems/contest-papers.js",
     "js/data/problems/problem-aliases.json", "js/data/problems/difficulty-ratings.js",
-    "js/data/topic-tree.js", "js/data/lesson-topics.js", "js/data/learn/shelf.js",
-    "js/data/learn-summary.js",
+    "js/data/topic-tree.js", "js/data/curriculum/shelf.js", "js/data/textbook-summary.js",
 }
 for f in files:
     if f in {"js/data/problems/lesson-links.js", "js/data/problems/problem-catalog.js"} or f.startswith("js/data/problems/solutions/"):

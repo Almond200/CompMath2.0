@@ -24,15 +24,14 @@ const controlStyle = el => {
       for (const [key, space] of [['browse', 'formulas'], ['page', 'formulas'], ['subject', 'formulas'], ['problem', 'practice'], ['search', 'practice'], ['space', 'practice'], ['contests', 'formulas'], ['lesson', 'learn']]) {
         assert.equal(await page.locator(`[data-pv="${key}"] .pv-inner`).getAttribute('data-space'), space);
       }
-      await page.goto(`${url}/#/learn/amc-geometry/s5/6`);
-      await page.locator('.lp-body').waitFor();
-      const para = page.locator('.lp-body p').filter({ hasText: 'Two such circles of radii' });
-      assert.equal(await para.count(), 1);
-      assert.match(await para.innerText(), /externally tangent with both centers on the same bisector ray/);
-      assert.match(await para.innerText(), /successive radius ratio/);
-      assert.equal(await para.locator('a[data-card="circle-in-angle"]').count(), 1);
+      // The textbook screen is drawn by the page's own code: the same section and the same line above it.
+      const code = (await page.locator('[data-pv="lesson"] .lb-code').first().textContent()).trim();
+      await page.goto(`${url}/#/learn/combinatorics-2/c2.5/1`);
+      await page.locator('.cp-root .learn-h').waitFor();
+      assert.equal((await page.locator('.cp-root .learn-h .lb-code').textContent()).trim(), code);
+      assert.equal(await page.locator('.cp-note a[href="#/learn"]').count(), 1);
       assert.equal(await page.locator('.katex-error').count(), 0);
-      console.log(`${theme}: Settings control fidelity and complete tangent-circle math/prose passed`);
+      console.log(`${theme}: Settings control fidelity and the textbook page passed`);
       await page.close();
     }
   } finally { await browser.close(); }

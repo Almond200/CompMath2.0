@@ -1,5 +1,6 @@
-// Live and preview books use separate version-1 records. A tab owns its edits, not
-// the whole snapshot it read when the lesson opened.
+// The textbooks' record is "mq-learn2". "mq-learn" is the record of the thirteen earlier textbooks
+// (archive/old-textbooks/): it is kept, exported and imported, and Practice and Arena read from it which
+// contest problems a learner has met. A tab owns its edits, not the whole snapshot it read when the page opened.
 (function (root) {
   "use strict";
   const object = x => !!x && typeof x === "object" && !Array.isArray(x);
@@ -16,17 +17,17 @@
   }) && (!Object.hasOwn(v, "ok") || text(v.a)));
   function validate(key, data) {
     const common = { v: v => v === 1, read: m => map(m, t => Number.isFinite(t) && t >= 0), checks };
-    const live = key === "mq-learn";
-    const schema = live ? { ...common, last: text, lastBy: m => map(m, text),
+    const earlier = key === "mq-learn";
+    const schema = earlier ? { ...common, last: text, lastBy: m => map(m, text),
       problems: m => map(m, v => fields(v, { notes: text, shown: flag, hidden: flag })) }
-      : { ...common, tocDetail: flag };
+      : { ...common, problems: common.read, tocDetail: flag };
     if (!fields(data, schema) || !Object.keys(data).length)
-      throw new Error("Invalid " + (live ? "live" : "preview") + " textbook progress. Check the answers, notes and reading history in the file.");
+      throw new Error("Invalid " + (earlier ? "earlier " : "") + "textbook progress. Check the answers, notes and reading history in the file.");
     return data;
   }
 
   function open(key, notify) {
-    const maps = key === "mq-learn" ? ["read", "checks", "problems", "lastBy"] : ["read", "checks"];
+    const maps = key === "mq-learn" ? ["read", "checks", "problems", "lastBy"] : ["read", "checks", "problems"];
     const empty = () => Object.fromEntries([["v", 1], ...maps.map(k => [k, {}])]);
     const read = () => {
       const raw = localStorage.getItem(key);

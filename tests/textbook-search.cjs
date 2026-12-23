@@ -1,11 +1,11 @@
-// The new books' "Search this book..." (js/curriculum-preview.js, searchEntries and searchRank), on
+// The textbooks' "Search this book..." (js/textbooks.js, searchEntries and searchRank), on
 // whole books: chapters, sections, statements, glossary and subject index (owner, 2026-12-12), and the
 // core elements by label and contest name, lessons by what they teach, looser matching and a cap on the
 // list (owner, 2026-12-23). Exact and title matches first, small typos forgiven, nonsense not.
 const fs = require('node:fs'), vm = require('node:vm'), path = require('node:path'), assert = require('node:assert/strict');
 const ctx = vm.createContext({}); ctx.window = ctx;
 const load = f => vm.runInContext(fs.readFileSync(f, 'utf8'), ctx, { filename: f });
-load('js/curriculum-preview.js'); load('js/data/curriculum/shelf.js');
+load('js/data/curriculum/shelf.js'); load('js/data/textbook-summary.js'); load('js/textbooks.js');
 // The app's kit.problem() gives a contest problem's reference; here it is rebuilt from the slug.
 const cap = w => /^(amc|aime|hmmt|smt|bmt|cmimc|umd|hsmc|ahsme|mmaths|pumac|arml|ii|iii|i)$/.test(w) || /^\d+[ab]$/.test(w) ? w.toUpperCase() : w[0].toUpperCase() + w.slice(1);
 const kit = { problem: slug => { const ws = slug.split('-'), n = ws.pop(), head = ws.map(cap).join(' '); return { slug, ref: `${head}, Problem ${n}`, short: `${head} #${n}` }; } };
@@ -16,7 +16,7 @@ const book = id => {
   for (const f of fs.readdirSync(dir).sort()) load(path.join(dir, f));
   return (books[id] = ctx.MATH_CURRICULUM_SHELF.books.find(b => b.id === id));
 };
-const S = ctx.CurriculumPreview.search;
+const S = ctx.Textbooks.search;
 const run = (id, q) => S.book(book(id), q, kit);
 if (process.argv[2]) { for (const q of process.argv.slice(3)) console.log(q, '->', run(process.argv[2], q).map(e => e.group + ': ' + e.title).join(' | ')); process.exit(0); }
 const first = (id, q) => run(id, q)[0] || {};

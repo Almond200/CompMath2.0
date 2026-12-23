@@ -10,9 +10,8 @@ global.window = {};
 for (const file of ['problem-db', 'difficulty-ratings', 'contest-papers']) require(`../js/data/problems/${file}.js`);
 for (const file of ['answer-keys', 'answer-keys-more', 'answer-keys-short']) require(`../js/data/problems/${file}.js`);
 require('../js/data/topic-tree.js');
-require('../js/data/learn/shelf.js');
-require('../js/data/learn-summary.js');
-require('../js/data/lesson-topics.js');
+require('../js/data/curriculum/shelf.js');
+require('../js/data/textbook-summary.js');
 const aliases = require('../js/data/problems/problem-aliases.json');
 const db = window.MATH_PROBLEM_DB;
 const ids = new Set(db.map(p => sources.problemSlug(p.ref)));
@@ -97,14 +96,24 @@ for (const [a, b] of splitCards) {
 }
 for (const positions of byPaper.values()) positions.sort((a, b) => rows[a][1] - rows[b][1]);
 const topicLessons = new Map(), cardLessons = new Map();
-for (const book of window.MATH_LEARN_SHELF) for (const chapter of book.chapters) for (const lesson of chapter.lessons) {
-  for (const topic of window.MATH_LESSON_TOPICS[lesson.code] || []) {
-    if (parents.has(topic)) append(topicLessons, topic, lesson.code);
-  }
-  const summary = window.MATH_LEARN_SUMMARY[chapter.code]?.lessons[lesson.code];
-  for (const id of summary?.cards || []) append(cardLessons, id, [lesson.code, true]);
-  for (const id of summary?.mentioned || []) append(cardLessons, id, [lesson.code, false]);
+// The textbook sections for each topic and card, Volume I first. A section names its topics most
+// relevant first, so the sections mainly about a topic come before those that only touch it.
+const volumes = window.MATH_CURRICULUM_SHELF.books.slice().sort((a, b) => a.id.slice(-1) - b.id.slice(-1));
+const sections = volumes.flatMap(book => book.chapters.flatMap(chapter => chapter.sections.map(section => section.id)));
+for (const main of [true, false]) for (const id of sections) {
+  window.MATH_TEXTBOOK_SUMMARY.sections[id][3].forEach((topic, i) => { if (!i === main) append(topicLessons, topic, id); });
 }
+for (const id of sections) {
+  const [, taught, mentioned] = window.MATH_TEXTBOOK_SUMMARY.sections[id];
+  for (const card of taught) append(cardLessons, card, [id, true]);
+  for (const card of mentioned) append(cardLessons, card, [id, false]);
+}
+// A broad topic that no section names directly takes the first section of each of its subtopics.
+const children = new Map();
+for (const [id,,parent] of window.MATH_TOPIC_TREE) if (parent) append(children, parent, id);
+const direct = new Map(topicLessons);
+const under = id => direct.get(id) || [...new Set((children.get(id) || []).map(child => under(child)[0]).filter(Boolean))].slice(0, 6);
+for (const id of parents.keys()) if (!direct.has(id) && under(id).length) topicLessons.set(id, under(id));
 const config = { families, papers, links, tags, rows, sourcesOfRating, aliases, splitCards, card: Object.fromEntries(byCard),
   topic: Object.fromEntries(byTopic), paper: Object.fromEntries(byPaper) };
 

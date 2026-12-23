@@ -1,13 +1,11 @@
 # Competition Math Reference
 
 A searchable reference for AMC 10/12, AIME and olympiad training: 793 cards covering formulas,
-methods, and patterns (560 formulas, 183 methods, 50 patterns); 13 Learn textbooks (103 chapters,
-595 lessons); and a database of 19,456 past contest problems from 38 contest families, 1950 to 2026
+methods, and patterns (560 formulas, 183 methods, 50 patterns); twelve textbooks (138 chapters); and a database of 19,456 past contest problems from 38 contest families, 1950 to 2026
 (17,931 with their statements shown in the app, the rest linked to the official paper), every one
 rated, 19,379 filed in a 457-node topic tree, and 15,964 cross-linked to the cards their solutions run
-through (counts of 2026-12-12). Special:Statistics in the app recomputes these counts. A new
-twelve-book curriculum stands beside the live books, in preview only (`#/preview`;
-`curriculum/README.md`).
+through (counts of 2026-12-12). Special:Statistics in the app recomputes these counts. How
+the textbooks are planned and written is in `curriculum/README.md`.
 
 Static, with no server or required deployment build. KaTeX 0.16.11 and its fonts are
 vendored under `vendor/katex/`; statement scripts and semantic vectors load on demand from
@@ -110,8 +108,8 @@ CONVENTIONS §0 has the full model.
   figures (AMC and AIME problems; other contests link out), then "How this problem
   works", opened and closed with "+ Show" / "− Hide" beside its heading, which holds any figure we
   drew, the strategy, and the chain of cards the problem uses (Pattern → Method → Formulas).
-- **Learn** (`#/learn`) opens with 13 textbooks across the AMC, AIME and Olympiad tracks.
-  The shelf comes from `js/data/learn/shelf.js`, generated from `LEARN-OUTLINE.md`. Below it,
+- **Learn** (`#/learn`) opens with the twelve textbooks: Algebra, Geometry, Number Theory, and
+  Combinatorics & Probability, each in three volumes. Below them,
   Lists holds your own lists and the built-in study lists. Use the green + to create a list.
   On its page (`#/list/<id>`), you can add a description under the title and search for cards.
   With eight or more cards, **Auto group** organizes the list automatically; later additions wait under
@@ -119,180 +117,29 @@ CONVENTIONS §0 has the full model.
   selection and Undo/Redo. **Edit groups** reopens it; **Ungroup** sets its sections aside for reuse.
   **Export** saves a list, including its sections; the green + also imports exported lists.
   A list with named sections has an **On this list**
-  sidebar. Its page tools follow the same setting as card pages. A book's contents (`#/learn/<book>`) open with Contents and
-  Introduction and How to Use This Book (`.../how-to-use`), where the Core, Core II and Extension
-  tags are explained with visible badges. **Search this book...**, below the book subtitle and
-  in the right half of desktop chapter navigation (a separate field on mobile), lists chapters,
-  single lessons, glossary terms and actual Index entries in one ranked list, from titles, lesson
-  headings, related concepts, indexed terms and lesson text. One Index result per matching term
-  opens its complete list of lesson locations in that book, below the first two other relevant
-  results when available. Index and Glossary results scroll to, focus and briefly highlight the
-  exact entry; reduced-motion readers get a static highlight. A lesson code such as R3.4 opens that lesson. It supports prefixes, synonyms and small typos,
-  with keyboard-selectable suggestions scoped to the current book. A lesson (`.../c5/2`) shows its cards,
-  one flowing explanation, further reading, related cards, its own problems with worked solutions, contest
-  problems, and a drawer for the cards it links. The 13 books have 103 teaching chapters, which open on
-  an Introduction and close with a Summary, Review Problems and Challenge Problems (CONVENTIONS §14);
-  the 595 teaching pages count the Introductions and Summaries, not the Review and Challenge sets.
-  Each book ends with End-of-book Notes, reference sections rather than a teaching chapter:
-  Overview, an Index whose entries link to lessons, a Glossary, and References and Credits. They
-  are 13 reference chapters with 52 sections, not counted with the teaching pages (the shelf gate's
-  116 chapters and 647 lesson records include them), and they carry no difficulty tags.
+  sidebar. Its page tools follow the same setting as card pages. A book's contents (`#/learn/<book>`)
+  list its front pages, chapters, Review and back pages (glossary, theorem index, subject index, sources), with
+  **Show sections and examples** for the detailed view. A section explains an idea with theorems, worked Examples and
+  Checkpoints, then gives Practice Problems with an answer box and a solution. Each chapter closes with a summary,
+  Review Problems and Challenge Problems. **Search this book...** finds chapters, sections, theorems,
+  examples, problems by contest name, glossary terms and index entries, with small typos forgiven. The line above every page
+  has an **All textbooks** link (CONVENTIONS §14).
 - **Practice** (`#/practice`): build an untimed topic or card set, search past papers, generate a timed mock or browse contest years. The search command `Special:Random/Problem` opens a random problem. Resume a set and Completed sets show saved progress. Finish and review asks for confirmation only when an answerable question remains unanswered. Active answers have a small Clear answer button. A contest year (`#/problems/aime/2024`) opens as a plain page with a link
   back; on a phone its years are a menu between arrows, with a toggle between the year's papers.
 - **Search** results are one list in order of relevance (formulas, methods, patterns, problems
   and study lists, each labelled), shown full width with no space highlighted. So are tag pages
   and special pages. A query naming a paper without a problem number ("2025 AIME I") leads with
   a CONTEST result that opens that paper (`#/problems/aime/2025/aime-i`). A textbook named in
-  full ("AMC Algebra", or "AMC 10 Algebra") is a BOOK result listing its first four chapters. Lessons and chapters
+  the query ("Algebra 2", "geometry textbook") is a BOOK result listing its first chapters. Sections and chapters
   matching the query's title words are a second tier: after the cards named for the query,
-  ahead of loosely related cards, or first when the query says "lesson" or "chapter" (or is a
-  lesson code such as C5.3). Book, chapter and lesson results show their place as a breadcrumb
-  ("Textbooks › AMC Algebra", "AMC Geometry › Chapter 5 › S5.5"), as cards do.
-
-## Credits
-
-AMC and AIME problems are © the Mathematical Association of America and are shown under
-the [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) licence the MAA confirmed
-by email (Oct 2026). The statements and their figures are read from [LIVE by Po-Shen Loh](https://live.poshenloh.com/past-contests),
-which publishes every AMC and AIME problem with the MAA's permission; Settings → Credits and attribution holds the shared credit and source links. This app is non-commercial. `tools/fetch-live-statements.py` fetches them (statements and
-answer choices only, never solutions or hints) into `js/data/problems/statements/<year>.js` and `js/data/problems/figures/`.
-Some manually imported statements retain their recorded PDF or AoPS provenance; see
-`tools/manual_statements.py`. The 2026 AMC 10A and 12A, added before LIVE published them, come
-from the [Random Math wiki](https://wiki.randommath.com/), with their answer keys checked against
-[Think Academy](https://www.thethinkacademy.com/)'s published keys (CONVENTIONS §11). AoPS remains a linked source for additional solutions.
-
-Addresses are real, so Back, Forward and bookmarks work; a revisited history entry returns to
-where it was left, a fresh click opens at the top. The first redesign's addresses
-(`#/reference/...`, `#/solving/...`, `#/lists`, `#/problems`) redirect.
-
-In the data, Methods and Patterns are one section each in `js/data/patterns.js` (group
-`"tools"`), with the subjects as subsections and `groups` (each with a `blurb`) inside them;
-formula topics carry their `blurb` on the subsection. `bookOf`, `SPACES`, `sectionHash` and
-`getRoute` in `js/app.js` map all of it to the spaces and addresses above.
-
-## Search
-
-Hybrid retrieval, rebuilt from scratch and measured rather than tuned by eye.
-
-- **Lexical**: BM25F over eight weighted fields (name, keywords, concepts, latex,
-  description, section context, glossary, body), with fields combined as *strongest plus a
-  fraction of the rest* rather than summed.
-- **Phrase matching**: adjacent word pairs indexed with their own document-frequency
-  table, including pairs from a spoken rendering of each formula, so "two pi r" finds
-  the circumference.
-- **Semantic**: static distilled embeddings (256-dim int8, ~17k words, four vectors per
-  card), lazily fetched on first search and degrading silently to lexical-only if absent.
-- **Fusion**: reciprocal rank fusion, gated on query length, lexical margin and semantic
-  confidence, so short exact queries are left alone and paraphrases get help.
-- **Spelling correction** resolves an unknown token to its nearest corpus word. Distance is
-  optimal string alignment, so a swapped pair of letters ("descrates") costs one edit, not two.
-
-Press `/` to focus the box, `Esc` to clear. A query that starts with `Special:` is a command
-instead of a search (see Special pages below).
-
-`tools/search-eval.html` runs 187 labelled queries against the live app and diffs every one
-against `tools/eval-baseline.json`. Latest warm run (2026-11-08, full 774-card rebuild): **160/187 top-1, 181/187 top-3, MRR 0.910**. The preceding stale 765-card index also scored 160/187 against the current app; rebuilding restores coverage of nine newer cards while preserving that top-1 result. The baseline records the refreshed index. `tests/book-search.cjs` now checks exact corpus coverage and agreement between the JSON, binary and script fallback.
-
-The index can be rebuilt in the cloud or on the Mac (CONVENTIONS §13). Historical runs used different app/corpus snapshots: 157/187, MRR 0.906 for 765 cards on 2026-10-30, and a best recorded Mac run of 170/185, MRR 0.950 on an older query set. Those are historical comparisons, not the latest result.
-**Wait for the semantic vectors to load before reading results**, or the run under-reports
-by a point or two; compare warm runs to warm runs.
-
-## Other features
-
-- **Contest tiers** label every card with where it is first needed: AMC (AMC 10 and 12 problems 1 to
-  25), AIME Early (AIME 1 to 10), AIME Late (AIME 11 to 15), or Olympiad, and with its importance
-  within its subsection (`high` down to `lowest`); the card's split tag shows both. One filter,
-  behind the funnel in the top bar, narrows every list by tier and importance.
-- **Problems**, reached from Practice by contest and year (AMC 8, AMC 10, AMC 12, then AIME), each
-  linked to the cards its solution uses, with a pattern, method and formula chain and a strategy,
-  closed until Show is pressed by default, or open at once (Settings, Practice).
-- **Study lists**, under Learn, hold 37 built-in sets alongside your own. The twelve study
-  routes (AMC, AIME and Olympiad, each by subject) are *complete by construction*: every card
-  of that tier and subject is in its route, which `tools/check-lists.py` enforces; the other 25
-  are study lists on one theme (the four By Contest lists were removed on 2026-10-31). A list
-  you build yourself offers **Auto group** at eight cards and **Custom group** for your own named sections.
-  Automatic matching uses the hand-written sections in built-in lists; later additions wait for **Regroup**.
-  The custom editor supports descriptions, drag/move, add/remove, Undo/Redo and list import/export.
-- **Diagrams** are computed from exact geometry rather than sketched, so every point is a
-  true intersection, foot or tangency. Settings can show figures on the card faces too (off or on), and long write-ups place further figures inside the text, next to the
-  paragraph each one illustrates (210 on 182 cards). Problems printed without a figure get one
-  drawn for the app (350 so far), shown only inside How this problem works, since a contestant
-  would not have it.
-- **Connected formulas.** A few broad cards (auxiliary lines, p-adic valuation, the mean chain,
-  modular basics and fourteen more; 18 hubs, 96 links) end with a hand-picked row of the cards that are part of the
-  same idea: LTE, Legendre and Kummer under p-adic valuation, the construction cards under
-  auxiliary lines. It is curated and means "these belong to this card". Like Used by methods, it is
-  a row of blue links that open a hover preview. The list is
-  `js/data/connected.js`. (A computed "Related" row of nearby cards used to sit beside it; it was
-  removed in October 2026 as more noise than help.)
-- **Interactive widgets** on selected cards (75 geometry widgets you drag, 39 others you set): drag
-  the vertices and watch the invariant hold.
-- **Browse by Tag** (the button beside the search box) picks one tag or several and opens the
-  tag page, the same page a card's topic chips open (`#/tag/<label>`): every card carrying them,
-  cards matching more of the chosen tags first.
-- **Settings** (`#/settings`, the gear in the top bar), in panels:
-  - Appearance: theme, density (Comfortable, Spacious or Compact: the spacing of the whole app), card
-    size (regular, or large, one across), and text size.
-  - Reading the math: **formula lines** (1, 2, 3, or All: the most rows of a card's formulas a
-    browsing card shows; a card's own page always shows all), keyword tags, **notation** (in the
-    expanded form, every formula box and Key forms bullet with a sigma or product sign shows its
-    terms written out), figures on card faces, the page-tools column, and scroll speed.
-  - Browsing: subject pages (cards or a wiki-style A-Z index), card order (Curated or Most used),
-    and where the app opens.
-  - Learn: what a card's name does in a lesson (opens in the lesson, or opens its page).
-  - Practice: the strategy on a problem page (Click to show, the default, or Shown).
-  - Commands, and **Your progress**: Export writes everything the app keeps in this browser
-    (lists, stars, settings, theme, recent pages, flashcard and quiz progress, Learn notes
-    and progress, saved Practice sets and Arena history) to one versioned
-    JSON file (`competition-math-reference/progress`, version 1); Import merges its lists into
-    yours, keeps the newest version of each Practice set, merges study activity and Arena attempts, and restores the other imported keys.
-
-  **Appearance → Study sidebars** controls navigation beside Learn, Practice and Arena. Book headers and the All topics control keep chapter and topic navigation available when the sidebars are hidden.
-
-  Every setting lists its default first. A search box under the title finds a setting by its
-  name or everyday words ("dark mode", "font size", "export data") and underlines it once
-  scrolled to. On a wide window, a fixed preview panel on the right, behind a line midway between
-  the settings and the screens, shows three of five screens at a time (cards while browsing, a
-  card's page, a subject page, a problem page, a lesson), drawn by the pages' own code, with an
-  arrow on each side; pointing at a setting brings the screen it changes into view.
-- **Special pages**, run from the search box or from Settings → Commands, in the style of
-  Wikipedia's: `Special:Random`, `Special:RandomProblem/<contest>`, `Special:RandomStarred`,
-  `Special:WhatLinksHere/<card>`, `Special:AllCards` (All cards: an A-Z index with a letter bar; the old name Special:AllPages still works),
-  `Special:LonelyPages`, `Special:Statistics`, `Special:Search/<query>`,
-  `Special:Browse/<filters>` (every card of a kind, subject, contest tier, or level, given in any
-  order, as in `Special:Browse/Method/Geometry`), `Special:ProblemsUsing/<card>`,
-  `Special:Unclassified` (problems still waiting for a card), `Special:Recent`, and `Special:NewCards`
-  (the latest batch of new cards, in the order written; `Special:NewCards/All` lists every batch).
-  `Special:Random` takes the same filters as Browse. Typing `Special:`
-  opens a dropdown of the best matches, commands first and then their arguments (a contest, a
-  card), which closes when you click away; every special page links back to the command list.
-- **Experimental** pages, linked only from Settings, in `lab/`, opening in their own tab and loading only the data
-  files so they cannot destabilise the app: a **Formula Web** that draws every card as a
-  node and traces the shortest chain of authored links between any two, a **Quiz** that
-  shows a statement and figure and asks you to name it, and **Flashcards**, a spaced-repetition
-  review (a small SM-2: Again, Hard, Good, Easy) over any section or list, name to statement,
-  statement to name, or both, scheduled separately per direction and kept in this browser, and the **Topic tree**, the draft classification of contest mathematics (`TOPIC-TREE.md`, read live), as an outline or a drawn tree per subject.
-- Light and dark themes; KaTeX throughout. Card faces carry the star and add-to-list buttons;
-  Copy LaTeX and Copy Asymptote are on each card's own page.
-
-## Running
-
-```sh
-python3 -m http.server 8688
-```
-
-then open `http://localhost:8688`. A local HTTP server is the recommended way to test the app.
-Opening `index.html` directly uses a script fallback for semantic vectors (`search-vectors.js`)
-instead of `fetch`. If neither vector source loads, search degrades to lexical-only.
-Keep the complete asset tree when copying the site for offline use.
-The [quick formula sheet](reference/index.html) is served as HTML and works with JavaScript disabled.
-
-The browser loads the reference shell first. Textbook contents use a small generated summary, and opening a lesson fetches its chapter. Searching within a book fetches that book's chapters so results still include lesson prose, the index, and the glossary. The contest catalog loads when a page needs it or the problem of the day comes into view.
+  ahead of loosely related cards, or first when the query says "section" or "chapter" (or is a
+  section number such as C2.5.3). Their results show their place as a breadcrumb, as cards do.
+The browser loads the reference shell first. Textbook contents use a small generated summary, and opening a section fetches its chapter. Searching within a book fetches that whole book. The contest catalog loads when a page needs it or the problem of the day comes into view.
 Run the startup browser check with `COMPMATH_URL=http://localhost:8688 CHROME=/usr/bin/chromium node tools/check-startup.cjs`.
 
 ## Structure
 
-Start with `CLAUDE.md` and `PLAN.md` (`LEARN-OUTLINE.md` holds the current Learn shelf and historical curriculum rationale; `TOPIC-TREE.md` holds the topic tree, its rules and its test filings). `PLAN.md` opens with "Current state": what is finished, what is in progress, and the next action. It is updated after every major change, so a new chat can pick up from it.
+Start with `CLAUDE.md` and `PLAN.md` (`TOPIC-TREE.md` holds the topic tree, its rules and its test filings). `PLAN.md` opens with "Current state": what is finished, what is in progress, and the next action. It is updated after every major change, so a new chat can pick up from it.
 
 ```
 index.html                     HTML fallback, startup scripts, and versioned on-demand assets
@@ -316,12 +163,13 @@ js/mock-contests.js            full-paper catalog, recent Elo curves, generation
 js/practice-sessions.js        saved topic/mock sets, answer grading and active-time clocks
 js/data/problems/mock-extras.js  ten separately attributed HMMT prompts/answer values
 js/data/topic-tree.js          the topic tree, generated from TOPIC-TREE.md by tools/build-topic-tree.py
-js/data/learn-summary.js       chapter and lesson summaries generated from the versioned chapter files
-js/curriculum-preview.js       the new curriculum's preview (#/preview): its own renderer, answer box and progress store
-js/learn-answer.js             answer comparison shared by the live books and the preview
-js/data/curriculum/            the new books: shelf.js (generated), and per book its chapter files, figures, matter.js and review.js
-curriculum/                    the new curriculum's specification, tracker, batch plans and packets (start at curriculum/README.md)
-tools/curriculum/              its checks (spec, shelf, chapters, matter, preview), figure scripts and verification scripts
+js/textbooks.js                the textbooks (Learn): pages, answers and book search
+js/textbook-progress.js        the textbooks' saved progress
+js/data/textbook-summary.js    each section's opening, cards and topics, generated from the chapter files
+js/learn-answer.js             answer comparison
+js/data/curriculum/            the textbooks: shelf.js (generated), and per book its chapter files, figures, matter.js and review.js
+curriculum/                    the textbooks' specification, tracker, batch plans and packets (start at curriculum/README.md)
+tools/curriculum/              its checks (spec, shelf, summary, chapters, matter, pages), figure scripts and verification scripts
 js/data/topic-homes.js         every card's home node in the topic tree (hand-written)
 js/data/problems/*-problems.js per-card practice questions and contest references
 js/data/problems/statements/   problem statements by year, loaded on demand
@@ -333,6 +181,7 @@ js/geo-interactive.js          draggable geometry widgets
 js/search-semantic.js          semantic channel (loads js/data/search-vectors.*)
 js/data/built-in-lists.js      curated study lists: routes, configurations, curiosities
 js/data/connected.js           the Connected formulas rows on broad cards
+archive/old-textbooks/         the thirteen earlier textbooks, kept but not loaded by the app
 lab/                           experimental pages (formula web, quiz, flashcards, topic tree) + their shared loader
 tools/build-search-index.py    offline: rebuilds the embeddings and glossary
 tools/search-eval.html         search relevance harness
@@ -341,7 +190,6 @@ tools/scan-conventions.py      the census behind CONVENTIONS.md; fails on a brok
 tools/check-diagrams.py        every figure fits its canvas and no two labels collide
 tools/check-labels.py          as rendered in Chrome: no label sits on a dot, a line or another label
 tools/check-accessibility.cjs  browser checks for keyboard access, contrast, motion and target sizes
-tools/check-book-search.cjs    browser checks for Index/Glossary jumps, focus and highlights
 tools/check-ui-icons.cjs       browser checks for SVG centering and icon interactions
 tools/check-practice-actions.cjs browser checks for finish confirmation and answer clearing
 tools/label-audit.html         the page check-labels drives; #show draws every offending figure

@@ -3,7 +3,7 @@ const assert = require('node:assert/strict');
 const { chromium } = require(process.env.PLAYWRIGHT || 'playwright');
 
 const base = (process.env.COMPMATH_URL || 'http://localhost:8688').replace(/\/$/, '');
-const chapterPath = /^\/js\/data\/learn\/[^/]+\//;
+const chapterPath = /^\/js\/data\/curriculum\/[^/]+\//;
 const problemIndex = '/js/data/problems/problem-catalog.js';
 
 async function verifyFallback(page) {
@@ -96,19 +96,19 @@ async function verifyFallback(page) {
       assert.equal(await page.locator('#page-toc [data-toc="sec-practice-problems"]').count(), 1);
       if (previousTocLink) assert.equal(await page.locator('#page-toc .toc-link:focus').getAttribute('data-toc'), previousTocLink);
 
-      await page.goto(base + '/#/learn/aime-counting');
-      await page.getByRole('heading', { name: 'AIME Counting & Probability', level: 1 }).waitFor();
-      assert.equal(await page.locator('a[href="#/learn/aime-counting/c5/challenge"]').count(), 1);
+      await page.goto(base + '/#/learn/combinatorics-2');
+      await page.getByRole('heading', { name: 'Combinatorics & Probability II', level: 1 }).waitFor();
+      assert.equal(await page.locator('a[href="#/learn/combinatorics-2/c2.5/challenge"]').count(), 1);
       assert.equal(requested.filter(path => chapterPath.test(path)).length, 0);
 
-      // Fail the first chapter request and verify that retry uses the same URL and renders the lesson.
-      const chapterRequest = '**/js/data/learn/aime-counting/c5.js?*';
+      // Fail the first chapter request and verify that retry uses the same URL and renders the section.
+      const chapterRequest = '**/js/data/curriculum/combinatorics-2/c2.05.js?*';
       await page.route(chapterRequest, route => route.abort(), { times: 1 });
-      await page.goto(base + '/#/learn/aime-counting/c5/2');
+      await page.goto(base + '/#/learn/combinatorics-2/c2.5/2');
       await page.getByRole('heading', { name: 'Content could not load' }).waitFor();
       await page.getByRole('button', { name: 'Try again' }).click();
       await page.locator('.lp-body').waitFor();
-      assert.deepEqual([...new Set(requested.filter(path => chapterPath.test(path)))], ['/js/data/learn/aime-counting/c5.js']);
+      assert.deepEqual([...new Set(requested.filter(path => chapterPath.test(path)))].sort(), ['/js/data/curriculum/combinatorics-2/c2.05-figures.js', '/js/data/curriculum/combinatorics-2/c2.05.js']);   // this chapter's two files only
 
       await page.goto(base + '/#/problem/1998-pascal-contest-3');
       await page.locator('#prob-st img').waitFor();

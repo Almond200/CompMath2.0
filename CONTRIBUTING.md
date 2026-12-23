@@ -34,7 +34,7 @@ Claude and Codex both work on the repository. Who is doing what is recorded only
 
 - **Keep both sides' source changes.** Never resolve a conflict by taking one side of a whole file.
 - **`index.html` asset versions:** keep both sides' bumps, then run `python3 tools/bump-versions.py --changed` on the result and `python3 tools/sync-lab-versions.py`, so every changed asset has a new `?v=` and the lab pages agree.
-- **Generated End-of-book Notes:** never pick a side. Take the current `tools/build-book-notes.cjs` and regenerate with `node tools/build-book-notes.cjs`; then `node tools/build-book-notes.cjs --check`.
+- **Generated textbook files** (`js/data/textbook-summary.js`, `js/data/problems/lesson-links.js`): never pick a side. Regenerate with `node tools/curriculum/build-summary.cjs`, then `node tools/build-problem-catalog.cjs`.
 - **Rerun only the checks that apply** to files the merge changed on your side or where you settled a conflict (CLAUDE.md, "Running the checks in a cloud session").
 - **Additive commits only** on a branch that is already shared: a merge commit or a new commit, never an amend, rebase or force-push over pushed commits.
 

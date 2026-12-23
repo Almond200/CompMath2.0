@@ -2,6 +2,8 @@
 
 # Technical changes for the new curriculum
 
+**History only (2026-12-23).** The books are live in the app, the thirteen old textbooks are in `archive/old-textbooks/`, and `#/preview` no longer exists. How the app uses the books now is in CONVENTIONS.md §14. The paths and routes below are the ones of their time.
+
 This file records what the current Learn implementation assumes, and every change the twelve-book curriculum needs. **The owner's decisions D1–D12 (2026-11-27, REVIEW-NOTES.md §3) settle every open choice below in favour of the recommendation given**, with these specifics: Claude authors and implements (T2); the preview is a separate route (T3, PREVIEW-PLAN.md); hints stay out and faded guidance uses partly worked examples and checkpoints (T5); no Core/Core II labels; A2.22 is deferred. None of it is implemented yet; PREVIEW-PLAN.md is the first, minimal step. Phase 2 of DEVELOPMENT-PLAN.md starts it, after the owner's decisions D1–D6 (REVIEW-NOTES.md §3). The guiding rule comes from spec/roadmap.md: preserve the reference cards, problem slugs, ratings and saved progress, and keep every live lesson URL working until a reviewed mapping and a tested redirect replace it.
 
 **What was built (status, 2026-12-12).** This file is the plan of 2026-11-27; the sections below keep its recommendations as written. Where the build differs:

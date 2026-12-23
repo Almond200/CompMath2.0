@@ -9,7 +9,7 @@
 // - every {{ref:..}} and {{fig:..}} resolves, every figure the data file defines is used, and every placed figure is cited;
 // - every answered item is recomputed by the chapter's verification script (tools/curriculum/verify);
 // - the text avoids retired labels and positional references ("the example above");
-// - the markup is what js/curriculum-preview.js renders (markupErrors below), so nothing shows literally;
+// - the markup is what js/textbooks.js renders (markupErrors below), so nothing shows literally;
 // - no file of the curriculum holds a control character (a backslash lost in an edit).
 // It prints each chapter's counts. Exit code 1 on any error.
 "use strict";
@@ -137,7 +137,7 @@ for (const key of MATH_CURRICULUM_SHELF.written) {
   }
   summary.push(`${chId}: ${Object.keys(items).length} items — ${["example", "checkpoint", "practice", "review", "challenge"].map(k => `${count[k] || 0} ${k}`).join(", ")}${count.proof ? `; ${count.proof} proofs` : ""}${count.hints ? `; ${count.hints} with hints` : ""}; ${Object.keys(figs).length} figures`);
 }
-// The preview renderer (js/curriculum-preview.js, text() and inline()) recognizes a list, table, heading,
+// The preview renderer (js/textbooks.js, text() and inline()) recognizes a list, table, heading,
 // figure, item or display only when it fills a blank-line-separated block (prose followed by "- " or
 // "1. " lines is the one mix it splits), and inline text knows only __bold__, $math$, [[card]],
 // {{ref:..}} and "Section X.Y.Z". Anything else would show literally, so it is an error here.

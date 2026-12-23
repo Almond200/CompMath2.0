@@ -1,7 +1,7 @@
 // Geometry III: the front matter's written pages, the Prerequisites self-check, and the glossary and
 // subject-index terms (AUTHORING-STANDARD §15.1, on the model of geometry-2/matter.js). The back
 // matter's other pages (the theorem and formula index, the references) and the index's links are
-// generated from the chapters by js/curriculum-preview.js; tools/curriculum/check-matter.cjs checks
+// generated from the chapters by js/textbooks.js; tools/curriculum/check-matter.cjs checks
 // every location here, and tools/curriculum/verify/g3_front.py every self-check answer.
 //
 // Locations ("at"): "G3.7" a chapter, "G3.7.3" a section, "G3.7:id" a statement, item or figure of
@@ -69,7 +69,7 @@ A few of the hardest Practice, Review and Challenge Problems have one or two hin
 
 Type an answer in the box and press Check, or Enter. Answers are exact: type $2\sqrt3$ as 2sqrt(3), $\frac{3}{4}$ as 3/4, and $7\pi$ as 7pi. Any equivalent form is accepted. A multiple-choice problem from a contest takes its letter, and an AIME problem takes its integer. A problem whose answer is an expression in a variable says so. A proof problem has a box for your argument instead, and its solution can be opened once something is written.
 
-Show Solution opens the solution under the problem, and a correct answer opens it by itself. Your answers, the solutions you opened and the pages you have read are saved in this browser, apart from the current books' progress.
+Show Solution opens the solution under the problem, and a correct answer opens it by itself. Your answers, the solutions you opened and the pages you have read are saved in this browser.
 
 ### Routes through the book
 
@@ -302,7 +302,7 @@ Ten short problems on the facts above. If you solve eight or more without help, 
     { term: "Region of centers", def: String.raw`The set of positions for the center of a ball of radius $r$ inside a solid; for a tetrahedron it is a smaller tetrahedron about the incenter.`, at: "G3.11:reduce" },
     { term: "Normalized pedal area", def: String.raw`For a triangle $T$ and point $P$, the number $\frac{4R^2[P_T]_s}{[T]_s}$, which equals $R^2-OP^2$, minus the power of $P$ with respect to the circumcircle.`, at: "G3.12:twopedal" }
   ],
-  // The subject index: each term's pattern ("find") locates it; the preview links the sections where
+  // The subject index: each term's pattern ("find") locates it; the app links the sections where
   // it is taught or used most, and the Examples whose titles name it.
   index: [
     { term: "acute triangle", find: String.raw`\bacute triangle` },

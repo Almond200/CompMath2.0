@@ -27,7 +27,7 @@ const URL = process.env.COMPMATH_URL || 'http://localhost:8765';
     assert.ok(items[0].startsWith('Special:Topic/Power of a point'), items[0]);
     for (const [cmd, want] of [['contest/hmmt feb geom 2025', '#/problems/hmmt-february/2025/hmmt-february-geometry'],
       ['contest/amc10a 2023', '#/problems/amc-10/2023'], ['topic/power of a point', '#/browse/topics/geo.circ.power.pop'],
-      ['book/aime geometry', '#/learn/aime-geometry']]) {
+      ['book/geometry 2', '#/learn/geometry-2']]) {
       await page.goto(URL + '/#/special/' + cmd); await page.waitForTimeout(2000);
       assert.ok(decodeURIComponent(new globalThis.URL(page.url()).hash).startsWith(want), `${cmd} -> ${page.url()}`);
     }
@@ -42,7 +42,7 @@ const URL = process.env.COMPMATH_URL || 'http://localhost:8765';
     assert.equal(+rows['Practice problems'].replace(/,/g, ''), db.n);
     assert.equal(num('Contests'), fams, 'one suggestion per contest family');
     assert.ok(num('With an answer key for Practice sets') > 1000, 'answer keys loaded: ' + rows['With an answer key for Practice sets']);
-    assert.ok(num('Textbooks') >= 13 && num('Topics') > 400, 'Learn and tree counts');
+    assert.ok(num('Textbooks') === 12 && num('Topics') > 400, 'Learn and tree counts');
     assert.equal(await page.locator('.katex-error').count(), 0);
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, 'no horizontal overflow');
     assert.deepEqual(errors, []);
