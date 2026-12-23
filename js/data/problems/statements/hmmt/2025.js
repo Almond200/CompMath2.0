@@ -2,7 +2,7 @@
 // Source: the official HMMT individual-round papers.
 Object.assign(window.MATH_STATEMENTS = window.MATH_STATEMENTS || {}, {
 "2025-hmmt-february-algebra-and-number-theory-1": { s: String.raw`Compute the sum of the positive divisors (including 1) of 9! that have units digit 1.`, u: "https://hmmt-archive.s3.amazonaws.com/tournaments/2025/feb/algnt/problems.pdf" },
-"2025-hmmt-february-algebra-and-number-theory-2": { s: String.raw`Mark writes the expression $\sqrt{abcd}$ on the board, where $abcd$ is a four-digit number and $a \neq 0$. Derek, a toddler, decides to move the $a$, changing Mark's expression to $a\sqrt{bc}$. Surprisingly, these two expressions are equal. Compute the only possible four-digit number $abcd$.`, u: "https://hmmt-archive.s3.amazonaws.com/tournaments/2025/feb/algnt/problems.pdf" },
+"2025-hmmt-february-algebra-and-number-theory-2": { s: String.raw`Mark writes the expression $\sqrt{abcd}$ on the board, where $abcd$ is a four-digit number and $a \neq 0$. Derek, a toddler, decides to move the $a$, changing Mark's expression to $a\sqrt{bcd}$. Surprisingly, these two expressions are equal. Compute the only possible four-digit number $abcd$.`, u: "https://hmmt-archive.s3.amazonaws.com/tournaments/2025/feb/algnt/problems.pdf" },
 "2025-hmmt-february-algebra-and-number-theory-3": { s: String.raw`Given that $x$, $y$, and $z$ are positive real numbers such that
 
 $$x^{\log_{2}(yz)} = 2^{8} \cdot 3^{4}, \quad y^{\log_{2}(zx)} = 2^{9} \cdot 3^{6}, \quad \text{and} \quad z^{\log_{2}(xy)} = 2^{5} \cdot 3^{10},$$
