@@ -243,7 +243,7 @@ The same bookkeeping finds the area of the triangle cut out by three cevians. Th
 {{item:p-aime88}}`
     },
     "G2.8.6": {
-      body: String.raw`__Optional.__ This section is a second pass: it returns to the centers with coordinates and adds the excircles. Nothing earlier in the chapter depends on it.
+      body: String.raw`This section returns to the centers with coordinates and adds the excircles.
 
 ### The Euler line
 

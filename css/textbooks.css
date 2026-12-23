@@ -184,6 +184,7 @@
 .bk-cover.cp-bkv1 { background: linear-gradient(155deg, color-mix(in srgb, var(--bk-a) 86%, #fff), color-mix(in srgb, var(--bk-a) 62%, var(--bk-b))); }
 .bk-cover.cp-bkv3 { background: linear-gradient(155deg, color-mix(in srgb, var(--bk-a) 45%, var(--bk-b)), color-mix(in srgb, var(--bk-b) 72%, #000)); }
 .cp-shelf-grid { margin: 8px 0 26px; }
+.cp-shelf-grid + .bk-more { margin-top: -6px; }
 /* One row per subject: its three volumes side by side. */
 @media (min-width: 600px) { .cp-shelf-grid.bk-shelf-m { grid-template-columns: repeat(3, minmax(0, 200px)); } }
 /* On a wide page two subjects share a row, so the lists below stay near. */
@@ -219,6 +220,10 @@
 /* On a phone the list is pinned with its field, so it must end above the keyboard. */
 .cp-root .book-search-mobile .cp-search .set-find-list { max-height: 38vh; }
 .cp-root .cp-search .bks-main > span:first-child { overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+
+/* The note at the top of an optional section: a soft tint in the app's neutral colours. */
+.cp-optional { margin: 0 0 18px; padding: 10px 14px; border-radius: 10px; background: var(--bg-panel); color: var(--text-dim); }
+.cp-root .lp-body .cp-optional p { margin: 0; font-size: calc(14.5px * var(--tx)); line-height: 1.55; }
 
 /* About this lesson: headings over plain lists in two columns, one on a phone, no boxes (owner, 2026-12-23). */
 .cp-about-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-3) 32px; padding-top: var(--sp-2); border-top: 1px solid var(--border); font-size: calc(14.5px * var(--tx)); line-height: 1.55; }

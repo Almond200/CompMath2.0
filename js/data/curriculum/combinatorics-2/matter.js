@@ -108,7 +108,7 @@ The chapters are meant to be read in order, and each Introduction's "What you ne
 - Chapter C2.11 uses double counting (C2.3), pigeonhole and extremal arguments (C2.4), and the walk counts of Chapters C2.5 and C2.6.
 - Chapter C2.12 uses the whole book.
 
-Section C2.10.4, on variance, is marked as an extension. Nothing later depends on it, and it can be left for a second reading.` },
+A section marked (Optional) can be skipped. Nothing in the main sections, the Review Problems or the Challenge Problems depends on it.` },
 
     { slug: "prerequisites", title: "Prerequisites", body: String.raw`The book assumes Combinatorics I and parts of Algebra I and II, Number Theory I and Geometry I. Each chapter's Introduction lists exactly what that chapter uses; this page collects the list, with the self-check below to help you decide where to start.
 

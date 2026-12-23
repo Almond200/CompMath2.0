@@ -14,7 +14,7 @@ The odd numbers $1,3,\dots,19$ show that ten is possible. Eleven is not, and the
 
 The answer has two halves, and both are needed. The ten odd numbers are a __construction__: they show that ten can be reached. The pairs give a __bound__: they show that eleven cannot. Neither half alone answers the question. The bound came from the simplest existence argument there is: more objects than boxes force two objects into one box.
 
-Section C2.4.1 makes that argument precise and shows how to design the boxes. Section C2.4.2 applies it to sums of consecutive terms. Section C2.4.3 looks at a largest or smallest object and asks what it must satisfy. Section C2.4.4 finds quantities that a process cannot change, or can only decrease. Section C2.4.5 builds the configurations that show a bound is sharp. Section C2.4.6 puts bound and construction together to find the largest sets with a given restriction.
+Section C2.4.1 makes that argument precise and shows how to design the boxes. Section C2.4.2 (optional) applies it to sums of consecutive terms. Section C2.4.3 looks at a largest or smallest object and asks what it must satisfy. Section C2.4.4 finds quantities that a process cannot change, or can only decrease. Section C2.4.5 builds the configurations that show a bound is sharp. Section C2.4.6 puts bound and construction together to find the largest sets with a given restriction.
 
 ### What you need
 

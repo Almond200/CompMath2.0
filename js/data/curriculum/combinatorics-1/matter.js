@@ -113,7 +113,9 @@ Read the chapters in order the first time. If you know some of the material alre
 - Chapter C1.7 (expected value) uses Chapter C1.5 and the weighted mean from Section C1.6.1.
 - Chapter C1.8 (paths and states) uses Chapter C1.2, Pascal's triangle from Section C1.4.1, and the trees from Section C1.5.3.
 - Chapter C1.9 uses Chapters C1.1 to C1.8.
-- Chapter C1.10 (logic) can be read at any time. It is a good change after a long chapter.` },
+- Chapter C1.10 (logic) can be read at any time. It is a good change after a long chapter.
+
+Every section of this book is part of the course. In the later volumes, a section marked (Optional) can be skipped: nothing in the main sections, the Review Problems or the Challenge Problems depends on it.` },
 
     { slug: "prerequisites", title: "Prerequisites", body: String.raw`The book needs arithmetic and the beginning of algebra. Each chapter's Introduction lists what that chapter needs, and this page collects the list.
 

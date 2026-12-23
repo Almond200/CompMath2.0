@@ -9,14 +9,14 @@ window.MATH_CURRICULUM["combinatorics-3/C3.8"] = {
 
 {{item:c-open}}
 
-A group of players with too few slots between them blocks a schedule even when every player alone is fine. Section 2 proves that such a group is the only obstruction. Section 1 counts walks by their first return, Section 3 codes trees by sequences, Section 4 counts colorings and proves two extremal theorems, Section 5 turns a sum of differences into cuts, and Section 6 decides which score lists a round robin can produce.
+A group of players with too few slots between them blocks a schedule even when every player alone is fine. Section 2 proves that such a group is the only obstruction. Section 1 counts walks by their first return, Section 3 (optional) codes trees by sequences, Section 4 counts colorings and proves two extremal theorems, Section 5 turns a sum of differences into cuts, and Section 6 (optional) decides which score lists a round robin can produce.
 
 ### What you need
 
 - Graphs, degrees, trees and coloring (C2.11.1, C2.11.3, C2.11.4); planar graphs (C2.11.5).
 - Walks and the adjacency matrix (C2.11.6); round robins (C2.11.8).
 - Pigeonhole, and bounds met by a construction (C2.4).
-- Forbidden cells on a board (C3.2.4), selections on a circle (C3.4.4) and closed walks on a ring (C3.5.4).`
+- Inclusion and exclusion over forbidden cells (C3.2.1), selections on a circle (C3.4.4) and closed walks on a ring (C3.5.4).`
   },
   sections: {
     "C3.8.1": {
@@ -101,7 +101,9 @@ The code describes vertices, not edges. For a condition on an edge, symmetry wor
 
 {{item:p-forbid}}
 
-{{item:p-twodeg}}`
+{{item:p-twodeg}}
+
+{{item:r-deg}}`
     },
     "C3.8.4": {
       body: String.raw`### Colorings, Ramsey and Mantel
@@ -205,7 +207,9 @@ The winner slots model a round robin, where every pair plays once. In a knockout
 
 {{item:p-top4}}
 
-{{item:p-tie}}`
+{{item:p-tie}}
+
+{{item:h-scores6}}`
     }
   },
   close: {
@@ -597,7 +601,7 @@ __Construction.__ The order $2,4,1,5,3$ gives $2+3+4+2=\boxed{11}$. {{ref:fig:pa
       title: "Trees that are paths",
       answer: "60",
       problem: String.raw`How many trees on the vertices $1,\dots,5$ are paths?`,
-      solution: String.raw`A path is an ordering of the $5$ vertices read from one end, and each path is read from both ends: $\frac{5!}2=\boxed{60}$. By {{ref:degrees}}: two leaves and three vertices of degree $2$, $\binom52$ choices of leaves and $\frac{3!}{1!1!1!}=6$ codes each: $60$.`
+      solution: String.raw`A path is an ordering of the $5$ vertices read from one end, and each path is read from both ends: $\frac{5!}2=\boxed{60}$.`
     },
     "h-hmmt09": {
       kind: "practice",
@@ -632,6 +636,6 @@ __The rest.__ Now every score is between $1$ and $4$. If $s_1\ge2$, the partial 
 In all $14+2+6=\boxed{22}$ lists.`
     }
   },
-  review: { title: "Review Problems", items: ["r-c5", "r-mantel", "r-deg", "r-paths", "r-path5", "r-hmmt24"] },
-  challenge: { title: "Challenge Problems", items: ["h-cmimc6", "h-hmmt09", "h-scores6"] }
+  review: { title: "Review Problems", items: ["r-c5", "r-mantel", "r-paths", "r-path5", "r-hmmt24"] },
+  challenge: { title: "Challenge Problems", items: ["h-cmimc6", "h-hmmt09"] }
 };

@@ -21,7 +21,7 @@ Geometry II found shortest paths by reflection (G2.12.3), the largest area of a 
 
 - Vectors, dot products and projections (G2.13.2–3), and oriented area (G2.13.4).
 - Weighted centers and the zero-sum identity (G3.7.1), and barycentric weights (G3.7.2).
-- The distance from the circumcenter (G3.2.2) and the Fermat point (G3.1.6, which this chapter does not assume).
+- The distance from the circumcenter (G3.2.2) and the Fermat point (the optional Section G3.1.6, which this chapter does not assume).
 - Edge vectors of a polygon (G3.5.6) and feasible angles (G3.5.4).
 - AM-GM (A2.11.3) and the relations between roots and coefficients (A2.13.1, A2.13.4–5).`
   },

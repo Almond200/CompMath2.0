@@ -273,7 +273,7 @@ The bread is a graph: a central vertex and two loops, each a cycle of $1011$ ver
 $$\begin{aligned}\text{pieces}={}&(\text{kept vertices})-(\text{kept edges})\\&+(\text{whole loops kept}).\end{aligned}$$
 A loop is kept whole with probability $2^{-1011}$. Hence
 $$E=\frac{2021}2-\frac{2022}4+2\cdot2^{-1011}=505+2^{-1010}.$$
-So $\lfloor E\rfloor=505$, $E-\lfloor E\rfloor=2^{-1010}$, $k=1010$, and the answer is $1515$. The accounting rests on a tree having one more vertex than edges (C2.11.3), the fact behind {{go:C3.8:pruefer|the Prüfer code}}.`
+So $\lfloor E\rfloor=505$, $E-\lfloor E\rfloor=2^{-1010}$, $k=1010$, and the answer is $1515$. The accounting rests on a tree having one more vertex than edges (C2.11.3).`
     },
 
     "rv-hmmt03": {

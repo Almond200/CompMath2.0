@@ -340,7 +340,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "A2.1.7",
-       "title": "Extension — Russell’s paradox"
+       "title": "Russell’s paradox (Optional)"
       }
      ]
     },
@@ -587,7 +587,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "A2.10.5",
-       "title": "Fixed-point methods — extension"
+       "title": "Fixed-point methods (Optional)"
       },
       {
        "id": "A2.10.6",
@@ -789,7 +789,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "A2.16.9",
-       "title": "Extension — trigonometric inequalities and optimization"
+       "title": "Trigonometric inequalities and optimization (Optional)"
       }
      ]
     },
@@ -800,19 +800,19 @@ window.MATH_CURRICULUM_SHELF = {
      "sections": [
       {
        "id": "A2.17.1",
-       "title": "Double-angle formulae"
+       "title": "Double-angle formulas"
       },
       {
        "id": "A2.17.2",
-       "title": "Half-angle formulae"
+       "title": "Half-angle formulas"
       },
       {
        "id": "A2.17.3",
-       "title": "Triple-angle formulae"
+       "title": "Triple-angle formulas"
       },
       {
        "id": "A2.17.4",
-       "title": "Power-reducing formulae"
+       "title": "Power-reducing formulas"
       },
       {
        "id": "A2.17.5",
@@ -820,7 +820,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "A2.17.6",
-       "title": "Auxiliary angle formulae"
+       "title": "Auxiliary angle formulas"
       },
       {
        "id": "A2.17.7",
@@ -851,7 +851,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "A2.18.5",
-       "title": "Graph transformations and periodic modeling"
+       "title": "Graph transformations and periodic modeling (Optional)"
       },
       {
        "id": "A2.18.6",
@@ -940,7 +940,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "A2.21.6",
-       "title": "Gaussian elimination, rank and linear-system classification"
+       "title": "Gaussian elimination, rank and linear-system classification (Optional)"
       },
       {
        "id": "A2.21.7",
@@ -1045,7 +1045,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "A3.3.7",
-       "title": "Root-location and intersection-count problems"
+       "title": "Root-location and intersection-count problems (Optional)"
       }
      ]
     },
@@ -1080,7 +1080,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "A3.4.7",
-       "title": "Symmetric inequalities and equality-driven reduction"
+       "title": "Symmetric inequalities and equality-driven reduction (Optional)"
       }
      ]
     },
@@ -1223,7 +1223,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "A3.9.5",
-       "title": "Complex and matrix methods for repeated transformations"
+       "title": "Complex and matrix methods for repeated transformations (Optional)"
       }
      ]
     },
@@ -1852,7 +1852,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "G2.9.6",
-       "title": "Focal and reflective properties (extension)"
+       "title": "Focal and reflective properties (Optional)"
       },
       {
        "id": "G2.9.7",
@@ -1914,7 +1914,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "G2.11.5",
-       "title": "Polar conics and focus-based equations"
+       "title": "Polar conics and focus-based equations (Optional)"
       },
       {
        "id": "G2.11.6",
@@ -1922,11 +1922,11 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "G2.11.7",
-       "title": "Cylindrical and spherical coordinates (extension)"
+       "title": "Cylindrical and spherical coordinates (Optional)"
       },
       {
        "id": "G2.11.8",
-       "title": "Polar metric formulas and exact region reasoning"
+       "title": "Polar metric formulas and exact region reasoning (Optional)"
       }
      ]
     },
@@ -1957,7 +1957,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "G2.12.6",
-       "title": "Geometric constructions as executable reasoning"
+       "title": "Geometric constructions as executable reasoning (Optional)"
       },
       {
        "id": "G2.12.7",
@@ -2019,7 +2019,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "G2.14.6",
-       "title": "Three-dimensional matrices (extension)"
+       "title": "Three-dimensional matrices (Optional)"
       },
       {
        "id": "G2.14.7",
@@ -2062,7 +2062,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "G3.1.6",
-       "title": "Configuration repair and geometric inequalities"
+       "title": "Configuration repair and geometric inequalities (Optional)"
       }
      ]
     },
@@ -2093,7 +2093,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "G3.2.6",
-       "title": "Orthic lengths and perimeter from projections"
+       "title": "Orthic lengths and perimeter from projections (Optional)"
       },
       {
        "id": "G3.2.7",
@@ -2783,7 +2783,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "N2.3.3",
-       "title": "Primitive roots (intermediate extension)"
+       "title": "Primitive roots"
       },
       {
        "id": "N2.3.4",
@@ -2934,7 +2934,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "N2.8.6",
-       "title": "Unit fractions and divisor parameterization"
+       "title": "Unit fractions and divisor parameterization (Optional)"
       },
       {
        "id": "N2.8.7",
@@ -3085,7 +3085,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "N3.2.6",
-       "title": "Carmichael periods and efficient nonunit exponent towers (extension)"
+       "title": "Carmichael periods and efficient nonunit exponent towers (Optional)"
       }
      ]
     },
@@ -3139,7 +3139,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "N3.4.4",
-       "title": "Möbius inversion and gcd classification (extension)"
+       "title": "Möbius inversion and gcd classification"
       },
       {
        "id": "N3.4.5",
@@ -3688,7 +3688,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "C2.4.2",
-       "title": "Partial sums and zero-sum subsequences"
+       "title": "Partial sums and zero-sum subsequences (Optional)"
       },
       {
        "id": "C2.4.3",
@@ -3832,7 +3832,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "C2.8.5",
-       "title": "Coefficient transformations and binomial identities"
+       "title": "Coefficient transformations and binomial identities (Optional)"
       }
      ]
     },
@@ -3886,7 +3886,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "C2.10.4",
-       "title": "Variance and dependence (extension)"
+       "title": "Variance and dependence (Optional)"
       },
       {
        "id": "C2.10.5",
@@ -3999,7 +3999,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "C3.1.6",
-       "title": "Canonical representatives and row/column constraint grids"
+       "title": "Canonical representatives and row/column constraint grids (Optional)"
       },
       {
        "id": "C3.1.7",
@@ -4030,7 +4030,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "C3.2.4",
-       "title": "Rook-polynomial method (extension)"
+       "title": "Rook-polynomial method (Optional)"
       },
       {
        "id": "C3.2.5",
@@ -4123,7 +4123,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "C3.5.6",
-       "title": "Residue-state and carrying models across subjects"
+       "title": "Residue-state and carrying models across subjects (Optional)"
       },
       {
        "id": "C3.5.7",
@@ -4146,7 +4146,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "C3.6.3",
-       "title": "Partition identities and product transformations"
+       "title": "Partition identities and product transformations (Optional)"
       },
       {
        "id": "C3.6.4",
@@ -4154,7 +4154,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "C3.6.5",
-       "title": "Catalan and recursive generating functions (extension)"
+       "title": "Catalan and recursive generating functions (Optional)"
       }
      ]
     },
@@ -4200,7 +4200,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "C3.8.3",
-       "title": "Trees, spanning structures and Prüfer codes"
+       "title": "Trees, spanning structures and Prüfer codes (Optional)"
       },
       {
        "id": "C3.8.4",
@@ -4212,7 +4212,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "C3.8.6",
-       "title": "Tournament feasibility and bracket structure"
+       "title": "Tournament feasibility and bracket structure (Optional)"
       }
      ]
     },
@@ -4254,7 +4254,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "C3.10.2",
-       "title": "Variance, covariance and second moments"
+       "title": "Variance, covariance and second moments (Optional)"
       },
       {
        "id": "C3.10.3",
@@ -4274,11 +4274,11 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "C3.10.7",
-       "title": "Expected geometric configurations and random intersections"
+       "title": "Expected geometric configurations and random intersections (Optional)"
       },
       {
        "id": "C3.10.8",
-       "title": "Absorbing Markov models and finite-state expected time"
+       "title": "Absorbing Markov models and finite-state expected time (Optional)"
       },
       {
        "id": "C3.10.9",

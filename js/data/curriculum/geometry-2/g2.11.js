@@ -206,7 +206,13 @@ Polar form is also the quickest way to find where a conic with a given focus and
 
 {{item:p-harm}}
 
-{{item:p-latus}}`
+{{item:p-latus}}
+
+{{item:r-conic}}
+
+{{item:p-chord}}
+
+{{item:ch-focal}}`
     },
     "G2.11.6": {
       body: String.raw`For $P=(r_1,\theta_1)$ and $Q=(r_2,\theta_2)$ with nonnegative radii, the triangle $OPQ$ has sides $r_1$, $r_2$ and the angle $\theta_1-\theta_2$ between them (or its supplement to $2\pi$, which has the same cosine). The law of cosines gives the distance:
@@ -242,7 +248,7 @@ The last fact turns a question about a chord into a question about one angle, wh
 {{item:p-near}}`
     },
     "G2.11.7": {
-      body: String.raw`__Optional.__ This section is an extension. In space, the same idea gives two coordinate systems.
+      body: String.raw`In space, the idea of polar coordinates gives two coordinate systems.
 
 __Cylindrical coordinates__ $(r,\theta,z)$ keep the height $z$ and describe the shadow in the $xy$-plane in polar form: $x=r\cos\theta$, $y=r\sin\theta$, $z=z$. The equation $r=c$ is a cylinder about the $z$-axis, $\theta=c$ a half-plane bounded by the axis, and $z=c$ a horizontal plane.
 
@@ -267,10 +273,12 @@ the __dot product__ of the two points divided by $\rho^2$ (Chapter G2.13 develop
 
 {{item:p-cyl}}
 
-{{item:p-cone}}`
+{{item:p-cone}}
+
+{{item:r-sph}}`
     },
     "G2.11.8": {
-      body: String.raw`__Optional.__ This section is a second pass, on two points that Sections G2.11.4 and G2.11.6 left open: distances when radii may be negative, and exact areas of regions bounded by polar curves.
+      body: String.raw`This section returns to two points that Sections G2.11.4 and G2.11.6 left open: distances when radii may be negative, and exact areas of regions bounded by polar curves.
 
 ### Distance with signed radii
 
@@ -713,6 +721,19 @@ Above the axis, the region inside both large circles is bounded by the arc of th
       solution: String.raw`Call the vertices $P$, $Q$, $S$ in order. The directions span only $\frac{2\pi}3<\pi$, so the pole is outside the triangle, on the side of $PS$. The fan $OPQ$ plus $OQS$ covers the triangle together with the extra triangle $OPS$, so
 $$\begin{aligned}[PQS]&=[OPQ]+[OQS]-[OPS]\\&=\tfrac12\cdot2\cdot4\sin\tfrac\pi3+\tfrac12\cdot4\cdot2\sin\tfrac\pi3\\&\quad-\tfrac12\cdot2\cdot2\sin\tfrac{2\pi}3\\&=2\sqrt3+2\sqrt3-\sqrt3=3\sqrt3.\end{aligned}$$`
     },
+    "p-chord": {
+      kind: "practice",
+      problem: String.raw`A chord of the curve $r=\dfrac{6}{2-\cos\theta}$ passes through the pole, which divides it into two pieces. One piece has length $4$. Find the length of the chord.`,
+      answer: "32/5", prompt: "Enter the length.",
+      solution: String.raw`The curve is a conic with a focus at the pole, and a chord through the pole is a focal chord, whose two pieces satisfy $\frac1{r_1}+\frac1{r_2}=\frac2{ed}$.
+
+__The conic.__ Dividing by $2$, $r=\dfrac{3}{1-\frac12\cos\theta}$: an ellipse with $e=\frac12$ and $ed=3$. A chord through the pole is made of the radii in the directions $\theta$ and $\theta+\pi$, and
+$$\begin{aligned}\frac1{r(\theta)}+\frac1{r(\theta+\pi)}&=\frac{1-\frac12\cos\theta}3+\frac{1+\frac12\cos\theta}3\\&=\frac23.\end{aligned}$$
+
+__The chord.__ With $r_1=4$, $\frac1{r_2}=\frac23-\frac14=\frac5{12}$, so $r_2=\frac{12}5$ and the chord is $4+\frac{12}5=\frac{32}5$. (Both pieces are possible: $r$ runs from $2$ to $6$; the piece $4$ is in the directions with $\cos\theta=\frac12$.)
+
+__In Cartesian coordinates.__ $2r=6+r\cos\theta$ gives $4(x^2+y^2)=(x+6)^2$, that is, $\frac{(x-2)^2}{16}+\frac{y^2}{12}=1$, an ellipse with $a=4$, $c=2$ and a focus at the origin (G2.9.2). The point of the chord at distance $4$ is $(2,2\sqrt3)$, the line through it and the origin is $y=\sqrt3x$, and substituting gives $15x^2-12x-36=0$, with roots $2$ and $-\frac65$; the second point $\left(-\frac65,-\frac{6\sqrt3}5\right)$ is at distance $\frac{12}5$. The polar route needs no quadratic.`
+    },
     "r-conic": {
       kind: "practice",
       problem: String.raw`The conic $r=\frac{15}{3-2\cos\theta}$ has a focus at the pole. Find the length of its major axis.`,
@@ -820,6 +841,6 @@ __The area.__ The part of $BCDE$ inside the circle is the triangle $BPQ$ togethe
 $$3\sqrt3-\frac{5\sqrt3}4-\frac{3\pi}2+\frac{9\sqrt3}4=4\sqrt3-\frac{3\pi}2.$$`
     }
   },
-  review: { title: "Review Problems", items: ["r-conv", "r-line", "r-columbus17", "r-sym", "r-meet", "r-tri", "r-conic", "r-sph", "r-cayley16", "r-aime03", "r-chmmc15", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-octagon", "ch-focal", "ch-amc15", "ch-hmmt20g5", "ch-hmmt20c8"] }
+  review: { title: "Review Problems", items: ["r-conv", "r-line", "r-columbus17", "r-sym", "r-meet", "r-tri", "r-cayley16", "r-aime03", "r-chmmc15", "r-proof"] },
+  challenge: { title: "Challenge Problems", items: ["ch-octagon", "ch-amc15", "ch-hmmt20g5", "ch-hmmt20c8"] }
 };

@@ -94,7 +94,7 @@ The chapters are meant to be read in order, and each Introduction's "What you ne
 - Chapter G2.7 (the laws of sines and cosines) is used by Chapters G2.8 and G2.11 to G2.14.
 - Chapters G2.10 and G2.11 measure angles in radians; every other chapter uses degrees.
 
-Sections G2.9.6, G2.11.7 and G2.14.6 are marked "(extension)" and can be left for a second reading.` },
+A section marked (Optional) can be skipped. Nothing in the main sections, the Review Problems or the Challenge Problems depends on it.` },
 
     { slug: "prerequisites", title: "Prerequisites", body: String.raw`The book assumes Geometry I and parts of Algebra I and Algebra II. Each chapter's Introduction lists exactly what that chapter uses; this page collects the list, with the self-check below to help you decide where to start.
 

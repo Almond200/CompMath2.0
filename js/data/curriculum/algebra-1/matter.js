@@ -105,7 +105,9 @@ Read the chapters in order the first time. If you know some of the material alre
 - Chapter A1.5 (quadratic equations) uses the roots of Chapter A1.4.
 - Chapters A1.6 to A1.8 use quadratic equations all the time.
 - Chapter A1.9 (sequences) uses mostly Chapters A1.1 to A1.5. From Chapters A1.7 and A1.8 it needs only forbidden numbers and the rules for inequalities.
-- Chapter A1.10 uses all the others.` },
+- Chapter A1.10 uses all the others.
+
+Every section of this book is part of the course. In the later volumes, a section marked (Optional) can be skipped: nothing in the main sections, the Review Problems or the Challenge Problems depends on it.` },
 
     { slug: "prerequisites", title: "Prerequisites", body: String.raw`The book assumes no algebra. It does assume that arithmetic is no trouble. Each chapter's Introduction lists what that chapter needs, and this page collects the list.
 

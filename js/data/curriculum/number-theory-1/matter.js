@@ -108,7 +108,9 @@ Read the chapters in order the first time. If you know some of the material alre
 - Chapter N1.6 (whole parts and rational numbers) uses bases and decimals from Chapter N1.5.
 - Chapter N1.7 (congruences) needs Chapters N1.1 and N1.3. If remainders interest you most, you can read it before Chapters N1.4 to N1.6.
 - Chapter N1.8 (integer equations) uses Chapters N1.3, N1.4 and N1.7.
-- Chapter N1.9 uses all the others.` },
+- Chapter N1.9 uses all the others.
+
+Every section of this book is part of the course. In the later volumes, a section marked (Optional) can be skipped: nothing in the main sections, the Review Problems or the Challenge Problems depends on it.` },
 
     { slug: "prerequisites", title: "Prerequisites", body: String.raw`The book needs arithmetic and the beginning of algebra. Each chapter's Introduction lists what that chapter needs, and this page collects the list.
 

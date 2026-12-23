@@ -9,7 +9,7 @@ window.MATH_CURRICULUM_REVIEW["geometry-2"] = {
   intro: String.raw`These problems review the whole book. Each needs ideas from at least two chapters, and nothing says which: deciding what a problem calls for is part of the work, as in a contest. They come in mixed order, roughly easier first. Every solution says what signaled its method, and many compare a second route. Only the hardest problems have a hint.`,
   order: [
     "rv-ships", "rv-hmmt07", "rv-amc09", "rv-pumac08", "rv-chmmc12", "rv-amc21sp", "rv-polar-tri",
-    "rv-lehigh26", "rv-hmmt14", "rv-chmmc22", "rv-amc26", "rv-focal", "rv-amc06", "rv-aime96",
+    "rv-lehigh26", "rv-hmmt14", "rv-chmmc22", "rv-amc26", "rv-amc06", "rv-aime96",
     "rv-cube", "rv-amc12", "rv-pumac12", "rv-amc21", "rv-ellipse", "rv-hmmt24", "rv-aime10",
     "rv-bmt25", "rv-aime95d", "rv-bmt24", "rv-aime95c", "rv-aime21", "rv-amc17"
   ],
@@ -147,19 +147,6 @@ __Solving.__ $\sin(x^2)=\cos\left(\frac\pi2-x^2\right)$, and $\cos u=\cos v$ exa
 - With $-$: $x^2-y^2=\frac\pi2-2\pi k$. The right side is never $0$, so each is a hyperbola ({{go:G2.9:thm-hyperbola|the hyperbola}}): opening left and right for $k\le0$, up and down for $k\ge1$, again infinitely many.
 
 So the graph is infinitely many concentric circles and infinitely many hyperbolas, choice (D). Choice (C) lists the circles but misses the hyperbolas; a point such as $x=\sqrt{\pi/2},\,y=0$ lies on both families.`
-    },
-    "rv-focal": {
-      kind: "review", uses: ["G2.11", "G2.9"],
-      problem: String.raw`A chord of the curve $r=\dfrac{6}{2-\cos\theta}$ passes through the pole, which divides it into two pieces. One piece has length $4$. Find the length of the chord.`,
-      answer: "32/5", prompt: "Enter the length.",
-      solution: String.raw`A polar equation $r=\frac{ed}{1\pm e\cos\theta}$ is a conic with a focus at the pole (Section G2.11.5), and a chord through the pole is a focal chord, whose two pieces satisfy $\frac1{r_1}+\frac1{r_2}=\frac2{ed}$.
-
-__The conic.__ Dividing by $2$, $r=\frac{3}{1-\frac12\cos\theta}$: an ellipse with $e=\frac12$ and $ed=3$. A chord through the pole is made of the radii in the directions $\theta$ and $\theta+\pi$, and
-$$\begin{aligned}\frac1{r(\theta)}+\frac1{r(\theta+\pi)}&=\frac{1-\frac12\cos\theta}3+\frac{1+\frac12\cos\theta}3\\&=\frac23.\end{aligned}$$
-
-__The chord.__ With $r_1=4$, $\frac1{r_2}=\frac23-\frac14=\frac5{12}$, so $r_2=\frac{12}5$ and the chord is $4+\frac{12}5=\frac{32}5$. (Both pieces are possible: $r$ runs from $2$ to $6$; the piece $4$ is in the directions with $\cos\theta=\frac12$.)
-
-__In Cartesian coordinates.__ $2r=6+r\cos\theta$ gives $4(x^2+y^2)=(x+6)^2$, that is, $\frac{(x-2)^2}{16}+\frac{y^2}{12}=1$, an ellipse with $a=4$, $c=2$ and a focus at the origin ({{go:G2.9:thm-ellipse|the ellipse}}). The point of the chord at distance $4$ is $(2,2\sqrt3)$, the line through it and the origin is $y=\sqrt3x$, and substituting gives $15x^2-12x-36=0$, with roots $2$ and $-\frac65$; the second point $\left(-\frac65,-\frac{6\sqrt3}5\right)$ is at distance $\frac{12}5$. The polar route needs no quadratic.`
     },
     "rv-amc06": {
       kind: "review", slug: "2006-amc-12a-19", uses: ["G2.6", "G2.12"],

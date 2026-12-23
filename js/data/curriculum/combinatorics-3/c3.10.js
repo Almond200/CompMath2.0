@@ -9,12 +9,12 @@ window.MATH_CURRICULUM["combinatorics-3/C3.10"] = {
 
 {{item:c-open}}
 
-The chapter has two halves. Sections 1 and 2 are about one random quantity: its mean by indicators, and its spread with covariances and hidden cases. Sections 3 to 6 are about processes: absorption, conditional durations, decisions and their objectives. Sections 7 and 8 are a second pass, and Section 9 adds information to decisions.
+The chapter has two halves. Sections 1 and 2 are about one random quantity: its mean by indicators, and (optional) its spread with covariances and hidden cases. Sections 3 to 6 are about processes: absorption, conditional durations, decisions and their objectives. Sections 7 and 8 (both optional) return to indicators in geometry and to absorption by matrices, and Section 9 adds information to decisions.
 
 ### What you need
 
 - Linearity of expectation and indicators (C2.10.1); waiting times by first-step analysis (C2.10.2, C2.10.3).
-- Variance (C2.10.4) and the law of total expectation (C2.10.6).
+- The law of total expectation (C2.10.6); variance (C2.10.4), only for the optional Section C3.10.2.
 - Ordered pairs and the count $X(X-1)$ (C3.3.2).
 - Solving linear recurrences (A2.10), for gambler's ruin.
 - Reports as evidence (C3.9.1), for Section C3.10.9.`
@@ -87,7 +87,9 @@ Independent indicators have covariance $0$. Overlapping ones do not, and neither
 
 {{item:p-hhvar}}
 
-{{item:p-mixvar}}`
+{{item:p-mixvar}}
+
+{{item:r-var}}`
     },
     "C3.10.3": {
       body: String.raw`### Will it stop?
@@ -198,9 +200,7 @@ Two options can have the same expected reward and still differ: one may vary mor
 {{item:p-lab}}`
     },
     "C3.10.7": {
-      body: String.raw`__Optional.__ This section is a second pass on Section C3.10.1. Nothing later in this book depends on it.
-
-### Random chords and regions
+      body: String.raw`### Random chords and regions
 
 Choose points independently and uniformly on a circle. Four of them, joined in two pairs, give two chords that cross exactly when the pairs alternate around the circle.
 
@@ -223,9 +223,7 @@ If three chords pass through one point, the third chord meets the first two at t
 {{item:p-fifty}}`
     },
     "C3.10.8": {
-      body: String.raw`__Optional.__ This section is a second pass on Section C3.10.3. Nothing later in this book depends on it.
-
-### Expected visits
+      body: String.raw`### Expected visits
 
 List the non-target states, and let $Q$ be the matrix of transition probabilities among them. Then $(Q^n)_{st}$ is the probability of being at $t$ after $n$ steps without having reached the target, from $s$. Adding over $n$ gives the expected number of visits.
 
@@ -761,6 +759,6 @@ For instance $V(2,3)=\frac25\bigl(1+V(1,3)\bigr)+\frac35\bigl(-1+V(2,2)\bigr)=\f
 __The payoff.__ $h_1=\frac47+\frac23h_2$ and $h_2=\frac67+\frac13h_1$. Then $h_1=\frac47+\frac47+\frac29h_1$, so $\frac79h_1=\frac87$ and $h_1=\frac{72}{49}$. The answer is $\frac{72/49}{4/7}=\boxed{\frac{18}7}$.`
     }
   },
-  review: { title: "Review Problems", items: ["r-couples", "r-var", "r-ruin", "r-stop", "r-twelve"] },
+  review: { title: "Review Problems", items: ["r-couples", "r-ruin", "r-stop", "r-twelve"] },
   challenge: { title: "Challenge Problems", items: ["h-guess", "h-redblack", "h-cond"] }
 };

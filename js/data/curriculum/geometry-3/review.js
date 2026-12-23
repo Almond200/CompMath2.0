@@ -351,8 +351,6 @@ Also $(b^2k^2)(c^2k^2)=u^2k^2$, so $(u-400)(u-525)=u(u-775)$, which gives $150u=
 $$bc=\frac uk=1400\cdot\frac{\sqrt{56}}5=560\sqrt{14},$$
 so $m+n=574$.
 
-The similarity $APQ\sim ACB$ is the orthic-triangle fact behind the {{go:G3.2:orthic-perimeter|perimeter of the orthic triangle}}.
-
 {{fig:review-aime19}}`
     },
     "rv-aime20b": {

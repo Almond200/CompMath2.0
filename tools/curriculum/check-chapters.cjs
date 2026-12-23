@@ -35,6 +35,7 @@ const BANNED = [[/Guided Practice|Try it|Finish this one|Worked example/, "a ret
   [/\b(figures?|examples?|checkpoints?|theorems?|corollary|lemma|definition|problems?) \{\{ref:/i, "a label before {{ref:id}}, which renders its own (\"Figure Figure 2.1\")"]];
 const fileOf = (book, id) => { const [a, b] = id.split("."); return path.join(ROOT, "js/data/curriculum", book, `${a.toLowerCase()}.${b.padStart(2, "0")}`); };
 const summary = [];
+const OPTIONAL = new Set(MATH_CURRICULUM_SHELF.books.flatMap(b => b.chapters.flatMap(c => c.sections)).filter(s => /\(Optional\)$/.test(s.title)).map(s => s.id));
 for (const key of MATH_CURRICULUM_SHELF.written) {
   const [bookId, chId] = key.split("/");
   const book = MATH_CURRICULUM_SHELF.books.find(b => b.id === bookId), ch = book.chapters.find(c => c.id === chId);
@@ -55,6 +56,23 @@ for (const key of MATH_CURRICULUM_SHELF.written) {
     if (kinds(parts[0]).includes("practice")) err(`${id}: a Practice Problem stands before the Practice heading`);
     if (!kinds(parts[1]).includes("practice")) err(`${id}: no Practice Problem under the Practice heading`);
     if (/^#{2,4} /m.test(parts[1])) err(`${id}: another heading follows Practice`);
+  }
+  // Optional sections (owner, 2026-12-23; curriculum/OPTIONAL-LESSONS.md): the title ends in "(Optional)" and the
+  // app prints the note, so the text has no opening of its own. No main section, Review Problem or Challenge
+  // Problem of the chapter may cite a statement, an item or a figure of an optional section.
+  const optional = new Set(ch.sections.filter(s => /\(Optional\)$/.test(s.title)).map(s => s.id)), home = {};
+  for (const s of ch.sections) if (/\b(extension|optional)\b/i.test(s.title.replace(/ \(Optional\)$/, ""))) err(`${s.id}: the only mark for a section that can be skipped is "(Optional)" at the end of its title`);
+  for (const id of have) {
+    const body = String(data.sections[id].body || ""), usedBy = data.sections[id].usedBy;
+    if (/^__(Optional|Extension|Second[- ]pass)\b/i.test(body)) err(`${id}: the app prints the note of an optional section; take out the opening`);
+    if (usedBy && !(optional.has(id) && OPTIONAL.has(usedBy))) err(`${id}: usedBy joins two optional sections`);
+    for (const m of body.matchAll(/^:::\w+ ([\w-]+)|\{\{(item:|fig:)([\w-]+)\}\}/gm)) home[m[1] || (m[2] === "fig:" ? "fig:" : "") + m[3]] = id;
+  }
+  const cites = (where, text) => { for (const m of String(text || "").matchAll(/\{\{ref:((?:fig:)?[\w-]+)/g)) if (optional.has(home[m[1]])) err(`${where} cites ${m[1]}, which is in the optional ${home[m[1]]}`); };
+  for (const id of have) if (!optional.has(id)) cites(id, data.sections[id].body);
+  for (const [id, it] of Object.entries(data.items || {})) if (!optional.has(home[id])) {
+    cites(id, [it.q, it.problem, it.solution].join("\n"));
+    if (!home[id]) for (const m of String(it.solution).matchAll(/\b[AGNC]\d\.\d+\.\d+\b/g)) if (OPTIONAL.has(m[0])) err(`${id} names the optional ${m[0]}`);
   }
   // texts and item uses
   const texts = [["opening", data.opening && data.opening.body], ...have.map(s => [s, data.sections[s].body]), ["close", data.close && data.close.body]];

@@ -22,7 +22,7 @@ This chapter carries the vectors of Chapter G2.13 into space. Points get a third
 - Vectors, the dot product, projections and the determinant (Chapter G2.13).
 - Similar figures and the area law $k^2$ (Chapters G2.1 and G2.12); volumes of prisms, pyramids, cones and spheres (G1.9).
 - The law of cosines and the sine area formula (Chapter G2.7); tangent lengths and tangential quadrilaterals (Chapters G2.4 and G2.5).
-- Section G2.14.6 is optional and uses $2\times2$ matrices (A2.21).`
+- $2\times2$ matrices (A2.21), only for the optional Section G2.14.6.`
   },
   sections: {
     "G2.14.1": {
@@ -238,7 +238,7 @@ the three-dimensional version of $K=rs$ for a triangle.
 {{item:p-aime22}}`
     },
     "G2.14.6": {
-      body: String.raw`__Optional.__ Nothing later in this book depends on this section. It uses the $2\times2$ matrices of Chapter A2.21.
+      body: String.raw`This section uses the $2\times2$ matrices of Chapter A2.21.
 
 A map of space that sends sums to sums and multiples to multiples is determined by where it sends the three unit vectors $\mathbf e_1$, $\mathbf e_2$, $\mathbf e_3$: if they go to $\mathbf a$, $\mathbf b$, $\mathbf c$, then $(x,y,z)=x\mathbf e_1+y\mathbf e_2+z\mathbf e_3$ goes to $x\mathbf a+y\mathbf b+z\mathbf c$. Writing $\mathbf a$, $\mathbf b$, $\mathbf c$ as the columns of a $3\times3$ matrix $M$, the image of $(x,y,z)$ is the matrix product $M(x,y,z)^T$. Doing one map and then another multiplies their matrices, as in two dimensions.
 
@@ -255,7 +255,7 @@ The unit cube goes to the parallelepiped on $\mathbf a$, $\mathbf b$, $\mathbf c
 {{item:p-compose}}`
     },
     "G2.14.7": {
-      body: String.raw`__Optional.__ This section is a second pass: it returns to spheres with coordinates. The sphere with center $C$ and radius $R$ is the set of points $X$ with $|X-C|=R$, in coordinates $(x-a)^2+(y-b)^2+(z-c)^2=R^2$; the solid __ball__ is $|X-C|\le R$. The difference matters when a problem counts points or measures a region.
+      body: String.raw`This section returns to spheres with coordinates. The sphere with center $C$ and radius $R$ is the set of points $X$ with $|X-C|=R$, in coordinates $(x-a)^2+(y-b)^2+(z-c)^2=R^2$; the solid __ball__ is $|X-C|\le R$. The difference matters when a problem counts points or measures a region.
 
 ### Plane sections
 

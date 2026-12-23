@@ -98,7 +98,7 @@
     if (page === "") return { code: `${ch.id}.0`, title: "Introduction", body: data && data.opening.body };
     if (isSection(page)) {
       const s = ch.sections[+page - 1];
-      return s ? { code: s.id, title: s.title, body: data && data.sections[s.id].body } : null;
+      return s ? { code: s.id, title: s.title, body: data && data.sections[s.id].body, usedBy: data && data.sections[s.id].usedBy } : null;
     }
     // The close and the two problem sets follow the last section, numbered on from it (owner, 2026-11-28).
     const after = k => `${ch.id}.${ch.sections.length + k}`;
@@ -237,29 +237,33 @@
 
   // ---------- text ----------
   const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  // "Section G2.2.3", "Chapter A2.10" and a code by itself, "(G2.13.1–5)", link to that page in any book,
+  // and "Section 3" to that section of the chapter (owner, 2026-12-23: references are linked). Text already inside a link is left alone, and so is a
+  // code that names no page.
+  const linkPlaces = html => html.split(/(<a [\s\S]*?<\/a>|<[^>]*>)/).map((piece, i) => i % 2 ? piece
+    : piece.replace(/\b(?:(?:Section|Chapter)\s)?([AGNC][123]\.\d+)(?:\.(\d+)(?:[–-]\d+)?)?(?![\d.]*\d)/g, (m, c, s) => {
+      const b = root.MATH_CURRICULUM_SHELF.books.find(x => x.chapters.some(y => y.id === c)), ch = b && b.chapters.find(y => y.id === c);
+      return ch && (!s || ch.sections[+s - 1]) ? `<a class="cp-ref" href="${hashFor(b, ch, s ? String(+s) : "")}">${m}</a>` : m;
+    }).replace(/\bSection (\d)\b(?!\.\d)(?![^<]*<\/a>)/g, (m, s) => chap && !chap.matter && chap.sections[+s - 1] ? `<a class="cp-ref" href="${hashFor(book, chap, s)}">${m}</a>` : m)).join("");
   // Bold (__text__), card links, cross-references and section links apply outside math only.
   function inline(src) {
     // Inline math keeps the punctuation that follows it on the same line.
     // Bold may contain math ("__The power of $E$.__"), so it is converted before the text is split on math.
+    // A link's text may contain math too, so such a link is opened and closed here, before the split.
     const glued = esc(src).replace(/__([\s\S]+?)__/g, "<strong>$1</strong>")
+      .replace(/\{\{go:([\w./:-]+)\|((?:\$[^$]+\$|[^$}])*\$[^$]+\$(?:\$[^$]+\$|[^$}])*)\}\}/g, (m, loc, txt) => goHtml(loc, txt))
       .replace(/(\$[^$]+\$)([.,;:!?)]+)/g, (m, math, punct) => `\u0001${math}${punct}\u0002`);
     let done = 0;
     return glued.split(/(\$\$[\s\S]*?\$\$|\$[^$]+\$)/).map((part, i) => {
       const from = done; done += part.length;
       if (i % 2) return part;
-      return part
+      return linkPlaces(part
         .replace(/\{\{ref:([\w:-]+)\}\}/g, (m, id, at) => refHtml(id, glued.slice(0, from + at)))
         .replace(/\[\[([a-z0-9-]+)\]\]/g, (m, id) => {
           const name = kit && kit.cardName(id);
           return name ? `<a class="card-link" href="#/f/${id}" data-card="${id}">${esc(name)}</a>` : m;
         })
-        .replace(/\{\{go:([\w./:-]+)(?:\|([^}]*))?\}\}/g, (m, loc, txt) => goHtml(loc, txt))
-        // "Section G2.2.3" links to that section's page when it is in this chapter; on a page of
-        // the front or back matter, to any chapter's section.
-        .replace(/\bSection ([A-Z]\d\.\d+)\.(\d+)\b/g, (m, c, s) => {
-          const ch = chap && (c === chap.id ? chap : chap.matter && book.chapters.find(x => x.id === c));
-          return ch && ch.sections[+s - 1] ? `<a class="cp-ref" href="${hashFor(book, ch, s)}">Section ${c}.${s}</a>` : m;
-        });
+        .replace(/\{\{go:([\w./:-]+)(?:\|([^}]*))?\}\}/g, (m, loc, txt) => goHtml(loc, txt)));
     }).join("").replace(/\u0001/g, '<span class="cp-nw">').replace(/\u0002/g, "</span>");
   }
   function figure(name) {
@@ -813,8 +817,14 @@
     // Every section teaches first and ends with one Practice heading; the facts about the lesson stand between them.
     const [teach, practice] = String(info.body || "").split(/^### Practice[ \t]*$/m);
     return `${note}<h1 class="learn-h"><span class="lb-code">${esc(info.code)}</span> ${esc(info.title)}</h1>
-      <div class="detail-body lp-body">${text(teach)}${aboutHtml(b, ch, page, info.code)}${practice === undefined ? "" : text("### Practice\n" + practice)}</div>${kit.practiceHtml(info.code)}`;
+      <div class="detail-body lp-body">${optionalHtml(info)}${text(teach)}${aboutHtml(b, ch, page, info.code)}${practice === undefined ? "" : text("### Practice\n" + practice)}</div>${kit.practiceHtml(info.code)}`;
   }
+
+  // A section whose title ends in "(Optional)" opens with one note, the same in every book (owner, 2026-12-23;
+  // curriculum/OPTIONAL-LESSONS.md). "usedBy" names the one other optional section that uses it, if there is one.
+  const optionalHtml = info => !/\(Optional\)$/.test(info.title) ? "" : `<div class="cp-optional">${text("__Optional.__ You can skip this section. " + (info.usedBy
+    ? `Only Section ${info.usedBy}, which is also optional, uses it, and the Review and Challenge Problems do not.`
+    : "No other section builds on it or requires it, and the Review and Challenge Problems do not use it."))}</div>`;
 
   // ---------- addresses ----------
   // #/learn/<book> (its contents), #/learn/<book>/<chapter>[/<n>|/close|/review|/challenge],
