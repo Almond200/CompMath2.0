@@ -1,5 +1,12 @@
 # Changelog
 
+**Lessons in the main search (Claude, 2026-12-23; owner's request).**
+- The search used to read only the titles of lessons and chapters, spelt exactly, so "mass points" or "netwons sums lessons" found none. It now reads what a lesson teaches (its cards, statements, key terms, headings, glossary and index entries) and its text, forgives typos, and understands descriptions ("how many zeros at the end of a factorial").
+- `js/lesson-search.js` ranks them by three signals: words, the card search's own first answers, and meaning. The meaning comes from vectors of each lesson's terms and text, made from the card search's word table (`js/data/search-vectors.*`), so no model is needed. The data is `js/data/lesson-index.js`, built by `tools/curriculum/build-lesson-index.cjs`; it loads when the search box is first used, and the version tool rebuilds it when a chapter changes.
+- The best lesson follows the card or two the query names; at most two more come a few cards later. "lesson", "section" or "chapter" in the query (typos included) puts up to six first. "geometry 2 lesson 4.1" opens that lesson. Results say LESSON, not SECTION.
+- Fixed on the way: the books' own search joined the words on either side of a line break.
+- `tools/check-lesson-search.cjs` checks it; `gates.sh` checks that the index is up to date.
+
 **The figure pass, G2.1 to G2.4 (Claude, 2026-12-23; owner's request).**
 - 95 diagrams for problems, Checkpoints and Examples that had none: G2.1 24, G2.2 23, G2.3 27, G2.4 21. Each is computed from the problem's own numbers, with its claims asserted in the figure script, and sits in the solution, where it gives nothing away.
 - `tools/curriculum/figures/quick.py` is a short notation for such figures, on top of `figlib.py`.

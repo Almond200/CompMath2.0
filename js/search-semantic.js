@@ -158,6 +158,7 @@ window.MathSemantic = (function () {
     load: begin,
     rank: rank,
     encode: encode,
+    knows: function (word) { return state === "ready" && index.has(word); },
     ready: function () { return state === "ready"; },
     status: function () { return state; },
     info: function () {
