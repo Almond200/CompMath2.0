@@ -14,7 +14,7 @@ def path(f, P, k="key"):
     for p, q in zip(P, P[1:]): f.seg(p, q, k)
 
 # A1.4.1: 2^3 ... 2^-2
-f = Fig("ladder", "Six bars of heights 8, 4, 2, 1, one half and one quarter, labelled 2 to the 3, 2, 1, 0, minus 1 and minus 2; each is half as high as the one before", "One step to the right halves the value and lowers the exponent by $1$.", (-.6, 15.2, -1.5, 9.4), width=400)
+f = Fig("ladder", "Six bars of heights 8, 4, 2, 1, one half and one quarter, labeled 2 to the 3, 2, 1, 0, minus 1 and minus 2; each is half as high as the one before", "One step to the right halves the value and lowers the exponent by $1$.", (-.6, 15.2, -1.5, 9.4), width=400)
 for i, (e, t) in enumerate(((3, "8"), (2, "4"), (1, "2"), (0, "1"), (-1, "1/2"), (-2, "1/4"))):
     h = 2.0 ** e; assert i == 0 or h * 2 == 2.0 ** (e + 1)
     p = box(2.5 * i, 0, 2.5 * i + 1.7, h); f.poly(p, "ff" if e > 0 else "ff2"); polygon(f, p); put(f, (2.5 * i + .85, h + .6), t); put(f, (2.5 * i + .85, -.8), "2" + {3: "³", 2: "²", 1: "¹", 0: "⁰", -1: "⁻¹", -2: "⁻²"}[e])

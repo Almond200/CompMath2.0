@@ -997,14 +997,14 @@ For $y=0$ we need $\frac{-4}{x-2}=1$, so $x=-2$. Since $a<0$, the graph rises on
     },
     "ex-14u": {
       kind: "example", slug: "2014-umd-hsmc-part-i-4",
-      title: "A line through the centre",
+      title: "A line through the center",
       solution: String.raw`The hyperbola $(x-3)(y-2)=1$ is the graph of $y=\frac1{x-3}+2$. Its asymptotes meet at $(3,2)$. Insert $y=x-1$:
 $$(x-3)(x-1-2)=(x-3)^2=1.$$
 So $x=4$ or $x=2$, and the points are $(4,3)$ and $(2,1)$. Their distance is $\sqrt{2^2+2^2}=2\sqrt2$, choice (A).
 
 {{fig:chord}}
 
-In {{ref:fig:chord}} the line passes through the centre $(3,2)$. That is why the two points are symmetric about it.`
+In {{ref:fig:chord}} the line passes through the center $(3,2)$. That is why the two points are symmetric about it.`
     },
     "ex-12c": {
       kind: "example", slug: "2012-columbus-state-tournament-10",

@@ -134,7 +134,7 @@ for k, s in ((5, "given"), (1, "key"), (2, "key"), (4, "key")):
 keep(f)
 
 # halves of a square
-f = Fig("half", "A square of side 8 cut into a half, a quarter, an eighth and so on; all parts except the last small one are shaded", "The coloured parts are $\\frac12,\\frac14,\\frac18,\\dots$ of the square.", (-.2, 8.2, -.2, 8.2), width=230)
+f = Fig("half", "A square of side 8 cut into a half, a quarter, an eighth and so on; all parts except the last small one are shaded", "The colored parts are $\\frac12,\\frac14,\\frac18,\\dots$ of the square.", (-.2, 8.2, -.2, 8.2), width=230)
 x, y, w, h, area = 0, 0, 8, 8, Q(0); lab = ["1/2", "1/4", "1/8", "1/16"]
 for i in range(7):
     if i % 2 == 0: r = (x, y, w / 2, h); x += w / 2; w /= 2

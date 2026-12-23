@@ -27,13 +27,14 @@ An equation has a few solutions, and we can test them all. An inequality usually
 - Comparing powers and roots, and $\sqrt{x^2}=|x|$ (A1.4).
 - Quadratic equations, the discriminant and completing the square (A1.5).
 - Lines, parabolas and common points of graphs (A1.6).
-- Forbidden numbers of a fraction (A1.7).`
+- Forbidden numbers of a fraction (A1.7).
+- Areas of triangles and the Pythagorean theorem (G1.4, G1.5), for regions in the plane.`
   },
   sections: {
     "A1.8.1": {
       body: String.raw`What does $a<b$ mean? On the number line $a$ is to the left of $b$. In a calculation it means that the difference $b-a$ is positive. With this definition we can test every rule.
 
-Start with $3<5$. Adding $4$ gives $7<9$, and multiplying by $2$ gives $6<10$. Both are true. Now multiply by $-2$. The numbers become $-6$ and $-10$, and $-6>-10$. The sign $<$ has turned round. The multiplication by $-1$ reflects the number line at $0$, so it exchanges left and right.
+Start with $3<5$. Adding $4$ gives $7<9$, and multiplying by $2$ gives $6<10$. Both are true. Now multiply by $-2$. The numbers become $-6$ and $-10$, and $-6>-10$. The sign $<$ has turned around. The multiplication by $-1$ reflects the number line at $0$, so it exchanges left and right.
 
 :::theorem thm-ord | Rules for inequalities | rules for inequalities
 Let $a<b$.
@@ -57,7 +58,7 @@ The sign $a\le b$ means "$a<b$ or $a=b$". The first three rules hold for it as w
 
 Solve $-5\le3-2x<5$. This line contains two inequalities, and both have to be true. We can work on both at once. Subtract $3$ everywhere:
 $$-8\le-2x<2.$$
-Divide by $-2$. Both signs turn round:
+Divide by $-2$. Both signs turn around:
 $$4\ge x>-1,\qquad\text{or}\qquad -1<x\le4.$$
 
 {{fig:line}}
@@ -69,7 +70,7 @@ In {{ref:fig:line}} the full dot at $4$ says that $4$ is a solution. The open ci
 Three steps look harmless, but they aren't.
 
 - __Subtracting two inequalities.__ We have $5<9$ and $1<7$, but $5-1=4$ is greater than $9-7=2$. If you need a difference, turn one inequality round first. From $1<7$ we get $-7<-1$, and this may be added to $5<9$. The result is $-2<8$.
-- __Squaring.__ We have $-3<2$, but $9>4$. The last rule of {{ref:thm-ord}} needs positive numbers.
+- __Squaring.__ We have $-3<2$, but $9>4$. The last of the {{ref:thm-ord}} needs positive numbers.
 - __Multiplying by an unknown number.__ You don't know whether the sign has to turn. This was the mistake in the opening.
 
 ### Ranges with negative numbers
@@ -560,7 +561,7 @@ This is a weighted average, so it lies between the values at $Q$ and $R$.
 
 Now let $P$ be any point of the region. Draw a line through $P$. It leaves the region at two points $Q$ and $R$ of the boundary, and the value at $P$ isn't greater than the larger of their values. But $Q$ is on a side of the polygon, so its value isn't greater than the larger of the values at the two corners of this side. The same is true for $R$. So some corner has at least the value of $P$. For the least value the argument is the same. $\square$
 
-If two neighbouring corners have the same greatest value, every point of the side between them has it too.
+If two neighboring corners have the same greatest value, every point of the side between them has it too.
 
 ### Regions with absolute values
 
@@ -667,7 +668,7 @@ For integers a bound often leaves only a few cases, and then we can list them. I
       q: String.raw`From $kx<k$ a student correctly gets $x>1$. What do we know about the number $k$?`,
       choices: [String.raw`$k>0$`, String.raw`$k<0$`, String.raw`$k\ne0$, but both signs are possible`, String.raw`$k>1$`],
       answer: "B",
-      solution: String.raw`The student divided by $k$, and the sign turned round. This happens exactly when $k$ is negative. For $k>0$ the result would be $x<1$, and for $k=0$ the inequality $0<0$ has no solution.`
+      solution: String.raw`The student divided by $k$, and the sign turned around. This happens exactly when $k$ is negative. For $k>0$ the result would be $x<1$, and for $k=0$ the inequality $0<0$ has no solution.`
     },
     "ex-14a": {
       kind: "example", slug: "2014-amc-10a-7",
@@ -751,7 +752,7 @@ So a limit of $65$ or $70$ is too low. With $75$ it is possible, for example for
     },
     "p-51a": {
       kind: "practice", slug: "1951-ahsme-21", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`(A) and (B) add or subtract the same number. In (D) and (E) we divide or multiply by $z^2$, which is positive. In (C) the factor $z$ can be negative, and then the sign turns round. For example, $2>1$ but $2\cdot(-1)<1\cdot(-1)$. The answer is (C).`
+      solution: String.raw`(A) and (B) add or subtract the same number. In (D) and (E) we divide or multiply by $z^2$, which is positive. In (C) the factor $z$ can be negative, and then the sign turns around. For example, $2>1$ but $2\cdot(-1)<1\cdot(-1)$. The answer is (C).`
     },
     "p-66a": {
       kind: "practice", slug: "1966-ahsme-15", answer: "D", prompt: "Enter the letter of your choice.",
@@ -793,7 +794,7 @@ So a limit of $65$ or $70$ is too low. With $75$ it is possible, for example for
       kind: "practice", slug: "1970-ahsme-17", answer: "E", prompt: "Enter the letter of your choice.",
       solution: String.raw`$r$ is positive, so $pr>qr$ means only $p>q$. Test the statements.
 
-- (A) $-p>-q$ is always false, because the sign turns round.
+- (A) $-p>-q$ is always false, because the sign turns around.
 - (B) For $p=2$, $q=1$ we have $-2>1$, which is false.
 - (C) For $p=1$, $q=-2$ we have $-\frac qp=2$, and $1>2$ is false.
 - (D) For $p=2$, $q=1$ we have $\frac qp=\frac12$, and $1<\frac12$ is false.
@@ -814,7 +815,7 @@ So the answer is (E). In (C) and (D) we would have to divide by $p$, and we don'
 
 If $x\ne0$, then $x^2$ is positive, and only $x^2-1\ge0$ counts. This is true for $x\le-1$ and for $x\ge1$.
 
-If $x=0$, then the product is $0$, and $0\ge0$ is true. So $0$ is a solution, although all its neighbours aren't. Together this is choice (D).
+If $x=0$, then the product is $0$, and $0\ge0$ is true. So $0$ is a solution, although all its neighbors aren't. Together this is choice (D).
 
 If we divide by $x^2$ without thinking, we lose the solution $0$.`
     },
@@ -1278,7 +1279,7 @@ The sum of the distances to the points of a pair is at least the distance betwee
 $$f(x)\ge2019+2017+\dots+3+1.$$
 Equality needs an $x$ that lies between the points of every pair. Every $x$ from $1009$ to $1010$ does.
 
-The sum has $1010$ odd numbers. Put the first and the last together, the second and the last but one, and so on. Each of the $505$ pairs has the sum $2020$, so the total is $505\cdot2020=1010^2$. Therefore $M=1010$, and its digits have the sum $2$, choice (B).`
+The sum has $1010$ odd numbers. Put the first and the last together, the second and the next to last, and so on. Each of the $505$ pairs has the sum $2020$, so the total is $505\cdot2020=1010^2$. Therefore $M=1010$, and its digits have the sum $2$, choice (B).`
     },
     "p-90a": {
       kind: "practice", slug: "1990-ahsme-8", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1434,7 +1435,7 @@ The region consists of four right triangles with the legs $1$ and $1.5$. The are
 
 {{fig:slant}}
 
-Between two neighbouring corners no term changes its sign, so the boundary is straight ({{ref:fig:slant}}). The $x$-axis cuts the region into two triangles. Both have the base $8$ from $(-4,0)$ to $(4,0)$ and the height $4$. The area is $2\cdot\frac{8\cdot4}2=32$, choice (B).`
+Between two neighboring corners no term changes its sign, so the boundary is straight ({{ref:fig:slant}}). The $x$-axis cuts the region into two triangles. Both have the base $8$ from $(-4,0)$ to $(4,0)$ and the height $4$. The area is $2\cdot\frac{8\cdot4}2=32$, choice (B).`
     },
     "p-61a": {
       kind: "practice", slug: "1961-ahsme-20", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1454,7 +1455,7 @@ Between two neighbouring corners no term changes its sign, so the boundary is st
     },
     "p-14u": {
       kind: "practice", slug: "2014-umd-hsmc-part-i-16", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The region is $|u|+|v|\le10$, moved to the centre $(3,6)$. Moving doesn't change the area. The four triangles have the legs $10$ and $10$, so the area is $4\cdot50=200$, choice (D).`
+      solution: String.raw`The region is $|u|+|v|\le10$, moved to the center $(3,6)$. Moving doesn't change the area. The four triangles have the legs $10$ and $10$, so the area is $4\cdot50=200$, choice (D).`
     },
     "p-05a": {
       kind: "practice", slug: "2005-amc-12b-7", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1587,7 +1588,7 @@ The set is $\{-4,0,4\}$, choice (B).`
     "r-24a": {
       kind: "practice", slug: "2024-amc-10b-5", answer: "B", prompt: "Enter the letter of your choice.",
       hints: [String.raw`The sum of the first $k$ odd numbers is a square. How large does the sum of the changed numbers have to be?`],
-      solution: String.raw`The sum $1+3+\dots+99$ is $50^2=2500$. If the changed numbers have the sum $C$, the new value is $2500-2C$. So we need $C>1250$. To use few numbers, change the largest ones.
+      solution: String.raw`The sum $1+3+\dots+99$ is $50^2=2500$: the $25$ pairs $1+99$, $3+97$ and so on are $100$ each. In general the first $k$ odd numbers have the sum $k^2$, which A1.9.1 proves. If the changed numbers have the sum $C$, the new value is $2500-2C$. So we need $C>1250$. To use few numbers, change the largest ones.
 
 If we change the $k$ largest, the other $50-k$ numbers are the first odd numbers, and their sum is $(50-k)^2$. So we need $2500-(50-k)^2>1250$, or $(50-k)^2<1250$. Since $35^2=1225$ and $36^2=1296$, this means $50-k\le35$. So $k\ge15$, choice (B).`
     },
@@ -1636,7 +1637,7 @@ There are $2$ solutions, choice (C).`
 
 If $x\le0$, then $|x|+x=0$, so $y=0$. With $|x|\le1$ this is the segment from $(-1,0)$ to $(0,0)$ with the length $1$.
 
-If $x>0$, then $|y|=2x$, so $y=2x$ or $y=-2x$. The condition $|y|\le1$ allows only $x\le\frac12$. These are two segments from $(0,0)$ to $\left(\frac12,1\right)$ and to $\left(\frac12,-1\right)$ ({{ref:fig:segs}}). By the theorem of Pythagoras each has the length $\sqrt{\frac14+1}=\frac{\sqrt5}2$.
+If $x>0$, then $|y|=2x$, so $y=2x$ or $y=-2x$. The condition $|y|\le1$ allows only $x\le\frac12$. These are two segments from $(0,0)$ to $\left(\frac12,1\right)$ and to $\left(\frac12,-1\right)$ ({{ref:fig:segs}}). By the Pythagorean theorem each has the length $\sqrt{\frac14+1}=\frac{\sqrt5}2$.
 
 The sum of the lengths is $1+\sqrt5$.`
     },
@@ -1656,7 +1657,7 @@ None of them always holds, choice (A).`
     },
     "r-97c": {
       kind: "practice", slug: "1997-ahsme-22", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Go once round the circle of the five people. What is the sum of the five differences with their signs?`],
+      hints: [String.raw`Go once around the circle of the five people. What is the sum of the five differences with their signs?`],
       solution: String.raw`The differences $A-B$, $B-C$, $C-D$, $D-E$, $E-A$ add up to $0$. Their absolute values are $19$, $7$, $5$, $4$, $11$ with the sum $46$. So the positive ones have the sum $23$, and the negative ones too. The number $19$ needs exactly $4$ more, and only the $4$ itself fits. So $19$ and $4$ have one sign, and $7$, $5$, $11$ have the other.
 
 Let Elgin have $e$ dollars, and let $A-B=19$ and $D-E=4$. Then $D=e+4$, $C=D-5=e-1$, $B=C-7=e-8$ and $A=B+19=e+11$. The sum is $5e+6=56$, so $e=10$.
@@ -1668,7 +1669,7 @@ With the opposite signs the sum would be $5e-6=56$, and $e$ wouldn't be an integ
       hints: [String.raw`Can you write the three sentences as one equation and two inequalities?`, String.raw`What do you get if you combine the equation with the first inequality so that two letters disappear?`],
       solution: String.raw`Write $a,b,c,d$ for the scores of Ann, Bill, Carol and Dick. The sentences are
 $$b+d=a+c,\qquad a+b>c+d,\qquad d>b+c.$$
-Add the equation to the first inequality, but turned round, as $a+c=b+d$: we get $2a+b+c>b+c+2d$, so $a>d$.
+Add the equation to the first inequality, but turned around, as $a+c=b+d$: we get $2a+b+c>b+c+2d$, so $a>d$.
 
 Now $a-d=b-c$ from the equation, so also $b>c$. The last inequality and $c\ge0$ give $d>b$. Together $a>d>b>c$: Ann, Dick, Bill, Carol, choice (E).`
     },
@@ -1736,8 +1737,8 @@ For $x=55=T_{10}$ the result is $0$. The total is $11+15+22+25+33+35+44+45+55=28
     },
     "ch-22h": {
       kind: "practice", slug: "2022-hmmt-february-algebra-and-number-theory-3", answer: "1010", prompt: "Enter a number.",
-      hints: [String.raw`If $x_{k+1}$ is positive, what do you know about $x_k$? So how many can be positive at most?`, String.raw`Suppose that the signs alternate all the way round. Compare each product $|x_k|\cdot|x_{k+1}|$ with $1$.`],
-      solution: String.raw`__At most half.__ If $x_{k+1}>0$, then $x_k<-\frac1{x_{k+1}}<0$. So before every positive number (going round the circle) there is a negative one. This allows at most $1011$ positive numbers, and $1011$ only if the signs alternate.
+      hints: [String.raw`If $x_{k+1}$ is positive, what do you know about $x_k$? So how many can be positive at most?`, String.raw`Suppose that the signs alternate all the way around. Compare each product $|x_k|\cdot|x_{k+1}|$ with $1$.`],
+      solution: String.raw`__At most half.__ If $x_{k+1}>0$, then $x_k<-\frac1{x_{k+1}}<0$. So before every positive number (going around the circle) there is a negative one. This allows at most $1011$ positive numbers, and $1011$ only if the signs alternate.
 
 __$1011$ is impossible.__ Suppose that the signs alternate.
 

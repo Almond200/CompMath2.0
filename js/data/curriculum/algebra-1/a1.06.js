@@ -6,9 +6,7 @@ window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
 window.MATH_CURRICULUM["algebra-1/A1.6"] = {
   title: "Functions, Graphs and Coordinate Interpretation",
   opening: {
-    body: String.raw`{{item:c-open}}
-
-In the last chapter we solved $x^2-6x+5=0$ and found the two numbers $1$ and $5$. All other values of $x$ were thrown away. Now keep them. Insert $0,1,2,\ldots,6$ and write down the results:
+    body: String.raw`In the last chapter we solved $x^2-6x+5=0$ and found the two numbers $1$ and $5$. All other values of $x$ were thrown away. Now keep them. Insert $0,1,2,\ldots,6$ and write down the results:
 
 | $x$ | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ |
 |---|---|---|---|---|---|---|---|
@@ -20,6 +18,8 @@ The second row reads the same from both ends. It goes down, turns around and com
 
 In {{ref:fig:para}} every column of the table is a point, and the curve contains the points for all the other $x$. The two solutions are the places where the curve crosses the $x$-axis. The least value is the lowest point. The symmetry of the table is the symmetry of the picture.
 
+{{item:c-open}}
+
 This chapter is about such pictures. We learn to go from a rule to its picture, from the picture back to the rule, and to answer questions with whichever is easier.
 
 ### What you need
@@ -27,7 +27,7 @@ This chapter is about such pictures. We learn to go from a rule to its picture, 
 - Solving linear equations and systems (A1.2, A1.3).
 - Square roots and their sign conditions (A1.4).
 - Completing the square, the discriminant and Vieta's formulas (A1.5).
-- Points, slopes and equations of lines (G1.8).`
+- Points, distances, slopes and equations of lines (G1.8).`
   },
   sections: {
     "A1.6.1": {
@@ -441,13 +441,13 @@ So a picture and an equation check each other. The picture shows how many soluti
 {{item:p-23m}}`
     },
     "A1.6.5": {
-      body: String.raw`A taxi charges $5$ dollars for every ride of at most $2$ km. After that it takes $2$ dollars for every further kilometre, and parts of a kilometre are charged exactly. What does a ride of $x$ km cost?
+      body: String.raw`A taxi charges $5$ dollars for every ride of at most $2$ km. After that it takes $2$ dollars for every further kilometer, and parts of a kilometer are charged exactly. What does a ride of $x$ km cost?
 
 | km | $1$ | $2$ | $3$ | $5$ | $10$ |
 |---|---|---|---|---|---|
 | dollars | $5$ | $5$ | $7$ | $11$ | $21$ |
 
-No single formula of the kind $mx+b$ fits the table. We need one rule for short rides and another one for long rides. For $x>2$ there are $x-2$ further kilometres, so the price is $5+2(x-2)=2x+1$. We write both rules together:
+No single formula of the kind $mx+b$ fits the table. We need one rule for short rides and another one for long rides. For $x>2$ there are $x-2$ further kilometers, so the price is $5+2(x-2)=2x+1$. We write both rules together:
 $$f(x)=\begin{cases}5&\text{for }0<x\le2,\\2x+1&\text{for }x>2.\end{cases}$$
 This is __one__ function. The input decides which line is used.
 
@@ -463,7 +463,7 @@ To solve $f(x)=c$, solve it for each rule separately. Then keep only the solutio
 
 ### The smaller of two numbers
 
-Sometimes the cases are hidden in a word. Let $f(x)$ be the smaller of the numbers $x$ and $6-x$. Which one is smaller? Up to $x=3$ it is $x$, and afterwards it is $6-x$. In a picture draw both lines and keep only the lower path. The highest point of this path is where the lines cross, $(3,3)$.
+Sometimes the cases are hidden in a word. Let $f(x)$ be the smaller of the numbers $x$ and $6-x$. Which one is smaller? Up to $x=3$ it is $x$, and after that it is $6-x$. In a picture draw both lines and keep only the lower path. The highest point of this path is where the lines cross, $(3,3)$.
 
 An absolute value also hides two cases: $|x|$ is $x$ for $x\ge0$ and $-x$ for $x<0$.
 
@@ -637,12 +637,12 @@ The number changes only at special heights: at the highest and lowest points of 
 
 ### Where this goes next
 
-A forbidden input appeared here only on the side. In the next chapter it moves to the centre. A fraction with $x$ in its denominator has places where it isn't defined, and simplifying can hide them. We learn to calculate with such fractions, to solve equations with them, and to see on the graph what happens near a forbidden input.`
+A forbidden input appeared here only on the side. In the next chapter it moves to the center. A fraction with $x$ in its denominator has places where it isn't defined, and simplifying can hide them. We learn to calculate with such fractions, to solve equations with them, and to see on the graph what happens near a forbidden input.`
   },
   items: {
     "c-open": {
       kind: "checkpoint",
-      q: String.raw`For $x=100$ the expression $x^2-6x+5$ has the value $9405$. For which other $x$ has it the same value?`,
+      q: String.raw`For $x=100$ the expression $x^2-6x+5$ has the value $9405$. For which other $x$ does it have the same value?`,
       choices: [String.raw`$-100$`, String.raw`$-94$`, String.raw`$94$`, String.raw`$106$`],
       answer: "B",
       solution: String.raw`In the table the inputs $0$ and $6$, $1$ and $5$, $2$ and $4$ belong together. Their sum is always $6$. So the partner of $100$ is $6-100=-94$. Check: $(-94)^2+6\cdot94+5=8836+564+5=9405$. It is also Vieta's formula: the two solutions of $x^2-6x+5=9405$ have the sum $6$.`
@@ -824,7 +824,7 @@ Choice (B). Test it with $x=3$: the formula for $f(3x)$ with $x=1$ gives $\frac3
     },
     "p-18f": {
       kind: "practice", slug: "2018-columbus-state-tournament-26", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Take $n=1$. What does the relation say about neighbours?`],
+      hints: [String.raw`Take $n=1$. What does the relation say about neighbors?`],
       solution: String.raw`With $n=1$: $f(m+1)=f(m)+1+m$. So $f(2)=1+2$, $f(3)=1+2+3$, and in general
 $$\begin{aligned}f(200)&=1+2+\cdots+200\\&=\frac{200\cdot201}2=20100.\end{aligned}$$
 Choice (C). The function $f(m)=\frac{m(m+1)}2$ really fulfills the relation for all $m$ and $n$. Expand to see it.`
@@ -1062,7 +1062,7 @@ The factor $-2$ turned the picture upside down. So the highest corner of $f$ bec
       title: "A half turn",
       solution: String.raw`A half turn keeps the shape and turns the parabola upside down. So the new equation has the leading coefficient $-1$:
 $$y=-(x-40)(x-48).$$
-Its axis is $x=44$, and its vertex has the height $-(4)(-4)=16$. So the vertex $(0,0)$ went to $(44,16)$. The centre of a half turn is the midpoint of a point and its image, here $(22,8)$. So $a+b=30$.`
+Its axis is $x=44$, and its vertex has the height $-(4)(-4)=16$. So the vertex $(0,0)$ went to $(44,16)$. The center of a half turn is the midpoint of a point and its image, here $(22,8)$. So $a+b=30$.`
     },
     "ex-08d": {
       kind: "example", slug: "2008-amc-12a-12",
@@ -1123,7 +1123,7 @@ $$f(t)=100t(t-1)(t-2).$$
     },
     "p-o32": {
       kind: "practice", answer: "31", prompt: "Enter a number.",
-      problem: String.raw`The point $(4,10)$ lies on the graph of $y=f(x)$. Which height has the graph of $y=3f(x-2)+1$ at $x=6$?`,
+      problem: String.raw`The point $(4,10)$ lies on the graph of $y=f(x)$. What is the height of the graph of $y=3f(x-2)+1$ at $x=6$?`,
       solution: String.raw`$3f(6-2)+1=3f(4)+1=31$.`
     },
     "p-o33": {
@@ -1406,7 +1406,7 @@ The order is A, C, B, choice (D).`
     },
     "p-o51": {
       kind: "practice", answer: "7", prompt: "Enter a number.",
-      problem: String.raw`A parcel of at most $3$ kg costs $8$ dollars. Every kilogram above $3$ kg costs $1.50$ dollars more, and parts of a kilogram are charged exactly. How many kilograms has a parcel that costs $14$ dollars?`,
+      problem: String.raw`A parcel of at most $3$ kg costs $8$ dollars. Every kilogram above $3$ kg costs $1.50$ dollars more, and parts of a kilogram are charged exactly. How many kilograms does a parcel weigh that costs $14$ dollars?`,
       solution: String.raw`The price is $8$ for $0<x\le3$ and $8+1.5(x-3)$ for $x>3$. From $8+1.5(x-3)=14$ we get $x-3=4$ and $x=7$.`
     },
     "p-o52": {
@@ -1418,7 +1418,7 @@ The order is A, C, B, choice (D).`
       kind: "practice", answer: "3", prompt: "Enter a number.",
       problem: String.raw`Let
 $$f(x)=\begin{cases}x+5&\text{for }x<-1,\\x^2&\text{for }-1\le x\le2,\\7-x&\text{for }x>2.\end{cases}$$
-How many solutions has $f(x)=3$?`,
+How many solutions does $f(x)=3$ have?`,
       solution: String.raw`First rule: $x=-2$, and this is less than $-1$. Second rule: $x=\pm\sqrt3$. Only $\sqrt3\approx1.73$ is in its interval. Third rule: $x=4$, and this is more than $2$. Together $3$ solutions.`
     },
     "p-99g": {
@@ -1444,7 +1444,7 @@ How many solutions has $f(x)=3$?`,
     "ex-int": {
       kind: "example",
       title: "A graph that stops",
-      problem: String.raw`Let $f(x)=x^2-4x+3$ for $0\le x<5$. For which $k$ does the line $y=k$ meet the graph twice? How many fixed points has $f$?`,
+      problem: String.raw`Let $f(x)=x^2-4x+3$ for $0\le x<5$. For which $k$ does the line $y=k$ meet the graph twice? How many fixed points does $f$ have?`,
       solution: String.raw`Write $f(x)=(x-2)^2-1$. The lowest point is $(2,-1)$. The left end is $(0,3)$ and belongs to the graph. The right end $(5,8)$ is an open circle.
 
 Move a horizontal line upwards. At $k=-1$ it meets the graph once. Just above it there are two common points, one on each side of $x=2$. The left branch ends at the height $3$, and this end belongs to it. So for $k=3$ there are still two, at $x=0$ and $x=4$. For $3<k<8$ only the right branch is left. For $k\ge8$ there is nothing.
@@ -1592,7 +1592,7 @@ It was enough to measure all rates from one fixed point.`
     "r-20c": {
       kind: "practice", slug: "2020-columbus-state-tournament-14", answer: "D", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Look at the symmetry of the parabola and of the circle.`],
-      solution: String.raw`The axis of the parabola is $x=3$. The two points on the $x$-axis are symmetric to it, so the centre of the circle lies on the line $x=3$. Both curves are symmetric to this line. So the partner of the common point $(0,2)$ is also common to both. It is $(6,2)$, and the sum is $8$, choice (D).`
+      solution: String.raw`The axis of the parabola is $x=3$. The two points on the $x$-axis are symmetric to it, so the center of the circle lies on the line $x=3$. Both curves are symmetric to this line. So the partner of the common point $(0,2)$ is also common to both. It is $(6,2)$, and the sum is $8$, choice (D).`
     },
     "r-24d": {
       kind: "practice", slug: "2024-umd-hsmc-part-i-3", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1641,7 +1641,7 @@ For $a=1$ it is $0$. For $a=2$ it is positive. So the maximum is $2-6=-4$, choic
     },
     "r-08r": {
       kind: "practice", slug: "2008-lehigh-math-contest-14", answer: "5", prompt: "Enter a number.",
-      solution: String.raw`$7e^x$ takes every positive value, and it gets as close to $0$ as we like. So the denominator takes every value greater than $1$, and $f$ takes every value between $0$ and $6$, without the ends. The integers are $1,2,3,4,5$. These are $5$.`
+      solution: String.raw`Here $e\approx2.718$ is a fixed number greater than $1$. So $7e^x$ takes every positive value, and it gets as close to $0$ as we like. So the denominator takes every value greater than $1$, and $f$ takes every value between $0$ and $6$, without the ends. The integers are $1,2,3,4,5$. These are $5$.`
     },
     "r-16t": {
       kind: "practice", slug: "2016-utah-state-math-contest-junior-9", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1721,7 +1721,7 @@ Without the inequalities we would get three whole lines through $(1,7)$. The wor
     "ch-09h": {
       kind: "practice", slug: "2009-columbus-state-tournament-47", answer: "E", prompt: "Enter the letter of your choice.",
       hints: [String.raw`One point is on all the lines, whatever $k$ is. Which one?`, String.raw`Turn the line around this point. Which two positions are special?`],
-      solution: String.raw`Write the line as $y-4=k(x-2)$. It always passes through $(2,4)$, and $k$ is its slope. The other graph is the upper half of the circle with the centre $(0,1)$ and the radius $2$. It ends at $(-2,1)$ and $(2,1)$.
+      solution: String.raw`Write the line as $y-4=k(x-2)$. It always passes through $(2,4)$, and $k$ is its slope. The other graph is the upper half of the circle with the center $(0,1)$ and the radius $2$. It ends at $(-2,1)$ and $(2,1)$.
 
 {{fig:semi}}
 

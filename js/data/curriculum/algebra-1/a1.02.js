@@ -1157,7 +1157,7 @@ So the answer is (B).`
 
 These are the three possible sales.
 
-(b) The numbers of tickets are $29$, $25$ and $21$. So $24$ is not possible. With $24$ tickets and any prices from the list, the equations $a+c=24$ and $9a+5c=157$ have the solution $a=\frac{37}4$, and this is not a whole number.`
+(b) The numbers of tickets are $29$, $25$ and $21$. So $24$ is not possible. Indeed, the equations $a+c=24$ and $9a+5c=157$ have only the solution $a=\frac{37}4$, and this is not a whole number.`
     },
     "ex-12u": {
       kind: "example", slug: "2012-utah-state-math-contest-junior-14",
@@ -1527,7 +1527,7 @@ There were $7$ seniors, choice (C). It is possible: if the seniors draw all thei
       hints: [String.raw`There are three unknowns and only two equations. Which other condition do the rates satisfy?`, String.raw`Can you remove the biking rate? Which values are left for the other two?`],
       solution: String.raw`Let the rates be $b$, $j$ and $s$. Then
 $$\begin{aligned}2b+3j+4s&=74\\4b+2j+3s&=91\end{aligned}$$
-Twice the first minus the second removes $b$: $4j+5s=57$. The rates are whole numbers. Since $57$ and $5s$ leave the same remainder when divided by $4$, and so $s$ leaves the remainder $1$: $s=1$, $5$ or $9$, with $j=13$, $8$ or $3$.
+Twice the first minus the second removes $b$: $4j+5s=57$. The rates are whole numbers. $57$ and $5s$ leave the same remainder when divided by $4$, so $s$ leaves the remainder $1$: $s=1$, $5$ or $9$, with $j=13$, $8$ or $3$.
 
 Now $2b=74-3j-4s$ is $31$, $30$ or $29$. Only $30$ is even. So $b=15$, $j=8$, $s=5$, and the second equation fits: $60+16+15=91$. The sum of the squares is $225+64+25=314$.`
     },

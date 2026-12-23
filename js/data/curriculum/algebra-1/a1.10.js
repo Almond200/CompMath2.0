@@ -24,7 +24,7 @@ But every rule of the trick is needed. What happens if negative coefficients are
 ### What you need
 
 - Multiplying out and the factorizations of A1.1.
-- Complex numbers and the theorem of Vieta for quadratic equations (A1.5).
+- Complex numbers and Vieta's formulas for quadratic equations (A1.5).
 - Common points of graphs (A1.6).
 - Substitution and forbidden numbers (A1.7).
 - The factorization of $a^n-b^n$ and differences of a sequence (A1.9).
@@ -97,7 +97,7 @@ __Proof.__ The theorem on equal powers (A1.9) with $a=x+1$ and $b=x$ gives
 $$\begin{aligned}&(x+1)^k-x^k\\&\quad=(x+1)^{k-1}+(x+1)^{k-2}x+\dots+x^{k-1}.\end{aligned}$$
 These are $k$ products, and each has the leading term $x^{k-1}$. So the difference has the leading term $kx^{k-1}$. In $P(x+1)-P(x)$ the term $a_nx^n$ gives $na_nx^{n-1}$, and all other terms give smaller powers. $\square$
 
-So for a polynomial of degree $3$ the first differences have degree $2$, the second have degree $1$, and the third are constant. With four neighbouring values we can continue the table as far as we like. The same proof works for steps of length $2$ or any other length.
+So for a polynomial of degree $3$ the first differences have degree $2$, the second have degree $1$, and the third are constant. With four neighboring values we can continue the table as far as we like. The same proof works for steps of length $2$ or any other length.
 
 {{item:c-deg}}
 
@@ -340,9 +340,7 @@ To jump quickly to the exponents $2,4,8,\dots$, square again and again: from $x^
 
 Not every value of $s$ is possible. For real $x$ we have $s\ge2$ or $s\le-2$ (A1.7). If $s=1$, then $x$ is complex, but the formulas are still true.
 
-Some equations have the same coefficients from left and from right, for example $2x^4-9x^3+14x^2-9x+2=0$. Here $x=0$ isn't a solution, so we may divide by $x^2$:
-$$2\left(x^2+\frac1{x^2}\right)-9\left(x+\frac1x\right)+14=0.$$
-With $s=x+\frac1x$ this is $2(s^2-2)-9s+14=0$, a quadratic equation: $2s^2-9s+10=0$. So $s=2$ or $s=\frac52$. The solutions are $1$ (twice), $2$ and $\frac12$.
+Some equations have the same coefficients from left and from right. We solved $2x^4-9x^3+14x^2-9x+2=0$ in A1.7.2: divide by $x^2$, put the partners together and use $s=x+\frac1x$. The four solutions there are $1$ (twice), $2$ and $\frac12$. The two different values $2$ and $\frac12$ belong to the same $s$, because the equation doesn't change when $x$ is replaced by $\frac1x$.
 
 ### Moving the variable
 
@@ -443,7 +441,7 @@ The equation $x^3-3x=k$ can't be factored for a general $k$. But a picture of $y
 
 ### Is the new form equivalent?
 
-Each change of the representation can lose or add solutions. After squaring we must test the results (A1.7). When we divide by an expression, we must look at the case in which it is $0$. When we use a graph, we may guess a solution, but we must verify it.
+Each change of the representation can lose or add solutions. After squaring we must test the results (A1.4). When we divide by an expression, we must look at the case in which it is $0$ (A1.7). When we use a graph, we may guess a solution, but we must verify it.
 
 {{item:c-rep}}
 
