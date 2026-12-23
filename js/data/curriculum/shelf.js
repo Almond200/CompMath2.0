@@ -4424,6 +4424,7 @@ window.MATH_CURRICULUM_SHELF = {
   "combinatorics-1/C1.4",
   "combinatorics-1/C1.5",
   "combinatorics-1/C1.6",
+  "combinatorics-1/C1.7",
   "combinatorics-2/C2.1",
   "combinatorics-2/C2.2",
   "combinatorics-2/C2.3",
