@@ -20,14 +20,14 @@
     const earlier = key === "mq-learn";
     const schema = earlier ? { ...common, last: text, lastBy: m => map(m, text),
       problems: m => map(m, v => fields(v, { notes: text, shown: flag, hidden: flag })) }
-      : { ...common, problems: common.read, tocDetail: flag };
+      : { ...common, problems: common.read, tocDetail: flag, notes: m => map(m, text) };
     if (!fields(data, schema) || !Object.keys(data).length)
       throw new Error("Invalid " + (earlier ? "earlier " : "") + "textbook progress. Check the answers, notes and reading history in the file.");
     return data;
   }
 
   function open(key, notify) {
-    const maps = key === "mq-learn" ? ["read", "checks", "problems", "lastBy"] : ["read", "checks", "problems"];
+    const maps = key === "mq-learn" ? ["read", "checks", "problems", "lastBy"] : ["read", "checks", "problems", "notes"];
     const empty = () => Object.fromEntries([["v", 1], ...maps.map(k => [k, {}])]);
     const read = () => {
       const raw = localStorage.getItem(key);

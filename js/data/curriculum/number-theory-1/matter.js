@@ -96,7 +96,7 @@ A few of the hardest Practice, Review and Challenge Problems have one or two hin
 
 Type an answer in the box and press Check, or Enter. Answers are exact: type $\frac{3}{4}$ as 3/4 and $2\sqrt3$ as 2sqrt(3). Any equivalent form is accepted, so 6/8 and 0.75 both count for $\frac34$. Several answers are separated by commas in any order. A multiple-choice problem from a contest takes its letter. A proof problem has a box for your argument instead, and its solution can be opened once something is written.
 
-Show Solution opens the solution under the problem, and a correct answer opens it by itself. Your answers, the solutions you opened and the pages you have read are saved in this browser.
+Show Solution opens the solution under the problem, and a correct answer opens it by itself. At the bottom of every solution, + Add a note opens a small box for a note of your own. Your answers, your notes, the solutions you opened and the pages you have read are saved in this browser.
 
 ### Routes through the book
 

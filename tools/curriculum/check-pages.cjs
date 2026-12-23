@@ -179,6 +179,26 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
   if (!s.solHidden) fail("a hidden solution reopened after reload");
   await pg.click('[data-cp-show="c-basic"]'); s = await state("c-basic");
   if (s.solHidden || await pg.textContent('[data-cp-show="c-basic"]') !== "Hide Solution") fail("Show Solution did not reopen the solution");
+  // A note at the bottom of a solution (owner, 2026-12-23): a line that turns into a box, kept, changed and removed.
+  const N = '#cp-c-basic .cp-note-line', add = N + ' .cp-add-note', box = N + ' textarea', kept1 = N + ' .cp-note';
+  const noteStore = () => pg.evaluate(() => (JSON.parse(localStorage.getItem("mq-learn2")).notes || {})["geometry-2/G2.2#c-basic"]);
+  if (!await pg.evaluate(n => { const l = document.querySelector(n); return l && l === l.closest(".cp-sol").lastElementChild; }, N)) fail("the note line is not the last thing in the solution");
+  if (await pg.evaluate(() => [...document.querySelectorAll(".cp-ex, .cp-sol")].some(e => !e.querySelector(".cp-note-line")))) fail("a solution has no Add a note line");
+  await pg.click(add); await pg.keyboard.type("Use $PA \\cdot PB$, not $5 or $6"); await pg.keyboard.press("Shift+Enter"); await pg.keyboard.type("<b>second</b> line"); await pg.keyboard.press("Enter");
+  let note = await pg.evaluate(k => { const b = document.querySelector(k); return b && { text: b.innerText, math: b.querySelectorAll(".katex").length, tag: b.querySelectorAll("b").length, focus: document.activeElement === b }; }, kept1);
+  if (!note || note.math !== 1 || note.tag || !note.focus || !/not \$5 or \$6/.test(note.text) || !/<b>second<\/b> line/.test(note.text)) fail("the kept note: " + JSON.stringify(note));
+  await pg.click('[data-cp-show="c-basic"]'); await pg.click('[data-cp-show="c-basic"]');   // typeset again on opening
+  if (!/not \$5 or \$6/.test(await pg.innerText(kept1))) fail("opening the solution again changed the note's text");
+  await pg.click(kept1); await pg.keyboard.type("zzz"); await pg.keyboard.press("Escape");
+  if (/zzz/.test(await noteStore()) || /zzz/.test(await pg.innerText(kept1))) fail("Escape did not put the note back");
+  await go("#/learn/geometry-2/g2.2/2");
+  if (!/second/.test(await pg.innerText(kept1))) fail("the note was not kept across reload");
+  await pg.click(kept1); await pg.fill(box, "typed, then left"); await go("#/learn/geometry-2/g2.2/3"); await go("#/learn/geometry-2/g2.2/2");
+  if (await noteStore() !== "typed, then left") fail("a note still open when the page changed was lost: " + await noteStore());
+  await pg.click(kept1); await pg.fill(box, "  "); await pg.click(".cp-root h1");
+  if (await noteStore() !== undefined || !await pg.locator(add).count()) fail("emptying a note did not remove it");
+  await pg.click(add); await pg.keyboard.type("my note"); await pg.click(".cp-root h1");
+  if (await noteStore() !== "my note") fail("leaving the box did not keep the note");
   // A conceptual checkpoint: a wrong choice is marked, the right one opens the solution.
   const pick = async (id, L) => { await pg.click(`[data-cp-pick="${id}"][data-choice="${L}"]`); await pg.waitForTimeout(200); };
   const cstate = id => pg.evaluate(id => ({ cls: document.querySelector(`[data-cp-result="${id}"]`).className, sol: document.querySelector(`[data-cp-sol="${id}"]`).hidden,
@@ -316,6 +336,7 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
   if (!back || !JSON.parse(back).checks["geometry-2/G2.2#c-basic"]) fail("Import did not restore mq-learn2");
   await go("#/learn/geometry-2/g2.2/2"); s = await state("c-basic");
   if (s.value !== "8") fail("the imported progress does not show on the page");
+  if (await pg.locator("#cp-c-basic .cp-note").innerText().catch(() => "") !== "my note") fail("the imported note does not show on the page");
   console.log("export and import checked");
 
   // ---------- 4. the rest of the app ----------
