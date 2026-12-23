@@ -4917,6 +4917,16 @@ Found by recomputing the keys while choosing problems for A1.9. Both keys were r
 
 Ratings and cards are unchanged. Neither problem gets a Mark your mistake follow-up.
 
+## One official answer line corrected for N1.7 (2026-12-23)
+
+Found by recomputing the keys while choosing problems for N1.7, and compared with the official PDFs.
+
+| Problem | Correction | Evidence |
+|---|---|---|
+| 2020 SMT General #4 | Key $5\to8$, with a grading note | The official solutions print "Answer: 5", but the solution under it ends with $a_{2020}\equiv8\pmod{10}$. The statement matches the paper |
+
+The derivation: modulo 10 the rule is $a_n\equiv a_{n-1}+2a_{n-2}$. The last digits are 1, 1 and then 2, 4, 8, 6 again and again, so every term from $a_2$ on is even and 5 is impossible. $2020-2\equiv2\pmod4$ gives the digit of $a_4$, which is 8. A direct iteration agrees. Rating and cards are unchanged. No Mark your mistake follow-up is added, so the review register has no entry for it.
+
 ## One printed choice and one second answer corrected for N1.6 (2026-12-23)
 
 Found by recomputing the keys while choosing problems for N1.6.

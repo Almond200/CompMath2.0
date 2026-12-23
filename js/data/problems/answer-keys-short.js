@@ -676,6 +676,7 @@ window.MATH_SHORT_ANSWER_KEYS = {
     "2022-cmimc-algebra-and-number-theory-division-1-6": "Organizer ruling. The organizers excluded the question from scoring after finding an error in the original answer.",
   },
   notes: {
+    "2020-smt-general-4": "The official answer line says 5, but the official solution itself ends with 8, and 8 is right. From a₂ = 2 on, all terms are even, and their last digits repeat 2, 4, 8, 6. Since 2020 = 2 + 4 · 504 + 2, the last digit of a₂₀₂₀ is 8.",
     "2026-mbmt-lower-number-theory-8": "MBMT's official answer is 99, but its own solution leads to 100. n − S(n) keeps its value while only the units digit of n changes, and it grows by at least 9 each time the tens digit moves on. So the ten-blocks 10 to 19, 20 to 29, …, 1000 to 1009 give different values, from 9 up to 1000 − 1 = 999. These are 100 blocks, and every value is positive and less than 1000.",
     "2026-mbmt-upper-number-theory-6": "MBMT's official answer is 99, but its own solution leads to 100. n − S(n) keeps its value while only the units digit of n changes, and it grows by at least 9 each time the tens digit moves on. So the ten-blocks 10 to 19, 20 to 29, …, 1000 to 1009 give different values, from 9 up to 1000 − 1 = 999. These are 100 blocks, and every value is positive and less than 1000.",
     "2004-columbus-state-tournament-8": "In the posted paper the choice labels slipped by one place: (A) stands before an empty space, and 6/7 has no label. The official solution gets 3/7 and marks it (D), so the choices are shown here in the order that this key needs. Pair the terms: the numerator is 334·(−3) and the denominator is 334·(−7).",
@@ -5952,7 +5953,7 @@ window.MATH_SHORT_ANSWER_KEYS = {
     "2020-smt-general-24": {"answers": ["188"]},
     "2020-smt-general-25": {"answers": ["144"]},
     "2020-smt-general-3": {"answers": ["12"]},
-    "2020-smt-general-4": {"answers": ["5"]},
+    "2020-smt-general-4": {"answers": ["8"]},
     "2020-smt-general-5": {"answers": ["1040"]},
     "2020-smt-general-6": {"answers": ["5"]},
     "2020-smt-general-7": {"answers": ["225"]},
