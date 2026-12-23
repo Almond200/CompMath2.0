@@ -1,6 +1,6 @@
 # Changelog
 
-**Optional lessons are marked one way, and every reference is a link (Claude, 2026-12-23; owner's requests).**
+**Optional lessons are marked one way, and every reference is a link (Claude, 2026-12-23; owner's requests; PR #694).**
 - *Titles.* 31 lessons end in "(Optional)". "Extension" and "second pass" are gone from titles, openings, introductions and How to Use This Book. Five Algebra II titles say "formulas", not "formulae".
 - *The note.* The app prints one note at the top of each optional lesson: it can be skipped, nothing builds on it, and the Review and Challenge Problems do not use it. C2.10.4 names the one optional section that uses it, C3.10.2.
 - *The promise is true.* 13 problems moved from Review and Challenge sets into the optional lesson they need; seven solutions elsewhere no longer lean on one. A2.21.7 (3×3 determinants), on the plan's list, stays a main lesson because G3.6.6, G3.7.2 and G3.11.2 use it. It now defines the determinant itself instead of borrowing it from G2.14.6.
