@@ -198,7 +198,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 | [C1.1](books/combinatorics-1/C1.01-counting-objects-sets-and-cases.md) | Counting Objects, Sets and Cases | Proposed | 5 | S4 | [Packet](packets/C1.1.md) · Written and checked in preview (2026-12-23). |
 | [C1.2](books/combinatorics-1/C1.02-permutations-and-combinations.md) | Permutations and Combinations | Proposed | 6 | S4 | [Packet](packets/C1.2.md) · Written and checked in preview (2026-12-23). |
 | [C1.3](books/combinatorics-1/C1.03-restricted-arrangements-and-distributions.md) | Restricted Arrangements and Distributions | Proposed | 5 | S4 | [Packet](packets/C1.3.md) · Written and checked in preview (2026-12-23). |
-| [C1.4](books/combinatorics-1/C1.04-binomial-coefficients-and-combinatorial-identities.md) | Binomial Coefficients and Combinatorial Identities | Proposed | 7 | S0 | 1 second-pass extension |
+| [C1.4](books/combinatorics-1/C1.04-binomial-coefficients-and-combinatorial-identities.md) | Binomial Coefficients and Combinatorial Identities | Proposed | 7 | S4 | [Packet](packets/C1.4.md) · Written and checked in preview (2026-12-23). |
 | [C1.5](books/combinatorics-1/C1.05-finite-probability-and-conditional-events.md) | Finite Probability and Conditional Events | Proposed | 5 | S0 |  |
 | [C1.6](books/combinatorics-1/C1.06-statistics-weighted-averages-and-geometric-probability.md) | Statistics, Weighted Averages and Geometric Probability | Proposed | 4 | S0 |  |
 | [C1.7](books/combinatorics-1/C1.07-expected-value-and-simple-distributions.md) | Expected Value and Simple Distributions | Proposed | 6 | S0 | 1 second-pass extension |
