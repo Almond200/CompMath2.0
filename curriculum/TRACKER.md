@@ -151,7 +151,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 | [N1.4](books/number-theory-1/N1.04-divisors-factorials-and-prime-exponents.md) | Divisors, Factorials and Prime Exponents | Proposed | 6 | S4 | [Packet](packets/N1.4.md) · Written and checked in preview (2026-12-23). |
 | [N1.5](books/number-theory-1/N1.05-digits-bases-and-rational-representations.md) | Digits, Bases and Rational Representations | Proposed | 6 | S4 | [Packet](packets/N1.5.md) · Written and checked in preview (2026-12-23). |
 | [N1.6](books/number-theory-1/N1.06-integer-parts-rationality-and-exact-number-sense.md) | Integer Parts, Rationality and Exact Number Sense | Proposed | 4 | S4 | [Packet](packets/N1.6.md) · Written and checked in preview (2026-12-23). |
-| [N1.7](books/number-theory-1/N1.07-modular-arithmetic-and-linear-congruences.md) | Modular Arithmetic and Linear Congruences | Proposed | 5 | S0 |  |
+| [N1.7](books/number-theory-1/N1.07-modular-arithmetic-and-linear-congruences.md) | Modular Arithmetic and Linear Congruences | Proposed | 5 | S4 | [Packet](packets/N1.7.md) · Written and checked in preview (2026-12-23). |
 | [N1.8](books/number-theory-1/N1.08-elementary-diophantine-equations.md) | Elementary Diophantine Equations | Proposed | 5 | S0 |  |
 | [N1.9](books/number-theory-1/N1.09-integrated-integer-problem-solving.md) | Integrated Integer Problem Solving | Proposed | 5 | S0 |  |
 
