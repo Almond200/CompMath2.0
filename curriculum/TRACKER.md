@@ -141,11 +141,11 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Number Theory I — Integers, Divisibility and Remainders
 
-[Volume file](books/number-theory-1/README.md) · 9 chapters · 49 concept sections · **Not started.** The plan (CR-13) was approved on 2026-12-17; the book will be written as its own task when the owner starts Volume I (order G1, A1, N1, C1; owner, 2026-12-20).
+[Volume file](books/number-theory-1/README.md) · 9 chapters · 49 concept sections · **Being written** ([Batch 30](batches/B30-number-theory-i.md), started 2026-12-23).
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
-| [N1.1](books/number-theory-1/N1.01-integers-divisibility-and-parity.md) | Integers, Divisibility and Parity | Proposed | 5 | S0 |  |
+| [N1.1](books/number-theory-1/N1.01-integers-divisibility-and-parity.md) | Integers, Divisibility and Parity | Proposed | 5 | S4 | [Packet](packets/N1.1.md) · Written and checked in preview (2026-12-23). |
 | [N1.2](books/number-theory-1/N1.02-primes-and-unique-factorization.md) | Primes and Unique Factorization | Proposed | 6 | S0 |  |
 | [N1.3](books/number-theory-1/N1.03-greatest-common-divisors-and-least-common-multiples.md) | Greatest Common Divisors and Least Common Multiples | Proposed | 5 | S0 |  |
 | [N1.4](books/number-theory-1/N1.04-divisors-factorials-and-prime-exponents.md) | Divisors, Factorials and Prime Exponents | Proposed | 6 | S0 | Has a teaching sequence |
