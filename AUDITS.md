@@ -4917,6 +4917,16 @@ Found by recomputing the keys while choosing problems for A1.9. Both keys were r
 
 Ratings and cards are unchanged. Neither problem gets a Mark your mistake follow-up.
 
+## One answer-list letter corrected for C1.2 (2026-12-23)
+
+Found by recomputing the keys while writing C1.2.
+
+| Problem | Correction | Evidence |
+|---|---|---|
+| 2016 Utah Junior #29 | Key C $\to$ D, with a grading note | A convex polygon with 200 sides has $\frac{200\cdot197}2=19700$ diagonals, choice (D). The Senior paper's #28 is the same problem with the same choices, and its key is D |
+
+A direct count of the vertex pairs that aren't neighbors agrees. Rating and cards are unchanged. No Mark your mistake follow-up is added, so the review register has no entry for it.
+
 ## One official answer line corrected for N1.7 (2026-12-23)
 
 Found by recomputing the keys while choosing problems for N1.7, and compared with the official PDFs.

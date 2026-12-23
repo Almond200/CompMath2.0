@@ -18,7 +18,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
 | Claude | App interface requests from the owner: buttons, the textbook chapter sidebar, Reset textbook | `claude/channel-1` | 2026-12-12 | Taken up as the owner asks; nothing open. The latest merged in PR #586. |
-| Claude | Combinatorics & Probability I: every chapter, front and back matter, the Review and the read-through ([plan](curriculum/batches/B31-combinatorics-i.md)) | `claude/clever-goodall-4l3odz` (C1.1: `claude/combinatorics-i`) | 2026-12-23 | Taken over on 2026-12-23 by the Claude Code chat that writes Number Theory I; it goes on after N1. C1.1 is merged; C1.2 is half written in [the draft folder](curriculum/batches/B31-drafts/C1.2/README.md), which says what is left. |
+| Claude | Combinatorics & Probability I: every chapter, front and back matter, the Review and the read-through ([plan](curriculum/batches/B31-combinatorics-i.md)) | `claude/clever-goodall-4l3odz` (C1.1: `claude/combinatorics-i`) | 2026-12-23 | Taken over on 2026-12-23 by the Claude Code chat that writes Number Theory I; N1 is done. The finished chapters are listed in the batch plan. |
 
 
 ## Finished

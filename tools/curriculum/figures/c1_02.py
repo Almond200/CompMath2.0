@@ -24,11 +24,11 @@ top = (5.5, 6)
 f.dot(top)
 for i, a in enumerate("ABC"):
     p1 = (1.5 + 4 * i, 4)
-    f.seg(top, p1); f.dot(p1); put(f, (p1[0] - .45, p1[1] + .3), a, 16)
+    f.seg(top, p1); f.dot(p1); put(f, (p1[0] + (.45 if i == 2 else -.45), p1[1] + .3), a, 16)
     rest = [x for x in "ABC" if x != a]
     for j, b in enumerate(rest):
         p2 = (p1[0] - 1 + 2 * j, 2)
-        f.seg(p1, p2); f.dot(p2); put(f, (p2[0] - .4, p2[1] + .25), b, 16)
+        f.seg(p1, p2); f.dot(p2); put(f, (p2[0] + (.4 if j else -.4), p2[1] + .25), b, 16)
         c = [x for x in rest if x != b][0]
         p3 = (p2[0], 0.6)
         f.seg(p2, p3); f.dot(p3)
@@ -128,7 +128,7 @@ f = Fig("match", "A tree: person 1 is paired with one of 2, 3, 4, 5, 6; under ea
         r"Pair person $1$ first ($5$ ways), then the smallest person left ($3$ ways); the last two people form the last pair. So there are $5\cdot3\cdot1=15$ pairings.", (-0.4, 15.4, -1.6, 5.4), width=480)
 root = (7.5, 5); f.dot(root)
 for i, b in enumerate(range(2, 7)):
-    p1 = (1.5 + 3 * i, 3); f.seg(root, p1); f.dot(p1); put(f, (p1[0] - .65, p1[1] + .35), "1" + str(b), 14)
+    p1 = (1.5 + 3 * i, 3); f.seg(root, p1); f.dot(p1); put(f, (p1[0] + (.65 if i > 2 else -.65), p1[1] + .35), "1" + str(b), 14)
     left = [x for x in people if x not in (1, b)]
     for j, c in enumerate(left[1:]):
         p2 = (p1[0] - 1 + j, 1); f.seg(p1, p2); f.dot(p2)
