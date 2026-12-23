@@ -191,7 +191,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Combinatorics & Probability I — Counting Models and Finite Probability
 
-[Volume file](books/combinatorics-1/README.md) · 10 chapters · 53 concept sections · **All 10 chapters written (2026-12-23), with front and back matter and the Combinatorics & Probability I Review ([packet](packets/C1-review.md), 30 problems). Batch 31 ([plan](batches/B31-combinatorics-i.md)); the read-through of the whole book is next. Preview only.**
+[Volume file](books/combinatorics-1/README.md) · 10 chapters · 53 concept sections · **All 10 chapters written (2026-12-23), with front and back matter and the Combinatorics & Probability I Review ([packet](packets/C1-review.md), 30 problems), and read through as a whole ([findings](reviews/C1-review.md)). Batch 31 ([plan](batches/B31-combinatorics-i.md)) is done. Preview only.**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|

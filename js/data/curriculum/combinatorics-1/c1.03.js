@@ -284,7 +284,7 @@ So if there are $N$ outcomes in all, the number of outcomes in neither set is
 $$N-|A|-|B|+|A\cap B|.$$
 :::
 
-Here $A\cup B$ (the __union__) means "in $A$ or in $B$ or in both", and $A\cap B$ (the __intersection__) means "in both".
+As in Section C1.1.1, the union $A\cup B$ means "in $A$ or in $B$ or in both", and the intersection $A\cap B$ means "in both".
 
 {{item:ex-06}}
 

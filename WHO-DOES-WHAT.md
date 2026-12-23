@@ -18,13 +18,13 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
 | Claude | App interface requests from the owner: buttons, the textbook chapter sidebar, Reset textbook | `claude/channel-1` | 2026-12-12 | Taken up as the owner asks; nothing open. The latest merged in PR #586. |
-| Claude | Combinatorics & Probability I: every chapter, front and back matter, the Review and the read-through ([plan](curriculum/batches/B31-combinatorics-i.md)) | `claude/clever-goodall-4l3odz` (C1.1: `claude/combinatorics-i`) | 2026-12-23 | Taken over on 2026-12-23 by the Claude Code chat that writes Number Theory I; N1 is done. The finished chapters are listed in the batch plan. |
 
 
 ## Finished
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | Combinatorics & Probability I, the whole book: C1.1 to C1.10, front and back matter, the Combinatorics & Probability I Review and the read-through ([findings](curriculum/reviews/C1-review.md)) | [#659](https://github.com/Almond200/CompMath2.0/pull/659), [#661](https://github.com/Almond200/CompMath2.0/pull/661), [#663](https://github.com/Almond200/CompMath2.0/pull/663), [#671](https://github.com/Almond200/CompMath2.0/pull/671) to [#682](https://github.com/Almond200/CompMath2.0/pull/682) | 2026-12-23 |
 | Claude | Number Theory I, the whole book: N1.1 to N1.9, front and back matter, the Number Theory I Review and the read-through ([findings](curriculum/reviews/N1-review.md)) | [#656](https://github.com/Almond200/CompMath2.0/pull/656) to [#658](https://github.com/Almond200/CompMath2.0/pull/658), [#660](https://github.com/Almond200/CompMath2.0/pull/660), [#662](https://github.com/Almond200/CompMath2.0/pull/662), [#664](https://github.com/Almond200/CompMath2.0/pull/664) to [#670](https://github.com/Almond200/CompMath2.0/pull/670) | 2026-12-23 |
 | Claude | Algebra I, the whole book: A1.1 to A1.10, front and back matter, the Algebra I Review and the read-through ([findings](curriculum/reviews/A1-review.md)) | [#643](https://github.com/Almond200/CompMath2.0/pull/643) to [#645](https://github.com/Almond200/CompMath2.0/pull/645), [#647](https://github.com/Almond200/CompMath2.0/pull/647) to [#655](https://github.com/Almond200/CompMath2.0/pull/655) | 2026-12-23 |
 | Claude | Geometry I, the whole book: G1.1 to G1.9, front and back matter, the Geometry I Review and the read-through ([findings](curriculum/reviews/G1-review.md)) | [#630](https://github.com/Almond200/CompMath2.0/pull/630) to [#637](https://github.com/Almond200/CompMath2.0/pull/637), [#640](https://github.com/Almond200/CompMath2.0/pull/640) to [#642](https://github.com/Almond200/CompMath2.0/pull/642) | 2026-12-22 |

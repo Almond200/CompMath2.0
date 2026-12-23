@@ -6,7 +6,7 @@ methods, and patterns (560 formulas, 183 methods, 50 patterns); 13 Learn textboo
 (17,931 with their statements shown in the app, the rest linked to the official paper), every one
 rated, 19,379 filed in a 457-node topic tree, and 15,964 cross-linked to the cards their solutions run
 through (counts of 2026-12-12). Special:Statistics in the app recomputes these counts. A new
-twelve-book curriculum is being written beside the live books, in preview only (`#/preview`;
+twelve-book curriculum stands beside the live books, in preview only (`#/preview`;
 `curriculum/README.md`).
 
 Static, with no server or required deployment build. KaTeX 0.16.11 and its fonts are

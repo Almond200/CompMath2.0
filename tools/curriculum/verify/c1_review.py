@@ -34,7 +34,15 @@ H = [(a, b, c, d) for a, b, c, d in permutations(R(1, 5)) for bird, cat, dog, fi
 let("rv-powers", len({sum(t) for t in combinations((-8, -5, -2, 1, 4, 7, 10), 3)}), (35, 21, 20, 15, 13))
 n = [n for n in R(1, 500) if 72 * n + 340 == 74 * (n + 4)]; assert n == [22]; V["rv-class"] = Q(sum(i >= 22 and j >= 22 for i, j in combinations(R(26), 2)), math.comb(26, 2))
 let("rv-subsets", sum(len(t) == t[0] for k in R(1, 14) for t in combinations(R(13), k)), (256, 136, 108, 144, 156))
-G = [t for t in combinations(R(9), 5) if all(sum(i // 3 == r for i in t) % 2 and sum(i % 3 == r for i in t) % 2 for r in R(3))]; V["rv-odd"] = Q(len(G), math.comb(9, 5))
+
+
+def draft(pick, left, want):  # left people in all, want of them still wanted; Schwartz has picks 4, 8 and 10
+    if want == 0: return Q(1)
+    if pick in (4, 8, 10): return draft(pick + 1, left - 1, want - 1)
+    return Q(left - want, left) * draft(pick + 1, left - 1, want) if pick < 10 else Q(0)
+
+
+V["rv-draft"] = draft(1, 12, 3)
 let("rv-dice", Q(sum(max(t) > 4 and sum(x > 2 for x in t) >= 2 for t in product(D6, repeat=4)), 6**4), (Q(2, 3), Q(19, 27), Q(59, 81), Q(61, 81), Q(7, 9)))
 let("rv-squares", sum(all({t[i], t[(i + 1) % 4]} != {"r", "b"} for i in R(4)) for t in product("rwb", repeat=4)), (29, 30, 32, 34, 35))
 P = R(16); V["rv-hats"] = Q(sum(d != l != h and d & l == d and l & h == l for d in P for l in P for h in P), 16**3)

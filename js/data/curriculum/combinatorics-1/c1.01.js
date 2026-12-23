@@ -392,6 +392,8 @@ The repair is to combine the two rules. Split the outcomes into cases in which t
 
 Both rules count the same tree. The multiplication principle is the shortcut when all branches at a level have the same size. The addition principle splits the tree into parts. A useful habit is to say in words what each factor or each term counts. "Or" between disjoint cases usually means adding. "And then" between steps usually means multiplying. But the words alone don't decide it: the structure of the choices does.
 
+### Practice
+
 {{item:f-16m5}}
 
 {{item:f-25mm5}}
@@ -536,7 +538,7 @@ An element of $B\cap C$ is an even whole number, because it is in $B$, and it is
       title: "A chain of subsets",
       solution: String.raw`Each fact says that one set is a subset of another: Arogs $\subseteq$ Brafs, Crups $\subseteq$ Brafs, Dramps $\subseteq$ Arogs, Crups $\subseteq$ Dramps. Put them in a chain: Crups $\subseteq$ Dramps $\subseteq$ Arogs $\subseteq$ Brafs. Drawn as circles, the four sets are nested one inside the next, like $P$ and $Q$ in {{ref:fig:nest}}.
 
-So every Crup is an Arog and a Braf, which is choice (D). The others reverse an inclusion. "All Brafs are Crups" is the converse of "all Crups are Brafs", and nothing says that Brafs lie inside the smallest circle. A land with one Crup and one other Braf satisfies all four facts and refutes (A), (B), (C) and (E): that Braf is not a Crup.`
+So every Crup is an Arog and a Braf, which is choice (D). The others reverse an inclusion. "All Brafs are Crups" is the converse of "all Crups are Brafs", and nothing says that Brafs lie inside the smallest circle. For the others, take a land with three creatures: a Crup, a Dramp that isn't a Crup, and an Arog that isn't a Dramp. It satisfies all four facts. The second creature refutes (A), (B) and (C), and the third one refutes (E).`
     },
     "ex-87": {
       kind: "example", slug: "1987-ajhsme-20",

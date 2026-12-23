@@ -10,7 +10,7 @@ window.MATH_CURRICULUM_REVIEW["combinatorics-1"] = {
   intro: String.raw`These problems review the whole book. Each needs ideas from at least two chapters, and nothing says which: deciding what a problem calls for is part of the work, as in a contest. They come in mixed order, roughly easier first. Every solution says what signaled its method, and many compare a second route. Before you calculate, say in one sentence what a single outcome looks like. Only the hardest problems have a hint.`,
   order: [
     "rv-rolls", "rv-digits", "rv-colors", "rv-cookies", "rv-tile", "rv-bags", "rv-houses", "rv-powers",
-    "rv-class", "rv-subsets", "rv-odd", "rv-dice", "rv-squares", "rv-hats", "rv-tosses", "rv-desks",
+    "rv-class", "rv-subsets", "rv-draft", "rv-dice", "rv-squares", "rv-hats", "rv-tosses", "rv-desks",
     "rv-cards", "rv-queens", "rv-chords", "rv-robot", "rv-mirror", "rv-triples", "rv-tables", "rv-cube",
     "rv-buckets", "rv-four", "rv-faces", "rv-lines", "rv-rooks", "rv-cookie"
   ],
@@ -100,12 +100,16 @@ Two of $26$ can be picked in $\binom{26}2=325$ ways, and two new ones in $\binom
 $$\begin{aligned}&\tbinom{11}0+\tbinom{10}1+\tbinom92+\tbinom83+\tbinom74+\tbinom65\\&\quad=1+10+36+56+35+6=144.\end{aligned}$$
 Choice (D).`
     },
-    "rv-odd": {
-      kind: "review", slug: "2020-lehigh-math-contest-25", uses: ["C1.2", "C1.5", "C1.10"],
-      answer: "1/14", prompt: "Enter a fraction.",
-      solution: String.raw`Only the places of the five odd numbers matter. All $\binom95=126$ sets of five places are equally likely.
+    "rv-draft": {
+      kind: "review", slug: "2018-mbmt-upper-counting-6", uses: ["C1.2", "C1.5"],
+      answer: "9/88", prompt: "Enter a fraction.",
+      solution: String.raw`The three people he wants must still be there at each of his picks. So we go from one of his picks to the next, and we multiply the conditional probabilities {{go:C1.5:thm-tree|along the branch}}. In each stage the others take a random set.
 
-A row with an odd sum has one or three odd numbers. Three rows with five odd numbers: that's only possible as $3+1+1$. So one row is full of odd numbers. This row gives each column one odd number already. The two others must keep all columns odd, so they are in the same column. We choose the full row and this column: $3\cdot3=9$ ways. The probability is $\frac9{126}=\frac1{14}$.`
+- Before the 4th pick, $3$ of the $12$ people go. None of the three may be among them: $\binom93\div\binom{12}3=\frac{84}{220}=\frac{21}{55}$. Then he takes one of the three.
+- Before the 8th pick, $3$ of the $8$ people who are left go. Both of the others must stay: $\binom63\div\binom83=\frac{20}{56}=\frac5{14}$. He takes one of them.
+- Before the 10th pick, one of the last $4$ people goes, and it must not be the one he still needs: $\frac34$.
+
+The product is $\frac{21}{55}\cdot\frac5{14}\cdot\frac34=\frac9{88}$. It doesn't matter in which order he takes the three, because the others choose without looking at that.`
     },
     "rv-dice": {
       kind: "review", slug: "2022-amc-12b-12", uses: ["C1.1", "C1.5"],
