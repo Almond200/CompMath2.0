@@ -1,6 +1,6 @@
 # Competition Math Reference: read this first
 
-1. **Read `PLAN.md`, "Current state" and "The road ahead", before doing anything.** They say what is finished, what is in progress, the order of the remaining steps, and the exact next action.
+1. **Read `PLAN.md`, "Current state" and "The road ahead", before doing anything.** They say what is finished, what is in progress, the order of the remaining steps, and the exact next action. "Current state" opens with a **Start here** block (2026-12-23: all twelve new books written and audited, nothing running, what is left and in what order).
    The problem diagnostics stopped at PR #515 and are paused: Claude does not resume them unless the owner asks (owner, 2026-12-06: only what the textbook work needs). The one later batch, the 2018 SMT, was done by Codex at the owner's request (2026-12-19, PR #608). If they resume, use the live register to exclude finished identities. [Audit checkpoint](AUDITS.md#problem-diagnostics-through-pr-515) · [Review register](tools/data/diagnostic-reviews.json)
 2. **The handoff rule.** After every major change, every finished step, and the start of every new step:
    - update "Current state" in `PLAN.md`;

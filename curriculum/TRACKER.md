@@ -4,6 +4,8 @@
 
 One row per chapter of the new curriculum (139). Update a row whenever a chapter changes stage, in the same commit as the work. `python3 tools/curriculum/build-curriculum.py --check` fails if a chapter has no row.
 
+**Status (2026-12-23):** all twelve books are written and in the preview; Volume II is approved (S5); Volumes I and III wait for the owner's review (S4). Every book has had the final consistency audit ([findings](reviews/consistency-audit.md)). Nothing is running.
+
 ## Stages
 
 | Stage | Meaning | Exit evidence |
