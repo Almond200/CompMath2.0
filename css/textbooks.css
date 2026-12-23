@@ -191,7 +191,7 @@
   .cp-shelf-grid .bk-name-long { font-size: var(--fs-md); } }
 .cp-bk .bk-size span { white-space: nowrap; }
 /* On a phone the three volumes still share a row, as small covers: a short volume line, the subject and its
-   motif. The size line is left to the book's own page. */
+   motif. */
 @media (max-width: 599px) {
   .cp-shelf-grid.bk-shelf-m { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px 10px; }
   .cp-shelf-grid .bk-tile { gap: 7px; }
@@ -200,7 +200,6 @@
   .cp-shelf-grid .bk-name { font-size: min(3.6vw, 17px); }
   .cp-shelf-grid .bk-name-long { font-size: min(2.6vw, 14px); }
   .cp-shelf-grid .bk-motif { width: 82%; margin: 6px 0 0; stroke-width: 3.6; }
-  .cp-shelf-grid .bk-size { display: none; }
   .cp-shelf-grid .bk-tile-role { font-size: var(--fs-xs); line-height: 1.4; overflow-wrap: break-word; }
 }
 .cp-root .bk-hero .bk-cover { flex: 0 0 200px; width: 200px; }

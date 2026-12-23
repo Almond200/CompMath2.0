@@ -1001,7 +1001,7 @@ An address of an old textbook opens the new book of the same subject: AMC books 
 
 **The line above every page of a book** (owner, 2026-12-23) says that this is one of twelve textbooks and that progress is saved in this browser, and ends with the link **All textbooks**. It stays in the same place on every page, because it is the way out of a book.
 
-**The shelf** shows one cover per volume, a subject's three volumes side by side. On a phone they are small covers without the size line, still three to a row; no title may run past its cover.
+**The shelf** shows one cover per volume, a subject's three volumes side by side. The covers do not say how many chapters and sections a book has; only the large cover on the book's own page does (owner, 2026-12-23). On a phone they are small, still three to a row; no title may run past its cover.
 
 **Progress** is `localStorage` key `mq-learn2`: `read` (page to time), `checks` (answers), `problems` (contest problems met in a book, slug to time) and `tocDetail`. `mq-learn` is the record of the thirteen old books. The app never writes it, but reads which contest problems it holds, so that Arena does not give a problem the student has already met, and Export and Import carry both.
 
