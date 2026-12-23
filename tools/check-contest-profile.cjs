@@ -94,7 +94,8 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
    assert.equal(await page.locator('.topic-lessons h3').evaluate(h=>getComputedStyle(h).fontSize),
      await page.locator('.tp-problems-h').evaluate(h=>getComputedStyle(h).fontSize));
    if(width===1280){
-    await lesson.hover();
+    // Scrolling closes a preview, so the pointer moves away and the link is brought into view before it is pointed at.
+    await page.mouse.move(2,2);await lesson.scrollIntoViewIfNeeded();await page.waitForTimeout(300);await lesson.hover();
     const tip=page.getByRole('tooltip');await tip.waitFor();
     assert.match(await tip.innerText(),/Algebra|Geometry|Counting|Number Theory/);
     await page.keyboard.press('Escape');await tip.waitFor({state:'detached'});

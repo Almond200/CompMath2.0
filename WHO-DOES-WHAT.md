@@ -26,7 +26,7 @@ No textbook work is running (2026-12-23). All twelve books are written, audited 
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
-| Claude | The twelve textbooks replace the thirteen old ones in the app; the old ones move to `archive/old-textbooks/`; `#/preview` removed | PRNUM | 2026-12-23 |
+| Claude | The twelve textbooks replace the thirteen old ones in the app; the old ones move to `archive/old-textbooks/`; `#/preview` removed | (this pull request) | 2026-12-23 |
 | Claude | Final consistency audit of all twelve books: spelling, register, prompts, closes, reference cards, proofs, Optional markers, hints, order of difficulty ([findings](curriculum/reviews/consistency-audit.md)) | [#683](https://github.com/Almond200/CompMath2.0/pull/683), [#685](https://github.com/Almond200/CompMath2.0/pull/685) | 2026-12-23 |
 | Claude | Textbook search: core elements, contest names, lessons by description, looser matching, at most 12 results | [#684](https://github.com/Almond200/CompMath2.0/pull/684) | 2026-12-23 |
 | Claude | Combinatorics & Probability I, the whole book: C1.1 to C1.10, front and back matter, the Combinatorics & Probability I Review and the read-through ([findings](curriculum/reviews/C1-review.md)) | [#659](https://github.com/Almond200/CompMath2.0/pull/659), [#661](https://github.com/Almond200/CompMath2.0/pull/661), [#663](https://github.com/Almond200/CompMath2.0/pull/663), [#671](https://github.com/Almond200/CompMath2.0/pull/671) to [#682](https://github.com/Almond200/CompMath2.0/pull/682) | 2026-12-23 |
