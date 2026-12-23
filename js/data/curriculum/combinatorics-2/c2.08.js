@@ -657,7 +657,7 @@ __The roots.__ $\binom{x-1}{2008}=\frac{(x-1)(x-2)\cdots(x-2008)}{2008!}$ vanish
       kind: "practice",
       problem: String.raw`Compute $\displaystyle\sum_{k=0}^{6}\binom6k\binom8k$.`,
       answer: "3003", prompt: "Enter the value.",
-      solution: String.raw`Write $\binom8k=\binom8{8-k}$. By {{ref:thm-vdm}} with $m=6$, $n=8$, $r=8$: $\sum_k\binom6k\binom8{8-k}=\binom{14}8=3003$.`
+      solution: String.raw`Write $\binom8k=\binom8{8-k}$. By Vandermonde's identity (C2.3.3) with $m=6$, $n=8$, $r=8$: $\sum_k\binom6k\binom8{8-k}=\binom{14}8=3003$.`
     },
     "r-pumacb08": {
       kind: "practice", slug: "2008-pumac-division-b-combinatorics-7",
@@ -679,7 +679,7 @@ __The roots.__ $\binom{x-1}{2008}=\frac{(x-1)(x-2)\cdots(x-2008)}{2008!}$ vanish
       kind: "practice",
       problem: String.raw`Compute $\displaystyle\sum_{j=0}^{10}\binom{j+3}{3}$ by generating functions.`,
       answer: "1001", prompt: "Enter the value.",
-      solution: String.raw`$\binom{j+3}3=[x^j](1-x)^{-4}$, and multiplying by $\frac1{1-x}$ adds up the coefficients so far: the sum is $[x^{10}](1-x)^{-5}=\binom{14}4=1001$.`
+      solution: String.raw`$\binom{j+3}3=[x^j](1-x)^{-4}$, and multiplying by $\frac1{1-x}=1+x+x^2+\cdots$ adds up the coefficients so far: the sum is $[x^{10}](1-x)^{-5}=\binom{14}4=1001$.`
     },
     "r-binary": {
       kind: "practice", proof: true,

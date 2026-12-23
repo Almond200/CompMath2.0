@@ -90,7 +90,7 @@ The digit is $4$.`
       answer: "725", prompt: "Enter the integer.",
       solution: String.raw`Deleting the leftmost digit is a statement about place value ({{go:N2.10.3|place-value equations}}): if the number has leftmost digit $d$ and the rest is $m<10^k$, the number is $d\cdot10^k+m$. The condition becomes a product equation, and divisibility pins down $d$.
 
-$$d\cdot10^k+m=29m\iff d\cdot10^k=28m=4\cdot7\cdot m.$$
+$$\begin{gathered}d\cdot10^k+m=29m,\\d\cdot10^k=28m=4\cdot7\cdot m.\end{gathered}$$
 The prime $7$ divides $d\cdot10^k$ and is coprime to $10$, so $7\mid d$, and since $1\le d\le9$, $d=7$. Then $m=\frac{10^k}4=25\cdot10^{k-2}$, which needs $k\ge2$. The least choice is $k=2$, $m=25$, and the number is $725$. Check: $725=29\cdot25$.`
     },
     "rv-mmaths18": {
@@ -236,7 +236,7 @@ and the sum of its distinct prime factors is $7+47=54$.`
 __Modulo $8$.__ The factors are $7$, $9\equiv1$, and $5$ from $i=3$ on, so the product is $\equiv7\cdot5^{1901}\equiv7\cdot5\equiv3$.
 
 __Modulo $125$.__ $2^{10}\equiv24$, $2^{20}\equiv76$ and $2^{50}\equiv-1$, so the order of $2$, a divisor of $100$, divides neither $20$ nor $50$, and is $100$ ({{go:N2.2:thm-orddiv|order divisibility}}). Units modulo $125$ are the residues prime to $5$, and $u+5$ is prime to $5$ exactly when $u$ is. So each block of $100$ consecutive $i$ contributes the product of all units, which is $-1$ since $x^2\equiv1$ has only the solutions $\pm1$. Since $1903=19\cdot100+3$, and the last three factors are those of $i=1,2,3$,
-$$\prod\equiv(-1)^{19}\cdot7\cdot9\cdot13=-819\equiv56\pmod{125}.$$
+$$\begin{aligned}\prod&\equiv(-1)^{19}\cdot7\cdot9\cdot13\\&=-819\equiv56\pmod{125}.\end{aligned}$$
 
 The number between $0$ and $999$ that is $56$ modulo $125$ and $3$ modulo $8$ is $931$.`
     },
@@ -258,7 +258,7 @@ The excluded primes fail: $S_1=1$, $S_2=1$, $S_4=11$ and $S_6=96$ are not multip
       solution: String.raw`As in {{go:N2.10.3|place-value equations}}, write $n=D\cdot10^k+m$ with $D$ the deleted digit and $m<10^k$. Then $n=m\ell$ becomes the product equation $D\cdot10^k=m(\ell-1)$, and the question is which $g=\ell-1$ can divide some $D\cdot10^k$ with quotient $m<10^k$, that is, with $g>D$.
 
 Write $g=t\cdot2^a5^c$ with $t$ coprime to $10$. Since $g\mid D\cdot10^k$, $t\mid D$, so $t\le9$ and $t\in\{1,3,7,9\}$. If $a=c=0$, then $g=t\le D$, which is not allowed. Otherwise $g\ge2t$, and $D=t$ with $k$ large enough works. So the sweet numbers are $\ell=g+1$ for $g=t\cdot2^a5^c$, $t\in\{1,3,7,9\}$, $(a,c)\ne(0,0)$, each $g$ arising once. Then
-$$\begin{aligned}\sum\frac1{\ell-1}&=\left(1+\frac13+\frac17+\frac19\right)\left(\sum_a\frac1{2^a}\sum_c\frac1{5^c}-1\right)\\&=\frac{100}{63}\left(2\cdot\frac54-1\right)=\frac{50}{21},\end{aligned}$$
+$$\begin{aligned}\sum\frac1{\ell-1}&=\left(1+\frac13+\frac17+\frac19\right)\\&\qquad\cdot\left(\sum_a\frac1{2^a}\sum_c\frac1{5^c}-1\right)\\&=\frac{100}{63}\left(2\cdot\frac54-1\right)=\frac{50}{21},\end{aligned}$$
 and $A+B=71$.`
     },
     "rv-bmt23": {

@@ -10,7 +10,7 @@ window.MATH_CURRICULUM["algebra-2/A2.16"] = {
 
 {{item:open-wheel}}
 
-This chapter defines that function and its companions for every angle and works out how they behave when angles are added. Section A2.16.1 measures angles as rotations, of any size and either sign, in degrees and in radians. Section A2.16.2 defines sine, cosine and tangent through the unit circle and reads off their signs. Section A2.16.3 collects the identities between the functions of one angle, and the reduction formulas, which bring any angle back to an acute one. Sections A2.16.4–A2.16.6 prove the formulas for $\sin(\alpha\pm\beta)$, $\cos(\alpha\pm\beta)$ and $\tan(\alpha\pm\beta)$ and use them forwards and backwards. Sections A2.16.7 and A2.16.8 apply them: a sum $a\sin x+b\cos x$ with special coefficients becomes a single shifted sine, and two equations in two angles give the cosine of their difference. Section A2.16.9, an optional extension, bounds trigonometric expressions in an angle or in a triangle.
+This chapter defines that function and its companions for every angle and works out how they behave when angles are added. Section A2.16.1 measures angles as rotations, of any size and either sign, in degrees and in radians. Section A2.16.2 defines sine, cosine and tangent through the unit circle and reads off their signs. Section A2.16.3 collects the identities between the functions of one angle, and the reduction formulas, which bring any angle back to an acute one. Sections A2.16.4–A2.16.6 prove the formulas for $\sin(\alpha\pm\beta)$, $\cos(\alpha\pm\beta)$ and $\tan(\alpha\pm\beta)$ and use them forwards and backwards. Sections A2.16.7 and A2.16.8 apply them: a sum $a\sin x+b\cos x$ with special coefficients becomes a single shifted sine, and two equations in two angles give the cosine of their difference. Section A2.16.9 (optional) bounds trigonometric expressions in an angle or in a triangle.
 
 ### What you need
 
@@ -360,9 +360,7 @@ Two cautions. Squaring loses signs, so a value found this way must be checked ag
 {{item:pp-mix}}`
     },
     "A2.16.9": {
-      body: String.raw`__Optional.__ Nothing later depends on this section.
-
-A bound on a trigonometric expression comes from three sources: the ranges, $|\sin x|\le1$ and $|\cos x|\le1$; the identities, which turn an expression in one angle into a function of a single quantity, such as $\tan x$ or $\sin x+\cos x$; and the inequalities of Chapters A2.11 and A2.12, applied to that quantity. In every case the bound is the answer only if some angle attains it, in the stated range or in an actual triangle.
+      body: String.raw`A bound on a trigonometric expression comes from three sources: the ranges, $|\sin x|\le1$ and $|\cos x|\le1$; the identities, which turn an expression in one angle into a function of a single quantity, such as $\tan x$ or $\sin x+\cos x$; and the inequalities of Chapters A2.11 and A2.12, applied to that quantity. In every case the bound is the answer only if some angle attains it, in the stated range or in an actual triangle.
 
 {{item:c-ext}}
 

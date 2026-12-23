@@ -156,7 +156,7 @@ __Periodic expansions.__ If an expansion repeats, its value $y$ satisfies $y=[b_
 $$\sqrt D=\left[a_0;\overline{a_1,a_2,\dots,a_{r-1},2a_0}\right].$$
 These two facts are quoted; their proofs are beyond these books.
 
-__Extension: best approximation.__ The next statements are quoted with their exact conditions, not proved. Let $x$ be irrational.
+__Best approximation.__ The next statements are quoted with their exact conditions, not proved. Let $x$ be irrational.
 
 - If $k\ge1$ and $0<q<q_{k+1}$, then $|qx-p|\ge|q_kx-p_k|$ for every integer $p$, with equality only for $(p,q)=(p_k,q_k)$. Dividing by $q\le q_k$ shows that $\frac{p_k}{q_k}$ is closer to $x$ than every other fraction with denominator at most $q_k$.
 - (Legendre) If $q\ge1$ and $\left|x-\frac pq\right|<\frac1{2q^2}$, then $\frac pq$ is a convergent of $x$.

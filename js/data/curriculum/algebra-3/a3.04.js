@@ -18,7 +18,7 @@ So no pair of entries can be moved on its own: a better triple must change all t
 
 Keep a second question in mind. Under the same two conditions, how large can $r(12-r)$ be? Its answer, $36$, is attained at $1,2,3$, where no two entries are equal. Many solutions of symmetric problems begin "suppose two of the variables are equal". This chapter asks when that step is justified.
 
-The chapter builds on the classical inequalities of Algebra II (A2.11 and A2.12), on multiplicity (A3.3.2) and on reconstructing a triple (A3.2.1). Section A3.4.1 chooses a bound by its equality case. Section A3.4.2 builds supporting lines and uses them to prove the power-mean inequality. Section A3.4.3 compares weighted sums by summation by parts. Sections A3.4.4 and A3.4.5 find the exact range of a symmetric quantity and decide where an objective is largest on it. Section A3.4.6 optimizes over integers, and Section A3.4.7 proves Schur's inequality and tests the two-equal reduction.
+The chapter builds on the classical inequalities of Algebra II (A2.11 and A2.12), on multiplicity (A3.3.2) and on reconstructing a triple (A3.2.1). Section A3.4.1 chooses a bound by its equality case. Section A3.4.2 builds supporting lines and uses them to prove the power-mean inequality. Section A3.4.3 compares weighted sums by summation by parts. Sections A3.4.4 and A3.4.5 find the exact range of a symmetric quantity and decide where an objective is largest on it. Section A3.4.6 optimizes over integers, and Section A3.4.7 (optional) proves Schur's inequality and tests the two-equal reduction.
 
 ### What you need
 

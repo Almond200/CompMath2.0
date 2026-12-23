@@ -1000,6 +1000,8 @@ The Learn section is the twelve textbooks of the curriculum: Algebra, Geometry, 
 | a section | `#/learn/<book>/<chapter>/<n>` |
 | the chapter's close, Review and Challenge Problems | `.../close`, `.../review`, `.../challenge` |
 
+On the Learn page the shelf shows two rows of books; the rest fold behind "Show 6 more textbooks" (owner, 2026-10-31 and 2026-12-23). The rows are counted from the tiles, so a wide page shows all twelve and no button.
+
 An address of an old textbook opens the new book of the same subject: AMC books open Volume I, AIME books Volume II, Olympiad books Volume III. `#/preview`, the books' address before their release, no longer exists (owner, 2026-12-23).
 
 **The line above every page of a book** (owner, 2026-12-23) says that this is one of twelve textbooks and that progress is saved in this browser, and ends with the link **All textbooks**. It stays in the same place on every page, because it is the way out of a book.

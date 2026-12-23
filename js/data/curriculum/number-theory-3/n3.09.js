@@ -173,7 +173,7 @@ The method is: write the objective on each block, take the endpoint that part 2 
     "N3.9.4": {
       body: String.raw`### Which integers can be built
 
-Number Theory II found the largest amount that two coprime coins cannot pay (N2.8.2), and Section N3.6.5 proved that a table of least representatives settles the question for any set of pieces. This section is a second pass: it uses that table where the pieces come from a formula or a rule, and where some classes are empty.
+Number Theory II found the largest amount that two coprime coins cannot pay (N2.8.2), and Section N3.6.5 proved that a table of least representatives settles the question for any set of pieces. This section uses that table where the pieces come from a formula or a rule, and where some classes are empty.
 
 __The table, recalled.__ Let $A$ be a set of positive integers with least element $a$, and let $M$ be the set of sums of elements of $A$, with repetition and with $0$. For each residue $r$ modulo $a$ let $t_r$ be the least element of $M$ in the class of $r$, when the class meets $M$. By the least representatives (N3.6.5):
 - an integer $n\ge0$ is in $M$ exactly when its class has an entry $t_r$ and $n\ge t_r$;

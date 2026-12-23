@@ -28,7 +28,7 @@ const cardIds = new Set(w.MATH_SECTIONS.flatMap(s => s.subsections.flatMap(sub =
 // Reading order inside a book, and a book's volume: a section needs only what comes before it in its
 // own book, or a section of another book of the same or an earlier volume.
 const place = new Map();
-for (const book of shelf.books) book.chapters.forEach((chapter, i) => chapter.sections.forEach((section, j) => place.set(section.id, { book: book.id, volume: +book.id.slice(-1), at: i * 100 + j })));
+for (const book of shelf.books) book.chapters.forEach((chapter, i) => chapter.sections.forEach((section, j) => place.set(section.id, { book: book.id, volume: +book.id.slice(-1), at: i * 100 + j, optional: /\(Optional\)$/.test(section.title) })));
 
 // The first plain paragraph: no heading, figure, statement block or displayed formula.
 function leadOf(body) {
@@ -76,6 +76,7 @@ for (const book of shelf.books) {
         const there = place.get(id);
         assert(there, `${section.id} needs ${id}, which is not a section`);
         assert(there.book === here.book ? there.at < here.at : there.volume <= here.volume, `${section.id} needs ${id}, which comes after it`);
+        assert(here.optional || !there.optional, `${section.id} needs ${id}, which is optional (curriculum/OPTIONAL-LESSONS.md)`);
       }
       for (const id of link.needCards) {
         assert(cardIds.has(id), `${section.id} needs the unknown card ${id}`);

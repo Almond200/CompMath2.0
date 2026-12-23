@@ -23,13 +23,8 @@ def dependencies():
     assert [ch["id"] for ch in g3["chapters"]] == [f"G3.{i}" for i in range(1,13)]
     mapped = re.findall(r"^\| \[(G3\.\d+\.\d+)\]", course, re.M)
     assert mapped == [s["id"] for ch in g3["chapters"] for s in ch["sections"]]
-    # These sections are extensions or second-pass material in the prerequisite books.
-    extensions = {
-        "A2.10.7", "A2.10.8", "A2.13.6", "A2.21.6", "A2.21.7",
-        "G2.5.6", "G2.8.6", "G2.9.6", "G2.9.7", "G2.10.6", "G2.11.7",
-        "G2.11.8", "G2.12.6", "G2.14.6", "G2.14.7", "G3.1.6",
-    }
-    assert extensions <= sections.keys()
+    # No main section builds on a section marked "(Optional)" (curriculum/OPTIONAL-LESSONS.md).
+    optional = {sid for sid, title in sections.items() if title.endswith("(Optional)")}
     seen = set()
     for file in sorted((CUR / "books/geometry-3").glob("G3.*.md")):
         rows = re.findall(r"^### (G3\.\d+\.\d+) (.+)\n\n\*\*Builds on\*\* (.+)\.$", file.read_text(), re.M)
@@ -48,7 +43,7 @@ def dependencies():
                 for k in range(int(number), last + 1):
                     need = f"{chapter}.{k}"
                     assert need in sections, (sid, need)
-                    assert need not in extensions, (sid, need)
+                    assert need not in optional, (sid, need)
                     if need.startswith("G3."):
                         assert need in seen, (sid, need)
             seen.add(sid)

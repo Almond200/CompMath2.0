@@ -68,14 +68,14 @@ The table names direct prior tools for every section. A range in the final colum
 | [G3.1.3](books/geometry-3/G3.01-auxiliary-constructions-and-strategic-angle-chasing.md) | Creating hidden circles | G3.1.1, G2.2.2–5, G2.4.4 |
 | [G3.1.4](books/geometry-3/G3.01-auxiliary-constructions-and-strategic-angle-chasing.md) | Auxiliary equilateral and isosceles triangles | G2.12.2, G2.5.1, G2.7.5 |
 | [G3.1.5](books/geometry-3/G3.01-auxiliary-constructions-and-strategic-angle-chasing.md) | Choosing a solution route | G3.1.1–4, G2.6.2, G2.7.4–5, G2.13.3–4, A2.16.4–5, A2.17.5 |
-| [G3.1.6](books/geometry-3/G3.01-auxiliary-constructions-and-strategic-angle-chasing.md) | Configuration repair and geometric inequalities | G3.1.1, G3.1.4, G2.5.2, G2.13.2–3 |
+| [G3.1.6](books/geometry-3/G3.01-auxiliary-constructions-and-strategic-angle-chasing.md) | Configuration repair and geometric inequalities (Optional) | G3.1.1, G3.1.4, G2.5.2, G2.13.2–3 |
 | [G3.2.1](books/geometry-3/G3.02-advanced-triangle-configurations-and-metric-relations.md) | Signed division and area coordinates | G2.8.2–5, G2.13.1, G2.13.4, G3.1.2 |
 | [G3.2.2](books/geometry-3/G3.02-advanced-triangle-configurations-and-metric-relations.md) | Triangle centers through weighted squared distances | G3.2.1, G2.7.7, G2.8.1–2, G2.13.5 |
 | [G3.2.3](books/geometry-3/G3.02-advanced-triangle-configurations-and-metric-relations.md) | Pedal area, reflections and the orthocenter | G3.1.1, G3.2.2, G2.5.4, G2.7.4, G2.8.1, G2.13.3–4 |
 | [G3.2.4](books/geometry-3/G3.02-advanced-triangle-configurations-and-metric-relations.md) | Apollonius circles and simultaneous constraints | G3.2.1, G2.6.7–8, G2.8.2 |
 | [G3.2.5](books/geometry-3/G3.02-advanced-triangle-configurations-and-metric-relations.md) | Inverse metric problems and attainable extrema | G3.2.2–4, G2.5.5, G2.13.3–5 |
-| [G3.2.6](books/geometry-3/G3.02-advanced-triangle-configurations-and-metric-relations.md) | Orthic lengths and perimeter from projections | G3.2.3, G2.7.4–5, G2.8.1, A2.17.1, A2.17.5 |
-| [G3.2.7](books/geometry-3/G3.02-advanced-triangle-configurations-and-metric-relations.md) | Cevian products and reconstruction | G3.2.1–6, G2.2.5, G2.8.7–8 |
+| [G3.2.6](books/geometry-3/G3.02-advanced-triangle-configurations-and-metric-relations.md) | Orthic lengths and perimeter from projections (Optional) | G3.2.3, G2.7.4–5, G2.8.1, A2.17.1, A2.17.5 |
+| [G3.2.7](books/geometry-3/G3.02-advanced-triangle-configurations-and-metric-relations.md) | Cevian products and reconstruction | G3.2.1–5, G2.2.5, G2.8.7–8 |
 | [G3.3.1](books/geometry-3/G3.03-advanced-circle-configurations-and-radical-axes.md) | From two powers to a line | G2.2.5, G2.6.4–7, G3.2.4 |
 | [G3.3.2](books/geometry-3/G3.03-advanced-circle-configurations-and-radical-axes.md) | Radical centers and exceptional configurations | G3.3.1, G2.6.1 |
 | [G3.3.3](books/geometry-3/G3.03-advanced-circle-configurations-and-radical-axes.md) | Tangencies as equal-power constraints | G3.3.1–2, G2.6.10 |

@@ -133,9 +133,7 @@ The factor $j!\,2^j$ is the internal exchange inside each pair and the order of 
 {{item:p-cmimc17}}`
     },
     "C3.2.4": {
-      body: String.raw`__Optional.__ This section is a second pass on Sections C3.2.1 and C3.2.3. Nothing later in this book depends on it.
-
-### Forbidden cells on a board
+      body: String.raw`### Forbidden cells on a board
 
 A permutation $\sigma$ of $\{1,\dots,n\}$ is a set of $n$ cells $(i,\sigma(i))$ of an $n\times n$ board with one in each row and column: $n$ rooks, no two attacking. A set $B$ of forbidden cells turns the question "how many permutations avoid $B$" into a question about placing rooks on $B$. The __rook number__ $r_k(B)$ is the number of ways to place $k$ rooks on cells of $B$ with no two in a row or a column, and $R_B(x)=\sum_kr_k(B)x^k$ is the __rook polynomial__.
 

@@ -160,7 +160,7 @@ A moving point can also be built from other moving points: a midpoint, a centroi
 {{item:p-chmmc16}}`
     },
     "G2.10.6": {
-      body: String.raw`__Optional.__ This section is a second pass. So far each parameter value gave one point. Now let each value give a whole line or segment: a __family__. As the family parameter changes, the members sweep out a region, and the region's boundary is usually a curve that is not itself one of the members. The two roles of a parameter, naming a point and naming a member of a family, must be kept apart.
+      body: String.raw`So far each parameter value gave one point. Now let each value give a whole line or segment: a __family__. As the family parameter changes, the members sweep out a region, and the region's boundary is usually a curve that is not itself one of the members. The two roles of a parameter, naming a point and naming a member of a family, must be kept apart.
 
 Consider the lines whose intercepts on the axes add to $1$: $\frac xa+\frac y{1-a}=1$ for $0<a<1$. Draw a few ({{ref:fig:envelope}}). They cover a region near the origin, and the edge of that region is a curve that each line touches.
 

@@ -1,5 +1,14 @@
 # Changelog
 
+**Optional lessons are marked one way, and every reference is a link (Claude, 2026-12-23; owner's requests).**
+- *Titles.* 31 lessons end in "(Optional)". "Extension" and "second pass" are gone from titles, openings, introductions and How to Use This Book. Five Algebra II titles say "formulas", not "formulae".
+- *The note.* The app prints one note at the top of each optional lesson: it can be skipped, nothing builds on it, and the Review and Challenge Problems do not use it. C2.10.4 names the one optional section that uses it, C3.10.2.
+- *The promise is true.* 13 problems moved from Review and Challenge sets into the optional lesson they need; seven solutions elsewhere no longer lean on one. A2.21.7 (3×3 determinants), on the plan's list, stays a main lesson because G3.6.6, G3.7.2 and G3.11.2 use it. It now defines the determinant itself instead of borrowing it from G2.14.6.
+- *Links.* "Section C3.10.2", "Chapter A2.10", "(G2.13.1–5)" and "Section 3" link to their pages from every page, across books.
+- *The shelf.* On a phone or tablet the Learn page shows two rows of books and a button, "Show 6 more textbooks" (owner's old rule, lost when the new books went in). A wide page fits all twelve in two rows and has no button.
+- *Two repairs in the Number Theory II Review.* A link whose text holds a formula showed its raw markup, and three displays were too wide for a phone.
+- *Checks.* `check-chapters.cjs` and `build-summary.cjs` fail if a main lesson, Review Problem or Challenge Problem cites or needs an optional lesson. No answer key changed.
+
 **References to earlier theorems and lessons read as ordinary sentences, in all twelve books (Claude, 2026-12-23; owner's request).**
 - *Theorems.* Sentences bent around an invented name ("by the theorem on moving the terms") now say "by Theorem 4.6". Results with a real name are cited by it, with its article: "by the AM–GM inequality", "by Burnside's lemma". The title shows on hover instead of standing in the sentence, and a result is a link only at its first mention on a page.
 - *Lessons.* A lesson's code no longer serves as a noun. "By A2.17.5" is now "By the sum-to-product formulas (A2.17.5)"; elsewhere the text says "Section A2.17.5" or "Chapter A2.17". About 50 were reworded by hand and 520 by a script whose output was sampled.

@@ -206,7 +206,7 @@ The same idea works for equations that are not linear in $x$ and $y$ separately,
 {{item:p-aime97}}`
     },
     "N2.8.6": {
-      body: String.raw`__Second-pass extension.__ Nothing later depends on this section. It reuses the shift of Section N2.8.1 for unequal numerators and for counting questions.
+      body: String.raw`This section reuses the shift of Section N2.8.1 for unequal numerators and for counting questions.
 
 For $\frac ax+\frac by=c$ with positive integers $a,b,c$, multiply by $xy$ and then by $c$:
 $$\begin{aligned}&cxy-bcx-acy=0\\&\quad\iff(cx-a)(cy-b)=ab.\end{aligned}$$

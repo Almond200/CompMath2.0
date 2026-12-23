@@ -160,9 +160,7 @@ The same bookkeeping can be done with a table indexed by the state and both coun
 {{item:p-budget}}`
     },
     "C3.5.6": {
-      body: String.raw`__Optional.__ This section is a second pass; nothing later in the book depends on it.
-
-### Carries as states
+      body: String.raw`### Carries as states
 
 Adding or doubling numbers digit by digit, from the units digit up, needs one piece of memory: the carry. The column rule is local: in base $10$, doubling a digit $d$ with incoming carry $c\in\{0,1\}$ writes $(2d+c)\bmod10$ and carries $1$ exactly when $d\ge5$.
 

@@ -1,6 +1,12 @@
-# Optional lessons: plan
+# Optional lessons
 
-Planning draft, 2026-12-23. Nothing in the books or the app has changed.
+**Applied 2026-12-23.** The plan below is kept as it was approved. What came out differently when every Review and Challenge Problem was read:
+
+- **31 lessons, not 32: A2.21.7 stays main.** G3.6.6, G3.7.2 and G3.11.2 use its 3×3 determinants without having named it. It no longer uses A2.21.6 or G2.14.6, so those two carry the ordinary note, and only C2.10.4 names a section that uses it (C3.10.2; the field `usedBy` in the chapter file).
+- **Five more problems moved:** the period modulo 2700 (N3.2 Review, to N3.2.6), the conic with a focus at the pole (G2.11 Review) and the focal chord of a parabola (G2.11 Challenge), both to G2.11.5, the distance in spherical coordinates (G2.11 Review, to G2.11.7), and the trees with two given degrees (C3.8 Review, to C3.8.3).
+- **More solutions made independent:** G3.2 Review (2021 SMT Geometry 8), A3.5 Review (2017 BMT Discrete 6, now counted without Cayley's formula), and closing remarks in the Geometry III and Combinatorics & Probability III Reviews.
+- **Volume I has no optional lesson,** so its How to Use This Book says that every section is part of the course and what "(Optional)" means in the later volumes.
+- `check-chapters.cjs` and `build-summary.cjs` now enforce the rule.
 
 ## The idea
 

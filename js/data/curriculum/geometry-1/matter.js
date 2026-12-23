@@ -103,7 +103,9 @@ Read the chapters in order the first time. If you know some of the material alre
 - Chapter G1.5 (area) uses similar triangles and the Pythagorean theorem.
 - Chapter G1.7 (circles) uses the circumcircle and the incircle of Chapter G1.6.
 - Chapter G1.8 (coordinates) needs only Chapters G1.2 to G1.5, so it can be read before the two chapters on circles.
-- Chapter G1.9 (solids) uses all the earlier chapters except the last sections of Chapter G1.8.` },
+- Chapter G1.9 (solids) uses all the earlier chapters except the last sections of Chapter G1.8.
+
+Every section of this book is part of the course. In the later volumes, a section marked (Optional) can be skipped: nothing in the main sections, the Review Problems or the Challenge Problems depends on it.` },
 
     { slug: "prerequisites", title: "Prerequisites", body: String.raw`The book assumes no geometry. It does use arithmetic and some algebra, and a reader who has to stop at every equation will find it hard to follow the figures. Each chapter's Introduction lists what that chapter needs. This page collects the list.
 

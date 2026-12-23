@@ -108,7 +108,7 @@ The chapters are meant to be read in order, and each Introduction's "What you ne
 - Chapter N2.10 uses orders (N2.2), primitive roots (N2.3) and the carries of Section N2.5.3.
 - Chapter N2.11 uses the whole book.
 
-Two sections are extensions. Section N2.8.6, on unit fractions with other numerators, is used by nothing later and can be left for a second reading. Section N2.3.3, on primitive roots, is used later, but only its definition and the fact that every prime has a primitive root; a first reading can take those two statements and leave the proofs for later.` },
+A section marked (Optional) can be skipped. Nothing in the main sections, the Review Problems or the Challenge Problems depends on it.` },
 
     { slug: "prerequisites", title: "Prerequisites", body: String.raw`The book assumes Number Theory I and parts of Algebra I and Combinatorics I. Each chapter's Introduction lists exactly what that chapter uses; this page collects the list, with the self-check after it to help you decide where to start.
 

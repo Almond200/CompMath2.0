@@ -29,7 +29,7 @@ Geometry II gave you mass points, Ceva, Stewart, the nine-point circle and the s
 
 - Mass points, Ceva and Menelaus, Stewart and the cevian ratio sum (G2.8.2–5).
 - Inscribed angles and power of a point (G2.2.1–5), the extended sine law and the cosine law (G2.7.3–5), area and radius relations (G2.7.7).
-- Triangle centers (G2.8.1), distances to the sides and the symmedian (G2.8.7–8). The second pass in Section G2.8.6 meets the Euler line, the nine-point circle and the excircles; it helps, but this chapter rebuilds what it uses.
+- Triangle centers (G2.8.1), distances to the sides and the symmedian (G2.8.7–8). Section G2.8.6 met the Euler line, the nine-point circle and the excircles; this chapter rebuilds what it uses.
 - Vectors, dot products, projections and area by determinants (G2.13.1–5).
 - Directed angles and chords (G3.1.1), a ratio carried by a parallel (G3.1.2) and a circle found from two right angles (G3.1.3).
 - The double-angle formulas (A2.17.1, A2.17.5).`
@@ -149,7 +149,7 @@ Now use signs. The excenter $J$ lies inside angle $A$, so it is on the same side
 
 $$K=\tfrac12 r_a(b+c-a)=(s-a)\,r_a.$$
 
-This is the exradius formula (recalled in G2.8.6 for readers of that second pass), and it shows that $J$ has weights proportional to $(-a,b,c)$. Normalizing divides by $b+c-a=2(s-a)$. Put these weights into {{ref:leibniz}}. The numerator becomes $abc(a-b-c)$, so
+This is the exradius formula (G2.8.6), and it shows that $J$ has weights proportional to $(-a,b,c)$. Normalizing divides by $b+c-a=2(s-a)$. Put these weights into {{ref:leibniz}}. The numerator becomes $abc(a-b-c)$, so
 
 $$R^2-OJ^2=\frac{-abc}{2(s-a)}=-2Rr_a.$$
 
@@ -174,7 +174,7 @@ We first look at one special pedal triangle, the one belonging to the orthocente
 
 ### Feet as midpoints
 
-There is a circle through the three altitude feet, the nine-point circle; if you read the second pass of Section G2.8.6 you have met it. We build it here from the reflections. A midpoint is easier to put on a circle than a foot, because a midpoint suggests a dilation of factor $1/2$. Can we make each foot a midpoint?
+There is a circle through the three altitude feet, the nine-point circle of Section G2.8.6. We build it here from the reflections. A midpoint is easier to put on a circle than a foot, because a midpoint suggests a dilation of factor $1/2$. Can we make each foot a midpoint?
 
 {{fig:nine}}
 
@@ -935,7 +935,7 @@ What if the segment ended at $x=5$? The crossing would be out of reach. For any 
       kind: "practice",
       answer: "68",
       slug: "2021-smt-geometry-8",
-      solution: String.raw`The cosine law gives $\cos A=(25+64-49)/80=1/2$, so $A=60^\circ$, and the other two cosines are positive, so the triangle is acute. The feet $E,F$ lie on the circle with center $M$ and radius $7/2$ ({{ref:fig:mef}}). Also $EF=BC\cos A=7/2$. So triangle $MEF$ is equilateral with side $7/2$, and its area is $\tfrac{\sqrt3}4\cdot\tfrac{49}4=\tfrac{49\sqrt3}{16}$. The answer is $49+3+16=68$.
+      solution: String.raw`The cosine law gives $\cos A=(25+64-49)/80=1/2$, so $A=60^\circ$, and the other two cosines are positive, so the triangle is acute. The feet $E,F$ lie on the circle with center $M$ and radius $7/2$ ({{ref:fig:mef}}). In the right triangles $ABE$ and $ACF$, $AE=AB\cos A$ and $AF=AC\cos A$, so triangle $AEF$ is similar to $ABC$ with ratio $\cos A=1/2$, and $EF=7/2$. So triangle $MEF$ is equilateral with side $7/2$, and its area is $\tfrac{\sqrt3}4\cdot\tfrac{49}4=\tfrac{49\sqrt3}{16}$. The answer is $49+3+16=68$.
 
 {{fig:mef}}`
     },

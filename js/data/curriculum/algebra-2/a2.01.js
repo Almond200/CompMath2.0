@@ -252,9 +252,7 @@ Sometimes a problem does not give the domain at all, only conditions the functio
 {{item:p-range}}`
     },
     "A2.1.7": {
-      body: String.raw`__Optional.__ Nothing later depends on this section.
-
-The definition of a set asked only for a precise condition. It seems that any precise condition should define a set. In 1901 Bertrand Russell showed that this cannot be right.
+      body: String.raw`The definition of a set asked only for a precise condition. It seems that any precise condition should define a set. In 1901 Bertrand Russell showed that this cannot be right.
 
 Some sets are elements of themselves (the set of all sets with more than one element has more than one element), and most are not. Let $R$ be the set of all sets that are not elements of themselves. Is $R$ an element of itself?
 

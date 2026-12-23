@@ -100,7 +100,7 @@ The chapters are meant to be read in order, and each Introduction's "What you ne
 - Chapter N3.6 comes before Chapter N3.7, and its least representatives return in Chapter N3.9.
 - Chapter N3.9 ends with a laboratory that assumes the whole volume.
 
-Three sections are extensions: Section N3.2.6 (the Carmichael exponent), Section N3.3.6 (lifting solutions of $x^j\equiv c$) and Section N3.4.4 (Möbius inversion). A first reading can leave them for later. Chapter N3.5 needs only the statement that a root whose derivative is a unit lifts in exactly one way, and Chapter N3.8 uses Möbius inversion only to count primitive words.` },
+A section marked (Optional) can be skipped. Nothing in the main sections, the Review Problems or the Challenge Problems depends on it.` },
 
     { slug: "prerequisites", title: "Prerequisites", body: String.raw`The book assumes Number Theory II, two facts from Number Theory I, and parts of Algebra II and Combinatorics II. Each chapter's Introduction lists the main results that chapter uses; this page collects them, with the self-check after it to help you decide where to start.
 

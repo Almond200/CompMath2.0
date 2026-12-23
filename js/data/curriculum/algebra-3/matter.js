@@ -105,7 +105,7 @@ The chapters are meant to be read in order, and each Introduction's "What you ne
 - Chapter A3.7 introduces the filter modulo $3$, and Chapter A3.9 extends it to every modulus.
 - Chapter A3.10 assumes the whole volume.
 
-One section is optional: Section A3.3.7, on the location of roots. A first reading can leave it for later.` },
+A section marked (Optional) can be skipped. Nothing in the main sections, the Review Problems or the Challenge Problems depends on it.` },
 
     { slug: "prerequisites", title: "Prerequisites", body: String.raw`The book assumes Algebra II and a few facts from Combinatorics II and the number theory course. Each chapter's Introduction lists the main results that chapter uses; this page collects them, with the self-check after it to help you decide where to start.
 

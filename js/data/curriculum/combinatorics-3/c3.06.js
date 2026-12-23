@@ -9,7 +9,7 @@ window.MATH_CURRICULUM["combinatorics-3/C3.6"] = {
 
 {{item:c-open}}
 
-Grouping exponents by their class needs only multiplication and addition, so it survives in any arithmetic; averaging over roots of unity divides by the number of classes. Section 1 changes the variables of a two-marker series, Section 2 inverts series and extracts coefficients from rational functions, Section 3 transforms partition products, and Section 4 filters coefficients by exponent class, over the integers and modulo a prime. Section 5 (optional) solves the Catalan equation.
+Grouping exponents by their class needs only multiplication and addition, so it survives in any arithmetic; averaging over roots of unity divides by the number of classes. Section 1 changes the variables of a two-marker series, Section 2 inverts series and extracts coefficients from rational functions, Section 3 (optional) transforms partition products, and Section 4 filters coefficients by exponent class, over the integers and modulo a prime. Section 5 (optional) solves the Catalan equation.
 
 ### What you need
 
@@ -221,9 +221,7 @@ The two markers of Section 1 and the filter work together: a derivative weights 
 {{item:p-aime07}}`
     },
     "C3.6.5": {
-      body: String.raw`__Optional.__ This section is a second pass; nothing later in the book depends on it.
-
-### The Catalan series
+      body: String.raw`### The Catalan series
 
 A Dyck path of semilength $n$ has $n$ up steps and $n$ down steps and never goes below its starting level. A nonempty Dyck path splits uniquely at its first return to the starting level: an up step, a Dyck path, a down step, then a Dyck path. With $C(x)=\sum c_nx^n$ counting Dyck paths by semilength, this unique split says
 $$C(x)=1+xC(x)^2.$$

@@ -714,7 +714,13 @@ So $\lvert b\rvert$ ranges from $1$ to $\sqrt3$, and the difference is $\sqrt3-1
 
 __No other cycles.__ Every $s$ reaches $1$, so the only cycle of $f$ is the fixed point $1$. Conversely, if $f(1)=1$ and every element eventually reaches $1$, the path from $s$ to $1$ passes through distinct elements other than $1$, so it has at most $5$ steps and $f^5(s)=1$.
 
-__Count.__ Such an $f$ is a tree on the six elements with every edge pointing toward $1$. By Cayley's formula, proved in Chapter C3.8, there are $6^{6-2}=\boxed{1296}$ trees on six labeled vertices, and each gives exactly one such $f$.`
+__Count.__ Such an $f$ is a tree on the six elements with every edge pointing toward $1$. Count the trees layer by layer. Let $N(n,k)$ be the number of ways to hang $n$ remaining elements below a last layer of $k$ elements. If $j$ of them go directly under that layer, there are $\binom nj$ choices for which and $k^j$ for where, and the other $n-j$ hang below the new layer. So $N(0,k)=1$ and
+$$N(n,k)=\sum_{j=1}^n\binom nj k^jN(n-j,j).$$
+This gives
+$$\begin{gathered}N(1,k)=k,\qquad N(2,k)=k^2+2k,\\N(3,k)=k^3+6k^2+9k,\\N(4,1)=1+4\cdot3+6\cdot8+4\cdot16=125.\end{gathered}$$
+We start with the layer $\{1\}$ and five elements:
+$$\begin{aligned}N(5,1)&=1+5\cdot4+10\cdot15+10\cdot50+5\cdot125\\&=\boxed{1296}.\end{aligned}$$
+This is $6^4$, a case of Cayley's formula for labeled trees (Chapter C3.8).`
     },
     "h-amc24": {
       kind: "practice",

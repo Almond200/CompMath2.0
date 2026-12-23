@@ -210,9 +210,7 @@ The middle point of a triple can also serve as its record: a point $M$ is the mi
 {{fig:grid5}}`
     },
     "C3.1.6": {
-      body: String.raw`__Optional.__ This section is a second pass on Sections C3.1.1 and C3.1.2. Nothing later in this book depends on it.
-
-### Rows of a band
+      body: String.raw`### Rows of a band
 
 In a grid whose rows and blocks must each contain every symbol once, the count of completions is not a product of the possibilities in each cell: a choice in one row changes what the next can hold. Two tools from the earlier sections make such grids manageable. First, renaming the symbols maps fillings to fillings, so every filled first row has the same number of completions (part 2 of {{ref:record}}), and the count is the number of first rows times the completions of one. Second, the completions are counted in two layers: first which set of symbols each row receives in each block, then the order inside each block, which is free.
 

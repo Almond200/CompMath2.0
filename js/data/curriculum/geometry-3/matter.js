@@ -99,7 +99,7 @@ The chapters are meant to be read in order, and each Introduction's "What you ne
 - Chapter G3.9 (inversion) needs no complex numbers; its few complex computations can be skipped.
 - Chapter G3.12 assumes the whole volume.
 
-Section G3.1.6 is marked optional: it is a second pass on the three-distance minimum, and no later chapter depends on it. In G3.3.5 the subsection on Descartes' relation is optional as well; Chapter G3.9 proves the relation again by inversion. A first reading can leave both for later.` },
+A section marked (Optional) can be skipped. Nothing in the main sections, the Review Problems or the Challenge Problems depends on it. In Section G3.3.5 the subsection on Descartes' relation can be skipped in the same way; Chapter G3.9 proves the relation again by inversion.` },
 
     { slug: "prerequisites", title: "Prerequisites", body: String.raw`The book assumes Geometry II and parts of Algebra II. Each chapter's Introduction lists exactly what that chapter uses; this page collects the list, with the self-check below to help you decide where to start.
 
@@ -120,7 +120,7 @@ Section G3.1.6 is marked optional: it is a second pass on the three-distance min
 - The AM–GM inequality (A2.11) and the relations between the roots and coefficients of a polynomial (A2.13.1).
 - The sum, difference, double-angle and product-to-sum identities (A2.16.4, A2.16.5, A2.17.1, A2.17.2, A2.17.5).
 - Complex numbers: conjugates, polar form and roots of unity (A2.20.1 to A2.20.5). Chapter G3.8 is the first to use them.
-- Matrices and determinants, including $3\times3$ determinants and rotation matrices (A2.21.1 to A2.21.4). Chapters G3.7 and G3.11 use them most.
+- Matrices and determinants, including $3\times3$ determinants and rotation matrices (A2.21.1 to A2.21.4 and A2.21.7). Chapters G3.7 and G3.11 use them most.
 
 ### Self-check
 

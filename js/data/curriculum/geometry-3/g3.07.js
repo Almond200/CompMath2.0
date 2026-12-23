@@ -25,7 +25,7 @@ Geometry II used vectors to describe lines and ratios (G2.13), took the determin
 - Area coordinates, their reconstruction formula, and the circumcenter distance formula (G3.2.1–2).
 - Products of ratios on cevians, and isogonal cevians with the symmedian (G3.2.7, G2.8.3, G2.8.8).
 - Closed polygons with prescribed edge directions (G3.5.6).
-- Mass points and Routh's theorem (G2.8.2, G2.8.5), and determinants of three by three matrices (A2.21.2–3).
+- Mass points and Routh's theorem (G2.8.2, G2.8.5), and determinants of $3\times3$ matrices (A2.21.7).
 - Stretching one axis (G3.6.1).`
   },
   sections: {

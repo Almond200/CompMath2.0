@@ -12,13 +12,13 @@ and Section A2.10.4 moved the pair of terms $(a_n,a_{n-1})$ of a recurrence $a_{
 
 {{item:open-first}}
 
-The rule applied twice is again a rule of the same kind, and its four coefficients come from the four we started with. This chapter records such a rule by its four coefficients, arranged in a square called a matrix, and finds the coefficients of a combined rule by multiplying matrices. Section A2.21.1 defines matrices and their product. Section A2.21.2 shows that one number, the determinant, measures how a rule changes areas. Section A2.21.3 undoes a rule and solves systems of two equations. Section A2.21.4 writes rotations and reflections as matrices and composes them. Section A2.21.5 takes powers, for recurrences and for counting walks in a graph. In the extension, Sections A2.21.6 and A2.21.7 solve larger systems by elimination and compute $3\times3$ determinants.
+The rule applied twice is again a rule of the same kind, and its four coefficients come from the four we started with. This chapter records such a rule by its four coefficients, arranged in a square called a matrix, and finds the coefficients of a combined rule by multiplying matrices. Section A2.21.1 defines matrices and their product. Section A2.21.2 shows that one number, the determinant, measures how a rule changes areas. Section A2.21.3 undoes a rule and solves systems of two equations. Section A2.21.4 writes rotations and reflections as matrices and composes them. Section A2.21.5 takes powers, for recurrences and for counting walks in a graph. Section A2.21.6 (optional) solves larger systems by elimination, and Section A2.21.7 computes $3\times3$ determinants.
 
 ### What you need
 
 - Functions, composite functions and inverse functions (A2.1.5–A2.1.6, A2.8).
 - Linear systems in two and three unknowns (A1.2.3, A1.2.6).
-- Vectors and the determinant of two vectors as a signed area (G2.13.1, G2.13.4); in Section A2.21.7, the cross product and the volume of a parallelepiped (G2.14.2, G2.14.6).
+- Vectors and the determinant of two vectors as a signed area (G2.13.1, G2.13.4); in Section A2.21.7, the cross product and the volume of a parallelepiped (G2.14.2).
 - The addition formulas and the rotation formula (A2.16.4–A2.16.5), and the double-angle formulas (A2.17.1).
 - Second-order linear recurrences (A2.10.4), and multiplication of complex numbers in polar form (A2.20.2).`
   },
@@ -327,9 +327,7 @@ Finding such directions in general belongs to a later course; no problem in this
 {{item:p-pow2}}`
     },
     "A2.21.6": {
-      body: String.raw`__Optional.__ A second-pass section: nothing later in this volume depends on it.
-
-Section A1.2.6 solved three equations in three unknowns by elimination. Here the same steps are written as operations on a table of numbers, so that we can say in advance how many solutions there are. The __augmented matrix__ of a system lists the coefficients of each equation in a row, with the constant after a bar:
+      body: String.raw`Section A1.2.6 solved three equations in three unknowns by elimination. Here the same steps are written as operations on a table of numbers, so that we can say in advance how many solutions there are. The __augmented matrix__ of a system lists the coefficients of each equation in a row, with the constant after a bar:
 $$\begin{gathered}x+y+z=1,\quad x+2y+3z=2\\ \leftrightarrow\ \left(\begin{array}{ccc|c}1&1&1&1\\1&2&3&2\end{array}\right).\end{gathered}$$
 Three __row operations__ change a system into one with the same solutions, because each can be undone by another of the same kind: swap two rows; multiply a row by a nonzero number; add a multiple of one row to another.
 
@@ -361,12 +359,12 @@ Cramer's rule extends to three unknowns, with $3\times3$ determinants in place o
 
 {{item:p-infa}}
 
-{{item:p-amc00}}`
+{{item:p-amc00}}
+
+{{item:ch-amc22}}`
     },
     "A2.21.7": {
-      body: String.raw`__Optional.__ A second-pass section: nothing later in this volume depends on it.
-
-Section G2.14.6 defined the determinant of a $3\times3$ matrix $M$ with columns $\mathbf a$, $\mathbf b$, $\mathbf c$ as the triple product $\mathbf a\cdot(\mathbf b\times\mathbf c)$: the factor by which $M$ multiplies volumes, with a sign for orientation. Writing out the cross product (G2.14.2) gives the formula in the entries. With $M=\begin{pmatrix}a_1&b_1&c_1\\a_2&b_2&c_2\\a_3&b_3&c_3\end{pmatrix}$,
+      body: String.raw`The __determinant__ of a $3\times3$ matrix $M$ with columns $\mathbf a$, $\mathbf b$, $\mathbf c$ is the triple product $\mathbf a\cdot(\mathbf b\times\mathbf c)$. Its absolute value is the volume of the parallelepiped on the three columns (G2.14.2), which is the image of the unit cube. So $\det M$ is the factor by which $M$ multiplies volumes, with a sign for orientation. Writing out the cross product gives the formula in the entries. With $M=\begin{pmatrix}a_1&b_1&c_1\\a_2&b_2&c_2\\a_3&b_3&c_3\end{pmatrix}$,
 $$\begin{aligned}\det M&=a_1\begin{vmatrix}b_2&c_2\\b_3&c_3\end{vmatrix}-a_2\begin{vmatrix}b_1&c_1\\b_3&c_3\end{vmatrix}+a_3\begin{vmatrix}b_1&c_1\\b_2&c_2\end{vmatrix}\\&=a_1b_2c_3+a_2b_3c_1+a_3b_1c_2\\&\quad-a_1b_3c_2-a_2b_1c_3-a_3b_2c_1.\end{aligned}$$
 This is the __expansion__ down the first column. Each entry is multiplied by the $2\times2$ determinant left when its row and column are deleted, its __minor__, with the signs $+,-,+$. Each of the six products takes one entry from each row and one from each column.
 
@@ -409,7 +407,7 @@ Substituting into a quadratic expression $ax^2+bxy+cy^2$ gives another quadratic
   close: {
     body: String.raw`### What this chapter established
 
-A linear rule of the plane is a matrix, and its columns are the images of $\mathbf e_1$ and $\mathbf e_2$. Applying one rule after another multiplies the matrices, from right to left. The determinant is the factor by which areas change; it decides whether the rule can be undone and whether a system has exactly one solution. Rotations and reflections are the matrices that keep lengths, with determinants $1$ and $-1$. Powers of a matrix step a recurrence forward and count walks in a graph, and $A^2=tA-\Delta I$ turns those powers back into a recurrence. In the extensions, elimination classifies every linear system, and $3\times3$ determinants follow the same rules as $2\times2$ ones.
+A linear rule of the plane is a matrix, and its columns are the images of $\mathbf e_1$ and $\mathbf e_2$. Applying one rule after another multiplies the matrices, from right to left. The determinant is the factor by which areas change; it decides whether the rule can be undone and whether a system has exactly one solution. Rotations and reflections are the matrices that keep lengths, with determinants $1$ and $-1$. Powers of a matrix step a recurrence forward and count walks in a graph, and $A^2=tA-\Delta I$ turns those powers back into a recurrence. Elimination classifies every linear system, and $3\times3$ determinants follow the same rules as $2\times2$ ones.
 
 ### Signals to look for
 
@@ -768,7 +766,7 @@ since $\cos^2\theta=\frac12$ when $\cos2\theta=0$.`
       kind: "practice",
       problem: String.raw`The system $x+ky+z=0$, $kx+y+z=0$, $x+y+kz=0$ has a solution other than $x=y=z=0$. Find the sum of all possible values of $k$.`,
       answer: "-1",
-      solution: String.raw`The constants are all $0$, so a nonzero solution exists exactly when the solution is not unique, that is when the determinant is $0$ (A2.21.6 and A2.21.7). Expanding along the first row,
+      solution: String.raw`The constants are all $0$, so a nonzero solution exists exactly when the solution is not unique, that is, when the determinant is $0$. Expanding along the first row,
 $$\begin{aligned}\det&=1\cdot(k-1)-k(k^2-1)+1\cdot(k-1)\\&=(k-1)(2-k^2-k)=-(k-1)^2(k+2).\end{aligned}$$
 So $k=1$ or $k=-2$, and their sum is $-1$. For $k=1$ all three equations are $x+y+z=0$; for $k=-2$, $(1,1,1)$ is a solution.`
     },
@@ -904,5 +902,5 @@ Taking determinants, $a_n^2-2b_n^2=\det(M^n)=(\det M)^n=(-1)^n$ by {{ref:thm-det
     }
   },
   review: { title: "Review Problems", items: ["r-amc19", "r-amc08b", "r-ahsme50", "r-amc14", "r-aime07", "r-detinv", "r-rot", "r-k4", "r-fib2", "r-vdm", "r-ellipse", "r-hmmt18", "rp-invol", "rp-center"] },
-  challenge: { title: "Challenge Problems", items: ["ch-pumac20", "ch-amc22", "ch-aime20", "ch-aime11", "ch-pell"] }
+  challenge: { title: "Challenge Problems", items: ["ch-pumac20", "ch-aime20", "ch-aime11", "ch-pell"] }
 };

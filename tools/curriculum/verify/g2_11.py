@@ -252,6 +252,9 @@ assert symm == {"A": False, "B": True, "C": False, "D": False}; V["r-sym"] = "B"
 nm = common_points(math.sin, lambda t: math.cos(2 * t)); V["r-meet"] = sp.Integer(len(nm)); assert len(nm) == 4
 tri = [P(2, math.pi / 12), P(4, 5 * math.pi / 12), P(2, 3 * math.pi / 4)]; assert close(shoelace(tri), 3 * math.sqrt(3)); V["r-tri"] = 3 * S(3)
 assert close(15 / (3 - 2) + 15 / (3 + 2), 18); V["r-conic"] = sp.Integer(18)
+# the focal chord of r = 6/(2 - cos theta) with one piece 4 (from the book Review)
+tf = sp.symbols("tf", real=True); th1 = sp.solve(sp.Eq(6 / (2 - sp.cos(tf)), 4), tf)[0]
+V["p-chord"] = sp.nsimplify(4 + 6 / (2 - sp.cos(th1 + sp.pi))); assert V["p-chord"] == sp.Rational(32, 5)
 assert close(math.dist(sph(4, 0, math.pi / 3), sph(4, math.pi, math.pi / 3)), 4 * math.sqrt(3)); V["r-sph"] = 4 * S(3)
 # 2017 Columbus 40: the circle r = 2 cos theta - 2 sin theta passes through the pole: minimum of x^2 + y^2 is 0 (C)
 assert min(x * x + y * y for x, y in polar_points(lambda t: 2 * math.cos(t) - 2 * math.sin(t), 100000)) < 1e-9

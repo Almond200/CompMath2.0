@@ -7711,6 +7711,7 @@
     wireMockPractice($content);
     wireCardPractice($content, route.practiceMode === "card" ? route.practiceId : null);
     wireContestFinder($content);
+    wireShelfMore($content);
     wirePracticeHistory($content);
     const unrel = $content.querySelector("#ct-unwritten");
     if (unrel) unrel.addEventListener("click", () => {
@@ -7744,8 +7745,31 @@
         <h3>Textbooks</h3>
         <p class="learn-note">Four subjects, each in three volumes: Volume I starts from the basics, Volume II goes deeper into each topic, and Volume III takes on the hardest problems. Open a book to see its chapters and sections.</p>
         ${Textbooks.shelfHtml()}
+        <button type="button" class="show-more-btn bk-more" id="bk-more" hidden></button>
       </section>`;
   }
+  // Past two rows of books the rest fold behind a button (owner, 2026-10-31 and 2026-12-23). The rows are
+  // counted from where the tiles sit, so the cut follows the screen: a wide page shows all twelve.
+  let showAllBooks = false, shelfFit = null;
+  function wireShelfMore(root) {
+    const grid = root.querySelector("#learn-books .bk-shelf-m"), btn = root.querySelector("#bk-more");
+    shelfFit = null;
+    if (!grid || !btn) return;
+    const tiles = [...grid.children];
+    shelfFit = () => {
+      if (!grid.isConnected) { shelfFit = null; return; }
+      tiles.forEach(t => { t.hidden = false; });
+      const tops = [...new Set(tiles.map(t => t.offsetTop))].sort((a, b) => a - b);
+      const extra = tops.length > 2 ? tiles.filter(t => t.offsetTop > tops[1]) : [];
+      btn.hidden = !extra.length;
+      extra.forEach(t => { t.hidden = !showAllBooks; });
+      btn.setAttribute("aria-expanded", String(showAllBooks));
+      btn.textContent = showAllBooks ? "Show fewer" : `Show ${extra.length} more textbooks`;
+    };
+    btn.addEventListener("click", () => { showAllBooks = !showAllBooks; shelfFit(); });
+    shelfFit();
+  }
+  window.addEventListener("resize", () => { if (shelfFit) shelfFit(); });
   function renderTextbook(route) {
     shownIds = [];
     if (!route.unit) noteRecent("b:" + route.book.id);

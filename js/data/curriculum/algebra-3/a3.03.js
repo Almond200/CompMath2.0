@@ -17,7 +17,7 @@ There are two promising starts. One is to combine the fractions and look for sym
 
 Throughout the chapter we shall have to decide what a polynomial records. A list of roots remembers repetitions. A list of distinct values forgets them. Even a complete list of values at a few inputs may leave some coefficients free. We shall use each of these distinctions to decide how much calculation a question needs.
 
-The chapter starts from what Algebra II proved about polynomials: Vieta's formulas and power sums (A2.13.1), transformed roots (A2.13.2), interpolation (A2.13.3), division with remainder (A2.14.2) and complex roots (A2.20.1). Section A3.3.1 turns sums over roots into coefficients, and Section A3.3.2 detects repeated roots without derivatives. Sections A3.3.3 and A3.3.4 rebuild a polynomial from values and from remainders, and Section A3.3.5 solves identities between polynomials. Section A3.3.6 handles transformations that are not one-to-one, where a symmetric computation must be followed by a count of collisions. Section A3.3.7, a second pass, locates real roots that cannot be found.
+The chapter starts from what Algebra II proved about polynomials: Vieta's formulas and power sums (A2.13.1), transformed roots (A2.13.2), interpolation (A2.13.3), division with remainder (A2.14.2) and complex roots (A2.20.1). Section A3.3.1 turns sums over roots into coefficients, and Section A3.3.2 detects repeated roots without derivatives. Sections A3.3.3 and A3.3.4 rebuild a polynomial from values and from remainders, and Section A3.3.5 solves identities between polynomials. Section A3.3.6 handles transformations that are not one-to-one, where a symmetric computation must be followed by a count of collisions. Section A3.3.7 (optional) locates real roots that cannot be found.
 
 ### What you need
 
@@ -306,9 +306,7 @@ The contest question below permits complex square roots. The argument using an o
 {{item:p-hmmt08}}
 
 {{item:p-aime05}}` },
-    "A3.3.7": { body: String.raw`__Optional.__ This section is a second pass on Sections A3.3.2 and A3.3.6. Nothing later in this book depends on it.
-
-A polynomial is continuous because sums and products preserve continuity. We use the intermediate value property here. On a closed interval a continuous real function takes every value between its endpoint values. Locating real roots without finding them uses three facts about polynomials with real coefficients.
+    "A3.3.7": { body: String.raw`A polynomial is continuous because sums and products preserve continuity. We use the intermediate value property here. On a closed interval a continuous real function takes every value between its endpoint values. Locating real roots without finding them uses three facts about polynomials with real coefficients.
 
 - __Sign changes.__ If $P(a)$ and $P(b)$ have opposite signs, $P$ has a root between $a$ and $b$ (a polynomial's graph is unbroken). It may have three, or five.
 - __Degree.__ A polynomial of degree $n$ has at most $n$ real roots, and odd degree forces at least one.

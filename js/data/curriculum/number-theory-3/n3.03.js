@@ -9,7 +9,7 @@ What decides the gain is not the zeros but the digits in front of them. Write $x
 
 {{item:c-open}}
 
-This chapter is about the exact power of a prime that divides a number: its __valuation__. Number Theory II proved the rules for $v_p$ of a product and of a sum with distinct valuations, Legendre's formula for $v_p(n!)$, Kummer's theorem on carries, Lucas's theorem and the lifting lemma for $v_p\left(a^n-b^n\right)$ (N2.5). Here we go one step further each time. Section 1 handles sums whose smallest valuations tie, including fractions such as $1+\frac12+\dots+\frac1n$. Section 2 finds the unit left in $n!$ after the primes $p$ are removed, which gives the last nonzero digit, and counts the entries of a row of Pascal's triangle by their valuation. Section 3 turns the lifting lemma into the exact order of a unit modulo $p^k$. Section 4 finds the common factors of $a^m+1$ and $a^n+1$. Section 5 optimizes over factorials and binomial coefficients, and Section 6, an extension, lifts solutions of $x^j\equiv c$ from $p^k$ to $p^{k+1}$ and counts them. Nothing else in this chapter before the Challenge Problems depends on Section 6, and of those only {{ref:h-aime25}} uses it; Section N3.5.3 builds on its lifting rule.
+This chapter is about the exact power of a prime that divides a number: its __valuation__. Number Theory II proved the rules for $v_p$ of a product and of a sum with distinct valuations, Legendre's formula for $v_p(n!)$, Kummer's theorem on carries, Lucas's theorem and the lifting lemma for $v_p\left(a^n-b^n\right)$ (N2.5). Here we go one step further each time. Section 1 handles sums whose smallest valuations tie, including fractions such as $1+\frac12+\dots+\frac1n$. Section 2 finds the unit left in $n!$ after the primes $p$ are removed, which gives the last nonzero digit, and counts the entries of a row of Pascal's triangle by their valuation. Section 3 turns the lifting lemma into the exact order of a unit modulo $p^k$. Section 4 finds the common factors of $a^m+1$ and $a^n+1$. Section 5 optimizes over factorials and binomial coefficients, and Section 6 lifts solutions of $x^j\equiv c$ from $p^k$ to $p^{k+1}$ and counts them.
 
 ### What you need
 
@@ -287,7 +287,7 @@ The values of $k$ that reach the maximum are counted column by column, as in {{r
     "N3.3.6": {
       body: String.raw`### One more digit
 
-__Extension.__ The rest of this chapter does not use this section, apart from {{ref:h-aime25}}. Section N3.5.3 builds on its lifting rule to count square roots modulo $p^k$.
+Section N3.5.3 builds on this section's lifting rule to count square roots modulo $p^k$.
 
 Suppose $x$ solves $x^j\equiv c\pmod{p^k}$. Which of the $p$ numbers $x+tp^k$, $0\le t<p$, solve it modulo $p^{k+1}$?
 

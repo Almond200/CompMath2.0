@@ -108,7 +108,7 @@ The chapters are meant to be read in order, and each Introduction's "What you ne
 - Chapter C3.9 comes before Chapter C3.10.
 - Chapter C3.11 uses the whole book.
 
-Six sections are marked optional, because they are a second pass on an earlier section: Sections C3.1.6, C3.2.4, C3.5.6, C3.6.5, C3.10.7 and C3.10.8. Nothing outside them depends on them, and they can be left for a second reading.` },
+A section marked (Optional) can be skipped. Nothing in the main sections, the Review Problems or the Challenge Problems depends on it.` },
 
     { slug: "prerequisites", title: "Prerequisites", body: String.raw`The book assumes Combinatorics II and parts of Algebra II and Number Theory II. Each chapter's Introduction lists exactly what that chapter uses; this page collects the list, with the self-check below to help you decide where to start.
 

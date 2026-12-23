@@ -12,7 +12,7 @@ The long way is to find the whole distribution: the probability that exactly $k$
 
 This chapter is about computing averages without computing distributions. Two tools do almost all of the work. The first is __linearity__: split the quantity into simple pieces, often one piece for each place where something can happen, and add their averages. The second is __conditioning on the first step__: when a process runs until something happens, the expected remaining time from each situation satisfies an equation, and the situations are the states of Chapter C2.6.
 
-Section C2.10.1 proves linearity and counts with indicator variables. Section C2.10.2 computes waiting times: the geometric wait $1/p$, the tail-sum formula and the first-step equation. Section C2.10.3 solves processes with several states for the probability of each ending and the expected time, and gives the test that makes those equations trustworthy. Section C2.10.4 measures spread with the variance and shows where independence, unnecessary for expectations, is needed. Section C2.10.5 waits for patterns such as $HH$. Section C2.10.6 conditions on information, collects coupons and follows an average through a process.
+Section C2.10.1 proves linearity and counts with indicator variables. Section C2.10.2 computes waiting times: the geometric wait $1/p$, the tail-sum formula and the first-step equation. Section C2.10.3 solves processes with several states for the probability of each ending and the expected time, and gives the test that makes those equations trustworthy. Section C2.10.4 (optional) measures spread with the variance and shows where independence, unnecessary for expectations, is needed. Section C2.10.5 waits for patterns such as $HH$. Section C2.10.6 conditions on information, collects coupons and follows an average through a process.
 
 ### What you need
 
@@ -233,9 +233,8 @@ When the walk is not fair, or its probabilities change from state to state, ther
 {{item:p-aime19b}}`
     },
     "C2.10.4": {
-      body: String.raw`__Optional.__ This section is an extension. Nothing later in this book depends on it; Chapter C3.10 builds on it.
-
-Two games can have the same average and feel completely different: winning one dollar every time, or a hundred dollars once in a hundred times. The expected value does not see the difference; the variance does.
+      usedBy: "C3.10.2",
+      body: String.raw`Two games can have the same average and feel completely different: winning one dollar every time, or a hundred dollars once in a hundred times. The expected value does not see the difference; the variance does.
 
 :::definition def-var | Variance and standard deviation | ; variance; spread; standard deviation; second moment
 Let $X$ have mean $\mu=E[X]$. The __variance__ of $X$ is $\operatorname{Var}(X)=E\bigl[(X-\mu)^2\bigr]$, the expected squared distance from the mean, and the __standard deviation__ is $\sqrt{\operatorname{Var}(X)}$.
@@ -305,7 +304,9 @@ The number of fixed points has mean $1$ and variance $1$ for every $n\ge2$: the 
 
 {{item:p-fixvar}}
 
-{{item:p-boxvar}}`
+{{item:p-boxvar}}
+
+{{item:ch-pumac22}}`
     },
     "C2.10.5": {
       body: String.raw`Toss a fair coin until the first head. By first-step analysis the expected number $E$ of tosses satisfies $E=1+\frac12E$: one toss is spent, and half the time the experiment starts over. So $E=2$, and {{ref:thm-geomexp}} supplies the finiteness that the subtraction needs. This section waits for longer patterns, where one state is no longer enough.
@@ -1052,6 +1053,6 @@ __Total.__ $f(p)=70p^6+1120p^9+2520p^{11}-3710p^{12}$, and the sum of the absolu
   },
   challenge: {
     title: "Challenge Problems",
-    items: ["ch-pumac22", "ch-aime21", "ch-aime16b", "ch-aime16", "ch-aime18", "ch-aime25"]
+    items: ["ch-aime21", "ch-aime16b", "ch-aime16", "ch-aime18", "ch-aime25"]
   }
 };

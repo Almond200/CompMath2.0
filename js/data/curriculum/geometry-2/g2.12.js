@@ -191,7 +191,7 @@ The same reasoning applies to nested similar figures. A triangle cut off by a li
 {{item:p-smt23}}`
     },
     "G2.12.6": {
-      body: String.raw`__Optional.__ This section is a second pass. The transformations above are ways of reasoning about a figure that is given. Constructions reason about a figure that is not yet known: which points satisfy the conditions, and how many are there? The method is to translate each condition into a locus, then intersect.
+      body: String.raw`The transformations above are ways of reasoning about a figure that is given. Constructions reason about a figure that is not yet known: which points satisfy the conditions, and how many are there? The method is to translate each condition into a locus, then intersect.
 
 | Condition on a point $X$ | Locus |
 |---|---|

@@ -198,7 +198,7 @@ Stewart's theorem pairs naturally with the angle bisector theorem (G1.3.4), whic
 {{item:pp-stewart-ptolemy}}`
     },
     "G2.5.6": {
-      body: String.raw`__Optional.__ This section is a second pass: it extends the chapter to areas, and nothing later in the chapter depends on it. Two circles can be attached to a quadrilateral: a circle through its vertices (it is __cyclic__) or a circle touching its four sides (it is __tangential__). A __bicentric__ quadrilateral has both.
+      body: String.raw`This section extends the chapter to areas. Two circles can be attached to a quadrilateral: a circle through its vertices (it is __cyclic__) or a circle touching its four sides (it is __tangential__). A __bicentric__ quadrilateral has both.
 
 ### Cyclic quadrilaterals: Brahmagupta's formula
 

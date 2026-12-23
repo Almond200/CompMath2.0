@@ -15,13 +15,13 @@ In Geometry II a solid was given, usually in coordinates, and the triple product
 
 ### From Geometry II to Geometry III
 
-Geometry II gave the dot product and its angles (G2.13.2), projections (G2.13.3), the cross and triple products with the volume of a tetrahedron (G2.14.2), distances and angles in space (G2.14.3), sections and nets (G2.14.4), and frustums and inscribed spheres (G2.14.5). Algebra II gave matrices and determinants (A2.21.1–2). There the solid was always given. Here the question comes first: does a solid with these measurements exist, and what do its measurements force? The answers use only dot products and the triple product, organized into one matrix.
+Geometry II gave the dot product and its angles (G2.13.2), projections (G2.13.3), the cross and triple products with the volume of a tetrahedron (G2.14.2), distances and angles in space (G2.14.3), sections and nets (G2.14.4), and frustums and inscribed spheres (G2.14.5). Algebra II gave matrices and determinants (A2.21.1–2, A2.21.7). There the solid was always given. Here the question comes first: does a solid with these measurements exist, and what do its measurements force? The answers use only dot products and the triple product, organized into one matrix.
 
 ### What you need
 
 - The law of cosines in vector form, $|\mathbf u-\mathbf v|^2=|\mathbf u|^2-2\,\mathbf u\cdot\mathbf v+|\mathbf v|^2$ (G2.7.5, G2.13.2).
 - The triple product and the volume $\tfrac16|\mathbf u\cdot(\mathbf v\times\mathbf w)|$ of a tetrahedron (G2.14.2), and the height of a point above a face (G2.14.3).
-- Determinants of $3\times3$ matrices, and $\det(MN)=\det M\det N$ (A2.21.1–2).
+- Determinants of $3\times3$ matrices, and $\det(MN)=\det M\det N$ (A2.21.7).
 - Frustums, inscribed spheres and $r=\tfrac{3V}S$ (G2.14.5); signed division and weights (G3.2.1).
 - Bounds with witnesses and repeated roots (G3.10.3–5, G3.10.8).`
   },

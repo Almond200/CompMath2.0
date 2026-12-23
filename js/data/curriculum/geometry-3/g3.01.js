@@ -188,9 +188,7 @@ For the first two problems, write down two possible first moves and predict the 
 Before moving on, compare the last two problems. In each, mark the point where the straight path would touch the line. What did you have to prove after finding that point?`
     },
     "G3.1.6": {
-      body: String.raw`__Optional.__ This section is a second pass. Nothing later in this book depends on it; Section G3.10.2 develops its own argument for weighted sums of distances.
-
-The final Challenge Problem of Chapter G2.5 used Ptolemy's inequality to bound a sum of three distances. It identified where equality would have to occur. Here we will construct that point, prove it lies in the permitted region and find out what happens when it reaches a vertex.
+      body: String.raw`The final Challenge Problem of Chapter G2.5 used Ptolemy's inequality to bound a sum of three distances. It identified where equality would have to occur. Here we will construct that point, prove it lies in the permitted region and find out what happens when it reaches a vertex.
 
 The straight path in {{ref:ex-sum}} suggests a way to minimize a sum of distances. But a lower bound is only half a solution. The point where equality would hold might be forbidden.
 

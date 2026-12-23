@@ -117,10 +117,6 @@ fam_ok = all(abs(float(sp.sin(xx ** 2) - sp.cos(yy ** 2))) < 1e-12 for xx, yy in
 assert fam_ok
 V["rv-amc26"] = "D"
 
-# Focal chord: r(theta)+r(theta+pi) where r(theta)=4.
-th1 = sp.solve(sp.Eq(6 / (2 - sp.cos(t)), 4), t)[0]
-V["rv-focal"] = sp.nsimplify(4 + 6 / (2 - sp.cos(th1 + sp.pi)))
-
 # AMC 12A 2006 #19: tangent line with distances 4 and 9, same side, m>0.
 m, b = sp.symbols("m b", real=True)
 sol = sp.solve([(2 * m - 4 + b) - 4 * sp.sqrt(1 + m ** 2), (14 * m - 9 + b) - 9 * sp.sqrt(1 + m ** 2)], [m, b], dict=True)

@@ -9,7 +9,7 @@ window.MATH_CURRICULUM["number-theory-3/N3.2"] = {
 
 The calculator adds $20$ to the remainder for a reason. Returning the last two digits of $2^r$ itself would be wrong whenever $r$ is $0$ or $1$ and $n\ge20$: for instance $2^{20}=1048576$ ends in $76$, not in $01$. The cycle starts at $n=2$, so a reduced exponent must still be at least $2$. The first collision is between $2^1=02$ and $2^{21}=2097152$, which ends in $52$. From $n=2$ on every replacement is safe.
 
-This chapter is about such cycles: where they begin, how long they are, and how to use them when the exponent is itself a power. Number Theory II proved that the powers of any integer are eventually periodic modulo $m$ (N2.2.4), defined the order of a unit and tested it (N2.2.3, N2.3.2), and used primitive roots, Wilson's theorem and the product of all units (N2.3). Section 1 finds the exact start and the exact length of the cycle of $a^n$ modulo $m$, and when a power can be $-1$. Section 2 computes towers such as $2^{3^{4^5}}$ modulo $1000$. Section 3 samples a periodic sequence at every $d$th term and reads one digit of it. Section 4 counts the solutions of $x^k\equiv c$ in a modulus with a generator, and Section 5 multiplies all the units. Section 6, an extension, finds one exponent that sends every unit to $1$.
+This chapter is about such cycles: where they begin, how long they are, and how to use them when the exponent is itself a power. Number Theory II proved that the powers of any integer are eventually periodic modulo $m$ (N2.2.4), defined the order of a unit and tested it (N2.2.3, N2.3.2), and used primitive roots, Wilson's theorem and the product of all units (N2.3). Section 1 finds the exact start and the exact length of the cycle of $a^n$ modulo $m$, and when a power can be $-1$. Section 2 computes towers such as $2^{3^{4^5}}$ modulo $1000$. Section 3 samples a periodic sequence at every $d$th term and reads one digit of it. Section 4 counts the solutions of $x^k\equiv c$ in a modulus with a generator, and Section 5 multiplies all the units. Section 6 (optional) finds one exponent that sends every unit to $1$.
 
 ### What you need
 
@@ -262,9 +262,7 @@ $$(p-1-k)!\;k!\equiv(-1)^{k+1}\pmod p.$$
 {{item:p-cmimc16}}`
     },
     "N3.2.6": {
-      body: String.raw`__Optional.__ This section is an extension. Nothing later in this book depends on it.
-
-### One exponent for every unit
+      body: String.raw`### One exponent for every unit
 
 Euler's theorem gives one exponent, $\varphi(m)$, that sends every unit to $1$. The least such exponent is the __Carmichael exponent__ $\lambda(m)$: the least $L\ge1$ with $a^L\equiv1\pmod m$ for every unit $a$. Since $a^L\equiv1$ exactly when the order of $a$ divides $L$, $\lambda(m)$ is the least common multiple of the orders of all the units. Every order divides it, and it divides $\varphi(m)$.
 
@@ -315,7 +313,11 @@ A composite $n$ with this property is a __Carmichael number__. The least is $561
 
 {{item:p-lambda}}
 
-{{item:p-aime17}}`
+{{item:p-aime17}}
+
+{{item:r-lambda}}
+
+{{item:h-pumac20}}`
     }
   },
   close: {
@@ -985,6 +987,6 @@ __Sum.__ For a fixed $v\le3$ there are $2^{5-v}$ residues $k$ with $v_2(k)=v$, a
 $$2(1024+256+64)+16=\boxed{2704}.$$`
     }
   },
-  review: { title: "Review Problems", items: ["r-onset", "r-power", "r-prod", "r-umd10", "r-tower", "r-lambda", "r-hmmt04"] },
-  challenge: { title: "Challenge Problems", items: ["h-hmmt17", "h-aime23", "h-aime21b", "h-hmmt22", "h-aime21", "h-pumac20", "h-pumac18"] }
+  review: { title: "Review Problems", items: ["r-onset", "r-power", "r-prod", "r-umd10", "r-tower", "r-hmmt04"] },
+  challenge: { title: "Challenge Problems", items: ["h-hmmt17", "h-aime23", "h-aime21b", "h-hmmt22", "h-aime21", "h-pumac18"] }
 };
