@@ -11,6 +11,15 @@
 
 ## Current state (updated 2026-12-23)
 
+**Start here (for a new chat, 2026-12-23).** *Where things stand:* all twelve books of the new curriculum are written, checked and in the preview (Volume II approved by the owner; Volumes I and III wait for the owner's review), and every book has had the final consistency audit ([findings and decisions](curriculum/reviews/consistency-audit.md); house rules in [AUTHORING-STANDARD §16](curriculum/AUTHORING-STANDARD.md#16-house-style-across-the-shelf-final-consistency-audit-2026-12-23)). The textbook search that finds theorems, examples, problems and lessons by description is merged (PR #684). Nothing is running, no pull request is open, and `main` passes its checks. *What is left, none of it started:*
+1. The owner's review of Volumes I and III, and any release from the preview (the owner's decisions only).
+2. The figure pass, **deferred by the owner to the very end of development (2026-12-23):** problems with a visual element that have no diagram (G2 533, G1 296, G3 68; candidates in other books listed in the findings).
+3. Glossaries and subject indexes below AUTHORING-STANDARD §15.1's size in A3, C3, N3, C1, N1 and A1.
+4. Smaller open findings, each in the findings file: nine Volume II closes with more than seven reference cards, the specification's four spellings of "(extension)" in section titles (a change request), and three possible proof gaps (G2.9, G3.4, a G3.9 hint).
+5. Later (owner, 2026-12-17): each book's Prerequisites page gives the estimated rating (Elo) a student should have (see "The road ahead").
+
+*How to work:* start no work the owner has not asked for, and never resume after a usage limit unless the owner says so (CLAUDE.md, Standing preferences). Write and edit to AUTHORING-STANDARD (§16 for house style), check only what a change touches, push, open a pull request with a description, merge it yourself, and look at GitHub's checks once afterwards.
+
 **Final consistency audit of all twelve books (Claude, 2026-12-23; owner's request to start finalizing the textbooks).** Every chapter, matter page and Review was measured and the books made to agree ([findings and decisions](curriculum/reviews/consistency-audit.md); the rules are now AUTHORING-STANDARD §16): American spelling and no contractions everywhere, a prompt on every multiple-choice archive problem, one form of the close in every chapter (Volume I gained Reference cards, C3 gained its Signals and Where this goes next), reference cards as one-line bullets, every proof that follows its statement labelled and ended with a square, one Optional marker, Practice headings in N3, Volume I's hints rewritten as pointers and its practice put in order of difficulty. Wrong forward references in seven closes and five small proof gaps fixed. No answer or key changed. Merged in PRs #683 and #685. *Left for the owner:* figures for visual problems (Geometry II has 533 items without one, Geometry I 296), glossaries and indexes below size in six books, and the other items in the findings. *Next:* the owner's choice; nothing is running.
 
 **The new textbooks' search is fuller and looser (Claude, 2026-12-23).** It finds core elements by label and contest name (loose matches sink, at most three), lessons by what they teach, word families, acronyms and joined words, and shows at most 12 results ([changelog](CHANGELOG.md)). Code: `js/curriculum-preview.js`, "book search"; test: `tests/curriculum-search.cjs`.
@@ -254,10 +263,11 @@ The model (the owner's blueprint, "Learn + Practice for Competition Math Referen
 - every number checked by computation;
 - a lesson problem is chosen because its written route uses the lesson's cards, never because of tags alone or LIVE's concepts.
 
-**The current work (updated 2026-12-22): the new twelve-book curriculum** (`curriculum/README.md`; "Current state" above). The live books' track below is finished or paused: the live-book revision stopped on 2026-11-27 and the problem diagnostics on 2026-12-06. Where the order stands:
+**The current work (updated 2026-12-23): the new twelve-book curriculum** (`curriculum/README.md`; "Current state" above). The live books' track below is finished or paused: the live-book revision stopped on 2026-11-27 and the problem diagnostics on 2026-12-06. Where the order stands:
 1. Volume II (Geometry II, Algebra II, Combinatorics & Probability II, Number Theory II): done, approved by the owner (2026-12-05 and 2026-12-17).
 2. Volume III (Geometry III, Algebra III, Number Theory III, Combinatorics & Probability III): done in preview (2026-12-22), waiting for the owner's review.
 3. Volume I, in the order G1, A1, N1, C1, then stop (owner, 2026-12-20): all four are complete in preview (2026-12-23) and wait for the owner's review.
+4. The final consistency audit of all twelve books (2026-12-23): done ([findings](curriculum/reviews/consistency-audit.md)). What is left is the list under "Start here" at the top of "Current state"; the figure pass waits for the very end of development (owner, 2026-12-23).
 
 **Later (owner, 2026-12-17; not now):** each book's Prerequisites section (the front matter in `js/data/curriculum/<book>/matter.js` and the volume's `curriculum/books/<book>/README.md`) should also give the estimated rating (Elo) a student should have to attempt the book, on the same scale as the problems' difficulty ratings ([DIFFICULTY-RATINGS.md](DIFFICULTY-RATINGS.md)).
 
