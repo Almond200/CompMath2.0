@@ -1,5 +1,11 @@
 # Changelog
 
+**The list editor has its own address, and hover captions are a setting (Claude, 2026-12-23; owner's requests).**
+- *Editor address.* A list's group editor opens at `#/list/<id>/edit`. Back, Forward, reload and bookmarks work; Save, Back to list and Escape step back to the list without adding to the history.
+- *Hover captions.* Settings, Appearance has Hover captions, Off by default. Off, no caption pops up over a button or link; screen readers still get the names. Charts and the chapter tabs keep their labels.
+- *Address audit.* Every other kind of page was checked. Two parts of longer pages got addresses, `#/learn/lists` (Your lists and study lists) and `#/practice/mock`, like `#/practice/contests`, and the links back to them use them. Search results stay without an address at the owner's word.
+- *Repair.* The new note style no longer touches the "One of twelve textbooks" line on the contents pages.
+
 **A note under every solution (Claude, 2026-12-23; owner's request).**
 - The last line of every solution in the twelve books is a blue **+ Add a note**. Pressing it turns the line into a small box, like "+ Add a description" in a list; the kept note shows as text and opens again when pressed.
 - Notes are saved in the browser, come with Export and Import, and stay when a textbook is reset. How to Use This Book mentions them in every book.
