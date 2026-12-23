@@ -951,33 +951,122 @@
   }
   // ---------- book search (B6 §5.3) ----------
   // The live books' "Search this book..." field and its list, over the new book's chapters,
-  // sections, numbered statements, glossary and subject index, and its front and back matter pages.
+  // sections, numbered statements, core elements, glossary and subject index, and its front and back
+  // matter pages (searchEntries below says what each entry carries).
   let searchSerial = 0;
   function bookSearchHtml(place) {
     const id = `cp-search-${place}-${++searchSerial}`;
     return `<div class="book-search set-find cp-search"><input class="set-find-input" type="search" placeholder="Search this book..." aria-label="Search this book" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="${id}" autocomplete="off" spellcheck="false"><div class="set-find-list" id="${id}" role="listbox" hidden></div></div>`;
   }
   const searchCache = new Map();
-  const norm = t => plain(String(t).replace(/<[^>]*>/g, " ")).toLowerCase().replace(/[\u2013\u2014-]/g, " ").replace(/[^a-z0-9 ]+/g, "").replace(/\s+/g, " ").trim();
-  function searchEntries(b) {
+  // Normalised text: lower case, math markup and punctuation dropped, dashes as spaces, and the dots
+  // inside a number or a label kept, so "Theorem 6.6" is "theorem 6.6" and "A3.6.5" is "a3.6.5".
+  const norm = t => plain(String(t).replace(/<[^>]*>/g, " ")).toLowerCase().replace(/[\u2013\u2014-]/g, " ")
+    .replace(/([a-z0-9])\.(?=\d)/g, "$1\u0001").replace(/[^a-z0-9\u0001 ]+/g, "").replace(/\u0001/g, ".").replace(/\s+/g, " ").trim();
+  // A short title for a result: the first sentence of a statement, kept whole when it holds math.
+  function firstSentence(src, max) {
+    const t = String(src || "").replace(/\{\{[^}]*\}\}/g, "").replace(/__/g, "").replace(/\s+/g, " ").trim();
+    let dollars = 0;
+    for (let i = 0; i < t.length; i++) {
+      if (t[i] === "$") dollars++;
+      else if (!(dollars % 2) && /[.?!]/.test(t[i]) && (i + 1 === t.length || t[i + 1] === " ")) return i < max ? t.slice(0, i + 1) : "";
+    }
+    return t.length <= max ? t : "";
+  }
+  // Every entry of the book search (B6 §5.3; owner, 2026-12-23): the chapters and sections, the
+  // numbered statements, the glossary and subject index, the matter pages, and the core elements
+  // (Examples, Checkpoints, Practice, Review and Challenge Problems, figures) by their labels, their
+  // titles and the contest problem's name. A section also carries what it teaches (its headings, bold
+  // terms, statements, Example titles, the index and glossary terms placed in it, and its prose), so a
+  // lesson can be found by describing it. Fields: t (the title) and s (label, title and snippet),
+  // normalised; nums (the numbers that name it, "6.6" and "a3.6.6"); key and prose (a section's
+  // description); ctx (where an item sits, used when the search names its kind); phrases (for acronyms).
+  function searchEntries(b, k) {
     if (searchCache.has(b)) return searchCache.get(b);
-    const out = [], M = matterOf(b) || {};
-    const add = (kind, group, title, snip, href, anchor) => out.push({ kind, group, title, snip, href, anchor, t: norm(title), s: norm(title + " " + snip) });
+    k = k || kit;
+    const out = [], M = matterOf(b) || {}, code = searchCode(b);
+    const add = (kind, group, title, snip, href, anchor, more) => {
+      const e = Object.assign({ kind, group, title, snip, href, anchor }, more || {});
+      e.t = norm(title); e.s = norm([e.label || "", title, e.words !== undefined ? e.words : snip, e.src || ""].join(" "));
+      out.push(e); return e;
+    };
+    // The index and glossary terms placed in each section, by its id.
+    const placed = new Map(), place = (secId, term) => { if (!placed.has(secId)) placed.set(secId, []); placed.get(secId).push(term); };
+    const locSection = loc => {
+      const m = String(loc).match(/^([A-Z]\d\.\d+)(?:\.(\d+))?(?::([\w:-]+))?$/); if (!m) return null;
+      if (m[2]) return `${m[1]}.${m[2]}`;
+      const ch = b.chapters.find(c => c.id === m[1]), L = ch && m[3] && labelsOf(b, ch), page = L && L.pageOfRef[m[3]];
+      return page && isSection(page) && ch.sections[+page - 1] ? ch.sections[+page - 1].id : null;
+    };
+    (M.index || []).forEach(e => { if (!e.see) indexLocations(b, e).forEach(l => { const s = locSection(l); if (s) place(s, e.term); }); });
+    (M.glossary || []).forEach(g => [].concat(g.at || []).forEach(l => { const s = locSection(l); if (s) place(s, g.term); }));
+    const bodyTerms = body => {
+      const terms = [];
+      String(body || "").replace(/^#{2,4}\s+(.+)$/gm, (m, h) => { if (!/^practice$/i.test(h.trim())) terms.push(h); });
+      String(body || "").replace(/__([^_\n]{2,60}?)__/g, (m, x) => { if (!/^(proof|solution|answer|note)\b/i.test(plain(x).trim())) terms.push(x); });
+      return terms;
+    };
+    const prose = body => String(body || "").replace(/\{\{[^}]*\}\}/g, " ").replace(/^:::.*$/gm, " ");
+    const srcText = it => {
+      if (!it.slug) return "";
+      const p = k && k.problem(it.slug);
+      return [p ? p.ref : "", p ? p.short : "", it.slug.replace(/-/g, " ")].join(" ");
+    };
+    const subOf = label => ({ Example: "example", Checkpoint: "checkpoint", Practice: "practice", Review: "review", Challenge: "challenge" })[String(label).split(" ")[0]] || "practice";
+    const addItem = (b, c, L, id, it, where, numsOf, href) => {
+      const label = L.labels[id], sub = subOf(label), p = it.slug && k && k.problem(it.slug);
+      const named = it.title || (p ? p.short : "") || (sub === "checkpoint" ? "" : firstSentence(it.problem, 110));
+      const title = named || firstSentence(it.q || it.problem, 110) || (where ? `In ${where}` : label);
+      const snip = [it.title && p ? p.short : "", where].filter(Boolean).join(" \u00b7 ");
+      add("item", label, title, snip, href, "cp-" + id, { sub, label, nums: numsOf(label), src: srcText(it), words: "", ctx: norm(where), phrases: [] });
+    };
     unitsOf(b).forEach(c => {
-      if (c.matter) { c.pages.forEach(p => add("page", c.title, p.title, "", hashFor(b, c, p.slug))); return; }
-      add("chapter", `Chapter ${chapterNum(c)}`, c.title, c.id, hashFor(b, c, ""));
-      const data = chapterData(b, c);
-      c.sections.forEach((s, k) => add("section", `Section ${s.id}`, s.title, c.title, data ? hashFor(b, c, String(k + 1)) : hashFor(b, c, "")));
-      const L = data && labelsOf(b, c);
-      if (L) L.stmts.forEach(x => add("statement", L.labels[x.id], L.titles[x.id] || L.names[x.id], L.names[x.id], hashFor(b, c, x.page), "cp-" + x.id));
+      if (c.matter) {
+        c.pages.forEach(p => add("page", c.title, p.title, "", hashFor(b, c, p.slug)));
+        const L = labelsOf(b, c), items = c.matter === "front" ? M.items || {} : (reviewOf(b) || { items: {} }).items;
+        if (L) L.items.forEach(id => { const it = items[id], pg = c.pages.find(x => x.slug === L.pageOfRef[id]); if (it) addItem(b, c, L, id, it, pg ? pg.title : "", lab => [lab.split(" ").pop()], hashFor(b, c, L.pageOfRef[id])); });
+        return;
+      }
+      const n = chapterNum(c), data = chapterData(b, c), L = data && labelsOf(b, c);
+      const numsOf = lab => [lab.split(" ").pop()];
+      add("chapter", `Chapter ${n}`, c.title, c.id, hashFor(b, c, ""), null, { nums: [String(n), c.id.toLowerCase()],
+        key: data ? bodyTerms(data.opening.body).map(norm) : [], prose: data ? norm(prose(data.opening.body)) : "" });
+      if (!data) { c.sections.forEach(s => add("section", `Section ${s.id}`, s.title, c.title, hashFor(b, c, ""), null, { nums: [s.id.toLowerCase(), s.id.toLowerCase().split(".").slice(1).join(".")] })); return; }
+      pagesOf(c).forEach(page => {
+        const info = pageInfo(data, c, page); if (!info || !info.code) return;
+        const id = info.code.toLowerCase(), nums = [id, id.split(".").slice(1).join(".")];
+        if (!isSection(page)) { add("section", `Section ${info.code}`, info.title, c.title, hashFor(b, c, page), null, { nums, sub: page || "intro" }); return; }
+        const sec = c.sections[+page - 1], body = info.body || "";
+        const key = [...bodyTerms(body), ...(placed.get(sec.id) || [])];
+        L.stmts.filter(x => x.page === page).forEach(x => key.push(L.titles[x.id] || "", L.names[x.id] || ""));
+        // Acronyms come from the terms, not from Example titles ("Couples at a round table" is no "crt").
+        const phrases = [...new Set(key.map(norm).filter(Boolean))];
+        L.items.filter(id2 => L.pageOfRef[id2] === page && data.items[id2] && data.items[id2].title).forEach(id2 => key.push(data.items[id2].title));
+        const keyN = [...new Set(key.map(norm).filter(Boolean))];
+        add("section", `Section ${sec.id}`, sec.title, c.title, hashFor(b, c, page), null, { nums, key: keyN, prose: norm(prose(body)), phrases });
+      });
+      L.stmts.forEach(x => add("statement", L.labels[x.id], L.titles[x.id] || L.names[x.id], L.names[x.id], hashFor(b, c, x.page), "cp-" + x.id,
+        { sub: x.kind, label: L.labels[x.id], nums: numsOf(L.labels[x.id]), phrases: [norm(L.titles[x.id] || ""), norm(L.names[x.id] || "")] }));
+      L.items.forEach(id => {
+        const it = data.items[id], info = pageInfo(data, c, L.pageOfRef[id]);
+        if (it) addItem(b, c, L, id, it, info ? `${info.code} ${info.title}` : "", numsOf, hashFor(b, c, L.pageOfRef[id]));
+      });
+      const figs = (root.MATH_CURRICULUM_FIGURES || {})[b.id + "/" + c.id] || {};
+      Object.keys(L.labels).filter(x => x.startsWith("fig:")).forEach(x => {
+        const name = x.slice(4), cap = (figs[name] || {}).caption || "", info = pageInfo(data, c, L.pageOfRef[x]);
+        add("figure", L.labels[x], firstSentence(cap, 110) || (info ? `In ${info.code} ${info.title}` : L.labels[x]), info ? `${info.code} ${info.title}` : "", hashFor(b, c, L.pageOfRef[x]), "cp-fig-" + name,
+          { sub: "figure", label: L.labels[x], nums: numsOf(L.labels[x]), src: cap, words: "", ctx: info ? norm(`${info.code} ${info.title}`) : "" });
+      });
     });
     const back = matterUnits(b).back;
-    (M.glossary || []).forEach(g => add("glossary", "Glossary", g.term, g.def, hashFor(b, back, "glossary"), "cp-gl-" + slugify(g.term)));
-    (M.index || []).forEach(e => add("index", "Index", e.term, e.see ? "see " + e.see : "", hashFor(b, back, "index"), "cp-ix-" + slugify(e.term)));
+    (M.glossary || []).forEach(g => add("glossary", "Glossary", g.term, g.def, hashFor(b, back, "glossary"), "cp-gl-" + slugify(g.term), { phrases: [norm(g.term)] }));
+    (M.index || []).forEach(e => add("index", "Index", e.term, e.see ? "see " + e.see : "", hashFor(b, back, "index"), "cp-ix-" + slugify(e.term), { phrases: [norm(e.term)] }));
     searchCache.set(b, out);
     return out;
   }
-  const KIND_RANK = { chapter: 6, section: 5, page: 5, statement: 4, glossary: 3, index: 2 };
+  // The book's letter and volume, "a3", which a search may put before a label ("a3 theorem 6.6").
+  const searchCode = b => ((b.chapters[0] || { id: "" }).id.split(".")[0] || "").toLowerCase();
+  const KIND_RANK = { chapter: 6, section: 5, page: 5, statement: 4, glossary: 3, index: 2, item: 1, figure: 0 };
   // Typos (owner, 2026-12-12): like the settings search and the live books' search, a word of four
   // letters or more may be one edit off (two from eight letters, three from eleven) if its first
   // letter is right, and words under six letters must also share their second letter. Word endings fall
@@ -1000,57 +1089,204 @@
     }
     return prev[b.length];
   }
+  // The same pairs of words come up in many entries, so each answer is kept (up to a limit).
+  const typoMemo = new Map();
   function searchTypo(w, x) {
-    if (w.length < 4 || x.length < 4 || w[0] !== x[0]) return false;
+    if (w.length < 4 || x.length < 4 || w[0] !== x[0] || /\d/.test(w) || /\d/.test(x)) return false;
+    const key = w + " " + x;
+    let r = typoMemo.get(key);
+    if (r === undefined) {
+      if (typoMemo.size > 200000) typoMemo.clear();
+      typoMemo.set(key, r = searchTypo1(w, x));
+    }
+    return r;
+  }
+  function searchTypo1(w, x) {
     const n = Math.max(w.length, x.length);
     if (n < 6 && w[1] !== x[1]) return false;
     const cap = n >= 11 ? 3 : n >= 8 ? 2 : 1;
     return searchLev(w, x, cap) <= cap;
   }
+  // Word families (owner, 2026-12-23): "factoring" finds "factorization", "recursion" finds
+  // "recursive", "probabilities" finds "probability". A stem must keep six letters, so "positive" and
+  // "position" stay apart.
+  const SEARCH_SUFFIX = ["izations", "ization", "isations", "isation", "ations", "ation", "ically", "ities", "ity", "ives", "ive", "ions", "ion", "ings", "ing", "ical", "ally", "ic", "al", "ments", "ment", "ness", "ers", "er", "ies", "ied", "ed", "es", "ly", "s", "e", "y"];
+  const stemMemo = new Map();
+  function searchStem(w) {
+    let s = stemMemo.get(w);
+    if (s !== undefined) return s;
+    s = "";
+    if (w.length >= 7 && !/\d/.test(w)) {
+      const suf = SEARCH_SUFFIX.find(x => w.endsWith(x) && w.length - x.length >= 6);
+      if (suf) s = w.slice(0, -suf.length) + (suf === "ies" || suf === "ied" ? "y" : "");
+    }
+    stemMemo.set(w, s);
+    return s;
+  }
   // How well the query word w matches a list of words: 1 for the word, .85 for a prefix or another
-  // ending, .6 for a typo, 0 for none. `last` is the word still being typed.
-  function searchWordScore(w, words, last) {
+  // ending or the same word family, .6 for a typo (.5 for one in the word still being typed; none in
+  // a section's prose, which is long), 0 for none. `last` is the word still being
+  // typed. A number matches only itself (and, while it is typed, the start of a longer number), so
+  // "2015" never finds "2016".
+  function searchWordScore(w, words, last, exactish) {
     let best = 0;
+    const num = /\d/.test(w), st = searchStem(w);
     for (const x of words) {
       if (x === w) return 1;
+      if (num) { if (last && w.length >= 3 && x.startsWith(w)) best = Math.max(best, 0.85); continue; }
       if (x.startsWith(w) || (w.length >= 5 && x.length >= 4 && w.startsWith(x) && w.length - x.length <= 3)) best = Math.max(best, 0.85);
-      else if (best < 0.6 && (searchTypo(w, x) || (last && w.length >= 5 && x.length > w.length && searchTypo(w, x.slice(0, w.length))))) best = 0.6;
+      else if (best < 0.85 && st && st === searchStem(x)) best = 0.85;
+      else if (best < 0.6 && !exactish && searchTypo(w, x)) best = 0.6;
+      else if (best < 0.5 && !exactish && last && w.length >= 5 && x.length > w.length && searchTypo(w, x.slice(0, w.length))) best = 0.5;
     }
     return best;
   }
-  const SEARCH_STOP = new Set("the a an of and to in on for with is are how do i what about page pages book".split(" "));
-  // "logarithms chapter" or "section on fixed points": a word naming a kind of entry is not required
-  // to match; it lifts entries of that kind instead (owner, 2026-12-12).
-  const SEARCH_KIND = { chapter: "chapter", chapters: "chapter", section: "section", sections: "section", theorem: "statement", theorems: "statement", definition: "statement", glossary: "glossary", index: "index" };
-  // Entries carry t (the title) and s (title and snippet), each normalised; the score is highest for
-  // the exact title, then a title that starts with the query, then every word in the title, then
-  // every word anywhere, then (for three words or more) all but one word with at least one in the title.
-  function searchRank(entries, nq) {
+  // A section's prose is long, so its words are kept as a set, a sorted list and a set of stems, and
+  // matched without typos: the word, a longer word it starts (while it is typed, or from four letters),
+  // the word less an ending of up to three letters, or the same stem.
+  function proseIndex(text) {
+    const set = new Set(String(text || "").split(" ").filter(w => w && !/\d/.test(w)));
+    const sorted = [...set].sort(), stems = new Set(sorted.map(searchStem).filter(Boolean));
+    return { size: set.size, set, sorted, stems };
+  }
+  function proseScore(w, P, last) {
+    if (P.set.has(w)) return 1;
+    if (last || w.length >= 4) {
+      let lo = 0, hi = P.sorted.length;
+      while (lo < hi) { const mid = (lo + hi) >> 1; if (P.sorted[mid] < w) lo = mid + 1; else hi = mid; }
+      if (lo < P.sorted.length && P.sorted[lo].startsWith(w)) return 0.85;
+    }
+    if (w.length >= 5) for (let k = 1; k <= 3 && w.length - k >= 4; k++) if (P.set.has(w.slice(0, -k))) return 0.85;
+    const st = searchStem(w);
+    return st && P.stems.has(st) ? 0.85 : 0;
+  }
+  // Initials, for acronyms (owner, 2026-12-23): "crt" finds the Chinese remainder theorem, "lte"
+  // lifting the exponent, "gf" a generating function, "pie" the principle of inclusion and exclusion.
+  // Each phrase gives its whole initials (with and without its small words) and, for a phrase of up to
+  // six words, the initials of each run of three or four of them.
+  function searchAcronyms(phrases) {
+    const out = new Set();
+    phrases.forEach(ph => {
+      const ws = ph.split(" ").filter(w => w && !/\d/.test(w));
+      if (ws.length < 2 || ws.length > 8) return;
+      const core = ws.filter(w => !SEARCH_STOP.has(w));
+      [ws, core].forEach(list => { if (list.length >= 2) out.add(list.map(w => w[0]).join("")); });
+      if (ws.length <= 6) for (let i = 0; i < ws.length; i++) for (const len of [3, 4]) if (i + len <= ws.length) out.add(ws.slice(i, i + len).map(w => w[0]).join(""));
+    });
+    return out;
+  }
+  // Words and their neighbours joined ("am gm" also reads "amgm", "amc 12a" also "amc12a").
+  const withPairs = ws => { const out = new Set(ws); for (let i = 0; i + 1 < ws.length; i++) if (!/\d/.test(ws[i]) || !/\d/.test(ws[i + 1])) out.add(ws[i] + ws[i + 1]); return [...out]; };
+  const SEARCH_STOP = new Set("the a an of and to in on for with is are how do i ii what about page pages book into from by at as or if it its this that these those be does can you your my me we use using used find finding show shows explain explains teach teaches taught learn learning where when why which way ways want need some".split(" "));
+  // "logarithms chapter", "section on fixed points", "theorem 6.6", "examples of telescoping": a word
+  // naming a kind of entry is not required to match; it lifts entries of that kind instead, and with a
+  // number it names one ("Theorem 6.6", "Practice Problem 3.12", "Figure 2.4", "Section 6.5")
+  // (owner, 2026-12-12 and 2026-12-23). Short forms ("thm", "ex", "fig") count only before a number.
+  const SEARCH_KIND = { chapter: "chapter", chapters: "chapter", section: "section", sections: "section", lesson: "section", lessons: "section",
+    theorem: "theorem", theorems: "theorem", corollary: "corollary", corollaries: "corollary", definition: "definition", definitions: "definition", lemma: "lemma", lemmas: "lemma",
+    example: "example", examples: "example", checkpoint: "checkpoint", checkpoints: "checkpoint", problem: "problem", problems: "problem", exercise: "problem", exercises: "problem",
+    practice: "practice", review: "review", challenge: "challenge", figure: "figure", figures: "figure", diagram: "figure", diagrams: "figure", glossary: "glossary", index: "index" };
+  const SEARCH_ABBR = { ch: "chapter", chap: "chapter", sec: "section", thm: "theorem", cor: "corollary", def: "definition", defn: "definition", lem: "lemma", ex: "example", eg: "example", cp: "checkpoint", pp: "practice", prob: "problem", fig: "figure" };
+  const STATEMENT_KINDS = new Set(["theorem", "corollary", "definition", "lemma"]);
+  const kindFits = (k, e) => k === e.kind || k === e.sub || (k === "problem" && /^(practice|review|challenge)$/.test(e.sub || ""))
+    || (e.kind === "statement" && STATEMENT_KINDS.has(k)) || (k === "section" && e.kind === "page");
+  const kindTypo = w => Object.keys(SEARCH_KIND).find(x => x.length >= 5 && x[0] === w[0] && searchLev(w, x, x.length >= 6 ? 2 : 1) <= (x.length >= 6 ? 2 : 1));
+  const LABEL_NUM = /^(?:[a-z]\d\.)?\d+(?:\.\d+)*$/;
+  // The most results the list shows (owner, 2026-12-23), and the most of them that may be core
+  // elements found by a loose match.
+  const SEARCH_MAX = 12, SEARCH_MAX_LOOSE = 3;
+  function searchRank(entries, nq, code) {
     if (!nq) return [];
-    const all = nq.split(" "), content = all.filter(w => !SEARCH_STOP.has(w));
-    const kinds = new Set(content.filter(w => SEARCH_KIND[w]).map(w => SEARCH_KIND[w]));
-    let ws = content.filter(w => !SEARCH_KIND[w]);
-    if (!ws.length) { ws = content; kinds.clear(); }
+    const all = nq.split(" ").filter(Boolean), kinds = new Set(), soft = [];
+    let ws = [];
+    all.forEach((w, i) => {
+      const label = LABEL_NUM.test(all[i + 1] || "") && /\d/.test(all[i + 1] || "");
+      if (SEARCH_KIND[w]) kinds.add(SEARCH_KIND[w]);
+      else if (SEARCH_ABBR[w] && label) kinds.add(SEARCH_ABBR[w]);
+      // Before a number, a misspelt kind still names it ("therom 6.6", "exmaple 2.3").
+      else if (label && w.length >= 5 && kindTypo(w)) kinds.add(SEARCH_KIND[kindTypo(w)]);
+      else if (SEARCH_STOP.has(w)) soft.push(w);
+      // "p20", "no 20" and "#20" all mean problem 20.
+      else ws.push(/^(?:p|no)\d+$/.test(w) ? w.replace(/^\D+/, "") : w);
+    });
+    if (code && ws.length > 1) ws = ws.filter(w => w !== code);
+    if (!ws.length) { ws = all.filter(w => !SEARCH_STOP.has(w)); kinds.clear(); }
     if (!ws.length) return [];
     const lastOpen = ws[ws.length - 1] === all[all.length - 1];
-    return entries.map(e => {
+    const numQuery = ws.length === 1 && LABEL_NUM.test(ws[0]) && /\d/.test(ws[0]) ? ws[0] : null;
+    // Two words typed for one ("pigeon hole", "lattice point" for "latticepoint") are also tried joined.
+    const variants = [ws];
+    for (let i = 0; i + 1 < ws.length; i++) if (!/\d/.test(ws[i] + ws[i + 1])) variants.push([...ws.slice(0, i), ws[i] + ws[i + 1], ...ws.slice(i + 2)]);
+    const avg = xs => xs.reduce((p, q) => p + q, 0) / xs.length;
+    function textScore(e, vs, useCtx) {
+      if (e.t === nq || e.t === vs.join(" ")) return { sc: 100, strong: true };
+      if (vs.join(" ").length >= 3 && (e.t.startsWith(nq) || e.t.startsWith(vs.join(" ")))) return { sc: 70, strong: true };
+      const tw = e.tw || (e.tw = withPairs(e.t.split(" ")));
+      const sw = e.sw || (e.sw = [...new Set(e.s.split(" "))]);
+      const kw = e.kw || (e.kw = withPairs([...new Set((e.key || []).join(" ").split(" ").filter(Boolean))]));
+      const pw = e.pw || (e.pw = proseIndex(e.prose));
+      const acr = e.acr || (e.acr = e.kind === "item" || e.kind === "figure" ? new Set() : searchAcronyms([e.t, ...(e.phrases || [])]));
+      const cw = useCtx && e.ctx ? (e.cw || (e.cw = e.ctx.split(" "))) : [];
+      // Each word's scores are kept for the query, so the joined-word variants cost little.
+      if (e.memoQ !== nq) { e.memoQ = nq; e.memo = new Map(); }
+      const ws1 = (w, list, tag, open, exactish) => { const key = tag + (open ? "+" : " ") + w; if (!e.memo.has(key)) e.memo.set(key, searchWordScore(w, list, open, exactish)); return e.memo.get(key); };
+      const last = i => lastOpen && i === vs.length - 1;
+      const acro = w => w.length >= 2 && w.length <= 5 && !/\d/.test(w) && acr.has(w) ? 0.8 : 0;
+      const tS = vs.map((w, i) => Math.max(ws1(w, tw, "t", last(i)), acro(w)));
+      const kS = vs.map((w, i) => tS[i] || (kw.length ? ws1(w, kw, "k", last(i)) : 0));
+      const aS = vs.map((w, i) => kS[i] || ws1(w, sw, useCtx ? "S" : "s", last(i)) || (cw.length ? ws1(w, cw, "c", last(i)) : 0));
+      // A section's prose takes no typos and no numbers (its math is full of them).
+      const pS = vs.map((w, i) => aS[i] || (pw.size && !/\d/.test(w) ? 0.7 * proseScore(w, pw, last(i)) : 0));
       let sc = 0;
-      const nw = ws.join(" ");
-      if (e.t === nq || e.t === nw) sc = 100;
-      else if (e.t.startsWith(nq) || e.t.startsWith(nw)) sc = 70;
+      if (tS.every(x => x)) sc = 20 + 30 * avg(tS);
+      else if (kS.every(x => x)) sc = 12 + 22 * avg(kS);
+      else if (aS.every(x => x)) sc = 6 + 14 * avg(aS);
+      else if (pS.every(x => x)) sc = 4 + 8 * avg(pS);
       else {
-        const tw = e.tw || (e.tw = e.t.split(" ")), sw = e.sw || (e.sw = e.s.split(" "));
-        const tS = ws.map((w, i) => searchWordScore(w, tw, lastOpen && i === ws.length - 1));
-        const aS = ws.map((w, i) => Math.max(tS[i], searchWordScore(w, sw, lastOpen && i === ws.length - 1)));
-        const avg = xs => xs.reduce((p, q) => p + q, 0) / xs.length;
-        if (tS.every(x => x)) sc = 20 + 30 * avg(tS);
-        else if (aS.every(x => x)) sc = 6 + 14 * avg(aS);
-        else if (ws.length >= 3 && aS.filter(x => !x).length === 1 && tS.some(x => x)) sc = 6 * avg(aS);
+        // A longer description may miss a word or two (one in three), if one word is in the title or
+        // the section's key terms.
+        // A number must always match: "2018 aime ii 2" never finds problem 5.
+        const miss = pS.filter(x => !x).length;
+        if (vs.length >= 3 && miss <= Math.floor(vs.length / 3) && kS.some(x => x) && vs.every((w, i) => pS[i] || !/\d/.test(w))) sc = 6 * avg(pS) * (1 - miss / vs.length) + 2 * kS.filter(x => x).length / vs.length;
       }
-      return sc ? { e, sc: sc + KIND_RANK[e.kind] + (kinds.has(e.kind) ? 30 : 0) } : null;
-    }).filter(Boolean).sort((x, y) => y.sc - x.sc || x.e.t.length - y.e.t.length).slice(0, 12).map(x => x.e);
+      if (sc && vs.length >= 2) {
+        const phrase = vs.join(" ");
+        if (e.t.includes(phrase) || (e.key || []).some(p => p.includes(phrase))) sc += 8;
+      }
+      // A contest problem named strongly: every word exact, with its year or number ("2018 aime ii 2").
+      const strong = vs.length >= 2 && aS.every(x => x === 1) && vs.some(w => /\d/.test(w));
+      return { sc, strong };
+    }
+    const scored = entries.map(e => {
+      const fits = [...kinds].some(k => kindFits(k, e)), core = e.kind === "item" || e.kind === "figure";
+      let sc = 0, strong = false;
+      if (numQuery && (e.nums || []).includes(numQuery)) {
+        // A label: "theorem 6.6", "6.6", "a3.6.5", "chapter 6".
+        if (kinds.size) { if ([...kinds].every(k => kindFits(k, e))) { sc = 120; strong = true; } }
+        else { sc = /^[a-z]/.test(numQuery) ? (e.kind === "chapter" || e.kind === "section" ? 110 : 40) : 60; strong = true; }
+      }
+      // A number with a kind ("theorem 6.6", "chapter 6") asks for that label and nothing else.
+      if (!sc && !(numQuery && kinds.size)) {
+        for (const vs of variants) { const r = textScore(e, vs, fits); if (r.sc > sc) { sc = r.sc; strong = r.strong; } }
+        if (!sc) return null;
+        // Core elements found by a loose match sink below everything else (owner, 2026-12-23).
+        if (core && !strong && !fits) sc *= 0.3;
+      }
+      if (!sc) return null;
+      const loose = core && !strong && !fits;
+      const s2 = soft.reduce((p, w) => p + (` ${e.s} `.includes(` ${w} `) ? 0.5 : 0), 0);
+      return { e, loose, sc: sc + KIND_RANK[e.kind] + (fits ? 30 : 0) + s2 };
+    }).filter(Boolean).sort((x, y) => y.sc - x.sc || x.e.t.length - y.e.t.length);
+    const out = [];
+    let loose = 0;
+    for (const x of scored) {
+      if (out.length >= SEARCH_MAX) break;
+      if (x.loose && ++loose > SEARCH_MAX_LOOSE) continue;
+      out.push(x.e);
+    }
+    return out;
   }
-  function searchBook(b, q) { return searchRank(searchEntries(b), norm(q)); }
+  function searchBook(b, q, k) { return searchRank(searchEntries(b, k), norm(q), searchCode(b)); }
   const searchState = new WeakMap();
   function searchUpdate(box) {
     const input = box.querySelector("input"), list = box.querySelector('[role="listbox"]');
@@ -1058,14 +1294,18 @@
     searchState.set(box, { results, active: 0 });
     if (!input.value.trim()) { searchClose(box); return; }
     list.innerHTML = results.length ? results.map((r, i) => `<button type="button" class="set-find-opt book-search-option" role="option" id="${list.id}-${i}" data-i="${i}" aria-selected="${i === 0}"><span class="bks-main"><span>${inline(r.title)}</span>${r.snip ? `<small class="bks-snip">${inline(r.snip)}</small>` : ""}</span><span class="set-find-group">${esc(r.group)}</span></button>`).join("")
-      : '<div class="set-find-none">No matching chapters, sections, theorems, index entries or glossary terms. Try another topic.</div>';
+      : '<div class="set-find-none">Nothing in this book matches. Try a topic, a label such as Theorem 2.3, or a contest such as 2019 AIME I 5.</div>';
     list.hidden = false; input.setAttribute("aria-expanded", "true");
     searchSelect(box);
     if (root.renderMathInElement) root.renderMathInElement(list, { delimiters: [{ left: "$", right: "$", display: false }], throwOnError: false });
   }
-  function searchSelect(box) {
+  function searchSelect(box, scroll) {
     const st = searchState.get(box) || { results: [], active: 0 }, input = box.querySelector("input"), list = box.querySelector('[role="listbox"]');
-    [...list.querySelectorAll('[role="option"]')].forEach((el, i) => { el.classList.toggle("is-cur", i === st.active); el.setAttribute("aria-selected", String(i === st.active)); });
+    [...list.querySelectorAll('[role="option"]')].forEach((el, i) => {
+      el.classList.toggle("is-cur", i === st.active); el.setAttribute("aria-selected", String(i === st.active));
+      // The list may scroll: the arrow keys keep the chosen result in view.
+      if (scroll && i === st.active && list.scrollHeight > list.clientHeight) el.scrollIntoView({ block: "nearest" });
+    });
     if (st.results[st.active]) input.setAttribute("aria-activedescendant", list.id + "-" + st.active); else input.removeAttribute("aria-activedescendant");
   }
   function searchClose(box) {
@@ -1089,7 +1329,10 @@
       const box = e.target.closest && e.target.closest(".cp-root .cp-search"); if (box) searchUpdate(box);
     });
     document.addEventListener("focusin", e => {
-      const box = e.target.closest && e.target.closest(".cp-root .cp-search"); if (box && e.target.matches("input") && e.target.value.trim()) searchUpdate(box);
+      const box = e.target.closest && e.target.closest(".cp-root .cp-search");
+      // The book's search entries are built once, when the field first gets focus.
+      if (box && book && !searchCache.has(book)) setTimeout(() => { if (book) searchEntries(book); }, 0);
+      if (box && e.target.matches("input") && e.target.value.trim()) searchUpdate(box);
     });
     document.addEventListener("focusout", e => {
       const box = e.target.closest && e.target.closest(".cp-root .cp-search");
@@ -1154,7 +1397,7 @@
         else if (e.key === "ArrowDown" || e.key === "ArrowUp") {
           e.preventDefault();
           if (list.hidden) searchUpdate(sbox);
-          else if (st && st.results.length) { st.active = (st.active + (e.key === "ArrowDown" ? 1 : -1) + st.results.length) % st.results.length; searchSelect(sbox); }
+          else if (st && st.results.length) { st.active = (st.active + (e.key === "ArrowDown" ? 1 : -1) + st.results.length) % st.results.length; searchSelect(sbox, true); }
         } else if (e.key === "Enter" && !list.hidden && st && st.results[st.active]) { e.preventDefault(); searchGo(sbox, st.results[st.active]); }
         return;
       }
@@ -1189,5 +1432,5 @@
   }
 
   // The back matter's lookups, for tools/curriculum/check-matter.cjs.
-  root.CurriculumPreview = { render, STORE, matter: { resolveLoc, indexLocations, labelsOf, unitsOf, matterUnits } };
+  root.CurriculumPreview = { render, STORE, matter: { resolveLoc, indexLocations, labelsOf, unitsOf, matterUnits }, search: { book: searchBook, entries: searchEntries, rank: searchRank, norm } };
 })(window);

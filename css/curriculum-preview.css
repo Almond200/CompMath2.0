@@ -203,3 +203,7 @@
   .cp-root .cp-bars.cp-has-cover.cp-has-search { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .cp-root .cp-bars-cover { display: none; }
 }
+/* Book search: at most twelve results (owner, 2026-12-23); on a short screen the list scrolls inside
+   its box, and a long result title (a Checkpoint's first sentence) keeps to two lines. */
+.cp-root .cp-search .set-find-list { max-height: min(70vh, 560px); overflow-y: auto; overscroll-behavior: contain; }
+.cp-root .cp-search .bks-main > span:first-child { overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
