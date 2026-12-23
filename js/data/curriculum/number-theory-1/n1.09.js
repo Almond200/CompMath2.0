@@ -331,7 +331,7 @@ The sum is $4046+4047=8093$.`
       q: String.raw`A number has three digits, and all of them are equal. It's also the sum $1+2+\cdots+n$ for some $n$. Which first step helps the most?`,
       choices: [String.raw`Write the number as $111d=3\cdot37\cdot d$, so $37$ divides $n(n+1)$`, String.raw`Test all $n$ from $1$ to $999$`, String.raw`The number is odd, so $n$ is odd`, String.raw`The digit sum is $3d$, so $n$ is a multiple of $3$`],
       answer: "A",
-      solution: String.raw`The factor $37$ is large. Since $n\le44$, only $n=36$ and $n=37$ remain, and $36\cdot37:2=666$ fits. The second choice would work but takes long. The third is false, because $d$ can be even. In the fourth, $3$ divides the product $n(n+1)$, but this can come from $n+1$, too.`
+      solution: String.raw`The factor $37$ is large. Since $n\le44$, only $n=36$ and $n=37$ remain, and $36\cdot37\div2=666$ fits. The second choice would work but takes long. The third is false, because $d$ can be even. In the fourth, $3$ divides the product $n(n+1)$, but this can come from $n+1$, too.`
     },
     "a-25f": {
       kind: "practice", slug: "2025-fermat-contest-6", answer: "E", prompt: "Enter the letter of your choice.",
@@ -359,7 +359,7 @@ The sum is $4046+4047=8093$.`
     },
     "a-20c": {
       kind: "practice", slug: "2020-columbus-state-tournament-27", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`There are $5!=120$ numbers. In each place every digit occurs $120:5=24$ times, with the sum $24\cdot15=360$. So the total is $360\cdot11111=3999960$, choice (D).`
+      solution: String.raw`There are $5!=120$ numbers. In each place every digit occurs $120\div5=24$ times, with the sum $24\cdot15=360$. So the total is $360\cdot11111=3999960$, choice (D).`
     },
     "a-13f": {
       kind: "practice", slug: "2013-fermat-contest-19", answer: "A", prompt: "Enter the letter of your choice.",
@@ -758,7 +758,7 @@ The smallest is $768=2^8\cdot3$. (The first entry, $2^{10}$, isn't even a diviso
     },
     "r-13c": {
       kind: "practice", slug: "2013-calgary-junior-math-contest-4", answer: "1432", prompt: "Enter a number.",
-      solution: String.raw`Years from $2000$ to $2012$ have two zeros or two ones or the digits $2,0,1,\dots$ with a last digit less than $3$. None of them fits. So the year begins with $1$, and its digits are $0,1,2,3$ or $1,2,3,4$. The largest one is $1432$.`
+      solution: String.raw`Every year from $2000$ to $2012$ has two equal digits, so none of them fits. So the year begins with $1$, and its digits are $0,1,2,3$ or $1,2,3,4$. The largest one is $1432$.`
     },
     "r-18u": {
       kind: "practice", slug: "2018-utah-state-math-contest-junior-12", answer: "C", prompt: "Enter the letter of your choice.",
@@ -782,7 +782,7 @@ The smallest is $768=2^8\cdot3$. (The first entry, $2^{10}$, isn't even a diviso
     },
     "r-21p": {
       kind: "practice", slug: "2021-pumac-division-b-number-theory-2", answer: "42", prompt: "Enter a number.",
-      solution: String.raw`The smallest divisor is $1$, so $d_2+d_3=56$. $d_2$ is the smallest prime $p$ in $n$. $d_3$ is either $p^2$ or another prime $q$, because every other divisor has a smaller one between.
+      solution: String.raw`The smallest divisor is $1$, so $d_2+d_3=56$. $d_2$ is the smallest prime $p$ in $n$. If $d_3$ isn't prime, it has a divisor between $1$ and $d_3$, and this can only be $p$. So $d_3$ is either $p^2$ or another prime $q$.
 
 - $d_3=p^2$: $p(p+1)=56$, so $p=7$. For example, $n=343$ works.
 - $d_3=q$: $56=3+53=13+43=19+37$ are the only sums of two primes. With $n=pq$ all of them work.
@@ -803,7 +803,7 @@ The sum is $260$.`
     "r-16l": {
       kind: "practice", slug: "2016-lehigh-math-contest-8", answer: "10.5", prompt: "Enter an exact value.",
       hints: [String.raw`First find a number with a small ratio. Then show that no number has a smaller one.`],
-      solution: String.raw`Let $N=100a+10b+c$. The ratio is small if the first digit is small and the last digit is large. $189:18=10.5$ is a good candidate. Now we prove that it's the smallest. We need
+      solution: String.raw`Let $N=100a+10b+c$. The ratio is small if the first digit is small and the last digit is large. $189\div18=10.5$ is a good candidate. Now we prove that it's the smallest. We need
 $$100a+10b+c\ge10.5\,(a+b+c),$$
 and this means $89.5a\ge0.5b+9.5c$. The digits $b$ and $c$ are different. So the right side is at most $0.5\cdot8+9.5\cdot9=89.5$. The left side is at least $89.5$. So the inequality always holds, with equality only for $a=1$, $b=8$, $c=9$. The answer is $10.5$.`
     },

@@ -332,7 +332,7 @@ __Proof.__ From $N=k^2$ with $k\ge0$ we'd get $n<k<n+1$, and there is no such in
 {{item:c-01h}}`
     },
     "N1.8.4": {
-      body: String.raw`The numbers $3$, $4$, $5$ are the sides of a right triangle, because $3^2+4^2=5^2$. How can we find more such triples? The last section but one gives an idea. We write $3^2=5^2-4^2$ and look at the difference of two neighboring squares.
+      body: String.raw`The numbers $3$, $4$, $5$ are the sides of a right triangle, because $3^2+4^2=5^2$. How can we find more such triples? The differences of squares in N1.8.2 give an idea. We write $3^2=5^2-4^2$ and look at the difference of two neighboring squares.
 
 {{fig:gnomon}}
 
@@ -425,7 +425,7 @@ And if $y$ must also be a multiple of $5$? Then $16-2t\equiv0\pmod5$, so $2t\equ
 Let $A\le B$ be real numbers. The integers $t$ with $A\le t\le B$ go from the first integer that is at least $A$ to the last integer that is at most $B$. If these are $u$ and $v$ with $u\le v$, their number is $v-u+1$. If $u>v$, there are none.
 :::
 
-An open bound excludes its endpoint, but this matters only if the endpoint is an integer.
+The integers in question are $u,u+1,u+2,\dots,u+(v-u)$, so there is one more than the difference $v-u$. An open bound excludes its endpoint, but this matters only if the endpoint is an integer.
 
 {{item:ex-12b}}
 

@@ -1774,7 +1774,7 @@ $2007=2202100_3$. The palindromes with seven digits that are too large begin wit
       hints: [String.raw`Begin with the power of $3$ that is nearest to $2008$.`, String.raw`The rest is negative or positive. Continue in the same way with it.`],
       solution: String.raw`$3^7=2187$ is near: $2008=2187-179$. Next $179=243-64$, then $64=81-17$, then $17=27-10$ and $10=9+1$. So
 $$2008=3^7-3^5+3^4-3^3+3^2+3^0.$$
-The exponents are different, and the sum is $7+5+4+3+2+0=21$. By the argument with the digits $-1,0,1$ in the practice problem from the 2018 AMC 10A, there is only one such representation.`
+The exponents are different, and the sum is $7+5+4+3+2+0=21$. By the argument with the digits $-1,0,1$ in {{ref:a-18a}} there is only one such representation.`
     }
   },
   review: { title: "Review Problems", items: ["r-50a", "r-23c", "r-24b", "r-23m", "r-13l", "r-51a", "r-01c", "r-18m", "r-10a", "r-11a", "r-base", "r-10m", "r-99l", "r-15p"] },

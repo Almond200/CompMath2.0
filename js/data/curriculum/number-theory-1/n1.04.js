@@ -628,7 +628,7 @@ The numbers $200,201,202,203,204$ leave the remainders $2,0,1,2,0$. Only $202$ i
     },
     "a-19b": {
       kind: "practice", slug: "2019-bmmt-individual-9", answer: "615", prompt: "Enter a number.",
-      solution: String.raw`$2050=2\cdot5^2\cdot41$. The divisors with three digits are $205$, $410$ and $1025$ has four. Between $150$ and $431$ there are $205$ and $410$. The sum is $615$.`
+      solution: String.raw`$2050=2\cdot5^2\cdot41$. The largest divisors are $205$, $410$, $1025$ and $2050$, and the next smaller one is $82$. Between $150$ and $431$ there are $205$ and $410$. The sum is $615$.`
     },
     "a-19v": {
       kind: "practice", slug: "2019-bmmt-individual-15", answer: "16", prompt: "Enter a number.",
@@ -1204,7 +1204,7 @@ Then $n=pq^3$ with two of the primes $2,5,11$, and $81n^4=3^4\cdot p^4\cdot q^{1
     "f-96a": {
       kind: "practice", slug: "1996-ahsme-29", answer: "C", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Which exponents change when you multiply by $2$ or by $3$?`],
-      solution: String.raw`Let $n=2^a3^bk$, where $k$ has no factor $2$ or $3$, and $t=\tau(k)$. Then $(a+2)(b+1)t=28$ and $(a+1)(b+2)t=30$. The difference is $(a-b)t=-2$ or $b-a$ times $t$: we calculate $(a+1)(b+2)-(a+2)(b+1)=a-b$. So $(a-b)t=2$.
+      solution: String.raw`Let $n=2^a3^bk$, where $k$ has no factor $2$ or $3$, and $t=\tau(k)$. Then $(a+2)(b+1)t=28$ and $(a+1)(b+2)t=30$. We have $(a+1)(b+2)-(a+2)(b+1)=a-b$. So subtracting the first equation from the second gives $(a-b)t=2$.
 
 If $t=2$, then $a=b+1$ and $(b+3)(b+1)=14$, which has no solution. If $t=1$, then $a=b+2$ and $(b+4)(b+1)=28$, so $b=3$ and $a=5$. Check: $6\cdot5=30$.
 
@@ -1288,7 +1288,7 @@ $$\frac{\sigma(m)}m=\frac{63}{32}\cdot\frac{40}{27}\cdot\frac65\cdot\frac87=4.$$
       problem: String.raw`In how many ways is $72$ an ordered product of three integers greater than $1$?`,
       solution: String.raw`$72=2^3\cdot3^2$. With ones allowed there are $10\cdot6=60$ triples.
 
-Now we take away the triples with $x=1$. Then $yz=72$, and there are $12$ of them. The same for $y=1$ and for $z=1$. This makes $36$. But the triple $(1,1,72)$ was taken away twice, once for $x$ and once for $y$, and it should be taken away once. There are three such triples, so we add $3$ again. All three numbers can't be $1$.
+Now we take away the triples with $x=1$. Then $yz=72$, and there are $12$ of them. The same for $y=1$ and for $z=1$. This makes $36$. But the triple $(1,1,72)$ was taken away twice, once for $x$ and once for $y$, and it should be taken away once. There are three such triples, so we add $3$ again. The three numbers can't all be $1$.
 
 So there are $60-36+3=27$.`
     },
