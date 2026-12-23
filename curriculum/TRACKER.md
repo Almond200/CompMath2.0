@@ -203,7 +203,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 | [C1.6](books/combinatorics-1/C1.06-statistics-weighted-averages-and-geometric-probability.md) | Statistics, Weighted Averages and Geometric Probability | Proposed | 4 | S4 | [Packet](packets/C1.6.md) · Written and checked in preview (2026-12-23). |
 | [C1.7](books/combinatorics-1/C1.07-expected-value-and-simple-distributions.md) | Expected Value and Simple Distributions | Proposed | 6 | S4 | [Packet](packets/C1.7.md) · Written and checked in preview (2026-12-23). |
 | [C1.8](books/combinatorics-1/C1.08-paths-recursion-and-discrete-models.md) | Paths, Recursion and Discrete Models | Proposed | 5 | S4 | [Packet](packets/C1.8.md) · Written and checked in preview (2026-12-23). |
-| [C1.9](books/combinatorics-1/C1.09-integrated-counting-and-probability.md) | Integrated Counting and Probability | Proposed | 5 | S0 |  |
+| [C1.9](books/combinatorics-1/C1.09-integrated-counting-and-probability.md) | Integrated Counting and Probability | Proposed | 5 | S4 | [Packet](packets/C1.9.md) · Written and checked in preview (2026-12-23). |
 | [C1.10](books/combinatorics-1/C1.10-elementary-logic-deduction-and-constraints.md) | Elementary Logic, Deduction and Constraints | Proposed | 4 | S0 | Has a teaching sequence |
 
 ## Combinatorics & Probability II — Enumeration, Recurrences and Advanced Probability
