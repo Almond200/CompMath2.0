@@ -4917,6 +4917,17 @@ Found by recomputing the keys while choosing problems for A1.9. Both keys were r
 
 Ratings and cards are unchanged. Neither problem gets a Mark your mistake follow-up.
 
+## One printed choice and one second answer corrected for N1.6 (2026-12-23)
+
+Found by recomputing the keys while choosing problems for N1.6.
+
+| Problem | Correction | Evidence |
+|---|---|---|
+| 2010 Fermat #23 | Choice (C) reads $88\frac23$, not $88\frac32$ | The value $k$ occurs $2k$ times among the $t_n$, so the first $44\cdot45=1980$ terms give 88 and the last 30 terms give $\frac{30}{45}=\frac23$. The key C was right |
+| 2015 Columbus State #28 | Practice accepts A or B, with a grading note; the official key is A | $x=23$ gives $4+5=9$ and $x=7$ gives $0+3=3$. The squares of the roots differ by 9, so there is no third case |
+
+Ratings and cards are unchanged. No Mark your mistake follow-up is added, so the review register has no entry for them.
+
 ## One official count and three statements corrected for N1.5 (2026-12-23)
 
 Found by recomputing the keys while choosing problems for N1.5, and compared with the official PDFs.
