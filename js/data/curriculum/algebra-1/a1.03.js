@@ -14,7 +14,7 @@ The equations of this chapter are short. The work comes before them: which quant
 
 ### What you need
 
-- Calculating with fractions, and percent as hundredths (A1.1.1).
+- Calculating with fractions (A1.1.1), and percent as hundredths: $15\%=\frac{15}{100}$.
 - Factoring a simple quadratic and the zero-product rule (A1.1.4).
 - Choosing an unknown and solving linear equations and systems (A1.2).`
   },

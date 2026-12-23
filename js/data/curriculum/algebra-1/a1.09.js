@@ -42,7 +42,7 @@ Take the sequence $7,12,17,22,\dots$, in which every step adds $5$. What is the 
 
 In {{ref:fig:fence}} the terms are the posts of a fence and the steps are the gaps between them. There is always one gap less than there are posts.
 
-A sequence is __arithmetic__ if the difference of neighbouring terms is always the same. This number $d$ is the __common difference__. It may be negative or $0$.
+A sequence is __arithmetic__ if the difference of neighboring terms is always the same. This number $d$ is the __common difference__. It may be negative or $0$.
 
 The other direction is just as useful. How many terms does $7,12,\dots,102$ have? The steps are $\frac{102-7}5=19$, so there are $20$ terms.
 
@@ -61,12 +61,12 @@ Let $a_1,a_2,a_3,\dots$ be an arithmetic sequence with the common difference $d$
 
 - $a_n=a_1+(n-1)d$. More generally, $a_n=a_m+(n-m)d$.
 - The sum of the first $n$ terms is $S_n=n\cdot\dfrac{a_1+a_n}2$.
-- Three numbers $a,b,c$ are neighbouring terms of an arithmetic sequence exactly when $2b=a+c$.
+- Three numbers $a,b,c$ are neighboring terms of an arithmetic sequence exactly when $2b=a+c$.
 :::
 
 __Proof.__ From $a_m$ to $a_n$ there are $n-m$ steps, and each adds $d$. For the sum write it twice as above: every column has the sum $a_1+a_n$, and there are $n$ columns. So $2S_n=n(a_1+a_n)$. The third statement says $b-a=c-b$. $\square$
 
-So the sum is the number of terms times the average of the first and the last term. If the number of terms is odd, this average is the middle term. For example, five neighbouring terms with the middle term $20$ have the sum $100$, whatever $d$ is.
+So the sum is the number of terms times the average of the first and the last term. If the number of terms is odd, this average is the middle term. For example, five neighboring terms with the middle term $20$ have the sum $100$, whatever $d$ is.
 
 Two sums are used very often:
 $$\begin{aligned}1+2+3+\dots+n&=\frac{n(n+1)}2,\\1+3+5+\dots+(2n-1)&=n^2.\end{aligned}$$
@@ -159,7 +159,7 @@ Under the sign we read the first value of $k$, and above it the last one. We may
 {{item:p-23j}}`
     },
     "A1.9.2": {
-      body: String.raw`A sheet of paper is folded again and again. Each fold doubles the number of layers: $1,2,4,8,16,\dots$ Here neighbouring terms don't have the same difference, but they have the same ratio.
+      body: String.raw`A sheet of paper is folded again and again. Each fold doubles the number of layers: $1,2,4,8,16,\dots$ Here neighboring terms don't have the same difference, but they have the same ratio.
 
 A sequence is __geometric__ if its first term isn't $0$ and each term is the term before it times a fixed number $r\ne0$. This number is the __common ratio__. From the first term to the $n$th there are again $n-1$ steps, so
 $$a_n=a_1r^{n-1}.$$
@@ -179,7 +179,7 @@ Let $a_1,a_2,a_3,\dots$ be a geometric sequence with the common ratio $r$.
 
 - $a_n=a_1r^{n-1}$. More generally, $a_n=a_mr^{n-m}$.
 - The sum of the first $n$ terms is $S_n=a_1\cdot\dfrac{r^n-1}{r-1}$ for $r\ne1$, and $S_n=na_1$ for $r=1$.
-- Three numbers $a,b,c$, none of them $0$, are neighbouring terms of a geometric sequence exactly when $b^2=ac$.
+- Three numbers $a,b,c$, none of them $0$, are neighboring terms of a geometric sequence exactly when $b^2=ac$.
 :::
 
 __Proof.__ The first statement counts steps. For the sum we have
@@ -452,7 +452,7 @@ For $r=1$ the rule is $a_{n+1}=a_n+s$, and the sequence is arithmetic.
 Many rules lead back to numbers that we have seen already. Then the sequence runs in a circle, and we can calculate a far term from a remainder. But we have to be careful about what must repeat. Here are three rules.
 
 - The next term depends only on the last term. If one number occurs a second time, everything after it repeats.
-- The next term depends on the last two terms. Then one number isn't enough. A pair of neighbouring terms must occur again.
+- The next term depends on the last two terms. Then one number isn't enough. A pair of neighboring terms must occur again.
 - The rule changes from step to step. For example, double in the first step, subtract $6$ in the second, double in the third, and so on. If we start with $4$, we get $4,8,2,4,-2,-4,-10,\dots$ The number $4$ comes back, but nothing repeats. After the first $4$ we double, and after the second $4$ we subtract.
 
 The __state__ is everything that we need to know to continue. In the three cases it is the last number, the last two numbers, and the last number together with the kind of the next step.
@@ -533,13 +533,13 @@ If there are only finitely many states, then one of them must come back at last,
 {{item:s-93a}}`
     },
     "A1.9.5": {
-      body: String.raw`Take a square of area $1$. Colour one half, then half of the rest, then half of what is left, and so on.
+      body: String.raw`Take a square of area $1$. Color one half, then half of the rest, then half of what is left, and so on.
 
 {{fig:half}}
 
-The coloured area in {{ref:fig:half}} is
+The colored area in {{ref:fig:half}} is
 $$\frac12+\frac14+\frac18+\frac1{16}+\cdots$$
-After $n$ steps the uncoloured part is $\frac1{2^n}$, so the sum of the first $n$ terms is $1-\frac1{2^n}$. It never becomes $1$. But it comes as near to $1$ as we like, and it stays there. We say that the infinite sum is $1$.
+After $n$ steps the uncolored part is $\frac1{2^n}$, so the sum of the first $n$ terms is $1-\frac1{2^n}$. It never becomes $1$. But it comes as near to $1$ as we like, and it stays there. We say that the infinite sum is $1$.
 
 So an infinite sum isn't a very long addition. It is the number that the sums $S_1,S_2,S_3,\dots$ approach. If there is no such number, then the infinite sum doesn't exist.
 
@@ -559,7 +559,7 @@ If $|r|\ge1$, then the infinite sum doesn't exist.
 
 __Proof.__ Let $0<|r|<1$. Then $\frac1{|r|}=1+h$ with some $h>0$. We have $(1+h)^2=1+2h+h^2\ge1+2h$. Each further factor $1+h$ adds at least $h$, because it multiplies a number that is at least $1$. So $(1+h)^m\ge1+mh$ for every positive integer $m$. Choose $m$ so large that $mh\ge1$. Then $(1+h)^m\ge2$, which means $|r|^m\le\frac12$. Each block of $m$ more factors halves the power at least, so $|r|^n$ becomes smaller than every positive number. The error disappears, and $\frac{a_1}{1-r}$ is left. For $r=0$ the sum is $a_1$.
 
-Now let $|r|\ge1$. Then no term is nearer to $0$ than $a_1$. So neighbouring sums always differ by at least $|a_1|$, and they can't all come close to one number. $\square$
+Now let $|r|\ge1$. Then no term is nearer to $0$ than $a_1$. So neighboring sums always differ by at least $|a_1|$, and they can't all come close to one number. $\square$
 
 For $r=1$ the sums are $a_1,2a_1,3a_1,\dots$ For $r=-1$ they jump between $a_1$ and $0$. Someone may write $S=1-1+1-1+\cdots$, note that $1-S=S$, and get $S=\frac12$. This calculation assumes that $S$ is a number. But the sum doesn't exist, so it proves nothing. The formula may be used only after the test $|r|<1$.
 
@@ -651,7 +651,7 @@ If all terms are positive, or if we only split a sum into finitely many sums tha
 
 - An arithmetic sequence adds the same number in each step. Its sum is the number of terms times the average of the first and the last term ({{ref:thm-ap}}).
 - A geometric sequence multiplies by the same number. Its sum comes from subtracting a shifted copy ({{ref:thm-gp}}), and the same formula factors $a^n-b^n$ ({{ref:thm-fac}}).
-- If each term is a difference of neighbours, the sum collapses ({{ref:thm-tel}}). This gives the sums of squares and cubes ({{ref:thm-pow}}).
+- If each term is a difference of neighbors, the sum collapses ({{ref:thm-tel}}). This gives the sums of squares and cubes ({{ref:thm-pow}}).
 - A start and a rule fix a sequence ({{ref:thm-one}}). For "multiply and add" look at the distance from the fixed number ({{ref:thm-lin}}).
 - A sequence repeats when its whole state repeats ({{ref:thm-cyc}}).
 - An infinite geometric sum exists exactly for $|r|<1$ ({{ref:thm-inf}}).
@@ -697,8 +697,8 @@ In this chapter the sum $1+r+\dots+r^{n-1}$ factored $r^n-1$. This is an identit
     },
     "ex-09a": {
       kind: "example", slug: "2009-amc-12a-7",
-      title: "Neighbours decide about x",
-      solution: String.raw`For three neighbouring terms, twice the middle one is the sum of the outer ones:
+      title: "Neighbors decide about x",
+      solution: String.raw`For three neighboring terms, twice the middle one is the sum of the outer ones:
 $$\begin{aligned}2(5x-11)&=(2x-3)+(3x+1)\\10x-22&=5x-2.\end{aligned}$$
 So $x=4$, and the terms are $5,9,13$. The common difference is $4$.
 
@@ -781,7 +781,7 @@ We never found the common difference. The problem doesn't tell us enough to do s
     },
     "p-87a": {
       kind: "practice", slug: "1987-ahsme-9", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Use the last three terms $x,b,2x$: $2b=3x$, so $b=\frac32x$. Then the common difference is $\frac12x$, and $a=x-\frac12x=\frac12x$. The ratio of $a$ to $b$ is $\frac12:\frac32=\frac13$, choice (B).`
+      solution: String.raw`Use the last three terms $x,b,2x$: $2b=3x$, so $b=\frac32x$. Then the common difference is $\frac12x$, and $a=x-\frac12x=\frac12x$. The ratio of $a$ to $b$ is $\frac12\div\frac32=\frac13$, choice (B).`
     },
     "p-10a": {
       kind: "practice", slug: "2010-amc-12a-10", answer: "A", prompt: "Enter the letter of your choice.",
@@ -860,13 +860,13 @@ This gives $21k+7=20k+10$ and $k=3$. Then $m=\frac{320}{10}=32$ and $n=19$. The 
     "p-23j": {
       kind: "practice", slug: "2023-amc-8-25", answer: "A", prompt: "Enter the letter of your choice.",
       hints: [String.raw`There are $14$ steps from $a_1$ to $a_{15}$. Which multiples of $14$ fit?`],
-      solution: String.raw`Let $d$ be the distance of neighbours. Then $14d=a_{15}-a_1$ is between $241-10=231$ and $250-1=249$. The only multiple of $14$ there is $238=14\cdot17$, so $d=17$.
+      solution: String.raw`Let $d$ be the distance of neighbors. Then $14d=a_{15}-a_1$ is between $241-10=231$ and $250-1=249$. The only multiple of $14$ there is $238=14\cdot17$, so $d=17$.
 
 From $a_2=a_1+17\le20$ we get $a_1\le3$. From $a_{15}=a_1+238\ge241$ we get $a_1\ge3$. So $a_1=3$ and $a_{14}=3+13\cdot17=224$. The sum of its digits is $8$, choice (A).`
     },
     "c-gp": {
       kind: "checkpoint",
-      q: String.raw`Three numbers, none of them $0$, are neighbouring terms of an arithmetic sequence. In the same order they are neighbouring terms of a geometric sequence. What follows?`,
+      q: String.raw`Three numbers, none of them $0$, are neighboring terms of an arithmetic sequence. In the same order they are neighboring terms of a geometric sequence. What follows?`,
       choices: [String.raw`All three numbers are equal.`, String.raw`The ratio is $2$.`, String.raw`The numbers have different signs.`, String.raw`Such numbers don't exist.`],
       answer: "A",
       solution: String.raw`Let the numbers be $a,b,c$. Then $b=\frac{a+c}2$ and $b^2=ac$. Together $(a+c)^2=4ac$, which means $(a-c)^2=0$. So $a=c$, and then $b=a$. Equal numbers such as $5,5,5$ have the difference $0$ and the ratio $1$.`
@@ -1001,7 +1001,7 @@ The sequence is increasing, so $d\ne0$ and $d=a$. The last number is $4a$, and t
     },
     "g-53a": {
       kind: "practice", slug: "1953-ahsme-25", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Take three neighbours $a,ar,ar^2$ with $a=ar+ar^2$. Divide by $a$: $r^2+r-1=0$, so $r=\frac{-1\pm\sqrt5}2$. The terms are positive, so $r=\frac{\sqrt5-1}2$, choice (C).`
+      solution: String.raw`Take three neighbors $a,ar,ar^2$ with $a=ar+ar^2$. Divide by $a$: $r^2+r-1=0$, so $r=\frac{-1\pm\sqrt5}2$. The terms are positive, so $r=\frac{\sqrt5-1}2$, choice (C).`
     },
     "g-99a": {
       kind: "practice", slug: "1999-ahsme-13", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1197,7 +1197,7 @@ This is $650+78-12=716$.`
     "t-17m": {
       kind: "practice", slug: "2017-mbmt-upper-algebra-7", answer: "264", prompt: "Enter a number.",
       hints: [String.raw`First find the average at the end of a complete group of equal numbers.`],
-      solution: String.raw`After the complete group of the number $m$ we have $\frac{m(m+1)}2$ numbers with the sum $1^2+2^2+\dots+m^2$. The average is $\frac{m(m+1)(2m+1)}6:\frac{m(m+1)}2=\frac{2m+1}3$.
+      solution: String.raw`After the complete group of the number $m$ we have $\frac{m(m+1)}2$ numbers with the sum $1^2+2^2+\dots+m^2$. The average is $\frac{m(m+1)(2m+1)}6\div\frac{m(m+1)}2=\frac{2m+1}3$.
 
 For $m=22$ this is $\frac{45}3=15$, and for $m=23$ it is $\frac{47}3$. We want $\frac{46}3$, so we stop inside the group of the number $23$. After the group of $22$ there are $253$ numbers with the sum $253\cdot15=3795$. Add $j$ times the number $23$:
 $$\frac{3795+23j}{253+j}=\frac{46}3.$$
@@ -1286,7 +1286,7 @@ The first term is $1$ and not $2$, so the tail matters here.`
     },
     "s-21g": {
       kind: "practice", slug: "2021-girls-in-math-at-yale-individual-3", answer: "2", prompt: "Enter a number.",
-      solution: String.raw`For $n\ge4$ compare two neighbours: $a_n=(a_1+\dots+a_{n-2})+a_{n-1}=a_{n-1}+a_{n-1}=2a_{n-1}$. So the quotient is $2$.`
+      solution: String.raw`For $n\ge4$ compare two neighbors: $a_n=(a_1+\dots+a_{n-2})+a_{n-1}=a_{n-1}+a_{n-1}=2a_{n-1}$. So the quotient is $2$.`
     },
     "s-66a": {
       kind: "practice", slug: "1966-ahsme-25", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1298,7 +1298,7 @@ The first term is $1$ and not $2$, so the tail matters here.`
     },
     "s-94a": {
       kind: "practice", slug: "1994-ahsme-6", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Go backwards. Each term is the right neighbour's sum minus the known term: $d=1-0=1$, $c=0-1=-1$, $b=1-(-1)=2$ and $a=-1-2=-3$, choice (A).`
+      solution: String.raw`Go backwards. Each term is the right neighbor's sum minus the known term: $d=1-0=1$, $c=0-1=-1$, $b=1-(-1)=2$ and $a=-1-2=-3$, choice (A).`
     },
     "s-13a": {
       kind: "practice", slug: "2013-amc-12a-7", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1352,7 +1352,7 @@ The first term is $1$ and not $2$, so the tail matters here.`
     },
     "s-17a": {
       kind: "practice", slug: "2017-amc-10a-13", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The terms are $0,1,1,2,0,2,2,1,0,1,\dots$ The pair $0,1$ comes back, so the period is $8$. We add eight neighbouring terms. This is one complete period, wherever we start: $0+1+1+2+0+2+2+1=9$, choice (D).`
+      solution: String.raw`The terms are $0,1,1,2,0,2,2,1,0,1,\dots$ The pair $0,1$ comes back, so the period is $8$. We add eight neighboring terms. This is one complete period, wherever we start: $0+1+1+2+0+2+2+1=9$, choice (D).`
     },
     "s-23b": {
       kind: "practice", slug: "2023-amc-10b-6", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1436,7 +1436,7 @@ Both factors are geometric. Their sums are $\dfrac1{1-\frac12}=2$ and $\dfrac1{1
     },
     "i-13u": {
       kind: "practice", slug: "2013-utah-state-math-contest-senior-13", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The first term is $-\frac23$, because the sum starts with $n=1$. The ratio is $-\frac23$, too. The sum is $-\frac23:\left(1+\frac23\right)=-\frac23\cdot\frac35=-\frac25$, choice (A).`
+      solution: String.raw`The first term is $-\frac23$, because the sum starts with $n=1$. The ratio is $-\frac23$, too. The sum is $-\frac23\div\left(1+\frac23\right)=-\frac23\cdot\frac35=-\frac25$, choice (A).`
     },
     "i-14s": {
       kind: "practice", slug: "2014-smt-general-12", answer: "-1/3", prompt: "Enter a fraction.",
@@ -1444,7 +1444,7 @@ Both factors are geometric. Their sums are $\dfrac1{1-\frac12}=2$ and $\dfrac1{1
     },
     "i-62b": {
       kind: "practice", slug: "1962-ahsme-14", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The ratio is $-\frac83:4=-\frac23$. The sum is $\dfrac4{1+\frac23}=\frac{12}5=2.4$, choice (B).`
+      solution: String.raw`The ratio is $-\frac83\div4=-\frac23$. The sum is $\dfrac4{1+\frac23}=\frac{12}5=2.4$, choice (B).`
     },
     "i-51a": {
       kind: "practice", slug: "1951-ahsme-9", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1480,15 +1480,15 @@ There is also a way without the infinite sum. In every round the three parts hav
     },
     "i-50a": {
       kind: "practice", slug: "1950-ahsme-43", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Take pairs: $\frac17+\frac2{49}=\frac9{49}$. Each pair is $\frac1{49}$ of the pair before it. The sum is $\frac9{49}:\frac{48}{49}=\frac9{48}=\frac3{16}$. This isn't one of the first four choices, so the answer is (E).`
+      solution: String.raw`Take pairs: $\frac17+\frac2{49}=\frac9{49}$. Each pair is $\frac1{49}$ of the pair before it. The sum is $\frac9{49}\div\frac{48}{49}=\frac9{48}=\frac3{16}$. This isn't one of the first four choices, so the answer is (E).`
     },
     "i-59a": {
       kind: "practice", slug: "1959-ahsme-49", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Take groups of three terms: $1-\frac12-\frac14=\frac14$. Each group is $\frac18$ of the group before it. The sum is $\frac14:\frac78=\frac27$, choice (B).`
+      solution: String.raw`Take groups of three terms: $1-\frac12-\frac14=\frac14$. Each group is $\frac18$ of the group before it. The sum is $\frac14\div\frac78=\frac27$, choice (B).`
     },
     "i-19m": {
       kind: "practice", slug: "2019-mbmt-upper-algebra-5", answer: "8/5", prompt: "Enter a fraction.",
-      solution: String.raw`The sequence is $1,3,6,18,36,\dots$ Two steps multiply by $6$. So take pairs of reciprocals: $1+\frac13=\frac43$, and each pair is $\frac16$ of the pair before it. The sum is $\frac43:\frac56=\frac85$.`
+      solution: String.raw`The sequence is $1,3,6,18,36,\dots$ Two steps multiply by $6$. So take pairs of reciprocals: $1+\frac13=\frac43$, and each pair is $\frac16$ of the pair before it. The sum is $\frac43\div\frac56=\frac85$.`
     },
     "i-67a": {
       kind: "practice", slug: "1967-ahsme-20", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1508,11 +1508,11 @@ There is also a way without the infinite sum. In every round the three parts hav
     },
     "i-10c": {
       kind: "practice", slug: "2010-chmmc-fall-individual-7", answer: "34/63", prompt: "Enter a fraction.",
-      solution: String.raw`The integers without a common factor with $6$ leave the remainder $1$ or $5$ when divided by $6$. The first two give $\frac12+\frac1{32}=\frac{17}{32}$. The next two, $7$ and $11$, give $\frac1{64}$ of this, and so on. The sum is $\frac{17}{32}:\frac{63}{64}=\frac{34}{63}$.`
+      solution: String.raw`The integers without a common factor with $6$ leave the remainder $1$ or $5$ when divided by $6$. The first two give $\frac12+\frac1{32}=\frac{17}{32}$. The next two, $7$ and $11$, give $\frac1{64}$ of this, and so on. The sum is $\frac{17}{32}\div\frac{63}{64}=\frac{34}{63}$.`
     },
     "i-11s": {
       kind: "practice", slug: "2011-smt-general-3", answer: "861/80", prompt: "Enter a fraction.",
-      solution: String.raw`Split $b_j$ into two geometric sums. The terms $a_j$ have the sum $\frac74:\frac13=\frac{21}4$. Their squares start with $\frac{49}{16}$ and have the ratio $\frac49$, so the sum is $\frac{49}{16}:\frac59=\frac{441}{80}$. Together this is $\frac{420+441}{80}=\frac{861}{80}$.`
+      solution: String.raw`Split $b_j$ into two geometric sums. The terms $a_j$ have the sum $\frac74\div\frac13=\frac{21}4$. Their squares start with $\frac{49}{16}$ and have the ratio $\frac49$, so the sum is $\frac{49}{16}\div\frac59=\frac{441}{80}$. Together this is $\frac{420+441}{80}=\frac{861}{80}$.`
     },
     "i-22h": {
       kind: "practice", slug: "2022-hmmt-november-general-4", answer: "3/40", prompt: "Enter a fraction.",
@@ -1531,7 +1531,7 @@ So $B=\frac4{(1-x)(1-10x)}$. The condition $B=4A$ becomes $\frac1{1-10x}=4$. So 
     },
     "i-62a": {
       kind: "practice", slug: "1962-ahsme-40", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Write rows as for the sum $x+2x^2+3x^3+\cdots$ in this section, with $x=\frac1{10}$. The rows have the sums $\frac19,\frac1{90},\frac1{900},\dots$ Together this is $\frac19:\frac9{10}=\frac{10}{81}$, choice (B).`
+      solution: String.raw`Write rows as for the sum $x+2x^2+3x^3+\cdots$ in this section, with $x=\frac1{10}$. The rows have the sums $\frac19,\frac1{90},\frac1{900},\dots$ Together this is $\frac19\div\frac9{10}=\frac{10}{81}$, choice (B).`
     },
     "i-05i": {
       kind: "practice", slug: "2005-aime-ii-3", answer: "802", prompt: "Enter a number.",
@@ -1693,7 +1693,7 @@ Let $b_n=a_n-1$. Then $b_n=b_{n-1}^2$ and $b_0=-\frac12$. So $b_1=\frac14$, $b_2
 $$\frac12\left(1+\frac14\right)\left(1+\frac1{16}\right)\left(1+\frac1{256}\right)\cdots$$
 Multiply the brackets by $1-\frac14$ and use $(1-b)(1+b)=1-b^2$ again and again:
 $$\begin{aligned}&\left(1-\tfrac14\right)\left(1+\tfrac14\right)\left(1+\tfrac1{16}\right)\\&\quad=\left(1-\tfrac1{16}\right)\left(1+\tfrac1{16}\right)=1-\tfrac1{256}.\end{aligned}$$
-With $n$ brackets we get $1-b_{n+1}$. This approaches $1$. So the brackets have the product $1:\frac34=\frac43$, and the answer is $\frac12\cdot\frac43=\frac23$.`
+With $n$ brackets we get $1-b_{n+1}$. This approaches $1$. So the brackets have the product $1\div\frac34=\frac43$, and the answer is $\frac12\cdot\frac43=\frac23$.`
     },
     "ch-19b": {
       kind: "practice", slug: "2019-bmmt-individual-20", answer: "21/2", prompt: "Enter a fraction.",

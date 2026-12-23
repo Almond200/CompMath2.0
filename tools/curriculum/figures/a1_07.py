@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Figures for algebra-1/A1.7 (Rational Expressions and Rational Equations): a line with a hole, y = 1/x, a moved hyperbola, hole against asymptote, x + 1/x, a hyperbola to identify, a sketch from asymptotes, a line through the centre, lines y = c - x, and 1/x with a parabola; each asserts what it shows.
+"""Figures for algebra-1/A1.7 (Rational Expressions and Rational Equations): a line with a hole, y = 1/x, a moved hyperbola, hole against asymptote, x + 1/x, a hyperbola to identify, a sketch from asymptotes, a line through the center, lines y = c - x, and 1/x with a parabola; each asserts what it shows.
 
 usage: python3 tools/curriculum/figures/a1_07.py [--check]
 """
@@ -75,7 +75,7 @@ put(f, (-1.5, 2.2), "(0, 1)"); put(f, (-3.2, 1), "(−2, 0)"); put(f, (5.9, -4.1
 
 # 2014 UMD 4
 assert all((x - 3) * (y - 2) == 1 and y == x - 1 for x, y in ((4, 3), (2, 1)))
-f = Fig("chord", "The hyperbola (x−3)(y−2) = 1 with dashed asymptotes and the line y = x − 1 through the centre (3, 2); they meet at (4, 3) and (2, 1)", "The line passes through $(3,2)$ and cuts both branches.", (-1.4, 7.3, -2.3, 6.4), width=310)
+f = Fig("chord", "The hyperbola (x−3)(y−2) = 1 with dashed asymptotes and the line y = x − 1 through the center (3, 2); they meet at (4, 3) and (2, 1)", "The line passes through $(3,2)$ and cuts both branches.", (-1.4, 7.3, -2.3, 6.4), width=310)
 axes(f, -1, 7, -2, 6.2); hyp(f, 1, 3, 2, (-.6, 6.7, -1.7, 5.8)); f.seg((3, -1.8), (3, 6), "aux"); f.seg((-.8, 2), (6.8, 2), "aux"); f.seg((-.6, -1.6), (6.3, 5.3))
 for p in ((4, 3), (2, 1), (3, 2)): f.dot(p)
 put(f, (5.5, 3.35), "(4, 3)"); put(f, (.95, .95), "(2, 1)"); put(f, (4, 1.5), "(3, 2)"); keep(f)

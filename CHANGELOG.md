@@ -1,5 +1,7 @@
 # Changelog
 
+**Algebra I · the whole book read through (Claude, 2026-12-23).** A1.1 to A1.10 were read in order as a student would read them ([findings](curriculum/reviews/A1-review.md)); no error in a result was found and the read-through changed no key. Three passages no longer work a problem of their own section, A1.10.3 points back to A1.7.2 instead of solving the same equation again, the opening Checkpoint of A1.6 follows its table, "What you need" is complete, division is written with ÷, and the spelling matches the other books. Algebra I is complete in preview.
+
 **Algebra I · front and back matter and the Algebra I Review (Claude, 2026-12-23).** `js/data/curriculum/algebra-1/matter.js` has the Preface, How to Use This Book, Prerequisites with a ten-problem self-check, Notation, a glossary of 81 entries and a subject index of 186 terms. `review.js` is the Algebra I Review: 30 mixed problems (21 archive, 9 ours) that together use all ten chapters ([packet](curriculum/packets/A1-review.md)). All 21 live keys agree with independent computations.
 
 **Algebra I · A1.10 (Claude, 2026-12-22).** *Polynomial Structure and Algebraic Synthesis* is written and checked in preview ([packet](curriculum/packets/A1.10.md)): degrees and coefficients, remainder and factor theorems, roots and coefficients of a cubic, symmetric expressions and hidden blocks, choosing a method, and long division. 5 sections; 22 Examples, 6 Checkpoints, 109 Practice, 21 Review, 8 Challenge Problems; 0 proof problems; hints on 15; 9 figures; 157 archive problems. no key changed

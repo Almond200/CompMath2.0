@@ -22,7 +22,8 @@ This small calculation contains the whole chapter. We found two unknown numbers 
 
 - Factoring $x^2+bx+c$ and the squares $(a\pm b)^2$ (A1.1).
 - Setting up equations from words, and linear systems (A1.2, A1.3).
-- Simplifying square roots, $\sqrt{x^2}=|x|$, and the sign condition for radical equations (A1.4).`
+- Simplifying square roots, $\sqrt{x^2}=|x|$, and the sign condition for radical equations (A1.4).
+- The Pythagorean theorem, for a few problems (G1.4).`
   },
   sections: {
     "A1.5.1": {
@@ -34,7 +35,7 @@ Take $x^2-5x+6=0$. Factor the left side: $(x-2)(x-3)=0$. When is a product $0$?
 A product of real numbers is $0$ exactly when at least one factor is $0$.
 :::
 
-If a factor is $0$, so is the product. Conversely let $pq=0$ and $p\ne0$. Then we may divide by $p$, and $q=0$.
+If a factor is $0$, so is the product. Conversely let $pq=0$ and $p\ne0$. Then we may divide by $p$, and $q=0$. You know this rule from A1.1.4. The whole section rests on it.
 
 So $x=2$ or $x=3$. Both are solutions.
 
@@ -46,8 +47,8 @@ Don't divide by an expression with $x$. In $x^2=5x$ division by $x$ leaves only 
 
 ### When the first coefficient is not 1
 
-To factor $2x^2-9x+4$, look for two numbers with the product $2\cdot4=8$ and the sum $-9$. They are $-1$ and $-8$. Split the middle term and group:
-$$\begin{aligned}2x^2-x-8x+4&=x(2x-1)-4(2x-1)\\&=(x-4)(2x-1).\end{aligned}$$
+To factor $3x^2-10x+8$, look for two numbers with the product $3\cdot8=24$ and the sum $-10$. They are $-4$ and $-6$. Split the middle term and group:
+$$\begin{aligned}3x^2-4x-6x+8&=x(3x-4)-2(3x-4)\\&=(x-2)(3x-4).\end{aligned}$$
 Why does it work? In $(px+q)(rx+s)$ the two middle terms are $psx$ and $qrx$. Their coefficients have the product $pr\cdot qs$, and this is the first coefficient times the last one.
 
 If you don't find integers after a short search, stop. Perhaps there are none, and the next section has a method that always works.
@@ -731,7 +732,7 @@ So far a quadratic was an equation, and we asked for special values of $x$. The 
     "ex-10f": {
       kind: "example", slug: "2010-fermat-contest-10",
       title: "Factor when the first coefficient is not 1",
-      solution: String.raw`Bring everything to one side: $2x^2-9x+4=0$. We factored this above: $(x-4)(2x-1)=0$. So $x=4$ or $2x=1$. The problem excludes $x=4$. So $2x=1$, choice (B).
+      solution: String.raw`Bring everything to one side: $2x^2-9x+4=0$. Two numbers with the product $8$ and the sum $-9$ are $-1$ and $-8$, so this is $x(2x-1)-4(2x-1)=(x-4)(2x-1)=0$. So $x=4$ or $2x=1$. The problem excludes $x=4$. So $2x=1$, choice (B).
 
 The question is about $2x$ and not about $x$. The factor $2x-1$ gives it directly.`
     },
@@ -1656,7 +1657,7 @@ The two values of $r$ are $\frac{1\pm\sqrt{41}}2$. For both the result is the sa
     },
     "p-67p": {
       kind: "practice", slug: "1967-ahsme-17", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$|r_1+r_2|=|p|$, and different real roots need $p^2>32$. So $|p|>4\sqrt2$, choice (A). The signs aren't known, so (D) isn't certain. And (C) would make the product greater than $4$ only, but $1$ and $8$ are a counterexample.`
+      solution: String.raw`$|r_1+r_2|=|p|$, and different real roots need $p^2>32$. So $|p|>4\sqrt2$, choice (A). The signs aren't known, so (D) isn't certain. The roots $1$ and $8$ show that (C) isn't certain either.`
     },
     "p-59s": {
       kind: "practice", slug: "1959-ahsme-44", answer: "C", prompt: "Enter the letter of your choice.",

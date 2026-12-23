@@ -22,7 +22,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Algebra I — Algebraic Foundations and Problem Solving
 
-[Volume file](books/algebra-1/README.md) · 10 chapters · 58 concept sections · **All 10 chapters written (2026-12-23), with front and back matter and the Algebra I Review ([packet](packets/A1-review.md), 30 problems). Batch 29 ([plan](batches/B29-algebra-i.md)); the read-through of the whole book is next. Preview only.**
+[Volume file](books/algebra-1/README.md) · 10 chapters · 58 concept sections · **All 10 chapters written (2026-12-23), with front and back matter and the Algebra I Review ([packet](packets/A1-review.md), 30 problems). Batch 29 ([plan](batches/B29-algebra-i.md)); the whole book was read through ([findings](reviews/A1-review.md)). Preview only.**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|

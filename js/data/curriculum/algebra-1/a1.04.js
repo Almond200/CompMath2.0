@@ -376,7 +376,7 @@ $$\begin{aligned}\sqrt{a+b+2\sqrt{ab}}&=\sqrt a+\sqrt b,\\\sqrt{a+b-2\sqrt{ab}}&
 
 Square the right sides to see it. Both right sides are not negative. For the second one we need $a\ge b$: the larger number comes first.
 
-The factor $2$ must stand in front of the inner root. If it isn't there, create it: $\sqrt{48}=2\sqrt{12}$. Most nested roots can't be simplified like this. For $\sqrt{7+2\sqrt5}$ we would need two numbers with the sum $7$ and the product $5$, and these are not integers.
+The factor $2$ must stand in front of the inner root. If it isn't there, create it: $\sqrt{40}=2\sqrt{10}$. Most nested roots can't be simplified like this. For $\sqrt{7+2\sqrt5}$ we would need two numbers with the sum $7$ and the product $5$, and these are not integers.
 
 ### Comparing coefficients
 
@@ -459,7 +459,7 @@ If $p+q\sqrt2=r+s\sqrt2$ with __rational__ $p,q,r,s$, then $p=r$ and $q=s$. If $
 
 Which is larger, $5\sqrt2$ or $4\sqrt3$? Both numbers are positive. By the {{ref:thm-cmp}} they are in the same order as their squares $50$ and $48$. So $5\sqrt2$ is larger.
 
-For different roots take a common power. To compare $\sqrt2$ and $\sqrt[3]3$, take the sixth power: $2^3=8$ and $3^2=9$. So $\sqrt2<\sqrt[3]3$.
+For different roots take a common power. To compare $\sqrt3$ and $\sqrt[3]5$, take the sixth power: $3^3=27$ and $5^2=25$. So $\sqrt3>\sqrt[3]5$.
 
 For sums one step is often not enough. The square of $\sqrt3+\sqrt7$ is $10+2\sqrt{21}$, and the square of $\sqrt4+\sqrt6$ is $10+2\sqrt{24}$. The $10$ is the same in both, so $\sqrt3+\sqrt7$ is smaller.
 
@@ -1809,7 +1809,7 @@ For the choices with imaginary roots, square: from $\sqrt{x+4}+1=\sqrt{x-3}$ we 
     },
     "p-10a": {
       kind: "practice", slug: "2010-arml-local-individual-7", answer: "12", prompt: "Enter a number.",
-      solution: String.raw`When nothing changes, $N=\sqrt[4]{2010N}$. So $N^4=2010N$, and since $N\ne0$, $N^3=2010$. Now $12^3=1728$ and $13^3=2197$. So $\lfloor N\rfloor=12$.
+      solution: String.raw`When nothing changes, $N=\sqrt[4]{2010N}$. So $N^4=2010N$, and since $N\ne0$, $N^3=2010$. Now $12^3=1728$ and $13^3=2197$. So $N$ lies between $12$ and $13$, and $\lfloor N\rfloor$, the greatest integer that isn't larger than $N$, is $12$.
 
 That the numbers really settle can be seen, too. If the current number is $N\cdot c$, the next one is $N\cdot\sqrt[4]c$, and repeated fourth roots bring every positive $c$ to $1$.`
     },

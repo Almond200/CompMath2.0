@@ -16,7 +16,7 @@ Algebra uses this idea with letters. A letter stands for a number that we do not
 
 - Adding, multiplying and dividing whole numbers and fractions.
 - Negative numbers.
-- The area of a rectangle.
+- The area of a rectangle. Two later problems also use the Pythagorean theorem (G1.4).
 
 The first section repairs what is rusty. Try the first five Practice Problems of A1.1.1. If they are easy for you, read the section quickly and go on.`
   },
@@ -41,7 +41,7 @@ Parentheses come first, then powers, then multiplication and division from left 
 :::theorem thm-comp | Rules for exact computation | rules for exact computation
 - $a-(-b)=a+b$ and $(-a)(-b)=ab$.
 - $\dfrac{ak}{bk}=\dfrac ab$ for $b,k\ne0$. A common __factor__ of numerator and denominator cancels.
-- $\dfrac ab:\dfrac cd=\dfrac ab\cdot\dfrac dc$ for $b,c,d\ne0$.
+- $\dfrac ab\div\dfrac cd=\dfrac ab\cdot\dfrac dc$ for $b,c,d\ne0$.
 - In a sum the numbers can be added in any order, if each number keeps its sign. In a product the factors can be multiplied in any order.
 :::
 
@@ -1069,7 +1069,7 @@ This is choice (E).`
       kind: "practice", slug: "2016-amc-12a-7", answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Do not divide by $x+y+1$, because it can be $0$. Bring everything to one side and factor:
 $$(x^2-y^2)(x+y+1)=0,$$
-so $(x-y)(x+y)(x+y+1)=0$. The graph consists of the three lines $y=x$, $y=-x$ and $y=-x-1$, drawn in {{ref:fig:lines}}.
+so $(x-y)(x+y)(x+y+1)=0$. The graph of an equation is the set of all points $(x,y)$ for which it is true. Here it consists of the three lines $y=x$, $y=-x$ and $y=-x-1$, drawn in {{ref:fig:lines}}.
 
 {{fig:lines}}
 
