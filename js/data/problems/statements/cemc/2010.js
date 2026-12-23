@@ -191,7 +191,7 @@ Which one of the statements must be true?
 (A) $17.0$  (B) $25.0$  (C) $31.0$  (D) $17.7$  (E) $18.4$`, u: "https://cemc.uwaterloo.ca/sites/default/files/documents/2010/2010FermatContest.pdf" },
 "2010-fermat-contest-23": { s: String.raw`Let $t_n$ equal the integer closest to $\sqrt n$. For example, $t_1=t_2=1$ since $\sqrt1=1$ and $\sqrt2\approx1.41$ and $t_3=2$ since $\sqrt3\approx1.73$. The sum $\dfrac1{t_1}+\dfrac1{t_2}+\dfrac1{t_3}+\dfrac1{t_4}+\cdots+\dfrac1{t_{2008}}+\dfrac1{t_{2009}}+\dfrac1{t_{2010}}$ equals
 
-(A) $88\frac16$  (B) $88\frac12$  (C) $88\frac32$  (D) $88\frac13$  (E) $90$`, u: "https://cemc.uwaterloo.ca/sites/default/files/documents/2010/2010FermatContest.pdf" },
+(A) $88\frac16$  (B) $88\frac12$  (C) $88\frac23$  (D) $88\frac13$  (E) $90$`, u: "https://cemc.uwaterloo.ca/sites/default/files/documents/2010/2010FermatContest.pdf" },
 "2010-fermat-contest-24": { s: String.raw`Spheres can be stacked to form a tetrahedron by using triangular layers of spheres. Each sphere touches the three spheres below it. The diagrams show a tetrahedron with four layers and the layers of such a tetrahedron. An internal sphere in the tetrahedron is a sphere that touches exactly three spheres in the layer above. For example, there is one internal sphere in the fourth layer, but no internal spheres in the first three layers.
 
 @@fig:cemc/2010/fermat-24.png@@

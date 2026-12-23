@@ -5401,6 +5401,10 @@ window.MATH_EXTRA_KEYS = {
   "2026-umd-hsmc-part-i-9": "A"
  },
  "choiceAnswers": {
+  "2015-columbus-state-tournament-28": [
+   "A",
+   "B"
+  ],
   "2020-utah-state-math-contest-senior-4": [
    "C",
    "E"
@@ -5455,6 +5459,7 @@ window.MATH_EXTRA_KEYS = {
   "2015-columbus-state-tournament-31": "Practice ruling. The printed angles and lengths are incompatible. The angles give BD/AD ≈ 2.879 and the lengths give BD/AD = 3."
  },
  "notes": {
+  "2015-columbus-state-tournament-28": "Two values of x work. For x = 23 the sum is 4 + 5 = 9, which is the official answer A. For x = 7 the first root is 0, and the sum is 0 + 3 = 3, which is choice B. The squares of the two roots differ by 9, so only the pairs 4, 5 and 0, 3 are possible. Practice accepts A or B.",
   "2020-columbus-state-tournament-39": "The key gives E, which counts all seven solutions of 7x/2 = π/2 + kπ in [0, 2π]. At x = π both tan(x/2) and cot 3x are undefined, so the equation has 6 solutions.",
   "2015-utah-state-math-contest-junior-16": "The official solution requires only 3x − 2 ≥ 0 and gives D. The radicand is (x² − 1)(3x − 2), so x = 0 and x = −1 are also in the domain, which is [−1, 2/3] ∪ (1, ∞). Only B holds for every x in the domain.",
   "2015-utah-state-math-contest-senior-14": "The official solution requires only 3x − 2 ≥ 0 and gives D. The radicand is (x² − 1)(3x − 2), so x = 0 and x = −1 are also in the domain, which is [−1, 2/3] ∪ (1, ∞). Only B holds for every x in the domain.",
