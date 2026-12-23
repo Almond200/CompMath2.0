@@ -264,7 +264,7 @@ Multiplying everything out can be long. Look first.
 
 The time for a distance is distance divided by speed. A sentence about times becomes an equation with the speed in the denominator. Suppose that a ride of $60$ km takes one hour less at a speed that is $10$ km/h higher. With the slower speed $v$ we get
 $$\frac{60}v-\frac{60}{v+10}=1.$$
-Multiply by $v(v+10)$: $600=v^2+10v$, so $(v-20)(v+30)=0$. The story allows only $v=20$. In the same way, somebody who needs $a$ hours for a job does $\frac1a$ of it per hour (A1.3.3).
+Multiply by $v(v+10)$: $600=v^2+10v$, so $(v-20)(v+30)=0$. The story allows only $v=20$. In the same way, somebody who needs $a$ hours for a job does $\frac1a$ of it per hour (A1.3.2).
 
 {{item:c-eq}}
 
@@ -837,7 +837,7 @@ So the equation has no solution for $m=13$, $m=3$ and $m=-2$. Only the first of 
       title: "There and back along a moving line",
       solution: String.raw`Choose units: the army has the length $1$ and the speed $1$. It passes the bomb in the time $1$. Let $r$ be the speed of the runner.
 
-On the way to the rear the two move towards each other, with the relative speed $r+1$ (A1.3.3). On the way back the relative speed is $r-1$. In both cases the runner covers the length $1$ relative to the army. So
+On the way to the rear the two move towards each other, with the relative speed $r+1$ (A1.3.2). On the way back the relative speed is $r-1$. In both cases the runner covers the length $1$ relative to the army. So
 $$\frac1{r+1}+\frac1{r-1}=1.$$
 We solved this equation at the beginning of the section: $r=1\pm\sqrt2$. The runner must be faster than the army, so the ratio is $1+\sqrt2$.`
     },

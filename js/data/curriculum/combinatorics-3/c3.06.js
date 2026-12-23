@@ -27,7 +27,7 @@ Write $[x^n]F$ for the coefficient of $x^n$ in $F$. When objects have a size $n$
 $$F(x,y)=\sum_{n,k}a_{n,k}x^ny^k,$$
 where $y$ is the __marker__ of the statistic. Substituting for $y$ changes what is counted.
 
-:::theorem subs | Substituting for a marker | y=1 forgets, y=0 forbids, y+1 marks, derivatives sum
+:::theorem subs | Substituting for a marker
 1. $F(x,1)$ counts objects by size alone, and $F(x,0)$ counts the objects with statistic $0$.
 2. $F(x,1+y)=\sum_{n,j}N_{n,j}x^ny^j$, where $N_{n,j}=\sum_k\binom kja_{n,k}$ counts objects of size $n$ with $j$ of their hits marked. Conversely,
 
@@ -67,7 +67,7 @@ A product of series designs the objects: one factor for each independent choice,
 
 A power series is used here only as a sequence of coefficients: sums and products are computed coefficient by coefficient, and a coefficient of a product uses finitely many coefficients of the factors. Nothing about convergence is needed until a series is evaluated at a number.
 
-:::theorem inverse | Inverting a series | a constant term of 1 makes the inverse unique, by recursion
+:::theorem inverse | Inverting a series
 Let $A(x)=\sum a_nx^n$ with $a_0=1$. There is exactly one series $B(x)=\sum b_nx^n$ with $A(x)B(x)=1$, given by
 $$b_0=1,\qquad b_n=-\sum_{k=1}^na_kb_{n-k}\quad(n\ge1).$$
 In particular, if $Q(x)=1-c_1x-\cdots-c_dx^d$ and $P(x)$ is a polynomial, the coefficients $f_n$ of $P(x)/Q(x)$ satisfy $f_n=c_1f_{n-1}+\cdots+c_df_{n-d}$ for every $n>\deg P$.
@@ -77,7 +77,7 @@ __Proof.__ The coefficient of $x^n$ in $AB$ is $\sum_{k=0}^na_kb_{n-k}$. It must
 
 So "the generating function is $P/Q$" and "the sequence satisfies the recurrence read from $Q$, with initial values read from $P$" are the same statement. Closed forms come from factoring $Q$.
 
-:::theorem pole | Repeated poles | a pole of order k gives a polynomial of degree k-1 times a power
+:::theorem pole | Repeated poles
 1. $[x^n]\dfrac1{(1-\alpha x)^k}=\dbinom{n+k-1}{k-1}\alpha^n$.
 2. If $Q(x)=\prod_i(1-\alpha_ix)^{k_i}$ with distinct $\alpha_i$ and $\deg P<\deg Q$, then $[x^n]\frac{P}{Q}=\sum_ip_i(n)\alpha_i^n$, where $p_i$ is a polynomial of degree less than $k_i$.
 :::
@@ -111,7 +111,7 @@ Partial fractions divide by differences of roots, and the coefficients $\frac c{
 
 An infinite product like $\prod_{k\ge1}\frac1{1-x^k}$ is a series only because each coefficient is decided by finitely many factors.
 
-:::theorem stable | Working to a fixed degree | factors 1 + O(x^k) with k > n do not affect the coefficient of x^n
+:::theorem stable | Working to a fixed degree
 Let $f_1,f_2,\dots$ be series with $f_k=1+(\text{terms of degree at least }k)$. Then for each $n$, the coefficient of $x^n$ in $f_1f_2\cdots f_N$ is the same for every $N\ge n$. This common value defines $[x^n]\prod_{k\ge1}f_k$, and products, quotients and cancellations of such products may be checked degree by degree using only the factors with $k\le n$.
 :::
 
@@ -119,7 +119,7 @@ __Proof.__ For $N\ge n$, $f_1\cdots f_{N+1}=f_1\cdots f_N+f_1\cdots f_N\,(f_{N+1
 
 C2.8 used this to cancel $\prod(1+x^k)=\prod\frac{1-x^{2k}}{1-x^k}$. The same cancellation with $d$ in place of $2$ gives a family of identities.
 
-:::theorem glaisher | Parts not divisible by d | Glaisher's theorem; multiplicities less than d; base-d digits
+:::theorem glaisher | Parts not divisible by d
 For each $d\ge2$ and $n$, the partitions of $n$ with no part divisible by $d$ are as many as the partitions of $n$ in which no part appears $d$ or more times. A bijection sends a part $m$ (with $d\nmid m$) appearing $e$ times, where $e=\sum_ie_id^i$ in base $d$, to the parts $md^i$ appearing $e_i$ times each.
 :::
 
@@ -135,7 +135,7 @@ The bijection does not keep the number of parts. A part $m$ appearing $e$ times 
 
 A product formula can also be checked against a recursion. C3.4.2 drew a partition with at most $a$ parts, each at most $b$, in an $a\times b$ rectangle, and proved that the area polynomials satisfy $G_{a,b}=G_{a,b-1}+q^bG_{a-1,b}$ with $G_{0,b}=G_{a,0}=1$.
 
-:::theorem gauss | The rectangle product | the area polynomial of the a by b rectangle as a product
+:::theorem gauss | The rectangle product
 $$G_{a,b}(q)=\prod_{i=1}^a\frac{1-q^{b+i}}{1-q^i}.$$
 :::
 
@@ -160,13 +160,13 @@ For $a=b=3$, the product $\frac{(1-q^4)(1-q^5)(1-q^6)}{(1-q)(1-q^2)(1-q^3)}$ exp
 
 Many questions ask for $S_r=\sum_{k\equiv r\pmod m}a_k$, the coefficients of $F(x)=\sum a_kx^k$ grouped by exponent class. There are two ways to get them.
 
-:::theorem cyclic | Reducing modulo x^m - 1 | the remainder modulo x^m-1 lists the class sums
+:::theorem cyclic | Reducing modulo x^m - 1
 The remainder of $F(x)$ on division by $x^m-1$ is $\sum_{r=0}^{m-1}S_rx^r$. The remainder of a product is the remainder of the product of the remainders, so the class sums of $FG$ can be computed from those of $F$ and $G$ by multiplying and reducing exponents modulo $m$, with no division.
 :::
 
 __Proof.__ $x^k-x^r$ is divisible by $x^m-1$ when $k\equiv r\pmod m$, because $x^m\equiv1$ gives $x^k\equiv x^r$. So $F\equiv\sum_rS_rx^r$, and a polynomial of degree less than $m$ is its own remainder. For products, if $F\equiv R$ and $G\equiv T$ then $FG-RT=F(G-T)+(F-R)T$ is divisible by $x^m-1$. $\square$
 
-:::theorem filter | The roots-of-unity filter | average F over the m-th roots of unity
+:::theorem filter | The roots-of-unity filter
 Let $\omega=e^{2\pi i/m}$. Then
 $$S_r=\frac1m\sum_{j=0}^{m-1}\omega^{-jr}F(\omega^j).$$
 :::
@@ -183,7 +183,7 @@ __Proof.__ The right side is $\sum_ka_k\cdot\frac1m\sum_{j=0}^{m-1}\omega^{j(k-r
 
 When only a remainder modulo a prime $p$ is wanted, the coefficients themselves can be reduced first.
 
-:::theorem frob | Raising to the p-th power modulo p | (1+x)^p = 1+x^p modulo p, and Lucas's theorem
+:::theorem frob | Raising to the p-th power modulo p
 Let $p$ be prime. For polynomials with integer coefficients, $(F+G)^p\equiv F^p+G^p$ and $F(x)^p\equiv F(x^p)$ coefficientwise modulo $p$. In particular $(1+x)^p\equiv1+x^p$, and if $n=\sum n_ip^i$ and $k=\sum k_ip^i$ in base $p$, then
 $$\binom nk\equiv\prod_i\binom{n_i}{k_i}\pmod p.$$
 :::
@@ -228,7 +228,7 @@ The two markers of Section 1 and the filter work together: a derivative weights 
 A Dyck path of semilength $n$ has $n$ up steps and $n$ down steps and never goes below its starting level. A nonempty Dyck path splits uniquely at its first return to the starting level: an up step, a Dyck path, a down step, then a Dyck path. With $C(x)=\sum c_nx^n$ counting Dyck paths by semilength, this unique split says
 $$C(x)=1+xC(x)^2.$$
 
-:::theorem catalan | The Catalan equation | the unique power series solution and its coefficients
+:::theorem catalan | The Catalan equation
 The equation $C=1+xC^2$ has exactly one power series solution, and its coefficients are $c_n=\frac1{n+1}\binom{2n}n$. As a function, $C(x)=\frac{1-\sqrt{1-4x}}{2x}$.
 :::
 

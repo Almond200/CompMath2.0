@@ -242,4 +242,10 @@ assert good_a == [-4, 0]; V["ch-amc03"] = "C"; LETTER["2003-amc-12a-25"] = ("C",
 N13 = sum(1 for f in product(range(7), repeat=7) if len({f[f[i]] for i in range(7)}) == 1)
 assert N13 == 7399 == 7 * (1 + 6 * 31 + 15 * 50 + 20 * 6); V["ch-aime13"] = N13 % 1000
 
+# A2.1.7: the diagonal set of one table, and the claim for every table on a small set
+f = {1: {2, 3}, 2: {2, 4}, 3: {1, 2, 3}, 4: {1, 2, 3}}
+V["p-diag"] = sum(x_ for x_ in f if x_ not in f[x_]); assert V["p-diag"] == 5
+subs3 = [set(c) for k in range(4) for c in combinations(range(3), k)]
+assert all({i for i in range(3) if i not in t[i]} not in t for t in product(subs3, repeat=3))
+
 finish("algebra-2/A2.1", V, LETTER)

@@ -25,7 +25,7 @@ Dividing by the number of rotations fails because a periodic word has fewer dist
 
 A __symmetry group__ $G$ is a set of permutations of the positions (the beads of a ring, the cells of a grid, the faces of a solid) that contains the identity and is closed under composition and inverses. A symmetry $g$ moves a coloring $x$ to the coloring $g\cdot x$ that puts the color of each position $p$ on $g(p)$. Two colorings are __equivalent__ if a symmetry moves one to the other; the classes are the __orbits__, and $\operatorname{Stab}(x)=\{g:g\cdot x=x\}$ is the __stabilizer__ of $x$.
 
-:::theorem orbstab | Orbit and stabilizer | the size of a class times the number of symmetries fixing one member is the size of the group
+:::theorem orbstab | Orbit and stabilizer
 For every coloring $x$, $|G\cdot x|\cdot|\operatorname{Stab}(x)|=|G|$.
 :::
 
@@ -33,7 +33,7 @@ __Proof.__ Consider the map $g\mapsto g\cdot x$ from $G$ onto the orbit. If $g\c
 
 For words on a ring of $n$ positions under the $n$ rotations, the stabilizer of a word is the set of rotations by multiples of some $d$, where $d\mid n$ is the word's __least period__: the word is a primitive word of length $d$ repeated $\frac nd$ times, and its orbit has exactly $d$ members. A word whose least period is its length is __primitive__ ({{ref:fig:ring6}}).
 
-:::theorem primitive | Primitive words | every word is a power of one primitive word, and necklaces are counted period by period
+:::theorem primitive | Primitive words
 Let $P(d)$ be the number of primitive words of length $d$ in $k$ letters. Then $\sum_{d\mid n}P(d)=k^n$, so $P(n)=k^n-\sum_{d\mid n,\,d<n}P(d)$, and the number of orbits of words of length $n$ under rotation is $\sum_{d\mid n}\frac{P(d)}d$.
 :::
 
@@ -64,7 +64,7 @@ The same care applies when a symmetry is a witness rather than an equivalence: i
 
 Write $\operatorname{Fix}(g)$ for the set of colorings that $g$ fixes.
 
-:::theorem burnside | Burnside's lemma | the number of orbits is the average number of fixed colorings
+:::theorem burnside | Burnside's lemma
 The number of orbits is $\dfrac1{|G|}\sum_{g\in G}|\operatorname{Fix}(g)|$. More generally, if $w$ is a weight with the same value on all colorings of an orbit, the sum of $w$ over the orbits (one value per orbit) is $\dfrac1{|G|}\sum_{g\in G}\sum_{x\in\operatorname{Fix}(g)}w(x)$.
 :::
 
@@ -72,7 +72,7 @@ __Proof.__ Count the pairs $(g,x)$ with $g\cdot x=x$, weighted by $w(x)$. By sym
 
 The lemma replaces the question "how large is each class?" by "which colorings does each symmetry fix?", and a coloring is fixed by $g$ exactly when it is constant on each cycle of $g$.
 
-:::theorem rings | Rotations of a ring | the rotation by r has gcd(r,n) cycles of length n/gcd(r,n)
+:::theorem rings | Rotations of a ring
 On a ring of $n$ positions, rotation by $r$ splits the positions into $g=\gcd(r,n)$ cycles of length $\frac ng$. It fixes $k^g$ colorings in $k$ colors. It fixes a coloring that uses color $i$ exactly $a_i$ times only if $\frac ng$ divides every $a_i$, and then it fixes $\dbinom{g}{a_1g/n,\ \dots,\ a_kg/n}$ of them.
 :::
 
@@ -95,7 +95,7 @@ __Proof.__ The cycle of position $p$ is $p,p+r,p+2r,\dots$ modulo $n$, of length
 
 A __bracelet__ is a ring that may also be turned over: its group is the $2n$ symmetries of a regular $n$-gon, the $n$ rotations and $n$ reflections. To use {{ref:burnside}}, find the cycles of each reflection.
 
-:::theorem reflect | Cycles of a reflection | an axis through a bead fixes it; an axis between beads fixes none
+:::theorem reflect | Cycles of a reflection
 1. If $n$ is odd, each of the $n$ axes passes through one bead and the midpoint of the opposite side; its reflection fixes that bead and swaps the other beads in $\frac{n-1}2$ pairs.
 2. If $n$ is even, $\frac n2$ axes pass through two opposite beads (fixing both, with $\frac{n-2}2$ swapped pairs) and $\frac n2$ axes pass between beads (with $\frac n2$ swapped pairs and no bead fixed).
 :::
@@ -125,7 +125,7 @@ The same method works for any figure whose symmetries are known: list them, find
 
 The symmetries of a solid are rotations; a mirror image is a different object unless the problem says otherwise.
 
-:::theorem cube | The rotations of the cube | 24 rotations in five types
+:::theorem cube | The rotations of the cube
 The cube has exactly $24$ rotations: the identity; $6$ quarter turns and $3$ half turns about the axes through the centers of opposite faces; $8$ turns of $120^\circ$ about the axes through opposite vertices; and $6$ half turns about the axes through the midpoints of opposite edges.
 :::
 
@@ -156,7 +156,7 @@ When the colors are all different, only the identity fixes a coloring, every orb
 
 When neighboring positions may not share a color, or may not both be chosen, a fixed coloring must be constant on each cycle of the symmetry and must also obey the restriction. Both conditions can be read from a smaller graph.
 
-:::theorem quotient | Fixed colorings with restrictions | rebuild the adjacency on the cycles of the symmetry
+:::theorem quotient | Fixed colorings with restrictions
 Let $g$ be a symmetry that preserves the adjacency of the positions. Form the __quotient graph__: one vertex for each cycle of $g$, an edge between two cycles when some position of one is adjacent to some position of the other, and a __loop__ at a cycle that contains two adjacent positions. Then the colorings fixed by $g$ that obey a restriction on adjacent positions correspond to the colorings of the quotient graph that obey the same restriction, with a loop requiring a color to be allowed next to itself.
 :::
 

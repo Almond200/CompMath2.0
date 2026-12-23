@@ -621,14 +621,14 @@ possible output permutations.`
       kind: "checkpoint",
       q: String.raw`A coin is flipped $7$ times. In how many of the $2^7$ sequences are there strictly more heads than tails after every flip?`,
       answer: "20",
-      solution: String.raw`The first flip is a head; after it, the remaining $6$ flips must never put tails ahead of heads counted from that point. By {{ref:thm-ballot}}(c) with $m=3$ there are $\binom63=20$.`
+      solution: String.raw`The first flip is a head; after it, the remaining $6$ flips must never put tails ahead of heads counted from that point. By part (c) of {{ref:thm-ballot}} with $m=3$ there are $\binom63=20$.`
     },
     "ex-chmmc10": {
       kind: "example", slug: "2010-chmmc-fall-individual-15",
       title: "A probability by the ballot theorem",
       solution: String.raw`__The event.__ Draw out all the balls in a random order; Weiqing wins exactly when blue is ahead of red at some point of the full order, since stopping early does not change whether that happens. All $\binom{3967}{1957}$ orders of the colors are equally likely.
 
-__The complement.__ Red is never behind blue: by {{ref:thm-ballot}}(a) with $a=2010$ and $b=1957$, the orders number $\frac{2010-1957+1}{2011}\binom{3967}{1957}$. So the probability that she never wins is $\frac{54}{2011}$, and the probability that she wins is
+__The complement.__ Red is never behind blue: by part (a) of {{ref:thm-ballot}} with $a=2010$ and $b=1957$, the orders number $\frac{2010-1957+1}{2011}\binom{3967}{1957}$. So the probability that she never wins is $\frac{54}{2011}$, and the probability that she wins is
 $$1-\frac{54}{2011}=\frac{1957}{2011}.$$`
     },
     "ex-pumac21": {
@@ -645,13 +645,13 @@ so $|a|+|b|+|c|+|d|+|e|=16+1+13+0+1=31$.`
     "p-umd26": {
       kind: "practice", slug: "2026-umd-hsmc-part-i-13",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Tails is never behind heads over $6$ flips, with any final result. By {{ref:thm-ballot}}(c) with $m=3$, $\binom63=20$ of the $64$ sequences qualify: $\frac{20}{64}=\frac5{16}$, (A).`
+      solution: String.raw`Tails is never behind heads over $6$ flips, with any final result. By part (c) of {{ref:thm-ballot}} with $m=3$, $\binom63=20$ of the $64$ sequences qualify: $\frac{20}{64}=\frac5{16}$, (A).`
     },
     "p-ballot": {
       kind: "practice",
       problem: String.raw`A team wins a best-of-ten series of games $6$ to $4$ (all ten games are played). In how many orders could the results have come if the winning team was strictly ahead after every game?`,
       answer: "42", prompt: "Enter the number of orders.",
-      solution: String.raw`By {{ref:thm-ballot}}(b) with $a=6$, $b=4$: $\binom94-\binom93=126-84=42$, which is $\frac{6-4}{10}\binom{10}{6}=\frac{210}{5}$.`
+      solution: String.raw`By part (b) of {{ref:thm-ballot}} with $a=6$, $b=4$: $\binom94-\binom93=126-84=42$, which is $\frac{6-4}{10}\binom{10}{6}=\frac{210}{5}$.`
     },
     "c-rooms": {
       kind: "checkpoint",

@@ -241,11 +241,11 @@ When the restriction is that no member divides another, or that no member is a f
 
 {{item:ex-amc18}}
 
-{{item:pp-divide}}
-
 A bound and a construction that meet are a complete answer. When they do not meet, one of them can be improved: the groups were badly chosen, or a better set exists. A bound alone is not an answer, and an example alone is not an answer either.
 
 ### Practice
+
+{{item:pp-divide}}
 
 {{item:p-amc22}}
 

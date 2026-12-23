@@ -166,7 +166,7 @@ $$a_n=a_1r^{n-1}.$$
 
 {{fig:grow}}
 
-{{ref:fig:grow}} compares two sequences that start with $1$ and $2$. The arithmetic one grows by the same amount in each step. The geometric one grows by the same percentage, here by $100\%$, so its steps become longer and longer. A fixed percentage always means a geometric sequence (A1.3.7).
+{{ref:fig:grow}} compares two sequences that start with $1$ and $2$. The arithmetic one grows by the same amount in each step. The geometric one grows by the same percentage, here by $100\%$, so its steps become longer and longer. A fixed percentage always means a geometric sequence (A1.3.5).
 
 ### The sum
 

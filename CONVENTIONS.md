@@ -981,11 +981,13 @@ The Learn section is the twelve textbooks of the curriculum: Algebra, Geometry, 
 
 **The files.**
 - `js/data/curriculum/shelf.js` (books, chapters, sections) is generated from the specification by `tools/curriculum/build-shelf.py`; each book's folder holds its chapter files, `matter.js` and `review.js`.
-- `js/data/textbook-summary.js` is what the app loads at the start: each section's opening sentences, the cards it teaches or mentions, its topics, and each book's counts. `tools/curriculum/build-summary.cjs` generates it from the chapters and from `curriculum/data/section-links.json`, the hand-made list of each section's topics. Run it after a chapter changes (`tools/bump-versions.py --changed` does); the gates check it.
+- `js/data/textbook-summary.js` is what the app loads at the start: each section's opening sentences, the cards it teaches or mentions, its topics, the sections and cards to know before it, and each book's counts. `tools/curriculum/build-summary.cjs` generates it from the chapters and from `curriculum/data/section-links.json`, the hand-made list of each section's topics, prerequisite sections (`needs`) and prerequisite cards (`needCards`). It fails if a prerequisite does not exist, comes later than the section, or is a card the section itself teaches. Run it after a chapter changes (`tools/bump-versions.py --changed` does); the gates check it.
 - `js/data/problems/lesson-links.js` (topics and cards to sections) is generated from the summary by `tools/build-problem-catalog.cjs`. Topic pages, card pages, Arena and practice review take their links to sections from it, so no list of sections is kept by hand anywhere in the app.
 - `js/textbooks.js` draws the pages, answers and book search; `js/textbook-progress.js` stores progress; `css/textbooks.css` holds what the shared book view in `css/styles.css` lacks. A chapter's files load when a page of it opens; the book search and "Show sections and examples" load the whole book.
 
-**Adding or changing a section** means: edit the chapter file, give the section its topics in `curriculum/data/section-links.json`, and run the two generators. The search, topic pages, card pages, Statistics and recommendations then follow.
+**Adding or changing a section** means: edit the chapter file, give the section its topics, `needs` and `needCards` in `curriculum/data/section-links.json`, and run the two generators. The search, topic pages, card pages, Statistics and recommendations then follow.
+
+**About this lesson (owner, 2026-12-23).** Every section shows it between its teaching and its one `### Practice` heading, under a heading of the same size: What it teaches, Before you start, In numbers, What builds on it. `aboutHtml` in `js/textbooks.js` draws it. Topics and prerequisites come from the summary, "What builds on it" is `needs` read backwards, and the numbers are counted from the chapter and the problem ratings, so nothing else is kept by hand. Learning goals stay in the specification and are not shown (owner).
 
 **Addresses.**
 

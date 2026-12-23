@@ -234,9 +234,13 @@ Score each problem in two passes. First, validity: one point if the answer is ri
 
 {{item:c-score}}
 
-### The timed set
+### Revisiting a failed choice
 
-Allow $100$ minutes for the eight problems, in any order. Fill in the log for each.
+After the timed set below, return to each problem whose first choice failed, or whose log is incomplete. Change one hypothesis and solve again with the same log. The point is not the new answer. It is whether the decisive deduction still works, or which step it now needs. The last Practice Problem does this for {{ref:e-log}}.
+
+### Practice
+
+The first eight problems are the timed set. Allow $100$ minutes for them, in any order, and fill in the log for each. The last problem is for afterwards.
 
 {{item:p-rhombus}}
 
@@ -253,10 +257,6 @@ Allow $100$ minutes for the eight problems, in any order. Fill in the log for ea
 {{item:p-quad}}
 
 {{item:p-fourcircles}}
-
-### Revisiting a failed choice
-
-After the set, return to each problem whose first choice failed, or whose log is incomplete. Change one hypothesis and solve again with the same log. The point is not the new answer. It is whether the decisive deduction still works, or which step it now needs.
 
 {{item:p-revisit}}`
     }

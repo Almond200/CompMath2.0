@@ -476,7 +476,7 @@ __Condition.__ The grand prize is contained in the event of a prize, so $P(\text
       kind: "checkpoint",
       q: String.raw`A standard deck of $52$ cards is shuffled. What is the probability that the fifth card is an ace?`,
       answer: "1/13",
-      solution: String.raw`By {{ref:thm-exch}}(a) the fifth card is distributed like the first, which is an ace with probability $\frac4{52}=\frac1{13}$. The first four cards do not need to be considered.`
+      solution: String.raw`By part (a) of {{ref:thm-exch}} the fifth card is distributed like the first, which is an ace with probability $\frac4{52}=\frac1{13}$. The first four cards do not need to be considered.`
     },
     "c-first": {
       kind: "checkpoint",
@@ -515,7 +515,7 @@ __Condition.__ Both conditions say that neither Zack nor Andrew is on Mihir's te
     "p-socks": {
       kind: "practice", slug: "2026-amc-10a-12",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Imagine all $200$ socks removed in a random order. Exactly $2$ are left when the color of the $198$th sock is used up there, that is, when the last two socks have one color and the $198$th has the other. By {{ref:thm-exch}}(a), the last three socks are distributed like the first three, so the probability is
+      solution: String.raw`Imagine all $200$ socks removed in a random order. Exactly $2$ are left when the color of the $198$th sock is used up there, that is, when the last two socks have one color and the $198$th has the other. By part (a) of {{ref:thm-exch}}, the last three socks are distributed like the first three, so the probability is
 $$2\cdot\frac{100}{200}\cdot\frac{99}{199}\cdot\frac{100}{198}=\frac{50}{199},$$
 (D).`
     },
@@ -623,18 +623,18 @@ The probability is $\frac{86}{256}=\frac{43}{128}$, and $m+n=171$.`
       kind: "example",
       title: "An ordered report and an unordered one",
       problem: String.raw`One coin is fair; the other lands heads with probability $\frac34$. One of them is chosen at random and tossed three times. (a) The tosses are heads, heads, tails, in that order. What is the probability that the biased coin was chosen? (b) We are told only that exactly two of the three tosses were heads. Answer the same question. (c) In case (b), what is the probability that a fourth toss is heads?`,
-      solution: String.raw`__(a)__ Given each coin the tosses are independent, so by {{ref:thm-update}}(a) the likelihoods are $\bigl(\frac12\bigr)^3=\frac8{64}$ (fair) and $\bigl(\frac34\bigr)^2\frac14=\frac9{64}$ (biased). With equal priors the posteriors are $\frac8{17}$ and $\frac9{17}$; they add up to $1$.
+      solution: String.raw`__(a)__ Given each coin the tosses are independent, so by part (a) of {{ref:thm-update}} the likelihoods are $\bigl(\frac12\bigr)^3=\frac8{64}$ (fair) and $\bigl(\frac34\bigr)^2\frac14=\frac9{64}$ (biased). With equal priors the posteriors are $\frac8{17}$ and $\frac9{17}$; they add up to $1$.
 
 __(b)__ Under each coin, "exactly two heads" has $3$ times the probability of "heads, heads, tails", one for each position of the tail. The factor $3$ cancels, and the posteriors are again $\frac8{17}$ and $\frac9{17}$.
 
-__(c)__ By {{ref:thm-update}}(c), $P(\text{heads})=\frac8{17}\cdot\frac12+\frac9{17}\cdot\frac34=\frac{16}{68}+\frac{27}{68}=\frac{43}{68}$. Before any toss it was $\frac12\cdot\frac12+\frac12\cdot\frac34=\frac58$. Since $\frac58=\frac{85}{136}$ and $\frac{43}{68}=\frac{86}{136}$, two heads in three tosses moved the weights only slightly toward the biased coin.`
+__(c)__ By part (c) of {{ref:thm-update}}, $P(\text{heads})=\frac8{17}\cdot\frac12+\frac9{17}\cdot\frac34=\frac{16}{68}+\frac{27}{68}=\frac{43}{68}$. Before any toss it was $\frac12\cdot\frac12+\frac12\cdot\frac34=\frac58$. Since $\frac58=\frac{85}{136}$ and $\frac{43}{68}=\frac{86}{136}$, two heads in three tosses moved the weights only slightly toward the biased coin.`
     },
     "ex-aime14": {
       kind: "example", slug: "2014-aime-ii-6",
       title: "Two sixes, then a third",
-      solution: String.raw`__Update.__ The priors are $\frac12$ each. Given the die, the rolls are independent, so two sixes have likelihood $\frac1{36}$ for the fair die and $\bigl(\frac23\bigr)^2=\frac{16}{36}$ for the biased one. By {{ref:thm-update}}(a) the posteriors are $\frac1{17}$ and $\frac{16}{17}$.
+      solution: String.raw`__Update.__ The priors are $\frac12$ each. Given the die, the rolls are independent, so two sixes have likelihood $\frac1{36}$ for the fair die and $\bigl(\frac23\bigr)^2=\frac{16}{36}$ for the biased one. By part (a) of {{ref:thm-update}} the posteriors are $\frac1{17}$ and $\frac{16}{17}$.
 
-__Predict.__ By {{ref:thm-update}}(c),
+__Predict.__ By part (c) of {{ref:thm-update}},
 $$\begin{aligned}P(\text{third six})&=\frac1{17}\cdot\frac16+\frac{16}{17}\cdot\frac23\\&=\frac{1}{102}+\frac{64}{102}=\frac{65}{102},\end{aligned}$$
 so $p+q=167$.
 
@@ -652,7 +652,7 @@ __Posterior.__ The same die was rolled twice with probability $\frac{4+4}{4+4+6+
     "p-chmmc10": {
       kind: "practice", slug: "2010-chmmc-fall-individual-11",
       answer: "3/26", prompt: "Enter the probability.",
-      solution: String.raw`The hypotheses are the six possible weighted faces, each with prior $\frac16$. A given order of the results $1,2,3,4,5$ has likelihood $\bigl(\frac1{10}\bigr)^5$ if the weighted face is $6$, and $\frac12\bigl(\frac1{10}\bigr)^4=5\bigl(\frac1{10}\bigr)^5$ if it is one of $1,\dots,5$. The number of orders is the same under every hypothesis and cancels. So the posterior weights are $1:5:5:5:5:5$, and $P(6\text{ is weighted})=\frac1{26}$. By {{ref:thm-update}}(c), the next roll is a $6$ with probability $\frac1{26}\cdot\frac12+\frac{25}{26}\cdot\frac1{10}=\frac1{52}+\frac5{52}=\frac3{26}$.`
+      solution: String.raw`The hypotheses are the six possible weighted faces, each with prior $\frac16$. A given order of the results $1,2,3,4,5$ has likelihood $\bigl(\frac1{10}\bigr)^5$ if the weighted face is $6$, and $\frac12\bigl(\frac1{10}\bigr)^4=5\bigl(\frac1{10}\bigr)^5$ if it is one of $1,\dots,5$. The number of orders is the same under every hypothesis and cancels. So the posterior weights are $1:5:5:5:5:5$, and $P(6\text{ is weighted})=\frac1{26}$. By part (c) of {{ref:thm-update}}, the next roll is a $6$ with probability $\frac1{26}\cdot\frac12+\frac{25}{26}\cdot\frac1{10}=\frac1{52}+\frac5{52}=\frac3{26}$.`
     },
     "p-hmmt19": {
       kind: "practice", slug: "2019-hmmt-february-combinatorics-2",

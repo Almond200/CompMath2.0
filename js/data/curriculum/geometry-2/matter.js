@@ -36,12 +36,30 @@ Every section has worked Examples and Practice Problems, and every chapter ends 
 
 The book assumes Geometry I and the parts of Algebra I and II listed under {{go:front/prerequisites|Prerequisites}}, which also has a short self-check.` },
 
-    { slug: "how-to-use", title: "How to Use This Book", body: String.raw`### The parts of a chapter
+    { slug: "how-to-use", title: "How to Use This Book", body: String.raw`### Who this book is for
+
+The levels below are ratings on the scale that this app uses for its problems and, in Arena, for you. Read them against your rating in geometry, not your overall one: most students are stronger in one subject than in another.
+
+| Your rating | What to expect |
+|---|---|
+| Below 1100 | __Too early.__ Most Practice Problems would be out of reach. Read Geometry I first, above all similarity and circles. |
+| 1100 to 1400 | __A stretch.__ You are safe with similar triangles, but circles and trigonometry are recent. Go slowly, do the first Practice Problems of each section, and leave the Challenge Problems for a second reading. |
+| 1400 to 1900 | __The best fit.__ You solve the middle geometry problems of an AMC 10 or AMC 12, not the last ones. Read everything, and work most of the problems. |
+| 1900 to 2300 | __Useful in parts.__ Much is review. Try each chapter's Review Problems first, and read the sections behind the ones you miss. |
+| Above 2300 | __Probably too easy.__ Power of a point, cyclic quadrilaterals, the laws of sines and cosines and mass points are all routine. Go to Geometry III. |
+
+Half of the contest problems in this book are rated between 1500 and 2200; a quarter are easier and a quarter are harder. The first chapters are easier than the last, so a rating near the bottom of a band is no reason to wait.
+
+__Finding your rating.__ Arena's placement gives you a first rating in each subject, and every Arena round after it makes the rating more exact. Without a rating, use the descriptions in the table and the self-check on the Prerequisites page. You can also open a section in the middle of the book: if you solve about half of its Practice Problems, the book fits.
+
+__When the book does not match.__ The bands are advice, not a rule. A lower rating matters less if you know what the Prerequisites page lists, and a high one does not mean that you know every method here. The levels also differ between subjects, so the same volume of another subject may ask for more or less. A good companion to read beside this one is Algebra II.
+
+### The parts of a chapter
 
 Every chapter has the same parts, each on its own page.
 
 - __Introduction.__ A problem or a picture that the old methods cannot handle well, the chapter's plan, and a list headed "What you need" that names the earlier sections the chapter uses.
-- __Sections.__ Each teaches one idea: an explanation that starts from a question or a small case, the numbered statements (Theorems, Corollaries, Definitions), worked Examples, short Checkpoints, and Practice Problems.
+- __Sections.__ Each teaches one idea: an explanation that starts from a question or a small case, the numbered statements (Theorems, Corollaries, Definitions), worked Examples, short Checkpoints, and Practice Problems. Just above the Practice Problems, "About this lesson" lists the topics, cards and results of the section, what to know before it, its numbers, and the sections that build on it.
 - __Summary and next steps.__ The chapter's results in one place, with a note on where they are used next.
 - __Review Problems and Challenge Problems.__ Two problem sets that close the chapter.
 

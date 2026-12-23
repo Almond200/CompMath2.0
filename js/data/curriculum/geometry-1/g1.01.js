@@ -69,8 +69,6 @@ When two lines cross, the angles opposite each other are equal. They are called 
 
 __Proof.__ In {{ref:fig:vertical}}, angles 1 and 2 make a straight angle, and so do angles 2 and 3. So $\angle1=180^\circ-\angle2=\angle3$, and in the same way $\angle2=\angle4$. $\square$
 
-{{item:p-three}}
-
 ### Parallel lines
 
 Two lines in a plane are __parallel__, written $\ell\parallel m$, if they never meet. A line that crosses both is a __transversal__. It makes four angles with each line. In a figure, matching arrowheads on two lines mean that the lines are parallel.
@@ -126,6 +124,8 @@ The line $DE$ was not part of the triangle. We drew it because the three angles 
 Two quick consequences: a triangle has at most one angle that is right or obtuse, and in a right triangle the two acute angles are complementary. So a triangle is __acute__ (three acute angles), __right__ or __obtuse__. By its sides it is __isosceles__ if two sides are equal, __equilateral__ if all three are, and __scalene__ if no two are.
 
 ### Practice
+
+{{item:p-three}}
 
 {{item:p-line}}
 

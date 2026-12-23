@@ -148,4 +148,10 @@ def one(k): return k[0] if isinstance(k, list) and len(k) == 1 else k
 assert str(one(LIVE["2026-aime-ii-15"])).strip('"') == str(V["e-aime26"])
 assert (V["e-weight"], V["e-period"], V["e-mod"], V["e-modp"]) == (F(3, 14), 3, 10, 6)
 
+# C3.11.3: rotation classes in three colors listed; the seven workers listed in full
+V["p-three7"] = len({min(c_[i_:] + c_[:i_] for i_ in range(7)) for c_ in product(range(3), repeat=7)}) % 7
+seven = [p_ for p_ in permutations(range(7)) if all((p_[i_] - i_) % 7 > 1 for i_ in range(7))]
+V["p-seven"] = len(seven); assert len(seven) % 7 == 5 == sum(1 for p_ in seven if len({(p_[i_] - i_) % 7 for i_ in range(7)}) == 1)
+assert [F(14, j_) * comb(13 - j_, j_ - 1) for j_ in range(1, 8)] == [14, 77, 210, 294, 196, 49, 2]
+
 finish("combinatorics-3/C3.11", V, LETTER)

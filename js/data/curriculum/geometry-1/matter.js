@@ -38,12 +38,30 @@ Every section has worked Examples and Practice Problems, and every chapter ends 
 
 You need some algebra, listed under {{go:front/prerequisites|Prerequisites}} with a short self-check. The next volume, Geometry II, starts where this one ends.` },
 
-    { slug: "how-to-use", title: "How to Use This Book", body: String.raw`### The parts of a chapter
+    { slug: "how-to-use", title: "How to Use This Book", body: String.raw`### Who this book is for
+
+The levels below are ratings on the scale that this app uses for its problems and, in Arena, for you. Read them against your rating in geometry, not your overall one: most students are stronger in one subject than in another.
+
+| Your rating | What to expect |
+|---|---|
+| Below 600 | __Too early.__ Most Practice Problems would be out of reach. Read Chapters A1.1 and A1.2 of Algebra I first, since the book solves many figures with an equation. |
+| 600 to 900 | __A stretch.__ You know the area of a triangle and the Pythagorean theorem, and little more. Go slowly, do the first Practice Problems of each section, and leave the Challenge Problems for a second reading. |
+| 900 to 1400 | __The best fit.__ You solve the easier geometry on an AMC 8 or AMC 10 and get stuck when a line has to be drawn. Read everything, and work most of the problems. |
+| 1400 to 1700 | __Useful in parts.__ Much is review. Try each chapter's Review Problems first, and read the sections behind the ones you miss. |
+| Above 1700 | __Probably too easy.__ You find similar triangles and compute areas and circles without help. Go to Geometry II. |
+
+Half of the contest problems in this book are rated between 1000 and 1600; a quarter are easier and a quarter are harder. The first chapters are easier than the last, so a rating near the bottom of a band is no reason to wait.
+
+__Finding your rating.__ Arena's placement gives you a first rating in each subject, and every Arena round after it makes the rating more exact. Without a rating, use the descriptions in the table and the self-check on the Prerequisites page. You can also open a section in the middle of the book: if you solve about half of its Practice Problems, the book fits.
+
+__When the book does not match.__ The bands are advice, not a rule. A lower rating matters less if you know what the Prerequisites page lists, and a high one does not mean that you know every method here. The levels also differ between subjects, so the same volume of another subject may ask for more or less. A good companion to read beside this one is Algebra I.
+
+### The parts of a chapter
 
 Every chapter has the same parts, each on its own page.
 
 - __Introduction.__ A first question, the chapter's idea, and a list headed "What you need" that names what the chapter uses.
-- __Sections.__ Each teaches one idea: an explanation that starts from a question or a small case, the numbered statements (Theorems, Corollaries, Definitions) with their proofs, worked Examples, a Checkpoint, and Practice Problems.
+- __Sections.__ Each teaches one idea: an explanation that starts from a question or a small case, the numbered statements (Theorems, Corollaries, Definitions) with their proofs, worked Examples, a Checkpoint, and Practice Problems. Just above the Practice Problems, "About this lesson" lists the topics, cards and results of the section, what to know before it, its numbers, and the sections that build on it.
 - __Summary and next steps.__ The chapter's results in one place, the signals that call for them, the usual mistakes, and where the ideas are used next.
 - __Review Problems and Challenge Problems.__ Two problem sets that close the chapter.
 
@@ -96,9 +114,9 @@ Read the chapters in order the first time. If you know some of the material alre
 
 ### Algebra
 
-- Linear equations and inequalities in one unknown, such as $3x+20=110$ (A1.1).
+- Linear equations and inequalities in one unknown, such as $3x+20=110$ (A1.2).
 - Two linear equations with two unknowns, used from Chapter G1.5 on (A1.2).
-- Expanding $(x+y)^2$ and $(x-y)(x+y)$, and factoring simple quadratics (A1.4, A1.5). Used from Chapter G1.4 on. Where a quadratic equation appears, the solution shows how it is solved.
+- Expanding $(x+y)^2$ and $(x-y)(x+y)$, and factoring simple quadratics (A1.1, A1.5). Used from Chapter G1.4 on. Where a quadratic equation appears, the solution shows how it is solved.
 - Proportions: $\frac ab=\frac cd$ says the same as $ad=bc$ (A1.3).
 
 The codes such as A1.4 name chapters of Algebra I. That book need not come first. The two can be read side by side, with the first five chapters of Algebra I ahead of Chapter G1.4 here.

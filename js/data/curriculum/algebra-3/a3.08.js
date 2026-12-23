@@ -100,8 +100,6 @@ In general, two progressions $\frac{\pi}a\mathbb Z$ and $\frac\pi b\mathbb Z$ (w
 
 A substitution or a cancellation can add solutions where the original equation is undefined, or remove them. Before counting, list the angles where each side is defined. An equation with $\tan$ and $\cot$ loses the angles where either is undefined, even when a rewritten form is perfectly defined there.
 
-{{item:p-columbus20}}
-
 ### Symmetry from a single frequency
 
 In polar coordinates $x=r\cos\theta$, $y=r\sin\theta$, a product of linear forms becomes $r^n$ times a trigonometric polynomial in $\theta$. When that polynomial has a single frequency, its symmetries can be read off.
@@ -115,6 +113,8 @@ The map $\theta\mapsto2\theta$ is $T_2$ in disguise: $\cos2\theta=T_2(\cos\theta
 {{item:e-pumac09}}
 
 ### Practice
+
+{{item:p-columbus20}}
 
 {{item:p-amc25b}}
 

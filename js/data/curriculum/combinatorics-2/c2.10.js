@@ -683,14 +683,14 @@ So the probability is $\frac{245}{3^7}$, with $245$ not divisible by $3$, and $m
       kind: "checkpoint",
       q: String.raw`A fair coin is tossed $100$ times. What is the variance of the number of heads?`,
       answer: "25",
-      solution: String.raw`By {{ref:cor-stdvar}}(b), $100\cdot\frac12\cdot\frac12=25$; the standard deviation is $5$.`
+      solution: String.raw`By part (b) of {{ref:cor-stdvar}}, $100\cdot\frac12\cdot\frac12=25$; the standard deviation is $5$.`
     },
     "ex-lehigh21": {
       kind: "example", slug: "2021-lehigh-math-contest-23",
       title: "A prize that grows like a square",
       solution: String.raw`__Name the variable.__ The number $n$ of rolls before the first six is $T-1$, where $T$ is the geometric wait with $p=\frac16$. Then $E[n]=\frac{1-p}p=5$ ({{ref:thm-geomexp}}).
 
-__Variance.__ Shifting does not change the variance ({{ref:thm-varform}}), so by {{ref:cor-stdvar}}(d),
+__Variance.__ Shifting does not change the variance ({{ref:thm-varform}}), so by part (d) of {{ref:cor-stdvar}},
 $$\operatorname{Var}(n)=\operatorname{Var}(T)=\frac{5/6}{1/36}=30.$$
 
 __Second moment.__ By {{ref:thm-varform}}, $E[n^2]=\operatorname{Var}(n)+E[n]^2=30+25=55$ dollars. Squaring a mean of $5$ would give $25$; the spread more than doubles the prize.`
@@ -709,7 +709,7 @@ $$E[s^2]=\operatorname{Var}(s)+E[s]^2=80+3600=3680.$$`
       kind: "practice",
       problem: String.raw`Model A pays $X$, the number of heads in $20$ tosses of a fair coin. Model B tosses one fair coin and pays $Y=20$ for a head and $0$ for a tail. Both have expected value $10$. Find $\dfrac{\operatorname{Var}(Y)}{\operatorname{Var}(X)}$.`,
       answer: "20", prompt: "Enter the ratio.",
-      solution: String.raw`By {{ref:cor-stdvar}}(b), $\operatorname{Var}(X)=20\cdot\frac12\cdot\frac12=5$. By {{ref:thm-varform}} and {{ref:cor-stdvar}}(a), $\operatorname{Var}(Y)=20^2\cdot\frac14=100$. The ratio is $20$. Twenty independent small bets average out; one large bet does not.`
+      solution: String.raw`By part (b) of {{ref:cor-stdvar}}, $\operatorname{Var}(X)=20\cdot\frac12\cdot\frac12=5$. By {{ref:thm-varform}} and part (a) of {{ref:cor-stdvar}}, $\operatorname{Var}(Y)=20^2\cdot\frac14=100$. The ratio is $20$. Twenty independent small bets average out; one large bet does not.`
     },
     "p-sumdiff": {
       kind: "practice",
@@ -725,7 +725,7 @@ __Variance.__ By {{ref:thm-varsum}} and {{ref:c-var}}, $\operatorname{Var}(S)=\o
       kind: "practice",
       problem: String.raw`A permutation of $\{1,2,\dots,7\}$ is chosen uniformly at random, and $X$ is its number of fixed points. Find $E[X^2]$.`,
       answer: "2", prompt: "Enter $E[X^2]$.",
-      solution: String.raw`By {{ref:thm-fixed}} and {{ref:cor-stdvar}}(c), $E[X]=1$ and $\operatorname{Var}(X)=1$, so $E[X^2]=\operatorname{Var}(X)+E[X]^2=2$ ({{ref:thm-varform}}).`
+      solution: String.raw`By {{ref:thm-fixed}} and part (c) of {{ref:cor-stdvar}}, $E[X]=1$ and $\operatorname{Var}(X)=1$, so $E[X^2]=\operatorname{Var}(X)+E[X]^2=2$ ({{ref:thm-varform}}).`
     },
     "p-boxvar": {
       kind: "practice",
@@ -748,7 +748,7 @@ __States for $HT$.__ Now a head in state $H$ leaves the state at $H$ (the last t
 $$\begin{gathered}e_\varnothing=1+\tfrac12e_H+\tfrac12e_\varnothing,\\e_H=1+\tfrac12e_H.\end{gathered}$$
 So $e_H=2$ and $e_\varnothing=4$.
 
-__Finiteness.__ By {{ref:thm-pattern}}(b) both waits have finite expectation, so solving the equations was legitimate.`
+__Finiteness.__ By part (b) of {{ref:thm-pattern}} both waits have finite expectation, so solving the equations was legitimate.`
     },
     "c-hhh": {
       kind: "checkpoint",

@@ -468,4 +468,11 @@ V["ch-hmmt14"] = sp.simplify(d(A_, X_)); assert V["ch-hmmt14"] == R(65, 12)
 
 V = {kk: (v if isinstance(v, str) else (v if isinstance(v, sp.Basic) else sp.Integer(v))) for kk, v in V.items()}
 LETTER = {kk: (l, sp.nsimplify(v)) for kk, (l, v) in LETTER.items()}
+# G2.7.1: integer third sides; the points of a ray at a given distance from C
+V["p-sss"] = sum(1 for c_ in range(1, 40) if c_ < 17 and 10 < 7 + c_ and 7 < 10 + c_)
+def ssa_count(a_):
+    # B = t(cos 30, sin 30), C = (10, 0): t^2 - 10 sqrt3 t + 100 - a^2 = 0 with t > 0
+    t_ = sp.symbols("t"); return sum(1 for r_ in set(sp.solve(t_**2 - 10 * S(3) * t_ + 100 - a_**2, t_)) if r_.is_real and r_ > 0)
+V["p-ssa"] = sum(1 for a_ in range(1, 30) if ssa_count(a_) == 2)
+
 finish("geometry-2/G2.7", V, LETTER, {})

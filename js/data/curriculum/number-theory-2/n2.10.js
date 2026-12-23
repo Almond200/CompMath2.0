@@ -196,7 +196,7 @@ The signal is a number that changes in a simple way when a digit moves from one 
 {{item:p-aime06}}`
     },
     "N2.10.5": {
-      body: String.raw`Nothing in {{ref:thm-period}} or {{ref:thm-preperiod}} depends on the base being $10$. In base $b$ the primes that divide $b$ play the part of $2$ and $5$.
+      body: String.raw`Nothing in the theory of repeating decimals depends on the base being $10$. In base $b$ the primes that divide $b$ play the part of $2$ and $5$: they decide how many digits come before the repeating block, and the rest of the denominator decides how long the block is.
 
 :::theorem thm-baseperiod | Expansions in base b | period and preperiod in base b
 Let $b\ge2$, let $\frac aq$ be in lowest terms with $0<a<q$, and write $q=q_1q'$, where $q_1$ collects the prime powers of $q$ for the primes that divide $b$, and $\gcd(q',b)=1$. Then the base-$b$ expansion of $\frac aq$ has
@@ -204,11 +204,13 @@ $$t=\max_{p\mid q_1}\left\lceil\frac{v_p(q)}{v_p(b)}\right\rceil$$
 digits before its repeating block ($t=0$ if $q_1=1$), and the block has $\operatorname{ord}_{q'}(b)$ digits. If $q'=1$, the expansion ends after exactly $t$ digits.
 :::
 
-__Proof.__ $q_1\mid b^s$ exactly when $s\,v_p(b)\ge v_p(q)$ for every prime $p\mid q_1$, that is, when $s\ge t$. The proofs of {{ref:thm-period}} and {{ref:thm-preperiod}} then go through with $b$ in place of $10$: they used only that the base is a unit modulo $q'$, and that $b^e-1$ is coprime to every prime dividing the base. $\square$
+__Proof.__ $q_1\mid b^s$ exactly when $s\,v_p(b)\ge v_p(q)$ for every prime $p\mid q_1$, that is, when $s\ge t$. The proofs for decimals in Section N2.10.1 then go through with $b$ in place of $10$: they used only that the base is a unit modulo $q'$, and that $b^e-1$ is coprime to every prime dividing the base. $\square$
+
+{{item:ex-mixed}}
 
 {{item:c-base6}}
 
-__Recovering the denominator.__ {{ref:thm-baseperiod}} also runs backward. A purely periodic expansion with a block of $d$ digits equals $\frac B{b^d-1}$, so its reduced denominator $q$ divides $b^d-1$. The block has exactly $d$ digits when, in addition, $q\nmid b^e-1$ for every proper divisor $e$ of $d$. By N2.2.3 it is enough to check $e=\frac dp$ for the primes $p\mid d$. So "which denominators give period $d$" is a count of divisors of $b^d-1$, with the divisors of the smaller $b^e-1$ removed.
+__Recovering the denominator.__ The theorem also runs backward. A purely periodic expansion with a block of $d$ digits equals $\frac B{b^d-1}$, so its reduced denominator $q$ divides $b^d-1$. The block has exactly $d$ digits when, in addition, $q\nmid b^e-1$ for every proper divisor $e$ of $d$. By N2.2.3 it is enough to check $e=\frac dp$ for the primes $p\mid d$. So "which denominators give period $d$" is a count of divisors of $b^d-1$, with the divisors of the smaller $b^e-1$ removed.
 
 {{item:ex-amc19}}
 
@@ -518,6 +520,17 @@ For example $a=5$: $b\in\{1,5,9\}$ gives $c=8,5,2$; $a=7$: $b=3$ gives $c=10$, t
       kind: "practice", slug: "2006-aime-i-6",
       answer: "360", prompt: "Enter the number.",
       solution: String.raw`By {{ref:thm-block}} each element is $\frac{\overline{abc}}{999}$, and different triples give different numbers. There are $10\cdot9\cdot8=720$ triples of distinct digits, and each digit stands in each position in $72$ of them. So the sum of the numbers $\overline{abc}$ is $72\cdot45\cdot111=359640$, and the answer is $\frac{359640}{999}=360$.`
+    },
+    "ex-mixed": {
+      kind: "example",
+      title: "Digits before the block",
+      problem: String.raw`Without dividing, say how the base-$2$ expansion of $\frac5{12}$ is built. Then find it.`,
+      solution: String.raw`__The shape.__ $12=2^2\cdot3$, so $q_1=4$ and $q'=3$. Only the prime $2$ divides the base, so $t=\left\lceil\frac21\right\rceil=2$ digits come before the block. The block has $\operatorname{ord}_3(2)=2$ digits, since $2^2\equiv1\pmod3$.
+
+__The digits.__ Divide in base $2$: double the remainder at each step, and when the result reaches $12$, write $1$ and subtract $12$; otherwise write $0$. The remainders are $5\to10\to8\to4\to8\to\cdots$ and the digits are $0,1,1,0,1,0,\dots$, so
+$$\frac5{12}=0.01\overline{10}_2.$$
+
+__Check.__ The two leading digits give $\frac14$, and the block gives $\frac14\cdot\frac{2}{2^2-1}=\frac16$. Indeed $\frac14+\frac16=\frac5{12}$.`
     },
     "c-base6": {
       kind: "checkpoint",

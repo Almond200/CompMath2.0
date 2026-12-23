@@ -264,6 +264,10 @@ assert Fr(32, 127) > Fr(251, 1000) and Fr(32, 127) < Fr(252, 1000)
 assert sum(int(c) for k in range(100) if k != 98 for c in f"{k:02d}") == 883
 S99 = sum(k * 100 ** (98 - k) for k in range(99)); assert 9801 * (S99 + 1) == 10 ** 198 - 1
 
+# N2.10.5's first Example: 5/12 in base two by long division
+r_, ds_ = 5, []
+for _ in range(8): r_ *= 2; ds_.append(r_ // 12); r_ %= 12
+assert ds_ == [0, 1, 1, 0, 1, 0, 1, 0]
 if "--dry" in sys.argv:
     for k, v in V.items(): print(k, v)
     for k, v in LETTER.items(): print(k, v)

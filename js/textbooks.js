@@ -20,7 +20,7 @@
   "use strict";
   const STORE = "mq-learn2";
   let curPage = "", linkedHere = new Set();
-  let kit = null, chapter = null, chapterKey = null, bound = false, labels = {}, pageOfRef = {}, names = {}, book = null, chap = null;
+  let kit = null, chapter = null, chapterKey = null, bound = false, labels = {}, pageOfRef = {}, names = {}, titles = {}, aliases = {}, book = null, chap = null;
 
   // ---------- storage: one key, never overwritten if it cannot be read ----------
   // The matter index can also be loaded without a browser or its storage.
@@ -121,8 +121,8 @@
     return labelCache.get(key);
   }
   function buildLabels(b, ch) {
-    const L = labelsOf(b, ch) || { labels: {}, pageOfRef: {}, names: {} };
-    labels = L.labels; pageOfRef = L.pageOfRef; names = L.names;
+    const L = labelsOf(b, ch) || { labels: {}, pageOfRef: {}, names: {}, titles: {}, aliases: {} };
+    labels = L.labels; pageOfRef = L.pageOfRef; names = L.names; titles = L.titles; aliases = L.aliases || {};
   }
   // The front matter's self-check is numbered "Checkpoint 1", and the volume review "Review Problem 1":
   // they belong to no chapter.
@@ -134,7 +134,7 @@
     return out;
   }
   function computeLabels(b, ch, data) {
-    const labels = {}, pageOfRef = {}, names = {}, titles = {}, stmts = [], examples = [], items = [];
+    const labels = {}, pageOfRef = {}, names = {}, titles = {}, aliases = {}, stmts = [], examples = [], items = [];
     const n = chapterNum(ch), count = {};
     const next = kind => (count[kind] = (count[kind] || 0) + 1);
     const visit = (src, page) => {
@@ -145,8 +145,11 @@
         else if (m[2]) { if (!labels["fig:" + m[2]]) { labels["fig:" + m[2]] = `Figure ${n}.${next("fig")}`; pageOfRef["fig:" + m[2]] = page; } }
         else {
           labels[m[4]] = `${STATEMENT[m[3]]} ${n}.${next("statement")}`; pageOfRef[m[4]] = page;
-          names[m[4]] = (m[6] || m[5] || "").trim() || labels[m[4]];
+          // "name in prose; other names": the text cites the first, the book's search finds them all.
+          const known = (m[6] || "").trim();
           titles[m[4]] = (m[5] || "").trim();
+          names[m[4]] = known.split(";")[0].trim() || titles[m[4]] || labels[m[4]];
+          if (known) aliases[m[4]] = known;
           stmts.push({ id: m[4], kind: m[3], page });
         }
       }
@@ -166,25 +169,38 @@
       if (info.items) info.items.forEach(id => item(id, page, page));
       else visit(info.body, page);
     });
-    return { labels, pageOfRef, names, titles, stmts, examples, items };
+    return { labels, pageOfRef, names, titles, aliases, stmts, examples, items };
   }
-  function refHtml(id) {
+  // How the text cites a theorem, corollary, lemma or definition, so that it reads as English
+  // wherever it stands (owner, 2026-12-23): by its name after an article ("by the law of cosines"), in
+  // parentheses of its own, or when the name needs no article ("Ptolemy's theorem"); otherwise by its
+  // number and title, as its heading prints them ("By Theorem 10.7 (Expansions in base $b$)").
+  function citeText(id, before) {
+    const label = labels[id], name = names[id], title = titles[id], known = aliases[id];
+    // A list of results shares its first article: "by the {{ref:a}} and {{ref:b}}".
+    const lead = before.replace(/<[^>]*>|[\u0001\u0002]/g, "").replace(/\$[^$]*\$/g, "x").replace(/(?:\{\{ref:[\w-]+\}\}(?:,? and |,? or |, ))+$/, "");
+    const own = /\(\s*$/.test(lead), inside = lead.split("(").length > lead.split(")").length;
+    if (known && (own || /\b(?:the|an?|this|that|our|its|same|general|are)\s+$/i.test(lead) || /^(?:the|an?) /.test(name) || /^[A-Z][^ ]*['\u2019]s? /.test(name))) return name;
+    if (!title) return label;
+    return own ? `${label}, ${title}` : inside ? label : `${label} (${title})`;
+  }
+  function refHtml(id, before) {
     const label = labels[id];
     if (!label) return `[${esc(id)}]`;
     const anchor = "cp-" + id.replace(/^fig:/, "fig-");
-    // A theorem, corollary, lemma or definition is cited by its name, with its number on hover;
-    // items and figures by their label.
-    const named = names[id];
-    // A statement's name is a link only while the result is new (owner, 2026-11-28): at its first
+    // Items and figures are cited by their label; a statement by its name or its number and title.
+    const cite = names[id] ? citeText(id, before || "") : label;
+    // A cited statement is a link only while the result is new (owner, 2026-11-28): at its first
     // mention on a page, on the statement's own page and the next two. After that the reader has
-    // used it enough, and the name is plain text.
-    if (named) {
+    // used it enough, and the citation is plain text. A bare number is always a link.
+    if (cite !== label) {
       const order = pagesOf(chap), at = order.indexOf(curPage), home = order.indexOf(pageOfRef[id]);
       const fresh = isSection(curPage) || curPage === "" ? at - home <= 2 : false;
-      if (!fresh || linkedHere.has(id)) return `<span class="cp-name">${inline(named)}</span>`;
+      if (!fresh || linkedHere.has(id)) return `<span class="cp-name">${inline(cite)}</span>`;
       linkedHere.add(id);
     }
-    return `<a class="cp-ref" href="${hashFor(book, chap, pageOfRef[id])}" data-cp-anchor="${anchor}"${named ? ` title="${esc(label)}"` : ""}>${named ? inline(named) : esc(label)}</a>`;
+    const hint = cite === label ? names[id] ? plain(titles[id] || "") : "" : label;
+    return `<a class="cp-ref" href="${hashFor(book, chap, pageOfRef[id])}" data-cp-anchor="${anchor}"${hint ? ` title="${esc(hint)}"` : ""}>${cite === label ? esc(label) : inline(cite)}</a>`;
   }
 
   // A place anywhere in the book, for the front and back matter: "G2.7" (a chapter), "G2.7.3" (a
@@ -223,10 +239,12 @@
     // Bold may contain math ("__The power of $E$.__"), so it is converted before the text is split on math.
     const glued = esc(src).replace(/__([\s\S]+?)__/g, "<strong>$1</strong>")
       .replace(/(\$[^$]+\$)([.,;:!?)]+)/g, (m, math, punct) => `\u0001${math}${punct}\u0002`);
+    let done = 0;
     return glued.split(/(\$\$[\s\S]*?\$\$|\$[^$]+\$)/).map((part, i) => {
+      const from = done; done += part.length;
       if (i % 2) return part;
       return part
-        .replace(/\{\{ref:([\w:-]+)\}\}/g, (m, id) => refHtml(id))
+        .replace(/\{\{ref:([\w:-]+)\}\}/g, (m, id, at) => refHtml(id, glued.slice(0, from + at)))
         .replace(/\[\[([a-z0-9-]+)\]\]/g, (m, id) => {
           const name = kit && kit.cardName(id);
           return name ? `<a class="card-link" href="#/f/${id}" data-card="${id}">${esc(name)}</a>` : m;
@@ -707,6 +725,66 @@
     const gen = { glossary: () => glossaryHtml(b, M), theorems: () => theoremsHtml(b), index: () => indexHtml(b, M), sources: () => sourcesHtml(b) }[page];
     return `${head}<div class="detail-body lp-body cp-matter cp-${page}">${gen()}</div>`;
   }
+  // ---------- about this lesson ----------
+  // Between a section's teaching and its Practice Problems (owner, 2026-12-23): what it teaches, what to
+  // know before it, its numbers, and the sections that build on it. The topics, cards and sections come
+  // from curriculum/data/section-links.json through the summary; everything else is counted here from
+  // the chapter and the problem ratings, so it is never out of date.
+  let laterSections = null;
+  function buildsOn(code) {
+    if (!laterSections) {
+      laterSections = new Map();
+      Object.entries(root.MATH_TEXTBOOK_SUMMARY.sections).forEach(([id, row]) => row[4].forEach(need => {
+        if (!laterSections.has(need)) laterSections.set(need, []);
+        laterSections.get(need).push(id);
+      }));
+    }
+    // The same book's sections first, then the other books' in the shelf's order.
+    const own = id => id.split(".")[0] === code.split(".")[0] ? 0 : 1;
+    return (laterSections.get(code) || []).slice().sort((x, y) => own(x) - own(y));
+  }
+  function minutesText(m) {
+    if (m < 55) return `about ${Math.max(5, Math.round(m / 5) * 5)} minutes`;
+    const halves = Math.round(m / 30);
+    return `about ${Math.floor(halves / 2) || ""}${halves % 2 ? "\u00bd" : ""} ${halves <= 2 ? "hour" : "hours"}`;
+  }
+  function aboutHtml(b, ch, page, code) {
+    const [, taught, , topics, needs, needCards] = root.MATH_TEXTBOOK_SUMMARY.sections[code];
+    const L = labelsOf(b, ch), here = L.items.filter(id => L.pageOfRef[id] === page).map(id => chapter.items[id]);
+    const practice = here.filter(it => it.kind === "practice"), contest = practice.filter(it => it.slug);
+    const of = kind => here.filter(it => it.kind === kind).length, plural = (n, one, many) => `${n} ${n === 1 ? one : many || one + "s"}`;
+    const list = rows => `<ul>${rows.map(r => `<li>${r}</li>`).join("")}</ul>`;
+    const lesson = id => { const p = byCode(id); return `<a class="cp-ref" href="${p.href}">${esc(id)}</a> ${inline(p.title)}`; };
+    const card = id => { const name = kit.cardName(id); return name ? `<a class="card-link" href="#/f/${id}" data-card="${id}">${esc(name)}</a>` : ""; };
+    const cards = ids => ids.map(card).filter(Boolean);
+    const row = (label, rows, none) => `<dt>${label}</dt><dd>${rows.length ? list(rows) : `<p class="cp-about-none">${none}</p>`}</dd>`;
+    const results = L.stmts.filter(x => x.page === page).map(x => `<a class="cp-ref" href="${hashFor(b, ch, page)}" data-cp-anchor="cp-${x.id}">${esc(L.labels[x.id])}</a> ${inline(L.titles[x.id] || "")}`);
+    // The numbers. The time uses Arena's minutes for each rating; unrated problems count as the lesson's average.
+    const ratings = contest.map(it => (kit.problem(it.slug) || {}).elo).filter(Number.isFinite).sort((x, y) => x - y);
+    const families = new Map();
+    contest.forEach(it => { const p = kit.problem(it.slug); if (p) families.set(p.fam, (families.get(p.fam) || 0) + 1); });
+    const sources = [...families].sort((x, y) => y[1] - x[1] || x[0].localeCompare(y[0])), more = sources.slice(4).reduce((n, x) => n + x[1], 0);
+    const facts = [["Practice Problems", contest.length && contest.length < practice.length ? `${practice.length} (${contest.length} from contests)` : String(practice.length)]];
+    if (practice.length && !contest.length) facts.push(["Drawn from", "Written for this book"]);
+    if (sources.length) facts.push(["Drawn from", sources.slice(0, 4).map(([fam, n]) => `${esc(fam)} (${n})`).join(", ") + (more ? `, others (${more})` : "")]);
+    if (ratings.length) {
+      facts.push(["Ratings", ratings.length === 1 ? String(ratings[0]) : `${ratings[0]} to ${ratings[ratings.length - 1]}, middle ${ratings[ratings.length >> 1]}`]);
+      facts.push(["Time to solve them", minutesText(ratings.reduce((sum, elo) => sum + kit.minutes(elo), 0) * practice.length / ratings.length)]);
+    }
+    facts.push(["In the text", [of("example") && plural(of("example"), "Example"), of("checkpoint") && plural(of("checkpoint"), "Checkpoint")].filter(Boolean).join(", ") || "No Examples"]);
+    const proofs = practice.filter(it => it.proof).length, hints = practice.filter(it => (it.hints || []).length).length;
+    if (proofs) facts.push(["Proofs to write", String(proofs)]);
+    if (hints) facts.push(["Problems with a hint", String(hints)]);
+    const later = buildsOn(code), shown = later.slice(0, 6), rest = later.slice(6);
+    const front = matterUnits(b).front;
+    const part = (title, body) => `<div class="cp-about-part"><h6>${title}</h6>${body}</div>`;
+    return `<section class="cp-about" aria-labelledby="cp-about-h"><h5 class="try-sub body-sub" id="cp-about-h">About this lesson</h5><div class="cp-about-grid">
+      ${part("What it teaches", `<dl>${row("Topics", topics.map(kit.topicLink).filter(Boolean), "Mixed: it draws on the whole book.")}${row("Cards", cards(taught), "No card of its own.")}${results.length ? row("Results", results, "") : ""}</dl>`)}
+      ${part("Before you start", `<dl>${row("Lessons that lead here", needs.map(lesson), `None. The <a class="cp-ref" href="${hashFor(b, front, "prerequisites")}">Prerequisites</a> page lists what the book assumes.`)}${row("Cards to understand first", cards(needCards), "None.")}</dl>`)}
+      ${part("In numbers", `<dl class="cp-about-facts">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>`)}
+      ${part("What builds on it", later.length ? list(shown.map(lesson)) + (rest.length ? `<details><summary>${plural(rest.length, "more lesson")}</summary>${list(rest.map(lesson))}</details>` : "") : '<p class="cp-about-none">No later lesson depends on it directly.</p>')}
+    </div></section>`;
+  }
   function mainHtml(b, ch, page, info) {
     if (ch.matter) return matterHtml(b, ch, page, info);
     const num = chapterNum(ch);
@@ -727,8 +805,11 @@
       return `${note}<h1 class="learn-h">${esc(info.title)}</h1><p class="learn-note">${lead}</p>
         <div class="detail-body lp-body">${info.items.map(itemHtml).join("")}</div>`;
     }
+    if (!isSection(page)) return `${note}<h1 class="learn-h"><span class="lb-code">${esc(info.code)}</span> ${esc(info.title)}</h1><div class="detail-body lp-body">${text(info.body)}</div>`;
+    // Every section teaches first and ends with one Practice heading; the facts about the lesson stand between them.
+    const [teach, practice] = String(info.body || "").split(/^### Practice[ \t]*$/m);
     return `${note}<h1 class="learn-h"><span class="lb-code">${esc(info.code)}</span> ${esc(info.title)}</h1>
-      <div class="detail-body lp-body">${text(info.body)}</div>${isSection(page) ? kit.practiceHtml(info.code) : ""}`;
+      <div class="detail-body lp-body">${text(teach)}${aboutHtml(b, ch, page, info.code)}${practice === undefined ? "" : text("### Practice\n" + practice)}</div>${kit.practiceHtml(info.code)}`;
   }
 
   // ---------- addresses ----------
@@ -800,7 +881,7 @@
     curPage = at.page; linkedHere = new Set();
     if (!chap) {
       chapter = null; chapterKey = book.id;
-      labels = {}; pageOfRef = {}; names = {};
+      labels = {}; pageOfRef = {}; names = {}; titles = {}; aliases = {};
       $content.innerHTML = shellHtml(book, null, "", contentsHtml(book));
       const art = $content.querySelector(".cp-root");
       kit.wireRail(art); typeset(art);
@@ -858,13 +939,13 @@
   }
   // A chapter page's markup alone, for the textbook screen in Settings.
   function previewHtml(at, drawer) {
-    const was = [book, chap, chapter, chapterKey, curPage, linkedHere, labels, pageOfRef, names];
+    const was = [book, chap, chapter, chapterKey, curPage, linkedHere, labels, pageOfRef, names, titles, aliases];
     book = at.book; chap = at.unit; curPage = at.page; linkedHere = new Set();
     chapterKey = book.id + "/" + chap.id; chapter = chapterData(book, chap);
     buildLabels(book, chap);
     // The app's page has its own main heading.
     const html = shellHtml(book, chap, curPage, mainHtml(book, chap, curPage, pageInfo(chapter, chap, curPage))).replace(/<(\/?)h1\b/g, "<$1h2");
-    [book, chap, chapter, chapterKey, curPage, linkedHere, labels, pageOfRef, names] = was;
+    [book, chap, chapter, chapterKey, curPage, linkedHere, labels, pageOfRef, names, titles, aliases] = was;
     return drawer ? html.replace('<div class="lp-grid">', '<div class="lp-grid has-drawer">').replace('<aside class="lp-drawer" aria-label="Card" hidden></aside>', () => `<aside class="lp-drawer" aria-label="Card">${drawer}</aside>`) : html;
   }
   // A cross-reference opens its page at the target. Archive statements, figures and math above the
@@ -1086,7 +1167,7 @@
         if (!isSection(page)) { add("section", `Section ${info.code}`, info.title, c.title, hashFor(b, c, page), null, { nums, sub: page || "intro" }); return; }
         const sec = c.sections[+page - 1], body = info.body || "";
         const key = [...bodyTerms(body), ...(placed.get(sec.id) || [])];
-        L.stmts.filter(x => x.page === page).forEach(x => key.push(L.titles[x.id] || "", L.names[x.id] || ""));
+        L.stmts.filter(x => x.page === page).forEach(x => key.push(L.titles[x.id] || "", (L.aliases || {})[x.id] || ""));
         // Acronyms come from the terms, not from Example titles ("Couples at a round table" is no "crt").
         const phrases = [...new Set(key.map(norm).filter(Boolean))];
         L.items.filter(id2 => L.pageOfRef[id2] === page && data.items[id2] && data.items[id2].title).forEach(id2 => key.push(data.items[id2].title));
@@ -1094,7 +1175,7 @@
         add("section", `Section ${sec.id}`, sec.title, c.title, hashFor(b, c, page), null, { nums, key: keyN, prose: norm(prose(body)), phrases });
       });
       L.stmts.forEach(x => add("statement", L.labels[x.id], L.titles[x.id] || L.names[x.id], L.names[x.id], hashFor(b, c, x.page), "cp-" + x.id,
-        { sub: x.kind, label: L.labels[x.id], nums: numsOf(L.labels[x.id]), phrases: [norm(L.titles[x.id] || ""), norm(L.names[x.id] || "")] }));
+        { sub: x.kind, label: L.labels[x.id], nums: numsOf(L.labels[x.id]), phrases: [norm(L.titles[x.id] || ""), norm((L.aliases || {})[x.id] || "")] }));
       L.items.forEach(id => {
         const it = data.items[id], info = pageInfo(data, c, L.pageOfRef[id]);
         if (it) addItem(b, c, L, id, it, info ? `${info.code} ${info.title}` : "", numsOf, hashFor(b, c, L.pageOfRef[id]));

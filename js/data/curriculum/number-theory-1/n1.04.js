@@ -23,7 +23,7 @@ So the whole question is: which numbers have an odd number of divisors? For this
 - The divisor pairs $d\cdot\frac nd=n$ and the floor (N1.1, N1.2).
 - Exponents, and squares and cubes read from them (N1.2).
 - Coprime numbers, gcd and lcm (N1.3).
-- Sums of consecutive integers (A1.3) and factoring (A1.1). For a few problems: quadratic equations (A1.5).`
+- Sums of consecutive integers (A1.9) and factoring (A1.1). For a few problems: quadratic equations (A1.5).`
   },
   sections: {
     "N1.4.1": {

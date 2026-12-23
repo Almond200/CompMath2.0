@@ -17,7 +17,7 @@ This chapter separates those two kinds of information. Sections 1 to 3 build the
 
 ### From Geometry II to Geometry III
 
-Geometry II used vectors to describe lines and ratios (G2.13), took the determinant as a signed area (G2.13.4), and met mass points and Routh's theorem through ratios on cevians (G2.14). Chapter G3.2 gave each point a triple of signed area coordinates and found the distance from the circumcenter in those coordinates. Chapter G3.6 chose axes to remove a constraint. Here the reference triangle supplies the coordinates, and we decide which questions may be moved to a simpler triangle and which must keep the original lengths.
+Geometry II used vectors to describe lines and ratios (G2.13), took the determinant as a signed area (G2.13.4), and met mass points and Routh's theorem through ratios on cevians (G2.8). Chapter G3.2 gave each point a triple of signed area coordinates and found the distance from the circumcenter in those coordinates. Chapter G3.6 chose axes to remove a constraint. Here the reference triangle supplies the coordinates, and we decide which questions may be moved to a simpler triangle and which must keep the original lengths.
 
 ### What you need
 
@@ -25,7 +25,7 @@ Geometry II used vectors to describe lines and ratios (G2.13), took the determin
 - Area coordinates, their reconstruction formula, and the circumcenter distance formula (G3.2.1–2).
 - Products of ratios on cevians, and isogonal cevians with the symmedian (G3.2.7, G2.8.3, G2.8.8).
 - Closed polygons with prescribed edge directions (G3.5.6).
-- Mass points and Routh's theorem (G2.14.2), and determinants of three by three matrices (A2.21.2–3).
+- Mass points and Routh's theorem (G2.8.2, G2.8.5), and determinants of three by three matrices (A2.21.2–3).
 - Stretching one axis (G3.6.1).`
   },
   sections: {
@@ -569,7 +569,7 @@ $$\tfrac{11}8(120+220+180)=\boxed{715}.$$
 $$\begin{aligned}X&=AD\cap BE=(1:4:2),\\Y&=BE\cap CF=(2:1:4),\\Z&=CF\cap AD=(4:2:1).\end{aligned}$$
 Each row sums to $7$, so by {{ref:area-det}}
 $$\frac{[XYZ]}{[ABC]}=\frac1{7^3}\det\begin{pmatrix}1&4&2\\2&1&4\\4&2&1\end{pmatrix}=\frac{49}{343}=\frac17.$$
-The answer is $\boxed{7}$ ({{ref:fig:smt11}}). This is the case of Routh's theorem (G2.14.2) with all three ratios equal to $2$.
+The answer is $\boxed{7}$ ({{ref:fig:smt11}}). This is the case of Routh's theorem (G2.8.5) with all three ratios equal to $2$.
 
 {{fig:smt11}}`
     },

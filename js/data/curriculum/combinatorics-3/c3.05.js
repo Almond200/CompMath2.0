@@ -26,7 +26,7 @@ A __state model__ has a finite set of states, a starting weight $u_s$ and a fina
 
 The model is __sufficient__ for a family of objects if each object corresponds to exactly one history and its weight is the weight of the history: the state must determine which next steps are allowed and what each one completes.
 
-:::theorem lump | Merging states | equal total weight into each class and equal final weights
+:::theorem lump | Merging states
 Partition the states into classes. Suppose that for any two states $s,s'$ in the same class and every class $C$,
 $$\sum_{t\in C}w(s,t)=\sum_{t\in C}w(s',t),$$
 and that $v_s=v_{s'}$. Then the merged model, whose states are the classes, with $w(C',C)$ the common value of $\sum_{t\in C}w(s,t)$ for $s\in C'$, starting weight $u_{C'}=\sum_{s\in C'}u_s$ and final weight $v_{C'}$ the common $v_s$, has the same total weight $u^{\mathsf T}A^nv$ for every $n$.
@@ -53,7 +53,7 @@ The theorem says nothing about histories that must return to where they started:
 
 A recurrence comes from cutting each object into a first (or last) block and the rest. It is correct only if every object has exactly one such cut. The safest cuts are defined by a first event: the first return to a level, the first point that is matched, the first column where a tiling has a straight edge.
 
-:::lemma cut | Cutting at a first event | a cut defined by a first event is unique, and the pieces are independent
+:::lemma cut | Cutting at a first event
 Suppose every object of size $n\ge1$ has a well-defined first position at which a given event happens, and removing the part up to that position leaves an object of the same family. Then the objects correspond to the pairs (first block, rest), and the count is $f_n=\sum_kb_kf_{n-k}$, where $b_k$ counts the first blocks of size $k$ and $f_0=1$ counts the empty object.
 :::
 
@@ -80,7 +80,7 @@ The empty object counts $1$, not $0$: it is the rest when the first block is the
 
 On a ring there is no first position. A rooted cyclic word (positions $1,\dots,n$ with $n$ next to $1$) corresponds to a closed history $s_0,s_1,\dots,s_n=s_0$, and the closed histories are counted by $\operatorname{tr}A^n=\sum_s(A^n)_{ss}$.
 
-:::theorem trace | Counting rings by the trace | the trace counts each ring once for each consistent starting state
+:::theorem trace | Counting rings by the trace
 Suppose each rooted cyclic word is read by the model as a closed history, and let $m(w)$ be the number of closed histories that read $w$. Then $\operatorname{tr}A^n=\sum_wm(w)$. In particular $\operatorname{tr}A^n$ counts the rooted cyclic words when every word has exactly one consistent hidden starting state.
 :::
 
@@ -107,7 +107,7 @@ The danger is a word that two different closed histories read. Usually the state
 
 When two states are interchangeable, the transfer matrix has the form $\begin{pmatrix}a&b\\b&a\end{pmatrix}$, and it is easiest to follow the sum and the difference of the two coordinates (A2.21.5).
 
-:::theorem modes | Equal and opposite modes | the sum moves by $a+b$, the difference by $a-b$
+:::theorem modes | Equal and opposite modes
 Let $A=\begin{pmatrix}a&b\\b&a\end{pmatrix}$. Then
 1. $A^n=\frac12\begin{pmatrix}(a+b)^n+(a-b)^n&(a+b)^n-(a-b)^n\\(a+b)^n-(a-b)^n&(a+b)^n+(a-b)^n\end{pmatrix}$;
 2. the open histories from a prescribed start total $(a+b)^n$;
@@ -135,7 +135,7 @@ Merging the two states gives one state with weight $a+b$. It counts open histori
 
 To track two statistics, give each step a weight $x^iy^j$, where the step adds $i$ to the first and $j$ to the second. Products of weights add exponents, so the coefficient of $x^Iy^J$ in $u^{\mathsf T}A^nv$ counts the histories with totals $I$ and $J$.
 
-:::theorem resource | Markers and pruning | multiplication adds costs; prune only when no future step lowers a cost
+:::theorem resource | Markers and pruning
 1. In $u^{\mathsf T}A^nv$ with entries that are polynomials in $x$ and $y$, the coefficient of $x^Iy^J$ is the number of histories (with their weights) whose costs add up to $I$ and $J$.
 2. If every step has nonnegative costs, a history whose running cost already exceeds a budget can never return within it, so all terms above the budget may be discarded after every step.
 3. If some step has a negative cost (a refund), discarding a history when its running cost exceeds the budget may lose histories that end within the budget.
@@ -166,7 +166,7 @@ The same bookkeeping can be done with a table indexed by the state and both coun
 
 Adding or doubling numbers digit by digit, from the units digit up, needs one piece of memory: the carry. The column rule is local: in base $10$, doubling a digit $d$ with incoming carry $c\in\{0,1\}$ writes $(2d+c)\bmod10$ and carries $1$ exactly when $d\ge5$.
 
-:::theorem carry | Carry states | process from the units digit; the number keeps its length exactly when the final carry is $0$
+:::theorem carry | Carry states
 Reading the digits of $N$ from the units digit up, with the carry as the state, the digits of $2N$ are determined one at a time, and $2N$ has the same number of digits as $N$ exactly when the carry out of the leading digit is $0$, that is, when the leading digit of $N$ is at most $4$.
 :::
 
@@ -187,7 +187,7 @@ Reading from the leading digit down is also possible, but then the incoming carr
 
 To count occurrences of a word $P$ inside longer words, overlapping occurrences included, the state must remember how much of $P$ has just been read.
 
-:::theorem pattern | Pattern states | the state is the longest suffix that is a beginning of $P$; after a match, keep the longest proper border
+:::theorem pattern | Pattern states
 Let $P$ have length $\ell$. For a word $w$, let the state after reading $w$ be the longest suffix of $w$ that is a prefix of $P$, of length between $0$ and $\ell-1$, except that after reading a complete occurrence of $P$ the state is the longest proper __border__ of $P$ (a proper prefix that is also a suffix). Mark each transition that completes $P$ with $x$. Then
 1. the state after reading $w$ followed by a letter depends only on the state after $w$ and the letter;
 2. the power of $x$ on the history of $w$ is the number of occurrences of $P$ in $w$, overlaps included.

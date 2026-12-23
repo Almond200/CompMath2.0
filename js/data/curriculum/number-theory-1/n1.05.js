@@ -22,7 +22,7 @@ Digits belong to the way of writing and not to the number. That is why questions
 
 ### What you need
 
-- Division with remainder (N1.1.4), and the rules for $9$ and $11$ (N1.1.3).
+- Division with remainder (N1.1.1, N1.1.2), and the rules for $9$ and $11$ (N1.1.3).
 - Prime factorization (N1.2.3) and the factoring of $a^n-b^n$ (N1.2.6).
 - Fractions in lowest terms and Euclid's lemma (N1.3.3), and exponents in factorials (N1.4.3).
 - Systems of linear equations (A1.2.3). A few practice problems need a quadratic equation (A1.5.1).`
@@ -1549,7 +1549,7 @@ Each place is an integer number of the next smaller units, and $a_i<i$ means tha
       title: "The missing digit",
       solution: String.raw`All ten digits have the sum $45$. If $d$ is missing, the digit sum is $45-d$. So we need the remainder of $2^{29}$ on division by $9$.
 
-Now $2^6=64=7\cdot9+1$. A product keeps its remainder if we replace a factor by its remainder (N1.1.4). So $2^{24}$ leaves $1$, and $2^{29}=2^{24}\cdot2^5$ leaves the remainder of $32$, which is $5$. The digit sum $45-d$ is between $36$ and $45$, and there only $41$ leaves the remainder $5$. So $d=4$.`
+Now $2^6=64=7\cdot9+1$. A product keeps its remainder if we replace a factor by its remainder (N1.1.2). So $2^{24}$ leaves $1$, and $2^{29}=2^{24}\cdot2^5$ leaves the remainder of $32$, which is $5$. The digit sum $45-d$ is between $36$ and $45$, and there only $41$ leaves the remainder $5$. So $d=4$.`
     },
     "ex-99h": {
       kind: "example", slug: "1999-hmmt-february-algebra-2",

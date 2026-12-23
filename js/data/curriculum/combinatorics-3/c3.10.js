@@ -25,7 +25,7 @@ The chapter has two halves. Sections 1 and 2 are about one random quantity: its 
 
 A count is a sum of __indicators__: $X=\sum_i1_{A_i}$, where $1_A$ is $1$ when $A$ happens and $0$ otherwise.
 
-:::theorem indicators | Linearity for any indicators | dependence never matters for the mean; ordered pairs give the second factorial moment
+:::theorem indicators | Linearity for any indicators
 For events $A_1,\dots,A_n$ and $X=\sum_i1_{A_i}$,
 $$\begin{aligned}E[X]&=\sum_iP(A_i),\\E[X(X-1)]&=\sum_{i\ne j}P(A_i\cap A_j).\end{aligned}$$
 :::
@@ -42,7 +42,7 @@ The events may overlap and depend on each other: occurrences of $HHH$ in a strin
 
 The mean also proves existence. If an outcome of a random construction has on average $G$ good points and $B$ bad configurations, some outcome has at least $G-B$ of them left after deleting one point from each bad configuration.
 
-:::theorem deletion | The deletion method | a random set, minus one point per bad configuration
+:::theorem deletion | The deletion method
 If a random set $S$ has $E[|S|]-E[\text{number of bad configurations inside }S]\ge t$, then some set of at least $\lceil t\rceil$ points contains no bad configuration.
 :::
 
@@ -65,7 +65,7 @@ __Proof.__ The quantity $|S|-(\text{bad configurations})$ has mean at least $t$,
 
 The __variance__ of $X$ is $\operatorname{Var}X=E[(X-\mu)^2]$ with $\mu=E[X]$; expanding the square gives $E[X^2]-\mu^2$ (C2.10.4). The __covariance__ of $X$ and $Y$ centers both: $\operatorname{Cov}(X,Y)=E[(X-E X)(Y-E Y)]=E[XY]-E[X]E[Y]$.
 
-:::theorem variance | Variance of a sum, and total variance | covariances add in; a hidden case adds the spread of the conditional means
+:::theorem variance | Variance of a sum, and total variance
 $$\begin{aligned}\operatorname{Var}\Bigl(\sum_iX_i\Bigr)&=\sum_i\operatorname{Var}X_i\\&\quad+2\sum_{i<j}\operatorname{Cov}(X_i,X_j),\end{aligned}$$
 and for any random quantity $Y$ (a hidden case),
 $$\operatorname{Var}X=E\bigl[\operatorname{Var}(X\mid Y)\bigr]+\operatorname{Var}\bigl(E[X\mid Y]\bigr).$$
@@ -94,7 +94,7 @@ Independent indicators have covariance $0$. Overlapping ones do not, and neither
 
 A __Markov chain__ moves among finitely many states, from $s$ to $t$ with a fixed probability $p_{st}$. Fix a __target set__ of states before writing any equation, and let $T$ be the first time the chain is in it.
 
-:::theorem absorb | Positive reach gives a geometric tail | a uniform chance to finish in each block of L steps
+:::theorem absorb | Positive reach gives a geometric tail
 Suppose that from every non-target state that the chain can reach, some path of positive probability leads into the target set. Then there are $L\ge1$ and $p>0$ such that from every such state the target is reached within $L$ steps with probability at least $p$, and
 $$P(T>kL)\le(1-p)^k,\qquad E[T]\le\frac Lp.$$
 Moreover the first-step equations $e_s=1+\sum_tp_{st}e_t$ (with $e=0$ on the target) have exactly one solution, and it is $E_s[T]$.
@@ -125,7 +125,7 @@ A game ends in a win or a loss. The __win probability__ $w_s=P_s(\text{win})$ sa
 $$h_s=E_s\bigl[T\cdot1_{\text{win}}\bigr],$$
 which counts the duration on winning paths and $0$ on all others, including any path that never ends, so it never multiplies $0$ by $\infty$.
 
-:::theorem condtime | The duration of a win | first-step equations for the payoff T times the win indicator
+:::theorem condtime | The duration of a win
 For a non-terminal state $s$,
 $$h_s=w_s+\sum_tp_{st}h_t,$$
 with $h=0$ on terminal states and on states from which winning is impossible. When $w_s>0$, $E_s[T\mid\text{win}]=\frac{h_s}{w_s}$.
@@ -133,7 +133,7 @@ with $h=0$ on terminal states and on states from which winning is impossible. Wh
 
 __Proof.__ After the first step to $t$, a winning path from $s$ is a winning path from $t$ that is one step longer. So $T\cdot1_{\text{win}}=1_{\text{win}}+T'\cdot1'_{\text{win}}$, where the primes refer to the chain started at $t$, and taking expectations gives the equation. $\square$
 
-:::theorem ruin | Gambler's ruin | a characteristic root of the step, repeated in the fair case
+:::theorem ruin | Gambler's ruin
 A walk on $0,1,\dots,N$ steps up with probability $p$ and down with $q=1-p$, until it hits $0$ or $N$. With $r=\frac qp$, the probability of reaching $N$ from $i$ is
 $$w_i=\frac{1-r^i}{1-r^N}\quad(r\ne1),\qquad w_i=\frac iN\quad(r=1),$$
 and in the fair case the expected duration is $i(N-i)$.
@@ -158,7 +158,7 @@ __Proof.__ The equation $w_i=pw_{i+1}+qw_{i-1}$ has characteristic roots $1$ and
 
 In a __decision process__ we choose an action at each step, and the action changes what happens next. With a finite horizon, work backwards from the end.
 
-:::theorem backward | Backward induction | stop when stopping beats the value of continuing
+:::theorem backward | Backward induction
 Let $V_n(s)$ be the best expected payoff from state $s$ with $n$ steps left. Then $V_0(s)$ is the payoff for stopping at $s$, and
 $$V_n(s)=\max_{\text{actions }a}\ \sum_tp^{(a)}_{st}V_{n-1}(t),$$
 where stopping is one of the actions. A policy that always takes a maximizing action achieves $V_n$, and no policy does better.
@@ -204,7 +204,7 @@ Two options can have the same expected reward and still differ: one may vary mor
 
 Choose points independently and uniformly on a circle. Four of them, joined in two pairs, give two chords that cross exactly when the pairs alternate around the circle.
 
-:::theorem chords | Crossing chords and regions | one third of the pairings cross; each crossing adds a region
+:::theorem chords | Crossing chords and regions
 Two chords whose four endpoints are independent uniform points on a circle cross with probability $\frac13$. If $c$ chords are drawn in a disk with $x$ crossing points inside it, no three chords through one point, then they cut the disk into $1+c+x$ regions.
 :::
 
@@ -214,7 +214,13 @@ If three chords pass through one point, the third chord meets the first two at t
 
 {{item:e-chords}}
 
-{{item:c-concur}}`
+{{item:c-concur}}
+
+### Practice
+
+{{item:p-nocross}}
+
+{{item:p-fifty}}`
     },
     "C3.10.8": {
       body: String.raw`__Optional.__ This section is a second pass on Section C3.10.3. Nothing later in this book depends on it.
@@ -223,7 +229,7 @@ If three chords pass through one point, the third chord meets the first two at t
 
 List the non-target states, and let $Q$ be the matrix of transition probabilities among them. Then $(Q^n)_{st}$ is the probability of being at $t$ after $n$ steps without having reached the target, from $s$. Adding over $n$ gives the expected number of visits.
 
-:::theorem visits | Expected visits and return times | the fundamental matrix; returns in a balanced walk
+:::theorem visits | Expected visits and return times
 If the condition of {{ref:absorb}} holds, the expected number of visits to $t$ before the target, from $s$, is the $(s,t)$ entry of $\sum_{n\ge0}Q^n=(I-Q)^{-1}$, and $E_s[T]$ is the sum of row $s$. If a chain on $m$ states can get from every state to every other, and for every state $t$ the probabilities of arriving at $t$ add up to $1$ (that is, $\sum_sp_{st}=1$), then the expected time to return to a starting state is $m$.
 :::
 
@@ -231,14 +237,20 @@ __Proof.__ The series converges because the block bound makes the surviving mass
 
 {{item:e-visits}}
 
-{{item:e-pumac25}}`
+{{item:e-pumac25}}
+
+### Practice
+
+{{item:p-visits}}
+
+{{item:p-pointer}}`
     },
     "C3.10.9": {
       body: String.raw`### Deciding with information
 
 When we act after seeing part of the outcome, the state must hold everything that the seen part tells us about the future: the __posterior state__. Two histories that lead to the same posterior state can be treated alike, and two that do not must be kept apart.
 
-:::theorem posterior | The posterior state suffices | decide by what the observations imply about the future
+:::theorem posterior | The posterior state suffices
 If the conditional distribution of everything that follows, given the history so far, depends only on a summary $\sigma$ of the history, then an optimal policy may choose its action from $\sigma$ alone, and backward induction over the values of $\sigma$ finds it.
 :::
 
@@ -576,6 +588,25 @@ The objective matters. Without a cost, $A$ is better. If instead the goal is to 
 
 {{fig:chords}}`
     },
+    "p-nocross": {
+      kind: "practice",
+      title: "No crossing at all",
+      answer: "1/3",
+      problem: String.raw`Three chords are drawn in a disk, each joining two independent uniformly random points of the circle. What is the probability that no two of them cross? Compare it with $\left(\frac23\right)^3$.`,
+      solution: String.raw`Given the six endpoints, all $5\cdot3\cdot1=15$ ways to pair them are equally likely. Count the pairings without a crossing. Label the endpoints $1,\dots,6$ around the circle. The partner of $1$ must leave an even number of points on each side, so it is $2$, $4$ or $6$.
+
+- Partner $2$ or $6$: the other four points are on one side and have $2$ pairings without a crossing. That is $2+2=4$.
+- Partner $4$: two points on each side, paired in $1$ way.
+
+So $5$ of the $15$ pairings have no crossing, and the probability is $\boxed{\frac13}$. It is larger than $\left(\frac23\right)^3=\frac8{27}$, because the three pairs of chords share chords and their crossings are not independent. The mean number of crossings, $3\cdot\frac13=1$, needs no independence.`
+    },
+    "p-fifty": {
+      kind: "practice",
+      title: "More than fifty regions",
+      answer: "15",
+      problem: String.raw`A number $c$ of chords are drawn in a disk, each joining two independent uniformly random points of the circle. What is the least $c$ for which the expected number of regions is more than $50$?`,
+      solution: String.raw`By {{ref:chords}} and linearity, the expected number of regions is $1+c+\frac13\binom c2=1+c+\frac{c(c-1)}6$, which increases with $c$. For $c=14$ it is $15+\frac{182}6=45\frac13$, and for $c=15$ it is $16+35=51$. So the least $c$ is $\boxed{15}$.`
+    },
     "c-concur": {
       kind: "checkpoint",
       answer: "6",
@@ -583,6 +614,26 @@ The objective matters. Without a cost, $A$ is better. If instead the goal is to 
       solution: String.raw`Add the diameters one at a time: the first makes $2$ regions; the second crosses it once and adds $2$; the third passes through that same point, is cut into $2$ pieces, and adds $2$. There are $\boxed6$ regions. Counting crossing pairs predicts $1+3+3=7$, and counting crossing points predicts $1+3+1=5$; the right count adds, for each point, the number of chords through it minus $1$ ({{ref:fig:diameters}}).
 
 {{fig:diameters}}`
+    },
+    "p-visits": {
+      kind: "practice",
+      title: "Visits before the end",
+      answer: "1/2",
+      problem: String.raw`A walker on the points $0,1,2,3,4$ of a line moves each second one step left or right, each with probability $\frac12$, and stops at $0$ or $4$. Starting from $1$, what is the expected number of seconds at which the walker stands at $3$?`,
+      solution: String.raw`Let $v_1,v_2,v_3$ be the expected numbers of visits to $1,2,3$, counting the start. A visit to a point is either the start or an arrival from a neighbor that is not a stopping point:
+$$v_1=1+\tfrac12v_2,\qquad v_2=\tfrac12v_1+\tfrac12v_3,\qquad v_3=\tfrac12v_2.$$
+Put the first and third into the second: $v_2=\frac12+\frac14v_2+\frac14v_2$, so $v_2=1$, and then $v_1=\frac32$ and $v_3=\boxed{\frac12}$.
+
+These are the entries of the row of $1$ in $(I-Q)^{-1}$. Their sum $\frac32+1+\frac12=3$ is the expected time to stop, which agrees with $k(m-k)=1\cdot3$ for the fair walk.`
+    },
+    "p-pointer": {
+      kind: "practice",
+      title: "A pointer that comes back",
+      answer: "10",
+      problem: String.raw`A pointer stands at one of $10$ marks on a circle. Each second it moves clockwise, by one mark with probability $\frac13$ and by two marks with probability $\frac23$. What is the expected time until it first stands again at the mark where it started?`,
+      solution: String.raw`The pointer can get from every mark to every other, using steps of one mark. A mark is entered from the mark one before it with probability $\frac13$ and from the mark two before it with probability $\frac23$, so the probabilities of arriving at it add up to $1$. By {{ref:visits}}, the expected return time is the number of marks, $\boxed{10}$. The probabilities $\frac13$ and $\frac23$ do not matter.
+
+A check on the answer: the pointer moves $\frac53$ marks per second on average, so it goes around in about $6$ seconds. It jumps over the starting mark in some rounds, which is why the return takes longer than one round.`
     },
     "e-visits": {
       kind: "example",

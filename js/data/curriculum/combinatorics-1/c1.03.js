@@ -1064,7 +1064,7 @@ Take one middle piece and its three neighbors. In one fourth of all $6!=720$ ord
     "pf-two": {
       kind: "practice", proof: true,
       problem: String.raw`In a group of $N$ people, $a$ people can swim and $b$ people can ski. Prove that at least $a+b-N$ people can do both. Then show for $N=10$, $a=7$, $b=6$ that this smallest number can really occur.`,
-      solution: String.raw`Let $S$ be the set of people who can swim and $K$ the set of people who can ski. By the {{ref:thm-two}}, $|S\cap K|=a+b-|S\cup K|$. The set $S\cup K$ is a part of the group, so $|S\cup K|\le N$. So $|S\cap K|\ge a+b-N$.
+      solution: String.raw`Let $S$ be the set of people who can swim and $K$ the set of people who can ski. By {{ref:thm-two}}, $|S\cap K|=a+b-|S\cup K|$. The set $S\cup K$ is a part of the group, so $|S\cup K|\le N$. So $|S\cap K|\ge a+b-N$.
 
 For the example, we number the people from $1$ to $10$. Let the people $1$ to $7$ be able to swim and the people $5$ to $10$ be able to ski. These are $7$ and $6$ people. The people $5$, $6$ and $7$ can do both, and these are $3=7+6-10$.`
     },

@@ -191,11 +191,11 @@ The same computation works when $P$ is inside the circle. There $P$ lies between
 
 {{item:p-amc20b10}}
 
-The next problem has the same structure in a different figure. Find the tangent and the secant yourself.
-
-{{item:p-smt24}}
+The first Practice Problem has the same structure in a different figure. Find the tangent and the secant yourself.
 
 ### Practice
+
+{{item:p-smt24}}
 
 {{item:p-bmmt25}}
 
@@ -288,11 +288,11 @@ The power depends only on the distance $OP$ and the radius. It needs no line at 
 
 {{item:p-amc20b12}}
 
-The next problem runs the same configuration backwards: now the radius is unknown.
-
-{{item:p-chmmc14}}
+The first Practice Problem runs the same configuration backwards: there the radius is unknown.
 
 ### Practice
+
+{{item:p-chmmc14}}
 
 {{item:p-ahsme95}}
 
@@ -307,25 +307,15 @@ Power of a point is a statement about one point. So the first question is always
 
 {{item:p-hmmt06}}
 
-{{item:p-mbmt19}}
-
-{{item:p-ahsme76}}
-
 ### Look for the circle you are not shown
 
 A problem that says "the circle with center $A$ through $B$" has handed you a circle and a radius, $AB$. Any point whose distance from $A$ you know then has a known power, and any line through that point that meets the circle twice gives an equation. Ask: which points have known distances to the center? Which lines through them meet the circle twice?
-
-{{item:p-ahsme57}}
-
-{{item:p-amc13}}
 
 ### Notice a tangent hiding as a right angle
 
 A radius is perpendicular to the tangent at its endpoint, and conversely a line perpendicular to a radius at its endpoint on the circle is a tangent (G1.7.2). So a right angle at a point of the circle, with one side through the center, announces a tangent, and therefore a power.
 
 {{item:ex-hidden-tangent}}
-
-{{item:p-hmmt14t}}
 
 ### Know when power is not enough
 
@@ -340,7 +330,19 @@ Power gives one equation per point. A problem can still have more unknowns than 
 1. Find the point: where do two lines meet that both cut, or touch, the circle?
 2. If the circle is hidden, name it: a center and a radius, a right angle in a semicircle, a point equidistant from three others.
 3. Write one equation per point, with lengths measured from that point to both intersections.
-4. Count unknowns and equations. If you are short, look for a second point, a right triangle with the center, or a ratio from similar triangles.`
+4. Count unknowns and equations. If you are short, look for a second point, a right triangle with the center, or a ratio from similar triangles.
+
+### Practice
+
+{{item:p-mbmt19}}
+
+{{item:p-ahsme76}}
+
+{{item:p-ahsme57}}
+
+{{item:p-amc13}}
+
+{{item:p-hmmt14t}}`
     }
   },
   close: {

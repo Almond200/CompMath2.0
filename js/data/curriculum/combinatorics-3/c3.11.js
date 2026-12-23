@@ -25,7 +25,7 @@ The two devices report the same kind of number, and the numbers they can report 
 
 A ring of $n$ sites is colored, and rotations act on the colorings. C3.9.1 showed that a uniform coloring lands in a class with probability proportional to the class's size. To get a uniform class from uniform colorings, give each coloring a weight.
 
-:::theorem orbitweight | Weights for uniform classes | each coloring counts 1 over the size of its class
+:::theorem orbitweight | Weights for uniform classes
 Let a group $G$ act on a finite set $X$ with $k$ orbits, and write $O(x)$ for the orbit of $x$. Then
 $$\sum_{x\in X}\frac1{|O(x)|}=k,$$
 and for a property $E$ that is the same for all members of each orbit, the probability that a uniformly random orbit has $E$ is $\dfrac1k\sum_{x\in E}\dfrac1{|O(x)|}$.
@@ -50,7 +50,7 @@ The property must be the same for every member of an orbit. "Site $1$ is black" 
 
 A ring word of length $n$ with least period $d$ is a block of length $d$ repeated $\frac nd$ times. A statistic that counts a local pattern around the ring is the same in each copy of the block.
 
-:::theorem scale | Scaling by the repetition count | a periodic word's pattern count is n/d times its block's count
+:::theorem scale | Scaling by the repetition count
 Let $s_n(w)$ count the positions $i$ of a ring word $w$ of length $n$ at which a fixed pattern of length at most $d$ starts (reading cyclically). If $w$ has least period $d$ and block $b$, then $s_n(w)=\frac nd\,s_d(b)$, where $s_d(b)$ counts the pattern around the ring of length $d$.
 :::
 
@@ -83,12 +83,20 @@ A large count is trusted when two different routes agree on it. Three habits hel
 
 {{item:c-modp}}
 
-{{item:e-aime26}}`
+{{item:e-aime26}}
+
+### Practice
+
+{{item:p-three7}}
+
+{{item:p-seven}}`
     },
     "C3.11.4": {
       body: String.raw`### A mixed set
 
 The problems of this section are not grouped by method. Before computing, decide what the sample space is, which distinctions can be dropped, and what a small case would show.
+
+### Practice
 
 {{item:p-aime14}}
 
@@ -214,6 +222,23 @@ __By fixed colorings.__ The rotation by $0$ fixes all $40$; by $1$ or $5$, the $
 - $d=8$: the colorings with $0$, $4$ or $8$ pairs number $47+28+1=76$. Those of smaller period among them: $2$ of period $1$, $2$ of period $2$, and the $8$ rotations of the period-$4$ words $00010001$ and $01110111$; that leaves $64$ primitive colorings, $8$ classes.
 
 In all $2+1+2+8=\boxed{13}$.`
+    },
+    "p-three7": {
+      kind: "practice",
+      title: "Three colors",
+      answer: "0",
+      problem: String.raw`The number of rotation classes of rings of $7$ sites in three colors is $N=\frac{3^7+6\cdot3}7$. Find the remainder of $N$ on division by $7$ without computing $N$.`,
+      solution: String.raw`Work modulo $49$. $3^4=81\equiv32$ and $3^3=27$, so $3^7\equiv32\cdot27=864\equiv31\pmod{49}$. The numerator is $\equiv31+18=49\equiv0\pmod{49}$, so $N\equiv\boxed0\pmod7$. Indeed $N=315=7\cdot45$.`
+    },
+    "p-seven": {
+      kind: "practice",
+      title: "Two routes to one count",
+      answer: "579",
+      problem: String.raw`Seven workers $0,\dots,6$ are assigned to seven tasks $0,\dots,6$, one each. Worker $i$ cannot do task $i$ or task $i+1$ (modulo $7$). In how many ways can this be done? Check your count modulo $7$ by a second route.`,
+      solution: String.raw`__The count.__ As in C3.8.2, the $14$ forbidden cells form a cycle in which neighbors share a row or a column. A set of $j\ge1$ of them can be used together in $\frac{14}j\binom{13-j}{j-1}$ ways, which is $14,77,210,294,196,49,2$ for $j=1,\dots,7$. With $(7-j)!$ ways to finish,
+$$\begin{aligned}N&=5040-14\cdot720+77\cdot120-210\cdot24\\&\quad+294\cdot6-196\cdot2+49\cdot1-2\cdot1\\&=\boxed{579}.\end{aligned}$$
+
+__The second route.__ Raise every worker's number and every task's number by $1$ modulo $7$. The rule does not change, so this turns each assignment into an assignment. Repeating it groups the assignments into sets of $7$, except for those that do not change at all, in which worker $i$ does task $i+c$ for one fixed $c$. The rule allows $c=2,3,4,5,6$, so there are $5$ of these and $N\equiv5\pmod7$. Indeed $579=7\cdot82+5$. An error in one term of the long sum would very likely fail this test.`
     },
     "c-hall": {
       kind: "checkpoint",

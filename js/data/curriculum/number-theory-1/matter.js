@@ -37,12 +37,30 @@ Every section has worked Examples and Practice Problems, and every chapter ends 
 
 You need arithmetic and some algebra, listed under {{go:front/prerequisites|Prerequisites}} with a short self-check. The next volume, Number Theory II, starts where this one ends.` },
 
-    { slug: "how-to-use", title: "How to Use This Book", body: String.raw`### The parts of a chapter
+    { slug: "how-to-use", title: "How to Use This Book", body: String.raw`### Who this book is for
+
+The levels below are ratings on the scale that this app uses for its problems and, in Arena, for you. Read them against your rating in number theory, not your overall one: most students are stronger in one subject than in another.
+
+| Your rating | What to expect |
+|---|---|
+| Below 400 | __Too early.__ Most Practice Problems would be out of reach. Practice whole-number arithmetic first; the self-check on the Prerequisites page shows what is needed. |
+| 400 to 700 | __A stretch.__ You know divisors and remainders from school. Go slowly, do the first Practice Problems of each section, and leave the Challenge Problems for a second reading. |
+| 700 to 1300 | __The best fit.__ You solve AMC 8 problems on divisors and remainders, and not yet the AMC 10 ones. Read everything, and work most of the problems. |
+| 1300 to 1700 | __Useful in parts.__ Much is review. Try each chapter's Review Problems first, and read the sections behind the ones you miss. |
+| Above 1700 | __Probably too easy.__ Counting divisors, working with remainders and solving linear equations in integers are routine. Go to Number Theory II. |
+
+Half of the contest problems in this book are rated between 700 and 1500; a quarter are easier and a quarter are harder. The first chapters are easier than the last, so a rating near the bottom of a band is no reason to wait.
+
+__Finding your rating.__ Arena's placement gives you a first rating in each subject, and every Arena round after it makes the rating more exact. Without a rating, use the descriptions in the table and the self-check on the Prerequisites page. You can also open a section in the middle of the book: if you solve about half of its Practice Problems, the book fits.
+
+__When the book does not match.__ The bands are advice, not a rule. A lower rating matters less if you know what the Prerequisites page lists, and a high one does not mean that you know every method here. The levels also differ between subjects, so the same volume of another subject may ask for more or less. A good companion to read beside this one is Algebra I.
+
+### The parts of a chapter
 
 Every chapter has the same parts, each on its own page.
 
 - __Introduction.__ A first question, the chapter's idea, and a list headed "What you need" that names what the chapter uses.
-- __Sections.__ Each teaches one idea: an explanation that starts from a question or a small case, the numbered Theorems with their proofs, worked Examples, a Checkpoint, and Practice Problems.
+- __Sections.__ Each teaches one idea: an explanation that starts from a question or a small case, the numbered Theorems with their proofs, worked Examples, a Checkpoint, and Practice Problems. Just above the Practice Problems, "About this lesson" lists the topics, cards and results of the section, what to know before it, its numbers, and the sections that build on it.
 - __Summary and next steps.__ The chapter's results in one place, the signals that call for them, the usual mistakes, and where the ideas are used next.
 - __Review Problems and Challenge Problems.__ Two problem sets that close the chapter.
 
@@ -105,7 +123,7 @@ Read the chapters in order the first time. If you know some of the material alre
 
 - Calculating with letters, taking out a common factor, and $a^2-b^2=(a-b)(a+b)$. This is Chapter A1.1 of Algebra I.
 - Equations and systems with two unknowns (A1.2).
-- Sums of consecutive integers (A1.3).
+- Sums of consecutive integers (A1.9).
 - Rules for powers and roots (A1.4), from Chapter N1.2 on.
 - Quadratic equations (A1.5) and rules for inequalities (A1.8). Single problems use them from Chapter N1.3 on, and Chapters N1.6 and N1.8 more often.
 
@@ -265,10 +283,10 @@ Ten short problems. Work without a calculator. If two or more go wrong, practice
     { term: "Primitive triple", def: String.raw`A Pythagorean triple whose three numbers have no common factor.`, at: "N1.8:def-triple" },
     { term: "Proper divisor", def: String.raw`A divisor of $n$ other than $n$ itself.`, at: ["N1.4.2"] },
     { term: "Pythagorean triple", def: String.raw`Three positive integers with $a^2+b^2=c^2$, like $3,4,5$.`, at: "N1.8:def-triple", card: "pythagorean-triples" },
-    { term: "Quotient", def: String.raw`The integer $q$ in $a=qm+r$, the division of $a$ by $m$ with remainder.`, at: ["N1.1.4", "N1.6:thm-qr"] },
+    { term: "Quotient", def: String.raw`The integer $q$ in $a=qm+r$, the division of $a$ by $m$ with remainder.`, at: ["N1.1.1", "N1.6:thm-qr"] },
     { term: "Rational", def: String.raw`A number that is a fraction of two integers.`, at: "N1.6:def-rat" },
     { term: "Relatively prime", def: String.raw`Two integers with the gcd $1$.`, at: "N1.3:def-coprime", card: "consecutive-coprime" },
-    { term: "Remainder", def: String.raw`The number $r$ in $a=qm+r$ with $0\le r<m$.`, at: ["N1.1.4", "N1.6:thm-qr"] },
+    { term: "Remainder", def: String.raw`The number $r$ in $a=qm+r$ with $0\le r<m$.`, at: ["N1.1.1", "N1.6:thm-qr"] },
     { term: "Repeating decimal", def: String.raw`A decimal in which a block of digits repeats without end.`, at: "N1.5:thm-rep", card: "repeating-decimals" },
     { term: "Residue class", def: String.raw`All integers that leave the same remainder on division by $m$.`, at: ["N1.1.2", "N1.7.1"] },
     { term: "Sieve of Eratosthenes", def: String.raw`A way to list the primes: cross out the multiples of each prime, one prime after the other.`, at: "N1.2.1" },
@@ -324,7 +342,7 @@ Ten short problems. Work without a calculator. If two or more go wrong, practice
     { term: "divisibility by 3 and 9", at: ["N1.1.3", "N1.5.6"] },
     { term: "divisibility by 7", find: String.raw`divisib(le|ility) by \$7\$|multiple of \$7\$` },
     { term: "divisibility by 11", at: ["N1.1.3", "N1.5.6"] },
-    { term: "division with remainder", at: ["N1.1.4", "N1.6.1"] },
+    { term: "division with remainder", at: ["N1.1.1", "N1.6.1"] },
     { term: "divisor pairs", at: ["N1.2.1", "N1.4.1"] },
     { term: "divisors, number of", see: "counting divisors" },
     { term: "divisors, odd number of", find: String.raw`thm-oddtau` },
@@ -388,7 +406,7 @@ Ten short problems. Work without a calculator. If two or more go wrong, practice
     { term: "primes", at: ["N1.2.1", "N1.2.4"] },
     { term: "primes, neighbors of multiples of 6", find: String.raw`thm-six` },
     { term: "Pythagorean triples", at: ["N1.8.4"] },
-    { term: "quotient and remainder", at: ["N1.1.4", "N1.6.1"] },
+    { term: "quotient and remainder", at: ["N1.1.1", "N1.6.1"] },
     { term: "rational numbers", at: ["N1.6.2"] },
     { term: "relatively prime", at: ["N1.3.4"] },
     { term: "remainders, calculating with", at: ["N1.7.1"] },

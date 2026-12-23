@@ -33,7 +33,7 @@ How many multisets of three digits have sum $9$? The ordered triples are easy: b
 
 The ordered triples have been grouped by a __record__, their sorted form, and the groups are of different sizes: $6$ for three distinct digits, $3$ for a repeated digit, $1$ for $(3,3,3)$. The next theorem says when a count through a record is valid, and when a division is.
 
-:::theorem record | Counting through a record | the fibers of a record add up; a bijection that respects the record equalizes them; division needs equal fibers
+:::theorem record | Counting through a record
 Let $S$ be a finite set and $r$ a map from $S$ to a set of records. For a record $\rho$ let $S_\rho$ be the set of $s\in S$ with $r(s)=\rho$, the __fiber__ of $\rho$.
 1. $|S|=\sum_\rho|S_\rho|$, the sum over the records that occur.
 2. Let $\varphi$ be a bijection from $S$ to $S$ and $\psi$ a bijection of the records with $r(\varphi(s))=\psi(r(s))$ for every $s$. Then $|S_\rho|=|S_{\psi(\rho)}|$ for every record $\rho$.
@@ -71,7 +71,7 @@ In {{ref:e-medians}} the record is the row of the $5$ with its two partners, and
 
 Fill a grid of zeros and ones row by row, with every row sum and column sum prescribed. After some rows are placed, each column has a __remaining capacity__: the number of ones it still needs. The opening showed that the number of ones in the rows so far is not enough to determine the number of completions. The capacities are, and in fact only how many columns have each capacity matters.
 
-:::theorem profile | Completions depend on the capacity profile | permuting columns of equal capacity is a bijection of completions
+:::theorem profile | Completions depend on the capacity profile
 Fill an $m\times n$ grid with zeros and ones so that row $i$ has sum $r_i$ and column $j$ has sum $c_j$. After the first $k$ rows are placed, let $n_t$ be the number of columns with remaining capacity $t$; the list $(n_0,n_1,\dots)$ is the __profile__.
 1. The number of completions of the first $k$ rows depends only on the profile and on $r_{k+1},\dots,r_m$.
 2. A next row of sum $s$ takes $k_t$ columns of capacity $t$ for each $t\ge1$, with $\sum_tk_t=s$, in $\prod_t\binom{n_t}{k_t}$ ways. Afterwards the number of columns of capacity $t$ is $n_t-k_t+k_{t+1}$.
@@ -109,7 +109,7 @@ The profile is the record of a partial filling in the sense of Section C3.1.1, a
 
 To count objects that satisfy every one of several conditions, it is often easier to count those that fail. The danger is that an object can fail several conditions. Sorting the failures by the first condition they break counts each failure once, and when the conditions are read from left to right the first failure often leaves the rest of the object free.
 
-:::theorem firstfail | Partition by the first violation | each failure is counted once, at its first broken condition
+:::theorem firstfail | Partition by the first violation
 Let $C_1,\dots,C_m$ be conditions on the elements of a finite set $S$. Let $B_k$ be the set of elements that break $C_k$, and $F_k$ the set of elements that satisfy $C_1,\dots,C_{k-1}$ and break $C_k$.
 1. The sets $F_1,\dots,F_m$ are disjoint, their union is the set $B$ of elements that break at least one condition, and the number of elements satisfying every condition is $|S|-\sum_k|F_k|$.
 2. $\sum_k|B_k|$ counts each element of $B$ once for each condition it breaks. It equals $|B|$ exactly when no element breaks two conditions.
@@ -143,7 +143,7 @@ Three-digit multiples of $3$ with distinct digits from $\{0,1,2,3,4\}$ are liste
 
 Every number below a bound $N$ with the same number of digits agrees with $N$ up to some position and is smaller there. Grouping the numbers by that position turns one count with a bound into several counts without one.
 
-:::theorem prefix | Counting by the first smaller digit | a bound becomes a sum of free blocks, and equal states have equal blocks
+:::theorem prefix | Counting by the first smaller digit
 Let $N=N_1N_2\cdots N_k$ be a $k$-digit number, and count the $k$-digit strings $w=w_1\cdots w_k$ that satisfy a condition checked digit by digit.
 1. Every $w<N$ has exactly one position $i$ with $w_j=N_j$ for $j<i$ and $w_i<N_i$. So the count below $N$ is the sum over $i$ and over digits $d<N_i$ of the number of admissible strings with prefix $N_1\cdots N_{i-1}d$ and free later digits.
 2. Suppose the condition is checked by a __state__ that is updated digit by digit (for instance the set of digits used and the remainder modulo $3$), and whether a completion is admissible depends only on the state and on the later digits. Then two prefixes of the same length with the same state have the same number of admissible completions.
@@ -183,7 +183,7 @@ How many triangles of positive area have their vertices among the points of a gr
 
 {{item:c-mid}}
 
-:::theorem collinear | Collinear lattice triples by their extreme points | each triple is counted once, at its outer pair, with $\gcd-1$ middle points
+:::theorem collinear | Collinear lattice triples by their extreme points
 Let $P$ be the set of lattice points in a box $\{a\le x\le b,\ c\le y\le d\}$ (or in a box in space).
 1. The number of collinear triples of points of $P$ equals the sum, over unordered pairs $\{A,B\}$ of points of $P$, of the number of points of $P$ strictly between $A$ and $B$.
 2. If $B-A=(u,v)$, the lattice points strictly between $A$ and $B$ are $A+\frac jg(u,v)$ for $j=1,\dots,g-1$, where $g=\gcd(|u|,|v|)$, and they all lie in $P$. So the number of collinear triples is $\sum_{\{A,B\}}\left(\gcd(|u|,|v|)-1\right)$. In space the gcd has three entries.
@@ -235,7 +235,7 @@ The step that is easy to skip is the classification: before multiplying, check t
 
 A __perfect matching__ of a set of $2n$ objects is a partition into $n$ pairs. Pairing the first unmatched object each time gives $(2n-1)(2n-3)\cdots1=(2n-1)!!$ matchings. When the objects come in groups, a restriction is usually about the pairs that join two groups, and their number is the natural record.
 
-:::theorem pairings | Matchings by the number of cross pairs | the record k fixes the count; marking counts each matching k times
+:::theorem pairings | Matchings by the number of cross pairs
 Let $2n$ objects be split into a group of $a$ and a group of $b$, with $a+b=2n$. Write $(-1)!!=1$.
 1. The number of perfect matchings is $(2n-1)!!$.
 2. If $M_k$ is the number of matchings with exactly $k$ pairs joining the two groups, then $M_k=0$ unless $a-k$ is even and $0\le k\le\min(a,b)$, and then
@@ -269,7 +269,7 @@ Part 3 does not count matchings: a matching with $k$ cross pairs is counted $k$ 
 
 When an arrangement is built one cell at a time, some cells may have only one possible value given what is already placed. Placing those first costs nothing, and often the forced values run on until the object is complete. The following theorem says why the order of choices cannot change the count, and what a choice that leads nowhere looks like.
 
-:::theorem forced | Completion by propagation | forced cells change no count; any free cell may be split on; a consistent start can still fail
+:::theorem forced | Completion by propagation
 Count the completions of a partial assignment of values to cells, where each constraint involves some of the cells.
 1. If, given the partial assignment, some empty cell has exactly one value that breaks no constraint among the cells already filled and it, then every completion takes that value there. Assigning it does not change the number of completions.
 2. If $x$ is any empty cell, the number of completions is the sum, over the values $v$ that $x$ can take, of the number of completions with $x=v$. The total is the same whichever empty cell is chosen.

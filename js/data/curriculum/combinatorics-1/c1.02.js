@@ -1385,7 +1385,7 @@ The calculation: in $(2n)!$ we separate the even factors, $2\cdot4\cdots(2n)=2^n
 (C) There are as many ways to choose $3$ of $10$ people as to choose $7$ of them.
 
 (D) The letters of NOON have $\frac{4!}{2!}$ arrangements.`,
-      solution: String.raw`(A) is false. Only colors can be seen, and there are three color pairs. (B) is false. $\binom63=20$ counts each division twice, so there are $10$. (C) is true by the {{ref:thm-sym}}. (D) is false. N and O both occur twice, so there are $\frac{4!}{2!\,2!}=6$. The answer is (C).`
+      solution: String.raw`(A) is false. Only colors can be seen, and there are three color pairs. (B) is false. $\binom63=20$ counts each division twice, so there are $10$. (C) is true by {{ref:thm-sym}}. (D) is false. N and O both occur twice, so there are $\frac{4!}{2!\,2!}=6$. The answer is (C).`
     },
     "r-05ai": {
       kind: "practice", slug: "2005-aime-ii-1", answer: "13", prompt: "Enter a number.",

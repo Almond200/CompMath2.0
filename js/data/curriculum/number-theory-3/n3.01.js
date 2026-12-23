@@ -29,7 +29,7 @@ The chapter uses the whole of N2.1: inverses and the test for a unit (N2.1.1), t
 
 When the moduli are coprime, every pair of residues, one from each set, gives exactly one class modulo the product. When the moduli share a factor, some pairs are impossible: a class modulo $m_1$ and a class modulo $m_2$ must agree modulo the common factor.
 
-:::theorem merge | Merging two sets of classes | compatible pairs give classes
+:::theorem merge | Merging two sets of classes
 Let $R_1$ be a set of residues modulo $m_1$ and $R_2$ a set of residues modulo $m_2$, and let $g=\gcd(m_1,m_2)$ and $L=\operatorname{lcm}(m_1,m_2)$. The residues $x$ modulo $L$ with $x\bmod m_1\in R_1$ and $x\bmod m_2\in R_2$ correspond one to one with the pairs $(r_1,r_2)\in R_1\times R_2$ with $r_1\equiv r_2\pmod g$. The pair belonging to $x$ is $(x\bmod m_1,\ x\bmod m_2)$.
 :::
 
@@ -78,7 +78,7 @@ When a condition modulo $m$ splits by the Chinese remainder theorem into conditi
 
 ### Counting the merged classes
 
-:::theorem count | Counting merged classes | a sum over common residues
+:::theorem count | Counting merged classes
 With the notation of {{ref:merge}}, for each residue $c$ modulo $g$ let $n_1(c)$ be the number of elements of $R_1$ congruent to $c$ modulo $g$, and $n_2(c)$ the number of elements of $R_2$ congruent to $c$ modulo $g$. Then the number of residues modulo $L$ satisfying both conditions is
 $$\sum_{c\bmod g}n_1(c)\,n_2(c).$$
 When $g=1$ the sum has one term, and the count is $|R_1|\,|R_2|$.
@@ -128,7 +128,7 @@ With three conditions, merge two of them and then merge the result with the thir
     "N3.1.3": {
       body: String.raw`In the problems so far the modulus was given. Often it is the unknown: find every $d$ that can divide two expressions at once, or every $n$ for which $n+2$ divides $(n+15)^2$. The common tool is elimination. Any integer combination of the two expressions is also divisible by $d$, and a combination with the variable removed is a fixed number, the __eliminant__, so $d$ must be one of its divisors.
 
-:::theorem elim | Eliminating the variable | the divisor divides every combination
+:::theorem elim | Eliminating the variable
 Let $f$ and $g$ be polynomials with integer coefficients. If $d$ divides $f(n)$ and $g(n)$, then $d$ divides $u(n)f(n)+v(n)g(n)$ for all polynomials $u$, $v$ with integer coefficients. In particular, if some such combination is a nonzero constant $R$, then $d\mid R$.
 
 Conversely, a divisor $d$ of $R$ divides $f(n)$ and $g(n)$ for some integer $n$ exactly when $f$ and $g$ have a common root modulo $d$.
@@ -173,7 +173,7 @@ because the gcd of $ha$ and $hb$ is $|h|\gcd(a,b)$. The common factor contribute
     "N3.1.4": {
       body: String.raw`A congruence can be multiplied by anything, but it can be divided, with the modulus kept, only by a unit. Dividing by a factor that shares a prime with the modulus is allowed only if the modulus is divided too, and forgetting this loses solutions or invents them.
 
-:::theorem cancel | Canceling a factor | the modulus shrinks by the gcd
+:::theorem cancel | Canceling a factor
 Let $d=\gcd(k,m)$. Then
 $$ka\equiv kb\pmod m\iff a\equiv b\pmod{m/d}.$$
 Consequently $kx\equiv c\pmod m$ is solvable exactly when $d\mid c$, and then its solutions are one class modulo $m/d$, which is $d$ classes modulo $m$.
@@ -218,7 +218,7 @@ Suppose $a/b$ and $a'/b'$ both do. Then $a\equiv rb$ and $a'\equiv rb'$, so
 $$ab'-a'b\equiv rbb'-rb'b=0\pmod m.$$
 This is the cross product of N2.9.1, and here it is divisible by $m$. It is also small: $|ab'-a'b|\le|a|b'+|a'|b\le2AB$. If $2AB<m$, a multiple of $m$ that small must be $0$.
 
-:::theorem recon | One residue determines a small fraction | uniqueness when 2AB < m
+:::theorem recon | One residue determines a small fraction
 Let $m\ge2$, let $r$ be a residue modulo $m$, and let $A\ge0$ and $B\ge1$ be integers with $2AB<m$. There is at most one fraction $a/b$ in lowest terms with $|a|\le A$, $1\le b\le B$, $\gcd(b,m)=1$ and $a\equiv rb\pmod m$. The inequality cannot be weakened to $2AB\le m$.
 :::
 

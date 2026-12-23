@@ -26,7 +26,7 @@ The two subtractions in {{ref:e-open}} were enough only because no ten-step walk
 
 Count the solutions of $x_1+\cdots+x_n=N$ in integers with $0\le x_i\le c_i$. Inclusion and exclusion over the events "$x_i\ge c_i+1$" (C2.7.1) gives one term for each set of variables that break their caps. When many caps are equal, the terms with the same number of violations from each group are equal, and they can be collected.
 
-:::theorem caps | Caps of several sizes | one term for each number of violations in each group of equal caps
+:::theorem caps | Caps of several sizes
 1. The number of solutions of $x_1+\cdots+x_n=N$ with $0\le x_i\le c_i$ is
 
 $$\sum_{J\subseteq\{1,\dots,n\}}(-1)^{|J|}\binom{N-\sum_{i\in J}(c_i+1)+n-1}{n-1},$$
@@ -70,7 +70,7 @@ Sometimes the question is how many variables sit exactly at their caps. Mark equ
 
 A partition $\lambda_1\ge\lambda_2\ge\cdots\ge\lambda_a\ge0$ with $\lambda_1\le b$ fits in an $a\times b$ rectangle: row $i$ holds $\lambda_i$ cells, left-justified, with row $1$ at the top. The edge between the cells of $\lambda$ and the rest of the rectangle is a lattice path from the bottom left corner to the top right corner, with $b$ steps east and $a$ steps north, and every such path arises from exactly one partition. So there are $\binom{a+b}a$ partitions in the rectangle. Let $p(a,b,N)$ be the number of them with $|\lambda|=N$, and let $G_{a,b}(q)=\sum_Np(a,b,N)q^N$, the __area polynomial__.
 
-:::theorem box | Partitions in a rectangle | split off a full row; rotate the missing cells; subtract a staircase
+:::theorem box | Partitions in a rectangle
 1. $G_{a,b}(q)=G_{a,b-1}(q)+q^bG_{a-1,b}(q)$ for $a,b\ge1$, with $G_{0,b}=G_{a,0}=1$.
 2. $p(a,b,N)=p(a,b,ab-N)$.
 3. The partitions of $N$ into exactly $k$ distinct positive parts correspond to the partitions of $N-\frac{k(k+1)}2$ into at most $k$ parts; with every part at most $b$, the second ones fit in a $k\times(b-k)$ rectangle.
@@ -101,7 +101,7 @@ __Proof.__ 1. Either $\lambda_1<b$, and $\lambda$ fits in an $a\times(b-1)$ rect
 
 A walk of $n$ steps $\pm1$ starts at $a$ and must stay strictly between $0$ and $m$; reaching $0$ or $m$ ends it. Write $N_n(d)=\binom n{(n+d)/2}$ for the number of unrestricted walks of $n$ steps with displacement $d$ (zero when $n+d$ is odd or $|d|>n$). One reflection in each wall is not enough once a walk can reach both, as {{ref:c-open}} showed. The reflected starting points must be reflected again, without end.
 
-:::theorem images | Walks between two walls | alternate images at $a+2km$ (plus) and $-a+2km$ (minus)
+:::theorem images | Walks between two walls
 For $0<a,b<m$, the number of walks of $n$ steps $\pm1$ from $a$ to $b$ that stay in $1,\dots,m-1$ is
 $$\begin{aligned}W_n(a,b)=\sum_{k\in\mathbb Z}\Bigl(&N_n(b-a-2km)\\&-N_n(b+a-2km)\Bigr).\end{aligned}$$
 Only finitely many terms are nonzero: those with $|2km\pm a-b|\le n$.
@@ -134,7 +134,7 @@ The terms come in a clear pattern: the start $a$ has images $a+2km$ counted with
 
 Choose $k$ of the $n$ seats of a round table so that between any two chosen seats that are next to each other in the circle there are at least $g$ unchosen seats. In a row, the staircase of Section 2 removes the gaps; on a circle there is no first seat. Mark one of the chosen seats to make one.
 
-:::theorem cyclic | Gapped selections on a circle | mark a chosen seat, compose the slack, divide by $k$
+:::theorem cyclic | Gapped selections on a circle
 For $1\le k$ and $n\ge k(g+1)$, the number of $k$-element sets of seats of an $n$-cycle with at least $g$ unchosen seats in each gap is
 $$\frac nk\binom{n-kg-1}{k-1}=\frac n{n-kg}\binom{n-kg}k.$$
 For $k=0$ there is one set, the empty one.
@@ -167,7 +167,7 @@ The division is by the number of marks, not by the number of rotations, so it is
 
 The sum of the elements of a set is a statistic, like the area of a partition, and the staircase of Section 2 turns one into the other.
 
-:::theorem sums | Sums of positions as areas | subtract the staircase $1,2,\dots,k$; the complement reflects the sum
+:::theorem sums | Sums of positions as areas
 1. The $k$-element subsets $\{s_1<\cdots<s_k\}$ of $\{1,\dots,n\}$ with sum $s$ correspond to the partitions of $s-\frac{k(k+1)}2$ in a $k\times(n-k)$ rectangle, by $\lambda_{k+1-i}=s_i-i$.
 2. Their number equals the number with sum $k(n+1)-s$.
 3. If no two of the $s_i$ may be consecutive, subtract $1,3,5,\dots,2k-1$ instead: the shift is $k^2$ and the rectangle is $k\times(n-2k+1)$.

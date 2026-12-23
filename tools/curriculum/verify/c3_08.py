@@ -292,4 +292,26 @@ for iid, slug in [("e-cmimc20", "2020-cmimc-combinatorics-and-computer-science-7
     assert str(one(LIVE[slug])).strip('"') == str(V[iid]), (iid, LIVE[slug], V[iid])
 assert (V["e-open"], V["c-open"], V["e-first"], V["e-menage"], V["e-degree"], V["e-wheel"], V["e-k5"], V["e-path4"], V["e-grid23"], V["e-scores5"]) == (4, 3, 10, 13, 2160, 120, 12, 7, 23, 9)
 
+# C3.8.6: every round robin of 5 players; every score list of 8 by Landau's conditions, checked against all round robins for n <= 5
+def score_lists(n):
+    G = list(combinations(range(n), 2)); out = set()
+    for w in product((0, 1), repeat=len(G)):
+        s_ = [0] * n
+        for (a_, b_), r_ in zip(G, w): s_[b_ if r_ else a_] += 1
+        out.add(tuple(sorted(s_)))
+    return out
+def landau_lists(n):
+    def go(pre, tot):
+        k = len(pre)
+        if k == n:
+            if tot == comb(n, 2): yield tuple(pre)
+            return
+        for v in range(pre[-1] if pre else 0, n):
+            if tot + v >= comb(k + 1, 2) and tot + v <= comb(n, 2): yield from go(pre + [v], tot + v)
+    return set(go([], 0))
+for n_ in (3, 4, 5): assert score_lists(n_) == landau_lists(n_)
+V["p-top4"] = sum(1 for s_ in score_lists(5) if s_[-1] == 4)
+xs = sorted({s_[-1] for s_ in landau_lists(8) if s_.count(s_[-1]) == 4})
+V["p-tie"] = ",".join(map(str, xs)); assert V["p-tie"] == "4,5"
+
 finish("combinatorics-3/C3.8", V, LETTER)
