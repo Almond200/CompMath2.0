@@ -6,7 +6,7 @@ window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
 window.MATH_CURRICULUM["number-theory-1/N1.2"] = {
   title: "Primes and Unique Factorization",
   opening: {
-    body: String.raw`Which number is longer to split: $323$ or $360$? With $360$ everybody finds something at once. It is $36\cdot10$, or $4\cdot90$, or $18\cdot20$. With $323$ we have to search for a while, until we find $17\cdot19$. After that the search is over, because $17$ and $19$ can't be split any further.
+    body: String.raw`Which number takes longer to split: $323$ or $360$? With $360$ everybody finds something at once. It is $36\cdot10$, or $4\cdot90$, or $18\cdot20$. With $323$ we have to search for a while, until we find $17\cdot19$. After that the search is over, because $17$ and $19$ can't be split any further.
 
 Now split $360$ as far as possible, in two different ways.
 
@@ -1316,7 +1316,7 @@ We are told that there are at most two prime factors. So these two are the prime
     },
     "k-22b": {
       kind: "practice", slug: "2022-amc-10b-6", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$121=11\cdot11$, $11211=111\cdot101$, $1112111=1111\cdot1001$. In general the number has the ones and the $2$ from a product $11\dots1\cdot10\dots01$: if there are $k$ ones on each side of the $2$, take $k+1$ ones and shift them by $k$ places. The two copies overlap in one place, and there we get $2$. So every term is composite, choice (A).`
+      solution: String.raw`$121=11\cdot11$, $11211=111\cdot101$, $1112111=1111\cdot1001$. In general let there be $k$ ones on each side of the $2$. Take a number of $k+1$ ones, shift it by $k$ places and add the two copies. They overlap in one place, and there we get the $2$. So the term is $11\dots1\cdot10\dots01$, a product of two numbers greater than $1$. Every term is composite, choice (A).`
     },
     "k-12h": {
       kind: "practice", slug: "2012-hmmt-november-general-1", answer: "28", prompt: "Enter a number.",
@@ -1512,7 +1512,7 @@ Now $11!=2^8\cdot3^4\cdot5^2\cdot7\cdot11$ and $12^{11}=2^{22}\cdot3^{11}$. So t
 $$N\cdot\frac{5^2\cdot7\cdot11}{2^{14}\cdot3^7}.$$
 It is an integer only if $2^{14}\cdot3^7\mid N$. The smallest $N$ is $2^{14}\cdot3^7$, and the last pirate gets $25\cdot77=1925$ coins.
 
-We must still check that the other pirates get whole numbers. After $k$ pirates there are $N\cdot\frac{11\cdot10\cdots(12-k)}{12^k}$ coins. In the numerator the factors that are missing compared with $11!$ are $11-k,\dots,2,1$. Going backward from the last pirate, one step means multiplying by $\frac{12}{12-k}$ for $k=11,10,\dots,1$. The numbers are
+We must still check that the other pirates get whole numbers. Go backward from the last pirate. The $11$th pirate leaves $\frac1{12}$ of the coins, so there were $12$ times as many before. The $10$th pirate leaves $\frac2{12}$, so before that there were $\frac{12}2$ times as many, and so on. The numbers are
 $$1925\cdot\frac{12}1,\quad1925\cdot\frac{12^2}{1\cdot2},\quad\dots$$
 A denominator $1\cdot2\cdots j$ has only factors that $1925\cdot12^j$ contains: for $2$ and $3$ there are always enough, since $12^j$ has $j$ factors $3$ and $2j$ factors $2$, and $5^2\cdot7\cdot11$ in $1925$ covers $5$, $7$, $10$ and $11$. So all numbers are whole. The answer is choice (D).`
     },

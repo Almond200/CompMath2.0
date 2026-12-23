@@ -825,7 +825,7 @@ So the gcd is $\gcd(2^{16}-1,2^4-1)$. The number $2^4-1$ divides $(2^4)^4-1$. Th
     },
     "b-71a": {
       kind: "practice", slug: "1971-ahsme-12", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The number $N$ divides $90-69=21$ and $125-90=35$. The gcd is $7$, so $N=7$. Now $81=11\cdot7+4$, so $81$ is congruent to $4$, choice (B).`
+      solution: String.raw`The number $N$ divides $90-69=21$ and $125-90=35$. The gcd is $7$, so $N=7$. Now $81=11\cdot7+4$, so $81$ and $4$ leave the same remainder on division by $7$. This is what "congruent" means, choice (B).`
     },
     "b-76a": {
       kind: "practice", slug: "1976-ahsme-15", answer: "B", prompt: "Enter the letter of your choice.",

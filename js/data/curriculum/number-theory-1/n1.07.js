@@ -968,7 +968,7 @@ This means that $m$ divides $97$. The number $97$ is prime, and $m=1$ would give
     "c-26y": {
       kind: "practice", slug: "2026-girls-in-math-at-yale-individual-9", answer: "1013", prompt: "Enter a number.",
       hints: [String.raw`$2026=2\cdot1013$. For which primes $p$ can $pq\equiv pq'$ hold with $q\ne q'$?`],
-      solution: String.raw`Suppose that $p$ is connected to $q$ and to $q'$ for the same $k$. Then $pq\equiv pq'\pmod{2026}$. If $p$ isn't $2$ or $1013$, then $\gcd(p,2026)=1$, and we may cancel. So $q\equiv q'$, and both are less than $2026$, so they are equal. Such a $p$ has the degree at most $1$. For $p=2$ we get $q\equiv q'\pmod{1013}$, so the degree is at most $2$.
+      solution: String.raw`Suppose that $p$ is connected to $q$ and to $q'$ for the same $k$. Then $pq\equiv pq'\pmod{2026}$. If $p$ isn't $2$ or $1013$, then $\gcd(p,2026)=1$, and we may cancel. So $q\equiv q'$, and both are less than $2026$, so they are equal. Such a $p$ has a degree of at most $1$. For $p=2$ we get $q\equiv q'\pmod{1013}$, so the degree is at most $2$.
 
 For $p=1013$ we get $q\equiv q'\pmod2$. All odd primes $q$ are in the same class, and $1013q\equiv1013\pmod{2026}$ for all of them. So for $k=1013$ the prime $1013$ is connected to all the other odd primes. This is by far the largest degree. The answer is $1013$.`
     },
@@ -998,11 +998,11 @@ Modulo $4$ we would get $13\equiv1$, and a square can leave $1$. So this modulus
     },
     "d-06j": {
       kind: "practice", slug: "2006-calgary-junior-math-contest-1", answer: "83", prompt: "Enter a number.",
-      solution: String.raw`The prime is odd or $2$. For $2$ the square would be $97$, which isn't a square. So the square is even: $0,4,16,36,64$. The differences are $99,95,83,63,35$. Only $83$ is a prime.`
+      solution: String.raw`If the prime were $2$, the square would be $97$, which isn't a square. So the prime is odd and the square is even: $0,4,16,36,64$. The differences are $99,95,83,63,35$. Only $83$ is a prime.`
     },
     "d-19b": {
       kind: "practice", slug: "2019-bmmt-individual-10", answer: "4", prompt: "Enter a number.",
-      solution: String.raw`$x^2\equiv x\pmod{10}$ holds for the last digits $0,1,5,6$. We see this from the list of the squares $0,1,4,9,6,5,6,9,4,1$. A prime ends in $0$ or $6$ never, and in $5$ only for $5$. With the last digit $1$ there are $11,31,41$. So there are $4$ values.`
+      solution: String.raw`$x^2\equiv x\pmod{10}$ holds for the last digits $0,1,5,6$. We see this from the list of the squares $0,1,4,9,6,5,6,9,4,1$. A prime never ends in $0$ or $6$, and $5$ is the only prime that ends in $5$. The primes below $50$ that end in $1$ are $11,31,41$. So there are $4$ values.`
     },
     "d-26m": {
       kind: "practice", slug: "2026-mbmt-lower-number-theory-3", answer: "110", prompt: "Enter a number.",
