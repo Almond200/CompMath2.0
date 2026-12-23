@@ -17,6 +17,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
+| Claude | The twelve new textbooks become the app's Learn section in place of the thirteen earlier ones, which move to `archive/old-textbooks/` (owner, 2026-12-23): routes, covers, search, topic and card pages, Home, Practice, Arena, Settings, Statistics, progress, checks and documents | `claude/clever-goodall-4l3odz` | 2026-12-23 | Working. First the data (each section's cards and topics), then the switch, the archive and the documents. |
 | Claude | App interface requests from the owner: buttons, the textbook chapter sidebar, Reset textbook | `claude/channel-1` | 2026-12-12 | Taken up as the owner asks; nothing open. The latest merged in PR #586. |
 
 No textbook work is running (2026-12-23). All twelve books are written and audited; PLAN.md, "Current state", "Start here", lists what is left.
