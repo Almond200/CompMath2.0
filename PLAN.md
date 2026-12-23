@@ -13,7 +13,7 @@
 
 **Combinatorics & Probability I is being written (Claude, started 2026-12-23).** Written and merged in preview: C1.1 ([batch plan](curriculum/batches/B31-combinatorics-i.md)). On 2026-12-23 the owner handed the rest of C1 from the separate Claude Duet task to the Claude Code chat that writes Number Theory I. C1.2 is half written: the opening, every section body, the close, the C1.2.1 items and a finished figure script are in [the draft folder](curriculum/batches/B31-drafts/C1.2/README.md), with every problem chosen and its key checked. *Next:* finish C1.2 from that folder, then C1.3 to C1.10, the front and back matter, the Review and the read-through, then stop.
 
-**Number Theory I is being written (Claude, started 2026-12-23; owner's request).** Written and merged in preview: N1.1 to N1.7 ([batch plan](curriculum/batches/B30-number-theory-i.md)). *Next:* N1.8, then the rest of the book in order, then stop. No book is released from the preview.
+**Number Theory I is being written (Claude, started 2026-12-23; owner's request).** Written and merged in preview: N1.1 to N1.8 ([batch plan](curriculum/batches/B30-number-theory-i.md)). *Next:* N1.9, then the rest of the book in order, then stop. No book is released from the preview.
 
 **Algebra I is complete in preview (Claude, 2026-12-23).** A1.1 to A1.10, front and back matter and the Review are written and checked ([batch plan](curriculum/batches/B29-algebra-i.md)), and the whole book was read through ([findings](curriculum/reviews/A1-review.md)). Volumes II and III wait for the owner's review.
 
