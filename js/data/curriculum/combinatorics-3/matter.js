@@ -95,7 +95,7 @@ A few of the hardest Practice, Review and Challenge Problems have one or two hin
 
 Type an answer in the box and press Check, or Enter. Answers are exact: type $\frac{15}{64}$ as 15/64, and a large count in full. Any equivalent form is accepted, so 6/8 and 0.75 both count for $\frac34$. A probability is a number from $0$ to $1$, never a percentage. A multiple-choice problem from a contest takes its letter, and a problem that asks for $m+n$ takes that sum.
 
-Show Solution opens the solution under the problem, and a correct answer opens it by itself. Your answers, the solutions you opened and the pages you have read are saved in this browser.
+Show Solution opens the solution under the problem, and a correct answer opens it by itself. At the bottom of every solution, + Add a note opens a small box for a note of your own. Your answers, your notes, the solutions you opened and the pages you have read are saved in this browser.
 
 ### Routes through the book
 

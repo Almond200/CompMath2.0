@@ -5208,7 +5208,7 @@
 
   async function chooseProgress(obj) {
     const groups = [
-      ["Textbook answers, proofs, hints and reading history", ["mq-learn2"]],
+      ["Textbook answers, proofs, notes, hints and reading history", ["mq-learn2"]],
       ["Answers and notes from the earlier textbooks", ["mq-learn"]],
       ["Quiz mistakes", ["mq-quiz-misses"]],
       ["Settings and theme", ["mq-settings", "theme"]],
@@ -11669,6 +11669,8 @@
     confirm: o => appConfirm(o),
     toast: (msg, ms) => toast(msg, ms),
     icon: name => uiIcon(name),
+    // A note under a solution reads like a list's description: bold, italics, bullets and $math$.
+    noteText: s => listDescriptionHtml(s),
     chevron: dir => stepChevron(dir),
     wireRail: el => wireLearnRail(el)
   });

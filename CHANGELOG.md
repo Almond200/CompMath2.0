@@ -1,5 +1,10 @@
 # Changelog
 
+**A note under every solution (Claude, 2026-12-23; owner's request).**
+- The last line of every solution in the twelve books is a blue **+ Add a note**. Pressing it turns the line into a small box, like "+ Add a description" in a list; the kept note shows as text and opens again when pressed.
+- Notes are saved in the browser, come with Export and Import, and stay when a textbook is reset. How to Use This Book mentions them in every book.
+- This replaces the notes box the old textbooks had on contest problems. Outside links, cards under each solution and the Core labels stay out (owner, 2026-12-23).
+
 **The flow between the three volumes, and the small audit findings (Claude, 2026-12-23; owner's request).**
 - *Flow.* Every prerequisite list, forward pointer and repeated topic of the twelve books was compared across volumes ([CR-19](curriculum/FLOW-REVIEW.md)). The order stands. C3.9.4 no longer uses integrals, twelve lessons name the earlier lesson they return to, and 13 prerequisite lists name sections instead of whole books.
 - *Proofs.* G2.9 proves both directions for the hyperbola, G3.4 proves which side of the line an image falls on, and a Challenge Problem of G3.9 is solved with what the chapter teaches.

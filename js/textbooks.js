@@ -38,10 +38,11 @@
     save();
   }
   // Reset textbook (owner, 2026-12-13): after the app's own confirmation, forget every answer,
-  // hint and page read in one book, so its Continue button starts again from the beginning.
+  // hint and page read in one book, so its Continue button starts again from the beginning. The notes
+  // under the solutions stay, as the earlier textbooks' notes did.
   // The contents page's "Show sections and examples" choice is a display setting and stays.
   function resetBook(b) {
-    kit.confirm({ title: `Reset ${b.title}?`, text: "This removes all your answers, opened hints and reading progress in this textbook, and Continue goes back to the beginning. It can't be undone.", ok: "Reset", danger: true }).then(yes => {
+    kit.confirm({ title: `Reset ${b.title}?`, text: "This removes all your answers, opened hints and reading progress in this textbook, and Continue goes back to the beginning. Your notes on problems stay. It can't be undone.", ok: "Reset", danger: true }).then(yes => {
       if (!yes) return;
       if (!records().save(p => {
         for (const group of [p.read, p.checks]) {
@@ -361,7 +362,7 @@
           <textarea aria-describedby="proof-help-${id}" class="cp-proof" rows="3" data-cp-proof="${id}" aria-label="Your proof for ${esc(labels[id] || "this problem")}" placeholder="Write your proof here.">${esc(saved.a || "")}</textarea>
           <span class="cp-btns">${show}</span>
         </div>
-      <div class="lp-sol cp-sol" data-cp-sol="${id}"${open ? "" : " hidden"}><p class="lp-sol-title">Solution:</p>${text(it.solution)}</div>`;
+      <div class="lp-sol cp-sol" data-cp-sol="${id}"${open ? "" : " hidden"}><p class="lp-sol-title">Solution:</p>${text(it.solution)}${noteHtml(id)}</div>`;
     }
     const work = it.choices
       ? `<div class="cp-choices" role="group" aria-label="${esc(labels[id] || "Choices")}">${it.choices.map((c, i) => {
@@ -374,7 +375,45 @@
         </div>`;
     return `${work}
       <p class="lc-result${res ? " lc-" + res : ""}" data-cp-result="${id}" role="status"${res ? "" : " hidden"}>${resultHtml(res)}</p>
-      <div class="lp-sol cp-sol" data-cp-sol="${id}"${open ? "" : " hidden"}><p class="lp-sol-title">Solution:</p>${text(it.solution)}</div>`;
+      <div class="lp-sol cp-sol" data-cp-sol="${id}"${open ? "" : " hidden"}><p class="lp-sol-title">Solution:</p>${text(it.solution)}${noteHtml(id)}</div>`;
+  }
+  // A note of the student's own (owner, 2026-12-23), at the very bottom of every solution: a blue line,
+  // "+ Add a note", that turns into a small box in place, like "+ Add a description" in a list, and
+  // works like it: Enter or leaving the box keeps the note, Shift+Enter adds a line, Escape puts
+  // back what was there, an empty box removes the note, and a kept note opens again when pressed.
+  function noteHtml(id) {
+    const note = progress().notes[answerKey(id)] || "", name = esc(labels[id] || "this problem");
+    return `<div class="cp-note-line">${note
+      ? `<button type="button" class="ge-note cp-note" data-cp-note="${id}" title="Change the note">${kit.noteText(note)}</button>`
+      : `<button type="button" class="ge-link cp-add-note" data-cp-note="${id}" aria-label="Add a note to ${name}">+ Add a note</button>`}</div>`;
+  }
+  const fitNote = box => { box.style.height = "auto"; box.style.height = box.scrollHeight + "px"; };
+  function setNote(id, note) {
+    const notes = progress().notes, key = answerKey(id);
+    if (note.trim()) notes[key] = note; else delete notes[key];
+  }
+  function editNote(btn) {
+    const id = btn.dataset.cpNote, box = document.createElement("textarea");
+    box.className = "ge-note-input cp-note-input";
+    box.dataset.cpNoteBox = id; box.rows = 1; box.maxLength = 1000;
+    box.setAttribute("aria-label", "Your note on " + (labels[id] || "this problem"));
+    box.placeholder = "Write a note. Shift+Enter adds a line.";
+    box.value = box.defaultValue = progress().notes[answerKey(id)] || "";
+    btn.replaceWith(box);
+    fitNote(box);
+    box.focus(); box.setSelectionRange(box.value.length, box.value.length);
+  }
+  // Turns the box back into the line it came from. The text is saved as it is typed, so nothing
+  // is lost if the page closes first; Escape puts the earlier note back.
+  function closeNote(box, cancel, refocus) {
+    if (box.dataset.closed) return;
+    box.dataset.closed = "1";
+    const id = box.dataset.cpNoteBox;
+    setNote(id, cancel ? box.defaultValue : box.value.replace(/^\n+/, "").replace(/\s+$/, ""));
+    save();
+    const line = box.closest(".cp-note-line"); if (!line) return;
+    line.outerHTML = noteHtml(id);
+    if (refocus) document.querySelector(`.cp-root [data-cp-note="${id}"]`)?.focus();
   }
   // Hints (AUTHORING-STANDARD §14; owner, 2026-11-29): one line of text per hint, reading "Hint", under the
   // statement. Clicking it shows the hint in place after an italic "Hint:"; clicking "Hint" again hides it and
@@ -426,7 +465,7 @@
       return `<div class="cp-ex" id="cp-${id}"><h5 class="try-sub body-sub cp-ex-h"><span class="cp-k">${label}</span>${it.title ? ` <span class="cp-ex-t">${inline(it.title)}</span>` : ""}</h5>
         ${it.slug ? `<p class="cp-from">${sourceHtml(it)}</p>` : ""}
         <div class="cp-given">${givenHtml(it)}</div>
-        <p class="lp-sol-title">Solution:</p>${text(it.solution)}</div>`;
+        <p class="lp-sol-title">Solution:</p>${text(it.solution)}${noteHtml(id)}</div>`;
     }
     const head = `<div class="lp-prob-head cp-prob-head"><span class="lp-prob-n">${label}</span>${sourceHtml(it)}</div>`;
     const prompt = it.prompt ? `<p class="cp-prompt">${inline(it.prompt)}</p>` : "";
@@ -990,7 +1029,7 @@
   function typeset(el) {
     if (root.renderMathInElement) root.renderMathInElement(el, {
       delimiters: [{ left: "$$", right: "$$", display: true }, { left: "$", right: "$", display: false }],
-      throwOnError: false, ignoredClasses: ["prob-statement"]
+      throwOnError: false, ignoredClasses: ["prob-statement", "cp-note"]
     });
     keepShortMath(el);
   }
@@ -1520,6 +1559,8 @@
       }
       const c = e.target.closest("[data-cp-check]"), s = e.target.closest("[data-cp-show]"), p = e.target.closest("[data-cp-pick]");
       const ref = e.target.closest("a[data-cp-anchor]"), hb = e.target.closest("[data-cp-hint]");
+      const nb = e.target.closest("[data-cp-note]");
+      if (nb) { editNote(nb); return; }
       if (hb) { toggleHint(hb.dataset.cpHint, +hb.dataset.k, art); return; }
       if (c) check(c.dataset.cpCheck, art);
       else if (p) {
@@ -1552,6 +1593,13 @@
         } else if (e.key === "Enter" && !list.hidden && st && st.results[st.active]) { e.preventDefault(); searchGo(sbox, st.results[st.active]); }
         return;
       }
+      const nbox = e.target.closest && e.target.closest(".cp-root [data-cp-note-box]");
+      if (nbox) {   // the app's bullet keys (js/app.js) have already had their turn
+        if (e.isComposing) return;
+        if (e.key === "Escape") { e.preventDefault(); closeNote(nbox, true, true); }
+        else if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); closeNote(nbox, false, true); }
+        return;
+      }
       if (e.key === "Delete" || e.key === "Backspace") {
         const ch = e.target.closest && e.target.closest(".cp-root [data-cp-pick][aria-pressed=\"true\"]"); if (!ch) return;
         e.preventDefault(); unpick(ch.dataset.cpPick, ch.closest(".cp-root")); return;
@@ -1560,6 +1608,16 @@
       const inp = e.target.closest && e.target.closest("[data-cp-input]"); if (!inp) return;
       const art = inp.closest(".cp-root"); if (!art) return;
       e.preventDefault(); check(inp.dataset.cpInput, art);
+    });
+    document.addEventListener("focusout", e => {
+      if (e.target.matches && e.target.matches(".cp-root [data-cp-note-box]") && document.hasFocus()) closeNote(e.target);
+    });
+    document.addEventListener("input", e => {
+      const box = e.target.closest && e.target.closest(".cp-root [data-cp-note-box]"); if (!box) return;
+      fitNote(box);
+      setNote(box.dataset.cpNoteBox, box.value);
+      clearTimeout(proofTimer);
+      proofTimer = setTimeout(flushProofs, 300);
     });
     // A proof's text is kept as it is typed; Show Solution is available once it is not empty.
     root.addEventListener("pagehide", flushProofs);

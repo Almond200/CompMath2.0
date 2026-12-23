@@ -90,7 +90,7 @@ A few of the hardest Practice, Review and Challenge Problems have one or two hin
 
 Type an answer in the box and press Check, or Enter. Answers are exact: type $2\sqrt3$ as 2sqrt(3), $\frac{3}{4}$ as 3/4, and $7\pi$ as 7pi. Any equivalent form is accepted, so 6/8 and 0.75 both count for $\frac34$. A multiple-choice problem from a contest takes its letter. A problem whose answer is an expression in a variable says so, and any equivalent expression is accepted.
 
-Show Solution opens the solution under the problem, and a correct answer opens it by itself. Your answers, the solutions you opened and the pages you have read are saved in this browser.
+Show Solution opens the solution under the problem, and a correct answer opens it by itself. At the bottom of every solution, + Add a note opens a small box for a note of your own. Your answers, your notes, the solutions you opened and the pages you have read are saved in this browser.
 
 ### Routes through the book
 
