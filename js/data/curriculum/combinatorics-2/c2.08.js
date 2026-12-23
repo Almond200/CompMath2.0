@@ -21,7 +21,7 @@ Nothing here needs calculus or convergence. A generating function is a way of wr
 - Stars and bars and bounded stars and bars (C1.3.3, C2.7.1); multinomial counts (C2.7.4).
 - The binomial theorem and binomial identities (C1.4, C2.3).
 - Recurrences from the last piece (C2.5.1) and state graphs (C2.6).
-- Polynomial multiplication and factoring; geometric series (A1, A2.10).`
+- Polynomial multiplication and factoring (A1.1, A1.10); geometric series (A1.9.5).`
   },
   sections: {
     "C2.8.1": {

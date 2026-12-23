@@ -11,12 +11,12 @@
 
 ## Current state (updated 2026-12-23)
 
-**Start here (for a new chat, 2026-12-23).** *Where things stand:* **the twelve textbooks are live in the app** (owner, 2026-12-23): they are the Learn section, and the thirteen old ones are in [archive/old-textbooks/](archive/old-textbooks/README.md), not loaded or linked. The preview is gone. Volume II is approved; Volumes I and III are live and still wait for the owner's review. Nothing is running. *What is left, none of it started:*
-1. The owner's review of Volumes I and III.
+**Start here (for a new chat, 2026-12-23).** *Where things stand:* **the twelve textbooks are live in the app** (owner, 2026-12-23): they are the Learn section, and the thirteen old ones are in [archive/old-textbooks/](archive/old-textbooks/README.md), not loaded or linked. The preview is gone. All three volumes are approved (Volumes I and III "for now", owner, 2026-12-23). *Running:* the figure pass (3 below). *What is left:*
+1. Done: the owner's review of Volumes I and III, and the last look at the flow between the volumes ([CR-19](curriculum/FLOW-REVIEW.md)).
 2. What the old books had and the new ones may need: Olympiad Proofs, two topics with no section, further reading, and cards no section links yet ([curriculum/WRITE-LATER.md](curriculum/WRITE-LATER.md)).
-3. The figure pass, **deferred by the owner to the very end of development (2026-12-23):** problems with a visual element that have no diagram (G2 533, G1 296, G3 68; candidates in other books listed in the [audit findings](curriculum/reviews/consistency-audit.md)).
+3. The figure pass, **started 2026-12-23 at the owner's word**, Geometry II first, then G1, G3 and the others: problems with a visual element that have no diagram (G2 533, G1 296, G3 68; candidates in other books listed in the [audit findings](curriculum/reviews/consistency-audit.md)).
 4. Glossaries and subject indexes below AUTHORING-STANDARD §15.1's size in A3, C3, N3, C1, N1 and A1.
-5. Smaller open findings, each in the findings file: nine Volume II closes with more than seven reference cards, and three possible proof gaps (G2.9, G3.4, a G3.9 hint).
+5. Done: the smaller findings (long card lists in nine Volume II closes, proofs in G2.9 and G3.4, a G3.9 hint).
 
 *How to work:* start no work the owner has not asked for, and never resume after a usage limit unless the owner says so (CLAUDE.md, Standing preferences). Write and edit to AUTHORING-STANDARD (§16 for house style), check only what a change touches, push, open a pull request with a description, merge it yourself, and look at GitHub's checks once afterwards.
 
@@ -276,7 +276,7 @@ The model (the owner's blueprint, "Learn + Practice for Competition Math Referen
 2. Volume III (Geometry III, Algebra III, Number Theory III, Combinatorics & Probability III): done (2026-12-22) and live, waiting for the owner's review.
 3. Volume I, in the order G1, A1, N1, C1, then stop (owner, 2026-12-20): all four are complete (2026-12-23) and live, and wait for the owner's review.
 4. The release: all twelve books replaced the old ones in the app (owner, 2026-12-23).
-5. The final consistency audit of all twelve books (2026-12-23): done ([findings](curriculum/reviews/consistency-audit.md)). What is left is the list under "Start here" at the top of "Current state"; the figure pass waits for the very end of development (owner, 2026-12-23).
+5. The final consistency audit of all twelve books (2026-12-23): done ([findings](curriculum/reviews/consistency-audit.md)). What is left is the list under "Start here" at the top of "Current state"; the figure pass started on 2026-12-23.
 
 **Estimated rating for each book (owner, 2026-12-17 and 2026-12-23): done.** It is "Who this book is for" on each book's How to Use This Book page.
 

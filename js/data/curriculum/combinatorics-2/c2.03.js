@@ -19,7 +19,7 @@ This chapter is about two such moves. Section C2.3.1 makes the matching precise:
 - Permutations, combinations and $\binom nk$ as the number of $k$-element subsets (C1.2).
 - Gaps between chosen objects and stars and bars (C1.3.1, C1.3.3); Pascal's rule and the binomial theorem (C1.4).
 - Mappings, one-to-one and onto (A2.1.5); composition and inverse functions (A2.8).
-- The least common multiple (N1).`
+- The least common multiple (N1.3).`
   },
   sections: {
     "C2.3.1": {
@@ -306,11 +306,9 @@ Chapter C2.4 changes the question from "how many?" to "must one exist?". Section
 - [[gap-method]] Choosing objects with no two adjacent by placing them in gaps.
 - [[double-counting]] Counting one collection of incidences in two ways.
 - [[vandermonde]] Choosing from two groups and summing over the split.
-- [[squared-binomial-sum]] The sum of the squares of a row of binomial coefficients.
 - [[committee-chair]] Choosing a committee and its chair in two orders.
 - [[uniform-overcount]] Dividing by the number of times each object is counted.
-- [[figure-symmetries]] The rotations and reflections of a figure, and counting up to them.
-- [[permutation-cycle-structure]] A permutation as disjoint cycles, and its order.`
+- [[figure-symmetries]] The rotations and reflections of a figure, and counting up to them.`
   },
   items: {
     "open-gap": {

@@ -331,6 +331,7 @@ for _ in range(100):
     else: lo = mid
 c1, r1, c2, r2 = images_at(lo); big, small = max(r1, r2), min(r1, r2)
 assert abs(c1 - c2) < 1e-6 and abs((big - small) / (big + small) - math.sin(math.pi / 6)) < 1e-9
+assert abs((10 + dd) * (10 - dd) / ((8 + dd) * (8 - dd)) - ((big + small) / (big - small)) ** 2) < 1e-9 and abs((100 - 52) / (64 - 52) - 4) < 1e-12
 V["h-steiner"] = 2 * sqrt(13)
 
 finish("geometry-3/G3.9", V, L)

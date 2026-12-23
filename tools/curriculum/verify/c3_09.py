@@ -155,6 +155,9 @@ pr = sp.integrate(sp.integrate(1, (y, 3 * x, 1)), (x, 0, sp.Rational(1, 3))) * 2
 assert pr == sp.Rational(1, 3)
 vol = sp.integrate(sp.integrate(sp.integrate(sp.integrate(1, (x3, x2, 3)) * 0 + (4 - x3), (x3, x2, 3)), (x2, x1, 2)), (x1, 0, 1))
 V["p-chmmc17"] = F(int(sp.fraction(vol / 24)[0]), int(sp.fraction(vol / 24)[1])); assert vol == sp.Rational(125, 24)
+import itertools as _it, math as _m
+_cells = [c for c in _it.product(*[range(1, i + 1) for i in range(1, 5)]) if list(c) == sorted(c)]
+assert len(_cells) == 14 and sum(F(1, _m.prod(_m.factorial(c.count(k)) for k in set(c))) for c in _cells) == F(125, 24)
 t = sp.symbols("t")
 roots = sp.solve(sp.Eq(2 * t ** 2 + (1 - 2 * t) ** 2, sp.Rational(11, 25)), t)
 xs = sorted(r * 180 for r in roots); assert xs == [36, 84]

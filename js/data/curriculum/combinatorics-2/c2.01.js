@@ -20,7 +20,7 @@ In Chapter C1.1 you could check a short list by crossing out repeats. What makes
 
 - Lists, the addition and multiplication principles, and systematic enumeration (C1.1).
 - Permutations and combinations, $\binom nk$ and its meaning as a number of subsets (C1.2).
-- Complementary counting (C1.3.4), and the count $2^n$ of subsets of an $n$-element set (A2.1.3).`
+- Complementary counting (C1.3.4), and the count $2^n$ of subsets of an $n$-element set (C1.1.4).`
   },
   sections: {
     "C2.1.1": {
@@ -251,7 +251,6 @@ Chapter C2.2 counts what is left when sets overlap, the problem behind every com
 - [[counting-shapes]] Counting the figures in a picture by a feature that fixes each one.
 - [[rectangles-in-grid]] A rectangle in a grid as a choice of two horizontal and two vertical lines.
 - [[digit-occurrences]] Counting a digit position by position.
-- [[digit-count]] How many digits a number, or a range of numbers, has.
 - [[complementary-counting]] Counting the cases that fail and subtracting.`
   },
   items: {

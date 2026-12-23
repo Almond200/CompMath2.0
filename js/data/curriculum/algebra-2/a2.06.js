@@ -18,7 +18,7 @@ Section A2.6.1 sets out the four forms of a quadratic and what each one shows. S
 
 - Completing the square, the quadratic formula, the discriminant and Vieta's formulas (A1.5); the graph of a quadratic (A1.6.2); vertex-form bounds (A1.8.4).
 - Increasing and decreasing functions and symmetry in a line (Sections A2.5.1 and A2.5.4).
-- Factor pairs, parity and perfect squares (N1), in Section A2.6.3.`
+- Factor pairs, parity and perfect squares (N1.1, N1.4), in Section A2.6.3.`
   },
   sections: {
     "A2.6.1": {

@@ -21,7 +21,7 @@ Every first row in {{ref:fig:margins}} has two ones, yet the first two have two 
 - Inclusion–exclusion and onto functions (C2.2.3); derangements (C2.2.6).
 - Division by a symmetry when the classes have equal size (C2.3.4).
 - States and transfer matrices (C2.6.1, C2.6.6).
-- Lattice points on a segment and the greatest common divisor, for Section C3.1.5.`
+- Lattice points on a segment and the greatest common divisor (G1.8.6), for Section C3.1.5.`
   },
   sections: {
     "C3.1.1": {

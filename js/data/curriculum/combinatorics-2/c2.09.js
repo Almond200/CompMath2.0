@@ -19,7 +19,7 @@ Section C2.9.1 turns a staged experiment into a tree and proves the two rules fo
 - Outcomes, events, conditional probability $P(A\mid B)=\dfrac{P(A\cap B)}{P(B)}$, independence (C1.5).
 - Length and area probability for one or two uniform choices (C1.6.3–C1.6.4).
 - Random variables and distributions; the binomial and geometric models in preview (C1.7).
-- Binomial coefficients and multinomials (C1.4, C2.7.4); geometric series (A1, A2).`
+- Binomial coefficients and multinomials (C1.4, C2.7.4); geometric series (A1.9.5).`
   },
   sections: {
     "C2.9.1": {

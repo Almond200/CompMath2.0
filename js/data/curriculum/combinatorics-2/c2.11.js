@@ -20,7 +20,7 @@ Section C2.11.1 sets up the language and proves the handshake lemma. Section C2.
 - The pigeonhole principle and induction on a largest or smallest object (C2.4.1, C2.4.3).
 - Counting walks step by step (C2.5.3), colorings of a ring (C2.5.2), merging states and the transfer matrix (C2.6.2, C2.6.6).
 - Inclusion and exclusion (C2.2) and indicator variables (C2.10.1), for a few probability questions.
-- Polyhedra and their faces, edges and vertices (Geometry I).`
+- Polyhedra and their faces, edges and vertices (G1.9).`
   },
   sections: {
     "C2.11.1": {

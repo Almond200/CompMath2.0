@@ -19,7 +19,8 @@ This chapter studies such motions of the whole plane, called __transformations__
 
 ### What you need
 
-- Congruent and similar triangles, the area ratio of similar figures (G1, Chapter G2.1).
+- Congruent and similar triangles, the area ratio of similar figures (G1.2, G1.3, Chapter G2.1).
+- Translations, reflections and rotations in coordinates (G1.8.3).
 - Angle chasing, inscribed angles, tangent lines (Chapters G2.3, G2.4, G2.6).
 - The law of cosines (Chapter G2.7); coordinates of points and lines (Chapter G2.6).`
   },

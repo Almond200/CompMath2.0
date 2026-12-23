@@ -294,11 +294,9 @@ Chapters G2.2–G2.4 find circles hidden in figures and measure with them; Chapt
 - [[polygon-angle-sums]] Interior, exterior and central angles, and angles that stand on arcs between vertices.
 - [[regular-hexagon-area]] The regular hexagon as six equilateral triangles.
 - [[regular-octagon]] The regular octagon as a square minus four right isosceles corners.
-- [[regular-dodecagon]] The dodecagon built from a hexagon, squares and triangles.
 - [[shared-angle-area-ratio]] The area ratio of two triangles that share an angle.
 - [[golden-ratio-pentagon]] The golden ratio in the diagonals of the regular pentagon.
-- [[equiangular-hexagon-area]] An equiangular hexagon extended to an equilateral triangle.
-- [[plane-regions]] Counting regions by adding lines one crossing at a time.`
+- [[equiangular-hexagon-area]] An equiangular hexagon extended to an equilateral triangle.`
   },
   items: {
     "c-open": {

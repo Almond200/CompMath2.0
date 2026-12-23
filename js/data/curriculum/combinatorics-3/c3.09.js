@@ -17,7 +17,7 @@ Section 1 turns every report into a likelihood by counting the histories that pr
 - Probability as length and area (C2.9.4); waiting for a first success (C2.9.6).
 - Stars and bars (C1.3.3).
 - Rotation classes and their sizes (C3.7.1).
-- A little integration (powers and $\int\frac{dx}x=\ln x$), in Section C3.9.4.`
+- Natural logarithms (A2.3), in one Example of Section C3.9.4, which quotes one area formula.`
   },
   sections: {
     "C3.9.1": {
@@ -144,7 +144,7 @@ The pair $(U,V)=(\min(X,Y),\max(X,Y))$ is uniform on the triangle $0\le u\le v\l
 
 __Proof.__ The point $(X,Y)$ lands in a region $R$ of the triangle or in its mirror image across the diagonal, and both have the area of $R$. $\square$
 
-Uniformity is a property of the procedure, not of the region. If $X$ is uniform in $[0,1]$ and then $Y$ is uniform in $[0,X]$, the point $(X,Y)$ lies in the triangle $0\le y\le x\le1$ but is not uniform there: a thin vertical strip at $x$ always gets probability $dx$, however short it is, so short strips near $x=0$ are crowded. Weight each strip by $\frac1x$.
+Uniformity is a property of the procedure, not of the region. If $X$ is uniform in $[0,1]$ and then $Y$ is uniform in $[0,X]$, the point $(X,Y)$ lies in the triangle $0\le y\le x\le1$ but is not uniform there: a thin vertical strip of width $w$ always gets probability $w$, however short it is, so short strips near $x=0$ are crowded. Weight each strip by $\frac1x$.
 
 {{item:e-stick}}
 
@@ -441,8 +441,8 @@ $$P=\frac{2^7\cdot7!\cdot7!}{14!}=\frac{2^7}{\binom{14}7}=\frac{128}{3432}=\boxe
       title: "A number inside a random interval",
       answer: String.raw`$\frac{1+\ln2}2$`,
       problem: String.raw`A number $X$ is chosen uniformly in $[0,1]$, and then $Y$ uniformly in $[0,X]$. What is the probability that $Y\le\frac12$?`,
-      solution: String.raw`Condition on $X$. If $X\le\frac12$, then surely $Y\le\frac12$. If $X>\frac12$, then $P(Y\le\frac12\mid X)=\frac1{2X}$. So
-$$P=\frac12+\int_{1/2}^1\frac{dx}{2x}=\frac12+\frac{\ln2}2=\boxed{\frac{1+\ln2}2}.$$
+      solution: String.raw`Condition on $X$. If $X\le\frac12$, then surely $Y\le\frac12$. If $X=x>\frac12$, then $P(Y\le\frac12\mid X=x)=\frac1{2x}$. Cut $[\frac12,1]$ into thin strips. A strip of width $w$ at $x$ contributes about $w\cdot\frac1{2x}$, and as the strips get thinner their total becomes the area under the curve $y=\frac1{2x}$ from $\frac12$ to $1$. We quote one fact from calculus: the area under $y=\frac1x$ from $a$ to $b$ is $\ln\frac ba$, for $0<a<b$. Here it is $\ln2$, and half of it is ours. So
+$$P=\frac12+\frac{\ln2}2=\boxed{\frac{1+\ln2}2}.$$
 The point $(X,Y)$ lies in the same triangle as in {{ref:e-stick}}, but the answer is not an area: the region $y\le\frac12$ covers $\frac34$ of the triangle's area, while $\frac{1+\ln2}2\approx0.85$ ({{ref:fig:nested}}).
 
 {{fig:nested}}`
@@ -465,11 +465,19 @@ The point $(X,Y)$ lies in the same triangle as in {{ref:e-stick}}, but the answe
       kind: "practice",
       slug: "2017-chmmc-individual-14",
       answer: "125/576",
-      solution: String.raw`The point $(x_1,x_2,x_3,x_4)$ is uniform in a box of volume $1\cdot2\cdot3\cdot4=24$, so the probability is $\frac1{24}$ times the volume of the ordered region. Integrate from the inside:
-$$\int_{x_2}^3(4-x_3)\,dx_3=\frac{(4-x_2)^2-1}2,$$
-then
-$$\int_{x_1}^2\frac{(4-x_2)^2-1}2\,dx_2=\frac{(4-x_1)^3-8}6-\frac{2-x_1}2,$$
-and finally $\int_0^1$ of this is $\frac{175}{24}-\frac43-\frac34=\frac{125}{24}$. The probability is $\frac{125}{24\cdot24}=\boxed{\frac{125}{576}}$.`
+      solution: String.raw`Cut the line at the integers. Then $x_i$ falls in one of the cells $1,\dots,i$ with equal chance, cell $c$ being the interval from $c-1$ to $c$, so each of the $1\cdot2\cdot3\cdot4=24$ lists of cells $(c_1,c_2,c_3,c_4)$ has probability $\frac1{24}$.
+
+The order $x_1<x_2<x_3<x_4$ needs $c_1\le c_2\le c_3\le c_4$. Numbers in different cells are then in order. If $m$ of the numbers share a cell, they are uniform in it, so they are in the right order with probability $\frac1{m!}$. There are $14$ such lists, and we sort them by how many numbers share a cell:
+
+| Lists | Number | Chance of the right order |
+|---|---|---|
+| $1111$ | $1$ | $\frac1{24}$ |
+| $1112$, $1113$, $1114$, $1222$ | $4$ | $\frac16$ |
+| $1122$, $1133$ | $2$ | $\frac14$ |
+| $1123$, $1124$, $1134$, $1223$, $1224$, $1233$ | $6$ | $\frac12$ |
+| $1234$ | $1$ | $1$ |
+
+The chances add to $\frac1{24}+\frac46+\frac24+\frac62+1=\frac{125}{24}$. The probability is $\frac1{24}\cdot\frac{125}{24}=\boxed{\frac{125}{576}}$.`
     },
     "p-aime17": {
       kind: "practice",

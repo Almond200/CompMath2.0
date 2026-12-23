@@ -21,7 +21,7 @@ The rearrangement in the display is summation by parts, which Section A3.4.3 use
 ### What you need
 
 - Telescoping sums and products (A2.10.1), and partial fractions (A2.14.3).
-- The sum of a geometric series, finite or infinite.
+- The sum of a geometric series, finite or infinite (A1.9.5).
 - The difference of two arctangents (A2.19.2).
 - The three cube roots of unity add to $0$ (A2.20.4).
 - Summation by parts (A3.4.3), and the differences of a polynomial (A3.3.3).` },

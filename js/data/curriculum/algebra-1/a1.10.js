@@ -601,7 +601,7 @@ Each root gives a factor, each remainder gives a value. A polynomial of degree $
 
 ### Where this goes next
 
-This is the end of Algebra I. The Algebra I Review mixes all ten chapters. In Algebra II, Chapter A2.5 studies even and odd functions, among them even and odd polynomials, and Chapter A2.13 returns to polynomials with rational roots, Vieta's formulas for every degree, and polynomials through given points. Telescoping and recursions return in Chapter A2.10, and inequalities in Chapter A2.11.
+This is the end of Algebra I. The Algebra I Review mixes all ten chapters. Algebra II begins with sets and mappings (Chapter A2.1), which make the functions of Chapter A1.6 exact. Chapter A2.5 studies even and odd functions, among them even and odd polynomials, and Chapter A2.13 returns to polynomials with rational roots, Vieta's formulas for every degree, and polynomials through given points. Telescoping and recursions return in Chapter A2.10, and inequalities in Chapter A2.11.
 
 ### Reference cards
 

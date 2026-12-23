@@ -328,7 +328,7 @@ __Proof.__ Look at the four lines through the center in {{ref:fig:center}}: the 
 
 ### Where this goes next
 
-This is the last chapter of the book. The Review mixes problems from all ten chapters. In Volume II the same careful reasoning returns in Chapter C2.4, where the pigeonhole principle grows into extremal arguments, invariants, bounds and constructions, and in Chapter C2.12, which asks for proofs and counterexamples. Random processes that can go on forever follow in Chapter C2.10.
+This is the last chapter of the book. The Review mixes problems from all ten chapters. Volume II begins with longer lists and casework (Chapter C2.1). The same careful reasoning returns in Chapter C2.4, where the pigeonhole principle grows into extremal arguments, invariants, bounds and constructions, and in Chapter C2.12, which asks for proofs and counterexamples. Random processes that can go on forever follow in Chapter C2.10.
 
 ### Reference cards
 

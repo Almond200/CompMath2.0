@@ -323,7 +323,7 @@ A point is $(r,\theta)$, with $x=r\cos\theta$, $y=r\sin\theta$, and it has many 
 
 ### Where this goes next
 
-Chapter G2.12 studies motions of the plane, and rotation about a point is the motion that polar coordinates describe best: it adds a constant to $\theta$. Chapter G2.13 writes the distance computation of Section G2.11.8 with vectors, and Chapter G2.14 continues in space.
+Chapter G2.12 studies motions of the plane, and rotation about a point is the motion that polar coordinates describe best: it adds a constant to $\theta$. Chapter G2.13 measures distances and angles with vectors, and Chapter G2.14 continues in space.
 
 ### Reference cards
 

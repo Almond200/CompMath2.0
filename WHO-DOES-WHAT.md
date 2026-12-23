@@ -17,6 +17,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
+| Claude | The figure pass: a diagram for every visual problem in the twelve books, Geometry II first, then G1, G3 and the others | `claude/clever-goodall-4l3odz` | 2026-12-23 | Running, chapter by chapter. |
 | Claude | App interface requests from the owner: buttons, the textbook chapter sidebar, Reset textbook | `claude/channel-1` | 2026-12-12 | Taken up as the owner asks; nothing open. The latest merged in PR #586. |
 
 No textbook work is running (2026-12-23). All twelve books are written, audited and live in the app; PLAN.md, "Current state", "Start here", lists what is left.

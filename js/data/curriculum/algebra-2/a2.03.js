@@ -20,7 +20,7 @@ Section A2.3.1 defines logarithms and the conditions they need. Section A2.3.2 t
 
 - The exponent laws for positive bases (A1.4, Section A2.2.4).
 - Exponential functions: for $b>0$, $b\ne1$, the function $b^x$ takes every positive value exactly once (Section A2.2.6).
-- Quadratic equations (A1.5) and unique factorization into primes (N1).`
+- Quadratic equations (A1.5) and unique factorization into primes (N1.2.2).`
   },
   sections: {
     "A2.3.1": {

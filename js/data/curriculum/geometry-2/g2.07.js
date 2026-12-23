@@ -419,8 +419,6 @@ Chapter G2.8 asks where special lines of a triangle meet, and uses the laws here
 - [[law-of-cosines]] A side from two sides and their angle, or an angle from three sides.
 - [[law-cosines-60-120]] The law of cosines when the angle is $60^\circ$ or $120^\circ$.
 - [[herons-formula]] The area of a triangle from its three sides.
-- [[projection-formula]] A side as the sum of the projections of the other two.
-- [[bretschneiders-formula]] The area of any quadrilateral from its sides and two opposite angles.
 - [[trig-ceva]] Concurrent cevians tested by the sines of the angles they make.`
   },
   items: {
