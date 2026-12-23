@@ -61,8 +61,9 @@ class _Done:
     def svg(self): return self._o
 
 def draw(name, title, caption, P, given="", key="", key2="", aux="", circ=(), right="", ang="", ang2="", lens="", fill="", fill2="",
-         ticks="", at=None, hide="", curves=(), box=None, width=None, dots="", axes=None, crop=False, arrows="", tags=(), rad=26, nodot=""):
-    """circ: (center, radius or a point on it, role); curves: (points, role); axes: (x0, x1, y0, y1) draws the axes;
+         ticks="", at=None, hide="", curves=(), box=None, width=None, dots="", axes=None, crop=False, arrows="", tags=(), rad=26, nodot="", names=None):
+    """circ: (center, radius or a point on it, role); curves: (points, role); axes: (x0, x1, y0, y1) draws dashed axes named x and y;
+    names: what a point is called in the figure when that is not its key ("" for a dot alone);
     hide: points used only for drawing; nodot: points labelled without a dot; tags: (position, text, angle)."""
     at = at or {}; hidden = set(_word(hide)) if hide and " " not in hide else set(hide.split()); nd = set(nodot.split()) if " " in nodot else set(_word(nodot)) if nodot else set()
     g = lambda x: P[x] if isinstance(x, str) else x
@@ -80,7 +81,7 @@ def draw(name, title, caption, P, given="", key="", key2="", aux="", circ=(), ri
         bx = box or (min(xs) - m, max(xs) + m, min(ys) - m, max(ys) + m)
         f = Fig(name, title, caption, bx, width=round((bx[1] - bx[0]) * s) if not box else w, pad=12, crop=crop)
         if axes:
-            f.arrow((axes[0], 0), (axes[1], 0), "given", 8); f.arrow((0, axes[2]), (0, axes[3]), "given", 8)
+            f.seg((axes[0], 0), (axes[1], 0), "aux"); f.seg((0, axes[2]), (0, axes[3]), "aux")
         for s_, fl in ((fill, "ff"), (fill2, "ff2")):
             for wd in s_.split(): f.poly([P[n] for n in _word(wd)], fl)
         for c, r, role in cs: f.circle(c, r, role)
@@ -104,11 +105,13 @@ def draw(name, title, caption, P, given="", key="", key2="", aux="", circ=(), ri
             sg, _, n = wd.partition("*"); a, b = _word(sg); f.ticks(P[a], P[b], int(n or 1))
         for n, p in P.items():
             if n in hidden: continue
-            nm = n.lstrip("~")
+            nm = (names or {}).get(n, n.lstrip("~"))
+            if not nm: f.dot(p); continue
             if n in nd: f.tag(p, nm, toward=ctr if n not in at else None, at=at.get(n)) if n in at or dist(p, ctr) > 1e-9 else f.tag(p, nm, at=90)
             elif n in at: f.point(p, nm, at=at[n])
             else: f.point(p, nm, toward=ctr)
         for p, t, a in tags: f.tag(p, t, at=a)
+        if axes: f.tag((axes[1], 0), "x", at=-60); f.tag((0, axes[3]), "y", at=180)
         for it in _items(lens):
             sg, _, t = it.partition("="); sd = 1
             if sg[-1] in "+!": sd = -1 if sg[-1] == "!" else 1; auto = False; sg = sg[:-1]

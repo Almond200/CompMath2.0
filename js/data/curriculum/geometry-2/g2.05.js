@@ -292,7 +292,9 @@ Chapter G2.6 puts figures on coordinates, where a circle is an equation and powe
       kind: "checkpoint",
       q: String.raw`Equilateral triangle $ABC$ is inscribed in a circle, and $P$ is on the arc $BC$ not containing $A$, with $PB=3$ and $PC=5$. Find $PA$.`,
       answer: "8",
-      solution: String.raw`By the {{ref:cor-equilateral}}, $PA=PB+PC=8$. (The triangle then has side $7$: see {{ref:ex-smt13}} for how $PB$, $PC$ determine it.)`
+      solution: String.raw`By the {{ref:cor-equilateral}}, $PA=PB+PC=8$ ({{ref:fig:c-equilateral}}). (The triangle then has side $7$: see {{ref:ex-smt13}} for how $PB$, $PC$ determine it.)
+
+{{fig:c-equilateral}}`
     },
     "ex-smt13": {
       kind: "example", slug: "2013-smt-geometry-8",
@@ -317,7 +319,9 @@ Therefore $BP=AP+PC=\sqrt{46}$. (The identity $AC^2=AP^2+AP\cdot PC+PC^2$ for a 
     "p-amc04": {
       kind: "practice", slug: "2004-amc-10b-24",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$AD$ bisects $\angle BAC$, so $D$ is the midpoint of arc $BC$ and $BD=CD$ (equal inscribed angles stand on equal chords). The order is $A$, $B$, $D$, $C$, and {{ref:thm-ptolemy}} gives $AD\cdot BC=AB\cdot CD+AC\cdot BD=(7+8)\,CD$. So $\dfrac{AD}{CD}=\dfrac{15}{9}=\dfrac53$, choice (B).`
+      solution: String.raw`$AD$ bisects $\angle BAC$, so $D$ is the midpoint of arc $BC$ and $BD=CD$ (equal inscribed angles stand on equal chords) ({{ref:fig:p-amc04}}). The order is $A$, $B$, $D$, $C$, and {{ref:thm-ptolemy}} gives $AD\cdot BC=AB\cdot CD+AC\cdot BD=(7+8)\,CD$. So $\dfrac{AD}{CD}=\dfrac{15}{9}=\dfrac53$, choice (B).
+
+{{fig:p-amc04}}`
     },
     "p-lehigh11": {
       kind: "practice", slug: "2011-lehigh-math-contest-38",
@@ -327,9 +331,11 @@ Therefore $BP=AP+PC=\sqrt{46}$. (The identity $AC^2=AP^2+AP\cdot PC+PC^2$ for a 
     "p-mmaths18": {
       kind: "practice", slug: "2018-mmaths-individual-7",
       answer: "17", prompt: "Enter the perimeter.",
-      solution: String.raw`__The equation.__ Let $AB=BC=CD=a$ and $DA=d$. The diagonals span two equal arcs each, so $AC=BD=e$, and {{ref:thm-ptolemy}} gives $e^2=a\cdot a+d\cdot a=a(a+d)$. Such a quadrilateral exists whenever $d<3a$.
+      solution: String.raw`__The equation.__ Let $AB=BC=CD=a$ and $DA=d$ ({{ref:fig:p-mmaths18}}). The diagonals span two equal arcs each, so $AC=BD=e$, and {{ref:thm-ptolemy}} gives $e^2=a\cdot a+d\cdot a=a(a+d)$. Such a quadrilateral exists whenever $d<3a$.
 
-__The search.__ We need positive integers with $a(a+d)$ a perfect square and the perimeter $3a+d$ small. For $a=1,2,3$ the condition $d<3a$ leaves $a(a+d)\le3,\ 14,\ 33$, and none of the values in range is a square ($1+d\in\{2,3\}$; $2(2+d)\in\{6,\dots,14\}$ even and not $4$ or $16$; $3(3+d)\in\{12,15,\dots,33\}$). For $a=4$, $4(4+d)$ is a square for $d=5$ ($e=6$), giving perimeter $3\cdot4+5=17$. Any $a\ge5$ gives a perimeter of at least $16$, and $3a+d\le16$ would need $a=5$, $d=1$, where $5\cdot6=30$ is not a square. So the smallest perimeter is $17$.`
+__The search.__ We need positive integers with $a(a+d)$ a perfect square and the perimeter $3a+d$ small. For $a=1,2,3$ the condition $d<3a$ leaves $a(a+d)\le3,\ 14,\ 33$, and none of the values in range is a square ($1+d\in\{2,3\}$; $2(2+d)\in\{6,\dots,14\}$ even and not $4$ or $16$; $3(3+d)\in\{12,15,\dots,33\}$). For $a=4$, $4(4+d)$ is a square for $d=5$ ($e=6$), giving perimeter $3\cdot4+5=17$. Any $a\ge5$ gives a perimeter of at least $16$, and $3a+d\le16$ would need $a=5$, $d=1$, where $5\cdot6=30$ is not a square. So the smallest perimeter is $17$.
+
+{{fig:p-mmaths18}}`
     },
     "c-ineq": {
       kind: "checkpoint",
@@ -388,7 +394,9 @@ __Why it matters.__ The converse turns a statement about lengths, $PA=PB+PC$, in
     "pp-converse-bisect": {
       kind: "practice", proof: true,
       problem: String.raw`In convex quadrilateral $ABCD$, $AB=AD$ and $AC\cdot BD=AB\,(BC+CD)$. Prove that $AC$ bisects $\angle BCD$.`,
-      solution: String.raw`Since $AB=AD$, the given equation says $AC\cdot BD=AB\cdot CD+AD\cdot BC$, so by the {{ref:thm-ptolemy-converse}} $ABCD$ is cyclic. In its circumcircle the chords $AB$ and $AD$ are equal, so the inscribed angles on them from $C$ are equal: $\angle ACB=\angle ACD$. So $AC$ bisects $\angle BCD$.`
+      solution: String.raw`Since $AB=AD$, the given equation says $AC\cdot BD=AB\cdot CD+AD\cdot BC$, so by the {{ref:thm-ptolemy-converse}} $ABCD$ is cyclic ({{ref:fig:pp-converse-bisect}}). In its circumcircle the chords $AB$ and $AD$ are equal, so the inscribed angles on them from $C$ are equal: $\angle ACB=\angle ACD$. So $AC$ bisects $\angle BCD$.
+
+{{fig:pp-converse-bisect}}`
     },
     "p-hmmt01": {
       kind: "practice",
@@ -396,16 +404,20 @@ __Why it matters.__ The converse turns a statement about lengths, $PA=PB+PC$, in
         String.raw`What do the equal angles $\angle EAC$ and $\angle EBC$ say about $A$, $B$, $E$, $C$?`
       ], slug: "2001-hmmt-february-geometry-8",
       answer: "17", prompt: "Enter the length.",
-      solution: String.raw`__A circle.__ $A$ and $B$ see segment $EC$ under equal angles, $\angle EAC=\angle EBC$. They are on the same side of line $EC$: segment $AE$ crosses segment $BC$ at $D$, so $ABEC$ is a convex quadrilateral, and $A$, $B$ lie on the same side of its side $EC$. By the equal-angle test, $A$, $B$, $E$, $C$ are concyclic: $E$ is on the circumcircle of the equilateral triangle, on arc $BC$.
+      solution: String.raw`__A circle.__ $A$ and $B$ see segment $EC$ under equal angles, $\angle EAC=\angle EBC$ ({{ref:fig:p-hmmt01}}). They are on the same side of line $EC$: segment $AE$ crosses segment $BC$ at $D$, so $ABEC$ is a convex quadrilateral, and $A$, $B$ lie on the same side of its side $EC$. By the equal-angle test, $A$, $B$, $E$, $C$ are concyclic: $E$ is on the circumcircle of the equilateral triangle, on arc $BC$.
 
-__Ptolemy.__ By the {{ref:cor-equilateral}}, $AE=BE+CE=5+12=17$.`
+__Ptolemy.__ By the {{ref:cor-equilateral}}, $AE=BE+CE=5+12=17$.
+
+{{fig:p-hmmt01}}`
     },
     "p-mmaths16": {
       kind: "practice", slug: "2016-mmaths-individual-11",
       answer: "36/7", prompt: "Enter the sum.",
-      solution: String.raw`__A hidden circle.__ The bisector of $\angle A$ meets the circumcircle of $ABD$ again at the midpoint $C'$ of arc $BD$, and $C'B=C'D$. The point $C$ is on the same bisector and also has $CB=CD$, so it is on the perpendicular bisector of $BD$. That perpendicular bisector meets the angle bisector in only one point, unless the two lines coincide, which happens exactly when $AB=AD$. Since $AB\ne AD$, $C=C'$, and $ABCD$ is cyclic. (This is the lemma behind 2007 HMMT February Geometry 8, a Challenge Problem of Chapter G2.3.)
+      solution: String.raw`__A hidden circle.__ The bisector of $\angle A$ meets the circumcircle of $ABD$ again at the midpoint $C'$ of arc $BD$, and $C'B=C'D$ ({{ref:fig:p-mmaths16}}). The point $C$ is on the same bisector and also has $CB=CD$, so it is on the perpendicular bisector of $BD$. That perpendicular bisector meets the angle bisector in only one point, unless the two lines coincide, which happens exactly when $AB=AD$. Since $AB\ne AD$, $C=C'$, and $ABCD$ is cyclic. (This is the lemma behind 2007 HMMT February Geometry 8, a Challenge Problem of Chapter G2.3.)
 
-__Ptolemy.__ {{ref:thm-ptolemy}} gives $AC\cdot BD=AB\cdot CD+AD\cdot BC=7(AB+AD)$, so $AB+AD=\dfrac{36}{7}$.`
+__Ptolemy.__ {{ref:thm-ptolemy}} gives $AC\cdot BD=AB\cdot CD+AD\cdot BC=7(AB+AD)$, so $AB+AD=\dfrac{36}{7}$.
+
+{{fig:p-mmaths16}}`
     },
     "ex-pentagon": {
       kind: "example",
@@ -430,7 +442,9 @@ __The number.__ This is the golden ratio $\varphi\approx1.618$. The same quadril
       q: String.raw`$P$ is the point of the circumcircle of triangle $ABC$ diametrically opposite $A$. Where are the feet of the perpendiculars from $P$ to lines $AB$ and $AC$?`,
       choices: [String.raw`At $B$ and $C$`, "At the midpoints of AB and AC", "Outside the segments AB and AC"],
       answer: "A",
-      solution: String.raw`$AP$ is a diameter, so $\angle ABP=\angle ACP=90^\circ$: the feet are $B$ and $C$. The Simson line of $P$ is then line $BC$, and the third foot is on it, as the {{ref:thm-simson}} says.`
+      solution: String.raw`$AP$ is a diameter, so $\angle ABP=\angle ACP=90^\circ$: the feet are $B$ and $C$ ({{ref:fig:c-simson}}). The Simson line of $P$ is then line $BC$, and the third foot is on it, as the {{ref:thm-simson}} says.
+
+{{fig:c-simson}}`
     },
     "p-lehigh18": {
       kind: "practice",
@@ -438,19 +452,23 @@ __The number.__ This is the golden ratio $\varphi\approx1.618$. The same quadril
         String.raw`What are the three chord lengths from $A_1$? Which quadrilateral of the polygon involves all three?`
       ], slug: "2018-lehigh-math-contest-37",
       answer: "7", prompt: "Enter $n$.",
-      solution: String.raw`Write $a=A_1A_2$, $b=A_1A_3$, $c=A_1A_4$; every chord spanning one, two or three sides has length $a$, $b$ or $c$. Apply {{ref:thm-ptolemy}} to the cyclic quadrilateral $A_1A_3A_4A_5$ (this needs $n\ge5$): its sides are $A_1A_3=b$, $A_3A_4=a$, $A_4A_5=a$, $A_5A_1$, and its diagonals $A_1A_4=c$, $A_3A_5=b$. So
+      solution: String.raw`Write $a=A_1A_2$, $b=A_1A_3$, $c=A_1A_4$; every chord spanning one, two or three sides has length $a$, $b$ or $c$ ({{ref:fig:p-lehigh18}}). Apply {{ref:thm-ptolemy}} to the cyclic quadrilateral $A_1A_3A_4A_5$ (this needs $n\ge5$): its sides are $A_1A_3=b$, $A_3A_4=a$, $A_4A_5=a$, $A_5A_1$, and its diagonals $A_1A_4=c$, $A_3A_5=b$. So
 $$bc=ab+a\cdot A_1A_5.$$
-The given condition, multiplied by $abc$, is $bc=ac+ab$. Comparing, it holds exactly when $A_1A_5=c=A_1A_4$, that is, when $A_4$ and $A_5$ are mirror images in the diameter through $A_1$: three steps one way equal four steps the other, so $n=3+4=7$. ($n=4$ fails, since then $c=a$ and the condition would make $\tfrac1b=0$.)`
+The given condition, multiplied by $abc$, is $bc=ac+ab$. Comparing, it holds exactly when $A_1A_5=c=A_1A_4$, that is, when $A_4$ and $A_5$ are mirror images in the diameter through $A_1$: three steps one way equal four steps the other, so $n=3+4=7$. ($n=4$ fails, since then $c=a$ and the condition would make $\tfrac1b=0$.)
+
+{{fig:p-lehigh18}}`
     },
     "pp-square": {
       kind: "practice", proof: true,
       problem: String.raw`$P$ is a point on the minor arc $AB$ of the circumcircle of square $ABCD$. Prove that $PC+PD=\left(1+\sqrt2\right)(PA+PB)$.`,
-      solution: String.raw`Let the side be $s$, so the diagonals are $s\sqrt2$. The order around the circle is $A$, $P$, $B$, $C$, $D$.
+      solution: String.raw`Let the side be $s$, so the diagonals are $s\sqrt2$ ({{ref:fig:pp-square}}). The order around the circle is $A$, $P$, $B$, $C$, $D$.
 
 - Quadrilateral $APBC$: {{ref:thm-ptolemy}} gives $PC\cdot AB=PA\cdot BC+PB\cdot AC$, so $PC=PA+\sqrt2\,PB$.
 - Quadrilateral $APBD$: it gives $PD\cdot AB=PA\cdot BD+PB\cdot AD$, so $PD=\sqrt2\,PA+PB$.
 
-Adding, $PC+PD=(1+\sqrt2)PA+(1+\sqrt2)PB$.`
+Adding, $PC+PD=(1+\sqrt2)PA+(1+\sqrt2)PB$.
+
+{{fig:pp-square}}`
     },
     "pp-simson-parallel": {
       kind: "practice", proof: true,
@@ -481,7 +499,9 @@ __The computation.__ $36\cdot3+25\cdot1=4\left(CD^2+3\right)$, so $133=4CD^2+12$
     "p-lehigh07": {
       kind: "practice", slug: "2007-lehigh-math-contest-35",
       answer: "9", prompt: "Enter the length.",
-      solution: String.raw`$BC=BD+DC=9$. {{ref:thm-stewart}} with vertex $A$, $m=BD=8$, $n=DC=1$: $AC^2\cdot8+AB^2\cdot1=9\left(AD^2+8\right)$, that is, $72+AB^2=153$, so $AB=9$.`
+      solution: String.raw`$BC=BD+DC=9$ ({{ref:fig:p-lehigh07}}). {{ref:thm-stewart}} with vertex $A$, $m=BD=8$, $n=DC=1$: $AC^2\cdot8+AB^2\cdot1=9\left(AD^2+8\right)$, that is, $72+AB^2=153$, so $AB=9$.
+
+{{fig:p-lehigh07}}`
     },
     "p-ahsme89": {
       kind: "practice", slug: "1989-ahsme-15",
@@ -503,9 +523,11 @@ __The sides.__ $AB=2\sqrt{10}\approx6.3$, $BC=11$ and $AC=2v=2\sqrt{54}=6\sqrt6\
     "pp-stewart-ptolemy": {
       kind: "practice", proof: true,
       problem: String.raw`Prove Stewart's theorem from Ptolemy's theorem and power of a point: extend the cevian $AD$ of triangle $ABC$ to meet the circumcircle again at $E$.`,
-      solution: String.raw`With the letters of {{ref:thm-stewart}}: power of a point at $D$ gives $DE=\dfrac{mn}{d}$, so $AE=d+\dfrac{mn}d$. Triangles $ABD$ and $CED$ are similar ($\angle ADB=\angle CDE$ vertical; $\angle BAD=\angle BAE=\angle BCE=\angle DCE$ on arc $BE$), so $\dfrac{CE}{AB}=\dfrac{DE}{BD}$ and $CE=\dfrac{c\cdot mn/d}{m}=\dfrac{cn}d$. Likewise triangles $ACD$ and $BED$ are similar, and $BE=\dfrac{bm}d$. The order around the circle is $A$, $B$, $E$, $C$, and {{ref:thm-ptolemy}} gives $AE\cdot BC=AB\cdot CE+AC\cdot BE$:
+      solution: String.raw`With the letters of {{ref:thm-stewart}}: power of a point at $D$ gives $DE=\dfrac{mn}{d}$, so $AE=d+\dfrac{mn}d$ ({{ref:fig:pp-stewart-ptolemy}}). Triangles $ABD$ and $CED$ are similar ($\angle ADB=\angle CDE$ vertical; $\angle BAD=\angle BAE=\angle BCE=\angle DCE$ on arc $BE$), so $\dfrac{CE}{AB}=\dfrac{DE}{BD}$ and $CE=\dfrac{c\cdot mn/d}{m}=\dfrac{cn}d$. Likewise triangles $ACD$ and $BED$ are similar, and $BE=\dfrac{bm}d$. The order around the circle is $A$, $B$, $E$, $C$, and {{ref:thm-ptolemy}} gives $AE\cdot BC=AB\cdot CE+AC\cdot BE$:
 $$\left(d+\frac{mn}d\right)a=\frac{c^2n}d+\frac{b^2m}d.$$
-Multiplying by $d$: $a\left(d^2+mn\right)=b^2m+c^2n$.`
+Multiplying by $d$: $a\left(d^2+mn\right)=b^2m+c^2n$.
+
+{{fig:pp-stewart-ptolemy}}`
     },
     "c-brahmagupta": {
       kind: "checkpoint",
@@ -532,12 +554,16 @@ __Solving.__ With $p=t$: $q=70-t$, $u=20+t$, $v=110-t$. Then $t(20+t)=(70-t)(110
     "p-lehigh12b": {
       kind: "practice", slug: "2012-lehigh-math-contest-13",
       answer: "7", prompt: "Enter the length.",
-      solution: String.raw`By Pitot's theorem, $AB+CD=BC+DA$, so $DA=4+8-5=7$.`
+      solution: String.raw`By Pitot's theorem, $AB+CD=BC+DA$, so $DA=4+8-5=7$ ({{ref:fig:p-lehigh12b}}).
+
+{{fig:p-lehigh12b}}`
     },
     "p-aime25": {
       kind: "practice", slug: "2025-aime-i-6",
       answer: "504", prompt: "Enter the value.",
-      solution: String.raw`Here $r$ and $s$ are the two bases, and the inradius is $3$. The area of a tangential quadrilateral is the inradius times the semiperimeter, so the semiperimeter is $\tfrac{72}3=24$ and the perimeter is $48$. Let each leg be $\ell$. Pitot's theorem gives $r+s=2\ell$, so the perimeter is $4\ell=48$: $\ell=12$ and $r+s=24$. The height is the diameter $6$, so each leg has horizontal projection $\sqrt{144-36}=6\sqrt3$, and $|r-s|=12\sqrt3$. Then $r^2+s^2=\tfrac12\left((r+s)^2+(r-s)^2\right)=\tfrac12(576+432)=504$.`
+      solution: String.raw`Here $r$ and $s$ are the two bases, and the inradius is $3$ ({{ref:fig:p-aime25}}). The area of a tangential quadrilateral is the inradius times the semiperimeter, so the semiperimeter is $\tfrac{72}3=24$ and the perimeter is $48$. Let each leg be $\ell$. Pitot's theorem gives $r+s=2\ell$, so the perimeter is $4\ell=48$: $\ell=12$ and $r+s=24$. The height is the diameter $6$, so each leg has horizontal projection $\sqrt{144-36}=6\sqrt3$, and $|r-s|=12\sqrt3$. Then $r^2+s^2=\tfrac12\left((r+s)^2+(r-s)^2\right)=\tfrac12(576+432)=504$.
+
+{{fig:p-aime25}}`
     },
     "r-ptolemy": {
       kind: "practice",
@@ -566,22 +592,30 @@ __Solving.__ With $p=t$: $q=70-t$, $u=20+t$, $v=110-t$. Then $t(20+t)=(70-t)(110
       kind: "practice",
       problem: String.raw`A convex quadrilateral has $AB=7$, $BC=24$, $CD=20$, $DA=15$ and $AC=25$. For which length $BD$ is it cyclic?`,
       answer: "20",
-      solution: String.raw`If it is cyclic, {{ref:thm-ptolemy}} forces $BD=\dfrac{AB\cdot CD+AD\cdot BC}{AC}=\dfrac{140+360}{25}=20$. Conversely, with $BD=20$ the equality holds, and the {{ref:thm-ptolemy-converse}} makes it cyclic. (Indeed $7^2+24^2=25^2=20^2+15^2$, so triangles $ABC$ and $ACD$ have right angles at $B$ and $D$, and $AC$ is a diameter.)`
+      solution: String.raw`If it is cyclic, {{ref:thm-ptolemy}} forces $BD=\dfrac{AB\cdot CD+AD\cdot BC}{AC}=\dfrac{140+360}{25}=20$ ({{ref:fig:r-converse}}). Conversely, with $BD=20$ the equality holds, and the {{ref:thm-ptolemy-converse}} makes it cyclic. (Indeed $7^2+24^2=25^2=20^2+15^2$, so triangles $ABC$ and $ACD$ have right angles at $B$ and $D$, and $AC$ is a diameter.)
+
+{{fig:r-converse}}`
     },
     "r-isosceles": {
       kind: "practice", proof: true,
       problem: String.raw`$ABC$ is isosceles with $AB=AC$, and $P$ is a point of arc $BC$ of its circumcircle not containing $A$. Prove that $\dfrac{PB+PC}{PA}=\dfrac{BC}{AB}$.`,
-      solution: String.raw`The order is $A$, $B$, $P$, $C$, and {{ref:thm-ptolemy}} gives $PA\cdot BC=AB\cdot PC+AC\cdot PB=AB(PB+PC)$. Divide by $PA\cdot AB$.`
+      solution: String.raw`The order is $A$, $B$, $P$, $C$, and {{ref:thm-ptolemy}} gives $PA\cdot BC=AB\cdot PC+AC\cdot PB=AB(PB+PC)$ ({{ref:fig:r-isosceles}}). Divide by $PA\cdot AB$.
+
+{{fig:r-isosceles}}`
     },
     "r-lehigh16": {
       kind: "practice", slug: "2016-lehigh-math-contest-36",
       answer: "163/2", prompt: "Enter the value.",
-      solution: String.raw`For $P$ on $BC$ with $BP=t$, $PC=4-t$, {{ref:thm-stewart}} gives $36(4-t)+25t=4\left(AP^2+t(4-t)\right)$, so $AP^2=36-\tfrac{11}4t-t(4-t)=36-\tfrac{27}4t+t^2$. Summing over $t=1,2,3$: $108-\tfrac{27}4\cdot6+14=\tfrac{163}2$.`
+      solution: String.raw`For $P$ on $BC$ with $BP=t$, $PC=4-t$, {{ref:thm-stewart}} gives $36(4-t)+25t=4\left(AP^2+t(4-t)\right)$, so $AP^2=36-\tfrac{11}4t-t(4-t)=36-\tfrac{27}4t+t^2$ ({{ref:fig:r-lehigh16}}). Summing over $t=1,2,3$: $108-\tfrac{27}4\cdot6+14=\tfrac{163}2$.
+
+{{fig:r-lehigh16}}`
     },
     "r-ahsme88": {
       kind: "practice", slug: "1988-ahsme-24",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let the legs be $\ell$. A base angle with sine $0.8$ makes the height $0.8\ell$ and each leg's horizontal projection $0.6\ell$, so the shorter base is $16-1.2\ell$. Pitot's theorem: $2\ell=16+16-1.2\ell$, so $\ell=10$. The height is $8$, the bases are $16$ and $4$, and the area is $\tfrac{16+4}2\cdot8=80$, choice (C).`
+      solution: String.raw`Let the legs be $\ell$ ({{ref:fig:r-ahsme88}}). A base angle with sine $0.8$ makes the height $0.8\ell$ and each leg's horizontal projection $0.6\ell$, so the shorter base is $16-1.2\ell$. Pitot's theorem: $2\ell=16+16-1.2\ell$, so $\ell=10$. The height is $8$, the bases are $16$ and $4$, and the area is $\tfrac{16+4}2\cdot8=80$, choice (C).
+
+{{fig:r-ahsme88}}`
     },
     "r-chmmc14": {
       kind: "practice", slug: "2014-chmmc-individual-14",
@@ -591,16 +625,20 @@ __Solving.__ With $p=t$: $q=70-t$, $u=20+t$, $v=110-t$. Then $t(20+t)=(70-t)(110
     "r-amc13": {
       kind: "practice", slug: "2013-amc-10b-23",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`__Lengths.__ The $13$–$14$–$15$ triangle has altitude $AD=12$, with $BD=5$, $DC=9$.
+      solution: String.raw`__Lengths.__ The $13$–$14$–$15$ triangle has altitude $AD=12$, with $BD=5$, $DC=9$ ({{ref:fig:r-amc13}}).
 
 __A circle.__ $\angle ADB=\angle AFB=90^\circ$, so $A$, $B$, $D$, $F$ lie on the circle with diameter $AB$. In right triangle $ADC$, $DE\perp AC$ makes $\angle ADE=\angle ACD$. So $\angle ABF=\angle ADF=\angle ACB$ (inscribed angles on arc $AF$), and right triangles $AFB$ and $ADC$ are similar: $AF=\dfrac{13\cdot12}{15}=\dfrac{52}5$ and $BF=\dfrac{13\cdot9}{15}=\dfrac{39}5$.
 
-__Ptolemy.__ The order on the circle is $A$, $F$, $D$, $B$, so $AD\cdot FB=AF\cdot DB+FD\cdot AB$: $12\cdot\tfrac{39}5=\tfrac{52}5\cdot5+13\,DF$, giving $DF=\tfrac{16}5$ and $m+n=21$, choice (B).`
+__Ptolemy.__ The order on the circle is $A$, $F$, $D$, $B$, so $AD\cdot FB=AF\cdot DB+FD\cdot AB$: $12\cdot\tfrac{39}5=\tfrac{52}5\cdot5+13\,DF$, giving $DF=\tfrac{16}5$ and $m+n=21$, choice (B).
+
+{{fig:r-amc13}}`
     },
     "r-ahsme80": {
       kind: "practice", slug: "1980-ahsme-23",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let the hypotenuse be $h$ and the legs $p$, $q$, with $p^2+q^2=h^2$. The trisection points cut the hypotenuse into thirds, and {{ref:thm-stewart}} for each cevian gives $d_1^2=\tfrac{2p^2+q^2}3-\tfrac{2h^2}9$ and $d_2^2=\tfrac{p^2+2q^2}3-\tfrac{2h^2}9$. Adding, $d_1^2+d_2^2=h^2-\tfrac49h^2=\tfrac59h^2$. Here $d_1^2+d_2^2=\sin^2x+\cos^2x=1$, so $h=\tfrac3{\sqrt5}=\tfrac{3\sqrt5}5$, choice (C).`
+      solution: String.raw`Let the hypotenuse be $h$ and the legs $p$, $q$, with $p^2+q^2=h^2$ ({{ref:fig:r-ahsme80}}). The trisection points cut the hypotenuse into thirds, and {{ref:thm-stewart}} for each cevian gives $d_1^2=\tfrac{2p^2+q^2}3-\tfrac{2h^2}9$ and $d_2^2=\tfrac{p^2+2q^2}3-\tfrac{2h^2}9$. Adding, $d_1^2+d_2^2=h^2-\tfrac49h^2=\tfrac59h^2$. Here $d_1^2+d_2^2=\sin^2x+\cos^2x=1$, so $h=\tfrac3{\sqrt5}=\tfrac{3\sqrt5}5$, choice (C).
+
+{{fig:r-ahsme80}}`
     },
     "r-lehigh09": {
       kind: "practice",
@@ -608,7 +646,9 @@ __Ptolemy.__ The order on the circle is $A$, $F$, $D$, $B$, so $AD\cdot FB=AF\cd
         String.raw`Both right angles stand on $BD$. What does that make $BD$, and which integer right triangles have hypotenuse $25$?`
       ], slug: "2009-lehigh-math-contest-39",
       answer: "20,24,25", prompt: "Enter the values, separated by commas.",
-      solution: String.raw`The right angles at $A$ and $C$ stand on $BD$, so $ABCD$ is cyclic with diameter $BD=25$, and each of triangles $ABD$, $CBD$ is a right triangle with integer legs and hypotenuse $25$: legs $\{7,24\}$ or $\{15,20\}$. {{ref:thm-ptolemy}} gives $25\,AC=AB\cdot CD+AD\cdot BC$. With $(AB,AD)$ and $(CB,CD)$ chosen from these pairs, the values of $AB\cdot CD+AD\cdot BC$ are $2\cdot7\cdot24=336$, $7^2+24^2=625$, $2\cdot15\cdot20=600$, $15^2+20^2=625$, and, mixing the pairs, $7\cdot20+24\cdot15=500$ or $7\cdot15+24\cdot20=585$. Dividing by $25$, the integer values are $AC=20$, $24$, $25$.`
+      solution: String.raw`The right angles at $A$ and $C$ stand on $BD$, so $ABCD$ is cyclic with diameter $BD=25$, and each of triangles $ABD$, $CBD$ is a right triangle with integer legs and hypotenuse $25$: legs $\{7,24\}$ or $\{15,20\}$ ({{ref:fig:r-lehigh09}}). {{ref:thm-ptolemy}} gives $25\,AC=AB\cdot CD+AD\cdot BC$. With $(AB,AD)$ and $(CB,CD)$ chosen from these pairs, the values of $AB\cdot CD+AD\cdot BC$ are $2\cdot7\cdot24=336$, $7^2+24^2=625$, $2\cdot15\cdot20=600$, $15^2+20^2=625$, and, mixing the pairs, $7\cdot20+24\cdot15=500$ or $7\cdot15+24\cdot20=585$. Dividing by $25$, the integer values are $AC=20$, $24$, $25$.
+
+{{fig:r-lehigh09}}`
     },
     "ch-amc14": {
       kind: "practice",
@@ -616,13 +656,15 @@ __Ptolemy.__ The order on the circle is $A$, $F$, $D$, $B$, so $AD\cdot FB=AF\cd
         String.raw`Equal chords span equal arcs. How many different diagonal lengths are there, and which quadrilaterals relate them?`
       ], slug: "2014-amc-12b-24",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`__Equal diagonals.__ Equal chords span equal arcs, so $AC$ (arcs $AB+BC$), $BD$ (arcs $BC+CD$) and $CE$ (arcs $CD+DE$) are equal; call them $x$. Let $y=AD$ and $z=BE$.
+      solution: String.raw`__Equal diagonals.__ Equal chords span equal arcs, so $AC$ (arcs $AB+BC$), $BD$ (arcs $BC+CD$) and $CE$ (arcs $CD+DE$) are equal; call them $x$ ({{ref:fig:ch-amc14}}). Let $y=AD$ and $z=BE$.
 
 __Three Ptolemy equations.__ $ABCD$: $x^2=3\cdot3+10y$. $BCDE$: $x\cdot x=10\cdot10+3z$. $ACDE$ (sides $AC=x$, $CD=3$, $DE=10$, $EA=14$; diagonals $AD=y$, $CE=x$): $xy=10x+3\cdot14$.
 
 __Solving.__ From the first, $y=\tfrac{x^2-9}{10}$; substituting in the third, $x(x^2-9)=100x+420$, so $x^3-109x-420=0=(x-12)(x^2+12x+35)$, and $x=12$. Then $y=\tfrac{135}{10}=\tfrac{27}2$ and $z=\tfrac{144-100}3=\tfrac{44}3$.
 
-__The sum.__ $3x+y+z=36+\tfrac{27}2+\tfrac{44}3=\tfrac{385}6$, so $m+n=391$, choice (D).`
+__The sum.__ $3x+y+z=36+\tfrac{27}2+\tfrac{44}3=\tfrac{385}6$, so $m+n=391$, choice (D).
+
+{{fig:ch-amc14}}`
     },
     "ch-aime91": {
       kind: "practice",
@@ -630,7 +672,7 @@ __The sum.__ $3x+y+z=36+\tfrac{27}2+\tfrac{44}3=\tfrac{385}6$, so $m+n=391$, cho
         String.raw`Chords spanning the same number of sides are equal. How many different diagonals from $A$ are there, and which quadrilaterals relate them?`
       ], slug: "1991-aime-14",
       answer: "384", prompt: "Enter the sum.",
-      solution: String.raw`__Name the chords.__ Let the hexagon be $ABCDEF$ with $AB=31$ and the other sides $81$. Chords spanning two sides of length $81$ are equal: $BD=CE=DF=AE=y$. Chords spanning three sides of length $81$ are equal: $AD=BE=CF=z$. Let $x=AC$.
+      solution: String.raw`__Name the chords.__ Let the hexagon be $ABCDEF$ with $AB=31$ and the other sides $81$ ({{ref:fig:ch-aime91}}). Chords spanning two sides of length $81$ are equal: $BD=CE=DF=AE=y$. Chords spanning three sides of length $81$ are equal: $AD=BE=CF=z$. Let $x=AC$.
 
 __Three Ptolemy equations.__
 - $ADEF$ (sides $z$, $81$, $81$, $81$; diagonals $AE=DF=y$): $y^2=81z+81^2$.
@@ -639,7 +681,9 @@ __Three Ptolemy equations.__
 
 __Solving.__ The first gives $z=\tfrac{y^2}{81}-81$, the second $x=\tfrac{zy}{81}-y=\tfrac{y^3}{81^2}-2y$. Substituting in the third: $\tfrac{y^4}{81^2}-2y^2=2511+y^2-6561$, so $y^4-19683y^2+26572050=0$ and $y^2=18225$ or $1458$. The second gives $z=18-81<0$, so $y=135$, $z=144$ and $x=375-270=105$.
 
-Adding, $AC+AD+AE=105+144+135=384$.`
+Adding, $AC+AD+AE=105+144+135=384$.
+
+{{fig:ch-aime91}}`
     },
     "ch-gmy23": {
       kind: "practice",
@@ -647,13 +691,15 @@ Adding, $AC+AD+AE=105+144+135=384$.`
         String.raw`$D$ and $E$ are arc midpoints, so $BD=CD$ and $AE=CE$. Which lengths are still missing, and which relations among chords could give them?`
       ], slug: "2023-girls-in-math-at-yale-individual-9",
       answer: "512", prompt: "Enter the product.",
-      solution: String.raw`__Equal sides.__ $D$ is the midpoint of arc $BC$ and $E$ of arc $CA$, so $BD=CD$ and $AE=CE$. The product is $AB\cdot AE\cdot EC\cdot CD\cdot DB=4\cdot AE^2\cdot BD^2$.
+      solution: String.raw`__Equal sides.__ $D$ is the midpoint of arc $BC$ and $E$ of arc $CA$, so $BD=CD$ and $AE=CE$ ({{ref:fig:ch-gmy23}}). The product is $AB\cdot AE\cdot EC\cdot CD\cdot DB=4\cdot AE^2\cdot BD^2$.
 
 __$BD$.__ Let $AD$ meet $BC$ at $L$: the angle bisector theorem gives $BL=2$, $LC=3$, and {{ref:thm-stewart}} gives $AL^2=\tfrac{16\cdot3+36\cdot2}{5}-6=18$. Power of $L$: $LD=\tfrac{BL\cdot LC}{AL}=\tfrac{6}{3\sqrt2}=\sqrt2$, so $AD=4\sqrt2$. {{ref:thm-ptolemy}} for $ABDC$: $AD\cdot BC=AB\cdot CD+AC\cdot BD=10\,BD$, so $BD=2\sqrt2$.
 
 __$AE$.__ Let $BE$ meet $AC$ at $M$: $AM=\tfrac83$, $MC=\tfrac{10}3$, Stewart gives $BM^2=\tfrac{16\cdot\frac{10}3+25\cdot\frac83}{6}-\tfrac{80}9=\tfrac{100}9$, and power of $M$ gives $ME=\tfrac{80/9}{10/3}=\tfrac83$, so $BE=6$. Ptolemy for $ABCE$: $BE\cdot AC=AB\cdot CE+BC\cdot AE=9\,AE$, so $AE=4$.
 
-The product is $4\cdot16\cdot8=512$.`
+The product is $4\cdot16\cdot8=512$.
+
+{{fig:ch-gmy23}}`
     },
     "ch-aime03": {
       kind: "practice",
@@ -661,11 +707,13 @@ The product is $4\cdot16\cdot8=512$.`
         String.raw`Look at the cevian $DB$ of triangle $ACD$. What can you say about $AD^2-BD^2$?`
       ], slug: "2003-aime-i-7",
       answer: "380", prompt: "Enter the sum.",
-      solution: String.raw`__Stewart.__ With $AD=CD=x$ and $BD=y$, {{ref:thm-stewart}} for the cevian $DB$ of triangle $ACD$ gives $x^2\cdot21+x^2\cdot9=30\left(y^2+9\cdot21\right)$, that is, $x^2-y^2=189$.
+      solution: String.raw`__Stewart.__ With $AD=CD=x$ and $BD=y$, {{ref:thm-stewart}} for the cevian $DB$ of triangle $ACD$ gives $x^2\cdot21+x^2\cdot9=30\left(y^2+9\cdot21\right)$, that is, $x^2-y^2=189$ ({{ref:fig:ch-aime03}}).
 
 __Factoring.__ $(x-y)(x+y)=189=3^3\cdot7$ with $x>y>0$: the pairs $(1,189)$, $(3,63)$, $(7,27)$, $(9,21)$ give $(x,y)=(95,94)$, $(33,30)$, $(17,10)$, $(15,6)$. The last has $x=15=\tfrac12AC$, which puts $D$ on $AC$, so it is excluded.
 
-The perimeters $2x+30$ are $220$, $96$, $64$, with sum $380$.`
+The perimeters $2x+30$ are $220$, $96$, $64$, with sum $380$.
+
+{{fig:ch-aime03}}`
     },
     "ch-aime01": {
       kind: "practice",
@@ -673,11 +721,13 @@ The perimeters $2x+30$ are $220$, $96$, $64$, with sum $380$.`
         String.raw`Look at four points of the circle, each the same number of degrees further on than the last. What relation holds among their chords?`
       ], slug: "2001-aime-i-13",
       answer: "174", prompt: "Enter $m+n$.",
-      solution: String.raw`__Four points.__ Mark four points $P_0$, $P_1$, $P_2$, $P_3$ on the circle, each $d$ degrees further on than the one before (possible since $3d<360$). Then $P_0P_1=P_1P_2=P_2P_3=22$, the diagonals $P_0P_2$ and $P_1P_3$ are chords of $2d$-degree arcs, of length $y$, and $P_0P_3$ is the chord of a $3d$-degree arc, of length $z$.
+      solution: String.raw`__Four points.__ Mark four points $P_0$, $P_1$, $P_2$, $P_3$ on the circle, each $d$ degrees further on than the one before (possible since $3d<360$) ({{ref:fig:ch-aime01}}). Then $P_0P_1=P_1P_2=P_2P_3=22$, the diagonals $P_0P_2$ and $P_1P_3$ are chords of $2d$-degree arcs, of length $y$, and $P_0P_3$ is the chord of a $3d$-degree arc, of length $z$.
 
 __Ptolemy.__ {{ref:thm-ptolemy}} for $P_0P_1P_2P_3$ gives $y^2=22\cdot22+22z$, and we are told $y=z+20$. So $(z+20)^2=484+22z$, that is, $z^2+18z-84=0$, and the positive root is $z=-9+\sqrt{165}$.
 
-So $m+n=9+165=174$. (This is the method of {{ref:ex-pentagon}}: any four equally spaced points on a circle give one equation among three chord lengths.)`
+So $m+n=9+165=174$. (This is the method of {{ref:ex-pentagon}}: any four equally spaced points on a circle give one equation among three chord lengths.)
+
+{{fig:ch-aime01}}`
     },
     "ch-fermat": {
       kind: "practice",
@@ -685,13 +735,15 @@ So $m+n=9+165=174$. (This is the method of {{ref:ex-pentagon}}: any four equally
         String.raw`Look at the quadrilateral $PBXC$. Which inequality holds among its sides and diagonals?`
       ], proof: true,
       problem: String.raw`Triangle $ABC$ has all its angles less than $120^\circ$. The equilateral triangle $BCX$ is built on $BC$ outside $ABC$. Prove that every point $P$ inside triangle $ABC$ satisfies $PA+PB+PC\ge AX$.`,
-      solution: String.raw`__A convex quadrilateral.__ The angles at $B$ and $C$ are less than $120^\circ$, so $\angle ABX=\angle ABC+60^\circ<180^\circ$ and likewise at $C$: the triangle $ABC$ lies inside the $60^\circ$ angle $BXC$. So $P$ is inside that angle and on the other side of $BC$ from $X$, and $PBXC$ is a convex quadrilateral.
+      solution: String.raw`__A convex quadrilateral.__ The angles at $B$ and $C$ are less than $120^\circ$, so $\angle ABX=\angle ABC+60^\circ<180^\circ$ and likewise at $C$: the triangle $ABC$ lies inside the $60^\circ$ angle $BXC$ ({{ref:fig:ch-fermat}}). So $P$ is inside that angle and on the other side of $BC$ from $X$, and $PBXC$ is a convex quadrilateral.
 
 __Ptolemy's inequality.__ The {{ref:thm-ptolemy-ineq}} gives $PX\cdot BC\le PB\cdot XC+PC\cdot BX$, and the sides of $BCX$ are equal, so $PB+PC\ge PX$ (as in {{ref:ex-pompeiu}}).
 
 __The triangle inequality.__ $PA+PB+PC\ge PA+PX\ge AX$.
 
-__When equality holds.__ Equality needs $P$ on the arc $BC$ of the circle through $B$, $C$, $X$ and on segment $AX$: the point from which each side subtends $120^\circ$ (the Fermat point).`
+__When equality holds.__ Equality needs $P$ on the arc $BC$ of the circle through $B$, $C$, $X$ and on segment $AX$: the point from which each side subtends $120^\circ$ (the Fermat point).
+
+{{fig:ch-fermat}}`
     }
   },
   review: { title: "Review Problems", items: ["r-ptolemy", "r-median", "r-lehigh12", "r-pitot", "r-isosceles", "r-converse", "r-lehigh16", "r-ahsme88", "r-amc13", "r-chmmc14", "r-ahsme80", "r-lehigh09"] },

@@ -202,6 +202,76 @@ f.length(C, A, "6", side=1); f.length(B, C, "5", side=1); f.length(A, D, "1", si
 f.point(A, "A", at=200); f.point(B, "B", at=-20); f.point(C, "C", at=90); f.point(D, "D", at=-90)
 keep(f)
 
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); low = lambda q: min(q, key=lambda p: p[1])
+def ccirc(P, a="A", b="B", c="C"): return circum(P[a], P[b], P[c])
+def tq(w, x, y, z, st=0.0):
+    """Tangential quadrilateral ABCD about the origin with tangent lengths w, x, y, z; returns the points and the inradius."""
+    r = math.sqrt((w * x * y + w * x * z + w * y * z + x * y * z) / (w + x + y + z)); a = st; Q = {}
+    for n, t in zip("ABCD", (w, x, y, z)):
+        h = math.degrees(math.atan2(t, r)); a += h; Q[n] = mul(deg(a), math.hypot(t, r)); a += h
+    assert near(a - st, 360); return Q, r
+T = tri(7, 7, 7); T["P"] = low(circle_circle(T["B"], 3, T["C"], 5)); o = ccirc(T); R = dist(o, T["A"]); assert near(dist(o, T["P"]), R) and near(dist(T["A"], T["P"]), 8)
+keep(draw("c-equilateral", "Equilateral triangle ABC in its circumcircle with P on the arc BC and PB = 3, PC = 5", "$P$ is on the arc $BC$ away from $A$.", T, given="ABCA BPC", key="AP", circ=[(o, R, "given")], lens="BP=3; PC=5"))
+T = tri(9, 8, 7); o = ccirc(T); T["D"] = second(incen(T["A"], T["B"], T["C"]), T["A"], o); assert near(dist(T["A"], T["D"]) / dist(T["C"], T["D"]), 5 / 3)
+keep(draw("p-amc04", "Triangle ABC with sides 7, 8, 9 in its circumcircle and the bisector of angle A meeting the circle at D", "$D$ is the midpoint of arc $BC$.", T, given="ABCA", key="AD", key2="BDC", circ=[(o, dist(o, T["A"]), "given")], ang="A:BD A:DC", ticks="BD DC", lens="AB=7; CA=8; BC+=9"))
+h = math.sqrt(15.75); Z = {"A": (0.0, 0.0), "D": (5.0, 0.0), "B": (.5, h), "C": (4.5, h)}; o = ccirc(Z); assert near(dist(Z["A"], Z["C"]), 6) and near(dist(Z["B"], Z["A"]), 4) and near(dist(o, Z["D"]), dist(o, Z["A"]))
+keep(draw("p-mmaths18", "A cyclic quadrilateral ABCD with AB = BC = CD = a, DA = d and both diagonals e", "Both diagonals cut off two of the three equal arcs.", Z, given="ABCDA", key="AC BD", circ=[(o, dist(o, Z["A"]), "aux")], lens="AB!=a; BC=a; CD!=a; DA!=d; AC=e"))
+Z = cyc("ABCD", (90, 200, 296, 340)); assert near(dist(Z["A"], Z["B"]), dist(Z["A"], Z["D"])) and near(angle_at(Z["C"], Z["A"], Z["B"]), angle_at(Z["C"], Z["A"], Z["D"]))
+keep(draw("pp-converse-bisect", "Quadrilateral ABCD with AB = AD on a circle, and its diagonals", "Equal chords $AB$ and $AD$ are seen from $C$ under equal angles.", Z, given="ABCDA", key="AC", aux="BD", circ=[(O, 1, "aux")], ticks="AB AD", ang="C:AB C:AD"))
+s = math.sqrt(229); T = tri(s, s, s); T["E"] = low(circle_circle(T["B"], 5, T["C"], 12)); T["D"] = meet(T["A"], T["E"], T["B"], T["C"]); o = ccirc(T); assert near(dist(T["A"], T["E"]), 17) and near(angle_at(T["A"], T["E"], T["C"]), angle_at(T["B"], T["E"], T["C"]))
+keep(draw("p-hmmt01", "Equilateral triangle ABC with AD extended to E, where angles EAC and EBC are equal; BE = 5 and CE = 12", "The equal angles put $E$ on the circumcircle of $ABC$.", T, given="ABCA BEC", key="AE", circ=[(o, dist(o, T["A"]), "aux")], ang="A:EC B:EC", lens="BE=5; EC=12", at={"D": 150}))
+ct = .35; ac = 18 / (7 * ct); q = math.sqrt((18 / 7) ** 2 - ac * ac + 49); th = math.degrees(math.acos(ct)); Z = {"A": O, "C": (ac, 0.0), "B": mul(deg(th), 18 / 7 - q), "D": mul(deg(-th), 18 / 7 + q)}; o = ccirc(Z)
+assert near(dist(Z["C"], Z["B"]), 7) and near(dist(Z["C"], Z["D"]), 7) and near(dist(o, Z["D"]), dist(o, Z["A"])) and near(ac * dist(Z["B"], Z["D"]), 36)
+keep(draw("p-mmaths16", "Quadrilateral ABCD with AC bisecting angle A and BC = CD = 7, on a circle", "$C$ is the midpoint of an arc $BD$ of the circle through $A$, $B$, $D$.", Z, given="ABCDA", key="AC", key2="BD", circ=[(o, dist(o, O), "aux")], ang="A:BC A:CD", lens="BC=7; CD=7"))
+Z = cyc("ABCP", (110, 220, 340, 290)); Z["O"] = O; Z["P"] = mul(Z["A"], -1)
+keep(draw("c-simson", "Triangle ABC in its circumcircle with P diametrically opposite A", "The feet of the perpendiculars from $P$ to lines $AB$ and $AC$ are $B$ and $C$.", Z, given="ABCA", key2="AP", aux="BP CP", key="BC", circ=[(O, 1, "given")], right="B:AP C:AP", at={"O": 20}))
+Z = cyc("ABCDP", (135, 225, 315, 45, 192)); assert near(dist(Z["P"], Z["C"]) + dist(Z["P"], Z["D"]), (1 + math.sqrt(2)) * (dist(Z["P"], Z["A"]) + dist(Z["P"], Z["B"])))
+keep(draw("pp-square", "Square ABCD in its circumcircle with P on the minor arc AB joined to all four vertices", "$P$ is joined to the four vertices of the square.", Z, given="ABCDA", key="PA PB", key2="PC PD", circ=[(O, 1, "given")]))
+V = ngon(7, 1, 90 + 360 / 7); Z = {"A" + "₁₂₃₄₅"[k]: V[k] for k in range(5)}; Z["u"], Z["v"] = V[5], V[6]
+a, b, c = (dist(V[0], V[k]) for k in (1, 2, 3)); assert near(1 / a, 1 / b + 1 / c)
+keep(draw("p-lehigh18", "A regular polygon with the cyclic quadrilateral on its first, third, fourth and fifth vertices", "Ptolemy's theorem is applied to $A_1A_3A_4A_5$. Its sides are in color and its diagonals dashed.", Z, given="A₁A₂A₃A₄A₅uvA₁", key="A₁A₃A₄A₅A₁", aux="A₁A₄ A₃A₅", fill="A₁A₃A₄A₅", circ=[(O, 1, "aux")], hide="u v", lens="A₁A₂=a; A₁A₃+=b"))
+T = tri(9, 3, 9); T["D"] = (8.0, 0.0); assert near(dist(T["A"], T["D"]), 3)
+keep(draw("p-lehigh07", "Triangle ABC with D on BC, AC = AD = 3, BD = 8 and DC = 1", "The cevian $AD$. The marked segments $AC$ and $AD$ are both $3$.", T, given="ABCA", key="AD", ticks="AD CA", lens="BD=8; DC=1", at={"D": 235}))
+T = tri(8, 6.5, 7.5); T["D"] = (3.2, 0.0); o = ccirc(T); T["E"] = second(T["D"], T["A"], o); assert near(dist(T["D"], T["A"]) * dist(T["D"], T["E"]), 3.2 * 4.8)
+keep(draw("pp-stewart-ptolemy", "Triangle ABC with the cevian AD extended to E on the circumcircle", "$AB$ has length $c$ and $CA$ length $b$. Ptolemy's theorem is applied to $ABEC$.", T, given="ABCA", key="AE", aux="BEC", circ=[(o, dist(o, T["A"]), "given")], lens="AB+=c; CA=b; BD!=m; DC!=n; AD+=d", at={"D": 40}))
+Z, r = tq(2, 2, 3, 5, 200); assert [round(dist(Z[a], Z[b]), 6) for a, b in ("AB", "BC", "CD", "DA")] == [4, 5, 8, 7]
+keep(draw("p-lehigh12b", "Quadrilateral ABCD with an inscribed circle and sides AB = 4, BC = 5, CD = 8", "Each vertex has two equal tangent segments, which is Pitot's theorem.", Z, given="ABCD", key="DA", circ=[(O, r, "given")], lens="AB=4; BC=5; CD=8"))
+p = math.sqrt(108); Z = {"A": (-6 - p / 2, 0.0), "B": (6 + p / 2, 0.0), "C": (6 - p / 2, 6.0), "D": (p / 2 - 6, 6.0), "F": (6 - p / 2, 0.0)}; assert near(dist(Z["B"], Z["C"]), 12) and near(pdist((0, 3), Z["B"], Z["C"]), 3)
+keep(draw("p-aime25", "An isosceles trapezoid with an inscribed circle of radius 3, its legs 12 and its height 6", "The height is twice the radius. The dashed segment cuts off a right triangle with the leg as hypotenuse.", Z, given="ABCDA", key="BC", aux="CF", circ=[((0.0, 3.0), 3, "given")], right="F:BC", lens="BC=12; CF!=6", hide="A B C D F"))
+Z = {"A": (-12.5, 0.0), "C": (12.5, 0.0)}; Z["B"] = max(circle_circle(Z["A"], 7, Z["C"], 24), key=lambda p: p[1]); Z["D"] = low(circle_circle(Z["A"], 15, Z["C"], 20)); assert near(dist(Z["B"], Z["D"]), 20)
+keep(draw("r-converse", "Quadrilateral ABCD with right angles at B and D and diagonal AC = 25, on the circle with diameter AC", "Sides $7$, $24$, $20$, $15$ on the diameter $AC=25$.", Z, given="ABCDA AC", key="BD", circ=[(O, 12.5, "aux")], right="B:AC D:AC", lens="AB!=7; BC!=24; CD!=20; DA!=15"))
+Z = cyc("ABCP", (90, 215, 325, 285)); assert near((dist(Z["P"], Z["B"]) + dist(Z["P"], Z["C"])) / dist(Z["P"], Z["A"]), dist(Z["B"], Z["C"]) / dist(Z["A"], Z["B"]))
+keep(draw("r-isosceles", "Isosceles triangle ABC in its circumcircle with P on the arc BC away from A", "Ptolemy's theorem is applied to $ABPC$.", Z, given="ABCA", key="AP", key2="BPC", circ=[(O, 1, "given")], ticks="AB CA"))
+T = tri(4, 5, 6); T.update({"P₁": (1.0, 0.0), "P₂": (2.0, 0.0), "P₃": (3.0, 0.0)}); assert near(sum(dist(T["A"], T[k]) ** 2 for k in ("P₁", "P₂", "P₃")), 81.5)
+keep(draw("r-lehigh16", "Triangle ABC with AB = 6, AC = 5, BC = 4 and three points dividing BC into four equal parts", "The three cevians to the points that cut $BC$ into quarters.", T, given="ABCA", key="AP₁ AP₂ AP₃", lens="AB=6; CA=5", at={k: -90 for k in ("P₁", "P₂", "P₃")}))
+Z = {"A": (-8.0, 0.0), "B": (8.0, 0.0), "C": (2.0, 8.0), "D": (-2.0, 8.0), "F": (2.0, 0.0)}; assert near(dist(Z["B"], Z["C"]), 10) and near(pdist((0, 4), Z["B"], Z["C"]), 4)
+keep(draw("r-ahsme88", "An isosceles trapezoid about a circle, with longer base 16 and legs l", "The leg $\\ell$ has height $0.8\\ell$ and horizontal projection $0.6\\ell$.", Z, given="ABCDA", key="BC", aux="CF", circ=[((0.0, 4.0), 4, "given")], right="F:BC", lens="AB=16; BC=ℓ", hide="A B C D F"))
+T = tri(14, 15, 13); T["D"] = (5.0, 0.0); T["E"] = foot(T["D"], T["C"], T["A"]); m_ = mid(T["A"], T["B"]); T["F"] = second(T["E"], T["D"], m_); assert near(dot(sub(T["A"], T["F"]), sub(T["B"], T["F"])), 0) and near(dist(T["D"], T["F"]), 16 / 5)
+keep(draw("r-amc13", "The 13-14-15 triangle with altitude AD, DE perpendicular to AC, and F on DE with AF perpendicular to BF", "$D$ and $F$ are on the circle with diameter $AB$.", T, given="ABCA AD DE", key="AF BF", circ=[(m_, 6.5, "aux")], right="D:AC E:DC", lens="BD=5; DC=9", at={"D": -90, "F": 70}))
+p = .75; q = math.sqrt(9 / 5 - p * p); Z = {"C": O, "A": (0.0, p), "B": (q, 0.0)}; Z["D"], Z["E"] = lerp(Z["A"], Z["B"], 1 / 3), lerp(Z["A"], Z["B"], 2 / 3); assert near(norm(Z["D"]) ** 2 + norm(Z["E"]) ** 2, 1)
+keep(draw("r-ahsme80", "A right triangle with segments from the right angle to the two points trisecting the hypotenuse", "The two cevians have lengths $\\sin x$ and $\\cos x$.", Z, given="CABC", key="CD CE", right="C:AB", ticks="AD DE EB", lens="CA=p; CB=q", at={"D": 60, "E": 60}))
+Z = {"B": (-12.5, 0.0), "D": (12.5, 0.0)}; Z["A"] = max(circle_circle(Z["B"], 7, Z["D"], 24), key=lambda p: p[1]); Z["C"] = low(circle_circle(Z["B"], 15, Z["D"], 20)); assert near(dist(Z["A"], Z["C"]), 20)
+keep(draw("r-lehigh09", "Quadrilateral ABCD with right angles at A and C on the circle with diameter BD = 25", "One choice of the sides: $7$, $24$ on one side of $BD$ and $15$, $20$ on the other.", Z, given="ABCDA BD", key="AC", circ=[(O, 12.5, "aux")], right="A:BD C:BD", lens="AB!=7; DA!=24; BC!=15; CD!=20"))
+R = bisect(lambda r: 4 * math.asin(1.5 / r) + 4 * math.asin(5 / r) + 2 * math.asin(7 / r) - 2 * math.pi, 7.0001, 20); g = lambda s: 2 * math.degrees(math.asin(s / (2 * R)))
+a = [-90 - g(14) / 2]; [a.append(a[-1] - g(s)) for s in (3, 10, 3, 10)]; Z = cyc("ABCDE", a, R); assert near(dist(Z["A"], Z["E"]), 14) and near(dist(Z["A"], Z["C"]), 12) and near(dist(Z["B"], Z["D"]), 12)
+keep(draw("ch-amc14", "A cyclic pentagon with sides 3, 10, 3, 10, 14 and its five diagonals", "$AC=BD=CE$, since each cuts off one arc of each kind.", Z, given="ABCDEA", key="AC BD CE", key2="AD BE", circ=[(O, R, "aux")], lens="AB=3; BC=10; CD=3; DE=10; EA=14"))
+R = bisect(lambda r: 10 * math.asin(40.5 / r) + 2 * math.asin(15.5 / r) - 2 * math.pi, 60, 200); g = lambda s: 2 * math.degrees(math.asin(s / (2 * R)))
+a = [90 + g(31) / 2, 90 - g(31) / 2]; [a.append(a[-1] - g(81)) for _ in range(4)]; Z = cyc("ABCDEF", a, R); assert near(dist(Z["F"], Z["A"]), 81) and near(sum(dist(Z["A"], Z[k]) for k in "CDE"), 384)
+keep(draw("ch-aime91", "A cyclic hexagon with AB = 31 and five sides 81, and the three diagonals from A", "The three diagonals from $A$. All the sides but $AB$ are $81$.", Z, given="ABCDEFA", key="AC AD AE", circ=[(O, R, "aux")], lens="AB=31; AC=x; AD=z; AE=y"))
+T = tri(5, 6, 4); o = ccirc(T); I_ = incen(T["A"], T["B"], T["C"]); T["D"], T["E"] = second(I_, T["A"], o), second(I_, T["B"], o)
+pr = 1
+for u, v in ("BA", "AE", "EC", "CD", "DB"): pr *= dist(T[u], T[v])
+assert near(pr, 512)
+keep(draw("ch-gmy23", "Triangle ABC in its circumcircle with the bisectors from A and B meeting the circle at D and E", "The pentagon $BAECD$ is in color. $D$ and $E$ are midpoints of arcs.", T, given="ABCA", key="BAECDB", aux="AD BE", circ=[(o, dist(o, T["A"]), "given")], ticks="BD DC AE*2 EC*2"))
+Z = {"A": O, "C": (30.0, 0.0), "B": (9.0, 0.0), "D": (15.0, 8.0)}; assert near(dist(Z["A"], Z["D"]), 17) and near(dist(Z["B"], Z["D"]), 10)
+keep(draw("ch-aime03", "Isosceles triangle ACD with B on AC, AB = 9 and BC = 21", "One of the triangles: $x=17$ and $y=10$.", Z, given="ACDA", key="BD", ticks="AD CD", lens="AB=9; BC=21; BD!=y", at={"B": -90}))
+z = math.sqrt(165) - 9; d = 2 * math.degrees(math.acos((z + 20) / 44)); R = 11 / math.sin(math.radians(d / 2)); Z = {"P" + "₀₁₂₃"[k]: mul(deg(90 + 1.5 * d - k * d), R) for k in range(4)}; assert near(dist(Z["P₀"], Z["P₃"]), z) and near(dist(Z["P₀"], Z["P₂"]), z + 20) and d < 120
+keep(draw("ch-aime01", "Four points on a circle, each d degrees after the one before, with the quadrilateral and its diagonals", "Ptolemy's theorem is applied to $P_0P_1P_2P_3$. The marked chords are $22$, and the dashed diagonals have length $y$.", Z, given="P₀P₁P₂P₃", key="P₀P₃", aux="P₀P₂ P₁P₃", circ=[(O, R, "given")], ticks="P₀P₁ P₁P₂ P₂P₃", lens="P₁P₂!=22; P₀P₃=z", at={"P₀": 110, "P₃": 70}))
+T = tri(6, 5, 5.6); T["X"] = (3.0, -3 * math.sqrt(3)); T["P"] = (2.6, 1.5); s = sum(dist(T["P"], T[k]) for k in "ABC"); assert s > dist(T["A"], T["X"]) and dist(T["P"], T["B"]) + dist(T["P"], T["C"]) > dist(T["P"], T["X"])
+keep(draw("ch-fermat", "Triangle ABC with the equilateral triangle BCX outside it and a point P inside", "$PBXC$ is a convex quadrilateral, and $PB+PC\\ge PX$.", T, given="ABCA", key="AP PX", key2="PB PC", aux="BXC", at={"P": 20}))
+# ---- end of the figure pass ----
 js = ("// Generated by tools/curriculum/figures/g2_05.py from exact coordinates; do not edit by hand.\n"
       "window.MATH_CURRICULUM_FIGURES = window.MATH_CURRICULUM_FIGURES || {};\n"
       f"window.MATH_CURRICULUM_FIGURES[\"{KEY}\"] = {json.dumps(FIGS, ensure_ascii=False, indent=1)};\n")
