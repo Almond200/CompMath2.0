@@ -3325,7 +3325,7 @@ window.MATH_EXTRA_KEYS = {
   "2016-utah-state-math-contest-junior-26": "B",
   "2016-utah-state-math-contest-junior-27": "C",
   "2016-utah-state-math-contest-junior-28": "A",
-  "2016-utah-state-math-contest-junior-29": "C",
+  "2016-utah-state-math-contest-junior-29": "D",
   "2016-utah-state-math-contest-junior-3": "B",
   "2016-utah-state-math-contest-junior-30": "B",
   "2016-utah-state-math-contest-junior-31": "B",

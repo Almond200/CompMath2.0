@@ -39,14 +39,4 @@ Each chapter runs its verify script, `check-chapters.cjs` and `check-display-wid
 Started on 2026-12-23. Each chapter is added here when it is merged.
 
 - C1.1 *Counting Objects, Sets and Cases* written and verified in preview by Claude on 2026-12-23 (5 sections; 20 Examples, 8 Checkpoints, 109 Practice, 16 Review, 8 Challenge Problems; 3 proof problems; hints on 15; 11 figures; 145 archive problems; no key changed). See [packet](../packets/C1.1.md).
-
-## Handoff (2026-12-23)
-
-The owner moved the rest of this book from the Claude Duet task to the Claude Code chat that writes Number Theory I. Where things stand:
-
-- **Done and merged:** C1.1, with its packet, figures and verify script, registered in `shelf.js` and `index.html`.
-- **Half done:** C1.2. The opening, every section body, the close, all C1.2.1 items and the finished figure script are in [B31-drafts/C1.2](B31-drafts/C1.2/README.md). The README there lists every remaining item id with its problem and checked key, and the steps to finish. Nothing of C1.2 is registered in the app yet.
-- **Problems chosen for C1.2** are listed in that README and are not yet in a packet, so `candidates.cjs` still offers them. Don't place them in another chapter.
-- **Keys:** every key checked so far matches the live key; none was changed.
-- **Not started:** C1.3 to C1.10, the front and back matter, the C1 Review (keep the five calibration problems above for it) and the read-through with findings in `curriculum/reviews/C1-review.md`.
-- **Next step:** finish C1.2 from the draft folder, then delete the draft folder in the same change.
+- C1.2 *Permutations and Combinations* written and verified in preview by Claude on 2026-12-23 (6 sections; 29 Examples, 10 Checkpoints, 109 Practice, 16 Review, 8 Challenge Problems; 3 proof problems; hints on 30; 12 figures; 147 archive problems; one key corrected: 2016 Utah Junior #29 is D). See [packet](../packets/C1.2.md).
