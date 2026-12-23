@@ -1,0 +1,48 @@
+# Final consistency audit of the twelve books (2026-12-23)
+
+The owner asked for "a final audit of consistency within the textbooks" with the errors fixed, any other errors fixed on the way, and, where the books differ on a large scale, the choice that makes the textbooks best overall applied to all of them. This file records what was compared, what was decided and why, what was fixed, and what is left for the owner.
+
+**Scope.** All twelve books on `main` after PR #682: 138 chapters, 12 front and back matters, 12 volume Reviews, 11,942 chapter items. Every chapter was loaded and measured by script (the openings, every section, the closes, every item, hint, proof and figure), so the counts below are of the whole shelf, not of a sample. The judgment work (hints, closes, cards, proofs) was then done book by book, reading each chapter's text.
+
+**Merged in** PR #683 (part 1) and PR #685 (part 2). `check-chapters.cjs`, `check-matter.cjs`, `check-display-width.cjs` and `tests/curriculum-search.cjs` pass. No answer, answer key, problem slug, item id or figure changed.
+
+## Decisions taken for the whole shelf
+
+Each of these is now written into AUTHORING-STANDARD §16, so later writing follows it.
+
+| What differed | What the books did | Decision | Why |
+|---|---|---|---|
+| Spelling | Mostly American, with British forms in 91 files ("neighbour", "labelled", "colour", "cancelled", "centre", "signalled", "practises", "unfavourable") | American everywhere (339 words, also in figure scripts and their captions) | The books are written in American English; most text already was. |
+| Contractions | None in Volumes II and III; about 2,000 in Volume I ("isn't", "don't", "it's", "we'd") | None anywhere | Eight books already wrote without them, and the register of the shelf is one. Four inverted questions were rewritten by hand ("Why can there not be...", "Or should they not?"). |
+| Prompt for a multiple-choice archive problem | "Enter the letter of your choice." in Volumes I and II; nothing in 195 Volume III items | The prompt on every one | Without it a reader of Volume III could type the value and be marked wrong. |
+| The close | Four forms: Volume I with Common mistakes and no Reference cards; Volume II with Reference cards; C3 with only "What this chapter established" and "Looking ahead"; renamed headings in A3.1, A3.2, G2.6; N3.8 and N3.9 missing parts | One order everywhere: What this chapter established, Signals to look for, Common mistakes (Volume I only), Where this goes next, Reference cards | §1 already asked for the four parts. Common mistakes stays as a Volume I feature: it is useful to beginners, all four first volumes have it, and adding it to 98 later chapters would be new writing of little value at that level. |
+| Reference cards | One sentence of names in Volume II, a bullet list with a line each in Volume III, none in Volume I | A bullet list, one card per line with a one-line gloss in the book's words, 3 to 7 cards in Volume I and III | §1 asks for "each with one line on what it summarises". Volume I gained 222 card lines in 38 closes; Volume II's 58 sentences became lists; C3 gained 9 lists. G3's closes of 8 to 14 cards were cut to 6 or 7. |
+| Proofs | "Proof." and a closing square in A1, N1, C2; "Proof." without a square in A3, N2, N3, C3 and part of A2; unlabelled prose in G1, G2, G3 and most of C1 | A proof that follows its statement opens with __Proof.__ and ends with $\square$, in every book. Reasoning that comes before the statement (discovery first) stays as prose. | A reader should see where a proof starts and where it ends. 259 proofs were labelled and 505 given their square; where a remark shared the proof's paragraph, it now follows the square. |
+| Optional sections | Four markers: __Optional.__, __Extension.__, "This section is a second pass:" (G2), or none | __Optional.__ opens every section that nothing later in the book needs (G2: 9, A2: 5, plus N3.2.6 and C2.10.4, which had none) | §1 asks for one label. |
+| Practice headings | Every book puts a section's own problems under "Practice"; 24 sections of N3 did not | The heading added | One layout of a section's end. |
+| "From the earlier chapters" | Only N3 (9 openings) and G3.12 | Moved under "What you need" as its lead-in sentence | Every other opening has one prerequisite heading. G3's "From Geometry II to Geometry III" stays: it is part of the approved G3 architecture. |
+| Order of difficulty | Volumes II and III follow §15.4; Volume I did not (A1 had 255 places where a problem was followed by one rated 250 or more lower) | §15.4 applied to Volume I, G2 and C2: 140 lists reordered, our own unrated problems in their places, and no problem moved after a solution that cites it | §15.4 is the owner's rule for every volume. |
+| Hints | Volumes II and III were reviewed against §14; Volume I was not (about 270 hints opened with a verb of action) | Rewritten as questions or pointers: A1 79, G1 63, N1 142, C1 128, G2 10, G3 17, C2 1 | Fault 1 of §15.3. |
+| Hints on Challenge Problems | Nearly every Challenge Problem has one, except 22 in C2 and 1 in C1 | A hint added to each (G2.1 `ch-pumac21` stays without: it is a direct use of G2.1.8) | §15.3 asks for nearly every Challenge Problem. |
+| Quotation marks | Straight everywhere but six curly ones in G3.1 and G3.2 | Straight | One style. |
+
+## Errors fixed on the way
+
+- **Wrong pointers in closes.** G1.3 said G1.4 proves the Pythagorean theorem from the altitude (G1.4.1 uses four triangles; the altitude proof is the second one, G1.4.3). C1.10 said Volume II "leads to" the pigeonhole principle, which C1.1 already teaches. A1.10 named A2.5 for even and odd functions wrongly. G3.6, G3.7, G3.8 and G3.9 described G3.9, G3.8.6 and G3.10 as containing what they do not (the cross ratio, a comparison of encodings, a rotation argument, Ptolemy's inequality). All rewritten against the chapters as written. Volume I closes now name chapters as "Chapter A1.4", not "the next chapter".
+- **Proof gaps.** G1.2's triangle inequality proof stopped one step short; A1.3's proof of equal ratios had a broken sentence; A1.5's never tied its computation to $(r-s)^2$; C1.10's contrapositive proof did not show its claim about the inverse; G3.2's Euler relation lacked its lead-in. Each now says the missing step.
+- **A card that C2.11 does not teach** (Turán's theorem) was taken out of its close; G3.2's close gained the four cards for results it proves (Euler's distance, the pedal triangle, Apollonius circles, barycentric coordinates).
+- **A2.10** had a display too wide for a phone; it is on two lines.
+
+## Left for the owner
+
+1. **Figures for visual problems (the largest gap).** The owner's rule of 2026-12-12 is that every problem with a visual element has a diagram. By script, items with no figure anywhere (none in the statement, the solution or beside the item): G2 533 of 730, G1 296 of 916, G3 68 of 677. Many are computations that need none, but geometry configurations are visual, and Geometry II was written before the rule. Outside geometry a keyword search finds about 200 candidates (C1 53, N1 53, C2 36, C3 15, A1 14), many of them false alarms ("perfect cube", "blackboard"). Drawing them is a project of its own, chapter by chapter with the figure scripts; I suggest it as the next task if the owner wants it, starting with G2.
+2. **Glossaries and indexes below §15.1's size.** Target about 80 to 120 terms and about 250 index terms. Below it: A3 (55 / 116), C3 (54 / 103), N3 (64 / 165), C1 (62 / 133), N1 (65 / 135), A1 (81 / 186). Adding terms is writing work; worth doing before a release.
+3. **Card lists longer than seven** remain in nine Volume II closes (G2.8 13, C2.12 11, C2.4 10, G2.1, G2.7, C2.3, C2.10 9, C2.1, C2.7 8). Volume II's cards were kept as approved; G3's were trimmed. Say if Volume II should be trimmed the same way.
+4. **Section titles from the specification** keep two forms the chapters cannot change: "(extension)" is written four ways ("Extension — X", "X — extension", "X (extension)", "X (intermediate extension)"), and titles use typographic apostrophes where the text uses straight ones. The titles come from `curriculum/books/` under change control; a CR can unify them.
+5. **Extension sections that later work uses** are not marked Optional, and say what uses them: N2.3.3 (primitive roots, used by N2.4, N2.6, N3.2, N3.5), N3.3.6 (used by N3.5.3) and N3.4.4 (used by N3.8).
+6. **Possible gaps in proofs**, reported and not changed: G2.9's hyperbola proof shows only one direction (the ellipse proof shows both); G3.4's proof of the indirect-similarity theorem does not cover which side of the image line a point lands on; G3.9's hint on `h-steiner` defines an invariant the chapter never teaches.
+7. **Small things left on purpose.** G2.2 asks three multiple-choice archive problems for the value rather than the letter (the value is the point of the exercise there). Four G1 Challenge lists, N1.4.2 and the two N3.2 pairs stay out of order where a solution cites the problem before it or text separates the runs. About 30 Oxford commas remain where the series is clauses rather than words.
+
+## Not inconsistent
+
+Checked and uniform across all twelve books: the data layout; the introduction as section 0; "What you need" in every opening; at least one lettered Checkpoint in every chapter (all 138); the five item kinds and their labels; the four front-matter pages and their titles; a ten-item self-check in every Prerequisites page; a volume Review of 24 to 30 problems with hints on the hardest; every archive answer in a chapter agrees with the live key (7,654 compared; the six that differ in form ask for a part of the answer, such as an exponent).
