@@ -11,7 +11,7 @@
 
 ## Current state (updated 2026-12-23)
 
-**Number Theory I is being written (Claude, started 2026-12-23; owner's request).** Written and merged in preview: N1.1 ([batch plan](curriculum/batches/B30-number-theory-i.md)). *Next:* N1.2, then the rest of the book in order, then stop. Combinatorics & Probability I belongs to a separate Claude Duet task (owner, 2026-12-23; a draft [batch plan](curriculum/batches/B31-combinatorics-i.md) is ready). No book is released from the preview.
+**Number Theory I is being written (Claude, started 2026-12-23; owner's request).** Written and merged in preview: N1.1 to N1.2 ([batch plan](curriculum/batches/B30-number-theory-i.md)). *Next:* N1.3, then the rest of the book in order, then stop. Combinatorics & Probability I belongs to a separate Claude Duet task (owner, 2026-12-23; a draft [batch plan](curriculum/batches/B31-combinatorics-i.md) is ready). No book is released from the preview.
 
 **Algebra I is complete in preview (Claude, 2026-12-23).** A1.1 to A1.10, front and back matter and the Review are written and checked ([batch plan](curriculum/batches/B29-algebra-i.md)), and the whole book was read through ([findings](curriculum/reviews/A1-review.md)). Volumes II and III wait for the owner's review.
 

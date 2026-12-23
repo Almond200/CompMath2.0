@@ -17,3 +17,4 @@ AMC 8 at the start, substantial AMC 10 and accessible AMC 12 problems at the end
 
 ## Status
 - N1.1 *Integers, Divisibility and Parity* written and verified in preview by Claude on 2026-12-23 (5 sections; 16 Examples, 6 Checkpoints, 122 Practice, 14 Review, 8 Challenge Problems; 2 proof problems; hints on 13; 8 figures; 153 archive problems; no key changed). See [packet](../packets/N1.1.md).
+- N1.2 *Primes and Unique Factorization* written and verified in preview by Claude on 2026-12-23 (6 sections; 15 Examples, 7 Checkpoints, 144 Practice, 15 Review, 9 Challenge Problems; 2 proof problems; hints on 21; 6 figures; 178 archive problems; no key changed). See [packet](../packets/N1.2.md).

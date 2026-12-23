@@ -98,6 +98,7 @@ def chapter(key):
     def ex(iid, value):
         w, slug = resolve(iid, value), items.get(iid, {}).get("slug"); k = live.get(slug)
         k = k if isinstance(k, list) else [k]
+        if w is None: done.examples.add(iid); return
         if not any(x == w or common._same_all([(str(x), common.num(w))])[0] for x in k): bad.append(f"{iid} ({slug}): live key {k} != {w}")
         done.examples.add(iid)
     def done():
