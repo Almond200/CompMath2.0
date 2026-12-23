@@ -11,7 +11,7 @@
 
 ## Current state (updated 2026-12-23)
 
-**Combinatorics & Probability I is being written (Claude, started 2026-12-23; owner's request, a separate Claude Duet task on `claude/combinatorics-i`).** [Batch plan](curriculum/batches/B31-combinatorics-i.md). *Next:* C1.1, then the rest of the book in order, then the front and back matter, the Review and the read-through, then stop.
+**Combinatorics & Probability I is being written (Claude, started 2026-12-23; owner's request, a separate Claude Duet task on `claude/combinatorics-i`).** Written and merged in preview: C1.1 ([batch plan](curriculum/batches/B31-combinatorics-i.md)). *Next:* C1.2, then the rest of the book in order, then the front and back matter, the Review and the read-through, then stop.
 
 **Number Theory I is being written (Claude, started 2026-12-23; owner's request).** Written and merged in preview: N1.1 to N1.4 ([batch plan](curriculum/batches/B30-number-theory-i.md)). *Next:* N1.5, then the rest of the book in order, then stop. No book is released from the preview.
 

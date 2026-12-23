@@ -37,3 +37,5 @@ Each chapter runs its verify script, `check-chapters.cjs` and `check-display-wid
 ## Status
 
 Started on 2026-12-23. Each chapter is added here when it is merged.
+
+- C1.1 *Counting Objects, Sets and Cases* written and verified in preview by Claude on 2026-12-23 (5 sections; 20 Examples, 8 Checkpoints, 109 Practice, 16 Review, 8 Challenge Problems; 3 proof problems; hints on 15; 11 figures; 145 archive problems; no key changed). See [packet](../packets/C1.1.md).
