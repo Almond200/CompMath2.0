@@ -1,5 +1,7 @@
 # Changelog
 
+**In a textbook on a phone, the top bar scrolls away and the book's search stays (Claude, 2026-12-23; owner's request).** The page menu with its arrows and Search this book stay at the top while reading; the app's top bar comes back at the top of the page. The pinned part is about 107px high, where it was 170px. The search results list is shorter on a phone, so it ends above the keyboard. Wide screens are unchanged.
+
 **Covers on the shelf no longer say how many chapters and sections a book has (Claude, 2026-12-23; owner's request).** The count stays on the large cover on a book's own page.
 
 **Book covers on phones (Claude, 2026-12-23; owner's screenshot).** On a phone the Learn page's covers were cut off ("Combinatorics &" ran past the edge), "Volume III" wrapped, and some drawings shrank to a dot. A subject's three volumes now share a row at every width as small covers that fit, and "& Probability" moves to the second line of its title. The same fix covers a book's own page between phone and tablet widths, where the title was also cut off. Checked from 320 to 1280 px.

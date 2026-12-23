@@ -451,21 +451,21 @@
     const step = (x, dir) => x ? `<a class="bk-mnav-step" href="${hrefOf(b, x)}" aria-label="${dir < 0 ? "Previous" : "Next"} page">${kit.chevron(dir)}</a>` : `<span class="bk-mnav-step is-off" aria-hidden="true">${kit.chevron(dir)}</span>`;
     const mnav = `<nav class="bk-mnav" aria-label="Chapters and sections">
         <div class="bk-mnav-k"><span class="bk-mnav-book">${esc(b.title)}</span> &middot; ${where}</div>
-        <div class="bk-mnav-row">${step(prev, -1)}
+        <div class="bk-mnav-pin"><div class="bk-mnav-row">${step(prev, -1)}
           <select class="bk-mnav-sel" data-cp-go aria-label="Go to a chapter or page">
             <option value="#/learn">All textbooks</option>
             <option value="${contentsHash(b)}"${!ch ? " selected" : ""}>Contents</option>
             ${units.map(c => `<optgroup label="${c.matter ? esc(c.title) : `Chapter ${esc(chapterNum(c))}: ${esc(c.title)}`}">${pages.filter(x => x.ch === c).map(x => `<option value="${hashFor(b, c, x.page)}"${x === here ? " selected" : ""}>${esc(plain(pageLabel(x)))}</option>`).join("")}</optgroup>`).join("")}
           </select>${step(next, 1)}</div>
+          <div class="book-search-mobile">${bookSearchHtml("mobile")}</div></div>
       </nav>`;
     // Book search (B6 §5.3) is in the header bars on every page of the book, the contents page
-    // included, and above the page on a phone, so it stays in one place from page to page (owner, 2026-12-12).
+    // included, and under the page menu on a phone, so it stays in one place from page to page (owner, 2026-12-12).
     const search = bookSearchHtml("header");
     return `<div class="learn-page lesson-page bk-view cp-root cp-${b.id.replace(/-\d$/, "")}" data-chapter="${esc(b.id + "/" + (ch ? ch.id : "contents"))}">
         ${railHtml(b, ch, pages)}
         <div class="bk-body">
           ${mnav}
-          <div class="book-search-mobile">${bookSearchHtml("mobile")}</div>
           <header class="bk-bars cp-bars cp-has-cover cp-has-search"><a class="bk-bars-cover cp-bars-cover" href="${contentsHash(b)}" aria-label="${esc(b.title)}: contents">${coverHtml(b, "s")}</a><div class="bk-bars-navigation">${bar1}${bar2}</div>${search}</header>
           <div class="lp-grid">
             <article class="lp-main">${main}<nav class="bk-foot">${foot(prev, -1)}<a class="bk-foot-top" href="#" data-bk-top>Back to top</a>${foot(next, 1)}</nav></article>
