@@ -11,10 +11,10 @@
 
 ## Current state (updated 2026-12-23)
 
-**Start here (for a new chat, 2026-12-23).** *Where things stand:* **the twelve textbooks are live in the app** (owner, 2026-12-23): they are the Learn section, and the thirteen old ones are in [archive/old-textbooks/](archive/old-textbooks/README.md), not loaded or linked. The preview is gone. All three volumes are approved (Volumes I and III "for now", owner, 2026-12-23). *Running:* nothing; the figure pass (3 below) is paused until the owner says to go on. *What is left:*
+**Start here (for a new chat, 2026-12-23).** *Where things stand:* **the twelve textbooks are live in the app** (owner, 2026-12-23): they are the Learn section, and the thirteen old ones are in [archive/old-textbooks/](archive/old-textbooks/README.md), not loaded or linked. The preview is gone. All three volumes are approved (Volumes I and III "for now", owner, 2026-12-23). *Running:* the figure pass (3 below). *What is left:*
 1. Done: the owner's review of Volumes I and III, and the last look at the flow between the volumes ([CR-19](curriculum/FLOW-REVIEW.md)).
 2. What the old books had and the new ones may need: Olympiad Proofs, two topics with no section, and cards no section links yet ([curriculum/WRITE-LATER.md](curriculum/WRITE-LATER.md)).
-3. The figure pass, **started 2026-12-23 at the owner's word**, Geometry II first, then G1, G3 and the others: problems with a visual element that have no diagram (G2 533, G1 296, G3 68; candidates in other books listed in the [audit findings](curriculum/reviews/consistency-audit.md)). *Paused* (owner, 2026-12-23): 95 diagrams for G2.1 to G2.4 are drawn and saved in one commit on `claude/clever-goodall-4l3odz`, not merged; the chapter and page checks are still to run, then G2.5.
+3. The figure pass, **started 2026-12-23 at the owner's word**, Geometry II first, then G1, G3 and the others: problems with a visual element that have no diagram (G2 533, G1 296, G3 68; candidates in other books listed in the [audit findings](curriculum/reviews/consistency-audit.md)). *Done:* G2.1 to G2.4 (95 diagrams). *Next action:* G2.5, then on to G2.14; how a figure is written is at the top of `tools/curriculum/figures/quick.py`.
 4. Glossaries and subject indexes below AUTHORING-STANDARD §15.1's size in A3, C3, N3, C1, N1 and A1.
 5. Done: the smaller findings (long card lists in nine Volume II closes, proofs in G2.9 and G3.4, a G3.9 hint), and a note under every solution (AUTHORING-STANDARD §7).
 
