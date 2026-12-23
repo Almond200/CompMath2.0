@@ -146,7 +146,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
 | [N1.1](books/number-theory-1/N1.01-integers-divisibility-and-parity.md) | Integers, Divisibility and Parity | Proposed | 5 | S4 | [Packet](packets/N1.1.md) · Written and checked in preview (2026-12-23). |
-| [N1.2](books/number-theory-1/N1.02-primes-and-unique-factorization.md) | Primes and Unique Factorization | Proposed | 6 | S0 |  |
+| [N1.2](books/number-theory-1/N1.02-primes-and-unique-factorization.md) | Primes and Unique Factorization | Proposed | 6 | S4 | [Packet](packets/N1.2.md) · Written and checked in preview (2026-12-23). |
 | [N1.3](books/number-theory-1/N1.03-greatest-common-divisors-and-least-common-multiples.md) | Greatest Common Divisors and Least Common Multiples | Proposed | 5 | S0 |  |
 | [N1.4](books/number-theory-1/N1.04-divisors-factorials-and-prime-exponents.md) | Divisors, Factorials and Prime Exponents | Proposed | 6 | S0 | Has a teaching sequence |
 | [N1.5](books/number-theory-1/N1.05-digits-bases-and-rational-representations.md) | Digits, Bases and Rational Representations | Proposed | 6 | S0 | 1 second-pass extension |
