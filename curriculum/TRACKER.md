@@ -141,7 +141,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Number Theory I — Integers, Divisibility and Remainders
 
-[Volume file](books/number-theory-1/README.md) · 9 chapters · 49 concept sections · **Being written** ([Batch 30](batches/B30-number-theory-i.md), started 2026-12-23).
+[Volume file](books/number-theory-1/README.md) · 9 chapters · 49 concept sections · **All 9 chapters written (2026-12-23), with front and back matter and the Number Theory I Review ([packet](packets/N1-review.md), 30 problems). Batch 30 ([plan](batches/B30-number-theory-i.md)); the read-through of the whole book is next. Preview only.**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|

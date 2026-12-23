@@ -1,5 +1,7 @@
 # Changelog
 
+**Number Theory I · front and back matter and the Number Theory I Review (Claude, 2026-12-23).** The book has a preface, a guide, prerequisites with a self-check, notation, a glossary (65 entries), a subject index (135 terms) and a Review of 30 mixed problems, 20 of them from the archive ([packet](curriculum/packets/N1-review.md)). No key changed.
+
 **Number Theory I · N1.9 (Claude, 2026-12-23).** *Integrated Integer Problem Solving* is written and checked in preview ([packet](curriculum/packets/N1.9.md)): choosing a method, necessary and sufficient conditions, complete cases, sums of consecutive integers, one question solved in two ways, squares and cubes counted once. 5 sections; 11 Examples, 6 Checkpoints, 61 Practice, 16 Review, 9 Challenge Problems; 4 proof problems; hints on 23; 7 figures; 89 archive problems. No key changed.
 
 **Number Theory I · N1.8 (Claude, 2026-12-23).** *Elementary Diophantine Equations* is written and checked in preview ([packet](curriculum/packets/N1.8.md)): all solutions of a linear equation in integers, completing a product, bounds and finite search, Pythagorean triples, and counting solutions between two bounds. 5 sections; 12 Examples, 6 Checkpoints, 133 Practice, 16 Review, 10 Challenge Problems; 4 proof problems; hints on 32; 11 figures; 157 archive problems. No key changed.
