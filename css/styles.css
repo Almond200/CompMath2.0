@@ -2714,7 +2714,7 @@ body.is-landing .content { padding: 0 0 70px; }
   box-shadow: inset 7px 0 0 rgba(0, 0, 0, 0.22), inset 9px 0 0 rgba(255, 255, 255, 0.12), var(--ui-shadow); }
 .bk-series { font-size: var(--fs-xs); font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.8; }
 .bk-name { margin-top: var(--sp-1); font-size: 20px; font-weight: 800; line-height: 1.15; letter-spacing: -0.01em; }
-/* "Counting &" stays on one line (a no-break space before the &), so the title takes two lines, not three (owner, 2026-11-01). */
+/* "& Probability" stays on one line (a no-break space after the &): the title takes two lines of about the same length. */
 .bk-name-amp { letter-spacing: -0.035em; }
 .bk-motif { flex: 1 1 auto; min-height: 0; width: 72%; align-self: center; margin: var(--sp-2) 0; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; opacity: 0.85; }
 .bk-motif .mf { fill: currentColor; stroke: none; }

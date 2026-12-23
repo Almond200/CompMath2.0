@@ -507,7 +507,7 @@
     const sections = b.chapters.reduce((n, c) => n + pageCount(b, c), 0);
     return `<span class="bk-cover cp-bk cp-bk-${subject} cp-bkv${vol} bk-${size}" aria-hidden="true">
         <span class="bk-series">Volume ${roman}</span>
-        <span class="bk-name${/ & /.test(name) ? " bk-name-amp" : ""}${/\S{12,}/.test(name) ? " bk-name-long" : ""}">${esc(name).replace(/ &amp; /g, "\u00a0&amp; ")}</span>
+        <span class="bk-name${/ & /.test(name) ? " bk-name-amp" : ""}${/\S{12,}/.test(name) ? " bk-name-long" : ""}">${esc(name).replace(/ &amp; /g, " &amp;\u00a0")}</span>
         <svg class="bk-motif" viewBox="0 0 100 100">${motif}</svg>
         ${size === "s" ? "" : `<span class="bk-size"><span>${b.chapters.length} chapters &middot;</span> <span>${sections} sections</span></span>`}
       </span>`;
