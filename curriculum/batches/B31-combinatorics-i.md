@@ -1,6 +1,6 @@
 # Batch 31 · Combinatorics & Probability I
 
-The second of the two books that the owner asked for on December 23; Number Theory I is [Batch 30](B30-number-theory-i.md). The plan is the one approved in CR-13 and completed in [CR-17](../FLOW-REVIEW.md#cr-17--final-audit-of-volume-i-before-it-is-written-2026-12-22). New material stays on the preview shelf until the owner decides a release.
+The last book of Volume I. The owner gave it to a separate Claude Duet task on December 23, while [Batch 30](B30-number-theory-i.md) writes Number Theory I. This plan is a draft for that task, which may change it. The plan is the one approved in CR-13 and completed in [CR-17](../FLOW-REVIEW.md#cr-17--final-audit-of-volume-i-before-it-is-written-2026-12-22). New material stays on the preview shelf until the owner decides a release.
 
 ## What the student is training for
 
@@ -17,4 +17,4 @@ AMC 8 at the start, substantial AMC 10 and accessible AMC 12 problems at the end
 
 ## Status
 
-Not started; it follows Number Theory I.
+Not started.

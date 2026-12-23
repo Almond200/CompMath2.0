@@ -14,7 +14,7 @@ The final structure review ([curriculum/FLOW-REVIEW.md](curriculum/FLOW-REVIEW.m
 
 1. **Geometry III plan (CR-11): approved 2026-12-17.** [The twelve-chapter plan](curriculum/G3-ARCHITECTURE.md) and its [pilots](curriculum/G3-PILOTS.md). Codex is no longer working on Geometry III, so Claude writes it, starting with a review of Codex's G3.1 (WHO-DOES-WHAT.md). Status 2026-12-22: all of Geometry III is written and merged (G3.1 to G3.12, front and back matter, the Review and the accuracy review) and waits for the owner's review (PLAN.md, "Geometry III handoff").
 2. **Algebra, Number Theory and Combinatorics & Probability III plans (CR-12): approved 2026-12-17.** [Series audit and chapter map](curriculum/VOLUME-III.md). Drafting of these three books may start; who writes them is recorded in WHO-DOES-WHAT.md. Status 2026-12-22: all three are written in preview and wait for the owner's review.
-3. **Volume I plan (CR-13): approved 2026-12-17.** [Tier I audit](curriculum/TIER-I.md) and [exit assessments](curriculum/TIER-I-ASSESSMENTS.md). Status 2026-12-23: G1 and A1 are complete in preview; N1 and then C1 are being written.
+3. **Volume I plan (CR-13): approved 2026-12-17.** [Tier I audit](curriculum/TIER-I.md) and [exit assessments](curriculum/TIER-I-ASSESSMENTS.md). Status 2026-12-23: G1 and A1 are complete in preview; N1 is being written; C1 belongs to a separate Claude Duet task.
 4. **Volume II reviews: approved 2026-12-17.** Algebra II and Combinatorics & Probability II (the two entries below) and Number Theory II (finished in PR #582; [Batch 25](curriculum/batches/B25-number-theory-ii-review.md) records the finish). The owner approved all three; their 44 chapters are at S5.
 
 ### Algebra II volume review (2026-12-12; approved 2026-12-17)
